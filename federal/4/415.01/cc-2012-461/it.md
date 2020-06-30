@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordinanza del 23 maggio 2012 sulla promozione dello sport e dell'attività fisica (Ordinanza sulla promozione dello sport, OPSpo)"
 short: "OPSpo"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20200601-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione dello sport e dell’attività fisica
 415.01
 
 (Ordinanza sulla promozione dello sport, OPSpo)
-del 23 maggio 2012 (Stato 1° giugno 2020)
+del 23 maggio 2012 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 17 giugno 20111 sulla promozione dello sport e
@@ -129,39 +129,44 @@ O sulla promozione dello sport
 415.01
 
 Sezione 3: Discipline sportive G+S e gruppi di utenti
-Art. 6
+Art. 64
 
-Condizioni per l’ammissione di una disciplina sportiva
+Discipline sportive G+S
 
-1 Possono essere ammesse in G+S le discipline sportive la cui pratica contribuisce a
-
-promuovere le attitudini fisiche e psichiche, segnatamente sotto l’aspetto dello
-sviluppo globale dei bambini e dei giovani.
-2 Nella determinazione delle discipline sportive occorre:
+1 Una disciplina sportiva può essere ammessa come disciplina sportiva G+S se:
 
 a.
 
-considerare la salute e la sicurezza dei partecipanti nonché le questioni ambientali;
+l’attività motoria che la definisce è svolta dalla persona che la pratica;
 
 b.
 
-che l’orientamento ideale e pedagogico delle stesse sia conforme ai principi
-etici riconosciuti.
+la sua pratica regolare promuove la capacità di prestazione fisica contribuendo a plasmare pure l’aspetto mentale della prestazione;
 
-3 Il Dipartimento federale della difesa, della protezione della popolazione e dello
-sport (DDPS) stabilisce le discipline sportive G+S. L’UFSPO può definirle più
-precisamente, designando le varie specialità che le compongono.
-4 ...4
+c.
 
-Art. 7
+viene praticata secondo determinate regole che garantiscono anche l’incolumità fisica e psichica, la sicurezza e la salute dei partecipanti;
 
-Domanda per l’ammissione di una disciplina sportiva
+d.
 
-1 Le federazioni sportive possono chiedere all’UFSPO l’ammissione di una disci-
+è garantito un approccio rispettoso dell’ambiente;
 
-plina sportiva. L’UFSPO può ammettere una disciplina sportiva a titolo provvisorio
-per tre anni, al termine dei quali il DDPS decide definitivamente sull’ammissione.
-2 Non sono ammessi:
+e.
+
+la sua impostazione teorica e pedagogica è conforme a valori fondamentali,
+quali l’uguaglianza, il rispetto reciproco, l’onestà e la correttezza;
+
+f.
+
+è praticata regolarmente da bambini e giovani in età G+S in forma organizzata e nell’ambito di un gruppo; e
+
+g.
+
+è sostenuta da una federazione d’importanza nazionale che:
+1. è affiliata all’associazione mantello dello sport svizzero, e
+2. ha la volontà e i mezzi per assumersi compiti nello sviluppo della disciplina sportiva in questione come pure nella formazione e nel perfezionamento dei monitori delle organizzazioni affiliate.
+
+2 In nessun caso sono ammessi:
 
 a.
 
@@ -169,36 +174,35 @@ gli sport motoristici e aeronautici;
 
 b.
 
-le discipline sportive che anche a livello di bambini e giovani prevedono
-come scopo ultimo l’atterramento dell’avversario;
+le discipline sportive che prevedono come scopo ultimo l’atterramento
+dell’avversario e in cui non si stabilisce espressamente che i bambini e i giovani possono praticarle soltanto senza l’atterramento dell’avversario;
 
 c.
 
-gli sport che comportano un rischio elevato per i partecipanti, segnatamente
-quelli di cui all’articolo 1 capoverso 2, lettere c–e della legge federale del
-17 dicembre 20105 concernente l’attività di guida alpina e l’offerta di attività
-a rischio.
+le discipline sportive che comportano un rischio elevato per i partecipanti,
+segnatamente quelle di cui all’articolo 1 capoverso 2, lettere c–e della legge
+federale del 17 dicembre 20105 concernente l’attività di guida alpina e
+l’offerta di attività a rischio.
 
+3 Il Dipartimento federale della difesa, della protezione della popolazione e dello
+sport (DDPS) stabilisce le discipline sportive G+S.
+
+Art. 76
 Art. 8
 
 Gruppi di utenti
 
 1 In G+S si distinguono sei gruppi di utenti (GU). L’UFSPO ripartisce le diverse
 
-offerte nei seguenti gruppi di utenti:6
-a.7 le offerte G+S del GU 1 sono offerte proposte da società sportive o da organizzazioni dal funzionamento analogo in cui nell’ambito di corsi con bam-
-
+offerte nei seguenti gruppi di utenti:7
 4
 5
 6
-7
 
-Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6589).
+Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020
+(RU 2020 1513).
 RS 935.91
-Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6589).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015
-(RU 2015 3701).
+Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1513).
 
 3
 
@@ -206,14 +210,14 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 
 
 Sport e attività fisica
 
-bini o giovani si allenano e si praticano, in seno a un gruppo stabile, una o
+a.8 le offerte G+S del GU 1 sono offerte proposte da società sportive o da organizzazioni dal funzionamento analogo in cui nell’ambito di corsi con bambini o giovani si allenano e si praticano, in seno a un gruppo stabile, una o
 più discipline sportive G+S in modo regolare, mirato e guidato;
 b.
 
 le offerte G+S del GU 2 sono offerte di cui alla lettera a, per le quali però lo
 svolgimento regolare delle attività dipende da condizioni esterne, segnatamente dal vento, dall’acqua e dalla neve;
 
-c.8 le offerte G+S del GU 3 sono offerte proposte da federazioni e associazioni
+c.9 le offerte G+S del GU 3 sono offerte proposte da federazioni e associazioni
 giovanili, che consistono nell’avviare bambini e giovani verso il gioco e lo
 sport nel quadro di campi e nell’insegnare loro a curare gli aspetti sociali;
 d.
@@ -234,12 +238,11 @@ possono essere organizzati anche durante l’orario scolastico;
 f.
 
 le offerte G+S del GU 6 sono le offerte proposte da Cantoni, Comuni, federazioni sportive, società sportive od organizzazioni dal funzionamento analogo:
-1. in discipline sportive G+S che per il numero di praticanti hanno una
-scarsa importanza,
+1.10 ...
 2. per misure di incentivazione particolari secondo l’articolo 22 capoverso 4;
 
-g.9 ...
-2 ...10
+g.11 ...
+2 ...12
 
 Art. 9
 
@@ -249,8 +252,28 @@ di utenti
 1 Per i singoli gruppi di utenti il DDPS stabilisce:
 
 a.
+7
+8
+9
+10
+11
+12
+
+4
 
 la durata minima dei corsi e dei campi;
+
+Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
+(RU 2017 6589).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015
+(RU 2015 3701).
+Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2841).
+Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1513).
+Abrogata dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6589).
+Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6589).
+
+O sulla promozione dello sport
 
 b.
 
@@ -260,30 +283,16 @@ c.
 
 la durata minima delle singole lezioni o attività.
 
+415.01
+
 2 Per i corsi e i campi G+S delle singole discipline sportive stabilisce il numero
 
 massimo di partecipanti ammessi per ogni monitore G+S.
-8
-9
-10
-
-4
-
-Nuovo testo giusta il n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2841).
-Abrogata dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6589).
-Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6589).
-
-O sulla promozione dello sport
-
-415.01
-
 3 Nei limiti previsti dall’articolo 6 capoverso 3 LPSpo, l’UFSPO può limitare l’età
-dei partecipanti per determinate discipline sportive, specialità, attività o gruppi di
-utenti.
-4 L’UFSPO definisce gli altri requisiti specifici per lo svolgimento delle offerte G+S
 
-nelle singole discipline sportive, specialità, attività o nei singoli gruppi di utenti.
+dei partecipanti per determinate discipline sportive, attività o gruppi di utenti.13
+4 L’UFSPO definisce gli altri requisiti specifici per lo svolgimento di offerte G+S
+nelle singole discipline sportive, attività o nei singoli gruppi di utenti.14
 
 Sezione 4: Organizzatori
 Art. 10
@@ -327,13 +336,14 @@ autorità di perseguimento penale.
 3 Gli organizzatori di offerte G+S informano i partecipanti, i loro rappresentanti
 
 legali e i quadri interessati sui possibili rischi correlati allo svolgimento dell’attività
-sportiva e richiamano la loro attenzione sull’utilità di un’assicurazione contro gli
-infortuni e di responsabilità civile.
-Art. 12
 
-Organizzatori della formazione dei quadri
+13
+14
 
-1 Gli organizzatori della formazione dei quadri sono l’UFSPO o i Cantoni.
+Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020
+(RU 2020 1513).
+Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020
+(RU 2020 1513).
 
 5
 
@@ -341,13 +351,20 @@ Organizzatori della formazione dei quadri
 
 Sport e attività fisica
 
+sportiva e richiamano la loro attenzione sull’utilità di un’assicurazione contro gli
+infortuni e di responsabilità civile.
+Art. 12
+
+Organizzatori della formazione dei quadri
+
+1 Gli organizzatori della formazione dei quadri sono l’UFSPO o i Cantoni.
 2 L’UFSPO può incaricare della formazione dei quadri le federazioni sportive e le
 
-associazioni giovanili, le organizzazioni specializzate di istruttori di sport, le istituzioni attive nel campo della formazione nonché l’Esercito.11
+associazioni giovanili, le organizzazioni specializzate di istruttori di sport, le istituzioni attive nel campo della formazione nonché l’Esercito.15
 3 Esso emana istruzioni sulla formazione dei quadri.
 4 Il DDPS stabilisce un’adeguata partecipazione alle spese a carico dei partecipanti.
 
-Le offerte della formazione dei quadri organizzate dall’Esercito sono gratuite.12
+Le offerte della formazione dei quadri organizzate dall’Esercito sono gratuite.16
 
 Sezione 5: Quadri G+S
 Art. 13
@@ -356,12 +373,15 @@ Quadri
 
 1 Fanno parte dei quadri G+S tutti i titolari di un riconoscimento quale:
 
-a.13 monitore G+S, ivi compresi i monitori G+S di sport scolastico;
+a.17 monitore G+S, ivi compresi i monitori G+S di sport scolastico;
 b.
 
 coach G+S;
 
-c.14 ...
+c.18
+
+...
+
 d.
 
 esperto G+S.
@@ -369,7 +389,7 @@ esperto G+S.
 1bis Se la presente ordinanza o le ordinanze subordinate non prevedono altrimenti, le
 
 disposizioni per i monitori G+S valgono egualmente per i monitori G+S di sport
-scolastico.15
+scolastico.19
 2 Può essere riconosciuto come quadro G+S chi ha assolto con successo la relativa
 
 formazione. L’UFSPO attribuisce il riconoscimento su richiesta degli organizzatori
@@ -377,23 +397,12 @@ della formazione dei quadri. In casi motivati l’ufficio può derogare alla ric
 3 Il riconoscimento deve essere rinnovato ogni due anni. A tale scopo le persone
 
 interessate devono frequentare un corso di perfezionamento.
-Art. 14
 
-Formazione dei quadri
-
-1 Il DDPS disciplina l’ammissione alla formazione dei quadri, gli aspetti essenziali
-
-della formazione e il perfezionamento necessario per prolungare il riconoscimento
-quale quadro.
-2 L’UFSPO definisce la struttura della formazione e del perfezionamento e mette a
-disposizione programmi quadro di formazione per le singole offerte della formazione dei quadri.
-3 Esso può:
-
-11
-12
-13
-14
 15
+16
+17
+18
+19
 
 6
 
@@ -408,7 +417,19 @@ Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (R
 
 O sulla promozione dello sport
 
+Art. 14
+
 415.01
+
+Formazione dei quadri
+
+1 Il DDPS disciplina l’ammissione alla formazione dei quadri, gli aspetti essenziali
+
+della formazione e il perfezionamento necessario per prolungare il riconoscimento
+quale quadro.
+2 L’UFSPO definisce la struttura della formazione e del perfezionamento e mette a
+disposizione programmi quadro di formazione per le singole offerte della formazione dei quadri.
+3 Esso può:
 
 a.
 
@@ -449,22 +470,14 @@ Coach G+S
 
 I coach G+S rappresentano il proprio organizzatore nei confronti degli uffici cantonali G+S e dell’UFSPO. Sono i responsabili amministrativi delle offerte G+S della
 propria organizzazione.
-Art. 1816
-Art. 1917
+Art. 1820
+Art. 1921
 
 Esperti G+S
 
 Gli esperti G+S formano i monitori G+S, i coach G+S e altri esperti G+S.
-Art. 20
-
-Decadenza dei riconoscimenti G+S
-
-1 Il riconoscimento quale quadro G+S è valido fino alla fine del secondo anno civile
-
-successivo a quello in cui è stato rilasciato o in cui si è frequentato l’ultimo perfezionamento; esso decade se non si è adempiuto l’obbligo in materia di perfezionamento.
-
-16
-17
+20
+21
 
 Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6589).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
@@ -473,9 +486,15 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 201
 7
 
 415.01
+Art. 20
 
 Sport e attività fisica
 
+Decadenza dei riconoscimenti G+S
+
+1 Il riconoscimento quale quadro G+S è valido fino alla fine del secondo anno civile
+
+successivo a quello in cui è stato rilasciato o in cui si è frequentato l’ultimo perfezionamento; esso decade se non si è adempiuto l’obbligo in materia di perfezionamento.
 2 Il riconoscimento può essere riottenuto se entro quattro anni si adempie l’obbligo
 
 in materia di perfezionamento. Nel caso in cui il riconoscimento sia scaduto da oltre
@@ -487,7 +506,7 @@ termine dell’attività.
 4 I quadri G+S il cui riconoscimento verrebbe a scadere ai sensi del capoverso 1
 
 continuano a poter svolgere offerte G+S e offerte della formazione dei quadri
-G+S.18
+G+S.22
 Art. 21
 
 Sospensione e revoca dei riconoscimenti
@@ -521,7 +540,7 @@ zatori di offerte G+S contributi per lo svolgimento delle offerte G+S e per i co
 G+S.
 2 I contributi sono concessi se:
 
-18
+22
 
 8
 
@@ -534,29 +553,39 @@ b.
 sono rispettate le disposizioni specifiche per lo svolgimento dell’offerta
 G+S;
 
-c.
-
-la documentazione contabile è stata inoltrata per tempo dall’organizzatore
-dopo la conclusione dell’offerta G+S.
-
 Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
 (RU 2020 1757).
 
 O sulla promozione dello sport
 
+c.
+
 415.01
+
+la documentazione contabile è stata inoltrata per tempo dall’organizzatore
+dopo la conclusione dell’offerta G+S.
 
 2bis Se a seguito dei provvedimenti della Confederazione per la lotta al coronavirus
 in corsi G+S non si può rispettare il numero minimo richiesto di attività, l’UFSPO
-concede contributi; i contributi sono concessi per le attività effettivamente svolte.19
+concede contributi; i contributi sono concessi per le attività effettivamente svolte.23
 3 Nel
 
 quadro dei crediti stanziati e degli importi massimi stabiliti dal DDPS
 l’UFSPO stabilisce i contributi nel singolo caso.
 
-4 In occasione di manifestazioni particolari, come competizioni internazionali per
+4 Può concedere contributi straordinari a determinate offerte di sport per bambini e
+giovani anche se esse non soddisfano le condizioni di cui all’articolo 8 capoverso 1
+lettere a–e se queste:
 
-l’assegnazione di un titolo, l’UFSPO può concedere contributi straordinari a determinate offerte di sport per bambini e giovani anche se esse non soddisfano le condizioni specifiche di cui all’articolo 8 capoversi 1 e 2.
+a.
+
+si svolgono in occasione di manifestazioni particolari, come competizioni
+internazionali per l’assegnazione di un titolo; o
+
+b.
+
+servono a verificare nella pratica progetti organizzati dall’UFSPO per l’ulteriore sviluppo di G+S.24
+
 5 Gli organi che accordano l’autorizzazione sono:
 
 a.
@@ -565,12 +594,10 @@ per le offerte dei GU 1, 2, 3 e 5 e per le offerte dei Comuni nel GU 4:
 l’autorità cantonale competente per l’attuazione di G+S del Cantone in cui
 ha sede l’organizzazione;
 
-b.20 per le offerte dei Cantoni e delle federazioni sportive nazionali nel GU 4 e
+b.25 per le offerte dei Cantoni e delle federazioni sportive nazionali nel GU 4 e
 per le offerte del GU 6: l’UFSPO.
-6 Per le discipline sportive ammesse solo a titolo provvisorio non sono concessi
+6 ...26
 
-contributi per lo svolgimento delle offerte G+S. Il DDPS può versare alle rispettive
-federazioni sportive nazionali un importo forfettario annuo.
 Art. 23
 
 Entità dei contributi per lo svolgimento di offerte G+S
@@ -589,30 +616,23 @@ c.
 
 dal gruppo di utenti;
 
-cbis.21 dalla disciplina sportiva;
-d.22 ...
-2 Per le discipline sportive soggette a particolari disposizioni di sicurezza o in cui si
+cbis.27 dalla disciplina sportiva;
+d.28 ...
 
-devono impiegare monitori particolarmente qualificati possono essere versati contributi supplementari. Il DDPS stabilisce tali discipline.
-3 Contributi supplementari possono essere versati a:
-
-19
-20
-21
-22
-
-a.
-
-offerte G+S con bambini nel GU 5;
-
-b.
-
-offerte G+S con la partecipazione di bambini e giovani disabili.
+23
+24
+25
+26
+27
+28
 
 Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
 (RU 2020 1757).
+Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020
+(RU 2020 1513).
 Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6589).
+Abrogato dal n. I dell’O del 3 apr. 2020, con effetto dal 1° lug. 2020 (RU 2020 1513).
 Introdotta dal n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2841).
 Abrogata dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6589).
 
@@ -622,10 +642,23 @@ Abrogata dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2
 
 Sport e attività fisica
 
-4 ...23
+2 Per le discipline sportive soggette a particolari disposizioni di sicurezza o in cui si
+
+devono impiegare monitori particolarmente qualificati possono essere versati contributi supplementari. Il DDPS stabilisce tali discipline.
+3 Contributi supplementari possono essere versati a:
+
+a.
+
+offerte G+S con bambini nel GU 5;
+
+b.
+
+offerte G+S con la partecipazione di bambini e giovani disabili.
+
+4 ...29
 5 Il DDPS stabilisce l’entità dei contributi e li adegua periodicamente al rincaro.
 
-Art. 23a24
+Art. 23a30
 
 Contributi speciali
 
@@ -663,23 +696,12 @@ Entità dei contributi per i coach G+S
 G+S e ammontano al massimo al 10 per cento della somma complessiva.
 2 Contributi supplementari ai sensi dell’articolo 23 capoversi 2 e 3 non sono consi-
 
-derati nel calcolo della somma complessiva. ...25
+derati nel calcolo della somma complessiva. ...31
 3 Il DDPS stabilisce l’entità dei contributi.
-4 Non
 
-sono versati contributi se i collaboratori di un ufficio cantonale G+S o
-dell’UFSPO svolgono la funzione di coach G+S nell’ambito della loro attività di
-servizio.
-Art. 25
-
-Contributi alla formazione dei quadri
-
-1 Nel quadro dei crediti stanziati l’UFSPO può versare contributi agli organizzatori
-
-della formazione dei quadri.
-23
-24
-25
+29
+30
+31
 
 10
 
@@ -693,6 +715,18 @@ O sulla promozione dello sport
 
 415.01
 
+4 Non
+
+sono versati contributi se i collaboratori di un ufficio cantonale G+S o
+dell’UFSPO svolgono la funzione di coach G+S nell’ambito della loro attività di
+servizio.
+Art. 25
+
+Contributi alla formazione dei quadri
+
+1 Nel quadro dei crediti stanziati l’UFSPO può versare contributi agli organizzatori
+
+della formazione dei quadri.
 2 Il DDPS stabilisce i contributi massimi e la procedura da seguire.
 
 Art. 26
@@ -729,6 +763,54 @@ offerte svolte, si verifica un numero eccessivo di violazioni delle disposizioni
 dalla legge, dalla presente ordinanza o dalle disposizioni di attuazione, l’UFSPO può
 ridurre in generale i contributi stabiliti dal DDPS o escludere temporaneamente le
 discipline dal sostegno.
+Art. 27a32
+
+Contributi alle federazioni nazionali per le loro prestazioni nella
+formazione di quadri G+S
+
+1 L’UFSPO può sostenere con contributi federazioni sportive e associazioni giovani-
+
+li nazionali che forniscono prestazioni nella formazione di quadri G+S. Il sostegno
+presuppone che la federazione sportiva o giovanile nazionale interessata attui e
+sviluppi concezioni e contenuti formativi nella disciplina sportiva G+S in questione.
+
+32
+
+Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+
+11
+
+415.01
+
+Sport e attività fisica
+
+2 I contributi sono destinati a cofinanziare i costi che la federazione sportiva e giovanile nazionale deve sostenere per indennizzare i responsabili della formazione
+nella relativa disciplina sportiva G+S.
+3 Essi si basano sull’entità del compenso che la federazione sportiva e giovanile
+
+nazionale corrisponde alle persone responsabili della formazione. Il DDPS stabilisce
+le prestazioni computabili e l’ammontare dei contributi.
+4 L’UFSPO stipula un contratto di prestazione con la federazione sportiva e giovani-
+
+le nazionale. Il contratto stabilisce in particolare:
+a.
+
+i compiti di svolgere;
+
+b.
+
+indicatori per verificare l’adempimento del mandato;
+
+c.
+
+l’importo dei contributi.
+
+5 Per ogni disciplina sportiva G+S può essere sostenuta con contributi al massimo
+
+una federazione sportiva o un’associazione giovanile nazionale.
+6 Una federazione sportiva o un’associazione giovanile nazionale può essere sostenuta con contributi per più discipline sportive G+S se fornisce prestazioni per la
+formazione dei quadri G+S in tutte le discipline sportive G+S interessate. La determinazione dell’importo dei contributi è retta dal capoverso 4; eventuali sinergie
+nell’ambito della federazione sportiva o dell’associazione giovanile nazionale interessata vanno considerate per diminuire i contributi.
 
 Sezione 7: Ulteriori prestazioni della Confederazione
 Art. 28
@@ -741,20 +823,24 @@ G+S nei Cantoni o nell’ambito di organizzazioni private.
 3 Può mettere a disposizione materiale per lo svolgimento di offerte G+S e per la
 
 formazione dei quadri e offrire prestazioni in natura.
-4 Può concedere ai partecipanti ai corsi di formazione e perfezionamento agevola-
+4 Può assumersi le spese di viaggio con i mezzi di trasporto pubblici sostenute dai
 
-zioni di viaggio con i mezzi di trasporto pubblici.
-5 ...26
+partecipanti, dai monitori e dal personale ausiliario della formazione dei quadri per
+recarsi ai corsi di formazione e perfezionamento.33
+5 ...34
 
-26
+33
+34
 
+12
+
+Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020
+(RU 2020 1513).
 Abrogato dal n. I dell’O del 20 ago. 2014, con effetto dal 1° ott. 2014 (RU 2014 2841).
 
-11
+O sulla promozione dello sport
 
 415.01
-
-Sport e attività fisica
 
 Sezione 8: Ulteriori disposizioni organizzative
 Art. 29
@@ -767,7 +853,7 @@ disposizione in particolare l’infrastruttura necessaria e le risorse finanziar
 personale.
 2 Sostengono attivamente G+S con un’adeguata promozione. L’UFSPO può mettere
 
-a disposizione del materiale promozionale.27
+a disposizione del materiale promozionale.35
 3 L’Ufficio federale delle costruzioni e della logistica (UFCL), se necessario d’intesa
 
 con l’UFSPO, provvede alla stampa e alla distribuzione di stampati, materiale e
@@ -786,7 +872,7 @@ e presentano un rapporto all’UFSPO sull’accaduto.
 4 L’UFSPO assume la vigilanza globale sullo svolgimento delle offerte G+S e delle
 
 offerte della formazione dei quadri. Può incaricare esperti G+S di sottoporre a un
-controllo di qualità le offerte G+S e le offerte della formazione dei quadri.28
+controllo di qualità le offerte G+S e le offerte della formazione dei quadri.36
 Art. 31
 
 Collaborazione dell’UFSPO con Cantoni e federazioni sportive
@@ -803,19 +889,19 @@ svolgimento di offerte G+S e della formazione dei quadri.
 Cantoni e con le federazioni e istituzioni svizzere interessate. Li consulta prima di
 prendere decisioni importanti.
 
-27
-28
-
-12
+35
+36
 
 Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018
 (RU 2017 6589).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015
 (RU 2015 3701).
 
-O sulla promozione dello sport
+13
 
 415.01
+
+Sport e attività fisica
 
 Capitolo 3: Promozione generale dello sport e dell’attività fisica
 Sezione 1: Promozione dello sport e dell’attività degli adulti
@@ -848,7 +934,7 @@ Formazione dei quadri
 
 1 Il DDPS disciplina l’ammissione alla formazione dei quadri e il perfezionamento
 
-necessario per mantenere e per riottenere il riconoscimento.29
+necessario per mantenere e per riottenere il riconoscimento.37
 2 Definisce la durata e i contenuti della formazione e del perfezionamento.
 
 Art. 35
@@ -858,13 +944,29 @@ Obblighi
 I quadri ESA nella loro attività attuano i principi di fondo dello sport corretto e
 sicuro nonché le linee programmatiche ESA. Adottano le misure necessarie per
 impedire gli infortuni.
-Art. 36
+Art. 3638
 
 Monitori ESA
 
 I monitori ESA possono dirigere offerte di attività sportive destinate agli adulti.
-Sono escluse le attività negli sport di cui all’articolo 7 capoverso 2 lettere a e c.
+Sono escluse le attività nelle discipline sportive di cui all’articolo 6 capoverso 2
+lettere a e c.
+
+37
+38
+
+14
+
+Nuovo testo giusta il n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015
+(RU 2015 3701).
+Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020
+(RU 2020 1513).
+
+O sulla promozione dello sport
+
 Art. 37
+
+415.01
 
 Organizzatori della formazione e del perfezionamento dei monitori
 ESA
@@ -872,18 +974,6 @@ ESA
 1 La formazione e il perfezionamento dei monitori ESA possono essere organizzati
 
 dall’UFSPO, dai Cantoni o da persone giuridiche di diritto privato, in particolare
-
-29
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015
-(RU 2015 3701).
-
-13
-
-415.01
-
-Sport e attività fisica
-
 federazioni sportive e altre organizzazioni attive a livello sovraregionale e che si
 occupano di questioni relative allo sport per gli adulti.
 2 L’UFSPO stipula contratti di prestazione con gli organizzatori della formazione e
@@ -911,7 +1001,7 @@ Decadenza e revoca di riconoscimenti
 secondo anno civile successivo a quello in cui è stato rilasciato o in cui si è frequentato l’ultimo perfezionamento; esso decade se non si è adempiuto l’obbligo in materia di perfezionamento.
 2 Il riconoscimento può essere riottenuto se si è assolto con successo un corso di
 
-perfezionamento.30
+perfezionamento.39
 3 L’UFSPO revoca il riconoscimento a un membro dei quadri in caso di:
 
 a.
@@ -927,35 +1017,51 @@ reiterate violazioni degli obblighi di cui all’articolo 35.
 
 per tempo a un modulo di perfezionamento che non può essere svolto a causa dei
 provvedimenti della Confederazione per la lotta al coronavirus continuano a essere
-riconosciuti.31
+riconosciuti.40
 
-Sezione 2: Ulteriori misure di promozione dello sport
-Art. 40
-1 Oltre alle misure esposte nei titoli 1 e 3, l’UFSPO promuove le attività fisica e
-
-sportiva dell’intera popolazione, segnatamente durante la formazione, sul posto di
-30
-31
-
-14
+39
+40
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015
 (RU 2015 3701).
 Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
 (RU 2020 1757).
 
-O sulla promozione dello sport
+15
 
 415.01
 
+Sport e attività fisica
+
+Sezione 2:
+Ulteriori misure di promozione dello sport e dell’attività fisica41
+Art. 40
+1 Oltre alle misure esposte nei titoli 1 e 3, l’UFSPO promuove le attività fisica e
+
+sportiva dell’intera popolazione, segnatamente durante la formazione, sul posto di
 lavoro, nel tempo libero e in età avanzata. Può sostenere organizzazioni pubbliche o
 private che operano in conformità agli obiettivi dell’articolo 1 LPSpo.
 2 Per compiti particolari può mettere collaboratori a disposizione di Cantoni, Comuni, federazioni sportive od organizzatori di manifestazioni sportive.
+3 In collaborazione con altre istituzioni, può promuovere il mantenimento e la crea-
+
+zione di spazi idonei allo sport e all’attività fisica nelle zone abitative e nelle aree
+ricreative, in particolare partecipando a programmi e progetti, come pure a misure di
+pianificazione territoriale.42
+4 Può sostenere gli organizzatori della Giornata svizzera dello sport scolastico con
+
+un contributo. Lo stesso è al massimo pari all’importo computabile concesso dal
+Cantone e dal Comune in cui si svolge la giornata; non può comunque superare il 40
+per cento dei costi globali. Il DDPS stabilisce l’importo computabile.43
+5 L’Ufficio federale della sanità pubblica può organizzare o sostenere con prestazio-
+
+ni in natura programmi e progetti per la promozione del movimento volti alla prevenzione delle malattie non trasmissibili, a condizione che i programmi e i progetti
+siano svolti da organizzazioni pubbliche o private attive nella promozione
+dell’attività fisica.44
 
 Capitolo 4: Federazioni sportive nazionali
 Art. 41
 
-Contributi all’associazione mantello dello sport svizzero32
+Contributi all’associazione mantello dello sport svizzero45
 
 1 L’associazione mantello dello sport svizzero riceve un contributo annuo per la
 
@@ -968,14 +1074,32 @@ natura all’associazione mantello nonché il loro trasferimento alle federazion
 3 I contributi federali sono destinati:
 
 a.
+41
+42
+43
+44
+45
+
+16
 
 alla promozione della formazione di allenatori, atleti e funzionari;
+Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020
+(RU 2020 1513).
+Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
+(RU 2020 1757).
+
+O sulla promozione dello sport
 
 b.
 
+415.01
+
 alla promozione dello sport di massa;
 
-bbis.33 all’elaborazione di programmi per la promozione delle giovani leve e dello
+bbis.46 all’elaborazione di programmi per la promozione delle giovani leve e dello
 sport di punta;
 c.
 
@@ -986,7 +1110,7 @@ d.
 all’attuazione degli obblighi assunti nel settore dello sport corretto e sicuro;
 e
 
-e.34 al sostegno dello svolgimento di allenamenti e competizioni presso impianti
+e.47 al sostegno dello svolgimento di allenamenti e competizioni presso impianti
 sportivi di importanza nazionale.
 4 L’UFSPO può fornire direttamente prestazioni destinate alle federazioni sportive
 
@@ -994,26 +1118,8 @@ nazionali e stipulare con esse contratti di prestazione.
 5 I contributi federali destinati al sostegno dello svolgimento di allenamenti e com-
 
 petizioni presso impianti sportivi di importanza nazionale sono calcolati in base
-all’uso effettivo di tali impianti.35
-
-32
-33
-34
-35
-
-Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
-(RU 2020 1757).
-Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6589).
-Introdotta dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 17).
-Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 17).
-
-15
-
-415.01
-
-Sport e attività fisica
-
-Art. 41a36
+all’uso effettivo di tali impianti.48
+Art. 41a49
 
 Prestiti per assicurare il funzionamento delle leghe di calcio e di
 hockey su ghiaccio
@@ -1039,10 +1145,10 @@ cento della somma ricevuta in prestito.
 4 I prestiti sono concessi mediante contratti fra l’UFSPO e le federazioni. I contratti
 regolano in particolare i seguenti punti:
 
-36
-37
-
-16
+46
+47
+48
+49
 
 a.
 
@@ -1055,30 +1161,40 @@ particolare l’impegno dei club a:
 1. essere solidalmente responsabili nei confronti della Confederazione per
 la loro eventuale quota di prestito,
 2. utilizzare per la restituzione della loro eventuale quota di prestito almeno il 30 per cento delle entrate provenienti dalla commercializzazione
+
+Introdotta dal n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6589).
+Introdotta dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 17).
+Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 1° feb. 2020 (RU 2020 17).
+Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
+(RU 2020 1757).
+
+17
+
+415.01
+
+Sport e attività fisica
+
+3.
+4.
+
+5.
+
 di diritti di diffusione e ogni anno almeno il 25 per cento dei ricavi dal
 trasferimento di giocatori,
-3. non distribuire dividendi, non concedere prestiti attivi e non procedere a
+non distribuire dividendi, non concedere prestiti attivi e non procedere a
 restituzione anticipata di prestiti esistenti fino alla restituzione della loro eventuale quota di prestito,
-4. rinunciare fino alla restituzione della loro eventuale quota di prestito
+rinunciare fino alla restituzione della loro eventuale quota di prestito
 all’aumento degli stipendi medi di tutti i giocatori attivi nelle leghe,
 compresi tutti i premi, i bonus e le ulteriori facilitazioni valutabili in
 denaro e, se la quota di prestito non è restituita entro tre anni, a ridurre
 di almeno il 20 per cento lo stipendio medio di tutti i giocatori attivi
 nelle leghe compresi tutti i premi, i bonus e le ulteriori facilitazioni valutabili in denaro,
-5. continuare a sostenere i giovani allo stesso livello di prima della pandemia di COVID-19;
+continuare a sostenere i giovani allo stesso livello di prima della pandemia di COVID-19;
 
 c.
 
 il divieto di trasmettere quote di prestito a club che hanno già ricevuto prestiti giusta l’articolo 3 capoverso 1 lettera a dell’ordinanza COVID-19 sport del
-20 marzo 202037;
-
-Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
-(RU 2020 1757).
-RS 415.021
-
-O sulla promozione dello sport
-
-415.01
+20 marzo 202050;
 
 d.
 
@@ -1113,6 +1229,10 @@ Concezione degli impianti sportivi di importanza nazionale
 di importanza nazionale (CISIN), in collaborazione con gli uffici federali interessati.
 2 La concezione indica:
 
+50
+
+18
+
 a.
 
 obiettivi della politica di sostegno della Confederazione;
@@ -1120,6 +1240,12 @@ obiettivi della politica di sostegno della Confederazione;
 b.
 
 l’inventario degli impianti di importanza nazionale esistenti;
+
+RS 415.021
+
+O sulla promozione dello sport
+
+415.01
 
 c.
 
@@ -1156,13 +1282,6 @@ Aiuti finanziari alla costruzione di impianti sportivi
 
 la realizzazione di nuovi impianti sportivi e quelli per l’ampliamento di impianti
 fissi esistenti. Essi ammontano al massimo al 40 per cento dei costi computabili.
-
-17
-
-415.01
-
-Sport e attività fisica
-
 2 La Confederazione può concedere aiuti finanziari per la realizzazione di impianti
 mobili se questi soddisfano meglio degli impianti fissi le specifiche esigenze della
 rispettiva federazione sportiva nazionale.
@@ -1199,6 +1318,55 @@ L’UFSPO gestisce un servizio degli impianti sportivi che elabora raccomandazio
 concernenti la progettazione, la costruzione, l’attrezzatura e l’esercizio di impianti
 sportivi e offre consulenza in materia a terzi.
 
+19
+
+415.01
+
+Sport e attività fisica
+
+Art. 45a51
+
+Impianti sportivi dell’UFSPO
+
+1 Nei limiti in cui non siano necessari per uso proprio, a pagamento e secondo la
+
+disponibilità l’UFSPO mette gli impianti sportivi e le infrastrutture dei propri centri
+di corsi e di formazione a disposizione di:
+a.
+
+federazioni sportive nazionali svizzere e loro quadri per attività volte al raggiungimento degli obiettivi della federazione;
+
+b.
+
+organizzatori di offerte G+S e di offerte della formazione dei quadri G+S,
+per lo svolgimento delle relative offerte;
+
+c.
+
+scuole svizzere, per lo svolgimento dei propri corsi di educazione fisica;
+
+d.
+
+alte scuole universitarie svizzere e organizzatori privati, per lo svolgimento
+di offerte di formazione e di perfezionamento destinate a docenti di educazione fisica;
+
+e.
+
+organizzatori di offerte della formazione dei quadri ESA per lo svolgimento
+delle relative offerte;
+
+f.
+
+società sportive e federazioni sportive regionali con sede in Svizzera, per lo
+svolgimento delle attività sociali.
+
+2 Può mettere gratuitamente i propri impianti sportivi a disposizione di scuole e
+
+società sportive con sede nel Comune in cui si trovano gli impianti sportivi.
+3 Può aprire al pubblico singoli impianti sportivi e infrastrutture, gratuitamente o a
+
+pagamento.
+
 Titolo 2: Formazione e ricerca
 Capitolo 1: Sport nella scuola
 Sezione 1: Disposizioni generali
@@ -1219,7 +1387,11 @@ l’insegnamento dell’educazione fisica.
 
 giuntamente da Confederazione e Cantoni.
 
-18
+51
+
+20
+
+Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
 
 O sulla promozione dello sport
 
@@ -1268,7 +1440,7 @@ Art. 51
 Obbligatorietà
 
 Per gli apprendisti che frequentano una formazione professionale di base della
-durata da due a quattro anni secondo la legge federale del 13 dicembre 200238 sulla
+durata da due a quattro anni secondo la legge federale del 13 dicembre 200252 sulla
 formazione professionale, l’insegnamento regolare dell’educazione fisica nelle
 scuole professionali di base è obbligatorio.
 Art. 52
@@ -1279,11 +1451,11 @@ Volume
 
 zione fisica comprende:
 
-38
+52
 
 RS 412.10
 
-19
+21
 
 415.01
 
@@ -1303,7 +1475,7 @@ fisica oltre a detto insegnamento.
 
 la formazione di base a impostazione scolastica l’insegnamento dell’educazione fisica comprende almeno 80 lezioni per anno scolastico.
 
-3 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)39
+3 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)53
 
 stabilisce il numero delle lezioni nelle ordinanze relative alla formazione professionale di base.
 4 I programmi d’istituto disciplinano la ripartizione delle lezioni. Ai fini del volume
@@ -1328,6 +1500,98 @@ Qualifica degli apprendisti
 Le scuole professionali di base garantiscono che per ogni anno scolastico nell’insegnamento dell’educazione fisica sia fatta almeno una qualifica degli apprendisti e
 che essa venga attestata.
 
+Sezione 4:54 Sostegno alla formazione e al perfezionamento dei docenti
+Art. 54a
+
+Aiuti finanziari per le offerte di formazione e perfezionamento
+
+1 La Confederazione può concedere aiuti finanziari a istituzioni pubbliche e private
+
+senza scopo di lucro per la concezione, lo sviluppo, la coordinazione, lo svolgimento
+e la valutazione di offerte di formazione e perfezionamento destinate ai docenti di
+educazione fisica come pure dei relativi media didattici.
+
+53
+
+54
+
+22
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Introdotta dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+
+O sulla promozione dello sport
+
+415.01
+
+2 Le offerte di formazione e perfezionamento devono essere intese ad ampliare o
+
+sviluppare le competenze professionali dei docenti di educazione fisica. Possono
+concernere uno o più gradi di formazione.
+3 Esse devono:
+
+a.
+
+essere svolte a livello svizzero o di un’intera regione linguistica; o
+
+b.
+
+essere adattabili a diverse località e realizzabili indipendentemente dalle
+rispettive strutture cantonali.
+
+Art. 54b
+
+Procedura
+
+1 L’istituzione deve presentare la domanda di aiuti finanziari all’UFSPO.
+2 L’UFSPO verifica il rispetto delle condizioni di cui all’articolo 54a. Nel caso di
+
+domande di istituzioni private, prima di decidere chiede una valutazione all’autorità
+cantonale competente per la formazione e il perfezionamento dei docenti di educazione fisica o alla Conferenza svizzera dei direttori cantonali della pubblica educazione.
+3 Non sussiste alcun diritto agli aiuti finanziari.
+4 Se gli aiuti finanziari richiesti superano i mezzi disponibili, l’UFSPO istituisce un
+
+ordine di priorità per la valutazione delle domande ai sensi dell’articolo 13 capoverso 2 della legge del 5 ottobre 199055 sui sussidi. È sostenuto in primo luogo lo
+svolgimento di offerte che servono direttamente al perfezionamento dei docenti di
+educazione fisica.
+Art. 54c
+
+Ammontare e calcolo degli aiuti finanziari
+
+1 Gli aiuti finanziari ammontano al massimo al 50 per cento dei costi computabili.
+2 Sono computabili i costi direttamente collegati alla preparazione e allo svolgimen-
+
+to delle offerte di formazione e perfezionamento che danno diritto agli aiuti finanziari.
+3 Gli aiuti finanziari sono calcolati in base a:
+
+55
+
+a.
+
+la natura e l’importanza di un’offerta di formazione o perfezionamento;
+
+b.
+
+l’interesse della Confederazione all’offerta di formazione o perfezionamento;
+
+c.
+
+le prestazioni proprie e i contributi di organi federali o di terzi;
+
+d.
+
+l’onere per la garanzia della qualità.
+
+RS 616.1
+
+23
+
+415.01
+
+Sport e attività fisica
+
 Capitolo 2: Scuola universitaria federale dello sport
 Sezione 1: Posizionamento e compiti
 Art. 55
@@ -1338,19 +1602,8 @@ Scuola universitaria federale dello sport
 2 Presso la SUFSM vige la libertà d’insegnamento e di ricerca.
 3 La SUFSM svolge i propri compiti in maniera autonoma o in collaborazione con
 altre istituzioni, sia svizzere sia straniere.
-39
-
-20
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-
-O sulla promozione dello sport
 
 Art. 56
-
-415.01
 
 Membri della scuola universitaria
 
@@ -1386,6 +1639,7 @@ g.
 gli uditori.
 
 2 Il DDPS disciplina i compiti dei membri della scuola universitaria e le condizioni
+
 di assunzione particolari del personale della scuola universitaria.
 3 I collaboratori ai quali è consentito, nel quadro del loro impiego presso l’UFSPO,
 di dedicare tempo di lavoro alla redazione di una tesi di dottorato, sottostanno al
@@ -1416,8 +1670,12 @@ cicli di formazione per allenatori.
 
 a.
 
+24
+
 moduli di formazione per studenti di sport delle scuole universitarie e delle
 alte scuole pedagogiche;
+
+O sulla promozione dello sport
 
 b.
 
@@ -1429,6 +1687,8 @@ corsi complementari per monitori di sport.
 
 Art. 58
 
+415.01
+
 Ricerca e sviluppo
 
 1 La SUFSM si occupa di ricerca applicata e di sviluppo nel campo delle scienze
@@ -1439,12 +1699,7 @@ dello sport.
 SUFSM adempie compiti nella ricerca settoriale della Confederazione nel
 campo dello sport e dell’attività fisica, segnatamente per la consulenza politica, le
 perizie, la valutazione e il monitoraggio.
-21
-
-415.01
 Art. 59
-
-Sport e attività fisica
 
 Prestazioni
 
@@ -1480,12 +1735,22 @@ Cicli di studi di bachelor e di master nel campo dello sport
 1 I cicli di studi di bachelor preparano gli studenti all’esercizio di un’attività profes-
 
 sionale nel campo dello sport. Essi comprendono prestazioni di studio corrispondenti
-a 180 crediti ECTS conformemente alle Direttive di Bologna del 4 dicembre 200340.
+a 180 crediti ECTS conformemente alle Direttive di Bologna del 4 dicembre 200356.
 2 I cicli di studi di master si basano sui cicli di studi di bachelor. Comprendono
 
 prestazioni di studio corrispondenti a 90–120 crediti ECTS conformemente alle
 Direttive di Bologna.
 3 I diplomati possono utilizzare i titoli protetti di:
+56
+
+[RU 2004 3003. 2006 1071, 2008 3603. RU 2015 1627 art. 9]. Vedi ora le direttive del 28
+mag. 2015 (RS 414.205.1).
+
+25
+
+415.01
+
+Sport e attività fisica
 
 a.
 
@@ -1504,17 +1769,6 @@ sport Macolin, SUFSM».
 
 sono al contempo autorizzati a utilizzare il titolo di «Bachelor of Science in sport
 della Scuola universitaria federale dello sport Macolin» oppure «Bachelor of Science in sports della Scuola universitaria federale dello sport Macolin».
-40
-
-22
-
-[RU 2004 3003. 2006 1071, 2008 3603. RU 2015 1627 art. 9]. Vedi ora le direttive del 28
-mag. 2015 (RS 414.205.1).
-
-O sulla promozione dello sport
-
-415.01
-
 6 Il DDPS disciplina gli indirizzi dei cicli di studi, i requisiti per l’ottenimento del
 diploma e la durata degli studi.
 7 L’UFSPO
@@ -1538,7 +1792,7 @@ sitario.
 ammessi se sono in grado di comprovare in altro modo la loro idoneità alla frequenza.
 4 Il DDPS disciplina il volume dei cicli di studi.
 
-Art. 63a41
+Art. 63a57
 
 Adattamenti dei cicli di studio durante la pandemia di COVID-19
 
@@ -1551,6 +1805,17 @@ l’ammissione agli studi.
 2 La direzione degli studi può consentire di ripetere una verifica delle competenze
 
 già ripetuta e giudicata insufficiente se la verifica delle competenze o l’insegnamento ad essa relativo si sono tenuti secondo gli adattamenti di cui al capoverso 1.
+57
+
+26
+
+Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
+(RU 2020 1757).
+
+O sulla promozione dello sport
+
+415.01
+
 3 Se a seguito dei provvedimenti della Confederazione per la lotta al coronavirus gli
 
 studenti devono spostare o annullare la partecipazione all’insegnamento o le verifiche delle competenze, ritirarsi o non comparire, non ci sono per loro conseguenze
@@ -1560,18 +1825,6 @@ finanziarie in merito agli emolumenti.
 civile o del servizio civile sostitutivo comandato per la lotta al coronavirus si sono
 dovuti assentare dalle lezioni per più di tre settimane hanno il diritto di chiedere il
 congedo per il semestre in corso. Le tasse universitarie pagate sono rimborsate.
-
-41
-
-Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
-(RU 2020 1757).
-
-23
-
-415.01
-
-Sport e attività fisica
-
 Art. 64
 
 Decisione relativa alle qualifiche
@@ -1579,7 +1832,7 @@ Decisione relativa alle qualifiche
 1 Se uno studente contesta lo svolgimento o la valutazione delle verifiche delle
 
 competenze, qualora siano soddisfatte le condizioni di cui all’articolo 5 della legge
-federale del 20 dicembre 196842 sulla procedura amministrativa, su sua richiesta
+federale del 20 dicembre 196858 sulla procedura amministrativa, su sua richiesta
 l’UFSPO emana una decisione in merito.
 2 In precedenza la direzione degli studi illustra allo studente i risultati.
 3 Le valutazioni finali dei cicli di studi di bachelor e di master o delle altre forma-
@@ -1609,9 +1862,20 @@ agiscono in modo disonesto nei lavori di studio o durante gli esami;
 
 e.
 
-infrangono il regolamento interno dell’UFSPO.
+infrangono il regolamento interno dell’UFSPO;
 
+f.59
+
+danneggiano la reputazione dell’UFSPO con un comportamento sconveniente;
+
+g.60 nonostante previo avvertimento, mancano ripetutamente di cortesia e rispetto
+nei confronti del corpo insegnante della SUFSM o dei collaboratori
+dell’UFSPO.
 2 Le misure disciplinari sono:
+
+58
+59
+60
 
 a.
 
@@ -1626,7 +1890,16 @@ c.
 
 l’esclusione dalle lezioni, dai corsi o dagli esami nel semestre interessato;
 
+RS 172.021
+Introdotta dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+Introdotta dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+
+27
+
+415.01
 d.
+
+Sport e attività fisica
 
 l’esclusione dagli studi.
 
@@ -1660,24 +1933,15 @@ farsi assistere o rappresentare.
 5 La decisione relativa a una misura disciplinare deve essere notificata per scritto,
 
 deve essere motivata e contenere l’indicazione dei rimedi giuridici.
-42
 
-24
-
-RS 172.021
-
-O sulla promozione dello sport
-
-415.01
-
-Capitolo 3: Ricerca scientifica nel campo dello sport
+Capitolo 3: Ricerca scientifica e monitoraggio nel campo dello sport61
 Art. 66
 
 In generale
 
 1 L’UFSPO partecipa alla pianificazione e al coordinamento in materia di politica
 
-della ricerca conformemente alla legge del 7 ottobre 198343 sulla promozione della
+della ricerca conformemente alla legge del 7 ottobre 198362 sulla promozione della
 ricerca e dell’innovazione.
 2 Elabora un piano direttore della ricerca per un periodo di quattro anni. Tale piano
 
@@ -1693,7 +1957,24 @@ Mandati di ricerca
 
 Nel quadro dei crediti stanziati l’UFSPO può assegnare a istituti di ricerca pubblici o
 privati mandati conformi a scopi e orientamenti della ricerca scientifica della Confederazione nel campo dello sport.
+
+61
+62
+
+28
+
+Nuovo testo giusta il n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020
+(RU 2020 1513).
+[RU 1984 28, 1992 1027 art. 29, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858,
+2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 4565 n. II
+cpv. 1, 2012 3655. RU 2013 4425 art. 57 cpv. 1 e 2]. Vedi ora la LF del 14 dic. 2012
+(RS 420.1).
+
+O sulla promozione dello sport
+
 Art. 69
+
+415.01
 
 Contributi per la ricerca
 
@@ -1714,19 +1995,19 @@ Statistiche
 
 A complemento delle statistiche dell’Ufficio federale di statistica l’UFSPO può
 eseguire o far eseguire rilevamenti e indagini di carattere statistico sullo sport.
+Art. 70a63
 
-43
+Monitoraggio
 
-[RU 1984 28, 1992 1027 art. 29, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858,
-2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 4565 n. II
-cpv. 1, 2012 3655. RU 2013 4425 art. 57 cpv. 1 e 2]. Vedi ora la LF del 14 dic. 2012
-(RS 420.1).
+1 L’UFSPO informa periodicamente l’opinione pubblica sull’evoluzione dello sport
 
-25
+svizzero, basandosi su una documentazione riguardante sviluppi e strutture rilevanti.
+2 Un osservatorio dello sport e dell’attività fisica allestisce la documentazione sulla
 
-415.01
+base di dati empirici sotto forma di indicatori comprensibili.
+3 Il DDPS designa come osservatorio dello sport e dell’attività fisica un’istituzione
 
-Sport e attività fisica
+adeguata. Stipula con essa un contratto di prestazioni.
 
 Titolo 3: Sport di prestazione
 Art. 71
@@ -1750,8 +2031,17 @@ zione di manifestazioni sportive internazionali è possibile se sono soddisfatte
 condizioni seguenti:
 a.
 
+63
+
 la disciplina sportiva in questione è particolarmente importante in Svizzera o
 la manifestazione è particolarmente rilevante per la piazza svizzera;
+Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+
+29
+
+415.01
+
+Sport e attività fisica
 
 b.
 
@@ -1801,14 +2091,8 @@ zione, la partecipazione ai costi può essere maggiore.
 
 analogia i capoversi 1 lettere a e b nonché 2 e 3.
 
-26
-
-O sulla promozione dello sport
-
-415.01
-
-Titolo 4: Correttezza e sicurezza44
-Capitolo 1: Doping45
+Titolo 4: Correttezza e sicurezza64
+Capitolo 1: Doping65
 Art. 73
 
 Agenzia nazionale antidoping
@@ -1823,6 +2107,20 @@ con aiuti finanziari.
 
 nel dettaglio tutti i compiti da svolgere e l’indennizzo per l’adempimento di tali
 compiti. Disciplina inoltre gli aiuti finanziari per l’attività di controllo.
+64
+65
+
+30
+
+Nuovo testo giusta l’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal
+1° gen. 2019 (RU 2018 5155).
+Introdotto dall’all. 2 n. II 1 dell’O dell’7 nov. 2018 sui giochi in denaro, in vigore dal
+1° gen. 2019 (RU 2018 5155).
+
+O sulla promozione dello sport
+
+415.01
+
 4 Non rientrano nel mandato i compiti legislativi o la rappresentanza della Confederazione Svizzera in seno a organizzazioni internazionali.
 5 L’UFSPO sorveglia l’istituzione nell’adempimento dei compiti che le sono asse-
 
@@ -1867,23 +2165,10 @@ controlli.
 
 a.
 
-44
-45
-
 organizzate dall’associazione mantello dello sport svizzero, dalle federazioni
 ad essa affiliate e dalle loro federazioni locali e società sportive; o
 
-Nuovo testo giusta l’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal
-1° gen. 2019 (RU 2018 5155).
-Introdotto dall’all. 2 n. II 1 dell’O dell’7 nov. 2018 sui giochi in denaro, in vigore dal
-1° gen. 2019 (RU 2018 5155).
-
-27
-
-415.01
 b.
-
-Sport e attività fisica
 
 conformemente ai regolamenti di una federazione sportiva internazionale o
 nazionale.
@@ -1915,6 +2200,13 @@ il programma annuale.
 
 te un procedimento indipendente dalla disciplina sportiva e non prevedibile per le
 persone da controllare e per il loro entourage.
+
+31
+
+415.01
+
+Sport e attività fisica
+
 3 I controlli avvengono senza preavviso. In casi eccezionali, segnatamente nel caso
 
 di controlli successivi, possono essere annunciati; la sfera privata delle persone
@@ -1941,9 +2233,6 @@ agli standard internazionali.
 3 L’organo di controllo antidoping competente annuncia immediatamente i risultati
 
 positivi:
-
-28
-
 a.
 
 all’organo disciplinare della federazione sportiva competente, chiedendogli
@@ -1954,11 +2243,7 @@ b.
 all’autorità di perseguimento penale competente, facendole pervenire l’intera
 documentazione.
 
-O sulla promozione dello sport
-
 Art. 78
-
-415.01
 
 Informazione delle autorità giudiziarie e di perseguimento penale
 
@@ -1966,6 +2251,9 @@ Informazione delle autorità giudiziarie e di perseguimento penale
 
 norme di cui all’articolo 22 LPSpo trasmettono all’agenzia nazionale antidoping le
 seguenti informazioni:
+
+32
+
 a.
 
 le generalità (nome, cognome, indirizzo, data di nascita, nazionalità) della
@@ -1996,6 +2284,10 @@ g.
 le informazioni relative a precedenti giudiziari nell’ambito della LPSpo a
 partire dalla data di entrata in vigore della stessa;
 
+O sulla promozione dello sport
+
+415.01
+
 h.
 
 le decisioni delle autorità giudiziarie e di perseguimento penali necessarie
@@ -2017,7 +2309,7 @@ b.
 
 non si compromette lo scopo dell’inchiesta penale.
 
-Capitolo 2:46 Manipolazione delle competizioni nello sport
+Capitolo 2:66 Manipolazione delle competizioni nello sport
 Art. 78a
 1 L’UFSPO partecipa al coordinamento delle misure per combattere la manipolazione di competizioni sportive.
 2 Adotta le misure necessarie nel suo settore di competenza, in particolare in materia
@@ -2027,17 +2319,6 @@ di formazione, prevenzione e consulenza.
 
 dispongono di regole e procedure adeguate ai rischi che consentono di lottare contro
 la manipolazione di competizioni sportive. L’organizzazione sportiva deve in particolare:
-46
-
-Introdotto dall’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal
-1° gen. 2019 (RU 2018 5155).
-
-29
-
-415.01
-
-Sport e attività fisica
-
 a.
 
 vietare ai suoi membri di:
@@ -2055,7 +2336,20 @@ nominati il più tardi possibile.
 
 4 L’UFSPO può sopprimere o ridurre gli aiuti finanziari alle organizzazioni sportive
 qualora queste ultime violino gli obblighi di comunicazione secondo l’articolo 64
-capoverso 2 della legge federale del 29 settembre 201747 sui giochi in denaro.
+capoverso 2 della legge federale del 29 settembre 201767 sui giochi in denaro.
+
+66
+67
+
+Introdotto dall’all. 2 n. II 1 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal
+1° gen. 2019 (RU 2018 5155).
+RS 935.51
+
+33
+
+415.01
+
+Sport e attività fisica
 
 Titolo 5 : Esecuzione
 Art. 79
@@ -2063,13 +2357,13 @@ Art. 79
 Procedura per il versamento degli aiuti finanziari
 
 Fatte salve le disposizioni contrarie di cui all’articolo 32 LPSpo e le disposizioni
-derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 199048 sugli aiuti finanziari e
+derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 199068 sugli aiuti finanziari e
 le indennità.
 Art. 80
 
 Emolumenti e prezzi per le prestazioni dell’UFSPO
 
-1 ...49
+1 ...69
 2 Per i cicli di perfezionamento di cui all’articolo 63 sono riscossi emolumenti
 
 calcolati in modo da coprire le spese.
@@ -2079,21 +2373,18 @@ larmente.
 4 In caso di ritardi nel pagamento di emolumenti l’UFSPO è autorizzato a rifiutare ai
 
 debitori ulteriori prestazioni fino all’avvenuto completo pagamento.
+Art. 80a70
 
-47
-48
-49
+Equipaggiamento dei collaboratori dell’UFSPO
 
-30
+1 L’UFSPO può consegnare ai propri collaboratori capi d’abbigliamento uniformi
 
-RS 935.51
-RS 616.1
-Abrogato dall’art. 10 dell’O del 15 nov. 2017 sugli emolumenti dell’Ufficio federale dello
-sport, con effetto dal 1° gen. 2018 (RU 2017 6601).
+per renderli riconoscibili, in particolare nelle attività di formazione o in altre attività
+svolte a contatto con terzi.
+2 Può
 
-O sulla promozione dello sport
-
-415.01
+consegnare ai propri collaboratori un’attrezzatura sportiva personale, per
+quanto essa sia necessaria all’adempimento dei rispettivi compiti professionali.
 
 Titolo 6: Disposizioni finali
 Art. 81
@@ -2101,29 +2392,52 @@ Art. 81
 Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
+
+68
+69
+70
+71
+
+72
+
+34
+
 1.
 
-ordinanza del 21 ottobre 198750 sul promovimento della ginnastica e dello
+ordinanza del 21 ottobre 198771 sul promovimento della ginnastica e dello
 sport;
 
 2.
 
-ordinanza del 14 giugno 197651 sull’educazione fisica nelle scuole professionali;
+ordinanza del 14 giugno 197672 sull’educazione fisica nelle scuole professionali;
+
+RS 616.1
+Abrogato dall’art. 10 dell’O del 15 nov. 2017 sugli emolumenti dell’Ufficio federale dello
+sport, con effetto dal 1° gen. 2018 (RU 2017 6601).
+Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+[RU 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
+2002 723 all. 2 n. 2 4003, 2004 4593, 2005 257, 2006 4705 n. II 28, 2007 4297 5823 n. I
+3, 2011 5227 n. I 4.2]
+[RU 1976 1403, 1998 1822 art. 24 cpv. 1 lett. e]
+
+O sulla promozione dello sport
+
+415.01
 
 3.
 
-ordinanza del 21 ottobre 198752 sulla preparazione dei maestri di ginnastica
+ordinanza del 21 ottobre 198773 sulla preparazione dei maestri di ginnastica
 e sport nelle università;
 
 4.
 
-ordinanza del 17 ottobre 200153 sui requisiti minimi per l’esecuzione di controlli antidoping.
+ordinanza del 17 ottobre 200174 sui requisiti minimi per l’esecuzione di controlli antidoping.
 
 Art. 82
 
 Modifica del diritto vigente
 
-...54
+...75
 Art. 83
 
 Disposizioni transitorie
@@ -2136,49 +2450,52 @@ ordinanza vengono portate a termine e conteggiate secondo il diritto anteriore.
 
 ordinanza vengono svolte secondo le nuove disposizioni. L’UFSPO può stipulare
 con gli organizzatori accordi per un sostegno forfettario. Questi accordi sono validi
-fino al 30 settembre 2014 al più tardi.55
+fino al 30 settembre 2014 al più tardi.76
 3 Il programma quadro d’insegnamento secondo l’articolo 53 deve essere emanato
 
 entro due anni dall’entrata in vigore della presente ordinanza. I programmi d’insegnamento dell’educazione fisica devono essere emanati entro due anni dall’entrata
 in vigore del programma quadro.
-Art. 83a56
+Art. 83a77
 
 Disposizione transitoria della modifica del 20 agosto 2014
 
 Gli accordi di cui all’articolo 83 capoverso 2 sono validi fino al 31 dicembre 2015 al
 più tardi.
-
-50
-
-51
-52
-53
-54
-55
-56
-
-[RU 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
-2002 723 all. 2 n. 2 4003, 2004 4593, 2005 257, 2006 4705 n. II 28, 2007 4297 5823 n. I
-3, 2011 5227 n. I 4.2]
-[RU 1976 1403, 1998 1822 art. 24 cpv. 1 lett. e]
-[RU 1987 1464, 1996 2243 n. I 22 3021]
-[RU 2001 2971, 2007 1469 all. 4 n. 6]
-Le mod. possono essere consultate alla RU 2012 3967.
-Vedi anche l’art 83a.
-Introdotto dal n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2841).
-
-31
-
-415.01
-Art. 83b57
-
-Sport e attività fisica
+Art. 83b78
 
 Disposizione transitoria della modifica dell’11 settembre 2015
 
 Gli accordi di cui all’articolo 83 capoverso 2 sono validi fino al 31 dicembre 2019 al
 più tardi.
-Art. 83c58
+Art. 83c79
+
+Disposizione transitoria della modifica del 3 aprile 2020
+
+Le offerte G+S di organizzatori che hanno chiuso un’offerta fra il 1° ottobre 2018 e
+il 30 settembre 2021 sono autorizzate fino al 31 dicembre 2023 anche se gli organizzatori non sono registrati ai sensi dell’articolo 10a.
+
+73
+74
+75
+76
+77
+78
+79
+
+[RU 1987 1464, 1996 2243 n. I 22 3021]
+[RU 2001 2971, 2007 1469 all. 4 n. 6]
+Le mod. possono essere consultate alla RU 2012 3967.
+Vedi anche l’art 83a.
+Introdotto dal n. I dell’O del 20 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2841).
+Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (RU 2015 3701).
+Introdotto dal n. I dell’O del 3 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1513).
+
+35
+
+415.01
+Art. 83d80
+
+Sport e attività fisica
 
 Disposizione transitoria della modifica del 20 maggio 2020
 
@@ -2190,12 +2507,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-57
-58
+80
 
-32
+36
 
-Introdotto dal n. I dell’O dell’11 set. 2015, in vigore dal 1° dic. 2015 (RU 2015 3701).
 Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° giu. 2020 al 31 dic. 2021
 (RU 2020 1757).
 
@@ -2226,7 +2541,7 @@ c. Altre sostanze ad azione anabolizzante
 Clenbuterolo, modulatori selettivi del recettore degli androgeni (SARMs), tibolone,
 zeranolo, zilpaterolo.
 
-33
+37
 
 415.01
 
@@ -2270,7 +2585,7 @@ Clomifene, ciclofenil, fulvestrant
 11. Inibitori della miostatina
 Stamulumab
 
-34
+38
 
 O sulla promozione dello sport
 
@@ -2298,10 +2613,10 @@ validità di un campione prelevato durante un controllo antidoping.
 Trasferimento di acidi nucleici o sequenze di acido nucleico e/o utilizzo di cellule
 normali o geneticamente modificate.
 
-35
+39
 
 415.01
 
-36
+40
 
 Sport e attività fisica
