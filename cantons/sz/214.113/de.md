@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "214.113"
 title: "Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/86298/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/206628/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17554"
 format: "pdf-layout"
 ---
@@ -39,9 +39,9 @@ beschliesst:
 
 # II. Organisation
 
-###### § 3 Katasterführende Stelle
+###### § 3[^7] Katasterführende Stelle
 
-<sup>1</sup> Das Amt für Vermessung und Geoinformation (AVG) ist die für die Führung des Katasters verantwortliche Stelle.
+<sup>1</sup> Das Amt für Geoinformation (AGI) ist die für die Führung des Katasters verantwortliche Stelle.
 
 <sup>2</sup> Zu seinen Aufgaben gehören insbesondere:
 
@@ -107,12 +107,13 @@ Der Kataster ist bis 31. Dezember 2019 einzuführen.
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Oktober 2017 in Kraft.[^7]
+<sup>2</sup> Sie tritt am 1. Oktober 2017 in Kraft.[^8]
 
-[^1]: GS 25-6.
+[^1]: GS 25-6 mit Änderungen vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7e).
 [^2]: SR 510.62.
 [^3]: SR 510.622.4.
 [^4]: SRSZ 214.110.
 [^5]: SR 510.620.
 [^6]: SRSZ 214.111.
-[^7]: Abl 2017 2089.
+[^7]: Abs. 1 in der Fassung vom 3. Juni 2020.
+[^8]: Abl 2017 2089; Änderungen vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) in Kraft getreten.
