@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/85685/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/206627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf-layout"
 ---
@@ -401,7 +401,7 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 
 <sup>1</sup> Die Baugesuchszentrale weist Baugesuche ausserhalb der Bauzonen zur raumplanerischen Beurteilung den zuständigen Ämtern gemäss Anhang dieser Verordnung zu.
 
-<sup>2</sup> Das Amt für Landwirtschaft ist zuständig für landwirtschaftliche Bauvorhaben und das Amt für Wasserbau für Bauvorhaben in und an fliessenden Gewässern.
+<sup>2</sup> Das Amt für Landwirtschaft ist für landwirtschaftliche Bauvorhaben und das Amt für Gewässer für Bauvorhaben in und an fliessenden Gewässern zuständig.
 
 <sup>3</sup> Das Amt für Raumentwicklung ist zuständig für alle übrigen Bauvorhaben.
 
@@ -415,15 +415,15 @@ Die Zeit für die Ergänzung von Baugesuchsunterlagen und für Fristerstreckunge
 
 <sup>2</sup> Über die Zustimmung wird mit der kantonalen Baubewilligung entschieden.
 
-<sup>3</sup> Zu Ausnahmen vom Waldabstand nimmt das Amt für Wald und Naturgefahren, zu den übrigen Ausnahmen das Amt für Raumentwicklung Stellung.
+<sup>3</sup> Zu Ausnahmen vom Waldabstand nimmt das Amt für Wald und Natur, zu den übrigen Ausnahmen das Amt für Raumentwicklung Stellung.
 
 ###### § 48[^40] Ausnahmen nach dem Natur- und Heimatschutzgesetz
 
-<sup>1</sup> Der Bezirksrat ist zuständige Bewilligungsbehörde für die Beseitigung von Ufervegetation an fliessenden Gewässern.
+<sup>1</sup> Das Amt für Gewässer ist zuständige Bewilligungsbehörde für die Beseitigung von Ufervegetation an Gewässern.
 
-<sup>2</sup> Die Baugesuchszentrale stellt das Gesuch dem Bezirksrat zu, der seinen Entscheid der Baugesuchszentrale zur Eröffnung an die Parteien zustellt.
+<sup>2</sup> Es ist überdies zuständig für die Beurteilung von Eingriffen in aquatische Lebensräume nach Art. 18 Abs. 1ter des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.[^41]
 
-<sup>3</sup> Im Übrigen beurteilt das Amt für Natur, Jagd und Fischerei Gesuche nach Art. 22 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.[^41]
+<sup>3</sup> Im Übrigen beurteilt das Amt für Wald und Natur Gesuche nach Art. 22 NHG.
 
 ## D. Bauabnahme[^42]
 
@@ -452,7 +452,7 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 51[^48] Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.[^49]
+<sup>1</sup> Diese Verordnung tritt am Januar 1998 in Kraft.[^49]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
@@ -462,69 +462,61 @@ Die beim Inkrafttreten dieser Änderung hängigen kantonalen Nutzungsplanverfahr
 
 # Anhang[^50]
 
-Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft (AFL), Amt für Raumentwicklung (ARE) und Amt für Wasserbau
+Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft (AFL), Amt für Raumentwicklung (ARE) und Amt für Gewässer
 
-AFL ARE
+AFL ARE Wohnhaus
 
-| Wohnhaus |  |
+- – Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder x Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB[^51]
+- – Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder x Rebbau) mit tieferem Arbeitsaufkommen
+
+| – Land verpachtet | x |
 |---|---|
-| - Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- | x |
 
-| oder Rebbau) mit Arbeitsaufkommen gemäss Art. 7 BGBB[^51] |  |
-|---|---|
-| - Landwirtschaftsbetrieb (inklusive Gemüse-, Garten-, Obst- oder Rebbau) mit tieferem Arbeitsaufkommen | x |
-| - Land verpachtet | x |
+Stall
 
-| Stall |  |
-|---|---|
-| - Neubau, Anbau oder Umbau von Stallgebäuden | x |
+- – Neubau, Anbau oder Umbau von Stallgebäuden (inklusive Kleintierx ställe)
 
-(inklusive Kleintierställe)
+Zweckänderung
 
-| Zweckänderung |  |  |
-|---|---|---|
-| - Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher | x |  |
-| Nutzung (Wohnraum, Tierhaltung usw.) |  |  |
-| - Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher Nutzung (innere Aufstockung) | x |  |
-| - Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlicher Nutzung |  | x |
-|  | AFL ARE |  |
+- – Nichtlandwirtschaftliche Gebäude zu landwirtschaftlicher Nutzung x (Wohnraum, Tierhaltung usw.)
+- – Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher x Nutzung (innere Aufstockung)
+- – Landwirtschaftliche Gebäude zu vollständig nichtlandwirtschaftlix cher Nutzung
+
 | Weitere Bauten |  |  |
-| - Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung) | x |  |
-| - Alpgebäude (nichtlandwirtschaftliche Nutzung) |  | x |
-| - Remise/Garage (zu Landwirtschaftsbetrieb) | x |  |
-| - Futtersilo | x |  |
-| - Jauchegrube | x |  |
-| - Neue Bauten für innere Aufstockungen (Maststall, Fischzucht) | x |  |
-| - Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser, |  | x |
-| Gewerbebauten usw.) |  |  |
-| - Bauten und Anlagen im Waldareal |  | x |
-
-| Anlagen |  |
-|---|---|
-| - Güterwege, Alpwege, Bewirtschaftungswege (landwirtschaftlich bedingt) | x |
-| - Erschliessungsstrassen für Bauzonen, Militär, | x |
-
-| Gewerbebetriebe und nichtlandwirtschaftliche Wohnbauten |  |  |
 |---|---|---|
-| - Bodenveränderungen (eindeutig nichtlandwirtschaftlich) |  | x |
-| - Bodenveränderungen (übrige) | x |  |
-| - Panzersperren beseitigen:  landwirtschaftliche Nutzung | x |  |
-|  nichtlandwirtschaftliche Nutzung (Lagerplatz usw.) |  | x |
+| – Alpgebäude (landwirtschaftliche Nutzung/innere Aufstockung) | x |  |
+| – Alpgebäude (nichtlandwirtschaftliche Nutzung) |  | x |
+| – Remise/Garage (zu Landwirtschaftsbetrieb) | x |  |
+| – Futtersilo | x |  |
+| – Jauchegrube | x |  |
+| – Neue Bauten für innere Aufstockungen (Maststall, Fischzucht) | x |  |
+
+- – Nichtlandwirtschaftliche Bauten (Wohn- und Ferienhäuser, Gewerx bebauten usw.)
+
+| – Bauten und Anlagen im Waldareal | x |
+|---|---|
+
+Anlagen
+
+- – Güterwege, Alpwege, Bewirtschaftungswege (landwirtschaftlich bex dingt)
+- – Erschliessungsstrassen für Bauzonen, Militär, Gewerbebetriebe und x nichtlandwirtschaftliche Wohnbauten
+
+| – Bodenveränderungen (eindeutig nichtlandwirtschaftlich) |  | x |
+|---|---|---|
+|  | AFL ARE |  |
+| – Bodenveränderungen (übrige) | x |  |
+| – Panzersperren beseitigen: · landwirtschaftliche Nutzung | x |  |
+| · nichtlandwirtschaftliche Nutzung (Lagerplatz usw.) |  | x |
 
 Vorabklärungen
 
-- - Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen
+- – Im Rahmen der Vorabklärung gilt es, durch gezielte Fragen (Landflächen, Tierhaltung, Beruf usw.) festzustellen, ob es sich um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt. Der Gesuchsteller kann somit eindeutig der zuständigen Amtsstelle zugewiesen werden, damit eine effiziente Beratung erfolgen kann.
 
-(Landflächen, Tierhaltung, Beruf usw.) festzustellen, ob es sich um ein landwirtschaftliches oder nichtlandwirtschaftliches Bauvorhaben handelt. Der Gesuchsteller kann somit eindeutig der zuständigen Amtsstelle zugewiesen werden, damit eine effiziente Beratung erfolgen kann.
+Amt für Eingriffe in Gewässer Gewässer
 
-Eingriffe in Gewässer Amt für Wasserbau
+- – Alle technischen Eingriffe in fliessende Gewässer (Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/x Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
 
-| - Alle technischen Eingriffe in fliessende Gewässer | x |
-|---|---|
-
-(Gewässerverbauungen, Renaturieren von Bächen usw.); Anlagen in und an Bächen/Flüssen; Unterirdische Anlagen in Seen für Wasserentnahmen (Wärmepumpen); Anlagen zur Grundwasserentnahme.
-
-[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August 2010 (GS 22-113) und vom 21. Dezember 2011 (GS 23-24).
+[^1]: GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS 20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31. August 2010 (GS 22-113), vom 21. Dezember 2011 (GS 23-24), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7i) und vom 23. Juni 2020 (Wasserverordnung, GS 26-10a).
 [^2]: Ingress in der Fassung vom 18. Juni 2008.
 [^3]: SRSZ 400.100.
 [^4]: SR 700.
@@ -561,10 +553,10 @@ Eingriffe in Gewässer Amt für Wasserbau
 [^35]: Neu eingefügt am 18. Juni 2008.
 [^36]: Fassung vom 18. Juni 2008.
 [^37]: Neu eingefügt am 18. Juni 2008.
-[^38]: Fassung vom 18. Juni 2008.
-[^39]: Fassung vom 18. Juni 2008.
-[^40]: Fassung vom 18. Juni 2008.
-[^41]: Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+[^38]: Abs. 1 und 3 in der Fassung vom 18. Juni 2008; Abs. 2 in der Fassung vom 3. Juni 2020.
+[^39]: Abs. 1 und 2 in der Fassung vom 18. Juni 2008; Abs. 3 in der Fassung vom 3. Juni 2020.
+[^40]: Fassung vom 23. Juni 2020.
+[^41]: SR 451.
 [^42]: Neu eingefügt am 31. August 2010.
 [^43]: Neu eingefügt am 31. August 2010. Abs. 3 in der Fassung vom 21. Dezember 2011.
 [^44]: Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
@@ -572,6 +564,6 @@ Eingriffe in Gewässer Amt für Wasserbau
 [^46]: GS 16-161.
 [^47]: GS 17-72, 788, 18-124, 256.
 [^48]: Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
-[^49]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034) und vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739) in Kraft getreten.
-[^50]: Fassung vom 18. Juni 2008.
+[^49]: Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034), vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 23. Juni 2020 am 1. Juli 2020 (Abl 2020 1606) in Kraft getreten.
+[^50]: Fassung vom 3. Juni 2020.
 [^51]: Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
