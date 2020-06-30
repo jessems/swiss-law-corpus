@@ -5,886 +5,361 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/251"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle dogane (OD-DFF)"
 short: "OD-DFF"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-251-20190101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/251/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2007-251-20200701-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza del DFF
-sulle dogane
-
 631.011
+
+Ordinanza del DFF<br>sulle dogane
 
 (OD-DFF)
-del 4 aprile 2007 (Stato 1° gennaio 2019)
+
+del 4 aprile 2007 (Stato 1° luglio 2020)
 
 Il Dipartimento federale delle finanze (DFF),
-visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2,
-74 capoverso 4 e 97 capoverso 3 della legge del 18 marzo 20051 sulle dogane (LD);
-visti gli articoli 66 capoverso 3, 68 capoverso 3, 119 capoverso 2, 187,
-188 capoverso 2, 218 e 221 capoverso 3 dell’ordinanza del 1° novembre 20062
-sulle dogane (OD);
-visti gli articoli 20 capoverso 2 e 20a dell’ordinanza dell’11 dicembre 20003
-sull’organizzazione del Dipartimento federale delle finanze (Org-DFF),
+
+visti gli articoli 3 capoverso 5, 8 capoverso 1 lettera b, 73 capoverso 2, <br>74 capoverso 4 e 97 capoverso 3 della legge del 18 marzo 2005[^1] sulle dogane (LD); <br>visti gli articoli 66 capoverso 3, 68 capoverso 3, 119 capoverso 2, 187, <br>188 capoverso 2, 218 e 221 capoverso 3 dell’ordinanza del 1° novembre 2006[^2] <br>sulle dogane (OD); <br>visti gli articoli 20 capoverso 2 e 20*a* dell’ordinanza dell’11 dicembre 2000[^3] sull’organizzazione del Dipartimento federale delle finanze (Org-DFF),
+
 ordina:
 
-Sezione 1: Invii regalo
+# Sezione 1: Invii regalo
+
 (art. 8 cpv. 1 lett. b LD)
 
-Art. 1
-1 Gli invii regalo sino a un valore di 100 franchi spediti da privati domiciliati in
+###### Art. 1
 
-territorio doganale estero a privati domiciliati in territorio doganale svizzero sono
-esenti da dazio.
-2 Il limite di franchigia di cui al capoverso 1 non si applica a:
+<sup>1</sup> Gli invii regalo sino a un valore di 100 franchi spediti da privati domiciliati in territorio doganale estero a privati domiciliati in territorio doganale svizzero sono esenti da dazio.
 
-a.4 i tabacchi manufatti;
-b.
+<sup>2</sup>
 
-le bevande alcoliche.
+Il limite di franchigia di cui al capoverso 1 non si applica a:
 
-RU 2007 1617
-1
-RS 631.0
-2
-RS 631.01
-3
-[RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
-5363 all. n. 2. RU 2010 635 art. 28]. Vedi ora l’O del 17 feb. 2010 (RS 172.215.1).
-4
-Nuovo testo giusta il n. I dell’O del DFF del 2 apr. 2014, in vigore dal 1° lug. 2014
-(RU 2014 983).
+- a.[^4] i tabacchi manufatti;
+- b. le bevande alcoliche.
 
-1
+# Sezione 2: Traffico turistico
 
-631.011
+###### Art. 2[^5]
 
-Ordinamento generale delle dogane
+###### Art. 3 ...[^6] (art. 16 LD; art. 68 cpv. 3 OD)
 
-Sezione 2: Traffico turistico
-Art. 25
-Art. 3
+<sup>1</sup> Per le merci del traffico turistico soggette a dazio fanno stato le aliquote forfetarie secondo l’allegato 1.
 
-...6
-(art. 16 LD; art. 68 cpv. 3 OD)
+<sup>2</sup> Le aliquote forfetarie comprendono i tributi doganali, le imposte sulla birra, sul tabacco e sugli oli minerali nonché la tassa di monopolio.
 
-1 Per le merci del traffico turistico soggette a dazio fanno stato le aliquote forfetarie
-secondo l’allegato 1.
-2 Le aliquote forfetarie comprendono i tributi doganali, le imposte sulla birra, sul
+<sup>3</sup> Le aliquote forfetarie non comprendono l’imposta sul valore aggiunto nonché tutte le altre imposte e tasse.
 
-tabacco e sugli oli minerali nonché la tassa di monopolio.
-3 Le aliquote forfetarie non comprendono l’imposta sul valore aggiunto nonché tutte
+# Sezione 3: Passaggio transfrontaliero di animali per il pascolo
 
-le altre imposte e tasse.
-
-Sezione 3: Passaggio transfrontaliero di animali per il pascolo
-Art. 4
-
-Definizioni
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
+###### Art. 4 Definizioni (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
 Nell’ambito del passaggio transfrontaliero di animali per il pascolo s’intendono per:
-a.
 
-animali: animali delle specie equina, bovina, ovina, caprina e suina;
+- a. *animali:* animali delle specie equina, bovina, ovina, caprina e suina;
+- b. *animali svizzeri:* animali stazionati abitualmente in territorio doganale svizzero;
+- c. *animali esteri:* animali stazionati abitualmente in territorio doganale estero;
+- d. *pascolo transfrontaliero:* permanenza al pascolo per oltre un giorno di animali svizzeri in territorio doganale estero o di animali esteri in territorio doganale svizzero;
+- e. *paese di provenienza:* paese nel quale gli animali sono abitualmente stazionati.
 
-b.
-
-animali svizzeri: animali stazionati abitualmente in territorio doganale svizzero;
-
-c.
-
-animali esteri: animali stazionati abitualmente in territorio doganale estero;
-
-d.
-
-pascolo transfrontaliero: permanenza al pascolo per oltre un giorno di animali svizzeri in territorio doganale estero o di animali esteri in territorio doganale svizzero;
-
-e.
-
-paese di provenienza: paese nel quale gli animali sono abitualmente stazionati.
-
-Art. 5
-
-Persona soggetta all’obbligo di dichiarazione
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
+###### Art. 5 Persona soggetta all’obbligo di dichiarazione (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
 La persona soggetta all’obbligo di dichiarazione è il detentore degli animali.
-Art. 6
 
-Competenza
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
+###### Art. 6 Competenza (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-La Direzione generale delle dogane designa gli uffici doganali competenti per
-l’imposizione del passaggio transfrontaliero di animali per il pascolo.
-5
-6
+La Direzione generale delle dogane designa gli uffici doganali competenti per l’imposizione del passaggio transfrontaliero di animali per il pascolo.
 
-2
+###### Art. 7 Annuncio del passaggio transfrontaliero di animali per il pascolo (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-Abrogato dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014
-(RU 2014 983).
-Abrogata dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014
-(RU 2014 983).
+<sup>1</sup> Il detentore degli animali deve annunciare all’ufficio doganale l’arrivo di una mandria con due giorni di anticipo.
 
-Dogane. O del DFF
+<sup>2</sup> L’ufficio doganale decide l’orario e il luogo dell’imposizione.
 
-Art. 7
+###### Art. 8 Condizioni per il passaggio transfrontaliero di animali per il pascolo (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-631.011
+<sup>1</sup> Il detentore deve comprovare di disporre dei pascoli o delle provviste di foraggio necessari per la specie e il numero di animali.
 
-Annuncio del passaggio transfrontaliero di animali per il pascolo
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
+<sup>2</sup> Prima di un passaggio transfrontaliero per il pascolo gli animali devono essere rimasti almeno un mese nel loro paese di provenienza.
 
-1 Il detentore degli animali deve annunciare all’ufficio doganale l’arrivo di una
+###### Art. 9 Elenco degli animali e lista degli attrezzi (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-mandria con due giorni di anticipo.
-2 L’ufficio doganale decide l’orario e il luogo dell’imposizione.
+<sup>1</sup> Alla dichiarazione doganale vanno allegati un elenco degli animali e una lista degli attrezzi.
 
-Art. 8
+<sup>2</sup>
 
-Condizioni per il passaggio transfrontaliero di animali per il pascolo
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
+L’elenco degli animali deve contenere i seguenti dati:
 
-1 Il detentore deve comprovare di disporre dei pascoli o delle provviste di foraggio
+- a. numero, specie, razza, sesso, età, luogo di provenienza e caratteristiche per l’identificazione degli animali;
+- b. numero degli animali gravidi, menzionando la data presumibile del parto;
+- c. numero degli animali da reddito, sempreché il latte o i latticini vengano importati in territorio doganale svizzero;
+- d. luogo del passaggio transfrontaliero degli animali per il pascolo;
+- e. nome e indirizzo del proprietario degli animali.
 
-necessari per la specie e il numero di animali.
-2 Prima di un passaggio transfrontaliero per il pascolo gli animali devono essere
+<sup>3</sup> Nella lista degli attrezzi devono figurare in modo particolareggiato quali beni servano alla gestione e quali appartengano all’economia domestica del detentore degli animali.
 
-rimasti almeno un mese nel loro paese di provenienza.
-Art. 9
+###### Art. 10 Registro del bestiame (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-Elenco degli animali e lista degli attrezzi
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
+<sup>1</sup> Durante il pascolo transfrontaliero il detentore degli animali deve tenere un registro del bestiame. Tutte le variazioni del numero degli animali, segnatamente le nascite, i decessi o le vendite, vanno iscritte indicandone la data.
 
-1 Alla dichiarazione doganale vanno allegati un elenco degli animali e una lista degli
+<sup>2</sup> Al momento del ritorno degli animali nel paese di provenienza il detentore deve presentare il registro all’ufficio doganale.
 
-attrezzi.
-2 L’elenco degli animali deve contenere i seguenti dati:
+###### Art. 11 Animali nati (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-a.
+<sup>1</sup> Gli animali nati in territorio doganale svizzero devono essere esportati nel paese di provenienza al più tardi con la mandria. Essi vanno dichiarati nel regime d’esportazione.
 
-numero, specie, razza, sesso, età, luogo di provenienza e caratteristiche per
-l’identificazione degli animali;
+<sup>2</sup> Gli animali nati in territorio doganale estero devono essere dichiarati nel regime di immissione in libera pratica. Essi sono ammessi in franchigia di dazio se sono annotati nel registro del bestiame e se sono importati in territorio doganale svizzero al più tardi con la mandria.
 
-b.
+###### Art. 12 Latte e latticini (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-numero degli animali gravidi, menzionando la data presumibile del parto;
+<sup>1</sup> Il latte e i latticini degli animali da reddito menzionati nell’elenco degli animali secondo l’articolo 9 capoverso 2 sono esenti da dazio.
 
-c.
+<sup>2</sup> I latticini di animali svizzeri devono essere importati in territorio doganale svizzero entro un mese dalla reimportazione degli animali.
 
-numero degli animali da reddito, sempreché il latte o i latticini vengano importati in territorio doganale svizzero;
+<sup>3</sup> Il latte e i latticini di animali esteri devono essere notificati all’ufficio doganale solamente se sono esportati dal territorio doganale svizzero.
 
-d.
+###### Art. 13 Animali morti (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-luogo del passaggio transfrontaliero degli animali per il pascolo;
+<sup>1</sup> La carne fresca e le pelli gregge di animali svizzeri periti o abbattuti d’urgenza in territorio doganale estero sono esenti da dazio.
 
-e.
+<sup>2</sup> Gli animali esteri periti o abbattuti d’urgenza in territorio doganale svizzero non devono essere esportati se vengono distrutti in detto territorio. Occorre presentare all’ufficio doganale un certificato di distruzione ufficiale.
 
-nome e indirizzo del proprietario degli animali.
+###### Art. 14[^7] Controlli (art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
 
-3 Nella lista degli attrezzi devono figurare in modo particolareggiato quali beni
+L’Amministrazione federale delle dogane (AFD) è abilitata a verificare il registro del bestiame durante il pascolo transfrontaliero.
 
-servano alla gestione e quali appartengano all’economia domestica del detentore
-degli animali.
-Art. 10
+# Sezione 4: Obbligazione doganale
 
-Registro del bestiame
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
-
-1 Durante il pascolo transfrontaliero il detentore degli animali deve tenere un registro
-
-del bestiame. Tutte le variazioni del numero degli animali, segnatamente le nascite, i
-decessi o le vendite, vanno iscritte indicandone la data.
-2 Al momento del ritorno degli animali nel paese di provenienza il detentore deve
-
-presentare il registro all’ufficio doganale.
-
-3
-
-631.011
-Art. 11
-
-Ordinamento generale delle dogane
-
-Animali nati
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
-
-1 Gli animali nati in territorio doganale svizzero devono essere esportati nel paese di
-
-provenienza al più tardi con la mandria. Essi vanno dichiarati nel regime d’esportazione.
-2 Gli animali nati in territorio doganale estero devono essere dichiarati nel regime di
-
-immissione in libera pratica. Essi sono ammessi in franchigia di dazio se sono annotati nel registro del bestiame e se sono importati in territorio doganale svizzero al più
-tardi con la mandria.
-Art. 12
-
-Latte e latticini
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
-
-1 Il latte e i latticini degli animali da reddito menzionati nell’elenco degli animali
-
-secondo l’articolo 9 capoverso 2 sono esenti da dazio.
-2 I latticini di animali svizzeri devono essere importati in territorio doganale svizzero
-
-entro un mese dalla reimportazione degli animali.
-3 Il latte e i latticini di animali esteri devono essere notificati all’ufficio doganale
-
-solamente se sono esportati dal territorio doganale svizzero.
-Art. 13
-
-Animali morti
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
-
-1 La carne fresca e le pelli gregge di animali svizzeri periti o abbattuti d’urgenza in
-
-territorio doganale estero sono esenti da dazio.
-2 Gli animali esteri periti o abbattuti d’urgenza in territorio doganale svizzero non
-
-devono essere esportati se vengono distrutti in detto territorio. Occorre presentare
-all’ufficio doganale un certificato di distruzione ufficiale.
-Art. 147
-
-Controlli
-(art. 43 cpv. 1 lett. a LD; art. 119 cpv. 2 OD)
-
-L’Amministrazione federale delle dogane (AFD) è abilitata a verificare il registro
-del bestiame durante il pascolo transfrontaliero.
-
-Sezione 4: Obbligazione doganale
-Art. 158
-
-Modalità di pagamento
-(art. 73 cpv. 2 LD)
+###### Art. 15[^8] Modalità di pagamento (art. 73 cpv. 2 LD)
 
 L’obbligazione doganale può essere pagata come segue:
-7
-8
 
-4
+- a. nell’ambito della procedura accentrata di conteggio dell’AFD (PCD): non in contanti mediante fattura;
+- b. in contanti e in franchi svizzeri;
+- c. in contanti e nelle valute estere accettate dall’AFD al tasso di cambio fissato da quest’ultima;
+- d. mediante carta di debito o credito accettata dall’AFD;
+- e. mediante assegni accettati dall’AFD.
 
-Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 3681).
-Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 3681).
+###### Art. 16 Agevolazioni di pagamento (art. 73 cpv. 2 LD)
 
-Dogane. O del DFF
+<sup>1</sup> Nell’ambito della PCD il termine di pagamento è di 60 giorni al massimo, a condizione che venga effettuato un deposito in contanti.
 
-631.011
+<sup>2</sup> L’AFD[^9] può, su richiesta, autorizzare pagamenti rateali se, a causa della situazione del debitore, il pagamento dell’intera obbligazione doganale comporterebbe per esso notevoli difficoltà economiche o sociali.
 
-a.
+###### Art. 17[^10] Interesse di mora e rimunerativo (art. 74 cpv. 2 e 4 LD; art. 187 cpv. 1 e 188 cpv. 2 OD)
 
-nell’ambito della procedura accentrata di conteggio dell’AFD (PCD): non in
-contanti mediante fattura;
+L’importo dell’interesse di mora e di quello rimunerativo nonché la deroga all’obbligo di pagamento dell’interesse sono disciplinati nell’ordinanza del DFF dell’11 dicembre 2009[^11] concernente l’interesse moratorio e rimuneratorio.
 
-b.
+# Sezione 5: Realizzazione del pegno doganale e vendita di titoli
 
-in contanti e in franchi svizzeri;
+###### Art. 18[^12]
 
-c.
+###### Art. 19 Avviso d’incanto (art. 87 cpv. 3 LD; art. 221d OD)[^13]
 
-in contanti e nelle valute estere accettate dall’AFD al tasso di cambio fissato
-da quest’ultima;
+<sup>1</sup> L’AFD annuncia l’incanto di un pegno doganale con bando pubblico.
 
-d.
+<sup>2</sup>
 
-mediante carta di debito o credito accettata dall’AFD;
+Essa informa le seguenti persone per lettera raccomandata in merito alla realizzazione, sempre che esse risultino note all’AFD e siano domiciliate o abbiano un recapito in Svizzera:[^14]
 
-e.
+- a. il debitore doganale o il fideiussore;
+- b. il proprietario del pegno doganale;
+- c. le persone che possiedono o custodiscono la merce o la cosa.
 
-mediante assegni accettati dall’AFD.
+###### Art. 20 Condizioni dell’incanto (art. 87 cpv. 3 LD; art. 221d OD)[^15]
 
-Art. 16
+<sup>1</sup>
 
-Agevolazioni di pagamento
-(art. 73 cpv. 2 LD)
+Prima di procedere all’incanto, l’AFD stabilisce le condizioni dello stesso. Esse comprendono:
 
-1 Nell’ambito della PCD il termine di pagamento è di 60 giorni al massimo, a condi-
+- a. il modo di chiamata delle merci all’asta (isolatamente o a lotti);
+- b. il prezzo minimo di aggiudicazione;
+- c. il modo di pagamento; e
+- d. l’indicazione che l’incanto ha luogo senza garanzia (art. 234 cpv. 3 del Codice delle obbligazioni, CO[^16]).
 
-zione che venga effettuato un deposito in contanti.
-2 L’AFD9 può, su richiesta, autorizzare pagamenti rateali se, a causa della situazione
-del debitore, il pagamento dell’intera obbligazione doganale comporterebbe per esso
-notevoli difficoltà economiche o sociali.
+<sup>2</sup> L’AFD stabilisce il prezzo minimo di aggiudicazione in modo tale che corrisponda all’importo del credito garantito dal pegno doganale.
 
-Art. 1710
+###### Art. 21 Modo di procedere (art. 87 cpv. 3 LD; art. 221d OD)[^17]
 
-Interesse di mora e rimunerativo
-(art. 74 cpv. 2 e 4 LD; art. 187 cpv. 1 e 188 cpv. 2 OD)
+<sup>1</sup> Gli uffici d’esecuzione oppure le autorità o le organizzazioni competenti secondo il diritto cantonale sono responsabili dello svolgimento delle vendite all’incanto.
 
-L’importo dell’interesse di mora e di quello rimunerativo nonché la deroga
-all’obbligo di pagamento dell’interesse sono disciplinati nell’ordinanza del DFF
-dell’11 dicembre 200911 concernente l’interesse moratorio e rimuneratorio.
+<sup>2</sup> L’incanto può avvenire al più presto dieci giorni dopo l’avviso.
 
-Sezione 5: Realizzazione del pegno doganale e vendita di titoli
-Art. 1812
-Art. 19
+<sup>3</sup> L’ufficio competente per l’incanto aggiudica la merce o la cosa in vendita al maggior offerente, qualora l’offerta raggiunga il prezzo minimo di aggiudicazione. D’intesa con l’AFD, esso può consentire la delibera anche ad un prezzo inferiore se dalle circostanze si può inferire l’improbabilità che un secondo incanto dia miglior risultato.
 
-Avviso d’incanto
-(art. 87 cpv. 3 LD; art. 221d OD)13
+<sup>4</sup> Detto ufficio deve redigere un verbale dell’incanto e trasmetterne una copia all’AFD.
 
-1 L’AFD annuncia l’incanto di un pegno doganale con bando pubblico.
+<sup>5</sup> L’incanto può essere impugnato conformemente all’articolo 230 CO[^18].
 
-9
-10
-11
-12
-13
+###### Art. 22 Pagamento del prezzo della delibera (art. 87 cpv. 3 LD; art. 221d OD)[^19]
 
-Nuova espr. giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 3681). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
-RS 641.207.1
-Abrogato dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012
-(RU 2012 3845).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
+<sup>1</sup> La persona alla quale è fatta la delibera è vincolata dalla propria offerta (art. 231 CO[^20]).
 
-5
+<sup>2</sup> La merce o la cosa aggiudicata non è consegnata se non dopo il pagamento o la prestazione d’una garanzia. La conservazione avviene per conto e a rischio del deliberatario.
 
-631.011
+<sup>3</sup> Se il deliberatario non osserva i propri impegni, l’AFD può sia rescindere il contratto di vendita sia esigere il prezzo ricorrendo alla garanzia in sue mani.
 
-Ordinamento generale delle dogane
+###### Art. 23 Secondo incanto (art. 87 cpv. 3 LD; art. 221d OD)[^21]
 
-2 Essa informa le seguenti persone per lettera raccomandata in merito alla realizza-
+<sup>1</sup> Se non vi fu aggiudicazione o se il contratto di vendita fu rescisso, viene ordinato un secondo incanto.
 
-zione, sempre che esse risultino note all’AFD e siano domiciliate o abbiano un
-recapito in Svizzera:14
-a.
+<sup>2</sup> In questo secondo incanto non viene fissato un prezzo minimo di aggiudicazione.
 
-il debitore doganale o il fideiussore;
+<sup>3</sup> Le disposizioni degli articoli 19–22 si applicano per analogia.
 
-b.
+<sup>4</sup> Se il pegno doganale rimane invenduto anche dopo il secondo incanto, si procede a una vendita a trattativa privata.
 
-il proprietario del pegno doganale;
+###### Art. 24 e 25[^22]
 
-c.
+###### Art. 26 Vendita di titoli (art. 87 cpv. 3 LD; art. 221d OD)[^23]
 
-le persone che possiedono o custodiscono la merce o la cosa.
+<sup>1</sup> Prima di procedere alla vendita dei titoli depositati, l’AFD fissa un termine per il pagamento del debito doganale.
 
-Art. 20
+<sup>2</sup>
 
-Condizioni dell’incanto
-(art. 87 cpv. 3 LD; art. 221d OD)15
+La vendita di titoli è ammessa soltanto se:
 
-1 Prima di procedere all’incanto, l’AFD stabilisce le condizioni dello stesso. Esse
+- a. vi è una decisione dell’AFD passata in giudicato; e
+- b. il termine fissato per il pagamento del debito doganale secondo l’articolo 196 OD è scaduto inutilizzato.
 
-comprendono:
-a.
+<sup>3</sup> La vendita di titoli viene effettuata dalla Banca nazionale svizzera su ordine dell’AFD.
 
-il modo di chiamata delle merci all’asta (isolatamente o a lotti);
+<sup>4</sup> Per il rimanente si applica per analogia l’articolo 25.
 
-b.
+# Sezione 6: Amministrazione federale delle dogane[^24]
 
-il prezzo minimo di aggiudicazione;
+###### Art. 27 Funzioni e gradi nel Corpo delle guardie di confine (art. 91 cpv. 1 LD; art. 2<sup>21</sup> e cpv. 2 OD)[^25]
 
-c.
+<sup>1</sup> Le funzioni dei membri del Corpo delle guardie di confine e i gradi ad esse assegnati figurano nell’allegato 2.
 
-il modo di pagamento; e
+<sup>2</sup> Se a una funzione sono assegnati più gradi, il capo del Corpo delle guardie di confine stabilisce il grado nel singolo caso.
 
-d.
+<sup>3</sup> In caso di passaggio a una funzione assegnata a un grado inferiore il capo del Corpo delle guardie di confine decide se il grado attuale può essere mantenuto.
 
-l’indicazione che l’incanto ha luogo senza garanzia (art. 234 cpv. 3 del Codice delle obbligazioni, CO16).
+<sup>4</sup> Il capo del Corpo delle guardie di confine può assegnare temporaneamente un grado superiore ai membri del Corpo delle guardie di confine che, nell’esercizio della loro funzione, espletano compiti particolarmente impegnativi.[^26]
 
-2 L’AFD stabilisce il prezzo minimo di aggiudicazione in modo tale che corrisponda
+###### Art. 28[^27]
 
-all’importo del credito garantito dal pegno doganale.
-Art. 21
+###### Art. 29[^28] Circondari doganali e regioni guardie di confine (art. 91 cpv. 1 e 2 LD; art. 221e cpv. 2 OD)
 
-Modo di procedere
-(art. 87 cpv. 3 LD; art. 221d OD)17
+<sup>1</sup>
 
-1 Gli uffici d’esecuzione oppure le autorità o le organizzazioni competenti secondo il
+Il territorio svizzero è suddiviso nei seguenti sei circondari doganali:
 
-diritto cantonale sono responsabili dello svolgimento delle vendite all’incanto.
-2 L’incanto può avvenire al più presto dieci giorni dopo l’avviso.
-3 L’ufficio competente per l’incanto aggiudica la merce o la cosa in vendita al mag-
+- a. Nord: i Cantoni di Basilea Città, Basilea Campagna e Argovia;
+- b. Nord-Est: i Cantoni di Zurigo, Lucerna, Svitto, Obvaldo, Nidvaldo, Glarona, Zugo, Sciaffusa e Turgovia;
+- c. Est: i Cantoni di Appenzello Esterno, Appenzello Interno, San Gallo e Grigioni;
+- d. Sud: i Cantoni di Uri e Ticino;
+- e. Ovest: i Cantoni di Vaud, Vallese e Ginevra;
+- f. Centro: i Cantoni di Berna, Friburgo, Soletta, Neuchâtel e Giura.
 
-gior offerente, qualora l’offerta raggiunga il prezzo minimo di aggiudicazione.
-D’intesa con l’AFD, esso può consentire la delibera anche ad un prezzo inferiore se
-dalle circostanze si può inferire l’improbabilità che un secondo incanto dia miglior
-risultato.
-4 Detto
+<sup>2</sup> Il territorio svizzero è suddiviso in sei regioni guardie di confine. Esse corrispondono ai circondari doganali di cui al capoverso 1.
 
-ufficio deve redigere un verbale dell’incanto e trasmetterne una copia
-all’AFD.
+###### Art. 29a[^29]
 
-5 L’incanto può essere impugnato conformemente all’articolo 230 CO18.
+# Sezione 7: Disposizioni finali
 
-14
-15
-16
-17
-18
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012
-(RU 2012 3845).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-RS 220
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-RS 220
-
-Dogane. O del DFF
-
-Art. 22
-
-631.011
-
-Pagamento del prezzo della delibera
-(art. 87 cpv. 3 LD; art. 221d OD)19
-
-1 La persona alla quale è fatta la delibera è vincolata dalla propria offerta (art. 231
-
-CO20).
-2 La merce o la cosa aggiudicata non è consegnata se non dopo il pagamento o la
-
-prestazione d’una garanzia. La conservazione avviene per conto e a rischio del
-deliberatario.
-3 Se il deliberatario non osserva i propri impegni, l’AFD può sia rescindere il con-
-
-tratto di vendita sia esigere il prezzo ricorrendo alla garanzia in sue mani.
-Art. 23
-
-Secondo incanto
-(art. 87 cpv. 3 LD; art. 221d OD)21
-
-1 Se non vi fu aggiudicazione o se il contratto di vendita fu rescisso, viene ordinato
-
-un secondo incanto.
-2 In questo secondo incanto non viene fissato un prezzo minimo di aggiudicazione.
-3 Le disposizioni degli articoli 19–22 si applicano per analogia.
-4 Se il pegno doganale rimane invenduto anche dopo il secondo incanto, si procede a
-una vendita a trattativa privata.
-
-Art. 24 e 2522
-Art. 26
-
-Vendita di titoli
-(art. 87 cpv. 3 LD; art. 221d OD)23
-
-1 Prima di procedere alla vendita dei titoli depositati, l’AFD fissa un termine per il
-
-pagamento del debito doganale.
-2 La vendita di titoli è ammessa soltanto se:
-
-a.
-
-vi è una decisione dell’AFD passata in giudicato; e
-
-b.
-
-il termine fissato per il pagamento del debito doganale secondo l’articolo 196 OD è scaduto inutilizzato.
-
-3 La
-
-vendita di titoli viene effettuata dalla Banca nazionale svizzera su ordine
-dell’AFD.
-
-4 Per il rimanente si applica per analogia l’articolo 25.
-
-19
-20
-21
-22
-23
-
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-RS 220
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-Abrogati dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012
-(RU 2012 3845).
-Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal
-1° ago. 2012 (RU 2012 3845).
-
-7
-
-631.011
-
-Ordinamento generale delle dogane
-
-Sezione 6: Amministrazione federale delle dogane24
-Art. 27
-
-Funzioni e gradi nel Corpo delle guardie di confine
-(art. 91 cpv. 1 LD; art. 221 e cpv. 2 OD)25
-
-1 Le funzioni dei membri del Corpo delle guardie di confine e i gradi ad esse asse-
-
-gnati figurano nell’allegato 2.
-2 Se a una funzione sono assegnati più gradi, il capo del Corpo delle guardie di
-
-confine stabilisce il grado nel singolo caso.
-3 In caso di passaggio a una funzione assegnata a un grado inferiore il capo del
-
-Corpo delle guardie di confine decide se il grado attuale può essere mantenuto.
-4 Il capo del Corpo delle guardie di confine può assegnare temporaneamente un
-
-grado superiore ai membri del Corpo delle guardie di confine che, nell’esercizio
-della loro funzione, espletano compiti particolarmente impegnativi.26
-Art. 2827
-Art. 2928
-
-Circondari doganali
-(art. 91 cpv. 1 LD; art. 221e cpv. 2 OD)
-
-Il territorio della Confederazione è suddiviso nei seguenti circondari doganali:
-
-24
-25
-26
-27
-28
-
-8
-
-a.
-
-primo circondario doganale, con sede a Basilea: comprende i Cantoni di
-Berna, Lucerna, Obvaldo, Nidvaldo, Soletta, Basilea Città, Basilea Campagna e Argovia;
-
-b.
-
-secondo circondario doganale, con sede a Sciaffusa: comprende i Cantoni di
-Zurigo, Uri, Svitto, Glarona, Zugo, Sciaffusa, Appenzello Esterno, Appenzello Interno, San Gallo, Grigioni e Turgovia;
-
-c.
-
-terzo circondario doganale, con sede a Ginevra: comprende i Cantoni di Friburgo, Vaud, Vallese, Neuchâtel, Ginevra e Giura;
-
-d.
-
-quarto circondario doganale, con sede a Lugano: comprende il Cantone
-Ticino.
-
-Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017
-(RU 2016 3681).
-Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal
-1° gen. 2019 (RU 2018 4329).
-Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
-Abrogato dal n. I dell’O del DFF del 19 ott. 2016, con effetto dal 1° gen. 2017
-(RU 2016 3681).
-Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal
-1° gen. 2019 (RU 2018 4329).
-
-Dogane. O del DFF
-
-Art. 29a29
-
-631.011
-
-Regioni guardie di confine
-(art. 91 cpv. 2 LD; art. 221e cpv. 2 OD)30
-
-Il territorio della Confederazione è costituito dalle sette regioni guardie di confine
-indicate di seguito:
-a.
-
-regione guardie di confine I con sede del comando a Basilea: comprende i
-Cantoni di Berna, Lucerna, Obvaldo, Nidvaldo, Soletta, Basilea Città, Basilea Campagna e Argovia;
-
-b.
-
-regione guardie di confine II con sede del comando a Sciaffusa: comprende i
-Cantoni di Zurigo, Uri, Svitto, Zugo, Sciaffusa e Turgovia;
-
-c.
-
-regione guardie di confine III con sede del comando a Coira: comprende i
-Cantoni di Glarona, Appenzello Esterno, Appenzello Interno, San Gallo e
-Grigioni;
-
-d.31 regione guardie di confine IV con sede del comando a Bellinzona: comprende il Cantone Ticino;
-e.
-
-regione guardie di confine V con sede del comando a Losanna: comprende i
-Cantoni di Friburgo, Vaud e Vallese;
-
-f.
-
-regione guardie di confine VI con sede del comando a Ginevra-Meyrin:
-comprende il Cantone di Ginevra;
-
-g.
-
-regione guardie di confine VIII con sede del comando a Porrentruy: comprende i Cantoni di Neuchâtel e Giura.
-
-Sezione 7: Disposizioni finali
-Art. 30
-
-Diritto previgente: abrogazione
+###### Art. 30 Diritto previgente: abrogazione
 
 L’abrogazione del diritto previgente è disciplinata nell’allegato 3.
-Art. 31
 
-Entrata in vigore
+###### Art. 31 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
-29
-30
-31
+Allegato 1
 
-Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1073).
-Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal
-1° gen. 2019 (RU 2018 4329).
-Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal
-1° gen. 2019 (RU 2018 4329).
-
-9
-
-631.011
-
-Ordinamento generale delle dogane
-
-Allegato 132
 (art. 3)
 
-Tariffa doganale per il traffico turistico
-Gruppo
-tariffale
+# Tariffa doganale per il traffico turistico
 
-Designazione della merce
+| Gruppo <br>tariffale | Designazione della merce | Aliquota forfetaria <br>(franchi) |
+|---|---|---|
+| 1 | Carne e preparazioni di carne, ad eccezione della selvaggina: |  |
+|  | – fino a 10 kg per persona | 17.– il kg |
+|  | – più di 10 kg per persona | 23.– il kg |
+| 2 | Burro, crema di latte | 16.– il kg/l |
+| 3 | Oli, grassi, margarina per l’alimentazione umana | 2.– il kg/l |
+| 4 | Bevande alcoliche:– con tenore alcolico fino a 18 % vol.– con tenore alcolico superiore a 18 % vol. | 2.– il l 15.– il l |
+| 5 | Tabacchi manufatti:– sigarette/sigari– altri tabacchi manufatti | 0.25 il pezzo 0.10 il g |
+| 6 | Carburanti | 0.75 il l |
+| 7 | Altre merci | esenti |
 
-1
+Allegato 2
 
-Carne e preparazioni di carne, ad eccezione della
-selvaggina:
-– fino a 10 kg per persona
-– più di 10 kg per persona
-
-17.– il kg
-23.– il kg
-
-2
-
-Burro, crema di latte
-
-16.– il kg/l
-
-3
-
-Oli, grassi, margarina per l’alimentazione umana
-
-2.– il kg/l
-
-4
-
-Bevande alcoliche:
-– con tenore alcolico fino a 18 % vol.
-– con tenore alcolico superiore a 18 % vol.
-
-2.– il l
-15.– il l
-
-Tabacchi manufatti:
-– sigarette/sigari
-– altri tabacchi manufatti
-
-0.25 il pezzo
-0.10 il g
-
-6
-
-Carburanti
-
-0.75 il l
-
-7
-
-Altre merci
-
-esenti
-
-5
-
-32
-
-10
-
-Aliquota forfetaria
-(franchi)
-
-Nuovo testo giusta il n. II dell’O del DFF del 2 apr. 2014 (RU 2014 983). Aggiornato dal
-n. I dell’O del DFF del 5 dic. 2015, in vigore dal 1° gen. 2016 (RU 2015 5655).
-
-631.011
-
-Dogane. O del DFF
-
-Allegato 233
 (art. 27 cpv. 1)
 
-Funzioni e gradi nel Corpo delle guardie di confine
-Funzioni
+# Funzioni e gradi nel Corpo delle guardie di confine
 
-Gradi
+| Funzioni | Gradi |
+|---|---|
+| Capo del Corpo delle guardie di confine (capo della divisione principale e vicedirettore) | Brigadiere nel Cgcf |
+| Sost. del capo del Corpo delle guardie di confine | Colonnello nel Cgcf |
+| Comandante delle guardie di confine | Colonnello o tenente colonnello nel Cgcf |
+| Capo dell’ambito di comando | Tenente colonnello o maggiore nel Cgcf |
+| Sost. del comandante delle guardie di confine Sost. del capo dell’ambito di comando | Maggiore o capitano nel Cgcf |
+| Capo dell’ambito specializzato Ufficiale d’impiego Capo dell’ambito di servizio Ufficiale di collegamento Ufficiale | Capitano nel Cgcf |
+| Specialista | Primo tenente, tenente, aiutante di stato maggiore, aiutante o sergente maggiore nel Cgcf |
+| Caposervizio | Aiutante nel Cgcf |
+| Capoposto | Primo tenente, tenente o aiutante nel Cgcf |
+| Capo squadra della Formazione speciale (SOFO) | Aiutante nel Cgcf |
+| Sost. del capoposto Capo squadra | Sergente maggiore nel Cgcf |
+| Sost. del capo squadra Capo del traffico turistico | Sergente maggiore o sergente nel Cgcf |
+| Capo impiego Operatore Collaboratore specialista | Sergente nel Cgcf |
+| Guardia di confine Collaboratore specialista | Caporale o appuntato nel Cgcf o guardia di confine |
 
-Capo del Corpo delle guardie di confine
-(capo della divisione principale e
-vicedirettore)
-
-Brigadiere nel Cgcf
-
-Sost. del capo del Corpo delle guardie
-di confine
-
-Colonnello nel Cgcf
-
-Comandante delle guardie di confine
-
-Colonnello o tenente colonnello nel
-Cgcf
-
-Capo dell’ambito di comando
-
-Tenente colonnello o maggiore nel
-Cgcf
-
-Sost. del comandante delle guardie di confine Maggiore o capitano nel Cgcf
-Sost. del capo dell’ambito di comando
-Capo dell’ambito specializzato
-Ufficiale d’impiego
-Capo dell’ambito di servizio
-Ufficiale di collegamento
-Ufficiale
-
-Capitano nel Cgcf
-
-Specialista
-
-Primo tenente, tenente, aiutante di
-stato maggiore, aiutante o sergente
-maggiore nel Cgcf
-
-Caposervizio
-
-Aiutante nel Cgcf
-
-Capoposto
-
-Primo tenente, tenente o aiutante nel
-Cgcf
-
-Capo squadra della Formazione speciale
-(SOFO)
-
-Aiutante nel Cgcf
-
-Sost. del capoposto
-Capo squadra
-
-Sergente maggiore nel Cgcf
-
-Sost. del capo squadra
-Capo del traffico turistico
-
-Sergente maggiore o sergente nel
-Cgcf
-
-33
-
-Nuovo testo giusta il n. I dell’O del DFF del 17 set. 2015, in vigore dal 1° gen. 2016
-(RU 2015 4039).
-
-11
-
-631.011
-
-Ordinamento generale delle dogane
-
-Funzioni
-
-Gradi
-
-Capo impiego
-Operatore
-Collaboratore specialista
-
-Sergente nel Cgcf
-
-Guardia di confine
-Collaboratore specialista
-
-Caporale o appuntato nel Cgcf o
-guardia di confine
-
-12
-
-Dogane. O del DFF
-
-631.011
 Allegato 3
+
 (art. 30)
 
-Diritto previgente: abrogazione
+# Diritto previgente: abrogazione
+
 I seguenti atti normativi sono abrogati:
 
-34
-35
-36
-37
-38
-39
-40
-41
+- 1. Ordinanza del DFF del 5 ottobre 1959[^30] concernente la regione di Samnaun e di Sampuoir esclusa dal territorio doganale svizzero;
+- 2. Ordinanza del 24 agosto 1973[^31] concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
+- 3. Ordinanza del DFF del 1° marzo 1968[^32] concernente il deposito in transito nei porti renani;
+- 4. Ordinanza del DFF del 31 dicembre 1964[^33] concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
+- 5. Ordinanza del 4 aprile 1972[^34] concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
+- 6. Ordinanza del DFF del 1° febbraio 2002[^35] concernente la tariffa doganale per il traffico viaggiatori;
+- 7. Ordinanza del DFF del 10 dicembre 2002[^36] sulle competenze penali dell’Amministrazione delle dogane;
+- 8. Regolamento del 2 dicembre 1971[^37] concernente l’importazione in franchigia di materiale da guerra della Confederazione.
 
-1.
-
-Ordinanza del DFF del 5 ottobre 195934 concernente la regione di Samnaun
-e di Sampuoir esclusa dal territorio doganale svizzero;
-
-2.
-
-Ordinanza del 24 agosto 197335 concernente la riduzione del dazio sui veicoli a motore importati come masserizie di trasloco;
-
-3.
-
-Ordinanza del DFF del 1° marzo 196836 concernente il deposito in transito
-nei porti renani;
-
-4.
-
-Ordinanza del DFF del 31 dicembre 196437 concernente il deposito in transito di cereali e di simili merci di gran consumo nei porti renani;
-
-5.
-
-Ordinanza del 4 aprile 197238 concernente il trattamento doganale del bestiame destinato all’alpeggio e allo svernamento;
-
-6.
-
-Ordinanza del DFF del 1° febbraio 200239 concernente la tariffa doganale
-per il traffico viaggiatori;
-
-7.
-
-Ordinanza del DFF del 10 dicembre 200240 sulle competenze penali
-dell’Amministrazione delle dogane;
-
-8.
-
-Regolamento del 2 dicembre 197141 concernente l’importazione in franchigia di materiale da guerra della Confederazione.
-
-[RU 1959 895]
-[RU 1973 1389]
-[RU 1968 379]
-[RU 1965 40, 1987 2591]
-[RU 1972 616]
-[RU 2002 335, 2007 35 37]
-[RU 2002 4206]
-Raccolta del Foglio ufficiale militare (RFM) 88 921.
-
-13
-
-631.011
-
-14
-
-Ordinamento generale delle dogane
+[^1]: RS 631.0
+[^2]: RS 631.01
+[^3]: [RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1 5363 all. n. 2. RU 2010 635 art. 28]. Vedi ora l’O del 17 feb. 2010 (RS 172.215.1).
+[^4]: Nuovo testo giusta il n. I dell’O del DFF del 2 apr. 2014, in vigore dal 1° lug. 2014 (RU 2014 983).
+[^5]: Abrogato dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 983).
+[^6]: Abrogata dal n. I dell’O del DFF del 2 apr. 2014, con effetto dal 1° lug. 2014 (RU 2014 983).
+[^7]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
+[^8]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
+[^9]: Nuova espr. giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: Nuovo testo giusta il n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
+[^11]: RS 641.207.1
+[^12]: Abrogato dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3845).
+[^13]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^14]: Nuovo testo giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^15]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^16]: RS 220
+[^17]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^18]: RS 220
+[^19]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^20]: RS 220
+[^21]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^22]: Abrogati dal n. I dell’O del DFF del 27 giu. 2012, con effetto dal 1° ago. 2012 (RU 2012 3845).
+[^23]: Nuovo testo del rimando giusta il n. I dell’O del DFF del 27 giu. 2012, in vigore dal 1° ago. 2012 (RU 2012 3845).
+[^24]: Nuovo testo giusta il n. I dell’O del DFF del 19 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 3681).
+[^25]: Nuovo testo giusta il n. I dell’O del DFF del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4329).
+[^26]: Introdotto dal n. I dell’O del DFF del 25 feb. 2011, in vigore dal 1° apr. 2011 (RU 2011 1073).
+[^27]: Abrogato dal n. I dell’O del DFF del 19 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 3681).
+[^28]: Nuovo testo giusta il n. I dell’O del DFF del 25 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2135).
+[^29]: Introdotto dal n. I dell’O del DFF del 25 feb. 2011 (RU 2011 1073). Abrogato dal n. I dell’O del DFF del 25 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2135).
+[^30]: [RU 1959 895]
+[^31]: [RU 1973 1389]
+[^32]: [RU 1968 379]
+[^33]: [RU 1965 40, 1987 2591]
+[^34]: [RU 1972 616]
+[^35]: [RU 2002 335, 2007 35 37]
+[^36]: [RU 2002 4206]
+[^37]: Raccolta del Foglio ufficiale militare (RFM) 88 921.
