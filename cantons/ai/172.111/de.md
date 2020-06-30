@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2019-01-22"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/1686/show_as_json"
+version: "2020-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/1830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen
 
 (StKB Dep)
 
-vom 03.04.2001 (Stand 22.01.2019)
+vom 03.04.2001 (Stand 01.07.2020)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -52,12 +52,13 @@ beschliesst:
 
 - a) Nomenklaturkommission
 - b) Fachkommission Heimatschutz
-- c) Kontaktgremium Umwelt- und Gewässerschutz
+- c) \* …
 - d) Jagdkommission
 - e) Jagdprüfungskommission
 - f) Wildschadenkommission
 - g) Hegekommission
 - h) Fischereiprüfungskommission
+- i) \* Fischereikommission
 
 <sup>3</sup> Weitere Aufgaben:
 
@@ -69,7 +70,7 @@ beschliesst:
 <sup>1</sup> Erziehungsdepartement \*
 
 - a) Departementssekretariat
-- b) Schulamt
+- b) \* Volksschulamt
 - c) Amt für Pädagogisch-therapeutische Dienste
 - d) Amt für Mittel- und Hochschulen
 - e) Amt für Berufsbildung und Berufsberatung
@@ -96,7 +97,7 @@ beschliesst:
 
 <sup>4</sup> Administrativ zugewiesen:
 
-- a) Museum Appenzell
+- a) \* …
 
 ###### Art. 4 \* Finanzdepartement
 
@@ -134,7 +135,7 @@ beschliesst:
 - c) Interkantonales Labor (extern)
 - d) Kantonsarzt
 - e) Sozialamt
-- f) \* Kindes- und Erwachsenenschutzbehörde
+- f) \* Sekretariat Kindes- und Erwachsenenschutz
 
 <sup>2</sup> Kommissionen:
 
@@ -147,17 +148,19 @@ beschliesst:
 
 <sup>3</sup> Weitere Aufgaben: \*
 
-- a) Verbindungsstelle IVSE
-- b) Koordinationsstelle gemäss AHVG
+- a) \* Verbindungsstelle Interkantonale Vereinbarung für soziale Einrichtungen (IVSE)
+- b) \* Koordinationsstelle gemäss AHV-Gesetz
+- c) \* Kontrollstelle Krankenversicherungsgesetz
 
 <sup>4</sup> Administrativ zugeordnet:
 
 - a) \* Gesundheitszentrum Appenzell
+- b) \* Kindes- und Erwachsenenschutzbehörde
 
 <sup>5</sup> Verbindungsdepartement für: \*
 
 - a) Ausgleichskassen
-- b) \* Lungenliga Appenzell I.Rh.
+- b) \* …
 
 ###### Art. 6 \* Justiz-, Polizei- und Militärdepartement
 
@@ -171,9 +174,9 @@ beschliesst:
 - f) \* Amt für Militär
 - g) Zivilstandsamt
 - h) \* Amt für Bevölkerungsschutz
-- i) \* Eichamt
+- i) \* …
 - j) Gerichtskanzlei
-- k) Jugendanwaltschaft
+- k) \* …
 - l) Staatsanwaltschaft
 
 <sup>2</sup> Kommissionen: \*
@@ -194,6 +197,8 @@ beschliesst:
 
 - a) Feuerschutzwesen
 - b) \* Anlauf- und Abklärungsstelle für Einbürgerungen
+- c) \* Jugendanwaltschaft
+- d) \* Eichwesen
 
 ###### Art. 7 \* Land- und Forstwirtschaftsdepartement
 
@@ -202,7 +207,7 @@ beschliesst:
 - a) Departementssekretariat
 - b) \* …
 - c) Landwirtschaftsamt
-- d) Vermessungsamt
+- d) \* Amt für Geoinformation
 - e) Oberforstamt
 - f) Meliorationsamt
 - g) Veterinäramt (extern)
@@ -214,12 +219,13 @@ beschliesst:
 - c) Landwirtschaftskommission
 - d) Kommission für Hilfen und Beiträge
 - e) Fondskommission für die Unterstützung der Wasserversorgungen
+- f) \* Ökokommission
 
 <sup>3</sup> Weitere Aufgaben:
 
 - a) Landwasserversorgung
 - b) Wildkirchli-Stiftung
-- c) Naturschutz
+- c) \* …
 - d) Bieneninspektorat
 - e) Sanierung der Wohnverhältnisse im Berggebiet
 
@@ -245,6 +251,7 @@ beschliesst:
 - d) Schlichtungsstelle Gleichstellung von Frau und Mann
 - e) Tripartite Kommission
 - f) Erbschaftsbehörden
+- g) \* Lenkungsgruppe Neue Regionalpolitik
 
 ###### Art. 9 \* Ratskanzlei
 
@@ -252,7 +259,7 @@ beschliesst:
 
 - a) Sekretariat
 - b) Rechtsdienst
-- c) Weibeldienst und Materialzentrale
+- c) \* Weibel- und Supportdienst
 - d) Kommunikationsstelle
 - e) Landesarchiv
 - f) Kantonsbibliothek
@@ -261,7 +268,7 @@ beschliesst:
 
 - a) Schlichtungsstelle für Mietverhältnisse
 - b) Stiftungsrat "Landammann Dr. Albert Broger"
-- c) \* Stiftungsrat "Pro Innerrhoden"
+- c) \* Stiftungsrat "Pro Innerrhoden" mit Museum Appenzell
 
 ###### Art. 10 \*
 
@@ -318,6 +325,26 @@ cGS -
 | 22.01.2019 | 22.01.2019 | Art. 6 Abs. 1, f) | geändert | 1-2019 |
 | 22.01.2019 | 22.01.2019 | Art. 6 Abs. 1, h) | geändert | 1-2019 |
 | 22.01.2019 | 22.01.2019 | Art. 7 Abs. 1, b) | aufgehoben | 1-2019 |
+| 23.06.2020 | 01.07.2020 | Art. 2 Abs. 2, c) | aufgehoben | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 2 Abs. 2, i) | eingefügt | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 3 Abs. 1, b) | geändert | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 3 Abs. 4, a) | aufgehoben | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 5 Abs. 1, f) | geändert | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 5 Abs. 3, a) | geändert | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 5 Abs. 3, b) | geändert | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 5 Abs. 3, c) | eingefügt | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 5 Abs. 4, b) | eingefügt | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 5 Abs. 5, b) | aufgehoben | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 6 Abs. 1, i) | aufgehoben | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 6 Abs. 1, k) | aufgehoben | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 6 Abs. 4, c) | eingefügt | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 6 Abs. 4, d) | eingefügt | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 7 Abs. 1, d) | geändert | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 7 Abs. 2, f) | eingefügt | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 7 Abs. 3, c) | aufgehoben | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 8 Abs. 2, g) | eingefügt | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 9 Abs. 1, c) | geändert | 2020-17 |
+| 23.06.2020 | 01.07.2020 | Art. 9 Abs. 2, c) | geändert | 2020-17 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -335,38 +362,58 @@ cGS -
 | Art. 2 Abs. 1, f) | 20.12.2016 | 01.01.2017 | geändert | - |
 | Art. 2 Abs. 2 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 2 Abs. 2 | 29.01.2013 | 25.03.2013 | geändert | - |
+| Art. 2 Abs. 2, c) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
+| Art. 2 Abs. 2, i) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
 | Art. 2 Abs. 3, b) | 05.12.2017 | 01.01.2018 | eingefügt | - |
 | Art. 3 | 09.10.2001 | 09.10.2001 | geändert | - |
 | Art. 3 | 13.08.2007 | 13.08.2007 | geändert | - |
 | Art. 3 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 3 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
+| Art. 3 Abs. 1, b) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
 | Art. 3 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | - |
+| Art. 3 Abs. 4, a) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 4 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 4 Abs. 3, a) | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 4 Abs. 4 | 22.01.2019 | 22.01.2019 | eingefügt | 1-2019 |
 | Art. 5 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 5 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 5 Abs. 1, f) | 01.12.2015 | 01.01.2016 | geändert | - |
+| Art. 5 Abs. 1, f) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
 | Art. 5 Abs. 2, c) | 05.12.2017 | 01.01.2018 | aufgehoben | -- |
 | Art. 5 Abs. 2, e) | 05.12.2017 | 01.01.2018 | geändert | -- |
 | Art. 5 Abs. 3 | 18.08.2014 | 18.08.2014 | geändert | - |
+| Art. 5 Abs. 3, a) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
+| Art. 5 Abs. 3, b) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
+| Art. 5 Abs. 3, c) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
 | Art. 5 Abs. 4, a) | 05.12.2017 | 01.01.2018 | geändert | -- |
+| Art. 5 Abs. 4, b) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
 | Art. 5 Abs. 5 | 18.08.2014 | 18.08.2014 | geändert | - |
 | Art. 5 Abs. 5, b) | 01.12.2015 | 01.01.2016 | geändert | - |
+| Art. 5 Abs. 5, b) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 6 | 01.07.2003 | 01.07.2003 | geändert | - |
 | Art. 6 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 6 Abs. 1, f) | 22.01.2019 | 22.01.2019 | geändert | 1-2019 |
 | Art. 6 Abs. 1, h) | 22.01.2019 | 22.01.2019 | geändert | 1-2019 |
 | Art. 6 Abs. 1, i) | 18.08.2014 | 18.08.2014 | geändert | - |
+| Art. 6 Abs. 1, i) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
+| Art. 6 Abs. 1, k) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 6 Abs. 2 | 29.01.2013 | 25.03.2013 | geändert | - |
 | Art. 6 Abs. 4 | 29.01.2013 | 25.03.2013 | eingefügt | - |
 | Art. 6 Abs. 4, b) | 05.12.2017 | 01.01.2018 | eingefügt | - |
+| Art. 6 Abs. 4, c) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
+| Art. 6 Abs. 4, d) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
 | Art. 7 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 7 Abs. 1, b) | 22.01.2019 | 22.01.2019 | aufgehoben | 1-2019 |
+| Art. 7 Abs. 1, d) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
+| Art. 7 Abs. 2, f) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
+| Art. 7 Abs. 3, c) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 8 | 03.05.2011 | 03.05.2011 | geändert | - |
+| Art. 8 Abs. 2, g) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
 | Art. 9 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 9 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
+| Art. 9 Abs. 1, c) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
 | Art. 9 Abs. 2, c) | 05.12.2017 | 01.01.2018 | eingefügt | - |
+| Art. 9 Abs. 2, c) | 23.06.2020 | 01.07.2020 | geändert | 2020-17 |
 | Art. 10 | 01.07.2003 | 01.07.2003 | geändert | - |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
