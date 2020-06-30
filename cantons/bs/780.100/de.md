@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/187247/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/209113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz
 
 Umweltschutzgesetz Basel-Stadt
 (USG BS)
-Vom 13. März 1991 (Stand 1. September 2019)
+Vom 13. März 1991 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 1), auf Antrag seiner
 Kommission,
@@ -1086,32 +1086,78 @@ die mittel- und langfristigen Ziele der Umweltpolitik.
 Der Regierungsrat berichtet in den Vorlagen an den Grossen Rat jeweils auch über die Bedeutung eines Vorhabens für die Umwelt.
 2
 
-G. Änderung bisherigen Rechts
-§ 52
-1
+§ 51a 43)
 
 Strafbestimmungen
 
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 43) wird wie folgt geändert:
+Mit Busse wird bestraft, wer den Vorschriften dieses Gesetzes und seiner Ausführungsbestimmungen
+zuwiderhandelt, soweit nicht anderes Recht zur Anwendung gelangt, namentlich wer:
+a)
+den Vorschriften über die Kehrichtabfuhr zuwiderhandelt;
+b) den Vorschriften über die Stadtsauberkeit und Abfallvermeidung zuwiderhandelt;
+1
 
 42)
 43)
 
 § 49 aufgehoben durch § 7 Ziff. 4 des G betr. die Baurekurskommission vom 7. 6. 2000 (wirksam seit 1. 7. 2001, SG 790.100).
-SG 253.100. Diese Änderung wird hier nicht abgedruckt.
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
 
 14
 
 Umweltschutzgesetz
 
-§ 53
-1
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
 
 780.100
 
+verwertbare Abfälle oder Sonderabfälle wiederholt oder in schwerwiegender Weise mit dem
+Siedlungsabfall vermischt;
+gegen die Rücknahmepflicht für Sonderabfälle verstösst;
+Siedlungs- oder Sonderabfälle aus Industrie oder Gewerbe nicht nach diesem Gesetz wiederverwertet oder beseitigt;
+Baustellenabfälle nicht nach diesem Gesetz wiederverwertet oder beseitigt;
+Abfälle auf eine verbotene Art beseitigt;
+eine Abfallanlage ohne Bewilligung betreibt oder über den Betrieb und seine Auswirkungen
+nicht ordentlich berichtet;
+Abfälle nicht der von der kantonalen Behörde zugewiesenen Abfallanlage zuführt;
+Böden wiederholt oder in schwerwiegender Weise schädigt;
+die vorgeschriebenen Bodenuntersuchungen nicht durchführt;
+gegen die Bestimmungen über die Untersuchung, Meldung und Behandlung von verunreinigtem Aushub verstösst;
+vorschriftswidrig Auftaumittel verwendet.
+
+Versuch und Gehilfenschaft sind strafbar.
+Vorsätzliche Übertretungen werden mit Busse bis zu Fr. 40'000 bestraft, fahrlässige Übertretungen
+mit Busse bis zu Fr. 10'000. Die urteilende Behörde ist nicht an diesen Betrag gebunden, wenn die Täterin oder der Täter aus Gewinnsucht handelt.
+4
+Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht (VStrR) vom 22. März 1974 finden
+auf Übertretungen nach diesem Gesetz sinngemäss Anwendung.
+2
+3
+
+G. Änderung bisherigen Rechts
+§ 52
+1
+
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 44) wird wie folgt geändert:
+
+§ 53
+1
+
+Strafbestimmungen
+
 Hochbautengesetz
 
-Das Hochbautengesetz (HBG) vom 11. Mai 1939 44) wird wie folgt geändert:
+Das Hochbautengesetz (HBG) vom 11. Mai 1939 45) wird wie folgt geändert:
 
 H. Schlussbestimmung
 § 54
@@ -1122,12 +1168,14 @@ Dieses Gesetz ist zu publizieren und der Gesamtheit der Stimmberechtigten zum En
 und biologische Verseuchung» nicht zurückgezogen wird. Wird das Initiativbegehren zurückgezogen,
 so ist das Gesetz erneut zu publizieren und unterliegt danach dem fakultativen Referendum.
 2
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen. 45)
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes, nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Art. 37 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 der Genehmigung unterliegen. 46)
 1
 
 44)
 45)
+46)
 
+SG 253.100. Diese Änderung wird hier nicht abgedruckt.
 SG 730.100. Diese Änderungen werden hier nicht abgedruckt.
 § 54 Abs. 2: Vom BR genehmigt am 12. 9. 1991; siehe auch Fussnote 19 zu § 29 Abs. 1. Wirksam seit 1. 1. 1992.
 
