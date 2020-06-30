@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella produzione lattiera (OIgPL)"
 short: "OIgPL"
 lang: "it"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20191001-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’igiene nella produzione lattiera
 916.351.021.1
 
 (OIgPL)
-del 23 novembre 2005 (Stato 1° ottobre 2019)
+del 23 novembre 2005 (Stato 1° luglio 2020)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visto l’articolo 2 dell’ordinanza del 20 ottobre 20102 sul controllo del latte;
@@ -45,7 +45,6 @@ Locali di stabulazione
 foraggiamento, nonché i locali appartenenti alla stalla vanno mantenuti puliti, in
 ordine e in ottimo stato.
 2 I giacigli devono essere asciutti e puliti. Come lettiera sono autorizzati paglia e
-
 altri materiali adeguati in ottimo stato che non costituiscono un pericolo per la salute
 degli animali e non pregiudicano la qualità del latte.
 
@@ -98,8 +97,8 @@ Foraggiamento
 animali e la qualità del latte. Si possono utilizzare unicamente alimenti per animali
 puliti, non avariati e ineccepibili dal profilo igienico.
 2 L’allegato 1 elenca gli alimenti vietati o il cui impiego è soggetto a restrizioni per
-
 gli animali tenuti nelle stalle del bestiame da latte.
+
 Art. 5
 
 Foraggiamento senza insilati
@@ -144,7 +143,6 @@ dopo il carico dell’alpe.
 Igiene nella produzione lattiera. O del DFI
 
 3 La prova di Schalm può essere sostituita dalla determinazione, per ogni vacca, del
-
 numero di cellule in campioni di mungitura quotidiana dei 4/4, eseguita dalle federazioni d’allevamento, oppure dalla misurazione permanente della conduttività del
 latte di ogni quarto. Se il numero di cellule del latte di una vacca è superiore a
 150 000 o la conduttività del latte di un quarto diverge dalla norma nella misura del
@@ -173,7 +171,7 @@ proveniente da animali in buona salute.
 2 Il latte deve soddisfare le seguenti esigenze, che tengono conto della dispersione
 
 dovuta al metodo impiegato:10
-a.11 Latte vaccino
+a.11 Latte vaccino:
 Criterio
 
 Esigenza
@@ -216,7 +214,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 20 ott. 2010, in vigore dal 1° 
 
 Produzione agricola
 
-b.12 Latte di altre specie animali
+b.12 Latte di altre specie animali:
 Criterio
 
 Esigenza
@@ -231,8 +229,8 @@ non accertabili
 Sostanze inibitrici
 
 3 In ogni mese di produzione, il latte deve essere analizzato almeno due volte al fine
-di verificare se soddisfa le esigenze di cui al capoverso 2.13
 
+di verificare se soddisfa le esigenze di cui al capoverso 2.13
 Art. 9
 
 Latte che non soddisfa le esigenze
@@ -247,6 +245,7 @@ Divieto di fornire il latte
 
 12
 13
+14
 
 4
 
@@ -285,20 +284,24 @@ g.
 
 latte prodotto nei primi otto giorni successivi all’inizio della lattazione;
 
-h.
+h.14
 
-latte di animali munti meno di due volte al giorno;
-
-i.
-
-latte di vacche che producono meno di due litri di latte al giorno;
+...
 
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
 (RU 2008 567).
 Introdotto dal n. I dell’O del DFI del 20 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5025).
+Abrogata dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020
+(RU 2020 2545).
 
 Igiene nella produzione lattiera. O del DFI
+
+916.351.021.1
+
+i.
+
+latte di vacche che producono meno di due litri di latte al giorno;
 
 j.
 
@@ -308,8 +311,6 @@ k.
 
 latte della premungitura.
 
-916.351.021.1
-
 2 Gli animali che hanno subito un trattamento veterinario e il cui latte rischia di
 
 contenere sostanze estranee devono essere identificati.
@@ -318,11 +319,11 @@ contenere sostanze estranee devono essere identificati.
 essere utilizzato quale derrata alimentare unicamente secondo le istruzioni di un
 veterinario.
 4 Il colostro ai sensi dell’articolo 66a dell’ordinanza del DFI del 23 novembre
-200514 sulle derrate alimentari di origine animale, munto nei cinque giorni dopo il
+200515 sulle derrate alimentari di origine animale, munto nei cinque giorni dopo il
 parto, può essere commercializzato. Il colostro deve essere separato dal resto del
 latte e consegnato con la relativa designazione. È vietato mescolare il colostro con il
 latte. Le esigenze d’igiene per la produzione lattiera valgono analogamente per il
-colostro.15
+colostro.16
 
 Sezione 5: Produzione del latte
 Art. 11
@@ -351,10 +352,9 @@ latte.
 2 Prima dell’inizio della mungitura i capezzoli, la mammella e le parti adiacenti
 
 devono essere puliti.
-
-14
-
 15
+
+16
 
 [RU 2005 6043, 2006 4949 n. II, 2008 1009 n. II e III 6037 n. II e III, 2009 2019 n. II,
 2010 4637, 2013 4969 n. II. RU 2017 973 art. 105]. Vedi ora l’O del 16 dic. 2016
@@ -375,7 +375,7 @@ organolettiche o fisico-chimiche non può essere utilizzato quale derrata alimen
 4 I prodotti per l’immersione o la vaporizzazione dei capezzoli possono essere utiliz-
 
 zati se autorizzati ai sensi della legislazione sugli agenti terapeutici oppure della
-legislazione sui prodotti chimici.16
+legislazione sui prodotti chimici.17
 
 Sezione 6: Trattamento e immagazzinamento del latte
 Art. 13
@@ -397,7 +397,6 @@ Raffreddamento e immagazzinamento del latte
 
 progettato e attrezzato in modo da escludere contaminazioni.
 2 Se è fornito due volte al giorno, il latte va raffreddato efficacemente con acqua
-
 corrente fredda prima di essere consegnato.
 3 Se la fornitura ha luogo una volta al giorno, il latte deve essere raffreddato imme-
 
@@ -419,7 +418,7 @@ diverse per la fabbricazione di formaggi. La temperatura d’immagazzinamento no
 può però oltrepassare i 18 °C. Non appena la temperatura di immagazzinamento
 oltrepassa gli 8 °C la trasformazione deve effettuarsi al più tardi 24 ore dopo
 
-16
+17
 
 6
 
@@ -430,7 +429,7 @@ Igiene nella produzione lattiera. O del DFI
 
 916.351.021.1
 
-l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni momento.17
+l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni momento.18
 Art. 15
 
 Trasporto del latte
@@ -482,7 +481,7 @@ Locali per la pulizia
 I locali in cui vengono puliti i recipienti, gli impianti di mungitura e le attrezzature
 per il latte devono essere muniti di:
 
-17
+18
 
 a.
 
@@ -536,7 +535,7 @@ bili dal profilo igienico. È vietato l’uso di stracci e panni.
 2 Gli accessori utilizzati per pulire le attrezzature per il latte non possono essere
 destinati ad altri scopi.
 
-Art. 2118
+Art. 2119
 
 Manutenzione
 
@@ -556,8 +555,8 @@ Stalla, area per il movimento e area di mungitura
 tenuta degli animali adeguata, pulita e sana. L’area di mungitura deve consentire una
 mungitura igienica e pulita.
 2 Nel locale d’attesa del bestiame e nell’area di mungitura i pavimenti devono avere
-
 un rivestimento stabile.
+
 Art. 23
 
 Locali, recipienti e attrezzature per il latte
@@ -566,7 +565,7 @@ Locali, recipienti e attrezzature per il latte
 
 costruiti in modo da evitare per quanto possibile rischi di contaminazione del latte.
 
-18
+19
 
 8
 
@@ -654,7 +653,7 @@ Art. 26
 
 Diritto previdente: abrogazione
 
-L’ordinanza del DFE del 13 aprile 199919 sull’assicurazione della qualità nella
+L’ordinanza del DFE del 13 aprile 199920 sull’assicurazione della qualità nella
 produzione lattiera è abrogata.
 Art. 27
 
@@ -662,7 +661,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-19
+20
 
 10
 
@@ -671,7 +670,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 Igiene nella produzione lattiera. O del DFI
 
 916.351.021.1
-Allegato 120
+Allegato 121
 (art. 4 cpv. 2)
 
 Alimenti per animali vietati o il cui impiego è soggetto a
@@ -728,7 +727,7 @@ porro, cipolla, aglio e altre allioideae,
 
 –
 
-alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 199921
+alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 199922
 sul libro dei prodotti destinati all’alimentazione degli animali,
 
 –
@@ -737,8 +736,8 @@ alimenti composti non destinati al bestiame da latte.
 
 2 Alimenti per animali ammessi in quantità limitate
 
-20
 21
+22
 
 –
 
@@ -776,7 +775,7 @@ verde.
 La somministrazione di siero e di altri sottoprodotti liquidi del latte deve soddisfare
 le seguenti esigenze:
 
-22
+23
 
 12
 
@@ -799,7 +798,7 @@ acciaio al cromo-nickel o di materia plastica.
 –
 
 Il siero e altri sottoprodotti liquidi del latte devono essere sottoposti a un
-trattamento termico prima di essere somministrati conformemente alle prescrizioni dell’allegato 5 numero 31a dell’ordinanza del 25 maggio 201122
+trattamento termico prima di essere somministrati conformemente alle prescrizioni dell’allegato 5 numero 31a dell’ordinanza del 25 maggio 201123
 concernente l’eliminazione dei sottoprodotti di origine animale.
 
 –
