@@ -1,293 +1,173 @@
 ---
 jurisdiction: "UR"
 number: "2.3331"
-title: "REGLEMENT über die Benützung von Parkplätzen der Kantonsverwaltung und der kantonalen Schulen"
+title: "Reglement über die Benützung von Parkplätzen der Kantonsverwaltung und der kantonalen Schulen"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/89266/de"
+version: "2020-07-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3331/versions/805/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18030"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.3331
-REGLEMENT
-über die Benützung von Parkplätzen der Kantonsverwaltung und der
-kantonalen Schulen
+
+Reglement<br>über die Benützung von Parkplätzen der Kantonsverwaltung und der kantonalen Schulen
+
 (Parkplatzreglement)
-(vom 12. April 20051; Stand am 1. August 2005)
+
+Vom 26.05.2020 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 97 Absatz 2 Buchstabe h der Kantonsverfassung2,
+
+gestützt auf Artikel 97 Absatz 2 Buchstabe h der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Die kantonseigenen Parkplätze werden bewirtschaftet. Die Benützung der Parkplätze ist gebührenpflichtig.
 
-Die kantonseigenen Parkplätze werden bewirtschaftet. Die Benützung der
-Parkplätze ist gebührenpflichtig.
-Artikel 2
+###### Artikel 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Die Bewirtschaftung gilt für alle Parkplätze auf kantonseigenen Liegenschaften. Ausgenommen von der Gebührenpflicht sind die Parkplätze in den Werkhöfen Göschenen und Flüelen.
 
-1 Die Bewirtschaftung gilt für alle Parkplätze auf kantonseigenen Liegen-
+<sup>2</sup> Die Bewirtschaftung gilt für alle Benützerinnen und Benützer. Sie erfolgt teils mit und teils ohne Parkuhren.
 
-schaften, die der Verwaltung dienen.
+# 2 Benützungsbewilligung mit Parkvignette oder digitaler Parkkarte
 
-2 Sie erfolgt teils mit und teils ohne Parkuhren.
-3 Die Bewirtschaftung gilt für alle Benützerinnen und Benützer.
+###### Artikel 3 Prioritätsordnung und Bewilligungskriterien
 
-2. Abschnitt:
+<sup>1</sup> Die Benützungsbewilligung von Kantonsangestellten wird nach folgender Prioritätsordnung erteilt:
 
-Benützungsbewilligung mit Parkkarten
+- a) körperbehinderte Personen, die dauernd auf die Benützung eines privaten Fahrzeugs angewiesen sind
+- b) Personen, die zur Erfüllung ihrer dienstlichen Aufgaben regelmässig ein privates Fahrzeug benötigen
+- c) Personen, die wegen ihres Arbeitswegs oder ihrer Arbeitszeit ein privates Fahrzeug benötigen
+- d) weitere Personen, soweit es das Parkplatzangebot zulässt
 
-Artikel 3
+###### Artikel 4 Erteilung der Bewilligung
 
-Prioritätsordnung und Bewilligungskriterien
+<sup>1</sup> Das Amt für Personal stellt den gesuchstellenden Personen die persönliche Benützungsbewilligung in Form einer persönlichen Parkvignette oder einer digitalen Parkkarte zu.
 
-Die Benützungsbewilligung wird nach folgender Prioritätsordnung erteilt:
-a) körperbehinderte Personen, die dauernd auf die Benützung eines
-privaten Fahrzeugs angewiesen sind;
-b) Personen, die zur Erfüllung ihrer dienstlichen Aufgaben regelmässig ein
-privates Fahrzeug benötigen;
+###### Artikel 5 Ende der Bewilligung
 
-1
-2
+<sup>1</sup> Die Bewilligung endigt mit dem Ablauf der persönlichen Parkvignette oder der digitalen Parkkarte, mit der Auflösung des Arbeitsverhältnisses, dem Verzicht der berechtigten Person auf die Bewilligung oder mit dem Entzug der Bewilligung.
 
-AB vom 29. April 2005
-RB 1.1101
+###### Artikel 6 Entzug der Bewilligung
 
-1
+<sup>1</sup> Das Amt für Personal entzieht die Bewilligung, wenn die Parkvignette:
 
-2.3331
-c) Personen, die wegen ihres Arbeitswegs oder ihrer Arbeitszeit ein
-privates Fahrzeug benötigen;
-d) weitere Personen, soweit es das Parkplatzangebot zulässt.
-Artikel 4
+- a) unzulässigerweise verändert wird
+- b) für eine unberechtigte Drittperson erwirkt wird
+- c) sonst wie missbräuchlich verwendet wird
 
-Erteilung der Bewilligung
+<sup>2</sup> Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-Gestützt auf die Meldung der zuständigen Kontaktstelle erteilt das Amt für
-Personal den gesuchstellenden Personen die persönliche Benützungsbewilligung in Form einer persönlichen Parkkarte.
-Artikel 5
+###### Artikel 7 Inhalt der Bewilligung
 
-Ende der Bewilligung
+<sup>1</sup> Die Benützungsbewilligung berechtigt die Inhaberin oder den Inhaber, das private Fahrzeug auf einem bewirtschafteten Parkplatz des Kantons abzustellen.
 
-1 Die Bewilligung endigt mit dem Ablauf der Monats- oder Jahreskarte, mit
+<sup>2</sup> Die Bewilligung verschafft keinen Rechtsanspruch auf einen reservierten Parkplatz.
 
-der Auflösung des Arbeitsverhältnisses, dem Verzicht der berechtigten
-Person auf die Bewilligung oder mit dem Entzug der Bewilligung.
+###### Artikel 8 Verlust der Parkvignette
 
-2 Die zuständige Kontaktstelle hat dem Amt für Personal das Ende der
+<sup>1</sup> Wer seine Parkvignette verloren hat, muss das unverzüglich dem Amt für Personal melden. Dieses stellt eine neue Parkbewilligung aus.
 
-Bewilligung schriftlich mitzuteilen.
-Artikel 6
+###### Artikel 9 Kosten: Grundsatz
 
-Entzug der Bewilligung
+<sup>1</sup> Personen mit einem Beschäftigungsgrad oder Pensum von mehr als 50 Prozent haben für eine Monatsparkvignette 40 Franken und für eine Jahresparkvignette 440 Franken (elf x à 40 Franken) zu bezahlen.
 
-1 Das Amt für Personal entzieht die Bewilligung, wenn die Parkkarte:
+<sup>2</sup> Personen mit einem Beschäftigungsgrad oder Pensum von 50 oder weniger Prozent haben für eine Monatsparkvignette 20 Franken und für eine Jahresparkvignette 220 Franken (elf x à 20 Franken) zu bezahlen.
 
-a) unzulässigerweise verändert wird;
-b) für eine unberechtigte Drittperson erwirkt wird;
-c) sonst wie missbräuchlich verwendet wird.
-2 Die zuständige Kontaktstelle hat dem Amt für Personal derartige
+<sup>3</sup> Der Parktarif beträgt für Mitarbeiterinnen und Mitarbeiter 30 Rappen pro Stunde.
 
-Vorkommnisse unverzüglich zu melden.
+###### Artikel 10 Kosten: Ausnahmen für Lernende an Berufsfachschulen und Mittelschule
 
-3 Die strafrechtliche Verfolgung bleibt vorbehalten.
+<sup>1</sup> Die zuständigen Sekretariate des Berufs- und Weiterbildungszentrums Uri und der Mittelschule Uri können den Lernenden und Schülerinnen und Schülern für die Benützung der Parkplätze besondere Parkkarten mit dem Vermerk der entsprechenden Schultage ausstellen. Die Beurteilung der Anspruchsberechtigung ist Sache der Sekretariate.
 
-Artikel 7
+<sup>2</sup> Die Lernenden haben hiefür folgende Gebühren zu bezahlen:
 
-Inhalt der Bewilligung
+- a) Jahresbewilligung:
+- b) Monatsbewilligung:
+- c) Tagesbewilligung:
 
-1 Die Benützungsbewilligung berechtigt den Inhaber oder die Inhaberin der
+###### Artikel 11 Gebührenbefreiung
 
-Parkkarte, das private Fahrzeug auf einem bewirtschafteten Parkplatz des
-Kantons abzustellen.
+<sup>1</sup> Für kantonseigene Fahrzeuge ist keine Gebühr zu bezahlen.
 
-2 Die Bewilligung verschafft keinen Rechtsanspruch auf einen reservierten
+###### Artikel 12 Inkasso
 
-Parkplatz.
-Artikel 8
+<sup>1</sup> Die Gebühren für Jahres- bzw. Monatsvignetten werden in der Regel monatlich mit dem Lohn verrechnet.
 
-Verlust der Parkkarte
+# 3 Benützungsbewilligung ohne Parkvignette
 
-1 Wer seine Parkkarte verloren hat, muss das unverzüglich dem Amt für
+###### Artikel 13 Parkuhren und digitales Parkticket
 
-Personal melden. Dieses stellt eine neue Parkkarte aus und erklärt die
-verlorene als ungültig.
-2
+<sup>1</sup> Benützerinnen und Benützer ohne Parkvignette haben sich die Benützungsbewilligung zu verschaffen, indem sie die Parkuhr bedienen oder, falls Angebot vorhanden, ein digitales Parkticket erwerben.
 
-2.3331
-2 Die Inhaberin oder der Inhaber der Parkkarte hat hiefür eine Umtriebsent-
+<sup>2</sup> Für Parkuhren gelten grundsätzlich die gleichen Ansätze wie in der Standortgemeinde. Die ersten 45 Minuten Parkzeit sind gratis. Die Anordnungen bei den Parkuhren sind zu beachten.
 
-schädigung von Fr. 50.– zu bezahlen.
-Artikel 9
+# 4 Durchführung
 
-Kosten
-a) Grundsatz
+###### Artikel 14 Verzeichnis über die Parkvignetten
 
-1 Personen mit einem Beschäftigungsgrad oder Pensum von mehr als 50
+<sup>1</sup> Das Amt für Personal führt ein Verzeichnis über die ausgestellten Bewilligungen. Es übergibt das aktualisierte Verzeichnis den Kontrollorganen.
 
-Prozent haben für eine Monatsparkkarte Fr. 30.– und für eine Jahresparkkarte Fr. 330.– zu bezahlen.
-2 Personen mit einem Beschäftigungsgrad oder Pensum von 50 oder
+<sup>2</sup> Die zuständigen Sekretariate des Berufs- und Weiterbildungszentrums Uri und der Mittelschule Uri führen zusätzlich ein Verzeichnis über die ausgestellten Bewilligungen von Lernenden und Schülerinnen und Schülern.
 
-weniger Prozent haben für eine Monatsparkkarte Fr. 15.– und für eine
-Jahresparkkarte Fr. 165.– zu bezahlen.
-Artikel 10
+###### Artikel 15 Kontrolle und Parkbussen
 
-b) Ausnahmen für Lernende an Berufsfachschulen
+<sup>1</sup> Die Jahresvignette ist gut sichtbar am Fahrzeug auf der hinteren Sitzreihe hinter der Scheibe anzubringen. Die Monatsparkkarte ist gut sichtbar hinter der Frontscheibe anzubringen.
 
-1 Die zuständige Kontaktstelle kann Lernenden an Berufsfachschulen für die
+<sup>2</sup> Beim Erwerb eines digitalen Parktickets ist dieses zu Beweiszwecken aufzubewahren.
 
-Benützung der Parkplätze bei der betreffenden Schule besondere Parkkarten mit dem Vermerk der entsprechenden Schultage ausstellen.
-2 Die Lernenden haben hiefür folgende Gebühren zu bezahlen:
+<sup>3</sup> Das Amt für Personal beauftragt eine Stelle mit der Aufgabe, die ordnungsgemässe Benützung der bewirtschafteten Parkplätze des Kantons zu kontrollieren. Die Parkbussen richten sich nach dem eidgenössischen Ordnungsbussengesetz (OBG) und der entsprechenden Ordnungsbussenverordnung (OBV).
 
-a) Jahresbewilligung
-b) Monatsbewilligung
-c) Tagesbewilligung
-Artikel 11
+<sup>4</sup> Die Kontrollorgane melden dem Amt für Personal allfällige Verletzungen der vorliegenden Parkordnung.
 
-Fr.
-Fr.
-Fr.
+# 5 Weitere Bestimmungen
 
-135.–
-15.–
-5.–
+###### Artikel 16 Vollzug
 
-Gebührenbefreiung
+<sup>1</sup> Das Amt für Personal vollzieht dieses Reglement. Es hat die Handhabung des Parkplatzreglements unter den Beteiligten, namentlich zwischen dem Amt für Hochbau, den Schulen und der externen Kontrollstelle, zu koordinieren.
 
-Für kantonseigene Fahrzeuge ist keine Gebühr zu bezahlen.
-Artikel 12
+<sup>2</sup> Das Amt für Personal entscheidet über Ausnahmeregelungen, die nicht in diesem Reglement enthalten sind.
 
-Inkasso
+<sup>3</sup> Das Amt für Hochbau hat die Parkuhren zu installieren und zu unterhalten. Es signalisiert und markiert die bewirtschafteten Parkplätze.
 
-Die Gebühren für Jahres- bzw. Monatskarten werden in der Regel monatlich
-mit dem Lohn verrechnet.
-3. Abschnitt:
+###### Artikel 17 Beschwerden
 
-Benützungsbewilligung ohne Parkkarte
+<sup>1</sup> Bei Streitigkeiten zwischen den Parkplatzbenützerinnen und ‑benützern einerseits und den zuständigen Schulen bzw. dem Amt für Personal anderseits entscheidet die Finanzdirektion endgültig.
 
-Artikel 13
+###### Artikel 18 Spesen
 
-Parkuhren
+<sup>1</sup> Parkgebühren nach diesem Reglement gelten nicht als Spesen und werden nicht zurückerstattet.
 
-1 Benützerinnen und Benützer ohne Parkkarte haben sich die Benützungs-
+###### Artikel 19 Mitfinanzierung von Parkplatzgebühren auf nicht kantonseigenen Parkplätzen
 
-bewilligung zu verschaffen, indem sie die Parkuhr mit Bargeld oder einer
-Wertkarte bedienen.
-2 Anstatt die Parkuhr mit Bargeld zu bedienen, können die Parkplatzbe-
+<sup>1</sup> Die Finanzdirektion Uri kann Parkplätze auf nichtkantonseigenen Liegenschaften zugunsten der Mitarbeitenden mitfinanzieren.
 
-nützer und Parkplatzbenützerinnen vor Ort Wertkarten erwerben.
+# 6 Schlussbestimmungen
 
-3
+###### Artikel 20 Aufhebung bisherigen Rechts
 
-2.3331
-4. Abschnitt:
+<sup>1</sup> Das Parkplatzreglement vom 12. April 2005 wird aufgehoben.
 
-Durchführung
+###### Artikel 21 Inkrafttreten
 
-Artikel 14
+<sup>1</sup> Das Reglement tritt am 1. Juli 2020 in Kraft.
 
-Kontaktstellen
+AB 05.06.2020
 
-1 Jede Direktion bestimmt eine Kontaktstelle für Parkplatzfragen.
-2 Die Schulleitungen der betroffenen Schulen bestimmen eine Kontaktstelle
+# Änderungstabelle - Nach Beschluss
 
-für die Parkplätze in ihrem Bereich.
-3 Die Kontaktstellen haben:
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 26.05.2020 | 01.07.2020 | Erlass | Erstfassung | AB 05.06.2020 |
 
-a) dem Amt für Personal die Parkplatzbenützerinnen und -benützer mit
-einer Jahresbewilligung und jene mit einer Monatsbewilligung zu
-melden;
-b) dem Amt für Personal diesbezügliche Änderungen zu melden;
-c) dem Amt für Personal Missbräuche mit Parkkarten mitzuteilen;
-d) Park- und Wertkarten zu verwalten.
-Artikel 15
+# Änderungstabelle - Nach Artikel
 
-Verzeichnis über die Parkkarten
-
-1 Die zuständigen Kontaktstellen führen eine Liste der Inhaberinnen und
-
-Inhaber von Jahres- und Monatsparkkarten. Sie schicken diese Liste bis
-spätestens Ende des Kalenderjahres dem Amt für Personal. Mutationen und
-Unregelmässigkeiten sind sofort dem Amt für Personal zu melden.
-2 Das Amt für Personal führt ein Verzeichnis über die ausgestellten Bewilli-
-
-gungen. Es übergibt das aktualisierte Verzeichnis den Kontrollorganen.
-Artikel 16
-
-Kontrolle
-
-1 Die Parkkarte ist gut sichtbar am Fahrzeug hinter der Frontscheibe anzu-
-
-bringen.
-
-2 Das Amt für Personal beauftragt eine Stelle mit der Aufgabe, die
-
-ordnungsgemässe Benützung der bewirtschafteten Parkplätze des Kantons
-zu kontrollieren.
-3 Die Kontrollorgane melden dem Amt für Personal allfällige Verletzungen
-
-der vorliegenden Parkordnung.
-5. Abschnitt:
-
-Weitere Bestimmungen
-
-Artikel 17
-
-Vollzug
-
-1 Das Amt für Personal vollzieht dieses Reglement. Es hat die Handhabung
-
-des Parkplatzreglements unter den Beteiligten, namentlich zwischen dem
-4
-
-2.3331
-Amt für Hochbau, den von den Direktionen und Schulleitungen bestimmten
-Kontaktstellen und der externen Kontrollstelle zu koordinieren.
-2 Das Amt für Personal entscheidet in Zusammenarbeit mit den zuständigen
-
-Kontaktstellen über Ausnahmeregelungen, die nicht in diesem Reglement
-enthalten sind.
-
-3 Das Amt für Hochbau hat die Parkuhren zu installieren und zu unterhalten.
-
-Es signalisiert und markiert die bewirtschafteten Parkplätze.
-Artikel 18
-
-Beschwerden
-
-Bei Streitigkeiten zwischen den Parkplatzbenützerinnen und -benützern
-einerseits und den zuständigen Kontaktstellen bzw. dem Amt für Personal
-anderseits entscheidet die Finanzdirektion endgültig.
-Artikel 19
-
-Spesen
-
-Parkgebühren nach diesem Reglement gelten nicht als Spesen und werden
-nicht zurückerstattet.
-6. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 20
-
-Aufhebung bisherigen Rechts
-
-Die bisherigen Weisungen der Direktionen über die Parkplatzbenützung
-werden aufgehoben.
-Artikel 21
-
-Inkrafttreten
-
-Das Reglement tritt am 1. August 2005 in Kraft.
-Im Namen des Regierungsrates
-Der Landammann: Josef Arnold
-Der Kanzleidirektor: Dr. Peter Huber
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.05.2020 | 01.07.2020 | Erstfassung | AB 05.06.2020 |
