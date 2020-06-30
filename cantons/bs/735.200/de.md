@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "735.200"
 title: "Verordnung über den Brandschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/735.200/versions/2628/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/735.200/versions/4957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4434"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Brandschutz
 
-Vom 21. Dezember 2004 (Stand 1. Januar 2009)
+Vom 21. Dezember 2004 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -327,6 +327,15 @@ g) Anlagen zur Verarbeitung, zum Umschlag oder zur Lagerung von feuergefährlich
 
 <sup>1</sup> Verfügungen der Feuerpolizei, die sich auf Brandschutzvorschriften stützen, können nach den allgemeinen Bestimmungen bei der Baurekurskommission angefochten werden (§ 92 BPG).
 
+# V.<sup>bis</sup> Strafbestimmungen \*
+
+###### § 41a \* Strafbestimmungen
+
+<sup>1</sup> Wer den Vorschriften dieser Verordnung sowie den darauf gestützten Vorschriften und Anordnungen der zuständigen Behörden zuwiderhandelt, wird mit Busse bestraft, insbesondere wer:
+
+- a) den Vorschriften über den Betrieb und den Unterhalt von Feuerungs- und Abgasanlagen zuwiderhandelt;
+- b) feuerpolizeilichen Vorschriften zuwiderhandelt, die gebotene Sorgfalt im Umgang mit offenem Feuer verletzt oder sonst wie eine Feuergefahr herbeiführt.
+
 # VI. Übergangsbestimmung
 
 ###### § 42
@@ -356,6 +365,8 @@ KB 24.12.2004
 | 06.03.2007 | 11.03.2007 | § 37 | totalrevidiert | - |
 | 06.03.2007 | 11.03.2007 | § 40 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 2 Abs. 2 | geändert | - |
+| 05.05.2020 | 01.07.2020 | Titel V.<sup>bis</sup> | eingefügt | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 41a | eingefügt | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -370,6 +381,8 @@ KB 24.12.2004
 | § 36 | 06.03.2007 | 11.03.2007 | totalrevidiert | - |
 | § 37 | 06.03.2007 | 11.03.2007 | totalrevidiert | - |
 | § 40 | 06.03.2007 | 11.03.2007 | totalrevidiert | - |
+| Titel V.<sup>bis</sup> | 05.05.2020 | 01.07.2020 | eingefügt | KB 09.05.2020 |
+| § 41a | 05.05.2020 | 01.07.2020 | eingefügt | KB 09.05.2020 |
 
 [^1]: SG 695.100.
 [^2]: SG 730.100.
