@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/187224/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 Gesundheitsgesetz
 (GesG)
-Vom 21. September 2011 (Stand 1. März 2020)
+Vom 21. September 2011 (Stand 1. Juli 2020)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf die §§ 26–28 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den
 Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15. Juni 2011, 2)
@@ -1117,6 +1117,9 @@ Wer fahrlässig handelt, wird mit Busse bis zu CHF 10'000 bestraft. In leichten 
 Bestrafung Umgang genommen werden.
 4
 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurteilung beträgt die Bus se mindestens CHF 10'000.
+5
+Die urteilende Behörde kann Gegenstände, die zu einer verbotenen Handlung gedient haben oder
+dazu bestimmt waren, einziehen. 55)
 2
 3
 
@@ -1137,13 +1140,61 @@ Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlic
 Abs. 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafterinnen oder Gesellschafter, tatsächlich leitenden Personen oder Liquidatorinnen oder Liquidatoren angewendet.
 1
 
+§ 64a 56)
+1
+
+Verkaufsverbot von Tabakwaren an Minderjährige
+
+Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
+a)
+Tabakwaren, Tabakersatzprodukte oder elektronische Zigaretten an Minderjährige verkauft.
+Das Verkaufspersonal ist berechtigt und bei Zweifeln über die Volljährigkeit der Kundinnen
+und Kunden verpflichtet, das Alter mittels einer Ausweisprüfung zu kontrollieren;
+b) Tabakwaren, Tabakersatzprodukte oder elektronische Zigaretten über Automaten verkauft, es
+sei denn, die Betreiberin oder der Betreiber kann durch geeignete Kontrollen den Verkauf an
+Minderjährige verunmöglichen.
+
+Für die vom zuständigen Departement durchzuführenden Kontrollen können Testkäufe durch Minderjährige vorgenommen werden.
+2
+
+§ 64b 57)
+
+Plakatwerbung für Alkohol und Tabakwaren auf privatem Grund
+
+Mit Busse wird bestraft, wer Plakatwerbung für alkoholische Getränke, Wein und Bier ausgenommen, oder für Tabakwaren, Tabakersatzprodukte oder elektronische Zigaretten auf vom öffentlichen
+Grund einsehbarem privatem Grund anbringt oder anbringen lässt.
+1
+
+55)
+56)
+57)
+
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019) und am 11. Dezember 2019, in Kraft seit 1. Juli 2020 (KB
+14.12.2019)
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019) und am 11. Dezember 2019, in Kraft seit 1. Juli 2020 (KB
+14.12.2019)
+
+16
+
+Gesundheitsgesetz
+
+§ 64c 58)
+
+300.100
+
+Hygienische Missstände und Schädlingsbekämpfung
+
+Mit Busse wird bestraft, wer den Vorschriften betreffend hygienische Missstände und Schädlingsbekämpfung zuwiderhandelt.
+1
+
 IX. Vollzugsbestimmungen
 § 65
 Der Regierungsrat regelt die Einzelheiten. Er erlässt die zum Vollzug dieses Gesetzes sowie des Bundesrechts erforderlichen Verordnungen.
 1
 
 X. Statistik und Bericht über die Gesundheit der Bevölkerung sowie die
-Prämienentwicklung 55)
+Prämienentwicklung 59)
 X.1. Statistik
 § 66
 Der Regierungsrat regelt nach anerkannten Normen die Erhebung, die Analyse und die Veröffentlichung der statistischen Daten und der weiteren Indikatoren, die zur Erstellung und Evaluation der
@@ -1151,21 +1202,11 @@ kantonalen Gesundheitsplanung und zur Beurteilung der Qualität der medizinische
 der Pflege benötigt werden.
 1
 
-55)
-
-Titel in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
-
-16
-
-Gesundheitsgesetz
-
-300.100
-
-X.2. Berichterstattung 56)
+X.2. Berichterstattung 60)
 § 67
-Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt das zuständige Departement regelmässig zu veröffentlichende Berichte über die Versorgung und die Gesundheit der Bevölkerung 57)
+Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt das zuständige Departement regelmässig zu veröffentlichende Berichte über die Versorgung und die Gesundheit der Bevölkerung 61)
 2
-Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten. 58)
+Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten. 62)
 1
 
 XI. Übergangs- und Schlussbestimmungen
@@ -1182,7 +1223,25 @@ XI.2. Bestehende Bewilligungen
 Vor Wirksamkeit dieses Gesetzes erteilte Bewilligungen bleiben gültig.
 Sie sind innert fünf Jahren nach Wirksamkeit dieses Gesetzes dessen Erfordernissen anzupassen.
 
-§ 69a 59)
+58)
+59)
+60)
+61)
+62)
+
+Eingefügt am 13. Februar 2019, in Kraft seit 1. Juli 2020 (KB 16.02.2019)
+Titel in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
+Titel in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
+§ 67 Abs. 1 in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
+§ 67 Abs. 2 beigefügt durch GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
+
+17
+
+Gesundheitsgesetz
+
+300.100
+
+§ 69a 63)
 Für die Bewilligungspflicht von Berufen und Tätigkeiten in eigener fachlicher Verantwortung gemäss § 30 gelten die Übergangsbestimmungen gemäss Art. 34 GesBG.
 1
 
@@ -1205,18 +1264,12 @@ Juni 1991;
 g) Spitalgesetz vom 26. März 1981.
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der Regierungsrat bestimmt nach
-Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 60)
+Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 64)
 
-56)
-57)
-58)
-59)
-60)
+63)
+64)
 
-Titel in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
-§ 67 Abs. 1 in der Fassung des GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
-§ 67 Abs. 2 beigefügt durch GRB vom 10. 12. 2014 (wirksam seit 10. 5. 2015; Geschäftsnr. 12.1639).
 Eingefügt am 11. Dezember 2019, in Kraft seit 1. März 2020 (KB 14.12.2019)
 Wirksam seit 1. 1. 2012.
 
-17
+18
