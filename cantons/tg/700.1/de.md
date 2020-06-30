@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2018-03-10"
-source: "https://www.lexfind.ch/tolv/184382/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Planungs- und
 Baugesetz und zur Interkantonalen Vereinbarung über die
-Harmonisierung der Baubegriffe
-vom 18. September 2012 (Stand 10. März 2018)
+Harmonisierung der Baubegriffe (PBV)
+vom 18. September 2012 (Stand 1. Juli 2020)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -51,7 +51,7 @@ SR 702
 
 700.1
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 3.
 
@@ -88,7 +88,7 @@ festlegen.
 
 2
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 700.1
 
@@ -132,7 +132,7 @@ Landwirtschaftszonen für besondere Nutzungen
 
 700.1
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 Bauten und Anlagen sind zulässig, wenn sie Artikel 16a Absatz 3 des Bundesgesetzes über die Raumplanung1) entsprechen.
 2
@@ -154,7 +154,7 @@ dem Unterhalt seltener und gefährdeter Pflanzenarten und Tieren dienen.
 2.2.4. Weitere Zonen
 § 15
 Erhaltungszonen
-1 Erhaltungszonen im Sinne von Artikel 33 der Raumplanungsverordnung 2) dienen
+1 Erhaltungszonen im Sinne von Artikel 33 der Raumplanungsverordnung2) dienen
 der Erhaltung und Pflege der Kleinsiedlungen unter Wahrung der bestehenden Bausubstanz und des Ortsbildes sowohl hinsichtlich des Charakters der ganzen Kleinsiedlung als auch der Erscheinung der einzelnen Gebäude.
 2 Zulässig sind Wohnbauten sowie mässig störende Betriebe
 § 16
@@ -170,7 +170,7 @@ dienen.
 SR 700
 SR 700.1
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 700.1
 
@@ -187,7 +187,7 @@ Zone zuzuweisen.
 § 17
 Deponiezonen
 1 Deponiezonen umfassen Gebiete, die für die Ablagerung von Abfällen gemäss
-Technischer Verordnung über Abfälle2) bestimmt sind.
+Technischer Verordnung über Abfälle1) bestimmt sind.
 2 Bauten und Anlagen sind zulässig, wenn sie für den Deponiebetrieb notwendig
 sind. Sie werden nur befristet bewilligt und sind nach beendeter Ablagerung durch
 den Gesuchsteller oder den Eigentümer zu entfernen.
@@ -206,7 +206,7 @@ Ortsbild- und Umgebungsschutzzonen
 1 Ortsbild- und Umgebungsschutzzonen bezwecken den Schutz und die Erhaltung
 der schutzwürdigen Ortsbilder sowie deren charakteristische Umgebung.
 
-2)
+1)
 
 SR 814.600
 
@@ -215,7 +215,7 @@ SR 814.600
 700.1
 § 20
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 Zonen mit Gestaltungsplanpflicht
 
@@ -236,7 +236,7 @@ mit.
 
 3. Begriffe und Messweisen
 3.1. Ergänzende Vorschriften zur Interkantonalen Vereinbarung
-über die Harmonisierung der Baubegriffe (IVHB)
+über die Harmonisierung der Baubegriffe (IVHB)1)
 § 22
 Kleinbauten, Anbauten
 1 Klein- und Anbauten dürfen das Mass von 40 m² Gebäudefläche und die traufseitige Fassadenhöhe von 3.50 m nicht überschreiten.
@@ -246,13 +246,17 @@ Unterniveaubauten
 zwischen massgebendem Terrain und der darüber hinausragenden Decke der Unterniveaubaute (Mass f gemäss Figur 2.5 Anhang 2 IVHB), um nicht mehr als 1.00 m
 überschreiten.
 
+1)
+
 6
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
-
-§ 24
+RB 700.2
 
 700.1
+
+PBV
+
+§ 24
 
 Vorspringende und unbedeutend rückspringende Gebäudeteile
 
@@ -276,12 +280,11 @@ der Vollgeschosse und des Attikageschosses im Durchschnitt 3.20 m nicht übersch
 4 Die lichte Höhe darf 2.40 m nicht unterschreiten.
 5 Bei Decken, die der Dachneigung folgen sowie bei Umbauten können Ausnahmen
 von Absatz 4 zugelassen werden, sofern die Vorschriften nach § 42 eingehalten sind.
-6 Bei Bauten, die den Minergie- oder den Minergie-P-Baustandard erfüllen, wird bei
-der Berechnung der Gesamt- oder Fassadenhöhe die Isolation bei der Dachkonstruktion bis zu einer Stärke von maximal 20 cm nicht mitgezählt.
+6 Bei Bauten, die einen Minergie-Baustandard erfüllen, wird bei der Berechnung der
+Gesamt- oder Fassadenhöhe die Isolation bei der Dachkonstruktion bis zu einer Stärke von maximal 20 cm nicht mitgezählt. *
 § 27
 Untergeschosse
-1 Untergeschosse dürfen im Mittel aller Fassaden (Mass b gemäss Figur 6.2 Anhang
-2 IVHB) höchstens 0.80 m über die Fassadenlinie hinausragen.
+1 Untergeschosse dürfen im Mittel aller Fassaden (Mass b gemäss Figur 6.2 Anhang 2 IVHB) höchstens 0.80 m über die Fassadenlinie hinausragen.
 § 28
 Dachgeschosse
 1 Dachgeschosse gemäss Anhang 1 und 2 IVHB dürfen die kleine Kniestockhöhe
@@ -293,13 +296,13 @@ von 1.00 m und die grosse Kniestockhöhe von 4.00 m nicht überschreiten.
 700.1
 § 29
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 Attikageschosse
 
 Attikageschosse müssen bei einer der Längsfassaden um mindestens das Mass ihrer
-Höhe oder auf einer der Stirnseiten um mindestens 1/3 der Längsfassade von
-der Fassadenflucht zurückversetzt sein. *
+Höhe oder auf einer der Stirnseiten um mindestens 1/3 der Längsfassade von der
+Fassadenflucht zurückversetzt sein. *
 1
 
 § 30
@@ -314,7 +317,7 @@ wenn dadurch der vorgeschriebene Grenz- oder Gebäudeabstand unterschritten wird
 2 … *
 3 Dachvorsprünge dürfen den vorgeschriebenen Grenzabstand auf der ganzen Fassadenlänge maximal 1.00 m unterschreiten.
 4 Die Messweise der Abstände für Gebäude gemäss Ziffer 7.1 – 7.4 Anhang 1 zur
-IVHB1) gelten für andere Bauten und Anlagen sowie für die Berechnung der Abstände nach den §§ 74 – 76 des Gesetzes sinngemäss. *
+IVHB gelten für andere Bauten und Anlagen sowie für die Berechnung der Abstän de nach den § 74 – 76 des Gesetzes sinngemäss. *
 § 32
 Geschossflächenziffer, lichte Höhe
 1 Bei der Berechnung der Geschossflächenziffer müssen Flächen, deren lichte Höhe
@@ -330,13 +333,10 @@ Privilegierte Parkierungsanlagen *
 1 Werden für ein Gebäude unterirdische oder vollständig in das Gebäude integrierte
 Parkierungsanlagen erstellt, kann ein Zuschlag von 10 % auf die im Baureglement
 festgelegte Nutzungsziffer geltend gemacht werden. *
-1)
 
 8
 
-700.2
-
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 700.1
 
@@ -348,9 +348,7 @@ des Bauwerks ohne Parkierungsanlage als Nutzungsbonus geltend gemacht werden. *
 § 35
 Zuschlag für energieeffizientes Bauen
 1 Für energieeffizientes Bauen werden auf die im Baureglement oder in Sondernutzungsplänen festgelegten Nutzungsziffern folgende Zuschläge gewährt:
-1.
-10 % bei der Geschossflächen- und 5 % bei der Baumassenziffer für Gebäude,
-die den Minergie-Baustandard erfüllen oder deren opake Teile der Aussenhülle einen U-Wert von 0.15 W/m²K oder weniger und deren Fenster einen UWert von 1.0 W/m²K oder weniger einhalten.
+1. * …
 2.
 20 % bei der Geschossflächenziffer und 10 % bei der Baumassenziffer für Gebäude, die den Minergie-P-Baustandard erfüllen oder deren opake Teile der
 Aussenhülle einen U-Wert von 0.12 W/m²K oder weniger und deren Fenster
@@ -372,6 +370,9 @@ Zusammenbau
 Scheidmauer so zu erstellen, dass Mauermitte und Grenze zusammenfallen.
 2 Die Mauer ist als Brandmauer auszugestalten und hat den Anforderungen über den
 Schallschutz nach Artikel 32 der Lärmschutz-Verordnung1) zu genügen.
+3 Der Miteigentümer einer gemeinsamen Mauer ist berechtigt, diese in ihrer ganzen
+Stärke zu unterfangen oder zu erhöhen, sofern dies für die Baute des Nachbarn ohne
+Gefahr oder Schaden möglich ist
 
 1)
 
@@ -381,14 +382,11 @@ SR 814.41
 
 700.1
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
-Der Miteigentümer einer gemeinsamen Mauer ist berechtigt, diese in ihrer ganzen
-Stärke zu unterfangen oder zu erhöhen, sofern dies für die Baute des Nachbarn ohne
-Gefahr oder Schaden möglich ist
-4 Über die Art der Benutzung der Scheidmauer und den Einkauf entscheidet im
+Über die Art der Benutzung der Scheidmauer und den Einkauf entscheidet im
 Streitfall die zuständige Gemeindebehörde.
-3
+4
 
 § 38
 Höhere Häuser, Hochhäuser
@@ -418,27 +416,27 @@ Hindernisfreies Bauen
 1 Die Norm SN 521 500, Ausgabe 2009, des Schweizerischen Ingenieur- und Architektenvereins (SIA) betreffend hindernisfreie Bauten ist für öffentlich zugängliche
 Bauten und Anlagen sowie für Gebäude mit sechs oder mehr Wohnungen oder mehr
 als 50 Arbeitsplätzen verbindlich.
+§ 42
+Gesundheit
+1 Wohnbauten sind mit den erforderlichen Nebenräumen, sanitären Einrichtungen
+und der notwendigen natürlichen Belichtung zu versehen.
 
 10
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
-
-§ 42
-
 700.1
 
-Gesundheit
-
-Wohnbauten sind mit den erforderlichen Nebenräumen, sanitären Einrichtungen
-und der notwendigen natürlichen Belichtung zu versehen.
-1
+PBV
 
 § 43
+
 Waldabstand1)
-1 Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab der nach § 2
+
+Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab der nach § 2
 Absatz 4 des Waldgesetzes2) festgelegten Waldgrenze gemessen.
 2 Über Zustimmungen nach § 93 des Gesetzes zur Unterschreitung der Abstände
 nach § 75 des Gesetzes entscheidet das Kantonsforstamt.
+1
+
 § 44
 Gewässerabstand
 1 Der Abstand gegenüber Seen wird ab massgeblichem Hochwasserprofil gemessen.
@@ -459,28 +457,29 @@ Fliessgewässern beträgt mindestens 5 m ab Oberkante der Böschung oder Eindolu
 den Betrag, der innert zwei Jahren seit der rechtskräftigen Zuweisung zu Bauzonen
 gemäss § 63 des Gesetzes zur Beschaffung einer landwirtschaftlichen Ersatzbaute
 zur Selbstbewirtschaftung verwendet wird.
+2 Eine rechtskräftig festgesetzte Mehrwertabgabe wird bei der Beschaffung einer
+landwirtschaftlichen Ersatzbaute nach Absatz 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
+oder der Grundbucheintrag für deren Erwerb.
 1)
 2)
 3)
 
 Vom Bund genehmigt am 26. November 2012.
-921.1
-721.1
+RB 921.1
+RB 721.1
 
 11
 
 700.1
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
-Eine rechtskräftig festgesetzte Mehrwertabgabe wird bei der Beschaffung einer
-landwirtschaftlichen Ersatzbaute nach Absatz 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
-oder der Grundbucheintrag für deren Erwerb.
-3 Für die Bemessung des Bodenmehrwerts nach § 64 Absatz 2 des Planungs- und
-Baugesetzes2) wird der Verkehrswert nach der Zuweisung zur Bauzone auch für
-Grundstücke, die dem Bundesgesetz über das bäuerliche Bodenrecht 3) unterliegen, nach den Bestimmungen für nichtlandwirtschaftliche Grundstücke gemäss den
-§§ 12 – 19 der Schätzungsverordnung4) bestimmt. *
-2
+Für die Bemessung des Bodenmehrwerts nach § 64 Absatz 2 des Planungs- und
+Baugesetzes1) wird der Verkehrswert nach der Zuweisung zur Bauzone auch für
+Grundstücke, die dem Bundesgesetz über das bäuerliche Bodenrecht 2) unterliegen,
+nach den Bestimmungen für nichtlandwirtschaftliche Grundstücke gemäss § 12 – 19
+der Schätzungsverordnung3) bestimmt. *
+3
 
 § 45
 Verwendung
@@ -505,30 +504,31 @@ Spezialplanungen wie Entwicklungsschwerpunkte;
 2 Beiträge an die Kosten für Infrastrukturbauten, den öffentlichen Verkehr oder
 Erschliessungsanlagen sind nicht zulässig.
 § 45a * Freibetrag
-1 Von der Erhebung der Mehrwertabgabe nach § 64 Absatz 1 des Gesetzes wird abgesehen, soweit der Abgabebetrag Fr. 100.– nicht übersteigt.
+1 Von der Erhebung der Mehrwertabgabe nach § 64 Absatz 1 des Gesetzes wird abgesehen, soweit der Abgabebetrag Fr. 100 nicht übersteigt.
 § 46
 Kantonaler Spezialfinanzierungsfonds
 1 Über die Entnahmen aus dem kantonalen Spezialfinanzierungsfonds entscheidet im
 Rahmen der verfügbaren Mittel:
 1.
-das Departement bis zu einem Betrag von Fr. 100 000.–;
+das Departement bis zu einem Betrag von Fr. 100'000;
 2.
 der Regierungsrat über höhere Entnahmen.
+
+1)
 2)
 3)
-4)
 
 12
 
-700
+RB 700
 SR 211.412.11
-640.12
-
-RRV Planungs- und Baugesetz und IVHB (PBV)
-
-§ 47
+RB 640.12
 
 700.1
+
+PBV
+
+§ 47
 
 Mitteilung
 
@@ -552,7 +552,8 @@ Stundung nicht unterbrochen.
 § 50
 Kosten, Zuweisung
 1 Zur Deckung der Kosten für die Veranlagung steht der Steuerverwaltung eine
-Pauschale von Fr. 700.– pro Fall zu, welche von den vereinnahmten Mehrwertabga ben in Abzug gebracht wird.
+Pauschale von Fr. 700 pro Fall zu, welche von den vereinnahmten Mehrwertabgaben
+in Abzug gebracht wird.
 2 Die Steuerverwaltung veranlasst nach Abzug der Pauschalen gemäss Absatz 1
 durch quartalsweise Abrechnung die Zuweisung der Mehrwertabgaben je hälftig an
 die Spezialfinanzierungskonten von Gemeinde und Kanton.
@@ -564,7 +565,7 @@ richtet sich zusätzlich nach Artikel 18a Absatz 1 des Bundesgesetzes über die 
 2)
 3)
 
-640.1
+RB 640.1
 SR 700
 SR 700.1
 
@@ -573,7 +574,7 @@ SR 700.1
 700.1
 § 50b *
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 Meldepflicht bewilligungsfreier Solaranlagen
 
@@ -622,7 +623,7 @@ Schutzraumeingabe;
 
 SR 814.318.142.1
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 700.1
 
@@ -655,15 +656,14 @@ Bauvorhaben ausserhalb der Bauzone
 1 Die Auflage von Gesuchen für Bauvorhaben ausserhalb der Bauzone, mit Ausnahme geringfügiger Um- oder Anbauten ohne Auswirkungen auf die Umgebung und
 die Nutzungsordnung, ist rechtzeitig im kantonalen Amtsblatt zu publizieren.
 2 Allfällige Einsprachen gegen solche Vorhaben sind dem Amt für Raumplanung sowie den weiteren betroffenen kantonalen Stellen zur Kenntnis zu bringen.
-3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Artikel 24
-ff. des Bundesgesetzes über die Raumplanung3) erteilt werden kann.
+3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Artikel 24 ff. des Bundesgesetzes über die Raumplanung3) erteilt werden kann.
 
 1)
 2)
 3)
 
 SR 814.41
-731.11
+RB 731.11
 SR 700
 
 15
@@ -671,7 +671,7 @@ SR 700
 700.1
 § 53a *
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 Zustimmung
 
@@ -705,22 +705,22 @@ die Bauherrschaft auf, die beanstandeten Mängel innert angesetzter Frist nachzu
 Vorprüfung
 1 Als ausserordentlicher Aufwand im Sinne von § 120 des Gesetzes gelten Geschäfte, die zusätzlicher Besprechungen, Abklärungen oder Korrespondenz bedürfen oder
 besondere Schwierigkeiten aufweisen.
-2 Bemessung und Ansätze richten sich nach den §§ 5 und 9 Absatz 1 Ziffer 2 der
-Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden1).
+2 Bemessung und Ansätze richten sich nach § 5 und § 9 Absatz 1 Ziffer 2 der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden1).
 
 6. Übergangs- und Schlussbestimmungen
 § 56
 Anwendung bisherigen Rechtes
-1 Die Begriffe und Messweisen gemäss den §§ 4 – 12a der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 bleiben bis zur Anpassung des kommunalen Rechts, längstens aber bis zum Ablauf der Frist gemäss § 122
-des Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar. *
+1 Die Begriffe und Messweisen gemäss § 4 – § 12a der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 bleiben bis zur Anpassung
+des kommunalen Rechts, längstens aber bis zum Ablauf der Frist gemäss § 122 des
+Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar. *
 
 1)
 
 16
 
-631.1
+RB 631.1
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 700.1
 
@@ -749,7 +749,7 @@ Verordnung treten am 1. Januar 2013 in Kraft.
 
 700.1
 
-RRV Planungs- und Baugesetz und IVHB (PBV)
+PBV
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -759,12 +759,14 @@ Erlass
 § 24 Abs. 1
 § 24 Abs. 1, 1.
 § 24 Abs. 1, 2.
+§ 26 Abs. 6
 § 29 Abs. 1
 § 31 Abs. 2
 § 31 Abs. 4
 § 34
 § 34 Abs. 1
 § 34 Abs. 2
+§ 35 Abs. 1, 1.
 § 38 Abs. 1
 § 38 Abs. 1
 § 38 Abs. 2
@@ -789,12 +791,14 @@ Beschluss
 22.04.2014
 22.04.2014
 22.04.2014
+14.04.2020
 22.04.2014
 22.04.2014
 22.04.2014
 22.04.2014
 22.04.2014
 22.04.2014
+14.04.2020
 22.04.2014
 01.11.2016
 01.11.2016
@@ -817,12 +821,14 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.05.2014
+01.07.2020
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
+01.07.2020
 01.05.2014
 05.11.2016
 05.11.2016
@@ -846,11 +852,13 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 aufgehoben
 eingefügt
 Titel geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -873,12 +881,14 @@ Amtsblatt
 17/2014
 17/2014
 17/2014
+16/2020
 17/2014
 17/2014
 17/2014
 17/2014
 17/2014
 17/2014
+16/2020
 17/2014
 44/2016
 44/2016
@@ -895,6 +905,8 @@ Amtsblatt
 17/2014
 
 700.1
+
+PBV
 
 Anhang1)
 Umrechnungstabelle Ausnützungsziffer / Geschossflächenziffer (§ 57 der Verordnung)
