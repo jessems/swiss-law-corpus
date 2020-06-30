@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "732.1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/732.1/versions/3482/show_as_json"
+version: "2020-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/732.1/versions/4930/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den öffentlichen Verkehr
 
 (ÖV-Gesetz)
 
-Vom 27.09.1992 (Stand 01.01.2009)
+Vom 27.09.1992 (Stand 01.07.2020)
 
 Der Kantonsrat von Solothurn
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Das Gesetz gilt für alle Unternehmen, die im Interesse des Kantons im öffentlichen Verkehr, inklusive Verkehr von Volksschulen und Kindergärten, tätig sind.\*
+<sup>1</sup> Das Gesetz gilt für alle Unternehmen, die im Interesse des Kantons im öffentlichen Verkehr, inklusive Transporte im Sinne von § 9 Absatz 3, tätig sind.\*
 
 <sup>2</sup> \*
 
@@ -110,7 +110,7 @@ beschliesst:
 
 <sup>2</sup> Die finanziellen Leistungen des Kantons können davon abhängig gemacht werden, dass auch der Bund, Nachbarkantone, Einwohnergemeinden oder weitere Interessierte angemessene Leistungen erbringen.
 
-<sup>3</sup> Der Kanton trägt die Kosten der Schulträger für den Transport der Besucher von Volksschulen und Kindergärten, sofern der Weg weit oder beschwerlich ist. Einzelheiten regelt der Regierungsrat durch Verordnung.\*
+<sup>3</sup> Der Kanton trägt die Kosten der Schulträger für den Transport der Schüler der öffentlichen Volksschulen sowie der öffentlichen progymnasialen und gymnasialen Klassen, die der obligatorischen Schulzeit zugerechnet werden, sofern der Weg weit oder beschwerlich ist. Einzelheiten regelt der Regierungsrat durch Verordnung.\*
 
 <sup>4</sup> Die Kantonsleistungen werden aus allgemeinen Staatsmitteln finanziert. Vorbehalten bleibt Absatz 5.
 
@@ -250,6 +250,8 @@ GS 92, 620
 | 01.07.2009 | 01.01.2009 | § 10 Abs. 6 | eingefügt | - |
 | 01.07.2009 | 01.01.2009 | § 13<sup>bis</sup> | eingefügt | - |
 | 01.07.2009 | 01.01.2009 | § 15 | totalrevidiert | - |
+| 28.01.2020 | 01.07.2020 | § 2 Abs. 1 | geändert | GS 2020, 4 |
+| 28.01.2020 | 01.07.2020 | § 9 Abs. 3 | geändert | GS 2020, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -258,6 +260,7 @@ GS 92, 620
 | Erlass | 27.09.1992 | 01.01.1993 | Erstfassung | GS 92, 620 |
 | § 1 Abs. 1, a) | 28.08.2007 | 01.01.2007 | geändert | - |
 | § 2 Abs. 1 | 28.08.2007 | 01.01.2007 | geändert | - |
+| § 2 Abs. 1 | 28.01.2020 | 01.07.2020 | geändert | GS 2020, 4 |
 | § 2 Abs. 2 | 28.08.2007 | 01.01.2007 | aufgehoben | - |
 | § 2 Abs. 3 | 28.08.2007 | 01.01.2007 | aufgehoben | - |
 | § 2 Abs. 4 | 28.08.2007 | 01.01.2007 | aufgehoben | - |
@@ -269,6 +272,7 @@ GS 92, 620
 | § 7 Abs. 2, c) | 28.08.2007 | 01.01.2007 | geändert | - |
 | § 7 Abs. 3 | 28.08.2007 | 01.01.2007 | geändert | - |
 | § 9 Abs. 3 | 01.07.2009 | 01.01.2009 | geändert | - |
+| § 9 Abs. 3 | 28.01.2020 | 01.07.2020 | geändert | GS 2020, 4 |
 | § 10 | 28.08.2007 | 01.01.2007 | totalrevidiert | - |
 | § 10 Abs. 1 | 01.07.2009 | 01.01.2008 | geändert | - |
 | § 10 Abs. 6 | 01.07.2009 | 01.01.2009 | eingefügt | - |
