@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "420.200"
 title: "Kantonales Gesetz über die Berufsbildung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/420.200/versions/4090/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/420.200/versions/5975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3626"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonales Gesetz über die Berufsbildung
 
-Vom 12. September 2007 (Stand 1. Januar 2017)
+Vom 12. September 2007 (Stand 1. Juli 2020)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -213,13 +213,13 @@ Es kann für andere Ausbildungen spezielle Kommissionen bestellen.
 
 ###### § 23 Änderung der Dauer der beruflichen Grundbildung
 
-<sup>1</sup> Über Gesuche gemäss Art. 18 Abs. 1 des Bundesgesetzes entscheidet die zuständige Verwaltungsabteilung im Einvernehmen mit der Berufsfachschule und den Lehrvertragsparteien sowie gegebenenfalls dem Kinder- und Jugendgesundheitsdienst.
+<sup>1</sup> Über Gesuche gemäss Art. 18 Abs. 1 des Bundesgesetzes entscheidet die zuständige Verwaltungsabteilung im Einvernehmen mit der Berufsfachschule und den Lehrvertragsparteien sowie gegebenenfalls dem Kinder- und Jugendgesundheitsdienst[^2].
 
-###### § 24 Kinder- und Jugendgesundheitsdienst
+###### § 24 Kinder- und Jugendgesundheitsdienst[^3]
 
-<sup>1</sup> Der Kinder- und Jugendgesundheitsdienst entscheidet, ob für einzelne Lernende eine ärztliche Untersuchung durchzuführen ist.
+<sup>1</sup> Der Kinder- und Jugendgesundheitsdienst[^4] entscheidet, ob für einzelne Lernende eine ärztliche Untersuchung durchzuführen ist.
 
-<sup>2</sup> In Berufen, die Gefahren für die Gesundheit der Jugendlichen aufweisen, kann der Kinder- und Jugendgesundheitsdienst eine ärztliche Überwachung während der Dauer der beruflichen Grundbildung anordnen.
+<sup>2</sup> In Berufen, die Gefahren für die Gesundheit der Jugendlichen aufweisen, kann der Kinder- und Jugendgesundheitsdienst[^5] eine ärztliche Überwachung während der Dauer der beruflichen Grundbildung anordnen.
 
 <sup>3</sup> Die Kosten für die ärztliche Untersuchung trägt der Lehrbetrieb.
 
@@ -425,9 +425,9 @@ Es kann für andere Ausbildungen spezielle Kommissionen bestellen.
 
 <sup>1</sup> Im Rahmen dieses Gesetzes erlassene Verfügungen bzw. Einspracheentscheide können vorbehältlich anderer Vorschriften nach den Bestimmungen des Organisationsgesetzes vom 22. April 1976 angefochten werden.
 
-###### § 51 Überweisung mit Antrag \*
+###### § 51 Strafbestimmungen \*
 
-<sup>1</sup> Das Strafverfahren richtet sich nach dem Bundesgesetz über die Berufsbildung vom 13. Dezember 2002, den Vorschriften des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 sowie der Strafprozessordnung vom 8. Januar 1997[^2].
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und dessen Ausführungsbestimmungen sowie den gestützt darauf erlassenen Anordnungen der zuständigen Verwaltungsabteilung zuwiderhandelt, wird mit Busse bestraft. \*
 
 # XI. Interkantonale und regionale Zusammenarbeit
 
@@ -451,7 +451,7 @@ Es kann für andere Ausbildungen spezielle Kommissionen bestellen.
 
 ###### § 55 Wirksamkeit
 
-<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.[^3]
+<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt.[^6]
 
 KB 15.09.2007
 
@@ -472,8 +472,9 @@ KB 15.09.2007
 | 11.12.2013 | 26.01.2014 | Titel IX. | geändert | - |
 | 11.12.2013 | 26.01.2014 | § 45 | Titel geändert | - |
 | 11.12.2013 | 26.01.2014 | § 45 Abs. 4 | geändert | - |
-| 03.06.2015 | 01.07.2016 | § 51 | Titel geändert | KB 06.06.2015 |
 | 13.04.2016 | 01.01.2017 | § 45 Abs. 1<sup>bis</sup> | geändert | KB 16.04.2016 |
+| 13.02.2019 | 01.07.2020 | § 51 | Titel geändert | KB 16.02.2019 |
+| 13.02.2019 | 01.07.2020 | § 51 Abs. 1 | geändert | KB 16.02.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -493,8 +494,12 @@ KB 15.09.2007
 | § 45 Abs. 1<sup>ter</sup> | 11.11.2009 | 29.12.2009 | eingefügt | - |
 | § 45 Abs. 4 | 11.12.2013 | 26.01.2014 | geändert | - |
 | § 50 | 14.10.2009 | 29.11.2009 | totalrevidiert | - |
-| § 51 | 03.06.2015 | 01.07.2016 | Titel geändert | KB 06.06.2015 |
+| § 51 | 13.02.2019 | 01.07.2020 | Titel geändert | KB 16.02.2019 |
+| § 51 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: SR 412.10.
-[^2]: § 51: Diese Strafprozessordnung (StPO) ist aufgehoben. Massgebend sind jetzt die StPO vom 5. 10. 2007 (SR 312.0) und das Einführungsgesetz zur StPO vom 13. 10. 2010 (SG 257.100).
-[^3]: Wirksam seit 1. 2. 2008.
+[^2]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+[^3]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+[^4]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+[^5]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+[^6]: Wirksam seit 1. 2. 2008.
