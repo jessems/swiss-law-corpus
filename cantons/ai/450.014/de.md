@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "450.014"
 title: "Standeskommissionsbeschluss über die Naturschutzbeiträge"
 lang: "de"
-version: "2018-01-02"
-source: "https://ai.clex.ch/api/de/texts_of_law/450.014/versions/1652/show_as_json"
+version: "2020-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/450.014/versions/2134/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1662"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Naturschutzbeiträge
 
-vom 20.12.2016 (Stand 02.01.2018)
+vom 20.12.2016 (Stand 01.07.2020)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -41,7 +41,9 @@ beschliesst:
 - b) wenn wiederholt nach der Schnittperiode gemäht wird und dadurch Schäden beispielsweise durch Fahrspuren entstehen;
 - c) wenn überhaupt nicht gemäht wird.
 
-<sup>4</sup> Die Fachstelle für Natur- und Landschaftsschutz kann nach Anhören des Bezirks Abweichungen von den Schnittperioden oder das gänzliche Unterlassen des Mähens bewilligen, wenn sich das Einhalten der Schnittperioden wegen der Witterung, insbesondere bei aussergewöhnlich niederschlagsreichen Vegetationszeiten, ungünstig auf die Mähwiesen in Naturschutzflächen auswirken würde. Erfolgt die Bewirtschaftung in Übereinstimmung mit den bewilligten Abweichungen, werden keine Kürzungen vorgenommen.
+<sup>4</sup> Je eine delegierte Person jedes Bezirksrates und eine Vertretung der Fachstelle für Natur- und Landschaftsschutz bilden die Arbeitsgruppe Schnittperioden. \*
+
+<sup>5</sup> Die Arbeitsgruppe Schnittperioden kann Abweichungen von den Schnittperioden oder einen Verzicht auf das Mähen bewilligen, wenn sich das Einhalten der Schnittperioden wegen der Witterung, insbesondere bei aussergewöhnlich niederschlagsreichen Zeiten, ungünstig auf die Naturschutzflächen auswirken würde. Erfolgt die Bewirtschaftung im Rahmen bewilligter Abweichungen und Verzichte, werden keine Beitragskürzungen vorgenommen. \*
 
 ###### Art. 2 Weitere Massnahmen a) Grundsatz
 
@@ -177,7 +179,7 @@ beschliesst:
 
 <sup>4</sup> Bei Streitigkeiten über Sanktionen erlässt die Fachstelle für Natur- und Landschaftsschutz eine Verfügung.
 
-###### Art. 17 Mindest-abgeltung
+###### Art. 17 Mindestabgeltung \*
 
 <sup>1</sup> Unterschreiten die jährlichen Abgeltungen an einen Bewirtschafter oder Grundeigentümer insgesamt Fr. 10.--, werden sie nicht ausbezahlt.
 
@@ -195,6 +197,9 @@ cGS -
 |---|---|---|---|---|
 | 20.12.2016 | 01.01.2017 | Erlass | Erstfassung | - |
 | 02.01.2018 | 02.01.2018 | Art. 1 Abs. 1, a<sup>bis</sup>) | eingefügt | - |
+| 23.06.2020 | 01.07.2020 | Art. 1 Abs. 4 | geändert | 2020-16 |
+| 23.06.2020 | 01.07.2020 | Art. 1 Abs. 5 | eingefügt | 2020-16 |
+| 23.06.2020 | 01.07.2020 | Art. 17 | Titel geändert | 2020-16 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -202,3 +207,6 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 20.12.2016 | 01.01.2017 | Erstfassung | - |
 | Art. 1 Abs. 1, a<sup>bis</sup>) | 02.01.2018 | 02.01.2018 | eingefügt | - |
+| Art. 1 Abs. 4 | 23.06.2020 | 01.07.2020 | geändert | 2020-16 |
+| Art. 1 Abs. 5 | 23.06.2020 | 01.07.2020 | eingefügt | 2020-16 |
+| Art. 17 | 23.06.2020 | 01.07.2020 | Titel geändert | 2020-16 |
