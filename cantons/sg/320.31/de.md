@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.31"
 title: "Taxordnung des Kantonsspitals St.Gallen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.31/versions/2229/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.31/versions/2974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17295"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Taxordnung<br>des Kantonsspitals St.Gallen
 
-vom 15.12.2016 (Stand 01.01.2017)
+vom 15.12.2016 (Stand 01.07.2020)
 
 Der Verwaltungsrat der Spitalverbunde
 
@@ -31,15 +31,11 @@ als Taxordnung:[^2]
 
 ###### Art. 2 Taxtarif
 
-<sup>1</sup> Der Verwaltungsrat der Spitalverbunde erlässt gestützt auf diesen Erlass einen Taxtarif für das Kantonsspital St.Gallen, der die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthält.
+<sup>1</sup> Der Verwaltungsrat der Spitalverbunde erlässt gestützt auf diesen Erlass je einen Taxtarif für das Kantonsspital St.Gallen, das Institut für Rechtsmedizin am Kantonsspital St.Gallen und die Rettung St.Gallen, welche die jeweils gültigen betragsmässigen Preise und Abrechnungsregeln enthalten.\*
 
-###### Art. 3 Pauschalpreisreglement für Selbstzahlerinnen und Selbstzahler
+###### Art. 3\* …
 
-<sup>1</sup> Die Geschäftsleitung des Kantonsspitals St.Gallen erlässt gestützt auf diesen Erlass und den Taxtarif ein Pauschalpreisreglement für Selbstzahlerinnen und Selbstzahler.
-
-###### Art. 4 Eingriffsliste
-
-<sup>1</sup> Die Geschäftsleitung des Kantonsspitals St.Gallen erlässt gestützt auf diesen Erlass und den Taxtarif eine Eingriffsliste für die Kategorisierung der Eingriffe der Halbprivat- und Privatpatientinnen und -patienten.
+###### Art. 4\* …
 
 ###### Art. 5 Vereinbarungen
 
@@ -124,7 +120,7 @@ als Taxordnung:[^2]
 
 <sup>2</sup> Bei Wahleintritt ist der Kostenvorschuss spätestens am Eintrittstag zu leisten.
 
-<sup>3</sup> Ansonsten richten sich die Leistungen der Selbstzahlerinnen und Selbstzahler nach dem Pauschalpreisreglement nach Art. 3 dieses Erlasses.
+<sup>3</sup> …\*
 
 # (3.) III. Preise
 
@@ -136,8 +132,8 @@ als Taxordnung:[^2]
 
 - a) Fallpauschalen nach SwissDRG[^16];
 - b) Sonderentgelte (insbesondere Zusatzentgelte) gemäss SwissDRG;
-- c) Zuschläge für besondere Leistungen nach dem Taxtarif des Kantonsspitals St.Gallen;
-- d) Entgelte für Halbprivat- und Privatpatientinnen und -patienten nach dem Taxtarif des Kantonsspitals St.Gallen.
+- c)\* Taxen für besondere Leistungen nach dem Taxtarif des Kantonsspitals St.Gallen;
+- d)\* Entgelte für Halbprivat- und Privatpatientinnen und -patienten nach den Verträgen mit den Zusatzversicherern und dem Taxtarif des Kantonsspitals St.Gallen.
 
 <sup>2</sup> Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton St.Gallen werden der einweisenden Behörde diejenigen Kosten in Rechnung gestellt, die nach Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^17] nicht von einem Versicherer übernommen werden.
 
@@ -160,7 +156,8 @@ als Taxordnung:[^2]
 <sup>1</sup> Stationären Halbprivat- und Privatpatientinnen und -patienten werden zusätzlich zu den Kosten der allgemeinen Abteilung in Rechnung gestellt:
 
 - a) Zuschlag für Hotellerie (Komfortzuschlag für Ein- oder Zweibettzimmer), ausgenommen in der Zentralen Notfallaufnahme, auf der Intensivstation und auf der Neonatologie;
-- b) Zuschlag für freie Arztwahl.
+- b)\* Zuschlag für freie Arztwahl;
+- c)\* Zuschlag für Service.
 
 <sup>2</sup> Für den Ein- und den Austrittstag wird jeweils der volle Zuschlag für Hotellerie sowie freie Arztwahl verrechnet.
 
@@ -201,11 +198,11 @@ als Taxordnung:[^2]
 
 ###### Art. 20 Publikation
 
-<sup>1</sup> Dieser Erlass wird in der Gesetzessammlung des Kantons St.Gallen sowie auf der Internetseite des Kantonsspitals St.Gallen[^20] publiziert.[^21]
+<sup>1</sup> Dieser Erlass wird in der Gesetzessammlung des Kantons St.Gallen sowie auf der Internetseite des Kantonsspitals St.Gallen[^20] publiziert.[^21], [^22]\*
 
-<sup>2</sup> Der Taxtarif des Kantonsspitals St.Gallen wird auf dessen Internetseite[^22] publiziert.
+<sup>2</sup> Die Taxtarife des Kantonsspitals St.Gallen, des Instituts für Rechtsmedizin am Kantonsspital St.Gallen und der Rettung St.Gallen werden auf dessen Internetseiten[^23] publiziert.\*
 
-<sup>3</sup> Das Pauschalpreisreglement für Selbstzahlerinnen und Selbstzahler und die Eingriffsliste des Kantonsspitals St.Gallen werden auf dessen Internetseite[^23] publiziert.
+<sup>3</sup> …\*
 
 nGS 2017-016
 
@@ -214,12 +211,34 @@ nGS 2017-016
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-016 | 15.12.2016 | 01.01.2017 |
+| Art. 2, Abs. 1 | geändert | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 3 | aufgehoben | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 4 | aufgehoben | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 13, Abs. 3 | aufgehoben | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 14, Abs. 1, c) | geändert | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 14, Abs. 1, d) | geändert | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 16, Abs. 1, b) | geändert | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 16, Abs. 1, c) | eingefügt | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 20, Abs. 1 | geändert | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 20, Abs. 2 | geändert | 2020-047 | 15.05.2020 | 01.07.2020 |
+| Art. 20, Abs. 3 | aufgehoben | 2020-047 | 15.05.2020 | 01.07.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 15.12.2016 | 01.01.2017 | Erlass | Grunderlass | 2017-016 |
+| 15.05.2020 | 01.07.2020 | Art. 2, Abs. 1 | geändert | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 3 | aufgehoben | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 4 | aufgehoben | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 13, Abs. 3 | aufgehoben | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 14, Abs. 1, c) | geändert | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 14, Abs. 1, d) | geändert | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 16, Abs. 1, b) | geändert | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 16, Abs. 1, c) | eingefügt | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 20, Abs. 1 | geändert | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 20, Abs. 2 | geändert | 2020-047 |
+| 15.05.2020 | 01.07.2020 | Art. 20, Abs. 3 | aufgehoben | 2020-047 |
 
 [^1]: sGS 320.2.
 [^2]: Im Amtsblatt veröffentlicht am 9. Januar 2017, ABl 2017, 97 ff.; in Vollzug ab 1. Januar 2017.
@@ -242,5 +261,5 @@ nGS 2017-016
 [^19]: Art. 20a der Verordnung des EDI über Leistungen in der obligatorischen Krankenversicherung, SR 832.112.31.
 [^20]: www.kssg.ch.
 [^21]: Art. 35 Abs. 2 des Statuts der Spitalverbunde des Kantons St.Gallen, sGS 320.30.
-[^22]: www.kssg.ch.
-[^23]: www.kssg.ch.
+[^22]: Ziff. 4 Bst. j der Eigentümerstrategie des Kantons St.Gallen für die Spitalverbunde (RRB 2017/609).
+[^23]: www.kssg.ch, www.rechtsmedizin.kssg.ch, www.retttung-sg.ch.
