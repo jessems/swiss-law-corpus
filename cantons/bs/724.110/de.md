@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.110"
 title: "Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2020-02-20"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.110/versions/4815/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.110/versions/4954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes
 
 (NöRV)
 
-Vom 14. Februar 2017 (Stand 20. Februar 2020)
+Vom 14. Februar 2017 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -514,8 +514,8 @@ Lautet die Dienstbarkeit zugunsten eines Grundstücks, so weist der Dienstbarkei
 <sup>1</sup> Zur Vollstreckung von Verfügungen ergreift das Tiefbauamt folgende Massnahmen:
 
 - a) Ersatzvornahme durch das Tiefbauamt selbst oder durch beauftragte Dritte auf Kosten der säumigen oder verhinderten Pflichtigen. Die Kosten sind durch eine besondere Verfügung festzusetzen.
-- b) Überweisung mit Antrag an die Staatsanwaltschaft wegen Widerhandlung gegen § 56 Übertretungsstrafgesetz.
-- c) Überweisung mit Antrag an die Staatsanwaltschaft wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
+- b) \* Einleitung eines Strafverfahrens wegen Widerhandlung gegen § 48 Abs. 1 NöRG und § 14 Abs. 1 lit. a des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019 .
+- c) \* Einleitung eines Strafverfahrens wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, soweit keine andere Strafbestimmung anwendbar ist.
 
 <sup>2</sup> Bevor das Tiefbauamt zu Zwangsmitteln greift, droht es sie den Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
 
@@ -581,6 +581,8 @@ KB 25.02.2017
 |---|---|---|---|---|
 | 14.02.2017 | 26.02.2017 | Erlass | Erstfassung | KB 25.02.2017 |
 | 11.02.2020 | 20.02.2020 | § 49 Abs. 2, lit. d) | geändert | KB 15.02.2020 |
+| 05.05.2020 | 01.07.2020 | § 61 Abs. 1, lit. b) | geändert | KB 09.05.2020 |
+| 05.05.2020 | 01.07.2020 | § 61 Abs. 1, lit. c) | geändert | KB 09.05.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -588,3 +590,5 @@ KB 25.02.2017
 |---|---|---|---|---|
 | Erlass | 14.02.2017 | 26.02.2017 | Erstfassung | KB 25.02.2017 |
 | § 49 Abs. 2, lit. d) | 11.02.2020 | 20.02.2020 | geändert | KB 15.02.2020 |
+| § 61 Abs. 1, lit. b) | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 61 Abs. 1, lit. c) | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
