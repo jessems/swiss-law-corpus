@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.200"
 title: "Gesetz über das Kantons- und das Gemeindebürgerrecht"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.200/versions/1890/show_as_json"
+version: "2020-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.200/versions/2833/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1698"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Kantons- und das Gemeindebürgerrecht
 
 (KBüG)
 
-Vom 12.03.2013 (Stand 01.01.2014)
+Vom 12.03.2013 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -70,15 +70,17 @@ beschliesst:
 
 <sup>2</sup> Die Integrationsvoraussetzungen müssen auch im Zeitpunkt des Entscheids von Gemeinde und Kanton erfüllt sein.
 
-###### § 6 Sprachliche und staatsbürgerliche Kenntnisse
+###### § 6 \* …
 
-<sup>1</sup> Die sprachlichen Kenntnisse sind ausreichend, wenn sie eine Teilnahme am gesellschaftlichen Leben, namentlich Alltagsgespräche in deutscher Sprache, ermöglichen.
+###### § 6a \* Staatsbürgerliche Kenntnisse
 
-<sup>2</sup> Die staatsbürgerlichen Kenntnisse sind ausreichend, wenn Grundkenntnisse der gesellschaftlichen und politischen Verhältnisse in der Schweiz, im Kanton und in der Gemeinde bestehen, die insbesondere zur Teilnahme am politischen Leben befähigen sowie die Ausübung der politischen Rechte ermöglichen.
+<sup>1</sup> Die staatsbürgerlichen Kenntnisse (Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse) über die Schweiz und den Kanton Aargau werden vor der Gesuchseinreichung mittels eines gebührenpflichtigen kantonalen Tests durch die Gemeinden geprüft.
 
-<sup>3</sup> Die sprachlichen und staatsbürgerlichen Kenntnisse werden vor dem Einbürgerungsgespräch getestet.
+<sup>2</sup> Der Test der staatsbürgerlichen Kenntnisse ist bestanden, wenn mindestens drei Viertel der Fragen korrekt beantwortet sind.
 
-<sup>4</sup> Die Testergebnisse dienen einer ersten Einschätzung des Kenntnisstands. Die Gesamtbeurteilung der Kenntnisse erfolgt anlässlich des Einbürgerungsgesprächs.
+<sup>3</sup> Der durch die Gemeinden ausgestellte Nachweis über den bestandenen Test der staatsbürgerlichen Kenntnisse ist mit dem Einbürgerungsgesuch einzureichen.
+
+<sup>4</sup> Die Grundkenntnisse der geografischen, historischen, politischen und gesellschaftlichen Verhältnisse in der Gemeinde können anlässlich des Einbürgerungsgesprächs überprüft werden.
 
 ###### § 7 Achtung der Werte der Verfassung
 
@@ -115,7 +117,7 @@ beschliesst:
 - b) eine aktive Bildungstätigkeit oder entsprechende Bemühungen nachweist oder
 - c) ihre Lebenskosten und Unterhaltspflichten auf absehbare Zeit durch Einkommen, Vermögen und Leistungen Dritter, auf die ein Rechtsanspruch besteht, decken kann.
 
-<sup>2</sup> Die gesuchstellende Person darf drei Jahre vor Einreichung des Gesuchs und während des Verfahrens keine Leistungen aus der Sozialhilfe bezogen haben. In begründeten Fällen kann von dieser Vorgabe abgewichen werden.
+<sup>2</sup> Wer in den zehn Jahren unmittelbar vor der Gesuchstellung oder während des Einbürgerungsverfahrens Sozialhilfe bezieht, erfüllt nicht das Erfordernis der Teilnahme am Wirtschaftsleben oder des Erwerbs von Bildung, ausser die bezogene Sozialhilfe wird vollständig zurückerstattet. \*
 
 <sup>3</sup> Die gesuchstellende Person hat ihren finanziellen Verpflichtungen nachzukommen. Der Nachweis dafür erfolgt durch Vorlage eines Betreibungsregisterauszugs.
 
@@ -418,12 +420,18 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 12.03.2013 | 01.01.2014 | Erlass | Erstfassung | 2013/7-04 |
+| 07.05.2019 | 01.07.2020 | § 6 | aufgehoben | 2020/5-03 |
+| 07.05.2019 | 01.07.2020 | § 6a | eingefügt | 2020/5-03 |
+| 07.05.2019 | 01.07.2020 | § 9 Abs. 2 | geändert | 2020/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.03.2013 | 01.01.2014 | Erstfassung | 2013/7-04 |
+| § 6 | 07.05.2019 | 01.07.2020 | aufgehoben | 2020/5-03 |
+| § 6a | 07.05.2019 | 01.07.2020 | eingefügt | 2020/5-03 |
+| § 9 Abs. 2 | 07.05.2019 | 01.07.2020 | geändert | 2020/5-03 |
 
 [^1]: SAR 271.200
 [^2]: SAR 171.100
