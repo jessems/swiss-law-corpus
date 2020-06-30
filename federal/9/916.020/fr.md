@@ -5,367 +5,181 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20200101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-752-20200701-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la production primaire
-
 916.020
+
+Ordonnance<br>sur la production primaire
 
 (OPPr)
-du 23 novembre 2005 (Etat le 1er janvier 2020)
+
+du 23 novembre 2005 (Etat le 1<sup>er</sup> juillet 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
-vu les art. 159a, 177 et 181, al. 3, de la loi du 29 avril 1998 sur l’agriculture2,
+
+vu les art. 10, al. 3, let. a, et 44, de la loi du 20 juin 2014 sur les denrées alimentaires[^1], <br>vu les art. 159*a*, 177 et 181, al. 3, de la loi du 29 avril 1998 sur l’agriculture[^2],[^3]
+
 arrête:
 
-Art. 1
+###### Art. 1 Champ d’application
 
-Champ d’application
+<sup>1</sup> La présente ordonnance s’applique aux exploitations pratiquant la production primaire.
 
-1 La
+<sup>2</sup>
 
-présente ordonnance s’applique aux exploitations pratiquant la production
-primaire.
+Elle s’applique également:
 
-2 Elle s’applique également:
+- a. à l’entreposage de produits primaires sur le lieu de production;
+- b. au traitement, sur le lieu de production, de produits primaires destinés à la commercialisation, pour autant que le traitement n’ait pas pour effet d’en modifier sensiblement la nature;
+- c. au traitement de produits primaires destinés à être utilisés comme aliments pour animaux dans l’exploitation qui les a produits;
+- d. au transport de produits primaires jusque chez le premier acquéreur.
 
-a.
+<sup>3</sup> …[^4]
 
-à l’entreposage de produits primaires sur le lieu de production;
-
-b.
-
-au traitement, sur le lieu de production, de produits primaires destinés à la
-commercialisation, pour autant que le traitement n’ait pas pour effet d’en
-modifier sensiblement la nature;
-
-c.
-
-au traitement de produits primaires destinés à être utilisés comme aliments
-pour animaux dans l’exploitation qui les a produits;
-
-d.
-
-au transport de produits primaires jusque chez le premier acquéreur.
-
-3 …3
-
-Art. 2
-
-Définitions
+###### Art. 2 Définitions
 
 Dans la présente ordonnance, on entend par:
-a.
 
-production primaire: la production, l’élevage et la culture de produits primaires, y compris la récolte, la traite et la production d’animaux de rente
-avant l’abattage.
+- a. *production primaire*: la production, l’élevage et la culture de produits primaires, y compris la récolte, la traite et la production d’animaux de rente avant l’abattage.
+- b. *produits primaires*: les plantes, les animaux et les produits issus de la production primaire d’origine végétale ou animale qui sont destinés à la consommation humaine ou à la consommation animale.
 
-b.
+###### Art. 3 Enregistrement
 
-produits primaires: les plantes, les animaux et les produits issus de la production primaire d’origine végétale ou animale qui sont destinés à la consommation humaine ou à la consommation animale.
+<sup>1</sup> Les exploitations actives dans la production primaire doivent notifier leur activité au service cantonal compétent, pour autant qu’elles ne soient pas déjà enregistrées en vertu de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture<sup>[^5]</sup>. Les services cantonaux compétents transmettent la notification à l’Office fédéral de l’agriculture (OFAG).[^6]
 
-RO 2005 5545
-1
-[RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe
-ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II,
-2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I].
-Voir actuellement la L du 20 juin 2014 (RS 817.0).
-2
-RS 910.1
-3
-Abrogé par le ch. II de l’O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5169).
+<sup>2</sup>
 
-1
+La notification obligatoire visée à l’al. 1 n’est pas applicable aux exploitations qui remplissent les critères suivants:
 
-916.020
-Art. 3
+- a. la surface de l’exploitation est inférieure à 1 hectare de surface agricole utile, 30 ares de cultures spéciales au sens de l’art. 15 de l’ordonnance du 7 décembre 1998 sur la terminologie agricole (OTerm)[^7] ou 10 ares de surfaces cultivées toute l’année sous abri au sens de l’art. 14, al. 1, let. e, OTerm;
+- b. l’exploitation ne doit pas être enregistrée selon les art. 7, 18*a* ou 21 de l’ordonnance du 27 juin 1995 sur les épizooties[^8];
+- c. l’exploitation remet exclusivement ses produits primaires en petites quantités à des consommateurs directement ou par l’intermédiaire de commerces locaux pratiquant la vente au détail.[^9]
 
-Production agricole
+<sup>3</sup> L’OFAG[^10] tient un registre des exploitations annoncées. Il édicte à l’intention des cantons des directives concernant la manière de recueillir les données.
 
-Enregistrement
+###### Art. 4 Obligations des exploitations
 
-1 Les exploitations actives dans la production primaire doivent notifier leur activité
+<sup>1</sup> Les exploitations actives dans la production primaire doivent tout mettre en œuvre pour garantir la sécurité des denrées alimentaires et des aliments pour animaux.
 
-au service cantonal compétent, pour autant qu’elles ne soient pas déjà enregistrées,
-en vertu de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le
-domaine de l’agriculture4. Les services cantonaux compétents transmettent la notification à l’Office fédéral de l’agriculture.5
-2 La notification obligatoire visée à l’al. 1 n’est pas applicable aux exploitations:
+<sup>2</sup> Elles sont responsables de la sécurité des produits primaires.
 
-a.
+<sup>3</sup>
 
-qui vendent exclusivement leurs produits primaires à des consommateurs
-directement ou par l’intermédiaire de commerces locaux pratiquant la vente
-au détail; ou
+Elles veillent à ce que:
 
-b.6 qui n’ont pas droit au versement des paiements directs selon l’art. 5 de
-l’ordonnance du 23 octobre 2013 sur les paiements directs7 et qui ne doivent
-pas être enregistrées selon l’art. 7 ou 18a de l’ordonnance du 27 juin 1995
-sur les épizooties8.
-3 L’Office fédéral de l’agriculture tient un registre des exploitations annoncées. Il
+- a. le personnel ne souffre pas d’une maladie aiguë, transmise par des denrées alimentaires;
+- b. le personnel soit informé en matière de mesures sanitaires;
+- c. des contaminations par les animaux, les parasites, les déchets, l’air, l’eau et le sol ainsi que par des résidus de substances chimiques et les emballages des aliments pour animaux soient évitées;
+- d. les produits primaires soient produits, entreposés, traités et transportés de manière à ce que leur qualité hygiénique et leur propreté ne soient pas altérées;
+- e. les résultats des analyses effectuées sur des échantillons de matériel végétal, animal ou de toute autre nature et revêtant une importance pour la santé humaine ou animale soient pris en considération;
+- f. lors de l’arrivée de nouveaux animaux dans un cheptel, des mesures de sécurité soient prises contre la contamination par des maladies.
 
-édicte à l’intention des cantons des directives concernant la manière de recueillir les
-données.
-Art. 4
+<sup>4</sup>
 
-Obligations des exploitations
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^11] établit les exigences concernant:
 
-1 Les exploitations actives dans la production primaire doivent tout mettre en œuvre
+- a. la production de produits primaires;
+- b. la traçabilité.
 
-pour garantir la sécurité des denrées alimentaires et des aliments pour animaux.
-2 Elles sont responsables de la sécurité des produits primaires.
-3 Elles veillent à ce que:
+<sup>5</sup> Il peut prescrire que les exploitations doivent tenir un registre relatif à leur production.
 
-4
-5
-6
-7
-8
+###### Art. 5 Traçabilité
 
-2
+<sup>1</sup> Les exploitations actives dans la production primaire doivent être en tout temps en mesure de renseigner, à l’aide de documents écrits, les organes de contrôle sur les destinataires de leurs produits primaires et sur les fournisseurs des moyens de production utilisés. Le DEFR désigne ces moyens de production.
 
-a.
+<sup>2</sup> La traçabilité n’est pas exigée pour les livraisons directes aux consommateurs ou aux commerces locaux pratiquant la vente au détail.
 
-le personnel ne souffre pas d’une maladie aiguë, transmise par des denrées
-alimentaires;
+<sup>3</sup> Les documents mentionnés à l’al. 1 ainsi que les rapports concernant les examens et analyses faits sur les animaux et les produits primaires doivent être conservés pendant trois ans.
 
-b.
+###### Art. 6 Mesures en cas de danger pour la santé humaine
 
-le personnel soit informé en matière de mesures sanitaires;
+Quiconque constate ou a des raisons d’admettre qu’il a cédé des produits primaires mettant en danger ou pouvant mettre en danger la santé humaine doit:
 
-c.
+- a. prendre sans délai les mesures qui s’imposent pour retirer du marché les produits en question;
+- b. informer immédiatement les autorités chargées de l’exécution;
+- c. coopérer avec les autorités compétentes en vue d’écarter le plus rapidement possible le danger que représentent ces produits pour la santé humaine.
 
-des contaminations par les animaux, les parasites, les déchets, l’air, l’eau et
-le sol ainsi que par des résidus de substances chimiques et les emballages
-des aliments pour animaux soient évitées;
+###### Art. 7 Contrôles
 
-d.
+<sup>1</sup> Les cantons contrôlent si les dispositions de la présente ordonnance sont respectées.
 
-les produits primaires soient produits, entreposés, traités et transportés de
-manière à ce que leur qualité hygiénique et leur propreté ne soient pas altérées;
+<sup>2</sup> Ils veillent à ce que les contrôles de la production primaire effectués en vertu de la présente ordonnance soient intégrés aux contrôles effectués en vertu des législations sur l’agriculture, les épizooties et les produits thérapeutiques.
 
-e.
+<sup>3</sup> et <sup>4</sup> ...[^12]
 
-les résultats des analyses effectuées sur des échantillons de matériel végétal,
-animal ou de toute autre nature et revêtant une importance pour la santé humaine ou animale soient pris en considération;
-RS 919.117.71
-Nouvelle teneur selon l’art. 30 ch. 1 de l’O du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4009).
-Nouvelle teneur selon l’annexe 9 ch. 9 de l’O du 23 oct. 2013 sur les paiements directs,
-en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-RS 910.13
-RS 916.401
+###### Art. 8[^13] Exigences auxquelles les contrôles doivent satisfaire
 
-Production primaire. O
+<sup>1</sup> Les contrôles sont régis par l’ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels[^14].[^15]
 
-f.
+<sup>1bis</sup> ...[^16]
 
-916.020
+<sup>2</sup> Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^17], ils doivent se récuser.
 
-lors de l’arrivée de nouveaux animaux dans un cheptel, des mesures de sécurité soient prises contre la contamination par des maladies.
+<sup>3</sup> Les services cantonaux compétents ordonnent des mesures appropriées lorsque les dispositions de la présente ordonnance ne sont pas respectées.
 
-4 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)9
+###### Art. 9[^18] Compétence des offices fédéraux
 
-établit les exigences concernant:
-a.
+<sup>1</sup> L’OFAG, en collaboration avec l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV), surveille l’exécution des prescriptions sur la production primaire dans les cantons. Il peut édicter des instructions sur les contrôles après avoir consulté les autorités cantonales compétentes. Les dispositions figurant à l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait[^19] sont réservées.[^20]
 
-la production de produits primaires;
+<sup>2</sup> Après avoir consulté les autorités cantonales compétentes, l’OFAG établit avec l’OSAV[^21] un programme de contrôle national pluriannuel.
 
-b.
+###### Art. 10 Plans d’urgence
 
-la traçabilité.
+<sup>1</sup>
 
-5 Il peut prescrire que les exploitations doivent tenir un registre relatif à leur produc-
+Après avoir consulté les autorités cantonales compétentes et la Direction générale des douanes, l’OFAG établit avec l’OSAV des plans d’urgence pour la gestion des crises. Ces plans contiennent notamment des informations sur:[^22]
 
-tion.
-Art. 5
+- a. les services officiels et les organisations à associer;
+- b. leurs tâches respectives en cas de crise;
+- c. les procédures d’échange d’informations entre les services officiels et les organisations intervenant dans la gestion des crises.
 
-Traçabilité
+<sup>2</sup> Les plans d’urgence doivent être adaptés, en particulier en cas de réorganisation des autorités compétentes ou sur la base des résultats d’exercices de préparation aux situations de crise.
 
-1 Les exploitations actives dans la production primaire doivent être en tout temps en
+###### Art. 11[^23] Guides de bonnes pratiques
 
-mesure de renseigner, à l’aide de documents écrits, les organes de contrôle sur les
-destinataires de leurs produits primaires et sur les fournisseurs des moyens de production utilisés. Le DEFR désigne ces moyens de production.
-2 La traçabilité n’est pas exigée pour les livraisons directes aux consommateurs ou
+<sup>1</sup> Les représentants des secteurs de la production primaire peuvent élaborer des guides de bonnes pratiques pour les exploitations.
 
-aux commerces locaux pratiquant la vente au détail.
-3 Les documents mentionnés à l’al. 1 ainsi que les rapports concernant les examens
-
-et analyses faits sur les animaux et les produits primaires doivent être conservés
-pendant trois ans.
-Art. 6
-
-Mesures en cas de danger pour la santé humaine
-
-Quiconque constate ou a des raisons d’admettre qu’il a cédé des produits primaires
-mettant en danger ou pouvant mettre en danger la santé humaine doit:
-a.
-
-prendre sans délai les mesures qui s’imposent pour retirer du marché les
-produits en question;
-
-b.
-
-informer immédiatement les autorités chargées de l’exécution;
-
-c.
-
-coopérer avec les autorités compétentes en vue d’écarter le plus rapidement
-possible le danger que représentent ces produits pour la santé humaine.
-
-Art. 7
-
-Contrôles
-
-1 Les cantons contrôlent si les dispositions de la présente ordonnance sont respec-
-
-tées.
-2 Ils veillent à ce que les contrôles de la production primaire effectués en vertu de la
-
-présente ordonnance soient intégrés aux contrôles effectués en vertu des législations
-sur l’agriculture, les épizooties et les produits thérapeutiques.
-3 Ils peuvent associer à l’exécution des contrôles tout organe accrédité conformé-
-
-ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionne9
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-3
-
-916.020
-
-Production agricole
-
-ment de différents types d’organismes procédant à l’inspection»10 ou à toute autre
-norme plus pertinente aux fins des tâches déléguées en question et présentant les
-garanties de compétence et d’indépendance; les activités de contrôle de l’organe
-associé sont supervisées par sondage.
-4 Les cantons organisent des audits ou des inspections de ces organes. S’il ressort
-
-d’un audit ou d’une inspection que ces organes ne s’acquittent pas correctement des
-tâches qui leur ont été déléguées, la délégation peut être retirée. Le cas échéant, la
-délégation est retirée sans délai si l’organe de contrôle ne prend pas en temps utile
-des mesures correctives adéquates.
-Art. 811
-
-Exigences auxquelles les contrôles doivent satisfaire
-
-1 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
-
-16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des
-objets usuels12 et par l’ordonnance du 31 octobre 2018 sur la coordination des contrôles dans les exploitations agricoles13.14
-1bis Les autorités cantonales compétentes veillent à ce que les données de contrôle
-soient saisies ou transférées dans le système d’information centralisé visé à
-l’art. 165d de la loi du du 29 avril 1998 sur l’agriculture.15
-2 Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans
-
-les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative16, ils doivent se récuser.
-3 Les services cantonaux compétents ordonnent des mesures appropriées lorsque les
-
-dispositions de la présente ordonnance ne sont pas respectées.
-Art. 917
-
-Compétence des offices fédéraux
-
-1 L’Office fédéral de l’agriculture, en collaboration avec l’Office fédéral de la sécu-
-
-rité alimentaire et des affaires vétérinaires, surveille l’exécution des prescriptions sur
-la production primaire dans les cantons. Il peut édicter des instructions sur les contrôles après avoir consulté les autorités cantonales compétentes. Les dispositions
-
-10
-11
-12
-13
-14
-
-15
-16
-17
-
-4
-
-Le texte de la norme peut être obtenu contre paiement auprès de l’Association suisse de
-normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-RS 817.032
-RS 910.15
-Nouvelle teneur selon l’annexe 2 ch. 4 de l’O du 31 oct. 2018 sur la coordination des
-contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2020
-(RO 2018 4171).
-Introduit par l’annexe 3 ch. 3 de l’O du 23 oct. 2013 sur la coordination des contrôles
-dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014 (RO 2013 3867).
-RS 172.021
-Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
-alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
-(RO 2013 3041).
-
-Production primaire. O
-
-916.020
-
-figurant à l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait18 sont
-réservées.
-2 Après
-
-avoir consulté les autorités cantonales compétentes, l’Office fédéral de
-l’agriculture établit avec l’Office fédéral de la sécurité alimentaire et des affaires
-vétérinaires un programme de contrôle national pluriannuel.
-Art. 10
-
-Plans d’urgence
-
-1 Après avoir consulté les autorités cantonales compétentes et la Direction générale
-
-des douanes, l’Office fédéral de l’agriculture établit avec l’Office fédéral de la
-sécurité alimentaire et des affaires vétérinaires des plans d’urgence pour la gestion
-des crises. Ces plans contiennent notamment des informations sur:19
-a.
-
-les services officiels et les organisations à associer;
-
-b.
-
-leurs tâches respectives en cas de crise;
-
-c.
-
-les procédures d’échange d’informations entre les services officiels et les
-organisations intervenant dans la gestion des crises.
-
-2 Les plans d’urgence doivent être adaptés, en particulier en cas de réorganisation
-
-des autorités compétentes ou sur la base des résultats d’exercices de préparation aux
-situations de crise.
-Art. 1120
-Art. 12
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2006.
-
-18
-19
-
-20
-
-RS 916.351.0
-Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
-alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
-(RO 2013 3041).
-Abrogé par le ch. IV 63 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-5
-
-916.020
-
-6
-
-Production agricole
+<sup>2</sup>
+
+L’OFAG approuve ces guides, en accord avec l’OSAV, aux conditions suivantes:
+
+- a. ils ont été élaborés en concertation avec les milieux concernés;
+- b. ils respectent les codes d’usages pertinents du *Codex Alimentarius*[^24];
+- c. ils peuvent être mis en pratique dans les secteurs indiqués;
+- d. ils sont applicables dans le respect des dispositions des art. 4 à 6.
+
+<sup>3</sup> À la demande des représentants, l’OFAG peut valider, en accord avec l’OSAV, l’application de guides édités par les autorités de l’UE.
+
+<sup>4</sup> L’application des guides est facultative pour les exploitants.
+
+###### Art. 12 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2006.
+
+[^1]: RS 817.0
+[^2]: RS 910.1
+[^3]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^4]: Abrogé par le ch. II de l’O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5169).
+[^5]: RS 919.117.71
+[^6]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^7]: RS 910.91
+[^8]: RS 916.401
+[^9]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^10]: Nouvelle expression selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^12]: Abrogés par l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
+[^13]: Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 26 oct. 2011 sur la coordination des contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+[^14]: RS 817.032
+[^15]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^16]: Introduit par l’annexe 3 ch. 3 de l’O du 23 oct. 2013 sur la coordination des contrôles dans les exploitations agricoles (RO 2013 3867). Abrogé par l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
+[^17]: RS 172.021
+[^18]: Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
+[^19]: RS 916.351.0
+[^20]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^21]: Nouvelle expression selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441). Il a été tenu compte de cette mod. dans tout le texte.
+[^22]: Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
+[^23]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^24]: www.fao.org/fao-who-codexalimentarius > Textes du Codex > Code d’usages > Principes généraux d’hygiène alimentaire, modifié en dernier lieu en 2003
