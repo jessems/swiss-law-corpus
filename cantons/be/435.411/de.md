@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/114566/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Berner Fachhochschule (FaG)
-vom 19.06.2003 (Stand 01.08.2015)
+vom 19.06.2003 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 44 der Kantonsverfassung 1), gestützt auf das Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (Fachhochschulgesetz,
@@ -597,7 +597,8 @@ Persönlichkeiten sollen die Fachbereiche der Berner Fachhochschule angemessen a
 die Studierenden delegieren ihre Vertreterin oder ihren Vertreter selbstständig. *
 4
 
-Je eine Vertreterin oder ein Vertreter der Fachhochschulleitung sowie der Erziehungsdirektion nimmt mit beratender Stimme an den Sitzungen des Schulrates teil. *
+Je eine Vertreterin oder ein Vertreter der Fachhochschulleitung sowie der Bildungs- und Kulturdirektion nimmt mit beratender Stimme an den Sitzungen des
+Schulrates teil. *
 Art. 33
 Zuständigkeiten
 1
@@ -815,7 +816,7 @@ Er berücksichtigt die strategischen Zielsetzungen des Kantons in den anderen
 Wirtschaftsförderung. *
 Art. 46
 1
-Die Berner Fachhochschule legt der Erziehungsdirektion vor: *
+Die Berner Fachhochschule legt der Bildungs- und Kulturdirektion vor: *
 a*
 
 jährlich den Geschäftsbericht (Tätigkeitsschwerpunkte, Jahresrechnung,
@@ -827,7 +828,7 @@ Der periodische Zwischenbericht über den Stand der Erfüllung des Leistungsauft
 Art. 47
 Controlling *
 1
-Die Erziehungsdirektion führt das Controlling durch. *
+Die Bildungs- und Kulturdirektion führt das Controlling durch. *
 2
 
 Sie beurteilt die jährliche und die periodische Berichterstattung der Berner
@@ -943,13 +944,14 @@ Berücksichtigung internationaler Abkommen kostendeckende Gebühren erhoben werd
 Die Berner Fachhochschule erhebt für Fachhörerinnen und Fachhörer Gebühren. Die Gebühren betragen höchstens 150 Franken pro Semesterwochenstunde und höchstens 1200 Franken pro Semester. *
 7
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen. *
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 52a * Gebühren für öffentlich-rechtliche Dienstleistungen
 1
 Die Berner Fachhochschule erhebt für die öffentlich-rechtlichen Dienstleistungen Gebühren. Diese sind grundsätzlich kostendeckend und marktgerecht festzulegen.
 2
 
-Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion oder dem Schulrat übertragen.
+Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion oder dem Schulrat
+übertragen. *
 Art. 53
 Gebühren für soziale und kulturelle Einrichtungen
 1
@@ -985,14 +987,10 @@ Die Rektorin oder der Rektor ist für die Annahme zuständig. *
 3
 
 Legate und unselbstständige Stiftungen, deren Zweckbestimmung entfällt
-oder nicht mehr sachgerecht verfolgt werden kann, können durch die Erziehungsdirektion auf Antrag der Rektorin oder des Rektors mit anderen Legaten
-oder unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt werden. *
+oder nicht mehr sachgerecht verfolgt werden kann, können durch die Bildungsund Kulturdirektion auf Antrag der Rektorin oder des Rektors mit anderen Legaten oder unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt werden. *
 4
 
-Die Erziehungsdirektion kann auf Antrag der Rektorin oder des Rektors in den
-Fällen von Absatz 3 die Zweckbestimmung von Legaten und unselbstständigen
-Stiftungen ändern oder ergänzen, wenn eine Zusammenlegung nach Absatz 3
-nicht möglich ist. *
+Die Bildungs- und Kulturdirektion kann auf Antrag der Rektorin oder des Rektors in den Fällen von Absatz 3 die Zweckbestimmung von Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn eine Zusammenlegung nach Absatz 3 nicht möglich ist. *
 
 6 Kantonale Behörden
 Art. 56
@@ -1022,7 +1020,7 @@ beschliesst den jährlichen Kantonsbeitrag an die Berner Fachhochschule.
 2
 
 Er kann die Befugnis gemäss Absatz 1 Buchstabe b durch Verordnung an die
-Erziehungsdirektion übertragen. *
+Bildungs- und Kulturdirektion übertragen. *
 3
 
 Er erfüllt die weiteren Aufgaben, die ihm durch die Fachhochschulgesetzgebung übertragen sind.
@@ -1045,15 +1043,15 @@ die Entschädigung der Mitglieder des Schulrats,
 das Sekretariat des Schulrats.
 
 Art. 58
-Erziehungsdirektion
+Bildungs- und Kulturdirektion *
 1
-Die Erziehungsdirektion übt die direkte Aufsicht über die Berner Fachhochschule aus. Die Berner Fachhochschule ist verpflichtet, der Erziehungsdirektion
-Auskünfte zu erteilen, Einsicht in sämtliche Akten zu gewähren, Zutritt zu den
-Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen, soweit
-dies für die Wahrnehmung der Aufsicht erforderlich ist. *
+Die Bildungs- und Kulturdirektion übt die direkte Aufsicht über die Berner
+Fachhochschule aus. Die Berner Fachhochschule ist verpflichtet, der Bildungsund Kulturdirektion Auskünfte zu erteilen, Einsicht in sämtliche Akten zu
+gewähren, Zutritt zu den Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen, soweit dies für die Wahrnehmung der Aufsicht erforderlich
+ist. *
 2
 
-Die Erziehungsdirektion genehmigt die Studienreglemente. *
+Die Bildungs- und Kulturdirektion genehmigt die Studienreglemente. *
 
 3
 
@@ -1067,7 +1065,7 @@ Art. 59
 Verfahren
 1
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gilt das Gesetz
-vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
+vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1).
 
 1)
 
@@ -1080,8 +1078,8 @@ BSG 155.21
 Art. 60
 Rechtspflege
 1
-Gegen Verfügungen des Schulrates, der Fachhochschulleitung und der Rektorin oder des Rektors kann Beschwerde bei der Erziehungsdirektion erhoben
-werden. Vorbehalten bleibt Absatz 4. *
+Gegen Verfügungen des Schulrates, der Fachhochschulleitung und der Rektorin oder des Rektors kann Beschwerde bei der Bildungs- und Kulturdirektion
+erhoben werden. Vorbehalten bleibt Absatz 4. *
 2
 
 Gegen andere Verfügungen, die in Anwendung dieses Gesetzes ergehen,
@@ -1807,6 +1805,8 @@ Beschluss
 21.01.2015
 21.01.2015
 21.01.2015
+22.04.2020
+22.04.2020
 
 435.411
 Inkrafttreten
@@ -1853,6 +1853,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.07.2020
+01.07.2020
 
 Element
 Art. 45 Abs. 1
@@ -1898,6 +1900,8 @@ Art. 18 Abs. 3
 Art. 60 Abs. 1
 Art. 60 Abs. 2
 Art. 60 Abs. 4
+Art. 32 Abs. 4
+Art. 46 Abs. 1
 
 Änderung
 geändert
@@ -1943,6 +1947,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 11-11 | 13-93
@@ -1988,10 +1994,79 @@ BAG-Fundstelle
 15-46
 15-46
 15-46
+20-038
+20-038
 
 435.411
+Beschluss
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 28
+Inkrafttreten
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Element
+Art. 46 Abs. 1, c
+Art. 47 Abs. 1
+Art. 52 Abs. 7
+Art. 52a Abs. 2
+Art. 55 Abs. 3
+Art. 55 Abs. 4
+Art. 57 Abs. 2
+Art. 58
+Art. 58 Abs. 1
+Art. 58 Abs. 2
+Art. 60 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+
+29
+
+435.411
 
 Änderungstabelle - nach Artikel
 Element
@@ -2214,9 +2289,10 @@ BAG-Fundstelle
 11-11 | 11-51
 11-11 | 11-51
 
-29
+435.411
 Element
 Art. 32 Abs. 3
+Art. 32 Abs. 4
 Art. 32 Abs. 4
 Art. 33 Abs. 1
 Art. 33 Abs. 1, l
@@ -2240,11 +2316,14 @@ Art. 45 Abs. 2, b
 Art. 45 Abs. 2, c
 Art. 45 Abs. 3
 Art. 46 Abs. 1
+Art. 46 Abs. 1
 Art. 46 Abs. 1, a
 Art. 46 Abs. 1, b
 Art. 46 Abs. 1, c
+Art. 46 Abs. 1, c
 Art. 46 Abs. 2
 Art. 47
+Art. 47 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 2
 Art. 47 Abs. 3
@@ -2257,15 +2336,12 @@ Art. 49
 Art. 49 Abs. 1
 Art. 49 Abs. 2
 Art. 49 Abs. 3
-Art. 49a
-Art. 49b
-Art. 49c
-Art. 52
 
-435.411
+30
 Beschluss
 03.06.2010
 08.09.2004
+22.04.2020
 03.06.2010
 02.04.2008
 02.04.2008
@@ -2288,6 +2364,15 @@ Beschluss
 03.06.2010
 03.06.2010
 03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
 03.06.2010
 03.06.2010
 03.06.2010
@@ -2299,20 +2384,11 @@ Beschluss
 03.06.2010
 03.06.2010
 03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-08.09.2004
 
 Inkrafttreten
 01.08.2011
 01.09.2005
+01.07.2020
 01.08.2011
 01.01.2009
 01.01.2009
@@ -2335,6 +2411,15 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2346,18 +2431,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.09.2005
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -2382,31 +2458,31 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
 geändert
 eingefügt
 eingefügt
-Titel geändert
-geändert
-geändert
+eingefügt
 geändert
 eingefügt
 Titel geändert
 geändert
 geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-11 | 11-51
 05-65
+20-038
 11-11 | 11-51
 08-108
 08-108
@@ -2429,6 +2505,15 @@ BAG-Fundstelle
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
+20-038
+11-11 | 13-93
+11-11 | 13-93
+11-11 | 13-93
+20-038
+11-11 | 13-93
+11-11 | 13-93
+11-11 | 13-93
+20-038
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
@@ -2440,19 +2525,13 @@ BAG-Fundstelle
 11-11 | 13-93
 11-11 | 13-93
 11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 13-93
-05-65
 
-435.411
+31
 Element
+Art. 49a
+Art. 49b
+Art. 49c
+Art. 52
 Art. 52 Abs. 1
 Art. 52 Abs. 3
 Art. 52 Abs. 4
@@ -2460,7 +2539,9 @@ Art. 52 Abs. 4
 Art. 52 Abs. 5
 Art. 52 Abs. 6
 Art. 52 Abs. 7
+Art. 52 Abs. 7
 Art. 52a
+Art. 52a Abs. 2
 Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 53 Abs. 3
@@ -2470,6 +2551,8 @@ Art. 55 Abs. 1
 Art. 55 Abs. 2
 Art. 55 Abs. 2
 Art. 55 Abs. 3
+Art. 55 Abs. 3
+Art. 55 Abs. 4
 Art. 55 Abs. 4
 Art. 56 Abs. 1
 Art. 56 Abs. 2
@@ -2478,13 +2561,210 @@ Art. 57 Abs. 1, b
 Art. 57 Abs. 1, c
 Art. 57 Abs. 2
 Art. 57 Abs. 2
+Art. 57 Abs. 2
 Art. 57a
+Art. 58
 Art. 58 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 2
 Art. 58 Abs. 2
 Titel 7
 Art. 60 Abs. 1
+Art. 60 Abs. 1
 Art. 60 Abs. 2
 Art. 60 Abs. 3
+
+435.411
+Beschluss
+03.06.2010
+03.06.2010
+03.06.2010
+08.09.2004
+03.06.2010
+08.09.2004
+08.09.2004
+27.03.2007
+03.06.2010
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+08.09.2004
+08.09.2004
+08.09.2004
+08.09.2004
+03.06.2010
+03.06.2010
+08.09.2004
+03.06.2010
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+03.06.2010
+08.09.2004
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+03.06.2010
+22.04.2020
+08.09.2004
+21.01.2015
+22.04.2020
+21.01.2015
+10.04.2008
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.09.2005
+01.08.2011
+01.09.2005
+01.09.2005
+01.08.2008
+01.08.2011
+01.08.2011
+01.08.2011
+01.07.2020
+01.08.2011
+01.07.2020
+01.09.2005
+01.09.2005
+01.09.2005
+01.09.2005
+01.01.2014
+01.08.2011
+01.09.2005
+01.08.2011
+01.08.2011
+01.07.2020
+01.08.2011
+01.07.2020
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2014
+01.01.2014
+01.09.2005
+01.01.2014
+01.07.2020
+01.01.2014
+01.07.2020
+01.08.2011
+01.07.2020
+01.08.2011
+01.07.2020
+01.09.2005
+01.08.2015
+01.07.2020
+01.08.2015
+01.01.2009
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+11-11 | 13-93
+11-11 | 13-93
+11-11 | 13-93
+05-65
+11-11 | 11-51
+05-65
+05-65
+08-7
+11-11 | 11-51
+11-11 | 11-51
+11-11 | 11-51
+20-038
+11-11 | 11-51
+20-038
+05-65
+05-65
+05-65
+05-65
+11-11 | 13-93
+11-11 | 11-51
+05-65
+11-11 | 11-51
+11-11 | 11-51
+20-038
+11-11 | 11-51
+20-038
+11-11 | 11-51
+11-11 | 11-51
+11-11 | 11-51
+11-11 | 13-93
+11-11 | 13-93
+05-65
+11-11 | 13-93
+20-038
+11-11 | 13-93
+20-038
+11-11 | 11-51
+20-038
+11-11 | 11-51
+20-038
+05-65
+15-46
+20-038
+15-46
+08-109
+
+435.411
+Element
 Art. 60 Abs. 4
 Art. 61 Abs. 1
 Art. 61 Abs. 1
@@ -2497,40 +2777,8 @@ Titel T1
 Art. T1-1
 Art. T1-2
 
-30
+32
 Beschluss
-03.06.2010
-08.09.2004
-08.09.2004
-27.03.2007
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-08.09.2004
-08.09.2004
-08.09.2004
-08.09.2004
-03.06.2010
-03.06.2010
-08.09.2004
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-08.09.2004
-03.06.2010
-03.06.2010
-03.06.2010
-03.06.2010
-08.09.2004
-21.01.2015
-21.01.2015
-10.04.2008
 21.01.2015
 14.12.2004
 03.06.2010
@@ -2544,38 +2792,6 @@ Beschluss
 03.06.2010
 
 Inkrafttreten
-01.08.2011
-01.09.2005
-01.09.2005
-01.08.2008
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.09.2005
-01.09.2005
-01.09.2005
-01.09.2005
-01.01.2014
-01.08.2011
-01.09.2005
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2014
-01.01.2014
-01.09.2005
-01.01.2014
-01.01.2014
-01.08.2011
-01.08.2011
-01.09.2005
-01.08.2015
-01.08.2015
-01.01.2009
 01.08.2015
 01.01.2007
 01.08.2011
@@ -2589,38 +2805,6 @@ Inkrafttreten
 01.08.2011
 
 Änderung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
@@ -2634,38 +2818,6 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
-11-11 | 11-51
-05-65
-05-65
-08-7
-11-11 | 11-51
-11-11 | 11-51
-11-11 | 11-51
-11-11 | 11-51
-05-65
-05-65
-05-65
-05-65
-11-11 | 13-93
-11-11 | 11-51
-05-65
-11-11 | 11-51
-11-11 | 11-51
-11-11 | 11-51
-11-11 | 11-51
-11-11 | 11-51
-11-11 | 11-51
-11-11 | 13-93
-11-11 | 13-93
-05-65
-11-11 | 13-93
-11-11 | 13-93
-11-11 | 11-51
-11-11 | 11-51
-05-65
-15-46
-15-46
-08-109
 15-46
 06-129
 11-11 | 11-51
