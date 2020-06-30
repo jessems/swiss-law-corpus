@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Justizgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188503/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/189894/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf-layout"
 ---
@@ -325,7 +325,7 @@ Der Kantonsrat wählt den Präsidenten und die weiteren Richter des Zwangsmassna
 
 <sup>1</sup> Jeder Bezirk hat ein Bezirksgericht.
 
-<sup>2</sup> Es besteht aus einem Präsidenten, sechs Richtern und sieben Ersatzrichtern. Mehrere Bezirke können durch Beschluss ihrer Stimmberechtigten ein gemeinsames Bezirksgericht führen.
+<sup>2</sup> Mehrere Bezirke können durch Beschluss ihrer Stimmberechtigten ein gemeinsames Bezirksgericht führen.
 
 ###### § 29a[^29] Zusammenarbeit – a) Vereinbarung
 
@@ -343,7 +343,7 @@ Der Kantonsrat wählt den Präsidenten und die weiteren Richter des Zwangsmassna
 
 ###### § 29c[^31] Bestand
 
-<sup>1</sup> Die Stimmberechtigten des Bezirks können die Anzahl der Richter nach Anhörung des Gerichts bis auf acht erhöhen.
+<sup>1</sup> Das Bezirksgericht besteht aus einem Präsidenten und sechs Richtern. Die Stimmberechtigten des Bezirks können die Anzahl der Richter nach Anhörung des Gerichts bis auf acht erhöhen.
 
 <sup>2</sup> Führen mehrere Bezirke ein gemeinsames Bezirksgericht, können die Stimmberechtigten des Bezirks die Zahl der Richter nach Anhörung des Gerichts bis auf zehn Richter erhöhen.
 
@@ -2033,10 +2033,10 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 [^25]: Neu eingefügt am 25. März 2015.
 [^26]: SR 661.1.
 [^27]: SRSZ 234.110.
-[^28]: Überschrift und Abs. 2 in der Fassung vom (bis 30. Juni 2020, vgl. Abl 2018 2836), Abs. 3 aufgehoben am 14. März 2018.
+[^28]: Überschrift und Abs. 2 in der Fassung vom, Abs. 3 aufgehoben am 14. März 2018.
 [^29]: Neu eingefügt am 14. März 2018.
 [^30]: Neu eingefügt am 14. März 2018.
-[^31]: Neu eingefügt am 14. März 2018 (Fassung Abs. 1 bis 30. Juni 2020, vgl. Abl 2018 2836).
+[^31]: Neu eingefügt am 14. März 2018.
 [^32]: Abs. 3 in der Fassung vom 14. März 2018.
 [^33]: Abs. 2 Bst. d in der Fassung vom 25. Oktober 2017.
 [^34]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 14. März 2018.
