@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/113570/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die deutschsprachige Pädagogische Hochschule (PHV)
-vom 13.04.2005 (Stand 01.02.2018)
+vom 13.04.2005 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 Absatz 4, 19 Absatz 2, 20 Absatz 6, 21 Absatz 2, 22 Ab satz 4, 23 Absatz 4, 24 Absatz 2, 25 Absatz 2, 26 Absatz 2, 27 Absatz 2, 30 Ab satz 4, 31 Absatz 4, 41 Absatz 3, 42 Absatz 4, 53 Absatz 4, 54 Absatz 3, 56 Ab satz 3, 57 Absatz 4, 61 Absatz 1 Buchstabe b und Absätze 2 und 4 des Geset zes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG1)),
@@ -175,7 +175,7 @@ Funktionsbezeichnung Professorin oder Professor
 1
 Der Schulrat regelt die Voraussetzungen, welche die Mitarbeiterinnen und
 Mitarbeiter der Pädagogischen Hochschule erfüllen müssen, um die Funktionsbezeichnung Professorin oder Professor führen zu dürfen. Das Reglement wird
-der Erziehungsdirektion zur Kenntnis gebracht. *
+der Bildungs- und Kulturdirektion zur Kenntnis gebracht. *
 2
 
 Das Recht, die Funktionsbezeichnung Professorin oder Professor zu führen,
@@ -231,7 +231,8 @@ Ein Lehrauftrag von 16 Wochenstunden entspricht grundsätzlich einem Beschäftig
 3
 
 Der Schulrat regelt die im Lehrauftrag enthaltenen Leistungen sowie die vom
-Grundsatz in Absatz 2 abweichende Anzahl Wochenstunden für besondere Unterrichtsformen. Das Reglement bedarf der Genehmigung der Erziehungsdirektion.
+Grundsatz in Absatz 2 abweichende Anzahl Wochenstunden für besondere Unterrichtsformen. Das Reglement bedarf der Genehmigung der Bildungs- und
+Kulturdirektion. *
 4
 
 Dozentinnen und Dozenten mit einem Beschäftigungsgrad von 100 Prozent
@@ -311,8 +312,7 @@ Funktionszulage zwischen 2 000 und 12 000 Franken.
 
 2
 
-Der Schulrat regelt den Umfang der Entlastung und die Höhe der Funktionszulage. Das Reglement wird der Erziehungsdirektion und der Finanzdirektion
-zur Kenntnis gebracht.
+Der Schulrat regelt den Umfang der Entlastung und die Höhe der Funktionszulage. Das Reglement wird der Bildungs- und Kulturdirektion und der Finanzdirektion zur Kenntnis gebracht. *
 Art. 15a *
 
 …
@@ -654,7 +654,7 @@ wird eine Entschädigung von 200 bis 300 Franken pro Studierende oder Studierend
 4
 
 Der Schulrat regelt die Entschädigungen gemäss Absatz 3 für die verschiedenen Praktikumsformen sowie die Entschädigungen bei teilzeitlicher Betreuung.
-Das Reglement wird der Erziehungsdirektion zur Kenntnis gebracht. *
+Das Reglement wird der Bildungs- und Kulturdirektion zur Kenntnis gebracht. *
 Art. 33a * Befristung
 1
 Für Praxislehrkräfte mit erweitertem Auftrag gilt Artikel 16a Absatz 2 PG nicht.
@@ -685,7 +685,7 @@ den Richtlinien des Schweizerischen Hochschulrates. *
 3
 
 Reglemente über Ergänzungsprüfungen im Rahmen von Zulassungsverfahren gemäss Absatz 1 Buchstaben c und d werden durch den Schulrat erlassen.
-Sie bedürfen der Genehmigung der Erziehungsdirektion. *
+Sie bedürfen der Genehmigung der Bildungs- und Kulturdirektion. *
 4
 
 …*
@@ -709,7 +709,7 @@ den Richtlinien des Schweizerischen Hochschulrates.
 3
 
 Reglemente über Ergänzungsprüfungen im Rahmen von Zulassungsverfahren gemäss Absatz 1 Buchstabe b werden durch den Schulrat erlassen. Sie
-bedürfen der Genehmigung der Erziehungsdirektion.
+bedürfen der Genehmigung der Bildungs- und Kulturdirektion. *
 Art. 36
 Sekundarstufe II *
 1
@@ -788,7 +788,7 @@ Art. 40
 Eignungsabklärung
 1
 Der Schulrat erlässt auf Antrag der Schulleitung ein Reglement, welches Inhalt und Verfahren der Eignungsabklärung regelt. Das Reglement bedarf der
-Genehmigung der Erziehungsdirektion.
+Genehmigung der Bildungs- und Kulturdirektion. *
 
 436.911
 
@@ -860,7 +860,8 @@ Die Präsidentin oder der Präsident stimmt mit. Sie oder er hat bei Stimmenglei
 Art. 45
 Reglement
 1
-Der Schulrat erlässt ein Reglement über die Rekurskommission, welches insbesondere deren Arbeitsweise regelt und von der Erziehungsdirektion genehmigt wird.
+Der Schulrat erlässt ein Reglement über die Rekurskommission, welches insbesondere deren Arbeitsweise regelt und von der Bildungs- und Kulturdirektion
+genehmigt wird. *
 
 8 Planung, Steuerung und Finanzierung *
 8.1 Hochschulplanung *
@@ -876,8 +877,7 @@ die Grundlage für die Mitwirkung des Kantons bei der Hochschulplanung des
 Bundes.
 3
 
-Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen, die
-Pädagogische Hochschule diejenige der betroffenen Organisationseinheiten sicher.
+Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen, die Pädagogische Hochschule diejenige der betroffenen Organisationseinheiten sicher. *
 
 8.1a Leistungsauftrag *
 Art. 47 *
@@ -886,8 +886,7 @@ Leistungsauftrag des Regierungsrates *
 Der Leistungsauftrag des Regierungsrates wird in der Regel für einen Zeitraum von vier Jahren beschlossen.
 2
 
-Die Erziehungsdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit
-mit der Pädagogischen Hochschule.
+Die Bildungs- und Kulturdirektion erarbeitet den Leistungsauftrag in Zusammenarbeit mit der Pädagogischen Hochschule. *
 3
 
 Die finanziellen Eckwerte der Leistungserbringung werden gemäss Artikel 48e
@@ -905,9 +904,9 @@ und Sollwerte festgelegt.
 
 Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen
 Finanzhaushalts Kürzungen vorgenommen, passt der Regierungsrat den Leistungsauftrag entsprechend an.
-Art. 47a * Leistungsauftrag der Erziehungsdirektion
+Art. 47a * Leistungsauftrag der Bildungs- und Kulturdirektion *
 1
-Die Erziehungsdirektion erlässt in den Bereichen Weiterbildung sowie Dienstleistungen für Lehrpersonen und Schulleitungen einen konkretisierenden Leistungsauftrag.
+Die Bildungs- und Kulturdirektion erlässt in den Bereichen Weiterbildung sowie Dienstleistungen für Lehrpersonen und Schulleitungen einen konkretisierenden Leistungsauftrag. *
 2
 
 Dieser wird in der Regel für einen Zeitraum von vier Jahren beschlossen,
@@ -930,7 +929,8 @@ Geschäftsbericht mit den Tätigkeitsschwerpunkten und der Jahresrechnung
 vor.
 2
 
-Die Erziehungsdirektion bestimmt den Zeitpunkt der Abgabe unter Berücksichtigung der gesamtstaatlichen Prozesse.
+Die Bildungs- und Kulturdirektion bestimmt den Zeitpunkt der Abgabe unter
+Berücksichtigung der gesamtstaatlichen Prozesse. *
 3
 
 Der Geschäftsbericht wird dem Grossen Rat zur Kenntnis gebracht, zusammen mit dem Bericht der Finanzkontrolle zur Jahresrechnung und dem Genehmigungsbeschluss des Regierungsrates.
@@ -952,18 +952,17 @@ Der Anhang enthält ergänzende und erläuternde Informationen nach den Vorgaben
 3
 
 Die Jahresrechnung ist durch die Finanzkontrolle des Kantons bis zu dem von
-der Erziehungsdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen.
+der Bildungs- und Kulturdirektion nach Massgabe der gesamtstaatlichen Prozesse vorgegebenen Termin zu prüfen. *
 4
 
-Die Erziehungsdirektion legt dem Regierungsrat die Jahresrechnung mit dem
-Bericht der Finanzkontrolle zur Genehmigung vor.
+Die Bildungs- und Kulturdirektion legt dem Regierungsrat die Jahresrechnung
+mit dem Bericht der Finanzkontrolle zur Genehmigung vor. *
 
 8.1b.2 Leistungsbericht und Zwischenberichte *
 Art. 48c *
 1
-Die Pädagogische Hochschule legt der Erziehungsdirektion jährlich einen
-Zwischenbericht über den jeweiligen Stand der Erfüllung des Leistungsauftrags
-vor.
+Die Pädagogische Hochschule legt der Bildungs- und Kulturdirektion jährlich
+einen Zwischenbericht über den jeweiligen Stand der Erfüllung des Leistungsauftrags vor. *
 2
 
 Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen.
@@ -971,8 +970,7 @@ Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen
 8.1c Controllingverfahren *
 Art. 48d *
 1
-Zwischen der Erziehungsdirektion und der Pädagogischen Hochschule findet
-jährlich mindestens ein Controlling-Gespräch statt.
+Zwischen der Bildungs- und Kulturdirektion und der Pädagogischen Hochschule findet jährlich mindestens ein Controlling-Gespräch statt. *
 2
 
 Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
@@ -982,13 +980,15 @@ Grundlage des Gesprächs bildet die Berichterstattung der Pädagogischen
 Hochschule.
 4
 
-Die Erziehungsdirektion erstattet dem Regierungsrat im Rahmen der Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts jährlich Bericht über ihre Beurteilung des Standes der Zielerreichung.
+Die Bildungs- und Kulturdirektion erstattet dem Regierungsrat im Rahmen der
+Genehmigung der Jahresrechnung und Kenntnisnahme des Geschäftsberichts
+jährlich Bericht über ihre Beurteilung des Standes der Zielerreichung. *
 5
 
 Der Regierungsrat führt mit der Pädagogischen Hochschule in der Regel jährlich ein Gespräch über bildungspolitische Herausforderungen und Schwerpunkte.
 6
 
-Die Erziehungsdirektion stellt die Mitwirkung der betroffenen Direktionen sicher.
+Die Bildungs- und Kulturdirektion stellt die Mitwirkung der betroffenen Direktionen sicher. *
 
 436.911
 
@@ -1006,9 +1006,9 @@ Der jährliche Kantonsbeitrag umfasst
 a
 
 eine Abgeltung für die Grundausbildung, deren Bemessung auf der Anzahl der Studierenden und den gesamtschweizerischen Durchschnittskosten der Studiengänge basiert, sowie
-b
-eine pauschale Abgeltung für die Bereiche Weiterbildung sowie Dienstleistungen für Lehrpersonen und Schulleitungen, deren Bemessung sich an
-den zu erwartenden Kosten der im Leistungsauftrag der Erziehungsdirektion vorgeschriebenen Weiterbildungs- und Dienstleistungsangebote orientiert.
+b * eine pauschale Abgeltung für die Bereiche Weiterbildung sowie Dienstleistungen für Lehrpersonen und Schulleitungen, deren Bemessung sich an
+den zu erwartenden Kosten der im Leistungsauftrag der Bildungs- und
+Kulturdirektion vorgeschriebenen Weiterbildungs- und Dienstleistungsangebote orientiert.
 3
 Bei der Bemessung des jährlichen Kantonsbeitrags sind ferner folgende Faktoren zu berücksichtigen:
 a
@@ -1059,8 +1059,7 @@ Stichtag des Abschlusses ist der 31. Dezember.
 
 5
 
-Die Pädagogische Hochschule erarbeitet ein Handbuch zur Rechnungslegung, das von der Finanzkontrolle zu prüfen und von der Erziehungsdirektion
-zu genehmigen ist.
+Die Pädagogische Hochschule erarbeitet ein Handbuch zur Rechnungslegung, das von der Finanzkontrolle zu prüfen und von der Bildungs- und Kulturdirektion zu genehmigen ist. *
 Art. 48h * Liquiditätsmanagement
 1
 Der Kanton stellt die Liquidität der Pädagogischen Hochschule sicher.
@@ -1105,7 +1104,7 @@ Zu beziehen bei der Schweizerischen Konferenz der Rektorinnen und Rektoren der P
 8.1e Liegenschaften *
 Art. 48l *
 1
-Die Pädagogische Hochschule koordiniert ihren Raumbedarf und erstellt hierzu eine periodische, mit der Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der Erziehungsdirektion.
+Die Pädagogische Hochschule koordiniert ihren Raumbedarf und erstellt hierzu eine periodische, mit der Hochschulplanung und dem Leistungsauftrag abgestimmte Entwicklungsplanung zuhanden der Bildungs- und Kulturdirektion. *
 2
 
 Sie legt im Rahmen des Controllingverfahrens Rechenschaft über den Flächenkonsum für die vergangene Periode ab.
@@ -1121,7 +1120,8 @@ oder Schenkungen zu Eigentum übertragen worden sind.
 5
 
 Begründet die Pädagogische Hochschule für die Erfüllung von Aufträgen Dritter und zulasten der entsprechenden Mittel ein befristetes Mietverhältnis, so ist
-der entsprechende Mietvertrag der Erziehungsdirektion sowie der Bau-, Verkehrs- und Energiedirektion zur Kenntnis zu bringen.
+der entsprechende Mietvertrag der Bildungs- und Kulturdirektion sowie der
+Bau- und Verkehrsdirektion zur Kenntnis zu bringen. *
 
 8.2 Gebühren und Abgaben
 Art. 49
@@ -1213,7 +1213,7 @@ Art. 56
 Weiterbildung der Lehrkräfte
 1
 Der Schulrat regelt die Gebühren für die Weiterbildung der Lehrkräfte. Das
-Reglement bedarf der Genehmigung der Erziehungsdirektion.
+Reglement bedarf der Genehmigung der Bildungs- und Kulturdirektion. *
 Art. 56a * Dienstleistungen und Weiterbildungsangebote für Dritte
 1
 Der Schulrat regelt die Gebühren für die Dienstleistungen für Dritte und für die
@@ -1222,7 +1222,7 @@ Art. 57
 Dienstleistungen im Bereich Bildungsmedien
 1
 Der Schulrat regelt die Gebühren für die Inanspruchnahme von Dienstleistungen im Bereich Bildungsmedien. Das Reglement bedarf der Genehmigung der
-Erziehungsdirektion.
+Bildungs- und Kulturdirektion. *
 Art. 58
 Abgabe für soziale und kulturelle Einrichtungen
 1
@@ -1261,8 +1261,8 @@ sowie der Abgabe für soziale und kulturelle Einrichtungen befreit.
 8.3 Legate und unselbstständige Stiftungen *
 Art. 59a *
 1
-Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 59 PHG ein Reglement, welches der Erziehungsdirektion jeweils
-zur Kenntnis zu bringen ist.
+Der Schulrat erlässt für jedes Legat und jede unselbstständige Stiftung gemäss Artikel 59 PHG ein Reglement, welches der Bildungs- und Kulturdirektion
+jeweils zur Kenntnis zu bringen ist. *
 
 8a Disziplinarrecht *
 Art. 59b *
@@ -1880,8 +1880,8 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2194,6 +2194,29 @@ Beschluss
 22.06.2016
 20.09.2017
 20.09.2017
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 436.911
 Inkrafttreten
@@ -2219,6 +2242,29 @@ Inkrafttreten
 01.09.2016
 01.02.2018
 01.02.2018
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Element
 Art. 37 Abs. 1
@@ -2243,6 +2289,29 @@ Titel T5
 Art. T5-1
 Art. 37 Abs. 1
 Art. 37 Abs. 2
+Art. 10 Abs. 1
+Art. 12 Abs. 3
+Art. 15 Abs. 2
+Art. 33 Abs. 4
+Art. 35 Abs. 3
+Art. 35a Abs. 3
+Art. 40 Abs. 1
+Art. 45 Abs. 1
+Art. 46 Abs. 3
+Art. 47 Abs. 2
+Art. 47a
+Art. 47a Abs. 1
+Art. 48 Abs. 2
+Art. 48b Abs. 3
+Art. 48b Abs. 4
+Art. 48c Abs. 1
+Art. 48d Abs. 1
+Art. 48d Abs. 4
+Art. 48d Abs. 6
+Art. 48e Abs. 2, b
+Art. 48g Abs. 5
+Art. 48l Abs. 1
+Art. 48l Abs. 5
 
 Änderung
 geändert
@@ -2266,6 +2335,29 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -2291,10 +2383,60 @@ BAG-Fundstelle
 16-045
 17-044
 17-044
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 436.911
+Beschluss
+22.04.2020
+22.04.2020
+22.04.2020
 
 34
+Inkrafttreten
+01.07.2020
+01.07.2020
+01.07.2020
+
+Element
+Art. 56 Abs. 1
+Art. 57 Abs. 1
+Art. 59a Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-038
+20-038
+20-038
+
+35
+
+436.911
 
 Änderungstabelle - nach Artikel
 Element
@@ -2318,9 +2460,11 @@ Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 10 Abs. 1
+Art. 10 Abs. 1
 Art. 10a
 Art. 10b
 Art. 11 Abs. 1
+Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 12 Abs. 5
 Art. 12a
@@ -2328,6 +2472,7 @@ Art. 12a Abs. 4
 Art. 13 Abs. 1
 Art. 14 Abs. 3
 Art. 15
+Art. 15 Abs. 2
 Art. 15a
 Art. 15a
 Art. 15b
@@ -2337,9 +2482,6 @@ Art. 15b Abs. 3
 Art. 15b Abs. 4
 Art. 15b Abs. 5
 Art. 15b Abs. 6
-Art. 16 Abs. 1
-Art. 17 Abs. 2
-Art. 22 Abs. 1
 
 Beschluss
 13.04.2005
@@ -2362,9 +2504,11 @@ Beschluss
 12.03.2008
 12.03.2008
 12.03.2008
+22.04.2020
 17.12.2008
 06.05.2015
 25.05.2011
+22.04.2020
 25.05.2011
 25.05.2011
 28.06.2006
@@ -2372,6 +2516,7 @@ Beschluss
 06.05.2015
 25.05.2011
 12.03.2008
+22.04.2020
 12.03.2008
 06.05.2015
 25.05.2011
@@ -2381,9 +2526,6 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
-15.10.2008
-15.10.2008
-30.10.2013
 
 Inkrafttreten
 01.09.2005
@@ -2406,9 +2548,11 @@ Inkrafttreten
 01.06.2008
 01.06.2008
 01.06.2008
+01.07.2020
 01.01.2009
 01.08.2015
 01.08.2011
+01.07.2020
 01.08.2011
 01.08.2011
 01.09.2006
@@ -2416,6 +2560,7 @@ Inkrafttreten
 01.08.2015
 01.08.2011
 01.06.2008
+01.07.2020
 01.06.2008
 01.08.2015
 01.08.2011
@@ -2425,9 +2570,6 @@ Inkrafttreten
 01.09.2016
 01.08.2017
 01.09.2016
-01.01.2009
-01.01.2009
-01.01.2014
 
 Änderung
 Erstfassung
@@ -2450,12 +2592,15 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2469,9 +2614,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 05-34
@@ -2494,9 +2636,11 @@ BAG-Fundstelle
 08-37
 08-37
 08-37
+20-038
 09-12
 15-42
 11-50
+20-038
 11-50
 11-50
 06-77
@@ -2504,6 +2648,7 @@ BAG-Fundstelle
 15-42
 11-50
 08-37
+20-038
 08-37
 15-42
 11-50
@@ -2513,12 +2658,12 @@ BAG-Fundstelle
 16-045
 16-045
 16-045
-08-114
-08-114
-13-95
 
-35
+436.911
 Element
+Art. 16 Abs. 1
+Art. 17 Abs. 2
+Art. 22 Abs. 1
 Art. 24 Abs. 1
 Art. 27 Abs. 2
 Art. 29
@@ -2526,6 +2671,7 @@ Art. 30 Abs. 2
 Art. 30 Abs. 3
 Art. 30a
 Art. 30a Abs. 1
+Art. 33 Abs. 4
 Art. 33 Abs. 4
 Art. 33a
 Art. 35
@@ -2543,8 +2689,10 @@ Art. 35 Abs. 1, d
 Art. 35 Abs. 2
 Art. 35 Abs. 2
 Art. 35 Abs. 3
+Art. 35 Abs. 3
 Art. 35 Abs. 4
 Art. 35a
+Art. 35a Abs. 3
 Art. 36
 Art. 36
 Art. 36
@@ -2558,15 +2706,12 @@ Art. 36 Abs. 5
 Art. 36 Abs. 5
 Art. 36 Abs. 5
 Art. 36 Abs. 6
-Art. 37
-Art. 37
-Art. 37 Abs. 1
-Art. 37 Abs. 1
-Art. 37 Abs. 1, a
-Art. 37 Abs. 1, a
 
-436.911
+36
 Beschluss
+15.10.2008
+15.10.2008
+30.10.2013
 25.05.2011
 25.05.2011
 25.05.2011
@@ -2575,6 +2720,7 @@ Beschluss
 25.05.2011
 22.06.2016
 12.03.2008
+22.04.2020
 06.05.2015
 12.03.2008
 10.01.2013
@@ -2591,8 +2737,10 @@ Beschluss
 30.10.2013
 06.05.2015
 06.05.2015
+22.04.2020
 06.05.2015
 06.05.2015
+22.04.2020
 10.01.2013
 10.01.2013
 06.05.2015
@@ -2606,14 +2754,11 @@ Beschluss
 30.10.2013
 06.05.2015
 06.05.2015
-12.03.2008
-06.05.2015
-06.05.2015
-20.09.2017
-10.01.2013
-10.01.2013
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2014
 01.08.2011
 01.08.2011
 01.08.2011
@@ -2622,6 +2767,7 @@ Inkrafttreten
 01.08.2011
 01.09.2016
 01.06.2008
+01.07.2020
 01.08.2015
 01.06.2008
 01.08.2013
@@ -2638,8 +2784,10 @@ Inkrafttreten
 01.01.2014
 01.08.2015
 01.08.2015
+01.07.2020
 01.08.2015
 01.08.2015
+01.07.2020
 01.08.2013
 01.01.2014
 01.08.2015
@@ -2653,12 +2801,6 @@ Inkrafttreten
 01.01.2014
 01.08.2015
 01.08.2015
-01.06.2008
-01.08.2015
-01.08.2015
-01.02.2018
-01.08.2013
-01.01.2014
 
 Änderung
 geändert
@@ -2666,7 +2808,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -2683,10 +2829,12 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 Titel geändert
 Titel geändert
 Titel geändert
@@ -2698,16 +2846,13 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
 geändert
 geändert
 
 BAG-Fundstelle
+08-114
+08-114
+13-95
 11-50
 11-50
 11-50
@@ -2716,6 +2861,7 @@ BAG-Fundstelle
 11-50
 16-045
 08-37
+20-038
 15-42
 08-37
 13-9
@@ -2732,8 +2878,10 @@ BAG-Fundstelle
 13-95
 15-42
 15-42
+20-038
 15-42
 15-42
+20-038
 13-9
 13-95
 15-42
@@ -2747,15 +2895,15 @@ BAG-Fundstelle
 13-95
 15-42
 15-42
-08-37
-15-42
-15-42
-17-044
-13-9
-13-95
 
-436.911
+37
 Element
+Art. 37
+Art. 37
+Art. 37 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 1, a
+Art. 37 Abs. 1, a
 Art. 37 Abs. 2
 Art. 38
 Art. 38 Abs. 1
@@ -2768,42 +2916,42 @@ Art. 38 Abs. 3
 Art. 38a
 Art. 38a Abs. 1
 Art. 38a Abs. 2
+Art. 40 Abs. 1
+Art. 45 Abs. 1
 Titel 8
 Titel 8.1
 Art. 46
+Art. 46 Abs. 3
 Titel 8.1a
 Art. 47
 Art. 47
+Art. 47 Abs. 2
 Art. 47a
+Art. 47a
+Art. 47a Abs. 1
 Titel 8.1b
 Titel 8.1b.1
 Art. 48
+Art. 48 Abs. 2
 Art. 48a
 Art. 48b
+Art. 48b Abs. 3
+Art. 48b Abs. 4
 Titel 8.1b.2
 Art. 48c
+Art. 48c Abs. 1
 Titel 8.1c
 Art. 48d
-Titel 8.1d
-Art. 48e
-Art. 48f
-Art. 48g
-Art. 48h
-Art. 48i
-Art. 48k
-Titel 8.1e
-Art. 48l
-Art. 50
-Art. 50 Abs. 1
-Art. 50 Abs. 2
-Art. 52
-Art. 52 Abs. 2
-Art. 52 Abs. 3
-Art. 53
-Art. 53 Abs. 1
+Art. 48d Abs. 1
 
-36
+436.911
 Beschluss
+12.03.2008
+06.05.2015
+06.05.2015
+20.09.2017
+10.01.2013
+10.01.2013
 20.09.2017
 06.05.2015
 10.01.2013
@@ -2816,41 +2964,41 @@ Beschluss
 25.05.2011
 06.05.2015
 06.05.2015
+22.04.2020
+22.04.2020
 30.10.2013
 30.10.2013
 30.10.2013
+22.04.2020
 30.10.2013
 30.10.2013
 30.10.2013
+22.04.2020
+30.10.2013
+22.04.2020
+22.04.2020
 30.10.2013
 30.10.2013
 30.10.2013
+22.04.2020
 30.10.2013
 30.10.2013
+22.04.2020
+22.04.2020
 30.10.2013
 30.10.2013
+22.04.2020
 30.10.2013
 30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-25.05.2011
-09.11.2011
-24.02.2016
-12.03.2008
-09.11.2011
-25.05.2011
-06.05.2015
-06.05.2015
+22.04.2020
 
 Inkrafttreten
+01.06.2008
+01.08.2015
+01.08.2015
+01.02.2018
+01.08.2013
+01.01.2014
 01.02.2018
 01.08.2015
 01.08.2013
@@ -2863,42 +3011,42 @@ Inkrafttreten
 01.08.2011
 01.08.2015
 01.08.2015
+01.07.2020
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
+01.01.2014
+01.07.2020
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
+01.07.2020
+01.07.2020
 01.01.2014
 01.01.2014
-01.01.2014
+01.07.2020
 01.08.2013
 01.01.2014
-01.08.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2013
-01.01.2014
-01.08.2011
-01.01.2012
-01.08.2016
-01.06.2008
-01.01.2012
-01.08.2011
-01.08.2015
-01.08.2015
+01.07.2020
 
 Änderung
 geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2908,6 +3056,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2916,35 +3067,32 @@ geändert
 eingefügt
 geändert
 Titel geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
 geändert
 eingefügt
 Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
+08-37
+15-42
+15-42
+17-044
+13-9
+13-95
 17-044
 15-42
 13-9
@@ -2957,50 +3105,70 @@ BAG-Fundstelle
 11-50
 15-42
 15-42
+20-038
+20-038
 13-95
 13-95
 13-95
+20-038
 13-95
 13-95
 13-95
+20-038
+13-95
+20-038
+20-038
 13-95
 13-95
 13-95
+20-038
 13-95
 13-95
+20-038
+20-038
 13-95
 13-95
+20-038
 13-95
 13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-11-50
-11-134
-16-020
-08-37
-11-134
-11-50
-15-42
-15-42
+20-038
 
-37
+436.911
 Element
+Art. 48d Abs. 4
+Art. 48d Abs. 6
+Titel 8.1d
+Art. 48e
+Art. 48e Abs. 2, b
+Art. 48f
+Art. 48g
+Art. 48g Abs. 5
+Art. 48h
+Art. 48i
+Art. 48k
+Titel 8.1e
+Art. 48l
+Art. 48l Abs. 1
+Art. 48l Abs. 5
+Art. 50
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 52
+Art. 52 Abs. 2
+Art. 52 Abs. 3
+Art. 53
+Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 55 Abs. 1
+Art. 56 Abs. 1
 Art. 56a
+Art. 57 Abs. 1
 Art. 58 Abs. 1
 Art. 58a
 Art. 58b
 Titel 8.3
 Art. 59a
+Art. 59a Abs. 1
 Titel 8a
 Art. 59b
 Art. 59b Abs. 2
@@ -3012,20 +3180,43 @@ Art. T2-1
 Titel T3
 Art. T3-1
 Titel T4
-Art. T4-1
-Titel T5
-Art. T5-1
 
-436.911
+38
 Beschluss
-06.05.2015
+22.04.2020
+22.04.2020
+30.10.2013
+30.10.2013
+22.04.2020
+30.10.2013
+30.10.2013
+22.04.2020
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+22.04.2020
+22.04.2020
+25.05.2011
+09.11.2011
+24.02.2016
+12.03.2008
 09.11.2011
 25.05.2011
+06.05.2015
+06.05.2015
+06.05.2015
+09.11.2011
+22.04.2020
+25.05.2011
+22.04.2020
 25.05.2011
 12.03.2008
 06.05.2015
 12.03.2008
 12.03.2008
+22.04.2020
 25.05.2011
 25.05.2011
 30.10.2013
@@ -3037,19 +3228,42 @@ Beschluss
 09.11.2011
 09.11.2011
 06.05.2015
-06.05.2015
-22.06.2016
-22.06.2016
 
 Inkrafttreten
-01.08.2015
+01.07.2020
+01.07.2020
+01.08.2013
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.08.2013
+01.01.2014
+01.07.2020
+01.07.2020
+01.08.2011
+01.01.2012
+01.08.2016
+01.06.2008
 01.01.2012
 01.08.2011
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2012
+01.07.2020
+01.08.2011
+01.07.2020
 01.08.2011
 01.06.2008
 01.08.2015
 01.06.2008
 01.06.2008
+01.07.2020
 01.08.2011
 01.08.2011
 01.01.2014
@@ -3061,22 +3275,42 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.08.2015
-01.08.2015
-01.09.2016
-01.09.2016
 
 Änderung
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3090,14 +3324,40 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
-15-42
+20-038
+20-038
+13-95
+13-95
+20-038
+13-95
+13-95
+20-038
+13-95
+13-95
+13-95
+13-95
+13-95
+20-038
+20-038
+11-50
+11-134
+16-020
+08-37
 11-134
 11-50
+15-42
+15-42
+15-42
+11-134
+20-038
+11-50
+20-038
 11-50
 08-37
 15-42
 08-37
 08-37
+20-038
 11-50
 11-50
 13-95
@@ -3109,6 +3369,30 @@ BAG-Fundstelle
 11-134
 11-134
 15-42
+
+39
+Element
+Art. T4-1
+Titel T5
+Art. T5-1
+
+436.911
+Beschluss
+06.05.2015
+22.06.2016
+22.06.2016
+
+Inkrafttreten
+01.08.2015
+01.09.2016
+01.09.2016
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 15-42
 16-045
 16-045

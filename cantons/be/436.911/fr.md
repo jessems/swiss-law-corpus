@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/113570/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ format: "pdf"
 
 Ordonnance
 sur la Haute école pédagogique germanophone (OHEP)
-du 13.04.2005 (état au 01.02.2018)
+du 13.04.2005 (état au 01.07.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 5, alinéa 4, 19, alinéa 2, 20, alinéa 6, 21, alinéa 2, 22, alinéa 4,
 23, alinéa 4, 24, alinéa 2, 25, alinéa 2, 26, alinéa 2, 27, alinéa 2, 30, alinéa 4,
 31, alinéa 4, 41, alinéa 3, 42, alinéa 4, 53, alinéa 4, 54, alinéa 3, 56, alinéa 3,
 57, alinéa 4, 61, alinéa 1, lettre b et alinéas 2 et 4 de de la loi du 8 septembre
-2004 sur la Haute école pédagogique germanophone (LHEP)1),
+2004 sur la Haute école pédagogique germanophone (LHEP) 1),
 sur proposition de la Direction de l'instruction publique,
 arrête:
 
@@ -185,7 +185,7 @@ Titre de professeur ou de professeure
 1
 Le conseil de l’école fixe les conditions que les collaborateurs et les collaboratrices de la Haute école pédagogique doivent remplir pour avoir le droit de
 porter le titre de professeur ou de professeure. Le règlement est porté à la
-connaissance de la Direction de l’instruction publique. *
+connaissance de la Direction de l’instruction publique et de la culture. *
 2
 
 Le droit de porter le titre de professeur ou de professeure s’éteint en cas de
@@ -195,7 +195,7 @@ Art. 10a *
 Assurance collective pour indemnités journalières en cas de maladie pour les collaborateurs et collaboratrices rétribués par des
 contributions de tiers
 1
-La Haute école pédagogique peut conclure une assurance collective pour indemnités journalières en cas de maladie pour les collaborateurs et collaboratrices dont le traitement est financé par des contributions de tiers.
+La Haute école pédagogique peut conclure une assurance collective pour indemnités journalières en cas de maladie pour les collaborateurs et collabora trices dont le traitement est financé par des contributions de tiers.
 2
 
 Si une assurance collective pour indemnités journalières en cas de maladie
@@ -228,7 +228,7 @@ Les enseignants et les enseignantes exercent une activité dans l’enseignement
 Ils sont tenus de collaborer et de participer à l’organisation et au fonctionnement de la Haute école pédagogique.
 3
 
-Ils sont tenus de se perfectionner en permanence dans leur domaine d’activi té.
+Ils sont tenus de se perfectionner en permanence dans leur domaine d’activité.
 4
 
 Le volume de chaque domaine d’activité est fixé dans chaque description de
@@ -245,7 +245,7 @@ Un mandat d’enseignant ou d’enseignante de 16 heures hebdomadaires correspon
 
 Le conseil de l’école fixe les prestations contenues dans le mandat d’enseignant ou d’enseignante ainsi que le nombre d’heures hebdomadaires dérogeant au principe énoncé à l’alinéa 2 et consacré à des formes d’enseignement
 particulières. Le règlement requiert l’approbation de la Direction de l’instruction
-publique.
+publique et de la culture. *
 4
 
 Les enseignants et les enseignantes ayant un degré d’occupation de 100
@@ -295,7 +295,7 @@ pas les conditions énoncées à l’article 21, alinéa 1 LHEP peuvent être en
 a
 b
 
-peuvent fournir autrement que par un diplôme de haute école dans la spécialité à enseigner la preuve de leurs aptitudes à exercer dans cette spé cialité;
+peuvent fournir autrement que par un diplôme de haute école dans la spécialité à enseigner la preuve de leurs aptitudes à exercer dans cette spécialité;
 peuvent fournir autrement que par un diplôme d’enseignement la preuve
 d’une expérience de l’enseignement de plusieurs années dans le domaine
 d’activité correspondant ou dans un domaine d’activité comparable.
@@ -328,7 +328,7 @@ et perçoivent une indemnité de fonction annuelle de 2000 à 12 000 francs.
 2
 
 Le conseil de l’école fixe l’ampleur de l’allégement et le montant de l’indemnité de fonction. Le règlement est porté à la connaissance de la Direction de
-l’instruction publique et de la Direction des finances.
+l’instruction publique et de la culture et de la Direction des finances. *
 Art. 15a *
 
 …
@@ -634,7 +634,7 @@ formateurs et formatrices en établissement avec mandat élargi,
 formateurs et formatrices en établissement avec mandat de base.
 2
 Le mandat élargi comprend la collaboration à la planification de la formation
-professionnelle pratique, la collaboration à des unités de formation qui préparent aux stages et dans le cadre desquelles ceux-ci sont évalués et d’autres
+professionnelle pratique, la collaboration à des unités de formation qui pré parent aux stages et dans le cadre desquelles ceux-ci sont évalués et d’autres
 tâches qui découlent de la collaboration avec les enseignants et les enseignantes.
 3
 
@@ -661,7 +661,7 @@ stage est versée.
 4
 
 Le conseil de l’école fixe les indemnités pour les différentes formes de stage
-conformément à l’alinéa 3 ainsi que les indemnités versées en cas d’encadrement à temps partiel. Le règlement édicté est porté à la connaissance de la Direction de l’instruction publique. *
+conformément à l’alinéa 3 ainsi que les indemnités versées en cas d’encadrement à temps partiel. Le règlement édicté est porté à la connaissance de la Direction de l’instruction publique et de la culture. *
 Art. 33a * Engagement à durée déterminée
 1
 L’article 16a, alinéa 2 LPers ne s’applique pas aux formateurs et aux formatrices en établissement avec mandat élargi.
@@ -700,7 +700,7 @@ Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence d’u
 
 Les règlements relatifs aux examens complémentaires nécessaires dans le
 cadre des procédures d’admission de personnes disposant des diplômes visés
-à l’alinéa 1, lettre c et d sont édictés par le conseil de l’école. Ils requièrent l’approbation de la Direction de l’instruction publique. *
+à l’alinéa 1, lettre c et d sont édictés par le conseil de l’école. Ils requièrent l’approbation de la Direction de l’instruction publique et de la culture. *
 4
 
 …*
@@ -722,7 +722,7 @@ Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence d’u
 
 Les règlements relatifs aux examens complémentaires nécessaires dans le
 cadre des procédures d’admission de personnes disposant des diplômes visés
-à l’alinéa 1, lettre b sont édictés par le conseil de l’école. Ils requièrent l’approbation de la Direction de l’instruction publique.
+à l’alinéa 1, lettre b sont édictés par le conseil de l’école. Ils requièrent l’approbation de la Direction de l’instruction publique et de la culture. *
 Art. 36
 Degré secondaire II *
 1
@@ -811,7 +811,7 @@ leurs aptitudes à y être admis.
 Art. 40
 Procédure permettant de déterminer les aptitudes
 1
-Sur proposition de la Direction d’école, le conseil de l’école édicte un règlement qui fixe sur le plan du contenu et de l’organisation la procédure permettant de déterminer les aptitudes. Ce règlement requiert l’approbation de la Direction de l’instruction publique.
+Sur proposition de la direction d’école, le conseil de l’école édicte un règlement qui fixe sur le plan du contenu et de l’organisation la procédure permettant de déterminer les aptitudes. Ce règlement requiert l’approbation de la Direction de l’instruction publique et de la culture. *
 
 5 Indemnisation des membres du conseil de l’école
 Art. 41
@@ -880,7 +880,7 @@ sienne est prépondérante.
 Art. 45
 Règlement
 1
-Le conseil de l’école édicte un règlement concernant la commission de recours, qui fixe en particulier son mode de travail et qui est approuvé par la Direction de l’instruction publique.
+Le conseil de l’école édicte un règlement concernant la commission de recours, qui fixe en particulier son mode de travail et qui est approuvé par la Direction de l’instruction publique et de la culture. *
 
 8 Plan de développement, pilotage et financement *
 8.1 Plan de développement de la Haute école pédagogique *
@@ -896,8 +896,9 @@ Il contribue à coordonner la politique cantonale de l’enseignement supérieur
 et constitue la base de la participation du canton de Berne au plan de développement fédéral des hautes écoles.
 3
 
-La Direction de l’instruction publique assure la collaboration des Directions
-concernées, la direction de la Haute école pédagogique celle des unités administratives concernées.
+La Direction de l’instruction publique et de la culture assure la collaboration
+des Directions concernées, la direction de la Haute école pédagogique celle
+des unités administratives concernées. *
 
 436.911
 
@@ -911,7 +912,8 @@ Le mandat de prestations du Conseil-exécutif est en général conclu pour une
 période de quatre ans.
 2
 
-La Direction de l’instruction publique élabore le mandat de prestations en collaboration avec la Haute école pédagogique.
+La Direction de l’instruction publique et de la culture élabore le mandat de
+prestations en collaboration avec la Haute école pédagogique. *
 3
 
 Les valeurs financières de référence liées à la fourniture des prestations sont
@@ -925,11 +927,13 @@ objectifs sont fixés dans le mandat de prestations.
 Si des coupes sont pratiquées dans le cadre de mesures visant à maintenir
 l’équilibre des finances, le Conseil-exécutif adapte le mandat de prestations en
 conséquence.
-Art. 47a * Mandat de prestations de la Direction de l’instruction publique
+Art. 47a *
+
+Mandat de prestations de la Direction de l’instruction publique et
+de la culture *
 1
-La Direction de l’instruction publique édicte un mandat de prestations détaillé
-dans les domaines de la formation continue et des prestations de service pour
-le corps enseignant et les directions d’école.
+La Direction de l’instruction publique et de la culture édicte un mandat de
+prestations détaillé dans les domaines de la formation continue et des prestations de service pour le corps enseignant et les directions d’école. *
 2
 
 Le mandat de prestations est en général conclu pour une période de quatre
@@ -951,7 +955,8 @@ La Haute école pédagogique présente chaque année à l’Office de l’enseig
 l’état des comptes annuels.
 2
 
-La Direction de l’instruction publique détermine la date de la remise du rapport de gestion en tenant compte des processus cantonaux.
+La Direction de l’instruction publique et de la culture détermine la date de la
+remise du rapport de gestion en tenant compte des processus cantonaux. *
 
 19
 
@@ -978,17 +983,18 @@ conformes aux normes de présentation des comptes de la comptabilité financièr
 3
 
 Les comptes annuels sont révisés par le Contrôle des finances du canton
-dans le délai fixé par la Direction de l’instruction publique sur la base des processus cantonaux.
+dans le délai fixé par la Direction de l’instruction publique et de la culture sur la
+base des processus cantonaux. *
 4
 
-La Direction de l’instruction publique présente les comptes annuels au
-Conseil-exécutif pour approbation accompagnés du rapport du Contrôle des finances.
+La Direction de l’instruction publique et de la culture présente les comptes annuels au Conseil-exécutif pour approbation accompagnés du rapport du
+Contrôle des finances. *
 
 8.1b.2 Rapport sur l’exécution des prestations et rapports
 intermédiaires *
 Art. 48c *
 1
-La Haute école pédagogique présente chaque année à la Direction de l’instruction publique un rapport intermédiaire rendant compte du niveau d’exécution du mandat de prestations.
+La Haute école pédagogique présente chaque année à la Direction de l’instruction publique et de la culture un rapport intermédiaire rendant compte du niveau d’exécution du mandat de prestations. *
 2
 
 En règle générale, il n’est pas nécessaire de réaliser un rapport intermédiaire
@@ -997,7 +1003,7 @@ durant l’année de parution du rapport sur l’exécution des prestations.
 8.1c Procédure de controlling *
 Art. 48d *
 1
-Au moins un entretien de controlling est organisé chaque année entre la Direction de l’instruction publique et la Haute école pédagogique.
+Au moins un entretien de controlling est organisé chaque année entre la Direction de l’instruction publique et de la culture et la Haute école pédagogique. *
 
 436.911
 
@@ -1013,17 +1019,16 @@ de l’entretien.
 4
 
 Chaque année, dans le cadre de l’approbation des comptes annuels et de la
-lecture du rapport de gestion, la Direction de l’instruction publique établit un
-rapport à l’intention du Conseil-exécutif, dans lequel elle évalue le niveau de
-réalisation des objectifs.
+lecture du rapport de gestion, la Direction de l’instruction publique et de la
+culture établit un rapport à l’intention du Conseil-exécutif, dans lequel elle évalue le niveau de réalisation des objectifs. *
 5
 
 Le Conseil-exécutif mène en règle générale un entretien annuel avec la direction de la Haute école pédagogique à propos des enjeux et des priorités de la
 politique de la formation.
 6
 
-La Direction de l’instruction publique assure la collaboration des Directions
-concernées.
+La Direction de l’instruction publique et de la culture assure la collaboration
+des Directions concernées. *
 
 8.1d Financement *
 Art. 48e * Subvention cantonale annuelle
@@ -1038,12 +1043,11 @@ a
 une indemnisation pour la formation de base, calculée sur la base du
 nombre d’étudiants et d’étudiantes et des coûts moyens des filières de
 formation à l’échelle suisse, et
-b
-une indemnisation forfaitaire pour les domaines de la formation continue
+b * une indemnisation forfaitaire pour les domaines de la formation continue
 et des prestations de service pour le corps enseignant et les directions
 d’école, calculée en fonction des coûts prévus pour les offres de formation
 continue et de prestations de service fixées dans le mandat de prestations
-de la Direction de l’instruction publique.
+de la Direction de l’instruction publique et de la culture.
 3
 Les facteurs suivants sont également pris en compte dans le calcul de la subvention cantonale annuelle:
 a
@@ -1093,7 +1097,7 @@ Les comptes sont clos au 31 décembre.
 5
 
 La Haute école pédagogique élabore un manuel relatif à la présentation des
-comptes, qui doit être vérifié par le Contrôle des finances et approuvé par la Direction de l’instruction publique.
+comptes, qui doit être vérifié par le Contrôle des finances et approuvé par la Direction de l’instruction publique et de la culture. *
 Art. 48h * Gestion des liquidités
 1
 Le canton garantit des liquidités suffisantes à la Haute école pédagogique.
@@ -1115,7 +1119,7 @@ Le canton assure la gestion des assurances de la Haute école pédagogique.
 
 Swiss Generally Accepted Accounting Principles – Recommandations relatives à la présentation
 des comptes SWISS GAAP RPC, disponibles sur http://www.verlagskv.ch/ (Webshop).
-Disponible auprès de la Conférence suisse des rectrices et recteurs des hautes écoles pédago giques (COHEP), Thunstrasse 43a, 3005 Berne, http://www.cohep.ch/
+Disponible auprès de la Conférence suisse des rectrices et recteurs des hautes écoles pédagogiques (COHEP), Thunstrasse 43a, 3005 Berne, http://www.cohep.ch/
 
 436.911
 
@@ -1147,8 +1151,7 @@ Art. 48l *
 1
 La Haute école pédagogique coordonne ses besoins en locaux et établit un
 plan de développement immobilier périodique à l’intention de la Direction de
-l’instruction publique en tenant compte du plan de développement des hautes
-écoles et du mandat de prestations.
+l’instruction publique et de la culture en tenant compte du plan de développement des hautes écoles et du mandat de prestations. *
 2
 
 Dans le cadre de la procédure de controlling, elle rend compte de sa consommation de surface durant la période sous revue.
@@ -1164,8 +1167,8 @@ propriété lui a été transférée par legs ou donation.
 5
 
 Si, dans le cadre de l’exécution de mandats de tiers, la Haute école pédago gique loue des immeubles pour une durée limitée à la charge des moyens correspondants, le contrat de location applicable doit être porté à la connaissance
-de la Direction de l’instruction publique et de la Direction des travaux publics,
-des transports et de l’énergie.
+de la Direction de l’instruction publique et de la culture et de la Direction des
+travaux publics et des transports. *
 
 23
 
@@ -1259,7 +1262,7 @@ mais de 750 francs par semestre au plus. *
 Art. 56
 Formation continue du corps enseignant
 1
-Le conseil de l’école fixe les taxes pour la formation continue du corps enseignant. Le règlement requiert l’approbation de la Direction de l’instruction publique.
+Le conseil de l’école fixe les taxes pour la formation continue du corps enseignant. Le règlement requiert l’approbation de la Direction de l’instruction publique et de la culture. *
 Art. 56a *
 
 Prestations de service et cours de formation continue pour des
@@ -1282,7 +1285,7 @@ Art. 57
 
 Prestations de services fournies dans le domaine des médias didactiques
 1
-Le conseil de l’école fixe les taxes pour l’utilisation des prestations de services dans le domaine des médias didactiques. Le règlement requiert l’approbation de la Direction de l’instruction publique.
+Le conseil de l’école fixe les taxes pour l’utilisation des prestations de services dans le domaine des médias didactiques. Le règlement requiert l’approbation de la Direction de l’instruction publique et de la culture. *
 Art. 58
 Redevance pour les institutions sociales et culturelles
 1
@@ -1294,7 +1297,7 @@ institutions sociales, culturelles et sportives désignées dans les statuts de
 l’école. *
 2
 
-Les étudiants et les étudiantes versent une redevance de 24 francs par semestre pour les institutions sociales, culturelles et sportives désignées dans les
+Les étudiants et les étudiantes versent une redevance de 24 francs par se mestre pour les institutions sociales, culturelles et sportives désignées dans les
 statuts de l’école.
 Art. 58a * Taxe de mise en congé
 1
@@ -1331,7 +1334,7 @@ Art. 59a *
 1
 Le conseil de l’école édicte un règlement pour chaque legs et fondation non
 autonome au sens de l’article 59 LHEP 2), en le portant à la connaissance de la
-Direction de l’instruction publique.
+Direction de l’instruction publique et de la culture. *
 
 8a Droit disciplinaire *
 Art. 59b *
@@ -1406,7 +1409,7 @@ commencé leurs études avant le 31 août 2005 puissent les poursuivre et les
 achever dans le délai approprié conformément au plan d’études et au règlement d’examen en vigueur jusqu’ici.
 2
 
-Le délai visé à l’alinéa 1 expire en règle générale deux ans après la date nor male de fin des études à plein-temps. Dans des cas motivés, le ou la respon sable d’institut peut prolonger ce délai.
+Le délai visé à l’alinéa 1 expire en règle générale deux ans après la date normale de fin des études à plein-temps. Dans des cas motivés, le ou la respon sable d’institut peut prolonger ce délai.
 Art. 62
 Premiers examens d’admission
 1
@@ -1975,8 +1978,8 @@ modifié
 modifié
 modifié
 introduit
-modifié
 titre modifié
+modifié
 introduit
 
 11-50
@@ -2286,6 +2289,25 @@ Décision
 22.06.2016
 20.09.2017
 20.09.2017
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 34
 Entrée en vigueur
@@ -2314,6 +2336,25 @@ Entrée en vigueur
 01.09.2016
 01.02.2018
 01.02.2018
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Elément
 
@@ -2346,6 +2387,25 @@ Titre T5
 Art. T5-1
 Art. 37 al. 1
 Art. 37 al. 2
+Art. 10 al. 1
+Art. 12 al. 3
+Art. 15 al. 2
+Art. 33 al. 4
+Art. 35 al. 3
+Art. 35a al. 3
+Art. 40 al. 1
+Art. 45 al. 1
+Art. 46 al. 3
+Art. 47 al. 2
+Art. 47a
+Art. 47a al. 1
+Art. 48 al. 2
+Art. 48b al. 3
+Art. 48b al. 4
+Art. 48c al. 1
+Art. 48d al. 1
+Art. 48d al. 4
+Art. 48d al. 6
 
 modifié
 modifié
@@ -2371,6 +2431,25 @@ modifié
 introduit
 introduit
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 15-42
@@ -2398,10 +2477,79 @@ modifié
 16-045
 17-044
 17-044
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
 
 35
+Décision
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
+22.04.2020
 
 436.911
+Entrée en vigueur
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 48e al. 2, b
+Art. 48g al. 5
+Art. 48l al. 1
+Art. 48l al. 5
+Art. 56 al. 1
+Art. 57 al. 1
+Art. 59a al. 1
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+20-038
+
+436.911
+
+36
 
 Tableau des modifications par disposition
 Elément
@@ -2428,9 +2576,11 @@ Art. 7 al. 1
 Art. 7 al. 2
 Art. 7 al. 3
 Art. 10 al. 1
+Art. 10 al. 1
 Art. 10a
 Art. 10b
 Art. 11 al. 1
+Art. 12 al. 3
 Art. 12 al. 4
 Art. 12 al. 5
 Art. 12a
@@ -2438,6 +2588,7 @@ Art. 12a al. 4
 Art. 13 al. 1
 Art. 14 al. 3
 Art. 15
+Art. 15 al. 2
 Art. 15a
 Art. 15a
 Art. 15b
@@ -2446,9 +2597,6 @@ Art. 15b al. 2
 Art. 15b al. 3
 Art. 15b al. 4
 Art. 15b al. 5
-Art. 15b al. 6
-Art. 16 al. 1
-Art. 17 al. 2
 
 13.04.2005
 30.10.2013
@@ -2470,9 +2618,11 @@ Art. 17 al. 2
 12.03.2008
 12.03.2008
 12.03.2008
+22.04.2020
 17.12.2008
 06.05.2015
 25.05.2011
+22.04.2020
 25.05.2011
 25.05.2011
 28.06.2006
@@ -2480,6 +2630,7 @@ Art. 17 al. 2
 06.05.2015
 25.05.2011
 12.03.2008
+22.04.2020
 12.03.2008
 06.05.2015
 25.05.2011
@@ -2488,9 +2639,6 @@ Art. 17 al. 2
 22.06.2016
 22.06.2016
 22.06.2016
-22.06.2016
-15.10.2008
-15.10.2008
 
 Entrée en vigueur
 01.09.2005
@@ -2513,9 +2661,11 @@ Entrée en vigueur
 01.06.2008
 01.06.2008
 01.06.2008
+01.07.2020
 01.01.2009
 01.08.2015
 01.08.2011
+01.07.2020
 01.08.2011
 01.08.2011
 01.09.2006
@@ -2523,6 +2673,7 @@ Entrée en vigueur
 01.08.2015
 01.08.2011
 01.06.2008
+01.07.2020
 01.06.2008
 01.08.2015
 01.08.2011
@@ -2531,9 +2682,6 @@ Entrée en vigueur
 01.09.2016
 01.09.2016
 01.08.2017
-01.09.2016
-01.01.2009
-01.01.2009
 
 Modification
 
@@ -2559,12 +2707,15 @@ modifié
 modifié
 abrogé
 modifié
+modifié
 introduit
 introduit
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -2577,9 +2728,6 @@ introduit
 introduit
 introduit
 introduit
-introduit
-modifié
-modifié
 
 05-34
 13-95
@@ -2601,9 +2749,11 @@ modifié
 08-37
 08-37
 08-37
+20-038
 09-12
 15-42
 11-50
+20-038
 11-50
 11-50
 06-77
@@ -2611,6 +2761,7 @@ modifié
 15-42
 11-50
 08-37
+20-038
 08-37
 15-42
 11-50
@@ -2619,18 +2770,18 @@ modifié
 16-045
 16-045
 16-045
-16-045
-08-114
-08-114
+
+37
 
 436.911
-
-36
 
 Elément
 
 Décision
 
+Art. 15b al. 6
+Art. 16 al. 1
+Art. 17 al. 2
 Art. 22 al. 1
 Art. 24 al. 1
 Art. 27 al. 2
@@ -2639,6 +2790,7 @@ Art. 30 al. 2
 Art. 30 al. 3
 Art. 30a
 Art. 30a al. 1
+Art. 33 al. 4
 Art. 33 al. 4
 Art. 33a
 Art. 35
@@ -2656,8 +2808,10 @@ Art. 35 al. 1, d
 Art. 35 al. 2
 Art. 35 al. 2
 Art. 35 al. 3
+Art. 35 al. 3
 Art. 35 al. 4
 Art. 35a
+Art. 35a al. 3
 Art. 36
 Art. 36
 Art. 36
@@ -2669,13 +2823,10 @@ Art. 36 al. 4
 Art. 36 al. 4
 Art. 36 al. 5
 Art. 36 al. 5
-Art. 36 al. 5
-Art. 36 al. 6
-Art. 37
-Art. 37
-Art. 37 al. 1
-Art. 37 al. 1
 
+22.06.2016
+15.10.2008
+15.10.2008
 30.10.2013
 25.05.2011
 25.05.2011
@@ -2685,6 +2836,7 @@ Art. 37 al. 1
 25.05.2011
 22.06.2016
 12.03.2008
+22.04.2020
 06.05.2015
 12.03.2008
 10.01.2013
@@ -2701,8 +2853,10 @@ Art. 37 al. 1
 30.10.2013
 06.05.2015
 06.05.2015
+22.04.2020
 06.05.2015
 06.05.2015
+22.04.2020
 10.01.2013
 10.01.2013
 06.05.2015
@@ -2714,14 +2868,11 @@ Art. 37 al. 1
 06.05.2015
 28.06.2006
 30.10.2013
-06.05.2015
-06.05.2015
-12.03.2008
-06.05.2015
-06.05.2015
-20.09.2017
 
 Entrée en vigueur
+01.09.2016
+01.01.2009
+01.01.2009
 01.01.2014
 01.08.2011
 01.08.2011
@@ -2731,6 +2882,7 @@ Entrée en vigueur
 01.08.2011
 01.09.2016
 01.06.2008
+01.07.2020
 01.08.2015
 01.06.2008
 01.08.2013
@@ -2747,8 +2899,10 @@ Entrée en vigueur
 01.01.2014
 01.08.2015
 01.08.2015
+01.07.2020
 01.08.2015
 01.08.2015
+01.07.2020
 01.08.2013
 01.01.2014
 01.08.2015
@@ -2760,17 +2914,14 @@ Entrée en vigueur
 01.08.2015
 01.09.2006
 01.01.2014
-01.08.2015
-01.08.2015
-01.06.2008
-01.08.2015
-01.08.2015
-01.02.2018
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2778,6 +2929,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 introduit
@@ -2794,10 +2946,12 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 abrogé
 introduit
+modifié
 titre modifié
 titre modifié
 titre modifié
@@ -2809,13 +2963,10 @@ introduit
 modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
 
+16-045
+08-114
+08-114
 13-95
 11-50
 11-50
@@ -2825,6 +2976,7 @@ abrogé
 11-50
 16-045
 08-37
+20-038
 15-42
 08-37
 13-9
@@ -2841,8 +2993,10 @@ abrogé
 13-95
 15-42
 15-42
+20-038
 15-42
 15-42
+20-038
 13-9
 13-95
 15-42
@@ -2854,21 +3008,21 @@ abrogé
 15-42
 06-77
 13-95
-15-42
-15-42
-08-37
-15-42
-15-42
-17-044
-
-37
 
 436.911
+
+38
 
 Elément
 
 Décision
 
+Art. 36 al. 5
+Art. 36 al. 6
+Art. 37
+Art. 37
+Art. 37 al. 1
+Art. 37 al. 1
 Art. 37 al. 1, a
 Art. 37 al. 1, a
 Art. 37 al. 2
@@ -2883,37 +3037,37 @@ Art. 38 al. 3
 Art. 38a
 Art. 38a al. 1
 Art. 38a al. 2
+Art. 40 al. 1
+Art. 45 al. 1
 Titre 8
 Titre 8.1
 Art. 46
+Art. 46 al. 3
 Titre 8.1a
 Art. 47
 Art. 47
+Art. 47 al. 2
 Art. 47a
+Art. 47a
+Art. 47a al. 1
 Titre 8.1b
 Titre 8.1b.1
 Art. 48
+Art. 48 al. 2
 Art. 48a
 Art. 48b
+Art. 48b al. 3
+Art. 48b al. 4
 Titre 8.1b.2
 Art. 48c
-Titre 8.1c
-Art. 48d
-Titre 8.1d
-Art. 48e
-Art. 48f
-Art. 48g
-Art. 48h
-Art. 48i
-Art. 48k
-Titre 8.1e
-Art. 48l
-Art. 50
-Art. 50 al. 1
-Art. 50 al. 2
-Art. 52
-Art. 52 al. 2
+Art. 48c al. 1
 
+06.05.2015
+06.05.2015
+12.03.2008
+06.05.2015
+06.05.2015
+20.09.2017
 10.01.2013
 10.01.2013
 20.09.2017
@@ -2928,38 +3082,38 @@ Art. 52 al. 2
 25.05.2011
 06.05.2015
 06.05.2015
+22.04.2020
+22.04.2020
 30.10.2013
 30.10.2013
 30.10.2013
+22.04.2020
 30.10.2013
 30.10.2013
 30.10.2013
+22.04.2020
+30.10.2013
+22.04.2020
+22.04.2020
 30.10.2013
 30.10.2013
 30.10.2013
+22.04.2020
 30.10.2013
 30.10.2013
+22.04.2020
+22.04.2020
 30.10.2013
 30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-30.10.2013
-25.05.2011
-09.11.2011
-24.02.2016
-12.03.2008
-09.11.2011
+22.04.2020
 
 Entrée en vigueur
+01.08.2015
+01.08.2015
+01.06.2008
+01.08.2015
+01.08.2015
+01.02.2018
 01.08.2013
 01.01.2014
 01.02.2018
@@ -2974,36 +3128,30 @@ Entrée en vigueur
 01.08.2011
 01.08.2015
 01.08.2015
+01.07.2020
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
+01.01.2014
+01.07.2020
+01.07.2020
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2020
 01.01.2014
 01.01.2014
+01.07.2020
+01.07.2020
 01.01.2014
 01.01.2014
-01.01.2014
-01.08.2013
-01.01.2014
-01.08.2013
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.08.2013
-01.01.2014
-01.08.2011
-01.01.2012
-01.08.2016
-01.06.2008
-01.01.2012
+01.07.2020
 
 Modification
 
@@ -3012,6 +3160,12 @@ Référence ROB
 modifié
 modifié
 modifié
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -3021,6 +3175,9 @@ introduit
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3029,31 +3186,28 @@ modifié
 introduit
 modifié
 titre modifié
-introduit
-introduit
-introduit
 modifié
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
+titre modifié
+modifié
 introduit
 introduit
 modifié
 modifié
-abrogé
+introduit
+introduit
 modifié
+modifié
+introduit
+introduit
 modifié
 
+15-42
+15-42
+08-37
+15-42
+15-42
+17-044
 13-9
 13-95
 17-044
@@ -3068,56 +3222,76 @@ modifié
 11-50
 15-42
 15-42
+20-038
+20-038
 13-95
 13-95
 13-95
+20-038
 13-95
 13-95
 13-95
+20-038
+13-95
+20-038
+20-038
 13-95
 13-95
 13-95
+20-038
 13-95
 13-95
+20-038
+20-038
 13-95
 13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-13-95
-11-50
-11-134
-16-020
-08-37
-11-134
+20-038
+
+39
 
 436.911
-
-38
 
 Elément
 
 Décision
 
+Titre 8.1c
+Art. 48d
+Art. 48d al. 1
+Art. 48d al. 4
+Art. 48d al. 6
+Titre 8.1d
+Art. 48e
+Art. 48e al. 2, b
+Art. 48f
+Art. 48g
+Art. 48g al. 5
+Art. 48h
+Art. 48i
+Art. 48k
+Titre 8.1e
+Art. 48l
+Art. 48l al. 1
+Art. 48l al. 5
+Art. 50
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 52
+Art. 52 al. 2
 Art. 52 al. 3
 Art. 53
 Art. 53 al. 1
 Art. 53 al. 2
 Art. 55 al. 1
+Art. 56 al. 1
 Art. 56a
+Art. 57 al. 1
 Art. 58 al. 1
 Art. 58a
 Art. 58b
 Titre 8.3
 Art. 59a
+Art. 59a al. 1
 Titre 8a
 Art. 59b
 Art. 59b al. 2
@@ -3125,6 +3299,200 @@ Art. 59b al. 5
 Titre T1
 Art. T1-1
 Titre T2
+
+30.10.2013
+30.10.2013
+22.04.2020
+22.04.2020
+22.04.2020
+30.10.2013
+30.10.2013
+22.04.2020
+30.10.2013
+30.10.2013
+22.04.2020
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+30.10.2013
+22.04.2020
+22.04.2020
+25.05.2011
+09.11.2011
+24.02.2016
+12.03.2008
+09.11.2011
+25.05.2011
+06.05.2015
+06.05.2015
+06.05.2015
+09.11.2011
+22.04.2020
+25.05.2011
+22.04.2020
+25.05.2011
+12.03.2008
+06.05.2015
+12.03.2008
+12.03.2008
+22.04.2020
+25.05.2011
+25.05.2011
+30.10.2013
+30.10.2013
+12.03.2008
+12.03.2008
+25.05.2011
+
+Entrée en vigueur
+01.08.2013
+01.01.2014
+01.07.2020
+01.07.2020
+01.07.2020
+01.08.2013
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.07.2020
+01.01.2014
+01.01.2014
+01.01.2014
+01.08.2013
+01.01.2014
+01.07.2020
+01.07.2020
+01.08.2011
+01.01.2012
+01.08.2016
+01.06.2008
+01.01.2012
+01.08.2011
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2012
+01.07.2020
+01.08.2011
+01.07.2020
+01.08.2011
+01.06.2008
+01.08.2015
+01.06.2008
+01.06.2008
+01.07.2020
+01.08.2011
+01.08.2011
+01.01.2014
+01.08.2013
+01.06.2008
+01.06.2008
+01.08.2011
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+13-95
+13-95
+20-038
+20-038
+20-038
+13-95
+13-95
+20-038
+13-95
+13-95
+20-038
+13-95
+13-95
+13-95
+13-95
+13-95
+20-038
+20-038
+11-50
+11-134
+16-020
+08-37
+11-134
+11-50
+15-42
+15-42
+15-42
+11-134
+20-038
+11-50
+20-038
+11-50
+08-37
+15-42
+08-37
+08-37
+20-038
+11-50
+11-50
+13-95
+13-95
+08-37
+08-37
+11-50
+
+436.911
+
+40
+
+Elément
+
+Décision
+
 Art. T2-1
 Titre T3
 Art. T3-1
@@ -3134,24 +3502,6 @@ Titre T5
 Art. T5-1
 
 25.05.2011
-06.05.2015
-06.05.2015
-06.05.2015
-09.11.2011
-25.05.2011
-25.05.2011
-12.03.2008
-06.05.2015
-12.03.2008
-12.03.2008
-25.05.2011
-25.05.2011
-30.10.2013
-30.10.2013
-12.03.2008
-12.03.2008
-25.05.2011
-25.05.2011
 09.11.2011
 09.11.2011
 06.05.2015
@@ -3160,24 +3510,6 @@ Art. T5-1
 22.06.2016
 
 Entrée en vigueur
-01.08.2011
-01.08.2015
-01.08.2015
-01.08.2015
-01.01.2012
-01.08.2011
-01.08.2011
-01.06.2008
-01.08.2015
-01.06.2008
-01.06.2008
-01.08.2011
-01.08.2011
-01.01.2014
-01.08.2013
-01.06.2008
-01.06.2008
-01.08.2011
 01.08.2011
 01.01.2012
 01.01.2012
@@ -3191,24 +3523,6 @@ Modification
 Référence ROB
 
 introduit
-titre modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -3216,24 +3530,6 @@ introduit
 introduit
 introduit
 
-11-50
-15-42
-15-42
-15-42
-11-134
-11-50
-11-50
-08-37
-15-42
-08-37
-08-37
-11-50
-11-50
-13-95
-13-95
-08-37
-08-37
-11-50
 11-50
 11-134
 11-134
