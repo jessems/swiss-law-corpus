@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/97877/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/244744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum
 Einführungsgesetz zum Schweizerischen
 Zivilgesetzbuch
 (AVEGZGB)
-vom 04.10.2000 (Stand 01.01.2013)
+vom 04.10.2000 (Stand 01.07.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -120,8 +120,8 @@ anderen Entscheide betreffend eine über den nationalen Rahmen hinausgehenden T�
 i)
 die Ausübung der Aufsicht im Bereich des Handelsregisters (Art. 927
 Abs. 3 OR).
-Das für die Finanzen zuständige Departement hat die Aufgabe, die Vollziehung von Auflagen, welche in unentgeltlichen Zuwendungen unter
-Lebenden oder von Todes wegen enthalten sind, wenn die Vollziehung dieser Auflagen im Interesse des Kantons oder mehrerer Bezirke liegt, durchzusetzen (Art. 482 ZGB, 246 Abs. 2 OR). *
+Das für die Finanzen zuständige Departement hat die Aufgabe, die Vollziehung von Auflagen, welche in unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen enthalten sind, wenn die Vollziehung dieser Auflagen im Interesse des Kantons oder mehrerer Bezirke liegt, durchzusetzen
+(Art. 482 ZGB, 246 Abs. 2 OR). *
 2
 
 a) *
@@ -154,9 +154,8 @@ a)
 b)
 
 das Erstellen von Normalarbeitsverträgen (Art. 359 bis 360 OR);
-die Ausdehnung eines Gesamtarbeitsvertrages (Art. 7 Abs. 2 des
-Bundesgesetzes vom 28. September 1956, welcher die Ausdehnung
-des Anwendungsbereiches des Gesamtarbeitsvertrages erlaubt).
+die Ausdehnung eines Gesamtarbeitsvertrages (Art. 7 Abs. 2 des Bundesgesetzes vom 28. September 1956, welcher die Ausdehnung des
+Anwendungsbereiches des Gesamtarbeitsvertrages erlaubt).
 
 3
 
@@ -201,7 +200,8 @@ Zivilgesetzbuches ist: *
 
 a) * der Gemeinderat, wenn die Stiftung nach ihrer Bestimmung der
 Gemeinde angehört;
-b) * der Regierungsstatthalter, wenn die Stiftung nach ihrer Bestimmungen dem Bezirk oder mehreren Gemeinden desselben Bezirkes angehören;
+b) * der Regierungsstatthalter, wenn die Stiftung nach ihrer Bestimmungen
+dem Bezirk oder mehreren Gemeinden desselben Bezirkes angehören;
 c) * unter Vorbehalt einer Befugnisübertragung, das Departement für Sicherheit, wenn die Stiftung nach ihrer Bestimmung dem Kanton oder
 mehreren Bezirken desselben angehören.
 Das Verfahren wird durch das Gesetz über das Verwaltungsverfahren und
@@ -236,13 +236,13 @@ Auf Klage oder Anzeige hin interveniert die Aufsichtsbehörde von Amtes
 wegen. Ihre Intervention befreit die Stiftungsorgane nicht von ihrer Verantwortlichkeit.
 1
 
-Zur Klage berechtigt ist derjenige, der ein bestimmtes persönliches Interesse an der Kontrolle der Tätigkeit der Stiftungsorgane hat und nicht auf
-dem Klageweg vor den Zivilrichter gelangen kann. Der Kläger gilt als Partei.
+Zur Klage berechtigt ist derjenige, der ein bestimmtes persönliches Interesse an der Kontrolle der Tätigkeit der Stiftungsorgane hat und nicht auf dem
+Klageweg vor den Zivilrichter gelangen kann. Der Kläger gilt als Partei.
 2
 
-Jedermann kann der Aufsichtsbehörde zu jeder Zeit Sachverhalte, die
-eine Intervention ihrerseits erfordert, anzeigen. Der Anzeigeerstatter hat
-keine Parteistellung. *
+Jedermann kann der Aufsichtsbehörde zu jeder Zeit Sachverhalte, die eine
+Intervention ihrerseits erfordert, anzeigen. Der Anzeigeerstatter hat keine
+Parteistellung. *
 3
 
 Art. 15
@@ -250,8 +250,10 @@ Art. 15
 Aufgaben der Aufsichtsbehörde
 
 Die Aufsichtsbehörde übernimmt die im Bundeszivilrecht vorgesehenen
-Aufgaben. Sie hat dafür zu sorgen, dass die Stiftungen gemäss dem Gesetz, der Stiftungsurkunde, den Statuten und Reglementen, und gemäss
-den für die Vermögensverwaltung geltenden allgemeinen Grundsätzen, verwaltet werden. *
+Aufgaben. Sie hat dafür zu sorgen, dass die Stiftungen gemäss dem Gesetz,
+der Stiftungsurkunde, den Statuten und Reglementen, und gemäss den für
+die Vermögensverwaltung geltenden allgemeinen Grundsätzen, verwaltet
+werden. *
 1
 
 2
@@ -273,8 +275,8 @@ in der Stiftungsurkunde zu beheben;
 
 211.100
 d) * die Übereinstimmung der reglementarischen Bestimmungen mit den
-gesetzlichen und für das Stiftungsrecht geltenden Vorschriften und
-den Statuten zu prüfen;
+gesetzlichen und für das Stiftungsrecht geltenden Vorschriften und den
+Statuten zu prüfen;
 e)
 von den mit der Verwaltung verantwortlichen Organen einen Jahresbericht über die Geschäftsführung zu verlangen;
 f) * vom Bericht der Revisionsstelle und den anderen wichtigen Mitteilungen an die Stiftung Kenntnis zu nehmen;
@@ -298,23 +300,23 @@ Art. 16
 
 Jährliche Prüfung der Geschäftsführung und der Rechnungen
 
-Die Stiftungen sind verpflichtet, der Aufsichtsbehörde innert sechs Monaten nach Abschluss eines jeden Rechnungsabschlusses die folgenden ordnungsgemäss unterzeichneten Dokumente zu unterbreiten: *
+Die Stiftungen sind verpflichtet, der Aufsichtsbehörde innert sechs Monaten
+nach Abschluss eines jeden Rechnungsabschlusses die folgenden ordnungsgemäss unterzeichneten Dokumente zu unterbreiten: *
 1
 
 a) * die Jahresrechnung, bestehend aus Bilanz, Betriebsrechnung und Anhang;
 b) * der Jahresbericht über die Geschäftsführung;
 c) * den Bericht der Revisionsstelle oder die Bestätigung des Stiftungsrates für die von der Revisionspflicht befreiten Stiftungen.
-Unter Vorbehalt der Angaben, welche die Aufsichtsbehörde im Sinne von
-Artikel 663b OR verlangen kann, enthält der Anhang zumindest folgende
-Angaben: *
+Unter Vorbehalt der Angaben, welche die Aufsichtsbehörde verlangen
+kann, enthält der Anhang zumindest folgende Angaben: *
 2
 
 a) * die Organisation der Stiftung, die Liste der Mitglieder des Stiftungsrates und die Liste der unterschriftsberechtigten Personen;
 b) * den Namen und die Adresse der Revisionsstelle.
+c) * …
 6
 
 211.100
-c) * …
 d) * …
 e) * …
 Art. 16a * Revisionsstelle
@@ -337,9 +339,8 @@ ein genügender Ertrag der Anlagen;
 eine angemessene Verteilung der Risiken;
 die Deckung des voraussehbaren Bedarfs an flüssigen Mitteln.
 
-Sollte sich die gleichzeitige Anwendung dieser Grundsätze als schwierig,
-ja sogar unmöglich herausstellen, müssen diese in Berücksichtigung der
-gesamten Umstände in einer Weise angewendet werden, dass dem Stiftungszweck für dauernd Nachachtung verschafft werden kann.
+Sollte sich die gleichzeitige Anwendung dieser Grundsätze als schwierig, ja
+sogar unmöglich herausstellen, müssen diese in Berücksichtigung der gesamten Umstände in einer Weise angewendet werden, dass dem Stiftungszweck für dauernd Nachachtung verschafft werden kann.
 2
 
 Die Aufsichtsbehörde kann Weisungen über die Verwaltung von Geldwerten erlassen.
@@ -354,14 +355,18 @@ Die Aufsichtsbehörde kann jederzeit Auskünfte über die Vermögenspolitik
 der Stiftung verlangen.
 5
 
-7
-
-211.100
 Art. 16c * Zur Verfügung stehende Mittel
 Unter Beachtung des Verhältnismässigkeitsprinzips verfügt die Aufsichtsbehörde bei der Ausübung ihrer Aufsichtsaufgaben über umfangreiche Befugnisse, insbesondere:
 1
 
 a)
+
+hat sie Zugang zu allen Büchern, Registern, Berichten, Protokollen,
+Dokumenten und Korrespondenzen der Stiftungen;
+
+7
+
+211.100
 b)
 c)
 
@@ -372,18 +377,15 @@ f)
 
 g)
 
-hat sie Zugang zu allen Büchern, Registern, Berichten, Protokollen,
-Dokumenten und Korrespondenzen der Stiftungen;
 kann sie Untersuchungen und Rechnungsgutachten, gegebenenfalls
 auf Kosten der Stiftungen, vornehmen oder durchführen lassen;
 kann sie auf Kosten der Stiftung auf die Ersatzvornahme zurückgreifen, wenn trotz ihren Anordnungen die Stiftungsorgane ihre Pflichten
 vernachlässigen;
-kann sie Weisungen von allgemeinverbindlicher oder besonderer
-Tragweite an den Stiftungsrat oder die Revisionsorgane erlassen;
-kann sie alle Sicherungsmassnahmen treffen, Mitglieder der Stiftungsorgane oder einige unter ihnen verwarnen, suspendieren oder
-absetzen und andere ernennen im Falle von Untätigkeit, Unfähigkeit
-oder Nichtbefolgung der Vorschriften über ihre Tätigkeit;
-kann sie Drittpersonen beauftragen, auf Kosten der Stiftung eine zivile Verantwortlichkeitsklage gegen die Organe, die gegen die Vermögensverwaltung verstossen, einzureichen;
+kann sie Weisungen von allgemeinverbindlicher oder besonderer Tragweite an den Stiftungsrat oder die Revisionsorgane erlassen;
+kann sie alle Sicherungsmassnahmen treffen, Mitglieder der Stiftungsorgane oder einige unter ihnen verwarnen, suspendieren oder absetzen und andere ernennen im Falle von Untätigkeit, Unfähigkeit oder
+Nichtbefolgung der Vorschriften über ihre Tätigkeit;
+kann sie Drittpersonen beauftragen, auf Kosten der Stiftung eine zivile
+Verantwortlichkeitsklage gegen die Organe, die gegen die Vermögensverwaltung verstossen, einzureichen;
 kann sie ihre Entscheide unter Androhung des Artikels 292 des Strafgesetzbuches zustellen und die Fälle des Ungehorsams an die Gerichtsbehörden verzeigen.
 
 3a Änderung und Aufhebung von Stiftungen *
@@ -403,14 +405,14 @@ Vorbehalten bleibt die Zuständigkeit der Aufsichtsbehörde für die unwesentlic
 Bst. j der vorliegenden Verordnung).
 3
 
-8
-
-211.100
 Art. 17a * Aufgaben der Änderungsbehörde
 Die Änderungsbehörde übernimmt die im Bundeszivilrecht vorgesehenen
 Aufgaben.
 1
 
+8
+
+211.100
 2
 
 Insbesondere kann sie:
@@ -421,18 +423,17 @@ b)
 c)
 
 Entscheide betreffend die Änderung der Organisation, des Zwecks
-oder der Auflagen einer Stiftung fällen und nach Eintritt der
-Rechtskraft Meldung an das Handelsregister erstatten;
+oder der Auflagen einer Stiftung fällen und nach Eintritt der Rechtskraft
+Meldung an das Handelsregister erstatten;
 die Aufhebung der Stiftung aussprechen;
-feststellen, dass die Liquidationsvorgänge abgeschlossen sind und
-die Löschung der Eintragung der Stiftung in Liquidation beim Handelsregister verlangen.
+feststellen, dass die Liquidationsvorgänge abgeschlossen sind und die
+Löschung der Eintragung der Stiftung in Liquidation beim Handelsregister verlangen.
 
 Bei einer Änderung des Zwecks der Stiftung bezeichnet die Änderungsbehörde die in Zukunft mit der Aufsichtsausübung beauftragte Behörde.
 3
 
 Art. 17b * Interventionen und zur Verfügung stehende Mittel
-Die Interventionen der Aufsichtsbehörde sind durch das Bundesrechts
-vorgesehen.
+Die Interventionen der Aufsichtsbehörde sind durch das Bundesrechts vorgesehen.
 1
 
 Unter Beachtung des Verhältnismässigkeitsprinzips verfügt die Aufsichtsbehörde bei der Ausübung ihrer Aufsichtsaufgaben über umfangreiche Befugnisse. Sie kann insbesondere die Herausgabe von sämtlichen zweckdienlichen Akten fordern, zusätzliche Informationen verlangen, Zugang zu
@@ -449,20 +450,20 @@ Die erforderlichen Akten sind beizulegen, insbesondere ein Exemplar der
 alten Statuten, zwei Originalexemplare der neuen Statuten sowie ein Originalexemplar des Protokolls des Stiftungsrates, mit welchem die vorgeschlagene Änderung der Statuten angenommen wird.
 2
 
-9
-
-211.100
 4 Adoption
 Art. 18
 
 Gesuch
 
-Die Adoptiveltern müssen ein schriftliches Adoptionsgesuch bei der für
-das Zivilstandswesen zuständigen Dienststelle einreichen und darlegen,
-dass alle Adoptionsbedingungen erfüllt sind. *
+Die Adoptiveltern müssen ein schriftliches Adoptionsgesuch bei der für das
+Zivilstandswesen zuständigen Dienststelle einreichen und darlegen, dass alle Adoptionsbedingungen erfüllt sind. *
 1
 
-Sie können die Unterstützung des mit der Jugend befassten Departements verlangen.
+9
+
+211.100
+Sie können die Unterstützung des mit der Jugend befassten Departements
+verlangen.
 2
 
 Art. 19
@@ -481,10 +482,9 @@ welche nicht vorgängig der Kindesschutzbehörde angezeigt wurde
 (Art. 265a ZGB) und die Information des Betroffenen über sein Widerrufsrecht (Art. 265b Abs. 2 ZGB);
 b)
 die Untersuchung des von der Adoptionsbehörde zu fällenden Entscheides über die gegebenenfalls fehlende Zustimmung eines Elternteils zur Adoption (Art. 265d Abs. 2 ZGB).
-Die Dienststelle überträgt die Untersuchung des sozialen Umfeldes an das
-zuständige Amt des mit der Jugend befassten Departements und versichert
-sich, dass der Bericht über alle wesentlichen Umstände orientiert (Art. 268a
-ZGB).
+Bei Adoption eines minderjährigen Kindes, überträgt die Dienststelle die
+Untersuchung des sozialen Umfeldes an das zuständige Amt des mit der Jugend befassten Departements und versichert sich, dass der Bericht über alle
+wesentlichen Umstände orientiert. *
 3
 
 Art. 20
@@ -498,23 +498,22 @@ ihre Vormeinung, dem Vorsteher des für die Sicherheit zuständigen Departements
 Er nimmt die Eröffnung und Mitteilung des Entscheides gemäss den Bestimmungen des Bundesprivatrechts vor.
 2
 
-10
-
-211.100
 Art. 21
 
 Aufnahme zum Zwecke der Adoption - Vermittlertätigkeit
 
-Das Jugendgesetz und das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch bezeichnet die zuständige Behörde und das anwendbare
-Verfahren zum Erlass der Entscheide und Massnahmen, vorgesehen in:
+Das Jugendgesetz und das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch bezeichnet die zuständige Behörde und das anwendbare Verfahren zum Erlass der Entscheide und Massnahmen, vorgesehen in:
 1
 
 a)
 b)
 
+10
+
 der Verordnung über die Aufnahme von Pflegekindern;
 der Verordnung über die Adoptionsvermittlung.
 
+211.100
 Art. 22
 
 Beschwerden
@@ -552,9 +551,6 @@ Die Dienststelle ist in allen Bereichen zuständig, welche das Gesetz nicht
 einer anderen Behörde zuordnet.
 4
 
-11
-
-211.100
 Art. 24
 
 Prüfung des Bewilligungsgesuches
@@ -563,6 +559,9 @@ Das Bewilligungsgesuch muss schriftlich bei der Dienststelle eingereicht
 werden und den Anforderungen des Artikels 5 der Bundesverordnung genügen.
 1
 
+11
+
+211.100
 Um festzustellen, dass die Vermittlungstätigkeit sorgfältig und rechtmässig
 sein wird, muss der Gesuchsteller:
 2
@@ -576,14 +575,12 @@ d)
 
 einen Mustervertrag hinterlegen, welcher über die Rechte und Pflichten des Auftraggebers und des Beauftragten Auskunft gibt (Art. 406d
 OR);
-darlegen, auf welche Weise er seine Verpflichtung zur Information
-und zum Datenschutz erfüllen wird (Art. 406g OR);
+darlegen, auf welche Weise er seine Verpflichtung zur Information und
+zum Datenschutz erfüllen wird (Art. 406g OR);
 sich verpflichten, jede Änderung gegenüber den Angaben im Bewilligungsgesuch unverzüglich schriftlich zu melden und einen jährlichen
 Tätigkeitsbericht über den Geschäftsgang und der voraussichtlichen
 Geschäftserweiterung vorzulegen (Art. 16 Bundesverordnung);
-bestätigen, dass die mit der Vermittlungstätigkeit verantwortlichen
-Personen die massgebenden ausländerrechtlichen Bestimmungen,
-namentlich die Vorschriften über die Einreise und den Aufenthalt, kennen.
+bestätigen, dass die mit der Vermittlungstätigkeit verantwortlichen Personen die massgebenden ausländerrechtlichen Bestimmungen, namentlich die Vorschriften über die Einreise und den Aufenthalt, kennen.
 
 Art. 25
 1
@@ -610,21 +607,20 @@ muss:
 a)
 b)
 
-12
+bestätigen, dass es im Besitze eines bestimmten Betrages als Kaution
+für die Tätigkeit zur Ehe- und Partnerschaftsvermittlung ist;
+sich verpflichten, die Kaution nur mit Zustimmung der Dienststelle freizugeben.
 
-bestätigen, dass es im Besitze eines bestimmten Betrages als Kaution für die Tätigkeit zur Ehe- und Partnerschaftsvermittlung ist;
-sich verpflichten, die Kaution nur mit Zustimmung der Dienststelle
-freizugeben.
-
-211.100
 Der durch die Bundesverordnung festgelegte Mindestbetrag der Kaution
-betrifft eine nebenberuflich, unregelmässig, ohne öffentliche Werbung
-betriebene Vermittlungstätigkeit in den nahe der Schweiz gelegenen Ländern.
+betrifft eine nebenberuflich, unregelmässig, ohne öffentliche Werbung betriebene Vermittlungstätigkeit in den nahe der Schweiz gelegenen Ländern.
 3
 
+12
+
+211.100
 Damit die Dienststelle den Betrag der Kaution festlegen kann, muss der
-Gesuchsteller angeben, ob er die Vermittlungstätigkeit haupt- oder nebenberuflich, regelmässig oder unregelmässig, mit oder ohne öffentliche Werbung, selbständig oder im Dienst oder Auftrag einer Drittperson, betreiben
-will.
+Gesuchsteller angeben, ob er die Vermittlungstätigkeit haupt- oder nebenberuflich, regelmässig oder unregelmässig, mit oder ohne öffentliche Werbung,
+selbständig oder im Dienst oder Auftrag einer Drittperson, betreiben will.
 4
 
 Art. 26
@@ -657,7 +653,9 @@ Das Handelsregister wird im ersten Kreis in deutscher Sprache und in den
 beiden anderen Kreisen in französischer Sprache geführt.
 2
 
-Der Vorsteher legt die Öffnungszeiten der Amtslokale nach den Bedürfnissen der Benutzer fest. Die Amtslokale sind für die Öffentlichkeit obligatorisch an den Werktagen, ausgenommen am Samstag und an den Feierta gen, von 14 bis 17 Uhr geöffnet. *
+Der Vorsteher legt die Öffnungszeiten der Amtslokale nach den Bedürfnissen der Benutzer fest. Die Amtslokale sind für die Öffentlichkeit obligatorisch
+an den Werktagen, ausgenommen am Samstag und an den Feiertagen, von
+14 bis 17 Uhr geöffnet. *
 3
 
 Art. 28
@@ -667,20 +665,21 @@ Direktion
 Jedes Amt wird von einem durch den Staatsrat für eine Verwaltungsperiode ernannten Vorsteher geleitet.
 1
 
-13
-
-211.100
 Wenn der Vorsteher in Ausstand tritt oder verhindert ist, wird er durch seinen vom Staatsrat für eine Verwaltungsperiode ernannten Stellvertreter ersetzt; der Vorsteher wird zur Wahl des Stellvertreters angehört.
 2
 
+13
+
+211.100
 Der Stellvertreter wird durch den Vorsteher gemäss dem für seinen eigenen Lohn angewandten System entlohnt.
 3
 
-Im Falle der Verhinderung oder des Ausstandes des Vorstehers und seines Stellvertreters ernennt der Staatsrat einen ausserordentlichen Vorsteher und bestimmt seinen Lohn.
+Im Falle der Verhinderung oder des Ausstandes des Vorstehers und seines
+Stellvertreters ernennt der Staatsrat einen ausserordentlichen Vorsteher und
+bestimmt seinen Lohn.
 4
 
-Die Ernennung des Vorstehers und des Stellvertreters wird im Amtsblatt
-öffentlich bekannt gemacht.
+Die Ernennung des Vorstehers und des Stellvertreters wird im Amtsblatt öffentlich bekannt gemacht.
 5
 
 Art. 29
@@ -691,12 +690,11 @@ Die Handelsregisterämter sind dem Statut der Regie unterworfen, welches
 folgenden Bestimmungen entspricht.
 1
 
-Alle Vorgänge eines Amtes werden in einer speziellen Betriebsbuchhaltung verbucht. Der Vorsteher erwirbt den Erlös im Rahmen der durch den
-Staatsratsbeschluss festgelegten Begrenzung.
+Alle Vorgänge eines Amtes werden in einer speziellen Betriebsbuchhaltung
+verbucht. Der Vorsteher erwirbt den Erlös im Rahmen der durch den Staatsratsbeschluss festgelegten Begrenzung.
 2
 
-Der Vorsteher hat so viele Mitarbeiter einzustellen, wie es das Arbeitsvolumen erfordert. Der Vorsteher stellt das Personal an und entlohnt es im
-Rahmen der durch den Staatsratsbeschluss festgelegten Begrenzung.
+Der Vorsteher hat so viele Mitarbeiter einzustellen, wie es das Arbeitsvolumen erfordert. Der Vorsteher stellt das Personal an und entlohnt es im Rah men der durch den Staatsratsbeschluss festgelegten Begrenzung.
 3
 
 Der Vorsteher kann keine andere hauptberufliche Erwerbstätigkeit ausüben. Die Ausübung jeder entgeltlichen Nebenbeschäftigung bedarf einer
@@ -705,17 +703,15 @@ die Amtsführung beeinträchtigt.
 4
 
 Im Rahmen des Rückgriffs des Kantons, im Sinne von Artikel 14 des Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer
-Amtsträger, hat der Vorsteher für die fehlerhaften Handlungen seines Mitarbeiters gemäss den Bestimmungen des Obligationenrechts über die Haftung des Geschäftsherrn einzustehen. Vorbehalten bleibt die persönliche
-Haftung des Mitarbeiters.
+Amtsträger, hat der Vorsteher für die fehlerhaften Handlungen seines Mitarbeiters gemäss den Bestimmungen des Obligationenrechts über die Haftung
+des Geschäftsherrn einzustehen. Vorbehalten bleibt die persönliche Haftung
+des Mitarbeiters.
 5
 
-Der Vorsteher und der Stellvertreter müssen eine ausreichende Haftpflichtversicherung abgeschlossen haben. Sie müssen für den durch die
-Haftpflichtversicherung nicht gedeckten Teil des Schadens Sicherheit leisten. Der Staatsrat erlässt mittels Beschluss die Modalitäten dieser Sicherheiten.
+Der Vorsteher und der Stellvertreter müssen eine ausreichende Haftpflichtversicherung abgeschlossen haben. Sie müssen für den durch die Haftpflichtversicherung nicht gedeckten Teil des Schadens Sicherheit leisten.
+Der Staatsrat erlässt mittels Beschluss die Modalitäten dieser Sicherheiten.
 6
 
-14
-
-211.100
 7
 
 Der Staatsrat legt mittels Beschluss fest:
@@ -724,11 +720,14 @@ a)
 b)
 c)
 
+14
+
 das garantierte Mindest- sowie das Höchsteinkommen des Vorstehers;
 das System der Entlohnung des Vorstehers und des Stellvertreters,
 die einzelnen Positionen und die Führung der Betriebsbuchhaltung;
 den Maximallohn des Personals des Amtes.
 
+211.100
 Art. 30
 
 Lokale - Material
@@ -749,7 +748,8 @@ Art. 31
 
 Finanzielle Kontrolle
 
-Die finanzielle Geschäftsführung der Ämter wird entsprechend den Bestimmungen des Gesetzes über die Geschäftsführung und den Finanzhaushalt und deren Kontrolle geprüft.
+Die finanzielle Geschäftsführung der Ämter wird entsprechend den Bestimmungen des Gesetzes über die Geschäftsführung und den Finanzhaushalt
+und deren Kontrolle geprüft.
 1
 
 Nach Überprüfung der finanziellen Geschäftsführung des Amtes hält das
@@ -772,10 +772,7 @@ Es führt alle durch das Bundesgesetz der kantonalen Aufsichtsbehörde
 übertragenen Aufgaben aus. *
 2
 
-a) * …
-15
-
-211.100
+a) *
 b) *
 c) *
 d) *
@@ -790,17 +787,24 @@ g) *
 …
 …
 …
+…
 
 …*
+15
 
+211.100
 Art. 33
 
 Verfahren
 
-Das Verfahren vor der kantonalen Aufsichtsbehörde wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt; die Bestimmungen des summarischen Verfahrens im Verwaltungsstrafrecht sind auf Entscheide über Ordnungsbussen nicht anwendbar.
+Das Verfahren vor der kantonalen Aufsichtsbehörde wird durch das Gesetz
+über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt;
+die Bestimmungen des summarischen Verfahrens im Verwaltungsstrafrecht
+sind auf Entscheide über Ordnungsbussen nicht anwendbar.
 1
 
-Die Entscheide der kantonalen Aufsichtsbehörde können bei einem Richter des Kantonsgerichtes angefochten werden. *
+Die Entscheide der kantonalen Aufsichtsbehörde können bei einem Richter
+des Kantonsgerichtes angefochten werden. *
 2
 
 Art. 33a * Beschwerde gegen Entscheide des Handelsregisteramtes
@@ -836,22 +840,21 @@ Im Rahmen des Einsichtsrechts können gegen Entrichtung einer Gebühr
 von 100 Franken Auszüge verlangt werden.
 2
 
-16
-
-211.100
 7 Andere Bestimmungen
 Art. 36
 
 Ehe- oder Familienberatungsstellen
 
-Die Schwangerschaftsberatungsstellen übernehmen die den Ehe- oder
-Familienberatungsstellen übertragenen Aufgaben (Art. 171 ZGB).
+Die Schwangerschaftsberatungsstellen übernehmen die den Ehe- oder Familienberatungsstellen übertragenen Aufgaben (Art. 171 ZGB).
 1
 
 Die Anerkennung, die Organisation und die Finanzierung der Stellen wird
 durch das Einführungsgesetz zum Bundesgesetz über die Schwangerschaftsberatungsstellen geregelt.
 2
 
+16
+
+211.100
 Art. 37
 
 Viehverpfändung
@@ -870,9 +873,8 @@ b)
 
 3
 
-für die Eintragungen, Zustellungen, Erstellung der Schriftstücke, Mitteilungen, Auskünfte, öffentliche Bekanntmachungen, Wegentschädigungen und Auslagen, in sinngemässer Anwendung der Artikel 7, 9
-bis 15 und 42 der Gebührenverordnung zum Bundesgesetz über
-Schuldbetreibung und Konkurs;
+für die Eintragungen, Zustellungen, Erstellung der Schriftstücke, Mitteilungen, Auskünfte, öffentliche Bekanntmachungen, Wegentschädigungen und Auslagen, in sinngemässer Anwendung der Artikel 7, 9 bis 15
+und 42 der Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs;
 für die Erteilung von Bewilligungen gemäss dem Gesetz betreffend
 den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden.
 
@@ -894,12 +896,8 @@ Art. 39
 Die beim Inkrafttreten der vorliegenden Verordnung bereits hängigen Verfahren werden bis zum Entscheid nach altem Recht weitergeführt.
 1
 
-17
-
-211.100
-Das Beschwerdeverfahren wird dagegen durch das vorliegende Gesetz
-geregelt. Wenn jedoch die Beschwerde aufgrund von neuen Bestimmungen
-an die Entscheidbehörde gerichtet werden muss, so wird sie an die übergeordnete Behörde weitergeleitet.
+Das Beschwerdeverfahren wird dagegen durch das vorliegende Gesetz geregelt. Wenn jedoch die Beschwerde aufgrund von neuen Bestimmungen an
+die Entscheidbehörde gerichtet werden muss, so wird sie an die übergeordnete Behörde weitergeleitet.
 2
 
 Art. 40
@@ -911,6 +909,13 @@ Alle nach dem Inkrafttreten der vorliegenden Verordnung widersprechenden Bestimm
 
 a)
 b)
+
+die Verordnung über das Zivilstandswesen vom 20. Juni 1972;
+der Beschluss über die von der Abteilung Zivilstandswesen erhobenen
+Gebühren und Kosten vom 30. Mai 1990;
+17
+
+211.100
 c)
 d)
 
@@ -918,14 +923,11 @@ e)
 f)
 g)
 
-die Verordnung über das Zivilstandswesen vom 20. Juni 1972;
-der Beschluss über die von der Abteilung Zivilstandswesen erhobenen
-Gebühren und Kosten vom 30. Mai 1990;
 der Beschluss über den Gebührentarif im Zivilstandswesen vom 16.
 Mai 1990;
 die Artikel 1 Buchstabe a, 2 Buchstabe d, 3 Absatz 1, 4 bis 12 und 17
-bis 19 des Dekretes betreffend die Aufsicht über die Stiftungen und
-die Einrichtungen der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge vom 14. November 1988;
+bis 19 des Dekretes betreffend die Aufsicht über die Stiftungen und die
+Einrichtungen der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge vom 14. November 1988;
 die Verordnung über die Adoption vom 29. März 1973;
 die Verordnung über den Auftrag zur Ehe- oder zur Partnerschaftsvermittlung vom 15. Dezember 1999;
 das Ausführungsreglement zur eidgenössischen Verordnung über das
@@ -975,6 +977,31 @@ Beschluss
 21.11.2007
 24.10.2008
 11.02.2009
+01.04.2009
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
 
 Inkrafttreten
 01.01.2001
@@ -1002,6 +1029,31 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2011
+10.04.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 
 Element
@@ -1031,6 +1083,31 @@ Art. 10
 Art. 11
 Art. 32 Abs. 2, g)
 Art. 22 Abs. 3
+Art. 27 Abs. 3
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, c)
+Art. 2 Abs. 1, d)
+Art. 2 Abs. 1, e)
+Art. 2 Abs. 1, f)
+Art. 2 Abs. 1, g)
+Art. 2 Abs. 1, h)
+Art. 2 Abs. 1, i)
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 2
+Art. 4 Abs. 2, a)
+Art. 4 Abs. 2, b)
+Art. 4 Abs. 2, c)
+Art. 4 Abs. 2, d)
+Art. 4 Abs. 2, e)
+Art. 4 Abs. 3
+Art. 4 Abs. 3, a)
+Art. 4 Abs. 3, c)
+Art. 4 Abs. 3, d)
+Art. 4 Abs. 4
+Art. 18 Abs. 1
+Art. 20 Abs. 1
 
 Änderung
 Erstfassung
@@ -1059,82 +1136,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-
-01.04.2009
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-09.06.2010
-
-10.04.2009
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-Art. 27 Abs. 3
-Art. 2 Abs. 1, a)
-Art. 2 Abs. 1, b)
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, e)
-Art. 2 Abs. 1, f)
-Art. 2 Abs. 1, g)
-Art. 2 Abs. 1, h)
-Art. 2 Abs. 1, i)
-Art. 4 Abs. 1
-Art. 4 Abs. 1, a)
-Art. 4 Abs. 2
-Art. 4 Abs. 2, a)
-Art. 4 Abs. 2, b)
-Art. 4 Abs. 2, c)
-Art. 4 Abs. 2, d)
-Art. 4 Abs. 2, e)
-Art. 4 Abs. 3
-Art. 4 Abs. 3, a)
-Art. 4 Abs. 3, c)
-Art. 4 Abs. 3, d)
-Art. 4 Abs. 4
-Art. 18 Abs. 1
-
 geändert
 geändert
 geändert
@@ -1158,6 +1159,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 
 Quelle Publikation
@@ -1186,9 +1188,9 @@ BO/Abl. 2/2008
 BO/Abl. 2/2008
 BO/Abl. 2/2008
 BO/Abl. 44/2007
-BO/Abl. 13/2009,
-26/2010
+BO/Abl. 13/2009, 26/2010
 BO/Abl. 15/2009
+BO/Abl. 26/2010
 BO/Abl. 26/2010
 BO/Abl. 26/2010
 BO/Abl. 26/2010
@@ -1217,7 +1219,6 @@ BO/Abl. 26/2010
 
 211.100
 Beschluss
-09.06.2010
 09.06.2010
 09.06.2010
 09.06.2010
@@ -1260,6 +1261,8 @@ Beschluss
 19.09.2012
 19.09.2012
 19.09.2012
+20.05.2020
+20.05.2020
 
 20
 
@@ -1269,7 +1272,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1307,9 +1309,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2020
+01.07.2020
 
 Element
-Art. 20 Abs. 1
 Art. 22 Abs. 2
 Art. 23 Abs. 1
 Art. 23 Abs. 3
@@ -1352,9 +1355,10 @@ Art. 17b
 Art. 17c
 Art. 19 Abs. 2, a)
 Art. 41
+Art. 16 Abs. 2
+Art. 19 Abs. 3
 
 Änderung
-geändert
 geändert
 geändert
 geändert
@@ -1397,6 +1401,8 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 26/2010
@@ -1404,7 +1410,6 @@ BO/Abl. 26/2010
 BO/Abl. 26/2010
 BO/Abl. 26/2010
 BO/Abl. 26/2010
-BO/Abl. 26/2010
 BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
@@ -1442,6 +1447,8 @@ BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
+RO/AGS 2020-040
+RO/AGS 2020-040
 
 211.100
 
@@ -1722,6 +1729,7 @@ Art. 16 Abs. 1, a)
 Art. 16 Abs. 1, b)
 Art. 16 Abs. 1, c)
 Art. 16 Abs. 2
+Art. 16 Abs. 2
 Art. 16 Abs. 2, a)
 Art. 16 Abs. 2, b)
 Art. 16 Abs. 2, c)
@@ -1737,91 +1745,10 @@ Art. 17b
 Art. 17c
 Art. 18 Abs. 1
 Art. 19 Abs. 2, a)
+Art. 19 Abs. 3
 Art. 20 Abs. 1
 Art. 22 Abs. 2
 Art. 22 Abs. 3
-
-Beschluss
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-09.06.2010
-19.09.2012
-09.06.2010
-09.06.2010
-11.02.2009
-
-Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
-
-Änderung
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
 Art. 23 Abs. 1
 Art. 23 Abs. 3
 Art. 27 Abs. 3
@@ -1840,6 +1767,36 @@ Art. 33a
 Art. 37 Abs. 3
 Art. 41
 
+22
+
+Beschluss
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+20.05.2020
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+09.06.2010
+19.09.2012
+20.05.2020
+09.06.2010
+09.06.2010
+11.02.2009
 09.06.2010
 09.06.2010
 01.04.2009
@@ -1858,6 +1815,34 @@ Art. 41
 09.06.2010
 19.09.2012
 
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.07.2020
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2013
+01.07.2020
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 10.04.2009
@@ -1876,6 +1861,34 @@ Art. 41
 01.01.2011
 01.01.2013
 
+Änderung
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1894,8 +1907,6 @@ eingefügt
 geändert
 aufgehoben
 
-22
-
 Quelle Publikation
 BO/Abl. 39/2012
 BO/Abl. 39/2012
@@ -1904,6 +1915,7 @@ BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
+RO/AGS 2020-040
 BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 39/2012
@@ -1919,10 +1931,10 @@ BO/Abl. 39/2012
 BO/Abl. 39/2012
 BO/Abl. 26/2010
 BO/Abl. 39/2012
+RO/AGS 2020-040
 BO/Abl. 26/2010
 BO/Abl. 26/2010
-BO/Abl. 13/2009,
-26/2010
+BO/Abl. 13/2009, 26/2010
 BO/Abl. 26/2010
 BO/Abl. 26/2010
 BO/Abl. 15/2009
