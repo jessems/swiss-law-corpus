@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/46108/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/208890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 496.100
 
 Kantonale Natur- und Heimatschutzverordnung (KNHV)
-Vom 18. April 2011 (Stand 1. Januar 2020)
+Vom 18. April 2011 (Stand 1. Juli 2020)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 18. April 2011
@@ -30,8 +30,14 @@ für die Bereiche Landschafts- und Naturschutz das Amt für Natur und Umwelt;
 b)
 für die Bereiche Denkmalschutz und Archäologie das Amt für Kultur.
 3
-Das Amt für Natur und Umwelt ist zuständig für die Gewährung der landwirtschaftlichen Beiträge für ökologische Ausgleichsflächen von besonderer Qualität
-und die Vernetzung von ökologischen Ausgleichsflächen (Öko-Qualitätsbeiträge).
+Das Amt für Natur und Umwelt und das Amt für Landwirtschaft und Geoinformation legen die Richtlinien und Anleitungen für Vernetzungsprojekte und Bewirtschaftungsverträge fest. Das Amt für Natur und Umwelt ist im Bereich des Biotopund Artenschutzes nach Bundesrecht für die inhaltlichen Vorgaben und die Überprüfung ihrer Umsetzung in den Vernetzungsprojekten zuständig. Es prüft in diesem
+Bereich die Bewirtschaftungsverträge der Biodiversitätsförderflächen der Qualitätsstufe 2 und der Vernetzung mittels Stichproben und ist bei diesen Massnahmen für
+die Wirkungskontrolle zuständig. *
+Art. 2
+Natur- und Heimatschutzkommission
+1
+Die Präsidentin oder der Präsident und die Mitglieder der Natur- und Heimatschutzkommission werden von der Regierung auf eine Amtsdauer von vier Jahren
+gewählt. Die Kommission setzt sich aus höchstens neun Mitgliedern zusammen.
 
 1)
 
@@ -42,12 +48,8 @@ BR 110.100
 1
 
 496.100
-Art. 2
-Natur- und Heimatschutzkommission
-1
-Die Präsidentin oder der Präsident und die Mitglieder der Natur- und Heimatschutzkommission werden von der Regierung auf eine Amtsdauer von vier Jahren
-gewählt. Die Kommission setzt sich aus höchstens neun Mitgliedern zusammen.
 2
+
 Bei der Zusammensetzung der Kommission sind die verschiedenen Aufgabenbereiche gemäss Artikel 1 des Kantonalen Natur- und Heimatschutzgesetzes 1) zu berücksichtigen.
 3
 Die Kommission wird von der Präsidentin oder dem Präsidenten einberufen, wenn
@@ -62,6 +64,12 @@ Art. 3
 Inventare
 1
 Im Rahmen der öffentlichen Auflage von neuen Inventaren sowie deren Nachführungen werden neben den betroffenen Grundeigentümerinnen und Grundeigentümern auch die betroffenen Baurechtsnehmerinnen und Baurechtsnehmer benachrichtigt.
+2
+Die kantonalen Inventare können im Rahmen von Genehmigungs- oder Bewilligungsverfahren durch die Fachstellen nachgeführt werden, wenn das Verfahren den
+Vorgaben von Artikel 4 Absatz 1 und Artikel 5 des Kantonalen Natur- und Heimatschutzgesetzes2) entspricht und der Entscheid der zuständigen Behörde Änderungen
+an Inventarobjekten zur Folge hat. *
+3
+Die Regierung kann Richtlinien für die ordentliche und die nach Absatz 2 vereinfachte Nachführung der kantonalen Inventare erlassen. *
 
 2. Landschafts- und Naturschutz
 2.1. LANDSCHAFTSSCHUTZ
@@ -78,20 +86,22 @@ Reduktion oder Befreiung von der Ersatzpflicht
 1
 Gesuche um Reduktion oder Befreiung von der Ersatzpflicht bei Eingriffen in
 kantonal geschützte Landschaften sind der Fachstelle einzureichen.
-2
-Die Fachstelle prüft die Gesuche und stellt der Regierung Antrag.
-
 1)
+2)
 
 2
 
 BR 496.000
+BR 496.000
 
 496.100
-3
+2
 
+Die Fachstelle prüft die Gesuche und stellt der Regierung Antrag.
 Dem Gesuch wird entsprochen, wenn nachgewiesen werden kann, dass von den
 Verursachenden des Eingriffs in den letzten zehn Jahren auf freiwilliger Basis Leistungen zugunsten der Landschaft erbracht worden sind, welche die Höhe der Ersatzpflicht ganz oder teilweise abdecken.
+3
+
 Art. 6
 Verwendung der Ersatzabgabe
 1
@@ -119,7 +129,8 @@ Die Ersatzabgabe wird einer Spezialfinanzierung im Sinne eines Biotop- und Lands
 Art. 8
 Verwendung der Ersatzabgabe
 1
-Die Ersatzabgabe wird für Projekte zur Neuschaffung, Wiederherstellung und Aufwertung von schutzwürdigen Biotopen einschliesslich Projektierung und Landerwerb verwendet. Die Verwendung der Mittel erfolgt soweit möglich in derselben Region, wobei Fruchtfolgeflächen soweit möglich zu schonen sind.
+Die Ersatzabgabe wird für Projekte zur Neuschaffung, Wiederherstellung und Aufwertung von schutzwürdigen Biotopen einschliesslich Projektierung und Landerwerb verwendet. Die Verwendung der Mittel erfolgt soweit möglich in derselben
+Region, wobei Fruchtfolgeflächen soweit möglich zu schonen sind.
 2
 Gesuche um Freigabe von Mitteln für Ersatzmassnahmen sind an die Fachstelle zu
 richten.
@@ -133,9 +144,10 @@ von Mitteln richtet sich nach Artikel 21. *
 Art. 9
 Hecken und Feldgehölze
 1
-Als Hecken oder Feldgehölze gelten Flächen, soweit es sich nicht um Wald handelt, welche mit mindestens fünf Jahre alten, vorwiegend einheimischen Sträuchern
-und Bäumen bestockt sind, eine Flächenausdehnung von mindestens 30 m² oder eine
-Länge von mindestens 10 m aufweisen.
+Als Hecken oder Feldgehölze gelten nicht der Waldgesetzgebung unterstehende
+Bestockungen, welche aus mindestens fünf Jahre alten, vorwiegend einheimischen
+und standortgerechten Sträuchern und Bäumen bestehen sowie eine bestockte Fläche
+von mindestens 30 m² oder eine Länge von mindestens 10 m aufweisen. *
 2
 Die Fläche der Hecken und der Feldgehölze wird von der Verbindungslinie von
 Stockmitte zu Stockmitte der äussersten Bäume oder bei Sträuchern vom Zentrum
@@ -147,7 +159,7 @@ Die Pflege der Hecken und Feldgehölze erfolgt in Absprache und nach den Anweisu
 Art. 10
 Kantonal geschützte Pflanzen und Tiere
 1
-Auf dem Gebiet des Kantons Graubünden sind zusätzlich zu den durch Bundes recht geschützten Pflanzen und Tieren alle im Anhang 2 aufgeführten Arten geschützt.
+Auf dem Gebiet des Kantons Graubünden sind zusätzlich zu den durch Bundes recht geschützten Pflanzen und Tieren alle im Anhang 2 aufgeführten Arten ge schützt.
 Art. 11
 Pflanzen- und Pilzschutzgebiete
 1
@@ -175,7 +187,7 @@ Art. 13
 Aufsicht
 1
 Für die Überwachung und Einhaltung der Bestimmungen zum Schutz der Pflanzen
-und Pilze sorgen die Organe der Polizei, des Forstdienstes, der Jagd- und Fischereiaufsicht sowie die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz.
+und Pilze sorgen die Organe der Polizei, des Forstdienstes, der Jagd- und Fischerei aufsicht sowie die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz.
 2
 Die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz werden
 vom Departement für die Dauer von jeweils vier Jahren gewählt. Sie haben in der
@@ -223,8 +235,9 @@ vorzeitigen Beginn der Arbeiten bewilligen. Diese Bewilligung verleiht keinen An
 Art. 18
 Wesentliche Änderungen
 1
-Wesentliche Änderungen an Vorhaben, für welche Beiträge zugesichert wurden, sowie Änderungen, welche eine Anpassung der Beiträge zur Folge haben können, sind
-der Fachstelle vor Inangriffnahme mitzuteilen.
+Wesentliche Änderungen an Vorhaben, für welche Beiträge zugesichert wurden,
+sowie Änderungen, welche eine Anpassung der Beiträge zur Folge haben können,
+sind der Fachstelle vor Inangriffnahme mitzuteilen.
 2
 Für eine Anpassung der Beitragszusicherung ist ein entsprechendes Gesuch einzureichen.
 Art. 19
@@ -308,8 +321,7 @@ auf höchstens 50 Prozent des amtlichen Schätzwertes des Grundstücks.
 Art. 27
 4. Forschung, Öffentlichkeitsarbeit
 1
-An Forschungsvorhaben werden nur Kantonsbeiträge ausgerichtet, wenn deren Ergebnisse einen konkreten Nutzen für den Vollzug der kantonalen Natur- und Heimatschutzgesetzgebung erwarten lassen. Anrechenbar sind die Kosten für die Feldarbeit
-und deren Auswertung.
+An Forschungsvorhaben werden nur Kantonsbeiträge ausgerichtet, wenn deren Ergebnisse einen konkreten Nutzen für den Vollzug der kantonalen Natur- und Hei matschutzgesetzgebung erwarten lassen. Anrechenbar sind die Kosten für die Feldarbeit und deren Auswertung.
 2
 Die Kantonsbeiträge an Forschungsvorhaben sowie an Massnahmen zur Sensibilisierung der Öffentlichkeit für die Belange des Natur- und Heimatschutzes belaufen
 sich auf höchstens 35 Prozent der anrechenbaren Kosten.
@@ -493,6 +505,21 @@ Art. 31 Abs. 1
 Art. 34a
 Anhang 3
 
+30.06.2020
+30.06.2020
+30.06.2020
+30.06.2020
+
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Art. 1 Abs. 3
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 9 Abs. 1
+
 Änderung
 Erstfassung
 geändert
@@ -508,6 +535,10 @@ geändert
 geändert
 eingefügt
 Name und Inhalt geändert
+geändert
+eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
 2019-030
@@ -516,6 +547,10 @@ AGS Fundstelle
 2019-030
 2019-030
 2019-030
+2020-035
+2020-035
+2020-035
+2020-035
 
 11
 
@@ -524,10 +559,14 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 3
+Art. 3 Abs. 2
+Art. 3 Abs. 3
 Art. 4 Abs. 3
 Art. 6 Abs. 3
 Art. 7 Abs. 4
 Art. 8 Abs. 3
+Art. 9 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 3
 Art. 12 Abs. 5
@@ -542,10 +581,14 @@ Anhang 3
 
 Beschluss
 18.04.2011
+30.06.2020
+30.06.2020
+30.06.2020
 25.09.2012
 25.09.2012
 25.09.2012
 25.09.2012
+30.06.2020
 05.07.2011
 05.07.2011
 05.07.2011
@@ -558,10 +601,14 @@ Beschluss
 
 Inkrafttreten
 01.05.2011
+01.07.2020
+01.07.2020
+01.07.2020
 01.12.2012
 01.12.2012
 01.12.2012
 01.12.2012
+01.07.2020
 01.08.2011
 01.08.2011
 01.08.2011
@@ -574,6 +621,10 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -589,6 +640,10 @@ eingefügt
 Name und Inhalt geändert
 
 AGS Fundstelle
+2020-035
+2020-035
+2020-035
+2020-035
 2019-030
 2019-030
 2019-030
@@ -640,7 +695,7 @@ Anthericum liliago
 Asplenium adulterinum
 Asplenium cuneifolium
 Campanula thyrsoides
-Cortusa matthiolii
+Cortusa matthioli L.
 Cyclamen purpurascens Mill.
 Daphne Mezereum L.
 Draba ladina
@@ -661,7 +716,7 @@ Saxifraga cernua
 Scilla bifolia
 Stipa, alle Arten
 Swertia perennis
-Trientalis europea
+Trientalis europaea L.
 
 Graslilien
 Braungrünstieliger Streifenfarn
