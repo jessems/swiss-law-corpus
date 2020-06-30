@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.100/versions/1427/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.100/versions/2657/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuc
 
 (AVEGZGB)
 
-vom 04.10.2000 (Stand 01.01.2013)
+vom 04.10.2000 (Stand 01.07.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -168,7 +168,7 @@ verordnet:
 - b) \* der Jahresbericht über die Geschäftsführung;
 - c) \* den Bericht der Revisionsstelle oder die Bestätigung des Stiftungsrates für die von der Revisionspflicht befreiten Stiftungen.
 
-<sup>2</sup> Unter Vorbehalt der Angaben, welche die Aufsichtsbehörde im Sinne von Artikel 663b OR verlangen kann, enthält der Anhang zumindest folgende Angaben: \*
+<sup>2</sup> Unter Vorbehalt der Angaben, welche die Aufsichtsbehörde verlangen kann, enthält der Anhang zumindest folgende Angaben: \*
 
 - a) \* die Organisation der Stiftung, die Liste der Mitglieder des Stiftungsrates und die Liste der unterschriftsberechtigten Personen;
 - b) \* den Namen und die Adresse der Revisionsstelle.
@@ -260,7 +260,7 @@ verordnet:
 - a) \* die Einregistrierung der Zustimmung eines Elternteils zur Adoption, welche nicht vorgängig der Kindesschutzbehörde angezeigt wurde (Art. 265a ZGB) und die Information des Betroffenen über sein Widerrufsrecht (Art. 265b Abs. 2 ZGB);
 - b) die Untersuchung des von der Adoptionsbehörde zu fällenden Entscheides über die gegebenenfalls fehlende Zustimmung eines Elternteils zur Adoption (Art. 265d Abs. 2 ZGB).
 
-<sup>3</sup> Die Dienststelle überträgt die Untersuchung des sozialen Umfeldes an das zuständige Amt des mit der Jugend befassten Departements und versichert sich, dass der Bericht über alle wesentlichen Umstände orientiert (Art. 268a ZGB).
+<sup>3</sup> Bei Adoption eines minderjährigen Kindes, überträgt die Dienststelle die Untersuchung des sozialen Umfeldes an das zuständige Amt des mit der Jugend befassten Departements und versichert sich, dass der Bericht über alle wesentlichen Umstände orientiert. \*
 
 ###### Art. 20 Entscheid
 
@@ -576,6 +576,8 @@ CSW BO/Abl. 44/2000
 | 19.09.2012 | 01.01.2013 | Art. 17c | eingefügt | BO/Abl. 39/2012 |
 | 19.09.2012 | 01.01.2013 | Art. 19 Abs. 2, a) | geändert | BO/Abl. 39/2012 |
 | 19.09.2012 | 01.01.2013 | Art. 41 | aufgehoben | BO/Abl. 39/2012 |
+| 20.05.2020 | 01.07.2020 | Art. 16 Abs. 2 | geändert | RO/AGS 2020-040 |
+| 20.05.2020 | 01.07.2020 | Art. 19 Abs. 3 | geändert | RO/AGS 2020-040 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -639,6 +641,7 @@ CSW BO/Abl. 44/2000
 | Art. 16 Abs. 1, b) | 19.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012 |
 | Art. 16 Abs. 1, c) | 19.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012 |
 | Art. 16 Abs. 2 | 19.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012 |
+| Art. 16 Abs. 2 | 20.05.2020 | 01.07.2020 | geändert | RO/AGS 2020-040 |
 | Art. 16 Abs. 2, a) | 19.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012 |
 | Art. 16 Abs. 2, b) | 19.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012 |
 | Art. 16 Abs. 2, c) | 19.09.2012 | 01.01.2013 | aufgehoben | BO/Abl. 39/2012 |
@@ -654,6 +657,7 @@ CSW BO/Abl. 44/2000
 | Art. 17c | 19.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012 |
 | Art. 18 Abs. 1 | 09.06.2010 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
 | Art. 19 Abs. 2, a) | 19.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012 |
+| Art. 19 Abs. 3 | 20.05.2020 | 01.07.2020 | geändert | RO/AGS 2020-040 |
 | Art. 20 Abs. 1 | 09.06.2010 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
 | Art. 22 Abs. 2 | 09.06.2010 | 01.01.2011 | geändert | BO/Abl. 26/2010 |
 | Art. 22 Abs. 3 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |

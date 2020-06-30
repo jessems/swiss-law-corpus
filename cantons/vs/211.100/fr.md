@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.100"
 title: "Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.100/versions/1427/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.100/versions/2657/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>générale d'exécution de la loi d'application du code civil suis
 
 (OELACC)
 
-du 04.10.2000 (état 01.01.2013)
+du 04.10.2000 (état 01.07.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -168,7 +168,7 @@ ordonne:
 - b) \* le rapport annuel de gestion;
 - c) \* le rapport de l'organe de révision ou l'attestation du conseil de fondation concernant les fondations dispensées de l'organe de révision.
 
-<sup>2</sup> Sous réserve des indications que l'autorité de surveillance peut exiger au sens de l'article 663b CO, l'annexe contient au moins les indications suivantes: \*
+<sup>2</sup> Sous réserve des indications que l'autorité de surveillance peut exiger, l'annexe contient au moins les indications suivantes: \*
 
 - a) \* l'organisation de la fondation, la liste des membres du conseil de fondation et la liste des personnes habilitées à signer;
 - b) \* le nom et l'adresse de l'organe de révision.
@@ -260,7 +260,7 @@ ordonne:
 - a) \* enregistrer le consentement d'un parent à l'adoption qui n'aurait pas été signifié préalablement à l'autorité de protection de l'enfant (art. 265a CC) et informer l'intéressé sur son droit de rétractation (art. 265b al. 2 CC);
 - b) instruire, le cas échéant, la décision que prononcera l'autorité d'adoption sur l'abstraction du consentement d'un parent à l'adoption (art. 265d al. 2 CC).
 
-<sup>3</sup> Le service confie l'enquête d'évaluation sociale à l'office compétent du département dont relève la jeunesse et s'assure que son rapport renseigne sur tous les faits déterminants (art. 268a CC).
+<sup>3</sup> En cas d'adoption d'un enfant mineur, le service confie l'enquête d'évaluation sociale à l'office compétent du département dont relève la jeunesse et s'assure que son rapport renseigne sur tous les faits déterminants. \*
 
 ###### Art. 20 Décision
 
@@ -576,6 +576,8 @@ RCV BO/Abl. 44/2000
 | 19.09.2012 | 01.01.2013 | Art. 17c | introduit | BO/Abl. 39/2012 |
 | 19.09.2012 | 01.01.2013 | Art. 19 al. 2, a) | modifié | BO/Abl. 39/2012 |
 | 19.09.2012 | 01.01.2013 | Art. 41 | abrogé | BO/Abl. 39/2012 |
+| 20.05.2020 | 01.07.2020 | Art. 16 al. 2 | modifié | RO/AGS 2020-040 |
+| 20.05.2020 | 01.07.2020 | Art. 19 al. 3 | modifié | RO/AGS 2020-040 |
 
 # Tableau des modifications par disposition
 
@@ -639,6 +641,7 @@ RCV BO/Abl. 44/2000
 | Art. 16 al. 1, b) | 19.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012 |
 | Art. 16 al. 1, c) | 19.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012 |
 | Art. 16 al. 2 | 19.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012 |
+| Art. 16 al. 2 | 20.05.2020 | 01.07.2020 | modifié | RO/AGS 2020-040 |
 | Art. 16 al. 2, a) | 19.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012 |
 | Art. 16 al. 2, b) | 19.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012 |
 | Art. 16 al. 2, c) | 19.09.2012 | 01.01.2013 | abrogé | BO/Abl. 39/2012 |
@@ -654,6 +657,7 @@ RCV BO/Abl. 44/2000
 | Art. 17c | 19.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012 |
 | Art. 18 al. 1 | 09.06.2010 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
 | Art. 19 al. 2, a) | 19.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012 |
+| Art. 19 al. 3 | 20.05.2020 | 01.07.2020 | modifié | RO/AGS 2020-040 |
 | Art. 20 al. 1 | 09.06.2010 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
 | Art. 22 al. 2 | 09.06.2010 | 01.01.2011 | modifié | BO/Abl. 26/2010 |
 | Art. 22 al. 3 | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009, 26/2010 |
