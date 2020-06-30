@@ -5,878 +5,393 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20190101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20190101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2000-282-20200701-de-xml-1.xml"
+format: "akn"
 ---
 
-Organisationsverordnung
-für das Eidgenössische Departement des Innern
-
 172.212.1
+
+Organisationsverordnung<br>für das Eidgenössische Departement des Innern
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 1. Januar 2019)
+
+vom 28. Juni 2000 (Stand am 1. Juli 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
-sowie in Ausführung von Artikel 28 der Regierungs- und
-Verwaltungsorganisationsverordnung vom 25. November 19982 (RVOV),
+
+gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und <br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG) <br>sowie in Ausführung von Artikel 28 der Regierungs- und <br>Verwaltungsorganisationsverordnung vom 25. November 1998[^2] (RVOV),
+
 verordnet:
 
-1. Kapitel: Das Departement
-Art. 1
+# 1. Kapitel: Das Departement
 
-Ziele
+###### Art. 1 Ziele
 
-1 Das Eidgenössische Departement des Innern (Departement) fördert die sozialen,
+<sup>1</sup> Das Eidgenössische Departement des Innern (Departement) fördert die sozialen, gesundheitlichenund kulturellen Rahmenbedingungen für das Wohlbefinden der Einwohnerinnen und Einwohner der Schweiz. Es leistet damit seinen Beitrag für eine gerechte, tolerante und weltoffene Schweiz und deren nachhaltige Prosperität.
 
-gesundheitlichen und kulturellen Rahmenbedingungen für das Wohlbefinden der
-Einwohnerinnen und Einwohner der Schweiz. Es leistet damit seinen Beitrag für
-eine gerechte, tolerante und weltoffene Schweiz und deren nachhaltige Prosperität.
-2 Es verfolgt dabei folgende Ziele:
+<sup>2</sup>
 
-a.
+Es verfolgt dabei folgende Ziele:
 
-das körperliche, geistige und soziale Wohlbefinden der Einwohnerinnen und
-Einwohner der Schweiz fördern und dafür sorgen, dass sie vor Gefahren für
-ihre Gesundheit und vor sozialen Risiken geschützt sind;
+- a. das körperliche, geistige und soziale Wohlbefinden der Einwohnerinnen und Einwohner der Schweiz fördern und dafür sorgen, dass sie vor Gefahren für ihre Gesundheit und vor sozialen Risiken geschützt sind;
+- b.[^3] ...
+- c. Daten und Informationen zum besseren Verständnis der Gesellschaft bereitstellen;
+- d. das kulturelle Erbe und die dokumentarischen Werte der Schweiz erhalten und vermitteln;
+- e. die kulturelle Vielfalt, das künstlerische Schaffen und die Verständigung zwischen den Sprach- und Kulturgemeinschaften fördern;
+- f. Diskriminierungen bekämpfen und die Chancengleichheit fördern;
+- g. das Wohl der Kinder, der Jugendlichen und der Familien fördern;
+- h.[^4] die Gesundheit und das Wohlergehen der Tiere gewährleisten.
 
-b.3 …
-c.
+###### Art. 2 Grundsätze der Departementstätigkeit
 
-Daten und Informationen zum besseren Verständnis der Gesellschaft bereitstellen;
+Das Departement beachtet bei der Verfolgung seiner Ziele und Aufgaben neben den allgemeinen Grundsätzen der Verwaltungstätigkeit (Art. 11 RVOV) insbesondere folgende Grundsätze:
 
-d.
+- a. Es arbeitet eng mit den Kantonen, Gemeinden sowie mit nichtstaatlichen Organisationen, Sozialpartnern und Wirtschaftsverbänden zusammen.
+- b. Es beachtet den Grundsatz der Subsidiarität.
+- c. Es strebt verständliche, gerechte und zukunftsorientierte Lösungen an und achtet auf rasche Verfahren.
+- d. Es sucht die internationale Zusammenarbeit, insbesondere auch auf europäischer Ebene.
+- e. Es verfolgt bei seiner Tätigkeit eine klare und offene Informationspolitik.
 
-das kulturelle Erbe und die dokumentarischen Werte der Schweiz erhalten
-und vermitteln;
+# 2. Kapitel: Ämter und andere Verwaltungseinheiten der zentralen <br>Bundesverwaltung
 
-e.
+## 1. Abschnitt: Das Generalsekretariat
 
-die kulturelle Vielfalt, das künstlerische Schaffen und die Verständigung
-zwischen den Sprach- und Kulturgemeinschaften fördern;
+###### Art. 3 Funktionen[^5]
 
-f.
+<sup>1</sup>
 
-Diskriminierungen bekämpfen und die Chancengleichheit fördern;
+Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt auf Departementsstufe folgende Kernfunktionen wahr:
 
-g.
+- a. Es unterstützt die Departementsvorsteherin oder den Departementsvorsteher als Mitglied des Bundesrates und Chefin oder Chef des Departements.
+- b. Es erarbeitet die Strategie und die Planung und stellt das Controlling sowie die Koordination sicher.
+- c. Es besorgt die Informationsbeschaffung, die Informationsplanung und die Kommunikation.
+- d. Es koordiniert die Ressourcenbedürfnisse, stellt Logistikdienste bereit und erbringt Informatikdienstleistungen.
+- e. Es besorgt die Rechtsanwendung, Rechtsprechung und Rechtsberatung und begleitet die Rechtsetzungsarbeiten.
 
-das Wohl der Kinder, der Jugendlichen und der Familien fördern;
+<sup>2</sup>
 
-h.4 die Gesundheit und das Wohlergehen der Tiere gewährleisten.
-AS 2000 1837
-1
-SR 172.010
-2
-SR 172.010.1
-3
-Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
-4
-Eingefügt durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+Darüber hinaus erfüllt das Generalsekretariat folgende besonderen Aufgaben:
 
-1
+- a. Es übt die Aufsicht aus über die dem Bund unterstehenden gemeinnützigen Stiftungen.
+- b. Es instruiert Beschwerden gegen Verfügungen von Ämtern des Departements.
+- c.[^6] Es führt die Fachstelle für Rassismusbekämpfung und das Sekretariat der Eidgenössischen Kommission gegen Rassismus.
 
-172.212.1
-Art. 2
+###### Art. 3a[^7] Eidgenössisches Büro für die Gleichstellung von Menschen <br>mit Behinderungen
 
-Bundesrat und Bundesverwaltung
+Das Eidgenössische Büro für die Gleichstellung von Menschen mit Behinderungen erfüllt die Aufgaben nach dem Behindertengleichstellungsgesetz vom 13. Dezember 2002[^8] und der Behindertengleichstellungsverordnung vom 19. November 2003[^9].
 
-Grundsätze der Departementstätigkeit
+## 2. Abschnitt: Gemeinsame Bestimmungen für die Ämter
 
-Das Departement beachtet bei der Verfolgung seiner Ziele und Aufgaben neben den
-allgemeinen Grundsätzen der Verwaltungstätigkeit (Art. 11 RVOV) insbesondere
-folgende Grundsätze:
-a.
+###### Art. 4
 
-Es arbeitet eng mit den Kantonen, Gemeinden sowie mit nichtstaatlichen
-Organisationen, Sozialpartnern und Wirtschaftsverbänden zusammen.
+<sup>1</sup> Die Ziele nach den Artikeln 5–13 dienen den Verwaltungseinheiten des Departements als Richtschnur bei der Erfüllung ihrer Aufgaben und bei der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.
 
-b.
+<sup>2</sup> Die Vorbereitung von Bundeserlassen und völkerrechtlichen Verträgen im eigenen Aufgabenbereich ist grundsätzlich Sache der einzelnen Ämter; im internationalen Bereich geschieht dies in Absprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) und mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)[^10] (Aussenwirtschaft).
 
-Es beachtet den Grundsatz der Subsidiarität.
+<sup>3</sup> Die Ämter erfüllen in ihren Aufgabenbereichen die Vollzugsaufgaben, die ihnen von Bundeserlassen und von völkerrechtlichen Verträgen zugewiesen werden.
 
-c.
+<sup>4</sup> Im Bereich ihrer Aufgaben und im Rahmen der aussenpolitischen Ziele der Schweiz vertreten die Ämter, in Absprache mit dem EDA, dem WBF (Aussenwirtschaft) und gegebenenfalls mit anderen Departementen und Bundesämtern, die Schweiz in internationalen Organisationen und wirken in nationalen und internationalen Fachgremien sowie bei der Erarbeitung und dem Vollzug von völkerrechtlichen Verträgen mit.
 
-Es strebt verständliche, gerechte und zukunftsorientierte Lösungen an und
-achtet auf rasche Verfahren.
+## 3. Abschnitt: Die Ämter im Einzelnen
 
-d.
+###### Art. 5 Eidgenössisches Büro für die Gleichstellung von Frau und Mann
 
-Es sucht die internationale Zusammenarbeit, insbesondere auch auf europäischer Ebene.
+<sup>1</sup> Das Eidgenössische Büro für die Gleichstellung von Frau und Mann (EBG) ist die Fachbehörde für die Gleichstellung der Geschlechter.
 
-e.
+<sup>2</sup>
 
-Es verfolgt bei seiner Tätigkeit eine klare und offene Informationspolitik.
+Das EBG verfolgt insbesondere folgende Ziele:
 
-2. Kapitel:
-Ämter und andere Verwaltungseinheiten der zentralen
-Bundesverwaltung
-1. Abschnitt: Das Generalsekretariat
-Art. 3
+- a. jegliche Form direkter oder indirekter Geschlechterdiskriminierung bekämpfen;
+- b. die Gleichstellung der Geschlechter in allen Lebensbereichen fördern und sichern.
 
-Funktionen5
+<sup>3</sup>
 
-1 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt
+Zur Verfolgung dieser Ziele nimmt das EBG folgende Funktionen wahr:
 
-auf Departementsstufe folgende Kernfunktionen wahr:
-a.
+- a. Es wirkt mit bei der Ausarbeitung von Erlassen des Bundes, soweit diese für die Gleichstellung von Bedeutung sind.
+- b. Es bearbeitet gleichstellungspolitische Fragen, arbeitet Empfehlungen an Behörden und Private aus und kann Gutachten erstellen.
+- c. Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt, Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle führt.
 
-Es unterstützt die Departementsvorsteherin oder den Departementsvorsteher
-als Mitglied des Bundesrates und Chefin oder Chef des Departements.
+<sup>4</sup>
 
-b.
+Darüber hinaus erfüllt das EBG folgende besonderen Aufgaben:
 
-Es erarbeitet die Strategie und die Planung und stellt das Controlling sowie
-die Koordination sicher.
+- a. Es prüft Gesuche um Finanzhilfen nach dem Gleichstellungsgesetz vom 24. März 1995[^11] und überwacht die Durchführung der Förderungsprogramme.
+- b. Es pflegt den Informationsaustausch mit der Eidgenössischen Kommission für Frauenfragen.
 
-c.
+<sup>5</sup> Für Fragen der Gleichstellung von Frau und Mann innerhalb der Bundesverwaltung ist das Eidgenössische Personalamt zuständig.
 
-Es besorgt die Informationsbeschaffung, die Informationsplanung und die
-Kommunikation.
+###### Art. 6 Bundesamt für Kultur
 
-d.
+<sup>1</sup> Das Bundesamt für Kultur (BAK) ist die Fachbehörde für kulturpolitische Grundsatzfragen, für Kulturförderung und für die Erhaltung und Vermittlung kultureller Werte.
 
-Es koordiniert die Ressourcenbedürfnisse, stellt Logistikdienste bereit und
-erbringt Informatikdienstleistungen.
+<sup>2</sup>
 
-e.
+Das BAK verfolgt insbesondere folgende Ziele:
 
-Es besorgt die Rechtsanwendung, Rechtsprechung und Rechtsberatung und
-begleitet die Rechtsetzungsarbeiten.
+- a. Rahmenbedingungen schaffen und sicherstellen, die ein unabhängiges Kulturschaffen und ein vielfältiges Kulturangebot ermöglichen;
+- b. das kulturelle Erbe erhalten und pflegen, den kulturellen Austausch in der Schweiz und mit dem Ausland unterstützen und die Verständigung zwischen den Sprach- und Kulturgemeinschaften fördern.
 
-2 Darüber hinaus erfüllt das Generalsekretariat folgende besonderen Aufgaben:
+<sup>3</sup>
 
-5
+Zur Verfolgung dieser Ziele nimmt das BAK folgende Funktionen wahr:
 
-2
+- a. Es gestaltet eine umfassende Kulturpolitik des Bundes und setzt sie um.
+- b. Es gestaltet und vollzieht mit bundeseigenen Gremien und in Zusammenarbeit mit Dritten Fördermassnahmen in allen Sparten des kulturellen Schaffens; hierzu gehören namentlich die Sparten Film, freie und angewandte Kunst sowie Denkmalpflege, Ortsbildschutz und Archäologie.
+- c. Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse im Kulturbereich und beaufsichtigt und koordiniert ihren Vollzug.
+- d.[^12] Es regelt den Kulturgütertransfer und führt die Fachstelle.
+- e. Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung, Erschliessung und Vermittlung von Kulturgut dienen.
 
-a.
+<sup>4</sup>
 
-Es übt die Aufsicht aus über die dem Bund unterstehenden gemeinnützigen
-Stiftungen.
+Darüber hinaus erfüllt das BAK folgende besonderen Aufgaben:
 
-b.
+- a.[^13] ...
+- b. Es fördert die Ausbildung junger Auslandschweizerinnen und ‑schweizer.
+- c. Es unterstützt die kulturelle Minderheit der Jenischen.
 
-Es instruiert Beschwerden gegen Verfügungen von Ämtern des Departements.
+###### Art. 7 Schweizerisches Bundesarchiv
 
-Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom
-19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
+<sup>1</sup> Das Schweizerische Bundesarchiv (BAR) ist die Fachbehörde für die Archivierung der Unterlagen des Bundes.
 
-Organisationsverordnung für das EDI
+<sup>2</sup>
 
-172.212.1
+Das BAR verfolgt insbesondere folgende Ziele:
 
-c.6 Es führt die Fachstelle für Rassismusbekämpfung und das Sekretariat der
-Eidgenössischen Kommission gegen Rassismus.
-Art. 3a7
+- a. die Verwaltungstätigkeiten transparent und nachvollziehbar machen und damit zur Rechtssicherheit und zur Kontinuität und Rationalität der Verwaltungsführung beitragen;
+- b. wertvolle Unterlagen des Bundes oder Unterlagen von gesamtschweizerischer Bedeutung aufbewahren, vermitteln und auswerten, um damit die historische und sozialwissenschaftliche Forschung zu ermöglichen;
+- c. das Archivwesen auf nationaler und internationaler Ebene fördern.
 
-Eidgenössisches Büro für die Gleichstellung von Menschen
-mit Behinderungen
+<sup>3</sup>
 
-Das Eidgenössische Büro für die Gleichstellung von Menschen mit Behinderungen
-erfüllt die Aufgaben nach dem Behindertengleichstellungsgesetz vom 13. Dezember
-20028 und der Behindertengleichstellungsverordnung vom 19. November 20039.
+Zur Verfolgung dieser Ziele nimmt das BAR folgende Funktionen wahr:
 
-2. Abschnitt: Gemeinsame Bestimmungen für die Ämter
-Art. 4
-1 Die Ziele nach den Artikeln 5–13 dienen den Verwaltungseinheiten des Departe-
+- a. Es archiviert alle rechtlich, politisch, wirtschaftlich, historisch, sozial oder kulturell wertvollen Unterlagen des Bundes.
+- b. Es sichert die Unterlagen des Bundes, indem es sie übernimmt, konserviert und unter geeigneten Bedingungen aufbewahrt.
+- c. Es entwickelt und fördert die Informationsverwaltung in seinem Kompetenzbereich.
+- d. Es entscheidet über die Archivwürdigkeit der Unterlagen des Bundes auf Grund einer Bestimmung ihres historischen und wissenschaftlichen Wertes.
+- e. Es erschliesst das Archivgut, wertet es aus und vermittelt den Benutzerinnen und Benutzern den Zugang zu den Archiven.
 
-ments als Richtschnur bei der Erfüllung ihrer Aufgaben und bei der Wahrnehmung
-ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.
-2 Die Vorbereitung von Bundeserlassen und völkerrechtlichen Verträgen im eigenen
+###### Art. 8 Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
 
-Aufgabenbereich ist grundsätzlich Sache der einzelnen Ämter; im internationalen
-Bereich geschieht dies in Absprache mit dem Eidgenössischen Departement für
-auswärtige Angelegenheiten (EDA) und mit dem Eidgenössischen Departement für
-Wirtschaft, Bildung und Forschung (WBF)10 (Aussenwirtschaft).
-3 Die Ämter erfüllen in ihren Aufgabenbereichen die Vollzugsaufgaben, die ihnen
+<sup>1</sup> Das Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz) ist die Fachbehörde im meteorologischen und klimatologischen Bereich.
 
-von Bundeserlassen und von völkerrechtlichen Verträgen zugewiesen werden.
-4 Im
+<sup>2</sup>
 
-Bereich ihrer Aufgaben und im Rahmen der aussenpolitischen Ziele der
-Schweiz vertreten die Ämter, in Absprache mit dem EDA, dem WBF (Aussenwirtschaft) und gegebenenfalls mit anderen Departementen und Bundesämtern, die
-Schweiz in internationalen Organisationen und wirken in nationalen und internationalen Fachgremien sowie bei der Erarbeitung und dem Vollzug von völkerrechtlichen Verträgen mit.
+MeteoSchweiz verfolgt insbesondere folgende Ziele:
 
-6
-7
-8
-9
-10
+- a. meteorologische und klimatologische Daten sowie klimarelevante Informationen über die Zusammensetzung der Atmosphäre auf dem Gebiet der Schweiz dauernd und flächendeckend erfassen;
+- b. bei der Erbringung der Dienstleistungen die Bedürfnisse der Landesteile und Sprachregionen berücksichtigen und mit anderen Bundesstellen sowie nationalen und internationalen Institutionen, insbesondere mit den Kantonen, Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale zusammenarbeiten.
 
-Fassung gemäss Art. 13 Abs. 2 der V vom 14. Okt. 2009 über Menschenrechts- und
-Antirassismusprojekte, in Kraft seit 1. Jan. 2010 (AS 2009 5327).
-Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom
-19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
-SR 151.3
-SR 151.31
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+<sup>3</sup>
 
-3
+Zur Verfolgung dieser Ziele nimmt MeteoSchweiz folgende Funktionen wahr:
 
-172.212.1
+- a. Sie erbringt meteorologische und klimatologische Dienstleistungen für die Bedürfnisse der Allgemeinheit. Insbesondere warnt sie vor gefährlichen Wetterereignissen.
+- b. Sie stellt Flugwetterinformationen für den Flugsicherungsdienst bereit.
+- c. Sie erfüllt die Verpflichtungen der Schweiz gegenüber den internationalen meteorologischen und klimatologischen Organisationen.
+- d. Sie arbeitet mit anderen Wetter- und Klimadiensten Europas zusammen.
+- e. Sie erbringt erweiterte Dienstleistungen für individuelle Auftraggeber.
 
-Bundesrat und Bundesverwaltung
+###### Art. 9 Bundesamt für Gesundheit
 
-3. Abschnitt: Die Ämter im Einzelnen
-Art. 5
+<sup>1</sup> Das Bundesamt für Gesundheit (BAG) ist die Fachbehörde für die menschliche Gesundheit, für die nationale Gesundheitspolitik, für die Mitarbeit der Schweiz in der internationalen Gesundheitspolitik, für die soziale Sicherheit in den Bereichen Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentenschutzes.[^14]
 
-Eidgenössisches Büro für die Gleichstellung von Frau und Mann
+<sup>2</sup>
 
-1 Das Eidgenössische Büro für die Gleichstellung von Frau und Mann (EBG) ist die
+Das BAG verfolgt insbesondere folgende Ziele:
 
-Fachbehörde für die Gleichstellung der Geschlechter.
-2 Das EBG verfolgt insbesondere folgende Ziele:
+- a. die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und sozialen Wohlbefindens schützen und fördern;
+- b. neue Bedrohungen für die Gesundheit früh erkennen und zur wirksamen Bewältigung von Krisen jederzeit bereit sein;
+- c. die Bevölkerung und die im Gesundheitsbereich tätigen Kreise mit den nötigen Informationen über Fragen der Gesundheit und der gesundheitlichen Entwicklung versorgen;
+- d. die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor Täuschung schützen;
+- e.[^15] die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall gewährleisten und nachhaltig weiterentwickeln;
+- f.[^16] den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitskosten sicherstellen.
 
-a.
+<sup>3</sup>
 
-jegliche Form direkter oder indirekter Geschlechterdiskriminierung bekämpfen;
+Zur Verfolgung dieser Ziele nimmt das BAG folgende Funktionen wahr:
 
-b.
+- a.
+  Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse über das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:[^17]
+  - 1. Überwachung und Bekämpfung übertragbarer, stark verbreiteter oder bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten;
+  - 2. Strahlenschutz;
+  - 3. Transplantation von Organen, Geweben und Zellen;
+  - 4.[^18] Fortpflanzungsmedizin unter Vorbehalt der Zuständigkeiten des Eidgenössischen Amtes für Zivilstandswesen und des Bundesamtes für Statistik;
+  - 5.[^19] genetische Untersuchungen beim Menschen unter Vorbehalt der Zuständigkeiten des Bundesamtes für Polizei;
+  - 6.[^20] Forschung am Menschen einschliesslich der Forschung an menschlichen embryonalen Stammzellen;
+  - 7.[^21] Umgang mit Heilmitteln, mit Tabak, anderen Raucherwaren und Tabakerzeugnissen, mit Betäubungsmitteln, mit Organismen und mit Chemikalien;
+  - 8.[^22] Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen;
+  - 9.[^23] Kranken-, Unfall- und Militärversicherung.
+- b.[^24] Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-, Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen.
+- c.[^25] Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
+- d.[^26] Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
+- e. Es überprüft die Wirkung rechtsetzender und anderer Massnahmen auf die Gesundheit.
+- f. Es stellt eine aktive internationale Zusammenarbeit sicher.
 
-die Gleichstellung der Geschlechter in allen Lebensbereichen fördern und
-sichern.
+###### Art. 10 Bundesamt für Statistik
 
-3 Zur Verfolgung dieser Ziele nimmt das EBG folgende Funktionen wahr:
+<sup>1</sup> Das Bundesamt für Statistik (BFS) ist die Fachbehörde für die amtliche Statistik in der Schweiz.
 
-a.
+<sup>2</sup>
 
-Es wirkt mit bei der Ausarbeitung von Erlassen des Bundes, soweit diese für
-die Gleichstellung von Bedeutung sind.
+Das BFS verfolgt in fachlich unabhängiger Weise und nach wissenschaftlichen Prinzipien insbesondere folgende Ziele:
 
-b.
+- a. repräsentative statistische Ergebnisse über den Zustand und die Entwicklung von Bevölkerung, Wirtschaft, Gesellschaft, Raum und Umwelt in der Schweiz produzieren und verbreiten;
+- b. statistische Informationen für die Meinungsbildung in der Bevölkerung, für die Entscheidfindung in Politik und Wirtschaft, für die Planung und für die Evaluation in Staat und Gesellschaft sowie für die Forschung bereitstellen;
+- c. die amtliche Statistik von Bund, Kantonen und Gemeinden koordinieren und harmonisieren.
 
-Es bearbeitet gleichstellungspolitische Fragen, arbeitet Empfehlungen an
-Behörden und Private aus und kann Gutachten erstellen.
+<sup>3</sup>
 
-c.
+Zur Verfolgung dieser Ziele nimmt das BFS folgende Funktionen wahr:
 
-Es informiert und sensibilisiert die Öffentlichkeit, indem es sich an Projekten von gesamtschweizerischer und internationaler Bedeutung beteiligt, Tagungen organisiert, Publikationen herausgibt und eine Dokumentationsstelle
-führt.
+- a. Es stellt statistische Informationen für die breite Öffentlichkeit bereit, wertet statistische Daten für spezifische Benützerkreise aus und berät interessierte Kreise in statistischen Fragen.
+- b. Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
+- c. Es konzipiert, organisiert und realisiert statistische Erhebungen und führt einen statistischen Datenpool.
+- d. Es pflegt eine enge Zusammenarbeit und den Austausch von Wissen mit Wissenschaft und Forschung.
+- e. Es sorgt für die Integration der schweizerischen Statistik in internationale Systeme, insbesondere in das statistische System der Europäischen Union.
 
-4 Darüber hinaus erfüllt das EBG folgende besonderen Aufgaben:
+###### Art. 11 Bundesamt für Sozialversicherungen[^27]
 
-a.
+<sup>1</sup> Das Bundesamt für Sozialversicherungen (BSV) ist die Fachbehörde für die soziale Sicherheit.
 
-Es prüft Gesuche um Finanzhilfen nach dem Gleichstellungsgesetz vom
-24. März 199511 und überwacht die Durchführung der Förderungsprogramme.
+<sup>2</sup>
 
-b.
+Das BSV verfolgt insbesondere folgende Ziele:
 
-Es pflegt den Informationsaustausch mit der Eidgenössischen Kommission
-für Frauenfragen.
+- a.[^28] die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von Wehr-, Zivildienst- und Zivilschutzpflichtigen.
+- b. die Sozialversicherungen unter Berücksichtigung der gesellschaftlichen und wirtschaftlichen Situation und deren Veränderungen nachhaltig weiterentwickeln;
+- c. die Familien-, Jugend- und Kinderpolitik sowie die Mutterschaft unterstützen und fördern;
+- d.[^29] ...
+- e. auf den sozialen Ausgleich zwischen wirtschaftlich unterschiedlich leistungsfähigen Bevölkerungsgruppen hinarbeiten;
 
-5 Für Fragen der Gleichstellung von Frau und Mann innerhalb der Bundesverwal-
+<sup>3</sup>
 
-tung ist das Eidgenössische Personalamt zuständig.
-Art. 6
+Zur Verfolgung dieser Ziele nimmt das BSV folgende Funktionen wahr:
 
-Bundesamt für Kultur
+- a. Es bereitet die Entscheidungen für eine kohärente Politik der Sozialversicherungen in seinem Verantwortungsbereich vor und setzt sie um.
+- b. Es stellt für die Politik Entscheidgrundlagen und Dokumentationen über die soziale Sicherheit bereit und fördert die Forschung in diesem Bereich.
+- c. Es informiert und berät im Bereich der Sozialversicherungen.
+- d. Es fördert im Bereich der Sozialversicherungen die Zusammenarbeit zwischen den interessierten Kreisen. Es koordiniert und harmonisiert die verschiedenen Massnahmen sowohl innerhalb seines Zuständigkeitsbereiches wie auch mit den weiteren sozialpolitischen Massnahmen von Bund, Kantonen und Gemeinden.
 
-1 Das Bundesamt für Kultur (BAK) ist die Fachbehörde für kulturpolitische Grund-
+###### Art. 12[^30] Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 
-satzfragen, für Kulturförderung und für die Erhaltung und Vermittlung kultureller
-Werte.
-2 Das BAK verfolgt insbesondere folgende Ziele:
+<sup>1</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) ist das Kompetenzzentrum des Bundes für die Bereiche Lebensmittelsicherheit, Gebrauchsgegenstände, Ernährung, Tiergesundheit und Tierschutz sowie für den Bereich des Artenschutzes im internationalen Handel.
 
-11
+<sup>2</sup>
 
-4
+Das BLV verfolgt, gestützt auf wissenschaftliche Grundlagen, insbesondere folgende Ziele:
 
-a.
+- a. Es sorgt dafür, dass beim Gewinnen von Lebensmitteln, beim Herstellen von Gebrauchsgegenständen sowie bei der Ein- und Ausfuhr dieser Produkte die Qualität gesichert und die Konsumentinnen und Konsumenten geschützt werden.
+- b. Es sorgt dafür, dass die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor Täuschung geschützt werden.
+- c. Es sorgt dafür, dass die Öffentlichkeit informiert wird über ernährungswissenschaftliche Erkenntnisse von allgemeinem Interesse, die namentlich für die Gesundheitsvorsorge und den Gesundheitsschutz von Bedeutung sind.
+- d. Es stellt sicher, dass die Tiere frei sind von Tierseuchen, die auf andere Tiere und auf den Menschen übertragbar sind.
+- e. Es sorgt für den Schutz der Tiere vor Schmerzen, Leiden oder Schäden und für die nachhaltige Nutzung frei lebender Tiere.
+- f. Es unterstützt die Öffnung der Märkte für Lebensmittel, Gebrauchsgegenstände, Tiere und tierische Produkte.
 
-Rahmenbedingungen schaffen und sicherstellen, die ein unabhängiges Kulturschaffen und ein vielfältiges Kulturangebot ermöglichen;
+<sup>3</sup> Das BLV ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse im Bereich der Lebensmittelsicherheit, der Ernährung, der Tiergesundheit, des Tierschutzes sowie des Artenschutzes im internationalen Handel. Es beaufsichtigt und koordiniert ihren Vollzug.
 
-b.
+<sup>4</sup> Dem BLV ist als Forschungsanstalt das Institut für Virologie und Immunologie (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im Bereich der Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von Impfstoffen für Tiere.
 
-das kulturelle Erbe erhalten und pflegen, den kulturellen Austausch in der
-Schweiz und mit dem Ausland unterstützen und die Verständigung zwischen
-den Sprach- und Kulturgemeinschaften fördern.
+<sup>5</sup> Dem BLV ist die Bundeseinheit für die Lebensmittelkette (BLK) administrativ zugewiesen.[^31] Die BLK wird von den Direktorinnen und Direktoren des Bundesamtes für Landwirtschaft und des BLV gemeinsam geführt. Sie unterstützt diese Ämter bei der Aufsicht über den Vollzug der Pflanzengesundheits-, Futtermittel-, Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung sowie bei der Erarbeitung des nationalen Kontrollplans. Als Koordinationsstelle trägt sie zur Gewährleistung der Lebensmittelsicherheit auf allen Produktionsstufen entlang der Lebensmittelkette bei.[^32]
 
-SR 151.1
+###### Art. 13[^33]
 
-Organisationsverordnung für das EDI
+###### Art. 14–15[^34]
 
-172.212.1
+# 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
 
-3 Zur Verfolgung dieser Ziele nimmt das BAK folgende Funktionen wahr:
+###### Art. 16[^35]
 
-a.
+###### Art. 16a[^36]
 
-Es gestaltet eine umfassende Kulturpolitik des Bundes und setzt sie um.
+###### Art. 16b und 16c[^37]
 
-b.
+###### Art. 16d[^38] Schweizerisches Nationalmuseum
 
-Es gestaltet und vollzieht mit bundeseigenen Gremien und in Zusammenarbeit mit Dritten Fördermassnahmen in allen Sparten des kulturellen Schaffens; hierzu gehören namentlich die Sparten Film, freie und angewandte
-Kunst sowie Denkmalpflege, Ortsbildschutz und Archäologie.
+Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im Museums- und Sammlungsgesetz vom 12. Juni 2009[^39] geregelt.
 
-c.
+###### Art. 16e[^40] Stiftung «Pro Helvetia»
 
-Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse im
-Kulturbereich und beaufsichtigt und koordiniert ihren Vollzug.
+<sup>1</sup> Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Kulturförderungsgesetz vom 11. Dezember 2009[^41] geregelt.
 
-d.12 Es regelt den Kulturgütertransfer und führt die Fachstelle.
-e.
+<sup>2</sup> Das Personal der Pro Helvetia wird nach Obligationenrecht[^42] angestellt.
 
-Es betreibt und fördert Institutionen, welche der Sammlung, Erhaltung, Erschliessung und Vermittlung von Kulturgut dienen.
+###### Art. 16f[^43] Swissmedic, Schweizerisches Heilmittelinstitut
 
-4 Darüber hinaus erfüllt das BAK folgende besonderen Aufgaben:
+<sup>1</sup> Das Schweizerische Heilmittelinstitut (Swissmedic) mit Sitz in Bern ist die Aufsichtsbehörde des Bundes für Heilmittel.
 
-a.13 …
-b.
+<sup>2</sup> Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten sich nach dem Heilmittelgesetz vom 15. Dezember 2000[^44].
 
-Es fördert die Ausbildung junger Auslandschweizerinnen und -schweizer.
+###### Art. 16g[^45] Oberaufsichtskommission Berufliche Vorsorge
 
-c.
+Aufgaben und Organisation der Oberaufsichtskommission Berufliche Vorsorge sind im Bundesgesetz vom 25. Juni 1982[^46] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und Geschäftsreglement geregelt.
 
-Es unterstützt die kulturelle Minderheit der Jenischen.
+# 4. Kapitel: Schlussbestimmungen
 
-Art. 7
-
-Schweizerisches Bundesarchiv
-
-1 Das Schweizerische Bundesarchiv (BAR) ist die Fachbehörde für die Archivierung
-
-der Unterlagen des Bundes.
-2 Das BAR verfolgt insbesondere folgende Ziele:
-
-a.
-
-die Verwaltungstätigkeiten transparent und nachvollziehbar machen und
-damit zur Rechtssicherheit und zur Kontinuität und Rationalität der Verwaltungsführung beitragen;
-
-b.
-
-wertvolle Unterlagen des Bundes oder Unterlagen von gesamtschweizerischer Bedeutung aufbewahren, vermitteln und auswerten, um damit die
-historische und sozialwissenschaftliche Forschung zu ermöglichen;
-
-c.
-
-das Archivwesen auf nationaler und internationaler Ebene fördern.
-
-3 Zur Verfolgung dieser Ziele nimmt das BAR folgende Funktionen wahr:
-
-12
-13
-
-a.
-
-Es archiviert alle rechtlich, politisch, wirtschaftlich, historisch, sozial oder
-kulturell wertvollen Unterlagen des Bundes.
-
-b.
-
-Es sichert die Unterlagen des Bundes, indem es sie übernimmt, konserviert
-und unter geeigneten Bedingungen aufbewahrt.
-
-c.
-
-Es entwickelt und fördert die Informationsverwaltung in seinem Kompetenzbereich.
-
-Fassung gemäss Art. 28 der Kulturgütertransferverordnung vom 13. April 2005, in Kraft
-seit 1. Juni 2005 (AS 2005 1883).
-Aufgehoben durch Ziff. I der V vom 10. Dez. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 5255).
-
-5
-
-172.212.1
-
-Bundesrat und Bundesverwaltung
-
-d.
-
-Es entscheidet über die Archivwürdigkeit der Unterlagen des Bundes auf
-Grund einer Bestimmung ihres historischen und wissenschaftlichen Wertes.
-
-e.
-
-Es erschliesst das Archivgut, wertet es aus und vermittelt den Benutzerinnen
-und Benutzern den Zugang zu den Archiven.
-
-Art. 8
-
-Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz)
-
-1 Das Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz) ist die Fach-
-
-behörde im meteorologischen und klimatologischen Bereich.
-2 MeteoSchweiz verfolgt insbesondere folgende Ziele:
-
-a.
-
-meteorologische und klimatologische Daten sowie klimarelevante Informationen über die Zusammensetzung der Atmosphäre auf dem Gebiet der
-Schweiz dauernd und flächendeckend erfassen;
-
-b.
-
-bei der Erbringung der Dienstleistungen die Bedürfnisse der Landesteile und
-Sprachregionen berücksichtigen und mit anderen Bundesstellen sowie nationalen und internationalen Institutionen, insbesondere mit den Kantonen,
-Gemeinden, Hochschulen, der Armee und der Nationalen Alarmzentrale zusammenarbeiten.
-
-3 Zur Verfolgung dieser Ziele nimmt MeteoSchweiz folgende Funktionen wahr:
-
-a.
-
-Sie erbringt meteorologische und klimatologische Dienstleistungen für die
-Bedürfnisse der Allgemeinheit. Insbesondere warnt sie vor gefährlichen
-Wetterereignissen.
-
-b.
-
-Sie stellt Flugwetterinformationen für den Flugsicherungsdienst bereit.
-
-c.
-
-Sie erfüllt die Verpflichtungen der Schweiz gegenüber den internationalen
-meteorologischen und klimatologischen Organisationen.
-
-d.
-
-Sie arbeitet mit anderen Wetter- und Klimadiensten Europas zusammen.
-
-e.
-
-Sie erbringt erweiterte Dienstleistungen für individuelle Auftraggeber.
-
-Art. 9
-
-Bundesamt für Gesundheit
-
-1 Das Bundesamt für Gesundheit (BAG) ist die Fachbehörde für die menschliche
-
-Gesundheit, für die nationale Gesundheitspolitik, für die Mitarbeit der Schweiz in
-der internationalen Gesundheitspolitik, für die soziale Sicherheit in den Bereichen
-Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentenschutzes.14
-2 Das BAG verfolgt insbesondere folgende Ziele:
-
-14
-
-6
-
-a.
-
-die Gesundheit im Sinne eines umfassenden körperlichen, geistigen und sozialen Wohlbefindens schützen und fördern;
-
-b.
-
-neue Bedrohungen für die Gesundheit früh erkennen und zur wirksamen
-Bewältigung von Krisen jederzeit bereit sein;
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-
-Organisationsverordnung für das EDI
-
-172.212.1
-
-c.
-
-die Bevölkerung und die im Gesundheitsbereich tätigen Kreise mit den nötigen Informationen über Fragen der Gesundheit und der gesundheitlichen
-Entwicklung versorgen;
-
-d.
-
-die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor
-Täuschung schützen;
-
-e.15 die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall gewährleisten und nachhaltig weiterentwickeln;
-f.16 den Zugang der gesamten Bevölkerung zu einer umfassenden medizinischen
-Betreuung und einer qualitativ guten Pflege bei weiterhin tragbaren Gesundheitskosten sicherstellen.
-3 Zur Verfolgung dieser Ziele nimmt das BAG folgende Funktionen wahr:
-
-a.
-
-15
-16
-17
-18
-19
-20
-21
-22
-23
-
-Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse über
-das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit gegenüber den Folgen von Krankheit und Unfall und beaufsichtigt und koordiniert ihren Vollzug, insbesondere in folgenden Bereichen:17
-1. Überwachung und Bekämpfung übertragbarer, stark verbreiteter oder
-bösartiger Krankheiten, namentlich auch Prävention von Suchtkrankheiten;
-2. Strahlenschutz;
-3. Transplantation von Organen, Geweben und Zellen;
-4.18 Fortpflanzungsmedizin unter Vorbehalt der Zuständigkeiten des Eidgenössischen Amtes für Zivilstandswesen und des Bundesamtes für
-Statistik;
-5.19 genetische Untersuchungen beim Menschen unter Vorbehalt der Zuständigkeiten des Bundesamtes für Polizei;
-6.20 Forschung am Menschen einschliesslich der Forschung an menschlichen embryonalen Stammzellen;
-7.21 Umgang mit Heilmitteln, mit Tabak, anderen Raucherwaren und Tabakerzeugnissen, mit Betäubungsmitteln, mit Organismen und mit Chemikalien;
-8.22 Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen;
-9.23 Kranken-, Unfall- und Militärversicherung.
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009). Fassung gemäss Ziff. I
-der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-
-7
-
-172.212.1
-
-Bundesrat und Bundesverwaltung
-
-b.24 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-, Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in den
-akademischen Medizinalberufen.
-c.25 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
-d.26 Es informiert über den Gesundheits-, Konsumenten- und Versicherungsschutz.
-e.
-
-Es überprüft die Wirkung rechtsetzender und anderer Massnahmen auf die
-Gesundheit.
-
-f.
-
-Es stellt eine aktive internationale Zusammenarbeit sicher.
-
-Art. 10
-
-Bundesamt für Statistik
-
-1 Das Bundesamt für Statistik (BFS) ist die Fachbehörde für die amtliche Statistik in
-
-der Schweiz.
-2 Das BFS verfolgt in fachlich unabhängiger Weise und nach wissenschaftlichen
-
-Prinzipien insbesondere folgende Ziele:
-a.
-
-repräsentative statistische Ergebnisse über den Zustand und die Entwicklung
-von Bevölkerung, Wirtschaft, Gesellschaft, Raum und Umwelt in der
-Schweiz produzieren und verbreiten;
-
-b.
-
-statistische Informationen für die Meinungsbildung in der Bevölkerung, für
-die Entscheidfindung in Politik und Wirtschaft, für die Planung und für die
-Evaluation in Staat und Gesellschaft sowie für die Forschung bereitstellen;
-
-c.
-
-die amtliche Statistik von Bund, Kantonen und Gemeinden koordinieren und
-harmonisieren.
-
-3 Zur Verfolgung dieser Ziele nimmt das BFS folgende Funktionen wahr:
-
-24
-25
-26
-
-8
-
-a.
-
-Es stellt statistische Informationen für die breite Öffentlichkeit bereit, wertet
-statistische Daten für spezifische Benützerkreise aus und berät interessierte
-Kreise in statistischen Fragen.
-
-b.
-
-Es bereitet die Entscheidungen für eine kohärente Politik im Bereich der öffentlichen Statistik vor und setzt sie um und erstellt das vierjährige statistische Mehrjahresprogramm.
-
-c.
-
-Es konzipiert, organisiert und realisiert statistische Erhebungen und führt
-einen statistischen Datenpool.
-
-d.
-
-Es pflegt eine enge Zusammenarbeit und den Austausch von Wissen mit
-Wissenschaft und Forschung.
-
-Fassung gemäss Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2885).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-
-Organisationsverordnung für das EDI
-
-e.
-
-172.212.1
-
-Es sorgt für die Integration der schweizerischen Statistik in internationale
-Systeme, insbesondere in das statistische System der Europäischen Union.
-
-Art. 11
-
-Bundesamt für Sozialversicherungen27
-
-1 Das Bundesamt für Sozialversicherungen (BSV) ist die Fachbehörde für die sozia-
-
-le Sicherheit.
-2 Das BSV verfolgt insbesondere folgende Ziele:
-
-a.28 die soziale Sicherheit gewährleisten gegenüber den Folgen von Alter, Invalidität und Verlust der versorgenden Person sowie bei Erwerbsausfall von
-Wehr-, Zivildienst- und Zivilschutzpflichtigen.
-b.
-
-die Sozialversicherungen unter Berücksichtigung der gesellschaftlichen und
-wirtschaftlichen Situation und deren Veränderungen nachhaltig weiterentwickeln;
-
-c.
-
-die Familien-, Jugend- und Kinderpolitik sowie die Mutterschaft unterstützen und fördern;
-
-d.29 …
-e.
-
-auf den sozialen Ausgleich zwischen wirtschaftlich unterschiedlich leistungsfähigen Bevölkerungsgruppen hinarbeiten;
-
-3 Zur Verfolgung dieser Ziele nimmt das BSV folgende Funktionen wahr:
-
-a.
-
-Es bereitet die Entscheidungen für eine kohärente Politik der Sozialversicherungen in seinem Verantwortungsbereich vor und setzt sie um.
-
-b.
-
-Es stellt für die Politik Entscheidgrundlagen und Dokumentationen über die
-soziale Sicherheit bereit und fördert die Forschung in diesem Bereich.
-
-c.
-
-Es informiert und berät im Bereich der Sozialversicherungen.
-
-d.
-
-Es fördert im Bereich der Sozialversicherungen die Zusammenarbeit zwischen den interessierten Kreisen. Es koordiniert und harmonisiert die verschiedenen Massnahmen sowohl innerhalb seines Zuständigkeitsbereiches
-wie auch mit den weiteren sozialpolitischen Massnahmen von Bund, Kantonen und Gemeinden.
-
-Art. 1230
-
-Bundesamt für Lebensmittelsicherheit und Veterinärwesen
-
-1 Das
-
-Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) ist das
-Kompetenzzentrum des Bundes für die Bereiche Lebensmittelsicherheit, Gebrauchs-
-
-27
-
-28
-29
-30
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5009).
-Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-
-9
-
-172.212.1
-
-Bundesrat und Bundesverwaltung
-
-gegenstände, Ernährung, Tiergesundheit und Tierschutz sowie für den Bereich des
-Artenschutzes im internationalen Handel.
-2 Das BLV verfolgt, gestützt auf wissenschaftliche Grundlagen, insbesondere fol-
-
-gende Ziele:
-a.
-
-Es sorgt dafür, dass beim Gewinnen von Lebensmitteln, beim Herstellen von
-Gebrauchsgegenständen sowie bei der Ein- und Ausfuhr dieser Produkte die
-Qualität gesichert und die Konsumentinnen und Konsumenten geschützt
-werden.
-
-b.
-
-Es sorgt dafür, dass die Konsumentinnen und Konsumenten in seinem Tätigkeitsbereich vor Täuschung geschützt werden.
-
-c.
-
-Es sorgt dafür, dass die Öffentlichkeit informiert wird über ernährungswissenschaftliche Erkenntnisse von allgemeinem Interesse, die namentlich für
-die Gesundheitsvorsorge und den Gesundheitsschutz von Bedeutung sind.
-
-d.
-
-Es stellt sicher, dass die Tiere frei sind von Tierseuchen, die auf andere Tiere
-und auf den Menschen übertragbar sind.
-
-e.
-
-Es sorgt für den Schutz der Tiere vor Schmerzen, Leiden oder Schäden und
-für die nachhaltige Nutzung frei lebender Tiere.
-
-f.
-
-Es unterstützt die Öffnung der Märkte für Lebensmittel, Gebrauchsgegenstände, Tiere und tierische Produkte.
-
-3 Das BLV ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse im
-
-Bereich der Lebensmittelsicherheit, der Ernährung, der Tiergesundheit, des Tierschutzes sowie des Artenschutzes im internationalen Handel. Es beaufsichtigt und
-koordiniert ihren Vollzug.
-4 Dem BLV ist als Forschungsanstalt das Institut für Virologie und Immunologie
-
-(IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im Bereich der
-Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von Impfstoffen für
-Tiere.
-5 Dem BLV ist die Bundeseinheit für die Lebensmittelkette (BLK) administrativ
-
-zugewiesen.31 Die BLK wird von den Direktorinnen und Direktoren des Bundesamtes für Landwirtschaft und des BLV gemeinsam geführt. Sie unterstützt diese Ämter
-bei der Aufsicht über den Vollzug der Pflanzengesundheits-, Futtermittel-, Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung sowie bei der Erarbeitung des
-nationalen Kontrollplans. Als Koordinationsstelle trägt sie zur Gewährleistung der
-Lebensmittelsicherheit auf allen Produktionsstufen entlang der Lebensmittelkette
-bei.
-
-31
-
-10
-
-Die Änd. gemäss Anhang 3 Ziff. 1 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai
-2017, betrifft nur den französischen und italienischen Text (AS 2017 339).
-
-Organisationsverordnung für das EDI
-
-172.212.1
-
-Art. 1332
-Art. 14–1533
-
-3. Kapitel:
-Verwaltungseinheiten der dezentralen Bundesverwaltung
-Art. 1634
-Art. 16a35
-Art. 16b und 16c36
-Art. 16d37
-
-Schweizerisches Nationalmuseum
-
-Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im
-Museums- und Sammlungsgesetz vom 12. Juni 200938 geregelt.
-Art. 16e39
-
-Stiftung «Pro Helvetia»
-
-1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Kulturförderungs-
-
-gesetz vom 11. Dezember 200940 geregelt.
-2 Das Personal der Pro Helvetia wird nach Obligationenrecht41 angestellt.
-
-32
-33
-34
-35
-
-36
-
-37
-38
-39
-40
-41
-
-Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
-Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4123).
-Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-mit Wirkung seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
-Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische
-Heilmittelinstitut vom 28. Sept. 2001 (AS 2001 3025). Aufgehoben durch Ziff. I 4 der V
-vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013
-(AS 2012 3631, 2013 199).
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Aufgehoben
-durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung
-seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-SR 432.30
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-SR 442.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes
-vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2012 angepasst.
-SR 220
-
-11
-
-172.212.1
-Art. 16f42
-
-Bundesrat und Bundesverwaltung
-
-Swissmedic, Schweizerisches Heilmittelinstitut
-
-1 Das Schweizerische Heilmittelinstitut (Swissmedic) mit Sitz in Bern ist die Auf-
-
-sichtsbehörde des Bundes für Heilmittel.
-2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
-
-sich nach dem Heilmittelgesetz vom 15. Dezember 200043.
-Art. 16g44
-
-Oberaufsichtskommission Berufliche Vorsorge
-
-Aufgaben und Organisation der Oberaufsichtskommission Berufliche Vorsorge sind
-im Bundesgesetz vom 25. Juni 198245 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und Geschäftsreglement geregelt.
-
-4. Kapitel: Schlussbestimmungen
-Art. 17
-
-Geschäftsordnung
+###### Art. 17 Geschäftsordnung
 
 Das Departement erlässt eine Geschäftsordnung im Sinne von Artikel 29 RVOV.
-Art. 18
 
-Aufhebung bisherigen Rechts
+###### Art. 18 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 198846 über das Büro für die Gleichstellung von
-Frau und Mann wird aufgehoben.
-Art. 19
+Die Verordnung vom 24. Februar 1988<sup>[^47]</sup> über das Büro für die Gleichstellung von Frau und Mann wird aufgehoben.
 
-Änderung bisherigen Rechts
+###### Art. 19 Änderung bisherigen Rechts
 
-…47
-Art. 20
+...[^48]
 
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2000 in Kraft.
 
-42
-
-43
-44
-45
-46
-47
-
-12
-
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Fassung
-gemäss Anhang 6 Ziff. II 2 der Arzneimittelverordnung vom 21. Sept. 2018, in Kraft seit
-1. Jan. 2019 (AS 2018 3577).
-SR 812.21
-Eingefügt durch Ziff. I der V vom 10. Juni 2011, in Kraft seit 1. Aug. 2011
-(AS 2011 3321).
-SR 831.40
-[AS 1988 408]
-Die Änderungen können unter AS 2000 1837 konsultiert werden.
+[^1]: SR 172.010
+[^2]: SR 172.010.1
+[^3]: Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+[^4]: Eingefügt durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
+[^5]: Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
+[^6]: Fassung gemäss Art. 13 Abs. 2 der V vom 14. Okt. 2009 über Menschenrechts- und Antirassismusprojekte, in Kraft seit 1. Jan. 2010 (AS 2009 5327).
+[^7]: Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
+[^8]: SR 151.3
+[^9]: SR 151.31
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^11]: SR 151.1
+[^12]: Fassung gemäss Art. 28 der Kulturgütertransferverordnung vom 13. April 2005, in Kraft seit 1. Juni 2005 (AS 2005 1883).
+[^13]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5255).
+[^14]: Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
+[^15]: Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
+[^16]: Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
+[^17]: Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
+[^18]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+[^19]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+[^20]: Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009). Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+[^21]: Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+[^22]: Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+[^23]: Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+[^24]: Fassung gemäss Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
+[^25]: Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
+[^26]: Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
+[^27]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^28]: Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5009).
+[^29]: Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5009).
+[^30]: Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+[^31]: Die Änd. gemäss Anhang 3 Ziff. 1 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017, betrifft nur den französischen und italienischen Text (AS 2017 339).
+[^32]: Die Änd. gemäss Anhang 4 Ziff. 1 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020, betrifft nur den französischen und italienischen Text (AS 2020 2441).
+[^33]: Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+[^34]: Aufgehoben durch Ziff. I der V vom 18. Aug. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4123).
+[^35]: Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
+[^36]: Eingefügt durch Art. 13 Ziff. 2 der Organisationsverordnung für das Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (AS 2001 3025). Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
+[^37]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
+[^38]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^39]: SR 432.30
+[^40]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^41]: SR 442.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2012 angepasst.
+[^42]: SR 220
+[^43]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010 (AS 2010 3175). Fassung gemäss Anhang 6 Ziff. II 2 der Arzneimittelverordnung vom 21. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3577).
+[^44]: SR 812.21
+[^45]: Eingefügt durch Ziff. I der V vom 10. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3321).
+[^46]: SR 831.40
+[^47]: [AS 1988 408]
+[^48]: Die Änderungen können unter AS 2000 1837 konsultiert werden.
