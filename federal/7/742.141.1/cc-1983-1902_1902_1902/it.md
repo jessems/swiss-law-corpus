@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordinanza del 23 novembre 1983 sulla costruzione e l'esercizio delle ferrovie (Ordinanza sulle ferrovie, Oferr)"
 short: "Oferr"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20191201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20191201-it-pdf-a.pdf"
+version: "2020-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20200701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla costruzione e l’esercizio delle ferrovie
 742.141.1
 
 (Ordinanza sulle ferrovie, Oferr)
-del 23 novembre 1983 (Stato 1° dicembre 2019)
+del 23 novembre 1983 (Stato 1° luglio 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 17 capoverso 2 e 97 della legge federale del 20 dicembre 19571 sulle
@@ -45,6 +45,7 @@ parti elettriche di impianti filoviari e filobus.6
 
 2 Essa si propone come obiettivo principale la sicurezza delle ferrovie.
 3 Essa si applica a tutte le ferrovie assoggettate alla Lferr e alle parti elettriche di
+
 impianti filoviari e filobus.7
 
 RU 1983 1902
@@ -85,7 +86,6 @@ costruiti in modo da garantire un esercizio sicuro e una corretta manutenzione.
 prescrizioni della legislazione ferroviaria. Nei limiti del possibile indicano norme
 armonizzate a livello europeo.
 3 Se non è stata indicata nessuna norma tecnica o non ne esiste alcuna, devono essere
-
 applicate le regole riconosciute della tecnica.
 4 Occorre inoltre tenere conto dello stato della tecnica se ciò consente di ridurre
 
@@ -140,9 +140,9 @@ dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
 
-742.141.1
+Ordinanza sulle ferrovie
 
-O sulle ferrovie
+742.141.1
 
 a.12 l’ordinanza del 2 febbraio 200013 sulla procedura d’approvazione dei piani di
 impianti ferroviari (OPAPIF);
@@ -257,8 +257,8 @@ dell’infrastruttura deve informarne tempestivamente l’UFT, in particolare se
 la portata dell’esercizio cambia in modo significativo.
 
 3 L’UFT decide in merito alla domanda di rilascio o di rinnovo dell’autorizzazione di
-
 sicurezza entro quattro mesi dalla ricezione di detta domanda.
+
 Art. 5b27
 
 Certificato di sicurezza
@@ -309,19 +309,19 @@ GU L 129 del 25.5.2018, pag. 49.
 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
 
-742.141.1
+Ordinanza sulle ferrovie
 
-O sulle ferrovie
+742.141.1
 
 trasporto ferroviario deve informarne tempestivamente l’UFT, in particolare se il tipo
 o la portata dell’esercizio cambia in modo significativo.
 3 L’UFT decide in merito alla domanda di rilascio o di rinnovo del certificato di
 
 sicurezza entro tre mesi dalla ricezione della documentazione completa.32
-4 L’UFT revoca il certificato di sicurezza se nel primo anno del suo rilascio non è
+4 L’UFT ritira il certificato di sicurezza se nel primo anno del suo rilascio non è stato
 
-stato utilizzato nel modo previsto.
-Art. 5c33
+utilizzato nel modo previsto.33
+Art. 5c34
 
 Sistema di gestione della sicurezza e prove aggiuntive
 
@@ -333,7 +333,7 @@ rispettate e tutti i rischi legati all’esercizio sono controllati e gestiti.
 
 secondo l’articolo 5a capoverso 1 o l’articolo 5b capoverso 1, il richiedente deve
 presentare prove aggiuntive.
-Art. 5d34
+Art. 5d35
 
 Agevolazioni
 
@@ -354,14 +354,13 @@ e
 b.
 
 il gestore dell’infrastruttura abbia confermato che il percorso tra il binario di
-raccordo e il binario di stazione utilizzato presenti un dispositivo di protezione assoluta contro possibili percorsi treno.35
+raccordo e il binario di stazione utilizzato presenti un dispositivo di protezione assoluta contro possibili percorsi treno.36
 
-Art. 5e36
+Art. 5e37
 
 Procedura dell’UFT
 
 La procedura dell’UFT di rilascio e di rinnovo è retta:
-a.
 
 32
 33
@@ -370,31 +369,35 @@ a.
 36
 37
 
-nel caso dell’autorizzazione di sicurezza per i gestori dell’infrastruttura:
-dall’articolo 12 della direttiva (UE) 2016/79837;
-
 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
+Nuovo testo giusta il n. I 5 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
 Introdotto dal n. I dell’O del 29 mag. 2013 (RU 2013 1659). Nuovo testo giusta il n. I
 dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3571).
-Cfr. nota a piè di pagina relativa all’art. 5a cpv. 1.
 
 5
 
 742.141.1
-b.
 
 Ferrovie
 
+a.
+
+nel caso dell’autorizzazione di sicurezza per i gestori dell’infrastruttura:
+dall’articolo 12 della direttiva (UE) 2016/79838;
+
+b.
+
 nel caso del certificato di sicurezza per le imprese di trasporto ferroviario:
 dall’articolo 10 della direttiva (UE) 2016/798 nonché dall’articolo 6 e
-dall’allegato II del regolamento di esecuzione (UE) 2018/76338.
+dall’allegato II del regolamento di esecuzione (UE) 2018/76339.
 
-Art. 5f39
+Art. 5f40
 
 Autorizzazioni di sicurezza e certificati di sicurezza europei ed esteri
 
@@ -404,20 +407,19 @@ un’impresa di trasporto ferroviario dispone di un certificato di sicurezza
 dell’Agenzia dell’Unione europea per le ferrovie (ERA), l’UFT può rinunciare a
 verificare se sono soddisfatti i requisiti il cui adempimento risulta dal certificato
 stesso.
-
 2 Per le tratte in prossimità della frontiera e per le corse su siffatte tratte, l’UFT può
 
 riconoscere le autorizzazioni di sicurezza e i certificati di sicurezza esteri, senza che
 a tale scopo sia necessario un accordo internazionale sul riconoscimento reciproco di
 tali autorizzazioni e certificati.
-Art. 5g40
+Art. 5g41
 
 Rapporto annuale delle imprese ferroviarie
 
 Le imprese ferroviarie presentano annualmente all’UFT, entro il 31 maggio, un
-rapporto sull’anno civile precedente con le indicazioni di cui all’articolo 9 paragrafo 4 della direttiva 2004/49/CE41 e all’articolo 9 paragrafo 1 del regolamento
-(CE) n. 352/200942.
-Art. 5h43
+rapporto sull’anno civile precedente con le indicazioni di cui all’articolo 9 paragrafo 4 della direttiva 2004/49/CE42 e all’articolo 9 paragrafo 1 del regolamento
+(CE) n. 352/200943.
+Art. 5h44
 
 Rapporto sulla sicurezza dell’UFT
 
@@ -426,20 +428,22 @@ Rapporto sulla sicurezza dell’UFT
 vigilanza.
 2 Il rapporto contiene almeno le informazioni di cui all’articolo 18 della direttiva
 
-2004/49/CE44.
+2004/49/CE45.
 
 38
 39
 40
 41
-
 42
 
 43
+
 44
+45
 
 6
 
+Cfr. nota a piè di pagina relativa all’art. 5a cpv. 1.
 Cfr. nota a piè di pagina relativa all’art. 5b cpv. 1.
 Introdotto dal n. I dell’O del 29 mag. 2013 (RU 2013 1659). Nuovo testo giusta il n. I
 dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3571).
@@ -455,17 +459,17 @@ GU L 108 del 29.4.2009, pag. 4.
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
 Vedi nota all’art. 5g.
 
+Ordinanza sulle ferrovie
+
+Art. 5i46
+
 742.141.1
-
-O sulle ferrovie
-
-Art. 5i45
 
 Registro dei veicoli immatricolati
 
 1 I detentori devono iscrivere i dati del proprio veicolo identificati come obbligatori
 
-nel numero 1 dell’allegato della decisione 2011/107/UE46 nel registro dei veicoli
+nel numero 1 dell’allegato della decisione 2011/107/UE47 nel registro dei veicoli
 immatricolati secondo l’articolo 17a Lferr.
 2 I detentori possono iscrivere nel registro anche i rimanenti dati previsti dal numero
 
@@ -479,23 +483,23 @@ possono circolare sia su rotaia sia su strada (veicoli strada-rotaia);
 
 b.
 
-sono smontabili e rimontabili.47
+sono smontabili e rimontabili.48
 
-Art. 5ibis 48
+Art. 5ibis 49
 
 Manutenzione dei veicoli
 
 La persona responsabile della manutenzione dei veicoli secondo l’articolo 17b Lferr
 deve gestire a tale scopo un sistema conforme ai requisiti dell’articolo 14 paragrafi 2
-e 3 e dell’allegato III della direttiva (UE) 2016/79849.
-Art. 5j50
+e 3 e dell’allegato III della direttiva (UE) 2016/79850.
+Art. 5j51
 
 Manutenzione dei carri merci
 
 1 La persona responsabile della manutenzione dei carri merci secondo l’articolo 17b
 
 Lferr deve disporre a tale scopo di un certificato ai sensi del regolamento (UE)
-n. 445/201151, se:
+n. 445/201152, se:
 a.
 
 i carri merci circolano su tratte interoperabili; o
@@ -506,17 +510,16 @@ l’impresa di trasporto ferroviario non è direttamente responsabile della
 manutenzione dei carri merci.
 
 2 Chi ha motivo di ritenere che la persona responsabile della manutenzione non
-
 adempia i relativi requisiti, è tenuto a informarne l’organismo di certificazione. L’organismo di certificazione comunica senza indugio all’UFT le misure adottate.
 
-45
 46
-
 47
+
 48
 49
 50
 51
+52
 
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
 Decisione 2011/107/UE della Commissione, del 10 feb. 2011, che modifica la decisione
@@ -532,7 +535,7 @@ modifica il regolamento (CE) n. 653/2007, GU L 122 dell’11.5.2011, pag. 22.
 7
 
 742.141.1
-Art. 5k52
+Art. 5k53
 
 Ferrovie
 
@@ -540,10 +543,10 @@ Processo di monitoraggio
 
 Alle imprese ferroviarie e alle persone responsabili della manutenzione dei veicoli si
 applicano gli obblighi sul processo di monitoraggio previsti negli articoli 3–5 e
-nell’allegato del regolamento (UE) n. 1078/201253.
+nell’allegato del regolamento (UE) n. 1078/201254.
 
-Sezione 3: Pianificazione, costruzione ed esercizio54
-Art. 655
+Sezione 3: Pianificazione, costruzione ed esercizio55
+Art. 656
 
 Approvazione dei piani di costruzioni e impianti
 
@@ -551,33 +554,33 @@ Approvazione dei piani di costruzioni e impianti
 
 mente alla costruzione e all’esercizio di una ferrovia (impianti ferroviari) sottostanno
 all’approvazione secondo l’articolo 18 Lferr. La procedura d’approvazione dei piani
-è disciplinata dall’OPAPIF56.57
+è disciplinata dall’OPAPIF57.58
 2 Con l’approvazione dei piani l’UFT certifica che la documentazione approvata
 
 permette la realizzazione di una costruzione o di un impianto conformi alle prescrizioni.
 3 L’UFT può procedere esso stesso all’esame della documentazione oppure disporne
 
 l’esame da parte di terzi indipendenti e dotati delle necessarie competenze (periti),
-nonché chiedere attestati o rapporti di perizia al richiedente.58
+nonché chiedere attestati o rapporti di perizia al richiedente.59
 4 L’UFT può, nell’ambito della procedura d’approvazione dei piani, decidere per
 
 quali costruzioni, impianti o parti degli stessi devono essere presentati ulteriori
-attestati di sicurezza conformemente all’articolo 8a.59
-5 ...60
+attestati di sicurezza conformemente all’articolo 8a.60
+5 ...61
 6 L’approvazione dei piani di costruzioni e impianti riveste valore di licenza di
 
 costruzione.
 
-52
 53
-
 54
+
 55
 56
 57
 58
 59
 60
+61
 
 8
 
@@ -600,11 +603,11 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
 (RU 2009 5991).
 Abrogato dal n. I dell’O del 29 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1659).
 
+Ordinanza sulle ferrovie
+
+Art. 6a62
+
 742.141.1
-
-O sulle ferrovie
-
-Art. 6a61
 
 Decisioni incidentali sui veicoli
 
@@ -618,7 +621,7 @@ b.
 
 su altri elementi del veicolo dai quali dipende l’omologazione di tipo.
 
-Art. 6b62
+Art. 6b63
 
 Corse di prova
 
@@ -627,10 +630,10 @@ Corse di prova
 zione che le stesse siano necessarie per il rilascio dell’autorizzazione di esercizio e
 che il richiedente provi all’UFT che la sicurezza è garantita.
 2 Per le corse di prova i gestori dell’infrastruttura sono soggetti ai doveri stabiliti
+all’articolo 21 paragrafi 3 e 5 della direttiva (UE) 2016/79764 e all’articolo 6 del
+regolamento di esecuzione (UE) 2018/54565.
 
-all’articolo 21 paragrafi 3 e 5 della direttiva (UE) 2016/79763 e all’articolo 6 del
-regolamento di esecuzione (UE) 2018/54564.
-Art. 765
+Art. 766
 
 Omologazione di tipo
 
@@ -643,18 +646,16 @@ nell’ambito di una procedura d’approvazione dei piani o di autorizzazione
 d’esercizio il richiedente dispone di omologazioni di tipo per l’oggetto della domanda o per parti dello stesso e dichiara la conformità con il tipo, l’UFT presume che tali
 parti soddisfino le prescrizioni vigenti al momento della concessione dell’omologazione di tipo.
 
-3 Nella domanda di approvazione dei piani o di autorizzazione d’esercizio il richie-
-
-dente deve dimostrare che l’omologazione di tipo è applicabile all’esercizio previsto
+3 Nella domanda di approvazione dei piani o di autorizzazione d’esercizio il richiedente deve dimostrare che l’omologazione di tipo è applicabile all’esercizio previsto
 o alle condizioni d’impiego previste.
 
-61
 62
 63
-
 64
 
 65
+
+66
 
 Introdotto dal n. I dell’O del 25 nov. 1998 (RU 1999 1083). Nuovo testo giusta il n. I
 dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
@@ -677,10 +678,10 @@ Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 201
 Ferrovie
 
 4 La dichiarazione di conformità per i veicoli destinati a essere impiegati su tratte
+interoperabili (art. 15a cpv. 1) è retta dall’articolo 15 della direttiva (UE) 2016/79767
+e dall’allegato VI del regolamento di esecuzione (UE) 2019/25068.69
 
-interoperabili (art. 15a cpv. 1) è retta dall’articolo 15 della direttiva (UE) 2016/79766
-e dall’allegato VI del regolamento di esecuzione (UE) 2019/25067.68
-Art. 869
+Art. 870
 
 Autorizzazione d’esercizio
 
@@ -705,7 +706,6 @@ un attestato di sicurezza conformemente all’articolo 8a.
 
 se sono adempiute le condizioni previste per l’approvazione dei piani o l’omologazione di tipo.
 5 Se non è richiesta un’autorizzazione d’esercizio, l’UFT può in qualsiasi momento
-
 controllare, mediante esame diretto dell’impianto o del veicolo, se sono adempiute le
 condizioni, chiedere una conferma dell’impresa ferroviaria od ordinare l’esame da
 parte di un perito.
@@ -713,23 +713,24 @@ parte di un perito.
 
 controllo il personale indispensabile per l’esame e il collaudo, il materiale e i piani e
 trasmettere le necessarie informazioni.
-7 L’UFT emana per gli impianti ferroviari direttive concernenti il tipo, le caratteristiche, il contenuto e il numero dei documenti da presentare.
+7 L’UFT emana per gli impianti ferroviari direttive concernenti il tipo, le caratteristi-
 
-Art. 8a70
+che, il contenuto e il numero dei documenti da presentare.
+Art. 8a71
 
 Attestato di sicurezza
 
 1 L’attestato di sicurezza secondo l’articolo 18w capoverso 2 Lferr è compilato da
 
-specialisti, i quali vi appongono la loro firma.71
+specialisti, i quali vi appongono la loro firma.72
 
-66
 67
-
 68
+
 69
 70
 71
+72
 
 10
 
@@ -746,18 +747,17 @@ Introdotto dal n. I dell’O del 12 apr. 2000, in vigore il 1° mag. 2000 (RU 20
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1659).
 
+Ordinanza sulle ferrovie
+
 742.141.1
 
-O sulle ferrovie
-
 2 L’UFT verifica la completezza dell’attestato di sicurezza. Sulla base dello stesso
-
 verifica inoltre se sono realizzate le misure indicate nel rapporto sulla sicurezza.
 3 L’UFT può controllare attestati di sicurezza mediante esame diretto dell’impianto.
 4 Nel caso di progetti di grande rilevanza per la sicurezza, di regola l’UFT ordina
 
-l’esame da parte di un perito. Rinuncia a questi esami in particolare se non contribuiscono a evitare gli errori che influiscono sulla sicurezza.72
-Art. 8b73
+l’esame da parte di un perito. Rinuncia a questi esami in particolare se non contribuiscono a evitare gli errori che influiscono sulla sicurezza.73
+Art. 8b74
 
 Rapporto sulla sicurezza dell’impresa ferroviaria
 
@@ -774,27 +774,27 @@ ferroviario e delle sue adiacenze.
 
 cpv. 1) e presenta le misure in grado di ovviare ai rischi, di garantire che il progetto
 rispetti le disposizioni di sicurezza e di ottenere l’attestato di sicurezza (art. 8a).
-Art. 8c74
+Art. 8c75
 
 Modifiche rilevanti
 
 1 In caso di progetti innovativi o complessi con elevata rilevanza per la sicurezza
 
 (modifiche rilevanti) l’impresa ferroviaria deve applicare il procedimento di gestione
-dei rischi secondo l’allegato I del regolamento (CE) n. 352/200975, fatta eccezione
+dei rischi secondo l’allegato I del regolamento (CE) n. 352/200976, fatta eccezione
 per i numeri 2.5.1 e 2.5.4–2.5.7, e secondo l’allegato del regolamento di esecuzione
-(UE) 2015/113676.77
+(UE) 2015/113677.78
 2 L’applicazione corretta del procedimento di gestione dei rischi e i relativi risultati
 devono essere valutati da un organismo di valutazione del rischio in un rapporto di
 valutazione sulla sicurezza.
 
-72
 73
 74
 75
 76
-
 77
+
+78
 
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1659).
@@ -813,7 +813,7 @@ Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 201
 11
 
 742.141.1
-Art. 8d78
+Art. 8d79
 
 Ferrovie
 
@@ -825,7 +825,7 @@ all’UFT il suo rapporto sulla sicurezza ed eventualmente il rapporto di valuta
 sulla sicurezza.
 2 L’UFT verifica i rapporti per campionatura e in funzione dei rischi.
 
-Art. 979
+Art. 980
 
 Vigilanza
 
@@ -843,8 +843,8 @@ d’inchiesta di cui all’articolo 15a Lferr.
 4 Se un’impresa di trasporto ferroviario dispone di un certificato di sicurezza o di
 
 un’autorizzazione di sicurezza, l’UFT svolge la sua attività di vigilanza basandosi sul
-regolamento delegato (UE) 2018/76180.81
-Art. 1082
+regolamento delegato (UE) 2018/76181.82
+Art. 1083
 
 Responsabilità
 
@@ -853,20 +853,21 @@ Responsabilità
 conformi alle prescrizioni, della sicurezza d’esercizio e della manutenzione delle
 costruzioni, degli impianti e dei veicoli.
 2 Sono tenute ad adattare le costruzioni, gli impianti e i veicoli esistenti alle nuove
+
 conoscenze, alle condizioni quadro o alle prescrizioni modificate se la sicurezza lo
 esige imperativamente.
 3 Provvedono a un dimensionamento ottimizzato sul piano energetico delle proprie
 
 costruzioni e dei propri impianti e veicoli come pure a un esercizio efficiente dal
-profilo energetico.83
+profilo energetico.84
 
-78
 79
 80
-
 81
+
 82
 83
+84
 
 12
 
@@ -884,9 +885,9 @@ Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 201
 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2015 4961).
 
-742.141.1
+Ordinanza sulle ferrovie
 
-O sulle ferrovie
+742.141.1
 
 4 Nel caso di impianti elettrici, il titolare dell’esercizio subentra all’impresa ferrovia-
 
@@ -898,18 +899,18 @@ Organizzazione dell’esercizio
 L’organizzazione dell’esercizio e l’effettivo del personale dell’impresa ferroviaria
 devono corrispondere alle caratteristiche della ferrovia, come pure allo stato tecnico
 degli impianti e dei veicoli e devono garantirne la manutenzione.
-Art. 11a84
+Art. 11a85
 
 Prescrizioni sulla circolazione dei treni
 
 1 L’UFT emana le prescrizioni svizzere sulla circolazione dei treni. A tal fine tiene
 
-conto anche dei requisiti specifici dei binari di raccordo.85
+conto anche dei requisiti specifici dei binari di raccordo.86
 2 Al fine di agevolare il traffico transfrontaliero sulle tratte brevi in prossimità della
-
 frontiera, può dichiarare applicabili le prescrizioni sulla circolazione dei treni dello
 Stato confinante.
-Art. 1286
+
+Art. 1287
 
 Prescrizioni d’esercizio
 
@@ -920,9 +921,8 @@ manutenzione. Provvedono a che siano praticabili e facili da usare.
 
 imprese ferroviarie devono mettere a disposizione dell’UFT le prescrizioni
 d’esercizio tempestivamente, di regola tre mesi prima della prevista entrata in vigore,
-quale base per l’attività di vigilanza dell’UFT.87 Prescrizioni d’esercizio che derogano alle prescrizioni sulla circolazione dei treni emanate dall’UFT in virtù
+quale base per l’attività di vigilanza dell’UFT.88 Prescrizioni d’esercizio che derogano alle prescrizioni sulla circolazione dei treni emanate dall’UFT in virtù
 dell’articolo 17 capoverso 3 Lferr devono essere sottoposte all’UFT per approvazione almeno tre mesi prima dell’entrata in vigore prevista.
-
 3 Le imprese ferroviarie provvedono affinché gli utenti dispongano della documenta-
 
 zione necessaria.
@@ -930,10 +930,10 @@ zione necessaria.
 
 norme specifiche alla tratta utilizzata riguardanti:
 
-84
 85
 86
 87
+88
 
 a.
 
@@ -956,8 +956,8 @@ e.
 il peso per sala montata e quello per metro autorizzato;
 
 Introdotto dal n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 1083).
-Nuovo testo giusta il n. II 5 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
-vigore dal 1° lug. 2016 (RU 2016 1859).
+Nuovo testo giusta l’all. n. II 5 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore
+dal 1° lug. 2016 (RU 2016 1859).
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
 Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
@@ -987,14 +987,14 @@ la compatibilità elettromagnetica.
 5 L’UFT provvede affinché siano applicate prescrizioni d’esercizio ferroviario per
 
 quanto possibile uniformi.
-Art. 12a88
+Art. 12a89
 
 Controlli prima dell’impiego di un veicolo
 
 Prima dell’impiego di un veicolo le imprese di trasporto ferroviario e i gestori
 dell’infrastruttura svolgono le attività di controllo stabilite all’articolo 23 paragrafi 1
-e 2 della direttiva (UE) 2016/79789.
-Art. 12abis 90
+e 2 della direttiva (UE) 2016/79790.
+Art. 12abis 91
 
 Raccomandazioni di natura tecnico-aziendale
 
@@ -1018,7 +1018,7 @@ d.
 
 la protezione delle merci contro lo spostamento e il danneggiamento del carico.
 
-Art. 12b91
+Art. 12b92
 
 Trattamento di dati da parte dell’UFT
 
@@ -1029,10 +1029,10 @@ i dati relativi alle tratte conformemente all’allegato 3.
 
 trasmessi a tale scopo ad altri servizi della Confederazione o dei Cantoni.
 
-88
 89
 90
 91
+92
 
 14
 
@@ -1043,13 +1043,13 @@ Originario art. 12a. Introdotto dal n. I dell’O del 25 nov. 1998, in vigore da
 Introdotto dal n. I 5 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
 in vigore dal 1° gen. 2010 (RU 2009 5959).
 
-742.141.1
-
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 Art. 13
 
-Principi di manutenzione92
+742.141.1
+
+Principi di manutenzione93
 
 1 La manutenzione e il rinnovo di costruzioni, impianti e veicoli devono servire a
 
@@ -1066,9 +1066,9 @@ i responsabili possano valutare in ogni momento lo stato delle costruzioni,
 degli impianti e dei veicoli.
 
 3 La manutenzione dev’essere pianificata e regolata mediante programmi e direttive
-
 di lavoro.
-Art. 1493
+
+Art. 1494
 
 Personale incaricato della pianificazione, della costruzione,
 dell’esercizio e della manutenzione
@@ -1095,14 +1095,14 @@ Notifiche sull’esercizio e la manutenzione
 1 Le imprese ferroviarie informano l’UFT sullo stato delle loro costruzioni e dei loro
 
 impianti e veicoli. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni (DATEC) stabilisce quali sono gli annunci da trasmettere periodicamente all’UFT.94
+delle comunicazioni (DATEC) stabilisce quali sono gli annunci da trasmettere periodicamente all’UFT.95
 1bis Le imprese ferroviarie informano entro 30 giorni il servizio cantonale competente
-per la vigilanza sulla misurazione ufficiale in merito a modifiche che rendono necessaria una tenuta a giorno della misurazione ufficiale.95
 
-92
+per la vigilanza sulla misurazione ufficiale in merito a modifiche che rendono necessaria una tenuta a giorno della misurazione ufficiale.96
 93
 94
 95
+96
 
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
@@ -1110,7 +1110,7 @@ Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 201
 (RU 2011 6233).
 Nuovo testo giusta il n. I 5 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie
 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
-Introdotto dal n. 3 dell’all. all’O del 21 mag. 2008, in vigore dal 1° lug. 2008
+Introdotto dall’all. n. 3 dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2745).
 
 15
@@ -1119,10 +1119,10 @@ Introdotto dal n. 3 dell’all. all’O del 21 mag. 2008, in vigore dal 1° lug.
 
 Ferrovie
 
-2 Per il rimanente si applica l’ordinanza del 17 dicembre 201496 concernente le
-inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.97
+2 Per il rimanente si applica l’ordinanza del 17 dicembre 201497 concernente le
+inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.98
 
-Capitolo 1a:98 Interoperabilità
+Capitolo 1a:99 Interoperabilità
 Sezione 1: Disposizioni generali
 Art. 15a
 
@@ -1137,7 +1137,7 @@ a.
 tratte a scartamento normale, sempre che non siano elencate nell’allegato 5
 (tratte interoperabili);
 
-b.99 veicoli utilizzati sulle tratte interoperabili, ad eccezione dei veicoli speciali
+b.100 veicoli utilizzati sulle tratte interoperabili, ad eccezione dei veicoli speciali
 (art. 56–58).
 2 Sulle
 
@@ -1154,44 +1154,40 @@ Art. 15b
 Requisiti essenziali, disposizioni tecniche di esecuzione
 (art. 23f cpv. 1 Lferr)
 
-1 I requisiti essenziali applicabili al sistema ferroviario, ai sottosistemi e ai compo-
-
-nenti di interoperabilità, comprese le interfacce, sono definiti nell’allegato III della
-direttiva (UE) 2016/797100.101
+1 I requisiti essenziali applicabili al sistema ferroviario, ai sottosistemi e ai componenti di interoperabilità, comprese le interfacce, sono definiti nell’allegato III della
+direttiva (UE) 2016/797101.102
 2 Per disposizioni tecniche di esecuzione si intendono le STI elencate nell’allegato 7.
 3 Se non vi sono casi particolari o non sono state autorizzate deroghe alle STI, queste
-
 ultime hanno la preminenza sulle rimanenti disposizioni della presente ordinanza.
 
-96
 97
+98
 
 RS 742.161
 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2015 4961).
-98
-Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
 99
-Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
+Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
+100 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2015 4961).
-100 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
-101 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
+101 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
+102 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
 
 16
 
+Ordinanza sulle ferrovie
+
+Art. 15c103
+
 742.141.1
-
-O sulle ferrovie
-
-Art. 15c102
 
 Messa in esercizio di sottosistemi
 (art. 23c cpv. 1 Lferr)
 
 I nuovi sottosistemi dei settori infrastrutture, energia, controllo-comando dei treni,
 segnalamento e materiale rotabile (sottosistemi di natura strutturale secondo
-l’allegato II della direttiva (UE) 2016/797103) possono essere messi in esercizio
+l’allegato II della direttiva (UE) 2016/797104) possono essere messi in esercizio
 soltanto se l’UFT ha rilasciato un’autorizzazione d’esercizio per il veicolo o l’infrastruttura di cui fanno parte.
 Art. 15d
 
@@ -1204,7 +1200,7 @@ le è necessaria in particolare in caso di modifiche rilevanti e di ristrutturaz
 settore della rete principale interoperabile secondo l’allegato 6.
 2 Un’autorizzazione d’esercizio per la modifica di un veicolo è necessaria se lo
 
-prevede l’articolo 21 paragrafo 12 della direttiva (UE) 2016/797104.105
+prevede l’articolo 21 paragrafo 12 della direttiva (UE) 2016/797105.106
 Art. 15e
 
 Deroghe alle STI
@@ -1213,16 +1209,15 @@ Deroghe alle STI
 1 Le STI vanno osservate per le nuove costruzioni, le ristrutturazioni e i rinnovi,
 
 sempre che non vi siano motivi di deroga secondo l’articolo 7 della direttiva
-(UE) 2016/797106.107
+(UE) 2016/797107.108
 2 Su domanda, l’UFT può autorizzare deroghe a determinate STI se vi è un motivo di
 
-deroga secondo l’articolo 7 paragrafo 1 della direttiva (UE) 2016/797.108
-3 ... 109
+deroga secondo l’articolo 7 paragrafo 1 della direttiva (UE) 2016/797.109
+3 ...110
 4 Per i veicoli l’UFT può inoltre autorizzare deroghe alle STI se il rispetto di queste
 
 ultime non è necessario per l’impiego sulle tratte interoperabili e il richiedente fornisce la prova di cui all’articolo 5 capoverso 2.
 
-102
 103
 104
 105
@@ -1230,6 +1225,7 @@ ultime non è necessario per l’impiego sulle tratte interoperabili e il richie
 107
 108
 109
+110
 
 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
@@ -1256,7 +1252,7 @@ Registro dell’infrastruttura
 1 L’UFT tiene un registro contenente le informazioni necessarie per l’uso dell’infra-
 
 struttura e conforme alle specifiche dell’allegato alla decisione di esecuzione
-2014/880/UE110 (registro dell’infrastruttura).111
+2014/880/UE111 (registro dell’infrastruttura).112
 2 I gestori dell’infrastruttura devono inserire nel registro le indicazioni necessarie per
 
 l’accesso alla rete.
@@ -1270,29 +1266,29 @@ Registro europeo dei tipi di veicoli autorizzati
 
 1 L’UFT comunica al registro europeo dei tipi di veicoli autorizzati i dati menzionati
 
-nell’allegato II della decisione di esecuzione 2011/665/UE112, entro le scadenze
-indicate nell’allegato I di tale decisione.113
+nell’allegato II della decisione di esecuzione 2011/665/UE113, entro le scadenze
+indicate nell’allegato I di tale decisione.114
 2 Il registro è accessibile alle autorità nazionali di sicurezza e all’ERA. È reso acces-
 
-sibile al pubblico non appena l’ERA ha convalidato i dati.114
+sibile al pubblico non appena l’ERA ha convalidato i dati.115
 
 Sezione 2: Autorizzazione d’esercizio
 Art. 15h
 
 Prove necessarie
-(art. 23c cpv. 2 Lferr)115
+(art. 23c cpv. 2 Lferr)116
 
 L’impresa ferroviaria deve allegare alla domanda di autorizzazione d’esercizio i
 documenti seguenti:
 
-110
-
 111
-112
 
+112
 113
+
 114
 115
+116
 
 18
 
@@ -1320,18 +1316,18 @@ Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
 
-742.141.1
-
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 Art. 15i
 
+742.141.1
+
 Attestato di sicurezza
-(art. 23c cpv. 4 Lferr)116
+(art. 23c cpv. 4 Lferr)117
 
 1 Per comprovare la sicurezza del progetto e la sua conformità alle prescrizioni,
-
 l’impresa ferroviaria deve presentare i documenti seguenti:
+
 a.
 
 gli attestati di conformità;
@@ -1347,14 +1343,14 @@ la prova della realizzazione conforme alle prescrizioni.
 2 L’UFT può esigere documenti supplementari per la prova del rispetto delle prescri-
 
 zioni.
-Art. 15ibis 117 Attestato di sicurezza per veicoli
+Art. 15ibis 118 Attestato di sicurezza per veicoli
 (art. 23c cpv. 4 Lferr)
 
 Per comprovare la sicurezza del progetto e la sua conformità alle prescrizioni,
 l’impresa ferroviaria deve presentare i documenti di cui all’articolo 21 capoverso 3
-della direttiva (UE) 2016/797118 nonché di cui agli articoli 28–30 e allegato 1 del
-regolamento di esecuzione (UE) 2018/545119.
-Art. 15j120
+della direttiva (UE) 2016/797119 nonché di cui agli articoli 28–30 e allegato 1 del
+regolamento di esecuzione (UE) 2018/545120.
+Art. 15j121
 
 Valutazione della conformità
 (art. 23j Lferr)
@@ -1362,21 +1358,21 @@ Valutazione della conformità
 1 La
 
 valutazione della conformità di componenti di interoperabilità è retta
-dall’articolo 10 della direttiva (UE) 2016/797121, dalle STI, dagli articoli 4 e 5 e
-dall’allegato I della decisione 2010/713/UE122 nonché dall’allegato V del regolamento di esecuzione (UE) 2019/250123.
+dall’articolo 10 della direttiva (UE) 2016/797122, dalle STI, dagli articoli 4 e 5 e
+dall’allegato I della decisione 2010/713/UE123 nonché dall’allegato V del regolamento di esecuzione (UE) 2019/250124.
 2 La valutazione della conformità di sottosistemi è retta dall’articolo 15 e dall’allegato IV della direttiva (UE) 2016/797, dalle STI, dall’articolo 6 e dall’allegato I della
 decisione 2010/713/UE nonché dagli allegati IV e V del regolamento di esecuzione
 (UE) 2019/250.
 
-116
 117
 118
 119
 120
 121
 122
-
 123
+
+124
 
 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
@@ -1419,6 +1415,7 @@ ogni sottosistema di natura strutturale.
 stema, nonché le relative interfacce, sono conformi ai requisiti essenziali, sempre che
 questi siano concretizzati dalle STI.
 3 Sulle tratte a scartamento normale al di fuori della rete principale interoperabile
+
 secondo l’allegato 6, la conformità alle disposizioni applicabili delle STI può essere
 comprovata, invece che da organismi notificati, anche da organismi designati (art.
 15v cpv. 2) o da periti.
@@ -1476,9 +1473,9 @@ b.
 
 può essere esercitato in modo sicuro.
 
-742.141.1
+Ordinanza sulle ferrovie
 
-O sulle ferrovie
+742.141.1
 
 2 Il richiedente deve provare che la realizzazione è conforme alle prescrizioni, for-
 
@@ -1486,16 +1483,16 @@ nendo all’UFT le seguenti dichiarazioni:
 a.
 
 per i sottosistemi di natura strutturale secondo l’allegato II numero 1 lettera a
-della direttiva (UE) 2016/797124: le dichiarazioni «CE» di verifica secondo
+della direttiva (UE) 2016/797125: le dichiarazioni «CE» di verifica secondo
 l’articolo 15 paragrafo 2 della direttiva (UE) 2016/797 e secondo gli allegati
-II e III del regolamento di esecuzione (UE) 2019/250125;
+II e III del regolamento di esecuzione (UE) 2019/250126;
 
 b.
 
 per i componenti di interoperabilità: le dichiarazioni «CE» secondo l’articolo 9 della direttiva (UE) 2016/797 e secondo l’allegato I del regolamento
-di esecuzione (UE) 2019/250.126
+di esecuzione (UE) 2019/250.127
 
-Art. 15o127
+Art. 15o128
 
 Riconoscimento di autorizzazioni europee ed estere
 
@@ -1509,11 +1506,11 @@ STI e dei requisiti nazionali conformi non è verificato se può essere desunto
 dall’autorizzazione d’esercizio dell’ERA o di un’autorità estera.
 Art. 15p
 
-Esami da parte dell’UFT per l’infrastruttura128
+Esami da parte dell’UFT per l’infrastruttura129
 
 1 L’UFT verifica che il richiedente abbia presentato tutti i documenti necessari per
-l’attestato di sicurezza dell’infrastruttura. Verifica in particolare che:129
 
+l’attestato di sicurezza dell’infrastruttura. Verifica in particolare che:130
 a.
 
 sia provato il rispetto dei requisiti essenziali, comprese tutte le STI e le prescrizioni nazionali completive, per quanto concerne l’oggetto dell’autorizzazione e le sue interfacce;
@@ -1534,19 +1531,19 @@ a.
 
 i rapporti di perizia;
 
-124
 125
 126
+127
 
 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
-127 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
-(RU 2019 3571).
 128 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
 129 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
+(RU 2019 3571).
+130 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
 
 21
@@ -1558,13 +1555,13 @@ Ferrovie
 
 la compatibilità tecnica e l’integrazione sicura dell’oggetto dell’autorizzazione nel sistema globale.
 
-Art. 15pbis 130 Esami da parte dell’UFT per i veicoli
-L’UFT verifica secondo l’articolo 21 paragrafo 8 della direttiva (UE) 2016/797131,
+Art. 15pbis 131 Esami da parte dell’UFT per i veicoli
+L’UFT verifica secondo l’articolo 21 paragrafo 8 della direttiva (UE) 2016/797132,
 che il richiedente abbia presentato tutti i documenti necessari per l’attestato di sicurezza dei veicoli, in particolare:
 a.
 
 esamina la completezza della domanda secondo l’articolo 32 del regolamento
-di esecuzione (UE) 2018/545132;
+di esecuzione (UE) 2018/545133;
 
 b.
 
@@ -1601,7 +1598,7 @@ sull’opposizione entro due mesi.
 
 dichiarata completa dal richiedente, entro cinque mesi dalla sua ricezione, il richiedente è autorizzato a mettere in esercizio il veicolo in questione.
 
-Capitolo 1b.:133 Organismi di controllo indipendenti
+Capitolo 1b.:134 Organismi di controllo indipendenti
 Sezione 1: Organismi notificati
 Art. 15r
 
@@ -1609,10 +1606,10 @@ Requisiti
 
 1 Per i relativi settori di specializzazione gli organismi notificati devono:
 
-130
 131
 132
 133
+134
 
 22
 
@@ -1621,14 +1618,14 @@ Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
 Cfr. nota a piè di pagina relativa all’art. 6b cpv. 2.
 Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1659).
 
-742.141.1
+Ordinanza sulle ferrovie
 
-O sulle ferrovie
+742.141.1
 
 a.
 
 essere titolari di un accreditamento ai sensi dell’ordinanza del 17 giugno
-1996134 sull’accreditamento e sulla designazione e di un’assicurazione di responsabilità civile; o
+1996135 sull’accreditamento e sulla designazione e di un’assicurazione di responsabilità civile; o
 
 b.
 
@@ -1636,18 +1633,16 @@ essere riconosciuti dalla Svizzera nell’ambito di un accordo internazionale ed
 essere titolari di un’assicurazione di responsabilità civile valida anche in
 Svizzera.
 
-2 Per il rimanente agli organismi notificati si applicano i requisiti di cui agli arti-
+2 Per il rimanente agli organismi notificati si applicano i requisiti di cui agli articoli 30–32 della direttiva (UE) 2016/797136.137
 
-coli 30–32 della direttiva (UE) 2016/797135.136
 Art. 15s
 
 Diritti e doveri
 
 1 Gli organismi notificati sono soggetti ai diritti e doveri stabiliti agli articoli 34, 41 e
 
-42 nonché nell’allegato IV della direttiva (UE) 2016/797137, nelle STI e nella decisione 2010/713/UE138.139
+42 nonché nell’allegato IV della direttiva (UE) 2016/797138, nelle STI e nella decisione 2010/713/UE139.140
 2 In particolare, nei casi previsti gli organismi notificati informano senza indugio
-
 l’UFT in merito alla limitazione, alla sospensione, alla revoca e al rifiuto del rilascio
 di attestati di conformità, nonché in merito alla messa in circolazione di componenti
 di interoperabilità o di sottosistemi non conformi.
@@ -1667,18 +1662,18 @@ adeguate alla complessità del progetto da esaminare e alla sua rilevanza per la
 minato oggetti paragonabili all’oggetto dell’esame.
 3 Agli organismi di valutazione del rischio si applicano inoltre le esigenze di cui
 
-all’allegato II numeri 3 e 4 del regolamento (CE) n. 352/2009140.
+all’allegato II numeri 3 e 4 del regolamento (CE) n. 352/2009141.
 4 Agli
 
 organismi designati si applicano inoltre le esigenze di cui all’articolo 45
-paragrafo 1 della direttiva (UE) 2016/797141.142
+paragrafo 1 della direttiva (UE) 2016/797142.143
 
-134
 135
 136
 137
 138
 139
+140
 
 RS 946.512
 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
@@ -1687,9 +1682,9 @@ Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
 Cfr. nota a piè di pagina relativa all’art. 15j cpv. 1.
 Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019
 (RU 2019 3571).
-140 Vedi nota all’art. 5g.
-141 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
-142 Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3571).
+141 Vedi nota all’art. 5g.
+142 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
+143 Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3571).
 
 23
 
@@ -1705,17 +1700,14 @@ Indipendenza
 ticolo 15t non possono essersi occupate in precedenza, in altra funzione, dell’oggetto
 dell’autorizzazione.
 2 Esse sono indipendenti nelle loro decisioni. In particolare non possono sottostare a
-
 istruzioni a tal proposito e la loro retribuzione non può dipendere dal risultato della
 valutazione.
-3 Agli
+3 Agli organismi di valutazione del rischio si applicano inoltre i criteri di cui
+all’allegato II numeri 1, 2 e 5 del regolamento (CE) n. 352/2009144.
 
-organismi di valutazione del rischio si applicano inoltre i criteri di cui
-all’allegato II numeri 1, 2 e 5 del regolamento (CE) n. 352/2009143.
-
-Art. 15ubis 144 Doveri degli organismi designati
+Art. 15ubis 145 Doveri degli organismi designati
 Gli organismi designati sono soggetti ai doveri stabiliti all’articolo 45 paragrafi 2 e 3
-della direttiva (UE) 2016/797145.
+della direttiva (UE) 2016/797146.
 Art. 15v
 
 Riconoscimento
@@ -1733,9 +1725,9 @@ l’organismo designato adempie i requisiti specialistici per determinati settor
 4 Il riconoscimento è valido per al massimo dieci anni. Può essere rinnovato se le
 
 condizioni per la sua concessione sono adempiute.
-5 L’UFT revoca il riconoscimento se le condizioni previste per la sua concessione
+5 L’UFT ritira il riconoscimento se le condizioni previste per la sua concessione non
 
-non sono più adempiute.
+sono più adempiute.147
 6 L’UFT pubblica un elenco degli organismi e dei loro settori di esame.
 
 Art. 15w
@@ -1750,22 +1742,24 @@ Reclutamento, requisiti e metodo di lavoro
 
 L’UFT emana direttive sul reclutamento, sui requisiti e sul metodo di lavoro degli
 organismi e dei periti di cui all’articolo 15t.
-
-143
 144
 145
+146
+147
 
 24
 
 Vedi nota all’art. 5g.
 Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3571).
 Cfr. nota a piè di pagina relativa all’art. 7 cpv. 4.
+Nuovo testo giusta il n. I 5 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura
+ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
 
-742.141.1
-
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 Art. 15y
+
+742.141.1
 
 Responsabilità e assicurazione
 
@@ -1774,7 +1768,7 @@ Responsabilità e assicurazione
 razione di responsabilità civile.
 2 Devono concordare con il mandante la portata della responsabilità e dell’assicura-
 
-zione di responsabilità civile necessaria.146
+zione di responsabilità civile necessaria.148
 3 Non possono limitare in modo sproporzionato la responsabilità per i loro rapporti o
 
 attestati.
@@ -1801,7 +1795,7 @@ d.
 i rapporti di valutazione della sicurezza, gli attestati di conformità di organismi riconosciuti e i rapporti di perizia, per campionatura e in funzione dei
 rischi.
 
-Capitolo 2: Costruzioni e impianti147
+Capitolo 2: Costruzioni e impianti149
 Sezione 1: Caratteristiche geometriche del tracciato
 Art. 16
 
@@ -1823,8 +1817,8 @@ curva, raggi di curvatura dei raccordi verticali) devono corrispondere alle cond
 d’esercizio della ferrovia e devono tener conto della sicurezza, del comfort e della
 redditività.
 
-146
-147
+148
+149
 
 Correzione del 20 ago. 2013 (RU 2013 2671)
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
@@ -1847,7 +1841,7 @@ zone supplementari di sicurezza.
 2 La sagoma limite degli impianti fissi viene determinata a partire da una sagoma di
 
 riferimento, secondo l’allegato 1, da definire dall’UFT d’intesa con le imprese ferroviarie. Nessun oggetto solido deve penetrare all’interno della zona delimitata dalla
-sagoma limite degli impianti fissi.148
+sagoma limite degli impianti fissi.150
 3 Le zone di sicurezza comprendono gli spazi all’altezza delle finestre, la pista di
 
 servizio e la pista di evacuazione, lo spazio per i viaggiatori nelle stazioni e le
@@ -1887,32 +1881,32 @@ binari.
 
 Art. 21
 
-Distanze sui marciapiedi149
+Distanze sui marciapiedi151
 
 1 Sui marciapiedi i supporti, i piloni e le costruzioni similari devono essere disposti
 
 in modo tale da non ostacolare, per quanto possibile, il traffico viaggiatori come pure
 il trasbordo del bagaglio e della posta.
-148
+150
 
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
-149 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
+151 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 1083).
 
 26
 
-742.141.1
+Ordinanza sulle ferrovie
 
-O sulle ferrovie
+742.141.1
 
 2 Laddove si sale e scende regolarmente dai veicoli occorre prevedere, in presenza di
 
 ostacoli di una certa lunghezza, uno spazio supplementare tra questi ultimi e la
 sagoma limite degli impianti fissi.
 3 La distanza tra il bordo del marciapiede e la sagoma limite degli impianti fissi
-
 dev’essere ridotta al minimo.
+
 Art. 22
 
 Segni di sicurezza
@@ -1924,7 +1918,7 @@ Art. 23
 
 devono essere definiti in modo da ottenere una distanza sufficiente tra il margine
 della corsia e l’asse del binario più vicino.
-2 ...150
+2 ...152
 3 Il tracciato ferroviario deve essere delimitato in modo chiaramente visibile rispetto
 
 ad una strada che corre parallelamente.
@@ -1936,7 +1930,7 @@ A lato del tracciato ferroviario non devono trovarsi né alberi, né pali o cost
 che non oppongano sufficiente resistenza al vento e agli influssi atmosferici e che, di
 conseguenza, potrebbero cadere sulla linea ferroviaria.
 
-Sezione 3: Piattaforma, opere d’arte e dispositivi di protezione151
+Sezione 3: Piattaforma, opere d’arte e dispositivi di protezione153
 Art. 25
 
 Piattaforma
@@ -1952,11 +1946,9 @@ Ponti ferroviari
 sionati secondo le norme fissate per le singole categorie di ferrovie e per i diversi tipi
 di carico. Per i casi particolari, le ipotesi di carico devono essere fissate di concerto
 con l’UFT.
-2 I ponti devono essere concepiti in modo che i pesi di veicoli deragliati possano
 
-essere sopportati dagli elementi portanti principali senza grave danno.
-150
-151
+152
+153
 
 Abrogato dal n. I dell’O del 4 nov. 2009, con effetto dal 1° lug. 2010 (RU 2009 5991).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
@@ -1968,9 +1960,11 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
 
 Ferrovie
 
+2 I ponti devono essere concepiti in modo che i pesi di veicoli deragliati possano
+essere sopportati dagli elementi portanti principali senza grave danno.
 3 La massicciata sul ponte dev’essere adattata a quella della tratta adiacente.
 
-Art. 27152
+Art. 27154
 
 Costruzioni situate vicino, sopra e sotto la ferrovia
 
@@ -1995,7 +1989,7 @@ pericolo deve prevedere dispositivi di protezione adeguati.
 
 essere costruiti in modo che gli effetti statici, dinamici, elettrici o elettrochimici non
 pregiudichino la sicurezza della ferrovia.
-Art. 28153
+Art. 28155
 
 Gallerie, altri impianti ferroviari sotterranei e gallerie di protezione
 
@@ -2013,28 +2007,28 @@ Misure di protezione contro la corrente elettrica
 
 Adeguate misure di protezione devono essere adottate contro i pericoli e le influenze
 dannose della corrente elettrica.
-Art. 30154
+Art. 30156
 
-152
+154
 
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
 (RU 2009 5991).
-153 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
+155 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2015 4961).
-154 Abrogato dal n. I dell’O del 12 nov. 2003, con effetto dal 14 dic. 2003 (RU 2003 4289).
+156 Abrogato dal n. I dell’O del 12 nov. 2003, con effetto dal 14 dic. 2003 (RU 2003 4289).
 
 28
 
+Ordinanza sulle ferrovie
+
 742.141.1
 
-O sulle ferrovie
-
 Sezione 4: Sovrastruttura
-Art. 31155
+Art. 31157
 
 Costruzione del binario e materiale da impiegare
 
-Il DATEC156 designa i regolamenti, le norme e i capitolati d’oneri validi per il materiale della sovrastruttura e per la posa dello stesso.
+Il DATEC158 designa i regolamenti, le norme e i capitolati d’oneri validi per il materiale della sovrastruttura e per la posa dello stesso.
 Art. 32
 
 Scambi
@@ -2042,7 +2036,7 @@ Scambi
 1 Gli scambi devono garantire una guida impeccabile e un passaggio per quanto pos-
 
 sibile senza scosse delle ruote di tutti i veicoli circolanti sulla tratta in questione.
-2 ...157
+2 ...159
 
 Art. 33
 
@@ -2066,21 +2060,21 @@ Generalità
 essere percorsi alla velocità di tratta.
 2 La pendenza dei binari nelle stazioni, sui quali i treni vengono formati e scomposti
 
-o sui quali vengono ricoverati veicoli, non deve superare il 2 per mille.158
+o sui quali vengono ricoverati veicoli, non deve superare il 2 per mille.160
 3 Gli accessi ai marciapiedi ferroviari non devono richiedere, se possibile, l’attraver-
 
 samento dei binari.
 4 I marciapiedi devono essere costruiti ed equipaggiati in modo da poter essere
 
-utilizzati in sicurezza dal pubblico.159
+utilizzati in sicurezza dal pubblico.161
 5 I nomi delle stazioni devono essere esposti in modo ben visibile ai viaggiatori.
-
-155
-156
 
 157
 158
+
 159
+160
+161
 
 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 1083).
@@ -2116,7 +2110,7 @@ rovie con densa successione di treni si può rinunciare allo stesso.
 
 alla presenza delle linee di contatto.
 
-Sezione 6:160 Sicurezza e segnaletica ai passaggi a livello
+Sezione 6:162 Sicurezza e segnaletica ai passaggi a livello
 Art. 37
 
 Definizione
@@ -2142,35 +2136,34 @@ Art. 37c
 
 Segnaletica e impianti
 
-1 I passaggi a livello devono essere muniti di barriere o mezze barriere.161
+1 I passaggi a livello devono essere muniti di barriere o mezze barriere.163
 2 Ai passaggi a livello con mezze barriere i marciapiedi devono essere muniti di bar-
 
 riere.
 3 Sono ammesse le seguenti eccezioni al capoverso 1:
 
-a.162 ai passaggi a livello in cui l’installazione di barriere e mezze barriere su ambedue le parti della linea ferroviaria comporta un onere sproporzionato e il
-
-160
+162
 
 Nuovo testo giusta il n. I dell’O del 12 nov. 2003, in vigore dal 14 dic. 2003
 (RU 2003 4289).
-161 Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014
+163 Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014
 (RU 2014 3169).
 
 30
 
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 742.141.1
 
+a.164 ai passaggi a livello in cui l’installazione di barriere e mezze barriere su ambedue le parti della linea ferroviaria comporta un onere sproporzionato e il
 traffico pedonale è inesistente o esiguo possono essere posati su un lato della
 linea ferroviaria un segnale a luci intermittenti e sull’altro una mezza barriera;
-b.163 ai passaggi a livello con traffico stradale esiguo possono essere installati
+b.165 ai passaggi a livello con traffico stradale esiguo possono essere installati
 segnali a luci intermittenti o barriere con apertura a richiesta;
-bbis.164 se il traffico stradale è molto esiguo e la visibilità è sufficiente, ai passaggi
+bbis.166 se il traffico stradale è molto esiguo e la visibilità è sufficiente, ai passaggi
 a livello situati su tratte a binario unico possono essere installati segnali luminosi senza barriere che assicurino l’arresto del traffico stradale in caso di
 guasto;
-c.165 se la visibilità è sufficiente o, in caso di visibilità insufficiente temporanea, i
+c.167 se la visibilità è sufficiente o, in caso di visibilità insufficiente temporanea, i
 veicoli su rotaia azionano gli opportuni segnali di pericolo, le croci di
 Sant’Andrea possono essere utilizzate quale unico segnale ai passaggi a
 livello a condizione che:
@@ -2179,34 +2172,27 @@ livello a condizione che:
 3. la strada sia utilizzata solo per scopi agricoli (strada rurale), non dia
 accesso a immobili abitati e, in base alla segnaletica, sia aperta unicamente a un numero ristretto di persone; il gestore dell’infrastruttura
 deve istruire tali persone;
-d.166 se i binari sono utilizzati secondo le disposizioni per l’esercizio delle tranvie
-formulate nelle prescrizioni relative al servizio ferroviario, è sufficiente il segnale «Tram» previsto nell’articolo 10 capoverso 4 dell’ordinanza del 5 settembre 1979167 sulla segnaletica stradale. Questo può essere completato, se
+d.168 se i binari sono utilizzati secondo le disposizioni per l’esercizio delle tranvie
+formulate nelle prescrizioni relative al servizio ferroviario, è sufficiente il segnale «Tram» previsto nell’articolo 10 capoverso 4 dell’ordinanza del 5 settembre 1979169 sulla segnaletica stradale. Questo può essere completato, se
 necessario, con un impianto di segnali luminosi;
-e.168 se i binari sono utilizzati esclusivamente per i movimenti di manovra, non
+e.170 se i binari sono utilizzati esclusivamente per i movimenti di manovra, non
 devono essere posati né segnali né impianti fintantoché durante i movimenti
 di manovra il traffico stradale è regolato da personale d’esercizio.
 4 Al posto di segnali a luci intermittenti possono essere installati segnali luminosi se
-
 il passaggio a livello:
 
-162
-163
+a.
+
 164
 165
 166
 167
 168
 169
-
-a.
+170
 
 è munito di un impianto senza barriere ed è situato a un incrocio munito di
 segnali luminosi; oppure
-
-b.
-
-è munito di barriere o di barriere con apertura a richiesta su entrambi i lati
-della linea ferroviaria.169
 
 Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014
 (RU 2014 3169).
@@ -2218,40 +2204,42 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
 Introdotta dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3169).
 RS 741.21
 Introdotta dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3169).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
-(RU 2009 5991).
 
 31
 
 742.141.1
+b.
 
 Ferrovie
 
+è munito di barriere o di barriere con apertura a richiesta su entrambi i lati
+della linea ferroviaria.171
+
 4bis Ai passaggi a livello con mezze barriere i segnali a luci intermittenti possono
 essere completati con segnali luminosi se il passaggio a livello è situato a un incrocio
-munito di segnali luminosi.170
-5 ...171
+munito di segnali luminosi.172
+5 ...173
 6 L’installazione dei segnali avanzati e della segnaletica necessari per garantire la
-
 sicurezza ai passaggi a livelli è disciplinata dall’OSStr.
-Art. 37d 172
+
+Art. 37d 174
 
 Impianti dei passaggi a livello
 
 Agli impianti di controllo e di sorveglianza dei passaggi a livello si applicano gli
 articoli 38 e 39. Fanno eccezione gli impianti di segnali luminosi complementari di
 cui all’articolo 37c capoverso 3 lettera d.
-Art. 37e173
-Art. 37f174
+Art. 37e175
+Art. 37f176
 
 Misure di sostituzione in caso di eliminazione di passaggi a livello
 
 Se l’eliminazione di un passaggio a livello rende impraticabile una parte della rete di
-percorsi pedonali e di sentieri indicata nei piani cantonali, la sostituzione è disciplinata dall’articolo 7 della legge federale del 4 ottobre 1985175 sui percorsi pedonali e i
+percorsi pedonali e di sentieri indicata nei piani cantonali, la sostituzione è disciplinata dall’articolo 7 della legge federale del 4 ottobre 1985177 sui percorsi pedonali e i
 sentieri (LPS).
 
-Sezione 7: Impianti di sicurezza e applicazioni telematiche176
-Art. 38177
+Sezione 7: Impianti di sicurezza e applicazioni telematiche178
+Art. 38179
 
 Principi
 
@@ -2259,13 +2247,7 @@ Principi
 
 realizzati, gestiti e mantenuti in modo che sia possibile un esercizio ferroviario sicuro
 e affidabile.
-2 Per le applicazioni telematiche le disposizioni di questa sezione valgono soltanto
-nella misura in cui tali applicazioni hanno un rapporto diretto con la sicurezza e
-l’affidabilità dell’esercizio ferroviario.
-3 Gli impianti di sicurezza e le applicazioni telematiche possono essere parti sia
 
-dell’infrastruttura che dei veicoli. Le caratteristiche, l’esercizio e la manutenzione di
-170
 171
 172
 173
@@ -2273,9 +2255,13 @@ dell’infrastruttura che dei veicoli. Le caratteristiche, l’esercizio e la ma
 175
 176
 177
+178
+179
 
 32
 
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5991).
 Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010 (RU 2009 5991).
 Abrogato dal n. I dell’O del 19 set. 2014, con effetto dal 1° nov. 2014 (RU 2014 3169).
 Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014
@@ -2289,12 +2275,18 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
 (RU 2009 5991).
 
+Ordinanza sulle ferrovie
+
 742.141.1
 
-O sulle ferrovie
+2 Per le applicazioni telematiche le disposizioni di questa sezione valgono soltanto
+nella misura in cui tali applicazioni hanno un rapporto diretto con la sicurezza e
+l’affidabilità dell’esercizio ferroviario.
+3 Gli impianti di sicurezza e le applicazioni telematiche possono essere parti sia
 
+dell’infrastruttura che dei veicoli. Le caratteristiche, l’esercizio e la manutenzione di
 tali impianti di sicurezza e applicazioni telematiche devono essere coordinati fra di
-loro.178
+loro.180
 4 Per garantire la sicurezza delle ferrovie o per raggiungere altri obiettivi di ordine
 
 superiore, l’UFT può decidere:
@@ -2306,9 +2298,9 @@ sicurezza e di applicazioni telematiche;
 b.
 
 in che misura gli impianti di sicurezza e le applicazioni telematiche devono
-essere compatibili con altri impianti o applicazioni e con i veicoli.179
+essere compatibili con altri impianti o applicazioni e con i veicoli.181
 
-Art. 39180
+Art. 39182
 
 Impianti di sicurezza
 
@@ -2363,7 +2355,20 @@ f.
 
 al comando e al controllo dei passaggi a livello.
 
-Art. 40181
+180
+
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
+181 Introdotto dal il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
+182 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
+(RU 2009 5991).
+
+33
+
+742.141.1
+Art. 40183
+
+Ferrovie
 
 Installazioni per il monitoraggio dei treni
 
@@ -2371,26 +2376,11 @@ Installazioni per il monitoraggio dei treni
 
 dei treni per verificare se i veicoli soddisfano i requisiti di un esercizio sicuro. Tali
 installazioni controllano i treni in transito allo scopo di rilevare eventuali irregolarità
-178
-
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
-(RU 2011 6233).
-179 Introdotto dal il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
-180 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010
-(RU 2009 5991).
-181 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
-(RU 2011 6233).
-
-33
-
-742.141.1
-
-Ferrovie
-
 quali boccole surriscaldate, freni bloccati, spostamenti di carico, sovraccarichi,
 superamenti della sagoma, focolai d’incendio, fughe di prodotti chimici e pressione
 di contatto dei pantografi inammissibile.
 2 La necessità di disporre di installazioni per il monitoraggio dei treni nonché la loro
+
 collocazione, il tipo, l’ampliamento e l’interconnessione delle medesime sono definiti in funzione dei fattori di rischio, delle condizioni d’esercizio e delle caratteristiche
 relative al traffico e alla costruzione.
 3 I gestori dell’infrastruttura della rete a scartamento normale coordinano la pianifi-
@@ -2400,8 +2390,8 @@ treni. Formulano un piano per l’insieme della rete e lo sottopongono all’UFT
 approvazione.
 
 Sezione 8: Sistemi di avvertimento per le persone nella zona dei
-binari182
-Art. 41183
+binari184
+Art. 41185
 1 I sistemi di avvertimento per le persone che effettuano lavori nella zona dei binari
 
 devono garantire che:
@@ -2415,48 +2405,41 @@ b.
 la sicurezza dell’esercizio ferroviario non sia compromessa nell’area in cui
 sono effettuati i lavori.
 
-2 Per
-
-sistemi di avvertimento mobili è necessaria un’autorizzazione d’esercizio
+2 Per sistemi di avvertimento mobili è necessaria un’autorizzazione d’esercizio
 dell’UFT.
 
-Sezione 9: Impianti elettrici184
-Art. 42185
-
-Requisiti in materia di sicurezza
-
-1 Gli impianti elettrici delle ferrovie e le parti elettriche degli impianti filoviari
-
-devono essere pianificati, costruiti, gestiti e mantenuti in modo che persone e cose
-siano protette da eventuali pericoli durante l’esercizio conforme al loro scopo o in
-caso di guasti prevedibili. Gli impianti elettrici sono descritti in dettaglio nell’allegato 4.186
-182
 183
-184
-185
-186
+
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
+184 Originario avanti art. 44. Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal
+1° lug. 2010 (RU 2009 5991).
+185 Originario art. 44. Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal
+1° lug. 2010 (RU 2009 5991).
 
 34
 
-Originario avanti art. 44. Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal
-1° lug. 2010 (RU 2009 5991).
-Originario art. 44. Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal
-1° lug. 2010 (RU 2009 5991).
-Introdotta dal il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
-(RU 2011 6233).
-Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2015 4961).
+Ordinanza sulle ferrovie
 
 742.141.1
 
-O sulle ferrovie
+Sezione 9: Impianti elettrici186
+Art. 42187
+
+Requisiti in materia di sicurezza
+
+1 Gli impianti elettrici delle
+
+ferrovie e le parti elettriche degli impianti filoviari
+devono essere pianificati, costruiti, gestiti e mantenuti in modo che persone e cose
+siano protette da eventuali pericoli durante l’esercizio conforme al loro scopo o in
+caso di guasti prevedibili. Gli impianti elettrici sono descritti in dettaglio nell’allegato 4.188
 
 2 Vanno adottate tutte le misure di protezione proporzionate atte a evitare pericoli.
 3 I requisiti in materia di sicurezza e di esercizio ferroviario sono prioritari rispetto ad
-
 altri, in particolare rispetto a quelli di natura estetica.
-Art. 43187
+
+Art. 43189
 
 Requisiti in materia di protezione dalle perturbazioni
 
@@ -2473,7 +2456,7 @@ b.
 il loro esercizio non sia perturbato in maniera inaccettabile da altri impianti e
 da altri dispositivi elettrotecnici.
 
-Art. 44188
+Art. 44190
 
 Pianificazione e costruzione
 
@@ -2503,8 +2486,31 @@ f.
 
 tecnica di protezione e impianti con strumentazione di controllo.
 
-g.189 ...
-Art. 45190
+g.191 ...
+186
+187
+188
+189
+190
+191
+
+Introdotta dal il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012 (RU 2011 6233).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
+Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2015 4961).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
+Abrogata dal n. I dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
+
+35
+
+742.141.1
+Art. 45192
+
+Ferrovie
 
 Lavori sugli impianti elettrici o nelle immediate vicinanze
 
@@ -2518,23 +2524,7 @@ ritorno della corrente devono essere eseguiti in modo da evitare qualsiasi peric
 
 la pianificazione e l’esecuzione dei lavori devono essere rispettate le
 distanze di sicurezza e misure di sicurezza particolari.
-
-187
-
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
-(RU 2011 6233).
-188 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
-(RU 2011 6233).
-189 Abrogata dal n. I dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
-190 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
-(RU 2011 6233).
-
-35
-
-742.141.1
-Art. 46191
-
-Ferrovie
+Art. 46193
 
 Esercizio e manutenzione degli impianti elettrici
 
@@ -2553,7 +2543,7 @@ istruzioni, le misure e gli attestati e li presenta all’UFT su richiesta.
 
 le misure di protezione per prevenire pericoli.
 
-Capitolo 3:192 Veicoli
+Capitolo 3:194 Veicoli
 Sezione 1: Requisiti essenziali
 Art. 47
 1 I veicoli devono essere pianificati, realizzati, gestiti e mantenuti in modo che sia
@@ -2564,6 +2554,21 @@ percorrere.
 
 rimento prevista nell’allegato 1.
 
+192
+
+Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
+193 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
+(RU 2011 6233).
+194 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2015 4961).
+
+36
+
+Ordinanza sulle ferrovie
+
+742.141.1
+
 Sezione 2: Veicoli interoperabili
 Art. 48
 1 I veicoli interoperabili sono i veicoli impiegati sulle tratte interoperabili (art. 15a
@@ -2573,19 +2578,6 @@ cpv. 1 lett. a).
 
 zione i veicoli speciali (art. 56–58).
 3 L’UFT pubblica le prescrizioni tecniche nazionali notificate (art. 23f cpv. 2 Lferr).
-
-191
-
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
-(RU 2011 6233).
-192 Nuovo testo giusta il n. I dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2015 4961).
-
-36
-
-742.141.1
-
-O sulle ferrovie
 
 Sezione 3: Veicoli non interoperabili
 Art. 49
@@ -2625,7 +2617,13 @@ prevista.
 concepiti, sotto il profilo della resistenza strutturale alle deformazioni, in modo che
 persone e cose siano protette da eventuali pericoli durante l’esercizio conforme al
 loro scopo o in caso di guasti prevedibili.
+
+37
+
+742.141.1
 Art. 52
+
+Ferrovie
 
 Sistemi dei freni
 
@@ -2640,15 +2638,9 @@ di aderenza esistente tra la ruota e la rotaia.
 altri sistemi dei veicoli. Deve poter essere controllata mediante una prova dei freni
 da fermo.
 4 Un freno di stazionamento deve impedire la messa in marcia involontaria dei
-
 veicoli.
 
-37
-
-742.141.1
 Art. 53
-
-Ferrovie
 
 Sistemi delle porte
 
@@ -2657,15 +2649,14 @@ Sistemi delle porte
 essere utilizzate senza pericolo, essere munite di dispositivi di chiusura efficaci ed
 essere assicurate contro un’apertura involontaria.
 2 Le porte devono essere munite di dispositivi che segnalano nella cabina di guida lo
-
 stato di «porte chiuse» e di dispositivi di protezione per evitare che persone rimangano incastrate tra le porte.
 3 Le porte laterali scorrevoli dei bagagliai e degli scompartimenti bagagliai devono
 
 essere munite di un dispositivo che impedisca la loro chiusura involontaria. Quando
 le stesse sono aperte, deve essere possibile applicare una barra di protezione.
 4 Le porte frontali di intercomunicazione che si trovano alle estremità del treno
-
 devono essere assicurate contro l’apertura involontaria.
+
 Art. 54
 
 Requisiti particolari per le ferrovie a cremagliera
@@ -2674,6 +2665,8 @@ Requisiti particolari per le ferrovie a cremagliera
 
 gliera dev’essere garantita sull’intera tratta e in ogni caso estremo prevedibile.
 2 Il DATEC disciplina i requisiti particolari per:
+
+38
 
 a.
 
@@ -2694,7 +2687,11 @@ c.
 
 i dispositivi di sicurezza dei convogli.
 
+Ordinanza sulle ferrovie
+
 Art. 55
+
+742.141.1
 
 Requisiti particolari per i veicoli tranviari
 
@@ -2715,25 +2712,15 @@ Generalità
 1 Sono veicoli speciali i veicoli di servizio come pure i veicoli a vapore e i veicoli
 
 storici.
-38
-
-742.141.1
-
-O sulle ferrovie
-
-2I
-
-veicoli speciali possono essere impiegati su tratte sia interoperabili sia non
+2 I veicoli speciali possono essere impiegati su tratte sia interoperabili sia non
 interoperabili.
-
 3 Devono essere pianificati, costruiti, gestiti e mantenuti in modo che persone e cose
-
 siano protette da eventuali pericoli durante l’esercizio conforme al loro scopo o in
 caso di guasti prevedibili.
 4 Sono ammessi alla circolazione a condizione che adempiano i requisiti di cui alla
+
 sezione 3, sempreché l’interoperabilità nell’ambito del settore d’impiego considerato
 non ne risulti compromessa.
-
 Art. 57
 
 Veicoli di servizio
@@ -2771,8 +2758,8 @@ Ferrovie
 
 Capitolo 4: Esercizio ferroviario
 Sezione 1: Premesse per l’esercizio ferroviario
-Art. 71193
-Art. 72194
+Art. 71195
+Art. 72196
 
 Personale d’esercizio nelle stazioni ferroviarie
 
@@ -2799,7 +2786,7 @@ vista della sicurezza, come le cabine di guida, i posti di manovra degli apparec
 centrali e i locali relé. Ogni deroga richiede un’autorizzazione esplicita dell’impresa.
 
 Sezione 2: Formazione e guida dei treni
-Art. 75195
+Art. 75197
 
 Formazione dei treni
 
@@ -2810,24 +2797,24 @@ piono le condizioni di un esercizio sicuro.
 
 utilizzare, prima della messa in esercizio occorre effettuare corse di prova o di misurazione.
 
-193
-194
+195
+196
 
 Abrogato dal n. I dell’O del 4 nov. 2009, con effetto dal 1° lug. 2010 (RU 2009 5991).
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
-195 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
+197 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 1083).
 
 40
 
-742.141.1
-
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 Art. 76
 
-Velocità196
+742.141.1
+
+Velocità198
 
 1 La velocità massima ammessa è determinata in funzione dei seguenti criteri:
 
@@ -2858,11 +2845,11 @@ condizioni d’esercizio.
 2 Il
 
 DATEC fissa le velocità massime generali (segnatamente in funzione della
-pendenza, degli impianti e dei veicoli) nelle disposizioni d’esecuzione.197
+pendenza, degli impianti e dei veicoli) nelle disposizioni d’esecuzione.199
 
 3 Per fissare le velocità massime per treno o movimento di manovra durante
 l’esercizio operativo sono inoltre determinanti le prescrizioni relative al servizio
-ferroviario emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr e le prescrizioni d’esercizio del gestore dell’infrastruttura e dell’impresa di trasporto ferroviario.198
+ferroviario emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr e le prescrizioni d’esercizio del gestore dell’infrastruttura e dell’impresa di trasporto ferroviario.200
 
 Art. 77
 
@@ -2872,17 +2859,17 @@ Norme per i freni
 
 mazione del treno e, di regola, dopo ogni ulteriore modifica della sua composizione.
 2 L’azione dei freni di un treno deve rispondere alle esigenze d’esercizio.
-3 a 5 ...199
+3 a 5 ...201
 
-Art. 78200
-Art. 78a e 78b201
+Art. 78202
+Art. 78a e 78b203
 
-196
-197
 198
 199
 200
 201
+202
+203
 
 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° lug. 2012
 (RU 2011 6233).
@@ -2902,7 +2889,7 @@ del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2), con effetto dal 1°
 
 Ferrovie
 
-Art. 79202
+Art. 79204
 Scorta dei treni
 La scorta dei treni dipende dall’equipaggiamento tecnico dei veicoli, dalle caratteristiche della tratta e da eventuali bisogni supplementari del servizio. Essa è disciplinata dalle prescrizioni d’esercizio.
 Art. 80
@@ -2915,7 +2902,7 @@ anche di giorno al passaggio delle gallerie.
 2 I viaggiatori saranno informati tempestivamente su eventuali irregolarità del servizio.
 
 Capitolo 5: Disposizioni finali
-Art. 81203
+Art. 81205
 
 Disposizioni d’esecuzione
 
@@ -2927,62 +2914,63 @@ Diritto previgente: abrogazioni
 
 Sono abrogate:
 
-202
-203
 204
 205
 206
 207
 208
+209
+210
 
 42
 
 a.
 
-l’ordinanza del 19 marzo 1929204 concernente la costruzione e l’esercizio
+l’ordinanza del 19 marzo 1929206 concernente la costruzione e l’esercizio
 delle ferrovie secondarie svizzere;
 
 b.
 
-l’ordinanza del 12 novembre 1929205 concernente la sagoma dello spazio libero e la sagoma limite dei veicoli delle ferrovie svizzere a scartamento normale;
+l’ordinanza del 12 novembre 1929207 concernente la sagoma dello spazio libero e la sagoma limite dei veicoli delle ferrovie svizzere a scartamento normale;
 
 c.
 
-l’ordinanza del 14 luglio 1910206 sulla manutenzione del materiale mobile
+l’ordinanza del 14 luglio 1910208 sulla manutenzione del materiale mobile
 delle ferrovie svizzere principali;
 
 d.
 
-l’ordinanza del 19 febbraio 1929207 che determina la velocità massima dei
+l’ordinanza del 19 febbraio 1929209 che determina la velocità massima dei
 treni sulle ferrovie svizzere principali;
 
 e.
 
-l’ordinanza del 24 aprile 1929208 concernente l’introduzione del freno continuo per i treni merci sulle strade ferrate federali e sulle ferrovie a scartamento normale private.
+l’ordinanza del 24 aprile 1929210 concernente l’introduzione del freno continuo per i treni merci sulle strade ferrate federali e sulle ferrovie a scartamento normale private.
 
 Nuovo testo giusta il n. I dell’O del 25 nov. 1998, in vigore dal 1° gen. 1999
 (RU 1999 1083).
-Nuovo testo giusta il n. II 5 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
-vigore dal 1° lug. 2016 (RU 2016 1859).
+Nuovo testo giusta l’all. n. II 5 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore
+dal 1° lug. 2016 (RU 2016 1859).
 [CS 7 121]
 [CS 7 43]
 [CS 7 84]
 [CS 7 88]
 [CS 7 42]
 
+Ordinanza sulle ferrovie
+
 742.141.1
 
-O sulle ferrovie
-
-Art. 83209
-Art. 83a210
+Art. 83211
+Art. 83a212
 
 Disposizioni transitorie della modifica del 29 maggio 2013:
 autorizzazione di sicurezza
 
-1 Necessitano di un’autorizzazione di sicurezza secondo l’articolo 5a i gestori
-dell’infrastruttura che:
+1 Necessitano
 
+di un’autorizzazione di sicurezza secondo l’articolo 5a i gestori
+dell’infrastruttura che:
 a.
 
 esercitano tratte a scartamento normale: la prima volta dal 1° luglio 2015;
@@ -2994,7 +2982,7 @@ esercitano tratte non a scartamento normale: la prima volta dal 1° luglio
 
 2 La domanda deve essere presentata 12 mesi prima dell’esercizio pianificato.
 
-Art. 83b211
+Art. 83b213
 
 Disposizioni transitorie della modifica del 29 maggio 2013:
 certificato di sicurezza
@@ -3015,31 +3003,30 @@ tratte non a scartamento normale: la prima volta dal 1° gennaio 2016.
 
 3 La domanda deve essere presentata 12 mesi prima dell’esercizio pianificato.
 
-Art. 83c212
+Art. 83c214
 
 Disposizioni transitorie della modifica del 29 maggio 2013: rapporto
 
 Il rapporto annuale dell’impresa di trasporto ferroviario secondo l’articolo 5g deve
 essere presentato la prima volta per il primo anno civile completo successivo alla
 concessione dell’autorizzazione di sicurezza o del certificato di sicurezza.
-Art. 83d213
+Art. 83d215
 
 Disposizioni transitorie della modifica del 29 maggio 2013:
 manutenzione dei carri merci
 
 1 Ai carri merci impiegati esclusivamente in Svizzera l’obbligo di certificazione
-
 secondo l’articolo 5j capoverso 1 si applica dal 1° luglio 2014.
 2 Il riconoscimento di persone non certificate responsabili della manutenzione dei
 
-carri merci è retto dall’articolo 12 del regolamento (UE) n. 445/2011214.
+carri merci è retto dall’articolo 12 del regolamento (UE) n. 445/2011216.
 
-209
-210
 211
 212
 213
 214
+215
+216
 
 Abrogato dal n. I dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
 Introdotto dal n. I dell’O del 25 nov. 1998 (RU 1999 1083). Nuovo testo giusta il n. I
@@ -3052,7 +3039,7 @@ Vedi nota all’art. 5j cpv. 1.
 43
 
 742.141.1
-Art. 83e215
+Art. 83e217
 
 Ferrovie
 
@@ -3060,13 +3047,12 @@ Disposizioni transitorie della modifica del 29 maggio 2013:
 interoperabilità
 
 1 Su richiesta, le domande concernenti progetti che il 1° luglio 2013 si trovano in uno
-
 stadio di sviluppo avanzato, presentate entro il 31 dicembre 2014, sono esaminate
 secondo le disposizioni in vigore fino al 30 giugno 2013, sempre che non vi si oppongano aspetti concernenti la sicurezza o l’interoperabilità.
 2 I veicoli a scartamento normale possono essere ammessi alla circolazione fino al
 
 31 dicembre 2017 secondo le prescrizioni valide per l’impiego su tratte non interoperabili.
-3 ...216
+3 ...218
 4 L’UFT può riconoscere gli attestati di conformità di cui all’articolo 15k rilasciati da
 organismi di valutazione della conformità esteri già prima dell’entrata in vigore dei
 relativi accordi internazionali.
@@ -3083,7 +3069,7 @@ requisiti specialistici e non faccia concorrenza a un perito riconosciuto.
 
 europea i requisiti nazionali che si auspica siano considerati alla stregua di casi
 speciali nelle STI o che necessitano di disposizioni nazionali derogatorie.
-Art. 83f217
+Art. 83f219
 
 Disposizione transitoria relativa alla modifica del 19 settembre 2014:
 eliminazione e adeguamento di passaggi a livello
@@ -3096,15 +3082,15 @@ adeguamento deve essere presentata presso l’autorità competente entro il 31 d
 in giudicato della decisione di approvazione dei piani o della licenza di costruzione.
 3 Le eliminazioni e gli adeguamenti che possono essere effettuati senza un’auto-
 
-rizzazione secondo l’articolo 1a capoverso 1 OPAPIF218 devono essere conclusi
+rizzazione secondo l’articolo 1a capoverso 1 OPAPIF220 devono essere conclusi
 entro il 31 dicembre 2014.
 4 Ai passaggi a livello con visibilità insufficiente devono essere adottate senza indu-
 
 gio misure proporzionate per ridurre i rischi. Per tali misure non è necessario presentare una domanda secondo l’articolo 5 capoverso 2.
-215
-216
 217
 218
+219
+220
 
 44
 
@@ -3113,30 +3099,27 @@ Abrogato dal n. I dell’O del 18 nov. 2015, con effetto dal 1° gen. 2016 (RU 2
 Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3169).
 RS 742.142.1
 
+Ordinanza sulle ferrovie
+
+Art. 83g221
+
 742.141.1
-
-O sulle ferrovie
-
-Art. 83g219
 
 Disposizioni transitorie relative alla modifica del 18 novembre 2015
 
 1 I veicoli che erano in esercizio in Svizzera il 1° gennaio 1999 sono considerati
 
-ammessi alla circolazione e vengono iscritti nel registro di cui all’articolo 5i.220
-2I
-
-locomotori esistenti dotati di convertitori devono essere modificati entro il
+ammessi alla circolazione e vengono iscritti nel registro di cui all’articolo 5i.222
+2 I locomotori esistenti dotati di convertitori devono essere modificati entro il
 31 dicembre 2021 in maniera tale che si comportino in modo passivo nei confronti
 della rete della corrente di trazione in caso di frequenze superiori a 87 Hertz.
-
 3 L’UFT
 
 costituisce il registro dell’infrastruttura secondo l’articolo 15f entro il
 30 giugno 2017. I gestori dell’infrastruttura devono iscrivere i dati necessari entro il
 15 marzo 2018.
 
-Art. 83h221
+Art. 83h223
 
 Disposizioni transitorie della modifica del 6 novembre 2019
 
@@ -3149,13 +3132,10 @@ l’accesso alla rete secondo l’articolo 15f capoverso 2, il gestore dell’in
 deve esaminare la compatibilità dei veicoli con l’infrastruttura da percorrere sulla
 base dei dati messi a disposizione dall’impresa di trasporto ferroviario. Deve condurre l’esame gratuitamente entro dieci giorni lavorativi e comunicare all’impresa di
 trasporto ferroviario quali veicoli sono compatibili con l’infrastruttura da percorrere.
-3 Le
-
-domande di autorizzazione d’esercizio di veicoli inoltrate entro il
+3 Le domande di autorizzazione d’esercizio di veicoli inoltrate entro il
 15 giugno 2020 sono valutate, su richiesta, in base alle disposizioni vigenti fino al
 30 novembre 2019, qualora fosse necessario per il rilascio di un’autorizzazione
 d’esercizio estera.
-
 4 Le
 
 domande per certificati di sicurezza inoltrate entro il 15 giugno 2020 sono
@@ -3168,12 +3148,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1984.
 
-219
+221
 
 Introdotto dal n. I dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 per il cpv. 3 e
 dal 1° lug. 2016 per i cpv. 1 e 2 (RU 2015 4961).
-220 La mod. del 18 ott. 2016 concerne soltanto il testo francese (RU 2016 3537).
-221 Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3571).
+222 La mod. del 18 ott. 2016 concerne soltanto il testo francese (RU 2016 3537).
+223 Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3571).
 
 45
 
@@ -3181,25 +3161,25 @@ dal 1° lug. 2016 per i cpv. 1 e 2 (RU 2015 4961).
 
 Ferrovie
 
-Allegato 1222
+Allegato 1224
 (art. 18 e 47)
 
 Sagoma di spazio libero
 Sagoma di riferimento
 Definizioni
 
-222
+224
 
 46
 
 Originario All.
 
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 742.141.1
-Allegato 2223
+Allegato 2225
 
-223
+225
 
 Introdotto dal n. II dell’O del 25 nov. 1998 (RU 1999 1083). Abrogato dal n. II cpv. 1
 dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
@@ -3210,13 +3190,13 @@ dell’O del 18 nov. 2015, con effetto dal 1° lug. 2016 (RU 2015 4961).
 
 Ferrovie
 
-Allegato 3224
+Allegato 3226
 (art. 12b cpv. 1)
 
 Dati relativi alle tratte
 Sono dati relativi alle tratte:
 
-224
+226
 
 48
 
@@ -3247,17 +3227,17 @@ il tipo di treni.
 Introdotto dal n. I 5 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
 in vigore dal 1° gen. 2010 (RU 2009 5959).
 
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 742.141.1
-Allegato 4225
+Allegato 4227
 (art. 42 cpv. 1)
 
 Impianti elettrici
 Gli impianti elettrici sono impianti e parti d’impianto fissi o mobili appartenenti a
 impianti ferroviari o a impianti filoviari. Essi comprendono:
 
-225
+227
 
 a.
 
@@ -3338,9 +3318,9 @@ la strumentazione di controllo in rete e i sistemi locali che servono prevalente
 
 742.141.1
 
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
-Allegato 5226
+Allegato 5228
 (art. 15a cpv. 1)
 
 Tratte a scartamento normale non interoperabili:
@@ -3361,7 +3341,7 @@ Arth-Goldau–Rigi–Vitznau
 Niederbipp–Oberbipp
 Wohlen–Villmergen
 
-226
+228
 
 Introdotto dal n. II cpv. 2 dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1659).
@@ -3372,7 +3352,7 @@ Introdotto dal n. II cpv. 2 dell’O del 29 mag. 2013, in vigore dal 1° lug. 20
 
 Ferrovie
 
-Allegato 6227
+Allegato 6229
 (art. 15a cpv. 2)
 
 Rete principale interoperabile
@@ -3404,14 +3384,14 @@ Lécheires (bif)–Bussigny
 Renens VD–Lausanne Sébeillon–Lausanne
 Renens VD–Bussigny
 Bussigny–Cossonay–Daillens (bif)
-227
+229
 
 52
 
 Introdotto dal n. II cpv. 2 dell’O del 29 mag. 2013 (RU 2013 1659). Nuovo testo giusta il
 n. II cpv. 3 dell’O del 18 nov. 2015, in vigore dal 1° lug. 2016 (RU 2015 4961).
 
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 742.141.1
 
@@ -3491,7 +3471,7 @@ Pratteln–Basel SBB RB
 Basel SBB RB–Ruchfeld (Abzw)
 54
 
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 742.141.1
 
@@ -3570,7 +3550,7 @@ Bassersdorf–Zürich Flughafen–Opfikon (Abzw)
 
 Ferrovie
 
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 742.141.1
 
@@ -3609,7 +3589,7 @@ Zürich Aussersihl (Abzw)–Zimmerberg-Basistunnel–Thalwil
 
 Ferrovie
 
-Allegato 7228
+Allegato 7230
 (art. 15b cpv. 2)
 
 Specifiche tecniche di interoperabilità
@@ -3662,7 +3642,7 @@ mobilità ridotta, versione della GU L 356 del 12.12.2014, pag. 110; modificato 
 Regolamento (UE) n. 1301/2014 della Commissione del 18 novembre 2014
 relativo alle specifiche tecniche di interoperabilità per il sottosistema «Energia» del sistema ferroviario dell’Unione europea, GU L 356 del 12.12.2014,
 
-228
+230
 
 58
 
@@ -3670,7 +3650,7 @@ Introdotto dal n. II cpv. 2 dell’O del 29 mag. 2013 (RU 2013 1659). Nuovo test
 il n. II cpv. 3 dell’O del 18 nov. 2015 (RU 2015 4961). Aggiornato dal n. II dell’O del
 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3571).
 
-O sulle ferrovie
+Ordinanza sulle ferrovie
 
 742.141.1
 
