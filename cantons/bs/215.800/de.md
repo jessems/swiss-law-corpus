@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.800"
 title: "Normalarbeitsvertrag mit zwingenden Mindestlöhnen für die im Detailhandel Basel-Stadt angestellten Personen"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.800/versions/4142/show_as_json"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.800/versions/4850/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Normalarbeitsvertrag mit zwingenden Mindestlöhnen für die im Detailhandel Base
 
 (NAV Detailhandel)
 
-Vom 2. Mai 2017 (Stand 1. Juli 2017)
+Vom 2. Mai 2017 (Stand 1. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -83,18 +83,21 @@ beschliesst:
 
 | Kategorie | Franken pro Monat | Franken pro Stunde |
 |---|---|---|
-| ungelernt | 3'500 | 19.25 |
-| ungelernt mit mindestens fünf Jahren Berufserfahrung im Detailhandel | 3'600 | 19.80 |
-| gelernt mit EBA | 3'700 | 20.35 |
-| gelernt mit EBA und mind. fünf Jahren Berufserfahrung im Detailhandel | 3'800 | 20.90 |
-| gelernt mit EFZ | 3'900 | 21.45 |
-| gelernt mit EFZ und mind. fünf Jahren Berufserfahrung im Detailhandel | 4'000 | 22.00 |
+| ungelernt | 3'650 \* | 20.05 \* |
+| ungelernt mit mindestens fünf Jahren Berufserfahrung im Detailhandel | 3'750 \* | 20.60 \* |
+| gelernt mit EBA | 3'850 \* | 21.15 \* |
+| gelernt mit EBA und mind. fünf Jahren Berufserfahrung im Detailhandel | 3'950 \* | 21.70 \* |
+| gelernt mit EFZ | 4'050 \* | 22.25 \* |
+| gelernt mit EFZ und mind. fünf Jahren Berufserfahrung im Detailhandel | 4'150 \* | 22.80 \* |
 | Lernende im 1. Lehrjahr | 600 |  |
 | Lernende im 2. Lehrjahr | 800 |  |
 | Lernende im 3. Lehrjahr | 1'000 |  |
-| Praktikantinnen und Praktikanten ab dem 3. bis 12. Anstellungsmonat | 900 |  |
+| Lernende im 4. Lehrjahr \* | 1'100 \* |  |
+| Praktikantinnen und Praktikanten ab dem 3. bis 12. Anstellungsmonat \* | 900 |  |
 
-<sup>2</sup> Nach Ablauf der ersten zwölf Monate nach Inkrafttreten des vorliegenden NAV wird für die Kategorien in § 4 Abs. 1 lit. a bis f der monatliche Mindestlohn erstmals um je 50 Franken erhöht. Diese Erhöhung erfolgt ebenfalls in den zwei weiteren Jahren.
+<sup>2</sup> Der Mindestlohn wird jährlich gemäss dem Basler Index der Konsumentenpreise angepasst, sofern sich dieser positiv entwickelt. Massgebend ist der Augustindex des Vorjahres. Die Anpassung erfolgt jeweils auf den 1. Januar. Basisindex ist der Augustindex 2019. \*
+
+<sup>2<sup>bis</sup></sup> Legen die entsprechenden Branchenverbände die Löhne der in der Branche beschäftigten Lernenden fest oder geben eine Empfehlung ab, so gelten diese. \*
 
 <sup>3</sup> Bei Teilzeitarbeit wird der Mindestlohn pro rata temporis berechnet.
 
@@ -112,7 +115,7 @@ beschliesst:
 
 Schlussbestimmung
 
-Dieser Normalarbeitsvertrag ist zu publizieren. Er tritt am 1. Juli 2017 in Kraft und gilt ab diesem Datum für drei Jahre.
+Dieser Normalarbeitsvertrag ist zu publizieren. Er tritt am 1. Juli 2017 in Kraft und gilt ab diesem Datum für drei Jahre[^5].
 
 KB 06.05.2017
 
@@ -121,14 +124,49 @@ KB 06.05.2017
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 02.05.2017 | 01.07.2017 | Erlass | Erstfassung | KB 06.05.2017 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "ungelernt" / "Franken pro Monat" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "ungelernt" / "Franken pro Stunde" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "ungelernt mit mindestens fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Monat" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "ungelernt mit mindestens fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Stunde" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "gelernt mit EBA" / "Franken pro Monat" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "gelernt mit EBA" / "Franken pro Stunde" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "gelernt mit EBA und mind. fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Monat" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "gelernt mit EBA und mind. fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Stunde" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "gelernt mit EFZ" / "Franken pro Monat" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "gelernt mit EFZ" / "Franken pro Stunde" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "gelernt mit EFZ und mind. fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Monat" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "gelernt mit EFZ und mind. fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Stunde" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "Lernende im 4. Lehrjahr" | umbenannt | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "Lernende im 4. Lehrjahr" / "Franken pro Monat" | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 1, Tabelle, "Praktikantinnen und Praktikanten ab dem 3. bis 12. Anstellungsmonat" | eingefügt | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 2 | geändert | KB 14.03.2020 |
+| 10.03.2020 | 01.07.2020 | § 5 Abs. 2<sup>bis</sup> | eingefügt | KB 14.03.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.05.2017 | 01.07.2017 | Erstfassung | KB 06.05.2017 |
+| § 5 Abs. 1, Tabelle, "ungelernt" / "Franken pro Monat" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "ungelernt" / "Franken pro Stunde" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "ungelernt mit mindestens fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Monat" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "ungelernt mit mindestens fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Stunde" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "gelernt mit EBA" / "Franken pro Monat" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "gelernt mit EBA" / "Franken pro Stunde" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "gelernt mit EBA und mind. fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Monat" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "gelernt mit EBA und mind. fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Stunde" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "gelernt mit EFZ" / "Franken pro Monat" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "gelernt mit EFZ" / "Franken pro Stunde" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "gelernt mit EFZ und mind. fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Monat" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "gelernt mit EFZ und mind. fünf Jahren Berufserfahrung im Detailhandel" / "Franken pro Stunde" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "Lernende im 4. Lehrjahr" | 10.03.2020 | 01.07.2020 | umbenannt | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "Lernende im 4. Lehrjahr" / "Franken pro Monat" | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 1, Tabelle, "Praktikantinnen und Praktikanten ab dem 3. bis 12. Anstellungsmonat" | 10.03.2020 | 01.07.2020 | eingefügt | KB 14.03.2020 |
+| § 5 Abs. 2 | 10.03.2020 | 01.07.2020 | geändert | KB 14.03.2020 |
+| § 5 Abs. 2<sup>bis</sup> | 10.03.2020 | 01.07.2020 | eingefügt | KB 14.03.2020 |
 
 [^1]: SR 220
 [^2]: SG 211.100
 [^3]: Ein Praktikum kann maximal 12 Monate dauern.
 [^4]: Art. 1 Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer.
+[^5]: Mit RRB vom 10. 3. 2020 ab 1. 7. 2020 um drei Jahre verlängert.
