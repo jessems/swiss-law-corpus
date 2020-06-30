@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.9"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "de"
-version: "2008-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.9/versions/1552/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.9/versions/2751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18750"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung<br>für soziale Einrichtungen[^1]
 
 (IVSE)
 
-vom 13.12.2002 (Stand 01.10.2008)
+vom 13.12.2002 (Stand 01.07.2020)
 
 In Anbetracht dessen,
 
@@ -45,7 +45,7 @@ folgende Vereinbarung:
 
 <sup>1</sup> Die IVSE bezieht sich auf Einrichtungen der folgenden Bereiche:
 
-- a) \* stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss dem Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 22. Altersjahr;
+- a) \* stationäre Einrichtungen, die gestützt auf eidgenössisches oder kantonales Recht Personen bis zum vollendeten 20. Altersjahr, längstens jedoch bis nach Abschluss der Erstausbildung beherbergen, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten oder dort untergebracht worden sind. Im Fall von Massnahmen gemäss Bundesgesetz über das Jugendstrafrecht liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr;
 - b) \* Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) (Einheiten von Einrichtungen, welche die gleichen Leistungen wie die Einrichtungen gemäss Buchstaben a bis c erfüllen, sind gleichgestellt.):
   -  Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
   -  Wohnheime und andere betreute kollektive Wohnformen für invalide Personen;
@@ -89,6 +89,8 @@ folgende Vereinbarung:
 ###### Art. 5 \* Besondere Zuständigkeit
 
 <sup>1</sup> Der Aufenthalt in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich B Buchstabe b bewirkt keine Änderung der bisherigen Zuständigkeit für das Leisten der Kostenübernahmegarantie.
+
+<sup>1<sup>bis</sup></sup> Begründet eine Person mit dem Aufenthalt oder während des Aufenthaltes in einer Einrichtung gemäss Artikel 2 Absatz 1 Bereich A ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung, ist der Kanton des letzten von den Eltern oder eines Elternteils abgeleiteten zivilrechtlichen Wohnsitzes für das Leisten der Kostenübernahmegarantie zuständig. \*
 
 <sup>2</sup> Für Vergütungen von Leistungen der externen Sonderschulung hat derjenige Kanton die Kostenübernahmegarantie zu leisten, in dem sich der Schüler oder die Schülerin aufhält.
 
@@ -217,7 +219,7 @@ folgende Vereinbarung:
 
 ###### Art. 17 Sekretariat
 
-<sup>1</sup> Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sozialdirektoren führt die Geschäfte der IVSE, soweit nicht die Kantone dafür zuständig sind.
+<sup>1</sup> Das Zentralsekretariat der SODK führt die Geschäfte der IVSE, soweit nicht die Kantone dafür zuständig sind. \*
 
 <sup>2</sup> Es besorgt auch die Sekretariate der Schweizerischen Konferenz der Verbindungsstellen sowie in der Regel von Ad-hoc-Fachgruppen.
 
@@ -227,7 +229,7 @@ folgende Vereinbarung:
 
 <sup>1</sup> Die Kosten, welche durch die Anwendung dieser Vereinbarung entstehen, werden von der VK getragen.
 
-<sup>2</sup> Das Zentralsekretariat der Schweizerischen Konferenz der kantonalen Sozialdirektoren stellt den Vereinbarungskantonen hierfür Rechnung und sorgt für das Inkasso.
+<sup>2</sup> Das Zentralsekretariat der SODK stellt den Vereinbarungskantonen hierfür Rechnung und sorgt für das Inkasso. \*
 
 # 3 Leistungsabgeltung und Kostenübernahmegarantie
 
@@ -265,7 +267,7 @@ folgende Vereinbarung:
 
 <sup>1</sup> Die Leistungsabgeltung kann sowohl durch Methode D (Defizitdeckung) als auch Methode P (Pauschalen) erfolgen.
 
-<sup>2</sup> Besteht zwischen dem Trägerkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung.
+<sup>2</sup> Besteht zwischen dem Standortkanton und seiner Einrichtung keine Abmachung bezüglich der Methode P, so kommt die Methode D zur Anwendung. \*
 
 <sup>3</sup> Die Vereinbarungskantone streben den Übergang von der Methode D zur Methode P an. Der Vorstand VK fördert diesen Prozess im Rahmen von Artikel 1 Absatz 2.
 
@@ -283,7 +285,7 @@ folgende Vereinbarung:
 
 ###### Art. 25 Inkasso
 
-<sup>1</sup> Die Einrichtung des Trägerkantons kann den zahlungspflichtigen Stellen und Personen monatlich Rechnung stellen. Die Rechnungen sind innert 30 Tagen nach Eingang zu bezahlen.
+<sup>1</sup> Die Einrichtung des Standortkantons kann den zahlungspflichtigen Stellen und Personen monatlich Rechnung stellen. Die Rechnungen sind innert 30 Tagen nach Eingang zu bezahlen. \*
 
 <sup>2</sup> Bleiben nach Ablauf der Zahlungsfrist die Überweisungen der Zahlungspflichtigen aus, mahnt die Einrichtung schriftlich. 10 Tage nach Eintreffen der Mahnung beginnt ein Verzugszins von 5% zu laufen.
 
@@ -293,13 +295,13 @@ folgende Vereinbarung:
 
 ###### Art. 26 Ablauf
 
-<sup>1</sup> Die Verbindungsstelle des Trägerkantons holt vor der Unterbringung oder vor dem Eintritt der Person bei der Verbindungsstelle des Wohnkantons die Kostenübernahmegarantie ein. \*
+<sup>1</sup> Die Verbindungsstelle des Standortkantons holt vor der Unterbringung oder vor dem Eintritt der Person bei der Verbindungsstelle des Wohnkantons die Kostenübernahmegarantie ein. \*
 
 <sup>2</sup> Kann das Gesuch um die Kostenübernahmegarantie wegen zeitlicher Dringlichkeit nicht vor Beginn der Unterbringung oder des Eintritts der Person in die Einrichtung gestellt werden, so ist es so rasch als möglich nachzuholen.
 
 ###### Art. 27 Modalitäten
 
-<sup>1</sup> Die Kostenübernahmegarantie kann befristet und mit Auflagen versehen sein. Bei einem Wechsel des Wohnkantons holt der Trägerkanton eine neue Kostenübernahmegarantie ein. \*
+<sup>1</sup> Die Kostenübernahmegarantie kann befristet und mit Auflagen versehen sein. Bei einem Wechsel des Wohnkantons holt der Standortkanton eine neue Kostenübernahmegarantie ein. \*
 
 <sup>2</sup> Unbefristete Kostenübernahmegarantien können mit einer Frist von 6 Monaten gekündigt werden. \*
 
@@ -335,7 +337,7 @@ folgende Vereinbarung:
 
 <sup>1</sup> Der Standortkanton bezeichnet die Einrichtung in seiner Zuständigkeit, welche er der IVSE zu unterstellen beabsichtigt, teilt sie im Sinn des Artikels 2 Absatz 1 den entsprechenden Bereichen zu, bezeichnet die von der Einrichtung angewandte Methode der Leistungsabgeltung gemäss Artikel 23 und meldet diese Angaben dem Zentralsekretariat der SODK.
 
-<sup>2</sup> Fallen nicht alle Abteilungen einer Einrichtung unter die IVSE, so bezeichnet der Trägerkanton ausdrücklich jene Abteilungen, auf welche die IVSE Anwendung finden soll.
+<sup>2</sup> Fallen nicht alle Abteilungen einer Einrichtung unter die IVSE, so bezeichnet der Standortkanton ausdrücklich jene Abteilungen, auf welche die IVSE Anwendung finden soll. \*
 
 ###### Art. 32 Liste
 
@@ -409,11 +411,19 @@ folgende Vereinbarung:
 
 ## 6.3 Inkrafttreten der IVSE
 
-###### Art. 39
+###### Art. 39 Inkrafttreten der IVSE vom 13. Dezember 2002 \*
 
 <sup>1</sup> Sobald in drei Regionen mindestens je zwei Kantone mindestens zwei Bereichen beigetreten sind, bestellt die SODK die Organe. Der Vorstand VK legt anschliessend den Zeitpunkt für das Inkrafttreten fest und orientiert die Kantone und das Fürstentum Liechtenstein.
 
 <sup>2</sup> Das Inkraftsetzen hat spätestens zwölf Monate nach Erreichen des Quorums zu erfolgen.
+
+###### Art. 39<sup>bis</sup> \* Inkrafttreten der Teilrevision vom 23. November 2018
+
+<sup>1</sup> Die Teilrevision vom 23. November 2018 ist ab ihrem Inkrafttreten auf alle bestehenden und neuen Platzierungen anwendbar.
+
+<sup>2</sup> Sie tritt spätestens nach 12 Monaten in Kraft, nachdem ihr mindestens 18 Kantone beigetreten sind.
+
+<sup>3</sup> Der Vorstand VK legt das Datum des Inkrafttretens fest.
 
 ## 6.4 Aufhebung der IVSE
 
@@ -594,6 +604,17 @@ CSW BO/Abl. 10/2005, 26/2005
 | 14.09.2007 | 01.10.2008 | Art. 42 Abs. 2 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | 14.09.2007 | 01.10.2008 | Art. A1-3 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | 14.09.2007 | 01.10.2008 | Art. A3-1 | totalrevidiert | BO/Abl. 23/2008, 40/2008 |
+| 23.11.2018 | 01.07.2020 | Art. 2 Abs. 1, a) | geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 5 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 17 Abs. 1 | geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 18 Abs. 2 | geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 23 Abs. 2 | geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 25 Abs. 1 | geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 26 Abs. 1 | geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 27 Abs. 1 | geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 31 Abs. 2 | geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 39 | Titel geändert | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 39<sup>bis</sup> | eingefügt | RO/AGS 2020-107 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -602,6 +623,7 @@ CSW BO/Abl. 10/2005, 26/2005
 | Erlass | 13.12.2002 | 01.01.2006 | Erstfassung | BO/Abl. 10/2005, 26/2005 |
 | Ingress | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 2 Abs. 1, a) | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
+| Art. 2 Abs. 1, a) | 23.11.2018 | 01.07.2020 | geändert | RO/AGS 2020-107 |
 | Art. 2 Abs. 1, b) | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 2 Abs. 1, d) | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 3 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
@@ -609,30 +631,40 @@ CSW BO/Abl. 10/2005, 26/2005
 | Art. 3 Abs. 3 | 14.09.2007 | 01.10.2008 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | Art. 3 Abs. 4 | 14.09.2007 | 01.10.2008 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | Art. 5 | 14.09.2007 | 01.10.2008 | totalrevidiert | BO/Abl. 23/2008, 40/2008 |
+| Art. 5 Abs. 1<sup>bis</sup> | 23.11.2018 | 01.07.2020 | eingefügt | RO/AGS 2020-107 |
 | Art. 6 Abs. 3, b) | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 6 Abs. 3, c) | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 11 Abs. 1, b) | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 11 Abs. 1, e) | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
+| Art. 17 Abs. 1 | 23.11.2018 | 01.07.2020 | geändert | RO/AGS 2020-107 |
 | Art. 17 Abs. 3 | 14.09.2007 | 01.10.2008 | aufgehoben | BO/Abl. 23/2008, 40/2008 |
+| Art. 18 Abs. 2 | 23.11.2018 | 01.07.2020 | geändert | RO/AGS 2020-107 |
 | Art. 19 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 20 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 20 Abs. 2 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
+| Art. 23 Abs. 2 | 23.11.2018 | 01.07.2020 | geändert | RO/AGS 2020-107 |
 | Art. 24 Abs. 1<sup>bis</sup> | 14.09.2007 | 01.10.2008 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | Art. 24 Abs. 1<sup>ter</sup> | 14.09.2007 | 01.10.2008 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | Art. 24 Abs. 1<sup>quater</sup> | 14.09.2007 | 01.10.2008 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | Art. 24 Abs. 2 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
+| Art. 25 Abs. 1 | 23.11.2018 | 01.07.2020 | geändert | RO/AGS 2020-107 |
 | Art. 26 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
+| Art. 26 Abs. 1 | 23.11.2018 | 01.07.2020 | geändert | RO/AGS 2020-107 |
 | Art. 27 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
+| Art. 27 Abs. 1 | 23.11.2018 | 01.07.2020 | geändert | RO/AGS 2020-107 |
 | Art. 27 Abs. 2 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 27 Abs. 3 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 28 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 28 Abs. 2 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 29 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
+| Art. 31 Abs. 2 | 23.11.2018 | 01.07.2020 | geändert | RO/AGS 2020-107 |
 | Titel 5 | 14.09.2007 | 01.01.2008 | geändert | - |
 | Art. 35 | 14.09.2007 | 01.10.2008 | totalrevidiert | BO/Abl. 23/2008, 40/2008 |
 | Art. 35<sup>bis</sup> | 14.09.2007 | 01.10.2008 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | Art. 35<sup>ter</sup> | 14.09.2007 | 01.10.2008 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | Art. 38 Abs. 4 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
+| Art. 39 | 23.11.2018 | 01.07.2020 | Titel geändert | RO/AGS 2020-107 |
+| Art. 39<sup>bis</sup> | 23.11.2018 | 01.07.2020 | eingefügt | RO/AGS 2020-107 |
 | Art. 40 Abs. 3 | 14.09.2007 | 01.10.2008 | eingefügt | BO/Abl. 23/2008, 40/2008 |
 | Art. 41 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |
 | Art. 42 Abs. 1 | 14.09.2007 | 01.10.2008 | geändert | BO/Abl. 23/2008, 40/2008 |

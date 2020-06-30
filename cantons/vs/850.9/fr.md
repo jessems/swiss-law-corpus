@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.9"
 title: "Interkantonale Vereinbarung für soziale Einrichtungen"
 lang: "fr"
-version: "2008-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.9/versions/1552/show_as_json"
+version: "2020-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.9/versions/2751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18750"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Convention intercantonale relative aux institutions sociales[^1]
 
 (CIIS)
 
-du 13.12.2002 (état 01.10.2008)
+du 13.12.2002 (état 01.07.2020)
 
 Considérant que les institutions sociales pour enfants, adolescents et adultes avec un domicile dans un autre canton doivent leur être ouvertes,
 
@@ -43,7 +43,7 @@ adoptent la convention suivante:
 
 <sup>1</sup> La CIIS concerne les institutions des domaines suivants:
 
-- a) \* les institutions à caractère résidentiel qui, sur la base de la législation fédérale ou cantonale, accueillent des personnes jusqu'à l'âge de 20 ans révolus ou au plus jusqu'à la fin de leur première formation, pour autant qu'elles aient été admises ou placées dans une institution avant l’accession à la majorité. S’il s’agit de l’exécution de mesures au sens de la loi fédérale régissant la condition pénale des mineurs, la limite d'âge est de 22 ans révolus, quel que soit l'âge lors de l'admission;
+- a) \* les institutions à caractère résidentiel qui, sur la base de la législation fédérale ou cantonale, accueillent des personnes jusqu'à l'âge de 20 ans révolus ou au plus jusqu'à la fin de leur première formation, pour autant qu'elles aient été admises ou placées dans une institution avant l’accession à la majorité. S’il s’agit de l’exécution de mesures au sens de la loi fédérale régissant la condition pénale des mineurs, la limite d'âge est de 25 ans révolus, quel que soit l'âge lors de l'admission;
 - b) \* les institutions pour adultes handicapés ou les unités de telles institutions au sens de la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides (LIPPI) (Sont assimilées aux institutions décrites aux lettres a) à c) les unités d'institutions qui accomplissent les mêmes prestations.):
   -  les ateliers qui occupent en permanence dans leurs locaux ou dans des lieux de travail décentralisés des personnes invalides ne pouvant exercer aucune activité lucrative dans des conditions ordinaires;
   -  les homes et les autres formes de logement collectif pour personnes invalides dotées d'un encadrement;
@@ -87,6 +87,8 @@ adoptent la convention suivante:
 ###### Art. 5 \* Compétence particulière
 
 <sup>1</sup> Le séjour dans une institution selon l'article 2 alinéa 1 du domaine B lettre b n’occasionne pas de changement au niveau de la compétence actuelle en matière de garantie de prise en charge des frais.
+
+<sup>1<sup>bis</sup></sup> Si une personne établit son domicile civil en séjournant ou durant son séjour dans une institution en vertu de l’art. 2, al. 1, domaine A, le canton du dernier domicile civil dérivé des parents ou d’un parent est tenu de garantir la prise en charge des frais. \*
 
 <sup>2</sup> Le remboursement de prestations de formation scolaire spéciale en externat est garanti par le canton où l'élève séjourne.
 
@@ -215,7 +217,7 @@ adoptent la convention suivante:
 
 ###### Art. 17 Secrétariat
 
-<sup>1</sup> Le secrétariat général de la Conférence suisse des directeurs cantonaux des affaires sociales gère les affaires de la CIIS, à l'exception de celles relevant de la compétence des cantons.
+<sup>1</sup> Le secrétariat général de la Conférence suisse des directeurs cantonaux des affaires sociales gère les affaires de la CIIS, à l'exception de celles relevant de la compétence des cantons. \*
 
 <sup>2</sup> Il assume également le secrétariat de la Conférence suisse des offices de liaison CIIS de même que, en règle générale, celui des groupes spécialisés ad hoc.
 
@@ -225,7 +227,7 @@ adoptent la convention suivante:
 
 <sup>1</sup> Les frais découlant de l'application de la présente convention sont pris en charge par la CC.
 
-<sup>2</sup> Le secrétariat général de la Conférence suisse des directeurs cantonaux des affaires sociales facture ses prestations aux cantons signataires et fait l'encaissement.
+<sup>2</sup> Le secrétariat général de la Conférence suisse des directeurs cantonaux des affaires sociales facture ses prestations aux cantons signataires et fait l'encaissement. \*
 
 # 3 Compensation des coûts et garantie de prise en charge des frais
 
@@ -263,7 +265,7 @@ adoptent la convention suivante:
 
 <sup>1</sup> La compensation des coûts peut se faire aussi bien selon la méthode D (principe de la couverture du déficit) que la méthode F (principe du forfait).
 
-<sup>2</sup> S'il n'existe pas de dispositions particulières, au sens de la méthode F, entre le canton répondant et l'institution concernée, la méthode D est applicable.
+<sup>2</sup> S'il n'existe pas de dispositions particulières, au sens de la méthode F, entre le canton répondant et l'institution concernée, la méthode D est applicable. \*
 
 <sup>3</sup> Les cantons signataires encouragent le passage de la méthode D à la méthode F. Le comité de la CC encourage ce processus dans le cadre de l'article 1 alinéa 2.
 
@@ -281,7 +283,7 @@ adoptent la convention suivante:
 
 ###### Art. 25 Encaissement
 
-<sup>1</sup> L'institution du canton répondant peut adresser sa facture aux instances ou personnes débitrices mensuellement. Les factures sont à payer dans les 30 jours suivant la date de réception.
+<sup>1</sup> L'institution du canton répondant peut adresser sa facture aux instances ou personnes débitrices mensuellement. Les factures sont à payer dans les 30 jours suivant la date de réception. \*
 
 <sup>2</sup> Si les débiteurs ne s'acquittent pas de leur obligation dans le délai, l'institution envoie un rappel par écrit. Un intérêt de cinq pour cent court dix jours après la réception du rappel.
 
@@ -333,7 +335,7 @@ adoptent la convention suivante:
 
 <sup>1</sup> Le canton répondant désigne les institutions pour lesquelles il est compétent et qu’il entend soumettre à la CIIS. Il les classe selon l'article 2 alinéa 1 dans les domaines respectifs, désigne la méthode de compensation appliquée con-formément à l'article 23 et annonce ces données au secrétariat général de la CDAS.
 
-<sup>2</sup> Si une institution a des secteurs qui n’entrent pas dans le cadre de la CIIS, le canton répondant désigne expressément les secteurs qui sont soumis à la convention.
+<sup>2</sup> Si une institution a des secteurs qui n’entrent pas dans le cadre de la CIIS, le canton répondant désigne expressément les secteurs qui sont soumis à la convention. \*
 
 ###### Art. 32 Liste
 
@@ -407,11 +409,19 @@ adoptent la convention suivante:
 
 ## 6.3 Entrée en vigueur de la CIIS
 
-###### Art. 39
+###### Art. 39 Entrée en vigueur de la CIIS du 13 décembre 2002 \*
 
 <sup>1</sup> Dès que deux cantons au moins ont adhéré dans trois régions à deux domaines au moins de la convention, la CDAS constitue les organes. Le comité de la CC fixe alors la date de l'entrée en vigueur de la convention et en informe les cantons et la Principauté du Liechtenstein.
 
 <sup>2</sup> L'entrée en vigueur doit avoir lieu au plus tard douze mois après l'obtention du quorum.
+
+###### Art. 39<sup>bis</sup> \*
+
+<sup>1</sup> La révision partielle du 23 novembre 2018 est applicable à tous les placements en courset à venir dès son entrée en vigueur
+
+<sup>2</sup> Elle entre en vigueur au plus tard 12 mois après qu’au moins 18 cantons y ont adhéré.
+
+<sup>3</sup> Le comité de la CC fixe la date d’entrée en vigueur.
 
 ## 6.4 Abrogation de la CIIS
 
@@ -604,6 +614,17 @@ RCV BO/Abl. 10/2005, 26/2005
 | 14.09.2007 | 01.10.2008 | Art. 42 al. 2 | introduit | BO/Abl. 23/2008, 40/2008 |
 | 14.09.2007 | 01.10.2008 | Art. A1-3 | introduit | BO/Abl. 23/2008, 40/2008 |
 | 14.09.2007 | 01.10.2008 | Art. A3-1 | révisé totalement | BO/Abl. 23/2008, 40/2008 |
+| 23.11.2018 | 01.07.2020 | Art. 2 al. 1, a) | modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 5 al. 1<sup>bis</sup> | introduit | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 17 al. 1 | modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 18 al. 2 | modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 23 al. 2 | modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 25 al. 1 | modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 26 al. 1 | modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 27 al. 1 | modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 31 al. 2 | modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 39 | titre modifié | RO/AGS 2020-107 |
+| 23.11.2018 | 01.07.2020 | Art. 39<sup>bis</sup> | introduit | RO/AGS 2020-107 |
 
 # Tableau des modifications par disposition
 
@@ -612,6 +633,7 @@ RCV BO/Abl. 10/2005, 26/2005
 | Acte législatif | 13.12.2002 | 01.01.2006 | première version | BO/Abl. 10/2005, 26/2005 |
 | Préambule | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 2 al. 1, a) | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
+| Art. 2 al. 1, a) | 23.11.2018 | 01.07.2020 | modifié | RO/AGS 2020-107 |
 | Art. 2 al. 1, b) | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 2 al. 1, d) | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 3 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
@@ -619,30 +641,40 @@ RCV BO/Abl. 10/2005, 26/2005
 | Art. 3 al. 3 | 14.09.2007 | 01.10.2008 | introduit | BO/Abl. 23/2008, 40/2008 |
 | Art. 3 al. 4 | 14.09.2007 | 01.10.2008 | introduit | BO/Abl. 23/2008, 40/2008 |
 | Art. 5 | 14.09.2007 | 01.10.2008 | révisé totalement | BO/Abl. 23/2008, 40/2008 |
+| Art. 5 al. 1<sup>bis</sup> | 23.11.2018 | 01.07.2020 | introduit | RO/AGS 2020-107 |
 | Art. 6 al. 3, b) | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 6 al. 3, c) | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 11 al. 1, b) | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 11 al. 1, e) | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
+| Art. 17 al. 1 | 23.11.2018 | 01.07.2020 | modifié | RO/AGS 2020-107 |
 | Art. 17 al. 3 | 14.09.2007 | 01.10.2008 | abrogé | BO/Abl. 23/2008, 40/2008 |
+| Art. 18 al. 2 | 23.11.2018 | 01.07.2020 | modifié | RO/AGS 2020-107 |
 | Art. 19 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 20 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 20 al. 2 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
+| Art. 23 al. 2 | 23.11.2018 | 01.07.2020 | modifié | RO/AGS 2020-107 |
 | Art. 24 al. 1<sup>bis</sup> | 14.09.2007 | 01.10.2008 | introduit | BO/Abl. 23/2008, 40/2008 |
 | Art. 24 al. 1<sup>ter</sup> | 14.09.2007 | 01.10.2008 | introduit | BO/Abl. 23/2008, 40/2008 |
 | Art. 24 al. 1<sup>quater</sup> | 14.09.2007 | 01.10.2008 | introduit | BO/Abl. 23/2008, 40/2008 |
 | Art. 24 al. 2 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
+| Art. 25 al. 1 | 23.11.2018 | 01.07.2020 | modifié | RO/AGS 2020-107 |
 | Art. 26 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
+| Art. 26 al. 1 | 23.11.2018 | 01.07.2020 | modifié | RO/AGS 2020-107 |
 | Art. 27 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
+| Art. 27 al. 1 | 23.11.2018 | 01.07.2020 | modifié | RO/AGS 2020-107 |
 | Art. 27 al. 2 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 27 al. 3 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 28 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 28 al. 2 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 29 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
+| Art. 31 al. 2 | 23.11.2018 | 01.07.2020 | modifié | RO/AGS 2020-107 |
 | Titre 5 | 14.09.2007 | 01.01.2008 | modifié | - |
 | Art. 35 | 14.09.2007 | 01.10.2008 | révisé totalement | BO/Abl. 23/2008, 40/2008 |
 | Art. 35<sup>bis</sup> | 14.09.2007 | 01.10.2008 | introduit | BO/Abl. 23/2008, 40/2008 |
 | Art. 35<sup>ter</sup> | 14.09.2007 | 01.10.2008 | introduit | BO/Abl. 23/2008, 40/2008 |
 | Art. 38 al. 4 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
+| Art. 39 | 23.11.2018 | 01.07.2020 | titre modifié | RO/AGS 2020-107 |
+| Art. 39<sup>bis</sup> | 23.11.2018 | 01.07.2020 | introduit | RO/AGS 2020-107 |
 | Art. 40 al. 3 | 14.09.2007 | 01.10.2008 | introduit | BO/Abl. 23/2008, 40/2008 |
 | Art. 41 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
 | Art. 42 al. 1 | 14.09.2007 | 01.10.2008 | modifié | BO/Abl. 23/2008, 40/2008 |
