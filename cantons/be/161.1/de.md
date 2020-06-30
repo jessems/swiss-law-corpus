@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/124054/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/188842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft
 (GSOG)
-vom 11.06.2009 (Stand 01.06.2013)
+vom 11.06.2009 (Stand 01.07.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -438,7 +438,8 @@ c
 die kantonale Volkswirtschaftskommission für die Wahl der Fachrichterinnen und Fachrichter des Handelsgerichts,
 d
 die kantonalen Verbände der Versicherer und der Leistungserbringer für
-die Wahl der Fachrichterinnen und Fachrichter des Schiedsgerichts in Sozialversicherungsstreitigkeiten.
+die Wahl der Fachrichterinnen und Fachrichter des Schiedsgerichts in
+Sozialversicherungsstreitigkeiten.
 4
 Die weiteren Einzelheiten regelt die Justizkommission durch Reglement.
 Art. 22
@@ -1196,9 +1197,9 @@ c
 gegen Nichteintretensverfügungen oder -entscheide,
 d
 gegen Abschreibungsverfügungen oder -entscheide,
-e
-nach Artikel 12 Absatz 2 des Einführungsgesetzes vom 20. Januar 2009
-zum Ausländer- und zum Asylgesetz (EG AuG und AsylG) 2).
+e * nach Artikel 31 Absatz 2 des Einführungsgesetzes vom 9. Dezember 2019
+zum Ausländer- und Integrationsgesetz sowie zum Asylgesetz (EG AIG
+und AsylG)2).
 3
 Sie genehmigen, soweit erforderlich, Vergleiche.
 4
@@ -1639,8 +1640,8 @@ oder den Ressourcenverantwortlichen.
 Art. 83
 1
 Das Obergericht bezeichnet aus dem Kreis der Gerichtspräsidentinnen und
-Gerichtspräsidenten der Regionalgerichte Berner Jura-Seeland, Emmental-Oberaargau sowie Oberland regionale Zwangsmassnahmenrichterinnen
-und Zwangsmassnahmenrichter sowie deren Stellvertretung.
+Gerichtspräsidenten der Regionalgerichte Berner Jura-Seeland, EmmentalOberaargau sowie Oberland regionale Zwangsmassnahmenrichterinnen und
+Zwangsmassnahmenrichter sowie deren Stellvertretung.
 2
 
 Die regionalen Zwangsmassnahmenrichterinnen und Zwangsmassnahmenrichter behandeln die bei den jeweiligen regionalen Staatsanwaltschaften anfallenden Haftsachen und treffen weitere ihnen gesetzlich zugewiesene Entscheide.
@@ -1904,7 +1905,7 @@ Folgende Erlasse werden geändert:
 
 Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)1)
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz; OrG)2)
+und der Verwaltung (Organisationsgesetz; OrG) 2)
 Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
 BSG 152.01
 
@@ -1920,7 +1921,7 @@ Gesetz vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungssta
 Personalgesetz vom 16. September 2004 (PG)3)
 Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 4)
 Gemeindegesetz vom 16. März 1998 (GG)5)
-Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG)6)
+Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG) 6)
 Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
 (SMVG)7)
 Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)8)
@@ -2308,6 +2309,7 @@ Beschluss
 20.11.2012
 20.11.2012
 20.11.2012
+09.12.2019
 
 161.1
 Inkrafttreten
@@ -2334,6 +2336,7 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.07.2020
 
 Element
 Art. 38 Abs. 2, h
@@ -2359,6 +2362,7 @@ Art. 83 Abs. 3
 Art. 85 Abs. 1
 Art. 86 Abs. 2
 Art. 88 Abs. 3
+Art. 57 Abs. 2, e
 
 Änderung
 geändert
@@ -2379,6 +2383,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2409,6 +2414,7 @@ BAG-Fundstelle
 13-23
 13-23
 13-23
+20-055
 
 161.1
 
@@ -2583,8 +2589,8 @@ geändert
 geändert
 geändert
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -2650,6 +2656,7 @@ Art. 51 Abs. 2, g
 Art. 52 Abs. 2, a
 Art. 52 Abs. 2, i
 Art. 57 Abs. 2, b
+Art. 57 Abs. 2, e
 Art. 60 Abs. 2
 Art. 62 Abs. 2
 Art. 64 Abs. 2
@@ -2700,6 +2707,7 @@ eingefügt
 20.11.2012
 20.11.2012
 20.11.2012
+09.12.2019
 20.11.2012
 20.11.2012
 20.11.2012
@@ -2717,6 +2725,7 @@ eingefügt
 01.06.2013
 01.06.2013
 01.06.2013
+01.07.2020
 01.06.2013
 01.06.2013
 01.06.2013
@@ -2729,6 +2738,7 @@ eingefügt
 01.06.2013
 
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2751,6 +2761,7 @@ geändert
 13-23
 13-23
 13-23
+20-055
 13-23
 13-23
 13-23
