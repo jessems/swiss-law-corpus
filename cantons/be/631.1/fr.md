@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183080/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/202039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la péréquation financière et la compensation des charges (LPFC)
-du 27.11.2000 (état au 01.03.2020)
+du 27.11.2000 (état au 01.07.2020)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 113, 3e alinéa de la Constitution cantonale1),
@@ -100,21 +100,34 @@ Art. 8
 Rendement fiscal harmonisé
 1
 Le rendement fiscal harmonisé est la somme du rendement fiscal ordinaire
-harmonisé et du rendement de la taxe immobilière harmonisé de la commune.
+harmonisé des personnes physiques et des personnes morales, du rendement
+de la taxe immobilière harmonisé de la commune et de la compensation financière en faveur de la commune conformément à l'article 2a de la loi du 21 mai
+2000 sur les impôts (LI)1). *
 2
 
-Le rendement fiscal ordinaire harmonisé est obtenu en divisant le rendement
-global des impôts communaux ordinaires par la quotité d’impôt de la commune,
-puis en multipliant le résultat par le facteur d’harmonisation. L’article 14 est réservé. *
-3
+Le rendement fiscal ordinaire harmonisé des personnes physiques est obtenu
+en divisant le rendement global des impôts communaux ordinaires par la quotité d’impôt de la commune pour les personnes physiques, puis en multipliant le
+résultat par le facteur d’harmonisation pour les personnes physiques. L’article
+14 est réservé. *
+1)
 
-Le facteur d’harmonisation est fixé par le Conseil-exécutif sur la base de la
-moyenne pondérée des quotités d’impôts de toutes les communes. *
+RSB 661.11
 
 3
 
 631.1
 
+2a
+
+Le rendement fiscal ordinaire harmonisé des personnes morales est obtenu
+en divisant le rendement global des impôts communaux ordinaires par la quotité d’impôt de la commune pour les impôts sur le bénéfice et sur le capital des
+personnes morales, puis en multipliant le résultat par le facteur d’harmonisation
+pour les personnes morales. *
+3
+
+Les facteurs d’harmonisation visés aux alinéas 2 et 2a sont fixés par voie
+d'ordonnance par le Conseil-exécutif, sur la base de la moyenne pondérée des
+quotités d’impôts de toutes les communes. *
 4
 
 Le rendement de la taxe immobilière harmonisé est obtenu en multipliant la
@@ -148,6 +161,10 @@ déterminant pour l'exécution. *
 
 La réduction des disparités est calculée conformément à la formule A indiquée en annexe.
 
+631.1
+
+4
+
 2.3 Dotation minimale
 Art. 11
 1
@@ -160,21 +177,9 @@ Ont droit à une dotation minimale les communes dont l'IRH, après réduction
 des disparités, est inférieur à un montant minimal donné. Le Conseil-exécutif
 fixe ce montant minimal de l'IRH déterminant pour l'exécution dans une fourchette allant de 75 à 90. La dotation minimale compense la différence entre
 l'IRH d'une commune par rapport au montant minimal.
-
-631.1
-3
+3–5
 
 …*
-
-4
-
-…*
-
-5
-
-…*
-
-4
 
 6
 
@@ -207,6 +212,10 @@ charges géo-topographiques sont excessives (art. 18);
 versement de prestations complémentaires aux communes supportant
 des charges socio-démographiques (art. 21a).
 
+5
+
+631.1
+
 3.2 Communes remplissant des fonctions de centre urbain
 Art. 13
 Charges de centre urbain
@@ -219,11 +228,6 @@ loi.
 Le Conseil-exécutif enregistre périodiquement les charges de centre urbain
 des communes remplissant des fonctions de centre urbain. Il tient compte à cet
 égard des profits de centre urbain, des avantages liés au statut de communesiège et des possibilités d'autofinancement.
-
-5
-
-631.1
-
 3
 
 Le Conseil-exécutif fixe en qualité de dernière instance cantonale la part des
@@ -259,8 +263,11 @@ Financement de l'indemnité forfaitaire
 1
 L’indemnité forfaitaire versée aux communes de Berne, Bienne et Thoune est
 financée par le canton.
+
+631.1
 Art. 17 *
 
+6
 …
 
 3.3 Communes supportant des charges géo-topographiques
@@ -269,11 +276,6 @@ Art. 18 *
 Conditions
 1
 Les communes qui supportent des charges excessives en raison de leur situation géo-topographique reçoivent chaque année une prestation complémentaire.
-
-631.1
-
-6
-
 2
 
 Le Conseil-exécutif définit par voie d’ordonnance les critères déterminants
@@ -310,6 +312,11 @@ prestations complémentaires.
 Art. 21b * Principes du financement
 1
 La prestation complémentaire est financée par le canton.
+
+7
+
+631.1
+
 2
 
 Le Conseil-exécutif détermine, dans le cadre du budget, le montant annuel
@@ -322,10 +329,6 @@ Il n’existe pas de droit à une prestation complémentaire d’un montant dét
 4
 
 La prestation complémentaire est versée libre d’affectation.
-
-7
-
-631.1
 
 4 Compensation des charges
 Art. 22 *
@@ -356,6 +359,16 @@ du corps enseignant (LSE)1) et à l’article 14e, alinéa 1 de la loi du 19 mar
 1992 sur l’école obligatoire (LEO) 2) sont financés à hauteur de 30 pour cent par
 l’ensemble des communes et de 70 pour cent par le canton. Ils sont établis et
 décomptés chaque année scolaire. *
+1)
+2)
+
+RSB 430.250
+RSB 432.210
+
+631.1
+
+8
+
 2
 
 La part des coûts au sens de l’alinéa 1 imputable à chaque commune est calculée selon la formule F indiquée en annexe.
@@ -367,16 +380,6 @@ au sens de l’alinéa 2. L’article 24a est réservé.
 
 Il finance en outre une part de 20 pour cent des coûts au sens de l’alinéa 1,
 qui est échelonnée en fonction du nombre d’élèves ainsi que des charges géotopographiques et socio-démographiques des communes. Cette part est versée à la commune de domicile.
-1)
-2)
-
-RSB 430.250
-RSB 432.210
-
-631.1
-
-8
-
 5
 
 Le Conseil-exécutif définit par voie d’ordonnance les critères déterminants
@@ -417,6 +420,11 @@ Si un ou une enfant fréquente un établissement de la scolarité obligatoire qu
 n’est pas située dans la commune où il ou elle a son domicile civil, la commune
 de domicile doit verser à la commune où se trouve l’école une participation aux
 frais de traitement ainsi qu’une contribution aux coûts d’exploitation et d’infrastructure scolaires. *
+
+9
+
+631.1
+
 2
 
 La participation aux frais de traitement correspond à 50 pour cent de la part
@@ -430,10 +438,6 @@ ces coûts périodiquement.
 4
 
 Les communes concernées peuvent adopter une réglementation différente.
-
-9
-
-631.1
 
 Art. 24c * 4 Première année de la formation gymnasiale *
 1
@@ -470,6 +474,11 @@ Art. 24d *
 Pour les enfants qui ont leur domicile civil en dehors du canton, le canton
 prend en charge la participation aux frais de traitement conformément à l’article
 24b, alinéa 2.
+
+631.1
+
+10
+
 2
 
 Il verse en outre à la commune où se trouve l’école, à titre de contribution aux
@@ -477,15 +486,6 @@ coûts d’exploitation et d’infrastructure de l’école, 30 pour cent de la 
 aux écolages perçue. Si aucune contribution aux écolages n’est perçue, la
 contribution en question correspond à 30 pour cent du tarif fixé par la Convention scolaire régionale du 23 novembre 2007 concernant l’accueil réciproque
 d’élèves et le versement de contributions (CSR 2009)1).
-
-1)
-
-RSB 439.14
-
-631.1
-
-10
-
 Art. 24e * 5.2 Elèves bernois
 1
 Lorsque le canton doit verser une contribution aux écolages supérieure à
@@ -511,7 +511,8 @@ La part des coûts visée à l’article 24, alinéa 4 n’est pas versée à la
 de domicile concernée.
 4
 
-Le canton peut verser une contribution aux coûts d’exploitation et d’infrastructure scolaires générés par les classes de préparation au retour.
+…*
+
 Art. 25
 Aide sociale *
 1
@@ -524,11 +525,10 @@ La part de chaque commune est déterminée en fonction de la population résidan
 3
 
 Les parts des communes sont calculées conformément à la formule G indiquée en annexe.
-Art. 26 *
+Art. 26–27 *
+1)
 
-…
-
-Art. 27 *
+RSB 439.14
 
 …
 
@@ -628,18 +628,14 @@ Le canton et les communes développent ensemble les principes et instruments dé
 2
 
 Le Conseil-exécutif procède à l'audition des groupements d'intérêts des communes avant de prendre des décisions concernant
-a
-b
-c*
-d*
-e*
-
 le taux applicable à la réduction des disparités (art. 10, 3 e al.),
 le montant minimal de l'IRH déterminant pour la dotation minimale (art. 11,
 2e al.),
+c–d *
 …
-…
-l’adaptation de la somme déterminante pour les transferts des charges résultant d’une nouvelle répartition des tâches (art. 29b, al. 4),
+e * l’adaptation de la somme déterminante pour les transferts des charges résultant d’une nouvelle répartition des tâches (art. 29b, al. 4),
+a
+b
 
 13
 
@@ -1139,7 +1135,7 @@ RSB 841.21
 22
 
 14. Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPCC)14):
-15. Loi du 12 février 1990 sur l'encouragement du tourisme (LET)2):
+15. Loi du 12 février 1990 sur l'encouragement du tourisme (LET)7):
 Art. 54
 Abrogation de textes législatifs
 1
@@ -1175,7 +1171,7 @@ selon l’ancien droit pour l’année écoulée.
 
 14)
 
-2)
+7)
 
 Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale sur les prestations complé mentaires à l'AVS et à l'AI (LiLPC); RSB 841.31
 Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
@@ -1554,7 +1550,7 @@ Décision
 10.06.2014
 10.06.2014
 10.06.2014
-29.01.2020
+09.12.2019
 
 631.1
 Entrée en vigueur
@@ -1589,8 +1585,8 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
-01.08.2012
 01.01.2012
+01.08.2012
 01.08.2013
 01.08.2013
 01.01.2013
@@ -1601,7 +1597,7 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
-01.03.2020
+01.07.2020
 
 Elément
 
@@ -1652,7 +1648,7 @@ Art. 24c al. 1
 Art. 24c al. 2
 Art. 24c al. 3
 Art. 24c al. 4
-Art. 24a al. 1
+Art. 24f al. 4
 
 introduit
 modifié
@@ -1697,7 +1693,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
+abrogé
 
 11-105
 11-105
@@ -1742,15 +1738,25 @@ modifié
 15-12
 15-12
 15-12
-20-015
+20-055
 
 631.1
 Décision
 29.01.2020
+29.01.2020
+09.03.2020
+09.03.2020
+09.03.2020
+09.03.2020
 
 28
 Entrée en vigueur
 01.03.2020
+01.03.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 
 Elément
 
@@ -1758,11 +1764,26 @@ Modification
 
 Référence ROB
 
+Art. 24a al. 1
 Art. 24a al. 5
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 2a
+Art. 8 al. 3
 
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 
 20-015
+20-015
+20-074
+20-074
+20-074
+20-074
 
 29
 
@@ -1777,7 +1798,11 @@ Texte législatif
 Art. 2 al. 1
 Art. 2 al. 1, a
 Art. 4
+Art. 8 al. 1
 Art. 8 al. 2
+Art. 8 al. 2
+Art. 8 al. 2a
+Art. 8 al. 3
 Art. 8 al. 3
 Art. 8 al. 4
 Art. 10 al. 3
@@ -1810,17 +1835,17 @@ Art. 24a al. 5
 Art. 24b
 Art. 24b al. 1
 Art. 24c
-Art. 24c
-Art. 24c al. 1
-Art. 24c al. 2
-Art. 24c al. 3
 
 27.11.2000
 01.02.2011
 01.02.2011
 01.02.2011
+09.03.2020
 01.02.2011
+09.03.2020
+09.03.2020
 01.02.2011
+09.03.2020
 01.02.2011
 01.02.2011
 01.02.2011
@@ -1852,18 +1877,18 @@ Art. 24c al. 3
 01.02.2011
 21.03.2012
 01.02.2011
-10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
 
 Entrée en vigueur
 01.10.2001
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2020
 01.01.2012
+01.01.2020
+01.01.2020
 01.01.2012
+01.01.2020
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1895,10 +1920,6 @@ Entrée en vigueur
 01.08.2012
 01.08.2013
 01.08.2012
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
 
 Modification
 
@@ -1910,6 +1931,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
 introduit
 modifié
 abrogé
@@ -1941,17 +1966,17 @@ modifié
 introduit
 modifié
 introduit
-titre modifié
-modifié
-modifié
-modifié
 
 01-48
 11-105
 11-105
 11-105
+20-074
 11-105
+20-074
+20-074
 11-105
+20-074
 11-105
 11-105
 11-105
@@ -1983,10 +2008,6 @@ modifié
 11-105
 12-61
 11-105
-15-12
-15-12
-15-12
-15-12
 
 631.1
 
@@ -1996,10 +2017,15 @@ Elément
 
 Décision
 
+Art. 24c
+Art. 24c al. 1
+Art. 24c al. 2
+Art. 24c al. 3
 Art. 24c al. 4
 Art. 24d
 Art. 24e
 Art. 24f
+Art. 24f al. 4
 Art. 25
 Art. 25 al. 1
 Art. 26
@@ -2035,16 +2061,16 @@ Art. 52 al. 1, l
 Titre T1
 Art. T1-1
 Titre T2
-Art. T2-1
-Titre T3
-Art. T3-1
-Annexe 1
-Annexe 1
 
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 10.06.2014
 01.02.2011
 01.02.2011
 01.02.2011
+09.12.2019
 25.06.2003
 25.06.2003
 28.11.2006
@@ -2080,17 +2106,17 @@ Annexe 1
 28.11.2006
 28.11.2006
 28.11.2006
-28.11.2006
-01.02.2011
-01.02.2011
-28.11.2006
-01.02.2011
 
 Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2017
 01.08.2012
 01.08.2012
 01.08.2012
+01.07.2020
 01.07.2004
 01.07.2004
 01.01.2008
@@ -2126,20 +2152,20 @@ Entrée en vigueur
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2008
-01.08.2012
 
 Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
 introduit
+abrogé
 titre modifié
 modifié
 abrogé
@@ -2175,16 +2201,16 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-Contenu modifié
-Contenu modifié
 
+15-12
+15-12
+15-12
+15-12
 15-12
 11-105
 11-105
 11-105
+20-055
 04-25
 04-25
 07-84
@@ -2220,11 +2246,6 @@ Contenu modifié
 07-84
 07-84
 07-85
-07-85
-11-105
-11-105
-07-85
-11-105
 
 31
 
@@ -2234,19 +2255,44 @@ Elément
 
 Décision
 
+Art. T2-1
+Titre T3
+Art. T3-1
+Annexe 1
+Annexe 1
 Annexe 1
 
+28.11.2006
+01.02.2011
+01.02.2011
+28.11.2006
+01.02.2011
 01.02.2011
 
 Entrée en vigueur
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2008
+01.08.2012
 01.01.2012
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+Contenu modifié
+Contenu modifié
 Contenu modifié
 
+07-85
+11-105
+11-105
+07-85
+11-105
 11-105
 
 1
