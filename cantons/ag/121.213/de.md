@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.213"
 title: "Verordnung über das Kantons- und das Gemeindebürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.213/versions/2518/show_as_json"
+version: "2020-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/121.213/versions/2837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1726"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Kantons- und das Gemeindebürgerrecht
 
 (KBüV)
 
-Vom 16.12.2015 (Stand 01.01.2018)
+Vom 16.12.2015 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -44,6 +44,10 @@ beschliesst:
 ###### § 3 Staatsbürgerliche Kenntnisse \*
 
 <sup>1</sup> Zur Prüfung der staatsbürgerlichen Kenntnisse verwenden die Gemeinden ausschliesslich den Test des DVI. \*
+
+<sup>1<sup>bis</sup></sup> Der Test der staatsbürgerlichen Kenntnisse umfasst 45 Fragen. \*
+
+<sup>1<sup>ter</sup></sup> Der Test der staatsbürgerlichen Kenntnisse kann im Falle des Nichtbestehens frühestens zwei Monate nach der letzten Teilnahme wiederholt werden. \*
 
 <sup>2</sup> Dieser Test ist bei gesuchstellenden Personen ab vollendetem 16. Lebensjahr durchzuführen. Massgebend ist der Zeitpunkt der Gesuchseinreichung. \*
 
@@ -104,7 +108,9 @@ beschliesst:
 - e) bei Lernenden: Bestätigung des Lehrbetriebs,
 - f) bei Studierenden: Immatrikulationsbestätigung,
 - g) \* bei Schülerinnen und Schülern: Bestätigung der aktuellen Schule,
-- h) \* Kopie des Sprachdiploms oder Nachweis eines mindestens 5 Jahre dauernden Besuchs der obligatorischen Schule in Deutsch oder einer Ausbildung auf Sekundarstufe II oder Tertiärstufe in Deutsch, sofern die Muttersprache nicht Deutsch ist.
+- h) \* Kopie des Sprachdiploms oder Nachweis eines mindestens 5 Jahre dauernden Besuchs der obligatorischen Schule in Deutsch oder einer Ausbildung auf Sekundarstufe II oder Tertiärstufe in Deutsch, sofern die Muttersprache nicht Deutsch ist,
+- i) \* Bestätigung des bestandenen Tests der staatsbürgerlichen Kenntnisse,
+- j) \* Bestätigung betreffend Bezug von Sozialhilfe.
 
 <sup>2</sup> Bei Bedarf können die für die Erhebungen zuständigen kommunalen und kantonalen Stellen bei der gesuchstellenden Person oder bei Drittpersonen weitere relevante Unterlagen verlangen.
 
@@ -170,6 +176,10 @@ beschliesst:
 ###### § 17 Vergütungen
 
 <sup>1</sup> Bei Gesuchen um erleichterte Einbürgerung und Wiedereinbürgerung entrichtet der Kanton der aktuellen Wohnsitzgemeinde, die den Erhebungsbericht erstellt hat, drei Viertel der durch den Bund zugunsten des Kantons erhobenen Gebühren.
+
+###### § 17a \* Gebühr für den Test der staatsbürgerlichen Kenntnisse
+
+<sup>1</sup> Die Gebühr für die Teilnahme am Test der staatsbürgerlichen Kenntnisse beträgt Fr. 50.–.
 
 # 2. Elektronisches Dokumentenmanagement- und Informationssystem
 
@@ -337,6 +347,12 @@ Grünenfelder
 | 27.09.2017 | 01.01.2018 | § 30 Abs. 2 | aufgehoben | 2017/9-14 |
 | 27.09.2017 | 01.01.2018 | § 30 Abs. 3 | aufgehoben | 2017/9-14 |
 | 27.09.2017 | 01.01.2018 | § 30a | eingefügt | 2017/9-14 |
+| 26.02.2020 | 01.07.2020 | § 3 Abs. 1<sup>bis</sup> | eingefügt | 2020/5-07 |
+| 26.02.2020 | 01.07.2020 | § 3 Abs. 1<sup>ter</sup> | eingefügt | 2020/5-07 |
+| 26.02.2020 | 01.07.2020 | § 9 Abs. 1, lit. h) | geändert | 2020/5-07 |
+| 26.02.2020 | 01.07.2020 | § 9 Abs. 1, lit. i) | eingefügt | 2020/5-07 |
+| 26.02.2020 | 01.07.2020 | § 9 Abs. 1, lit. j) | eingefügt | 2020/5-07 |
+| 26.02.2020 | 01.07.2020 | § 17a | eingefügt | 2020/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -347,13 +363,19 @@ Grünenfelder
 | § 2 Abs. 1, lit. b) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
 | § 3 | 27.09.2017 | 01.01.2018 | Titel geändert | 2017/9-14 |
 | § 3 Abs. 1 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 3 Abs. 1<sup>bis</sup> | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
+| § 3 Abs. 1<sup>ter</sup> | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
 | § 3 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
 | § 3 Abs. 3 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
 | § 9 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
 | § 9 Abs. 1, lit. h) | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
+| § 9 Abs. 1, lit. h) | 26.02.2020 | 01.07.2020 | geändert | 2020/5-07 |
+| § 9 Abs. 1, lit. i) | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
+| § 9 Abs. 1, lit. j) | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
 | § 12 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
 | § 15 Abs. 1, lit. g) | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
 | § 15 Abs. 2 | 27.09.2017 | 01.01.2018 | geändert | 2017/9-14 |
+| § 17a | 26.02.2020 | 01.07.2020 | eingefügt | 2020/5-07 |
 | § 30 Abs. 2 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
 | § 30 Abs. 3 | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-14 |
 | § 30a | 27.09.2017 | 01.01.2018 | eingefügt | 2017/9-14 |
