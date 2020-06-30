@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2585/show_as_json"
+version: "2020-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2677/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.01.2019)
+Vom 23.10.1984 (Stand 01.07.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -177,7 +177,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 - c. Kommunikation;
 - d. Rechtsetzung;
 - e. \* …
-- f. \* Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde (KESB) / Schuldbetreibung und Konkurs (SchKG);
+- f. \* Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden (KESB) / Administrative Aufsicht Schuldbetreibung und Konkurs (SchK);
 - g. \* Swisslos-Fonds.
 
 ###### § 6b \* Generalsekretariat, selbständige Aufgabenerledigung
@@ -190,7 +190,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
   -  Verfügungen betreffend Staatshaftung;
   -  Verfügungen betreffend Ausweisschriften für Schweizer Bürgerinnen und Bürger;
   -  Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland, Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung;
-- c. Administrative Aufsicht Kindes- und Erwachsenenschutzbehörde (KESB) / Schuldbetreibung und Konkurs (SchKG):
+- c. \* Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden (KESB):
   -  Verfügungen betreffend Aufsicht.
 
 ###### § 6c \* Amt für Justizvollzug
@@ -204,11 +204,12 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
   -  Sozialdienst Gefängnisse;
   -  Beratungsstelle bei Wegweisung;
 - c. Gefängnisse;
-- d. Opferhilfe und häusliche Gewalt:
-  -  Opferhilfe;
-  -  Interventionsstelle gegen häusliche Gewalt;
+- d. \* Opferhilfe:
+  -  …
+  -  …
+- d<sup>bis</sup>. \* Interventionsstelle gegen häusliche Gewalt;
 - e. Vollzugsbehörde Zivil- und Verwaltungsrecht;
-- f. Bedrohungsmanagement.
+- f. \* …
 
 ###### § 6d \* Amt für Justizvollzug, selbständige Aufgabenerledigung
 
@@ -454,7 +455,8 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 
 - a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^13];
 - b. die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen, deren Organisationsgrad jener einer blossen Bande deutlich übersteigt und nicht gleichzeitig der Wirtschaftskriminalität zugeordnet werden können;
-- c. Verfahren, in denen eine verdeckte Ermittlung angeordnet wird.
+- c. \* Verfahren, in denen eine verdeckte Ermittlung angeordnet wird;
+- d. \* die Verfolgung von Cyber-Kriminalität aus der gesamten Straf- und Nebengesetzgebung gemäss Weisung der Ersten Staatsanwältin oder des Ersten Staatsanwalts.
 
 <sup>3</sup> Die Hauptabteilung Wirtschaftskriminalität ist zuständig für die Verfolgung von Verbrechen und Vergehen, die auf dem Gebiet des kaufmännischen Verkehrs begangen worden sind, und
 
@@ -731,6 +733,15 @@ GS 28.710
 | 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. a. | geändert | GS 2018.079 |
 | 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. b. | geändert | GS 2018.079 |
 | 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. c. | eingefügt | GS 2018.079 |
+| 09.06.2020 | 01.07.2020 | § 6a Abs. 1, Bst. f. | geändert | GS 2020.052 |
+| 09.06.2020 | 01.07.2020 | § 6b Abs. 1, Bst. c. | geändert | GS 2020.052 |
+| 09.06.2020 | 01.07.2020 | § 6c Abs. 1, Bst. d. | geändert | GS 2020.052 |
+| 09.06.2020 | 01.07.2020 | § 6c Abs. 1, Bst. d., 1. | aufgehoben | GS 2020.052 |
+| 09.06.2020 | 01.07.2020 | § 6c Abs. 1, Bst. d., 2. | aufgehoben | GS 2020.052 |
+| 09.06.2020 | 01.07.2020 | § 6c Abs. 1, Bst. d<sup>bis</sup>. | eingefügt | GS 2020.052 |
+| 09.06.2020 | 01.07.2020 | § 6c Abs. 1, Bst. f. | aufgehoben | GS 2020.052 |
+| 09.06.2020 | 01.07.2020 | § 19g Abs. 2, Bst. c. | geändert | GS 2020.052 |
+| 09.06.2020 | 01.07.2020 | § 19g Abs. 2, Bst. d. | eingefügt | GS 2020.052 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -836,13 +847,20 @@ GS 28.710
 | § 6a Abs. 1, Bst. b., 7. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 6a Abs. 1, Bst. e. | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
 | § 6a Abs. 1, Bst. f. | 20.03.2018 | 01.01.2019 | geändert | GS 2018.024 |
+| § 6a Abs. 1, Bst. f. | 09.06.2020 | 01.07.2020 | geändert | GS 2020.052 |
 | § 6a Abs. 1, Bst. g. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 6b | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 6b Abs. 1, Bst. a. | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
 | § 6b Abs. 1, Bst. b., 2. | 20.03.2018 | 01.01.2019 | geändert | GS 2018.024 |
 | § 6b Abs. 1, Bst. b., 3. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 6b Abs. 1, Bst. b., 4. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6b Abs. 1, Bst. c. | 09.06.2020 | 01.07.2020 | geändert | GS 2020.052 |
 | § 6c | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6c Abs. 1, Bst. d. | 09.06.2020 | 01.07.2020 | geändert | GS 2020.052 |
+| § 6c Abs. 1, Bst. d., 1. | 09.06.2020 | 01.07.2020 | aufgehoben | GS 2020.052 |
+| § 6c Abs. 1, Bst. d., 2. | 09.06.2020 | 01.07.2020 | aufgehoben | GS 2020.052 |
+| § 6c Abs. 1, Bst. d<sup>bis</sup>. | 09.06.2020 | 01.07.2020 | eingefügt | GS 2020.052 |
+| § 6c Abs. 1, Bst. f. | 09.06.2020 | 01.07.2020 | aufgehoben | GS 2020.052 |
 | § 6d | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 7 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
 | § 8 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
@@ -966,6 +984,8 @@ GS 28.710
 | § 19d | 25.06.2013 | 01.07.2014 | totalrevidiert | GS 38.202 |
 | § 19e | 04.06.2013 | 01.07.2013 | eingefügt | GS 38.138 |
 | § 19g | 25.06.2013 | 01.07.2014 | totalrevidiert | GS 38.202 |
+| § 19g Abs. 2, Bst. c. | 09.06.2020 | 01.07.2020 | geändert | GS 2020.052 |
+| § 19g Abs. 2, Bst. d. | 09.06.2020 | 01.07.2020 | eingefügt | GS 2020.052 |
 | § 19h | 25.06.2013 | 01.07.2014 | totalrevidiert | GS 38.202 |
 | § 19i | 04.06.2013 | 01.07.2013 | eingefügt | GS 38.138 |
 | § 19i | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.079 |
