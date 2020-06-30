@@ -3,550 +3,347 @@ jurisdiction: "BS"
 number: "911.600"
 title: "Waldgesetz Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/187315/de"
+version: "2020-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/911.600/versions/4929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3030"
-format: "pdf"
+format: "lexwork"
 ---
 
 911.600
 
-Waldgesetz
-
 Waldgesetz Basel-Stadt
+
 (WaG BS)
 
-1)
+Vom 16. Februar 2000 (Stand 1. Juli 2020)
 
-Vom 16. Februar 2000 (Stand 1. Januar 2008)
 Der Grosse Rat des Kantons Basel-Stadt,
-gestützt auf das Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991 2) und die
-Verordnung über den Wald (Waldverordnung, WaV) vom 30. November 1992 3),
+
+gestützt auf das Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991[^1] und die Verordnung über den Wald (Waldverordnung, WaV) vom 30. November 1992[^2],
+
 erlässt folgendes Gesetz:
 
-A. Allgemeine Bestimmungen
-§ 1
+# A. Allgemeine Bestimmungen
 
-Zweck
+###### § 1 Zweck
 
-Dieses Gesetz soll den Wald als naturnahe Lebensgemeinschaft von Pflanzen und Tieren mit seinen
-vielfältigen Wirkungen, Aufgaben und Funktionen dauerhaft schützen und erhalten. Es soll eine nachhaltige Nutzung des Waldes gewährleisten sowie dessen Schutz- und Wohlfahrtsfunktionen sicherstellen.
-2
-Dieses Gesetz vollzieht und ergänzt die Bundesgesetzgebung über den Wald.
-1
+<sup>1</sup> Dieses Gesetz soll den Wald als naturnahe Lebensgemeinschaft von Pflanzen und Tieren mit seinen vielfältigen Wirkungen, Aufgaben und Funktionen dauerhaft schützen und erhalten. Es soll eine nachhaltige Nutzung des Waldes gewährleisten sowie dessen Schutz- und Wohlfahrtsfunktionen sicherstellen.
 
-§ 2
-1
-2
+<sup>2</sup> Dieses Gesetz vollzieht und ergänzt die Bundesgesetzgebung über den Wald.
 
-Grundsatz
+###### § 2 Grundsatz
 
-Sämtlicher Wald im Gebiet des Kantons Basel-Stadt untersteht der Waldgesetzgebung.
-Das Waldareal im Kantonsgebiet darf nicht vermindert werden.
+<sup>1</sup> Sämtlicher Wald im Gebiet des Kantons Basel-Stadt untersteht der Waldgesetzgebung.
 
-§ 3
+<sup>2</sup> Das Waldareal im Kantonsgebiet darf nicht vermindert werden.
 
-Kantonaler Waldbegriff (WaG Art. 2 Abs. 4; WaV Art. 1 Abs. 1)
+###### § 3 Kantonaler Waldbegriff (WaG Art. 2 Abs. 4; WaV Art. 1 Abs. 1)
 
-Eine mit Waldbäumen und Waldsträuchern bestockte Fläche gilt in der Regel als Wald, wenn sie eine
-Mindestbreite von 12 m, eine Mindestfläche von 500 m² und bei Einwuchsflächen ein Mindestalter
-von 20 Jahren aufweist.
-1
+<sup>1</sup> Eine mit Waldbäumen und Waldsträuchern bestockte Fläche gilt in der Regel als Wald, wenn sie eine Mindestbreite von 12 m, eine Mindestfläche von 500 m² und bei Einwuchsflächen ein Mindestalter von 20 Jahren aufweist.
 
-§ 4
+###### § 4 Rodung (WaG Art. 4–9)
 
-Rodung (WaG Art. 4–9)
+<sup>1</sup> Die Erteilung einer Rodungsbewilligung kann von einer Sicherheitsleistung abhängig gemacht werden.
 
-Die Erteilung einer Rodungsbewilligung kann von einer Sicherheitsleistung abhängig gemacht werden.
-2
-Durch die Rodungsbewilligung entstehende erhebliche Vorteile werden als Mehrwertabgabe zu 80%
-abgeschöpft. Die Abgabe tritt an Stelle des baugesetzlichen Vorteilsausgleichs und ist für Massnahmen im Interesse der Walderhaltung zu verwenden. Sie wird im Zeitpunkt der Rodungsausführung erhoben.
-3
-Die Verordnung regelt das Rodungsbewilligungsverfahren. Sie sieht ein Auflageverfahren mit Einsprachemöglichkeit vor.
-1
+<sup>2</sup> Durch die Rodungsbewilligung entstehende erhebliche Vorteile werden als Mehrwertabgabe zu 80% abgeschöpft. Die Abgabe tritt an Stelle des baugesetzlichen Vorteilsausgleichs und ist für Massnahmen im Interesse der Walderhaltung zu verwenden. Sie wird im Zeitpunkt der Rodungsausführung erhoben.
 
-§ 5
+<sup>3</sup> Die Verordnung regelt das Rodungsbewilligungsverfahren. Sie sieht ein Auflageverfahren mit Einsprachemöglichkeit vor.
 
-Abgrenzung von Wald und Bauzonen (WaG Art. 10 Abs. 2 und Art. 13)
+###### § 5 Abgrenzung von Wald und Bauzonen (WaG Art. 10 Abs. 2 und Art. 13)
 
-Der Kanton erlässt Karten über die Abgrenzung von Wald und Bauzonen (Waldgrenzenkarten). Die
-Waldgrenzenkarten legen die Waldgrenzen auf unbestimmte Zeit im Sinne von WaG Art. 13 Abs. 2
-fest.
-2
-In der Stadt überträgt der Kanton, in den Landgemeinden übertragen die Einwohnergemeinden, die
-Waldgrenzen in die Nutzungspläne.
-1
+<sup>1</sup> Der Kanton erlässt Karten über die Abgrenzung von Wald und Bauzonen (Waldgrenzenkarten). Die Waldgrenzenkarten legen die Waldgrenzen auf unbestimmte Zeit im Sinne von WaG Art. 13 Abs. 2 fest.
 
-1)
-2)
-3)
+<sup>2</sup> In der Stadt überträgt der Kanton, in den Landgemeinden übertragen die Einwohnergemeinden, die Waldgrenzen in die Nutzungspläne.
 
-§§ 14 Abs. 1, 15 und 19–23 vom Eidg. Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 9. 6. 2000.
-SR 921.0.
-SR 921.01.
+<sup>3</sup> Die Verordnung regelt das Verfahren über den Erlass der Waldgrenzenkarten. Sie sieht ein Auflageverfahren mit Einsprachemöglichkeit vor.
 
-1
+###### § 6 Waldstrassen und Maschinenwege
 
-911.600
+<sup>1</sup> Die Bewilligung zum Bau von Waldstrassen und Maschinenwegen erteilt die zuständige Behörde im Rahmen eines Baubewilligungsverfahrens mit öffentlicher Auflage.
 
-Waldgesetz
+<sup>2</sup> Das Bauprojekt muss sich auf den Waldentwicklungsplan sowie auf die übergeordnete Planung stützen.
 
-Die Verordnung regelt das Verfahren über den Erlass der Waldgrenzenkarten. Sie sieht ein Auflageverfahren mit Einsprachemöglichkeit vor.
-3
+<sup>3</sup> Die Bewilligung ist in geeigneter Weise zu publizieren.
 
-§ 6
+# B. Begehen und Befahren des Waldes
 
-Waldstrassen und Maschinenwege
+###### § 7 Grundsatz für das Begehen des Waldes
 
-Die Bewilligung zum Bau von Waldstrassen und Maschinenwegen erteilt die zuständige Behörde im
-Rahmen eines Baubewilligungsverfahrens mit öffentlicher Auflage.
-2
-Das Bauprojekt muss sich auf den Waldentwicklungsplan sowie auf die übergeordnete Planung stüt zen.
-3
-Die Bewilligung ist in geeigneter Weise zu publizieren.
-1
+<sup>1</sup> Wer Wald begeht, hat ihn gebührend zu schonen.
 
-B. Begehen und Befahren des Waldes
-§ 7
-1
+###### § 8 Zugänglichkeit (WaG Art. 14 Abs. 1)
 
-Grundsatz für das Begehen des Waldes
+<sup>1</sup> Alle Wälder sind ungeachtet der Eigentumsverhältnisse der Allgemeinheit zugänglich.
 
-Wer Wald begeht, hat ihn gebührend zu schonen.
+<sup>2</sup> Einzäunungen und andere Einrichtungen, welche die Zugänglichkeit des Waldes einschränken, sind nur aus forstlichen Gründen zulässig.
 
-§ 8
+<sup>3</sup> Aus wichtigen anderen Gründen kann die zuständige kantonale Behörde weitere Einzäunungen oder Einrichtungen, welche die Zugänglichkeit des Waldes einschränken, bewilligen.
 
-Zugänglichkeit (WaG Art. 14 Abs. 1)
+###### § 9 Veranstaltungen (WaG Art. 14 Abs. 2 lit. b)
 
-Alle Wälder sind ungeachtet der Eigentumsverhältnisse der Allgemeinheit zugänglich.
-Einzäunungen und andere Einrichtungen, welche die Zugänglichkeit des Waldes einschränken, sind
-nur aus forstlichen Gründen zulässig.
-3
-Aus wichtigen anderen Gründen kann die zuständige kantonale Behörde weitere Einzäunungen oder
-Einrichtungen, welche die Zugänglichkeit des Waldes einschränken, bewilligen.
-1
-2
+<sup>1</sup> Veranstaltungen, die ganz oder teilweise im Wald stattfinden, sind der zuständigen Behörde im Voraus zur Kenntnis zu bringen, wenn:
 
-§ 9
+- a) daran 50 und mehr Personen teilnehmen oder
+- b) Einrichtungen oder technische Anlagen, wie Zelte, Musikanlagen, Absperrungen usw. verwendet werden.
 
-Veranstaltungen (WaG Art. 14 Abs. 2 lit. b)
+<sup>2</sup> Veranstaltungen, die ganz oder teilweise im Wald stattfinden, sind bewilligungspflichtig, wenn:
 
-Veranstaltungen, die ganz oder teilweise im Wald stattfinden, sind der zuständigen Behörde im Voraus zur Kenntnis zu bringen, wenn:
-a)
-daran 50 und mehr Personen teilnehmen oder
-b) Einrichtungen oder technische Anlagen, wie Zelte, Musikanlagen, Absperrungen usw. verwendet werden.
-1
+- a) mit übermässig starken Immissionen auf Fauna und Flora zu rechnen ist oder
+- b) daran 100 und mehr Personen teilnehmen.
 
-2
+<sup>3</sup> Die Bewilligung kann verweigert werden, wenn Zeitpunkt, Ort oder Routenführung ungeeignet sind oder wenn im Gebiet zu häufig Veranstaltungen stattfinden.
 
-Veranstaltungen, die ganz oder teilweise im Wald stattfinden, sind bewilligungspflichtig, wenn:
-a)
-mit übermässig starken Immissionen auf Fauna und Flora zu rechnen ist oder
-b) daran 100 und mehr Personen teilnehmen.
+<sup>4</sup> Die Verordnung regelt das Verfahren und kann Ausnahmen von der Bewilligungspflicht vorsehen.
 
-Die Bewilligung kann verweigert werden, wenn Zeitpunkt, Ort oder Routenführung ungeeignet sind
-oder wenn im Gebiet zu häufig Veranstaltungen stattfinden.
-4
-Die Verordnung regelt das Verfahren und kann Ausnahmen von der Bewilligungspflicht vorsehen.
-3
+###### § 10 Motorfahrzeugverkehr (WaG Art. 15 Abs. 2)
 
-§ 10
+<sup>1</sup> Waldstrassen dürfen mit Motorfahrzeugen zu forstlichen und landwirtschaftlichen Zwecken sowie zum Zweck der Jagdaufsicht und der Hege befahren werden.
 
-Motorfahrzeugverkehr (WaG Art. 15 Abs. 2)
+<sup>2</sup> Mit Bewilligung der zuständigen Behörde dürfen Waldstrassen bei öffentlichen, wissenschaftlichen oder wichtigen privaten Interessen befahren werden. Vor Erteilen der Bewilligung sind die betroffenen Waldeigentümerinnen und Waldeigentümer sowie die Revierförsterin oder der Revierförster anzuhören.
 
-Waldstrassen dürfen mit Motorfahrzeugen zu forstlichen und landwirtschaftlichen Zwecken sowie
-zum Zweck der Jagdaufsicht und der Hege befahren werden.
-2
-Mit Bewilligung der zuständigen Behörde dürfen Waldstrassen bei öffentlichen, wissenschaftlichen
-oder wichtigen privaten Interessen befahren werden. Vor Erteilen der Bewilligung sind die betroffenen
-Waldeigentümerinnen und Waldeigentümer sowie die Revierförsterin oder der Revierförster anzuhören.
-3
-Maschinenwege dürfen nur zu forstlichen Zwecken mit Motorfahrzeugen befahren werden.
-1
+<sup>3</sup> Maschinenwege dürfen nur zu forstlichen Zwecken mit Motorfahrzeugen befahren werden.
 
-§ 11
+###### § 11 Radfahren und Reiten
 
-Radfahren und Reiten
+<sup>1</sup> Radfahren und Reiten ist auf den Waldstrassen und auf den dafür gekennzeichneten Wegen erlaubt, im übrigen Waldareal verboten.
 
-Radfahren und Reiten ist auf den Waldstrassen und auf den dafür gekennzeichneten Wegen erlaubt,
-im übrigen Waldareal verboten.
-2
-Die zuständige Behörde kann aus wichtigen Gründen die Erlaubnis auf einzelnen Waldstrassen
-einschränken oder örtlich begrenzt Ausnahmen vom Verbot verfügen.
-1
+<sup>2</sup> Die zuständige Behörde kann aus wichtigen Gründen die Erlaubnis auf einzelnen Waldstrassen einschränken oder örtlich begrenzt Ausnahmen vom Verbot verfügen.
 
-2
+<sup>3</sup> Vor Erlass von Verfügungen gemäss Abs. 2 ist das Einverständnis der betroffenen Waldeigentümerinnen und Waldeigentümer einzuholen sowie die Revierförsterin oder der Revierförster anzuhören.
 
-911.600
+###### § 12 Signalisation (WaG Art. 15 Abs. 3)
 
-Waldgesetz
+<sup>1</sup> Der Kanton signalisiert im Stadtgebiet, die Einwohnergemeinden signalisieren in den Landgemeinden, die Waldstrassen und wo notwendig die Rad-, Reit- und Maschinenwege.
 
-Vor Erlass von Verfügungen gemäss Abs. 2 ist das Einverständnis der betroffenen Waldeigentümerinnen und Waldeigentümer einzuholen sowie die Revierförsterin oder der Revierförster anzuhören.
-3
+###### § 13 Leseholz
 
-§ 12
+<sup>1</sup> Das Einsammeln von Holz zu seiner Verwertung ausserhalb des Waldes ist bewilligungspflichtig.
 
-Signalisation (WaG Art. 15 Abs. 3)
+<sup>2</sup> Die Verordnung regelt das Verfahren.
 
-Der Kanton signalisiert im Stadtgebiet, die Einwohnergemeinden signalisieren in den Landgemeinden, die Waldstrassen und wo notwendig die Rad-, Reit- und Maschinenwege.
-1
+# C. Schutz vor anderen Beeinträchtigungen
 
-§ 13
-1
-2
+###### § 14 Nachteilige Nutzungen (WaG Art. 16)
 
-Leseholz
+<sup>1</sup> Nachteilige Nutzungen sind gemäss Gesetz über Enteignung und Impropriation vom 26. Juni 1974 abzulösen.
 
-Das Einsammeln von Holz zu seiner Verwertung ausserhalb des Waldes ist bewilligungspflichtig.
-Die Verordnung regelt das Verfahren.
+<sup>2</sup> Aus wichtigen Gründen kann die zuständige kantonale Behörde ausnahmsweise nachteilige Nutzungen unter Auflagen und Bedingungen bewilligen.
 
-C. Schutz vor anderen Beeinträchtigungen
-§ 14
+###### § 15 Waldabstand (WaG Art. 17 Abs. 2)
 
-Nachteilige Nutzungen (WaG Art. 16)
+<sup>1</sup> Der Abstand von Bauten und Anlagen zum Wald beträgt mindestens 15 m.
 
-Nachteilige Nutzungen sind gemäss Gesetz über Enteignung und Impropriation vom 26. Juni 1974
-abzulösen.
-2
-Aus wichtigen Gründen kann die zuständige kantonale Behörde ausnahmsweise nachteilige Nutzungen unter Auflagen und Bedingungen bewilligen.
-1
+<sup>2</sup> Die zuständige kantonale Behörde kann eine Unterschreitung des Mindestabstandes aus wichtigen Gründen bewilligen.
 
-§ 15
+###### § 16 Teilung von Wald (WaG Art. 25)
 
-Waldabstand (WaG Art. 17 Abs. 2)
+<sup>1</sup> Die Teilung von Wald kann nur aus wichtigen Gründen bewilligt werden.
 
-Der Abstand von Bauten und Anlagen zum Wald beträgt mindestens 15 m.
-Die zuständige kantonale Behörde kann eine Unterschreitung des Mindestabstandes aus wichtigen
-Gründen bewilligen.
-1
-2
+# D. Verhütung von Waldschäden
 
-§ 16
-1
+###### § 17 Vorkehren und Massnahmen (WaG Art. 26 Abs. 3 und Art. 27; WaV Art. 28f.)
 
-Teilung von Wald (WaG Art. 25)
+<sup>1</sup> Der Kanton überwacht den Gesundheitszustand des Waldes sowie die Ausbreitung von Schädlingen und Krankheiten.
 
-Die Teilung von Wald kann nur aus wichtigen Gründen bewilligt werden.
+<sup>2</sup> Die zuständige kantonale Behörde ordnet die notwendigen Massnahmen zur Verhütung und Behebung von Waldschäden an.
 
-D. Verhütung von Waldschäden
-§ 17
+<sup>3</sup> Bei Waldbrandgefahr erlässt sie ein Feuerentfachungs- und Rauchverbot im Wald und in Waldesnähe. Das Verbot ist in geeigneter Weise bekannt zu machen.
 
-Vorkehren und Massnahmen (WaG Art. 26 Abs. 3 und Art. 27; WaV Art. 28f.)
+###### § 18 Schutz vor Naturereignissen (WaG Art. 19; WaV Art. 15ff.)
 
-Der Kanton überwacht den Gesundheitszustand des Waldes sowie die Ausbreitung von Schädlingen
-und Krankheiten.
-2
-Die zuständige kantonale Behörde ordnet die notwendigen Massnahmen zur Verhütung und Behebung von Waldschäden an.
-3
-Bei Waldbrandgefahr erlässt sie ein Feuerentfachungs- und Rauchverbot im Wald und in Waldesnä he. Das Verbot ist in geeigneter Weise bekannt zu machen.
-1
+<sup>1</sup> Die Gefahrenkarte bildet eine Grundlage für den Waldentwicklungsplan.
 
-§ 18
+<sup>2</sup> Wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert, ordnet die zuständige kantonale Behörde die Sicherung von Gefahrengebieten an.
 
-Schutz vor Naturereignissen (WaG Art. 19; WaV Art. 15ff.)
+# E. Bewirtschaftung des Waldes
 
-Die Gefahrenkarte bildet eine Grundlage für den Waldentwicklungsplan.
-Wo es der Schutz von Menschen oder erheblichen Sachwerten erfordert, ordnet die zuständige kantonale Behörde die Sicherung von Gefahrengebieten an.
-1
-2
+###### § 19 Bewirtschaftungsgrundsätze (WaG Art. 20; WaV Art. 18ff.)
 
-E. Bewirtschaftung des Waldes
-§ 19
+<sup>1</sup> Die Waldbewirtschaftung hat naturnah zu erfolgen.
 
-Bewirtschaftungsgrundsätze (WaG Art. 20; WaV Art. 18ff.)
+<sup>2</sup> Sie obliegt den Waldeigentümerinnen und Waldeigentümern. Sie ist dann zwingend, wenn sie für die Erfüllung der Waldfunktionen notwendig ist.
 
-Die Waldbewirtschaftung hat naturnah zu erfolgen.
-Sie obliegt den Waldeigentümerinnen und Waldeigentümern. Sie ist dann zwingend, wenn sie für die
-Erfüllung der Waldfunktionen notwendig ist.
-1
-2
+###### § 20 Forstliche Planung (WaG Art. 20 Abs. 2; WaV Art. 18)
 
-3
+<sup>1</sup> Die forstliche Planung bildet den Rahmen für eine geordnete Waldbewirtschaftung und deren Abstimmung mit den nichtforstlichen Ansprüchen an den Wald.
 
-911.600
+<sup>2</sup> Die überbetriebliche forstliche Planung erfolgt in Form der Waldentwicklungsplanung, die betriebliche forstliche Planung in Form der Betriebsplanung.
 
-Waldgesetz
+###### § 21 Waldentwicklungsplanung (WaG Art. 20 Abs. 1)
 
-§ 20
+<sup>1</sup> Die Waldentwicklungsplanung stellt für das gesamte Waldareal sicher, dass der Wald seine Funktionen nachhaltig erfüllen kann. Die Waldentwicklungsplanung und die Raumplanung sind miteinander zu koordinieren.
 
-Forstliche Planung (WaG Art. 20 Abs. 2; WaV Art. 18)
+<sup>2</sup> Der kantonale Forstdienst erarbeitet die Waldentwicklungsplanung unter Mitwirkung der Waldeigentümerinnen und Waldeigentümer, der Einwohnergemeinden sowie der interessierten Kreise.
 
-Die forstliche Planung bildet den Rahmen für eine geordnete Waldbewirtschaftung und deren Abstimmung mit den nichtforstlichen Ansprüchen an den Wald.
-2
-Die überbetriebliche forstliche Planung erfolgt in Form der Waldentwicklungsplanung, die betriebliche forstliche Planung in Form der Betriebsplanung.
-1
+<sup>3</sup> Das Planungsergebnis ist der Waldentwicklungsplan. Er wird vom Regierungsrat erlassen.
 
-§ 21
+###### § 22 Mitwirkung der Bevölkerung (WaV Art. 18 Abs. 3)
 
-Waldentwicklungsplanung (WaG Art. 20 Abs. 1)
+<sup>1</sup> Der Entwurf des Waldentwicklungsplanes ist in geeigneter Weise zu veröffentlichen.
 
-Die Waldentwicklungsplanung stellt für das gesamte Waldareal sicher, dass der Wald seine Funktionen nachhaltig erfüllen kann. Die Waldentwicklungsplanung und die Raumplanung sind miteinander
-zu koordinieren.
-2
-Der kantonale Forstdienst erarbeitet die Waldentwicklungsplanung unter Mitwirkung der Waldeigentümerinnen und Waldeigentümer, der Einwohnergemeinden sowie der interessierten Kreise.
-3
-Das Planungsergebnis ist der Waldentwicklungsplan. Er wird vom Regierungsrat erlassen.
-1
+<sup>2</sup> Jede Person kann zum Entwurf Stellung nehmen. Die Stellungnahmen sind beim Erlass des Waldentwicklungsplanes angemessen zu würdigen.
 
-§ 22
+###### § 23 Betriebsplanung (WaG Art. 21)
 
-Mitwirkung der Bevölkerung (WaV Art. 18 Abs. 3)
+<sup>1</sup> Betriebsplanpflichtig sind Waldeigentümerinnen und Waldeigentümer, die über mehr als 25 ha Wald im Kantonsgebiet verfügen.
 
-Der Entwurf des Waldentwicklungsplanes ist in geeigneter Weise zu veröffentlichen.
-Jede Person kann zum Entwurf Stellung nehmen. Die Stellungnahmen sind beim Erlass des Waldentwicklungsplanes angemessen zu würdigen.
-1
-2
+<sup>2</sup> Betriebsplanpflichtige Personen können sich zur Ausarbeitung eines gemeinsamen Betriebsplanes zusammenschliessen.
 
-§ 23
+<sup>3</sup> Die Betriebsplanung orientiert sich an den mittelfristigen Bedürfnissen des Betriebes oder der Waldeigentümerinnen und Waldeigentümer. Sie erfolgt auf der Grundlage und nach Massgabe des Waldentwicklungsplanes. Das Planungsergebnis ist der Betriebsplan.
 
-Betriebsplanung (WaG Art. 21)
+<sup>4</sup> Die Verordnung regelt den Inhalt des Betriebsplans.
 
-Betriebsplanpflichtig sind Waldeigentümerinnen und Waldeigentümer, die über mehr als 25 ha Wald
-im Kantonsgebiet verfügen.
-2
-Betriebsplanpflichtige Personen können sich zur Ausarbeitung eines gemeinsamen Betriebsplanes
-zusammenschliessen.
-3
-Die Betriebsplanung orientiert sich an den mittelfristigen Bedürfnissen des Betriebes oder der Wald eigentümerinnen und Waldeigentümer. Sie erfolgt auf der Grundlage und nach Massgabe des Waldentwicklungsplanes. Das Planungsergebnis ist der Betriebsplan.
-4
-Die Verordnung regelt den Inhalt des Betriebsplans.
-5
-Die betriebsplanpflichtigen Personen erstellen jährlich Programme über die Umsetzung des Betriebsplanes.
-6
-Betriebsplan sowie Nutzungs- und Pflegeprogramme bedürfen der Genehmigung durch die zuständige kantonale Behörde.
-1
+<sup>5</sup> Die betriebsplanpflichtigen Personen erstellen jährlich Programme über die Umsetzung des Betriebsplanes.
 
-§ 24
+<sup>6</sup> Betriebsplan sowie Nutzungs- und Pflegeprogramme bedürfen der Genehmigung durch die zuständige kantonale Behörde.
 
-Holznutzung (WaG Art. 21)
+###### § 24 Holznutzung (WaG Art. 21)
 
-Nicht betriebsplanpflichtige Waldeigentümerinnen und Waldeigentümer bedürfen für das Schlagen
-von Nutz- und Brennholz einer Bewilligung der Revierförsterin oder des Revierförsters. Der Bewilligungsentscheid ist bei der zuständigen kantonalen Behörde anfechtbar.
-1
+<sup>1</sup> Nicht betriebsplanpflichtige Waldeigentümerinnen und Waldeigentümer bedürfen für das Schlagen von Nutz- und Brennholz einer Bewilligung der Revierförsterin oder des Revierförsters. Der Bewilligungsentscheid ist bei der zuständigen kantonalen Behörde anfechtbar.
 
-§ 25
+###### § 25 Waldreservate (WaG Art. 20 Abs. 4)
 
-Waldreservate (WaG Art. 20 Abs. 4)
+<sup>1</sup> Der Kanton fördert die Ausscheidung von Waldreservaten. Für jedes Waldreservat sind die Schutzziele und die dafür notwendigen Massnahmen festzulegen.
 
-Der Kanton fördert die Ausscheidung von Waldreservaten. Für jedes Waldreservat sind die Schutzziele und die dafür notwendigen Massnahmen festzulegen.
-2
-Waldreservate dienen der Erhaltung
-a)
-der Artenvielfalt von Fauna und Flora,
-b) seltener und typischer Waldgesellschaften,
-c)
-naturkundlich und kulturhistorisch wertvoller Waldgebiete oder ehemaliger Bewirtschaftungsformen.
-1
+<sup>2</sup> Waldreservate dienen der Erhaltung
 
-Der Kanton entschädigt Waldeigentümerinnen und Waldeigentümer den durch die Reservatsbildung
-entstehenden Ertragsausfall.
-3
+- a) der Artenvielfalt von Fauna und Flora,
+- b) seltener und typischer Waldgesellschaften,
+- c) naturkundlich und kulturhistorisch wertvoller Waldgebiete oder ehemaliger Bewirtschaftungsformen.
 
-4
+<sup>3</sup> Der Kanton entschädigt Waldeigentümerinnen und Waldeigentümer den durch die Reservatsbildung entstehenden Ertragsausfall.
 
-911.600
+# F. Ausbildung
 
-Waldgesetz
+###### § 26 Grundsatz
 
-F. Ausbildung
-§ 26
+<sup>1</sup> Wer gegen Entgelt im Wald forstliche Arbeiten ausführt, muss eine entsprechende Ausbildung oder Erfahrung nachweisen können.
 
-Grundsatz
+###### § 27 Forstpersonal (WaG Art. 29 Abs. 4, WaV Art. 33 Abs. 2 und 5)
 
-Wer gegen Entgelt im Wald forstliche Arbeiten ausführt, muss eine entsprechende Ausbildung oder
-Erfahrung nachweisen können.
-1
+<sup>1</sup> Der Kanton sorgt für die Ausbildung der Försterinnen und Förster sowie der Forstwartinnen und Forstwarte.
 
-§ 27
+<sup>2</sup> Er bietet Fortbildungskurse für das Forstpersonal an. Er kann diese Aufgabe Dritten übertragen.
 
-Forstpersonal (WaG Art. 29 Abs. 4, WaV Art. 33 Abs. 2 und 5)
+<sup>3</sup> Er kann Weiterbildungskurse für Forstwartinnen und Forstwarte anbieten.
 
-Der Kanton sorgt für die Ausbildung der Försterinnen und Förster sowie der Forstwartinnen und
-Forstwarte.
-2
-Er bietet Fortbildungskurse für das Forstpersonal an. Er kann diese Aufgabe Dritten übertragen.
-3
-Er kann Weiterbildungskurse für Forstwartinnen und Forstwarte anbieten.
-4
-Der Regierungsrat ist zum Abschluss von interkantonalen Vereinbarungen über die Aus-, Fort- und
-Weiterbildung des Forstpersonals ermächtigt.
-1
+<sup>4</sup> Der Regierungsrat ist zum Abschluss von interkantonalen Vereinbarungen über die Aus-, Fort- und Weiterbildung des Forstpersonals ermächtigt.
 
-§ 28
+###### § 28 Waldarbeiterinnen und Waldarbeiter (WaG Art. 30)
 
-Waldarbeiterinnen und Waldarbeiter (WaG Art. 30)
+<sup>1</sup> Der Kanton bietet Kurse für Waldarbeiterinnen und Waldarbeiter an. Er kann diese Aufgabe Dritten übertragen.
 
-Der Kanton bietet Kurse für Waldarbeiterinnen und Waldarbeiter an. Er kann diese Aufgabe Dritten
-übertragen.
-1
+# G. Beiträge und Vergütungen
 
-G. Beiträge und Vergütungen
-§ 29
-1
+###### § 29 Beiträge des Kantons (WaG Art. 35ff.)
 
-Beiträge des Kantons (WaG Art. 35ff.)
+<sup>1</sup> Der Kanton gewährt im Rahmen des vom Grossen Rat genehmigten Haushalts Beiträge
 
-Der Kanton gewährt im Rahmen des vom Grossen Rat genehmigten Haushalts Beiträge
-a)
-an Massnahmen, die zu Bundesbeiträgen berechtigen und die nach den Grundsätzen der
-Waldgesetzgebungen von Bund und Kanton ausgeführt werden;
-b) für besondere Leistungen der Waldeigentümerinnen und Waldeigentümer, die diese gestützt
-auf die Waldentwicklungsplanung für die Allgemeinheit erbringen, wenn sie keinen Abgeltungstatbestand nach Abs. 1 lit. a umfassen.
+- a) an Massnahmen, die zu Bundesbeiträgen berechtigen und die nach den Grundsätzen der Waldgesetzgebungen von Bund und Kanton ausgeführt werden;
+- b) für besondere Leistungen der Waldeigentümerinnen und Waldeigentümer, die diese gestützt auf die Waldentwicklungsplanung für die Allgemeinheit erbringen, wenn sie keinen Abgeltungstatbestand nach Abs. 1 lit. a umfassen.
 
-Die Gewährung von Beiträgen an Natur- und Landschaftsschutzmassnahmen im Wald richtet sich
-nach der Natur- und Landschaftsschutzgesetzgebung.
-3
-Der Kanton kann im Rahmen des vom Grossen Rat genehmigten Haushalts Beiträge gewähren an:
-a)
-Vereinigungen, die Fort- und Weiterbildungskurse für das Forstpersonal anbieten;
-b) private und öffentliche Trägerinnen und Träger von Ausbildungsarbeiten, Öffentlichkeitsarbeiten oder Forschungsarbeiten für die Walderhaltung;
-c)
-kantonale und regionale Fachverbände.
-2
+<sup>2</sup> Die Gewährung von Beiträgen an Natur- und Landschaftsschutzmassnahmen im Wald richtet sich nach der Natur- und Landschaftsschutzgesetzgebung.
 
-Beiträge können auf der Basis von Gesuchen, Projekten oder Leistungsvereinbarungen ausgerichtet
-werden. 4)
-4
+<sup>3</sup> Der Kanton kann im Rahmen des vom Grossen Rat genehmigten Haushalts Beiträge gewähren an:
 
-§ 30
+- a) Vereinigungen, die Fort- und Weiterbildungskurse für das Forstpersonal anbieten;
+- b) private und öffentliche Trägerinnen und Träger von Ausbildungsarbeiten, Öffentlichkeitsarbeiten oder Forschungsarbeiten für die Walderhaltung;
+- c) kantonale und regionale Fachverbände.
 
-Vergütungen des Kantons an das Forstrevier Riehen-Bettingen
+<sup>4</sup> Beiträge können auf der Basis von Gesuchen, Projekten oder Leistungsvereinbarungen ausgerichtet werden. \*
 
-Der Kanton vergütet den Einwohnergemeinden die von ihm an die Revierförsterin oder den Revierförster übertragenen Aufgaben.
-2
-Vergütet werden insbesondere
-a)
-die Ausübung der Forstaufsicht im Forstrevier,
-b) die Erteilung der Holzschlagbewilligungen für die nicht betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer sowie deren Beratung,
-c)
-die Mitwirkung bei der Waldentwicklungsplanung,
-d) die Mitwirkung bei der Erfüllung forstlich angeordneter Aufgaben im Wald.
-1
+###### § 30 Vergütungen des Kantons an das Forstrevier Riehen-Bettingen
 
-4)
+<sup>1</sup> Der Kanton vergütet den Einwohnergemeinden die von ihm an die Revierförsterin oder den Revierförster übertragenen Aufgaben.
 
-§ 29 Abs. 4 beigefügt durch GRB vom 7. 11. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 06.2111.01).
+<sup>2</sup> Vergütet werden insbesondere
 
-5
+- a) die Ausübung der Forstaufsicht im Forstrevier,
+- b) die Erteilung der Holzschlagbewilligungen für die nicht betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer sowie deren Beratung,
+- c) die Mitwirkung bei der Waldentwicklungsplanung,
+- d) die Mitwirkung bei der Erfüllung forstlich angeordneter Aufgaben im Wald.
 
-911.600
+###### § 31 Bürgschaft des Kantons für Investitionskredite (WaG Art. 40 Abs. 3)
 
-Waldgesetz
+<sup>1</sup> Für Waldeigentümerinnen und Waldeigentümer sowie für Personen mit Sitz im Kanton Basel-Stadt, die im Forstbereich tätig sind, kann der Kanton beim Bund Darlehen gemäss Art. 40 des Bundesgesetzes über den Wald beantragen, wenn die Darlehensnehmerin oder der Darlehensnehmer eine genügende Sicherheit über die im Zusammenhang mit der forstlichen Tätigkeit stehende Investition nachweist.
 
-§ 31
+# H. Forstorganisation
 
-Bürgschaft des Kantons für Investitionskredite (WaG Art. 40 Abs. 3)
+###### § 32 Behörden
 
-Für Waldeigentümerinnen und Waldeigentümer sowie für Personen mit Sitz im Kanton Basel-Stadt,
-die im Forstbereich tätig sind, kann der Kanton beim Bund Darlehen gemäss Art. 40 des Bundesgesetzes über den Wald beantragen, wenn die Darlehensnehmerin oder der Darlehensnehmer eine genügende Sicherheit über die im Zusammenhang mit der forstlichen Tätigkeit stehende Investition nachweist.
-1
+<sup>1</sup> Das Forstwesen untersteht dem vom Regierungsrat bestimmten Departement.
 
-H. Forstorganisation
-§ 32
+<sup>2</sup> Die Geschäfte des Forstwesens sowie die Aufsicht über sämtliche Wälder werden vom kantonalen Forstdienst besorgt.
 
-Behörden
+###### § 33 Forstkreis und Forstreviere (WaG Art. 51)
 
-Das Forstwesen untersteht dem vom Regierungsrat bestimmten Departement.
-Die Geschäfte des Forstwesens sowie die Aufsicht über sämtliche Wälder werden vom kantonalen
-Forstdienst besorgt.
-1
-2
+<sup>1</sup> Der Kanton Basel-Stadt bildet einen Forstkreis, der von einer Kreisforstingenieurin oder einem Kreisforstingenieur betreut wird.
 
-§ 33
+<sup>2</sup> Der Forstkreis umfasst das Forstrevier Riehen-Bettingen, gebildet durch die Gebiete der Einwohnergemeinden Riehen und Bettingen sowie das Forstrevier Basel, gebildet durch das Gebiet der Stadt.
 
-Forstkreis und Forstreviere (WaG Art. 51)
+<sup>3</sup> Die Revierförsterin oder der Revierförster übt für den Kanton die Forstaufsicht im Revier aus. Sie bzw. er ist diesbezüglich den Weisungen der Kreisforstingenieurin oder des Kreisforstingenieurs unterstellt.
 
-Der Kanton Basel-Stadt bildet einen Forstkreis, der von einer Kreisforstingenieurin oder einem
-Kreisforstingenieur betreut wird.
-2
-Der Forstkreis umfasst das Forstrevier Riehen-Bettingen, gebildet durch die Gebiete der Einwohnergemeinden Riehen und Bettingen sowie das Forstrevier Basel, gebildet durch das Gebiet der Stadt.
-3
-Die Revierförsterin oder der Revierförster übt für den Kanton die Forstaufsicht im Revier aus. Sie
-bzw. er ist diesbezüglich den Weisungen der Kreisforstingenieurin oder des Kreisforstingenieurs unterstellt.
-1
+###### § 34 Forstrevier Riehen-Bettingen
 
-§ 34
+<sup>1</sup> Die Einwohnergemeinden sind zuständig für die Anstellung der Revierförsterin oder des Revierförsters. Die Anstellung bedarf der Genehmigung durch die zuständige kantonale Behörde.
 
-Forstrevier Riehen-Bettingen
+###### § 35 Interkantonale Forstorganisation
 
-Die Einwohnergemeinden sind zuständig für die Anstellung der Revierförsterin oder des Revierförsters. Die Anstellung bedarf der Genehmigung durch die zuständige kantonale Behörde.
-1
+<sup>1</sup> Vereinbarungen mit anderen Kantonen über eine gemeinsame Forstorganisation bleiben vorbehalten.
 
-§ 35
-1
-2
+<sup>2</sup> Der Regierungsrat ist zum Abschluss von Vereinbarungen über die Forstorganisation ermächtigt.
 
-Interkantonale Forstorganisation
+# I. Rechtspflege und Strafverfolgung
 
-Vereinbarungen mit anderen Kantonen über eine gemeinsame Forstorganisation bleiben vorbehalten.
-Der Regierungsrat ist zum Abschluss von Vereinbarungen über die Forstorganisation ermächtigt.
+###### § 36 Rechtsmittel
 
-I. Rechtspflege und Strafverfolgung
-§ 36
+<sup>1</sup> Gegen Verfügungen der zuständigen Behörden steht den Betroffenen nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt ein Rekursrecht an das zuständige Departement zu.
 
-Rechtsmittel
+###### § 37 Widerhandlung und Strafverfolgung
 
-Gegen Verfügungen der zuständigen Behörden steht den Betroffenen nach den Bestimmungen des
-Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons BaselStadt ein Rekursrecht an das zuständige Departement zu.
-1
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes oder seiner Ausführungsbestimmungen oder den gestützt darauf erlassenen Vorschriften und Anordnungen der zuständigen Behörden zuwiderhandelt, wird mit Busse bestraft. \*
 
-§ 37
+<sup>2</sup> Die Revierförsterinnen und Revierförster, die Kreisforstingenieurin oder der Kreisforstingenieur sowie die Kantonsforstingenieurin oder der Kantonsforstingenieur haben polizeiliche Befugnisse. Sie sind verpflichtet, Widerhandlungen gegen das Waldrecht nachzugehen, Verdächtige anzuhalten und gegebenenfalls Strafanzeige einzureichen.
 
-Widerhandlung und Strafverfolgung
+# K. Übergangs- und Schlussbestimmungen
 
-Wer diesem Gesetz oder seinen Ausführungsbestimmungen zuwiderhandelt, unterliegt den Strafbestimmungen des kantonalen Übertretungsstrafgesetzes.
-2
-Die Revierförsterinnen und Revierförster, die Kreisforstingenieurin oder der Kreisforstingenieur sowie die Kantonsforstingenieurin oder der Kantonsforstingenieur haben polizeiliche Befugnisse. Sie
-sind verpflichtet, Widerhandlungen gegen das Waldrecht nachzugehen, Verdächtige anzuhalten und
-gegebenenfalls Strafanzeige einzureichen.
-1
+###### § 38 Übergangsfristen
 
-K. Übergangs- und Schlussbestimmungen
-§ 38
-1
+<sup>1</sup> Innerhalb von 5 Jahren seit Inkrafttreten dieses Gesetzes
 
-Übergangsfristen
+- a) müssen die Waldgrenzenkarten erstellt sein,
+- b) müssen rechtswidrige Einzäunungen von Wald entfernt sein,
+- c) müssen Waldstrassen sowie Rad-, Reit- und Maschinenwege signalisiert sein,
+- d) dürfen Waldarbeiterinnen oder Waldarbeiter noch ohne entsprechende Ausbildung oder Erfahrung im Wald forstliche Arbeiten gegen Entgelt ausführen.
 
-Innerhalb von 5 Jahren seit Inkrafttreten dieses Gesetzes
-a)
-müssen die Waldgrenzenkarten erstellt sein,
-6
+###### § 39 Aufhebung bisherigen Rechts
 
-911.600
+<sup>1</sup> Das kantonale Forstgesetz vom 28. Januar 1966 wird aufgehoben.
 
-Waldgesetz
+###### § 40 Änderung des Kantonalen Übertretungsstrafgesetzes
 
-b)
-c)
-d)
+###### § 41 Inkrafttreten
 
-§ 39
-1
+<sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Die §§ 14 Abs. 1, 15, 19–23 bedürfen der Genehmigung des Bundes. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.[^3]
 
-müssen rechtswidrige Einzäunungen von Wald entfernt sein,
-müssen Waldstrassen sowie Rad-, Reit- und Maschinenwege signalisiert sein,
-dürfen Waldarbeiterinnen oder Waldarbeiter noch ohne entsprechende Ausbildung oder Erfahrung im Wald forstliche Arbeiten gegen Entgelt ausführen.
-Aufhebung bisherigen Rechts
+KB 19.02.2000
 
-Das kantonale Forstgesetz vom 28. Januar 1966 wird aufgehoben.
+# Änderungstabelle - Nach Beschluss
 
-§ 40 5)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.02.2000 | 01.01.2002 | Erlass | Erstfassung | KB 19.02.2000 |
+| 07.11.2007 | 01.01.2008 | § 29 Abs. 4 | eingefügt | - |
+| 13.02.2019 | 01.07.2020 | § 37 Abs. 1 | geändert | KB 16.02.2019 |
 
-Änderung des Kantonalen Übertretungsstrafgesetzes 6)
+# Änderungstabelle - Nach Artikel
 
-§ 41
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.02.2000 | 01.01.2002 | Erstfassung | KB 19.02.2000 |
+| § 29 Abs. 4 | 07.11.2007 | 01.01.2008 | eingefügt | - |
+| § 37 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
-Inkrafttreten
-
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Die §§ 14 Abs. 1, 15, 19–23 bedürfen der Genehmigung des Bundes. Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 7)
-1
-
-5)
-6)
-7)
-
-§ 40: Diese Änderung wird hier nicht abgedruckt.
-SG 253.100.
-Wirksam seit 1. 1. 2002.
-
-7
+[^1]: SR 921.0.
+[^2]: SR 921.01.
+[^3]: Wirksam seit 1. 1. 2002.
