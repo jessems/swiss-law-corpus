@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "551.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/29364/fr"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/220355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6180"
 format: "pdf"
 ---
 
 551.1
 Loi sur la Police cantonale (LPol)
-du 15.11.1990 (version entrée en vigueur le 01.04.2014)
+du 15.11.1990 (version entrée en vigueur le 01.07.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 76 de la Constitution du canton de Fribourg du 16 mai 2004;
@@ -39,7 +39,9 @@ en cas de besoin;
 b) de constater les infractions, d'en rassembler les preuves et d'en découvrir les auteurs, conformément aux dispositions de la procédure pénale;
 c) d'assurer, lorsque le recours à la force est nécessaire, l'exécution des décisions administratives et judiciaires;
 d) de prêter assistance en cas de danger grave ou d'accident;
-e) de déclencher l'alarme et de prendre les premières mesures en cas de catastrophe.
+e) de déclencher l'alarme et de prendre les premières mesures en cas de catastrophe;
+f)
+de prévenir les infractions.
 2
 Elle accomplit en outre les tâches qui lui sont attribuées par la législation
 spéciale.
@@ -61,8 +63,9 @@ saisie. Tant qu'une autorité pénale n'est pas saisie, la police judiciaire est
 Art. 4
 Réquisition
 1
-La Police cantonale peut être requise, dans les cas prévus par la loi, par les
-autorités que celle-ci détermine.
+La Police cantonale peut être requise, dans les cas prévus par la loi et dans
+la mesure où le recours à la force publique paraît nécessaire, par les autorités
+que celle-ci détermine.
 2
 Parmi ces autorités, sont habilités à requérir directement la Police cantonale:
 a) le Conseil d'Etat et ses Directions;
@@ -93,10 +96,9 @@ Organisation générale
 1
 La Police cantonale est formée de la gendarmerie, de la police de sûreté et
 des services de support.
-
 1)
 
-Actuellement: Direction de la sécurité et de la justice.
+Actuellement: Direction de la sécurité, de la justice et du sport.
 
 2
 
@@ -107,7 +109,8 @@ Police cantonale – L
 Art. 7
 Commandement
 1
-La Police cantonale est dirigée par un commandant, assisté d'un état-major.
+La Police cantonale est dirigée par un commandant, assisté d'un état-major
+incluant un remplaçant du commandant.
 2
 La composition de l'état-major est fixée par le Conseil d'Etat.
 Art. 8
@@ -144,19 +147,20 @@ c) une région formée des districts du Lac et de la Broye.
 2
 Chaque région comprend:
 a) un centre de région, qui assure la permanence du service avec une section de police mobile;
-b) une section de police de proximité, organisée en secteurs ou quartiers.
-Les emplacements des centres de région et ceux des postes décentralisés sont
-fixés par le Conseil d'Etat.
+
 3
 
 551.1
 
 Police cantonale – L
 
+b) une section de police de proximité, organisée en secteurs ou quartiers.
+Les emplacements des centres de région sont fixés par le Conseil d'Etat. Les
+emplacements des postes décentralisés sont fixés par la Direction, sur la proposition de la Police cantonale.
 Art. 11
 Gendarmerie – Uniforme et armement
 1
-Les gendarmes portent l'uniforme et sont armés pour leur service. Le commandant règle les exceptions.
+Les gendarmes portent l'uniforme et sont armés pour leur service. Le commandant ou son remplaçant règle les exceptions.
 2
 Les agents auxiliaires portent également un uniforme, distinct de celui des
 gendarmes. Ils sont armés s'ils accomplissent des tâches qui l'exigent.
@@ -169,34 +173,26 @@ Elle exerce la police judiciaire dans les affaires dont l'importance, la complex
 3
 Elle assure le service d'identification judiciaire.
 Art. 13
-Police de sûreté – Stationnement
-1
-La police de sûreté est stationnée à Fribourg.
+
+…
+
 Art. 14
 Police de sûreté – Armement et tenue
 1
-Les inspecteurs sont, sauf exceptions réglées par le commandant, armés
-pour leur service. Ils ne portent pas d'uniforme.
+Les inspecteurs sont, sauf exceptions réglées par le commandant ou son
+remplaçant, armés pour leur service. Ils ne portent pas d'uniforme.
 Art. 15
 Droit complémentaire
 1
 Le Conseil d'Etat:
-a) règle l'organisation de la gendarmerie et de la police de sûreté;
-b) fixe les tâches et l'organisation des services généraux ainsi que le statut
-des agents qui y sont affectés;
-c) précise les attributions du commandant et règle son remplacement;
+a) règle l'organisation de la Police cantonale;
+b) …
+c) …
 d) détermine les fonctions qui sont exercées par des officiers de police et
 les grades qui s'y rattachent;
 e) définit les tâches dont l'accomplissement est confié, entièrement ou partiellement, à des agents auxiliaires;
 f)
 règle l'habillement, l'équipement et l'armement des agents.
-2a
-
-Police de proximité
-
-Art. 15a But
-1
-La police de proximité a pour but d'améliorer la sécurité de la population.
 
 4
 
@@ -204,13 +200,19 @@ La police de proximité a pour but d'améliorer la sécurité de la population.
 
 Police cantonale – L
 
+2a
+
+Police de proximité
+
+Art. 15a But
+1
+La police de proximité a pour but d'améliorer la sécurité de la population.
+2
 Elle exerce son action par une présence accrue dans les lieux à risques, par
 des contacts réguliers avec la population et par une démarche partenariale de
 résolution des problèmes, en particulier avec les autorités communales et scolaires.
 3
 Elle informe, dans les limites de la loi, les autorités concernées en cas d'événements particuliers et entretient avec elles des contacts réguliers.
-2
-
 Art. 15b Organisation
 1
 La police de proximité est assurée par la gendarmerie, qui comprend, dans
@@ -240,9 +242,6 @@ Conditions d'engagement
 1
 Pour être engagé comme agent de police, il faut être de nationalité suisse,
 jouir d'une bonne réputation, posséder les aptitudes requises et être au bénéfice de la formation officielle reconnue.
-2
-Le Conseil d'Etat précise les conditions d'engagement. Il peut autoriser,
-pour des fonctions exigeant une formation particulière, l'engagement de personnes n'ayant pas suivi d'école de police.
 
 5
 
@@ -250,11 +249,15 @@ pour des fonctions exigeant une formation particulière, l'engagement de personn
 
 Police cantonale – L
 
+Le Conseil d'Etat précise les conditions d'engagement. Il peut autoriser,
+pour des fonctions exigeant une formation particulière, l'engagement de personnes n'ayant pas suivi d'école de police.
+2
+
 Art. 18
 Engagement
 1
-Le commandant et les officiers de la Police cantonale sont engagés par le
-Conseil d'Etat, les autres agents par la Direction.
+Le commandant et les membres de l'état-major de la Police cantonale sont
+engagés par le Conseil d'Etat, les autres agents par la Direction.
 2
 Dès leur entrée en fonction, les agents font l'objet d'une reconnaissance officielle.
 Art. 19
@@ -270,10 +273,12 @@ du corps de police.
 2
 Ils reçoivent périodiquement une nouvelle affectation.
 3
-L'affectation initiale et les mutations sont ordonnées par le commandant, lequel entend au préalable les agents concernés.
+L'affectation initiale et les mutations sont ordonnées par le commandant ou
+son remplaçant, qui entend au préalable les agents concernés.
 4
 Pour les mutations entraînant un changement de lieu de stationnement, le
-commandant tient compte, dans la mesure du possible, de la situation familiale des agents.
+commandant ou son remplaçant tient compte, dans la mesure du possible, de
+la situation familiale des agents.
 Art. 21
 Domicile
 1
@@ -293,15 +298,16 @@ Disponibilité hors service
 1
 L'agent de police est tenu d'intervenir en cas de nécessité, même s'il n'est
 pas en service.
-2
-Il peut être rappelé pendant un congé ou, exceptionnellement, pendant ses
-vacances.
 
 6
 
 551.1
 
 Police cantonale – L
+
+Il peut être rappelé pendant un congé ou, exceptionnellement, pendant ses
+vacances.
+2
 
 Art. 24
 Secret de fonction
@@ -311,8 +317,8 @@ des affaires de service.
 Art. 25
 Pouvoir disciplinaire – Compétence
 1
-Le commandant est compétent pour prononcer, à l'encontre des officiers et
-des autres agents de police, les sanctions du blâme et de l'amende.
+Le commandant ou son remplaçant est compétent pour prononcer, à l'encontre des officiers et des autres agents de police, les sanctions du blâme et
+de l'amende.
 Art. 26
 Pouvoir disciplinaire – Procédure
 1
@@ -321,7 +327,8 @@ justificatif ni complément d'enquête.
 2
 Le prononcé disciplinaire est confirmé par écrit, avec indication des motifs.
 3
-La décision du commandant peut, dans les trente jours, faire l'objet d'un recours auprès de la Direction.
+La décision du commandant ou de son remplaçant peut, dans les trente
+jours, faire l'objet d'un recours auprès de la Direction.
 Art. 27
 
 …
@@ -343,6 +350,13 @@ Art. 29
 Les dispositions applicables aux agents de police s'appliquent également
 aux agents auxiliaires, à l'exception de celles qui concernent l'affectation (art.
 20), le domicile (art. 21) et la disponibilité hors service (art. 23).
+
+7
+
+551.1
+
+Police cantonale – L
+
 3.3
 
 Collaborateurs civils
@@ -352,12 +366,6 @@ Art. 30
 Les collaborateurs civils prêtent serment ou font la promesse solennelle devant le conseiller d'Etat-Directeur.
 2
 Ils sont soumis, en ce qui concerne le secret de fonction, aux mêmes obligations que les agents de police.
-7
-
-551.1
-
-Police cantonale – L
-
 4
 
 Activité de la police
@@ -387,6 +395,13 @@ Si un trouble ou une menace contre la sécurité et l'ordre publics émane d'un
 objet ou d'un animal, l'action de la police est dirigée contre l'objet ou l'animal
 et contre la personne qui en est propriétaire ou qui en a la maîtrise effective à
 un autre titre.
+
+8
+
+551.1
+
+Police cantonale – L
+
 Art. 30d Objet de l'action de la police – Autres personnes
 1
 Lorsqu'il s'agit de réprimer un trouble grave ou d'écarter un danger imminent et sérieux menaçant la sécurité et l'ordre publics, l'action de la police
@@ -398,16 +413,97 @@ Art. 30e Avis au juge et au préfet
 1
 Dans tous les cas prévus par la loi, la police avise le magistrat compétent
 des mesures qu'elle prend dans l'exercice de ses tâches.
+2
+Lorsque le magistrat doit veiller au bon déroulement des opérations ou ordonner des mesures complémentaires, l'avis a lieu sans délai.
+4.1a
 
-8
+Gestion des menaces
+
+Art. 30f But
+1
+La gestion des menaces a pour but la détection précoce et la prévention de
+la commission d'infractions par des personnes (personnes à risques) dont le
+comportement ou les propos laissent supposer une propension marquée à la
+violence dirigée contre des tiers et qui sont susceptibles de porter gravement
+atteinte à l'intégrité physique, psychique ou sexuelle de tiers.
+Art. 30g Organisation – Unité
+1
+L'exécution des tâches inhérentes à la gestion des menaces est assurée par
+une unité au sein de la Police cantonale (unité de gestion des menaces).
+2
+L'unité de gestion des menaces effectue une évaluation des risques et collabore avec l'ensemble des partenaires concernés pour les éventuelles mesures
+à prendre.
+3
+L'unité de gestion des menaces est placée sous la conduite du commandant
+ou de son remplaçant.
+4
+Le Conseil d'Etat édicte les dispositions d'exécution concernant la composition et le fonctionnement de l'unité de gestion des menaces.
+
+9
 
 551.1
 
 Police cantonale – L
 
-Lorsque le magistrat doit veiller au bon déroulement des opérations ou ordonner des mesures complémentaires, l'avis a lieu sans délai.
+Art. 30h Organisation – Groupe d'experts
+1
+Sur la proposition de la Direction, le Conseil d'Etat nomme un groupe d'experts en qualité d'organe consultatif.
 2
+A la demande de l'unité de gestion des menaces, le groupe d'experts donne
+son avis dans l'évaluation du risque et le suivi des cas.
+Art. 30i Organisation – Réseau d'annonce et partenariat
+1
+Les partenaires suivants et l'unité de gestion des menaces partagent toute information relative à un risque important de commission d'un acte de violence
+susceptible de porter atteinte à l'intégrité physique, psychique ou sexuelle de
+tiers:
+a) les services de l'Etat, des communes et des autres corporations de droit
+public ainsi que des établissements de droit public;
+b) les autorités du Pouvoir judiciaire;
+c) les institutions privées, lorsqu'elles accomplissent des tâches de droit
+public;
+d) les professionnels de la santé;
+e) les associations poursuivant un but social, de prévention ou de soutien
+ainsi que les associations religieuses.
+2
+Les fonctionnaires et les membres des autorités sont déliés de leur secret de
+fonction dans les relations entre l'unité de gestion des menaces et les partenaires.
+3
+Les professionnels de la santé sont déliés de leur secret professionnel aux
+conditions fixées par la loi sur la santé.
+4
+Les ecclésiastiques et leurs auxiliaires sont déliés du secret professionnel
+dans leurs relations avec l'unité de gestion des menaces.
+Art. 30j Mesures
+1
+Si les éléments recueillis font craindre qu'une personne à risques ne commette une infraction au sens de l'article 30f, l'unité de gestion des menaces
+peut:
+a) enquêter afin d'évaluer la dangerosité de la personne à risques;
+b) recueillir et traiter des données personnelles, y compris des données
+sensibles, nécessaires au suivi des situations à risques;
+c) s'entretenir avec la personne à risques à des fins préventives;
+d) mettre en place, en collaboration et coordination avec les partenaires
+concernés, des mesures de soutien à la personne à risques et à son entourage;
+10
 
+551.1
+
+Police cantonale – L
+
+e)
+f)
+
+coordonner les mesures entre les partenaires concernés et soutenir ceuxci dans le suivi des personnes à risques;
+requérir une intervention policière en cas de danger sérieux.
+
+Art. 30k Surveillance
+1
+L'unité de gestion des menaces est placée sous la surveillance de la Direction à qui elle fait périodiquement rapport sur ses activités.
+Art. 30l Haute surveillance
+1
+La Direction rend annuellement rapport au Conseil d'Etat.
+2
+Le Conseil d'Etat transmet le rapport annuel à l'Autorité cantonale de la
+transparence et de la protection des données.
 4.2
 
 Mesures de police et contrainte
@@ -436,49 +532,45 @@ Art. 31b Avis de recherche
 La Police cantonale lance un avis de recherche au sujet d'une personne dont
 le lieu de séjour est inconnu:
 a) lorsque la personne est portée disparue, ou
-b) lorsque le comportement de la personne donne de sérieuses raisons de
-soupçonner qu'elle est sur le point de commettre un crime ou qu'elle en
-prépare un.
-2
-L'avis de recherche est révoqué dès qu'il n'a plus de raison d'être.
-Art. 31c Localisation d'une personne portée disparue
-1
-En dehors de la poursuite d'actes punissables, une surveillance de la correspondance par télécommunication limitée à l'identification des usagers et aux
-données relatives au trafic peut être ordonnée pour retrouver une personne
-disparue.
 
-9
+11
 
 551.1
 
 Police cantonale – L
 
-Est réputée disparue toute personne pour laquelle la police a constaté qu'il
-était impossible de la localiser, lorsque des indices sérieux donnent lieu de
-penser que la santé ou la vie de cette personne sont gravement menacées.
+b)
+
+lorsque le comportement de la personne donne de sérieuses raisons de
+soupçonner qu'elle est sur le point de commettre un crime ou qu'elle en
+prépare un.
+2
+L'avis de recherche est révoqué dès qu'il n'a plus de raison d'être.
+Art. 31c
+
+Recherche en cas d'urgence et recherche de personnes condamnées
+1
+L'autorité compétente au sens des articles 35 et 36 de la loi fédérale du
+18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT) est la Police cantonale, agissant par l'intermédiaire d'un
+officier de service.
+2
+L'ordre de surveillance est transmis dans les vingt-quatre heures, pour autorisation, au Tribunal des mesures de contrainte (art. 18 al. 1 CPP).
 3
-La Police cantonale est compétente, par un officier de police judiciaire, pour
-ordonner la surveillance de la correspondance par télécommunication pour
-retrouver une personne disparue.
+Le Tribunal des mesures de contrainte statue dans les cinq jours à compter
+du moment où la surveillance a été ordonnée en indiquant brièvement les motifs. Il peut autoriser la surveillance à titre provisoire et demander que le dossier soit complété ou que d'autres éclaircissements soient apportés.
 4
-L'ordre de surveillance est transmis dans les vingt-quatre heures, pour autorisation, au président de la Chambre pénale du Tribunal cantonal, qui examine si la mesure portant atteinte à la personnalité est justifiée.
-5
-Le président de la Chambre pénale statue dans les cinq jours à compter du
-moment où la surveillance a été ordonnée en indiquant brièvement les motifs.
-Il peut autoriser la surveillance à titre provisoire, demander que le dossier soit
-complété ou que d'autres éclaircissements soient apportés et exiger des mesures supplémentaires de protection de la personnalité.
-6
-L'autorisation est limitée à trois mois au plus et peut être assortie de
-charges.
-7
-Le président de la Chambre pénale communique immédiatement sa décision
-au service fédéral chargé de la surveillance de la correspondance par poste et
-télécommunication.
-8
 Les frais de la surveillance sont mis à la charge des personnes qui ont provoqué la mesure. En cas de décès, ces frais sont supportés par les héritiers.
 Les dispositions réglementaires concernant les émoluments de la Police cantonale s'appliquent pour le surplus.
-2
-
+5
+Les personnes dont la correspondance par poste ou par télécommunication a
+été surveillée ou celles qui ont utilisé l'adresse postale ou le service de télé communication surveillé peuvent interjeter recours, dans le délai de dix jours
+dès la réception de la communication, auprès de la Chambre pénale du Tribunal cantonal. L'article 37 LSCPT est réservé.
+6
+…
+7
+…
+8
+…
 Art. 31d Renvoi et interdiction d'accès
 1
 La Police cantonale peut renvoyer temporairement des personnes d'un lieu
@@ -487,16 +579,20 @@ a) si elles sont menacées d'un danger grave et imminent;
 b) s'il y a de sérieuses raisons de soupçonner qu'elles ou d'autres personnes
 faisant manifestement partie du même attroupement menacent ou
 troublent la sécurité et l'ordre publics;
-c) si elles gênent les interventions visant au maintien ou au rétablissement
-de la sécurité et de l'ordre publics, en particulier les interventions de la
-police, des sapeurs-pompiers ou des services de sauvetage;
-d) si elles participent à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 
-10
+12
 
 551.1
 
 Police cantonale – L
+
+c)
+d)
+
+si elles gênent les interventions visant au maintien ou au rétablissement
+de la sécurité et de l'ordre publics, en particulier les interventions de la
+police, des sapeurs-pompiers ou des services de sauvetage;
+si elles participent à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 
 Art. 31e Décision
 1
@@ -529,7 +625,13 @@ ou d'autres objets se trouvant en sa possession sont recherchés.
 2
 La personne appréhendée doit, sur demande, décliner son identité, présenter
 les papiers d'identité en sa possession, montrer les objets qu'elle a en sa possession et ouvrir à cet effet véhicules et contenants.
-3
+
+13
+
+551.1
+
+Police cantonale – L
+
 Si l'identité de la personne interpellée ne peut être établie sur place par un
 quelconque moyen, cette personne peut être conduite dans un poste de police
 pour y être identifiée. L'identification doit être menée à terme sans délai; une
@@ -539,12 +641,7 @@ police.
 A la demande de la personne interpellée, la police informe sa famille ou un
 proche du fait qu'elle est momentanément retenue au poste. Cette information
 peut être différée s'il existe un risque que des complices soient avertis.
-
-11
-
-551.1
-
-Police cantonale – L
+3
 
 Art. 33
 Mesures d'identification
@@ -554,7 +651,7 @@ des mesures d'identification telles que prise de photographies ou d'empreintes
 une personne dont l'identité n'a pu être établie par aucun autre moyen.
 2
 Si la personne s'oppose aux mesures, la décision est prise par un officier de
-police.
+service.
 3
 Sous réserve de dispositions légales particulières, les données recueillies à
 des fins d'identification sont détruites dès que l'identité de la personne a été
@@ -567,9 +664,8 @@ L'identification au moyen de profils d'ADN est régie par la législation spéci
 Art. 33a Observation préventive
 1
 Afin d'empêcher la commission de crimes ou de délits, la Police cantonale
-peut, par décision d'un officier de police judiciaire, observer secrètement des
-personnes et des choses dans des lieux librement accessibles, si nécessaire
-par des moyens techniques, et effectuer des enregistrements audio et vidéo si:
+peut, par décision d'un officier de service, observer secrètement des personnes et des choses dans des lieux librement accessibles, si nécessaire par
+des moyens techniques, et effectuer des enregistrements audio et vidéo si:
 a) elle dispose d'indices sérieux laissant présumer qu'un crime ou un délit
 pourrait être commis et que
 b) d'autres mesures de recherche d'informations paraissent vouées à
@@ -580,41 +676,41 @@ l'approbation du Ministère public.
 3
 Au surplus, les articles 141 et 283 du code du 5 octobre 2007 de procédure
 pénale suisse (CPP) s'appliquent par analogie.
-Art. 33b Recherches préventives secrètes
-1
-Afin d'empêcher la commission de crimes ou de délits, la Police cantonale
-peut, par décision d'un officier de police judiciaire, mener des recherches préventives secrètes si:
-a) elle dispose d'indices sérieux laissant présumer qu'un crime ou un délit
-pourrait être commis et que
-b) d'autres mesures de recherche d'informations paraissent vouées à
-l'échec ou sont excessivement difficiles.
 
-12
+14
 
 551.1
 
 Police cantonale – L
 
+Art. 33b Recherches préventives secrètes
+1
+Afin d'empêcher la commission de crimes ou de délits, la Police cantonale
+peut, par décision d'un officier de service, mener des recherches préventives
+secrètes si:
+a) elle dispose d'indices sérieux laissant présumer qu'un crime ou un délit
+pourrait être commis et que
+b) d'autres mesures de recherche d'informations paraissent vouées à
+l'échec ou sont excessivement difficiles.
+2
 La poursuite de recherches préventives secrètes au-delà d'un mois est soumise à l'approbation du Ministère public.
 3
 Les agents affectés aux recherches préventives secrètes ne sont pas munis
 d'une identité d'emprunt. Leur véritable identité ainsi que leur fonction figurent dans les dossiers de la procédure et sont divulguées lors des auditions.
 4
 Au surplus, les articles 141 et 298a à 298d CPP s'appliquent par analogie.
-2
-
 Art. 33c Investigation préventive secrète
 1
 Afin d'empêcher la commission de crimes ou de délits, la Police cantonale
-peut, par décision d'un officier de police judiciaire, ordonner une investigation préventive secrète si:
+peut, par décision d'un officier de service, ordonner une investigation préventive secrète si:
 a) elle dispose d'indices sérieux laissant présumer que l'une des infractions
 visées à l'article 286 al. 2 CPP pourrait être commise;
 b) la gravité de cette infraction justifie l'emploi de la méthode et que
 c) d'autres mesures de recherche d'informations paraissent vouées à
 l'échec ou sont excessivement difficiles.
 2
-Le commandant de la Police cantonale peut doter les agents infiltrés d'une
-identité d'emprunt.
+Le commandant de la Police cantonale ou son remplaçant peut doter les
+agents infiltrés d'une identité d'emprunt.
 3
 L'intervention d'agents infiltrés requiert l'approbation préalable du Tribunal
 des mesures de contrainte. Dans les cas urgents, la Police cantonale peut
@@ -622,6 +718,18 @@ adresser sa demande au plus tard vingt-quatre heures après que l'investigation
 secrète a été ordonnée.
 4
 Au surplus, les articles 141, 151 et 285a à 298 CPP s'appliquent par analogie.
+
+15
+
+551.1
+
+Police cantonale – L
+
+Art. 33d Surveillance discrète ou contrôle ciblé
+1
+La Police cantonale peut, aux conditions fixées par l'ordonnance fédérale du
+8 mars 2013 sur la partie nationale du Système d'information Schengen (ordonnance N-SIS) et sur le bureau SIRENE, signaler dans le système d'information Schengen (SIS), aux fins de surveillance discrète ou de contrôle ciblé,
+des personnes, des véhicules, des embarcations, des aéronefs et des conteneurs.
 Art. 34
 Fouille de personnes
 1
@@ -636,19 +744,12 @@ détresse ou décédée.
 2
 La fouille doit être adaptée aux circonstances et aussi prévenante que possible. Sauf si la sécurité immédiate l'exige, la personne ne peut être fouillée
 que par un agent du même sexe.
-13
-
-551.1
-
-Police cantonale – L
-
+3
 La fouille à laquelle la police peut procéder ne comprend pas l'exploration
 des parties intimes de la personne.
 4
 Les dispositions du code de procédure pénale suisse concernant la fouille et
 l'examen de personnes sont réservées.
-3
-
 Art. 35
 Fouille d'objets mobiliers
 1
@@ -662,10 +763,21 @@ Intervention d'urgence dans un domicile
 1
 La police peut pénétrer, au besoin par la force, dans un domicile:
 a) lorsqu'on appelle au secours de l'intérieur;
-b) en cas de danger grave et imminent pour des personnes se trouvant dans
+
+16
+
+551.1
+
+Police cantonale – L
+
+b)
+c)
+
+en cas de danger grave et imminent pour des personnes se trouvant dans
 le domicile ou à proximité de celui-là;
-c) lorsque des indices sérieux font présumer de la violence, des menaces
+lorsque des indices sérieux font présumer de la violence, des menaces
 ou du harcèlement.
+
 Art. 36a
 
 Accès aux propriétés privées et aux chemins
@@ -686,16 +798,7 @@ a) lorsque la police ou un tiers est attaqué ou menacé d'une attaque imminente
 b) lorsqu'une personne qui a commis ou qui est fortement soupçonnée
 d'avoir commis un crime ou un délit grave tente de se soustraire par la
 fuite à une arrestation ou à une détention;
-
-14
-
-551.1
-
-Police cantonale – L
-
-c)
-
-lorsqu'une personne qui fait courir à autrui un danger grave et imminent
+c) lorsqu'une personne qui fait courir à autrui un danger grave et imminent
 pour sa vie ou sa santé tente de se soustraire par la fuite à une arrestation ou à une détention;
 d) pour libérer un otage;
 e) pour empêcher une atteinte criminelle grave et imminente à des installations servant à la collectivité et dont la destruction causerait un important préjudice.
@@ -713,13 +816,20 @@ Plainte
 Toute personne qui a sujet de se plaindre d'une mesure prise par la police ou
 d'un acte qui s'y rapporte peut, dans un délai de dix jours, s'adresser au
 conseiller d'Etat-Directeur.
-2
+17
+
+551.1
+
+Police cantonale – L
+
 Celui-ci se prononce sur le bien-fondé de la plainte.
-3
 Sa décision peut faire l'objet d'un recours au Tribunal cantonal.
 4
 Demeure réservé le recours prévu par le code de procédure pénale suisse
 contre les actes de procédure et contre les décisions de la police.
+2
+3
+
 4a Traitement des données de police
 Art. 38a Principes
 1
@@ -729,13 +839,6 @@ Le traitement des données de police est régi par la loi sur la protection des
 données ainsi que par les dispositions de la présente loi.
 3
 A moins qu'elles ne soient incompatibles avec les règles de la procédure pénale, les dispositions de la loi sur la protection des données et celles de la présente loi s'appliquent également lorsque le traitement est effectué pour les besoins d'une enquête ou d'une instruction pénales en cours.
-
-15
-
-551.1
-
-Police cantonale – L
-
 Art. 38b Collecte de données – Collecte non reconnaissable
 1
 La Police cantonale peut, lorsque les besoins d'une enquête l'exigent, recueillir des données de façon non reconnaissable, notamment en observant
@@ -745,7 +848,7 @@ Toutefois, des mesures portant atteinte à la sphère privée des personnes ne
 peuvent être prises que dans les cas prévus par la loi.
 Art. 38c Collecte de données – Données sensibles
 1
-La Police cantonale ne peut recueillir des données sensibles que dans la mesure où les besoins d'une enquête en cours l'exigent.
+La Police cantonale ne peut recueillir des données sensibles que dans la mesure où les besoins d'une enquête en cours ou de la gestion des menaces l'exigent.
 2
 Les articles 33a à 33c de la présente loi sont réservés.
 Art. 38d Conservation des données
@@ -756,9 +859,19 @@ des données, conserver les données qu'elle a recueillies dans l'accomplissemen
 La Police cantonale détruit les données enregistrées dans le cadre des démarches entreprises au sens des articles 33a à 33c dès qu'il est établi qu'elles
 ne seront pas utilisées pour la poursuite d'une infraction, mais au plus tard
 trois mois après la fin de l'enregistrement si aucune enquête n'a été ouverte.
+18
+
+551.1
+
+Police cantonale – L
+
+La Police cantonale conserve les données enregistrées dans le cadre des
+démarches entreprises au sens des articles 30f à 30j durant le temps nécessaire au suivi de la personne à risques mais au plus tard cinq ans après le der nier signalement.
 2
 La Direction règle par des directives la durée de conservation des diverses
 catégories de données de police.
+1ter
+
 Art. 38e Fichiers de police – En général
 1
 La Police cantonale organise la conservation et l'exploitation des données de
@@ -779,43 +892,53 @@ d'un règlement de traitement, soumis à l'approbation de la Direction.
 Le règlement définit en particulier, outre les éléments nécessaires à la déclaration des fichiers:
 a) les fichiers et sous-fichiers utilisés, leur structure et les connexions
 entre eux;
-16
-
-551.1
-
-Police cantonale – L
-
-b)
-c)
-
-d)
-e)
-f)
-g)
-
-les catégories de données qui peuvent être enregistrées dans chacun des
+b) les catégories de données qui peuvent être enregistrées dans chacun des
 fichiers ou sous-fichiers;
-le droit des différents utilisateurs d'accéder dans chacun des fichiers ou
+c) le droit des différents utilisateurs d'accéder dans chacun des fichiers ou
 sous-fichiers aux diverses catégories de données, ainsi que les modes de
 traitement qui leur sont autorisés;
-le cas échéant, les accès directs à d'autres fichiers de police et l'étendue
+d) le cas échéant, les accès directs à d'autres fichiers de police et l'étendue
 de ces accès;
-les mesures organisationnelles et techniques;
+e) les mesures organisationnelles et techniques;
+f)
 la configuration des moyens informatiques;
-la personne responsable de la protection des données.
-
+g) la personne responsable de la protection des données.
 Art. 38g Communication de données
 1
 La Police cantonale peut, aux conditions posées par la loi sur la protection
 des données, communiquer des données de police lorsque l'accomplissement
 de ses tâches l'exige ou qu'une disposition légale le prévoit.
-2
+19
+
+551.1
+
+Police cantonale – L
+
 Elle peut en outre, à ces mêmes conditions, communiquer de telles données
 lorsque dans un cas d'espèce:
 a) un organe de police en a besoin pour l'accomplissement de sa tâche;
 b) un autre organe public en a exceptionnellement besoin à des fins de police;
 c) la communication est nécessaire pour éviter un danger grave et imminent;
 d) la personne concernée a consenti à la communication, ou les circonstances permettent de présumer sans équivoque un tel consentement.
+2
+
+Art. 38h
+
+Communication de données dans le cadre de la gestion des menaces
+1
+Dans le cadre de la gestion des menaces, la Police cantonale peut communiquer des données personnelles et sensibles relatives à des personnes à risques
+aux personnes menacées (victimes potentielles), lorsque la communication
+est nécessaire et appropriée pour écarter un danger sérieux.
+2
+La Police cantonale peut communiquer des données personnelles et sensibles relatives à des personnes à risques aux partenaires du réseau d'annonce
+au sens de l'article 30i, lorsque la communication est nécessaire et appropriée
+à la gestion du cas.
+3
+Dans le cadre de leur activité d'intervention, les policiers ainsi que le personnel du Centre d'engagement et d'alarmes disposent des renseignements relatifs à la personne à risques nécessaires à l'accomplissement de leurs tâches.
+4
+La personne à risques peut être informée de la communication des données
+faite conformément à l'alinéa 1. La communication de données la concernant
+est différée ou refusée en présence d'intérêts publics et privés prépondérants.
 5
 
 Dispositions diverses
@@ -834,7 +957,7 @@ Art. 40
 
 …
 
-17
+20
 
 551.1
 
@@ -879,7 +1002,7 @@ Assistance prêtée par des tiers
 L'Etat indemnise le tiers qui subit un dommage en prêtant assistance, spontanément ou sur demande, à un agent de la Police cantonale agissant dans
 l'exercice de ses fonctions. La procédure est réglée par la loi sur la responsabilité civile des collectivités publiques et de leurs agents, applicable par analogie.
 
-18
+21
 
 551.1
 
@@ -929,7 +1052,7 @@ circulation routière
 1
 La loi du 12 novembre 1981 d'application de la législation fédérale sur la
 circulation routière est modifiée comme suit:
-19
+22
 
 551.1
 
@@ -976,7 +1099,7 @@ Il fixe la date de son entrée en vigueur. 2)
 
 Date d'entrée en vigueur: 1er janvier 1992 (ACE 26.03.1991).
 
-20
+23
 
 551.1
 
@@ -1138,7 +1261,7 @@ modifié
 introduit
 modifié
 
-21
+24
 
 Entrée en
 vigueur
@@ -1279,6 +1402,28 @@ Elément touché
 11.09.2013
 11.09.2013
 12.12.2013
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
 
 Art. 3
 Art. 17
@@ -1309,6 +1454,28 @@ Art. 38c
 Art. 38d
 Art. 39
 Art. 42
+Art. 2 al. 1, f)
+Art. 4 al. 1
+Art. 7 al. 1
+Art. 10 al. 2
+Art. 11 al. 1
+Art. 13
+Art. 14 al. 1
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
+Art. 15 al. 1, c)
+Art. 18 al. 1
+Art. 20 al. 3
+Art. 20 al. 4
+Art. 25 al. 1
+Art. 26 al. 3
+Section 4.1a
+Art. 30f
+Art. 30g
+Art. 30h
+Art. 30i
+Art. 30j
+Art. 30k
 
 Type de
 modification
@@ -1341,6 +1508,30 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+25
 
 Entrée en
 vigueur
@@ -1373,28 +1564,30 @@ vigueur
 01.01.2014
 01.01.2014
 01.04.2014
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.1992
-01.01.2009
-01.12.1998
-01.01.2003
-01.01.2011
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2002
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Source (ROF depuis 2002)
-
 2010_066
 2010_066
 2010_066
@@ -1424,28 +1617,206 @@ Source (ROF depuis 2002)
 2013_070
 2013_070
 2013_130
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+
+551.1
+
+Police cantonale – L
+Adoption
+
+Elément touché
+
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+
+Art. 30l
+Art. 31b al. 1, b)
+Art. 31c
+Art. 31c al. 1
+Art. 31c al. 2
+Art. 31c al. 3
+Art. 31c al. 4
+Art. 31c al. 5
+Art. 31c al. 6
+Art. 31c al. 7
+Art. 31c al. 8
+Art. 33 al. 2
+Art. 33a al. 1
+Art. 33b al. 1
+Art. 33c al. 1
+Art. 33c al. 2
+Art. 33d
+Art. 38c al. 1
+Art. 38d al. 1ter
+Art. 38h
+
+Type de
+modification
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+
+Entrée en
+vigueur
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.1992
+01.01.2009
+01.07.2020
+01.12.1998
+01.01.2003
+01.01.2011
+01.07.2020
+01.01.2009
+01.01.2009
+01.01.2009
+01.07.2020
+01.01.2009
+01.01.2002
+01.01.2009
+01.07.2020
+01.07.2020
+01.01.2009
+01.01.2009
+01.07.2020
+01.07.2020
+01.01.2009
+01.07.2020
+01.07.2020
+
+Source (ROF depuis 2002)
+
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Préambule
+Art. 2 al. 1, f)
 Art. 3
 Art. 3
 Art. 3
+Art. 4 al. 1
 Art. 5
 Art. 6
 Art. 7
+Art. 7 al. 1
 Art. 9
 Art. 10
 Art. 10
+Art. 10 al. 2
+Art. 11 al. 1
 Art. 12
 Art. 13
+Art. 13
+Art. 14 al. 1
 Art. 15
+Art. 15 al. 1, a)
+Art. 15 al. 1, b)
 
 Type de
 modification
 acte de base
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -1458,44 +1829,71 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
 
 Adoption
 15.11.1990
 18.06.2008
+16.10.2019
 18.09.1997
 14.11.2002
 31.05.2010
+16.10.2019
 18.06.2008
 18.06.2008
 18.06.2008
+16.10.2019
 18.06.2008
 23.09.1999
 18.06.2008
+16.10.2019
+16.10.2019
 18.06.2008
 18.06.2008
+16.10.2019
+16.10.2019
 18.06.2008
+16.10.2019
+16.10.2019
 
-22
+26
 
 BL/AGS 1990 f 477 / d 485
 2008_068
+2019_082
 BL/AGS 1997 f 376 / d 383
 2002_120
 2010_066
+2019_082
 2008_068
 2008_068
 2008_068
+2019_082
 2008_068
 BL/AGS 1999 f 314 / d 319
 2008_068
+2019_082
+2019_082
 2008_068
 2008_068
+2019_082
+2019_082
 2008_068
+2019_082
+2019_082
 
 551.1
 
 Police cantonale – L
 Elément touché
+Art. 15 al. 1, c)
 Section 2a
 Art. 15a
 Art. 15b
@@ -1503,11 +1901,16 @@ Art. 15c
 Art. 17
 Art. 18
 Art. 18
+Art. 18 al. 1
 Art. 19
+Art. 20 al. 3
+Art. 20 al. 4
 Art. 24
 Art. 25
+Art. 25 al. 1
 Art. 26
 Art. 26
+Art. 26 al. 3
 Art. 27
 Art. 28
 Art. 30
@@ -1518,19 +1921,264 @@ Art. 30b
 Art. 30c
 Art. 30d
 Art. 30e
+Section 4.1a
+Art. 30f
+Art. 30g
+Art. 30h
+Art. 30i
+Art. 30j
+Art. 30k
+Art. 30l
 Section 4.2
 Art. 31
 Art. 31a
 Art. 31b
+Art. 31b al. 1, b)
 Art. 31c
+Art. 31c
+Art. 31c al. 1
+Art. 31c al. 2
+Art. 31c al. 3
+Art. 31c al. 4
+Art. 31c al. 5
+Art. 31c al. 6
+Art. 31c al. 7
+Art. 31c al. 8
+
+Type de
+modification
+abrogé
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+
+Adoption
+16.10.2019
+18.06.2008
+18.06.2008
+18.06.2008
+18.06.2008
+31.05.2010
+18.02.1991
+11.12.2002
+16.10.2019
+14.11.2002
+16.10.2019
+16.10.2019
+09.09.2009
+11.12.2002
+16.10.2019
+25.09.1991
+14.11.2002
+16.10.2019
+11.12.2002
+11.01.1994
+14.11.2002
+31.05.2010
+31.05.2010
+31.05.2010
+31.05.2010
+31.05.2010
+31.05.2010
+31.05.2010
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+31.05.2010
+31.05.2010
+31.05.2010
+31.05.2010
+16.10.2019
+31.05.2010
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+16.10.2019
+
+27
+
+Entrée en
+vigueur
+01.07.2020
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.1992
+01.01.2003
+01.07.2020
+01.01.2003
+01.07.2020
+01.07.2020
+01.01.2011
+01.01.2003
+01.07.2020
+01.01.1992
+01.01.2003
+01.07.2020
+01.01.2003
+01.01.1994
+01.01.2003
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2020
+01.01.2011
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+
+Source (ROF depuis 2002)
+2019_082
+2008_068
+2008_068
+2008_068
+2008_068
+2010_066
+FO 1991/8
+2002_149
+2019_082
+2002_120
+2019_082
+2019_082
+2009_096
+2002_149
+2019_082
+BL/AGS 1991 f 448 / d 455
+2002_120
+2019_082
+2002_149
+BL/AGS 1994 f 56 / d 57
+2002_120
+2010_066
+2010_066
+2010_066
+2010_066
+2010_066
+2010_066
+2010_066
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2010_066
+2010_066
+2010_066
+2010_066
+2019_082
+2010_066
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+2019_082
+
+551.1
+
+Police cantonale – L
+Elément touché
 Art. 31d
 Art. 31e
 Art. 32
 Art. 33
 Art. 33
+Art. 33 al. 2
 Art. 33a
+Art. 33a al. 1
 Art. 33b
+Art. 33b al. 1
 Art. 33c
+Art. 33c al. 1
+Art. 33c al. 2
+Art. 33d
 Art. 34
 Art. 35
 Art. 36
@@ -1545,99 +2193,89 @@ Art. 38a
 Art. 38b
 Art. 38c
 Art. 38c
+Art. 38c al. 1
 Art. 38d
 Art. 38d
+Art. 38d
+Art. 38d al. 1ter
+Art. 38e
+Art. 38f
+Art. 38f
+Art. 38g
+Art. 38h
+Art. 39
+Art. 40
+Art. 41a
+Art. 42
+Art. 42
+Art. 43
+Art. 51
+Art. 51a
 
 Type de
 modification
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 introduit
 introduit
 modifié
 modifié
+introduit
 modifié
 modifié
+introduit
+introduit
+introduit
 modifié
+introduit
+introduit
+modifié
+abrogé
+introduit
 modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-modifié
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
 
 Adoption
-18.06.2008
-18.06.2008
-18.06.2008
-18.06.2008
-31.05.2010
-18.02.1991
-11.12.2002
-14.11.2002
-09.09.2009
-11.12.2002
-25.09.1991
-14.11.2002
-11.12.2002
-11.01.1994
-14.11.2002
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
-31.05.2010
 31.05.2010
 31.05.2010
 31.05.2010
 12.10.2005
 31.05.2010
+16.10.2019
 11.09.2013
+16.10.2019
 11.09.2013
+16.10.2019
 11.09.2013
+16.10.2019
+16.10.2019
+16.10.2019
 31.05.2010
 31.05.2010
 10.05.2007
@@ -1652,48 +2290,43 @@ Adoption
 25.11.1994
 25.11.1994
 11.09.2013
+16.10.2019
 25.11.1994
 14.11.2002
+11.09.2013
+16.10.2019
+25.11.1994
+25.11.1994
+14.11.2002
+25.11.1994
+16.10.2019
+11.09.2013
+25.11.1994
+09.09.2009
+09.09.2009
+12.12.2013
+14.11.2002
+11.12.2002
+11.01.1994
 
-23
+28
 
 Entrée en
 vigueur
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2011
-01.01.1992
-01.01.2003
-01.01.2003
-01.01.2011
-01.01.2003
-01.01.1992
-01.01.2003
-01.01.2003
-01.01.1994
-01.01.2003
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2006
 01.01.2011
+01.07.2020
 01.01.2014
+01.07.2020
 01.01.2014
+01.07.2020
 01.01.2014
+01.07.2020
+01.07.2020
+01.07.2020
 01.01.2011
 01.01.2011
 01.07.2007
@@ -1708,45 +2341,40 @@ vigueur
 01.07.1995
 01.07.1995
 01.01.2014
+01.07.2020
 01.07.1995
 01.01.2003
+01.01.2014
+01.07.2020
+01.07.1995
+01.07.1995
+01.01.2003
+01.07.1995
+01.07.2020
+01.01.2014
+01.07.1995
+01.01.2011
+01.01.2010
+01.04.2014
+01.01.2003
+01.01.2003
+01.01.1994
 
 Source (ROF depuis 2002)
-2008_068
-2008_068
-2008_068
-2008_068
-2010_066
-FO 1991/8
-2002_149
-2002_120
-2009_096
-2002_149
-BL/AGS 1991 f 448 / d 455
-2002_120
-2002_149
-BL/AGS 1994 f 56 / d 57
-2002_120
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
-2010_066
 2010_066
 2010_066
 2010_066
 2005_104
 2010_066
+2019_082
 2013_070
+2019_082
 2013_070
+2019_082
 2013_070
+2019_082
+2019_082
+2019_082
 2010_066
 2010_066
 2007_057
@@ -1761,82 +2389,16 @@ BL/AGS 1994 f 599 / d 604
 BL/AGS 1994 f 599 / d 604
 BL/AGS 1994 f 599 / d 604
 2013_070
+2019_082
 BL/AGS 1994 f 599 / d 604
 2002_120
-
-551.1
-
-Police cantonale – L
-Elément touché
-Art. 38d
-Art. 38e
-Art. 38f
-Art. 38f
-Art. 38g
-Art. 39
-Art. 40
-Art. 41a
-Art. 42
-Art. 42
-Art. 43
-Art. 51
-Art. 51a
-
-Type de
-modification
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-
-Adoption
-11.09.2013
-25.11.1994
-25.11.1994
-14.11.2002
-25.11.1994
-11.09.2013
-25.11.1994
-09.09.2009
-09.09.2009
-12.12.2013
-14.11.2002
-11.12.2002
-11.01.1994
-
-24
-
-Entrée en
-vigueur
-01.01.2014
-01.07.1995
-01.07.1995
-01.01.2003
-01.07.1995
-01.01.2014
-01.07.1995
-01.01.2011
-01.01.2010
-01.04.2014
-01.01.2003
-01.01.2003
-01.01.1994
-
-Source (ROF depuis 2002)
 2013_070
+2019_082
 BL/AGS 1994 f 599 / d 604
 BL/AGS 1994 f 599 / d 604
 2002_120
 BL/AGS 1994 f 599 / d 604
+2019_082
 2013_070
 BL/AGS 1994 f 599 / d 604
 2009_096
