@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 680.100"
 title: "Benützungs- und Gebührenreglement Baslerhofscheune Bettingen"
 lang: "de"
-version: "2020-01-23"
-source: "https://www.lexfind.ch/tolv/186784/de"
+version: "2020-07-01"
+source: "https://www.lexfind.ch/tolv/215527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5222"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BeE 680.100
 
 Benützungs- und Gebührenreglement Baslerhofscheune Bettingen
 (Benützungs- und Gebührenreglement Baslerhofscheune)
-Vom 14. Dezember 2015 (Stand 23. Januar 2020)
+Vom 14. Dezember 2015 (Stand 1. Juli 2020)
 Der Gemeinderat Bettingen,
 gestützt auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016 1), 2)
 beschliesst:
@@ -145,35 +145,39 @@ Die Anzahl der Personen beschränkt sich auf 80 (Scheune) und 40 (Neubau).
 Es gelten folgende Öffnungszeiten für die Scheune wie für den Neubau:
 Montag bis Donnerstag 07:00 - 01:00 Uhr
 Freitag und Samstag 07:00 - 02:00 Uhr
-Sonntag / Feiertage
-07:00 - 23:00 Uhr 4)
+Sonntag / Feiertage 07:00 - 23:00 Uhr 4)
 3
-Für den Innenhof gelten folgende Nutzungszeiten:
-Montag bis Donnerstag 07:00 - 23:00 Uhr
-Freitag und Samstag 07:00 - 24:00 Uhr
+Für den Innenhof gelten folgende Nutzungszeiten: 07:00 - 23:00 Uhr 5)
+4
+Ein dauernder Aufenthalt im Innenhof ist aufgrund der Nachtruhe ab 23:00 Uhr zu vermeiden. 6)
 1
 2
 
 3)
 4)
+5)
+6)
 
 SG 365.110 § 5 Abs. 2
 Fassung vom 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
+Fassung vom 13. Januar 2020, in Kraft seit 1. Juli 2020 (KB 18.01.2020)
+Fassung vom 13. Januar 2020, in Kraft seit 1. Juli 2020 (KB 18.01.2020)
 
 2
 
 Benützungs- und Gebührenreglement Baslerhofscheune
+5
+6
 
 BeE 680.100
 
-Im Innenhof ist ab 22:00 Uhr die Nachtruhe zu beachten.
 Die Küche dient lediglich zur Warmhaltung angelieferter Speisen.
-6
-Der maximale Innenraumpegel darf einen Wert LAeq (10s) von: 5)
-a) 6) 82 dB(A) in der Scheune;
-b) 7) 86 dB(A) im Neubau
-4
-5
+Der maximale Innenraumpegel darf einen Wert LAeq (10s) von: 7)
+a) 8)
+82 dB(A) in der Scheune;
+9)
+b)
+86 dB(A) im Neubau
 
 nicht überschreiten. Veranstaltungen mit verstärkter Musik sind in beiden Veranstaltungsräumen auf
 maximal 22:00 Uhr beschränkt. Auf basslastige Musik ist vollständig zu verzichten.
@@ -189,9 +193,9 @@ Zufahrt und Parkierung
 Vor dem Gebäude stehen keine Parkplätze zur Verfügung. Das Parkieren von Motorfahrzeugen auf
 dem Areal der Baslerhofscheune und dem Restaurant ist untersagt. Parkflächen befinden sich beim
 Badi-Parkplatz und in der weiteren Umgebung auf der Allmend. Foodtrucks bis 3.5 Tonnen werden
-für die Zeit der Verpflegung im Innenhof geduldet. 8)
+für die Zeit der Verpflegung im Innenhof geduldet. 10)
 2
-Die Anlieferung zur Küche kann über den Innenhof (Fahrzeuge bis 3.5 Tonnen) oder über die Zufahrt zum Restaurant Baslerhof erfolgen. 9)
+Die Anlieferung zur Küche kann über den Innenhof (Fahrzeuge bis 3.5 Tonnen) oder über die Zufahrt zum Restaurant Baslerhof erfolgen. 11)
 1
 
 § 9
@@ -229,15 +233,15 @@ Gelegenheits- und Festwirtschaftsbewilligung
 
 Wer bei Festen und anderen vorübergehenden Veranstaltungen wirten möchte, d.h. gegen Entgelt Getränke und/oder Esswaren zum Konsum an Ort und Stelle anbieten will, benötigt hierfür eine Gelegenheits- und Festwirtschaftsbewilligung.
 2
-Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat BS 10).
+Bewilligungsbehörde ist das Bau- und Gastgewerbeinspektorat BS 12).
 1
 
-5)
-6)
 7)
 8)
 9)
 10)
+11)
+12)
 
 Fassung vom 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
 Eingefügt am 13. Januar 2020, in Kraft seit 23. Januar 2020 (KB 18.01.2020)
@@ -272,87 +276,101 @@ Dieses Reglement ist zu publizieren; es wird am 1. Januar 2016 wirksam.
 
 4
 
+Anhang BeE 680.100
+
 Benützungs- und Gebührenreglement Baslerhofscheune
-
-Anhang
-
-BeE 680.100
 
 Anhang zum Benützungs- und Gebührenreglement Baslerhofscheune
 Tarifmodell
+
 Scheune (ganzes
 Ensemble)
-Mo Do
-
-Reinigung nur Annexbau
-+ NK pro
-Benützung
-
-Fr - So
-pro Miete
-Feiertage
-
-Mo Do
 
 Reinigung
 + NK pro
 Benützung
 
+nur Annexbau
+
+Reinigung
++ NK pro
+Benützung
+
+Mo - Do
+
 Fr - So
-pro Miete
 Feiertage
 
-Einwohnerinnen gratis 200.00
-und Einwohner
+pro Miete
+
+Mo - Do
+
+Fr - So
+Feiertage
+
+pro Miete
+
+Einwohnerinnen und
+Einwohner
+
+gratis
+
+200.00
 
 150.00
 
-gratis 100.00
+gratis
+
+100.00
 
 40.00
 
 Auswärtige
 
-250.00 450.00
+250.00
+
+450.00
 
 150.00
 
-125.00 225.00
+125.00
+
+225.00
 
 40.00
 
-Firmen / kantonale Fachstellen*
+Firmen / kantonale
+Fachstellen *
 
-350.00 550.00
+350.00
+
+550.00
 
 150.00
 
-175.00 275.00
+175.00
+
+275.00
 
 40.00
 
-Bettinger
-Vereine
+Bettinger Vereine
 
-gratis 200.00
+gratis
+
+200.00
 
 150.00
 
-gratis 100.00
+gratis
+
+100.00
 
 40.00
 
-Bei 2-tägiger Benützung
-beträgt die Gebühr =
-Tagestarif plus 50%
-bei 3-tägiger Benützung
-beträgt die Gebühr =
-Tagestarif plus 75%
-Bei längerer dauernder Benützung
-legt der Gemeinderat die Gebühr fest
-
-*Aufpreis während Messezeiten
-möglich - der Gemeinderat legt die
-Gebühr fest
+Bei 2-tägiger Benützung beträgt die Gebühr = Tagestarif plus 50 %
+Bei 3-tägiger Benützung beträgt die Gebühr = Tagestarif plus 75 %
+Bei längerer dauernder Benützung legt der Gemeinderat die Gebühr fest
+* Aufpreis während Messezeiten möglich - der Gemeinderat legt die Gebühr fest
 
 1
