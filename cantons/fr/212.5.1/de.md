@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.1"
 title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.1/versions/5125/show_as_json"
+version: "2020-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.1/versions/6591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5805"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Kindes- und Erwachsenenschutz
 
 (KESG)
 
-vom 15.06.2012 (Fassung in Kraft getreten am 01.01.2013)
+vom 15.06.2012 (Fassung in Kraft getreten am 01.07.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>2</sup> Der Stillstand der Fristen gemäss Artikel 145 ZPO gilt für die Verfahren des Kindes- und Erwachsenenschutzes nicht.
 
-<sup>3</sup> In Ergänzung von Artikel 443 Abs. 2 ZGB kann der Staatsrat die Pflicht zur Meldung an die Kindes- und Erwachsenenschutzbehörde erweitern. Er kann überdies die betroffenen Personen vom Berufsgeheimnis befreien, damit sie der Behörde Meldung machen können. Des Weiteren koordiniert er die Melderechte und -pflichten im Sinne der Gesetzgebung über den Erwachsenen- und Kindesschutz mit dem Melderecht gemäss der Gesetzgebung über die Betäubungsmittel.
+<sup>3</sup> In Ergänzung zu den Artikeln 314d und 443 Abs. 2 ZGB kann der Staatsrat die Pflicht zur Meldung an die Kindes- und Erwachsenenschutzbehörde erweitern. Er kann überdies die betroffenen Personen vom Berufsgeheimnis befreien, damit sie der Behörde Meldung machen können. Des Weiteren koordiniert er die Melderechte und ‑pflichten im Sinne der Gesetzgebung über den Kindes- und Erwachsenenschutz mit dem Melderecht gemäss der Gesetzgebung über die Betäubungsmittel.
 
 # 2 Kindes- und Erwachsenenschutzbehörde
 
@@ -210,7 +210,9 @@ beschliesst:
 
 ###### Art. 21 Vollstreckung des Unterbringungsentscheids
 
-<sup>1</sup> Kann ein Unterbringungsentscheid nur unter Anwendung körperlichen Zwangs vollstreckt werden, so kann die Präsidentin oder der Präsident der Schutzbehörde oder die Ärztin oder der Arzt, die oder der die Unterbringung anordnet, über die Oberamtsperson den Einsatz der Polizei anfordern.
+<sup>1</sup> Kann ein Unterbringungsentscheid nur unter Anwendung körperlichen Zwangs vollstreckt werden, so kann die Präsidentin oder der Präsident der Schutzbehörde den Einsatz der Polizei anfordern.
+
+<sup>1a</sup> Kann ein Unterbringungsentscheid nur unter Anwendung körperlichen Zwangs vollstreckt werden, so kann die Ärztin oder der Arzt, die oder der die Unterbringung anordnet, über die Oberamtsperson den Einsatz der Polizei anfordern.
 
 <sup>2</sup> Die Person, die die Polizei angefordert hat, muss beim Einsatz anwesend sein, sofern nicht ausserordentliche Umstände vorliegen.
 
@@ -380,11 +382,17 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 15.06.2012 | Erlass | Grunderlass | 01.01.2013 | 2012_052 |
+| 16.10.2019 | Art. 21 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 16.10.2019 | Art. 21 Abs. 1a | eingefügt | 01.07.2020 | 2019_082 |
+| 24.06.2020 | Art. 1 Abs. 3 | geändert | 01.07.2020 | 2020_085 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 15.06.2012 | 01.01.2013 | 2012_052 |
+| Art. 1 Abs. 3 | geändert | 24.06.2020 | 01.07.2020 | 2020_085 |
+| Art. 21 Abs. 1 | geändert | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 21 Abs. 1a | eingefügt | 16.10.2019 | 01.07.2020 | 2019_082 |
 
 [^1]: Heute: Jugendamt.
