@@ -4,558 +4,209 @@ sr: "0.101.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/255"
 title: "Accord européen du 5 mars 1996 concernant les personnes participant aux procédures devant la Cour européenne des droits de l'homme"
 lang: "fr"
-version: "2016-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20160428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-255-20160428-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/255/20200702/fr/xml/fedlex-data-admin-ch-eli-cc-2000-255-20200702-fr-xml-5.xml"
+format: "akn"
 ---
+
+0.101.3
+
+<sup></sup>RO **2000** 1664
 
 Texte original
 
-0.101.3
+Accord européen<br>concernant les personnes participant aux procédures<br>devant la Cour européenne des droits de l’homme
 
-Accord européen
-concernant les personnes participant aux procédures
-devant la Cour européenne des droits de l’homme
-Conclu à Strasbourg le 5 mars 1996
-Signé par la Suisse le 27 août 19981
-Entré en vigueur pour la Suisse le 1er janvier 1999
+Conclu à Strasbourg le 5 mars 1996<br>Signé par la Suisse le 27 août 1998[^1]<br>Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 1999
 
-(Etat le 28 avril 2016)
+(État le 2 juillet 2020)
 
-Les Etats membres du Conseil de l’Europe,
+Les États membres du Conseil de l’Europe,
+
 signataires du présent Accord,
-vu la Convention de sauvegarde des droits de l’homme et des libertés fondamentales2, signée à Rome le 4 novembre 1950 (ci-après dénommée «la Convention»);
-vu l’Accord européen concernant les personnes participant aux procédures devant la
-Commission et la Cour européennes des droits de l’homme3, signé à Londres le
-6 mai 1969;
-vu le Protocole no 11 à la Convention, portant restructuration du mécanisme de
-contrôle établi par la Convention4, signé à Strasbourg le 11 mai 1994 (ci-après
-dénommé «Protocole no 11 à la Convention»), qui établit une nouvelle Cour permanente européenne des droits de l’homme (ci-après dénommée «la Cour») remplaçant
-la Commission et la Cour européennes des droits de l’homme;
-considérant, à la lumière de ce développement, qu’il est opportun, pour mieux atteindre les objectifs de la Convention, que les personnes participant aux procédures
-devant la Cour se voient accorder certaines immunités et facilités par un nouvel accord, l’Accord européen concernant les personnes participant aux procédures devant
-la Cour européenne des droits de l’homme (ci-après dénommé «l’Accord»),
+
+vu la Convention de sauvegarde des droits de l’homme et des libertés fondamentales[^2], signée à Rome le 4 novembre 1950 (ci-après dénommée «la Convention»),
+
+vu l’Accord européen concernant les personnes participant aux procédures devant la Commission et la Cour européennes des droits de l’homme[^3], signé à Londres le 6 mai 1969,
+
+vu le Protocole n<sup>o</sup> 11 à la Convention, portant restructuration du mécanisme de contrôle établi par la Convention[^4], signé à Strasbourg le 11 mai 1994 (ci-après dénommé «Protocole n<sup>o</sup> 11 à la Convention»), qui établit une nouvelle Cour permanente européenne des droits de l’homme (ci-après dénommée «la Cour») remplaçant la Commission et la Cour européennes des droits de l’homme,
+
+considérant, à la lumière de ce développement, qu’il est opportun, pour mieux atteindre les objectifs de la Convention, que les personnes participant aux procédures devant la Cour se voient accorder certaines immunités et facilités par un nouvel accord, l’Accord européen concernant les personnes participant aux procédures devant la Cour européenne des droits de l’homme (ci-après dénommé «l’Accord»),
+
 sont convenus de ce qui suit:
 
-Art. 1
-1. Les personnes auxquelles le présent Accord s’applique sont:
-a.
+###### Art. 1
 
-toutes les personnes qui participent à la procédure engagée devant la Cour,
-soit en tant que partie, soit comme représentant ou conseil d’une partie;
+<sup>1.</sup>
 
-b.
+Les personnes auxquelles le présent Accord s’applique sont:
 
-les témoins, les experts appelés par la Cour, ainsi que les autres personnes
-invitées par le Président de la Cour à participer à la procédure.
+- a. toutes les personnes qui participent à la procédure engagée devant la Cour, soit en tant que partie, soit comme représentant ou conseil d’une partie;
+- b. les témoins, les experts appelés par la Cour, ainsi que les autres personnes invitées par le Président de la Cour à participer à la procédure.
 
-RO 2000 1664
-1
-Sans réserve de ratification.
-2
-RS 0.101
-3
-RS 0.101.1
-4
-RS 0.101.09
+<sup>2.</sup> Aux fins d’application du présent Accord, le terme «Cour» désigne les comités, les chambres, le collège de la Grande Chambre, la Grande Chambre et les juges. L’expression «participer à la procédure» vise aussi toute communication tendant à l’introduction d’une requête dirigée contre un État partie à la Convention.
 
-1
+<sup>3.</sup> Dans le cas où, au cours de l’exercice par le Comité des Ministres des fonctions qui lui sont dévolues par application de l’art. 46, par. 2, de la Convention, une personne visée au par. 1 ci-dessus est appelée à comparaître devant lui ou à lui soumettre des déclarations écrites, les dispositions du présent Accord s’appliquent également à cette personne.
 
-0.101.3
+###### Art. 2
 
-Droits de l’homme et libertés fondamentales
+<sup>1.</sup> Les personnes visées au par. 1 de l’art. 1 du présent Accord jouissent de l’immunité de juridiction à l’égard de leurs déclarations faites oralement ou par écrit à la Cour, ainsi qu’à l’égard des pièces qu’elles lui soumettent.
 
-2. Aux fins d’application du présent Accord, le terme «Cour» désigne les comités,
-les chambres, le collège de la Grande Chambre, la Grande Chambre et les juges.
-L’expression «participer à la procédure» vise aussi toute communication tendant à
-l’introduction d’une requête dirigée contre un Etat partie à la Convention.
-3. Dans le cas où, au cours de l’exercice par le Comité des Ministres des fonctions
-qui lui sont dévolues par application de l’art. 46, par. 2, de la Convention, une personne visée au par. 1 ci-dessus est appelée à comparaître devant lui ou à lui soumettre des déclarations écrites, les dispositions du présent Accord s’appliquent également à cette personne.
-Art. 2
-1. Les personnes visées au par. 1 de l’art. 1 du présent Accord jouissent de
-l’immunité de juridiction à l’égard de leurs déclarations faites oralement ou par écrit
-à la Cour, ainsi qu’à l’égard des pièces qu’elles lui soumettent.
-2. Cette immunité ne s’applique pas à la communication en dehors de la Cour des
-déclarations faites ou de pièces produites devant la Cour.
-Art. 3
-1. Les Parties contractantes respectent le droit des personnes visées au par. 1 de
-l’art. 1 du présent Accord de correspondre librement avec la Cour.
-2. En ce qui concerne les personnes détenues, l’exercice de ce droit implique
-notamment que:
-a.
+<sup>2.</sup> Cette immunité ne s’applique pas à la communication en dehors de la Cour des déclarations faites ou de pièces produites devant la Cour.
 
-leur correspondance doit être transmise et leur être remise sans délai excessif
-et sans altération;
+###### Art. 3
 
-b.
+<sup>1.</sup> Les Parties contractantes respectent le droit des personnes visées au par. 1 de l’art. 1 du présent Accord de correspondre librement avec la Cour.
 
-ces personnes ne peuvent faire l’objet d’aucune mesure disciplinaire du fait
-d’une communication transmise à la Cour par les voies appropriées;
+<sup>2.</sup>
 
-c.
+En ce qui concerne les personnes détenues, l’exercice de ce droit implique notamment que:
 
-ces personnes ont le droit, au sujet d’une requête à la Cour et de toute procédure qui en résulte, de correspondre avec un conseil admis à plaider
-devant les tribunaux du pays où elles sont détenues et de s’entretenir avec lui
-sans pouvoir être entendues par quiconque d’autre.
+- a. leur correspondance doit être transmise et leur être remise sans délai excessif et sans altération;
+- b. ces personnes ne peuvent faire l’objet d’aucune mesure disciplinaire du fait d’une communication transmise à la Cour par les voies appropriées;
+- c. ces personnes ont le droit, au sujet d’une requête à la Cour et de toute procédure qui en résulte, de correspondre avec un conseil admis à plaider devant les tribunaux du pays où elles sont détenues et de s’entretenir avec lui sans pouvoir être entendues par quiconque d’autre.
 
-3. Dans l’application des paragraphes précédents, il ne peut y avoir d’ingérence
-d’une autorité publique que pour autant que cette ingérence est prévue par la loi et
-qu’elle constitue une mesure nécessaire, dans une société démocratique, à la sécurité
-nationale, à la recherche et à la poursuite d’une infraction pénale ou à la protection
-de la santé.
-Art. 4
-1. a.
+<sup>3.</sup> Dans l’application des paragraphes précédents, il ne peut y avoir d’ingérence d’une autorité publique que pour autant que cette ingérence est prévue par la loi et qu’elle constitue une mesure nécessaire, dans une société démocratique, à la sécurité nationale, à la recherche et à la poursuite d’une infraction pénale ou à la protection de la santé.
 
-Les Parties contractantes s’engagent à ne pas empêcher les personnes visées
-au par. 1 de l’art. 1 du présent Accord de circuler et de voyager librement
-pour assister à la procédure devant la Cour et en revenir.
+###### Art. 4
 
-b.
+- 1. a. Les Parties contractantes s’engagent à ne pas empêcher les personnes visées au par. 1 de l’art. 1 du présent Accord de circuler et de voyager librement pour assister à la procédure devant la Cour et en revenir.
+- b. Aucune autre restriction ne peut être imposée à ces mouvements et déplacements que celles qui, prévues par la loi, constituent des mesures nécessaires, dans une société démocratique, à la sécurité nationale, à la sûreté publique, au maintien de l’ordre public, à la prévention des infractions pénales, à la protection de la santé ou de la morale, ou à la protection des droits et libertés d’autrui.
+- 2. a. Dans les pays de transit et dans le pays où se déroule la procédure, ces personnes ne peuvent être ni poursuivies, ni détenues, ni soumises à aucune autre restriction de leur liberté individuelle en raison de faits ou condamnations antérieurs au commencement du voyage.
+- b. Toute Partie contractante peut, au moment de la signature, de la ratification, de l’acceptation ou de l’approbation de cet Accord, déclarer que les dispositions de ce paragraphe ne s’appliqueront pas à ses propres ressortissants. Une telle déclaration peut être retirée à tout moment par notification adressée au Secrétaire général du Conseil de l’Europe.
 
-Aucune autre restriction ne peut être imposée à ces mouvements et déplacements que celles qui, prévues par la loi, constituent des mesures nécessaires,
+<sup>3.</sup> Les Parties contractantes s’engagent à laisser rentrer ces personnes sur leur territoire lorsqu’elles y ont commencé leur voyage.
 
-2
+<sup>4.</sup> Les dispositions des par. 1 et 2 du présent article cessent de s’appliquer lorsque la personne intéressée a eu la possibilité, pendant quinze jours consécutifs après que sa présence a cessé d’être requise par la Cour, de rentrer dans le pays où son voyage a commencé.
 
-Personnes participant aux procédures devant la Cour européenne
-des droits de l’homme. Ac. européen
+<sup>5.</sup> En cas de conflit entre les obligations résultant pour une Partie contractante du par. 2 du présent article et celles résultant d’une convention du Conseil de l’Europe ou d’un traité d’extradition ou d’un autre traité relatif à l’entraide judiciaire en matière pénale conclu avec d’autres Parties contractantes, les dispositions du par. 2 du présent article l’emportent.
 
-0.101.3
+###### Art. 5
 
-dans une société démocratique, à la sécurité nationale, à la sûreté publique,
-au maintien de l’ordre public, à la prévention des infractions pénales, à la
-protection de la santé ou de la morale, ou à la protection des droits et libertés
-d’autrui.
-2. a.
+<sup>1.</sup> Les immunités et facilités sont accordées aux personnes visées au par. 1 de l’art. 1 du présent Accord uniquement en vue de leur assurer la liberté de parole et l’indépendance nécessaires à l’accomplissement de leurs fonctions, tâches ou devoirs, ou à l’exercice de leurs droits devant la Cour.
 
-Dans les pays de transit et dans le pays où se déroule la procédure, ces personnes ne peuvent être ni poursuivies, ni détenues, ni soumises à aucune
-autre restriction de leur liberté individuelle en raison de faits ou condamnations antérieurs au commencement du voyage.
+- 2. a. La Cour a seule qualité pour prononcer la levée totale ou partielle de l’immunité prévue au par. 1 de l’art. 2 du présent Accord; elle a non seulement le droit mais le devoir de lever l’immunité dans tous les cas où, à son avis, celle-ci entraverait le cours de la justice et où sa levée totale ou partielle ne nuirait pas au but défini au par. 1 du présent article.
+- b. L’immunité peut être levée par la Cour, soit d’office, soit à la demande de toute Partie contractante ou de toute personne intéressée.
+- c. Les décisions prononçant la levée d’immunité ou la refusant sont motivées.
 
-b.
+<sup>3.</sup> Si une Partie contractante atteste que la levée de l’immunité prévue au par. 1 de l’art. 2 du présent Accord est nécessaire aux fins de poursuites pour atteinte à la sécurité nationale, la Cour doit lever l’immunité dans la mesure spécifiée dans l’attestation.
 
-Toute Partie contractante peut, au moment de la signature, de la ratification,
-de l’acceptation ou de l’approbation de cet Accord, déclarer que les dispositions de ce paragraphe ne s’appliqueront pas à ses propres ressortissants.
-Une telle déclaration peut être retirée à tout moment par notification adressée au Secrétaire général du Conseil de l’Europe.
+<sup>4.</sup> En cas de découverte d’un fait de nature à exercer une influence décisive et qui, à l’époque de la décision refusant la levée d’immunité, était inconnu de l’auteur de la demande, ce dernier peut saisir la Cour d’une nouvelle demande.
 
-3. Les Parties contractantes s’engagent à laisser rentrer ces personnes sur leur territoire lorsqu’elles y ont commencé leur voyage.
-4. Les dispositions des par. 1 et 2 du présent article cessent de s’appliquer lorsque la
-personne intéressée a eu la possibilité, pendant quinze jours consécutifs après que sa
-présence a cessé d’être requise par la Cour, de rentrer dans le pays où son voyage a
-commencé.
-5. En cas de conflit entre les obligations résultant pour une Partie contractante du
-par. 2 du présent article et celles résultant d’une convention du Conseil de l’Europe
-ou d’un traité d’extradition ou d’un autre traité relatif à l’entraide judiciaire en
-matière pénale conclu avec d’autres Parties contractantes, les dispositions du par. 2
-du présent article l’emportent.
-Art. 5
-1. Les immunités et facilités sont accordées aux personnes visées au par. 1 de
-l’art. 1 du présent Accord uniquement en vue de leur assurer la liberté de parole et
-l’indépendance nécessaires à l’accomplissement de leurs fonctions, tâches ou
-devoirs, ou à l’exercice de leurs droits devant la Cour.
-2. a
+###### Art. 6
 
-La Cour a seule qualité pour prononcer la levée totale ou partielle de
-l’immunité prévue au par. 1 de l’art. 2 du présent Accord; elle a non seulement le droit mais le devoir de lever l’immunité dans tous les cas où, à son
-avis, celle-ci entraverait le cours de la justice et où sa levée totale ou partielle ne nuirait pas au but défini au par. 1 du présent article.
+Aucune des dispositions du présent Accord ne sera interprétée comme limitant ou dérogeant aux obligations assumées par les Parties contractantes en vertu de la Convention ou de ses protocoles.
 
-b.
+###### Art. 7
 
-L’immunité peut être levée par la Cour, soit d’office, soit à la demande de
-toute Partie contractante ou de toute personne intéressée.
+<sup>1.</sup>
 
-c.
+Le présent Accord est ouvert à la signature des États membres du Conseil de l’Europe qui peuvent exprimer leur consentement à être liés par:
 
-Les décisions prononçant la levée d’immunité ou la refusant sont motivées.
+- a. signature sans réserve de ratification, d’acceptation ou d’approbation; ou
+- b. signature sous réserve de ratification, d’acceptation ou d’approbation, suivie de ratification, d’acceptation ou d’approbation.
 
-3. Si une Partie contractante atteste que la levée de l’immunité prévue au par. 1 de
-l’art. 2 du présent Accord est nécessaire aux fins de poursuites pour atteinte à la
-sécurité nationale, la Cour doit lever l’immunité dans la mesure spécifiée dans
-l’attestation.
-3
+<sup>2.</sup> Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire général du Conseil de l’Europe.
 
-0.101.3
+###### Art. 8
 
-Droits de l’homme et libertés fondamentales
+<sup>1.</sup> Le présent Accord entrera en vigueur le premier jour du mois qui suit l’expiration d’une période d’un mois après la date à laquelle dix États membres du Conseil de l’Europe auront exprimé leur consentement à être liés par l’Accord, conformément aux dispositions de l’art. 7, si à cette date le Protocole n<sup>o</sup> 11 à la Convention est entré en vigueur, ou à la date d’entrée en vigueur du Protocole n<sup>o</sup> 11 à la Convention dans le cas contraire.
 
-4. En cas de découverte d’un fait de nature à exercer une influence décisive et qui, à
-l’époque de la décision refusant la levée d’immunité, était inconnu de l’auteur de la
-demande, ce dernier peut saisir la Cour d’une nouvelle demande.
-Art. 6
-Aucune des dispositions du présent Accord ne sera interprétée comme limitant ou
-dérogeant aux obligations assumées par les Parties contractantes en vertu de la Convention ou de ses protocoles.
-Art. 7
-1. Le présent Accord est ouvert à la signature des Etats membres du Conseil de
-l’Europe qui peuvent exprimer leur consentement à être liés par:
-a.
+<sup>2.</sup> Pour tout État membre qui exprimera ultérieurement son consentement à être lié par l’Accord, celui-ci entrera en vigueur le premier jour du mois qui suit l’expiration d’une période d’un mois après la date de la signature ou du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
-signature sans réserve de ratification, d’acceptation ou d’approbation; ou
+###### Art. 9
 
-b.
+<sup>1.</sup> Tout État contractant peut, au moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation, ou à tout autre moment par la suite, étendre l’application du présent Accord, par déclaration adressée au Secrétaire général du Conseil de l’Europe, à tout territoire désigné dans la déclaration et dont il assure les relations internationales ou pour lequel il est habilité à stipuler.
 
-signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
-de ratification, d’acceptation ou d’approbation.
+<sup>2.</sup> Le présent Accord entrera en vigueur à l’égard de tout territoire désigné en vertu du par. 1 le premier jour du mois qui suit l’expiration d’une période d’un mois après la date de réception de la déclaration par le Secrétaire général.
 
-2. Les instruments de ratification, d’acceptation ou d’approbation seront déposés
-près le Secrétaire général du Conseil de l’Europe.
-Art. 8
-1. Le présent Accord entrera en vigueur le premier jour du mois qui suit l’expiration
-d’une période d’un mois après la date à laquelle dix Etats membres du Conseil de
-l’Europe auront exprimé leur consentement à être liés par l’Accord, conformément
-aux dispositions de l’art. 7, si à cette date le Protocole no 11 à la Convention est entré en vigueur, ou à la date d’entrée en vigueur du Protocole no 11 à la Convention
-dans le cas contraire.
-2. Pour tout Etat membre qui exprimera ultérieurement son consentement à être lié
-par l’Accord, celui-ci entrera en vigueur le premier jour du mois qui suit l’expiration
-d’une période d’un mois après la date de la signature ou du dépôt de l’instrument de
-ratification, d’acceptation ou d’approbation.
-Art. 9
-1. Tout Etat contractant peut, au moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation, ou à tout autre moment par la suite, étendre
-l’application du présent Accord, par déclaration adressée au Secrétaire général du
-Conseil de l’Europe, à tout territoire désigné dans la déclaration et dont il assure les
-relations internationales ou pour lequel il est habilité à stipuler.
-2. Le présent Accord entrera en vigueur à l’égard de tout territoire désigné en vertu
-du par. 1 le premier jour du mois qui suit l’expiration d’une période d’un mois après
-la date de réception de la déclaration par le Secrétaire général.
-3. Toute déclaration faite en vertu du par. 1 pourra être retirée, en ce qui concerne
-tout territoire désigné dans cette déclaration, aux conditions prévues selon la procédure prévue pour la dénonciation par l’art. 10 du présent Accord.
-4
+<sup>3.</sup> Toute déclaration faite en vertu du par. 1 pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, aux conditions prévues selon la procédure prévue pour la dénonciation par l’art. 10 du présent Accord.
 
-Personnes participant aux procédures devant la Cour européenne
-des droits de l’homme. Ac. européen
+###### Art. 10
 
-0.101.3
+<sup>1.</sup> Le présent Accord demeurera en vigueur sans limitation de durée.
 
-Art. 10
-1. Le présent Accord demeurera en vigueur sans limitation de durée.
-2. Toute Partie contractante pourra, en ce qui la concerne, dénoncer le présent
-Accord en adressant une notification au Secrétaire général du Conseil de l’Europe.
-3. La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire général. Toutefois, une telle dénonciation ne peut avoir pour
-effet de délier la Partie contractante intéressée de toute obligation qui aurait pu naître
-en vertu du présent Accord à l’égard de toute personne visée au par. 1 de l’art. 1.
-Art. 11
-Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du Conseil:
-a.
+<sup>2.</sup> Toute Partie contractante pourra, en ce qui la concerne, dénoncer le présent Accord en adressant une notification au Secrétaire général du Conseil de l’Europe.
 
-toute signature;
+<sup>3.</sup> La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire général. Toutefois, une telle dénonciation ne peut avoir pour effet de délier la Partie contractante intéressée de toute obligation qui aurait pu naître en vertu du présent Accord à l’égard de toute personne visée au par. 1 de l’art. 1.
 
-b.
+###### Art. 11
 
-le dépôt de tout instrument de ratification, d’acceptation ou d’approbation;
+Le Secrétaire général du Conseil de l’Europe notifiera aux États membres du Conseil:
 
-c.
+- a. toute signature;
+- b. le dépôt de tout instrument de ratification, d’acceptation ou d’approbation;
+- c. toute date d’entrée en vigueur du présent Accord, conformément à ses art. 8 et 9;
+- d. tout autre acte, notification ou communication ayant trait au présent Accord.
 
-toute date d’entrée en vigueur du présent Accord, conformément à ses art. 8
-et 9;
+*En foi de quoi*, les soussignés, dûment autorisés à cet effet, ont signé le présent Accord.
 
-d.
+Fait à Strasbourg, le 5 mars 1996, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe.
 
-tout autre acte, notification ou communication ayant trait au présent Accord.
-
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
-Accord.
-Fait à Strasbourg, le 5 mars 1996, en français et en anglais, les deux textes faisant
-également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
-l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 (Suivent les signatures)
 
-5
+Champ d’application le 2 juillet 2020
 
-0.101.3
-
-Droits de l’homme et libertés fondamentales
-
-Champ d’application le 28 avril 20165
-Etats parties
-
-Ratification
-Signature sans
-réserve de ratification
-(Si)
-
-Albanie
-Allemagne
-Andorre
-Autriche
-Belgique
-Bulgarie*
-Chypre
-Croatie*
-Danemark
-Espagne*
-Estonie*
-Finlande
-France*
-Géorgie*
-Grèce*
-Hongrie*
-Irlande
-Islande
-Italie*
-Lettonie*
-Liechtenstein*
-Lituanie
-Luxembourg
-Malta*
-Moldova*
-Monaco*
-Norvège
-Pays-Bas* a
-Aruba
-Curaçao
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Sint Maarten
-Pologne*
-République tchèque*
-Roumanie
-Royaume-Uni
-Guernsey
-
-26 février
-11 septembre
-24 novembre
-10 janvier
-29 juin
-31 mai
-9 février
-2 décembre
-28 août
-19 janvier
-9 janvier
-23 décembre
-17 novembre
-10 mai
-7 février
-1er avril
-7 mai
-4 novembre
-6 mars
-27 juillet
-21 janvier
-18 février
-12 mars
-5 février
-8 novembre
-19 mars
-12 décembre
-21 janvier
-21 janvier
-21 janvier
-
-2003
-2001
-1998
-2001
-2000
-2001
-2000
-1999
-1998
-2001
-2012
-1998
-1998
-2001 Si
-2005
-1998
-1999
-1998
-1998
-2006
-1999 Si
-2003
-1999
-2015
-2001
-2007
-2001 Si
-1997
-1997
-1997
-
-1er avril
-1er novembre
-1er janvier
-1er mars
-1er août
-1er juillet
-1er avril
-1er février
-1er janvier
-1er mars
-1er mars
-1er février
-1er janvier
-1er juillet
-1er avril
-1er janvier
-1er juillet
-1er janvier
-1er janvier
-1er septembre
-1er mars
-1er avril
-1er mai
-1er avril
-1er janvier
-1er mai
-1er février
-1er janvier
-1er janvier
-1er janvier
-
-2003
-2001
-1999
-2001
-2000
-2001
-2000
-2000
-1999
-2001
-2012
-1999
-1999
-2001
-2005
-1999
-1999
-1999
-1999
-2006
-1999
-2003
-1999
-2015
-2002
-2007
-2002
-1999
-1999
-1999
-
-21 janvier
-21 janvier
-6 décembre
-24 juin
-9 avril
-9 novembre
-3 mars
-
-1997
-1997
-2012
-1998
-1999
-2001
-2015
-
-1er janvier
-1er janvier
-1er février
-1er janvier
-1er juin
-1er janvier
-3 mars
-
-1999
-1999
-2013
-1999
-1999
-2002
-2015
-
-5
-
-6
-
-Entrée en vigueur
-
-RO 2000 1664, 2003 2225, 2005 1905, 2009 1129, 2013 1229, 2016 1319.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
-
-0.101.3
-
-Personnes participant aux procédures devant la Cour européenne
-des droits de l’homme. Ac. européen
-
-Etats parties
-
-Ratification
-Signature sans
-réserve de ratification
-(Si)
-
-Ile de Man
-Saint-Marin
-Slovaquie*
-Slovénie
-Suède
-Suisse*
-Turquie*
-Ukraine
-
-2 octobre
-28 août
-21 mai
-29 novembre
-30 septembre
-27 août
-6 octobre
-4 novembre
-
-Entrée en vigueur
-
-2003
-2015
-2003
-2001
-1998
-1998 Si
-2004
-2004
-
-1er novembre
-1er octobre
-1er juillet
-1er janvier
-1er janvier
-1er janvier
-1er décembre
-1er janvier
-
-2003
-2015
-2003
-2002
-1999
-1999
-2004
-2005
-
-* Réserves et déclarations.
-
-a
-
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-Pour le Royaume en Europe.
+| États parties | Ratification<br>Signature sans <br>réserve de ratification (Si) |  | Entrée en vigueur |  |
+|---|---|---|---|---|
+| Albanie | 26 février | 2003 | 1<sup>er</sup> avril | 2003 |
+| Allemagne | 11 septembre | 2001 | 1<sup>er</sup> novembre | 2001 |
+| Andorre | 24 novembre | 1998 | 1<sup>er</sup> janvier | 1999 |
+| Autriche | 10 janvier | 2001 | 1<sup>er</sup> mars | 2001 |
+| Belgique | 29 juin | 2000 | 1<sup>er</sup> août | 2000 |
+| Bulgarie* | 31 mai | 2001 | 1<sup>er</sup> juillet | 2001 |
+| Chypre | 9 février | 2000 | 1<sup>er</sup> avril | 2000 |
+| Croatie* | 2 décembre | 1999 | 1<sup>er</sup> février | 2000 |
+| Danemark | 28 août | 1998 | 1<sup>er</sup> janvier | 1999 |
+| Espagne* | 19 janvier | 2001 | 1<sup>er</sup> mars | 2001 |
+| Estonie* | 9 janvier | 2012 | 1<sup>er</sup> mars | 2012 |
+| Finlande | 23 décembre | 1998 | 1<sup>er</sup> février | 1999 |
+| France* | 17 novembre | 1998 | 1<sup>er</sup> janvier | 1999 |
+| Géorgie* | 10 mai | 2001 Si | 1<sup>er</sup> juillet | 2001 |
+| Grèce* | 7 février | 2005 | 1<sup>er</sup> avril | 2005 |
+| Hongrie* | 1<sup>er</sup> avril | 1998 | 1<sup>er</sup> janvier | 1999 |
+| Irlande | 7 mai | 1999 | 1<sup>er</sup> juillet | 1999 |
+| Islande | 4 novembre | 1998 | 1<sup>er</sup> janvier | 1999 |
+| Italie* | 6 mars | 1998 | 1<sup>er</sup> janvier | 1999 |
+| Lettonie* | 27 juillet | 2006 | 1<sup>er</sup> septembre | 2006 |
+| Liechtenstein* | 21 janvier | 1999 Si | 1<sup>er</sup> mars | 1999 |
+| Lituanie | 18 février | 2003 | 1<sup>er</sup> avril | 2003 |
+| Luxembourg | 12 mars | 1999 | 1<sup>er</sup> mai | 1999 |
+| Malta<sup>*</sup> | 5 février | 2015 | 1<sup>er</sup> avril | 2015 |
+| Moldova* | 8 novembre | 2001 | 1<sup>er</sup> janvier | 2002 |
+| Monaco* | 19 mars | 2007 | 1<sup>er</sup> mai | 2007 |
+| Norvège | 12 décembre | 2001 Si | 1<sup>er</sup> février | 2002 |
+| Pays-Bas* <sup>a</sup> | 21 janvier | 1997 | 1<sup>er</sup> janvier | 1999 |
+| [tab] Aruba | 21 janvier | 1997 | 1<sup>er</sup> janvier | 1999 |
+| Curaçao | 21 janvier | 1997 | 1<sup>er</sup> janvier | 1999 |
+| Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 21 janvier | 1997 | 1<sup>er</sup> janvier | 1999 |
+| Sint Maarten | 21 janvier | 1997 | 1<sup>er</sup> janvier | 1999 |
+| Pologne* | 6 décembre | 2012 | 1<sup>er</sup> février | 2013 |
+| Portugal | 11 avril | 2018 | 1<sup>er</sup> juin | 2018 |
+| République tchèque* | 24 juin | 1998 | 1<sup>er</sup> janvier | 1999 |
+| Roumanie | 9 avril | 1999 | 1<sup>er</sup> juin | 1999 |
+| Royaume-Uni | 9 novembre | 2001 | 1<sup>er</sup> janvier | 2002 |
+| Guernsey | 3 mars | 2015 | 3 mars | 2015 |
+| [tab] Île de Man | 2 octobre | 2003 | 1<sup>er</sup> novembre | 2003 |
+| Saint-Marin | 28 août | 2015 | 1<sup>er</sup> octobre | 2015 |
+| Slovaquie* | 21 mai | 2003 | 1<sup>er</sup> juillet | 2003 |
+| Slovénie | 29 novembre | 2001 | 1<sup>er</sup> janvier | 2002 |
+| Suède | 30 septembre | 1998 | 1<sup>er</sup> janvier | 1999 |
+| Suisse* | 27 août | 1998 Si | 1<sup>er</sup> janvier | 1999 |
+| Turquie* | 6 octobre | 2004 | 1<sup>er</sup> décembre | 2004 |
+| Ukraine | 4 novembre | 2004 | 1<sup>er</sup> janvier | 2005 |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
-Suisse
-En raison d’une erreur de transmission, la signature dudit Accord n’a pas pu être
-assortie de la déclaration suivante du Conseil fédéral suisse, qui devrait être dûment
-reflétée dans le procès-verbal de signature.
-«Les dispositions du par. 2, let. a, de l’art. 4, de l’accord ne s’appliqueront pas aux
-ressortissants suisses poursuivis ou condamnés en Suisse pour un crime grave contre
-l’Etat, la défense nationale ou la puissance défensive du pays.»
 
-7
+**Suisse**
 
-0.101.3
+En raison d’une erreur de transmission, la signature dudit Accord n’a pas pu être assortie de la déclaration suivante du Conseil fédéral suisse, qui devrait être dûment reflétée dans le procès-verbal de signature.
 
-8
+«Les dispositions du par. 2, let. a, de l’art. 4, de l’accord ne s’appliqueront pas aux ressortissants suisses poursuivis ou condamnés en Suisse pour un crime grave contre l’État, la défense nationale ou la puissance défensive du pays.»
 
-Droits de l’homme et libertés fondamentales
+[^1]: Sans réserve de ratification.
+[^2]: RS 0.101
+[^3]: RS 0.101.1
+[^4]: RS 0.101.09
