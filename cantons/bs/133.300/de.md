@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "133.300"
 title: "Verordnung über das Vernehmlassungsverfahren"
 lang: "de"
-version: "2007-02-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/133.300/versions/3157/show_as_json"
+version: "2020-07-02"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/133.300/versions/4944/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4616"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Vernehmlassungsverfahren
 
 (Vernehmlassungsverordnung)
 
-Vom 13. Februar 2007 (Stand 18. Februar 2007)
+Vom 13. Februar 2007 (Stand 2. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -43,7 +43,9 @@ beschliesst:
 
 ###### § 4 Frist
 
-<sup>1</sup> Die Vernehmlassungsfrist beträgt mindestens zwei Monate.
+<sup>1</sup> Die Vernehmlassungsfrist beträgt mindestens drei Monate. \*
+
+<sup>2</sup> Bei Dringlichkeit kann das zur Vernehmlassung ermächtigte Departement die Frist ausnahmsweise verkürzen. Dies ist in der Mitteilung an die Adressaten sachlich zu begründen. \*
 
 ###### § 5 Bekanntgabe
 
@@ -71,12 +73,16 @@ KB 17.02.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.02.2007 | 18.02.2007 | Erlass | Erstfassung | KB 17.02.2007 |
+| 23.06.2020 | 02.07.2020 | § 4 Abs. 1 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 02.07.2020 | § 4 Abs. 2 | eingefügt | KB 27.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.02.2007 | 18.02.2007 | Erstfassung | KB 17.02.2007 |
+| § 4 Abs. 1 | 23.06.2020 | 02.07.2020 | geändert | KB 27.06.2020 |
+| § 4 Abs. 2 | 23.06.2020 | 02.07.2020 | eingefügt | KB 27.06.2020 |
 
 [^1]: SG 111.100.
 [^2]: Wirksam seit 18. 2. 2007.
