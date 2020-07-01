@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.120"
 title: "Reglement über das Dolmetscherwesen an den Gerichten"
 lang: "de"
-version: "2018-05-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.120/versions/4776/show_as_json"
+version: "2020-07-02"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.120/versions/4945/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5245"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über das Dolmetscherwesen an den Gerichten
 
-Vom 1. November 2016 (Stand 24. Mai 2018)
+Vom 1. November 2016 (Stand 2. Juli 2020)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 ###### § 2 Funktion
 
-<sup>1</sup> Das Verzeichnis der Gerichtsdolmetschenden dient den Gerichten des Kantons Basel-Stadt dazu, geeignete Personen für Dolmetscheraufträge auswählen zu können.
+<sup>1</sup> Das Verzeichnis der Gerichtsdolmetschenden dient den Gerichten, Rekurskommissionen und Schlichtungsstellen des Kantons Basel-Stadt dazu, geeignete Personen für Dolmetscheraufträge auswählen zu können. \*
 
-<sup>2</sup> Die Aufnahme in das Verzeichnis der Gerichtsdolmetschenden begründet kein Vertragsverhältnis zwischen der betreffenden Person und den Gerichten sowie keinen Anspruch auf Erteilung und keine Pflicht zur Übernahme von Aufträgen.
+<sup>2</sup> Die Aufnahme in das Verzeichnis der Gerichtsdolmetschenden begründet kein Vertragsverhältnis sowie keinen Anspruch auf Erteilung und keine Pflicht zur Übernahme von Aufträgen. \*
 
 <sup>3</sup> Bei Bedarf können auch Dolmetschende eingesetzt werden, die nicht im Verzeichnis eingetragen sind.
 
@@ -72,7 +72,7 @@ beschliesst:
 
 <sup>1</sup> Folgende Stellen haben das Recht zur Einsichtnahme in das Verzeichnis der Gerichtsdolmetschenden:
 
-- a) Auftraggebende Stellen der Gerichte des Kantons Basel-Stadt in die Daten gemäss § 3 Abs. 1 lit. a – e,
+- a) \* Auftraggebende Stellen der Gerichte, Rekurskommissionen und Schlichtungsstellen des Kantons Basel-Stadt in die Daten gemäss § 3 Abs. 1 lit. a - e,
 - b) der dezentrale und zentrale Personaldienst[^2] in das gesamte Verzeichnis,
 - c) die eingetragene Person in Bezug auf ihren Eintrag.
 
@@ -135,7 +135,7 @@ beschliesst:
 
 Schlussbestimmung
 
-Dieses Reglement ist zu publizieren. Es wird sofort wirksam.[^5]
+Diese Änderung ist zu publizieren; sie tritt am fünften Tag nach der Publikation in Kraft.
 
 KB 11.01.2017
 
@@ -146,12 +146,18 @@ KB 11.01.2017
 | 01.11.2016 | 12.01.2017 | Erlass | Erstfassung | KB 11.01.2017 |
 | 16.04.2018 | 24.05.2018 | § 6 Abs. 3 | geändert | KB 19.05.2018 |
 | 16.04.2018 | 24.05.2018 | § 10 Abs. 4<sup>bis</sup> | eingefügt | KB 19.05.2018 |
+| 16.06.2020 | 02.07.2020 | § 2 Abs. 1 | geändert | KB 27.06.2020 |
+| 16.06.2020 | 02.07.2020 | § 2 Abs. 2 | geändert | KB 27.06.2020 |
+| 16.06.2020 | 02.07.2020 | § 5 Abs. 1, lit. a) | geändert | KB 27.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.11.2016 | 12.01.2017 | Erstfassung | KB 11.01.2017 |
+| § 2 Abs. 1 | 16.06.2020 | 02.07.2020 | geändert | KB 27.06.2020 |
+| § 2 Abs. 2 | 16.06.2020 | 02.07.2020 | geändert | KB 27.06.2020 |
+| § 5 Abs. 1, lit. a) | 16.06.2020 | 02.07.2020 | geändert | KB 27.06.2020 |
 | § 6 Abs. 3 | 16.04.2018 | 24.05.2018 | geändert | KB 19.05.2018 |
 | § 10 Abs. 4<sup>bis</sup> | 16.04.2018 | 24.05.2018 | eingefügt | KB 19.05.2018 |
 
@@ -159,4 +165,3 @@ KB 11.01.2017
 [^2]: § 5 Abs. 1 lit. b: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
 [^3]: SR 311.0
 [^4]: Diese Richtlinien können auf der Webseite des Appellationsgerichts eingesehen werden.
-[^5]: Wirksam seit 12. 1. 2017.
