@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.120"
 title: "Reglement über das Dolmetscherwesen an den Gerichten"
 lang: "de"
-version: "2018-05-24"
-source: "https://www.lexfind.ch/tolv/186802/de"
+version: "2020-07-02"
+source: "https://www.lexfind.ch/tolv/189000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5245"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Dolmetscherwesen an Gerichten: Reglement
 154.120
 
 Reglement über das Dolmetscherwesen an den Gerichten
-Vom 1. November 2016 (Stand 24. Mai 2018)
+Vom 1. November 2016 (Stand 2. Juli 2020)
 Der Gerichtsrat des Kantons Basel-Stadt,
 gestützt auf § 9 Abs. 2 Ziff. 6 des Gesetzes betreffend die Organisation der Gerichte und der Staats anwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1),
 beschliesst:
@@ -34,11 +34,11 @@ Es gilt auch für die Mitarbeitenden von juristischen Personen, welche Übersetz
 
 Funktion
 
-Das Verzeichnis der Gerichtsdolmetschenden dient den Gerichten des Kantons Basel-Stadt dazu, geeignete Personen für Dolmetscheraufträge auswählen zu können.
+Das Verzeichnis der Gerichtsdolmetschenden dient den Gerichten, Rekurskommissionen und
+Schlichtungsstellen des Kantons Basel-Stadt dazu, geeignete Personen für Dolmetscheraufträge auswählen zu können. 2)
 2
 Die Aufnahme in das Verzeichnis der Gerichtsdolmetschenden begründet kein Vertragsverhältnis
-zwischen der betreffenden Person und den Gerichten sowie keinen Anspruch auf Erteilung und keine
-Pflicht zur Übernahme von Aufträgen.
+sowie keinen Anspruch auf Erteilung und keine Pflicht zur Übernahme von Aufträgen. 3)
 3
 Bei Bedarf können auch Dolmetschende eingesetzt werden, die nicht im Verzeichnis eingetragen
 sind.
@@ -75,8 +75,12 @@ korrekt, vollständig und rasch mündlich oder schriftlich übersetzen kann.
 1
 
 1)
+2)
+3)
 
 SG 154.100
+Fassung vom 16. Juni 2020, in Kraft seit 2. Juli 2020 (KB 27.06.2020)
+Fassung vom 16. Juni 2020, in Kraft seit 2. Juli 2020 (KB 27.06.2020)
 
 1
 
@@ -104,10 +108,9 @@ besteht. Auch bei Eignung besteht kein Anspruch auf Aufnahme.
 Einsicht in das Verzeichnis
 
 Folgende Stellen haben das Recht zur Einsichtnahme in das Verzeichnis der Gerichtsdolmetschenden:
-a)
-Auftraggebende Stellen der Gerichte des Kantons Basel-Stadt in die Daten gemäss § 3 Abs. 1
-lit. a – e,
-b) der dezentrale und zentrale Personaldienst 2) in das gesamte Verzeichnis,
+a) 4) Auftraggebende Stellen der Gerichte, Rekurskommissionen und Schlichtungsstellen des
+Kantons Basel-Stadt in die Daten gemäss § 3 Abs. 1 lit. a - e,
+b) der dezentrale und zentrale Personaldienst 5) in das gesamte Verzeichnis,
 c)
 die eingetragene Person in Bezug auf ihren Eintrag.
 1
@@ -123,7 +126,7 @@ angehören. Die Vertretung des Strafgerichts nimmt auch die Interessen des Jugen
 die Vertretung des Appellationsgerichts jene des Gerichts für fürsorgerische Unterbringungen.
 3
 Für die Teilnahme am Kurs einschliesslich Prüfung wird eine Gebühr erhoben. Diese liegt zwischen
-Fr. 400 und Fr. 600 und richtet sich nach den dem Appellationsgericht von der externen Kursanbieterin oder vom externen Kursanbieter in Rechnung gestellten Kosten. 3)
+Fr. 400 und Fr. 600 und richtet sich nach den dem Appellationsgericht von der externen Kursanbieterin oder vom externen Kursanbieter in Rechnung gestellten Kosten. 6)
 1
 2
 
@@ -148,9 +151,11 @@ konkreten Auftrag eines Gerichts für einen Einsatz annimmt.
 Die Bestimmungen des Obligationenrechts über den einfachen Auftrag finden sinngemäss Anwendung, soweit dieses Reglement keine besondere Regelung enthält.
 1
 
-2)
-3)
+4)
+5)
+6)
 
+Fassung vom 16. Juni 2020, in Kraft seit 2. Juli 2020 (KB 27.06.2020)
 § 5 Abs. 1 lit. b: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
 Fassung vom 16. April 2018, in Kraft seit 24. Mai 2018 (KB 19.05.2018)
 
@@ -166,7 +171,7 @@ Pflichten der Gerichtsdolmetschenden
 
 Die Gerichtsdolmetschenden übertragen die Aussagen und Texte vollständig und möglichst wortgetreu in der direkten Rede. Sie enthalten sich dabei jeglicher eigenen Deutung und Parteinahme.
 2
-Die Gerichtsdolmetschenden sind zur wahrheitsgemässen Übersetzung (Art. 307 des Schweizerischen Strafgesetzbuches StGB) 4) und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB) verpflichtet. Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängi ger Zustimmung des auftraggebenden Gerichts zulässig.
+Die Gerichtsdolmetschenden sind zur wahrheitsgemässen Übersetzung (Art. 307 des Schweizerischen Strafgesetzbuches StGB) 7) und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB) verpflichtet. Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängi ger Zustimmung des auftraggebenden Gerichts zulässig.
 3
 Die Gerichtsdolmetschenden informieren das auftraggebende Gericht unaufgefordert, wenn Ausschluss-, Ablehnungs- oder Ausstandsgründe im Sinne der einschlägigen Prozessordnungen oder Verfahrensgesetze vorliegen oder neu entstehen können.
 4
@@ -179,7 +184,7 @@ Präsidialdepartements
 Vergütung und Auslagenersatz
 
 Die Entschädigung für Übersetzungseinsätze richtet sich nach den Richtlinien betreffend Entschädigung der Übersetzungsdienste in der Verwaltung und an den Gerichten des Kantons Basel-Stadt vom
-13. Mai 2003 5).
+13. Mai 2003 8).
 2
 Wird ein Dolmetschereinsatz von einem Gericht mindestens 24 Stunden vor Beginn des Einsatzes
 abgesagt, ist keine Entschädigung geschuldet. Bei späterer Absage sowie vorzeitiger Entlassung der
@@ -196,7 +201,7 @@ Bei einem Anfahrtsweg von mehr als 50 km werden 2/3 der Wegzeit als Aufwand verg
 Fahrspesenentschädigung ausgerichtet.
 4bis
 Ist eine Vorbereitung der Verhandlungen durch die Gerichtsdolmetschenden erforderlich, wird dafür eine pauschale Entschädigung für eine halbe Stunde ausgerichtet. In sehr aufwändigen Fällen wird
-diese entsprechend erhöht. 6)
+diese entsprechend erhöht. 9)
 5
 Individuelle Abreden im Einzelfall bleiben vorbehalten.
 6
@@ -205,9 +210,9 @@ Die Vergütung erfolgt monatlich gestützt auf die von den Dolmetscherinnen und 
 Für ihre Tätigkeit im Auftrag von Gerichtsbehörden gelten die Gerichtsdolmetschenden sozialversicherungsrechtlich als Unselbstständigerwerbende, sofern sie nicht nachweisen, dass sie von der zuständigen Ausgleichskasse dafür als Selbstständigerwerbende anerkannt worden sind.
 3
 
-4)
-5)
-6)
+7)
+8)
+9)
 
 SR 311.0
 Diese Richtlinien können auf der Webseite des Appellationsgerichts eingesehen werden.
@@ -230,10 +235,6 @@ neue Verzeichnis der Gerichtsdolmetschenden übernommen, sofern sie an der Umfra
 1
 
 Schlussbestimmung
-Dieses Reglement ist zu publizieren. Es wird sofort wirksam. 7)
-
-7)
-
-Wirksam seit 12. 1. 2017.
+Diese Änderung ist zu publizieren; sie tritt am fünften Tag nach der Publikation in Kraft.
 
 4
