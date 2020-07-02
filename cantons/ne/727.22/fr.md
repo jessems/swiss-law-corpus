@@ -3,31 +3,27 @@ jurisdiction: "NE"
 number: "727.22"
 title: "Arrêté portant sur la mise à disposition d’un site provisoire pour le séjour des convois nomades suisses"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/64872/fr"
+version: "2020-07-03"
+source: "https://www.lexfind.ch/tolv/190924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12528"
 format: "pdf"
 ---
 
 727.22
-23
-mai
-2018
+1er
+juillet
+2020
 
 Arrêté
 portant sur la mise à disposition d’un site provisoire pour
 le séjour des convois nomades suisses
 
-État au
-er
-1 juin 2018
-
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi sur le stationnement des communautés nomades (LSCN), du 20
-février 20181) ;
+vu la loi sur le stationnement des communautés nomades (LSCN), du
+20 février 20181) ;
 vu la loi fédérale sur le commerce itinérant, du 23 mars 20012) ;
 vu les recommandations du 31 octobre 2013 relatives au stationnement de
-gens du voyage en Suisse latine, prises par la Conférence latine des chefs
+gens du voyage en Suisse latine, prises par la Conférence latine des chef-fe-s
 des départements de justice et police ;
 sur la proposition du conseiller d'État, chef du Département du développement
 territorial et de l'environnement,
@@ -37,7 +33,7 @@ But et objet
 
 Article premier 1Le présent arrêté a pour but de mettre à disposition à titre
 temporaire, un site provisoire pour le séjour des convois des communautés
-nomades suisses au sens de la LSCN sur une partie du bien-fonds n° 4511 du
+nomades suisses au sens de la LSCN sur une partie du bien-fonds N° 4511 du
 cadastre de Boudry, propriété de l’État de Neuchâtel.
 2
 
@@ -46,9 +42,12 @@ précité.
 Période
 d’ouverture
 
-Art. 2 Le site provisoire est ouvert du 1er juin au 31 août 2018. Des
-fermetures temporaires peuvent intervenir pour des manifestations
+Art. 2 1Le site provisoire est ouvert du 3 juillet 2020 au 18 septembre 2020.
+Des fermetures temporaires peuvent intervenir pour des manifestations
 particulières.
+2
+
+Le site provisoire peut être fermé à tout moment pour des raisons sanitaires.
 
 Durée du séjour
 
@@ -65,26 +64,23 @@ Art. 4 La capacité maximale du site provisoire est de 20 caravanes.
 
 Annonce
 
-Art. 5 1Les utilisateurs du site provisoire annoncent au moins 24 heures à
-l’avance la date de leur arrivée et de leur départ à la police neuchâteloise, au
-numéro de téléphone +41 32 889 80 80, les jours ouvrables du lundi au
-vendredi de 9h00 à 12h00 et de 14h00 à 17h00.
-2
+Art. 5 1Les utilisateurs ou les utilisatrices du site provisoire annoncent au
+moins 24 heures à l’avance la date de leur arrivée et de leur départ à la police
+neuchâteloise, au numéro de téléphone +41 32 889 90 00, les jours ouvrables
+du lundi au vendredi de 09h00 à 12h00 et de 14h00 à 17h00.
 
-Les procédures d'entrée et de sortie sont effectuées en présence de la police
-neuchâteloise ou de son délégué, les jours ouvrables du lundi au vendredi de
-9h00 à 12h00 et de 14h00 à 17h00.
-o
-
-FO 2018 N 21
-1)
-RSN 727.2
-2)
-RS 943.1
+FO 2020 No 27
+1) RSN 727.2
+2) RS 943.1
 
 1
 
 727.22
+2
+
+Les procédures d'entrée et de sortie sont effectuées en présence de la police
+neuchâteloise ou de son ou sa délégué-e, les jours ouvrables du lundi au
+vendredi de 9h00 à 12h00 et de 14h00 à 17h00.
 Taxe journalière
 
 Art. 6 1Une taxe journalière de 20 francs par jour et par caravane est perçue
@@ -97,9 +93,9 @@ Garantie
 
 Art. 7
 
-1
-
 Une garantie de 100 francs par caravane est perçue à l’arrivée.
+
+1
 
 2
 
@@ -117,18 +113,18 @@ campement licite
 Art. 8 1La police neuchâteloise délivre, sur demande de la communauté
 nomade, une attestation de campement licite si les conditions légales et
 réglementaires sont remplies.
+L’attestation est valable 10 jours depuis la date de sa délivrance.
+
 2
-
-L’attestation est valable dix jours depuis la date de sa délivrance.
-
-3
 
 L’attestation, en sus des exigences fixées par le droit fédéral, permet d’obtenir
 les autorisations en matière de commerce itinérant.
+3
+
 Départ
 
 Art. 9 1Il n’y a qu’une seule procédure de départ par jour, sauf cas
-exceptionnel décidé par un organe de contrôle ou un délégué.
+exceptionnel décidé par un organe de contrôle ou un-e délégué-e.
 2
 
 Elle est en principe fixée à 14h30.
@@ -136,31 +132,30 @@ Elle est en principe fixée à 14h30.
 État des lieux
 
 Art. 10 L’état des lieux et des alentours, en termes de propreté et de respect
-de l’environnement, doit être garanti par les utilisateurs des lieux durant toute
-la durée du séjour.
+de l’environnement, doit être garanti par les utilisateurs et utilisatrices des lieux
+durant toute la durée du séjour.
 
 Aménagement
 
 Art. 11 1À cette fin, une benne pour la récolte des déchets urbains ainsi que
 des toilettes mobiles sont installées.
-2
-
 L’eau et l’électricité sont mises à disposition.
 
+2
 3
 
 La mise à disposition de ces infrastructures est gérée par le canton et
-financée par le biais de l’émolument perçu.
-1
-
-L’accès au site provisoire (zone verte) se fait exclusivement pas la
+financée par le biais de la taxe journalière perçue.
+L’accès au site provisoire (zone verte) se fait exclusivement par la
 voie indiquée en rouge sur la carte ci-dessous.
 
 Accès et restriction Art. 12
-2
+
+1
 
 Les membres de la communauté nomade ont l’interdiction de se rendre dans
 les zones sises dans la parcelle 4511 et illustrées en bleu sur la carte cidessous.
+2
 
 2
 
@@ -169,9 +164,9 @@ les zones sises dans la parcelle 4511 et illustrées en bleu sur la carte cidess
 Séquestre
 
 Art. 13 Il peut être procédé au séquestre provisoire de biens appartenant aux
-utilisateurs du site provisoire, si le paiement des frais de nettoyage et de
-réparation des dégâts paraît compromis ou incertain, conformément au code
-de procédure pénale3).
+utilisateurs ou aux utilisatrices du site provisoire, si le paiement des frais de
+nettoyage et de réparation des dégâts paraît compromis ou incertain,
+conformément au code de procédure pénale.
 
 Contraventions
 
@@ -185,15 +180,11 @@ Les dispositions du code pénal demeurent par ailleurs réservées.
 Entrée en vigueur
 et publication
 
-Art. 15 1Le présent arrêté entre en vigueur au 1er juin 2018 et a effet jusqu’au
-31 août 2018.
+Art. 15 1Le présent arrêté entre en vigueur au 3 juillet 2020 et a effet jusqu’au
+18 septembre 2020.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-3)
-
-RS 312.0
 
 3
