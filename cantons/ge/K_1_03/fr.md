@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2020-03-14"
-source: "https://www.lexfind.ch/tolv/184040/fr"
+version: "2020-07-04"
+source: "https://www.lexfind.ch/tolv/199844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ K 1 03
 
 Tableau historique
 du 7 avril 2006
-(Entrée en vigueur : 1 er septembre 2006)
+(Entrée en vigueur : 1er septembre 2006)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu les articles 117a à 119a de la Constitution fédérale, du 18 avril 1999;
@@ -25,7 +25,7 @@ vu la loi fédérale sur l’assurance-maladie, du 18 mars 1994;
 vu la loi fédérale sur la transplantation d’organes, de tissus et de cellules, du 8 octobre 2004;
 vu la loi fédérale relative à la recherche sur l’être humain, du 30 septembre 2011;
 vu la loi fédérale sur les professions médicales universitaires, du 23 juin 2006;
-vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (26);
+vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (27);
 vu les articles 171 à 175 de la constitution de la République et canton de Genève, du 14 octobre 2012, (23)
 décrète ce qui suit :
 
@@ -92,10 +92,10 @@ notamment la qualité des prestations fournies et leur caractère efficace, adé
 ou partie des montants versés.
 Art. 8 Direction générale de la santé
 1 La direction générale de la santé accomplit toutes les tâches de planification et de gestion du domaine de la santé qui ne sont pas attribuées à une autre autorité.
+
 2 Elle conseille le département dans tous ces domaines.
 Art. 9 Médecin, pharmacien et chimiste cantonaux
 1 Le médecin cantonal est chargé des tâches que lui attribuent la présente loi, la législation cantonale ainsi que la législation fédérale, notamment la lutte contre les maladies
-
 transmissibles et les abus de stupéfiants.
 2 Le pharmacien cantonal est chargé des tâches que lui attribuent la présente loi et la législation fédérale, notamment le contrôle des produits thérapeutiques, des stupéfiants et des
 toxiques.
@@ -170,6 +170,7 @@ Art. 17 Promotion de la santé périconceptionnelle, prénatale et périnatale
 Art. 18 Promotion de la santé des enfants et adolescents
 1 L’Etat définit l’organisation de la promotion de la santé, de la prévention et de la surveillance de la santé dans les structures d’accueil de la petite enfance, dans les écoles publiques
 et privées, dans les foyers et dans les institutions pour enfants et adolescents, en collaboration avec les communes, les institutions de santé et les associations.
+
 2 Il fixe en particulier les tâches, les compétences et l’organisation des services de santé scolaire et des autres professionnels et institutions de santé responsables de la santé scolaire.
 Art. 19 Promotion de la santé au travail
 1 L’Etat encourage les mesures de promotion de la santé au travail, d’hygiène, de médecine et de sécurité liées aux conditions et à l’organisation du travail.
@@ -177,7 +178,6 @@ Art. 19 Promotion de la santé au travail
 Art. 20 Promotion de la santé des personnes âgées
 L’Etat soutient et encourage les mesures de promotion de la santé et de prévention en faveur des personnes âgées, en particulier celles visant à maintenir et à prolonger l’autonomie
 des personnes âgées, si possible dans le cadre de vie de leur choix.
-
 Art. 21 Prévention des maladies non transmissibles et transmissibles
 1 L’Etat encourage les mesures destinées à prévenir les maladies qui, en termes de morbidité et de mortalité, ont des conséquences sociales et économiques importantes ainsi que les
 mesures visant à limiter les effets néfastes de ces maladies sur la santé et l’autonomie des personnes concernées.
@@ -212,8 +212,8 @@ Art. 26 Prévention des accidents
 2 Il soutient la diffusion dans les populations concernées d’informations sur les comportements sûrs et sur la gestion et la maîtrise des risques.
 Art. 27 Prévention des dépendances
 1 L’Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs.
-2 La publicité pour les boissons alcoolisées, les produits du tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales
-et cantonales.
+2 La publicité pour les boissons alcoolisées, les produits du tabac et les produits assimilés au tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les
+limites des dispositions fédérales et cantonales.(26)
 
 Chapitre IIIA(20) Coopération en phase de détention et d’exécution d’une peine ou d’une mesure
 Art. 27A(20) Echange d’informations
@@ -246,6 +246,7 @@ satisfaire de la façon la plus efficiente possible.
 3 Le Conseil d’Etat procède tous les 4 ans à l’évaluation et à la mise à jour de la planification sanitaire. Sur cette base, il présente au Grand Conseil un rapport de planification des soins
 et un rapport des activités de promotion de la santé et de prévention. Le Grand Conseil se prononce sur ces deux rapports dans les 6 mois sous forme de résolution.
 4 La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales spécifiques.
+
 Art. 29 Plan cantonal de promotion de la santé et de prévention
 1 Le plan cantonal de promotion de la santé et de prévention détermine les besoins en fonction des domaines concernés et définit les mesures propres à les satisfaire. Il tient compte
 des initiatives d’organismes privés, des projets des communes et des organismes publics cantonaux ainsi que des actions menées par les autres cantons et la Confédération.
@@ -257,7 +258,6 @@ Art. 30(23) Planification des soins
 1 La planification des soins comprend l’estimation des besoins en soins et de leur évolution, ainsi que l’élaboration de stratégies de réponse à ces besoins.
 2 La planification des soins a pour but de maintenir ou d’améliorer l’accès de la population à des soins les plus efficients possible. A cet effet, elle établit les bases d’une collaboration et
 d’une coordination des prestations de soins publics et privés.
-
 3 La planification des soins stationnaires est nécessaire à l’établissement des listes cantonales d’établissements sanitaires, des mandats de prestations de chaque établissement et des
 collaborations intercantonales et régionales, conformément à la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
 4 La planification des autres types de soins permet d’avoir une vue d’ensemble des besoins en soins et de tenir compte des interactions entre types de soins. Elle fournit le cadre
@@ -322,6 +322,7 @@ Art. 39 Accompagnement des patients en fin de vie
 2 Les patients en fin de vie bénéficient d’un accompagnement adéquat et peuvent se faire entourer de leurs proches sans restriction horaire.
 Art. 39A(19) Assistance au suicide en EMPP et EMS
 1 Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée
+
 par un patient ou un résidant, si les conditions suivantes sont remplies :
 a) le patient ou le résidant :
 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
@@ -339,7 +340,6 @@ en EMS) ne peuvent être contraints de participer à la procédure de mise en œ
 6 Le moyen employé pour la mise en œuvre de l’assistance au suicide est soumis à prescription médicale.
 7 Le département précise les conditions d’application de cet article, après consultation des partenaires concernés.
 Art. 40 Devoirs des patients
-
 1 Les patients s’efforcent de contribuer au bon déroulement des soins, notamment en donnant aux professionnels de la santé les renseignements les plus complets sur leur santé et en
 suivant les prescriptions qu’ils ont acceptées.
 2 En institution de santé, les patients ainsi que leurs proches observent le règlement intérieur et manifestent du respect envers les professionnels de la santé et les autres patients.
@@ -401,6 +401,7 @@ le but et le type de chaque mesure utilisée, ainsi que le nom de la personne re
 contrainte. Les dispositions du code civil suisse régissant la procédure en matière de mesures limitant la liberté de mouvement s'appliquent par analogie.(11)
 
 Section 3 Traitement des données relatives à la santé du patient
+
 Art. 52 Tenue d'un dossier de patient
 1 Tout professionnel de la santé pratiquant à titre dépendant ou indépendant doit tenir un dossier pour chaque patient.
 2 Le Conseil d’Etat désigne les professions qui sont exemptées de cette obligation, partiellement ou entièrement, et détermine les conditions de l’exemption.
@@ -418,7 +419,6 @@ professionnel de la santé de son choix.
 professionnel.
 Art. 55A(14) Information des proches d’un patient décédé
 1 Pour autant qu’ils puissent justifier d’un intérêt digne de protection, les proches d’un patient décédé peuvent être informés sur les causes de son décès et sur le traitement qui l’a
-
 précédé, à moins que le défunt ne s’y soit expressément opposé. L’intérêt des proches ne doit pas se heurter à l’intérêt du défunt à la sauvegarde du secret médical, ni à l’intérêt
 prépondérant de tiers.
 2 A cet effet, les proches désignent un médecin chargé de recueillir les données médicales nécessaires à leur information et de les leur transmettre.
@@ -476,6 +476,7 @@ patients devant toujours être respectée.
 2 Le patient a le droit de refuser de participer à une activité spécifique de formation des professionnels de la santé. Il peut également retirer, à tout moment, le consentement
 préalablement donné, sans crainte d’en subir un préjudice dans le cadre des soins dont il a besoin.
 3 La formation des professionnels de la santé doit être donnée dans le respect de la dignité et de la sphère privée des patients.
+
 Art. 66 Interruption de grossesse
 Le Conseil d’Etat fixe les modalités d’application des dispositions du code pénal suisse en matière d’interruption de grossesse. Il désigne en particulier les autorités compétentes.
 Art. 67(11) Stérilisation des personnes incapables de discernement
@@ -550,6 +551,7 @@ Un professionnel de la santé qui entend exercer son activité au-delà de 70 an
 de pratiquer peut être prolongé pour 3 ans, puis tous les 2 ans.(15)
 Art. 79 Inscription dans les registres
 1 Le département tient un registre dans lequel sont inscrites, par profession, les autorisations délivrées, ainsi que les annonces et déclarations enregistrées. (17)
+
 2 Les registres sont publics.
 3 Les professionnels de la santé inscrits dans les registres sont tenus d’informer le département de tout fait pouvant entraîner une modification de leur inscription.
 4 L’exercice d’une profession médicale universitaire est exclusif de toute autre profession régie par la présente loi, à l’exception du médecin qui est également dentiste. Il en va de
@@ -574,7 +576,6 @@ Art. 82 Objection de conscience
 disposé à lui fournir.
 3 En cas de danger grave et imminent pour la santé du patient, le professionnel de la santé doit prendre toutes les mesures nécessaires pour écarter le danger , même si elles sont
 contraires à ses convictions éthiques ou religieuses.
-
 Art. 83 Collusion
 Les ententes entre professionnels de la santé en vue d’obtenir un avantage financier sont interdites.
 Art. 84 Compétences et responsabilité
@@ -624,6 +625,7 @@ Chaque professionnel de la santé peut être appelé à participer aux mesures c
 Art. 95 Assurance qualité
 Le département encourage le développement de systèmes d’assurance qualité, en lien avec les associations professionnelles concernées.
 Il peut leur déléguer la mise en œuvre et le contrôle de l’assurance qualité.
+
 Art. 96 Ecoles et programmes de formation
 1 L’Etat peut exploiter ou subventionner des écoles dans le domaine de la santé, qui correspondent aux priorités fixées dans la planification sanitaire cantonale. De la même manière, il
 peut organiser ou subventionner des programmes de formation ou de perfectionnement dans ce domaine.
@@ -652,7 +654,6 @@ Art. 99 Devoirs
 1 Une personne qui ne pratique pas une profession de la santé et qui recourt à une pratique complémentaire doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du
 patient ou d’un professionnel de la santé. En cas de doute sur l’état de santé du patient, elle a en outre l’obligation de l’en informer et de l’inciter à consulter un professionnel de la
 santé.
-
 2 Les personnes exerçant des pratiques complémentaires n’ont pas le droit :
 a) de traiter des personnes atteintes de maladies transmissibles au sens de la législation fédérale;
 b) d’inciter un patient à interrompre le traitement institué par un professionnel de la santé au sens de la présente loi;
@@ -704,6 +705,7 @@ nécessaires.
 Art. 106 Contrôle de qualité
 1 Les institutions de santé prennent les mesures nécessaires pour répertorier les incidents survenus dans le cadre de leur mission de soins.
 2 Le département peut procéder ou faire procéder à des contrôles de qualité des institutions de santé.
+
 3 Il entend préalablement les associations professionnelles concernées.
 Art. 107 Obligations
 1 Les institutions de santé doivent fournir, de manière continue et personnalisée, les soins qui entrent dans leur mission à toute personne qu’elles prennent en charge. Elles ne peuvent,
@@ -734,7 +736,6 @@ l’établissement titulaire d’une autorisation de fabrication s’ils sont in
 Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires peuvent prescrire des médicaments, dans les limites de leurs compétences et compte tenu de la législation en
 la matière. (21) Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sage-femme et à quelles
-
 conditions. (4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
@@ -766,7 +767,7 @@ thérapeutiques.
 Chapitre X Police sanitaire
 Art. 121 (23) Lutte contre les maladies transmissibles – Principes
 1 La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et
-les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(26).
+les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(27).
 2 Elle a notamment les attributions suivantes :
 a) ordonner en particulier :
 1° les enquêtes épidémiologiques,
@@ -780,6 +781,7 @@ transmissibles, notamment par des enquêtes d’entourage.
 5 Le vétérinaire cantonal exécute les tâches de lutte contre les zoonoses et annonce au médecin cantonal et au chimiste cantonal les risques de zoonoses, selon la législation fédérale.
 Art. 122 (23) Lutte contre les maladies transmissibles – Déclaration obligatoire
 1 Les professionnels de la santé, ainsi que les institutions de santé et les autorités compétentes, soumis par la loi fédérale sur les épidémies à l’obligation de déclarer les maladies
+
 transmissibles doivent, dans les délais, faire les déclarations prévues au médecin cantonal.
 2 Les organes chargés de la surveillance et de la lutte contre les épizooties et les zoonoses doivent faire les déclarations prévues au vétérinaire cantonal.
 3 Les données personnelles des individus collectées dans le cadre des enquêtes épidémiologiques et des déclarations obligatoires sont traitées conformément à la loi fédérale sur les
@@ -813,7 +815,6 @@ cas réglée par la loi sur la commission de surveillance des professions de la 
 d’exécution, en fonction de leur domaine de compétence.
 3 Les alinéas 1 et 2 s’appliquent par analogie aux affaires vétérinaires.
 Art. 126 Mesures administratives
-
 1 En cas de violation des dispositions de la présente loi ou de ses dispositions d’exécution, le département peut prendre toute mesure utile afin de faire cesser un état de fait contraire
 au droit.(15) Il peut en particulier :
 a) soumettre à conditions, suspendre ou interdire des activités nocives à la santé;
@@ -863,6 +864,7 @@ Art. 128A(21) Sanctions administratives – Interdiction d’exercer
 professionnels ou d’infractions répétées.
 2 L’interdiction d’exercer peut être prononcée pour une durée déterminée ou indéterminée.
 3 L’interdiction d’exercer fait l’objet d’une publication dans la Feuille d’avis officielle.
+
 Art. 129 Sanctions administratives – Limitation ou interdiction de recourir à une pratique complémentaire
 1 Le département peut limiter le droit de recourir à des pratiques complémentaires ou interdire la poursuite de cette activité :
 a) si les soins fournis présentent un danger pour la santé;
@@ -902,7 +904,6 @@ Art. 133A(4) Prescription
 Les dispositions prévues à l’article 46 de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, en matière de prescription sont applicables aux procédures
 disciplinaires visées par la présente loi.
 Art. 133B(23) Frais de mesures
-
 1 Les coûts liés aux expertises ordonnées par le département sont pris en charge par l’Etat.
 2 Les frais engendrés par les désinfections et les désinfestations, en particulier des moyens de transport et des marchandises, sont à la charge des propriétaires.
 Art. 134 Sanctions pénales
@@ -946,6 +947,7 @@ continuent à travailler sous la responsabilité et la surveillance d'un médeci
 Modification du 29 novembre 2013
 
 3 Les dossiers remis à la direction générale de la santé jusqu’à l’entrée en vigueur de l’article 58 tel que modifié par la loi 11173, du 29 novembre 2013, demeurent placés sous sa
+
 responsabilité. Elle peut déléguer cette activité à une association professionnelle.(13)
 Modification du 1 er novembre 2019
 4 Les besoins en matière d’équipements médico-techniques lourds sont réputés couverts à compter du 31 décembre 2018. (24)
@@ -955,7 +957,9 @@ RSG
 
 Intitulé
 
-Date d'adoption Entrée en vigueur
+Date d'adoption
+
+Entrée en vigueur
 
 K 1 03
 
@@ -983,19 +987,6 @@ a. : 75/1d, 76, 77
 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 138/3;
 n.t. : 58/1, 58/3
 14. n. : 55A
-15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B;
-n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
-a. : 41
-16. n.t. : 61, 62, 63, 64
-17. n.t. : 74, 75/1, 79/1, 102/1, 102/3
-18. n. : 37/5; n.t. : 37/4
-19. n. : 12A, 39A
-20. n. : chap. IIIA, 27A, 27B, 27C
-21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, ( d. : 74/2 >> 74/3) 74/2, ( d. : 127/1d >> 127/1e) 127/1d, 128A;
-n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
-a. : 114/2 (d. : 114/3-4 >> 114/2-3)
-22. n.t. : 125B, 127/1a, 127/2, 127/3a;
-a. : 127/1e, 127/3c, 135/2
 
 07.04.2006
 13.06.2008
@@ -1030,23 +1021,46 @@ a. : 127/1e, 127/3c, 135/2
 01.02.2014
 
 29.11.2013
-14.03.2014
 
 01.02.2014
+
+15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B;
+n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
+a. : 41
+
+14.03.2014
+
 10.05.2014
+
+16. n.t. : 61, 62, 63, 64
+17. n.t. : 74, 75/1, 79/1, 102/1, 102/3
 
 29.01.2016
 18.03.2016
-26.04.2018
-24.05.2018
-30.08.2018
-21.09.2018
 
 30.03.2016
 14.05.2016
+
+18. n. : 37/5; n.t. : 37/4
+19. n. : 12A, 39A
+20. n. : chap. IIIA, 27A, 27B, 27C
+
+26.04.2018
+24.05.2018
+30.08.2018
+
 09.03.2019
 28.07.2018
 24.11.2018
+
+21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, ( d. : 74/2 >> 74/3) 74/2, ( d. : 127/1d >> 127/1e) 127/1d, 128A;
+n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
+a. : 114/2 (d. : 114/3-4 >> 114/2-3)
+22. n.t. : 125B, 127/1a, 127/2, 127/3a;
+a. : 127/1e, 127/3c, 135/2
+
+21.09.2018
+
 17.11.2018
 
 21.09.2018
@@ -1057,7 +1071,6 @@ a. : 127/1e, 127/3c, 135/2
 n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133
 24. n. : (d. : 5/2c >> 5/2d) 5/2c, chap. IVA, 33A, 138/4, 138/5
 25. n. : 62/3; n.t. : 64
-26. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1)
 
 01.11.2019
 
@@ -1065,10 +1078,17 @@ n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133
 
 01.11.2019
 17.01.2020
-18.01.2020
 
 18.01.2020
 14.03.2020
+
+26. n.t. : 27/2
+27. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1)
+
+17.01.2020
+18.01.2020
+
+04.07.2020
 18.01.2020
 
 Modifications et commentaire :
