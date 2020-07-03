@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2019-11-19"
-source: "https://www.lexfind.ch/tolv/182186/fr"
+version: "2020-07-04"
+source: "https://www.lexfind.ch/tolv/190782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -33,7 +33,9 @@ c) démolir, supprimer ou rebâtir une construction ou une installation;
 d) modifier la configuration du terrain;
 e) aménager des voies de circulation, des places de parcage ou une issue sur la voie publique;
 f) ouvrir un nouveau puits;
-g) abattre un arbre d’une essence protégée.
+g) abattre un arbre d’une essence protégée;
+h) élever, adapter ou modifier, en tout ou partie, sur le plan physique ou logiciel, des stations émettrices soumises à l’ordonnance fédérale sur la protection contre le
+rayonnement non ionisant, du 23 décembre 1999.(73)
 2 Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du
 bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine. (31)
 3 Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les installations solaires situées en zone à bâtir sur des toits plats et
@@ -99,13 +101,13 @@ de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, l
 Procédure par annonce de travaux
 
 11 Lorsque des travaux décrits à l’alinéa 7 (72) ne nécessitent pas le préavis d’autres départements ou organismes intéressés, le département peut se borner à en publier l’annonce
+
 dans la Feuille d’avis officielle et ce dans un délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été déposé dans un délai de 30
 jours compté à partir de la date de la publication, le requérant peut entreprendre les travaux. Son bénéficiaire est tenu, avant d’entreprendre les travaux, d’en informer par écrit, le cas
 échéant, les occupants de l’immeuble concerné. Une copie de l’annonce est envoyée par le département à la commune intéressée.
 Lorsque le requérant est au bénéfice d’une autorisation par annonce, il s’engage implicitement à respecter la législation en vigueur. (57)
 Art. 3A (29) Coordination et procédure directrice
 1 Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont applicables à un projet de construction, la procédure directrice est celle relative aux autorisations de
-
 construire, à moins qu’une loi n’en dispose autrement ou sauf disposition contraire du Conseil d’Etat.
 2 En sa qualité d’autorité directrice, le département coordonne les diverses procédures relatives aux différentes autorisations et approbations requises. Sauf exception expressément
 prévue par la loi, celles-ci sont émises par les autorités compétentes sous la forme d'un préavis liant le département et font partie intégrante de la décision globale d'autorisation de
@@ -192,6 +194,7 @@ sécurité ou de salubrité ou si des travaux y sont ou y ont été exécutés.
 ou du maire de la commune pour faire ouvrir les locaux.
 4 Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses
 règlements et de répondre dans un délai convenable à toute demande de renseignements qui leur est adressée.
+
 Art. 9 (7) Etats étrangers et organisations intergouvernementales
 1 Les requêtes déposées par des Etats étrangers ou des organisations intergouvernementales, au bénéfice d’un accord de siège, font l’objet d’une publication spéciale dans la Feuille
 d’avis officielle. L’avis mentionne que chacun peut consulter la partie non confidentielle du dossier au département pendant un délai de 30 jours à compter de la publication et lui
@@ -205,7 +208,6 @@ Chapitre II Règlements spéciaux
 Art. 10 Règlements spéciaux
 1 Dans un périmètre délimité, le Conseil d’Etat peut édicter, sur préavis de la commission d’urbanisme et de la commission d’architecture, et après consultation de la commune, des
 règlements concernant la limitation du degré d’occupation des terrains, les dimensions, le caractère architectural, le genre et la destination des constructions afin de conserver ou
-
 d’assurer le caractère, l’harmonie ou l’aménagement de certains quartiers. Dans les zones protégées, le préavis de la commission des monuments, de la nature et des sites est requis
 en lieu et place de celui de la commission d’architecture.
 2 Ces règlements peuvent prescrire des hauteurs inférieures ou supérieures à celles qui sont prévues par la présente loi. Ils peuvent de même imposer l’obligation d’atteindre la
@@ -276,6 +278,7 @@ l’intérêt d’un quartier, d’une rue ou d’un chemin, d’un site naturel
 monuments, de la nature et des sites. Elle tient compte également, le cas échéant, de ceux émis par la commune ou les services compétents du département.(3)
 3 Le département peut subordonner la délivrance d’une autorisation de démolir à la présentation préalable par le requérant d’un projet de nouvelle construction dont l’exécution soit
 assurée dans un délai maximum de 10 ans. La loi sur les démolitions, transformations et rénovations de maisons d’habitation est réservée.
+
 4 Il est interdit d’entreposer sur des terrains des objets nuisibles au bon aspect d’une rue, d’un chemin ou d’un site.
 Art. 16 Aménagement, équipement
 1 L’autorisation de construire peut être subordonnée à :
@@ -344,6 +347,7 @@ pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit d
 4 Après consultation de la commune et de la commission des monuments, de la nature et des sites, le département établit des cartes indicatives, par quartier, des immeubles
 susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble
 concerné.(41)
+
 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m la distance fixée entre alignements (H ≤ D + 6). La hauteur du
 gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 6).(41)
 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la
@@ -362,7 +366,6 @@ Art. 25 Distances aux limites de propriétés
 diminuée de 3 m
 
 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être
-
 au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
 
 3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. (41)
@@ -405,6 +408,7 @@ b) soit de part et d’autre de l’axe des implantations fixé par les plans d�
 3 Le département peut subordonner l’autorisation d’édifier des constructions avec mur en attente à la présentation préalable par le demandeur d’un plan d’ensemble dont l’exécution
 soit assurée dans un délai maximum de 10 ans.
 Art. 29 Distances aux limites de propriétés
+
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur
 du gabarit diminuée de 3 m
 
@@ -422,7 +426,6 @@ applicables à la cinquième zone.
 3 Les dispositions de l’article 106 sont réservées.
 
 Section 1 Gabarit de hauteur des constructions
-
 Art. 31 Gabarits
 1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade dont la hauteur est définie à l’article 32.
 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
@@ -476,6 +479,7 @@ Le règlement d’application fixe les dimensions et la nature des saillies dont
 Art. 40 Distances sur rue
 1 Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les dispositions applicables dans chaque zone au gabarit de hauteur des
 constructions ainsi qu’aux dispositions de la présente section.
+
 2 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier adoptés conformément à la loi sur l’extension des voies de communication et
 l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.
 
@@ -503,7 +507,6 @@ entre elles.
 2 Toutefois, cette disposition n’est pas applicable lorsqu’il existe, sur la propriété voisine, une construction autorisée avant le 1 er mai 1940 et qui ne bénéficie pas d’une servitude sur le
 fonds où s’élève la nouvelle construction.
 3 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier adoptés conformément à la loi sur l’extension des voies de communications et
-
 l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957; restent également réservées, en ce qui concerne la
 4 e zone, les dispositions des articles 33 et 43.
 
@@ -554,6 +557,7 @@ Art. 54 Ventilation
 Les WC, les cuisines, les laboratoires, les buanderies, les salles d’eau et, en général, tous les locaux dans lesquels se dégagent des vapeurs doivent être munis d’un moyen de
 ventilation autre que la fenêtre.
 Art. 55 Fumée et suie
+
 1 Toutes les mesures nécessaires doivent être prises pour que la fumée, la suie et les produits de combustion ne puissent nuire ni aux habitants d’un immeuble, ni aux voisins.
 2 Les installations de chauffage doivent répondre aux conditions d’hygiène fixées par le règlement d’application.
 Art. 56 Cheminées
@@ -585,7 +589,6 @@ d) des serres, jardins d’hiver ou constructions analogues en matériaux léger
 a) peut autoriser, après consultation de la commune et de la commission d’architecture, un projet de construction en ordre contigu ou sous forme d’habitat groupé dont la surface
 de plancher habitable n’excède pas 40% de la surface du terrain, 44% lorsque la construction est conforme à un standard de haute performance énergétique, 48% lorsque la
 construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent;
-
 b) peut autoriser exceptionnellement, lorsque la surface totale de la parcelle ou d’un ensemble de parcelles contiguës est supérieure à 5 000 m 2 , avec l’accord de la commune
 exprimé sous la forme d’une délibération municipale et après la consultation de la commission d’architecture, un projet de construction en ordre contigu ou sous forme d’habitat
 groupé dont la surface de plancher habitable n’excède pas 50% de la surface du terrain, 55% lorsque la construction est conforme à un standard de haute performance
@@ -634,6 +637,7 @@ Le règlement d’application fixe les dimensions et la nature des saillies dont
 Art. 66 Distances sur rue
 1 Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les dispositions applicables dans chaque zone au gabarit de hauteur des
 constructions ainsi qu’aux dispositions de la présente section.
+
 2 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier.
 
 Section 3 Rapport des constructions avec les limites de propriétés
@@ -669,7 +673,6 @@ Art. 72 Baies et vues droites
 Les pièces servant à l’habitation de jour ou de nuit, les cuisines et les locaux où l’on travaille en permanence doivent être pourvus de baies ouvrant directement sur l’extérieur et
 disposant d’un champ de vue libre dénommé vue droite.
 Art. 73 Calcul des vues droites
-
 1 La longueur des vues droites se calcule de la même manière que les distances entre constructions (art. 70).
 2 Elle est mesurée, pour chaque baie, perpendiculairement à la façade et sur une longueur de 4 m au moins. Le champ visuel d’une baie doit s’étendre en outre sur toute la hauteur et
 toute la largeur de cette baie.
@@ -713,6 +716,7 @@ territoire, du 4 juin 1987, sont soumises aux dispositions applicables à la 2e 
 ladite loi.(55)
 2 Des logements ne peuvent être établis dans les zones industrielles ou artisanales que lorsqu’ils sont nécessaires pour assurer la garde ou la surveillance des installations.
 Art. 81 Dérogations
+
 1 Le règlement d’application détermine la mesure dans laquelle il peut être dérogé aux distances entre constructions; ces dérogations ne doivent toutefois pas porter atteinte aux jours
 des locaux de travail.
 Constructions basses ou de peu d’importance
@@ -753,7 +757,6 @@ Art. 85(67) Préavis
 2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures sont soumis, pour préavis, à l’office du patrimoine et des
 sites.
 3 Les préavis sont motivés.
-
 Art. 86 Alignements
 En règle générale, les alignements sur rue sont maintenus.
 Art. 87 Gabarit des constructions
@@ -794,6 +797,7 @@ Art. 93(67) Préavis
 1 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, concernant des immeubles visés à l’article 89 sont soumises, pour préavis, à la commission
 des monuments, de la nature et des sites.
 2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures sont soumis, pour préavis, à l’office du patrimoine et des
+
 sites.
 3 La commission des monuments, de la nature et des sites, respectivement l’office du patrimoine et des sites, formulent leurs préavis après s’être renseignés sur les servitudes et les
 dispositions qui ont régi l’aménagement initial du quartier, de la rue et des constructions au XIXe siècle et au début du XXe siècle.
@@ -836,7 +840,6 @@ Art. 97 Alignements
 En règle générale, les alignements sur rues ainsi que les façades sur rues de styles Louis XVI et Empire notamment sont maintenus.
 Art. 98 Gabarit des constructions
 1 Le gabarit et le nombre de niveaux des constructions sont déterminés par les plans de site.
-
 2 Le même gabarit doit être appliqué à toutes les faces d'une construction, à l'exception des murs en attente (art. 31). Toutefois, le département peut, sur préavis de la commission des
 monuments, de la nature et des sites, accorder les dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas d'atteinte au caractère architectural.(45)
 Art. 99 Toitures
@@ -867,6 +870,7 @@ b) d'assainir un îlot;
 c) d'améliorer l'aménagement de cours et de jardins,
 le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la délivrance d'une autorisation de construire ou de transformer à certaines
 mesures, telles que le remaniement parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments, l'exécution de terrassements ou la
+
 suppression de murs de clôture, de dépôts ou de parcs à voitures.(45)
 2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils ne nuisent pas à l’esthétique et à la salubrité.
 3 Des constructions basses peuvent être autorisées, dans les cours, lors d’une réalisation d’ensemble, prévoyant la reconstruction au niveau supérieur de nouvelles cours ou de jardins.
@@ -914,7 +918,6 @@ c) bâtiments comprenant des logements.(70)
 politique du handicap et les milieux intéressés, notamment les associations actives depuis plus de 3 ans dans la défense des intérêts des personnes en situation de handicap et des
 personnes âgées.(70)
 4 Les nouveaux logements doivent être adaptables aux personnes en situation de handicap et doivent permettre leur utilisation par tous les visiteurs, cas échéant avec l'aide de
-
 tiers. (70)
 5 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus particulièrement ceux ouverts au public, lorsque les mesures ordonnées ne sont
 pas disproportionnées par rapport à leur coût ainsi que leur utilité et pour autant qu'elles n'altèrent pas de manière importante la qualité des espaces bâtis.(70)
@@ -998,7 +1001,6 @@ Art. 125A(22) Ascenseurs et monte-charges
 2 Les propriétaires d’ascenseurs et monte-charges existant au moment de l’entrée en vigueur du présent article sont tenus de faire adapter leurs installations aux prescriptions de
 sécurité édictées par le règlement d’application dans un délai d’une année à compter de l’entrée en vigueur de la présente loi. Si, du fait de la surcharge de travail des entreprises
 spécialisées, le propriétaire n’a pu procéder à l’adaptation prescrite dans le délai susmentionné, il doit, à cette même échéance, avoir passé le contrat d’exécution de ladite adaptation,
-
 avec mention de la date d’exécution y relative que l’entreprise aura justifiée formellement.
 3 Le département est tenu d’aviser les propriétaires d’immeubles du contenu du présent article et de l’obligation qui leur est faite de lui adresser dans le délai précité une attestation du
 service d’entretien de leurs ascenseurs et monte-charges confirmant que ceux-ci répondent aux exigences de sécurité du règlement d’application.
@@ -1024,6 +1026,7 @@ a) la suspension des travaux;
 b) l’évacuation;
 c) le retrait du permis d’occupation;
 d) l’interdiction d’utiliser ou d’exploiter;
+
 e) la remise en état, la réparation, la modification, la suppression ou la démolition.
 Art. 130 Cas d’application
 Ces mesures peuvent être ordonnées par le département lorsque l’état d’une construction, d’une installation ou d’une autre chose n’est pas conforme aux prescriptions de la présente
@@ -1079,7 +1082,6 @@ Chapitre II Recouvrement des frais
 Art. 140 Frais des travaux d’office
 1 Les frais résultant de l’exécution des travaux d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département. Ce bordereau peut être frappé d’un
 recours, conformément aux dispositions de la présente loi.
-
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement de ces frais.
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
 Art. 141 Poursuites
@@ -1105,6 +1107,7 @@ public et prime tout autre gage immobilier.
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
 4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part le concernant.
 5 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département, accompagnée de la décision ou du bordereau dûment visé par le conseiller
+
 d’Etat chargé de ce département.
 
 Chapitre III Voies de recours
@@ -1131,7 +1134,7 @@ territoire, à la protection de l’environnement ou à la protection des monume
 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui affecte un nombre important de personnes handicapées appartient, en
 outre, aux associations d'importance nationale d'aide aux personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le Conseil fédéral en annexe de
 l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 19 novembre 2003.(49)
-Composition du Tribunal administratif de première instance (48)
+Composition du Tribunal administratif de première instance(48)
 
 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier
 1996, le Tribunal administratif de première instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi. (49)
@@ -1170,7 +1173,6 @@ g) aux essences d’arbres dont l’abattage est soumis à une autorisation pré
 h) au stockage des combustibles liquides, solides et gazeux;
 i) à l’exploitation à ciel ouvert des argiles, marnes, pierres, sables et graviers.
 Art. 152 Remaniements parcellaires
-
 Les entreprises de remembrement foncier doivent se conformer, lors de la répartition des parcelles, aux alignements fixés par les plans d’aménagement et d’extension et respecter les
 distances fixées par la présente loi.
 Art. 153 Restrictions du droit de propriété
@@ -1188,12 +1190,24 @@ Art. 156 (49) Dispositions transitoires
 Modification du 28 janvier 2011
 
 1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur.
+
 Modifications du 24 janvier 2014
 
 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation
 déposées après son entrée en vigueur.(57)
-Modifications du 1 er novembre 2018
+Modification du 1 er novembre 2018
 3 L'article 109 dans sa teneur du 1 er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en vigueur.(70)
+Modification du 27 février 2020
+
+4 L’article 1, alinéa 1, lettre h, de la présente loi s’applique dès le 24 avril 2019 pour une durée de 3 ans.(73)
+
+RSG
+
+Intitulé
+
+L 5 05
+
+L sur les constructions et les installations diverses
 
 Date
 d'adoption
@@ -1206,238 +1220,159 @@ vigueur
 11.06.1988
 
 1. n. : 108A
-
-23.06.1989
-
-19.08.1989
-
 2. n.t. : 117
-
-15.09.1989
-
-11.11.1989
-
 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2,
 (d. : 59/8 >> 59/11) 59/8-10;
 n.t. : 15/2, 36, 42, 59/2, 77/2
+4. n.t. : 145/4
 
+23.06.1989
+15.09.1989
 05.10.1989
 
+19.08.1989
+11.11.1989
 02.12.1989
-
-4. n.t. : 145/4
 
 25.01.1990
 
 24.03.1990
 
 5. n.t. : dénomination du département (105)
-
-25.01.1990
-
-24.03.1990
-
 6. n.t. : 150
-
-09.04.1992
-
-13.06.1992
-
 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6;
 n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c,
 42 (note), 59/7
-
-18.09.1992
-
-14.11.1992
-
-8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III (119A-119C), section 2
-du chap. II du titre III (119D-119H),
+8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III (119A-119C), section 2 du chap. II du titre III (119D-119H),
 section 3 du chap. II du titre III, 119I;
 n.t. : 113/3, 119
+9. n.t. : 109
+10. n.t. : 10/4
+11. n.t. : 118/1, 119B/4, 119B/7
+12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 105, 123)
+13. n.t. : chap. VII du titre II, 80
+
+25.01.1990
+09.04.1992
+18.09.1992
+
+24.03.1990
+13.06.1992
+14.11.1992
 
 09.04.1992
 
 01.01.1993
 
-9. n.t. : 109
-
 16.10.1992
-
-12.12.1992
-
-10. n.t. : 10/4
-
 29.04.1993
-
-26.06.1993
-
-11. n.t. : 118/1, 119B/4, 119B/7
-
 27.01.1994
-
-26.03.1994
-
-12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 105, 123)
-
 28.04.1994
-
-25.06.1994
-
-13. n.t. : chap. VII du titre II, 80
-
 21.10.1994
 
+12.12.1992
+26.06.1993
+26.03.1994
+25.06.1994
 17.12.1994
 
 14. n. : section 2B du chap. IX du titre II (93A-93B)
-
-21.10.1994
-
-01.04.1995
-
 15. n.t. : 59/4b, 75/1, 75/3
-
-17.11.1994
-
-14.01.1995
-
 16. n. : 3/7
 
+21.10.1994
+17.11.1994
 18.11.1994
 
+01.04.1995
+14.01.1995
 14.01.1995
 
 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147
-
-24.03.1995
-
-20.05.1995
-
 18. n. : 12A-12C
 
+24.03.1995
 14.12.1995
 
+20.05.1995
 10.02.1996
 
 19. n.t. : 145/4
-
-25.01.1996
-
-23.03.1996
-
 20. n. : titre IIIA, 118A
 
+25.01.1996
 25.04.1997
 
+23.03.1996
 21.06.1997
 
 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2
-
-12.06.1997
-
-09.08.1997
-
-RSG
-
-L 5 05
-
-Intitulé
-
-L sur les constructions et les installations diverses
-
-Modifications :
-
 22. n. : 125A
 
+12.06.1997
 26.06.1997
 
+09.08.1997
 30.08.1997
 
 23. n.t. : 5/4
-
-05.11.1998
-
-31.12.1998
-
 24. n.t. : 4/5 phr. 1, 4/8
 
+05.11.1998
 30.04.1999
 
+31.12.1998
 26.06.1999
 
 25. n.t. : 128/1
-
-20.05.1999
-
-05.08.1999
-
 26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3, 149/1
-
-11.06.1999
-
-01.01.2000
-
 27. a. : titre III A, 118A
 
+20.05.1999
+11.06.1999
 23.03.2001
 
+05.08.1999
+01.01.2000
 19.05.2001
 
 28. n.t. : 118/1, 119B/4, 119/7
-
-14.02.2001
-
-01.07.2001
-
 29. n. : 3A
 
+14.02.2001
 17.05.2001
 
+01.07.2001
 10.11.2001
 
 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI;
-a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C,
-section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
-
 05.10.2001
+a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II
+du titre III, 119I
+31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4
+30.05.2002
 
 01.12.2001
 
-31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4
-
-30.05.2002
-
-27.07.2002
-
 32. n. : 82/2
-
-28.03.2003
-
-24.05.2003
-
 33. n. : (d. : 1/5 >> 1/6) 1/5
 
+28.03.2003
 02.05.2003
 
+24.05.2003
 28.06.2003
 
 34. n.t. : 5/4
-
-01.04.2004
-
-29.05.2004
-
 35. n.t. : 59/1, 59/4
-
-27.08.2004
-
-26.10.2004
-
 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3
 
+01.04.2004
+27.08.2004
 17.02.2006
 
+29.05.2004
+26.10.2004
 29.04.2006
 
 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123)
@@ -1447,225 +1382,167 @@ section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre II
 30.05.2006
 
 38. n.t. : 137/6; a. : 137/3-4
-
-17.11.2006
-
-27.01.2007
-
 39. n.t. : 147
-
-20.09.2007
-
-20.11.2007
-
 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2;
 n.t. : 113 (note)
 
+17.11.2006
+20.09.2007
 16.12.2007
 
+27.01.2007
+20.11.2007
 29.01.2008
 
 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7,
 (d. : 29/2-3 >> 29/3-4) 29/2;
 n.t. : 23/2, 23/3, 27/2, 27/3
+42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143;
+a. : 150
+43. n. : (d. : 137/5-6 >> 137/4-5) 137/3;
+n.t. : 7, 137/1, 137/5
+44. n. : 114A; n.t. : 59/1, 59/4
+45. n.t. : 96, 98/2, 99/2, 101/2, 103/1
 
 22.02.2008
 
 22.04.2008
 
-42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143;
-a. : 150
-
 18.09.2008
 
 01.01.2009
-
-43. n. : (d. : 137/5-6 >> 137/4-5) 137/3;
-n.t. : 7, 137/1, 137/5
 
 17.09.2009
 
 01.09.2010
 
-44. n. : 114A; n.t. : 59/1, 59/4
-
 07.03.2010
-
-05.08.2010
-
-45. n.t. : 96, 98/2, 99/2, 101/2, 103/1
-
 19.03.2010
 
+05.08.2010
 18.05.2010
 
 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123)
-
-18.05.2010
-
-18.05.2010
-
 47. n.t. : 143
-
-26.09.2010
-
-01.01.2011
-
-48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap.
-III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2)
-
-01.01.2011
-
-01.01.2011
-
+48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du
+titre VI, 149/1, 149/2)
 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3,
 (d. : 145/4 >> 145/5) 145/4, 156;
 n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
+50. a. : 144
+51. n. : 17/2
+52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5)
+
+18.05.2010
+26.09.2010
+01.01.2011
+
+18.05.2010
+01.01.2011
+01.01.2011
 
 28.01.2011
 
 29.03.2011
 
-50. a. : 144
-
 27.05.2011
+23.06.2011
+03.09.2012
 
 27.09.2011
-
-51. n. : 17/2
-
-23.06.2011
-
 30.08.2011
-
-52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5)
-
 03.09.2012
 
-03.09.2012
-
-53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3‑4) 90/2, (d. : 106/3 >> 106/4) 106/3;
+53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3‑4) 90/2, ( d. : 106/3 >> 106/4) 106/3;
 n.t. : 83/1, 94/1
+54. n. : 59/4bis;
+n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
+55. n.t. : 80/1
+56. n.t. : 32/1, 32/2, 34/1, 34/2
+57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 156/2;
+n.t. : 3A/2, 4/1
+58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123)
+59. n. : 12D
 
 16.11.2012
 
 12.01.2013
 
-54. n. : 59/4bis;
-n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
-
 30.11.2012
 
 26.01.2013
 
-55. n.t. : 80/1
-
 25.01.2013
-
-23.03.2013
-
-56. n.t. : 32/1, 32/2, 34/1, 34/2
-
 29.11.2013
-
-01.02.2014
-
-57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 156/2;
-n.t. : 3A/2, 4/1
-
 24.01.2014
 
+23.03.2013
+01.02.2014
 04.02.2015
 
-58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123)
-
 15.02.2014
-
-15.02.2014
-
-59. n. : 12D
-
 05.12.2014
 
+15.02.2014
 07.02.2015
 
 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3
-
-23.01.2015
-
-21.03.2015
-
 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3
-
-17.04.2015
-
-13.06.2015
-
 62. n.t. : 3/7
 
+23.01.2015
+17.04.2015
 08.05.2015
 
+21.03.2015
+13.06.2015
 25.07.2015
 
+Modifications :
+
+27.07.2002
+
 63. n.t. : rectification selon 7C/1, B 2 05 (1/4)
-
-15.11.2015
-
-15.11.2015
-
 64. n.t. : 108A/1
 
+15.11.2015
 23.09.2016
 
+15.11.2015
 19.11.2016
 
 65. n.t. : rectification selon 7C/1, B 2 05 (8/3)
-
-15.04.2017
-
-15.04.2017
-
 66. n. : 1/8
-
-12.05.2017
-
-29.07.2017
-
 67. n. : 93A/4, 93A/5;
 n.t. : 85, 93, 93A/3, 96, 106
-
-22.09.2017
-
-18.11.2017
-
 68. a. : 12A, 12B, 12C
-
-15.11.2017
-
-15.11.2017
-
-69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et
-ACST/3/2018)
-
-05.03.2018
-
-05.03.2018
-
+69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018)
 70. n. : 156/3;
 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
+71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2, 123)
+72. n.t. : rectification selon 7C/1, B 2 05 (3/11)
+73. n. : 1/1h, 156/4
 
+15.04.2017
+12.05.2017
+22.09.2017
+
+15.04.2017
+29.07.2017
+18.11.2017
+
+15.11.2017
+05.03.2018
 01.11.2018
 
+15.11.2017
+05.03.2018
 19.01.2019
 
-71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2, 123)
+18.02.2019
+19.11.2019
+27.02.2020
 
 18.02.2019
-
-18.02.2019
-
-72. n.t. : rectification selon 7C/1, B 2 05 (3/11)
-
 19.11.2019
-
-19.11.2019
+04.07.2020
