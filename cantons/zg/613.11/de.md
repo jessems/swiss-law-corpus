@@ -1,0 +1,43 @@
+---
+jurisdiction: "ZG"
+number: "613.11"
+title: "Kantonsratsbeschluss betreffend Nachtragskredit Nr. 1 zum Budget 2020 im Zusammenhang mit COVID-19 (Stützungsfonds; Kredit für die kantonale Verwaltung und die Gerichte)"
+lang: "de"
+version: "2020-07-04"
+source: "https://bgs.zg.ch/api/de/texts_of_law/613.11/versions/2864/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/32709"
+format: "lexwork"
+---
+
+613.11
+
+Kantonsratsbeschluss betreffend Nachtragskredit Nr. 1 zum Budget 2020 im Zusammenhang mit COVID-19 (Stützungsfonds; Kredit für die kantonale Verwaltung und die Gerichte)
+
+Vom 25. Juni 2020 (Stand 4. Juli 2020)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 41 Abs. 1 Bst. h der Kantonsverfassung vom 31. Januar 1894[^1] und § 34 Abs. 1 des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August 2006[^2],
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Im Budget 2020 wird ein Nachtragskredit von maximal 3,0 Millionen Franken genehmigt für einen Stützungsfonds (2 Millionen Franken) sowie einen Kredit für die kantonale Verwaltung und die Gerichte (1 Million Franken).
+
+GS 2020/031
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 25.06.2020 | 04.07.2020 | Erlass | Erstfassung | GS 2020/031 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.06.2020 | 04.07.2020 | Erstfassung | GS 2020/031 |
+
+[^1]: BGS 111.1
+[^2]: BGS 611.1
