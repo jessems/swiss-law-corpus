@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2020-06-05"
-source: "https://www.lexfind.ch/tolv/188674/fr"
+version: "2020-07-04"
+source: "https://www.lexfind.ch/tolv/199767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ I 2 22
 
 Tableau historique
 du 19 mars 2015
-(Entrée en vigueur : 1 er janvier 2016)
+(Entrée en vigueur : 1er janvier 2016)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur l’alcool, du 21 juin 1932;
@@ -107,13 +107,13 @@ Compétences communales
 divertissement public, la commune est également compétente pour autoriser les buvettes d'événements exploitées durant cet événement.
 2 La commune du lieu de situation de l'entreprise est compétente pour autoriser l'exploitation des terrasses. Si la terrasse est située sur domaine privé, l'accord du propriétaire du
 terrain est également nécessaire.
+
 Compétences cantonales
 
 3 Le département est compétent pour autoriser l'exploitation de toutes les autres entreprises au sens de la présente loi, y compris les événements d'importance cantonale et les
 buvettes d'événements exploitées durant ces événements.
 
 Titre II Entreprises vouées à la restauration, au débit de boissons et à l'hébergement
-
 Chapitre I Catégories et horaires des entreprises vouées à la restauration, au débit de boissons et à
 l'hébergement
 Art. 5 Catégories d’entreprises
@@ -198,6 +198,7 @@ effective, le département peut autoriser la poursuite de l’exploitation, à t
 2 Cette autorisation est subordonnée aux conditions que l’exploitant temporaire :
 a) soit le conjoint, le partenaire enregistré, le concubin ou un proche parent participant à l’exploitation de l’entreprise, ou encore un employé expérimenté;
 b) remplisse les conditions prévues à l'article 9, lettres a, b, d et e.
+
 Art. 13 Caducité
 1 L’autorisation d’exploiter est caduque :
 a) lorsque son titulaire y renonce par écrit, ou qu’il n’en fait pas ou plus usage pendant 12 mois consécutifs;
@@ -206,7 +207,6 @@ b) lorsque l’office prononce la décision prévue à l’article 45, alinéa 1
 3 En cas de changement d'exploitant, le département accorde un délai de 30 jours pour désigner un nouvel exploitant avant de constater la caducité de l'autorisation. Durant ce délai de
 30 jours, l'entreprise peut être exploitée soit par l'ancien exploitant, soit par le propriétaire. A défaut, l'exploitation doit cesser à la date de fin d'activité de l'ancien exploitant.
 4 En cas de changement de propriétaire, le département accorde un délai de 30 jours pour désigner l’exploitant avant de constater la caducité de l'autorisation.
-
 Art. 14(1) Révocation
 L'autorisation d'exploiter est révoquée par le département lorsque les conditions de sa délivrance ne sont plus remplies, ainsi qu'en cas de non‑paiement de la taxe annuelle prévue par
 la présente loi.
@@ -276,6 +276,7 @@ Art. 24 Maintien de l'ordre et de la tranquillité publique
 1 L’exploitant doit veiller au maintien de l’ordre dans son établissement, qui comprend cas échéant sa terrasse, et prendre toutes les mesures utiles à cette fin.
 2 Il doit exploiter l’entreprise de manière à ne pas engendrer d’inconvénients pour le voisinage.
 3 Si l’ordre est troublé ou menacé de l’être, que ce soit dans son établissement, sur sa terrasse, ou encore, s’il l’a constaté, dans ses environs immédiats, l’exploitant doit faire appel à la
+
 police.
 4 En cas de constat de troubles à l'ordre public ou de nuisances réitérés, le département peut exiger du propriétaire ou de l'exploitant qu'il organise à ses frais un service d'ordre
 adéquat afin que le maintien de l'ordre soit assuré.
@@ -291,7 +292,6 @@ Dancings
 2 Les mineurs de moins de 16 ans n'ont pas accès aux dancings. L'exploitant propriétaire de l'établissement, respectivement l'exploitant et le propriétaire de l'établissement, peut ou
 peuvent toutefois élever occasionnellement ou durablement à 18 ans l'âge d'admission dans l'établissement. Lorsque les circonstances le justifient et notamment lorsque la danse est
 organisée spécialement à l’intention d’adolescents, le département peut, d’office ou sur demande de l’exploitant, abaisser ou même supprimer cette limite d’âge, et au besoin assortir sa
-
 décision de charges et conditions.
 Cabarets-dancings
 
@@ -313,8 +313,8 @@ Art. 30 Boissons sans alcool
 boissons sans alcool à un prix inférieur, à quantité égale, à celui de la boisson alcoolique la moins chère.
 2 L’attention des consommateurs doit être attirée sur cette offre de boissons sans alcool.
 Art. 31 Boissons alcooliques
-1 La vente de boissons distillées à des mineurs est strictement interdite.
-2 La vente de boissons fermentées à des mineurs de moins de 16 ans est strictement interdite.
+1 La remise à titre gratuit et la vente de boissons distillées à des mineurs sont strictement interdites. (6)
+2 La remise à titre gratuit et la vente de boissons fermentées à des mineurs de moins de 16 ans sont strictement interdites. (6)
 3 Il est interdit de servir des boissons alcooliques aux personnes en état d’ébriété.
 4 L’exploitant, ainsi que toute personne participant à l’exploitation ou à l’animation de l’entreprise, ne doivent pas inciter le personnel à consommer des boissons alcooliques.
 5 Il est interdit de proposer gratuitement durant certaines heures annoncées par l'entreprise, des boissons alcooliques. Il est interdit de vendre des boissons alcooliques à un prix
@@ -324,11 +324,14 @@ condition que les 3 boissons sans alcool prévues à l'article 30 le soient éga
 7 En collaboration avec le département chargé de la santé, le département peut exiger l'élaboration d'un concept de prévention pour certains événements de divertissement public, afin
 de protéger les jeunes. Les modalités sont fixées par voie réglementaire.
 8 Le département peut interdire aux établissements ouverts la nuit la vente de boissons alcooliques durant certaines heures.
-9 Lorsqu'elles sont vendues par des établissements au sens de la présente loi, les boissons alcooliques doivent être consommées uniquement dans l'établissement, cas échéant dans
-le périmètre de la terrasse de ce dernier, sous réserve d'une autorisation au sens de l'article 5 de la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004.
+9 Lorsqu’elles sont vendues par des établissements au sens de la présente loi, les boissons alcooliques doivent être consommées uniquement dans l’établissement, cas échéant dans
+le périmètre de la terrasse de ce dernier, sous réserve d’une autorisation au sens de l’article 7 de la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de
+produits du tabac et de produits assimilés au tabac, du 17 janvier 2020.(6)
 10 Le département peut organiser des achats-tests afin de vérifier le respect de la législation sur la vente d’alcool et de prévenir tout comportement délictuel. Les modalités de ces
-achats-tests, prévues par la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004, sont applicables par analogie.
-11 Pour le surplus, la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004, s'applique.
+achats-tests, prévues par loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020, sont
+applicables par analogie.(6)
+11 Pour le surplus, la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020 ,
+s’applique. (6)
 
 Section 2 Droits et obligations liées à l'exploitation d'entreprises vouées à l'hébergement
 Art. 32 Obligations propres aux hôtels et autres établissements voués à l'hébergement
@@ -358,6 +361,7 @@ boissons ainsi que dans les établissements de divertissement public.
 3 Il est interdit à l'exploitant de surfacturer des boissons, des mets ou toute autre prestation, en vue et dans le seul but de permettre une activité de prostitution ou afin d'inclure la
 contreprestation financière de cette activité.
 Art. 35 Autres obligations relatives à l'exploitation d'une entreprise
+
 Le Conseil d'Etat détermine par règlement les dispositions relatives notamment :
 a) au nom et à l'enseigne des entreprises;
 b) aux informations qui doivent être exposées à la vue des clients, notamment la catégorie à laquelle l’entreprise appartient;
@@ -376,7 +380,6 @@ autorisation du département, dans le respect de la procédure prévue aux artic
 3 N'est pas considéré comme une animation un fond sonore ne dépassant pas le niveau de décibels fixé par le règlement d’exécution.
 Art. 37 Conditions d'octroi
 1 L’autorisation est délivrée à condition que l’animation conserve un caractère accessoire par rapport à la vocation de l’établissement.
-
 2 L'établissement doit être aménagé et équipé notamment contre le bruit, de manière à empêcher les nuisances à l'égard du voisinage.
 3 Seule une surface restreinte peut être affectée à l’animation.
 Art. 38 Conditions d'accès fondées sur l'âge
@@ -408,10 +411,11 @@ l'environnement et à la tranquillité publique, du fait notamment de leur const
 Art. 45 Age d'admission
 Le département chargé de la protection des mineurs peut fixer une limite d’âge ou d’autres conditions à l’admission de mineurs lorsqu’un événement de divertissement public est
 susceptible de porter atteinte à leur développement physique ou psychique.
-Art. 46 Interdiction de publicité en faveur de l'alcool et du tabac
-1 La projection de tout film ou diapositive publicitaire en faveur de l’alcool et du tabac est interdite dans des entreprises de divertissement public accessibles aux mineurs de moins de 16
-ans.
-2 Sont au surplus réservées les dispositions fédérales en ces matières.
+Art. 46(6) Interdiction de publicité en faveur de l'alcool et du tabac
+1 La projection de tout film ou diapositive publicitaire en faveur de l’alcool est interdite dans des entreprises de divertissement public accessibles aux mineurs de moins de 16 ans.
+2 La projection de tout film ou diapositive publicitaire en faveur de produits du tabac et de produits assimilés au tabac est interdite dans des entreprises de divertissement public
+accessibles aux mineurs.
+3 Sont au surplus réservées les dispositions fédérales en ces matières.
 
 Chapitre II Etablissements de divertissement public
 Section 1 Dispositions générales
@@ -432,6 +436,7 @@ Art. 51 Fêtes foraines
 
 Chapitre III Evénements de divertissement public
 Art. 52 Principes fixés par les communes
+
 1 Sous réserve des dispositions générales prévues au chapitre I du présent titre et des dispositions du présent chapitre, les communes fixent les conditions de délivrance de
 l’autorisation et les conditions d’exploitation des événements de divertissement public et des buvettes d'événements qui sont exploitées durant ceux-ci, y compris les horaires
 d'exploitation.
@@ -452,7 +457,6 @@ Art. 55 Horaires et conditions d'exploitation
 3 Le règlement d'exécution prévoit les obligations devant figurer dans le cahier des charges et la procédure y relative.
 Art. 56 Droits et obligations de l'organisateur et du tenancier de buvettes d'événements
 1 L'organisateur d'un événement de divertissement public et le tenancier de buvette d'événements sont tenus de respecter les articles 24, 25 et 33 à 35.
-
 2 Le tenancier de buvette d'événements doit en outre respecter les dispositions des articles 28 à 31, à l'exception de l'article 31, alinéa 9.
 
 Titre IV Emoluments
@@ -545,7 +549,6 @@ ou de sa réitération, les mesures suivantes à l’encontre de l’exploitant 
 a) l'obligation de suivre une formation complémentaire, définie par le règlement d'exécution, en lien avec le domaine dans lequel l'infraction a été commise;
 b) la suspension de l’autorisation d’exploiter, pour une durée maximum de 6 mois;
 c) le retrait de l’autorisation d’exploiter.
-
 2 Si l’infraction relève des règles en matière de protection de l'environnement, le département peut prononcer, en concertation avec l'autorité compétente en la matière :
 a) des restrictions, pour une durée de 10 jours à 6 mois, à l’horaire d’exploitation des cafés-restaurants et bars, des dancings et cabarets‑dancings, et des buvettes ou buvettes de
 service restreint;
@@ -610,6 +613,7 @@ Horaires d’exploitation maximaux
 l’hébergement, du 17 décembre 1987, peuvent continuer à l’appliquer durant un délai de 12 mois dès l’entrée en vigueur de la présente loi. A l’issue de ce délai, ladite dérogation perd
 tout effet, à moins que l’exploitant propriétaire, respectivement l’exploitant et le propriétaire de l’établissement, obtiennent du département une dérogation en application de la présente
 loi.
+
 7 Les dancings et les cabarets-dancings sont soumis à l’horaire d’exploitation maximal prévu par la présente loi, dès son entrée en vigueur.
 8 Les buvettes permanentes, les buvettes permanentes de service restreint et les buvettes associatives demeurent soumises aux horaires préalablement fixés de cas en cas par le
 département en application de l’article 18, lettres H et I, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. L’exploitant propriétaire,
@@ -626,7 +630,7 @@ comme correspondant au diplôme prévu par la présente loi,sous réserve de cou
 les titulaires du titre de formation qui, au moment de l'entrée en vigueur de la présente loi, n'ont pas encore subi avec succès tous les modules d'examens existants sous l'égide de la
 loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. Le Conseil d'Etat détermine par règlement les dispositions applicables pour l'organisation des cours
 de sensibilisation. L'article 16, alinéa 3, est applicable par analogie.
-Art. 71(6) Dérogation temporaire aux articles 57, alinéa 1, et 59B
+Art. 71(7) Dérogation temporaire aux articles 57, alinéa 1, et 59B
 1 En raison du manque à gagner résultant de la situation sanitaire et des prescriptions en matière d'hygiène et de distance sociale en vue de contenir et d'atténuer l'épidémie du
 coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, la taxe annuelle 2020 prélevée auprès des entreprises visées à l'article 59D est supprimée. Les montants
 versés à ce titre sont restitués aux ayants droit concernés.
@@ -661,12 +665,14 @@ Entrée en vigueur
 03.09.2019
 12.09.2019
 13.09.2019
+17.01.2020
 05.06.2020
 
 19.05.2018
 03.09.2019
 01.01.2020
 13.02.2020
+04.07.2020
 05.06.2020
 
 Modifications :
@@ -676,4 +682,5 @@ n.t. : 14
 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1)
 4. n.t. : 2/1b
 5. n.t. : 2°cons.
-6. n. : 71
+6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46
+7. n. : 71
