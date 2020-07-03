@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2020-03-14"
-source: "https://www.lexfind.ch/tolv/184035/fr"
+version: "2020-07-04"
+source: "https://www.lexfind.ch/tolv/190214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -87,11 +87,11 @@ présumer qu’ils ne peuvent parvenir aux députés dans les délais.
 Art. 9 Distribution de documents
 1 Les documents émanant du secrétariat général du Grand Conseil sont déposés par les huissiers sur la place des députés. (76)
 2 Pour tous les autres documents, le bureau, s’il les agrée, décide de les faire déposer dans la salle des Pas-Perdus ou distribuer. (19)
+
 Art. 10(47) Sessions extraordinaires
 1 Le Grand Conseil doit être convoqué en session extraordinaire par son président, dans les formes prévues à l’article 7, alinéa 1, et à l’article 8, alinéas 1 et 2 :
 a) soit après consultation du bureau;
 b) soit sur la demande écrite de 30 députés;
-
 c) soit sur la demande du Conseil d’Etat.
 2 Dans les sessions extraordinaires, le Grand Conseil ne peut s’occuper que des objets pour lesquels il a été convoqué.
 Art. 11(2) Sonnerie de cloche et drapeau
@@ -169,6 +169,7 @@ d) une fonction au sein de la magistrature du pouvoir judiciaire et de la Cour d
 a) collaborateur de l’entourage immédiat des conseillers d’Etat ou du chancelier d’Etat;
 b) collaborateur du secrétariat général du Grand Conseil;
 c) cadre supérieur de l’administration cantonale, c'est-à-dire collaborateur appelé, par sa position hiérarchique, sa charge ou sa fonction propre, à prendre une part importante à
+
 l’accomplissement des tâches du pouvoir exécutif, notamment à élaborer ou proposer des projets de loi, de règlement ou de décision ou à prendre des décisions ou mesures;
 d) cadre supérieur d’un établissement autonome de droit public, c'est-à-dire collaborateur qui exerce une fonction de direction.
 3 Les personnes concernées par les alinéas 1 et 2 sont néanmoins éligibles mais doivent, après les élections, opter entre les deux mandats.
@@ -178,7 +179,6 @@ Art. 23 Mandat impératif
 Les députés ne peuvent être liés par des mandats impératifs.
 Art. 24(70) Obligation de s’abstenir
 1 Dans les séances du Grand Conseil et des commissions, les députés qui, pour eux-mêmes, leurs ascendants, descendants, frères, sœurs, conjoint, partenaire enregistré, ou alliés au
-
 même degré, ont un intérêt personnel direct à l’objet soumis à la discussion, ne peuvent intervenir ni voter, à l’exception du budget et des comptes rendus pris dans leur ensemble.
 2 Il en va de même lorsqu’ils ont collaboré à l’élaboration de la proposition ou de la position du Conseil d’Etat en qualité de membre de l’administration cantonale. (113)
 3 Par intérêt personnel direct, on entend un intérêt matériel ou financier. Ne sont pas comprises les normes générales et abstraites. (113)
@@ -242,11 +242,12 @@ Art. 29A(22) Registre des liens d’intérêts
 1 Le bureau du Grand Conseil établit un registre des liens d’intérêts des députés, registre que chacun peut consulter sur les fiches signalétiques des députés publiées sur le site
 Internet du Grand Conseil.(93)
 2 Au début de chaque législature, le bureau du Grand Conseil porte pour chaque député, dans un registre, la liste de ses intérêts établie selon les indications suivantes :
-a) sa formation professionnelle et son activité actuelle;
+a) sa formation professionnelle, son activité actuelle et l’identité de son employeur actuel; (136)
 b) les fonctions permanentes qu’il assume au sein d’organes de direction et de surveillance de fondations, de sociétés, d’établissements, de syndicats, d’associations, de groupes
 de pression ou de groupes d’intérêts importants, suisses ou étrangers, de droit privé ou de droit public;(29)
 c) les fonctions qu’il occupe au sein de commissions extraparlementaires ou d’autres organes de la Confédération, du canton et des communes.
 3 Les indications contenues dans le registre sont publiées dans le Mémorial du Grand Conseil la première année de la législature.
+
 4 Les modifications intervenues sont indiquées par chaque député en tout temps, mais au plus tard au début de chaque année civile. Ces modifications sont portées par le bureau du
 Grand Conseil dans le registre, sur Internet, et sont publiées annuellement dans le Mémorial.(93)
 5 Le bureau du Grand Conseil veille au respect de ces dispositions. Il peut sommer les députés de faire inscrire ou de mettre à jour leurs liens d’intérêts. (93)
@@ -262,7 +263,6 @@ c) adjuger l’impression du Mémorial pour la durée de la législature suivant
 d) gérer les rubriques budgétaires propres à l’activité du Grand Conseil;
 e) désigner ses représentants dans les commissions à l’activité desquelles il doit participer;
 f) convoquer les chefs de groupe avant chaque session; (19)
-
 g) se prononcer sur les demandes de levée du secret de fonction des membres du secrétariat général du Grand Conseil, à moins que le secret ne porte sur des informations à
 propos desquelles le secret est imposé aux députés.(76)
 2 Le bureau peut nommer, après consultation des chefs de groupes, des commissions formées de députés pour étudier des projets dont il entend prendre l’initiative.
@@ -325,6 +325,7 @@ Suppléance
 2 Le président désigne, sur proposition des groupes intéressés, des remplaçants en cas d’empêchement.
 
 Chapitre IX(26) Fonctionnement du Grand Conseil
+
 Art. 40(26) Fonctionnement du Grand Conseil
 1 Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit. (76) Le personnel du Grand Conseil est rattaché
 hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est
@@ -342,12 +343,11 @@ Assistant politique
 justifie de l’engagement sous sa propre responsabilité d’un assistant politique non député chargé d’aider ses députés dans leur travail parlementaire.
 
 Chapitre X Secrétariat général du Grand Conseil(76)
-Art. 41(26) Secrétariat général du Grand Conseil (76)
+Art. 41(26) Secrétariat général du Grand Conseil(76)
 1 Le Grand Conseil dispose, sous la direction du sautier, d'un secrétariat général comprenant le personnel nécessaire à l'accomplissement de ses diverses tâches. (76)
 Fonctions et attributions du sautier
 
 2 Le sautier est le secrétaire général du Grand Conseil et de son bureau. Il organise le travail et dirige le secrétariat général du Grand Conseil. (76)
-
 3 Le sautier est notamment chargé :
 a) de la garde et de l’apposition du sceau du Grand Conseil;
 b) de la tenue des registres;
@@ -434,7 +434,6 @@ Art. 48 Majoration
 a) le député qui préside le Grand Conseil, une commission ou une sous-commission;
 b) le rapporteur (le cas échéant, de majorité et de minorité), pour toutes les séances tenues par la commission. Ce montant est dû dès le dépôt du rapport. (47)
 2 Chaque commission peut fixer un plafond pour la rétribution des rapporteurs. En cas de litige, le bureau tranche. (19)
-
 Art. 49 Autres cas
 Le bureau fixe la majoration pour :
 a) le rapporteur de la commission de grâce;
@@ -484,6 +483,7 @@ Art. 64 Conseillers d’Etat élus députés
 1 Les conseillers d’Etat élus députés ne peuvent siéger en cette dernière qualité qu’après avoir renoncé à leur fonction de conseiller d’Etat.
 2 S’ils ont été élus députés lors d’une élection ordinaire, ils peuvent opter jusqu’au surlendemain de la validation du résultat de l’élection du Conseil d’Etat.
 3 S’ils ont été élus députés autrement qu’à l’occasion d’une élection ordinaire, ils doivent opter dans un délai de 5 jours à compter de la date de leur désignation.
+
 4 Si l’intéressé n’opte pas dans les délais prescrits, il est censé renoncer aux fonctions de député.
 Art. 65 Compétences
 Le Conseil d’Etat a notamment les compétences suivantes :
@@ -517,7 +517,6 @@ Politique extérieure
 7 Le Conseil d’Etat soumet au Grand Conseil un plan d’action en matière de politique extérieure pour la durée de la législature.
 8 Le Conseil d’Etat présente chaque année un rapport sur ses activités en matière de politique extérieure qui comprend notamment un état des lieux des accords intercantonaux. Ce
 rapport est renvoyé à l’examen de la commission des affaires communales, régionales et internationales.
-
 Art. 67 Soumission préalable
 Avant que le Grand Conseil en ait été formellement saisi, le Conseil d’Etat peut soumettre aux commissions responsables :
 a) le projet de budget;
@@ -566,6 +565,7 @@ Art. 72C(65) Débat organisé
 2 Le président répartit équitablement le temps de parole entre les rapporteurs des commissions, les groupes, l’auteur de la proposition et le représentant du Conseil d’Etat. Dans la
 règle, les groupes disposent d’au moins la moitié du temps total.
 3 Le président s’assure que les députés n’appartenant à aucun groupe disposent d’un temps de parole équitable.
+
 Art. 72D(135) Débat accéléré
 En débat accéléré, seuls ont droit à la parole les rapporteurs, un représentant par groupe et le représentant du Conseil d’Etat. Ils ne peuvent s'exprimer qu'une fois. Leur temps de
 parole est limité à 3 minutes.
@@ -591,7 +591,6 @@ Art. 79(65) Motions d’ordre
 a) d’interrompre immédiatement le débat et, le cas échéant, de passer au vote;
 b) de suspendre ou de lever la séance.
 2 La motion d’ordre est mise aux voix sans débat et ne peut être acceptée qu’à la majorité des deux tiers des députés présents.
-
 Art. 79A(19) Rappel du règlement
 Un député peut en tout temps interrompre le débat pour inviter le bureau à faire appliquer le règlement.
 
@@ -634,6 +633,7 @@ Art. 89 Communications entre la salle et les tribunes
 Tout échange de parole ou autre communication directe des députés, conseillers d’Etat ou fonctionnaires avec les personnes placées aux tribunes (public et journalistes) est interdit.
 Art. 90 Rappel à l’ordre
 Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fonctionnaire qui, en séance :
+
 a) profère des menaces à l’égard d’une ou de plusieurs personnes;
 b) prononce des paroles portant atteinte à l’honneur ou à la considération;
 c) emploie une expression méprisante ou outrageante;
@@ -670,7 +670,6 @@ a) Points initiaux
 4. Discussion et approbation de l’ordre du jour
 5. Démission et prestation de serment
 – de députés;
-
 – de conseillers d’Etat;
 – de magistrats ou d’autres personnes.
 6. Déclarations du Conseil d’Etat
@@ -722,6 +721,7 @@ Art. 96(128) Publication dans la Feuille d’avis officielle
 Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 3 jours au moins avant la session du Grand Conseil.
 Art. 97(47) Maîtrise du Grand Conseil
 1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81)
+
 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député membre d'un groupe parlementaire, décider en tout temps de modifier l'ordre du jour, à la majorité des deux
 tiers des membres présents.(135)
 3 Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat. (106)
@@ -760,7 +760,6 @@ Chapitre IV Correspondance
 Art. 102 (19) Réception
 1 Le bureau examine la correspondance adressée au Grand Conseil et en décide l’acheminement et la diffusion.
 2 Si les termes d’une lettre sont inadmissibles, elle peut, par décision du bureau, être renvoyée à son auteur.
-
 Art. 103 (47) Procédure
 1 La liste de la correspondance reçue, indiquant son acheminement, est distribuée aux députés au début de chaque session, ainsi qu’aux journalistes accrédités. Copie de la
 correspondance est remise à chaque chef de groupe.
@@ -798,6 +797,7 @@ b) une attestation de l’office cantonal des poursuites (130);
 c) une attestation de l’office cantonal des faillites (130);
 d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (114)
 4 L’article 16, alinéa 3, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, demeure en outre réservé. (127)
+
 5 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter
 son dossier.(127)
 6 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (127)
@@ -839,7 +839,6 @@ Le nombre des bulletins non délivrés doit être contrôlé sitôt la distribut
 Art. 112 Nullité du scrutin
 Si le nombre des bulletins retrouvés dans les urnes excède celui des bulletins délivrés, le vote est déclaré nul.
 Art. 113 Nouveau scrutin
-
 Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin avec des bulletins différents.
 Art. 114 Décompte des suffrages
 1 Pour être valables, les bulletins doivent comporter au moins un suffrage exprimé.
@@ -873,6 +872,7 @@ En l’absence de recours, les bulletins sont détruits.
 
 Chapitre VI Initiative populaire
 Art. 119 (104)
+
 [Art. 119A, 119B] (68)
 Art. 120 (104)
 Art. 120A(104) Renvoi en commission
@@ -917,7 +917,6 @@ Chapitre VII Projet de loi
 Art. 124 Annonce
 1 Tout député peut annoncer au Grand Conseil qu’il a l’intention de déposer, seul ou avec d’autres collègues, un projet de loi dont il indique l’objet.
 2 Il en va de même pour le Conseil d’Etat.
-
 Art. 125 (19) Dépôt
 Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit être remis au sautier qui l’enregistre, le numérote et le transmet au bureau.
 Art. 126 (47) Dépôt du projet de loi (54)
@@ -943,6 +942,7 @@ Art. 133 Deuxième débat
 Art. 134 Troisième débat
 1 Le troisième débat porte sur le texte résultant du deuxième débat.
 2 Il est porté à l’ordre du jour d’une session ultérieure. (47)
+
 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de
 l'assemblée.(65)
 4 Les éventuels amendements sont traités dans l’ordre des articles qu’ils concernent, puis il est procédé au vote sur l’ensemble. (128)
@@ -1000,7 +1000,6 @@ Section 3 Projet préparé sans l’intermédiaire du Conseil d’Etat
 Art. 140 Délibération
 Lorsque le Grand Conseil fait préparer un projet de loi par une commission, sans l’intermédiaire du Conseil d’Etat, ce projet est délibéré suivant les formes ordinaires et, s’il est adopté
 par l’assemblée, il est transmis au Conseil d’Etat pour être promulgué comme loi.
-
 Art. 141 Nouvel examen
 1 Dans le cas prévu par l’article 140, le Conseil d’Etat peut, avant de promulguer le projet de loi, le représenter au Grand Conseil avec ses observations, dans le délai de 6 mois.
 2 Si, après en avoir délibéré de nouveau, le Grand Conseil adopte le projet élaboré précédemment, le Conseil d’Etat promulgue la loi ainsi votée et la rend exécutoire sans nouveau
@@ -1027,6 +1026,7 @@ La proposition de motion, signée et accompagnée d’un exposé des motifs, doi
 Art. 145 (47) Dépôt de la proposition de motion (115)
 1 La proposition de motion est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
 2 La proposition de motion est renvoyée en commission sans débat. (115)
+
 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle la proposition de motion est renvoyée. (115)
 4 Toutefois, un député peut proposer la discussion immédiate, couplée au traitement en urgence, de la proposition de motion. Sa proposition est mise aux voix sans débat. (115)
 5 S’il s’agit d’une motion de commission, les alinéas 2 à 4 ne sont pas applicables. (115)
@@ -1080,7 +1080,6 @@ Art. 158 (105) Forme du postulat
 Le postulat, signé par son auteur et accompagné d’un exposé des motifs, doit être remis au sautier qui l’enregistre, le numérote et le transmet au bureau.
 Art. 159 (105)Inscription à l’ordre du jour
 Le postulat est inscrit à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
-
 Art. 160 (105) Retrait
 L’auteur d’un postulat peut en tout temps le retirer.
 Art. 161 (105) Procédure
@@ -1099,6 +1098,7 @@ Art. 162C(55)
 
 Chapitre XI Question écrite
 Art. 163 (102) Définition
+
 1 La question écrite est une demande de renseignements adressée au Conseil d’Etat. Elle est soit ordinaire, soit urgente.
 2 La question écrite ordinaire porte sur un objet déterminé d’intérêt général.
 3 La question écrite urgente porte sur un événement ou un objet d’actualité.
@@ -1157,7 +1157,6 @@ Art. 173 (110) Définition
 2 Il s’agit notamment des rapports sur :
 a) les questions fédérales importantes;
 b) les questions régionales importantes;
-
 c) le plan financier quadriennal;
 d) la gestion du Fonds d’équipement communal;
 e) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
@@ -1174,6 +1173,7 @@ Art. 175 (83)
 Chapitre XV Forme et communication des actes
 Art. 176 Originaux
 1 Immédiatement après l’adoption d’un texte par le Grand Conseil, l’original, tel qu’il a été adopté, est signé par le président et le membre désigné par le bureau et scellé du sceau du
+
 Grand Conseil. (77)
 2 Le Conseil d’Etat en reçoit immédiatement une expédition.
 Art. 177 (33) Recours
@@ -1233,7 +1233,6 @@ projet n’appartient à aucun groupe, il fait partie de la commission en surnom
 2 La priorité est réglée par l’ordre des signataires du projet ou de la proposition.
 Art. 182 Remplacement
 1 Chaque député a le droit de se faire remplacer occasionnellement par un député de son groupe au sein d’une commission ou d’une sous-commission, sauf en ce qui concerne :
-
 a) (83)
 b) la commission de grâce;
 c) une commission d’enquête parlementaire. (37)
@@ -1248,6 +1247,7 @@ Art. 184 Convocation
 1 La première séance de la commission doit être convoquée par le bureau dans le délai d’un mois à compter de la date de sa constitution. Il peut déroger à cette règle pendant les
 vacances d’été.
 2 Le tiers des membres de chaque commission peut en tout temps en demander au bureau la convocation.
+
 Art. 185 Ouverture de la séance
 La première séance de la commission est ouverte par un membre du bureau du Grand Conseil ou, si aucun n’en fait partie, par le doyen d’âge de la commission.
 Art. 186 Bureau de la commission et police de la séance
@@ -1314,7 +1314,6 @@ j) d’assister le cas échéant les commissions en ce qui concerne l’informat
 6 Les secrétaires des commissions sont des collaborateurs scientifiques au bénéfice d'un titre universitaire ou d'une formation jugée équivalente.
 Art. 190 Compétences
 1 La commission peut adopter, rejeter ou amender le projet ou la proposition qui lui est soumis.
-
 2 Elle peut aussi transformer :
 a) un projet de loi en une proposition de motion ou de résolution;
 b) une proposition de motion en un projet de loi ou une proposition de résolution;
@@ -1325,6 +1324,7 @@ sur ses constatations et ses conclusions notamment quant au suivi des mandats do
 complément de son rapport; dans ce cas, ces propositions comportent également le nom des députés qui les appuient.(47)
 Art. 191 Sous-commissions
 Toute commission peut désigner dans son sein des sous-commissions.
+
 Art. 192 Auditions et consultations
 1 Les commissions et sous-commissions procèdent aux auditions et consultations qu’elles jugent utiles.
 2 Lorsqu’un fonctionnaire doit être entendu, le président de la commission en informe préalablement, par écrit, le chef du département intéressé.
@@ -1399,6 +1399,7 @@ Art. 201 (110) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres chargée d'examiner les objets que le Grand Conseil décide de lui renvoyer, touchant aux
 domaines de la gestion financière de l'Etat, du contrôle et de la surveillance. Elle examine en particulier :
 a) les états financiers;
+
 b) le budget;
 c) le plan financier quadriennal;
 d) les rapports des organes ou entités de contrôle et de surveillance de l'Etat, qu'ils soient internes ou externes, ainsi que les rapports ponctuels en matière de surveillance de
@@ -1476,8 +1477,8 @@ Art. 205 Séances
 2 En cas d’absence de son président, la commission est présidée par un autre membre du bureau. (19)
 3 Les autres membres empêchés de participer à une séance, ou qui estiment devoir se récuser pour un cas déterminé, doivent aviser les suppléants de leur groupe d’avoir à les
 remplacer, pour tout ou partie de la séance. Ils peuvent le faire soit directement, soit par l'intermédiaire du secrétariat général du Grand Conseil.(76)
-
 4 Un représentant du secrétariat général du Grand Conseil assiste à la séance en qualité de secrétaire et se tient à la disposition de la commission. (76)
+
 5 La présence de 8 membres au moins est nécessaire pour que la commission puisse délibérer valablement. La majorité absolue des membres présents est requise pour que la
 commission puisse prendre une décision ou donner un préavis au Grand Conseil.
 6 En cas d’égalité de voix, la proposition soumise au vote est adoptée.
@@ -1504,7 +1505,7 @@ Les décisions du Grand Conseil ou de la commission peuvent comporter, pour chac
 a) la remise totale ou partielle de l’exécution;
 b) l’ajournement temporaire de l’exécution;
 c) la commutation en une peine inférieure.
-Art. 209 Caractère de la décision (83)
+Art. 209 Caractère de la décision(83)
 1 Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de grâce ne sont pas sujettes à
 recours cantonal. (83)
 Droit des tiers
@@ -1555,10 +1556,10 @@ Art. 217 Composition et attributions
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine du logement.
 
 Section 11(83)
+
 [Art. 218, 219] (83)
 
 Section 12 Commission des pétitions
-
 Art. 220 Composition et attributions
 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres, chargée d’examiner les pétitions et de faire rapport sur chacune d’elles.
 
@@ -1631,6 +1632,7 @@ président de la commission, qui indique la date de la visite et mentionne les c
 l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
 Art. 228A(34) Visites inopinées
 1 En plus des visites annoncées, prévues par l’article 228, la commission peut procéder à des visites inopinées des lieux de privation de liberté situés dans le canton.
+
 2 Pour chaque visite le président de la commission réunit une délégation composée de 3 membres au moins, si possible de partis différents. (80)
 Etablissements
 
@@ -1640,7 +1642,6 @@ b) pour les établissements d'exécution de peine de courte durée, de fin de pe
 pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le
 directeur ou le directeur adjoint du service de l'application des peines et mesures; (71)
 c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
-
 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent.
 Auditions
 
@@ -1714,6 +1715,7 @@ la Haute école spécialisée de Suisse occidentale – Genève. (107)
 Suisse occidentale.(75)
 
 Section 21(35) Commission des Droits de l’Homme (droits de la personne)
+
 Art. 230D(35) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission des Droits de l’Homme composée de 9 membres.
 2 Du seul point de vue des Droits de l’Homme, elle est chargée, en permanence :
@@ -1726,7 +1728,6 @@ e) d’examiner les moyens permettant de promouvoir les Droits de l’Homme dans
 4 Elle examine en outre les objets que le Grand Conseil décide de lui renvoyer, en rapport avec les Droits de l’Homme, à Genève, en Suisse ou à l’étranger.
 
 Chapitre III(37) Commissions d’enquête parlementaire
-
 Art. 230E(134) Principe
 1 Si des faits d’une gravité particulière survenus au sein des autorités cantonales, d’un établissement ou d’une corporation de droit public cantonal ou de leurs administrations le
 justifient, le Grand Conseil peut nommer une commission d’enquête parlementaire, composée d’un député par groupe représenté au Grand Conseil, dotée de larges pouvoirs
@@ -1792,6 +1793,7 @@ Art. 230K(134) Détermination du Grand Conseil
 
 Titre V Dispositions finales et transitoires
 Art. 231 Difficultés d’application
+
 Les difficultés auxquelles peut donner lieu l’application du présent règlement sont tranchées par le bureau qui, s’il le juge opportun, consulte la commission législative.
 Art. 232 Mode de révision
 Toute proposition ayant pour objet de modifier le présent règlement doit, si elle est prise en considération, être renvoyée à une commission.
@@ -1816,41 +1818,45 @@ L portant règlement du Grand Conseil de la République et canton de Genève
 
 Modifications :
 1. n. : (d. : 205/9 >> 205/10) 205/9
-18.02.1988 16.04.1988
 2. n. : 11/3; n.t. : 11 (note)
-24.02.1989 22.04.1989
 3. n.t. : 227/2
-16.03.1989 20.05.1989
 4. n.t. : section 13 du chap. II du titre IV, 221
-12.05.1989 08.07.1989
 5. n. : section 18 du chap. II du titre IV, 230A
-06.10.1989 02.12.1989
 6. n.t. : section 1 du chap. II du titre IV, 198/1-2
+
+18.02.1988 16.04.1988
+24.02.1989 22.04.1989
+16.03.1989 20.05.1989
+12.05.1989 08.07.1989
+06.10.1989 02.12.1989
 01.12.1989 27.01.1990
+
 7. n.t. : 214
-26.01.1990 24.03.1990
 8. n.t.: section 14 du chap. II du titre IV, 222
-01.03.1990 28.04.1990
 9. n. : section 3A-3B du chap. II du titre IV, 200A-200B
-21.06.1990 18.08.1990
 10. n.t. : section 14 du chap. II du titre IV, 222/1
-20.06.1991 17.08.1991
 11. n.t.: 107/3, 108/1
-20.06.1991 17.08.1991
 12. n.t.: 200B/2
-16.02.1992 10.03.1992
 13. n. : section 19 du chap. II du titre IV, 230B
-13.03.1992 09.05.1992
 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1
-13.03.1992 21.07.1992
 15. n. : 224A;
-05.06.1992 04.11.1993
 n.t. : section 16 du chap. II du titre IV, 224
 16. n.t. : 207/1
-12.11.1992 16.01.1993
 17. n.: 119A-119B, 122A-122B, 123A, 180/1g;
-01.04.1993 22.05.1993
 n.t.: 119, 120, 121, 122, 123, 216/2
+
+26.01.1990 24.03.1990
+01.03.1990 28.04.1990
+21.06.1990 18.08.1990
+20.06.1991 17.08.1991
+20.06.1991 17.08.1991
+16.02.1992 10.03.1992
+13.03.1992 09.05.1992
+13.03.1992 21.07.1992
+05.06.1992 04.11.1993
+12.11.1992 16.01.1993
+01.04.1993 22.05.1993
+
 18. n.: 179/4
 25.06.1993 04.11.1993
 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5;
@@ -1862,63 +1868,84 @@ a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149,
 20. a.: 173/2i
 18.11.1994 01.01.1995
 21. n.t. : 198
-08.12.1994 04.02.1995
 22. n. : 29A
+
+08.12.1994 04.02.1995
 30.03.1995 01.01.1997
+
 23. n.t.: 13
-08.06.1995 29.07.1995
 24. n.t. : 8/2
+
+08.06.1995 29.07.1995
 15.09.1995 09.11.1995
+
 25. a. : 186/2a
-23.05.1996 20.07.1996
 26. n. : chap. XI A du titre I (45A-45B), 173A;
-02.05.1997 06.11.1997
 n.t. : 29/1, chap. IX du titre I, 40-41
 27. n.t. : 223/2
-23.04.1998 27.06.1998
+
+23.05.1996 20.07.1996
+02.05.1997 06.11.1997
+
 28. n. : 190/3-4, section 20 du chap. II du titre IV, 230C;
-14.05.1998 11.07.1998
 n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A;
 a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4 >> 222/3), 230B/3
 29. n.t. : 29A/2b, 29A/5
-05.11.1998 31.12.1998
+
+14.05.1998 11.07.1998
+
 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3
-05.11.1998 31.12.1998
 31. n. : section 4A du chap. II du titre IV (201A-201C);
-26.03.1999 22.05.1999
 n.t. : 201
 32. n. : 162E; n.t. : 162A-162D
-25.06.1999 21.08.1999
+
+05.11.1998 31.12.1998
+26.03.1999 22.05.1999
+
 33. n. : 177A-177F; n.t. : 177
-25.06.1999 21.08.1999
 34. n. : 228A-228B, 230/3;
-21.09.2000 18.11.2000
 n.t. : 203/7, 225/1-2, 227-228, 229/1, 229/3
-35. n. : section 21 du chap. II du titre IV, 230D
+
+25.06.1999 21.08.1999
 21.09.2000 18.11.2000
+
+35. n. : section 21 du chap. II du titre IV, 230D
 36. n. : section 4B du chap. II du titre IV, 201D, 201E
-26.10.2000 23.12.2000
 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 230E-230J
-26.10.2000 23.12.2000
 38. n.t. : 58
-23.03.2001 19.05.2001
 39. n.t. : 14/3b-c, 21, 26/1b, 40/1, 114/2, 156/1
-06.04.2001 02.06.2001
 40. n.t. : 84-86
+
+21.09.2000 18.11.2000
+26.10.2000 23.12.2000
+26.10.2000 23.12.2000
+23.03.2001 19.05.2001
+06.04.2001 02.06.2001
 06.04.2001 24.01.2002
+
 41. n.t. : 200A/2
-11.05.2001 01.09.2001
 42. n. : 230A/3
-14.06.2001 11.08.2001
 43. n. : 147A; n.t. : 143 phr. 1, 147 (note)
-28.06.2001 15.11.2001
 44. n. : 95/1a ch. 14; n.t. : 201D/2c
+
+11.05.2001 01.09.2001
+14.06.2001 11.08.2001
+28.06.2001 15.11.2001
 21.09.2001 17.11.2001
+
 45. n. : 201A/7-11
-04.10.2001 01.12.2001
 46. n. : (d. : 2/p-q >> 2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6;
-05.10.2001 01.03.2002
 n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1
+
+04.10.2001 01.12.2001
+05.10.2001 01.03.2002
+
+23.04.1998 27.06.1998
+
+05.11.1998 31.12.1998
+
+25.06.1999 21.08.1999
+
 47. n. : préambule, 2/p-q, 42/4, 78A, 162C/2, 162D/2, 186/2c;
 29.11.2001 26.01.2002
 n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1-3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2,
@@ -1929,47 +1956,50 @@ a. : 76, 131
 49. a. : 32B
 20.09.2002 16.11.2002
 50. n.t. : 206/1c
-20.09.2002 16.11.2002
 51. n. : 230C/3
-28.02.2003 26.04.2003
 52. n.t. : 143 phr. 1, 147 (note); a. : 147A
-02.05.2003 20.09.2003
 53. a. : 201/2b ( d. : 201/2c-d >> 201/2b-c), 201A/5c ( d. : 201A/5d >> 201A/5c)
+
+20.09.2002 16.11.2002
+28.02.2003 26.04.2003
+02.05.2003 20.09.2003
 01.10.2003 01.01.2004
+
 54. n. : 126 (note), 126/2-4; a. : 130
-23.10.2003 15.01.2004
 55. n.t. : 162A-162B, 162D-162E; a. : 162C
-24.10.2003 30.12.2003
 56. n. : 189A
-24.10.2003 30.12.2003
 57. n. : 95/3, (d. : 97/3 >> 97/4) 97/3
-03.12.2004 05.02.2005
 58. n. : 2/s, 21/1f, 201/2d, 201A/5d;
-10.06.2005 26.01.2006
 n.t. : 2/m, 201A/7
+
+23.10.2003 15.01.2004
+24.10.2003 30.12.2003
+24.10.2003 30.12.2003
+03.12.2004 05.02.2005
+10.06.2005 26.01.2006
+
 59. n. : 216A; n.t. : 135/1
-23.06.2005 30.08.2005
 60. n. : 171/4, (d. : 172/2-4 >> 172/3-5) 172/2;
-02.09.2005 01.12.2005
 n.t. : 171/3, 172/1
 61. n.t. : 203/4, 203/6-7
-16.09.2005 22.11.2005
 62. n.t. : 200A/2
+
+23.06.2005 30.08.2005
+02.09.2005 01.12.2005
+16.09.2005 22.11.2005
 07.04.2006 01.09.2006
+
 63. n.t. : 21/1e
-19.05.2006 23.11.2006
 64. n.t. : section 7 du chap. II du titre IV, 212
+
+19.05.2006 23.11.2006
 22.09.2006 28.11.2006
+
 65. n. : 72A, 72B, 72C, 72D, 72E;
-12.10.2006 12.12.2006
 n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174;
 a. : 68, 73, 74, 77
 66. n.t. : 206/1
 67. n.t. : 200B/2b
-
-17.11.2006 27.01.2007
-22.03.2007 19.06.2007
-
 68. n. : (d. : 119B >> 120A) 120A;
 n.t. : 119;
 a. : 119A, 119B
@@ -1977,6 +2007,9 @@ a. : 119A, 119B
 n.t. : 230A/3
 70. n.t. : 24, 204/1
 71. n.t. : 228A/3b
+
+12.10.2006 12.12.2006
+
 72. a. : section 4B du chap. II du titre IV, 201D, 201E
 73. n.t. : section 3 du chap. II du titre IV, 200
 74. n.t. : 66
@@ -1984,6 +2017,12 @@ n.t. : 230A/3
 n.t. : 230C/2
 76. n.t. : 9/1, 14/2, 21/1c, 32/1g, 40/1 phr. 1, 40/2 phr. 1, 40/2 phr. 2, chap. X du titre I, 41 (note), 41/1, 41/2 phr. 2, 41/3e, 47/4, 100/1, 110 phr. 2, 189/1, 189A/1, 192/4, 205/3
 phr. 2, 205/4, 216A/1, 216A/5, 218/4 phr. 2, 219/4, 225/3
+
+29.04.2008 31.12.2009
+23.05.2008 29.07.2008
+23.05.2008 29.07.2008
+13.06.2008 17.03.2009
+
 77. n.t. : 29/1d, chap. VII du titre I, 37/1, 39/1, 176/1
 78. n.t. : 200A/2; a. : 200B/2c
 79. n. : 186A, (d. : 189A/4g >> 189A/4i) 189A/4g, 189A/4h, 189A/4j,
@@ -2000,6 +2039,11 @@ a. : 2/n, 49/b, 87, 95/1b 8°, chap. XIV du titre III, 175, 180/1b, 182/1a, sect
 87. n.t. : 69
 88. n.t. : section 2 du chap. VII du titre III, 137, 138;
 a. : 139
+
+26.06.2008 02.09.2008
+26.06.2008 01.02.2010
+27.06.2008 02.09.2008
+
 89. n. : (d. : 97/4 >> 97/5) 97/4;
 n.t. : 95/3, 97/3
 90. n.t. : rectification selon 7C/1, B 2 05 (40/1)
@@ -2007,6 +2051,9 @@ n.t. : 95/3, 97/3
 92. n.t. : 230A/3, 230A/4
 93. n. : 177G;
 n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
+
+19.03.2010 18.05.2010
+
 94. n.t. : section 3 du chap. II du titre IV, 200
 95. n. : 47/6; n.t. : 47/5
 96. n. : 26A, 32B, 91/5; n.t. : 32A; a. : 92
@@ -2015,6 +2062,13 @@ n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 n.t. : 107/2b, 107/3, 107A/1
 99. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 97/2
 100. n.t. : rectification selon 7C/1, B 2 05 (200B/2b)
+
+19.11.2010 18.01.2011
+27.01.2011 29.03.2011
+10.02.2011 12.04.2011
+14.04.2011 16.06.2011
+27.05.2011 27.09.2011
+
 101. n. : section 2A du chap. VII du titre III, 139;
 n.t. : section 2 du chap. VII du titre III, 137, 138
 102. n.t. : 163, 164, 165, 166;
@@ -2026,6 +2080,9 @@ a. : 119, 120
 105. n. : 1/2, 27A, 27B, 95/1a ch. 14, 95/1a ch. 15, 234/3;
 n.t. : 3, 5/1, 19/1e, 20, 21, 25/1, 95/1a ch. 9 lettre g, 95/1b ch. 7, chap. X du titre III, 157, 158, 159, 160, 161, 188/1, 224A;
 a. : 95/1a ch. 9 lettre h, 143/a 3°, 162
+
+20.04.2012 16.06.2012
+
 106. n. : (d. : 97/3-6 >> 97/4-7) 97/3
 107. n.t. : 230C/2, 230C/3
 108. n.t. : rectification selon 216A/3a, B 1 01 (123A)
@@ -2033,6 +2090,12 @@ a. : 95/1a ch. 9 lettre h, 143/a 3°, 162
 n.t. : 2/l
 110. n.t. : 2/h, 2/i, 66/b, 67/c, 173, 173A, 201, 223/2, 223/3;
 a. : 67/d, 95/1a ch. 16, 128, 129
+
+28.06.2013 05.10.2013
+29.08.2013 01.04.2014
+20.09.2013 20.09.2013
+20.09.2013 16.11.2013
+
 111. n.t. : 2/s, 201A/5, 201A/7
 112. n. : 107A/4; n.t. : 107A/2
 113. n. : 24/2, 24/3, 65A, ( d. : 121/3-4 >> 121/6-7) 121/3, 121/4, 121/5, ( d. : 123A/3 >> 123A/4) 123A/3, 134/5;
@@ -2046,45 +2109,35 @@ n.t. : 145 (note)
 117. n.t. : 26/2 phr. 1; a. : 26/2b
 118. n.t. : 3 phr. 1
 119. n.t. : 97/6
+
+13.03.2014 01.06.2014
+17.04.2015 13.06.2015
+04.06.2015 29.08.2015
+
 120. n. : (d. : 45/2-3 >> 45/3-4) 45/2;
 n.t. : 45/1
+
+03.11.2016 14.01.2017
+
 121. n.t. : rectification selon 7C/1, B 2 05 (58/2)
+
+20.11.2016 20.11.2016
+
 122. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2;
 n.t. : 107A/3
 123. n. : 45B/3; n.t. : 45
-124. n. : 152/2, 152/3, 152/4, 152/5, 234/5;
-n.t. : 152 (note)
-125. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
-126. a. : 173/2f (d. : 173/2g-h >> 173/2f-g)
-127. n. : (d. : 107/4-5 >> 107/5-6) 107/4, 107B
-128. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3;
-a. : 4
-129. n.t. : 107A/5c
-130. n.t. : rectification selon 7C/1, B 2 05 (107/3b, 107/3c)
-131. n.t. : 19/1e
 
+25.11.2016 28.01.2017
+
+17.11.2006 27.01.2007
+22.03.2007 19.06.2007
 14.06.2007 28.08.2007
-
-132. n.t. : 27B/2e, 188/1 phr. 1
-133. n.t. : 186/2 phr. 1, 189/2b;
-a. : 234/2, 234/3, 234/4, 234/5
-134. n. : (d. : 230F-230J >> 230G-230K) 230F, ( d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, ( d. : 230K/3 >> 230K/4) 230K/3
-n.t. : 230E, 230G/1, 230J/3
-
-25.01.2019 23.03.2019
-25.01.2019 23.03.2019
 
 12.10.2007 11.12.2007
 24.01.2008 01.07.2008
 25.04.2008 24.06.2008
-29.04.2008 31.12.2009
-23.05.2008 29.07.2008
-23.05.2008 29.07.2008
-13.06.2008 17.03.2009
+
 26.06.2008 02.09.2008
-26.06.2008 02.09.2008
-26.06.2008 01.02.2010
-27.06.2008 02.09.2008
 
 28.08.2008 04.11.2008
 28.08.2008 04.11.2008
@@ -2095,33 +2148,22 @@ n.t. : 230E, 230G/1, 230J/3
 22.01.2009 31.10.2009
 27.08.2009 01.01.2011
 17.09.2009 16.02.2010
-19.03.2010 18.05.2010
+
 31.08.2010 31.08.2010
 26.09.2010 01.01.2011
 15.10.2010 14.12.2010
 19.11.2010 18.01.2011
-19.11.2010 18.01.2011
-27.01.2011 29.03.2011
-10.02.2011 12.04.2011
-14.04.2011 16.06.2011
-27.05.2011 27.09.2011
+
 23.06.2011 30.08.2011
 21.02.2012 21.02.2012
-20.04.2012 16.06.2012
+
 29.06.2012 15.09.2012
 04.03.2013 04.03.2013
 21.03.2013 01.06.2013
 
 07.06.2013 06.10.2013
 
-28.06.2013 05.10.2013
-29.08.2013 01.04.2014
-20.09.2013 20.09.2013
-20.09.2013 16.11.2013
 04.10.2013 01.01.2014
-13.03.2014 01.06.2014
-17.04.2015 13.06.2015
-04.06.2015 29.08.2015
 
 05.06.2015 29.08.2015
 29.01.2016 30.03.2016
@@ -2129,10 +2171,28 @@ n.t. : 230E, 230G/1, 230J/3
 22.04.2016 01.01.2017
 02.06.2016 27.08.2016
 03.06.2016 27.08.2016
-03.11.2016 14.01.2017
-20.11.2016 20.11.2016
-25.11.2016 28.01.2017
+
 17.03.2017 13.05.2017
+
+124. n. : 152/2, 152/3, 152/4, 152/5, 234/5;
+n.t. : 152 (note)
+125. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
+126. a. : 173/2f (d. : 173/2g-h >> 173/2f-g)
+127. n. : (d. : 107/4-5 >> 107/5-6) 107/4, 107B
+128. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3;
+a. : 4
+129. n.t. : 107A/5c
+130. n.t. : rectification selon 7C/1, B 2 05 (107/3b, 107/3c)
+131. n.t. : 19/1e
+132. n.t. : 27B/2e, 188/1 phr. 1
+133. n.t. : 186/2 phr. 1, 189/2b;
+a. : 234/2, 234/3, 234/4, 234/5
+134. n. : (d. : 230F-230J >> 230G-230K) 230F, ( d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, ( d. : 230K/3 >> 230K/4) 230K/3
+n.t. : 230E, 230G/1, 230J/3
+135. n. : (d. : 34/1b-h >> 34/1c-i) 34/1b;
+n.t. : 72D, 97/2, 189/5, 194/1
+136. n.t. : 29A/2a
+
 07.04.2017 03.06.2017
 15.04.2017 15.04.2017
 22.09.2017 18.11.2017
@@ -2141,10 +2201,8 @@ n.t. : 230E, 230G/1, 230J/3
 27.04.2018 30.06.2018
 15.11.2018 15.11.2018
 22.11.2018 26.01.2019
-
+25.01.2019 23.03.2019
+25.01.2019 23.03.2019
 28.02.2019 11.05.2019
-
-135. n. : (d. : 34/1b-h >> 34/1c-i) 34/1b;
-n.t. : 72D, 97/2, 189/5, 194/1
-
 16.01.2020 14.03.2020
+27.02.2020 04.07.2020
