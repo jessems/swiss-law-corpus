@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2019-07-20"
-source: "https://www.lexfind.ch/tolv/174482/fr"
+version: "2020-07-04"
+source: "https://www.lexfind.ch/tolv/189177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -428,9 +428,8 @@ exceptions au lieu de scolarisation peuvent être prévues par voie réglementai
 scolaire dans la classe où il l’a commencée.
 
 Chapitre X Degré primaire
-Section 1 Direction d’établissement scolaire
-Art. 59 Directeurs d’établissement
-Les directeurs d’établissement consacrent une partie de leur temps de travail à l’enseignement.
+Section 1
+Art. 59(11)
 
 Section 2 Organisation
 Art. 60 Durée et cycles
@@ -450,7 +449,7 @@ Art. 62 Durée individuelle du degré primaire et évaluation
 Le seuil de suffisance est fixé à 4.
 3 Les connaissances et compétences scolaires de chaque élève font l’objet d’une évaluation.
 Art. 63 Epreuves communes
-1 Des épreuves communes cantonales ou intercantonales sont organisées par le département à la fin de la 4 e année, de la 6 e année et de la 8 e année primaire.
+1 Des épreuves communes cantonales ou intercantonales sont organisées par le département. (12)
 2 Les modalités sont fixées par voie réglementaire.
 
 Section 4 Soutien
@@ -1112,9 +1111,13 @@ Entrée en vigueur
 
 14.05.2019
 15.05.2019
+27.02.2020
+28.02.2020
 
 14.05.2019
 20.07.2019
+04.07.2020
+04.07.2020
 
 Modifications :
 1. n.t. : 147
@@ -1129,3 +1132,5 @@ n.t. : 8/6b;
 a. : chap. XVI, 108, 109, 110, 111, 112, 113
 9. n.t. : rectification selon 7C/1, B 2 05 (104/2)
 10. n.t. : 12
+11. a. : 59
+12. n.t. : 63/1
