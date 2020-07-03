@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.714"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/2061/show_as_json"
+version: "2020-07-04"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.714/versions/2109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild
 
-Vom 21. Dezember 2011 (Stand 1. Januar 2020)
+Vom 21. Dezember 2011 (Stand 4. Juli 2020)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -26,9 +26,9 @@ verfügt:
 <sup>1</sup> Folgende der Direktion des Innern im Rahmen der Gesetzgebung über die Jagd und den Schutz wildlebender Säugetiere und Vögel zustehende Befugnisse werden an das Amt für Wald und Wild (§ 3 Abs. 1 Ziff. 3 der Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug vom 2. Oktober 2018[^2]) delegiert: \*
 
 - a) \* §§ 4 und 5 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (kant. Jagdgesetz) vom 25. Oktober 1990[^3] betreffend Erteilung, Verweigerung und Entzug des Jagdpatentes;
-- b) \* § 9 Abs. 2 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (kant. Jagdverordnung) vom 21. Mai 1991[^4] betreffend Erteilung von Ausnahmebewilligungen für die Jagd in der Nacht;
-- c) § 31 Abs. 1 der kant. Jagdverordnung betreffend Anordnung von Massnahmen gegen die Ausbreitung und Vermehrung von Tieren, die nicht ausgesetzt werden dürfen;
-- d) \* §§ 37 Abs. 1, 38 und 39 Abs. 1 und 3 der kant. Jagdverordnung betreffend Ausrichtung von Beiträgen an Wildschadenverhütungsmassnahmen sowie Wildschadenvergütungen und das dafür geltende Verfahren.
+- b) \* …
+- c) \* …
+- d) \* …
 - e) \* …
 - f) \* …
 - g) \* …
@@ -39,6 +39,16 @@ verfügt:
 - l) \* …
 - m) \* …
 - n) \* …
+- o) \* § 6 Abs. 1 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung) vom 15. Januar 2019[^4] betreffend Ausstellung von Gastkarten mit und ohne Waffe für die Niederwildjagd;
+- p) \* § 7 Abs. 1 der Jagdverordnung betreffend Erteilung von Sonderbewilligungen;
+- q) \* § 11 Abs. 2 der Jagdverordnung betreffend Verlängerung der tageszeitlichen Einschränkungen der Jagd;
+- r) \* § 17 Abs. 3 der Jagdverordnung betreffend Bewilligung der Wildsuche mit Jagdhunden zwecks Anlernung oder Prüfung;
+- s) \* § 25 Abs. 2 der Jagdverordnung betreffend Bewilligung der Unterschreitung des Waldabstands von Zäunen;
+- t) \* § 28 Abs. 1 der Jagdverordnung betreffend Bewilligung von Wildtierfütterungen;
+- u) \* § 29 Abs. 2 der Jagdverordnung betreffend Bewilligung des Aussetzens von Wildtieren;
+- v) \* § 30 Abs. 1 der Jagdverordnung betreffend Anordnung von Massnahmen gegen die Ausbreitung und Vermehrung von faunenfremden oder schädlichen Tieren;
+- w) \* § 33 Abs. 2, 3, 4 und 6 der Jagdverordnung betreffend Bewilligung der Selbsthilfe bei drohendem Wildschaden;
+- x) \* § 35 Abs. 1 und 2 und § 37 Abs. 1 der Jagdverordnung betreffend Ausrichtung von Beiträgen an Wildschadensverhütungs- und vergütungsmassnahmen und das dafür geltende Verfahren.
 
 ###### Ziff. 1a \* Fischerei
 
@@ -119,6 +129,19 @@ GS 31, 367
 | 10.07.2019 | 20.07.2019 | Ziff. 1b Abs. 1, e) | geändert | GS 2019/043 |
 | 11.12.2019 | 01.01.2020 | Ziff. 1b Abs. 1, i.1) | eingefügt | GS 2019/091 |
 | 11.12.2019 | 01.01.2020 | Ziff. 1b Abs. 1, i.2) | eingefügt | GS 2019/091 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, b) | aufgehoben | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, c) | aufgehoben | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, d) | aufgehoben | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, o) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, p) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, q) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, r) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, s) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, t) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, u) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, v) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, w) | eingefügt | GS 2020/032 |
+| 29.06.2020 | 04.07.2020 | Ziff. 1 Abs. 1, x) | eingefügt | GS 2020/032 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -130,7 +153,10 @@ GS 31, 367
 | Ziff. 1 Abs. 1 | 01.05.2019 | 04.05.2019 | geändert | GS 2019/026 |
 | Ziff. 1 Abs. 1, a) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
 | Ziff. 1 Abs. 1, b) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
+| Ziff. 1 Abs. 1, b) | 29.06.2020 | 04.07.2020 | aufgehoben | GS 2020/032 |
+| Ziff. 1 Abs. 1, c) | 29.06.2020 | 04.07.2020 | aufgehoben | GS 2020/032 |
 | Ziff. 1 Abs. 1, d) | 01.05.2019 | 04.05.2019 | geändert | GS 2019/026 |
+| Ziff. 1 Abs. 1, d) | 29.06.2020 | 04.07.2020 | aufgehoben | GS 2020/032 |
 | Ziff. 1 Abs. 1, e) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
 | Ziff. 1 Abs. 1, e) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
 | Ziff. 1 Abs. 1, f) | 20.12.2017 | 01.01.2018 | geändert | GS 2017/082 |
@@ -153,6 +179,16 @@ GS 31, 367
 | Ziff. 1 Abs. 1, m) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
 | Ziff. 1 Abs. 1, n) | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017/082 |
 | Ziff. 1 Abs. 1, n) | 01.05.2019 | 04.05.2019 | aufgehoben | GS 2019/026 |
+| Ziff. 1 Abs. 1, o) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, p) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, q) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, r) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, s) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, t) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, u) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, v) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, w) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
+| Ziff. 1 Abs. 1, x) | 29.06.2020 | 04.07.2020 | eingefügt | GS 2020/032 |
 | Ziff. 1a | 01.05.2019 | 04.05.2019 | eingefügt | GS 2019/026 |
 | Ziff. 1b | 01.05.2019 | 04.05.2019 | eingefügt | GS 2019/026 |
 | Ziff. 1b Abs. 1, c) | 10.07.2019 | 20.07.2019 | geändert | GS 2019/043 |
