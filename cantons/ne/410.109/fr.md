@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.109"
 title: "Arrêté concernant la mise en place d’une structure de suivi scolaire pour les enfants et adolescents hospitalisés"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/64260/fr"
+version: "2020-07-06"
+source: "https://www.lexfind.ch/tolv/190927/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12302"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la mise en place d’une structure de suivi
 scolaire pour les enfants et adolescents hospitalisés
 
 État au
-1er août 2019
+6 juillet 2020
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831) ;
@@ -30,10 +30,10 @@ arrête :
 
 Principe
 
-Article premier 1Les enfants et adolescents hospitalisés dans le département
-de pédiatrie de l’hôpital neuchâtelois (HNE) ou dans l’unité psychiatrique pour
-enfants et adolescents du centre neuchâtelois de psychiatrie (CNPea)
-bénéficient d’une structure de suivi scolaire.
+Article premier3) 1Les enfants et adolescents hospitalisés dans le
+département de pédiatrie du Réseau hospitalier neuchâtelois (RHNe) ou dans
+l’unité psychiatrique pour enfants et adolescents du Centre neuchâtelois de
+psychiatrie (CNP) bénéficient d’une structure de suivi scolaire.
 Cette prestation a pour but de favoriser la continuité de l’enseignement et de
 préparer la réinsertion des élèves dans le cadre de leur cursus en scolarité
 obligatoire et postobligatoire.
@@ -59,7 +59,7 @@ Abrogation
 
 Art. 4 L’arrêté concernant la mise en place d’une structure de suivi scolaire
 pour les enfants et adolescents hospitalisés en milieu psychiatrique, du 27 juin
-20113) est abrogé.
+20114) est abrogé.
 
 Entrée en vigueur
 et publication
@@ -78,6 +78,7 @@ neuchâteloise.
 FO 2019 No 17
 1) RSN 410.23
 2) RSN 410.10
-3) FO 2011 N° 26
+3) Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+4) FO 2011 N° 26
 
 1
