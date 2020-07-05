@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-06-10"
-source: "https://www.lexfind.ch/tolv/188599/de"
+version: "2020-07-06"
+source: "https://www.lexfind.ch/tolv/189161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) und dessen Auswirkungen im
 Kanton Glarus
 (COVID-19-Verordnung GL)
-Vom 31. März 2020 (Stand 10. Juni 2020)
+Vom 31. März 2020 (Stand 6. Juli 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons
@@ -26,8 +26,9 @@ Art. 1
 
 Gegenstand und Zweck
 
-Diese Verordnung regelt die Umsetzung der Verordnung 2 des Bundesrates über Massnahmen zur Bekämpfung des Coronavirus (COVID-19-Verordnung 2)3) sowie der weiteren im Zusammenhang mit dem Coronavirus durch
-den Bundesrat erlassenen Verordnungen.
+Diese Verordnung regelt die Umsetzung der Verordnung des Bundesrates über Massnahmen in der besonderen Lage zur Bekämpfung der COVID19-Epidemie (COVID-19-Verordnung besondere Lage)3) sowie der weiteren
+im Zusammenhang mit dem Coronavirus durch den Bundesrat erlassenen
+Verordnungen. *
 2
 Sie ordnet Massnahmen gegenüber der Bevölkerung, Organisationen und
 Institutionen sowie den Gemeinden an zur Verminderung des Übertragungsrisikos und zur Bekämpfung des Coronavirus und dessen Auswirkungen.
@@ -58,7 +59,7 @@ die Funktionsfähigkeit der öffentlichen Verwaltung zu erhalten.
 
 GS I A/1/1
 GS V G/1
-SR 818.101.24
+SR 818.101.26
 
 SBE 2020 06
 
@@ -104,11 +105,14 @@ Art. 5a *
 
 Überwachung der Schutzkonzepte *
 
-Zuständige kantonale Behörde für die Schliessung von einzelnen Einrichtungen oder das Verbieten von einzelnen Veranstaltungen gemäss Artikel 6d Absatz 5 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und Inneres. *
+Zuständige kantonale Behörde für die Kontrolle der Schutzkonzepte und
+das Ergreifen von Massnahmen gemäss Artikel 9 COVID-19-Verordnung besondere Lage ist: *
+a. * der Regierungsrat für politische Veranstaltungen;
+b. * das Departement Bildung und Kultur für Bildungseinrichtungen;
+c. * das Departement Finanzen und Gesundheit für Gesundheitseinrichtungen;
+d. * das Departement Volkswirtschaft und Inneres für alle übrigen Einrichtungen, Betriebe und Veranstaltungen.
 2
-Zuständige kantonale Behörde für die Überwachung der Umsetzung der
-Schutzkonzepte gemäss Artikel 5 Absatz 4 COVID-19-Verordnung 2 ist das
-Departement Bildung und Kultur. *
+…… *
 1
 
 1)
@@ -122,74 +126,28 @@ GS VI E/211/2
 VIII A/61/3
 Art. 6
 
-Ausnahmebewilligungen
+Erleichterungen *
 
-Zuständige kantonale Behörde für die Bewilligung von Ausnahmen gemäss
-Artikel 7 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und
-Inneres. *
+Die zuständige kantonale Behörde für die Bewilligung von Erleichterungen
+gemäss Artikel 7 COVID-19-Verordnung besondere Lage bestimmt sich
+nach Artikel 5a. *
 a. * ……
 b. * ……
 1
 
 3. Massnahmen gegenüber Einrichtungen der
 Gesundheitsversorgung
-Art. 7
+Art. 7 *
 
-Besuchseinschränkungen *
-
-Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist möglich, wenn er: *
-a. * angemeldet und kontrolliert erfolgt; und
-b. * ……
-c. * die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit eingehalten werden.
-1a
-Die Leitungen der Einrichtungen können weitergehende Besuchseinschränkungen erlassen. Sie können insbesondere: *
-a.
-die Besuche auf definierte Begegnungszonen begrenzen;
-b.
-die Besuchsdauer beschränken;
-c.
-die Anzahl Besucher in einzelnen Räumen oder der Einrichtung insgesamt begrenzen; oder
-d.
-das Tragen von Schutzmaterialien vorschreiben.
-2
-Die Leitungen der Einrichtungen berücksichtigen insbesondere bei folgenden Personen die persönliche Situation angemessen: *
-a.
-Eltern, die ihre Kinder besuchen;
-b.
-Partner, die eine gebärende Frau besuchen;
-c. * Angehörige, die eine sterbende Person besuchen;
-d. * Angehörige von Personen, die sich in einer besonders schwierigen
-oder belastenden Situation befinden.
-2a
-Keine Besuchseinschränkungen gelten für Einzelwohnungen oder Wohngruppen von Einrichtungen für Menschen mit Behinderung. *
-3
-Das zuständige Departement kann für einzelne Einrichtungen oder
-Standorte weitergehende Einschränkungen oder ein generelles Besuchsverbot erlassen. *
-4
 …… *
-1
 
-3
+Art. 8 *
 
-VIII A/61/3
-Art. 8
+……
 
-Ausflugsverbot
+Art. 9 *
 
-Bewohnerinnen und Bewohner von Alters- und Pflegeheimen ist es verboten, Besuche ausserhalb der Einrichtung zu machen oder Ausflüge zu unternehmen. *
-2
-Die Leitungen der Einrichtungen können in besonderen Fällen Ausnahmen
-von diesem Verbot vorsehen.
-1
-
-Art. 9
-
-Isolationspflicht
-
-Spitäler, Alters- und Pflegeheime sowie Einrichtungen für Menschen mit
-Behinderungen sind verpflichtet, Patientinnen und Patienten oder Bewohnerinnen und Bewohner, die Krankheitssymptome aufweisen, gemäss den
-Empfehlungen des Bundesamtes für Gesundheit zu isolieren.
-1
+……
 
 4. Wirtschaftliche Massnahmen
 Art. 10
@@ -220,17 +178,18 @@ Kanton, Gemeinden und die dem Finanzhaushaltgesetz 1) unterstellten juristischen
 2
 Die Zahlungsfrist für Rechnungen von Kanton, Gemeinden und dem Finanzhaushaltgesetz unterstellten juristischen Personen des öffentlichen
 Rechts (Debitoren) beträgt 120 Tage. Vorbehalten bleiben die Zahlungsfristen für Bussen.
-3
-Bei Ratenzahlungen oder der Stundung von Forderungen gemäss Artikel 10 Finanzhaushaltgesetz wird bis am 31. Dezember 2020 kein Zins erho ben.
 1
 
 1)
 
-4
-
 GS VI A/1/2
 
+3
+
 VIII A/61/3
+Bei Ratenzahlungen oder der Stundung von Forderungen gemäss Artikel 10 Finanzhaushaltgesetz wird bis am 31. Dezember 2020 kein Zins erho ben.
+3
+
 Art. 11a * Ausfallentschädigungen für Institutionen der familienergänzenden Kinderbetreuung
 Über Gesuche um Ausfallentschädigungen gestützt auf die Verordnung
 des Bundesrates über die Abfederung der wirtschaftlichen Auswirkungen
@@ -243,16 +202,9 @@ Art. 12 *
 ……
 
 6. Strafbestimmungen
-Art. 13
+Art. 13 *
 
-Strafbestimmungen
-
-Mit Busse bis zu 10 000 Franken wird bestraft, wer vorsätzlich gegen die
-Massnahmen gemäss Artikel 7–9 verstösst.
-2
-Wer fahrlässig handelt, wird für Übertretungen nach Absatz 1 mit Busse bis
-zu 5000 Franken bestraft.
-1
+……
 
 7. Schlussbestimmungen
 Art. 14
@@ -264,20 +216,19 @@ Die Allgemeinverfügung bezüglich Massnahmen zur Bekämpfung des Coronavirus (C
 1
 
 Art. 15
+1
+2
 
 Geltungsdauer
 
-Die Bestimmungen von Artikel 1, 2, 4, 5, 10, 11 und 11a gelten bis zum
-31. Dezember 2020. *
-2
-Im Übrigen gilt die Verordnung bis am 5. Juli 2020. *
-1
+Diese Verordnung gilt bis am 31. Dezember 2020. *
+…… *
 
 2)
 
-SR 862.1
+4
 
-5
+SR 862.1
 
 VIII A/61/3
 
@@ -662,6 +613,169 @@ geändert
 
 SBE 2020 21
 
+5
+
+VIII A/61/3
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+02.07.2020
+
+06.07.2020
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 5a Abs. 1
+
+geändert
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 5a Abs. 1, a.
+
+eingefügt
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 5a Abs. 1, b.
+
+eingefügt
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 5a Abs. 1, c.
+
+eingefügt
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 5a Abs. 1, d.
+
+eingefügt
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 5a Abs. 2
+
+aufgehoben
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 6
+
+Sachüberschrift geänd.
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 7
+
+aufgehoben
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 8
+
+aufgehoben
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 9
+
+aufgehoben
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 13
+
+aufgehoben
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2020 22
+
+02.07.2020
+
+06.07.2020
+
+Art. 15 Abs. 2
+
+aufgehoben
+
+SBE 2020 22
+
 6
 
 VIII A/61/3
@@ -676,6 +790,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 1 Abs. 1
+
+02.07.2020
+
+06.07.2020
+
+geändert
+
+SBE 2020 22
 
 Art. 3
 
@@ -727,6 +851,56 @@ geändert
 
 SBE 2020 19
 
+Art. 5a Abs. 1
+
+02.07.2020
+
+06.07.2020
+
+geändert
+
+SBE 2020 22
+
+Art. 5a Abs. 1, a.
+
+02.07.2020
+
+06.07.2020
+
+eingefügt
+
+SBE 2020 22
+
+Art. 5a Abs. 1, b.
+
+02.07.2020
+
+06.07.2020
+
+eingefügt
+
+SBE 2020 22
+
+Art. 5a Abs. 1, c.
+
+02.07.2020
+
+06.07.2020
+
+eingefügt
+
+SBE 2020 22
+
+Art. 5a Abs. 1, d.
+
+02.07.2020
+
+06.07.2020
+
+eingefügt
+
+SBE 2020 22
+
 Art. 5a Abs. 2
 
 05.05.2020
@@ -747,6 +921,26 @@ geändert
 
 SBE 2020 19
 
+Art. 5a Abs. 2
+
+02.07.2020
+
+06.07.2020
+
+aufgehoben
+
+SBE 2020 22
+
+Art. 6
+
+02.07.2020
+
+06.07.2020
+
+Sachüberschrift geänd.
+
+SBE 2020 22
+
 Art. 6 Abs. 1
 
 02.06.2020
@@ -756,6 +950,16 @@ Art. 6 Abs. 1
 geändert
 
 SBE 2020 19
+
+Art. 6 Abs. 1
+
+02.07.2020
+
+06.07.2020
+
+geändert
+
+SBE 2020 22
 
 Art. 6 Abs. 1, a.
 
@@ -786,6 +990,16 @@ Art. 7
 Sachüberschrift geänd.
 
 SBE 2020 15
+
+Art. 7
+
+02.07.2020
+
+06.07.2020
+
+aufgehoben
+
+SBE 2020 22
 
 Art. 7 Abs. 1
 
@@ -927,6 +1141,16 @@ aufgehoben
 
 SBE 2020 15
 
+Art. 8
+
+02.07.2020
+
+06.07.2020
+
+aufgehoben
+
+SBE 2020 22
+
 Art. 8 Abs. 1
 
 19.05.2020
@@ -936,6 +1160,29 @@ Art. 8 Abs. 1
 geändert
 
 SBE 2020 17
+
+7
+
+VIII A/61/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 9
+
+02.07.2020
+
+06.07.2020
+
+aufgehoben
+
+SBE 2020 22
 
 Art. 11a
 
@@ -977,6 +1224,16 @@ geändert
 
 SBE 2020 09
 
+Art. 13
+
+02.07.2020
+
+06.07.2020
+
+aufgehoben
+
+SBE 2020 22
+
 Art. 15 Abs. 1
 
 21.04.2020
@@ -1006,6 +1263,16 @@ Art. 15 Abs. 1
 geändert
 
 SBE 2020 19
+
+Art. 15 Abs. 1
+
+02.07.2020
+
+06.07.2020
+
+geändert
+
+SBE 2020 22
 
 Art. 15 Abs. 2
 
@@ -1047,8 +1314,14 @@ geändert
 
 SBE 2020 19
 
-7
+Art. 15 Abs. 2
 
-VIII A/61/3
+02.07.2020
+
+06.07.2020
+
+aufgehoben
+
+SBE 2020 22
 
 8
