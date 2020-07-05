@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.128"
 title: "Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59802/fr"
+version: "2020-07-06"
+source: "https://www.lexfind.ch/tolv/190951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11320"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant la procédure d'autorisation des hospitalisations
 hors canton (art. 41, al. 3, LAMal)
 
 Etat au
-er
-1 janvier 2011
+6 juillet 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -48,13 +47,13 @@ demande
 
 Art. 2 1Le médecin traitant du patient adresse la demande de garantie au
 médecin cantonal au moyen du formulaire officiel édité par la CDS.
-2
-
 Sauf cas d’urgence ou cas exceptionnels, la demande de garantie doit être
 adressée préalablement à l’intervention extracantonale envisagée.
+2
+
 Instruction
 
-Art. 3
+Art. 35)
 
 1
 
@@ -62,16 +61,16 @@ Le médecin cantonal instruit la demande de garantie.
 
 2
 
-Il peut solliciter la collaboration de l'Etablissement hospitalier multisite (EHM)
+Il peut solliciter la collaboration du Réseau hospitalier neuchâtelois (RHNe)
 pour l'établissement des faits.
 Obligation de
 collaborer
 
 Art. 4
 
-1
-
 Le patient doit collaborer à l’instruction de la demande de garantie.
+
+1
 
 2
 
@@ -79,25 +78,20 @@ Il est notamment tenu d'autoriser, au moyen du formulaire édité par le service
 cantonal de la santé publique, les personnes soumises au secret médical et/ou
 au secret de fonction à renseigner, dans le cadre de la demande de garantie,
 le médecin cantonal et les personnes collaborant à l'établissement des faits.
-o
-
-FO 2007 N 69
-1)
-RS 832.10
-2)
-RSN 800.1
-3)
-RSN 802.4
-4)
-RSN 821.128.01
-
-1
-
-821.128
 3
 
 A défaut, la garantie de paiement peut être refusée.
 
+FO 2007 No 69
+1) RS 832.10
+2) RSN 800.1
+3) RSN 802.4
+4) RSN 821.128.01
+5) Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+
+1
+
+821.128
 Décision
 
 Art. 5 1En cas d’acceptation de la garantie de paiement, le médecin cantonal
@@ -116,15 +110,15 @@ opposition auprès de celui-ci dans les 30 jours à compter de sa notification.
 
 Recours
 
-Art. 75) La décision sur opposition rendue par le médecin cantonal peut faire
+Art. 76) La décision sur opposition rendue par le médecin cantonal peut faire
 l’objet d’un recours auprès du Tribunal cantonal, dans les 30 jours à compter
 de sa notification.
 
 Procédure
 
 Art. 8 1La procédure est régie par la loi fédérale sur la partie générale des
-assurances sociales (LPGA), du 6 octobre 20006), ainsi qu'au surplus par la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19797).
+assurances sociales (LPGA), du 6 octobre 20007), ainsi qu'au surplus par la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798).
 2
 
 Elle est en principe gratuite; des frais peuvent toutefois être mis à la charge
@@ -132,7 +126,7 @@ du recourant téméraire ou qui témoigne de légèreté.
 Abrogation
 
 Art. 9 L'arrêté cantonal fixant la procédure d'autorisation des hospitalisations
-extracantonales, du 26 mars 20078), est abrogé.
+extracantonales, du 26 mars 20079), est abrogé.
 
 Entrée en vigueur
 
@@ -147,17 +141,16 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-
 6)
+
 7)
 8)
+9)
 
 2
 
 Teneur selon A du 2 juin 2008 (FO 2008 N° 29) et A du 22 décembre 2010 (FO 2010 N° 51)
-er
-avec effet au 1 janvier 2011
+avec effet au 1er janvier 2011
 RS 830.11
 RSN 152.130
 FO 2007 N° 24
