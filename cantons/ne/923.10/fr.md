@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "923.10"
 title: "Loi sur la faune aquatique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/55599/fr"
+version: "2020-07-06"
+source: "https://www.lexfind.ch/tolv/190945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10475"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la faune aquatique (LFAq)
 
 Etat au
-er
-1 janvier 2015
+6 juillet 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la pêche, du 21 juin 19911);
@@ -70,15 +69,10 @@ régis par:
 a) le concordat intercantonal sur la pêche, du 24 avril 19682);
 b) le concordat sur la pêche dans le lac de Neuchâtel, du 21 mars 19803);
 
-o
-
-FO 1996 N 66
-1)
-RS 923.0
-2)
-RSN 923.520
-3)
-RSN 923.520; actuellement C du 18 septembre 2003 (FO 2003 N° 75)
+FO 1996 No 66
+1) RS 923.0
+2) RSN 923.520
+3) RSN 923.520; actuellement C du 18 septembre 2003 (FO 2003 N° 75)
 
 1
 
@@ -340,8 +334,7 @@ Les dispositions de la loi sur la protection de la nature, du 22 juin
 4
 
 RS 814.20
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 RSN 461.10
 
 923.10
@@ -416,8 +409,7 @@ personne qui les accompagne.
 10)
 
 RSN 731.101
-er
-Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 20132 N° 46) avec effet au 1 janvier
+Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 20132 N° 46) avec effet au 1 er janvier
 2013
 
 5
@@ -598,12 +590,9 @@ b) les jours fixés par le Conseil d'Etat;
 c) durant les périodes de protection (art. 8).
 11)
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 RSN 701.6
-13)
-RSN 731.101
+13) RSN 731.101
 12)
 
 7
@@ -674,12 +663,62 @@ Celle-ci peut accorder des dérogations aux dispositions légales et
 réglementaires en vigueur, à condition que ces dérogations ne mettent pas en
 péril des espèces d'animaux ou de plantes, ou leur espace vital.
 
+Section 4: Soutien aux pêcheurs professionnels14)
+Aides financières
+a) bénéficiaires et
+conditions
+
+Art. 40a15) 1Des subventions sous forme d’aides financières peuvent être
+accordées aux entreprises de pêche professionnelle dont l’activité est régie par
+le concordat sur l’exercice de la pêche dans le lac de Neuchâtel :
+
+14)
+
 8
 
+Introduit par L du 27 mai 2020 (FO 2020 N° 24) avec effet au 6 juillet 2020
+
 923.10
+a) qui s’engagent à mener dans le cadre de leur activité un projet de promotion
+de la biodiversité dont le bien-fondé est reconnu par l’Etat, ou
+b) qui, en raison de circonstances extraordinaires, subissent une perte de
+rendement conséquente et durable dont ils ne peuvent supporter
+complètement les conséquences économiques.
+L’octroi des aides est subordonné aux conditions suivantes:
+
+2
+
+a) l’entreprise a son siège dans le Canton de Neuchâtel;
+b) elle mène son activité dans le respect de la législation en vigueur et des
+exigences du développement durable;
+c) elle met en place des mesures de prévention autorisées par la législation en
+vigueur et propres à éviter les dommages que la faune sauvage pourrait
+causer à son activité.
+Le Conseil d’Etat détaille les conditions d’octroi des aides et règle la
+procédure.
+3
+
+b) forme
+
+Art. 40b16) 1Les subventions peuvent être attribuées sous forme de
+prestations pécuniaires à fonds perdus, de prêts sans intérêts ou à taux
+d'intérêt réduit et de cautionnement.
+2
+
+Elles sont allouées par voie de décision ou font l'objet de contrats de
+prestations.
+c) limites
+
+Art. 40c17) 1Les aides financières sont versées dans les limites des crédits
+budgétaires.
+2
+
+Les présentes dispositions ne donnent aucun droit au versement des aides
+financières.
+
 CHAPITRE 4
 Surveillance
-Agents chargés de Art. 4114) Ont qualité d'agents chargés de la police de la pêche:
+Agents chargés de Art. 4118) Ont qualité d'agents chargés de la police de la pêche:
 la police de la
 pêche
 a) le chef de l’unité administrative responsable de la faune et les gardes-faune
@@ -694,24 +733,38 @@ fédérale.
 b) sur le lac de
 Neuchâtel
 
-Art. 4215) Le chef de l’unité administrative responsable de la faune, les
+Art. 4219) Le chef de l’unité administrative responsable de la faune, les
 gardes-faune permanents et les agents de la police neuchâteloise ont en outre
-qualité d'agents chargés de la surveillance de la pêche dans le lac, au sens de
-l'article 41 du concordat sur la pêche dans le lac de Neuchâtel16).
+15)
 
+Introduit par L du 27 mai 2020 (FO 2020 N° 24) avec effet au 6 juillet 2020
+Introduit par L du 27 mai 2020 (FO 2020 N° 24) avec effet au 6 juillet 2020
+17) Introduit par L du 27 mai 2020 (FO 2020 N° 24) avec effet au 6 juillet 2020
+18) Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 er septembre 2007, L du
+7 novembre 2007 (FO 2007 N° 86) et L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47)
+avec effet au 1er janvier 2015
+19) Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 er septembre 2007 et L du
+7 novembre 2007 (FO 2007 N° 86
+16)
+
+9
+
+923.10
+qualité d'agents chargés de la surveillance de la pêche dans le lac, au sens de
+l'article 41 du concordat sur la pêche dans le lac de Neuchâtel20).
 Tâches, droits et
 obligations des
 agents
 
 Art. 43 Les agents chargés de la police de la pêche ont les tâches, les droits
 et les obligations des agents de la police de la faune, selon les articles 64 à 70
-de la loi sur la faune sauvage, du 7 février 199517).
+de la loi sur la faune sauvage, du 7 février 199521).
 
 CHAPITRE 5
 Dispositions pénales
 Contraventions
 
-Art. 4418) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+Art. 4422) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
 la présente loi ou à ses dispositions d'exécution, sera passible de l'amende
 jusqu'à 40.000 francs.
 2
@@ -720,7 +773,7 @@ La tentative et la complicité sont punissables.
 
 Confiscation
 
-Art. 4519)
+Art. 4523)
 
 1
 
@@ -738,33 +791,6 @@ En cas de vente, le produit des biens confisqués est versé à l'Etat.
 
 Abrogé.
 
-14)
-
-er
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007, L du
-7 novembre 2007 (FO 2007 N° 86) et L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47)
-er
-avec effet au 1 janvier 2015
-15)
-er
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du
-7 novembre 2007 (FO 2007 N° 86
-16)
-RSN 923.520
-17)
-RSN 922.10
-18)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-19)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-9
-
-923.10
 Dommagesintérêts
 
 Art. 46 1A la requête de l'autorité désignée par le Conseil d'Etat, le juge fixe le
@@ -794,9 +820,21 @@ dispositions nécessaires à l'exécution de la présente loi.
 
 Il pourvoit à l'exécution des prescriptions fédérales en matière de statistique.
 
-Procédure et voies Art. 4920) 1La procédure est régie par la loi sur la procédure et la juridiction
+20)
+
+RSN 923.520
+RSN 922.10
+22) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45) avec effet au 1er janvier 2011
+23) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+21)
+
+10
+
+923.10
+Procédure et voies Art. 4924) 1La procédure est régie par la loi sur la procédure et la juridiction
 de droit
-administratives (LPJA), du 27 juin 197921).
+administratives (LPJA), du 27 juin 197925).
 2
 
 Les décisions du département peuvent faire l'objet d'un recours auprès du
@@ -807,7 +845,7 @@ Dispositions finales
 Abrogation du droit Art. 50
 antérieur
 
-La loi cantonale sur la pêche, du 14 mars 197822), est abrogée.
+La loi cantonale sur la pêche, du 14 mars 197826), est abrogée.
 
 Référendum
 
@@ -824,17 +862,14 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 octobre 1996.
 L'entrée en vigueur est fixée au 1er janvier 1998.
 
-20)
+24)
 
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 RSN 152.130
-22)
-RLN VI 879
-21)
+26) RLN VI 879
+25)
 
-10
+11
 
 923.10
 TABLE DES MATIERES
@@ -917,6 +952,8 @@ a) motifs ......................................................................
 b) durée .........................................................................................
 Poursuite pénale ............................................................................
 
+12
+
 22
 23
 24
@@ -928,8 +965,6 @@ Poursuite pénale ..............................................................
 29
 30
 31
-
-11
 
 923.10
 Section 3: Exercice de la pêche
@@ -954,6 +989,16 @@ Concours de pêche .............................................................
 38
 39
 40
+
+Section 4: Soutien aux pêcheurs professionnels
+Aides financières ............................................................................
+a) bénéficiaires et conditions .........................................................
+b) forme .........................................................................................
+c) limites ........................................................................................
+
+40a
+40b
+40c
 
 CHAPITRE 4
 Surveillance
@@ -993,8 +1038,8 @@ Abrogation du droit antérieur .................................................
 Référendum ...................................................................................
 Promulgation ..................................................................................
 
-12
-
 50
 51
 52
+
+13
