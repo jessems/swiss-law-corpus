@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.105"
 title: "Règlement sur les soins préhospitaliers et les transports de patients"
 lang: "fr"
-version: "2019-07-08"
-source: "https://www.lexfind.ch/tolv/58610/fr"
+version: "2020-07-06"
+source: "https://www.lexfind.ch/tolv/190939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11080"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 sur les soins préhospitaliers et les transports de patients
 
 Etat au
-8 juillet 2019
+6 juillet 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé (LS) du 6 février 19951), notamment ses articles 116a à 118;
@@ -128,24 +128,27 @@ Les services d'ambulances sont sous la responsabilité des communes.
 3
 
 Le service mobile d'urgence et de réanimation (ci-après: SMUR) est placé
-sous la responsabilité de l'HNE.
+sous la responsabilité du Réseau hospitalier neuchâtelois (ci- après: RHNe).
 Budget et comptes Art. 8b6)
 
 Les budgets d'exploitation et les comptes relatifs aux soins
-préhospitaliers validés respectivement par l'Etat, les communes et l'HNE sont
-transmis à la DIRUP.
+préhospitaliers validés respectivement par l’Etat, les communes et le
+RHNe sont transmis à la Direction des urgences préhospitalières (DIRUP).
 
 3)
 4)
 5)
+
 6)
 
 2
 
 Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
 Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
-Introduit par A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
-Introduit par A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+Introduit par A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat et modifié par A du 6
+juillet 2020 (FO 2020 N° 28) avec effet immédiat
+Introduit par A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat et modifié par A du 6
+juillet 2020 (FO 2020 N° 28) avec effet immédiat
 
 802.105
 CHAPITRE PREMIER
@@ -161,7 +164,7 @@ La DIRUP est composée:
 – d'un représentant du département;
 – des représentants des communes qui abritent un service d'ambulances;
 – d'un représentant de l'Association des communes neuchâteloises;
-– d'un représentant de la direction de l'Hôpital neuchâtelois (HNE);
+– d'un représentant de la direction du RHNe;
 – d'un représentant du département en charge de la sécurité avec voix
 consultative.
 2
@@ -214,9 +217,11 @@ assumé par le département.
 Le secrétariat est assuré par le service cantonal de la santé publique (SCSP).
 
 7)
+
 8)
 
-Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat
+Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat et A du 6 juillet
+2020 (FO 2020 N° 28) avec effet immédiat
 Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet immédiat et A du 8 juillet
 2019 (FO 2019 N° 28) avec effet immédiat
 
@@ -228,8 +233,8 @@ Commission des urgences préhospitalières (COMUP)
 Composition
 
 Art. 129) La COMUP est composée:
-– d'un médecin urgentiste de l'HNE;
-– d’un représentant du SMUR de l’HNE;
+– d'un médecin urgentiste du RHNe;
+– d’un représentant du SMUR du RHNe;
 – d'un représentant de chaque service d'ambulances autorisé;
 – d'un représentant de la Centrale 144;
 – d'un représentant de la Police neuchâteloise avec voix consultative;
@@ -272,23 +277,23 @@ Rémunération
 Art. 15 Chaque institution assure la rémunération de son représentant.
 
 9)
-10)
+
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat et A du 6 juillet 2020
+(FO 2020 N° 28) avec effet immédiat
+10) Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
 
 4
-
-Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
-Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
 
 802.105
 Organisation
 interne
 
-Art. 16 1Au besoin, l'organisation de la COMUP fait l'objet d'un règlement
+Art. 1611) 1Au besoin, l'organisation de la COMUP fait l'objet d'un règlement
 validé par la DIRUP.
 2
 
 Le président est un représentant des services d'ambulances autorisés ou un
-médecin urgentiste de l'HNE. Il est nommé par la DIRUP.
+médecin urgentiste du RHNe. Il est nommé par la DIRUP.
 3
 
 La COMUP peut constituer des sous-commissions ad hoc et y associer des
@@ -336,6 +341,10 @@ cantonales en matière de protection de la population sont réservées.
 Reconnaissance
 
 Art. 19 La Centrale 144 bénéficie d'une reconnaissance de l'IAS.
+
+11)
+
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
 
 5
 
@@ -395,15 +404,15 @@ d'informations
 Art. 24 Les services communiquent au SCSP les informations requises par la
 COMUP.
 
-Service d’ambulances11)
+Service d’ambulances12)
 Organisation
 
-Art. 2512) 1Le nombre et l'emplacement des services d’ambulances sont fixés
+Art. 2513) 1Le nombre et l'emplacement des services d’ambulances sont fixés
 par le département sur proposition de la DIRUP en tenant compte notamment
 des normes IAS.
 
-11)
 12)
+13)
 
 6
 
@@ -447,7 +456,7 @@ les tâches sont fixées par un cahier des charges édicté par le SCSP.
 Véhicules
 a) équipements
 
-Art. 2713) 1Pour être immatriculés en tant que véhicules prioritaires, les
+Art. 2714) 1Pour être immatriculés en tant que véhicules prioritaires, les
 véhicules des services d'ambulances doivent répondre aux exigences fixées
 par la législation fédérale en matière de circulation routière.
 2
@@ -460,7 +469,7 @@ COMUP.
 propreté.
 b) affectation
 
-Art. 2814) Les véhicules des services d'ambulances ne peuvent être affectés à
+Art. 2815) Les véhicules des services d'ambulances ne peuvent être affectés à
 d'autres tâches que celles découlant d'une mission de secours et d'assistance
 sanitaire.
 
@@ -483,7 +492,7 @@ formation continue.
 Délégation d'actes
 médicaux
 
-Art. 3115) 1Les actes médicaux délégués font l'objet de protocoles définis par
+Art. 3116) 1Les actes médicaux délégués font l'objet de protocoles définis par
 la COMUP.
 2
 
@@ -495,12 +504,12 @@ protocoles.
 Le médecin responsable du service d'ambulance répond de l'application des
 protocoles.
 
-13)
+14)
 
 Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
 Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
-15) Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
-14)
+16) Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+15)
 
 7
 
@@ -514,12 +523,13 @@ urgences préhospitalières et un infirmier ou un ambulancier.
 
 Organisation
 
-Art. 33 Les modalités de fonctionnement des SMUR sont définies par la
-COMUP, en accord avec l'HNE qui en assume l'exploitation.
+Art. 3317) Les modalités de fonctionnement des SMUR sont définies par la
+Commission des urgences préhospitalières (COMUP), en accord avec le
+RHNe qui en assume l'exploitation.
 
 Véhicule
 
-Art. 3416) 1Pour être immatriculés en tant que véhicules prioritaires, les
+Art. 3418) 1Pour être immatriculés en tant que véhicules prioritaires, les
 véhicules du SMUR doivent répondre aux exigences fixées par la législation
 fédérale en matière de circulation routière.
 2
@@ -534,7 +544,7 @@ Répartition des
 charges
 financières
 
-Art. 35 1Les coûts liés aux prestations fournies par la Centrale 144 sont
+Art. 3519) 1Les coûts liés aux prestations fournies par la Centrale 144 sont
 financés par le département.
 2
 
@@ -542,7 +552,7 @@ Le déficit global d'exploitation des services d'ambulances est à la charge des
 communes. Il est réparti entre elles selon le principe de la mutualisation.
 3
 
-Les déficits d'exploitation des SMUR sont à la charge d'HNE.
+Les déficits d'exploitation des SMUR sont à la charge du RHNe.
 
 4
 
@@ -574,26 +584,28 @@ Abrogation
 
 Art. 37 Le présent règlement abroge le règlement concernant les transports
 de patients et le service mobile d'urgence et de réanimation, du 15 octobre
-199817) et ses directives.
+199820) et ses directives.
 
+17)
+
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
+19) Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+20) FO 1998 N° 80
+18)
+
+8
+
+802.105
 Entrée en vigueur
 différée
 
 Art. 38
 
-16)
-17)
-
-8
-
 1
 
 Le présent règlement entre en vigueur le 1er janvier 2015.
 
-Teneur selon A du 8 juillet 2019 (FO 2019 N° 28) avec effet immédiat
-FO 1998 N° 80
-
-802.105
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
