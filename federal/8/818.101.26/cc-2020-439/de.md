@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2020-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200622/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200622-de-pdf-a.pdf"
+version: "2020-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200706-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bekämpfung der Covid-19-Epidemie
 818.101.26
 
 (Covid-19-Verordnung besondere Lage)
-vom 19. Juni 2020 (Stand am 22. Juni 2020)
+vom 19. Juni 2020 (Stand am 6. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 Absatz 2 Buchstaben a und b des Epidemiengesetzes
@@ -42,13 +42,18 @@ Soweit diese Verordnung nichts anders bestimmt, behalten die Kantone ihre Zustä
 
 2. Abschnitt: Massnahmen gegenüber Personen
 Art. 3
+
+Grundsatz2
+
 Jede Person beachtet die Empfehlungen des Bundesamtes für Gesundheit (BAG) zu
-Hygiene und Verhalten in der Covid-19-Epidemie2.
+Hygiene und Verhalten in der Covid-19-Epidemie3.
 
 AS 2020 2213
 1
 SR 818.101
 2
+Eingefügt durch Ziff. I der V vom 2. Juli 2020, in Kraft seit 6. Juli 2020 (AS 2020 2735).
+3
 Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche,
 Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Neues Coronavirus >
 So schützen wir uns.
@@ -56,8 +61,29 @@ So schützen wir uns.
 1
 
 818.101.26
+Art. 3a4
 
 Krankheitsbekämpfung
+
+Reisende im öffentlichen Verkehr
+
+1 Reisende in Fahrzeugen des öffentlichen Verkehrs wie Zügen, Strassenbahnen,
+
+Bussen, Schiffen und Seilbahnen müssen eine Gesichtsmaske tragen. Davon ausgenommen sind:
+a.
+
+Kinder vor ihrem 12. Geburtstag;
+
+b.
+
+Personen, die aus besonderen Gründen, insbesondere medizinischen, keine
+Gesichtsmasken tragen können.
+
+2 Als Fahrzeuge des öffentlichen Verkehrs nach Absatz 1 gelten Fahrzeuge von
+
+Unternehmen mit einer Konzession nach Artikel 6 oder einer Bewilligung nach
+Artikel 8 des Personenbeförderungsgesetzes vom 20. März 20095. Davon ausgenommen sind Skilifte und Sesselbahnen; für diese gelten die Massnahmen, die der
+Betreiber im Schutzkonzept festlegt.
 
 3. Abschnitt:
 Massnahmen betreffend öffentlich zugängliche Einrichtungen und
@@ -91,7 +117,20 @@ Personen nach Artikel 5 vorgesehen werden.
 4 Im Schutzkonzept muss eine für die Umsetzung des Konzepts und für den Kontakt
 
 mit den zuständigen Behörden verantwortliche Person bezeichnet werden.
+
+4
+5
+
+2
+
+Eingefügt durch Ziff. I der V vom 2. Juli 2020, in Kraft seit 6. Juli 2020 (AS 2020 2735).
+SR 745.1
+
+Covid-19-Verordnung besondere Lage
+
 Art. 5
+
+818.101.26
 
 Erhebung von Kontaktdaten
 
@@ -117,12 +156,6 @@ Besondere Bestimmungen für Veranstaltungen
 1 Grossveranstaltungen mit über 1000 Besucherinnen und Besuchern oder über 1000
 
 mitwirkenden Personen sind verboten.
-2
-
-Covid-19-Verordnung besondere Lage
-
-818.101.26
-
 2 Werden bei Veranstaltungen mit über 300 Besucherinnen und Besuchern Kontakt-
 
 daten nach Artikel 4 Absatz 2 Buchstabe b erhoben, so muss eine Unterteilung in
@@ -168,6 +201,12 @@ Zusätzliche Massnahmen der Kantone
 1 Erhöht sich die Anzahl Personen, die nach Artikel 33 EpG identifiziert und be-
 
 nachrichtigt werden müssen, derart, dass diese Massnahme nicht praktikabel ist, so
+3
+
+818.101.26
+
+Krankheitsbekämpfung
+
 kann der Kanton für eine begrenzte Zeit vorsehen, dass die Anzahl Gäste, Besucherinnen und Besucher oder Teilnehmerinnen und Teilnehmer in Einrichtungen und
 Betrieben sowie an Veranstaltungen über die Vorgaben dieser Verordnung hinaus
 beschränkt wird.
@@ -189,12 +228,6 @@ ihr Schutzkonzept den zuständigen kantonalen Behörden auf deren Verlangen vorw
 b.
 
 den zuständigen kantonalen Behörden den Zutritt zu den Einrichtungen, Betrieben und Veranstaltungen gewähren.
-
-3
-
-818.101.26
-
-Krankheitsbekämpfung
 
 2 Stellen die zuständigen kantonalen Behörden fest, dass kein ausreichendes Schutzkonzept vorliegt oder dieses nicht umgesetzt wird, so treffen sie die geeigneten
 Massnahmen. Sie können einzelne Einrichtungen oder Betriebe schliessen oder
@@ -222,8 +255,21 @@ Vollzug, Kontrollen und Mitwirkungspflichten
 
 1 In Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsge-
 
-setzes vom 13. März 19643 obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 19814 über die
+setzes vom 13. März 19646 obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 19817 über die
 Unfallversicherung.
+
+6
+7
+
+4
+
+SR 822.11
+SR 832.20
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
+
 2 Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten
 
 jederzeit unangemeldet Kontrollen durchführen.
@@ -240,18 +286,8 @@ Gesundheitsversorgung
 Art. 12
 Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Folgendes zu melden:
 a.
-3
-4
-
-4
 
 Gesamtzahl und Auslastung der Spitalbetten;
-SR 822.11
-SR 832.20
-
-Covid-19-Verordnung besondere Lage
-
-818.101.26
 
 b.
 
@@ -288,13 +324,19 @@ b.
 eine nach Artikel 6 Absatz 1 verbotene Veranstaltung organisiert oder
 durchführt.
 
+5
+
+818.101.26
+
+Krankheitsbekämpfung
+
 7. Abschnitt: Schlussbestimmungen
 Art. 14
 
 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-...5
+...8
 Art. 15
 
 Inkrafttreten und Geltungsdauer
@@ -306,16 +348,15 @@ Inkrafttreten und Geltungsdauer
 Kraft.
 3 Artikel 6 Absatz 1 gilt bis zum 31. August 2020.
 
-5
+8
+
+6
 
 Die Änderungen können unter AS 2020 2213 konsultiert werden.
 
-5
+Covid-19-Verordnung besondere Lage
 
 818.101.26
-
-Krankheitsbekämpfung
-
 Anhang
 (Art. 4 Abs. 3 und 5 Abs. 1)
 
@@ -368,12 +409,11 @@ Hygiene
 
 Allen Personen muss es ermöglicht werden, sich regelmässig die Hände zu
 reinigen. Hierzu müssen Händedesinfektionsmittel und bei öffentlich zugänglichen Waschbecken Seife zur Verfügung stehen.
-
-6
-
-Covid-19-Verordnung besondere Lage
+7
 
 818.101.26
+
+Krankheitsbekämpfung
 
 2.2
 
@@ -437,11 +477,11 @@ Kontakte mit an Covid-19 erkrankten Personen gab.
 
 Kontaktdaten können insbesondere über Reservations- oder Mitgliedersysteme oder mittels Kontaktformular erhoben werden.
 
-7
+8
+
+Covid-19-Verordnung besondere Lage
 
 818.101.26
-
-Krankheitsbekämpfung
 
 4.4
 
@@ -497,4 +537,10 @@ In Gästebereichen von Restaurationsbetrieben einschliesslich Bar- und
 Clubbetrieben, in denen die Konsumation stehend erfolgt, sowie in Diskotheken und Tanzlokalen dürfen gleichzeitig höchstens 300 Gäste im betreffenden Gästebereich, im Lokal oder in einem Sektor im Sinne von Artikel 6
 Absatz 2 anwesend sein.
 
-8
+9
+
+818.101.26
+
+10
+
+Krankheitsbekämpfung

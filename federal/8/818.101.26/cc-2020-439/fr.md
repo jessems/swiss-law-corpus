@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2020-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200622-fr-pdf-a.pdf"
+version: "2020-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière
 (Ordonnance COVID-19 situation particulière)
-du 19 juin 2020 (Etat le 22 juin 2020)
+du 19 juin 2020 (Etat le 6 juillet 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 6, al. 2, let. a et b, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -46,14 +46,19 @@ Section 2
 Mesures visant des personnes
 
 Art. 3
-1 Chaque personne respecte les recommandations de l’Office fédéral de la santé
 
-publique (OFSP) en matière d’hygiène et de conduite face à l’épidémie de COVID192.
+Principe2
+
+Chaque personne respecte les recommandations de l’Office fédéral de la santé
+publique (OFSP) en matière d’hygiène et de conduite face à l’épidémie de COVID193.
 
 RO 2020 2213
 1
 RS 818.101
 2
+Introduit par le ch. I de l’O du 2 juil. 2020, en vigueur depuis le 6 juil. 2020
+(RO 2020 2735).
+3
 En ligne à l’adresse: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées,
 épidémies, pandémies > Flambées et épidémies actuelles > Nouveau coronavirus > Voici
 comment nous protéger
@@ -61,8 +66,30 @@ comment nous protéger
 1
 
 818.101.26
+Art. 3a4
 
 Lutte contre les maladies
+
+Voyageurs dans les transports publics
+
+1 Les voyageurs dans les véhicules de transports publics comme les trains, les trams,
+
+les bus, les bateaux et les remontées mécaniques doivent porter un masque facial.
+Sont exemptés de cette obligation:
+a.
+
+les enfants avant leur douzième anniversaire;
+
+b.
+
+les personnes qui ne peuvent pas porter de masque facial pour des raisons
+particulières, notamment médicales.
+
+2 Sont réputés véhicules de transports publics au sens de l’al. 1 les véhicules des
+
+entreprises titulaires d’une concession au sens de l’art. 6 ou d’une autorisation au
+sens de l’art. 8 de la loi du 20 mars 2009 sur le transport de voyageurs5. Font exception les téléskis et les télésièges; pour ceux-ci, les mesures définies par l’exploitant
+dans le plan de protection s’appliquent.
 
 Section 3
 Mesures visant les installations, les établissements et les manifestations
@@ -97,7 +124,21 @@ actuel des connaissances scientifiques.
 4 Le plan de protection désigne une personne responsable de la mise en œuvre du
 
 plan et des contacts avec les autorités compétentes.
+
+4
+5
+
+2
+
+Introduit par le ch. I de l’O du 2 juil. 2020, en vigueur depuis le 6 juil. 2020
+(RO 2020 2735).
+RS 745.1
+
+O COVID-19 situation particulière
+
 Art. 5
+
+818.101.26
 
 Collecte des coordonnées
 
@@ -121,13 +162,6 @@ Dispositions particulières pour les manifestations
 1 Les grandes manifestations comptant plus de 1000 visiteurs ou plus de 1000 per-
 
 sonnes impliquées sont interdites.
-
-2
-
-O COVID-19 situation particulière
-
-818.101.26
-
 2 Si, dans des manifestations comptant plus de 300 visiteurs, les coordonnées sont
 
 collectées en vertu de l’art. 4, al. 2, let. b, les visiteurs doivent être séparés en secteurs assis ou debout de 300 personnes maximum.
@@ -167,7 +201,12 @@ l’organisateur ou l’exploitant présente un plan de protection au sens de
 l’art. 4 qui prévoit des mesures spécifiques pour empêcher la propagation du
 coronavirus (COVID-19) et interrompre les chaînes de transmission.
 
+3
+
+818.101.26
 Art. 8
+
+Lutte contre les maladies
 
 Mesures supplémentaires des cantons
 
@@ -196,12 +235,6 @@ b.
 
 garantir aux autorités cantonales compétentes l’accès aux installations, établissements et manifestations.
 
-3
-
-818.101.26
-
-Lutte contre les maladies
-
 2 Si les autorités cantonales compétentes constatent qu’il n’existe pas de plan de
 protection suffisant ou que ce plan n’est pas mis en œuvre, elles prennent des mesures appropriées. Elles peuvent fermer des installations et des établissements et
 interdire ou disperser des manifestations.
@@ -228,8 +261,21 @@ Exécution, contrôles et obligations de collaborer
 
 1 En application des dispositions relatives à la protection de la santé fixées à l’art. 6
 
-de la loi du 13 mars 1964 sur le travail3, l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents4.
+de la loi du 13 mars 1964 sur le travail6, l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
+l’assurance-accidents7.
+
+6
+7
+
+4
+
+RS 822.11
+RS 832.20
+
+O COVID-19 situation particulière
+
+818.101.26
+
 2 Les autorités d’exécution peuvent en tout temps effectuer des contrôles sans préa-
 
 vis dans les établissements et dans des lieux.
@@ -247,19 +293,7 @@ Les cantons ont l’obligation de communiquer régulièrement au Service sanitai
 coordonné les informations suivantes:
 a.
 
-3
-4
-
-4
-
 le nombre total et le taux d’occupation des lits d’hôpitaux;
-
-RS 822.11
-RS 832.20
-
-O COVID-19 situation particulière
-
-818.101.26
 
 b.
 
@@ -303,6 +337,12 @@ b.
 
 organise ou effectue une manifestation interdite visée à l’art. 6, al. 1.
 
+5
+
+818.101.26
+
+Lutte contre les maladies
+
 Section 7
 
 Dispositions finales
@@ -312,7 +352,7 @@ Art. 14
 Modification d’autres actes
 
 Les ordonnances suivantes sont modifiées comme suit:
-...5
+...8
 Art. 15
 
 Entrée en vigueur et durée de validité
@@ -323,16 +363,15 @@ l’al. 2.
 2 Les art. 6, al. 4, et 14, ch. 2, entrent en vigueur le 20 juin 2020 à 0 h 00.
 3 L’art. 6, al. 1, a effet jusqu’au 31 août 2020.
 
-5
+8
+
+6
 
 Les mod. peuvent être consultées au RO 2020 2213.
 
-5
+O COVID-19 situation particulière
 
 818.101.26
-
-Lutte contre les maladies
-
 Annexe
 (art. 4, al. 3, et 5, al. 1)
 
@@ -393,12 +432,11 @@ Toutes les surfaces de contact doivent être nettoyées régulièrement.
 
 Il doit y avoir suffisamment de poubelles à disposition, notamment pour
 jeter les mouchoirs et les masques faciaux usagés.
-
-6
-
-O COVID-19 situation particulière
+7
 
 818.101.26
+
+Lutte contre les maladies
 
 3
 
@@ -467,13 +505,13 @@ c. dans les espaces des établissements de restauration, y compris les bars
 et les boîtes de nuit, où les clients consomment debout, ainsi que dans
 les discothèques et les salles de danse, les heures d’arrivée et de départ;
 
-7
+8
 
-818.101.26
-
-Lutte contre les maladies
+O COVID-19 situation particulière
 
 d.
+
+818.101.26
 
 s’agissant des manifestations sans places assises accueillant plus de
 300 personnes, le secteur au sens de l’art. 6, al. 2, dans lequel la personne se tiendra.
@@ -520,4 +558,10 @@ boîtes de nuit, où les clients consomment debout, ainsi que dans les discothè
 temps dans l’espace de consommation, le local ou un secteur au sens de
 l’art. 6, al. 2, est limité à 300 au plus.
 
-8
+9
+
+818.101.26
+
+10
+
+Lutte contre les maladies
