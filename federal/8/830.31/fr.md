@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordonnance du 20 mars 2020 sur les mesures en cas de pertes de gain en lien avec le coronavirus (COVID-19) (Ordonnance sur les pertes de gain COVID-19)"
 lang: "fr"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20200423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-167-20200423-fr-pdf-a.pdf"
+version: "2020-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20200706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-167-20200706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en lien avec le coronavirus (COVID-19)
 830.31
 
 (Ordonnance sur les pertes de gain COVID-19)
-du 20 mars 2020 (Etat le 23 avril 2020)
+du 20 mars 2020 (Etat le 6 juillet 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -64,8 +64,8 @@ RS 830.1
 3
 RS 831.20
 4
-Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au
-16 mai 2020 (RO 2020 1257).
+Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 1257).
 
 1
 
@@ -101,19 +101,18 @@ elles sont assurées obligatoirement au sens de la loi fédérale du
 enfant, le droit à l’allocation n’est pas octroyé durant les vacances scolaires, sauf si
 l’enfant aurait dû être gardé par une personne vulnérable au sens de l’ordonnance 2
 COVID-19 du 13 mars 20209 ou si une offre d’accueil était proposée par l’école.10
+2bis Une quarantaine au sens de l’art. 2 de l’ordonnance du 2 juillet 2020 COVID-19
+mesures dans le domaine du transport international de voyageurs11 ne donne pas
+droit à l’allocation.12
 3 Ont également droit à l’allocation les personnes considérées comme indépendantes
 
 au sens de l’art. 12 LPGA qui subissent une perte de gain en raison d’une mesure
 prévue à l’art. 6, al. 1 et 2, de l’ordonnance 2 COVID-19. La condition prévue à
-l’al. 1bis, let. c, s’applique aussi à ces personnes.11
+l’al. 1bis, let. c, s’applique aussi à ces personnes.13
 3bis Les personnes considérées comme indépendantes au sens de l’art. 12 LPGA qui
-ne sont pas concernées par l’al. 3 ont droit à l’allocation pour autant qu’elles subissent une perte de gain en raison des mesures prises par le Conseil fédéral afin de
-lutter contre le coronavirus et que leur revenu déterminant pour le calcul des cotisations AVS de l’année 2019 se situe entre 10 000 et 90 000 francs. La condition
-prévue à l’al. 1bis, let. c, s’applique aussi à ces personnes.12
-4 L’allocation est octroyée subsidiairement aux prestations des assurances sociales,
-aux prestations des assurances régies par la loi du 2 avril 1908 sur le contrat
-d’assurance13 et aux salaires qui continuent d’être versés par les employeurs.
 
+ne sont pas concernées par l’al. 3 ont droit à l’allocation pour autant qu’elles subissent une perte de gain en raison des mesures prises par le Conseil fédéral afin de
+lutter contre le coronavirus et que leur revenu déterminant pour le calcul des cotisations AVS de l’année 2019 se situe entre 10 000 et 90 000 francs; l’art. 5, al. 2,
 5
 6
 7
@@ -122,6 +121,7 @@ d’assurance13 et aux salaires qui continuent d’être versés par les employe
 10
 11
 12
+
 13
 
 2
@@ -129,26 +129,36 @@ d’assurance13 et aux salaires qui continuent d’être versés par les employe
 RS 818.101
 RS 830.1
 RS 831.10
-Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au 16 mai 2020
+Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 1257).
-RS 818.101.24
-Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au
-16 mai 2020 (RO 2020 1257).
-Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au
-16 mai 2020 (RO 2020 1257).
-Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au 16 mai 2020
+RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
+1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 2729).
+RS 818.101.27
+Introduit par l’art. 6 ch. 2 de l’O COVID-19 mesures dans le domaine
+du transport international de voyageurs du 2 juil. 2020, en vigueur depuis le 6 juil. 2020
+(RO 2020 2737).
+Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
 (RO 2020 1257).
-RS 221.229.1
 
 O sur les pertes de gain COVID-19
 
 830.31
 
+2e phrase, s’applique par analogie au calcul du revenu déterminant de l’année 2019.
+La condition prévue à l’al. 1bis, let. c, s’applique aussi à ces personnes.14
+3ter Ont également droit à l’allocation, les personnes visées à l’art. 31, al. 3, let. b et
+c, de la loi du 25 juin 1982 sur l’assurance-chômage15 qui travaillent dans le domaine de l’événementiel pour autant qu’elles remplissent les conditions de revenu
+prévues à l’al. 3bis et qu’elles soient assurées obligatoirement à l’AVS.16
+4 L’allocation est octroyée subsidiairement aux prestations des assurances sociales,
+aux prestations des assurances régies par la loi du 2 avril 1908 sur le contrat
+d’assurance17 et aux salaires qui continuent d’être versés par les employeurs.
 5 En ce qui concerne la garde des enfants par des tiers visée à l’al. 1bis, let. a, ch. 1, il
 peut s’agir d’écoles maternelles, de structures d’accueil collectif de jour, d’écoles,
 d’institutions au sens de l’art. 27 LAI ou de particuliers assumant des tâches
 de garde si ceux-ci sont des personnes vulnérables au sens de l’ordonnance 2
-COVID-19.14
+COVID-19.18
 6 Les deux parents peuvent avoir droit à l’allocation si la garde des enfants par un
 
 tiers n’est plus assurée. Toutefois, ils ne peuvent faire valoir qu’une seule indemnité
@@ -168,29 +178,10 @@ le quatrième jour suivant celui où les conditions mentionnées à l’art. 2 s
 2 Pour les personnes mises en quarantaine et pour les ayants droit visés à l’art. 2,
 
 al. 3 et 3bis, le droit à l’allocation prend effet lorsque toutes les conditions prévues à
-l’art. 2 sont remplies.15
+l’art. 2 sont remplies.19
 3 Le droit à l’allocation prend fin lorsque les mesures visées aux art. 7, 35 et 40
-LEp16 sont levées. Pour les ayants droit visés à l’art. 2, al. 3 et 3bis, il prend fin
-comme suit:
-
-a.
-
-pour les ayants droit visés à l’art. 2, al. 3bis: le 16 mai 2020;
-
-b.
-
-pour les ayants droit visés à l’art. 2, al. 3: le 16 mai 2020, à condition que la
-reprise de leur activité ait été autorisée conformément au plan d’assouplissement des mesures de protection de la population du Conseil fédéral.17
-
-4 Les
-
-personnes considérées comme indépendantes au sens de l’art. 12 LPGA18
-ayant droit à l’allocation en vertu de l’art. 2, al. 1bis, let. a, ont droit à 30 indemnités
-journalières au plus.19
-
-5 Les personnes mises en quarantaine ont droit à 10 indemnités journalières au plus
-
-par mise en quarantaine.20
+LEp20 sont levées. Pour les ayants droit visés à l’art. 2, al. 3 et 3bis, il prend fin le
+16 septembre 2020.21
 14
 15
 16
@@ -198,26 +189,40 @@ par mise en quarantaine.20
 18
 19
 20
+21
 
-Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au
-16 mai 2020 (RO 2020 1257).
-Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020 en vigueur du 17 mars au
-16 mai 2020 (RO 2020 1257).
+Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1257). Nouvelle teneur selon le
+ch. I de l’O du 19 juin 2020, en vigueur depuis le 17 mars 2020 (RO 2020 2223).
+RS 837.0
+Introduit par le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 2729).
+RS 221.229.1
+Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 1257).
+Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 1257).
 RS 818.101
-Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 23 avr. 2020
-(RO 2020 1335).
-RS 830.1
-Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au
-16 mai 2020 (RO 2020 1257).
-Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au
-16 mai 2020 (RO 2020 1257).
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 2729).
 
 3
 
 830.31
-Art. 4
 
 Partie générale du droit des assurances sociales
+
+3bis Pour les personnes visées à l’art. 2, al. 3ter, le droit à l’allocation prend effet le
+1er juin 2020 et prend fin le 16 septembre 2020.22
+4 Les
+
+personnes considérées comme indépendantes au sens de l’art. 12 LPGA23
+ayant droit à l’allocation en vertu de l’art. 2, al. 1bis, let. a, ont droit à 30 indemnités
+journalières au plus.24
+
+5 Les personnes mises en quarantaine ont droit à 10 indemnités journalières au plus
+
+par mise en quarantaine.25
+Art. 4
 
 Forme de l’allocation et nombre d’indemnités journalières
 
@@ -233,17 +238,53 @@ Montant et calcul de l’allocation
 
 obtenu avant le début du droit à l’allocation.
 2 Pour déterminer le montant du revenu, l’art. 11, al. 1, de la loi du 25 septembre
-1952 sur les allocations pour perte de gain21 s’applique par analogie.
+1952 sur les allocations pour perte de gain26 s’applique par analogie. Après la fixation du montant de l’allocation, cette dernière ne peut faire l’objet d’un nouveau
+calcul que si une taxation fiscale plus récente est envoyée à l’ayant droit d’ici au
+16 septembre 2020 et que celui-ci dépose une demande de nouveau calcul d’ici à
+cette date.27
 3 Le montant maximal de l’allocation s’élève à 196 francs par jour.
-4 ...22
+4 L’indemnité journalière des personnes visées à l’art. 2, al. 3ter, correspond à 80 %
 
-Art. 6
+du revenu soumis à l’AVS en 2019.28
+Art. 629
 
 Prescription
 
-En dérogation à l’art. 24 LPGA23, le droit à des allocations non perçues s’éteint cinq
-ans après l’abrogation des mesures.
-Art. 724
+En dérogation à l’art. 24 LPGA30, le droit aux allocations s’éteint le 16 septembre
+2020.
+22
+23
+24
+25
+26
+27
+28
+29
+30
+
+4
+
+Introduit par le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 2729).
+RS 830.1
+Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 1257).
+Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 1257).
+RS 834.1
+Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 2223).
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 2729).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 2223).
+RS 830.1
+
+O sur les pertes de gain COVID-19
+
+Art. 731
+
+830.31
 
 Exercice du droit à l’allocation
 
@@ -263,31 +304,10 @@ la perception des cotisations AVS avant la naissance du droit à l’allocation.
 4 Si les deux parents ont droit à une allocation, une seule caisse de compensation est
 
 compétente pour les deux.
-5 L’allocation est fixée selon la procédure simplifiée visée à l’art. 51 LPGA25. En
+5 L’allocation est fixée selon la procédure simplifiée visée à l’art. 51 LPGA32. En
 
 dérogation à l’art. 49, al. 1, LPGA, cette procédure s’applique aussi en cas de prestations importantes.
-
-21
-22
-23
-24
-25
-
-4
-
-RS 834.1
-Abrogé par le ch. I de l’O du 16 avr. 2020, avec effet du 17 mars au 16 mai 2020
-(RO 2020 1257).
-RS 830.1
-Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au
-16 mai 2020 (RO 2020 1257).
-RS 830.1
-
-O sur les pertes de gain COVID-19
-
 Art. 9
-
-830.31
 
 Cotisations aux assurances sociales
 
@@ -321,13 +341,30 @@ AVS.
 2 L’allocation et les frais de mise en œuvre par les caisses de compensation sont
 financés par la Confédération.
 
-Art. 10a26
+Art. 10a33
 
 Surveillance et contrôle
 
 1 L’Office fédéral des assurances sociales (OFAS) surveille l’exécution de la pré-
 
 sente ordonnance. Les caisses de compensation AVS et leurs mandataires doivent
+
+31
+32
+33
+
+Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 1257).
+RS 830.1
+Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020
+(RO 2020 1257).
+
+5
+
+830.31
+
+Partie générale du droit des assurances sociales
+
 fournir à l’OFAS et aux autres autorités de surveillance les renseignements nécessaires à l’exécution de leur tâche de surveillance.
 2 Le
 
@@ -340,24 +377,15 @@ Art. 11
 Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur avec effet rétroactif au 17 mars 2020.
-2 Elle a effet jusqu’au 16 septembre 2020.27
-3 ...28
+2 Elle a effet jusqu’au 16 septembre 2020.34
+3 ...35
 
-26
-27
-28
+34
+35
 
-Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur du 17 mars au 16 mai 2020
-(RO 2020 1257).
+6
+
 Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 23 avr. 2020
 (RO 2020 1335).
 Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1257). Abrogé par le ch. I de l’O
 du 22 avr. 2020, avec effet au 23 avr. 2020 (RO 2020 1335).
-
-5
-
-830.31
-
-6
-
-Partie générale du droit des assurances sociales
