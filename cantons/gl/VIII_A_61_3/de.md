@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-06-10"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2166/show_as_json"
+version: "2020-07-06"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2167/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und desse
 
 (COVID-19-Verordnung GL)
 
-Vom 31.03.2020 (Stand 10.06.2020)
+Vom 31.03.2020 (Stand 06.07.2020)
 
 Der Regierungsrat,
 
@@ -27,7 +27,7 @@ erlässt:
 
 ###### Art. 1 Gegenstand und Zweck
 
-<sup>1</sup> Diese Verordnung regelt die Umsetzung der Verordnung 2 des Bundesrates über Massnahmen zur Bekämpfung des Coronavirus (COVID-19-Verordnung 2)[^3] sowie der weiteren im Zusammenhang mit dem Coronavirus durch den Bundesrat erlassenen Verordnungen.
+<sup>1</sup> Diese Verordnung regelt die Umsetzung der Verordnung des Bundesrates über Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie (COVID-19-Verordnung besondere Lage)[^3] sowie der weiteren im Zusammenhang mit dem Coronavirus durch den Bundesrat erlassenen Verordnungen. \*
 
 <sup>2</sup> Sie ordnet Massnahmen gegenüber der Bevölkerung, Organisationen und Institutionen sowie den Gemeinden an zur Verminderung des Übertragungsrisikos und zur Bekämpfung des Coronavirus und dessen Auswirkungen.
 
@@ -62,53 +62,22 @@ erlässt:
 
 ###### Art. 5a \* Überwachung der Schutzkonzepte \*
 
-<sup>1</sup> Zuständige kantonale Behörde für die Schliessung von einzelnen Einrichtungen oder das Verbieten von einzelnen Veranstaltungen gemäss Artikel 6d Absatz 5 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und Inneres. \*
+<sup>1</sup> Zuständige kantonale Behörde für die Kontrolle der Schutzkonzepte und das Ergreifen von Massnahmen gemäss Artikel 9 COVID-19-Verordnung besondere Lage ist: \*
 
-<sup>2</sup> Zuständige kantonale Behörde für die Überwachung der Umsetzung der Schutzkonzepte gemäss Artikel 5 Absatz 4 COVID-19-Verordnung 2 ist das Departement Bildung und Kultur. \*
+- a. \* der Regierungsrat für politische Veranstaltungen;
+- b. \* das Departement Bildung und Kultur für Bildungseinrichtungen;
+- c. \* das Departement Finanzen und Gesundheit für Gesundheitseinrichtungen;
+- d. \* das Departement Volkswirtschaft und Inneres für alle übrigen Einrichtungen, Betriebe und Veranstaltungen.
 
-###### Art. 6 Ausnahmebewilligungen
+<sup>2</sup> … \*
 
-<sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Ausnahmen gemäss Artikel 7 COVID-19-Verordnung 2 ist das Departement Volkswirtschaft und Inneres. \*
+###### Art. 6 Erleichterungen \*
+
+<sup>1</sup> Die zuständige kantonale Behörde für die Bewilligung von Erleichterungen gemäss Artikel 7 COVID-19-Verordnung besondere Lage bestimmt sich nach Artikel 5a. \*
 
 # 3. Massnahmen gegenüber Einrichtungen der Gesundheitsversorgung
 
-###### Art. 7 Besuchseinschränkungen \*
-
-<sup>1</sup> Der Besuch von Patientinnen und Patienten von Spitälern oder Bewohnerinnen und Bewohnern von Alters- und Pflegeheimen sowie von Einrichtungen für Menschen mit Behinderungen ist möglich, wenn er: \*
-
-- a. \* angemeldet und kontrolliert erfolgt; und
-- b. \* …
-- c. \* die Präventionsmassnahmen gemäss den Empfehlungen des Bundesamtes für Gesundheit eingehalten werden.
-
-<sup>1a</sup> Die Leitungen der Einrichtungen können weitergehende Besuchseinschränkungen erlassen. Sie können insbesondere: \*
-
-- a. die Besuche auf definierte Begegnungszonen begrenzen;
-- b. die Besuchsdauer beschränken;
-- c. die Anzahl Besucher in einzelnen Räumen oder der Einrichtung insgesamt begrenzen; oder
-- d. das Tragen von Schutzmaterialien vorschreiben.
-
-<sup>2</sup> Die Leitungen der Einrichtungen berücksichtigen insbesondere bei folgenden Personen die persönliche Situation angemessen: \*
-
-- a. Eltern, die ihre Kinder besuchen;
-- b. Partner, die eine gebärende Frau besuchen;
-- c. \* Angehörige, die eine sterbende Person besuchen;
-- d. \* Angehörige von Personen, die sich in einer besonders schwierigen oder belastenden Situation befinden.
-
-<sup>2a</sup> Keine Besuchseinschränkungen gelten für Einzelwohnungen oder Wohngruppen von Einrichtungen für Menschen mit Behinderung. \*
-
-<sup>3</sup> Das zuständige Departement kann für einzelne Einrichtungen oder Standorte weitergehende Einschränkungen oder ein generelles Besuchsverbot erlassen. \*
-
-<sup>4</sup> … \*
-
-###### Art. 8 Ausflugsverbot
-
-<sup>1</sup> Bewohnerinnen und Bewohner von Alters- und Pflegeheimen ist es verboten, Besuche ausserhalb der Einrichtung zu machen oder Ausflüge zu unternehmen. \*
-
-<sup>2</sup> Die Leitungen der Einrichtungen können in besonderen Fällen Ausnahmen von diesem Verbot vorsehen.
-
-###### Art. 9 Isolationspflicht
-
-<sup>1</sup> Spitäler, Alters- und Pflegeheime sowie Einrichtungen für Menschen mit Behinderungen sind verpflichtet, Patientinnen und Patienten oder Bewohnerinnen und Bewohner, die Krankheitssymptome aufweisen, gemäss den Empfehlungen des Bundesamtes für Gesundheit zu isolieren.
+###### Art. 7–9 \* … \*
 
 # 4. Wirtschaftliche Massnahmen
 
@@ -142,11 +111,7 @@ erlässt:
 
 # 6. Strafbestimmungen
 
-###### Art. 13 Strafbestimmungen
-
-<sup>1</sup> Mit Busse bis zu 10 000 Franken wird bestraft, wer vorsätzlich gegen die Massnahmen gemäss Artikel 7–9 verstösst.
-
-<sup>2</sup> Wer fahrlässig handelt, wird für Übertretungen nach Absatz 1 mit Busse bis zu 5000 Franken bestraft.
+###### Art. 13 \* …
 
 # 7. Schlussbestimmungen
 
@@ -156,9 +121,9 @@ erlässt:
 
 ###### Art. 15 Geltungsdauer
 
-<sup>1</sup> Die Bestimmungen von Artikel 1, 2, 4, 5, 10, 11 und 11a gelten bis zum 31. Dezember 2020. \*
+<sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2020. \*
 
-<sup>2</sup> Im Übrigen gilt die Verordnung bis am 5. Juli 2020. \*
+<sup>2</sup> … \*
 
 SBE 2020 06
 
@@ -204,23 +169,48 @@ SBE 2020 06
 | 09.06.2020 | 10.06.2020 | Art. 7 Abs. 1, b. | aufgehoben | SBE 2020 21 |
 | 09.06.2020 | 10.06.2020 | Art. 7 Abs. 1a | eingefügt | SBE 2020 21 |
 | 09.06.2020 | 10.06.2020 | Art. 7 Abs. 2 | geändert | SBE 2020 21 |
+| 02.07.2020 | 06.07.2020 | Art. 1 Abs. 1 | geändert | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 5a Abs. 1 | geändert | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 5a Abs. 1, a. | eingefügt | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 5a Abs. 1, b. | eingefügt | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 5a Abs. 1, c. | eingefügt | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 5a Abs. 1, d. | eingefügt | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 5a Abs. 2 | aufgehoben | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 6 | Sachüberschrift geänd. | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 6 Abs. 1 | geändert | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 7 | aufgehoben | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 8 | aufgehoben | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 9 | aufgehoben | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 13 | aufgehoben | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 22 |
+| 02.07.2020 | 06.07.2020 | Art. 15 Abs. 2 | aufgehoben | SBE 2020 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.03.2020 | 01.04.2020 | Erstfassung | SBE 2020 06 |
+| Art. 1 Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
 | Art. 3 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
 | Art. 3 Abs. 2 | 21.04.2020 | 27.04.2020 | aufgehoben | SBE 2020 09 |
 | Art. 5a | 21.04.2020 | 27.04.2020 | eingefügt | SBE 2020 09 |
 | Art. 5a | 05.05.2020 | 11.05.2020 | Sachüberschrift geänd. | SBE 2020 15 |
 | Art. 5a Abs. 1 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
+| Art. 5a Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
+| Art. 5a Abs. 1, a. | 02.07.2020 | 06.07.2020 | eingefügt | SBE 2020 22 |
+| Art. 5a Abs. 1, b. | 02.07.2020 | 06.07.2020 | eingefügt | SBE 2020 22 |
+| Art. 5a Abs. 1, c. | 02.07.2020 | 06.07.2020 | eingefügt | SBE 2020 22 |
+| Art. 5a Abs. 1, d. | 02.07.2020 | 06.07.2020 | eingefügt | SBE 2020 22 |
 | Art. 5a Abs. 2 | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 5a Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
+| Art. 5a Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
+| Art. 6 | 02.07.2020 | 06.07.2020 | Sachüberschrift geänd. | SBE 2020 22 |
 | Art. 6 Abs. 1 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
+| Art. 6 Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
 | Art. 6 Abs. 1, a. | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
 | Art. 6 Abs. 1, b. | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
 | Art. 7 | 05.05.2020 | 11.05.2020 | Sachüberschrift geänd. | SBE 2020 15 |
+| Art. 7 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 7 Abs. 1 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 1, a. | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 7 Abs. 1, a. | 09.06.2020 | 10.06.2020 | geändert | SBE 2020 21 |
@@ -235,22 +225,27 @@ SBE 2020 06
 | Art. 7 Abs. 2a | 19.05.2020 | 20.05.2020 | eingefügt | SBE 2020 17 |
 | Art. 7 Abs. 3 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 7 Abs. 4 | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
+| Art. 8 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 8 Abs. 1 | 19.05.2020 | 20.05.2020 | geändert | SBE 2020 17 |
+| Art. 9 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 11a | 02.06.2020 | 06.06.2020 | eingefügt | SBE 2020 19 |
 | Art. 12 | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
 | Art. 12 Abs. 1, b. | 05.05.2020 | 11.05.2020 | aufgehoben | SBE 2020 15 |
 | Art. 12 Abs. 1, d. | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
+| Art. 13 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 15 Abs. 1 | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
 | Art. 15 Abs. 1 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 15 Abs. 1 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
+| Art. 15 Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
 | Art. 15 Abs. 2 | 14.04.2020 | 15.04.2020 | geändert | SBE 2020 07 |
 | Art. 15 Abs. 2 | 21.04.2020 | 27.04.2020 | geändert | SBE 2020 09 |
 | Art. 15 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 15 Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
+| Art. 15 Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 
 [^1]: GS I A/1/1
 [^2]: GS V G/1
-[^3]: SR 818.101.24
+[^3]: SR 818.101.26
 [^4]: GS II E/2
 [^5]: GS VI E/211/2
 [^6]: GS VI A/1/2
