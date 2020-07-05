@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2020-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200622/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200622-it-pdf-a.pdf"
+version: "2020-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sui provvedimenti per combattere l’epidemia di COVID-19
 nella situazione particolare
 (Ordinanza COVID-19 situazione particolare)
-del 19 giugno 2020 (Stato 22 giugno 2020)
+del 19 giugno 2020 (Stato 6 luglio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 2 lettere a e b della legge del 28 settembre 20121
@@ -41,22 +41,48 @@ loro competenze.
 
 Sezione 2: Provvedimenti nei confronti delle persone
 Art. 3
+
+Principio2
+
 Ogni persona rispetta le raccomandazioni dell’Ufficio federale della sanità pubblica
-(UFSP) concernenti l’igiene e il comportamento durante l’epidemia di COVID-192.
+(UFSP) concernenti l’igiene e il comportamento durante l’epidemia di COVID-193.
 
 RU 2020 2213
 1
-2
-
 RS 818.101
+2
+Introdotto dal n. I dell’O del 2 lug. 2020, in vigore dal 6 lug. 2020 (RU 2020 2735).
+3
 Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e
 pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
 
 1
 
 818.101.26
+Art. 3a4
 
 Lotta contro le malattie
+
+Viaggiatori sui trasporti pubblici
+
+1 Chi viaggia sui veicoli del trasporto pubblico come treni, tranvie, autobus, battelli e
+
+impianti a fune deve portare una mascherina facciale. Sono esentati da
+quest’obbligo:
+a.
+
+i bambini fino al compimento dei 12 anni;
+
+b.
+
+le persone che per motivi particolari, segnatamente di natura medica, non
+possono portare mascherine facciali.
+
+2 Per veicoli del trasporto pubblico di cui al capoverso 1 s’intendono i veicoli di
+imprese titolari di una concessione secondo l’articolo 6 o di un’autorizzazione
+secondo l’articolo 8 della legge del 20 marzo 20095 sul trasporto di viaggiatori. Sono
+escluse le sciovie e le seggiovie; a queste si applicano i provvedimenti stabiliti dal
+gestore nel piano di protezione.
 
 Sezione 3:
 Provvedimenti concernenti le strutture accessibili al pubblico e le
@@ -91,7 +117,20 @@ della scienza.
 
 piano di protezione deve essere designata una persona responsabile
 dell’attuazione del piano e dei contatti con le autorità competenti.
+
+4
+5
+
+2
+
+Introdotto dal n. I dell’O del 2 lug. 2020, in vigore dal 6 lug. 2020 (RU 2020 2735).
+RS 745.1
+
+Ordinanza COVID-19 situazione particolare
+
 Art. 5
+
+818.101.26
 
 Registrazione dei dati di contatto
 
@@ -112,13 +151,6 @@ Disposizioni particolari per le manifestazioni
 1 Le grandi manifestazioni con oltre 1000 visitatori o oltre 1000 partecipanti sono
 
 vietate.
-
-2
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
 2 Per le manifestazioni con oltre 300 visitatori, in caso di registrazione dei dati di
 
 contatto secondo l’articolo 4 capoverso 2 lettera b occorre prevedere una suddivisione in settori di posti in piedi o a sedere con un massimo di 300 persone.
@@ -155,7 +187,12 @@ b.
 l’organizzatore o il gestore presentano un piano di protezione secondo
 l’articolo 4, che comprenda provvedimenti specifici per impedire la diffusione del coronavirus (COVID-19) e interrompere le catene di trasmissione.
 
+3
+
+818.101.26
 Art. 8
+
+Lotta contro le malattie
 
 Provvedimenti supplementari dei Cantoni
 
@@ -184,12 +221,6 @@ b.
 concedere alle autorità cantonali competenti l’accesso alle strutture e alle
 manifestazioni.
 
-3
-
-818.101.26
-
-Lotta contro le malattie
-
 2 Se constatano che non è disponibile o non è rispettato un piano di protezione
 
 adeguato, le autorità cantonali competenti prendono opportuni provvedimenti.
@@ -215,9 +246,21 @@ Esecuzione, controlli e obblighi di collaborazione
 
 1 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
 
-della legge del 13 marzo 19643 sul lavoro, l’esecuzione dell’articolo 10 compete alle
+della legge del 13 marzo 19646 sul lavoro, l’esecuzione dell’articolo 10 compete alle
 autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
-19814 sull’assicurazione contro gli infortuni.
+19817 sull’assicurazione contro gli infortuni.
+6
+7
+
+4
+
+RS 822.11
+RS 832.20
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
 2 Le autorità esecutive
 
 competenti possono effettuare in ogni momento e senza
@@ -237,19 +280,7 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
 a.
 
-3
-4
-
-4
-
 numero totale e occupazione dei posti letto ospedalieri;
-
-RS 822.11
-RS 832.20
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
 
 b.
 
@@ -286,12 +317,18 @@ b.
 
 organizza o svolge una manifestazione vietata secondo l’articolo 6 capoverso 1.
 
+5
+
+818.101.26
+
+Lotta contro le malattie
+
 Sezione 7: Disposizioni finali
 Art. 14
 
 Modifica di altri atti normativi
 
-...5
+...8
 Art. 15
 
 Entrata in vigore e durata di validità
@@ -304,15 +341,15 @@ alle ore 00.00.
 2020 alle ore 00.00.
 3 L’articolo 6 capoverso 1 si applica fino al 31 agosto 2020.
 
-5
+8
+
+6
 
 Le mod. possono essere consultate alla RU 2020 2213.
 
-5
-
 818.101.26
 
-Lotta contro le malattie
+Ordinanza COVID-19 situazione particolare
 
 Allegato
 (art. 4 cpv. 3, 5 cpv. 1)
@@ -371,11 +408,11 @@ per i lavandini accessibili al pubblico, sapone.
 
 Tutte le superfici di contatto devono essere pulite regolarmente.
 
-6
-
-Ordinanza COVID-19 situazione particolare
+7
 
 818.101.26
+
+Lotta contro le malattie
 
 2.3
 
@@ -437,13 +474,15 @@ Devono essere registrati i seguenti dati:
 a. cognome, nome, domicilio e numero di telefono;
 b. per le strutture, segnatamente quelle della ristorazione e i cinema, e per
 le manifestazioni con posti a sedere: il numero di posto o di tavolo;
-7
 
-818.101.26
+8
+
+Ordinanza COVID-19 situazione particolare
+
 c.
 d.
 
-Lotta contro le malattie
+818.101.26
 
 nei settori accessibili agli ospiti delle strutture della ristorazione, compresi i bar e i club, in cui il consumo avviene in piedi, nonché nelle discoteche e nelle sale da ballo: l’ora di arrivo e di partenza;
 per le manifestazioni senza posti a sedere con oltre 300 persone: il settore di cui all’articolo 6 capoverso 2 in cui si troverà la persona.
@@ -485,4 +524,10 @@ bar e i club, in cui il consumo avviene in piedi, nonché nelle discoteche e
 nelle sale da ballo, nel settore degli ospiti, nel locale o in ciascuno dei settori
 di cui all’articolo 6 capoverso 2 possono essere presenti contemporaneamente al massimo 300 ospiti.
 
-8
+9
+
+818.101.26
+
+10
+
+Lotta contro le malattie
