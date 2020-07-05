@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189167/fr"
+version: "2020-07-06"
+source: "https://www.lexfind.ch/tolv/190900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -49,13 +49,13 @@ responsabilité du Département de l'économie et de la santé.
 2 Elle comprend des collaborateurs représentant le Service de l'économie et de
 
 l'emploi, dont l'hygiéniste du travail, et le Service de la santé publique.
+3 Elle est chargée de :
+
+a) coordonner l'information donnée au public;
 
 1
 
 818.101.26
-3 Elle est chargée de :
-
-a) coordonner l'information donnée au public;
 b) renseigner les responsables de manifestations et d'établissements quant
 aux mesures de protection à mettre en œuvre;
 c) procéder à des contrôles;
@@ -86,11 +86,23 @@ Art. 5 Toutes les manifestations réunissant plus de 30 personnes doivent être
 annoncées par écrit à la cellule de coordination et de suivi au moins 5 jours
 avant leur tenue. Un formulaire est disponible sur internet.
 
+Obligation de
+porter le masque
+dans les
+commerces et
+magasins
+
+Art. 5a6) 1 Le port du masque est obligatoire dans tous les commerces et
+magasins.
+
 Entrée en
 vigueur et durée
 de validité
 
 Art. 6 1 La présente ordonnance entre en vigueur le 1er juillet 2020.
+
+2 Les enfants de moins de douze ans sont dispensés de cette obligation.
+
 2 Sa durée de validité est liée à celle de l'ordonnance fédérale sur les mesures
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
@@ -105,11 +117,22 @@ La chancelière : Gladys Winkler Docourt
 
 818.101.26
 
-1) RS 818.101
-2) RS 818.101.26
-3) RSJU 101
-4) RSJU 521.1
-5) RSJU 810.01
+1)
+2)
+3)
+4)
+5)
+6)
+
+RS 818.101
+RS 818.101.26
+RSJU 101
+RSJU 521.1
+RSJU 810.01
+Introduit par le ch. I de l’ordonnance du 3 juillet 2020, en vigueur depuis le 6 juillet 2020.
+Cette disposition déploie ses effets pendant deux mois à compter du 6 juillet 2020. Cette
+disposition est prorogée jusqu’au 6 décembre 2020 selon arrêté du Gouvernement du
+1er septembre 2020.
 
 3
 
