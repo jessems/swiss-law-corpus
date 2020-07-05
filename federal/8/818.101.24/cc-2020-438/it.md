@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200625/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200625-it-pdf-a.pdf"
+version: "2020-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 25 giugno 2020)
+del 19 giugno 2020 (Stato 6 luglio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -78,65 +78,41 @@ Dipartimento federale dell’interno (DFI) e il Dipartimento federale degli affa
 
 Sezione 2:
 Limitazioni del traffico di confine e dell’ammissione di stranieri
-Art. 4
+Art. 42
 
 Passaggio della frontiera e controlli
 
-1 Le persone provenienti da un Paese o da una regione a rischio che intendono
+1 Agli stranieri provenienti da un Paese o da una regione a rischio, che intendono
 
-entrare in Svizzera devono adempiere una delle seguenti condizioni:
-a.
+entrare in Svizzera e non rientrano nel campo d’applicazione dell’Accordo del
+21 giugno 19993 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC) o
+della Convenzione del 4 gennaio 19604 istitutiva dell’Associazione europea di libero
+scambio (Accordo AELS), è rifiutata l’entrata per un soggiorno esente da permesso
+di tre mesi al massimo senza attività lucrativa (art. 10 della legge del 16 dicembre
+20055 sugli stranieri e la loro integrazione; LStrI).
+2 Sono escluse dal presente divieto d’entrata le persone che rendono verosimile di
 
-hanno la cittadinanza svizzera;
+trovarsi in una situazione di assoluta necessità. La Segreteria di Stato della migrazione (SEM) emana le necessarie istruzioni.
+3 Le decisioni delle autorità competenti possono essere eseguite immediatamente. Si
 
-b.
+applica per analogia l’articolo 65 LStrI. La decisione su opposizione della SEM può
+essere impugnata entro 30 giorni dalla notificazione. Il ricorso non ha effetto sospensivo.
+4 Si applicano per analogia le disposizioni penali dell’articolo 115 LStrI. In caso di
 
-dispongono di un documento di viaggio e:
-1. di un titolo di soggiorno, segnatamente di un permesso di dimora svizzero, un visto emesso dalla Svizzera recante lo scopo «colloqui
-d’affari» in veste di specialisti del settore sanitario o «visita ufficiale»
-di grande importanza, oppure
-2. di un permesso d’entrata con un visto rilasciato dalla Svizzera o
-dell’assicurazione di un permesso di dimora;
-
-c.
-
-sono beneficiarie della libera circolazione;
-
-d.
-
-effettuano un trasporto merci professionale e sono in possesso di una bolla di
-consegna merci;
-
-e.
-
-sono soltanto in transito in Svizzera con l’intenzione di recarsi direttamente
-in un altro Paese;
-
-f.
-
-sono in una situazione di assoluta necessità;
-
-g.
-
-sono di grande importanza in qualità di specialisti del settore sanitario.
-
-2 Gli
-
-stranieri che non rientrano nel campo d’applicazione dell’Accordo del
-21 giugno 19992 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC) o
-della Convenzione del 4 gennaio 19603 istitutiva dell’Associazione europea di libero
-scambio (Convenzione AELS) devono inoltre adempire le condizioni d’entrata di
-cui all’articolo 5 della legge federale del 16 dicembre 20054 sugli stranieri e la loro
-integrazione (LStrI).
-
-3 Le autorità competenti effettuano controlli in funzione dei rischi.
+violazione delle disposizioni in materia d’entrata può inoltre essere pronunciato un
+divieto d’entrata.
 
 2
+
 3
 4
+5
 
 2
 
+Nuovo testo giusta il n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
+dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal 6 lug.
+2020 (RU 2020 2611).
 RS 0.142.112.681
 RS 0.632.31
 RS 142.20
@@ -145,102 +121,8 @@ Ordinanza 3 COVID-19
 
 818.101.24
 
-4 Le persone interessate devono comprovare di soddisfare una delle condizioni
-summenzionate. La Segreteria di Stato della migrazione (SEM) emana le istruzioni
-necessarie.
-5 Le decisioni delle autorità competenti possono essere eseguite immediatamente. Si
-
-applica per analogia l’articolo 65 LStrI. La decisione su opposizione della SEM può
-essere impugnata entro 30 giorni dalla notificazione. Il ricorso non ha effetto sospensivo.
-6 Si applicano per analogia le disposizioni penali dell’articolo 115 LStrI. In caso di
-
-violazione delle disposizioni in materia d’entrata può inoltre essere pronunciato un
-divieto d’entrata.
-7 Può inoltre essere rifiutata l’entrata di stranieri attraverso le frontiere esterne dello
-
-spazio Schengen negli aeroporti se non è soddisfatta nessuna delle condizioni di cui
-al capoverso 1. Il DFGP, sentiti il DFI e il DFAE, determina per quali Paesi o regioni a rischio il provvedimento è necessario. In questo caso i capoversi 4 e 6 si applicano per analogia.
-Art. 5
-
-Ammissione all’esercizio di un’attività lucrativa per stranieri
-che non beneficiano della libera circolazione
-
-Per gli stranieri che non rientrano nel campo d’applicazione dell’ALC5 o della
-Convenzione AELS6 l’ammissione per un soggiorno con attività lucrativa non è
-subordinata a considerazioni di protezione della salute pubblica se sono adempiute le
-condizioni d’ammissione della LStrI7 e:
-a.
-
-sono adempiute le condizioni di cui all’articolo 4 capoverso 1 lettera f o g;
-
-b.
-
-la domanda di ammissione è stata approvata prima del 19 marzo 2020, ma
-non è stato possibile rilasciare il permesso d’entrata, il visto o l’assicurazione del permesso in seguito alle misure previste dalla presente ordinanza;
-
-c.
-
-la domanda del datore di lavoro è stata depositata prima del 19 marzo 2020;
-oppure
-
-d.
-
-l’ammissione riguarda l’esercizio di un’attività lucrativa che:
-1. rientra nell’interesse pubblico predominante, in particolare nel settore
-dell’approvvigionamento economico del Paese,
-2. risponde a un’urgente necessità economica, o
-3. si svolge in un istituto di formazione o di formazione continua.
-
-Art. 6
-
-Ricongiungimento familiare
-
-Non è subordinata a considerazioni di protezione della salute pubblica l’ammissione:
-a.
-5
-6
-7
-8
-
-ai fini del ricongiungimento familiare secondo gli articoli 42–45 e 85 capoverso 7 LStrI8;
-RS 0.142.112.681
-RS 0.632.31
-RS 142.20
-RS 142.20
-
-3
-
-818.101.24
-
-Lotta contro le malattie
-
-b.
-
-ai fini della procedura preparatoria al matrimonio o della procedura preliminare alla registrazione dell’unione domestica;
-
-c.
-
-di conviventi di cittadini svizzeri o di stranieri titolari di un permesso di dimora o di domicilio.
-
-Art. 7
-
-Ammissione in vista di una formazione o di una formazione continua
-
-L’ammissione di stranieri che seguono una formazione o una formazione continua
-secondo l’articolo 27 LStrI9 non è subordinata a considerazioni di protezione della
-salute pubblica, a condizione che si tratti di una formazione o di una formazione
-continua di durata superiore a 90 giorni.
-Art. 8
-
-Provvedimenti sanitari di confine
-
-1 Sentiti il DFGP e il Dipartimento federale delle finanze (DFF), il DFI può imporre
-
-a persone che provengono da un Paese o una zona a rischio e vogliono entrare in
-Svizzera provvedimenti sanitari di confine secondo gli articoli 35 e 41 capoversi 2 e
-4 della legge del 28 settembre 201210 sulle epidemie (LEp).
-2 I provvedimenti sono elencati nell’allegato 2.
-
+Art. 5 a 76
+Art. 87
 Art. 9
 
 Disposizioni sul traffico transfrontaliero delle persone e delle merci
@@ -257,27 +139,64 @@ regioni a rischio o vietare del tutto il traffico in Svizzera di persone in prov
 da Paesi o regioni a rischio.
 3 Le restrizioni del traffico transfrontaliero delle persone sono elencate nell’allegato 3.
 
-Art. 10
+Art. 108
 
 Rilascio di visti
 
-Il rilascio di visti Schengen, di visti nazionali e di permessi d’entrata a persone
-provenienti da Paesi o regioni a rischio secondo l’allegato 1 è sospeso. Sono fatte
-salve le domande di persone che sono ammesse secondo gli articoli 5 capoverso 1
-lettere b–d oppure 6 o che adempiono le condizioni di cui all’articolo 4 capoverso 1
-lettera f o g.
+Agli stranieri provenienti da un Paese o da una regione a rischio che intendono
+entrare in Svizzera e non rientrano nel campo d’applicazione dell’ALC9 o
+dell’accordo AELS10 è rifiutata la concessione di un visto Schengen per un soggiorno esente da permesso di tre mesi al massimo senza attività lucrativa. Sono fatte
+salve le domande delle persone di cui all’articolo 4 capoverso 2.
+Art. 10a11
+
+Estensione dei termini
+
+1 Gli stranieri che a causa di provvedimenti legati al coronavirus sono stati impossi-
+
+bilitati ad agire tempestivamente secondo gli articoli 47 o 61 LStrI12 possono compiere l’atto omesso fino alla scadenza della durata di validità della presente ordinanza.
+2 Il compimento dell’atto omesso reintegra la situazione che sarebbe risultata dal
+
+compimento tempestivo dell’atto.
+
+6
+
+7
+
+8
 
 9
 10
+11
 
-4
+12
 
+Abrogati dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
+dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), con effetto dal
+6 lug. 2020 (RU 2020 2611).
+Abrogato dall’art. 6 n. 1 dell’O del 2 lug. 2020 sui provvedimenti per combattere il
+coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, con effetto dal
+6 lug. 2020 (RU 2020 2737).
+Nuovo testo giusta il n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
+dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal
+6 lug. 2020 (RU 2020 2611).
+RS 0.142.112.681
+RS 0.632.31
+Introdotto dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
+dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal
+6 lug. 2020 (RU 2020 2611).
 RS 142.20
-RS 818.101
 
-Ordinanza 3 COVID-19
+3
 
 818.101.24
+
+Lotta contro le malattie
+
+3 Se i termini per il rinnovo dei dati biometrici di cui all’articolo 59b o 102a LStrI
+
+per la concessione o la proroga di un permesso non hanno potuto essere rispettati a
+causa del coronavirus, i permessi possono essere concessi o rinnovati fino alla
+scadenza della durata di validità della presente ordinanza.
 
 Sezione 3: Approvvigionamento di materiale medico importante
 Art. 11
@@ -350,6 +269,12 @@ Obbligo di notifica
 1 I Cantoni sono tenuti a notificare su richiesta al SSC le scorte attuali di materiale
 
 medico importante delle loro strutture sanitarie.
+4
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
 2 I laboratori, nonché i fabbricanti e i distributori di dispositivi medico-diagnostici in
 
 vitro («test COVID-19») sono tenuti a notificare regolarmente al Laboratorio Spiez
@@ -358,12 +283,7 @@ le loro scorte attuali di questi test.
 
 SSC può richiedere alle aziende che stoccano materiale medico importante
 informazioni sulle loro scorte.
-5
-
-818.101.24
 Art. 14
-
-Lotta contro le malattie
 
 Acquisto di materiale medico importante
 
@@ -383,7 +303,7 @@ importante.
 5 Nell’acquisto di materiale medico importante, la Farmacia dell’esercito può assu-
 
 mere rischi calcolabili e derogare alle istruzioni vigenti e alla legge federale del 7
-ottobre 200511 sulle finanze della Confederazione per quanto riguarda i rischi,
+ottobre 200513 sulle finanze della Confederazione per quanto riguarda i rischi,
 concedendo per esempio acconti senza garanzie o copertura dei rischi valutari.
 6 La Farmacia dell’esercito gestisce, su incarico del Gruppo di lavoro interdipartimentale materiale medico, il materiale medico importante acquistato.
 
@@ -410,6 +330,17 @@ Fornitura e distribuzione di materiale medico importante
 1 La Confederazione o terzi da essa incaricati provvedono a fornire ai servizi di
 
 consegna centrali dei Cantoni il materiale medico importante acquistato secondo
+
+13
+
+RS 611.0
+
+5
+
+818.101.24
+
+Lotta contro le malattie
+
 l’articolo 14. In casi eccezionali, la Confederazione può, d’intesa con i Cantoni,
 fornire il materiale direttamente alle strutture e alle organizzazioni aventi diritto.
 2 Per il materiale che non è fornito direttamente ai beneficiari, i Cantoni designano
@@ -419,18 +350,7 @@ servizi di consegna cantonali e li notificano alle autorità federali competenti
 
 necessario, provvedono rapidamente all’ulteriore distribuzione sul proprio
 territorio del materiale medico importante fornito.
-
-11
-
-6
-
-RS 611.0
-
-Ordinanza 3 COVID-19
-
 Art. 17
-
-818.101.24
 
 Commercializzazione diretta da parte della Confederazione
 
@@ -477,6 +397,13 @@ Fabbricazione
 
 altrimenti, il Consiglio federale può, su proposta del Gruppo di lavoro interdipartimentale materiale medico, obbligare i fabbricanti a produrre materiale medico
 importante, a priorizzare la produzione di questo materiale o ad aumentarla.
+
+6
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
 2 La Confederazione può erogare contributi per le produzioni secondo il capoverso 1, se il fabbricante subisce uno svantaggio finanziario a causa del cambiamento di
 produzione o dell’annullamento di mandati privati.
 
@@ -487,13 +414,7 @@ Deroghe all’obbligo di omologazione dei medicamenti
 1 I medicamenti contenenti i principi attivi elencati nell’allegato 5 fabbricati per il
 
 trattamento dei pazienti affetti da COVID-19 possono, dopo che è stata presentata
-una domanda di omologazione per un medicamento contenente uno di questi princi7
-
-818.101.24
-
-Lotta contro le malattie
-
-pi attivi, essere immessi in commercio senza omologazione finché Swissmedic non
+una domanda di omologazione per un medicamento contenente uno di questi principi attivi, essere immessi in commercio senza omologazione finché Swissmedic non
 ha emanato una decisione in merito al rilascio dell’omologazione. Nel quadro
 dell’esame delle domande di omologazione, sulla base di un’analisi dei rischi e dei
 benefici Swissmedic può, per questi medicamenti, autorizzare deroghe alle vigenti
@@ -533,27 +454,22 @@ per un periodo limitato, l’immissione in commercio di un medicamento per suppl
 a una temporanea indisponibilità di un medicamento identico omologato in Svizzera,
 a condizione che in Svizzera non sia disponibile e omologato nessun medicamento
 sostanzialmente equivalente.
+
+7
+
+818.101.24
 Art. 23
+
+Lotta contro le malattie
 
 Deroghe per i dispositivi medici
 
 1 Swissmedic può, su richiesta, autorizzare l’immissione in commercio e la messa in
 
 esercizio di dispositivi medici non sottoposti a una procedura di valutazione della
-conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 200112 relativa ai
+conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 200114 relativa ai
 dispositivi medici (ODmed) se il loro impiego per prevenire e combattere il coronavirus in Svizzera è nell’interesse della salute pubblica oppure della sicurezza o della
 salute dei pazienti e se, tenendo conto dello scopo a cui sono destinati, ne sono
-
-12
-
-8
-
-RS 812.213
-
-Ordinanza 3 COVID-19
-
-818.101.24
-
 dimostrati in misura sufficiente l’adempimento delle esigenze fondamentali, nonché
 l’efficacia e la prestazione.
 2 Nel quadro della ponderazione dei rischi secondo il capoverso 1, Swissmedic tiene
@@ -588,10 +504,15 @@ Deroghe per i dispositivi di protezione individuale
 
 e immessi in commercio in Svizzera oppure importati e messi in commercio in
 Svizzera, è possibile derogare ai principi e alle procedure per la valutazione della
-conformità secondo l’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 201713 sui
+conformità secondo l’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 201715 sui
 DPI (ODPI) se il loro impiego per prevenire e combattere il coronavirus in Svizzera
 è nell’interesse della salute pubblica oppure della sicurezza o della salute dei pazienti.
 2 Sono ammesse deroghe secondo il capoverso 1 se è garantito un livello di sicurezza adeguato conformemente ai requisiti legali previsti dall’ODPI e se la fabbricazione avviene secondo:
+
+14
+15
+
+8
 
 a.
 
@@ -601,28 +522,23 @@ b.
 
 una norma menzionata nelle direttive dell’OMS; o
 
+RS 812.213
+RS 930.115
+
+Ordinanza 3 COVID-19
+
 c.
+
+818.101.24
 
 un’altra norma non europea o un’altra soluzione tecnica.
 
 3 Gli organi di controllo che, secondo l’articolo 3 dell’ordinanza del DEFR del
 
-18 giugno 201014 concernente l’esecuzione della sorveglianza del mercato secondo
+18 giugno 201016 concernente l’esecuzione della sorveglianza del mercato secondo
 la sezione 5 dell’ordinanza sulla sicurezza dei prodotti, sono responsabili dei DPI di
 cui all’allegato 4 numero 3 controllano e autorizzano soluzioni tecniche specifiche
 secondo il capoverso 2.
-
-13
-14
-
-RS 930.115
-RS 930.111.5
-
-9
-
-818.101.24
-
-Lotta contro le malattie
 
 Capitolo 3: Assistenza sanitaria
 Art. 25
@@ -649,7 +565,7 @@ limitare o sospendere gli esami e i trattamenti medici non urgenti.
 
 stazionario sia garantito l’approvvigionamento di medicamenti per i pazienti affetti
 da COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.
-Art. 2615
+Art. 2617
 
 Assunzione delle spese per le analisi di biologia molecolare e
 sierologiche
@@ -657,14 +573,29 @@ sierologiche
 1 La Confederazione assume le spese per le analisi di biologia molecolare e sierolo-
 
 giche per il SARS-CoV-2 effettuate in regime ambulatoriale su persone che soddisfano i criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del
-24 giugno 202016.
+24 giugno 202018.
 2 Per le analisi di biologia molecolare assume al massimo 169 franchi. Questo importo è ripartito come segue:
 
 a.
 
+16
+17
+18
+
 per il prelievo del campione compresi il colloquio medico-paziente, lo striscio nasofaringeo, il materiale di protezione e l’invio del risultato del test alla persona testata, al massimo 50 franchi;
 
+RS 930.111.5
+Nuovo testo giusta il n. I dell’O del 24 giu. 2020, in vigore dal 25 giu. 2020
+(RU 2020 2549).
+Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
+
+9
+
+818.101.24
 b.
+
+Lotta contro le malattie
 
 per l’analisi chimica di laboratorio al massimo 119 franchi ossia 95 franchi
 per l’analisi e 24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
@@ -674,24 +605,10 @@ per l’analisi e 24 franchi per il disbrigo dell’incarico, i costi generali e
 tito come segue:
 a.
 
-15
-16
-
-10
-
 per il prelievo del campione compresi il colloquio medico-paziente, il prelievo di sangue, il materiale di protezione e l’invio del risultato del test alla
 persona testata, al massimo 50 franchi;
 
-Nuovo testo giusta il n. I dell’O del 24 giu. 2020, in vigore dal 25 giu. 2020
-(RU 2020 2549).
-Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
-Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
-
-Ordinanza 3 COVID-19
-
 b.
-
-818.101.24
 
 per l’analisi chimica di laboratorio al massimo 63 franchi ossia 39 franchi
 per l’analisi e 24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
@@ -701,14 +618,14 @@ per l’analisi e 24 franchi per il disbrigo dell’incarico, i costi generali e
 seguenti fornitori di prestazioni:
 a.
 
-fornitori di prestazioni che soddisfano le condizioni d’autorizzazione secondo la legge federale del 18 marzo 199417 sull’assicurazione malattie
+fornitori di prestazioni che soddisfano le condizioni d’autorizzazione secondo la legge federale del 18 marzo 199419 sull’assicurazione malattie
 (LAMal); o
 
 b.
 
 centri di test gestiti dal Cantone o su suo incarico.
 
-5 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201418 sulla
+5 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201420 sulla
 
 vigilanza sull’assicurazione malattie (LVAMal) e l’assicurazione militare sono
 debitrici nei confronti dei fornitori di prestazioni secondo il capoverso 4 della rimunerazione della prestazione secondo il sistema del terzo pagante ai sensi
@@ -721,7 +638,7 @@ costi secondo l’articolo 64 LAMal.
 spese alle persone sottoposte al test nel quadro delle prestazioni di cui i capoversi 1–
 3. Devono inoltre far usufruire il debitore della rimunerazione degli sconti diretti o
 indiretti ai sensi dell’articolo 56 capoversi 3–4 LAMal.
-Art. 26a19
+Art. 26a21
 
 Procedura per la assunzione delle spese per le analisi
 
@@ -731,35 +648,33 @@ la fattura per le prestazioni di cui all’articolo 26 capoversi 1–3. La fattu
 2 I fornitori di prestazioni secondo l’articolo 26 capoverso 4 non possono fatturare le
 
 prestazioni di cui all’articolo 26 capoversi 1–3 applicando la posizione 3186.00
-dell’allegato 3 dell’ordinanza del 29 settembre 199520 sulle prestazioni.
+dell’allegato 3 dell’ordinanza del 29 settembre 199522 sulle prestazioni.
+
+19
+20
+21
+22
+
+10
+
+RS 832.10
+RS 832.12
+Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 25 giu. 2020 (RU 2020 2549).
+RS 832.112.31
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
 3 È responsabile l’assicuratore di cui all’articolo 26 capoverso 5 presso il quale la
 
-persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal21.
+persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal23.
 4 Gli assicuratori controllano le fatture e verificano se le prestazioni di cui all’arti-
 
 colo 26 capoversi 2–4 sono state conteggiate correttamente. Nell’elaborazione dei
 dati osservano gli articoli 84–84b LAMal.
 5 Comunicano all’UFSP il numero di analisi che hanno rimunerato ai fornitori di
 prestazioni secondo l’articolo 26 capoverso 4 e l’importo rimunerato all’inizio di
-
-17
-18
-19
-20
-21
-
-RS 832.10
-RS 832.12
-Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 25 giu. 2020 (RU 2020 2549).
-RS 832.112.31
-RS 832.10
-
-11
-
-818.101.24
-
-Lotta contro le malattie
-
 gennaio, aprile, luglio e ottobre, la prima volta all’inizio di ottobre del 2020. Gli
 uffici di revisione degli assicuratori e dell’istituzione comune effettuano controlli
 ogni anno e fanno rapporto all’UFSP.
@@ -791,7 +706,7 @@ Art. 28
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 202022 è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 202024 è abrogata.
 Art. 29
 
 Entrata in vigore e durata di validità
@@ -800,21 +715,37 @@ Entrata in vigore e durata di validità
 2 Fatto salvo il capoverso 3, si applica fino al 13 settembre 2020.
 3 L’articolo 27 si applica fino al 31 agosto 2020.
 
-22
+23
+24
 
-12
-
+RS 832.10
 [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
-1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213]
+1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
 
-Ordinanza 3 COVID-19
+11
 
 818.101.24
+
+Lotta contro le malattie
+
 Allegato 1
 (art. 3 cpv. 2, art. 10)
 
 Elenco dei Paesi e delle regioni a rischio
 Tutti gli Stati al di fuori dello spazio Schengen (traffico aereo)
+
+12
+
+Ordinanza 3 COVID-19
+
+818.101.24
+Allegato 225
+
+25
+
+Privo di oggetto a seguito dell’abrogazione dell’art. 8 (art. 6 n. 1 dell’O del 2 giu. 2020
+sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico
+internazionale viaggiatori; RU 2020 2737).
 
 13
 
@@ -822,26 +753,16 @@ Tutti gli Stati al di fuori dello spazio Schengen (traffico aereo)
 
 Lotta contro le malattie
 
-Allegato 2
-(art. 8 cpv. 2)
-
-Provvedimenti sanitari di confine
-
-14
-
-Ordinanza 3 COVID-19
-
-818.101.24
 Allegato 3
 (art. 9 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
 
-15
+14
 
 818.101.24
 
-Lotta contro le malattie
+Ordinanza 3 COVID-19
 
 Allegato 4
 (art. 11 cpv. 1, 19 cpv. 1, 21 cpv. 2, 24 cpv. 1 e 3)
@@ -878,11 +799,11 @@ elencati
 26. Meropenem
 27. Imipenem/Cilastatina
 28. Cefuroxima
-16
-
-Ordinanza 3 COVID-19
+15
 
 818.101.24
+
+Lotta contro le malattie
 
 29. Ceftriaxone
 30. Amikacina
@@ -913,12 +834,11 @@ Ordinanza 3 COVID-19
 9. Articoli d’igiene per la medicina intensiva (p. es. traverse assorbenti, pannolini
 per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaringeo)
 
-17
+16
+
+Ordinanza 3 COVID-19
 
 818.101.24
-
-Lotta contro le malattie
-
 Allegato 5
 (art. 21 cpv. 1 e 3, 22 cpv. 1)
 
@@ -928,4 +848,10 @@ Elenco dei principi attivi per il trattamento della COVID-19
 3. Remdesivir
 4. Tocilizumab somm. intravenosa in mg
 
+17
+
+818.101.24
+
 18
+
+Lotta contro le malattie
