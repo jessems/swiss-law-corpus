@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.2"
 title: "Arrêté fixant la liste des hôpitaux admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal))"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/62336/fr"
+version: "2020-07-06"
+source: "https://www.lexfind.ch/tolv/190952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11780"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ l'assurance obligatoire des soins (loi fédérale sur
 l'assurance-maladie (LAMal))
 
 Etat au
-er
-1 janvier 2016
+6 juillet 2020
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -54,23 +53,17 @@ Article premier Le présent arrêté fixe la liste des hôpitaux admis à pratiq
 Soins somatiques
 aigus
 
-Art. 2 1Les établissements suivants sont admis à fournir des prestations en
+Art. 25) 1Les établissements suivants sont admis à fournir des prestations en
 soins somatiques aigus:
-– Etablissement hospitalier multisite cantonal (EHM; Hôpital neuchâtelois
-(HNE)), à Neuchâtel;
-– Genolier Swiss Medical Network Neuchâtel SA (GSMN), à Neuchâtel;
+– Réseau hospitalier neuchâtelois (RHNe), à Neuchâtel;
+– Hôpital de la Providence (Neuchâtel) et Clinique Montbrillant (La Chaux-deFonds), Swiss Medical Network Hospitals SA (SMNH), à Fribourg;
 – Maison de naissance Tilia (TILIA), à Neuchâtel;
-o
-
-FO 2015 N 39
-1)
-RS 832.10
-2)
-RSN 800.1
-3)
-RSN 802.4
-4)
-RSN 802.130
+FO 2015 No 39
+1) RS 832.10
+2) RSN 800.1
+3) RSN 802.4
+4) RSN 802.130
+5) Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
 
 1
 
@@ -78,18 +71,17 @@ RSN 802.130
 – Hôpital du Jura (HJU), à Delémont;
 – Centre hospitalier universitaire vaudois (CHUV), Lausanne;
 – Hôpitaux universitaires de Genève (HUG), Genève;
-– Hôpital de l'Ile (INSEL), Berne.
-2
-
+– Hôpital de l'Ile (INSEL), Inselgruppe AG, à Berne.
 L’étendue des mandats de prestations est définie dans l’annexe 1.
+
+2
 
 Soins de
 réadaptation
 
-Art. 3 1Les établissements suivants sont admis à fournir des prestations en
+Art. 36) 1Les établissements suivants sont admis à fournir des prestations en
 soins de réadaptation:
-– Etablissement hospitalier multisite cantonal (EHM; Hôpital neuchâtelois
-(HNE)), à Neuchâtel;
+– Réseau hospitalier neuchâtelois (RHNe), à Neuchâtel;
 – Hôpital du Jura (HJU), à Porrentruy;
 – Clinique Le Noirmont, au Noirmont;
 – Hôpital du Valais (HVS), à Sion;
@@ -97,28 +89,26 @@ soins de réadaptation:
 – Klinik Bethesda (BET), à Tschugg;
 – Centre suisse de paraplégiques (CSP), à Nottwil;
 – REHAB Basel (REHAB), à Bâle.
-2
-
 L’étendue des mandats de prestations est définie dans l’annexe 2.
+
+2
 
 Soins
 psychiatriques
 
-Art. 4 1Les établissements suivants sont admis à fournir des prestations en
+Art. 47) 1Les établissements suivants sont admis à fournir des prestations en
 soins psychiatriques:
-– Etablissement hospitalier multisite cantonal (EHM; Hôpital neuchâtelois
-(HNE)), à Neuchâtel;
+– Réseau hospitalier neuchâtelois (RHNe), à Neuchâtel;
 – Centre neuchâtelois de psychiatrie (CNP), à Boudry.
-2
-
 L’étendue des mandats de prestations est définie dans l’annexe 3.
+
+2
 
 Soins palliatifs
 
-Art. 5 1L'établissement suivant est admis à fournir des prestations en soins
+Art. 58) 1L'établissement suivant est admis à fournir des prestations en soins
 palliatifs:
-– Etablissement hospitalier multisite cantonal (EHM; Hôpital neuchâtelois
-(HNE)), à Neuchâtel.
+– Réseau hospitalier neuchâtelois (RHNe), à Neuchâtel.
 
 Exécution
 
@@ -129,20 +119,28 @@ Recours
 
 Art. 7 1Le recours contre le présent arrêté est ouvert devant le Tribunal
 administratif fédéral au sens de l'article 53 LAMal.
-2
-
 Il est dépourvu d’effet suspensif.
+
+2
 
 Abrogation
 
 Art. 8 L'arrêté fixant la liste des hôpitaux neuchâtelois admis à pratiquer à
 charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-
 
+6)
+7)
+8)
+
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+
 2
 
 821.121.2
-maladie (LAMal)), du 21 décembre 20115) et l'arrêté fixant la liste des hôpitaux
-sis en dehors du canton de Neuchâtel, du 21 décembre 20116), sont abrogés.
+maladie (LAMal)), du 21 décembre 20119) et l'arrêté fixant la liste des hôpitaux
+sis en dehors du canton de Neuchâtel, du 21 décembre 201110), sont abrogés.
 Entrée en vigueur
 
 Art. 9 Le présent arrêté entre en vigueur le 1er janvier 2016.
@@ -152,8 +150,8 @@ Publication
 Art. 11 Le présent arrêté est publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-5)
-6)
+9)
+10)
 
 FO 2011 N° 51
 FO 2011 N° 51 et FO 2012 N° 2
@@ -209,64 +207,7 @@ HNO1.3.1
 Neurochirurgie
 
 Neurologie
-
-4
-
-INSEL
-
-HUG
-
-CHUV
-
-Désignations
-
-TILIA
-
-Sigle
-
-HJU
-
-Domaine de prestations
-
-HNE
-
-Groupes de prestations
-
-GSMN-NE
-
-Annexe 1
-Liste hospitalière pour les soins somatiques aigus, valable dès le 1er janvier 2016
-
- 
-
-
-
- 
-  
-  
-
-
-1
-
-
-1
-
-
-1
-
-
-
-1
-
-
-1
-
-
-  
-1
-
-
-  
+11)
 
 HNO1.3.2
 HNO2
@@ -288,21 +229,59 @@ NEU1
 
 Neurologie
 
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+
+4
+
+INSEL
+
+HUG
+
+CHUV
+
+Désignations
+
+TILIA
+
+Sigle
+
+HJU
+
+Domaine de prestations
+
+SMNH
+
+Groupes de prestations
+
+RHNe
+
+Annexe 1
+Liste hospitalière pour les soins somatiques aigus, valable dès le 1er janvier 201611)
+
+ 
+
 
 
-NEU2
+ 
+  
+  
+
 
-Tumeur maligne secondaire du système nerveux
+1
+1
+
+1
+
+1
+1
+  
+1
+  
+1
+1
 
 *
-
-1
-
 
-1
-
-
-*
 
   
   
@@ -311,14 +290,12 @@ Tumeur maligne secondaire du système nerveux
 
  
 
-
-
-
-
-
-
 821.121.2
-  
+*
+
+NEU2
+
+Tumeur maligne secondaire du système nerveux
 
 NEU2.1
 NEU3
@@ -374,6 +351,11 @@ VIS1.3
 VIS1.4
 VIS1.4.1
 VIS1.5
+HAE1
+
+
+
+HAE2
 
 Chirurgie viscérale
 Interventions majeures sur le pancréas (CIMHS)
@@ -382,15 +364,6 @@ Chirurgie de l'œsophage (CIMHS)
 Chirurgie bariatrique
 Chirurgie bariatrique spécialisée (CIMHS)
 Interventions sur le bas rectum (CIMHS)
-
-
-
-HAE1
-
-
-
-HAE2
-
 Lymphomes agressifs et leucémies aiguës
 Lymphomes très agressifs et leucémies aiguës avec
 chimiothéraphie curative
@@ -412,40 +385,8 @@ Hématologie
 
 HAE1.1
 
-
-
-1
-
- 
--
-
-1
-
--
-
-* 
-1
-* 
-1
-* 
-1
-* 
-* 
-1
-* 
-
-
-
--
-
-
-
-  
-
-
-
-
-
+HAE5
+Vaisseaux
 
 GEF1
 
@@ -453,16 +394,39 @@ Transplantation allogénique de cellules souches
 hématopoïétiques (CIMHS)
 Chirurgie vasculaire périphérique (artérielle)
 
+
+
+
+  
+
+
+
 
 
-ANG1
-
-Interventions sur les vaisseaux périphériques (artérielles)
-
 
 
-HAE5
-Vaisseaux
+*1
+*1
+*1
+*1
+
+ 
+-
+
+*1
+*1
+
+-
+
+-
+
+
+
+
+  
+
+
+
 
 
 
@@ -470,9 +434,22 @@ Vaisseaux
 
 
 
+
+
 5
 
 821.121.2
+ANG1
+
+Interventions sur les vaisseaux périphériques (artérielles)
+
+
+
+GEF2
+ANG2
+GEF3
+ANG3
+
 Chirurgie des vaisseaux intra-abdominaux
 Interventions sur les vaisseaux intra-abdominaux
 Chirurgie carotidienne
@@ -521,10 +498,6 @@ Chirurgie cardiaque et chirurgie vasculaire avec machine cœurpoumons (sans chir
 
 
 
-GEF2
-ANG2
-GEF3
-ANG3
 GEF4
 ANG4
 
@@ -577,42 +550,27 @@ URO1
 
 Urologie sans titre de formation approfondie ‘Urologie opératoire'
 
-
+1
 
 URO1.1
 
 Urologie avec titre de formation approfondie ‘Urologie opératoire'
 
-
+1
 
 URO1.1.1
 
 Prostatectomie radicale
 
-
+1
 
 URO1.1.2
 
 Cystectomie radicale
-Chirurgie complexe des reins (néphrectomie pour tumeur et
-résection partielle du rein)
 
-* 
-
-URO1.1.3
+*1
 
 6
-
-1
-
-1
-1
-
-1
-
-1
-
-
 
 
 
@@ -630,17 +588,15 @@ URO1.1.3
   
 
 821.121.2
+1
 
-Pneumologie
+URO1.1.4
+URO1.1.5
 
-Chirurgie thoracique
-
+Chirurgie complexe des reins (néphrectomie pour tumeur et
+résection partielle du rein)
 Surrénalectomie isolée
 Plastie reconstructive de la jonction pyélo-urétérale
-
-
-1
-
 
 URO1.1.6
 URO1.1.7
@@ -658,11 +614,9 @@ Pneumologie
 Pneumologie avec assistance ventilatoire spéciale
 Evaluation avant ou status après transplantation
 
-
-1
-
-1
-
+1
+1
+1
 
 
 
@@ -706,8 +660,6 @@ BEW6
 BEW7
 BEW8
 BEW8.1
-BEW9
-BEW10
 
 Chirurgie de l'appareil locomoteur
 Orthopédie
@@ -718,8 +670,12 @@ Reconstruction de membres supérieurs
 Reconstruction de membres inférieurs
 Chirurgie de la colonne vertébrale
 Chirurgie spécialisée de la colonne vertébrale
-Tumeurs osseuses
-Chirurgie du plexus
+
+URO1.1.3
+
+Pneumologie
+
+Chirurgie thoracique
 
 THO1
 THO1.1
@@ -728,12 +684,8 @@ Transplantations
 
 Orthopédie
 
-1
-
-URO1.1.4
-URO1.1.5
-
-1
+1
+1
 
 *
   
@@ -755,44 +707,35 @@ URO1.1.5
 
  
  
-1
-
-1
-
-  * 
-1
-1
-  * 
-1
-1
-  * 
-1
-1
-  * 
-1
-1
-  * 
-1
-1
-  * 
-1
-1
-  * 
-1
-1
-  * 
-  
-  
+1 *1
+1 *1
+1 *1
+1 *1
+1 *1
+1 *1
+1 *1
+1 *1
   
 
 7
 
 821.121.2
-BEW11
+
 Rhumatologie
 Gynécologie
 
 Obstétrique
+
+Tumeurs osseuses
+Chirurgie du plexus
+Réimplantations
+
+RHE1
+RHE2
+GYN1
+GYN1.1
+GYN1.2
+GYN1.3
 
 Rhumatologie
 Rhumatologie interdisciplinaire
@@ -801,29 +744,24 @@ Néoplasmes malins de la vulve et du vagin
 Néoplasmes malins du col de l’utérus
 Néoplasmes malins du corps utérin
 
-
-1
-
-1
-
-1
-
-1
-
-1
-
+1
+1
+1
+1
+1
+1
 
 GYN1.4
 
 Néoplasmes malins de l’ovaire
 
-
+1
 
 GYN2
 
 Néoplasmes malins de la glande mammaire
 
-
+1
 
 PLC1
 GEBH
@@ -833,15 +771,12 @@ Maisons de naissance (à partir de la 37e sem.)
 Soins de base en obstétrique (à partir de la 34e semaine et >=
 2000g)
 
-Traumatismes graves
+GEB1
 
-Domaines pluridisciplinaires
+Nouveau-nés
 
 8
 
-1
-
-
 *
 
 
@@ -887,41 +822,26 @@ UNF1.1
 
 Chirurgie d’urgence spécialisée (traumatismes cranio-cérébraux)
 
-UNF2
-
-Brûlures étendues (CIMHS)
-
-KINM
-
-Pédiatrie
-
 NEO1.1.1.1
-(Radio-)oncologie
 
-1
+Traumatismes graves
+
+
 
 GEB1.1
 
 NEO1.1.1
 
+(Radio-)oncologie
+
+  
+  
+ 
 
 
-1
-
-RHE1
-RHE2
-GYN1
-GYN1.1
-GYN1.2
-GYN1.3
-
-GEB1
-
-Nouveau-nés
-
- 
-
-Réimplantations
+BEW9
+BEW10
+BEW11
 
 
 
@@ -944,21 +864,23 @@ Réimplantations
 
   
 
-
-
-
-
-
-
-
-
 821.121.2
+
+Domaines pluridisciplinaires
+
+UNF2
+
+Brûlures étendues (CIMHS)
+
+KINM
 KINB
 KINC
 
+Pédiatrie
 Chirurgie pédiatrique de base
 Chirurgie pédiatrique
 
+
 
 
 GER
@@ -968,12 +890,17 @@ Centre de compétence en gériatrie aiguë
 
 
 
+
+
+
+
+
+
   
 
 
 * mandat attribué sous conditions
-1
-mandat attribué avec une limitation des volumes d'activité
+1 mandat attribué avec une limitation des volumes d'activité
 
 9
 
@@ -986,32 +913,39 @@ Réadaptation musculo-squelettique
 
 Réadaptation neurologique
 
-* mandat attribué sous conditions
-
-10
-
 CSP
 
 REHAB
 
 BET
+
 
-CRR
+
+
+
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+
+10
 
 HJU
+
+
+
+* mandat attribué sous conditions
+
+12)
+
 
 
 *
-
-
-
-
 
 Réadaptation paraplégique et tétraplégique
 Réadaptation générale et polyvalente
 gériatrique
 
+CRR
 
+
 
 
 Réadaptation cardiovasculaire
@@ -1023,12 +957,10 @@ HVS
 
 Groupes de prestation
 
-HNE
+RHNe
 
 Liste hospitalière pour les soins de réadaptation et les soins palliatifs,
-valable dès le 1er janvier 2016
-
-
+valable dès le 1er janvier 201612)
 
 
 
@@ -1038,13 +970,13 @@ valable dès le 1er janvier 2016
 821.121.2
 Annexe 3
 Liste hospitalière pour les soins psychiatriques, valable dès le 1er janvier
-2016
+201613)
 
 Groupes de prestation
 
 Pédopsychiatrie
 
-HNE
+RHNe
 
 CNP
 
@@ -1063,5 +995,9 @@ Psychiatrie de l'âge avancé
 *
 
 * mandat attribué sous conditions
+
+13)
+
+Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
 
 11
