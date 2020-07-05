@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.04"
 title: "Règlement d'organisation du Département des finances et de la santé"
 lang: "fr"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/54819/fr"
+version: "2020-07-06"
+source: "https://www.lexfind.ch/tolv/190925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'organisation du Département des finances et de la santé
 (RO-DFS)
 
 Etat au
-er
-1 avril 2018
+6 juillet 2020
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -46,11 +45,11 @@ humanitaire et de coopération au développement, ainsi que de responsabilité
 de l'Etat et la coordination de la politique foncière.
 Organisation
 
-Art. 2
-
-1
+Art. 24)
 
 Le département dispose d’un secrétariat général.
+
+1
 
 2
 
@@ -68,26 +67,23 @@ Il est chargé des relations avec les entités suivantes:
 
 a) Banque cantonale neuchâteloise (BCN);
 b) Caisse cantonale d'assurance populaire (CCAP);
-c) Etablissement hospitalier multisite cantonal (EHM);
+c) Réseau hospitalier neuchâtelois (RHNe);
 d) Centre neuchâtelois de psychiatrie (CNP);
 e) NOMAD – Neuchâtel organise le maintien à domicile (NOMAD).
-4
 
-Il est chargé des relations avec le Contrôle cantonal des finances.
-o
-
-FO 2013 N 46
-1)
-RSN 152.100
-2)
-RSN 152.100.0
-3)
-er
-Teneur selon A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1 avril 2018
+FO 2013 No 46
+1) RSN 152.100
+2) RSN 152.100.0
+3) Teneur selon A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1 er avril 2018
+4) Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
 
 1
 
 152.100.04
+4
+
+Il est chargé des relations avec le Contrôle cantonal des finances.
+
 Rencontre des
 services
 
@@ -111,7 +107,7 @@ autres entités administratives sont fixées par le présent règlement.
 Section 2: Secrétariat général
 Tâches
 
-Art. 54) 1Le secrétariat général du département est chargé des tâches de
+Art. 55) 1Le secrétariat général du département est chargé des tâches de
 coordination, de planification, de conseil et d'information.
 2
 
@@ -155,26 +151,21 @@ coordination de la
 cellule foncière et
 immobilière
 
-Art. 6a5) 1La/le responsable de la coordination de la cellule foncière et
+Art. 6a6) 1La/le responsable de la coordination de la cellule foncière et
 immobilière assume l’organisation et la conduite des travaux en matière
 foncière et immobilière.
-
-4)
 5)
+6)
 
 2
 
-er
-
-Teneur selon A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1 avril 2018
-er
-Introduit par A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1 avril 2018
+Teneur selon A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1 er avril 2018
+Introduit par A du 21 mars 2018 (FO 2018 N° 12) avec effet au 1er avril 2018
 
 152.100.04
-2
-
 Le Conseil d’Etat règle par voie d’arrêté les attributions, l’organisation et la
 gouvernance de la cellule foncière et immobilière.
+2
 
 Section 3: Services
 Service financier
