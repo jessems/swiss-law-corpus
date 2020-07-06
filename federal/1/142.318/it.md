@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Ordinanza del 1° aprile 2020 sui provvedimenti nel settore dell'asilo in relazione al coronavirus (Ordinanza COVID-19 asilo)"
 lang: "it"
-version: "2020-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200406-it-pdf-a.pdf"
+version: "2020-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200707/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200707-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ al coronavirus
 142.318
 
 (Ordinanza COVID-19 asilo)
-del 1° aprile 2020 (Stato 6 aprile 2020)
+del 1° aprile 2020 (Stato 7 luglio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -98,7 +98,9 @@ zioni nel medesimo locale dev’essere limitato in modo da rispettare le pertine
 prescrizioni dell’Ufficio federale della sanità pubblica (UFSP).
 2 Il richiedente l’asilo e la persona della SEM incaricata dell’interrogazione sono
 
-presenti nel medesimo locale.
+presenti nel medesimo locale. Se necessario per motivi sanitari in relazione al coronavirus, il richiedente l’asilo e la persona incaricata dell’interrogazione possono
+eccezionalmente essere presenti in locali separati della SEM e l’interrogazione può
+svolgersi mediante ausili tecnici.3
 3 Le altre persone coinvolte nell’interrogazione possono rimanere in un altro locale
 
 della SEM e parteciparvi utilizzando ausili tecnici.
@@ -106,7 +108,7 @@ Art. 5
 
 Partecipazione di altre persone
 
-Le persone di cui all’articolo 29 capoverso 2 LAsi3 possono partecipare a un’interrogazione nel medesimo locale a condizione che le prescrizioni dell’UFSP continuino a essere rispettate. È applicabile l’articolo 4 capoverso 3.
+Le persone di cui all’articolo 29 capoverso 2 LAsi4 possono partecipare a un’interrogazione nel medesimo locale a condizione che le prescrizioni dell’UFSP continuino a essere rispettate. È applicabile l’articolo 4 capoverso 3.
 Art. 6
 
 Partecipazione del rappresentante legale, di persone con procura e di
@@ -116,21 +118,23 @@ rappresentanti delle istituzioni di soccorso
 
 to nonché nella procedura ampliata non può partecipare a un’interrogazione in
 ragione della situazione vigente in una determinata regione a causa del coronavirus,
-l’interrogazione è svolta dalla SEM ed esplica i suoi effetti giuridici anche senza la
-presenza del rappresentante.
-
 3
+4
 
 2
 
+Nuovo testo giusta il n. I dell’O del 12 giu. 2020, in vigore dal 7 lug. 2020
+(RU 2020 2575).
 RS 142.31
 
 Ordinanza COVID-19 asilo
 
 142.318
 
+l’interrogazione è svolta dalla SEM ed esplica i suoi effetti giuridici anche senza la
+presenza del rappresentante.
 2 Lo stesso vale per la presenza di rappresentanti di istituzioni di soccorso ai sensi
-dell’articolo 30 LAsi nella versione del 26 giugno 19984 e della persona con procura
+dell’articolo 30 LAsi nella versione del 26 giugno 19985 e della persona con procura
 designata dal richiedente stesso.
 
 Sezione 4:
@@ -142,13 +146,13 @@ Notificazione e recapito nei centri della Confederazione
 
 Se, nel caso di richiedenti l’asilo a cui è stato assegnato un rappresentante legale, le
 decisioni e le comunicazioni non possono essere rispettivamente notificate e recapitate al fornitore di prestazioni incaricato della rappresentanza legale conformemente
-all’articolo 12a capoverso 2 LAsi5 in ragione della situazione connessa al coronavirus, esse sono rispettivamente notificate e recapitate al richiedente l’asilo. La SEM
+all’articolo 12a capoverso 2 LAsi6 in ragione della situazione connessa al coronavirus, esse sono rispettivamente notificate e recapitate al richiedente l’asilo. La SEM
 informa il rappresentante legale designato in merito alla notifica o alla comunicazione il giorno stesso.
 Art. 8
 
 Termini procedurali di prima istanza
 
-I termini procedurali di prima istanza di cui all’articolo 37 LAsi6 possono essere
+I termini procedurali di prima istanza di cui all’articolo 37 LAsi7 possono essere
 superati in modo adeguato se necessario in ragione della situazione connessa al
 coronavirus.
 
@@ -159,21 +163,19 @@ Termini di partenza
 
 1 Il termine di partenza nella procedura celere è compreso tra sette e 30 giorni.
 2 L’esecutività dell’allontanamento e la durata del termine di partenza delle persone
-allontanate in virtù degli Accordi di associazione alla normativa di Dublino7 sono
-rette dall’articolo 45 capoverso 3 LAsi8. Il termine di partenza può essere prorogato
+allontanate in virtù degli Accordi di associazione alla normativa di Dublino8 sono
+rette dall’articolo 45 capoverso 3 LAsi9. Il termine di partenza può essere prorogato
 fino a 30 giorni. Sono fatte salve le disposizioni degli Accordi di associazione alla
 normativa di Dublino.
 3 Oltre alle circostanze particolari menzionate nell’articolo 45 capoverso 2bis LAsi,
 
 occorre impartire un termine di partenza più lungo o prorogare il termine di partenza
-inizialmente impartito se la situazione straordinaria connessa al coronavirus lo esige.
-Questa proroga è applicabile anche nei casi di cui al capoverso 2.
 
-4
 5
 6
 7
 8
+9
 
 RU 1999 2262
 RS 142.31
@@ -187,9 +189,12 @@ RS 142.31
 
 Migrazione
 
+inizialmente impartito se la situazione straordinaria connessa al coronavirus lo esige.
+Questa proroga è applicabile anche nei casi di cui al capoverso 2.
+
 Sezione 6: Termini di ricorso nella procedura celere
 Art. 10
-Nella procedura celere, il ricorso contro una decisione secondo l’articolo 31a capoverso 4 LAsi9 deve essere interposto entro 30 giorni o, se si tratta di una decisione
+Nella procedura celere, il ricorso contro una decisione secondo l’articolo 31a capoverso 4 LAsi10 deve essere interposto entro 30 giorni o, se si tratta di una decisione
 incidentale, entro dieci giorni dalla notificazione della decisione.
 
 Sezione 7: Disposizione transitoria
@@ -212,9 +217,12 @@ ore 00.00.
 2 Gli articoli 4–6 entrano in vigore il 6 aprile 2020 alle ore 00.00.
 3 La presente ordinanza si applica, fatto salvo il capoverso 4, sino al 6 luglio 2020.
 4 Gli articoli 2 e 3 si applicano sino al 6 agosto 2020.
+5 La durata di validità di cui ai capoversi 3 e 4 è prorogata fino al 1° ottobre 2020.11
 
-9
+10
+11
 
 4
 
 RS 142.31
+Introdotto dal n. I dell’O del 12 giu. 2020, in vigore dal 7 lug. 2020 (RU 2020 2575).
