@@ -4,15 +4,15 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordonnance du 28 mars 2018 instituant des mesures à l'encontre du Venezuela"
 lang: "fr"
-version: "2019-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20191122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20191122-fr-pdf-a.pdf"
+version: "2020-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200707-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.178.5
 Ordonnance
 instituant des mesures à l’encontre du Venezuela
-du 28 mars 2018 (Etat le 22 novembre 2019)
+du 28 mars 2018 (Etat le 7 juillet 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -148,6 +148,7 @@ Interdictions concernant les biens d’équipement militaires et
 les biens utilisés à des fins de répression interne
 
 1 La vente, la fourniture, l’exportation et le transit de biens d’équipement militaires
+
 de toute sorte, y compris les armes et les munitions, les véhicules et les équipements
 militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de
 rechange, à destination du Venezuela ou destinés à un usage au Venezuela sont
@@ -284,7 +285,10 @@ Dispositions pénales
 1 Quiconque viole les dispositions des art. 2 à 6 est puni conformément à l’art. 9
 
 LEmb.
-2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
+2 Quiconque
+
+viole les dispositions de l’art. 8 est puni conformément à l’art. 10
+
 LEmb.
 3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
@@ -330,7 +334,7 @@ par les sanctions financières
 6
 
 La présente annexe n’est publiée ni au RO, ni au RS (RO 2018 2571 4005, 2019 2473
-3117 3695).
+3117 3695, 2020 2833).
 Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
 économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
