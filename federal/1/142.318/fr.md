@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Ordonnance du 1<sup>er</sup> avril 2020 sur les mesures prises dans le domaine de l'asile en raison du coronavirus (Ordonnance COVID-19 asile)"
 lang: "fr"
-version: "2020-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200406-fr-pdf-a.pdf"
+version: "2020-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200707-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les mesures prises dans le domaine de l’asile en raison
 du coronavirus
 (Ordonnance COVID-19 asile)
-du 1er avril 2020 (Etat le 6 avril 2020)
+du 1er avril 2020 (Etat le 7 juillet 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -97,7 +97,9 @@ Principe
 de la procédure d’asile est limité de sorte à respecter les instructions de l’Office
 fédéral de la santé publique (OFSP).
 2 Le requérant d’asile et le chargé d’audition du SEM se tiennent dans la même
-pièce.
+pièce. Si des raisons de santé liées au coronavirus l’exigent, il est également possible
+d’organiser l’audition, à titre exceptionnel, de telle manière que le requérant d’asile
+et le chargé d’audition se tiennent au SEM dans des pièces distinctes et que l’audition se déroule à l’aide de moyens techniques appropriés.3
 3 Les autres personnes qui participent à l’audition peuvent se tenir dans une autre
 
 pièce du SEM et interagir avec le requérant d’asile et le chargé d’audition du SEM à
@@ -106,7 +108,7 @@ Art. 5
 
 Participation d’autres personnes
 
-Les personnes visées à l’art. 29, al. 2, LAsi3 peuvent se tenir dans une même pièce
+Les personnes visées à l’art. 29, al. 2, LAsi4 peuvent se tenir dans une même pièce
 pour y participer à une audition, pour autant que leur présence soit compatible avec
 les instructions de l’OFSP. L’art. 4, al. 3, est applicable.
 Art. 6
@@ -120,22 +122,23 @@ la Confédération ou à l’aéroport ou le représentant juridique dans la pro
 étendue ne peuvent pas participer à une audition en raison des circonstances liées au
 coronavirus, le SEM mène l’audition et celle-ci produit ses effets juridiques même
 en leur absence.
-2 La même règle s’applique à la participation des représentants des œuvres d’en-
-
-traide prévus à l’art. 30 LAsi dans sa version du 26 juin 19984 et de tout mandataire
-désigné par le requérant d’asile lui-même.
-
 3
 4
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 7 juil. 2020
+(RO 2020 2575).
 RS 142.31
-RO 1999 2262
 
 Ordonnance COVID-19 asile
 
 142.318
+
+2 La même règle s’applique à la participation des représentants des œuvres d’en-
+
+traide prévus à l’art. 30 LAsi dans sa version du 26 juin 19985 et de tout mandataire
+désigné par le requérant d’asile lui-même.
 
 Section 4
 
@@ -148,13 +151,13 @@ Notification et communication dans les centres de la Confédération
 
 Si les circonstances liées au coronavirus empêchent de notifier une décision ou de
 remettre une communication au prestataire chargé de fournir la représentation juridique en faveur d’un requérant d’asile pour lequel un représentant juridique a été
-désigné conformément à l’art. 12a, al. 2, LAsi5, la décision est notifiée ou la communication est remise au requérant d’asile. Le SEM fait part de la notification ou de
+désigné conformément à l’art. 12a, al. 2, LAsi6, la décision est notifiée ou la communication est remise au requérant d’asile. Le SEM fait part de la notification ou de
 la communication le jour même au représentant juridique désigné.
 Art. 8
 
 Délais concernant la procédure de première instance
 
-Les délais prévus à l’art. 37 LAsi6 concernant la procédure en première instance
+Les délais prévus à l’art. 37 LAsi7 concernant la procédure en première instance
 peuvent si nécessaire être dépassés, dans une mesure raisonnable, en raison des
 circonstances liées au coronavirus.
 
@@ -171,8 +174,8 @@ Délais de départ
 dure accélérée.
 2 La force exécutoire du renvoi et la durée du délai de départ des personnes à ren-
 
-voyer en vertu des accords d’association à Dublin7 sont définies à l’art. 45, al. 3,
-LAsi8. Le délai de départ peut être porté à 30 jours au plus. Les dispositions des
+voyer en vertu des accords d’association à Dublin8 sont définies à l’art. 45, al. 3,
+LAsi9. Le délai de départ peut être porté à 30 jours au plus. Les dispositions des
 accords d’association à Dublin sont réservées.
 3 Outre les circonstances particulières mentionnées à l’art. 45, al. 2bis, LAsi, un délai
 de départ plus long est fixé, ou le délai de départ est prolongé, si la situation extraordinaire liée au coronavirus l’exige. La prolongation de délai est également de rigueur
@@ -182,7 +185,9 @@ dans les cas visés à l’al. 2.
 6
 7
 8
+9
 
+RO 1999 2262
 RS 142.31
 RS 142.31
 Ces accords sont énumérés à l’annexe 1 LAsi (RS 142.31).
@@ -201,7 +206,7 @@ Délais de recours dans la procédure accélérée
 Art. 10
 Dans la procédure accélérée, le délai de recours, qui commence à courir dès la
 notification de la décision, est de 30 jours pour les décisions prises en vertu de
-l’art. 31a, al. 4, LAsi9, et de 10 jours pour les décisions incidentes.
+l’art. 31a, al. 4, LAsi10, et de 10 jours pour les décisions incidentes.
 
 Section 7
 
@@ -223,18 +228,22 @@ Section 8
 Entrée en vigueur et durée de validité
 
 Art. 12
-1 La présente ordonnance entre en vigueur le 2 avril 2020 à 0 h 0010, sous réserve de
+1 La présente ordonnance entre en vigueur le 2 avril 2020 à 0 h 00, sous réserve de
 
 l’al. 2.
 2 Les art. 4 à 6 entrent en vigueur le 6 avril 2020 à 0 h 00.
 3 La présente ordonnance a effet jusqu’au 6 juillet 2020, sous réserve de l’al. 4.
 4 Les art. 2 et 3 ont effet jusqu’au 6 août 2020.
+5 La
 
-9
+durée de validité prévue aux al. 3 et 4 est prolongée jusqu’au 1er octobre
+2020.11
+
 10
+11
 
 4
 
 RS 142.31
-Publication urgente du 1er avril 2020 au sens de l’art. 7, al. 3, de la loi du 18 juin 2004
-sur les publications officielles (RS 170.512)
+Introduit par le ch. I de l’O du 12 juin 2020, en vigueur depuis le 7 juil. 2020
+(RO 2020 2575).
