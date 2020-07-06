@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordinanza del 28 marzo 2018 che istituisce provvedimenti nei confronti del Venezuela"
 lang: "it"
-version: "2019-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20191122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20191122-it-pdf-a.pdf"
+version: "2020-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200707/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200707-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del Venezuela
 
 946.231.178.5
 
-del 28 marzo 2018 (Stato 22 novembre 2019)
+del 28 marzo 2018 (Stato 7 luglio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -86,9 +86,9 @@ fisiche, imprese e organizzazioni di cui alle lettere a o b.
 stanno al blocco degli averi, oppure mettere a loro disposizione, direttamente o
 indirettamente, averi o risorse economiche.
 3 La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare
-
 prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la
 liberazione delle risorse economiche bloccate per:
+
 a.
 
 prevenire casi di rigore;
@@ -157,15 +157,14 @@ Provvedimenti nei confronti del Venezuela. O
 946.231.178.5
 
 3 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
-
 servizi di mediazione, la consulenza tecnica e la manutenzione, la concessione di
 mezzi finanziari, nonché la messa a disposizione e l’intermediazione assicurativa e
 riassicurativa in relazione con l’acquisto, la vendita, l’acquisizione, la fornitura,
 l’importazione, l’esportazione, il transito, la fabbricazione o l’impiego di beni di cui
 ai capoversi 1 e 2.
 4 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe ai
-
 divieti di cui ai capoversi 1–3 per:
+
 a.
 
 la vendita, la fornitura o l’esportazione di equipaggiamenti militari non letali
@@ -202,7 +201,6 @@ fine di ispezione
 apparecchiature, tecnologie o software di cui all’allegato 3 e destinati a operare
 controlli o intercettazioni sulle comunicazioni via Internet o telefoniche, a destinazione del Venezuela o per un uso in Venezuela.
 2 È vietato fornire aiuto tecnico o servizi di intermediazione nonché mezzi finanziari
-
 concernenti la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di beni di cui al capoverso 1.
 3 È vietato fornire qualsiasi tipo di servizio di controllo o intercettazione di teleco-
 
@@ -216,9 +214,9 @@ a qualsiasi persona o entità che agisce per loro conto.
 Commercio con l’estero
 
 4 La SECO autorizza deroghe ai divieti di cui ai capoversi 1–3 procedendo secondo
-
 l’articolo 27 dell’ordinanza del 3 giugno 20162 sul controllo dei beni a duplice
 impiego (OBDI), purché i beni e i servizi interessati non siano utilizzati per il controllo o l’intercettazione di Internet e del traffico telefonico.
+
 Art. 6
 
 Divieto di soddisfare determinati crediti
@@ -246,14 +244,13 @@ Controllo ed esecuzione
 SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui
 all’articolo 3.
 
-3 Il
+3 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
-controllo al confine è di competenza dell’Amministrazione federale delle
-dogane.
+ne.
+4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti neces-
 
-4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
+sari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
-
 Art. 8
 
 Dichiarazioni obbligatorie
@@ -324,8 +321,9 @@ soggette alle sanzioni finanziarie
 
 6
 
-Non è pubblicato né nella RU, né nella RS (RU 2018 2571 4005, 2019 2473 3117 3695).
-È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+Non è pubblicato né nella RU, né nella RS (RU 2018 2571 4005, 2019 2473 3117 3695 e
+2020 2833). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della
+SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 Provvedimenti nei confronti del Venezuela. O
