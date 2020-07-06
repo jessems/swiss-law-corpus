@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Verordnung vom 28. März 2018 über Massnahmen gegenüber Venezuela"
 lang: "de"
-version: "2019-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20191122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20191122-de-pdf-a.pdf"
+version: "2020-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200707-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.178.5
 
-vom 28. März 2018 (Stand am 22. November 2019)
+vom 28. März 2018 (Stand am 7. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -82,9 +82,7 @@ c.
 
 Unternehmen und Organisationen, die sich im Eigentum oder unter Kontrolle der natürlichen Personen, Unternehmen und Organisationen nach Buchstabe a oder b befinden.
 
-2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
-
-nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
+2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 3 Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Kon-
 
@@ -155,17 +153,13 @@ nach Venezuela oder zur Verwendung in Venezuela sind verboten.
 
 Anhang 2, die zur internen Repression benutzt werden können, nach Venezuela oder
 zur Verwendung in Venezuela sind verboten.
-3 Die
-
-Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlungsdiensten, technischer Hilfe und Wartung, die Gewährung
+3 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlungsdiensten, technischer Hilfe und Wartung, die Gewährung
 von Finanzmitteln sowie die Bereitstellung und Vermittlung von Versicherungen
 und Rückversicherungen im Zusammenhang mit dem Kauf, dem Verkauf, der
 Beschaffung, der Lieferung, der Ein-, Aus- und Durchfuhr, der Herstellung oder der
 Verwendung von Gütern nach den Absätzen 1 und 2 sind verboten.
+4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen für:
 
-4 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
-
-men von den Verboten nach den Absätzen 1–3 bewilligen für:
 a.
 
 den Verkauf, die Lieferung oder die Ausfuhr von nichtletaler militärischer
@@ -219,7 +213,6 @@ Gewährung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung,
 der Ausfuhr, der Durchfuhr, der Bereitstellung, der Herstellung, der Wartung oder
 der Verwendung von Gütern nach Absatz 1 sind verboten.
 3 Es ist verboten, für venezolanische Personen oder Organisationen oder für solche,
-
 die auf deren Anweisung handeln, Dienstleistungen zur Überwachung oder zum
 Abhören des Internets oder des Telefonverkehrs zu erbringen.
 4 Das SECO bewilligt Ausnahmen von den Verboten nach den Absätzen 1–3 im
@@ -277,8 +270,8 @@ Massnahmen gegenüber Venezuela. V
 946.231.178.5
 
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
-
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
 Art. 9
 
 Strafbestimmungen
@@ -325,11 +318,9 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 
 6
 
-In der AS nicht veröffentlicht (AS 2018 2571 4005, 2019 2473 3117 und 3695). Der
-Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern,
-bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche
-Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen >
-Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+In der AS nicht veröffentlicht (AS 2018 2571 4005, 2019 2473 3117 3695, 2020 2833).
+Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
+3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 Massnahmen gegenüber Venezuela. V
 
