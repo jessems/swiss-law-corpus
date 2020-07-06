@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2020-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200430/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200430-de-pdf-a.pdf"
+version: "2020-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200707-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 11. November 2015 (Stand am 30. April 2020)
+vom 11. November 2015 (Stand am 7. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -2154,8 +2154,8 @@ Finanzsanktionen richten
 31
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2016 383 1477 3699, 2017 243,
-2018 2421, 2019 1893 4093). Er kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos
-> Sanktionsmassnahmen eingesehen werden.
+2018 2421, 2019 1893 4093, 2020 2831). Er kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft &
+Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
 
 41
 
