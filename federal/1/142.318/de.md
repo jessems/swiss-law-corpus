@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Verordnung vom 1. April 2020 über Massnahmen im Asylbereich im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung Asyl)"
 lang: "de"
-version: "2020-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200406/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200406-de-pdf-a.pdf"
+version: "2020-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200707-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen im Asylbereich im Zusammenhang
 mit dem Coronavirus
 (COVID-19-Verordnung Asyl)
-vom 1. April 2020 (Stand am 6. April 2020)
+vom 1. April 2020 (Stand am 7. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -88,7 +88,11 @@ Grundsatz
 chen Raum ist so weit zu beschränken, dass die entsprechenden Vorgaben des Bundesamtes für Gesundheit (BAG) eingehalten werden können.
 2 Die asylsuchende Person sowie die Befragerin oder der Befrager des SEM sind im
 
-gleichen Raum anwesend.
+gleichen Raum anwesend. Ist es aus gesundheitlichen Gründen in Zusammenhang
+mit dem Coronavirus notwendig, so kann die Befragung ausnahmsweise auch so
+durchgeführt werden, dass die asylsuchende Person sowie die Befragerin oder der
+Befrager in separaten Räumen des SEM anwesend sind und die Befragung mittels
+technischer Hilfsmittel durchgeführt wird.3
 3 Weitere an einer Befragung beteiligte Personen können sich in einem anderen
 
 Raum des SEM aufhalten und mittels technischer Hilfsmittel zur Befragung zugeschaltet werden.
@@ -96,7 +100,7 @@ Art. 5
 
 Teilnahme von weiteren Personen
 
-Weitere Personen nach Artikel 29 Absatz 2 AsylG3 können an einer Befragung im
+Weitere Personen nach Artikel 29 Absatz 2 AsylG4 können an einer Befragung im
 gleichen Raum teilnehmen, sofern die Vorgaben des BAG weiterhin eingehalten
 werden können. Artikel 4 Absatz 3 ist anwendbar.
 Art. 6
@@ -110,21 +114,22 @@ hafen sowie die Rechtsvertretung im erweiterten Verfahren aufgrund der Umstände
 innerhalb einer bestimmten Region im Zusammenhang mit dem Coronavirus nicht
 an einer Befragung teilnehmen, so wird diese auch ohne deren Anwesenheit vom
 SEM durchgeführt und entfaltet ihre Rechtswirkung.
-2 Dasselbe gilt für die Teilnahme der Vertretungen von Hilfswerken gemäss Artikel
-30 AsylG in der Fassung vom 26. Juni 19984 sowie einer von der asylsuchenden
-Person selbst bevollmächtigten Person.
-
 3
 4
 
 2
 
+Fassung gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 7. Juli 2020
+(AS 2020 2575).
 SR 142.31
-AS 1999 2262
 
 COVID-19-Verordnung Asyl
 
 142.318
+
+2 Dasselbe gilt für die Teilnahme der Vertretungen von Hilfswerken gemäss Artikel
+30 AsylG in der Fassung vom 26. Juni 19985 sowie einer von der asylsuchenden
+Person selbst bevollmächtigten Person.
 
 4. Abschnitt:
 Weitere Bestimmungen zum erstinstanzlichen Asylund Wegweisungsverfahren
@@ -133,14 +138,14 @@ Art. 7
 Eröffnung und Zustellung in den Zentren des Bundes
 
 Ist bei Asylsuchenden mit zugewiesener Rechtsvertretung eine Eröffnung von Verfügungen und die Zustellung von Mitteilungen an den mit der Rechtsvertretung
-beauftragten Leistungserbringer nach Artikel 12a Absatz 2 AsylG5 aufgrund der
+beauftragten Leistungserbringer nach Artikel 12a Absatz 2 AsylG6 aufgrund der
 Umstände im Zusammenhang mit dem Coronavirus nicht möglich, so erfolgt die
 Eröffnung und Zustellung an die asylsuchende Person. Das SEM gibt der zugewiesenen Rechtsvertretung die Eröffnung oder Zustellung am gleichen Tag bekannt.
 Art. 8
 
 Erstinstanzliche Verfahrensfristen
 
-Die erstinstanzlichen Verfahrensfristen nach Artikel 37 AsylG6 können angemessen
+Die erstinstanzlichen Verfahrensfristen nach Artikel 37 AsylG7 können angemessen
 überschritten werden, wenn dies aufgrund der Umstände im Zusammenhang mit
 dem Coronavirus notwendig ist.
 
@@ -150,11 +155,11 @@ Art. 9
 Ausreisefristen
 
 1 Die Ausreisefrist im beschleunigten Verfahren beträgt zwischen 7 und 30 Tage.
-2 Die Vollstreckbarkeit der Wegweisung und die Dauer der Ausreisefrist von Perso-
+2 Die Vollstreckbarkeit der Wegweisung und die Dauer der Ausreisefrist von Per-
 
-nen, die aufgrund der Dublin-Assoziierungsabkommen7 weggewiesen werden,
-richtet sich nach Artikel 45 Absatz 3 AsylG8. Die Ausreisefrist kann bis auf 30 Tage
-verlängert werden. Vorbehalten bleiben die Bestimmungen der DublinAssoziierungsabkommen.
+sonen, die aufgrund der Dublin-Assoziierungsabkommen8 weggewiesen werden,
+richtet sich nach Artikel 45 Absatz 3 AsylG9. Die Ausreisefrist kann bis auf 30 Tage
+verlängert werden. Vorbehalten bleiben die Bestimmungen der Dublin-Assoziierungsabkommen.
 3 Zusätzlich zu den in Artikel 45 Absatz 2bis AsylG erwähnten besonderen Umständen ist eine längere Ausreisefrist anzusetzen oder wird die Ausreisefrist verlängert,
 wenn die ausserordentliche Lage aufgrund des Coronavirus dies erfordert. Diese
 Verlängerung gilt auch in den Fällen nach Absatz 2.
@@ -163,7 +168,9 @@ Verlängerung gilt auch in den Fällen nach Absatz 2.
 6
 7
 8
+9
 
+AS 1999 2262
 SR 142.31
 SR 142.31
 Diese Abkommen sind in Anhang 1 AsylG (SR 142.31) aufgeführt.
@@ -177,7 +184,7 @@ Migration
 
 6. Abschnitt: Beschwerdefristen im beschleunigten Verfahren
 Art. 10
-Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artikel 31a Absatz 4 AsylG9 innerhalb von 30 Tagen, gegen Zwischenverfügungen
+Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artikel 31a Absatz 4 AsylG10 innerhalb von 30 Tagen, gegen Zwischenverfügungen
 innerhalb von 10 Tagen seit Eröffnung der Verfügung einzureichen.
 
 7. Abschnitt: Übergangsbestimmung
@@ -200,9 +207,14 @@ Verordnung tritt unter Vorbehalt von Absatz 2 am 2. April 2020 um
 2 Die Artikel 4–6 treten am 6. April 2020 um 00.00 Uhr in Kraft.
 3 Diese Verordnung gilt unter Vorbehalt von Absatz 4 bis zum 6. Juli 2020.
 4 Die Artikel 2 und 3 gelten bis zum 6. August 2020.
+5 Die Geltungsdauer nach den Absätzen 3 und 4 wird bis zum 1. Oktober 2020
+verlängert.11
 
-9
+10
+11
 
 4
 
 SR 142.31
+Eingefügt durch Ziff. I der V vom 12. Juni 2020, in Kraft seit 7. Juli 2020
+(AS 2020 2575).
