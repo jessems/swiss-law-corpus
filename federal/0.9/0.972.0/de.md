@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Vereinbarung vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung (mit Anlagen)"
 lang: "de"
-version: "2019-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20190910/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20190910-de-xml.xml"
+version: "2020-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20200708/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20200708-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,15 @@ AS **1978** 840; BBl **1977** I 1241
 
 Vereinbarung <br>über die Errichtung des Internationalen Fonds <br>für landwirtschaftliche Entwicklung
 
-Abgeschlossen in Rom am 13. Juni 1976 <br>Von der Bundesversammlung genehmigt am 24. Juni 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 1977 <br>In Kraft getreten für die Schweiz am 30. November 1977
+Abgeschlossen in Rom am 13. Juni 1976
 
-(Stand am 10. September 2019)
+Von der Bundesversammlung genehmigt am 24. Juni 1977[^1]
+
+Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 1977
+
+In Kraft getreten für die Schweiz am 30. November 1977
+
+(Stand am 8. Juli 2020)
 
 *Präambel*
 
@@ -257,7 +263,7 @@ Der Fonds veröffentlicht einen Jahresbericht mit einer geprüften Geschäftsrec
 
 Zusätzlich zu den in dieser Vereinbarung andernorts angeführten Geschäften kann der Fonds solche zusätzliche Geschäfte tätigen und damit in Zusammenhang stehende Entscheidungsbefugnisse ausüben, als dies für die Erreichung seines Ziels notwendig ist.
 
-###### Art. 8 Beziehungen zu den Vereinten Nationen sowie anderen <br>Organisationen und Institutionen
+###### Art. 8 Beziehungen zu den Vereinten Nationen sowie anderen Organisationen und Institutionen
 
 ## Abschnitt 1 – Beziehungen zu den Vereinten Nationen
 
@@ -267,7 +273,7 @@ Der Fonds nimmt mit den Vereinten Nationen Verhandlungen im Hinblick auf eine ab
 
 Der Fonds arbeitet eng mit der Organisation der Vereinten Nationen für Landwirtschaft und Ernährung (FAO) und anderen Organen der Vereinten Nationen zusammen. Er wird auch eng mit anderen zwischenstaatlichen Organisationen, internationalen Finanzinstitutionen, nichtstaatlichen Organisationen und staatlichen, sich mit der landwirtschaftlichen Entwicklung befassenden Organen zusammenarbeiten. Dieserhalb bemüht sich der Fonds um die Zusammenarbeit mit der Organisation der Vereinten Nationen für Landwirtschaft und Ernährung und den andern oben vermerkten Körperschaften und kann Vereinbarungen und Arbeitsabsprachen mit anderen Körperschaften gemäss Beschluss des Verwaltungsrates treffen.
 
-###### Art. 9 Austritt, Suspendierung der Mitgliedschaft, <br>Beendigung der Geschäftstätigkeit
+###### Art. 9 Austritt, Suspendierung der Mitgliedschaft, Beendigung der Geschäftstätigkeit
 
 ## Abschnitt 1 – Austritt
 
@@ -325,15 +331,13 @@ Eine Streitigkeit zwischen dem Fonds und einem Staate, dessen Mitgliedschaft erl
     - B) die in dieser Vereinbarung enthaltenen Vorschriften über das Stimmenmehr,
     - C) die in Artikel 3 Abschnitt 3 vorgesehene Beschränkung der Haftpflicht,
     - D) das Verfahren zur Änderung dieser Vereinbarung,
-    - [tab] in welchem Falle die Änderung erst in Kraft tritt, wenn die schriftliche Zustimmung hiezu seitens aller Mitglieder in den Besitz des Präsidenten gelangt ist.
-
-b) Was die verschiedenen Teile der Anlage II anbelangt, werden Änderungen gemäss den dortigen Bestimmungen vorgeschlagen und angenommen.
-
-c) Der Präsident setzt alle Mitglieder und den Depositar über angenommene Änderungen und das Datum der Inkraftsetzung derselben unverzüglich in Kenntnis.
+  - in welchem Falle die Änderung erst in Kraft tritt, wenn die schriftliche Zustimmung hiezu seitens aller Mitglieder in den Besitz des Präsidenten gelangt ist.
+- b) Was die verschiedenen Teile der Anlage II anbelangt, werden Änderungen gemäss den dortigen Bestimmungen vorgeschlagen und angenommen.
+- c) Der Präsident setzt alle Mitglieder und den Depositar über angenommene Änderungen und das Datum der Inkraftsetzung derselben unverzüglich in Kenntnis.
 
 ###### Art. 13 Schlussbestimmungen
 
-## Abschnitt 1 – Unterzeichnung, Ratifikation und Annahme, Genehmigung <br>und Beitritt
+## Abschnitt 1 – Unterzeichnung, Ratifikation und Annahme, Genehmigung und Beitritt
 
 - a) Die vorliegende Vereinbarung soll durch die in Anlage I dieser Vereinbarung aufgeführten Staaten anlässlich der Konferenz der Vereinten Nationen über die Errichtung des Fonds paraphiert und am Sitz der Vereinten Nationen in New York durch die in der genannten Anlage aufgeführten Staaten unterzeichnet werden, sobald die Einzahlungen der ebenfalls aufgeführten Erstbeiträge in frei konvertierbarer Währung wenigstens den Gegenwert von 1 Milliarde US‑Dollar (zum Kurs vom 10. Juni 1976) erreicht haben. Ist diese Bedingung bis zum 30. September 1976 nicht erfüllt, wird die anlässlich genannter Konferenz gebildete Vorbereitende Kommission bis zum 31. Januar 1977 eine Sitzung der in Anlage I aufgeführten Staaten einberufen. Diese können mit Zweidrittelsmehrheit jeder Kategorie den obenvermerkten Betrag ermässigen; sie können auch andere Bedingungen zur Eröffnung der Unterzeichnung der vorliegenden Vereinbarung festlegen.
 - b) Die Unterzeichnerstaaten werden mit der Hinterlegung einer Ratifikations‑, Annahme‑ oder Genehmigungsurkunde zur Vertragspartei; die in Anlage I aufgeführten Nichtunterzeichnerstaaten werden mit der Hinterlegung einer Beitrittserklärung zur Vertragspartei. Die Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunden der Staaten aus Kategorie I und II zeigen die Höhe des Erstbeitrages an, zu dessen Zahlung sie sich verpflichteten. Die Unterzeichnung und die Hinterlegung der Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunden kann seitens dieser Staaten innert Jahresfrist nach Inkrafttreten der vorliegenden Vereinbarung erfolgen.
@@ -372,106 +376,101 @@ Anlage I
 
 | Kategorie I | Kategorie II | Kategorie III |
 |---|---|---|
-| Australien Belgien Dänemark Deutschland Finnland Frankreich Irland Italien Japan Kanada Luxemburg Neuseeland Niederlande Norwegen Österreich Schweden Schweiz Spanien Vereinigtes Königreich [tab]Grossbritannien [tab]und Nordirland Vereinigte Staaten [tab]von Amerika | Algerien Gabun Indonesien Irak Iran Katar Kuwait Libyen Nigeria Saudi-Arabien Venezuela Vereinigte Arabische [tab]Emirate | Ägypten Äthiopien Argentinien Bangladesch Bolivien Botswana Brasilien Chile Costa Rica Dominikanische Republik Ekuador El Salvador Ghana Griechenland Guatemala Guinea Haiti Honduras Indien Israel[^26] Jamaika Kamerun Kapverden Kenia Kolumbien Kongo (Brazzaville) Kongo (Kinshasa) Korea (Süd) Kuba Liberia Mali Malta Marokko Mexiko Nicaragua Pakistan |
-|  |  | Panama Papua-Neuguinea Peru Portugal Philippinen Rumänien Rwanda Sambia Senegal Serbien Sierra Leone Somalia Sri Lanka Sudan Swasiland Syrien Tansania Thailand Tschad Tunesien Türkei Uganda Uruguay |
+| Australien Belgien Dänemark Deutschland Finnland Frankreich Irland Italien Japan Kanada Luxemburg Neuseeland Niederlande Norwegen Österreich Schweden Schweiz Spanien [tab]Vereinigtes Königreich Grossbritannien und Nordirland[tab]Vereinigte Staaten von Amerika | Algerien Gabun Indonesien Irak Iran Katar Kuwait Libyen Nigeria Saudi-Arabien Venezuela [tab]Vereinigte Arabische Emirate | Ägypten Äthiopien Argentinien Bangladesch Bolivien Botswana Brasilien Chile Costa Rica Dominikanische Republik Ekuador El Salvador Ghana Griechenland Guatemala Guinea Haiti Honduras Indien Israel[^26] Jamaika Kamerun Kapverden Kenia Kolumbien Kongo (Brazzaville) Kongo (Kinshasa) Korea (Süd) Kuba Liberia Mali Malta Marokko Mexiko Nicaragua Pakistan Panama Papua-Neuguinea Peru Portugal Philippinen Rumänien Rwanda Sambia Senegal Serbien Sierra Leone Somalia Sri Lanka Sudan Swasiland Syrien Tansania Thailand Tschad Tunesien Türkei Uganda Uruguay |
 
 # Zweiter Teil – Zusagen von Erstbeiträgen<sup><sup>a</sup></sup>
 
 (Die Anmerkungen finden sich am Schluss)
 
-| Staat | Währungseinheit | Betrag | Gegenwert in<br>Sonderziehungs-<br>rechten<sup>b</sup> |  |  |
+| Staat | Währungseinheit | Betrag |  |  | Gegenwert in Sonderziehungsrechten<sup>b</sup> |
 |---|---|---|---|---|---|
 | Kategorie I |  |  |  |  |  |
-| Australien | australische Dollar | 8 000 000 | <sup>c</sup> | 8 609 840 |  |
-| Belgien | belgischer Franken <br>US-Dollar | 500 000 000<br>1 000 000 | ⎫<br>⎬<br>⎭ | c | 11 930 855 |
-| Dänemark | US-Dollar | 7 500 000 | <sup>c</sup> | 6 559 163 |  |
-| [tab]Deutschland | US-Dollar | 55 000 000 | <sup>c d</sup> | 48 100 525 |  |
-| Finnland | Markkas | 12 000 000 | <sup>c</sup> | 2 692 320 |  |
-| Frankreich | US-Dollar | 25 000 000 | <sup>*</sup> | 21 863 875 |  |
-| Irland | Pfund Sterling | 750 000 | <sup>c</sup> | 883 335 |  |
-| Italien | US-Dollar | 25 000 000 | <sup>c</sup> | 21 863 875 |  |
-| Japan | US-Dollar | 55 000 000 | <sup>c</sup> | 48 100 525 |  |
-| Kanada | kanadische Dollar | 33 000 000 | <sup>c</sup> | 29 497 446 |  |
-| Luxemburg | Sonderziehungsrechte | 320 000 | <sup>c</sup> | 320 000 |  |
-| Neuseeland | neuseeländischer Dollar | 2 000 000 | <sup>c</sup> | 1 721 998 |  |
-| Niederlande | Gulden <br>US-Dollar | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ |  | 34 594 265 |
-| Norwegen | norwegische Krone <br>US-Dollar | 75 000 000<br>9 981 851 | ⎫<br>⎬<br>⎭ | <sup>c</sup> ** | 20 612 228 |
-| Österreich | US-Dollar | 4 800 000 | <sup>c</sup> | 4 197 864 |  |
-| Schweden | schwedische Krone <br>US-Dollar | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ | *** | 22 325 265 |
-| Schweiz | Schweizer Franken | 22 000 000 | <sup>c</sup> | 7 720 790 |  |
-| Spanien | US-Dollar | 2 000 000 | <sup>e</sup> | 1 749 110 |  |
-| Vereinigtes Königreich [tab]Grossbritannien[tab]und Nordirland | Pfund Sterling | 18 000 000 |  | 27 894 780 |  |
-| Vereinigte Staaten [tab]von Amerika | US-Dollar | 200 000 000 |  | 174 911 000 |  |
-| Zwischentotal | 496 149 059 |  |  |  |  |
+| Australien | australische Dollar | 8 000 000 |  | <sup>c</sup> | 8 609 840 |
+| Belgien | belgischer Franken US-Dollar | 500 000 000 1 000 000 | [Bild] | <sup>c</sup> | 11 930 855 |
+| Dänemark | US-Dollar | 7 500 000 |  | <sup>c</sup> | 6 559 163 |
+| Deutschland | US-Dollar | 55 000 000 |  | <sup>c d</sup> | 48 100 525 |
+| Finnland | Markkas | 12 000 000 |  | <sup>c</sup> | 2 692 320 |
+| Frankreich | US-Dollar | 25 000 000 |  | * | 21 863 875 |
+| Irland | Pfund Sterling | 750 000 |  | <sup>c</sup> | 883 335 |
+| Italien | US-Dollar | 25 000 000 |  | <sup>c</sup> | 21 863 875 |
+| Japan | US-Dollar | 55 000 000 |  | <sup>c</sup> | 48 100 525 |
+| Kanada | kanadische Dollar | 33 000 000 |  | <sup>c</sup> | 29 497 446 |
+| Luxemburg | Sonderziehungsrechte | 320 000 |  | <sup>c</sup> | 320 000 |
+| Neuseeland | neuseeländischer Dollar | 2 000 000 |  | <sup>c</sup> | 1 721 998 |
+| Niederlande | Gulden US-Dollar | 100 000 000 3 000 000 | [Bild] |  | 34 594 265 |
+| Norwegen | norwegische Krone US-Dollar | 75 000 000 9 981 851 | [Bild] | <sup>c</sup> ** | 20 612 228 |
+| Österreich | US-Dollar | 4 800 000 |  | <sup>c</sup> | 4 197 864 |
+| Schweden | schwedische Krone US-Dollar | 100 000 000 3 000 000 | [Bild] | *** | 22 325 265 |
+| Schweiz | Schweizer Franken | 22 000 000 |  | <sup>c</sup> | 7 720 790 |
+| Spanien | US-Dollar | 2 000 000 |  | <sup>e</sup> | 1 749 110 |
+| Vereinigtes Königreich Grossbritannien und Nordirland | Pfund Sterling | 18 000 000 |  |  | 27 894 780 |
+| Vereinigte Staaten von Amerika | US-Dollar | 200 000 000 |  |  | 174 911 000 |
+| Zwischentotal |  |  |  |  | 496 149 059 |
 | Kategorie II |  |  |  |  |  |
-| Algerien | US-Dollar | 10 000 000 |  | 8 745 550 |  |
-| Gabun | US-Dollar | 500 000 |  | 437 278 |  |
-| Indonesien | US-Dollar | 1 250 000 |  | 1 093 194 |  |
-| Irak | US-Dollar | 20 000 000 |  | 17 491 100 |  |
-| Iran | US-Dollar | 124 750 000 |  | 109 100 736 |  |
-| Katar | US-Dollar | 9 000 000 |  | 7 870 995 |  |
-| Kuwait | US-Dollar | 36 000 000 |  | 31 483 980 |  |
-| Libyen | US-Dollar | 20 000 000 |  | 17 491 100 |  |
-| Nigeria | US-Dollar | 26 000 000 |  | 22 738 430 |  |
-| Saudi-Arabien | US-Dollar | 105 500 000 |  | 92 265 553 |  |
-| Venezuela | US-Dollar | 66 000 000 |  | 57 720 630 |  |
-| Vereinigte arabische [tab]Emirate | US-Dollar | 16 500 000 |  | 14 430 158 |  |
-| Zwischentotal | 380 868 704 |  |  |  |  |
+| Algerien | US-Dollar | 10 000 000 |  |  | 8 745 550 |
+| Gabun | US-Dollar | 500 000 |  |  | 437 278 |
+| Indonesien | US-Dollar | 1 250 000 |  |  | 1 093 194 |
+| Irak | US-Dollar | 20 000 000 |  |  | 17 491 100 |
+| Iran | US-Dollar | 124 750 000 |  |  | 109 100 736 |
+| Katar | US-Dollar | 9 000 000 |  |  | 7 870 995 |
+| Kuwait | US-Dollar | 36 000 000 |  |  | 31 483 980 |
+| Libyen | US-Dollar | 20 000 000 |  |  | 17 491 100 |
+| Nigeria | US-Dollar | 26 000 000 |  |  | 22 738 430 |
+| Saudi-Arabien | US-Dollar | 105 500 000 |  |  | 92 265 553 |
+| Venezuela | US-Dollar | 66 000 000 |  |  | 57 720 630 |
+| Vereinigte arabische Emirate | US-Dollar | 16 500 000 |  |  | 14 430 158 |
+| Zwischentotal |  |  |  |  | 380 868 704 |
 
-| Staat | Währungseinheit | Betrag |  | Gegenwert in Sonderziehungsrechten |  |
+| Staat | Währungseinheit | Betrag |  |  | Gegenwert in Sonderziehungsrechten |
 |---|---|---|---|---|---|
-|  |  |  |  | frei<br>konvertierbare<br>Währungen | nicht frei<br>konvertierbare <br>Währungen |
+|  |  |  |  | frei konvertierbare Währungen | nicht frei konvertierbare Währungen |
 | Kategorie III |  |  |  |  |  |
-| Ägypten | ägyptisches Pfund | Gegenwert von<br>300 000<br>US-Dollar |  |  | 262 367 |
+| Ägypten | ägyptisches Pfund | Gegenwert von 300 000 US‑Dollar |  |  | 262 367 |
 | Argentinien | argentinischer Peso | 240 000 000 | <sup>f</sup> |  | 1 499 237 |
-| Bangladesch | Taka | Gegenwert von<br>500 000<br>US-Dollar |  |  | 437 278 |
+| Bangladesch | Taka | Gegenwert von 500 000 US‑Dollar |  |  | 437 278 |
 | Chile | US-Dollar | 50 000 |  | 43 728 |  |
 | Ekuador | US-Dollar | 25 000 |  | 21 864 |  |
 | Ghana | US-Dollar | 100 000 |  | 87 456 |  |
 | Guinea | Syli | 25 000 000 | <sup>c</sup> |  | 1 012 145 |
 | Honduras | US-Dollar | 25 000 |  | 21 864 |  |
-| Indien | US-Dollar <br>indische Rupie | 2 500 000<br>Gegenwert von<br>2 500 000<br>US-Dollar |  | 2 186 388 | 2 186 388 |
-| Israel | israelisches Pfund | Gegenwert von<br>150 000<br>US-Dollar | <sup>c g</sup> |  | 131 183 |
-| Jugoslawien | jugoslawischer Dinar | Gegenwert von<br>300 000<br>US-Dollar |  |  | 262 367 |
+| Indien | US-Dollar indische Rupie | 2 500 000 Gegenwert von 2 500 000 US‑Dollar |  | 2 186 388 | 2 186 388 |
+| Israel | israelisches Pfund | Gegenwert von 150 000 US‑Dollar | <sup>c g</sup> |  | 131 183 |
+| Jugoslawien | jugoslawischer Dinar | Gegenwert von 300 000 US‑Dollar |  |  | 262 367 |
 | Kamerun | US-Dollar | 10 000 |  | 8 746 |  |
-| Kenia | kenianischer Shilling | Gegenwert von<br>1 000 000<br>US-Dollar |  |  | 874 555 |
-| Korea (Süd) | US-Dollar <br>Won | 100 000<br>Gegenwert von<br>100 000<br>US-Dollar |  | 87 456 | 87 456 |
+| Kenia | kenianischer Shilling | Gegenwert von 1 000 000 US‑Dollar |  |  | 874 555 |
+| Korea (Süd) | US-Dollar Won | 100 000 Gegenwert von 100 000 US‑Dollar |  | 87 456 | 87 456 |
 | Mexiko | US-Dollar | 5 000 000 |  | 4 372 775 |  |
 | Nicaragua | Cordoba | 200 000 |  |  | 24 894 |
-| Pakistan | US-Dollar <br>pakistanische Rupie | 500 000<br>Gegenwert von<br>500 000<br>US-Dollar |  | 437 278 | 437 278 |
+| Pakistan | US-Dollar pakistanische Rupie | 500 000 Gegenwert von 500 000 US‑Dollar |  | 437 278 | 437 278 |
 | Philippinen | US-Dollar<sup>h</sup> | 250 000 | <sup>h</sup> | 43 728 | 174 911 |
-| Rumänien | Lei | Gegenwert von<br>1 000 000<br>US-Dollar |  |  | 874 555 |
+| Rumänien | Lei | Gegenwert von 1 000 000 US‑Dollar |  |  | 874 555 |
 | Sierra Leone | Leone | 20 000 |  |  | 15 497 |
-| Sri Lanka | US-Dollar <br>Rupie von Sri Lanka | 500 000<br>Gegenwert von<br>500 000<br>US-Dollar |  | 437 278 | 437 278 |
+| Sri Lanka | US-Dollar Rupie von Sri Lanka | 500 000 Gegenwert von 500 000 US‑Dollar |  | 437 278 | 437 278 |
 | Syrien | syrisches Pfund | 500 000 |  |  | 111 409 |
 | Tansania | tansanischer Shilling | 300 000 |  |  | 31 056 |
 | Thailand | US-Dollar | 100 000 |  | 87 456 |  |
 | Tunesien | tunesischer Dinar | 50 000 |  |  | 100 621 |
-| Türkei | türkisches Pfund | Gegenwert von<br>100 000<br>US-Dollar |  |  | 87 456 |
+| Türkei | türkisches Pfund | Gegenwert von 100 000 US‑Dollar |  |  | 87 456 |
 | Uganda | ugandischer Shilling | 200 000 |  |  | 20 832 |
 | Zwischentotal |  | 7 836 017 | 9 068 763 |  |  |
 | Total, konvertierbare Währungen |  | 884 853 750 | <sup>i</sup> |  |  |
-| Gesamttotal (konvertierbare und nicht [tab]konvertierbare Währungen) |  | <br>893 922 543 |  |  |  |
-
-Anmerkungen
-
-| <sup>a</sup> | Es bleibt, wo vorgeschrieben, die Erteilung der Zustimmung des Gesetzgebers <br>vorbehalten. |
-|---|---|
-| <sup>b</sup> | Sonderziehungsrechte des Internationalen Währungs-Fonds mit Bewertung am <br>10. Juni 1976. Diese Gegenwerte werden lediglich im Zusammenhang mit Abschnitt 2a) von Artikel 5 der Vereinbarung zu Informationszwecken aufgeführt, unter der <br>Voraussetzung, dass die zugesagten Erstbeträge, gemäss Abschnitt 2a) von Artikel 4 der Vereinbarung, in Höhe und Währung wie vom betreffenden Staat angegeben, zahlbar sind. |
-| <sup>c</sup> | Zahlbar in drei Raten. |
-| <sup>d</sup> | Einschliesslich eines zusätzlichen Beitrags von 3 Millionen US-Dollar, der unter dem Vorbehalt der notwendigen Budgetvorkehrungen für das Finanzjahr 1977 angekündigt wurde. |
-| <sup>e</sup> | Zahlbar in Raten. |
-| <sup>f</sup> | Zu verwenden auf argentinischem Hoheitsgebiet zur Bezahlung von Gütern und <br>Dienstleistungen, deren der Fonds bedarf. |
-| <sup>g</sup> | Für technische Zusammenarbeit verwendbar. |
-| <sup>h</sup> | Davon wurden 200 000 US-Dollar unter Vorbehalt einer späteren Bestätigung <br>angekündigt. Ebenso bedürfen das Zahlungsverfahren und die dazu verwendete Währung der Bestätigung. Dieser Betrag wurde deshalb vorläufig in der Kolonne der nicht frei konvertierbaren Währungen eingetragen. |
-| <sup>i</sup> | Entspricht 1 011 776 023 US-Dollar vom 10. Juni 1976. |
-| * | Die effektiv gezahlte Summe beträgt 127 500 000 französische Franken. |
-| ** | Die effektiv gezahlte Summe beträgt 130 000 000 norwegische Kronen. |
-| *** | Die effektiv gezahlte Summe beträgt 115 000 000 schwedische Kronen. |
+| Gesamttotal (konvertierbare und nicht konvertierbare Währungen) |  | 893 922 543 |  |  |  |
+| Anmerkungen <sup>a</sup> Es bleibt, wo vorgeschrieben, die Erteilung der Zustimmung des Gesetzgebers vorbehalten. |  |  |  |  |  |
+| <sup>b</sup> Sonderziehungsrechte des Internationalen Währungs-Fonds mit Bewertung am 10. Juni 1976. Diese Gegenwerte werden lediglich im Zusammenhang mit Abschnitt 2a) von Artikel 5 der Vereinbarung zu Informationszwecken aufgeführt, unter der Voraussetzung, dass die zugesagten Erstbeträge, gemäss Abschnitt 2a) von Artikel 4 der Vereinbarung, in Höhe und Währung wie vom betreffenden Staat angegeben, zahlbar sind. |  |  |  |  |  |
+| <sup>c</sup> Zahlbar in drei Raten. |  |  |  |  |  |
+| <sup>d</sup> Einschliesslich eines zusätzlichen Beitrags von 3 Millionen US-Dollar, der unter dem Vorbehalt der notwendigen Budgetvorkehrungen für das Finanzjahr 1977 angekündigt wurde. |  |  |  |  |  |
+| <sup>e</sup> Zahlbar in Raten. |  |  |  |  |  |
+| <sup>f</sup> Zu verwenden auf argentinischem Hoheitsgebiet zur Bezahlung von Gütern und, deren der Fonds bedarf. |  |  |  |  |  |
+| <sup>g</sup> Für technische Zusammenarbeit verwendbar. |  |  |  |  |  |
+| <sup>h</sup> Davon wurden 200 000 US-Dollar unter Vorbehalt einer späteren Bestätigung angekündigt. Ebenso bedürfen das Zahlungsverfahren und die dazu verwendete Währung der Bestätigung. Dieser Betrag wurde deshalb vorläufig in der Kolonne der nicht frei konvertierbaren Währungen eingetragen. |  |  |  |  |  |
+| <sup>i</sup> Entspricht 1 011 776 023 US-Dollar vom 10. Juni 1976. |  |  |  |  |  |
+| * Die effektiv gezahlte Summe beträgt 127 500 000 französische Franken. |  |  |  |  |  |
+| ** Die effektiv gezahlte Summe beträgt 130 000 000 norwegische Kronen. |  |  |  |  |  |
+| *** Die effektiv gezahlte Summe beträgt 115 000 000 schwedische Kronen. |  |  |  |  |  |
 
 Anlage II
 
-# Verteilung der Stimmen und Wahl der Mitglieder <br>des Verwaltungsrates
+# Verteilung der Stimmen und Wahl der Mitglieder des Verwaltungsrates
 
 1. Der Gouverneursrat bestimmt in Übereinstimmung mit den in Absatz 29 dieser Anlage dargelegten Verfahren in angemessenen Zeitabständen die Verteilung der Sitze der Mitglieder und der stellvertretenden Mitglieder des Fonds, und er berücksichtigt hierbei i) die Notwendigkeit, die Beschaffung von Mitteln für den Fonds fortzusetzen und zu fördern, ii) die Notwendigkeit, eine gerechte geografische Verteilung der betreffenden Sitze sicherzustellen und iii) die Rolle der in der Entwicklung befindlichen Mitgliedstaaten bei der Leitung des Fonds.
 
@@ -512,9 +511,9 @@ Anlage II
 
 13. Sofern die Mitgliedstaaten der Liste C nichts anderes beschliessen, müssen von den sechs (6) Mitgliedern und den sechs (6) stellvertretenden Mitgliedern des Verwaltungsrates, die aus den Mitgliedern dieser Liste gewählt oder ernannt wurden, zwei (2) Mitglieder und zwei (2) stellvertretende Mitglieder aus einer der nachstehend genannten Regionen stammen, wie sie in jeder der Unter-Listen der Mitgliedstaaten der Liste C aufgeführt sind:
 
-- [tab] Afrika (Unter-Liste C1);
-- [tab] Europa, Asien und Pazifik (Unter-Liste C2);
-- [tab] Lateinamerika und Karibik (Unter-Liste C3).
+- Afrika (Unter-Liste C1);
+- Europa, Asien und Pazifik (Unter-Liste C2);
+- Lateinamerika und Karibik (Unter-Liste C3).
 - 14. a) In Übereinstimmung mit den Absätzen 1 und 27 dieser Anlage wählen die Mitgliedstaaten der Liste C aus den Ländern einer jeden Unter-Liste zwei Mitglieder und zwei stellvertretende Mitglieder, welche die Interessen der jeweiligen Unter-Liste insgesamt vertreten; unter ihnen befinden sich mindestens ein Mitglied oder ein stellvertretendes Mitglied aus einem Land dieser Liste, das zu den grössten Beitragszahlern des Fonds gehört.
 - b) Die Mitglieder der Liste C können jederzeit, spätestens jedoch zum Zeitpunkt der sechsten Wiederauffüllung der Mittel des Fonds, die Bestimmungen des vorstehenden Buchstabens a) überprüfen, hierbei den Erfahrungen jeder Unter-Liste bei der Anwendung dieser Bestimmungen Rechnung tragen und gegebenenfalls den Wortlaut dieses Buchstabens unter Berücksichtigung der in der Resolution 86/XVIII des Gouverneursrates dargelegten Grundsätze abändern.
 
@@ -554,9 +553,9 @@ Anlage II
 
 29. *Änderung der Absätze 1 bis 4, 7, 11 und 25 bis 29**.* Die Verfahren nach den Absätzen 1 bis 4, 7, 11 und 25 bis 29 dieser Anlage können von Zeit zu Zeit mit einer Zweidrittelmehrheit der Gesamtstimmenzahl des Gouverneursrates abgeändert werden. Sofern nicht anders vereinbart, wird jegliche Änderung der Absätze 1 bis 4, 7, 11 und 25 bis 29 mit ihrer Annahme wirksam.
 
-Geltungsbereich am 25. Februar 2015
+Geltungsbereich am 8. Juli 2020
 
-| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 13. Dezember | 1978 B | 13. Dezember | 1978 |
 | Ägypten | 11. Oktober | 1977 | 30. November | 1977 |
@@ -596,6 +595,7 @@ Geltungsbereich am 25. Februar 2015
 | El Salvador | 31. Oktober | 1977 | 30. November | 1977 |
 | Eritrea | 31. März | 1994 B | 31. März | 1994 |
 | Estland | 5. Dezember | 2012 B | 5. Dezember | 2012 |
+| Eswatini | 18. November | 1977 | 30. November | 1977 |
 | Fidschi | 28. März | 1978 B | 28. März | 1978 |
 | Finnland | 30. November | 1977 | 30. November | 1977 |
 | Frankreich* | 12. Dezember | 1977 | 12. Dezember | 1977 |
@@ -657,7 +657,6 @@ Geltungsbereich am 25. Februar 2015
 | Marshallinseln | 18. Februar | 2009 B | 18. Februar | 2009 |
 | Mauretanien | 26. Juni | 1979 B | 26. Juni | 1979 |
 | Mauritius | 29. Januar | 1979 B | 29. Januar | 1979 |
-| Mazedonien | 26. Januar | 1994 B | 26. Januar | 1994 |
 | Mexiko | 31. Oktober | 1977 | 30. November | 1977 |
 | Mikronesien | 16. Februar | 2015 B | 16. Februar | 2015 |
 | Moldau | 17. Januar | 1996 B | 17. Januar | 1996 |
@@ -675,6 +674,7 @@ Geltungsbereich am 25. Februar 2015
 | Niger | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Nigeria | 25. Oktober | 1977 | 30. November | 1977 |
 | Niue | 20. Juli | 2006 B | 20. Juli | 2006 |
+| Nordmazedonien | 26. Januar | 1994 B | 26. Januar | 1994 |
 | Norwegen | 8. Juli | 1977 | 30. November | 1977 |
 | Oman | 19. April | 1983 B | 19. April | 1983 |
 | Österreich | 12. Dezember | 1977 | 12. Dezember | 1977 |
@@ -685,6 +685,7 @@ Geltungsbereich am 25. Februar 2015
 | Paraguay | 23. März | 1979 B | 23. März | 1979 |
 | Peru | 6. Dezember | 1977 | 6. Dezember | 1977 |
 | Philippinen | 4. April | 1977 | 30. November | 1977 |
+| Polen | 29. Januar | 2020 B | 29. Januar | 2020 |
 | Portugal | 30. November | 1978 | 30. November | 1978 |
 | Ruanda | 29. November | 1977 | 30. November | 1977 |
 | Rumänien* | 25. November | 1977 | 30. November | 1977 |
@@ -710,7 +711,6 @@ Geltungsbereich am 25. Februar 2015
 | Sudan | 12. Dezember | 1977 | 12. Dezember | 1977 |
 | Südsudan | 22. Februar | 2012 B | 22. Februar | 2012 |
 | Suriname | 15. Februar | 1983 B | 15. Februar | 1983 |
-| Swasiland | 18. November | 1977 | 30. November | 1977 |
 | Syrien | 29. November | 1978 | 29. November | 1978 |
 | Tadschikistan | 26. Januar | 1994 B | 26. Januar | 1994 |
 | Tansania | 25. November | 1977 | 30. November | 1977 |
@@ -735,7 +735,7 @@ Geltungsbereich am 25. Februar 2015
 | Vietnam | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Zentralafrikanische Republik | 11. Dezember | 1978 B | 11. Dezember | 1978 |
 | Zypern | 20. Dezember | 1977 B | 20. Dezember | 1977 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org > Enregistrement et <br>Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org > Enregistrement et <br>Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1978 838
