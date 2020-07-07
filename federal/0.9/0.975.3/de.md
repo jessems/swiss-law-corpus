@@ -4,299 +4,176 @@ sr: "0.975.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/304"
 title: "Übereinkommen vom 10. Dezember 2014 der Vereinten Nationen über Transparenz in Investor-Staat-Schiedsverfahren auf der Grundlage von Verträgen"
 lang: "de"
-version: "2017-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/304/20171018/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-304-20171018-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/304/20200708/de/xml/fedlex-data-admin-ch-eli-cc-2017-304-20200708-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.975.3
 
-Übereinkommen der Vereinten Nationen
-über Transparenz in Investor-Staat-Schiedsverfahren
-auf der Grundlage von Verträgen
+AS **2017** 3083; BBl **2016** 4065
+
+Übersetzung
+
+Übereinkommen der Vereinten Nationen <br>über Transparenz in Investor-Staat-Schiedsverfahren <br>auf der Grundlage von Verträgen
+
 Abgeschlossen in New York am 10. Dezember 2014
-Von der Bundesversammlung genehmigt am 16. Dezember 20162
+
+Von der Bundesversammlung genehmigt am 16. Dezember 2016[^1]
+
 Ratifikationsurkunde von der Schweiz hinterlegt am 18. April 2017
+
 In Kraft getreten für die Schweiz am 18. Oktober 2017
 
-(Stand am 18. Oktober 2017)
+(Stand am 8. Juli 2020)
 
-Präambel
+*Präambel*
+
 Die Vertragsparteien dieses Übereinkommens,
-in der Erkenntnis des Nutzens von Schiedsverfahren als Methode zur Beilegung von
-Streitigkeiten, die im Rahmen internationaler Beziehungen entstehen können, sowie
-der umfangreichen und weit verbreiteten Verwendung von Schiedsverfahren für die
-Beilegung von Streitigkeiten zwischen Investoren und Staaten,
-auch in der Erkenntnis, dass Bestimmungen über Transparenz bei der Beilegung von
-Streitigkeiten zwischen Investoren und Staaten auf der Grundlage von Verträgen
-notwendig sind, um dem öffentlichen Interesse an solchen Schiedsverfahren Rechnung zu tragen,
-in der Überzeugung, dass die von der Kommission der Vereinten Nationen für
-internationales Handelsrecht am 11. Juli 2013 angenommenen Regeln über Transparenz in Investor-Staat-Schiedsverfahren auf der Grundlage von Verträgen
-(«UNCITRAL-Transparenzregeln»), die seit dem 1. April 2014 gelten, wesentlich
-zur Schaffung eines harmonisierten rechtlichen Rahmens für eine faire und effiziente Beilegung internationaler Investitionsstreitigkeiten beitragen würden,
-in Anbetracht der grossen Zahl bereits in Kraft befindlicher Verträge zum Schutz
-von Investitionen oder Investoren und der praktischen Bedeutung einer Förderung
-der Anwendung der UNCITRAL-Transparenzregeln auf Schiedsverfahren auf der
-Grundlage solcher bereits geschlossenen Investitionsschutzverträge,
+
+in der Erkenntnis des Nutzens von Schiedsverfahren als Methode zur Beilegung von Streitigkeiten, die im Rahmen internationaler Beziehungen entstehen können, sowie der umfangreichen und weit verbreiteten Verwendung von Schiedsverfahren für die Beilegung von Streitigkeiten zwischen Investoren und Staaten,
+
+auch in der Erkenntnis, dass Bestimmungen über Transparenz bei der Beilegung von Streitigkeiten zwischen Investoren und Staaten auf der Grundlage von Verträgen notwendig sind, um dem öffentlichen Interesse an solchen Schiedsverfahren Rechnung zu tragen,
+
+in der Überzeugung, dass die von der Kommission der Vereinten Nationen für internationales Handelsrecht am 11. Juli 2013 angenommenen Regeln über Transparenz in Investor-Staat-Schiedsverfahren auf der Grundlage von Verträgen («UNCITRAL-Transparenzregeln»), die seit dem 1. April 2014 gelten, wesentlich zur Schaffung eines harmonisierten rechtlichen Rahmens für eine faire und effiziente Beilegung internationaler Investitionsstreitigkeiten beitragen würden,
+
+in Anbetracht der grossen Zahl bereits in Kraft befindlicher Verträge zum Schutz von Investitionen oder Investoren und der praktischen Bedeutung einer Förderung der Anwendung der UNCITRAL-Transparenzregeln auf Schiedsverfahren auf der Grundlage solcher bereits geschlossenen Investitionsschutzverträge,
+
 auch in Anbetracht des Artikels 1 Absätze 2 und 9 der UNCITRAL-Transparenzregeln,
+
 haben Folgendes vereinbart:
 
-AS 2017 3083; BBl 2016 4065
-1
-Übersetzung des französischen Originaltextes
-2
-AS 2017 3081
+###### Art. 1 Anwendungsbereich
 
-1
+<sup>(1)</sup> Dieses Übereinkommen findet Anwendung auf Schiedsverfahren zwischen einem Investor und einem Staat oder einer Organisation der regionalen Wirtschaftsintegration, die auf der Grundlage eines vor dem 1. April 2014 geschlossenen Investitionsschutzvertrags durchgeführt werden («Investor-Staat-Schiedsverfahren»).
 
-0.975.3
-Art. 1
+<sup>(2)</sup> Der Begriff «Investitionsschutzvertrag» bezeichnet alle zwei- oder mehrseitigen Verträge, einschliesslich aller üblicherweise als Freihandelsübereinkünfte, Übereinkünfte über die wirtschaftliche Integration, Handels- und Investitionsrahmen- oder Kooperationsübereinkünfte oder zweiseitige Investitionsschutzverträge bezeichneten Verträge, die Bestimmungen zum Schutz von Investitionen oder Investoren sowie ein Recht der Investoren auf ein Schiedsverfahren gegen die Parteien des betreffenden Investitionsschutzvertrags enthalten.
 
-Investitionsschutz
+###### Art. 2 Anwendung der UNCITRAL-Transparenzregeln
 
-Anwendungsbereich
+## Zwei- oder mehrseitige Anwendung
 
-(1) Dieses Übereinkommen findet Anwendung auf Schiedsverfahren zwischen
-einem Investor und einem Staat oder einer Organisation der regionalen Wirtschaftsintegration, die auf der Grundlage eines vor dem 1. April 2014 geschlossenen Investitionsschutzvertrags durchgeführt werden («Investor-Staat-Schiedsverfahren»).
-(2) Der Begriff «Investitionsschutzvertrag» bezeichnet alle zwei- oder mehrseitigen
-Verträge, einschliesslich aller üblicherweise als Freihandelsübereinkünfte, Übereinkünfte über die wirtschaftliche Integration, Handels- und Investitionsrahmen- oder
-Kooperationsübereinkünfte oder zweiseitige Investitionsschutzverträge bezeichneten
-Verträge, die Bestimmungen zum Schutz von Investitionen oder Investoren sowie
-ein Recht der Investoren auf ein Schiedsverfahren gegen die Parteien des betreffenden Investitionsschutzvertrags enthalten.
-Art. 2
+<sup>(1)</sup> Die UNCITRAL-Transparenzregeln finden Anwendung auf alle Investor-Staat-Schiedsverfahren, gleichviel ob diese nach der UNCITRAL-Schiedsordnung eingeleitet werden oder nicht, in denen der Beklagte eine Vertragspartei ist, die keinen einschlägigen Vorbehalt nach Artikel 3 Absatz 1 Buchstabe a oder b angebracht hat, und in denen der Kläger einem Staat angehört, der eine Vertragspartei ist, die keinen einschlägigen Vorbehalt nach Artikel 3 Absatz 1 Buchstabe a angebracht hat.
 
-Anwendung der UNCITRAL-Transparenzregeln
+## Einseitiges Angebot der Anwendung
 
-Zwei- oder mehrseitige Anwendung
-(1) Die UNCITRAL-Transparenzregeln finden Anwendung auf alle Investor-StaatSchiedsverfahren, gleichviel ob diese nach der UNCITRAL-Schiedsordnung eingeleitet werden oder nicht, in denen der Beklagte eine Vertragspartei ist, die keinen
-einschlägigen Vorbehalt nach Artikel 3 Absatz 1 Buchstabe a oder b angebracht hat,
-und in denen der Kläger einem Staat angehört, der eine Vertragspartei ist, die keinen
-einschlägigen Vorbehalt nach Artikel 3 Absatz 1 Buchstabe a angebracht hat.
-Einseitiges Angebot der Anwendung
-(2) Finden die UNCITRAL-Transparenzregeln keine Anwendung nach Absatz 1, so
-sind sie auf ein Investor-Staat-Schiedsverfahren, gleichviel ob dieses nach der
-UNCITRAL-Schiedsordnung eingeleitet wird oder nicht, anzuwenden, wenn der
-Beklagte eine Vertragspartei ist, die keinen in Bezug auf dieses Investor-StaatSchiedsverfahren einschlägigen Vorbehalt nach Artikel 3 Absatz 1 angebracht hat,
-und der Kläger der Anwendung der UNCITRAL-Transparenzregeln zustimmt.
-Geltende Fassung der UNCITRAL-Transparenzregeln
-(3) Finden die UNCITRAL-Transparenzregeln Anwendung nach Absatz 1 oder 2,
-so gilt die neueste Fassung der Regeln, zu welcher der Beklagte keinen Vorbehalt
-nach Artikel 3 Absatz 2 angebracht hat.
-Art. 1 Abs. 7 der UNCITRAL-Transparenzregeln
-(4) Artikel 1 Absatz 7 letzter Satz der UNCITRAL-Transparenzregeln findet keine
-Anwendung auf Investor-Staat-Schiedsverfahren nach Absatz 1.
-Meistbegünstigungsklausel in einem Investitionsschutzvertrag
-(5) Die Vertragsparteien dieses Übereinkommens vereinbaren, dass sich ein Kläger
-nicht auf eine Meistbegünstigungsklausel berufen kann, um die Anwendung der
-UNCITRAL-Transparenzregeln nach diesem Übereinkommen zu erreichen oder zu
-verhindern.
+<sup>(2)</sup> Finden die UNCITRAL-Transparenzregeln keine Anwendung nach Absatz 1, so sind sie auf ein Investor-Staat-Schiedsverfahren, gleichviel ob dieses nach der UNCITRAL-Schiedsordnung eingeleitet wird oder nicht, anzuwenden, wenn der Beklagte eine Vertragspartei ist, die keinen in Bezug auf dieses Investor-Staat-Schiedsverfahren einschlägigen Vorbehalt nach Artikel 3 Absatz 1 angebracht hat, und der Kläger der Anwendung der UNCITRAL-Transparenzregeln zustimmt.
 
-2
+## Geltende Fassung der UNCITRAL-Transparenzregeln
 
-Transparenz in Investor-Staat-Schiedsverfahren auf der Grundlage
-von Verträgen. Übereink. der Vereinten Nationen
+<sup>(3)</sup> Finden die UNCITRAL-Transparenzregeln Anwendung nach Absatz 1 oder 2, so gilt die neueste Fassung der Regeln, zu welcher der Beklagte keinen Vorbehalt nach Artikel 3 Absatz 2 angebracht hat.
 
-Art. 3
+## Art. 1 Abs. 7 der UNCITRAL-Transparenzregeln
 
-0.975.3
+<sup>(4)</sup> Artikel 1 Absatz 7 letzter Satz der UNCITRAL-Transparenzregeln findet keine Anwendung auf Investor-Staat-Schiedsverfahren nach Absatz 1.
 
-Vorbehalte
+## Meistbegünstigungsklausel in einem Investitionsschutzvertrag
 
-(1) Eine Vertragspartei kann erklären:
-a)
+<sup>(5)</sup> Die Vertragsparteien dieses Übereinkommens vereinbaren, dass sich ein Kläger nicht auf eine Meistbegünstigungsklausel berufen kann, um die Anwendung der UNCITRAL-Transparenzregeln nach diesem Übereinkommen zu erreichen oder zu verhindern.
 
-dass sie dieses Übereinkommen nicht auf Investor-Staat-Schiedsverfahren
-auf der Grundlage eines spezifischen durch Titel und Namen seiner Parteien
-bezeichneten Investitionsschutzvertrags anwendet;
+###### Art. 3 Vorbehalte
 
-b)
+<sup>(1)</sup>
 
-dass Artikel 2 Absätze 1 und 2 keine Anwendung auf Investor-StaatSchiedsverfahren findet, die nach anderen spezifischen Schiedsregeln oder
-Verfahrensregeln als der UNCITRAL-Schiedsordnung durchgeführt werden
-und in denen sie Beklagte ist;
+Eine Vertragspartei kann erklären:
 
-c)
+- a) dass sie dieses Übereinkommen nicht auf Investor-Staat-Schiedsverfahren auf der Grundlage eines spezifischen durch Titel und Namen seiner Parteien bezeichneten Investitionsschutzvertrags anwendet;
+- b) dass Artikel 2 Absätze 1 und 2 keine Anwendung auf Investor-Staat-Schiedsverfahren findet, die nach anderen spezifischen Schiedsregeln oder Verfahrensregeln als der UNCITRAL-Schiedsordnung durchgeführt werden und in denen sie Beklagte ist;
+- c) dass Artikel 2 Absatz 2 keine Anwendung auf Investor-Staat-Schiedsverfahren findet, in denen sie Beklagte ist.
 
-dass Artikel 2 Absatz 2 keine Anwendung auf Investor-Staat-Schiedsverfahren findet, in denen sie Beklagte ist.
+<sup>(2)</sup> Bei einer Revision der UNCITRAL-Transparenzregeln kann eine Vertragspartei innerhalb von sechs Monaten nach der Beschlussfassung über die Revision erklären, dass sie die revidierte Fassung der Regeln nicht anwenden wird.
 
-(2) Bei einer Revision der UNCITRAL-Transparenzregeln kann eine Vertragspartei
-innerhalb von sechs Monaten nach der Beschlussfassung über die Revision erklären,
-dass sie die revidierte Fassung der Regeln nicht anwenden wird.
-(3) Die Vertragsparteien können in einer Urkunde mehrere Vorbehalte anbringen.
-In dieser Urkunde stellt jede Erklärung:
-a)
+<sup>(3)</sup>
 
-zu einem spezifischen Investitionsschutzvertrag nach Absatz 1 Buchstabe a;
+Die Vertragsparteien können in einer Urkunde mehrere Vorbehalte anbringen. In dieser Urkunde stellt jede Erklärung:
 
-b)
-
-zu spezifischen Schiedsregeln oder Verfahrensregeln nach Absatz 1 Buchstabe b;
-
-c)
-
-nach Absatz 1 Buchstabe c; oder
-
-d)
-
-nach Absatz 2;
+- a) zu einem spezifischen Investitionsschutzvertrag nach Absatz 1 Buchstabe a;
+- b) zu spezifischen Schiedsregeln oder Verfahrensregeln nach Absatz 1 Buchstabe b;
+- c) nach Absatz 1 Buchstabe c; oder
+- d) nach Absatz 2;
 
 einen gesonderten Vorbehalt dar, der nach Artikel 4 Absatz 6 gesondert zurückgenommen werden kann.
-(4) Nur die in diesem Artikel ausdrücklich zugelassenen Vorbehalte sind zulässig.
-Art. 4
 
-Anbringen von Vorbehalten
+<sup>(4)</sup> Nur die in diesem Artikel ausdrücklich zugelassenen Vorbehalte sind zulässig.
 
-(1) Mit Ausnahme von Vorbehalten nach Artikel 3 Absatz 2 kann eine Vertragspartei Vorbehalte jederzeit anbringen.
-(2) Bei der Unterzeichnung angebrachte Vorbehalte bedürfen der Bestätigung bei
-der Ratifikation, Annahme oder Genehmigung. Diese Vorbehalte werden zum
-Zeitpunkt des Inkrafttretens dieses Übereinkommens für die betreffende Vertragspartei wirksam.
-(3) Bei der Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder
-beim Beitritt zu ihm angebrachte Vorbehalte werden zum Zeitpunkt des Inkrafttretens dieses Übereinkommens für die betreffende Vertragspartei wirksam.
-(4) Mit Ausnahme der von einer Vertragspartei nach Artikel 3 Absatz 2 angebrachten Vorbehalte, die sofort mit ihrer Hinterlegung wirksam werden, erlangen Vorbehalte, die nach dem Inkrafttreten des Übereinkommens für diese Vertragspartei
-hinterlegt werden, zwölf Monate nach dem Datum ihrer Hinterlegung Wirksamkeit.
+###### Art. 4 Anbringen von Vorbehalten
 
-3
+<sup>(1)</sup> Mit Ausnahme von Vorbehalten nach Artikel 3 Absatz 2 kann eine Vertragspartei Vorbehalte jederzeit anbringen.
 
-0.975.3
+<sup>(2)</sup> Bei der Unterzeichnung angebrachte Vorbehalte bedürfen der Bestätigung bei der Ratifikation, Annahme oder Genehmigung. Diese Vorbehalte werden zum Zeitpunkt des Inkrafttretens dieses Übereinkommens für die betreffende Vertragspartei wirksam.
 
-Investitionsschutz
+<sup>(3)</sup> Bei der Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder beim Beitritt zu ihm angebrachte Vorbehalte werden zum Zeitpunkt des Inkrafttretens dieses Übereinkommens für die betreffende Vertragspartei wirksam.
 
-(5) Vorbehalte und deren Bestätigungen sind beim Depositar zu hinterlegen.
-(6) Jede Vertragspartei, die einen Vorbehalt nach diesem Übereinkommen anbringt,
-kann ihn jederzeit zurücknehmen. Diese Rücknahme ist beim Depositar zu hinterlegen und wird mit der Hinterlegung wirksam.
-Art. 5
+<sup>(4)</sup> Mit Ausnahme der von einer Vertragspartei nach Artikel 3 Absatz 2 angebrachten Vorbehalte, die sofort mit ihrer Hinterlegung wirksam werden, erlangen Vorbehalte, die nach dem Inkrafttreten des Übereinkommens für diese Vertragspartei hinterlegt werden, zwölf Monate nach dem Datum ihrer Hinterlegung Wirksamkeit.
 
-Anwendbarkeit auf Investor-Staat-Schiedsverfahren
+<sup>(5)</sup> Vorbehalte und deren Bestätigungen sind beim Depositar zu hinterlegen.
 
-Dieses Übereinkommen und alle Vorbehalte oder Rücknahmen von Vorbehalten
-finden ausschliesslich auf Investor-Staat-Schiedsverfahren Anwendung, die nach
-dem Datum des Inkrafttretens beziehungsweise Wirksamwerdens des Übereinkommens, des Vorbehalts oder der Rücknahme des Vorbehalts für jede der betreffenden
-Vertragsparteien eingeleitet werden.
-Art. 6
+<sup>(6)</sup> Jede Vertragspartei, die einen Vorbehalt nach diesem Übereinkommen anbringt, kann ihn jederzeit zurücknehmen. Diese Rücknahme ist beim Depositar zu hinterlegen und wird mit der Hinterlegung wirksam.
 
-Depositar
+###### Art. 5 Anwendbarkeit auf Investor-Staat-Schiedsverfahren
 
-Der Generalsekretär der Vereinten Nationen wird hiermit zum Depositar dieses
-Übereinkommens bestimmt.
-Art. 7
+Dieses Übereinkommen und alle Vorbehalte oder Rücknahmen von Vorbehalten finden ausschliesslich auf Investor-Staat-Schiedsverfahren Anwendung, die nach dem Datum des Inkrafttretens beziehungsweise Wirksamwerdens des Übereinkommens, des Vorbehalts oder der Rücknahme des Vorbehalts für jede der betreffenden Vertragsparteien eingeleitet werden.
 
-Unterzeichnung, Ratifikation, Annahme, Genehmigung, Beitritt
+###### Art. 6 Depositar
 
-(1) Dieses Übereinkommen liegt am 17. März 2015 in Port Louis (Mauritius) und
-danach am Sitz der Vereinten Nationen in New York zur Unterzeichnung auf für
-a) alle Staaten oder b) alle Organisationen der regionalen Wirtschaftsintegration, die
-aus Staaten zusammengesetzt und Parteien eines Investitionsschutzvertrags sind.
-(2) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
-durch die Unterzeichner dieses Übereinkommens.
-(3) Dieses Übereinkommen steht allen in Absatz 1 genannten Staaten oder Organisationen der regionalen Wirtschaftsintegration, die nicht Unterzeichner sind, ab dem
-Datum seiner Auflegung zur Unterzeichnung zum Beitritt offen.
-(4) Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden
-beim Depositar hinterlegt.
-Art. 8
+Der Generalsekretär der Vereinten Nationen wird hiermit zum Depositar dieses Übereinkommens bestimmt.
 
-Beteiligung von Organisationen der regionalen
-Wirtschaftsintegration
+###### Art. 7 Unterzeichnung, Ratifikation, Annahme, Genehmigung, Beitritt
 
-(1) Hinterlegt eine Organisation der regionalen Wirtschaftsintegration eine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, so unterrichtet sie den
-Depositar über die spezifischen durch Titel und Namen ihrer Parteien bezeichneten
-Investitionsschutzverträge, deren Partei sie ist.
-(2) Sofern in diesem Übereinkommen die Zahl der Vertragsparteien massgebend ist,
-zählt eine Organisation der regionalen Wirtschaftsintegration nicht als weitere
-Vertragspartei zusätzlich zu ihren Mitgliedstaaten, die Vertragsparteien sind.
+<sup>(1)</sup> Dieses Übereinkommen liegt am 17. März 2015 in Port Louis (Mauritius) und danach am Sitz der Vereinten Nationen in New York zur Unterzeichnung auf für a) alle Staaten oder b) alle Organisationen der regionalen Wirtschaftsintegration, die aus Staaten zusammengesetzt und Parteien eines Investitionsschutzvertrags sind.
 
-4
+<sup>(2)</sup> Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung durch die Unterzeichner dieses Übereinkommens.
 
-Transparenz in Investor-Staat-Schiedsverfahren auf der Grundlage
-von Verträgen. Übereink. der Vereinten Nationen
+<sup>(3)</sup> Dieses Übereinkommen steht allen in Absatz 1 genannten Staaten oder Organisationen der regionalen Wirtschaftsintegration, die nicht Unterzeichner sind, ab dem Datum seiner Auflegung zur Unterzeichnung zum Beitritt offen.
 
-Art. 9
+<sup>(4)</sup> Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden beim Depositar hinterlegt.
 
-0.975.3
+###### Art. 8 Beteiligung von Organisationen der regionalen Wirtschaftsintegration
 
-Inkrafttreten
+<sup>(1)</sup> Hinterlegt eine Organisation der regionalen Wirtschaftsintegration eine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, so unterrichtet sie den Depositar über die spezifischen durch Titel und Namen ihrer Parteien bezeichneten Investitionsschutzverträge, deren Partei sie ist.
 
-(1) Dieses Übereinkommen tritt sechs Monate nach Hinterlegung der dritten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
-(2) Vollzieht ein Staat oder eine Organisation der regionalen Wirtschaftsintegration
-die Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder den
-Beitritt zu ihm nach Hinterlegung der dritten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, so tritt dieses Übereinkommen für diesen Staat oder
-diese Organisation der regionalen Wirtschaftsintegration sechs Monate nach Hinterlegung der betreffenden Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
-Art. 10
+<sup>(2)</sup> Sofern in diesem Übereinkommen die Zahl der Vertragsparteien massgebend ist, zählt eine Organisation der regionalen Wirtschaftsintegration nicht als weitere Vertragspartei zusätzlich zu ihren Mitgliedstaaten, die Vertragsparteien sind.
 
-Änderung
+###### Art. 9 Inkrafttreten
 
-(1) Jede Vertragspartei kann durch Einreichung eines Änderungsvorschlags beim
-Generalsekretär der Vereinten Nationen eine Änderung dieses Übereinkommens
-vorschlagen. Der Generalsekretär übermittelt daraufhin den Vertragsparteien dieses
-Übereinkommens den Änderungsvorschlag mit der Aufforderung, ihm mitzuteilen,
-ob sie eine Konferenz der Vertragsparteien zur Beratung und Abstimmung über den
-Vorschlag befürworten. Befürwortet innerhalb von vier Monaten nach dem Datum
-der Übermittlung wenigstens ein Drittel der Vertragsparteien eine solche Konferenz,
-so beruft der Generalsekretär die Konferenz unter der Schirmherrschaft der Vereinten Nationen ein.
-(2) Die Konferenz der Vertragsparteien bemüht sich nach Kräften um eine Einigung
-durch Konsens über jede Änderung. Sind alle Bemühungen um einen Konsens
-erschöpft und wird kein Konsens erzielt, so ist als letztes Mittel eine Zweidrittelmehrheit der auf der Konferenz anwesenden und abstimmenden Vertragsparteien
-erforderlich, um die Änderung zu beschliessen.
-(3) Eine beschlossene Änderung wird vom Generalsekretär der Vereinten Nationen
-allen Vertragsparteien zur Ratifikation, Annahme oder Genehmigung vorgelegt.
-(4) Eine beschlossene Änderung tritt sechs Monate nach Hinterlegung der dritten
-Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft. Tritt eine Änderung
-in Kraft, so ist sie für diejenigen Vertragsparteien bindend, die ihre Zustimmung
-ausgedrückt haben, durch sie gebunden zu sein.
-(5) Bei Ratifikation, Annahme oder Genehmigung einer bereits in Kraft getretenen
-Änderung durch einen Staat oder eine Organisation der regionalen Wirtschaftsintegration tritt die Änderung für diesen Staat oder diese Organisation der regionalen
-Wirtschaftsintegration sechs Monate nach Hinterlegung der betreffenden Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
-(6) Jeder Staat oder jede Organisation der regionalen Wirtschaftsintegration, der
-beziehungsweise die nach dem Inkrafttreten der Änderung Vertragspartei des Übereinkommens wird, gilt als Vertragspartei des geänderten Übereinkommens.
+<sup>(1)</sup> Dieses Übereinkommen tritt sechs Monate nach Hinterlegung der dritten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 
-5
+<sup>(2)</sup> Vollzieht ein Staat oder eine Organisation der regionalen Wirtschaftsintegration die Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder den Beitritt zu ihm nach Hinterlegung der dritten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, so tritt dieses Übereinkommen für diesen Staat oder diese Organisation der regionalen Wirtschaftsintegration sechs Monate nach Hinterlegung der betreffenden Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 
-0.975.3
-Art. 11
+###### Art. 10 Änderung
 
-Investitionsschutz
+<sup>(1)</sup> Jede Vertragspartei kann durch Einreichung eines Änderungsvorschlags beim Generalsekretär der Vereinten Nationen eine Änderung dieses Übereinkommens vorschlagen. Der Generalsekretär übermittelt daraufhin den Vertragsparteien dieses Übereinkommens den Änderungsvorschlag mit der Aufforderung, ihm mitzuteilen, ob sie eine Konferenz der Vertragsparteien zur Beratung und Abstimmung über den Vorschlag befürworten. Befürwortet innerhalb von vier Monaten nach dem Datum der Übermittlung wenigstens ein Drittel der Vertragsparteien eine solche Konferenz, so beruft der Generalsekretär die Konferenz unter der Schirmherrschaft der Vereinten Nationen ein.
 
-Kündigung dieses Übereinkommens
+<sup>(2)</sup> Die Konferenz der Vertragsparteien bemüht sich nach Kräften um eine Einigung durch Konsens über jede Änderung. Sind alle Bemühungen um einen Konsens erschöpft und wird kein Konsens erzielt, so ist als letztes Mittel eine Zweidrittelmehrheit der auf der Konferenz anwesenden und abstimmenden Vertragsparteien erforderlich, um die Änderung zu beschliessen.
 
-(1) Eine Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
-Depositar gerichtete förmliche Notifikation kündigen. Die Kündigung wird zwölf
-Monate nach Eingang der Notifikation beim Depositar wirksam.
-(2) Dieses Übereinkommen findet auf Investor-Staat-Schiedsverfahren, die vor dem
-Wirksamwerden der Kündigung eingeleitet worden sind, weiterhin Anwendung.
+<sup>(3)</sup> Eine beschlossene Änderung wird vom Generalsekretär der Vereinten Nationen allen Vertragsparteien zur Ratifikation, Annahme oder Genehmigung vorgelegt.
+
+<sup>(4)</sup> Eine beschlossene Änderung tritt sechs Monate nach Hinterlegung der dritten Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft. Tritt eine Änderung in Kraft, so ist sie für diejenigen Vertragsparteien bindend, die ihre Zustimmung ausgedrückt haben, durch sie gebunden zu sein.
+
+<sup>(5)</sup> Bei Ratifikation, Annahme oder Genehmigung einer bereits in Kraft getretenen Änderung durch einen Staat oder eine Organisation der regionalen Wirtschaftsintegration tritt die Änderung für diesen Staat oder diese Organisation der regionalen Wirtschaftsintegration sechs Monate nach Hinterlegung der betreffenden Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
+
+<sup>(6)</sup> Jeder Staat oder jede Organisation der regionalen Wirtschaftsintegration, der beziehungsweise die nach dem Inkrafttreten der Änderung Vertragspartei des Übereinkommens wird, gilt als Vertragspartei des geänderten Übereinkommens.
+
+###### Art. 11 Kündigung dieses Übereinkommens
+
+<sup>(1)</sup> Eine Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den Depositar gerichtete förmliche Notifikation kündigen. Die Kündigung wird zwölf Monate nach Eingang der Notifikation beim Depositar wirksam.
+
+<sup>(2)</sup> Dieses Übereinkommen findet auf Investor-Staat-Schiedsverfahren, die vor dem Wirksamwerden der Kündigung eingeleitet worden sind, weiterhin Anwendung.
+
 Geschehen in einer Urschrift, wobei der arabische, chinesische, englische, französische, russische und spanische Wortlaut gleichermassen verbindlich ist.
-Zu Urkund dessen haben die unterzeichneten, hierzu von ihren Regierungen gehörig
-befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+
+*Zu Urkund dessen* haben die unterzeichneten, hierzu von ihren Regierungen gehörig befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. Mai 20173
-Vertragsstaaten
+Geltungsbereich am 8. Juli 2020
 
-Ratifikation
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Gambia | 28. September | 2018 | 28. März | 2019 |
+| Kamerun | 18. Juni | 2018 | 18. Dezember | 2018 |
+| Kanada | 12. Dezember | 2016 | 18. Oktober | 2017 |
+| Mauritius | 5. Juni | 2015 | 18. Oktober | 2017 |
+| Schweiz | 18. April | 2017 | 18. Oktober | 2017 |
 
-Inkrafttreten
-
-Kanada
-Mauritius
-Schweiz
-
-12. Dezember 2016
-5. Juni
-2015
-18. April
-2017
-
-18. Oktober
-18. Oktober
-18. Oktober
-
-3
-
-6
-
-2017
-2017
-2017
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+[^1]: AS 2017 3081
