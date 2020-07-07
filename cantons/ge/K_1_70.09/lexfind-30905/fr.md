@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.09"
 title: "Règlement régissant le dispositif d'urgence en cas de pics de pollution atmosphérique"
 lang: "fr"
-version: "2020-01-15"
-source: "https://www.lexfind.ch/tolv/182462/fr"
+version: "2020-07-08"
+source: "https://www.lexfind.ch/tolv/189201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30905"
 format: "pdf"
 ---
@@ -34,8 +34,8 @@ Art. 1 Champ d'application
 d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997 (ci-après : la loi).
 2 Le présent règlement s'applique aux polluants suivants :
 a) particules fines (ci-après : PM10);
-b) ozone (ci-après : O3);
-c) dioxyde d'azote (ci-après : NO2).
+b) ozone (ci-après : O 3);
+c) dioxyde d'azote (ci-après : NO 2).
 Art. 2 Compétences et coordination
 1 Le département chargé des transports est l'autorité compétente pour ordonner, par voie d'arrêté départemental immédiatement exécutoire, les mesures prévues par le présent
 règlement, ainsi que leur levée.
@@ -44,10 +44,14 @@ mentionnés à l'article 1, alinéa 2, et pour aviser les autorités compétente
 3 Le département chargé de la santé définit les recommandations sanitaires liées aux différents niveaux.
 Art. 3 Stations de mesure de la pollution atmosphérique
 Le réseau d'observation de la pollution atmosphérique à Genève (ci-après : réseau d’observation) est constitué de stations de mesure de la qualité de l'air du canton qui permettent aux
-autorités cantonales de surveiller, en continu, les concentrations dans l'air des PM10, de l'O3 et du NO2.
+autorités cantonales de surveiller, en continu, les concentrations dans l'air des PM10, de l'O3 et du NO 2.
 Art. 4 Méthodes de détermination
-1 Pour les PM10 et le NO2, les mesurages déterminants sont les concentrations moyennes relevées sur 24 heures.
-2 Pour l'O3,les mesurages déterminants sont les concentrations moyennes relevées sur une heure dans les 24 heures précédant le relevage.
+1 Pour les PM10 et le NO , les mesurages déterminants sont les concentrations moyennes relevées sur 24 heures.
+2
+
+2 Pour l'O ,les mesurages déterminants sont les concentrations moyennes relevées sur une heure dans les 24 heures précédant le relevage.
+3
+
 Art. 5 Macarons
 1 Les macarons prévus à l'article 15E, alinéa 4, de la loi, sont définis dans l'annexe.
 2 Le prix du macaron est de 5 francs, ce qui correspond à son coût de production et de distribution. Le macaron peut être acquis notamment auprès :
@@ -65,7 +69,8 @@ e) les véhicules militaires;
 f) les convois spéciaux;
 g) les véhicules des corps consulaires et diplomatiques;
 h) les voitures automobiles de travail;
-i) les cycles et les cyclomoteurs.
+i) les cycles et les cyclomoteurs;
+j) les véhicules des pompes funèbres servant au transport de personnes décédées. (1)
 6 Les définitions des véhicules mentionnés à l'alinéa 5 sont celles prévues par l'ordonnance fédérale concernant les exigences techniques requises pour les véhicules routiers, du 19
 juin 1995.
 7 Les macarons français sont reconnus.
@@ -95,11 +100,14 @@ Art. 9 Niveau d'alerte 2
 Lorsque le deuxième niveau d'alerte est activé, outre les mesures définies au niveau 1, les mesures suivantes sont appliquées :
 a) la gratuité de tous les billets de l'offre de transport Unireso dès le lendemain de l'annonce du niveau d'alerte;
 b) l'interdiction temporaire de circulation pour les véhicules munis du macaron numéro 4 défini dans l'annexe.
+
 Art. 10 Niveau d'alerte 3
 Lorsque le troisième niveau d'alerte est activé, outre les mesures prévues aux niveaux 1 et 2, les mesures suivantes sont appliquées :
 a) l'interdiction des feux en plein air et des feux de confort en cas de pics de pollution aux PM10;
-
 b) l'interdiction temporaire de circuler pour les véhicules munis du macaron numéro 3 défini dans l'annexe.
+Art. 10A(1) Prévisions météorologiques
+L'activation d'un niveau d'alerte est soumise à des prévisions météorologiques indiquant des conditions propices à la stagnation ou à l'augmentation de la concentration dans l'air d'au
+moins un des polluants désignés à l'article 1, alinéa 2.
 
 Section 2 Seuils de déclenchement et de levée des mesures
 Art. 11 Particules fines – PM10
@@ -108,23 +116,25 @@ Art. 11 Particules fines – PM10
 3 Le niveau d'alerte 3 est activé lorsque les mesurages indiquent un dépassement de :
 a) 50 µg/m 3 dans 2 stations du réseau d’observation pendant 4 jours consécutifs, ou
 b) 75 µg/m3 dans 2 stations du réseau d’observation pendant 2 jours consécutifs, ou
-c) 75 µg/m3 dans 3 stations de mesure dans 2 cantons romands différents.
-Art. 12 Ozone – O3
+c) 75 µg/m3 dans au moins 3 stations de mesure dans au moins 2 cantons romands, dont le canton de Genève. (1)
+Art. 12 Ozone – O 3
 1 Le niveau d'alerte 1 est activé lorsque les prévisions indiquent un dépassement de 180 µg/m 3 dans les jours suivants.
 2 Le niveau d'alerte 2 est activé lorsque les mesurages indiquent un dépassement de :
 a) 180 µg/m3 dans 1 station du réseau d’observation pendant 3 heures consécutives, ou
-b) 180 µg/m3 dans au moins 3 stations de mesure dans au moins 2 cantons romands différents.
+b) 180 µg/m3 dans au moins 3 stations de mesure dans au moins 2 cantons romands, dont le canton de Genève. (1)
 3 Le niveau d'alerte 3 est activé lorsque les mesurages indiquent un dépassement de :
 a) 180 µg/m3 dans 2 stations du réseau d’observation sur 4 jours consécutifs, ou
 b) 200 µg/m3 dans 2 stations du réseau d’observation sur 2 jours consécutifs.
-Art. 13 Dioxyde d'azote – NO2
+Art. 13 Dioxyde d'azote – NO 2
 1 Le niveau d'alerte 1 est activé lorsque les prévisions indiquent un dépassement de 80 µg/m 3 dans les jours suivants.
 2 Le niveau d'alerte 2 est activé lorsque les mesurages indiquent un dépassement de 80 µg/m 3 dans 1 station du réseau d’observation pendant 24 heures.
 3 Le niveau d'alerte 3 est activé lorsque les mesurages indiquent un dépassement de :
 a) 80 µg/m 3 dans 2 stations du réseau d’observation pendant 4 jours consécutifs, ou
 b) 100 µg/m3 dans 2 stations du réseau d’observation pendant 2 jours consécutifs.
 Art. 14 Levée des mesures
-1 La levée des mesures est ordonnée lorsque les mesurages relevés pour le PM10, l'O3 ou le NO2 indiquent une baisse de leur concentration en-dessous des seuils de déclenchement
+1 La levée des mesures est ordonnée lorsque les mesurages relevés pour le PM10, l'O ou le NO indiquent une baisse de leur concentration en-dessous des seuils de déclenchement
+3
+2
 du niveau d'alerte 1 pendant 24 heures, dans toutes les stations de mesure.
 2 Elle peut également être ordonnée lorsque les prévisions météorologiques indiquent des conditions propices à la baisse des concentrations dans l'air des polluants en-dessous des
 seuils de déclenchement du niveau d'alerte 1.
@@ -161,11 +171,14 @@ Entrée en vigueur
 15.01.2020
 
 10.01.2020
+01.07.2020
 
 10.01.2020
+08.07.2020
 
-Modification et commentaire :
+Modifications et commentaire :
 a. Décision de la chambre constitutionnelle de la Cour de justice du 10 janvier 2020 sur effet suspensif (ad 15) ACST/2/2020
+1. n. : 5/5j, 10A; n.t. : 11/3c, 12/2b
 
 RÉPUBLIQUE ET
 
