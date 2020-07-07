@@ -4,14 +4,14 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.)"
 lang: "it"
-version: "2019-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20190910/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20190910-it-xml.xml"
+version: "2020-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20200708/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20200708-it-xml-9.xml"
 format: "akn"
 ---
 
 0.972.0
 
-RU **1978** 840; FF **1977** I 1137
+<sup></sup>RU **1978** 840; FF **1977** I 1137
 
 Traduzione
 
@@ -19,7 +19,7 @@ Accordo<br>per l’istituzione di un Fondo internazionale<br>di sviluppo agricol
 
 Conchiuso a Roma il 13 giugno 1976<br>Approvato dall’Assemblea federale il 24 giugno 1977[^1]<br>Ratificato con strumento depositato dalla Svizzera il 21 ottobre 1977<br>Entrato in vigore per la Svizzera il 30 novembre 1977
 
-(Stato 10 settembre 2019)
+(Stato 8 luglio 2020)
 
 *Preambolo*
 
@@ -371,105 +371,101 @@ Allegato I
 
 | Categoria I | Categoria II | Categoria III |
 |---|---|---|
-| Australia Austria Belgio Canada Danimarca Finlandia Francia Germania Giappone Irlanda Italia Lussemburgo Norvegia Nuova Zelanda Paesi Bassi Regno Unito di [tab]Gran Bretagna e[tab]d’Irlanda del Nord Spagna Stati Uniti d’America Svezia Svizzera | Algeria Arabia Saudita Emirati arabi uniti Gabon Indonesia Irak Iran Kuwait Libia Nigeria Qatar Venezuela | Argentina Bangladesh Bolivia Botswana Brasile Camerun Capo Verde Ciad Cile Colombia Congo (Brazzaville) Congo (Kinshasa) Corea (Sud) Costarica Cuba Ecuador Egitto El Salvador Etiopia Filippine Ghana Giamaica Grecia Guatemala Guinea Haiti Honduras India Israele[^26] Kenya Liberia Mali Malta Marocco Messico Nicaragua Pakistan Panama Papuasia-Nuova Guinea Perù Portogallo Repubblica Dominicana Romania Rwanda Senegal Serbia Sierra Leone Siria Somalia Sri Lanka Sudan Swaziland Tanzania<br>Thailandia Tunisia Turchia Uganda Uruguay Zambia |
+| Australia Austria Belgio Canada Danimarca Finlandia Francia Germania Giappone Irlanda Italia Lussemburgo Norvegia Nuova Zelanda Paesi Bassi [tab]Regno Unito di Gran Bretagna e d’Irlanda del Nord Spagna Stati Uniti d’America Svezia Svizzera | Algeria Arabia Saudita Emirati arabi uniti Gabon Indonesia Irak Iran Kuwait Libia Nigeria Qatar Venezuela | Argentina Bangladesh Bolivia Botswana Brasile Camerun Capo Verde Ciad Cile Colombia Congo (Brazzaville) Congo (Kinshasa) Corea (Sud) Costarica Cuba Ecuador Egitto El Salvador Etiopia Filippine Ghana Giamaica Grecia Guatemala Guinea Haiti Honduras India Israele[^26] Kenya Liberia Mali Malta Marocco Messico Nicaragua Pakistan Panama Papuasia-Nuova Guinea Perù Portogallo Repubblica Dominicana Romania Rwanda Senegal Serbia Sierra Leone Siria Somalia Sri Lanka Sudan Swaziland Tanzania Thailandia Tunisia Turchia Uganda Uruguay Zambia |
 
 # Parte seconda – Annunci di contributi iniziali<sup>a</sup>
 
 (Le osservazioni si trovano alla fine di questa parte)
 
-| Stati | Unità monetaria | Ammontare | Equivalente<br>in DSP<sup>b</sup> |  |  |
+| Stati | Unità monetaria | Ammontare |  |  | Equivalente in DSP<sup>b</sup> |
 |---|---|---|---|---|---|
 | Categoria I |  |  |  |  |  |
-| Australia | Dollaro australiano | 8 000 000 | <sup>c</sup> | 8 609 840 |  |
-| Austria | Dollaro S.U. | 4 800 000 | <sup>c</sup> | 4 197 864 |  |
-| Belgio | Franco belga<br>Dollaro S.U. | 500 000 000<br>1 000 000 | ⎫<br>⎬<br>⎭ | c | 11 930 855 |
-| Canada | Dollaro canadese | 33 000 000 |  | 29 447 446 |  |
-| Danimarca | Dollaro S.U. | 7 500 000 | <sup>c</sup> | 6 559 163 |  |
-| Finlandia | Marco finlandese | 12 000 000 | <sup>c</sup> | 2 692 320 |  |
-| Francia | Dollaro S.U. | 25 000 000 | <sup>*</sup> | 21 863 875 |  |
-| Germania | Dollaro S.U. | 55 000 000 | <sup>c d</sup> | 48 100 525 |  |
-| Giappone | Dollaro S.U. | 55 000 000 | <sup>c</sup> | 48 100 525 |  |
-| Irlanda | Lira sterlina | 570 000 | <sup>c</sup> | 883 335 |  |
-| Italia | Dollaro S.U. | 25 000 000 | <sup>c</sup> | 21 863 875 |  |
-| Lussemburgo | DTS | 320 000 | <sup>c</sup> | 320 000 |  |
-| Norvegia | Corona norvegese<br>Dollaro S.U. | 75 000 000<br>9 981 851 | ⎫<br>⎬<br>⎭ | <sup>c</sup> ** | 20 612 228 |
-| Nuova Zelanda | Dollaro neozelandese | 2 000 000 | <sup>c</sup> | 1 721 998 |  |
-| Paesi Bassi | Fiorino<br>Dollaro S.U. | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ |  | 34 594 265 |
-| Regno Unito di [tab]Gran Bretagna [tab]e d’Irlanda del Nord | Lira sterlina | 18 000 000 |  | 27 894 780 |  |
-| Spagna | Dollaro S.U. | 2 000 000 | <sup>e</sup> | 1 749 110 |  |
-| Stati Uniti d’America | Dollaro S.U. | 200 000 000 |  | 174 911 000 |  |
-| Svezia | Corona svedese<br>Dollaro S.U. | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ | *** | 22 325 265 |
-| Svizzera | Franco svizzero | 22 000 000 | <sup>c</sup> | 7 720 790 |  |
-| Totale parziale | 496 149 059 |  |  |  |  |
+| Australia | Dollaro australiano | 8 000 000 |  | <sup>c</sup> | 8 609 840 |
+| Austria | Dollaro S.U. | 4 800 000 |  | <sup>c</sup> | 4 197 864 |
+| Belgio | Franco belga Dollaro S.U. | 500 000 000 1 000 000 | [Bild] | <sup>c</sup> | 11 930 855 |
+| Canada | Dollaro canadese | 33 000 000 |  |  | 29 447 446 |
+| Danimarca | Dollaro S.U. | 7 500 000 |  | <sup>c</sup> | 6 559 163 |
+| Finlandia | Marco finlandese | 12 000 000 |  | <sup>c</sup> | 2 692 320 |
+| Francia | Dollaro S.U. | 25 000 000 |  | * | 21 863 875 |
+| Germania | Dollaro S.U. | 55 000 000 |  | <sup>c d</sup> | 48 100 525 |
+| Giappone | Dollaro S.U. | 55 000 000 |  | <sup>c</sup> | 48 100 525 |
+| Irlanda | Lira sterlina | 570 000 |  | <sup>c</sup> | 883 335 |
+| Italia | Dollaro S.U. | 25 000 000 |  | <sup>c</sup> | 21 863 875 |
+| Lussemburgo | DTS | 320 000 |  | <sup>c</sup> | 320 000 |
+| Norvegia | Corona norvegese Dollaro S.U. | 75 000 000 9 981 851 | [Bild] | <sup>c</sup>** | 20 612 228 |
+| Nuova Zelanda | Dollaro neozelandese | 2 000 000 |  | <sup>c</sup> | 1 721 998 |
+| Paesi Bassi | Fiorino Dollaro S.U. | 100 000 000 3 000 000 | [Bild] |  | 34 594 265 |
+| [tab]Regno Unito di Gran Bretagna e d’Irlanda del Nord | Lira sterlina | 18 000 000 |  |  | 27 894 780 |
+| Spagna | Dollaro S.U. | 2 000 000 |  | <sup>e</sup> | 1 749 110 |
+| Stati Uniti d’America | Dollaro S.U. | 200 000 000 |  |  | 174 911 000 |
+| Svezia | Corona svedese Dollaro S.U. | 100 000 000 3 000 000 | [Bild] | *** | 22 325 265 |
+| Svizzera | Franco svizzero | 22 000 000 |  | <sup>c</sup> | 7 720 790 |
+| Totale parziale |  |  |  |  | 496 149 059 |
 | Categoria II |  |  |  |  |  |
-| Algeria | Dollaro S.U. | 10 000 000 |  | 8 745 550 |  |
-| Arabia Saudita | Dollaro S.U. | 105 500 000 |  | 92 265 553 |  |
-| Emirati arabi uniti | Dollaro S.U. | 16 500 000 |  | 14 430 158 |  |
-| Gabon | Dollaro S.U. | 500 000 |  | 437 278 |  |
-| Indonesia | Dollaro S.U. | 1 250 000 |  | 1 093 194 |  |
-| Irak | Dollaro S.U. | 20 000 000 |  | 17 491 100 |  |
-| Iran | Dollaro S.U. | 124 750 000 |  | 109 100 736 |  |
-| Kuwait | Dollaro S.U. | 36 000 000 |  | 31 483 980 |  |
-| Nigeria | Dollaro S.U. | 26 000 000 |  | 22 738 430 |  |
-| Qatar | Dollaro S.U. | 9 000 000 |  | 7 870 995 |  |
-| Libia | Dollaro S.U. | 20 000 000 |  | 17 491 100 |  |
-| Venezuela | Dollaro S.U. | 66 000 000 |  | 57 720 630 |  |
-| Ammontare parziale | 380 868 704 |  |  |  |  |
+| Algeria | Dollaro S.U. | 10 000 000 |  |  | 8 745 550 |
+| Arabia Saudita | Dollaro S.U. | 105 500 000 |  |  | 92 265 553 |
+| Emirati arabi uniti | Dollaro S.U. | 16 500 000 |  |  | 14 430 158 |
+| Gabon | Dollaro S.U. | 500 000 |  |  | 437 278 |
+| Indonesia | Dollaro S.U. | 1 250 000 |  |  | 1 093 194 |
+| Irak | Dollaro S.U. | 20 000 000 |  |  | 17 491 100 |
+| Iran | Dollaro S.U. | 124 750 000 |  |  | 109 100 736 |
+| Kuwait | Dollaro S.U. | 36 000 000 |  |  | 31 483 980 |
+| Nigeria | Dollaro S.U. | 26 000 000 |  |  | 22 738 430 |
+| Qatar | Dollaro S.U. | 9 000 000 |  |  | 7 870 995 |
+| Libia | Dollaro S.U. | 20 000 000 |  |  | 17 491 100 |
+| Venezuela | Dollaro S.U. | 66 000 000 |  |  | 57 720 630 |
+| Ammontare parziale |  |  |  |  | 380 868 704 |
 
-| Stati | Unità monetaria | Ammontare |  | Equivalente in DSP<sup>b)</sup> |  |
+| Stati | Unità monetaria | Ammontare |  |  | Equivalente in DSP<sup>b)</sup> |
 |---|---|---|---|---|---|
 |  |  |  |  | Moneta liberamente convertibile | Moneta non liberamente convertibile |
 | Categoria III |  |  |  |  |  |
 | Argentina | Peso argentino | 240 000 000 | <sup>f</sup> |  | 1 499 237 |
-| Bangladesh | Taka | Equivalente di<br>500 000<br>dollari S.U. |  |  | 437 278 |
+| Bangladesh | Taka | Equivalente di 500 000 dollari S.U. |  |  | 437 278 |
 | Cile | Dollaro S.U. | 50 000 |  | 43 728 |  |
-| Egitto | Lira egiziana | Equivalente di<br>300 000<br>dollari S.U. |  |  | 262 367 |
+| Egitto | Lira egiziana | Equivalente di 300 000 dollari S.U. |  |  | 262 367 |
 | Ecuador | Dollaro S.U. | 25 000 |  | 21 864 |  |
 | Ghana | Dollaro S.U. | 100 000 |  | 87 456 |  |
 | Guinea | Syli | 25 000 000 | <sup>c</sup> |  | 1 012 145 |
 | Honduras | Dollaro S.U. | 25 000 |  | 21 864 |  |
-| India | Dollaro S.U.<br>Rupia indiana | 2 500 000<br>Equivalente di<br>2 500 000<br>dollari S.U. |  | 2 186 388 | 2 186 388 |
-| Israele | Lira israeliana | Equivalente di<br>150 000<br>dollari S.U. | <sup>c</sup> <sup>g</sup> |  | 131 183 |
-| Kenya | Scellino keniota | Equivalente di<br>1 000 000<br>dollari S.U. |  |  | 874 555 |
+| India | Dollaro S.U. Rupia indiana | 2 500 000 Equivalente di 2 500 000 dollari S.U. |  | 2 186 388 | 2 186 388 |
+| Israele | Lira israeliana | Equivalente di 150 000 dollari S.U. | <sup>c g</sup> |  | 131 183 |
+| Kenya | Scellino keniota | Equivalente di 1 000 000 dollari S.U. |  |  | 874 555 |
 | Messico | Dollaro S.U. | 5 000 000 |  | 4 372 775 |  |
 | Nicaragua | Cordoba | 200 000 |  |  | 24 894 |
 | Uganda | Scellino ugandese | 200 000 |  |  | 20 832 |
-| Pakistan | Dollaro S.U.<br>Rupia pakistana | 500 000<br>Equivalente di<br>500 000<br>dollari S.U. |  | 437 278 | 437 278 |
+| Pakistan | Dollaro S.U. Rupia pakistana | 500 000 Equivalente di 500 000 dollari S.U. |  | 437 278 | 437 278 |
 | Filippine | Dollaro S.U. <sup>h</sup> | 250 000 | <sup>h</sup> | 43 728 | 174 911 |
 | Siria | Lira siriana | 500 000 |  |  | 111 409 |
-| Corea (Sud) | Dollaro S.U.<br>Won | 100 000<br>Equivalente di<br>100 000<br>dollari S.U. |  | 87 456 | 87 456 |
+| Corea (Sud) | Dollaro S.U. Won | 100 000 Equivalente di 100 000 dollari S.U. |  | 87 456 | 87 456 |
 | Tanzania | Scellino tanzaniano | 300 000 |  |  | 31 056 |
 | Camerun | Dollaro S.U. | 10 000 |  | 8 746 |  |
-| Romania | Leu | Equivalente di<br>1 000 000<br>dollari S.-U. |  |  | 874 555 |
+| Romania | Leu | Equivalente di 1 000 000 dollari S.-U. |  |  | 874 555 |
 | Sierra Leone | Leone | 20 000 |  |  | 15 497 |
-| Sri Lanka | Dollaro S.U.<br>Rupia dello Sri Lanka | 500 000<br>Equivalente di<br>500 000<br>dollari S.U. |  | 437 278 | 437 278 |
+| Sri Lanka | Dollaro S.U. Rupia dello Sri Lanka | 500 000 Equivalente di 500 000 dollari S.U. |  | 437 278 | 437 278 |
 | Thailandia | Dollaro S.U. | 100 000 |  | 87 456 |  |
 | Tunisia | Dinaro tunisino | 50 000 |  |  | 100 621 |
-| Turchia | Lira turca | Equivalente di<br>100 000<br>dollari S.U. |  |  | 87 456 |
-| Jugoslavia | Dinaro jugoslavo | Equivalente di<br>300 000<br>dollari S.U. |  |  | 262 367 |
+| Turchia | Lira turca | Equivalente di 100 000 dollari S.U. |  |  | 87 456 |
+| Jugoslavia | Dinaro jugoslavo | Equivalente di 300 000 dollari S.U. |  |  | 262 367 |
 | Totale parziale |  | 7 836 017 | 9 068 763 |  |  |
 | Totale, moneta liberamente convertibile |  | 884 853 780 | <sup>i</sup> |  |  |
-| Totale generale (moneta liberamente convertibile [tab]e non liberamente convertibile) |  | <br>893 922 543 |  |  |  |
-
-Osservazioni
-
-| <sup>a</sup> | Con riserva dell’approvazione legislativa eventualmente necessaria. |
-|---|---|
-| <sup>b</sup> | Diritti speciali di prelievo (DSP) del Fondo monetario internazionale al valore del<br>10 giu. 1976. Tali equivalenti sono indicati unicamente per informazione,<br>conformemente alla Sez. 2a) dell’art. 5 dell’Acc., restando inteso che i contributi (quote) iniziali annunciati saranno pagabili, conformemente alle disposizioni della Sez. 2a) <br>dell’art. 4 dell’Acc. , secondo l’ammontare e nella valuta specificati dagli Stati. |
-| <sup>c</sup> | Pagabili in tre quote. |
-| <sup>d</sup> | Compreso un contributo suppletivo di 3 milioni di dollari S.U. annunciato con riserva dei provvedimenti di bilancio necessari per l’esercizio 1977. |
-| <sup>e</sup> | Pagabili in due quote. |
-| <sup>f</sup> | Da utilizzare sul territorio argentino per il pagamento di beni e servizi occorrenti al Fondo. |
-| <sup>g</sup> | Utilizzabili per l’assistenza tecnica. |
-| <sup>h</sup> | Di cui 200 000 dollari S.U. annunciati con riserva di conferma; devono parimente essere confermate le modalità di pagamento e la valuta impiegata. Tale somma è stata<br>provvisoriamente registrata nella colonna delle valute non liberamente convertibili. |
-| <sup>i</sup> | Equivalente a 1 011 776 023 dollari S.U. il 10 giu. 1976. |
-| * | La somma effettivamente pagata è di 127 500 000 franchi francesi. |
-| ** | La somma effettivamente pagata è di 130 000 000 corone norvegesi. |
-| *** | La somma effettivamente pagata è di 115 000 000 corone svedesi. |
+| Totale generale (moneta liberamente convertibile e non liberamente convertibile) |  | 893 922 543 |  |  |  |
+| Osservazioni <sup>a</sup> Con riserva dell’approvazione legislativa eventualmente necessaria. |  |  |  |  |  |
+| <sup>b</sup> Diritti speciali di prelievo (DSP) del Fondo monetario internazionale al valore del 10 giu. 1976. Tali equivalenti sono indicati unicamente per informazione, conformemente alla Sez. 2a) dell’art. 5 dell’Acc., restando inteso che i contributi (quote) iniziali annunciati saranno pagabili, conformemente alle disposizioni della Sez. 2a) dell’art. 4 dell’Acc., secondo l’ammontare e nella valuta specificati dagli Stati. |  |  |  |  |  |
+| <sup>c</sup> Pagabili in tre quote. |  |  |  |  |  |
+| <sup>d</sup> Compreso un contributo suppletivo di 3 milioni di dollari S.U. annunciato con riserva dei provvedimenti di bilancio necessari per l’esercizio 1977. |  |  |  |  |  |
+| <sup>e</sup> Pagabili in due quote. |  |  |  |  |  |
+| <sup>f</sup> Da utilizzare sul territorio argentino per il pagamento di beni e servizi occorrenti al Fondo. |  |  |  |  |  |
+| <sup>g</sup> Utilizzabili per l’assistenza tecnica. |  |  |  |  |  |
+| <sup>h</sup> Di cui 200 000 dollari S.U. annunciati con riserva di conferma; devono parimente essere confermate le modalità di pagamento e la valuta impiegata. Tale somma è stata provvisoriamente registrata nella colonna delle valute non liberamente convertibili. |  |  |  |  |  |
+| <sup>i</sup> Equivalente a 1 011 776 023 dollari S.U. il 10 giu. 1976. |  |  |  |  |  |
+| * La somma effettivamente pagata è di 127 500 000 franchi francesi. |  |  |  |  |  |
+| ** La somma effettivamente pagata è di 130 000 000 corone norvegesi. |  |  |  |  |  |
+| *** La somma effettivamente pagata è di 115 000 000 corone svedesi. |  |  |  |  |  |
 
 Allegato II
 
-# Ripartizione dei voti ed elezione dei membri del Consiglio di amministrazione
+# Ripartizione dei voti ed elezione dei membri <br>del Consiglio di amministrazione
 
 1. A opportuni intervalli, e osservando le procedure definite al paragrafo 29 del presente allegato, il Consiglio dei Governatori stabilisce la ripartizione tra i Membri del Fondo dei seggi di membro e di supplente in seno al Consiglio di amministrazione tenendo conto: i) della necessità di rafforzare e salvaguardare la mobilizzazione di risorse per il Fondo; ii) della necessità di garantire una ripartizione geografica equa dei seggi in questione; e iii) del ruolo dei Paesi Membri in sviluppo nella conduzione del Fondo.
 
@@ -534,11 +530,11 @@ Allegato II
 
 23. I nominativi dei membri e dei supplenti eletti, i loro rispettivi mandati e l’elenco dei titolari e dei supplenti vengono comunicati al Presidente del Fondo.
 
-Votazione in seno al Consiglio di amministrazione
+#### Votazione in seno al Consiglio di amministrazione
 
 24. Per il conteggio dei voti in seno al Consiglio di amministrazione, il totale dei voti dei Paesi di ogni sottoelenco è ripartito in egual misura tra i Membri del sottoelenco interessato.
 
-Modifiche
+#### Modifiche
 
 25. La Parte terza del presente allegato (paragrafi 12 a 24) può essere talora modificata con la maggioranza dei due terzi dei Paesi Membri della lista C. Il Presidente del Fondo è informato di ogni modifica apportata alla Parte terza del presente allegato.
 
@@ -552,7 +548,7 @@ Modifiche
 
 29. *Modifica dei paragrafi 1–4, 7, 11 e 25–29.* Le procedure definite nei paragrafi 1–4, 7, 11 e 25–29 del presente allegato possono talora essere modificate con la maggioranza dei due terzi del totale dei voti del Consiglio dei Governatori. Salvo diversa decisione, tutte le modifiche relative ai paragrafi 1–4, 7, 11 e 25–29 entrano in vigore con effetto immediato al momento stesso dell’adozione.
 
-Campo d’applicazione il 25 febbraio 2015
+Campo d’applicazione l’8 luglio 2020
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -596,7 +592,7 @@ Campo d’applicazione il 25 febbraio 2015
 | Costa Rica | 16 novembre | 1978 | 16 novembre | 1978 |
 | Côte d’Ivoire | 19 gennaio | 1982 A | 19 gennaio | 1982 |
 | Croazia | 24 marzo | 1997 A | 24 marzo | 1997 |
-| Cuba<sup>*</sup> | 15 novembre | 1977 | 30 novembre | 1977 |
+| Cuba* | 15 novembre | 1977 | 30 novembre | 1977 |
 | Danimarca | 28 giugno | 1977 | 30 novembre | 1977 |
 | Dominica | 29 gennaio | 1980 A | 29 gennaio | 1980 |
 | Ecuador | 19 luglio | 1977 | 30 novembre | 1977 |
@@ -605,11 +601,12 @@ Campo d’applicazione il 25 febbraio 2015
 | Emirati Arabi Uniti | 28 dicembre | 1977 | 28 dicembre | 1977 |
 | Eritrea | 31 marzo | 1994 A | 31 marzo | 1994 |
 | Estonia | 5 dicembre | 2012 A | 5 dicembre | 2012 |
+| Eswatini | 18 novembre | 1977 | 30 novembre | 1977 |
 | Etiopia | 7 settembre | 1977 | 30 novembre | 1977 |
 | Figi | 28 marzo | 1978 A | 28 marzo | 1978 |
 | Filippine | 4 aprile | 1977 | 30 novembre | 1977 |
 | Finlandia | 30 novembre | 1977 | 30 novembre | 1977 |
-| Francia<sup>*</sup> | 12 dicembre | 1977 | 12 dicembre | 1977 |
+| Francia* | 12 dicembre | 1977 | 12 dicembre | 1977 |
 | Gabon | 5 giugno | 1978 A | 5 giugno | 1978 |
 | Gambia | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Georgia | 1° febbraio | 1995 A | 1° febbraio | 1995 |
@@ -648,7 +645,7 @@ Campo d’applicazione il 25 febbraio 2015
 | Liberia | 11 aprile | 1978 A | 11 aprile | 1978 |
 | Libia | 15 aprile | 1977 A | 30 novembre | 1977 |
 | Lussemburgo | 9 dicembre | 1977 | 9 dicembre | 1977 |
-| Macedonia | 26 gennaio | 1994 A | 26 gennaio | 1994 |
+| Macedonia del Nord | 26 gennaio | 1994 A | 26 gennaio | 1994 |
 | Madagascar | 12 gennaio | 1979 A | 12 gennaio | 1979 |
 | Malawi | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Malaysia | 23 gennaio | 1990 A | 23 gennaio | 1990 |
@@ -684,12 +681,13 @@ Campo d’applicazione il 25 febbraio 2015
 | Papua Nuova Guinea | 11 maggio | 1978 | 11 maggio | 1978 |
 | Paraguay | 23 marzo | 1979 A | 23 marzo | 1979 |
 | Perù | 6 dicembre | 1977 | 6 dicembre | 1977 |
+| Polonia | 29 gennaio | 2020 A | 29 gennaio | 2020 |
 | Portogallo | 30 novembre | 1978 | 30 novembre | 1978 |
 | Qatar | 13 dicembre | 1977 A | 13 dicembre | 1977 |
-| Regno Unito<sup>*</sup> | 9 settembre | 1977 | 30 novembre | 1977 |
+| Regno Unito* | 9 settembre | 1977 | 30 novembre | 1977 |
 | Rep. Centrafricana | 11 dicembre | 1978 A | 11 dicembre | 1978 |
 | Repubblica Dominicana | 29 dicembre | 1977 A | 29 dicembre | 1977 |
-| Romania<sup>*</sup> | 25 novembre | 1977 | 30 novembre | 1977 |
+| Romania* | 25 novembre | 1977 | 30 novembre | 1977 |
 | Ruanda | 29 novembre | 1977 | 30 novembre | 1977 |
 | Russia | 19 febbraio | 2014 A | 19 febbraio | 2014 |
 | Saint Kitts e Nevis | 21 gennaio | 1986 A | 21 gennaio | 1986 |
@@ -712,7 +710,6 @@ Campo d’applicazione il 25 febbraio 2015
 | Suriname | 15 febbraio | 1983 A | 15 febbraio | 1983 |
 | Svezia | 17 giugno | 1977 | 30 novembre | 1977 |
 | Svizzera | 21 ottobre | 1977 | 30 novembre | 1977 |
-| Swaziland | 18 novembre | 1977 | 30 novembre | 1977 |
 | Tagikistan | 26 gennaio | 1994 A | 26 gennaio | 1994 |
 | Tanzania | 25 novembre | 1977 | 30 novembre | 1977 |
 | Thailandia | 30 novembre | 1977 | 30 novembre | 1977 |
@@ -726,9 +723,9 @@ Campo d’applicazione il 25 febbraio 2015
 | Uganda | 31 agosto | 1977 | 30 novembre | 1977 |
 | Ungheria | 13 luglio | 2011 A | 13 luglio | 2011 |
 | Uruguay | 16 dicembre | 1977 | 16 dicembre | 1977 |
-| Uzbekistan<sup>*</sup> | 19 febbraio | 2011 A | 19 febbraio | 2011 |
+| Uzbekistan* | 19 febbraio | 2011 A | 19 febbraio | 2011 |
 | Vanuatu | 13 febbraio | 2013 A | 13 febbraio | 2013 |
-| Venezuela<sup>*</sup> | 13 ottobre | 1977 | 30 novembre | 1977 |
+| Venezuela* | 13 ottobre | 1977 | 30 novembre | 1977 |
 | Vietnam | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Yemen | 13 dicembre | 1977 A | 13 dicembre | 1977 |
 | Zambia | 16 dicembre | 1977 A | 16 dicembre | 1977 |

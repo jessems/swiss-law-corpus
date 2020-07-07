@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accord du 13 juin 1976 portant création du Fonds international de développement agricole (avec annexes)"
 lang: "fr"
-version: "2019-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20190910/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20190910-fr-xml.xml"
+version: "2020-07-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20200708/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20200708-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>portant création du Fonds international<br>de développement agricole
 
 Conclu à Rome le 13 juin 1976<br>Approuvé par l’Assemblée fédérale le 24 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 21 octobre 1977<br>Entré en vigueur pour la Suisse le 30 novembre 1977
 
-(État le 10 septembre 2019)
+(État le 8 juillet 2020)
 
 *Préambule*
 
@@ -373,50 +373,50 @@ Annexe I
 
 | Catégorie I | Catégorie II | Catégorie III |
 |---|---|---|
-| Allemagne Australie Autriche Belgique Canada Danemark Espagne États-Unis d’Amérique Finlande France Irlande Italie Japon Luxembourg Norvège Nouvelle-Zélande Pays-Bas Royaume-Uni [tab]de Grande-Bretagne et[tab]d’Irlande du Nord Suède Suisse | Algérie Arabie Saoudite Émirats arabes unis Gabon Indonésie Irak Iran Koweït Nigéria Qatar Libye Venezuela | Argentine Bangladesh Bolivie Botswana Brésil Cameroun Cap-Vert Chili Colombie Congo (Brazzaville) Congo (Kinshasa) Corée (Sud) Costa Rica Cuba Égypte El Salvador Équateur Éthiopie Ghana Grèce Guatemala Guinée Haïti Honduras Inde Israël[^27] Jamaïque Kenya Liberia Mali Malte Maroc Mexique Nicaragua Ouganda Pakistan Panama Papouasie-Nouvelle- [tab]Guinée Pérou Philippines Portugal République Dominicaine Roumanie Rwanda Sénégal Serbie Sierra Leone Somalie Souaziland Soudan Sri Lanka Syrie Tanzanie Tchad Thaïlande Tunisie Turquie Uruguay Zambie |
+| Allemagne Australie Autriche Belgique Canada Danemark Espagne États-Unis d’Amérique Finlande France Irlande Italie Japon Luxembourg Norvège Nouvelle-Zélande Pays-Bas [tab]Royaume-Uni de Grande‑Bretagne et d’Irlande du Nord Suède Suisse | Algérie Arabie Saoudite Émirats arabes unis Gabon Indonésie Irak Iran Koweït Nigéria Qatar Libye Venezuela | Argentine Bangladesh Bolivie Botswana Brésil Cameroun Cap-Vert Chili Colombie Congo (Brazzaville) Congo (Kinshasa) Corée (Sud) Costa Rica Cuba Égypte El Salvador Équateur Éthiopie Ghana Grèce Guatemala Guinée Haïti Honduras Inde Israël[^27] Jamaïque Kenya Liberia Mali Malte Maroc Mexique Nicaragua Ouganda Pakistan Panama [tab]Papouasie-Nouvelle-Guinée Pérou Philippines Portugal République Dominicaine Roumanie Rwanda Sénégal Serbie Sierra Leone Somalie Souaziland Soudan Sri Lanka Syrie Tanzanie Tchad Thaïlande Tunisie Turquie Uruguay Zambie |
 
 # Deuxième partie – Annonces de contributions initiales<sup>a</sup>
 
 (Les remarques se trouvent à la fin de cette partie)
 
-| États | Unité monétaire | Montant |  | Équivalent<br>en DTS<sup>b</sup> |  |
+| États | Unité monétaire | Montant |  |  | Équivalent en DTS<sup>b</sup> |
 |---|---|---|---|---|---|
 | Catégorie I |  |  |  |  |  |
-| [tab]Allemagne | Dollar E.-U. | 55 000 000 | <sup>c d</sup> | 48 100 525 |  |
-| Australien | Dollar australien | 8 000.000 | <sup>c</sup> | 8 609 840 |  |
-| Autriche | Dollar E.-U. | 4 800 000 | <sup>c</sup> | 4 197 864 |  |
-| Belgique | Franc belge<br>Dollar E.-U. | 500 000 000<br>1 000 000 | ⎫<br>⎬<br>⎭ | c | 11 930 855 |
-| Canada | Dollar canadien | 33 000 00 | <sup>c</sup> | 29 497 446 |  |
-| Danemark | Dollar E.-U. | 7 500 000 | <sup>c</sup> | 6 559 163 |  |
-| Espagne | Dollar E.-U. | 2 000 000 | <sup>e</sup> | 1 749 110 |  |
-| États-Unis d’Amérique | Dollar E.-U. | 200 000 000 |  | 174 911 000 |  |
-| Finlande | Mark finlandais | 12 000 000 | <sup>c</sup> | 2 692 320 |  |
-| France | Dollar E.-U. | 25 000 000 | <sup>*</sup> | 21 863 875 |  |
-| Irlande | Pfund Sterling | 750 000 | <sup>c</sup> | 883 355 |  |
-| Italie | Dollar E.-U. | 25 000 000 | <sup>c</sup> | 21 863 875 |  |
-| Japon | Dollar E.-U. | 55 000 000 | <sup>c</sup> | 48 100 525 |  |
-| Luxembourg | DTS | 320 000 | <sup>c</sup> | 320 000 |  |
-| Norvège | Couronne norvégienne<br>Dollar E.-U. | 75 000 000<br>9 981 851 | ⎫<br>⎬<br>⎭ | <sup>c</sup> ** | 20 612 228 |
-| Nouvelle-Zélande | Dollar néo-zélandis | 2 000 000 | <sup>c</sup> | 1 721 998 |  |
-| Pays-Bas | Florin<br>Dollar E.-U. | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ |  | 34 594 265 |
-| Royaume-Uni de [tab]Grande-Bretagne [tab]et d’Irlande du Nord | Livre sterling | 18 000 000 |  | 27 894 780 |  |
-| Suède | Couronne suédoise<br>Dollar E.-U. | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ | *** | 22 325 265 |
-| Suisse | France suisse | 22 000 000 | <sup>c</sup> | 7 720 790 |  |
-| Total partiel | 496 149 059 |  |  |  |  |
+| Allemagne | Dollar E.-U. | 55 000 000 |  | <sup>c d</sup> | 48 100 525 |
+| Australien | Dollar australien | 8 000.000 |  | <sup>c</sup> | 8 609 840 |
+| Autriche | Dollar E.-U. | 4 800 000 |  | <sup>c</sup> | 4 197 864 |
+| Belgique | Franc belge Dollar E.-U. | 500 000 000 1 000 000 | [Bild] | <sup>c</sup> | 11 930 855 |
+| Canada | Dollar canadien | 33 000 00 |  | <sup>c</sup> | 29 497 446 |
+| Danemark | Dollar E.-U. | 7 500 000 |  | <sup>c</sup> | 6 559 163 |
+| Espagne | Dollar E.-U. | 2 000 000 |  | <sup>e</sup> | 1 749 110 |
+| États-Unis d’Amérique | Dollar E.-U. | 200 000 000 |  |  | 174 911 000 |
+| Finlande | Mark finlandais | 12 000 000 |  | <sup>c</sup> | 2 692 320 |
+| France | Dollar E.-U. | 25 000 000 |  | * | 21 863 875 |
+| Irlande | Pfund Sterling | 750 000 |  | <sup>c</sup> | 883 355 |
+| Italie | Dollar E.-U. | 25 000 000 |  | <sup>c</sup> | 21 863 875 |
+| Japon | Dollar E.-U. | 55 000 000 |  | <sup>c</sup> | 48 100 525 |
+| Luxembourg | DTS | 320 000 |  | <sup>c</sup> | 320 000 |
+| Norvège | Couronne norvégienne Dollar E.-U. | 75 000 000 9 981 851 | [Bild] | <sup>c</sup>** | 20 612 228 |
+| Nouvelle-Zélande | Dollar néo-zélandis | 2 000 000 |  | <sup>c</sup> | 1 721 998 |
+| Pays-Bas | Florin Dollar E.-U. | 100 000 000 3 000 000 | [Bild] |  | 34 594 265 |
+| Royaume-Uni de Grande‑Bretagne et d’Irlande du Nord | Livre sterling | 18 000 000 |  |  | 27 894 780 |
+| Suède | Couronne suédoise Dollar E.-U. | 100 000 000 3 000 000 | [Bild] | *** | 22 325 265 |
+| Suisse | France suisse | 22 000 000 |  | <sup>c</sup> | 7 720 790 |
+| Total partiel |  |  |  |  | 496 149 059 |
 | Catégorie II |  |  |  |  |  |
-| Algérie | Dollar E.-U. | 10 000.000 |  | 8 745 550 |  |
-| Arabie Saoudite | Dollar E.-U. | 105 500 000 |  | 92 265 553 |  |
-| Émirats arabes unis | Dollar E.-U. | 16 500 000 |  | 14 430 158 |  |
-| Gabon | Dollar E.-U. | 500 000 |  | 437 278 |  |
-| Indonésie | Dollar E.-U. | 1 250 000 |  | 1 093 194 |  |
-| Irak | Dollar E.-U. | 20 000 000 |  | 17 491 100 |  |
-| Iran | Dollar E.-U. | 124 750 000 |  | 109 100 736 |  |
-| Koweït | Dollar E.-U. | 36 000 000 |  | 31 483 980 |  |
-| Nigéria | Dollar E.-U. | 26 000 000 |  | 22 738 430 |  |
-| Qatar | Dollar E.-U. | 9 000 000 |  | 7 870 995 |  |
-| Libye | Dollar E.-U. | 20 000 000 |  | 17 491 100 |  |
-| Venezuela | Dollar E.-U. | 66 000 000 |  | 57 720 630 |  |
-| Total partiel | 380 868 704 |  |  |  |  |
+| Algérie | Dollar E.-U. | 10 000.000 |  |  | 8 745 550 |
+| Arabie Saoudite | Dollar E.-U. | 105 500 000 |  |  | 92 265 553 |
+| Émirats arabes unis | Dollar E.-U. | 16 500 000 |  |  | 14 430 158 |
+| Gabon | Dollar E.-U. | 500 000 |  |  | 437 278 |
+| Indonésie | Dollar E.-U. | 1 250 000 |  |  | 1 093 194 |
+| Irak | Dollar E.-U. | 20 000 000 |  |  | 17 491 100 |
+| Iran | Dollar E.-U. | 124 750 000 |  |  | 109 100 736 |
+| Koweït | Dollar E.-U. | 36 000 000 |  |  | 31 483 980 |
+| Nigéria | Dollar E.-U. | 26 000 000 |  |  | 22 738 430 |
+| Qatar | Dollar E.-U. | 9 000 000 |  |  | 7 870 995 |
+| Libye | Dollar E.-U. | 20 000 000 |  |  | 17 491 100 |
+| Venezuela | Dollar E.-U. | 66 000 000 |  |  | 57 720 630 |
+| Total partiel |  |  |  |  | 380 868 704 |
 
 | États | Unité monétaire | Montant |  |  | Équivalent en DTS<sup>b)</sup> |
 |---|---|---|---|---|---|
@@ -471,7 +471,7 @@ Remarques
 
 Annexe II
 
-# Répartition des voix et élection des membres <br>du Conseil d’administration
+# Répartition des voix et élection des membres du Conseil d’administration
 
 1. Le Conseil des gouverneurs, conformément aux procédures énoncées au par. 29 de la présente annexe, arrête, à intervalles appropriés, la répartition des sièges de membre et de membre suppléant entre les Membres du Fonds, en tenant compte: i) de la nécessité de renforcer et de sauvegarder la mobilisation de ressources pour le Fonds; ii) de la nécessité d’assurer une répartition géographique équitable des sièges en cause; et iii) du rôle des pays membres en développement dans le gouvernement du Fonds.
 
@@ -479,7 +479,7 @@ Annexe II
 
 - 3. a) *Listes de pays membres*. Les pays membres sont répartis à intervalles appropriés entre les listes A, B et C aux fins de la présente annexe. Lors de son adhésion au Fonds, un nouveau Membre choisit la liste sur laquelle il souhaite être inscrit et, après concertation avec les Membres de cette liste, il notifie ce choix au Président du Fonds par écrit. Un Membre peut, au moment de chaque élection de membres et de membres suppléants représentant la liste de pays membres à laquelle il appartient, décider de se retirer d’une liste de pays membres et se placer sur une autre liste, avec l’approbation des Membres qui en font partie. Dans ce cas, le Membre concerné informe de ce changement, par écrit, le Président du Fonds, lequel informe tous les Membres, à intervalles appropriés, de la composition de toutes les listes de pays membres.
 - b)
-  *Répartition des sièges au Conseil d’administration*. Les dix-huit (18) membres et un maximum de dix-huit (18) membres suppléants du Conseil d’administration sont élus ou nommés comme suit parmi les Membres du Fonds:
+  *Répartition des sièges au Conseil d’administration*. Les dix-huit (18) membres et un maximum de dix-huit (18) membres suppléants du Conseil d’administration sont élus ou nommés comme suit parmi les Membres du Fonds :
   - i) huit (8) membres et un maximum de huit (8) membres suppléants sont élus ou nommés parmi les Membres figurant sur la liste A de pays membres, qui est établie à l’intervalles appropriés;
   - ii) quatre (4) membres et quatre (4) membres suppléants sont élus ou nommés parmi les Membres figurant sur la liste B de pays membres, qui est établie à intervalles appropriés;
   - iii) six (6) membres et six (6) membres suppléants sont élus ou nommés parmi les Membres figurant sur la liste C de pays membres, qui est établie à intervalles appropriés.
@@ -512,9 +512,9 @@ Annexe II
 
 13. Sauf décision contraire des pays membres de la liste C, sur les six (6) membres et six (6) membres suppléants du Conseil d’administration élus ou nommés parmi les pays membres de cette liste, deux (2) membres et deux (2) membres suppléants proviennent de chacune des régions ci-après, telles qu’indiquées dans chacune des sous-listes de pays membres de la liste C:
 
-- [tab] Afrique (sous-liste C1);
-- [tab] Europe, Asie et Pacifique (sous-liste C2);
-- [tab] Amérique latine et Caraïbes (sous-liste C3).
+- Afrique (sous-liste C1);
+- Europe, Asie et Pacifique (sous-liste C2);
+- Amérique latine et Caraïbes (sous-liste C3).
 - 14. a) Conformément aux dispositions des par. 1 et 27 de la présente annexe les pays membres de la liste C élisent parmi les pays de chacune des sous-listes deux membres et deux membres suppléants pour représenter les intérêts de ladite sous-liste dans son ensemble, y compris au moins un membre ou un membre suppléant parmi les pays de cette sous-liste qui fournissent les contributions les plus substantielles aux ressources du Fonds.
 - b) Les Membres de la liste C peuvent revoir à tout moment, mais pas plus tard que la Sixième reconstitution des ressources du FIDA, les dispositions de l’al. a) ci-dessus, compte tenu de l’expérience de chaque sous-liste dans l’application des dispositions dudit alinéa et, le cas échéant, l’amender sans perdre de vue les principes pertinents contenus dans la résolution 86/XVIII du Conseil des gouverneurs.
 
@@ -536,11 +536,11 @@ Annexe II
 
 23. Les noms des membres et des membres suppléants élus sont communiqués au Président du Fonds, de même que leurs mandats respectifs et la liste des titulaires et suppléants.
 
-Vote au Conseil d’administration
+#### Vote au Conseil d’administration
 
 24. Aux fins du décompte des voix au Conseil d’administration, le nombre total des voix des pays de chaque sous-liste est réparti également entre les membres de la sous-liste concernée.
 
-Modifications
+#### Modifications
 
 25. La partie III de la présente annexe (par. 12 à 24) peut être modifiée de temps à autre à la majorité des deux tiers des pays membres de la liste C. Toute modification de ladite partie III est portée à la connaissance du Président du Fonds.
 
@@ -554,7 +554,7 @@ Modifications
 
 29. *Modification des par. 1 à 4, 7, 11 et 25 à 29**.* Les procédures énoncées aux par. 1 à 4, 7, 11 et 25 à 29 de la présente annexe peuvent être modifiées de temps à autre à la majorité des deux tiers du nombre total des voix du Conseil des gouverneurs. Sauf décision contraire, toute modification des par. 1 à 4, 7, 11 et 25 à 29 prend effet dès son adoption.
 
-Champ d’application le 25 février 2015
+Champ d’application le 8 juillet 2020
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -610,6 +610,7 @@ Champ d’application le 25 février 2015
 | Érythrée | 31 mars | 1994 A | 31 mars | 1994 |
 | Espagne | 27 novembre | 1978 | 27 novembre | 1978 |
 | Estonie | 5 décembre | 2012 A | 5 décembre | 2012 |
+| Eswatini | 18 novembre | 1977 | 30 novembre | 1977 |
 | États-Unis | 4 octobre | 1977 | 30 novembre | 1977 |
 | Éthiopie | 7 septembre | 1977 | 30 novembre | 1977 |
 | Fidji | 28 mars | 1978 A | 28 mars | 1978 |
@@ -654,7 +655,7 @@ Champ d’application le 25 février 2015
 | Libéria | 11 avril | 1978 A | 11 avril | 1978 |
 | Libye | 15 avril | 1977 A | 30 novembre | 1977 |
 | Luxembourg | 9 décembre | 1977 | 9 décembre | 1977 |
-| Macédoine | 26 janvier | 1994 A | 26 janvier | 1994 |
+| Macédoine du Nord | 26 janvier | 1994 A | 26 janvier | 1994 |
 | Madagascar | 12 janvier | 1979 A | 12 janvier | 1979 |
 | Malaisie | 23 janvier | 1990 A | 23 janvier | 1990 |
 | Malawi | 13 décembre | 1977 A | 13 décembre | 1977 |
@@ -688,10 +689,11 @@ Champ d’application le 25 février 2015
 | Panama | 13 avril | 1977 | 30 novembre | 1977 |
 | Papouasie-Nouvelle-Guinée | 11 mai | 1978 | 11 mai | 1978 |
 | Paraguay | 23 mars | 1979 A | 23 mars | 1979 |
-| Pays-Bas a | 29 juillet | 1977 | 30 novembre | 1977 |
+| Pays-Bas<sup>a</sup> | 29 juillet | 1977 | 30 novembre | 1977 |
 | Aruba | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> janvier | 1986 |
 | Pérou | 6 décembre | 1977 | 6 décembre | 1977 |
 | Philippines | 4 avril | 1977 | 30 novembre | 1977 |
+| Pologne | 29 janvier | 2020 A | 29 janvier | 2020 |
 | Portugal | 30 novembre | 1978 | 30 novembre | 1978 |
 | Qatar | 13 décembre | 1977 A | 13 décembre | 1977 |
 | République centrafricaine | 11 décembre | 1978 A | 11 décembre | 1978 |
@@ -715,7 +717,6 @@ Champ d’application le 25 février 2015
 | Suède | 17 juin | 1977 | 30 novembre | 1977 |
 | Suisse | 21 octobre | 1977 | 30 novembre | 1977 |
 | Suriname | 15 février | 1983 A | 15 février | 1983 |
-| Swaziland | 18 novembre | 1977 | 30 novembre | 1977 |
 | Syrie | 29 novembre | 1978 | 29 novembre | 1978 |
 | Tadjikistan | 26 janvier | 1994 A | 26 janvier | 1994 |
 | Tanzanie | 25 novembre | 1977 | 30 novembre | 1977 |
