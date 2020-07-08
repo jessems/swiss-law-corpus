@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.002"
 title: "Standeskommissionsbeschluss über ausserordentliche Urnenabstimmungen"
 lang: "de"
-version: "2020-06-19"
-source: "https://ai.clex.ch/api/de/texts_of_law/120.002/versions/1828/show_as_json"
+version: "2020-07-09"
+source: "https://ai.clex.ch/api/de/texts_of_law/120.002/versions/1835/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32653"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über ausserordentliche Urnenabstimmungen
 
 (StKB Urnenabstimmungen)
 
-vom 09.06.2020 (Stand 19.06.2020)
+vom 09.06.2020 (Stand 09.07.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -153,6 +153,8 @@ beschliesst:
 
 <sup>2</sup> Im Falle einer Bestätigungswahl ohne Gegenvorschlag gilt das Amt mit dem Tag der Publikation im Amtsblatt als erneuert.
 
+<sup>3</sup> Im Falle einer Wahl in ein neues Amt, die im Verfahren einer Bestätigungswahl durchgeführt wird (Art. 9 Abs. 2a dieses Beschlusses), findet der Amtsantritt am 24. August 2020 statt. \*
+
 ###### Art. 16 Ergänzendes Recht
 
 <sup>1</sup> Soweit dieser Beschluss keine Regelung enthält, gilt für die Vorbereitung und Durchführung der Wahlen und Abstimmungen die Verordnung über die Urnenabstimmung vom 23. Oktober 2017, wobei namentlich das Kapitel über die Abstimmungen in den Bezirken und Gemeinden sinngemäss auch für den Kanton gilt.
@@ -166,6 +168,7 @@ cGS 2020-14
 | 09.06.2020 | 12.06.2020 | Erlass | Erstfassung | 2020-14 |
 | 18.06.2020 | 19.06.2020 | Art. 9 Abs. 2a | eingefügt | 2020-15 |
 | 18.06.2020 | 19.06.2020 | Art. 12 Abs. 2a | eingefügt | 2020-15 |
+| 13.07.2020 | 09.07.2020 | Art. 15 Abs. 3 | eingefügt | 2020-20 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -174,3 +177,4 @@ cGS 2020-14
 | Erlass | 09.06.2020 | 12.06.2020 | Erstfassung | 2020-14 |
 | Art. 9 Abs. 2a | 18.06.2020 | 19.06.2020 | eingefügt | 2020-15 |
 | Art. 12 Abs. 2a | 18.06.2020 | 19.06.2020 | eingefügt | 2020-15 |
+| Art. 15 Abs. 3 | 13.07.2020 | 09.07.2020 | eingefügt | 2020-20 |
