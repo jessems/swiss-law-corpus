@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.002"
 title: "Standeskommissionsbeschluss über ausserordentliche Urnenabstimmungen"
 lang: "de"
-version: "2020-06-19"
-source: "https://www.lexfind.ch/tolv/188763/de"
+version: "2020-07-09"
+source: "https://www.lexfind.ch/tolv/189238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32653"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über
 ausserordentliche Urnenabstimmungen
 (StKB Urnenabstimmungen)
-vom 9. Juni 2020 (Stand 19. Juni 2020)
+vom 9. Juni 2020 (Stand 9. Juli 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872 und Art. 2 Abs. 1 der Verordnung über die Urnenabstimmungen vom
@@ -323,6 +323,9 @@ Im Falle einer Bestätigungswahl ohne Gegenvorschlag gilt das Amt mit
 dem Tag der Publikation im Amtsblatt als erneuert.
 2
 
+Im Falle einer Wahl in ein neues Amt, die im Verfahren einer Bestätigungswahl durchgeführt wird (Art. 9 Abs. 2a dieses Beschlusses), findet der Amtsantritt am 24. August 2020 statt. *
+3
+
 Art. 16
 
 Ergänzendes Recht
@@ -381,6 +384,16 @@ eingefügt
 
 2020-15
 
+13.07.2020
+
+09.07.2020
+
+Art. 15 Abs. 3
+
+eingefügt
+
+2020-20
+
 7
 
 120.002
@@ -427,5 +440,15 @@ Art. 12 Abs. 2a
 eingefügt
 
 2020-15
+
+Art. 15 Abs. 3
+
+13.07.2020
+
+09.07.2020
+
+eingefügt
+
+2020-20
 
 8
