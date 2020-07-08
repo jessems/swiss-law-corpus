@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-07-06"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/4978/show_as_json"
+version: "2020-07-09"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/4983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 2. Juli 2020 (Stand 6. Juli 2020)
+Vom 2. Juli 2020 (Stand 9. Juli 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -33,9 +33,25 @@ beschliesst:
 
 <sup>1</sup> Bei der Erhebung von Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage hat die Betreiberin bzw. der Betreiber oder die Organisatorin bzw. der Organisator mittels Kontrolle des Identitätsausweises oder anderweitig die Richtigkeit der erhobenen Daten zu gewährleisten.
 
+###### § 2a \* Veranstaltungen mit mehr als 100 Personen
+
+<sup>1</sup> An öffentlichen und privaten Veranstaltungen mit über 100 Besucherinnen und Besuchern, an welchen aufgrund der Art der Aktivität, wegen örtlicher Gegebenheiten oder aus betrieblichen oder wirtschaftlichen Gründen während einer bestimmten Dauer weder der erforderliche Abstand eingehalten noch Schutzmassnahmen ergriffen werden können, muss eine Unterteilung in Steh- oder Sitzplatzsektoren mit maximal 100 Personen vorgenommen werden und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+
+<sup>2</sup> Ausserhalb dieser Sektoren muss, wenn die Möglichkeit der Durchmischung besteht, entweder der Mindestabstand eingehalten oder eine Schutzmaske getragen werden.
+
+<sup>3</sup> Bei Veranstaltungen mit mehr als 100 mitwirkenden Personen besteht für diese keine Sektorbildungspflicht. Es ist ein Schutzkonzept zu erstellen. Wenn weder der erforderliche Abstand eingehalten noch Schutzmassnahmen ergriffen werden können, sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+
+###### § 2b \* Restaurationsbetriebe
+
+<sup>1</sup> In Gästebereichen von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie in Diskotheken und Tanzlokalen, in welchen aufgrund der Art der Aktivität, wegen örtlicher Gegebenheiten oder aus betrieblichen oder wirtschaftlichen Gründen während einer bestimmten Dauer weder der erforderliche Abstand eingehalten noch Schutzmassnahmen ergriffen werden können, dürfen gleichzeitig höchstens 100 Gäste anwesend sein und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+
+<sup>2</sup> Ein Restaurationsbetrieb kann mehrere räumlich getrennte Gästebereiche im Sinn von Abs. 1 betreiben.
+
+<sup>3</sup> Ausserhalb dieser Gästebereiche muss, wenn die Möglichkeit der Durchmischung besteht, entweder der Mindestabstand eingehalten oder eine Schutzmaske getragen werden.
+
 ###### § 3 Strafbestimmung
 
-<sup>1</sup> Eine Verletzung der vorliegenden Bestimmung wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft.
+<sup>1</sup> Eine Verletzung der vorliegenden Bestimmungen wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. \*
 
 *Schlussbestimmung*
 
@@ -48,12 +64,18 @@ KB 04.07.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 02.07.2020 | 06.07.2020 | Erlass | Erstfassung | KB 04.07.2020 |
+| 07.07.2020 | 09.07.2020 | § 2a | eingefügt | Bekanntmachung vom 08.07.2020 gemäss §2 Abs. 2 Publikationsgesetz |
+| 07.07.2020 | 09.07.2020 | § 2b | eingefügt | Bekanntmachung vom 08.07.2020 gemäss §2 Abs. 2 Publikationsgesetz |
+| 07.07.2020 | 09.07.2020 | § 3 Abs. 1 | geändert | Bekanntmachung vom 08.07.2020 gemäss §2 Abs. 2 Publikationsgesetz |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.07.2020 | 06.07.2020 | Erstfassung | KB 04.07.2020 |
+| § 2a | 07.07.2020 | 09.07.2020 | eingefügt | Bekanntmachung vom 08.07.2020 gemäss §2 Abs. 2 Publikationsgesetz |
+| § 2b | 07.07.2020 | 09.07.2020 | eingefügt | Bekanntmachung vom 08.07.2020 gemäss §2 Abs. 2 Publikationsgesetz |
+| § 3 Abs. 1 | 07.07.2020 | 09.07.2020 | geändert | Bekanntmachung vom 08.07.2020 gemäss §2 Abs. 2 Publikationsgesetz |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
