@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2019-04-15"
-source: "https://www.lexfind.ch/tolv/97785/fr"
+version: "2020-07-10"
+source: "https://www.lexfind.ch/tolv/191674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur les forêts et les dangers naturels
 (LcFDN)
-du 14.09.2011 (état 15.04.2019)
+du 14.09.2011 (état 10.07.2020)
 
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur les forêts du 4 octobre 1991;
@@ -940,7 +940,7 @@ Subventionnement des forêts protectrices
 
 Le canton soutient la création, l’entretien et la remise en état des forêts
 protectrices et de leurs infrastructures, par l’octroi de subventions allant
-jusqu’à 90 pour cent des coûts reconnus.
+jusqu’à 98 pour cent des coûts reconnus. *
 1
 
 Les communes municipales, sur le territoire desquelles se situe la forêt,
@@ -1308,6 +1308,14 @@ Art. 29 al. 4
 
 modifié
 
+17.06.2020
+
+10.07.2020
+
+Art. 48 al. 1
+
+modifié
+
 BO/Abl. 38/2011,
 52/2011
 BO/Abl. 36/2013,
@@ -1334,6 +1342,7 @@ BO/Abl. 2/2018,
 16/2018
 BO/Abl. 2/2018,
 16/2018
+RO/AGS 2020-085
 
 16.05.2013
 
@@ -1433,12 +1442,16 @@ Art. 43 al. 3
 
 introduit
 
+Art. 48 al. 1
 Art. 57 al. 1
 
+17.06.2020
 16.05.2013
 
+10.07.2020
 01.01.2014
 
+modifié
 modifié
 
 Art. 60a
@@ -1477,6 +1490,7 @@ BO/Abl. 1/2017,
 31/2017
 BO/Abl. 1/2017,
 31/2017
+RO/AGS 2020-085
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,

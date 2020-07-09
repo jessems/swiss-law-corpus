@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2019-04-15"
-source: "https://www.lexfind.ch/tolv/97785/de"
+version: "2020-07-10"
+source: "https://www.lexfind.ch/tolv/191674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über den Wald und die Naturgefahren
 (kGWNg)
-vom 14.09.2011 (Stand 15.04.2019)
+vom 14.09.2011 (Stand 10.07.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über den Wald vom 4. Oktober 1991;
@@ -931,7 +931,7 @@ Art. 48
 Beiträge für Schutzwälder
 
 Der Kanton unterstützt die Schaffung, die Erhaltung und die Instandstellung der Schutzwälder und ihrer Infrastrukturen durch Beiträge von bis zu
-90 Prozent der anerkannten Kosten.
+98 Prozent der anerkannten Kosten. *
 1
 
 Die Einwohnergemeinden, auf deren Gebiet der Wald liegt, haben einen
@@ -1296,6 +1296,14 @@ Art. 29 Abs. 4
 
 geändert
 
+17.06.2020
+
+10.07.2020
+
+Art. 48 Abs. 1
+
+geändert
+
 22
 
 Quelle Publikation
@@ -1325,6 +1333,7 @@ BO/Abl. 2/2018,
 16/2018
 BO/Abl. 2/2018,
 16/2018
+RO/AGS 2020-085
 
 921.1
 
@@ -1413,12 +1422,16 @@ Art. 43 Abs. 3
 
 eingefügt
 
+Art. 48 Abs. 1
 Art. 57 Abs. 1
 
+17.06.2020
 16.05.2013
 
+10.07.2020
 01.01.2014
 
+geändert
 geändert
 
 Art. 60a
@@ -1460,6 +1473,7 @@ BO/Abl. 1/2017,
 31/2017
 BO/Abl. 1/2017,
 31/2017
+RO/AGS 2020-085
 BO/Abl. 36/2013,
 52/2013
 BO/Abl. 36/2013,
