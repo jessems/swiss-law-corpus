@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "de"
-version: "2019-04-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2501/show_as_json"
+version: "2020-07-10"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2723/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wald und die Naturgefahren
 
 (kGWNg)
 
-vom 14.09.2011 (Stand 15.04.2019)
+vom 14.09.2011 (Stand 10.07.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -462,7 +462,7 @@ verordnet:
 
 ###### Art. 48 Beiträge für Schutzwälder
 
-<sup>1</sup> Der Kanton unterstützt die Schaffung, die Erhaltung und die Instandstellung der Schutzwälder und ihrer Infrastrukturen durch Beiträge von bis zu 90 Prozent der anerkannten Kosten.
+<sup>1</sup> Der Kanton unterstützt die Schaffung, die Erhaltung und die Instandstellung der Schutzwälder und ihrer Infrastrukturen durch Beiträge von bis zu 98 Prozent der anerkannten Kosten. \*
 
 <sup>2</sup> Die Einwohnergemeinden, auf deren Gebiet der Wald liegt, haben einen Beitrag von bis zu zehn Prozent der anerkannten Kosten zu leisten.
 
@@ -604,6 +604,7 @@ CSW BO/Abl. 38/2011, 52/2011
 | 15.12.2016 | 01.01.2018 | Art. 43 Abs. 3 | eingefügt | BO/Abl. 1/2017, 31/2017 |
 | 14.12.2017 | 01.05.2018 | Art. 29 Abs. 3 | geändert | BO/Abl. 2/2018, 16/2018 |
 | 14.12.2017 | 01.05.2018 | Art. 29 Abs. 4 | geändert | BO/Abl. 2/2018, 16/2018 |
+| 17.06.2020 | 10.07.2020 | Art. 48 Abs. 1 | geändert | RO/AGS 2020-085 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -619,6 +620,7 @@ CSW BO/Abl. 38/2011, 52/2011
 | Art. 43 Abs. 1 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
 | Art. 43 Abs. 2 | 15.12.2016 | 01.01.2018 | geändert | BO/Abl. 1/2017, 31/2017 |
 | Art. 43 Abs. 3 | 15.12.2016 | 01.01.2018 | eingefügt | BO/Abl. 1/2017, 31/2017 |
+| Art. 48 Abs. 1 | 17.06.2020 | 10.07.2020 | geändert | RO/AGS 2020-085 |
 | Art. 57 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |
 | Art. 60a | 16.05.2013 | 01.01.2014 | eingefügt | BO/Abl. 36/2013, 52/2013 |
 | Art. 61 Abs. 1 | 16.05.2013 | 01.01.2014 | geändert | BO/Abl. 36/2013, 52/2013 |

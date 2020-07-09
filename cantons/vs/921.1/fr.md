@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Gesetz über den Wald und die Naturgefahren"
 lang: "fr"
-version: "2019-04-15"
-source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2501/show_as_json"
+version: "2020-07-10"
+source: "https://lex.vs.ch/api/fr/texts_of_law/921.1/versions/2723/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les forêts et les dangers naturels
 
 (LcFDN)
 
-du 14.09.2011 (état 15.04.2019)
+du 14.09.2011 (état 10.07.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -462,7 +462,7 @@ ordonne:
 
 ###### Art. 48 Subventionnement des forêts protectrices
 
-<sup>1</sup> Le canton soutient la création, l’entretien et la remise en état des forêts protectrices et de leurs infrastructures, par l’octroi de subventions allant jusqu’à 90 pour cent des coûts reconnus.
+<sup>1</sup> Le canton soutient la création, l’entretien et la remise en état des forêts protectrices et de leurs infrastructures, par l’octroi de subventions allant jusqu’à 98 pour cent des coûts reconnus. \*
 
 <sup>2</sup> Les communes municipales, sur le territoire desquelles se situe la forêt, doivent apporter une contribution allant jusqu’à dix pour cent des coûts reconnus.
 
@@ -604,6 +604,7 @@ RCV BO/Abl. 38/2011, 52/2011
 | 15.12.2016 | 01.01.2018 | Art. 43 al. 3 | introduit | BO/Abl. 1/2017, 31/2017 |
 | 14.12.2017 | 01.05.2018 | Art. 29 al. 3 | modifié | BO/Abl. 2/2018, 16/2018 |
 | 14.12.2017 | 01.05.2018 | Art. 29 al. 4 | modifié | BO/Abl. 2/2018, 16/2018 |
+| 17.06.2020 | 10.07.2020 | Art. 48 al. 1 | modifié | RO/AGS 2020-085 |
 
 # Tableau des modifications par disposition
 
@@ -619,6 +620,7 @@ RCV BO/Abl. 38/2011, 52/2011
 | Art. 43 al. 1 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
 | Art. 43 al. 2 | 15.12.2016 | 01.01.2018 | modifié | BO/Abl. 1/2017, 31/2017 |
 | Art. 43 al. 3 | 15.12.2016 | 01.01.2018 | introduit | BO/Abl. 1/2017, 31/2017 |
+| Art. 48 al. 1 | 17.06.2020 | 10.07.2020 | modifié | RO/AGS 2020-085 |
 | Art. 57 al. 1 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
 | Art. 60a | 16.05.2013 | 01.01.2014 | introduit | BO/Abl. 36/2013, 52/2013 |
 | Art. 61 al. 1 | 16.05.2013 | 01.01.2014 | modifié | BO/Abl. 36/2013, 52/2013 |
