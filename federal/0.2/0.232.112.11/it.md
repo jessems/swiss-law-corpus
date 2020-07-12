@@ -4,5910 +4,2129 @@ sr: "0.232.112.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/150"
 title: "Trattato di Singapore sul diritto dei marchi del 27 marzo 2006 (con RE)"
 lang: "it"
-version: "2019-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20190404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-150-20190404-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/150/20200713/it/xml/fedlex-data-admin-ch-eli-cc-2009-150-20200713-it-xml-1.xml"
+format: "akn"
 ---
 
 0.232.112.11
 
+RU **2009** 887
+
 Traduzione
 
-Trattato di Singapore
-sul diritto dei marchi
+Trattato di Singapore<br>sul diritto dei marchi
+
 Concluso a Singapore il 27 marzo 2006
+
 Ratificato dalla Svizzera con strumento depositato il 6 luglio 2007
+
 Entrato in vigore per la Svizzera il 16 marzo 2009
 
-(Stato 4 aprile 2019)
-
-Elenco degli articoli
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Art. 17
-Art. 18
-Art. 19
-Art. 20
-Art. 21
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 32
-
-Espressioni abbreviate
-Marchi ai quali è applicabile il trattato
-Domanda
-Rappresentante; domicilio eletto
-Data di deposito
-Registrazione unica per prodotti o servizi in più classi
-Divisione della domanda e della registrazione
-Comunicazioni
-Classificazione dei prodotti o dei servizi
-Cambiamento del nome o dell’indirizzo
-Cambiamento di titolare
-Rettifica di un errore
-Durata e rinnovo della registrazione
-Provvedimenti di sospensione in caso d’inosservanza di un termine
-Obbligo d’osservanza della Convenzione di Parigi
-Marchi di servizi
-Richiesta d’iscrizione di una licenza
-Richiesta di modificazione o cancellazione dell’iscrizione di una licenza
-Conseguenze della mancata iscrizione di una licenza
-Indicazione della licenza
-Osservazioni nel caso sia previsto un rifiuto
-Regolamento d’esecuzione
-Assemblea
-Ufficio internazionale
-Revisione o modifica
-Condizioni e modalità per diventare parte del trattato
-Applicazione del TLT del 1994 e del presente trattato
-Entrata in vigore; data di validità delle ratifiche e delle adesioni
-Riserve
-Denuncia del trattato
-Lingue del trattato; firma
-Depositario
-
-RU 2009 887
-
-1
-
-0.232.112.11
-Art. 1
-
-Proprietà industriale
-
-Espressioni abbreviate
-
-Ai sensi del presente trattato, e salvo quando sia indicato espressamente un diverso
-disposto:
-i)
-
-s’intende per «ufficio» l’organismo incaricato da una Parte contraente della
-registrazione dei marchi;
-
-ii)
-
-s’intende per «registrazione» la registrazione di un marchio da parte di un
-ufficio;
-
-iii) s’intende per «domanda» una domanda di registrazione;
-iv) s’intende per «comunicazione» ogni domanda o richiesta, dichiarazione, corrispondenza o altra informazione relativa a una domanda o una registrazione
-depositata, presentata o trasmessa all’ufficio;
-v)
-
-il termine «persona» designa sia una persona fisica che una persona giuridica;
-
-vi) s’intende per «titolare» la persona iscritta nel registro dei marchi quale titolare della registrazione;
-vii) s’intende per «registro dei marchi» la raccolta dei dati tenuta da un ufficio,
-che comprende il contenuto di tutte le registrazioni e di tutti i dati iscritti
-concernenti tutte le registrazioni, indipendentemente dai supporti su cui tali
-dati sono conservati;
-viii) s’intende per «procedura presso l’ufficio» ogni procedura intrapresa presso
-l’ufficio relativa a una domanda o una registrazione;
-ix) s’intende per «Convenzione di Parigi» la Convenzione d’Unione di Parigi
-per la protezione della proprietà industriale, firmata a Parigi il 20 marzo
-18831, così come è stata riveduta e modificata;
-x)
-
-s’intende per «classificazione di Nizza» la classificazione istituita
-dall’Accordo di Nizza concernente la classificazione internazionale dei prodotti e dei servizi, ai fini della registrazione dei marchi, firmato a Nizza il
-15 giugno 19572, così come è stato riveduto e modificato;
-
-xi) s’intende per «licenza» una licenza di marchio ai sensi della legislazione di
-una Parte contraente;
-xii) s’intende per «licenziatario» la persona a cui è concessa una licenza;
-xiii) s’intende per «Parte contraente» ogni Stato o ogni organizzazione intergovernativa che fa parte del presente trattato;
-xiv) s’intende per «conferenza diplomatica» la convocazione delle Parti contraenti ai fini di revisione o modificazione del trattato;
-xv) s’intende per «Assemblea» l’Assemblea di cui all’articolo 23;
-xvi) il termine «atto di ratifica» designa inoltre gli atti di accettazione e di approvazione;
-1
-2
-
-2
-
-RS 0.232.04
-RS 0.232.112.9
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
-
-xvii) s’intende per «Organizzazione» l’Organizzazione Mondiale della Proprietà
-Intellettuale;
-xviii) s’intende per «Ufficio internazionale» l’Ufficio internazionale dell’Organizzazione;
-xix) s’intende per «Direttore generale» il Direttore generale dell’Organizzazione;
-xx) s’intende per «regolamento d’esecuzione» il regolamento d’esecuzione del
-presente trattato di cui all’articolo 22;
-xxi) i termini «articolo» o «paragrafo», «comma» o «punto» di un articolo designano anche la relativa regola o le relative regole del regolamento
-d’esecuzione;
-xxii) s’intende per «TLT del 1994» il Trattato sul diritto dei marchi concluso a
-Ginevra il 27 ottobre 19943.
-Art. 2
-
-Marchi ai quali è applicabile il trattato
-
-1) Natura dei marchi Ogni Parte contraente applica il presente trattato ai marchi
-costituiti da segni che possono essere registrati come marchi ai sensi della sua legislazione.
-2) Tipi di marchi
-a)
-
-Il presente trattato è applicabile ai marchi relativi a prodotti (marchi di prodotti), o relativi a servizi (marchi di servizi), o sia a prodotti che a servizi.
-
-b)
-
-Il presente trattato non è applicabile ai marchi collettivi, ai marchi di certificazione e ai marchi di garanzia.
-
-Art. 3
-
-Domanda
-
-1) Indicazioni o elementi contenuti nella domanda o allegati a quest’ultima
-a)
-
-3
-
-Ogni Parte contraente può richiedere che la domanda contenga l’insieme o
-una parte delle indicazioni o degli elementi seguenti:
-i) una richiesta di registrazione;
-ii) il nome e l’indirizzo del depositante;
-iii) il nome di uno Stato di cui il depositante è cittadino, se è cittadino di
-uno Stato, il nome dello Stato in cui il depositante è residente, se del caso, e il nome di uno Stato in cui il depositante ha, se del caso, uno stabilimento industriale o commerciale effettivo e serio;
-iv) se il depositante è una persona giuridica, la forma giuridica di tale persona giuridica e lo Stato e, se del caso, la divisione territoriale di questo
-Stato, la cui legislazione è servita di base alla costituzione di tale persona giuridica;
-v) se il depositante ha designato un rappresentante, il nome e l’indirizzo
-del rappresentante;
-
-RS 0.232.112.1
-
-3
-
-0.232.112.11
-
-Proprietà industriale
-
-vi) il domicilio eletto, se ciò è richiesto in virtù dell’articolo 4.2)b);
-vii) se il depositante desidera beneficiare della priorità di una domanda anteriore, una dichiarazione che rivendichi la priorità di questa domanda
-anteriore, accompagnata dalle indicazioni e dai giustificativi a sostegno
-della dichiarazione di priorità che possono essere richiesti secondo
-l’articolo 4 della Convenzione di Parigi;
-viii) se il depositante desidera beneficiare della protezione che risulta dalla
-presentazione di prodotti o di servizi ad un’esposizione, una dichiarazione in questo senso, accompagnata dalle indicazioni a sostegno di
-questa dichiarazione, conformemente alle disposizioni della legislazione della Parte contraente;
-ix) almeno una riproduzione del marchio, conformemente alle disposizioni
-del regolamento d’esecuzione;
-x) se del caso una dichiarazione, conformemente alle disposizioni del regolamento d’esecuzione, che indica il tipo di marchio e le esigenze specifiche applicabili a tale tipo di marchio;
-xi) se del caso, una dichiarazione, conformemente alle disposizioni del regolamento d’esecuzione, che il depositante richiede la registrazione e la
-pubblicazione del marchio nei caratteri standard utilizzati dall’ufficio;
-xii) se del caso, una dichiarazione, conformemente alle disposizioni del regolamento d’esecuzione, d’intenzione del depositante di rivendicare il
-colore come elemento distintivo del marchio;
-xiii) una traslitterazione del marchio o di talune parti del marchio;
-xiv) una traduzione del marchio o di talune parti del marchio;
-xv) i nomi dei prodotti o dei servizi per i quali è richiesta la registrazione,
-raggruppati secondo le classi della classificazione di Nizza; ogni gruppo di prodotti o di servizi dev’essere preceduto dal numero della classe
-di questa classificazione alla quale appartiene e dev’essere presentato
-secondo l’ordine delle classi di tale classificazione;
-xvi) una dichiarazione d’intenzione d’utilizzare il marchio secondo le disposizioni della legislazione della Parte contraente.
-b)
-
-Il depositante può presentare, al posto o in aggiunta alla dichiarazione
-d’intenzione d’utilizzare il marchio menzionata nel comma a)xvi), una dichiarazione d’uso effettivo del marchio e la prova corrispondente, secondo le
-disposizioni della legislazione della Parte contraente.
-
-c)
-
-Ogni Parte contraente può richiedere che, per la domanda, vengano pagate
-delle tasse all’ufficio.
-
-2) Domanda unica per prodotti o servizi appartenenti a più classi Una sola e
-medesima domanda può riferirsi a più prodotti o servizi, anche se appartengono a
-una o più classi della classificazione di Nizza.
-3) Uso effettivo Ogni Parte contraente può richiedere che, qualora sia stata depositata una dichiarazione d’intenzione di utilizzare il marchio in virtù del paragrafo 1)a)
-xvi), il depositante fornisca all’ufficio, entro il termine fissato nella propria legislazione, fatto salvo il termine minimo prescritto dal regolamento d’esecuzione, una
-4
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
-
-prova dell’uso effettivo del marchio, conformemente alle disposizioni di detta legislazione.
-4) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle menzionate nei paragrafi 1) e 3) e
-all’articolo 8. In particolare, non possono essere prescritte le seguenti condizioni
-fintanto che la domanda è pendente:
-i)
-
-la consegna di un certificato o di un estratto di un registro commerciale;
-
-ii)
-
-l’indicazione che il depositante esercita un’attività industriale o commerciale, come pure la presentazione della prova corrispondente;
-
-iii) l’indicazione che il depositante esercita un’attività corrispondente ai prodotti
-o ai servizi elencati nella domanda, come pure la presentazione della prova
-corrispondente;
-iv) la presentazione della prova dell’iscrizione del marchio nel registro dei marchi di un’altra Parte contraente o di uno Stato che fa parte della Convenzione
-di Parigi ma che non è una Parte contraente, a meno che il depositante non
-chieda l’applicazione dell’articolo 6quinquies della Convenzione di Parigi.
-5) Prove Ogni Parte contraente può richiedere che durante l’esame della domanda
-vengano presentate prove all’ufficio, qualora l’ufficio possa avere ragionevoli dubbi
-sulla veridicità di una indicazione o di un elemento qualsiasi contenuto nella domanda.
-Art. 4
-
-Rappresentante; domicilio eletto
-
-1) Rappresentanti autorizzati
-a)
-
-Ogni Parte contraente può richiedere che ogni rappresentante nominato ai
-fini di una procedura presso l’ufficio
-i) abbia il diritto, in virtù della legislazione applicabile, ad esercitare davanti all’ufficio per quel che concerne le domande e le registrazioni e,
-se del caso, sia abilitato ad esercitare presso quest’ultimo;
-ii) indichi come indirizzo un recapito in un territorio definito dalla Parte
-contraente.
-
-b)
-
-Ogni atto compiuto ai fini di qualsiasi procedura davanti all’ufficio da o in
-relazione a un rappresentante che soddisfi le condizioni definite dalla Parte
-contraente in virtù del comma a) ha gli effetti di un atto compiuto dal depositante, dal titolare o da ogni altra persona interessata che abbia nominato tale rappresentante.
-
-2) Nomina obbligatoria di un rappresentante; domicilio eletto
-a)
-
-Ogni Parte contraente può richiedere che ogni depositante, titolare o altra
-persona interessata che non ha un domicilio o uno stabilimento industriale o
-commerciale effettivo e serio sul proprio territorio, sia rappresentata da un
-mandatario ai fini di una procedura davanti all’ufficio.
-
-b)
-
-Ogni Parte contraente può richiedere, in quanto non richieda la nomina di un
-mandatario conformemente al comma a), che, ai fini di una procedura da5
+(Stato 13 luglio 2020)
 
-0.232.112.11
-
-Proprietà industriale
+# Elenco degli articoli
 
-vanti all’ufficio, ogni depositante, titolare o altra persona interessata che non
-ha né un domicilio né uno stabilimento industriale o commerciale effettivo e
-serio sul suo territorio elegga un domicilio su questo territorio.
-3) Procura
-a)
+Art. 1 Espressioni abbreviate
 
-Se una Parte contraente permette o richiede che un depositante, un titolare o
-un’altra persona interessata sia rappresentata da un rappresentante presso
-l’ufficio, essa può richiedere che la nomina del rappresentante sia effettuata
-in una comunicazione separata (qui di seguito denominata «procura») che
-recherà, a seconda del caso, il nome del depositante, del titolare o dell’altra
-persona.
-
-b)
-
-La procura può applicarsi a una o a più domande o a una o più registrazioni
-indicate nella procura o, su riserva di ogni eccezione menzionata dalla persona che ha nominato il rappresentante, a tutte le domande o a tutte le registrazioni esistenti o future di questa persona.
+Art. 2 Marchi ai quali è applicabile il trattato
 
-c)
+Art. 3 Domanda
 
-La procura può limitare a certi atti il diritto d’agire del rappresentante. Ogni
-Parte contraente può richiedere che ogni procura che conferisce al rappresentante il diritto di ritirare una domanda o di rinunciare ad una registrazione
-contenga espressamente tale indicazione.
+Art. 4 Rappresentante; domicilio eletto
 
-d)
+Art. 5 Data di deposito
 
-Se una comunicazione viene presentata all’ufficio da una persona che si qualifica in tale comunicazione come rappresentante, ma l’ufficio, al momento
-del ricevimento della comunicazione, non è in possesso della procura richiesta, la Parte contraente può richiedere che la procura venga presentata
-all’ufficio, entro il termine da essa stabilito, fatto salvo il termine minimo
-prescritto dal regolamento d’esecuzione. Ogni Parte contraente può stabilire
-che, se la procura non viene presentata all’ufficio entro il termine da essa
-stabilito, la comunicazione effettuata da tale persona non ha alcuna validità.
+Art. 6 Registrazione unica per prodotti o servizi in più classi
 
-4) Riferimento alla procura Ogni Parte contraente può richiedere che ogni comunicazione indirizzata all’ufficio da parte di un rappresentante ai fini di una procedura
-davanti all’ufficio faccia riferimento alla procura in virtù della quale agisce il rappresentante.
-5) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate nei paragrafi 3) e 4) e nell’articolo 8, per quanto riguarda gli elementi oggetto di tali paragrafi.
-6) Prove Ogni Parte contraente può richiedere che vengano presentate all’ufficio
-prove, qualora l’ufficio possa ragionevolmente dubitare della veridicità di una qualsiasi indicazione contenuta in una delle comunicazioni di cui ai paragrafi 3) e 4).
+Art. 7 Divisione della domanda e della registrazione
 
-6
+Art. 8 Comunicazioni
 
-Diritto dei marchi. Tratt. di Singapore
+Art. 9 Classificazione dei prodotti o dei servizi
 
-Art. 5
+Art. 10 Cambiamento del nome o dell’indirizzo
 
-0.232.112.11
+Art. 11 Cambiamento di titolare
 
-Data di deposito
+Art. 12 Rettifica di un errore
 
-1) Condizioni autorizzate
-a)
+Art. 13 Durata e rinnovo della registrazione
 
-Fatti salvi il comma b) e il paragrafo 2), ogni Parte contraente attribuisce
-quale data di deposito della domanda, la data in cui l’ufficio ha ricevuto le
-indicazioni e gli elementi seguenti nella lingua richiesta in virtù dell’articolo 8.2):
-i) l’indicazione, esplicita o implicita, che è richiesta la registrazione di un
-marchio;
-ii) indicazioni che permettano di stabilire l’identità del depositante;
-iii) indicazioni che consentano all’ufficio di entrare in contatto con il depositante o con il suo eventuale rappresentante;
-iv) una riproduzione sufficientemente chiara del marchio di cui è richiesta
-la registrazione;
-v) la lista dei prodotti o dei servizi per i quali è richiesta la registrazione;
-vi) se l’articolo 3.1)a)xvi) o b) è applicabile, la dichiarazione di cui
-all’articolo 3.1)a)xvi) o la dichiarazione e la prova di cui all’articolo 3.1)b), rispettivamente, conformemente alle disposizioni della legislazione della Parte contraente.
+Art. 14 Provvedimenti di sospensione in caso d’inosservanza di un termine
 
-b)
+Art. 15 Obbligo d’osservanza della Convenzione di Parigi
 
-Ogni Parte contraente può attribuire quale data di deposito della domanda la
-data in cui l’ufficio ha ricevuto solo una parte, e non la totalità, delle indicazioni e degli elementi di cui al comma a), o li ha ricevuti in una lingua diversa da quella richiesta in virtù dell’articolo 8.2).
+Art. 16 Marchi di servizi
 
-2) Condizioni supplementari autorizzate
-a)
+Art. 17 Richiesta d’iscrizione di una licenza
 
-Una Parte contraente può stabilire che la data di deposito venga attribuita
-solo dopo che le tasse richieste sono state pagate.
+Art. 18 Richiesta di modificazione o cancellazione dell’iscrizione di una licenza
 
-b)
+Art. 19 Conseguenze della mancata iscrizione di una licenza
 
-Una Parte contraente può applicare la condizione citata nel comma a) solo se
-essa l’applicava al momento di diventare parte del presente trattato.
+Art. 20 Indicazione della licenza
 
-3) Correzioni e termini Le modalità da seguire per procedere alle correzioni
-nell’ambito dei paragrafi 1) e 2) e i termini applicabili in materia sono fissati nel
-regolamento d’esecuzione.
-4) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate nei paragrafi 1) e 2) per quanto
-riguarda la data di deposito.
-Art. 6
+Art. 21 Osservazioni nel caso sia previsto un rifiuto
 
-Registrazione unica per prodotti o servizi in più classi
+Art. 22 Regolamento d’esecuzione
 
-Se nella medesima domanda figurano prodotti o servizi appartenenti a più classi
-della classificazione di Nizza, tale domanda darà luogo a una sola registrazione.
+Art. 23 Assemblea
 
-7
+Art. 24 Ufficio internazionale
 
-0.232.112.11
-Art. 7
+Art. 25 Revisione o modifica
 
-Proprietà industriale
+Art. 26 Condizioni e modalità per diventare parte del trattato
 
-Divisione della domanda e della registrazione
+Art. 27 Applicazione del TLT del 1994 e del presente trattato
 
-1) Divisione della domanda
-a)
+Art. 28 Entrata in vigore; data di validità delle ratifiche e delle adesioni
 
-Ogni domanda relativa a più prodotti o servizi (qui di seguito denominata
-«domanda iniziale») può,
-i) almeno fino alla decisione dell’ufficio circa la registrazione del marchio,
-ii) durante ogni procedura d’opposizione alla decisione dell’ufficio di registrare il marchio,
-iii) durante ogni procedura di ricorso contro la decisione relativa alla registrazione del marchio,
-essere divisa, dal depositante o dietro sua richiesta, in più domande (qui di
-seguito denominate «domande divisionali»), ripartendo i prodotti o i servizi
-della domanda iniziale tra le domande divisionali. Le domande divisionali
-mantengono la data di deposito della domanda iniziale e, se del caso, beneficiano del diritto di priorità.
+Art. 29 Riserve
 
-b)
+Art. 30 Denuncia del trattato
 
-Fatto salvo il comma a), ogni Parte contraente è libera di imporre condizioni
-per la divisione della domanda, ivi compreso il pagamento di tasse.
+Art. 31 Lingue del trattato; firma
 
-2) Divisione della registrazione Il paragrafo 1) si applica, mutatis mutandis, alla
-divisione di una registrazione. Tale divisione è autorizzata
-i)
+Art. 32 Depositario
 
-durante qualsiasi procedura in cui sia contestata davanti all’ufficio la validità
-della registrazione da parte di terzi,
+###### Art. 1 Espressioni abbreviate
 
-ii)
+Ai sensi del presente trattato, e salvo quando sia indicato espressamente un diverso disposto:
 
-durante qualsiasi procedura di ricorso contro una decisione presa dall’ufficio
-nel quadro della citata procedura,
+- i) s’intende per «ufficio» l’organismo incaricato da una Parte contraente della registrazione dei marchi;
+- ii) s’intende per «registrazione» la registrazione di un marchio da parte di un ufficio;
+- iii) s’intende per «domanda» una domanda di registrazione;
+- iv) s’intende per «comunicazione» ogni domanda o richiesta, dichiarazione, corrispondenza o altra informazione relativa a una domanda o una registrazione depositata, presentata o trasmessa all’ufficio;
+- v) il termine «persona» designa sia una persona fisica che una persona giuridica;
+- vi) s’intende per «titolare» la persona iscritta nel registro dei marchi quale titolare della registrazione;
+- vii) s’intende per «registro dei marchi» la raccolta dei dati tenuta da un ufficio, che comprende il contenuto di tutte le registrazioni e di tutti i dati iscritti concernenti tutte le registrazioni, indipendentemente dai supporti su cui tali dati sono conservati;
+- viii) s’intende per «procedura presso l’ufficio» ogni procedura intrapresa presso l’ufficio relativa a una domanda o una registrazione;
+- ix) s’intende per «Convenzione di Parigi» la Convenzione d’Unione di Parigi per la protezione della proprietà industriale, firmata a Parigi il 20 marzo 1883[^1], così come è stata riveduta e modificata;
+- x) s’intende per «classificazione di Nizza» la classificazione istituita dall’Accordo di Nizza concernente la classificazione internazionale dei prodotti e dei servizi, ai fini della registrazione dei marchi, firmato a Nizza il 15 giugno 1957[^2], così come è stato riveduto e modificato;
+- xi) s’intende per «licenza» una licenza di marchio ai sensi della legislazione di una Parte contraente;
+- xii) s’intende per «licenziatario» la persona a cui è concessa una licenza;
+- xiii) s’intende per «Parte contraente» ogni Stato o ogni organizzazione intergovernativa che fa parte del presente trattato;
+- xiv) s’intende per «conferenza diplomatica» la convocazione delle Parti contraenti ai fini di revisione o modificazione del trattato;
+- xv) s’intende per «Assemblea» l’Assemblea di cui all’articolo 23;
+- xvi) il termine «atto di ratifica» designa inoltre gli atti di accettazione e di approvazione;
+- xvii) s’intende per «Organizzazione» l’Organizzazione Mondiale della Proprietà Intellettuale;
+- xviii) s’intende per «Ufficio internazionale» l’Ufficio internazionale dell’Organizzazione;
+- xix) s’intende per «Direttore generale» il Direttore generale dell’Organizzazione;
+- xx) s’intende per «regolamento d’esecuzione» il regolamento d’esecuzione del presente trattato di cui all’articolo 22;
+- xxi) i termini «articolo» o «paragrafo», «comma» o «punto» di un articolo designano anche la relativa regola o le relative regole del regolamento d’esecuzione;
+- xxii) s’intende per «TLT del 1994» il Trattato sul diritto dei marchi concluso a Ginevra il 27 ottobre 1994[^3].
 
-tuttavia, una Parte contraente può escludere la possibilità di dividere le registrazioni
-se la sua legislazione permette a terzi di fare opposizione alla registrazione di un
-marchio prima che questo sia registrato.
-Art. 8
+###### Art. 2 Marchi ai quali è applicabile il trattato
 
-Comunicazioni
+1) [Natura dei marchi] Ogni Parte contraente applica il presente trattato ai marchi costituiti da segni che possono essere registrati come marchi ai sensi della sua legislazione.
 
-1) Modalità di trasmissione e forma delle comunicazioni] Ogni Parte contraente
-può scegliere la modalità di trasmissione delle comunicazioni e se accettare le comunicazioni su carta, in forma elettronica o qualsiasi altra forma di comunicazione.
-2) Lingua delle comunicazioni]
-a)
+2) [Tipi di marchi]
 
-8
+- a) Il presente trattato è applicabile ai marchi relativi a prodotti (marchi di prodotti), o relativi a servizi (marchi di servizi), o sia a prodotti che a servizi.
+- b) Il presente trattato non è applicabile ai marchi collettivi, ai marchi di certificazione e ai marchi di garanzia.
 
-Ogni Parte contraente può richiedere che qualsiasi comunicazione avvenga
-in una lingua ammessa dall’ufficio. Qualora l’ufficio ammetta più lingue, il
-depositante, il titolare o un’altra persona interessata può essere sollecitato ad
-adempiere qualsiasi altro requisito linguistico applicabile per quel che riguarda l’ufficio, tenuto conto che quest’ultimo non può esigere che
-un’indicazione o un elemento della comunicazione sia redatto in più lingue.
+###### Art. 3 Domanda
 
-Diritto dei marchi. Tratt. di Singapore
+1) [Indicazioni o elementi contenuti nella domanda o allegati a quest’ultima]
 
-0.232.112.11
+- a)
+  Ogni Parte contraente può richiedere che la domanda contenga l’insieme o una parte delle indicazioni o degli elementi seguenti:
+  - i) una richiesta di registrazione;
+  - ii) il nome e l’indirizzo del depositante;
+  - iii) il nome di uno Stato di cui il depositante è cittadino, se è cittadino di uno Stato, il nome dello Stato in cui il depositante è residente, se del caso, e il nome di uno Stato in cui il depositante ha, se del caso, uno stabilimento industriale o commerciale effettivo e serio;
+  - iv) se il depositante è una persona giuridica, la forma giuridica di tale persona giuridica e lo Stato e, se del caso, la divisione territoriale di questo Stato, la cui legislazione è servita di base alla costituzione di tale persona giuridica;
+  - v) se il depositante ha designato un rappresentante, il nome e l’indirizzo del rappresentante;
+  - vi) il domicilio eletto, se ciò è richiesto in virtù dell’articolo 4.2)b);
+  - vii) se il depositante desidera beneficiare della priorità di una domanda anteriore, una dichiarazione che rivendichi la priorità di questa domanda anteriore, accompagnata dalle indicazioni e dai giustificativi a sostegno della dichiarazione di priorità che possono essere richiesti secondo l’articolo 4 della Convenzione di Parigi;
+  - viii) se il depositante desidera beneficiare della protezione che risulta dalla presentazione di prodotti o di servizi ad un’esposizione, una dichiarazione in questo senso, accompagnata dalle indicazioni a sostegno di questa dichiarazione, conformemente alle disposizioni della legislazione della Parte contraente;
+  - ix) almeno una riproduzione del marchio, conformemente alle disposizioni del regolamento d’esecuzione;
+  - x) se del caso una dichiarazione, conformemente alle disposizioni del regolamento d’esecuzione, che indica il tipo di marchio e le esigenze specifiche applicabili a tale tipo di marchio;
+  - xi) se del caso, una dichiarazione, conformemente alle disposizioni del regolamento d’esecuzione, che il depositante richiede la registrazione e la pubblicazione del marchio nei caratteri standard utilizzati dall’ufficio;
+  - xii) se del caso, una dichiarazione, conformemente alle disposizioni del regolamento d’esecuzione, d’intenzione del depositante di rivendicare il colore come elemento distintivo del marchio;
+  - xiii) una traslitterazione del marchio o di talune parti del marchio;
+  - xiv) una traduzione del marchio o di talune parti del marchio;
+  - xv) i nomi dei prodotti o dei servizi per i quali è richiesta la registrazione, raggruppati secondo le classi della classificazione di Nizza; ogni gruppo di prodotti o di servizi dev’essere preceduto dal numero della classe di questa classificazione alla quale appartiene e dev’essere presentato secondo l’ordine delle classi di tale classificazione;
+  - xvi) una dichiarazione d’intenzione d’utilizzare il marchio secondo le disposizioni della legislazione della Parte contraente.
+- b) Il depositante può presentare, al posto o in aggiunta alla dichiarazione d’intenzione d’utilizzare il marchio menzionata nel comma a)xvi), una dichiarazione d’uso effettivo del marchio e la prova corrispondente, secondo le disposizioni della legislazione della Parte contraente.
+- c) Ogni Parte contraente può richiedere che, per la domanda, vengano pagate delle tasse all’ufficio.
 
-b)
+2) [Domanda unica per prodotti o servizi appartenenti a più classi] Una sola e medesima domanda può riferirsi a più prodotti o servizi, anche se appartengono a una o più classi della classificazione di Nizza.
 
-Nessuna Parte contraente può richiedere che la traduzione di una comunicazione sia validata, dichiarata conforme da un pubblico ufficiale, autenticata,
-legalizzata o certificata in un’altra maniera, salvo eccezione prevista dal presente trattato.
+3) [Uso effettivo] Ogni Parte contraente può richiedere che, qualora sia stata depositata una dichiarazione d’intenzione di utilizzare il marchio in virtù del paragrafo 1)a) xvi), il depositante fornisca all’ufficio, entro il termine fissato nella propria legislazione, fatto salvo il termine minimo prescritto dal regolamento d’esecuzione, una prova dell’uso effettivo del marchio, conformemente alle disposizioni di detta legislazione.
 
-c)
+4) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle menzionate nei paragrafi 1) e 3) e all’articolo 8. In particolare, non possono essere prescritte le seguenti condizioni fintanto che la domanda è pendente:
 
-Qualora una Parte contraente non esiga che una comunicazione avvenga in
-una lingua ammessa dal proprio ufficio, quest’ultimo può esigere che sia
-presentata, entro un termine ragionevole, una traduzione di tale comunicazione in una delle lingue ammesse effettuata da un traduttore giurato o da un
-rappresentante.
+- i) la consegna di un certificato o di un estratto di un registro commerciale;
+- ii) l’indicazione che il depositante esercita un’attività industriale o commerciale, come pure la presentazione della prova corrispondente;
+- iii) l’indicazione che il depositante esercita un’attività corrispondente ai prodotti o ai servizi elencati nella domanda, come pure la presentazione della prova corrispondente;
+- iv) la presentazione della prova dell’iscrizione del marchio nel registro dei marchi di un’altra Parte contraente o di uno Stato che fa parte della Convenzione di Parigi ma che non è una Parte contraente, a meno che il depositante non chieda l’applicazione dell’articolo 6<sup>quinquies</sup> della Convenzione di Parigi.
 
-3) Firma delle comunicazioni su carta]
-a)
+5) [Prove] Ogni Parte contraente può richiedere che durante l’esame della domanda vengano presentate prove all’ufficio, qualora l’ufficio possa avere ragionevoli dubbi sulla veridicità di una indicazione o di un elemento qualsiasi contenuto nella domanda.
 
-Ogni Parte contraente può richiedere che una comunicazione su carta sia
-firmata dal depositante, dal titolare o da un’altra persona interessata. Qualora
-una Parte contraente richieda che una comunicazione su carta sia firmata,
-ammette ogni firma che adempia le condizioni definite nel regolamento
-d’esecuzione.
+###### Art. 4 Rappresentante; domicilio eletto
 
-b)
+1) [Rappresentanti autorizzati]
 
-Nessuna Parte contraente può richiedere che una firma sia validata, dichiarata conforme da un pubblico ufficiale, autenticata, legalizzata o certificata in
-un’altra maniera, salvo eccezione prevista dalla legislazione della Parte contraente per il caso in cui la firma riguardi la rinuncia a una registrazione.
+- a) Ogni Parte contraente può richiedere che ogni rappresentante nominato ai fini di una procedura presso l’ufficio
+  - i) abbia il diritto, in virtù della legislazione applicabile, ad esercitare davanti all’ufficio per quel che concerne le domande e le registrazioni e, se del caso, sia abilitato ad esercitare presso quest’ultimo;
+  - ii) indichi come indirizzo un recapito in un territorio definito dalla Parte contraente.
+- b) Ogni atto compiuto ai fini di qualsiasi procedura davanti all’ufficio da o in relazione a un rappresentante che soddisfi le condizioni definite dalla Parte contraente in virtù del comma a) ha gli effetti di un atto compiuto dal depositante, dal titolare o da ogni altra persona interessata che abbia nominato tale rappresentante.
 
-c)
+2) [Nomina obbligatoria di un rappresentante; domicilio eletto]
 
-Nonostante il comma b), una Parte contraente può richiedere che siano fornite prove all’ufficio qualora quest’ultimo avesse motivo di dubitare dell’autenticità di una firma di una comunicazione su carta.
+- a) Ogni Parte contraente può richiedere che ogni depositante, titolare o altra persona interessata che non ha un domicilio o uno stabilimento industriale o commerciale effettivo e serio sul proprio territorio, sia rappresentata da un mandatario ai fini di una procedura davanti all’ufficio.
+- b) Ogni Parte contraente può richiedere, in quanto non richieda la nomina di un mandatario conformemente al comma a), che, ai fini di una procedura davanti all’ufficio, ogni depositante, titolare o altra persona interessata che non ha né un domicilio né uno stabilimento industriale o commerciale effettivo e serio sul suo territorio elegga un domicilio su questo territorio.
 
-4) Comunicazioni in forma elettronica o tramite mezzi di trasmissione elettronici
-Se una Parte contraente permette la trasmissione di comunicazioni in forma elettronica o tramite mezzi elettronici, essa può richiedere che ogni comunicazione così
-trasmessa adempia le condizioni definite nel regolamento d’esecuzione.
-5) Presentazione di una comunicazione] Ogni parte contraente accetta la presentazione di una comunicazione il cui contenuto corrisponde al relativo modello di
-modulo internazionale, se del caso, previsto dal regolamento d’esecuzione.
-6) Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate nel presente articolo per quanto
-riguarda i paragrafi da 1) a 5).
-7) Mezzi di comunicazione con il rappresentante] Nessuna disposizione del presente articolo definisce i mezzi di comunicazione tra il depositante, il titolare o un’altra
-persona interessata e il suo rappresentante.
-Art. 9
+3) [Procura]
 
-Classificazione dei prodotti o dei servizi
+- a) Se una Parte contraente permette o richiede che un depositante, un titolare o un’altra persona interessata sia rappresentata da un rappresentante presso l’ufficio, essa può richiedere che la nomina del rappresentante sia effettuata in una comunicazione separata (qui di seguito denominata «procura») che recherà, a seconda del caso, il nome del depositante, del titolare o dell’altra persona.
+- b) La procura può applicarsi a una o a più domande o a una o più registrazioni indicate nella procura o, su riserva di ogni eccezione menzionata dalla persona che ha nominato il rappresentante, a tutte le domande o a tutte le registrazioni esistenti o future di questa persona.
+- c) La procura può limitare a certi atti il diritto d’agire del rappresentante. Ogni Parte contraente può richiedere che ogni procura che conferisce al rappresentante il diritto di ritirare una domanda o di rinunciare ad una registrazione contenga espressamente tale indicazione.
+- d) Se una comunicazione viene presentata all’ufficio da una persona che si qualifica in tale comunicazione come rappresentante, ma l’ufficio, al momento del ricevimento della comunicazione, non è in possesso della procura richiesta, la Parte contraente può richiedere che la procura venga presentata all’ufficio, entro il termine da essa stabilito, fatto salvo il termine minimo prescritto dal regolamento d’esecuzione. Ogni Parte contraente può stabilire che, se la procura non viene presentata all’ufficio entro il termine da essa stabilito, la comunicazione effettuata da tale persona non ha alcuna validità.
 
-1) Indicazione dei prodotti o dei servizi Ogni registrazione e qualsiasi pubblicazione effettuata da un ufficio, che riguarda una domanda o una registrazione, e che
-comporta un’indicazione di prodotti o servizi, menziona tali prodotti o servizi con i
-relativi nomi, raggruppati secondo le classi della classificazione di Nizza, facendo
-precedere ciascun gruppo di prodotti o di servizi dal numero della classe della classi-
+4) [Riferimento alla procura] Ogni Parte contraente può richiedere che ogni comunicazione indirizzata all’ufficio da parte di un rappresentante ai fini di una procedura davanti all’ufficio faccia riferimento alla procura in virtù della quale agisce il rappresentante.
 
-9
+5) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate nei paragrafi 3) e 4) e nell’articolo 8, per quanto riguarda gli elementi oggetto di tali paragrafi.
 
-0.232.112.11
+6) [Prove] Ogni Parte contraente può richiedere che vengano presentate all’ufficio prove, qualora l’ufficio possa ragionevolmente dubitare della veridicità di una qualsiasi indicazione contenuta in una delle comunicazioni di cui ai paragrafi 3) e 4).
 
-Proprietà industriale
+###### Art. 5 Data di deposito
 
-ficazione a cui i prodotti o i servizi appartengono e presentandoli nell’ordine delle
-classi di detta classificazione.
-2) Prodotti o servizi della stessa classe o di classi differenti
-a)
+1) [Condizioni autorizzate]
 
-Un determinato prodotto o servizio non può essere considerato simile per il
-fatto di figurare in una registrazione o pubblicazione dell’ufficio nella stessa
-classe della classificazione di Nizza.
+- a)
+  Fatti salvi il comma b) e il paragrafo 2), ogni Parte contraente attribuisce quale data di deposito della domanda, la data in cui l’ufficio ha ricevuto le indicazioni e gli elementi seguenti nella lingua richiesta in virtù dell’articolo 8.2):
+  - i) l’indicazione, esplicita o implicita, che è richiesta la registrazione di un marchio;
+  - ii) indicazioni che permettano di stabilire l’identità del depositante;
+  - iii) indicazioni che consentano all’ufficio di entrare in contatto con il depositante o con il suo eventuale rappresentante;
+  - iv) una riproduzione sufficientemente chiara del marchio di cui è richiesta la registrazione;
+  - v) la lista dei prodotti o dei servizi per i quali è richiesta la registrazione;
+  - vi) se l’articolo 3.1)a)xvi) o b) è applicabile, la dichiarazione di cui all’articolo 3.1)a)xvi) o la dichiarazione e la prova di cui all’articolo 3.1)b), rispettivamente, conformemente alle disposizioni della legislazione della Parte contraente.
+- b) Ogni Parte contraente può attribuire quale data di deposito della domanda la data in cui l’ufficio ha ricevuto solo una parte, e non la totalità, delle indicazioni e degli elementi di cui al comma a), o li ha ricevuti in una lingua diversa da quella richiesta in virtù dell’articolo 8.2).
 
-b)
+2) [Condizioni supplementari autorizzate]
 
-Un determinato prodotto o servizio non può essere considerato dissimile per
-il fatto di figurare, in una registrazione o pubblicazione dell’ufficio in classi
-differenti della classificazione di Nizza.
+- a) Una Parte contraente può stabilire che la data di deposito venga attribuita solo dopo che le tasse richieste sono state pagate.
+- b) Una Parte contraente può applicare la condizione citata nel comma a) solo se essa l’applicava al momento di diventare parte del presente trattato.
 
-Art. 10
+3) [Correzioni e termini] Le modalità da seguire per procedere alle correzioni nell’ambito dei paragrafi 1) e 2) e i termini applicabili in materia sono fissati nel regolamento d’esecuzione.
 
-Cambiamento del nome o dell’indirizzo
+4) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate nei paragrafi 1) e 2) per quanto riguarda la data di deposito.
 
-1) Cambiamento del nome o dell’indirizzo
-a)
+###### Art. 6 Registrazione unica per prodotti o servizi in più classi
 
-Se non vi è cambiamento nella persona del titolare, ma un cambiamento del
-suo nome o del suo indirizzo, ogni Parte contraente accetta che la richiesta
-d’iscrizione del cambiamento da parte dell’ufficio nel suo registro dei marchi sia presentata dal titolare in una comunicazione contenente l’indicazione
-del numero della registrazione in questione e il cambiamento da iscrivere.
+Se nella medesima domanda figurano prodotti o servizi appartenenti a più classi della classificazione di Nizza, tale domanda darà luogo a una sola registrazione.
 
-b)
+###### Art. 7 Divisione della domanda e della registrazione
 
-Ogni Parte contraente può richiedere che la richiesta indichi
-i) il nome e l’indirizzo del titolare;
-ii) il nome e l’indirizzo del rappresentante, se il titolare ha un rappresentante;
-iii) se il titolare ha eletto un domicilio, il domicilio eletto.
+1) [Divisione della domanda]
 
-c)
+- a) Ogni domanda relativa a più prodotti o servizi (qui di seguito denominata «domanda iniziale») può,
+  - i) almeno fino alla decisione dell’ufficio circa la registrazione del marchio,
+  - ii) durante ogni procedura d’opposizione alla decisione dell’ufficio di registrare il marchio,
+  - iii) durante ogni procedura di ricorso contro la decisione relativa alla registrazione del marchio,
+- essere divisa, dal depositante o dietro sua richiesta, in più domande (qui di seguito denominate «domande divisionali»), ripartendo i prodotti o i servizi della domanda iniziale tra le domande divisionali. Le domande divisionali mantengono la data di deposito della domanda iniziale e, se del caso, beneficiano del diritto di priorità.
+- b) Fatto salvo il comma a), ogni Parte contraente è libera di imporre condizioni per la divisione della domanda, ivi compreso il pagamento di tasse.
 
-Ogni Parte contraente può richiedere che venga pagata all’ufficio una tassa
-relativa alla richiesta.
+2) [Divisione della registrazione] Il paragrafo 1) si applica, *mutatis mutandis*, alla divisione di una registrazione. Tale divisione è autorizzata
 
-d)
+- i) durante qualsiasi procedura in cui sia contestata davanti all’ufficio la validità della registrazione da parte di terzi,
+- ii) durante qualsiasi procedura di ricorso contro una decisione presa dall’ufficio nel quadro della citata procedura,
 
-Un’unica richiesta è sufficiente se il cambiamento riguarda più registrazioni,
-a condizione che i numeri di tutte le registrazioni in questione siano indicati
-nella richiesta.
+tuttavia, una Parte contraente può escludere la possibilità di dividere le registrazioni se la sua legislazione permette a terzi di fare opposizione alla registrazione di un marchio prima che questo sia registrato.
 
-2) Cambiamento del nome o dell’indirizzo del depositante Il paragrafo 1) si applica, mutatis mutandis, se il cambiamento riguarda una o più domande, oppure una o
-più domande e una o più registrazioni; tuttavia, se una domanda non ha ancora un
-numero o se il suo numero non è ancora conosciuto dal depositante, la richiesta deve
-permettere d’identificare la domanda in altro modo, secondo le disposizioni del
-regolamento d’esecuzione.
-3) Cambiamento del nome o dell’indirizzo del rappresentante o del domicilio
-eletto Il paragrafo 1) si applica mutatis mutandis a ogni cambiamento del nome o
-dell’indirizzo dell’eventuale mandatario e a ogni cambiamento dell’eventuale domicilio eletto.
-4) Divieto di altre condizioni Nessuna Parte contraente può richiedere che condizioni diverse da quelle enumerate nei paragrafi 1) a 3) e nell’articolo 8 siano osservate per quanto concerne la richiesta menzionata nel presente articolo. In particolare,
-non può essere richiesto che venga presentato un certificato relativo al cambiamento.
+###### Art. 8 Comunicazioni
 
-10
+1) [Modalità di trasmissione e forma delle comunicazioni] Ogni Parte contraente può scegliere la modalità di trasmissione delle comunicazioni e se accettare le comunicazioni su carta, in forma elettronica o qualsiasi altra forma di comunicazione.
 
-Diritto dei marchi. Tratt. di Singapore
+2) [Lingua delle comunicazioni]
 
-0.232.112.11
+- a) Ogni Parte contraente può richiedere che qualsiasi comunicazione avvenga in una lingua ammessa dall’ufficio. Qualora l’ufficio ammetta più lingue, il depositante, il titolare o un’altra persona interessata può essere sollecitato ad adempiere qualsiasi altro requisito linguistico applicabile per quel che riguarda l’ufficio, tenuto conto che quest’ultimo non può esigere che un’indicazione o un elemento della comunicazione sia redatto in più lingue.
+- b) Nessuna Parte contraente può richiedere che la traduzione di una comunicazione sia validata, dichiarata conforme da un pubblico ufficiale, autenticata, legalizzata o certificata in un’altra maniera, salvo eccezione prevista dal presente trattato.
+- c) Qualora una Parte contraente non esiga che una comunicazione avvenga in una lingua ammessa dal proprio ufficio, quest’ultimo può esigere che sia presentata, entro un termine ragionevole, una traduzione di tale comunicazione in una delle lingue ammesse effettuata da un traduttore giurato o da un rappresentante.
 
-5) Prove Ogni Parte contraente può richiedere che vengano presentate prove
-all’ufficio se quest’ultimo può ragionevolmente dubitare della veridicità di una
-qualsiasi indicazione contenuta nella richiesta.
-Art. 11
+3) [Firma delle comunicazioni su carta]
 
-Cambiamento di titolare
+- a) Ogni Parte contraente può richiedere che una comunicazione su carta sia firmata dal depositante, dal titolare o da un’altra persona interessata. Qualora una Parte contraente richieda che una comunicazione su carta sia firmata, ammette ogni firma che adempia le condizioni definite nel regolamento d’esecuzione.
+- b) Nessuna Parte contraente può richiedere che una firma sia validata, dichiarata conforme da un pubblico ufficiale, autenticata, legalizzata o certificata in un’altra maniera, salvo eccezione prevista dalla legislazione della Parte contraente per il caso in cui la firma riguardi la rinuncia a una registrazione.
+- c) Nonostante il comma b), una Parte contraente può richiedere che siano fornite prove all’ufficio qualora quest’ultimo avesse motivo di dubitare dell’autenticità di una firma di una comunicazione su carta.
 
-1) Cambiamento di titolare della registrazione
-a)
+4) [Comunicazioni in forma elettronica o tramite mezzi di trasmissione elettronici] Se una Parte contraente permette la trasmissione di comunicazioni in forma elettronica o tramite mezzi elettronici, essa può richiedere che ogni comunicazione così trasmessa adempia le condizioni definite nel regolamento d’esecuzione.
 
-In caso di cambiamento della persona del titolare, ogni Parte contraente accetta che la richiesta d’iscrizione del cambiamento da parte dell’ufficio nel
-suo registro dei marchi sia presentata dal titolare o dalla persona che è diventata proprietaria (qui di seguito denominata «nuovo proprietario») in una
-comunicazione nella quale sia indicato il numero della registrazione in questione e il cambiamento da iscrivere.
+5) [Presentazione di una comunicazione] Ogni parte contraente accetta la presentazione di una comunicazione il cui contenuto corrisponde al relativo modello di modulo internazionale, se del caso, previsto dal regolamento d’esecuzione.
 
-b)
+6) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate nel presente articolo per quanto riguarda i paragrafi da 1) a 5).
 
-Se il cambiamento di titolare risulta da un contratto, ogni Parte contraente
-può richiedere che ciò sia indicato nella richiesta e che questa sia accompagnata, a scelta della parte richiedente, da uno dei seguenti documenti:
-i) una copia del contratto; potrà essere richiesto che questa copia sia certificata conforme all’originale da un pubblico ufficiale o da ogni altra autorità pubblica competente;
-ii) un estratto del contratto che dimostri il cambiamento del titolare; potrà
-essere richiesto che questo estratto sia certificato conforme all’originale
-da un pubblico ufficiale o da ogni altra autorità pubblica competente;
-iii) un certificato di cessione non certificato conforme, preparato secondo le
-disposizioni del regolamento d’esecuzione per quanto riguarda la forma
-e il contenuto e firmato dal titolare e dal nuovo proprietario;
-iv) un documento di cessione non certificato conforme, preparato secondo
-le disposizioni del regolamento d’esecuzione per quanto riguarda la
-forma e il contenuto e firmato sia dal titolare che dal nuovo proprietario.
+7) [Mezzi di comunicazione con il rappresentante] Nessuna disposizione del presente articolo definisce i mezzi di comunicazione tra il depositante, il titolare o un’altra persona interessata e il suo rappresentante.
 
-c)
+###### Art. 9 Classificazione dei prodotti o dei servizi
 
-Se il cambiamento di titolare è il risultato di una fusione, ogni Parte contraente può richiedere che la richiesta lo indichi e che questa sia accompagnata da una copia di un documento rilasciato dall’autorità competente che
-contenga la prova di questa fusione, quale, la copia di un estratto del registro
-di commercio, e che questa copia sia certificata conforme all’originale, dall’autorità che ha preparato il documento o da un pubblico ufficiale o da
-un’altra autorità pubblica competente.
+1) [Indicazione dei prodotti o dei servizi] Ogni registrazione e qualsiasi pubblicazione effettuata da un ufficio, che riguarda una domanda o una registrazione, e che comporta un’indicazione di prodotti o servizi, menziona tali prodotti o servizi con i relativi nomi, raggruppati secondo le classi della classificazione di Nizza, facendo precedere ciascun gruppo di prodotti o di servizi dal numero della classe della classificazione a cui i prodotti o i servizi appartengono e presentandoli nell’ordine delle classi di detta classificazione.
 
-d)
+2) [Prodotti o servizi della stessa classe o di classi differenti]
 
-Se il cambiamento riguarda la persona di uno o più contitolari, ma non tutti,
-e questo cambiamento risulta da un contratto o da una fusione, ogni Parte
-contraente può richiedere che ogni contitolare restante acconsenta espressamente al cambiamento in un documento da essa firmato.
+- a) Un determinato prodotto o servizio non può essere considerato simile per il fatto di figurare in una registrazione o pubblicazione dell’ufficio nella stessa classe della classificazione di Nizza.
+- b) Un determinato prodotto o servizio non può essere considerato dissimile per il fatto di figurare, in una registrazione o pubblicazione dell’ufficio in classi differenti della classificazione di Nizza.
 
-e)
+###### Art. 10 Cambiamento del nome o dell’indirizzo
 
-Se il cambiamento di titolare non risulta da un contratto o da una fusione ma
-da altro motivo, ad esempio per effetto della legge o di una decisione giudiziaria, ogni Parte contraente può richiedere che ciò sia indicato nella richiesta e che questa sia accompagnata da una copia di un documento che provi
-questo cambiamento, e che questa copia sia certificata conforme all’origi11
+1) [Cambiamento del nome o dell’indirizzo]
 
-0.232.112.11
+- a) Se non vi è cambiamento nella persona del titolare, ma un cambiamento del suo nome o del suo indirizzo, ogni Parte contraente accetta che la richiesta d’iscrizione del cambiamento da parte dell’ufficio nel suo registro dei marchi sia presentata dal titolare in una comunicazione contenente l’indicazione del numero della registrazione in questione e il cambiamento da iscrivere.
+- b) Ogni Parte contraente può richiedere che la richiesta indichi
+  - i) il nome e l’indirizzo del titolare;
+  - ii) il nome e l’indirizzo del rappresentante, se il titolare ha un rappresentante;
+  - iii) se il titolare ha eletto un domicilio, il domicilio eletto.
+- c) Ogni Parte contraente può richiedere che venga pagata all’ufficio una tassa relativa alla richiesta.
+- d) Un’unica richiesta è sufficiente se il cambiamento riguarda più registrazioni, a condizione che i numeri di tutte le registrazioni in questione siano indicati nella richiesta.
 
-Proprietà industriale
+2) [Cambiamento del nome o dell’indirizzo del depositante] Il paragrafo 1) si applica, *mutatis mutandis*, se il cambiamento riguarda una o più domande, oppure una o più domande e una o più registrazioni; tuttavia, se una domanda non ha ancora un numero o se il suo numero non è ancora conosciuto dal depositante, la richiesta deve permettere d’identificare la domanda in altro modo, secondo le disposizioni del regolamento d’esecuzione.
 
-nale dall’autorità che ha preparato questo documento, o da un pubblico ufficiale, o da un’altra autorità pubblica competente.
-f)
+3) [Cambiamento del nome o dell’indirizzo del rappresentante o del domicilio eletto] Il paragrafo 1) si applica *mutatis mutandis* a ogni cambiamento del nome o dell’indirizzo dell’eventuale mandatario e a ogni cambiamento dell’eventuale domicilio eletto.
 
-Ogni Parte contraente può richiedere che sia indicato nella richiesta
-i) il nome e l’indirizzo del titolare;
-ii) il nome e l’indirizzo del nuovo proprietario;
-iii) il nome dello Stato di cui è cittadino il nuovo proprietario, se è cittadino
-di uno Stato, il nome di uno Stato in cui il nuovo proprietario ha il domicilio, se del caso, e il nome di uno Stato in cui il nuovo proprietario
-ha uno stabilimento industriale o commerciale effettivo e serio, se del
-caso;
-iv) se il nuovo proprietario è una persona giuridica, la forma giuridica di
-tale persona giuridica e lo Stato, e, se del caso, la divisione territoriale
-dello Stato secondo la cui legislazione è stata costituita la persona giuridica;
-v) se il titolare ha nominato un rappresentante, il nome e l’indirizzo del
-rappresentante;
-vi) se il titolare ha eletto un domicilio, il domicilio eletto;
-vii) se il nuovo proprietario ha nominato un rappresentante, il nome e
-l’indirizzo del rappresentante;
-viii) se il nuovo proprietario è tenuto a eleggere un domicilio a norma
-dell’articolo 4.2)b), il domicilio eletto.
+4) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che condizioni diverse da quelle enumerate nei paragrafi 1) a 3) e nell’articolo 8 siano osservate per quanto concerne la richiesta menzionata nel presente articolo. In particolare, non può essere richiesto che venga presentato un certificato relativo al cambiamento.
 
-g)
+5) [Prove] Ogni Parte contraente può richiedere che vengano presentate prove all’ufficio se quest’ultimo può ragionevolmente dubitare della veridicità di una qualsiasi indicazione contenuta nella richiesta.
 
-Ogni Parte contraente può richiedere che venga pagata all’ufficio una tassa
-relativa alla richiesta.
+###### Art. 11 Cambiamento di titolare
 
-h)
+1) [Cambiamento di titolare della registrazione]
 
-Una sola richiesta è sufficiente anche quando il cambiamento riguarda più di
-una registrazione, a condizione che il titolare e il nuovo proprietario siano gli
-stessi per ogni registrazione e che i numeri di tutte le registrazioni considerate siano indicati nella richiesta.
+- a) In caso di cambiamento della persona del titolare, ogni Parte contraente accetta che la richiesta d’iscrizione del cambiamento da parte dell’ufficio nel suo registro dei marchi sia presentata dal titolare o dalla persona che è diventata proprietaria (qui di seguito denominata «nuovo proprietario») in una comunicazione nella quale sia indicato il numero della registrazione in questione e il cambiamento da iscrivere.
+- b)
+  Se il cambiamento di titolare risulta da un contratto, ogni Parte contraente può richiedere che ciò sia indicato nella richiesta e che questa sia accompagnata, a scelta della parte richiedente, da uno dei seguenti documenti:
+  - i) una copia del contratto; potrà essere richiesto che questa copia sia certificata conforme all’originale da un pubblico ufficiale o da ogni altra autorità pubblica competente;
+  - ii) un estratto del contratto che dimostri il cambiamento del titolare; potrà essere richiesto che questo estratto sia certificato conforme all’originale da un pubblico ufficiale o da ogni altra autorità pubblica competente;
+  - iii) un certificato di cessione non certificato conforme, preparato secondo le disposizioni del regolamento d’esecuzione per quanto riguarda la forma e il contenuto e firmato dal titolare e dal nuovo proprietario;
+  - iv) un documento di cessione non certificato conforme, preparato secondo le disposizioni del regolamento d’esecuzione per quanto riguarda la forma e il contenuto e firmato sia dal titolare che dal nuovo proprietario.
+- c) Se il cambiamento di titolare è il risultato di una fusione, ogni Parte contraente può richiedere che la richiesta lo indichi e che questa sia accompagnata da una copia di un documento rilasciato dall’autorità competente che contenga la prova di questa fusione, quale, la copia di un estratto del registro di commercio, e che questa copia sia certificata conforme all’originale, dall’autorità che ha preparato il documento o da un pubblico ufficiale o da un’altra autorità pubblica competente.
+- d) Se il cambiamento riguarda la persona di uno o più contitolari, ma non tutti, e questo cambiamento risulta da un contratto o da una fusione, ogni Parte contraente può richiedere che ogni contitolare restante acconsenta espressamente al cambiamento in un documento da essa firmato.
+- e) Se il cambiamento di titolare non risulta da un contratto o da una fusione ma da altro motivo, ad esempio per effetto della legge o di una decisione giudiziaria, ogni Parte contraente può richiedere che ciò sia indicato nella richiesta e che questa sia accompagnata da una copia di un documento che provi questo cambiamento, e che questa copia sia certificata conforme all’originale dall’autorità che ha preparato questo documento, o da un pubblico ufficiale, o da un’altra autorità pubblica competente.
+- f) Ogni Parte contraente può richiedere che sia indicato nella richiesta
+  - i) il nome e l’indirizzo del titolare;
+  - ii) il nome e l’indirizzo del nuovo proprietario;
+  - iii) il nome dello Stato di cui è cittadino il nuovo proprietario, se è cittadino di uno Stato, il nome di uno Stato in cui il nuovo proprietario ha il domicilio, se del caso, e il nome di uno Stato in cui il nuovo proprietario ha uno stabilimento industriale o commerciale effettivo e serio, se del caso;
+  - iv) se il nuovo proprietario è una persona giuridica, la forma giuridica di tale persona giuridica e lo Stato, e, se del caso, la divisione territoriale dello Stato secondo la cui legislazione è stata costituita la persona giuridica;
+  - v) se il titolare ha nominato un rappresentante, il nome e l’indirizzo del rappresentante;
+  - vi) se il titolare ha eletto un domicilio, il domicilio eletto;
+  - vii) se il nuovo proprietario ha nominato un rappresentante, il nome e l’indirizzo del rappresentante;
+  - viii) se il nuovo proprietario è tenuto a eleggere un domicilio a norma dell’articolo 4.2)b), il domicilio eletto.
+- g) Ogni Parte contraente può richiedere che venga pagata all’ufficio una tassa relativa alla richiesta.
+- h) Una sola richiesta è sufficiente anche quando il cambiamento riguarda più di una registrazione, a condizione che il titolare e il nuovo proprietario siano gli stessi per ogni registrazione e che i numeri di tutte le registrazioni considerate siano indicati nella richiesta.
+- i) Se il cambiamento di titolare non riguarda la totalità dei prodotti o dei servizi elencati nella registrazione del titolare, e se la legge applicabile permette l’iscrizione di un tale cambiamento, l’ufficio crea una registrazione distinta che menziona i prodotti o i servizi ai quali si riferisce il cambiamento di titolare.
 
-i)
+2) [Cambiamento del titolare della domanda] Il paragrafo 1) è applicabile *mutatis mutandis* se il cambiamento del titolare riguarda una o più domande, oppure, allo stesso tempo, una o più domande e una o più registrazioni; tuttavia, se una domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne è a conoscenza, la richiesta deve permettere l’identificazione di questa domanda in altro modo, conformemente alle prescrizioni del regolamento d’esecuzione.
 
-Se il cambiamento di titolare non riguarda la totalità dei prodotti o dei servizi elencati nella registrazione del titolare, e se la legge applicabile permette
-l’iscrizione di un tale cambiamento, l’ufficio crea una registrazione distinta
-che menziona i prodotti o i servizi ai quali si riferisce il cambiamento di titolare.
+3) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle elencate nei paragrafi 1) e 2) e nell’articolo 8 per quanto concerne la richiesta menzionata nel presente articolo. In particolare, non possono essere prescritte le seguenti condizioni:
 
-2) Cambiamento del titolare della domanda Il paragrafo 1) è applicabile mutatis
-mutandis se il cambiamento del titolare riguarda una o più domande, oppure, allo
-stesso tempo, una o più domande e una o più registrazioni; tuttavia, se una domanda
-non ha ancora un numero o se il depositante o il suo rappresentante non ne è a conoscenza, la richiesta deve permettere l’identificazione di questa domanda in altro
-modo, conformemente alle prescrizioni del regolamento d’esecuzione.
-3) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle elencate nei paragrafi 1) e 2) e
-nell’articolo 8 per quanto concerne la richiesta menzionata nel presente articolo. In
-particolare, non possono essere prescritte le seguenti condizioni:
+- i) fatto salvo il paragrafo 1)c), la consegna di un documento o di un estratto del registro di commercio;
+- ii) l’indicazione che il nuovo proprietario svolge un’attività industriale o commerciale, come pure la presentazione della prova corrispondente;
+- iii) l’indicazione che il nuovo proprietario svolge un’attività che corrisponde ai prodotti o ai servizi interessati dal cambiamento di titolare, come pure la presentazione della prova corrispondente;
+- iv) l’indicazione che il titolare ha ceduto, totalmente o in parte, al nuovo proprietario la sua impresa o l’avviamento corrispondente, come pure la presentazione della prova corrispondente.
 
-12
+4) [Prove] Ogni Parte contraente può richiedere che vengano fornite all’ufficio prove o, se è applicabile il paragrafo 1)c) o e), prove supplementari, se l’ufficio può ragionevolmente dubitare della veridicità di una qualsiasi indicazione contenuta nella richiesta o in ogni documento menzionato nel presente articolo.
 
-Diritto dei marchi. Tratt. di Singapore
+###### Art. 12 Rettifica di un errore
 
-0.232.112.11
+1) [Rettifica di un errore relativo a una registrazione]
 
-i)
+- a) Ogni Parte contraente accetta che la richiesta di rettifica di un errore che è stato fatto nella domanda o in un’altra richiesta trasmessa all’ufficio, errore che è stato riprodotto nel registro dei marchi o in qualsiasi pubblicazione dell’ufficio, sia presentata dal titolare in una comunicazione la quale indichi il numero della registrazione in questione, l’errore da rettificare e la rettifica da apportare.
+- b) Ogni Parte contraente può richiedere che la richiesta indichi
+  - i) il nome e l’indirizzo del titolare;
+  - ii) se il titolare ha nominato un rappresentante, il nome e l’indirizzo del rappresentante;
+  - iii) se il titolare ha eletto un domicilio, il domicilio eletto.
+- c) Ogni Parte contraente può richiedere che venga pagata all’ufficio una tassa relativa alla richiesta.
+- d) Una sola richiesta è sufficiente anche quando la rettifica riguarda più registrazioni di cui il titolare è la stessa persona, a condizione che l’errore e la rettifica richiesti siano gli stessi per ogni registrazione e che i numeri di tutte le registrazioni in questione siano indicati nella richiesta.
 
-fatto salvo il paragrafo 1)c), la consegna di un documento o di un estratto del
-registro di commercio;
+2) [Rettifica di un errore relativo a una domanda] Il paragrafo 1) è applicabile *mutatis mutandis*, se l’errore riguarda una o più domande, oppure, allo stesso tempo, una o più domande e una o più registrazioni; tuttavia se una domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne è a conoscenza, la richiesta deve permettere l’identificazione della domanda in un altro modo, conformemente alle disposizioni del regolamento d’esecuzione.
 
-ii)
+3) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle elencate nei paragrafi 1) e 2) e nell’articolo 8, per quanto riguarda la richiesta menzionata in questo articolo.
 
-l’indicazione che il nuovo proprietario svolge un’attività industriale o commerciale, come pure la presentazione della prova corrispondente;
+4) [Prove] Ogni Parte contraente può richiedere che all’ufficio vengano presentate prove, se l’ufficio può ragionevolmente dubitare che l’errore segnalato sia effettivamente un errore.
 
-iii) l’indicazione che il nuovo proprietario svolge un’attività che corrisponde ai
-prodotti o ai servizi interessati dal cambiamento di titolare, come pure la
-presentazione della prova corrispondente;
-iv) l’indicazione che il titolare ha ceduto, totalmente o in parte, al nuovo proprietario la sua impresa o l’avviamento corrispondente, come pure la presentazione della prova corrispondente.
-4) Prove Ogni Parte contraente può richiedere che vengano fornite all’ufficio
-prove o, se è applicabile il paragrafo 1)c) o e), prove supplementari, se l’ufficio può
-ragionevolmente dubitare della veridicità di una qualsiasi indicazione contenuta
-nella richiesta o in ogni documento menzionato nel presente articolo.
-Art. 12
+5) [Errori commessi dall’ufficio] L’ufficio di una Parte contraente rettifica i propri errori, d’ufficio o su richiesta, senza esigere una tassa.
 
-Rettifica di un errore
+6) [Errori non rettificabili] Nessuna Parte contraente è tenuta ad applicare i paragrafi 1), 2) e 5) a errori che non possono essere rettificati in virtù della sua legislazione.
 
-1) Rettifica di un errore relativo a una registrazione
-a)
+###### Art. 13 Durata e rinnovo della registrazione
 
-Ogni Parte contraente accetta che la richiesta di rettifica di un errore che è
-stato fatto nella domanda o in un’altra richiesta trasmessa all’ufficio, errore
-che è stato riprodotto nel registro dei marchi o in qualsiasi pubblicazione
-dell’ufficio, sia presentata dal titolare in una comunicazione la quale indichi
-il numero della registrazione in questione, l’errore da rettificare e la rettifica
-da apportare.
+1) [Indicazioni o elementi contenuti nella richiesta di rinnovo o acclusi a quest’ultima; tassa]
 
-b)
+- a)
+  Ogni Parte contraente può richiedere che il rinnovo di una registrazione sia subordinata al deposito di una richiesta e che tale richiesta contenga l’insieme o una parte delle seguenti indicazioni:
+  - i) l’indicazione che viene richiesto un rinnovo;
+  - ii) il nome e l’indirizzo del titolare;
+  - iii) il numero della registrazione in questione;
+  - iv) a scelta della Parte contraente, la data di deposito della domanda da cui deriva la registrazione in questione, o la data della registrazione in questione;
+  - v) se il titolare ha un rappresentante, il nome e l’indirizzo del rappresentante;
+  - vi) se il titolare ha fatto elezione di domicilio, il domicilio eletto;
+  - vii) se la Parte contraente permette il rinnovo di una registrazione solo per alcuni prodotti o servizi iscritti nel registro dei marchi, ed è richiesto tale rinnovo, i nomi dei prodotti o dei servizi iscritti nel registro per i quali viene richiesto il rinnovo, oppure i nomi dei prodotti o dei servizi iscritti nel registro per i quali non viene richiesto il rinnovo, raggruppati secondo le classi della classificazione di Nizza; ogni gruppo di prodotti o servizi dev’essere preceduto dal numero della classe di questa classificazione alla quale appartiene e deve essere presentato secondo l’ordine delle classi della citata classificazione;
+  - viii) se la Parte contraente permette che la richiesta di rinnovo venga presentata da una persona diversa dal titolare o dal suo rappresentante, e se la richiesta viene presentata da tale persona, il nome e l’indirizzo di questa persona.
+- b) Ogni Parte contraente può richiedere che per la richiesta di rinnovo venga pagata una tassa all’ufficio. Una volta pagata questa tassa per il periodo corrispondente alla durata iniziale della registrazione o per il periodo per il quale è stata rinnovata, non può essere richiesto nessun altro pagamento per mantenere in vigore la registrazione durante il periodo in questione. Le tasse legate alla consegna di una dichiarazione o alla presentazione di una prova relativa all’uso non vengono considerate, ai fini del presente comma, come pagamenti richiesti per il mantenimento in vigore di una registrazione, e il presente comma non ha rilevanza su queste tasse.
+- c) Ogni Parte contraente può richiedere che la richiesta di rinnovo sia presentata entro il termine prescritto dalla sua legislazione, fatti salvi i termini minimi prescritti dal regolamento d’esecuzione, e che la tassa corrispondente, menzionata nel comma b) sia pagata all’ufficio.
 
-Ogni Parte contraente può richiedere che la richiesta indichi
-i) il nome e l’indirizzo del titolare;
-ii) se il titolare ha nominato un rappresentante, il nome e l’indirizzo del
-rappresentante;
-iii) se il titolare ha eletto un domicilio, il domicilio eletto.
+2) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che altre condizioni diverse da quelle elencate nel paragrafo 1) e nell’articolo 8 vengano adempiute per quanto concerne la richiesta di rinnovo. In particolare, non possono essere richiesti i seguenti elementi:
 
-c)
+- i) una riproduzione o un altro mezzo d’identificazione del marchio;
+- ii) la presentazione di una prova attestante che il marchio è stato registrato, o che la sua registrazione è stata rinnovata in un altro registro dei marchi;
+- iii) la consegna di una dichiarazione o la presentazione di una prova dell’uso del marchio.
 
-Ogni Parte contraente può richiedere che venga pagata all’ufficio una tassa
-relativa alla richiesta.
+3) [Prove] Ogni Parte contraente può richiedere che vengano fornite all’ufficio prove durante il periodo d’esame della richiesta di rinnovo, se l’ufficio può ragionevolmente dubitare della veridicità di una qualsiasi indicazione o elemento contenuto nella richiesta di rinnovo.
 
-d)
+4) [Divieto di procedere a un esame quanto al contenuto] L’ufficio di una Parte contraente non può, ai fini del rinnovo, esaminare la registrazione quanto al contenuto.
 
-Una sola richiesta è sufficiente anche quando la rettifica riguarda più registrazioni di cui il titolare è la stessa persona, a condizione che l’errore e la
-rettifica richiesti siano gli stessi per ogni registrazione e che i numeri di tutte
-le registrazioni in questione siano indicati nella richiesta.
+5) [Durata] La durata iniziale della registrazione e la durata di ogni rinnovo sono di 10 anni.
 
-2) Rettifica di un errore relativo a una domanda Il paragrafo 1) è applicabile
-mutatis mutandis, se l’errore riguarda una o più domande, oppure, allo stesso tempo,
-una o più domande e una o più registrazioni; tuttavia se una domanda non ha ancora
-un numero o se il depositante o il suo rappresentante non ne è a conoscenza, la
-richiesta deve permettere l’identificazione della domanda in un altro modo, conformemente alle disposizioni del regolamento d’esecuzione.
+###### Art. 14 Provvedimenti di sospensione in caso d’inosservanza di un termine
 
-13
+1) [Provvedimenti di sospensione prima della scadenza di un termine] Una Parte contraente può prevedere la proroga di un termine fissato per il compimento di un atto in una procedura davanti all’ufficio nell’ambito di una domanda o di una registrazione qualora una richiesta in tale senso sia stata presentata all’ufficio prima della scadenza del termine.
 
-0.232.112.11
+2) [Provvedimenti di sospensione dopo la scadenza di un termine] Se il depositante, il titolare o un’altra persona interessata non ha osservato un termine («il termine considerato») fissato per il compimento di un atto in una procedura davanti all’ufficio di una Parte contraente nell’ambito di una domanda o di una registrazione, la Parte contraente prevede uno o più dei seguenti provvedimenti di sospensione, conformemente alle condizioni definite nel regolamento d’esecuzione se è stata presentata all’ufficio una richiesta in tal senso:
 
-Proprietà industriale
+- i) la proroga del termine considerato per la durata fissata nel regolamento d’esecuzione;
+- ii) il proseguimento della procedura nell’ambito della domanda o della registrazione;
+- iii) il ristabilimento dei diritti del depositante, del titolare o dell’altra persona interessata alla domanda o alla registrazione se l’ufficio stabilisce che l’inosservanza del termine considerato si è verificata nonostante sia stata applicata la diligenza richiesta dalle circostanze o, a scelta della Parte contraente, che l’inosservanza non sia stata intenzionale.
 
-3) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle elencate nei paragrafi 1) e 2) e
-nell’articolo 8, per quanto riguarda la richiesta menzionata in questo articolo.
-4) Prove Ogni Parte contraente può richiedere che all’ufficio vengano presentate
-prove, se l’ufficio può ragionevolmente dubitare che l’errore segnalato sia effettivamente un errore.
-5) Errori commessi dall’ufficio L’ufficio di una Parte contraente rettifica i propri
-errori, d’ufficio o su richiesta, senza esigere una tassa.
-6) Errori non rettificabili Nessuna Parte contraente è tenuta ad applicare i paragrafi 1), 2) e 5) a errori che non possono essere rettificati in virtù della sua legislazione.
-Art. 13
+3) [Eccezioni] Nessuna Parte contraente è tenuta a prevedere i provvedimenti di sospensione di cui al paragrafo 2) nel caso delle eccezioni definite dal regolamento d’esecuzione.
 
-Durata e rinnovo della registrazione
+4) [Tasse] Ogni Parte contraente può richiedere che per le provvedimenti di sospensione di cui ai paragrafi 1) e 2) venga pagata una tassa.
 
-1) Indicazioni o elementi contenuti nella richiesta di rinnovo o acclusi a
-quest’ultima; tassa
+5) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate nel presente articolo o nell’articolo 8 per quanto riguarda le provvedimenti di sospensione di cui al paragrafo 2).
 
-14
-
-a)
-
-Ogni Parte contraente può richiedere che il rinnovo di una registrazione sia
-subordinata al deposito di una richiesta e che tale richiesta contenga
-l’insieme o una parte delle seguenti indicazioni:
-i) l’indicazione che viene richiesto un rinnovo;
-ii) il nome e l’indirizzo del titolare;
-iii) il numero della registrazione in questione;
-iv) a scelta della Parte contraente, la data di deposito della domanda da cui
-deriva la registrazione in questione, o la data della registrazione in questione;
-v) se il titolare ha un rappresentante, il nome e l’indirizzo del rappresentante;
-vi) se il titolare ha fatto elezione di domicilio, il domicilio eletto;
-vii) se la Parte contraente permette il rinnovo di una registrazione solo per
-alcuni prodotti o servizi iscritti nel registro dei marchi, ed è richiesto tale rinnovo, i nomi dei prodotti o dei servizi iscritti nel registro per i quali viene richiesto il rinnovo, oppure i nomi dei prodotti o dei servizi
-iscritti nel registro per i quali non viene richiesto il rinnovo, raggruppati
-secondo le classi della classificazione di Nizza; ogni gruppo di prodotti
-o servizi dev’essere preceduto dal numero della classe di questa classificazione alla quale appartiene e deve essere presentato secondo
-l’ordine delle classi della citata classificazione;
-viii) se la Parte contraente permette che la richiesta di rinnovo venga presentata da una persona diversa dal titolare o dal suo rappresentante, e se la
-richiesta viene presentata da tale persona, il nome e l’indirizzo di questa
-persona.
-
-b)
-
-Ogni Parte contraente può richiedere che per la richiesta di rinnovo venga
-pagata una tassa all’ufficio. Una volta pagata questa tassa per il periodo corrispondente alla durata iniziale della registrazione o per il periodo per il qua-
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
-
-le è stata rinnovata, non può essere richiesto nessun altro pagamento per
-mantenere in vigore la registrazione durante il periodo in questione. Le tasse
-legate alla consegna di una dichiarazione o alla presentazione di una prova
-relativa all’uso non vengono considerate, ai fini del presente comma, come
-pagamenti richiesti per il mantenimento in vigore di una registrazione, e il
-presente comma non ha rilevanza su queste tasse.
-c)
-
-Ogni Parte contraente può richiedere che la richiesta di rinnovo sia presentata entro il termine prescritto dalla sua legislazione, fatti salvi i termini minimi prescritti dal regolamento d’esecuzione, e che la tassa corrispondente,
-menzionata nel comma b) sia pagata all’ufficio.
-
-2) Divieto di altre condizioni Nessuna Parte contraente può richiedere che altre
-condizioni diverse da quelle elencate nel paragrafo 1) e nell’articolo 8 vengano
-adempiute per quanto concerne la richiesta di rinnovo. In particolare, non possono
-essere richiesti i seguenti elementi:
-i)
-
-una riproduzione o un altro mezzo d’identificazione del marchio;
-
-ii)
-
-la presentazione di una prova attestante che il marchio è stato registrato, o
-che la sua registrazione è stata rinnovata in un altro registro dei marchi;
-
-iii) la consegna di una dichiarazione o la presentazione di una prova dell’uso del
-marchio.
-3) Prove Ogni Parte contraente può richiedere che vengano fornite all’ufficio
-prove durante il periodo d’esame della richiesta di rinnovo, se l’ufficio può ragionevolmente dubitare della veridicità di una qualsiasi indicazione o elemento contenuto
-nella richiesta di rinnovo.
-4) Divieto di procedere a un esame quanto al contenuto L’ufficio di una Parte
-contraente non può, ai fini del rinnovo, esaminare la registrazione quanto al contenuto.
-5) Durata La durata iniziale della registrazione e la durata di ogni rinnovo sono
-di 10 anni.
-Art. 14
-
-Provvedimenti di sospensione in caso d’inosservanza di un termine
-
-1) Provvedimenti di sospensione prima della scadenza di un termine] Una Parte
-contraente può prevedere la proroga di un termine fissato per il compimento di un
-atto in una procedura davanti all’ufficio nell’ambito di una domanda o di una registrazione qualora una richiesta in tale senso sia stata presentata all’ufficio prima
-della scadenza del termine.
-2) Provvedimenti di sospensione dopo la scadenza di un termine] Se il depositante,
-il titolare o un’altra persona interessata non ha osservato un termine («il termine
-considerato») fissato per il compimento di un atto in una procedura davanti
-all’ufficio di una Parte contraente nell’ambito di una domanda o di una registrazione, la Parte contraente prevede uno o più dei seguenti provvedimenti di sospensione,
-conformemente alle condizioni definite nel regolamento d’esecuzione se è stata
-presentata all’ufficio una richiesta in tal senso:
-
-15
-
-0.232.112.11
-
-Proprietà industriale
-
-i)
-
-la proroga del termine considerato per la durata fissata nel regolamento
-d’esecuzione;
-
-ii)
-
-il proseguimento della procedura nell’ambito della domanda o della registrazione;
-
-iii) il ristabilimento dei diritti del depositante, del titolare o dell’altra persona
-interessata alla domanda o alla registrazione se l’ufficio stabilisce che
-l’inosservanza del termine considerato si è verificata nonostante sia stata applicata la diligenza richiesta dalle circostanze o, a scelta della Parte contraente, che l’inosservanza non sia stata intenzionale.
-3) Eccezioni] Nessuna Parte contraente è tenuta a prevedere i provvedimenti di
-sospensione di cui al paragrafo 2) nel caso delle eccezioni definite dal regolamento
-d’esecuzione.
-4) Tasse] Ogni Parte contraente può richiedere che per le provvedimenti di sospensione di cui ai paragrafi 1) e 2) venga pagata una tassa.
-5) Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate nel presente articolo o
-nell’articolo 8 per quanto riguarda le provvedimenti di sospensione di cui al paragrafo 2).
-Art. 15
-
-Obbligo d’osservanza della Convenzione di Parigi
+###### Art. 15 Obbligo d’osservanza della Convenzione di Parigi
 
 Ogni Parte contraente osserva le disposizioni della Convenzione di Parigi che riguardano i marchi.
-Art. 16
 
-Marchi di servizi
+###### Art. 16 Marchi di servizi
 
 Ogni Parte contraente registra i marchi di servizi e applica a questi marchi le disposizioni della Convenzione di Parigi che riguardano i marchi di prodotti.
-Art. 17
 
-Richiesta d’iscrizione di una licenza
+###### Art. 17 Richiesta d’iscrizione di una licenza
 
-1) Condizioni relative alla richiesta di iscrizione Se la legislazione di una Parte
-contraente prevede l’iscrizione delle licenze presso il proprio ufficio, tale Parte
-contraente può esigere che la richiesta di iscrizione
-i)
+1) [Condizioni relative alla richiesta di iscrizione] Se la legislazione di una Parte contraente prevede l’iscrizione delle licenze presso il proprio ufficio, tale Parte contraente può esigere che la richiesta di iscrizione
 
-sia presentata conformemente alle condizioni fissate nel regolamento
-d’esecuzione e
+- i) sia presentata conformemente alle condizioni fissate nel regolamento d’esecuzione e
+- ii) sia accompagnata dei documenti giustificativi previsti dal regolamento d’esecuzione.
 
-ii)
+2) [Tassa] Ogni Parte contraente può esigere che, per quel che concerne l’iscrizione di una licenza, una tassa sia pagata all’ufficio.
 
-sia accompagnata dei documenti giustificativi previsti dal regolamento
-d’esecuzione.
+3) [Richiesta unica riferita a più registrazioni] È sufficiente un’unica richiesta anche se la licenza si riferisce a più registrazioni, a condizione che nella richiesta siano indicati i numeri di tutte le registrazioni, che il titolare e il licenziatario siano gli stessi per tutte le registrazioni e che l’estensione della licenza sia indicata nella richiesta conformemente al regolamento d’esecuzione per tutte le registrazioni.
 
-2) Tassa] Ogni Parte contraente può esigere che, per quel che concerne l’iscrizione
-di una licenza, una tassa sia pagata all’ufficio.
-3) Richiesta unica riferita a più registrazioni] È sufficiente un’unica richiesta anche
-se la licenza si riferisce a più registrazioni, a condizione che nella richiesta siano
-indicati i numeri di tutte le registrazioni, che il titolare e il licenziatario siano gli
+4) [Divieto di altre condizioni]
 
-16
+- a)
+  Nessuna Parte contraente può richiedere che condizioni diverse da quelle enumerate nei paragrafi 1) a 3) e nell’articolo 8 siano osservate per quanto concerne l’iscrizione di una licenza presso il proprio ufficio. In particolare, non possono essere prescritte le seguenti condizioni:
+  - i) la consegna del certificato di registrazione del marchio oggetto della licenza;
+  - ii) la consegna del contratto di licenza o di una sua traduzione;
+  - iii) l’indicazione delle modalità finanziarie del contratto di licenza.
+- b) Il comma a) non pregiudica gli obblighi esistenti in virtù delle disposizioni della legislazione di una Parte contraente per quel che concerne la diffusione delle informazioni a fini diversi dall’iscrizione della licenza nel registro dei marchi.
 
-Diritto dei marchi. Tratt. di Singapore
+5) [Prove] Ogni Parte contraente può richiedere che vengano presentate prove all’ufficio se quest’ultimo può ragionevolmente dubitare della veridicità di una qualsiasi indicazione contenuta nella richiesta o in ogni documento menzionato nel regolamento d’esecuzione.
 
-0.232.112.11
+6) [Richieste riferite a domande] I paragrafi 1) a 5) si applicano, *mutatis mutandis*, alle richieste di iscrizione di una licenza riferite a una domanda se le disposizioni della legislazione di una Parte contraente prevedono tale iscrizione.
 
-stessi per tutte le registrazioni e che l’estensione della licenza sia indicata nella
-richiesta conformemente al regolamento d’esecuzione per tutte le registrazioni.
-4) Divieto di altre condizioni]
-a)
+###### Art. 18 Richiesta di modificazione o cancellazione dell’iscrizione di una licenza
 
-Nessuna Parte contraente può richiedere che condizioni diverse da quelle
-enumerate nei paragrafi 1) a 3) e nell’articolo 8 siano osservate per quanto
-concerne l’iscrizione di una licenza presso il proprio ufficio. In particolare,
-non possono essere prescritte le seguenti condizioni:
-i) la consegna del certificato di registrazione del marchio oggetto della licenza;
-ii) la consegna del contratto di licenza o di una sua traduzione;
-iii) l’indicazione delle modalità finanziarie del contratto di licenza.
+1) [Condizioni relative alla richiesta] Se la legislazione di una Parte contraente prevede l’iscrizione delle licenze presso il proprio ufficio, tale Parte contraente può esigere che la richiesta di modificazione o cancellazione dell’iscrizione di una licenza
 
-b)
+- i) sia presentata conformemente alle condizioni fissate nel regolamento d’esecuzione e
+- ii) sia accompagnata dei documenti giustificativi previsti dal regolamento d’esecuzione.
 
-Il comma a) non pregiudica gli obblighi esistenti in virtù delle disposizioni
-della legislazione di una Parte contraente per quel che concerne la diffusione
-delle informazioni a fini diversi dall’iscrizione della licenza nel registro dei
-marchi.
+2) [Altre condizioni] L’articolo 17.2) a 6) si applica, *mutatis mutandis*, alle richieste di modificazione o cancellazione dell’iscrizione di una licenza.
 
-5) Prove] Ogni Parte contraente può richiedere che vengano presentate prove
-all’ufficio se quest’ultimo può ragionevolmente dubitare della veridicità di una
-qualsiasi indicazione contenuta nella richiesta o in ogni documento menzionato nel
-regolamento d’esecuzione.
-6) Richieste riferite a domande] I paragrafi 1) a 5) si applicano, mutatis mutandis,
-alle richieste di iscrizione di una licenza riferite a una domanda se le disposizioni
-della legislazione di una Parte contraente prevedono tale iscrizione.
-Art. 18
+###### Art. 19 Conseguenze della mancata iscrizione di una licenza
 
-Richiesta di modificazione o cancellazione dell’iscrizione di una
-licenza
+1) [Validità della registrazione e protezione del marchio] La mancata iscrizione di una licenza presso l’ufficio o ogni altra autorità della Parte contraente non ha conseguenze sulla validità della registrazione del marchio oggetto della licenza o sulla protezione di tale marchio.
 
-1) Condizioni relative alla richiesta] Se la legislazione di una Parte contraente
-prevede l’iscrizione delle licenze presso il proprio ufficio, tale Parte contraente
-può esigere che la richiesta di modificazione o cancellazione dell’iscrizione di una
-licenza
-i)
+2) [Alcuni diritti del licenziatario] Una Parte contraente non può subordinare all’iscrizione di una licenza alcun diritto che il licenziatario può avere, in virtù delle disposizioni della legislazione di tale Parte contraente, d’intervenire in una procedura per violazione avviata dal titolare o di ottenere, nel quadro di tale procedura, un risarcimento in seguito alla violazione del marchio oggetto della licenza.
 
-sia presentata conformemente alle condizioni fissate nel regolamento
-d’esecuzione e
+3) [Utilizzo di un marchio se la licenza non è iscritta] Una Parte contraente non può porre l’iscrizione di una licenza come condizione affinché l’utilizzo di un marchio da parte di un licenziatario sia ritenuto un utilizzo da parte del titolare nel quadro di procedure relative all’acquisizione, al mantenimento in vigore e alla tutela dei marchi.
 
-ii)
+###### Art. 20 Indicazione della licenza
 
-sia accompagnata dei documenti giustificativi previsti dal regolamento
-d’esecuzione.
+Qualora le disposizioni della legislazione di una Parte contraente richiedano un’indicazione secondo cui il marchio è utilizzato nel quadro di una licenza, l’inosservanza, totale o parziale di tale condizione non ha conseguenze sulla validità della registrazione del marchio oggetto della licenza o sulla protezione di tale marchio, nonché sull’applicazione dell’articolo 19.3).
 
-2) Altre condizioni] L’articolo 17.2) a 6) si applica, mutatis mutandis, alle richieste
-di modificazione o cancellazione dell’iscrizione di una licenza.
-Art. 19
+###### Art. 21 Osservazioni nel caso sia previsto un rifiuto
 
-Conseguenze della mancata iscrizione di una licenza
+Una domanda presentata in virtù dell’articolo 3 o una richiesta presentata in virtù degli articoli 7, 10 a 14, 17 e 18 non può dare luogo ad un rifiuto totale o parziale da parte di un ufficio, senza che sia stata data al depositante o al richiedente la possibilità, secondo il caso, di presentare osservazioni sul rifiuto previsto entro un termine ragionevole. Per quel che concerne l’articolo 14 nessun ufficio sarà tenuto a dare la possibilità di presentare osservazioni se il richiedente ha già avuto la possibilità di esprimersi sui fatti su cui dovrà fondarsi la decisione.
 
-1) Validità della registrazione e protezione del marchio] La mancata iscrizione di
-una licenza presso l’ufficio o ogni altra autorità della Parte contraente non ha conseguenze sulla validità della registrazione del marchio oggetto della licenza o sulla
-protezione di tale marchio.
+###### Art. 22 Regolamento d’esecuzione
 
-17
+1) [Contenuto]
 
-0.232.112.11
+- a)
+  Il regolamento d’esecuzione allegato al presente trattato contiene regole relative a:
+  - i) argomenti che, ai sensi del presente trattato, devono essere oggetto di «disposizioni del regolamento d’esecuzione»;
+  - ii) qualsiasi precisazione utile all’applicazione delle disposizioni del presente trattato;
+  - iii) tutte le condizioni, questioni o procedure di ordine amministrativo.
+- b) Inoltre, il regolamento d’esecuzione contiene modelli di moduli internazionali.
 
-Proprietà industriale
+2) [Modificazione del regolamento d’esecuzione] Fatto salvo il paragrafo 3), ogni modificazione del regolamento d’esecuzione esige la maggioranza dei tre quarti dei voti espressi.
 
-2) Alcuni diritti del licenziatario] Una Parte contraente non può subordinare
-all’iscrizione di una licenza alcun diritto che il licenziatario può avere, in virtù delle
-disposizioni della legislazione di tale Parte contraente, d’intervenire in una procedura per violazione avviata dal titolare o di ottenere, nel quadro di tale procedura, un
-risarcimento in seguito alla violazione del marchio oggetto della licenza.
-3) Utilizzo di un marchio se la licenza non è iscritta] Una Parte contraente non può
-porre l’iscrizione di una licenza come condizione affinché l’utilizzo di un marchio
-da parte di un licenziatario sia ritenuto un utilizzo da parte del titolare nel quadro di
-procedure relative all’acquisizione, al mantenimento in vigore e alla tutela dei marchi.
-Art. 20
+3) [Esigenza dell’unanimità]
 
-Indicazione della licenza
+- a) Il regolamento d’esecuzione può indicare le disposizioni la cui modificazione richiede l’unanimità dei voti espressi.
+- b) Ogni modificazione del regolamento d’esecuzione tesa ad completare o a sopprimere le disposizioni menzionate al comma a) deve essere adottata all’unanimità.
+- c) L’unanimità è stabilita in funzione dei voti effettivamente espressi. L’astensione non conta come voto espresso.
 
-Qualora le disposizioni della legislazione di una Parte contraente richiedano
-un’indicazione secondo cui il marchio è utilizzato nel quadro di una licenza,
-l’inosservanza, totale o parziale di tale condizione non ha conseguenze sulla validità
-della registrazione del marchio oggetto della licenza o sulla protezione di tale marchio, nonché sull’applicazione dell’articolo 19.3).
-Art. 21
+4) [Divergenze tra il trattato e il regolamento d’esecuzione] In caso di divergenza, le disposizioni del presente trattato hanno la precedenza su quelle del regolamento d’esecuzione.
 
-Osservazioni nel caso sia previsto un rifiuto
+###### Art. 23 Assemblea
 
-Una domanda presentata in virtù dell’articolo 3 o una richiesta presentata in virtù
-degli articoli 7, 10 a 14, 17 e 18 non può dare luogo ad un rifiuto totale o parziale da
-parte di un ufficio, senza che sia stata data al depositante o al richiedente la possibilità, secondo il caso, di presentare osservazioni sul rifiuto previsto entro un termine
-ragionevole. Per quel che concerne l’articolo 14 nessun ufficio sarà tenuto a dare la
-possibilità di presentare osservazioni se il richiedente ha già avuto la possibilità di
-esprimersi sui fatti su cui dovrà fondarsi la decisione.
-Art. 22
+1) [Composizione]
 
-Regolamento d’esecuzione
+- a) Le Parti contraenti hanno un’Assemblea.
+- b) Ogni Parte contraente dell’Assemblea è rappresentata da un delegato che può essere assistito da supplenti, consiglieri ed esperti. Ogni delegato può rappresentare un’unica Parte contraente soltanto.
 
-1) Contenuto
-a)
+2) [Competenze] L’Assemblea
 
-Il regolamento d’esecuzione allegato al presente trattato contiene regole relative a:
-i) argomenti che, ai sensi del presente trattato, devono essere oggetto di
-«disposizioni del regolamento d’esecuzione»;
-ii) qualsiasi precisazione utile all’applicazione delle disposizioni del presente trattato;
-iii) tutte le condizioni, questioni o procedure di ordine amministrativo.
+- i) tratta le questioni concernenti lo sviluppo del presente trattato;
+- ii) modifica il regolamento d’esecuzione, compresi i modelli di moduli internazionali;
+- iii) stabilisce le condizioni relative alla data di entrata in vigore di ogni modifica menzionata nel punto ii);
+- iv) svolge qualsiasi altro compito che il presente Accordo comporta.
 
-b)
+3) [Quorum]
 
-Inoltre, il regolamento d’esecuzione contiene modelli di moduli internazionali.
+- a) La metà dei Paesi membri dell’Assemblea che sono Stati costituisce il quorum.
+- b) Nonostante le disposizioni del comma a), qualora il numero dei Paesi rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a un terzo dei Paesi membri dell’Assemblea che sono Stati, questa può deliberare; tuttavia, le risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura, divengono esecutorie solo quando siano soddisfatte le condizioni seguenti: l’ufficio internazionale comunica dette risoluzioni ai Paesi membri dell’Assemblea che sono Stati e che non erano rappresentati, invitandoli a esprimere per scritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro astensione. Se, allo scadere del termine, il numero dei membri che hanno espresso il loro voto o la loro astensione risulta almeno uguale al numero dei membri mancanti per il conseguimento del quorum durante la sessione, le dette risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
 
-2) Modificazione del regolamento d’esecuzione] Fatto salvo il paragrafo 3), ogni
-modificazione del regolamento d’esecuzione esige la maggioranza dei tre quarti dei
-voti espressi.
+4) [Deliberazione nell’Assemblea]
 
-18
+- a) L’Assemblea si adopera per adottare le decisioni per consenso.
+- b) Se non si perviene a una decisione per consenso, la decisione sulla questione in esame è messa ai voti. In tal caso
+  - i) ogni Parte contraente che è uno Stato dispone di un voto e vota unicamente a proprio titolo, e
+  - ii) ogni Parte contraente che è un’organizzazione intergovernativa può partecipare alla votazione al posto dei suoi Stati membri con un numero di voti pari al numero dei suoi Stati membri che sono Parte al presente trattato. Nessuna organizzazione intergovernativa può partecipare alla votazione se uno dei suoi Stati esercita il proprio diritto di voto e viceversa. Inoltre, nessuna organizzazione intergovernativa può partecipare alla votazione se uno dei suoi Stati membri appartenenti al presente trattato è membro di un’altra organizzazione intergovernativa e se quest’ultima partecipa alla votazione.
 
-Diritto dei marchi. Tratt. di Singapore
+5) [Maggioranze]
 
-0.232.112.11
+- a) Fatti salvi gli articoli 22.2) e 3), le decisioni dell’Assemblea sono prese a maggioranza di due terzi dei voti espressi
+- b) Per determinare se è raggiunta la maggioranza necessaria sono considerati solo i voti espressi. L’astensione non conta come voto espresso.
 
-3) Esigenza dell’unanimità]
-a)
+6) [Sessioni] L’Assemblea si riunisce su convocazione del Direttore generale, salvo casi eccezionali, durante lo stesso periodo e nello stesso luogo come l’Assemblea generale dell’Organizzazione.
 
-Il regolamento d’esecuzione può indicare le disposizioni la cui modificazione richiede l’unanimità dei voti espressi.
+7) [Regolamento interno] L’Assemblea adotta il proprio regolamento interno, anche per quel che concerne la convocazione di un’assemblea straordinaria.
 
-b)
+###### Art. 24 Ufficio internazionale
 
-Ogni modificazione del regolamento d’esecuzione tesa ad completare o a
-sopprimere le disposizioni menzionate al comma a) deve essere adottata
-all’unanimità.
+1) [Compiti amministrativi]
 
-c)
+- a) L’ufficio internazionale assicura i compiti definiti nel presente trattato.
+- b) In particolare l’ufficio internazionale prepara le riunioni e assicura la segreteria dell’Assemblea e dei comitati peritali e gruppi di lavoro che essa può istituire.
 
-L’unanimità è stabilita in funzione dei voti effettivamente espressi. L’astensione non conta come voto espresso.
+2) [Riunioni diverse dalle sessioni dell’Assemblea] Il Direttore generale convoca i comitati o gruppi di lavoro istituiti dall’Assemblea.
 
-4) Divergenze tra il trattato e il regolamento d’esecuzione In caso di divergenza, le
-disposizioni del presente trattato hanno la precedenza su quelle del regolamento
-d’esecuzione.
-Art. 23
+3) [Funzione dell’Ufficio internazionale nell’Assemblea e nelle altre riunioni]
 
-Assemblea
+- a) Il Direttore generale e le persone da lui designate partecipano, senza diritto di voto, alle riunioni dell’Assemblea e dei comitati e gruppi di lavoro istituiti dall’Assemblea.
+- b) Il Direttore generale o un collaboratore da lui designato è d’ufficio segretario dell’Assemblea e dei comitati e gruppi di lavoro di cui al comma a).
 
-1) Composizione]
-a)
+4) [Conferenze]
 
-Le Parti contraenti hanno un’Assemblea.
+- a) L’ufficio internazionale prepara le conferenze di revisione conformemente alle direttive dell’Assemblea.
+- b) L’ufficio internazionale può consultare Stati membri dell’Organizzazione, organizzazioni intergovernative e organizzazioni non governative internazionali e nazionali in merito alla preparazione di tali conferenze.
+- c) Il Direttore generale e le persone da lui designate partecipano, senza diritto di voto, alle deliberazioni delle conferenze di revisione.
 
-b)
+5) [Altri compiti] L’ufficio internazionale assolve tutti gli altri compiti che gli sono assegnati in relazione al presente Atto
 
-Ogni Parte contraente dell’Assemblea è rappresentata da un delegato che
-può essere assistito da supplenti, consiglieri ed esperti. Ogni delegato può
-rappresentare un’unica Parte contraente soltanto.
+###### Art. 25 Revisione o modifica
 
-2) Competenze] L’Assemblea
-i)
+Il presente trattato può essere riveduto o modificato esclusivamente da una conferenza diplomatica. La convocazione di una conferenza diplomatica è decisa dall’Assemblea.
 
-tratta le questioni concernenti lo sviluppo del presente trattato;
+###### Art. 26 Condizioni e modalità per diventare Parte del trattato
 
-ii)
+1) [Condizioni da adempiere] Le entità seguenti possono firmare il trattato e, fatti salvi i paragrafi 2) e 3) e l’articolo 28.1) e 3), diventarne Parti contraenti:
 
-modifica il regolamento d’esecuzione, compresi i modelli di moduli internazionali;
+- i) ogni Stato membro dell’Organizzazione per il quale possono essere registrati marchi presso il proprio ufficio;
+- ii) ogni organizzazione intergovernativa che gestisce un ufficio presso il quale si possono registrare marchi con validità sul territorio sul quale si applica il trattato costitutivo dell’organizzazione intergovernativa, in tutti gli Stati membri o in quegli Stati membri che sono designati a tale scopo nella rispettiva domanda, a condizione che tutti gli Stati membri dell’organizzazione intergovernativa siano membri dell’Organizzazione;
+- iii) ogni Stato membro dell’Organizzazione, per il quale possono essere registrati marchi solo tramite l’ufficio di un altro Stato specificato che è membro dell’Organizzazione;
+- iv) ogni Stato membro dell’Organizzazione per il quale possono essere registrati marchi solamente tramite l’ufficio gestito da una organizzazione intergovernativa di cui questo Stato è membro;
+- v) ogni Stato membro dell’Organizzazione per il quale possono essere registrati marchi solo tramite un ufficio comune a un gruppo di Stati membri dell’Organizzazione.
 
-iii) stabilisce le condizioni relative alla data di entrata in vigore di ogni modifica
-menzionata nel punto ii);
-iv) svolge qualsiasi altro compito che il presente Accordo comporta.
-3) Quorum]
-a)
+2) [Ratifica o adesione] Ogni entità menzionata nel paragrafo 1) può depositare
 
-La metà dei Paesi membri dell’Assemblea che sono Stati costituisce il quorum.
+- i) uno strumento di ratifica, se ha firmato il presente trattato,
+- ii) uno strumento d’adesione, se non ha firmato il presente trattato.
 
-b)
+3) [Data di validità del deposito] La data di validità del deposito di uno strumento di ratifica o di adesione è
 
-Nonostante le disposizioni del comma a), qualora il numero dei Paesi rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a
-un terzo dei Paesi membri dell’Assemblea che sono Stati, questa può deliberare; tuttavia, le risoluzioni dell’Assemblea, eccettuate quelle concernenti la
-procedura, divengono esecutorie solo quando siano soddisfatte le condizioni
-seguenti: l’ufficio internazionale comunica dette risoluzioni ai Paesi membri
-dell’Assemblea che sono Stati e che non erano rappresentati, invitandoli a
-esprimere per scritto, entro tre mesi dalla data della comunicazione, il loro
-voto o la loro astensione. Se, allo scadere del termine, il numero dei membri
-che hanno espresso il loro voto o la loro astensione risulta almeno uguale al
-numero dei membri mancanti per il conseguimento del quorum durante la
-sessione, le dette risoluzioni divengono esecutorie, purché nel contempo sia
-acquisita la maggioranza necessaria.
-19
+- i) se si tratta di uno Stato menzionato nel paragrafo 1) i), la data in cui lo strumento di questo Stato è stato depositato;
+- ii) se si tratta di un’organizzazione intergovernativa, la data in cui lo strumento di questa organizzazione intergovernativa è stato depositato;
+- iii) se si tratta di uno Stato menzionato nel paragrafo 1)iii), la data alla quale la seguente condizione viene adempiuta: lo strumento di questo Stato e lo strumento dell’altro Stato specificato sono stati depositati;
+- iv) se si tratta di uno Stato menzionato nel paragrafo 1)iv), la data applicabile in virtù del punto ii) precedente;
+- v) se si tratta di uno Stato, membro di un gruppo di Stati, menzionato nel paragrafo 1)v), la data alla quale gli strumenti di tutti gli Stati membri del gruppo sono stati depositati.
 
-0.232.112.11
+###### Art. 27 Applicazione del TLT del 1994 e del presente trattato
 
-Proprietà industriale
+1) [Relazioni tra le Parti contraenti membri del presente trattato e del TLT del 1994] Solo il presente trattato si applica alle mutue relazioni tra le Parti contraenti del presente trattato e del TLT del 1994.
 
-4) Deliberazione nell’Assemblea]
-a)
+2) [Relazioni tra le Parti contraenti membri del presente trattato e le Parti contraenti del TLT del 1994 che non sono membri del presente trattato] Ogni Parte contraente membro sia del presente trattato sia del TLT del 1994 continua ad applicare il TLT del 1994 nelle sue relazioni con le Parti contraenti del TLT del 1994 che non sono membri del presente trattato.
 
-L’Assemblea si adopera per adottare le decisioni per consenso.
+###### Art. 28 Entrata in vigore; data di validità delle ratifiche e delle adesioni
 
-b)
+1) [Strumenti da prendere in considerazione] Ai fini del presente articolo, vengono presi in considerazione solo gli strumenti di ratifica o d’adesione che sono stati depositati dalle entità menzionate nell’articolo 26.1) e che portano una data di validità conformemente all’articolo 26.3).
 
-Se non si perviene a una decisione per consenso, la decisione sulla questione
-in esame è messa ai voti. In tal caso
-i) ogni Parte contraente che è uno Stato dispone di un voto e vota unicamente a proprio titolo, e
-ii) ogni Parte contraente che è un’organizzazione intergovernativa può partecipare alla votazione al posto dei suoi Stati membri con un numero di
-voti pari al numero dei suoi Stati membri che sono Parte al presente
-trattato. Nessuna organizzazione intergovernativa può partecipare alla
-votazione se uno dei suoi Stati esercita il proprio diritto di voto e viceversa. Inoltre, nessuna organizzazione intergovernativa può partecipare
-alla votazione se uno dei suoi Stati membri appartenenti al presente
-trattato è membro di un’altra organizzazione intergovernativa e se
-quest’ultima partecipa alla votazione.
+2) [Entrata in vigore del trattato] Il presente trattato entra in vigore tre mesi dopo che 10 Stati o organizzazioni intergovernative di cui all’articolo 26.1)ii) hanno depositato i loro strumenti di ratifica o d’adesione.
 
-5) Maggioranze]
-a)
+3) [Entrata in vigore delle ratifiche e adesioni posteriori all’entrata in vigore del trattato] Ogni entità diversa da quelle menzionate nel paragrafo 2), è vincolata dal presente trattato tre mesi dopo la data in cui ha depositato il suo strumento di ratifica o d’adesione.
 
-Fatti salvi gli articoli 22.2) e 3), le decisioni dell’Assemblea sono prese a
-maggioranza di due terzi dei voti espressi
+###### Art. 29 Riserve
 
-b)
+1) [Tipi speciali di marchi] Ogni Stato o organizzazione intergovernativa può dichiarare per mezzo di una riserva che, nonostante l’articolo 2.1) e 2)a), le disposizioni degli articoli 3.1) e 5, 7, 8.5), 11 e 13 non sono applicabili ai marchi associati, ai marchi difensivi o ai marchi derivati. Tale riserva deve precisare le disposizioni alle quali essa si riferisce.
 
-Per determinare se è raggiunta la maggioranza necessaria sono considerati
-solo i voti espressi. L’astensione non conta come voto espresso.
+2) [Registrazione per più classi] Ogni Stato o organizzazione intergovernativa la cui legislazione, al momento dell’adozione del presente trattato, prevede una registrazione per più classi per i prodotti e per i servizi può, al momento di aderire al presente trattato, dichiarare per mezzo di una riserva che le disposizioni dell’articolo 6 non sono applicabili.
 
-6) Sessioni] L’Assemblea si riunisce su convocazione del Direttore generale, salvo
-casi eccezionali, durante lo stesso periodo e nello stesso luogo come l’Assemblea
-generale dell’Organizzazione.
-7) Regolamento interno] L’Assemblea adotta il proprio regolamento interno, anche
-per quel che concerne la convocazione di un’assemblea straordinaria.
-Art. 24
+3) [Esame quanto al contenuto in caso di rinnovo] Ogni Stato o ogni organizzazione intergovernativa può dichiarare, per mezzo di una riserva, che, nonostante l’articolo 13.4), l’ufficio può, al momento del primo rinnovo di una registrazione che si riferisce a dei servizi, esaminare questa registrazione quanto al contenuto; tuttavia, tale esame si limiterà ad eliminare le registrazioni multiple, risultanti da domande depositate durante un periodo di sei mesi dopo l’entrata in vigore della legislazione di questo Stato o organizzazione che ha istituito, prima dell’entrata in vigore del presente trattato, la possibilità di registrare marchi di servizi.
 
-Ufficio internazionale
+4) [Alcuni diritti del licenziatario] Nonostante l’articolo 19.2) ogni Parte contraente o organizzazione intergovernativa può dichiarare per mezzo di una riserva di subordinare all’iscrizione di una licenza ogni diritto che il licenziatario può avere, in virtù delle disposizioni della legislazione di tale Stato o di tale organizzazione intergovernativa, d’intervenire in una procedura per violazione avviata dal titolare o di ottenere, nel quadro di tale procedura, un risarcimento in seguito alla violazione del marchio oggetto della licenza.
 
-1) Compiti amministrativi]
-a)
+5) [Modalità] Tutte le riserve fatte in virtù dei paragrafi 1), 2), 3) o 4) devono figurare in una dichiarazione che accompagna lo strumento di ratifica del presente trattato o d’adesione a quest’ultimo, depositato dallo Stato o dall’organizzazione intergovernativa regionale che ha formulato tale riserva.
 
-L’ufficio internazionale assicura i compiti definiti nel presente trattato.
+6) [Ritiro] Le riserve fatte in virtù dei paragrafi 1), 2), 3) o 4) possono essere ritirate in qualsiasi momento.
 
-b)
+7) [Divieto di altre riserve] Non sono ammesse altre riserve al presente trattato se non quelle autorizzate dai paragrafi 1), 2), 3) e 4).
 
-In particolare l’ufficio internazionale prepara le riunioni e assicura la segreteria dell’Assemblea e dei comitati peritali e gruppi di lavoro che essa può
-istituire.
+###### Art. 30 Denuncia del trattato
 
-2) Riunioni diverse dalle sessioni dell’Assemblea] Il Direttore generale convoca i
-comitati o gruppi di lavoro istituiti dall’Assemblea.
-3) Funzione dell’Ufficio internazionale nell’Assemblea e nelle altre riunioni]
+1) [Notifica] Ogni Parte contraente può denunciare il presente trattato a mezzo di una notifica indirizzata al Direttore generale.
 
-20
+2) [Validità] La denuncia è valida un anno dopo la data in cui il Direttore generale ha ricevuto la notifica. Essa non incide in alcun modo sull’applicazione del presente trattato alle domande che sono pendenti o ai marchi registrati, per quanto concerne la Parte contraente che denuncia il trattato, al momento della scadenza del termine di un anno; tuttavia, la Parte contraente che denuncia il trattato può, al momento della scadenza del termine di un anno, cessare di applicare il presente trattato a qualsiasi registrazione, a decorrere dalla data in cui tale registrazione deve essere rinnovata.
 
-a)
+###### Art. 31 Lingue del trattato; firma
 
-Il Direttore generale e le persone da lui designate partecipano, senza diritto
-di voto, alle riunioni dell’Assemblea e dei comitati e gruppi di lavoro istituiti
-dall’Assemblea.
+1) [Testi originali; testi ufficiali]
 
-b)
+- a) Il presente trattato è firmato in un solo esemplare originale nelle lingue inglese, francese, araba, cinese, russa e spagnola, tutti questi testi facendo ugualmente fede.
+- b) Il Direttore generale prepara un testo ufficiale in una lingua non menzionata nel comma a), che è una lingua ufficiale di una Parte contraente, dopo aver consultato tale Parte contraente e ogni altra Parte contraente interessata.
 
-Il Direttore generale o un collaboratore da lui designato è d’ufficio segretario
-dell’Assemblea e dei comitati e gruppi di lavoro di cui al comma a).
+2) [Termine per la firma] Il presente trattato rimane aperto alla firma presso la sede dell’Organizzazione per la durata di un anno dopo l’adozione.
 
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
-
-4) Conferenze]
-a)
-
-L’ufficio internazionale prepara le conferenze di revisione conformemente
-alle direttive dell’Assemblea.
-
-b)
-
-L’ufficio internazionale può consultare Stati membri dell’Organizzazione,
-organizzazioni intergovernative e organizzazioni non governative internazionali e nazionali in merito alla preparazione di tali conferenze.
-
-c)
-
-Il Direttore generale e le persone da lui designate partecipano, senza diritto
-di voto, alle deliberazioni delle conferenze di revisione.
-
-5) Altri compiti] L’ufficio internazionale assolve tutti gli altri compiti che gli sono
-assegnati in relazione al presente Atto
-Art. 25
-
-Revisione o modifica
-
-Il presente trattato può essere riveduto o modificato esclusivamente da una conferenza diplomatica. La convocazione di una conferenza diplomatica è decisa
-dall’Assemblea.
-Art. 26
-
-Condizioni e modalità per diventare Parte del trattato
-
-1) Condizioni da adempiere] Le entità seguenti possono firmare il trattato e, fatti
-salvi i paragrafi 2) e 3) e l’articolo 28.1) e 3), diventarne Parti contraenti:
-i)
-
-ogni Stato membro dell’Organizzazione per il quale possono essere registrati
-marchi presso il proprio ufficio;
-
-ii)
-
-ogni organizzazione intergovernativa che gestisce un ufficio presso il quale
-si possono registrare marchi con validità sul territorio sul quale si applica il
-trattato costitutivo dell’organizzazione intergovernativa, in tutti gli Stati
-membri o in quegli Stati membri che sono designati a tale scopo nella rispettiva domanda, a condizione che tutti gli Stati membri dell’organizzazione intergovernativa siano membri dell’Organizzazione;
-
-iii) ogni Stato membro dell’Organizzazione, per il quale possono essere registrati marchi solo tramite l’ufficio di un altro Stato specificato che è membro
-dell’Organizzazione;
-iv) ogni Stato membro dell’Organizzazione per il quale possono essere registrati
-marchi solamente tramite l’ufficio gestito da una organizzazione intergovernativa di cui questo Stato è membro;
-v)
-
-ogni Stato membro dell’Organizzazione per il quale possono essere registrati
-marchi solo tramite un ufficio comune a un gruppo di Stati membri
-dell’Organizzazione.
-
-2) Ratifica o adesione Ogni entità menzionata nel paragrafo 1) può depositare
-i)
-
-uno strumento di ratifica, se ha firmato il presente trattato,
-
-ii)
-
-uno strumento d’adesione, se non ha firmato il presente trattato.
-
-21
-
-0.232.112.11
-
-Proprietà industriale
-
-3) Data di validità del deposito La data di validità del deposito di uno strumento di
-ratifica o di adesione è
-i)
-
-se si tratta di uno Stato menzionato nel paragrafo 1) i), la data in cui lo strumento di questo Stato è stato depositato;
-
-ii)
-
-se si tratta di un’organizzazione intergovernativa, la data in cui lo strumento
-di questa organizzazione intergovernativa è stato depositato;
-
-iii) se si tratta di uno Stato menzionato nel paragrafo 1)iii), la data alla quale la
-seguente condizione viene adempiuta: lo strumento di questo Stato e lo
-strumento dell’altro Stato specificato sono stati depositati;
-iv) se si tratta di uno Stato menzionato nel paragrafo 1)iv), la data applicabile in
-virtù del punto ii) precedente;
-v)
-
-Art. 27
-
-se si tratta di uno Stato, membro di un gruppo di Stati, menzionato nel paragrafo 1)v), la data alla quale gli strumenti di tutti gli Stati membri del gruppo
-sono stati depositati.
-Applicazione del TLT del 1994 e del presente trattato
-
-1) Relazioni tra le Parti contraenti membri del presente trattato e del TLT del 1994]
-Solo il presente trattato si applica alle mutue relazioni tra le Parti contraenti del
-presente trattato e del TLT del 1994.
-2) Relazioni tra le Parti contraenti membri del presente trattato e le Parti contraenti
-del TLT del 1994 che non sono membri del presente trattato] Ogni Parte contraente
-membro sia del presente trattato sia del TLT del 1994 continua ad applicare il TLT
-del 1994 nelle sue relazioni con le Parti contraenti del TLT del 1994 che non sono
-membri del presente trattato.
-Art. 28
-
-Entrata in vigore; data di validità delle ratifiche e delle adesioni
-
-1) Strumenti da prendere in considerazione Ai fini del presente articolo, vengono
-presi in considerazione solo gli strumenti di ratifica o d’adesione che sono stati
-depositati dalle entità menzionate nell’articolo 26.1) e che portano una data di validità conformemente all’articolo 26.3).
-2) Entrata in vigore del trattato Il presente trattato entra in vigore tre mesi dopo
-che 10 Stati o organizzazioni intergovernative di cui all’articolo 26.1)ii) hanno
-depositato i loro strumenti di ratifica o d’adesione.
-3) Entrata in vigore delle ratifiche e adesioni posteriori all’entrata in vigore del
-trattato Ogni entità diversa da quelle menzionate nel paragrafo 2), è vincolata dal
-presente trattato tre mesi dopo la data in cui ha depositato il suo strumento di ratifica
-o d’adesione.
-Art. 29
-
-Riserve
-
-1) Tipi speciali di marchi Ogni Stato o organizzazione intergovernativa può dichiarare per mezzo di una riserva che, nonostante l’articolo 2.1) e 2)a), le disposizioni degli articoli 3.1) e 5, 7, 8.5), 11 e 13 non sono applicabili ai marchi associati,
-22
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
-
-ai marchi difensivi o ai marchi derivati. Tale riserva deve precisare le disposizioni
-alle quali essa si riferisce.
-2) Registrazione per più classi] Ogni Stato o organizzazione intergovernativa la cui
-legislazione, al momento dell’adozione del presente trattato, prevede una registrazione per più classi per i prodotti e per i servizi può, al momento di aderire al presente trattato, dichiarare per mezzo di una riserva che le disposizioni dell’articolo 6
-non sono applicabili.
-3) Esame quanto al contenuto in caso di rinnovo Ogni Stato o ogni organizzazione
-intergovernativa può dichiarare, per mezzo di una riserva, che, nonostante l’articolo
-13.4), l’ufficio può, al momento del primo rinnovo di una registrazione che si riferisce a dei servizi, esaminare questa registrazione quanto al contenuto; tuttavia, tale
-esame si limiterà ad eliminare le registrazioni multiple, risultanti da domande depositate durante un periodo di sei mesi dopo l’entrata in vigore della legislazione di
-questo Stato o organizzazione che ha istituito, prima dell’entrata in vigore del presente trattato, la possibilità di registrare marchi di servizi.
-4) Alcuni diritti del licenziatario] Nonostante l’articolo 19.2) ogni Parte contraente
-o organizzazione intergovernativa può dichiarare per mezzo di una riserva di subordinare all’iscrizione di una licenza ogni diritto che il licenziatario può avere, in virtù
-delle disposizioni della legislazione di tale Stato o di tale organizzazione intergovernativa, d’intervenire in una procedura per violazione avviata dal titolare o di ottenere, nel quadro di tale procedura, un risarcimento in seguito alla violazione del marchio oggetto della licenza.
-5) Modalità Tutte le riserve fatte in virtù dei paragrafi 1), 2), 3) o 4) devono figurare in una dichiarazione che accompagna lo strumento di ratifica del presente
-trattato o d’adesione a quest’ultimo, depositato dallo Stato o dall’organizzazione
-intergovernativa regionale che ha formulato tale riserva.
-6) Ritiro Le riserve fatte in virtù dei paragrafi 1), 2), 3) o 4) possono essere ritirate
-in qualsiasi momento.
-7) Divieto di altre riserve Non sono ammesse altre riserve al presente trattato se
-non quelle autorizzate dai paragrafi 1), 2), 3) e 4).
-Art. 30
-
-Denuncia del trattato
-
-1) Notifica Ogni Parte contraente può denunciare il presente trattato a mezzo di
-una notifica indirizzata al Direttore generale.
-2) Validità La denuncia è valida un anno dopo la data in cui il Direttore generale
-ha ricevuto la notifica. Essa non incide in alcun modo sull’applicazione del presente
-trattato alle domande che sono pendenti o ai marchi registrati, per quanto concerne
-la Parte contraente che denuncia il trattato, al momento della scadenza del termine di
-un anno; tuttavia, la Parte contraente che denuncia il trattato può, al momento della
-scadenza del termine di un anno, cessare di applicare il presente trattato a qualsiasi
-registrazione, a decorrere dalla data in cui tale registrazione deve essere rinnovata.
-
-23
-
-0.232.112.11
-Art. 31
-
-Proprietà industriale
-
-Lingue del trattato; firma
-
-1) Testi originali; testi ufficiali]
-a)
-
-Il presente trattato è firmato in un solo esemplare originale nelle lingue inglese, francese, araba, cinese, russa e spagnola, tutti questi testi facendo
-ugualmente fede.
-
-b)
-
-Il Direttore generale prepara un testo ufficiale in una lingua non menzionata
-nel comma a), che è una lingua ufficiale di una Parte contraente, dopo aver
-consultato tale Parte contraente e ogni altra Parte contraente interessata.
-
-2) Termine per la firma] Il presente trattato rimane aperto alla firma presso la sede
-dell’Organizzazione per la durata di un anno dopo l’adozione.
-Art. 32
-
-Depositario
+###### Art. 32 Depositario
 
 Il Direttore generale è il depositario del presente trattato.
+
 (Seguono le firme)
-
-24
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
 
 Regolamento d’esecuzione
 
-Indice delle regole
-Regola 1
+# Indice delle regole
 
-Espressioni abbreviate
+Regola 1 Espressioni abbreviate
 
-Regola 2
+Regola 2 Indicazione del nome e dell’indirizzo
 
-Indicazione del nome e dell’indirizzo
+Regola 3 Precisazioni generali relative alla domanda
 
-Regola 3
+Regola 4 Precisazioni relative alla nomina di un rappresentante e l’elezione di un domicilio
 
-Precisazioni generali relative alla domanda
+Regola 5 Precisazioni relative alla data di deposito
 
-Regola 4
-di un domicilio
+Regola 6 Precisazioni relative alle comunicazioni
 
-Precisazioni relative alla nomina di un rappresentante e l’elezione
+Regola 7 Modi d’identificazione di una domanda in mancanza del suo numero
 
-Regola 5
+Regola 8 Precisazioni relative al la durata e il rinnovo
 
-Precisazioni relative alla data di deposito
+Regola 9 Provvedimenti di sospensione in caso d’inosservanza di un termine
 
-Regola 6
+Regola 10 Condizioni relative alla richiesta di iscrizione di una licenza o la richiesta di una modificazione o cancellazione dell’iscrizione di una licenza
 
-Precisazioni relative alle comunicazioni
+# Elenco dei modelli di moduli internazionali
 
-Regola 7
-numero
+Modulo n. 1 Domanda di registrazione di un marchio
 
-Modi d’identificazione di una domanda in mancanza del suo
+Modulo n. 2 Procura
 
-Regola 8
+Modulo n. 3 Richiesta d’iscrizione di cambiamento di nomi o d’indirizzi
 
-Precisazioni relative al la durata e il rinnovo
+Modulo n. 4 Richiesta d’iscrizione d’un cambiamento di titolare relativa a registrazioni di marchi o a domande di registrazione di marchi
 
-Regola 9
+Modulo n. 5 Documento di cessione relativo a registrazioni di marchi o a domande di registrazione di marchi
 
-Provvedimenti di sospensione in caso d’inosservanza di un termine
+Modulo n. 6 Documento di cessione relativo a registrazioni di marchi o a domande di registrazione di marchi
 
-Regola 10
+Modulo n. 7 Richiesta di rettifica di errori in registrazioni di marchi o in domande di registrazione di marchi
 
-Condizioni relative alla richiesta di iscrizione di una licenza o la
-richiesta di una modificazione o cancellazione dell’iscrizione di
-una licenza
+Modulo n. 8 Richiesta di rinnovo di una registrazione
 
-Elenco dei modelli di moduli internazionali
-Modulo n. 1
+Modulo n. 9 Richiesta d’iscrizione di una licenza
 
-Domanda di registrazione di un marchio
+Modulo n. 10 Dichiarazione di licenza
 
-Modulo n. 2
+Modulo n. 11 Dichiarazione di modificazione di licenza
 
-Procura
+Modulo n. 12 Dichiarazione di cancellazione di licenza
 
-Modulo n. 3
+## Regola 1Espressioni abbreviate
 
-Richiesta d’iscrizione di cambiamento di nomi o d’indirizzi
+1) [Espressioni abbreviate definite nel regolamento d’esecuzione] Ai sensi del presente regolamento d’esecuzione, e salvo quando sia indicato espressamente un diverso disposto:
 
-Modulo n. 4
+- i) s’intende per «trattato» il Trattato di Singapore sul diritto dei marchi;
+- ii) la parola «articolo» rinvia all’articolo indicato del trattato;
+- iii) s’intende per «licenza esclusiva» una licenza concessa a un unico licenziatario che vieta al titolare del marchio di farne utilizzo e di concedere licenze ad altre persone;
+- iv) s’intende per «licenza unica» una licenza concessa a un unico licenziatario che vieta al titolare del marchio di concedere licenze ad altre persone ma non gli impedisce di fare uso del marchio;
+- v) s’intende per «licenza non esclusiva» una licenza che non vieta al titolare del marchio né di farne utilizzo né di concedere licenze ad altre persone.
 
-Richiesta d’iscrizione d’un cambiamento di titolare relativa a
-registrazioni di marchi o a domande di registrazione di marchi
+2) [Espressioni abbreviate definite nel trattato] Le espressioni definite all’articolo 1 ai fini del trattato hanno lo stesso significato ai fini del presente regolamento d’esecuzione.
 
-Modulo n. 5
-
-Documento di cessione relativo a registrazioni di marchi o a
-domande di registrazione di marchi
-
-Modulo n. 6
-
-Documento di cessione relativo a registrazioni di marchi o a
-domande di registrazione di marchi
-
-Modulo n. 7
-
-Richiesta di rettifica di errori in registrazioni di marchi o in
-domande di registrazione di marchi
-
-Modulo n. 8
-
-Richiesta di rinnovo di una registrazione
-
-Modulo n. 9
-
-Richiesta d’iscrizione di una licenza
-
-Modulo n. 10
-
-Dichiarazione di licenza
-
-25
-
-0.232.112.11
-
-Proprietà industriale
-
-Modulo n. 11
-
-Dichiarazione di modificazione di licenza
-
-Modulo n. 12
-
-Dichiarazione di cancellazione di licenza
-
-Regola 1
-
-Espressioni abbreviate
-
-1) [Espressioni abbreviate definite nel regolamento d’esecuzione] Ai sensi del
-presente regolamento d’esecuzione, e salvo quando sia indicato espressamente un
-diverso disposto:
-i)
-
-s’intende per «trattato» il Trattato di Singapore sul diritto dei marchi;
-
-ii)
-
-la parola «articolo» rinvia all’articolo indicato del trattato;
-
-iii) s’intende per «licenza esclusiva» una licenza concessa a un unico licenziatario che vieta al titolare del marchio di farne utilizzo e di concedere licenze
-ad altre persone;
-iv) s’intende per «licenza unica» una licenza concessa a un unico licenziatario
-che vieta al titolare del marchio di concedere licenze ad altre persone ma non
-gli impedisce di fare uso del marchio;
-v)
-
-s’intende per «licenza non esclusiva» una licenza che non vieta al titolare del
-marchio né di farne utilizzo né di concedere licenze ad altre persone.
-
-2) [Espressioni abbreviate definite nel trattato] Le espressioni definite all’articolo 1
-ai fini del trattato hanno lo stesso significato ai fini del presente regolamento
-d’esecuzione.
-Regola 2
-
-Indicazione del nome e dell’indirizzo
+## Regola 2Indicazione del nome e dell’indirizzo
 
 1) [Nome]
-a)
 
-Se dev’essere indicato il nome di una persona, ogni Parte contraente può richiedere,
-i) nel caso di una persona fisica, che il nome da indicare sia il cognome o
-il nome principale e il nome o i nomi personali o i nomi secondari di tale persona, o che il nome da indicare sia, se questa persona lo preferisce, il nome o i nomi da essa usati abitualmente;
-ii) nel caso di una persona giuridica, che il nome da indicare sia la denominazione ufficiale completa di questa persona.
-
-b)
-
-Se dev’essere indicato il nome di un rappresentante e se questo rappresentante è uno studio di avvocati o di consulenti in proprietà industriale, ogni
-Parte contraente accetta che sia indicato il nome che questo studio usa abitualmente.
+- a) Se dev’essere indicato il nome di una persona, ogni Parte contraente può richiedere,
+  - i) nel caso di una persona fisica, che il nome da indicare sia il cognome o il nome principale e il nome o i nomi personali o i nomi secondari di tale persona, o che il nome da indicare sia, se questa persona lo preferisce, il nome o i nomi da essa usati abitualmente;
+  - ii) nel caso di una persona giuridica, che il nome da indicare sia la denominazione ufficiale completa di questa persona.
+- b) Se dev’essere indicato il nome di un rappresentante e se questo rappresentante è uno studio di avvocati o di consulenti in proprietà industriale, ogni Parte contraente accetta che sia indicato il nome che questo studio usa abitualmente.
 
 2) [Indirizzo]
-a)
 
-26
+- a) Se dev’essere indicato il nome di una persona, ogni Parte contraente può richiedere che l’indirizzo venga indicato nel modo abitualmente richiesto per una rapida consegna postale all’indirizzo in questione e che, in ogni caso, comprenda tutte le unità amministrative pertinenti, includendovi, se questo esiste, il numero civico della casa o dell’edificio.
+- b) Se una comunicazione indirizzata all’ufficio di una Parte contraente viene fatta a nome di più persone che hanno indirizzi diversi, tale Parte contraente può richiedere che la comunicazione indichi un unico indirizzo quale indirizzo per la corrispondenza.
+- c) L’indirizzo indicato può comprendere un numero di telefono, un numero di telefax e un indirizzo di posta elettronica, e per la corrispondenza, un indirizzo diverso dall’indirizzo indicato secondo il comma a).
+- d) I commi a) e c) sono applicabili *mutatis mutandis* al domicilio eletto.
 
-Se dev’essere indicato il nome di una persona, ogni Parte contraente può richiedere che l’indirizzo venga indicato nel modo abitualmente richiesto per
-una rapida consegna postale all’indirizzo in questione e che, in ogni caso,
+3) [Altri mezzi di identificazione] Ogni Parte contraente può richiedere che una comunicazione indirizzata all’ufficio sia dotata di numero o di un altro mezzo di identificazione, se del caso, sotto il quale o per mezzo del quale il depositante, il titolare, il rappresentante o ogni altra persona interessata siano registrati presso l’ufficio. Nessuna Parte contraente può rifiutare una comunicazione perché tale condizione non è adempiuta, a meno che non si tratti di una domanda depositata elettronicamente.
 
-Diritto dei marchi. Tratt. di Singapore
+4) [Caratteri da usare] Ogni Parte contraente può richiedere che le indicazioni menzionate nei paragrafi 1) a 3) vengano redatte nei caratteri della lingua usata dall’ufficio.
 
-0.232.112.11
+## Regola 3[^4]Precisazioni generali relative alla domanda
 
-comprenda tutte le unità amministrative pertinenti, includendovi, se questo
-esiste, il numero civico della casa o dell’edificio.
-b)
+1) [Caratteri standard] Se l’ufficio di una Parte contraente utilizza caratteri (lettere e cifre) che considera standard e se la domanda contiene una dichiarazione nella quale è espresso il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio, l’ufficio registra e pubblica il marchio usando tali caratteri standard.
 
-Se una comunicazione indirizzata all’ufficio di una Parte contraente viene
-fatta a nome di più persone che hanno indirizzi diversi, tale Parte contraente
-può richiedere che la comunicazione indichi un unico indirizzo quale indirizzo per la corrispondenza.
+2) [Marchio che rivendica il colore] Se una domanda contiene una dichiarazione, nella quale è espresso il desiderio del depositante di rivendicare il colore a titolo di elemento distintivo del suo marchio, l’ufficio può richiedere che la domanda indichi il nome o il codice del colore o dei colori rivendicati e, per ogni colore, gli elementi principali del marchio che presentano tale colore.
 
-c)
-
-L’indirizzo indicato può comprendere un numero di telefono, un numero di
-telefax e un indirizzo di posta elettronica, e per la corrispondenza, un indirizzo diverso dall’indirizzo indicato secondo il comma a).
-
-d)
-
-I commi a) e c) sono applicabili mutatis mutandis al domicilio eletto.
-
-3) [Altri mezzi di identificazione] Ogni Parte contraente può richiedere che una
-comunicazione indirizzata all’ufficio sia dotata di numero o di un altro mezzo di
-identificazione, se del caso, sotto il quale o per mezzo del quale il depositante, il
-titolare, il rappresentante o ogni altra persona interessata siano registrati presso
-l’ufficio. Nessuna Parte contraente può rifiutare una comunicazione perché tale
-condizione non è adempiuta, a meno che non si tratti di una domanda depositata
-elettronicamente.
-4) [Caratteri da usare] Ogni Parte contraente può richiedere che le indicazioni
-menzionate nei paragrafi 1) a 3) vengano redatte nei caratteri della lingua usata
-dall’ufficio.
-Regola 34
-
-Precisazioni generali relative alla domanda
-
-1) [Caratteri standard] Se l’ufficio di una Parte contraente utilizza caratteri (lettere e
-cifre) che considera standard e se la domanda contiene una dichiarazione nella quale
-è espresso il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio, l’ufficio registra e pubblica il marchio usando tali
-caratteri standard.
-2) [Marchio che rivendica il colore] Se una domanda contiene una dichiarazione,
-nella quale è espresso il desiderio del depositante di rivendicare il colore a titolo di
-elemento distintivo del suo marchio, l’ufficio può richiedere che la domanda indichi
-il nome o il codice del colore o dei colori rivendicati e, per ogni colore, gli elementi
-principali del marchio che presentano tale colore.
 3) [Numero di riproduzioni]
-a)
 
-4
-
-Se la domanda non contiene alcuna dichiarazione che indica che il depositante desidera rivendicare il colore quale elemento distintivo del marchio, la
-Parte contraente non può richiedere più
-i) di cinque riproduzioni del marchio in bianco e nero, se secondo la legislazione della Parte contraente, la domanda non può contenere o non
-contiene una dichiarazione che esprime il desiderio del depositante di
-
-Aggiornata dalla mod. adottata dell’Assemblea del Tratt. di Singapore il 29 set. 2010, in
-vigore dal 1° nov. 2011 (RU 2014 1365).
-
-27
-
-0.232.112.11
-
-ii)
-
-b)
-
-Proprietà industriale
-
-registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio
-di tale Parte contraente;
-di una riproduzione del marchio in bianco e nero, se la domanda contiene una dichiarazione che esprime il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio di
-tale Parte contraente.
-
-Se la domanda contiene una dichiarazione che esprime il desiderio del depositante di rivendicare il colore quale elemento distintivo del marchio, una
-Parte contraente non può esigere più di cinque riproduzioni del marchio in
-bianco e nero e cinque riproduzioni del marchio a colori.
+- a) Se la domanda non contiene alcuna dichiarazione che indica che il depositante desidera rivendicare il colore quale elemento distintivo del marchio, la Parte contraente non può richiedere più
+  - i) di cinque riproduzioni del marchio in bianco e nero, se secondo la legislazione della Parte contraente, la domanda non può contenere o non contiene una dichiarazione che esprime il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio di tale Parte contraente;
+  - ii) di una riproduzione del marchio in bianco e nero, se la domanda contiene una dichiarazione che esprime il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio di tale Parte contraente.
+- b) Se la domanda contiene una dichiarazione che esprime il desiderio del depositante di rivendicare il colore quale elemento distintivo del marchio, una Parte contraente non può esigere più di cinque riproduzioni del marchio in bianco e nero e cinque riproduzioni del marchio a colori.
 
 4) [Marchio tridimensionale]
-a)
 
-Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio tridimensionale, la riproduzione del marchio deve consistere in una riproduzione grafica o fotografica bidimensionale.
+- a) Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio tridimensionale, la riproduzione del marchio deve consistere in una riproduzione grafica o fotografica bidimensionale.
+- b) La riproduzione fornita in virtù del comma a), può consistere, a scelta del depositante, in una sola immagine o in più immagini differenti del marchio.
+- c) Se l’ufficio è del parere che la riproduzione del marchio fornita dal depositante in virtù del comma a) non evidenzi sufficientemente i dettagli del marchio tridimensionale, può invitare il depositante a presentare, entro un termine ragionevole fissato nell’invito, sei immagini diverse del marchio o una descrizione verbale di tale marchio o entrambe.
+- d) Se l’ufficio è del parere che le diverse immagini o la descrizione del marchio di cui al comma c) non evidenzino ancora sufficientemente i dettagli del marchio tridimensionale, può invitare il depositante a presentare, entro un termine ragionevole fissato nell’invito, un modello del marchio.
+- e) Nonostante i commi a)–d), una rappresentazione sufficientemente chiara che presenti il carattere tridimensionale del marchio in un’immagine unica è sufficiente per l’attribuzione di una data di deposito.
+- f) Il paragrafo 3a)i) e b) si applica *mutatis mutandis*.
 
-b)
+5) [Marchio ologramma] Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio ologramma, la rappresentazione del marchio deve consistere in una o più immagini del marchio che rendano l’effetto olografico nella sua integrità. Se è del parere che l’immagine o le immagini presentate non rendono l’effetto olografico nella sua integrità, l’ufficio può richiedere che gli siano fornite immagini supplementari. L’ufficio può anche richiedere al depositante di fornire una descrizione del marchio ologramma.
 
-La riproduzione fornita in virtù del comma a), può consistere, a scelta del
-depositante, in una sola immagine o in più immagini differenti del marchio.
+6) [Marchio di movimento] Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio di movimento, la rappresentazione del marchio deve consistere, a scelta dell’ufficio, in un’immagine o in una serie di immagini fisse o in movimento che descrivono il movimento. Se è del parere che l’immagine o le immagini presentate non descrivono il movimento, l’ufficio può richiedere la presentazione di immagini supplementari. L’ufficio può anche richiedere che il depositante consegni una descrizione che spiega il movimento.
 
-c)
+7) [Marchio di colore] Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio di colore in sé o una combinazione di colori dal contorno indefinito, la riproduzione del marchio deve consistere in un campione del colore o dei colori. L’ufficio può richiedere che il colore o i colori siano designati con il loro nome comune. L’ufficio può anche richiedere che sia fornita una descrizione del modo in cui il colore o i colori sono applicati ai prodotti o utilizzati in relazione ai servizi. L’ufficio può inoltre richiedere che il colore o i colori siano indicati mediante un codice dei colori riconosciuto scelto dal depositante e accettato dall’ufficio.
 
-Se l’ufficio è del parere che la riproduzione del marchio fornita dal depositante in virtù del comma a) non evidenzi sufficientemente i dettagli del marchio tridimensionale, può invitare il depositante a presentare, entro un termine ragionevole fissato nell’invito, sei immagini diverse del marchio o una
-descrizione verbale di tale marchio o entrambe.
+8) [Marchio di posizione] Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio di posizione, la riproduzione del marchio deve consistere in un’unica immagine del marchio che mostra la sua posizione sul prodotto. L’ufficio può richiedere che siano indicati gli elementi per i quali non si rivendica la protezione. L’ufficio può anche richiedere una descrizione che spieghi la posizione del marchio in relazione al prodotto.
 
-d)
+9) [Marchio sonoro] Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio sonoro, la rappresentazione del marchio deve consistere, a scelta dell’ufficio, in una notazione musicale su un pentagramma, in una descrizione del suono che costituisce il marchio, in una registrazione analogica o numerica del suono o in una combinazione di questi elementi.
 
-Se l’ufficio è del parere che le diverse immagini o la descrizione del marchio
-di cui al comma c) non evidenzino ancora sufficientemente i dettagli del
-marchio tridimensionale, può invitare il depositante a presentare, entro un
-termine ragionevole fissato nell’invito, un modello del marchio.
+10) [Marchio diverso da un marchio sonoro consistente in un segno non visibile] Se la domanda contiene una dichiarazione nella quale è indicato che il marchio diverso da un marchio sonoro consiste in un segno non visibile, una Parte contraente può richiedere una o più rappresentazioni di tale marchio, un’indicazione del tipo di marchio e relative precisazioni secondo quanto previsto dalle disposizioni della legislazione della Parte contraente.
 
-e)
+11) [Traslitterazione del marchio] Ai fini dell’articolo 3.1)a)xiii), se il marchio è composto, totalmente o in parte, da caratteri o da cifre diversi da quelli usati dall’ufficio, può essere richiesta una traslitterazione di questi caratteri e di queste cifre nei caratteri e nelle cifre usati dall’ufficio.
 
-Nonostante i commi a)–d), una rappresentazione sufficientemente chiara che
-presenti il carattere tridimensionale del marchio in un’immagine unica è sufficiente per l’attribuzione di una data di deposito.
+12) [Traduzione del marchio] Ai fini dell’articolo 3.1)a)xiv), se il marchio è composto, totalmente o in parte, da una o più parole in una lingua diversa da quella o da quelle accettate dall’ufficio, può essere richiesta una traduzione di questa o queste parole nella lingua o in una delle lingue accettate dall’ufficio.
 
-f)
+13) [Termine per la presentazione di una prova relativa all’uso effettivo del marchio] Il termine di cui all’articolo 3.3) non può essere inferiore a sei mesi a decorrere dalla data di accettazione della domanda da parte dell’ufficio della Parte contraente presso il quale essa è stata depositata. Il depositante o il titolare ha diritto a una proroga di questo termine, fatte salve le condizioni previste dalla legislazione di tale Parte contraente per periodi di almeno sei mesi ciascuno, fermo restando che la durata totale della proroga deve essere di almeno due anni e mezzo.
 
-Il paragrafo 3a)i) e b) si applica mutatis mutandis.
+## Regola 4Precisazioni relative alla nomina di un rappresentante e l’elezione di un domicilio
 
-5) [Marchio ologramma] Se la domanda contiene una dichiarazione nella quale è
-indicato che il marchio è un marchio ologramma, la rappresentazione del marchio
-deve consistere in una o più immagini del marchio che rendano l’effetto olografico
-nella sua integrità. Se è del parere che l’immagine o le immagini presentate non
-rendono l’effetto olografico nella sua integrità, l’ufficio può richiedere che gli siano
-fornite immagini supplementari. L’ufficio può anche richiedere al depositante di
-fornire una descrizione del marchio ologramma.
-6) [Marchio di movimento] Se la domanda contiene una dichiarazione nella quale è
-indicato che il marchio è un marchio di movimento, la rappresentazione del marchio
-deve consistere, a scelta dell’ufficio, in un’immagine o in una serie di immagini fisse
-o in movimento che descrivono il movimento. Se è del parere che l’immagine o le
-immagini presentate non descrivono il movimento, l’ufficio può richiedere la presentazione di immagini supplementari. L’ufficio può anche richiedere che il depositante consegni una descrizione che spiega il movimento.
-28
+1) [Indirizzo se viene nominato un rappresentante] Se viene nominato un rappresentante, una Parte contraente può considerare che l’indirizzo del rappresentante è il domicilio eletto.
 
-Diritto dei marchi. Tratt. di Singapore
+2) [Indirizzo se non viene nominato un rappresentante] Se non viene nominato un rappresentante e se un depositante, un titolare o un’altra persona interessata ha indicato come proprio indirizzo un indirizzo sul territorio della Parte contraente, tale Parte contraente può considerare questo indirizzo il domicilio eletto.
 
-0.232.112.11
+3) [Termine] Il termine menzionato nell’articolo 4.3)d), è calcolato a decorrere dalla data di ricevimento della comunicazione citata in tale articolo tramite l’ufficio della Parte contraente interessata e non è inferiore ad un mese se l’indirizzo della persona, a nome della quale è fatta la comunicazione, si trova sul territorio di tale Parte contraente ed è di almeno due mesi se tale indirizzo si trova fuori dal territorio di tale Parte contraente.
 
-7) [Marchio di colore] Se la domanda contiene una dichiarazione nella quale è
-indicato che il marchio è un marchio di colore in sé o una combinazione di colori dal
-contorno indefinito, la riproduzione del marchio deve consistere in un campione del
-colore o dei colori. L’ufficio può richiedere che il colore o i colori siano designati
-con il loro nome comune. L’ufficio può anche richiedere che sia fornita una descrizione del modo in cui il colore o i colori sono applicati ai prodotti o utilizzati in
-relazione ai servizi. L’ufficio può inoltre richiedere che il colore o i colori siano
-indicati mediante un codice dei colori riconosciuto scelto dal depositante e accettato
-dall’ufficio.
-8) [Marchio di posizione] Se la domanda contiene una dichiarazione nella quale è
-indicato che il marchio è un marchio di posizione, la riproduzione del marchio deve
-consistere in un’unica immagine del marchio che mostra la sua posizione sul prodotto. L’ufficio può richiedere che siano indicati gli elementi per i quali non si rivendica la protezione. L’ufficio può anche richiedere una descrizione che spieghi la
-posizione del marchio in relazione al prodotto.
-9) [Marchio sonoro] Se la domanda contiene una dichiarazione nella quale è indicato che il marchio è un marchio sonoro, la rappresentazione del marchio deve consistere, a scelta dell’ufficio, in una notazione musicale su un pentagramma, in una
-descrizione del suono che costituisce il marchio, in una registrazione analogica o
-numerica del suono o in una combinazione di questi elementi.
-10) [Marchio diverso da un marchio sonoro consistente in un segno non visibile] Se
-la domanda contiene una dichiarazione nella quale è indicato che il marchio diverso
-da un marchio sonoro consiste in un segno non visibile, una Parte contraente può
-richiedere una o più rappresentazioni di tale marchio, un’indicazione del tipo di
-marchio e relative precisazioni secondo quanto previsto dalle disposizioni della
-legislazione della Parte contraente.
-11) [Traslitterazione del marchio] Ai fini dell’articolo 3.1)a)xiii), se il marchio è
-composto, totalmente o in parte, da caratteri o da cifre diversi da quelli usati
-dall’ufficio, può essere richiesta una traslitterazione di questi caratteri e di queste
-cifre nei caratteri e nelle cifre usati dall’ufficio.
-12) [Traduzione del marchio] Ai fini dell’articolo 3.1)a)xiv), se il marchio è composto, totalmente o in parte, da una o più parole in una lingua diversa da quella o da
-quelle accettate dall’ufficio, può essere richiesta una traduzione di questa o queste
-parole nella lingua o in una delle lingue accettate dall’ufficio.
-13) [Termine per la presentazione di una prova relativa all’uso effettivo del marchio] Il termine di cui all’articolo 3.3) non può essere inferiore a sei mesi a decorrere
-dalla data di accettazione della domanda da parte dell’ufficio della Parte contraente
-presso il quale essa è stata depositata. Il depositante o il titolare ha diritto a una
-proroga di questo termine, fatte salve le condizioni previste dalla legislazione di tale
-Parte contraente per periodi di almeno sei mesi ciascuno, fermo restando che la
-durata totale della proroga deve essere di almeno due anni e mezzo.
+## Regola 5Precisazioni relative alla data di deposito
 
-29
+1) [Procedura da seguire se le condizioni non sono adempiute] Se la domanda, al momento del ricevimento da parte dell’ufficio, non adempie una qualsiasi delle condizioni applicabili indicate nell’articolo 5.1)a) o 2)a), l’ufficio invita senza indugio il depositante ad adempiere tale condizione entro un termine indicato nell’invito, che è di almeno un mese a decorrere dalla data dell’invito se l’indirizzo del depositante si trova nel territorio della Parte contraente interessata, e di almeno due mesi se l’indirizzo del depositante si trova fuori dal territorio della Parte contraente interessata. L’osservanza all’invito può essere soggetta al pagamento di una tassa speciale. Anche se l’ufficio non invia l’invito menzionato, le condizioni citate rimangono valide.
 
-0.232.112.11
-Regola 4
+2) [Data di deposito in caso di rettifica] Se, entro il termine indicato nell’invito, il depositante si conforma all’invito menzionato nel paragrafo 1), e paga ogni tassa speciale richiesta, la data di deposito è la data in cui l’ufficio ha ricevuto tutte le indicazioni e tutti gli elementi richiesti che sono menzionati nell’articolo 5.1)a) e in cui, se del caso, sono state pagate all’ufficio le tasse richieste di cui all’articolo 5.2)a). In caso contrario, la domanda viene considerata come non depositata.
 
-Proprietà industriale
-
-Precisazioni relative alla nomina di un rappresentante e l’elezione di
-un domicilio
-
-1) [Indirizzo se viene nominato un rappresentante] Se viene nominato un rappresentante, una Parte contraente può considerare che l’indirizzo del rappresentante è il
-domicilio eletto.
-2) [Indirizzo se non viene nominato un rappresentante] Se non viene nominato un
-rappresentante e se un depositante, un titolare o un’altra persona interessata ha
-indicato come proprio indirizzo un indirizzo sul territorio della Parte contraente, tale
-Parte contraente può considerare questo indirizzo il domicilio eletto.
-3) [Termine] Il termine menzionato nell’articolo 4.3)d), è calcolato a decorrere dalla
-data di ricevimento della comunicazione citata in tale articolo tramite l’ufficio della
-Parte contraente interessata e non è inferiore ad un mese se l’indirizzo della persona,
-a nome della quale è fatta la comunicazione, si trova sul territorio di tale Parte
-contraente ed è di almeno due mesi se tale indirizzo si trova fuori dal territorio di
-tale Parte contraente.
-Regola 5
-
-Precisazioni relative alla data di deposito
-
-1) [Procedura da seguire se le condizioni non sono adempiute] Se la domanda, al
-momento del ricevimento da parte dell’ufficio, non adempie una qualsiasi delle
-condizioni applicabili indicate nell’articolo 5.1)a) o 2)a), l’ufficio invita senza
-indugio il depositante ad adempiere tale condizione entro un termine indicato
-nell’invito, che è di almeno un mese a decorrere dalla data dell’invito se l’indirizzo
-del depositante si trova nel territorio della Parte contraente interessata, e di almeno
-due mesi se l’indirizzo del depositante si trova fuori dal territorio della Parte contraente interessata. L’osservanza all’invito può essere soggetta al pagamento di una
-tassa speciale. Anche se l’ufficio non invia l’invito menzionato, le condizioni citate
-rimangono valide.
-2) [Data di deposito in caso di rettifica] Se, entro il termine indicato nell’invito, il
-depositante si conforma all’invito menzionato nel paragrafo 1), e paga ogni tassa
-speciale richiesta, la data di deposito è la data in cui l’ufficio ha ricevuto tutte le
-indicazioni e tutti gli elementi richiesti che sono menzionati nell’articolo 5.1)a) e in
-cui, se del caso, sono state pagate all’ufficio le tasse richieste di cui all’articolo
-5.2)a). In caso contrario, la domanda viene considerata come non depositata.
-Regola 6
-
-Precisazioni relative alle comunicazioni
+## Regola 6Precisazioni relative alle comunicazioni
 
 1) [Indicazioni accluse alla firma delle comunicazioni su carta] Ogni Parte contraente può richiedere che la firma della persona fisica che firma sia accompagnata
 
-30
+- i) dall’indicazione in lettere del cognome o del nome principale e del o dei nomi personali o nomi secondari di questa persona, oppure, se detta persona lo preferisce, da uno dei nomi da essa usati abitualmente;
+- ii) dall’indicazione della funzione in cui tale persona ha firmato, se tale funzione non emerge in modo esplicito dalla comunicazione.
 
-i)
+2) [Data della firma] Ogni Parte contraente può richiedere che una firma sia accompagnata dall’indicazione della data in cui è stata apposta la firma. Se tale indicazione è richiesta ma non è stata fornita, la data che si reputa essere quella in cui è stata apposta la firma, è quella del giorno in cui la comunicazione con la firma è arrivata all’ufficio o, se la Parte contraente lo permette, una data anteriore a quest’ultima data.
 
-dall’indicazione in lettere del cognome o del nome principale e del o dei
-nomi personali o nomi secondari di questa persona, oppure, se detta persona
-lo preferisce, da uno dei nomi da essa usati abitualmente;
+3) [Firma di una comunicazione su carta] Se una comunicazione all’ufficio di una Parte contraente è fatta su carta ed è richiesta una firma, tale Parte contraente
 
-ii)
+- i) deve, fatto salvo il punto iii), accettare una firma autografa;
+- ii) è libera di autorizzare, in vece di una firma autografa, l’uso di altre forme di firma, quali una firma stampata o apposta a mezzo di un timbro o l’uso di un sigillo o di un’etichetta dotata di codice a barre;
+- iii) può richiedere, se la persona fisica che firma la comunicazione è cittadina di detta Parte contraente e ha il suo indirizzo sul territorio di quest’ultima, o se la persona giuridica a nome della quale è firmata la comunicazione è costituita nel quadro della legislazione della detta Parte contraente ed è domiciliata o ha uno stabilimento industriale o commerciale effettivo e serio sul territorio di quest’ultima, che venga usato un sigillo, in vece di una firma autografa.
 
-dall’indicazione della funzione in cui tale persona ha firmato, se tale funzione non emerge in modo esplicito dalla comunicazione.
+4) [Firma delle comunicazioni su carta depositate tramite mezzi di trasmissione elettronici] Se una Parte contraente permette la trasmissione di comunicazioni su carta tramite mezzi elettronici, essa deve considerare una comunicazione come firmata se la rappresentazione grafica di una firma accettata da tale Parte contraente in virtù del paragrafo 3) figura sulla comunicazione così trasmessa.
 
-Diritto dei marchi. Tratt. di Singapore
+5) [Originale di una comunicazione su carta depositata tramite mezzi di trasmissione elettronici] Se una Parte contraente permette la trasmissione di comunicazioni su carta tramite mezzi elettronici, essa può richiedere il deposito dell’originale della comunicazione così trasmessa
 
-0.232.112.11
+- i) presso l’ufficio, accompagnata da una lettera che consente di identificare tale trasmissione precedente, ed
+- ii) entro un termine di un mese almeno a decorrere dalla data in cui l’ufficio ha ricevuto la comunicazione tramite mezzi di trasmissione elettronici.
 
-2) [Data della firma] Ogni Parte contraente può richiedere che una firma sia accompagnata dall’indicazione della data in cui è stata apposta la firma. Se tale indicazione
-è richiesta ma non è stata fornita, la data che si reputa essere quella in cui è stata
-apposta la firma, è quella del giorno in cui la comunicazione con la firma è arrivata
-all’ufficio o, se la Parte contraente lo permette, una data anteriore a quest’ultima
-data.
-3) [Firma di una comunicazione su carta] Se una comunicazione all’ufficio di una
-Parte contraente è fatta su carta ed è richiesta una firma, tale Parte contraente
-i)
+6) [Autenticazione delle comunicazioni in forma elettronica] Se una Parte contraente permette il deposito di comunicazioni in forma elettronica, essa può richiedere che la comunicazione così depositata sia autenticata tramite un sistema di autenticazione da essa definito.
 
-deve, fatto salvo il punto iii), accettare una firma autografa;
+7) [Data di ricevimento] Ogni Parte contraente è libera di stabilire le circostanze nelle quali il ricevimento da parte dell’ufficio di un documento o del pagamento di una tassa vengono considerati, rispettivamente, ricevimento del documento da parte dell’ufficio o pagamento della tassa all’ufficio, nei casi in cui il documento sia stato effettivamente ricevuto da o la tassa sia stata effettivamente pagata a
 
-ii)
+- i) un’agenzia o a un ufficio periferico di tale ufficio,
+- ii) un ufficio nazionale che agisce per conto dell’ufficio della Parte contraente, se la Parte contraente è un’organizzazione intergovernativa menzionata nell’articolo 26.1)ii),
+- iii) un servizio postale ufficiale,
+- iv) un servizio di recapito della posta o un organismo indicato dalla Parte contraente,
+- v) un indirizzo diverso dagli indirizzi designati dall’ufficio.
 
-è libera di autorizzare, in vece di una firma autografa, l’uso di altre forme di
-firma, quali una firma stampata o apposta a mezzo di un timbro o l’uso di un
-sigillo o di un’etichetta dotata di codice a barre;
+8) [Deposito elettronico] Fatto salvo il paragrafo 7), se una Parte contraente permette il deposito di comunicazioni in forma elettronica o tramite mezzi di trasmissione elettronici, la data in cui l’ufficio di detta Parte contraente riceve la comunicazione depositata in tale forma o tramite tali mezzi costituisce la data di ricevimento della comunicazione in questione.
 
-iii) può richiedere, se la persona fisica che firma la comunicazione è cittadina di
-detta Parte contraente e ha il suo indirizzo sul territorio di quest’ultima, o se
-la persona giuridica a nome della quale è firmata la comunicazione è costituita nel quadro della legislazione della detta Parte contraente ed è domiciliata o ha uno stabilimento industriale o commerciale effettivo e serio sul territorio di quest’ultima, che venga usato un sigillo, in vece di una firma
-autografa.
-4) [Firma delle comunicazioni su carta depositate tramite mezzi di trasmissione
-elettronici] Se una Parte contraente permette la trasmissione di comunicazioni su
-carta tramite mezzi elettronici, essa deve considerare una comunicazione come
-firmata se la rappresentazione grafica di una firma accettata da tale Parte contraente
-in virtù del paragrafo 3) figura sulla comunicazione così trasmessa.
-5) [Originale di una comunicazione su carta depositata tramite mezzi di trasmissione elettronici] Se una Parte contraente permette la trasmissione di comunicazioni su
-carta tramite mezzi elettronici, essa può richiedere il deposito dell’originale della
-comunicazione così trasmessa
-i)
+## Regola 7Modi d’identificazione di una domanda in mancanza del suo numero
 
-presso l’ufficio, accompagnata da una lettera che consente di identificare tale
-trasmissione precedente, ed
+1) [Modi d’identificazione] Se viene richiesto che una domanda sia identificata dal suo numero e che questa domanda non ha ancora il numero o che il suo numero non è ancora conosciuto dal depositante o dal suo rappresentante, l’indicazione o la presentazione di uno degli elementi seguenti è considerata sufficiente all’identificazione di tale domanda:
 
-ii)
+- i) il numero provvisorio eventualmente attribuito dall’ufficio, o
+- ii) una copia della domanda, o
+- iii) una rappresentazione del marchio con l’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la domanda, e con un numero d’identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
 
-entro un termine di un mese almeno a decorrere dalla data in cui l’ufficio ha
-ricevuto la comunicazione tramite mezzi di trasmissione elettronici.
+2) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere l’adempimento di condizioni differenti da quelle menzionate nel paragrafo 1) per l’identificazione di una domanda, nel caso che questa non abbia ancora un numero o che il suo numero non sia ancora conosciuto dal depositante o dal suo rappresentante.
 
-6) [Autenticazione delle comunicazioni in forma elettronica] Se una Parte contraente permette il deposito di comunicazioni in forma elettronica, essa può richiedere che
-la comunicazione così depositata sia autenticata tramite un sistema di autenticazione
-da essa definito.
-7) [Data di ricevimento] Ogni Parte contraente è libera di stabilire le circostanze
-nelle quali il ricevimento da parte dell’ufficio di un documento o del pagamento di
-una tassa vengono considerati, rispettivamente, ricevimento del documento da parte
-dell’ufficio o pagamento della tassa all’ufficio, nei casi in cui il documento sia stato
-effettivamente ricevuto da o la tassa sia stata effettivamente pagata a
-i)
+## Regola 8Precisazioni relative alla durata e il rinnovo
 
-un’agenzia o a un ufficio periferico di tale ufficio,
+Ai fini dell’articolo 13.1)c), il periodo durante il quale la richiesta di rinnovo può essere presentata e la tassa di rinnovo pagata, inizia almeno sei mesi prima della data in cui il rinnovo dev’essere effettuato e termina al più presto sei mesi dopo questa data. Se la richiesta di rinnovo viene presentata, o se le tasse di rinnovo vengono pagate dopo la data in cui il rinnovo dev’essere effettuato, ogni Parte contraente può far dipendere l’ammissione della richiesta di rinnovo dal pagamento di una tassa supplementare.
 
-31
-
-0.232.112.11
-ii)
-
-Proprietà industriale
-
-un ufficio nazionale che agisce per conto dell’ufficio della Parte contraente,
-se la Parte contraente è un’organizzazione intergovernativa menzionata
-nell’articolo 26.1)ii),
-
-iii) un servizio postale ufficiale,
-iv) un servizio di recapito della posta o un organismo indicato dalla Parte contraente,
-v)
-
-un indirizzo diverso dagli indirizzi designati dall’ufficio.
-
-8) [Deposito elettronico] Fatto salvo il paragrafo 7), se una Parte contraente permette il deposito di comunicazioni in forma elettronica o tramite mezzi di trasmissione
-elettronici, la data in cui l’ufficio di detta Parte contraente riceve la comunicazione
-depositata in tale forma o tramite tali mezzi costituisce la data di ricevimento della
-comunicazione in questione.
-Regola 7
-
-Modi d’identificazione di una domanda in mancanza del suo numero
-
-1) [Modi d’identificazione] Se viene richiesto che una domanda sia identificata dal
-suo numero e che questa domanda non ha ancora il numero o che il suo numero non
-è ancora conosciuto dal depositante o dal suo rappresentante, l’indicazione o la
-presentazione di uno degli elementi seguenti è considerata sufficiente all’identificazione di tale domanda:
-i)
-
-il numero provvisorio eventualmente attribuito dall’ufficio, o
-
-ii)
-
-una copia della domanda, o
-
-iii) una rappresentazione del marchio con l’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la domanda, e con un numero d’identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
-2) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere l’adempimento di condizioni differenti da quelle menzionate nel paragrafo 1) per l’identificazione di una domanda, nel caso che questa non abbia ancora un numero o che il suo
-numero non sia ancora conosciuto dal depositante o dal suo rappresentante.
-Regola 8
-
-Precisazioni relative alla durata e il rinnovo
-
-Ai fini dell’articolo 13.1)c), il periodo durante il quale la richiesta di rinnovo può
-essere presentata e la tassa di rinnovo pagata, inizia almeno sei mesi prima della data
-in cui il rinnovo dev’essere effettuato e termina al più presto sei mesi dopo questa
-data. Se la richiesta di rinnovo viene presentata, o se le tasse di rinnovo vengono
-pagate dopo la data in cui il rinnovo dev’essere effettuato, ogni Parte contraente può
-far dipendere l’ammissione della richiesta di rinnovo dal pagamento di una tassa
-supplementare.
-Regola 9
-
-Provvedimenti di sospensione in caso d’inosservanza di un termine
+## Regola 9Provvedimenti di sospensione in caso d’inosservanza di un termine
 
 1) [Condizioni relative alla proroga di termini in virtù dell’articolo 14.2)i)]
 
-32
+Se una Parte contraente prevede la proroga di un termine in virtù dell’articolo 14.2)i), essa può prorogare il termine per una durata ragionevole a decorrere dalla data di deposito della richiesta di proroga e pretendere che la richiesta
 
-Diritto dei marchi. Tratt. di Singapore
+- i) comprenda l’indicazione dell’identità del richiedente, il numero della domanda o della registrazione in questione e del termine considerato; e
+- ii) sia presentata entro un termine non inferiore a due mesi a decorrere dalla data di scadenza del termine considerato.
 
-0.232.112.11
+2) [Condizioni relative al proseguimento della procedura in virtù dell’articolo 14.2)ii)] Una Parte contraente può chiedere che la richiesta di proseguimento della procedura menzionata nell’articolo 14.2)ii):
 
-Se una Parte contraente prevede la proroga di un termine in virtù dell’articolo 14.2)i), essa può prorogare il termine per una durata ragionevole a decorrere dalla
-data di deposito della richiesta di proroga e pretendere che la richiesta
-i)
-
-comprenda l’indicazione dell’identità del richiedente, il numero della domanda o della registrazione in questione e del termine considerato; e
-
-ii)
-
-sia presentata entro un termine non inferiore a due mesi a decorrere dalla data di scadenza del termine considerato.
-
-2) [Condizioni relative al proseguimento della procedura in virtù dell’articolo
-14.2)ii)] Una Parte contraente può chiedere che la richiesta di proseguimento della
-procedura menzionata nell’articolo 14.2)ii):
-i)
-
-comprenda l’indicazione dell’identità del richiedente, il numero della domanda o della registrazione in questione e del termine considerato; e
-
-ii)
-
-sia presentata entro un termine non inferiore a due mesi a decorrere dalla data di scadenza del termine considerato. L’atto omesso deve essere compiuto
-entro lo stesso termine, o, se previsto dalla Parte contraente, al momento in
-cui è presentata la richiesta.
+- i) comprenda l’indicazione dell’identità del richiedente, il numero della domanda o della registrazione in questione e del termine considerato; e
+- ii) sia presentata entro un termine non inferiore a due mesi a decorrere dalla data di scadenza del termine considerato. L’atto omesso deve essere compiuto entro lo stesso termine, o, se previsto dalla Parte contraente, al momento in cui è presentata la richiesta.
 
 3) [Condizioni relative al ristabilimento dei diritti in virtù dell’articolo 14.2)iii)]
-a)
 
-Una Parte contraente può chiedere che la richiesta di ristabilimento dei diritti
-menzionata nell’articolo 14.2)iii):
-i) comprenda l’indicazione dell’identità del richiedente, il numero della
-domanda o della registrazione in questione e del termine considerato; e
-ii) indichi i fatti e le prove che dimostrino i motivi dell’inosservanza del
-termine considerato.
+- a)
+  Una Parte contraente può chiedere che la richiesta di ristabilimento dei diritti menzionata nell’articolo 14.2)iii):
+  - i) comprenda l’indicazione dell’identità del richiedente, il numero della domanda o della registrazione in questione e del termine considerato; e
+  - ii) indichi i fatti e le prove che dimostrino i motivi dell’inosservanza del termine considerato.
+- b) La richiesta di ristabilimento dei diritti deve essere presentata all’ufficio entro un termine ragionevole la cui durata è definita dalla Parte contraente a decorrere dalla data della cessazione del motivo dell’inosservanza del termine considerato. L’atto omesso deve essere compiuto entro lo stesso termine, o, se previsto dalla Parte contraente, al momento in cui è presentata la richiesta.
+- c) Una Parte contraente può prevedere, affinché siano rispettate le condizioni menzionate nei commi a) e b), un termine massimo non inferiore ai sei mesi a decorrere dalla data di scadenza del termine considerato.
 
-b)
+4) [Eccezioni menzionate nell’articolo 14.3)] Le eccezioni menzionate all’articolo 14.3) sono i casi d’inosservanza di un termine:
 
-La richiesta di ristabilimento dei diritti deve essere presentata all’ufficio entro un termine ragionevole la cui durata è definita dalla Parte contraente a
-decorrere dalla data della cessazione del motivo dell’inosservanza del termine considerato. L’atto omesso deve essere compiuto entro lo stesso termine,
-o, se previsto dalla Parte contraente, al momento in cui è presentata la richiesta.
+- i) per cui è già stata accordata una misura di sospensione in virtù dell’articolo 14.2);
+- ii) per la presentazione di una richiesta di una misura di sospensione in virtù dell’articolo 14;
+- iii) per il pagamento di una tassa di rinnovo;
+- iv) per il compimento di un atto davanti a una commissione di ricorso o a qualsiasi altro organo di riesame costituito nel quadro dell’ufficio;
+- v) per il compimento di un atto in una procedura *inter partes*;
+- vi) per la consegna della dichiarazione menzionata nell’articolo 3.1)a)vii) o della dichiarazione menzionata nell’articolo 3.1)a)viii);
+- vii) per la consegna di una dichiarazione che, in virtù delle disposizioni della legislazione della Parte contraente, fissa una nuova data di deposito per una domanda d’istanza;
+- viii) per la rettifica o l’aggiunta di una rivendicazione di priorità.
 
-c)
-
-Una Parte contraente può prevedere, affinché siano rispettate le condizioni
-menzionate nei commi a) e b), un termine massimo non inferiore ai sei mesi
-a decorrere dalla data di scadenza del termine considerato.
-
-4) [Eccezioni menzionate nell’articolo 14.3)] Le eccezioni menzionate all’articolo
-14.3) sono i casi d’inosservanza di un termine:
-i)
-
-per cui è già stata accordata una misura di sospensione in virtù dell’articolo
-14.2);
-
-ii)
-
-per la presentazione di una richiesta di una misura di sospensione in virtù
-dell’articolo 14;
-
-iii) per il pagamento di una tassa di rinnovo;
-iv) per il compimento di un atto davanti a una commissione di ricorso o a qualsiasi altro organo di riesame costituito nel quadro dell’ufficio;
-33
-
-0.232.112.11
-v)
-
-Proprietà industriale
-
-per il compimento di un atto in una procedura inter partes;
-
-vi) per la consegna della dichiarazione menzionata nell’articolo 3.1)a)vii) o della dichiarazione menzionata nell’articolo 3.1)a)viii);
-vii) per la consegna di una dichiarazione che, in virtù delle disposizioni della legislazione della Parte contraente, fissa una nuova data di deposito per una
-domanda d’istanza;
-viii) per la rettifica o l’aggiunta di una rivendicazione di priorità.
-Regola 10
-
-Condizioni relative alla richiesta di iscrizione di una licenza o alla
-richiesta di una modificazione o cancellazione dell’iscrizione di una
-licenza
+## Regola 10Condizioni relative alla richiesta di iscrizione di una licenza o alla richiesta di una modificazione o cancellazione dell’iscrizione di una licenza
 
 1) [Contenuto della richiesta]
-a)
 
-34
-
-Una Parte contraente può chiedere che la richiesta di iscrizione di una licenza menzionata nell’articolo 17.1) comprenda una parte o l’insieme delle indicazioni o degli elementi seguenti:
-i) il nome e l’indirizzo del titolare;
-ii) se il titolare ha un rappresentante, il nome e l’indirizzo del rappresentante;
-iii) se il titolare ha eletto un domicilio, il domicilio eletto;
-iv) il nome e l’indirizzo del licenziatario;
-v) se il licenziatario ha un rappresentante, il nome e l’indirizzo del rappresentante;
-vi) se il licenziatario ha eletto un domicilio, il domicilio eletto;
-vii) se del caso, il nome di uno Stato di cui è cittadino il licenziatario, il
-nome di uno Stato in cui è domiciliato il licenziatario e il nome di uno
-Stato in cui il licenziatario ha uno stabilimento industriale o commerciale effettivo e serio;
-viii) se il titolare o il licenziatario è una persona giuridica, la forma giuridica
-di tale persona giuridica e lo Stato, e, se del caso, la divisione territoriale dello Stato secondo la cui legislazione è stata costituita la persona
-giuridica;
-ix) il numero di registrazione del marchio oggetto della licenza;
-x) i nomi dei prodotti o dei servizi per i quali è concessa la licenza, raggruppati secondo le classi della classificazione di Nizza; ogni gruppo di
-prodotti o di servizi dev’essere preceduto dal numero della classe di
-questa classificazione alla quale appartiene e dev’essere presentato secondo l’ordine delle classi di tale classificazione;
-xi) l’indicazione se la licenza è una licenza esclusiva, una licenza non
-esclusiva o una licenza unica;
-xii) se del caso, se la licenza riguarda solo una parte del territorio coperto
-dalla registrazione, con un’indicazione esplicita di tale parte del territorio;
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
-
-xiii) la durata della licenza.
-b)
-
-Una Parte contraente può chiedere che la richiesta di modificazione o cancellazione dell’iscrizione di una licenza menzionata nell’articolo 18.1) comprenda una parte o l’insieme delle indicazioni o degli elementi seguenti:
-i) le indicazioni menzionate nei punti i) a ix) del comma a),
-ii) se la modificazione o la cancellazione concerne una delle indicazioni o
-uno degli elementi di cui al comma a), la natura e la portata della modificazione o della cancellazione di cui è richiesta l’iscrizione.
+- a)
+  Una Parte contraente può chiedere che la richiesta di iscrizione di una licenza menzionata nell’articolo 17.1) comprenda una parte o l’insieme delle indicazioni o degli elementi seguenti:
+  - i) il nome e l’indirizzo del titolare;
+  - ii) se il titolare ha un rappresentante, il nome e l’indirizzo del rappresentante;
+  - iii) se il titolare ha eletto un domicilio, il domicilio eletto;
+  - iv) il nome e l’indirizzo del licenziatario;
+  - v) se il licenziatario ha un rappresentante, il nome e l’indirizzo del rappresentante;
+  - vi) se il licenziatario ha eletto un domicilio, il domicilio eletto;
+  - vii) se del caso, il nome di uno Stato di cui è cittadino il licenziatario, il nome di uno Stato in cui è domiciliato il licenziatario e il nome di uno Stato in cui il licenziatario ha uno stabilimento industriale o commerciale effettivo e serio;
+  - viii) se il titolare o il licenziatario è una persona giuridica, la forma giuridica di tale persona giuridica e lo Stato, e, se del caso, la divisione territoriale dello Stato secondo la cui legislazione è stata costituita la persona giuridica;
+  - ix) il numero di registrazione del marchio oggetto della licenza;
+  - x) i nomi dei prodotti o dei servizi per i quali è concessa la licenza, raggruppati secondo le classi della classificazione di Nizza; ogni gruppo di prodotti o di servizi dev’essere preceduto dal numero della classe di questa classificazione alla quale appartiene e dev’essere presentato secondo l’ordine delle classi di tale classificazione;
+  - xi) l’indicazione se la licenza è una licenza esclusiva, una licenza non esclusiva o una licenza unica;
+  - xii) se del caso, se la licenza riguarda solo una parte del territorio coperto dalla registrazione, con un’indicazione esplicita di tale parte del territorio;
+  - xiii) la durata della licenza.
+- b)
+  Una Parte contraente può chiedere che la richiesta di modificazione o cancellazione dell’iscrizione di una licenza menzionata nell’articolo 18.1) comprenda una parte o l’insieme delle indicazioni o degli elementi seguenti:
+  - i) le indicazioni menzionate nei punti i) a ix) del comma a),
+  - ii) se la modificazione o la cancellazione concerne una delle indicazioni o uno degli elementi di cui al comma a), la natura e la portata della modificazione o della cancellazione di cui è richiesta l’iscrizione.
 
 2) [Documenti a sostegno dell’iscrizione di una licenza]
-a)
 
-Una Parte contraente può chiedere che la richiesta di iscrizione di una licenza sia accompagnata, a discrezione del richiedente, da uno degli elementi seguenti:
-i) un estratto del contratto di licenza che indica le parti e i diritti concessi,
-certificato conforme all’originale da un pubblico ufficiale o da qualsiasi
-altra autorità pubblica competente, o
-ii) una dichiarazione di licenza non certificata conforme, il cui contenuto
-corrisponde al modulo di dichiarazione di licenza figurante nel presente
-regolamento d’esecuzione firmato sia dal titolare sia dal licenziatario.
-
-b)
-
-Ogni Parte contraente può richiedere che un contitolare che non è parte del
-contratto di licenza consenta esplicitamente alla licenza in un documento da
-lui firmato.
+- a)
+  Una Parte contraente può chiedere che la richiesta di iscrizione di una licenza sia accompagnata, a discrezione del richiedente, da uno degli elementi seguenti:
+  - i) un estratto del contratto di licenza che indica le parti e i diritti concessi, certificato conforme all’originale da un pubblico ufficiale o da qualsiasi altra autorità pubblica competente, o
+  - ii) una dichiarazione di licenza non certificata conforme, il cui contenuto corrisponde al modulo di dichiarazione di licenza figurante nel presente regolamento d’esecuzione firmato sia dal titolare sia dal licenziatario.
+- b) Ogni Parte contraente può richiedere che un contitolare che non è parte del contratto di licenza consenta esplicitamente alla licenza in un documento da lui firmato.
 
 3) [Documenti a sostegno di una modificazione dell’iscrizione di una licenza]
-a)
 
-Una Parte contraente può chiedere che la richiesta di modificazione
-dell’iscrizione di una licenza sia accompagnata, a discrezione del richiedente, da uno degli elementi seguenti:
-i) documenti a sostegno della modificazione richiesta dell’iscrizione della
-licenza, o
-ii) una dichiarazione di modificazione di licenza non certificata conforme,
-il cui contenuto corrisponde al modulo di dichiarazione di modificazione di licenza figurante nel presente regolamento d’esecuzione firmato
-sia dal titolare sia dal licenziatario.
+- a)
+  Una Parte contraente può chiedere che la richiesta di modificazione dell’iscrizione di una licenza sia accompagnata, a discrezione del richiedente, da uno degli elementi seguenti:
+  - i) documenti a sostegno della modificazione richiesta dell’iscrizione della licenza, o
+  - ii) una dichiarazione di modificazione di licenza non certificata conforme, il cui contenuto corrisponde al modulo di dichiarazione di modificazione di licenza figurante nel presente regolamento d’esecuzione firmato sia dal titolare sia dal licenziatario.
+- b) Ogni Parte contraente può richiedere che un contitolare che non è parte del contratto di licenza consenta esplicitamente alla modificazione della licenza in un documento da lui firmato.
 
-b)
+4) [Documenti a sostegno di una cancellazione dell’iscrizione di una licenza] Una Parte contraente può chiedere che la richiesta di cancellazione dell’iscrizione di una licenza sia accompagnata, a discrezione del richiedente, da uno degli elementi seguenti:
 
-Ogni Parte contraente può richiedere che un contitolare che non è parte del
-contratto di licenza consenta esplicitamente alla modificazione della licenza
-in un documento da lui firmato.
+- i) documenti a sostegno della cancellazione richiesta dell’iscrizione della licenza, o
+- ii) una dichiarazione di cancellazione di licenza non certificata conforme, il cui contenuto corrisponde al modulo di dichiarazione di cancellazione di licenza figurante nel presente regolamento d’esecuzione firmato sia dal titolare sia dal licenziatario.
 
-4) [Documenti a sostegno di una cancellazione dell’iscrizione di una licenza] Una
-Parte contraente può chiedere che la richiesta di cancellazione dell’iscrizione di una
-licenza sia accompagnata, a discrezione del richiedente, da uno degli elementi seguenti:
-i)
+Modello del modulo internazionale n. 1
 
-documenti a sostegno della cancellazione richiesta dell’iscrizione della licenza, o
+# Domanda di registrazione di un marchio
 
-ii)
-
-una dichiarazione di cancellazione di licenza non certificata conforme, il cui
-contenuto corrisponde al modulo di dichiarazione di cancellazione di licenza
-35
-
-0.232.112.11
-
-Proprietà industriale
-
-figurante nel presente regolamento d’esecuzione firmato sia dal titolare sia
-dal licenziatario.
-
-36
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
-
-Modello del modulo internazionale n. 15
-
-Domanda di registrazione di un marchio
 presentata all’ufficio di _________________________________
-Spazio riservato all’ufficio
 
-Numero di riferimento del depositante:6 _______________________________
-Numero di riferimento del rappresentante:7 ____________________________
+| Spazio riservato all’ufficio |
+|---|
 
-1.
+| Numero di riferimento del depositante:[^5] _______________________________ Numero di riferimento del rappresentante:[^6] ____________________________ |
+|---|
 
-Richiesta di registrazione
-Si richiede con la presente la registrazione del marchio riprodotto qui di
-seguito.
+| 1. | Richiesta di registrazione |
+|---|---|
+|  | Si richiede con la presente la registrazione del marchio riprodotto qui di seguito. |
+
 (Modulo n. 1, pag. 2)
 
-2.
-
-Depositante(i)
-
-2.1
-
-Se il depositante è una persona fisica,8
-a) cognome o nome principale:
-b) nome(i) o nome(i) secondario(i):
-
-2.2
-
-Se il depositante è una persona giuridica, la denominazione ufficiale completa:
-
-2.3
-
-Indirizzo (compreso il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-2.4
-5
-6
-7
-8
-
-Cittadinanza (Stato):
-
-Nuovo testo giusta la mod. adottata dell’Assemblea del Tratt. di Singapore il 9 ott. 2012,
-in vigore dal 9 ott. 2012 (RU 2014 1365).
-Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può
-essere indicato qui.
-Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può
-essere indicato qui.
-I nomi da indicare nelle lett. a) e b) sono sia i nomi completi del depositante sia i nomi
-usati abitualmente da quest’ultimo.
-
-37
-
-0.232.112.11
-
-Proprietà industriale
-
-Domicilio (Stato):
-Stabilimento (Stato)9:
-2.5
-
-Se il depositante è una persona giuridica, indicare:
-– la sua forma giuridica:
-– lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita da base per la costituzione di detta persona giuridica:
-
-2.6
-
-9
-10
-
-38
-
- Barrare questa casella se vi sono più depositanti; in tal caso, redigerne
-l’elenco su un foglio supplementare e fornire per ciascuno di essi le
-indicazioni richieste nei punti 2.1 o 2.2, 2.3, 2.4 e 2.510.
-
-Per «stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
-Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma
-nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere
-sottolineato su tale foglio.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 2. | Depositante(i) |  |
+|---|---|---|
+| 2.1 | Se il depositante è una persona fisica,[^7] |  |
+|  | a) cognome o nome principale: |  |
+|  | b) nome(i) o nome(i) secondario(i): |  |
+| 2.2 | Se il depositante è una persona giuridica, la denominazione ufficiale completa: |  |
+| 2.3 | Indirizzo (compreso il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 2.4 | Cittadinanza (Stato): |  |
+|  | Domicilio (Stato): |  |
+|  | Stabilimento (Stato)[^8]: |  |
+| 2.5 | Se il depositante è una persona giuridica, indicare: |  |
+|  | – la sua forma giuridica: |  |
+|  | – lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita da base per la costituzione di detta persona giuridica: |  |
+| 2.6 | ◻ | Barrare questa casella se vi sono più depositanti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 2.1 o 2.2, 2.3, 2.4 e 2.5[^9]. |
 
 (Modulo n. 1, pag. 3)
-3.
 
-Rappresentante
-
-3.1
-
- Il depositante non è rappresentato.
-
-3.2
-
- Il depositante è rappresentato.
-
-3.2.1
-
-Identità del rappresentante
-
-3.2.1.1
-
-Nome:
-
-3.2.1.2
-
-Indirizzo (compresi il codice di avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico :
-3.2.2
-
- L’ufficio è già in possesso della procura.
-Numero d’ordine : ______________11
-
-3.2.3
-
- La procura è allegata.
-
-3.2.4
-
- La procura verrà presentata più tardi.
-
-3.2.5
-
- La procura non è necessaria.
-
-4.
-
-Domicilio eletto12
-
-11
-12
-
-Non indicare nulla se non è stato o non è ancora stato attribuito un numero d’ordine alla
-procura o se il depositante o il rappresentante non ne sono ancora a conoscenza.
-Il domicilio eletto dev’essere indicato nella rubrica 4 se il depositante o, nel caso di più
-depositanti, nessuno dei depositanti ha un domicilio o uno stabilimento industriale o
-commerciale effettivo e serio sul territorio della Parte contraente il cui ufficio sia quello
-menzionato nella prima pagina della presente domanda, salvo quando è indicato un rappresentante nella rubrica 3.
-
-39
-
-0.232.112.11
-
-Proprietà industriale
+| 3. | Rappresentante |  |
+|---|---|---|
+| 3.1 | ◻ | Il depositante non è rappresentato. |
+| 3.2 | ◻ | Il depositante è rappresentato. |
+| 3.2.1 | Identità del rappresentante |  |
+| 3.2.1.1 | Nome: |  |
+| 3.2.1.2 | Indirizzo (compresi il codice di avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico : |  |
+| 3.2.2 | ◻ | L’ufficio è già in possesso della procura. |
+|  |  | Numero d’ordine : ______________[^10] |
+| 3.2.3 | ◻ | La procura è allegata. |
+| 3.2.4 | ◻ | La procura verrà presentata più tardi. |
+| 3.2.5 | ◻ | La procura non è necessaria. |
+| 4. | Domicilio eletto**[^11]** |  |
 
 (Modulo n. 1, pag. 4)
-5.
 
-Rivendicazione di priorità
- Il depositante rivendica la seguente priorità:
-
-5.1
-
-Paese (ufficio) del primo deposito13:
-
-5.2
-
-Data del primo deposito:
-
-5.3
-
-Numero del primo deposito (se disponibile):
-
-5.4
-
-La copia certificata conforme della domanda di cui si rivendica la priorità14
-
-5.4.1
-
- è allegata.
-
-5.4.2
-
- verrà inoltrata entro 3 mesi a decorrere dalla data di deposito della
-presente domanda.
-
-5.5
-
-La traduzione della copia certificata conforme
-
-5.5.1
-
- è allegata.
-
-5.5.2
-
- verrà inoltrata entro 3 mesi a decorrere dalla data di deposito della
-presente domanda.
-
-5.6
-
- Barrare questa casella se la priorità viene rivendicata sulla base di più
-depositi: in tal caso, redigerne l’elenco su di un foglio supplementare e
-fornire per ciascuno di essi le indicazioni richieste nei numeri 5.1, 5.2,
-5.3, 5.4 e 5.5 e i rispettivi prodotti o servizi.
-
-6.
-
-Registrazione(i) nel Paese (ufficio) d’origine15
- Il certificato o i certificati di registrazione nel Paese (ufficio) d’origine
-sono allegati.
-
-13
-
-14
-15
-
-40
-
-Se la domanda della quale viene rivendicata la priorità è stata depositata presso un ufficio
-che non è un ufficio nazionale (p. es. l’OAPI, l’Ufficio Benelux dei marchi e l’Ufficio per
-l’armonizzazione nel mercato interno (marchi, disegni e modelli), dev’essere indicato il
-nome di tale ufficio in vece e luogo del nome di un Paese. In caso contrario, non indicare
-il nome dell’ufficio ma quello del Paese.
-Per «copia certificata conforme» s’intende una copia della domanda di cui viene rivendicata la priorità, certificata conforme dall’ufficio che ha ricevuto tale domanda.
-Da compilare se il depositante desidera presentare una prova in virtù dell’art. 6quinquies
-A.1) della Convenzione di Parigi al momento del deposito della domanda.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 5. | Rivendicazione di priorità |  |
+|---|---|---|
+|  | ◻ | Il depositante rivendica la seguente priorità: |
+| 5.1 | Paese (ufficio) del primo deposito[^12]: |  |
+| 5.2 | Data del primo deposito: |  |
+| 5.3 | Numero del primo deposito (se disponibile): |  |
+| 5.4 | La copia certificata conforme della domanda di cui si rivendica la priorità[^13] |  |
+| 5.4.1 | ◻ | è allegata. |
+| 5.4.2 | ◻ | verrà inoltrata entro 3 mesi a decorrere dalla data di deposito della presente domanda. |
+| 5.5 | La traduzione della copia certificata conforme |  |
+| 5.5.1 | ◻ | è allegata. |
+| 5.5.2 | ◻ | verrà inoltrata entro 3 mesi a decorrere dalla data di deposito della presente domanda. |
+| 5.6 | ◻ | Barrare questa casella se la priorità viene rivendicata sulla base di più depositi: in tal caso, redigerne l’elenco su di un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei numeri 5.1, 5.2, 5.3, 5.4 e 5.5 e i rispettivi prodotti o servizi. |
+| 6. | Registrazione(i) nel Paese (ufficio) d’origine**[^14]** |  |
+|  | ◻ | Il certificato o i certificati di registrazione nel Paese (ufficio) d’origine sono allegati. |
 
 (Modulo n. 1, pag. 5)
-7.
 
-Protezione risultante dalla presentazione a un’esposizione
- Barrare questa casella se il depositante desidera beneficiare di una
-protezione risultante dalla presentazione a un’esposizione di prodotti o
-servizi. In tal caso, fornire precisazioni su un foglio supplementare.
-
-8.
-
-Rappresentazione del marchio
-(8 cm  8 cm)16
-
-8.1
-
- Il depositante desidera che l’ufficio registri e pubblichi il marchio nei
-caratteri standard usati da quest’ultimo17.
-
-8.2
-
- Si rivendica il colore quale elemento distintivo del marchio.
-
-8.2.1
-
-Indicazione dei colori rivendicati18:
-
-8.2.2
-
-Parti principali del marchio che hanno tali colori:
-
-16
-17
-
-18
-
-La dimensione del campo previsto per la rappresentazione del marchio è indicativa. Gli
-uffici possono autorizzare rappresentazioni in formati più grandi.
-Il depositante non può formulare questa richiesta per marchi che si compongono del tutto
-o in parte di elementi figurativi. Qualora, secondo il parere dell’ufficio, i marchi in questione contengono effettivamente tali elementi, l’ufficio non terrà conto del desiderio del
-depositante e registrerà e pubblicherà il marchio così come figura nel riquadro.
-L’indicazione del colore può essere costituita dal nome o dal codice del colore o dei
-colori rivendicati.
-
-41
-
-0.232.112.11
-
-Proprietà industriale
+| 7. | Protezione risultante dalla presentazione a un’esposizione |  |
+|---|---|---|
+|  | ◻ | Barrare questa casella se il depositante desidera beneficiare di una protezione risultante dalla presentazione a un’esposizione di prodotti o servizi. In tal caso, fornire precisazioni su un foglio supplementare. |
+| 8. | Rappresentazione del marchio |  |
+|  | (8 cm × 8 cm)[^15] |  |
+| 8.1 | ◻ | Il depositante desidera che l’ufficio registri e pubblichi il marchio nei caratteri standard usati da quest’ultimo[^16]. |
+| 8.2 | ◻ | Si rivendica il colore quale elemento distintivo del marchio. |
+| 8.2.1 | Indicazione dei colori rivendicati[^17]: |  |
+| 8.2.2 | Parti principali del marchio che hanno tali colori: |  |
 
 (Modulo n. 1, pag. 6)
-9.
 
-Tipo di marchio
-
-9.1
-
-Si tratta di un
-
-9.1.1
-
- marchio tridimensionale
- si allegano ……19 immagini differenti del marchio.
-
-9.1.2
-
- marchio ologramma.
- si allegano ……20 immagini differenti del marchio.
-
-9.1.3
-
- marchio di movimento21
- descrizione che spiega il movimento:
-_________________________________
- si allegano immagini supplementari che descrivono il movimento.
-
-9.1.4
-
- marchio di colore
- indicazione dei colori rivendicati22:
-_________________________________
- indicazione del modo in cui il colore o i colori sono applicati ai
-prodotti o utilizzati in relazione ai servizi:
-_________________________________
-
-9.1.5
-
- marchio di posizione
- indicazione della posizione in relazione al prodotto:
-_________________________________
- indicazione degli elementi per i quali non si rivendica la protezione:
-_________________________________
-
-19
-
-20
-
-21
-
-22
-
-42
-
-Se più immagini differenti del marchio non figurano nel riquadro previsto alla rubrica 8
-ma sono allegate al presente modulo, barrare questa casella e indicare il numero di immagini.
-Se più immagini differenti del marchio non figurano nel riquadro previsto alla rubrica 8
-ma sono allegate al presente modulo, barrare questa casella e indicare il numero di immagini.
-Per quanto riguarda questo tipo di marchio, l’ufficio di una Parte contraente ha la possibilità di richiedere un’immagine o una serie di immagini fisse o in movimento che descrivono il movimento.
-L’indicazione del colore può essere costituita dal nome o dal codice del colore o dei
-colori rivendicati.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 9. | Tipo di marchio |  |  |
+|---|---|---|---|
+| 9.1 | Si tratta di un |  |  |
+| 9.1.1 | ◻ | marchio tridimensionale |  |
+|  |  | ◻ | si allegano ……[^18] immagini differenti del marchio. |
+| 9.1.2 | ◻ | marchio ologramma. |  |
+|  |  | ◻ | si allegano ……[^19] immagini differenti del marchio. |
+| 9.1.3 | ◻ | marchio di movimento[^20] |  |
+|  |  | ◻ | descrizione che spiega il movimento: _________________________________ |
+|  |  | ◻ | si allegano immagini supplementari che descrivono il movimento. |
+| 9.1.4 | ◻ | marchio di colore |  |
+|  |  | ◻ | indicazione dei colori rivendicati[^21]: _________________________________ |
+|  |  | ◻ | indicazione del modo in cui il colore o i colori sono applicati ai prodotti o utilizzati in relazione ai servizi: _________________________________ |
+| 9.1.5 | ◻ | marchio di posizione |  |
+|  |  | ◻ | indicazione della posizione in relazione al prodotto: _________________________________ |
+|  |  | ◻ | indicazione degli elementi per i quali non si rivendica la protezione: _________________________________ |
 
 (Modulo n. 1, pag. 7)
-9.1.6
 
- marchio sonoro23
- è fornita la notazione musicale su un pentagramma.
- descrizione del suono che costituisce il marchio:
-_________________________________
- indicazione secondo cui si allega una registrazione del suono.
-
-9.1.7
-
- marchio diverso da un marchio sonoro consistente in un segno non
-visibile 24.
-
-9.2
-
-si allegano ……25 riproduzioni del marchio in bianco e nero.
-
-9.3
-
-si allegano ……26 riproduzioni del marchio a colori.
-
-10.
-
-Traslitterazione del marchio
-Il marchio o una parte del marchio sono traslitterati come segue:
-
-11.
-
-Traduzione del marchio
-Il marchio o una parte del marchio sono tradotti come segue:
-
-23
-
-24
-
-25
-26
-
-La rappresentazione del marchio deve consistere, a scelta dell’ufficio, in una notazione
-musicale su un pentagramma, in una descrizione del suono che costituisce il marchio, in
-una registrazione analogica o numerica del suono o in una combinazione di questi elementi.
-Se il marchio è un segno non visibile diverso da un marchio sonoro, l’ufficio di una Parte
-contraente può richiedere l’indicazione del tipo di marchio, una o più rappresentazioni del
-marchio e relative precisazioni secondo quanto previsto dalle disposizioni della legislazione della Parte contraente.
-Indicare il numero delle riproduzioni in bianco e nero o a colori.
-Indicare il numero delle riproduzioni in bianco e nero o a colori.
-
-43
-
-0.232.112.11
-
-Proprietà industriale
+| 9.1.6 | ◻ | marchio sonoro[^22] |  |
+|---|---|---|---|
+|  |  | ◻ | è fornita la notazione musicale su un pentagramma. |
+|  |  | ◻ | descrizione del suono che costituisce il marchio: _________________________________ |
+|  |  | ◻ | indicazione secondo cui si allega una registrazione del suono. |
+| 9.1.7 | ◻ | marchio diverso da un marchio sonoro consistente in un segno non visibile [^23]. |  |
+| 9.2 | si allegano ……[^24] riproduzioni del marchio in bianco e nero. |  |  |
+| 9.3 | si allegano ……[^25] riproduzioni del marchio a colori. |  |  |
+| 10. | Traslitterazione del marchio |  |  |
+|  | Il marchio o una parte del marchio sono traslitterati come segue: |  |  |
+| 11. | Traduzione del marchio |  |  |
+|  | Il marchio o una parte del marchio sono tradotti come segue: |  |  |
 
 (Modulo n. 1, pag. 8)
-12.
 
-Prodotti o servizi
-Nome dei prodotti o dei servizi27:
- Barrare questa casella se lo spazio previsto sopra non è sufficiente; in
-tal caso, indicare il nome dei prodotti o dei servizi su un foglio supplementare.
+| 12. | Prodotti o servizi |  |
+|---|---|---|
+|  | Nome dei prodotti o dei servizi[^26]: |  |
+|  | ◻ | Barrare questa casella se lo spazio previsto sopra non è sufficiente; in tal caso, indicare il nome dei prodotti o dei servizi su un foglio supplementare. |
+| 13. | Dichiarazione sull’intenzione di usare il marchio o sull’uso effettivo del marchio; prova dell’uso effettivo |  |
+| 13.1 | ◻ | Barrare questa casella se si allega una dichiarazione. |
+| 13.2 | ◻ | Barrare questa casella se si allega una prova dell’uso effettivo. |
+| 14. | Condizioni riguardanti le lingue |  |
+|  | ◻ | Barrare questa casella se si acclude un allegato riguardante l’adempimento dei requisiti concernenti le lingue in vigore nell’ufficio[^27]. |
+| 15. | Firma o sigillo |  |
+| 15.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 15.2 | Barrare la relativa casella a seconda che sia apposta la firma o sia utilizzato il sigillo da parte o a nome del |  |
+| 15.2.1 | ◻ | depositante. |
+| 15.2.2 | ◻ | rappresentante. |
+| 15.3 | Data della firma o dell’apposizione del sigillo: |  |
+| 15.4 | Firma o sigillo: |  |
 
-13.
-
-Dichiarazione sull’intenzione di usare il marchio o sull’uso effettivo del
-marchio; prova dell’uso effettivo
-
-13.1
-
- Barrare questa casella se si allega una dichiarazione.
-
-13.2
-
- Barrare questa casella se si allega una prova dell’uso effettivo.
-
-14.
-
-Condizioni riguardanti le lingue
- Barrare questa casella se si acclude un allegato riguardante l’adempimento dei requisiti concernenti le lingue in vigore nell’ufficio28.
-
-15.
-
-Firma o sigillo
-
-15.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-15.2
-
-Barrare la relativa casella a seconda che sia apposta la firma o sia utilizzato
-il sigillo da parte o a nome del
-
-15.2.1
-
- depositante.
-
-15.2.2
-
- rappresentante.
-
-15.3
-
-Data della firma o dell’apposizione del sigillo:
-
-15.4
-
-Firma o sigillo:
-
-27
-
-28
-
-44
-
-Se i prodotti o i servizi appartengono a più classi della classificazione di Nizza, essi
-devono essere raggruppati secondo le classi di detta classificazione. Dev’essere indicato il
-numero di ogni classe e i prodotti o servizi appartenenti alla stessa classe devono essere
-raggruppati secondo l’indicazione del numero di tale classe. Ogni gruppo di prodotti o
-servizi dev’essere presentato secondo l’ordine delle classi della classificazione di Nizza.
-Se tutti i prodotti o servizi appartengono a una sola classe della classificazione di Nizza,
-dev’essere indicato il numero di tale classe.
-Non utilizzare questa casella se l’ufficio ammette una sola lingua.
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
 (Modulo n. 1, pag. 9)
 
-16.
-
-Tassa(e)
-
-16.1
-
-Valuta e importo(i) della(e) tassa(e) pagata(e) con riferimento alla presente
-domanda:
-
-16.2
-
-Modo di pagamento:
-
-17.
-
-Fogli supplementari e allegati
- Barrare questa casella se si accludono fogli supplementari o allegati e
-indicare il numero totale dei fogli e degli allegati:
-
-45
-
-0.232.112.11
-
-Proprietà industriale
+| 16. | Tassa(e) |  |
+|---|---|---|
+| 16.1 | Valuta e importo(i) della(e) tassa(e) pagata(e) con riferimento alla presente domanda: |  |
+| 16.2 | Modo di pagamento: |  |
+| 17. | Fogli supplementari e allegati |  |
+|  | ◻ | Barrare questa casella se si accludono fogli supplementari o allegati e indicare il numero totale dei fogli e degli allegati: |
 
 Modello del modulo internazionale n. 2
 
-Procura
+# Procura
+
 per le procedure davanti all’ufficio:
+
 Spazio riservato all’ufficio
 
-Numero di riferimento della persona che nomina il rappresentante29:
-_______________________________________
+Numero di riferimento della persona che nomina il rappresentante[^28]:
 
-1.
+| 1. | Nomina del rappresentante |  |
+|---|---|---|
+|  | Il sottoscritto nomina la persona designata nella rubrica 3 quale suo rappresentante. |  |
+| 2. | Nome della persona che nomina il rappresentante**[^29]** |  |
+| 3. | Rappresentante |  |
+| [tab]3.1 | Nome: |  |
+| [tab]3.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
 
-Nomina del rappresentante
-Il sottoscritto nomina la persona designata nella rubrica 3 quale suo rappresentante.
-
-2.
-
-Nome della persona che nomina il rappresentante30
-
-3.
-
-Rappresentante
-
-3.1
-
-Nome:
-
-3.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-
-29
-30
-
-46
-
-Si può indicare in questo spazio il numero di riferimento attribuito alla presente procura
-dalla persona che nomina il rappresentante.
-Se la persona che nomina il rappresentante è il depositante (o uno dei depositanti), il
-nome che si deve indicare è quello del depositante come figura nella o nelle domande a
-cui si riferisce la presente procura. Se tale persona è il titolare (o uno dei titolari), il nome
-da indicare è quello del titolare, come figura nel registro dei marchi. Se tale persona è una
-persona interessata ma non è né un depositante né un titolare, si deve indicare il nome
-completo di tale persona o il nome che questa persona usa d’abitudine.
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
 (Modulo n. 2, pag. 2)
 
-4.
-
-Domanda(e) o registrazione(i) considerate
-Questa procura si riferisce:
-
-4.1
-
- a tutte le domande e registrazioni esistenti o future della persona che ha
-nominato il rappresentante, fatte salve le eccezioni eventuali menzionate su un foglio supplementare.
-
-4.2
-
- alle domande o alle registrazioni seguenti:
-
-4.2.1
-
-alle domande riguardanti i seguenti marchi31:
-
-4.2.2
-
-alle domande con i seguenti numeri,32 come pure a tutte le registrazioni che
-ne risultano:
-
-4.2.3
-
-alle registrazioni con i seguenti numeri:
-
-4.2.4
-
- Se lo spazio previsto nei punti 4.2.1, 4.2.2 o 4.2.3 non è sufficiente,
-barrare questa casella e fornire le indicazioni su di un foglio supplementare.
-
-5.
-
-Portata della procura
-
-5.1
-
- Barrare questa casella se il diritto del rappresentante ad agire in quanto
-tale si estende a tutti gli atti della procedura, ivi compresi i seguenti
-atti, se la persona che nomina il rappresentante è un depositante o un
-titolare:
-
-5.1.1
-
- ritiro della(e) domanda(e)
-
-5.1.2
-
- rinuncia alla(e) registrazione(i)
-
-5.2
-
- Barrare questa casella, se il diritto del rappresentante ad agire in quanto
-tale non si estende a tutti gli atti della procedura e indicare qui o su un
-foglio supplementare gli atti ai quali non si estendono i poteri del
-rappresentante:
-
-31
-32
-
-Compilare se la procura è depositata presso l’ufficio unitamente alle domande.
-Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
-sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
-ii) fornendo una copia della domanda, o
-iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in
-cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
-domanda e da un numero di identificazione attribuito alla domanda dal depositante o
-dal suo rappresentante.
-
-47
-
-0.232.112.11
-
-Proprietà industriale
+| 4. | Domanda(e) o registrazione(i) considerate |  |
+|---|---|---|
+|  | Questa procura si riferisce: |  |
+| 4.1 | ◻ | a tutte le domande e registrazioni esistenti o future della persona che ha nominato il rappresentante, fatte salve le eccezioni eventuali menzionate su un foglio supplementare. |
+| 4.2 | ◻ | alle domande o alle registrazioni seguenti: |
+| [tab]4.2.1 | [tab]alle domande riguardanti i seguenti marchi[^30]: |  |
+| 4.2.2 | alle domande con i seguenti numeri,[^31] come pure a tutte le registrazioni che ne risultano: |  |
+| 4.2.3 | alle registrazioni con i seguenti numeri: |  |
+| 4.2.4 | ◻ | Se lo spazio previsto nei punti 4.2.1, 4.2.2 o 4.2.3 non è sufficiente, barrare questa casella e fornire le indicazioni su di un foglio supplementare. |
+| 5. | Portata della procura |  |
+| 5.1 | ◻ | Barrare questa casella se il diritto del rappresentante ad agire in quanto tale si estende a tutti gli atti della procedura, ivi compresi i seguenti atti, se la persona che nomina il rappresentante è un depositante o un titolare: |
+| 5.1.1 | ◻ | ritiro della(e) domanda(e) |
+| 5.1.2 | ◻ | rinuncia alla(e) registrazione(i) |
+| 5.2 | ◻ | Barrare questa casella, se il diritto del rappresentante ad agire in quanto tale non si estende a tutti gli atti della procedura e indicare qui o su un foglio supplementare gli atti ai quali non si estendono i poteri del rappresentante: |
 
 (Modulo n. 2, pag. 3)
-6.
 
-Firma o sigillo
-
-6.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-6.2
-
-Data della firma o dell’apposizione del sigillo:
-
-6.3
-
-Firma o sigillo:
-
-7.
-
-Fogli supplementari e allegati
- Barrare questa casella se vengono acclusi fogli supplementari o allegati
-e indicare il numero totale dei fogli e degli allegati:
-
-48
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 6. | Firma o sigillo |  |
+|---|---|---|
+| 6.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 6.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 6.3 | Firma o sigillo: |  |
+| 7. | Fogli supplementari e allegati |  |
+|  | ◻ | Barrare questa casella se vengono acclusi fogli supplementari o allegati e indicare il numero totale dei fogli e degli allegati: |
 
 Modello del modulo internazionale n. 3
 
-Richiesta d’iscrizione di cambiamento di nomi o d’indirizzi
+# Richiesta d’iscrizione di cambiamento di nomi o d’indirizzi
+
 relativa a registrazioni o domande di registrazione di marchi
+
 presentata all’ufficio di _____________
+
 Spazio riservato all’ufficio
 
-Numero di riferimento del titolare o del depositante*: ___________________
-Numero di riferimento del rappresentante*: ___________________________
+Numero di riferimento del titolare o del depositante[^32]*:
 
-1.
+Numero di riferimento del rappresentante<sup>*</sup>:
 
-Richiesta d’iscrizione
-Con la presente si richiede l’iscrizione dei cambiamenti indicati qui di
-seguito
-
-2.
-
-Registrazione(i) o domanda(e) considerate
-La presente richiesta si riferisce alle seguenti registrazioni o domande:
-
-2.1
-
-Numero delle registrazioni:
-
-2.2
-
-Numero delle domande33:
-
-2.3
-
- Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare
-questa casella e fornire le indicazioni su un foglio supplementare.
-
-*
-
-Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
-il numero di riferimento attribuito dal mandatario alla presente richiesta.
-Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
-sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
-ii) fornendo una copia della domanda, o
-iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto
-la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
-
-33
-
-49
-
-0.232.112.11
-
-Proprietà industriale
+| 1. | Richiesta d’iscrizione |  |
+|---|---|---|
+|  | Con la presente si richiede l’iscrizione dei cambiamenti indicati qui di seguito |  |
+| 2. | Registrazione(i) o domanda(e) considerate |  |
+|  | La presente richiesta si riferisce alle seguenti registrazioni o domande: |  |
+| 2.1 | Numero delle registrazioni: |  |
+| 2.2 | Numero delle domande[^33]: |  |
+| 2.3 | ◻ | Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare questa casella e fornire le indicazioni su un foglio supplementare. |
 
 (Modulo n. 3, pag. 2)
-3.
 
-Titolare(i) o depositante(i)
+| 3. | Titolare(i) o depositante(i) |  |
+|---|---|---|
+| 3.1 | Se il titolare o il depositante è una persona fisica,[^34] |  |
+| [tab] | a) il cognome o il nome principale: |  |
+| [tab] | b) il nome(i) o il nome(i) secondario(i): |  |
+| 3.2 | Se il titolare o il depositante è una persona giuridica, la loro denominazione ufficiale completa: |  |
+| 3.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 3.4 | ◻ | Barrare questa casella se vi sono più titolari o depositanti; in tal caso redigerne l’elenco su un foglio supplementare e fornire, per ciascuno di essi, le indicazioni richieste nei punti 3.1 o 3.2 e 3.3. |
+| 4. | Rappresentante |  |
+| 4.1 | Nome: |  |
+| 4.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 4.3 | Numero d’ordine della procura[^35]: |  |
+| 5. | Domicilio eletto |  |
+| 6. | Indicazione del o dei cambiamenti |  |
+| 6.1 | Elementi da modificare: |  |
+|  | Elementi modificati[^36]: |  |
 
-3.1
-
-Se il titolare o il depositante è una persona fisica,34
-a) il cognome o il nome principale:
-b) il nome(i) o il nome(i) secondario(i):
-
-3.2
-
-Se il titolare o il depositante è una persona giuridica, la loro denominazione
-ufficiale completa:
-
-3.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-3.4
-
- Barrare questa casella se vi sono più titolari o depositanti; in tal caso
-redigerne l’elenco su un foglio supplementare e fornire, per ciascuno di
-essi, le indicazioni richieste nei punti 3.1 o 3.2 e 3.3.
-
-4.
-
-Rappresentante
-
-4.1
-
-Nome:
-
-4.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-4.3
-
-Numero d’ordine della procura35:
-
-5.
-
-Domicilio eletto
-
-6.
-
-Indicazione del o dei cambiamenti
-
-6.1
-
-Elementi da modificare:
-Elementi modificati36:
-
-34
-
-35
-36
-
-50
-
-I nomi da indicare nelle lett. a) e b) sono quelli che erano indicati nelle domande alle
-quali si riferisce la presente richiesta o che sono iscritti per quanto riguarda le
-registrazioni alle quali si riferisce la presente richiesta.
-Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se il
-titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
-Indicare i nomi o gl’indirizzi modificati.
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
 Modulo n. 3, pag. 3)
 
-6.2
-
- Barrare questa casella se lo spazio soprastante previsto non è sufficiente; in tal caso, indicare su un foglio supplementare gli elementi da
-modificare o modificati.
-
-7.
-
-Firma o sigillo
-
-7.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-7.2
-
-Barrare la casella appropriata a seconda che sia apposta la firma o sia
-utilizzato il sigillo, da parte o a nome del
-
-7.2.1
-
- titolare o depositante.
-
-7.2.2
-
- rappresentante.
-
-7.3
-
-Data della firma o dell’apposizione del sigillo:
-
-7.4
-
-Firma o sigillo:
-
-8.
-
-Tassa
-
-8.1
-
-Valuta e ammontare della tassa pagata in relazione alla presente richiesta
-d’iscrizione di cambiamenti:
-
-8.2
-
-Modo di pagamento:
-
-9.
-
-Fogli supplementari e allegati
- Barrare questa casella se sono acclusi fogli supplementari o allegati;
-indicare il numero totale dei fogli e degli allegati:
-
-51
-
-0.232.112.11
-
-Proprietà industriale
+| 6.2 | ◻ | Barrare questa casella se lo spazio soprastante previsto non è sufficiente; in tal caso, indicare su un foglio supplementare gli elementi da modificare o modificati. |
+|---|---|---|
+| 7. | Firma o sigillo |  |
+| 7.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 7.2 | Barrare la casella appropriata a seconda che sia apposta la firma o sia utilizzato il sigillo, da parte o a nome del |  |
+| 7.2.1 | ◻ | titolare o depositante. |
+| 7.2.2 | ◻ | rappresentante. |
+| 7.3 | Data della firma o dell’apposizione del sigillo: |  |
+| 7.4 | Firma o sigillo: |  |
+| 8. | Tassa |  |
+| 8.1 | Valuta e ammontare della tassa pagata in relazione alla presente richiesta d’iscrizione di cambiamenti: |  |
+| 8.2 | Modo di pagamento: |  |
+| 9. | Fogli supplementari e allegati |  |
+|  | ◻ | Barrare questa casella se sono acclusi fogli supplementari o allegati; indicare il numero totale dei fogli e degli allegati: |
 
 Modello del modulo internazionale n. 4
 
-Richiesta d’iscrizione di cambiamento di titolare
+# Richiesta d’iscrizione di cambiamento di titolare
+
 relativa a registrazioni di marchi o domande di registrazione di marchi
+
 presentata all’ufficio di _____________
+
 Spazio riservato all’ufficio
 
-Numero di riferimento del titolare o del depositante*: _____________________
-Numero di riferimento del rappresentante*: _____________________________
+Numero di riferimento del titolare o del depositante[^37]*:
 
-1.
+Numero di riferimento del rappresentante<sup>*</sup>:
 
-Richiesta d’iscrizione
-Con la presente si richiede l’iscrizione del cambiamento di titolare indicato
-qui di seguito.
-
-2.
-
-Registrazione(i) o domanda(e) considerate
-La presente richiesta si riferisce alle seguenti registrazioni o domande:
-
-2.1
-
-Numero delle registrazioni:
-
-2.2
-
-Numero delle domande37:
-
-2.3
-
- Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare
-questa casella e fornire le indicazioni su un foglio supplementare.
-
-3.
-
-Prodotti o servizi interessati dal cambiamento
-
-3.1
-
- Barrare questa casella se il cambiamento interessa tutti i prodotti o
-servizi elencati nelle domande o registrazioni menzionate nella rubrica
-2.
-
-*
-37
-
-52
-
-Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
-il numero di riferimento attribuito dal mandatario alla presente richiesta.
-Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
-sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
-ii) fornendo una copia della domanda, o
-iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto
-la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 1. | Richiesta d’iscrizione |  |
+|---|---|---|
+|  | Con la presente si richiede l’iscrizione del cambiamento di titolare indicato qui di seguito. |  |
+| 2. | Registrazione(i) o domanda(e) considerate |  |
+|  | La presente richiesta si riferisce alle seguenti registrazioni o domande: |  |
+| 2.1 | Numero delle registrazioni: |  |
+| 2.2 | Numero delle domande[^38]: |  |
+| 2.3 | ◻ | Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare questa casella e fornire le indicazioni su un foglio supplementare. |
+| 3. | Prodotti o servizi interessati dal cambiamento |  |
+| 3.1 | ◻ | Barrare questa casella se il cambiamento interessa tutti i prodotti o servizi elencati nelle domande o registrazioni menzionate nella rubrica 2. |
 
 Modulo n. 4, pag. 2)
-3.2
 
- Barrare questa casella se la rubrica 2 menziona una sola domanda o
-una sola registrazione e se solo alcuni dei prodotti o dei servizi elencati
-in questa domanda o in questa registrazione sono interessati dal
-cambiamento e indicare i prodotti o i servizi che devono apparire nella
-domanda o nella registrazione del nuovo titolare (in tal caso i prodotti o
-i servizi non menzionati rimarranno nella domanda o nella
-registrazione del depositante o del titolare):
-
-3.3
-
- Barrare questa casella se la rubrica 2 menziona più domande o
-registrazioni e se, per almeno una di queste domande o registrazioni, il
-cambiamento non riguarda la totalità dei prodotti o dei servizi elencati.
-In tal caso, indicare su un foglio supplementare, separatamente per
-ogni domanda o registrazione, se il cambiamento riguarda la totalità
-dei prodotti o dei servizi o solamente qualcuno di essi. Per le domande
-o le registrazioni nelle quali sono interessati dal cambiamento
-solamente alcuni prodotti o servizi, procedere come per il punto 3.2.
-
-4.
-
-Base del cambiamento di titolare
-
-4.1
-
- Il cambiamento di titolare risulta da un contratto.
-Si allega uno dei seguenti documenti:
-
-4.1.1
-
- una copia del contratto certificato conforme all’originale.
-
-4.1.2
-
- un estratto del contratto certificato conforme all’originale.
-
-4.1.3
-
- un certificato di cessione.
-
-4.1.4
-
- un documento di cessione.
-
-4.2
-
- Il cambiamento di titolare è il risultato di una fusione.
-Si allega una copia certificata conforme all’originale del seguente documento, quale prova della fusione:
-
-4.2.1
-
- un estratto del registro di commercio.
-
-4.2.2
-
- altro documento rilasciato dall’autorità competente.
-
-4.3
-
- Il cambiamento di titolare non risulta né da un contratto né da una
-fusione.
-
-4.3.1
-
- Si allega una copia, certificata conforme all’originale di un documento
-che apporta la prova del cambiamento.
-
-53
-
-0.232.112.11
-
-Proprietà industriale
+| 3.2 | ◻ | Barrare questa casella se la rubrica 2 menziona una sola domanda o una sola registrazione e se solo alcuni dei prodotti o dei servizi elencati in questa domanda o in questa registrazione sono interessati dal cambiamento e indicare i prodotti o i servizi che devono apparire nella domanda o nella registrazione del nuovo titolare (in tal caso i prodotti o i servizi non menzionati rimarranno nella domanda o nella registrazione del depositante o del titolare): |
+|---|---|---|
+| 3.3 | ◻ | Barrare questa casella se la rubrica 2 menziona più domande o registrazioni e se, per almeno una di queste domande o registrazioni, il cambiamento non riguarda la totalità dei prodotti o dei servizi elencati. In tal caso, indicare su un foglio supplementare, separatamente per ogni domanda o registrazione, se il cambiamento riguarda la totalità dei prodotti o dei servizi o solamente qualcuno di essi. Per le domande o le registrazioni nelle quali sono interessati dal cambiamento solamente alcuni prodotti o servizi, procedere come per il punto 3.2. |
+| 4. | Base del cambiamento di titolare |  |
+| 4.1 | ◻ | Il cambiamento di titolare risulta da un contratto. |
+|  | Si allega uno dei seguenti documenti: |  |
+| 4.1.1 | ◻ | una copia del contratto certificato conforme all’originale. |
+| 4.1.2 | ◻ | un estratto del contratto certificato conforme all’originale. |
+| 4.1.3 | ◻ | un certificato di cessione. |
+| 4.1.4 | ◻ | un documento di cessione. |
+| 4.2 | ◻ | Il cambiamento di titolare è il risultato di una fusione. |
+|  | Si allega una copia certificata conforme all’originale del seguente documento, quale prova della fusione: |  |
+| 4.2.1 | ◻ | un estratto del registro di commercio. |
+| 4.2.2 | ◻ | altro documento rilasciato dall’autorità competente. |
+| 4.3 | ◻ | Il cambiamento di titolare non risulta né da un contratto né da una fusione. |
+| 4.3.1 | ◻ | Si allega una copia, certificata conforme all’originale di un documento che apporta la prova del cambiamento. |
 
 (Modulo n. 4, pag. 3)
-5.
 
-Titolare(i) o depositante(i)
-
-5.1
-
-Se il titolare o il depositante è una persona fisica,38
-a) il cognome o nome principale:
-b) il nome(i) o nome(i) secondario(i):
-
-5.2
-
-Se il titolare o il depositante è una persona giuridica, la denominazione
-ufficiale completa:
-
-5.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-5.4
-
- Barrare questa casella se il cambiamento interessa più titolari o depositanti; in tal caso, redigerne l’elenco su un foglio supplementare e
-fornire per ognuno di essi, le indicazioni richieste nei punti 5.1 o 5.2
-e 5.3.
-
-5.5
-
- Barrare questa casella se il titolare o il depositante, o uno dei titolari o
-uno dei depositanti ha cambiato il nome o l’indirizzo senza domandare
-l’iscrizione di tale cambiamento, e allegare un documento che dimostri
-che la persona che ha trasferito la titolarità e il titolare o il depositante
-sono la stessa persona.
-
-6.
-
-Rappresentante del titolare o del depositante
-
-6.1
-
-Nome:
-
-6.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-6.3
-
-38
-
-39
-
-54
-
-Numero d’ordine della procura39:
-
-I nomi da indicare nelle lett. a) e b) sono quelli che figurano nelle domande alle quali si
-riferisce la presente richiesta o che sono iscritti per quanto riguarda le registrazioni alle
-quali si riferisce la presente richiesta.
-Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se il
-titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 5. | Titolare(i) o depositante(i) |  |
+|---|---|---|
+| 5.1 | Se il titolare o il depositante è una persona fisica,[^39] |  |
+| [tab] | a) il cognome o nome principale: |  |
+| [tab] | b) il nome(i) o nome(i) secondario(i): |  |
+| 5.2 | Se il titolare o il depositante è una persona giuridica, la denominazione ufficiale completa: |  |
+| 5.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 5.4 | ◻ | Barrare questa casella se il cambiamento interessa più titolari o depositanti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ognuno di essi, le indicazioni richieste nei punti 5.1 o 5.2 e 5.3. |
+| 5.5 | ◻ | Barrare questa casella se il titolare o il depositante, o uno dei titolari o uno dei depositanti ha cambiato il nome o l’indirizzo senza domandare l’iscrizione di tale cambiamento, e allegare un documento che dimostri che la persona che ha trasferito la titolarità e il titolare o il depositante sono la stessa persona. |
+| 6. | Rappresentante del titolare o del depositante |  |
+| 6.1 | Nome: |  |
+| 6.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 6.3 | Numero d’ordine della procura[^40]: |  |
 
 (Modulo n. 4, pag. 4)
-7.
 
-Domicilio eletto del titolare o del depositante
-
-8.
-
-Nuovo(i) proprietario(i)
-
-8.1
-
-Se il nuovo proprietario è una persona fisica,40
-a) il cognome o il nome principale:
-b) il nome(i) o il nome(i) secondario(i)40:
-
-8.2
-
-Se il nuovo proprietario è una persona giuridica, la denominazione ufficiale
-completa:
-
-8.3
-
-Indirizzo (compressi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-8.4
-
-Stato del quale è cittadino il nuovo proprietario:
-Stato del domicilio:
-Stato dello stabilimento41:
-
-8.5
-
-Se il nuovo proprietario è una persona giuridica indicare
-– la forma giuridica di tale persona giuridica:
-– lo Stato e, se del caso, l’unità territoriale di questo Stato, la cui legislazione è servita di base per la costituzione di detta persona giuridica:
-
-8.6
-
- Barrare questa casella se vi sono più nuovi proprietari; in tal caso,
-redigerne l’elenco su un foglio supplementare, e fornire per ciascuno di
-essi le indicazioni richieste nei punti 8.1 o 8.2, 8.3, 8.4 e 8.542.
-
-9.
-
-Rappresentante del nuovo proprietario
-
-9.1
-
- Il nuovo proprietario non è rappresentato.
-
-9.2
-
- Il nuovo proprietario è rappresentato.
-
-9.2.1
-
-Identità del rappresentante
-
-40
-41
-42
-
-I nomi da indicare nelle lett. a) e b) sono sia i nomi completi del nuovo proprietario che i
-nomi usati abitualmente da quest’ultimo.
-Per «stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
-Se l’elenco che figura sul foglio supplementare indica più nuovi proprietari con indirizzi
-differenti ma senza rappresentante, l’indirizzo da usare per la corrispondenza dev’essere
-sottolineato sul foglio supplementare.
-
-55
-
-0.232.112.11
-
-Proprietà industriale
+| 7. | Domicilio eletto del titolare o del depositante |  |
+|---|---|---|
+| 8. | Nuovo(i) proprietario(i) |  |
+| 8.1 | Se il nuovo proprietario è una persona fisica,[^41] |  |
+| [tab] | a) il cognome o il nome principale: |  |
+| [tab] | b) il nome(i) o il nome(i) secondario(i)<sup>40</sup>: |  |
+| 8.2 | Se il nuovo proprietario è una persona giuridica, la denominazione ufficiale completa: |  |
+| 8.3 | Indirizzo (compressi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 8.4 | Stato del quale è cittadino il nuovo proprietario: |  |
+|  | Stato del domicilio: |  |
+|  | Stato dello stabilimento[^42]: |  |
+| 8.5 | Se il nuovo proprietario è una persona giuridica indicare |  |
+|  | – la forma giuridica di tale persona giuridica: |  |
+|  | – lo Stato e, se del caso, l’unità territoriale di questo Stato, la cui legislazione è servita di base per la costituzione di detta persona giuridica: |  |
+| 8.6 | ◻ | Barrare questa casella se vi sono più nuovi proprietari; in tal caso, redigerne l’elenco su un foglio supplementare, e fornire per ciascuno di essi le indicazioni richieste nei punti 8.1 o 8.2, 8.3, 8.4 e 8.5[^43]. |
+| 9. | Rappresentante del nuovo proprietario |  |
+| 9.1 | ◻ | Il nuovo proprietario non è rappresentato. |
+| 9.2 | ◻ | Il nuovo proprietario è rappresentato. |
+| 9.2.1 | Identità del rappresentante |  |
 
 (Modulo n. 4, pag. 5)
-9.2.1.1
 
-Nome:
+| 9.2.1.1 | Nome: |  |
+|---|---|---|
+| 9.2.1.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 9.2.2 | ◻ | La procura è già stata trasmessa all’ufficio <br>numero d’ordine [^44] |
+| 9.2.3 | ◻ | La procura è allegata. |
+| 9.2.4 | ◻ | La procura verrà trasmessa ad una data ulteriore. |
+| 9.2.5 | ◻ | La procura non è necessaria. |
+| 10. | Domicilio eletto del nuovo proprietario**[^45]** |  |
+| 11. | Firma o sigillo |  |
+| 11.1 | Nome della persona fisica che firma o di cui è utilizzato il sigillo: |  |
+| 11.2 | Barrare la casella appropriata a seconda che la firma è apposta o il sigillo è utilizzato da parte e per conto del: |  |
+| 11.2.1 | ◻ | titolare o depositante. |
+| 11.2.2 | ◻ | nuovo proprietario. |
+| 11.2.3 | ◻ | rappresentante. |
+| 11.3 | Data della firma o dell’apposizione del sigillo: |  |
+| 11.4 | Firma o sigillo: |  |
 
-9.2.1.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-9.2.2
-
- La procura è già stata trasmessa all’ufficio
-numero d’ordine _______ 43
-
-9.2.3
-
- La procura è allegata.
-
-9.2.4
-
- La procura verrà trasmessa ad una data ulteriore.
-
-9.2.5
-
- La procura non è necessaria.
-
-10.
-
-Domicilio eletto del nuovo proprietario44
-
-11.
-
-Firma o sigillo
-
-11.1
-
-Nome della persona fisica che firma o di cui è utilizzato il sigillo:
-
-11.2
-
-Barrare la casella appropriata a seconda che la firma è apposta o il sigillo è
-utilizzato da parte e per conto del:
-
-11.2.1
-
- titolare o depositante.
-
-11.2.2
-
- nuovo proprietario.
-
-11.2.3
-
- rappresentante.
-
-11.3
-
-Data della firma o dell’apposizione del sigillo:
-
-11.4
-
-Firma o sigillo:
-
-43
-44
-
-56
-
-Non indicare nulla se non è stato o non è ancora stato attribuito un numero d’ordine alla
-procura o se il nuovo proprietario o il rappresentante non ne sono ancora a conoscenza.
-Il domicilio eletto dev’essere indicato nello spazio riservato a questo scopo sotto il titolo
-della rubrica 10 se il nuovo proprietario o, se vi sono più nuovi proprietari, la totalità dei
-nuovi proprietari non ha né domicilio né stabilimento industriale o commerciale effettivo
-e serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio menzionato nella prima pagina della presente richiesta, a meno che un rappresentante non sia indicato nella
-rubrica 9.
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
 (Modulo n. 4, pag. 6)
 
-12.
-
-Tassa
-
-12.1
-
-Valuta e ammontare della tassa pagata in relazione alla presente richiesta di
-cambiamento del titolare:
-
-12.2
-
-Modo di pagamento:
-
-13.
-
-Fogli supplementari e allegati
- Barrare questa casella se sono acclusi fogli supplementari o allegati e
-indicare il numero totale dei fogli e degli allegati:
-
-57
-
-0.232.112.11
-
-Proprietà industriale
+| 12. | Tassa |  |
+|---|---|---|
+| [tab]12.1 | Valuta e ammontare della tassa pagata in relazione alla presente richiesta di cambiamento del titolare: |  |
+| [tab]12.2 | [tab]Modo di pagamento: |  |
+| 13. | Fogli supplementari e allegati |  |
+|  | ◻ | Barrare questa casella se sono acclusi fogli supplementari o allegati e indicare il numero totale dei fogli e degli allegati: |
 
 Modello del modulo internazionale n. 5
 
-Certificato di cessione
+# Certificato di cessione
+
 relativo a registrazioni di marchi o a domande di registrazione di marchi
+
 presentato all’ufficio di
+
 Spazio riservato all’ufficio
 
-1.
+| 1. | Certificazione |  |
+|---|---|---|
+|  | I sottoscritti cedenti e cessionari certificano che la titolarità delle registrazioni o delle domande indicate qui di seguito è stata ceduta per contratto. |  |
+| 2. | Registrazione(i) e/o domanda(e) considerate |  |
+|  | Il presente certificato si riferisce alla cessione delle seguenti registrazioni o domande: |  |
+| 2.1 | Numero delle registrazioni: |  |
+| 2.2 | Numero delle domande[^46]: |  |
+| 2.3 | ◻ | Barrare questa casella se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente e fornire le indicazioni su un foglio supplementare. |
+| 3. | Prodotti o servizi interessati dalla cessione |  |
+| 3.1 | ◻ | Barrare questa casella se lo spazio previsto nel punto 2.1 o 2.2 non è Barrare questa casella se la cessione interessa tutti i prodotti o servizi elencati nelle domande o registrazioni menzionate nella rubrica 2. |
+| 3.2 | ◻ | Barrare questa casella se la rubrica 2 menziona una sola domanda o registrazione e se solamente alcuni dei prodotti o dei servizi elencati in questa domanda o in questa registrazione sono interessati dalla cessione e indicare i prodotti o i servizi interessati dalla cessione: |
 
-Certificazione
-I sottoscritti cedenti e cessionari certificano che la titolarità delle
-registrazioni o delle domande indicate qui di seguito è stata ceduta per
-contratto.
-
-2.
-
-Registrazione(i) e/o domanda(e) considerate
-Il presente certificato si riferisce alla cessione delle seguenti registrazioni o
-domande:
-
-2.1
-
-Numero delle registrazioni:
-
-2.2
-
-Numero delle domande45:
-
-2.3
-
- Barrare questa casella se lo spazio previsto nel punto 2.1 o 2.2 non è
-sufficiente e fornire le indicazioni su un foglio supplementare.
-
-3.
-
-Prodotti o servizi interessati dalla cessione
-
-3.1
-
- Barrare questa casella se lo spazio previsto nel punto 2.1 o 2.2 non è
-Barrare questa casella se la cessione interessa tutti i prodotti o servizi
-elencati nelle domande o registrazioni menzionate nella rubrica 2.
-
-3.2
-
- Barrare questa casella se la rubrica 2 menziona una sola domanda o
-registrazione e se solamente alcuni dei prodotti o dei servizi elencati in
-questa domanda o in questa registrazione sono interessati dalla
-cessione e indicare i prodotti o i servizi interessati dalla cessione:
-
-45
-
-58
-
-Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne
-sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
-ii) fornendo una copia della domanda, o
-iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto
-la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
-
-Diritto dei marchi. Tratt. di Singapore
-
-0.232.112.11
 (Modulo n. 5, pag. 2)
 
-3.3
-
- Barrare questa casella se la rubrica 2 menziona più domande o
-registrazioni e se, per almeno una di queste domande o registrazioni, la
-cessione non ha interessato la totalità dei prodotti o dei servizi elencati.
-In tal caso, indicare su di un foglio supplementare, separatamente per
-ogni domanda o registrazione, se la cessione ha interessato la totalità
-dei prodotti o servizi oppure, unicamente qualcuno di essi. Per le
-domande o registrazioni nelle quali solamente alcuni prodotti o servizi
-sono stati interessati dalla cessione, procedere come per il punto 3.2.
-
-4.
-
-Cedente(i)
-
-4.1
-
-Se il cedente è una persona fisica,
-a) il relativo cognome o nome principale46:
-b) il nome(i) o il nome(i) secondario(i)46:
-
-4.2
-
-Se il cedente è una persona giuridica, la denominazione ufficiale completa
-di tale persona:
-
-4.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-4.4
-
- Barrare questa casella in caso di più cedenti; in tal caso, redigerne
-l’elenco su un foglio supplementare e fornire per ciascuno di essi, le
-indicazioni richieste nei punti 4.1 o 4.2 e 4.3.
-
-5.
-
-Cessionario
-
-5.1
-
-Se il cessionario è una persona fisica,47
-a) il relativo cognome o nome principale:
-b) il nome(i) o il nome(i) secondario(i):
-
-5.2
-
-Se il cessionario è una persona giuridica, la denominazione ufficiale
-completa:
-
-46
-
-Il nomi da indicare nelle lett. a) e b) sono quelli che erano indicati nelle domande alle
-quali si riferisce il presente certificato o che sono iscritti per quanto riguarda le
-registrazioni alle quali si riferisce detto certificato.
-I nomi da indicare nelle lett. a) e b) devono essere i nomi completi del cessionario o i
-nomi usati d’abitudine da quest’ultimo.
-
-47
-
-59
-
-0.232.112.11
-
-Proprietà industriale
+| 3.3 | ◻ | Barrare questa casella se la rubrica 2 menziona più domande o registrazioni e se, per almeno una di queste domande o registrazioni, la cessione non ha interessato la totalità dei prodotti o dei servizi elencati. In tal caso, indicare su di un foglio supplementare, separatamente per ogni domanda o registrazione, se la cessione ha interessato la totalità dei prodotti o servizi oppure, unicamente qualcuno di essi. Per le domande o registrazioni nelle quali solamente alcuni prodotti o servizi sono stati interessati dalla cessione, procedere come per il punto 3.2. |
+|---|---|---|
+| 4. | Cedente(i) |  |
+| 4.1 | Se il cedente è una persona fisica, |  |
+| [tab] | a) il relativo cognome o nome principale[^47]: |  |
+| [tab] | b) il nome(i) o il nome(i) secondario(i)<sup>46</sup>: |  |
+| 4.2 | Se il cedente è una persona giuridica, la denominazione ufficiale completa di tale persona: |  |
+| 4.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 4.4 | ◻ | Barrare questa casella in caso di più cedenti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi, le indicazioni richieste nei punti 4.1 o 4.2 e 4.3. |
+| 5. | Cessionario |  |
+| 5.1 | Se il cessionario è una persona fisica,[^48] |  |
+| [tab] | a) il relativo cognome o nome principale: |  |
+| [tab] | b) il nome(i) o il nome(i) secondario(i): |  |
+| 5.2 | Se il cessionario è una persona giuridica, la denominazione ufficiale completa: |  |
 
 (Modulo n. 5, pag. 3)
-5.3
 
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-5.4
-
- Barrare questa casella se vi sono più cedenti; in tal caso, redigerne
-l’elenco su un foglio supplementare e fornire per ciascuno di essi le
-indicazioni richieste nei punti 5.1 o 5.2 e 5.3.
-
-6.
-
-Firme o sigilli
-
-6.1
-
-Firma(e) o sigillo(i) del o dei cedenti
-
-6.1.1
-
-Nome della o delle persone fisiche che firmano o delle quali vengono usati
-i sigilli:
-
-6.1.2
-
-Data della firma o dell’apposizione del o dei sigilli:
-
-6.1.3
-
-Firma(e) o sigillo(i)
-
-6.2
-
-Firma(e) o sigillo(i) del o dei cessionari
-
-6.2.1
-
-Nome della o delle persone fisiche che firmano o di cui sono usati i sigilli:
-
-6.2.2
-
-Data della firma o dell’apposizione del o dei sigilli):
-
-6.2.3
-
-Firma(e) o sigillo(i):
-
-7.
-
-Fogli supplementari e allegati
- Barrare questa casella se si accludono fogli supplementari o allegati e
-indicare il numero totale dei fogli e degli allegati:
-
-60
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 5.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|---|---|---|
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 5.4 | ◻ | Barrare questa casella se vi sono più cedenti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 5.1 o 5.2 e 5.3. |
+| 6. | Firme o sigilli |  |
+| 6.1 | Firma(e) o sigillo(i) del o dei cedenti |  |
+| 6.1.1 | Nome della o delle persone fisiche che firmano o delle quali vengono usati i sigilli: |  |
+| 6.1.2 | Data della firma o dell’apposizione del o dei sigilli: |  |
+| 6.1.3 | Firma(e) o sigillo(i) |  |
+| 6.2 | Firma(e) o sigillo(i) del o dei cessionari |  |
+| 6.2.1 | Nome della o delle persone fisiche che firmano o di cui sono usati i sigilli: |  |
+| 6.2.2 | Data della firma o dell’apposizione del o dei sigilli): |  |
+| 6.2.3 | Firma(e) o sigillo(i): |  |
+| 7. | Fogli supplementari e allegati |  |
+|  | ◻ | Barrare questa casella se si accludono fogli supplementari o allegati e indicare il numero totale dei fogli e degli allegati: |
 
 Modello del modulo internazionale n. 6
 
-Documento di cessione
+# Documento di cessione
+
 relativo a registrazioni di marchi o a domande di registrazione di marchi
+
 presentato all’ufficio di
+
 Spazio riservato all’ufficio
 
-1.
-
-Dichiarazione di cessione
-Il cedente(i) sottoscritto(i) cede (cedono) al (ai) cessionario(i) la titolarità
-delle registrazioni o delle domande indicate qui di seguito.
-
-2.
-
-Registrazione(i) o domanda(e) considerate
-Il presente documento si riferisce alla cessione delle seguenti registrazioni
-o domande:
-
-2.1
-
-Numero delle registrazioni:
-
-2.2
-
-Numero delle domande48:
-
-2.3
-
-Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare questa
-casella e fornire le indicazioni su un foglio supplementare.
-
-3.
-
-Prodotti o servizi interessati dalla cessione
-
-3.1
-
- Barrare questa casella se la cessione interessa tutti i prodotti o servizi
-elencati nelle domande o registrazioni menzionate nella rubrica 2.
-
-3.2
-
- Barrare questa casella se la rubrica 2 menziona una sola domanda o
-registrazione e se la cessione riguarda solamente alcuni dei prodotti o
-dei servizi elencati in questa domanda o in questa registrazione e
-indicare i prodotti o i servizi che sono interessati dalla cessione:
-
-48
-
-Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne
-sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
-ii) fornendo una copia della domanda, o
-iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del cedente o del suo rappresentante, l’ufficio ha ricevuto la
-domanda e da un numero di identificazione attribuito alla domanda dal cedente o dal
-suo rappresentante.
-
-61
-
-0.232.112.11
-
-Proprietà industriale
+| 1. | Dichiarazione di cessione |  |
+|---|---|---|
+|  | Il cedente(i) sottoscritto(i) cede (cedono) al (ai) cessionario(i) la titolarità delle registrazioni o delle domande indicate qui di seguito. |  |
+| 2. | Registrazione(i) o domanda(e) considerate |  |
+|  | Il presente documento si riferisce alla cessione delle seguenti registrazioni o domande: |  |
+| 2.1 | Numero delle registrazioni: |  |
+| 2.2 | Numero delle domande[^49]: |  |
+| 2.3 | Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare questa casella e fornire le indicazioni su un foglio supplementare. |  |
+| 3. | Prodotti o servizi interessati dalla cessione |  |
+| 3.1 | ◻ | Barrare questa casella se la cessione interessa tutti i prodotti o servizi elencati nelle domande o registrazioni menzionate nella rubrica 2. |
+| 3.2 | ◻ | Barrare questa casella se la rubrica 2 menziona una sola domanda o registrazione e se la cessione riguarda solamente alcuni dei prodotti o dei servizi elencati in questa domanda o in questa registrazione e indicare i prodotti o i servizi che sono interessati dalla cessione: |
 
 (Modulo n. 6, pag. 2)
-3.3
 
- Barrare questa casella se nella rubrica 2 sono menzionate più domande
-o registrazioni e se, per almeno una di queste domande o registrazioni,
-la cessione non riguarda la totalità dei prodotti o dei servizi elencati. In
-tal caso, indicare su un foglio supplementare, per ogni domanda o
-registrazione separatamente, se la cessione interessa la totalità dei
-prodotti o servizi, oppure unicamente qualcuno di essi. Per le domande
-o registrazioni nelle quali solamente alcuni prodotti o servizi sono
-interessati dalla cessione, procedere come per il punto 3.2.
-
-4.
-
-Cedente(i)
-
-4.1
-
-Se il cedente è una persona fisica,49
-a) il cognome o nome principale:
-b) il nome(i) o il nome(i) secondario(i):
-
-4.2
-
-Se il cedente è una persona giuridica, la denominazione ufficiale completa:
-
-4.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-4.4
-
- Barrare questa casella in caso di più cedenti; in tal caso, redigerne
-l’elenco su un foglio supplementare e fornire per ciascuno di essi, le
-indicazioni richieste nei punti 4.1 o 4.2 e 4.3.
-
-5.
-
-Cessionario
-
-5.1
-
-Se il cessionario è una persona fisica,50
-a) il cognome o nome principale:
-b) il nome(i) o il nome(i) secondario(i):
-
-5.2
-
-Se il cessionario è una persona giuridica, la denominazione ufficiale
-completa:
-
-49
-
-I nomi da indicare nelle lett. a) e b) sono quelli che figurano nelle domande alle quali si
-riferisce il presente documento o che sono iscritti nelle registrazioni alle quali si riferisce
-il presente documento.
-I nomi da indicare nelle lett. a) e b) sono i nomi completi del cessionario o i nomi usati
-d’abitudine da quest’ultimo.
-
-50
-
-62
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 3.3 | ◻ | Barrare questa casella se nella rubrica 2 sono menzionate più domande o registrazioni e se, per almeno una di queste domande o registrazioni, la cessione non riguarda la totalità dei prodotti o dei servizi elencati. In tal caso, indicare su un foglio supplementare, per ogni domanda o registrazione separatamente, se la cessione interessa la totalità dei prodotti o servizi, oppure unicamente qualcuno di essi. Per le domande o registrazioni nelle quali solamente alcuni prodotti o servizi sono interessati dalla cessione, procedere come per il punto 3.2. |
+|---|---|---|
+| 4. | Cedente(i) |  |
+| 4.1 | Se il cedente è una persona fisica,[^50] |  |
+| [tab] | a) il cognome o nome principale: |  |
+| [tab] | b) il nome(i) o il nome(i) secondario(i): |  |
+| 4.2 | Se il cedente è una persona giuridica, la denominazione ufficiale completa: |  |
+| 4.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 4.4 | ◻ | Barrare questa casella in caso di più cedenti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi, le indicazioni richieste nei punti 4.1 o 4.2 e 4.3. |
+| 5. | Cessionario |  |
+| 5.1 | Se il cessionario è una persona fisica,[^51] |  |
+| [tab] | a) il cognome o nome principale: |  |
+| [tab] | b) il nome(i) o il nome(i) secondario(i): |  |
+| 5.2 | Se il cessionario è una persona giuridica, la denominazione ufficiale completa: |  |
 
 (Modulo n. 6, pag. 3)
-5.3
 
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-5.4
-
- Barrare questa casella in caso di pluralità di cessionari; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 5.1 o 5.2 e 5.3.
-
-6.
-
-Indicazioni ulteriori (si veda qui di seguito l’allegato del presente
-modulo)
-(La comunicazione di una o l’altra di queste indicazioni è facoltativa ai fini
-dell’iscrizione del cambiamento di titolare)
- Barrare questa casella se si utilizza l’allegato.
-
-7.
-
-Firme o sigilli
-
-7.1
-
-Firma(e) o sigillo(i) del o dei cedenti
-
-7.1.1
-
-Nome della o delle persone fisiche che firmano o delle quali vengono usati
-i sigilli:
-
-7.1.2
-
-Data della firma o dell’apposizione del o dei sigilli:
-
-7.1.3
-
-Firma(e) o sigillo(i):
-
-7.2
-
-Firma(e) o sigillo(i) del o dei cessionari
-
-7.2.1
-
-Nome della o delle persone fisiche che firmano o delle quali vengono usati
-i sigilli:
-
-7.2.2
-
-Data della firma o dell’apposizione del o dei sigilli:
-
-7.2.3
-
-Firma(e) o sigillo(i):
-
-8.
-
-Fogli supplementari e allegati
- Barrare questa casella se si allegano fogli supplementari o allegati e
-indicare il numero totale dei fogli e degli allegati:
- Barrare questa casella se si acclude un allegato e indicare il numero
-delle pagine dell’allegato e il numero degli eventuali fogli supplementari che accompagnano l’allegato:
-
-63
-
-0.232.112.11
-
-Proprietà industriale
+| 5.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|---|---|---|
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 5.4 | ◻ | Barrare questa casella in caso di pluralità di cessionari; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 5.1 o 5.2 e 5.3. |
+| 6. | Indicazioni ulteriori (si veda qui di seguito l’allegato del presente modulo) |  |
+|  | (La comunicazione di una o l’altra di queste indicazioni è facoltativa ai fini dell’iscrizione del cambiamento di titolare) |  |
+|  | ◻ | Barrare questa casella se si utilizza l’allegato. |
+| 7. | Firme o sigilli |  |
+| 7.1 | Firma(e) o sigillo(i) del o dei cedenti |  |
+| 7.1.1 | Nome della o delle persone fisiche che firmano o delle quali vengono usati i sigilli: |  |
+| 7.1.2 | Data della firma o dell’apposizione del o dei sigilli: |  |
+| 7.1.3 | Firma(e) o sigillo(i): |  |
+| [tab]7.2 | [tab]Firma(e) o sigillo(i) del o dei cessionari |  |
+| 7.2.1 | Nome della o delle persone fisiche che firmano o delle quali vengono usati i sigilli: |  |
+| 7.2.2 | Data della firma o dell’apposizione del o dei sigilli: |  |
+| 7.2.3 | Firma(e) o sigillo(i): |  |
+| 8. | Fogli supplementari e allegati |  |
+|  | ◻ | Barrare questa casella se si allegano fogli supplementari o allegati e indicare il numero totale dei fogli e degli allegati: |
+|  | ◻ | Barrare questa casella se si acclude un allegato e indicare il numero delle pagine dell’allegato e il numero degli eventuali fogli supplementari che accompagnano l’allegato: |
 
 Allegato del modulo n. 6
 
-Indicazioni ulteriori relative al documento di cessione (rubrica 6)
-A. Cessione dell’avviamento o dell’impresa
-a)
+# Indicazioni ulteriori relative al documento di cessione (rubrica 6)
 
- Barrare questa casella se la cessione è effettuata con l’impresa o con il
-relativo avviamento per tutti i prodotti o servizi elencati nella domanda o
-nella registrazione menzionata nella rubrica 2 del documento di cessione.
+## A. Cessione dell’avviamento o dell’impresa
 
-b)
+| a) | ◻ | Barrare questa casella se la cessione è effettuata con l’impresa o con il relativo avviamento per tutti i prodotti o servizi elencati nella domanda o nella registrazione menzionata nella rubrica 2 del documento di cessione. |
+|---|---|---|
+| b) | ◻ | Barrare questa casella, se la rubrica 2 del documento di cessione menziona una sola domanda o una sola registrazione, e se la cessione è effettuata con l’impresa o con il relativo avviamento solamente per alcuni dei prodotti o servizi elencati in tale domanda o registrazione e indicare i prodotti o i servizi per i quali la cessione comprende l’impresa e l’avviamento relativo. |
+| c) | ◻ | Barrare questa casella se la rubrica 2 del documento di cessione menziona più domande o registrazioni e se, per almeno una di queste, la cessione è effettuata con l’impresa o con il relativo avviamento per una parte dei prodotti o servizi elencati. In tal caso, indicare su di un foglio supplementare, separatamente per ogni domanda o registrazione, se la cessione è effettuata con l’impresa o il relativo avviamento per la totalità dei prodotti o servizi o solamente per alcuni di questi. Trattandosi di domande o registrazioni per le quali la cessione è effettuata con l’impresa o con il relativo avviamento solamente per alcuni dei prodotti o servizi, procedere come per il punto b). |
 
- Barrare questa casella, se la rubrica 2 del documento di cessione menziona
-una sola domanda o una sola registrazione, e se la cessione è effettuata con
-l’impresa o con il relativo avviamento solamente per alcuni dei prodotti o
-servizi elencati in tale domanda o registrazione e indicare i prodotti o i
-servizi per i quali la cessione comprende l’impresa e l’avviamento relativo.
+## B. Cessione di diritti risultanti dall’uso
 
-c)
-
- Barrare questa casella se la rubrica 2 del documento di cessione menziona
-più domande o registrazioni e se, per almeno una di queste, la cessione è
-effettuata con l’impresa o con il relativo avviamento per una parte dei
-prodotti o servizi elencati. In tal caso, indicare su di un foglio supplementare, separatamente per ogni domanda o registrazione, se la cessione è effettuata con l’impresa o il relativo avviamento per la totalità dei prodotti o
-servizi o solamente per alcuni di questi. Trattandosi di domande o registrazioni per le quali la cessione è effettuata con l’impresa o con il relativo
-avviamento solamente per alcuni dei prodotti o servizi, procedere come per
-il punto b).
-
-B. Cessione di diritti risultanti dall’uso
 I diritti risultanti dall’uso del marchio vengono ceduti
-a)
 
- per tutte le registrazioni e per tutte le domande
+| a) | ◻ | per tutte le registrazioni e per tutte le domande |
+|---|---|---|
+| b) | ◻ | solo per le seguenti registrazioni o domande: |
 
-b)
+## C. Cessione del diritto ad iniziare un’azione giudiziaria
 
- solo per le seguenti registrazioni o domande:
+| ◻ | Il cessionario ha il diritto di procedere in giudizio per ogni violazione commessa precedentemente. |
+|---|---|
 
-C. Cessione del diritto ad iniziare un’azione giudiziaria
- Il cessionario ha il diritto di procedere in giudizio per ogni violazione commessa precedentemente.
+## D. Contropartita
 
-D. Contropartita
-a)
-
- La cessione è effettuata contro somma di denaro ricevuta.
-
-b)
-
- La cessione è effettuata a mezzo di una somma di denaro e di ogni altra
-valida contropartita.
-
-c)
-
- Il cedente conferma di aver ricevuto la contropartita sopra citata.
-
-64
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| a) | ◻ | La cessione è effettuata contro somma di denaro ricevuta. |
+|---|---|---|
+| b) | ◻ | La cessione è effettuata a mezzo di una somma di denaro e di ogni altra valida contropartita. |
+| c) | ◻ | Il cedente conferma di aver ricevuto la contropartita sopra citata. |
 
 (Allegato del modulo n. 6, pag. 2)
 
-E. Data effettiva della cessione
-a)
+## E. Data effettiva della cessione
 
- La cessione è valida alla data della firma del presente documento di cessione.
-
-b)
-
- La cessione è valida a decorrere dalla data seguente:
-
-65
-
-0.232.112.11
-
-Proprietà industriale
+| a) | ◻ | La cessione è valida alla data della firma del presente documento di cessione. |
+|---|---|---|
+| b) | ◻ | La cessione è valida a decorrere dalla data seguente: |
 
 Modello del modulo internazionale n. 7
 
-Richiesta di correzione di errori
+# Richiesta di correzione di errori
+
 in registrazioni di marchi o in domande di registrazione di marchi
+
 presentato all’ufficio di _____________
+
 Spazio riservato all’ufficio
 
-Numero di riferimento del titolare o del depositante*: ___________________
-Numero di riferimento del rappresentante*: ___________________________
+Numero di riferimento del titolare o del depositante[^52]*:
 
-1.
+Numero di riferimento del rappresentante<sup>*</sup>:
 
-Richiesta di correzione
-Con la presente richiesta si domanda di procedere alle correzioni indicate
-qui di seguito.
-
-2.
-
-Registrazione(i) o domanda(e) considerate
-La presente richiesta si riferisce alle seguenti registrazioni o domande:
-
-2.1
-
-Numeri delle registrazioni:
-
-2.2
-
-Numeri delle domande51:
-
-2.3
-
- Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare
-questa casella e fornire le indicazioni su un foglio supplementare.
-
-*
-
-Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
-il numero di riferimento attribuito dal mandatario alla presente richiesta.
-Se una domanda non ha ancora un numero o se il depositante o il suo rappresentante non
-ne sono a conoscenza, è possibile designare la domanda nel modo seguente:
-i)
-con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o
-ii) fornendo una copia della domanda, o
-iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto
-la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
-
-51
-
-66
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 1. | Richiesta di correzione |  |
+|---|---|---|
+|  | Con la presente richiesta si domanda di procedere alle correzioni indicate qui di seguito. |  |
+| 2. | Registrazione(i) o domanda(e) considerate |  |
+|  | La presente richiesta si riferisce alle seguenti registrazioni o domande: |  |
+| 2.1 | Numeri delle registrazioni: |  |
+| 2.2 | Numeri delle domande[^53]: |  |
+| 2.3 | ◻ | Se lo spazio previsto nel punto 2.1 o 2.2 non è sufficiente, barrare questa casella e fornire le indicazioni su un foglio supplementare. |
 
 (Modulo n. 7, pag. 2)
-3.
 
-Titolare(i) o depositante(i)
-
-3.1
-
-Se il titolare o il depositante è una persona fisica,52
-a) il cognome o nome principale:
-b) il nome(i) o nome(i) secondario(i):
-
-3.2
-
-Se il titolare o il depositante sono persone giuridiche, la loro denominazione ufficiale completa:
-
-3.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-3.4
-
- Barrare questa casella in caso di più titolari o depositanti; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3.
-
-4.
-
-Rappresentante
-
-4.1
-
-Nome:
-
-4.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono:
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-4.3
-
-Numero d’ordine della procura53:
-
-5.
-
-Domicilio eletto
-
-6.
-
-Indicazione degli errori e delle correzioni
-
-6.1
-
-Elementi da correggere:
-Elementi corretti:
-
-6.2
-
-52
-53
-
- Barrare questa casella se lo spazio soprastante previsto non è sufficiente; in tal caso indicare gli elementi da correggere e quelli corretti su un
-foglio supplementare.
-
-I nomi da indicare nelle lett. a) e b) sono quelli che figurano nelle domande o sono iscritti
-nelle registrazioni, alle quali si riferisce la presente richiesta.
-Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se
-tale numero non è ancora noto al titolare o al depositante o al suo rappresentante.
-
-67
-
-0.232.112.11
-
-Proprietà industriale
+| 3. | Titolare(i) o depositante(i) |  |
+|---|---|---|
+| 3.1 | Se il titolare o il depositante è una persona fisica,[^54] |  |
+| [tab] | a) il cognome o nome principale: |  |
+| [tab] | b) il nome(i) o nome(i) secondario(i): |  |
+| 3.2 | Se il titolare o il depositante sono persone giuridiche, la loro denominazione ufficiale completa: |  |
+| 3.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 3.4 | ◻ | Barrare questa casella in caso di più titolari o depositanti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3. |
+| 4. | Rappresentante |  |
+| 4.1 | Nome: |  |
+| 4.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono: <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 4.3 | Numero d’ordine della procura[^55]: |  |
+| 5. | Domicilio eletto |  |
+| 6. | Indicazione degli errori e delle correzioni |  |
+| 6.1 | Elementi da correggere: |  |
+|  | Elementi corretti: |  |
+| 6.2 | ◻ | Barrare questa casella se lo spazio soprastante previsto non è sufficiente; in tal caso indicare gli elementi da correggere e quelli corretti su un foglio supplementare. |
 
 (Modulo n. 7, pag. 3)
-7.
 
-Firma o sigillo
-
-7.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-7.2
-
-Barrare la casella appropriata a seconda che la firma sia apposta, o il sigillo
-sia usato dal o a nome del:
-
-7.2.1
-
- titolare o depositante.
-
-7.2.2
-
- rappresentante.
-
-7.3
-
-Data della firma o dell’apposizione del sigillo:
-
-7.4
-
-Firma o sigillo:
-
-8.
-
-Tassa
-
-8.1
-
-Valuta e ammontare della tassa pagata con riferimento alla presente
-richiesta di correzione:
-
-8.2
-
-Modo di pagamento:
-
-9.
-
-Fogli supplementari e allegati
- Barrare questa casella se sono acclusi fogli supplementari o allegati e
-indicare il numero totale di tali fogli e allegati:
-
-68
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 7. | Firma o sigillo |  |
+|---|---|---|
+| 7.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 7.2 | Barrare la casella appropriata a seconda che la firma sia apposta, o il sigillo sia usato dal o a nome del: |  |
+| 7.2.1 | ◻ | titolare o depositante. |
+| 7.2.2 | ◻ | rappresentante. |
+| 7.3 | Data della firma o dell’apposizione del sigillo: |  |
+| 7.4 | Firma o sigillo: |  |
+| 8. | Tassa |  |
+| 8.1 | Valuta e ammontare della tassa pagata con riferimento alla presente richiesta di correzione: |  |
+| 8.2 | Modo di pagamento: |  |
+| 9. | Fogli supplementari e allegati |  |
+|  | ◻ | Barrare questa casella se sono acclusi fogli supplementari o allegati e indicare il numero totale di tali fogli e allegati: |
 
 Modello del modulo internazionale n. 8
 
-Richiesta di rinnovo di una registrazione
+# Richiesta di rinnovo di una registrazione
+
 presentato all’ufficio di
+
 Spazio riservato all’ufficio
 
-Numero di riferimento del titolare*:
-Numero di riferimento del rappresentante*:
+Numero di riferimento del titolare[^56]*:
 
-1.
+Numero di riferimento del rappresentante<sup>*</sup>:
 
-Domanda di rinnovo
-La presente richiesta di rinnovo si riferisce alla registrazione indicata qui di
-seguito.
-
-2.
-
-Registrazione considerata
-
-2.1
-
-Numero della registrazione:
-
-2.2
-
-Data di deposito della domanda che ha dato luogo alla registrazione:
-Data della registrazione:
-
-3.
-
-Titolare(i)
-
-3.1
-
-Si il titolare è una persona fisica,54
-a) il cognome o nome principale di tale persona:
-b) il nome(i) o nome(i) secondario(i):
-
-3.2
-
-Se il titolare è una persona giuridica, la denominazione ufficiale completa:
-
-3.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-
-*
-54
-
-Indicare eventualmente il numero di riferimento attribuito dal titolare o il numero di
-riferimento attribuito dal rappresentante alla presente richiesta di rinnovo.
-I nomi da indicare nelle lett. a) e b) sono quelli iscritti per quanto riguarda la registrazione
-alla quale si riferisce la presente richiesta.
-
-69
-
-0.232.112.11
-
-Proprietà industriale
+| 1. | Domanda di rinnovo |  |
+|---|---|---|
+|  | La presente richiesta di rinnovo si riferisce alla registrazione indicata qui di seguito. |  |
+| 2. | Registrazione considerata |  |
+| 2.1 | Numero della registrazione: |  |
+| 2.2 | Data di deposito della domanda che ha dato luogo alla registrazione: |  |
+|  | Data della registrazione: |  |
+| 3. | Titolare(i) |  |
+| 3.1 | Si il titolare è una persona fisica,[^57] |  |
+| [tab] | a) il cognome o nome principale di tale persona: |  |
+| [tab] | b) il nome(i) o nome(i) secondario(i): |  |
+| 3.2 | Se il titolare è una persona giuridica, la denominazione ufficiale completa: |  |
+| 3.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono<br>(prefisso compreso) | Numero(i) di telefax:<br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
 
 (Modulo n. 8, pag. 2)
-3.4
 
- Barrare questa casella se vi sono più titolari; in tal caso, redigerne
-l’elenco su un foglio supplementare e fornire per ciascuno di essi le
-indicazioni richieste nei punti 3.1 o 3.2 e 3.3.
-
-4.
-
-Rappresentante del titolare
-
-4.1
-
-Nome:
-
-4.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-4.3
-
-Numero d’ordine della procura55:
-
-5.
-
-Domicilio eletto del titolare
-
-6.
-
-Prodotti o servizi56
-
-6.1
-
- Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la
-registrazione.
-
-6.2
-
- Il rinnovo è richiesto unicamente per i seguenti prodotti o servizi ai
-quali si riferisce la registrazione57:
-
-6.3
-
- Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la
-registrazione, ad eccezione dei seguenti58:
-
-6.4
-
- Barrare questa casella se lo spazio previsto non è sufficiente e utilizzare un foglio supplementare.
-
-55
-56
-57
-
-58
-
-70
-
-Lasciare libera questa casella se alla procura non è ancora stato attribuito un numero
-d’ordine o se il titolare o il rappresentante non ne sono ancora a conoscenza.
-Barrare solo una caselle 6.1, 6.2 o 6.3.
-La lista dei prodotti o servizi per i quali viene richiesto il rinnovo dev’essere presentata
-nello stesso modo in cui figura nella registrazione (prodotti o servizi raggruppati secondo
-le classi della classificazione di Nizza, iniziando con l’indicazione del numero della classe
-corrispondente e presentati nell’ordine delle classi di tale classificazione, qualora appartengano a più di una classe).
-I prodotti o servizi per i quali non è richiesto il rinnovo devono essere raggruppati, se
-appartengono a più classi della classificazione di Nizza, secondo le classi di tale
-classificazione, iniziando con l’indicazione del numero della classe corrispondente e
-devono essere presentati secondo l’ordine delle classi di detta classificazione.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 3.4 | ◻ | Barrare questa casella se vi sono più titolari; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3. |
+|---|---|---|
+| 4. | Rappresentante del titolare |  |
+| 4.1 | Nome: |  |
+| 4.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono <br>(prefisso compreso) | Numero(i) di telefax: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 4.3 | Numero d’ordine della procura[^58]: |  |
+| 5. | Domicilio eletto del titolare |  |
+| 6. | Prodotti o servizi**[^59]** |  |
+| 6.1 | ◻ | Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la registrazione. |
+| 6.2 | ◻ | Il rinnovo è richiesto unicamente per i seguenti prodotti o servizi ai quali si riferisce la registrazione[^60]: |
+| 6.3 | ◻ | Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la registrazione, ad eccezione dei seguenti[^61]: |
+| 6.4 | ◻ | Barrare questa casella se lo spazio previsto non è sufficiente e utilizzare un foglio supplementare. |
 
 (Modulo n. 8, pag. 3)
-7.
 
-Persona, diversa dal titolare o dal rappresentante del titolare, la quale
-deposita la presente richiesta di rinnovo59
- Barrare questa casella se la presente richiesta di rinnovo viene depositata da una persona diversa dal titolare o dal rappresentante del titolare.
-
-7.1
-
-Se la persona è una persona fisica
-a) il cognome o nome principale di tale persona
-b) il nome(i) o nome(i) secondario(i)
-
-7.2
-
-Se la persona è una persona giuridica, la denominazione completa ufficiale
-
-7.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono
-(prefisso compreso)
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Indirizzo elettronico:
-8.
-
-Firma o sigillo
-
-8.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-8.2
-
-Barrare la casella appropriata a seconda che la firma sia apposta o che il
-sigillo sia usato dal o a nome del:
-
-8.2.1
-
- titolare.
-
-8.2.2
-
- rappresentante del titolare.
-
-8.2.3
-
- persona di cui al punto 7.
-
-8.3
-
-Data della firma o dell’apposizione del sigillo:
-
-8.4
-
-Firma o sigillo:
-
-59
-
-Una persona che non è il titolare o il rappresentante del titolare può depositare una richiesta di rinnovo solamente se la Parte contraente interessata vi acconsente Di conseguenza,
-il presente punto non può essere completato se la Parte contraente, il cui ufficio è l’ufficio
-indicato alla prima pagina della presente richiesta di rinnovo, non acconsente che una richiesta di rinnovo sia depositata da una persona diversa dal titolare o dal rappresentante
-del titolare.
-
-71
-
-0.232.112.11
-
-Proprietà industriale
+| 7. | Persona, diversa dal titolare o dal rappresentante del titolare, la quale deposita la presente richiesta di rinnovo**[^62]** |  |
+|---|---|---|
+|  | ◻ | Barrare questa casella se la presente richiesta di rinnovo viene depositata da una persona diversa dal titolare o dal rappresentante del titolare. |
+| 7.1 | Se la persona è una persona fisica |  |
+| [tab] | a) il cognome o nome principale di tale persona |  |
+| [tab] | b) il nome(i) o nome(i) secondario(i) |  |
+| 7.2 | Se la persona è una persona giuridica, la denominazione completa ufficiale |  |
+| 7.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono<br>(prefisso compreso) | Numero(i) di telefax:<br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 8. | Firma o sigillo |  |
+| 8.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 8.2 | Barrare la casella appropriata a seconda che la firma sia apposta o che il sigillo sia usato dal o a nome del: |  |
+| 8.2.1 | ◻ | titolare. |
+| 8.2.2 | ◻ | rappresentante del titolare. |
+| 8.2.3 | ◻ | persona di cui al punto 7. |
+| 8.3 | Data della firma o dell’apposizione del sigillo: |  |
+| 8.4 | Firma o sigillo: |  |
 
 (Modulo n. 8, pag. 4)
-9.
 
-Tassa
-
-9.1
-
-Valuta e ammontare della tassa pagata con riferimento alla presente richiesta di rinnovo:
-
-9.2
-
-Modo di pagamento:
-
-10.
-
-Fogli supplementari
- Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
-
-72
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 9. | Tassa |  |
+|---|---|---|
+| 9.1 | Valuta e ammontare della tassa pagata con riferimento alla presente richiesta di rinnovo: |  |
+| 9.2 | Modo di pagamento: |  |
+| 10. | Fogli supplementari |  |
+|  | ◻ | Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli: |
 
 Modello del modulo internazionale n. 9
 
-Richiesta d’iscrizione di una licenza
+# Richiesta d’iscrizione di una licenza
+
 relativa a uno o più marchi registrati o oggetto di una domanda di registrazione,
+
 presentata all’ufficio di _____________
+
 Spazio riservato all’ufficio
 
-Riferimento del titolare/depositante o del licenziatario*: _________________
-Riferimento del rappresentante del titolare/depositante: __________________
-Riferimento del rappresentante del licenziatario*: ______________________
+Riferimento del titolare/depositante o del licenziatario[^63]*:
 
-1.
+Riferimento del rappresentante del titolare/depositante:
 
-Richiesta
- La presente richiesta si riferisce all’iscrizione del fatto che il marchio o
-i marchi cui si riferiscono le registrazioni o le domande indicatevi sono
-oggetto di una licenza.
+Riferimento del rappresentante del licenziatario<sup>*</sup>:
 
-2.
-
-Registrazioni o domande considerate
-La presente richiesta si riferisce alle seguenti registrazioni o domande:
-
-2.1
-
-Numeri delle registrazioni o delle domande:
-
-2.2
-
- Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa
-casella e fornire le indicazioni su un foglio supplementare.
-
-3.
-
-Titolare(i)/depositante(i)
-
-3.1
-
-Se il titolare/depositante è una persona fisica,60
-a) il cognome o nome principale di tale persona:
-b) il nome(i) o il nome(i) secondario(i):
-
-*
-
-60
-
-Indicare eventualmente il riferimento attribuito dal titolare, dal depositante o dal licenziatario e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
-I nomi da indicare nelle lett. a) e b) sono quelli iscritti negli incarti dell’ufficio per quanto
-riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la presente richiesta.
-
-73
-
-0.232.112.11
-
-Proprietà industriale
+| 1. | Richiesta |  |
+|---|---|---|
+|  | ◻ | La presente richiesta si riferisce all’iscrizione del fatto che il marchio o i marchi cui si riferiscono le registrazioni o le domande indicatevi sono oggetto di una licenza. |
+| 2. | Registrazioni o domande considerate |  |
+|  | La presente richiesta si riferisce alle seguenti registrazioni o domande: |  |
+| 2.1 | Numeri delle registrazioni o delle domande: |  |
+| 2.2 | ◻ | Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa casella e fornire le indicazioni su un foglio supplementare. |
+| 3. | Titolare(i)/depositante(i) |  |
+| 3.1 | Se il titolare/depositante è una persona fisica,[^64] |  |
+|  | a) il cognome o nome principale di tale persona: |  |
+|  | b) il nome(i) o il nome(i) secondario(i): |  |
 
 (Modulo n. 9, pag. 2)
-3.2
 
-Se il titolare/depositante è una persona giuridica,
-a) la denominazione ufficiale completa:
-b) la forma giuridica di tale persona:
-c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione della persona giuridica:
-
-3.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-(prefisso compreso)
-
-Numero(i) di telefax*:
-(prefisso compreso)
-
-Indirizzo elettronico:
-3.4
-
- Barrare questa casella se vi sono più titolari; in tal caso, redigerne
-l’elenco su un foglio supplementare e fornire per ciascuno di essi le
-indicazioni richieste nei punti 3.1 o 3.2 e 3.3.
-
-4.
-
-Rappresentante del (dei) titolare(i)/depositante(i)
-
-4.1
-
-Nome:
-
-4.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-(prefisso compreso)
-
-Numero(i) di telefax*:
-(prefisso compreso)
-
-Indirizzo elettronico:
-4.3
-
-Se del caso, numero d’iscrizione presso l’ufficio:
-
-4.4
-
-Numero attribuito alla procura61:
-
-5.
-
-Domicilio eletto del (dei) titolare(i)/depositante(i)62
-
-*
-
-61
-62
-
-74
-
-Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo
-rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il
-prefisso nazionale (se del caso) e il prefisso regionale.
-Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il titolare o
-il depositante o il suo rappresentante non ne sono a conoscenza.
-In applicazione delle disposizioni dell’art. 4.2)b), un domicilio eletto dev’essere indicato
-nello spazio riservato a questo scopo sotto il titolo della rubrica 5 se il titolare o il depositante non ha, o non ha indicato, né domicilio né stabilimento industriale o commerciale
-effettivo e serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio menzionato
-alla prima pagina della presente richiesta, a meno che un rappresentante non sia indicato
-nella rubrica 4.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 3.2 | Se il titolare/depositante è una persona giuridica, |  |
+|---|---|---|
+|  | a) la denominazione ufficiale completa: |  |
+|  | b) la forma giuridica di tale persona: |  |
+|  | c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita di base per la costituzione della persona giuridica: |  |
+| 3.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono[^65]*: <br>(prefisso compreso) | Numero(i) di telefax<sup>*</sup>: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 3.4 | ◻ | Barrare questa casella se vi sono più titolari; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3. |
+| 4. | Rappresentante del (dei) titolare(i)/depositante(i) |  |
+| 4.1 | Nome: |  |
+| 4.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono<sup>*</sup>: <br>(prefisso compreso) | Numero(i) di telefax<sup>*</sup>: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 4.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
+| 4.4 | Numero attribuito alla procura[^66]: |  |
+| 5. | Domicilio eletto del (dei) titolare(i)/depositante(i)**[^67]** |  |
 
 (Modulo n. 9, pag. 3)
-6.
 
-Licenziatario
-
-6.1
-
-Se il licenziatario è una persona fisica,
-a) il cognome o nome principale di tale persona:
-b) il nome(i) o il nome(i) secondario(i) di tale persona:
-
-6.2
-
-Se il licenziatario è una persona giuridica,
-a) la denominazione ufficiale completa:
-b) la forma giuridica di tale persona:
-c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione della persona giuridica:
-
-6.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-(prefisso compreso)
-
-Numero(i) di telefax*:
-(prefisso compreso)
-
-Indirizzo elettronico:
-6.4
-
-Stato di cui è cittadino il licenziatario:
-
-6.5
-
-Stato in cui è domiciliato il licenziatario:
-
-6.6
-
-Stato in cui il licenziatario ha uno stabilimento industriale o commerciale
-effettivo e serio:
-
-6.7
-
- Barrare questa casella se vi sono più titolari di licenza; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 6.1 a 6.6.
-
-7.
-
-Rappresentante del licenziatario
-
-7.1
-
-Nome:
-
-7.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese)
-Numero(i) di telefono*:
-(prefisso compreso)
-
-Numero(i) di telefax*:
-(prefisso compreso)
-
-Indirizzo elettronico:
-
-*
-
-Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso
-nazionale (se del caso) e il prefisso regionale.
-
-75
-
-0.232.112.11
-
-Proprietà industriale
+| 6. | Licenziatario |  |
+|---|---|---|
+| 6.1 | Se il licenziatario è una persona fisica, |  |
+|  | a) il cognome o nome principale di tale persona: |  |
+|  | b) il nome(i) o il nome(i) secondario(i) di tale persona: |  |
+| 6.2 | Se il licenziatario è una persona giuridica, |  |
+|  | a) la denominazione ufficiale completa: |  |
+|  | b) la forma giuridica di tale persona: |  |
+|  | c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita di base per la costituzione della persona giuridica: |  |
+| 6.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono[^68]*: <br>(prefisso compreso) | Numero(i) di telefax<sup>*</sup>: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 6.4 | Stato di cui è cittadino il licenziatario: |  |
+| 6.5 | Stato in cui è domiciliato il licenziatario: |  |
+| 6.6 | Stato in cui il licenziatario ha uno stabilimento industriale o commerciale effettivo e serio: |  |
+| 6.7 | ◻ | Barrare questa casella se vi sono più titolari di licenza; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 6.1 a 6.6. |
+| 7. | Rappresentante del licenziatario |  |
+| 7.1 | Nome: |  |
+| 7.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese) |  |
+|  | Numero(i) di telefono<sup>*</sup>: <br>(prefisso compreso) | Numero(i) di telefax<sup>*</sup>: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
 
 (Modulo n. 9, pag. 4)
-7.3
 
-Se del caso, numero d’iscrizione presso l’ufficio:
-
-7.4
-
-Numero attribuito alla procura63:
-
-8.
-
-Domicilio eletto del licenziatario64
-
-9.
-
-Prodotti o servizi per i quali è concessa la licenza*
-
-9.1
-
- La licenza è concessa per l’insieme dei prodotti o servizi elencati nelle
-registrazioni o nelle domande menzionate nella rubrica 2.
-
-9.2
-
- La rubrica 2 menziona un’unica registrazione o un’unica domanda e la
-licenza è concessa solo per una parte dei prodotti o servizi elencati in
-tale registrazione o tale domanda. La licenza si riferisce ai prodotti o ai
-servizi seguenti:
-
-9.3
-
- La rubrica 2 menziona più registrazioni o domande e per almeno una di
-queste domande o registrazioni la licenza non si riferisce alla totalità
-dei prodotti o dei servizi elencati. In questo caso, indicare su un foglio
-supplementare, per ogni registrazione o domanda, se la licenza si
-riferisce alla totalità o a una parte dei prodotti o servizi elencati.
-
-10.
-
-Tipo di licenza*
-
-10.1
-
- La licenza concessa è esclusiva.
-
-10.2
-
- La licenza concessa è unica.
-
-10.3
-
- La licenza concessa è non esclusiva.
-
-10.4
-
- La licenza è concessa solo per la parte seguente del territorio cui si
-riferisce la registrazione:
-
-11.
-
-Durata della licenza
-
-11.1
-
- La licenza ha una durata limitata, è concessa per il periodo dal
-………… al …………
-
-63
-64
-
-*
-
-76
-
-Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
-In applicazione delle disposizioni dell’art. 4.2)b), un domicilio eletto dev’essere indicato
-nello spazio riservato a questo scopo sotto il titolo della rubrica 8 se il licenziatario non
-ha, o non ha indicato, né domicilio né stabilimento industriale o commerciale effettivo e
-serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio menzionato alla prima
-pagina della presente richiesta, a meno che un rappresentante non sia indicato nella rubrica 7.
-Barrare le caselle appropriate.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 7.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
+|---|---|---|
+| 7.4 | Numero attribuito alla procura[^69]: |  |
+| 8. | Domicilio eletto del licenziatario**[^70]** |  |
+| 9. | Prodotti o servizi per i quali è concessa la licenza[^71]* |  |
+| 9.1 | ◻ | La licenza è concessa per l’insieme dei prodotti o servizi elencati nelle registrazioni o nelle domande menzionate nella rubrica 2. |
+| 9.2 | ◻ | La rubrica 2 menziona un’unica registrazione o un’unica domanda e la licenza è concessa solo per una parte dei prodotti o servizi elencati in tale registrazione o tale domanda. La licenza si riferisce ai prodotti o ai servizi seguenti: |
+| 9.3 | ◻ | La rubrica 2 menziona più registrazioni o domande e per almeno una di queste domande o registrazioni la licenza non si riferisce alla totalità dei prodotti o dei servizi elencati. In questo caso, indicare su un foglio supplementare, per ogni registrazione o domanda, se la licenza si riferisce alla totalità o a una parte dei prodotti o servizi elencati. |
+| 10. | Tipo di licenza<sup>*</sup> |  |
+| 10.1 | ◻ | La licenza concessa è esclusiva. |
+| 10.2 | ◻ | La licenza concessa è unica. |
+| 10.3 | ◻ | La licenza concessa è non esclusiva. |
+| 10.4 | ◻ | La licenza è concessa solo per la parte seguente del territorio cui si riferisce la registrazione: |
+| 11. | Durata della licenza |  |
+| 11.1 | ◻ | La licenza ha una durata limitata, è concessa per il periodo dal ………… al ………… |
 
 (Modulo n. 9, pag. 5)
-11.1.1
 
- La licenza è soggetta a una proroga automatica.
-
-11.2
-
- La licenza è concessa senza limitazione della durata.
-
-12.
-
-Firma o sigillo65
-
-12.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-12.2
-
-Barrare la relativa casella a seconda che sia apposta la firma o sia utilizzato
-il sigillo da parte del o a nome del
-
-12.2.1
-
- titolare o depositante.
-
-12.2.2
-
- licenziatario.
-
-12.2.3
-
- rappresentante.
-
-12.3
-
-Data della firma o dell’apposizione del sigillo:
-
-12.4
-
-Firma o sigillo:
-
-13.
-
-Tassa
-
-13.1
-
-Valuta e ammontare della tassa pagata con riferimento alla presente richiesta:
-
-13.2
-
-Modo di pagamento:
-
-14.
-
-Fogli supplementari
- Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
-
-65
-
-Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste
-nei punti 12.1 a 12.4 devono essere fornite su un foglio supplementare.
-
-77
-
-0.232.112.11
-
-Proprietà industriale
+| 11.1.1 | ◻ | La licenza è soggetta a una proroga automatica. |
+|---|---|---|
+| 11.2 | ◻ | La licenza è concessa senza limitazione della durata. |
+| 12. | Firma o sigillo**[^72]** |  |
+| 12.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 12.2 | Barrare la relativa casella a seconda che sia apposta la firma o sia utilizzato il sigillo da parte del o a nome del |  |
+| 12.2.1 | ◻ | titolare o depositante. |
+| 12.2.2 | ◻ | licenziatario. |
+| 12.2.3 | ◻ | rappresentante. |
+| 12.3 | Data della firma o dell’apposizione del sigillo: |  |
+| 12.4 | Firma o sigillo: |  |
+| 13. | Tassa |  |
+| 13.1 | Valuta e ammontare della tassa pagata con riferimento alla presente richiesta: |  |
+| 13.2 | Modo di pagamento: |  |
+| 14. | Fogli supplementari |  |
+|  | ◻ | Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli: |
 
 Modello del modulo internazionale n. 10
 
-Dichiarazione di licenza
+# Dichiarazione di licenza
+
 relativa a uno o più marchi registrati o oggetto di una domanda di registrazione,
+
 presentata all’ufficio di _____________
+
 Spazio riservato all’ufficio
 
-Riferimento del titolare/depositante o del licenziatario*: _________________
-Riferimento del rappresentante del titolare/depositante: _________________
-Riferimento del rappresentante del licenziatario*: ______________________
+Riferimento del titolare/depositante o del licenziatario[^73]*:
 
-1.
+Riferimento del rappresentante del titolare/depositante:
 
-Dichiarazione
-Il o i titolari/depositanti e titolari di licenza dichiarano che le registrazioni e
-le domande indicate di seguito sono oggetto di una licenza.
+Riferimento del rappresentante del licenziatario<sup>*</sup>:
 
-2.
-
-Registrazioni o domande considerate
-La presente dichiarazione si riferisce alle seguenti registrazioni o domande:
-
-2.1
-
-Numeri delle registrazioni o delle domande:
-
-2.2
-
- Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa
-casella e fornire le indicazioni su un foglio supplementare.
-
-3.
-
-Titolare(i)/depositante(i)
-
-3.1
-
-Se il titolare/depositante è una persona fisica,66:
-a) il cognome o nome principale di tale persona:
-b) il nome(i) o il nome(i) secondario(i) di tale persona:
-
-*
-66
-
-78
-
-Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario
-e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
-I nomi da indicare nelle lett. a) e b) sono quelli iscritti negli incarti dell’ufficio per quanto
-riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la presente richiesta.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 1. | Dichiarazione |  |
+|---|---|---|
+|  | Il o i titolari/depositanti e titolari di licenza dichiarano che le registrazioni e le domande indicate di seguito sono oggetto di una licenza. |  |
+| 2. | Registrazioni o domande considerate |  |
+|  | La presente dichiarazione si riferisce alle seguenti registrazioni o domande: |  |
+| 2.1 | Numeri delle registrazioni o delle domande: |  |
+| 2.2 | ◻ | Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa casella e fornire le indicazioni su un foglio supplementare. |
+| 3. | Titolare(i)/depositante(i) |  |
+| 3.1 | Se il titolare/depositante è una persona fisica,[^74]: |  |
+|  | a) il cognome o nome principale di tale persona: |  |
+|  | b) il nome(i) o il nome(i) secondario(i) di tale persona: |  |
 
 (Modulo n. 10, pag. 2)
-3.2
 
-Se il titolare/depositante è una persona giuridica,
-a) la denominazione ufficiale completa:
-b) la forma giuridica di tale persona:
-c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione della persona giuridica:
-
-3.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-(prefisso compreso)
-
-Numero(i) di telefax*:
-(prefisso compreso)
-
-Indirizzo elettronico:
-3.4
-
- Barrare questa casella se vi sono più titolari/depositanti; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3.
-
-4.
-
-Rappresentante del (dei) titolare(i)/depositante(i)
-
-4.1
-
-Nome:
-
-4.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-(prefisso compreso)
-
-Numero(i) di telefax*:
-(prefisso compreso)
-
-Indirizzo elettronico:
-4.3
-
-Se del caso, numero d’iscrizione presso l’ufficio:
-
-4.4
-
-Numero attribuito alla procura:
-
-5.
-
-Licenziatario
-
-5.1
-
-Se il licenziatario è una persona fisica,
-a) il cognome o nome principale di tale persona:
-b) il nome(i) o il nome(i) secondario(i) di tale persona:
-
-*
-
-Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo
-rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il
-prefisso nazionale (se del caso) e il prefisso regionale.
-
-79
-
-0.232.112.11
-
-Proprietà industriale
+| 3.2 | Se il titolare/depositante è una persona giuridica, |  |
+|---|---|---|
+|  | a) la denominazione ufficiale completa: |  |
+|  | b) la forma giuridica di tale persona: |  |
+|  | c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita di base per la costituzione della persona giuridica: |  |
+| 3.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono[^75]*: <br>(prefisso compreso) | Numero(i) di telefax<sup>*</sup>: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 3.4 | ◻ | Barrare questa casella se vi sono più titolari/depositanti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3. |
+| 4. | Rappresentante del (dei) titolare(i)/depositante(i) |  |
+| 4.1 | Nome: |  |
+| 4.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono<sup>*</sup>: <br>(prefisso compreso) | Numero(i) di telefax<sup>*</sup>: <br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 4.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
+| 4.4 | Numero attribuito alla procura: |  |
+| 5. | Licenziatario |  |
+| 5.1 | Se il licenziatario è una persona fisica, |  |
+|  | a) il cognome o nome principale di tale persona: |  |
+|  | b) il nome(i) o il nome(i) secondario(i) di tale persona: |  |
 
 (Modulo n. 10, pag. 3)
-5.2
 
-Se il licenziatario è una persona giuridica,
-a) la denominazione ufficiale completa:
-b) la forma giuridica di tale persona:
-c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione della persona giuridica:
-
-5.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-(prefisso compreso)
-
-Numero(i) di telefax*:
-(prefisso compreso)
-
-Indirizzo elettronico:
-5.4
-
-Stato di cui è cittadino il licenziatario:
-
-5.5
-
-Stato in cui è domiciliato il licenziatario:
-
-5.6
-
-Stato in cui il licenziatario ha uno stabilimento industriale o commerciale
-effettivo e serio:
-
-5.7
-
- Barrare questa casella se vi sono più titolari di licenza; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 5.1 a 5.6.
-
-6.
-
-Rappresentante del licenziatario
-
-6.1
-
-Nome:
-
-6.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese)
-Numero(i) di telefono*:
-(prefisso compreso)
-
-Numero(i) di telefax*:
-(prefisso compreso)
-
-Indirizzo elettronico:
-6.3
-
-Se del caso, numero d’iscrizione presso l’ufficio:
-
-6.4
-
-Numero attribuito alla procura67:
-
-*
-
-67
-
-80
-
-Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso
-nazionale (se del caso) e il prefisso regionale.
-Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 5.2 | Se il licenziatario è una persona giuridica, |  |
+|---|---|---|
+|  | a) la denominazione ufficiale completa: |  |
+|  | b) la forma giuridica di tale persona: |  |
+|  | c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita di base per la costituzione della persona giuridica: |  |
+| 5.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono[^76]*: <br>(prefisso compreso) | Numero(i) di telefax<sup>*</sup>:<br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 5.4 | Stato di cui è cittadino il licenziatario: |  |
+| 5.5 | Stato in cui è domiciliato il licenziatario: |  |
+| 5.6 | Stato in cui il licenziatario ha uno stabilimento industriale o commerciale effettivo e serio: |  |
+| 5.7 | ◻ | Barrare questa casella se vi sono più titolari di licenza; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 5.1 a 5.6. |
+| 6. | Rappresentante del licenziatario |  |
+| 6.1 | Nome: |  |
+| 6.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese) |  |
+|  | Numero(i) di telefono<sup>*</sup>: <br>(prefisso compreso) | Numero(i) di telefax<sup>*</sup>:<br>(prefisso compreso) |
+|  | Indirizzo elettronico: |  |
+| 6.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
+| 6.4 | Numero attribuito alla procura[^77]: |  |
 
 (Modulo n. 10, pag. 4)
-7.
 
-Prodotti o servizi per i quali è concessa la licenza*
-
-7.1
-
- La licenza è concessa per l’insieme dei prodotti o servizi elencati nelle
-registrazioni o nelle domande menzionate nella rubrica 2.
-
-7.2
-
- La rubrica 2 menziona un’unica registrazione o un’unica domanda e la
-licenza è concessa solo per una parte dei prodotti o servizi elencati in
-tale registrazione o tale domanda. La licenza si riferisce ai prodotti o ai
-servizi seguenti:
-
-7.3
-
- La rubrica 2 menziona più registrazioni o domande e per almeno una di
-queste domande o registrazioni la licenza non si riferisce alla totalità
-dei prodotti o dei servizi elencati. In questo caso, indicare su un foglio
-supplementare, per ogni registrazione o domanda, se la licenza si
-riferisce alla totalità o a una parte dei prodotti o servizi elencati.
-
-8.
-
-Tipo di licenza*
-
-8.1
-
- La licenza concessa è esclusiva.
-
-8.2
-
- La licenza concessa è unica.
-
-8.3
-
- La licenza concessa è non esclusiva.
-
-8.4
-
- La licenza è concessa solo per la parte seguente del territorio cui si
-riferisce la registrazione:
-
-9.
-
-Durata della licenza*
-
-9.1
-
- La licenza ha una durata limitata, è concessa per il periodo
-dal ………… al …………..
-
-9.1.1
-
- La licenza è soggetta a una proroga automatica.
-
-9.2
-
- La licenza è concessa senza limitazione della durata.
-
-10.
-
-Firma o sigillo68
-
-10.1
-
-Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i):
-
-10.1.1
-
-Nome del titolare/depositante o, se il titolare/depositante è una persona
-giuridica, nome della persona che agisce a suo nome:
-
-*
-68
-
-Barrare le caselle appropriate.
-Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste
-nei punti 10.1 a 10.4 devono essere fornite su un foglio supplementare.
-
-81
-
-0.232.112.11
-
-Proprietà industriale
+| 7. | Prodotti o servizi per i quali è concessa la licenza[^78]* |  |
+|---|---|---|
+| 7.1 | ◻ | La licenza è concessa per l’insieme dei prodotti o servizi elencati nelle registrazioni o nelle domande menzionate nella rubrica 2. |
+| 7.2 | ◻ | La rubrica 2 menziona un’unica registrazione o un’unica domanda e la licenza è concessa solo per una parte dei prodotti o servizi elencati in tale registrazione o tale domanda. La licenza si riferisce ai prodotti o ai servizi seguenti: |
+| 7.3 | ◻ | La rubrica 2 menziona più registrazioni o domande e per almeno una di queste domande o registrazioni la licenza non si riferisce alla totalità dei prodotti o dei servizi elencati. In questo caso, indicare su un foglio supplementare, per ogni registrazione o domanda, se la licenza si riferisce alla totalità o a una parte dei prodotti o servizi elencati. |
+| 8. | Tipo di licenza<sup>*</sup> |  |
+| 8.1 | ◻ | La licenza concessa è esclusiva. |
+| 8.2 | ◻ | La licenza concessa è unica. |
+| 8.3 | ◻ | La licenza concessa è non esclusiva. |
+| 8.4 | ◻ | La licenza è concessa solo per la parte seguente del territorio cui si riferisce la registrazione: |
+| 9. | Durata della licenza<sup>*</sup> |  |
+| 9.1 | ◻ | La licenza ha una durata limitata, è concessa per il periodo <br>dal ………… al ………….. |
+| 9.1.1 | ◻ | La licenza è soggetta a una proroga automatica. |
+| 9.2 | ◻ | La licenza è concessa senza limitazione della durata. |
+| 10. | Firma o sigillo**[^79]** |  |
+| 10.1 | Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i): |  |
+| 10.1.1 | Nome del titolare/depositante o, se il titolare/depositante è una persona giuridica, nome della persona che agisce a suo nome: |  |
 
 (Modulo n. 10, pag. 5)
-10.1.2
 
-Data della firma o dell’apposizione del sigillo:
-
-10.1.3
-
-Firma o sigillo:
-
-10.2
-
-Firma(e) o sigillo(i) del o dei licenziatario(i):
-
-10.2.1
-
-Nome del licenziatario o, se il licenziatario è una persona giuridica, nome
-della persona che agisce a suo nome:
-
-10.2.2
-
-Data della firma o dell’apposizione del sigillo:
-
-10.2.3
-
-Firma o sigillo:
-
-10.3
-
-Firma o sigillo del rappresentante del o dei titolare(i)/depositante(i):
-
-10.3.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-10.3.2
-
-Data della firma o dell’apposizione del sigillo:
-
-10.3.3
-
-Firma o sigillo:
-
-10.4
-
-Firma o sigillo del rappresentante del o dei licenziatario(i):
-
-10.4.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-10.4.2
-
-Data della firma o dell’apposizione del sigillo:
-
-10.4.3
-
-Firma o sigillo:
-
-11.
-
-Fogli supplementari
- Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
-
-82
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 10.1.2 | Data della firma o dell’apposizione del sigillo: |  |
+|---|---|---|
+| 10.1.3 | Firma o sigillo: |  |
+| 10.2 | Firma(e) o sigillo(i) del o dei licenziatario(i): |  |
+| 10.2.1 | Nome del licenziatario o, se il licenziatario è una persona giuridica, nome della persona che agisce a suo nome: |  |
+| 10.2.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 10.2.3 | Firma o sigillo: |  |
+| 10.3 | Firma o sigillo del rappresentante del o dei titolare(i)/depositante(i): |  |
+| 10.3.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 10.3.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 10.3.3 | Firma o sigillo: |  |
+| 10.4 | Firma o sigillo del rappresentante del o dei licenziatario(i): |  |
+| 10.4.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 10.4.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 10.4.3 | Firma o sigillo: |  |
+| 11. | Fogli supplementari |  |
+|  | ◻ | Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli: |
 
 Modello del modulo internazionale n. 11
 
-Dichiarazione di modifica di licenza
+# Dichiarazione di modifica di licenza
+
 relativa a uno o più marchi registrati o oggetto di una domanda di registrazione,
+
 presentata all’ufficio di _____________
+
 Spazio riservato all’ufficio
 
-Riferimento del titolare/depositante o del licenziatario*: _________________
-Riferimento del rappresentante del titolare/depositante: __________________
-Riferimento del rappresentante del licenziatario*: ______________________
+Riferimento del titolare/depositante o del licenziatario[^80]*:
 
-1.
+Riferimento del rappresentante del titolare/depositante:
 
-Dichiarazione
-Il o i titolari/depositanti e titolari di licenza dichiarano che le registrazioni e
-le domande indicate di seguito sono oggetto di una licenza modificata.
+Riferimento del rappresentante del licenziatario<sup>*</sup>:
 
-2.
-
-Registrazioni o domande considerate
-La presente dichiarazione si riferisce alle seguenti registrazioni o domande:
-
-2.1
-
-Numeri delle registrazioni o delle domande:
-
-2.2
-
- Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa
-casella e fornire le indicazioni su un foglio supplementare.
-
-3.
-
-Titolare(i)/depositante(i)
-
-3.1
-
-Se il titolare/depositante è una persona fisica,69
-a) il cognome o nome principale di tale persona:
-b) il nome(i) o il nome(i) secondario(i) di tale persona:
-
-*
-69
-
-Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario
-e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
-I nomi da indicare nelle lett. a) e b) sono quelli iscritti negli incarti dell’ufficio per quanto
-riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la presente richiesta.
-
-83
-
-0.232.112.11
-
-Proprietà industriale
+| 1. | Dichiarazione |  |
+|---|---|---|
+|  | Il o i titolari/depositanti e titolari di licenza dichiarano che le registrazioni e le domande indicate di seguito sono oggetto di una licenza modificata. |  |
+| 2. | Registrazioni o domande considerate |  |
+|  | La presente dichiarazione si riferisce alle seguenti registrazioni o domande: |  |
+| 2.1 | Numeri delle registrazioni o delle domande: |  |
+| 2.2 | ◻ | Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa casella e fornire le indicazioni su un foglio supplementare. |
+| 3. | Titolare(i)/depositante(i) |  |
+| 3.1 | Se il titolare/depositante è una persona fisica,[^81] |  |
+|  | a) il cognome o nome principale di tale persona: |  |
+|  | b) il nome(i) o il nome(i) secondario(i) di tale persona: |  |
 
 (Modulo n. 11, pag. 2)
-3.2
 
-Se il titolare/depositante è una persona giuridica,
-a) la denominazione ufficiale completa:
-b) la forma giuridica di tale persona:
-c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione della persona giuridica:
-
-3.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-
-Numero(i) di telefax*:
-
-Indirizzo elettronico:
-3.4
-
- Barrare questa casella se vi sono più titolari/depositanti; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3.
-
-4.
-
-Rappresentante del (dei) titolare(i)/depositante(i)
-
-4.1
-
-Nome:
-
-4.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-
-Numero(i) di telefax*:
-
-Indirizzo elettronico:
-4.3
-
-Se del caso, numero d’iscrizione presso l’ufficio:
-
-4.4
-
-Numero attribuito alla procura:
-
-5.
-
-Licenziatario
-
-5.1
-
-Se il licenziatario è una persona fisica
-a) il cognome o nome principale di tale persona:
-b) il nome(i) o il nome(i) secondario(i) di tale persona:
-
-*
-
-84
-
-Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo
-rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il
-prefisso nazionale (se del caso) e il prefisso regionale.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 3.2 | Se il titolare/depositante è una persona giuridica, |  |
+|---|---|---|
+|  | a) la denominazione ufficiale completa: |  |
+|  | b) la forma giuridica di tale persona: |  |
+|  | c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita di base per la costituzione della persona giuridica: |  |
+| 3.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono[^82]*: | Numero(i) di telefax<sup>*</sup>: |
+|  | Indirizzo elettronico: |  |
+| 3.4 | ◻ | Barrare questa casella se vi sono più titolari/depositanti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3. |
+| 4. | Rappresentante del (dei) titolare(i)/depositante(i) |  |
+| 4.1 | Nome: |  |
+| 4.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono<sup>*</sup>: | Numero(i) di telefax<sup>*</sup>: |
+|  | Indirizzo elettronico: |  |
+| 4.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
+| 4.4 | Numero attribuito alla procura: |  |
+| 5. | Licenziatario |  |
+| 5.1 | Se il licenziatario è una persona fisica |  |
+|  | a) il cognome o nome principale di tale persona: |  |
+|  | b) il nome(i) o il nome(i) secondario(i) di tale persona: |  |
 
 (Modulo n. 11, pag. 3)
-5.2
 
-Se il licenziatario è una persona giuridica,
-a) la denominazione ufficiale completa:
-b) la forma giuridica di tale persona:
-c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione della persona giuridica:
-
-5.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-
-Numero(i) di telefax*:
-
-Indirizzo elettronico:
-5.4
-
-Stato di cui è cittadino il licenziatario:
-
-5.5
-
-Stato in cui è domiciliato il licenziatario:
-
-5.6
-
-Stato in cui il licenziatario ha uno stabilimento industriale o commerciale
-effettivo e serio:
-
-5.7
-
- Barrare questa casella se vi sono più titolari di licenza; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 5.1 a 5.6.
-
-6.
-
-Rappresentante del licenziatario
-
-6.1
-
-Nome:
-
-6.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese)
-Numero(i) di telefono*:
-
-Numero(i) di telefax*:
-
-Indirizzo elettronico:
-6.3
-
-Se del caso, numero d’iscrizione presso l’ufficio:
-
-6.4
-
-Numero attribuito alla procura:70
-
-*
-
-70
-
-Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso
-nazionale (se del caso) e il prefisso regionale.
-Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
-
-85
-
-0.232.112.11
-
-Proprietà industriale
+| 5.2 | Se il licenziatario è una persona giuridica, |  |
+|---|---|---|
+|  | a) la denominazione ufficiale completa: |  |
+|  | b) la forma giuridica di tale persona: |  |
+|  | c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita di base per la costituzione della persona giuridica: |  |
+| 5.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono[^83]*: | Numero(i) di telefax<sup>*</sup>: |
+|  | Indirizzo elettronico: |  |
+| 5.4 | Stato di cui è cittadino il licenziatario: |  |
+| 5.5 | Stato in cui è domiciliato il licenziatario: |  |
+| 5.6 | Stato in cui il licenziatario ha uno stabilimento industriale o commerciale effettivo e serio: |  |
+| 5.7 | ◻ | Barrare questa casella se vi sono più titolari di licenza; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 5.1 a 5.6. |
+| 6. | Rappresentante del licenziatario |  |
+| 6.1 | Nome: |  |
+| 6.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese) |  |
+|  | Numero(i) di telefono<sup>*</sup>: | Numero(i) di telefax<sup>*</sup>: |
+|  | Indirizzo elettronico: |  |
+| 6.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
+| 6.4 | Numero attribuito alla procura:[^84] |  |
 
 (Modulo n. 11, pag. 4)
-7.
 
-Prodotti o servizi per i quali è modificata la licenza
-La natura e la portata della modifica sono indicate su un foglio supplementare.
-
-8.
-
-Tipo di licenza modificata*
-
-8.1
-
- La licenza modificata è esclusiva.
-
-8.2
-
- La licenza modificata è unica.
-
-8.3
-
- La licenza modificata è non esclusiva.
-
-8.4
-
- La licenza è modificata solo per la parte seguente del territorio cui si
-riferisce la registrazione:
-
-9.
-
-Durata della licenza*
-
-9.1
-
- La licenza modificata ha una durata limitata, è concessa per il periodo
-dal ………… al …………..
-
-9.1.1
-
- La licenza modificata è soggetta a una proroga automatica.
-
-9.2
-
- La licenza modificata è concessa senza limitazione della durata.
-
-10.
-
-Firme o sigilli71
-
-10.1
-
-Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i):
-
-10.1.1
-
-Nome del titolare/depositante o, se il titolare/depositante è una persona
-giuridica, nome della persona che agisce a suo nome:
-
-10.1.2
-
-Data della firma o dell’apposizione del sigillo:
-
-10.1.3
-
-Firma o sigillo:
-
-10.2
-
-Firma(e) o sigillo(i) del o dei licenziatario(i):
-
-10.2.1
-
-Nome del licenziatario o, se il licenziatario è una persona giuridica, nome
-della persona che agisce a suo nome:
-
-10.2.2
-
-Data della firma o dell’apposizione del sigillo:
-
-10.2.3
-
-Firma o sigillo:
-
-*
-71
-
-86
-
-Barrare le caselle appropriate.
-Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste
-nei punti 10.1 a 10.4 devono essere fornite su un foglio supplementare.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 7. | Prodotti o servizi per i quali è modificata la licenza |  |
+|---|---|---|
+|  | La natura e la portata della modifica sono indicate su un foglio supplementare. |  |
+| 8. | Tipo di licenza modificata[^85]* |  |
+| 8.1 | ◻ | La licenza modificata è esclusiva. |
+| 8.2 | ◻ | La licenza modificata è unica. |
+| 8.3 | ◻ | La licenza modificata è non esclusiva. |
+| 8.4 | ◻ | La licenza è modificata solo per la parte seguente del territorio cui si riferisce la registrazione: |
+| 9. | Durata della licenza<sup>*</sup> |  |
+| 9.1 | ◻ | La licenza modificata ha una durata limitata, è concessa per il periodo dal ………… al ………….. |
+| 9.1.1 | ◻ | La licenza modificata è soggetta a una proroga automatica. |
+| 9.2 | ◻ | La licenza modificata è concessa senza limitazione della durata. |
+| 10. | Firme o sigilli**[^86]** |  |
+| 10.1 | Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i): |  |
+| 10.1.1 | Nome del titolare/depositante o, se il titolare/depositante è una persona giuridica, nome della persona che agisce a suo nome: |  |
+| 10.1.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 10.1.3 | Firma o sigillo: |  |
+| 10.2 | Firma(e) o sigillo(i) del o dei licenziatario(i): |  |
+| 10.2.1 | Nome del licenziatario o, se il licenziatario è una persona giuridica, nome della persona che agisce a suo nome: |  |
+| 10.2.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 10.2.3 | Firma o sigillo: |  |
 
 (Modulo n. 11, pag. 5)
-10.3
 
-Firma o sigillo del rappresentante del o dei titolare(i)/depositante(i):
-
-10.3.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-10.3.2
-
-Data della firma o dell’apposizione del sigillo:
-
-10.3.3
-
-Firma o sigillo:
-
-10.4
-
-Firma o sigillo del rappresentante del o dei licenziatario(i):
-
-10.4.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-10.4.2
-
-Data della firma o dell’apposizione del sigillo:
-
-10.4.3
-
-Firma o sigillo:
-
-11.
-
-Fogli supplementari
- Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
-
-87
-
-0.232.112.11
-
-Proprietà industriale
+| 10.3 | Firma o sigillo del rappresentante del o dei titolare(i)/depositante(i): |  |
+|---|---|---|
+| 10.3.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 10.3.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 10.3.3 | Firma o sigillo: |  |
+| 10.4 | Firma o sigillo del rappresentante del o dei licenziatario(i): |  |
+| 10.4.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 10.4.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 10.4.3 | Firma o sigillo: |  |
+| 11. | Fogli supplementari |  |
+|  | ◻ | Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli: |
 
 Modello del modulo internazionale n. 12
 
-Dichiarazione di cancellazione di licenza
+# Dichiarazione di cancellazione di licenza
+
 relativa a uno o più marchi registrati o oggetto di una domanda di registrazione,
+
 presentata all’ufficio di _____________
+
 Spazio riservato all’ufficio
 
-Riferimento del titolare/depositante o del licenziatario*: _________________
-Riferimento del rappresentante del titolare/depositante: __________________
-Riferimento del rappresentante del licenziatario*: ______________________
+Riferimento del titolare/depositante o del licenziatario[^87]*:
 
-1.
+Riferimento del rappresentante del titolare/depositante:
 
-Dichiarazione
-Il o i titolari/depositanti e titolari di licenza dichiarano che le registrazioni e
-le domande indicate di seguito sono oggetto di una licenza cancellata.
+Riferimento del rappresentante del licenziatario<sup>*</sup>:
 
-2.
-
-Registrazioni o domande considerate
-La presente dichiarazione si riferisce alle seguenti registrazioni e domande:
-
-2.1
-
-Numeri delle registrazioni o delle domande:
-
-2.2
-
- Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa
-casella e fornire le indicazioni su un foglio supplementare.
-
-3.
-
-Titolare(i)/depositante(i)
-
-3.1
-
-Se il titolare/depositante è una persona fisica,72
-a) il cognome o nome principale di tale persona
-b) il nome(i) o il nome(i) secondario(i) di tale persona:
-
-*
-72
-
-88
-
-Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario
-e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
-I nomi da indicare nelle lett. a) e b) sono quelli iscritti negli incarti dell’ufficio per quanto
-riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la presente richiesta.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 1. | Dichiarazione |  |
+|---|---|---|
+|  | Il o i titolari/depositanti e titolari di licenza dichiarano che le registrazioni e le domande indicate di seguito sono oggetto di una licenza cancellata. |  |
+| 2. | Registrazioni o domande considerate |  |
+|  | La presente dichiarazione si riferisce alle seguenti registrazioni e domande: |  |
+| 2.1 | Numeri delle registrazioni o delle domande: |  |
+| 2.2 | ◻ | Se lo spazio previsto nel punto 2.1 non è sufficiente, barrare questa casella e fornire le indicazioni su un foglio supplementare. |
+| 3. | Titolare(i)/depositante(i) |  |
+| 3.1 | Se il titolare/depositante è una persona fisica,[^88] |  |
+|  | a) il cognome o nome principale di tale persona |  |
+|  | b) il nome(i) o il nome(i) secondario(i) di tale persona: |  |
 
 (Modulo n. 12, pag. 2)
-3.2
 
-Se il titolare/depositante è una persona giuridica,
-a) la denominazione ufficiale completa:
-b) la forma giuridica di tale persona:
-c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione della persona giuridica:
-
-3.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-
-Numero(i) di telefax*:
-
-Indirizzo elettronico:
-3.4
-
- Barrare questa casella se vi sono più titolari/depositanti; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3.
-
-4.
-
-Rappresentante del (dei) titolare(i)/depositante(i)
-
-4.1
-
-Nome:
-
-4.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-
-Numero(i) di telefax*:
-
-Indirizzo elettronico:
-4.3
-
-Se del caso, numero d’iscrizione presso l’ufficio:
-
-4.4
-
-Numero attribuito alla procura:
-
-5.
-
-Licenziatario
-
-5.1
-
-Se il licenziatario è una persona fisica,
-a) il cognome o nome principale di tale persona:
-b) il nome(i) o il nome(i) secondario(i) di tale persona:
-
-*
-
-Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo
-rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il
-prefisso nazionale (se del caso) e il prefisso regionale.
-
-89
-
-0.232.112.11
-
-Proprietà industriale
+| 3.2 | Se il titolare/depositante è una persona giuridica, |  |
+|---|---|---|
+|  | a) la denominazione ufficiale completa: |  |
+|  | b) la forma giuridica di tale persona: |  |
+|  | c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita di base per la costituzione della persona giuridica: |  |
+| 3.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono[^89]*: | Numero(i) di telefax<sup>*</sup>: |
+|  | Indirizzo elettronico: |  |
+| 3.4 | ◻ | Barrare questa casella se vi sono più titolari/depositanti; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 3.1 o 3.2 e 3.3. |
+| 4. | Rappresentante del (dei) titolare(i)/depositante(i) |  |
+| 4.1 | Nome: |  |
+| 4.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono<sup>*</sup>: | Numero(i) di telefax<sup>*</sup>: |
+|  | Indirizzo elettronico: |  |
+| 4.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
+| 4.4 | Numero attribuito alla procura: |  |
+| 5. | Licenziatario |  |
+| 5.1 | Se il licenziatario è una persona fisica, |  |
+|  | a) il cognome o nome principale di tale persona: |  |
+|  | b) il nome(i) o il nome(i) secondario(i) di tale persona: |  |
 
 (Modulo n. 12, pag. 3)
-5.2
 
-Se il licenziatario è una persona giuridica,
-a) la denominazione ufficiale completa:
-b) la forma giuridica di tale persona:
-c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione
-è servita di base per la costituzione della persona giuridica:
-
-5.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-Numero(i) di telefono*:
-
-Numero(i) di telefax*:
-
-Indirizzo elettronico:
-5.4
-
-Stato di cui è cittadino il licenziatario:
-
-5.5
-
-Stato in cui è domiciliato il licenziatario:
-
-5.6
-
-Stato in cui il licenziatario ha uno stabilimento industriale o commerciale
-effettivo e serio:
-
-5.7
-
- Barrare questa casella se vi sono più titolari di licenza; in tal caso,
-redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
-essi le indicazioni richieste nei punti 5.1 a 5.6.
-
-6.
-
-Rappresentante del licenziatario
-
-6.1
-
-Nome:
-
-6.2
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese)
-Numero(i) di telefono*:
-
-Numero(i) di telefax*:
-
-Indirizzo elettronico:
-6.3
-
-Se del caso, numero d’iscrizione presso l’ufficio:
-
-6.4
-
-Numero attribuito alla procura73:
-
-*
-
-73
-
-90
-
-Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso
-nazionale (se del caso) e il prefisso regionale.
-Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
+| 5.2 | Se il licenziatario è una persona giuridica, |  |
+|---|---|---|
+|  | a) la denominazione ufficiale completa: |  |
+|  | b) la forma giuridica di tale persona: |  |
+|  | c) lo Stato e, se del caso, l’unità territoriale di tale Stato la cui legislazione è servita di base per la costituzione della persona giuridica: |  |
+| 5.3 | Indirizzo (compresi il codice d’avviamento postale e il Paese): |  |
+|  | Numero(i) di telefono[^90]*: | Numero(i) di telefax<sup>*</sup>: |
+|  | Indirizzo elettronico: |  |
+| 5.4 | Stato di cui è cittadino il licenziatario: |  |
+| 5.5 | Stato in cui è domiciliato il licenziatario: |  |
+| 5.6 | Stato in cui il licenziatario ha uno stabilimento industriale o commerciale effettivo e serio: |  |
+| 5.7 | ◻ | Barrare questa casella se vi sono più titolari di licenza; in tal caso, redigerne l’elenco su un foglio supplementare e fornire per ciascuno di essi le indicazioni richieste nei punti 5.1 a 5.6. |
+| 6. | Rappresentante del licenziatario |  |
+| 6.1 | Nome: |  |
+| 6.2 | Indirizzo (compresi il codice d’avviamento postale e il Paese) |  |
+|  | Numero(i) di telefono<sup>*</sup>: | Numero(i) di telefax<sup>*</sup>: |
+|  | Indirizzo elettronico: |  |
+| 6.3 | Se del caso, numero d’iscrizione presso l’ufficio: |  |
+| 6.4 | Numero attribuito alla procura[^91]: |  |
 
 (Modulo n. 12, pag. 4)
-7.
 
-Prodotti o servizi per i quali è cancellata la licenza
-La natura e la portata della cancellazione sono indicate su un foglio supplementare.
-
-8.
-
-Firme o sigilli74
-
-8.1
-
-Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i):
-
-8.1.1
-
-Nome del titolare/depositante o, se il titolare/depositante è una persona
-giuridica, nome della persona che agisce a suo nome:
-
-8.1.2
-
-Data della firma o dell’apposizione del sigillo:
-
-8.1.3
-
-Firma o sigillo:
-
-8.2
-
-Firma(e) o sigillo(i) del o dei licenziatario(i):
-
-8.2.1
-
-Nome del licenziatario o, se il licenziatario è una persona giuridica, nome
-della persona che agisce a suo nome:
-
-8.2.2
-
-Data della firma o dell’apposizione del sigillo:
-
-8.2.3
-
-Firma o sigillo:
-
-8.3
-
-Firma o sigillo del rappresentante del o dei titolare(i)/depositante(i):
-
-8.3.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-8.3.2
-
-Data della firma o dell’apposizione del sigillo:
-
-8.3.3
-
-Firma o sigillo:
-
-8.4
-
-Firma o sigillo del rappresentante del o dei licenziatario(i):
-
-8.4.1
-
-Nome della persona fisica che firma o di cui viene usato il sigillo:
-
-8.4.2
-
-Data della firma o dell’apposizione del sigillo:
-
-8.4.3
-
-Firma o sigillo:
-
-9.
-
-Fogli supplementari
- Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
-
-74
-
-Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste
-nei punti 8.1 a 8.4 devono essere fornite su un foglio supplementare.
-
-91
-
-0.232.112.11
-
-Proprietà industriale
-
-Campo d’applicazione il 4 aprile 201975
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Afghanistan
-Armenia
-Australia
-Belgio
-Benin
-Bielorussia
-Bulgaria*
-Corea del Nord
-Corea del Sud
-Croazia
-Danimarca a
-Estonia
-Francia
-Germania
-Giappone
-Iraq
-Irlanda
-Islanda
-Italia
-Kazakistan
-Kirghizistan
-Lettonia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia del Nord
-Mali
-Moldova
-Mongolia
-Nuova Zelanda
-Organizzazione africana della
-proprietà intellettuale
-Organizzazione della proprietà
-intellettuale del Benelux (BOIP)
-Paesi Bassi
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Sint Maarten
-Polonia
-
-14 febbraio
-17 giugno
-16 dicembre
-7 giugno
-6 giugno
-13 febbraio
-21 gennaio
-13 giugno
-1° aprile
-13 gennaio
-24 giugno
-14 maggio
-28 agosto
-20 giugno
-11 marzo
-29 agosto
-21 dicembre
-14 settembre
-21 giugno
-5 giugno
-12 settembre
-9 settembre
-3 dicembre
-14 maggio
-3 settembre
-6 giugno
-1° settembre
-16 dicembre
-3 dicembre
-10 settembre
-
-2017 A
-2013 A
-2008
-2013
-2012 A
-2014 A
-2008 A
-2016
-2016 A
-2011
-2008
-2009
-2009
-2013 A
-2016 A
-2014 A
-2015 A
-2012
-2010
-2012 A
-2008
-2008
-2009 A
-2013
-2013
-2010
-2009
-2008
-2010 A
-2012
-
-14 maggio
-17 settembre
-16 marzo
-8 gennaio
-13 febbraio
-13 maggio
-16 marzo
-13 settembre
-1° luglio
-13 aprile
-16 marzo
-14 agosto
-28 novembre
-20 settembre
-11 giugno
-29 novembre
-21 marzo
-14 dicembre
-21 settembre
-5 settembre
-16 marzo
-16 marzo
-3 marzo
-14 agosto
-8 gennaio
-6 ottobre
-13 febbraio
-16 marzo
-3 marzo
-10 dicembre
-
-2017
-2013
-2009
-2014
-2016
-2014
-2009
-2016
-2016
-2011
-2009
-2009
-2009
-2013
-2016
-2014
-2016
-2012
-2010
-2012
-2009
-2009
-2010
-2013
-2014
-2010
-2016
-2009
-2011
-2012
-
-13 novembre
-
-2015 A
-
-13 febbraio
-
-2016
-
-8 ottobre
-
-2013 A
-
-8 gennaio
-
-2 ottobre
-
-2009
-
-2 gennaio
-
-2014
-2014
-2010
-
-2 ottobre
-2 ottobre
-2 aprile
-
-2009
-2009
-2009 A
-
-2 gennaio
-2 gennaio
-2 luglio
-
-2010
-2010
-2009
-
-75
-
-92
-
-Entrata in vigore
-
-RU 2009 887, 2010 81, 2011 2289, 2012 5603, 2014 1365, 2016 1189, 2019 1219.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-0.232.112.11
-
-Diritto dei marchi. Tratt. di Singapore
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Regno Unito
-Romania
-Russia
-Serbia
-Singapore
-Slovacchia
-Spagna*
-Stati Uniti
-Svezia
-Svizzera
-Tagikistan
-Ucraina
-
-21 marzo
-25 marzo
-18 settembre
-19 agosto
-26 marzo
-16 febbraio
-18 febbraio
-1° ottobre
-16 settembre
-6 luglio
-26 settembre
-24 febbraio
-
-*
-
-a
-
-Entrata in vigore
-
-2012
-2008
-2009
-2010 A
-2007
-2010 A
-2009
-2008
-2011 A
-2007
-2014
-2010
-
-21 giugno
-16 marzo
-18 dicembre
-19 novembre
-16 marzo
-16 maggio
-18 maggio
-16 marzo
-16 dicembre
-16 marzo
-26 dicembre
-24 maggio
-
-2012
-2009
-2009
-2010
-2009
-2010
-2009
-2009
-2011
-2009
-2014
-2010
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Possono essere consultate sul
-sito Internet dell’Organizzazione mondiale della proprietà intellettuale:
-www.wipo.int/treaties/fr oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Non si applica né alle isole Féroé né alla Groenlandia.
-
-93
-
-0.232.112.11
-
-94
-
-Proprietà industriale
+| 7. | Prodotti o servizi per i quali è cancellata la licenza |  |
+|---|---|---|
+|  | La natura e la portata della cancellazione sono indicate su un foglio supplementare. |  |
+| 8. | Firme o sigilli**[^92]** |  |
+| 8.1 | Firma(e) o sigillo(i) del o dei titolare(i)/depositante(i): |  |
+| 8.1.1 | Nome del titolare/depositante o, se il titolare/depositante è una persona giuridica, nome della persona che agisce a suo nome: |  |
+| 8.1.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 8.1.3 | Firma o sigillo: |  |
+| 8.2 | Firma(e) o sigillo(i) del o dei licenziatario(i): |  |
+| 8.2.1 | Nome del licenziatario o, se il licenziatario è una persona giuridica, nome della persona che agisce a suo nome: |  |
+| 8.2.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 8.2.3 | Firma o sigillo: |  |
+| 8.3 | Firma o sigillo del rappresentante del o dei titolare(i)/depositante(i): |  |
+| 8.3.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 8.3.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 8.3.3 | Firma o sigillo: |  |
+| 8.4 | Firma o sigillo del rappresentante del o dei licenziatario(i): |  |
+| 8.4.1 | Nome della persona fisica che firma o di cui viene usato il sigillo: |  |
+| 8.4.2 | Data della firma o dell’apposizione del sigillo: |  |
+| 8.4.3 | Firma o sigillo: |  |
+| 9. | Fogli supplementari |  |
+|  | ◻ | Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli: |
+
+Campo d’applicazione il 13 luglio 2020
+
+| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Afghanistan | 14 febbraio | 2017 A | 14 maggio | 2017 |
+| Armenia | 17 giugno | 2013 A | 17 settembre | 2013 |
+| Australia | 16 dicembre | 2008 | 16 marzo | 2009 |
+| Belgio | 7 giugno | 2013 | 8 gennaio | 2014 |
+| Benin | 6 giugno | 2012 A | 13 febbraio | 2016 |
+| Bielorussia | 13 febbraio | 2014 A | 13 maggio | 2014 |
+| Bulgaria<sup>*</sup> | 21 gennaio | 2008 A | 16 marzo | 2009 |
+| Canada | 17 marzo | 2019 A | 17 giugno | 2019 |
+| Corea del Nord | 13 giugno | 2016 | 13 settembre | 2016 |
+| Corea del Sud | 1° aprile | 2016 A | 1° luglio | 2016 |
+| Croazia | 13 gennaio | 2011 | 13 aprile | 2011 |
+| Danimarca <sup>a</sup> | 24 giugno | 2008 | 16 marzo | 2009 |
+| Estonia | 14 maggio | 2009 | 14 agosto | 2009 |
+| Finlandia | 7 maggio | 2019 | 7 agosto | 2020 |
+| Francia | 28 agosto | 2009 | 28 novembre | 2009 |
+| Germania | 20 giugno | 2013 A | 20 settembre | 2013 |
+| Giappone | 11 marzo | 2016 A | 11 giugno | 2016 |
+| Iraq | 29 agosto | 2014 A | 29 novembre | 2014 |
+| Irlanda | 21 dicembre | 2015 A | 21 marzo | 2016 |
+| Islanda | 14 settembre | 2012 | 14 dicembre | 2012 |
+| Italia | 21 giugno | 2010 | 21 settembre | 2010 |
+| Kazakistan | 5 giugno | 2012 A | 5 settembre | 2012 |
+| Kirghizistan | 12 settembre | 2008 | 16 marzo | 2009 |
+| Lettonia | 9 settembre | 2008 | 16 marzo | 2009 |
+| Liechtenstein | 3 dicembre | 2009 A | 3 marzo | 2010 |
+| Lituania | 14 maggio | 2013 | 14 agosto | 2013 |
+| Lussemburgo | 3 settembre | 2013 | 8 gennaio | 2014 |
+| Macedonia del Nord | 6 giugno | 2010 | 6 ottobre | 2010 |
+| Mali | 1° settembre | 2009 | 13 febbraio | 2016 |
+| Moldova | 16 dicembre | 2008 | 16 marzo | 2009 |
+| Mongolia | 3 dicembre | 2010 A | 3 marzo | 2011 |
+| Nuova Zelanda | 10 settembre | 2012 | 10 dicembre | 2012 |
+| Organizzazione africana della proprietà intellettuale | 13 novembre | 2015 A | 13 febbraio | 2016 |
+| Organizzazione della proprietà intellettuale del Benelux (BOIP) | 8 ottobre | 2013 A | 8 gennaio | 2014 |
+| Paesi Bassi |  |  |  | 2014 |
+| Curaçao | 2 ottobre | 2009 | 2 gennaio | 2010 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 2 ottobre | 2009 | 2 gennaio | 2010 |
+| Sint Maarten | 2 ottobre | 2009 | 2 gennaio | 2010 |
+| Perù | 27 settembre | 2018 A | 27 dicembre | 2018 |
+| Polonia | 2 aprile | 2009 A | 2 luglio | 2009 |
+| Regno Unito | 21 marzo | 2012 | 21 giugno | 2012 |
+| Romania | 25 marzo | 2008 | 16 marzo | 2009 |
+| Russia | 18 settembre | 2009 | 18 dicembre | 2009 |
+| Serbia | 19 agosto | 2010 A | 19 novembre | 2010 |
+| Singapore | 26 marzo | 2007 | 16 marzo | 2009 |
+| Slovacchia | 16 febbraio | 2010 A | 16 maggio | 2010 |
+| Spagna<sup>*</sup> | 18 febbraio | 2009 | 18 maggio | 2009 |
+| Stati Uniti | 1° ottobre | 2008 | 16 marzo | 2009 |
+| Svezia | 16 settembre | 2011 A | 16 dicembre | 2011 |
+| Svizzera | 6 luglio | 2007 | 16 marzo | 2009 |
+| Tagikistan | 26 settembre | 2014 | 26 dicembre | 2014 |
+| Trinidad e Tobago | 4 ottobre | 2019 A | 4 gennaio | 2020 |
+| Ucraina | 24 febbraio | 2010 | 24 maggio | 2010 |
+| Uruguay | 29 gennaio | 2020 | 29 aprile | 2020 |
+| <sup>*</sup> Riserve e dichiarazioni. |  |  |  |  |
+| Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell'Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Non si applica né alle isole Féroé né alla Groenlandia. |  |  |  |  |
+
+[^1]: RS 0.232.04
+[^2]: RS 0.232.112.9
+[^3]: RS 0.232.112.1
+[^4]: Aggiornata dalla mod. adottata dell’Assemblea del Tratt. di Singapore il 29 set. 2010, in vigore dal 1° nov. 2011 (RU 2014 1365).
+[^5]: Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può essere indicato qui.
+[^6]: Il numero di riferimento attribuito alla domanda dal depositante o dal rappresentante può essere indicato qui.
+[^7]: I nomi da indicare nelle lett. a) e b) sono sia i nomi completi del depositante sia i nomi usati abitualmente da quest’ultimo.
+[^8]: Per «stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
+[^9]: Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere sottolineato su tale foglio.
+[^10]: Non indicare nulla se non è stato o non è ancora stato attribuito un numero d’ordine alla procura o se il depositante o il rappresentante non ne sono ancora a conoscenza.
+[^11]: Il domicilio eletto dev’essere indicato nella rubrica 4 se il depositante o, nel caso di più depositanti, nessuno dei depositanti ha un domicilio o uno stabilimento industriale o commerciale effettivo e serio sul territorio della Parte contraente il cui ufficio sia quello menzionato nella prima pagina della presente domanda, salvo quando è indicato un rappresentante nella rubrica 3.
+[^12]: Se la domanda della quale viene rivendicata la priorità è stata depositata presso un ufficio che non è un ufficio nazionale (p. es. l’OAPI, l’Ufficio Benelux dei marchi e l’Ufficio per l’armonizzazione nel mercato interno (marchi, disegni e modelli), dev’essere indicato il nome di tale ufficio in vece e luogo del nome di un Paese. In caso contrario, non indicare il nome dell’ufficio ma quello del Paese.
+[^13]: Per «copia certificata conforme» s’intende una copia della domanda di cui viene rivendicata la priorità, certificata conforme dall’ufficio che ha ricevuto tale domanda.
+[^14]: Da compilare se il depositante desidera presentare una prova in virtù dell’art. 6quinquies A.1) della Convenzione di Parigi al momento del deposito della domanda.
+[^15]: La dimensione del campo previsto per la rappresentazione del marchio è indicativa. Gli uffici possono autorizzare rappresentazioni in formati più grandi.
+[^16]: Il depositante non può formulare questa richiesta per marchi che si compongono del tutto o in parte di elementi figurativi. Qualora, secondo il parere dell’ufficio, i marchi in questione contengono effettivamente tali elementi, l’ufficio non terrà conto del desiderio del depositante e registrerà e pubblicherà il marchio così come figura nel riquadro.
+[^17]: L’indicazione del colore può essere costituita dal nome o dal codice del colore o dei colori rivendicati.
+[^18]: Se più immagini differenti del marchio non figurano nel riquadro previsto alla rubrica 8 ma sono allegate al presente modulo, barrare questa casella e indicare il numero di immagini.
+[^19]: Se più immagini differenti del marchio non figurano nel riquadro previsto alla rubrica 8 ma sono allegate al presente modulo, barrare questa casella e indicare il numero di immagini.
+[^20]: Per quanto riguarda questo tipo di marchio, l’ufficio di una Parte contraente ha la possibilità di richiedere un’immagine o una serie di immagini fisse o in movimento che descrivono il movimento.
+[^21]: L’indicazione del colore può essere costituita dal nome o dal codice del colore o dei colori rivendicati.
+[^22]: La rappresentazione del marchio deve consistere, a scelta dell’ufficio, in una notazione musicale su un pentagramma, in una descrizione del suono che costituisce il marchio, in una registrazione analogica o numerica del suono o in una combinazione di questi elementi.
+[^23]: Se il marchio è un segno non visibile diverso da un marchio sonoro, l’ufficio di una Parte contraente può richiedere l’indicazione del tipo di marchio, una o più rappresentazioni del marchio e relative precisazioni secondo quanto previsto dalle disposizioni della legislazione della Parte contraente.
+[^24]: Indicare il numero delle riproduzioni in bianco e nero o a colori.
+[^25]: Indicare il numero delle riproduzioni in bianco e nero o a colori.
+[^26]: Se i prodotti o i servizi appartengono a più classi della classificazione di Nizza, essi devono essere raggruppati secondo le classi di detta classificazione. Dev’essere indicato il numero di ogni classe e i prodotti o servizi appartenenti alla stessa classe devono essere raggruppati secondo l’indicazione del numero di tale classe. Ogni gruppo di prodotti o servizi dev’essere presentato secondo l’ordine delle classi della classificazione di Nizza. Se tutti i prodotti o servizi appartengono a una sola classe della classificazione di Nizza, dev’essere indicato il numero di tale classe.
+[^27]: Non utilizzare questa casella se l’ufficio ammette una sola lingua.
+[^28]: Si può indicare in questo spazio il numero di riferimento attribuito alla presente procura dalla persona che nomina il rappresentante.
+[^29]: Se la persona che nomina il rappresentante è il depositante (o uno dei depositanti), il nome che si deve indicare è quello del depositante come figura nella o nelle domande a cui si riferisce la presente procura. Se tale persona è il titolare (o uno dei titolari), il nome da indicare è quello del titolare, come figura nel registro dei marchi. Se tale persona è una persona interessata ma non è né un depositante né un titolare, si deve indicare il nome completo di tale persona o il nome che questa persona usa d’abitudine.
+[^30]: Compilare se la procura è depositata presso l’ufficio unitamente alle domande.
+[^31]: Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne sono a conoscenza, è possibile designare la domanda nel modo seguente: i) con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o ii) fornendo una copia della domanda, o iii) fornendo una riproduzione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
+[^32]: * Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o il numero di riferimento attribuito dal mandatario alla presente richiesta.
+[^33]: Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne sono a conoscenza, è possibile designare la domanda nel modo seguente: i) con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o ii) fornendo una copia della domanda, o iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
+[^34]: I nomi da indicare nelle lett. a) e b) sono quelli che erano indicati nelle domande alle quali si riferisce la presente richiesta o che sono iscritti per quanto riguarda le registrazioni alle quali si riferisce la presente richiesta.
+[^35]: Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se il titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
+[^36]: Indicare i nomi o gl’indirizzi modificati.
+[^37]: * Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o il numero di riferimento attribuito dal mandatario alla presente richiesta.
+[^38]: Se la domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne sono a conoscenza, è possibile designare la domanda nel modo seguente: i) con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o ii) fornendo una copia della domanda, o iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
+[^39]: I nomi da indicare nelle lett. a) e b) sono quelli che figurano nelle domande alle quali si riferisce la presente richiesta o che sono iscritti per quanto riguarda le registrazioni alle quali si riferisce la presente richiesta.
+[^40]: Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se il titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
+[^41]: I nomi da indicare nelle lett. a) e b) sono sia i nomi completi del nuovo proprietario che i nomi usati abitualmente da quest’ultimo.
+[^42]: Per «stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
+[^43]: Se l’elenco che figura sul foglio supplementare indica più nuovi proprietari con indirizzi differenti ma senza rappresentante, l’indirizzo da usare per la corrispondenza dev’essere sottolineato sul foglio supplementare.
+[^44]: Non indicare nulla se non è stato o non è ancora stato attribuito un numero d’ordine alla procura o se il nuovo proprietario o il rappresentante non ne sono ancora a conoscenza.
+[^45]: Il domicilio eletto dev’essere indicato nello spazio riservato a questo scopo sotto il titolo della rubrica 10 se il nuovo proprietario o, se vi sono più nuovi proprietari, la totalità dei nuovi proprietari non ha né domicilio né stabilimento industriale o commerciale effettivo e serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio menzionato nella prima pagina della presente richiesta, a meno che un rappresentante non sia indicato nella rubrica 9.
+[^46]: Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne sono a conoscenza, è possibile designare la domanda nel modo seguente: i) con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o ii) fornendo una copia della domanda, o iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
+[^47]: Il nomi da indicare nelle lett. a) e b) sono quelli che erano indicati nelle domande alle quali si riferisce il presente certificato o che sono iscritti per quanto riguarda le registrazioni alle quali si riferisce detto certificato.
+[^48]: I nomi da indicare nelle lett. a) e b) devono essere i nomi completi del cessionario o i nomi usati d’abitudine da quest’ultimo.
+[^49]: Se la domanda non ha ancora un numero o se il cedente o il suo rappresentante non ne sono a conoscenza, è possibile designare la domanda nel modo seguente: i) con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o ii) fornendo una copia della domanda, o iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del cedente o del suo rappresentante, l’ufficio ha ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal cedente o dal suo rappresentante.
+[^50]: I nomi da indicare nelle lett. a) e b) sono quelli che figurano nelle domande alle quali si riferisce il presente documento o che sono iscritti nelle registrazioni alle quali si riferisce il presente documento.
+[^51]: I nomi da indicare nelle lett. a) e b) sono i nomi completi del cessionario o i nomi usati d’abitudine da quest’ultimo.
+[^52]: * Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o il numero di riferimento attribuito dal mandatario alla presente richiesta.
+[^53]: Se una domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne sono a conoscenza, è possibile designare la domanda nel modo seguente: i) con l’indicazione del numero provvisorio attribuito, all’occorrenza dall’ufficio, o ii) fornendo una copia della domanda, o iii) fornendo una rappresentazione del marchio accompagnata dall’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la domanda e da un numero di identificazione attribuito alla domanda dal depositante o dal suo rappresentante.
+[^54]: I nomi da indicare nelle lett. a) e b) sono quelli che figurano nelle domande o sono iscritti nelle registrazioni, alle quali si riferisce la presente richiesta.
+[^55]: Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se tale numero non è ancora noto al titolare o al depositante o al suo rappresentante.
+[^56]: * Indicare eventualmente il numero di riferimento attribuito dal titolare o il numero di riferimento attribuito dal rappresentante alla presente richiesta di rinnovo.
+[^57]: I nomi da indicare nelle lett. a) e b) sono quelli iscritti per quanto riguarda la registrazione alla quale si riferisce la presente richiesta.
+[^58]: Lasciare libera questa casella se alla procura non è ancora stato attribuito un numero d’ordine o se il titolare o il rappresentante non ne sono ancora a conoscenza.
+[^59]: Barrare solo una caselle 6.1, 6.2 o 6.3.
+[^60]: La lista dei prodotti o servizi per i quali viene richiesto il rinnovo dev’essere presentata nello stesso modo in cui figura nella registrazione (prodotti o servizi raggruppati secondo le classi della classificazione di Nizza, iniziando con l’indicazione del numero della classe corrispondente e presentati nell’ordine delle classi di tale classificazione, qualora appartengano a più di una classe).
+[^61]: I prodotti o servizi per i quali non è richiesto il rinnovo devono essere raggruppati, se appartengono a più classi della classificazione di Nizza, secondo le classi di tale classificazione, iniziando con l’indicazione del numero della classe corrispondente e devono essere presentati secondo l’ordine delle classi di detta classificazione.
+[^62]: Una persona che non è il titolare o il rappresentante del titolare può depositare una richiesta di rinnovo solamente se la Parte contraente interessata vi acconsente Di conseguenza, il presente punto non può essere completato se la Parte contraente, il cui ufficio è l’ufficio indicato alla prima pagina della presente richiesta di rinnovo, non acconsente che una richiesta di rinnovo sia depositata da una persona diversa dal titolare o dal rappresentante del titolare.
+[^63]: * Indicare eventualmente il riferimento attribuito dal titolare, dal depositante o dal licenziatario e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
+[^64]: I nomi da indicare nelle lett. a) e b) sono quelli iscritti negli incarti dell’ufficio per quanto riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la presente richiesta.
+[^65]: * Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso nazionale (se del caso) e il prefisso regionale.
+[^66]: Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il titolare o il depositante o il suo rappresentante non ne sono a conoscenza.
+[^67]: In applicazione delle disposizioni dell’art. 4.2)b), un domicilio eletto dev’essere indicato nello spazio riservato a questo scopo sotto il titolo della rubrica 5 se il titolare o il depositante non ha, o non ha indicato, né domicilio né stabilimento industriale o commerciale effettivo e serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio menzionato alla prima pagina della presente richiesta, a meno che un rappresentante non sia indicato nella rubrica 4.
+[^68]: * Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso nazionale (se del caso) e il prefisso regionale.
+[^69]: Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
+[^70]: In applicazione delle disposizioni dell’art. 4.2)b), un domicilio eletto dev’essere indicato nello spazio riservato a questo scopo sotto il titolo della rubrica 8 se il licenziatario non ha, o non ha indicato, né domicilio né stabilimento industriale o commerciale effettivo e serio sul territorio della Parte contraente il cui l’ufficio è l’ufficio menzionato alla prima pagina della presente richiesta, a meno che un rappresentante non sia indicato nella rubrica 7.
+[^71]: * Barrare le caselle appropriate.
+[^72]: Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste nei punti 12.1 a 12.4 devono essere fornite su un foglio supplementare.
+[^73]: * Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
+[^74]: I nomi da indicare nelle lett. a) e b) sono quelli iscritti negli incarti dell’ufficio per quanto riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la presente richiesta.
+[^75]: * Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso nazionale (se del caso) e il prefisso regionale.
+[^76]: * Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso nazionale (se del caso) e il prefisso regionale.
+[^77]: Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
+[^78]: * Barrare le caselle appropriate.
+[^79]: Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste nei punti 10.1 a 10.4 devono essere fornite su un foglio supplementare.
+[^80]: * Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
+[^81]: I nomi da indicare nelle lett. a) e b) sono quelli iscritti negli incarti dell’ufficio per quanto riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la presente richiesta.
+[^82]: * Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso nazionale (se del caso) e il prefisso regionale.
+[^83]: * Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso nazionale (se del caso) e il prefisso regionale.
+[^84]: Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
+[^85]: * Barrare le caselle appropriate.
+[^86]: Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste nei punti 10.1 a 10.4 devono essere fornite su un foglio supplementare.
+[^87]: * Indicare eventualmente il riferimento attribuito dal titolare/depositante o dal licenziatario e il riferimento attribuito dal rappresentante dell’uno o dell’altro alla presente richiesta.
+[^88]: I nomi da indicare nelle lett. a) e b) sono quelli iscritti negli incarti dell’ufficio per quanto riguarda il titolare/depositante delle registrazioni/domande alle quali si riferisce la presente richiesta.
+[^89]: * Anche se l’ufficio sceglie di richiedere tali indicazioni, il titolare/depositante o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso nazionale (se del caso) e il prefisso regionale.
+[^90]: * Anche se l’ufficio sceglie di richiedere tali indicazioni, il licenziatario o il suo rappresentante può non fornirle. Se le indicazioni vengono fornite, devono comprendere il prefisso nazionale (se del caso) e il prefisso regionale.
+[^91]: Non indicare nulla se alla procura non è ancora stato attribuito un numero o se il licenziatario o il suo rappresentante non ne sono a conoscenza.
+[^92]: Se firmano più persone o se viene apposto il sigillo di più persone, le indicazioni richieste nei punti 8.1 a 8.4 devono essere fornite su un foglio supplementare.
