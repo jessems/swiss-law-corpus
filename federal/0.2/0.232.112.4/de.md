@@ -4,1447 +4,496 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2018-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20180309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20180309-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20200714/de/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20200714-de-xml-1.xml"
+format: "akn"
 ---
 
 0.232.112.4
 
+AS **1997** 2350; BBl **1996** II 1425
+
 Übersetzung
 
-Protokoll
-zum Madrider Abkommen über die
-internationale Registrierung von Marken
-Abgeschlossen in Madrid am 27. Juni 1989
-Von der Bundesversammlung genehmigt am 1. Oktober 19961
-Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997
-In Kraft getreten für die Schweiz am 1. Mai 1997
+Protokoll <br>zum Madrider Abkommen über die <br>internationale Registrierung von Marken
 
-(Stand am 9. März 2018)
+Abgeschlossen in Madrid am 27. Juni 1989 <br>Von der Bundesversammlung genehmigt am 1. Oktober 1996[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997 <br>In Kraft getreten für die Schweiz am 1. Mai 1997
 
-Verzeichnis der Artikel des Protokolls
-Artikel 1:
-Artikel 2:
-Artikel 3:
-Artikel 3bis:
-Artikel 3ter:
-Artikel 4:
-Artikel 4bis:
-Artikel 5:
-Artikel 5bis:
-Artikel 5ter:
-Artikel 6:
-Artikel 7:
-Artikel 8:
-Artikel 9:
-Artikel 9bis:
-Artikel 9ter:
-Artikel 9quater:
-Artikel 9quinquies:
-Artikel 9sexies:
+(Stand am 14. Juli 2020)
 
-Mitgliedschaft im Madrider Verband
-Erwerb des Schutzes durch internationale Registrierung
-Internationales Gesuch
-Territoriale Wirkung
-Gesuch um «territoriale Ausdehnung»
-Wirkungen der internationalen Registrierung
-Ersetzung einer nationalen oder regionalen Eintragung durch
-eine internationale Registrierung
-Schutzverweigerung und Ungültigerklärung der Wirkungen der
-internationalen Registrierung in Bezug auf bestimmte Vertragsparteien
-Belege für die Rechtmässigkeit des Gebrauchs gewisser Markenbestandteile
-Abschriften der im internationalen Register eingetragenen Anga
-ben; Recherchen nach älteren Registrierungen; Auszüge aus dem
-internationalen Register
-Dauer der Gültigkeit der internationalen Registrierung; Abhängigkeit und Unabhängigkeit der internationalen Registrierung
-Erneuerung der internationalen Registrierung
-Gebühren für das internationale Gesuch und die internationale
-Registrierung
-Eintragung einer Änderung des Inhabers einer internationalen
-Registrierung
-Bestimmte Eintragungen bei einer internationalen Registrierung
-Gebühren für bestimmte Eintragungen
-Gemeinsame Behörde für mehrere Vertragsstaaten
-Umwandlung einer internationalen Registrierung in nationale
-oder regionale Gesuche
-Beziehungen zwischen Staaten, die Vertragsparteien sowohl
-dieses Protokolls als auch des Madrider Abkommens
-(Stockholmer Fassung) sind
+# Verzeichnis der Artikel des Protokolls
 
-AS 1997 2350; BBl 1996 II 1425
-1
-Art. 1 Abs. 1 Bst. a des BB vom 1. Okt. 1996 (AS 1997 2283)
+Artikel 1: Mitgliedschaft im Madrider Verband
 
-1
+Artikel 2: Erwerb des Schutzes durch internationale Registrierung
 
-0.232.112.4
+Artikel 3: Internationales Gesuch
 
-Gewerblicher Rechtsschutz
+Artikel 3<sup>bis</sup>: Territoriale Wirkung
 
-Artikel 10:
-Artikel 11:
-Artikel 12:
-Artikel 13:
-Artikel 14:
+Artikel 3<sup>ter</sup>: Gesuch um «territoriale Ausdehnung»
 
-Versammlung
-Internationales Büro
-Finanzen
-Änderung bestimmter Artikel des Protokolls
-Möglichkeiten, Vertragspartei des Protokolls zu werden; Inkrafttreten
-Kündigung
-Unterzeichnung; Sprachen; Aufgaben des Verwahrers
+Artikel 4: Wirkungen der internationalen Registrierung
 
-Artikel 15:
-Artikel 16:
-Art. 1
+Artikel 4<sup>bis</sup>: Ersetzung einer nationalen oder regionalen Eintragung durch eine internationale Registrierung
 
-Mitgliedschaft im Madrider Verband
+Artikel 5: Schutzverweigerung und Ungültigerklärung der Wirkungen der internationalen Registrierung in Bezug auf bestimmte Vertrags parteien
 
-Die Staaten, die Vertragsparteien dieses Protokolls sind (im folgenden als «Vertragsstaaten» bezeichnet), auch wenn sie nicht Vertragsparteien des Madrider Abkommens über die internationale Registrierung von Marken2 in der Stockholmer
-Fassung von 1967 mit den Änderungen von 1979 (im folgenden als «Madrider
-Abkommen [Stockholmer Fassung]» bezeichnet) sind, und die in Artikel 14 Absatz
-1 Buchstabe b bezeichneten Organisationen, die Vertragsparteien dieses Protokolls
-sind (im folgenden als «Vertragsorganisationen» bezeichnet), sind Mitglieder desselben Verbands, dem die Vertragsparteien des Madrider Abkommens (Stockholmer
-Fassung) als Mitglieder angehören. Jede Bezugnahme in diesem Protokoll auf «Vertragsparteien» ist als Bezugnahme sowohl auf die Vertragsstaaten als auch auf die
-Vertragsorganisationen auszulegen.
-Art. 2
+Artikel 5<sup>bis</sup>: Belege für die Rechtmässigkeit des Gebrauchs gewisser Marken bestandteile
 
-Erwerb des Schutzes durch internationale Registrierung
+Artikel 5<sup>ter</sup>: Abschriften der im internationalen Register eingetragenen Anga ben; Recherchen nach älteren Registrierungen; Auszüge aus dem internationalen Register
 
-(1) Wurde ein Gesuch um Eintragung einer Marke bei der Behörde einer Vertragspartei eingereicht oder eine Marke im Register der Behörde einer Vertragspartei
-eingetragen, so kann sich die Person, auf deren Namen das Gesuch (im folgenden als
-«Basisgesuch» bezeichnet) oder die Eintragung (im folgenden als «Basiseintragung»
-bezeichnet) lautet, nach diesem Protokoll den Schutz dieser Marke im Gebiet der
-Vertragsparteien dadurch sichern, dass sie die Eintragung der Marke im Register des
-Internationalen Büros der Weltorganisation für geistiges Eigentum (im folgenden als
-«internationale Registrierung», «internationales Register», «Internationales Büro»
-und «Organisation» bezeichnet) herbeiführt, vorausgesetzt, dass
+Artikel 6: Dauer der Gültigkeit der internationalen Registrierung; Abhän gigkeit und Unabhängigkeit der internationalen Registrierung
 
-2
+Artikel 7: Erneuerung der internationalen Registrierung
 
-2
+Artikel 8: Gebühren für das internationale Gesuch und die internationale Registrierung
 
-i)
+Artikel 9: Eintragung einer Änderung des Inhabers einer internationalen Registrierung
 
-wenn das Basisgesuch bei der Behörde eines Vertragsstaats eingereicht oder
-die Basiseintragung von einer solchen Behörde vorgenommen wurde, die
-Person, auf deren Namen das Gesuch oder die Eintragung lautet, Angehöriger des betreffenden Vertragsstaats ist oder in diesem Vertragsstaat ihren
-Wohnsitz oder eine tatsächliche und nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung hat;
+Artikel 9<sup>bis</sup>: Bestimmte Eintragungen bei einer internationalen Registrierung
 
-ii)
+Artikel 9<sup>ter</sup>: Gebühren für bestimmte Eintragungen
 
-wenn das Basisgesuch bei der Behörde einer Vertragsorganisation eingereicht oder die Basiseintragung von einer solchen Behörde vorgenommen
-wurde, die Person, auf deren Namen das Gesuch oder die Eintragung lautet,
-Angehöriger eines Mitgliedstaats dieser Vertragsorganisation ist oder im
-Gebiet dieser Vertragsorganisation ihren Wohnsitz oder eine tatsächliche
+Artikel 9<sup>quater</sup>: Gemeinsame Behörde für mehrere Vertragsstaaten
 
-SR 0.232.112.3
+Artikel 9<sup>quinquies</sup>: Umwandlung einer internationalen Registrierung in nationale oder regionale Gesuche
 
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
+Artikel 9<sup>sexies</sup>: Beziehungen zwischen Staaten, die Vertragsparteien sowohl dieses Protokolls als auch des Madrider Abkommens<br>(Stockholmer Fassung) sind
 
-0.232.112.4
+Artikel 10: Versammlung
 
-und nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung hat.
-(2) Das Gesuch um internationale Registrierung (im folgenden als «internationales
-Gesuch» bezeichnet) ist beim Internationalen Büro durch Vermittlung der Behörde
-einzureichen, bei der das Basisgesuch eingereicht beziehungsweise von der die
-Basiseintragung vorgenommen wurde (im folgenden als «Ursprungsbehörde» bezeichnet).
-(3) Jede Bezugnahme in diesem Protokoll auf eine «Behörde» oder eine «Behörde
-einer Vertragspartei» ist als Bezugnahme auf die Behörde, die namens einer Vertragspartei für die Eintragung von Marken zuständig ist, und jede Bezugnahme in
-diesem Protokoll auf «Marken» ist als Bezugnahme auf Warenmarken und Dienstleistungsmarken auszulegen.
-(4) Für die Zwecke dieses Protokolls bedeutet «Gebiet einer Vertragspartei», wenn
-es sich bei der Vertragspartei um einen Staat handelt, das Hoheitsgebiet des betreffenden Staates, und wenn es sich bei der Vertragspartei um eine zwischenstaatliche
-Organisation handelt, das Gebiet, in dem der Gründungsvertrag der betreffenden
-zwischenstaatlichen Organisation Anwendung findet.
-Art. 3
+Artikel 11: Internationales Büro
 
-Internationales Gesuch
+Artikel 12: Finanzen
 
-(1) Jedes internationale Gesuch aufgrund dieses Protokolls ist auf dem von der Ausführungsordnung3 vorgeschriebenen Formular einzureichen. Die Ursprungsbehörde
-bescheinigt, dass die Angaben im internationalen Gesuch den Angaben entsprechen,
-die zum Zeitpunkt der Bescheinigung im Basisgesuch beziehungsweise in der Basiseintragung enthalten sind. Die Behörde gibt ausserdem folgendes an:
-i)
+Artikel 13: Änderung bestimmter Artikel des Protokolls
 
-bei einem Basisgesuch das Datum und die Nummer des Gesuchs,
+Artikel 14: Möglichkeiten, Vertragspartei des Protokolls zu werden; Inkraft treten
 
-ii)
+Artikel 15: Kündigung
 
-bei einer Basiseintragung das Datum und die Nummer der Eintragung sowie
-das Datum und die Nummer des Gesuchs, aus dem die Basiseintragung hervorging.
+Artikel 16: Unterzeichnung; Sprachen; Aufgaben des Verwahrers
+
+###### Art. 1 Mitgliedschaft im Madrider Verband
+
+Die Staaten, die Vertragsparteien dieses Protokolls sind (im folgenden als «Vertragsstaaten» bezeichnet), auch wenn sie nicht Vertragsparteien des Madrider Abkommens über die internationale Registrierung von Marken[^2] in der Stockholmer Fassung von 1967 mit den Änderungen von 1979 (im folgenden als «Madrider Abkommen [Stockholmer Fassung]» bezeichnet) sind, und die in Artikel 14 Absatz 1 Buchstabe b bezeichneten Organisationen, die Vertragsparteien dieses Protokolls sind (im folgenden als «Vertragsorganisationen» bezeichnet), sind Mitglieder desselben Verbands, dem die Vertragsparteien des Madrider Abkommens (Stockholmer Fassung) als Mitglieder angehören. Jede Bezugnahme in diesem Protokoll auf «Vertragsparteien» ist als Bezugnahme sowohl auf die Vertragsstaaten als auch auf die Vertragsorganisationen auszulegen.
+
+###### Art. 2 Erwerb des Schutzes durch internationale Registrierung
+
+<sup>(1)</sup> Wurde ein Gesuch um Eintragung einer Marke bei der Behörde einer Vertragspartei eingereicht oder eine Marke im Register der Behörde einer Vertragspartei eingetragen, so kann sich die Person, auf deren Namen das Gesuch (im folgenden als «Basisgesuch» bezeichnet) oder die Eintragung (im folgenden als «Basiseintragung» bezeichnet) lautet, nach diesem Protokoll den Schutz dieser Marke im Gebiet der Vertragsparteien dadurch sichern, dass sie die Eintragung der Marke im Register des Internationalen Büros der Weltorganisation für geistiges Eigentum (im folgenden als «internationale Registrierung», «internationales Register», «Internationales Büro» und «Organisation» bezeichnet) herbeiführt, vorausgesetzt, dass
+
+- i) wenn das Basisgesuch bei der Behörde eines Vertragsstaats eingereicht oder die Basiseintragung von einer solchen Behörde vorgenommen wurde, die Person, auf deren Namen das Gesuch oder die Eintragung lautet, Angehöriger des betreffenden Vertragsstaats ist oder in diesem Vertragsstaat ihren Wohnsitz oder eine tatsächliche und nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung hat;
+- ii) wenn das Basisgesuch bei der Behörde einer Vertragsorganisation eingereicht oder die Basiseintragung von einer solchen Behörde vorgenommen wurde, die Person, auf deren Namen das Gesuch oder die Eintragung lautet, Angehöriger eines Mitgliedstaats dieser Vertragsorganisation ist oder im Gebiet dieser Vertragsorganisation ihren Wohnsitz oder eine tatsächliche und nicht nur zum Schein bestehende gewerbliche oder Handelsniederlassung hat.
+
+<sup>(2)</sup> Das Gesuch um internationale Registrierung (im folgenden als «internationales Gesuch» bezeichnet) ist beim Internationalen Büro durch Vermittlung der Behörde einzureichen, bei der das Basisgesuch eingereicht beziehungsweise von der die Basiseintragung vorgenommen wurde (im folgenden als «Ursprungsbehörde» bezeichnet).
+
+<sup>(3)</sup> Jede Bezugnahme in diesem Protokoll auf eine «Behörde» oder eine «Behörde einer Vertragspartei» ist als Bezugnahme auf die Behörde, die namens einer Vertragspartei für die Eintragung von Marken zuständig ist, und jede Bezugnahme in diesem Protokoll auf «Marken» ist als Bezugnahme auf Warenmarken und Dienstleistungsmarken auszulegen.
+
+<sup>(4)</sup> Für die Zwecke dieses Protokolls bedeutet «Gebiet einer Vertragspartei», wenn es sich bei der Vertragspartei um einen Staat handelt, das Hoheitsgebiet des betreffenden Staates, und wenn es sich bei der Vertragspartei um eine zwischenstaatliche Organisation handelt, das Gebiet, in dem der Gründungsvertrag der betreffenden zwischenstaatlichen Organisation Anwendung findet.
+
+###### Art. 3 Internationales Gesuch
+
+<sup>(1)</sup>
+
+Jedes internationale Gesuch aufgrund dieses Protokolls ist auf dem von der Ausführungsordnung[^3] vorgeschriebenen Formular einzureichen. Die Ursprungsbehörde bescheinigt, dass die Angaben im internationalen Gesuch den Angaben entsprechen, die zum Zeitpunkt der Bescheinigung im Basisgesuch beziehungsweise in der Basiseintragung enthalten sind. Die Behörde gibt ausserdem folgendes an:
+
+- i) bei einem Basisgesuch das Datum und die Nummer des Gesuchs,
+- ii) bei einer Basiseintragung das Datum und die Nummer der Eintragung sowie das Datum und die Nummer des Gesuchs, aus dem die Basiseintragung hervorging.
 
 Die Ursprungsbehörde gibt ausserdem das Datum des internationalen Gesuchs an.
-(2) Der Hinterleger hat die Waren und Dienstleistungen, für die der Schutz der
-Marke beansprucht wird, anzugeben sowie, wenn möglich, die Klasse oder die Klassen entsprechend der Klassifikation, die durch das Abkommen von Nizza über die
-Internationale Klassifikation von Waren und Dienstleistungen für die Eintragung
-von Marken4 festgelegt wurde. Macht der Hinterleger diese Angabe nicht, so ordnet
-das Internationale Büro die Waren und Dienstleistungen in die entsprechenden
-Klassen der erwähnten Klassifikation ein. Die vom Hinterleger angegebene Einordnung unterliegt der Prüfung durch das Internationale Büro, das hierbei im Zusammenwirken mit der Ursprungsbehörde vorgeht. Im Fall einer Meinungsverschiedenheit zwischen dieser Behörde und dem Internationalen Büro ist die Ansicht des
-letzteren massgebend.
-
-3
-4
-
-SR 0.232.112.21
-SR 0.232.112.9
 
-3
+<sup>(2)</sup> Der Hinterleger hat die Waren und Dienstleistungen, für die der Schutz der Marke beansprucht wird, anzugeben sowie, wenn möglich, die Klasse oder die Klassen entsprechend der Klassifikation, die durch das Abkommen von Nizza über die Internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken[^4] festgelegt wurde. Macht der Hinterleger diese Angabe nicht, so ordnet das Internationale Büro die Waren und Dienstleistungen in die entsprechenden Klassen der erwähnten Klassifikation ein. Die vom Hinterleger angegebene Einordnung unterliegt der Prüfung durch das Internationale Büro, das hierbei im Zusammenwirken mit der Ursprungsbehörde vorgeht. Im Fall einer Meinungsverschiedenheit zwischen dieser Behörde und dem Internationalen Büro ist die Ansicht des letzteren massgebend.
 
-0.232.112.4
+<sup>(3)</sup> Beansprucht der Hinterleger die Farbe als unterscheidendes Merkmal seiner Marke, so ist er verpflichtet,
 
-Gewerblicher Rechtsschutz
+- i) dies ausdrücklich zu erklären und seinem internationalen Gesuch einen Vermerk beizufügen, der die beanspruchte Farbe oder Farbenzusammenstellung angibt;
+- ii) seinem internationalen Gesuch farbige Darstellungen der Marke beizulegen, die den Mitteilungen des Internationalen Büros beigefügt werden; die Anzahl dieser Darstellungen wird in der Ausführungsordnung bestimmt.
 
-(3) Beansprucht der Hinterleger die Farbe als unterscheidendes Merkmal seiner
-Marke, so ist er verpflichtet,
-i)
+<sup>(4)</sup> Das Internationale Büro trägt die gemäss Artikel 2 hinterlegten Marken sogleich in ein Register ein. Die internationale Registrierung erhält das Datum, an dem das internationale Gesuch bei der Ursprungsbehörde eingegangen ist, sofern das internationale Gesuch innerhalb von zwei Monaten nach diesem Zeitpunkt beim Internationalen Büro eingegangen ist. Ist das internationale Gesuch nicht innerhalb dieser Frist eingegangen, so erhält die internationale Registrierung das Datum, an dem das betreffende internationale Gesuch beim Internationalen Büro eingegangen ist. Das Internationale Büro teilt den beteiligten Behörden unverzüglich die internationale Registrierung mit. Die im internationalen Register eingetragenen Marken werden in einem regelmässig erscheinenden, vom Internationalen Büro herausgegebenen Blatt auf der Grundlage der im internationalen Gesuch enthaltenen Angaben veröffentlicht.
 
-dies ausdrücklich zu erklären und seinem internationalen Gesuch einen Vermerk beizufügen, der die beanspruchte Farbe oder Farbenzusammenstellung
-angibt;
+<sup>(5)</sup> Um die im internationalen Register eingetragenen Marken zur allgemeinen Kenntnis zu bringen, erhält jede Behörde vom Internationalen Büro unentgeltlich eine Anzahl von Stücken des genannten Blattes sowie eine Anzahl von Stücken zu ermässigtem Preis zu den Bedingungen, die von der in Artikel 10 genannten Versammlung (im folgenden als «Versammlung» bezeichnet) festgelegt werden. Diese Bekanntgabe gilt für die Zwecke aller Vertragsparteien als ausreichend; eine weitere Bekanntgabe darf vom Inhaber der internationalen Registrierung nicht verlangt werden.
 
-ii)
+###### Art. 3<sup>bis</sup> Territoriale Wirkung
 
-seinem internationalen Gesuch farbige Darstellungen der Marke beizulegen,
-die den Mitteilungen des Internationalen Büros beigefügt werden; die Anzahl dieser Darstellungen wird in der Ausführungsordnung bestimmt.
+Der Schutz aus der internationalen Registrierung erstreckt sich auf eine Vertragspartei nur auf Antrag der Person, die das internationale Gesuch einreicht oder Inhaber der internationalen Registrierung ist. Ein solcher Antrag kann jedoch nicht für die Vertragspartei gestellt werden, deren Behörde die Ursprungsbehörde ist.
 
-(4) Das Internationale Büro trägt die gemäss Artikel 2 hinterlegten Marken sogleich
-in ein Register ein. Die internationale Registrierung erhält das Datum, an dem das
-internationale Gesuch bei der Ursprungsbehörde eingegangen ist, sofern das internationale Gesuch innerhalb von zwei Monaten nach diesem Zeitpunkt beim Internationalen Büro eingegangen ist. Ist das internationale Gesuch nicht innerhalb dieser
-Frist eingegangen, so erhält die internationale Registrierung das Datum, an dem das
-betreffende internationale Gesuch beim Internationalen Büro eingegangen ist. Das
-Internationale Büro teilt den beteiligten Behörden unverzüglich die internationale
-Registrierung mit. Die im internationalen Register eingetragenen Marken werden in
-einem regelmässig erscheinenden, vom Internationalen Büro herausgegebenen Blatt
-auf der Grundlage der im internationalen Gesuch enthaltenen Angaben veröffentlicht.
-(5) Um die im internationalen Register eingetragenen Marken zur allgemeinen
-Kenntnis zu bringen, erhält jede Behörde vom Internationalen Büro unentgeltlich
-eine Anzahl von Stücken des genannten Blattes sowie eine Anzahl von Stücken zu
-ermässigtem Preis zu den Bedingungen, die von der in Artikel 10 genannten Versammlung (im folgenden als «Versammlung» bezeichnet) festgelegt werden. Diese
-Bekanntgabe gilt für die Zwecke aller Vertragsparteien als ausreichend; eine weitere
-Bekanntgabe darf vom Inhaber der internationalen Registrierung nicht verlangt
-werden.
-Art. 3bis
-
-Territoriale Wirkung
+###### Art. 3<sup>ter</sup> Gesuch um «territoriale Ausdehnung»
 
-Der Schutz aus der internationalen Registrierung erstreckt sich auf eine Vertragspartei nur auf Antrag der Person, die das internationale Gesuch einreicht oder Inhaber der internationalen Registrierung ist. Ein solcher Antrag kann jedoch nicht für
-die Vertragspartei gestellt werden, deren Behörde die Ursprungsbehörde ist.
-Art. 3ter
+<sup>(1)</sup> Jedes Gesuch um Ausdehnung des Schutzes aus der internationalen Registrierung auf eine Vertragspartei ist im internationalen Gesuch besonders zu erwähnen.
 
-Gesuch um «territoriale Ausdehnung»
+<sup>(2)</sup> Ein Gesuch um territoriale Ausdehnung kann auch nach der internationalen Registrierung gestellt werden. Ein solches Gesuch ist auf dem in der Ausführungsordnung vorgeschriebenen Formular einzureichen. Das Internationale Büro trägt es sogleich im Register ein und teilt diese Eintragung unverzüglich der oder den beteiligten Behörden mit. Die Eintragung wird in dem regelmässig erscheinenden Blatt des Internationalen Büros veröffentlicht. Diese territoriale Ausdehnung wird von dem Datum an wirksam, an dem sie im internationalen Register eingetragen wird; sie verliert ihre Wirkung mit dem Erlöschen der internationalen Registrierung, auf die sie sich bezieht.
 
-(1) Jedes Gesuch um Ausdehnung des Schutzes aus der internationalen Registrierung auf eine Vertragspartei ist im internationalen Gesuch besonders zu erwähnen.
-(2) Ein Gesuch um territoriale Ausdehnung kann auch nach der internationalen
-Registrierung gestellt werden. Ein solches Gesuch ist auf dem in der Ausführungsordnung vorgeschriebenen Formular einzureichen. Das Internationale Büro trägt es
-sogleich im Register ein und teilt diese Eintragung unverzüglich der oder den beteiligten Behörden mit. Die Eintragung wird in dem regelmässig erscheinenden Blatt
-des Internationalen Büros veröffentlicht. Diese territoriale Ausdehnung wird von
-4
+###### Art. 4 Wirkungen der internationalen Registrierung
 
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
-
-0.232.112.4
+- (1) a) Von dem Datum der Registrierung oder der Eintragung nach den Bestimmungen der Artikel 3 und 3<sup>ter</sup> an ist die Marke in jeder der beteiligten Vertragsparteien ebenso geschützt, wie wenn sie unmittelbar bei der Behörde dieser Vertragspartei hinterlegt worden wäre. Wurde dem Internationalen Büro keine Schutzverweigerung nach Artikel 5 Absätze 1 und 2 mitgeteilt oder wurde eine nach jenem Artikel mitgeteilte Schutzverweigerung später zurückgenommen, so ist die Marke in der beteiligten Vertragspartei von dem genannten Datum an ebenso geschützt, wie wenn sie von der Behörde dieser Vertragspartei eingetragen worden wäre.
+- b) Die in Artikel 3 vorgesehene Angabe der Klassen der Waren und Dienstleistungen bindet die Vertragsparteien nicht hinsichtlich der Beurteilung des Schutzumfangs der Marke.
 
-dem Datum an wirksam, an dem sie im internationalen Register eingetragen wird;
-sie verliert ihre Wirkung mit dem Erlöschen der internationalen Registrierung, auf
-die sie sich bezieht.
-Art. 4
+<sup>(2)</sup> Jede internationale Registrierung geniesst das durch Artikel 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums[^5] festgelegte Prioritätsrecht, ohne dass es erforderlich ist, die unter Buchstabe D jenes Artikels vorgesehenen Förmlichkeiten zu erfüllen.
 
-Wirkungen der internationalen Registrierung
+###### Art. 4<sup>bis</sup> Ersetzung einer nationalen oder regionalen Eintragung durch eine internationale Registrierung
 
-(1) a) Von dem Datum der Registrierung oder der Eintragung nach den Bestimmungen der Artikel 3 und 3ter an ist die Marke in jeder der beteiligten Vertragsparteien ebenso geschützt, wie wenn sie unmittelbar bei der Behörde
-dieser Vertragspartei hinterlegt worden wäre. Wurde dem Internationalen
-Büro keine Schutzverweigerung nach Artikel 5 Absätze 1 und 2 mitgeteilt
-oder wurde eine nach jenem Artikel mitgeteilte Schutzverweigerung später
-zurückgenommen, so ist die Marke in der beteiligten Vertragspartei von dem
-genannten Datum an ebenso geschützt, wie wenn sie von der Behörde dieser
-Vertragspartei eingetragen worden wäre.
-b)
+<sup>(1)</sup> Ist eine Marke, die Gegenstand einer nationalen oder regionalen Eintragung bei der Behörde einer Vertragspartei ist, auch Gegenstand einer internationalen Registrierung und lauten sowohl die Eintragung als auch die Registrierung auf den Namen derselben Person, so gilt die internationale Registrierung als an die Stelle der nationalen oder regionalen Eintragung getreten, unbeschadet der durch die letzteren erworbenen Rechte, sofern
 
-Die in Artikel 3 vorgesehene Angabe der Klassen der Waren und Dienstleistungen bindet die Vertragsparteien nicht hinsichtlich der Beurteilung des
-Schutzumfangs der Marke.
-
-(2) Jede internationale Registrierung geniesst das durch Artikel 4 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums5 festgelegte Prioritätsrecht, ohne dass es erforderlich ist, die unter Buchstabe D jenes Artikels vorgesehenen Förmlichkeiten zu erfüllen.
-Art. 4bis
-
-Ersetzung einer nationalen oder regionalen Eintragung durch eine
-internationale Registrierung
-
-(1) Ist eine Marke, die Gegenstand einer nationalen oder regionalen Eintragung bei
-der Behörde einer Vertragspartei ist, auch Gegenstand einer internationalen Registrierung und lauten sowohl die Eintragung als auch die Registrierung auf den Namen
-derselben Person, so gilt die internationale Registrierung als an die Stelle der nationalen oder regionalen Eintragung getreten, unbeschadet der durch die letzteren
-erworbenen Rechte, sofern
-i)
-
-der Schutz aus der internationalen Registrierung sich nach Artikel 3ter Absatz 1 oder 2 auf die betreffende Vertragspartei erstreckt,
-
-ii)
-
-alle in der nationalen oder regionalen Eintragung aufgeführten Waren und
-Dienstleistungen auch in der internationalen Registrierung in Bezug auf die
-betreffende Vertragspartei aufgeführt sind,
-
-iii) diese Ausdehnung nach dem Datum der nationalen oder regionalen Eintragung wirksam wird.
-(2) Die in Absatz 1 bezeichnete Behörde hat auf Antrag die internationale Registrierung in ihrem Register zu vermerken.
-
-5
-
-SR 0.232.04
-
-5
-
-0.232.112.4
-Art. 5
-
-Gewerblicher Rechtsschutz
-
-Schutzverweigerung und Ungültigerklärung der Wirkungen der
-internationalen Registrierung in Bezug auf bestimmte
-Vertragsparteien
-
-(1) Soweit die geltenden Rechtsvorschriften sie dazu ermächtigen, hat die Behörde
-einer Vertragspartei, der das Internationale Büro eine Ausdehnung des sich aus der
-internationalen Registrierung ergebenden Schutzes auf die Vertragspartei nach Artikel 3ter Absatz 1 oder 2 mitgeteilt hat, das Recht, in einer Mitteilung der Schutzverweigerung zu erklären, dass der Marke, die Gegenstand dieser Ausdehnung ist, der
-Schutz in der betreffenden Vertragspartei nicht gewährt werden kann. Eine solche
-Schutzverweigerung kann nur auf Gründe gestützt werden, die nach der Pariser
-Verbandsübereinkunft zum Schutz des gewerblichen Eigentums6 im Fall einer
-unmittelbar bei der Behörde, welche die Schutzverweigerung mitteilt, hinterlegten
-Marke anwendbar wären. Der Schutz darf jedoch weder ganz noch teilweise allein
-deshalb verweigert werden, weil die geltenden Rechtsvorschriften die Eintragung
-nur für eine beschränkte Anzahl von Klassen oder für eine beschränkte Anzahl von
-Waren oder Dienstleistungen zulassen.
-(2) a) Die Behörden, die von diesem Recht Gebrauch machen wollen, teilen dem
-Internationalen Büro ihre Schutzverweigerung unter Angabe aller Gründe
-innerhalb der Frist mit, die in den für diese Behörden geltenden Rechtsvorschriften vorgesehen ist, spätestens jedoch, vorbehaltlich der Buchstaben b
-und c, vor Ablauf eines Jahres nach dem Zeitpunkt, zu dem die in Absatz 1
-genannte Mitteilung der Ausdehnung dieser Behörde vom Internationalen
-Büro übersandt worden ist.
-
-6
-7
-
-6
-
-b)
-
-Ungeachtet des Buchstabens a kann jede Vertragspartei erklären, dass für
-internationale Registrierungen aufgrund dieses Protokolls die unter Buchstabe a genannte Frist von einem Jahr durch 18 Monate ersetzt wird.
-
-c)
-
-In dieser Erklärung kann ausserdem festgelegt werden, dass eine Schutzverweigerung, die sich aus einem Widerspruch gegen die Schutzgewährung ergeben kann, von der Behörde der betreffenden Vertragspartei dem Internationalen Büro nach Ablauf der Frist von 18 Monaten mitgeteilt werden
-kann. Eine solche Behörde kann hinsichtlich einer vorgenommenen internationalen Registrierung eine Schutzverweigerung nach Ablauf der Frist von
-18 Monaten nur dann mitteilen, wenn
-i) sie vor Ablauf der Frist von 18 Monaten das Internationale Büro über
-die Möglichkeit unterrichtet hat, dass Widersprüche nach Ablauf der
-Frist von 18 Monaten eingelegt werden können, und
-ii)7 die Mitteilung der auf einen Widerspruch gestützten Schutzverweigerung innerhalb einer Frist von einem Monat nach Ablauf der Widerspruchsfrist gemacht wird, in jedem Fall jedoch spätestens sieben Monate nach dem Zeitpunkt, an dem die Widerspruchsfrist beginnt.
-
-SR 0.232.04
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands am 3. Okt. 2006
-(AS 2007 2867).
-
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
-
-d)
-
-0.232.112.4
-
-Eine Erklärung nach den Buchstaben b oder c kann in den in Artikel 14 Absatz 2 genannten Urkunden abgegeben werden; der Zeitpunkt des Wirksamwerdens der Erklärung ist derselbe wie der Zeitpunkt des Inkrafttretens
-dieses Protokolls für den Staat oder die zwischenstaatliche Organisation,
-welche die Erklärung abgegeben haben. Eine solche Erklärung kann auch
-später abgegeben werden; in diesem Fall wird die Erklärung drei Monate
-nach ihrem Eingang beim Generaldirektor der Organisation (im folgenden
-als «Generaldirektor» bezeichnet) oder zu einem in der Erklärung angegebenen späteren Zeitpunkt in Bezug auf jede internationale Registrierung wirksam, deren Datum mit dem Zeitpunkt des Wirksamwerdens der Erklärung
-übereinstimmt oder deren Datum nach diesem Zeitpunkt liegt.
-
-e)8 Nach Ablauf von zehn Jahren nach Inkrafttreten dieses Protokolls prüft die
-Versammlung die Arbeitsweise des unter den Buchstaben ad errichteten
-Systems. Danach können die Bestimmungen dieser Buchstaben durch einstimmigen Beschluss der Versammlung geändert werden9.
-(3) Das Internationale Büro übermittelt dem Inhaber der internationalen Registrierung unverzüglich ein Exemplar der Mitteilung der Schutzverweigerung. Der betreffende Inhaber hat dieselben Rechtsmittel, wie wenn er die Marke unmittelbar bei der
-Behörde hinterlegt hätte, die ihre Schutzverweigerung mitgeteilt hat. Ist das Internationale Büro nach Absatz 2 Buchstabe c Ziffer i unterrichtet worden, so leitet es
-diese Information unverzüglich an den Inhaber der internationalen Registrierung
-weiter.
-(4) Das Internationale Büro teilt jeder interessierten Person auf Antrag die Gründe
-für die Schutzverweigerung mit.
-(5) Die Behörden, die hinsichtlich einer vorgenommenen internationalen Registrierung dem Internationalen Büro keine vorläufige oder endgültige Schutzverweigerung nach Absatz 1 und 2 mitgeteilt haben, verlieren für diese internationale Registrierung die Vergünstigung des in Absatz 1 vorgesehenen Rechts.
-(6) Die zuständigen Behörden einer Vertragspartei dürfen die Wirkung einer internationalen Registrierung im Gebiet einer Vertragspartei nicht für ungültig erklären,
-ohne dem Inhaber der internationalen Registrierung Gelegenheit gegeben zu haben,
-seine Rechte rechtzeitig geltend zu machen. Die Ungültigerklärung ist dem Internationalen Büro mitzuteilen.
-Art. 5bis
-
-Belege für die Rechtmässigkeit des Gebrauchs gewisser
-Markenbestandteile
-
-Die Belege für die Rechtmässigkeit des Gebrauchs gewisser Markenbestandteile,
-wie Wappen, Wappenschilde, Bildnisse, Auszeichnungen, Titel, Handels- oder Per8
-9
-
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands am 3. Okt. 2006
-(AS 2007 2867).
-Erklärende Deklaration der Versammlung des Madrider Verbands:
-«Der Artikel 5.2)e) des Protokolls ist so zu verstehen, dass die Versammlung erlaubt, den
-Ablauf des von den Unterabsätzen a)–d) eingeführten Systems weiterzuprüfen. Es wird
-präzisiert, dass für jegliche Änderung dieser Bestimmungen eine einstimmige Entscheidung der Versammlung nötig ist.»
-
-7
-
-0.232.112.4
-
-Gewerblicher Rechtsschutz
-
-sonennamen, die anders lauten als der des Hinterlegers, oder andere Inschriften
-ähnlicher Art, die von den Behörden der Vertragsparteien etwa angefordert werden,
-sind von jeder Beglaubigung sowie von jeder anderen Bestätigung als der der Ursprungsbehörde befreit.
-Art. 5ter
-
-Abschriften der im internationalen Register eingetragenen
-Angaben; Recherchen nach älteren Registrierungen; Auszüge
-aus dem internationalen Register
-
-(1) Das Internationale Büro übermittelt auf Antrag jedermann gegen Zahlung einer
-in der Ausführungsordnung festgesetzten Gebühr eine Abschrift der im Register
-eingetragenen Angaben über eine bestimmte Marke.
-(2) Das Internationale Büro kann gegen Entgelt auch Recherchen nach älteren Marken vornehmen, die Gegenstand internationaler Registrierungen sind.
-(3) Die zur Vorlage bei einer der Vertragsparteien beantragten Auszüge aus dem
-internationalen Register sind von jeder Beglaubigung befreit.
-Art. 6
-
-Dauer der Gültigkeit der internationalen Registrierung;
-Abhängigkeit und Unabhängigkeit der internationalen
-Registrierung
-
-(1) Die Registrierung einer Marke beim Internationalen Büro erfolgt für zehn Jahre
-mit der Möglichkeit der Erneuerung unter den in Artikel 7 festgesetzten Bedingungen.
-(2) Mit dem Ablauf einer Frist von fünf Jahren von dem Datum der internationalen
-Registrierung an wird diese, vorbehaltlich der folgenden Bestimmungen, vom Basisgesuch oder der sich aus ihr ergebenden Eintragung beziehungsweise von der Basiseintragung unabhängig.
-(3) Der durch die internationale Registrierung erlangte Schutz, gleichgültig ob die
-Registrierung Gegenstand einer Übertragung gewesen ist oder nicht, kann nicht
-mehr in Anspruch genommen werden, wenn vor Ablauf von fünf Jahren von dem
-Datum der internationalen Registrierung an das Basisgesuch oder die sich aus ihr
-ergebende Eintragung beziehungsweise die Basiseintragung in Bezug auf alle oder
-einige der in der internationalen Registrierung aufgeführten Waren und Dienstleistungen zurückgenommen wurde, verfallen ist, auf sie verzichtet wurde oder Gegenstand einer rechtskräftigen Zurückweisung, Nichtigerklärung, Löschung oder Ungültigerklärung gewesen ist. Dasselbe gilt, wenn
-i)
-
-ein Rechtsmittel gegen eine Entscheidung, welche die Wirkung des Basisgesuchs zurückweist,
-
-ii)
-
-ein Verfahren, in dem die Rücknahme des Basisgesuchs oder die Nichtigerklärung, Löschung oder Ungültigerklärung der sich aus dem Basisgesuch
-ergebenden Eintragung oder der Basiseintragung beantragt wird, oder
-
-iii) ein Widerspruch gegen das Basisgesuch
-nach Ablauf der Fünfjahresfrist zu einer rechtskräftigen Zurückweisung, Nichterklärung, Löschung oder Ungültigerklärung oder zu der Anordnung der Rücknahme des
-Basisgesuchs oder der sich aus ihr ergebenden Eintragung beziehungsweise der
-8
-
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
-
-0.232.112.4
-
-Basiseintragung führt, sofern ein solches Rechtsmittel, ein solches Verfahren oder
-ein solcher Widerspruch vor Ablauf der genannten Frist eingeleitet wurde. Dasselbe
-gilt auch, wenn nach Ablauf der Fünfjahresfrist das Basisgesuch zurückgenommen
-oder auf die sich aus dem Basisgesuch ergebende Eintragung oder auf die Basiseintragung verzichtet wird, sofern zum Zeitpunkt der Rücknahme oder des Verzichts
-das betreffende Gesuch oder die Eintragung Gegenstand eines unter der Ziffer i, ii
-oder iii genannten Verfahrens war und ein solches Verfahren vor Ablauf der genannten Frist eingeleitet worden war.
-(4) Die Ursprungsbehörde teilt dem Internationalen Büro entsprechend der Ausführungsordnung die nach Absatz 3 massgeblichen Tatsachen und Entscheidungen mit,
-und das Internationale Büro unterrichtet entsprechend der Ausführungsordnung die
-Beteiligten und veranlasst entsprechende Veröffentlichungen. Die Ursprungsbehörde
-fordert gegebenenfalls das Internationale Büro auf, die internationale Registrierung
-im anwendbaren Umfang zu löschen, und das Internationale Büro verfährt demgemäss.
-Art. 7
-
-Erneuerung der internationalen Registrierung
-
-(1) Die internationale Registrierung kann für einen Zeitraum von zehn Jahren nach
-Ablauf des vorangegangenen Zeitraums durch einfache Zahlung der Grundgebühr
-und, vorbehaltlich des Artikels 8 Absatz 7, der Zusatz- und Ergänzungsgebühren, die
-in Artikel 8 Absatz 2 vorgesehen sind, erneuert werden.
-(2) Die Erneuerung darf nicht zu einer Änderung der internationalen Registrierung
-in ihrer letzten Fassung führen.
-(3) Sechs Monate vor Ablauf der Schutzfrist erinnert das Internationale Büro den
-Inhaber der internationalen Registrierung und gegebenenfalls seinen Vertreter durch
-Zusendung einer offiziösen Mitteilung an den genauen Zeitpunkt dieses Ablaufs.
-(4) Gegen Zahlung einer in der Ausführungsordnung festgesetzten Zuschlagsgebühr
-wird eine Nachfrist von sechs Monaten für die Erneuerung der internationalen Registrierung gewährt.
-Art. 8
-
-Gebühren für das internationale Gesuch und die internationale
-Registrierung
-
-(1) Die Ursprungsbehörde kann nach eigenem Ermessen eine Gebühr festsetzen und
-zu ihren Gunsten vom Hinterleger oder dem Inhaber der internationalen Registrierung im Zusammenhang mit dem Einreichen des internationalen Gesuchs oder der
-Erneuerung der internationalen Registrierung erheben.
-(2) Vor der Registrierung einer Marke beim Internationalen Büro ist eine internationale Gebühr zu entrichten, die sich, vorbehaltlich des Absatzes 7 Buchstabe a, zusammensetzt aus
-i)
-
-einer Grundgebühr,
-
-ii)
-
-einer Zusatzgebühr für jede die dritte Klasse übersteigende Klasse der internationalen Klassifikation, in welche die Waren oder Dienstleistungen eingeordnet werden, auf die sich die Marke bezieht,
-9
-
-0.232.112.4
-
-Gewerblicher Rechtsschutz
-
-iii) einer Ergänzungsgebühr für jedes Gesuch um Ausdehnung des Schutzes gemäss Artikel 3ter.
-(3) Die in Absatz 2 Ziffer ii geregelte Zusatzgebühr kann jedoch, ohne dass sich
-dies auf das Datum der internationalen Registrierung auswirkt, innerhalb der in der
-Ausführungsordnung festgesetzten Frist entrichtet werden, wenn die Anzahl der
-Klassen der Waren oder Dienstleistungen vom Internationalen Büro festgesetzt oder
-bestritten worden ist. Ist bei Ablauf der genannten Frist die Zusatzgebühr nicht
-entrichtet oder das Verzeichnis der Waren oder Dienstleistungen vom Hinterleger
-nicht in dem erforderlichen Umfang eingeschränkt worden, so gilt das internationale
-Gesuch als zurückgenommen.
-(4) Der jährliche Gesamtbetrag der verschiedenen Einnahmen aus der internationalen Registrierung, mit Ausnahme der Einnahmen aus den in Absatz 2 Ziffern ii und
-iii genannten Gebühren, wird nach Abzug der durch die Durchführung dieses Protokolls verursachten Kosten und Aufwendungen vom Internationalen Büro zu gleichen
-Teilen unter die Vertragsparteien verteilt.
-(5) Die sich aus den Zusatzgebühren gemäss Absatz 2 Ziffer ii ergebenden Beträge
-werden nach Ablauf jedes Jahres unter die beteiligten Vertragsparteien im Verhältnis
-zur Anzahl der Marken verteilt, für die während des abgelaufenen Jahres in jeder
-dieser Vertragsparteien der Schutz beantragt worden ist; soweit es sich um Vertragsparteien mit einer Prüfung handelt, wird diese Anzahl mit einem Koeffizienten
-vervielfacht, der in der Ausführungsordnung festgesetzt wird.
-(6) Die sich aus den Ergänzungsgebühren gemäss Absatz 2 Ziffer iii ergebenden
-Beträge werden nach den Regeln des Absatzes 5 verteilt.
-(7) a) Jede Vertragspartei kann erklären, dass sie im Zusammenhang mit jeder
-internationalen Registrierung, in der sie nach Artikel 3ter genannt wird, und
-im Zusammenhang mit jeder Erneuerung einer solchen internationalen Registrierung anstelle eines Anteils an den Einnahmen aus den Zusatz- und Ergänzungsgebühren eine Gebühr zu erhalten wünscht (im folgenden als «individuelle Gebühr» bezeichnet), deren Betrag in der Erklärung anzugeben ist
-und in weiteren Erklärungen geändert werden kann; dieser Betrag darf nicht
-höher sein als der Gegenwert des Betrags, den die Behörde der betreffenden
-Vertragspartei vom Hinterleger für eine zehnjährige Eintragung oder vom
-Inhaber einer Eintragung für eine zehnjährige Erneuerung der Eintragung der
-Marke im Register dieser Behörde zu erhalten berechtigt wäre, wobei der
-Betrag um die Einsparungen verringert wird, die sich aus dem internationalen Verfahren ergeben. Ist eine individuelle Gebühr zu zahlen, so sind
-i) keine der in Absatz 2 Ziffer ii genannten Zusatzgebühren zu zahlen,
-falls nur solche Vertragsparteien nach Artikel 3ter genannt worden sind,
-die eine Erklärung nach diesem Buchstaben abgegeben haben, und
-ii) keine der in Absatz 2 Ziffer iii genannten Ergänzungsgebühren in Bezug auf eine Vertragspartei zu zahlen, die eine Erklärung nach diesem
-Buchstaben abgegeben hat.
-b)
-
-10
-
-Eine Erklärung nach Buchstabe a kann in den in Artikel 14 Absatz 2 genannten Urkunden abgegeben werden; der Zeitpunkt des Wirksamwerdens der
-Erklärung ist derselbe wie der Zeitpunkt des Inkrafttretens dieses Protokolls
-
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
-
-0.232.112.4
-
-für den Staat oder die zwischenstaatliche Organisation, welche die Erklärung
-abgegeben haben. Eine solche Erklärung kann auch später abgegeben werden; in diesem Fall wird die Erklärung drei Monate nach ihrem Eingang
-beim Generaldirektor oder zu einem in der Erklärung angegebenen späteren
-Zeitpunkt in Bezug auf jede internationale Registrierung wirksam, deren Datum mit dem Zeitpunkt des Wirksamwerdens der Erklärung übereinstimmt
-oder deren Datum nach diesem Zeitpunkt liegt.
-Art. 9
-
-Eintragung einer Änderung des Inhabers einer internationalen
-Registrierung
-
-Auf Antrag der Person, auf deren Namen die internationale Registrierung lautet,
-oder auf Antrag einer beteiligten Behörde, der von Amts wegen oder auf Antrag
-eines Beteiligten gestellt wird, trägt das Internationale Büro im internationalen
-Register jede Änderung des Inhabers der betreffenden Registrierung in Bezug auf
-alle oder einige der Vertragsparteien ein, in deren Gebiet die Registrierung wirksam
-ist, und in Bezug auf alle oder einige der in der Registrierung aufgeführten Waren
-und Dienstleistungen, sofern der neue Inhaber eine Person ist, die nach Artikel 2
-Absatz 1 berechtigt ist, internationale Gesuche einzureichen.
-Art. 9bis
-
-Bestimmte Eintragungen bei einer internationalen Registrierung
+- i) der Schutz aus der internationalen Registrierung sich nach Artikel 3<sup>ter</sup> Absatz 1 oder 2 auf die betreffende Vertragspartei erstreckt,
+- ii) alle in der nationalen oder regionalen Eintragung aufgeführten Waren und Dienstleistungen auch in der internationalen Registrierung in Bezug auf die betreffende Vertragspartei aufgeführt sind,
+- iii) diese Ausdehnung nach dem Datum der nationalen oder regionalen Eintragung wirksam wird.
+
+<sup>(2)</sup> Die in Absatz 1 bezeichnete Behörde hat auf Antrag die internationale Registrierung in ihrem Register zu vermerken.
+
+###### Art. 5 Schutzverweigerung und Ungültigerklärung der Wirkungen der <br>internationalen Registrierung in Bezug auf bestimmte <br>Vertragsparteien
+
+<sup>(1)</sup> Soweit die geltenden Rechtsvorschriften sie dazu ermächtigen, hat die Behörde einer Vertragspartei, der das Internationale Büro eine Ausdehnung des sich aus der internationalen Registrierung ergebenden Schutzes auf die Vertragspartei nach Artikel 3<sup>ter</sup> Absatz 1 oder 2 mitgeteilt hat, das Recht, in einer Mitteilung der Schutzverweigerung zu erklären, dass der Marke, die Gegenstand dieser Ausdehnung ist, der Schutz in der betreffenden Vertragspartei nicht gewährt werden kann. Eine solche Schutzverweigerung kann nur auf Gründe gestützt werden, die nach der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums[^6] im Fall einer unmittelbar bei der Behörde, welche die Schutzverweigerung mitteilt, hinterlegten Marke anwendbar wären. Der Schutz darf jedoch weder ganz noch teilweise allein deshalb verweigert werden, weil die geltenden Rechtsvorschriften die Eintragung nur für eine beschränkte Anzahl von Klassen oder für eine beschränkte Anzahl von Waren oder Dienstleistungen zulassen.
+
+- (2) a) Die Behörden, die von diesem Recht Gebrauch machen wollen, teilen dem Internationalen Büro ihre Schutzverweigerung unter Angabe aller Gründe innerhalb der Frist mit, die in den für diese Behörden geltenden Rechtsvorschriften vorgesehen ist, spätestens jedoch, vorbehaltlich der Buchstaben b und c, vor Ablauf eines Jahres nach dem Zeitpunkt, zu dem die in Absatz 1 genannte Mitteilung der Ausdehnung dieser Behörde vom Internationalen Büro übersandt worden ist.
+- b) Ungeachtet des Buchstabens a kann jede Vertragspartei erklären, dass für internationale Registrierungen aufgrund dieses Protokolls die unter Buchstabe a genannte Frist von einem Jahr durch 18 Monate ersetzt wird.
+- c) In dieser Erklärung kann ausserdem festgelegt werden, dass eine Schutzverweigerung, die sich aus einem Widerspruch gegen die Schutzgewährung ergeben kann, von der Behörde der betreffenden Vertragspartei dem Internationalen Büro nach Ablauf der Frist von 18 Monaten mitgeteilt werden kann. Eine solche Behörde kann hinsichtlich einer vorgenommenen internationalen Registrierung eine Schutzverweigerung nach Ablauf der Frist von 18 Monaten nur dann mitteilen, wenn
+  - i) sie vor Ablauf der Frist von 18 Monaten das Internationale Büro über die Möglichkeit unterrichtet hat, dass Widersprüche nach Ablauf der Frist von 18 Monaten eingelegt werden können, und
+  - ii)[^7] die Mitteilung der auf einen Widerspruch gestützten Schutzverweigerung innerhalb einer Frist von einem Monat nach Ablauf der Widerspruchsfrist gemacht wird, in jedem Fall jedoch spätestens sieben Monate nach dem Zeitpunkt, an dem die Widerspruchsfrist beginnt.
+- d) Eine Erklärung nach den Buchstaben b oder c kann in den in Artikel 14 Absatz 2 genannten Urkunden abgegeben werden; der Zeitpunkt des Wirksamwerdens der Erklärung ist derselbe wie der Zeitpunkt des Inkrafttretens dieses Protokolls für den Staat oder die zwischenstaatliche Organisation, welche die Erklärung abgegeben haben. Eine solche Erklärung kann auch später abgegeben werden; in diesem Fall wird die Erklärung drei Monate nach ihrem Eingang beim Generaldirektor der Organisation (im folgenden als «Generaldirektor» bezeichnet) oder zu einem in der Erklärung angegebenen späteren Zeitpunkt in Bezug auf jede internationale Registrierung wirksam, deren Datum mit dem Zeitpunkt des Wirksamwerdens der Erklärung übereinstimmt oder deren Datum nach diesem Zeitpunkt liegt.
+- e)[^8] Nach Ablauf von zehn Jahren nach Inkrafttreten dieses Protokolls prüft die Versammlung die Arbeitsweise des unter den Buchstaben a−d errichteten Systems. Danach können die Bestimmungen dieser Buchstaben durch einstimmigen Beschluss der Versammlung geändert werden[^9].
+
+<sup>(3)</sup> Das Internationale Büro übermittelt dem Inhaber der internationalen Registrierung unverzüglich ein Exemplar der Mitteilung der Schutzverweigerung. Der betreffende Inhaber hat dieselben Rechtsmittel, wie wenn er die Marke unmittelbar bei der Behörde hinterlegt hätte, die ihre Schutzverweigerung mitgeteilt hat. Ist das Internationale Büro nach Absatz 2 Buchstabe c Ziffer i unterrichtet worden, so leitet es diese Information unverzüglich an den Inhaber der internationalen Registrierung weiter.
+
+<sup>(4)</sup> Das Internationale Büro teilt jeder interessierten Person auf Antrag die Gründe für die Schutzverweigerung mit.
+
+<sup>(5)</sup> Die Behörden, die hinsichtlich einer vorgenommenen internationalen Registrierung dem Internationalen Büro keine vorläufige oder endgültige Schutzverweigerung nach Absatz 1 und 2 mitgeteilt haben, verlieren für diese internationale Registrierung die Vergünstigung des in Absatz 1 vorgesehenen Rechts.
+
+<sup>(6)</sup> Die zuständigen Behörden einer Vertragspartei dürfen die Wirkung einer internationalen Registrierung im Gebiet einer Vertragspartei nicht für ungültig erklären, ohne dem Inhaber der internationalen Registrierung Gelegenheit gegeben zu haben, seine Rechte rechtzeitig geltend zu machen. Die Ungültigerklärung ist dem Internationalen Büro mitzuteilen.
+
+###### Art. 5<sup>bis</sup> Belege für die Rechtmässigkeit des Gebrauchs gewisser <br>Markenbestandteile
+
+Die Belege für die Rechtmässigkeit des Gebrauchs gewisser Markenbestandteile, wie Wappen, Wappenschilde, Bildnisse, Auszeichnungen, Titel, Handels- oder Personennamen, die anders lauten als der des Hinterlegers, oder andere Inschriften ähnlicher Art, die von den Behörden der Vertragsparteien etwa angefordert werden, sind von jeder Beglaubigung sowie von jeder anderen Bestätigung als der der Ursprungsbehörde befreit.
+
+###### Art. 5<sup>ter</sup> Abschriften der im internationalen Register eingetragenen <br>Angaben; Recherchen nach älteren Registrierungen; Auszüge <br>aus dem internationalen Register
+
+<sup>(1)</sup> Das Internationale Büro übermittelt auf Antrag jedermann gegen Zahlung einer in der Ausführungsordnung festgesetzten Gebühr eine Abschrift der im Register eingetragenen Angaben über eine bestimmte Marke.
+
+<sup>(2)</sup> Das Internationale Büro kann gegen Entgelt auch Recherchen nach älteren Marken vornehmen, die Gegenstand internationaler Registrierungen sind.
+
+<sup>(3)</sup> Die zur Vorlage bei einer der Vertragsparteien beantragten Auszüge aus dem internationalen Register sind von jeder Beglaubigung befreit.
+
+###### Art. 6 Dauer der Gültigkeit der internationalen Registrierung; <br>Abhängigkeit und Unabhängigkeit der internationalen <br>Registrierung
+
+<sup>(1)</sup> Die Registrierung einer Marke beim Internationalen Büro erfolgt für zehn Jahre mit der Möglichkeit der Erneuerung unter den in Artikel 7 festgesetzten Bedingungen.
+
+<sup>(2)</sup> Mit dem Ablauf einer Frist von fünf Jahren von dem Datum der internationalen Registrierung an wird diese, vorbehaltlich der folgenden Bestimmungen, vom Basisgesuch oder der sich aus ihr ergebenden Eintragung beziehungsweise von der Basiseintragung unabhängig.
+
+<sup>(3)</sup> Der durch die internationale Registrierung erlangte Schutz, gleichgültig ob die Registrierung Gegenstand einer Übertragung gewesen ist oder nicht, kann nicht mehr in Anspruch genommen werden, wenn vor Ablauf von fünf Jahren von dem Datum der internationalen Registrierung an das Basisgesuch oder die sich aus ihr ergebende Eintragung beziehungsweise die Basiseintragung in Bezug auf alle oder einige der in der internationalen Registrierung aufgeführten Waren und Dienstleistungen zurückgenommen wurde, verfallen ist, auf sie verzichtet wurde oder Gegenstand einer rechtskräftigen Zurückweisung, Nichtigerklärung, Löschung oder Ungültigerklärung gewesen ist. Dasselbe gilt, wenn
+
+- i) ein Rechtsmittel gegen eine Entscheidung, welche die Wirkung des Basisgesuchs zurückweist,
+- ii) ein Verfahren, in dem die Rücknahme des Basisgesuchs oder die Nichtigerklärung, Löschung oder Ungültigerklärung der sich aus dem Basisgesuch ergebenden Eintragung oder der Basiseintragung beantragt wird, oder
+- iii) ein Widerspruch gegen das Basisgesuch
+
+nach Ablauf der Fünfjahresfrist zu einer rechtskräftigen Zurückweisung, Nichterklärung, Löschung oder Ungültigerklärung oder zu der Anordnung der Rücknahme des Basisgesuchs oder der sich aus ihr ergebenden Eintragung beziehungsweise der Basiseintragung führt, sofern ein solches Rechtsmittel, ein solches Verfahren oder ein solcher Widerspruch vor Ablauf der genannten Frist eingeleitet wurde. Dasselbe gilt auch, wenn nach Ablauf der Fünfjahresfrist das Basisgesuch zurückgenommen oder auf die sich aus dem Basisgesuch ergebende Eintragung oder auf die Basiseintragung verzichtet wird, sofern zum Zeitpunkt der Rücknahme oder des Verzichts das betreffende Gesuch oder die Eintragung Gegenstand eines unter der Ziffer i, ii oder iii genannten Verfahrens war und ein solches Verfahren vor Ablauf der genannten Frist eingeleitet worden war.
+
+<sup>(4)</sup> Die Ursprungsbehörde teilt dem Internationalen Büro entsprechend der Ausführungsordnung die nach Absatz 3 massgeblichen Tatsachen und Entscheidungen mit, und das Internationale Büro unterrichtet entsprechend der Ausführungsordnung die Beteiligten und veranlasst entsprechende Veröffentlichungen. Die Ursprungsbehörde fordert gegebenenfalls das Internationale Büro auf, die internationale Registrierung im anwendbaren Umfang zu löschen, und das Internationale Büro verfährt demgemäss.
+
+###### Art. 7 Erneuerung der internationalen Registrierung
+
+<sup>(1)</sup> Die internationale Registrierung kann für einen Zeitraum von zehn Jahren nach Ablauf des vorangegangenen Zeitraums durch einfache Zahlung der Grundgebühr und, vorbehaltlich des Artikels 8 Absatz 7, der Zusatz- und Ergänzungsgebühren, die in Artikel 8 Absatz 2 vorgesehen sind, erneuert werden.
+
+<sup>(2)</sup> Die Erneuerung darf nicht zu einer Änderung der internationalen Registrierung in ihrer letzten Fassung führen.
+
+<sup>(3)</sup> Sechs Monate vor Ablauf der Schutzfrist erinnert das Internationale Büro den Inhaber der internationalen Registrierung und gegebenenfalls seinen Vertreter durch Zusendung einer offiziösen Mitteilung an den genauen Zeitpunkt dieses Ablaufs.
+
+<sup>(4)</sup> Gegen Zahlung einer in der Ausführungsordnung festgesetzten Zuschlagsgebühr wird eine Nachfrist von sechs Monaten für die Erneuerung der internationalen Registrierung gewährt.
+
+###### Art. 8 Gebühren für das internationale Gesuch und die internationale <br>Registrierung
+
+<sup>(1)</sup> Die Ursprungsbehörde kann nach eigenem Ermessen eine Gebühr festsetzen und zu ihren Gunsten vom Hinterleger oder dem Inhaber der internationalen Registrierung im Zusammenhang mit dem Einreichen des internationalen Gesuchs oder der Erneuerung der internationalen Registrierung erheben.
+
+<sup>(2)</sup> Vor der Registrierung einer Marke beim Internationalen Büro ist eine internationale Gebühr zu entrichten, die sich, vorbehaltlich des Absatzes 7 Buchstabe a, zusammensetzt aus
+
+- i) einer Grundgebühr,
+- ii) einer Zusatzgebühr für jede die dritte Klasse übersteigende Klasse der internationalen Klassifikation, in welche die Waren oder Dienstleistungen eingeordnet werden, auf die sich die Marke bezieht,
+- iii) einer Ergänzungsgebühr für jedes Gesuch um Ausdehnung des Schutzes gemäss Artikel 3<sup>ter</sup>.
+
+<sup>(3)</sup> Die in Absatz 2 Ziffer ii geregelte Zusatzgebühr kann jedoch, ohne dass sich dies auf das Datum der internationalen Registrierung auswirkt, innerhalb der in der Ausführungsordnung festgesetzten Frist entrichtet werden, wenn die Anzahl der Klassen der Waren oder Dienstleistungen vom Internationalen Büro festgesetzt oder bestritten worden ist. Ist bei Ablauf der genannten Frist die Zusatzgebühr nicht entrichtet oder das Verzeichnis der Waren oder Dienstleistungen vom Hinterleger nicht in dem erforderlichen Umfang eingeschränkt worden, so gilt das internationale Gesuch als zurückgenommen.
+
+<sup>(4)</sup> Der jährliche Gesamtbetrag der verschiedenen Einnahmen aus der internationalen Registrierung, mit Ausnahme der Einnahmen aus den in Absatz 2 Ziffern ii und iii genannten Gebühren, wird nach Abzug der durch die Durchführung dieses Protokolls verursachten Kosten und Aufwendungen vom Internationalen Büro zu gleichen Teilen unter die Vertragsparteien verteilt.
+
+<sup>(5)</sup> Die sich aus den Zusatzgebühren gemäss Absatz 2 Ziffer ii ergebenden Beträge werden nach Ablauf jedes Jahres unter die beteiligten Vertragsparteien im Verhältnis zur Anzahl der Marken verteilt, für die während des abgelaufenen Jahres in jeder dieser Vertragsparteien der Schutz beantragt worden ist; soweit es sich um Vertragsparteien mit einer Prüfung handelt, wird diese Anzahl mit einem Koeffizienten vervielfacht, der in der Ausführungsordnung festgesetzt wird.
+
+<sup>(6)</sup> Die sich aus den Ergänzungsgebühren gemäss Absatz 2 Ziffer iii ergebenden Beträge werden nach den Regeln des Absatzes 5 verteilt.
+
+- (7) a) Jede Vertragspartei kann erklären, dass sie im Zusammenhang mit jeder internationalen Registrierung, in der sie nach Artikel 3<sup>ter</sup> genannt wird, und im Zusammenhang mit jeder Erneuerung einer solchen internationalen Registrierung anstelle eines Anteils an den Einnahmen aus den Zusatz- und Ergänzungsgebühren eine Gebühr zu erhalten wünscht (im folgenden als «individuelle Gebühr» bezeichnet), deren Betrag in der Erklärung anzugeben ist und in weiteren Erklärungen geändert werden kann; dieser Betrag darf nicht höher sein als der Gegenwert des Betrags, den die Behörde der betreffenden Vertragspartei vom Hinterleger für eine zehnjährige Eintragung oder vom Inhaber einer Eintragung für eine zehnjährige Erneuerung der Eintragung der Marke im Register dieser Behörde zu erhalten berechtigt wäre, wobei der Betrag um die Einsparungen verringert wird, die sich aus dem internationalen Verfahren ergeben. Ist eine individuelle Gebühr zu zahlen, so sind
+  - i) keine der in Absatz 2 Ziffer ii genannten Zusatzgebühren zu zahlen, falls nur solche Vertragsparteien nach Artikel 3<sup>ter</sup> genannt worden sind, die eine Erklärung nach diesem Buchstaben abgegeben haben, und
+  - ii) keine der in Absatz 2 Ziffer iii genannten Ergänzungsgebühren in Bezug auf eine Vertragspartei zu zahlen, die eine Erklärung nach diesem Buchstaben abgegeben hat.
+- b) Eine Erklärung nach Buchstabe a kann in den in Artikel 14 Absatz 2 genannten Urkunden abgegeben werden; der Zeitpunkt des Wirksamwerdens der Erklärung ist derselbe wie der Zeitpunkt des Inkrafttretens dieses Protokolls für den Staat oder die zwischenstaatliche Organisation, welche die Erklärung abgegeben haben. Eine solche Erklärung kann auch später abgegeben werden; in diesem Fall wird die Erklärung drei Monate nach ihrem Eingang beim Generaldirektor oder zu einem in der Erklärung angegebenen späteren Zeitpunkt in Bezug auf jede internationale Registrierung wirksam, deren Datum mit dem Zeitpunkt des Wirksamwerdens der Erklärung übereinstimmt oder deren Datum nach diesem Zeitpunkt liegt.
+
+###### Art. 9 Eintragung einer Änderung des Inhabers einer internationalen <br>Registrierung
+
+Auf Antrag der Person, auf deren Namen die internationale Registrierung lautet, oder auf Antrag einer beteiligten Behörde, der von Amts wegen oder auf Antrag eines Beteiligten gestellt wird, trägt das Internationale Büro im internationalen Register jede Änderung des Inhabers der betreffenden Registrierung in Bezug auf alle oder einige der Vertragsparteien ein, in deren Gebiet die Registrierung wirksam ist, und in Bezug auf alle oder einige der in der Registrierung aufgeführten Waren und Dienstleistungen, sofern der neue Inhaber eine Person ist, die nach Artikel 2 Absatz 1 berechtigt ist, internationale Gesuche einzureichen.
+
+###### Art. 9<sup>bis</sup> Bestimmte Eintragungen bei einer internationalen Registrierung
 
 Das Internationale Büro trägt folgendes im internationalen Register ein:
-i)
 
-jede Änderung des Namens oder der Anschrift des Inhabers der internationalen Registrierung,
+- i) jede Änderung des Namens oder der Anschrift des Inhabers der internationalen Registrierung,
+- ii) die Bestellung eines Vertreters des Inhabers der internationalen Registrierung und alle sonstigen massgeblichen Angaben bezüglich des Vertreters,
+- iii) jede Einschränkung der in der internationalen Registrierung aufgeführten Waren und Dienstleistungen in Bezug auf alle oder einige Vertragsparteien,
+- iv) jeden Verzicht, jede Löschung oder jede Ungültigerklärung der internationalen Registrierung in Bezug auf alle oder einige Vertragsparteien,
+- v) alle sonstigen in der Ausführungsordnung festgelegten massgeblichen Angaben über die Rechte an einer Marke, die Gegenstand einer internationalen Registrierung ist.
 
-ii)
+###### Art. 9<sup>ter</sup> Gebühren für bestimmte Eintragungen
 
-die Bestellung eines Vertreters des Inhabers der internationalen Registrierung und alle sonstigen massgeblichen Angaben bezüglich des Vertreters,
+Jede Eintragung aufgrund des Artikels 9 oder 9<sup>bis</sup> kann von der Zahlung einer Gebühr abhängig gemacht werden.
 
-iii) jede Einschränkung der in der internationalen Registrierung aufgeführten
-Waren und Dienstleistungen in Bezug auf alle oder einige Vertragsparteien,
-iv) jeden Verzicht, jede Löschung oder jede Ungültigerklärung der internationalen Registrierung in Bezug auf alle oder einige Vertragsparteien,
-v)
+###### Art. 9<sup>quater</sup> Gemeinsame Behörde für mehrere Vertragsstaaten
 
-alle sonstigen in der Ausführungsordnung festgelegten massgeblichen Angaben über die Rechte an einer Marke, die Gegenstand einer internationalen
-Registrierung ist.
+<sup>(1)</sup> Kommen mehrere Vertragsstaaten überein, ihre innerstaatlichen Gesetze auf dem Gebiet des Markenrechts zu vereinheitlichen, so können sie dem Generaldirektor notifizieren,
 
-Art. 9ter
+- i) dass eine gemeinsame Behörde an die Stelle der nationalen Behörde jedes dieser Länder tritt und
+- ii) dass die Gesamtheit ihrer Hoheitsgebiete für die vollständige oder teilweise Anwendung der diesem Artikel vorhergehenden Bestimmungen sowie der Artikel 9<sup>quinquies</sup> und 9<sup>sexies</sup> als ein Staat gilt.
 
-Gebühren für bestimmte Eintragungen
+<sup>(2)</sup> Diese Notifikation wird erst drei Monate nach dem Zeitpunkt der Benachrichtigung wirksam, die der Generaldirektor den anderen Vertragsparteien darüber zugehen lässt.
 
-Jede Eintragung aufgrund des Artikels 9 oder 9bis kann von der Zahlung einer Gebühr abhängig gemacht werden.
-Art. 9quater
+###### Art. 9<sup>quinquies</sup> Umwandlung einer internationalen Registrierung in <br>nationale oder regionale Gesuche
 
-Gemeinsame Behörde für mehrere Vertragsstaaten
+Wird eine internationale Registrierung auf Antrag der Ursprungsbehörde nach Artikel 6 Absatz 4 für alle oder einige der in der Registrierung aufgeführten Waren und Dienstleistungen gelöscht und reicht die Person, die Inhaber der internationalen Registrierung war, ein Gesuch um Eintragung derselben Marke bei der Behörde einer der Vertragsparteien ein, in deren Gebiet die internationale Registrierung wirksam war, so wird dieses Gesuch so behandelt, als sei es zum Datum der internationalen Registrierung nach Artikel 3 Absatz 4 oder zum Datum der Eintragung der territorialen Ausdehnung nach Artikel 3<sup>ter</sup> Absatz 2 eingereicht worden, und geniesst, falls die internationale Registrierung Priorität genoss, dieselbe Priorität, sofern
 
-(1) Kommen mehrere Vertragsstaaten überein, ihre innerstaatlichen Gesetze auf
-dem Gebiet des Markenrechts zu vereinheitlichen, so können sie dem Generaldirektor notifizieren,
+- i) das Gesuch innerhalb von drei Monaten nach dem Zeitpunkt eingereicht wird, zu dem die internationale Registrierung gelöscht wurde,
+- ii) die im Gesuch aufgeführten Waren und Dienstleistungen in Bezug auf die betroffene Vertragspartei tatsächlich von der in der internationalen Registrierung enthaltenen Liste der Waren und Dienstleistungen erfasst sind und
+- iii) dieses Gesuch allen Vorschriften des geltenden Rechts einschliesslich der Gebührenvorschriften entspricht.
 
-11
+###### Art. 9<sup>sexies</sup>[^10] Beziehungen zwischen Staaten, die Vertragsparteien sowohl dieses Protokolls als auch des Madrider Abkommens <br>(Stockholmer Fassung) sind
 
-0.232.112.4
+- (1) a) In den Beziehungen zwischen Staaten, die Vertragsparteien sowohl dieses Protokolls als auch des Madrider Abkommens (Stockholmer Fassung) sind, findet nur dieses Protokoll Anwendung.
+- b) Ungeachtet des Buchstabens a hat eine Erklärung nach Artikel 5 Absatz 2 Buchstabe b, Artikel 5 Absatz 2 Buchstabe c oder Artikel 8 Absatz 7 dieses Protokolls, die von einem Staat abgegeben wurde, der Vertragspartei sowohl dieses Protokolls als auch des Madrider Abkommens (Stockholmer Fassung) ist, keine Wirkung auf die Beziehungen zu einem anderen Staat, der Vertragspartei sowohl dieses Protokolls als auch des Madrider Abkommens (Stockholmer Fassung) ist.
 
-Gewerblicher Rechtsschutz
+<sup>(2)</sup> Die Versammlung überprüft nach Ablauf von drei Jahren nach dem 1. September 2008 die Anwendung des Absatzes 1 Buchstabe b und kann Absatz 1 Buchstabe b jederzeit danach mit Dreiviertelmehrheit aufheben oder dessen Anwendungsbereich einschränken. Bei der Abstimmung in der Versammlung haben nur solche Staaten das Recht auf Teilnahme an der Abstimmung, die Vertragsparteien sowohl des Madrider Abkommens (Stockholmer Fassung) als auch dieses Protokolls sind.
 
-i)
+###### Art. 10 Versammlung
 
-dass eine gemeinsame Behörde an die Stelle der nationalen Behörde jedes
-dieser Länder tritt und
+- (1) a) Die Vertragsparteien sind Mitglieder derselben Versammlung wie die Länder, die Vertragsparteien des Madrider Abkommens (Stockholmer Fassung) sind.
+- b) Jede Vertragspartei wird in dieser Versammlung durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann.
+- c) Die Kosten jeder Delegation werden von der Vertragspartei getragen, die sie entsandt hat, mit Ausnahme der Reisekosten und der Aufenthaltsentschädigung für einen Delegierten jeder Vertragspartei, die zu Lasten des Verbands gehen.
 
-ii)
+<sup>(2)</sup>
 
-dass die Gesamtheit ihrer Hoheitsgebiete für die vollständige oder teilweise
-Anwendung der diesem Artikel vorhergehenden Bestimmungen sowie der
-Artikel 9quinquies und 9sexies als ein Staat gilt.
+Die Versammlung hat zusätzlich zu den Aufgaben, die sie nach dem Madrider Abkommen (Stockholmer Fassung) wahrnimmt, folgende Aufgaben:
 
-(2) Diese Notifikation wird erst drei Monate nach dem Zeitpunkt der Benachrichtigung wirksam, die der Generaldirektor den anderen Vertragsparteien darüber zugehen lässt.
-Art. 9quinquies
+- i) Sie behandelt alle Angelegenheiten betreffend die Durchführung dieses Protokolls;
+- ii) sie erteilt dem Internationalen Büro Weisungen für die Vorbereitung von Konferenzen zur Revision dieses Protokolls unter gebührender Berücksichtigung der Stellungnahmen der Länder des Verbands, die nicht Vertragsparteien dieses Protokolls sind;
+- iii) sie beschliesst und ändert die Bestimmungen der Ausführungsordnung über die Durchführung dieses Protokolls;
+- iv) sie nimmt sonstige Aufgaben wahr, die sich aus diesem Protokoll ergeben.
+- (3) a) Jede Vertragspartei hat in der Versammlung eine Stimme. In Angelegenheiten, die nur Länder betreffen, die Vertragsparteien des Madrider Abkommens (Stockholmer Fassung) sind, haben Vertragsparteien, die nicht Vertragsparteien jenes Abkommens sind, kein Stimmrecht, während in Angelegenheiten, die nur die Vertragsparteien betreffen, nur diese Stimmrecht haben.
+- b) Die Hälfte der Mitglieder der Versammlung, die in einer bestimmten Angelegenheit Stimmrecht haben, bildet das Quorum für die Zwecke der Abstimmung über diese Angelegenheit.
+- c) Ungeachtet des Buchstabens b kann die Versammlung Beschlüsse fassen, wenn während einer Tagung die Anzahl der in der Versammlung vertretenen Mitglieder, die in einer bestimmten Angelegenheit Stimmrecht haben, zwar weniger als die Hälfte, aber mindestens ein Drittel der in dieser Angelegenheit stimmberechtigten Mitglieder der Versammlung beträgt; jedoch werden diese Beschlüsse mit Ausnahme der Beschlüsse über das Verfahren der Versammlung nur dann wirksam, wenn die folgenden Bedingungen erfüllt sind. Das Internationale Büro benachrichtigt die Mitglieder der Versammlung, die in der genannten Angelegenheit Stimmrecht haben und nicht vertreten waren, über diese Beschlüsse und lädt sie ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt der Benachrichtigung an ihre Stimme oder Stimmenthaltung schriftlich bekanntzugeben. Entspricht nach Ablauf der Frist die Anzahl dieser Mitglieder, die auf diese Weise ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der Anzahl der Mitglieder, die für das Erreichen des Quorums während der Tagung gefehlt hatte, so werden diese Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
+- d) Vorbehaltlich des Artikels 5 Absatz 2 Buchstabe e, des Artikels 9<sup>sexies</sup> Absatz 2 sowie der Artikel 12 und 13 Absatz 2 fasst die Versammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
+- e) Stimmenthaltung gilt nicht als Stimmabgabe.
+- f) Ein Delegierter kann nur ein Mitglied der Versammlung vertreten und in dessen Namen abstimmen.
 
-Umwandlung einer internationalen Registrierung in
-nationale oder regionale Gesuche
+<sup>(4)</sup> Zusätzlich zu dem Zusammentreten zu den im Madrider Abkommen (Stockholmer Fassung) vorgesehenen ordentlichen oder ausserordentlichen Tagungen tritt die Versammlung nach Einberufung durch den Generaldirektor zu einer ausserordentlichen Tagung zusammen, wenn ein Viertel der Mitglieder der Versammlung, die Stimmrecht in den Angelegenheiten haben, deren Aufnahme in die Tagesordnung der Tagung vorgeschlagen wird, dies verlangt. Die Tagesordnung einer solchen ausserordentlichen Tagung wird vom Generaldirektor vorbereitet.
 
-Wird eine internationale Registrierung auf Antrag der Ursprungsbehörde nach Artikel 6 Absatz 4 für alle oder einige der in der Registrierung aufgeführten Waren und
-Dienstleistungen gelöscht und reicht die Person, die Inhaber der internationalen
-Registrierung war, ein Gesuch um Eintragung derselben Marke bei der Behörde
-einer der Vertragsparteien ein, in deren Gebiet die internationale Registrierung
-wirksam war, so wird dieses Gesuch so behandelt, als sei es zum Datum der internationalen Registrierung nach Artikel 3 Absatz 4 oder zum Datum der Eintragung
-der territorialen Ausdehnung nach Artikel 3ter Absatz 2 eingereicht worden, und
-geniesst, falls die internationale Registrierung Priorität genoss, dieselbe Priorität,
-sofern
-i)
+###### Art. 11 Internationales Büro
 
-das Gesuch innerhalb von drei Monaten nach dem Zeitpunkt eingereicht
-wird, zu dem die internationale Registrierung gelöscht wurde,
+<sup>(1)</sup> Die Aufgaben hinsichtlich der internationalen Registrierung sowie die anderen Verwaltungsaufgaben aufgrund oder bezüglich dieses Protokolls werden vom Internationalen Büro wahrgenommen.
 
-ii)
+- (2) a) Das Internationale Büro bereitet nach den Weisungen der Versammlung die Konferenzen zur Revision dieses Protokolls vor.
+- b) Das Internationale Büro kann bei der Vorbereitung solcher Revisionskonferenzen zwischenstaatliche sowie internationale nichtstaatliche Organisationen konsultieren.
+- c) Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne Stimmrecht an den Beratungen dieser Revisionskonferenzen teil.
 
-die im Gesuch aufgeführten Waren und Dienstleistungen in Bezug auf die
-betroffene Vertragspartei tatsächlich von der in der internationalen Registrierung enthaltenen Liste der Waren und Dienstleistungen erfasst sind und
+<sup>(3)</sup> Das Internationale Büro nimmt alle anderen Aufgaben wahr, die ihm bezüglich dieses Protokolls übertragen werden.
 
-iii) dieses Gesuch allen Vorschriften des geltenden Rechts einschliesslich der
-Gebührenvorschriften entspricht.
-Art. 9sexies 10
+###### Art. 12 Finanzen
 
-Beziehungen zwischen Staaten, die Vertragsparteien sowohl dieses
-Protokolls als auch des Madrider Abkommens
-(Stockholmer Fassung) sind
+Soweit die Vertragsparteien betroffen sind, werden die Finanzen des Verbands nach denselben Bestimmungen geregelt, die in Artikel 12 des Madrider Abkommens (Stockholmer Fassung) enthalten sind, wobei jede Bezugnahme auf Artikel 8 jenes Abkommens als Bezugnahme auf Artikel 8 dieses Protokolls gilt. Ausserdem gelten, vorbehaltlich eines gegenteiligen einstimmigen Beschlusses der Versammlung, Vertragsorganisationen für die Zwecke des Artikels 12 Absatz 6 Buchstabe b jenes Abkommens als der Beitragsklasse I (eins) nach der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums[^11] zugehörig.
 
-(1) a) In den Beziehungen zwischen Staaten, die Vertragsparteien sowohl dieses
-Protokolls als auch des Madrider Abkommens (Stockholmer Fassung) sind,
-findet nur dieses Protokoll Anwendung.
-b)
+###### Art. 13 Änderung bestimmter Artikel des Protokolls
 
-10
+<sup>(1)</sup> Vorschläge zur Änderung der Artikel 10, 11, 12 und dieses Artikels können von jeder Vertragspartei oder vom Generaldirektor vorgelegt werden. Die Vorschläge werden vom Generaldirektor mindestens sechs Monate, bevor sie in der Versammlung beraten werden, den Vertragsparteien mitgeteilt.
 
-12
+<sup>(2)</sup> Jede Änderung der in Absatz 1 bezeichneten Artikel wird von der Versammlung beschlossen. Der Beschluss erfordert drei Viertel der abgegebenen Stimmen; jede Änderung des Artikels 10 und dieses Absatzes erfordert jedoch vier Fünftel der abgegebenen Stimmen.
 
-Ungeachtet des Buchstabens a hat eine Erklärung nach Artikel 5 Absatz 2
-Buchstabe b, Artikel 5 Absatz 2 Buchstabe c oder Artikel 8 Absatz 7 dieses
-Protokolls, die von einem Staat abgegeben wurde, der Vertragspartei sowohl
-dieses Protokolls als auch des Madrider Abkommens (Stockholmer Fassung)
-ist, keine Wirkung auf die Beziehungen zu einem anderen Staat, der Ver-
+<sup>(3)</sup> Jede Änderung der in Absatz 1 bezeichneten Artikel tritt einen Monat nach dem Zeitpunkt in Kraft, zu dem die schriftlichen Notifikationen der verfassungsmässig zustande gekommenen Annahme des Änderungsvorschlags von drei Vierteln der Staaten und zwischenstaatlichen Organisationen, die im Zeitpunkt der Beschlussfassung über die Änderung Mitglieder der Versammlung waren und das Recht zur Abstimmung über die Änderung hatten, beim Generaldirektor eingegangen sind. Jede auf diese Weise angenommene Änderung der genannten Artikel bindet alle Staaten und zwischenstaatlichen Organisationen, die im Zeitpunkt des Inkrafttretens der Änderung Vertragsparteien sind oder später werden.
 
-Fassung gemäss Beschluss der Versammlung des Madrider Verbands am 12. Nov. 2007,
-in Kraft seit 1. Sept. 2008 (AS 2009 287).
+###### Art. 14 Möglichkeiten, Vertragspartei des Protokolls zu werden; <br>Inkrafttreten
 
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
+- (1) a) Jeder Staat, der Vertragspartei der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums[^12] ist, kann Vertragspartei dieses Protokolls werden.
+- b)
+  Ferner kann auch jede zwischenstaatliche Organisation Vertragspartei dieses Protokolls werden, wenn die folgenden Voraussetzungen erfüllt sind:
+  - i) mindestens einer der Mitgliedstaaten der betreffenden Organisation ist Vertragspartei der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums;
+  - ii) die betreffende Organisation hat eine regionale Behörde für die Zwecke der Eintragung von Marken mit Wirkung im Gebiet der Organisation, soweit diese Behörde nicht Gegenstand einer Notifikation nach Artikel 9<sup>quater</sup> ist.
 
-0.232.112.4
+<sup>(2)</sup> Jeder Staat oder jede Organisation nach Absatz 1 kann dieses Protokoll unterzeichnen. Jeder dieser Staaten oder jede dieser Organisationen kann, wenn sie das Protokoll unterzeichnet haben, eine Ratifikations-, Annahme- oder Genehmigungsurkunde zu dem Protokoll oder, falls sie dieses Protokoll nicht unterzeichnet haben, eine Beitrittsurkunde zu dem Protokoll hinterlegen.
 
-tragspartei sowohl dieses Protokolls als auch des Madrider Abkommens
-(Stockholmer Fassung) ist.
-(2) Die Versammlung überprüft nach Ablauf von drei Jahren nach dem 1. September 2008 die Anwendung des Absatzes 1 Buchstabe b und kann Absatz 1 Buchstabe
-b jederzeit danach mit Dreiviertelmehrheit aufheben oder dessen Anwendungsbereich einschränken. Bei der Abstimmung in der Versammlung haben nur solche
-Staaten das Recht auf Teilnahme an der Abstimmung, die Vertragsparteien sowohl
-des Madrider Abkommens (Stockholmer Fassung) als auch dieses Protokolls sind.
-Art. 10
+<sup>(3)</sup> Die in Absatz 2 bezeichneten Urkunden werden beim Generaldirektor hinterlegt.
 
-Versammlung
+- (4) a) Dieses Protokoll tritt drei Monate nach der Hinterlegung von vier Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden in Kraft; jedoch muss mindestens eine dieser Urkunden von einem Land, das Vertragspartei des Madrider Abkommens (Stockholmer Fassung) ist, und mindestens eine weitere dieser Urkunden von einem Staat, der nicht Vertragspartei des Madrider Abkommens (Stockholmer Fassung) ist, oder von einer der in Absatz 1 Buchstabe b bezeichneten Organisationen hinterlegt worden sein.
+- b) Für jeden anderen Staat oder jede andere Organisation nach Absatz 1 tritt dieses Protokoll drei Monate nach dem Zeitpunkt in Kraft, zu dem seine Ratifikation, Annahme, Genehmigung oder der Beitritt dazu durch den Generaldirektor notifiziert worden ist.
 
-(1) a) Die Vertragsparteien sind Mitglieder derselben Versammlung wie die Länder, die Vertragsparteien des Madrider Abkommens (Stockholmer Fassung)
-sind.
-b)
+<sup>(5)</sup> Die in Absatz 1 bezeichneten Staaten oder Organisationen können bei der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Protokoll erklären, dass der Schutz aus einer internationalen Registrierung, die vor Inkrafttreten des Protokolls für sie aufgrund des Protokolls bewirkt wurde, auf sie nicht ausgedehnt werden kann.
 
-Jede Vertragspartei wird in dieser Versammlung durch einen Delegierten
-vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt
-werden kann.
+###### Art. 15 Kündigung
 
-c)
+<sup>(1)</sup> Dieses Protokoll bleibt ohne zeitliche Begrenzung in Kraft.
 
-Die Kosten jeder Delegation werden von der Vertragspartei getragen, die sie
-entsandt hat, mit Ausnahme der Reisekosten und der Aufenthaltsentschädigung für einen Delegierten jeder Vertragspartei, die zu Lasten des Verbands
-gehen.
+<sup>(2)</sup> Jede Vertragspartei kann dieses Protokoll durch eine an den Generaldirektor gerichtete Notifikation kündigen.
 
-(2) Die Versammlung hat zusätzlich zu den Aufgaben, die sie nach dem Madrider
-Abkommen (Stockholmer Fassung) wahrnimmt, folgende Aufgaben:
-i)
+<sup>(3)</sup> Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem die Notifikation beim Generaldirektor eingegangen ist.
 
-Sie behandelt alle Angelegenheiten betreffend die Durchführung dieses Protokolls;
+<sup>(4)</sup> Das in diesem Artikel vorgesehene Kündigungsrecht kann von einer Vertragspartei nicht vor Ablauf von fünf Jahren nach dem Zeitpunkt ausgeübt werden, zu dem dieses Protokoll für sie in Kraft getreten ist.
 
-ii)
+- (5) a) Ist eine Marke zum Zeitpunkt des Wirksamwerdens der Kündigung Gegenstand einer internationalen Registrierung mit Wirkung in dem kündigenden Staat oder der kündigenden zwischenstaatlichen Organisation, so kann der Inhaber dieser Registrierung bei der Behörde des kündigenden Staates oder der kündigenden zwischenstaatlichen Organisation ein Gesuch um Eintragung derselben Marke einreichen, das so behandelt wird, als sei es zum Datum der internationalen Registrierung nach Artikel 3 Absatz 4 oder zum Datum der Eintragung der territorialen Ausdehnung nach Artikel 3<sup>ter</sup> Absatz 2 eingereicht worden; es geniesst, falls die internationale Registrierung Priorität genoss, dieselbe Priorität, sofern
+  - i) dieses Gesuch innerhalb von zwei Jahren nach dem Zeitpunkt eingereicht wird, zu dem die Kündigung wirksam wurde,
+  - ii) die im Gesuch aufgeführten Waren und Dienstleistungen in Bezug auf den kündigenden Staat oder die kündigende zwischenstaatliche Organisation tatsächlich von der in der internationalen Registrierung enthaltenen Liste der Waren und Dienstleistungen erfasst sind und
+  - iii) dieses Gesuch allen Vorschriften des geltenden Rechts einschliesslich der Gebührenvorschriften entspricht.
+- b) Die Bestimmungen des Buchstabens a finden ebenfalls in Bezug auf Marken Anwendung, die im Zeitpunkt des Wirksamwerdens der Kündigung Gegenstand einer internationalen Registrierung mit Wirkung in anderen Vertragsparteien als dem kündigenden Staat oder der kündigenden zwischenstaatlichen Organisation sind und deren Inhaber wegen der Kündigung nicht mehr berechtigt sind, internationale Gesuche nach Artikel 2 Absatz 1 einzureichen.
 
-sie erteilt dem Internationalen Büro Weisungen für die Vorbereitung von
-Konferenzen zur Revision dieses Protokolls unter gebührender Berücksichtigung der Stellungnahmen der Länder des Verbands, die nicht Vertragsparteien dieses Protokolls sind;
+###### Art. 16 Unterzeichnung; Sprachen; Aufgaben des Verwahrers
 
-iii) sie beschliesst und ändert die Bestimmungen der Ausführungsordnung über
-die Durchführung dieses Protokolls;
-iv) sie nimmt sonstige Aufgaben wahr, die sich aus diesem Protokoll ergeben.
-(3) a) Jede Vertragspartei hat in der Versammlung eine Stimme. In Angelegenheiten, die nur Länder betreffen, die Vertragsparteien des Madrider Abkommens (Stockholmer Fassung) sind, haben Vertragsparteien, die nicht Vertragsparteien jenes Abkommens sind, kein Stimmrecht, während in Angelegenheiten, die nur die Vertragsparteien betreffen, nur diese Stimmrecht haben.
-b)
+- (1) a) Dieses Protokoll wird in einer Urschrift in englischer, französischer und spanischer Sprache unterzeichnet und beim Generaldirektor hinterlegt, wenn es in Madrid nicht mehr zur Unterzeichnung aufliegt. Der Wortlaut ist in den drei Sprachen gleichermassen verbindlich.
+- b) Amtliche Fassungen dieses Protokolls werden vom Generaldirektor nach Beratung mit den beteiligten Regierungen und Organisationen in arabischer, chinesischer, deutscher, italienischer, japanischer, portugiesischer und russischer Sprache sowie in anderen Sprachen hergestellt, welche die Versammlung bestimmen kann.
 
-Die Hälfte der Mitglieder der Versammlung, die in einer bestimmten Angelegenheit Stimmrecht haben, bildet das Quorum für die Zwecke der Abstimmung über diese Angelegenheit.
+<sup>(2)</sup> Dieses Protokoll liegt bis zum 31. Dezember 1989 in Madrid zur Unterzeichnung auf.
 
-c)
+<sup>(3)</sup> Der Generaldirektor übermittelt zwei von der spanischen Regierung beglaubigte Abschriften des unterzeichneten Wortlauts dieses Protokolls allen Staaten und zwischenstaatlichen Organisationen, die Vertragspartei des Protokolls werden können.
 
-Ungeachtet des Buchstabens b kann die Versammlung Beschlüsse fassen,
-wenn während einer Tagung die Anzahl der in der Versammlung vertretenen
-Mitglieder, die in einer bestimmten Angelegenheit Stimmrecht haben, zwar
-13
+<sup>(4)</sup> Der Generaldirektor lässt dieses Protokoll beim Sekretariat der Vereinten Nationen registrieren.
 
-0.232.112.4
+<sup>(5)</sup> Der Generaldirektor notifiziert allen Staaten und internationalen Organisationen, die Vertragsparteien dieses Protokolls werden können oder sind, die Unterzeichnungen, Hinterlegungen von Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden, das Inkrafttreten des Protokolls und etwaiger Änderungen desselben, jede Notifikation einer Kündigung und jede in dem Protokoll vorgesehene Erklärung.
 
-Gewerblicher Rechtsschutz
-
-weniger als die Hälfte, aber mindestens ein Drittel der in dieser Angelegenheit stimmberechtigten Mitglieder der Versammlung beträgt; jedoch werden
-diese Beschlüsse mit Ausnahme der Beschlüsse über das Verfahren der Versammlung nur dann wirksam, wenn die folgenden Bedingungen erfüllt sind.
-Das Internationale Büro benachrichtigt die Mitglieder der Versammlung, die
-in der genannten Angelegenheit Stimmrecht haben und nicht vertreten waren, über diese Beschlüsse und lädt sie ein, innerhalb einer Frist von drei
-Monaten vom Zeitpunkt der Benachrichtigung an ihre Stimme oder Stimmenthaltung schriftlich bekanntzugeben. Entspricht nach Ablauf der Frist die
-Anzahl dieser Mitglieder, die auf diese Weise ihre Stimme oder Stimmenthaltung bekanntgegeben haben, mindestens der Anzahl der Mitglieder, die
-für das Erreichen des Quorums während der Tagung gefehlt hatte, so werden
-diese Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit
-noch vorhanden ist.
-d)
-
-Vorbehaltlich des Artikels 5 Absatz 2 Buchstabe e, des Artikels 9sexies Absatz 2 sowie der Artikel 12 und 13 Absatz 2 fasst die Versammlung ihre Beschlüsse mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
-
-e)
-
-Stimmenthaltung gilt nicht als Stimmabgabe.
-
-f)
-
-Ein Delegierter kann nur ein Mitglied der Versammlung vertreten und in
-dessen Namen abstimmen.
-
-(4) Zusätzlich zu dem Zusammentreten zu den im Madrider Abkommen (Stockholmer Fassung) vorgesehenen ordentlichen oder ausserordentlichen Tagungen tritt
-die Versammlung nach Einberufung durch den Generaldirektor zu einer ausserordentlichen Tagung zusammen, wenn ein Viertel der Mitglieder der Versammlung,
-die Stimmrecht in den Angelegenheiten haben, deren Aufnahme in die Tagesordnung der Tagung vorgeschlagen wird, dies verlangt. Die Tagesordnung einer solchen
-ausserordentlichen Tagung wird vom Generaldirektor vorbereitet.
-Art. 11
-
-Internationales Büro
-
-(1) Die Aufgaben hinsichtlich der internationalen Registrierung sowie die anderen
-Verwaltungsaufgaben aufgrund oder bezüglich dieses Protokolls werden vom Internationalen Büro wahrgenommen.
-(2) a) Das Internationale Büro bereitet nach den Weisungen der Versammlung die
-Konferenzen zur Revision dieses Protokolls vor.
-b)
-
-Das Internationale Büro kann bei der Vorbereitung solcher Revisionskonferenzen zwischenstaatliche sowie internationale nichtstaatliche Organisationen konsultieren.
-
-c)
-
-Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne
-Stimmrecht an den Beratungen dieser Revisionskonferenzen teil.
-
-(3) Das Internationale Büro nimmt alle anderen Aufgaben wahr, die ihm bezüglich
-dieses Protokolls übertragen werden.
-
-14
-
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
-
-Art. 12
-
-0.232.112.4
-
-Finanzen
-
-Soweit die Vertragsparteien betroffen sind, werden die Finanzen des Verbands nach
-denselben Bestimmungen geregelt, die in Artikel 12 des Madrider Abkommens
-(Stockholmer Fassung) enthalten sind, wobei jede Bezugnahme auf Artikel 8 jenes
-Abkommens als Bezugnahme auf Artikel 8 dieses Protokolls gilt. Ausserdem gelten,
-vorbehaltlich eines gegenteiligen einstimmigen Beschlusses der Versammlung,
-Vertragsorganisationen für die Zwecke des Artikels 12 Absatz 6 Buchstabe b jenes
-Abkommens als der Beitragsklasse I (eins) nach der Pariser Verbandsübereinkunft
-zum Schutz des gewerblichen Eigentums11 zugehörig.
-Art. 13
-
-Änderung bestimmter Artikel des Protokolls
-
-(1) Vorschläge zur Änderung der Artikel 10, 11, 12 und dieses Artikels können von
-jeder Vertragspartei oder vom Generaldirektor vorgelegt werden. Die Vorschläge
-werden vom Generaldirektor mindestens sechs Monate, bevor sie in der Versammlung beraten werden, den Vertragsparteien mitgeteilt.
-(2) Jede Änderung der in Absatz 1 bezeichneten Artikel wird von der Versammlung
-beschlossen. Der Beschluss erfordert drei Viertel der abgegebenen Stimmen; jede
-Änderung des Artikels 10 und dieses Absatzes erfordert jedoch vier Fünftel der
-abgegebenen Stimmen.
-(3) Jede Änderung der in Absatz 1 bezeichneten Artikel tritt einen Monat nach dem
-Zeitpunkt in Kraft, zu dem die schriftlichen Notifikationen der verfassungsmässig
-zustande gekommenen Annahme des Änderungsvorschlags von drei Vierteln der
-Staaten und zwischenstaatlichen Organisationen, die im Zeitpunkt der Beschlussfassung über die Änderung Mitglieder der Versammlung waren und das Recht zur
-Abstimmung über die Änderung hatten, beim Generaldirektor eingegangen sind.
-Jede auf diese Weise angenommene Änderung der genannten Artikel bindet alle
-Staaten und zwischenstaatlichen Organisationen, die im Zeitpunkt des Inkrafttretens
-der Änderung Vertragsparteien sind oder später werden.
-Art. 14
-
-Möglichkeiten, Vertragspartei des Protokolls zu werden;
-Inkrafttreten
-
-(1) a) Jeder Staat, der Vertragspartei der Pariser Verbandsübereinkunft zum Schutz
-des gewerblichen Eigentums12 ist, kann Vertragspartei dieses Protokolls
-werden.
-b)
-
-11
-12
-
-Ferner kann auch jede zwischenstaatliche Organisation Vertragspartei dieses
-Protokolls werden, wenn die folgenden Voraussetzungen erfüllt sind:
-i) mindestens einer der Mitgliedstaaten der betreffenden Organisation ist
-Vertragspartei der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums;
-ii) die betreffende Organisation hat eine regionale Behörde für die Zwecke
-der Eintragung von Marken mit Wirkung im Gebiet der Organisation,
-
-SR 0.232.04
-SR 0.232.04
-
-15
-
-0.232.112.4
-
-Gewerblicher Rechtsschutz
-
-soweit diese Behörde nicht Gegenstand einer Notifikation nach Artikel 9quater ist.
-(2) Jeder Staat oder jede Organisation nach Absatz 1 kann dieses Protokoll unterzeichnen. Jeder dieser Staaten oder jede dieser Organisationen kann, wenn sie das
-Protokoll unterzeichnet haben, eine Ratifikations-, Annahme- oder Genehmigungsurkunde zu dem Protokoll oder, falls sie dieses Protokoll nicht unterzeichnet haben,
-eine Beitrittsurkunde zu dem Protokoll hinterlegen.
-(3) Die in Absatz 2 bezeichneten Urkunden werden beim Generaldirektor hinterlegt.
-(4) a) Dieses Protokoll tritt drei Monate nach der Hinterlegung von vier Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden in Kraft; jedoch
-muss mindestens eine dieser Urkunden von einem Land, das Vertragspartei
-des Madrider Abkommens (Stockholmer Fassung) ist, und mindestens eine
-weitere dieser Urkunden von einem Staat, der nicht Vertragspartei des Madrider Abkommens (Stockholmer Fassung) ist, oder von einer der in Absatz 1
-Buchstabe b bezeichneten Organisationen hinterlegt worden sein.
-b)
-
-Für jeden anderen Staat oder jede andere Organisation nach Absatz 1 tritt
-dieses Protokoll drei Monate nach dem Zeitpunkt in Kraft, zu dem seine Ratifikation, Annahme, Genehmigung oder der Beitritt dazu durch den Generaldirektor notifiziert worden ist.
-
-(5) Die in Absatz 1 bezeichneten Staaten oder Organisationen können bei der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu
-diesem Protokoll erklären, dass der Schutz aus einer internationalen Registrierung,
-die vor Inkrafttreten des Protokolls für sie aufgrund des Protokolls bewirkt wurde,
-auf sie nicht ausgedehnt werden kann.
-Art. 15
-
-Kündigung
-
-(1) Dieses Protokoll bleibt ohne zeitliche Begrenzung in Kraft.
-(2) Jede Vertragspartei kann dieses Protokoll durch eine an den Generaldirektor
-gerichtete Notifikation kündigen.
-(3) Die Kündigung wird ein Jahr nach dem Tag wirksam, an dem die Notifikation
-beim Generaldirektor eingegangen ist.
-(4) Das in diesem Artikel vorgesehene Kündigungsrecht kann von einer Vertragspartei nicht vor Ablauf von fünf Jahren nach dem Zeitpunkt ausgeübt werden, zu
-dem dieses Protokoll für sie in Kraft getreten ist.
-(5) a) Ist eine Marke zum Zeitpunkt des Wirksamwerdens der Kündigung Gegenstand einer internationalen Registrierung mit Wirkung in dem kündigenden
-Staat oder der kündigenden zwischenstaatlichen Organisation, so kann der
-Inhaber dieser Registrierung bei der Behörde des kündigenden Staates oder
-der kündigenden zwischenstaatlichen Organisation ein Gesuch um Eintragung derselben Marke einreichen, das so behandelt wird, als sei es zum Datum der internationalen Registrierung nach Artikel 3 Absatz 4 oder zum Datum der Eintragung der territorialen Ausdehnung nach Artikel 3ter Absatz 2
-
-16
-
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
-
-0.232.112.4
-
-eingereicht worden; es geniesst, falls die internationale Registrierung Priorität genoss, dieselbe Priorität, sofern
-i) dieses Gesuch innerhalb von zwei Jahren nach dem Zeitpunkt eingereicht wird, zu dem die Kündigung wirksam wurde,
-ii) die im Gesuch aufgeführten Waren und Dienstleistungen in Bezug auf
-den kündigenden Staat oder die kündigende zwischenstaatliche Organisation tatsächlich von der in der internationalen Registrierung enthaltenen Liste der Waren und Dienstleistungen erfasst sind und
-iii) dieses Gesuch allen Vorschriften des geltenden Rechts einschliesslich
-der Gebührenvorschriften entspricht.
-b)
-
-Art. 16
-
-Die Bestimmungen des Buchstabens a finden ebenfalls in Bezug auf Marken
-Anwendung, die im Zeitpunkt des Wirksamwerdens der Kündigung Gegenstand einer internationalen Registrierung mit Wirkung in anderen Vertragsparteien als dem kündigenden Staat oder der kündigenden zwischenstaatlichen Organisation sind und deren Inhaber wegen der Kündigung nicht mehr
-berechtigt sind, internationale Gesuche nach Artikel 2 Absatz 1 einzureichen.
-Unterzeichnung; Sprachen; Aufgaben des Verwahrers
-
-(1) a) Dieses Protokoll wird in einer Urschrift in englischer, französischer und spanischer Sprache unterzeichnet und beim Generaldirektor hinterlegt, wenn es
-in Madrid nicht mehr zur Unterzeichnung aufliegt. Der Wortlaut ist in den
-drei Sprachen gleichermassen verbindlich.
-b)
-
-Amtliche Fassungen dieses Protokolls werden vom Generaldirektor nach Beratung mit den beteiligten Regierungen und Organisationen in arabischer,
-chinesischer, deutscher, italienischer, japanischer, portugiesischer und russischer Sprache sowie in anderen Sprachen hergestellt, welche die Versammlung bestimmen kann.
-
-(2) Dieses Protokoll liegt bis zum 31. Dezember 1989 in Madrid zur Unterzeichnung auf.
-(3) Der Generaldirektor übermittelt zwei von der spanischen Regierung beglaubigte
-Abschriften des unterzeichneten Wortlauts dieses Protokolls allen Staaten und zwischenstaatlichen Organisationen, die Vertragspartei des Protokolls werden können.
-(4) Der Generaldirektor lässt dieses Protokoll beim Sekretariat der Vereinten Nationen registrieren.
-(5) Der Generaldirektor notifiziert allen Staaten und internationalen Organisationen,
-die Vertragsparteien dieses Protokolls werden können oder sind, die Unterzeichnungen, Hinterlegungen von Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden, das Inkrafttreten des Protokolls und etwaiger Änderungen desselben, jede
-Notifikation einer Kündigung und jede in dem Protokoll vorgesehene Erklärung.
 (Es folgen die Unterschriften)
 
-17
+Geltungsbereich am 14. Juli 2020
 
-0.232.112.4
-
-Gewerblicher Rechtsschutz
-
-Geltungsbereich am 9. März 201813
-Vertragsstaaten
-
-Afrikanische Organisation
-für Geistiges Eigentum
-Ägypten
-Albanien
-Algerien
-Antigua und Barbuda
-Armenien*
-Aserbaidschan
-Australien*
-Bahrain*
-Belarus*
-Belgien*
-Bhutan
-Bosnien und Herzegowina
-Botsuana
-Brunei*
-Bulgarien*
-China* a
-Dänemark* b
-Grönland
-Deutschland
-Estland*
-Europäische Union*
-Finnland*
-Frankreich c
-Gambia
-Georgien*
-Ghana*
-Griechenland*
-Indien*
-Indonesien*
-Iran
-Irland*
-Island*
-Israel*
-Italien*
-Japan*
-13
-
-18
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-5. Dezember 2014 B
-3. Juni
-2009
-30. April
-2003 B
-31. Juli
-2015 B
-17. Dezember 1999 B
-19. Juli
-2000 B
-15. Januar
-2007 B
-11. April
-2001 B
-15. September 2005 B
-18. Oktober
-2001 B
-22. Dezember 1997
-4. Mai
-2000 B
-27. Oktober
-2008 B
-5. September 2006 B
-6. Oktober
-2016 B
-2. Juli
-2001 B
-1. September 1995 B
-10. November 1995
-11. Oktober
-2010
-20. Dezember 1995
-18. August
-1998 B
-1. Juli
-2004 B
-29. Dezember 1995
-7. August
-1997
-18. September 2015 B
-20. Mai
-1998 B
-16. Juni
-2008 B
-10. Mai
-2000 B
-8. April
-2013 B
-2. Oktober
-2017 B
-25. September 2003 B
-19. Juli
-2001
-15. Januar
-1997 B
-31. Mai
-2010 B
-17. Januar
-2000
-14. Dezember 1999 B
-
-5. März
-2015
-3. September 2009
-30. Juli
-2003
-31. Oktober
-2015
-17. März
-2000
-19. Oktober
-2000
-15. April
-2007
-11. Juli
-2001
-15. Dezember 2005
-18. Januar
-2002
-1. April
-1998
-4. August
-2000
-27. Januar
-2009
-5. Dezember 2006
-6. Januar
-2017
-2. Oktober
-2001
-1. Dezember 1995
-13. Februar
-1996
-11. Januar
-2011
-20. März
-1996
-18. November 1998
-1. Oktober
-2004
-1. April
-1996
-7. November 1997
-18. Dezember 2015
-20. August
-1998
-16. September 2008
-10. August
-2000
-8. Juli
-2013
-2. Januar
-2018
-25. Dezember 2003
-19. Oktober
-2001
-15. April
-1997
-1. September 2010
-17. April
-2000
-14. März
-2000
-
-AS 1997 2350, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299,
-2013 1471, 2015 2123 und 2018 1191.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
-
-0.232.112.4
-
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Kambodscha
-Kasachstan
-Kenia*
-Kolumbien*
-Kirgisistan*
-Korea (Nord-)
-Korea (Süd-)*
-Kroatien
-Kuba
-Laos*
-Lesotho
-Lettland
-Liberia
-Liechtenstein
-Litauen*
-Luxemburg*
-Madagaskar*
-Marokko
-Mazedonien
-Mexiko*
-Moldau*
-Monaco
-Mongolei
-Montenegro
-Mosambik
-Namibia*
-Neuseeland*
-Niederlande*
-Curaçao
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Sint Maarten
-Norwegen*
-Oman
-Österreich
-Philippinen*
-Polen*
-Portugal
-Ruanda
-Rumänien
-Russland
-Sambia
-San Marino*
-São Tomé und Príncipe
-
-5. März
-2015 B
-8. September 2010 B
-26. März
-1998 B
-29. Mai
-2012 B
-17. März
-2004 B
-3. Juli
-1996
-10. Januar
-2003 B
-23. Oktober
-2003 B
-26. September 1995 B
-7. Dezember 2015 B
-12. November 1998 B
-5. Oktober
-1999 B
-11. September 2009 B
-17. Dezember 1997
-15. August
-1997 B
-1. Januar
-1998
-28. Januar
-2008 B
-8. Juli
-1999
-30. Mai
-2002 B
-19. November 2012 B
-1. September 1997 B
-27. Juni
-1996
-16. März
-2001
-4. Dezember 2006 N
-7. Juli
-1998 B
-31. März
-2004 B
-10. September 2012 B
-28. November 1997
-28. Januar
-2003
-
-5. Juni
-2015
-8. Dezember 2010
-26. Juni
-1998
-29. August
-2012
-17. Juni
-2004
-3. Oktober
-1996
-10. April
-2003
-23. Januar
-2004
-26. Dezember 1995
-7. März
-2016
-12. Februar
-1999
-5. Januar
-2000
-11. Dezember 2009
-17. März
-1998
-15. November 1997
-1. April
-1998
-28. April
-2008
-8. Oktober
-1999
-30. August
-2002
-19. Februar
-2013
-1. Dezember 1997
-27. September 1996
-16. Juni
-2001
-3. Juni
-2006
-7. Oktober
-1998
-30. Juni
-2004
-10. Dezember 2012
-1. April
-1998
-28. April
-2003
-
-28. Januar
-2003
-28. Januar
-2003
-29. Dezember 1995 B
-16. Juli
-2007 B
-13. Januar
-1999
-25. April
-2012 B
-4. Dezember 1996 B
-20. Dezember 1996
-17. Mai
-2013 B
-28. April
-1998
-10. März
-1997
-15. August
-2001 B
-12. Juni
-2007 B
-8. September 2008 B
-
-28. April
-2003
-28. April
-2003
-29. März
-1996
-16. Oktober
-2007
-13. April
-1999
-25. Juli
-2012
-4. März
-1997
-20. März
-1997
-17. August
-2013
-28. Juli
-1998
-10. Juni
-1997
-15. November 2001
-12. September 2007
-8. Dezember 2008
-19
-
-0.232.112.4
-
-Gewerblicher Rechtsschutz
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Schweden*
-Schweiz*
-Serbien
-Sierra Leone
-Simbabwe
-Singapur*
-Slowakei*
-Slowenien
-Spanien
-Sudan
-Swasiland
-Syrien*
-Tadschikistan*
-Thailand*
-Tschechische Republik
-Tunesien
-Türkei*
-Turkmenistan*
-Ukraine*
-Ungarn
-Usbekistan*
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Insel Man*
-Vietnam*
-Zypern
-
-30. Dezember 1994
-1. Februar
-1997
-17. November 1997
-28. September 1999 B
-11. Dezember 2014 B
-31. Juli
-2000 B
-13. Juni
-1997 B
-12. Dezember 1997 B
-17. April
-1991
-16. November 2009 B
-14. September 1998 B
-5. Mai
-2004 B
-31. März
-2011 B
-7. August
-2017 B
-25. Juni
-1996 B
-16. Juli
-2013 B
-1. Oktober
-1998 B
-28. Juni
-1999 B
-29. September 2000 B
-3. Juli
-1997
-27. September 2006 B
-2. August
-2003 B
-6. April
-1995
-6. April
-1995
-11. April
-2006 B
-4. August
-2003 B
-
-1. Dezember 1995
-1. Mai
-1997
-17. Februar
-1998
-28. Dezember 1999
-11. März
-2015
-31. Oktober
-2000
-13. September 1997
-12. März
-1998
-1. Dezember 1995
-16. Februar
-2010
-14. Dezember 1998
-5. August
-2004
-30. Juni
-2011
-7. November 2017
-25. September 1996
-16. Oktober
-2013
-1. Januar
-1999
-28. September 1999
-29. Dezember 2000
-3. Oktober
-1997
-27. Dezember 2006
-2. November 2003
-1. Dezember 1995
-1. Dezember 1995
-11. Juli
-2006
-4. November 2003
-
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Weltorganisation für geistiges Eigentum: www.wipo.int/treaties/fr eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a
-b
-c
-
-Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao.
-Nicht anwendbar auf die Färöer.
-Anwendbar auf die Überseedepartemente und -territorien.
+| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Afghanistan | 26. März | 2008 B | 26. Juni | 2018 |
+| Afrikanische Organisation <br>für Geistiges Eigentum | 5. Dezember | 2014 B | 5. März | 2015 |
+| Ägypten | 3. Juni | 2009 | 3. September | 2009 |
+| Albanien | 30. April | 2003 B | 30. Juli | 2003 |
+| Algerien | 31. Juli | 2015 B | 31. Oktober | 2015 |
+| Antigua und Barbuda | 17. Dezember | 1999 B | 17. März | 2000 |
+| Armenien* | 19. Juli | 2000 B | 19. Oktober | 2000 |
+| Aserbaidschan | 15. Januar | 2007 B | 15. April | 2007 |
+| Australien* | 11. April | 2001 B | 11. Juli | 2001 |
+| Bahrain* | 15. September | 2005 B | 15. Dezember | 2005 |
+| Belarus* | 18. Oktober | 2001 B | 18. Januar | 2002 |
+| Belgien* | 22. Dezember | 1997 | 1. April | 1998 |
+| Bhutan | 4. Mai | 2000 B | 4. August | 2000 |
+| Bosnien und Herzegowina | 27. Oktober | 2008 B | 27. Januar | 2009 |
+| Botsuana | 5. September | 2006 B | 5. Dezember | 2006 |
+| Brasilien | 2. Juli | 2019 B | 2. Oktober | 2019 |
+| Brunei* | 6. Oktober | 2016 B | 6. Januar | 2017 |
+| Bulgarien* | 2. Juli | 2001 B | 2. Oktober | 2001 |
+| China* <sup>a</sup> | 1. September | 1995 B | 1. Dezember | 1995 |
+| Dänemark* <sup>b</sup> | 10. November | 1995 | 13. Februar | 1996 |
+| Grönland | 11. Oktober | 2010 | 11. Januar | 2011 |
+| Deutschland | 20. Dezember | 1995 | 20. März | 1996 |
+| Estland* | 18. August | 1998 B | 18. November | 1998 |
+| Eswatini | 14. September | 1998 B | 14. Dezember | 1998 |
+| Europäische Union* | 1. Juli | 2004 B | 1. Oktober | 2004 |
+| Finnland* | 29. Dezember | 1995 | 1. April | 1996 |
+| Frankreich <sup>c</sup> | 7. August | 1997 | 7. November | 1997 |
+| Gambia | 18. September | 2015 B | 18. Dezember | 2015 |
+| Georgien* | 20. Mai | 1998 B | 20. August | 1998 |
+| Ghana* | 16. Juni | 2008 B | 16. September | 2008 |
+| Griechenland* | 10. Mai | 2000 B | 10. August | 2000 |
+| Indien* | 8. April | 2013 B | 8. Juli | 2013 |
+| Indonesien* | 2. Oktober | 2017 B | 2. Januar | 2018 |
+| Iran | 25. September | 2003 B | 25. Dezember | 2003 |
+| Irland* | 19. Juli | 2001 | 19. Oktober | 2001 |
+| Island* | 15. Januar | 1997 B | 15. April | 1997 |
+| Israel* | 31. Mai | 2010 B | 1. September | 2010 |
+| Italien* | 17. Januar | 2000 | 17. April | 2000 |
+| Japan* | 14. Dezember | 1999 B | 14. März | 2000 |
+| Kambodscha | 5. März | 2015 B | 5. Juni | 2015 |
+| Kanada | 17. März | 2019 B | 17. Juni | 2019 |
+| Kasachstan | 8. September | 2010 B | 8. Dezember | 2010 |
+| Kenia* | 26. März | 1998 B | 26. Juni | 1998 |
+| Kolumbien* | 29. Mai | 2012 B | 29. August | 2012 |
+| Kirgisistan* | 17. März | 2004 B | 17. Juni | 2004 |
+| Korea (Nord-) | 3. Juli | 1996 | 3. Oktober | 1996 |
+| Korea (Süd-)* | 10. Januar | 2003 B | 10. April | 2003 |
+| Kroatien | 23. Oktober | 2003 B | 23. Januar | 2004 |
+| Kuba | 26. September | 1995 B | 26. Dezember | 1995 |
+| Laos* | 7. Dezember | 2015 B | 7. März | 2016 |
+| Lesotho | 12. November | 1998 B | 12. Februar | 1999 |
+| Lettland | 5. Oktober | 1999 B | 5. Januar | 2000 |
+| Liberia | 11. September | 2009 B | 11. Dezember | 2009 |
+| Liechtenstein | 17. Dezember | 1997 | 17. März | 1998 |
+| Litauen* | 15. August | 1997 B | 15. November | 1997 |
+| Luxemburg* | 1. Januar | 1998 | 1. April | 1998 |
+| Madagaskar* | 28. Januar | 2008 B | 28. April | 2008 |
+| Malawi | 25. September | 2018 B | 25. Dezember | 2018 |
+| Malaysia | 27. September | 2018 | 27. Dezember | 2018 |
+| Marokko | 8. Juli | 1999 | 8. Oktober | 1999 |
+| Mexiko* | 19. November | 2012 B | 19. Februar | 2013 |
+| Moldau* | 1. September | 1997 B | 1. Dezember | 1997 |
+| Monaco | 27. Juni | 1996 | 27. September | 1996 |
+| Mongolei | 16. März | 2001 | 16. Juni | 2001 |
+| Montenegro | 4. Dezember | 2006 N | 3. Juni | 2006 |
+| Mosambik | 7. Juli | 1998 B | 7. Oktober | 1998 |
+| Namibia* | 31. März | 2004 B | 30. Juni | 2004 |
+| Neuseeland* | 10. September | 2012 B | 10. Dezember | 2012 |
+| Niederlande* | 28. November | 1997 | 1. April | 1998 |
+| Curaçao | 28. Januar | 2003 | 28. April | 2003 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 28. Januar | 2003 | 28. April | 2003 |
+| Sint Maarten | 28. Januar | 2003 | 28. April | 2003 |
+| Nordmazedonien | 30. Mai | 2002 B | 30. August | 2002 |
+| Norwegen* | 29. Dezember | 1995 B | 29. März | 1996 |
+| Oman | 16. Juli | 2007 B | 16. Oktober | 2007 |
+| Österreich | 13. Januar | 1999 | 13. April | 1999 |
+| Philippinen* | 25. April | 2012 B | 25. Juli | 2012 |
+| Polen* | 4. Dezember | 1996 B | 4. März | 1997 |
+| Portugal | 20. Dezember | 1996 | 20. März | 1997 |
+| Ruanda | 17. Mai | 2013 B | 17. August | 2013 |
+| Rumänien | 28. April | 1998 | 28. Juli | 1998 |
+| Russland | 10. März | 1997 | 10. Juni | 1997 |
+| Sambia | 15. August | 2001 B | 15. November | 2001 |
+| Samoa | 4. Dezember | 2018 B | 4. März | 2019 |
+| San Marino* | 12. Juni | 2007 B | 12. September | 2007 |
+| São Tomé und Príncipe | 8. September | 2008 B | 8. Dezember | 2008 |
+| Schweden* | 30. Dezember | 1994 | 1. Dezember | 1995 |
+| Schweiz* | 1. Februar | 1997 | 1. Mai | 1997 |
+| Serbien | 17. November | 1997 | 17. Februar | 1998 |
+| Sierra Leone | 28. September | 1999 B | 28. Dezember | 1999 |
+| Simbabwe | 11. Dezember | 2014 B | 11. März | 2015 |
+| Singapur* | 31. Juli | 2000 B | 31. Oktober | 2000 |
+| Slowakei* | 13. Juni | 1997 B | 13. September | 1997 |
+| Slowenien | 12. Dezember | 1997 B | 12. März | 1998 |
+| Spanien | 17. April | 1991 | 1. Dezember | 1995 |
+| Sudan | 16. November | 2009 B | 16. Februar | 2010 |
+| Syrien* | 5. Mai | 2004 B | 5. August | 2004 |
+| Tadschikistan* | 31. März | 2011 B | 30. Juni | 2011 |
+| Thailand* | 7. August | 2017 B | 7. November | 2017 |
+| Tschechische Republik | 25. Juni | 1996 B | 25. September | 1996 |
+| Tunesien | 16. Juli | 2013 B | 16. Oktober | 2013 |
+| Türkei* | 1. Oktober | 1998 B | 1. Januar | 1999 |
+| Turkmenistan* | 28. Juni | 1999 B | 28. September | 1999 |
+| Ukraine* | 29. September | 2000 B | 29. Dezember | 2000 |
+| Ungarn | 3. Juli | 1997 | 3. Oktober | 1997 |
+| Usbekistan* | 27. September | 2006 B | 27. Dezember | 2006 |
+| Vereinigte Staaten* | 2. August | 2003 B | 2. November | 2003 |
+| Vereinigtes Königreich* | 6. April | 1995 | 1. Dezember | 1995 |
+| Insel Man* | 6. April | 1995 | 1. Dezember | 1995 |
+| Vietnam* | 11. April | 2006 B | 11. Juli | 2006 |
+| Zypern | 4. August | 2003 B | 4. November | 2003 |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup>Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao. |  |  |  |  |
+| <sup>b</sup>Nicht anwendbar auf die Färöer. |  |  |  |  |
+| <sup>c</sup>Anwendbar auf die Überseedepartemente und -territorien. |  |  |  |  |
 
 Vorbehalte und Erklärungen
-Schweiz
-Die Schweiz hat gemäss Artikel 5 Absatz 2 Buchstabe d des Madrider Protokolls
-(1989) die Erklärung abgegeben, dass gemäss Artikel 5 Absatz 2 Buchstabe b des
-Protokolls die in Artikel Absatz 2 Absatz a genannte Frist von einem Jahr durch
-18 Monate ersetzt wird.
-20
 
-Internationale Registrierung von Marken. Prot. zum Madrider Abk.
+**Schweiz**
 
-0.232.112.4
+Die Schweiz hat gemäss Artikel 5 Absatz 2 Buchstabe d des Madrider Protokolls (1989) die Erklärung abgegeben, dass gemäss Artikel 5 Absatz 2 Buchstabe b des Protokolls die in Artikel Absatz 2 Absatz a genannte Frist von einem Jahr durch 18 Monate ersetzt wird.
 
-Die Schweiz hat gemäss Artikel 8 Absatz 7 Buchstabe a des Madrider Protokolls
-(1989) die Erklärung abgegeben, dass es im Zusammenhang mit jeder internationalen Registrierung, in der es nach Artikel 3ter des Protokolls genannt wird, und im
-Zusammenhang mit jeder Erneuerung einer solchen internationalen Registrierung
-anstelle eines Anteils an den Einnahmen aus den Zusatz- und Ergänzungsgebühren
-eine individuelle Gebühr zu erhalten wünscht.
+Die Schweiz hat gemäss Artikel 8 Absatz 7 Buchstabe a des Madrider Protokolls (1989) die Erklärung abgegeben, dass es im Zusammenhang mit jeder internationalen Registrierung, in der es nach Artikel 3<sup>ter</sup> des Protokolls genannt wird, und im Zusammenhang mit jeder Erneuerung einer solchen internationalen Registrierung anstelle eines Anteils an den Einnahmen aus den Zusatz- und Ergänzungsgebühren eine individuelle Gebühr zu erhalten wünscht.
 
-21
-
-0.232.112.4
-
-22
-
-Gewerblicher Rechtsschutz
+[^1]: Art. 1 Abs. 1 Bst. a des BB vom 1. Okt. 1996 (AS 1997 2283)
+[^2]: SR 0.232.112.3
+[^3]: SR 0.232.112.21
+[^4]: SR 0.232.112.9
+[^5]: SR 0.232.04
+[^6]: SR 0.232.04
+[^7]: Fassung gemäss Beschluss der Versammlung des Madrider Verbands am 3. Okt. 2006 (AS 2007 2867).
+[^8]: Fassung gemäss Beschluss der Versammlung des Madrider Verbands am 3. Okt. 2006 (AS 2007 2867).
+[^9]: Erklärende Deklaration der Versammlung des Madrider Verbands: «Der Artikel 5.2)e) des Protokolls ist so zu verstehen, dass die Versammlung erlaubt, den Ablauf des von den Unterabsätzen a)–d) eingeführten Systems weiterzuprüfen. Es wird präzisiert, dass für jegliche Änderung dieser Bestimmungen eine einstimmige Entscheidung der Versammlung nötig ist.»
+[^10]: Fassung gemäss Beschluss der Versammlung des Madrider Verbands am 12. Nov. 2007, in Kraft seit 1. Sept. 2008 (AS 2009 287).
+[^11]: SR 0.232.04
+[^12]: SR 0.232.04
