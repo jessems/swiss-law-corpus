@@ -4,8 +4,8 @@ sr: "0.672.936.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/319_329_337"
 title: "Abkommen vom 30. September 1954 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20200101-de-pdf-a.pdf"
+version: "2020-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20200714/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20200714-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19542
 Ratifikationsurkunden ausgetauscht am 23. Februar 1955
 In Kraft getreten am 23. Februar 1955
 
-(Stand am 1. Januar 2020)
+(Stand am 14. Juli 2020)
 
 Der Schweizerische Bundesrat
 und
@@ -820,13 +820,11 @@ Gefertigt zu London, im Doppel, am 30. September tausendneunhundertvierundfünfz
 
 Für den
 Schweizerischen Bundesrat:
+E. Bernath
 
 Für die Regierung
 des Vereinigten Königreiches
 von Grossbritannien und Nordirland:
-
-E. Bernath
-
 Douglas Dodds-Parker
 
 17
@@ -897,10 +895,14 @@ Einkommenssteuer
 Einkommenssteuer
 Einkommenssteuer
 Einkommenssteuer
+
+1. Januar 1961
+1. Januar 1961
+1. Januar 1961
+
 Einkommenssteuer
 Einkommenssteuer
 
-1. Januar 1961
 1. Januar 1961
 1. Januar 1961
 
@@ -910,11 +912,10 @@ Grenada
 Jungfern-Inseln
 Montserrat
 St. Christopher, Nevis
+und Anguilla
 St. Lucia
 St. Vincent
 
-1. Januar 1961
-1. Januar 1961
 1. Januar 1961
 1. Januar 1961
 1. Januar 1961
@@ -933,11 +934,10 @@ wären, die in Spalte (2) der vorstehenden Liste neben dem Namen dieses
 Gebiets angeführt sind;
 (c) wie wenn die Bezugnahme auf «das Datum der Unterzeichnung dieses Abkommens» Bezugnahmen auf das Datum des Notenwechsels, dem dieser
 Anhang beigefügt ist, wären.
-
 8
 
 AS 1964 698, 1966 1312, 1972 1660, 1974 1637, 1977 2433, 1982 1648, 1996 2770,
-2020 1123
+2020 1123 2909
 
 19
 
