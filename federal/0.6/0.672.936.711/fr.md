@@ -4,8 +4,8 @@ sr: "0.672.936.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/319_329_337"
 title: "Convention du 30 septembre 1954 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord en vue d'éviter les doubles impositions en matière d'impôts sur le revenu"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20200101-fr-pdf-a.pdf"
+version: "2020-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20200714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20200714-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19542
 Instruments de ratification échangés le 23 février 1955
 Entrée en vigueur le 23 février 1955
 
-(Etat le 1er janvier 2020)
+(Etat le 14 juillet 2020)
 
 Le Conseil fédéral suisse
 et
@@ -863,10 +863,21 @@ Impôt sur le revenu
 Impôt sur le revenu
 Impôt sur le revenu
 Impôt sur le revenu
+
+1er janvier 1961
+1er janvier 1961
+1er janvier 1961
+1er janvier 1961
+1er janvier 1961
+1er janvier 1961
+1er janvier 1961
+1er janvier 1961
+
 Impôt sur le revenu
 Impôt sur le revenu
 Impôt sur le revenu
 
+1er janvier 1961
 1er janvier 1961
 1er janvier 1961
 
@@ -875,19 +886,10 @@ Gambie
 Grenade
 Montserrat
 St. Christophe, Nevis
+et Anguilla
 St. Lucie
 St. Vincent
 Îles vierges
-
-1er janvier 1961
-1er janvier 1961
-1er janvier 1961
-1er janvier 1961
-1er janvier 1961
-1er janvier 1961
-1er janvier 1961
-1er janvier 1961
-1er janvier 1961
 
 IIe partie
 Application
@@ -914,7 +916,7 @@ sera applicable:
 8
 
 RO 1964 703, 1966 1358, 1972 1689, 1974 1637, 1977 2433, 1982 1648, 1996 2770,
-2020 1123
+2020 1123 2909
 
 17
 
