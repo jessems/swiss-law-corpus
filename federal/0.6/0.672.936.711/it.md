@@ -4,13 +4,14 @@ sr: "0.672.936.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/319_329_337"
 title: "Convenzione del 30 settembre 1954 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna e dell'Irlanda del Nord intesa a evitare i casi di doppia imposizione in materia d'imposte sul reddito"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20200101-it-pdf-a.pdf"
+version: "2020-07-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/319_329_337/20200714/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-319_329_337-20200714-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.672.936.711
 Traduzione
+
+0.672.936.711
 
 Convenzione
 tra la Confederazione Svizzera e il Regno Unito della Gran Bretagna
@@ -21,7 +22,7 @@ Approvata dall’Assemblea federale il 13 dicembre 19542
 Istrumenti di ratificazione scambiati il 23 febbraio 1955
 Entrata in vigore il 23 febbraio 1955
 
-(Stato 1° gennaio 2020)
+(Stato 14 luglio 2020)
 
 Il Consiglio federale svizzero
 e
@@ -47,6 +48,7 @@ b.
 in Svizzera:
 alle imposte federali, cantonali e comunali sul reddito (reddito complessivo),
 reddito del lavoro, reddito della sostanza, utili industriali o commerciali,
+ecc., ma non alla tassa di bollo federale sulle cedole3 eccetto che sia espressamente menzionata (qui appresso denominata «imposta svizzera»).
 
 RU 1955 337; FF 1954 II 685 ediz. franc. FF 1954 II 689 ediz. ted.
 1
@@ -54,6 +56,9 @@ La presente Conv. è ancora applicabile nella misura prevista dall’art. 28 n. 
 dell’8 dic. 1977 (RS 0.672.936.712) ed è parimenti applicabile al Malawi.
 2
 RU 1955 335
+3
+La tassa di bollo sulle cedole non è più riscossa (art. 71 cpv. 1 della LF del 13 ott. 1965 su
+l’imposta preventiva – RS 642.21).
 
 1
 
@@ -61,15 +66,12 @@ RU 1955 335
 
 Doppia imposizione
 
-ecc., ma non alla tassa di bollo federale sulle cedole3 eccetto che sia espressamente menzionata (qui appresso denominata «imposta svizzera»).
 2 La presente convenzione si applica anche a qualsiasi altra imposta essenzialmente
 
 analoga che fosse istituita nel Regno Unito o in Svizzera dopo che essa sarà stata
 firmata.
 Art. II
 1 Nella presente convenzione, eccetto che dal contesto non risulti altrimenti:
-
-3
 
 2
 
@@ -122,13 +124,6 @@ della dimora) in Svizzera agli effetti dell’applicazione dell’imposta
 svizzera e non è considerata residente nel Regno Unito agli effetti
 dell’applicazione dell’imposta del Regno Unito;
 
-La tassa di bollo sulle cedole non è più riscossa (art. 71 cpv. 1 della LF del 13 ott. 1965 su
-l’imposta preventiva – RS 642.21).
-
-Imposte sul reddito. Conv. con il Regno Unito
-
-0.672.936.711
-
 i.
 
 le espressioni «residente di un territorio» e «residente dell’altro territorio»
@@ -140,8 +135,12 @@ j.
 le espressioni «azienda del Regno Unito» e «azienda svizzera» designano
 un’azienda industriale o commerciale esercitata, secondo il caso, sia da un
 residente del Regno Unito, sia da un residente della Svizzera; le espressioni
-«azienda di un territorio» e «azienda dell’altro territorio» designano, secondo il contesto, un’azienda del Regno Unito e un’azienda svizzera;
 
+Imposte sul reddito. Conv. con il Regno Unito
+
+0.672.936.711
+
+«azienda di un territorio» e «azienda dell’altro territorio» designano, secondo il contesto, un’azienda del Regno Unito e un’azienda svizzera;
 k.
 
 l’espressione «sede stabile» designa una succursale, una direzione, un ufficio, una fabbrica, un’officina od ogni altro impianto permanente come pure
@@ -173,18 +172,19 @@ di licenze, salvo i diritti per il noleggio di pellicole cinematografiche;
 m. l’espressione «autorità competente» designa: se concerne il Regno Unito, i
 «Commissioners of Inland Revenue» o il loro rappresentante debitamente
 autorizzato; se concerne la Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante debitamente autorizzato; se si
-3
-
-0.672.936.711
-
-Doppia imposizione
-
 tratta di un territorio al quale la presente convenzione è estesa conformemente all’articolo XXI, l’autorità che in questo territorio è competente ad
 amministrare le imposte cui si applica la convenzione.
 2 Quando la presente convenzione prevede che un reddito proveniente da fonte sviz-
 
 zera è esentato dall’imposta svizzera o è imponibile a un’aliquota ridotta se è soggetto (con o senza altre condizioni) all’imposta nel Regno Unito, e che, secondo la
 legge in vigore nel Regno Unito, questo reddito è imponibile solo per la parte trasferita o riscossa nel Regno Unito e non per il suo importo complessivo, l’esenzione
+
+3
+
+0.672.936.711
+
+Doppia imposizione
+
 o la riduzione della aliquota da concedere in Svizzera secondo la convenzione si
 applica solo alla parte del reddito che è trasferita o riscossa nel Regno Unito.
 3 Quando una norma della presente convenzione prevede che una società di persone,
@@ -213,13 +213,6 @@ ma solamente nella misura in cui essi debbano essere attribuiti alla sede stabil
 2 I profitti industriali e commerciali conseguiti da un’azienda svizzera non sono soggetti all’imposta del Regno Unito, eccetto che l’azienda non mantenga rapporti d’affari nel Regno Unito mediante una sede stabile situata in questo territorio. Se
 l’azienda ha rapporti d’affari di siffatta natura, il Regno Unito può assoggettare a imposta tali profitti, ma solamente nella misura in cui essi debbano essere attribuiti alla
 sede stabile.
-
-4
-
-Imposte sul reddito. Conv. con il Regno Unito
-
-0.672.936.711
-
 3 Quando un’azienda di un territorio mantiene rapporti d’affari nell’altro territorio
 mediante una sede stabile situata in quest’ultimo territorio, si attribuiranno a questa
 sede stabile i profitti industriali e commerciali che essa avrebbe potuto conseguire se
@@ -229,6 +222,12 @@ stabile.
 4 Quando un’azienda di un territorio, in virtù di contratti conchiusi in questo territo-
 
 rio, ricava profitti dalla vendita di beni o merci che sono immagazzinate in un deposito situato nell’altro territorio, tali profitti non devono essere attribuiti a una sede
+4
+
+Imposte sul reddito. Conv. con il Regno Unito
+
+0.672.936.711
+
 stabile dell’azienda situata in questo altro territorio, ancorché le ordinazioni siano
 ricevute in quest’altro territorio da un rappresentante e da lui trasmesse, per
 l’accettazione, all’azienda.
@@ -260,13 +259,6 @@ Art. V
 Nonostante le disposizioni degli articoli III e IV i profitti che un residente di uno dei
 territori consegue con l’esercizio di navi o aeromobili, compresi i profitti che il residente ricava dalla vendita di biglietti di passaggio su queste navi e aeromobili, sono
 esenti dall’imposta nell’altro territorio.
-
-5
-
-0.672.936.711
-
-Doppia imposizione
-
 Art. VI
 1 I dividendi (eccettuati quelli che secondo le leggi del Regno Unito e secondo
 
@@ -279,6 +271,12 @@ gravati dell’imposta del Regno Unito sui profitti, mediante un’aliquota infe
 quella che è applicata ai profitti distribuiti da tali aziende, questa aliquota inferiore
 sarà parimente applicata ai profitti industriali o commerciali di un’azienda svizzera
 che mantiene rapporti d’affari mediante una sede stabile situata nel Regno Unito.
+5
+
+0.672.936.711
+
+Doppia imposizione
+
 3 Quando una società che è un residente della Svizzera dispone direttamente o indi-
 
 rettamente di almeno il 50 per cento dei voti di una società che è residente del Regno
@@ -288,8 +286,6 @@ per cento del capitale azionario complessivo della società che paga i dividendi
 saranno prese in considerazione per il calcolo dell’imposta sui profitti del Regno
 Unito che è dovuta dalla seconda società all’aliquota applicabile ai profitti distribuiti.
 4
-
-6
 
 a.
 
@@ -320,11 +316,7 @@ e.
 Se il residente del Regno Unito è una società che dispone direttamente o indirettamente di meno del 95 per cento, ma di almeno il 50 per cento dei voti
 nella società che paga i dividendi, l’imposta preventiva sarà ridotta di un importo pari al 10 per cento dei dividendi.
 
-Imposte sul reddito. Conv. con il Regno Unito
-
 f.
-
-0.672.936.711
 
 Se il residente del Regno Unito è una società che ha un diritto di godimento
 su almeno il 10 per cento del capitale azionario complessivo della società
@@ -340,6 +332,12 @@ consultazione, ciascuna delle Parti contraenti, potrà denunciare le disposizion
 terzo capoverso e delle lettere d, e e f del quarto capoverso del presente articolo,
 mediante nota scritta indirizzata all’altra Parte per il tramite diplomatico; in siffatto
 caso, tali disposizioni non saranno più applicabili a contare dalla data alla quale è
+6
+
+Imposte sul reddito. Conv. con il Regno Unito
+
+0.672.936.711
+
 entrata in vigore la modificazione delle aliquote dell’imposta sui profitti del Regno
 Unito.
 6 Con riserva delle disposizioni della lettera a del quarto capoverso del presente articolo, quando una società che è un residente di uno dei territori riscuote profitti o
@@ -371,15 +369,7 @@ naturali.
 
 3 I capitali la cui fonte si trova in un territorio e che pervengono a un residente
 
-dell’altro territorio in seguito all’alienazione di beni o di diritti enumerati alla lette-
-
-7
-
-0.672.936.711
-
-Doppia imposizione
-
-ra b del secondo capoverso del presente articolo, saranno esentati dall’imposta nel
+dell’altro territorio in seguito all’alienazione di beni o di diritti enumerati alla lettera b del secondo capoverso del presente articolo, saranno esentati dall’imposta nel
 primo territorio.
 4 Se esistono rapporti speciali tra il debitore e il creditore o tra queste persone e una
 o più persone, di modo che gl’importi pagati risultano più elevati di quanto non lo
@@ -391,6 +381,12 @@ saranno ammessi a deduzione dei profitti o del reddito della persona che paga ta
 interessi o diritti di licenze, qualunque siano i rapporti esistenti tra questa persona e
 il beneficiario di siffatti redditi.
 6 Le esenzioni fiscali in uno dei territori, previste nel presente articolo, non si estendono agl’interessi, diritti di licenze o capitali che, secondo le leggi di questo territorio e conformemente all’articolo III della presente convenzione, devono essere attribuiti a una sede stabile situata in questo territorio.
+
+7
+
+0.672.936.711
+
+Doppia imposizione
 
 Art. VIII
 1 Un residente di un territorio deve essere esentato nell’altro territorio da ogni impo-
@@ -422,19 +418,12 @@ Governo del Regno Unito oppure una cassa da esso istituita assegna a una persona
 fisica per servizi resi a tale Governo nell’esercizio di pubbliche funzioni; l’esenzione
 non concerne tuttavia la retribuzione pagata a un cittadino svizzero che non sia
 contemporaneamente cittadino britannico, eccetto che non si tratti di una pensione.
-8
-
-Imposte sul reddito. Conv. con il Regno Unito
-
-0.672.936.711
-
 2 Sono esenti dall’imposta del Regno Unito le retribuzioni, comprese le pensioni,
 
 che la Confederazione Svizzera, un Cantone svizzero o una cassa da essi istituita
 assegna a una persona fisica per servizi resi alla Svizzera nell’esercizio di pubbliche
 funzioni; l’esenzione non concerne tuttavia la retribuzione pagata a un cittadino britannico che non sia contemporaneamente cittadino svizzero, eccetto che non si tratti
 di una pensione.
-
 3 Le disposizioni dei capoversi primo e secondo del presente articolo non sono
 
 applicabili alle somme pagate per servizi resi in relazione con una attività lucrativa,
@@ -444,12 +433,18 @@ svizzero.
 
 modo le altre esenzioni e le esenzioni suppletive cui hanno presentemente diritto i
 funzionari diplomatici e consolari o che loro potrebbero essere concesse in avvenire.
-Art. XI
-1 Una persona fisica che è un residente del Regno Unito deve essere esentata dal-
 
-l’imposta svizzera su i profitti o le retribuzioni per servizi personali (compreso
+8
+
+Imposte sul reddito. Conv. con il Regno Unito
+
+0.672.936.711
+
+Art. XI
+1 Una persona fisica che è un residente del Regno Unito deve essere esentata dall’imposta svizzera su i profitti o le retribuzioni per servizi personali (compreso
 l’esercizio d’una professione liberale) prestati nella Svizzera durante un anno fiscale,
 a condizione:
+
 a.
 
 che essa abbia soggiornato nella Svizzera per uno o più periodi non eccedenti complessivamente 183 giorni durante l’anno considerato; e
@@ -482,14 +477,8 @@ che,
 (i) trattandosi d’un mandato in un consiglio d’amministrazione oppure di
 un impiego, i servizi siano resi in nome o per conto d’un residente della
 Svizzera,
-
-9
-
-0.672.936.711
-
-Doppia imposizione
-
 (ii) negli altri casi, la persona considerata non abbia nel Regno Unito un ufficio oppure una sede stabile; e
+
 c.
 
 che i profitti o le retribuzioni siano soggette all’imposta svizzera.
@@ -513,9 +502,14 @@ o a compenso di danni corporali;
 b.
 
 il termine «rendite» designa una somma determinata, pagabile periodicamente a termini fissi durante tutta la vita o durante un periodo determinato o
+9
+
+0.672.936.711
+
+Doppia imposizione
+
 determinabile a titolo di compenso per una prestazione adeguata e intiera in
 denaro o calcolabile in denaro.
-
 Art. XIII
 1 Un professore o istitutore di uno dei territori, che riceve una retribuzione per l’in-
 
@@ -537,13 +531,6 @@ Regno Unito.
 
 concerne l’applicazione dell’imposta svizzera, agli alleviamenti personali, agli
 sgravi e alle riduzioni di cui fruiscono i cittadini svizzeri residenti nel Regno Unito.
-
-10
-
-Imposte sul reddito. Conv. con il Regno Unito
-
-0.672.936.711
-
 Art. XV
 1 L’imposizione dei redditi la cui fonte si trova nell’uno o nell’altro territorio conti-
 
@@ -559,6 +546,17 @@ società che è un residente della Svizzera a una società che direttamente o in
 nella deduzione sarà tenuto conto (oltre che di qualsiasi imposta svizzera sui dividendi) dell’imposta svizzera che tale società deve pagare sui suoi profitti. Nella
 applicazione del presente capoverso, l’espressione «imposta svizzera» comprende
 parimenti la tassa di bollo federale sulle cedole4 ma non le imposte comunali.
+4
+
+10
+
+La tassa di bollo sulle cedole non è più riscossa (art. 71 cpv. 1 della LF del 13 ott. 1965 su
+l’imposta preventiva – RS 642.21).
+
+Imposte sul reddito. Conv. con il Regno Unito
+
+0.672.936.711
+
 3 I redditi (eccettuati i dividendi) la cui fonte si trova nel Regno Unito e che giusta le
 
 leggi di questo Paese e la presente convenzione sono soggetti all’imposta di esso sia
@@ -581,21 +579,12 @@ modo.
 nali (compreso l’esercizio delle professioni liberali) compiuti in un territorio saranno
 considerati redditi la cui fonte si trova in tale territorio; tuttavia, la retribuzione d’un
 amministratore di società sarà equiparata a un reddito la cui fonte si trova nel territorio in cui ha sede la società e i servizi prestati in modo continuo o preponderante
-4
-
-La tassa di bollo sulle cedole non è più riscossa (art. 71 cpv. 1 della LF del 13 ott. 1965 su
-l’imposta preventiva – RS 642.21).
-
-11
-
-0.672.936.711
-
-Doppia imposizione
-
 da una persona fisica a bordo di navi o aeronavi esercitate da un residente di uno dei
 territori saranno considerati compiuti in questo territorio.
 Art. XVI
-1 Le disposizioni della presente convenzione che prevedano la concessione di alleviamenti fiscali per un reddito qualsiasi nel territorio da cui il reddito proviene non
+1 Le disposizioni della presente convenzione che prevedano la concessione di alle-
+
+viamenti fiscali per un reddito qualsiasi nel territorio da cui il reddito proviene non
 significano che la deduzione dell’imposta alla fonte non possa essere fatta all’aliquota intiera. Qualora da un tale reddito fosse stata dedotta l’imposta alla fonte, le
 autorità del territorio nel quale devono essere concessi gli alleviamenti fiscali prenderanno i provvedimenti necessari affinché siano adeguatamente rimborsati, se il
 beneficiario del reddito prova, entro i termini stabiliti in tale territorio, di avere diritto a questi alleviamenti.
@@ -606,6 +595,13 @@ redditi o per stabilire l’aliquota di essa.
 3 Nello stabilire gli allievamenti previsti negli articoli VI e XIV, i redditi di una
 
 società di persone devono essere considerati redditi dei diversi membri di essa.
+
+11
+
+0.672.936.711
+
+Doppia imposizione
+
 Art. XVII
 1 Le disposizioni della presente convenzione non limitano in alcun modo i diritti a
 
@@ -628,17 +624,6 @@ non devono essere assoggettate sull’altro territorio per i redditi, i profitti
 attribuibili alle loro sedi stabili che si trovano in quest’altro territorio ad alcuna
 imposizione diversa, più elevata o più onerosa di quella cui sono o potranno essere
 assoggettate per simili redditi, profitti o capitali le aziende dell’altro territorio esercitate in modo analogo.
-
-5
-
-12
-
-[CS 12 616. RU 1978 1465 art. 28 n. 7]
-
-Imposte sul reddito. Conv. con il Regno Unito
-
-0.672.936.711
-
 3 I redditi, i profitti e i capitali d’una azienda di un territorio, il cui capitale trovasi,
 in tutto o in parte, direttamente o indirettamente, in possesso o sotto controllo di uno
 o più residenti dell’altro territorio, non devono essere assoggettati nel primo territorio ad alcuna imposizione diversa, più elevata o più onerosa di quella cui sono o
@@ -648,6 +633,10 @@ potranno essere assoggettate per simili redditi, profitti o capitali altre azien
 interpretate come disposizioni che impongono a una delle Parti contraenti l’obbligo
 di concedere in materia d’imposte ai cittadini dell’altra Parte che non sono considerati residenti nel territorio di essa i medesimi alleviamenti personali, sgravi e riduzioni concesse ai propri cittadini.
 5 Nel presente articolo, il termine «cittadini» designa:
+
+5
+
+12
 
 a.
 
@@ -660,13 +649,19 @@ b.
 Per quanto concerne il Regno Unito, tutti i soggetti britannici e le persone
 sotto protezione britannica:
 (i) residenti nel Regno Unito o in un territorio al quale è estesa l’applicazione della presente convenzione giusta l’articolo XXI, o
+
+[CS 12 616. RU 1978 1465 art. 28 n. 7]
+
+Imposte sul reddito. Conv. con il Regno Unito
+
+0.672.936.711
+
 (ii) che abbiano tale qualità a motivo d’un legame con il Regno Unito o con
 un territorio al quale è estesa l’applicazione della presente convenzione
 giusta l’articolo XXI,
 come pure tutte le persone giuridiche, società di persone, associazioni e
 tutti gli altri soggetti di diritto costituiti secondo la legge in vigore nel
 Regno Unito o in un territorio al quale è estesa l’applicazione della presente convenzione giusta l’articolo XXI.
-
 6 Nel presente articolo il termine «imposizione» designa le contribuzioni di qualun-
 
 que natura o denominazione riscosse da un’autorità qualsiasi.
@@ -684,12 +679,6 @@ Art. XX
 1 Le autorità competenti delle Parti contraenti si scambieranno le informazioni (che
 
 la legislazione fiscale in esse vigente consente di ottenere nell’ambito della pratica
-13
-
-0.672.936.711
-
-Doppia imposizione
-
 amministrativa normale) necessarie all’applicazione delle norme della presente convenzione concernenti le imposte che disciplina. Qualunque informazione in tale
 modo scambiata dovrà essere tenuta segreta e potrà essere resa nota soltanto alle
 persone che si occupano dell’accertamento e della riscossione delle imposte alle
@@ -704,7 +693,15 @@ Art. XXI
 1 La presente convenzione potrà essere estesa, integralmente o con modificazioni, a
 
 tutti i territori di cui il Regno Unito assume la rappresentanza internazionale e che
-riscuotono imposte essenzialmente analoghe a quelle cui la convenzione è applicabile. L’estensione avrà effetto a contare dalla data e con le modificazioni e condizioni (comprese le condizioni relative alla disdetta) che le Parti contraenti potranno
+riscuotono imposte essenzialmente analoghe a quelle cui la convenzione è applicabile. L’estensione avrà effetto a contare dalla data e con le modificazioni e condi-
+
+13
+
+0.672.936.711
+
+Doppia imposizione
+
+zioni (comprese le condizioni relative alla disdetta) che le Parti contraenti potranno
 determinare e convenire mediante uno scambio di note.6
 2 Ove le Parti contraenti non convengano espressamente in modo diverso, l’estinzione degli effetti della presente convenzione per quanto concerne la Svizzera o il
 Regno Unito, conformemente all’articolo XXIV, avrà parimente effetto per quanto
@@ -727,26 +724,14 @@ Nel Regno Unito:
 all’imposta sul reddito (compresa la soprattassa) per gli anni fiscali che s’iniziano il 6 aprile 1953 o dopo questa data;
 all’imposta sui profitti e a quella sui sovrapprofitti, per quanto concerne i
 profitti seguenti:
-
-6
-
-14
-
-Vedi l’all. allo scambio di note pubblicato qui di seguito.
-
-Imposte sul reddito. Conv. con il Regno Unito
-
-0.672.936.711
-
-(i)
-
-i profitti soggetti all’imposta sul reddito o che vi sarebbero assoggettati,
+(i) i profitti soggetti all’imposta sul reddito o che vi sarebbero assoggettati,
 senza le disposizioni della presente convenzione, per gli anni fiscali che
 s’iniziano il 6 aprile 1953 o dopo questa data;
 (ii) gli altri profitti non soggetti all’imposta sul reddito che sono stati riscossi nel corso di un esercizio formante un periodo fiscale che s’inizia
 il 1° aprile 1953 o dopo questa data, oppure che sono attribuibili alla
 parte successiva al 1° aprile 1953 di qualunque esercizio formante un
 periodo fiscale in corso a tale data.
+
 b.
 
 Nella Svizzera:
@@ -758,6 +743,17 @@ s’iniziano il 6 aprile 1946 o dopo questa data.
 Art. XXIV
 La presente convenzione rimane in vigore per un tempo indeterminato ma potrà
 essere disdetta da ciascuna delle parti contraenti, mediante notificazione scritta indirizzata all’altra parte per il tramite diplomatico, entro il 30 giugno di ogni anno
+
+6
+
+14
+
+Vedi l’all. allo scambio di note pubblicato qui di seguito.
+
+Imposte sul reddito. Conv. con il Regno Unito
+
+0.672.936.711
+
 civile, a contare dal 1957. La convenzione, in tal modo disdetta, cessa d’essere
 applicabile:
 a.
@@ -778,19 +774,18 @@ per gli anni fiscali che s’iniziano il 1° gennaio dell’anno civile successi
 quello in cui è stata data la disdetta o dopo questa data.
 
 In fede di che, i plenipotenziari sopra nominati hanno firmato la presente convenzione e vi hanno apposto i loro sigilli.
-
-15
-
-0.672.936.711
-
-Doppia imposizione
-
 Fatta a Londra, in due esemplari, il 30 settembre millenovecentocinquantaquattro,
 nelle lingue francese e inglese, i cui testi fanno parimente fede.
 
 E. Bernath
 
 Douglas Dodds-Parker
+
+15
+
+0.672.936.711
+
+Doppia imposizione
 
 Scambio di note del 20/26 agosto 1963
 (Estensione ai territori britannici d’oltremare)
@@ -849,17 +844,22 @@ imposta sul reddito
 imposta sul reddito
 imposta sul reddito
 imposta sul reddito
-
-1° gennaio 1961
-1° gennaio 1961
-1° gennaio 1961
-
-imposta sul reddito
-imposta sul reddito
-imposta sul reddito
 imposta sul reddito
 
 1° gennaio 1961
+1° gennaio 1961
+1° gennaio 1961
+1° gennaio 1961
+1° gennaio 1961
+1° gennaio 1961
+1° gennaio 1961
+1° gennaio 1961
+1° gennaio 1961
+
+imposta sul reddito
+imposta sul reddito
+imposta sul reddito
+
 1° gennaio 1961
 1° gennaio 1961
 1° gennaio 1961
@@ -869,17 +869,11 @@ Falkland (isole)
 Gambia
 Grenada
 Montserrat
-San Cristoforo,
-Nevis
+San Cristoforo, Nevis
+e Anguilla
 Santa Lucia
 San Vincenzo
 Vergini (isole)
-
-1° gennaio 1961
-1° gennaio 1961
-1° gennaio 1961
-1° gennaio 1961
-1° gennaio 1961
 
 Parte II
 Estensione della convenzione
@@ -905,7 +899,7 @@ fosse il riferimento alla data dello scambio di note cui è aggiunto il presente
 allegato.
 
 RU 1964 708, 1966 1350, 1972 1863, 1974 1637, 1977 2433, 1982 1648, 1996 2770,
-2020 1123
+2020 1123 2909
 
 17
 
