@@ -4,270 +4,156 @@ sr: "442.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/781"
 title: "Ordonnance du DFI du 29 novembre 2016 instituant un régime d'encouragement de la formation musicale"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/781/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-781-20170101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/781/20200715/fr/xml/fedlex-data-admin-ch-eli-cc-2016-781-20200715-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance du DFI
-instituant un régime d’encouragement
-de la formation musicale
-
 442.122
 
-du 29 novembre 2016 (Etat le 1er janvier 2017)
+Ordonnance du DFI<br>instituant un régime d’encouragement de la formation musicale
+
+du 29 novembre 2016 (État le 15 juillet 2020)
 
 Le Département fédéral de l’intérieur (DFI),
-vu l’art. 28, al. 1, de la loi du 11 décembre 2009 sur l’encouragement de la culture1,
+
+vu l’art. 28, al. 1, de la loi du 11 décembre 2009 sur l’encouragement de la culture (LEC)[^1],[^2]
+
 arrête:
 
-Section 1
+# Section 1 But
 
-But
+###### Art. 1
 
-Art. 1
 La promotion de la formation musicale vise à favoriser l’acquisition et le développement des compétences musicales des enfants et des jeunes en milieu extrascolaire.
 
-Section 2
+# Section 2 Principes et domaines encouragés
 
-Principes et domaines encouragés
+###### Art. 2 Principes
 
-Art. 2
+<sup>1</sup> Des contributions au sens de la présente ordonnance ne peuvent être demandées en sus pour des projets soutenus en vertu de l’art. 12, al. 2, LEC.[^3]
 
-Principes
+<sup>2</sup> Il n’existe pas de droit à un soutien.
 
-1 Des contributions au sens de la présente ordonnance ne peuvent être demandées en
+###### Art. 3 Domaines encouragés
 
-sus pour des projets soutenus en vertu de l’ordonnance du DFI du 25 novembre 2015
-instituant un régime d’encouragement relatif au programme «jeunesse et musique»
-pour les années 2016 à 20202.
-2 Il n’existe pas de droit à un soutien.
+Des aides financières sont allouées à des projets visant à encourager la formation musicale des enfants et des jeunes en incitant ceux-ci à pratiquer activement la musique; elles sont notamment allouées à des festivals et à des concours ainsi qu’à des projets lancés par des formations musicales.
 
-Art. 3
+# Section 3 Conditions d’encouragement
 
-Domaines encouragés
-
-Des aides financières sont allouées à des projets visant à encourager la formation
-musicale des enfants et des jeunes en incitant ceux-ci à pratiquer activement la
-musique; elles sont notamment allouées à des festivals et à des concours ainsi qu’à
-des projets lancés par des formations musicales.
-
-Section 3
-
-Conditions d’encouragement
-
-Art. 4
-
-Détail des conditions d’encouragement
+###### Art. 4 Détail des conditions d’encouragement
 
 Les projets doivent remplir les conditions suivantes:
-RO 2016 4867
-1
-RS 442.1
-2
-RS 442.131
 
-1
+- a. présenter un intérêt national au sens de l’art. 5;
+- b.[^4] ...
+- c. se dérouler dans le domaine extrascolaire au sens de l’art. 6;
+- d. s’adresser à des participants majoritairement âgés de moins de 26 ans;
+- e. être scientifiquement fondés;
+- f. avoir une organisation et un financement appropriés;
+- f<sup>bis</sup>.[^5] réunir un nombre minimum de participants adapté à leur format spécifique;
+- g. se dérouler en Suisse.
 
-442.122
+###### Art. 5 Intérêt national
 
-Encouragement de la culture
+<sup>1</sup>
 
-a.
+Sont dits d’intérêt national les projets remplissant une au moins des conditions suivantes:
 
-présenter un intérêt national au sens de l’art. 5;
+- a.[^6] ils rassemblent des parts appropriées de participants de différentes régions linguistiques du pays et facilitent les rencontres entre les communautés culturelles et linguistiques;
+- b. ils se déroulent dans plusieurs régions linguistiques suisses.
 
-b.
+<sup>2</sup>
 
-être fondés sur la durée ou revenir à intervalle régulier;
+Si un projet ne remplit qu’une des conditions énoncées à l’al. 1, il doit en sus remplir l’une des conditions suivantes:
 
-c.
+- a. être unique en son genre dans sa branche musicale;
+- b. avoir un rayonnement international.
 
-se dérouler dans le domaine extrascolaire au sens de l’art. 6;
+###### Art. 6 Domaine extrascolaire
 
-d.
+<sup>1</sup> Sont réputés extrascolaires les projets dont le cœur et la majorité des activités se déroulent hors de l’enseignement scolaire ordinaire.
 
-s’adresser à des participants majoritairement âgés de moins de 26 ans;
+<sup>2</sup> Les branches scolaires facultatives font partie de l’enseignement scolaire ordinaire dans la mesure où elles appartiennent au domaine de compétence des cantons, des villes et des communes.
 
-e.
+# Section 4 Critères d’encouragement et calcul des aides financières
 
-être scientifiquement fondés;
+###### Art. 7 Critères d’encouragement
 
-f.
+<sup>1</sup>
 
-avoir une organisation et un financement appropriés;
+Les projets sont évalués en fonction des critères suivants:
 
-g.
+- a. qualité du contenu et qualité technique;
+- b. impact à long terme;
+- c. écho auprès du public, des médias et des milieux spécialisés;
+- d. nombre de participants;
+- e. coûts par rapport au nombre des participants.
 
-se dérouler en Suisse.
+<sup>2</sup> L’Office fédéral de la culture (OFC) veille à ce que les aides financières se répartissent équitablement entre les différentes branches musicales.
 
-Art. 5
+###### Art. 8 Calcul et nature des aides financières
 
-Intérêt national
+<sup>1</sup> Les contributions n’excèdent pas 30 % des coûts et 250 000 francs par projet.[^7]
 
-1 Sont dits d’intérêt national les projets remplissant une au moins des conditions
+<sup>2</sup>
 
-suivantes:
-a.
+Ne sont pas imputables les coûts occasionnés par:
 
-ils rassemblent des participants de différentes régions linguistiques du pays
-et facilitent les rencontres entre les communautés culturelles et linguistiques;
+- a.[^8] les participants âgés de 26 ans ou plus;
+- b.[^9] les participants non domiciliés en Suisse;
+- c. les œuvres de commande;
+- d. la production de supports audio.
 
-b.
+<sup>3</sup> Le travail bénévole peut être considéré comme prestation propre à hauteur d’un maximum de 10% du total des coûts.
 
-ils se déroulent dans plusieurs régions linguistiques suisses.
+<sup>4</sup> Les aides financières peuvent être accordées sous forme de garanties de déficit.
 
-2 Si un projet ne remplit qu’une des conditions énoncées à l’al. 1, il doit en sus
+# Section 5 Procédure et autres dispositions
 
-remplir l’une des conditions suivantes:
-a.
+###### Art. 9 Procédure
 
-être unique en son genre dans sa branche musicale;
+<sup>1</sup> L’OFC décide de l’allocation des aides. Il peut faire appel à des experts pour l’évaluation des demandes.
 
-b.
+<sup>2</sup> Les demandes de contributions sont à adresser à l’OFC jusqu’au 1<sup>er</sup> septembre.[^10]
 
-avoir un rayonnement international.
+<sup>3</sup> Les demandes doivent apporter la preuve que les conditions d’un encouragement sont réunies et contenir toutes les indications nécessaires en rapport avec les critères d’encouragement.
 
-Art. 6
+<sup>4</sup> Lorsque le projet existe depuis dix ans au moins et qu’il a été organisé à cinq reprises au moins, l’OFC peut conclure des contrats de prestations avec les allocataires des aides financières. Il y établit notamment le montant de l’aide financière et les prestations à apporter par les allocataires.[^11]
 
-Domaine extrascolaire
+###### Art. 10 Règle de préférence
 
-1 Sont réputés extrascolaires les projets dont le cœur et la majorité des activités se
+La préférence va aux demandes qui remplissent le mieux les critères dans leur ensemble.
 
-déroulent hors de l’enseignement scolaire ordinaire.
-2 Les branches scolaires facultatives font partie de l’enseignement scolaire ordinaire
-
-dans la mesure où elles appartiennent au domaine de compétence des cantons, des
-villes et des communes.
-
-Section 4
-
-Critères d’encouragement et calcul des aides financières
-
-Art. 7
-
-Critères d’encouragement
-
-1 Les projets sont évalués en fonction des critères suivants:
-
-a.
-
-qualité du contenu et qualité technique;
-
-b.
-
-impact à long terme;
-
-c.
-
-écho auprès du public, des médias et des milieux spécialisés;
-
-d.
-
-nombre de participants;
-
-e.
-
-coûts par rapport au nombre des participants.
-
-2 L’Office fédéral de la culture (OFC) veille à ce que les aides financières se répar-
-
-tissent équitablement entre les différentes branches musicales.
-2
-
-Régime d’encouragement de la formation musicale. O du DFI
-
-Art. 8
-
-442.122
-
-Calcul et nature des aides financières
-
-1 Les aides financières se montent à un maximum de 30 % des coûts et ne peuvent
-
-excéder 150 000 francs par projet et par année.
-2 Ne sont pas imputables les coûts occasionnés par:
-
-a.
-
-les formations musicales chargées de l’accompagnement et dont les
-membres sont majoritairement âgés de plus de 26 ans;
-
-b.
-
-les solistes âgés de plus de 26 ans;
-
-c.
-
-les œuvres de commande;
-
-d.
-
-la production de supports audio.
-
-3 Le travail bénévole peut être considéré comme prestation propre à hauteur d’un
-
-maximum de 10% du total des coûts.
-4 Les aides financières peuvent être accordées sous forme de garanties de déficit.
-
-Section 5
-
-Procédure et autres dispositions
-
-Art. 9
-
-Procédure
-
-1 L’OFC décide de l’allocation des aides. Il peut faire appel à des experts pour
-
-l’évaluation des demandes.
-2 Les demandes d’aides financières sont à adresser à l’OFC jusqu’au 1er septembre.
-
-Les demandes relatives à 2017 doivent lui être adressées jusqu’au 31 janvier 2017.
-3 Les demandes doivent apporter la preuve que les conditions d’un encouragement
-
-sont réunies et contenir toutes les indications nécessaires en rapport avec les critères
-d’encouragement.
-4 Si un projet existe depuis dix ans au moins et qu’il a été organisé
-
-à cinq reprises
-au moins, l’OFC peut conclure des conventions de prestations avec les allocataires
-des aides financières.
-Art. 10
-
-Règle de préférence
-
-La préférence va aux demandes qui remplissent le mieux les critères dans leur
-ensemble.
-Art. 11
-
-Charges
+###### Art. 11 Charges
 
 Les allocataires sont tenus de:
-a.
 
-faire connaître le soutien apporté par l’OFC;
+- a. faire connaître le soutien apporté par l’OFC;
+- b. communiquer à l’OFC tous les renseignements nécessaires concernant le projet soutenu;
+- c. communiquer sans délai à l’OFC toute modification importante du projet soutenu.
 
-b.
+# Section 6 Dispositions finales[^12]
 
-communiquer à l’OFC tous les renseignements nécessaires concernant le
-projet soutenu;
+###### Art. 11a[^13] Disposition transitoire relative à la modification du 12 juin 2020
 
-c.
+Les procédures non closes au moment de l’entrée en vigueur de la modification du 12 juin 2020 sont régies par l’ancien droit.
 
-communiquer sans délai à l’OFC toute modification importante du projet
-soutenu.
-3
+###### Art. 12 Entrée en vigueur[^14]
 
-442.122
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017.
 
-Section 6
-
-Encouragement de la culture
-
-Entrée en vigueur
-
-Art. 12
-La présente ordonnance entre en vigueur le 1er janvier 2017.
-
-4
+[^1]: RS 442.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^4]: Abrogée par le ch. I de l’O du DFI du 12 juin 2020, avec effet au 15 juil. 2020 (RO 2020 2593).
+[^5]: Introduite par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^13]: Introduit par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
+[^14]: Introduit par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2593).
