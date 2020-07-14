@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200516-de-pdf-a.pdf"
+version: "2020-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 16. Mai 2020)
+vom 18. November 2015 (Stand am 15. Juli 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -227,7 +227,7 @@ Durchführungsverordnung (EU) Nr. 176/2012, ABl. L 61 vom
 
 4.
 
-…
+...
 
 5.
 
@@ -240,14 +240,14 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016 (AS
 2016 3437), vom 31. Okt. 2016 (AS 2016 3697), vom 3. Nov. 2016 (AS 2016 3701), vom
 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017
-(AS 2017 3635), vom 8. Aug. 2017 (AS 2017 3969), vom 27. Nov. 2017 (AS 2017 6507),
-vom 29. Dez. 2017 (AS 2018 1), vom 27. Sept. 2018 (AS 2018 3261), vom 27. März
-2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni 2019 (AS 2019
-1955), vom 25. Juli 2019 (AS 2019 2271), vom 22. Aug. 2019 (AS 2019 2631), vom 31.
-Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom 18. Nov. 2019 (AS
-2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019 (AS 2019 5019),
-vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635), vom 8. April 2020
-(AS 2020 1205) und vom 14. Mai 2020, in Kraft seit 16. Mai 2020 (AS 2020 1599).
+(AS 2017 3635), vom 29. Dez. 2017 (AS 2018 1), vom 27. Sept. 2018 (AS 2018 3261),
+vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni
+2019 (AS 2019 1955), vom 25. Juli 2019 (AS 2019 2271), vom 22. Aug. 2019 (AS 2019
+2631), vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom 18.
+Nov. 2019 (AS 2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019 (AS
+2019 5019), vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635), vom 8.
+April 2020 (AS 2020 1205), vom 14. Mai 2020 (AS 2020 1599) und Ziff. I Abs. 1 vom
+13. Juli 2020, in Kraft seit 15. Juli 2020 (AS 2020 2911).
 
 4
 
@@ -283,7 +283,7 @@ Fassung gemäss ABl. L 195 vom 2.6.2004, S. 12.
 Richtlinie
 92/118/EWG
 
-7.–9. …
+7.–9. ...
 10. Richtlinie
 96/22/EG
 
@@ -293,16 +293,7 @@ zur Aufhebung der Richtlinien 81/602/EWG, 88/146/EWG und
 88/299/EWG, ABl. L 125 vom 23.5.1996, S. 3; zuletzt geändert durch
 Richtlinie 2008/97/EG, ABl. L 318 vom 28.11.2008, S. 9.
 
-11. Richtlinie
-96/23/EG
-
-Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmassnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in
-lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der
-Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen
-89/187/EWG und 91/664/EWG, ABl. L. 125 vom 23.5.1996, S. 10;
-zuletzt geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom
-10.6.2013, S. 234.
-
+11. ...
 12. Entscheidung
 2000/572/EG
 
@@ -318,7 +309,7 @@ Nr. 999/2001
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
 Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
 und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) 2019/1091, ABl. L 173 vom 27.6.2019, S. 42.
+Verordnung (EU) 2020/772, ABl. L 184 vom 12.6.2020, S. 43.
 
 14. Verordnung (EG)
 Nr. 178/2002
@@ -338,6 +329,14 @@ Entscheidung 2002/805/EG der Kommission vom 15. Oktober 2002
 und aus der Ukraine eingeführte Erzeugnisse tierischen Ursprungs,
 Fassung gemäss ABl. L 278 vom 16.10.2002, S. 24.
 
+16. Richtlinie
+2002/99/EG
+
+Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die
+Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt geändert
+durch Durchführungsbeschluss 2013/417/EU, ABl. L 206 vom
+2.8.2013, S. 13.
+
 5
 
 916.443.106
@@ -349,14 +348,6 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
 
-16. Richtlinie
-2002/99/EG
-
-Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die
-Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt geändert
-durch Durchführungsbeschluss 2013/417/EU, ABl. L 206 vom
-2.8.2013, S. 13.
-
 17. Entscheidung
 2002/994/EG
 
@@ -365,7 +356,7 @@ Entscheidung 2002/994/EG der Kommission vom 20. Dezember 2002
 geändert durch Durchführungsbeschluss (EU) 2015/1068, ABl. L 174
 vom 3.7.2015, S. 30.
 
-18. …
+18. ...
 19. Entscheidung
 2003/459/EG
 
@@ -382,7 +373,7 @@ für die Einfuhr von Tierdärmen aus Drittländern, ABl. L 285 vom
 1.11.2003, S. 38; zuletzt geändert durch Entscheidung 2004/414/EG,
 ABl. L 151 vom 30.4.2004, S. 65.
 
-21. …
+21. ...
 22. Verordnung (EG)
 Nr. 2160/2003
 
@@ -401,7 +392,7 @@ ehemaligen jugoslawischen Republik Mazedonien sowie Serbien und
 Montenegro angesichts von Ausbrüchen der Blauzungenkrankheit,
 Fassung gemäss ABl. L 321 vom 6.12.2003, S. 61.
 
-24. …
+24. ...
 25. Verordnung (EG)
 Nr. 136/2004
 
@@ -418,6 +409,16 @@ Schutzmassnahmen im Zusammenhang mit bestimmten lebenden
 Tieren und tierischen Erzeugnissen mit Ursprung in oder Herkunft aus
 Albanien, Fassung gemäss ABl. L 68 vom 6.3.2004, S. 34.
 
+27. Richtlinie
+2004/68/EG
+
+Richtlinie 2004/68/EG des Rates vom 26. April 2004 zur Festlegung
+der Veterinärbedingungen für die Einfuhr und die Durchfuhr bestimmter lebender Huftiere in bzw. durch die Gemeinschaft, zur Änderung
+der Richtlinien 90/426/EWG und 92/65/EWG und zur Aufhebung der
+Richtlinie 72/462/EWG, ABl. L 139 vom 30.4.2004, S. 321; zuletzt
+geändert durch Durchführungsbeschluss Nr. 2012/253/EU, ABl. L 125
+vom 12.5.2012, S. 51.
+
 6
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
@@ -429,16 +430,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-27. Richtlinie
-2004/68/EG
-
-Richtlinie 2004/68/EG des Rates vom 26. April 2004 zur Festlegung
-der Veterinärbedingungen für die Einfuhr und die Durchfuhr bestimmter lebender Huftiere in bzw. durch die Gemeinschaft, zur Änderung
-der Richtlinien 90/426/EWG und 92/65/EWG und zur Aufhebung der
-Richtlinie 72/462/EWG, ABl. L 139 vom 30.4.2004, S. 321; zuletzt
-geändert durch Durchführungsbeschluss Nr. 2012/253/EU, ABl. L 125
-vom 12.5.2012, S. 51.
 
 28. Verordnung (EG)
 Nr. 852/2004
@@ -457,7 +448,7 @@ Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 55;
 zuletzt geändert durch Verordnung (EU) 2019/1243, ABl. L 198 vom
 25.7.2019, S. 241.
 
-30. …
+30. ...
 30a.Verordnung (EG)
 Nr. 1/2005
 
@@ -467,7 +458,7 @@ den Schutz von Tieren beim Transport und damit zusammenhängenden Vorgängen sow
 5.1.2005, S. 1; geändert durch Verordnung (EU) 2017/625, ABl. L 95
 vom 7.4.2017, S. 1.
 
-31. …
+31. ...
 32. Entscheidung
 2005/290/EG
 
@@ -494,6 +485,16 @@ Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005,
 S. 27; zuletzt geändert durch Durchführungsverordnung
 (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
 
+35. Entscheidung
+2006/168/EG
+
+Entscheidung 2006/168/EG der Kommission vom 4. Januar 2006 zur
+Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
+für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur
+Aufhebung der Entscheidung 2005/217/EG, ABl. L 57 vom
+28.2.2006, S. 19; zuletzt geändert durch Verordnung (EU)
+Nr. 519/2013, ABl. L 158 vom 10.6.2013, S. 74.
+
 7
 
 916.443.106
@@ -504,16 +505,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-35. Entscheidung
-2006/168/EG
-
-Entscheidung 2006/168/EG der Kommission vom 4. Januar 2006 zur
-Festlegung der Veterinärbedingungen und Veterinärbescheinigungen
-für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur
-Aufhebung der Entscheidung 2005/217/EG, ABl. L 57 vom
-28.2.2006, S. 19; zuletzt geändert durch Verordnung (EU)
-Nr. 519/2013, ABl. L 158 vom 10.6.2013, S. 74.
 
 36. Entscheidung
 2006/27/EG
@@ -547,7 +538,7 @@ Wassertierkrankheiten, ABl. L 328 vom 24.11.2006, S. 14; zuletzt
 geändert durch Durchführungsrichtlinie 2014/22/EU, ABl. L 44 vom
 14.2.2014, S. 45.
 
-40. …
+40. ...
 41. Entscheidung
 2007/25/EG
 
@@ -573,8 +564,8 @@ Fassung gemäss ABl. L 28 vom 3.2.2007, S. 25.
 Entscheidung 2007/453/EG der Kommission vom 29. Juni 2007 zur
 Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder
 Gebieten davon nach ihrem BSE-Risiko, ABl. L 172 vom 30.6.2007,
-S. 84; zuletzt geändert durch Durchführungsbeschluss (EU)
-2017/1396, ABl. L 197 vom 28.7.2017, S. 9.
+S. 84; zuletzt geändert durch Durchführungsbeschluss (EU) 2020/919,
+ABl. L 209 vom 2.7.2020, S. 19.
 
 44. Entscheidung
 2007/642/EG
@@ -583,18 +574,6 @@ Entscheidung 2007/642/EG der Kommission vom 4. Oktober 2007
 über Sofortmassnahmen für die Einfuhr von zum Verzehr bestimmten
 Fischereierzeugnissen aus Albanien, Fassung gemäss ABl. L 260 vom
 5.10.2007, S. 21.
-
-8
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
-916.443.106
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
 
 45. Entscheidung
 2007/777/EG
@@ -608,6 +587,18 @@ der Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsverordnung (EU) 2020/386,
 ABl. L 73 vom 10.3.2020, S. 1.
 
+8
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
+916.443.106
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
+
 46. Entscheidung
 2008/636/EG
 
@@ -616,7 +607,7 @@ Festlegung der Liste von Drittländern, aus denen die Mitgliedstaaten
 Einfuhren von Eizellen und Embryonen von Schweinen zulassen,
 Fassung gemäss ABl. L 206 vom 2.8.2008, S. 32.
 
-47. …
+47. ...
 48. Entscheidung
 2008/698/EG
 
@@ -636,15 +627,7 @@ Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
 geändert durch Durchführungsverordnung (EU) 2020/626, ABl. L 146
 vom 8.5.2020, S. 1.
 
-50. Entscheidung
-2008/866/EG
-
-Entscheidung 2008/866/EG der Kommission vom 12. November 2008
-über Sofortmassnahmen zur Aussetzung der Einfuhr bestimmter
-Muscheln für den menschlichen Verzehr aus Peru, ABl. L 307 vom
-18.11.2008, S. 9; zuletzt geändert durch Durchführungsbeschluss (EU)
-2017/1840, ABl. L 261 vom 11.10.2017, S. 24.
-
+50. ...
 51. Entscheidung
 2008/946/EG
 
@@ -673,17 +656,6 @@ zur Aussetzung der Einfuhr von Sendungen bestimmter Tiere in
 Aquakultur aus Malaysia in die Gemeinschaft, Fassung gemäss ABl. L
 337 vom 16.12.2008, S. 76.
 
-9
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 54. Verordnung (EG)
 Nr. 119/2009
 
@@ -694,6 +666,17 @@ Gemeinschaft und für die Durchfuhr derartigen Fleisches durch die
 Gemeinschaft sowie zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 39 vom 10.2.2009, S. 12; zuletzt geändert
 durch Verordnung (EU) 2019/2124, ABl. L 321 vom 12.12.2019,
 S. 73.
+
+9
+
+916.443.106
+
+Landwirtschaftliche Produktion
+
+EU-Grunderlass
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 55. Verordnung (EG)
 Nr. 1069/2009
@@ -723,7 +706,7 @@ Handel mit Geflügel und Bruteiern sowie für ihre Einfuhr aus Drittländern, AB
 Durchführungsbeschluss 2011/879/EU, ABl. L 343 vom 23.12.2011,
 S. 105.
 
-58. …
+58. ...
 59. Verordnung (EU)
 Nr. 206/2010
 
@@ -753,9 +736,16 @@ Sofortmassnahmen für aus Indien eingeführte Sendungen mit zum
 menschlichen Verzehr bestimmten Aquakulturerzeugnissen,
 ABl. L 174 vom 9.7.2010, S. 51; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1774, ABl. L 271 vom 6.10.2016, S. 7.
 
-62. …
+62. ...
+63. Beschluss
+2010/472/EU
 
 10
+
+Beschluss 2010/472/EU der Kommission vom 26. August 2010 über
+die Einfuhr von Samen, Eizellen und Embryonen von Schafen und
+Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/2002, ABl. L 308 vom
+16.11.2016, S. 29.
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
@@ -767,24 +757,16 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
 
-63. Beschluss
-2010/472/EU
-
-Beschluss 2010/472/EU der Kommission vom 26. August 2010 über
-die Einfuhr von Samen, Eizellen und Embryonen von Schafen und
-Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/2002, ABl. L 308 vom
-16.11.2016, S. 29.
-
 64. Verordnung (EU)
 Nr. 142/2011
 
 Verordnung (EU) Nr. 142/2011 der Kommission vom
 25. Februar 2011 zur Durchführung der Verordnung (EG)
-Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
-tierische Nebenprodukte sowie zur Durchführung der Richtlinie
+Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
+Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie
 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
 Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
-Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/207, ABl. L 43 vom 17.2.2020, S. 69.
+Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/797, ABl. L 194 vom 18.6.2020, S. 1.
 
 65. Beschluss
 2011/163/EU
@@ -840,6 +822,14 @@ Europäischen Parlaments und des Rates, ABl. L 178 vom 28.6.2013,
 S. 109; zuletzt geändert durch Durchführungsverordnung
 (EU) 2019/1293, ABl. L 204 vom 2.8.2019, S. 3.
 
+71. Durchführungsverordnung (EU)
+Nr. 743/2013
+
+Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom
+31. Juli 2013 mit Schutzmassnahmen in Bezug auf die Einfuhr von
+zum menschlichen Verzehr bestimmten Muscheln aus der Türkei,
+ABl. L 205 vom 1.8.2013, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2017/2369, ABl. L 337 vom 19.12.2017, S. 26.
+
 11
 
 916.443.106
@@ -850,14 +840,6 @@ EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
-
-71. Durchführungsverordnung (EU)
-Nr. 743/2013
-
-Durchführungsverordnung (EU) Nr. 743/2013 der Kommission vom
-31. Juli 2013 mit Schutzmassnahmen in Bezug auf die Einfuhr von
-zum menschlichen Verzehr bestimmten Muscheln aus der Türkei,
-ABl. L 205 vom 1.8.2013, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2017/2369, ABl. L 337 vom 19.12.2017, S. 26.
 
 72. Durchführungsbeschluss
 2013/503/EU
@@ -870,7 +852,7 @@ Schutz des varroosefreien Status dieser Gebiete, ABl. L 273 vom
 15.10.2013, S. 38; zuletzt geändert durch Durchführungsbeschluss
 (EU) 2019/1895, ABl. L 291 vom 12.11.2019, S. 54.
 
-73.–77. …
+73.–77. ...
 78. Durchführungsverordnung (EU)
 2015/262
 
@@ -885,7 +867,7 @@ gen sowie einer Mustergesundheitsbescheinigung für die Einfuhr von
 Sendungen mit lebenden Tieren und tierischen Erzeugnissen aus
 Neuseeland in die Union sowie zur Aufhebung der Entscheidung
 2003/56/EG, Fassung gemäss ABl. L 277 vom 22.10.2015, S. 32.
-80. …
+80. ...
 81. Durchführungsverordnung (EU)
 2016/6
 
@@ -914,8 +896,19 @@ schluss (EU)
 Chronic Wasting Disease, ABl. L 296 vom 1.11.2016, S. 21; geändert
 durch Durchführungsbeschluss (EU) 2017/2181, ABl. L 307 vom
 23.11.2017, S. 58.
+83. Verordnung (EU)
+2017/185
+
+84. ...
+85. ...
 
 12
+
+Verordnung (EU) 2017/185 der Kommission vom 2. Februar 2017
+zur Festlegung von Übergangsmassnahmen für die Anwendung
+gewisser Bestimmungen der Verordnungen (EG) Nr. 853/2004 und
+(EG) Nr. 854/2004 des Europäischen Parlaments und des Rates,
+Fassung gemäss ABl. L 29 vom 3.2.2017, S. 21.
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
@@ -927,17 +920,6 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
 Publikationsdaten
 
-83. Verordnung (EU)
-2017/185
-
-Verordnung (EU) 2017/185 der Kommission vom 2. Februar 2017
-zur Festlegung von Übergangsmassnahmen für die Anwendung
-gewisser Bestimmungen der Verordnungen (EG) Nr. 853/2004 und
-(EG) Nr. 854/2004 des Europäischen Parlaments und des Rates,
-Fassung gemäss ABl. L 29 vom 3.2.2017, S. 21.
-
-84. …
-85. …
 86. Durchführungsbeschluss (EU)
 2018/320
 
@@ -949,7 +931,7 @@ auf den Pilz Batrachochytrium salamandrivorans, ABl. L 62
 vom 5.3.2018, S. 18; geändert durch Durchführungsbeschluss (EU)
 2019/1998, ABl. L 310 vom 2.12.2019, S. 35.
 
-87. …
+87. ...
 88. Durchführungsverordnung (EU)
 2018/659
 
@@ -998,17 +980,6 @@ Eingang von Sendungen bestimmter für den menschlichen Verzehr
 bestimmter Tiere und Waren in die Union, Fassung gemäss
 ABl. L 131 vom 17.5.2019, S. 18.
 
-13
-
-916.443.106
-
-Landwirtschaftliche Produktion
-
-EU-Grunderlass
-
-Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
-Publikationsdaten
-
 93. Durchführungsverordnung (EU)
 2019/626
 
@@ -1019,6 +990,17 @@ zugelassen ist, zur Änderung der Durchführungsverordnung (EU)
 2016/759 in Bezug auf diese Listen, ABl. L 131 vom 17.5.2019, S. 31;
 geändert durch Durchführungsverordnung (EU) 2019/1981,
 ABl. L 308 vom 29.11.2019, S. 72.
+
+13
+
+916.443.106
+
+EU-Grunderlass
+
+Landwirtschaftliche Produktion
+
+Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit
+Publikationsdaten
 
 94. Durchführungsver- Durchführungsverordnung (EU) 2019/628 der Kommission
 ordnung (EU)
@@ -1086,21 +1068,26 @@ lebensmittelhygienischem Risiko
 Tierprodukte mit erhöhtem tierseuchenpolizeilichem oder lebensmittelhygienischem
 Risiko nach Artikel 8 Absatz 1 Buchstabe a EDAV-DS sind Tierprodukte, für die
 eines der folgenden Begleitdokumente erforderlich ist:
-
-9
-10
-
-16
-
 1.
 
 Bescheinigung für die Einfuhr oder Durchfuhr von rohem Heimtierfutter zur
-Abgabe an den Endverbraucher oder die Endverbraucherin oder von tierischen Nebenprodukten zur Verfütterung an Pelztiere nach Anhang XV Kapitel 3 Buchstabe D der Verordnung (EU) Nr. 142/201110.
+Abgabe an den Endverbraucher oder die Endverbraucherin oder von tierischen Nebenprodukten zur Verfütterung an Pelztiere nach Anhang XV
+Kapitel 3 Buchstabe D der Verordnung (EU) Nr. 142/201110.
 
 2.
 
 Bescheinigung für die Einfuhr oder Durchfuhr von tierischen Nebenprodukten zur Verwendung bei der Herstellung von Heimtierfutter nach Anhang
 XV Kapitel 3 Buchstabe F der Verordnung (EU) Nr. 142/2011.
+
+2a. Bescheinigung für die Einfuhr oder Durchfuhr von unbehandelten Blutprodukten, ausgenommen von Equiden, zur Herstellung von Folgeprodukten für
+Verwendungszwecke ausserhalb der Futtermittelkette für Nutztiere nach
+Anhang XV Kapitel 4 Buchstabe C der Verordnung (EU) Nr. 142/2011;
+nicht als Tierprodukte mit erhöhtem tierseuchenpolizeilichen oder lebensmittelhygienischem Risiko gelten jedoch Blutprodukte, bei denen die Auflagen gemäss Fussnote 4 in der Bescheinigung nicht zum Tragen kommen.
+
+9
+10
+
+16
 
 3.
 
@@ -1122,35 +1109,40 @@ Nr. 142/2011.
 
 Bescheinigung für die Einfuhr oder Durchfuhr von nicht zum menschlichen
 Verzehr bestimmten Fettderivaten zur Verwendung als Futtermittel oder
-ausserhalb der Futtermittelkette nach Anhang XV Kapitel 14 Buchstabe B
-der Verordnung (EU) Nr. 142/2011.
 
-7.
-
-Mustererklärung für die Einfuhr von Knochen und Knochenprodukten (ausgenommen Knochenmehl), Hörnern und Hornprodukten (ausgenommen
-Hornmehl) sowie Hufen und Hufprodukten (ausgenommen Hufmehl), die
-nicht zur Verwendung als Futtermittel-Ausgangserzeugnisse, organische
-
-Bereinigt gemäss Ziff. I der V des BLV vom 29. Mai 2017, in Kraft seit 31. Mai 2017
-(AS 2017 3265)
+Bereinigt gemäss Ziff. I Abs. 1 der V des BLV vom 13. Juli 2020, in Kraft seit 15. Juli
+2020 (AS 2020 2911).
 Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung
 der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
 gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben
 und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
-2017/786, ABl. L 119 vom 9.5.2017, S. 1.
+2020/797, ABl. L 194 vom 18.6.2020, S. 1.
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
 
 916.443.106
 
+ausserhalb der Futtermittelkette nach Anhang XV Kapitel 14 Buchstabe B
+der Verordnung (EU) Nr. 142/2011.
+7.
+
+Mustererklärung für die Einfuhr von Knochen und Knochenprodukten (ausgenommen Knochenmehl), Hörnern und Hornprodukten (ausgenommen
+Hornmehl) sowie Hufen und Hufprodukten (ausgenommen Hufmehl), die
+nicht zur Verwendung als Futtermittel-Ausgangserzeugnisse, organische
 Düngemittel oder Bodenverbesserungsmittel bestimmt sind, nach Anhang
 XV Kapitel 16 der Verordnung (EU) Nr. 142/2011.
+
 8.
 
 Bescheinigung für die Einfuhr oder Durchfuhr von Hörnern und Hornprodukten (ausser Hornmehl) sowie Hufen und Hufprodukten (ausser Hufmehl),
 die zur Herstellung von organischen Düngemitteln oder Bodenverbesserungsmitteln bestimmt sind, nach Anhang XV Kapitel 18 der Verordnung
 (EU) Nr. 142/2011.
+
+9.
+
+Bescheinigung für die Einfuhr von nicht zum menschlichen Verzehr bestimmter Gelatine zur Verwendung in der Fotoindustrie nach Anhang XV
+Kapitel 19 der Verordnung (EU) Nr. 142/2011.
 
 17
 
@@ -1165,8 +1157,10 @@ Mitführen von Tierprodukten im Reiseverkehr
 I. Nicht ein- oder durchgeführt werden dürfen:
 a.
 
-tierische Nebenprodukte, bei denen nach Artikel 6 eine grenztierärztliche
-Kontrolle vorgeschrieben ist, mit Ausnahme von medizinischer Spezialnahrung für Tiere nach Ziffer III Ziffer 1; und
+tierische Nebenprodukte sowie tierische Samen, Eizellen und Embryonen zu
+Zuchtzwecken, bei denen nach Artikel 6 eine grenztierärztliche Kontrolle
+vorgeschrieben ist, mit Ausnahme von medizinischer Spezialnahrung für
+Tiere nach Ziffer III Ziffer 1; und
 
 b.
 
@@ -1211,8 +1205,8 @@ ex Kapitel 2
 
 1602
 
-Alle ausser Froschschenkel
-Fleisch und geniessbare Schlachtnebenprodukte
+Fleisch und geniessbare SchlachtnebenAlle ausser Froschschenkel
+produkte
 Milch und Molkereiprodukte
 Alle
 Därme, Blasen und Mägen von anderen
@@ -1223,8 +1217,8 @@ schmalz, und Geflügelfett
 Alle
 Fette von Tieren der Rinder-, Schaf- oder
 Ziegengattung
-Alle
 Schmalzstearin, Schmalzöl, Oleostearin,
+Alle
 Oleomargarin und Talgöl
 Andere tierische Fette und Öle und ihre
 Alle
@@ -1249,19 +1243,21 @@ Alle
 
 18
 
-Geltungsbereich
-
 Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder
 Malzextrakt
+Teigwaren wie Spaghetti, Makkaroni,
+Nudeln, Lasagne, Gnocchi, Ravioli oder
+Cannelloni; Couscous
+
+Geltungsbereich
 
 Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
 Zubereitungen
-Nur Fleisch, FleischerzeugTeigwaren wie Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi, Ravioli oder Cannel- nisse, Milch oder Milchprodukte enthaltende
-loni; Couscous
+Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
 Zubereitungen
 
-Fassung gemäss Ziff. I der V des BVET vom 9. Mai 2017, in Kraft seit 1. Juni 2017
-(AS 2017 3215).
+Fassung gemäss Ziff. I Abs. 2 der V des BLV vom 13. Juli 2020, in Kraft seit
+15. Juli 2020 (AS 2020 2911).
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
@@ -1281,15 +1277,16 @@ Zubereitungen
 waren verwendeten Art, Siegeloblaten, getrocknete Teigblätter aus Mehl
 oder Stärke und ähnliche Waren
 Gemüse, in anderer Weise als mit Essig
-Nur Fleisch, Fleischerzeugoder Essigsäure zubereitet oder haltbar genisse, Milch oder Milchprodukte enthaltende
-macht
+Nur Fleisch, Fleischerzeugoder Essigsäure zubereitet oder haltbar
+nisse, Milch oder Milchprodukte enthaltende
+gemacht
 Zubereitungen
 Zubereitungen zum Herstellen von Gewürz- Nur Fleisch, Fleischerzeugsaucen und zubereitete Gewürzsaucen; zunisse, Milch oder Milchprodukte enthaltende
 sammengesetzte Würzmittel
 Zubereitungen
 Nur Fleisch, FleischerzeugZubereitungen zum Herstellen von Suppen
-nisse, Milch oder Milchoder Brühen; zubereitete Suppen oder Brüprodukte enthaltende
-hen; zusammengesetzte homogenisierte
+nisse, Milch oder Milchoder Brühen; zubereitete Suppen oder
+Brühen; zusammengesetzte homogenisierte produkte enthaltende
 Nahrungsmittelzubereitungen
 Zubereitungen
 Speiseeis
@@ -1330,7 +1327,7 @@ die folgenden Lebensmittel, sofern sie kein Fleisch und keine Fleischerzeugnisse
 3. Schokolade,
 4. Süsswaren einschliesslich Süssigkeiten,
 5. mit Fisch gefüllte Oliven,
-6. für Endkonsumentinnen und -konsumenten abgepackte Nahrungsergänzungsmittel;
+6. für Endkonsumentinnen und -konsumenten abgepackte Nahrungsergänzungsmittel die keine unverarbeiteten tierischen Produkte enthalten;
 
 d.
 
@@ -1349,43 +1346,36 @@ Produkt
 
 Herkunft
 
+Bedingungen
+
 Färöer, Grönland
-1. Säuglingsmilchpulver, Säuglingsnahrung und medizinische Spezialnahrung für Mensch oder Tier, wenn:
-– die Produkte bei Raumtemperatur Andere Drittstaaten
+höchstens 10 kg pro Person
+1. Säuglingsmilchpulver, Säuglingsnahrung und medizinische Spezialbzw. mitgeführtem Tier
+nahrung für Mensch oder Tier, wenn: Andere Drittstaaten höchstens 2 kg pro Person
+– die Produkte bei Raumtemperatur
+bzw. mitgeführtem Tier
 haltbar sind;
 – es sich um verpackte Markenprodukte zum direkten Verkauf
 an Endkonsumentinnen und
 -konsumenten handelt; und
 – die Packung nicht geöffnet ist, ausser sie ist gegenwärtig in Gebrauch.
-2. Frische, ausgenommene Fische
-Färöer
-und Fischereierzeugnisse.
-Andere Drittstaaten
-
-Bedingungen
-
-höchstens 10 kg pro Person
-bzw. mitgeführtem Tier
-höchstens 2 kg pro Person
-bzw. mitgeführtem Tier
-
 Ohne Gewichtsbeschränkung
-höchstens 20 kg pro Person
-oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
+2. Frische, ausgenommene Fische
 Färöer, Grönland
+und Fischereierzeugnisse.
+Andere Drittstaaten höchstens 20 kg pro Person
+oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
+3. Lebensmittel, die nicht in Ziffer I, II Färöer, Grönland
 höchstens 10 kg pro Person
-Andere Drittstaaten höchstens 2 kg pro Person
-
-3. Lebensmittel, die nicht in Ziffer I, II
 oder III Ziffern 1 und 2 aufgeführt
+Andere Drittstaaten höchstens 2 kg pro Person
 sind, wie Eier, Honig, Froschschenkel, Gelatine, Landschnecken
 (nicht lebend), Insekten (nicht lebend) oder Kollagen.
 4. Lebensmittel, die in Ziffer I BuchFäröer, Grönland
+höchstens 10 kg pro Person
 stabe b aufgeführt sind, sowie tierische Nebenprodukte, die zur Verfütterung an Heimtiere bestimmt sind.
 
 20
-
-höchstens 10 kg pro Person
 
 916.443.106
 
