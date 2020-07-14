@@ -4,282 +4,171 @@ sr: "442.127"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/459"
 title: "Verordnung des EDI vom 5. Juli 2016 über das Förderungskonzept für die Leseförderung"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/459/20160901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-459-20160901-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/459/20200715/de/xml/fedlex-data-admin-ch-eli-cc-2016-459-20200715-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung des EDI
-über das Förderungskonzept für die Leseförderung
-
 442.127
 
-vom 5. Juli 2016 (Stand am 1. September 2016)
+Verordnung des EDI<br>über das Förderungskonzept für die Leseförderung
+
+vom 5. Juli 2016 (Stand am 15. Juli 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf Artikel 28 Absatz 1 des Kulturförderungsgesetzes
-vom 11. Dezember 20091,
+
+gestützt auf Artikel 28 Absatz 1 des Kulturförderungsgesetzes <br>vom 11. Dezember 2009[^1],
+
 verordnet:
 
-1. Abschnitt: Förderziele
-Art. 1
-Die Unterstützung von Organisationen und Vorhaben im Bereich der Leseförderung
-hat zum Ziel:
-a.
+# 1. Abschnitt: Förderziele
 
-das Lesen als kulturelle Fähigkeit und die Freude am Lesen zu fördern;
+###### Art. 1
 
-b.
+Die Unterstützung von Organisationen und Vorhaben im Bereich der Leseförderung hat zum Ziel:
 
-den Zugang zu Büchern und zur Schriftkultur zu fördern, insbesondere für
-Kinder und Jugendliche;
+- a. das Lesen als kulturelle Fähigkeit und die Freude am Lesen zu fördern;
+- b. den Zugang zu Büchern und zur Schriftkultur zu fördern, insbesondere für Kinder und Jugendliche;
+- c. zu Wissensausbau, Wissensaustausch, Vernetzung und Koordination der Akteure der Leseförderung beizutragen.
 
-c.
+# 2. Abschnitt: Grundsätze und Förderbereiche
 
-zu Wissensausbau, Wissensaustausch, Vernetzung und Koordination der
-Akteure der Leseförderung beizutragen.
+###### Art. 2 Grundsätze
 
-2. Abschnitt: Grundsätze und Förderbereiche
-Art. 2
+<sup>1</sup> Der Bund kann Organisationen mit Betriebsbeiträgen und Vorhaben Dritter mit Projektbeiträgen unterstützen sowie eigene Vorhaben durchführen.
 
-Grundsätze
+<sup>2</sup> Es besteht kein Anspruch auf Unterstützung.
 
-1 Der Bund kann Organisationen mit Betriebsbeiträgen und Vorhaben Dritter mit
+###### Art. 3 Förderbereiche
 
-Projektbeiträgen unterstützen sowie eigene Vorhaben durchführen.
-2 Es besteht kein Anspruch auf Unterstützung.
+<sup>1</sup>
 
-Art. 3
+Es werden unterstützt:
 
-Förderbereiche
+- a. Organisationen, die im Bereich der Leseförderung tätig sind;
+- b. Vorhaben, die für das Lesen begeistern, zum selbstbestimmten Lesen anregen und Kindern und Jugendlichen das Lesen nahe bringen wollen;
+- c. Vorhaben, die zu Wissensausbau, Wissensaustausch, Vernetzung und Koordination der Akteure der Leseförderung beitragen.
 
-1 Es werden unterstützt:
+<sup>2</sup> Vorhaben in den Bereichen Wissensausbau, Wissensaustausch, Vernetzung und Koordination der Akteure werden vom Bundesamt für Kultur (BAK) bei Dritten in Auftrag gegeben.
 
-a.
+<sup>3</sup> Organisationen, die mit Betriebsbeiträgen nach dieser Verordnung unterstützt werden, können nicht zusätzlich Projektbeiträge beantragen.
 
-Organisationen, die im Bereich der Leseförderung tätig sind;
+# 3. Abschnitt: Fördervoraussetzungen
 
-b.
-
-Vorhaben, die für das Lesen begeistern, zum selbstbestimmten Lesen anregen und Kindern und Jugendlichen das Lesen nahe bringen wollen;
-
-c.
-
-Vorhaben, die zu Wissensausbau, Wissensaustausch, Vernetzung und Koordination der Akteure der Leseförderung beitragen.
-
-AS 2016 2823
-1
-SR 442.1
-
-1
-
-442.127
-
-Kulturförderung
-
-2 Vorhaben in den Bereichen Wissensausbau, Wissensaustausch, Vernetzung und
-
-Koordination der Akteure werden vom Bundesamt für Kultur (BAK) bei Dritten in
-Auftrag gegeben.
-3 Organisationen, die mit Betriebsbeiträgen nach dieser Verordnung unterstützt
-werden, können nicht zusätzlich Projektbeiträge beantragen.
-
-3. Abschnitt: Fördervoraussetzungen
-Art. 4
-
-Organisationen der Leseförderung
+###### Art. 4 Organisationen der Leseförderung
 
 Die Organisationen der Leseförderung (Art. 3 Abs. 1 Bst. a) müssen:
-a.
 
-in mindestens drei Sprachregionen tätig sein;
+- a. in mindestens drei Sprachregionen tätig sein;
+- b. seit mindestens drei Jahren im Bereich der Leseförderung tätig sein;
+- c. gemeinnützig tätig sein;
+- d. über eine Finanzsituation verfügen, die eine langfristige Ausübung der Tätigkeiten erlaubt.
 
-b.
-
-seit mindestens drei Jahren im Bereich der Leseförderung tätig sein;
-
-c.
-
-gemeinnützig tätig sein;
-
-d.
-
-über eine Finanzsituation verfügen, die eine langfristige Ausübung der
-Tätigkeiten erlaubt.
-
-Art. 5
-
-Vorhaben der Leseförderung
+###### Art. 5 Vorhaben der Leseförderung
 
 Die Vorhaben der Leseförderung (Art. 3 Abs. 1 Bst. b) müssen:
-a.
 
-eine überregionale Ausstrahlung haben;
+- a. eine überregionale Ausstrahlung haben;
+- b. fachlich fundiert sein;
+- c. auf eine spezifische Zielgruppe ausgerichtet sein;
+- d. angemessen organisiert und finanziert sein.
 
-b.
+# 4. Abschnitt: Förderkriterien
 
-fachlich fundiert sein;
-
-c.
-
-auf eine spezifische Zielgruppe ausgerichtet sein;
-
-d.
-
-angemessen organisiert und finanziert sein.
-
-4. Abschnitt: Förderkriterien
-Art. 6
-
-Organisationen der Leseförderung
+###### Art. 6 Organisationen der Leseförderung
 
 Massgeblich für die Bemessung der Betriebsbeiträge an Organisationen der Leseförderung sind:
-a.
 
-die Grösse der Organisation, bezogen auf die Dienstleistungen, welche im
-Hinblick auf die Erreichung der Ziele nach Artikel 1 erbracht werden;
+- a. die Grösse der Organisation, bezogen auf die Dienstleistungen, welche im Hinblick auf die Erreichung der Ziele nach Artikel 1 erbracht werden;
+- b. die Qualität und der Umfang der Dienstleistungen, welche im Hinblick auf die Erreichung der Ziele nach Artikel 1 erbracht werden.
 
-b.
-
-die Qualität und der Umfang der Dienstleistungen, welche im Hinblick auf
-die Erreichung der Ziele nach Artikel 1 erbracht werden.
-
-Art. 7
-
-Vorhaben der Leseförderung
+###### Art. 7 Vorhaben der Leseförderung
 
 Die Vorhaben der Leseförderung werden nach folgenden Förderkriterien beurteilt:
 
-2
+- a.[^2] inhaltliche Qualität des Vorhabens;
+- b.[^3] Klarheit und Plausibilität des Konzepts;
+- c. Kosten im Verhältnis zur Anzahl Teilnehmerinnen und Teilnehmer;
+- d. Resonanz bei Publikum, Medien und Fachkreisen;
+- e. Zusammenarbeit mit Schulen und Bibliotheken.
 
-a.
+# 5. Abschnitt: Bemessung der Beiträge
 
-inhaltliche und fachliche Qualität;
+###### Art. 8 Organisationen der Leseförderung
 
-b.
+<sup>1</sup> Die Betriebsbeiträge an Organisationen der Leseförderung betragen höchstens 50 Prozent der Kosten für die laufende Geschäftstätigkeit der Organisation, die für das Erbringen der Dienstleistungen entstehen, die zum Erreichen der Ziele nach Artikel 1 erbracht werden.
 
-Nachhaltigkeit;
+<sup>2</sup> Freiwilligenarbeit kann als Eigenleistung bis zu 10 Prozent der Kosten für die laufende Geschäftstätigkeit angerechnet werden.[^4]
 
-Förderungskonzept für die Leseförderung. V des EDI
+###### Art. 9 Vorhaben der Leseförderung
 
-c.
+Die Projektbeiträge an Vorhaben der Leseförderung betragen höchstens 50 Prozent der Kosten des Vorhabens und höchstens 100 000 Franken pro Vorhaben.
 
-Kosten im Verhältnis zur Anzahl Teilnehmerinnen und Teilnehmer;
+# 6. Abschnitt: Verfahren und weitere Bestimmungen
 
-d.
+###### Art. 10 Organisationen der Leseförderung
 
-Resonanz bei Publikum, Medien und Fachkreisen;
+<sup>1</sup> Das BAK entscheidet über die Ausrichtung der Betriebsbeiträge an Organisationen der Leseförderung. Zur fachlichen Beurteilung der Gesuche kann es Expertinnen und Experten beiziehen.
 
-e.
+<sup>2</sup> Gesuche um Ausrichtung von Betriebsbeiträgen sind dem BAK bis zum 1. Oktober des Jahres vor Beginn der vierjährigen Förderperiode einzureichen.[^5]
 
-Zusammenarbeit mit Schulen und Bibliotheken.
+<sup>3</sup> Die Gesuche haben die Erfüllung der Fördervoraussetzungen zu belegen und alle notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten.
 
-442.127
+<sup>4</sup> Das BAK schliesst mit den Empfängern von Betriebsbeiträgen eine Leistungsvereinbarung ab. Darin werden insbesondere die Höhe der Finanzhilfe und die zu erbringenden Leistungen festgelegt.
 
-5. Abschnitt: Bemessung der Beiträge
-Art. 8
+<sup>5</sup> Die Auszahlung der Finanzhilfe kann in mehreren Tranchen erfolgen. Der endgültige Betrag wird jeweils im Subventionsjahr gestützt auf die in der Leistungsvereinbarung vorgesehene Berichterstattung zum Vorjahr ausbezahlt.[^6]
 
-Organisationen der Leseförderung
+###### Art. 11 Vorhaben der Leseförderung
 
-Die Betriebsbeiträge an Organisationen der Leseförderung betragen höchstens
-50 Prozent der Kosten für die laufende Geschäftstätigkeit der Organisation, die für
-das Erbringen der Dienstleistungen entstehen, die zum Erreichen der Ziele nach
-Artikel 1 erbracht werden.
-Art. 9
+<sup>1</sup> Das BAK entscheidet über die Ausrichtung der Projektbeiträge an Vorhaben der Leseförderung. Zur fachlichen Beurteilung der Gesuche kann es Expertinnen und Experten beiziehen.
 
-Vorhaben der Leseförderung
+<sup>2</sup> Das BAK kann bei der Ausschreibung thematische Schwerpunkte setzen.
 
-Die Projektbeiträge an Vorhaben der Leseförderung betragen höchstens 50 Prozent
-der Kosten des Vorhabens und höchstens 100 000 Franken pro Vorhaben.
+<sup>3</sup> Es führt zweimal jährlich eine Ausschreibung durch. Gesuche um Ausrichtung von Beiträgen sind dem BAK jeweils bis zum 1. März oder bis zum 1. September einzureichen.[^7]
 
-6. Abschnitt: Verfahren und weitere Bestimmungen
-Art. 10
+<sup>4</sup> Sie haben die Erfüllung der Fördervoraussetzungen zu belegen und alle notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten.
 
-Organisationen der Leseförderung
+<sup>5</sup> Das BAK kann mit den Empfängern von Beiträgen Leistungsvereinbarungen abschliessen. Es legt darin insbesondere die Höhe der Beiträge und die von den Empfängern zu erbringenden Leistungen fest.[^8]
 
-1 Das BAK entscheidet über die Ausrichtung der Betriebsbeiträge an Organisationen
+###### Art. 12 Vorrangregel
 
-der Leseförderung. Zur fachlichen Beurteilung der Gesuche kann es Expertinnen und
-Experten beiziehen.
-2 Gesuche um Ausrichtung von Betriebsbeiträgen sind dem BAK jeweils bis zum
+<sup>1</sup> Es wird denjenigen Gesuchen der Vorrang gegeben, welche die Kriterien in einer Gesamtbetrachtung am besten erfüllen.
 
-31. Oktober des Jahres vor Beginn der vierjährigen Förderperiode einzureichen. Für
-die Förderperiode 2017–2020 sind die Gesuche bis zum 31. Oktober 2016 einzureichen.
-3 Die Gesuche haben die Erfüllung der Fördervoraussetzungen zu belegen und alle
+<sup>2</sup> Bei Beiträgen an Vorhaben der Leseförderung hat das Kriterium nach Artikel 7 Buchstabe e besonderes Gewicht.
 
-notwendigen Angaben in Bezug auf die Förderkriterien zu enthalten.
-4 Das BAK schliesst mit den Empfängern von Betriebsbeiträgen eine Leistungsver-
+###### Art. 13 Auflagen
 
-einbarung ab. Darin werden insbesondere die Höhe der Finanzhilfe und die zu
-erbringenden Leistungen festgelegt.
-Art. 11
+<sup>1</sup>
 
-Vorhaben der Leseförderung
+Die Empfänger von Beiträgen sind verpflichtet:
 
-1 Das BAK entscheidet über die Ausrichtung der Projektbeiträge an Vorhaben der
+- a. die Unterstützung durch das BAK bekannt zu machen;
+- b. dem BAK alle notwendigen Auskünfte in Zusammenhang mit dem gewährten Betriebsbeitrag oder Projektbeitrag zu erteilen;
+- c. dem BAK wesentliche Änderungen bezüglich der Geschäftstätigkeit der Organisation oder des unterstützten Vorhabens unverzüglich mitzuteilen.
 
-Leseförderung. Zur fachlichen Beurteilung der Gesuche kann es Expertinnen und
-Experten beiziehen.
-2 Das BAK kann bei der Ausschreibung thematische Schwerpunkte setzen.
-3 Die Gesuche sind dem BAK jeweils bis zum 1. März einzureichen.
+<sup>2</sup> Empfänger von Projektbeiträgen sind zudem verpflichtet, dem BAK innert dreier Monate nach Abschluss des Vorhabens einen Schlussbericht und eine Schlussrechnung einzureichen.
 
-3
+# 7. Abschnitt: Schlussbestimmungen
 
-442.127
+###### Art. 14 Übergangsbestimmung
 
-Kulturförderung
+Für Verfahren, die bei Inkrafttreten dieser Verordnung nicht abgeschlossen sind, gilt die Verordnung des EDI vom 25. November 2015[^9] über das Förderungskonzept 2016 für die Leseförderung.
 
-4 Sie haben die Erfüllung der Fördervoraussetzungen zu belegen und alle notwendi-
+###### Art. 14a[^10] Übergangsbestimmung zur Änderung vom 12. Juni 2020
 
-gen Angaben in Bezug auf die Förderkriterien zu enthalten.
-Art. 12
+Für Verfahren, die bei Inkrafttreten der Änderung vom 12. Juni 2020 nicht abgeschlossen sind, gilt das bisherige Recht.
 
-Vorrangregel
-
-1 Es wird denjenigen Gesuchen der Vorrang gegeben, welche die Kriterien in einer
-
-Gesamtbetrachtung am besten erfüllen.
-2 Bei Beiträgen an Vorhaben der Leseförderung hat das Kriterium nach Artikel 7
-
-Buchstabe e besonderes Gewicht.
-Art. 13
-
-Auflagen
-
-1 Die Empfänger von Beiträgen sind verpflichtet:
-
-a.
-
-die Unterstützung durch das BAK bekannt zu machen;
-
-b.
-
-dem BAK alle notwendigen Auskünfte in Zusammenhang mit dem gewährten Betriebsbeitrag oder Projektbeitrag zu erteilen;
-
-c.
-
-dem BAK wesentliche Änderungen bezüglich der Geschäftstätigkeit der Organisation oder des unterstützten Vorhabens unverzüglich mitzuteilen.
-
-2 Empfänger von Projektbeiträgen sind zudem verpflichtet, dem BAK innert dreier
-
-Monate nach Abschluss des Vorhabens einen Schlussbericht und eine Schlussrechnung einzureichen.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 14
-
-Übergangsbestimmung
-
-Für Verfahren, die bei Inkrafttreten dieser Verordnung nicht abgeschlossen sind, gilt
-die Verordnung des EDI vom 25. November 20152 über das Förderungskonzept
-2016 für die Leseförderung.
-Art. 15
-
-Inkrafttreten
+###### Art. 15 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2016 in Kraft.
 
-2
-
-4
-
-[AS 2015 5615]
+[^1]: SR 442.1
+[^2]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2599).
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2599).
+[^4]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2599).
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2599).
+[^6]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2599).
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2599).
+[^8]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2599).
+[^9]: [AS 2015 5615]
+[^10]: Eingefügt durch Ziff. I der V des EDI vom 12. Juni 2020, in Kraft seit 15. Juli 2020 (AS 2020 2599).
