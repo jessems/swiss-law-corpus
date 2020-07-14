@@ -4,187 +4,117 @@ sr: "442.125"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/458"
 title: "Ordonnance du DFI du 5 juillet 2016 relative au régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel"
 lang: "fr"
-version: "2016-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/458/20161001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-458-20161001-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/458/20200715/fr/xml/fedlex-data-admin-ch-eli-cc-2016-458-20200715-fr-xml-5.xml"
+format: "akn"
 ---
 
 442.125
-Ordonnance du DFI
-relative au régime d’encouragement des organisations
-d’amateurs actifs dans le domaine culturel
-du 5 juillet 2016 (Etat le 1er octobre 2016)
+
+Ordonnance du DFI <br>relative au régime d’encouragement des organisations d’amateurs actifs dans le domaine culturel
+
+du 5 juillet 2016 (État le 15 juillet 2020)
 
 Le Département fédéral de l’intérieur (DFI),
-vu l’art. 28, al. 1, de la loi du 11 décembre 2009 sur l’encouragement de la culture1,
+
+vu l’art. 28, al. 1, de la loi du 11 décembre 2009 sur l’encouragement de la culture[^1],
+
 arrête:
 
-Section 1
+# Section 1 But de l’encouragement
 
-But de l’encouragement
+###### Art. 1
 
-Art. 1
-Le soutien des organisations d’amateurs actifs dans le domaine culturel vise à promouvoir l’action associative des organisations actives à l’échelle nationale qui
-encadrent l’activité culturelle de leurs membres et favorisent ainsi l’accès de la
-population à la culture.
+Le soutien des organisations d’amateurs actifs dans le domaine culturel vise à promouvoir l’action associative des organisations actives à l’échelle nationale qui encadrent l’activité culturelle de leurs membres et favorisent ainsi l’accès de la population à la culture.
 
-Section 2
+# Section 2 Domaine soutenu
 
-Domaine soutenu
+###### Art. 2
 
-Art. 2
-1 Des contributions sont allouées pour les coûts engendrés par les activités courantes
+<sup>1</sup> Des contributions peuvent être allouées pour les coûts des organisations d’amateurs actifs dans le domaine culturel. Ces contributions sont principalement destinées à aider les organisations à assurer les prestations visées à l’art. 3, al. 2.[^2]
 
-d’organisations d’amateurs actifs dans le domaine culturel, notamment pour la
-conduite de l’association, la gestion stratégique, le secrétariat, le travail de relations
-publiques, la communication, la gestion des bénévoles et les prestations de services
-pour les membres.
-2 Seules sont soutenues les organisations dont les membres pratiquent des activités
+<sup>2</sup> Seules sont soutenues les organisations dont les membres pratiquent des activités culturelles comme le chant, la musique ou le théâtre.
 
-culturelles comme le chant, la musique ou le théâtre.
-3 Il n’existe pas de droit à un soutien.
+<sup>3</sup> Il n’existe pas de droit à un soutien.
 
-Section 3
+# Section 3 Conditions d’encouragement
 
-Conditions d’encouragement
+###### Art. 3
 
-Art. 3
-1 Les organisations doivent:
+<sup>1</sup>
 
-a.
+Les organisations doivent:
 
-être actives dans au moins deux régions linguistiques;
+- a.[^3] disposer d’un nombre approprié de membres issus de différentes régions linguistiques;
+- a<sup>bis</sup>.[^4] organiser des manifestations pour leurs membres dans différentes régions linguistiques;
+- a<sup>ter</sup>.[^5] compter dans leur comité directeur des représentants issus de différentes régions linguistiques;
+- b. être actives sans interruption depuis trois ans au moins;
+- c. disposer d’une situation financière assurant l’exercice à long terme de leurs activités;
+- d. représenter au minimum 2500 membres actifs.
 
-b.
+<sup>2</sup>
 
-être actives sans interruption depuis trois ans au moins;
+Elles doivent fournir les prestations suivantes:
 
-RO 2016 2819
-1
-RS 442.1
+- a. mise à disposition et développement permanent d’une offre de formation et de formation continue;
+- b. conseil aux membres, notamment sur des points de droit et d’organisation;
+- c. information du public et des milieux intéressés, notamment en faisant connaître l’organisation et la pratique artistique qu’elle défend;
+- d. représentation et défense des intérêts aux plans national et international.
 
-1
+<sup>3</sup> Elles doivent disposer d’un secrétariat régulièrement accessible à heures fixes.
 
-442.125
+# Section 4 Calcul des contributions
 
-Encouragement de la culture
+###### Art. 4
 
-c.
+<sup>1</sup> Le nombre de membres actifs représentés est déterminant pour le calcul des contributions.
 
-disposer d’une situation financière assurant l’exercice à long terme de leurs
-activités;
+<sup>2</sup> Les contributions ne peuvent excéder 50 % des coûts de l’organisation générés par les prestations aux membres, la direction de l’association, le secrétariat et la communication.[^6]
 
-d.
+# Section 5 Procédure et autres dispositions
 
-représenter au minimum 2500 membres actifs.
+###### Art. 5 Procédure
 
-2 Elles doivent fournir les prestations suivantes:
+<sup>1</sup> L’Office fédéral de la culture (OFC) décide de l’octroi des contributions.
 
-a.
+<sup>2</sup> Les demandes de contributions doivent être adressées à l’OFC jusqu’au 31 octobre de l’année précédant le début de la période d’encouragement quadriennale.[^7]
 
-mise à disposition et développement permanent d’une offre de formation et
-de formation continue;
+<sup>3</sup> Les demandes doivent apporter la preuve que les conditions d’encouragement sont remplies et contenir toutes les informations nécessaires en rapport avec les critères d’encouragement.
 
-b.
+<sup>4</sup> L’OFC passe un contrat de prestations avec les bénéficiaires des contributions. Ce contrat définit notamment le montant de l’aide financière et les prestations à apporter.[^8]
 
-conseil aux membres, notamment sur des points de droit et d’organisation;
+<sup>5</sup> Les aides financières peuvent être versées en plusieurs tranches. Le montant définitif est versé au cours de l’année de subventionnement, sur la base du rapport de l’année précédente prévu par le contrat de prestations.[^9]
 
-c.
-
-information du public et des milieux intéressés, notamment en faisant connaître l’organisation et la pratique artistique qu’elle défend;
-
-d.
-
-représentation et défense des intérêts aux plans national et international.
-
-3 Elles doivent disposer d’un secrétariat régulièrement accessible à heures fixes.
-
-Section 4
-
-Calcul des contributions
-
-Art. 4
-1 Le nombre de membres actifs représentés est déterminant pour le calcul des contri-
-
-butions.
-2 Les contributions ne peuvent excéder 50 % des coûts de l’activité courante de
-
-l’organisation au sens de l’art. 2, al. 1.2
-
-Section 5
-
-Procédure et autres dispositions
-
-Art. 5
-
-Procédure
-
-1 L’Office fédéral de la culture (OFC) décide de l’octroi des contributions.
-2 Les demandes de contributions pour la période 2017 à 2020 doivent être adressées
-
-à l’OFC jusqu’au 31 octobre de l’année précédant le début de la période d’encouragement quadriennale. Pour la période 2017 à 2020, la date limite de dépôt des demandes est le 31 octobre 2016.
-3 Les demandes doivent apporter la preuve que les conditions d’encouragement sont
-
-remplies et contenir toutes les informations nécessaires en rapport avec les critères
-d’encouragement.
-4 L’OFC conclut un contrat de prestations avec les bénéficiaires de contributions. Ce
-
-contrat définit notamment le montant des contributions d’exploitation et les prestations à fournir.
-
-2
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 6 sept. 2016, en vigueur depuis le
-1er oct. 2016 (RO 2016 3175).
-
-Régime d’encouragement des organisations d’amateurs actifs
-dans le domaine culturel. O du DFI
-
-Art. 6
-
-442.125
-
-Charges
+###### Art. 6 Charges
 
 Les bénéficiaires de contributions d’exploitation sont tenus de:
-a.
 
-faire connaître le soutien apporté par l’OFC;
+- a. faire connaître le soutien apporté par l’OFC;
+- b. communiquer à l’OFC tous les renseignements nécessaires en lien avec l’activité de l’organisation;
+- c. communiquer sans délai à l’OFC toute modification importante liée à l’activité de l’organisation ou au nombre des membres actifs représentés.
 
-b.
+# Section 6 Dispositions finales
 
-communiquer à l’OFC tous les renseignements nécessaires en lien avec
-l’activité de l’organisation;
+###### Art. 7 Disposition transitoire
 
-c.
+Les procédures non closes au moment de l’entrée en vigueur de la présente ordonnance sont régies par l’ordonnance du DFI du 25 novembre 2015 instituant un régime d’encouragement des organisations d’amateurs actifs dans le domaine culturel pour l’année 2016[^10].
 
-communiquer sans délai à l’OFC toute modification importante liée à l’activité de l’organisation ou au nombre des membres actifs représentés.
+###### Art. 7a[^11] Disposition transitoire relative à la modification du 12 juin 2020
 
-Section 6
+Les procédures non closes au moment de l’entrée en vigueur de la modification du 12 juin 2020 sont régies par l’ancien droit.
 
-Dispositions finales
+###### Art. 8 Entrée en vigueur
 
-Art. 7
+La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2016.
 
-Disposition transitoire
-
-Les procédures non closes au moment de l’entrée en vigueur de la présente ordonnance sont régies par l’ordonnance du DFI du 25 novembre 2015 instituant un
-régime d’encouragement des organisations d’amateurs actifs dans le domaine culturel pour l’année 20163.
-Art. 8
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er septembre 2016.
-
-3
-
-[RO 2015 5609]
-
-3
-
-442.125
-
-4
-
-Encouragement de la culture
+[^1]: RS 442.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
+[^4]: Introduite par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
+[^5]: Introduite par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
+[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
+[^9]: Introduit par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
+[^10]: [RO 2015 5609]
+[^11]: Introduit par le ch. I de l’O du DFI du 12 juin 2020, en vigueur depuis le 15 juil. 2020 (RO 2020 2597).
