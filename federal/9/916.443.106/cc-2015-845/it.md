@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-05-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200516-it-pdf-a.pdf"
+version: "2020-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 16 maggio 2020)
+del 18 novembre 2015 (Stato 15 luglio 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -248,8 +248,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 25 lug. 2019 (RU 2019 2271), del 22 ago. 2019 (RU 2019 2631), del 31 ott. 2019
 (RU 2019 3301), del 12 nov. 2019 (RU 2019 3535), del 18 nov. 2019 (RU 2019 3689),
 del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 2020
-(RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205) e del
-14 mag. 2020, in vigore dal 16 mag. 2020 (RU 2020 1599).
+(RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205), del
+14 mag. 2020 (RU 2020 1599) e dal n. I cpv. 1 dell’O dell’USAV del 13 lug. 2020, in vigore dal 15 lug. 2020 (RU 2020 2911).
 
 4
 
@@ -297,16 +297,7 @@ le direttive 81/602/CEE, 88/146/CEE e 88/299/CEE, GU L 125 del
 23.5.1996, pag. 3; modificata da ultimo dalla direttiva 2008/97/CE,
 GU L 318 del 28.11.2008, pag. 9.
 
-11. Direttiva
-96/23/CE
-
-Direttiva 96/23/CE del Consiglio, del 29 aprile 1996, concernente le
-misure di controllo su talune sostanze e sui loro residui negli animali
-vivi e nei loro prodotti e che abroga le direttive 85/358/CEE e
-86/469/CEE e le decisioni 89/187/CEE e 91/664/CEE, GU L 125 del
-23.5.1996, pag. 10; modificata da ultimo dalla direttiva 2013/20/UE,
-GU L 158 del 10.6.2013, pag. 234.
-
+11. ...
 12. Decisione
 2000/572/CE
 
@@ -315,11 +306,11 @@ che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazion
 e preparazioni di carni e che abroga la decisione 97/29/CE, GU L 240
 del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2017/622, GU L 89 del 1.4.2017, pag. 11.
 
-13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del
-n. 999/2001
-Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi
+13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consin. 999/2001
+glio, del 22 maggio 2001, recante disposizioni per la prevenzione,
+il controllo e l’eradicazione di alcune encefalopatie spongiformi
 trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo
-dal regolamento (UE) 2019/1091, GU L 173 del 27.6.2019, pag. 42.
+dal regolamento (UE) 2020/772, GU L 184 del 12.6.2020, pag. 43
 14. Regolamento (CE) Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consin. 178/2002
 glio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali
 della legislazione alimentare, istituisce l’Autorità europea per la
@@ -559,8 +550,8 @@ Decisione 2007/453/CE della Commissione, del 29 giugno 2007, che
 fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro,
 di un paese terzo o di una delle loro regioni sulla base del loro rischio
 di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla
-decisione di esecuzione (UE) 2017/1396, GU L 197 del 28.7.2017,
-pag. 9.
+decisione di esecuzione (UE) 2020/919, GU L 209 del 2.7.2020,
+pag. 19.
 
 44. Decisione
 2007/642/CE
@@ -611,15 +602,7 @@ il transito nella Comunità di pollame e prodotti a base di pollame e
 che definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
 (UE) 2020/626, GU L 146 dell’8.5.2020, pag. 1.
-50. Decisione
-2008/866/CE
-
-Decisione 2008/866/CE della Commissione, del 12 novembre 2008,
-relativa a misure di emergenza che sospendono le importazioni dal
-Perù di determinati molluschi bivalvi destinati al consumo umano,
-GU L 307 del 18.11.2008, pag. 9; modificata da ultimo dalla decisione
-di esecuzione (UE) 2017/1840, GU L 261 dell’11.10.2017, pag. 24.
-
+50. ...
 51. Decisione
 2008/946/CE
 
@@ -732,8 +715,8 @@ recante norme sanitarie relative ai sottoprodotti di origine animale e
 ai prodotti derivati non destinati al consumo umano, e della direttiva
 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli
 non sottoposti a controlli veterinari alla frontiera, GU L 54 del
-26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
-2020/207, GU L 43 del 17.2.2020, pag. 69.
+26.2.2011, pag. 1, modificato da ultimo dal regolamento di esecuzione
+(UE) 2020/797, GU L 194 del 18.6.2020, pag. 1
 65. Decisione
 2011/163/UE
 
@@ -1046,18 +1029,14 @@ e prodotti animali nel traffico con Paesi terzi. O del DFI
 Allegato 39
 (art. 3)
 
-Prodotti animali che comportano rischi più elevati di epizoozie e
-per l’igiene delle derrate alimentari
+Prodotti animali che comportano rischi più elevati di epizoozie
+o per l’igiene delle derrate alimentari
 I prodotti animali che comportano rischi più elevati di epizoozie o per l’igiene delle
 derrate alimentari secondo l’articolo 8 capoverso 1 lettera a OITE-PT sono prodotti
 per i quali è indispensabile uno dei seguenti documenti di accompagnamento:
-
-9
-10
-
 1.
 
-Certificato per la spedizione / il transito di alimenti greggi per animali da
+Certificato per la spedizione o il transito di alimenti greggi per animali da
 compagnia destinati alla vendita diretta o di sottoprodotti di origine animale
 per lʼalimentazione di animali da pelliccia secondo lʼallegato XV capoverso 3 (D) del regolamento (UE) n. 142/201110.
 
@@ -1066,6 +1045,15 @@ per lʼalimentazione di animali da pelliccia secondo lʼallegato XV capoverso 3 
 Certificato per la spedizione / il transito di sottoprodotti di origine animale
 destinati alla fabbricazione di alimenti per animali da compagnia secondo
 lʼallegato XV capoverso 3 (F) del regolamento (UE) n. 142/2011.
+
+2a. Certificato per la spedizione o il transito di prodotti sanguigni non trattati,
+esclusi quelli derivati da equidi, destinati alla fabbricazione di prodotti derivati per usi esterni alla catena degli alimenti per animali d’allevamento secondo l’allegato XV capo 4 lettera C del regolamento (UE) n. 142/2011; per
+prodotti animali che comportano rischi elevati di epizoozie e di igiene delle
+derrate alimentari non si intendono tuttavia prodotti sanguigni per i quali non
+si applicano le condizioni di cui alla nota a piè di pagina 4 del certificato.
+
+9
+10
 
 3.
 
@@ -1083,6 +1071,24 @@ n. 142/2011.
 Certificato per la spedizione / il transito di derivati lipidici non destinati al
 consumo umano, da utilizzare per usi esterni alla catena dei mangimi secondo lʼallegato XV capoverso 14 (A) del regolamento (UE) n. 142/2011.
 
+Aggiornato dal n. I cpv. 1 dell’O dell’USAV del 13 lug. 2020, in vigore dal 15 lug. 2020
+(RU 2020 2911).
+Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante
+disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo
+e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai
+prodotti derivati non destinati al consumo umano e della direttiva 97/78/CE del Consiglio
+per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla
+frontiera, GU L 54 del 26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
+2020/797, GU L 194 del 18.6.2020, pag. 1.
+
+15
+
+916.443.106
+
+16
+
+Produzione agricola
+
 6.
 
 Certificato per la spedizione / il transito di derivati lipidici non destinati al
@@ -1094,33 +1100,20 @@ n. 142/2011.
 
 Modello di dichiarazione per la dichiarazione dellʼimportatore per la spedizione di ossa e prodotti a base di ossa (esclusa la farina di ossa), corna e prodotti a base di corna (esclusa la farina di corna) o zoccoli e prodotti a base di
 zoccoli (esclusa la farina di zoccoli) da non utilizzare come materie prime
-
-Aggiornato dal n. I dell’O dell’USAV del 29 mag. 2017, in vigore dal 31 mag. 2017
-(RU 2017 3265).
-Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante
-disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e
-del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai
-prodotti derivati non destinati al consumo umano e della direttiva 97/78/CE del Consiglio
-per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla
-frontiera, GU L 54 del 26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
-n. 2017/786, GU L 119 del 9.5.2017, pag. 1.
-
-15
-
-916.443.106
-
-Produzione agricola
-
 per mangimi, fertilizzanti organici o ammendanti secondo lʼallegato XV
 capoverso 16 del regolamento (UE) n. 142/2011.
-8.
 
-16
+8.
 
 Certificato per la spedizione o il transito di corna e prodotti a base di corna,
 esclusa la farina di corna, e zoccoli e prodotti a base di zoccoli, esclusa la
 farina di zoccoli, destinati alla produzione di fertilizzanti organici o ammendanti secondo lʼallegato XV capoverso 18 del regolamento (CE)
 n. 142/2011.
+
+9.
+
+Certificato per la spedizione di gelatina non destinata al consumo umano, da
+utilizzare nell’industria fotografica secondo l’allegato XV capo 19 del regolamento (UE) n. 142/2011.
 
 916.443.106
 
@@ -1134,8 +1127,9 @@ Trasporto nel traffico turistico di prodotti animali
 I. Non possono essere importati o fatti transitare:
 a.
 
-sottoprodotti di origine animale per i quali è prescritto un controllo veterinario di confine secondo l’articolo 6, ad eccezione degli alimenti destinati a
-fini medici speciali per gli animali di cui alla cifra III numero 1; e
+sottoprodotti di origine animale nonché sperma, ovuli ed embrioni destinati
+alla riproduzione per i quali è prescritto un controllo veterinario di confine
+secondo l’articolo 6, ad eccezione degli alimenti destinati a fini medici speciali per gli animali di cui alla cifra III numero 1; e
 
 b.
 
@@ -1185,8 +1179,8 @@ Carni e frattaglie commestibili
 Latte e derivati del latte
 Budella, vesciche e stomaci di animali
 diversi dai pesci
-Grassi di maiale, compreso lo strutto, e
-grassi di volatili
+Grassi di maiale, compreso lo strutto,
+e grassi di volatili
 Grassi di animali della specie bovina,
 ovina o caprina
 Stearina solare, olio di strutto, oleostearina,
@@ -1214,9 +1208,8 @@ Tutti
 Estratti di malto; preparazioni alimentari
 di farine, semole, semolini, amidi, fecole
 o estratti di malto
-Paste alimentari come spaghetti,
-maccheroni, tagliatelle, lasagne, gnocchi,
-ravioli o cannelloni; cuscus
+Paste alimentari come spaghetti, maccheroni, tagliatelle, lasagne, gnocchi, ravioli o
+cannelloni; cuscus
 
 Tutti
 Tutti
@@ -1232,8 +1225,8 @@ Soltanto preparazioni
 contenenti carne, prodotti a
 base di carne, latte o prodotti a base di latte
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 9 mag. 2017, in vigore dal 1° giu. 2017
-(RU 2017 3215).
+Nuovo testo giusta il n. I cpv. 2 dell’O dell’USAV del 13 lug. 2020, in vigore dal
+15 lug. 2020 (RU 2020 2911).
 
 17
 
@@ -1245,20 +1238,38 @@ Voce di tariffa
 
 Designazione
 
-Campo di applicazione
-
 13. ex 1905 90
 
 Pane e altri prodotti di panetteria comuni,
-torte, biscotti e altri prodotti di panetteria;
-ostie, capsule vuote dei tipi adoperati per
-medicamenti, ostie per sigilli, paste in
-sfoglie essiccate di farina, di amido o di
-fecola e prodotti simili
-Ortaggi, preparati o conservati, ma non
-nell’aceto o nell’acido acetico
-
 Soltanto preparazioni
+torte, biscotti e altri prodotti di panetteria;
+contenenti carne, prodotti a
+ostie, capsule vuote dei tipi adoperati per
+base di carne, latte o promedicamenti, ostie per sigilli, paste in sfodotti a base di latte
+glie essiccate di farina, di amido o di fecola e
+prodotti simili
+Ortaggi, preparati o conservati, ma non
+Soltanto preparazioni
+nell’aceto o nell’acido acetico
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Preparazioni per salse e salse preparate;
+Soltanto preparazioni
+condimenti composti
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Preparazioni per zuppe, minestre o brodi;
+Soltanto preparazioni
+zuppe, minestre o brodi preparati; preparacontenenti carne, prodotti a
+zioni alimentari composte omogeneizzate
+base di carne, latte o prodotti a base di latte
+Gelati
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Preparazioni alimentari non nominate né
+Soltanto preparazioni
+comprese altrove
 contenenti carne, prodotti a
 base di carne, latte o prodotti a base di latte
 
@@ -1266,39 +1277,13 @@ base di carne, latte o prodotti a base di latte
 ex 2005
 15. ex 2103
 
-Preparazioni per salse e salse preparate;
-condimenti composti
-
 16. ex 2104
-
-Preparazioni per zuppe, minestre o brodi;
-zuppe, minestre o brodi preparati;
-preparazioni alimentari composte
-omogeneizzate
-Gelati
 
 17. ex 2105
 
 18. ex 2106
 
-Preparazioni alimentari non nominate né
-comprese altrove
-
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
-Soltanto preparazioni
-contenenti carne, prodotti a
-base di carne, latte o prodotti a base di latte
+Campo di applicazione
 
 II. Possono essere importate o fatte transitare senza restrizioni le seguenti derrate
 alimentari:
@@ -1322,11 +1307,12 @@ carne:
 3. cioccolato,
 4. prodotti dolciari, compresi i dolciumi,
 5. olive ripiene di pesce,
-6. complementi alimentari confezionati per i consumatori finali;
+6. complementi alimentari confezionati per i consumatori finali che non
+contengono prodotti non trasformati di origine animale;
 
 d.
 
-altri prodotti composti, se:
+altri prodotti composti se:
 – non contengono carne, prodotti a base di carne, latte né prodotti a base
 di latte, e
 – sono composti per meno della metà da ovoprodotti o prodotti della
@@ -1343,64 +1329,50 @@ Prodotto
 
 Provenienza
 
-Condizioni
-
-1. Latte in polvere per neonati, alimenti
-per la prima infanzia e alimenti
-destinati a fini medici speciali per
-l’uomo e gli animali, se:
-– i prodotti sono conservabili a
-temperatura ambiente;
-– si tratta di prodotti di marca
-confezionati destinati alla vendita
-diretta al consumatore finale; e
+1. Latte in polvere per neonati, alimenti Isole Faeröer,
+per la prima infanzia e alimenti destina-Groenlandia
+ti a fini medici speciali per l’uomo e gli
+animali se:
+Altri Paesi terzi
+– i prodotti sono conservabili a temperatura ambiente;
+– si tratta di prodotti di marca confezionati destinati alla vendita diretta
+al consumatore finale; e
 – la confezione è integra, a meno
-che non venga attualmente
-utilizzata.
+che non venga attualmente utilizzata.
 2. Pesci freschi, sventrati, e prodotti a
-base di pesce.
-
 Isole Faeröer,
+base di pesce.
 Groenlandia
-
-Al massimo 10 kg per
-persona risp. per animale
-trasportato
-Al massimo 2 kg per persona
-risp. per animale trasportato
+Altri Paesi terzi
 
 3. Derrate alimentari non elencate alla
+Isole Faeröer,
 cifra I, II o III numeri 1 e 2, come
+Groenlandia
 uova, miele, cosce di rana, gelatina,
+Altri Paesi terzi
 lumache terrestri (non vive), insetti
 (non vivi) o collagene.
 4. Derrate alimentari elencate alla
-cifra I lettera b e sottoprodotti di
-origine animale destinati all’alimentazione degli animali da compagnia.
-
 Isole Faeröer,
-Groenlandia
-Altri Paesi terzi
+cifra I lettera b e sottoprodotti di origi- Groenlandia
+ne animale destinati all’alimentazione
+degli animali da compagnia.
+
+Condizioni
+
+Al massimo 10 kg per persona risp. per animale trasportato
+Al massimo 2 kg per persona
+risp. per animale trasportato
 
 Senza limitazioni di peso
-Al massimo 20 kg per
-persona o un pesce intero,
-sventrato, senza limitazione
-di peso per persona
+Al massimo 20 kg per persona o un pesce intero, sventrato, senza limitazione di peso
+per persona
 Al massimo 10 kg per
 persona
 Al massimo 2 kg per persona
-
-Isole Faeröer,
-Groenlandia
-
 Al massimo 10 kg per
 persona
-
-Altri Paesi terzi
-
-Isole Faeröer
-Altri Paesi terzi
 
 19
 
