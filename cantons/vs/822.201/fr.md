@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.201"
 title: "Reglement betreffend die Ladenöffnung"
 lang: "fr"
-version: "2002-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/2109/show_as_json"
+version: "2020-07-17"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.201/versions/2692/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant l'ouverture des magasins
 
-du 23.10.2002 (état 01.11.2002)
+du 23.10.2002 (état 17.07.2020)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -58,19 +58,19 @@ arrête:
 - a) Bellwald;
 - b) Ernen;
 - c) Fiesch;
-- d) Gluringen;
-- e) Münster;
-- f) Oberwald;
-- g) Obergesteln;
-- h) Reckingen;
-- i) Ulrichen.
+- d) \* Goms;
+- e) \* Lax;
+- f) \* Obergoms.
+- g) \* …
+- h) \* …
+- i) \* …
 
 <sup>3</sup> District de Rarogne oriental:
 
-- a) Betten: Bettmeralp;
-- b) Goppisberg: Goppisbergeralp;
-- c) Greich: Greicheralp;
-- d) Ried-Mörel: Riederalp.
+- a) \* Bettmeralp;
+- b) \* Riederalp.
+- c) \* …
+- d) \* …
 
 <sup>4</sup> District de Brigue:
 
@@ -101,34 +101,37 @@ arrête:
 <sup>7</sup> District de Loèche:
 
 - a) Leukerbad;
-- b) Turtmann: Gruben.
+- b) \* Turtmann-Unterems: Gruben.
 
 <sup>8</sup> District de Sierre:
 
-- a) Ayer: Zinal;
-- b) Chalais: Vercorin;
-- c) Chandolin;
-- d) Chermignon: Haut-Plateau de Crans-Montana;
-- e) Grimentz;
-- f) Icogne: Haut-Plateau de Crans-Montana;
-- g) Lens: Haut-Plateau de Crans-Montana;
-- h) Mollens: Aminona;
-- i) Montana: Haut-Plateau de Crans-Montana;
-- j) Randogne: Haut-Plateau de Crans-Montana;
-- k) St-Luc;
-- l) Vissoie.
+- a) \* Chalais: Vercorin;
+- b) \* Icogne: Haut-Plateau de Crans-Montana;
+- c) \* Lens: Haut-Plateau de Crans-Montana;
+- d) \* Crans-Montana: Haut-Plateau de Crans-Montana;
+- e) \* Anniviers.
+- f) \* …
+- g) \* …
+- h) \* …
+- i) \* …
+- j) \* …
+- k) \* …
+- l) \* …
 
 <sup>9</sup> District d’Hérens:
 
-- a) Les Agettes: Les Mayens de l’Ours;
-- b) Ayent: Anzère;
-- c) Evolène;
-- d) Hérémence: Les Masses
-- e) Nax;
-- f) Vernamiège;
-- g) Vex.
+- a) \* Ayent: Anzère;
+- b) \* Evolène;
+- c) \* Hérémence: Les Masses;
+- d) \* Mont-Noble;
+- e) \* Vex.
+- f) \* …
+- g) \* …
 
-<sup>10</sup> District de Sion: Veysonnaz.
+<sup>10</sup> District de Sion: \*
+
+- a) \* Sion: Les Mayens de l'Ours;
+- b) \* Veysonnaz.
 
 <sup>11</sup> District de Conthey:
 
@@ -144,16 +147,17 @@ arrête:
 <sup>12</sup> District de Martigny:
 
 - a) Leytron: Ovronnaz;
-- b) Riddes: Mayens-de-Riddes;
+- b) \* Riddes: La Tzoumaz;
 - c) Trient.
 
 <sup>13</sup> District d’Entremont:
 
 - a) Bagnes;
 - b) Bourg-St-Pierre;
-- c) Orsières:
-  -  Champex,
-  -  La Fouly.
+- c) \* Orsières;
+  -  …
+  -  …
+- d) \* Liddes.
 
 <sup>14</sup> District de St-Maurice:
 
@@ -176,9 +180,85 @@ RCV BO/Abl. 19/2002
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 23.10.2002 | 01.11.2002 | Acte législatif | première version | BO/Abl. 19/2002 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 2, d) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 2, e) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 2, f) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 2, g) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 2, h) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 2, i) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 3, a) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 3, b) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 3, c) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 3, d) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 7, b) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, a) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, b) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, c) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, d) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, e) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, f) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, g) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, h) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, i) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, j) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, k) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 8, l) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 9, a) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 9, b) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 9, c) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 9, d) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 9, e) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 9, f) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 9, g) | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 10 | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 10, a) | introduit | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 10, b) | introduit | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 12, b) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, c) | modifié | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, c), 1. | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, c), 2. | abrogé | RO/AGS 2020-056 |
+| 13.07.2020 | 17.07.2020 | Art. A1-1 al. 13, d) | introduit | RO/AGS 2020-056 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 23.10.2002 | 01.11.2002 | première version | BO/Abl. 19/2002 |
+| Art. A1-1 al. 2, d) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 2, e) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 2, f) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 2, g) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 2, h) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 2, i) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 3, a) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 3, b) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 3, c) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 3, d) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 7, b) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, a) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, b) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, c) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, d) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, e) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, f) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, g) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, h) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, i) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, j) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, k) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 8, l) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, a) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, b) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, c) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, d) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, e) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, f) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 9, g) | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 10 | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 10, a) | 13.07.2020 | 17.07.2020 | introduit | RO/AGS 2020-056 |
+| Art. A1-1 al. 10, b) | 13.07.2020 | 17.07.2020 | introduit | RO/AGS 2020-056 |
+| Art. A1-1 al. 12, b) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 13, c) | 13.07.2020 | 17.07.2020 | modifié | RO/AGS 2020-056 |
+| Art. A1-1 al. 13, c), 1. | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 13, c), 2. | 13.07.2020 | 17.07.2020 | abrogé | RO/AGS 2020-056 |
+| Art. A1-1 al. 13, d) | 13.07.2020 | 17.07.2020 | introduit | RO/AGS 2020-056 |
