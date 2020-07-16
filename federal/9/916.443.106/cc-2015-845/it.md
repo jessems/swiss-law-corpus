@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200715-it-pdf-a.pdf"
+version: "2020-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200717/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200717-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 15 luglio 2020)
+del 18 novembre 2015 (Stato 17 luglio 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -249,7 +249,9 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 (RU 2019 3301), del 12 nov. 2019 (RU 2019 3535), del 18 nov. 2019 (RU 2019 3689),
 del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 2020
 (RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205), del
-14 mag. 2020 (RU 2020 1599) e dal n. I cpv. 1 dell’O dell’USAV del 13 lug. 2020, in vigore dal 15 lug. 2020 (RU 2020 2911).
+14 mag. 2020 (RU 2020 1599), dal n. I cpv. 1 dell’O dell’USAV del 13 lug. 2020
+(RU 2020 2911) e dal n. I dell’O dell’USAV del 15 lug. 2020, in vigore dal 17 lug. 2020
+(RU 2020 2921).
 
 4
 
@@ -569,8 +571,8 @@ che definisce le condizioni sanitarie e di polizia sanitaria nonché i
 modelli dei certificati per le importazioni da paesi terzi di prodotti
 a base di carne e stomaci, vesciche e intestini trattati destinati
 al consumo umano e abroga la decisione 2005/432/CE, GU L 312
-del 30.11.2007, pag. 49; modificata da ultimo dal regolamento di
-esecuzione (UE) 2020/386, GU L 73 del 10.3.2020, pag. 1.
+del 30.11.2007, pag. 49; modificata da ultimo dalla decisione di
+esecuzione (UE) 2020/981, GU L 220 del 9.7.2020, pag. 4.
 
 46. Decisione
 2008/636/CE
