@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.201"
 title: "Reglement betreffend die Ladenöffnung"
 lang: "fr"
-version: "2002-11-01"
-source: "https://www.lexfind.ch/tolv/94460/fr"
+version: "2020-07-17"
+source: "https://www.lexfind.ch/tolv/189296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Règlement
 concernant l'ouverture des magasins
-du 23.10.2002 (état 01.11.2002)
+du 23.10.2002 (état 17.07.2020)
 
 Le Conseil d'Etat du Canton du Valais
 vu l'article 17 de la loi concernant l'ouverture des magasins du 22 mars
@@ -99,34 +99,33 @@ District de Conches:
 a)
 b)
 c)
-d)
-e)
-f)
-g)
-h)
-i)
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
 3
-
-District de Rarogne oriental:
-
-a)
-2
 
 Bellwald;
 Ernen;
 Fiesch;
-Gluringen;
-Münster;
-Oberwald;
-Obergesteln;
-Reckingen;
-Ulrichen.
-Betten: Bettmeralp;
+Goms;
+Lax;
+Obergoms.
+…
+…
+…
+
+District de Rarogne oriental:
+
+a) * Bettmeralp;
+2
 
 822.201
-b)
-c)
-d)
+b) * Riederalp.
+c) * …
+d) * …
 4
 
 District de Brigue:
@@ -138,17 +137,15 @@ c)
 d)
 5
 
-Blatten dans la vallée de Lötschen;
-Bürchen;
-Eischoll;
-Unterbäch;
-Wiler.
-
-District de Loèche:
+District de Viège:
 
 a)
 b)
-8
+c)
+d)
+e)
+f)
+6
 
 Grächen;
 Saas-Almagell;
@@ -175,81 +172,76 @@ Termen: Rosswald;
 Simplon;
 Zwischbergen: Gondo.
 
-District de Viège:
+Blatten dans la vallée de Lötschen;
+Bürchen;
+Eischoll;
+Unterbäch;
+Wiler.
+
+District de Loèche:
 
 a)
-b)
-c)
-d)
-e)
-f)
-6
-
-Goppisberg: Goppisbergeralp;
-Greich: Greicheralp;
-Ried-Mörel: Riederalp.
-
 Leukerbad;
-Turtmann: Gruben.
+b) * Turtmann-Unterems: Gruben.
+8
 
 District de Sierre:
 
-a)
-b)
-c)
-d)
-e)
+a) *
+b) *
+c) *
+d) *
+e) *
 
-Ayer: Zinal;
 Chalais: Vercorin;
-Chandolin;
-Chermignon: Haut-Plateau de Crans-Montana;
-Grimentz;
+Icogne: Haut-Plateau de Crans-Montana;
+Lens: Haut-Plateau de Crans-Montana;
+Crans-Montana: Haut-Plateau de Crans-Montana;
+Anniviers.
 3
 
 822.201
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+f) *
+g) *
+h) *
+i) *
+j) *
+k) *
+l) *
 9
 
-Icogne: Haut-Plateau de Crans-Montana;
-Lens: Haut-Plateau de Crans-Montana;
-Mollens: Aminona;
-Montana: Haut-Plateau de Crans-Montana;
-Randogne: Haut-Plateau de Crans-Montana;
-St-Luc;
-Vissoie.
+…
+…
+…
+…
+…
+…
+…
 
 District d’Hérens:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-Les Agettes: Les Mayens de l’Ours;
-Ayent: Anzère;
-Evolène;
-Hérémence: Les Masses
-Nax;
-Vernamiège;
-Vex.
-
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
+g) *
 10
 
-District de Sion: Veysonnaz.
+Ayent: Anzère;
+Evolène;
+Hérémence: Les Masses;
+Mont-Noble;
+Vex.
+…
+…
 
+District de Sion: *
+
+a) * Sion: Les Mayens de l'Ours;
+b) * Veysonnaz.
 11
-
-District de Conthey:
 
 a)
 
@@ -257,10 +249,7 @@ b)
 
 12
 
-a)
-b)
-c)
-
+District de Conthey:
 Conthey:
 1.
 Derborence,
@@ -276,34 +265,29 @@ Nendaz-Station,
 2.
 Siviez.
 District de Martigny:
+
+a)
 Leytron: Ovronnaz;
-Riddes: Mayens-de-Riddes;
+b) * Riddes: La Tzoumaz;
+c)
 Trient.
 
+4
+
+822.201
 13
 
 District d’Entremont:
 
 a)
-b)
-
 Bagnes;
+b)
 Bourg-St-Pierre;
-
-4
-
-822.201
-c)
-
-Orsières:
-1.
-Champex,
-2.
-La Fouly.
-
+c) * Orsières;
+1. * …
+2. * …
+d) * Liddes.
 14
-
-District de St-Maurice:
 
 a)
 b)
@@ -316,6 +300,7 @@ d)
 e)
 f)
 
+District de St-Maurice:
 Finhaut;
 Salvan.
 District de Monthey:
@@ -332,13 +317,6 @@ Vionnaz: Torgon.
 
 Tableau des modifications par date de décision
 Décision
-23.10.2002
-
-6
-
-Entrée en
-vigueur
-01.11.2002
 
 Elément
 
@@ -346,12 +324,224 @@ Modification
 
 Source publication
 
+23.10.2002
+
+Entrée en
+vigueur
+01.11.2002
+
 Acte législatif
+
+BO/Abl. 19/2002
+
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+
+13.07.2020
+
+17.07.2020
+
+abrogé
+
+RO/AGS 2020-056
+
+13.07.2020
+
+17.07.2020
+
+Art. A1-1 al. 2, d)
+Art. A1-1 al. 2, e)
+Art. A1-1 al. 2, f)
+Art. A1-1 al. 2, g)
+Art. A1-1 al. 2, h)
+Art. A1-1 al. 2, i)
+Art. A1-1 al. 3, a)
+Art. A1-1 al. 3, b)
+Art. A1-1 al. 3, c)
+Art. A1-1 al. 3, d)
+Art. A1-1 al. 7, b)
+Art. A1-1 al. 8, a)
+Art. A1-1 al. 8, b)
+Art. A1-1 al. 8, c)
+Art. A1-1 al. 8, d)
+Art. A1-1 al. 8, e)
+Art. A1-1 al. 8, f)
+Art. A1-1 al. 8, g)
+Art. A1-1 al. 8, h)
+Art. A1-1 al. 8, i)
+Art. A1-1 al. 8, j)
+Art. A1-1 al. 8, k)
+Art. A1-1 al. 8, l)
+Art. A1-1 al. 9, a)
+Art. A1-1 al. 9, b)
+Art. A1-1 al. 9, c)
+Art. A1-1 al. 9, d)
+Art. A1-1 al. 9, e)
+Art. A1-1 al. 9, f)
+Art. A1-1 al. 9, g)
+Art. A1-1 al. 10
+Art. A1-1 al. 10, a)
+Art. A1-1 al. 10, b)
+Art. A1-1 al. 12, b)
+Art. A1-1 al. 13, c)
+Art. A1-1 al. 13, c),
+1.
+Art. A1-1 al. 13, c),
+2.
+Art. A1-1 al. 13, d)
 
 première
 version
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+abrogé
 
-BO/Abl. 19/2002
+introduit
+
+RO/AGS 2020-056
+
+6
+
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
 
 822.201
 
@@ -371,10 +561,212 @@ vigueur
 Modification
 
 Source publication
+BO/Abl. 19/2002
+
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
 
 première
 version
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+abrogé
 
-BO/Abl. 19/2002
+Art. A1-1 al. 2, d)
+Art. A1-1 al. 2, e)
+Art. A1-1 al. 2, f)
+Art. A1-1 al. 2, g)
+Art. A1-1 al. 2, h)
+Art. A1-1 al. 2, i)
+Art. A1-1 al. 3, a)
+Art. A1-1 al. 3, b)
+Art. A1-1 al. 3, c)
+Art. A1-1 al. 3, d)
+Art. A1-1 al. 7, b)
+Art. A1-1 al. 8, a)
+Art. A1-1 al. 8, b)
+Art. A1-1 al. 8, c)
+Art. A1-1 al. 8, d)
+Art. A1-1 al. 8, e)
+Art. A1-1 al. 8, f)
+Art. A1-1 al. 8, g)
+Art. A1-1 al. 8, h)
+Art. A1-1 al. 8, i)
+Art. A1-1 al. 8, j)
+Art. A1-1 al. 8, k)
+Art. A1-1 al. 8, l)
+Art. A1-1 al. 9, a)
+Art. A1-1 al. 9, b)
+Art. A1-1 al. 9, c)
+Art. A1-1 al. 9, d)
+Art. A1-1 al. 9, e)
+Art. A1-1 al. 9, f)
+Art. A1-1 al. 9, g)
+Art. A1-1 al. 10
+Art. A1-1 al. 10, a)
+Art. A1-1 al. 10, b)
+Art. A1-1 al. 12, b)
+Art. A1-1 al. 13, c)
+Art. A1-1 al. 13, c),
+1.
+Art. A1-1 al. 13, c),
+2.
+Art. A1-1 al. 13, d)
+
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+
+17.07.2020
+
+abrogé
+
+RO/AGS 2020-056
+
+13.07.2020
+
+17.07.2020
+
+introduit
+
+RO/AGS 2020-056
+
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
 
 7

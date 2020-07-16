@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.201"
 title: "Reglement betreffend die Ladenöffnung"
 lang: "de"
-version: "2002-11-01"
-source: "https://www.lexfind.ch/tolv/94460/de"
+version: "2020-07-17"
+source: "https://www.lexfind.ch/tolv/189296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Reglement
 betreffend die Ladenöffnung
-vom 23.10.2002 (Stand 01.11.2002)
+vom 23.10.2002 (Stand 17.07.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 17 des Gesetzes betreffend die Ladenöffnung vom 22.
@@ -95,35 +95,33 @@ Bezirk Goms:
 a)
 b)
 c)
-d)
-e)
-f)
-g)
-h)
-i)
+d) *
+e) *
+f) *
+g) *
+h) *
+i) *
 3
-
-Bezirk Östlich Raron:
-
-a)
-b)
-2
 
 Bellwald;
 Ernen;
 Fiesch;
-Gluringen;
-Münster;
-Oberwald;
-Obergesteln;
-Reckingen;
-Ulrichen.
-Betten: Bettmeralp;
-Goppisberg: Goppisbergeralp;
+Goms;
+Lax;
+Obergoms.
+…
+…
+…
+
+Bezirk Östlich Raron:
+
+a) * Bettmeralp;
+b) * Riederalp.
+2
 
 822.201
-c)
-d)
+c) * …
+d) * …
 4
 
 Bezirk Brig:
@@ -135,17 +133,15 @@ c)
 d)
 5
 
-Blatten dans la vallée de Lötschen;
-Bürchen;
-Eischoll;
-Unterbäch;
-Wiler.
-
-Bezirk Leuk:
+Bezirk Visp:
 
 a)
 b)
-8
+c)
+d)
+e)
+f)
+6
 
 Grächen;
 Saas-Almagell;
@@ -172,80 +168,76 @@ Termen: Rosswald;
 Simplon;
 Zwischbergen: Gondo;
 
-Bezirk Visp:
+Blatten dans la vallée de Lötschen;
+Bürchen;
+Eischoll;
+Unterbäch;
+Wiler.
+
+Bezirk Leuk:
 
 a)
-b)
-c)
-d)
-e)
-f)
-6
-
-Greich: Greicheralp;
-Ried-Mörel: Riederalp;
-
 Leukerbad;
-Turtmann: Gruben;
+b) * Turtmann-Unterems: Gruben;
+8
 
 Bezirk Siders:
 
-a)
-b)
-c)
-d)
-e)
-f)
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
 
-Ayer: Zinal;
 Chalais: Vercorin;
-Chandolin;
-Chermignon: Haut-Plateau de Crans-Montana;
-Grimentz;
 Icogne: Haut-Plateau de Crans-Montana;
+Lens: Haut-Plateau de Crans-Montana;
+Crans-Montana: Haut-Plateau de Crans-Montana;
+Anniviers.
+…
 3
 
 822.201
-g)
-h)
-i)
-j)
-k)
-l)
+g) *
+h) *
+i) *
+j) *
+k) *
+l) *
 9
 
-Lens: Haut-Plateau de Crans-Montana;
-Mollens: Aminona;
-Montana: Haut-Plateau de Crans-Montana;
-Randogne: Haut-Plateau de Crans-Montana;
-St-Luc;
-Vissoie.
+…
+…
+…
+…
+…
+…
 
 Bezirk Ering:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
+g) *
+10
 
-Les Agettes: Les Mayens de l’Ours;
 Ayent: Anzère;
 Evolène;
 Hérémence: Les Masses;
-Nax;
-Vernamiège;
+Mont-Noble;
 Vex.
+…
+…
 
-10
+Bezirk Sitten: *
 
-Bezirk Sitten: Veysonnaz;
-
+a) * Sion: Les Mayens de l'Ours;
+b) * Veysonnaz.
 11
-
-Bezirk Conthey:
 
 a)
 
@@ -253,16 +245,7 @@ b)
 
 12
 
-a)
-b)
-c)
-13
-
-a)
-b)
-
-4
-
+Bezirk Conthey:
 Conthey:
 1.
 Derborence,
@@ -278,23 +261,29 @@ Nendaz-Station;
 2.
 Siviez.
 Bezirk Martinach:
+
+a)
 Leytron: Ovronnaz;
-Riddes: Mayens-de-Riddes;
+b) * Riddes: La Tzoumaz;
+c)
 Trient.
+13
+
+a)
+4
+
 Bezirk Entremont:
 Bagnes;
-Bourg-St-Pierre;
 
 822.201
-c)
-
+b)
+Bourg-St-Pierre;
+c) * Orsières;
+1. * …
+2. * …
+d) * Liddes
 14
 
-Orsières:
-1.
-Champex,
-2.
-La Fouly.
 Bezirk St-Maurice:
 
 a)
@@ -328,37 +317,479 @@ Vionnaz: Torgon;
 Änderungstabelle - Nach Beschluss
 Beschluss
 23.10.2002
-
-6
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
 
 Inkrafttreten
 01.11.2002
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+
+13.07.2020
+
+17.07.2020
+
+13.07.2020
+
+17.07.2020
+
+13.07.2020
+
+17.07.2020
+
+13.07.2020
+
+17.07.2020
+
+13.07.2020
+
+17.07.2020
+
+13.07.2020
+
+17.07.2020
+
+6
 
 Element
 Erlass
+Art. A1-1 Abs. 2, d)
+Art. A1-1 Abs. 2, e)
+Art. A1-1 Abs. 2, f)
+Art. A1-1 Abs. 2, g)
+Art. A1-1 Abs. 2, h)
+Art. A1-1 Abs. 2, i)
+Art. A1-1 Abs. 3, a)
+Art. A1-1 Abs. 3, b)
+Art. A1-1 Abs. 3, c)
+Art. A1-1 Abs. 3, d)
+Art. A1-1 Abs. 7, b)
+Art. A1-1 Abs. 8, a)
+Art. A1-1 Abs. 8, b)
+Art. A1-1 Abs. 8, c)
+Art. A1-1 Abs. 8, d)
+Art. A1-1 Abs. 8, e)
+Art. A1-1 Abs. 8, f)
+Art. A1-1 Abs. 8, g)
+Art. A1-1 Abs. 8, h)
+Art. A1-1 Abs. 8, i)
+Art. A1-1 Abs. 8, j)
+Art. A1-1 Abs. 8, k)
+Art. A1-1 Abs. 8, l)
+Art. A1-1 Abs. 9, a)
+Art. A1-1 Abs. 9, b)
+Art. A1-1 Abs. 9, c)
+Art. A1-1 Abs. 9, d)
+Art. A1-1 Abs. 9, e)
+Art. A1-1 Abs. 9, f)
+Art. A1-1 Abs. 9, g)
+Art. A1-1 Abs. 10
+Art. A1-1 Abs. 10,
+a)
+Art. A1-1 Abs. 10,
+b)
+Art. A1-1 Abs. 12,
+b)
+Art. A1-1 Abs. 13,
+c)
+Art. A1-1 Abs. 13,
+c), 1.
+Art. A1-1 Abs. 13,
+c), 2.
+Art. A1-1 Abs. 13,
+d)
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 19/2002
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+
+eingefügt
+
+RO/AGS 2020-056
+
+geändert
+
+RO/AGS 2020-056
+
+geändert
+
+RO/AGS 2020-056
+
+aufgehoben
+
+RO/AGS 2020-056
+
+aufgehoben
+
+RO/AGS 2020-056
+
+eingefügt
+
+RO/AGS 2020-056
 
 822.201
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. A1-1 Abs. 2, d)
+Art. A1-1 Abs. 2, e)
+Art. A1-1 Abs. 2, f)
+Art. A1-1 Abs. 2, g)
+Art. A1-1 Abs. 2, h)
+Art. A1-1 Abs. 2, i)
+Art. A1-1 Abs. 3, a)
+Art. A1-1 Abs. 3, b)
+Art. A1-1 Abs. 3, c)
+Art. A1-1 Abs. 3, d)
+Art. A1-1 Abs. 7, b)
+Art. A1-1 Abs. 8, a)
+Art. A1-1 Abs. 8, b)
+Art. A1-1 Abs. 8, c)
+Art. A1-1 Abs. 8, d)
+Art. A1-1 Abs. 8, e)
+Art. A1-1 Abs. 8, f)
+Art. A1-1 Abs. 8, g)
+Art. A1-1 Abs. 8, h)
+Art. A1-1 Abs. 8, i)
+Art. A1-1 Abs. 8, j)
+Art. A1-1 Abs. 8, k)
+Art. A1-1 Abs. 8, l)
+Art. A1-1 Abs. 9, a)
+Art. A1-1 Abs. 9, b)
+Art. A1-1 Abs. 9, c)
+Art. A1-1 Abs. 9, d)
+Art. A1-1 Abs. 9, e)
+Art. A1-1 Abs. 9, f)
+Art. A1-1 Abs. 9, g)
+Art. A1-1 Abs. 10
+Art. A1-1 Abs. 10,
+a)
+Art. A1-1 Abs. 10,
+b)
+Art. A1-1 Abs. 12,
+b)
+Art. A1-1 Abs. 13,
+c)
+Art. A1-1 Abs. 13,
+c), 1.
+Art. A1-1 Abs. 13,
+c), 2.
+Art. A1-1 Abs. 13,
+d)
 
 Beschluss
 23.10.2002
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
+13.07.2020
 
 Inkrafttreten
 01.11.2002
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
+17.07.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 19/2002
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+RO/AGS 2020-056
+
+13.07.2020
+
+17.07.2020
+
+eingefügt
+
+RO/AGS 2020-056
+
+13.07.2020
+
+17.07.2020
+
+geändert
+
+RO/AGS 2020-056
+
+13.07.2020
+
+17.07.2020
+
+geändert
+
+RO/AGS 2020-056
+
+13.07.2020
+
+17.07.2020
+
+aufgehoben
+
+RO/AGS 2020-056
+
+13.07.2020
+
+17.07.2020
+
+aufgehoben
+
+RO/AGS 2020-056
+
+13.07.2020
+
+17.07.2020
+
+eingefügt
+
+RO/AGS 2020-056
 
 7
