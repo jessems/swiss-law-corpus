@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182194/fr"
+version: "2020-07-18"
+source: "https://www.lexfind.ch/tolv/190615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ J 3 05
 
 Tableau historique
 du 29 mai 1997
-(Entrée en vigueur : 1 er janvier 1998)
+(Entrée en vigueur : 1er janvier 1998)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
@@ -90,9 +90,9 @@ rapport de l’organe de révision.
 canton.
 
 Section 5(27) Contentieux résultant du non-paiement des primes et des participations aux coûts
+
 Art. 10(27) Principe
 Les assurés sont tenus de payer régulièrement leurs primes et participations aux coûts de l’assurance obligatoire des soins.
-
 Art. 10A(27) Non-paiement des primes et des participations aux coûts
 1 Le service de l’assurance-maladie est compétent pour la prise en charge du contentieux des assurés insolvables prévu par l’article 64a, alinéa 4, LAMal.
 2 Les assureurs lui annoncent :
@@ -169,6 +169,7 @@ Art. 16C(26) Mandats de prestations
 1 Le Conseil d'Etat conclut des mandats de prestations avec les établissements sélectionnés pour figurer sur la liste hospitalière.
 2 Ces mandats fixent les engagements de l'Etat et ceux des établissements répertoriés. Ils mentionnent notamment le nombre de cas par établissement et les modalités de révision des
 mandats.
+
 3 Pour pouvoir conclure un mandat de prestations, un établissement doit s'engager à remplir les exigences suivantes :
 a) assurer l'accès des patients au traitement dans un délai utile;
 b) garantir une couverture des besoins prioritaires de la population, notamment en cas d'épidémies et de catastrophes;
@@ -180,7 +181,6 @@ f) disposer d'un service d'urgence et/ou d'une permanence médicale, selon la pl
 (RUG);
 g) respecter les conditions de travail telles que prévues dans les lois, les règlements et/ou les conventions collectives de travail applicables en la matière, s'agissant notamment
 du salaire, de l'horaire de travail ou des prestations sociales;
-
 h) former du personnel de santé en fonction de ses capacités;
 i) disposer d'un outil de surveillance de la qualité.
 Art. 16D(26) Contrôles et sanctions
@@ -250,6 +250,7 @@ c) Groupe 3 :
 1° assuré seul, sans charge légale : 37 500 francs,
 2° couple, sans charge légale : 65 000 francs;
 d) Groupe 4 :
+
 1° assuré seul, sans charge légale : 40 000 francs,
 2° couple, sans charge légale : 75 000 francs;
 e) Groupe 5 :
@@ -267,7 +268,6 @@ h) Groupe 8 :
 2 Ces limites sont majorées de 6 000 francs par charge légale.
 3 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005.
 4 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple.
-
 5 Des subsides destinés à la réduction des primes des enfants mineurs à charge sont accordés aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 si le revenu
 déterminant ne dépasse pas le montant figurant à l’alinéa 7.
 6 Des subsides destinés à la réduction des primes des enfants majeurs à charge jusqu’à 25 ans révolus sont accordés aux assurés n’ayant pas droit aux subsides en application de
@@ -313,7 +313,7 @@ de l'assureur. Ce document doit être conservé par le bénéficiaire.
 accompagnée des pièces justificatives, au service de l’assurance-maladie.(10)
 6 Il en va de même pour les assurés qui font l'objet d'une remise d'impôts. (17)
 7 Le non-respect des délais fixés par le Conseil d'Etat entraîne la péremption du droit aux subsides pour l'année concernée. (17)
-Art. 23A(25) Bénéficiaires des prestations du service(19)
+Art. 23A(25) Bénéficiaires des prestations du service (19)
 1 Le service communique régulièrement au service de l'assurance-maladie le nom des bénéficiaires de ses prestations, la date d'ouverture du droit aux subsides et, cas échéant, le
 montant, ainsi que la date de fin du droit aux subsides.
 2 Lorsqu'un subside est octroyé en cours d'année à un bénéficiaire des prestations du service, il peut exceptionnellement couvrir la prime effective facturée par l'assureur jusqu'au
@@ -335,6 +335,7 @@ Art. 24A(8) Assuré domicilié à l'étranger
 1 L'assuré domicilié à l'étranger de condition économique modeste doit présenter une requête dûment motivée au service de l'assurance-maladie, accompagnée des documents
 justifiant de sa situation de revenus et de sa fortune.
 2 Le Conseil d’Etat détermine les limites de revenu, les montants des subsides ainsi que les revenus et la fortune qui doivent être pris en compte pour le calcul du revenu déterminant le
+
 droit aux subsides de l’assuré domicilié à l’étranger. Le revenu pris en compte est corrigé en fonction de la différence du pouvoir d’achat entre la Suisse et le pays de résidence de
 l’assuré sur la base du pouvoir d’achat dans le pays de résidence.(34)
 3 Le droit aux subsides naît le premier jour du mois du dépôt de la requête, sous réserve de situations particulières justifiant un effet rétroactif au 1 er janvier de l'année en cours.
@@ -352,9 +353,9 @@ Art. 27 Exceptions
 N’ont pas droit aux subsides :
 a) les assurés et leur conjoint ou leur partenaire enregistré, ainsi que ceux qui sont à leur charge, lorsqu'ils sont totalement ou partiellement exemptés d'impôt, en vertu des
 exemptions fiscales en matière internationale visées à l'article 16 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009;(20)
-b) les assurés qui font l'objet d'une taxation d'office; (17)
+b) les assurés qui font l’objet d’une taxation d’office, à moins que ceux-ci puissent justifier de démarches en vue de la régularisation de leur situation fiscale ou qu’ils soient taxés
+d’office en raison d’une participation à une succession dont la valeur n’est pas encore déterminée;(35)
 c) les assurés volontaires; (17)
-
 d) les ressortissants des Etats membres de l’Union européenne qui reçoivent un titre de séjour conformément à l’article 24, paragraphe 1 ou 4, de l’annexe I de l’Accord entre la
 Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays
 membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la
@@ -409,6 +410,7 @@ Art. 37(9) Suspension des délais
 Dans le cadre de l'application des articles 4 à 11 de la présente loi, les délais en jours ou en mois fixés par la loi ou par les organes d'exécution de la LAMal ou de la présente loi ne
 courent pas :
 a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
+
 b) du 15 juillet au 15 août inclusivement;
 c) du 18 décembre au 2 janvier inclusivement. (17)
 Art. 38(9) Assistance juridique gratuite
@@ -433,7 +435,6 @@ c) 3 représentants des assureurs-maladie;
 d) 3 représentants des médecins;
 e) 3 représentants des pharmaciens;
 f) 3 représentants des dentistes;
-
 g) 3 représentants des chiropraticiens;
 h) 3 représentantes des sages-femmes;
 i) 3 représentants des infirmières et infirmiers;
@@ -489,6 +490,7 @@ responsables.
 5 Les dispositions pénales de la LAMal sont réservées.
 
 Chapitre IX Dispositions finales et transitoires
+
 Art. 48 Règlement d’application
 Le Conseil d’Etat édicte le règlement nécessaire à l’application de la présente loi.
 Art. 49 Clause abrogatoire
@@ -536,6 +538,28 @@ Entrée en vigueur
 
 01.01.1998
 
+1. n. : 23A; n.t. : 29/1; a. : 29/2-3
+2. n.t. : 21/4, 27/a
+3. n.t. : 23/6
+4. n.t. : 39/1
+5. n.t. : 35-36, 40/1a, 45/1;
+a. : section 2 du chap. VII, 37-38
+6. n.t. : 7
+7. n. : 20/2, 29/2, 51/2-3;
+n.t. : 10/3-4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
+a. : 21/2 (d. : 21/3 >> 21/2), 21/4, 26, 30
+8. n. : 24A;
+n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
+9. n. : 4/4, ( d. : 10/3-6 >> 10/4-7) 10/3,
+(d. : 35/2 >> 35/4) 35/2-3, 36/2, 36A, section 2 du chap. VII, 37-38;
+n.t. : 4/2, section 1 du chap. VII, 51/2
+10. n. : 20/3, 23/7, (d. : 28/1-3 >> 28/4-6),
+28/1-3, 51/4;
+n.t. : 21/1, 23/2, 23/5
+11. n.t. : 20/1, 22/6, 23A
+12. n.t. : 47/4
+13. n. : (d. : 21/2 >> 21/3) 21/2
+
 25.09.1998
 22.09.2000
 04.10.2001
@@ -569,103 +593,113 @@ Entrée en vigueur
 19.05.2005
 07.04.2006
 19.05.2005
-12.10.2006
-25.05.2007
-24.01.2008
-25.01.2008
 
 01.07.2006
 01.09.2006
 01.01.2007
-01.01.2007
-01.01.2008
-01.07.2008
-01.01.2009
 
-10.10.2008
-11.11.2008
-27.09.2009
-19.03.2010
-07.05.2010
-02.07.2010
-26.09.2010
-11.02.2011
-
-01.01.2009
-11.11.2008
-01.01.2010
-18.05.2010
-06.07.2010
-31.08.2010
-01.01.2011
-01.11.2012
-
-23.09.2011
-15.12.2011
-
-01.01.2012
-15.02.2012
-
-12.10.2012
-05.06.2014
-18.12.2014
-15.10.2015
-23.11.2017
-04.09.2018
-19.05.2019
-
-08.12.2012
-06.09.2014
-01.07.2015
-19.12.2015
-27.01.2018
-04.09.2018
-01.01.2020
-
-Modifications :
-1. n. : 23A; n.t. : 29/1; a. : 29/2-3
-2. n.t. : 21/4, 27/a
-3. n.t. : 23/6
-4. n.t. : 39/1
-5. n.t. : 35-36, 40/1a, 45/1;
-a. : section 2 du chap. VII, 37-38
-6. n.t. : 7
-7. n. : 20/2, 29/2, 51/2-3;
-n.t. : 10/3-4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
-a. : 21/2 (d. : 21/3 >> 21/2), 21/4, 26, 30
-8. n. : 24A;
-n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
-9. n. : 4/4, ( d. : 10/3-6 >> 10/4-7) 10/3,
-(d. : 35/2 >> 35/4) 35/2-3, 36/2, 36A, section 2 du chap. VII, 37-38;
-n.t. : 4/2, section 1 du chap. VII, 51/2
-10. n. : 20/3, 23/7, (d. : 28/1-3 >> 28/4-6),
-28/1-3, 51/4;
-n.t. : 21/1, 23/2, 23/5
-11. n.t. : 20/1, 22/6, 23A
-12. n.t. : 47/4
-13. n. : (d. : 21/2 >> 21/3) 21/2
 14. n.t. : 23/2, 33; a. : 28
+
+12.10.2006
+
+01.01.2007
+
 15. n.t. : 9/1, 19
 16. n.t. : 21/3, 27/a
 17. n. : 20/4, (d. : 27/b-c >> 27/c-d) 27/b;
 n.t. : 20/3, 23/6, 23/7, 37/c
+
+25.05.2007
+24.01.2008
+25.01.2008
+
+01.01.2008
+01.07.2008
+01.01.2009
+
 18. n. : 21/4; n.t. : 22/4
 19. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
+
+10.10.2008
+11.11.2008
+
+01.01.2009
+11.11.2008
+
 20. n.t. : 27/a
 21. n.t. : 40/1a, 46/1
+
+27.09.2009
+19.03.2010
+
+01.01.2010
+18.05.2010
+
 22. a. : 3/2b
 23. a. : 40/2 phr. 2
+
+07.05.2010
+02.07.2010
+
+06.07.2010
+31.08.2010
+
 24. n.t. : 36, 38/3, 40/1a, 45/1
 25. n. : (d. : 22/7 >> 22/8) 22/7;
 n.t. : 20/1b, 22/6, 23A
 26. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 16F, 16G, 16H, 51/5, 51/6
+
+26.09.2010
+11.02.2011
+
+01.01.2011
+01.11.2012
+
+23.09.2011
+
+01.01.2012
+
 27. n. : 10A, 19/3, 33/3, 51/7;
 n.t. : section 5 du chap. III, 10, 11, 31;
 a. : 23A/5
 28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1
+
+15.12.2011
+
+15.02.2012
+
+12.10.2012
+
+08.12.2012
+
 29. n.t. : 21/2
 30. n. : 22/9; n.t. : 22/6
+
+05.06.2014
+18.12.2014
+
+06.09.2014
+01.07.2015
+
 31. n.t. : 39/1
 32. n.t. : 21, 22
 33. n.t. : rectification selon 7C/1, B 2 05 (25/2)
+
+15.10.2015
+23.11.2017
+04.09.2018
+
+19.12.2015
+27.01.2018
+04.09.2018
+
 34. n.t. : 21, 22, 24A/2
+35. n.t. : 27/b
+
+19.05.2019
+13.03.2020
+
+01.01.2020
+18.07.2020
+
+Modifications :
