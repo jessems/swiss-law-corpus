@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25"
 title: "Loi sur les prestations complémentaires cantonales"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/180081/fr"
+version: "2020-07-18"
+source: "https://www.lexfind.ch/tolv/189358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31908"
 format: "pdf"
 ---
@@ -218,7 +218,8 @@ a) ont leur domicile et leur résidence habituelle sur le territoire de la Répu
 b) vivent en ménage commun avec des enfants de moins de 18 ans, respectivement 25 ans si l'enfant poursuit une formation donnant droit à une allocation de formation
 professionnelle au sens de l'article 3, alinéa 1, lettre b, de la loi fédérale sur les allocations familiales, du 24 mars 2006 (ci-après : la loi sur les allocations familiales);
 c) exercent une activité lucrative salariée;
-d) ne font pas l'objet d'une taxation d'office par l'administration fiscale cantonale. Le Conseil d’Etat définit les exceptions;
+d) ne font pas l’objet d’une taxation d’office par l’administration fiscale cantonale. Les personnes taxées d’office pouvant justifier de démarches en vue de la régularisation de leur
+situation fiscale, ainsi que celles faisant l’objet d’une taxation d’office en raison d’une participation à une succession dont la valeur n’est pas encore déterminée, font exception;(51)
 e) répondent aux autres conditions prévues par la présente loi.
 2 Sont considérés comme enfants au sens de l'article 36A, alinéa 1, lettre b :
 a) les enfants avec lesquels existe un lien de filiation en vertu du code civil;
@@ -248,8 +249,8 @@ Art. 36D(48) Principes et calcul de la prestation complémentaire annuelle
 1 Le montant annuel des prestations complémentaires familiales correspond à la part des dépenses reconnues au sens de l'article 36F qui excède le revenu déterminant au sens de
 l'article 36E, mais ne doit pas dépasser le montant prévu à l'article 15, alinéa 2.
 2 Les dépenses reconnues et les revenus déterminants des membres du groupe familial sont additionnés.
-3 Font partie du groupe familial :
 
+3 Font partie du groupe familial :
 a) l'ayant droit;
 b) les enfants au sens de l'article 36A, alinéa 2;
 c) le conjoint non séparé de corps ni de fait ou le partenaire enregistré non séparé de fait au sens de la loi fédérale;
@@ -329,7 +330,6 @@ Art. 41(41) Ressources
 Les ressources nécessaires au versement des prestations et subventions allouées en vertu de la présente loi et de la loi sur les prestations fédérales complémentaires à l’assurancevieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965, sont portées chaque année au budget de l’Etat.
 
 Chapitre II(48) Voies de droit, remise, assistance juridique gratuite, suspension des délais
-
 Art. 42(38) Opposition
 1 Les décisions prises par le service (45) peuvent être attaquées, dans un délai de 30 jours suivant leur notification, par la voie de l'opposition auprès de l'autorité qui les a rendues, à
 l'exception des décisions d'ordonnancement de la procédure.
@@ -528,6 +528,8 @@ b. changement de la référence de la loi (anc. J 7 15)
 05.06.2014
 50. n.t. : rectification selon 7C/1, B 2 05 (39B)
 04.09.2018
+51. n.t. : 36A/1d
+13.03.2020
 
 01.01.1970
 01.03.1969
@@ -590,3 +592,4 @@ b. changement de la référence de la loi (anc. J 7 15)
 01.11.2012
 06.09.2014
 04.09.2018
+18.07.2020
