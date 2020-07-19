@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200706-fr-pdf-a.pdf"
+version: "2020-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 6 juillet 2020)
+du 19 juin 2020 (Etat le 20 juillet 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -763,11 +763,100 @@ Entrée en vigueur et durée de validité
 O 3 COVID-19
 
 818.101.24
-Annexe 1
-(art. 3, al. 2, et 10)
+Annexe 125
+(art. 3, al. 2)
 
 Liste des pays et régions à risque
-Tous les États en dehors de l’espace Schengen (trafic aérien)
+Tous les États en dehors de l’espace Schengen, sauf les suivants:
+
+25
+
+–
+
+Algérie
+
+–
+
+Andorre
+
+–
+
+Australie
+
+–
+
+Bulgarie
+
+–
+
+Canada
+
+–
+
+Chypre
+
+–
+
+Corée (Sud)
+
+–
+
+Croatie
+
+–
+
+Géorgie
+
+–
+
+Irlande
+
+–
+
+Japon
+
+–
+
+Maroc
+
+–
+
+Monaco
+
+–
+
+Nouvelle-Zélande
+
+–
+
+Roumanie
+
+–
+
+Rwanda
+
+–
+
+Saint-Marin
+
+–
+
+Saint-Siège
+
+–
+
+Thaïlande
+
+–
+
+Tunisie
+
+–
+
+Uruguay
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 16 juil. 2020, en vigueur depuis le
+20 juil. 2020 (RO 2020 2927).
 
 13
 
@@ -775,9 +864,9 @@ Tous les États en dehors de l’espace Schengen (trafic aérien)
 
 Lutte contre les maladies
 
-Annexe 225
+Annexe 226
 
-25
+26
 
 14
 
