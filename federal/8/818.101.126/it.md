@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordinanza del DFI del 1° dicembre 2015 sulla dichiarazione di osservazioni relative alle malattie trasmissibili dell'essere umano (ODMT)"
 lang: "it"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20200201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20200201-it-pdf-a.pdf"
+version: "2020-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20200720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20200720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sulla dichiarazione di osservazioni relative alle malattie
 trasmissibili dell’essere umano
-del 1° dicembre 2015 (Stato 1° febbraio 2020)
+del 1° dicembre 2015 (Stato 20 luglio 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 19 dell’ordinanza del 29 aprile 20151 sulle epidemie (OEp),
@@ -492,8 +492,8 @@ all’obbligo di dichiarazione o non vi sono
 soggetti entro 24 ore.
 
 Aggiornato dal n. I dell’O del DFI del 1° mar. 2016 (RU 2016 667), dal n. II dell’O del DFI del 19 ott. 2016 (RU 2016 3841), dal n. I dell’O del DFI del
-10 nov. 2017 (RU 2017 6671), dal n. II cpv. 1 dell’O del DFI del 1° nov. 2019 (RU 2019 3583) e dal n. I dell’O del DFI del 29 gen. 2020, in vigore dal
-1° feb. 2020 (RU 2020 359).
+10 nov. 2017 (RU 2017 6671), dal n. II cpv. 1 dell’O del DFI del 1° nov. 2019 (RU 2019 3583), dal n. I dell’O del DFI del 29 gen. 2020 (RU 2020 359) e dal n.
+I dell’O del 16 lug. 2020, in vigore dal 20 lug. 2020 (RU 2020 2923).
 
 818.101.126
 
@@ -1871,48 +1871,43 @@ zione, ev. strumento di
 dichiarazione
 specifico
 
-Informazioni sulla persona
-interessata
-
 32a nuovo
 Coronavirus
-(2019-nCoV)
+(COVID19)
 
-Sospetto clinico* e
-disposizione di una diagnostica di laboratorio
-specifica per l’agente
-patogeno e
-legame epidemiologico**
+Criteri clinici soddisfatti*
+e
+referto positivo delle
+analisi di laboratorio*
+oppure TC compatibile
+con la COVID-19 oppure
+criteri epidemiologici
+soddisfatti*
 
-2 ore,
-telefonicamente
+24 ore**
 
 – diagnosi e manifestazione
-– diagnostica di laboratorio
-disposta
-– esposizione
-– misure
-
 – nome, cognome,
 si
+– diagnostica di laboratorio
 indirizzo e numero
-di telefono;
-eventualmente
-luogo di dimora
-– data di nascita,
+disposta
+di telefono; even– decorso
+tualmente luogo di
+– esposizione
+dimora
+– stato vaccinale, stato immuni- – data di nascita,
+tario
 sesso, nazionalità
-– attività professionale
+– comportamenti a rischio e
+– attività professiofattori di rischio
+nale
+– misure
 
-I campioni vanno inviati
-al centro di riferimento
-indicato dall’UFSP.
-* o, in caso di espressione
-clinica assente o aspecifica oppure di referto
-casuale, al più tardi in
-presenza del referto positivo delle analisi
-di laboratorio.
-** criteri definiti a seconda
+* criteri definiti a seconda
 dell’epidemia.
+** L’UFSP designa gli
+strumenti di dichiarazione.
 
 33 Peste
 
@@ -1951,30 +1946,6 @@ casuale, al più tardi in
 presenza del referto positivo delle analisi di
 laboratorio.
 
-22
-
-Dichiarazione Commenti
-anche
-all’UFSP
-
-818.101.126
-
-Dichiarazione di osservazioni relative alle malattie trasmissibili dell’essere umano. O del DFI
-
-Osservazione
-
-Criteri di dichiarazione
-
-Termine
-Informazioni sull’osservazione soggetta
-di dichiaraall’obbligo di dichiarazione
-zione, ev. strumento di
-dichiarazione
-specifico
-
-Informazioni sulla persona
-interessata
-
 34 Malattia
 invasiva da
 pneumococchi
@@ -2000,6 +1971,33 @@ sesso, nazionalità
 normalmente sterile (p.
 es. sangue, liquor, liquido sinoviale; non da
 urina).
+
+22
+
+Informazioni sulla persona
+interessata
+
+Dichiarazione Commenti
+anche
+all’UFSP
+
+818.101.126
+
+Dichiarazione di osservazioni relative alle malattie trasmissibili dell’essere umano. O del DFI
+
+Osservazione
+
+Criteri di dichiarazione
+
+Termine
+Informazioni sull’osservazione soggetta
+di dichiaraall’obbligo di dichiarazione
+zione, ev. strumento di
+dichiarazione
+specifico
+
+Informazioni sulla persona
+interessata
 
 35 Vaiolo
 
@@ -2704,8 +2702,8 @@ non devono essere dichiarati
 entro 24 ore.
 
 Aggiornato dal n. I dell’O del DFI del 1° mar. 2016 (RU 2016 667), dal n. II dell’O del DFI del 19 ott. 2016 (RU 2016 3841), dai n. I delle O del DFI del
-10 nov. 2017 (RU 2017 6671), del 15 nov. 2018 (RU 2018 5073), dal n. II cpv. 1 dell’O del DFI del 1° nov. 2019 (RU 2019 3583) e dal n. I dell’O del DFI del
-29 gen. 2020, in vigore dal 1° feb. 2020 (RU 2020 359).
+10 nov. 2017 (RU 2017 6671), del 15 nov. 2018 (RU 2018 5073), dal n. II cpv. 1 dell’O del DFI del 1° nov. 2019 (RU 2019 3583), dai n. I delle O del DFI del
+29 gen. 2020 (RU 2020 359) e del 16 lug. 2020, in vigore dal 20 lug. 2020 (RU 2020 2923).
 
 818.101.126
 
@@ -3837,7 +3835,7 @@ dichiarazione delle analisi di laboratorio
 Referto positivo
 
 31a nuovo Coronavirus
-(2019-nCoV)
+(SARS-CoV-2)
 
 42
 
@@ -3869,17 +3867,15 @@ mora
 metodo
 – data di nascita, sesso
 
-Referto positivo
+Referto positivo*
 
-2 ore,
-telefonicamente
+2 ore**
 
 – risultato con
-– nome, cognome e indirizzo;
+– nome, cognome, indirizzo e
 interpretazione
-eventualmente luogo
-– esame: materiale,
-di dimora
+numero di telefono; even– esame: materiale,
+tualmente luogo di dimora
 metodo
 – data di nascita, sesso
 
@@ -3901,15 +3897,13 @@ dall’UFSP.
 
 Referto negativo*
 
-2 ore,
-telefonicamente
+24 ore**
 
 – risultato con
-– nome, cognome e indirizzo;
+– nome, cognome, indirizzo e
 interpretazione
-eventualmente luogo
-– esame: materiale,
-di dimora
+numero di telefono; even– esame: materiale,
+tualmente luogo di dimora
 metodo
 – data di nascita, sesso
 
@@ -3923,7 +3917,18 @@ Commenti
 
 * criteri definiti a
 seconda
-dell’epidemia
+dell’epidemia.
+** L’UFSP
+designa gli
+strumenti di
+dichiarazione.
+* criteri definiti a
+seconda
+dell’epidemia.
+** L’UFSP
+designa gli
+strumenti di
+dichiarazione.
 
 818.101.126
 
