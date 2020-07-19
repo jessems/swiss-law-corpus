@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "en"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200706/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200706-en-pdf-a.pdf"
+version: "2020-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200720/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200720-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 3)
-of 19 June 2020 (Status as of 6 July 2020)
+of 19 June 2020 (Status as of 20 July 2020)
 
 The Swiss Federal Council,
 on the basis of Article 185 paragraph 3 of the Federal Constitution1,
@@ -66,18 +66,19 @@ Disease Control
 a sufficient supply of essential medical products, the following measures in particular must be taken:
 a.
 
-measures to restrict the entry of persons from high-risk countries and areas
+measures to restrict the entry of persons from high-risk countries and regions
 and the import and export of goods;
 
 b.
 
 measures to guarantee the provision of essential medical goods.
 
-2 High-risk countries or areas are in particular countries or areas in which the author-
+2 High-risk countries or regions are in particular countries or regions in which the
 
-ities have taken exceptional measures to prevent and combat the COVID-19epidemic. A list of high-risk countries and areas is published in Annex 1. The Federal Department of Justice and Police (FDJP) shall compile and regularly update the
-list in consultation with the Federal Department of Home Affairs (FDHA) and the
-Federal Department of Foreign Affairs (FDFA).
+authorities have taken exceptional measures to prevent and combat the COVID-19epidemic. A list of high-risk countries and regions is published in Annex 1. The
+Federal Department of Justice and Police (FDJP) shall compile and regularly update
+the list in consultation with the Federal Department of Home Affairs (FDHA) and
+the Federal Department of Foreign Affairs (FDFA).
 
 Section 2
 Restrictions on Border Crossings and the Admission of Foreign
@@ -88,7 +89,7 @@ Border crossings and controls
 
 1 Foreign nationals who wish to enter Switzerland from a high-risk country or from a
 
-high-risk area and who do not fall within the scope of the Agreement of 21 June
+high-risk region and who do not fall within the scope of the Agreement of 21 June
 19993 between the European Community and its Member States, of the one part, and
 the Swiss Confederation, of the other part, on the Free Movement of Persons
 (AFMP) or the Convention of 4 January 19604 establishing the European Free Trade
@@ -137,13 +138,12 @@ Provisions on cross-border passenger and goods transport
 
 ronment, Transport, Energy and Communications (DETEC), the FDF and the FDFA
 shall decide on restrictions on air passenger services from high-risk countries or
-areas.
+regions.
 
 2 It may in particular suspend passenger transport for certain flights, close individual
 
 airfields with international borders to passenger transport from high-risk countries or
-areas or simply prohibit passenger transport to Switzerland from high-risk countries
-or areas.
+regions or simply prohibit passenger transport to Switzerland from high-risk countries or regions.
 3 Restrictions on cross-border passenger transport are set out in Annex 2.
 
 Art. 108
@@ -151,7 +151,7 @@ Art. 108
 Granting of visas
 
 Foreign nationals who wish to enter Switzerland from a high-risk country or from a
-high-risk area and who do not fall within the scope of the AFMP9 or the EFTA
+high-risk region and who do not fall within the scope of the AFMP9 or the EFTA
 Convention10 shall not be granted a Schengen visa for periods of stay of up to three
 months that do not require a permit and do not involve gainful employment. Exempted from the foregoing are applications from persons under Article 4 paragraph
 2.
@@ -751,20 +751,109 @@ Commencement and term
 
 Disease Control
 
-Annex 1
+Annex 125
 (Art. 3 para. 2, Art. 10)
 
-List of high-risk countries and areas
-All states outside the Schengen area (civil aviation)
+List of high-risk countries and regions
+All states outside the Schengen area, with the exception of:
+
+25
 
 12
+
+–
+
+Algeria
+
+–
+
+Andorra
+
+–
+
+Australia
+
+–
+
+Bulgaria
+
+–
+
+Canada
+
+–
+
+Croatia
+
+–
+
+Cyprus
+
+–
+
+Georgia
+
+–
+
+Holy See
+
+–
+
+Ireland
+
+–
+
+Japan
+
+–
+
+Morocco
+
+–
+
+Monaco
+
+–
+
+New Zealand
+
+–
+
+Romania
+
+–
+
+Rwanda
+
+–
+
+San Marino
+
+–
+
+South Korea
+
+–
+
+Thailand
+
+–
+
+Tunisia
+
+–
+
+Uruguay
+
+Amended by No I of the O of the FDGP of 16 July 2020, in force since 20 July 2020
+(AS 2020 2927).
 
 COVID-19 Ordinance 3
 
 818.101.24
-Annex 225
+Annex 226
 
-25
+26
 
 Rendered obsolete by the repeal of Art. 8 (see Art. 6 No 1 of the Covid-19 Ordinance on
 International Passenger Transport Measures of 2 July 2020; AS 2020 2737).

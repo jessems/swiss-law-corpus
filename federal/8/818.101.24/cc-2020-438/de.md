@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200706-de-pdf-a.pdf"
+version: "2020-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 6. Juli 2020)
+vom 19. Juni 2020 (Stand am 20. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -713,11 +713,100 @@ Inkrafttreten und Geltungsdauer
 Covid-19-Verordnung 3
 
 818.101.24
-Anhang 1
-(Art. 3 Abs. 2, Art. 10)
+Anhang 125
+(Art. 3 Abs. 2)
 
 Liste der Risikoländer und -regionen
-Alle Staaten ausserhalb des Schengen-Raums (Luftverkehr)
+Alle Staaten ausserhalb des Schengen-Raums, mit Ausnahme von:
+
+25
+
+–
+
+Algerien
+
+–
+
+Andorra
+
+–
+
+Australien
+
+–
+
+Bulgarien
+
+–
+
+Georgien
+
+–
+
+Heiliger Stuhl
+
+–
+
+Irland
+
+–
+
+Japan
+
+–
+
+Kanada
+
+–
+
+Korea (Süd-)
+
+–
+
+Kroatien
+
+–
+
+Marokko
+
+–
+
+Monaco
+
+–
+
+Neuseeland
+
+–
+
+Ruanda
+
+–
+
+Rumänien
+
+–
+
+San Marino
+
+–
+
+Thailand
+
+–
+
+Tunesien
+
+–
+
+Uruguay
+
+–
+
+Zypern
+
+Fassung gemäss Ziff. I der V des EJPD vom 16. Juli 2020, in Kraft seit 20. Juli 2020
+(AS 2020 2927).
 
 13
 
@@ -725,9 +814,9 @@ Alle Staaten ausserhalb des Schengen-Raums (Luftverkehr)
 
 Krankheitsbekämpfung
 
-Anhang 225
+Anhang 226
 
-25
+26
 
 14
 
