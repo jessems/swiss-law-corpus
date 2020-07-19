@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Verordnung des EDI vom 1. Dezember 2015 über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen (VMüK)"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20200201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20200201-de-pdf-a.pdf"
+version: "2020-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20200720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-892-20200720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über die Meldung von Beobachtungen übertragbarer
 Krankheiten des Menschen
-vom 1. Dezember 2015 (Stand am 1. Februar 2020)
+vom 1. Dezember 2015 (Stand am 20. Juli 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 19 der Epidemienverordnung vom 29. April 20151 (EpV),
@@ -498,8 +498,8 @@ oder nicht innert
 24 Stunden meldepflichtig sind.
 
 Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841), Ziff. I der V des EDI vom
-10. Nov. 2017 (AS 2017 6671), Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2019 (AS 2019 3583) und Ziff. I der V des EDI vom 29. Jan. 2020, in Kraft seit
-1. Febr. 2020 (AS 2020 359).
+10. Nov. 2017 (AS 2017 6671), Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2019 (AS 2019 3583), Ziff. I der V des EDI vom 29. Jan. 2020 (AS 2020 359) und
+vom 16. Juli 2020, in Kraft seit 20. Juli 2020 (AS 2020 2923).
 
 818.101.126
 
@@ -1948,53 +1948,9 @@ Beobachtung
 
 Meldekriterien
 
-Meldefrist,
-spezifisches
-Meldemittel
-
-32a Neuartiges Coronavirus
-(2019-nCoV)
-
-Klinischer Verdacht* und
-Veranlassung einer
-erregerspezifischen
-Labordiagnostik und
-Epidemiologischer
-Zusammenhang**
-
-2 Stunden, – Diagnose und Manifestation
-telefonisch – veranlasste Labordiagnostik
-– Exposition
-– Massnahmen
-
-33 Pest
-
-Klinischer Verdacht und
-2 Stunden,
-Rücksprache mit Fachärztin telefonisch
-oder Facharzt für Infektiologie und
-Veranlassung einer erregerspezifischen Labordiagnostik*
-
-–
-–
-–
-–
-
-34 PneumokokkenErkrankung,
-invasive
-
-Positiver laboranalytischer
-Befund*
-
-–
-–
-–
-–
-–
-
-23
-
-1 Woche
+32a Neuartiges
+Coronavirus
+(Covid19)
 
 Angaben zur meldepflichtigen Beobachtung
 
@@ -2008,26 +1964,53 @@ BAG
 
 Bemerkungen
 
+Erfüllte klinische Kriterien* 24 Stunden**
+und
+positiver laboranalytischer
+Befund* oder CT-Scan
+vereinbar mit Covid-19
+oder erfüllte epidemiologische Kriterien*
+
+–
+–
+–
+–
+–
+–
+
+Diagnose und Manifestation
+veranlasste Labordiagnostik
+Verlauf
+Exposition
+Impfstatus, Immunstatus
+Risikoverhalten und Risikofaktoren
+– Massnahmen
+
 – Vorname, Name,
 Adresse und Telefonnummer; gegebenenfalls Aufenthaltsort
 – Geburtsdatum,
-Geschlecht,
-Staatsangehörigkeit
+Geschlecht, Staatsangehörigkeit
 – berufliche Tätigkeit
 
 Ja
 
-Proben sind an das vom
-BAG bezeichnete Referenzzentrum zu senden.
-* oder bei fehlender,
-unspezifischer Klinik
-bzw. einem Zufallsbefund: spätestens bei
-Vorliegen des positiven
-laboranalytischen
-Befundes.
-** Kriterien werden
-in Abhängigkeit der
-Epidemie definiert.
+* Kriterien werden in
+Abhängigkeit der Epidemie definiert.
+** Das BAG bezeichnet die
+Meldemittel.
+
+33 Pest
+
+Klinischer Verdacht und
+2 Stunden,
+Rücksprache mit Fachärztin telefonisch
+oder Facharzt für Infektiologie und
+Veranlassung einer erregerspezifischen Labordiagnostik*
+
+–
+–
+–
+–
 
 Diagnose und Manifestation
 veranlasste Labordiagnostik
@@ -2049,6 +2032,18 @@ unspezifischer Klinik
 bzw. einem Zufallsbefund spätestens bei Vorliegen des positiven laboranalytischen
 Befundes.
 
+34 PneumokokkenErkrankung,
+invasive
+
+Positiver laboranalytischer
+Befund*
+
+–
+–
+–
+–
+–
+
 Diagnose und Manifestation
 veranlasste Labordiagnostik
 Verlauf
@@ -2065,6 +2060,14 @@ Nein
 * nur von normalerweise
 sterilem Material wie
 Blut, Liquor, Gelenkflüssigkeit; kein Urin.
+
+23
+
+Meldefrist,
+spezifisches
+Meldemittel
+
+1 Woche
 
 818.101.126
 
@@ -2819,8 +2822,8 @@ laboranalytischer Befund
 Bemerkungen
 
 Bereinigt gemäss Ziff. I der V des EDI vom 1. März 2016 (AS 2016 667), Ziff. II der V des EDI vom 19. Okt. 2016 (AS 2016 3841), Ziff. I der V des EDI vom
-10. Nov. 2017 (AS 2017 6671), vom 15. Nov. 2018 (AS 2018 5073), Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2020 (AS 2019 3583) und Ziff. I der V des EDI
-vom 29. Jan. 2020, in Kraft seit 1. Febr. 2020 (AS 2020 359).
+10. Nov. 2017 (AS 2017 6671), vom 15. Nov. 2018 (AS 2018 5073), Ziff. II Abs. 1 der V des EDI vom 1. Nov. 2020 (AS 2019 3583), Ziff. I der V des EDI
+vom 29. Jan. 2020 (AS 2020 359) und vom 16. Juli 2020, in Kraft seit 20. Juli 2020 (AS 2020 2923).
 
 818.101.126
 
@@ -3852,9 +3855,7 @@ Beobachtung
 
 31 MERS-Coronavirus
 
-31a Neuartiges
-Coronavirus
-(2019-nCoV)
+31a Neuartiges Coronavirus (Sars-CoV-2)
 
 41
 
@@ -3865,9 +3866,6 @@ Meldefrist
 Angaben zum laboranalytischen Befund
 
 Angaben zur betroffenen Person
-
-Weiterleitung von
-Proben
 
 Negativer Befundbei
 PCR-Analyse
@@ -3918,53 +3916,42 @@ Proben sind an das
 vom BAG bezeichnete Referenzzentrum
 weiterzuleiten.
 
-Positiver Befund
+Positiver Befund*
 
-2 Stunden, – Resultat mit
-telefonisch
+2 Stunden**
+
+– Vorname, Name, Adresse
+und Telefonnummer; gegebenenfalls Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+Proben sind an das
+vom BAG bezeichnete Referenzzentrum
+weiterzuleiten.
+
+– Resultat mit
 Interpretation
 – Untersuchung:
 Material, Methode
 
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-Proben sind
-an das vom BAG
-bezeichnete Referenzzentrum
-weiterzuleiten.
-
-Negativer Befund*
-
-2 Stunden, – Resultat mit
-telefonisch
-Interpretation
-– Untersuchung:
-Material, Methode
-
-– Vorname, Name und
-Adresse; gegebenenfalls
-Aufenthaltsort
-– Geburtsdatum, Geschlecht
-
-Proben sind
-an das vom BAG
-bezeichnete Referenzzentrum
-weiterzuleiten.
+Weiterleitung von
+Proben
 
 Bemerkungen
 
 * Kriterien
 werden in Abhängigkeit der
 Epidemie definiert.
+** Das BAG
+bezeichnet die
+Meldemittel.
 
 818.101.126
 
 Krankheitsbekämpfung
 
 Beobachtung
+
+Meldekriterien
 
 Meldefrist
 
@@ -3976,6 +3963,23 @@ Weiterleitung von
 Proben
 
 Bemerkungen
+
+Negativer Befund*
+
+24 Stunden**
+
+– Resultat mit
+Interpretation
+– Untersuchung:
+Material, Methode
+
+– Vorname, Name, Adresse
+und Telefonnummer; gegebenenfalls Aufenthaltsort
+– Geburtsdatum, Geschlecht
+
+Proben sind an das
+vom BAG bezeichnete Referenzzentrum
+weiterzuleiten.
 
 32 Mycobacterium
 Positiver Befund*
@@ -4000,6 +4004,12 @@ sind Proben an das
 vom BAG bezeichnete Referenzzentrum
 weiterzuleiten.
 
+* Kriterien
+werden in Abhängigkeit der
+Epidemie definiert.
+** Das BAG
+bezeichnet die
+Meldemittel.
 * Mikroskopie
 oder molekularbiologischer
 Direktnachweis
@@ -4017,7 +4027,25 @@ Resistenzprüfung
 ebenfalls zu
 melden.
 
+42
+
+818.101.126
+
+Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
+
+Beobachtung
+
+Meldekriterien
+
+Meldefrist
+
+Angaben zum laboranalytischen Befund
+
+Angaben zur betroffenen Person
+
 33 Neisseria gonorrhoeae
+
+Positiver Befund
 
 1 Woche
 
@@ -4029,27 +4057,6 @@ Material, Methode
 – Initialen des Vor- und
 Nachnamens, Wohnort
 – Geburtsdatum, Geschlecht
-
-42
-
-Meldekriterien
-
-Positiver Befund
-
-818.101.126
-
-Meldung von Beobachtungen übertragbarer Krankheiten des Menschen. V des EDI
-
-Beobachtung
-
-Meldefrist
-
-Angaben zum laboranalytischen Befund
-
-Angaben zur betroffenen Person
-
-Weiterleitung von
-Proben
 
 34 Neisseria meningitidis Positiver Befund*
 
@@ -4066,15 +4073,6 @@ Material, Methode
 Adresse; gegebenenfalls
 Aufenthaltsort
 – Geburtsdatum, Geschlecht
-
-Isolate oder Proben * Nur von normamit PCR-positivem
-lerweise steriBefund sind an
-lem Material
-das vom BAG
-wie Blut, Libezeichnete Refequor, Gelenkrenzzentrum
-flüssigkeit;
-weiterzuleiten.
-kein Urin.
 
 35 Plasmodium spp.
 
@@ -4120,11 +4118,21 @@ Aufenthaltsort
 
 43
 
-Meldekriterien
-
 Positiver Befund
 
+Weiterleitung von
+Proben
+
 Bemerkungen
+
+Isolate oder Proben * Nur von normamit PCR-positivem
+lerweise steriBefund sind an
+lem Material
+das vom BAG
+wie Blut, Libezeichnete Refequor, Gelenkrenzzentrum
+flüssigkeit;
+weiterzuleiten.
+kein Urin.
 
 * Proben sind
 ausschliesslich
