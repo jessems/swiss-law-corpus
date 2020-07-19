@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200706-it-pdf-a.pdf"
+version: "2020-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 6 luglio 2020)
+del 19 giugno 2020 (Stato 20 luglio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -728,20 +728,109 @@ RS 832.10
 
 Lotta contro le malattie
 
-Allegato 1
-(art. 3 cpv. 2, art. 10)
+Allegato 125
+(art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
-Tutti gli Stati al di fuori dello spazio Schengen (traffico aereo)
+Tutti gli Stati al di fuori dello spazio Schengen, tranne
+
+25
 
 12
+
+–
+
+Algeria
+
+–
+
+Andorra
+
+–
+
+Australia
+
+–
+
+Bulgaria
+
+–
+
+Canada
+
+–
+
+Cipro
+
+–
+
+Corea (Sud)
+
+–
+
+Croazia
+
+–
+
+Georgia
+
+–
+
+Giappone
+
+–
+
+Irlanda
+
+–
+
+Marocco
+
+–
+
+Monaco
+
+–
+
+Nuova Zelanda
+
+–
+
+Romania
+
+–
+
+Ruanda
+
+–
+
+San Marino
+
+–
+
+Santa Sede
+
+–
+
+Thailandia
+
+–
+
+Tunisia
+
+–
+
+Uruguay
+
+Nuovo testo giusta il n. I dell’O del DFGP del 16 lug. 2020, in vigore dal 20 lug. 2020
+(RU 2020 2927).
 
 Ordinanza 3 COVID-19
 
 818.101.24
-Allegato 225
+Allegato 226
 
-25
+26
 
 Privo di oggetto a seguito dell’abrogazione dell’art. 8 (art. 6 n. 1 dell’O del 2 giu. 2020
 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico
