@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2020-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200716-it-pdf-a.pdf"
+version: "2020-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200723/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200723-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 16 luglio 2020)
+del 18 dicembre 2017 (Stato 23 luglio 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -127,13 +127,13 @@ Introdotto dal n. I dell’O dell’USAV del 13 giu. 2018, in vigore dal 15 giu.
 (RU 2018 2327).
 Nuovo testo giusta il n. I dell’O dell’USAV del 17 ott. 2018, in vigore dal
 19 ott. 2018 (RU 2018 3455).
-Nuovo testo giusta il n. I dell’O dell’USAV del 14 lug. 2020, in vigore dal 16 lug. 2020
-(RU 2020 2917).
+Nuovo testo giusta il n. I dell’O dell’USAV del 21 lug. 2020, in vigore dal 23 lug. 2020
+(RU 2020 3351).
 Decisione di esecuzione 2014/709/UE della Commissione, del 9 ottobre 2014, recante
 misure di protezione contro la peste suina africana in taluni Stati membri e che abroga
 la decisione di esecuzione 2014/178/UE della Commissione, GU L 295 dell’11.10.2014,
-pag. 63; modificata da ultimo dalla decisione di esecuzione (UE) 2020/1005, GU L 221
-del 10.7.2020, pag. 137.
+pag. 63; modificata da ultimo dalla decisione di esecuzione (UE) 2020/1053, GU L 230I
+del 17.7.2020, pag. 1.
 Direttiva 2002/60/CE del Consiglio, del 27 giugno 2002, recante disposizioni specifiche
 per la lotta contro la peste suina africana e recante modifica della direttiva 92/119/CEE
 per quanto riguarda la malattia di Teschen e la peste suina africana, GU L 192 del
@@ -229,6 +229,7 @@ Produzione agricola
 Allegato24
 (art. 3–6)
 
+Stati membri e zone interessati
 1
 
 Zone disciplinate secondo la decisione di esecuzione 2014/709/UE
@@ -244,8 +245,8 @@ Decisione di esecuzione Decisione di esecuzione 2014/709/UE della Commissione,
 del 9 ottobre 2014, recante misure di protezione contro la peste
 suina africana in taluni Stati membri e che abroga la decisione
 di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63;
-modificata da ultimo dalla decisione di esecuzione (UE) 2020/1005,
-GU L 221 del 10.7.2020, pag. 137.
+modificata da ultimo dalla decisione di esecuzione (UE) 2020/1053,
+GU L 230I del 17.7.2020, pag. 1.
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati
 membri interessati sono suddivise in base al rischio di introduzione della peste suina
@@ -271,20 +272,20 @@ Grecia
 Lettonia
 Lituania
 Polonia
-Slovacchia
 24
 
 4
 
 Nuovo testo giusta il n. II dell’O dell’USAV del 23 apr. 2020 (RU 2020 1345).
-Aggiornato dal n. II dell’ O dell’USAV del 14 lug. 2020, in vigore dal 16 lug. 2020
-(RU 2020 2917).
+Aggiornato dal n. II dell’O dell’USAV del 21 lug. 2020, in vigore dal 23 lug. 2020
+(RU 2020 3351).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
 
 916.443.107
 
+Slovacchia
 Ungheria
 
 Stati membri con zone figuranti nella parte II
@@ -304,41 +305,41 @@ Stati membri con zone figuranti nella parte III
 Nei seguenti Stati membri dell’UE vi sono zone di cui all’allegato parte III della
 decisione di esecuzione 2014/709/UE:
 Bulgaria
+Lettonia
 Lituania
 Polonia
 Romania
+Slovacchia
 
 Stati membri con zone figuranti nella parte IV
 Nel seguente Stato membro dell’UE vi sono zone di cui all’allegato parte IV della
 decisione di esecuzione 2014/709/UE:
 Italia
 
+5
+
+916.443.107
+
 2
+
+Produzione agricola
 
 Zone infette
 
 Non vi sono Stati membri dell’UE con zone infette secondo la direttiva
 2002/60/CE25 ubicate al di fuori delle zone di cui al numero 1.
 
-25
-
-Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
-
-5
-
-916.443.107
-
 3
-
-Produzione agricola
 
 Zone di protezione e zone di sorveglianza
 
 Non vi sono Stati membri dell’UE con zone di protezione e zone di sorveglianza
 secondo la direttiva 2002/60/CE26 ubicate al di fuori delle zone di cui al numero 1.
 
+25
 26
 
 6
 
+Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
 Cfr. nota a piè di pagina relativa all’art. 2 lett. b.
