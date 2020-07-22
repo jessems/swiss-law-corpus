@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200706-fr-pdf-a.pdf"
+version: "2020-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200723/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200723-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures destinées à lutter contre le coronavirus
 de voyageurs
 (Ordonnance COVID-19 mesures dans le domaine
 du transport international de voyageurs)
-du 2 juillet 2020 (Etat le 6 juillet 2020)
+du 2 juillet 2020 (Etat le 23 juillet 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 3, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -26,7 +26,7 @@ Art. 1
 
 Objet et but
 
-La présente ordonnance ordonne des mesures dans le dom aine du transport international de voyageurs afin d’empêcher la propagation transfrontière du coronavirus
+La présente ordonnance ordonne des mesures dans le domaine du transport international de voyageurs afin d’empêcher la propagation transfrontière du coronavirus
 SARS-CoV-2.
 Art. 2
 
@@ -163,7 +163,7 @@ Les mod. peuvent être consultées au RO 2020 2737.
 
 Lutte contre les maladies
 
-Annexe
+Annexe4
 (art. 3, al. 2)
 
 Liste des États et zones présentant un risque élevé d’infection
@@ -173,28 +173,59 @@ Argentine
 Arménie
 Azerbaïdjan
 Bahreïn
-Bélarus
 Bolivie
+Bosnie et Hérzegovine
 Brésil
-Cap-Vert
+Cabo Verde
 Chili
 Colombie
-République dominicaine
-États-Unis
+Costa Rica
+El Salvador
+Émirats arabes unis
+Équateur
+Eswatini (Swaziland)
+États-Unis (y compris Porto Rico et les Îles Vierges des États-Unis)
+Guatemala
 Honduras
-Iraq
+Îles Turques-et-Caïques
+Irak
 Israël
+Kazakhstan
+Kirghizistan
 Kosovo
 Koweït
+Luxembourg
+4
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 21 juil. 2020, en vigueur depuis le 23 juil.
+2020 (RO 2020 3347).
+
+O COVID-19 mesures dans le domaine
+du transport international de voyageurs
+
+818.101.27
+
 Macédoine du Nord
+Maldives
+Mexique
 Moldova
+Monténégro
 Oman
 Panama
 Pérou
 Qatar
+République dominicaine
 Russie
 Serbie
-Suède
-Îles Turques-et-Caïques
+Suriname
+Territoire palestinien occupé
 
-4
+5
+
+818.101.27
+
+6
+
+Lutte contre les maladies
