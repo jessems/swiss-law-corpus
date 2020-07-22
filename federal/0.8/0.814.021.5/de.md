@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2020-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200212-de-pdf-a.pdf"
+version: "2020-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200723-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Angenommen in Kigali am 15. Oktober 2016 an der 28. Tagung der Vertragsparteien
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 12. Februar 2020)
+(Stand am 23. Juli 2020)
 
 Übersetzung
 Art. 1
@@ -365,7 +365,7 @@ C2F3Cl3
 C2F4Cl2
 C2F5Cl
 
-…
+...
 
 (FCKW-11)
 (FCKW-12)
@@ -773,7 +773,7 @@ entsprechenden Berichtspflichten nach Artikel 7 vorläufig anwenden wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 12. Februar 20205
+Geltungsbereich am 23. Juli 20205
 Vertragsstaaten
 
 Ratifikation
@@ -786,6 +786,7 @@ Argentinien
 Armenien
 Äthiopien
 Australien
+Bangladesch
 Barbados
 Belgien
 Benin
@@ -801,6 +802,7 @@ Deutschland
 Ecuador
 Estland
 Europäische Union*
+Fidschi
 Finnland
 Frankreich
 Gabun
@@ -808,6 +810,7 @@ Ghana
 Grenada
 Griechenland
 Guinea-Bissau
+Heiliger Stuhl*
 Honduras
 Irland
 Japan
@@ -817,9 +820,6 @@ Kiribati
 Komoren
 Korea (Nord-)
 Kroatien
-Kuba
-Laos
-Lesotho
 
 18. Januar
 2019
@@ -832,6 +832,8 @@ Lesotho
 2019
 27. Oktober
 2017
+8. Juni
+2020
 19. April
 2018
 4. Juni
@@ -855,6 +857,8 @@ Lesotho
 2018
 27. September 2018
 27. September 2018
+16. Juni
+2020
 14. November 2017
 29. März
 2018
@@ -868,6 +872,8 @@ Lesotho
 2018
 22. Oktober
 2018
+17. Juni
+2020 B
 28. Januar
 2019
 12. März
@@ -881,11 +887,6 @@ Lesotho
 16. November 2017
 21. September 2017
 6. Dezember 2018
-20. Juni
-2019
-16. November 2017
-7. Oktober
-2019
 
 18. April
 2019
@@ -899,6 +900,7 @@ Lesotho
 2019
 1. Januar
 2019
+6. September 2020
 1. Januar
 2019
 1. Januar
@@ -927,6 +929,7 @@ Lesotho
 2019
 1. Januar
 2019
+14. September 2020
 1. Januar
 2019
 1. Januar
@@ -941,6 +944,7 @@ Lesotho
 2019
 1. Januar
 2019
+15. September 2020
 28. April
 2019
 1. Januar
@@ -959,19 +963,14 @@ Lesotho
 2019
 1. Januar
 2019
-18. September 2019
-1. Januar
-2019
-5. Januar
-2020
 
 5
 
 12
 
-AS 2018 5421, 2019 601 2255 2663, 2020 251 563.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+AS 2018 5421, 2019 601 2255 2663, 2020 251 563 3491.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.814.021.5
 
@@ -984,8 +983,12 @@ Ratifikation
 
 Inkrafttreten
 
+Kuba
+Laos
+Lesotho
 Lettland
 Libanon
+Liberia
 Litauen
 Luxemburg
 Malawi
@@ -1003,6 +1006,7 @@ Niederlande
 Niger
 Nigeria
 Niue
+Nordmazedonien
 Norwegen
 Österreich
 Palau
@@ -1012,27 +1016,29 @@ Peru
 Polen
 Portugal
 Ruanda
+Rumänien
 Samoa
 São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
 Seychellen
+Sierra Leone
 Slowakei
 Slowenien
 Sri Lanka
 Südafrika
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tuvalu
-Uganda
 
+20. Juni
+2019
+16. November 2017
+7. Oktober
+2019
 17. August
 2018
 5. Februar
+2020
+12. Juli
 2020
 24. Juli
 2018
@@ -1063,6 +1069,8 @@ Uganda
 20. Dezember 2018
 24. April
 2018
+12. März
+2020
 6. September 2017
 27. September 2018
 29. August
@@ -1077,6 +1085,8 @@ Uganda
 2018
 23. Mai
 2017
+1. Juli
+2020
 23. März
 2018
 4. Oktober
@@ -1087,25 +1097,24 @@ Uganda
 2018
 20. August
 2019
+15. Juni
+2020
 16. November 2017
 7. Dezember 2018
 28. September 2018
 1. August
 2019
-8. März
-2018
-17. September 2018
-17. November 2017
-26. März
-2019
-27. September 2018
-21. September 2017
-21. Juni
-2018
 
+18. September 2019
+1. Januar
+2019
+5. Januar
+2020
 1. Januar
 2019
 5. Mai
+2020
+10. Oktober
 2020
 1. Januar
 2019
@@ -1140,6 +1149,8 @@ Uganda
 2019
 1. Januar
 2019
+10. Juni
+2020
 1. Januar
 2019
 1. Januar
@@ -1157,6 +1168,7 @@ Uganda
 2019
 1. Januar
 2019
+29. September 2020
 1. Januar
 2019
 2. Januar
@@ -1168,6 +1180,7 @@ Uganda
 1. Januar
 2019
 18. November 2019
+13. September 2020
 1. Januar
 2019
 1. Januar
@@ -1176,6 +1189,54 @@ Uganda
 2019
 30. Oktober
 2019
+13
+
+0.814.021.5
+
+Schutz des ökologischen Gleichgewichts
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tuvalu
+Uganda
+Ungarn
+Uruguay
+Vanuatu
+Vereinigtes Königreich
+Gibraltar
+Vietnam
+Zypern
+
+8. März
+2018
+17. September 2018
+17. November 2017
+26. März
+2019
+27. September 2018
+21. September 2017
+21. Juni
+2018
+14. September 2018
+12. September 2018
+20. April
+2018
+14. November 2017
+18. Oktober
+2019
+27. September 2019
+22. Juli
+2019
+
 1. Januar
 2019
 1. Januar
@@ -1190,37 +1251,6 @@ Uganda
 2019
 1. Januar
 2019
-13
-
-0.814.021.5
-
-Schutz des ökologischen Gleichgewichts
-
-Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
-
-Ungarn
-Uruguay
-Vanuatu
-Vereinigtes Königreich
-Gibraltar
-Vietnam
-Zypern
-
-14. September 2018
-12. September 2018
-20. April
-2018
-14. November 2017
-18. Oktober
-2019
-27. September 2019
-22. Juli
-2019
-
 1. Januar
 2019
 1. Januar

@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2020-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200212-it-pdf-a.pdf"
+version: "2020-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200723/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200723-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Adottato dalla 28a riunione delle Parti a Kigali il 15 ottobre 2016
 Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
 Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 12 febbraio 2020)
+(Stato 23 luglio 2020)
 
 Traduzione
 Art. 1
@@ -807,7 +807,7 @@ attesa dell’entrata in vigore dell’emendamento.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 12 dicembre 20195
+Campo d’applicazione il 23 luglio 20205
 Stati partecipanti
 
 Albania
@@ -816,6 +816,7 @@ Argentina
 Armenia
 Australia
 Austria
+Bangladesh
 Barbados
 Belgio
 Benin
@@ -838,6 +839,7 @@ Danimarca a
 Ecuador
 Estonia
 Etiopia
+Figi
 Finlandia
 Francia
 Gabon
@@ -849,8 +851,6 @@ Grecia
 Grenada
 Guinea-Bissau
 Honduras
-Irlanda
-Isole Marshall
 5
 
 12
@@ -863,6 +863,7 @@ Ratifica
 2 maggio
 27 ottobre
 27 settembre
+8 giugno
 19 aprile
 4 giugno
 19 marzo
@@ -885,6 +886,7 @@ Ratifica
 22 gennaio
 27 settembre
 5 luglio
+16 giugno
 14 novembre
 29 marzo
 28 febbraio
@@ -896,8 +898,6 @@ Ratifica
 29 maggio
 22 ottobre
 28 gennaio
-12 marzo
-15 maggio
 
 Entrata in vigore
 
@@ -907,6 +907,7 @@ Entrata in vigore
 2019
 2017
 2018
+2020
 2018
 2018
 2018
@@ -929,6 +930,7 @@ Entrata in vigore
 2018
 2018
 2019
+2020
 2017
 2018
 2018
@@ -940,8 +942,6 @@ Entrata in vigore
 2018
 2018
 2019
-2018
-2017
 
 18 aprile
 23 aprile
@@ -949,6 +949,7 @@ Entrata in vigore
 31 luglio
 1° gennaio
 1° gennaio
+6 settembre
 1° gennaio
 1° gennaio
 1° gennaio
@@ -971,6 +972,7 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 3 ottobre
+14 settembre
 1° gennaio
 1° gennaio
 1° gennaio
@@ -982,10 +984,8 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 28 aprile
-1° gennaio
-1° gennaio
 
-RU 2018 5421, 2019 601 2255 2663 e 2020 251 563.
+RU 2018 5421, 2019 601 2255 2663, 2020 251 563 3491.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -995,12 +995,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2019
 2019
 2019
-2019
-2019
-2019
-2019
-2019
-2019
+2020
 2019
 2019
 2019
@@ -1026,6 +1021,11 @@ DFAE (www.dfae.admin.ch/trattati).
 2020
 2019
 2019
+2019
+2019
+2019
+2019
+2020
 2019
 2019
 2019
@@ -1036,13 +1036,17 @@ Emendamento al Prot. di Montreal
 
 Stati partecipanti
 
+Irlanda
+Isole Marshall
 Kiribati
 Laos
 Lesotho
 Lettonia
 Libano
+Liberia
 Lituania
 Lussemburgo
+Macedonia del Nord
 Malawi
 Maldive
 Mali
@@ -1066,21 +1070,17 @@ Polonia
 Portogallo
 Regno Unito
 Gibilterra
+Romania
 Ruanda
 Samoa
+Santa Sede*
 São Tomé e Príncipe
 Seicelle
 Senegal
+Sierra Leone
 Slovacchia
 Slovenia
 Sri Lanka
-Sudafrica
-Svezia
-Svizzera
-Togo
-Tonga
-Trinidad e Tobago
-Tuvalu
 
 0.814.021.5
 
@@ -1088,6 +1088,10 @@ Ratifica
 
 Entrata in vigore
 
+12 marzo
+2018
+15 maggio
+2017
 26 ottobre
 2018
 16 novembre 2017
@@ -1097,9 +1101,13 @@ Entrata in vigore
 2018
 5 febbraio
 2020
+12 luglio
+2020
 24 luglio
 2018
 16 novembre 2017
+12 marzo
+2020
 21 novembre 2017
 13 novembre 2017
 31 marzo
@@ -1138,36 +1146,37 @@ Entrata in vigore
 14 novembre 2017
 18 ottobre
 2019
+1° luglio
+2020
 23 maggio
 2017
 23 marzo
 2018
+17 giugno
+2020 A
 4 ottobre
 2019
 20 agosto
 2019
 31 agosto
 2018
+15 giugno
+2020
 16 novembre 2017
 7 dicembre 2018
 28 settembre 2018
-1° agosto
-2019
-17 novembre 2017
-7 novembre 2018
-8 marzo
-2018
-17 settembre 2018
-17 novembre 2017
-21 settembre 2017
 
+1° gennaio
+1° gennaio
 1° gennaio
 1° gennaio
 5 gennaio
 1° gennaio
 5 maggio
+10 ottobre
 1° gennaio
 1° gennaio
+10 giugno
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1191,40 +1200,26 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 18 ottobre
+29 settembre
 1° gennaio
 1° gennaio
+15 settembre
 2 gennaio
 18 novembre
 1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-30 ottobre
-1° gennaio
-1° gennaio
-1° gennaio
+13 settembre
 1° gennaio
 1° gennaio
 1° gennaio
 
 2019
 2019
-2020
-2019
-2020
-2019
-2019
-2019
-2019
-2019
-2019
-2019
 2019
 2019
 2020
 2019
-2019
-2019
+2020
+2020
 2019
 2019
 2020
@@ -1234,6 +1229,8 @@ Entrata in vigore
 2019
 2019
 2019
+2019
+2020
 2019
 2019
 2019
@@ -1249,6 +1246,14 @@ Entrata in vigore
 2019
 2019
 2019
+2020
+2019
+2019
+2020
+2020
+2019
+2019
+2020
 2019
 2019
 2019
@@ -1258,6 +1263,13 @@ Entrata in vigore
 
 Stati partecipanti
 
+Sudafrica
+Svezia
+Svizzera
+Togo
+Tonga
+Trinidad e Tobago
+Tuvalu
 Uganda
 Ungheria
 Unione europea*
@@ -1269,6 +1281,13 @@ Protezione dell’equilibrio ecologico
 
 Ratifica
 
+1° agosto
+17 novembre
+7 novembre
+8 marzo
+17 settembre
+17 novembre
+21 settembre
 21 giugno
 14 settembre
 27 settembre
@@ -1278,6 +1297,13 @@ Ratifica
 
 Entrata in vigore
 
+2019
+2017
+2018
+2018
+2018
+2017
+2017
 2018
 2018
 2018
@@ -1285,6 +1311,13 @@ Entrata in vigore
 2018
 2019
 
+30 ottobre
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
+1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1292,6 +1325,13 @@ Entrata in vigore
 1° gennaio
 26 dicembre
 
+2019
+2019
+2019
+2019
+2019
+2019
+2019
 2019
 2019
 2019
