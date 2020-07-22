@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200706-it-pdf-a.pdf"
+version: "2020-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200723/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200723-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 2020 (Stato 6 luglio 2020)
+del 2 luglio 2020 (Stato 23 luglio 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -162,7 +162,7 @@ Le mod. possono essere consultate alla RU 2020 2737.
 
 Lotta contro le malattie
 
-Allegato
+Allegato4
 (art. 3 cpv. 2)
 
 Elenco degli Stati e delle regioni con rischio elevato di contagio
@@ -171,20 +171,44 @@ Argentina
 Armenia
 Azerbaigian
 Bahrein
-Bielorussia
 Bolivia
+Bosnia e Erzegovina
 Brasile
 Capo Verde
 Cile
 Colombia
+Costa Rica
+Ecuador
+El Salvador
+Emirati arabi uniti
+Eswatini (Swasiland)
+Guatemala
 Honduras
 Iraq
 Isole Turks e Caicos
 Israele
+Kazakstan
+Kirghizistan
 Kosovo
 Kuwait
+Lussemburgo
 Macedonia del Nord
-Moldavia
+Maldive
+4
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFI del 21 lug. 2020, in vigore dal 23 lug. 2020
+(RU 2020 3347).
+
+Ordinanza COVID-19 provvedimenti nel settore del traffico
+internazionale viaggiatori
+
+818.101.27
+
+Messico
+Moldova
+Montenegro
 Oman
 Panama
 Perù
@@ -192,8 +216,15 @@ Qatar
 Repubblica Dominicana
 Russia
 Serbia
-Stati Uniti
+Stati Uniti (incluso Puerto Rico e Isole Vergini americane)
 Sudafrica
-Svezia
+Suriname
+Territorio palestinese occupato
 
-4
+5
+
+818.101.27
+
+6
+
+Lotta contro le malattie
