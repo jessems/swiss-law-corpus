@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200706/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200706-en-pdf-a.pdf"
+version: "2020-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200723/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200723-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 6 July 2020)
+of 2 July 2020 (Status as of 23 July 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -167,7 +167,7 @@ The amendments may be consulted under AS 2020 2737.
 
 Disease Control
 
-Annex
+Annex4
 (Art. 3 para. 2)
 
 List of the states and areas with an increased risk of infection
@@ -175,30 +175,61 @@ Argentina
 Armenia
 Azerbaijan
 Bahrain
-Belarus
 Bolivia
+Bosnia and Herzegovina
 Brazil
+Cape Verde
 Chile
+Colombia
+Costa Rica
 Dominican Republic
+Ecuador
+El Salvador
+Eswatini (Swaziland)
+Guatemala
 Honduras
 Iraq
 Israel
-Cape Verde
-Qatar
-Colombia
+Kazakhstan
 Kosovo
 Kuwait
+Kyrgyzstan
+Luxembourg
+Maldives
+Mexico
 Moldova
+Montenegro
+4
+
+4
+
+Amended by No I of the FDHA O of 21 July 2020, in force since 23 July 2020
+(AS 2020 3347).
+
+COVID-19 Ordinance on International Passenger Transport Measures
+
+818.101.27
+
 North Macedonia
+Occupied Palestinian Territory
 Oman
 Panama
 Peru
+Qatar
 Russia
 Saudi Arabia
-Sweden
 Serbia
 South Africa
+Suriname
 Turks and Caicos Islands
+United Arab Emirates
 United States of America
+(including Puerto Rico and the United States Virgin Islands)
 
-4
+5
+
+818.101.27
+
+6
+
+Disease Control

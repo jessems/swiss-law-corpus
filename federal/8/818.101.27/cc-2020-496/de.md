@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200706-de-pdf-a.pdf"
+version: "2020-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200723-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen
 Personenverkehrs)
-vom 2. Juli 2020 (Stand am 6. Juli 2020)
+vom 2. Juli 2020 (Stand am 23. Juli 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 3 des Epidemiengesetzes vom 28. September 20121
@@ -171,7 +171,7 @@ Die Änderungen können unter AS 2020 2737 konsultiert werden.
 
 Krankheitsbekämpfung
 
-Anhang
+Anhang4
 (Art. 3 Abs. 2)
 
 Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
@@ -179,30 +179,63 @@ Argentinien
 Armenien
 Aserbaidschan
 Bahrain
-Belarus
+Besetztes Palästinensisches Gebiet
 Bolivien
+Bosnien und Herzegowina
 Brasilien
 Chile
+Costa Rica
 Dominikanische Republik
+Ecuador
+El Salvador
+Eswatini (Swasiland)
+Guatemala
 Honduras
 Irak
 Israel
-Kap Verde
 Katar
+Kap Verde
+Kasachstan
+Kirgisistan
 Kolumbien
 Kosovo
 Kuwait
+Luxemburg
+
+4
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 21. Juli 2020, in Kraft seit 23. Juli 2020
+(AS 2020 3347).
+
+Covid-19-Verordnung
+Massnahmen im Bereich des internationalen Personenverkehrs
+
+818.101.27
+
+Malediven
+Mexiko
 Moldau
+Montenegro
 Nordmazedonien
 Oman
 Panama
 Peru
 Russland
 Saudi-Arabien
-Schweden
 Serbien
 Südafrika
+Suriname
 Turks- und Caicos-Inseln
-Vereinigte Staaten
+Vereinigte Arabische Emirate
+Vereinigte Staaten von Amerika
+(inklusive Puerto Rico und Amerikanische Jungferninseln)
 
-4
+5
+
+818.101.27
+
+6
+
+Krankheitsbekämpfung
