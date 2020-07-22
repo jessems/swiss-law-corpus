@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2020-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200212-fr-pdf-a.pdf"
+version: "2020-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200723/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200723-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Adopté à la 28ème Réunion des Parties à Kigali le 15 octobre 2016
 Instrument de ratification déposé par la Suisse le 7 novembre 2018
 Entré en vigueur pour la Suisse le 1er janvier 2019
 
-(Etat le 12 février 2020)
+(Etat le 23 juillet 2020)
 
 Texte original
 Art. 1
@@ -807,7 +807,7 @@ réglementation énoncée à l’art. 2J et qu’elle s’acquittera de l’obli
 
 Protection de l’équilibre écologique
 
-Champ d’application le 12 février 20205
+Champ d’application le 23 juillet 20205
 États parties
 
 Ratification
@@ -820,6 +820,7 @@ Argentine
 Arménie
 Australie
 Autriche
+Bangladesh
 Barbade
 Belgique
 Bénin
@@ -839,6 +840,7 @@ Danemark a
 Équateur
 Estonie
 Éthiopie
+Fidji
 Finlande
 France
 Gabon
@@ -850,8 +852,6 @@ Hongrie
 Honduras
 Îles Cook
 Îles Marshall
-Irlande
-Japon
 
 1er août
 18 janvier
@@ -861,6 +861,7 @@ Japon
 2 mai
 27 octobre
 27 septembre
+8 juin
 19 avril
 4 juin
 19 mars
@@ -880,6 +881,7 @@ Japon
 22 janvier
 27 septembre
 5 juillet
+16 juin
 14 novembre
 29 mars
 28 février
@@ -891,8 +893,6 @@ Japon
 28 janvier
 22 août
 15 mai
-12 mars
-18 décembre
 
 5
 
@@ -908,6 +908,7 @@ Entrée en vigueur
 2019
 2017
 2018
+2020
 2018
 2018
 2018
@@ -927,6 +928,7 @@ Entrée en vigueur
 2018
 2018
 2019
+2020
 2017
 2018
 2018
@@ -938,8 +940,6 @@ Entrée en vigueur
 2019
 2019
 2017
-2018
-2018
 
 30 octobre
 18 avril
@@ -949,6 +949,7 @@ Entrée en vigueur
 31 juillet
 1er janvier
 1er janvier
+6 septembre
 1er janvier
 1er janvier
 1er janvier
@@ -968,6 +969,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 3 octobre
+14 septembre
 1er janvier
 1er janvier
 1er janvier
@@ -979,10 +981,12 @@ Entrée en vigueur
 28 avril
 20 novembre
 1er janvier
-1er janvier
-1er janvier
 
 2019
+2019
+2019
+2019
+2020
 2019
 2019
 2019
@@ -1006,11 +1010,7 @@ Entrée en vigueur
 2019
 2019
 2019
-2019
-2019
-2019
-2019
-2019
+2020
 2019
 2019
 2019
@@ -1023,7 +1023,7 @@ Entrée en vigueur
 2019
 2019
 
-RO 2018 5421, 2019 601 2255 2663, 2020 251 563.
+RO 2018 5421, 2019 601 2255 2663, 2020 251 563 3491.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1036,14 +1036,18 @@ Am. au Prot. de Montréal
 
 Ratification
 
+Irlande
+Japon
 Jordanie
 Kiribati
 Laos
 Lesotho
 Lettonie
 Liban
+Libéria
 Lituanie
 Luxembourg
+Macédoine du Nord
 Malawi
 Maldives
 Mali
@@ -1067,29 +1071,29 @@ Pérou
 Pologne
 Portugal
 République tchèque
+Roumanie
 Royaume-Uni
 Gibraltar
 Rwanda
 Samoa
+Saint-Siège*
 Sao Tomé-et-Principe
 Sénégal
 Seychelles
-Slovaquie
-Slovénie
-Sri Lanka
-Suisse
-Suède
-Tchad
-Togo
+Sierra Leone
 
+12 mars
+18 décembre
 16 octobre
 26 octobre
 16 novembre
 7 octobre
 17 août
 5 février
+12 juillet
 24 juillet
 16 novembre
+12 mars
 21 novembre
 13 novembre
 31 mars
@@ -1113,31 +1117,31 @@ Togo
 7 janvier
 17 juillet
 27 septembre
+1er juillet
 14 novembre
 18 octobre
 23 mai
 23 mars
+17 juin
 4 octobre
 31 août
 20 août
-16 novembre
-7 décembre
-28 septembre
-7 novembre
-17 novembre
-26 mars
-8 mars
+15 juin
 
 Entrée en vigueur
 
+2018
+2018
 2019
 2018
 2017
 2019
 2018
 2020
+2020
 2018
 2017
+2020
 2017
 2017
 2017
@@ -1161,29 +1165,29 @@ Entrée en vigueur
 2019
 2018
 2018
+2020
 2017
 2019
 2017
 2018
+2020 A
 2019
 2018
 2019
-2017
-2018
-2018
-2018
-2017
-2019
-2018
+2020
 
+1er janvier
+1er janvier
 14 janvier
 1er janvier
 1er janvier
 5 janvier
 1er janvier
 5 mai
+10 octobre
 1er janvier
 1er janvier
+10 juin
 1er janvier
 1er janvier
 1er janvier
@@ -1207,51 +1211,37 @@ Entrée en vigueur
 7 avril
 1er janvier
 1er janvier
+29 septembre
 1er janvier
 18 octobre
 1er janvier
 1er janvier
+15 septembre
 2 janvier
 1er janvier
 18 novembre
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-24 juin
-1er janvier
+13 septembre
 
+2019
+2019
+2020
+2019
+2019
+2020
+2019
+2020
 2020
 2019
 2019
 2020
 2019
-2020
 2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2020
 2019
 2019
 2019
 2019
 2019
 2020
-2019
-2019
-2019
-2019
-2019
-2019
-2019
-2019
 2019
 2019
 2019
@@ -1267,6 +1257,16 @@ Entrée en vigueur
 2019
 2019
 2019
+2020
+2019
+2019
+2019
+2019
+2020
+2020
+2019
+2019
+2020
 13
 
 0.814.021.5
@@ -1277,6 +1277,13 @@ Protection de l’équilibre écologique
 
 Ratification
 
+Slovaquie
+Slovénie
+Sri Lanka
+Suisse
+Suède
+Tchad
+Togo
 Tonga
 Trinité-et-Tobago
 Tuvalu
@@ -1285,6 +1292,13 @@ Uruguay
 Vanuatu
 Vietnam
 
+16 novembre
+7 décembre
+28 septembre
+7 novembre
+17 novembre
+26 mars
+8 mars
 17 septembre
 17 novembre
 21 septembre
@@ -1295,6 +1309,13 @@ Vietnam
 
 Entrée en vigueur
 
+2017
+2018
+2018
+2018
+2017
+2019
+2018
 2018
 2017
 2017
@@ -1308,9 +1329,23 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+24 juin
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+1er janvier
 1er janvier
 26 décembre
 
+2019
+2019
+2019
+2019
+2019
+2019
+2019
 2019
 2019
 2019
