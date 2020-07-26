@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/62228/de"
+version: "2020-07-27"
+source: "https://www.lexfind.ch/tolv/189602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 25a
 Verordnung
 zum Registergesetz
 (Registerverordnung)
-vom 27. November 2009 (Stand 1. Januar 2020)
+vom 27. November 2009 (Stand 27. Juli 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
@@ -209,6 +209,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -229,6 +230,7 @@ Beschlussdatum
 21.11.2017
 11.12.2018
 10.12.2019
+21.07.2020
 11.11.2014
 11.12.2018
 10.12.2019
@@ -249,6 +251,7 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+27.07.2020
 01.01.2015
 01.01.2019
 01.01.2020
@@ -262,6 +265,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -289,6 +293,7 @@ G 2017-049
 G 2017-106
 G 2018-101
 G 2019-074
+G 2020-067
 G 2014 374
 G 2018-101
 G 2019-074
@@ -320,6 +325,7 @@ Beschlussdatum
 10.12.2019
 10.12.2019
 10.12.2019
+21.07.2020
 
 Inkrafttreten
 01.01.2010
@@ -340,6 +346,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+27.07.2020
 
 Element
 Erlass
@@ -360,6 +367,7 @@ Anhang 3
 Anhang 1
 Anhang 2
 Anhang 3
+Anhang 1
 
 Änderung
 Erstfassung
@@ -379,6 +387,7 @@ Inhalt geändert
 geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -400,9 +409,10 @@ G 2019-074
 G 2019-074
 G 2019-074
 G 2019-074
+G 2020-067
 
 Anhang 1
-(Stand 01.01.2020)
+(Stand 27.07.2020)
 
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
@@ -1288,9 +1298,9 @@ M5
 
 X
 
-–
+X
 
-–
+X
 
 B, E
 
