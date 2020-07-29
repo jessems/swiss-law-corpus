@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "149.81"
 title: "Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft betreffend MESSE BASEL"
 lang: "de"
-version: "2000-12-19"
-source: "https://www.lexfind.ch/tolv/12152/de"
+version: "2020-07-30"
+source: "https://www.lexfind.ch/tolv/189485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3062"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Vereinbarung zwischen dem Kanton Basel-Stadt und dem
 Kanton Basel-Landschaft betreffend MESSE BASEL
-Vom 19. Dezember 2000 (Stand 19. Dezember 2000)
+Vom 19. Dezember 2000 (Stand 30. Juli 2020)
 
 ln der Erwägung,
 - dass die Kantone Basel-Stadt und Basel-Landschaft am 18. November/9. Dezember 1997 eine Vereinbarung u.a. über einen lnvestitionsbeitrag abgeschlossen haben,
@@ -58,10 +58,7 @@ der Kanton Basel-Landschaft aufgrund der neuen Statuten der XY Holding AG
 direkt einen/eine Vertreterln in den Verwaltungsrat der XY Holding AG delegieren kann. Damit reduziert sich das als wohl erworbenes Recht des Kantons
 Basel-Stadt ausgestaltete Entsendungsrecht von 4 auf 3 Mitglieder des Verwaltungsrates der XY Holding AG, wobei inskünftig der Verwaltungsrat maximal 11 Mitglieder umfassen soll.
 2
-Damit den besonderen lnteressen der Kantone Basel-Stadt und Basel-Landschaft im Verwaltungsrat der XY Holding AG auch in der neuen Struktur ge bührend Rechnung getragen werden kann, verpflichten sich die Kantone Basel-Stadt und Basel-Landschaft, alles zu unternehmen, dass im Verwaltungsrat
-der XY Holding AG die 3 Vertreterlnnen des Kantons Basel-Stadt und der eine
-bzw. die eine Vertreterln des Kantons Basel-Landschaft eine gleichgerichtete
-Meinung vertreten und entsprechend auch gleichermassen ihr Stímmrecht ausüben.
+…*
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -85,11 +82,9 @@ Börsenpreis der letzten 30 Börsentage vor Abgabe der schriftlichen Andienungse
 die Annahmeerklärung schriftlich abzugeben, widrigenfalls der veräusserungswillige Kanton seine Aktien frei veräussern kann. Das gleiche gilt
 auch mit Bezug auf die beabsichtigte Nichtausübung von zustehenden
 Bezugsrechten bei künftigen Kapitalerhöhungen der XY Holding AG, wobei diesfalls die Frist zur Abgabe der Ausübungserklärung auf 5 Tage reduziert ist.
+*
 b.
-Die Kantone Basel-Stadt und Basel-Landschaft werden alles unternehmen, um an den Generalversammlungen der XY Holding AG eine einheitliche Stimmabgabe sicherzustellen. Zu diesem Zweck werden sie sich
-frühzeitig bei sich allenfalls abzeichnenden Differenzen miteinander in
-Verbindung setzen mit dem Ziel, eine einheitliche Stimmabgabe zu erreichen, wobei diesbezüglich insbesondere den besonderen lnteressen des
-Kantons Basel-Stadt Beachtung zu schenken ist.
+…
 Ziff. 4
 1
 Die Kantone Basel-Stadt und Basel-Landschaft halten im Grundsatz fest,
@@ -101,6 +96,13 @@ Ziff. 5
 1
 Mit lnkrafttreten der vorliegenden Vereinbarung (vgl. Ziff. 7 hiernach) wird die
 Vereinbarung vom 18. November/9. Dezember 1997 einvernehmlich aufgehoben.
+Ziff. 6
+1
+Streitigkeiten aus dieser Vereinbarung sollen möglichst unter Ausschluss des
+Rechtsweges beigelegt werden. lst eine Verständigung nicht möglich, so entscheidet ein aus 3 Personen bestehendes Schiedsgericht endgültig. Jede Partei bezeichnet von Fall zu Fall 1 Richter bzw. 1 Richterin, die zusammen ihren
+Vorsitzenden bzw. ihre Vorsitzende bestimmen. Können sie sich hierüber nicht
+einigen, so wird der Vorsitzende bzw. die Vorsitzende vom Präsidenten des
+Schweizerischen Bundesgerichtes bestimmt
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -110,13 +112,6 @@ GS 33.1501
 
 149.81
 
-Ziff. 6
-1
-Streitigkeiten aus dieser Vereinbarung sollen möglichst unter Ausschluss des
-Rechtsweges beigelegt werden. lst eine Verständigung nicht möglich, so entscheidet ein aus 3 Personen bestehendes Schiedsgericht endgültig. Jede Partei bezeichnet von Fall zu Fall 1 Richter bzw. 1 Richterin, die zusammen ihren
-Vorsitzenden bzw. ihre Vorsitzende bestimmen. Können sie sich hierüber nicht
-einigen, so wird der Vorsitzende bzw. die Vorsitzende vom Präsidenten des
-Schweizerischen Bundesgerichtes bestimmt
 Ziff. 7
 1
 Diese Vereinbarung tritt nach erfolgter Genehmigung durch den Regierungsrat des Kantons Basel-Stadt und durch den Regierungsrat des Kantons BaselLandschaft in Kraft und ist auf unbestimmte Zeit abgeschlossen. Sie kann von
@@ -158,6 +153,26 @@ Erstfassung
 
 GS 33.1501
 
+30.07.2020
+
+30.07.2020
+
+Ziff. 2 Abs. 2
+
+aufgehoben
+
+GS 2020.063
+
+30.07.2020
+
+30.07.2020
+
+Ziff. 3 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2020.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1501
@@ -186,6 +201,26 @@ Erlass
 Erstfassung
 
 GS 33.1501
+
+Ziff. 2 Abs. 2
+
+30.07.2020
+
+30.07.2020
+
+aufgehoben
+
+GS 2020.063
+
+Ziff. 3 Abs. 1, lit. b.
+
+30.07.2020
+
+30.07.2020
+
+aufgehoben
+
+GS 2020.063
 
 * Änderungstabellen am Schluss des Erlasses
 
