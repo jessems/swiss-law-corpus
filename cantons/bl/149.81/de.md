@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "149.81"
 title: "Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft betreffend MESSE BASEL"
 lang: "de"
-version: "2000-12-19"
-source: "https://bl.clex.ch/api/de/texts_of_law/149.81/versions/2324/show_as_json"
+version: "2020-07-30"
+source: "https://bl.clex.ch/api/de/texts_of_law/149.81/versions/2710/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3062"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft betreffend MESSE BASEL
 
-Vom 19.12.2000 (Stand 19.12.2000)
+Vom 19.12.2000 (Stand 30.07.2020)
 
 ln der Erwägung,
 
@@ -34,14 +34,14 @@ wird hiermit unter Vorbehalt des Zustandekommens des Zusammenschlusses gemäss d
 
 <sup>1</sup> Die Kantone Basel-Stadt und Basel-Landschaft vereinbaren, dass inskünftig der Kanton Basel-Landschaft aufgrund der neuen Statuten der XY Holding AG direkt einen/eine Vertreterln in den Verwaltungsrat der XY Holding AG delegieren kann. Damit reduziert sich das als wohl erworbenes Recht des Kantons Basel-Stadt ausgestaltete Entsendungsrecht von 4 auf 3 Mitglieder des Verwaltungsrates der XY Holding AG, wobei inskünftig der Verwaltungsrat maximal 11 Mitglieder umfassen soll.
 
-<sup>2</sup> Damit den besonderen lnteressen der Kantone Basel-Stadt und Basel-Landschaft im Verwaltungsrat der XY Holding AG auch in der neuen Struktur gebührend Rechnung getragen werden kann, verpflichten sich die Kantone Basel-Stadt und Basel-Landschaft, alles zu unternehmen, dass im Verwaltungsrat der XY Holding AG die 3 Vertreterlnnen des Kantons Basel-Stadt und der eine bzw. die eine Vertreterln des Kantons Basel-Landschaft eine gleichgerichtete Meinung vertreten und entsprechend auch gleichermassen ihr Stímmrecht ausüben.
+<sup>2</sup> … \*
 
 ###### Ziff. 3
 
 <sup>1</sup> Ferner vereinbaren die Kantone Basel-Stadt und Basel-Landschaft mit Bezug auf ihre gemeinsame Aktienbeteiligung an der (künftigen) XY Holding AG was folgt:
 
 - a. Die Aktienbeteiligung der beiden Kantone an der XY Holding AG soll in der Zukunft direkt und indirekt mindestens gleich hoch wie heute bleiben. Sollte ein Kanton dennoch wünschen, seine Beteiligung an der XY Holding AG ganz oder teilweise zu veräussern, so verpflichtet er sich, die zur Veräusserung anstehenden Aktien vorab dem anderen Kanton zur Uebernahme anzudienen, und zwar zum durchschnittlichen Handels- bzw. Börsenpreis der letzten 30 Börsentage vor Abgabe der schriftlichen Andienungserklärung. Der andere Kanton hat eine Frist von 30 Tagen, um die Annahmeerklärung schriftlich abzugeben, widrigenfalls der veräusserungswillige Kanton seine Aktien frei veräussern kann. Das gleiche gilt auch mit Bezug auf die beabsichtigte Nichtausübung von zustehenden Bezugsrechten bei künftigen Kapitalerhöhungen der XY Holding AG, wobei diesfalls die Frist zur Abgabe der Ausübungserklärung auf 5 Tage reduziert ist.
-- b. Die Kantone Basel-Stadt und Basel-Landschaft werden alles unternehmen, um an den Generalversammlungen der XY Holding AG eine einheitliche Stimmabgabe sicherzustellen. Zu diesem Zweck werden sie sich frühzeitig bei sich allenfalls abzeichnenden Differenzen miteinander in Verbindung setzen mit dem Ziel, eine einheitliche Stimmabgabe zu erreichen, wobei diesbezüglich insbesondere den besonderen lnteressen des Kantons Basel-Stadt Beachtung zu schenken ist.
+- b. \* …
 
 ###### Ziff. 4
 
@@ -66,9 +66,13 @@ GS 33.1501
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 19.12.2000 | 19.12.2000 | Erlass | Erstfassung | GS 33.1501 |
+| 30.07.2020 | 30.07.2020 | Ziff. 2 Abs. 2 | aufgehoben | GS 2020.063 |
+| 30.07.2020 | 30.07.2020 | Ziff. 3 Abs. 1, Bst. b. | aufgehoben | GS 2020.063 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 19.12.2000 | 19.12.2000 | Erstfassung | GS 33.1501 |
+| Ziff. 2 Abs. 2 | 30.07.2020 | 30.07.2020 | aufgehoben | GS 2020.063 |
+| Ziff. 3 Abs. 1, Bst. b. | 30.07.2020 | 30.07.2020 | aufgehoben | GS 2020.063 |
