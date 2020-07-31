@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/37121/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über den Vollzug des Einführungsgesetzes
 zum Bundesgesetz über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung *
 (Ergänzungsleistungsverordnung, ELV)
-Vom 27. November 2007 (Stand 1. Januar 2020)
+Vom 27. November 2007 (Stand 1. August 2020)
 
 Der Regierungsrat,
 gestützt auf die Artikel 2, 4, 6 und 7 des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung1), *
@@ -451,18 +451,52 @@ Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um m
 x 1.10 Franken) werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge (9.60 Franken pro Stufe) diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG; 23.04 Franken).
 c.
 
+Art. A1-1a *
+
+Stationäre Betreuung im Hospiz
+
+Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des
+Alters- und Pflegeheims Salem sind:
+a.
+Pension
+130 Franken;
+b.
+Betreuung, nicht kassenpflichtige Leistungen (N-KLV)
+60 Franken;
+c.
+KLV (Pflege)
+1.
+Stufe 1
+1.40 Franken;
+2.
+Stufe 2
+13.80 Franken;
+3.
+ab Stufe 3
+23.04 Franken.
+2
+Beiträge an die berechtigten Pflegekosten (Ø Pflegeminuten pro Stufe x
+1.10 Franken) werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge (9.60 Franken pro Stufe) diese nicht decken und höchstens bis zur
+Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a
+Abs. 5 KVG; 23.04 Franken).
+1
+
 Art. A1-2 * Betreuung von Kindern und Jugendlichen
 Die maximalen täglichen EL-Beiträge sind:
 a.
 bei Pflegefamilien
-60 Franken;
 b.
 bei Fachpflegefamilien
-80 Franken;
 c.
 bei SOS- und Kontaktpflegeplätzen
+1
+
+60 Franken;
+80 Franken;
 80 Franken.
-2
+9
+
+VIII D/13/2
 Die persönlichen Auslagen pro Monat betragen bei Aufenthalt in Pflegeund Fachpflegefamilien:
 a.
 bis zum 12. Altersjahr
@@ -482,11 +516,8 @@ max. 454 Franken.
 Die Wochenpflege wird pro Tag vergütet. Bei regelmässigem Aufenthalt an
 fünf Tagen pro Woche erfolgt die Vergütung für 20 Tage. Bei Dauerpflege
 werden pauschal 30 Tage vergütet.
-1
+2
 
-9
-
-VIII D/13/2
 A2. Anhang 2: Liste der Hilfsmittel, Pflegehilfs- und
 Behandlungsgeräte (Art. 20 Abs. 1)
 Art. A2-1 Abschnitt I: Hilfsmittel
@@ -512,6 +543,13 @@ Abspielen von auf Tonband gesprochener Literatur.
 16 Hilfsmittel für den Kontakt mit der Umwelt
 16.01 Elektrische Schreibmaschinen** sofern ein Versicherter wegen
 Lähmung oder anderer Gebrechen der oberen Gliedmassen weder von Hand schreiben noch eine gewöhnliche Schreibmaschine bedienen kann.
+1
+
+2
+
+10
+
+VIII D/13/2
 16.02 Automatische Schreibgeräte** sofern ein Versicherter wegen
 Lähmung sprech- und schreibunfähig ist und nur mit Hilfe eines
 solchen Gerätes mit der Umwelt in Kontakt treten kann.
@@ -521,13 +559,6 @@ auf Tonband gesprochener Literatur auf einen solchen Behelf
 angewiesen ist.
 16.04 Seitenwendegeräte** sofern ein Versicherter, der die Voraussetzungen für ein Tonbandgerät erfüllt, dieses Gerät anstelle eines
 Tonbandes benötigt.
-1
-
-2
-
-10
-
-VIII D/13/2
 16.05 Steuergeräte zur selbstständigen Bedienung des Telefons** sofern ein schwerstgelähmter Versicherter, der nicht in einem Spital
 oder einer spezialisierten Institution für Chronischkranke untergebracht ist, nur durch diese Vorrichtung mit der Umwelt in Kontakt treten kann.
 Art. A2-2 Abschnitt II: Pflegehilfsgeräte und Behandlungsgeräte
@@ -1294,6 +1325,16 @@ geändert
 
 SBE 2019 30
 
+02.07.2020
+
+01.08.2020
+
+Art. A1-1a
+
+eingefügt
+
+SBE 2020 24
+
 13
 
 VIII D/13/2
@@ -2031,6 +2072,16 @@ Art. A1-1 Abs. 2, 3.
 geändert
 
 SBE 2019 30
+
+Art. A1-1a
+
+02.07.2020
+
+01.08.2020
+
+eingefügt
+
+SBE 2020 24
 
 Art. A1-2
 
