@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2020-05-15"
-source: "https://www.lexfind.ch/tolv/188281/it"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189659/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -214,7 +214,7 @@ compete al Consiglio di Stato, previa consultazione dei Comuni e delle direzioni
 2Per ogni istituto di scuola media il Dipartimento definisce il comprensorio territoriale, sentiti i comuni
 interessati.
 3Gli allievi residenti sono tenuti a frequentare la scuola media secondo i comprensori stabiliti. È
-riservata la frequenza delle scuole medie private.
+riservata la frequenza di sezioni per sportivi/artisti o delle scuole medie private.1
 4Per frequentare una scuola media esterna al proprio comprensorio l’autorità parentale deve
 inoltrare domanda scritta e motivata alla Sezione, la quale può concedere tale frequenza esterna
 solo nel caso in cui ciò non arrechi problemi all’insegnamento nei due istituti interessati e non generi
@@ -267,11 +267,16 @@ svolge gli appropriati controlli e, nei casi di inadempienza dell’obbligo scol
 i disposti di legge.
 3Gli allievi provenienti da scuole medie private parificate possono iscriversi alle scuole pubbliche
 secondo l’esito dell’ultima classe frequentata.
-4Per gli allievi provenienti da scuole medie private non parificate, la classe d’iscrizione è subordinata
-all’esito di alcune prove di accertamento delle competenze organizzate dall’istituto pubblico d’arrivo.
+1
+
 4
 
+Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+
 412.110
+4Per gli allievi provenienti da scuole medie private non parificate, la classe d’iscrizione è subordinata
+
+all’esito di alcune prove di accertamento delle competenze organizzate dall’istituto pubblico d’arrivo.
 Le discipline coinvolte possono essere, oltre all’italiano e alla matematica, il francese nel primo
 biennio, il tedesco nel secondo biennio e l’inglese in IV classe; è ammessa una sola insufficienza. I
 criteri sono definiti dal collegio dei direttori.
@@ -330,26 +335,27 @@ scolastico è riammesso a scuola, salvo nel caso in cui sia disposta la collocaz
 4La Sezione, su proposta della direzione di istituto, può decretare l’esclusione dalla scuola di allievi
 già prosciolti dall’obbligo scolastico, quando il rendimento e il comportamento siano manifestamente
 negativi.
-5Le sanzioni disciplinari sono comunicate per iscritto all’allievo e ai rappresentanti legali. Esse sono
-annotate nel registro della scuola.
 5
 
 412.110
+5Le sanzioni disciplinari sono comunicate per iscritto all’allievo e ai rappresentanti legali. Esse sono
+annotate nel registro della scuola.
 6L’adozione di una sanzione disciplinare può implicare un abbassamento della nota di
 comportamento. Sono riservate le azioni civili per eventuali danni alle cose.
 
 Capitolo terzo
 Trasporto e refezione scolastici
-Trasporto e refezione scolastici1
+Trasporto e refezione scolastici2
 1Hanno diritto al trasporto gratuito gli allievi che risiedono fuori dalle zone stabilite dal
 Art. 24
-Dipartimento per ogni sede scolastica.
+Dipartimento per ogni sede scolastica, salvo gli allievi delle sezioni per sportivi/artisti che non
+risiedono nel comprensorio ordinario della scuola.3
 2Nel limite del possibile i trasporti avvengono tramite i mezzi pubblici; nel caso di trasporti speciali,
 il Dipartimento stipula le relative convenzioni con le imprese di trasporto. In casi eccezionali possono
 entrare in considerazione anche trasporti privati.
 3La partecipazione finanziaria delle famiglie alle quali viene consegnato un titolo di trasporto
 generale che l’allievo userà per recarsi a scuola è di 75 franchi annui; il servizio competente del
-dipartimento provvede all’incasso.2
+dipartimento provvede all’incasso.4
 Refezione scolastica
 1La refezione degli allievi che sono impossibilitati a rincasare a casa a mezzogiorno è
 Art. 25
@@ -359,8 +365,9 @@ b) da altre mense o esercizi pubblici quando il numero degli allievi non giustif
 ristorante scolastico.
 2Il costo dei pasti a carico delle famiglie è di 8 franchi. Per le refezioni fuori sede le famiglie pagano
 il medesimo importo di chi frequenta i ristoranti scolastici; l’eccedenza è a carico dello Stato.
-3La direzione di istituto organizza la sorveglianza per la pausa di mezzogiorno; i docenti fruiscono
-dei riconoscimenti previsti dal regolamento dei dipendenti dello Stato dell’11 luglio 2017.
+3La direzione di istituto organizza la sorveglianza per la pausa di mezzogiorno; i docenti o i
+sorveglianti fruiscono dei riconoscimenti previsti dal regolamento dei dipendenti dello Stato dell’11
+luglio 2017.5
 Coinvolgimento delle direzioni e dei Comuni
 Art. 26
 L’Ufficio della refezione e dei trasporti scolastici coinvolge la direzione di istituto e la
@@ -387,21 +394,23 @@ Progetto educativo
 Art. 28
 sulla base delle finalità e dei compiti educativi attribuiti alla scuola media dalle norme e dai piani di
 studio.
+Nota marginale modificata dal R 15.5.2019; in vigore dal 17.5.2019 - BU 2019, 150.
+Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+4 Cpv. modificato dal R 15.5.2019; in vigore dal 17.5.2019 - BU 2019, 150.
+5 Cpv. modificato dal R 8.7.2020; in vigore dal 1.8.2020 - BU 2020, 230.
+2
+3
+
+6
+
+412.110
 2Il progetto educativo deve essere approvato dal collegio dei docenti e ratificato dalla Sezione.
+
 Autovalutazione dell’istituto
 1Periodicamente, d’intesa con la Sezione, la direzione di istituto elabora un rapporto di
 Art. 29
 autovalutazione generale dell’istituto in cui figurano l’analisi della situazione e della vita interna, il
 bilancio sulle iniziative intraprese, la valutazione dei risultati, le intenzioni e i progetti per il periodo
-1
-2
-
-6
-
-Nota marginale modificata dal R 15.5.2019; in vigore dal 17.5.2019 - BU 2019, 150.
-Cpv. modificato dal R 15.5.2019; in vigore dal 17.5.2019 - BU 2019, 150.
-
-412.110
 successivo; esso è discusso dal collegio dei docenti e dagli organi di rappresentanza delle
 componenti della scuola.
 2Per le attività di autovalutazione gli istituti possono ricorrere all’assistenza di specialisti.
@@ -438,7 +447,7 @@ l’informazione agli allievi e li aiuta a costituire l’assemblea e a farla fu
 Riunione dei genitori per classe
 1I docenti di classe, d’intesa con la direzione di istituto, convocano i genitori di ogni classe
 Art. 34
-almeno una volta all’anno.3
+almeno una volta all’anno.6
 2Le riunioni hanno lo scopo di stabilire un dialogo tra docenti e genitori sull’insegnamento, sui
 problemi educativi e sulla vita della classe e di concordare le forme di collaborazione; alle riunioni
 possono essere invitati anche gli allievi.
@@ -454,6 +463,12 @@ Composizione delle sezioni
 1Le sezioni di I classe in un istituto sono formate in modo eterogeneo secondo gli effettivi
 Art. 36
 seguenti:
+6
+
+Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
+7
+
+412.110
 N. allievi
 N. sezioni
 fino a 25
@@ -466,12 +481,6 @@ da 73 a 96
 4
 da 97 a 120
 5
-3
-
-Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
-7
-
-412.110
 da 121 a 138
 6
 da 139 a 161
@@ -482,15 +491,25 @@ da 177 a 198
 9
 2Nel passaggio dalla I alla II classe le sezioni non vengono rifuse salvo nei casi di una variazione
 marcata degli effettivi.
+3I parametri per la composizione delle classi possono variare in caso di sezioni per sportivi/artisti o
+inclusive.7
+Sezioni particolari
+Art. 36a8 1Per andare incontro ai bisogni di allievi sportivi o artisti il Dipartimento può istituire
+sezioni particolari (sezioni per sportivi/artisti) presso alcune sedi di scuola media; i criteri di
+ammissione a queste sezioni particolari sono definiti dal Dipartimento e la loro composizione può
+anche comprendere allievi ordinari.
+2Per favorire l’inclusione sociale di allievi con disabilità nelle sezioni ordinarie il Dipartimento può
+istituire sezioni particolari (sezioni inclusive) presso alcune sedi di scuola media.
 Costituzione dei gruppi d’insegnamento
 1Per i corsi di istruzione religiosa cattolica le sezioni vengono di regola accorpate in
 Art. 37
 gruppi d’insegnamento di 25 allievi al massimo quando gli allievi iscritti sono meno dei 4/5 degli
 allievi di una sezione. I corsi di istruzione religiosa evangelica si svolgono per gruppi d’insegnamento
 pluriclasse, è autorizzata la creazione di un secondo gruppo d’insegnamento se vi sono almeno 7
-allievi iscritti in tutte le sezioni o 15 allievi iscritti per ciclo biennale.4
-2L’insegnamento di educazione alle arti plastiche, dei laboratori di italiano e di scienze ha luogo per
-mezze sezioni miste, ritenuto un numero minimo di 15 allievi per gruppo.
+allievi iscritti in tutte le sezioni o 15 allievi iscritti per ciclo biennale.9
+2L’insegnamento di educazione alle arti plastiche, dei laboratori di italiano, matematica, scienze
+naturali e tedesco ha luogo per mezze sezioni miste, ritenuto un numero minimo di 15 allievi per
+gruppo.10
 3L’insegnamento di educazione alimentare ha luogo per mezze sezioni miste, ritenuto un numero
 massimo di 12 allievi per gruppo.
 4Nelle III e IV classi i gruppi d’insegnamento sono costituiti secondo i seguenti parametri:
@@ -520,48 +539,49 @@ Totale ore-lezione
 8
 38
 Orario settimanale
+Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+Art. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+9 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
+10 Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+7
+8
+
+8
+
+412.110
 1Il piano settimanale delle lezioni è stabilito dalla direzione di istituto sulla base di quello
 Art. 38
 cantonale. L’orario settimanale può essere uniforme per tutto l’anno o differenziato; nel secondo
 caso deve essere rispettato l’impegno complessivo annuale previsto dal piano settimanale delle
 lezioni delle diverse discipline.
-2Nella distribuzione delle lezioni e delle discipline nell’arco della settimana in base ai piani di studio,
-la direzione di istituto tiene conto delle esigenze didattiche.
+2Nella distribuzione delle lezioni e delle discipline nell’arco della settimana in base ai piani di studio
+la direzione di istituto tiene conto delle esigenze didattiche; se nell’istituto sono presenti classi per
+sportivi/artisti, la direzione di istituto provvede per esse ad una speciale distribuzione settimanale
+delle lezioni e delle discipline.11
 3Nell’assegnazione delle sezioni e dei gruppi di lavoro ai docenti, la direzione di istituto sente i gruppi
 disciplinari e garantisce nel limite del possibile la continuità didattica.
 4La direzione di istituto elabora entro la fine di settembre un programma annuale di massima delle
 attività di istituto, sentito il collegio dei docenti.
 5Purché siano salvaguardate le prescrizioni del piano settimanale, la direzione di istituto può
-modificare i parametri degli art. 37 e 39 adottando compensazioni senza aggravio finanziario.5
+modificare i parametri degli art. 37 e 39 adottando compensazioni senza aggravio finanziario.12
+
 Sgravi orari
 Art. 39
-Ogni istituto dispone del riconoscimento dei seguenti sgravi orari settimanali:6
+Ogni istituto dispone del riconoscimento dei seguenti sgravi orari settimanali:13
 a) 1 ora-lezione per sezione per la funzione di docente di classe;
 b) 1 ora-lezione fino a 14 sezioni, 2 da 15 a 20 sezioni, 3 oltre 20 sezioni per la gestione di
 laboratori e di infrastrutture didattiche;
-Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
-Cpv. introdotto dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
-6 Frase modificata dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
-4
-5
-
-8
-
-412.110
-c)
-d)
-e)
-
-3 ore-lezione per la gestione delle attrezzature informatiche, per la consulenza interna relativa
+c) 3 ore-lezione per la gestione delle attrezzature informatiche, per la consulenza interna relativa
 al ricorso alle risorse digitali per l’apprendimento e per la conduzione di due corsi di
 alfabetizzazione informatica;
-1/3 ore-lezione per la conduzione di ogni corso di alfabetizzazione informatica eccedente i due
+d) 1/3 ore-lezione per la conduzione di ogni corso di alfabetizzazione informatica eccedente i due
 di cui alla lett. c) e per i docenti di educazione civica, alla cittadinanza e alla democrazia delle
 classi I e II;
-2 ore-lezione per la presenza di sottosedi.
+e) 2 ore-lezione per la presenza di sottosedi.
+f) ¼ ore lezione per la gestione da parte di un docente delle attrezzature e del materiale per
+l’educazione fisica.14
 Capitolo terzo
 Attività didattica e valutazione
-
 Programmazione dell’insegnamento
 1Ogni docente programma il proprio insegnamento ed espone il proprio piano di lavoro
 Art. 40
@@ -587,7 +607,18 @@ dei piani di lavoro, delle produzioni degli allievi e degli strumenti didattici 
 2Direttori, esperti di materia e capigruppo procedono a regolari scambi valutativi e operano in
 comune per favorire il miglioramento dell’efficacia dei docenti, in particolare nei casi in cui si
 riscontrano difficoltà o carenze.
+Cpv. modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+Cpv. introdotto dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
+13 Frase modificata dal R 13.3.2019; in vigore dal 15.3.2019 - BU 2019, 95.
+14 Lett. introdotta dal R 5.2.2020; in vigore dal 1.8.2020 - BU 2020, 30.
+11
+12
+
+9
+
+412.110
 3Nei casi di difficoltà o di inadempienze professionali, direttori, esperti di materia e capigruppo sono tenuti
+
 a intervenire presso gli interessati e a predisporre le opportune misure rimediatrici. Se le difficoltà e le
 inadempienze sono gravi o ripetute, il direttore invia un rapporto alla Sezione che adotta o propone al
 Dipartimento i necessari provvedimenti.
@@ -612,16 +643,11 @@ per il quale si tiene anche conto dei progressi dell’allievo.
 il meglio e la nota 4 la sufficienza; è concesso l’uso dei quarti e dei mezzi punti.
 5L’allievo deve conoscere i motivi della valutazione e ricevere indicazioni utili per migliorare le
 proprie competenze disciplinari e trasversali.
-
-9
-
-412.110
 6La correzione degli elaborati scritti avviene a breve termine dal loro svolgimento, e comunque in
 tempo utile perché gli allievi possano tenerne conto prima delle successive prove di verifica. Il testo
 dell’elaborato scritto resta in consegna all’allievo.
 7Le prove di verifica sono annunciate agli allievi dal docente con sufficiente anticipo e
 adeguatamente programmate d’intesa con i colleghi del consiglio di classe.
-
 Valutazione certificativa
 1Alla fine del primo semestre il consiglio di classe invia alle famiglie un rapporto sulle
 Art. 44
@@ -653,6 +679,10 @@ formative.
 5La Sezione, d’intesa con la Divisione, allestisce la pianificazione quadriennale delle discipline e
 delle classi da includere annualmente nelle prove cantonali, tenendo conto delle prove programmate
 a livello nazionale o internazionale.
+10
+
+412.110
+
 TITOLO V
 Organizzazione degli studi
 Capitolo primo
@@ -676,10 +706,6 @@ territorio ecc.
 alloggio non supera 16 franchi al giorno; per le prestazioni opzionali inserite nel quadro di un’attività
 didattica, culturale o sportiva esterna alla sede può essere chiesta una partecipazione
 supplementare non superiore a 10 franchi al giorno.
-
-10
-
-412.110
 Attività scolastiche a domicilio
 1Le attività scolastiche a domicilio consistono in compiti scritti, studio personale e attività
 Art. 47
@@ -716,6 +742,9 @@ c) il corso di francese di 2 ore sovrapposto all’opzione di orientamento;
 d) il corso di latino di 4 ore, 1 ora sovrapposta a italiano (classe intera), 1 ora sovrapposta a
 educazione fisica e 2 ore fuori orario.
 Iscrizione ai corsi attitudinali e ai corsi opzionali in III classe
+11
+
+412.110
 1L’iscrizione ai corsi attitudinali e ai corsi opzionali ha luogo alla fine della II classe previa
 Art. 50
 informazione dei genitori e degli allievi.
@@ -728,6 +757,7 @@ della seconda media.
 5Una sola deroga può essere concessa dal consiglio di classe su richiesta della famiglia, a
 condizione che la media delle note nelle materie obbligatorie alla fine della seconda classe sia di
 almeno 4,5.
+
 Iscrizione ai corsi attitudinali e opzionali in IV classe
 1L’iscrizione in IV classe ai corsi attitudinali di matematica e di tedesco può aver luogo
 Art. 51
@@ -742,11 +772,7 @@ Cambiamento di curricolo
 Art. 52
 la fine di febbraio, per decisione concorde del consiglio di classe e della famiglia. In caso di
 disaccordo il passaggio non può aver luogo.
-11
-
-412.110
 2Salvo casi eccezionali, la scelta delle opzioni è vincolante per l’intero anno scolastico.
-
 Casi di adattamento del curricolo
 1Con il consenso della famiglia, la direzione di istituto, su proposta del Consiglio di classe
 Art. 53
@@ -779,6 +805,10 @@ l’elenco delle attrezzature e dei materiali didattici in dotazione all’istit
 tenuti a risarcirne i costi.
 Capitolo terzo
 Servizio di sostegno pedagogico e interventi particolari
+
+12
+
+412.110
 Scopo
 1Il servizio di sostegno pedagogico è un’istituzione interna alla scuola media e svolge la
 Art. 56
@@ -804,13 +834,7 @@ d) 2,5 unità a tempo pieno, di cui almeno 2 per il sostegno pedagogico, negli i
 sezioni;
 e) 3 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti da 24 a 26
 sezioni;
-
-12
-
-412.110
-f)
-
-3,5 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti oltre 26
+f) 3,5 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti oltre 26
 sezioni.
 2In casi particolari la distribuzione dei tempi tra il sostegno pedagogico e la differenziazione
 curricolare è decisa di comune accordo tra la direzione di istituto e il capogruppo; in caso di
@@ -846,6 +870,10 @@ collabora con la direzione di istituto per la formazione delle prime classi, cos
 altri servizi interni o esterni all’istituto.
 4L’orario d’insegnamento del docente di sostegno pedagogico è dedicato interamente a interventi
 diretti con allievi; le attività di contatto e di collaborazione all’interno dell’istituto e con istituzioni
+
+13
+
+412.110
 esterne, così come la partecipazione ai lavori del gruppo regionale, sono svolte al di fuori dell’orario
 d’insegnamento.
 5L’onere di lavoro del docente di sostegno pedagogico comprende gli interventi a favore degli allievi
@@ -871,12 +899,7 @@ partecipazione ai lavori del gruppo regionale a tutti i livelli.
 L’educatore regionale
 1L’educatore regionale:
 Art. 62
-13
-
-412.110
-a)
-
-collabora nella realizzazione dei progetti educativi elaborati dal consiglio permanente del
+a) collabora nella realizzazione dei progetti educativi elaborati dal consiglio permanente del
 disadattamento;
 b) attua le misure di ordine socio-educativo per gli allievi con gravi difficoltà d’adattamento
 scolastico e di comportamento nel quadro dei progetti decisi dal consiglio permanente del
@@ -912,6 +935,9 @@ designato un capoprogetto.
 per il personale appositamente assunto il rapporto d’impiego è quello definito dal regolamento sui
 corsi di lingua italiana e le attività d’integrazione del 31 maggio 1994.
 Organizzazione della differenziazione curricolare
+14
+
+412.110
 1Nei casi di cui all’art. 53 cpv. 1 la differenziazione curricolare è organizzata da un
 Art. 65
 docente o da un operatore della differenziazione curricolare nell’ambito di progetti individuali.
@@ -920,6 +946,7 @@ d’insegnamento per un massimo di 12 ore settimanali e contempla attività prat
 regola riservate agli allievi con più di 13 anni.
 3Alla fine dell’anno scolastico gli allievi che beneficiano della differenziazione curricolare ricevono
 una nota.
+
 Capitolo quarto
 Passaggio di classe e licenza
 Passaggio da una classe all’altra
@@ -936,9 +963,6 @@ di studi regolare.
 2La decisione di cui al cpv. 1 può essere presa dal consiglio di classe una sola volta nel corso della
 scuola media, salvo il caso di assenze giustificate prolungate. Votano solo i docenti effettivi
 dell’allievo, se del caso il docente di sostegno pedagogico, il docente o l’operatore della
-14
-
-412.110
 differenziazione curricolare, l’educatore, il docenti di lingua e integrazione che hanno seguito con
 regolarità l’allievo; il docente che insegna più discipline ha diritto ad un solo voto.
 3Nel caso di promozione con una o più insufficienze, i genitori dell’allievo possono presentare una
@@ -947,7 +971,7 @@ richiesta scritta e motivata di ripetizione della classe alla direzione di istit
 un corso attitudinale può ripetere la II classe per decisione dei genitori.
 5L’allievo promosso nelle classi III o IV senza insufficienze e con corsi base può ripetere la stessa
 classe frequentando i due corsi attitudinali per decisione dei genitori; se ripete la quarta classe può
-essere tenuto, per evitare la formazione di nuove sezioni, a iscriversi in un altro istituto.7
+essere tenuto, per evitare la formazione di nuove sezioni, a iscriversi in un altro istituto.15
 6La prosecuzione della frequenza degli allievi prosciolti dall’obbligo scolastico è subordinata a
 impegno costante, comportamento corretto e risultati scolastici soddisfacenti; in caso contrario può
 essere avviata la procedura di esclusione di cui all’art. 23 cpv. 4.
@@ -975,6 +999,13 @@ del consiglio di classe;
 c) nel caso di due o più esoneri sostituiti con la frequenza delle attività manuali proposte
 nell’ambito della differenziazione curricolare, la valutazione assegnata dal docente o
 dall’operatore della differenziazione curricolare, se positiva, compensa l’assenza di una nota.
+15
+
+Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
+15
+
+412.110
+
 Capitolo quinto
 Licenza di scuola media per privatisti
 Condizioni di ammissione
@@ -997,17 +1028,10 @@ Organizzazione degli esami
 Art. 70
 Sezione; l’organizzazione è affidata alla direzione di istituto, la quale istituisce un’apposita
 commissione d’esame di cui fanno parte il direttore e due docenti per ogni disciplina d’esame.
-7
-
-Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
-15
-
-412.110
 2Il direttore procede a un colloquio preliminare volto a conoscere le esperienze acquisite dai
 candidati sul piano scolastico e professionale.
 3Gli esperti di materia esercitano la supervisione sulla preparazione delle prove d’esame e sulla
 valutazione.
-
 Condizioni per l’ottenimento della licenza
 1Per l’ottenimento della licenza di scuola media per privatisti la somma delle note
 Art. 71
@@ -1025,7 +1049,7 @@ Attestati ordinari
 Art. 72
 curricolo seguito, riporta le note inerenti alle discipline e al comportamento di cui all’art. 44 cpv. 3,
 contiene eventuali osservazioni complementari sul curricolo seguito e le decisioni relative alla
-promozione; esso va controfirmato dal detentore dell’autorità parentale.8
+promozione; esso va controfirmato dal detentore dell’autorità parentale.16
 2Alla fine della IV classe l’allievo che soddisfa i requisiti di cui all’art. 67 riceve l’attestato di licenza
 di scuola media firmato dal direttore d’istituto e autenticato dal Dipartimento.
 3Duplicati degli attestati cartacei perduti sono rilasciati dalle rispettive sedi o, previa istanza scritta,
@@ -1038,6 +1062,13 @@ attestato di licenza di scuola media per privatisti.
 pagamento di una tassa di 50 franchi.
 TITOLO VI
 Passaggio alle scuole postobbligatorie
+16
+
+16
+
+Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
+
+412.110
 Principio
 Art. 74
 Le condizioni per l’ammissione alle scuole postobbligatorie sono stabilite dalle norme dei
@@ -1061,13 +1092,6 @@ scuole medie superiori senza esame d’ammissione.
 almeno 4, il consiglio di classe può concedere il diritto d’iscrizione senza esame di ammissione alle
 scuole medie superiori tenendo conto del profilo delle note, delle potenzialità dell’allievo e di
 eventuali situazioni particolari.
-8
-
-Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
-
-16
-
-412.110
 5Le deroghe di cui ai cpv. 2 e 4 non sono cumulabili. La decisione del consiglio di classe viene
 iscritta nel registro della scuola e nell’attestato di fine anno scolastico dell’allievo; le singole note
 non vengono modificate.
@@ -1077,7 +1101,6 @@ scuole medie superiori del 15 giugno 2016.
 7Le possibilità di iscrizione ai diversi curricoli delle scuole medie superiori secondo la frequenza dei
 corsi di latino e di francese e le note ottenute sono definite dal regolamento delle scuole medie
 superiori del 15 giugno 2016.
-
 TITOLO VII
 Disposizioni finali
 Ricerca e valutazione
@@ -1092,18 +1115,6 @@ Art. 77
 
 Il regolamento della scuola media del 18 settembre 1996 è abrogato.
 
-Norma transitoria
-Art. 77a9 1Per l’anno scolastico 2019/2020, caratterizzato dalla sospensione della frequenza delle
-lezioni a causa della pandemia COVID-19:
-a) la facoltà del consiglio di classe di cui all’art. 66 cpv. 1 seconda frase è ammessa al di fuori dei
-limiti previsti dall’art. 66 cpv. 2. Parimenti, le facoltà del consiglio di classe di cui all’art. 67 cpv.
-3 e 75 cpv. 2 e 4 sono esercitate tenendo conto di un’approssimazione per eccesso, fermo
-restando che l’allievo abbia anche dimostrato impegno e un atteggiamento positivo durante
-l’insegnamento a distanza;
-b) le prove cantonali di cui all’art. 45 sono annullate.
-2In deroga all’art. 49 cpv. 1, gli allievi dei corsi di base in III e IV classe dell’anno scolastico
-2020/2021 possono essere ammessi ai corsi attitudinali per il periodo che va dall’inizio dell’anno
-scolastico alle vacanze autunnali in vista di un cambio di corso.
 Entrata in vigore
 1Il presente regolamento, unitamente al suo allegato, è pubblicato nel Bollettino ufficiale
 Art. 78
@@ -1111,8 +1122,18 @@ delle leggi ed entra in vigore il 2 agosto 2018.
 2La separazione tra le discipline storia e educazione civica, alla cittadinanza e alla democrazia di
 cui al piano settimanale allegato entra in vigore nell’anno scolastico 2018/2019 per le classi I e III e
 per le rimanenti classi nell’anno scolastico successivo.
+3I laboratori di italiano e matematica in I classe di cui al piano settimanale allegato entrano in vigore
+nell’anno scolastico 2020/2021; i laboratori di matematica e tedesco in II classe entrano in vigore
+nell’anno scolastico successivo.17
 Pubblicato nel BU 2018, 222.
-Allegato10
+
+17
+
+Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
+17
+
+412.110
+Allegato18
 Scuola media - Piano settimanale
 Discipline
 Italiano
@@ -1121,46 +1142,6 @@ Francese
 Tedesco
 Inglese
 StoriaB
-9
-10
-
-Classi
-I
-II
-6
-5
-5
-5
-4
-3
-–
-3
-–
-–
-2
-2
-
-III
-6
-5
-–
-3
-2.5
-2
-
-IV
-6F
-5
-–
-3
-3
-1.5
-
-Art. introdotto dal R 13.5.2020; in vigore dal 15.5.2020 - BU 2020, 177.
-Allegato modificato dal R 3.7.2019; in vigore dal 1.8.2019 - BU 2019, 249.
-17
-
-412.110
 Ed. civica, alla cittadinanza e alla democraziaB
 Geografia
 Scienze naturali
@@ -1185,8 +1166,22 @@ E.
 
 F.
 
-18
-
+Classi
+I
+II
+6F
+5
+F
+5
+5F
+4
+3
+–
+3F
+–
+–
+2
+2
 C
 
 C
@@ -1207,7 +1202,14 @@ C
 3
 1
 
-0.5D
+III
+6
+5
+–
+3
+2,5
+2
+0,5D
 2
 4E
 2
@@ -1237,7 +1239,14 @@ C
 2
 33
 
-0.5D
+IV
+6F
+5
+–
+3
+3
+1,5
+0,5D
 2
 3F
 –
@@ -1268,3 +1277,10 @@ mezze sezioni; le mezze sezioni che non seguono il corso sono impegnate nel labo
 scienze naturali. Il corso comprende anche 2 ore settimanali fuori orario per il consumo dei
 pasti e il rigoverno.
 Di cui 2 di laboratorio.
+
+Allegato modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117; precedente modifica: BU
+2019, 249.
+
+18
+
+18
