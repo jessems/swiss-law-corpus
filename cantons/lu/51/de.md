@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/184664/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 51
 Gesetz
 über das öffentlich-rechtliche Arbeitsverhältnis
 (Personalgesetz, PG)
-vom 26. Juni 2001 (Stand 1. Januar 2019)
+vom 26. Juni 2001 (Stand 1. August 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000 1,
@@ -61,11 +61,9 @@ Nr. 51
 4
 
 Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht
-für die Lehrpersonen und die Fachpersonen der schulischen Dienste; sie gilt jedoch für
-die an den Musikschulen tätigen Angestellten unter Vorbehalt der anstellungsrechtlichen
-Minimalbestimmungen zur Lohneinreihung und zur Arbeitszeit. Die §§ 65, 68 und 70 ff.
-(Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die
-öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden. *
+für die Lehrpersonen der Volksschulen und der Musikschulen sowie für die Fachpersonen der schulischen Dienste. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die
+Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen
+Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden. *
 5
 
 Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die
@@ -1556,6 +1554,7 @@ Nr. 51
 Element
 Erlass
 § 1 Abs. 4
+§ 1 Abs. 4
 § 1 Abs. 5
 § 1 Abs. 6
 § 12a
@@ -1595,6 +1594,7 @@ Erlass
 Beschlussdatum
 26.06.2001
 26.01.2009
+18.02.2019
 12.09.2011
 11.09.2006
 10.09.2018
@@ -1634,6 +1634,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.2003
 01.08.2010
+01.08.2020
 01.01.2012
 01.01.2008
 01.01.2019
@@ -1675,6 +1676,7 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1712,6 +1714,7 @@ eingefügt
 Fundstelle G
 K 2001 1707 | G 2002 305
 G 2010 65
+G 2019-017
 G 2011 281
 G 2007 95
 G 2018-060
@@ -1791,6 +1794,7 @@ Beschlussdatum
 10.09.2018
 10.09.2018
 10.09.2018
+18.02.2019
 
 Inkrafttreten
 01.01.2003
@@ -1830,6 +1834,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.08.2020
 
 Element
 Erlass
@@ -1869,6 +1874,7 @@ Erlass
 § 25 Abs. 3, d.
 § 25 Abs. 4
 § 25 Abs. 6
+§ 1 Abs. 4
 
 Änderung
 Erstfassung
@@ -1908,6 +1914,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 K 2001 1707 | G 2002 305
@@ -1947,3 +1954,4 @@ G 2018-060
 G 2018-060
 G 2018-060
 G 2018-060
+G 2019-017
