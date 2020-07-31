@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200701-fr-pdf-a.pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er juillet 2020)
+du 26 octobre 2011 (Etat le 1er août 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -442,7 +442,7 @@ Prix de l’adjudication et délai de paiement
 1 Le prix d’adjudication correspond au prix offert.
 2 Le délai de paiement est de 150 jours à compter de la date à laquelle la décision est
 rendue.23
-3 et 4 …24
+3 et 4 ...24
 5 Les dérogations sont réglées dans les ordonnances spécifiques par produit relatives
 à l’organisation du marché.
 
@@ -7873,41 +7873,41 @@ tarifaire douane par
 
 4.70
 3.70
-6.00
-0.60
-7.00
-7.00
-0.60
-7.00
-7.00
-0.70
-6.00
+7.00 *
+0.70 *
+8.00 *
+8.00 *
+0.70 *
+8.00 *
+8.00 *
+0.80 *
+7.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
+1.20 *
+1.20 *
 1.00
 3.20
 42.00
 0.00
-11.00
+10.00 *
 14.00
 14.00
 0.20
 14.00
 3.00
-0.35 *
+0.35
 57.00
 14.00
-22.00 *
+23.00 *
 16.00
-21.00 *
+22.00 *
 19.00
-19.00 *
+20.00 *
 18.00
 
 Numéro Droit de
@@ -7956,16 +7956,16 @@ tarifaire douane par
 1104.1290
 
 4.70
-7.00
-0.60
-6.00
-7.00
-0.70
-6.00
-7.00
-0.70
-7.00
-7.00
+8.00 *
+0.70 *
+7.00 *
+8.00 *
+0.80 *
+7.00 *
+8.00 *
+0.80 *
+8.00 *
+8.00 *
 0.00
 0.00
 0.00
@@ -7978,7 +7978,7 @@ tarifaire douane par
 14.00
 0.00
 43.00
-1.10
+1.00 *
 0.00
 0.00
 14.00
@@ -7986,12 +7986,12 @@ tarifaire douane par
 0.10
 14.00
 14.00
-11.00 *
-23.95
+12.00 *
+23.55 *
 14.00
-19.00 *
+20.00 *
 17.00
-18.00 *
+19.00 *
 20.00
 
 Numéro Droit de
@@ -8040,16 +8040,16 @@ tarifaire douane par
 1104.1912
 
 0.00
-11.00
-6.00
-7.00
-0.70
-7.00
-7.00
-0.70
-7.00
-6.00
-0.70
+10.00 *
+7.00 *
+8.00 *
+0.80 *
+8.00 *
+8.00 *
+0.80 *
+8.00 *
+7.00 *
+0.80 *
 0.00
 0.00
 0.00
@@ -8061,22 +8061,22 @@ tarifaire douane par
 7.00
 14.00
 14.00
-2.75
+2.50 *
 14.00
 14.00
 14.00
 3.00
 0.00
 14.00
-11.00 *
+12.00 *
 11.00
-0.35 *
-17.00
+0.35
+16.00 *
 1.70
-18.00
+17.00 *
 20.00
 16.00
-19.00 *
+20.00 *
 
 Numéro Droit de
 tarifaire douane par
@@ -8124,23 +8124,23 @@ tarifaire douane par
 1104.1922
 
 3.70
-11.00
-6.00
-0.70
-7.00
-6.00
-0.70
-7.00
-7.00
-0.60
-7.00
+10.00 *
+7.00 *
+0.80 *
+8.00 *
+7.00 *
+0.80 *
+8.00 *
+8.00 *
+0.70 *
+8.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
+12.00 *
+12.00 *
 10.00
 0.40
 2.10
@@ -8151,19 +8151,19 @@ tarifaire douane par
 7.00
 0.10
 14.00
-11.00 *
-0.35 *
+12.00 *
+0.35
 1.10
-18.00 *
+19.00 *
 22.00
-22.00 *
-25.50
+23.00 *
+25.00 *
 0.00
-18.00 *
+19.00 *
 23.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 juin 2020, en vigueur depuis le
-1er juil. 2020 (RO 2020 2613).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 20 juil. 2020, en vigueur depuis le
+1er août 2020 (RO 2020 3445).
 
 61
 
@@ -8238,7 +8238,7 @@ tarifaire douane par
 5.00
 24.55
 2.70
-9.00
+10.00 *
 1.70
 0.00
 3.70
@@ -8350,8 +8350,8 @@ tarifaire douane par
 1512.1110
 1512.2910
 
-19.00 *
-27.65
+20.00 *
+26.95 *
 22.00
 0.00
 0.00
@@ -8365,10 +8365,10 @@ tarifaire douane par
 6.70
 0.10
 50.05
-4.00 *
+4.00
 0.10
 60.00
-4.00 *
+4.00
 0.10
 60.00
 0.00
@@ -8467,8 +8467,8 @@ tarifaire douane par
 1513.1110
 
 20.00
-19.00 *
-17.00 *
+20.00 *
+18.00 *
 8.70
 19.70
 1.70
@@ -8598,10 +8598,10 @@ tarifaire douane par
 0.00
 0.10
 52.90
-4.00 *
+4.00
 0.10
 52.90
-4.00 *
+4.00
 0.10
 58.30
 1.70
@@ -8667,7 +8667,6 @@ tarifaire douane par
 2309.9041
 3505.1010
 3823.1210
-[1]
 
 0.00
 0.00
@@ -8680,10 +8679,10 @@ tarifaire douane par
 0.00
 0.00
 0.00
-15.00 *
+15.00
 0.00
 0.00
-1.00 *
+2.00 *
 11.70
 8.70
 0.00
@@ -8731,10 +8730,10 @@ tarifaire douane par
 0.00
 6.00
 0.00
-1.00 *
+2.00 *
 0.00
 5.00
-161.40 *
+161.40
 11.70
 0.00
 
@@ -8774,14 +8773,14 @@ tarifaire douane par
 0.00
 0.00
 0.00
-14.00 *
+14.00
 0.00
 0.00
 0.00
 0.00
 2.70
 0.00
-7.95 *
+8.05 *
 17.70
 
 Numéro Droit de
@@ -8820,17 +8819,17 @@ tarifaire douane par
 9.00
 0.00
 0.00
-15.00 *
+15.00
 3.00
 0.00
 0.00
 0.00
 0.00
-7.95 *
-7.95 *
+8.05 *
+8.05 *
 0.00
 
-Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
+[1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
 sont signalés par un astérisque («*»).
 
 63
@@ -9539,7 +9538,7 @@ a. Fruits et légumes, y compris légumes congelés et oignons à planter
 b. Fruits pour la cidrerie et la distillation, y compris les produits de fruits
 c. Pommes de terre, y compris pommes de terre de semence et produits à
 base de pommes de terre
-d. …
+d. ...
 e. Produits laitiers (sauf le fromage et le séré)
 f. Volaille, viande de volaille, y compris les préparations de volaille
 g. Animaux vivants des espèces bovine, porcine, ovine et caprine semences
@@ -9572,7 +9571,7 @@ Annexe 7
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…67
+...67
 
 67
 
