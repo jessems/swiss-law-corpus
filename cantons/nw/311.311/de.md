@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/311.311/versions/898/show_as_json"
+version: "2020-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.311/versions/1017/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Regionales Schulabkommen Zentralschweiz
 
 (RSZ)
 
-vom 19.05.2011 (Stand 01.08.2017)
+vom 19.05.2011 (Stand 01.08.2020)
 
 Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffen folgendes Abkommen:
 
@@ -198,9 +198,6 @@ Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffe
 | Fachmittelschulen, Vollzeitausbildung | 16'100.– | Art. 4 dieser Vereinbarung |
 | Maturitätskurse für Erwachsene | 7'100.– | Art. 4 dieser Vereinbarung |
 | Fachmaturitätsjahr und Vorbereitungskurse auf Hochschulstudiengänge, Teilzeitausbildungen je Jahreswochenlektion | 600.– | Art. 4 dieser Vereinbarung |
-| Berufsfachschulen: Validierungsverfahren, Teilpauschale I | 1'300.– | Berufsfachschulvereinbarung |
-| Berufsfachschulen: Validierungsverfahren, Teilpauschale II | 1'000.– | Berufsfachschulvereinbarung |
-| Berufsfachschulen: Validierungsverfahren, Teilpauschale III | 5'000.– | Berufsfachschulvereinbarung |
 
 <sup>3</sup> Tertiärstufe:
 
@@ -231,6 +228,9 @@ A 2011, 1585, 1587, A 2012, 558
 | 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Anwendbare Wohnsitzregelung" | geändert | A 2017, 500; A 2018, 441 |
 | 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | geändert | A 2017, 500; A 2018, 441 |
 | 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Anwendbare Wohnsitzregelung" | geändert | A 2017, 500; A 2018, 441 |
+| 14.02.2020 | 01.08.2020 | Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale I" | aufgehoben | 2022-013 |
+| 14.02.2020 | 01.08.2020 | Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale II" | aufgehoben | 2022-013 |
+| 14.02.2020 | 01.08.2020 | Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale III" | aufgehoben | 2022-013 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -238,6 +238,9 @@ A 2011, 1585, 1587, A 2012, 558
 |---|---|---|---|---|
 | Erlass | 19.05.2011 | 01.08.2012 | Erstfassung | A 2011, 1585, 1587, A 2012, 558 |
 | Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Fachlich-individuelle Begleitung bei Attestausbildungen" | 14.02.2014 | 01.08.2014 | aufgehoben | - |
+| Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale I" | 14.02.2020 | 01.08.2020 | aufgehoben | 2022-013 |
+| Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale II" | 14.02.2020 | 01.08.2020 | aufgehoben | 2022-013 |
+| Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale III" | 14.02.2020 | 01.08.2020 | aufgehoben | 2022-013 |
 | Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag pro Schuljahr" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
 | Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Anwendbare Wohnsitzregelung" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
 | Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Beitrag pro Schuljahr" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
