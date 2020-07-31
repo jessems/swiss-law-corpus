@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2014-09-16"
-source: "https://ai.clex.ch/api/de/texts_of_law/413.011/versions/1202/show_as_json"
+version: "2020-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/413.011/versions/1746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss betreffend Brückenangebote
 
-vom 26.05.2008 (Stand 16.09.2014)
+vom 26.05.2008 (Stand 01.08.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -48,7 +48,7 @@ beschliesst:
 - c) der Jugendliche motiviert ist für den Besuch des Brückenangebotes;
 - d) das bisherige Verhalten genügend war.
 
-<sup>2</sup> Die Beteiligung umfasst höchstens ein Brückenangebot. Die Standeskommission kann in Ausnahmefällen einen Beitrag für eine Wiederholung oder ein weiteres Brückenangebot bewilligen.
+<sup>2</sup> Die Beteiligung umfasst ein oder mehrere Brückenangebote mit einer Dauer von insgesamt höchstens einem Jahr. Die Standeskommission kann in Ausnahmefällen einen Beitrag für eine Wiederholung oder ein weiteres Brückenangebot bewilligen. \*
 
 <sup>3</sup> Fallen die Voraussetzungen für die kantonale Beteiligung dahin, kann das Erziehungsdepartement einen Entzug anordnen.
 
@@ -111,18 +111,19 @@ beschliesst:
 
 <sup>1</sup>
 
-- 1. Angebote zur Vorbereitung zur beruflichen Grundbildung
+- 1. \* schulische Brückenangebote
   -  Berufsvorbereitungsjahr GBS St.Gallen
-  -  Zehntes Schuljahr SBW Herisau
-  -  Gestalterischer Vorkurs varwe Wil
-  -  Integrationskurs für Fremdsprachige GBS St.Gallen
-- 2. Sprachaufenthalte
-  -  Didac-Schulen
-  -  Go2talk (Au-pair)
-  -  Profilia (Au-pair)
-- 3. Berufspraktische, einjährige Angebote mit schulischem Anteil
+  -  …
+  -  …
+  -  …
+- 2. \* kombinierte Brückenangebote (berufspraktisch und schulisch)
   -  Vorlehre GBS St.Gallen
   -  Brücke AR
+  -  …
+- 3. \* Sprachaufenthalte
+  -  Didac-Schulen AG
+  -  go 2 talk (Au-pair)
+  -  Pro Filia (Au-pair)
 
 cGS -
 
@@ -135,6 +136,19 @@ cGS -
 | 02.11.2010 | 02.11.2010 | Art. 4 Abs. 1, a) | geändert | - |
 | 02.11.2010 | 02.11.2010 | Art. 7 | geändert | - |
 | 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
+| 05.11.2019 | 01.08.2020 | Art. 4 Abs. 2 | geändert | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 1. | geändert | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 1., b) | aufgehoben | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 1., c) | aufgehoben | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 1., d) | aufgehoben | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 2. | geändert | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 2., a) | geändert | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 2., b) | geändert | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 2., c) | aufgehoben | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 3. | geändert | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 3., a) | geändert | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 3., b) | geändert | 2019-40 |
+| 05.11.2019 | 01.08.2020 | Art. A1-1 Abs. 1, 3., c) | eingefügt | 2019-40 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -144,6 +158,19 @@ cGS -
 | Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 1 Abs. 1 | 02.11.2010 | 02.11.2010 | geändert | - |
 | Art. 4 Abs. 1, a) | 02.11.2010 | 02.11.2010 | geändert | - |
+| Art. 4 Abs. 2 | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
 | Art. 7 | 02.11.2010 | 02.11.2010 | geändert | - |
+| Art. A1-1 Abs. 1, 1. | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. A1-1 Abs. 1, 1., b) | 05.11.2019 | 01.08.2020 | aufgehoben | 2019-40 |
+| Art. A1-1 Abs. 1, 1., c) | 05.11.2019 | 01.08.2020 | aufgehoben | 2019-40 |
+| Art. A1-1 Abs. 1, 1., d) | 05.11.2019 | 01.08.2020 | aufgehoben | 2019-40 |
+| Art. A1-1 Abs. 1, 2. | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. A1-1 Abs. 1, 2., a) | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. A1-1 Abs. 1, 2., b) | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. A1-1 Abs. 1, 2., c) | 05.11.2019 | 01.08.2020 | aufgehoben | 2019-40 |
+| Art. A1-1 Abs. 1, 3. | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. A1-1 Abs. 1, 3., a) | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. A1-1 Abs. 1, 3., b) | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. A1-1 Abs. 1, 3., c) | 05.11.2019 | 01.08.2020 | eingefügt | 2019-40 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
