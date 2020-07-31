@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.353.13"
 title: "Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.353.13/versions/4381/show_as_json"
+version: "2020-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.353.13/versions/4902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16407"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen
 
-Vom 22.06.2009 (Stand 01.08.2015)
+Vom 22.06.2009 (Stand 01.08.2020)
 
 Das Departement für Bildung und Kultur
 
@@ -49,7 +49,7 @@ verfügt:
 
 <sup>1</sup> Als Absenz gilt jedes Fernbleiben vom Unterricht, von einer Klausur oder von einer anderen obligatorischen Veranstaltung der Schule.
 
-<sup>2</sup> Als Absenz gilt ebenso das zweimalige Zuspätkommen oder vorzeitige Verlassen des Unterrichts innerhalb eines Semesters.
+<sup>2</sup> Als Absenz gilt ebenso das Zuspätkommen oder vorzeitige Verlassen des Unterrichts.\*
 
 ###### § 6 Absenzgründe
 
@@ -75,13 +75,13 @@ verfügt:
 
 ###### § 8 Entschuldigungen für nicht voraussehbare Absenzen
 
-<sup>1</sup> Entschuldigungen sind in schriftlicher Form vorzulegen. Sie müssen das Datum und den Grund der Absenz enthalten und von der lernenden Person, vom Lehrbetrieb und von den Erziehungsberechtigten unterzeichnet sein.
+<sup>1</sup> Entschuldigungen sind durch die lernende Person im Schulverwaltungssystem zu erfassen. Der Lehrbetrieb nimmt die Absenz zur Kenntnis. Die Lehrperson entscheidet, ob eine Absenz als entschuldigt oder unentschuldigt gilt.\*
 
 <sup>2</sup> Für jede krankheitsbedingte Absenz von mehr als einer Schulwoche ist ein Arztzeugnis vorzulegen.
 
-<sup>3</sup> Die Schulen können besondere Entschuldigungsformulare einsetzen.
+<sup>3</sup> …\*
 
-<sup>4</sup> Dauert die Absenz länger als eine Schulwoche, haben die Lernenden das Sekretariat der Berufsfachschule zu benachrichtigen.
+<sup>4</sup> …\*
 
 ###### § 9 Unentschuldigte Absenz
 
@@ -91,9 +91,9 @@ verfügt:
 
 ###### § 10 Absenzenkontrolle
 
-<sup>1</sup> An jeder Schule ist eine Absenzenkontrolle zu führen. In deren Gestaltung sind die Schulen frei.
+<sup>1</sup> An jeder Schule wird eine elektronische Absenzenkontrolle geführt.\*
 
-<sup>2</sup> Die Lehrbetriebe und die Erziehungsberechtigten sind über die Absenzen der Lernenden zu informieren.
+<sup>2</sup> Der Berufsbildner beziehungsweise die im Lehrbetrieb verantwortliche Person hat Einsicht in die elektronische Absenzenkontrolle seiner beziehungsweise ihrer Lernenden.\*
 
 ###### § 10<sup>bis</sup>\* Absenzen an der BM II
 
@@ -231,6 +231,12 @@ GS 104, 103
 | 25.05.2010 | 01.08.2010 | § 10<sup>bis</sup> | eingefügt | - |
 | 25.05.2010 | 01.08.2010 | § 21 Abs. 1, b), 5. | eingefügt | - |
 | 30.03.2015 | 01.08.2015 | § 18 Abs. 2 | geändert | GS 2015, 13 |
+| 23.03.2020 | 01.08.2020 | § 5 Abs. 2 | geändert | GS 2020, 6 |
+| 23.03.2020 | 01.08.2020 | § 8 Abs. 1 | geändert | GS 2020, 6 |
+| 23.03.2020 | 01.08.2020 | § 8 Abs. 3 | aufgehoben | GS 2020, 6 |
+| 23.03.2020 | 01.08.2020 | § 8 Abs. 4 | aufgehoben | GS 2020, 6 |
+| 23.03.2020 | 01.08.2020 | § 10 Abs. 1 | geändert | GS 2020, 6 |
+| 23.03.2020 | 01.08.2020 | § 10 Abs. 2 | geändert | GS 2020, 6 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -238,6 +244,12 @@ GS 104, 103
 |---|---|---|---|---|
 | Erlass | 22.06.2009 | 01.08.2009 | Erstfassung | GS 104, 103 |
 | § 2 | 25.05.2010 | 01.08.2010 | totalrevidiert | - |
+| § 5 Abs. 2 | 23.03.2020 | 01.08.2020 | geändert | GS 2020, 6 |
+| § 8 Abs. 1 | 23.03.2020 | 01.08.2020 | geändert | GS 2020, 6 |
+| § 8 Abs. 3 | 23.03.2020 | 01.08.2020 | aufgehoben | GS 2020, 6 |
+| § 8 Abs. 4 | 23.03.2020 | 01.08.2020 | aufgehoben | GS 2020, 6 |
+| § 10 Abs. 1 | 23.03.2020 | 01.08.2020 | geändert | GS 2020, 6 |
+| § 10 Abs. 2 | 23.03.2020 | 01.08.2020 | geändert | GS 2020, 6 |
 | § 10<sup>bis</sup> | 25.05.2010 | 01.08.2010 | eingefügt | - |
 | § 18 Abs. 2 | 30.03.2015 | 01.08.2015 | geändert | GS 2015, 13 |
 | § 21 Abs. 1, b), 5. | 25.05.2010 | 01.08.2010 | eingefügt | - |
