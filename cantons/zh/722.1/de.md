@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/722.1-104.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/722.1-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22137"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,21 +40,21 @@ Zur Strasse gehören ausser den Flächen für den fliessenden und ruhenden öffe
 - f. Anlagen und Einrichtungen zur Verkehrsregelung sowie Verkehrszeichen,
 - g. Beleuchtungsanlagen,
 - h. Bepflanzungen,
-- i. Ausstattungselemente für Wohnstrassen,
+- i. [^3] Ausstattungselemente für Begegnungszonen,
 - k. Wildschutzanlagen,
 - l. Böschungen, deren Bewirtschaftung und Unterhalt dem Anstösser nicht zugemutet werden kann.
 
 ###### § 4 Nebenanlagen
 
-<sup>1</sup> Nebenanlagen zu Strassen sind Anlagen, die gemäss Planungs- und Baugesetz[^3] durch Baulinien für Betriebsanlagen zu Verkehrsbauten gesichert werden können.
+<sup>1</sup> Nebenanlagen zu Strassen sind Anlagen, die gemäss Planungs- und Baugesetz[^4] durch Baulinien für Betriebsanlagen zu Verkehrsbauten gesichert werden können.
 
-<sup>2</sup> Vorbehalten bleibt das Gesetz über den öffentlichen Personenverkehr[^4].[^5]
+<sup>2</sup> Vorbehalten bleibt das Gesetz über den öffentlichen Personenverkehr[^5].[^6]
 
 ## 3. Einteilung der Strassen
 
 ###### § 5 Staats- und Gemeindestrassen
 
-<sup>1</sup> Staatsstrassen sind die gemäss Planungs- und Baugesetz[^3] in den kantonalen und regionalen Verkehrsplänen festgelegten Strassen.
+<sup>1</sup> Staatsstrassen sind die gemäss Planungs- und Baugesetz[^4] in den kantonalen und regionalen Verkehrsplänen festgelegten Strassen.
 
 <sup>2</sup> Alle übrigen Strassen sind Gemeindestrassen.
 
@@ -66,7 +66,7 @@ Zur Strasse gehören ausser den Flächen für den fliessenden und ruhenden öffe
 
 <sup>1</sup> Die Staatsstrassen sind vom Staat und die Gemeindestrassen von den politischen Gemeinden zu erstellen oder auszubauen.
 
-<sup>2</sup> Vorbehalten bleiben Baupflichten gemäss Planungs- und Baugesetz[^3].
+<sup>2</sup> Vorbehalten bleiben Baupflichten gemäss Planungs- und Baugesetz[^4].
 
 ###### § 7 Umfang
 
@@ -79,21 +79,21 @@ Zur Strasse gehören ausser den Flächen für den fliessenden und ruhenden öffe
 
 ## 2. Baubeschlüsse
 
-###### § 8[^6] Staatsstrassen – 1. Bauprogramm
+###### § 8[^7] Staatsstrassen – 1. Bauprogramm
 
 <sup>1</sup> Der Regierungsrat erstattet dem Kantonsrat jährlich gleichzeitig mit dem Voranschlag Bericht über das Bauprogramm für Staatsstrassen der nächsten drei Jahre.
 
-<sup>2</sup> Er berücksichtigt beim Bauprogramm die kantonalen und regionalen Verkehrspläne und die kommunalen Erschliessungspläne gemäss Planungs- und Baugesetz[^3].
+<sup>2</sup> Er berücksichtigt beim Bauprogramm die kantonalen und regionalen Verkehrspläne und die kommunalen Erschliessungspläne gemäss Planungs- und Baugesetz[^4].
 
 ###### § 9 2. Kredite
 
-Verpflichtungskredite werden gemäss den Bestimmungen der Kantonsverfassung[^7] und des Finanzhaushaltsgesetzes[^8] bewilligt.
+Verpflichtungskredite werden gemäss den Bestimmungen der Kantonsverfassung[^8] und des Finanzhaushaltsgesetzes[^9] bewilligt.
 
 ###### § 10 Gemeindestrassen
 
-<sup>1</sup> Über den Bau von Gemeindestrassen beschliessen die nach der Gemeindeordnung zuständigen Organe. Sie beachten dabei den Erschliessungsplan gemäss Planungs- und Baugesetz[^3].
+<sup>1</sup> Über den Bau von Gemeindestrassen beschliessen die nach der Gemeindeordnung zuständigen Organe. Sie beachten dabei den Erschliessungsplan gemäss Planungs- und Baugesetz[^4].
 
-<sup>2</sup> Soweit offensichtlich Interessen einer Nachbargemeinde berührt werden, ist deren Gemeindevorstand[^9] vorher anzuhören.
+<sup>2</sup> Soweit offensichtlich Interessen einer Nachbargemeinde berührt werden, ist deren Gemeindevorstand[^10] vorher anzuhören.
 
 ###### § 11 Baupflicht von Nachbargemeinden
 
@@ -105,9 +105,9 @@ Verpflichtungskredite werden gemäss den Bestimmungen der Kantonsverfassung[^7] 
 
 ###### § 12 Projektbearbeitung
 
-<sup>1</sup> Die Baudirektion ist verantwortlich für die Projektierung der Staatsstrassen; sie gibt staatlichen Amtsstellen, den regionalen Planungsvereinigungen und den Gemeindevorständen[^9] der Gemeinden, die vom Projekt in ihren Interessen berührt werden, in geeigneten Bearbeitungsstadien Gelegenheit zur Äusserung von Begehren.
+<sup>1</sup> Die Baudirektion ist verantwortlich für die Projektierung der Staatsstrassen; sie gibt staatlichen Amtsstellen, den regionalen Planungsvereinigungen und den Gemeindevorständen[^10] der Gemeinden, die vom Projekt in ihren Interessen berührt werden, in geeigneten Bearbeitungsstadien Gelegenheit zur Äusserung von Begehren.
 
-<sup>2</sup> Gemeindestrassen werden von dem nach der Gemeindeordnung zuständigen Organ projektiert; dieses hört die Baudirektion und die Gemeindevorstände[^9] von Nachbargemeinden rechtzeitig an, wenn deren Interessen berührt werden.
+<sup>2</sup> Gemeindestrassen werden von dem nach der Gemeindeordnung zuständigen Organ projektiert; dieses hört die Baudirektion und die Gemeindevorstände[^10] von Nachbargemeinden rechtzeitig an, wenn deren Interessen berührt werden.
 
 ###### § 13 Mitwirkung der Bevölkerung
 
@@ -118,17 +118,23 @@ Verpflichtungskredite werden gemäss den Bestimmungen der Kantonsverfassung[^7] 
 - a. mündlich in der ersten oder nötigenfalls in einer weitern Orientierungsversammlung oder
 - b. schriftlich im Antrag zur Kreditbewilligung, im Kreditbeschluss oder durch besondern Bericht.
 
-<sup>3</sup> Wird das Projekt aufgelegt, sind Einwendungen innert 30 Tagen nach der Bekanntmachung einzureichen; in schriftliche Stellungnahmen kann während 60 Tagen nach dem Kreditbeschluss auf der Gemeindeverwaltung Einsicht genommen werden. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Planungs- und Baugesetzes[^3] über die Festsetzung von Richtplänen.
+<sup>3</sup> Wird das Projekt aufgelegt, sind Einwendungen innert 30 Tagen nach der Bekanntmachung einzureichen; in schriftliche Stellungnahmen kann während 60 Tagen nach dem Kreditbeschluss auf der Gemeindeverwaltung Einsicht genommen werden. Im Übrigen gelten für das Verfahren sinngemäss die Bestimmungen des Planungs- und Baugesetzes[^4] über die Festsetzung von Richtplänen.
 
-###### § 14[^10] Projektierungsgrundsätze
+###### § 14[^3] Projektierungsgrundsätze
 
-Die Strassen sind entsprechend ihrer Bedeutung und Zweckbestimmung nach den jeweiligen Erkenntnissen der Bau- und Verkehrstechnik, mit bestmöglicher Einordnung in die bauliche und landschaftliche Umgebung sowie unter Beachtung der Sicherheit, des Umweltschutzes, der Wirtschaftlichkeit und mit sparsamer Landbeanspruchung zu projektieren; die Bedürfnisse des öffentlichen Verkehrs, der Fussgänger, der Radfahrer sowie der Behinderten und Gebrechlichen sind angemessen zu berücksichtigen.
+<sup>1</sup> Die Strassen sind entsprechend ihrer Bedeutung und Zweckbestimmung und unter Beachtung der Bau- und Verkehrstechnik, der Sicherheit und der Wirtschaftlichkeit zu projektieren. Dabei gehen verkehrslenkende Massnahmen dem Bau neuer Verkehrsflächen vor.
+
+<sup>2</sup> Sie sind mit sparsamer Landbeanspruchung und unter Beachtung des Umweltschutzes möglichst gut in die bauliche Umgebung und die Landschaft einzuordnen. Gemeinden können im geschlossenen Siedlungsgebiet auf Gemeindestrassen Begegnungszonen fördern.
+
+<sup>3</sup> Die Bedürfnisse des öffentlichen Verkehrs sind prioritär, diejenigen der Personen, die zu Fuss gehen oder Rad fahren, angemessen zu berücksichtigen.
+
+<sup>4</sup> Die Strasseninfrastruktur ist so zu gestalten, dass sie für Menschen mit Behinderung zugänglich und benutzbar ist.
 
 ###### § 15[^11] Projektfestsetzung – 1. Zuständigkeit
 
 <sup>1</sup> Projekte für Staatsstrassen werden durch den Regierungsrat festgesetzt. Die Baudirektion ist zur Festsetzung zuständig, wenn die Kreditbewilligung in ihrer Kompetenz liegt. Mit der Projektfestsetzung ist das Enteignungsrecht erteilt.
 
-<sup>2</sup> Projekte für Gemeindestrassen werden vom Gemeindevorstand[^9] festgesetzt. Der Festsetzungsbeschluss bedarf der Genehmigung des Bezirksrates, wenn die Erteilung des Enteignungsrechtes erforderlich ist.
+<sup>2</sup> Projekte für Gemeindestrassen werden vom Gemeindevorstand[^10] festgesetzt. Der Festsetzungsbeschluss bedarf der Genehmigung des Bezirksrates, wenn die Erteilung des Enteignungsrechtes erforderlich ist.
 
 <sup>3</sup> Einmündungen von Gemeindestrassen in Staatsstrassen bedürfen der Genehmigung durch die Baudirektion. Die Genehmigung ist zu erteilen, wenn keine öffentlichen Interessen verletzt werden. Gegen die Verweigerung der Genehmigung oder gegen Nebenbestimmungen kann die Gemeinde Rekurs erheben.[^1]
 
@@ -165,7 +171,7 @@ Die Betroffenen haben schadenmindernde Massnahmen an ihren Grundstücken, wie de
 
 ###### § 20 Verfahren – 1. Landumlegung
 
-<sup>1</sup> Die Landumlegung erfolgt in der Form des Quartierplans gemäss Planungs- und Baugesetz[^3] oder der Güterzusammenlegung gemäss Landwirtschaftsgesetz[^13].
+<sup>1</sup> Die Landumlegung erfolgt in der Form des Quartierplans gemäss Planungs- und Baugesetz[^4] oder der Güterzusammenlegung gemäss Landwirtschaftsgesetz[^13].
 
 <sup>2</sup> Die Güterzusammenlegung kann nötigenfalls wie das Quartierplanverfahren mit einem auf diese Zielsetzung beschränkten Beizugsgebiet durchgeführt werden.
 
@@ -294,11 +300,11 @@ Projektierung, Bau und Unterhalt werden, soweit die fachgerechte Betreuung und �
 
 <sup>2</sup> Wenn die aufzuhebende Strasse einzige Zufahrt zu Grundstücken bildet, die nach ihrer Zweckbestimmung darauf angewiesen sind, trifft der Strasseneigentümer im Aufhebungsbeschluss die Massnahmen, die zur Erhaltung einer Verbindung dieser Grundstücke mit dem öffentlichen Strassennetz unerlässlich sind; es steht ihm zu diesem Zweck das Enteignungsrecht zu.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Planungs- und Baugesetzes[^3].
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Planungs- und Baugesetzes[^4].
 
 ###### § 39 Strassen-polizeiliche Vorschriften
 
-<sup>1</sup> Staat und Gemeinden stellen, soweit ein Bedürfnis besteht und das Planungs- und Baugesetz[^3] keine abschliessende Ordnung trifft, Polizeivorschriften über das Strassengebiet selbst, seine Benützung sowie über das an die öffentlichen und privaten Strassen im Gemeingebrauch grenzende Gebiet auf.
+<sup>1</sup> Staat und Gemeinden stellen, soweit ein Bedürfnis besteht und das Planungs- und Baugesetz[^4] keine abschliessende Ordnung trifft, Polizeivorschriften über das Strassengebiet selbst, seine Benützung sowie über das an die öffentlichen und privaten Strassen im Gemeingebrauch grenzende Gebiet auf.
 
 <sup>2</sup> Vorbehalten bleiben die verkehrspolizeilichen Vorschriften.
 
@@ -428,7 +434,7 @@ Die generellen und die Ausführungsprojekte bedürfen der Genehmigung durch den 
 
 <sup>3</sup> Ist eine Anrechnung an den Ersatz der Unterhaltskosten nicht möglich, ist die staatliche Beteiligung an den Einnahmen aus dem Sondergebrauch bei der Übertragung zu ordnen.
 
-<sup>4</sup> Vorbehalten bleiben die inhaltlichen Bestimmungen des Planungs- und Baugesetzes[^3] über die Inanspruchnahme des öffentlichen Grunds.
+<sup>4</sup> Vorbehalten bleiben die inhaltlichen Bestimmungen des Planungs- und Baugesetzes[^4] über die Inanspruchnahme des öffentlichen Grunds.
 
 ## 3. Vorbehalt
 
@@ -508,14 +514,14 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 48, 273.
-[^3]: LS 700.1.
-[^4]: LS 740.1.
-[^5]: Fassung gemäss Gesetz über den öffentlichen Personenverkehr (OS 50, 393). In Kraft seit 1. Mai 1988 (OS 50, 401).
-[^6]: In Kraft seit 1. Oktober 1982 (OS 48, 610).
-[^7]: LS 101.
-[^8]: LS 611.
-[^9]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
-[^10]: Fassung gemäss G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
+[^3]: Fassung gemäss G vom 18. November 2019 (OS 75, 308; ABl 2018-12-07). In Kraft seit 1. August 2020.
+[^4]: LS 700.1.
+[^5]: LS 740.1.
+[^6]: Fassung gemäss Gesetz über den öffentlichen Personenverkehr (OS 50, 393). In Kraft seit 1. Mai 1988 (OS 50, 401).
+[^7]: In Kraft seit 1. Oktober 1982 (OS 48, 610).
+[^8]: LS 101.
+[^9]: LS 611.
+[^10]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
 [^11]: Fassung gemäss Verwaltungsrechtspflegegesetz vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
 [^12]: Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262; ABl 2011, 1119). In Kraft seit 1. Juli 2014.
 [^13]: LS 910.1.
@@ -539,4 +545,5 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^31]: LS 175.2.
 [^32]: LS 331.
 [^33]: Eingefügt durch G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
-[^34]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
+[^34]: Fassung gemäss G vom 28. September 1986 (OS 49, 807). In Kraft seit 1. Dezember 1986 (OS 49, 809).
+[^35]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
