@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/186676/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Schulordnung
 
 Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 (Schulordnung)
-Vom 25. März 2009 (Stand 1. August 2019)
+Vom 25. März 2009 (Stand 1. August 2020)
 Der Einwohnerrat Riehen
 erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Soziales und Sport
 (BSS) sowie gestützt auf §§ 2, 4, 16, 23 und 64 des Schulgesetzes des Kantons Basel-Stadt vom 4.
@@ -470,8 +470,7 @@ Der Gemeinderat regelt das Weitere in einem Reglement.
 (IV.)4. Besondere personal- und lohnrechtliche Regelungen für Fachpersonen Logopädie und
 Psychomotorik 28)
 § 28a 29)
-Die §§ 20 Abs. 1 und 21 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie
-und Psychomotorik. 30)
+Die §§ 20 Abs. 1, 21 und 22 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik. 30)
 1
 
 V. Verschiedene Bestimmungen
@@ -534,7 +533,7 @@ Der Rekurs hat aufschiebende Wirkung. Die Präsidentin oder der Präsident der S
 
 Titel 4 eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
 § 28a eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
-Fassung vom 29. April 2015, wirksam seit 1. August 2015 (KB 09.05.2015)
+Fassung vom 17. Juni 2020, in Kraft seit 1. August 2020 (KB 20.06.2020)
 § 30 Abs. 2 lit. d in der Fassung des ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
 § 30 Abs. 2 lit. e in der Fassung des ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
 
