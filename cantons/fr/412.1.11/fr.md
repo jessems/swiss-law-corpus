@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.11/versions/6253/show_as_json"
+version: "2020-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.11/versions/6435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les études gymnasiales
 
 (REG)
 
-du 15.04.1998 (version entrée en vigueur le 01.01.2016)
+du 15.04.1998 (version entrée en vigueur le 01.08.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -177,7 +177,7 @@ Arrête:
 
 <sup>1</sup> La promotion en fin de première et de deuxième année au degré supérieur est obtenue si:
 
-- a) la moyenne générale de toutes les branches est de 4,00 au minimum;
+- a) le double de la somme de tous les écarts vers le bas par rapport à la note 4 n'est pas supérieur à la somme simple de tous les écarts vers le haut par rapport à cette même note (principe de la double compensation);
 - b) la moyenne des résultats obtenus en langue I, langue II et mathématiques est de 4,00 au minimum;
 - c) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne générale, plus de quatre notes inférieures à 4;
 - d) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne générale, une note inférieure à 2.
@@ -258,9 +258,11 @@ Arrête:
 
 ###### Art. 26 …
 
-###### Art. 27 Dispositions transitoires
+###### Art. 27 Droit transitoire relatif à la modification du 7 janvier 2020
 
-<sup>1</sup> L'ancien droit s'applique aux élèves qui, durant l'année scolaire 2009/10, sont en classe terminale.
+<sup>1</sup> A l'exception des élèves redoublant la première année en 2020/21 ou la deuxième année en 2021/22, les personnes ayant commencé leur formation avant l'année scolaire 2020/21 sont soumises à l'ancien droit.
+
+<sup>2</sup> L'élève qui reprend sa formation après une interruption est soumis‑e au droit applicable à la volée qu'il ou elle intègre.
 
 ###### Art. 28 ... (droit transitoire devenu sans objet)
 
@@ -300,6 +302,10 @@ BL/AGS 1998 f 179 / d 178
 | 09.12.2009 | Art. 27 | modifié | 01.01.2010 | 2009_134 |
 | 18.12.2012 | Art. 6 | modifié | 01.01.2013 | 2012_129 |
 | 30.11.2015 | Art. 24 | modifié | 01.01.2016 | 2015_120 |
+| 07.01.2020 | Art. 16 al. 1, a) | modifié | 01.08.2020 | 2020_002 |
+| 07.01.2020 | Art. 27 | titre modifié | 01.08.2020 | 2020_002 |
+| 07.01.2020 | Art. 27 al. 1 | modifié | 01.08.2020 | 2020_002 |
+| 07.01.2020 | Art. 27 al. 2 | introduit | 01.08.2020 | 2020_002 |
 
 # Tableau des modifications – Par article
 
@@ -315,10 +321,14 @@ BL/AGS 1998 f 179 / d 178
 | Art. 10 | modifié | 09.12.2009 | 01.01.2010 | 2009_134 |
 | Art. 12 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 13 | modifié | 09.12.2009 | 01.01.2010 | 2009_134 |
+| Art. 16 al. 1, a) | modifié | 07.01.2020 | 01.08.2020 | 2020_002 |
 | Art. 24 | modifié | 30.11.2015 | 01.01.2016 | 2015_120 |
 | Art. 26 | abrogé | 09.12.2009 | 01.01.2010 | 2009_134 |
 | Art. 27 | abrogé | 17.09.2001 | 01.09.2001 | BL/AGS 2001 f 375 / d 379 |
 | Art. 27 | modifié | 09.12.2009 | 01.01.2010 | 2009_134 |
+| Art. 27 | titre modifié | 07.01.2020 | 01.08.2020 | 2020_002 |
+| Art. 27 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_002 |
+| Art. 27 al. 2 | introduit | 07.01.2020 | 01.08.2020 | 2020_002 |
 | Art. 28 | modifié | 17.09.2001 | 01.09.2001 | BL/AGS 2001 f 375 / d 379 |
 | Art. 29 | modifié | 17.09.2001 | 01.09.2001 | BL/AGS 2001 f 375 / d 379 |
 | Art. 30 | modifié | 17.09.2001 | 01.09.2001 | BL/AGS 2001 f 375 / d 379 |

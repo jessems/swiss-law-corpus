@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.11/versions/6253/show_as_json"
+version: "2020-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.11/versions/6435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Gymnasialausbildung
 
 (GAR)
 
-vom 15.04.1998 (Fassung in Kraft getreten am 01.01.2016)
+vom 15.04.1998 (Fassung in Kraft getreten am 01.08.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -177,7 +177,7 @@ beschliesst:
 
 <sup>1</sup> Die Beförderung am Ende des 1. und 2. Jahres in die nächsthöhere Stufe ist erreicht, wenn:
 
-- a) der allgemeine Durchschnitt in allen Fächern mindestens 4,00 beträgt;
+- a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben (Grundsatz der doppelten Kompensation);
 - b) der Durchschnitt in der Erstsprache, der zweiten Landessprache und in Mathematik mindestens 4,00 beträgt;
 - c) bei allen Noten, die für den allgemeinen Durchschnitt mitgerechnet werden, nicht mehr als vier Noten unter 4 liegen;
 - d) bei allen Noten, die für den allgemeinen Durchschnitt mitgerechnet werden, keine Note unter 2 liegt.
@@ -258,9 +258,11 @@ beschliesst:
 
 ###### Art. 26 …
 
-###### Art. 27 Übergangsbestimmungen
+###### Art. 27 Übergangsrecht betreffend die Änderung vom 7. Januar 2020
 
-<sup>1</sup> Für Schülerinnen und Schüler, die im Schuljahr 2009/10 die Abschlussklasse besuchen, gilt bisheriges Recht.
+<sup>1</sup> Mit Ausnahme der Repetentinnen und Repetenten des ersten Studienjahres im Schuljahr 2020/21 oder des zweiten Studienjahres im Schuljahr 2021/22, bleiben die Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2020/21 begonnen haben, dem bisherigen Recht unterstellt.
+
+<sup>2</sup> Schülerinnen oder Schüler, die ihre Ausbildung nach einer Unterbrechung wiederaufnehmen, sind dem Recht unterstellt, das für die Jahrgangsklasse, in die sie eintreten, gilt.
 
 ###### Art. 28 ... (gegenstandslos gewordenes Übergangsrecht)
 
@@ -300,6 +302,10 @@ BL/AGS 1998 f 179 / d 178
 | 09.12.2009 | Art. 27 | geändert | 01.01.2010 | 2009_134 |
 | 18.12.2012 | Art. 6 | geändert | 01.01.2013 | 2012_129 |
 | 30.11.2015 | Art. 24 | geändert | 01.01.2016 | 2015_120 |
+| 07.01.2020 | Art. 16 Abs. 1, a) | geändert | 01.08.2020 | 2020_002 |
+| 07.01.2020 | Art. 27 | Titel geändert | 01.08.2020 | 2020_002 |
+| 07.01.2020 | Art. 27 Abs. 1 | geändert | 01.08.2020 | 2020_002 |
+| 07.01.2020 | Art. 27 Abs. 2 | eingefügt | 01.08.2020 | 2020_002 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -315,10 +321,14 @@ BL/AGS 1998 f 179 / d 178
 | Art. 10 | geändert | 09.12.2009 | 01.01.2010 | 2009_134 |
 | Art. 12 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 13 | geändert | 09.12.2009 | 01.01.2010 | 2009_134 |
+| Art. 16 Abs. 1, a) | geändert | 07.01.2020 | 01.08.2020 | 2020_002 |
 | Art. 24 | geändert | 30.11.2015 | 01.01.2016 | 2015_120 |
 | Art. 26 | aufgehoben | 09.12.2009 | 01.01.2010 | 2009_134 |
 | Art. 27 | aufgehoben | 17.09.2001 | 01.09.2001 | BL/AGS 2001 f 375 / d 379 |
 | Art. 27 | geändert | 09.12.2009 | 01.01.2010 | 2009_134 |
+| Art. 27 | Titel geändert | 07.01.2020 | 01.08.2020 | 2020_002 |
+| Art. 27 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_002 |
+| Art. 27 Abs. 2 | eingefügt | 07.01.2020 | 01.08.2020 | 2020_002 |
 | Art. 28 | geändert | 17.09.2001 | 01.09.2001 | BL/AGS 2001 f 375 / d 379 |
 | Art. 29 | geändert | 17.09.2001 | 01.09.2001 | BL/AGS 2001 f 375 / d 379 |
 | Art. 30 | geändert | 17.09.2001 | 01.09.2001 | BL/AGS 2001 f 375 / d 379 |
