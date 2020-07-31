@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.11"
 title: "Strassengesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/107436/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20332"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 732.11
 
 Strassengesetz (SG)
-vom 04.06.2008 (Stand 01.01.2020)
+vom 04.06.2008 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 34 der Kantonsverfassung 1), gestützt auf Artikel 7 Absatz 3 des Bundesgesetzes vom 4. Oktober 1985 über Fuss- und Wanderwege
@@ -248,35 +248,35 @@ Zum Landerwerb wird das Verfahren für Boden- und Waldverbesserungen
 oder für die Umlegung von Bauland angewendet, wenn und soweit dies im Interesse des Strassenbaus liegt oder nötig ist, um Beeinträchtigungen der bestimmungsgemässen Benützung des Bodens durch den Strassenbau zu beheben.
 2
 
-Die Bau-, Verkehrs- und Energiedirektion (BVE) kann verlangen, dass die für
-den Strassenbau notwendigen Landumlegungen durchgeführt werden. Ihr Begehren stellt einen wichtigen Grund im Sinne von Artikel 8 Absatz 1 des Geset zes vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)1) für die Durchführung eines Unternehmens von Amtes wegen
-dar.
+Die Bau- und Verkehrsdirektion (BVD) kann verlangen, dass die für den
+Strassenbau notwendigen Landumlegungen durchgeführt werden. Ihr Begehren stellt einen wichtigen Grund im Sinne von Artikel 8 Absatz 1 des Gesetzes
+vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen
+(VBWG)1) für die Durchführung eines Unternehmens von Amtes wegen dar. *
 3
 
 a
 b
 
+c
 1)
 
 Sie kann verlangen, dass
 Grundstücke des Gemeinwesens einzuwerfen sind,
 von den einbezogenen Grundstückflächen angemessene Abzüge zu machen sind und daraus das zum Bau von Strassen mit allgemeinem Durchgangsverkehr erforderliche Land vom Landumlegungsunternehmen gegen Ersatz des Verkehrswertes zur Verfügung zu stellen ist,
+infolge des Strassenbaus entstandene Mehrwerte von Grundstücken an
+die Entschädigung angerechnet werden.
 BSG 913.1
 
 732.11
-c
 
 6
-
-infolge des Strassenbaus entstandene Mehrwerte von Grundstücken an
-die Entschädigung angerechnet werden.
 
 Art. 20
 2. Vorzeitige Besitzeinweisung
 1
-Wenn mit dem Strassenbau vor Abschluss des Umlegungsverfahrens begonnen werden muss, kann die BVE die vorzeitige Besitzeinweisung verlangen.
+Wenn mit dem Strassenbau vor Abschluss des Umlegungsverfahrens begonnen werden muss, kann die BVD die vorzeitige Besitzeinweisung verlangen.
 Vor dem Entscheid hören die Umlegungsorgane die Betroffenen an und treffen
-die für die Bewertung des Landes erforderlichen Anordnungen.
+die für die Bewertung des Landes erforderlichen Anordnungen. *
 Art. 21
 3. Kosten
 1
@@ -304,6 +304,7 @@ Der Kanton plant die Kantonsstrassen mit dem Strassennetzplan.
 2
 
 Der Strassennetzplan stützt sich auf den kantonalen Richtplan, der die strategischen Vorgaben des Regierungsrates zur Siedlungs- und Verkehrsentwicklung enthält, und berücksichtigt die regionalen Gesamtverkehrs- und Siedlungskonzepte.
+
 1)
 
 BSG 721.0
@@ -379,7 +380,7 @@ Die wesentlichen Elemente des Strassennetzplanes sind Teil des kantonalen
 Richtplans. Darunter fallen insbesondere die kantonal und regional übergreifenden koordinationsbedürftigen Inhalte.
 4
 
-Die BVE erstellt und überarbeitet den Strassennetzplan.
+Die BVD erstellt und überarbeitet den Strassennetzplan. *
 
 3.2 Bewilligung von Strassen
 3.2.1 Erfordernis und Form der Bewilligung
@@ -439,7 +440,7 @@ Der Regierungsrat regelt das Verfahren durch Verordnung.
 Art. 32
 Zuständigkeiten
 1
-Die BVE erlässt den Strassenplan.
+Die BVD erlässt den Strassenplan. *
 2
 
 Der Strassenplan kann mit Beschwerde beim Regierungsrat angefochten
@@ -483,9 +484,9 @@ Insbesondere ist die Überbauung der für den Strassenbau ausgeschiedenen
 Flächen und des Bauverbotsstreifens (Art. 80) untersagt.
 2
 
-Sollen während der Sperrwirkung Bauten oder andere wertvermehrende Anlagen oder Vorkehren realisiert werden, so benötigen sie eine Ausnahmebewilligung der zuständigen Stelle der BVE. Werden die Bauvorschriften eingehalten,
+Sollen während der Sperrwirkung Bauten oder andere wertvermehrende Anlagen oder Vorkehren realisiert werden, so benötigen sie eine Ausnahmebewilligung der zuständigen Stelle der BVD. Werden die Bauvorschriften eingehalten,
 so wird die Bewilligung erteilt, wenn das Vorhaben den Strassenbau nicht
-erschwert oder verteuert und die spätere Beanspruchung des Bauverbotsstreifens nicht beeinträchtigt.
+erschwert oder verteuert und die spätere Beanspruchung des Bauverbotsstreifens nicht beeinträchtigt. *
 3
 
 Wenn die Grundeigentümerinnen und Grundeigentümer einen Schaden nachweisen, können sie nach Ablauf von zehn Jahren seit der Planauflage vom
@@ -700,7 +701,7 @@ Art. 57
 2. Verwendung
 1
 Über die Verwendung des Rahmenkredits befindet die zuständige Stelle der
-BVE.
+BVD. *
 2
 
 Der bauliche Unterhalt wird in der Investitionsrechnung abgerechnet.
@@ -890,9 +891,9 @@ vorsorgliche Massnahmen gegen Lawinen, Rutschungen, Erosion, Eis- und
 Steinschlag sowie die spezialgesetzlichen Bestimmungen über die Offenhaltung von Verkehrswegen bei Katastrophen und Notlagen.
 2
 
-Auf Kantonsstrassen ist die zuständige Stelle der BVE für die vorsorgliche
+Auf Kantonsstrassen ist die zuständige Stelle der BVD für die vorsorgliche
 Waldpflege zum unmittelbaren Schutze der Strasse und für das Freihalten des
-Lichtraumprofils verantwortlich.
+Lichtraumprofils verantwortlich. *
 Art. 74
 Duldungspflicht
 1
@@ -1105,10 +1106,10 @@ die Staatsbeiträge,
 die Signalisation und die Markierung.
 
 Art. 87
-Bau-, Verkehrs- und Energiedirektion
+Bau- und Verkehrsdirektion *
 1
-Die zuständige Stelle der BVE vollzieht die Gesetzgebung von Bund und
-Kanton, soweit die Gesetzgebung nicht andere Organisationseinheiten für zuständig erklärt.
+Die zuständige Stelle der BVD vollzieht die Gesetzgebung von Bund und
+Kanton, soweit die Gesetzgebung nicht andere Organisationseinheiten für zuständig erklärt. *
 Art. 88
 Gemeinden
 1
@@ -1122,24 +1123,24 @@ und die darauf gestützt erlassenen Verfügungen bei Gemeindestrassen, Privatstr
 Art. 89
 Aufsicht über die Gemeinden
 1
-Die zuständige Stelle der BVE beaufsichtigt den Vollzug dieses Gesetzes
-durch die Gemeinden.
+Die zuständige Stelle der BVD beaufsichtigt den Vollzug dieses Gesetzes
+durch die Gemeinden. *
 2
 
-Vernachlässigt eine Gemeinde trotz Mahnung ihre Vollzugspflichten und werden dadurch öffentliche Interessen gefährdet, so kann an ihrer Stelle die zuständige Stelle der BVE die erforderlichen Massnahmen treffen. Die Gemeinde
-trägt die Kosten.
+Vernachlässigt eine Gemeinde trotz Mahnung ihre Vollzugspflichten und werden dadurch öffentliche Interessen gefährdet, so kann an ihrer Stelle die zuständige Stelle der BVD die erforderlichen Massnahmen treffen. Die Gemeinde
+trägt die Kosten. *
 Art. 90
 Vereinbarungen im Zusammenhang mit Nationalstrassen
 1
 Der Regierungsrat kann mit dem Bund Leistungsvereinbarungen über Unterhalt und Betrieb der Nationalstrassen abschliessen. Er kann diese Kompetenz
-an die BVE übertragen.
+an die BVD übertragen. *
 2
 
 Der Regierungsrat kann durch Vertrag mit anderen Kantonen eine Trägerschaft für die gemeinsame Erfüllung dieser Aufgabe bilden.
 Art. 91
 Übertragung von kantonalen Aufgaben
 1
-Die zuständige Stelle der BVE kann Gemeinden oder Dritte mit Leistungsverträgen für den Vollzug dieses Gesetzes beiziehen.
+Die zuständige Stelle der BVD kann Gemeinden oder Dritte mit Leistungsverträgen für den Vollzug dieses Gesetzes beiziehen. *
 2
 
 Die Leistungen der Gemeinden oder von Dritten werden grundsätzlich nach
@@ -1237,26 +1238,91 @@ Beschluss
 04.06.2008
 01.02.2011
 10.02.2019
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 Inkrafttreten
 01.01.2009
 01.01.2012
 01.01.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
 Art. 51
 Art. 68 Abs. 1
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Art. 27 Abs. 4
+Art. 32 Abs. 1
+Art. 37 Abs. 2
+Art. 57 Abs. 1
+Art. 73 Abs. 2
+Art. 87
+Art. 87 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 2
+Art. 90 Abs. 1
+Art. 91 Abs. 1
 
 Änderung
 Erstfassung
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 08-131
 11-105
 19-077
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
 
 732.11
 
@@ -1265,25 +1331,90 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Art. 27 Abs. 4
+Art. 32 Abs. 1
+Art. 37 Abs. 2
 Art. 51
+Art. 57 Abs. 1
 Art. 68 Abs. 1
+Art. 73 Abs. 2
+Art. 87
+Art. 87 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 2
+Art. 90 Abs. 1
+Art. 91 Abs. 1
 
 Beschluss
 04.06.2008
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 01.02.2011
+24.06.2020
 10.02.2019
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 Inkrafttreten
 01.01.2009
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2012
+01.08.2020
 01.01.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 08-131
+20-065
+20-065
+20-065
+20-065
+20-065
 11-105
+20-065
 19-077
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065

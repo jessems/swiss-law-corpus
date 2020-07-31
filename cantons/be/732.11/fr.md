@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.11"
 title: "Strassengesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/107436/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20332"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les routes (LR)
-du 04.06.2008 (état au 01.01.2020)
+du 04.06.2008 (état au 01.08.2020)
 
 Le Grand Conseil du canton de Berne,
 en exécution de l’article 34 de la Constitution cantonale 1), vu l’article 7, alinéa 3
@@ -266,39 +266,38 @@ que le sol devant servir à la construction de la route soit utilisé conformém
 sa destination première.
 2
 
-La Direction des travaux publics, des transports et de l’énergie (TTE) peut
-exiger qu’il soit procédé aux remaniements parcellaires nécessaires à la
-construction de la route. Sa demande représente un juste motif au sens de l’article 8, alinéa 1 de la loi du 16 juin 1997 sur la procédure des améliorations foncières et forestières (LPAF)1) pour ordonner d’office la mise en œuvre d’un projet.
+La Direction des travaux publics et des transports (DTT) peut exiger qu’il soit
+procédé aux remaniements parcellaires nécessaires à la construction de la
+route. Sa demande représente un juste motif au sens de l’article 8, alinéa 1 de
+la loi du 16 juin 1997 sur la procédure des améliorations foncières et forestières (LPAF)1) pour ordonner d’office la mise en œuvre d’un projet. *
 3
 
 a
+b
 
 1)
 
 Elle peut exiger
 que des immeubles du domaine public soient inclus;
-
+que des réductions équitables de la surface des immeubles compris dans
+le remaniement parcellaire soient consenties et que le terrain ainsi cédé
+pour la construction de routes affectées au trafic général de transit soit bonifié à sa valeur vénale à l’entreprise de remaniement;
 RSB 913.1
 
 732.11
-b
-
 c
 
 6
 
-que des réductions équitables de la surface des immeubles compris dans
-le remaniement parcellaire soient consenties et que le terrain ainsi cédé
-pour la construction de routes affectées au trafic général de transit soit bonifié à sa valeur vénale à l’entreprise de remaniement;
 que la plus-value des immeubles résultant de la construction de la route
 soit déduite de l’indemnité.
 
 Art. 20
 2. Envoi en possession anticipé
 1
-S’il y a lieu de commencer les travaux avant la clôture de la procédure de remembrement, la TTE peut exiger l’envoi en possession anticipé. Avant de se
+S’il y a lieu de commencer les travaux avant la clôture de la procédure de remembrement, la DTT peut exiger l’envoi en possession anticipé. Avant de se
 prononcer, les services chargés du remembrement entendront les personnes
-concernées et prendront les dispositions nécessaires à l’estimation du terrain.
+concernées et prendront les dispositions nécessaires à l’estimation du terrain. *
 Art. 21
 3. Coûts
 1
@@ -325,17 +324,16 @@ le tribunal compétent en matière d’expropriation peut être saisi pour fixer
 Art. 24
 1
 Le canton planifie les routes cantonales au moyen du plan du réseau routier.
-
-7
-
-732.11
-
 2
 
 Le plan du réseau routier se fonde sur le plan directeur cantonal, qui contient
 les directives stratégiques du Conseil-exécutif relatives à l’évolution des zones
 urbanisées et des transports; il tient compte des conceptions régionales des
 transports et de l’urbanisation.
+
+7
+
+732.11
 
 3.1.2 Plan du réseau routier
 Art. 25
@@ -384,6 +382,12 @@ chiffre le besoin financier approximatif.
 
 Il harmonise la planification des routes avec toutes les autres planifications
 déterminantes pour les transports.
+Art. 27
+Décision et effet
+1
+Le Conseil-exécutif adopte le plan du réseau routier tous les huit ans. Il peut
+procéder à des adaptations plus tôt si certains projets l’exigent.
+
 1)
 
 RS 725.116.2
@@ -392,11 +396,6 @@ RS 725.116.2
 
 8
 
-Art. 27
-Décision et effet
-1
-Le Conseil-exécutif adopte le plan du réseau routier tous les huit ans. Il peut
-procéder à des adaptations plus tôt si certains projets l’exigent.
 2
 
 Il soumet l’arrêté concernant le plan du réseau routier ainsi que les adaptations de projets au sens de l’article 53 au Grand Conseil pour qu’il en prenne
@@ -407,7 +406,7 @@ Les éléments essentiels du plan du réseau routier font partie du plan directe
 cantonal. Sont concernés en particulier les contenus nécessitant une coordination au niveau cantonal et régional.
 4
 
-La TTE établit et remanie le plan du réseau routier.
+La DTT établit et remanie le plan du réseau routier. *
 
 3.2 Autorisation de routes
 3.2.1 Nécessité et forme de l’autorisation
@@ -439,21 +438,21 @@ participation ainsi qu’à la publication.
 3
 
 a
-b
 
 Il est exclu de renoncer à la publication
+
 lorsqu’il n’est pas possible de déterminer précisément les personnes en
 droit de former opposition, ou
+b
 lorsque des intérêts publics importants sont touchés.
+4
+Le Conseil-exécutif définit les petits projets et en règle la procédure par voie
+d’ordonnance.
 
 9
 
 732.11
 
-4
-
-Le Conseil-exécutif définit les petits projets et en règle la procédure par voie
-d’ordonnance.
 Art. 31
 
 3. Procédure simplifiée pour les modifications avant l’arrêté relatif
@@ -472,7 +471,7 @@ Le Conseil-exécutif règle la procédure par voie d’ordonnance.
 Art. 32
 Compétences
 1
-La TTE arrête le plan de route.
+La DTT arrête le plan de route. *
 2
 
 Le plan de route peut faire l’objet d’un recours auprès du Conseil-exécutif. Sa
@@ -516,9 +515,9 @@ la bande de terrain interdite à la construction (art. 80).
 
 Si des constructions, des installations ou d’autres mesures augmentant la valeur d’un bâtiment doivent être réalisées pendant la période d’interdiction de
 modification, une dérogation doit être accordée par le service compétent de la
-TTE. Si les prescriptions en matière de construction sont observées, l’autorisation sera accordée à condition que le projet ne rende pas plus difficile ou plus
+DTT. Si les prescriptions en matière de construction sont observées, l’autorisation sera accordée à condition que le projet ne rende pas plus difficile ou plus
 onéreuse la construction de la route ni ne gêne l’affectation ultérieure de la
-bande de terrain interdite à la construction.
+bande de terrain interdite à la construction. *
 3
 
 S’ils prouvent un dommage, les propriétaires fonciers peuvent exiger du canton, dix ans après la mise à l’enquête publique, qu’il achète les terrains concernés, ou qu’il les libère par suppression ou modification du plan de route.
@@ -734,7 +733,7 @@ route comme les ponts, les revêtements de chaussée et les dispositifs de balis
 Art. 57
 2. Emploi
 1
-Le service compétent de la TTE décide de l’usage du crédit-cadre.
+Le service compétent de la DTT décide de l’usage du crédit-cadre. *
 2
 
 Les coûts du gros entretien sont débités au compte des investissements.
@@ -939,8 +938,8 @@ visant à garantir la viabilité des voies de transport en cas de catastrophes e
 dans les situations d’urgence sont applicables.
 2
 
-En ce qui concerne les routes cantonales, le service compétent de la TTE assure l’entretien des forêts à titre préventif pour la protection directe de la route
-et garantit le profil d’espace libre.
+En ce qui concerne les routes cantonales, le service compétent de la DTT assure l’entretien des forêts à titre préventif pour la protection directe de la route
+et garantit le profil d’espace libre. *
 Art. 74
 Obligation de tolérer
 1
@@ -1158,11 +1157,11 @@ les subventions cantonales,
 la signalisation et le marquage.
 
 Art. 87
-Direction des travaux publics, des transports et de l’énergie
+Direction des travaux publics et des transports *
 1
-Le service compétent de la TTE exécute la législation de la Confédération et
+Le service compétent de la DTT exécute la législation de la Confédération et
 du canton, pour autant que la loi ne déclare pas compétentes d’autres unités
-administratives.
+administratives. *
 Art. 88
 Communes
 1
@@ -1174,18 +1173,17 @@ l’exécution n’incombe pas au canton.
 Art. 89
 Surveillance exercée sur les communes
 1
-Le service compétent de la TTE exerce la surveillance de l’application de la
-présente loi par les communes.
+Le service compétent de la DTT exerce la surveillance de l’application de la
+présente loi par les communes. *
 2
 
 Si une commune néglige, en dépit d’une sommation, ses devoirs d’exécution,
 et si de ce fait des intérêts publics sont mis en péril, le service compétent de la
-TTE peut prendre les mesures nécessaires à sa place. La commune en supporte les frais.
+DTT peut prendre les mesures nécessaires à sa place. La commune en supporte les frais. *
 Art. 90
 Accords en rapport avec les routes nationales
 1
-Le Conseil-exécutif peut passer avec la Confédération des accords de prestations portant sur l’entretien et l’exploitation des routes nationales. Il peut déléguer cette compétence à la Direction des travaux publics, des transports et de
-l’énergie.
+Le Conseil-exécutif peut passer avec la Confédération des accords de prestations portant sur l’entretien et l’exploitation des routes nationales. Il peut déléguer cette compétence à la Direction des travaux publics et des transports. *
 2
 
 Il peut constituer, au moyen d’un contrat passé avec d’autres cantons, un organisme pour exécuter cette tâche en commun.
@@ -1197,8 +1195,8 @@ Il peut constituer, au moyen d’un contrat passé avec d’autres cantons, un o
 Art. 91
 Délégation de tâches cantonales
 1
-Le service compétent de la TTE peut avoir recours aux communes ou à des
-tiers pour l’exécution de la présente loi au moyen de contrats de prestations.
+Le service compétent de la DTT peut avoir recours aux communes ou à des
+tiers pour l’exécution de la présente loi au moyen de contrats de prestations. *
 2
 
 Les prestations des communes ou des tiers sont en principe indemnisées selon des tarifs fixés au préalable.
@@ -1292,11 +1290,37 @@ Décision
 04.06.2008
 01.02.2011
 10.02.2019
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 Entrée en vigueur
 01.01.2009
 01.01.2012
 01.01.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Elément
 
@@ -1307,14 +1331,53 @@ Référence ROB
 Texte législatif
 Art. 51
 Art. 68 al. 1
+Art. 19 al. 2
+Art. 20 al. 1
+Art. 27 al. 4
+Art. 32 al. 1
+Art. 37 al. 2
+Art. 57 al. 1
+Art. 73 al. 2
+Art. 87
+Art. 87 al. 1
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 90 al. 1
+Art. 91 al. 1
 
 première version
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 08-131
 11-105
 19-077
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
 
 732.11
 
@@ -1326,26 +1389,91 @@ Elément
 Décision
 
 Texte législatif
+Art. 19 al. 2
+Art. 20 al. 1
+Art. 27 al. 4
+Art. 32 al. 1
+Art. 37 al. 2
 Art. 51
+Art. 57 al. 1
 Art. 68 al. 1
+Art. 73 al. 2
+Art. 87
+Art. 87 al. 1
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 90 al. 1
+Art. 91 al. 1
 
 04.06.2008
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 01.02.2011
+24.06.2020
 10.02.2019
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 Entrée en vigueur
 01.01.2009
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2012
+01.08.2020
 01.01.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 08-131
+20-065
+20-065
+20-065
+20-065
+20-065
 11-105
+20-065
 19-077
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
