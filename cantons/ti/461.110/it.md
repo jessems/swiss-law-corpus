@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "461.110"
 title: "Regolamento della legge sullo sport e l’attività fisica"
 lang: "it"
-version: "2019-03-29"
-source: "https://www.lexfind.ch/tolv/131377/it"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189662/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23369"
 format: "pdf"
 ---
@@ -106,9 +106,10 @@ offrono formazioni specifiche agli allievi superdotati con rimborso della tassa 
 secondo l’accordo intercantonale sulle scuole che offrono delle formazioni specifiche per allievi
 superdotati del 20 febbraio 2003;4
 c) organizza programmi finalizzati a rendere compatibile la scolarizzazione di talenti con l’attività
-sportiva mediante misure come le deroghe all’orario scolastico, gli esoneri da lezioni, l’assenza
-controllata, le convenzioni fra scuole e federazioni sportive, i percorsi scolastici specializzati, la
-consulenza e l’accompagnamento agli attori che operano in questo ambito;
+sportiva mediante misure come le sezioni per sportivi/artisti, le deroghe all’orario scolastico, gli
+esoneri da lezioni, l’assenza controllata, le convenzioni fra scuole e federazioni sportive, i
+percorsi scolastici specializzati, la consulenza e l’accompagnamento agli attori che operano in
+questo ambito;5
 d) mette a disposizione gli impianti sportivi di proprietà del Cantone.
 Capitolo settimo
 Attività di guida alpina e attività a rischio sottoposte ad autorizzazione
@@ -116,7 +117,7 @@ Autorità competente per l’autorizzazione
 1Le autorizzazioni previste dalla legge federale concernente l’attività di guida alpina e
 Art. 10
 l’offerta di altre attività a rischio del 17 dicembre 2010 e dalle relative disposizioni esecutive sono
-rilasciate, sospese e/o revocate dall’Ufficio dello sport.5
+rilasciate, sospese e/o revocate dall’Ufficio dello sport.6
 2Le tasse sono quelle massime previste dalle norme federali.
 3I controlli sulle attività sottoposte ad autorizzazione sono di competenza della Polizia cantonale.
 
@@ -124,16 +125,18 @@ Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
 Cpv. introdotto dal R 22.11.2017; in vigore dal 24.11.2017 - BU 2017, 416.
 3 Cpv. introdotto dal R 22.11.2017; in vigore dal 24.11.2017 - BU 2017, 416.
 4 Lett. modificata dal R 15.4.2015; in vigore dal 1.6.2015 - BU 2015, 199.
-5 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
+5 Lett. modificata dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 118.
+6 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
 1
 2
 
 2
 
 461.110
+
 Limitazione di accesso alle zone a valle
 di impianti idroelettrici
-Art. 116 1Sono vietate tutte le attività a rischio definite dalla legislazione federale in materia, lungo
+Art. 117 1Sono vietate tutte le attività a rischio definite dalla legislazione federale in materia, lungo
 l’alveo dei fiumi a valle degli impianti idroelettrici tra l’imbrunire ma al massimo alle 22.00 e le 08.00.
 2Prima di entrare nell’alveo, i praticanti di attività a rischio si annunciano telefonicamente al gestore
 dell’impianto idroelettrico e si attengono alle indicazioni impartite. Essi agiscono conformemente alle
@@ -157,12 +160,11 @@ Entrata in vigore
 Art. 13
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
 ed entra in vigore il 1° maggio 2014.
-
 Pubblicato nel BU 2014, 167.
 
 Art. modificato dal R 27.3.2019; in vigore dal 29.3.2019 - BU 2019, 108; precedente modifica: BU 2014,
 473.
 
-6
+7
 
 3
