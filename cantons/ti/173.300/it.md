@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.300"
 title: "Legge sugli stipendi degli impiegati dello Stato e dei docenti"
 lang: "it"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182542/it"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/192191/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21059"
 format: "pdf"
 ---
@@ -199,8 +199,7 @@ fa stato anche per le interruzioni di servizio non pagate.
 4Il docente matura l’aumento all’inizio dell’anno scolastico se nel precedente anno scolastico ha
 compiuto ininterrottamente almeno 4 mesi di servizio. Questa regola fa stato anche per le
 interruzioni di servizio non pagate.
-Aumenti annuali: mancata concessione
-per inadempienza
+Aumenti annuali: mancata concessione per inadempienza
 1Se le prestazioni del dipendente sono insufficienti, l’autorità di nomina può bloccare
 Art. 13
 l’aumento annuale mediante decisione formale.
@@ -245,6 +244,7 @@ c) autorizzare la partecipazione a particolari corsi di formazione o di perfezio
 professionali;
 d) valutare la possibilità di concedere modalità più flessibili di svolgere il lavoro in funzione del
 compito e della funzione.
+
 3
 
 173.300
@@ -272,9 +272,9 @@ rapporto d’impiego con lo Stato.
 computati negli anni di servizio.
 3Gli anni di apprendistato o praticantato non vengono computati quali anni di servizio presso lo
 Stato.
-4Gli anni di servizio prestati come docente delle scuole comunali elementari e dell’infanzia del
-Cantone Ticino sono di regola riconosciuti come anni di servizio in caso di assunzione nelle scuole
-cantonali.
+4Gli anni di servizio prestati come docente delle scuole comunali ticinesi sono riconosciuti in caso
+di cambiamento di datore di lavoro pubblico e lo sono di regola in caso di assunzione nelle scuole
+cantonali.1
 Gratifiche per anzianità di servizio
 1Dopo venti anni di servizio e successivamente ogni cinque anni, al dipendente può
 Art. 22
@@ -305,16 +305,19 @@ Art. 26
 categoria superiore, ha diritto, a contare dal primo giorno, per una supplenza effettiva di durata
 superiore a 3 mesi, a un’indennità nei limiti stabiliti dal regolamento.
 2Per i docenti sono applicabili le norme del regolamento specifico per le supplenze docenti.
-Indennità d’uscita in caso di scioglimento
-del rapporto d’impiego
+Indennità d’uscita in caso di scioglimento del rapporto d’impiego
+
+1
+
+4
+
+Cpv. modificato dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 349.
+
+173.300
 1In caso di scioglimento del rapporto d’impiego per disdetta secondo l’art. 60 cpv. 3 lett.
 Art. 27
 a) e b) LORD, il dipendente ha diritto ad un’indennità d’uscita.
-4
-
-173.300
 2L’indennità riconosciuta al dipendente è calcolata secondo la formula seguente:
-
 18 mensilità x anni interi di servizio prestati
 30
 3Determinante ai fini del conteggio è l’ultimo stipendio mensile.
@@ -323,6 +326,7 @@ a) e b) LORD, il dipendente ha diritto ad un’indennità d’uscita.
 uscita pari a una volta e mezzo quella prevista dal cpv. 2.
 6Per i docenti delle scuole elementari e delle scuole dell’infanzia lo scioglimento del rapporto
 d’impiego di cui al cpv. 1, è da intendere presso lo stesso datore di lavoro.
+
 Rifiuto dell’indennità di uscita
 Art. 28
 L’indennità d’uscita non è concessa nei casi in cui il dipendente rifiuti senza motivi validi
@@ -337,8 +341,7 @@ a) il coniuge o partner registrato;
 b) i figli, per i quali il dipendente percepisce assegni per figli come da art. 25.
 CAPITOLO III
 Stipendio in caso di assenza
-Diritto allo stipendio in caso di assenza per malattia
-o infortunio non professionali
+Diritto allo stipendio in caso di assenza per malattia o infortunio non professionali
 1In caso di assenza per malattia o per infortunio non professionali, anche discontinui,
 Art. 30
 comprovati da certificato medico, il dipendente percepisce lo stipendio calcolato in base al proprio
@@ -352,8 +355,7 @@ di osservazione di 900 giorni, oppure a fronte di una decisione dell’Istituto 
 riconoscimento di una rendita intera di invalidità, il pagamento dello stipendio cessa in ogni caso.
 4Lo stipendio dei docenti, per tutte le inabilità lavorative durante l’anno scolastico, è calcolato in
 proporzione alla durata della scuola.
-Diritto allo stipendio in caso di assenza per malattia
-o infortunio professionali
+Diritto allo stipendio in caso di assenza per malattia o infortunio professionali
 1In caso di assenza per malattia o infortunio professionali o per evento di cui risponde
 Art. 31
 l’assicurazione militare, il dipendente percepisce lo stipendio calcolato in base al suo grado
@@ -390,8 +392,7 @@ alle prestazioni richieste per la funzione, l’autorità di nomina modifica il 
 le nuove condizioni.
 4Restano riservate le norme per il trasferimento a funzione inferiore.
 
-Riduzione dello stipendio in periodo di malattia
-o infortunio causati da colpa
+Riduzione dello stipendio in periodo di malattia o infortunio causati da colpa
 1Il diritto allo stipendio può essere ridotto o soppresso se il dipendente ha cagionato la
 Art. 34
 malattia o l’infortunio intenzionalmente o per grave negligenza, si è consapevolmente esposto a un
@@ -399,9 +400,8 @@ pericolo straordinario, ha compiuto un’azione temeraria, oppure se ha commesso
 delitto.
 2Sono inoltre applicabili i principi enunciati nella legislazione federale in materia di assicurazione
 infortuni e di assicurazione militare.
-Diritto allo stipendio in caso di assenza per
-servizio obbligatorio
-Art. 351 1In caso di interruzione del lavoro dovuta a servizio militare o simili, di tipo obbligatorio,
+Diritto allo stipendio in caso di assenza per servizio obbligatorio
+Art. 352 1In caso di interruzione del lavoro dovuta a servizio militare o simili, di tipo obbligatorio,
 è versato lo stipendio integrale.
 2Sono considerati servizio obbligatorio:
 a) la scuola reclute;
@@ -410,8 +410,8 @@ c) i corsi di ripetizione;
 d) il servizio della Croce Rossa;
 e) la protezione civile obbligatoria;
 f) il servizio civile sostitutivo.
-Indennità perdita di guadagno2
-Art. 363 Tutte le indennità per perdita di guadagno previste dalla legge sono versate al datore di
+Indennità perdita di guadagno3
+Art. 364 Tutte le indennità per perdita di guadagno previste dalla legge sono versate al datore di
 lavoro.
 Surrogazione
 1Le indennità giornaliere o le rendite dell’assicurazione federale per l’invalidità, le rendite
@@ -432,23 +432,24 @@ diffida.
 sull’esecuzione e sul fallimento; restano riservate le compensazioni a seguito di danni causati
 intenzionalmente o per negligenza grave.
 Recupero in caso di compensi non dovuti
+1Nel caso in cui un dipendente abbia beneficiato di compensi salariali oppure indennità
+Art. 39
+ai quali non aveva diritto, tale importo in eccesso deve essere reso al datore di lavoro.
 Art. modificato dalla L 18.11.2019; in vigore dal 1.2.2020 - BU 2020, 23.
 Nota marginale modificata dalla L 18.11.2019; in vigore dal 1.2.2020 - BU 2020, 23.
-3 Art. modificato dalla L 18.11.2019; in vigore dal 1.2.2020 - BU 2020, 23.
-1
+4 Art. modificato dalla L 18.11.2019; in vigore dal 1.2.2020 - BU 2020, 23.
 2
+3
 
 6
 
 173.300
-1Nel caso in cui un dipendente abbia beneficiato di compensi salariali oppure indennità
-Art. 39
-ai quali non aveva diritto, tale importo in eccesso deve essere reso al datore di lavoro.
 2Nel caso di difficoltà economica del dipendente e se ne è dimostrata la buona fede, l’autorità di
+
 nomina può rinunciare totalmente o parzialmente al recupero.
 3Il recupero è esigibile entro e non oltre cinque anni dal momento in cui il datore di lavoro ha preso
-conoscenza dell’esistenza di compensi salariali non dovuti.
 
+conoscenza dell’esistenza di compensi salariali non dovuti.
 CAPITOLO IV
 Contestazioni di natura pecuniaria
 Contestazioni di natura pecuniaria
@@ -502,12 +503,12 @@ b) calcolo dei giorni di malattia o di infortunio
 1Per i dipendenti che presentano un biennio di malattia o infortunio non professionale
 Art. 43
 aperto secondo la legge previgente, viene riportato nel nuovo sistema il numero di giorni di malattia
+o infortunio non professionale accumulati fino a quel momento e vengono successivamente applicati
+i nuovi disposti.
 
 7
 
 173.300
-o infortunio non professionale accumulati fino a quel momento e vengono successivamente applicati
-i nuovi disposti.
 2Per i dipendenti che presentano un’inabilità lavorativa al momento dell’entrata in vigore della
 presente legge, ma non sono in riduzione di stipendio, viene riportato nel nuovo sistema il numero
 di giorni di malattia o infortunio non professionale o infortunio professionale accumulati fino a quel
@@ -515,6 +516,7 @@ momento e vengono successivamente applicati i nuovi disposti.
 3Per i dipendenti che presentano un’inabilità lavorativa, come da art. 30, al momento dell’entrata in
 vigore della presente legge e che nel contempo sono in riduzione di stipendio, si applicano le
 disposizioni della legge previgente.
+
 c) rincaro
 Art. 44
 L’adeguamento al rincaro di cui all’art. 5 della presente legge è sospeso finché l’indice
@@ -527,11 +529,10 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge è pubblicata nel
 Art. 46
 Bollettino ufficiale delle leggi.
-2Il Consiglio di Stato ne stabilisce l’entrata in vigore.4
-
+2Il Consiglio di Stato ne stabilisce l’entrata in vigore.5
 Pubblicata nel BU 2017, 81.
 
-4
+5
 
 8
 
