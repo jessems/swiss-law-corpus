@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2014-09-16"
-source: "https://www.lexfind.ch/tolv/3003/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss betreffend
 Brückenangebote
-vom 26. Mai 2008 (Stand 16. September 2014)
+vom 26. Mai 2008 (Stand 1. August 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 der Schulverordnung vom 21. Juni 2004 (SchV), *
 beschliesst:
@@ -79,8 +79,9 @@ zu erwarten ist, dass das Brückenangebot erfolgreich absolviert werden kann;
 der Jugendliche motiviert ist für den Besuch des Brückenangebotes;
 das bisherige Verhalten genügend war.
 
-Die Beteiligung umfasst höchstens ein Brückenangebot. Die Standeskommission kann in Ausnahmefällen einen Beitrag für eine Wiederholung oder
-ein weiteres Brückenangebot bewilligen.
+Die Beteiligung umfasst ein oder mehrere Brückenangebote mit einer Dauer von insgesamt höchstens einem Jahr. Die Standeskommission kann in
+Ausnahmefällen einen Beitrag für eine Wiederholung oder ein weiteres
+Brückenangebot bewilligen. *
 2
 
 Fallen die Voraussetzungen für die kantonale Beteiligung dahin, kann das
@@ -215,35 +216,37 @@ Brückenangebote
 Art. A1-1
 1
 
-1.
+1. *
 
-2.
+2. *
 
-3.
+3. *
 
 4
 
-Angebote zur Vorbereitung zur beruflichen Grundbildung
+schulische Brückenangebote
 a)
 Berufsvorbereitungsjahr GBS St.Gallen
-b)
-Zehntes Schuljahr SBW Herisau
-c)
-Gestalterischer Vorkurs varwe Wil
-d)
-Integrationskurs für Fremdsprachige GBS St.Gallen
-Sprachaufenthalte
-a)
-Didac-Schulen
-b)
-Go2talk (Au-pair)
-c)
-Profilia (Au-pair)
-Berufspraktische, einjährige Angebote mit schulischem Anteil
-a)
+b) *
+…
+c) *
+…
+d) *
+…
+kombinierte Brückenangebote (berufspraktisch und schulisch)
+a) *
 Vorlehre GBS St.Gallen
-b)
+b) *
 Brücke AR
+c) *
+…
+Sprachaufenthalte
+a) *
+Didac-Schulen AG
+b) *
+go 2 talk (Au-pair)
+c) *
+Pro Filia (Au-pair)
 
 413.011
 
@@ -310,6 +313,139 @@ geändert
 
 -
 
+05.11.2019
+
+01.08.2020
+
+Art. 4 Abs. 2
+
+geändert
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1, 1. geändert
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+1., b)
+
+aufgehoben
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+1., c)
+
+aufgehoben
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+1., d)
+
+aufgehoben
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1, 2. geändert
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+2., a)
+
+geändert
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+2., b)
+
+geändert
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+2., c)
+
+aufgehoben
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1, 3. geändert
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+3., a)
+
+geändert
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+3., b)
+
+geändert
+
+2019-40
+
+05.11.2019
+
+01.08.2020
+
+Art. A1-1 Abs. 1,
+3., c)
+
+eingefügt
+
+2019-40
+
 5
 
 413.011
@@ -367,6 +503,16 @@ geändert
 
 -
 
+Art. 4 Abs. 2
+
+05.11.2019
+
+01.08.2020
+
+geändert
+
+2019-40
+
 Art. 7
 
 02.11.2010
@@ -376,5 +522,128 @@ Art. 7
 geändert
 
 -
+
+Art. A1-1 Abs. 1, 1. 05.11.2019
+
+01.08.2020
+
+geändert
+
+2019-40
+
+Art. A1-1 Abs. 1,
+1., b)
+
+05.11.2019
+
+01.08.2020
+
+aufgehoben
+
+2019-40
+
+Art. A1-1 Abs. 1,
+1., c)
+
+05.11.2019
+
+01.08.2020
+
+aufgehoben
+
+2019-40
+
+Art. A1-1 Abs. 1,
+1., d)
+
+05.11.2019
+
+01.08.2020
+
+aufgehoben
+
+2019-40
+
+Art. A1-1 Abs. 1, 2. 05.11.2019
+
+01.08.2020
+
+geändert
+
+2019-40
+
+Art. A1-1 Abs. 1,
+2., a)
+
+05.11.2019
+
+01.08.2020
+
+geändert
+
+2019-40
+
+Art. A1-1 Abs. 1,
+2., b)
+
+05.11.2019
+
+01.08.2020
+
+geändert
+
+2019-40
+
+Art. A1-1 Abs. 1,
+2., c)
+
+05.11.2019
+
+01.08.2020
+
+aufgehoben
+
+2019-40
+
+Art. A1-1 Abs. 1, 3. 05.11.2019
+
+01.08.2020
+
+geändert
+
+2019-40
+
+Art. A1-1 Abs. 1,
+3., a)
+
+05.11.2019
+
+01.08.2020
+
+geändert
+
+2019-40
+
+Art. A1-1 Abs. 1,
+3., b)
+
+05.11.2019
+
+01.08.2020
+
+geändert
+
+2019-40
+
+Art. A1-1 Abs. 1,
+3., c)
+
+05.11.2019
+
+01.08.2020
+
+eingefügt
+
+2019-40
 
 6
