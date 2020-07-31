@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.192"
 title: "Promotionsordnung für die Fachmittelschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/113155/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20927"
 format: "pdf"
 ---
@@ -14,21 +14,19 @@ Kanton Zug
 414.192
 
 Promotionsordnung für die Fachmittelschule
-Vom 16. März 2005 (Stand 1. August 2010)
+Vom 16. März 2005 (Stand 1. August 2020)
 
-Die Schulkommission der Fachmittelschule,
-gestützt auf § 5 Abs. 3 des Gesetzes über die kantonalen Schulen vom
-27. September 19901),
+Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
+gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom
+27. September 19901), *
 beschliesst:
 § 1*
 Zeugnis
 1
-Pro Semester und Fach werden, mündlich und/oder schriftlich, mindestens
-zwei Arbeiten beurteilt. Bei Fächern mit drei und mehr Wochenlektionen
-entsprechend mehr. Die Leistungsbeurteilungen erfolgen auf einer Notenskala von 1 bis 6.
+Die Leistungsbeurteilungen erfolgen auf einer Notenskala von 1 bis 6. *
 2
 Die Fachnoten ergeben sich aus dem arithmetischen Mittel der einzelnen
-Beurteilungen und werden auf die Dezimalstelle gerundet.
+Beurteilungen und werden auf halbe Noten gerundet. *
 3
 Die Lernenden erhalten am Ende des ersten Semesters jedes Schuljahres
 ein Notenzeugnis mit informativem Charakter; es ist nicht promotionswirksam. Das Zeugnis enthält Angaben über die Leistungen in den einzelnen Fächern für das abgelaufene Semester und bestätigt den Besuch des Unterrichts in weiteren Fächern.
@@ -39,7 +37,8 @@ Schüler von der Schulleitung schriftlich mitgeteilt. Zudem führt die zuständi
 zur Klärung der Gründe und über die allenfalls zu treffenden Massnahmen.
 5
 Am Ende des zweiten Semesters jedes Schuljahres erhalten die Lernenden
-das promotionswirksame Jahreszeugnis. Es enthält auch den Promotionsentscheid. Die Jahresnote in den einzelnen Fächern entspricht dem arithmetischen Mittel aus allen erteilten Prüfungsnoten und wird auf die Dezimalstelle gerundet.
+das promotionswirksame Jahreszeugnis. Es enthält auch den Promotionsentscheid. Die Jahresnote in den einzelnen Fächern entspricht dem arithmetischen Mittel aus allen erteilten Prüfungsnoten und wird auf halbe Noten gerundet. *
+§ 2 a.F. * …
 
 1)
 
@@ -50,7 +49,6 @@ GS 28, 401
 1
 
 414.192
-§ 2 a.F. * …
 § 2
 Promotionsentscheide
 1
@@ -65,20 +63,17 @@ Die Entscheide basieren auf den Beurteilungen gemäss § 1. Beurteilungsperiode 
 Promotionsfächer
 1
 Promotionsfächer in der 1. Klasse sind Deutsch, zwei Fremdsprachen (aus
-Englisch, Italienisch, Französisch), Informatik, Medienkunde, Mathematik,
-Integrierte Naturwissenschaften, Physik, Geschichte, Gesellschaftskunde,
-Psychologie, Sport sowie das Mittel der Einzelwertungen aus Gestalten/Musik/Kunstgeschichte.
+Englisch, Italienisch, Französisch), das Mittel der Einzelwertungen aus Informatik/Medienkunde, Mathematik, Integrierte Naturwissenschaften, Physik, Geschichte, Gesellschaftskunde, Psychologie, Sport sowie das Mittel
+der Einzelwertungen aus Gestalten/Musik/Kunstgeschichte. *
 2
 Promotionsfächer in der 2. Klasse im Berufsfeld Gesundheit sind Deutsch,
-zwei Fremdsprachen (aus Englisch, Italienisch, Französisch),Mathematik,
+zwei Fremdsprachen (aus Englisch, Italienisch, Französisch), Mathematik,
 Integrierte Naturwissenschaften, Geschichte, Volkswirtschaft/Betriebswirtschaft/Recht, Philosophie, das Mittel der Einzelwertungen aus
-Gestalten/Musik/Kunstgeschichte, Sport, sowie die folgenden berufsfeldbezogenen Fächer: Gesundheitslehre, Chemie, Gesellschaftskunde und
-Psychologie.
+Gestalten/Musik/Kunstgeschichte, Sport, sowie die folgenden berufsfeldbezogenen Fächer: Chemie, Gesellschaftskunde und Psychologie. *
 3
-Promotionsfächer in der 2. Klasse im Berufsfeld Pädagogik und Soziales
-sind Deutsch, zwei Fremdsprachen (aus Englisch, Italienisch, Französisch),
-Mathematik, Integrierte Naturwissenschaften, Gesundheitslehre, Geschichte, Volkswirtschaft/Betriebswirtschaft/Recht, Philosophie, Sport, sowie die
-folgenden berufsfeldbezogenen Fächer: das Mittel der Einzelwertungen Gestalten/Musik/Kunstgeschichte, Gesellschaftskunde, Psychologie, Chemie.
+Promotionsfächer in der 2. Klasse im Berufsfeld Pädagogik und Soziale
+Arbeit sind Deutsch, zwei Fremdsprachen (aus Englisch, Italienisch, Französisch), Mathematik, Integrierte Naturwissenschaften, Geschichte, Volkswirtschaft/Betriebswirtschaft/Recht, Philosophie, Sport, sowie die folgenden berufsfeldbezogenen Fächer: das Mittel der Einzelwertungen
+Gestalten/Musik/Kunstgeschichte, Gesellschaftskunde, Psychologie, Chemie. *
 § 4
 Promotionsbedingungen
 1
@@ -87,6 +82,7 @@ höhere Klasse befördert, wenn
 a) der Durchschnitt der Fachnoten mindestens 4,0 beträgt;
 b) höchstens drei Fachnoten ungenügend sind;
 c) das Zeugnis nicht mehr als zwei Mangelpunkte aufweist. Die Mangelpunkte ergeben sich aus der Differenz zwischen der Note 4 und tieferen Werten.
+
 2
 
 414.192
@@ -158,6 +154,13 @@ Beschluss
 26.09.2007
 22.12.2008
 17.09.2010
+10.04.2020
+10.04.2020
+10.04.2020
+10.04.2020
+10.04.2020
+10.04.2020
+10.04.2020
 
 Inkrafttreten
 01.08.2005
@@ -165,6 +168,13 @@ Inkrafttreten
 06.10.2007
 01.01.2009
 01.08.2010
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -172,6 +182,13 @@ Erlass
 § 2 a.F.
 §8
 §3
+Ingress
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 5
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
 
 Änderung
 Erstfassung
@@ -179,6 +196,13 @@ totalrevidiert
 aufgehoben
 aufgehoben
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 28, 401
@@ -186,6 +210,13 @@ GS 29, 347
 GS 29, 347
 GS 29, 1065
 GS 30, 611
+GS 2020/039
+GS 2020/039
+GS 2020/039
+GS 2020/039
+GS 2020/039
+GS 2020/039
+GS 2020/039
 
 5
 
@@ -194,37 +225,72 @@ GS 30, 611
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 §1
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 5
 § 2 a.F.
 §3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
 §8
 
 6
 
 Beschluss
 16.03.2005
+10.04.2020
 26.09.2007
+10.04.2020
+10.04.2020
+10.04.2020
 26.09.2007
 17.09.2010
+10.04.2020
+10.04.2020
+10.04.2020
 22.12.2008
 
 Inkrafttreten
 01.08.2005
+01.08.2020
 06.10.2007
+01.08.2020
+01.08.2020
+01.08.2020
 06.10.2007
 01.08.2010
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2009
 
 Änderung
 Erstfassung
+geändert
 totalrevidiert
+geändert
+geändert
+geändert
 aufgehoben
 totalrevidiert
+geändert
+geändert
+geändert
 aufgehoben
 
 GS Fundstelle
 GS 28, 401
+GS 2020/039
 GS 29, 347
+GS 2020/039
+GS 2020/039
+GS 2020/039
 GS 29, 347
 GS 30, 611
+GS 2020/039
+GS 2020/039
+GS 2020/039
 GS 29, 1065
