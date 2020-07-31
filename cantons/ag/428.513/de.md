@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2757/show_as_json"
+version: "2020-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2861/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schulung von Kindern und Jugendlichen mit Behinderungen 
 
 (V Schulung und Förderung bei Behinderungen)
 
-Vom 08.11.2006 (Stand 01.01.2020)
+Vom 08.11.2006 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -316,7 +316,7 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Auf jeweils 100 Kinder, die eine Privatschule besuchen, werden der Gemeinde oder dem Sprachheilverband pro Schuljahr sechs Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. \*
+<sup>2</sup> Auf jeweils 100 Kinder, die einen privaten Kindergarten oder eine private Primarschule besuchen, werden der Gemeinde oder dem Sprachheilverband pro Schuljahr sechs Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. \*
 
 <sup>2<sup>bis</sup></sup> … \*
 
@@ -554,6 +554,7 @@ Dr. Grünenfelder
 | 20.03.2019 | 01.01.2020 | § 33 Abs. 2<sup>bis</sup> | aufgehoben | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 33 Abs. 3 | aufgehoben | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 34 | aufgehoben | 2019/6-01 |
+| 29.04.2020 | 01.08.2020 | § 33 Abs. 2 | geändert | 2020/9-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -690,6 +691,7 @@ Dr. Grünenfelder
 | § 33 Abs. 2 | 27.06.2012 | 01.08.2014 | geändert | 2012/7-16 |
 | § 33 Abs. 2 | 21.01.2015 | 01.08.2015 | geändert | 2015/2-03 |
 | § 33 Abs. 2 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
+| § 33 Abs. 2 | 29.04.2020 | 01.08.2020 | geändert | 2020/9-07 |
 | § 33 Abs. 2<sup>bis</sup> | 27.04.2011 | 01.08.2012 | eingefügt | 2011/3-22 |
 | § 33 Abs. 2<sup>bis</sup> | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
 | § 33 Abs. 3 | 20.03.2019 | 01.01.2020 | aufgehoben | 2019/6-01 |
