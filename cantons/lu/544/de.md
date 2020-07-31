@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/184750/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189619/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. August 2018)
+vom 3. März 2015 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -196,34 +196,21 @@ Fr. 465.–
 2.
 Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr
 auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-3.
-Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei
-anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
+3. * …
+3.1. * …
 1
 
 4
 
 Nr. 544
 
-3.1. * obligatorisches Instrument oder Gesang (nach Erfüllen der obligatorischen
-Schulzeit)
-Fr. 1030.–
-3.2. * erstes freiwilliges Instrument oder Gesang
-Fr. 1030.–
-3.3. zweites freiwilliges Instrument oder Gesang
-Fr. 2100.–
-4.
-Instrumental- oder Gesangsunterricht für Lernende mit Schwerpunktfach
-Musik, Lernende von Musikklassen (exkl. allfällige Instrumentenmiete):
-4.1. * obligatorisches Instrument oder Gesang pro Lektion von 60 Minuten (nach
-Erfüllen der obligatorischen Schulzeit)
-Fr. 1030.–
-4.2. * freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für erstes freiwilliges Instrument oder Gesang
-Fr. 1030.–
-4.3. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für zweites freiwilliges Instrument oder Gesang
-Fr. 2100.–
-5.
-Für Lernende von Musikklassen bleiben für den Besuch von weiteren Musikfächern an der Musikhochschule Luzern besondere Anordnungen vorbehalten.
+3.2. * …
+3.3. * …
+4. * …
+4.1. * …
+4.2. * …
+4.3. * …
+5. * …
 6.
 Mahlzeitenbeiträge (hauswirtschaftlicher Unterricht), pro Jahreskurs
 Fr. 140.–
@@ -265,13 +252,7 @@ Gebühr für die Aufnahmeprüfung
 Fr. 70.–
 b. * Gebühr für das gestalterische Aufnahmeverfahren in die Fachklasse Grafik
 Fr. 125.–
-
-Nr. 544
-
-5
-
 2
-
 Es werden pro Schuljahr sowie für einsemestrige Bildungsgänge folgende Schulgelder
 erhoben: *
 a.
@@ -279,29 +260,16 @@ Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
 Fr. 465.–
 b.
 Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-c.
-Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer
-Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-1. * obligatorisches Instrument oder Gesang
-Fr. 1030.–
-2. * erstes freiwilliges Instrument oder Gesang
-Fr. 1030.–
-3.
-zweites freiwilliges Instrument oder Gesang
-Fr. 2100.–
-d.
-Instrumental- oder Gesangsunterricht für Lernende von Fachmittelschulen mit
-Profil Musik (exkl. allfällige Instrumentenmiete):
-1. * obligatorisches Instrument oder Gesang, pro Lektion von 60 Minuten
-Fr. 1030.–
-2. * freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim ersten freiwilligen Instrument oder Gesang
-Fr. 1030.–
-3.
-freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim zweiten freiwilligen Instrument oder Gesang
-Fr. 2100.–
+c. * …
+d. * …
 e.
 Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik
 Fr. 150.–
+
+Nr. 544
+
+5
+
 f. * Grundlagenkurs Grafik
 Fr. 580.–
 3
@@ -343,14 +311,7 @@ unentgeltlich
 2.
 Lernende ohne Lehrvertrag
 Fr. 200.–
-1
-
-6
-b. *
-
-Nr. 544
-
-Schulbesuch
+b. * Schulbesuch
 1.
 Lernende mit einem Lehrvertrag
 unentgeltlich
@@ -372,6 +333,12 @@ b. * Aufnahmeprüfung
 Fr. 70.–
 1. * …
 2. * …
+1
+
+6
+
+Nr. 544
+
 2.1. * …
 2.2. * …
 c. * Anmeldung und Repetition
@@ -399,8 +366,6 @@ b. * Kantone, welche der Berufsfachschulvereinbarung nicht beigetreten sind: Bei
 wie er von diesen beziehungsweise ihren Schulen in Rechnung gestellt wird, mindestens aber in der Höhe des anwendbaren Betrags der Berufsfachschulvereinbarung.
 4
 …*
-
-Nr. 544
 5
 
 …*
@@ -408,8 +373,6 @@ Nr. 544
 6
 
 …*
-
-7
 
 § 7
 
@@ -448,6 +411,10 @@ Fr. 465.–
 Fr. 350.–
 Fr. 175.–
 
+Nr. 544
+
+7
+
 2 Prüfungs-, Diplom-, Zeugnis-, Zertifikats- und
 Bescheinigungsgebühren
 § 10
@@ -465,6 +432,9 @@ Fr. 70.–
 3.
 Master-Diplomprüfungen, pro Semester (insgesamt maximal Fr. 210.–)
 Fr. 70.–
+3.bis * Master-Diplomprüfungen im Masterstudiengang Joint Medical Master der
+Universitäten Luzern und Zürich, pro Studienjahr
+Fr. 160.–
 4.
 Doktorat
 Fr. 120.–
@@ -482,16 +452,10 @@ Pädagogische Hochschule Luzern:
 1.
 Aufnahmeprüfung
 Fr. 250.– (im Wiederholungsfall: Fr. 125.–)
-1
-
-8
-
-Nr. 544
 2.
-3.
-
 Bachelor-Abschlussprüfung
 Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
+3.
 Master-Abschlussprüfung, Prüfung Erweiterungsdiplom oder Lehrdiplom
 Sekundarstufe II
 Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
@@ -522,6 +486,7 @@ Fr. 250.–
 2
 Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist wird die Gebühr
 nicht zurückbezahlt.
+1
 
 § 11
 
@@ -536,7 +501,14 @@ Fr. 220.–
 c.
 Bescheinigung über abgelegte Prüfungen
 Fr. 100.–
+1
+
+8
+
+Nr. 544
+
 d.
+
 Nachträgliche Ausstellung von Duplikaten:
 1.
 Semesterzeugnisse pro Stück
@@ -544,7 +516,6 @@ Fr. 50.–
 2.
 alle übrigen Diplomzeugnisse, Zertifikate, Fachmittelschulausweise, Maturitäts-, Berufsmaturitäts- und Fachmaturitätszeugnisse
 Fr. 125.–
-1
 
 3 Allgemeine Bestimmungen
 § 12
@@ -555,10 +526,6 @@ zivilrechtliche Wohnsitz der gesetzlichen Vertreterinnen und Vertreter. Als Wohn
 auch ein unter der Schulgeldverordnung für das Schuljahr 2007/2008 begründeter
 Wohnsitz.
 1
-
-Nr. 544
-
-9
 
 § 13
 
@@ -578,18 +545,25 @@ höchstens 270 Franken erheben. *
 1
 
 § 14a *
-
-Geschwisterrabatt Instrumental- oder Gesangsunterricht
-Die Gymnasien, Fachmittelschulen, Wirtschaftsmittelschulen, die Gesundheitsmittelschule, die Informatikmittelschule und die Fachklasse Grafik gewähren einen Geschwisterrabatt für den obligatorischen oder den ersten freiwilligen Instrumental- oder Gesangsunterricht von je Fr. 100.– pro Lernenden oder Lernende.
-1
-
 § 15
+
+…
 
 Benützungsgebühren und Beiträge zur Schadendeckung
 Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden
 einen Beitrag von höchstens 50 Franken pro Jahr zur Deckung von Schäden aus Diebstählen und Entwendungen in den Schulgebäuden, aus Beschädigungen von Brillen im
 Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben. *
 1
+
+8
+9
+
+SRL Nr. 502
+SRL Nr. 432
+
+Nr. 544
+
+9
 
 § 16
 
@@ -610,16 +584,6 @@ der Gebühren für Aufnahmeverfahren und Prüfungen nicht erbringen, können von
 Schulleitungen abgewiesen werden.
 1
 
-8
-9
-
-SRL Nr. 502
-SRL Nr. 432
-
-10
-
-Nr. 544
-
 § 18
 
 Unzeitiger Ein- und Austritt ausserkantonaler Lernender
@@ -632,7 +596,7 @@ Austritt vor Beginn des zweiten Semesters wird die Hälfte des Schul- oder Studi
 § 19
 
 Aufnahmebestätigung und Abmeldung
-Die Schul- und Studiengelder, einschliesslich jener für den Instrumentalunterricht, werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt.
+Die Schul- und Studiengelder werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt. *
 1
 
 § 20
@@ -642,10 +606,8 @@ In Härtefällen können die Rektorate der Universität Luzern und der Pädagogi
 Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise
 erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz
 bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei
-ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Beim
-freiwilligen Instrumental- und Gesangsunterricht können die Schulleitungen das Schulgeld anteilsmässig erlassen, wenn besondere Gründe (Relegation, Schulaustritt, Arztzeugnis usw.) vorliegen. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen,
-ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen
-werden. *
+ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Werden
+Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. *
 1
 
 § 21
@@ -655,6 +617,10 @@ Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogra
 gelten die Studiengeldregelungen der entsprechenden Abkommen.
 1
 
+10
+
+Nr. 544
+
 § 22
 
 Gebühr für Mehraufwand
@@ -662,10 +628,6 @@ Die Schulleitungen und die schulischen Dienste können von Lernenden, Studierend
 und anderen Leistungsnachfragenden für schuldhaft verursachten Mehraufwand eine
 Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich angekündigt wurde.
 1
-
-Nr. 544
-
-11
 
 4 Schlussbestimmungen
 § 22a *
@@ -690,9 +652,9 @@ Die Verordnung tritt am 1. Juli 2015 in Kraft. Sie ist zu veröffentlichen.
 
 G 2007 517 (SRL Nr. 544)
 
-12
-
 Nr. 544
+
+11
 
 Änderungstabelle - nach Paragraf
 Element
@@ -702,16 +664,27 @@ Erlass
 § 2 Abs. 3, a.bis
 § 2 Abs. 3, c.bis
 § 2 Abs. 3bis
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.1.
 § 3 Abs. 1, b., 3.1.
 § 3 Abs. 1, b., 3.2.
+§ 3 Abs. 1, b., 3.2.
+§ 3 Abs. 1, b., 3.3.
+§ 3 Abs. 1, b., 4.
+§ 3 Abs. 1, b., 4.1.
 § 3 Abs. 1, b., 4.1.
 § 3 Abs. 1, b., 4.2.
+§ 3 Abs. 1, b., 4.2.
+§ 3 Abs. 1, b., 4.3.
+§ 3 Abs. 1, b., 5.
 § 3 Abs. 3
 §4
 § 4 Abs. 1, b.
 § 4 Abs. 2
+§ 4 Abs. 2, c.
 § 4 Abs. 2, c., 1.
 § 4 Abs. 2, c., 2.
+§ 4 Abs. 2, d.
 § 4 Abs. 2, d., 1.
 § 4 Abs. 2, d., 2.
 § 4 Abs. 2, f.
@@ -744,14 +717,7 @@ Erlass
 § 6 Abs. 4
 § 6 Abs. 5
 § 6 Abs. 6
-§ 10 Abs. 1, c.bis
-§ 11 Abs. 1, b.
-§ 14 Abs. 1
-§ 14a
-§ 15 Abs. 1
-§ 16 Abs. 1
-§ 20 Abs. 1
-§ 22a
+§ 10 Abs. 1, a., 3.bis
 
 Beschlussdatum
 03.03.2015
@@ -760,16 +726,27 @@ Beschlussdatum
 12.05.2015
 31.05.2016
 13.03.2018
+10.03.2020
 16.06.2017
+10.03.2020
 16.06.2017
+10.03.2020
+10.03.2020
+10.03.2020
 16.06.2017
+10.03.2020
 16.06.2017
+10.03.2020
+10.03.2020
+10.03.2020
 16.06.2017
 14.02.2017
 13.03.2018
 31.05.2016
+10.03.2020
 16.06.2017
 16.06.2017
+10.03.2020
 16.06.2017
 16.06.2017
 13.03.2018
@@ -802,14 +779,7 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
-13.03.2018
-13.03.2018
-16.06.2017
-16.06.2017
-13.03.2018
-31.05.2016
-13.03.2018
-19.09.2017
+07.04.2020
 
 Inkrafttreten
 01.07.2015
@@ -818,16 +788,27 @@ Inkrafttreten
 01.08.2015
 01.08.2016
 01.08.2018
+01.08.2020
 01.08.2017
+01.08.2020
 01.08.2017
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2017
+01.08.2020
 01.08.2017
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2017
 01.03.2017
 01.08.2018
 01.08.2016
+01.08.2020
 01.08.2017
 01.08.2017
+01.08.2020
 01.08.2017
 01.08.2017
 01.08.2018
@@ -835,39 +816,32 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2018
 01.08.2018
-01.08.2017
-01.08.2017
 01.08.2018
 01.08.2016
-01.08.2018
-01.08.2018
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2020
 
 Änderung
 Erstfassung
@@ -876,16 +850,27 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 geändert
+aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
+aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -918,13 +903,6 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 eingefügt
 
 Fundstelle G
@@ -934,16 +912,27 @@ G 2017-067
 G 2015 204
 G 2016 90
 G 2018-021
+G 2020-017
 G 2017-067
+G 2020-017
 G 2017-067
+G 2020-017
+G 2020-017
+G 2020-017
 G 2017-067
+G 2020-017
 G 2017-067
+G 2020-017
+G 2020-017
+G 2020-017
 G 2017-067
 G 2017-041
 G 2018-021
 G 2016 90
+G 2020-017
 G 2017-067
 G 2017-067
+G 2020-017
 G 2017-067
 G 2017-067
 G 2018-021
@@ -976,13 +965,73 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
+G 2020-030
+
+12
+Element
+§ 10 Abs. 1, c.bis
+§ 11 Abs. 1, b.
+§ 14 Abs. 1
+§ 14a
+§ 14a
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 19 Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 1
+§ 22a
+
+Nr. 544
+Beschlussdatum
+13.03.2018
+13.03.2018
+16.06.2017
+16.06.2017
+10.03.2020
+13.03.2018
+31.05.2016
+10.03.2020
+13.03.2018
+10.03.2020
+19.09.2017
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2017
+01.08.2017
+01.08.2020
+01.08.2018
+01.08.2016
+01.08.2020
+01.08.2018
+01.08.2020
+01.08.2018
+
+Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Fundstelle G
 G 2018-021
 G 2018-021
 G 2017-067
 G 2017-067
+G 2020-017
 G 2018-021
 G 2016 90
+G 2020-017
 G 2018-021
+G 2020-017
 G 2017-095
 
 Nr. 544
@@ -1047,6 +1096,10 @@ Beschlussdatum
 13.03.2018
 13.03.2018
 13.03.2018
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
 
 Inkrafttreten
 01.07.2015
@@ -1105,6 +1158,10 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -1163,6 +1220,10 @@ Erlass
 § 11 Abs. 1, b.
 § 15 Abs. 1
 § 20 Abs. 1
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.1.
+§ 3 Abs. 1, b., 3.2.
+§ 3 Abs. 1, b., 3.3.
 
 Änderung
 Erstfassung
@@ -1221,6 +1282,10 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Fundstelle G
 G 2015 94
@@ -1279,3 +1344,74 @@ G 2018-021
 G 2018-021
 G 2018-021
 G 2018-021
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-017
+
+14
+Beschlussdatum
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+10.03.2020
+07.04.2020
+
+Nr. 544
+Inkrafttreten
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Element
+§ 3 Abs. 1, b., 4.
+§ 3 Abs. 1, b., 4.1.
+§ 3 Abs. 1, b., 4.2.
+§ 3 Abs. 1, b., 4.3.
+§ 3 Abs. 1, b., 5.
+§ 4 Abs. 2, c.
+§ 4 Abs. 2, d.
+§ 14a
+§ 19 Abs. 1
+§ 20 Abs. 1
+§ 10 Abs. 1, a., 3.bis
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+
+Fundstelle G
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-017
+G 2020-030
