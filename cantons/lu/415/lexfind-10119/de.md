@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "415"
 title: "Verordnung über die kommunalen Musikschulen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/53817/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10119"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 415
 Verordnung
 über die kommunalen Musikschulen
-vom 27. April 2010 (Stand 1. Januar 2020)
+vom 27. April 2010 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 56 Absatz 5 des Gesetzes über die Volksschulbildung vom
@@ -77,6 +77,10 @@ Der Kanton leistet den Trägergemeinden an die Betriebskosten der Musikschulen e
 gewichteten Kantonsbeitrag von durchschnittlich 975 Franken pro Lernenden oder Lernende und Schuljahr. Bei der Gewichtung werden die Lektionsdauer, die Art des Unterrichts und die Ausbildung der Lehrpersonen berücksichtigt. *
 1
 
+1bis
+
+Die Kantonsbeiträge werden für Lernende bis zum Abschluss einer Ausbildung auf
+der Sekundarstufe II und längstens bis zur Erfüllung des 20. Altersjahres ausgerichtet. *
 2
 
 Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. November des
@@ -110,62 +114,76 @@ Die Gemeinden haben die kantonalen Vorgaben innert zwei Jahren seit Inkrafttrete
 dieser Verordnung zu erfüllen.
 1
 
-§ 8
-1
-
 2
-
-Inkrafttreten
-Die Verordnung tritt am 1. August 2010 in Kraft. Sie ist zu veröffentlichen.
 
 SRL Nr. 75
 
 Nr. 415
 
-3
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 5 Abs. 1
-
-Beschlussdatum
-27.04.2010
-17.09.2019
+§ 8
+1
 
 Inkrafttreten
-01.08.2010
-01.01.2020
+Die Verordnung tritt am 1. August 2010 in Kraft. Sie ist zu veröffentlichen.
 
-Änderung
-Erstfassung
-geändert
-
-Fundstelle G
-G 2010 67
-G 2019-041
+3
 
 4
 
 Nr. 415
 
-Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 5 Abs. 1
+§ 5 Abs. 1bis
+
 Beschlussdatum
 27.04.2010
 17.09.2019
+10.03.2020
 
 Inkrafttreten
 01.08.2010
 01.01.2020
-
-Element
-Erlass
-§ 5 Abs. 1
+01.08.2020
 
 Änderung
 Erstfassung
 geändert
+eingefügt
 
 Fundstelle G
 G 2010 67
 G 2019-041
+G 2020-017
+
+Nr. 415
+
+5
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+27.04.2010
+17.09.2019
+10.03.2020
+
+Inkrafttreten
+01.08.2010
+01.01.2020
+01.08.2020
+
+Element
+Erlass
+§ 5 Abs. 1
+§ 5 Abs. 1bis
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+
+Fundstelle G
+G 2010 67
+G 2019-041
+G 2020-017
