@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/8827/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. April 2018)
+vom 31. Mai 2005 (Stand 1. August 2020)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -123,10 +123,11 @@ Die Kantonskanzlei besorgt den Weibeldienst.
 
 Ausserrhodische Gesetzessammlung
 
+142.121
+
 III. Vorbereitung der Geschäfte
 Art. 7
 
-142.121
 (1.3.)
 
 Zuweisung
@@ -138,9 +139,10 @@ sind Geschäfte, die
 a)
 b)
 
-ohne weiteres durch die Kantonskanzlei erledigt werden können, oder
-keiner weiteren Abklärung bedürfen und dem Regierungsrat direkt zur
-Behandlung unterbreitet werden können.
+ohne weiteres durch die Kantonskanzlei erledigt werden können,
+oder
+keiner weiteren Abklärung bedürfen und dem Regierungsrat direkt
+zur Behandlung unterbreitet werden können.
 
 2
 
@@ -179,19 +181,20 @@ a)
 b)
 c) *
 d)
-e)
 
 eine Darlegung der Ausgangslage;
 die sachbezogenen und rechtlichen Überlegungen;
-die finanziellen, personellen und organisatorischen Auswirkungen und
-die Finanzierung;
+die finanziellen, personellen und organisatorischen Auswirkungen
+und die Finanzierung;
 die Ergebnisse der Mitberichte;
-den Beschluss.
 3
 
 142.121
+e)
 
 Ausserrhodische Gesetzessammlung
+
+den Beschluss.
 
 3
 
@@ -249,22 +252,22 @@ Departements Finanzen ist der finanzielle Mitbericht durch die Stellvertretung z
 Für die Beurteilung der finanziellen Auswirkungen eines Geschäftes sind
 insbesondere folgende Angaben aufzuzeigen:
 a)
-b)
 4
 
 das Netto-Ergebnis;
-der Finanzierungsnachweis;
 
 Ausserrhodische Gesetzessammlung
 
+b)
 c)
 d)
 
 142.121
 
+der Finanzierungsnachweis;
 Budgetfreigabe oder Nachtragskredit;
-die Auswirkungen auf die laufende Rechnung, den Finanzplan und die
-Investitionsrechnung.
+die Auswirkungen auf die laufende Rechnung, den Finanzplan und
+die Investitionsrechnung.
 
 3
 
@@ -375,10 +378,13 @@ Traktandenliste
 
 Der Landammann legt zusammen mit der Kantonskanzlei den Ablauf der
 Sitzung (Traktandenliste) fest. Er orientiert sich an folgender Reihenfolge:
-a) * Einzeln zu traktandierende Anträge. Darunter fallen:
+a) *
+
+6
+
+Einzeln zu traktandierende Anträge. Darunter fallen:
 1.
 Entscheide in Grundsatz- und Strategiefragen;
-6
 
 Ausserrhodische Gesetzessammlung
 
@@ -388,17 +394,23 @@ Ausserrhodische Gesetzessammlung
 3.
 4.
 
+b) *
+
+c)
+d) *
+e)
+2
+
 grundlegende Planungen und Konzepte;
 Vorlagen an den Kantonsrat;
-Ausgabenbeschlüsse und Verordnungen im Kompetenzbereich
-des Regierungsrates;
+Ausgabenbeschlüsse und Verordnungen im Kompetenzbereich des Regierungsrates;
 5.
 Durchführung von kantonalen Vernehmlassungsverfahren;
 6.
 Verträge;
 7.
 Wahlen und Ernennungen.
-b) * Zusammenfassung von Anträgen als Blockgeschäfte. Darunter fallen:
+Zusammenfassung von Anträgen als Blockgeschäfte. Darunter fallen:
 1.
 Vernehmlassungsverfahren des Bundes;
 2.
@@ -415,12 +427,9 @@ Inspektionsberichte;
 Geschäftsberichte;
 8.
 Einbürgerungen, Adoptionen.
-c)
 Tischmappe;
-d) * Mitteilungen aus den Departementen und der Kantonskanzlei;
-e)
+Mitteilungen aus den Departementen und der Kantonskanzlei;
 Allgemeine Umfrage.
-2
 
 Andere Traktanden bettet er nach freiem Ermessen in den Ablauf ein.
 
@@ -469,8 +478,8 @@ b)
 
 die einzeln traktandierten Geschäfte sowie die Anträge in der Tischmappe einzeln beraten und beschlossen und
 die Anträge der Blockgeschäfte nur einzeln beraten und beschlossen,
-wenn ein entsprechender Antrag gestellt wird. Ansonsten gelten sie als
-beschlossen.
+wenn ein entsprechender Antrag gestellt wird. Ansonsten gelten sie
+als beschlossen.
 
 2
 
@@ -759,8 +768,12 @@ und seiner selbständigen und unselbständigen Anstalten, welche im Rahmen ihrer
 
 Es werden folgende Taggelder ausgerichtet: *
 
-a) * ganzer Tag Fr. 250.–
-b) * halber Tag Fr. 125.–
+a) *
+b) *
+
+ganzer Tag Fr. 250.–
+halber Tag Fr. 125.–
+
 2bis
 
 Ist der Einsitz externer Fachpersonen in einer Kommission notwendig,
@@ -983,14 +996,24 @@ b) Aufgaben *
 
 Die DSK erfüllt folgende Aufgaben: *
 
-a) * Koordination der Ressourcen- und Geschäftsplanung der Departemente sowie der departementsübergreifenden Geschäfte und Aufgaben;
-b) * Koordination und Festlegung der Informatikplanung;
-c) * Steuerung von wichtigen departementsübergreifenden Informatikanwendungen;
-d) * gegenseitiger Informationsaustausch zu departementsübergreifenden
+a) *
+
+b) *
+c) *
+d) *
+e) *
+
+f) *
+
+Koordination der Ressourcen- und Geschäftsplanung der Departemente sowie der departementsübergreifenden Geschäfte und Aufgaben;
+Koordination und Festlegung der Informatikplanung;
+Steuerung von wichtigen departementsübergreifenden Informatikanwendungen;
+gegenseitiger Informationsaustausch zu departementsübergreifenden
 Themen;
-e) * Erarbeitung von Richtlinien und Arbeitshilfen in organisatorischen und
+Erarbeitung von Richtlinien und Arbeitshilfen in organisatorischen und
 administrativen Belangen, soweit keine anderen Stellen dafür zuständig sind;
-f) * Beratung von Geschäften, welche die Mitglieder einbringen.
+Beratung von Geschäften, welche die Mitglieder einbringen.
+
 2
 
 Die Erfüllung der Aufgaben nach Absatz 1 erfolgt in Zusammenarbeit mit
@@ -1001,8 +1024,8 @@ Die DSK erfüllt weitere Aufgaben, die ihr der Regierungsrat im Rahmen gesondert
 a)
 b)
 
-die Vorberatung wichtiger departementsübergreifender Geschäfte des
-Regierungsrates;
+die Vorberatung wichtiger departementsübergreifender Geschäfte
+des Regierungsrates;
 die Vorbereitung, Steuerung und Ausführung von wichtigen departementsübergreifenden Projekten.
 
 Abschnitt 4a: Administrativuntersuchung *
@@ -1059,9 +1082,9 @@ und verbeiständen lassen.
 
 1)
 
-18
-
 bGS 143.1
+
+18
 
 Ausserrhodische Gesetzessammlung
 
@@ -1960,6 +1983,8 @@ Beschluss
 20.03.2018
 20.03.2018
 20.03.2018
+09.06.2020
+23.06.2020
 
 Inkrafttreten
 01.01.2016
@@ -1978,6 +2003,8 @@ Inkrafttreten
 01.04.2018
 01.04.2018
 01.04.2018
+01.08.2020
+01.08.2020
 
 Element
 Art. 45 Abs. 1, f)
@@ -1996,6 +2023,8 @@ Art. 38 Abs. 3
 Art. 42a Abs. 1
 Art. 43b
 Anhang 1
+Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2013,6 +2042,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 142.121
@@ -2033,6 +2064,8 @@ Lf. Nr. / Abl.
 1358 / 2018, S. 450
 1358 / 2018, S. 450
 1358 / 2018, S. 450
+1403 / 2020, S. 715
+1404 / 2020, S. 804
 
 23
 
@@ -2884,6 +2917,8 @@ Art. 45c Abs. 4
 Art. 45d
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -2902,6 +2937,8 @@ Beschluss
 11.12.2007
 15.12.2015
 20.03.2018
+09.06.2020
+23.06.2020
 
 Inkrafttreten
 01.01.2016
@@ -2920,6 +2957,8 @@ Inkrafttreten
 01.01.2008
 01.01.2016
 01.04.2018
+01.08.2020
+01.08.2020
 
 Änderung
 eingefügt
@@ -2937,6 +2976,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 142.121
@@ -2957,6 +2998,8 @@ Lf. Nr. / Abl.
 1065 / 2007, S. 1419
 1297 / 2015, S. 1458
 1358 / 2018, S. 450
+1403 / 2020, S. 715
+1404 / 2020, S. 804
 
 27
 
@@ -3083,34 +3126,31 @@ kantonalen Verwaltung; Bewirtschaftung des kantonalen Mobiliars
 Pensionskasse AR (PKAR)
 AR Informatik AG (ARI)
 
+Anhang zur Organisationsverordnung
+
+142.121
+
 3 Departement Bildung und Kultur (DBK)
 3000 Departementssekretariat (DS DBK)
 3100 Amt für Volksschule und Sport (AVS)
 
 Vollzug der Volksschulgesetzgebung
 
-Anhang zur Organisationsverordnung
-
-142.121
-
-3101 Abteilung Volksschule (AV)
-
-Mitwirkung beim Vollzug der Volksschulgesetzgebung; Privatschulen;
-Sonderschulung; häuslicher Unterricht; Schulentwicklung Regelschule;
-Schulqualität
-
 3102 Abteilung Sport (AS)
 
 Jugend+Sport; Sportförderung; Verwaltung des Sportfonds
 
-3103 Schulpsychologischer Dienst (SPD)
+3105 Abteilung Regelpädagogik (ARP)
 
-schulpsychologische Abklärung und Beratung; Kinderschutz;
-Krisenintervention
+Mitwirkung beim Vollzug der Volksschulgesetzgebung; Privatschulen;
+häuslicher Unterricht; Schulentwicklung, Schulqualität und Beratung
+Regelschule; schulpsychologische Abklärungen und Dienste; Krisenintervention
 
-3104 Pädagogisch-Therapeutische Dienste (PTD)
+3106 Abteilung Sonderpädagogik (ASP)
 
-logopädische und psychomotorische Abklärungen und Therapien; Sicherstellung der heilpädagogischen Früherziehung
+Mitwirkung beim Vollzug der Volksschulgesetzgebung;
+Sonderschulung; Verstärkte Massnahmen; therapeutische
+Dienste; heilpädagogische Früherziehung
 
 3200 Amt für Mittel- und Hochschulen und Berufsbildung (AMBH)
 
@@ -3124,9 +3164,14 @@ höhere Berufsbildung)
 3202 Berufs-, Studien- und Laufbahnberatung (BSLB)
 3203 Abteilung Ausbildungs- und Studienbeiträge (AAS)
 
+Vollzug der Stipendiengesetzgebung; Vollzug der Schulgeldvereinbarungen (Mittel- und Hochschulen)
+
+Anhang zur Organisationsverordnung
+
 3300 Amt für Kultur (AfK)
 
-Vollzug der Stipendiengesetzgebung; Vollzug der Schulgeldvereinbarungen (Mittel- und Hochschulen)
+142.121
+
 Vollzug der Kulturförderungsgesetzgebung; Museumskoordination;
 Verwaltung des Kulturfonds
 
@@ -3139,8 +3184,6 @@ Vollzug der Verordnung über die Kantonsbibliothek
 denkmalpflegerische Beratung; Administration von Beitragsgesuchen;
 Erhaltung und Pflege der baulichen Zeugnisse
 
-Anhang zur Organisationsverordnung
-
 3400
 
 Kantonsschule (KST)
@@ -3149,14 +3192,12 @@ Kantonsschule (KST)
 
 Berufsbildungszentrum (BBZ)
 
-142.121
-
-berufliche Grundbildung; Berufsmaturität; Brücken- und Integrationsangebote
+Berufliche Grundbildung; Berufsmaturität; Brücken- und Integrationsangebote
 
 4 Departement Gesundheit und Soziales (DGS)
 4000 Departementssekretariat (DS DGS)
 
-individuelle Prämienverbilligungen; Ergänzungsleistungen; Aufsicht
+Individuelle Prämienverbilligungen; Ergänzungsleistungen; Aufsicht
 über die Krankenversicherungspflicht; Opferhilfe; Familienausgleichskassen; Schweigepflichtentbindungen bei Gesundheitsfachpersonen
 
 4100 Amt für Gesundheit (AfG)
@@ -3165,16 +3206,22 @@ Gesundheitsplanung; Planung der ambulanten und stationären Gesundheitsversorgun
 
 4101 Abteilung Spitalversorgung (ASV)
 
-Spitalplanung und -finanzierung; Spitaltarife; Aufsicht über die Spitäler
+Spitalplanung und -finanzierung; Aufsicht über die Spitäler; Genehmigung und Festlegung der stationären und ambulanten Tarife
 
-4102 Abteilung Gesundheitsschutz, Gesundheitsförderung
-und Prävention (AGGP)
+4102 Abteilung Medizinische Dienste (AMD)
+
+Kantonsärztliche und kantonszahnärztliche Aufgaben; Aufsicht über die
+Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten
+Gesundheitsbereich; Vollzug der Heilmittelgesetzgebung
+
+Anhang zur Organisationsverordnung
+
+4103 Abteilung Gesundheitsförderung (AGF)
+
+142.121
 
 Monitoring und Gesundheitsberichterstattung; Gesundheitsförderung
-und Prävention; kantonsärztliche und kantonszahnärztliche Aufgaben;
-Suchtberatung und Suchtprävention; Genehmigung und Festlegung der
-ambulanten Tarife; Aufsicht über die Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten Gesundheitsbereich; Vollzug
-der Heilmittelgesetzgebung
+und Prävention; Suchtberatung und Suchtprävention
 
 4200 Veterinäramt (VA)
 
@@ -3182,11 +3229,8 @@ Tierschutz; Tiergesundheit; Lebensmittelsicherheit im Bereich Primärproduktion 
 
 4300 Amt für Soziales (AfS)
 
-Verbindungsstelle Interkantonale Vereinbarung für Soziale Einrichtungen (IVSE); Finanzcontrolling IVSE-Einrichtungen; Finanzcontrolling Pflegefinanzierung in Alters- und Pflegeheimen und SpitexOrganisationen
-
-Anhang zur Organisationsverordnung
-
-142.121
+Verbindungsstelle Interkantonale Vereinbarung für Soziale Einrichtungen
+(IVSE); Finanzcontrolling IVSE-Einrichtungen; Finanzcontrolling Pflegefinanzierung in Alters- und Pflegeheimen und Spitex-Organisationen
 
 4301 Abteilung Soziale Einrichtungen (ASE)
 
@@ -3214,15 +3258,15 @@ Ausgleichskasse/IV-Stelle (AK)
 Interkantonales Labor (IKL)
 Spitalverbund AR (SVAR)
 
+Anhang zur Organisationsverordnung
+
+142.121
+
 5 Departement Bau und Volkswirtschaft (DBV)
 5000 Departementssekretariat (DS DBV)
 
 Koordination der Baubewilligungs- und Plangenehmigungsverfahren;
 öffentlicher Verkehr; Förderung von Altbausanierungen; Post- und Fernmeldeverkehr; Koordinationsstelle Gebäude- und Wohnungsregister
-
-Anhang zur Organisationsverordnung
-
-142.121
 
 5100 Tiefbauamt (TBA)
 5101 Abteilung Strassen- und Brückenbau
@@ -3257,6 +3301,10 @@ Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; B
 Forstwesen; gravitative Naturgefahren; Staatswald; Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 Überwachung des Umweltzustandes; Umwelt-Schadendienst; Umweltverträglichkeitsprüfung
 
+Anhang zur Organisationsverordnung
+
+142.121
+
 5301 Abteilung Wasser und Stoffe
 
 Gewässerschutz; Gewässernutzung; Fischerei; Nutzung des Untergrundes; Chemikalien; Störfallwesen; Abfälle und Altlasten; Lageranlagen; Deponien; Neobiota; Koordinationsstelle Wasser; Strahlenschutz
@@ -3269,15 +3317,10 @@ Lärmschutz; Energieeffizienz und erneuerbare Energien; Wasserkraftnutzung; Klim
 
 Luftreinhaltung; Bodenschutz; nichtionisierende Strahlung (Mobilfunk,
 Lichtverschmutzung); Rohrleitungsanlagen
-
-Anhang zur Organisationsverordnung
-
-5400 Amt für Wirtschaft und Arbeit (AWA)
-
-142.121
-
 Tripartite Kommission; Meldestelle für Massenentlassung; Industrie,
 Handel und Gewerbe
+
+5400 Amt für Wirtschaft und Arbeit (AWA)
 
 5401 Abteilung Standortförderung
 
@@ -3298,24 +3341,21 @@ Ausland
 
 5500 Amt für Landwirtschaft (ALW)
 
-Strukturverbesserung; Landwirtschaftliche Kreditkasse; landwirtschaftlicher Inspektionsdienst
-
 5501 Abteilung Direktzahlung und Tierzucht
 
+Strukturverbesserung; Landwirtschaftliche Kreditkasse; landwirtschaftlicher Inspektionsdienst
 Direktzahlungen; Tierzuchtmassnahmen; bäuerliches Boden- und
 Pachtrecht
 
-5502 Abteilung Beratung und Pflanzenschutz
-
-Weiterbildung und Beratung im ländlichen Raum; Pflanzenschutz
-
-Arbeitslosenversicherung AR (ALV AR)
-
-Arbeitslosenversicherung und öffentliche Arbeitsvermittlung
-
 Anhang zur Organisationsverordnung
 
+5502 Abteilung Beratung und Pflanzenschutz
+Arbeitslosenversicherung AR (ALV AR)
+
 142.121
+
+Weiterbildung und Beratung im ländlichen Raum; Pflanzenschutz
+Arbeitslosenversicherung und öffentliche Arbeitsvermittlung
 
 6 Departement Inneres und Sicherheit (DIS)
 6000 Departementssekretariat (DS DIS)
@@ -3343,6 +3383,8 @@ Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche 
 
 Verkehrszulassungen
 
+Anhang zur Organisationsverordnung
+
 6201 Abteilung Administration (STVA-Admin)
 
 Motorfahrzeugsteuern; Administrativmassnahmen
@@ -3352,14 +3394,14 @@ Motorfahrzeugsteuern; Administrativmassnahmen
 Führerprüfungen; Fahrzeugprüfungen
 
 6300 Amt für Militär und Bevölkerungsschutz (MBS)
-6301 Abteilung Militär (AM)
-
-Kantonaler Führungsstab
-Militärverwaltung; Wehrpflichtersatzabgabe
-
-Anhang zur Organisationsverordnung
 
 142.121
+
+Kantonaler Führungsstab
+
+6301 Abteilung Militär (AM)
+
+Militärverwaltung; Wehrpflichtersatzabgabe
 
 6302 Abteilung Zivilschutz (AZ)
 
@@ -3395,19 +3437,19 @@ private Sicherheitsdienste; Feuerwerksverkaufsbewilligungen;
 Sprengmittelerwerbsscheine
 
 6500 Staatsanwaltschaft (LeiSta)
-
-Rechtshilfe
-
 6501 Abteilung Erwachsenenstrafrecht (STA)
 
+Rechtshilfe
 Strafverfolgung
 
+Anhang zur Organisationsverordnung
+
 6502 Abteilung Jugendstrafrecht (Juga)
-
-Strafverfolgung; Prävention
-
 6600 Strafanstalt Gmünden (STAG)
 Assekuranz (AAR)
 
+142.121
+
+Strafverfolgung; Prävention
 Strafvollzug; Vollzug Ausschaffungshaft; Vollzug Untersuchungshaft
 Feuerschutz
