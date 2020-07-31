@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/189203/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/202015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV)
-vom 06.04.2006 (Stand 01.06.2020)
+vom 06.04.2006 (Stand 01.08.2020)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die
@@ -98,24 +98,21 @@ In das BPI 2 kann aufgenommen werden, wer
 a
 b
 c
-d*
-e*
-f*
 
 höchstens 25 Jahre alt ist,
 über keinen Abschluss der Sekundarstufe II verfügt,
 über genügende schulische Grundkompetenzen für die Berufsvorbereitung verfügt,
-über einen Sprachstand A2 gemäss GER mündlich und schriftlich verfügt
+d * über einen Sprachstand A2 gemäss GER mündlich und schriftlich verfügt
 und
-eine hohe Motivation für den Unterrichtsbesuch und das Finden einer Anschlusslösung in die Berufsbildung aufweist.
-…
+e * eine hohe Motivation für den Unterrichtsbesuch und das Finden einer Anschlusslösung in die Berufsbildung aufweist.
+f–g * …
 
 3
 
 435.111.1
 
-g* …
 2
+
 Erfüllen mehr Kandidatinnen und Kandidaten die Aufnahmebedingungen als
 Ausbildungsplätze zur Verfügung stehen, erfolgt die Aufnahme nach folgender
 Priorisierung:
@@ -165,15 +162,14 @@ b
 b1 * über einen genügenden Sprachstand verfügt,
 c
 sich aktiv am Berufswahlprozess beteiligt hat,
+d * einen Bildungsbedarf hat und
 
 435.111.1
 
 4
 
-d*
 e*
 
-einen Bildungsbedarf hat und
 eine hohe Motivation für das Finden einer Anschlusslösung in die Berufsbildung sowie Motivation und Förderbedarf in den überfachlichen Kompetenzen aufweist.
 f* …
 2
@@ -210,11 +206,7 @@ Berufs-, Studien- und Laufbahnberatung.
 2b
 Die Schulleitung der Berufsfachschule entscheidet mit Verfügung über die
 Aufnahme. *
-3
-
-…*
-
-3a
+3–3a
 
 …*
 
@@ -915,39 +907,7 @@ Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterric
 Die Schulleitung kann in begründeten Fällen gemäss Absatz 2 bis 4 Ausnahmen beschliessen.
 
 2.4.3 … *
-Art. 33a *
-
-…
-
-Art. 33b *
-
-…
-
-Art. 33c *
-
-…
-
-Art. 33d *
-
-…
-
-Art. 33e *
-
-…
-
-Art. 33f *
-
-…
-
-Art. 33g *
-
-…
-
-Art. 33h *
-
-…
-
-Art. 33i *
+Art. 33a–33i *
 
 …
 
@@ -958,14 +918,7 @@ In eine IMS wird aufgenommen, wer *
 a*
 
 das erste Jahr des gymnasialen Bildungsgangs besucht und ein genügendes Zeugnis vorweist oder
-
-435.111.1
-
-18
-
-b*
-
-am Ende des ersten Semesters des dritten Schuljahrs der Sekundarstufe
+b * am Ende des ersten Semesters des dritten Schuljahrs der Sekundarstufe
 I bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und
 Lernverhalten in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick auf den Unterricht an einer IMS von der
 zuständigen Behörde der Volksschule als geeignet beurteilt wird, wobei
@@ -974,6 +927,11 @@ c
 die Eignungsprüfung bestanden hat.
 2
 Wer die Voraussetzungen gemäss Absatz 1 nicht erfüllt, absolviert eine Aufnahme- und eine Eignungsprüfung.
+
+435.111.1
+
+18
+
 3
 
 Für Lernende aus Privatschulen gilt das Empfehlungsverfahren gemäss Absatz 1 Buchstabe b, falls sie zum Zeitpunkt der Anmeldung mindestens während den drei vorangehenden Semestern die betreffende Privatschule besucht
@@ -1024,16 +982,6 @@ Englisch
 
 -
 
-19
-
-435.111.1
-
-Fach
-
-Prüfungsdauer schriftlich
-
-Prüfungsdauer mündlich
-
 Mathematik
 
 75 Minuten
@@ -1051,6 +999,11 @@ Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Prüfungsnoten m
 
 Die Notengewichtung richtet sich nach den Bestimmungen für die Aufnahme
 in die BM-Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft. *
+
+19
+
+435.111.1
+
 Art. 33o * Prüfungsstoff
 1
 Der Prüfungsstoff für die Aufnahme- und die Eignungsprüfung richtet sich
@@ -1086,13 +1039,7 @@ Art. 33r * Promotion
 1
 Folgende Fächer sind für die Promotion relevant:
 a
-
 Deutsch,
-
-435.111.1
-
-20
-
 b
 Französisch,
 c
@@ -1110,11 +1057,16 @@ i * Technik und Umwelt.
 2
 Die Promotion ins nächste Semester setzt voraus, dass
 a
-b
-c
 
 der Durchschnitt aller für die Promotion zählenden Noten mindestens 4,0
 beträgt, wobei das Fach Informatik für den Durchschnitt doppelt zählt,
+
+435.111.1
+b
+c
+
+20
+
 höchstens zwei Fachnoten ungenügend sind und
 die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
 Wert von 2,0 nicht übersteigt.
@@ -1152,10 +1104,6 @@ Art. 34 *
 
 …
 
-21
-
-435.111.1
-
 2.6 Berufsmaturität (BM)
 2.6.1 Aufnahme in den lehrbegleitenden Berufsmaturitätsunterricht (BM
 1) und in die Handelsmittelschule mit Berufsmaturitätsunterricht (HMS
@@ -1168,7 +1116,14 @@ a*
 
 im deutschsprachigen Kantonsteil definitiv in einen gymnasialen oder
 einen FMS-Bildungsgang aufgenommen worden ist,
-b * im deutschsprachigen Kantonsteil am Ende des ersten Semesters des
+
+21
+
+435.111.1
+
+b*
+
+im deutschsprachigen Kantonsteil am Ende des ersten Semesters des
 dritten Schuljahrs der Sekundarstufe I bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und Lernverhalten in den Fächern
 Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick
 auf den Unterricht an einer BMS als geeignet beurteilt wird, wobei sich die
@@ -1200,16 +1155,16 @@ Prüfungsfreie Aufnahme in eine HMS mit BM im deutschsprachigen Kantonsteil
 1
 Die prüfungsfreie Aufnahme in eine HMS mit BM im deutschsprachigen
 Kantonsteil richtet sich nach Artikel 35 Absätze 1 bis 4. *
-
-435.111.1
-
-22
-
 2
 
 Wenn die Zahl der prüfungsfrei aufzunehmenden Schülerinnen und Schüler
 die zur Verfügung stehenden Plätze übersteigt, wird eine Aufnahmeprüfung für
 alle durchgeführt. Ausgenommen davon ist, wer das erste Jahr des gymnasialen Bildungsgangs besucht und ein genügendes Zeugnis vorweist. *
+
+435.111.1
+
+22
+
 Art. 35b *
 
 Prüfungsfreie Aufnahme in eine HMS mit BM im französischsprachigen Kantonsteil
@@ -1253,10 +1208,6 @@ nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in das erste 
 
 In begründeten Fällen kann die Schulleitung Ausnahmen bewilligen.
 
-23
-
-435.111.1
-
 Art. 36
 Prüfungsfreie Aufnahme aus Privatschulen
 1
@@ -1266,6 +1217,11 @@ für den Besuch der BM zum prüfungsfreien Übertritt empfehlen, wenn die Voraus
 
 Zum Zeitpunkt der Beurteilung muss die Schülerin bzw. der Schüler mindestens während den drei vorangehenden Semestern die betreffende Privatschule
 besucht haben.
+
+23
+
+435.111.1
+
 Art. 37
 
 Aufnahmeprüfung
@@ -1305,11 +1261,6 @@ Schulblatt publiziert.
 
 Die Schulen stellen die Gleichwertigkeit ihrer Prüfungen in Form und Inhalt
 untereinander sicher. *
-
-435.111.1
-
-24
-
 Art. 39 *
 3. Prüfungsart
 1
@@ -1329,6 +1280,16 @@ Erste Landessprache *
 75 Minuten
 
 -
+
+435.111.1
+
+24
+
+Fach
+
+Prüfungsdauer schriftlich *
+
+Prüfungsdauer mündlich *
 
 Zweite Landessprache *
 
@@ -1409,23 +1370,6 @@ Wirtschaft
 
 …
 
-25
-
-435.111.1
-
-BM-Ausrichtung
-
-1. Landessprache
-
-2. Landessprache
-
-Englisch
-
-Mathematik
-
-Zeichnen /
-Gestalten *
-
 Wirtschaft und 1
 Dienstleistungen Typ
 Dienstleistungen
@@ -1464,6 +1408,10 @@ und Soziales
 
 …
 
+25
+
+435.111.1
+
 Art. 42 *
 6. Bestehensnorm
 1
@@ -1498,10 +1446,6 @@ b*
 in eine HMS mit BM im direkt folgenden Schuljahr und
 in eine BM 1 in den folgenden zwei Jahren.
 
-435.111.1
-
-26
-
 2.6.2 Aufnahme in die Berufsmaturitätsschule für gelernte Berufsleute
 (BM 2) *
 Art. 46 *
@@ -1517,6 +1461,11 @@ so zählt die Note des vierten Semesters. *
 
 In eine BM 2 der übrigen Typen wird prüfungsfrei aufgenommen, wer ein EAZertifikat besitzt oder die Bedingungen gemäss Absatz 1 erfüllt. Vorbehalten
 bleibt die Eignungsprüfung für die BM-Ausrichtung Gestaltung und Kunst. *
+
+435.111.1
+
+26
+
 3
 
 Die prüfungsfreie Aufnahme ist innerhalb von drei Jahren ab Erwerb der Berechtigung zum prüfungsfreien Eintritt möglich.
@@ -1575,22 +1524,6 @@ Lebensmittel
 –
 
 …
-
-27
-
-435.111.1
-
-BM-Ausrichtung
-
-1. Landessprache
-
-2. Landessprache
-
-Englisch
-
-Mathematik Wirtschaft Zeichnen /
-und Gesell- Gestalten *
-schaft
 
 Wirtschaft
 und Dienstleistungen
@@ -1659,6 +1592,10 @@ und Soziales
 
 Für die Aufnahmeprüfung gilt Artikel 42. *
 
+27
+
+435.111.1
+
 4
 
 Kandidatinnen und Kandidaten, die nicht länger als zehn Jahre in der
@@ -1689,15 +1626,6 @@ zweite Landessprache
 60 Minuten
 
 45 Minuten
-
-435.111.1
-
-28
-
-Fach
-
-Prüfungsdauer Ausrichtung übrige Ausrichtungen *
-Wirtschaft und Dienstleistungen, Typ Wirtschaft *
 
 Englisch
 
@@ -1735,6 +1663,11 @@ Die Aufnahme in eine BM erfolgt immer provisorisch für ein Semester. *
 2
 
 Im Übrigen richtet sich das Verfahren nach den Bestimmungen für die Aufnahme in die BM 1. *
+
+435.111.1
+
+28
+
 Art. 49a * Aufnahmeverfahren bei zu grosser Nachfrage
 1
 Wenn die Nachfrage nach Ausbildungsplätzen in den Bildungsgängen, die zu
@@ -1751,14 +1684,6 @@ Art. 50 *
 Für die Promotion an der BM 1 gelten die Bestimmungen von Artikel 17 Absatz 4 und 5 Buchstabe a der Verordnung des Bundesrates vom 24. Juni 2009
 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung,
 BMV)1). *
-1)
-
-SR 412.103.1
-
-29
-
-435.111.1
-
 2
 
 Die Promotionsfächer sind im Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18. Dezember 2012 für die
@@ -1783,10 +1708,21 @@ Zulassung
 1
 Zur Berufsmaturitätsprüfung wird zugelassen, wer
 a*
+1)
+2)
 
 an der BM 2 bis zum Notenschluss in jedem Fach mindestens 80 Prozent
 des Unterrichts besucht und
+
+SR 412.103.1
+https://www.sbfi.admin.ch/sbfi/de/home/themen/bildungsraumschweiz/maturitaet/berufsmaturitaet.html
+
+29
+
+435.111.1
+
 b
+
 eine bewertbare interdisziplinäre Projektarbeit (IDPA) fristgerecht abgeliefert hat.
 2
 Die Schulleitung entscheidet mit Verfügung. Sie kann aus wichtigen Gründen
@@ -1801,14 +1737,6 @@ Art. 53 *
 Prüfungsfächer und – dauer, Öffentlichkeit
 1
 Die Bestimmungen über die Prüfungsfächer und die Prüfungsdauer der einzelnen Berufsmaturitätsrichtungen sowie über die mehrsprachige Berufsmaturität finden sich im RLP-BM. *
-2)
-
-https://www.sbfi.admin.ch/sbfi/de/home/themen/bildungsraumschweiz/maturitaet/berufsmaturitaet.html
-
-435.111.1
-
-30
-
 2
 
 Die Prüfungen sind nicht öffentlich. Für die IDPA kann die Schulleitung eine
@@ -1840,6 +1768,10 @@ Art. 58 *
 
 …
 
+435.111.1
+
+30
+
 Art. 59
 Aufbewahrungsfristen *
 1
@@ -1849,23 +1781,10 @@ von der Schule aufbewahrt, mindestens aber ein Jahr. *
 2
 
 Die Berufsmaturitätszeugnisse und Notenausweise werden unbefristet aufbewahrt. *
-a*
-b*
-c*
-
-…
-…
-…
-
 Art. 59a * Berufsmaturitätsausweise
 1
 Abhanden gekommene Berufsmaturitätszeugnisse oder Notenausweise werden durch ein Duplikat mit Unterschrift der Vorsteherin oder des Vorstehers der
 Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts ersetzt.
-
-31
-
-435.111.1
-
 Art. 60 *
 
 …
@@ -1902,6 +1821,10 @@ Art. 64
 Die Berufsfachschulen stellen Aufgaben für die Aufnahmeprüfungen den vorbereitenden Schulen nach der Prüfung zur Verfügung und orientieren diese
 nach dem ersten Semester über die Leistungen der aus ihren Klassen übergetretenen Schülerinnen und Schüler. *
 
+31
+
+435.111.1
+
 2.8 Qualifikationsverfahren und Ausweise
 2.8.1 Qualifikationsverfahren
 Art. 65
@@ -1911,19 +1834,14 @@ Die Prüfungsleitung der Abteilung Betriebliche Bildung des Mittelschul- und
 Berufsbildungsamts
 a
 b*
+c
+
+d*
 
 führt das Sekretariat der Kantonalen Prüfungskommission,
 organisiert und koordiniert die Qualifikationsverfahren in Zusammenarbeit
 mit der Chefexpertin oder dem Chefexperten der Prüfungsgruppen und
 den betroffenen Berufsfachschulen,
-
-435.111.1
-c
-
-d*
-
-32
-
 stellt den Ausbildungsbetrieben sowie den Kandidatinnen und Kandidaten
 ohne Lehrvertrag das Prüfungsaufgebot zu oder überwacht die Aufgebote
 der Chefexpertin oder des Chefexperten und erstellt das Kandidatenverzeichnis und
@@ -1956,6 +1874,11 @@ Art. 67
 Expertin, Experte
 1
 Der Einsatz der Expertin oder des Experten richtet sich nach den Anweisungen der Chefexpertin oder des Chefexperten und der Prüfungsleitung.
+
+435.111.1
+
+32
+
 2
 
 Die Expertin oder der Experte hält ihre bzw. seine Feststellungen betreffend
@@ -1974,11 +1897,6 @@ Art. 69
 Schriftliche Prüfung
 1
 Die schriftliche Prüfung ist von zwei Expertinnen oder Experten zu bewerten.
-
-33
-
-435.111.1
-
 Art. 70 *
 
 Qualifikationsverfahren in der Allgemeinbildung
@@ -2005,37 +1923,17 @@ Art. 70c * 4. Schlussprüfung
 1
 Die Schlussprüfung ist als schriftliche Einzelprüfung von 120 bis 180 Minuten
 Dauer abzulegen.
-Art. 70d *
-
-…
-
-Art. 70e *
-
-…
-
-Art. 70f *
-
-…
-
-Art. 70g *
-
-…
-
-Art. 70h *
-
-…
-
-Art. 70i *
-
-…
-
 1)
 
 SR 412.101.241
 
+33
+
 435.111.1
 
-34
+Art. 70d–70i *
+
+…
 
 2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
 Art. 71
@@ -2078,20 +1976,20 @@ Allgemeine Bestimmungen *
 Geförderte Angebote
 a
 b
-c
 
 werden von Institutionen angeboten, welche die konfessionelle, politische
 und wirtschaftliche Unabhängigkeit des Angebots gewährleisten,
 richten sich vorwiegend an Bewohnerinnen und Bewohner des Kantons
 Bern,
-werden in der Regel öffentlich ausgeschrieben und sind allgemein zugänglich,
-
-35
 
 435.111.1
 
-d
+34
 
+c
+
+werden in der Regel öffentlich ausgeschrieben und sind allgemein zugänglich,
+d
 dauern mindestens 6 Stunden oder entsprechend der festgelegten Mindestdauer und
 e
 dauern pro Tag höchstens 8 Stunden.
@@ -2126,27 +2024,29 @@ wirtschaftlich benachteiligte Personen.
 Mit einem Beitrag von höchstens 60 Prozent an die Gesamtkosten, jedoch mit
 höchstens 190 Franken je Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt: *
 a
+b
+c
+d
+e
 
 Personen mit einer Beeinträchtigung durch Behinderung, Krankheit oder
 Abhängigkeiten,
-b
 Wiedereinsteigerinnen und Wiedereinsteiger,
-c
 Umsteigerinnen und Umsteiger,
-d
 Personen, welche von tief greifenden wirtschaftlichen und technologischen Veränderungen betroffen sind, und
-e
 Personen, welche in der Weiterbildung tätig sind.
+
+35
+
+435.111.1
+
 3
+
 Die Abteilung Weiterbildung und höhere Berufsbildung des Mittelschul- und
 Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag
 je Kursstunde kann um 40 Franken pro Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr muss auch einen Beitrag an die Kinderbetreuung
 beinhalten. *
-
-435.111.1
 4
-
-36
 
 …*
 
@@ -2195,9 +2095,9 @@ Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag
 je Kursstunde kann um 40 Franken pro Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr muss auch einen Beitrag an die Kinderbetreuung
 beinhalten. *
 
-37
-
 435.111.1
+
+36
 
 Art. 78
 
@@ -2269,9 +2169,9 @@ Vorgespräch).
 Ein Abbruch der Beratung setzt eine Auswertung zwischen Ratsuchenden
 und Beratungsperson voraus.
 
-435.111.1
+37
 
-38
+435.111.1
 
 e*
 
@@ -2311,9 +2211,9 @@ beträgt 10,5×21 cm (entspricht Format A 6/5). *
 Es können Beiträge an die Publikation regionaler Kursprogramme im Internet
 ausgerichtet werden.
 
-39
-
 435.111.1
+
+38
 
 Art. 81
 3. Beiträge an weitere begleitende Massnahmen *
@@ -2365,9 +2265,9 @@ Case Management Berufsbildung ausgenommen sind,
 die Beratung von Kundengruppen, die durch die regionalen Arbeitsvermittlungen (RAV) oder durch andere Institutionen zugewiesen werden, mit denen entsprechende vertragliche Abmachungen vorliegen,
 weitere Dienstleistungen im Auftrag Dritter.
 
-435.111.1
+39
 
-40
+435.111.1
 
 5 Übertragung an private Anbieter
 5.1 Ausschreibungsverfahren
@@ -2423,9 +2323,9 @@ m2-Zahlen und Angabe der lichten Höhe je Raum.
 
 BSG 731.2
 
-41
-
 435.111.1
+
+40
 
 Art. 87
 Spesen der Lehrkräfte
@@ -2482,9 +2382,9 @@ Franken für die genutzten privaten Informatikmittel pro elektronisch durchgefü
 
 Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen.
 
-435.111.1
+41
 
-42
+435.111.1
 
 3
 
@@ -2530,9 +2430,9 @@ Franken zuzüglich eines Sockelbeitrags von zwei Franken. Die massgebende
 Prüfungsdauer richtet sich nach dem RLP-BM. Pro Schule wird mindestens die
 Entschädigung für acht Prüfungen ausgerichtet. *
 
-43
-
 435.111.1
+
+42
 
 2
 
@@ -2558,51 +2458,8 @@ Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BMHauptex
 Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen.2)
 Art. 93a *
 
-3a. Entschädigungen und Spesen für die BM-Prüfungen im Frühling und Sommer 2020
-1
-Die Entschädigungen und Spesen gemäss Artikel 93 gelten auch für die Prüfungen im Frühling und Sommer 2020, allerdings mit folgenden Präzisierungen
-und Vorbehalten
-a
-b
+…
 
-1)
-2)
-
-als Prüfungen gemäss Artikel 93 Absätze 1 und 2 gelten die tatsächlich
-durchgeführten Prüfungen,
-für Wiederholungsprüfungen gemäss Artikel 63 gelten die Mindestentschädigungen gemäss Artikel 93 Absätze 1 und 2 nicht.
-
-Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
-Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
-
-435.111.1
-
-44
-
-2
-
-Die BM-Expertinnen und -Experten werden für die Vorbereitungsarbeiten der
-BM-Prüfungen entschädigt, falls nur Entschädigungen für tatsächlich durchgeführte Wiederholungsprüfungen oder gar keine Entschädigungen gemäss Absatz 1 ausgerichtet werden. Die Höhe der Entschädigungen richtet sich nach
-den Absätzen 3 und 4.
-3
-
-Für die Vorbereitungsarbeiten der schriftlichen BM-Prüfungen gilt Folgendes:
-
-a
-
-die Entschädigung wird nach der Anzahl der pro Schule zugeteilten Prüfungen pro Fach, höchstens aber für drei Prüfungen insgesamt ausgerichtet,
-b
-der Ansatz beträgt 40 Franken pro halbe Prüfungsstunde, wobei sich die
-Prüfungszeit nach dem Rahmenlehrplan für die Berufsmaturität des
-Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18.
-Dezember 20121) richtet,
-c
-wurden die Prüfungen für die Fächer Gestaltung/Kunst/Kultur, Information
-und Kommunikation, Mathematik (Schwerpunktbereich), Naturwissenschaften oder Sozialwissenschaften für mehrere BM-Ausrichtungen vorbereitet, gelten sie je Ausrichtung als separate Prüfung; die Prüfungen der
-übrigen Fächer gelten unbeachtlich der BM-Ausrichtungen als jeweils eine
-Prüfung.
-4
-Für die Vorbereitungsarbeiten der mündlichen BM-Prüfungen wird eine Entschädigung von 144 Franken pro Schule, höchstens aber für drei Schulen, ausgerichtet.
 Art. 94
 4. Lehrkräfte
 1
@@ -2612,23 +2469,25 @@ Expertinnen und Experten an schulinternen Aufnahme- und Abschlussprüfungen ist 
 
 Erfolgt ein Einsatz ausserhalb der ordentlichen Jahresarbeitszeit, wird die zusätzliche Arbeitszeit in der Individuellen Pensenbuchhaltung gemäss den Bestimmungen der Lehreranstellungsgesetzgebung berücksichtigt, sofern eine
 solche geführt wird.
+
+1)
+2)
+
+Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
+Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
+
+43
+
+435.111.1
+
 Art. 95
 5. Übrige Entschädigungen
 1
 Es werden folgende übrige Entschädigungen ausgerichtet:
 a
-1)
-
-Präsidentin bzw. Präsident KBMK: 3000 Franken pro Jahr,
-https://www.sbfi.admin.ch/dam/sbfi/de/dokumente/rahmenlehrplan_fuerdieberufsmaturitaet.1.pdf
-.download.pdf/rahmenlehrplan_fuerdieberufsmaturitaet.pdf
-
-45
-
-435.111.1
-
 b
 
+Präsidentin bzw. Präsident KBMK: 3000 Franken pro Jahr,
 Präsidentin bzw. Präsident Konferenz der Berufsfachschulen des Kantons
 Bern (KBB): 3000 Franken pro Jahr.
 2
@@ -2665,6 +2524,10 @@ Die Aufnahmebestimmungen in die Berufsmaturitätsschulen gemäss Artikel
 Die übrigen Bestimmungen der Direktionsverordnung treten auf den 1. Juni
 2006 in Kraft.
 
+435.111.1
+
+44
+
 T1 Übergangsbestimmungen der Änderung vom 27.05.2011 *
 Art. T1-1 *
 1
@@ -2672,11 +2535,6 @@ Für Lernende an der HMS, die das Handelsdiplom nach bisherigem Recht erwerben, 
 32 in der bisherigen Fassung. Für Lernende mit BM-Qualifikation gelten weiterhin zusätzlich die Promotionsbestimmungen des eidgenössischen Rahmenlehrplans für die Berufsmaturität kaufmännischer Richtung vom 4. Februar
 2003. Die Anzahl der Promotionsfächer von Artikel 50 Absatz 2 kommt nicht zur
 Anwendung.
-
-435.111.1
-
-46
-
 2
 
 Lernende des letzten Ausbildungsgangs nach bisherigem Recht treten bei einer Repetition in die neurechtliche Ausbildung ein. Fehlende Ausbildungsteile
@@ -2711,10 +2569,15 @@ Angebote gemäss Artikel 77 Absatz 2
 a
 mit bis zu 65 Franken bei einem Kursleitenden und mindestens acht
 Teilnehmenden,
+
+45
+
+435.111.1
 b
+c
+
 mit bis zu 115 Franken bei zwei Kursleitenden und mindestens 16
 Teilnehmenden,
-c
 mit bis zu 165 Franken bei drei Kursleitenden und mindestens 24
 Teilnehmenden.
 
@@ -2722,11 +2585,6 @@ T3 Übergangsbestimmungen der Änderung vom 12.12.2014 *
 Art. T3-1 *
 1
 Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
-
-47
-
-435.111.1
-
 2
 
 Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2019 nach bisherigem Recht statt.
@@ -2758,6 +2616,11 @@ Art. T5-1 * Beiträge an zielgruppen- und themenspezifische Weiterbildungsangebo
 Die definitiven Beiträge an die Weiterbildungsangebote des Kursjahres 2020
 gemäss Artikel 76 berechnen sich aufgrund der jeweils geltenden Prozentsätze
 an die Gesamtkosten. Die Höchstbeträge je Kursstunde finden keine Anwendung.
+
+435.111.1
+
+46
+
 2
 
 Die definitiven Beiträge an die Weiterbildungsangebote des Kursjahres 2020
@@ -2773,11 +2636,6 @@ im Kursjahr 2020
 1
 Im Kursjahr 2020 erhalten Weiterbildungsangebote gemäss Artikel 78 einen
 zusätzlichen Beitrag an die Kursgebühr (KG) gemäss folgender Tabelle:
-
-435.111.1
-
-48
-
 Anzahl Kursteilnehmende
 
 Zielgruppenspezifische
@@ -2805,7 +2663,7 @@ Bern, 6. April 2006
 
 Der Erziehungsdirektor: Annoni
 
-49
+47
 
 435.111.1
 
@@ -3078,7 +2936,7 @@ Beschluss
 18.06.2013
 18.06.2013
 
-50
+48
 Inkrafttreten
 01.08.2011
 01.08.2011
@@ -3267,7 +3125,7 @@ BAG-Fundstelle
 13-57
 13-57
 
-51
+49
 Beschluss
 18.06.2013
 18.06.2013
@@ -3552,7 +3410,7 @@ Beschluss
 12.12.2014
 12.12.2014
 
-52
+50
 Inkrafttreten
 01.01.2015
 01.01.2015
@@ -3741,7 +3599,7 @@ BAG-Fundstelle
 15-8
 15-8
 
-53
+51
 
 435.111.1
 
@@ -4028,7 +3886,7 @@ Beschluss
 30.06.2017
 30.06.2017
 
-54
+52
 Inkrafttreten
 01.11.2016
 01.11.2016
@@ -4217,7 +4075,7 @@ BAG-Fundstelle
 17-034
 17-034
 
-55
+53
 Beschluss
 30.06.2017
 30.06.2017
@@ -4456,7 +4314,7 @@ BAG-Fundstelle
 
 435.111.1
 
-56
+54
 
 Beschluss
 30.06.2017
@@ -4662,7 +4520,7 @@ aufgehoben
 17-034
 18-014
 
-57
+55
 
 435.111.1
 
@@ -4914,7 +4772,7 @@ Beschluss
 25.01.2019
 25.01.2019
 
-58
+56
 Inkrafttreten
 01.03.2019
 01.03.2019
@@ -5103,7 +4961,7 @@ BAG-Fundstelle
 19-007
 19-007
 
-59
+57
 Beschluss
 25.01.2019
 25.01.2019
@@ -5115,6 +4973,7 @@ Beschluss
 19.05.2020
 19.05.2020
 19.05.2020
+09.07.2020
 09.07.2020
 
 435.111.1
@@ -5129,6 +4988,7 @@ Inkrafttreten
 20.05.2020
 20.05.2020
 20.05.2020
+01.08.2020
 01.06.2020
 
 Element
@@ -5143,6 +5003,7 @@ Titel T5
 Art. T5-1
 Art. T5-2
 Art. 93a
+Art. 93a
 
 Änderung
 geändert
@@ -5155,6 +5016,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 
 BAG-Fundstelle
@@ -5169,10 +5031,11 @@ BAG-Fundstelle
 20-051
 20-051
 20-070
+20-070
 
 435.111.1
 
-60
+58
 
 Änderungstabelle - nach Artikel
 Element
@@ -5395,7 +5258,7 @@ BAG-Fundstelle
 15-39
 16-066
 
-61
+59
 Element
 Art. 3 Abs. 3
 Art. 3 Abs. 3
@@ -5680,7 +5543,7 @@ Art. 21a Abs. 2
 Art. 21a Abs. 3
 Art. 21b
 
-62
+60
 Beschluss
 12.12.2014
 20.10.2016
@@ -5869,7 +5732,7 @@ BAG-Fundstelle
 17-034
 15-8
 
-63
+61
 Element
 Art. 21c
 Art. 21d
@@ -6142,7 +6005,7 @@ Art. 33s
 Art. 33t
 Titel 2.5
 
-64
+62
 Beschluss
 30.06.2017
 18.06.2013
@@ -6331,7 +6194,7 @@ BAG-Fundstelle
 13-57
 17-034
 
-65
+63
 Element
 Art. 34
 Art. 34 Abs. 2
@@ -6598,7 +6461,7 @@ Art. 47 Abs. 3
 Art. 47 Abs. 4
 Art. 47 Abs. 5
 
-66
+64
 Beschluss
 06.02.2018
 
@@ -6767,7 +6630,7 @@ eingefügt
 17-034
 18-014
 
-67
+65
 Element
 Art. 47a
 Art. 47a Abs. 1
@@ -7031,7 +6894,7 @@ Art. 75
 Art. 76
 Art. 76 Abs. 1
 
-68
+66
 Beschluss
 06.02.2018
 25.01.2019
@@ -7220,7 +7083,7 @@ BAG-Fundstelle
 17-034
 13-57
 
-69
+67
 Element
 Art. 76 Abs. 1, b
 Art. 76 Abs. 2
@@ -7263,10 +7126,10 @@ Art. 93 Abs. 3
 Art. 93 Abs. 3
 Art. 93 Abs. 5
 Art. 93a
+Art. 93a
 Art. 95 Abs. 2
 Titel T1
 Art. T1-1
-Titel T2
 
 435.111.1
 Beschluss
@@ -7368,10 +7231,10 @@ BAG-Fundstelle
 27.05.2015
 30.06.2017
 09.07.2020
+09.07.2020
 25.01.2019
 27.05.2011
 27.05.2011
-18.06.2013
 
 01.08.2011
 01.08.2011
@@ -7396,10 +7259,10 @@ BAG-Fundstelle
 01.01.2016
 01.08.2017
 01.06.2020
+01.08.2020
 01.03.2019
 01.08.2011
 01.08.2011
-01.08.2013
 
 geändert
 geändert
@@ -7424,7 +7287,7 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -7452,13 +7315,14 @@ eingefügt
 15-47
 17-034
 20-070
+20-070
 19-007
 11-87
 11-87
-13-57
 
 435.111.1
 Element
+Titel T2
 Art. T2-1
 Titel T3
 Art. T3-1
@@ -7472,8 +7336,9 @@ Anhang 2
 Anhang 2
 Anhang 3
 
-70
+68
 Beschluss
+18.06.2013
 18.06.2013
 12.12.2014
 12.12.2014
@@ -7488,6 +7353,7 @@ Beschluss
 01.05.2015
 
 Inkrafttreten
+01.08.2013
 01.08.2013
 01.01.2015
 01.01.2015
@@ -7510,12 +7376,14 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 Inhalt geändert
 Inhalt geändert
 eingefügt
 
 BAG-Fundstelle
+13-57
 13-57
 15-8
 15-8
