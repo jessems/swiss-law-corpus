@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/27008/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "pdf"
 ---
 
 412.1.11
 Règlement sur les études gymnasiales (REG)
-du 15.04.1998 (version entrée en vigueur le 01.01.2016)
+du 15.04.1998 (version entrée en vigueur le 01.08.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS);
@@ -274,7 +274,9 @@ Conditions de promotion
 1
 La promotion en fin de première et de deuxième année au degré supérieur
 est obtenue si:
-a) la moyenne générale de toutes les branches est de 4,00 au minimum;
+a) le double de la somme de tous les écarts vers le bas par rapport à la note
+4 n'est pas supérieur à la somme simple de tous les écarts vers le haut
+par rapport à cette même note (principe de la double compensation);
 b) la moyenne des résultats obtenus en langue I, langue II et mathématiques est de 4,00 au minimum;
 c) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne générale, plus de quatre notes inférieures à 4;
 d) l'élève n'a pas, dans l'ensemble des notes comptant pour la moyenne générale, une note inférieure à 2.
@@ -294,11 +296,6 @@ Art. 17
 Pouvoir de décision
 1
 Après délibérations des maîtres de la classe, le recteur décide de la promotion ou de la non-promotion.
-Art. 18
-Circonstances exceptionnelles
-1
-Le recteur peut accorder la promotion lorsque, pour cause de maladie ou de
-circonstances indépendantes de la volonté de l'élève, les résultats ne répondraient pas aux conditions prévues à l'article 16.
 
 6
 
@@ -306,6 +303,11 @@ circonstances indépendantes de la volonté de l'élève, les résultats ne rép
 
 Etudes gymnasiales – R
 
+Art. 18
+Circonstances exceptionnelles
+1
+Le recteur peut accorder la promotion lorsque, pour cause de maladie ou de
+circonstances indépendantes de la volonté de l'élève, les résultats ne répondraient pas aux conditions prévues à l'article 16.
 Art. 19
 Redoublement d'une classe
 1
@@ -340,10 +342,6 @@ s'engage à assumer ses responsabilités en travaillant avec sérieux et régula
 3
 Chaque élève s'engage aussi à adopter un comportement conforme au respect de la personne et à favoriser le maintien d'un climat propice à l'étude
 dans le collège et dans sa classe.
-Art. 22
-Règlement interne
-1
-Chaque collège édicte, sous réserve de l'approbation de la Direction, un règlement interne.
 
 7
 
@@ -351,6 +349,10 @@ Chaque collège édicte, sous réserve de l'approbation de la Direction, un règ
 
 Etudes gymnasiales – R
 
+Art. 22
+Règlement interne
+1
+Chaque collège édicte, sous réserve de l'approbation de la Direction, un règlement interne.
 6
 
 Vente de marchandises et publications
@@ -376,7 +378,9 @@ Décisions concernant l'admission
 1
 Peuvent faire l'objet, dans les dix jours dès leur communication, d'une réclamation à la Conférence des recteurs:
 a) …
-b) la décision refusant l'admission d'un élève (art. 6 al. 2 du présent règlement).
+b)
+
+la décision refusant l'admission d'un élève (art. 6 al. 2 du présent règlement).
 2
 La nouvelle décision de la Conférence des recteurs peut, dans les dix jours
 dès sa communication, faire l'objet d'un recours à la Direction
@@ -394,19 +398,24 @@ Art. 26
 
 …
 
-Art. 27
-Dispositions transitoires
-1
-L'ancien droit s'applique aux élèves qui, durant l'année scolaire 2009/10,
-sont en classe terminale.
-Art. 28
-
-... (droit transitoire devenu sans objet)
 8
 
 412.1.11
 
 Etudes gymnasiales – R
+
+Art. 27
+Droit transitoire relatif à la modification du 7 janvier 2020
+1
+A l'exception des élèves redoublant la première année en 2020/21 ou la
+deuxième année en 2021/22, les personnes ayant commencé leur formation
+avant l'année scolaire 2020/21 sont soumises à l'ancien droit.
+2
+L'élève qui reprend sa formation après une interruption est soumis-e au droit
+applicable à la volée qu'il ou elle intègre.
+Art. 28
+
+... (droit transitoire devenu sans objet)
 
 Art. 29
 
@@ -455,6 +464,10 @@ Elément touché
 09.12.2009
 18.12.2012
 30.11.2015
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
 
 Acte
 Art. 27
@@ -474,6 +487,10 @@ Art. 26
 Art. 27
 Art. 6
 Art. 24
+Art. 16 al. 1, a)
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 2
 
 Type de
 modification
@@ -495,6 +512,10 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+titre modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -516,6 +537,10 @@ vigueur
 01.01.2010
 01.01.2013
 01.01.2016
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Source (ROF depuis 2002)
 
@@ -531,13 +556,14 @@ vigueur
 01.01.2010
 01.01.2003
 01.01.2010
+01.08.2020
 01.01.2016
 01.01.2010
 01.09.2001
 01.01.2010
-01.09.2001
-01.09.2001
-01.09.2001
+01.08.2020
+01.08.2020
+01.08.2020
 01.09.2001
 
 Source (ROF depuis 2002)
@@ -560,6 +586,10 @@ BL/AGS 2001 f 375 / d 379
 2009_134
 2012_129
 2015_120
+2020_002
+2020_002
+2020_002
+2020_002
 
 Tableau des modifications – Par article
 Elément touché
@@ -573,14 +603,15 @@ Art. 9
 Art. 10
 Art. 12
 Art. 13
+Art. 16 al. 1, a)
 Art. 24
 Art. 26
 Art. 27
 Art. 27
+Art. 27
+Art. 27 al. 1
+Art. 27 al. 2
 Art. 28
-Art. 29
-Art. 30
-Art. 31
 
 Type de
 modification
@@ -595,12 +626,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 modifié
+titre modifié
 modifié
-modifié
-modifié
+introduit
 modifié
 
 Adoption
@@ -614,13 +646,14 @@ Adoption
 09.12.2009
 04.02.2003
 09.12.2009
+07.01.2020
 30.11.2015
 09.12.2009
 17.09.2001
 09.12.2009
-17.09.2001
-17.09.2001
-17.09.2001
+07.01.2020
+07.01.2020
+07.01.2020
 17.09.2001
 
 10
@@ -635,11 +668,44 @@ BL/AGS 1998 f 179 / d 178
 2009_134
 2003_029
 2009_134
+2020_002
 2015_120
 2009_134
 BL/AGS 2001 f 375 / d 379
 2009_134
+2020_002
+2020_002
+2020_002
 BL/AGS 2001 f 375 / d 379
+
+412.1.11
+
+Etudes gymnasiales – R
+Elément touché
+Art. 29
+Art. 30
+Art. 31
+
+Type de
+modification
+modifié
+modifié
+modifié
+
+Adoption
+17.09.2001
+17.09.2001
+17.09.2001
+
+11
+
+Entrée en
+vigueur
+01.09.2001
+01.09.2001
+01.09.2001
+
+Source (ROF depuis 2002)
 BL/AGS 2001 f 375 / d 379
 BL/AGS 2001 f 375 / d 379
 BL/AGS 2001 f 375 / d 379

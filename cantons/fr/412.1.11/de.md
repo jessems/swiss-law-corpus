@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/27008/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "pdf"
 ---
 
 412.1.11
 Reglement über die Gymnasialausbildung (GAR)
-vom 15.04.1998 (Fassung in Kraft getreten am 01.01.2016)
+vom 15.04.1998 (Fassung in Kraft getreten am 01.08.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
@@ -268,7 +268,9 @@ Beförderungsbedingungen
 1
 Die Beförderung am Ende des 1. und 2. Jahres in die nächsthöhere Stufe ist
 erreicht, wenn:
-a) der allgemeine Durchschnitt in allen Fächern mindestens 4,00 beträgt;
+a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
+grösser ist als die Summe aller Notenabweichungen von 4 nach oben
+(Grundsatz der doppelten Kompensation);
 b) der Durchschnitt in der Erstsprache, der zweiten Landessprache und in
 Mathematik mindestens 4,00 beträgt;
 c) bei allen Noten, die für den allgemeinen Durchschnitt mitgerechnet
@@ -284,7 +286,6 @@ wenn:
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
 grösser ist als die Summe aller Notenabweichungen von 4 nach oben
 (Grundsatz der doppelten Kompensation);
-b) der Durchschnitt der Fächer Erstsprache, zweite Landessprache, Mathematik und Schwerpunktfach mindestens 4,00 beträgt;
 
 6
 
@@ -292,9 +293,11 @@ b) der Durchschnitt der Fächer Erstsprache, zweite Landessprache, Mathematik un
 
 Gymnasialausbildung – R
 
+b)
 c)
 d)
 
+der Durchschnitt der Fächer Erstsprache, zweite Landessprache, Mathematik und Schwerpunktfach mindestens 4,00 beträgt;
 bei den Noten, die für den allgemeinen Durchschnitt mitgerechnet werden, insgesamt nicht mehr als drei Noten unter 4 liegen;
 bei den Noten, die für den allgemeinen Durchschnitt mitgerechnet werden, insgesamt keine Note unter 2 liegt.
 
@@ -402,9 +405,16 @@ Art. 26
 …
 
 Art. 27
-Übergangsbestimmungen
+Übergangsrecht betreffend die Änderung vom 7. Januar 2020
 1
-Für Schülerinnen und Schüler, die im Schuljahr 2009/10 die Abschlussklasse besuchen, gilt bisheriges Recht.
+Mit Ausnahme der Repetentinnen und Repetenten des ersten Studienjahres
+im Schuljahr 2020/21 oder des zweiten Studienjahres im Schuljahr 2021/22,
+bleiben die Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr
+2020/21 begonnen haben, dem bisherigen Recht unterstellt.
+2
+Schülerinnen oder Schüler, die ihre Ausbildung nach einer Unterbrechung
+wiederaufnehmen, sind dem Recht unterstellt, das für die Jahrgangsklasse, in
+die sie eintreten, gilt.
 Art. 28
 
 ... (gegenstandslos gewordenes Übergangsrecht)
@@ -454,6 +464,10 @@ Beschluss
 09.12.2009
 18.12.2012
 30.11.2015
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
 
 Berührtes Element
 Erlass
@@ -474,6 +488,10 @@ Art. 26
 Art. 27
 Art. 6
 Art. 24
+Art. 16 Abs. 1, a)
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -494,6 +512,10 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+eingefügt
 
 Inkrafttreten
 15.08.1998
@@ -514,6 +536,10 @@ Inkrafttreten
 01.01.2010
 01.01.2013
 01.01.2016
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Quelle (ASF seit 2002)
 BL/AGS 1998 f 179 / d 178
@@ -534,6 +560,10 @@ BL/AGS 2001 f 375 / d 379
 2009_134
 2012_129
 2015_120
+2020_002
+2020_002
+2020_002
+2020_002
 
 Inkrafttreten
 15.08.1998
@@ -546,11 +576,14 @@ Inkrafttreten
 01.01.2010
 01.01.2003
 01.01.2010
+01.08.2020
 01.01.2016
 01.01.2010
 01.09.2001
 01.01.2010
-01.09.2001
+01.08.2020
+01.08.2020
+01.08.2020
 01.09.2001
 01.09.2001
 01.09.2001
@@ -566,11 +599,14 @@ BL/AGS 1998 f 179 / d 178
 2009_134
 2003_029
 2009_134
+2020_002
 2015_120
 2009_134
 BL/AGS 2001 f 375 / d 379
 2009_134
-BL/AGS 2001 f 375 / d 379
+2020_002
+2020_002
+2020_002
 BL/AGS 2001 f 375 / d 379
 BL/AGS 2001 f 375 / d 379
 BL/AGS 2001 f 375 / d 379
@@ -587,14 +623,17 @@ Art. 9
 Art. 10
 Art. 12
 Art. 13
+Art. 16 Abs. 1, a)
 Art. 24
 Art. 26
 Art. 27
 Art. 27
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 2
 Art. 28
 Art. 29
 Art. 30
-Art. 31
 
 Änderungstyp
 Grunderlass
@@ -608,10 +647,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
+Titel geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -627,13 +669,34 @@ Beschluss
 09.12.2009
 04.02.2003
 09.12.2009
+07.01.2020
 30.11.2015
 09.12.2009
 17.09.2001
 09.12.2009
-17.09.2001
+07.01.2020
+07.01.2020
+07.01.2020
 17.09.2001
 17.09.2001
 17.09.2001
 
 10
+
+412.1.11
+
+Gymnasialausbildung – R
+Berührtes Element
+Art. 31
+
+Änderungstyp
+geändert
+
+Beschluss
+17.09.2001
+
+11
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.09.2001
+BL/AGS 2001 f 375 / d 379
