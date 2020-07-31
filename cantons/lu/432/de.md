@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2018-10-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3294/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/3617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.10.2018)
+vom 06.06.2006 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -769,7 +769,7 @@ beschliesst:
 
 Die Beiträge decken höchstens 50 Prozent der Kosten.
 
-<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten.
+<sup>3</sup> Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des Gesetzes höchstens 50 Prozent der Kosten. Für Angebote zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung vom 20. Juni 2014[^11] können höhere Beiträge gewährt werden. \*
 
 ###### § 84 \* Qualifikationsverfahren
 
@@ -799,7 +799,7 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 ###### § 87
 
-<sup>1</sup> Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^11].
+<sup>1</sup> Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der Schulgeldverordnung des Kantons Luzern[^12].
 
 # 10 Schlussbestimmungen
 
@@ -811,10 +811,10 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^12],
-- b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983[^13],
-- c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998[^14],
-- d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994[^15].
+- a. Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982[^13],
+- b. Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom 2. September 1983[^14],
+- c. Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998[^15],
+- d. Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 1994[^16].
 
 ###### § 89 Inkrafttreten
 
@@ -916,6 +916,7 @@ G 2006 116
 | § 76 Abs. 2 | 15.01.2008 | 20.01.2008 | geändert | G 2008 10 |
 | § 76 Abs. 3 | 27.11.2009 | 01.01.2010 | geändert | G 2009 423 |
 | § 83 Abs. 1 | 19.06.2009 | 01.08.2009 | geändert | G 2009 189 |
+| § 83 Abs. 3 | 16.06.2020 | 01.08.2020 | geändert | G 2020-045 |
 | § 84 | 17.01.2012 | 01.02.2012 | geändert | G 2012 6 |
 | § 84 Abs. 3 | 23.05.2017 | 01.08.2017 | geändert | G 2017-058 |
 | § 85 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
@@ -1019,6 +1020,7 @@ G 2006 116
 | 05.06.2018 | 01.08.2018 | § 85 Abs. 1 | geändert | G 2018-037 |
 | 04.09.2018 | 01.10.2018 | § 73 Abs. 1 | geändert | G 2018-053 |
 | 04.09.2018 | 01.10.2018 | § 73 Abs. 2 | geändert | G 2018-053 |
+| 16.06.2020 | 01.08.2020 | § 83 Abs. 3 | geändert | G 2020-045 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -1030,8 +1032,9 @@ G 2006 116
 [^8]: SRL Nr. 544
 [^9]: SRL Nr. 38
 [^10]: Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs-, Studien- und Laufbahnberatung vom 4. September 2018, SRL Nr. 426.
-[^11]: SRL Nr. 544
-[^12]: G 1982 125 (SRL Nr. 425)
-[^13]: G 1983 175 (SRL Nr. 443)
-[^14]: G 1998 62 (SRL Nr. 411)
-[^15]: G 1994 69 (SRL Nr. 450)
+[^11]: SR 419.1
+[^12]: SRL Nr. 544
+[^13]: G 1982 125 (SRL Nr. 425)
+[^14]: G 1983 175 (SRL Nr. 443)
+[^15]: G 1998 62 (SRL Nr. 411)
+[^16]: G 1994 69 (SRL Nr. 450)
