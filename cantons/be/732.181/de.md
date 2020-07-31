@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.181"
 title: "Verordnung über den Vollzug des Bundesgesetzes über die Nationalstrassen im Kanton Bern vom 8. März 1960"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/107255/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20312"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über den Vollzug des Bundesgesetzes über die Nationalstrassen im
 Kanton Bern vom 8. März 1960
-vom 03.03.1961 (Stand 01.11.2010)
+vom 03.03.1961 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 61 des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen1) (BG),
@@ -59,13 +59,12 @@ SR 725.11
 2
 
 Art. 3
-2 kantonale Baudirektion
+2 Bau- und Verkehrsdirektion *
 1
-Soweit nicht etwas anderes bestimmt ist, besorgt die kantonale Baudirektion
-die durch das Bundesgesetz und die Ausführungsvorschriften dem Kanton
+Soweit nicht etwas anderes bestimmt ist, besorgt die Bau- und Verkehrsdirektion die durch das Bundesgesetz und die Ausführungsvorschriften dem Kanton
 Bern zugewiesenen Aufgaben auf dem Gebiete des Nationalstrassenbaus in
 Zusammenarbeit mit den andern interessierten Kantons- und Bundesstellen
-und der Regionalplanungsgruppe Bern.
+und der Regionalplanungsgruppe Bern. *
 Art. 4
 3 Gemeinden
 1
@@ -88,7 +87,7 @@ Projektierungszonen:
 1 Errichtung
 1
 Nach erfolgter Festsetzung oder Aufhebung der Projektierungszonen durch
-das Eidgenössische Departement des Innern veröffentlicht die kantonale Baudirektion den Beschluss im Amtsblatt und im amtlichen Anzeiger. *
+das Eidgenössische Departement des Innern veröffentlicht die Bau- und Verkehrsdirektion den Beschluss im Amtsblatt und im amtlichen Anzeiger. *
 2
 
 Gegen diese Verfügung kann beim Bundesrat Beschwerde gemäss Artikel
@@ -110,7 +109,7 @@ Aufgehoben durch BG vom 20. 12. 1968 über das Verwaltungsverfahren; SR 172.021
 4
 
 Vor Abgabe der Vernehmlassung des Regierungsrates (Art. 14 BG) kann die
-kantonale Baudirektion die Projektierungszonenpläne bei den zuständigen
+Bau- und Verkehrsdirektion die Projektierungszonenpläne bei den zuständigen
 Gemeindeverwaltungen während zehn Tagen öffentlich auflegen, innerhalb
 welcher dort schriftliche und gestempelte Stellungnahmen eingereicht werden
 können. Die Bekanntgabe der Auflage hat im Amtsblatt und im amtlichen Anzeiger stattzufinden unter genauer Bezeichnung der Eingabefrist. Artikel 36 des
@@ -118,9 +117,7 @@ Gesetzes über die Bauvorschriften1) ist sinngemäss anwendbar. *
 5
 
 Innert zehn Tagen nach Ablauf der Auflagefrist schickt der Gemeinderat die
-Pläne, versehen mit dem Auflagezeugnis, und die eingegangenen Stellungnahmen mit seinem Bericht und Antrag an die Baudirektion, die gestützt darauf
-dem Regierungsrat für die Vernehmlassung zuhanden der Bundesbehörden
-Antrag stellt.
+Pläne, versehen mit dem Auflagezeugnis, und die eingegangenen Stellungnahmen mit seinem Bericht und Antrag an die Bau- und Verkehrsdirektion, die gestützt darauf dem Regierungsrat für die Vernehmlassung zuhanden der Bundesbehörden Antrag stellt. *
 6
 
 Innerhalb der Projektierungszonen dürfen ohne Bewilligung keine Neubauten
@@ -131,18 +128,17 @@ oder tatsächliche Verfügungen über das Grundeigentum werden wie ordentliche B
 7
 
 Zur Sicherung der Linienführung von Nationalstrassen können auch Strassenoder Baulinienpläne nach kantonalem Recht aufgelegt werden (Art. 14 Abs. 2
-BG und Art. 36 Gesetz über die Bauvorschriften2)).
+BG und Art. 36 Gesetz über die Bauvorschriften 2)).
 Art. 7
 Die generellen Projekte
 1
-Die Baudirektion legt die generellen Projekte in den Gemeinden öffentlich auf.
-Das Verfahren richtet sich nach den Vorschriften von Artikel 6 Absatz 4 und 5.
-Die Fristen betragen je 30 Tage. Vorbehalten bleibt Artikel 5.
+Die Bau- und Verkehrsdirektion legt die generellen Projekte in den Gemeinden öffentlich auf. Das Verfahren richtet sich nach den Vorschriften von Artikel
+6 Absatz 4 und 5. Die Fristen betragen je 30 Tage. Vorbehalten bleibt Artikel
+5. *
 2
 
 Einwände gegen die Linienführung sind bei der Auflage der generellen
 Projekte einzureichen. *
-
 1)
 2)
 
@@ -178,7 +174,7 @@ der Planauflage durch Aussteckungen kenntlich zu machen (Art. 26 BG).
 3
 
 Innert 30 Tagen nach Ablauf der Auflagefrist hat der Gemeinderat die aufgelegten Pläne versehen mit dem Auflagezeugnis, nebst allfälligen Einsprachen
-mit seiner Stellungnahme der Baudirektion einzureichen.
+mit seiner Stellungnahme der Bau- und Verkehrsdirektion einzureichen. *
 4
 
 Über die Einsprachen entscheidet der Regierungsrat (Art. 27 Abs. 2 BG).
@@ -196,9 +192,10 @@ Betroffenen unter Einräumung einer Einsprachefrist von 30 Tagen zur Kenntnis
 zu bringen (Art. 28 Abs. 2 BG).
 7
 
-Die Baudirektion macht die genehmigten Baulinien in den Gemeinden durch
-Veröffentlichung im Amtsblatt und im amtlichen Anzeiger bekannt. Vorbehalten
-bleibt Artikel 5. Die Baulinien werden mit ihrer Publikation im Amtsblatt rechtswirksam. Die Pläne sind auf den Gemeindeverwaltungen zur Einsicht offenzuhalten. *
+Die Bau- und Verkehrsdirektion macht die genehmigten Baulinien in den
+Gemeinden durch Veröffentlichung im Amtsblatt und im amtlichen Anzeiger bekannt. Vorbehalten bleibt Artikel 5. Die Baulinien werden mit ihrer Publikation
+im Amtsblatt rechtswirksam. Die Pläne sind auf den Gemeindeverwaltungen
+zur Einsicht offenzuhalten. *
 
 5
 
@@ -222,7 +219,7 @@ Art. 10
 Entschädigung
 1
 Begehren um Ausrichtung einer Entschädigung infolge Beschränkung des
-Grundeigentums durch Projektierungszonen oder durch Baulinien der Ausführungsprojekte sind der kantonalen Baudirektion, bei städtischen Nationalstrassen dem Gemeinderat schriftlich und begründet anzumelden.
+Grundeigentums durch Projektierungszonen oder durch Baulinien der Ausführungsprojekte sind der Bau- und Verkehrsdirektion, bei städtischen Nationalstrassen dem Gemeinderat schriftlich und begründet anzumelden. *
 2
 
 Werden die Ansprüche ganz oder teilweise bestritten, so ist das in Artikel 57
@@ -242,9 +239,8 @@ Der Regierungsrat bestimmt die für den Landerwerb anwendbare Erwerbsart
 (Art. 32 Abs. 1 BG). Er bestellt eine Landerwerbskommission und bestimmt deren Organisation und Obliegenheiten in einem Reglement (Abs. 3).
 3
 
-Die Finanzdirektion besorgt den vorsorglichen Landerwerb, die Baudirektion
-den übrigen Landerwerb im Einvernehmen mit der Landwirtschafts- und der
-Forstdirektion und unter Beizug der Landerwerbskommission.
+Die Finanzdirektion besorgt den vorsorglichen Landerwerb, die Bau- und Verkehrsdirektion den übrigen Landerwerb im Einvernehmen mit der Wirtschafts,
+Energie- und Umweltdirektion und unter Beizug der Landerwerbskommission. *
 
 1)
 
@@ -257,9 +253,9 @@ SR 711
 Art. 12
 Landumlegung
 1
-Die Landwirtschafts- bzw. Forstdirektion arbeitet im Einvernehmen mit der
-Baudirektion und den andern interessierten Stellen die Vorprojekte für die Güter- und Waldzusammenlegungen sowie die Neuzuteilungsentwürfe aus (Art.
-33 BG). Die Kosten für die Vorprojekte werden vom Kanton zu Lasten des Nationalstrassenbaus vorgeschossen.
+Die Wirtschafts, Energie- und Umweltdirektion arbeitet im Einvernehmen mit
+der Bau- und Verkehrsdirektion und den andern interessierten Stellen die Vorprojekte für die Güter- und Waldzusammenlegungen sowie die Neuzuteilungsentwürfe aus (Art. 33 BG). Die Kosten für die Vorprojekte werden vom Kanton
+zu Lasten des Nationalstrassenbaus vorgeschossen. *
 2
 
 Der Regierungsrat kann den Grundeigentümern eine angemessene Frist von
@@ -272,19 +268,19 @@ Der Regierungsrat kann für den Strassenbau notwendige Landumlegungen
 verfügen (Art. 36 BG). Er erlässt die erforderlichen Durchführungsbestimmungen.
 4
 
-Der Regierungsrat beschliesst die vorzeitige Inbesitznahme des erforderlichen Landes, wenn mit dem Strassenbau vor Abschluss des Landumlegungsverfahrens begonnen werden muss. Vorher hört die Landwirtschafts- bzw.
-Forstdirektion die Betroffenen an und trifft alle für die Bewertung (Bonitierung)
-des Landes nötigen Vorkehren (Art. 37 BG).
+Der Regierungsrat beschliesst die vorzeitige Inbesitznahme des erforderlichen Landes, wenn mit dem Strassenbau vor Abschluss des Landumlegungsverfahrens begonnen werden muss. Vorher hört die Wirtschafts, Energie- und
+Umweltdirektion die Betroffenen an und trifft alle für die Bewertung (Bonitierung) des Landes nötigen Vorkehren (Art. 37 BG). *
 5
 
-Die Baudirektion reicht die Neuzuteilungsentwürfe dem Eidgenössischen Amt
-für Strassen- und Flussbau zur Genehmigung ein, welches im Einvernehmen
-mit dem Eidgenössischen Meliorationsamt und andern interessierten Bundesstellen die Oberaufsicht ausübt und prüft, ob die Interessen des Strassenbaus
-gewahrt sind. Die Subventionsbehörden haben die Einhaltung der Subventionsvorschriften zu überwachen (Art. 33 Abs. 2 und 35 BG).
+Die Bau- und Verkehrsdirektion reicht die Neuzuteilungsentwürfe dem Eidgenössischen Amt für Strassen- und Flussbau zur Genehmigung ein, welches im
+Einvernehmen mit dem Eidgenössischen Meliorationsamt und andern interessierten Bundesstellen die Oberaufsicht ausübt und prüft, ob die Interessen des
+Strassenbaus gewahrt sind. Die Subventionsbehörden haben die Einhaltung
+der Subventionsvorschriften zu überwachen (Art. 33 Abs. 2 und 35 BG). *
 6
 
-Gesuche um Kostenanrechnung nach Artikel 38 BG sind bei der kantonalen
-Baudirektion zuhanden des Eidgenössischen Departementes des Innern einzureichen.
+Gesuche um Kostenanrechnung nach Artikel 38 BG sind bei der Bau- und
+Verkehrsdirektion zuhanden des Eidgenössischen Departementes des Innern
+einzureichen. *
 7
 
 Im übrigen gelten für das Verfahren die eidgenössischen und kantonalen Vorschriften betreffend die Bodenverbesserung und die Umlegung von Bauland.
@@ -304,8 +300,8 @@ Die zum Bau der Nationalstrassen notwendigen Enteignungen werden unter
 Vorbehalt der nachstehenden Vorschriften nach den Bestimmungen des Bundesgesetzes über die Enteignung1) durchgeführt (Art. 39 Abs. 1 BG).
 2
 
-Die Baudirektion erstellt nach Gemeinden getrennte Enteignungspläne und
-Grunderwerbstabellen und übermittelt sie zusammen mit den Plänen des genehmigten Ausführungsprojektes dem Präsidenten der eidgenössischen Schätzungskommission (Art. 39 Abs. 2 BG).
+Die Bau- und Verkehrsdirektion erstellt nach Gemeinden getrennte Enteignungspläne und Grunderwerbstabellen und übermittelt sie zusammen mit den
+Plänen des genehmigten Ausführungsprojektes dem Präsidenten der eidgenössischen Schätzungskommission (Art. 39 Abs. 2 BG). *
 3
 
 Die Grunderwerbstabelle enthält die Bezeichnung der zu enteignenden
@@ -315,24 +311,26 @@ zu enteignenden beschränkten dinglichen Rechte (Art. 27 Abs. 2 BG über die
 Enteignung).
 4
 
-Nach Durchführung der Einigungsverhandlungen über die Forderungsanmeldungen kann die kantonale Baudirektion beim Präsidenten der Schätzungskommission die vorzeitige Besitzeseinweisung verlangen (Art. 39 Abs. 3 BG
-über die Nationalstrassen2) und Art. 76 BG über die Enteignung).
+Nach Durchführung der Einigungsverhandlungen über die Forderungsanmeldungen kann die Bau- und Verkehrsdirektion beim Präsidenten der Schätzungskommission die vorzeitige Besitzeseinweisung verlangen (Art. 39 Abs. 3
+BG über die Nationalstrassen2) und Art. 76 BG über die Enteignung). *
 
 4 Bau und Unterhalt
 Art. 14
 Allgemeines
 1
-Die Baudirektion vergibt und überwacht die Bauarbeiten in sinngemässer Anwendung der Submissionsverordnung, soweit der Bundesrat nicht abweichende Grundsätze aufgestellt hat (Art. 41 Abs. 2 BG).
+Die Bau- und Verkehrsdirektion vergibt und überwacht die Bauarbeiten in
+sinngemässer Anwendung der Submissionsverordnung, soweit der Bundesrat
+nicht abweichende Grundsätze aufgestellt hat (Art. 41 Abs. 2 BG). *
 2
 
-Die zuständige Stelle der Baudirektion trifft die erforderlichen Schutzvorkehren während des Baus (Art. 42 BG) und übergibt die Strassen an den Verkehr
-(Art. 43 BG). *
+Die zuständige Stelle der Bau- und Verkehrsdirektion trifft die erforderlichen
+Schutzvorkehren während des Baus (Art. 42 BG) und übergibt die Strassen an
+den Verkehr (Art. 43 BG). *
 3
 
-Die zuständige Stelle der Baudirektion sorgt für die Wiederherstellung des
-rechtmässigen Zustandes (Art. 15, 23 und 44 BG) sowie für den Unterhalt und
-den Betrieb der Nationalstrassen und ihrer technischen Einrichtungen (Art. 6
-BG), soweit es sich nicht um Obliegenheiten der Strassenpolizei handelt. *
+Sie sorgt für die Wiederherstellung des rechtmässigen Zustandes (Art. 15, 23
+und 44 BG) sowie für den Unterhalt und den Betrieb der Nationalstrassen und
+ihrer technischen Einrichtungen (Art. 6 BG), soweit es sich nicht um Obliegenheiten der Strassenpolizei handelt. *
 
 1)
 2)
@@ -378,8 +376,9 @@ Art. 18
 Vorübergehende Schutzeinrichtungen
 1
 Vorübergehende Einrichtungen zum Schutze der Strassen vor nachteiligen
-Einwirkungen der Natur ausserhalb des Strassengebietes werden von der zuständigen Stelle der Baudirektion angebracht, gegebenenfalls im Verfahren
-nach Artikel 66 des kantonalen Strassenbaugesetzes 1) und sind vom Grundeigentümer zu dulden (Art. 52 Abs. 1 BG). *
+Einwirkungen der Natur ausserhalb des Strassengebietes werden von der zuständigen Stelle der Bau- und Verkehrsdirektion angebracht, gegebenenfalls im
+Verfahren nach Artikel 66 des kantonalen Strassenbaugesetzes 1) und sind vom
+Grundeigentümer zu dulden (Art. 52 Abs. 1 BG). *
 1)
 
 Aufgehoben durch Strassengesetz vom 4. 6. 2008, BSG 732.11
@@ -392,8 +391,8 @@ Art. 19
 Entschädigung
 1
 Ansprüche auf Entschädigung wegen der in den Artikeln 17 und 18 erwähnten
-Eigentumsbeschränkungen sind schriftlich und begründet bei der kantonalen
-Baudirektion, im Falle städtischer Nationalstrassen beim Gemeinderat anzumelden.
+Eigentumsbeschränkungen sind schriftlich und begründet bei der Bau- und
+Verkehrsdirektion, im Falle städtischer Nationalstrassen beim Gemeinderat anzumelden. *
 2
 
 Im Streitfall entscheidet der Präsident der eidgenössischen Schätzungskommission (Art. 51 Abs. 2 und 52 Abs. 2 BG).
@@ -419,8 +418,7 @@ des Feuerwehr-, Rettungs-, Ölwehr- und Sanitätsdienstes auf Nationalstrassen
 abschliessen und Beiträge an die Kosten dieser Dienste leisten, wenn besondere Gründe dies rechtfertigen.
 2
 
-Die Koordination der Sicherheitsdienste auf Nationalstrassen obliegt der
-kantonalen Polizeidirektion.
+Die Koordination der Sicherheitsdienste auf Nationalstrassen obliegt der Sicherheitsdirektion. *
 3
 
 Im übrigen gelten die allgemeinen Bestimmungen über die einzelnen Sicherheitsdienste.
@@ -481,6 +479,28 @@ Beschluss
 25.08.2010
 25.08.2010
 25.08.2010
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 Inkrafttreten
 08.04.1961
@@ -497,6 +517,28 @@ Inkrafttreten
 01.11.2010
 01.11.2010
 01.11.2010
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -513,6 +555,28 @@ Art. 6 Abs. 1
 Art. 6 Abs. 4
 Art. 8 Abs. 1
 Art. 8 Abs. 7
+Art. 3
+Art. 3 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 4
+Art. 6 Abs. 5
+Art. 7 Abs. 1
+Art. 8 Abs. 3
+Art. 8 Abs. 7
+Art. 10 Abs. 1
+Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 12 Abs. 4
+Art. 12 Abs. 5
+Art. 12 Abs. 6
+Art. 13 Abs. 2
+Art. 13 Abs. 4
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 20a Abs. 2
 
 Änderung
 Erstfassung
@@ -525,6 +589,28 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -545,6 +631,28 @@ BAG-Fundstelle
 10-68
 10-68
 10-68
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
 
 732.181
 
@@ -553,54 +661,141 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3
+Art. 3 Abs. 1
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 4
+Art. 6 Abs. 4
+Art. 6 Abs. 5
+Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 8 Abs. 1
+Art. 8 Abs. 3
 Art. 8 Abs. 7
+Art. 8 Abs. 7
+Art. 10 Abs. 1
+Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 12 Abs. 4
+Art. 12 Abs. 5
+Art. 12 Abs. 6
+Art. 13 Abs. 2
+Art. 13 Abs. 4
+Art. 14 Abs. 1
+Art. 14 Abs. 2
 Art. 14 Abs. 2
 Art. 14 Abs. 3
+Art. 14 Abs. 3
 Art. 18 Abs. 1
+Art. 18 Abs. 1
+Art. 19 Abs. 1
 Art. 20 Abs. 3
 Titel 5
 Art. 20a
+Art. 20a Abs. 2
 Titel 6
 
 Beschluss
 03.03.1961
+24.06.2020
+24.06.2020
 25.08.2010
+24.06.2020
 25.08.2010
+24.06.2020
+24.06.2020
+24.06.2020
 02.12.1992
 02.12.1992
 25.08.2010
+24.06.2020
 25.08.2010
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 02.12.1992
+24.06.2020
 02.12.1992
+24.06.2020
 02.12.1992
+24.06.2020
+24.06.2020
 20.12.2000
 03.12.1986
 03.12.1986
+24.06.2020
 03.12.1986
 
 Inkrafttreten
 08.04.1961
+01.08.2020
+01.08.2020
 01.11.2010
+01.08.2020
 01.11.2010
+01.08.2020
+01.08.2020
+01.08.2020
 31.12.1992
 31.12.1992
 01.11.2010
+01.08.2020
 01.11.2010
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 31.12.1992
+01.08.2020
 31.12.1992
+01.08.2020
 31.12.1992
+01.08.2020
+01.08.2020
 01.01.2001
 27.02.1987
 27.02.1987
+01.08.2020
 27.02.1987
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -614,19 +809,42 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
 
 BAG-Fundstelle
 1961 d 34 | f 37
+20-065
+20-065
 10-68
+20-065
 10-68
+20-065
+20-065
+20-065
 1992 d 440 | f 461
 1992 d 440 | f 461
 10-68
+20-065
 10-68
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
 1992 d 440 | f 461
+20-065
 1992 d 440 | f 461
+20-065
 1992 d 440 | f 461
+20-065
+20-065
 01-9
 1986 d 339 | f 349
 1986 d 339 | f 349
+20-065
 1986 d 339 | f 349
