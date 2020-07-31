@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/201224/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/218337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31791"
 format: "pdf"
 ---
 
 rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la formation ...
 
-Texte en vigueur
-Dernières modifications au 1er août 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er août 2020
 
 Accord intercantonal sur les
 contributions dans le domaine de
@@ -69,10 +70,11 @@ professionnelle, suite à un apprentissage, le canton débiteur est le canton de
 formation est entamée, pour autant qu'il ait autorisé la fréquentation d'un établissement de formation hors
 canton.
 L'autorisation qu'il délivre doit accompagner le formulaire d'inscription.
-3 Est réputé canton de domicile :
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la formation ...
+3 Est réputé canton de domicile :
+
 a. le canton d'origine pour les apprenantes et apprenants de nationalité suisse dont les parents résident à
 l'étranger ou qui, orphelins de père et de mère, vivent à l'étranger ou, lorsqu'il y a plusieurs cantons
 d'origine, celui de la citoyenneté la plus récente; la lettre d demeure réservée;
@@ -142,7 +144,7 @@ canton ayant adhéré à l'accord. La Confédération peut se faire représenter
 a. de fixer le montant des contributions selon l’article 5, et,
 b. de définir les règles et de fixer le montant des contributions versées pour les prestations citées à l'article
 6, alinéa 2.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la formation ...
 3 Pour les décisions visées par l'alinéa 2, lettres a et b, la majorité des deux tiers des membres de la Conférence
@@ -201,8 +203,10 @@ Principauté du Liechtenstein
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors
 les mêmes droits et les mêmes obligations que les cantons signataires.
 
-Annexe pour l’année scolaire 2019/2020(6)
+Annexe pour l’année scolaire 2020/2021
 1.
+
+(7)
 
 Offres et tarifs
 Offres
@@ -225,17 +229,15 @@ par semaine
 3 à 5 jours d'école
 par semaine
 
-14 600 francs
+14 300 francs
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la formation ...
+Volume
+
 Ecole
 professionnelle[2]
-
-Maturité
-professionnelle
-post CFC
 
 Leçons
 hebdomadaires par
@@ -261,12 +263,23 @@ Ecoles de métiers, ESC,
 année d'apprentissage
 de base
 
-14 600 francs
+14 300 francs
+
+Maturité
+professionnelle
+post CFC
+
+Remarques
+
+Tarif[1]
+annuel
+
+Offres
 
 Plein temps sur 1
 an[5]
 
-14 600 francs
+14 300 francs
 
 En emploi, sur 2
 ans5
@@ -287,8 +300,7 @@ le subventionnement
 des cours
 interentreprises
 
-www.sbbk.ch/
-dyn/21128.php
+www.csfp.ch
 
 Cours spécialisés
 intercantonaux
@@ -301,8 +313,7 @@ Contrats de prestation
 entre les prestataires et
 la CSFP
 
-www.sbbk.ch/
-dyn/20866.php
+www.csfp.ch
 
 Procédures de
 qualification[7]
@@ -338,24 +349,40 @@ La date de référence pour la détermination du nombre d’élèves est fixée 
 formation qui, en cas de rupture de leur contrat d'apprentissage avant la date de référence, font usage de la
 possibilité de continuer à suivre les cours de l'école professionnelle durant une période déterminée par le canton
 siège, ne sont pas prises en compte dans le calcul des contributions intercantonales.
+
+3.
+
+Canton débiteur en cas de formation professionnelle non formelle
+(sans contrat d’apprentissage)[9]
+
+Si la voie menant à la procédure de qualification est suivie dans le cadre d'une « formation professionnelle non
+formelle » telle que définie à l'article 17, alinéa 5, LFPr, c'est-à-dire « dans un autre cadre que celui d'une filière
+de formation réglementée »[10] ainsi que le prévoit l'article 32 OFPr (à savoir sans contrat d'apprentissage), le
+canton débiteur pour les offres et les tarifs définis à la section 1 de la présente annexe est celui du domicile civil
+de la personne concernée. Le jour de référence est le jour de l'admission à la procédure de qualification.
+
+RSG
+C 2 06
+
+Intitulé
+
+Accord intercantonal sur les
+contributions dans le domaine
+de la formation professionnelle
+initiale (accord sur les écoles
+professionnelles)
+Modifications :
+1. n.t. : annexes
+2. n.t. : annexe pour l’année scolaire
+2015/2016
+3. n.t. : annexe pour l’année scolaire
+2016/2017
+
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-Accord intercantonal sur les
-contributions dans le domaine de la
-formation professionnelle initiale
-(accord sur les écoles
-professionnelles)
-Modifications :
-1. n.t. : annexes
-2. n.t. : annexe pour l’année scolaire 2015/2016
-3. n.t. : annexe pour l’année scolaire 2016/2017
-4. n.t. : annexe pour l’année scolaire 2017/2018
-5. n.t. : annexe pour l’année scolaire 2018/2019
-6. n.t. : annexe pour l’année scolaire 2019/2020
 
 22.06.2006
 
@@ -363,17 +390,41 @@ voir art. 10
 
 13.03.2008
 25.10.2013
-30.10.2014
-30.10.2015
-28.10.2016
-27.10.2017
 
 01.08.2009
 01.08.2015
+
+30.10.2014
+
 01.08.2016
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la formation ...
+4. n.t. : annexe pour l’année scolaire
+2017/2018
+5. n.t. : annexe pour l’année scolaire
+2018/2019
+6. n.t. : annexe pour l’année scolaire
+2019/2020
+7. n.t. : annexe pour l’année scolaire
+2020/2021
+
+30.10.2015
+
 01.08.2017
+
+28.10.2016
+
 01.08.2018
+
+27.10.2017
+
 01.08.2019
+
+26.10.2018
+
+01.08.2020
 
 1. Zoug
 2. Neuchâtel
@@ -387,42 +438,6 @@ voir art. 10
 10. Nidwald
 11. Valais
 12. Uri
-
-26.09.2006
-08.11.2006
-20.11.2006
-23.01.2007
-30.01.2007
-13.03.2007
-20.03.2007
-21.03.2007
-27.04.2007
-09.05.2007
-10.05.2007
-29.05.2007
-
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-voir art. 10
-
-RSG
-
-Intitulé
-
-C 2 06
-
-silgeneve, 4
-
-rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la formation ...
 13. Genève
 14. Fribourg
 15. Grisons
@@ -436,6 +451,18 @@ rsGE C 2 06: Accord intercantonal sur les contributions dans le domaine de la fo
 23. Vaud
 24. Argovie
 
+26.09.2006
+08.11.2006
+20.11.2006
+23.01.2007
+30.01.2007
+13.03.2007
+20.03.2007
+21.03.2007
+27.04.2007
+09.05.2007
+10.05.2007
+29.05.2007
 30.05.2007
 14.06.2007
 26.06.2007
@@ -461,29 +488,48 @@ voir art. 10
 voir art. 10
 voir art. 10
 voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
+voir art. 10
 
-Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2013 à 2015. Ces contributions incluent pour les frais
-d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
+Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2014 à 2016. Ces contributions incluent
+pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
 [2]
-Les tarifs couvrent l’intégralité de l’offre scolaire de base de la formation professionnelle initiale. Les prestations suivantes sont inclues et doivent donc
-être fournies gracieusement aux personnes en formation :
+Les tarifs couvrent l’intégralité de l’offre scolaire de base de la formation professionnelle initiale. Les prestations suivantes sont inclues
+et doivent donc être fournies gracieusement aux personnes en formation :
 – maturité professionnelle intégrée;
 – encadrement individuel (pour les formations AFP);
 – CIE (pour les formations à plein temps).
 [3]
 Si le nombre de périodes hebdomadaires est inférieur à 8, c'est le tarif à l'unité qui s'applique.
 [4]
-Dans les cas où l'enseignement professionnel et l'enseignement de la culture générale ont lieu dans deux endroits différents, en dehors des frontières
-cantonales, est exigible tout au plus le tarif ordinaire. Les cantons concernés règlent la répartition des contributions.
+Dans les cas où l'enseignement professionnel et l'enseignement de la culture générale ont lieu dans deux endroits différents, en dehors
+des frontières cantonales, est exigible tout au plus le tarif ordinaire. Les cantons concernés règlent la répartition des contributions.
 [5]
-Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 600 francs).
+Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 300 francs).
 [6]
 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.
 [7]
 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2012, entrée en vigueur le 1 er août 2013.
 [8]
-Conformément à la recommandation du Comité de la CSFP du 15 mars 2012 concernant l'indemnisation intercantonale des procédures de validation
-des acquis.
+Conformément à la recommandation du Comité de la CSFP du 15 mars 2012 concernant l'indemnisation intercantonale des procédures
+de validation des acquis.
+[9]
+Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2018, entrée en vigueur immédiatement.
+[10]
+La « formation professionnelle non formelle », c’est-à-dire suivie « dans un autre cadre que celui d’une filière de formation
+réglementée », englobe aussi, par définition, la formation complémentaire accomplie dans le cadre d’une procédure de validation des
+acquis de l’expérience. C’est également le cas lorsque l’école propose la formation complémentaire en recourant à des filières formelles
+déjà existantes.
 [1]
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
