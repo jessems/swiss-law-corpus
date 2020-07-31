@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "931.1"
-title: "Bergregalgesetz"
+title: "Gesetz über das Bergregal und die Sondernutzung des öffentlichen Untergrunds"
 lang: "fr"
-version: "2016-02-08"
-source: "https://www.lexfind.ch/tolv/99950/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19522"
 format: "pdf"
 ---
@@ -14,29 +14,38 @@ format: "pdf"
 931.1
 
 Loi
-sur la régale des mines (LRéMi)
-du 18.06.2003 (état au 08.02.2016)
+sur la régale des mines et l'usage privatif du sous-sol public * (LRMU)
+du 18.06.2003 (état au 01.08.2020)
 
 Le Grand Conseil du canton de Berne,
-en application de l’article 52, alinéa 1, lettre c de la Constitution cantonale 1),
-sur proposition du Conseil-exécutif,
+en application de l’article 52, alinéa 1, lettre c de la Constitution cantonale
+(ConstC)1), vu l’article 664, alinéa 3 du Code civil suisse (CC)2)
+sur proposition du Conseil-exécutif, *
 arrête:
 
 1 Généralités
 Art. 1
 Objet
 1
-La présente loi règle l’exploitation des matières premières minérales et de
-l’énergie géothermique, à l'exception de la valorisation énergétique des eaux
-souterraines.
+La présente loi règle *
+a*
+b*
+c*
+
+l’exploitation des matières premières minérales,
+l’exploitation de l'énergie géothermique, à l'exception de la valorisation
+énergétique des eaux souterraines,
+l’usage privatif du sous-sol public.
+
 Art. 2
 Droit régalien
 1
-Le canton détient le droit régalien d’exploiter les matières premières minérales ainsi que la géothermie profonde (régale des mines). Il peut l’exercer luimême ou le concéder à des tiers.
+Le canton détient le droit régalien d'extraire les matières premières minérales
+ainsi que d'exploiter la géothermie profonde (régale des mines). Il peut l’exercer lui-même ou le concéder à des tiers. *
 2
 
-La réglementation de l'étendue de la propriété au sens de l’article 667 du
-Code civil suisse2) est réservée.
+La réglementation de l'étendue de la propriété au sens de l’article 667 CC est
+réservée. *
 Art. 3
 Définitions
 1
@@ -46,7 +55,6 @@ pierres précieuses.
 
 Par exploitation de la géothermie profonde, il est entendu la valorisation de la
 chaleur du sous-sol à plus de 500 mètres de profondeur.
-
 1)
 
 RSB 101.1
@@ -59,18 +67,32 @@ RS 210
 
 2
 
+3
+
+Est réputé sous-sol public l'intérieur de la terre hors de l'espace relevant de la
+propriété protégée par le droit privé. *
 Art. 4
 Permis et concession
 1
-Les travaux préparatoires en vue de la recherche et de l'exploitation de gisements de matières premières minérales ou de gisements géothermiques profonds sont subordonnés à un permis (art. 10 à 13).
+Sont subordonnés à un permis les travaux préparatoires (art. 10 à 13) pour *
+a * la recherche et l'extraction de matières premières minérales,
+b * l'exploitation de gisements géothermiques profonds,
+c * l'usage privatif du sous-sol public.
 2
-
-L’exploitation des matières premières minérales et de la géothermie profonde
-est subordonnée à une concession (art. 14).
+Sont subordonnés à une concession (art. 14 à 18) *
+a * l’extraction des matières premières minérales,
+b * l’exploitation de la géothermie profonde,
+c * l’usage privatif du sous-sol public.
 3
+Sont dispensés de permis ou de concession au sens de la présente loi *
+a*
+b*
 
-L’extraction ou la recherche de matières premières minérales à des fins non
-commerciales est dispensée de permis ou de concession au sens de la présente loi.
+la recherche ou l’extraction de matières premières minérales à des fins
+non commerciales,
+l'usage privatif du sous-sol public, dans la mesure où il est en rapport
+avec une activité qui requiert une concession en vertu d'une autre loi.
+
 Art. 4a *
 Interdiction de la fracturation hydraulique
 1
@@ -86,9 +108,20 @@ Art. 6
 Expropriation
 1
 Si l'octroi de la concession est justifiée par des raisons d'intérêt public, l’autorité compétente accorde en même temps que la concession le droit d’expropriation pour acquérir les droits réels nécessaires à la construction ou à l’exploitation des installations, à moins que l’acquisition du bien-fonds ou de servitudes suffisantes (droit de superficie et autres) ne puisse se faire de gré à gré.
+
+1)
+2)
+
+RSB 724.1
+RSB 155.21
+
+3
+
+931.1
+
 2
 
-Au surplus, les dispositions de la loi du 3 octobre 1965 sur l’expropriation 3)
+Au surplus, les dispositions de la loi du 3 octobre 1965 sur l’expropriation 1)
 sont applicables.
 Art. 7
 Obligation de tolérer des travaux préparatoires
@@ -96,19 +129,6 @@ Obligation de tolérer des travaux préparatoires
 Les bénéficiaires de droits réels sont tenus de tolérer sur leur propriété privée
 les interventions nécessaires à l'exécution des travaux préparatoires au sens
 des articles 10 et 12.
-
-1)
-2)
-3)
-
-RSB 724.1
-RSB 155.21
-RSB 711.0
-
-3
-
-931.1
-
 2
 
 Les auteurs de ces interventions dédommageront les personnes ainsi lésées
@@ -119,7 +139,7 @@ leurs biens-fonds.
 
 Les litiges portant sur l'existence, l'étendue et le mode d'application du droit
 d'intervenir sur un bien-fonds privé en vue d'effectuer des travaux préparatoires
-sont tranchés par la Direction des travaux publics, des transports et de l'énergie.
+sont tranchés par la Direction des travaux publics et des transports. *
 4
 
 Les litiges portant sur le montant de l'indemnisation sont tranchés par la commission d'estimation en matière d'expropriation, sous réserve d'appel devant le
@@ -145,25 +165,40 @@ Art. 9
 Obligation d'informer
 1
 Les bénéficiaires d'un permis ou d'une concession ont l'obligation de présenter périodiquement au canton un rapport écrit sur les activités autorisées.
+2
+
+Les résultats des études et des forages effectués dans le sous-sol doivent
+être mis à disposition du canton. Celui-ci peut en faire usage dans l'exécution
+de ses tâches. *
+1)
+
+RSB 711.0
+
+931.1
+
+4
+
+3
+
+Sans l'accord des bénéficiaires d'un permis, les résultats des travaux préparatoires ne peuvent pas être communiqués à des tiers avant cinq ans. Le délai
+est prolongé à dix ans pour les résultats des essais spécifiques à l'exploita tion. *
+4
+
+Des prescriptions concrètes relatives à l'obligation d'informer peuvent être formulées dans le permis ou la concession. *
 
 2 Travaux préparatoires
 2.1 Permis de prospection
 Art. 10
 Principes
 1
-Un permis de prospection délivré par la Direction des travaux publics, des
-transports et de l’énergie est requis pour effectuer des études géophysiques ou
-géologiques superficielles, ainsi que pour réaliser des travaux d'excavation ou
-des forages en vue de la recherche de matières premières minérales.
+Un permis de prospection délivré par la Direction des travaux publics et des
+transports est requis pour effectuer des études géophysiques ou géologiques
+superficielles, ainsi que pour réaliser des travaux d'excavation ou des forages
+en vue de la recherche de matières premières minérales. *
 2
 
 Le permis de prospection donne le droit exclusif d’effectuer des travaux au
 sens de l'alinéa 1 dans le périmètre d’un territoire déterminé.
-
-931.1
-
-4
-
 Art. 11
 Procédure et conditions
 1
@@ -186,19 +221,23 @@ générale donnée à celle qui offre les meilleures garanties techniques et fin
 Le permis de prospection est limité dans le temps. Sa validité peut, dans des
 cas dûment motivés, faire l’objet d’une prolongation appropriée.
 
+5
+
+931.1
+
 2.2 Permis d’exploration
 Art. 12
 Principes
 1
-Un permis d'exploration délivré par la Direction des travaux publics, des transports et de l’énergie est requis
-a
+Un permis d'exploration délivré par la Direction des travaux publics et des
+transports est requis *
+a*
 
 pour effectuer des forages et les travaux s’y rapportant dans le but de rechercher des gisements de matières premières minérales ainsi que dans
-celui d'évaluer l’étendue et les possibilités d’exploitation de ces gisements
+celui d'évaluer l’étendue et les possibilités d’extraction de ces gisements
 ou
-b
-pour effectuer des travaux préparatoires en vue de l'exploitation de la
-géothermie profonde.
+b * pour effectuer des travaux préparatoires en vue de l'exploitation de la
+géothermie profonde ou d'un usage privatif du sous-sol public.
 2
 Le permis d’exploration donne le droit exclusif d’exécuter des travaux au sens
 de l'alinéa 1 dans le périmètre d’un territoire déterminé.
@@ -211,20 +250,16 @@ réglés par les dispositions de la loi du 9 juin 1985 sur les constructions (LC
 2
 
 Les requérants doivent justifier des compétences techniques et des ressources financières nécessaires.
-1)
-
-RSB 721.0
-
-5
-
-931.1
-
 3
 
 Le permis d'exploration est délivré si toutes les dispositions de droit public déterminantes sont respectées et si aucun intérêt public prépondérant ne s'y oppose.
 4
 
 Il est en principe délivré à la personne qui a déjà obtenu le permis de pros pection pour le même territoire.
+4a
+
+Si aucun permis de prospection n'a été délivré, la procédure selon l'article 11,
+alinéas 1 et 4 est applicable par analogie. *
 5
 
 Il est limité dans le temps. Sa validité peut, dans des cas dûment motivés,
@@ -234,13 +269,24 @@ faire l’objet d’une prolongation appropriée.
 Art. 14
 Principes
 1
-L’exploitation de matières premières minérales est subordonnée à l'octroi
-d'une concession d'exploitation de ressources minérales.
+L’extraction de matières premières minérales est subordonnée à l'octroi d'une
+concession d'extraction. *
+1)
+
+RSB 721.0
+
+931.1
+
+6
+
 2
 
 L'exploitation de la géothermie profonde est subordonnée à l'octroi d'une
 concession d'exploitation de ressources géothermiques.
+2a
 3
+
+L'usage privatif du sous-sol public requiert une concession d'usage privatif. *
 
 Nul ne peut se prévaloir d'un droit à l’octroi d’une concession.
 
@@ -253,67 +299,68 @@ que les conditions légales soient respectées et qu'aucun intérêt public pré
 2
 
 Si des travaux préparatoires nécessitant un permis ont été effectués en vue
-de l’exploitation des matières premières minérales ou de la géothermie profonde, et que plusieurs personnes sollicitent la même concession, la préférence sera donnée à la personne détentrice d'un permis au sens des articles
-10 ss.
-3
+de l’extraction des matières premières minérales, de l’exploitation de la géothermie profonde ou de l’usage privatif du sous-sol public, et que plusieurs personnes sollicitent la même concession, la préférence sera donnée à la personne détentrice d'un permis au sens des articles 10 ss. *
+2a
 
-a
+Si aucun permis au sens des articles 10 ss n'a été délivré, le dépôt d'une demande de concession doit être publié dans la Feuille officielle et indiquer la
+possibilité, pour toute personne intéressée par la même utilisation, de soumettre également une demande dans un délai approprié. *
+2b
+
+Si plusieurs personnes manifestent leur intérêt, la préférence sera donnée à
+celle dont le projet sert le mieux l'intérêt public. *
+3
 
 La personne qui sollicite une concession doit notamment démontrer
 
+a
+
 que les installations prévues peuvent être construites, exploitées et entretenues dans les règles de l’art;
-b
-que le financement et l’exploitation des installations sont assurés;
+b * que le financement et l’exploitation des installations sont assurés;
 c
 qu’une assurance responsabilité civile suffisante a été contractée.
 4
 La concession est accordée pour une durée de 80 ans au maximum.
-
-931.1
-
-6
-
 Art. 16
 Dispositions annexes
 1
 La concession peut être assortie de dispositions annexes fixant en particulier
 la manière d’aménager la surface du sol et le sous-sol après l'expiration de la
 concession.
+
+7
+
+931.1
+
 Art. 17
 Octroi de la concession
 1
-Le Grand Conseil est compétent pour l’octroi des concessions d'exploitation
-de ressources minérales portant sur l’extraction annuelle
+Le Grand Conseil est compétent pour l’octroi des concessions d'extraction de
+ressources minérales portant sur l’extraction annuelle *
 a
 
 de plus de 500'000 mètres cubes de matières premières minérales solides (extraction brute),
 b
 de plus de 3'000'000 de barils de pétrole,
-c
-de plus de 2'000'000 de mètres cubes de matières premières minérales
-gazeuses.
+c * de plus de 2'000'000 de mètres cubes de gaz naturel.
 2
-Le Conseil-exécutif est compétent pour l’octroi des concessions d'exploitation
-de ressources minérales portant sur l’extraction annuelle
+Le Conseil-exécutif est compétent pour l’octroi des concessions d’usage privatif et d’extraction de ressources minérales portant sur l’extraction annuelle *
 a
 
 de 200'000 à 500'000 mètres cubes de matières premières minérales solides (extraction brute),
 b
 de 1'500'000 à 3'000'000 de barils de pétrole,
-c
-de 1'000'000 à 2'000'000 de mètres cubes de matières premières minérales gazeuses.
+c * de 1'000'000 à 2'000'000 de mètres cubes de gaz naturel.
 3
-La Direction des travaux publics, des transports et de l’énergie est compétente pour l’octroi des concessions d'exploitation de ressources géothermiques
-ainsi que pour l'octroi des concessions d'exploitation de ressources minérales
-portant sur l'extraction annuelle
+La Direction des travaux publics et des transports est compétente pour l’octroi
+des concessions d'exploitation de ressources géothermiques ainsi que pour
+l'octroi des concessions d'extraction de ressources minérales portant sur l'extraction annuelle *
 a
 b
-c
+c*
 
 de moins de 200'000 mètres cubes de matières premières minérales solides (extraction brute),
 de moins de 1'500'000 barils de pétrole,
-de moins de 1'000'000 de mètres cubes de matières premières minérales
-gazeuses.
+de moins de 1'000'000 de mètres cubes de gaz naturel.
 
 Art. 18
 Renouvellement, modification et transfert de la concession
@@ -325,12 +372,10 @@ par les dispositions applicables à l'octroi du droit conféré.
 Sont notamment réputées modifications importantes l’augmentation du volume d’extraction et la sollicitation d'autres biens-fonds.
 3
 
-La Direction des travaux publics, des transports et de l’énergie est compétente pour les autres modifications de concessions.
-
-7
+La Direction des travaux publics et des transports est compétente pour les
+autres modifications de concessions. *
 4
 
-931.1
 Le transfert d'une concession requiert l'accord de l'autorité concédante.
 
 4 Construction, exploitation et entretien des installations
@@ -339,18 +384,24 @@ Principe
 1
 La construction, l'exploitation et l'entretien des installations doivent être
 conformes aux normes techniques actuelles.
+
+931.1
+
+8
+
 Art. 20
 Réception des installations
 1
-Les installations d’exploitation des matières premières minérales ou de la
-géothermie profonde ne peuvent être mises en service qu’après avoir été réceptionnées par le service compétent de la Direction des travaux publics, des
-transports et de l’énergie ou par les tiers qu'il a mandatés.
+Les installations d’extraction des matières premières minérales, d’exploitation
+de la géothermie profonde ou d’usage privatif du sous-sol public ne peuvent
+être mises en service qu’après avoir été réceptionnées par le service compétent de la Direction des travaux publics et des transports ou par les tiers qu'il a
+mandatés. *
 Art. 21
 Application
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie exécute, en collaboration avec les autres services cantonaux spécialisés, les prescriptions et décisions relatives à la construction, à l’entretien et à
-l’exploitation des installations.
+Le service compétent de la Direction des travaux publics et des transports
+exécute, en collaboration avec les autres services cantonaux spécialisés, les
+prescriptions et décisions relatives à la construction, à l’entretien et à l’exploitation des installations. *
 2
 
 Il peut ordonner, faire exécuter voire exécuter lui-même aux frais du ou de la
@@ -368,32 +419,32 @@ Le permis et la concession prennent fin par expiration, par désaffectation des
 installations ou par renonciation des bénéficiaires.
 2
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie constate l'extinction de la concession par voie de décision.
+Le service compétent de la Direction des travaux publics et des transports
+constate l'extinction de la concession par voie de décision. *
 Art. 23
 Révocation
 1
 Le permis ou la concession peut être révoquée
 a
-
-si les bénéficiaires, en dépit d’un avertissement, violent ou ont violé gravement ou de manière réitérée les dispositions de droit public ou les dispositions annexes arrêtées;
-
-931.1
-
-8
-
 b
 c
+d
 
+si les bénéficiaires, en dépit d’un avertissement, violent ou ont violé gravement ou de manière réitérée les dispositions de droit public ou les dispositions annexes arrêtées;
 si les conditions d’octroi ne sont plus remplies;
 si le permis ou la concession a été obtenue sur la base d’indications
 fausses;
-d
 si le permis ou la concession n'est pas exploitée dans le délai imparti.
+
+9
+
+931.1
+
 2
+
 Si la révocation d'un permis ou d'une concession est envisagée, le service
-compétent de la Direction des travaux publics, des transports et de l’énergie
-adresse au préalable au ou à la bénéficiaire une mise en demeure fixant le délai dans lequel il ou elle doit remédier au motif de la révocation.
+compétent de la Direction des travaux publics et des transports adresse au
+préalable au ou à la bénéficiaire une mise en demeure fixant le délai dans lequel il ou elle doit remédier au motif de la révocation. *
 Art. 24
 Mise hors service de l’installation
 1
@@ -402,9 +453,8 @@ rétablissement de l’état antérieur ou tel qu'ordonné dans le permis ou la
 concession.
 2
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie surveille que la mise hors service de l’installation s'effectue selon les
-prescriptions.
+Le service compétent de la Direction des travaux publics et des transports
+surveille que la mise hors service de l’installation s'effectue selon les prescriptions. *
 Art. 25
 Retour légal
 1
@@ -423,33 +473,36 @@ Les bénéficiaires maintiendront les installations en bon état jusqu'au retour
 Art. 26
 Principe
 1
-Le ou la bénéficiaire d'un permis de prospection ou d'exploration pour la recherche de matières premières minérales doit s'acquitter de taxes de surface.
-L'exploitation des matières premières minérales est soumise à des redevances
-de concession.
+Le ou la bénéficiaire d'un permis de prospection ou d'exploration pour la recherche de matières premières minérales doit s'acquitter de taxes de surface. *
+1a
+
+L'extraction des matières premières minérales et l’usage privatif du sous-sol
+public sont soumis à des redevances de concession. *
 2
 
 L'exploitation de l'énergie géothermique est exemptée de taxes de surface
 ainsi que de redevances de concession.
-
-9
-
-931.1
-
 Art. 27
 Taxe de surface
 1
 La taxe de surface se monte à dix francs par année entamée et par kilomètre
 carré du territoire défini dans le permis de prospection ou d'exploration.
+
+931.1
+
+10
+
 Art. 28
 Redevance unique de concession
 1
-Une redevance unique est due pour l’octroi, le renouvellement et la modification d’une concession d'exploitation de ressources minérales. Elle se monte à
+Une redevance unique est due pour l’octroi, le renouvellement et la modification d’une concession d'extraction de ressources minérales. Elle se monte à
 cinq pour cent de la valeur marchande du volume d'extraction ou de production
-maximal autorisé par année.
+maximal autorisé par année. *
 Art. 29
 Redevances périodiques de concession
 1
-La redevance annuelle de concession pour l'exploitation de matières premières minérales gazeuses est la suivante:
+La redevance annuelle de concession pour l'extraction de gaz naturel est la
+suivante: *
 a
 
 pour les 20 premiers millions de mètres cubes, 2 pour cent de la valeur
@@ -467,7 +520,7 @@ e
 pour chaque tranche supplémentaire de 100 millions de mètres cubes, 1
 pour cent supplémentaire, jusqu’à un maximum de 15 pour cent.
 2
-La redevance annuelle de concession pour l’exploitation de matières premières minérales liquides est la suivante:
+La redevance annuelle de concession pour l'extraction de pétrole est la suivante: *
 a
 
 pour les 120'000 premiers barils, 2 pour cent de la valeur marchande de
@@ -484,17 +537,40 @@ quantité produite,
 e
 pour chaque tranche supplémentaire de 600'000 barils, 1 pour cent supplémentaire, jusqu’à un maximum de 15 pour cent.
 3
-La redevance annuelle pour l'exploitation de ressources minérales solides est
-de 15 pour cent de la valeur marchande des matières extraites.
+La redevance annuelle pour l'extraction de ressources minérales solides est
+de 15 pour cent de la valeur marchande des matières extraites. *
+Art. 29a *
+
+Redevances de concession pour l'usage privatif du sous-sol public
+1
+Pour l'usage privatif du sous-sol public, une redevance annuelle de concession doit être acquittée.
+
+11
 
 931.1
 
-10
+2
 
+Pour l'extraction de ressources, la redevance s'élève à 15 pour cent de la va leur marchande des matériaux extraits.
+3
+
+Pour l'exploitation comme décharge, la redevance s'élève à 15 pour cent du
+prix d'élimination usuel sur le marché pour les matériaux déposés.
+4
+
+Pour les autres exploitations, la redevance est fixée en fonction du caractère
+économique de l'utilisation soumise à concession.
 Art. 30
 Réduction
 1
-Si le canton trouve un intérêt particulier à l'exploitation des matières premières minérales, l'autorité concédante peut délivrer des concessions prévoyant des montants de redevance réduits de moitié au maximum.
+Si le canton trouve un intérêt particulier à l'extraction des matières premières
+minérales ou à un usage privatif, l'autorité concédante peut délivrer des
+concessions prévoyant des montants de redevance réduits. *
+Art. 30a * Indemnisation des communes concernées
+1
+L'autorité concédante peut prévoir que les communes directement touchées
+obtiennent une part des redevances de concession à titre de dédommagement
+pour les inconvénients majeurs de l'activité soumise à concession.
 
 7 Dispositions d’exécution
 Art. 31
@@ -511,15 +587,22 @@ Eléments constitutifs d’une infraction
 1
 Sera punie d’une amende jusqu’à concurrence de 100'000 francs toute personne qui aura intentionnellement *
 a
+b*
+c*
 
 accompli des travaux au sens des articles 10 et 12 sans être au bénéfice
 des permis nécessaires;
-b
-exploité des matières premières minérales ou de l'énergie géothermique
-sans être au bénéfice de la concession exigée;
-c * contrevenu de quelque autre manière aux interdictions ou aux décisions
+extrait des matières premières minérales, exploité de l'énergie géothermique ou fait usage du sous-sol public sans être au bénéfice de la
+concession exigée;
+contrevenu de quelque autre manière aux interdictions ou aux décisions
 rendues en vertu de la présente loi.
+
+931.1
+
+12
+
 2
+
 Si l'acte punissable a été commis par négligence, la peine est une amende de
 50'000 francs au plus.
 Art. 33
@@ -536,11 +619,6 @@ Les organes d'une personne morale ou les personnes représentées qui, en
 violation d'une obligation légale, manquent intentionnellement ou par négligence à leur obligation de prévenir une infraction au sens de l'article 32 ou d'en
 supprimer les effets sont soumis aux mêmes dispositions pénales que l'auteur
 de l'infraction.
-
-11
-
-931.1
-
 3
 
 La personne morale ou la société en nom collectif ou en commandite répond,
@@ -568,18 +646,32 @@ Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
-2.
-3.
 
 loi du 4 novembre 1962 sur l’exploitation des matières premières minérales (loi sur les mines) (RSB 931.1),
+
+13
+
+931.1
+
+2.
+
 ordonnance du 11 septembre 1968 concernant les forages pétroliers (ordonnance sur les forages, RSB 931.41),
 décret du 4 septembre 1968 concernant les émoluments sur les mines
 (RSB 931.61).
+
+3.
 
 Art. 37
 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+
+T1 Disposition transitoire de la modification du 26.11.2019 *
+Art. T1-1 * Procédures en cours
+1
+Les procédures concernant l'usage privatif du sous-sol public qui sont en
+cours à la date d’entrée en vigueur de la présente modification se poursuivent
+conformément au nouveau droit.
 
 Berne, le 18 juin 2003
 
@@ -587,15 +679,12 @@ Au nom du Grand Conseil,
 le président: Rychiger
 le chancelier: Nuspliger
 
-931.1
 ACE n° 3598 du 17 décembre 2003:
 entrée en vigueur le 1er mars 2004
 
-12
-
-13
-
 931.1
+
+14
 
 Tableau des modifications par date de décision
 Décision
@@ -604,6 +693,7 @@ Décision
 10.04.2008
 09.09.2015
 09.09.2015
+26.11.2019
 
 Entrée en vigueur
 01.03.2004
@@ -611,6 +701,77 @@ Entrée en vigueur
 01.01.2009
 08.02.2016
 08.02.2016
+01.08.2020
+
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Elément
 
@@ -623,11 +784,47 @@ Art. 32 al. 1
 Art. 35
 Art. 4a
 Art. 32 al. 1, c
+Titre de l'acte législatif
+Préambule
+Art. 1 al. 1
+Art. 1 al. 1, a
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3 al. 3
+Art. 4 al. 1
+Art. 4 al. 1, a
+Art. 4 al. 1, b
+Art. 4 al. 1, c
+Art. 4 al. 2
+Art. 4 al. 2, a
+Art. 4 al. 2, b
+Art. 4 al. 2, c
+Art. 4 al. 3
+Art. 4 al. 3, a
+Art. 4 al. 3, b
+Art. 7 al. 3
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 9 al. 4
+Art. 10 al. 1
+Art. 12 al. 1
+Art. 12 al. 1, a
+Art. 12 al. 1, b
+Art. 13 al. 4a
+Art. 14 al. 1
+Art. 14 al. 2a
+Art. 15 al. 2
+Art. 15 al. 2a
+Art. 15 al. 2b
+Art. 15 al. 3, b
 
 première version
 modifié
 modifié
 introduit
+modifié
 modifié
 
 04-2
@@ -635,47 +832,570 @@ modifié
 08-109
 16-017
 16-017
+20-063
+
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+
+15
+Décision
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+
+931.1
+Entrée en vigueur
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 17 al. 1
+Art. 17 al. 1, c
+Art. 17 al. 2
+Art. 17 al. 2, c
+Art. 17 al. 3
+Art. 17 al. 3, c
+Art. 18 al. 3
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 22 al. 2
+Art. 23 al. 2
+Art. 24 al. 2
+Art. 26 al. 1
+Art. 26 al. 1a
+Art. 28 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 29a
+Art. 30 al. 1
+Art. 30a
+Art. 32 al. 1, b
+Titre T1
+Art. T1-1
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
 
 931.1
 
-14
+16
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
-Texte législatif
-Art. 4a
-Art. 32 al. 1
-Art. 32 al. 1, c
-Art. 35
+Modification
+
+Référence ROB
 
 18.06.2003
-09.09.2015
-14.12.2004
-09.09.2015
-10.04.2008
+26.11.2019
 
 Entrée en vigueur
 01.03.2004
+01.08.2020
+
+Texte législatif
+Titre de l'acte législatif
+Préambule
+Art. 1 al. 1
+Art. 1 al. 1, a
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3 al. 3
+Art. 4 al. 1
+Art. 4 al. 1, a
+Art. 4 al. 1, b
+Art. 4 al. 1, c
+Art. 4 al. 2
+Art. 4 al. 2, a
+Art. 4 al. 2, b
+Art. 4 al. 2, c
+Art. 4 al. 3
+Art. 4 al. 3, a
+Art. 4 al. 3, b
+Art. 4a
+Art. 7 al. 3
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 9 al. 4
+Art. 10 al. 1
+Art. 12 al. 1
+Art. 12 al. 1, a
+Art. 12 al. 1, b
+Art. 13 al. 4a
+Art. 14 al. 1
+Art. 14 al. 2a
+Art. 15 al. 2
+Art. 15 al. 2a
+Art. 15 al. 2b
+Art. 15 al. 3, b
+Art. 17 al. 1
+Art. 17 al. 1, c
+Art. 17 al. 2
+
+première version
+modifié
+
+04-2
+20-063
+
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+09.09.2015
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 08.02.2016
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+16-017
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+
+17
+
+931.1
+
+Elément
+
+Décision
+
+Art. 17 al. 2, c
+Art. 17 al. 3
+Art. 17 al. 3, c
+Art. 18 al. 3
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 22 al. 2
+Art. 23 al. 2
+Art. 24 al. 2
+Art. 26 al. 1
+Art. 26 al. 1a
+Art. 28 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 3
+Art. 29a
+Art. 30 al. 1
+Art. 30a
+Art. 32 al. 1
+Art. 32 al. 1, b
+Art. 32 al. 1, c
+Art. 35
+Titre T1
+Art. T1-1
+
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+26.11.2019
+14.12.2004
+26.11.2019
+09.09.2015
+10.04.2008
+26.11.2019
+26.11.2019
+
+Entrée en vigueur
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2007
+01.08.2020
 08.02.2016
 01.01.2009
+01.08.2020
+01.08.2020
 
 Modification
 
 Référence ROB
 
-première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
 
-04-2
-16-017
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
+20-063
 06-129
+20-063
 16-017
 08-109
+20-063
+20-063
