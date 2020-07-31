@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.9"
 title: "Aufnahmereglement für die Kantonale Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/121776/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21999"
 format: "pdf"
 ---
@@ -19,82 +19,77 @@ für die Kantonale Maturitätsschule für Erwachsene
 Der Regierungsrat,
 gestützt auf § 14 des Mittelschulgesetzes vom 13. Juni 19994,
 beschliesst:
-§ 1. Dieses Reglement gilt für die Aufnahme in
+§ 1.7 Dieses Reglement gilt für die Aufnahme in
 Geltungsbereich
-a. die Ganztagesschule,
-b. die berufsbegleitende Halbtagesschule,
-c.5 den zweisemestrigen Vorbereitungskurs für die Ergänzungsprüfung
+a. die Vollzeitschule,
+b. die Teilzeitschule,
+c. das Basisjahr der Vollzeit- und der Teilzeitschule,
+d.6 den zweisemestrigen Vorbereitungskurs für die Ergänzungsprüfung
 für die Zulassung zu den universitären Hochschulen.
 § 2. Für den Eintritt in die Kantonale Maturitätsschule für Erwach- Eintrittssene (KME) müssen die Kandidatinnen und Kandidaten folgende Be- bedingungen
 dingungen erfüllen:
-a. Sie müssen im Jahr vor dem Eintritt in die KME das 18. Altersjahr
-vollendet haben und dürfen höchstens im 40. Altersjahr stehen.
-b. Sie müssen sich über eine abgeschlossene Berufslehre oder eine
-geregelte Berufstätigkeit von mindestens drei Jahren ausweisen
-können.
+a.7 Sie dürfen das 39. Altersjahr noch nicht vollendet haben.
+b. Sie müssen sich über eine abgeschlossene Berufslehre oder eine geregelte Berufstätigkeit von mindestens drei Jahren ausweisen können.
 c. Sie müssen über Kenntnisse verfügen, die etwa dem Stand der Abteilung A der 3. Klasse der Sekundarstufe oder nach der bisherigen
-Oberstufenorganisation etwa dem Stand der 3. Klasse der Dreiteiligen Sekundarschule (anspruchsvollste Stufe) bzw. der Gegliederten Sekundarschule (erweiterte Anforderungen) des Kantons
-Zürich entsprechen.
-§ 3. Über die Aufnahme in den Vorkurs der berufsbegleitenden Übliches
-Halbtagesschule bzw. ins 1. Semester der Ganztagesschule entscheidet Verfahren:
-Aufnahmedie Schulleitung aufgrund einer Aufnahmeprüfung.
-prüfung
-ins 1. Semester
+Oberstufenorganisation etwa dem Stand der 3. Klasse der Dreiteiligen Sekundarschule (anspruchsvollste Stufe) bzw. der Gegliederten Sekundarschule (erweiterte Anforderungen) des Kantons Zürich
+entsprechen.
+§ 3.7 Über die Aufnahme in das 1. Semester des Basisjahres ent- Übliches
+Verfahren:
+scheidet die Schulleitung aufgrund einer Aufnahmeprüfung.
 
-§ 4. Kandidatinnen und Kandidaten mit fortgeschrittenen Kennt- Übliches
-nissen können ins 3. Semester aufgenommen werden. Die Aufnahme Verfahren:
-erfolgt aufgrund eines Eignungsgesprächs und einer Aufnahmeprü- Aufnahmeprüfung
-fung. Über die Aufnahme entscheidet der Prüfungskonvent.
-ins 3. Semester
+Aufnahmeprüfung in das
+Basisjahr
 
-1. 4. 17 - 96
+§ 4.7 Kandidatinnen und Kandidaten mit fortgeschrittenen Kennt- Übliches
+nissen können in das 3. Semester der Vollzeit- oder Teilzeitschule auf- Verfahren:
+genommen werden. Über die Aufnahme entscheidet die Schulleitung Aufnahmeprüfung in das
+aufgrund eines Eignungsgesprächs und einer Aufnahmeprüfung.
+3. Semester
+
+1. 10. 20 - 110
 
 1
 
 413.250.9 Kant. Maturitätsschule für Erwachsene – Aufnahmereglement
-Spezielle Aufnahme: Eidg.
-Berufsmaturität
+Besondere
+Aufnahme:
+Eidg. Berufsmaturität
 
-§ 5. 1 Inhaberinnen und Inhaber eines eidgenössisch anerkannten
-Berufsmaturitätszeugnisses können prüfungsfrei ins 3. Semester aufgenommen werden, wenn
-a. die Zeugnisse der Berufsmittelschule ein gutes Leistungsbild vermitteln,
-b. der gewählte Fächerkanon der Berufsmittelschule weitgehend übereinstimmt mit dem Grundstudium der KME (im Lehrplan der KME
-mit Einstiegsphase 1./2. Semester umschrieben),
-c. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung
-einer Kandidatin oder eines Kandidaten positiv beurteilt.
-2 Der Eintritt in die KME auf diesem Weg muss unmittelbar im
-Anschluss an die Berufsmaturität erfolgen. In begründeten Fällen ist
-ein Zwischenjahr möglich.
+§ 5.7 1 Inhaberinnen und Inhaber eines eidgenössisch anerkannten
+Berufsmaturitätszeugnisses können prüfungsfrei in das 3. Semester der
+Vollzeit- oder Teilzeitschule aufgenommen werden, wenn
+a. die Zeugnisse der Berufsmaturitätsschule ein gutes Leistungsbild vermitteln,
+b. die an der Berufsmaturitätsschule gewählten Fächer weitgehend
+übereinstimmen mit dem Grundstudium der KME,
+c. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten die Motivation und Eignung der Kandidatin oder des Kandidaten positiv beurteilt.
+2 Lassen sich die Motivation und Eignung einer Kandidatin oder
+eines Kandidaten aufgrund der eingereichten Anmeldeakten nicht ausreichend beurteilen, kann die Schulleitung ein Aufnahmegespräch durchführen.
+3 Die Kandidatinnen und Kandidaten haben einen Anspruch auf
+Durchführung eines Aufnahmegesprächs.
+4 Der Eintritt in die KME auf diesem Weg muss unmittelbar im Anschluss an die Berufsmaturität erfolgen. In begründeten Fällen ist ein
+Zwischenjahr möglich.
 
 Spezielle Aufnahme: Vorbereitungskurs
 (Passerelle)
 
-§ 5 a.5 1 Inhaberinnen und Inhaber eines eidgenössisch anerkannten Berufsmaturitäts- oder Fachmaturitätszeugnisses können in den
-Vorbereitungskurs für die Ergänzungsprüfung aufgenommen werden,
-wenn
-a. die Zeugnisse der Berufs- oder Fachmittelschule ein sehr gutes
-Leistungsbild vermitteln,
+§ 5 a.6 1 Inhaberinnen und Inhaber eines eidgenössisch anerkannten Berufsmaturitäts- oder Fachmaturitätszeugnisses können in den Vorbereitungskurs für die Ergänzungsprüfung aufgenommen werden, wenn
+a. die Zeugnisse der Berufsmaturitäts- oder Fachmittelschule7 ein sehr
+gutes Leistungsbild vermitteln,
 b. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung
 einer Kandidatin oder eines Kandidaten positiv beurteilt.
-2 Der Besuch des Vorbereitungskurses muss unmittelbar im Anschluss an die Berufs- oder Fachmaturität erfolgen. In begründeten
-Fällen ist ein Zwischenjahr möglich.
+2 Der Besuch des Vorbereitungskurses muss unmittelbar im Anschluss an die Berufs- oder Fachmaturität erfolgen. In begründeten Fällen ist ein Zwischenjahr möglich.
 
-Spezielle
+Besondere
 Aufnahme:
-HMS/IMS/FMS
+HMS, IMS,
+FMS
 
-§ 6. 1 Absolventinnen und Absolventen einer Handelsmittelschule
+§ 6.7 1 Absolventinnen und Absolventen einer Handelsmittelschule
 (HMS), einer Informatikmittelschule (IMS) oder einer Fachmittelschule
-(FMS) an einer zürcherischen Kantonsschule bzw. einer nichtstaatlichen
-Mittelschule mit vom Kanton Zürich anerkanntem HMS-, IMS-, oder
+(FMS) an einer zürcherischen Kantonsschule oder einer nichtstaatlichen
+Mittelschule mit vom Kanton Zürich anerkanntem HMS-, IMS- oder
 FMS-Abschluss, genehmigtem Lehrplan und Standort im Kanton Zürich können im Rahmen der Vereinbarung zwischen den Schulträgern
-und der KME prüfungsfrei ins 3. Semester aufgenommen werden, wenn
-a. die Zeugnisse ein gutes Leistungsbild vermitteln und die HMS-,
-IMS- oder FMS-Schulleitung nach dem Anforderungsprofil der
-Übergangsklassenregelung eine Schulempfehlung abgibt,
-b. der gewählte Fächerkanon im bisherigen Bildungsgang weitgehend
-übereinstimmt mit dem Grundstudium der KME (im Lehrplan der
-KME mit Einstiegsphase 1./2. Semester umschrieben),
+und der KME prüfungsfrei in das 3. Semester der Vollzeit- oder Teilzeitschule aufgenommen werden, wenn
 
 2
 
@@ -102,23 +97,36 @@ Kant. Maturitätsschule für Erwachsene – Aufnahmereglement
 
 413.250.9
 
-c. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung
-einer Kandidatin oder eines Kandidaten positiv beurteilt.
-2 Der Eintritt in die KME auf diesem Weg muss unmittelbar im
+a. die Zeugnisse ein gutes Leistungsbild vermitteln und die HMS-, IMSoder FMS-Schulleitung nach dem Anforderungsprofil der Übergangsklassenregelung eine Schulempfehlung abgibt,
+b. die im bisherigen Bildungsgang gewählten Fächer weitgehend übereinstimmen mit dem Grundstudium der KME,
+c. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten die Motivation und Eignung einer Kandidatin oder eines Kandidaten positiv beurteilt.
+2 Lassen sich die Motivation und Eignung einer Kandidatin oder
+eines Kandidaten aufgrund der eingereichten Anmeldeakten nicht ausreichend beurteilen, kann die Schulleitung ein Aufnahmegespräch durchführen.
+3 Die Kandidatinnen und Kandidaten haben einen Anspruch auf
+Durchführung eines Aufnahmegesprächs.
+4 Der Eintritt in die KME auf diesem Weg muss unmittelbar im
 Anschluss an die HMS, IMS oder FMS erfolgen. In begründeten Fällen
 ist ein Zwischenjahr möglich.
-§ 7. 1 Die Aufnahme erfolgt provisorisch für ein Semester oder Probesemester
-den Vorkurs.
-2 Am Ende des Aufnahmesemesters oder des Vorkurses entscheidet der Klassenkonvent über die definitive Aufnahme.
-§ 8. Über ausserordentliche Aufnahmen entscheidet der Präsi- Ausserordentdent oder die Präsidentin der Schulkommission auf Antrag der Schul- liche Aufnahme
-leitung.
-§ 9. Studierende, die aus triftigen Gründen den Schulbesuch un- Unterbruch
-terbrechen müssen, können später wieder aufgenommen werden. Die
-Schulleitung entscheidet über die Wiederaufnahme.
+§ 7.7 1 Die Aufnahme erfolgt provisorisch für ein Semester.
+Aufnahme2 Am Ende des Aufnahmesemesters entscheidet der Klassenkonvent semester
+gemäss den Bestimmungen des Promotionsreglements für die Kantonale Maturitätsschule für Erwachsene vom 11. August 19985 über die
+definitive Aufnahme.
+§ 8. Über ausserordentliche Aufnahmen entscheidet der Präsi- Ausserordentdent oder die Präsidentin der Schulkommission auf Antrag der Schullei- liche Aufnahme
+tung.
+§ 9. Studierende, die aus triftigen Gründen den Schulbesuch unter- Unterbruch
+brechen müssen, können später wieder aufgenommen werden. Die Schulleitung entscheidet über die Wiederaufnahme.
 § 10.
-§ 11. Dieses Reglement tritt auf Beginn des Herbstsemesters Inkrafttreten
-1998/993 in Kraft. Es ersetzt das Aufnahmereglement für die KME
-vom 4. April 1978.
+
+1. 10. 20 - 110
+
+3
+
+413.250.9 Kant. Maturitätsschule für Erwachsene – Aufnahmereglement
+Inkrafttreten
+
+§ 11. Dieses Reglement tritt auf Beginn des Herbstsemesters 1998/
+19993 in Kraft. Es ersetzt das Aufnahmereglement für die KME vom
+4. April 1978.
 
 1
 
@@ -128,10 +136,11 @@ Inkrafttreten: 1. März 2010.
 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom
 11. August 1998.
 4 LS 413.21.
-5 Fassung gemäss RRB vom 21. Dezember 2016 (OS 72, 103; ABl 2017-01-13).
+5 LS 413.251.2.
+6 Fassung gemäss RRB vom 21. Dezember 2016 (OS 72, 103; ABl 2017-01-13).
 In Kraft seit 1. Mai 2017.
+7 Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 353; ABl 2020-06-05). In Kraft
+seit 1. August 2020.
 2
 
-1. 4. 17 - 96
-
-3
+4
