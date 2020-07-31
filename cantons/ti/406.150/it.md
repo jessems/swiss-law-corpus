@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento sull'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/101356/it"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189656/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
 
 406.150
+
 Regolamento
 sull'onere d'insegnamento dei docenti
 (del 23 maggio 2018)
@@ -66,15 +67,17 @@ scolastica;
 b) sono tenuti a partecipare alle riunioni di istituto ed a quelle organizzate dalla direzione di istituto;
 c) sono tenuti a partecipare ai colloqui inerenti alla loro valutazione.
 3I docenti titolari inoltre, sempre al di fuori di questo onere:
-a) sono tenuti a partecipare alla sorveglianza delle ricreazioni secondo un piano organizzato dalla
-direzione di istituto;
+
 1
 
 406.150
+a)
 b)
 
 c)
 
+sono tenuti a partecipare alla sorveglianza delle ricreazioni secondo un piano organizzato dalla
+direzione di istituto;
 sono tenuti, di regola per non più di mezz’ora al giorno, a partecipare alla sorveglianza degli
 allievi che per motivi di forza maggiore giungono a scuola prima dell’orario d’ingresso o non
 possono rientrare a domicilio subito dopo la fine dell’attività scolastica secondo un piano
@@ -134,11 +137,10 @@ e) sono tenuti a partecipare ai colloqui con i genitori o con le persone in form
 organizzati dalla direzione di istituto e/o richiesti dagli interessati.
 3I docenti di classe inoltre, sempre al di fuori di questo onere, tengono tutti i contatti necessari allo
 svolgimento di questa funzione.
-
+Docenti delle scuole specializzate superiori
 2
 
 406.150
-Docenti delle scuole specializzate superiori
 1L’onere dei docenti delle scuole specializzate superiori è di 25 ore-lezione. Fanno
 Art. 7
 eccezione:
@@ -155,6 +157,7 @@ d) collaborano alla preparazione, allo svolgimento e alla correzione delle proce
 qualificazione delle persone in formazione di cui sono responsabili;
 e) sono tenuti a partecipare ai colloqui con le persone in formazione organizzati dalla direzione di
 istituto e/o richiesti dagli interessati.
+
 Docenti di istruzione religiosa
 Art. 8
 Per i docenti di istruzione religiosa fanno stato le disposizioni della convenzione
@@ -165,92 +168,112 @@ Art. 91
 Ai fini del saldo orario e del salario, nel contesto del rapporto di nomina o di incarico, le
 ore attribuite per attività di non insegnamento o per attività particolari hanno il seguente
 denominatore unico riferito all’onere a tempo pieno:
-Genere di attività di non
-insegnamento o attività
-particolari
-abilitazione scuole
-professionali
-accompagnamento
-individuale
+Genere di attività di non insegnamento o
+attività particolari
+
+abilitazione scuole professionali
+accompagnamento individuale
 alfabetizzazione informatica
 assistente scuole comunali
 assistenza lavoro di diploma
 attività a favore di terzi
-attività corali, teatrali e
-musica d’insieme
+attività corali, teatrali e musica d’insieme
 attività parascolastiche
 autore d’esame
-collaborazione unità
-dipartimentali*
-commissione o gruppi di
-lavoro interni alla sede*
-consulenza per
-l’alimentazione
+collaborazione unità dipartimentali*
+commissione o gruppi di lavoro interni alla
+sede*
+consulenza per l’alimentazione
 coordinamento stages
 direttore/trice
 docente di classe
-docente di laboratorio di
-didattica disciplinare
+docente di laboratorio di didattica
+disciplinare SUPSI/DFA
+docente di pratica professionale
 SUPSI/DFA
-docente di pratica
-professionale SUPSI/DFA
 docente mediatore
-docente mentore
-SUPSI/DFA
-esperto di materia scuola
-media e scuola
+docente mentore SUPSI/DFA
+esperto di materia scuola media e scuola
 professionale
 formazione a distanza
 gestione casi difficili
-ispettorato scuole
-professionali
+ispettorato scuole professionali
 lavoro di maturità
-membro CDD eletto dai
+membro CDD eletto dai docenti
+monte ore*
+ora di classe
+preparazione corsi*
+responsabile audiovisivi
 1
 
 Scuole
 comunali
 
-RL
-
 Scuole
 medie
 
+RL
+
+25
+25
+RL
+
 Denominatore di riferimento
-Scuole Scuole
 Scuole
 Scuole
-speciali medie professionali specializzate
+Scuole
+speciali
+medie
+professionali
 superiori
 sec. II
+25
+32
+24
+25
+RL
+
+RL
+
+RL
+
+RL
+24
+
+RL
+25
+
+RL
+32
+
+RL
+24
+
+RL
+
+RL
+
+RL
+
+RL
+25
+24
+
+RL
+32
+
+RL
+24
+24
+
+RL
+
+Scuole
+specializzate
 superiori
 25
 25
 
-25
-
-32
-
-24
-
-25
-
-25
-
-25
-RL
-
-RL
-
-RL
-
-RL
-
-RL
-
-RL
-24
-
 RL
 40
 RL
@@ -259,153 +282,106 @@ RL
 40
 RL
 
-RL
-
-RL
-
-RL
-
 25
 RL
-
-RL
-
-25
-
-32
-
-24
-
-25
-
 25
 
 RL
-
-RL
-
-RL
-
-RL
-
-RL
+25
 
 RL
 25
-24
+RL
+25
 
 RL
-32
-
-RL
-24
-24
-
 25
 RL
 25
 
 25
-RL
-25
-
-24
-24
-
-25
-
-25
-
-24
-
-24
-
-24
 
 RL
-
-RL
-
-RL
-
-RL
-
-RL
-
-25
-25
-
-25
-
-25
-
-RL
-
-25
-
-24
-
-24
 
 32
 
 25
 
+24
+25
+
+25
+
+24
+
+24
+24
+24
+
+24
+
+24
+
+RL
+
+RL
+
+RL
+
+RL
+25
+25
+25
+
+RL
+
+24
+24
+24
+24
+
+25
+
+25
+
+25
+
+25
+25
 25
 
 32
+32
 
-24
-24
+25
+25
 
-Art. modificato dal R 13.3.2019; in vigore dal 1.8.2019 - BU 2019, 93.
+25
+
+Art. modificato dal R 5.2.2020; in vigore dal 1.8.2020 - BU 2020, 28; precedente modifica: BU 2019, 93.
 3
 
 406.150
-docenti
-monte ore*
-ora di classe
-preparazione corsi*
-responsabile audiovisivi
-responsabile di
-area/formazione/sezione
-responsabile laboratorio
-materie scientifiche
+responsabile di area/formazione/sezione
 responsabile informatica
+responsabile laboratorio materie
+scientifiche
+responsabile materiale sportivo
 tutore talenti sportivi
 vicedirettore/trice
 
-RL
-*
-
-25
-25
-
-32
-
-24
-
-25
-
-25
-
-24
-
-25
-
-25
-
-25
-
-25
-
 25
 25
 
 24
+24
 
 25
+25
+25
 
+25
+25
 25
 
 25
@@ -426,9 +402,8 @@ RL
 
 32
 
-denominatore in base al rapporto di lavoro
-dettagli da specificare nella banca dati sotto materie e attività
-
+RL denominatore in base al rapporto di lavoro
+* dettagli da specificare nella banca dati sotto materie e attività
 Variazioni dell’orario per i docenti nominati
 1Per esigenze organizzative dell’orario scolastico, l’orario dei docenti nominati può
 Art. 10
@@ -474,7 +449,6 @@ Entrata in vigore
 Art. 14
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
 il 1° agosto 2018.
-
 Pubblicato nel BU 2018, 183.
 
 4
