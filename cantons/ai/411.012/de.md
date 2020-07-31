@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/411.012/versions/1698/show_as_json"
+version: "2020-08-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/411.012/versions/1834/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landesschulkommissionsbeschluss zum Schulgesetz \*
 
 (LSKB SchG)
 
-vom 18.05.2005 (Stand 01.01.2019)
+vom 18.05.2005 (Stand 01.08.2020)
 
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 
@@ -1193,9 +1193,9 @@ Sorgfaltspflicht:
 
 ###### Art. 104 \*
 
-<sup>1</sup> An die Kosten der Musikschule Appenzell leistet der Kanton einen jährlichen Grundbeitrag von Fr. 5'000.--. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Bezirk Oberegg wird ein jährlicher Betrag von Fr. 500.-- an die Kosten der Musikschule zugesprochen. \*
+<sup>2</sup> … \*
 
 # J. Aufgabenübertragung an Schulvorsteher und Schulleiter \*
 
@@ -1806,6 +1806,8 @@ cGS -
 | 19.12.2018 | 01.01.2019 | Art. A1-5 | aufgehoben | --- |
 | 19.12.2018 | 01.01.2019 | Art. A1-6 | aufgehoben | --- |
 | 19.12.2018 | 01.01.2019 | Art. A1-7 | aufgehoben | --- |
+| 24.06.2020 | 01.08.2020 | Art. 104 Abs. 1 | aufgehoben | 2020-19 |
+| 24.06.2020 | 01.08.2020 | Art. 104 Abs. 2 | aufgehoben | 2020-19 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -2267,7 +2269,9 @@ cGS -
 | Titel I.IV. | 07.12.2005 | 07.12.2005 | geändert | - |
 | Art. 104 | 07.12.2005 | 07.12.2005 | geändert | - |
 | Art. 104 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | --- |
+| Art. 104 Abs. 1 | 24.06.2020 | 01.08.2020 | aufgehoben | 2020-19 |
 | Art. 104 Abs. 2 | 19.12.2018 | 01.01.2019 | geändert | --- |
+| Art. 104 Abs. 2 | 24.06.2020 | 01.08.2020 | aufgehoben | 2020-19 |
 | Titel J. | 20.06.2012 | 01.08.2012 | eingefügt | - |
 | Titel J. | 19.12.2018 | 01.01.2019 | geändert | --- |
 | Art. 105 | 20.06.2012 | 01.08.2012 | eingefügt | - |
