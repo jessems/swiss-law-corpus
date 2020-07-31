@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "542c"
-title: "Promotionsordnung der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne"
+title: "Promotionsordnung der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne"
 lang: "de"
-version: "2012-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/542c/versions/2163/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542c/versions/3623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9870"
 format: "lexwork"
 ---
 
 542c
 
-Promotionsordnung<br>der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne
+Promotionsordnung<br>der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne \*
 
-vom 27.01.2010 (Stand 01.08.2012)
+vom 27.01.2010 (Stand 01.08.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -51,19 +51,21 @@ beschliesst:
 
 <sup>1</sup> Zum Promotionsstudiengang in einem Fach der Fakultät wird zugelassen, wer die folgenden Voraussetzungen erfüllt: mindestens mit der Gesamtnote 5,0 bestandener universitärer Masterabschluss oder äquivalenter Abschluss.
 
-<sup>2</sup> Über die Zulassung zum Promotionsstudiengang und Abweichungen von der vorausgesetzten Gesamtnote entscheidet der Vorstand. Dem Antrag auf Zulassung ist beizufügen:
+<sup>2</sup> Über die Zulassung zum Promotionsstudiengang und Abweichungen von der vorausgesetzten Gesamtnote entscheidet der Vorstand. Dem Antrag auf Zulassung sind die auf der Universitätswebsite unter «Anmeldung und Zulassung» aufgeführten Unterlagen beizufügen. \*
 
-- a. eine Betreuungsvereinbarung mit Zeitplan,
-- b. Kopien der erlangten Hochschulabschlüsse sowie
-- c. ein tabellarischer Lebenslauf.
+- a. \* …
+- b. \* …
+- c. \* …
 
 <sup>3</sup> Nach erfolgreicher Zulassung erfolgt eine Immatrikulation an der Universität Luzern für die Dauer des Promotionsstudiums.
 
 ###### § 4 Betreuerinnen und Betreuer
 
-<sup>1</sup> Der Vorstand bestimmt bei Zulassung der Kandidatin oder des Kandidaten auf ihren bzw. seinen Vorschlag eine Betreuerin oder einen Betreuer aus dem Kreis der habilitierten Mitglieder der Fakultät, der oder die die Erstbetreuung übernimmt. Die Erstbetreuerin oder der Erstbetreuer ist während der Zugehörigkeit der Kandidatinnen oder der Kandidaten zur GSL kontinuierlich für die Betreuung zuständig. \*
+<sup>1</sup> Der Vorstand bestimmt bei Zulassung der Kandidatin oder des Kandidaten auf ihren bzw. seinen Vorschlag eine Betreuerin oder einen Betreuer aus dem Kreis der Fakultätsmitglieder mit Promotionsrecht, die oder der die Erstbetreuung übernimmt. Die Erstbetreuerin oder der Erstbetreuer ist während der Zugehörigkeit der Kandidatinnen oder der Kandidaten zur GSL kontinuierlich für die Betreuung zuständig. \*
 
-<sup>2</sup> Spätestens im dritten Studienjahr bestimmt der Vorstand auf Vorschlag der Kandidatin oder des Kandidaten eine zweite Betreuerin oder einen zweiten Betreuer. Mit der Zweitbetreuung kann auch ein habilitiertes Mitglied einer anderen Fakultät oder Universität beauftragt werden.
+<sup>2</sup> Spätestens im dritten Studienjahr bestimmt der Vorstand auf Vorschlag der Kandidatin oder des Kandidaten eine zweite Betreuerin oder einen zweiten Betreuer. Mit der Zweitbetreuung kann auch ein Mitglied einer anderen Fakultät oder Universität, welches über das Promotionsrecht verfügt, beauftragt werden. \*
+
+<sup>3</sup> Zusätzlich zur Erst- und Zweitbetreuung kann die Dissertation von einer promovierten Wissenschaftlerin oder einem promovierten Wissenschaftler (Co-Promoter) mitbetreut werden. \*
 
 # 3 Studienleistungen, Dissertationsfortschritt
 
@@ -84,7 +86,7 @@ beschliesst:
 - a. am Ende des ersten Jahres: Gespräch sowie kurzer gemeinsamer Bericht der Kandidatin oder des Kandidaten und des Betreuers bzw. der Betreuerin zum Fortschritt der Promotion,
 - b. \* am Ende des zweiten Jahres: Gespräch sowie kurzer gemeinsamer Bericht der Kandidatin oder des Kandidaten und des Betreuers bzw. der Betreuerin zum Fortschritt der Promotion sowie Präsentation der Zwischenergebnisse des Dissertationsprojektes in einem Kolloquium der Fakultät und nach Möglichkeit auf einer international ausgerichteten Tagung.
 
-<sup>2</sup> Die Dissertation ist am Ende des dritten Studienjahres, im Falle von wissenschaftlichen Mitarbeiterinnen und Mitarbeitern an der Universität Luzern am Ende des vierten Anstellungsjahres einzureichen.
+<sup>2</sup> Die Dissertation ist am Ende des vierten Studienjahres einzureichen. Kann diese Frist nicht eingehalten werden, müssen Zwischenberichte aufzeigen, dass die Erstbetreuerin oder der Erstbetreuer die Verlängerung der Dissertationsphase gutheisst, und es muss ein Zeitplan vorliegen, der aufzeigt, bis wann die Abgabe erfolgen wird. \*
 
 <sup>3</sup> Über Ausnahmen und Abweichungen entscheidet der Vorstand auf schriftlichen Antrag und in Absprache mit den Betreuerinnen und Betreuern. \*
 
@@ -117,17 +119,17 @@ beschliesst:
 
 <sup>2</sup> Sie muss aufgrund ihrer Thematik und Methodik einem der an der Fakultät angesiedelten Fächer zurechenbar sein.
 
-<sup>3</sup> Sie muss von einem habilitierten Mitglied der Fakultät betreut worden sein.
+<sup>3</sup> Sie muss von einem Fakultätsmitglied mit Promotionsrecht betreut worden sein. \*
 
 <sup>4</sup> Sie ist in der Regel in deutscher, englischer oder französischer Sprache abzufassen. Der Vorstand kann im Einvernehmen mit der Betreuerin oder dem Betreuer der Dissertation die Abfassung in einer anderen Sprache gestatten.
 
-<sup>5</sup> Der Prüfungsausschuss beauftragt nach Beschlussfassung des Vorstands zwei habilitierte Mitglieder der Fakultät mit Erst- und Zweitgutachten. In der Regel werden Erst- und Zweitbetreuerinnen beziehungsweise -betreuer beauftragt, die während des Promotionsstudiums bestimmt wurden. Mit dem Zweitgutachten kann auch ein habilitiertes Mitglied einer anderen Fakultät oder Universität beauftragt werden.
+<sup>5</sup> Der Prüfungsausschuss beauftragt nach Beschlussfassung des GSL-Vorstands zwei Fakultätsmitglieder mit Promotionsrecht mit Erst- und Zweitgutachten. In der Regel werden Erst- und Zweitbetreuerinnen beziehungsweise -betreuer beauftragt, die während des Promotionsstudiums bestimmt wurden. Mit dem Zweitgutachten kann auch ein Mitglied einer anderen Fakultät oder Universität, welches über das Promotionsrecht verfügt, beauftragt werden. \*
 
-<sup>6</sup> Weichen Erst- und Zweitgutachten um mindestens eine Note voneinander ab, so ist ein Drittgutachten von einem habilitierten Mitglied einer anderen Fakultät oder Universität einzuholen.
+<sup>6</sup> Weichen Erst- und Zweitgutachten um mehr als eine Note voneinander ab, so ist ein Drittgutachten von einem promotionsberechtigten Mitglied einer anderen Fakultät oder Universität einzuholen. Die Drittgutachterin bzw. der Drittgutachter wird vom Prüfungsausschuss auf Vorschlag des Vorstandes der GSL bestimmt. In diesem Fall wird die oder der Promovierende gebeten, ein weiteres ausgedrucktes und gebundenes Exemplar an das Dekanat abzuliefern \*
 
 <sup>7</sup> Liegen alle Gutachten vor, so werden sie zusammen mit der Dissertation für die Dauer von vier Wochen im Dekanat der Fakultät zur Einsichtnahme für die hauptamtlich in Forschung und Lehre tätigen promovierten Mitglieder und Angehörigen der Fakultät aufgelegt. Bis drei Tage nach Ablauf der Auflagefrist können diese beim Prüfungsausschuss zusätzliche Stellungnahmen zu der Dissertation und den vorgelegten Gutachten einreichen.
 
-<sup>8</sup> Der Prüfungsausschuss entscheidet auf Antrag der Erstgutachterin oder des Erstgutachters und unter Berücksichtigung des oder der weiteren Gutachten sowie allfälliger Stellungnahmen habilitierter Fakultätsmitglieder über Annahme und Benotung der Dissertation.
+<sup>8</sup> Der Prüfungsausschuss entscheidet auf Antrag der Erstgutachterin oder des Erstgutachters und unter Berücksichtigung des oder der weiteren Gutachten sowie allfälliger Stellungnahmen promotionsberechtigter Fakultätsmitglieder über Annahme und Benotung der Dissertation. \*
 
 ###### § 9 \*
 
@@ -137,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Die Disputation besteht aus einem fakultätsöffentlichen Vortrag der oder des Promovierenden und einer anschliessenden Diskussion über die fachlichen und methodischen Probleme sowie die Hauptergebnisse der Dissertation. Dabei sollen die Ergebnisse der Dissertation prägnant dargestellt, in grössere systematische und historische Zusammenhänge eingeordnet und methodisch reflektiert werden.
 
-<sup>2</sup> Die Disputation findet in Anwesenheit der Erstgutachterin oder des Erstgutachters und der Zweitgutachterin oder des Zweitgutachters statt und wird von der Dekanin oder dem Dekan geleitet. Die Dekanin oder der Dekan kann sich von der Prodekanin oder dem Prodekan vertreten lassen.
+<sup>2</sup> Die Disputation findet in Anwesenheit der Erstgutachterin oder des Erstgutachters und der Zweitgutachterin oder des Zweitgutachters statt und wird von der Dekanin oder dem Dekan geleitet. Die Dekanin oder der Dekan kann sich von der Prodekanin oder dem Prodekan sowie der oder dem Vorsitzenden des Prüfungsausschusses vertreten lassen. \*
 
 <sup>3</sup> Im Anschluss an die Disputation entscheiden Erstgutachterin oder Erstgutachter, Zweitgutachterin oder Zweitgutachter und Dekanin oder Dekan über Bestehen und Note der Disputation. Anschliessend werden der oder dem Promovierenden die Bewertung der Disputation und das Gesamtprädikat der Promotion mitgeteilt.
 
@@ -188,15 +190,19 @@ beschliesst:
 
 ###### § 15 Publikation
 
-<sup>1</sup> Die Dissertation ist innert zwei Jahren nach erfolgreichem Bestehen der Disputation zu publizieren. Wichtige Abweichungen der publizierten Fassung gegenüber dem eingereichten Manuskript sind von der Dekanin oder dem Dekan im Einvernehmen mit den Gutachterinnen und Gutachtern der Arbeit zu genehmigen.
+<sup>1</sup> Die Dissertation ist innert zwei Jahren nach erfolgreichem Bestehen der Disputation zu publizieren. \*
 
 <sup>2</sup> Auf begründeten Antrag kann die Dekanin oder der Dekan die Publikationsfrist der Dissertation höchstens drei Mal um jeweils ein Jahr verlängern. Ist die Dissertation fünf Jahre nach Bestehen der Disputation noch nicht publiziert, gilt die Promotion als erfolglos beendet und die vorläufige Bescheinigung für das Bestehen des Promotionsverfahrens ist dem Dekanat zurückzugeben.
 
 <sup>3</sup> Dissertationen können auch in elektronischer Form publiziert werden. Dateiformat und Datenträger richten sich nach den Vorgaben der Zentral- und Hochschulbibliothek Luzern.
 
+<sup>4</sup> Auflagen, die in den Gutachten zur Dissertation explizit ausgewiesen sind, sind durch die oder den Promovierenden bei der Überarbeitung des Manuskripts für den Druck zu berücksichtigen. Die Einhaltung der Auflagen ist vor der Drucklegung durch die Erstgutachterin oder den Erstgutachter gegenüber dem Prüfungsausschuss zu bestätigen. \*
+
+<sup>5</sup> Gravierende Abweichungen der für den Druck vorgesehenen Fassung gegenüber dem begutachteten Manuskript sind vor der Drucklegung durch die oder den Promovierenden selbständig gegenüber dem Prüfungsausschuss zuhanden der Erstgutachterin oder des Erstgutachters anzugeben. Gegebenenfalls kann verlangt werden, solche Abweichungen rückgängig zu machen. \*
+
 ###### § 16 Abschluss der Promotion
 
-<sup>1</sup> Nach Ablieferung der Pflichtexemplare erfolgt die Promotion zum Doctor of Philosophy (Ph. D.) gemäss § 1.
+<sup>1</sup> Nach Ablieferung der Pflichtexemplare erfolgt die Promotion zur Doktorin oder zum Doktor der Philosophie (Dr. phil.) gemäss § 1. Bei Vorliegen eines Verlagsvertrages kann bei der Dekanin oder beim Dekan ein Antrag auf Aushändigung der Promotionsurkunde gestellt werden. \*
 
 <sup>2</sup> Über die erbrachten Promotionsleistungen wird ein Zeugnis ausgestellt. Es wird von der Dekanin oder vom Dekan unterzeichnet.
 
@@ -206,7 +212,7 @@ beschliesst:
 
 ###### § 17 Gesamtprädikat
 
-<sup>1</sup> Wurden für die Dissertation zwei Gutachten verfasst, so errechnet sich das Gesamtprädikat der Promotion aus der jeweils dreifach gewichteten Note des Erst- und des Zweitgutachtens und der vierfach gewichteten Note der Disputation. Im Fall von drei Gutachten errechnet sich das Gesamtprädikat aus der jeweils zweifach gewichteten Note des Erst-, des Zweit- und des Drittgutachtens und der vierfach gewichteten Note der Disputation.
+<sup>1</sup> Wurden für die Dissertation zwei Gutachten verfasst, so errechnet sich das Gesamtprädikat der Promotion aus der jeweils vierfach gewichteten Note des Erst- und des Zweitgutachtens und der zweifach gewichteten Note der Disputation. Im Fall von drei Gutachten errechnet sich das Gesamtprädikat aus der jeweils vierfach gewichteten Note des Erst-, des Zweit- und des Drittgutachtens und der dreifach gewichteten Note der Disputation. \*
 
 <sup>2</sup> Als Gesamtprädikat wird verliehen bei einem Notendurchschnitt von
 
@@ -244,7 +250,7 @@ beschliesst:
 
 <sup>1</sup> Wer mit einem Promotionsvorhaben vor Inkrafttreten dieser Promotionsordnung begonnen hat, kann das Verfahren nach den Bestimmungen der bisherigen Ordnung abschliessen.
 
-<sup>2</sup> Die Änderung vom 25. April 2012 gilt für Studienbeginn ab 1. August 2012. \*
+<sup>2</sup> Die Änderung vom 25. März 2020 gilt für Studienbeginn ab 1. August 2020. \*
 
 ###### § 23 Inkrafttreten
 
@@ -257,14 +263,34 @@ G 2010 113
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 27.01.2010 | 01.02.2010 | Erstfassung | G 2010 113 |
+| Erlasstitel | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
 | § 3 | 25.04.2012 | 01.08.2012 | geändert | G 2012 161 |
+| § 3 Abs. 2 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 3 Abs. 2, a. | 25.03.2020 | 01.08.2020 | aufgehoben | G 2020-024 |
+| § 3 Abs. 2, b. | 25.03.2020 | 01.08.2020 | aufgehoben | G 2020-024 |
+| § 3 Abs. 2, c. | 25.03.2020 | 01.08.2020 | aufgehoben | G 2020-024 |
 | § 4 Abs. 1 | 25.04.2012 | 01.08.2012 | geändert | G 2012 161 |
+| § 4 Abs. 1 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 4 Abs. 2 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 4 Abs. 3 | 25.03.2020 | 01.08.2020 | eingefügt | G 2020-024 |
 | § 5 Abs. 2 | 25.04.2012 | 01.08.2012 | geändert | G 2012 161 |
 | § 5 Abs. 3 | 25.04.2012 | 01.08.2012 | geändert | G 2012 161 |
 | § 6 Abs. 1, b. | 25.04.2012 | 01.08.2012 | geändert | G 2012 161 |
+| § 6 Abs. 2 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
 | § 6 Abs. 3 | 25.04.2012 | 01.08.2012 | geändert | G 2012 161 |
+| § 8 Abs. 3 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 8 Abs. 5 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 8 Abs. 6 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 8 Abs. 8 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
 | § 9 | 26.01.2011 | 01.02.2011 | geändert | G 2011 108 |
+| § 10 Abs. 2 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 15 Abs. 1 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 15 Abs. 4 | 25.03.2020 | 01.08.2020 | eingefügt | G 2020-024 |
+| § 15 Abs. 5 | 25.03.2020 | 01.08.2020 | eingefügt | G 2020-024 |
+| § 16 Abs. 1 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
+| § 17 Abs. 1 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
 | § 22 Abs. 2 | 25.04.2012 | 01.08.2012 | eingefügt | G 2012 161 |
+| § 22 Abs. 2 | 25.03.2020 | 01.08.2020 | geändert | G 2020-024 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -279,6 +305,26 @@ G 2010 113
 | 25.04.2012 | 01.08.2012 | § 6 Abs. 1, b. | geändert | G 2012 161 |
 | 25.04.2012 | 01.08.2012 | § 6 Abs. 3 | geändert | G 2012 161 |
 | 25.04.2012 | 01.08.2012 | § 22 Abs. 2 | eingefügt | G 2012 161 |
+| 25.03.2020 | 01.08.2020 | Erlasstitel | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 3 Abs. 2 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 3 Abs. 2, a. | aufgehoben | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 3 Abs. 2, b. | aufgehoben | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 3 Abs. 2, c. | aufgehoben | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 4 Abs. 1 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 4 Abs. 2 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 4 Abs. 3 | eingefügt | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 6 Abs. 2 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 8 Abs. 3 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 8 Abs. 5 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 8 Abs. 6 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 8 Abs. 8 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 10 Abs. 2 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 15 Abs. 1 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 15 Abs. 4 | eingefügt | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 15 Abs. 5 | eingefügt | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 16 Abs. 1 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 17 Abs. 1 | geändert | G 2020-024 |
+| 25.03.2020 | 01.08.2020 | § 22 Abs. 2 | geändert | G 2020-024 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 544
