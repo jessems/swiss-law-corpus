@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "723.13"
 title: "Dekret über das Normalbaureglement"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/107827/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/242560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20376"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über das Normalbaureglement * (NBRD)
-vom 10.02.1970 (Stand 01.04.2017)
+vom 10.02.1970 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 15, 16 und 111 Absatz 1 des Baugesetzes vom 7. Juni
@@ -28,9 +28,7 @@ Art. 1
 Grundsatz
 1
 Das Normalbaureglement gilt für jene ländlichen Gemeinden mit geringer
-baulicher Entwicklung, welche die Justiz-, Gemeinde- und Kirchendirektion in
-Anwendung von Artikel 67 des Baugesetzes 2) vorläufig von den Aufgaben der
-Ortsplanung entbunden hat. *
+baulicher Entwicklung, welche die Direktion für Inneres und Justiz in Anwendung von Artikel 67 des Baugesetzes2) vorläufig von den Aufgaben der Ortsplanung entbunden hat. *
 2
 
 Soweit bestehende Gemeindebauvorschriften einen baurechtlich wesentlichen Sachverhalt nicht oder nur lückenhaft ordnen, gilt das Normalbaureglement als ergänzendes Recht, wenn es eine den Verhältnissen der Gemeinde
@@ -46,7 +44,7 @@ Die öffentlich-rechtlichen Vorschriften von Bund und Kanton gehen vor.
 Art. 3
 Geltung privatrechtlicher Bestimmungen als Gemeindebaurecht
 1
-Die nachbarrechtlichen Bestimmungen des Einführungsgesetzes 3) zum Zivilgesetzbuch über Stützmauern und Einfriedigungen sowie über die Ausführung
+Die nachbarrechtlichen Bestimmungen des Einführungsgesetzes3) zum Zivilgesetzbuch über Stützmauern und Einfriedigungen sowie über die Ausführung
 der Brandmauern gelten als öffentlich-rechtliche Vorschriften der Gemeinde.
 
 1)
@@ -67,7 +65,7 @@ BSG 211.1
 Art. 4 *
 Bewilligungserfordernis
 1
-Das Baugesetz1) und das Baubewilligungsdekret2) bestimmen, für welche
+Das Baugesetz4) und das Baubewilligungsdekret5) bestimmen, für welche
 Bauvorhaben eine Baubewilligung erforderlich ist.
 2
 
@@ -91,9 +89,10 @@ das Baugrundstück genügend erschlossen ist;
 die für das Baugrundstück und für Bauvorhaben der vorgesehenen Art
 geltenden weiteren Vorschriften des öffentlichen Rechts eingehalten sind;
 d
-keine Bauverbote, Baubeschränkungen oder Bausperren im Sinne von Artikel 6 entgegenstehen.
+keine Bauverbote, Baubeschränkungen oder Bausperren im Sinne von
+Artikel 6 entgegenstehen.
 2
-Ausnahmebewilligungen gemäss Artikel 26 ff. und 81 ff. des Baugesetzes 3)
+Ausnahmebewilligungen gemäss Artikel 26 ff. und 81 ff. des Baugesetzes 6)
 bleiben vorbehalten.
 3
 
@@ -104,16 +103,16 @@ Bauvorhaben, Baubeschränkungen, Bausperren *
 1
 Bauten und Anlagen dürfen die Sicherheit und Gesundheit von Personen wie
 auch Sachen nicht gefährden. Ihre Erstellung in Gefahrengebieten ist gemäss
-Artikel 6 des Baugesetzes4) grundsätzlich verboten. *
+Artikel 6 des Baugesetzes7) grundsätzlich verboten. *
 2
 
 Bauvorhaben müssen den Bestimmungen des Umweltschutzes, den energierechtlichen Vorschriften und den Anforderungen einer behindertengerechten
 Bauweise (Art. 22 und 23 BauG) genügen. *
 
-1)
-2)
-3)
 4)
+5)
+6)
+7)
 
 BSG 721.0
 BSG 725.1
@@ -138,7 +137,7 @@ Art. 7
 Bauzone *
 1
 Als Bauzone gilt das im Zonenplan als solche ausgeschiedene Gebiet, solange diese Gebietsausscheidung fehlt – jedoch längstens bis zum 31. Dezember
-1987 – das aufgrund des bisherigen Rechts provisorisch ausgeschiedene Baugebiet (Art. 67 Abs. 2 BauG1)). *
+1987 – das aufgrund des bisherigen Rechts provisorisch ausgeschiedene Baugebiet (Art. 67 Abs. 2 BauG8)). *
 2
 
 Die Bauzone ist für das Wohnen, die konventionelle Landwirtschaft und das in
@@ -157,7 +156,7 @@ im Gesamtinteresse landwirtschaftlich genutzt werden soll. *
 2
 
 Für die zulässige bauliche Nutzung der Landwirtschaftszone sind die Artikel
-80 ff. des Baugesetzes2) massgebend. *
+80 ff. des Baugesetzes9) massgebend. *
 3
 
 …*
@@ -168,16 +167,16 @@ Wald, Gewässer, übriges Gebiet
 Die Umschreibung und die Nutzung des Waldes sind durch die Waldgesetzgebung bestimmt. *
 2
 
-Für die bauliche Nutzung der Gewässer und ihrer Ufer gilt Artikel 11 des Baugesetzes3), soweit nicht das Gesetz über See- und Flussufer4) anwendbar ist.
-1)
-2)
-3)
-4)
+Für die bauliche Nutzung der Gewässer und ihrer Ufer gilt Artikel 11 des Baugesetzes10), soweit nicht das Gesetz über See- und Flussufer11) anwendbar ist.
+8)
 
 BSG 721.0
 BSG 721.0
+10)
 BSG 721.0
+11)
 BSG 704.1
+9)
 
 723.13
 
@@ -195,18 +194,14 @@ Die Länge nichtlandwirtschaftlicher Gebäude und von Häuserreihen darf –
 einschliesslich allfälliger Anbauten – 30 Meter nicht überschreiten.
 2
 
-Im Rahmen der Gestaltungsfreiheit gemäss Artikel 75 des Baugesetzes 4) ist
+Im Rahmen der Gestaltungsfreiheit gemäss Artikel 75 des Baugesetzes12) ist
 die geschlossene oder die annähernd geschlossene Bauweise zugelassen.
 Art. 11
 Mass der Nutzung *
 1
 Das Mass der zulässigen Nutzung ergibt sich aus den Vorschriften über die
 zulässigen Gebäudedimensionen und die Grenz- und Gebäudeabstände. *
-2
-
-…*
-
-3
+2–3
 
 …*
 
@@ -224,13 +219,16 @@ Der grosse Grenzabstand wird rechtwinklig zur entsprechenden projizierten
 Fassadenlinie gemessen. *
 3
 
-Für eingeschossige Gebäude, die nicht für den Aufenthalt von Menschen oder
-Tieren bestimmt sind (unbewohnte Gebäude), genügt allseitig der kleine
+Für eingeschossige Gebäude, die nicht für den Aufenthalt von Menschen
+oder Tieren bestimmt sind (unbewohnte Gebäude), genügt allseitig der kleine
 Grenzabstand. Für unbewohnte eingeschossige An- und Kleinbauten mit einer
 mittleren Fassadenhöhe im Mittel aller Fassaden bis zu 4 Meter und einer
 Grundfläche bis zu 60 m² gilt ein Grenzabstand von 2 Meter. *
+4
 
-4)
+Vorspringende offene Bauteile wie Vordächer, Vortreppen, Balkone dürfen
+von der Fassadenflucht aus gemessen höchstens 1,20 Meter in den Grenzabstand hineinragen. *
+12)
 
 BSG 721.0
 
@@ -238,11 +236,6 @@ BSG 721.0
 
 723.13
 
-4
-
-Vorspringende offene Bauteile wie Vordächer, Vortreppen, Balkone dürfen von
-der Fassadenflucht aus gemessen höchstens 1,20 Meter in den Grenzabstand
-hineinragen. *
 5
 
 Gegenüber der Bauzonengrenze gelten die Grenzabstände gemäss Absatz 1.
@@ -274,20 +267,12 @@ Art. 16
 Abstand von öffentlichen Strassen
 1
 Für den Bauabstand zu öffentlichen Strassen und Plätzen und die innerhalb
-dieses Bauabstandes zulässigen Bauten und Bauteile gelten die Bestimmungen des Strassengesetzes vom 4. Juni 2008 (SG1)). *
+dieses Bauabstandes zulässigen Bauten und Bauteile gelten die Bestimmungen des Strassengesetzes vom 4. Juni 2008 (SG13)). *
 
 6 Fassadenhöhe, Dachausbau, Attikageschoss *
 Art. 17 *
 
-1)
-
-BSG 732.11
-
 …
-
-723.13
-
-6
 
 Art. 18 *
 Fassadenhöhe *
@@ -295,6 +280,14 @@ Fassadenhöhe *
 Es wird zwischen einer traufseitigen und einer giebelseitigen Fassadenhöhe
 unterschieden. Bei Flachdächern gilt einzig die traufseitige Fassadenhöhe; sie
 wird bei begehbaren Flachdächern bis oberkant Brüstung und bei nicht begehbaren Flachdächern bis oberkant Dachrand gemessen. *
+13)
+
+BSG 732.11
+
+723.13
+
+6
+
 2
 
 Die traufseitige Fassadenhöhe beträgt 7 m, die giebelseitige 10 m. Vorbehalten bleibt Absatz 3. *
@@ -316,8 +309,7 @@ nicht mehr als einen Drittel der Fassadenbreite des darunter liegenden Geschosse
 2
 
 Wo das Flachdach zugelassen ist, kann ein Attikageschoss erstellt werden.
-Dieses ist mit Ausnahme des Treppenhauses allseitig um wenigstens 1,5 Meter
-von der Fassade des darunter liegenden Geschosses zurückzunehmen. Auf
+Dieses ist mit Ausnahme des Treppenhauses allseitig um wenigstens 1,5 Meter von der Fassade des darunter liegenden Geschosses zurückzunehmen. Auf
 der Attika sind Dachaufbauten nicht gestattet.
 
 7 Orts- und Landschaftsbild
@@ -337,15 +329,15 @@ Wahl glänzender oder sonstwie auffälliger Bedachungsmaterialien ist verboten.
 
 …*
 
-7
-
-723.13
-
 Art. 21
 Stellung der Gebäude
 1
 In Gebieten mit traditioneller Bauweise sind Neubauten in der Stellung und
 Firstrichtung der überlieferten Bauart anzupassen.
+
+7
+
+723.13
 
 8 Umgebungsgestaltung *
 Art. 22
@@ -356,8 +348,8 @@ dass sich eine gute Einordnung in die Landschaft und Siedlung ergibt und dass
 sie den Bedürfnissen der Benützer entspricht. *
 2
 
-Für die Gestaltung der Aufenthaltsbereiche und von Spielplätzen gilt Artikel 15
-des Baugesetzes1). *
+Für die Gestaltung der Aufenthaltsbereiche und von Spielplätzen gilt Artikel
+15 des Baugesetzes14). *
 3
 
 Im Siedlungsgebiet sind Grundstückteile, die nicht für Bauzwecke beansprucht sind, in ortsüblicher Weise gärtnerisch zu gestalten, zu begrünen oder
@@ -365,14 +357,6 @@ zu bepflanzen. *
 4
 
 Eine das herkömmliche Orts- oder Landschaftsbild verändernde Umgebungsgestaltung ist untersagt. *
-
-1)
-
-BSG 721.0
-
-723.13
-
-8
 
 9 Abstellräume und Abstellplätze *
 Art. 23
@@ -383,23 +367,34 @@ sind ausserdem besondere witterungsgeschützte Abstellflächen für Kinderwagen,
 2
 
 Die Pflicht zur Anlage von Abstellplätzen für Motorfahrzeuge und Zweiräder
-richtet sich nach Artikel 16 und 17 des Baugesetzes 1). Die nachstehende Bestimmung bleibt vorbehalten. *
+richtet sich nach Artikel 16 und 17 des Baugesetzes 15). Die nachstehende Bestimmung bleibt vorbehalten. *
 3
 
-In verkehrsberuhigten oder verkehrsfreien Gebieten dürfen Parkplätze nur angelegt werden, soweit sie für Fahrzeuge benötigt werden, die nach der Verkehrsregelung und der strassenbaulichen Gestaltung zum Gebiet Zugang haben. *
+In verkehrsberuhigten oder verkehrsfreien Gebieten dürfen Parkplätze nur
+angelegt werden, soweit sie für Fahrzeuge benötigt werden, die nach der Verkehrsregelung und der strassenbaulichen Gestaltung zum Gebiet Zugang haben. *
 
 10 Zuständigkeit und Verfahren *
 Art. 24
 Zuständigkeit
 1
 Zuständige Gemeindebehörde ist der Gemeinderat.
+14)
+15)
+
+BSG 721.0
+BSG 721.0
+
+723.13
+
+8
+
 Art. 25
 Baubewilligungsverfahren
 1
 Baugesuche und Gesuche um Ausnahmebewilligungen sind beim Gemeinderat einzureichen.
 2
 
-Das Bewilligungsverfahren richtet sich nach den Bestimmungen des Baubewilligungsdekretes2).
+Das Bewilligungsverfahren richtet sich nach den Bestimmungen des Baubewilligungsdekretes16).
 Art. 26 *
 
 …
@@ -408,27 +403,23 @@ Art. 26 *
 Art. 27
 Inkrafttreten
 1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 3) des Normalbaureglements.
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 17) des Normalbaureglements.
 
-1)
-2)
-3)
+Bern, 10. Februar 1970
 
-BSG 721.0
+16)
+17)
+
 BSG 725.1
 1. 1. 1971
 
-9
-Bern, 10. Februar 1970
-
-723.13
 Im Namen des Grossen Rates
 Der Präsident: Rohrbach
 Der Staatsschreiber: Stucki
 
-723.13
+9
 
-10
+723.13
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -651,7 +642,7 @@ BAG-Fundstelle
 06-81 | 06-89
 08-132
 
-11
+723.13
 Beschluss
 28.01.2009
 28.01.2009
@@ -677,8 +668,9 @@ Beschluss
 09.06.2016
 09.06.2016
 09.06.2016
+24.06.2020
 
-723.13
+10
 Inkrafttreten
 01.09.2009
 01.09.2009
@@ -704,6 +696,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.08.2020
 
 Element
 Erlasstitel
@@ -730,6 +723,7 @@ Art. 19 Abs. 1
 Art. 20 Abs. 4
 Titel 10
 Art. 26
+Art. 1 Abs. 1
 
 Änderung
 geändert
@@ -756,6 +750,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 09-66
@@ -782,15 +777,17 @@ BAG-Fundstelle
 17-009
 17-009
 17-009
+20-065
+
+11
 
 723.13
-
-12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Erlasstitel
+Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 2
@@ -830,13 +827,13 @@ Art. 14 Abs. 2
 Art. 16 Abs. 1
 Titel 6
 Titel 6
-Art. 17
 
 Beschluss
 10.02.1970
 28.01.2009
 11.09.1984
 10.11.1993
+24.06.2020
 11.09.1984
 11.09.1984
 11.09.1984
@@ -874,13 +871,13 @@ Beschluss
 04.06.2008
 28.01.2009
 09.06.2016
-28.01.2009
 
 Inkrafttreten
 01.01.1971
 01.09.2009
 01.01.1986
 01.01.1994
+01.08.2020
 01.01.1986
 01.01.1986
 01.01.1986
@@ -918,10 +915,10 @@ Inkrafttreten
 01.01.2009
 01.09.2009
 01.04.2017
-01.09.2009
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -962,13 +959,13 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 BAG-Fundstelle
 1970 d 11 | f 11
 09-66
 1984 d 129 | f 135
 1993 d 696 | f 714
+20-065
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
@@ -1006,10 +1003,10 @@ BAG-Fundstelle
 08-132
 09-66
 17-009
-09-66
 
-13
+723.13
 Element
+Art. 17
 Art. 18
 Art. 18
 Art. 18 Abs. 1
@@ -1035,8 +1032,9 @@ Art. 26
 Art. 26
 Art. 26 Abs. 2
 
-723.13
+12
 Beschluss
+28.01.2009
 28.01.2009
 09.06.2016
 09.06.2016
@@ -1064,6 +1062,7 @@ Beschluss
 
 Inkrafttreten
 01.09.2009
+01.09.2009
 01.04.2017
 01.04.2017
 01.04.2017
@@ -1089,6 +1088,7 @@ Inkrafttreten
 01.01.2007
 
 Änderung
+aufgehoben
 geändert
 Titel geändert
 geändert
@@ -1115,6 +1115,7 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+09-66
 09-66
 17-009
 17-009
