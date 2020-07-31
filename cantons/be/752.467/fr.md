@@ -3,393 +3,173 @@ jurisdiction: "BE"
 number: "752.467"
 title: "Verordnung über die Wasserentnahmen aus Oberflächengewässern"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/106739/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/253552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20269"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur le prélèvement d'eau dans les eaux de surface (OPES)
 
-752.467
-
-Ordonnance
-sur le prélèvement d'eau dans les eaux de surface (OPES)
-du 20.03.1991 (état au 01.01.2010)
+du 20.03.1991 (état au 01.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 91, 3e, 4e et 5e alinéas, et l'article 138, 2e alinéa de la loi du 3
-décembre 1950 sur l'utilisation des eaux1) (LUE),
-sur proposition de la Direction des travaux publics, des transports et de
-l'énergie, *
+
+vu l'article 91, 3<sup>e</sup>, 4<sup>e</sup> et 5<sup>e</sup> alinéas, et l'article 138, 2<sup>e</sup> alinéa de la loi du 3 décembre 1950 sur l'utilisation des eaux[^1] (LUE),
+
+sur proposition de la Direction des travaux publics, des transports et de l'énergie, \*
+
 arrête:
-Art. 1
-Principe
-1
-La présente ordonnance règle la délimitation entre l'octroi de concessions par
-le canton et la délivrance d'autorisations par les communes.
-2
 
-Quiconque veut prélever de l'eau dans les eaux de surface conformément à
-l'article 91 LUE2) doit obtenir,
-a
-b
+###### Art. 1 Principe
 
-en règle générale, une concession du canton,
-dans certains cas, une autorisation de la commune.
+<sup>1</sup> La présente ordonnance règle la délimitation entre l'octroi de concessions par le canton et la délivrance d'autorisations par les communes.
 
-Art. 2
-Etendue des autorisations
-1
-Les communes ont compétence pour autoriser les prélèvements d'eau opérés
-dans les eaux de surface à des fins industrielles, artisanales, agricoles ou
-publiques, pour autant que ceux-ci ne soient effectués que de manière
-temporaire et sans installation fixe.
-Art. 3
-Prélèvement temporaire
-1
-La notion de prélèvement temporaire implique que le prélèvement d'eau est
-effectué pendant une courte durée, déterminée à l'avance.
-2
+<sup>2</sup> Quiconque veut prélever de l'eau dans les eaux de surface conformément à l'article 91 LUE[^2] doit obtenir,
 
-a
+- a en règle générale, une concession du canton,
+- b dans certains cas, une autorisation de la commune.
 
-1)
+###### Art. 2 Etendue des autorisations
 
-Cette notion recouvre notamment les prélèvements d'eau effectués
-à des fins d'irrigation agricole pendant les périodes de sécheresse, mais
-elle ne s'applique pas aux cultures fruitières et maraîchères, aux
-pépinières et aux établissements d'horticulture;
+<sup>1</sup> Les communes ont compétence pour autoriser les prélèvements d'eau opérés dans les eaux de surface à des fins industrielles, artisanales, agricoles ou publiques, pour autant que ceux-ci ne soient effectués que de manière temporaire et sans installation fixe.
 
-RSB 752.41
-RSB 752.41
-* Tableaux des modifications à la fin du document
-1991 d 71 | f 71
-2)
+###### Art. 3 Prélèvement temporaire
 
-752.467
-b
-c
+<sup>1</sup> La notion de prélèvement temporaire implique que le prélèvement d'eau est effectué pendant une courte durée, déterminée à l'avance.
 
-2
+<sup>2</sup> Cette notion recouvre notamment les prélèvements d'eau effectués
 
-sur les chantiers;
-par les services du feu ou de la protection civile, à des prises d'eau
-prévues à cet effet.
+- a à des fins d'irrigation agricole pendant les périodes de sécheresse, mais elle ne s'applique pas aux cultures fruitières et maraîchères, aux pépinières et aux établissements d'horticulture;
+- b sur les chantiers;
+- c par les services du feu ou de la protection civile, à des prises d'eau prévues à cet effet.
 
-Art. 4
-Installations mobiles
-1
-Sont considérées comme installations mobiles
-a
-b
-c
+###### Art. 4 Installations mobiles
 
-celles qui sont enlevées après chaque utilisation, à l'exception des platesformes, branchements électriques, passerelles et autres installations de
-ce type;
-celles qui ne portent atteinte ni aux berges ni au lit du cours d'eau;
-celles qui ne comportent aucun dispositif fixe.
+<sup>1</sup> Sont considérées comme installations mobiles
 
-Art. 5 *
-Examen des demandes
-1
-Les communes vérifient si les conditions prévues aux articles 3 et 4 sont
-réunies.
-2
+- a celles qui sont enlevées après chaque utilisation, à l'exception des plates-formes, branchements électriques, passerelles et autres installations de ce type;
+- b celles qui ne portent atteinte ni aux berges ni au lit du cours d'eau;
+- c celles qui ne comportent aucun dispositif fixe.
 
-Si ces conditions ne sont pas réunies, les communes transmettent les
-demandes à la Direction des travaux publics, des transports et de l'énergie aux
-fins d'engager une procédure d'octroi de concession. *
-3
+###### Art. 5 \* Examen des demandes
 
-En cas de doute, la Direction des travaux publics, des transports et de
-l'énergie statue sur l'obligation d'obtenir une autorisation ou une concession. *
-Art. 6
-Débit de dotation
-1
-Le débit de dotation représente la quantité d'eau qu'il faut laisser dans le
-cours d'eau et qui est fixée à un point de prélèvement précis. Ce débit tient
-compte en particulier du débit du cours d'eau, des droits préexistants de
-prélèvement d'eau et des intérêts des riverains inférieurs. Le débit de dotation
-doit être atteint en permanence.
-Art. 7 *
-Catégories de cours d'eau
-1
-Concernant les débits de dotation, la Direction des travaux publics, des
-transports et de l'énergie répartit les eaux de surface en trois catégories selon
-leur débit: *
-a
-b
-c
+<sup>1</sup> Les communes vérifient si les conditions prévues aux articles 3 et 4 sont réunies.
 
-les lacs, les rivières et les grands ruisseaux pour lesquels les débits de
-dotation sont respectés sans qu'il faille en fournir la preuve;
-les ruisseaux à débit moyen pour lesquels des débits de dotation doivent
-être fixés;
-les petits ruisseaux pour lesquels il n'est à l'évidence pas possible de
-garantir des débits de dotation suffisants.
+<sup>2</sup> Si ces conditions ne sont pas réunies, les communes transmettent les demandes à la Direction des travaux publics et des transports aux fins d'engager une procédure d'octroi de concession. \*
 
-3
+<sup>3</sup> En cas de doute, la Direction des travaux publics et des transports statue sur l'obligation d'obtenir une autorisation ou une concession. \*
 
-752.467
+###### Art. 6 Débit de dotation
 
-2
+<sup>1</sup> Le débit de dotation représente la quantité d'eau qu'il faut laisser dans le cours d'eau et qui est fixée à un point de prélèvement précis. Ce débit tient compte en particulier du débit du cours d'eau, des droits préexistants de prélèvement d'eau et des intérêts des riverains inférieurs. Le débit de dotation doit être atteint en permanence.
 
-La Direction des travaux publics, des transports et de l'énergie statue sur le
-classement d'un cours d'eau dans une autre catégorie. *
-3
+###### Art. 7 \* Catégories de cours d'eau
 
-La Direction des travaux publics, des transports et de l'énergie met à la
-disposition des communes et des préfectures une carte et une liste des eaux
-de surface. Ces documents servent de base de décision pour l'octroi
-d'autorisations. *
-Art. 8
-Prélèvements d'eau admissibles
-1
-Les communes peuvent disposer librement des quantités d'eau excédant les
-débits de dotation.
-2
+<sup>1</sup> Concernant les débits de dotation, la Direction des travaux publics et des transports répartit les eaux de surface en trois catégories selon leur débit: \*
 
-Aucun prélèvement d'eau ne peut être autorisé en principe dans les eaux de
-surface visées à l'article 7, 1er alinéa, lettre c.
-Art. 9
-Contenu
-1
-Les communes règlent les prélèvements d'eau, y compris les conditions
-découlant du droit de la pêche.
-2
+- a les lacs, les rivières et les grands ruisseaux pour lesquels les débits de dotation sont respectés sans qu'il faille en fournir la preuve;
+- b les ruisseaux à débit moyen pour lesquels des débits de dotation doivent être fixés;
+- c les petits ruisseaux pour lesquels il n'est à l'évidence pas possible de garantir des débits de dotation suffisants.
 
-Elles tiennent compte:
+<sup>2</sup> Elle statue sur le classement d'un cours d'eau dans une autre catégorie. \*
 
-a*
-b
+<sup>3</sup> Elle met à la disposition des communes et des préfectures une carte et une liste des eaux de surface. Ces documents servent de base de décision pour l'octroi d'autorisations. \*
 
-…
-des restrictions imposées notamment pour les sections soumises à
-concession et les réserves naturelles;
-c * des conditions générales fixées par la Direction des travaux publics, des
-transports et de l'énergie.
-3
-Les autorisations peuvent être accordées pour une durée maximale de trois
-ans.
-Art. 10
-Procédure
-1
-Aucune procédure de mise à l'enquête publique n'est organisée.
-2
+###### Art. 8 Prélèvements d'eau admissibles
 
-Lorsqu'il faut s'attendre au dépôt simultané de nombreuses demandes de
-même nature, ayant notamment pour objet l'irrigation de surfaces agricoles, les
-communes organisent chaque année une procédure de déclaration pour les
-autorisations devant être accordées ou renouvelées.
-Art. 11
-Vignette
-1
-Lors de l'octroi de l'autorisation, les communes remettent au titulaire de
-l'autorisation une vignette que celui-ci apposera sur le dispositif de
-prélèvement.
+<sup>1</sup> Les communes peuvent disposer librement des quantités d'eau excédant les débits de dotation.
 
-752.467
+<sup>2</sup> Aucun prélèvement d'eau ne peut être autorisé en principe dans les eaux de surface visées à l'article 7, 1<sup>er</sup> alinéa, lettre c.
 
-4
+###### Art. 9 Contenu
 
-Art. 12
-Respect des conditions
-1
-Les communes veillent au respect des conditions de l'autorisation et prennent
-les mesures nécessaires en cas d'infraction.
-Art. 13
-Primauté des concessions
-1
-Les droits découlant de concessions d'utilisation de la force hydraulique ou de
-prélèvement d'eau d'usage et qui portent sur des eaux de surface ne peuvent
-être restreints. Les concessions priment dans tous les cas.
-Art. 14 *
-Voies de droit
-1
-Les décisions rendues en application de la présente ordonnance peuvent être
-attaquées conformément aux dispositions de la loi du 23 mai 1989 sur la
-procédure et la juridiction administratives (LPJA)1).
-Art. 15
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er avril 1991.
+<sup>1</sup> Les communes règlent les prélèvements d'eau, y compris les conditions découlant du droit de la pêche.
 
-Berne, le 20 mars 1991
+<sup>2</sup> Elles tiennent compte:
 
-1)
+- a \*…
+- b des restrictions imposées notamment pour les sections soumises à concession et les réserves naturelles;
+- c \* des conditions générales fixées par la Direction des travaux publics et des transports.
 
-RSB 155.21
+<sup>3</sup> Les autorisations peuvent être accordées pour une durée maximale de trois ans.
 
-Au nom du Conseil-exécutif,
-le président: Schmid
-le chancelier: Nuspliger
+###### Art. 10 Procédure
 
-5
+<sup>1</sup> Aucune procédure de mise à l'enquête publique n'est organisée.
 
-752.467
+<sup>2</sup> Lorsqu'il faut s'attendre au dépôt simultané de nombreuses demandes de même nature, ayant notamment pour objet l'irrigation de surfaces agricoles, les communes organisent chaque année une procédure de déclaration pour les autorisations devant être accordées ou renouvelées.
+
+###### Art. 11 Vignette
+
+<sup>1</sup> Lors de l'octroi de l'autorisation, les communes remettent au titulaire de l'autorisation une vignette que celui-ci apposera sur le dispositif de prélèvement.
+
+###### Art. 12 Respect des conditions
+
+<sup>1</sup> Les communes veillent au respect des conditions de l'autorisation et prennent les mesures nécessaires en cas d'infraction.
+
+###### Art. 13 Primauté des concessions
+
+<sup>1</sup> Les droits découlant de concessions d'utilisation de la force hydraulique ou de prélèvement d'eau d'usage et qui portent sur des eaux de surface ne peuvent être restreints. Les concessions priment dans tous les cas.
+
+###### Art. 14 \* Voies de droit
+
+<sup>1</sup> Les décisions rendues en application de la présente ordonnance peuvent être attaquées conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)[^3].
+
+###### Art. 15 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 1991.
+
+Berne, le 20 mars 1991 Au nom du Conseil-exécutif, le président: Schmid le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-20.03.1991
-24.03.1993
-24.03.1993
-24.03.1993
-24.03.1993
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-14.10.2009
 
-Entrée en
-vigueur
-01.04.1991
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Préambule
-Art. 5
-Art. 7
-Art. 9 al. 2, c
-Art. 5 al. 2
-Art. 5 al. 3
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 9 al. 2, c
-Art. 14
-Art. 9 al. 2, a
-
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-
-1991 d 71 | f 71
-1993 d 254 | f 268
-1993 d 254 | f 268
-1993 d 254 | f 268
-1993 d 254 | f 268
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-09-119
-
-752.467
-
-6
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 20.03.1991 | 01.04.1991 | Texte législatif | première version | 1991 d 71 \| f 71 |
+| 24.03.1993 | 01.01.1993 | Préambule | modifié | 1993 d 254 \| f 268 |
+| 24.03.1993 | 01.01.1993 | Art. 5 | modifié | 1993 d 254 \| f 268 |
+| 24.03.1993 | 01.01.1993 | Art. 7 | modifié | 1993 d 254 \| f 268 |
+| 24.03.1993 | 01.01.1993 | Art. 9 al. 2, c | modifié | 1993 d 254 \| f 268 |
+| 29.10.2008 | 01.01.2009 | Art. 5 al. 2 | modifié | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 5 al. 3 | modifié | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 7 al. 1 | modifié | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 7 al. 2 | modifié | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 7 al. 3 | modifié | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 9 al. 2, c | modifié | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 14 | modifié | 08-122 |
+| 14.10.2009 | 01.01.2010 | Art. 9 al. 2, a | abrogé | 09-119 |
+| 24.06.2020 | 01.08.2020 | Art. 5 al. 2 | modifié | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 5 al. 3 | modifié | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 7 al. 1 | modifié | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 7 al. 2 | modifié | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 7 al. 3 | modifié | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 9 al. 2, c | modifié | 20-065 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 20.03.1991 | 01.04.1991 | première version | 1991 d 71 \| f 71 |
+| Préambule | 24.03.1993 | 01.01.1993 | modifié | 1993 d 254 \| f 268 |
+| Art. 5 | 24.03.1993 | 01.01.1993 | modifié | 1993 d 254 \| f 268 |
+| Art. 5 al. 2 | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
+| Art. 5 al. 2 | 24.06.2020 | 01.08.2020 | modifié | 20-065 |
+| Art. 5 al. 3 | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
+| Art. 5 al. 3 | 24.06.2020 | 01.08.2020 | modifié | 20-065 |
+| Art. 7 | 24.03.1993 | 01.01.1993 | modifié | 1993 d 254 \| f 268 |
+| Art. 7 al. 1 | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
+| Art. 7 al. 1 | 24.06.2020 | 01.08.2020 | modifié | 20-065 |
+| Art. 7 al. 2 | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
+| Art. 7 al. 2 | 24.06.2020 | 01.08.2020 | modifié | 20-065 |
+| Art. 7 al. 3 | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
+| Art. 7 al. 3 | 24.06.2020 | 01.08.2020 | modifié | 20-065 |
+| Art. 9 al. 2, a | 14.10.2009 | 01.01.2010 | abrogé | 09-119 |
+| Art. 9 al. 2, c | 24.03.1993 | 01.01.1993 | modifié | 1993 d 254 \| f 268 |
+| Art. 9 al. 2, c | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
+| Art. 9 al. 2, c | 24.06.2020 | 01.08.2020 | modifié | 20-065 |
+| Art. 14 | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
 
-Texte législatif
-Préambule
-Art. 5
-Art. 5 al. 2
-Art. 5 al. 3
-Art. 7
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 9 al. 2, a
-Art. 9 al. 2, c
-Art. 9 al. 2, c
-Art. 14
-
-20.03.1991
-24.03.1993
-24.03.1993
-29.10.2008
-29.10.2008
-24.03.1993
-29.10.2008
-29.10.2008
-29.10.2008
-14.10.2009
-24.03.1993
-29.10.2008
-29.10.2008
-
-Entrée en
-vigueur
-01.04.1991
-01.01.1993
-01.01.1993
-01.01.2009
-01.01.2009
-01.01.1993
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.1993
-01.01.2009
-01.01.2009
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-
-1991 d 71 | f 71
-1993 d 254 | f 268
-1993 d 254 | f 268
-08-122
-08-122
-1993 d 254 | f 268
-08-122
-08-122
-08-122
-09-119
-1993 d 254 | f 268
-08-122
-08-122
+[^1]: RSB 752.41
+[^2]: RSB 752.41
+[^3]: RSB 155.21
