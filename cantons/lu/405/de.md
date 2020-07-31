@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3512/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405/versions/3609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Volksschulbildung
 
 (Volksschulbildungsverordnung, VBV)
 
-vom 16.12.2008 (Stand 01.01.2020)
+vom 16.12.2008 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -89,13 +89,15 @@ beschliesst:
 
 ###### § 3d \* Organisation der Niveaufächer in der Sekundarschule
 
-<sup>1</sup> Die Niveaufächer werden in Jahrgangsgruppen geführt.
+<sup>1</sup> Die Fächer Deutsch, Mathematik, Französisch und Englisch werden in Jahrgangsgruppen und in Niveaugruppen geführt (Niveaufächer). \*
 
-<sup>2</sup> Bei weniger als 6 Lernenden im Niveau A oder im Niveau B können die beiden Niveaus binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl in den Niveaugruppen reduziert werden. \*
+<sup>1<sup>bis</sup></sup> Das Fach Deutsch oder das Fach Mathematik kann binnendifferenziert (niveauübergreifend) gemeinsam unterrichtet werden. \*
 
-<sup>2<sup>bis</sup></sup> Die Niveaugruppen im Niveau C in den Fächern Englisch, Französisch und Mathematik werden immer separat geführt. Bei weniger als 6 Lernenden kann die Lektionenzahl um je eine pro Niveaufach reduziert werden. \*
+<sup>2</sup> Bei weniger als 6 Lernenden im Niveau A oder im Niveau B können die Niveaufächer binnendifferenziert gemeinsam unterrichtet oder die Lektionenzahl kann in den beiden Niveaugruppen um je eine Lektion pro Niveaufach reduziert werden. Im Fach Englisch ist die Reduktion der Lektionenzahl nicht möglich. \*
 
-<sup>3</sup> Deutsch kann auch bei mehr als 6 Lernenden binnendifferenziert unterrichtet werden.
+<sup>2<sup>bis</sup></sup> Im Niveau C werden die Niveaugruppen in den Fächern Englisch und Französisch immer separat geführt. Bei weniger als 6 Lernenden kann die Lektionenzahl um je eine Lektion pro Niveaufach reduziert werden. Im Fach Englisch ist die Reduktion der Lektionenzahl nicht möglich. \*
+
+<sup>3</sup> … \*
 
 ###### § 3e \* Mindestgrössen für die Modellwahl der Sekundarschule
 
@@ -507,8 +509,13 @@ G 2008 478
 | § 3c Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 3c Abs. 6 | 24.05.2016 | 01.08.2016 | aufgehoben | G 2016 83 |
 | § 3d | 24.05.2011 | 01.08.2011 | eingefügt | G 2011 162 |
+| § 3d Abs. 1 | 07.04.2020 | 01.08.2020 | geändert | G 2020-029 |
+| § 3d Abs. 1<sup>bis</sup> | 07.04.2020 | 01.08.2020 | eingefügt | G 2020-029 |
 | § 3d Abs. 2 | 05.03.2013 | 01.04.2013 | geändert | G 2013 59 |
+| § 3d Abs. 2 | 07.04.2020 | 01.08.2020 | geändert | G 2020-029 |
 | § 3d Abs. 2<sup>bis</sup> | 01.05.2018 | 01.08.2018 | eingefügt | G 2018-029 |
+| § 3d Abs. 2<sup>bis</sup> | 07.04.2020 | 01.08.2020 | geändert | G 2020-029 |
+| § 3d Abs. 3 | 07.04.2020 | 01.08.2020 | aufgehoben | G 2020-029 |
 | § 3e | 24.05.2011 | 01.08.2011 | eingefügt | G 2011 162 |
 | § 4 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
 | § 6 Abs. 1 | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
@@ -661,6 +668,11 @@ G 2008 478
 | 17.09.2019 | 01.01.2020 | § 28b | eingefügt | G 2019-041 |
 | 17.09.2019 | 01.01.2020 | § 29a | eingefügt | G 2019-041 |
 | 17.09.2019 | 01.01.2020 | § 29b | eingefügt | G 2019-041 |
+| 07.04.2020 | 01.08.2020 | § 3d Abs. 1 | geändert | G 2020-029 |
+| 07.04.2020 | 01.08.2020 | § 3d Abs. 1<sup>bis</sup> | eingefügt | G 2020-029 |
+| 07.04.2020 | 01.08.2020 | § 3d Abs. 2 | geändert | G 2020-029 |
+| 07.04.2020 | 01.08.2020 | § 3d Abs. 2<sup>bis</sup> | geändert | G 2020-029 |
+| 07.04.2020 | 01.08.2020 | § 3d Abs. 3 | aufgehoben | G 2020-029 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 400a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
