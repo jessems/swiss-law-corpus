@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2013-08-19"
-source: "https://zh.odat.ch/cc/413.211-082.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/413.211-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -163,11 +163,124 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>2</sup> Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann. Massgebend sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
 
-# 6. Finanzen[^7]
+# 6. Absenzen, Dispensationen und Jokertage[^7]
 
-###### § 20a[^7] Kostenbeitrag der Gemeinden
+###### § 21[^8] Geltungsbereich
 
-<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^8] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
+§§ 22–35 gelten nicht für die Kantonale Maturitätsschule für Erwachsene.
+
+###### § 22[^8] Absenzen – a. Grundsatz
+
+<sup>1</sup> Eine Abwesenheit gilt als Absenz, wenn eine Schülerin oder ein Schüler dem Unterricht ganz oder teilweise fernbleibt:
+
+- a. aus unvorhersehbaren Gründen,
+- b. bei einer nicht gewährten Dispensation,
+- c. bei einem abgelehnten Jokertag.
+
+<sup>2</sup> Als entschuldigt gilt eine Absenz, für welche die Schülerin oder der Schüler einen Entschuldigungsgrund nachweisen kann.
+
+###### § 23[^8] b. Entschuldigungsgründe
+
+<sup>1</sup> Als Entschuldigungsgründe gelten:
+
+- a. eine Krankheit oder ein Unfall,
+- b. aussergewöhnliche Ereignisse im persönlichen Umfeld,
+- c. besondere Ereignisse ausserhalb des Einflussbereichs der Schülerinnen und Schüler.
+
+<sup>2</sup> Die Schulleitung kann im Einzelfall weitere besondere Umstände als Entschuldigungsgründe anerkennen.
+
+###### § 24[^8] Dispensationen – a. Grundsatz
+
+<sup>1</sup> Möchte eine Schülerin oder ein Schüler dem Unterricht aus vorhersehbaren Gründen fernbleiben, ersucht sie oder er vorgängig um Dispensation.
+
+<sup>2</sup> Die Schulleitung oder die von ihr bezeichnete Stelle dispensiert Schülerinnen und Schüler bei Vorliegen eines Dispensationsgrunds für einen bestimmten Zeitraum vom Besuch des Unterrichts, eines Fachs oder Teilen davon. Sie berücksichtigt dabei die persönlichen, familiären und schulischen Verhältnisse.
+
+<sup>3</sup> Eine vollständige Dispensation von promotionsrelevanten Fächern ist nicht zulässig.
+
+###### § 25 b. Dispensationsgründe
+
+12 1 Als Dispensationsgründe gelten:
+
+- a. vorhersehbare Abwesenheiten im Zusammenhang mit einer Krankheit oder einem Unfall,
+- b. aussergewöhnliche Ereignisse im persönlichen Umfeld,
+- c. hohe Feiertage oder besondere Anlässe religiöser oder konfessioneller Art,
+- d. Vorbereitung und aktive Teilnahme an bedeutenden kulturellen und sportlichen Anlässen,
+- e. aussergewöhnlicher Förderbedarf von besonderen schulischen, künstlerischen oder sportlichen Begabungen,
+- f. Informationsveranstaltungen von Einrichtungen der Tertiärstufe, Schnupperlehren oder ähnliche Anlässe für die Berufsvorbereitung,
+- g. Militär-, ziviler Ersatz-, Zivilschutz- und Feuerwehrdienst.
+
+<sup>2</sup> Die Schulleitung kann im Einzelfall weitere besondere Umstände als Dispensationsgründe anerkennen.
+
+###### § 26[^7] Gesuch – a. Form
+
+<sup>1</sup> Schülerinnen und Schüler reichen das Gesuch um Entschuldigung einer Absenz oder um Dispensation schriftlich und unterzeichnet der Schulleitung oder der von ihr bezeichneten Stelle ein und legen die von der Schulleitung bezeichneten Unterlagen bei.
+
+<sup>2</sup> Sie geben im Gesuch den Entschuldigungs- oder Dispensationsgrund an.
+
+<sup>3</sup> Bis zur Volljährigkeit ist das Gesuch durch die Inhaberin oder den Inhaber der elterlichen Sorge oder andere Erziehungsberechtigte zu unterzeichnen.
+
+###### § 27[^7] b. ärztliches Zeugnis
+
+<sup>1</sup> Bleiben Schülerinnen und Schüler dem Unterricht wegen Krankheit oder Unfall fern, reichen sie mit dem Gesuch ein ärztliches Zeugnis ein bei
+
+- a. einer Abwesenheit von mehr als vier Tagen,
+- b. kurzen, sich wiederholenden Abwesenheiten,
+- c. einer Abwesenheit an einer Abschlussprüfung.
+
+<sup>2</sup> Die Schulleitung kann eine Untersuchung bei einer von ihr bezeichneten Vertrauensärztin oder einem von ihr bezeichneten Vertrauensarzt anordnen, wenn begründete Zweifel an der Richtigkeit des ärztlichen Zeugnisses bestehen.
+
+###### § 28[^7] c. Frist
+
+Schülerinnen und Schüler reichen das Gesuch ein bei
+
+- a. Absenzen, sobald es die Umstände erlauben,
+- b. Dispensationen mindestens 14 Tage im Voraus.
+
+###### § 29[^7] d. Entscheid
+
+Die Schulleitung oder die von ihr bezeichnete Stelle entscheidet über das Gesuch schriftlich.
+
+###### § 30[^7] Jokertage – a. Grundsatz
+
+<sup>1</sup> Schülerinnen und Schüler können dem Unterricht während zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgründen fernbleiben (Jokertage).
+
+<sup>2</sup> Jeder bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem Tag der Unterricht nur während eines Halbtages stattfindet.
+
+<sup>3</sup> Nicht bezogene Jokertage verfallen am Ende jedes Schuljahres.
+
+###### § 31[^7] b. Mitteilung
+
+<sup>1</sup> Schülerinnen und Schüler teilen der Schulleitung oder der von ihr bezeichneten Stelle den Bezug eines Jokertages mindestens 14 Tage im Voraus schriftlich mit.
+
+<sup>2</sup> Bis zur Volljährigkeit ist die Mitteilung durch die Inhaberin oder den Inhaber der elterlichen Sorge oder andere Erziehungsberechtigte zu unterzeichnen.
+
+###### § 32[^7] c. Sperrtage
+
+<sup>1</sup> Die Schulleitung kann bestimmen, dass bei besonderen Veranstaltungen wie Sporttagen oder Projektwochen keine Jokertage bezogen werden können.
+
+<sup>2</sup> Schülerinnen und Schüler dürfen an Schultagen, an denen sie Abschlussprüfungen ablegen oder ihre Abschlussarbeit präsentieren, keine Jokertage beziehen.
+
+<sup>3</sup> Die Schulleitung teilt die Sperrtage zu Beginn jedes Semesters mit.
+
+###### § 33[^7] d. Ablehnung
+
+Die Schulleitung oder die von ihr bezeichnete Stelle teilt der Schülerin oder dem Schüler eine Ablehnung schriftlich mit.
+
+###### § 34[^7] Vermerk im Zeugnis
+
+Das Zeugnis enthält keine Angaben zu Absenzen, Dispensationen und Jokertagen. Davon ausgenommen ist der Vermerk, dass eine Schülerin oder ein Schüler von einem Fach vollständig dispensiert worden ist.
+
+###### § 35[^7] Nachholen von Unterrichtsstoff und Leistungsbeurteilungen
+
+<sup>1</sup> Schülerinnen und Schüler, die den Unterricht wegen einer Absenz, einer Dispensation oder eines Jokertages verpassen, holen den versäumten Unterrichtsstoff selbstständig nach.
+
+<sup>2</sup> Sie holen Leistungsbeurteilungen vor oder nach. Die zuständige Lehrperson kann Ausnahmen gewähren.
+
+# 7.[^9] Finanzen
+
+###### § 36[^10][^9] Kostenbeitrag der Gemeinden
+
+<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^11] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
 
 <sup>2</sup> Bei der Berechnung der Freigrenze von 5 Prozent werden nur Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen berücksichtigt.
 
@@ -177,25 +290,25 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>5</sup> Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
 
-###### § 20b[^9] Entschädigung
+###### § 37[^12][^9] Entschädigung
 
 Die Bildungsdirektion regelt die Entschädigung für die Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
 
-# 7. Übergangs- und Schlussbestimmungen
+# 8.[^9] Übergangs- und Schlussbestimmungen
 
-###### § 21 Professortitel
+###### § 38[^9] Professortitel
 
-Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^10] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
+Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^13] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
 
-###### § 22 Zugehörigkeit zum Gesamtkonvent
+###### § 39[^9] Zugehörigkeit zum Gesamtkonvent
 
 Bis zur Überführung der Anstellungsverhältnisse der Lehrpersonen gemäss § 15 der Mittel- und Berufsschullehrerverordnung[^5] gelten für die Teilnahme der Lehrpersonen die bisherigen Konventsordnungen der Schulen.
 
-###### § 23 Amtszeitbeschränkung
+###### § 40[^9] Amtszeitbeschränkung
 
 Die für die Anwendung der Amtszeitbeschränkung massgebliche Amtszeit beginnt mit dem Frühlingssemester 2000.
 
-###### § 24 Inkrafttreten
+###### § 41[^9] Inkrafttreten
 
 Diese Verordnung tritt auf Beginn des Frühlingssemesters 2000 in Kraft.
 
@@ -205,8 +318,11 @@ Diese Verordnung tritt auf Beginn des Frühlingssemesters 2000 in Kraft.
 [^4]: Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
 [^5]: LS 413.111.
 [^6]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^7]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
-[^8]: LS 413.21.
-[^9]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
-[^10]: Aufgehoben.
-[^11]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^7]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^8]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^9]: Nummerierung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^10]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^11]: LS 413.21.
+[^12]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
+[^13]: Aufgehoben.
+[^14]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
