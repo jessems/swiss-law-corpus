@@ -5,2735 +5,1216 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/520"
 title: "Ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim)"
 short: "ODim"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20190601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20190601-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20200801/fr/xml/fedlex-data-admin-ch-eli-cc-2001-520-20200801-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les dispositifs médicaux
-
 812.213
+
+Ordonnance<br>sur les dispositifs médicaux
 
 (ODim)
-du 17 octobre 2001 (Etat le 1er juin 2019)
+
+du 17 octobre 2001 (Etat le 1<sup>er</sup> août 2020)
 
 Le Conseil fédéral suisse,
-vu les art. 2, al. 2, 4, al. 2, 45, al. 3, 46, al. 2, 47, al. 2, 48, 49, al. 2, 50, al. 1, 51 et 82
-de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)1,
-vu l’art. 21, ch. 2, de la loi du 24 juin 1902 sur les installations électriques2,
-vu l’art. 9, al. 1, let. b, de la loi fédérale du 9 juin 1977 sur la métrologie3,
-vu l’art. 4, al. 1, de la loi fédérale du 12 juin 2009 sur la sécurité des produits4,
-vu l’art. 37 de la loi du 22 mars 1991 sur la radioprotection5,
-en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques
-au commerce6,7
+
+vu les art. 2, al. 2, 4, al. 2, 45, al. 3, 46, al. 2, 47, al. 2, 48, 49, al. 2, 50, al. 1, 51 et 82 de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^1],<br>vu l’art. 21, ch. 2, de la loi du 24 juin 1902 sur les installations électriques[^2],<br>vu l’art. 9, al. 1, let. b, de la loi fédérale du 9 juin 1977 sur la métrologie[^3],<br>vu l’art. 4, al. 1, de la loi fédérale du 12 juin 2009 sur la sécurité des produits[^4],<br>vu l’art. 37 de la loi du 22 mars 1991 sur la radioprotection[^5],<br>en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^6],[^7]
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Dispositifs médicaux
 
-Art. 1
+<sup>1</sup>
 
-Dispositifs médicaux
+Par dispositifs médicaux, on entend tous les instruments, appareils, équipements, logiciels, substances, accessoires et autres ustensiles médico-techniques, utilisés seuls ou en association, y compris les logiciels destinés à être utilisés spécifiquement à des fins diagnostique ou thérapeutique, et nécessaires au bon fonctionnement de ceux-ci:
 
-1 Par dispositifs médicaux, on entend tous les instruments, appareils, équipements,
+- a. destinés à être appliqués à l’être humain;
+- b. dont l’action principale voulue dans ou sur le corps humain n’est pas obtenue par des moyens pharmacologiques, immunologiques ou métaboliques, mais dont l’action peut être soutenue par ces moyens; et
+- c.
+  qui servent:
+  - 1. à reconnaître, prévenir, surveiller, traiter ou atténuer des maladies,
+  - 2. à reconnaître, surveiller, traiter ou atténuer des lésions ou des handicaps ou à compenser des handicaps,
+  - 3. à analyser ou à modifier la structure anatomique, à remplacer des parties de la structure anatomique ou à analyser, modifier ou remplacer un processus physiologique,
+  - 4. à réglementer la conception ou à poser des diagnostics liés à la conception.[^8]
 
-logiciels, substances, accessoires et autres ustensiles médico-techniques, utilisés
-seuls ou en association, y compris les logiciels destinés à être utilisés spécifiquement
-à des fins diagnostique ou thérapeutique, et nécessaires au bon fonctionnement de
-ceux-ci:
-a.
+<sup>2</sup>
 
-destinés à être appliqués à l’être humain;
+Les dispositifs médicaux sont subdivisés en:
 
-b.
+- a. dispositifs médicaux classiques;
+- b. dispositifs médicaux de diagnostic in vitro;
+- c. dispositifs médicaux implantables actifs.
 
-dont l’action principale voulue dans ou sur le corps humain n’est pas obtenue par des moyens pharmacologiques, immunologiques ou métaboliques,
-mais dont l’action peut être soutenue par ces moyens; et
+<sup>3</sup>
 
-c.
+Par dispositifs médicaux de diagnostic in vitro, on entend tous les réactifs, produits réactifs, matériaux d’étalonnage, matériaux de contrôle, trousses, instruments, appareils, équipements ou systèmes destinés à être utilisés in vitro dans l’examen d’échantillons provenant du corps humain, y compris les dons de sang et de tissus, et servant uniquement ou principalement dans le but de fournir une information:
 
-qui servent:
-1. à reconnaître, prévenir, surveiller, traiter ou atténuer des maladies,
+- a. concernant les états physiologiques ou pathologiques;
+- b. concernant les anomalies congénitales;
+- c. permettant de déterminer la sécurité et la compatibilité avec des receveurs potentiels;
+- d. permettant le contrôle des mesures thérapeutiques.
 
-RO 2001 3487
-1
-RS 812.21
-2
-RS 734.0
-3
-[RO 1977 2394, 1993 3149, 2006 2197 annexe ch. 134, 2010 5003 annexe ch. 6.
-RO 2012 6235 art. 25]. Voir actuellement: LF du 17 juin 2011 (RS 941.20).
-4
-RS 930.11
-5
-RS 814.50
-6
-RS 946.51
-7
-Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
-dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
-(RO 2010 2749).
+<sup>4</sup>
 
-1
+Par dispositifs médicaux implantables actifs, on entend tous les dispositifs médicaux:
 
-812.213
-2.
-3.
-4.
+- a. dont le fonctionnement dépend d’une source d’énergie électrique ou de toute autre source d’énergie non générée directement par le corps humain ou la pesanteur;
+- b. qui sont conçus pour être implantés, en tout ou partie, par une intervention chirurgicale ou médicale dans le corps humain ou par une intervention médicale dans un orifice naturel; et
+- c. qui sont destinés à demeurer en place après l’intervention.
 
-Substances thérapeutiques
+<sup>5</sup> Par dispositifs médicaux classiques, on entend tous les dispositifs médicaux qui ne sont ni des dispositifs médicaux implantables actifs, ni des dispositifs médicaux de diagnostic in vitro.
 
-à reconnaître, surveiller, traiter ou atténuer des lésions ou des handicaps
-ou à compenser des handicaps,
-à analyser ou à modifier la structure anatomique, à remplacer des parties de la structure anatomique ou à analyser, modifier ou remplacer un
-processus physiologique,
-à réglementer la conception ou à poser des diagnostics liés à la conception.8
+###### Art. 1a[^9] Dispositifs sur mesure
 
-2 Les dispositifs médicaux sont subdivisés en:
+<sup>1</sup> Les dispositifs sur mesure sont des dispositifs médicaux qui sont fabriqués à l’intention d’un patient donné.
 
-a.
+<sup>2</sup> Ils doivent être conçus suivant la prescription écrite et sous la responsabilité d’une personne dûment qualifiée.
 
-dispositifs médicaux classiques;
+<sup>3</sup> La procédure d’évaluation de la conformité s’effectue selon l’annexe 3.
 
-b.
+<sup>4</sup> Les dispositifs médicaux fabriqués en série qui doivent être adaptés pour satisfaire aux exigences spécifiques de la personne dûment qualifiée qui les utilise ne sont pas considérés comme des dispositifs sur mesure.
 
-dispositifs médicaux de diagnostic in vitro;
+###### Art. 2 Exceptions
 
-c.
+<sup>1</sup> Les dispositifs médicaux classiques et les dispositifs médicaux implantables actifs obtenus à partir de tissus humains dévitalisés ou contenant de tels tissus sont uniquement soumis aux art. 6, al. 3, 26 et 27 ainsi qu’à la section 5.
 
-dispositifs médicaux implantables actifs.
+<sup>2</sup>
 
-3 Par dispositifs médicaux de diagnostic in vitro, on entend tous les réactifs, produits
+En ce qui concerne les dispositifs médicaux classiques et les dispositifs médicaux implantables actifs, la présente ordonnance ne s’applique pas:
 
-réactifs, matériaux d’étalonnage, matériaux de contrôle, trousses, instruments, appareils, équipements ou systèmes destinés à être utilisés in vitro dans l’examen
-d’échantillons provenant du corps humain, y compris les dons de sang et de tissus, et
-servant uniquement ou principalement dans le but de fournir une information:
-a.
+- a.[^10] au sang humain, aux produits à base de sang humain, au plasma humain ou aux cellules sanguines d’origine humaine, ni aux dispositifs qui, au moment de leur mise sur le marché, contiennent du sang, des produits sanguins, du plasma sanguin ou des cellules sanguines d’origine humaine, à moins qu’il ne s’agisse de substances qui, utilisées séparément, sont considérées comme des composants de médicaments ou comme des médicaments dérivés du sang ou du plasma humains au sens de l’art. 1 de la directive 2001/83/CE du Parlement européen et du Conseil, du 6 novembre 2001[^11], instituant un code communautaire relatif aux médicaments à usage humain et qui peuvent produire un effet sur le corps humain s’ajoutant à celui du dispositif;
+- b.[^12] aux organes, tissus ou cellules viables d’origine humaine, ni aux transplants standardisés;
+- c. aux organes, tissus ou cellules d’origine animale, sauf s’il s’agit de dispositifs médicaux fabriqués à partir de tissus dévitalisés d’origine animale ou à partir de produits dévitalisés provenant de tissus d’origine animale.
 
-concernant les états physiologiques ou pathologiques;
+###### Art. 3 Définitions
 
-b.
+<sup>1</sup>
 
-concernant les anomalies congénitales;
+Au sens de la présente ordonnance, on entend par:
 
-c.
+- a. *accessoire:* tout composant qui, bien que n’étant pas un dispositif médical en soi, doit, selon l’emploi auquel le destine son fabricant, être utilisé avec un dispositif médical selon les instructions du fabricant dudit dispositif;
+- b.[^13] *...*
+- b<sup>bis</sup>.[^14] *dispositif médical fabriqué dans l’établissement:* un dispositif médical dont l’utilisation n’est prévue que dans l’établissement qui l’a fabriqué ou dans un établissement partenaire intégré au système d’assurance de la qualité de l’établissement fabricant;
+- b<sup>ter</sup>.[^15] *système et unité de traitement:* assemblage de plusieurs dispositifs médicaux classiques pour lesquels le fournisseur dispose des déclarations de conformité correspondantes et destiné à l’emploi prévu par le responsable de la première mise sur le marché;
+- c. *évaluation des performances:* toute investigation visant à établir la preuve qu’un dispositif médical de diagnostic in vitro satisfait aux performances exigées dans des conditions normales d’utilisation;
+- d. *incident grave:* tout événement lié au dysfonctionnement d’un dispositif médical ou à la modification de ses caractéristiques essentielles, à l’inadéquation de son étiquetage ou de son mode d’emploi, qui a entraîné ou aurait pu entraîner le décès ou porter gravement atteinte à la santé de patients, d’utilisateurs ou de tiers;
+- e.[^16] *État contractant**:* État qui a conclu avec la Suisse une convention de droit international portant sur la reconnaissance mutuelle des évaluations et procédures de conformité relatives aux dispositifs médicaux;
+- f.[^17] *État tiers:*État qui n’a pas conclu avec la Suisse une convention de droit international portant sur la reconnaissance mutuelle des évaluations et procédures de conformité relatives aux dispositifs médicaux.
 
-permettant de déterminer la sécurité et la compatibilité avec des receveurs
-potentiels;
+<sup>2</sup> Une première mise sur le marché a lieu lorsqu’un nouveau produit ou un produit qui a subi un retraitement ou une modification de telle sorte qu’il ne sert plus au but prévu ou ne fournit plus la performance prévue et qu’il est remis ou transféré la première fois en Suisse à titre onéreux ou non. Est également considérée comme une première mise sur le marché l’utilisation par des professionnels d’un dispositif médical importé directement d’un État tiers ou d’un dispositif médical fabriqué dans l’établissement.[^18]
 
-d.
+# Section 2 Conditions relatives à la mise sur le marché
 
-permettant le contrôle des mesures thérapeutiques.
+###### Art. 4 Exigences auxquelles doivent satisfaire les dispositifs médicaux
 
-4 Par dispositifs médicaux implantables actifs, on entend tous les dispositifs médi-
+<sup>1</sup>
 
-caux:
-a.
+Les exigences essentielles au sens de l’art. 45, al. 2, LPTh concernent:
 
-dont le fonctionnement dépend d’une source d’énergie électrique ou de toute
-autre source d’énergie non générée directement par le corps humain ou la
-pesanteur;
+- a. les dispositifs médicaux classiques visés à l’annexe I de la directive 93/42/CEE du Conseil, du 14 juin 1993[^19], relative aux dispositifs médicaux (directive 93/42/CEE);
+- b.[^20] les dispositifs médicaux de diagnostic in vitro visés à l’annexe I de la directive 98/79/CE du Parlement européen et du Conseil, du 27 octobre 1998, relative aux dispositifs médicaux de diagnostic in vitro (directive 98/79/CE)[^21];
+- c. les dispositifs médicaux implantables actifs visés à l’annexe 1 de la directive 90/385/CEE du Conseil, du 20 juin 1990, concernant le rapprochement des législations des États membres relatives aux dispositifs médicaux implantables actifs (directive 90/385/CEE)[^22].[^23]
 
-b.
+<sup>1bis</sup> Les dispositifs médicaux classiques et implantables actifs qui constituent également des machines au sens de la directive 2006/42/CE du Parlement européen et du Conseil, du 17 mai 2006, relative aux machines[^24] et modifiant la directive 95/16/CE (refonte) doivent satisfaire aux exigences essentielles de santé et de sécurité figurant à l’annexe I de cette directive, si ces dernières sont plus spécifiques que les exigences essentielles fixées à l’al. 1.[^25]
 
-qui sont conçus pour être implantés, en tout ou partie, par une intervention
-chirurgicale ou médicale dans le corps humain ou par une intervention médicale dans un orifice naturel; et
+<sup>1ter</sup> Les dispositifs médicaux classiques qui, outre leur emploi de dispositif médical, sont destinés à une utilisation conforme aux prescriptions sur les équipements de protection individuelle au sens de la directive 89/686/CEE du Conseil, du 21 décembre 1989, concernant le rapprochement des législations des États membres relatives aux équipements de protection individuelle[^26], doivent également satisfaire aux exigences essentielles de santé et de sécurité correspondantes figurant dans cette directive.[^27]
 
-c.
+<sup>2</sup> Les exigences essentielles concrétisées par des normes techniques[^28], des spécifications techniques communes[^29] ou des prescriptions de la pharmacopée[^30] sont présumées respectées si le dispositif médical est conforme auxdites normes, spécifications ou prescriptions.
 
-qui sont destinés à demeurer en place après l’intervention.
+<sup>3</sup> L’Institut suisse des produits thérapeutiques (institut) fixe les normes techniques et spécifications techniques communes propres à concrétiser les exigences essentielles auxquelles doivent satisfaire les dispositifs médicaux; il en publie les titres dans la Feuille fédérale, avec mention des organismes auprès desquels les textes peuvent être obtenus.
 
-5 Par dispositifs médicaux classiques, on entend tous les dispositifs médicaux qui ne
+<sup>4</sup> Sont réservées, en ce qui concerne la mise sur le marché de dispositifs médicaux qui sont des substances ou qui contiennent des organismes, les dispositions de la loi du 7 octobre 1983 sur la protection de l’environnement[^31] et de la loi du 21 mars 2003 sur le génie génétique[^32].[^33]
 
-sont ni des dispositifs médicaux implantables actifs, ni des dispositifs médicaux de
-diagnostic in vitro.
+<sup>5</sup> La classification, l’emballage et l’étiquetage des dispositifs médicaux de diagnostic in vitro et des dispositifs médicaux classiques non invasifs ou n’entrant pas directement en contact physique avec le corps sont régis par les dispositions du règlement (CE) n<sup>o</sup> 1272/2008[^34].[^35]
 
-8
+###### Art. 5[^36] Classification
 
-2
+<sup>1</sup> Le responsable de la première mise sur le marché attribue les dispositifs médicaux classiques aux classes I, II*a*, II*b*et III en fonction des risques qu’ils peuvent présenter, compte tenu de l’emploi auquel ils sont destinés. Cette classification doit être conforme aux dispositions de l’annexe IX de la directive 93/42/CEE[^37].[^38] [^39]
 
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
+<sup>2</sup> Toute classification déjà effectuée au sens de l’al. 1 peut être reprise pour les dispositifs médicaux importés d’un État contractant.
 
-Dispositifs médicaux. O
+###### Art. 6 Obligation de déclarer[^40] la mise sur le marché de dispositifs médicaux
 
-Art. 1a9
+<sup>1</sup>
 
-812.213
+Quiconque, ayant son siège en Suisse, met sur le marché pour la première fois, en Suisse ou dans un État contractant, un dispositif médical au sens des let. a à c doit déclarer à l’institut son nom, son adresse ainsi qu’une description des dispositifs concernés, et ce au plus tard au moment de la mise sur le marché:
 
-Dispositifs sur mesure
+- a. dispositifs médicaux classiques de la classe I;
+- b. dispositifs sur mesure fabriqués à partir de dispositifs médicaux classiques ou implantables actifs;
+- c. systèmes et unités de traitement.[^41]
 
-1 Les
+<sup>2</sup>
 
-dispositifs sur mesure sont des dispositifs médicaux qui sont fabriqués à
-l’intention d’un patient donné.
+Quiconque, ayant son siège en Suisse, met sur le marché pour la première fois, en Suisse ou dans un État contractant, un dispositif médical de diagnostic in vitro doit déclarer à l’institut, au plus tard au moment de la mise sur le marché:
 
-2 Ils doivent être conçus suivant la prescription écrite et sous la responsabilité d’une
+- a. son nom et son adresse;
+- b. le dispositif destiné à être mis sur le marché, y compris les indications générales relatives à sa technologie et à son utilisation;
+- c.
+  pour les dispositifs visés à l’annexe II de la directive 98/79/CE[^42] et pour les dispositifs d’autodiagnostic:[^43]
+  - 1. la désignation du dispositif,
+  - 2. toutes les données permettant l’identification du dispositif,
+  - 3. ses caractéristiques de performance selon l’annexe I, section A, ch. 3, de la directive 98/79/CE,
+  - 4. les résultats de l’évaluation de ses performances,
+  - 5. les certificats de conformité.
 
-personne dûment qualifiée.
-3 La procédure d’évaluation de la conformité s’effectue selon l’annexe 3.
-4 Les dispositifs médicaux fabriqués en série qui doivent être adaptés pour satisfaire
+<sup>2bis</sup>
 
-aux exigences spécifiques de la personne dûment qualifiée qui les utilise ne sont pas
-considérés comme des dispositifs sur mesure.
-Art. 2
+Il est uniquement nécessaire de déclarer les dispositifs médicaux de diagnostic in vitro fabriqués dans l’établissement lorsqu’il s’agit de dispositifs médicaux visés à l’annexe II de la directive 98/79/CE. S’il s’agit de produits au sens de la liste A de cette annexe, l’établissement est tenu de joindre aux documents visés à l’al. 2, let. c, une attestation de son accréditation, de son autorisation ou de sa reconnaissance:
 
-Exceptions
+- a. si l’établissement fabricant a été désigné comme laboratoire national de référence ou est un laboratoire disposant de qualifications équivalentes; et
+- b. si aucune spécification technique commune n’existe pour le dispositif médical concerné.[^44]
 
-1 Les dispositifs médicaux classiques et les dispositifs médicaux implantables actifs
+<sup>3</sup>
 
-obtenus à partir de tissus humains dévitalisés ou contenant de tels tissus sont uniquement soumis aux art. 6, al. 3, 26 et 27 ainsi qu’à la section 5.
-2 En ce qui concerne les dispositifs médicaux classiques et les dispositifs médicaux
+Quiconque met sur le marché en Suisse un dispositif médical au sens de l’art. 2, al. 1, doit déclarer à l’institut, au plus tard au moment de la mise sur le marché:
 
-implantables actifs, la présente ordonnance ne s’applique pas:
-a.10 au sang humain, aux produits à base de sang humain, au plasma humain ou
-aux cellules sanguines d’origine humaine, ni aux dispositifs qui, au moment
-de leur mise sur le marché, contiennent du sang, des produits sanguins, du
-plasma sanguin ou des cellules sanguines d’origine humaine, à moins qu’il
-ne s’agisse de substances qui, utilisées séparément, sont considérées comme
-des composants de médicaments ou comme des médicaments dérivés du
-sang ou du plasma humains au sens de l’art. 1 de la directive 2001/83/CE du
-Parlement européen et du Conseil, du 6 novembre 200111, instituant un code
-communautaire relatif aux médicaments à usage humain et qui peuvent produire un effet sur le corps humain s’ajoutant à celui du dispositif;
-b.12 aux organes, tissus ou cellules viables d’origine humaine, ni aux transplants
-standardisés;
-c.
+- a. son nom et son adresse;
+- b. le dispositif destiné à être mis sur le marché, y compris les indications générales relatives à sa technologie et à son utilisation.
 
-9
-10
-11
+<sup>4</sup> Les modifications apportées aux données visées aux al. 1 à 3 doivent être annoncées en bloc à l’institut, une fois par an.
 
-12
+###### Art. 7 Information sur le produit
 
-aux organes, tissus ou cellules d’origine animale, sauf s’il s’agit de dispositifs médicaux fabriqués à partir de tissus dévitalisés d’origine animale ou à
-partir de produits dévitalisés provenant de tissus d’origine animale.
+<sup>1</sup>
 
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-JO L 311 du 28.11.2001, p. 67; modifiée en dernier lieu par la directive 2009/53/CE,
-JO L 168 du 30.6.2009, p. 33. Les textes des directives ou règlements mentionnés dans la
-présente O peuvent être obtenus contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch; ils peuvent être consultés
-à l’adresse http://eur-lex.europa.eu/.
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
+L’information sur le produit est régie pour les:
 
-3
+- a. dispositifs médicaux classiques par le ch. 13 de l’annexe I de la directive 93/42/CEE[^45];
+- b. dispositifs médicaux implantables actifs par les ch. 14 et 15 de l’annexe 1 de la directive 90/385/CEE[^46];
+- c.[^47] dispositifs médicaux de diagnostic in vitro par le ch. 8 de l’annexe I de la directive 98/79/CE[^48].[^49]
 
-812.213
-Art. 3
+<sup>2</sup> L’information sur le produit doit être rédigée dans les trois langues officielles. L’usage de symboles, concrétisés par des normes harmonisées, en lieu et place de textes écrits est admis.
 
-Substances thérapeutiques
+<sup>3</sup>
 
-Définitions
+L’information sur le produit peut être rédigée en moins de trois langues officielles, voire uniquement en anglais, pour autant:[^50]
 
-1 Au sens de la présente ordonnance, on entend par:
+- a.[^51] que le dispositif médical soit destiné à être remis exclusivement à des professionnels ou qu’il s’agisse d’un dispositif sur mesure ou d’un dispositif médical fabriqué dans l’établissement;
+- b. que l’utilisateur possède les compétences techniques et linguistiques nécessaires et qu’il soit d’accord avec la ou les langues de rédaction choisies;
+- c. que la protection des patients, des utilisateurs et des tiers soit néanmoins assurée; et
+- d. que cela ne nuise pas à l’utilisation efficace et performante du dispositif.
 
-a.
+<sup>4</sup> Sur demande, les utilisateurs doivent pouvoir recevoir des informations supplémentaires dans l’une des langues officielles.
 
-accessoire: tout composant qui, bien que n’étant pas un dispositif médical en
-soi, doit, selon l’emploi auquel le destine son fabricant, être utilisé avec un
-dispositif médical selon les instructions du fabricant dudit dispositif;
+<sup>5</sup> Lorsqu’un produit n’est pas ou pas encore destiné à être mis sur le marché à titre de dispositif médical, mais qu’il peut être confondu avec un tel dispositif, les textes de présentation doivent indiquer clairement et lisiblement que ce produit n’est pas un dispositif médical et qu’il ne se prête pas à des fins médicales.
 
-b.13 …
-bbis.14 dispositif médical fabriqué dans l’établissement: un dispositif médical dont
-l’utilisation n’est prévue que dans l’établissement qui l’a fabriqué ou dans un
-établissement partenaire intégré au système d’assurance de la qualité de
-l’établissement fabricant;
-bter.15 système et unité de traitement: assemblage de plusieurs dispositifs médicaux classiques pour lesquels le fournisseur dispose des déclarations de conformité correspondantes et destiné à l’emploi prévu par le responsable de la
-première mise sur le marché;
-c.
+###### Art. 8[^52] Marque de conformité et numéro d’identification
 
-évaluation des performances: toute investigation visant à établir la preuve
-qu’un dispositif médical de diagnostic in vitro satisfait aux performances
-exigées dans des conditions normales d’utilisation;
+<sup>1</sup> Les dispositifs médicaux mis sur le marché en Suisse doivent porter une marque de conformité, conformément à l’annexe 1. Une marque de conformité étrangère figurant à l’annexe 2 est également admise.
 
-d.
+<sup>2</sup>
 
-incident grave: tout événement lié au dysfonctionnement d’un dispositif médical ou à la modification de ses caractéristiques essentielles, à l’inadéquation de son étiquetage ou de son mode d’emploi, qui a entraîné ou aurait
-pu entraîner le décès ou porter gravement atteinte à la santé de patients,
-d’utilisateurs ou de tiers;
+Aucune marque de conformité n’est nécessaire pour:
 
-e.16 Etat contractant: Etat qui a conclu avec la Suisse une convention de droit
-international portant sur la reconnaissance mutuelle des évaluations et procédures de conformité relatives aux dispositifs médicaux;
-f.17 Etat tiers: Etat qui n’a pas conclu avec la Suisse une convention de droit international portant sur la reconnaissance mutuelle des évaluations et procédures de conformité relatives aux dispositifs médicaux.
-2 Une première mise sur le marché a lieu lorsqu’un nouveau produit ou un produit
+- a. les dispositifs sur mesure;
+- b. les produits destinés exclusivement à des démonstrations ou à des expositions;
+- c. les systèmes et unités de traitement;
+- d. les produits destinés à des essais cliniques;
+- e. les produits destinés à l’évaluation des performances.
 
-qui a subi un retraitement ou une modification de telle sorte qu’il ne sert plus au but
-prévu ou ne fournit plus la performance prévue et qu’il est remis ou transféré la
-première fois en Suisse à titre onéreux ou non. Est également considérée comme une
-première mise sur le marché l’utilisation par des professionnels d’un dispositif
+<sup>3</sup>
 
-13
-14
-15
-16
-17
+Pour les dispositifs médicaux de diagnostic in vitro fabriqués dans l’établissement, une marque de conformité est uniquement nécessaire s’il s’agit de dispositifs médicaux selon l’annexe II de la directive 98/79/CE[^53]. Aucune marque de conformité n’est par contre nécessaire pour un produit figurant sur la liste A de cette annexe:[^54]
 
-4
+- a. lorsque l’établissement fabricant a été désigné comme laboratoire national de référence ou est un laboratoire disposant de qualifications équivalentes; et
+- b. lorsqu’il n’existe aucune spécification technique commune.
 
-Abrogée par le ch. I de l’O du 24 mars 2010, avec effet au 1er avr. 2010 (RO 2010 1215).
-Introduite par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Introduite par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Introduite par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-Introduite par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
+<sup>4</sup> En sus de la marque de conformité, les dispositifs médicaux dont la conformité doit être évaluée par un organe d’évaluation de la conformité selon l’annexe 3 doivent porter le numéro d’identification dudit organe. Dans le cas des marques de conformité étrangères, l’institut peut accepter, à la place des numéros d’identification, d’autres indications concernant l’organe d’évaluation de la conformité.
 
-Dispositifs médicaux. O
+<sup>5</sup> La marque de conformité et, s’il y a lieu, le numéro d’identification doivent figurer sur le dispositif médical même ou, lorsque cela n’est pas possible ni approprié, sur l’emballage ainsi que sur le mode d’emploi et, si possible, sur l’emballage commercial. L’inscription doit être bien visible, facilement lisible et indélébile.
 
-812.213
+<sup>6</sup> L’institut peut publier les numéros d’identification ou les indications substitutives au sens de l’al. 4.
 
-médical importé directement d’un Etat tiers ou d’un dispositif médical fabriqué dans
-l’établissement.18
+# Section 3 Évaluation de la conformité
 
-Section 2
+###### Art. 9 Principe
 
-Conditions relatives à la mise sur le marché
+<sup>1</sup> Quiconque met un dispositif médical sur le marché en Suisse doit pouvoir, sur demande, produire la déclaration de conformité aux autorités chargées du contrôle dans le cadre de la surveillance du marché.
 
-Art. 4
+<sup>2</sup> Quiconque, ayant son siège en Suisse, met sur le marché pour la première fois, en Suisse ou dans un État contractant, un dispositif médical doit pouvoir prouver que son produit est conforme aux exigences essentielles et qu’il présente bien l’efficacité et les performances revendiquées.
 
-Exigences auxquelles doivent satisfaire les dispositifs médicaux
+<sup>3</sup> Le Département fédéral de l’intérieur (département) peut, en accord avec le Département fédéral de la défense, de la protection de la population et des sports, accorder des dérogations pour les dispositifs médicaux destinés exclusivement à être mis en circulation au sein de l’armée ou dans le cadre des tâches particulières de cette dernière.
 
-1 Les exigences essentielles au sens de l’art. 45, al. 2, LPTh concernent:
+<sup>4</sup>
 
-a.
+Lorsque l’utilisation d’un dispositif médical donné est dans l’intérêt de la santé publique ou dans l’intérêt de la sécurité ou de la santé des patients, l’institut peut, sur demande motivée, autoriser la première mise sur le marché ou la mise en service:
 
-les dispositifs médicaux classiques visés à l’annexe I de la directive
-93/42/CEE du Conseil, du 14 juin 199319, relative aux dispositifs médicaux
-(directive 93/42/CEE);
+- a. d’un dispositif médical qui n’a pas subi la procédure d’évaluation de la conformité pertinente, ou
+- b. d’un dispositif médical qui ne satisfait pas aux exigences linguistiques définies à l’art. 7, al. 2.[^55]
 
-b.20 les dispositifs médicaux de diagnostic in vitro visés à l’annexe I de la directive 98/79/CE du Parlement européen et du Conseil, du 27 octobre 1998, relative aux dispositifs médicaux de diagnostic in vitro (directive 98/79/CE)21;
-c.
+<sup>5</sup>
 
-les dispositifs médicaux implantables actifs visés à l’annexe 1 de la directive
-90/385/CEE du Conseil, du 20 juin 1990, concernant le rapprochement des
-législations des Etats membres relatives aux dispositifs médicaux implantables actifs (directive 90/385/CEE)22.23
+Certains dispositifs médicaux pour lesquels la procédure d’évaluation de la conformité pertinente n’a pas été effectuée peuvent être mis sur le marché et utilisés sans autorisation de l’institut si les conditions suivantes sont réunies:
 
-1bis Les dispositifs médicaux classiques et implantables actifs qui constituent également des machines au sens de la directive 2006/42/CE du Parlement européen et du
-Conseil, du 17 mai 2006, relative aux machines24 et modifiant la directive 95/16/CE
-(refonte) doivent satisfaire aux exigences essentielles de santé et de sécurité figurant
-à l’annexe I de cette directive, si ces dernières sont plus spécifiques que les exigences essentielles fixées à l’al. 1.25
-1ter Les dispositifs médicaux classiques qui, outre leur emploi de dispositif médical,
+- a. ils servent à écarter un danger mortel ou à remédier à la dégradation durable d’une fonction corporelle;
+- b. aucun dispositif médical conforme n’est disponible pour l’indication donnée;
+- c. ils sont uniquement destinés à être utilisés par une personne exerçant une profession médicale dans des cas individuels;
+- d. la personne exerçant une profession médicale qui utilise le dispositif médical a informé la personne concernée de la non-conformité du dispositif médical et des risques qui en découlent;
+- e. la personne concernée a accepté l’utilisation du dispositif médical.[^56]
 
-sont destinés à une utilisation conforme aux prescriptions sur les équipements de
-protection individuelle au sens de la directive 89/686/CEE du Conseil, du
-21 décembre 1989, concernant le rapprochement des législations des États membres
+###### Art. 10 Procédure et certificat
 
-18
-19
-20
-21
+<sup>1</sup> La procédure d’évaluation de la conformité, le certificat de conformité et la déclaration de conformité sont régis par l’annexe 3.
 
-22
-23
-24
-25
+<sup>2</sup> En cas de recours à un organe d’évaluation de la conformité, toutes les informations nécessaires à cette évaluation doivent lui être fournies.
 
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Directive 98/79/CE du Parlement européen et du Conseil, du 27 octobre 1998, relative
-aux dispositifs médicaux de diagnostic in vitro, JO L 331 du 7.12.1998, p. 1, modifiée en
-dernier lieu par la directive 2011/100/UE, JO L 341 du 22.12.2011, p. 50.
-JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-JO L 157 du 9.6.2006, p. 24, modifiée en dernier lieu par le R (CE) no 596/2009,
-JO L 188 du 18.7.2009, p. 14.
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
+<sup>3</sup> Les certificats modifiés, suspendus ou révoqués par un organe d’évaluation de la conformité ne doivent plus être utilisés dans leur forme originale.
 
-5
+# Section 4 Organes d’évaluation de la conformité
 
-812.213
+###### Art. 11 Conditions
 
-Substances thérapeutiques
+<sup>1</sup>
 
-relatives aux équipements de protection individuelle26, doivent également satisfaire
-aux exigences essentielles de santé et de sécurité correspondantes figurant dans cette
-directive.27
-2 Les exigences essentielles concrétisées par des normes techniques28, des spécifications techniques communes29 ou des prescriptions de la pharmacopée30 sont présumées respectées si le dispositif médical est conforme auxdites normes, spécifications
-ou prescriptions.
-3 L’Institut suisse des produits thérapeutiques (institut) fixe les normes techniques et
+Les organes d’évaluation de la conformité doivent être:
 
-spécifications techniques communes propres à concrétiser les exigences essentielles
-auxquelles doivent satisfaire les dispositifs médicaux; il en publie les titres dans la
-Feuille fédérale, avec mention des organismes auprès desquels les textes peuvent
-être obtenus.
-4 Sont réservées, en ce qui concerne la mise sur le marché de dispositifs médicaux
+- a.[^57] accrédités par le Service d’accréditation suisse conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation (OAccD)[^58] et désignés comme tels par l’institut, ou
+- b.[^59] ...
+- c. reconnus par la Suisse en vertu d’une convention internationale.
 
-qui sont des substances ou qui contiennent des organismes, les dispositions de la loi
-du 7 octobre 1983 sur la protection de l’environnement31 et de la loi du 21 mars
-2003 sur le génie génétique32.33
-5 La classification, l’emballage et l’étiquetage des dispositifs médicaux de diagnostic
+<sup>1bis</sup> L’institut ne désigne que les organes d’évaluation de la conformité qui remplissent, en sus des conditions prévues par l’OAccD, les conditions visées à l’annexe 3*a*, ch. 1. Il évalue pour ce faire les organes d’évaluation de la conformité concernés de façon approfondie; l’évaluation comprend une évaluation sur place.[^60]
 
-in vitro et des dispositifs médicaux classiques non invasifs ou n’entrant pas directement en contact physique avec le corps sont régis par les dispositions du règlement
-(CE) no 1272/200834.35
-Art. 536
+<sup>2</sup>
 
-Classification
+Le recours à des organes étrangers non reconnus au sens de l’al. 1 est admis si on peut démontrer avec vraisemblance à l’institut:
 
-1 Le responsable de la première mise sur le marché attribue les dispositifs médicaux
+- a. que la procédure d’examen ou d’évaluation de la conformité appliquée satisfait aux exigences suisses; et
+- b. que l’organe étranger dispose d’une qualification équivalente à la qualification exigée en Suisse.
 
-classiques aux classes I, IIa, IIb et III en fonction des risques qu’ils peuvent pré26
-27
-28
+<sup>3</sup> Le Secrétariat d’État à l’économie peut ordonner, en accord avec l’institut, que les organes visés à l’al. 2 ou les certificats qu’ils ont délivrés ne soient pas reconnus si les organes suisses homologues ou les certificats qu’ils ont délivrés ne sont pas reconnus par l’État dans lequel sont établis ces organes étrangers. Ce faisant, il tient compte non seulement des intérêts liés à la politique de la santé, mais aussi des intérêts relevant de l’économie nationale et des relations économiques extérieures de la Suisse.
 
-29
-30
-31
-32
-33
-34
+###### Art. 11a[^61] Durée, renouvellement et extension de la désignation
 
-35
-36
+<sup>1</sup> La désignation est octroyée pour une durée limitée qui n’excède pas cinq ans.
 
-6
+<sup>2</sup> Elle peut être renouvelée pour des périodes n’excédant pas cinq ans chacune. Pour cela, une demande doit être déposée avant l’expiration de sa période de validité.
 
-JO L 399 du 30.12.1989, p. 18, modifiée en dernier lieu par le R (CE) no 596/2009,
-JO L 188du 18.7.2009 p. 14
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Les normes techniques ou pour les appareils électriques à usage médical peuvent être
-obtenues contre paiement auprès de l’Association Suisse de Normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch, et pour les appareils électriques à application
-médicale, auprès de l’Association suisse des électriciens (ASE), Luppmenstrasse 1, 8320
-Fehraltorf.
-Les spécifications techniques communes peuvent être obtenues auprès de SNV.
-RS 812.211
-RS 814.01
-RS 814.91
-Nouvelle teneur selon l’annexe 5 ch. 2 de l’O du 10 sept. 2008 sur la dissémination dans
-l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008
-relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges,
-modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement
-(CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1, modifié en dernier lieu par le règlement (UE) 2016/1179, JO L 195 du 20.7.2016, p. 11.
-Introduit par le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037). Nouvelle teneur selon le
-ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
-Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 4037).
+<sup>3</sup> La portée de la désignation peut, sur demande, être étendue par l’institut.
 
-Dispositifs médicaux. O
+<sup>4</sup> L’institut procède aux mêmes évaluations, y compris une évaluation sur place, pour le renouvellement et pour l’extension de la portée de la désignation que pour la désignation. Pour le renouvellement de la désignation, il peut de surcroît superviser un audit effectué par l’organe d’évaluation de la conformité dans les locaux de l’un de ses clients.
 
-812.213
+###### Art. 11b[^62] Collaboration avec la Commission européenne et les États membres de l’Union européenne
 
-senter, compte tenu de l’emploi auquel ils sont destinés. Cette classification doit être
-conforme aux dispositions de l’annexe IX de la directive 93/42/CEE37.38 39
-2 Toute classification déjà effectuée au sens de l’al. 1 peut être reprise pour les dispositifs médicaux importés d’un Etat contractant.
+Dans la procédure de désignation, y compris le renouvellement et l’extension de la désignation, l’institut collabore avec la Commission européenne et les États membres de l’Union européenne (UE) lorsqu’un accord international le prévoit. La collaboration est régie par l’annexe 3*b*, ch. 1.
 
-Art. 6
+###### Art. 12[^63] Validité des certificats
 
-Obligation de déclarer40 la mise sur le marché de dispositifs
-médicaux
+<sup>1</sup> Les décisions prises et les certificats délivrés par les organes d’évaluation de la conformité dans le cadre des procédures définies aux annexes II, III, V et VI de la directive 93/42/CEE[^64], aux annexes 2, 3 et 5 de la directive 90/385/CEE[^65] et aux annexes III, IV, V et VII de la directive 98/79/CE[^66] sont valables cinq ans au maximum. Sur demande, la durée des certificats peut être prolongée de cinq ans au plus à chaque fois.
 
-1 Quiconque, ayant son siège en Suisse, met sur le marché pour la première fois, en
+<sup>2</sup> Les organes d’évaluation de la conformité doivent suspendre, révoquer ou limiter tout certificat délivré par leurs soins si les conditions d’octroi ne sont plus remplies.
 
-Suisse ou dans un Etat contractant, un dispositif médical au sens des let. a à c doit
-déclarer à l’institut son nom, son adresse ainsi qu’une description des dispositifs
-concernés, et ce au plus tard au moment de la mise sur le marché:
-a.
+###### Art. 12a[^67] Validité des certificats en cas de cessation de l’activité de l’organe d’évaluation de la conformité
 
-dispositifs médicaux classiques de la classe I;
+<sup>1</sup> Lorsqu’un organe d’évaluation de la conformité cesse totalement ou partiellement son activité, l’institut peut accorder sur demande ou fixer d’office au fabricant des dispositifs médicaux concernés ou au responsable de la première mise sur le marché des dispositifs médicaux concernés un délai de douze mois au plus afin qu’il puisse faire certifier la conformité des dispositifs médicaux par un autre organe d’évaluation.
 
-b.
+<sup>2</sup> Il peut prolonger le délai visé à l’al. 1 pour une période de douze mois au plus.
 
-dispositifs sur mesure fabriqués à partir de dispositifs médicaux classiques
-ou implantables actifs;
+<sup>3</sup> Durant le délai fixé par l’institut, les certificats peuvent être utilisés dans leur forme initiale. Le fabricant ou le responsable de la première mise sur le marché restent responsables de la sécurité, de l’efficacité et des performances du dispositif médical.
 
-c.
+<sup>4</sup> L’institut définit les exigences auxquelles le fabricant du dispositif médical concerné ou le responsable de la première mise sur le marché du dispositif médical concerné doivent se conformer dans le délai fixé par l’institut.
 
-systèmes et unités de traitement.41
+###### Art. 13[^68] Obligation de déclarer et d’informer
 
-2 Quiconque, ayant son siège en Suisse, met sur le marché pour la première fois, en
+<sup>1</sup> Les organes d’évaluation de la conformité déclarent à l’institut tous les certificats délivrés, modifiés, complétés, suspendus, limités, révoqués ou refusés par leurs soins en indiquant les dispositifs médicaux concernés.
 
-Suisse ou dans un Etat contractant, un dispositif médical de diagnostic in vitro doit
-déclarer à l’institut, au plus tard au moment de la mise sur le marché:
+<sup>2</sup> Les organes d’évaluation de la conformité déclarent aux autres organes homologues tous les certificats suspendus, révoqués ou refusés par leurs soins en indiquant les dispositifs médicaux concernés. Sur demande, ils les renseignent également sur les certificats délivrés, modifiés ou complétés, et leur donnent d’autres informations à ce sujet.
 
-37
-38
-39
-40
-41
-42
-43
+###### Art. 13a[^69] Contrôle des organes d’évaluation de la conformité
 
-a.
+<sup>1</sup> L’institut contrôle les organes d’évaluation de la conformité selon l’art. 32 OAccD et l’annexe 3*c*, ch. 1.[^70]
 
-son nom et son adresse;
+<sup>2</sup>
 
-b.
+Il peut, en tout temps:
 
-le dispositif destiné à être mis sur le marché, y compris les indications générales relatives à sa technologie et à son utilisation;
+- a. procéder à des évaluations sur place, avec ou sans préavis;
+- b. superviser des audits effectués par les organes d’évaluation de la conformité dans les locaux de leurs clients.
 
-c.
+# Section 4a[^71] Organes d’évaluation de la conformité selon le règlement du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux et selon le règlement du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux de diagnostic in vitro
 
-pour les dispositifs visés à l’annexe II de la directive 98/79/CE42 et pour les
-dispositifs d’autodiagnostic:43
-1. la désignation du dispositif,
-2. toutes les données permettant l’identification du dispositif,
-3. ses caractéristiques de performance selon l’annexe I, section A, ch. 3,
-de la directive 98/79/CE,
-4. les résultats de l’évaluation de ses performances,
-5. les certificats de conformité.
+###### Art. 13b Conditions
 
-JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-Les reclassifications arrêtées dans le cadre de la directive 93/42/CEE font également foi
-pour la présente ordonnance.
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Nouvelle expression selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le
-1er avr. 2010 (RO 2010 1215). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Cf. note de bas de page relative à l’art. 4, al. 1, let. b.
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
+Les organes d’évaluation de la conformité qui veulent exercer des activités d’évaluation de la conformité selon le règlement (UE) 2017/745 relatif aux dispositifs médicaux[^72] (RDM) ou le règlement (UE) 2017/746 relatif aux dispositifs médicaux de diagnostic in vitro[^73] (RDIV) doivent:
 
-7
+- a. remplir les conditions fixées à l’art. 11, al. 1, et à l’annexe 3*a,*ch. 2;
+- b. être en mesure d’exercer les activités d’évaluation de la conformité selon le RDM et le RDIV, et
+- c. avoir subi la procédure d’évaluation visée à l’art. 13*d*.
 
-812.213
+###### Art. 13c Demande
 
-Substances thérapeutiques
+<sup>1</sup>
 
-2bis Il est uniquement nécessaire de déclarer les dispositifs médicaux de diagnostic in
+La demande de désignation en tant qu’organisme d’évaluation de la conformité au sens de l’art. 13*b* doit être déposée auprès de l’institut. Elle doit notamment contenir:
 
-vitro fabriqués dans l’établissement lorsqu’il s’agit de dispositifs médicaux visés à
-l’annexe II de la directive 98/79/CE. S’il s’agit de produits au sens de la liste A de
-cette annexe, l’établissement est tenu de joindre aux documents visés à l’al. 2, let. c,
-une attestation de son accréditation, de son autorisation ou de sa reconnaissance:
-a.
+- a. les activités et les types de dispositifs pour lesquels la désignation est demandée;
+- b. la preuve que les conditions fixées à l’annexe 3*a*, ch. 2, sont remplies.
 
-si l’établissement fabricant a été désigné comme laboratoire national de référence ou est un laboratoire disposant de qualifications équivalentes; et
+<sup>2</sup> L’institut vérifie, dans un délai de 30 jours, que la demande de désignation est complète; le cas échéant, il invite le requérant à fournir toute information manquante.
 
-b.
+<sup>3</sup> Il examine la demande et les documents qui l’accompagnent, puis établit un rapport d’évaluation préliminaire.
 
-si aucune spécification technique commune n’existe pour le dispositif médical concerné.44
+###### Art. 13d Évaluation
 
-3 Quiconque met sur le marché en Suisse un dispositif médical au sens de l’art. 2,
+<sup>1</sup> L’institut réalise une évaluation sur place de l’organisme d’évaluation de la conformité et, le cas échéant, de ses filiales et sous-traitants. Il établit à l’intention de ce dernier une liste des irrégularités constatées durant l’évaluation.
 
-al. 1, doit déclarer à l’institut, au plus tard au moment de la mise sur le marché:
-a.
+<sup>2</sup> L’organisme d’évaluation de la conformité soumet à l’institut, dans le délai qui lui est imparti, un plan de mesures correctives en vue de remédier aux irrégularités et un plan de mesures préventives. Le plan indique la raison essentielle des irrégularités constatées et un délai pour la mise en œuvre des mesures.
 
-son nom et son adresse;
+<sup>3</sup> L’institut décide si les mesures proposées par l’organe d’évaluation de la conformité conviennent pour remédier aux irrégularités constatées lors de l’évaluation et si le délai prévu est approprié.
 
-b.
+<sup>4</sup>
 
-le dispositif destiné à être mis sur le marché, y compris les indications générales relatives à sa technologie et à son utilisation.
+S’il approuve le plan visé à l’al. 2, l’institut établit un rapport d’évaluation définitif, qui comprend les éléments suivants:
 
-4 Les modifications apportées aux données visées aux al. 1 à 3 doivent être annon-
+- a. le résultat de l’évaluation;
+- b. la confirmation que les mesures correctives et préventives ont été correctement prévues et, si nécessaire, mises en œuvre;
+- c. le champ couvert par la désignation.
 
-cées en bloc à l’institut, une fois par an.
-Art. 7
+###### Art. 13e Octroi de la désignation
 
-Information sur le produit
+<sup>1</sup>
 
-1 L’information sur le produit est régie pour les:
+L’institut octroie la désignation lorsque l’organe d’évaluation de la conformité remplit les conditions fixées. Il tient notamment compte des règlementations suivantes à cet égard:
 
-a.
+- a. champ d’application et définitions: art. 1 et 2 RDM[^74] ou art. 1 et 2 RDIV[^75];
+- b. déclaration et marquage de conformité: art. 19 et 20 et annexes IV et V RDM ou art. 17 et 18 et annexes IV et V RDIV;
+- c. classification: art. 51 et annexe VIII RDM ou art. 47 et annexe VIII RDIV;
+- d. procédures d’évaluation de la conformité et certificats de conformité: art. 52 à 59 et annexes IX à XIII RDM ou art. 48 à 54 et annexes IX à XII RDIV.
 
-dispositifs médicaux classiques par le ch. 13 de l’annexe I de la directive
-93/42/CEE45;
+<sup>2</sup>
 
-b.
+Il tient compte au surplus des règlementations suivantes, pour autant qu’elles imposent des obligations à l’organe d’évaluation de la conformité:
 
-dispositifs médicaux implantables actifs par les ch. 14 et 15 de l’annexe 1 de
-la directive 90/385/CEE46;
+- a. dispositions relatives à la vérification du système de gestion de la qualité de l’information fournie et de la modification du conditionnement extérieur visées à l’art. 16 RDM et à l’art. 16 RDIV;
+- b. dispositions relatives à la vérification des évaluations cliniques visées à l’art. 61 RDM ou dispositions relatives à l’évaluation des performances et à la preuve clinique visées à l’art. 56 RDIV;
+- c. dispositions relatives à l’examen du rapport de sécurité visées à l’art. 86 RDM et à l’art. 81 RDIV.
 
-c.47 dispositifs médicaux de diagnostic in vitro par le ch. 8 de l’annexe I de la
-directive 98/79/CE48.49
-2 L’information sur le produit doit être rédigée dans les trois langues officielles.
+###### Art. 13f Extension du champ de la désignation
 
-L’usage de symboles, concrétisés par des normes harmonisées, en lieu et place de
-textes écrits est admis.
-3 L’information sur le produit peut être rédigée en moins de trois langues officielles,
+L’extension du champ couvert par la désignation est soumise aux conditions et procédures définies aux art. 13*c* à 13*e*.
 
-voire uniquement en anglais, pour autant:50
-44
-45
-46
-47
-48
-49
-50
+###### Art. 13g Sous-traitants et filiales
 
-8
+<sup>1</sup> Les organes d’évaluation de la conformité qui sous-traitent une partie de leurs tâches ou les délèguent à des filiales assument l’entière responsabilité des tâches réalisées en leur nom par les sous-traitants ou les filiales.
 
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Cf. note de bas de page relative à l’art. 4, al. 1, let. b.
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
+<sup>2</sup> Ils veillent à ce que le sous-traitant ou la filiale remplisse les conditions énoncées à l’annexe 3*a*, ch. 2. Ils doivent pouvoir prouver à l’institut que le sous-traitant ou la filiale est apte à accomplir les tâches transférées.
 
-Dispositifs médicaux. O
+<sup>3</sup> Ils informent l’institut dans les 15 jours de toute sous-traitance ou délégation au sens de l’al. 1.
 
-812.213
+<sup>4</sup> Ils publient une liste de leurs filiales.
 
-a.51 que le dispositif médical soit destiné à être remis exclusivement à des professionnels ou qu’il s’agisse d’un dispositif sur mesure ou d’un dispositif
-médical fabriqué dans l’établissement;
-b.
+###### Art. 13h Cessation de l’activité d’évaluation de la conformité
 
-que l’utilisateur possède les compétences techniques et linguistiques nécessaires et qu’il soit d’accord avec la ou les langues de rédaction choisies;
+<sup>1</sup> Lorsqu’un organe d’évaluation de la conformité cesse ses activités, il en informe l’institut et les clients concernés dès que possible. Si l’arrêt est planifié, il les informe un an avant la cessation des activités. L’institut révoque la désignation pour la date de la cessation des activités.
 
-c.
+<sup>2</sup> Les certificats restent valables pendant neuf mois au plus après l’arrêt des activités, à condition qu’un autre organe d’évaluation de la conformité assume la responsabilité pour les certificats des dispositifs concernés et le confirme par écrit.
 
-que la protection des patients, des utilisateurs et des tiers soit néanmoins assurée; et
+<sup>3</sup> L’organe d’évaluation de la conformité repreneur visé à l’al. 2 procède à une évaluation complète des dispositifs concernés dans le délai de neuf mois avant de délivrer de nouveaux certificats.
 
-d.
+###### Art. 13i Suspension, restriction et révocation de la désignation
 
-que cela ne nuise pas à l’utilisation efficace et performante du dispositif.
+<sup>1</sup>
 
-4 Sur demande, les utilisateurs doivent pouvoir recevoir des informations supplé-
+La désignation est suspendue, restreinte ou révoquée dans les cas suivants:
 
-mentaires dans l’une des langues officielles.
-5 Lorsqu’un produit n’est pas ou pas encore destiné à être mis sur le marché à titre
+- a. l’organe d’évaluation de la conformité ne respecte plus, ou plus entièrement, les conditions fixées;
+- b. l’organe d’évaluation de la conformité ne prend pas les mesures correctives décidées par l’institut.
 
-de dispositif médical, mais qu’il peut être confondu avec un tel dispositif, les textes
-de présentation doivent indiquer clairement et lisiblement que ce produit n’est pas
-un dispositif médical et qu’il ne se prête pas à des fins médicales.
-Art. 852
+<sup>2</sup> La suspension est prononcée pour douze mois au plus. Elle peut être prolongée pour une période de douze mois au plus.
 
-Marque de conformité et numéro d’identification
+<sup>3</sup> Lorsque sa désignation a été suspendue, restreinte ou révoquée, l’organe d’évaluation de la conformité en informe dans un délai de dix jours tous les fabricants concernés ou tous les responsables de la première mise sur le marché des dispositifs médicaux concernés.
 
-1 Les dispositifs médicaux mis sur le marché en Suisse doivent porter une marque de
+###### Art. 13j Certificats indûment délivrés
 
-conformité, conformément à l’annexe 1. Une marque de conformité étrangère figurant à l’annexe 2 est également admise.
-2 Aucune marque de conformité n’est nécessaire pour:
+<sup>1</sup> En cas de restriction, de suspension ou de retrait d’une désignation, l’organe d’évaluation de la conformité suspend ou révoque tous les certificats indûment délivrés.
 
-a.
+<sup>2</sup> Si l’organe d’évaluation de la conformité ne respecte pas cette obligation, l’institut lui ordonne de suspendre ou de révoquer les certificats. Il lui fixe un délai approprié.
 
-les dispositifs sur mesure;
+###### Art. 13k Validité des certificats lorsqu’une désignation a été suspendue ou restreinte
 
-b.
+<sup>1</sup>
 
-les produits destinés exclusivement à des démonstrations ou à des expositions;
+Lorsque l’institut suspend ou restreint la désignation d’un organe d’évaluation de la conformité, les certificats concernés restent valables à condition que l’institut:
 
-c.
+- a. confirme dans un délai d’un mois que les dispositifs concernés ne posent aucun problème de sécurité, et
+- b. établisse un calendrier et un plan de mesures pour remédier à la suspension ou à la restriction.
 
-les systèmes et unités de traitement;
+<sup>2</sup>
 
-d.
+Les certificats restent aussi valables si l’institut:
 
-les produits destinés à des essais cliniques;
+- a. confirme qu’aucun certificat concerné par la suspension ne sera délivré, modifié ou délivré à nouveau pendant la période de suspension ou de restriction, et
+- b. déclare que l’organe d’évaluation de la conformité est en mesure de continuer à contrôler les certificats existants et à en être responsable pendant la période de suspension ou de restriction.
 
-e.
+<sup>3</sup> L’organe d’évaluation de la conformité informe les fabricants concernés ou les responsables de la première mise sur le marché des dispositifs médicaux concernés.
 
-les produits destinés à l’évaluation des performances.
+<sup>4</sup> Lorsque l’institut constate que l’organe d’évaluation de la conformité n’est pas en mesure de maintenir les certificats existants, ceux-ci restent valables si le fabricant du dispositif concerné ou le responsable de la première mise sur le marché du dispositif concerné confirme par écrit à l’institut ou à l’autorité compétente pour les dispositifs médicaux de l’État contractant dans lequel il a son siège, dans un délai de trois mois suivant la suspension ou la restriction de la désignation, qu’un autre organe d’évaluation de la conformité qualifié assume temporairement les fonctions de surveillance et que celui-ci assume la responsabilité des certificats pendant la période de suspension ou de restriction.
 
-3 Pour les dispositifs médicaux de diagnostic in vitro fabriqués dans l’établissement,
+###### Art. 13l Validité des certificats lorsqu’une désignation a été révoquée
 
-une marque de conformité est uniquement nécessaire s’il s’agit de dispositifs médicaux selon l’annexe II de la directive 98/79/CE53. Aucune marque de conformité
-n’est par contre nécessaire pour un produit figurant sur la liste A de cette annexe:54
+<sup>1</sup>
 
-51
-52
-53
-54
+Lorsque l’institut révoque la désignation d’un organe d’évaluation de la conformité, les certificats concernés restent valables durant neuf mois à condition que:
 
-a.
+- a. l’institut ou, si le le fabricant concerné ou le responsable de la première mise sur le marché du dispositif médical concerné a son siège dans un État contractant, l’autorité compétente de cet État confirme que les dispositifs concernés ne posent aucun problème de sécurité, et
+- b. un autre organe d’évaluation de la conformité confirme par écrit qu’il assume la responsabilité immédiate des certificats de ces dispositifs et qu’il peut achever l’évaluation des dispositifs dans un délai de douze mois à compter de la révocation de la désignation.
 
-lorsque l’établissement fabricant a été désigné comme laboratoire national
-de référence ou est un laboratoire disposant de qualifications équivalentes; et
+<sup>2</sup> L’institut peut prolonger, dans les limites de ses compétences, la durée de validité provisoire des certificats pour des périodes de trois mois, mais au maximum pour une durée totale de douze mois.
 
-b.
+###### Art. 13m Obligation de collaborer, de déclarer et d’informer
 
-lorsqu’il n’existe aucune spécification technique commune.
+<sup>1</sup> Les organes d’évaluation de la conformité ainsi que leurs filiales et sous-traitants ont, en tout temps, l’obligation de tenir à la disposition de l’institut toutes les données nécessaires pour l’évaluation, la désignation, la surveillance et la réévaluation, y compris les documents nécessaires à l’évaluation des qualifications des sous-traitants et des filiales. Les données doivent être tenues à jour.
 
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Cf. note de bas de page relative à l’art. 4, al. 1, let. b.
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
+<sup>2</sup> Les organes d’évaluation de la conformité déclarent à l’institut, dans un délai de 15 jours, tout changement ayant des conséquences sur le respect des conditions visées à l’annexe 3*a*, ch. 2, ou sur la capacité à effectuer les évaluations de la conformité.
 
-9
+<sup>3</sup> En ce qui concerne les certificats, l’obligation d’information et de communication visée à l’art. 13 est applicable.
 
-812.213
+###### Art. 13n Surveillance et réévaluation des organes d’évaluation de la conformité
 
-Substances thérapeutiques
+<sup>1</sup> L’institut surveille les organes d’évaluation de la conformité ainsi que leurs filiales et sous-traitants et procède à des réévaluations. Il effectue la surveillance et les réévaluations conformément à l’annexe 3*c*, ch. 2.
 
-4 En sus de la marque de conformité, les dispositifs médicaux dont la conformité
+<sup>2</sup> Il examine au moins une fois par an si les organes d’évaluation de la conformité et, le cas échéant, les filiales et les sous-traitants respectent les conditions et les obligations énoncées à l’annexe 3*a*, ch. 2.
 
-doit être évaluée par un organe d’évaluation de la conformité selon l’annexe 3 doivent porter le numéro d’identification dudit organe. Dans le cas des marques de
-conformité étrangères, l’institut peut accepter, à la place des numéros d’identification, d’autres indications concernant l’organe d’évaluation de la conformité.
-5 La marque de conformité et, s’il y a lieu, le numéro d’identification doivent figurer
+<sup>3</sup>
 
-sur le dispositif médical même ou, lorsque cela n’est pas possible ni approprié, sur
-l’emballage ainsi que sur le mode d’emploi et, si possible, sur l’emballage commercial. L’inscription doit être bien visible, facilement lisible et indélébile.
-6 L’institut peut publier les numéros d’identification ou les indications substitutives
+À cet effet, il peut en tout temps:
 
-au sens de l’al. 4.
+- a. effectuer une évaluation sur place, avec ou sans préavis;
+- b. procéder à un audit auprès du personnel de l’organe d’évaluation de la conformité, ainsi que des filiales ou des sous-traitants, ou observer des audits réalisés par l’organe d’évaluation de la conformité dans les locaux de ses clients.
 
-Section 3
+<sup>4</sup> L’institut peut publier le résumé du rapport annuel sur les activités de contrôle et d’évaluation sur place, établi en vertu de l’art. 44, par. 12, RDM[^76] ou de l’art. 40, par. 12, RDIV[^77].
 
-Evaluation de la conformité
+###### Art. 13o Tarifs
 
-Art. 9
+Les organes d’évaluation de la conformité établissent des listes des tarifs standards de leurs activités et rendent ces listes accessibles au public.
 
-Principe
+###### Art. 13p Collaboration avec la Commission européenne et les États membres de l’UE
 
-1 Quiconque met un dispositif médical sur le marché en Suisse doit pouvoir, sur
+<sup>1</sup> Dans la procédure de désignation notamment, y compris le renouvellement et l’extension de la désignation, et dans la procédure de surveillance et de réévaluation des organes d’évaluation de la conformité, l’institut collabore avec la Commission européenne et les États membres de l’UE lorsqu’un accord international le prévoit. La collaboration est régie par l’annexe 3*b*, ch. 2.
 
-demande, produire la déclaration de conformité aux autorités chargées du contrôle
-dans le cadre de la surveillance du marché.
-2 Quiconque, ayant son siège en Suisse, met sur le marché pour la première fois, en
+<sup>2</sup> L’institut nomme des experts qualifiés pour l’évaluation des organes d’évaluation de la conformité dans le domaine des dispositifs médicaux.
 
-Suisse ou dans un Etat contractant, un dispositif médical doit pouvoir prouver que
-son produit est conforme aux exigences essentielles et qu’il présente bien l’efficacité
-et les performances revendiquées.
-3 Le Département fédéral de l’intérieur (département) peut, en accord avec le Dépar-
+<sup>3</sup> Lorsqu’un accord international prévoit la possibilité pour la Commission européenne ou un État membre de l’UE de formuler des demandes en lien avec une évaluation effectuée par un organe d’évaluation de la conformité, l’organe d’évaluation de la conformité y répond sans tarder, au plus tard dans les 15 jours. Il informe l’institut de la réception de telles demandes et lui fournit des copies des demandes et des réponses.
 
-tement fédéral de la défense, de la protection de la population et des sports, accorder
-des dérogations pour les dispositifs médicaux destinés exclusivement à être mis en
-circulation au sein de l’armée ou dans le cadre des tâches particulières de cette
-dernière.
-4 L’institut peut, au cas par cas, accorder des dérogations pour des dispositifs médi-
+# Section 5 Observation des produits
 
-caux non conformes, pour autant:
-a.
+###### Art. 14[^78] Contrôle autonome
 
-qu’ils servent à écarter un danger mortel ou à remédier à la dégradation durable d’une fonction corporelle;
+<sup>1</sup>
 
-b.
+Le responsable de la première mise sur le marché d’un dispositif médical en Suisse ou dans un État contractant est tenu de prendre les mesures appropriées afin de pouvoir, pendant la durée d’utilisation indiquée:
 
-qu’aucun dispositif médical conforme ne soit disponible pour l’indication
-considérée; et
+- a. identifier les risques que pourrait présenter le produit;
+- b. prévenir les risques éventuels;
+- c. tracer le produit.
 
-c.
+<sup>2</sup>
 
-que leur utilisation se limite à des cas individuels.
+Il met en place à cette fin un système d’observation et y recueille, pour chaque dispositif:
 
-Art. 10
+- a. les réclamations;
+- b. les expériences faites au niveau de l’utilisation et de l’efficacité;
+- c. les rapports publiés dans la presse spécialisée;
+- d. ses propres résultats d’analyse;
+- e. les mesures correctives.
 
-Procédure et certificat
+<sup>3</sup> Il doit examiner avec soin les réclamations relatives à la sécurité du produit et, le cas échéant, effectuer des contrôles par sondage et prendre des mesures correctives.
 
-1 La procédure d’évaluation de la conformité, le certificat de conformité et la décla-
+<sup>4</sup> Toute personne qui met ultérieurement un dispositif sur le marché est tenue de contribuer au respect des exigences de sécurité et de participer à la surveillance de la sécurité dudit dispositif. Elle recueille à cette fin les réclamations ainsi que les expériences faites concernant l’utilisation et l’efficacité du dispositif et les transmet au système d’observation.
 
-ration de conformité sont régis par l’annexe 3.
-2 En cas de recours à un organe d’évaluation de la conformité, toutes les informa-
+###### Art. 15[^79] Déclaration des incidents graves
 
-tions nécessaires à cette évaluation doivent lui être fournies.
+<sup>1</sup> Si le responsable de la première mise sur le marché prend connaissance d’un incident grave en Suisse, il est tenu de le déclarer à l’institut. Les déclarations d’incidents graves dans un État contractant doivent être adressées à l’autorité compétente de l’État contractant concerné.
 
-10
+<sup>2</sup> Quiconque constate, en sa qualité de spécialiste, un incident grave lors de l’utilisation de dispositifs médicaux doit le déclarer à l’institut. La déclaration peut être faite par une société professionnelle.
 
-Dispositifs médicaux. O
+<sup>3</sup>
 
-812.213
+La déclaration doit être faite:
 
-3 Les certificats modifiés, suspendus ou révoqués par un organe d’évaluation de la
+- a. si l’incident représente ou est susceptible de représenter, manifestement et directement, un danger grave pour la vie ou la santé de nombreuses personnes: sans délai, mais en tout cas dans les deux jours civils suivant la constatation;
+- b. si l’incident a entraîné le décès du patient ou une atteinte grave et inattendue à sa santé: sans délai, mais en tout cas dans les dix jours civils suivant la constatation;
+- c. dans les autres cas: sans délai, mais en tout cas dans les 30 jours civils suivant la constatation.
 
-conformité ne doivent plus être utilisés dans leur forme originale.
+<sup>4</sup> Les hôpitaux mettent en place un système interne de déclaration obéissant aux principes de l’assurance de la qualité, ils désignent un responsable compétent, disposant d’une formation médicale ou technique appropriée, et en informent l’institut; cette personne assume l’obligation de déclarer.
 
-Section 4
+###### Art. 15a[^80] Déclarations sommaires
 
-Organes d’évaluation de la conformité
+Sur demande, l’institut peut accepter que le responsable de la première mise sur le marché d’un dispositif médical lui remette périodiquement des déclarations sommaires si la cause des incidents est connue ou si, après la mise en œuvre des retraits et d’autres mesures de sécurité visées à l’art. 15*c*, des produits comportant un défaut se trouvent encore sur le marché.
 
-Art. 11
+###### Art. 15b[^81] Rapport de tendances
 
-Conditions
+Si le responsable de la première mise sur le marché constate, dans le cadre de l’observation des produits, une augmentation significative du taux d’incidents, il doit le signaler à l’institut dans un rapport de tendances et lui communiquer les mesures éventuellement prises.
 
-1 Les organes d’évaluation de la conformité doivent être:
+###### Art. 15c[^82] Mesures concernant les incidents graves
 
-a.55 accrédités par le Service d’accréditation suisse conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation (OAccD)56 et désignés comme tels par l’institut, ou
-b.57 …
-c.
+<sup>1</sup> Si le responsable de la première mise sur le marché prend connaissance d’un incident grave lié à l’utilisation d’un dispositif médical, il adoptera les mesures internes nécessaires ainsi que les mesures de sécurité concernant le produit mis sur le marché destinées à réduire le risque, comme le retrait, l’échange, la modification, la destruction ou l’envoi de consignes de sécurité pour son usage.
 
-reconnus par la Suisse en vertu d’une convention internationale.
+<sup>2</sup> Il prévient aussitôt l’institut du retrait ou d’autres mesures de sécurité concernant le produit mis sur le marché, si celui-ci a été fabriqué en Suisse ou s’il y est commercialisé. Si le produit a été fabriqué ou est commercialisé dans un État contractant, la déclaration sera également adressée à l’autorité compétente de l’État concerné.
 
-1bis L’institut ne désigne que les organes d’évaluation de la conformité qui remplis-
+<sup>2bis</sup>
 
-sent, en sus des conditions prévues par l’OAccD, les conditions visées à l’annexe 3a,
-ch. 1. Il évalue pour ce faire les organes d’évaluation de la conformité concernés de
-façon approfondie; l’évaluation comprend une évaluation sur place.58
-2 Le recours à des organes étrangers non reconnus au sens de l’al. 1 est admis si on
+La déclaration contient notamment:
 
-peut démontrer avec vraisemblance à l’institut:
-a.
+- a. tous les renseignements permettant l’identification du produit;
+- b. une description complète du risque que présente le produit;
+- c. toutes les informations disponibles concernant l’identité de la personne qui a fourni le produit au responsable de la première mise sur le marché, et, sauf s’il l’a vendu directement à des utilisateurs, les personnes auxquelles il l’a livré.[^83]
 
-que la procédure d’examen ou d’évaluation de la conformité appliquée satisfait aux exigences suisses; et
+<sup>3</sup> Il est tenu de remettre à l’institut, dans un délai approprié, un rapport final concernant les mesures prises et les effets obtenus.
 
-b.
-
-que l’organe étranger dispose d’une qualification équivalente à la qualification exigée en Suisse.
-
-3 Le Secrétariat d’Etat à l’économie peut ordonner, en accord avec l’institut, que les
-
-organes visés à l’al. 2 ou les certificats qu’ils ont délivrés ne soient pas reconnus si
-les organes suisses homologues ou les certificats qu’ils ont délivrés ne sont pas
-reconnus par l’Etat dans lequel sont établis ces organes étrangers. Ce faisant, il tient
-compte non seulement des intérêts liés à la politique de la santé, mais aussi des intérêts relevant de l’économie nationale et des relations économiques extérieures de la
-Suisse.
-Art. 11a59
-
-Durée, renouvellement et extension de la désignation
-
-1 La désignation est octroyée pour une durée limitée qui n’excède pas cinq ans.
-
-55
-56
-57
-58
-59
-
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-RS 946.512
-Abrogée par le ch. I de l’O du 1er avr. 2015, avec effet au 15 avr. 2015 (RO 2015 999).
-Introduit par le ch. I de l’O du 1er avr. 2015 (RO 2015 999). Nouvelle teneur selon le
-ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
-Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
-(RO 2015 999).
-
-11
-
-812.213
-
-Substances thérapeutiques
-
-2 Elle peut être renouvelée pour des périodes n’excédant pas cinq ans chacune. Pour
-
-cela, une demande doit être déposée avant l’expiration de sa période de validité.
-3 La portée de la désignation peut, sur demande, être étendue par l’institut.
-4 L’institut procède aux mêmes évaluations, y compris une évaluation sur place,
-
-pour le renouvellement et pour l’extension de la portée de la désignation que pour la
-désignation. Pour le renouvellement de la désignation, il peut de surcroît superviser
-un audit effectué par l’organe d’évaluation de la conformité dans les locaux de l’un
-de ses clients.
-Art. 11b60
-
-Collaboration avec la Commission européenne et les États membres
-de l’Union européenne
-
-Dans la procédure de désignation, y compris le renouvellement et l’extension de la
-désignation, l’institut collabore avec la Commission européenne et les États
-membres de l’Union européenne (UE) lorsqu’un accord international le prévoit. La
-collaboration est régie par l’annexe 3b, ch. 1.
-Art. 1261
-
-Validité des certificats
-
-1 Les décisions prises et les certificats délivrés par les organes d’évaluation de la
-
-conformité dans le cadre des procédures définies aux annexes II, III, V et VI de la
-directive 93/42/CEE62, aux annexes 2, 3 et 5 de la directive 90/385/CEE63 et aux
-annexes III, IV, V et VII de la directive 98/79/CE64 sont valables cinq ans au maximum. Sur demande, la durée des certificats peut être prolongée de cinq ans au plus à
-chaque fois.
-2 Les organes d’évaluation de la conformité doivent suspendre, révoquer ou limiter
-
-tout certificat délivré par leurs soins si les conditions d’octroi ne sont plus remplies.
-Art. 12a65
-
-Validité des certificats en cas de cessation de l’activité de l’organe
-d’évaluation de la conformité
-
-1 Lorsqu’un organe d’évaluation de la conformité cesse totalement ou partiellement
-
-son activité, l’institut peut accorder sur demande ou fixer d’office au fabricant des
-dispositifs médicaux concernés ou au responsable de la première mise sur le marché
-des dispositifs médicaux concernés un délai de douze mois au plus afin qu’il puisse
-
-60
-61
-62
-63
-64
-65
-
-12
-
-Introduit par le ch. I de l’O du 1er avr. 2015 (RO 2015 999). Nouvelle teneur selon le
-ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009,
-JO L 188 du 18.7.2009, p. 14.
-Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-
-Dispositifs médicaux. O
-
-812.213
-
-faire certifier la conformité des dispositifs médicaux par un autre organe d’évaluation.
-2 Il peut prolonger le délai visé à l’al. 1 pour une période de douze mois au plus.
-3 Durant le délai fixé par l’institut, les certificats peuvent être utilisés dans leur
-
-forme initiale. Le fabricant ou le responsable de la première mise sur le marché
-restent responsables de la sécurité, de l’efficacité et des performances du dispositif
-médical.
-4 L’institut définit les exigences auxquelles le fabricant du dispositif médical con-
-
-cerné ou le responsable de la première mise sur le marché du dispositif médical
-concerné doivent se conformer dans le délai fixé par l’institut.
-Art. 1366
-
-Obligation de déclarer et d’informer
-
-1 Les organes d’évaluation de la conformité déclarent à l’institut tous les certificats
-
-délivrés, modifiés, complétés, suspendus, limités, révoqués ou refusés par leurs soins
-en indiquant les dispositifs médicaux concernés.
-2 Les organes d’évaluation de la conformité déclarent aux autres organes homo-
-
-logues tous les certificats suspendus, révoqués ou refusés par leurs soins en indiquant les dispositifs médicaux concernés. Sur demande, ils les renseignent également sur les certificats délivrés, modifiés ou complétés, et leur donnent d’autres
-informations à ce sujet.
-Art. 13a67
-
-Contrôle des organes d’évaluation de la conformité
-
-1 L’institut contrôle les organes d’évaluation de la conformité selon l’art. 32 OAccD
-
-et l’annexe 3c, ch. 1.68
-2 Il peut, en tout temps:
-
-66
-67
-68
-
-a.
-
-procéder à des évaluations sur place, avec ou sans préavis;
-
-b.
-
-superviser des audits effectués par les organes d’évaluation de la conformité
-dans les locaux de leurs clients.
-
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
-(RO 2015 999).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-
-13
-
-812.213
-
-Substances thérapeutiques
-
-Section 4a69
-Organes d’évaluation de la conformité selon le règlement du Parlement
-européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux
-et selon le règlement du Parlement européen et du Conseil
-du 5 avril 2017 relatif aux dispositifs médicaux de diagnostic in vitro
-Art. 13b
-
-Conditions
-
-Les organes d’évaluation de la conformité qui veulent exercer des activités d’évaluation de la conformité selon le règlement (UE) 2017/745 relatif aux dispositifs médicaux70 (RDM) ou le règlement (UE) 2017/746 relatif aux dispositifs médicaux de
-diagnostic in vitro71 (RDIV) doivent:
-a.
-
-remplir les conditions fixées à l’art. 11, al. 1, et à l’annexe 3a, ch. 2;
-
-b.
-
-être en mesure d’exercer les activités d’évaluation de la conformité selon le
-RDM et le RDIV, et
-
-c.
-
-avoir subi la procédure d’évaluation visée à l’art. 13d.
-
-Art. 13c
-
-Demande
-
-1 La demande de désignation en tant qu’organisme d’évaluation de la conformité au
-
-sens de l’art. 13b doit être déposée auprès de l’institut. Elle doit notamment contenir:
-a.
-
-les activités et les types de dispositifs pour lesquels la désignation est demandée;
-
-b.
-
-la preuve que les conditions fixées à l’annexe 3a, ch. 2, sont remplies.
-
-2 L’institut vérifie, dans un délai de 30 jours, que la demande de désignation est
-
-complète; le cas échéant, il invite le requérant à fournir toute information manquante.
-3 Il examine la demande et les documents qui l’accompagnent, puis établit un rap-
-
-port d’évaluation préliminaire.
-Art. 13d
-
-Évaluation
-
-1 L’institut réalise une évaluation sur place de l’organisme d’évaluation de la con-
-
-formité et, le cas échéant, de ses filiales et sous-traitants. Il établit à l’intention de ce
-dernier une liste des irrégularités constatées durant l’évaluation.
-
-69
-70
-
-71
-
-14
-
-Introduite par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Règlement (UE) 2017/745 du Parlement européen et du Conseil du 5 avril 2017 relatif
-aux dispositifs médicaux, modifiant la directive 2001/83/CE, le règlement (CE)
-no 178/2002 et le règlement (CE) no 1223/2009 et abrogeant les directives du Conseil
-90/385/CEE et 93/42/CEE, version du JO L 117 du 5.5.2017, p. 1.
-Règlement (UE) 2017/746 du Parlement européen et du Conseil du 5 avril 2017 relatif
-aux dispositifs médicaux de diagnostic in vitro et abrogeant la directive 98/79/CE et la
-décision 2010/227/UE de la Commission, version du JO L 117 du 5.5.2017, p. 176.
-
-Dispositifs médicaux. O
-
-812.213
-
-2 L’organisme d’évaluation de la conformité soumet à l’institut, dans le délai qui lui
-
-est imparti, un plan de mesures correctives en vue de remédier aux irrégularités et un
-plan de mesures préventives. Le plan indique la raison essentielle des irrégularités
-constatées et un délai pour la mise en œuvre des mesures.
-3 L’institut décide si les mesures proposées par l’organe d’évaluation de la conformi-
-
-té conviennent pour remédier aux irrégularités constatées lors de l’évaluation et si le
-délai prévu est approprié.
-4 S’il approuve le plan visé à l’al. 2, l’institut établit un rapport d’évaluation défini-
-
-tif, qui comprend les éléments suivants:
-a.
-
-le résultat de l’évaluation;
-
-b.
-
-la confirmation que les mesures correctives et préventives ont été correctement prévues et, si nécessaire, mises en œuvre;
-
-c.
-
-le champ couvert par la désignation.
-
-Art. 13e
-
-Octroi de la désignation
-
-1 L’institut octroie la désignation lorsque l’organe d’évaluation de la conformité
-
-remplit les conditions fixées. Il tient notamment compte des règlementations suivantes à cet égard:
-a.
-
-champ d’application et définitions: art. 1 et 2 RDM72 ou art. 1 et 2 RDIV73;
-
-b.
-
-déclaration et marquage de conformité: art. 19 et 20 et annexes IV et V
-RDM ou art. 17 et 18 et annexes IV et V RDIV;
-
-c.
-
-classification: art. 51 et annexe VIII RDM ou art. 47 et annexe VIII RDIV;
-
-d.
-
-procédures d’évaluation de la conformité et certificats de conformité: art. 52
-à 59 et annexes IX à XIII RDM ou art. 48 à 54 et annexes IX à XII RDIV.
-
-2 Il
-
-tient compte au surplus des règlementations suivantes, pour autant qu’elles
-imposent des obligations à l’organe d’évaluation de la conformité:
-a.
-
-dispositions relatives à la vérification du système de gestion de la qualité de
-l’information fournie et de la modification du conditionnement extérieur visées à l’art. 16 RDM et à l’art. 16 RDIV;
-
-b.
-
-dispositions relatives à la vérification des évaluations cliniques visées à
-l’art. 61 RDM ou dispositions relatives à l’évaluation des performances et à
-la preuve clinique visées à l’art. 56 RDIV;
-
-c.
-
-dispositions relatives à l’examen du rapport de sécurité visées à l’art. 86
-RDM et à l’art. 81 RDIV.
-
-Art. 13f
-
-Extension du champ de la désignation
-
-L’extension du champ couvert par la désignation est soumise aux conditions et
-procédures définies aux art. 13c à 13e.
-72
-73
-
-Cf. note de bas de page relative à l’art. 13b.
-Cf. note de bas de page relative à l’art. 13b.
-
-15
-
-812.213
-Art. 13g
-
-Substances thérapeutiques
-
-Sous-traitants et filiales
-
-1 Les organes d’évaluation de la conformité qui sous-traitent une partie de leurs
-
-tâches ou les délèguent à des filiales assument l’entière responsabilité des tâches
-réalisées en leur nom par les sous-traitants ou les filiales.
-2 Ils veillent à ce que le sous-traitant ou la filiale remplisse les conditions énoncées à
-
-l’annexe 3a, ch. 2. Ils doivent pouvoir prouver à l’institut que le sous-traitant ou la
-filiale est apte à accomplir les tâches transférées.
-3 Ils informent l’institut dans les 15 jours de toute sous-traitance ou délégation au
-
-sens de l’al. 1.
-4 Ils publient une liste de leurs filiales.
-
-Art. 13h
-
-Cessation de l’activité d’évaluation de la conformité
-
-1 Lorsqu’un organe d’évaluation de la conformité cesse ses activités, il en informe
-
-l’institut et les clients concernés dès que possible. Si l’arrêt est planifié, il les informe un an avant la cessation des activités. L’institut révoque la désignation pour la
-date de la cessation des activités.
-2 Les certificats restent valables pendant neuf mois au plus après l’arrêt des activités,
-
-à condition qu’un autre organe d’évaluation de la conformité assume la responsabilité pour les certificats des dispositifs concernés et le confirme par écrit.
-3 L’organe d’évaluation de la conformité repreneur visé à l’al. 2 procède à une
-
-évaluation complète des dispositifs concernés dans le délai de neuf mois avant de
-délivrer de nouveaux certificats.
-Art. 13i
-
-Suspension, restriction et révocation de la désignation
-
-1 La désignation est suspendue, restreinte ou révoquée dans les cas suivants:
-
-a.
-
-l’organe d’évaluation de la conformité ne respecte plus, ou plus entièrement,
-les conditions fixées;
-
-b.
-
-l’organe d’évaluation de la conformité ne prend pas les mesures correctives
-décidées par l’institut.
-
-2 La suspension est prononcée pour douze mois au plus. Elle peut être prolongée
-
-pour une période de douze mois au plus.
-3 Lorsque sa désignation a été suspendue, restreinte ou révoquée, l’organe d’évalua-
-
-tion de la conformité en informe dans un délai de dix jours tous les fabricants concernés ou tous les responsables de la première mise sur le marché des dispositifs
-médicaux concernés.
-Art. 13j
-1 En
-
-Certificats indûment délivrés
-
-cas de restriction, de suspension ou de retrait d’une désignation, l’organe
-d’évaluation de la conformité suspend ou révoque tous les certificats indûment
-délivrés.
-
-16
-
-Dispositifs médicaux. O
-
-812.213
-
-2 Si l’organe d’évaluation de la conformité ne respecte pas cette obligation, l’institut
-
-lui ordonne de suspendre ou de révoquer les certificats. Il lui fixe un délai approprié.
-Art. 13k
-
-Validité des certificats lorsqu’une désignation a été suspendue
-ou restreinte
-
-1 Lorsque l’institut suspend ou restreint la désignation d’un organe d’évaluation de
-
-la conformité, les certificats concernés restent valables à condition que l’institut:
-a.
-
-confirme dans un délai d’un mois que les dispositifs concernés ne posent aucun problème de sécurité, et
-
-b.
-
-établisse un calendrier et un plan de mesures pour remédier à la suspension
-ou à la restriction.
-
-2 Les certificats restent aussi valables si l’institut:
-
-a.
-
-confirme qu’aucun certificat concerné par la suspension ne sera délivré, modifié ou délivré à nouveau pendant la période de suspension ou de restriction, et
-
-b.
-
-déclare que l’organe d’évaluation de la conformité est en mesure de continuer à contrôler les certificats existants et à en être responsable pendant la
-période de suspension ou de restriction.
-
-3 L’organe d’évaluation de la conformité informe les fabricants concernés ou les
-
-responsables de la première mise sur le marché des dispositifs médicaux concernés.
-4 Lorsque l’institut constate que l’organe d’évaluation de la conformité n’est pas en
-
-mesure de maintenir les certificats existants, ceux-ci restent valables si le fabricant
-du dispositif concerné ou le responsable de la première mise sur le marché du dispositif concerné confirme par écrit à l’institut ou à l’autorité compétente pour les
-dispositifs médicaux de l’État contractant dans lequel il a son siège, dans un délai de
-trois mois suivant la suspension ou la restriction de la désignation, qu’un autre
-organe d’évaluation de la conformité qualifié assume temporairement les fonctions
-de surveillance et que celui-ci assume la responsabilité des certificats pendant la
-période de suspension ou de restriction.
-Art. 13l
-
-Validité des certificats lorsqu’une désignation a été révoquée
-
-1 Lorsque l’institut révoque la désignation d’un organe d’évaluation de la conformi-
-
-té, les certificats concernés restent valables durant neuf mois à condition que:
-a.
-
-l’institut ou, si le le fabricant concerné ou le responsable de la première mise
-sur le marché du dispositif médical concerné a son siège dans un État contractant, l’autorité compétente de cet État confirme que les dispositifs concernés ne posent aucun problème de sécurité, et
-
-b.
-
-un autre organe d’évaluation de la conformité confirme par écrit qu’il assume la responsabilité immédiate des certificats de ces dispositifs et qu’il
-peut achever l’évaluation des dispositifs dans un délai de douze mois à
-compter de la révocation de la désignation.
-
-17
-
-812.213
-
-Substances thérapeutiques
-
-2 L’institut peut prolonger, dans les limites de ses compétences, la durée de validité
-
-provisoire des certificats pour des périodes de trois mois, mais au maximum pour
-une durée totale de douze mois.
-Art. 13m
-
-Obligation de collaborer, de déclarer et d’informer
-
-1 Les organes d’évaluation de la conformité ainsi que leurs filiales et sous-traitants
-
-ont, en tout temps, l’obligation de tenir à la disposition de l’institut toutes les données nécessaires pour l’évaluation, la désignation, la surveillance et la réévaluation,
-y compris les documents nécessaires à l’évaluation des qualifications des soustraitants et des filiales. Les données doivent être tenues à jour.
-2 Les organes d’évaluation de la conformité déclarent à l’institut, dans un délai de
-
-15 jours, tout changement ayant des conséquences sur le respect des conditions
-visées à l’annexe 3a, ch. 2, ou sur la capacité à effectuer les évaluations de la conformité.
-3 En ce qui concerne les certificats, l’obligation d’information et de communication
-
-visée à l’art. 13 est applicable.
-Art. 13n
-
-Surveillance et réévaluation des organes d’évaluation
-de la conformité
-
-1 L’institut surveille les organes d’évaluation de la conformité ainsi que leurs filiales
-et sous-traitants et procède à des réévaluations. Il effectue la surveillance et les
-réévaluations conformément à l’annexe 3c, ch. 2.
-2 Il examine au moins une fois par an si les organes d’évaluation de la conformité et,
-
-le cas échéant, les filiales et les sous-traitants respectent les conditions et les obligations énoncées à l’annexe 3a, ch. 2.
-3 À cet effet, il peut en tout temps:
-
-a.
-
-effectuer une évaluation sur place, avec ou sans préavis;
-
-b.
-
-procéder à un audit auprès du personnel de l’organe d’évaluation de la conformité, ainsi que des filiales ou des sous-traitants, ou observer des audits
-réalisés par l’organe d’évaluation de la conformité dans les locaux de ses
-clients.
-
-4 L’institut peut publier le résumé du rapport annuel sur les activités de contrôle et
-
-d’évaluation sur place, établi en vertu de l’art. 44, par. 12, RDM74 ou de l’art. 40,
-par. 12, RDIV75.
-Art. 13o
-
-Tarifs
-
-Les organes d’évaluation de la conformité établissent des listes des tarifs standards
-de leurs activités et rendent ces listes accessibles au public.
-
-74
-75
-
-18
-
-Cf. note de bas de page relative à l’art. 13b.
-Cf. note de bas de page relative à l’art. 13b.
-
-Dispositifs médicaux. O
-
-Art. 13p
-
-812.213
-
-Collaboration avec la Commission européenne et les États membres
-de l’UE
-
-1 Dans la procédure de désignation notamment, y compris le renouvellement et
-
-l’extension de la désignation, et dans la procédure de surveillance et de réévaluation
-des organes d’évaluation de la conformité, l’institut collabore avec la Commission
-européenne et les États membres de l’UE lorsqu’un accord international le prévoit.
-La collaboration est régie par l’annexe 3b, ch. 2.
-2 L’institut nomme des experts qualifiés pour l’évaluation des organes d’évaluation
-
-de la conformité dans le domaine des dispositifs médicaux.
-3 Lorsqu’un accord international prévoit la possibilité pour la Commission euro-
-
-péenne ou un État membre de l’UE de formuler des demandes en lien avec une
-évaluation effectuée par un organe d’évaluation de la conformité, l’organe d’évaluation de la conformité y répond sans tarder, au plus tard dans les 15 jours. Il informe
-l’institut de la réception de telles demandes et lui fournit des copies des demandes et
-des réponses.
-
-Section 5
-
-Observation des produits
-
-Art. 1476
-
-Contrôle autonome
-
-1 Le responsable de la première mise sur le marché d’un dispositif médical en Suisse
-
-ou dans un Etat contractant est tenu de prendre les mesures appropriées afin de
-pouvoir, pendant la durée d’utilisation indiquée:
-a.
-
-identifier les risques que pourrait présenter le produit;
-
-b.
-
-prévenir les risques éventuels;
-
-c.
-
-tracer le produit.
-
-2 Il met en place à cette fin un système d’observation et y recueille, pour chaque
-
-dispositif:
-a.
-
-les réclamations;
-
-b.
-
-les expériences faites au niveau de l’utilisation et de l’efficacité;
-
-c.
-
-les rapports publiés dans la presse spécialisée;
-
-d.
-
-ses propres résultats d’analyse;
-
-e.
-
-les mesures correctives.
-
-3 Il doit examiner avec soin les réclamations relatives à la sécurité du produit et, le
-
-cas échéant, effectuer des contrôles par sondage et prendre des mesures correctives.
-4 Toute personne qui met ultérieurement un dispositif sur le marché est tenue de
-
-contribuer au respect des exigences de sécurité et de participer à la surveillance de la
-76
-
-Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
-dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
-(RO 2010 2749).
-
-19
-
-812.213
-
-Substances thérapeutiques
-
-sécurité dudit dispositif. Elle recueille à cette fin les réclamations ainsi que les
-expériences faites concernant l’utilisation et l’efficacité du dispositif et les transmet
-au système d’observation.
-Art. 1577
-
-Déclaration des incidents graves
-
-1 Si le responsable de la première mise sur le marché prend connaissance d’un
-
-incident grave en Suisse, il est tenu de le déclarer à l’institut. Les déclarations
-d’incidents graves dans un Etat contractant doivent être adressées à l’autorité compétente de l’Etat contractant concerné.
-2 Quiconque
-
-constate, en sa qualité de spécialiste, un incident grave lors de
-l’utilisation de dispositifs médicaux doit le déclarer à l’institut. La déclaration peut
-être faite par une société professionnelle.
-
-3 La déclaration doit être faite:
-
-a.
-
-si l’incident représente ou est susceptible de représenter, manifestement et
-directement, un danger grave pour la vie ou la santé de nombreuses personnes: sans délai, mais en tout cas dans les deux jours civils suivant la
-constatation;
-
-b.
-
-si l’incident a entraîné le décès du patient ou une atteinte grave et inattendue
-à sa santé: sans délai, mais en tout cas dans les dix jours civils suivant la
-constatation;
-
-c.
-
-dans les autres cas: sans délai, mais en tout cas dans les 30 jours civils suivant la constatation.
-
-4 Les hôpitaux mettent en place un système interne de déclaration obéissant aux
-
-principes de l’assurance de la qualité, ils désignent un responsable compétent, disposant d’une formation médicale ou technique appropriée, et en informent l’institut;
-cette personne assume l’obligation de déclarer.
-Art. 15a78
-
-Déclarations sommaires
-
-Sur demande, l’institut peut accepter que le responsable de la première mise sur le
-marché d’un dispositif médical lui remette périodiquement des déclarations sommaires si la cause des incidents est connue ou si, après la mise en œuvre des retraits
-et d’autres mesures de sécurité visées à l’art. 15c, des produits comportant un défaut
-se trouvent encore sur le marché.
-Art. 15b79
-
-Rapport de tendances
-
-Si le responsable de la première mise sur le marché constate, dans le cadre de
-l’observation des produits, une augmentation significative du taux d’incidents, il doit
-77
-78
-79
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215 3439).
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-
-Dispositifs médicaux. O
-
-812.213
-
-le signaler à l’institut dans un rapport de tendances et lui communiquer les mesures
-éventuellement prises.
-Art. 15c80
-
-Mesures concernant les incidents graves
-
-1 Si le responsable de la première mise sur le marché prend connaissance d’un
-
-incident grave lié à l’utilisation d’un dispositif médical, il adoptera les mesures
-internes nécessaires ainsi que les mesures de sécurité concernant le produit mis sur
-le marché destinées à réduire le risque, comme le retrait, l’échange, la modification,
-la destruction ou l’envoi de consignes de sécurité pour son usage.
-2 Il prévient aussitôt l’institut du retrait ou d’autres mesures de sécurité concernant le
-
-produit mis sur le marché, si celui-ci a été fabriqué en Suisse ou s’il y est commercialisé. Si le produit a été fabriqué ou est commercialisé dans un Etat contractant, la
-déclaration sera également adressée à l’autorité compétente de l’Etat concerné.
-2bis La déclaration contient notamment:
-
-a.
-
-tous les renseignements permettant l’identification du produit;
-
-b.
-
-une description complète du risque que présente le produit;
-
-c.
-
-toutes les informations disponibles concernant l’identité de la personne qui a
-fourni le produit au responsable de la première mise sur le marché, et, sauf
-s’il l’a vendu directement à des utilisateurs, les personnes auxquelles il l’a
-livré.81
-
-3 Il est tenu de remettre à l’institut, dans un délai approprié, un rapport final concer-
-
-nant les mesures prises et les effets obtenus.
-Art. 15d82
-
-Devoir de transmettre les informations relatives aux retraits
-et autres mesures de sécurité
+###### Art. 15d[^84] Devoir de transmettre les informations relatives aux retraits et autres mesures de sécurité
 
 Toute personne qui a mis un dispositif médical sur le marché est tenue de transmettre, de façon appropriée, aux utilisateurs concernés et, le cas échéant, aux patients, les informations relatives aux retraits ou aux autres mesures de sécurité concernant ce produit.
-Art. 15e83
 
-Collecte et évaluation des déclarations
+###### Art. 15e[^85] Collecte et évaluation des déclarations
 
-1 L’institut pourvoit à la collecte, à l’évaluation et, le cas échéant, à la transmission
+<sup>1</sup> L’institut pourvoit à la collecte, à l’évaluation et, le cas échéant, à la transmission systématiques des déclarations.
 
-systématiques des déclarations.
+<sup>2</sup> Il informe les cantons et les autorités compétentes des États contractants, selon les besoins, des incidents graves. Il les informe dans tous les cas des retraits effectués et des autres mesures de sécurité concernant les produits mis sur le marché.
 
-80
-81
-82
-83
+<sup>3</sup> Au besoin, l’institut publie de manière appropriée les retraits et les autres mesures de sécurité concernant les produits mis sur le marché.
 
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Introduit par le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le
-domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
+# Section 6 Dispositions particulières concernant l’utilisation des dispositifs médicaux
 
-21
+###### Art. 16 Ordonnance médicale
 
-812.213
+<sup>1</sup> Sont soumis à ordonnance médicale les dispositifs médicaux pour l’usage personnel susceptibles de mettre en danger la santé humaine, même s’ils sont utilisés dans les règles de l’art, ainsi que les dispositifs médicaux contenant des médicaments soumis à ordonnance médicale.
 
-Substances thérapeutiques
+<sup>2</sup> L’institut établit par voie d’ordonnance une liste des catégories de dispositifs médicaux soumis à ordonnance médicale.
 
-2 Il informe les cantons et les autorités compétentes des Etats contractants, selon les
+###### Art. 17 Remise
 
-besoins, des incidents graves. Il les informe dans tous les cas des retraits effectués et
-des autres mesures de sécurité concernant les produits mis sur le marché.
-3 Au besoin, l’institut publie de manière appropriée les retraits et les autres mesures
-de sécurité concernant les produits mis sur le marché.
+<sup>1</sup> La remise de dispositifs médicaux doit correspondre à l’emploi prévu et aux informations fournies par le responsable de la première mise sur le marché.
 
-Section 6
-Dispositions particulières concernant l’utilisation
-des dispositifs médicaux
-Art. 16
+<sup>2</sup> Les dispositifs médicaux soumis à ordonnance médicale, les dispositifs médicaux pour usage personnel achetés en libre service et n’appartenant pas à la classe I ainsi que les dispositifs médicaux d’autodiagnostic in vitro ne peuvent être remis que si le point de remise est à même de garantir un conseil spécialisé et qu’il satisfait aux exigences relatives à l’exploitation.
 
-Ordonnance médicale
+<sup>3</sup> La remise au public de dispositifs médicaux destinés au diagnostic in vitro des maladies humaines transmissibles est interdite. L’institut peut accorder des dérogations dans l’intérêt de la santé publique.
 
-1 Sont soumis à ordonnance médicale les dispositifs médicaux pour l’usage person-
+<sup>4</sup> La remise de dispositifs médicaux de diagnostic in vitro fabriqués dans l’établissement est interdite.[^86]
 
-nel susceptibles de mettre en danger la santé humaine, même s’ils sont utilisés dans
-les règles de l’art, ainsi que les dispositifs médicaux contenant des médicaments
-soumis à ordonnance médicale.
-2 L’institut établit par voie d’ordonnance une liste des catégories de dispositifs mé-
+###### Art. 18[^87] Utilisation
 
-dicaux soumis à ordonnance médicale.
-Art. 17
+<sup>1</sup> Les groupes de dispositifs médicaux destinés à être utilisés par des professionnels et susceptibles de mettre en danger la santé humaine lorsqu’ils ne sont pas utilisés dans les règles de l’art sont énumérés à l’annexe 6.
 
-Remise
+<sup>2</sup> L’utilisation des groupes de dispositifs médicaux énumérés à l’annexe 6 est soumise aux conditions stipulées dans ladite annexe en matière d’exploitation et de qualifications professionnelles.
 
-1 La remise de dispositifs médicaux doit correspondre à l’emploi prévu et aux in-
+<sup>3</sup> Le département est habilité à adapter l’annexe 6 à l’évolution technique et à y ajouter des groupes de dispositifs médicaux destinés à être utilisés par des professionnels et susceptibles de mettre en danger la santé humaine lorsqu’ils ne sont pas utilisés dans les règles de l’art.
 
-formations fournies par le responsable de la première mise sur le marché.
-2 Les dispositifs médicaux soumis à ordonnance médicale, les dispositifs médicaux
+###### Art. 19[^88] Retraitement
 
-pour usage personnel achetés en libre service et n’appartenant pas à la classe I ainsi
-que les dispositifs médicaux d’autodiagnostic in vitro ne peuvent être remis que si le
-point de remise est à même de garantir un conseil spécialisé et qu’il satisfait aux
-exigences relatives à l’exploitation.
-3 La remise au public de dispositifs médicaux destinés au diagnostic in vitro des
+<sup>1</sup> Tout professionnel utilisant à plusieurs reprises un dispositif médical veillera, avant chaque réutilisation, à en vérifier le bon fonctionnement et s’assurera que le dispositif a subi un retraitement correct.
 
-maladies humaines transmissibles est interdite. L’institut peut accorder des dérogations dans l’intérêt de la santé publique.
-4 La remise de dispositifs médicaux de diagnostic in vitro fabriqués dans l’éta-
+<sup>2</sup> Est réputé retraitement toute mesure de maintenance nécessaire pour préparer à l’utilisation prévue un dispositif médical usagé ou neuf, en particulier des activités comme le nettoyage, la désinfection et la stérilisation.
 
-blissement est interdite.84
-Art. 1885
+<sup>3</sup> Les données relatives au processus et à la validation de la stérilisation doivent être enregistrées.
 
-Utilisation
+<sup>4</sup> Toute personne qui retraite pour des tiers des dispositifs médicaux est tenue de prouver qu’elle a réussi une procédure d’évaluation de la conformité selon l’annexe 3 pour le traitement et la stérilisation des dispositifs médicaux.
 
-1 Les groupes de dispositifs médicaux destinés à être utilisés par des professionnels
+###### Art. 20 Maintenance
 
-et susceptibles de mettre en danger la santé humaine lorsqu’ils ne sont pas utilisés
-dans les règles de l’art sont énumérés à l’annexe 6.
+<sup>1</sup> Tout professionnel utilisant un dispositif médical veille à ce que sa maintenance ainsi que les tests qui y sont associés soient réalisés conformément aux exigences légales.
 
-84
-85
+<sup>2</sup>
 
-22
+La maintenance doit obéir aux principes de l’assurance de la qualité, être planifiée au sein de l’établissement et, être effectuée dans des conditions idoines; elle doit être définie en fonction:
 
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 4037).
+- a. des instructions de maintenance du responsable de la première mise sur le marché;
+- b. des risques inhérents au dispositif considéré et à son utilisation.
 
-Dispositifs médicaux. O
+<sup>3</sup>
 
-812.213
+Les résultats des travaux de maintenance et des tests correspondants, les défauts et les dysfonctionnements constatés ainsi que les mesures prises pour y remédier doivent être consignés, et ce pour les catégories suivantes:
 
-2 L’utilisation des groupes de dispositifs médicaux énumérés à l’annexe 6 est soumise aux conditions stipulées dans ladite annexe en matière d’exploitation et de
-qualifications professionnelles.
-3 Le département est habilité à adapter l’annexe 6 à l’évolution technique et à y
+- a. les dispositifs médicaux actifs;
+- b. les dispositifs médicaux avec fonction de mesure et pouvant être étalonnés.
 
-ajouter des groupes de dispositifs médicaux destinés à être utilisés par des professionnels et susceptibles de mettre en danger la santé humaine lorsqu’ils ne sont pas
-utilisés dans les règles de l’art.
-Art. 1986
+<sup>4</sup> Pour les dispositifs médicaux avec fonction de mesure, les procédures de contrôle visées par l’ordonnance du 15 février 2006 sur les instruments de mesure[^89] peuvent être prévues.[^90]
 
-Retraitement
+###### Art. 20a[^91] Modification
 
-1 Tout
+Toute personne qui modifie ou fait modifier ou qui remet à neuf ou fait remettre à neuf un dispositif médical de manière non conforme au but prévu ou de manière à en modifier les performances doit satisfaire aux exigences régissant la première mise sur le marché.
 
-professionnel utilisant à plusieurs reprises un dispositif médical veillera,
-avant chaque réutilisation, à en vérifier le bon fonctionnement et s’assurera que le
-dispositif a subi un retraitement correct.
+###### Art. 21 Publicité
 
-2 Est réputé retraitement toute mesure de maintenance nécessaire pour préparer à
+<sup>1</sup> La publicité pour les dispositifs médicaux destinés à la remise directe au public ou à l’utilisation directe par le public doit se limiter exclusivement à des allégations correspondant à l’information sur le produit en ce qui concerne son utilisation, ses performances et son efficacité.
 
-l’utilisation prévue un dispositif médical usagé ou neuf, en particulier des activités
-comme le nettoyage, la désinfection et la stérilisation.
-3 Les données relatives au processus et à la validation de la stérilisation doivent être
+<sup>2</sup> Toute information trompeuse concernant l’efficacité ou les performances d’un dispositif médical est interdite.
 
-enregistrées.
-4 Toute personne qui retraite pour des tiers des dispositifs médicaux est tenue de
+<sup>3</sup>
 
-prouver qu’elle a réussi une procédure d’évaluation de la conformité selon
-l’annexe 3 pour le traitement et la stérilisation des dispositifs médicaux.
-Art. 20
+Il est interdit de faire de la publicité auprès du public pour les dispositifs médicaux:
 
-Maintenance
+- a. soumis à ordonnance médicale;
+- b. destinés à être utilisés exclusivement par des professionnels.
 
-1 Tout professionnel utilisant un dispositif médical veille à ce que sa maintenance
+###### Art. 22 Importation et exportation
 
-ainsi que les tests qui y sont associés soient réalisés conformément aux exigences
-légales.
-2 La maintenance doit obéir aux principes de l’assurance de la qualité, être planifiée
+<sup>1</sup> L’institut peut délivrer, sur production des preuves requises, un certificat d’exportation au sens de l’art. 50, al. 2, LPTh pour l’exportation de dispositifs médicaux vers un État tiers.
 
-au sein de l’établissement et, être effectuée dans des conditions idoines; elle doit être
-définie en fonction:
-a.
+<sup>2</sup> Il peut délivrer, sur production des documents requis, un certificat d’importation si un État tiers exige une preuve confirmant que le dispositif médical considéré est autorisé à être mis sur le marché en Suisse.
 
-des instructions de maintenance du responsable de la première mise sur le
-marché;
+<sup>3</sup> Dans les cas dûment motivés, il peut lier l’octroi d’un certificat à certaines conditions.
 
-b.
+<sup>4</sup>
 
-des risques inhérents au dispositif considéré et à son utilisation.
+Il révoque un certificat:
 
-3 Les résultats des travaux de maintenance et des tests correspondants, les défauts et
+- a. s’il a été délivré sur la base de faux documents;
+- b. si les dispositifs concernés ne bénéficient plus des déclarations de conformité requises ni des certificats de conformité correspondants ou s’ils tombent sous le coup d’une interdiction d’importation ou d’exportation;
+- c. si le dispositif médical concerné présente un danger pour la santé des utilisateurs, des patients ou de tiers.
 
-les dysfonctionnements constatés ainsi que les mesures prises pour y remédier doivent être consignés, et ce pour les catégories suivantes:
+# Section 6a[^92] Mise sur le marché de produits conformes au RDM ou au RDIV
 
-86
+###### Art. 22a
 
-a.
+Les produits qui remplissent les exigences du RDM[^93] ou du RDIV[^94] peuvent être mis sur le marché en Suisse.
 
-les dispositifs médicaux actifs;
+# Section 7 Contrôle dans le cadre de la surveillance du marché
 
-b.
+###### Art. 23 Principe
 
-les dispositifs médicaux avec fonction de mesure et pouvant être étalonnés.
+<sup>1</sup> Le contrôle s’inscrivant dans le cadre de la surveillance du marché (contrôle ultérieur) a pour but d’assurer que les dispositifs médicaux mis sur le marché, les procédures de mise sur le marché, l’observation des produits et l’utilisation des dispositifs médicaux sont conformes aux dispositions de la présente ordonnance. Le contrôle ultérieur porte également sur les dispositifs médicaux qui sont mis sur le marché dans un État contractant par quiconque ayant son siège en Suisse, de même que sur la procédure de mise sur le marché et l’observation desdits dispositifs.[^95]
 
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
+<sup>2</sup> Le contrôle ultérieur est effectué par prise d’échantillons ou à la suite d’incidents graves.
 
-23
+###### Art. 24 Organes
 
-812.213
+<sup>1</sup> L’institut pourvoit au contrôle ultérieur des dispositifs médicaux. La compétence d’autres services fédéraux ou institutions est réservée en ce qui concerne certains aspects de ce contrôle.
 
-Substances thérapeutiques
+<sup>2</sup>
 
-4 Pour les dispositifs médicaux avec fonction de mesure, les procédures de contrôle
+Les cantons se chargent du contrôle ultérieur:
 
-visées par l’ordonnance du 15 février 2006 sur les instruments de mesure87 peuvent
-être prévues.88
-Art. 20a89
+- a. dans les commerces de détail et les points de remise;
+- b. de la fabrication artisanale des dispositifs sur mesure, ainsi que des systèmes et des unités de traitement;
+- c. de la maintenance et du retraitement des dispositifs médicaux par les professionnels qui s’en servent, hormis dans les hôpitaux.[^96]
 
-Modification
+<sup>3</sup> L’institut pourvoit aussi au contrôle des produits mis sur le marché en vertu de l’art. 22*a*. Le contrôle et à la surveillance du marché pour ces produits sont régis par les art. 23 à 27.[^97]
 
-Toute personne qui modifie ou fait modifier ou qui remet à neuf ou fait remettre à
-neuf un dispositif médical de manière non conforme au but prévu ou de manière à en
-modifier les performances doit satisfaire aux exigences régissant la première mise
-sur le marché.
-Art. 21
+###### Art. 25 Organe de coordination
 
-Publicité
+<sup>1</sup>
 
-1 La publicité pour les dispositifs médicaux destinés à la remise directe au public ou
+L’institut peut mettre en place un organe de coordination. Celui-ci:
 
-à l’utilisation directe par le public doit se limiter exclusivement à des allégations
-correspondant à l’information sur le produit en ce qui concerne son utilisation, ses
-performances et son efficacité.
-2 Toute information trompeuse concernant l’efficacité ou les performances d’un dis-
+- a. coordonne le contrôle ultérieur et, le cas échéant, la vérification des fonctions de mesure des dispositifs médicaux ainsi que la notification des décisions prises par différentes autorités;
+- b. fait office de centre d’information pour toute question ou déclaration[^98] ayant trait aux dispositifs médicaux;
+- c. communique aux organes chargés du contrôle ultérieur au cas par cas les déclarations effectuées selon la procédure définie à l’art. 6.
 
-positif médical est interdite.
-3 Il est interdit de faire de la publicité auprès du public pour les dispositifs médicaux:
+<sup>2</sup> Les autorités assumant des tâches d’exécution dans le domaine des dispositifs médicaux sont représentées au sein de l’organe de coordination. L’institut en assume la présidence et le secrétariat.
 
-a.
+<sup>3</sup> Les autres autorités assumant des tâches d’exécution informent l’institut de leurs activités en relation avec le contrôle ultérieur des dispositifs médicaux.
 
-soumis à ordonnance médicale;
+###### Art. 26 Attributions
 
-b.
+Afin de vérifier la conformité des dispositifs médicaux, les organes chargés du contrôle ultérieur peuvent, à titre gratuit:
 
-destinés à être utilisés exclusivement par des professionnels.
+- a. exiger les preuves et les informations nécessaires;
+- b. prélever des échantillons;
+- c. faire procéder à des contrôles;
+- d.[^99] pénétrer, pendant les heures usuelles de travail, dans les locaux commerciaux des personnes tenues de renseigner ainsi que visiter leurs installations;
+- e.[^100] demander à voir leurs documents et exiger que ceux-ci ou des compléments d’information soient rédigés dans l’une des langues officielles ou en anglais.
 
-Art. 22
+###### Art. 26a[^101] Traitement des données personnelles
 
-Importation et exportation
+<sup>1</sup> Les organes compétents en matière d’exécution sont habilités à traiter les données personnelles dont ils ont besoin pour accomplir toutes les tâches que leur confère la présente ordonnance. Ils peuvent aussi traiter les données relatives à la santé, qui sont recueillies dans le cadre de la surveillance officielle du marché (art. 58 et 59 LPTh).
 
-1 L’institut peut délivrer, sur production des preuves requises, un certificat d’expor-
+<sup>2</sup> Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992 sur la protection des données[^102].
 
-tation au sens de l’art. 50, al. 2, LPTh pour l’exportation de dispositifs médicaux
-vers un Etat tiers.
-2 Il peut délivrer, sur production des documents requis, un certificat d’importation si
+###### Art. 26b[^103] Obligation de collaborer et d’informer
 
-un Etat tiers exige une preuve confirmant que le dispositif médical considéré est
-autorisé à être mis sur le marché en Suisse.
-3 Dans les cas dûment motivés, il peut lier l’octroi d’un certificat à certaines condi-
+Le responsable de la première mise sur le marché d’un dispositif médical en Suisse ou dans un État contractant et toute personne qui met le produit ultérieurement sur le marché sont tenus de collaborer lors de l’exécution. Ils doivent notamment fournir gratuitement toutes les informations requises aux organes d’exécution, de même que tous les documents et attestations nécessaires.
 
-tions.
-4 Il révoque un certificat:
+###### Art. 27 Mesures administratives
 
-87
-88
-89
+<sup>1</sup> Si un dispositif médical s’avère non conforme aux prescriptions légales, l’autorité compétente notifie au responsable de sa mise sur le marché le résultat de la procédure de contrôle et lui donne l’occasion de s’exprimer à ce sujet. L’autorité peut ordonner des mesures. Le cas échéant, elle accorde un délai approprié pour leurs mises en œuvre.
 
-24
+<sup>2</sup> S’il existe un soupçon fondé qu’un dispositif médical, même conforme aux prescriptions légales, présente un danger immédiat et grave pour la santé ou la sécurité des patients, des utilisateurs ou de tiers, les organes d’exécution concernés prennent immédiatement les dispositions nécessaires pour retirer le dispositif du marché, interdire sa mise sur le marché ou le mettre sous séquestre. L’institut prend ensuite les mesures nécessaires conformément à l’art. 66 LPTh. Si la protection de la population l’exige, il prend les mesures sous la forme d’une décision de portée générale.[^104]
 
-a.
+# Section 7a Exécution[^105]
 
-s’il a été délivré sur la base de faux documents;
+###### Art. 27a[^106] Modification des annexes
 
-b.
+<sup>1</sup> Le Département fédéral de l’intérieur peut adapter les annexes de la présente ordonnance à l’évolution des normes internationales ou des connaissances techniques.
 
-si les dispositifs concernés ne bénéficient plus des déclarations de conformité requises ni des certificats de conformité correspondants ou s’ils tombent sous le coup d’une interdiction d’importation ou d’exportation;
+<sup>2</sup> Il procède aux adaptations susceptibles de constituer des entraves techniques au commerce avec l’accord du Département fédéral de l’économie, de la formation et de la recherche.
 
-RS 941.210
-Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
-(RO 2015 999).
-Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
+###### Art. 27b[^107] Harmonisation de l’exécution
 
-Dispositifs médicaux. O
+L’institut exécute les dispositions de la section 4*a* en respectant les actes d’exécution mentionnés à l’annexe 7 qui ont été adoptés par la Commission européenne en vertu du RDM[^108] ou du RDIV[^109].
 
-c.
+###### Art. 27c[^110] Collaboration au sein de groupes d’experts européens
 
-812.213
+L’institut peut nommer des experts appelés à participer à des groupes d’experts de la Commission européenne ou des États membres de l’UE.
 
-si le dispositif médical concerné présente un danger pour la santé des utilisateurs, des patients ou de tiers.
+###### Art. 27d[^111] Laboratoires spécialisés et laboratoires de référence en Suisse
 
-Section 6a90
-Mise sur le marché de produits conformes au RDM ou au RDIV
-Art. 22a
-Les produits qui remplissent les exigences du RDM91 ou du RDIV92 peuvent être
-mis sur le marché en Suisse.
+<sup>1</sup> Les laboratoires qui veulent être considérés comme laboratoires spécialisés désignés par la Commission européenne au sens de l’art. 106, par. 7, RDM[^112] ou comme laboratoires de référence au sens de l’art. 100 RDIV[^113] peuvent en faire la demande auprès de l’institut.
 
-Section 7
+<sup>2</sup>
 
-Contrôle dans le cadre de la surveillance du marché
+Ils doivent prouver à l’institut, notamment:
 
-Art. 23
+- a. qu’ils remplissent les critères énoncés à l’art. 106, par. 8, RDM ou à l’art. 100, par. 4, RDIV, et
+- b. qu’ils sont en mesure d’assumer les tâches mentionnées à l’art. 106, par. 10, RDM ou à l’art. 100, par. 2, RDIV.
 
-Principe
+<sup>3</sup>
 
-1 Le contrôle s’inscrivant dans le cadre de la surveillance du marché (contrôle ulté-
+Les laboratoires spécialisés doivent exercer dans l’un des domaines suivants:
 
-rieur) a pour but d’assurer que les dispositifs médicaux mis sur le marché, les procédures de mise sur le marché, l’observation des produits et l’utilisation des dispositifs
-médicaux sont conformes aux dispositions de la présente ordonnance. Le contrôle
-ultérieur porte également sur les dispositifs médicaux qui sont mis sur le marché
-dans un Etat contractant par quiconque ayant son siège en Suisse, de même que sur
-la procédure de mise sur le marché et l’observation desdits dispositifs.93
-2 Le contrôle ultérieur est effectué par prise d’échantillons ou à la suite d’incidents
-graves.
+- a. caractérisation physico-chimique;
+- b. méthodes d’essai microbiologiques, méthodes d’essai de biocompatibilité, méthodes d’essai mécaniques, électriques ou électroniques ou méthodes d’essai biologiques non cliniques et toxicologiques.
 
-Art. 24
+<sup>4</sup> Lorsque les conditions sont remplies, l’institut propose le laboratoire comme laboratoire spécialisé ou laboratoire de référence à la Commission européenne.
 
-Organes
+# Section 8 Dispositions finales
 
-1 L’institut pourvoit au contrôle ultérieur des dispositifs médicaux. La compétence
-
-d’autres services fédéraux ou institutions est réservée en ce qui concerne certains
-aspects de ce contrôle.
-2 Les cantons se chargent du contrôle ultérieur:
-
-90
-91
-92
-93
-94
-
-a.
-
-dans les commerces de détail et les points de remise;
-
-b.
-
-de la fabrication artisanale des dispositifs sur mesure, ainsi que des systèmes
-et des unités de traitement;
-
-c.
-
-de la maintenance et du retraitement des dispositifs médicaux par les professionnels qui s’en servent, hormis dans les hôpitaux.94
-Introduite par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Cf. note de bas de page relative à l’art. 13b.
-Cf. note de bas de page relative à l’art. 13b.
-Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 4037).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-
-25
-
-812.213
-
-Substances thérapeutiques
-
-3 L’institut pourvoit aussi au contrôle des produits mis sur le marché en vertu de
-
-l’art. 22a. Le contrôle et à la surveillance du marché pour ces produits sont régis par
-les art. 23 à 27.95
-Art. 25
-
-Organe de coordination
-
-1 L’institut peut mettre en place un organe de coordination. Celui-ci:
-
-a.
-
-coordonne le contrôle ultérieur et, le cas échéant, la vérification des fonctions de mesure des dispositifs médicaux ainsi que la notification des décisions prises par différentes autorités;
-
-b.
-
-fait office de centre d’information pour toute question ou déclaration96 ayant
-trait aux dispositifs médicaux;
-
-c.
-
-communique aux organes chargés du contrôle ultérieur au cas par cas les déclarations effectuées selon la procédure définie à l’art. 6.
-
-2 Les autorités assumant des tâches d’exécution dans le domaine des dispositifs
-
-médicaux sont représentées au sein de l’organe de coordination. L’institut en assume
-la présidence et le secrétariat.
-3 Les autres autorités assumant des tâches d’exécution informent l’institut de leurs
-
-activités en relation avec le contrôle ultérieur des dispositifs médicaux.
-Art. 26
-
-Attributions
-
-Afin de vérifier la conformité des dispositifs médicaux, les organes chargés du
-contrôle ultérieur peuvent, à titre gratuit:
-a.
-
-exiger les preuves et les informations nécessaires;
-
-b.
-
-prélever des échantillons;
-
-c.
-
-faire procéder à des contrôles;
-
-d.97 pénétrer, pendant les heures usuelles de travail, dans les locaux commerciaux des personnes tenues de renseigner ainsi que visiter leurs installations;
-e.98 demander à voir leurs documents et exiger que ceux-ci ou des compléments
-d’information soient rédigés dans l’une des langues officielles ou en anglais.
-
-95
-96
-97
-98
-
-26
-
-Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Nouvelle expression selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le
-1er avr. 2010 (RO 2010 1215). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010
-(RO 2010 1215).
-
-Dispositifs médicaux. O
-
-Art. 26a99
-
-812.213
-
-Traitement des données personnelles
-
-1 Les organes compétents en matière d’exécution sont habilités à traiter les données
-
-personnelles dont ils ont besoin pour accomplir toutes les tâches que leur confère la
-présente ordonnance. Ils peuvent aussi traiter les données relatives à la santé, qui
-sont recueillies dans le cadre de la surveillance officielle du marché (art. 58 et 59
-LPTh).
-2 Le traitement des données personnelles est soumis à la loi fédérale du 19 juin 1992
-
-sur la protection des données100.
-Art. 26b101
-
-Obligation de collaborer et d’informer
-
-Le responsable de la première mise sur le marché d’un dispositif médical en Suisse
-ou dans un Etat contractant et toute personne qui met le produit ultérieurement sur le
-marché sont tenus de collaborer lors de l’exécution. Ils doivent notamment fournir
-gratuitement toutes les informations requises aux organes d’exécution, de même que
-tous les documents et attestations nécessaires.
-Art. 27
-
-Mesures administratives
-
-1 Si un dispositif médical s’avère non conforme aux prescriptions légales, l’autorité
-
-compétente notifie au responsable de sa mise sur le marché le résultat de la procédure de contrôle et lui donne l’occasion de s’exprimer à ce sujet. L’autorité peut
-ordonner des mesures. Le cas échéant, elle accorde un délai approprié pour leurs
-mises en œuvre.
-2 S’il existe un soupçon fondé qu’un dispositif médical, même conforme aux pres-
-
-criptions légales, présente un danger immédiat et grave pour la santé ou la sécurité
-des patients, des utilisateurs ou de tiers, les organes d’exécution concernés prennent
-immédiatement les dispositions nécessaires pour retirer le dispositif du marché,
-interdire sa mise sur le marché ou le mettre sous séquestre. L’institut prend ensuite
-les mesures nécessaires conformément à l’art. 66 LPTh. Si la protection de la population l’exige, il prend les mesures sous la forme d’une décision de portée générale.102
-
-99
-
-Introduit par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004
-(RO 2004 4037).
-100 RS 235.1
-101 Introduit par le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le
-domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
-102 Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
-dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
-(RO 2010 2749).
-
-27
-
-812.213
-
-Substances thérapeutiques
-
-Section 7a
-
-Exécution103
-
-Art. 27a104
-
-Modification des annexes
-
-1 Le Département fédéral de l’intérieur peut adapter les annexes de la présente
-
-ordonnance à l’évolution des normes internationales ou des connaissances techniques.
-2 Il procède aux adaptations susceptibles de constituer des entraves techniques au
-
-commerce avec l’accord du Département fédéral de l’économie, de la formation et
-de la recherche.
-Art. 27b105
-
-Harmonisation de l’exécution
-
-L’institut exécute les dispositions de la section 4a en respectant les actes d’exécution
-mentionnés à l’annexe 7 qui ont été adoptés par la Commission européenne en vertu
-du RDM106 ou du RDIV107.
-Art. 27c108
-
-Collaboration au sein de groupes d’experts européens
-
-L’institut peut nommer des experts appelés à participer à des groupes d’experts de la
-Commission européenne ou des États membres de l’UE.
-Art. 27d109
-
-Laboratoires spécialisés et laboratoires de référence en Suisse
-
-1 Les laboratoires qui veulent être considérés comme laboratoires spécialisés dési-
-
-gnés par la Commission européenne au sens de l’art. 106, par. 7, RDM110 ou comme
-laboratoires de référence au sens de l’art. 100 RDIV111 peuvent en faire la demande
-auprès de l’institut.
-2 Ils doivent prouver à l’institut, notamment:
-
-103
-104
-105
-106
-107
-108
-109
-110
-111
-
-28
-
-a.
-
-qu’ils remplissent les critères énoncés à l’art. 106, par. 8, RDM ou à
-l’art. 100, par. 4, RDIV, et
-
-b.
-
-qu’ils sont en mesure d’assumer les tâches mentionnées à l’art. 106, par. 10,
-RDM ou à l’art. 100, par. 2, RDIV.
-
-Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015
-(RO 2015 999).
-Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Cf. note de bas de page relative à l’art. 13b.
-Cf. note de bas de page relative à l’art. 13b.
-Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Cf. note de bas de page relative à l’art. 13b.
-Cf. note de bas de page relative à l’art. 13b.
-
-Dispositifs médicaux. O
-
-812.213
-
-3 Les laboratoires spécialisés doivent exercer dans l’un des domaines suivants:
-
-a.
-
-caractérisation physico-chimique;
-
-b.
-
-méthodes d’essai microbiologiques, méthodes d’essai de biocompatibilité,
-méthodes d’essai mécaniques, électriques ou électroniques ou méthodes
-d’essai biologiques non cliniques et toxicologiques.
-
-4 Lorsque
-
-les conditions sont remplies, l’institut propose le laboratoire comme
-laboratoire spécialisé ou laboratoire de référence à la Commission européenne.
-
-Section 8
-
-Dispositions finales
-
-Art. 28
-
-Abrogation du droit en vigueur
+###### Art. 28 Abrogation du droit en vigueur
 
 Les actes législatifs suivants sont abrogés:
-a.
 
-l’ordonnance du 24 janvier 1996 sur les dispositifs médicaux112;
+- a. l’ordonnance du 24 janvier 1996 sur les dispositifs médicaux[^114];
+- b. l’ordonnance du 24 février 1993 concernant les trousses de diagnostic in vitro[^115].
 
-b.
+###### Art. 29[^116] Dispositions transitoires concernant la modification du 25 octobre 2017
 
-l’ordonnance du 24 février 1993 concernant les trousses de diagnostic in vitro113.
+<sup>1</sup> Les certificats visés à l’art. 12, al. 1, pour les dispositifs médicaux de diagnostic in vitro peuvent être délivrés jusqu’au 25 mai 2022. Tous les certificats visés à l’art. 12, al. 1, perdent leur validité au plus tard le 27 mai 2024.[^117]
 
-Art. 29114
+<sup>2</sup> Les organes d’évaluation de la conformité désignés en vertu de la section 4*a* peuvent appliquer la procédure d’évaluation de la conformité selon le RDM[^118] et le RDIV[^119] et délivrer les certificats correspondants à partir du 26 novembre 2017.
 
-Dispositions transitoires concernant la modification
-du 25 octobre 2017
+###### Art. 30 Entrée en vigueur
 
-1 Les certificats visés à l’art. 12, al. 1, peuvent être délivrés jusqu’au 27 mai 2020.
-
-Leur validité échoit toutefois au plus tard le 27 mai 2024.
-2 Les organes d’évaluation de la conformité désignés en vertu de la section 4a peu-
-
-vent appliquer la procédure d’évaluation de la conformité selon le RDM115 et le
-RDIV116 et délivrer les certificats correspondants à partir du 26 novembre 2017.
-Art. 30
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2002.
-
-112
-113
-114
-
-[RO 1996 987 1868, 1998 1496 ch. I et II]
-[RO 1993 967 1350, 1996 2348]
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-115 Cf. note de bas de page relative à l’art. 13b.
-116 Cf. note de bas de page relative à l’art. 13b.
-
-29
-
-812.213
-
-Substances thérapeutiques
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002.
 
 Annexe 1
+
 (art. 8, al. 1)
 
-Marque de conformité
+# Marque de conformité
+
 La représentation graphique de la marque de conformité est la suivante:
 
-MD
-Si la conformité a été établie par un organe d’évaluation, le numéro d’identification
-dudit organe est ajouté en regard de la marque de conformité.
+[Bild]
 
-MD nnnnn
+Si la conformité a été établie par un organe d’évaluation, le numéro d’identification dudit organe est ajouté en regard de la marque de conformité.
 
-30
+[Bild]
 
-812.213
+Annexe 2
 
-Dispositifs médicaux. O
-
-Annexe 2117
 (art. 8, al. 1)
-La marque de conformité suivante est définie dans les directives 93/42/CEE118,
-annexe XII, 98/79/CE119, annexe X, et 90/385/CEE120, annexe 9. La représentation
-graphique revêt un caractère informatif.
 
-Si la conformité a été établie par un organe d’évaluation, le numéro d’identification
-dudit organe est ajouté en regard de la marque de conformité.
+La marque de conformité suivante est définie dans les directives 93/42/CEE[^120], annexe XII, 98/79/CE[^121], annexe X, et 90/385/CEE[^122], annexe 9. La représentation graphique revêt un caractère informatif.
 
-nnnn
+[Bild]
 
-117
+Si la conformité a été établie par un organe d’évaluation, le numéro d’identification dudit organe est ajouté en regard de la marque de conformité.
 
-Nouvelle teneur selon le ch. III al. 2 de l’O du 24 mars 2010 (RO 2010 1215). Mise à jour
-selon le ch. II al. 3 de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-118 Cf. note de bas de page relative à l’art. 4, al 1, let. a.
-119 Cf. note de bas de page relative à l’art. 4, al 1, let. b.
-120 Cf. note de bas de page relative à l’art. 4, al 1, let. c.
+[Bild][Bild]
 
-31
+Annexe 3
 
-812.213
-
-Substances thérapeutiques
-
-Annexe 3121
 (art. 10, al. 1)
 
-Les procédures d’évaluation de la conformité
-1. Le responsable de la première mise sur le marché veille à l’application de la
-procédure d’évaluation de la conformité et à l’établissement de la déclaration de
-conformité. Les définitions et les procédures à suivre figurent:
-a.
+# Les procédures d’évaluation de la conformité
 
-dans les annexes 2 à 5 de la directive 90/385/CEE pour les dispositifs médicaux implantables actifs122;
+1. Le responsable de la première mise sur le marché veille à l’application de la procédure d’évaluation de la conformité et à l’établissement de la déclaration de conformité. Les définitions et les procédures à suivre figurent:
 
-b.
-
-dans les annexes II à X de la directive 93/42/CEE pour les dispositifs médicaux classiques123;
-
-c.
-
-dans les annexes II à VIII de la directive 98/79/CE pour les dispositifs médicaux de diagnostic in vitro124.
+- a. dans les annexes 2 à 5 de la directive 90/385/CEE pour les dispositifs médicaux implantables actifs[^123];
+- b. dans les annexes II à X de la directive 93/42/CEE pour les dispositifs médicaux classiques[^124];
+- c. dans les annexes II à VIII de la directive 98/79/CE pour les dispositifs médicaux de diagnostic in vitro[^125].
 
 2. Un organe d’évaluation de la conformité doit être consulté:
-a.
 
-conformément à la directive 90/385/CEE pour les dispositifs médicaux implantables actifs;
-
-b.
-
-conformément à la directive 93/42/CEE pour les dispositifs médicaux classiques des classes IIa, IIb et III;
-
-c.
-
-pour les dispositifs médicaux d’autodiagnostic in vitro;
-
-cbis. pour les dispositifs médicaux de diagnostic in vitro selon l’annexe II de la
-directive 98/79/CE, même s’ils sont fabriqués dans l’établissement (excepté
-pour les produits selon le ch. 3, let. b);
-d.
-
-pour les dispositifs médicaux classiques de la classe I, s’ils sont stériles ou
-avec fonction de mesure.
+- a. conformément à la directive 90/385/CEE pour les dispositifs médicaux implantables actifs;
+- b. conformément à la directive 93/42/CEE pour les dispositifs médicaux classiques des classes II*a*, II*b* et III;
+- c. pour les dispositifs médicaux d’autodiagnostic in vitro;
+- c<sup>bis</sup>. pour les dispositifs médicaux de diagnostic in vitro selon l’annexe II de la directive 98/79/CE, même s’ils sont fabriqués dans l’établissement (excepté pour les produits selon le ch. 3, let. b);
+- d. pour les dispositifs médicaux classiques de la classe I, s’ils sont stériles ou avec fonction de mesure.
 
 3. Aucun organe d’évaluation de la conformité ne doit être consulté pour:
 
-121
+- a. les autres dispositifs médicaux classiques de la classe I (non stériles ou sans fonction de mesure);
+- b.
+  les dispositifs médicaux de diagnostic in vitro selon l’annexe II de la directive 98/79/CE, si:
+  - 1. l’établissement fabricant a été désigné comme laboratoire national de référence ou est un laboratoire disposant de qualifications équivalentes; et
+  - 2. aucune spécification technique commune n’existe pour ce produit.
+- b<sup>bis</sup>. pour les autres dispositifs médicaux de diagnostic in vitro qui ne sont pas concernés par le ch. 2.
+- c. tous les dispositifs médicaux destinés à des essais cliniques ou à l’évaluation des performances;
+- d. les dispositifs sur mesure.
 
-a.
+4. Si un fournisseur assemble un système ou une unité de traitement, il doit produire une déclaration attestant:
 
-les autres dispositifs médicaux classiques de la classe I (non stériles ou sans
-fonction de mesure);
+- a. que la compatibilité réciproque des composants est établie et a été vérifiée conformément aux instructions du responsable de la mise sur le marché;
+- b. que les instructions d’utilisation, y compris celles du responsable de la mise sur le marché, sont jointes au système ou à l’unité de traitement, et
+- c. que toutes les activités concernées font l’objet d’une surveillance interne appropriée.
 
-b.
+5. Évaluation de la conformité des dispositifs médicaux classiques de la classe I:
 
-les dispositifs médicaux de diagnostic in vitro selon l’annexe II de la directive 98/79/CE, si:
-1. l’établissement fabricant a été désigné comme laboratoire national de
-référence ou est un laboratoire disposant de qualifications équivalentes;
-et
+L’évaluation de la conformité doit être effectuée conformément à l’annexe VII de la directive 93/42/CEE; la déclaration de conformité requise doit être établie avant la première mise sur le marché du dispositif.
 
-Mise à jour selon le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037) , le ch. III al. 1 de l’O
-du 24 mars 2010 (RO 2010 1215) et le ch. II al. 4 de l’O du 25 oct. 2017, en vigueur
-depuis le 26 nov. 2017 (RO 2017 5935).
-122 JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-123 JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE,
-JO L 247 du 21.9.2007, p. 21.
-124 Cf. note de bas de page relative à l’art. 4, al 1, let. b.
+6. Évaluation de la conformité des dispositifs médicaux classiques de la classe II*a*:
 
-32
+L’évaluation de la conformité doit être effectuée selon l’une des procédures définies par la directive 93/42/CEE, à savoir:
 
-Dispositifs médicaux. O
+- a.
+  la procédure de déclaration CE de conformité selon l’annexe VII de cette directive, en liaison avec la procédure:
+  - 1. de vérification CE selon l’annexe IV;
+  - 2. de déclaration CE de conformité (assurance de la qualité de la production) selon l’annexe V, ou
+  - 3. de déclaration CE de conformité (assurance de la qualité des produits) selon l’annexe VI;
+- b. la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe II de cette directive); en pareil cas, le ch. 4 de l’annexe II n’est pas applicable.
 
-2.
+La déclaration de conformité requise doit être établie avant la première mise sur le marché du dispositif.
 
-812.213
+7. Évaluation de la conformité des dispositifs médicaux classiques de la classe II*b*:
 
-aucune spécification technique commune n’existe pour ce produit.
+L’évaluation de la conformité doit être effectuée selon l’une des procédures définies par la directive 93/42/CEE, à savoir:
 
-bbis. pour les autres dispositifs médicaux de diagnostic in vitro qui ne sont pas
-concernés par le ch. 2.
-c.
+- a. la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe II de cette directive); en pareil cas, le ch. 4 de l’annexe II n’est pas applicable;
+- b.
+  la procédure CE d’examen de type selon l’annexe III de cette directive, en liaison avec la procédure:
+  - 1. de vérification CE selon l’annexe IV;
+  - 2. de déclaration CE de conformité (assurance de la qualité de la production) selon l’annexe V, ou
+  - 3. de déclaration CE de conformité (assurance de la qualité des produits) selon l’annexe VI.
 
-tous les dispositifs médicaux destinés à des essais cliniques ou à l’évaluation
-des performances;
+La déclaration de conformité requise doit être établie avant la première mise sur le marché du dispositif.
 
-d.
+8. Évaluation de la conformité des dispositifs médicaux classiques de la classe III:
 
-les dispositifs sur mesure.
+L’évaluation de la conformité doit être effectuée selon l’une des procédures définies par la directive 93/42/CEE, à savoir:
 
-4. Si un fournisseur assemble un système ou une unité de traitement, il doit produire
-une déclaration attestant:
-a.
+- a. la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe II de cette directive);
+- b.
+  la procédure CE d’examen de type selon l’annexe III de cette directive, en liaison avec la procédure:
+  - 1. de vérification CE selon l’annexe IV, ou
+  - 2. de déclaration CE de conformité selon l’annexe V.
 
-que la compatibilité réciproque des composants est établie et a été vérifiée
-conformément aux instructions du responsable de la mise sur le marché;
+La déclaration de conformité requise doit être établie avant la première mise sur le marché du dispositif.
 
-b.
+9. Évaluation de la conformité des dispositifs médicaux implantables actifs:
 
-que les instructions d’utilisation, y compris celles du responsable de la mise
-sur le marché, sont jointes au système ou à l’unité de traitement, et
+L’évaluation de la conformité doit être effectuée selon l’une des procédures définies par la directive 90/385/CEE, à savoir:
 
-c.
+- a. la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe II de cette directive);
+- b.
+  la procédure CE d’examen de type selon l’annexe III de cette directive, en liaison avec la procédure:
+  - 1. de vérification CE selon l’annexe IV, ou
+  - 2. de déclaration CE de conformité selon l’annexe V.
 
-que toutes les activités concernées font l’objet d’une surveillance interne appropriée.
+La déclaration de conformité requise doit être établie avant la première mise sur le marché du dispositif.
 
-5. Evaluation de la conformité des dispositifs médicaux classiques de la classe I:
-L’évaluation de la conformité doit être effectuée conformément à l’annexe VII de la
-directive 93/42/CEE; la déclaration de conformité requise doit être établie avant la
-première mise sur le marché du dispositif.
-6. Evaluation de la conformité des dispositifs médicaux classiques de la classe IIa:
-L’évaluation de la conformité doit être effectuée selon l’une des procédures définies
-par la directive 93/42/CEE, à savoir:
-a.
+10. Évaluation de la conformité des dispositifs sur mesure et des dispositifs médicaux destinés aux essais cliniques, toutes classes confondues:
 
-la procédure de déclaration CE de conformité selon l’annexe VII de cette
-directive, en liaison avec la procédure:
-1. de vérification CE selon l’annexe IV;
-2. de déclaration CE de conformité (assurance de la qualité de la production) selon l’annexe V, ou
-3. de déclaration CE de conformité (assurance de la qualité des produits)
-selon l’annexe VI;
+L’évaluation de la conformité doit être effectuée selon la procédure définie à l’annexe VIII de la directive 93/42/CEE ou, pour les dispositifs médicaux implantables actifs, selon l’annexe VI de la directive 90/385/CEE.
 
-b.
+11. Évaluation de la conformité de tous les dispositifs médicaux de diagnostic in vitro, excepté les dispositifs visés à l’annexe II de la directive 98/79/CE, les dispositifs d’autodiagnostic et les dispositifs destinés à l’évaluation des performances:
 
-la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe II de cette directive); en pareil cas, le
-ch. 4 de l’annexe II n’est pas applicable.
+L’évaluation de la conformité doit être effectuée selon la procédure définie à l’annexe III de la directive 98/79/CE. La déclaration de conformité requise doit être établie avant la première mise sur le marché du dispositif.
 
-La déclaration de conformité requise doit être établie avant la première mise sur le
-marché du dispositif.
-7. Evaluation de la conformité des dispositifs médicaux classiques de la classe IIb:
-L’évaluation de la conformité doit être effectuée selon l’une des procédures définies
-par la directive 93/42/CEE, à savoir:
+12. Évaluation de la conformité des dispositifs médicaux d’autodiagnostic in vitro:
 
-33
-
-812.213
-
-Substances thérapeutiques
-
-a.
-
-la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe II de cette directive); en pareil cas, le
-ch. 4 de l’annexe II n’est pas applicable;
-
-b.
-
-la procédure CE d’examen de type selon l’annexe III de cette directive, en
-liaison avec la procédure:
-1. de vérification CE selon l’annexe IV;
-2. de déclaration CE de conformité (assurance de la qualité de la production) selon l’annexe V, ou
-3. de déclaration CE de conformité (assurance de la qualité des produits)
-selon l’annexe VI.
-
-La déclaration de conformité requise doit être établie avant la première mise sur le
-marché du dispositif.
-8. Evaluation de la conformité des dispositifs médicaux classiques de la classe III:
-L’évaluation de la conformité doit être effectuée selon l’une des procédures définies
-par la directive 93/42/CEE, à savoir:
-a.
-
-la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe II de cette directive);
-
-b.
-
-la procédure CE d’examen de type selon l’annexe III de cette directive, en
-liaison avec la procédure:
-1. de vérification CE selon l’annexe IV, ou
-2. de déclaration CE de conformité selon l’annexe V.
-
-La déclaration de conformité requise doit être établie avant la première mise sur le
-marché du dispositif.
-9. Evaluation de la conformité des dispositifs médicaux implantables actifs:
-L’évaluation de la conformité doit être effectuée selon l’une des procédures définies
-par la directive 90/385/CEE, à savoir:
-a.
-
-la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe II de cette directive);
-
-b.
-
-la procédure CE d’examen de type selon l’annexe III de cette directive, en
-liaison avec la procédure:
-1. de vérification CE selon l’annexe IV, ou
-2. de déclaration CE de conformité selon l’annexe V.
-
-La déclaration de conformité requise doit être établie avant la première mise sur le
-marché du dispositif.
-10. Evaluation de la conformité des dispositifs sur mesure et des dispositifs médicaux destinés aux essais cliniques, toutes classes confondues:
-L’évaluation de la conformité doit être effectuée selon la procédure définie à
-l’annexe VIII de la directive 93/42/CEE ou, pour les dispositifs médicaux implantables actifs, selon l’annexe VI de la directive 90/385/CEE.
-34
-
-Dispositifs médicaux. O
-
-812.213
-
-11. Evaluation de la conformité de tous les dispositifs médicaux de diagnostic in
-vitro, excepté les dispositifs visés à l’annexe II de la directive 98/79/CE, les dispositifs d’autodiagnostic et les dispositifs destinés à l’évaluation des performances:
-L’évaluation de la conformité doit être effectuée selon la procédure définie à
-l’annexe III de la directive 98/79/CE. La déclaration de conformité requise doit être
-établie avant la première mise sur le marché du dispositif.
-12. Evaluation de la conformité des dispositifs médicaux d’autodiagnostic in vitro:
 L’évaluation de la conformité doit être effectuée selon l’une des procédures suivantes:
-a.
 
-selon l’annexe III de la directive 98/79/CE;
+- a. selon l’annexe III de la directive 98/79/CE;
+- b. selon le ch. 13;
+- c. selon le ch. 14.
 
-b.
+Si elle est effectuée selon la procédure définie à l’annexe III de la directive 98/79/CE, la conception des dispositifs doit être attestée, conformément au ch. 6 de cette annexe, par un certificat d’examen CE délivré par un organe d’évaluation de la conformité et la déclaration de conformité requise être établie avant leur première mise sur le marché.
 
-selon le ch. 13;
+13. Évaluation de la conformité des dispositifs médicaux de diagnostic in vitro selon l’annexe II, liste B, de la directive 98/79/CE:
 
-c.
+L’évaluation de la conformité doit être effectuée selon l’une des procédures définies par la directive 98/79/CE, à savoir:
 
-selon le ch. 14.
+- a. la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe IV de cette directive);
+- b.
+  la procédure CE d’examen de type selon l’annexe V de cette directive, en liaison avec la procédure:
+  - 1. de vérification CE selon l’annexe VI, ou
+  - 2. de déclaration CE de conformité selon l’annexe VII.
 
-Si elle est effectuée selon la procédure définie à l’annexe III de la directive
-98/79/CE, la conception des dispositifs doit être attestée, conformément au ch. 6 de
-cette annexe, par un certificat d’examen CE délivré par un organe d’évaluation de la
-conformité et la déclaration de conformité requise être établie avant leur première
-mise sur le marché.
-13. Evaluation de la conformité des dispositifs médicaux de diagnostic in vitro
-selon l’annexe II, liste B, de la directive 98/79/CE:
-L’évaluation de la conformité doit être effectuée selon l’une des procédures définies
-par la directive 98/79/CE, à savoir:
-a.
+La déclaration de conformité requise doit être établie avant la première mise sur le marché du dispositif.
 
-la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe IV de cette directive);
+14. Évaluation de la conformité des dispositifs médicaux de diagnostic in vitro selon l’annexe II, liste A, de la directive 98/79/CE:
 
-b.
+L’évaluation de la conformité doit être effectuée selon l’une des procédures définies par la directive 98/79/CE, à savoir:
 
-la procédure CE d’examen de type selon l’annexe V de cette directive, en
-liaison avec la procédure:
-1. de vérification CE selon l’annexe VI, ou
-2. de déclaration CE de conformité selon l’annexe VII.
+- a. la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe IV de cette directive);
+- b. la procédure CE d’examen de type selon l’annexe V de cette directive, en liaison avec la procédure d’assurance de la qualité de la production spécifiée à l’annexe VII.
 
-La déclaration de conformité requise doit être établie avant la première mise sur le
-marché du dispositif.
-14. Evaluation de la conformité des dispositifs médicaux de diagnostic in vitro
-selon l’annexe II, liste A, de la directive 98/79/CE:
-L’évaluation de la conformité doit être effectuée selon l’une des procédures définies
-par la directive 98/79/CE, à savoir:
-a.
+La déclaration de conformité requise doit être établie avant la première mise sur le marché du dispositif.
 
-la procédure relative au système complet d’assurance de la qualité (déclaration CE de conformité selon l’annexe IV de cette directive);
+15. Évaluation de la conformité des dispositifs médicaux de diagnostic in vitro destinés à l’évaluation des performances:
 
-b.
+L’évaluation de la conformité doit être effectuée selon la procédure définie à l’annexe VIII de la directive 98/79/CE. Une déclaration doit être établie conformément à l’annexe VIII de la directive 98/79/CE avant l’évaluation des performances.
 
-la procédure CE d’examen de type selon l’annexe V de cette directive, en
-liaison avec la procédure d’assurance de la qualité de la production spécifiée
-à l’annexe VII.
+16. Évaluation de la conformité des dispositifs médicaux de diagnostic in vitro fabriqués dans l’établissement:
 
-35
-
-812.213
-
-Substances thérapeutiques
-
-La déclaration de conformité requise doit être établie avant la première mise sur le
-marché du dispositif.
-15. Evaluation de la conformité des dispositifs médicaux de diagnostic in vitro destinés à l’évaluation des performances:
-L’évaluation de la conformité doit être effectuée selon la procédure définie à
-l’annexe VIII de la directive 98/79/CE. Une déclaration doit être établie conformément à l’annexe VIII de la directive 98/79/CE avant l’évaluation des performances.
-16. Evaluation de la conformité des dispositifs médicaux de diagnostic in vitro
-fabriqués dans l’établissement:
 Il doit être délivré pour le dispositif une déclaration comportant les données suivantes:
-a.
 
-identification du produit;
+- a. identification du produit;
+- b. nom et adresse de l’établissement fabricant;
+- c. déclaration selon laquelle le produit satisfait aux exigences essentielles.
 
-b.
+L’établissement fabricant doit disposer d’un système d’assurance de la qualité adéquat, conformément aux normes reconnues sur le plan national ou international (p. ex. Bonnes pratiques de laboratoire de microbiologie et de sérologie au sens de l’ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie[^126], norme européenne EN ISO/IEC 17025 2000 [Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais] ou EA-04/10: 2002 [Accreditation for Microbiological Laboratories]).
 
-nom et adresse de l’établissement fabricant;
+La documentation concernant le dispositif doit prouver qu’il est conforme aux exigences essentielles selon l’annexe I de la directive 98/79/CE et qu’il présente bien les performances revendiquées.
 
-c.
+Pour les dispositifs médicaux visés à l’annexe II de la directive 98/79/CE, une telle procédure ne peut être effectuée que:
 
-déclaration selon laquelle le produit satisfait aux exigences essentielles.
+- a. si l’établissement fabricant a été désigné comme laboratoire national de référence ou est un laboratoire disposant de qualifications équivalentes;
+- b. s’il s’agit d’un produit figurant sur la liste A de la présente annexe; et
+- c. si aucune spécification technique commune n’existe.
 
-L’établissement fabricant doit disposer d’un système d’assurance de la qualité
-adéquat, conformément aux normes reconnues sur le plan national ou international
-(p. ex. Bonnes pratiques de laboratoire de microbiologie et de sérologie au sens de
-l’ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie125, norme européenne EN ISO/IEC 17025 2000 [Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais] ou EA-04/10: 2002
-[Accreditation for Microbiological Laboratories]).
-La documentation concernant le dispositif doit prouver qu’il est conforme aux
-exigences essentielles selon l’annexe I de la directive 98/79/CE et qu’il présente
-bien les performances revendiquées.
-Pour les dispositifs médicaux visés à l’annexe II de la directive 98/79/CE, une telle
-procédure ne peut être effectuée que:
-a.
+17. Évaluation de la conformité lors du retraitement des dispositifs médicaux par des tiers:
 
-si l’établissement fabricant a été désigné comme laboratoire national de référence ou est un laboratoire disposant de qualifications équivalentes;
+- a.
+  Il doit être délivré pour le dispositif retraité une déclaration comportant les données suivantes:
+  - 1. identification du produit;
+  - 2. nom et adresse de l’entreprise procédant au retraitement;
+  - 3. déclaration selon laquelle le produit a été retraité selon les instructions du responsable de la première mise sur le marché, ou déclaration selon laquelle une analyse des risques et une procédure de validation ont apporté la preuve que la propre procédure de retraitement utilisée offre les mêmes garanties d’efficacité et de sécurité.
+- b. L’entreprise procédant au retraitement doit disposer d’un système d’assurance de la qualité adéquat, conformément aux normes acceptées sur le plan national ou international.
+- c. La documentation du retraitement doit prouver que le dispositif a été retraité conformément à la let. a, ch. 3.
 
-b.
+Annexe 3a
 
-s’il s’agit d’un produit figurant sur la liste A de la présente annexe; et
+(art. 11, al. 1<sup>bis</sup>, et 13*b*)
 
-c.
+# Conditions de désignation des organes d’évaluation de la conformité
 
-si aucune spécification technique commune n’existe.
+## 1. Désignation en vertu de la section 4
 
-17. Evaluation de la conformité lors du retraitement des dispositifs médicaux par
-des tiers:
-a.
+Les organes d’évaluation de la conformité doivent satisfaire aux conditions énoncées à l’annexe I du règlement d’exécution (UE) n<sup>o</sup> 920/2013[^127].
 
-125
+## 2. Désignation en vertu de la section 4a
 
-36
+Les organes d’évaluation de la conformité doivent satisfaire aux conditions énoncées à l’annexe VII du RDM[^128] ou du RDIV[^129].
 
-Il doit être délivré pour le dispositif retraité une déclaration comportant les
-données suivantes:
-1. identification du produit;
-2. nom et adresse de l’entreprise procédant au retraitement;
-[RO 1996 2324, 2001 3294 ch. II 11, 2003 4835, 2004 4037 ch. II al. 1. RO 2015 1497
-art. 26]. Voir actuellement l’O du 29 avr. 2015 sur les laboratoires de microbiologie
-(RS 818.101.32).
+Annexe 3b
 
-Dispositifs médicaux. O
+(art. 11*b* et 13*p*)
 
-3.
+# Collaboration avec la Commission européenne et les États membres de l’Union européenne
 
-812.213
+## 1. Collaboration en vertu de la section 4
 
-déclaration selon laquelle le produit a été retraité selon les instructions
-du responsable de la première mise sur le marché, ou déclaration selon
-laquelle une analyse des risques et une procédure de validation ont apporté la preuve que la propre procédure de retraitement utilisée offre les
-mêmes garanties d’efficacité et de sécurité.
+Une représentation de la Commission européenne et une représentation des autorités de désignation de deux États membres de l’Union européenne peuvent participer aux évaluations des organes d’évaluation de la conformité faites par l’institut, y compris aux évaluations sur place. Ils ont accès aux documents nécessaires pour évaluer les organes concernés.
 
-b.
+## 2. Collaboration en vertu de la section 4a
 
-L’entreprise procédant au retraitement doit disposer d’un système d’assurance de la qualité adéquat, conformément aux normes acceptées sur le plan
-national ou international.
-
-c.
-
-La documentation du retraitement doit prouver que le dispositif a été retraité
-conformément à la let. a, ch. 3.
-
-37
-
-812.213
-
-Substances thérapeutiques
-
-Annexe 3a126
-(art. 11, al. 1bis, et 13b)
-
-Conditions de désignation des organes d’évaluation
-de la conformité
-1. Désignation en vertu de la section 4
-Les organes d’évaluation de la conformité doivent satisfaire aux conditions énoncées
-à l’annexe I du règlement d’exécution (UE) no 920/2013127.
-
-2. Désignation en vertu de la section 4a
-Les organes d’évaluation de la conformité doivent satisfaire aux conditions énoncées
-à l’annexe VII du RDM128 ou du RDIV129.
-
-126
-
-Introduite par le ch. II de l’O du 1er avr. 2015 (RO 2015 999). Nouvelle teneur selon le
-ch. II al. 1 de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
-127 Règlement d’exécution (UE) no 920/2013 de la Commission du 24 septembre 2013 relatif
-à la désignation et au contrôle des organismes notifiés au titre de la directive 90/385/CEE
-du Conseil concernant les dispositifs médicaux implantables actifs et de la directive
-93/42/CEE du Conseil relative aux dispositifs médicaux, version du JO L 253 du
-25.9.2013, p. 8.
-128 Cf. note de bas de page relative à l’art. 13b.
-129 Cf. note de bas de page relative à l’art. 13b.
-
-38
-
-812.213
-
-Dispositifs médicaux. O
-
-Annexe 3b130
-(art. 11b et 13p)
-
-Collaboration avec la Commission européenne et
-les États membres de l’Union européenne
-1. Collaboration en vertu de la section 4
-Une représentation de la Commission européenne et une représentation des autorités
-de désignation de deux États membres de l’Union européenne peuvent participer aux
-évaluations des organes d’évaluation de la conformité faites par l’institut, y compris
-aux évaluations sur place. Ils ont accès aux documents nécessaires pour évaluer les
-organes concernés.
-
-2. Collaboration en vertu de la section 4a
 La collaboration se fonde sur les dispositions suivantes:
-a.
 
-évaluation de la demande (art. 39 RDM131 ou art. 35 RDIV132);
+- a. évaluation de la demande (art. 39 RDM[^130] ou art. 35 RDIV[^131]);
+- b. surveillance et réévaluation (art. 44 RDM ou art. 40 RDIV);
+- c. modification de la désignation (art. 46 RDM ou art. 42 RDIV);
+- d. évaluation par les pairs et échange d’expérience (art. 48 RDM ou art. 44 RDIV).
 
-b.
+Annexe 3c
 
-surveillance et réévaluation (art. 44 RDM ou art. 40 RDIV);
+(art. 13*a* et 13*n*)
 
-c.
+# Contrôle, surveillance et réévaluation des organes d’évaluation de la conformité
 
-modification de la désignation (art. 46 RDM ou art. 42 RDIV);
+## 1. Contrôle en vertu de la section 4
 
-d.
-
-évaluation par les pairs et échange d’expérience (art. 48 RDM ou art. 44
-RDIV).
-
-130
-
-Introduite par le ch. II de l’O du 1er avr. 2015 (RO 2015 999). Nouvelle teneur selon le
-ch. II al. 1 de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
-131 Cf. note de bas de page relative à l’art. 13b.
-132 Cf. note de bas de page relative à l’art. 13b.
-
-39
-
-812.213
-
-Substances thérapeutiques
-
-Annexe 3c133
-(art. 13a et 13n)
-
-Contrôle, surveillance et réévaluation des organes d’évaluation
-de la conformité
-1. Contrôle en vertu de la section 4
 L’institut examine les évaluations faites par les organes d’évaluation de la conformité, procède à des évaluations sur place et supervise des audits:
-a.
 
-au moins tous les 12 mois: pour les organes d’évaluation de la conformité
-comptant plus de 100 clients;
+- a. au moins tous les 12 mois: pour les organes d’évaluation de la conformité comptant plus de 100 clients;
+- b. au moins tous les 18 mois: pour les autres organes d’évaluation de la conformité.
 
-b.
+## 2. Surveillance et réévaluation en vertu de la section 4a
 
-au moins tous les 18 mois: pour les autres organes d’évaluation de la conformité.
+<sup>1</sup> Lorsque l’institut surveille et réévalue des organes d’évaluation de la conformité, il tient compte des conditions et procédures prévues aux art. 44 et 45 RDM[^132] ou aux art. 40 et 41 RDIV[^133].
 
-2. Surveillance et réévaluation en vertu de la section 4a
-1 Lorsque l’institut surveille et réévalue des organes d’évaluation de la conformité, il
+<sup>2</sup> Il vérifie, trois ans après la désignation de l’organe d’évaluation de la conformité et, par la suite, tous les quatre ans dans le cadre de la réévaluation complète ou à la fréquence fixée par la Commission européenne dans un acte délégué, si les conditions énoncées à l’art. 13*b* et à l’annexe 3*a*, ch. 2, sont toujours remplies.
 
-tient compte des conditions et procédures prévues aux art. 44 et 45 RDM134 ou aux
-art. 40 et 41 RDIV135.
-2 Il vérifie, trois ans après la désignation de l’organe d’évaluation de la conformité
+Annexe 4
 
-et, par la suite, tous les quatre ans dans le cadre de la réévaluation complète ou à la
-fréquence fixée par la Commission européenne dans un acte délégué, si les conditions énoncées à l’art. 13b et à l’annexe 3a, ch. 2, sont toujours remplies.
+# Équivalence des termes utilisés dans l’ODim et des termes utilisés dans les annexes des directives 90/385/CEE[^134], 93/42/CEE[^135] et 98/79/CE[^136]
 
-133
+Afin d’interpréter correctement les annexes des directives CE auxquelles renvoie la présente ordonnance, on tiendra compte des équivalences suivantes:
 
-Introduite par le ch.II de l’O du 1er avr. 2015 (RO 2015 999). Nouvelle teneur selon le
-ch. II al. 1 de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
-134 Cf. note de bas de page relative à l’art. 13b.
-135 Cf. note de bas de page relative à l’art. 13b.
+| Terme CE | Terme équivalent dans l’ODim |
+|---|---|
+| organisme notifié | organe d’évaluation de la conformité |
+| directive 80/181/CEE[^137] | ordonnance du 23 novembre 1994 sur les unités[^138] |
+| déclaration CE de conformité (annexe II, système complet d’assurance de la qualité) | déclaration de conformité relative au système complet d’assurance de la qualité |
+| personne responsable selon l’art. 14, par. 2, de la directive 93/42/CEE | responsable de la première mise sur le marché |
+| mandataire | responsable de la première mise sur le marché |
+| autorité compétente | Institut suisse des produits thérapeutiques, Berne |
+| conception (des dispositifs) | conception (des dispositifs) |
+| certificat d’examen CE de type | certificat d’examen de type |
 
-40
+Annexe 5
 
-812.213
+Annexe 6
 
-Dispositifs médicaux. O
-
-Annexe 4136
-
-Équivalence des termes utilisés dans l’ODim et
-des termes utilisés dans les annexes des directives 90/385/CEE137,
-93/42/CEE138 et 98/79/CE139
-Afin d’interpréter correctement les annexes des directives CE auxquelles renvoie la
-présente ordonnance, on tiendra compte des équivalences suivantes:
-Terme CE
-
-Terme équivalent dans l’ODim
-
-organisme notifié
-
-organe d’évaluation de la conformité
-
-directive 80/181/CEE140
-
-ordonnance du 23 novembre 1994 sur
-les unités141
-
-déclaration CE de conformité (andéclaration de conformité relative au
-nexe II, système complet d’assurance de système complet d’assurance de la qualité
-la qualité)
-personne responsable selon l’art. 14,
-par. 2, de la directive 93/42/CEE
-
-responsable de la première mise sur
-le marché
-
-mandataire
-
-responsable de la première mise sur
-le marché
-
-autorité compétente
-
-Institut suisse des produits thérapeutiques,
-Berne
-
-conception (des dispositifs)
-
-conception (des dispositifs)
-
-certificat d’examen CE de type
-
-certificat d’examen de type
-
-136
-
-137
-138
-139
-140
-141
-
-Nouvelle teneur selon le ch. III al. 2 de l’O du 24 mars 2010 (RO 2010 1215). Mise à jour
-selon le ch. II al. 5 de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-Cf. note de bas de page relative à l’art. 4, al 1, let. c.
-Cf. note de bas de page relative à l’art. 4, al 1, let. a.
-Cf. note de bas de page relative à l’art. 4, al 1, let. b.
-JO L 39 du 15.02.1980. p. 4.
-RS 941.202
-
-41
-
-812.213
-
-Substances thérapeutiques
-
-Annexe 5142
-
-142
-
-42
-
-Abrogée par le ch. III al. 3 de l’O du 24 mars 2010, avec effet au 1er avr. 2010
-(RO 2010 1215).
-
-Dispositifs médicaux. O
-
-812.213
-Annexe 6143
 (art. 18)
 
-1. Groupes de dispositifs médicaux
-Seuls les médecins et les professionnels disposant d’une formation conforme aux
-dispositions de la présente annexe et opérant sous le contrôle et la responsabilité
-d’un médecin sont habilités à utiliser les groupes de dispositifs médicaux suivants:
-a.
+# 1. Groupes de dispositifs médicaux
 
-les dispositifs injectables destinés à demeurer plus de 30 jours dans le corps
-humain (dispositifs longue durée);
+Seuls les médecins et les professionnels disposant d’une formation conforme aux dispositions de la présente annexe et opérant sous le contrôle et la responsabilité d’un médecin sont habilités à utiliser les groupes de dispositifs médicaux suivants:
 
-b. et c. …
+- a. les dispositifs injectables destinés à demeurer plus de 30 jours dans le corps humain (dispositifs longue durée);
+- [tab] b. et c. ...
 
-2. Exigences de formation
-a.
+# 2. Exigences de formation
 
-les dispositifs injectables longue durée peuvent être utilisés par les professionnels diplômés en soins infirmiers et au bénéfice d’une spécialisation
-dans le domaine des dispositifs injectables longue durée ainsi que par les
-personnes au bénéfice d’une formation et d’une spécialisation équivalentes;
+- a. les dispositifs injectables longue durée peuvent être utilisés par les professionnels diplômés en soins infirmiers et au bénéfice d’une spécialisation dans le domaine des dispositifs injectables longue durée ainsi que par les personnes au bénéfice d’une formation et d’une spécialisation équivalentes;
+- [tab] b. et c. ...
 
-b. et c. …
+Annexe 7
 
-143
+(art. 27*b*)
 
-Introduite par le ch. II al. 2 de l’O du 18 août 2004 (RO 2004 4037). Mise à jour selon le
-ch. III al. 1 de l’O du 24 mars 2010 (RO 2010 1215) et l’art. 28 al. 2 de l’O du
-27 fév. 2019 relative à la LF sur la protection contre les dangers liés au rayonnement non
-ionisant et au son, en vigueur depuis le 1er juin 2019 (RO 2019 999).
+# Actes d’exécution déterminants de la Commission européenne
 
-43
+Actes d’exécution adoptés par la Commission européenne en vertu du RDM[^139] ou du RDIV[^140]:
 
-812.213
+- a. en vue d’assurer l’application uniforme des exigences énoncées à l’annexe VII RDM ou à l’annexe VII RDIV;
+- b. en vue de définir les procédures et les rapports concernant la demande de désignation et l’évaluation de la demande;
+- c. en vue de dresser une liste des codes relatifs au champ de la désignation et des types correspondants de dispositifs médicaux aux fins de préciser le champ couvert par la désignation des organes d’évaluation de la conformité;
+- d. en vue d’adopter des mesures fixant les modalités de l’examen des évaluations de la documentation technique et de la documentation relative aux évaluations cliniques et précisant les documents qui y sont liés et les dispositions en matière de coordination;
+- e. en vue d’adopter des mesures fixant les modalités du mécanisme d’évaluation par les pairs, de la formation et de la qualification, ainsi que les documents qui y sont liés.
 
-Substances thérapeutiques
-
-Annexe 7144
-(art. 27b)
-
-Actes d’exécution déterminants de la Commission européenne
-Actes d’exécution adoptés par la Commission européenne en vertu du RDM145 ou
-du RDIV146:
-
-144
-
-a.
-
-en vue d’assurer l’application uniforme des exigences énoncées à
-l’annexe VII RDM ou à l’annexe VII RDIV;
-
-b.
-
-en vue de définir les procédures et les rapports concernant la demande de
-désignation et l’évaluation de la demande;
-
-c.
-
-en vue de dresser une liste des codes relatifs au champ de la désignation et
-des types correspondants de dispositifs médicaux aux fins de préciser le
-champ couvert par la désignation des organes d’évaluation de la conformité;
-
-d.
-
-en vue d’adopter des mesures fixant les modalités de l’examen des évaluations de la documentation technique et de la documentation relative aux évaluations cliniques et précisant les documents qui y sont liés et les dispositions en matière de coordination;
-
-e.
-
-en vue d’adopter des mesures fixant les modalités du mécanisme d’évaluation par les pairs, de la formation et de la qualification, ainsi que les documents qui y sont liés.
-
-Introduite par le ch. II al. 2 de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017
-(RO 2017 5935).
-145 Cf. note de bas de page relative à l’art. 13b.
-146 Cf. note de bas de page relative à l’art. 13b.
-
-44
+[^1]: RS 812.21
+[^2]: RS 734.0
+[^3]: [RO 1977 2394, 1993 3149, 2006 2197 annexe ch. 134, 2010 5003 annexe ch. 6. RO 2012 6235 art. 25]. Voir actuellement: LF du 17 juin 2011 (RS 941.20).
+[^4]: RS 930.11
+[^5]: RS 814.50
+[^6]: RS 946.51
+[^7]: Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^9]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^11]: JO L 311 du 28.11.2001, p. 67; modifiée en dernier lieu par la directive 2009/53/CE, JO L 168 du 30.6.2009, p. 33. Les textes des directives ou règlements mentionnés dans la présente O peuvent être obtenus contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch; ils peuvent être consultés à l’adresse http://eur-lex.europa.eu/.
+[^12]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^13]: Abrogée par le ch. I de l’O du 24 mars 2010, avec effet au 1er avr. 2010 (RO 2010 1215).
+[^14]: Introduite par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^15]: Introduite par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^16]: Introduite par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
+[^17]: Introduite par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^19]: JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^20]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^21]: Directive 98/79/CE du Parlement européen et du Conseil, du 27 octobre 1998, relative aux dispositifs médicaux de diagnostic in vitro, JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par la directive 2011/100/UE, JO L 341 du 22.12.2011, p. 50.
+[^22]: JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^23]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^24]: JO L 157 du 9.6.2006, p. 24, modifiée en dernier lieu par le R (CE) no 596/2009, JO L 188 du 18.7.2009, p. 14.
+[^25]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^26]: JO L 399 du 30.12.1989, p. 18, modifiée en dernier lieu par le R (CE) no 596/2009, JO L 188du 18.7.2009 p. 14
+[^27]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^28]: Les normes techniques ou pour les appareils électriques à usage médical peuvent être obtenues contre paiement auprès de l’Association Suisse de Normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch, et pour les appareils électriques à application médicale, auprès de l’Association suisse des électriciens (ASE), Luppmenstrasse 1, 8320 Fehraltorf.
+[^29]: Les spécifications techniques communes peuvent être obtenues auprès de SNV.
+[^30]: RS 812.211
+[^31]: RS 814.01
+[^32]: RS 814.91
+[^33]: Nouvelle teneur selon l’annexe 5 ch. 2 de l’O du 10 sept. 2008 sur la dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+[^34]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1, modifié en dernier lieu par le règlement (UE) 2016/1179, JO L 195 du 20.7.2016, p. 11.
+[^35]: Introduit par le ch. I 5 de l’O du 18 août 2004 (RO 2004 4037). Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^36]: Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
+[^37]: JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^38]: Les reclassifications arrêtées dans le cadre de la directive 93/42/CEE font également foi pour la présente ordonnance.
+[^39]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^40]: Nouvelle expression selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215). Il a été tenu compte de cette mod. dans tout le texte.
+[^41]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^42]: Cf. note de bas de page relative à l’art. 4, al. 1, let. b.
+[^43]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^44]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^45]: JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^46]: JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^47]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^48]: Cf. note de bas de page relative à l’art. 4, al. 1, let. b.
+[^49]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^53]: Cf. note de bas de page relative à l’art. 4, al. 1, let. b.
+[^54]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 1er août 2020 (RO 2020 2975).
+[^56]: Introduit par le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 1er août 2020 (RO 2020 2975).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^58]: RS 946.512
+[^59]: Abrogée par le ch. I de l’O du 1er avr. 2015, avec effet au 15 avr. 2015 (RO 2015 999).
+[^60]: Introduit par le ch. I de l’O du 1er avr. 2015 (RO 2015 999). Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^61]: Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015 (RO 2015 999).
+[^62]: Introduit par le ch. I de l’O du 1er avr. 2015 (RO 2015 999). Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^64]: JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^65]: JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^66]: JO L 331 du 7.12.1998, p. 1, modifiée en dernier lieu par le R (CE) no 596/2009, JO L 188 du 18.7.2009, p. 14.
+[^67]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^69]: Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015 (RO 2015 999).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^71]: Introduite par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^72]: Règlement (UE) 2017/745 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux, modifiant la directive 2001/83/CE, le règlement (CE) no 178/2002 et le règlement (CE) no 1223/2009 et abrogeant les directives du Conseil 90/385/CEE et 93/42/CEE, version du JO L 117 du 5.5.2017, p. 1.
+[^73]: Règlement (UE) 2017/746 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux de diagnostic in vitro et abrogeant la directive 98/79/CE et la décision 2010/227/UE de la Commission, version du JO L 117 du 5.5.2017, p. 176.
+[^74]: Cf. note de bas de page relative à l’art. 13b.
+[^75]: Cf. note de bas de page relative à l’art. 13b.
+[^76]: Cf. note de bas de page relative à l’art. 13b.
+[^77]: Cf. note de bas de page relative à l’art. 13b.
+[^78]: Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215 3439).
+[^80]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^81]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^82]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^83]: Introduit par le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
+[^84]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^85]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^86]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^87]: Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^89]: RS 941.210
+[^90]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015 (RO 2015 999).
+[^91]: Introduit par le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^92]: Introduite par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^93]: Cf. note de bas de page relative à l’art. 13b.
+[^94]: Cf. note de bas de page relative à l’art. 13b.
+[^95]: Nouvelle teneur selon le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^97]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^98]: Nouvelle expression selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215). Il a été tenu compte de cette mod. dans tout le texte.
+[^99]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 24 mars 2010, en vigueur depuis le 1er avr. 2010 (RO 2010 1215).
+[^101]: Introduit par le ch. I 5 de l’O du 18 août 2004, en vigueur depuis le 1er sept. 2004 (RO 2004 4037).
+[^102]: RS 235.1
+[^103]: Introduit par le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
+[^104]: Nouvelle teneur selon le ch. I 7 de l’O du 11 juin 2010 portant adaptation d’O sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2749).
+[^105]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^106]: Introduit par le ch. I de l’O du 1er avr. 2015, en vigueur depuis le 15 avr. 2015 (RO 2015 999).
+[^107]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^108]: Cf. note de bas de page relative à l’art. 13b.
+[^109]: Cf. note de bas de page relative à l’art. 13b.
+[^110]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^111]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^112]: Cf. note de bas de page relative à l’art. 13b.
+[^113]: Cf. note de bas de page relative à l’art. 13b.
+[^114]: [RO 1996 987 1868, 1998 1496 ch. I et II]
+[^115]: [RO 1993 967 1350, 1996 2348]
+[^116]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 26 nov. 2017 (RO 2017 5935).
+[^117]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 1er août 2020 (RO 2020 2975).
+[^118]: Cf. note de bas de page relative à l’art. 13b.
+[^119]: Cf. note de bas de page relative à l’art. 13b.
+[^120]: Cf. note de bas de page relative à l’art. 4, al 1, let. a.
+[^121]: Cf. note de bas de page relative à l’art. 4, al 1, let. b.
+[^122]: Cf. note de bas de page relative à l’art. 4, al 1, let. c.
+[^123]: JO L 189 du 20.7.1990, p. 17, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^124]: JO L 169 du 12.7.1993, p. 1, modifiée en dernier lieu par la directive 2007/47/CE, JO L 247 du 21.9.2007, p. 21.
+[^125]: Cf. note de bas de page relative à l’art. 4, al 1, let. b.
+[^126]: [RO 1996 2324, 2001 3294 ch. II 11, 2003 4835, 2004 4037 ch. II al. 1. RO 2015 1497 art. 26]. Voir actuellement l’O du 29 avr. 2015 sur les laboratoires de microbiologie (RS 818.101.32).
+[^127]: Règlement d’exécution (UE) no 920/2013 de la Commission du 24 septembre 2013 relatif à la désignation et au contrôle des organismes notifiés au titre de la directive 90/385/CEE du Conseil concernant les dispositifs médicaux implantables actifs et de la directive 93/42/CEE du Conseil relative aux dispositifs médicaux, version du JO L 253 du 25.9.2013, p. 8.
+[^128]: Cf. note de bas de page relative à l’art. 13b.
+[^129]: Cf. note de bas de page relative à l’art. 13b.
+[^130]: Cf. note de bas de page relative à l’art. 13b.
+[^131]: Cf. note de bas de page relative à l’art. 13b.
+[^132]: Cf. note de bas de page relative à l’art. 13b.
+[^133]: Cf. note de bas de page relative à l’art. 13b.
+[^134]: Cf. note de bas de page relative à l’art. 4, al 1, let. c.
+[^135]: Cf. note de bas de page relative à l’art. 4, al 1, let. a.
+[^136]: Cf. note de bas de page relative à l’art. 4, al 1, let. b.
+[^137]: JO L 39 du 15.02.1980. p. 4.
+[^138]: RS 941.202
+[^139]: Cf. note de bas de page relative à l’art. 13b.
+[^140]: Cf. note de bas de page relative à l’art. 13b.
