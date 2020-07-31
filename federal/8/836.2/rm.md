@@ -4,8 +4,8 @@ sr: "836.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Bundesgesetz vom 24. März 2006 über die Familienzulagen und Finanzhilfen an Familienorganisationen (Familienzulagengesetz, FamZG)"
 lang: "rm"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20180101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20180101-rm-pdf-a.pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20200801/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20200801-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
