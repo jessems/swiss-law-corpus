@@ -3,392 +3,143 @@ jurisdiction: "BE"
 number: "767.25"
 title: "Verordnung über die Erhebung von Abgaben bei gesteigertem Gemeingebrauch oder Sondernutzung von öffentlichen Gewässern"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/106062/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/253539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20202"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur la perception de redevances pour l'usage commun accru ou l'usage particulier des voies d'eau publiques \* (ORUVE)
 
-767.25
-
-Ordonnance
-sur la perception de redevances pour l'usage commun accru ou l'usage
-particulier des voies d'eau publiques * (ORUVE)
-du 24.10.1990 (état au 01.01.2015)
+du 24.10.1990 (état au 01.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 8, 5e et 6e alinéas, et l'article 27, 1er alinéa, de la loi du 19 février
-1990 sur la navigation et l'imposition des bateaux1),
+
+vu l'article 8, 5<sup>e</sup> et 6<sup>e</sup> alinéas, et l'article 27, 1<sup>er</sup> alinéa, de la loi du 19 février 1990 sur la navigation et l'imposition des bateaux[^1],
+
 sur proposition de la Direction des finances,
+
 arrête:
-Art. 1
-Domaine d'application
-1
-Des redevances sont perçues selon les prescriptions ci-dessous pour tout
-usage commun accru et tout usage particulier des voies d'eau publiques, sous
-forme d'installations destinées à la navigation et aux sports nautiques.
-2
 
-Aucune redevance n'est perçue pour les établissements de bains publics, les
-installations appartenant à l'Etat, ni pour les installations qui servent aux
-entreprises de navigation concessionnaires.
-Art. 1a *
-Définitions
-1
-Les installations pour la navigation et les sports nautiques (installations
-portuaires) sont les dispositifs destinés à l'amarrage des bateaux sur l'eau, y
-compris les débarcadères, les jetées, les bouées, les anneaux muraux et les
-pieux.
-2
+###### Art. 1 Domaine d'application
 
-La place d'amarrage est l'emplacement équipé pour le stationnement d'un
-seul bateau sur l'eau.
-Art. 2
-Calcul de la redevance
-1
-La redevance annuelle est calculée en multipliant le nombre de mètres carrés
-de surface d'eau utilisée par les taux de redevance applicables. *
+<sup>1</sup> Des redevances sont perçues selon les prescriptions ci-dessous pour tout usage commun accru et tout usage particulier des voies d'eau publiques, sous forme d'installations destinées à la navigation et aux sports nautiques.
 
-1)
+<sup>2</sup> Aucune redevance n'est perçue pour les établissements de bains publics, les installations appartenant à l'Etat, ni pour les installations qui servent aux entreprises de navigation concessionnaires.
 
-RSB 767.1
-* Tableaux des modifications à la fin du document
-1990 d 456 | f 471
+###### Art. 1a \* Définitions
 
-767.25
+<sup>1</sup> Les installations pour la navigation et les sports nautiques (installations portuaires) sont les dispositifs destinés à l'amarrage des bateaux sur l'eau, y compris les débarcadères, les jetées, les bouées, les anneaux muraux et les pieux.
 
-2
+<sup>2</sup> La place d'amarrage est l'emplacement équipé pour le stationnement d'un seul bateau sur l'eau.
 
-Art. 3
-Surface d'eau déterminante
-1
-La surface déterminante est égale à la surface de la voie d'eau publique
-régulièrement occupée par des installations construites immergées ou
-émergées (installations portuaires, débarcadères, rampes de mise à l'eau,
-etc.), plus la surface d'eau occupée par des bateaux ou autres véhicules ou
-appareils.
-2
+###### Art. 2 Calcul de la redevance
 
-Dans les installations portuaires, il est possible d'appliquer une valeur
-moyenne pour la surface occupée par le bateau.
-3
+<sup>1</sup> La redevance annuelle est calculée en multipliant le nombre de mètres carrés de surface d'eau utilisée par les taux de redevance applicables. \*
 
-Pour les bouées, la surface déterminante est fixée de manière uniforme à 30
-m².
+###### Art. 3 Surface d'eau déterminante
 
-Art. 4
-Types d'usage
-1
-L'usage commun accru des voies d'eau publiques est soumis à autorisation,
-l'usage particulier à concession.
-2
+<sup>1</sup> La surface déterminante est égale à la surface de la voie d'eau publique régulièrement occupée par des installations construites immergées ou émergées (installations portuaires, débarcadères, rampes de mise à l'eau, etc.), plus la surface d'eau occupée par des bateaux ou autres véhicules ou appareils.
 
-Les bouées et places d'amarrage relèvent de l'usage commun accru, les
-installations portuaires et les hangars à bateaux de l'usage particulier.
-3
+<sup>2</sup> Dans les installations portuaires, il est possible d'appliquer une valeur moyenne pour la surface occupée par le bateau.
 
-Dans les cas où l'utilisation de voies d'eau publiques ne peut être rattachée à
-aucune des catégories spécifiées au 2 e alinéa, l'affectation à l'un des deux
-types d'usage sera déterminée en fonction de l'intensité de l'utilisation, de la
-durée du droit conféré, ainsi que de la révocabilité ou non-révocabilité de ce
-dernier.
-Art. 5 *
-Taux de redevance pour l'usage cummun accru
-1
-Les taux de redevance applicables aux autorisations d'usage commun accru
-se montent à
-a*
-b*
+<sup>3</sup> Pour les bouées, la surface déterminante est fixée de manière uniforme à 30 m².
 
-12 francs par mètre carré de surface d'eau utilisée et par an, sur les lacs
-de Bienne, ancienne Thielle et canal de Nidau-Büren jusqu'au barrage de
-Port compris, de Brienz, de Thoune et de Wohlen;
-10 francs par mètre carré de surface d'eau utilisée et par an sur les autres
-voies d'eau publiques du canton.
+###### Art. 4 Types d'usage
 
-3
+<sup>1</sup> L'usage commun accru des voies d'eau publiques est soumis à autorisation, l'usage particulier à concession.
 
-767.25
+<sup>2</sup> Les bouées et places d'amarrage relèvent de l'usage commun accru, les installations portuaires et les hangars à bateaux de l'usage particulier.
 
-Art. 6 *
-Taux de redevance pour l'usage particulier
-1
-Les taux de redevance applicables aux concessions d'usage particulier se
-montent à *
-a*
-b*
+<sup>3</sup> Dans les cas où l'utilisation de voies d'eau publiques ne peut être rattachée à aucune des catégories spécifiées au 2<sup>e</sup> alinéa, l'affectation à l'un des deux types d'usage sera déterminée en fonction de l'intensité de l'utilisation, de la durée du droit conféré, ainsi que de la révocabilité ou non-révocabilité de ce dernier.
 
-14 francs par mètre carré de surface d'eau utilisée et par an, sur les lacs
-de Bienne, ancienne Thielle et canal de Nidau-Büren jusqu'au barrage de
-Port compris, de Brienz, de Thoune et de Wohlen;
-12 francs par mètre carré de surface d'eau utilisée et par an, sur les
-autres voies d'eau publiques du canton.
+###### Art. 5 \* Taux de redevance pour l'usage cummun accru
 
-Art. 7 *
-Redevance minimale
-1
-La redevance annuelle minimale est de 100 francs par autorisation ou
-concession, sans égard pour le mode de calcul prescrit à l'article 2. *
-Art. 8 *
-Emolument de chancellerie
-1
-Un émolument de chancellerie est perçu pour la délivrance ou la modification
-d'une autorisation ou d'une concession.
-Art. 9
-Autorité compétente
-1
-L’Office des immeubles et des constructions est compétent *
-a
+<sup>1</sup> Les taux de redevance applicables aux autorisations d'usage commun accru se montent à
 
-pour l'octroi d'autorisations ou de concessions et pour la fixation des
-redevances selon la présente ordonnance,
-b
-pour la perception des redevances dues.
-2
-Les décisions de l’Office des immeubles et des constructions peuvent faire
-l'objet d'un recours déposé dans les trente jours auprès de la Direction des
-travaux publics, des transports et de l’énergie. Au surplus, la procédure est
-régie par les prescriptions de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA)1). *
-Art. 10
-Modification d'un texte législatif
-1
-L'ordonnance du 26 octobre 1977 concernant les émoluments de la Direction
-des finances2) est modifiée comme suit:
-Art. 11
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 1991.
+- a \* 12 francs par mètre carré de surface d'eau utilisée et par an, sur les lacs de Bienne, ancienne Thielle et canal de Nidau-Büren jusqu'au barrage de Port compris, de Brienz, de Thoune et de Wohlen;
+- b \* 10 francs par mètre carré de surface d'eau utilisée et par an sur les autres voies d'eau publiques du canton.
 
-1)
-2)
+###### Art. 6 \* Taux de redevance pour l'usage particulier
 
-RSB 155.21
-Abrogée; actuellement O du 22.2.1995 fixant les émoluments de l'administration cantonale;
-RSB 154.21
+<sup>1</sup> Les taux de redevance applicables aux concessions d'usage particulier se montent à \*
 
-767.25
+- a \* 14 francs par mètre carré de surface d'eau utilisée et par an, sur les lacs de Bienne, ancienne Thielle et canal de Nidau-Büren jusqu'au barrage de Port compris, de Brienz, de Thoune et de Wohlen;
+- b \* 12 francs par mètre carré de surface d'eau utilisée et par an, sur les autres voies d'eau publiques du canton.
 
-4
+###### Art. 7 \* Redevance minimale
 
-2
+<sup>1</sup> La redevance annuelle minimale est de 100 francs par autorisation ou concession, sans égard pour le mode de calcul prescrit à l'article 2. \*
 
-Les redevances selon la présente ordonnance sont dues à partir du 1 er janvier
-1992.
+###### Art. 8 \* Emolument de chancellerie
 
-Berne, le 24 octobre 1990
+<sup>1</sup> Un émolument de chancellerie est perçu pour la délivrance ou la modification d'une autorisation ou d'une concession.
 
-Au nom du Conseil-exécutif,
-le président: Schmid
-le chancelier: Nuspliger
+###### Art. 9 Autorité compétente
 
-5
+<sup>1</sup> L’Office des immeubles et des constructions est compétent \*
 
-767.25
+- a pour l'octroi d'autorisations ou de concessions et pour la fixation des redevances selon la présente ordonnance,
+- b pour la perception des redevances dues.
+
+<sup>2</sup> Les décisions de l’Office des immeubles et des constructions peuvent faire l'objet d'un recours déposé dans les trente jours auprès de la Direction des travaux publics et des transports. Au surplus, la procédure est régie par les prescriptions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)[^2]. \*
+
+###### Art. 10 Modification d'un texte législatif
+
+<sup>1</sup> L'ordonnance du 26 octobre 1977 concernant les émoluments de la Direction des finances[^3] est modifiée comme suit:
+
+###### Art. 11 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1991.
+
+<sup>2</sup> Les redevances selon la présente ordonnance sont dues à partir du 1<sup>er</sup> janvier 1992.
+
+Berne, le 24 octobre 1990 Au nom du Conseil-exécutif, le président: Schmid le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-24.10.1990
-08.05.1991
-22.02.1995
-11.10.1995
-11.10.1995
-11.10.1995
-25.06.2003
-20.10.2004
-29.10.2008
-26.02.2014
 
-Entrée en
-vigueur
-01.01.1991
-08.06.1991
-01.05.1995
-01.01.1997
-01.01.1997
-01.01.1997
-01.01.2004
-01.01.2005
-01.01.2009
-01.01.2015
-
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 1a
-Art. 8
-Art. 5
-Art. 6
-Art. 7
-Art. 7 al. 1
-Art. 9 al. 1
-Art. 9 al. 2
-Titre de l'acte
-législatif
-Art. 2 al. 1
-Art. 5 al. 1, a
-Art. 5 al. 1, b
-Art. 6 al. 1
-Art. 6 al. 1, a
-Art. 6 al. 1, b
-
-première version
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-1990 d 456 | f 471
-1991 d 133 | f 140
-95-24
-95-81
-95-81
-95-81
-03-71
-04-86
-08-122
-14-32
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-14-32
-14-32
-14-32
-14-32
-14-32
-14-32
-
-767.25
-
-6
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 24.10.1990 | 01.01.1991 | Texte législatif | première version | 1990 d 456 \| f 471 |
+| 08.05.1991 | 08.06.1991 | Art. 1a | introduit | 1991 d 133 \| f 140 |
+| 22.02.1995 | 01.05.1995 | Art. 8 | modifié | 95-24 |
+| 11.10.1995 | 01.01.1997 | Art. 5 | modifié | 95-81 |
+| 11.10.1995 | 01.01.1997 | Art. 6 | modifié | 95-81 |
+| 11.10.1995 | 01.01.1997 | Art. 7 | modifié | 95-81 |
+| 25.06.2003 | 01.01.2004 | Art. 7 al. 1 | modifié | 03-71 |
+| 20.10.2004 | 01.01.2005 | Art. 9 al. 1 | modifié | 04-86 |
+| 29.10.2008 | 01.01.2009 | Art. 9 al. 2 | modifié | 08-122 |
+| 26.02.2014 | 01.01.2015 | Titre de l'acte législatif | modifié | 14-32 |
+| 26.02.2014 | 01.01.2015 | Art. 2 al. 1 | modifié | 14-32 |
+| 26.02.2014 | 01.01.2015 | Art. 5 al. 1, a | modifié | 14-32 |
+| 26.02.2014 | 01.01.2015 | Art. 5 al. 1, b | modifié | 14-32 |
+| 26.02.2014 | 01.01.2015 | Art. 6 al. 1 | modifié | 14-32 |
+| 26.02.2014 | 01.01.2015 | Art. 6 al. 1, a | modifié | 14-32 |
+| 26.02.2014 | 01.01.2015 | Art. 6 al. 1, b | modifié | 14-32 |
+| 24.06.2020 | 01.08.2020 | Art. 9 al. 2 | modifié | 20-065 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 24.10.1990 | 01.01.1991 | première version | 1990 d 456 \| f 471 |
+| Titre de l'acte législatif | 26.02.2014 | 01.01.2015 | modifié | 14-32 |
+| Art. 1a | 08.05.1991 | 08.06.1991 | introduit | 1991 d 133 \| f 140 |
+| Art. 2 al. 1 | 26.02.2014 | 01.01.2015 | modifié | 14-32 |
+| Art. 5 | 11.10.1995 | 01.01.1997 | modifié | 95-81 |
+| Art. 5 al. 1, a | 26.02.2014 | 01.01.2015 | modifié | 14-32 |
+| Art. 5 al. 1, b | 26.02.2014 | 01.01.2015 | modifié | 14-32 |
+| Art. 6 | 11.10.1995 | 01.01.1997 | modifié | 95-81 |
+| Art. 6 al. 1 | 26.02.2014 | 01.01.2015 | modifié | 14-32 |
+| Art. 6 al. 1, a | 26.02.2014 | 01.01.2015 | modifié | 14-32 |
+| Art. 6 al. 1, b | 26.02.2014 | 01.01.2015 | modifié | 14-32 |
+| Art. 7 | 11.10.1995 | 01.01.1997 | modifié | 95-81 |
+| Art. 7 al. 1 | 25.06.2003 | 01.01.2004 | modifié | 03-71 |
+| Art. 8 | 22.02.1995 | 01.05.1995 | modifié | 95-24 |
+| Art. 9 al. 1 | 20.10.2004 | 01.01.2005 | modifié | 04-86 |
+| Art. 9 al. 2 | 29.10.2008 | 01.01.2009 | modifié | 08-122 |
+| Art. 9 al. 2 | 24.06.2020 | 01.08.2020 | modifié | 20-065 |
 
-Modification
-
-Référence ROB
-
-24.10.1990
-26.02.2014
-
-Entrée en
-vigueur
-01.01.1991
-01.01.2015
-
-Texte législatif
-Titre de l'acte
-législatif
-Art. 1a
-Art. 2 al. 1
-Art. 5
-Art. 5 al. 1, a
-Art. 5 al. 1, b
-Art. 6
-Art. 6 al. 1
-Art. 6 al. 1, a
-Art. 6 al. 1, b
-Art. 7
-Art. 7 al. 1
-Art. 8
-Art. 9 al. 1
-Art. 9 al. 2
-
-première version
-modifié
-
-1990 d 456 | f 471
-14-32
-
-08.05.1991
-26.02.2014
-11.10.1995
-26.02.2014
-26.02.2014
-11.10.1995
-26.02.2014
-26.02.2014
-26.02.2014
-11.10.1995
-25.06.2003
-22.02.1995
-20.10.2004
-29.10.2008
-
-08.06.1991
-01.01.2015
-01.01.1997
-01.01.2015
-01.01.2015
-01.01.1997
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.1997
-01.01.2004
-01.05.1995
-01.01.2005
-01.01.2009
-
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-1991 d 133 | f 140
-14-32
-95-81
-14-32
-14-32
-95-81
-14-32
-14-32
-14-32
-95-81
-03-71
-95-24
-04-86
-08-122
+[^1]: RSB 767.1
+[^2]: RSB 155.21
+[^3]: Abrogée; actuellement O du 22.2.1995 fixant les émoluments de l'administration cantonale; RSB 154.21
