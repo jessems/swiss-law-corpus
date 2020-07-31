@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/5175/show_as_json"
+version: "2020-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/6437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement concernant les examens de certificat de culture générale
 
 (RCCG)
 
-du 10.06.2008 (version entrée en vigueur le 01.01.2009)
+du 10.06.2008 (version entrée en vigueur le 01.08.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -35,19 +35,19 @@ Arrête:
 
 <sup>1</sup> Le présent règlement fixe les dispositions régissant les conditions d'examens et de délivrance du certificat de culture générale (ci-après: certificat ECG);
 
-<sup>2</sup> Le certificat ECG est délivré par l'Ecole de culture générale de Fribourg (ci-après: ECGF), anciennement Ecole cantonale de degré diplôme (ECDD), et la section ECG du Collège du Sud, à Bulle.
+<sup>2</sup> Le certificat ECG est délivré par l'Ecole de culture générale de Fribourg (ci-après: l'ECGF) et l'ECG du Collège du Sud, à Bulle.
 
 # 2 Organisation
 
 ###### Art. 2 Jury des examens – Constitution et compétences du président ou de la présidente
 
-<sup>1</sup> A l'ECGF et à la section ECG du Collège du Sud est constitué un jury des examens dont le président ou la présidente est désigné-e par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+<sup>1</sup> A l'ECGF et à l'ECG du Collège du Sud est constitué un jury des examens dont le président ou la présidente est désigné‑e par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
 
 <sup>2</sup> Le président ou la présidente du jury:
 
 - a) veille à la bonne organisation des examens et prend les mesures nécessaires pour en assurer le déroulement et l'absence de fraude;
-- b) choisit le ou la secrétaire du jury, en accord avec le directeur ou la directrice ou le recteur ou la rectrice;
-- c) procède, en accord avec le directeur ou la directrice ou le recteur ou la rectrice, au choix des experts ou expertes;
+- b) choisit le ou la secrétaire du jury, en accord avec le directeur ou la directrice;
+- c) procède, en accord avec le directeur ou la directrice, au choix des experts et expertes;
 - d) constitue et convoque le jury;
 - e) adresse à la Direction, à la fin de chaque session, un rapport sur le déroulement des examens.
 
@@ -57,18 +57,18 @@ Arrête:
 
 <sup>1</sup> Font partie du jury des examens:
 
-- a) le directeur ou la directrice, le recteur ou la rectrice, les proviseur-e-s responsables des classes concernées et le ou la secrétaire du jury;
+- a) le directeur ou la directrice, les proviseur‑e‑s responsables des classes concernées et le ou la secrétaire du jury;
 - b) les examinateurs ou examinatrices et les experts ou expertes de chaque discipline.
 
 ###### Art. 4 Jury des examens – Choix des examinateurs ou examinatrices et des experts ou expertes
 
 <sup>1</sup> L'examinateur ou l'examinatrice est, en principe, la personne qui a donné l'enseignement au cours de la dernière année d'études.
 
-<sup>2</sup> L'expert ou l'experte est, dans la mesure du possible, soit une personne enseignant la même branche au même niveau dans une autre école officielle du canton, soit une personne compétente dans la branche d'examen et possédant un titre universitaire équivalant au moins à celui qui est exigé de l'examinateur ou de l'examinatrice.
+<sup>2</sup> L'expert ou l'experte est, dans la mesure du possible, soit une personne enseignant la même discipline au moins au même niveau dans une autre école publique, soit une personne compétente dans la discipline et possédant un titre universitaire équivalant au moins à celui qui est exigé de l'examinateur ou de l'examinatrice.
 
 ###### Art. 5 Jury des examens – Bureau des examens
 
-<sup>1</sup> Le président ou la présidente du jury, le directeur ou la directrice, le recteur ou la rectrice, les proviseur-e-s responsables des classes concernées et le ou la secrétaire du jury constituent le bureau des examens.
+<sup>1</sup> Le président ou la présidente du jury, le directeur ou la directrice, les proviseur‑e‑s responsables des classes concernées et le ou la secrétaire du jury constituent le bureau des examens.
 
 ###### Art. 6 Jury des examens – Récusation d'un membre du jury
 
@@ -86,13 +86,13 @@ Arrête:
 
 ###### Art. 8 Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Participation
 
-<sup>1</sup> Le président ou la présidente du jury, le directeur ou la directrice, le recteur ou la rectrice et le ou la secrétaire du jury de l'ECGF et de la section ECG du Collège du Sud font partie de la Commission cantonale des examens de l'enseignement secondaire du deuxième degré.
+<sup>1</sup> Le président ou la présidente du jury, le directeur ou la directrice et le ou la secrétaire du jury de l'ECGF et de l'ECG du Collège du Sud font partie de la Commission cantonale des examens de l'enseignement secondaire du deuxième degré.
 
 ###### Art. 9 Commission cantonale des examens de l'enseignement secondaire du deuxième degré – Compétences
 
 <sup>1</sup> En matière de certificat de culture générale, la Commission cantonale:
 
-- a) contrôle l'application du règlement à l'ECGF et à la section ECG du Collège du Sud;
+- a) contrôle l'application du règlement à l'ECGF et à l'ECG du Collège du Sud;
 - b) détermine les ouvrages auxiliaires et les instruments de travail autorisés pour les épreuves écrites;
 - c) s'assure, au sujet des examens, de l'équivalence des exigences dans les écoles;
 - d) fixe les dates de la session ordinaire;
@@ -108,9 +108,10 @@ Arrête:
 <sup>1</sup> Pour être admise aux examens, la personne candidate doit:
 
 - a) avoir suivi régulièrement les trois degrés d'études dans une ECG ou une école de niveau jugé équivalent;
-- b) avoir suivi au moins le troisième degré d'études à l'ECGF ou à la section ECG du Collège du Sud;
+- b) avoir suivi au moins le troisième degré d'études à l'ECGF ou à l'ECG du Collège du Sud;
 - c) avoir déposé son travail personnel;
-- d) avoir présenté une demande d'admission aux examens.
+- d) avoir effectué un stage extrascolaire d'au moins deux semaines;
+- e) avoir présenté une demande d'admission aux examens.
 
 <sup>2</sup> Le bureau des examens décide des admissions.
 
@@ -120,7 +121,7 @@ Arrête:
 
 ###### Art. 13 Session ordinaire – Inscription
 
-<sup>1</sup> La personne candidate aux examens s'inscrit auprès de la direction de l'ECGF ou du Collège du Sud jusqu'au 15 février de l'année des examens au moyen de la formule cantonale.
+<sup>1</sup> La personne candidate aux examens s'inscrit auprès de la direction de l'ECGF ou du Collège du Sud jusqu'au 15 février de l'année des examens au moyen de la formule officielle.
 
 ###### Art. 14 Session ordinaire – Taxe d'inscription
 
@@ -150,75 +151,28 @@ Arrête:
 
 ###### Art. 18 Disciplines et disciplines intégrées dont la note compte pour l'obtention du certificat
 
-<sup>1</sup> Pour toutes les personnes candidates, les disciplines du certificat de culture générale sont:
+<sup>1</sup> Les disciplines et les disciplines intégrées qui comptent pour le certificat de culture générale et qui sont soumises à examen sont énumérées dans l'Annexe 1 pour les trois domaines professionnels d'études suivants: domaine santé, domaine travail social et domaine pédagogie.
 
-- a) la langue première (langue 1), qui est la langue d'enseignement et qui peut être
-  -  soit le français
-  -  soit l'allemand;
-- b) une deuxième langue nationale (langue 2), qui peut être
-  -  soit l'allemand
-  -  soit le français;
-- c) l'anglais (langue 3);
-- d) les mathématiques;
-- e) les sciences humaines 1, comprenant
-  -  histoire
-  -  géographie
-  -  économie et droit;
-- f) les arts visuels et/ou la musique.
+- a) …
+- b) …
+- c) …
+- d) …
+- e) …
+- f) …
 
-<sup>2</sup> Pour les personnes candidates du domaine santé, les disciplines intégrées particulières sont:
+<sup>2</sup> …
 
-- a) les sciences expérimentales, comprenant
-  -  physique
-  -  chimie;
-- b) les sciences humaines 2, comprenant
-  -  philosophie et éthique
-  -  psychologie
-  -  sociologie;
-- c) les disciplines spécifiques, comprenant
-  -  biologie
-  -  anatomie et physiologie humaine.
+<sup>3</sup> …
 
-<sup>3</sup> Pour les personnes candidates du domaine socio-éducatif, les disciplines intégrées particulières sont:
+<sup>4</sup> La note de sport figure dans le certificat mais ne compte pas pour son obtention.
 
-- a) les sciences expérimentales, comprenant
-  -  physique
-  -  chimie
-  -  biologie;
-- b) les sciences humaines 2, comprenant
-  -  philosophie et éthique
-  -  sociologie;
-- c) les disciplines spécifiques, comprenant
-  -  psychologie
-  -  pédagogie.
+###### Art. 19 …
 
-###### Art. 19 Disciplines dont la note ne compte pas pour l'obtention du certificat
-
-<sup>1</sup> L'éducation physique et une discipline complémentaire au choix figurent dans le tableau des notes de certificat mais ne comptent pas pour l'obtention du certificat.
-
-<sup>2</sup> La discipline complémentaire au choix peut être choisie parmi celles qui sont proposées par les écoles.
-
-###### Art. 20 Disciplines soumises à examen
-
-<sup>1</sup> Les disciplines et branches des examens du certificat sont:
-
-| Disciplines | Genre d'examen |
-|---|---|
-| a) Disciplines communes: |  |
-| – langue 1: français ou allemand | écrit + oral |
-| – langue 2: allemand ou français | écrit + oral |
-| – langue 3: anglais | écrit + oral |
-| – mathématiques | écrit + oral |
-| b) En plus pour le domaine santé: |  |
-| – une discipline des sciences expérimentales: physique ou chimie | écrit |
-| – la discipline spécifique: anatomie et physiologie humaine | oral |
-| c) En plus pour le domaine socio-éducatif: |  |
-| – une discipline des sciences humaines: histoire ou sociologie | écrit |
-| – la discipline spécifique: psychologie | oral |
+###### Art. 20 …
 
 ###### Art. 21 Travail personnel
 
-<sup>1</sup> Au cours des deux années qui précèdent l'examen, chaque personne candidate doit effectuer, seule ou à deux, un travail autonome d'une certaine importance. Ce travail fait l'objet d'une évaluation chiffrée établie sur la base d'une grille de correction fixée par la Direction. Il est constitué d'un document écrit et d'une présentation orale faite devant un jury de deux membres.
+<sup>1</sup> Au cours des deux années qui précèdent l'examen, chaque personne candidate doit effectuer un travail autonome d'une certaine importance, démontrant sa capacité à résoudre et à présenter des tâches complexes dans le domaine professionnel choisi. Ce travail fait l'objet d'une évaluation chiffrée établie sur la base d'une grille de correction fixée par la Direction. Il est constitué d'un document écrit et d'une présentation orale faite devant un jury composé de deux membres.
 
 <sup>2</sup> La note finale du travail personnel tient compte du travail écrit et de la présentation orale; elle compte pour l'obtention du certificat.
 
@@ -236,7 +190,7 @@ Arrête:
 
 ###### Art. 24 Notes de certificat – Calcul des notes
 
-<sup>1</sup> La note annuelle de chaque discipline représente la moyenne de toutes les notes acquises durant la dernière année d'enseignement de cette discipline; elle est exprimée en dixièmes.
+<sup>1</sup> La note annuelle de chaque discipline représente la moyenne de toutes les notes obtenues durant la dernière année d'enseignement de cette discipline; elle est exprimée en dixièmes.
 
 <sup>2</sup> Les notes des examens oraux et écrits sont exprimées en entiers ou en demis.
 
@@ -246,11 +200,11 @@ Arrête:
 
 <sup>5</sup> Pour le calcul de la note finale des disciplines qui font l'objet d'un examen, la note d'année et la moyenne d'examen ont le même poids. Elle est exprimée en centièmes.
 
-<sup>6</sup> La moyenne de certificat d'une discipline est la note finale de cette discipline. La moyenne de certificat des disciplines intégrées est la moyenne pondérée des notes finales de chaque discipline. Elle est exprimée en centièmes.
+<sup>6</sup> La moyenne de certificat d'une discipline est la note finale de cette discipline. La moyenne de certificat des disciplines intégrées est la moyenne arithmétique des notes finales de chaque discipline et est exprimée en centièmes.
 
 <sup>7</sup> La note du travail personnel est exprimée en entiers ou en demis.
 
-<sup>8</sup> La note de certificat de chaque discipline ne peut comprendre d'autre fraction que la demie. A partir de 0,25, on arrondit au demi-point supérieur et, à partir de 0,75, on arrondit au point supérieur.
+<sup>8</sup> La note de certificat de chaque discipline et de chaque discipline intégrée ne peut comprendre d'autre fraction que la demie. A partir de 0,25, on arrondit au demi-point supérieur et, à partir de 0,75, on arrondit au point supérieur.
 
 # 4 Examens de certificat
 
@@ -307,14 +261,16 @@ Arrête:
 <sup>1</sup> Le certificat ECG porte les indications suivantes:
 
 - a) la dénomination du canton, soit la mention: «Direction de l'instruction publique, de la culture et du sport du canton de Fribourg»;
-- b) la dénomination de l'école, soit Ecole de culture générale de Fribourg ou Collège du Sud – section ECG;
-- c) les données personnelles de la personne certifiée, soit ses nom, prénom, date de naissance et lieu d'origine;
-- d) la mention indiquant que le certificat ECG est reconnu à l'échelon national et qu'il atteste la conformité des études aux directives de la Conférence suisse des Directeurs cantonaux de l'instruction publique;
-- e) la précision: «au terme de trois années d'études, sur la base des résultats obtenus et conformément au règlement concernant les examens de certificat ECG»;
-- f) la validation et l'appréciation des disciplines de la formation générale (art. 18 al. 1) ainsi que la validation et l'appréciation des disciplines suivies en formation professionnelle;
-- g) le sujet et l'évaluation du travail personnel;
-- h) le lieu et la date;
-- i) la signature du conseiller d'Etat-Directeur ou de la conseillère d'Etat-Directrice et celle du directeur ou de la directrice de l'ECGF ou du recteur ou de la rectrice du Collège du Sud.
+- b) la dénomination de l'école, soit Ecole de culture générale de Fribourg ou Collège du Sud;
+- c) la précision «sur la base des résultats obtenus et conformément au règlement concernant les examens de certificat ECG»;
+- d) l'indication du domaine professionnel choisi;
+- e) le cas échéant, la mention «bilingue» ainsi que l'indication de la deuxième langue et des disciplines concernées;
+- f) les données personnelles de la personne certifiée, soit ses nom, prénom, date de naissance et lieu d'origine;
+- g) la validation et l'appréciation des disciplines de la formation générale (Annexe 1) ainsi que la validation et l'appréciation des disciplines en relation avec le domaine professionnel;
+- h) le sujet et l'évaluation du travail personnel;
+- i) le lieu et la date;
+- j) la signature du conseiller d'Etat-Directeur ou de la conseillère d'Etat-Directrice et celle du directeur ou de la directrice de l'ECG;
+- k) la mention indiquant que le certificat ECG est reconnu à l'échelon national et qu'il atteste la conformité des études au règlement de reconnaissance de la Conférence suisse des directeurs cantonaux de l'instruction publique.
 
 ###### Art. 34 Critères de réussite
 
@@ -332,7 +288,7 @@ Arrête:
 
 ###### Art. 36 Echecs
 
-<sup>1</sup> La personne candidate qui a échoué ne peut être admise à une seconde session que lorsqu'elle a répété la dernière année scolaire dans toutes les branches.
+<sup>1</sup> La personne candidate qui a échoué ne peut être admise à une seconde session que lorsqu'elle a répété la dernière année scolaire dans toutes les disciplines.
 
 <sup>2</sup> Une personne candidate ne peut se présenter plus de deux fois aux examens de certificat.
 
@@ -340,7 +296,7 @@ Arrête:
 
 ###### Art. 37 Voies de droit – Réclamation
 
-<sup>1</sup> Le refus du diplôme et l'exclusion de la session peuvent, dans les cinq jours dès la communication des résultats, faire l'objet d'une réclamation écrite et motivée adressée au président ou à la présidente du jury.
+<sup>1</sup> Le refus du certificat et l'exclusion de la session peuvent, dans les cinq jours dès la communication des résultats, faire l'objet d'une réclamation écrite et motivée adressée au président ou à la présidente du jury.
 
 <sup>2</sup> A moins de circonstances spéciales, dont le réclamant ou la réclamante doit être avisé-e, le bureau des examens rend sa nouvelle décision dans les vingt jours, après avoir consulté les examinateurs ou examinatrices et les experts ou expertes concernés.
 
@@ -352,6 +308,12 @@ Arrête:
 
 # 6 Dispositions finales
 
+###### Art. 38a Droit transitoire relatif à la modification du 7 janvier 2020
+
+<sup>1</sup> L'ancien droit s'applique aux candidats et candidates qui, durant les années scolaires 2020/21 et 2021/22, sont en classe terminale.
+
+<sup>2</sup> La répétition des examens de certificat selon l'ancien droit a lieu pour la dernière fois en 2023.
+
 ###### Art. 39 Abrogation
 
 <sup>1</sup> Le règlement du 17 janvier 1989 concernant le diplôme de culture générale de l'Ecole cantonale de degré diplôme (RSF 412.4.22) est abrogé.
@@ -359,6 +321,104 @@ Arrête:
 ###### Art. 40 Entrée en vigueur
 
 <sup>1</sup> Le présent règlement entre en vigueur avec effet rétroactif au 1<sup>er</sup> mars 2008.
+
+# A1 ANNEXE 1 – Disciplines d'enseignement pour l'obtention du certificat de culture générale en 3<sup>e</sup> année (art. 18)
+
+###### Art. A1-1 Domaine SANTÉ
+
+<sup>1</sup> Les disciplines et les disciplines intégrées comptant pour le certificat de culture générale en 3<sup>e</sup> année pour le domaine professionnel d'études santé sont les suivantes:
+
+| Disciplines d'enseignement | Examen écrit | Examen oral | Note de la dernière année enseignée |
+|---|---|---|---|
+| Première langue nationale | x | x | x |
+| Deuxième langue nationale | x | x | x |
+| Anglais | x | x | x |
+| Mathématiques | x | x | x |
+| Biologie |  | x | x |
+| Chimie | x |  | x |
+| Physique |  |  | x |
+| Informatique |  |  | x |
+| Géographie\* |  |  | x |
+| Histoire\* |  | x | x |
+| Psychologie\*\* |  |  | x |
+| Philosophie\*\* |  |  | x |
+| Sociologie\*\* |  |  | x |
+| Arts visuels |  |  | x |
+| Sport |  |  | 0 |
+| Travail personnel |  |  | x |
+
+\* Géographie et histoire sont des disciplines intégrées et comptent pour une seule note.
+
+\*\* Psychologie, philosophie et sociologie sont des disciplines intégrées et comptent pour une seule note.
+
+###### Art. A1-2 Domaine TRAVAIL SOCIAL
+
+<sup>1</sup> Les disciplines et les disciplines intégrées comptant pour le certificat de culture générale en 3<sup>e</sup> année pour le domaine professionnel d'études travail social sont les suivantes:
+
+| Disciplines d'enseignement | Examen écrit | Examen oral | Note de la dernière année enseignée |
+|---|---|---|---|
+| Première langue nationale | x | x | x |
+| Deuxième langue nationale | x | x | x |
+| Anglais | x | x | x |
+| Mathématiques | x | x | x |
+| Biologie\* |  |  | x |
+| Chimie\* |  |  | x |
+| Physique\*\* |  |  | x |
+| Informatique\*\* |  |  | x |
+| Géographie\*\*\* |  |  | x |
+| Histoire\*\*\* |  | x | x |
+| Economie et droit |  | x | x |
+| Psychologie | x |  | x |
+| Philosophie\*\*\*\* |  |  | x |
+| Sociologie\*\*\*\* |  |  | x |
+| Arts visuels\*\*\*\*\* |  |  | x |
+| Musique\*\*\*\*\* |  |  | x |
+| Théâtre\*\*\*\*\* |  |  | x |
+| Sport |  |  | 0 |
+| Travail personnel |  |  | x |
+
+\* Biologie et chimie sont des disciplines intégrées et comptent pour une seule note.
+
+\*\* Physique et informatique sont des disciplines intégrées et comptent pour une seule note.
+
+\*\*\* Géographie et histoire sont des disciplines intégrées et comptent pour une seule note.
+
+\*\*\*\* Philosophie et sociologie sont des disciplines intégrées et comptent pour une seule note.
+
+\*\*\*\*\* Arts visuels, musique et théâtre sont des disciplines intégrées et comptent pour une seule note.
+
+###### Art. A1-3 Domaine PÉDAGOGIE
+
+<sup>1</sup> Les disciplines et les disciplines intégrées comptant pour le certificat de culture générale en 3<sup>e</sup> année pour le domaine professionnel d'études pédagogie sont les suivantes:
+
+| Disciplines d'enseignement | Examen écrit | Examen oral | Note de la dernière année enseignée |
+|---|---|---|---|
+| Première langue nationale | x | x | x |
+| Deuxième langue nationale | x | x | x |
+| Anglais | x | x | x |
+| Mathématiques | x | x | x |
+| Biologie\* |  |  | x |
+| Chimie\* |  |  | x |
+| Physique\*\* |  |  | x |
+| Informatique\*\* |  |  | x |
+| Géographie |  |  | x |
+| Histoire |  | x | x |
+| Psychologie | x |  | x |
+| Philosophie\*\*\* |  |  | x |
+| Sociologie\*\*\* |  |  | x |
+| Arts visuels\*\*\*\* |  |  | x |
+| Musique\*\*\*\* |  | x | x |
+| Théâtre\*\*\*\* |  |  | x |
+| Sport |  |  | 0 |
+| Travail personnel |  |  | x |
+
+\* Biologie et chimie sont des disciplines intégrées et comptent pour une seule note.
+
+\*\* Physique et informatique sont des disciplines intégrées et comptent pour une seule note.
+
+\*\*\* Philosophie et sociologie sont des disciplines intégrées et comptent pour une seule note.
+
+\*\*\*\* Arts visuels, musique et théâtre sont des disciplines intégrées et comptent pour une seule note.
 
 2008_060
 
@@ -368,10 +428,104 @@ Arrête:
 |---|---|---|---|---|
 | 10.06.2008 | Acte | acte de base | 01.03.2008 | 2008_060 |
 | 03.11.2008 | Art. 38 | modifié | 01.01.2009 | 2008_123 |
+| 07.01.2020 | Art. 1 al. 2 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 2 | titre modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 2 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 2 al. 2, b) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 2 al. 2, c) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 3 al. 1, a) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 4 al. 2 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 5 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 8 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 9 al. 1, a) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 11 al. 1, b) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 11 al. 1, d) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 11 al. 1, e) | introduit | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 13 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 1, a) | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 1, b) | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 1, c) | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 1, d) | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 1, e) | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 1, f) | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 2 | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 3 | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 al. 4 | introduit | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 19 | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 20 | abrogé | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 21 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 24 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 24 al. 6 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 24 al. 8 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, b) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, c) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, d) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, e) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, f) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, g) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, h) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, i) | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, j) | introduit | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 al. 1, k) | introduit | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 36 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 37 al. 1 | modifié | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 38a | introduit | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Section A1 | introduit | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. A1-1 | introduit | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. A1-2 | introduit | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. A1-3 | introduit | 01.08.2020 | 2020_004 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.06.2008 | 01.03.2008 | 2008_060 |
+| Art. 1 al. 2 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 | titre modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 al. 2, b) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 al. 2, c) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 3 al. 1, a) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 4 al. 2 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 5 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 8 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 9 al. 1, a) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 11 al. 1, b) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 11 al. 1, d) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 11 al. 1, e) | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 13 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 1, a) | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 1, b) | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 1, c) | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 1, d) | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 1, e) | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 1, f) | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 2 | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 3 | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 al. 4 | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 19 | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 20 | abrogé | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 21 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 24 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 24 al. 6 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 24 al. 8 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, b) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, c) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, d) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, e) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, f) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, g) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, h) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, i) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, j) | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, k) | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 36 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 37 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 38 | modifié | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 38a | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Section A1 | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. A1-1 | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. A1-2 | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. A1-3 | introduit | 07.01.2020 | 01.08.2020 | 2020_004 |
