@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/125189/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2020)
+vom 22.02.1995 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1243,9 +1243,9 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
+01.01.2002
 01.01.2001
 01.08.2001
-01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2470,8 +2470,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2725,16 +2725,19 @@ Anhang 05A
 20.11.2019
 20.11.2019
 20.11.2019
+24.06.2020
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2020
 
 Anhang 05B
 Anhang 05C
 Anhang 05A
 Anhang 05C
+Anhang 04B
 
 Änderung
 Inhalt geändert
@@ -2765,6 +2768,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 18-086
@@ -2787,6 +2791,7 @@ BAG-Fundstelle
 19-078
 19-084
 19-084
+20-066
 
 27
 
@@ -3886,7 +3891,7 @@ Anhang 04B
 Anhang 04B
 Anhang 04B
 Anhang 04B
-Anhang 05A
+Anhang 04B
 Anhang 05A
 Anhang 05A
 Anhang 05A
@@ -3899,12 +3904,12 @@ Anhang 05A
 04.09.2013
 03.09.2014
 03.09.2014
+24.06.2020
 20.12.1995
 29.05.1996
 28.04.1999
 12.05.1999
 27.10.1999
-17.11.1999
 
 01.11.2007
 01.01.2010
@@ -3912,12 +3917,12 @@ Anhang 05A
 01.01.2014
 01.01.2015
 01.01.2015
+01.08.2020
 01.03.1996
 01.08.1996
 01.07.1999
 01.08.1999
 01.01.2000
-01.03.2000
 
 Änderung
 Inhalt geändert
@@ -4004,12 +4009,12 @@ BAG-Fundstelle
 13-72
 14-77
 14-77
+20-066
 96-11
 96-41
 99-42
 99-51
 99-94
-00-2
 
 33
 
@@ -4028,8 +4033,10 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
+Anhang 05A
 
 Beschluss
+17.11.1999
 20.12.2000
 23.10.2002
 17.09.2003
@@ -4044,6 +4051,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.03.2000
 01.01.2001
 01.10.2002
 01.01.2004
@@ -4092,7 +4100,6 @@ Anhang 05C
 Anhang 05C
 Anhang 05C
 Anhang 05C
-Anhang 05C
 
 20.11.2019
 20.12.1995
@@ -4122,7 +4129,6 @@ Anhang 05C
 27.10.2010
 03.12.2014
 23.10.2019
-20.11.2019
 20.11.2019
 
 01.01.2020
@@ -4154,9 +4160,9 @@ Anhang 05C
 01.02.2015
 01.01.2020
 01.01.2020
-01.01.2020
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4201,9 +4207,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+00-2
 01-9
 02-78
 03-88
@@ -4246,13 +4252,13 @@ BAG-Fundstelle
 15-4
 19-062
 19-078
-19-084
 
 154.21
 
 34
 
 Element
+Anhang 05C
 Anhang 06
 Anhang 06
 Anhang 06
@@ -4283,6 +4289,7 @@ Anhang 07
 Anhang 07
 
 Beschluss
+20.11.2019
 18.10.1995
 27.11.2002
 20.10.2004
@@ -4313,6 +4320,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2020
 01.01.1996
 01.01.2003
 01.01.2005
@@ -4357,7 +4365,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
 
 17.09.1997
 21.01.1998
@@ -4374,7 +4381,6 @@ Anhang 08
 29.10.2008
 14.10.2009
 22.09.2010
-24.11.2010
 
 01.01.1998
 01.04.1998
@@ -4391,9 +4397,9 @@ Anhang 08
 01.01.2009
 01.01.2010
 01.01.2011
-01.02.2011
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4438,9 +4444,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+19-084
 95-86
 03-4
 04-86
@@ -4484,10 +4490,10 @@ BAG-Fundstelle
 08-125
 09-118
 10-76
-10-104
 
 35
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4519,6 +4525,7 @@ Anhang 10
 
 154.21
 Beschluss
+24.11.2010
 04.05.2011
 26.10.2011
 09.11.2011
@@ -4549,6 +4556,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.02.2011
 01.08.2011
 01.01.2012
 01.01.2012
@@ -4591,6 +4599,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -4609,6 +4618,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+10-104
 11-44
 11-125
 11-134
@@ -7053,48 +7063,69 @@ b Beglaubigung anlässlich der Erstellung eines Auszugs
 154.21-A4B
 
 Anhang 4B: Gebührentarif der Grundbuchämter
-(Stand 01.01.2015)
+(Stand 01.08.2020)
 
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
 1.1
+1.2
+
+1.3
+
+1.4
+
+1.5
+1.5.1
+
+1.5.2
+
+1.5.3
+
+1.6
+1.7
+1.7.1
 
 Allgemeine Bestimmungen
 Das Grundbuchamt kann für seine Gebühren einen Vorschuss verlangen.
 Für die Bezahlung der Gebühren haften neben den Verfügungsberechtigten die übrigen
-1.2
 Vertragsparteien.
 Abweisung und Rückzug
 Bei der Abweisung und beim Rückzug eines Geschäfts unterliegen sämtliche erbrachten
-Leistungen der Gebührenpflicht. Die Gebühr für die Abweisungsverfügung oder die Abwick1.3
-lung des Rückzugs berechnet sich nach Zeitaufwand. Sie beträgt mindestens 100 Taxpunkte.
+Leistungen der Gebührenpflicht. Die Gebühr für die Abweisungsverfügung oder die Abwicklung des Rückzugs berechnet sich nach Zeitaufwand. Sie beträgt mindestens
 Planänderungen
-Für Verrichtungen im Zusammenhang mit einer Planänderung, insbesondere für Bereinigungsarbeiten, ist eine Gebühr nach Zeitaufwand zu beziehen. Sie beträgt mindestens 300
-1.4
-Taxpunkte.
+Für Verrichtungen im Zusammenhang mit einer Planänderung, insbesondere für Bereinigungsarbeiten, ist eine Gebühr nach Zeitaufwand zu beziehen. Sie beträgt mindestens
 Die Gebühren für Eigentumsänderungen und andere Neueinschreibungen im Zusammenhang mit Planänderungen richten sich nach Ziffer 2 ff.
-1.5
 Gebührenreduktionen
 Wenn eine Verrichtung eine wesentliche Vereinfachung für die Grundbuchführung mit sich
-1.5.1 bringt oder wenn die Gebühr in einem krassen Missverhältnis zur erbrachten Leistung steht,
+bringt oder wenn die Gebühr in einem krassen Missverhältnis zur erbrachten Leistung steht,
 kann die Gebühr durch das Grundbuchamt angemessen reduziert werden.
 Wird mit einer Anmeldung das Grundbuch von überflüssigen Eintragungen befreit, sind für
-1.5.2 jede vollständig gelöschte Dienstbarkeit oder Grundlast bis zu 50 Taxpunkte gutzuschreiben, sofern
+jede gelöschte Dienstbarkeit oder Grundlast
+gutzuschreiben, sofern
 a die Löschungsbewilligungen im Rahmen eines gebührenpflichtigen Geschäfts angemeldet werden,
-b die Löschungsbewilligungen nicht in einem materiellen Zusammenhang zumgebührenpflichtigen Geschäft stehen und
+b die Löschungsbewilligungen nicht aufgrund des materiellen Untergangs der Dienstbarkeit
+erfolgen oder es sich nicht um Löschungen von Nutzniessungen und Wohnrechten infolge
+Verzichts handelt und
 c die Löschungen im Zuge der Verarbeitung des gebührenpflichtigen Geschäfts tatsächlich
 vorgenommen werden können.
 Die Gutschriften entsprechen höchstens den Gebühren des Geschäfts.
+Bei elektronischen Eingaben wird die Gebühr für die Verrichtung durch das Grundbuchamt
+um 20 Prozent reduziert.
 Gebührenfreiheit
-Für die Löschung von Eintragungen, Vor- und Anmerkungen, die Streichung im Gläubiger1.6
-register und alle damit in direktem Zusammenhang stehenden Grundbuchverrichtungen sind
-keine Gebühren zu beziehen.
-1.7
+Für die Löschung von Eintragungen, Vor- und Anmerkungen, die Streichung im Gläubigerregister und alle damit in direktem Zusammenhang stehenden Grundbuchverrichtungen
+sind keine Gebühren zu beziehen.
 Persönliche Anmeldung
-Die Gebühr für die Entgegennahme und Überprüfung des Geschäfts bei persönlicher An1.7.1
-meldung berechnet sich nach Zeitaufwand. Sie beträgt mindestens 100 Taxpunkte.
+Die Gebühr für die Entgegennahme und Überprüfung des Geschäfts bei persönlicher Anmeldung berechnet sich nach Zeitaufwand. Sie beträgt mindestens
+
+100
+
+300
+
+- 50
+
+100
 
 2
 
@@ -7132,20 +7163,20 @@ Behandlung auf mehreren Grundbuchämtern
 Muss ein Geschäft auf mehr als einem Grundbuchamt behandelt werden, so bezieht jedes
 Grundbuchamt seine Gebühren.
 Ausdrucke im Selbstbedienungsverfahren
-Die Grundbuchämter können Besuchern gestatten, unbeglaubigte Auszüge über Grundstücke und andere Ausdrucke aus demelektronischen Grundbuch selbständig auf den vom
-Grundbuchamt zugewiesenen Geräten zu erstellen.
+Die Grundbuchämter können Besucherinnen und Besuchern gestatten, unbeglaubigte
+Auszüge über Grundstücke und andere Ausdrucke aus dem elektronischen Grundbuch
+selbstständig auf den vom Grundbuchamt zugewiesenen Geräten zu erstellen.
 Die Gebühren richten sich nach Ziffer 4 dieses Anhangs.
 Mehrere Bearbeitungswege
 Kann ein Antrag an das Grundbuchamt über unterschiedliche Verarbeitungsabläufe im
 Hauptbuch eingeschrieben werden, ist derjenige Weg zu wählen, der für die Kundinnen und
 Kunden die geringsten Gebührenfolgen nach sich zieht.
-Eröffnung und Schliessung von Grundstücken bei Stockwerk- Miteigentum im
+Eröffnung und Schliessung von Grundstücken bei Stockwerk-Miteigentum im
 Grundbuch
-Die Gebühr für die Eröffnung oder Schliessung eines Grundstücks für eine Stockwerkeinheit
-beträgt
+Die Gebühr für die Eröffnung oder Schliessung eines Grundstücks für eine Stockwerkeinheit beträgt
 Bei Stockwerkeigentumsgrundstücken beträgt die Gebühr für die Änderung der Beschreibung, der Wertquote usw. (Änderungen des Kopfdatensatzes)
 Werden gestützt auf denselben Akt gleichzeitig mehrere Änderungen verlangt, ist die Gebühr nur einmal zu beziehen.
-Bei gewöhnlichem Miteigentumbeträgt die Gebühr für die Eröffnung, Änderung oder
+Bei gewöhnlichem Miteigentum beträgt die Gebühr für die Eröffnung, Änderung oder
 Schliessung eines Miteigentumsgrundstücks
 Werden gestützt auf denselben Akt gleichzeitig mehrere Änderungen verlangt, ist die Gebühr nur einmal zu beziehen.
 Einschreibungen und Änderungen im Hauptbuch
@@ -7156,13 +7187,14 @@ Wird das Grundstück gemeinschaftlich erworben, beträgt die Gebühr für jede w
 Erwirbt dieselbe Eigentümerin, derselbe Eigentümer oder dieselbe Eigentümergemeinschaft
 mit demselben Erwerbsakt mehrere Grundstücke, beträgt die Gebühr für jedes weitere
 Grundstück
-Die Gebühr für die Umwandlung von Gesamt in Miteigentum oder umgekehrt sowie für die
+Die Gebühr für die Umwandlung von Gesamt- in Miteigentum oder umgekehrt sowie für die
 Änderung des Gesamthandverhältnisses beträgt für das erste Grundstück
 Für jedes weitere Grundstück derselben Eigentümerin, desselben Eigentümers oder derselben Eigentümergemeinschaft beträgt der Zuschlag
 Die Gebühr für die Firma- und Namensänderung sowie Sitzverlegung einer juristischen
 Person, einer Kollektiv- oder einer Kommanditgesellschaft beträgt für das erste Grundstück
 Für jedes weitere Grundstück derselben juristischen Person, Kollektiv- oder Kommanditgesellschaft beträgt der Zuschlag
-Ist gleichzeitig sowohl eine Firma- oder Namensänderung als auch eine Sitzverlegung einzuschreiben, ist die Gebühr nur einmal zu beziehen.
+Ist gleichzeitig sowohl eine Firma- oder Namensänderung als auch eine Sitzverlegung
+einzuschreiben, ist die Gebühr nur einmal zu beziehen.
 Die Nachführung der Namensänderung einer natürlichen Person und alle damit in direktem
 Zusammenhang stehenden Verrichtungen sind gebührenfrei.
 Dienstbarkeiten und Grundlasten
@@ -7187,6 +7219,7 @@ Die Gebühr für die Eintragung und Änderung einer Dienstbarkeit oder Grundlast
 3
 
 154.21-A4B
+Taxpunkte
 
 3.3
 3.3.1
@@ -7196,61 +7229,58 @@ Die Gebühr für die Eintragung und Änderung einer Dienstbarkeit oder Grundlast
 3.3.3
 
 3.3.4
-
 3.3.5
 
 3.3.6
 3.4
 
 3.5
-4.
+3.6
 
 1
 
-a für die Eröffnung oder Änderung der Rechtsbeziehung (Kopfdaten) im Grundbuch
+a für die Eröffnung, Änderung oder Ergänzung der Dienstbarkeit oder Grundlast im Grundbuch
 b für jedes belastete und berechtigte Grundstück und für jede berechtigte Person in der
 Beziehungsgruppe oder in den Beziehungsgruppen des Rechts
-Für die Bestimmung der Anzahl Grundstücke und Personen der Beziehungsgruppe oder der
-Beziehungsgruppen des Rechts beginnt die Zählung bei jedem belasteten Grundstück neu.
-Identische Personen werden pro Rechtsbeziehung jedoch nur einmal gezählt.
+Für die Bestimmung der Anzahl Grundstücke und Personen der Beziehungsgruppe oder
+der Beziehungsgruppen des Rechts beginnt die Zählung bei jedem belasteten Grundstück
+neu. Identische Personen werden pro Rechtsbeziehung jedoch nur einmal gezählt.
 Grundpfandrechte
 Die Gebühr für die Eintragung eines Pfandrechts, einer leeren Pfandstelle oder von vorbehaltenen Vorgängen beträgt
 a für die Eröffnung der Grundpfandrechtsbeziehung im Grundbuch bei der Neubegründung
 von Pfandrechten sowie bei der Zusammenlegung oder Teilung von Grundpfandrechten
 b für jedes belastete Grundstück im Perimeter des Rechts
-Die Gebühr für die Änderung eines Pfandrechts (Erhöhung des Pfandbetrags oder Maximalzinsfusses, Änderung der Zins- und Abzahlungsbestimmungen, Umwandlung in eine andere
-Pfandrechtsart usw.) beträgt
-Werden gestützt auf denselben Akt gleichzeitig mehrere Änderungen des Pfandrechts verlangt, ist die Gebühr nur einmal zu beziehen.
+Die Gebühr für die Änderung eines Pfandrechts (Erhöhung des Pfandbetrags oder Maximalzinsfusses, Änderung der Zins- und Abzahlungsbestimmungen, Umwandlung in eine
+andere Pfandrechtsart usw.) beträgt
+Werden gestützt auf denselben Akt gleichzeitig mehrere Änderungen des Pfandrechts
+verlangt, ist die Gebühr nur einmal zu beziehen.
+Die Umwandlung von Papier-Schuldbriefen in Register-Schuldbriefe ist gebührenfrei, wenn
+sie anlässlich eines anderen gebührenpflichtigen Grundbuchgeschäfts beantragt wird und
+dieses Geschäft sowie die Umwandlung im Grundbuch verarbeitet werden können.
 Die Gebühr für Änderungen der Belastungen eines Grundpfandrechts (Pfandhaftverteilung,
 Pfandeinsetzung, Pfandentlassung, Änderung in der Pfandstelle usw.) beträgt
 a bei einem Grundstück
 b bei jedem weiteren Grundstück zusätzlich
 Werden gestützt auf denselben Akt gleichzeitig mehrere Änderungen der Belastung eines
 Pfandrechts verlangt, ist die Gebühr nur einmal zu beziehen.
-Die Gebühr für Änderungen im Rangverhältnis usw. beträgt
-a für jedes Grundpfandrecht
-b zusätzlich für jedes Grundstück im Perimeter
+…
 Die Gebühr für die Einschreibung und Änderung eines Gläubigerrechts beträgt pro Pfandrecht
 Eingeschlossen in dieser Gebühr sind die Neuausstellung des Pfandtitels sowie die Bescheinigung über die Einschreibung des Faust- oder Grundpfandgläubigerrechts.
 Die Einschreibung, Änderung oder Löschung von Vermerken und Hinweisen zu den Pfandrechten ist gebührenfrei.
 Vor- und Anmerkungen
 Die Gebühr für die Einschreibung oder Änderung einer Vor- oder Anmerkung beträgt
-a für die Eröffnung oder Änderung der Rechtsbeziehung (Kopfdaten) im Grundbuch
+a für die Eröffnung, Änderung oder Ergänzung der Vor- oder Anmerkung im Grundbuch
 b für jedes belastete und berechtigte Grundstück und für jede berechtigte Person in der
 Beziehungsgruppe oder in den Beziehungsgruppen des Rechts
-Für die Bestimmung der Anzahl Grundstücke und Personen der Beziehungsgruppe oder der
-Beziehungsgruppen des Rechts beginnt die Zählung bei jedem belasteten Grundstück neu.
-Identische Personen werden pro Rechtsbeziehung jedoch nur einmal gezählt.
+Für die Bestimmung der Anzahl Grundstücke und Personen der Beziehungsgruppe oder
+der Beziehungsgruppen des Rechts beginnt die Zählung bei jedem belasteten Grundstück
+neu. Identische Personen werden pro Rechtsbeziehung jedoch nur einmal gezählt.
 Widmung
-Die Gebühr für die Widmung von Grundstücken (Art. 32 der Verordnung des Bundesrates
-1
-vom 22. Februar 1910 betreffend das Grundbuch [GBV ]), die Umwidmung oder Aufhebung
-der Widmung beträgt pro beteiligtes Grundstück
-Auszüge und Auskünfte
+Die Gebühr für die Widmung von Grundstücken (Art. 95 der eidgenössischen Grundbuchverordnung vom 23. September 2011 [GBV1]), die Umwidmung oder Aufhebung der Widmung beträgt pro beteiligtes Grundstück
+Die Gebühr für Änderungen im Rangverhältnis beträgt
 
 SR 211.432.1
 
-Taxpunkte
 100
 10
 
@@ -7262,8 +7292,6 @@ Taxpunkte
 20
 10
 
-20
-10
 30
 
 50
@@ -7274,15 +7302,20 @@ Taxpunkte
 4
 
 154.21-A4B
-Taxpunkte
 
+a für jede Einschreibung
+b zusätzlich für jedes Grundstück im Perimeter
+4.
+Auszüge und Auskünfte
 Die Gebühr für unbeglaubigte Voll- oder Teilauszüge aus dem Hauptbuch beträgt für das
+4.1
 erste Grundstück
 Sofern gleichzeitig Auszüge von mehreren Grundstücken bestellt werden, beträgt die Gebühr für den Hauptbuchauszug über jedes weitere Grundstück derselben Eigentümerin,
 desselben Eigentümers oder derselben Eigentümergemeinschaft
-In der Gebühr für Auszüge aus dem Hauptbuch sind die Auszüge über die Bezugsgrundstücke eingeschlossen. Als Bezugsgrundstücke gelten die Anmerkungsgrundstücke, das Bodengrundstück beimselbständigen und dauernden Baurecht, das Baurecht beim Unterbaurecht, das Stammgrundstück beim Stockwerkeigentum, das gemeinschaftliche Blatt beim
-Miteigentum und das Alpgrundstück bei geseyeten Alpen.
-Die Gebühr für alle anderen unbeglaubigten Auszüge aus demelektronischen Grundbuch
+In der Gebühr für Auszüge aus dem Hauptbuch sind die Auszüge über die Bezugsgrundstücke eingeschlossen. Als Bezugsgrundstücke gelten die Anmerkungsgrundstücke, das
+Bodengrundstück beim selbständigen und dauernden Baurecht, das Baurecht beim Unterbaurecht, das Stammgrundstück beim Stockwerkeigentum, das gemeinschaftliche Blatt
+beim Miteigentum und das Alpgrundstück bei geseyeten Alpen.
+Die Gebühr für alle anderen unbeglaubigten Auszüge aus dem elektronischen Grundbuch
 4.2
 (z.B. Eigentümerregisterauszüge, Auszüge aus dem Tagebuch) beträgt pro Auszug
 4.3
@@ -7290,13 +7323,13 @@ Die Gebühren für Kopien von Belegen oder Teilen davon betragen pro Beleg
 a bis zu 10 Seiten
 b für jede weitere Seite
 Die Maximalgebühr pro Beleg beträgt
-Werden Auszüge, Kopien von Grundbuchbelegen usw. mittels Telefax übermittelt, ist zu den
+Werden Auszüge, Kopien von Grundbuchbelegen usw. mittels Telefax übermittelt, ist zu
 4.4
-Gebühren nach Ziffer 4.1 bis 4.3 ein einmaliger Zuschlag von
+den Gebühren nach Ziffer 4.1 bis 4.3 ein einmaliger Zuschlag von
 pro Bestellung zu erheben.
 Die Gebühren für die Beantwortung von Voranfragen sind nach Zeitaufwand zu berechnen.
 4.5
-Sie betragen mindestens
+Eine Gebühr unter 100 Taxpunkten wird nicht erhoben (Art. 28 Abs. 2 GebV).
 4.6
 Gebühr für Grundpfandrechtlisten
 4.6.1 In Papierform
@@ -7307,28 +7340,29 @@ Die Maximalgebühr pro Grundpfandrechtliste beträgt
 a Grundgebühr
 b Zeitaufwand zur Erstellung des Speichermediums pro (angefangene) halbe Stunde
 Die Maximalgebühr pro Grundpfandrechtliste beträgt
+Die Gebühr für einen Auszug aus den Zugriffsprotokollen gemäss Artikel 30 Absatz 2 GBV
+4.7
+berechnet sich nach Zeitaufwand. Sie beträgt mindestens
 5.
 Bescheinigungen, Beglaubigungen, Schuldbriefe und weitere Verrichtungen
 Auf Antrag bestätigt das Grundbuchamt Einschreibungen oder Änderungen im Hauptbuch
 5.1
-(Art. 25 Abs. 5 GBV).
+(Art. 93 GBV).
 Die Gebühr für eine Eintragungsbescheinigung beträgt
 Wird die Beglaubigung von Auszügen oder Belegkopien verlangt, beträgt der Zuschlag für
 5.2
 die Beglaubigung pro Bestellung zusätzlich zu den Gebühren nach Ziffer 4
 Die Gebühr für die Titelausstellung (erste Ausstellung bei der Errichtung des Pfandrechts,
 Neuausstellung infolge veränderter Verhältnisse beim Pfandrecht, Neuausstellung eines
-Titels gemäss Art. 64 Abs. 3 GBV, Neuausstellung eines Titels infolge Schuldbriefzusam5.3
-menlegung oder Schuldbriefteilung sowie Wiederausstellung eines kraftlos erklärten Titels)
-beträgt
-Die Gebühren für standardisierte Mitteilungen wie Avisierungen an Gläubiger bei Handände5.4
-rungen oder bei Bereinigungen betragen für jede vorgeschriebene Mitteilung
-Die Gebühren für Korrespondenzen sind nach Zeitaufwand zu berechnen. Sie betragen
-5.5
-mindestens
-Handänderungsanzeigen und übrige Mitteilungen an Gemeindestellen oder Nachführungs5.6
-geometer sind gebührenfrei.
-4.1
+5.3
+Titels gemäss Artikel 152 Absatz 2 GBV, Neuausstellung eines Titels infolge Schuldbriefzusammenlegung oder Schuldbriefteilung sowie Wiederausstellung eines kraftlos erklärten
+Titels) beträgt
+Die Gebühren für standardisierte Mitteilungen wie Avisierungen an Gläubiger bei Handän5.4
+derungen oder bei Bereinigungen betragen für jede vorgeschriebene Mitteilung
+
+Taxpunkte
+20
+10
 
 20
 10
@@ -7339,7 +7373,6 @@ geometer sind gebührenfrei.
 1
 100
 20
-50
 
 200
 10
@@ -7347,6 +7380,7 @@ geometer sind gebührenfrei.
 200
 50
 500
+200
 
 20
 20
@@ -7354,13 +7388,14 @@ geometer sind gebührenfrei.
 20
 
 20
-50
 
 5
 
 154.21-A4B
 Taxpunkte
 
+5.5
+5.6
 6.
 
 6.1
@@ -7374,26 +7409,30 @@ Taxpunkte
 
 1
 
+Die Gebühren für Korrespondenzen sind nach Zeitaufwand zu berechnen. Sie betragen
+mindestens
+Handänderungsanzeigen und übrige Mitteilungen an Gemeindestellen oder Nachführungsgeometer sind gebührenfrei.
 Stundung und Erlass von Handänderungssteuern gemäss Artikel 11a, 11b, 17, 17a
-1
-und 17b des Gesetzes vom 18. März 1992 betreffend die Handänderungssteuer (HG)
+und 17b des Gesetzes vom 18. März 1992 betreffend die Handänderungssteuer (HG)1
 Die Gebühr für die Bearbeitung eines gesetzmässigen Stundungsgesuchs, die Überprüfung
 der Stundungsvoraussetzungen, die Gewährung der Stundung und des Steuererlasses bei
 unstrittigen Voraussetzungen (Art. 17a Abs. 2 HG) beträgt
 Die Gebühr wird mit der Einreichung des Gesuchs beim Grundbuchamt fällig und ist gleichzeitig mit der Gebühr für die Bearbeitung des angemeldeten Geschäfts zu entrichten.
-Die Gebühr für eine Gesuchsabweisung gemäss Artikel 11a Abs. 2 HG beträgt
-Die Gebühr gemäss Ziffer 6.1. entfällt.
+Die Gebühr für eine Gesuchsabweisung gemäss Artikel 11a Absatz 2 HG beträgt
+Die Gebühr gemäss Ziffer 6.1 entfällt.
 Für die Fristerstreckung und die damit verbundenen Abklärungen (Art. 11b Abs. 2 HG)
-beträgt die Gebühr.
-Die Gebühr für Abweisungen von Steuerbefreiungen inklusive Aufhebungen von Stundungen gemäss Artikel 17a Abs. 3 HG sowie des Nachbezugs der Handänderungssteuer (Art.
-17b HG) beträgt
+beträgt die Gebühr
+Die Gebühr für Abweisungen von Steuerbefreiungen inklusive Aufhebungen von Stundungen gemäss Artikel 17a Absatz 3 HG sowie des Nachbezugs der Handänderungssteuer
+(Art. 17b HG) beträgt
 Die Gebühr fällt zusätzlich zu derjenigen gemäss Ziffer 6.1 an.
 Muss das Grundbuchamt zusätzliche Unterlagen verlangen, Abklärungen vornehmen oder
 Vorkehrungen treffen, die in Ziffer 6 nicht speziell tarifiert werden, sind für diese die Gebühren gemäss Ziffer 1 bis 5 oben zu erheben.
 Insbesondere werden für das gesetzliche Grundpfandrecht (Art. 11a Abs. 5 HG) die Gebühren gemäss Ziffer 3.3 oben erhoben. Fehlen solche Gebühren, berechnet sich die Gebühr
-nach Zeitaufwand. Sie beträgt mindestens 100 Taxpunkte.
+nach Zeitaufwand. Sie beträgt mindestens
 
 BSG 215.326.2
+
+50
 
 350
 
@@ -7401,6 +7440,8 @@ BSG 215.326.2
 150
 
 300
+
+100
 
 1
 
