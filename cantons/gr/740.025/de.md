@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.025"
 title: "Verordnung über den Jagdbetrieb"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/52809/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9925"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Verordnung über den Jagdbetrieb
 (Jagdbetriebsvorschriften; JBV)
-Vom 2. Juli 2019 (Stand 1. August 2019)
+Vom 30. Juni 2020 (Stand 1. August 2020)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1), Art. 19, Art. 28 und Art. 38 des
 kantonalen Jagdgesetzes2) sowie Art. 34 Abs. 2 des kantonalen Waldgesetzes3)
-von der Regierung erlassen am 2. Juli 2019
+von der Regierung erlassen am 30. Juni 2020
 
 1. Allgemeine Bestimmungen
 Art. 1
@@ -62,12 +62,15 @@ im Jagdgebiet aufbewahrt werden.
 Art. 5
 3. Munition
 1
-Das Mittragen und das Verwenden von Flintenlaufgeschossen auf der Jagd sind
+Das Mittragen und die Verwendung von bleihaltiger Kugelmunition bei der Ausübung der Hoch-, Sonder- und Steinwildjagd sind vorbehältlich anderslautender
+Übergangsbestimmungen (Art. 99) verboten.
+2
+Das Mittragen und die Verwendung von Flintenlaufgeschossen auf der Jagd sind
 verboten. Flinten sind nur mit den Kalibern 12, 16 und 20 zugelassen.
 Art. 6
 4. Technische Hilfsmittel
 1
-Das Mittragen und das Verwenden von Restlichtverstärkern, Wärmebild-Vorsatzgeräten für Zielfernrohre, Fotofallen und Drohnen auf der Jagd sind verboten.
+Das Mittragen und die Verwendung von Restlichtverstärkern, Wärmebild-Vorsatzgeräten für Zielfernrohre, Fotofallen und Drohnen auf der Jagd sind verboten.
 Art. 7
 5. Schussdistanzen
 1
@@ -82,11 +85,7 @@ Jagdunterbruch dürfen Motorfahrzeuge für die Fahrt ins Jagdgebiet verwendet we
 den Unterkünften ab 12.00 Uhr angetreten werden. Die Motorfahrzeuge müssen
 noch am gleichen Abend zu einem erlaubten Parkplatz gebracht werden. Vorbehalten
 bleiben die besonderen Bestimmungen für die Sonderjagd (Art. 64).
-Art. 9
-2. Schiessplatz Hinterrhein
-1
-Wer das Jagdgebiet im Perimeter des Schiessplatzes Hinterrhein betritt, hat sich
-vorgängig über die Schusszeiten und allfällige Schiessunterbrüche zu informieren 2).
+
 1)
 
 2
@@ -94,6 +93,11 @@ vorgängig über die Schusszeiten und allfällige Schiessunterbrüche zu informi
 http://www.ajf.gr.ch
 
 740.025
+Art. 9
+2. Schiessplatz Hinterrhein
+1
+Wer das Jagdgebiet im Perimeter des Schiessplatzes Hinterrhein betritt, hat sich
+vorgängig über die Schusszeiten und allfällige Schiessunterbrüche zu informieren 1).
 Art. 10
 3. Öffentliche Verkehrsmittel
 1
@@ -114,24 +118,16 @@ a)
 Jagdbezirk I: Lukmanierpass (Lawinengalerie, Ausgang Süd); Medel/Lucmagn (Brücke Fuorns); Laus (Hettas); Schlans (oberhalb Dorf); Dardin
 (Schulhaus);
 b)
-Jagdbezirk II: Zervreila (Parkplatz Restaurant); Lunschania (Parkplatz Kantonsstrasse Galerie Schöntobel); Pruastg Dado (Lumbrein); Peiden (Peiden
-Bad); Arezen (Fatscha); Valendas (Oberdutjen); Vrin (Ligiazun); Ilanz (Tischinas); Vattiz (Davos Munts); Cumbel (Valgronda);
+Jagdbezirk II: Zervreila (Parkplatz Restaurant); Lunschania (Parkplatz Kantonsstrasse Galerie Schöntobel); Peiden (Peiden Bad); Arezen (Fatscha); Valendas (Oberdutjen); Ilanz (Tischinas); Vattiz (Davos Munts);
 c)
 Jagdbezirk III: Safien-Camana (bir Saga, Pt. 1643); Safien-Egschi (am Stauwehr Egschi); Safien-Neukirch (Treuschbach); Safien-Acla; Ausserglas; Präz
 (Beginn Präzer Alpweg); Sils i.D. (ehemaliger RhB-Bahnhof); Scharans (beim
 Schützenhaus); Pignia (Vitali); Wergenstein (Lavanos); Zillis-Reischen (Camping Rania); Avers-Juppa (Parkplatz Ponylift); nur während der Hochjagd:
-Scharans (Waldstrasse zum alten Schin, Pt. 995)1); Sils i.D. (Versasca);
-d)
-Jagdbezirk IV: San Bernardino (Du Lac); San Bernardino (Cantina Toscano,
-Campingplatz); Mesocco (Parkplatz Ausfahrt A13 Mesocco-Sud); Sorte;
-Soazza (Ponte di Vigna, 2'736'680/1'134'075); die letzten vier Tage der Hochjagd: Rossa (Valbella, 2'730'170/1'140'517); Rossa (Pian del Sescpet,
-2'728'340/1'136'819); Mesocco (Siu Sot, 2'738'665/1'137'914); Mesocco (Panieru, 2'738'604/1'140'333); Arvigo (Zanella, 2'727'583/1'127'624); Soazza
-(Bec, 2'735'050/1'134'870); San Vittore (Folcetta, 2'727'751/1'124'339); Lostallo (La Pala, 2'737'534/1'131'096); Lostallo (2'736'800/1'129'900); Roveredo (Diga Roggiasca, 2'733'470/1'118'259); Roveredo (Vif, Bivio Monti di
-Laura, 2'730'548/1'119'820);
-
-2)
+Scharans (Waldstrasse zum alten Schin, Pt. 995)2); Sils i.D. (Versasca);
 
 1)
+
+2)
 
 Information: Schiesspublikationen und Anschlagbrett eingangs Schiessplatz/Schiesswachen
 und telefonische Auskunftsstelle: 081 660 11 11
@@ -140,6 +136,8 @@ Darf zur Ausübung der Hochjagd mit Motorfahrzeugen gebührenfrei befahren werde
 3
 
 740.025
+d)
+
 e)
 
 f)
@@ -147,10 +145,26 @@ g)
 h)
 i)
 j)
+
 k)
 
-Jagdbezirk V/VI: Dischma (Kiesgrube Chintsch Hus); Jenisberg; Mutten-Stafel (auf dem "Jäger-P" und innerhalb der Tafeln "Jäger-P"); Solis (Parkplatz
-Bahnhof); Bivio, Parkplatz Tua, Sportanlagen AG; Marmorera (Parkplatz Galerie Marmorerasee);
+Jagdbezirk IV: San Bernardino (Du Lac); San Bernardino (Cantina Toscano,
+Campingplatz); Mesocco (Parkplatz Ausfahrt A13 Mesocco-Sud); Sorte;
+Soazza (Ponte di Vigna, 2'736'680/1'134'075); die letzten vier Tage der Hochjagd: Rossa (Valbella, 2'730'170/1'140'517); Rossa (Pian del Sescpet,
+2'728'340/1'136'819); Mesocco (Siu Sot, 2'738'665/1'137'914); Mesocco (Panieru, 2'738'604/1'140'333); Arvigo (Zanella, 2'727'583/1'127'624); Soazza
+(Bec, 2'735'050/1'134'870); San Vittore (Folcetta, 2'727'751/1'124'339); Lostallo (La Pala, 2'737'534/1'131'096); Lostallo (2'736'800/1'129'900); Roveredo (Diga Roggiasca, 2'733'470/1'118'259); Roveredo (Vif, Bivio Monti di
+Laura,
+2'730'548/1'119'820);
+Braggio
+(Motta
+della
+vacca,
+2'730'128/1'130'173); S. Maria i.C. (Bedolì, 2'731'554/1'126'723); S. Maria
+i.C. (Viderla, 2'732'260/1'127'141);
+Jagdbezirk V/VI: Dischma (Kiesgrube Chintsch Hus); Jenisberg; Bergün
+(Parkplatz Latscherstrasse Wasserfassung ALK Ava da Tuors); Vaz/Obervaz
+(Parkplatz Höhe Sporz); Mutten-Stafel (auf dem "Jäger-P" und innerhalb der
+Tafeln "Jäger-P"); Solis (Parkplatz Bahnhof); Bivio, Parkplatz Tua, Sportanlagen AG); Bivio (Julierpassstrasse, Parkplatz La Veduta); Marmorera (Parkplatz Galerie Marmorerasee); Rona-Mulegns (Parkplatz Abzweigung Nascharegnas); Cunter (Burvagn Parkplatz Salzsilo);
 Jagdbezirk VII: Bever (Parkplatz Deponie, Pt. 1693);
 Jagdbezirk VIII-2: La Rösa; Sfazù; Pozzolascio (Parkplatz Restaurant);
 Jagdbezirk IX: Zernez (Deponie Tantermozza); Ardez (Verzweigung Sur En –
@@ -159,7 +173,8 @@ Jagdbezirk X: S-charl; Sent (Kurhaus Val Sinestra); Fimbertal (bei der
 Landesgrenze); Pfandshof; Vinadi; Tschlin (Schützenhaus Sclamischot); Tarasp (Nairs, Chasa Carola); Ramosch (Ruinas Serviezel); Valsot (San Niclà);
 Jagdbezirk XI: Ascharina (Parkplatz Gasthaus Bellawiese); Pany (Talstation
 Skilift); Fideris (Strahlegg); Jenaz (in der Au); Furna (Riedji, Pt. 1404); Furna
-(Ronggji); Seewis (Parkplatz Ganda); Conters (Eierloch);
+(Ronggji); Seewis (Parkplatz Ganda); Conters (Eierloch); Klosters Dorf,
+Schlappinstrasse Ober Ganda;
 Jagdbezirk XII: Chur (Zivilschutzanlage Meiersboden); Langwies (Gemeindeparkplatz Werkhof); Churwalden (Passugg, Abzweigung Polenweg); Mastrils
 (Saga), die letzten vier Tage der Hochjagd: Bonaduz (Sigl Ault auf der Höhe
 Abzweigung Scardanal – Sculms, 2'746'166/1'184'816).
@@ -175,7 +190,12 @@ Campieren
 Für die Ausübung der Jagd sind das Aufschlagen von Zelten und Blachen sowie die
 Benützung von Wohnwagen, Wohnmobilen oder anderen Motorfahrzeugen zur
 Übernachtung nur auf gekennzeichneten Campingplätzen gestattet.
+
+4
+
+740.025
 2
+
 Bauliche Massnahmen zum Einrichten von Schlafplätzen sowie das Anlegen von
 Depots, Vorräten und dergleichen sind verboten.
 Art. 14
@@ -188,17 +208,12 @@ Art. 15
 Abschusskontrolle
 1. Eintrag in die Abschussliste
 1
-Rechtmässig und widerrechtlich erlegtes Wild ist sofort nach dem Abschuss mit
-Kugelschreiber in die amtliche Abschussliste einzutragen. Für jeden Abschuss sind
-die nächstgelegene Ortschaft, der Lokalname, die Höhe über Meer und die Nummer
-des Erfassungssektors obligatorisch einzutragen. Vögel können am Schluss eines
-Jagdtages eingetragen werden, sofern die Abschusszahl für die betreffende Vogelart
-nicht beschränkt ist.
-4
-
-740.025
+Rechtmässig und widerrechtlich erlegtes Wild ist umgehend nach dem Abschuss
+mit Kugelschreiber vollständig in die amtliche Abschussliste einzutragen. Für jeden
+Abschuss sind Tierart, Geschlecht, die nächstgelegene Ortschaft, der Lokalname, die
+Höhe über Meer und die Nummer des Erfassungssektors obligatorisch einzutragen.
+Vögel können am Schluss eines Jagdtages eingetragen werden, sofern die Abschusszahl für die betreffende Vogelart nicht beschränkt ist.
 2
-
 Vor der Abgabe der Abschussliste hat die Jägerin oder der Jäger die Richtigkeit der
 gemachten Angaben mit ihrer beziehungsweise seiner Unterschrift zu bestätigen.
 Art. 16
@@ -206,20 +221,9 @@ Art. 16
 1
 Alle Abschusslisten der jeweiligen Jagd sind innert fünf Tagen nach Ende der
 betreffenden Jagdart jener Patentausgabestelle bei der das Jagdpatent gelöst wurde
-per A-Post Plus oder eingeschrieben zuzustellen.
-Art. 16a
-
-3. Abgabe der Protokollformulare zur Untersuchung der Wirkung
-bleifreier und bleihaltiger Munition
-1
-Jeder Abschuss von Schalenwild auf der Hoch-, Sonder- und Steinwildjagd muss
-auf dem dafür vorgesehenen Formular protokolliert werden, unabhängig davon, ob
-dabei bleifreie oder bleihaltige Geschosse verwendet wurden.
-2
-Die Protokollformulare sind innert fünf Tagen nach Ende der betreffenden Jagdart
-zusammen mit der Abschussliste der Patentausgabestelle zuzustellen.
+per A-Post Plus zuzustellen.
 Art. 17
-4. Kennzeichnungspflicht
+3. Kennzeichnungspflicht
 1
 Unmittelbar nach dem Erlegen und Auffinden des Beutetiers muss die Jägerin oder
 der Jäger an einer Achillessehne des erlegten Tiers eine offizielle Kunststoffplombe
@@ -231,11 +235,16 @@ Auswertungsstellen des Amts und beim Bündner Naturmuseum bezogen werden.
 Erlegte Tiere, die im Gelände oder in Jagdhütten zerlegt werden, sind vorgängig
 der Wildhut zu melden.
 Art. 18
-5. Fleischverarbeitung und -verwertung, Selbstdeklaration
+4. Fleischverarbeitung und -verwertung, Selbstdeklaration
 1
 Zum Zweck der Fleischverarbeitung und -verwertung muss für jedes erlegte Tier
 ein Wildbegleitschein (amtliches Formular 14) ausgefüllt werden (Selbstdeklaration).
+
+5
+
+740.025
 2
+
 Von dieser Selbstdeklaration ausgenommen sind Jägerinnen und Jäger, welche das
 erlegte Tier vom Erlegeort direkt in die privaten Räumlichkeiten bringen und das
 Tier selber zerlegen und im eigenen Haushalt verwerten (Eigengebrauch).
@@ -243,10 +252,6 @@ Tier selber zerlegen und im eigenen Haushalt verwerten (Eigengebrauch).
 Die Wildbegleitscheine werden bei der jährlichen Patentausgabe jeder Jägerin und
 jedem Jäger abgegeben. Weitere Wildbegleitscheine können während der Jagd bei
 der Wildhut, den Auswertungsstellen des Amts und beim Bündner Naturmuseum bezogen werden.
-
-5
-
-740.025
 Art. 19
 Abgabe der Nachsucheprotokolle
 1
@@ -257,10 +262,9 @@ Art. 20
 Widerrechtlich erlegtes Wild
 1. Grundsätze
 1
-Widerrechtlich erlegtes Wild wird dem Beutekontingent angerechnet. Das Tier
-ohne Haupt (Wildschwein mit Haupt) muss von der Jägerin oder vom Jäger zum
-festgelegten Wildbretpreis käuflich erworben werden, unabhängig von der weiteren
-Verwertbarkeit. Der entsprechende Betrag wird durch das Amt in Rechnung gestellt.
+Widerrechtlich erlegtes Wild muss umgehend der Wildhut gemeldet werden. Es
+wird dem Beutekontingent angerechnet. Das Tier ohne Haupt (Wildschwein mit
+Haupt) muss von der Jägerin oder vom Jäger zum festgelegten Wildbretpreis käuflich erworben werden, unabhängig von der weiteren Verwertbarkeit. Der entsprechende Betrag wird durch das Amt in Rechnung gestellt.
 2
 Trophäen von widerrechtlich erlegtem Wild werden vernichtet, sofern sie nicht
 einen speziellen Wert für die Öffentlichkeit haben.
@@ -295,6 +299,10 @@ Fr. 20.–/Stück
 g)
 Murmeltier unter 3 kg
 Fr. 10.–/Stück
+
+6
+
+740.025
 Art. 23
 Ordnungsbussen
 1
@@ -304,17 +312,9 @@ Art. 24
 Markierte Tiere
 1
 Mit Halsband markierte Hirschkühe und Hirschstiere sowie mit Ohrmarken markierte Gämsen sind geschützt.
-1)
-
-6
-
-BR 740.030
-
-740.025
 2
-
 Wer mit Halsbändern, Ohrmarken oder Ringen gekennzeichnetes Wild auffindet
-oder beobachtet, hat dies der Wildhut unter Verwendung des Meldeblatts zu melden.
+oder beobachtet, hat dies der Wildhut zu melden.
 3
 Für die Einsendung der Marke mit dem Unterkiefer wird eine Prämie von 20 Fran ken entrichtet.
 Art. 25
@@ -333,30 +333,35 @@ werden. Die entsprechenden Bewilligungen werden durch das Amt erteilt.
 Art. 27
 Jagdzeiten
 1
-Die Hochjagd 2019 wird in zwei Phasen durchgeführt. Sie dauert vom 2. bis und
-mit 8. September 2019 sowie vom 16. bis und mit 29. September 2019. Vom 9. bis
-und mit 15. September 2019 wird die Jagd unterbrochen.
+Die Hochjagd 2020 wird in zwei Phasen durchgeführt. Sie dauert vom 3. bis und
+mit 13. September 2020 sowie vom 21. bis und mit 30. September 2020. Vom 14. bis
+und mit 20. September 2020 wird die Jagd unterbrochen.
 2
 Hirsche, Rehe, Wildschweine, Murmeltiere, Füchse, Dachse, Waschbären und Marderhunde dürfen während der ganzen Jagdzeit bejagt werden.
 3
-Gämsen sind vom 2. bis und mit 8. September 2019 und vom 16. bis und mit 25.
-September 2019 jagdbar. In Teilen der Jagdbezirke III Hinterrhein – Heinzenberg
-und IV Moesa (Sektoren D03 – D10) sind weibliche Gämsen nur bis und mit 21.
-September 2019 jagdbar.
+Gämsen sind vom 3. bis und mit 13. September 2020 und vom 21. bis und mit 26.
+September 2020 jagdbar. In Teilen der Jagdbezirke III Hinterrhein – Heinzenberg
+und IV Moesa (Sektoren D03 – D10) sind weibliche Gämsen nur bis und mit 22.
+September 2020 jagdbar. *
+
+1)
+
+BR 740.030
+
+7
+
+740.025
 Art. 28
 Schusszeiten
 1
 Es gelten folgende Schusszeiten:
 a)
-vom 2. bis und mit 8. September 2019 von 6.00 Uhr bis 20.30 Uhr;
+vom 3. bis und mit 13. September 2020 von 6.00 Uhr bis 20.30 Uhr;
 b)
-vom 16. bis und mit 25. September 2019 von 6.30 Uhr bis 20.00 Uhr;
+vom 21. bis und mit 25. September 2020 von 6.30 Uhr bis 20.00 Uhr;
 c)
-vom 26. bis und mit 29. September 2019 von 6.30 Uhr bis 19.45 Uhr.
+vom 26. bis und mit 30. September 2020 von 6.30 Uhr bis 19.45 Uhr.
 
-7
-
-740.025
 2.2. HIRSCHWILD
 Art. 29
 Jagdbares Hirschwild
@@ -364,14 +369,11 @@ Jagdbares Hirschwild
 Jagdbar sind Hirsche mit Ausnahme der Spiesser, deren Stangen länger als die Lauscher sind, der beidseitigen Kronenhirsche mit einer Stangenlänge von 60 cm und
 mehr sowie der säugenden Hirschkühe und Kälber.
 2
-Vorbehalten bleiben die abweichenden Bestimmungen über die Bejagung des Kronenhirschs gemäss Artikel 30 und des Hirschspiessers gemäss Artikel 32 Absatz 3
-und Anhang 2 Litera c.
-3
-Am 7. und 8. September darf jede Jägerin und jeder Jäger zusätzlich zu den jagdbaren weiblichen Tieren insgesamt nur je einen Hirschstier ausserhalb der Wildschutz gebiete und je einen Hirschspiesser unabhängig der Stangenlänge gemäss Artikel 32 Absatz 3 und Anhang 2 Litera c erlegen.
+Vorbehalten bleiben die abweichenden Bestimmungen über die Bejagung des Kronenhirschs gemäss Artikel 30 und des Hirschspiessers gemäss Artikel 31 Absatz 3.
 Art. 30
 Kronenhirsch
 1
-Vom 4. bis und mit 6. September 2019 ist auch der beidseitige Kronenhirsch mit ei ner Stangenlänge von 60 cm und mehr jagdbar. An diesen Tagen darf jede Jägerin
+Vom 7. bis und mit 9. September 2020 ist auch der beidseitige Kronenhirsch mit ei ner Stangenlänge von 60 cm und mehr jagdbar. An diesen Tagen darf jede Jägerin
 und jeder Jäger insgesamt nur einen ein- oder beidseitigen Kronenhirsch unabhängig
 von der Stangenlänge erlegen.
 2
@@ -398,12 +400,15 @@ werden die Lauscher gegen die Stangen gedrückt.
 2
 Für die Beurteilung der Jagdbarkeit von Hirschspiessern gilt das Mass der kürzeren
 Stange.
-3
-Am 7. und 8. September 2019 ist der Hirschspiesser unabhängig von der Stangenlänge jagdbar, bei einem Gesamtkontingent von einem Hirschspiesser pro Jägerin
-oder Jäger.
+
 8
 
 740.025
+3
+
+Vom 27. bis und mit 30. September 2020 ist der Hirschspiesser unabhängig von der
+Stangenlänge jagdbar, bei einem Gesamtkontingent von einem Hirschspiesser pro
+Jägerin oder Jäger.
 Art. 32
 
 Bewirtschaftungsmassnahmen in Wildschutzgebieten
@@ -415,19 +420,15 @@ Mit demselben Ziel werden in einzelnen Wildschutzgebieten Teilbereiche ganz
 oder teilweise für die Jagd geöffnet und in weiteren Wildschutzgebieten entlang der
 Asylgrenze Teilöffnungen mit Betretungsverboten erlassen (Anhang 2).
 3
-Am 7. und 8. September 2019 werden im ganzen Kanton einzelne Wildschutzgebiete ganz oder teilweise für die Bejagung von nicht führenden weiblichen Tieren
-und Hirschspiessern unabhängig der Stangenlänge geöffnet. Im Einzelnen gelten die
-Bestimmungen gemäss Anhang 2 Litera c.
-4
 In den für die Jagd ganz oder teilweise geöffneten Bereichen von Wildschutzgebieten ist es verboten, Jagdeinrichtungen wie Hochsitze, Bodensitze oder Unterstände
 zu erstellen. Allfällige Markierungen von Begrenzungen innerhalb des Wildschutzgebiets werden mit blauer und roter Farbe gekennzeichnet.
-5
+4
 Sofern Beginn und Ende der "weichen" Grenzen markiert werden, geschieht dies
 mit den Farben rot (geschlossene Seite) und blau (geöffnete Seite).
 Art. 32a
 2. Ausnahmen vom Betretungsverbot
 1
-In einzelnen Wildschutzgebieten gelten auf der Hochjagd Ausnahmen vom Betretungsverbot gemäss Anhang 2 Litera d.
+In einzelnen Wildschutzgebieten gelten auf der Hochjagd Ausnahmen vom Betretungsverbot gemäss Anhang 2 Litera e.
 Art. 33
 3. Karten der geöffneten Bereiche
 1
@@ -440,12 +441,9 @@ Alle Tiere, die im Rahmen der Massnahmen in Wildschutzgebieten gemäss Artikel 3
 2
 Für die Teilöffnungen mit Betretungsverbot ist die Wildhut zu kontaktieren, bevor
 ein erlegtes Tier oder ein Anschussort innerhalb des Asyls aufgesucht wird. Wenn
-keine telefonischen Verbindungen möglich sind, ist der Abschuss umgehend zu melden, sobald die Verbindung hergestellt werden kann.
-Art. 35
-Abschussplan
-1
-Im Abschussplan wird nach Hirschregionen die Anzahl Tiere festgelegt, die den
-Beständen zu entnehmen ist. Bei der Erstellung des Abschussplans wird davon ausgegangen, dass gleich viele weibliche wie männliche Tiere erlegt werden.
+keine telefonischen Verbindungen möglich sind, kann das Tier aufgesucht, ausgeweidet und geborgen werden. Der Abschuss ist umgehend zu melden, sobald die
+Verbindung hergestellt werden kann.
+
 1)
 
 http://www.wildasyl.gr.ch
@@ -453,8 +451,12 @@ http://www.wildasyl.gr.ch
 9
 
 740.025
+Art. 35
+Abschussplan
+1
+Im Abschussplan wird nach Hirschregionen die Anzahl Tiere festgelegt, die den
+Beständen zu entnehmen ist. Bei der Erstellung des Abschussplans wird davon ausgegangen, dass gleich viele weibliche wie männliche Tiere erlegt werden.
 2
-
 Massgebend für die Erfüllung des Abschussplans ist die Anzahl erlegter, weiblicher
 Tiere. Der Abschussplan in den einzelnen Hirschregionen ist dann erfüllt, wenn die
 Anzahl erlegter, weiblicher Tiere mindestens 50 Prozent des Abschussplans beziehungsweise bei der Zielsetzung "Reduktion des Bestands" 55 oder 60 Prozent erreicht.
@@ -464,7 +466,8 @@ Jagdbezirke und Jagdareale sowie der Abschussplan sind im Anhang 4 aufgeführt.
 Art. 36
 Schwerpunktbejagung
 1
-In den Grossregionen Surselva und Mittelbünden werden durch die Regierung verschiedene Gebiete mit Schwerpunktbejagung ausgeschieden. Sie bestimmt die Vorgaben in Bezug auf die zu erlegende Anzahl weiblicher Tiere.
+Zur Vermeidung von Wildschadenproblemen in Schutzwäldern und in der Landwirtschaft werden in den Grossregionen Surselva und Mittelbünden verschiedene
+Gebiete mit Schwerpunktbejagung ausgeschieden (Anhang 3). Für diese gelten Vorgaben in Bezug auf die minimal zu erlegende Anzahl weiblicher Tiere.
 2
 Im Jagdbezirk XI gelten im Gebiet St. Antönien erleichterte Vorschriften zur Vermeidung von Wildschadenproblemen in Schutzwäldern (Anhang 3).
 
@@ -482,11 +485,15 @@ c)
 nichtsäugende Rehgeissen.
 2
 Während der letzten vier Tage der Hochjagd darf jede Jägerin und jeder Jäger im
-ganzen Kanton im Rahmen des Zusatzkontingents ein Rehkitz sowie Schmalrehe erlegen. An diesen Jagdtagen ist die Rehgeiss geschützt, der Rehbock und das
+ganzen Kanton im Rahmen des Rehkontingents ein Rehkitz sowie Schmalrehe erlegen. An diesen Jagdtagen ist die Rehgeiss geschützt, der Rehbock und das
 Schmalreh hingegen sind jagdbar. Die erlegten Schmalrehe und Rehkitze sind in frischem Zustand der Wildhut vorzuweisen.
 3
 Erlegte Rehe mit Markierung sind während der ganzen Jagd in frischem Zustand
 der Wildhut vorzuweisen. Dafür wird eine Prämie von 20 Franken ausbezahlt.
+
+10
+
+740.025
 Art. 38
 Beurteilung der Jagdbarkeit von Rehböcken
 1
@@ -495,9 +502,6 @@ Die Stangenhöhe des Rehbocks wird vom unteren Rand der Rose auf der Aussenseite
 Für die Beurteilung der Jagdbarkeit des Gabler- und Spiesserbocks gilt das Mass
 der kürzeren Stange.
 
-10
-
-740.025
 2.3.2. Gämswild
 Art. 39
 Jagdbares Gämswild
@@ -516,70 +520,92 @@ Für die Beurteilung der Jagdbarkeit gilt das Mass der kürzeren Krucke. Verlang
 die Jägerin oder der Jäger eine Expertise, gilt die betreffende Gämse mit Bezug auf
 die Abschussreihenfolge bis zum Vorliegen eines endgültigen Entscheids als widerrechtlich erlegt.
 Art. 41
-Vorweisepflicht
+Vorweise- und Meldepflicht
 1
 Alle weiblichen Gämsen sind in frischem Zustand der Wildhut vorzuweisen und
-markieren zu lassen.
+markieren zu lassen. Erlegte Gämsen, die erst nach Abschluss der Gämsjagd aus
+dem Jagdgebiet transportiert werden, sind am letzten Tag der Gämsjagd der Wildhut
+zu melden.
 Art. 42
 Höhenkurven für die Gämsjagd
 1
 Die Bestimmungen über die Bejagung des Gämswildes sowie über die Anrechnung
-an das Dreier- und Zusatzkontingent richten und unterscheiden sich nach den Höhenkurven gemäss Anhang 5.
+an das Gämskontingent richten und unterscheiden sich nach den Höhenkurven gemäss Anhang 5.
 2
 Bei Gämsjährlingen und zweijährigen Gämsgeissen gelten oberhalb der Höhenkurven einschränkende Vorschriften gemäss Anhang 6.
 Art. 42a
 Gebiete mit Schwerpunktbejagung
 1
-Für folgende forstliche Problemgebiete werden Minimalabschusszahlen wie folgt
-festgelegt (Anhang 5 lit. e und i):
+Zur Vermeidung von Wildschadenproblemen in Schutzwäldern werden verschiedene Gebiete mit Schwerpunktbejagung ausgeschieden (Anhang 5 lit. e und lit. i). Folgende Bestimmungen werden festgelegt:
 a)
 Gemeinde Sumvitg, Uaul Puzzastg
 5 Gämsen
 b)
 Gemeinden Rhäzüns und Cazis Prau Pign – Plattawald
 8 Gämsen
-2
-Falls die Abschusszahlen während der Hochjagd nicht erfüllt werden, erfolgen die
-fehlenden Abschüsse durch die Wildhut.
-
+c)
+Gemeinde Medel/Lucmagn, Stagias – Muota Pigniel
+keine Höhenlimite
 11
 
 740.025
+d)
+Gemeinde Bergün Filisur, Falein – Cuolm da Latsch
+keine Höhenlimite
+e)
+Gemeinde Surses, Tussagn – Battagliang
+keine Höhenlimite
+f)
+Gemeinde Surses, Tarvisch – Tscharnoz
+keine Höhenlimite
+2
+Falls die Abschusszahlen während der Hochjagd nicht erfüllt werden beziehungsweise die Jagd ungenügend ausgeübt wird, erfolgen die fehlenden Abschüsse durch
+die Wildhut.
+3
+In den Sektoren P01 bis P06 sowie P13, R03 und R04 des Jagdbezirks XI Herr schaft – Prättigau sind Gämsböcke und Bockjährlinge im Rahmen des Gämskontingents unterhalb der Höhenlimite von 1600 m ü. M. bis zum 30. September 2020
+jagdbar.
+
 2.3.3. Kontingente
 Art. 43
-Dreierkontingent
+Rehkontingent
 1
-Der Abschuss von Reh- und Gämswild ist kontingentiert. Tierklassen, die von Jägerinnen und Jägern bevorzugt erlegt werden, sind im Dreierkontingent zusammengefasst. Jede Jägerin und jeder Jäger darf im Rahmen dieses Kontingents nur einen
-Reh-, Gäms- oder Gämsjährlingsbock erlegen. Die weiteren Kontingentsplätze können mit je einem erlaubten weiblichen Reh oder einer erlaubten weiblichen Gämse
-belegt werden.
+Der Abschuss von Rehwild ist kontingentiert. Aus dem Reh- und Gämskontingent
+zusammen betrachtet darf jede Jägerin und jeder Jäger entweder ein männliches Tier
+R1 oder ein männliches Tier G1 erlegen.
 2
-Im Anhang 6 sind die Vorschriften für das Dreierkontingent aufgeführt.
+Im Anhang 6 sind die Vorschriften für das Rehkontingent aufgeführt.
 Art. 44
-Zusatzkontingent
+Gämskontingent
 1
-Im Zusatzkontingent sind weitere Reh- und Gämsabschüsse möglich. Diesem Kontingent können vor allem Tiere zugeordnet werden, die aus der Sicht der Jagdplanung bevorzugt erlegt werden sollten, die aber von der Jägerin oder vom Jäger weniger stark begehrt werden, wie untergewichtige Tiere (Hegeabschüsse), Tiere in forstlichen Problemgebieten (Gämsjährlingsbock unter der Höhenkurve) oder Rehkitze
-in den letzten vier Tagen der Jagd.
+Der Abschuss von Gämswild ist kontingentiert. Aus dem Reh- und Gämskontingent zusammen betrachtet darf jede Jägerin und jeder Jäger entweder ein männliches
+Tier R1 oder ein männliches Tier G1 erlegen.
 2
-Im Anhang 6 sind die Vorschriften für das Zusatzkontingent aufgeführt.
+Im Anhang 6 sind die Vorschriften für das Gämskontingent aufgeführt.
+3
+Bei der Festlegung der Kontingente werden diesen auch Tiere zugeordnet, die aus
+der Sicht der Jagdplanung bevorzugt erlegt werden sollen, wie untergewichtige Tiere
+(Hegeabschüsse), Tiere in forstlichen Problemgebieten (Gämsjährlingsbock unter
+der Höhenkurve) oder Rehkitze in den letzten vier Tagen.
 
 2.4. WILDSCHWEINE
 Art. 45
 Jagdbare Wildschweine
 1
-Wildschweine sind mit Ausnahme der säugenden Bachen im ganzen Kanton jagdbar. Am 7. und 8. September 2019 sind sie auch in den geöffneten Teilen der Wildschutzgebiete gemäss Anhang 2 Litera c jagdbar.
+Wildschweine sind mit Ausnahme der säugenden Bachen im ganzen Kanton jagdbar.
+
+12
+
+740.025
 Art. 46
 Vorweisepflicht
 1
 Erlegte Tiere sind der Wildhut im Fell vorzuweisen. Das Fleisch erlegter Tiere wird
-erst nach Vorliegen des Resultats der Trichinenschau zum Verzehr freigegeben. Diese ist obligatorisch und die entsprechenden Kosten sind von der Jägerin oder dem Jäger zu tragen.
+erst nach Vorliegen des Resultats der Trichinenschau zum Verzehr freigegeben. Diese ist obligatorisch und die entsprechenden Kosten sind von der Jägerin oder dem Jäger zu tragen. Neu werden in der Mesolcina auch Proben zur Messung der Radioak tivität entnommen.
 Art. 47
 Fütterungsverbot
 1
 Das Anlegen von Fütterungen, Ablenkfütterungen und Lockfütterungen (Kirrungen) für Wildschweine ist verboten.
 
-12
-
-740.025
 2.5. MURMELTIERE
 Art. 48
 Jagdbare Murmeltiere, Kontingent
@@ -605,23 +631,22 @@ Gästekarte
 Die Jägerin oder der Jäger ist berechtigt, auf der Hochjagd eine Gastjägerin oder
 einen Gastjäger für maximal zwei Tage an ihrer beziehungsweise seiner Jagd zu be teiligen. Dazu ist vorgängig eine Gästekarte zu lösen. Der Gast darf die Jagd nur in
 Begleitung der gastgebenden Jägerin oder des gastgebenden Jägers ausüben. Erlegtes Wild wird dem Beutekontingent der Gastgeberin oder des Gastgebers angerechnet.
+
+13
+
+740.025
 2
+
 Gästekarten können bei den Patentausgabestellen gelöst werden. Die Details zum
 Bezug einer Gästekarte sind im Anhang 7 aufgeführt.
 Art. 52
 Signalfarbene Kleidung
 1
-Auf der Hochjagd ist das Tragen von Leuchtwesten, Leuchtjacken oder signalfarbener Kopfbedeckung bei Treibjagden, auf Nachsuchen sowie in den am 7. und 8.
-September geöffneten Teilen der Wildschutzgebiete für alle Jägerinnen und Jäger
-obligatorisch. Ein Hutband genügt nicht.
+Auf der Hochjagd ist das Tragen von Leuchtwesten, Leuchtjacken oder signalfarbener Kopfbedeckung bei Treibjagden, auf Nachsuchen sowie in den gemäss Anhang 2 Litera a und Litera b geöffneten Teilen der Wildschutzgebiete für alle Jägerinnen und Jäger obligatorisch. Ein Hutband genügt nicht.
 Art. 53
 Kirrungen
 1
 Das Anlocken von Schalenwild mittels Kirrungen (Äpfel, Trester, Brot und dergleichen) ist verboten.
-
-13
-
-740.025
 Art. 54
 Untersuchung der Jagdbeute
 1
@@ -632,12 +657,12 @@ Erlegte Tiere können während der Hochjagd vorgewiesen werden. In diesem Fall
 müssen die Trophäen und Unterkiefer dieser Tiere nicht mehr abgegeben werden.
 3
 Nach der Hochjagd sind die vollständigen Unterkiefer erlegter Hirsche, Rehe und
-Gämsen sowie die Trophäen erlegter Rehe und Gämsen ausgekocht und sauber gereinigt, jedoch nicht gebleicht, in der Zeit vom 25. Oktober bis 2. November 2019
-der für den Abschussort zuständigen Wildhut vorzuweisen.
+Gämsen sowie die Trophäen erlegter Rehe und Gämsen ausgekocht und sauber gereinigt in der Zeit vom 23. Oktober bis 31. Oktober 2020 der für den Abschussort
+zuständigen Wildhut vorzuweisen.
 4
 Das Amt organisiert in dieser Zeit regionale Annahmestellen. Ort und Zeit der Vorweisung werden durch das Amt bekanntgegeben.
 5
-Im Verhinderungsfalle muss das Untersuchungsmaterial bis spätestens 4. November 2019 eingeschrieben der für den Abschussort zuständigen Wildhut zugestellt
+Im Verhinderungsfalle muss das Untersuchungsmaterial bis spätestens 4. November 2020 eingeschrieben der für den Abschussort zuständigen Wildhut zugestellt
 werden.
 6
 Für die Beschriftung der Unterkiefer und Trophäen sind die amtlichen Etiketten zu
@@ -650,26 +675,26 @@ Art. 55
 Grundsatz
 1
 Das Departement entscheidet nach Vorliegen der Hochjagdstrecke, ob Sonderjagden auf Hirsch-, Reh- und Schwarzwild anzuordnen sind.
+
+14
+
+740.025
 2
+
 In Teilen von Eidgenössischen Jagdbanngebieten mit partiellem Schutz und kantonalen Wildschutzgebieten kann die Sonderjagd ebenfalls zugelassen werden.
 3
 Der Entscheid und die Abschusspläne werden im Amtsblatt des Kantons Graubünden publiziert.
 Art. 56
 Zeitraum und Dauer der Jagden
 1
-Die Sonderjagden auf Hirsch-, Reh- und Schwarzwild finden in der Zeit vom 2.
-November bis und mit 18. Dezember 2019 statt. Innerhalb einer Region können Beginn, Unterbruch und Ende nach Gebieten gestaffelt erfolgen.
+Die Sonderjagden auf Hirsch-, Reh- und Schwarzwild finden in der Zeit vom 7.
+November bis und mit 20. Dezember 2020 statt. Innerhalb einer Region können Beginn, Unterbruch und Ende nach Gebieten gestaffelt erfolgen.
 2
 Die Jagd beginnt an einem Mittwoch oder Samstag. Sie endet für das Hirsch- beziehungsweise Rehwild mit der Erfüllung des Abschussplans. Gegebenenfalls kann
 die Jagd bereits nach einem einzigen Tag abgeschlossen werden. Das Departement
 kann die Sonderjagd auf Wildschweine in einzelnen Regionen auch nach Erfüllung
 der Abschusspläne für Hirsch- und Rehwild anordnen.
-
-14
-
-740.025
 3
-
 Der Beginn, allfällige Unterbrüche, die Erhöhung des Abschussplans in den Regionen und das Ende der Jagden in den Regionen beziehungsweise Gebieten davon,
 werden vom Departement festgelegt. Jagdgebiete oder Teile davon können durch
 Gebiets- oder Höhenbegrenzungen eingeschränkt werden.
@@ -679,11 +704,11 @@ Jagdtage, Schusszeiten
 Die Jagden werden jeweils am Mittwoch, Samstag und Sonntag durchgeführt. Die
 Schusszeiten werden wie folgt festgelegt:
 a)
-vom 2. bis 15. November 2019 von 06.45 Uhr bis 14.00 Uhr;
+vom 7. bis 15. November 2020 von 06.45 Uhr bis 14.00 Uhr;
 b)
-vom 16. bis 30. November 2019 von 07.00 Uhr bis 14.00 Uhr;
+vom 16. bis 30. November 2020 von 07.00 Uhr bis 14.00 Uhr;
 c)
-vom 1. bis 18. Dezember 2019 von 07.15 Uhr bis 14.00 Uhr.
+vom 1. bis 20. Dezember 2020 von 07.15 Uhr bis 14.00 Uhr.
 Art. 58
 Teilnahmevoraussetzungen
 1
@@ -696,10 +721,16 @@ Anzahl des zu erlegenden Hirsch- und Rehwilds und nach der Grösse des Jagdgebie
 3
 Melden sich für eine Region zu viele Jägerinnen und Jäger, entscheidet das Los.
 4
-Die Anmeldung hat gleichzeitig mit dem Lösen des Hochjagd- oder Steinwildjagdpatents zu erfolgen. Anmeldestellen sind die vom Amt bezeichneten Patentausgabestellen. Die Anmeldeformulare können bei den Anmeldestellen bezogen werden.
+Die Anmeldung hat gleichzeitig mit dem Lösen des Hochjagd- oder Steinwildjagdpatents zu erfolgen. Spätere Anmeldungen können nicht mehr berücksichtigt werden. Anmeldestellen sind die vom Amt bezeichneten Patentausgabestellen. Die Anmeldeformulare können bei den Anmeldestellen bezogen werden.
+15
+
+740.025
 5
+
 Die Jägerinnen und Jäger haben die Region anzugeben, in der sie die Sonderjagd
-ausüben wollen.
+ausüben wollen. Jägerinnen und Jäger, die sich in einer Hirschregion anmelden, in
+der in den letzten Jahren nur vereinzelt eine Sonderjagd stattgefunden hat (Untervaz,
+Felsberg, Bregaglia), können sich zusätzlich für eine weitere Hirschregion anmelden. Sie können die Sonderjagd aber nur in einer Region ausüben.
 6
 In den Grossregionen Surselva und Mittelbünden sowie in den Regionen Dreibündenstein, Heinzenberg, Hinterrhein und Schanfigg sind die Jägerinnen und Jäger
 während der Sonderjagd nur noch in einer Teilregion jagdberechtigt. Sie müssen sich
@@ -716,12 +747,7 @@ Churwalden;
 d)
 Hirschregion Hinterrhein: Areal Schams oder Teilregion Rheinwald/Ferrera –
 Avers;
-
-15
-
-740.025
 e)
-
 Hirschregion Mittelbünden: Areal Davos (ohne Wiesen), Gemeinde Bergün
 Filisur, Albulatal – Brienz – Obervaz (ohne Gemeinde Bergün Filisur) oder
 Areal Surses;
@@ -746,8 +772,14 @@ Art. 61
 
 Vorweisepflicht, Kontrolle, Ermittlung und Verrechnung der Abschussgebühr
 1
-Erlegte Tiere sind jeweils unverzüglich nach Ende der Jagd der zuständigen Wildhut vorzuweisen und von dieser auszumessen und zu wägen.
+Erlegte Tiere sind jeweils am gleichen Tag unverzüglich nach Ende der Jagd der
+zuständigen Wildhut vorzuweisen.
+
+16
+
+740.025
 2
+
 Das Wild wird der Jägerin oder dem Jäger überlassen, sobald diese oder dieser mit
 ihrer beziehungsweise seiner Unterschrift das zu verrechnende Gewicht und damit
 die Höhe der Abschussgebühr bestätigt hat. Zur Bestimmung des Verrechnungsgewichts werden beim Hirsch drei Kilogramm und beim Reh ein Kilogramm vom
@@ -762,18 +794,15 @@ Art. 63
 Grundgebühr
 1
 Die Grundgebühr für die Ausübung der Sonderjagd beträgt für alle Regionen unabhängig von den freigegebenen Wildarten 100 Franken.
-
-16
-
-740.025
 Art. 64
 Besondere Bestimmungen
 1
 Die Jägerin oder der Jäger kann am Dienstag und am Freitag vor einem Sonderjagdtag ab 13.30 Uhr über eine offizielle Telefonnummer 1) sowie über die Webseite
 des Amts2) abfragen, in welchen Regionen die Sonderjagd stattfindet. An diesen Tagen dürfen Unterkünfte in Jagdausrüstung ab 16.00 Uhr bezogen werden. Motorisierte Transportmittel dürfen bis zum Beginn der Schusszeit für die Fahrt ins Jagdgebiet verwendet werden.
 2
-Im Einflussbereich des Schweizerischen Nationalparks ist das Departement ermächtigt, Pilotversuche mit besonderen Bestimmungen für den Motorfahrzeuggebrauch durchzuführen. Diese Pilotversuche betreffen beschränkte Fahrverbote vor
-der Schusszeit in Verbindung mit erlaubten Fahrten nach Beginn der Schusszeit.
+Das Departement ist ermächtigt, in den Hirschregionen besondere Bestimmungen
+für den Motorfahrzeuggebrauch zu erlassen. Diese Bestimmungen betreffen beschränkte Fahrverbote vor der Schusszeit in Verbindung mit erlaubten Fahrten nach
+Beginn der Schusszeit.
 3
 Das Befahren von Waldstrassen zur Ausübung der Sonderjagd ist entsprechend der
 Benutzung für die Wald- und Forstwirtschaft ohne Bewilligung gestattet.
@@ -783,10 +812,20 @@ oder den Abtransport der Beute, darf sie oder er bei einer Wiederaufnahme der Ja
 diese nur noch gemäss den für die ordentliche Hochjagd geltenden Bestimmungen
 verwenden.
 5
-Erlegte Tiere sind unverzüglich in die Abschussliste einzutragen. Diese ist bis spätestens am 23. Dezember des laufenden Kalenderjahrs per A-Post Plus oder einge schrieben jener Patentausgabestelle zuzustellen, bei der das Jagdpatent gelöst wurde.
+Erlegte Tiere sind unverzüglich in die Abschussliste einzutragen. Diese ist bis spätestens am 28. Dezember des laufenden Kalenderjahrs per A-Post Plus jener Patentausgabestelle zuzustellen, bei der das Jagdpatent gelöst wurde.
 6
 Die Wildhut sorgt dafür, dass Schweisshunde zur Verfügung stehen. Die Nachsucheprotokolle sind innert vier Tagen nach Ende der Sonderjagd in der entsprechenden Region der zuständigen Wildhut abzugeben.
+1)
+2)
+
+Telefonnummer 0900 820 844 (Deutsch) beziehungsweise 0900 820 845 (Italienisch)
+http://www.ajf.gr.ch
+
+17
+
+740.025
 7
+
 Auf der Sonderjagd ist das Tragen von Leuchtwesten, Leuchtjacken oder signalfarbener Kopfbedeckung für alle Jägerinnen und Jäger obligatorisch. Ein Hutband genügt nicht.
 8
 Soweit die Bestimmungen über die Sonderjagd nichts Abweichendes vorsehen,
@@ -803,23 +842,13 @@ Art. 66
 Abschusspläne
 1
 Die Abschusspläne für die Sonderjagd werden so festgelegt, dass die fehlende Anzahl weiblicher Tiere erlegt wird.
-1)
-2)
-
-Telefonnummer 0900 820 844 (Deutsch) beziehungsweise 0900 820 845 (Italienisch)
-http://www.ajf.gr.ch
-
-17
-
-740.025
 2
-
 Bei der Erstellung der Abschusspläne wird in der Regel von einem weiblichen
 Streckenanteil von 70 Prozent ausgegangen. Wenn in einer Hirschregion in den letzten Jahren der mittlere Anteil an weiblichen Tieren tiefer als 70 Prozent war, wird
 dies bei der Planung mitberücksichtigt. Wenn ausnahmsweise nur Kälber zur Bejagung freigegeben werden, wird von einem weiblichen Streckenanteil von 50 Prozent
 ausgegangen.
 3
-In allen Hirscharealen kann das Departement den Abschussplan für die Sonderjagd
+Das Departement kann den Abschussplan für die Sonderjagd in allen Hirscharealen
 um bis zu 20 Tiere erhöhen.
 Art. 67
 Jagdbares Hirschwild
@@ -841,6 +870,10 @@ und geschützt sind ein- und beidseitige Kronenhirsche mit einer Stangenlänge v
 3
 Ist in einer Region die Differenz zum Abschussplan gering, kann sowohl das Tageskontingent der Jägerinnen und Jäger als auch die Liste des jagdbaren Hirschwilds
 eingeschränkt werden.
+
+18
+
+740.025
 Art. 68
 Abschussgebühren
 1
@@ -867,10 +900,6 @@ Jagdgebiet
 1
 Sonderjagden auf Rehwild werden in jenen Regionen und Arealen durchgeführt, in
 denen die Abschusspläne nicht bereits auf der ordentlichen Hochjagd erfüllt werden.
-
-18
-
-740.025
 Art. 70
 Abschusspläne
 1
@@ -882,7 +911,8 @@ Hochjagdstrecke so festgelegt, dass der Anteil Geissen und Kitze an der gesamten
 Rehwildstrecke in der Regel 50 bis 65 Prozent beträgt. Der geforderte Anteil an
 Geissen und Kitzen steigt, wenn sich der Rehbockabschuss der maximalen Strecke
 der letzten 25 Jahre nähert oder diese überschreitet. Bei der Festlegung des Abschussplans wird den regionalen Unterschieden beim Jagddruck auf den Rehbock
-Rechnung getragen.
+Rechnung getragen. In Gebieten mit Wildschadenproblemen kann der Abschussplan
+zur Steigerung des Jagddruckes zusätzlich erhöht werden.
 Art. 71
 Jagdbares Rehwild
 1
@@ -901,11 +931,16 @@ a)
 für einjährige und ältere Tiere
 b)
 für Rehkitze
-c)
-für kranke und verletzte Tiere, die nicht verwertbar sind
 
 Fr. 6.–/kg
 keine Gebühr
+19
+
+740.025
+c)
+
+für kranke und verletzte Tiere, die nicht verwertbar sind
+
 keine Gebühr
 
 3.4. WILDSCHWEINE
@@ -921,10 +956,6 @@ Jagdberechtigt sind Inhaberinnen und Inhaber einer Bewilligung für die Ausübun
 der Sonderjagd.
 2
 Erlegte Tiere sind jeweils unverzüglich nach Ende der Jagd der zuständigen Wildhut vorzuweisen.
-
-19
-
-740.025
 Art. 75
 Abschussgebühren
 1
@@ -949,23 +980,27 @@ für mehrere Tage unterbrochen.
 2
 Es gelten folgende Schusszeiten:
 a)
-vom 5. bis 15. Oktober 2019 von 07.00 Uhr bis 19.30 Uhr;
+vom 5. bis 15. Oktober 2020 von 07.00 Uhr bis 19.30 Uhr;
 b)
-vom 16. bis 26. Oktober 2019 von 07.15 Uhr bis 19.00 Uhr;
+vom 16. bis 24. Oktober 2020 von 07.15 Uhr bis 19.00 Uhr;
 c)
-vom 27. Oktober bis 5. November 2019 von 06.45 Uhr bis 17.30 Uhr.
+vom 25. Oktober bis 5. November 2020 von 06.45 Uhr bis 17.30 Uhr.
 Art. 77
 Jagdberechtigte Personen
 1
 Jagdberechtigt sind nur Jägerinnen und Jäger, die sich ordnungsgemäss angemeldet
 haben, im betreffenden Jahr ausgelost wurden und ein Jagdpatent für Steinwild gelöst haben.
 2
-Die Weisungen der Wildhut sind für die Jäger und Jägerinnen verbindlich.
+Die Weisungen der Wildhut sind für die Jägerinnen und Jäger verbindlich.
+
+20
+
+740.025
 Art. 78
 Abschussplan
 1
 Im Abschussplan wird nach Steinwildkolonien die Anzahl weiblicher und männlicher Tiere festgelegt, die den Beständen zu entnehmen ist. Bei den männlichen Tie ren ist der Plan zusätzlich nach Altersklassen aufgeschlüsselt. Der vom Bundesamt
-für Umwelt genehmigte Abschussplan 20191) ist im Anhang 8 aufgeführt.
+für Umwelt genehmigte Abschussplan 20201) ist im Anhang 8 aufgeführt.
 Art. 79
 Markierte Tiere
 1
@@ -976,14 +1011,6 @@ Besondere Bestimmungen
 1
 Das Befahren von Waldstrassen zur Ausübung der Steinwildjagd ist entsprechend
 der Benutzung für die Wald- und Forstwirtschaft ohne Bewilligung gestattet.
-
-1)
-
-20
-
-genehmigt am 27. Mai 2019
-
-740.025
 Art. 81
 Übertrag der Teilnahmeberechtigung
 1
@@ -1009,13 +1036,20 @@ Die Niederjagd dauert vom 1. Oktober bis und mit 30. November.
 2
 Es gelten folgende Schusszeiten:
 a)
-vom 1. bis 15. Oktober 2019 von 07.00 Uhr bis 19.30 Uhr;
+vom 1. bis 15. Oktober 2020 von 07.00 Uhr bis 19.30 Uhr;
 b)
-vom 16. bis 26. Oktober 2019 von 07.15 Uhr bis 19.00 Uhr;
+vom 16. bis 24. Oktober 2020 von 07.15 Uhr bis 19.00 Uhr;
 c)
-vom 27. Oktober bis 15. November 2019 von 06.45 Uhr bis 17.30 Uhr;
+vom 25. Oktober bis 15. November 2020 von 06.45 Uhr bis 17.30 Uhr;
 d)
-vom 16. bis 30. November 2019 von 07.00 Uhr bis 17.30 Uhr.
+vom 16. bis 30. November 2020 von 07.00 Uhr bis 17.30 Uhr.
+1)
+
+genehmigt am 17. April 2020
+
+21
+
+740.025
 Art. 83
 Jagdbares Wild
 1
@@ -1023,16 +1057,11 @@ Erlegt werden dürfen: Feldhasen, Schneehasen, Füchse, Dachse, Edel- und Steinm
 Art. 84
 Örtliche Einschränkungen
 1
-Vom 5. bis 21. Oktober 2019 dürfen Füchse, Dachse, Edel- und Steinmarder sowie
-Waschbären, Marderhunde und Bisamratten in den Jagdbezirken I, II, III, V, VI, VII,
-VIII-1, VIII-2, X, XI und XII ohne zeitliche Einschränkungen bejagt werden.
+Vom 1. bis und mit 10. Oktober und vom 23. bis und mit 31. Oktober 2020 dürfen
+Füchse, Dachse, Edel- und Steinmarder sowie Waschbären, Marderhunde und Bisamratten in den Jagdbezirken I, II, III, V, VI, X, XI und XII ohne zeitliche Ein schränkungen bejagt werden.
 2
 Die Jagdbezirke beziehungsweise Jagdregionen entsprechen der Einteilung gemäss
 Anhang 4.
-
-21
-
-740.025
 Art. 85
 Einsatz von Jagdhunden, Gruppengrösse
 1
@@ -1053,7 +1082,7 @@ Ordnungsbusse gemäss Anhang 1 geahndet.
 Art. 87
 Zeitliche Einschränkung, Kontingent
 1
-Vom 21. November bis und mit 30. November 2019 dürfen Hasen nicht bejagt werden.
+Vom 21. November bis und mit 30. November 2020 dürfen Hasen nicht bejagt werden.
 2
 Jede Jägerin und jeder Jäger darf insgesamt acht Hasen, am gleichen Tag jedoch
 höchstens zwei Hasen erlegen.
@@ -1065,7 +1094,11 @@ Zeitliche Einschränkung, Kontingent und Vorweisepflicht
 Birkhähne dürfen ab dem 16. Oktober bejagt werden.
 2
 Jede Jägerin und jeder Jäger darf einen Birkhahn erlegen.
+22
+
+740.025
 3
+
 Erlegte Birkhähne sind in frischem Zustand zu Untersuchungszwecken der Wildhut
 vorzuweisen.
 
@@ -1077,14 +1110,9 @@ Schneehühner dürfen ab dem 16. Oktober bejagt werden.
 2
 Jede Jägerin und jeder Jäger darf am gleichen Tag höchstens zwei und während der
 ganzen Niederjagd höchstens zehn Schneehühner erlegen.
-
-22
-
-740.025
 3
-
 Von jedem erlegten Schneehuhn sind Federproben (Flügel, Handschwinge oder
-mehrere Körperfedern) abzugeben. Diese Proben sind jeweils separat in einem Plastiksack aufzubewahren, wobei die Flügel einzufrieren sind und bis und mit 6. Dezember 2019 zusammen mit den Angaben zu Abschussdatum und Abschussort der
+mehrere Körperfedern) abzugeben. Diese Proben sind jeweils separat in einem Plastiksack aufzubewahren, wobei die Flügel einzufrieren sind und bis und mit 7. Dezember 2020 zusammen mit den Angaben zu Abschussdatum und Abschussort der
 Wildhut zuzustellen. Das amtliche Protokollblatt 1) ist vollständig, mit Koordinaten,
 auszufüllen.
 
@@ -1103,13 +1131,20 @@ Die Tagesstrecke für den gleichen Jagdhund darf höchstens vier Stück betragen
 Art. 91
 Kontingent
 1
-Am gleichen Tag darf jede Jägerin und jeder Jäger höchstens vier Eichelhäher erle gen. Die erlegten Vögel sind umgehend in die Abschussliste einzutragen.
+Am gleichen Tag darf jede Jägerin und jeder Jäger höchstens vier Eichelhäher erle gen.
 
+1)
+
+Protokollblatt für die Abgabe der Federproben von erlegten Schneehühnern
+
+23
+
+740.025
 6. Passjagd
 Art. 92
 Jagd- und Schusszeiten
 1
-Die Passjagd dauert vom 1. November 2019 bis und mit 29. Februar 2020 mit einer
+Die Passjagd dauert vom 1. November 2020 bis und mit 28. Februar 2021 mit einer
 Unterbrechung an Weihnachten (24. Dezember bis und mit 26. Dezember). Die
 Passjagd darf von 17.30 Uhr bis 06.30 Uhr ausgeübt werden.
 Art. 93
@@ -1119,19 +1154,11 @@ Die Passjagd darf von Inhaberinnen und Inhabern eines Hoch-, Niederjagd- oder
 Steinwildjagdpatents für das laufende Jagdjahr sowie von Jägerinnen und Jägern die
 ein Passjagdpatent lösen, ausgeübt werden. Die Jägerin oder der Jäger hat die gültige
 Abschussliste mit sich zu tragen.
-
-1)
-
-Protokollblatt für die Abgabe der Federproben von erlegten Schneehühnern
-
-23
-
-740.025
 Art. 94
 Jagdbares Wild, zeitliche und örtliche Einschränkung
 1
-Erlegt werden dürfen: Füchse (bis 29. Februar 2020), Dachse (bis 15. Januar 2020),
-Edel- und Steinmarder (bis 15. Februar 2020), Marderhunde, Waschbären und Bisamratten (bis 29. Februar 2020).
+Erlegt werden dürfen: Füchse (bis 28. Februar 2021), Dachse (bis 15. Januar 2021),
+Edel- und Steinmarder (bis 15. Februar 2021), Marderhunde, Waschbären und Bisamratten (bis 28. Februar 2021).
 2
 In rechtskräftig ausgeschiedenen Wildruhezonen ist die Passjagd verboten. In Gebieten mit ständigem Wolfsvorkommen kann die Wildhut Passorte aufheben oder
 verbieten, sofern kein angemessener Abstand zum Siedlungsgebiet eingehalten wird.
@@ -1154,6 +1181,10 @@ Art. 96
 Luderplätze
 1
 Auf Luderplätzen ist das Auslegen von Kadavern und Kadaverteilen von Nutztieren und erlegtem Wild verboten. Fleisch- und Fischabfälle müssen so ausgelegt werden, dass das Raubwild sie nur in kleinsten Portionen aufnehmen kann.
+
+24
+
+740.025
 Art. 97
 Weitere Bestimmungen
 1
@@ -1164,14 +1195,17 @@ dürfen für die Passjagd benützt werden.
 Bei erlegten Mardern ist die Art obligatorisch anzugeben (Edel- oder Steinmarder).
 Die unkorrekte Angabe der Tierart auf der Abschussliste wird mit einer Ordnungsbusse gemäss Anhang 1 geahndet.
 
-24
-
-740.025
 7. Schlussbestimmungen
 Art. 98
 Strafbestimmungen
 1
 Widerhandlungen gegen Bestimmungen dieser Verordnung werden gemäss Artikel 47 ff. des kantonalen Jagdgesetzes1) geahndet.
+Art. 99
+Übergangsbestimmungen
+1
+Das Verbot des Mittragens und der Verwendung bleihaltiger Kugelmunition bei der
+Ausübung der Hoch-, Sonder- und Steinwildjagd gemäss Artikel 5 Absatz 1 gilt ab
+1. September 2021.
 
 1)
 
@@ -1183,46 +1217,56 @@ BR 740.000
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-02.07.2019
+30.06.2020
+03.07.2020
 
 26
 
 Inkrafttreten
-01.08.2019
+01.08.2020
+01.08.2020
 
 Element
 Erlass
+Art. 27 Abs. 3
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
-2019-010
+2020-036
+2020-037
 
 740.025
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 27 Abs. 3
 
 Beschluss
-02.07.2019
+30.06.2020
+03.07.2020
 
 Inkrafttreten
-01.08.2019
+01.08.2020
+01.08.2020
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
-2019-010
+2020-036
+2020-037
 
 27
 
 740.025-A1
 
 Anhang 1: Ordnungsbussen (Art. 23)
-(Stand 1. August 2019)
+(Stand 1. August 2020)
 
 I. Allgemeine Bestimmungen
 1. Fehlabschüsse werden im Ordnungsbussen-Verfahren geahndet, wenn die betreffende Jägerin oder der betreffende Jäger eine Selbstanzeige im Sinn von Artikel 33
@@ -1234,11 +1278,12 @@ Massgabe des Kriterienkatalogs des Amts für Jagd und Fischerei vom 31. Juli 200
 II. Allgemeines Jagdrecht
 1.
 
-Nichtmitführen eines oder mehrerer für die Jagdausübung vorgeschriebenen Ausweise (Art. 6 RJV)
+Nichtmitführen der vorgeschriebenen Ausweise während der
+Jagd, je fehlender Ausweis (Art. 6 RJV)
 
 Fr.
 
-50.–
+20.–
 
 2.
 
@@ -1359,11 +1404,11 @@ Fr.
 
 15.
 
-Nichtabgabe der Protokollformulare zur Untersuchung der Wirkung bleifreier und bleihaltiger Munition (Art. 16a JBV)
+Missachtung der Bestimmungen betreffend das Tragen signalfarbener Kleidung (Art. 52 und Art. 64 Abs. 7 JBV)
 
 Fr.
 
-50.–
+100.–
 
 III. Fehlabschüsse auf der Hochjagd
 1.
@@ -1437,17 +1482,18 @@ Fr.
 
 300.–
 
-2
-
-740.025-A1
 1.7
 
-Nichtmelden von erlaubten Abschüssen in geöffneten und teilgeöffneten Wildschutzgebieten (Art. 34 JBV)
+Nichtmelden von erlaubten Abschüssen in geöffneten und teilge-
 
 Fr.
 
 100.–
 
+2
+
+740.025-A1
+öffneten Wildschutzgebieten (Art. 34 JBV)
 2.
 
 Rehwild
@@ -1478,8 +1524,7 @@ Fr.
 
 2.4
 
-Überschreiten des Dreier- oder Zusatzkontingents pro Tier (Art.
-43 und Art. 44 JBV)
+Überschreiten des Rehkontingents pro Tier (Art. 43 JBV)
 
 Fr.
 
@@ -1487,8 +1532,7 @@ Fr.
 
 2.5
 
-Abschuss Rehgeiss oder Schmalreh anstelle eines Rehkitzes (Art.
-37 JBV)
+Abschuss Rehgeiss anstelle eines Rehkitzes (Art. 37 JBV)
 
 Fr.
 
@@ -1540,7 +1584,7 @@ Fr.
 
 3.6
 
-Geschützte Gämsjährlinge oder Gämsgeissen oberhalb der festgelegten Höhenkurve (Art. 42, Art. 43 und Art. 44 JBV)
+Geschützte Gämsjährlinge oder Gämsgeissen oberhalb der festgelegten Höhenkurve (Art. 42 und Art. 44 JBV)
 
 Fr.
 
@@ -1548,8 +1592,7 @@ Fr.
 
 3.7
 
-Überschreiten des Dreier- oder Zusatzkontingents pro Tier (Art. 43
-und Art. 44 JBV)
+Überschreiten des Gämskontingents pro Tier (Art. 44 JBV)
 
 Fr.
 
@@ -1576,9 +1619,6 @@ Fr.
 
 150.–
 
-3
-
-740.025-A1
 IV. Ausübung der Nieder- und Passjagd
 1.
 
@@ -1593,12 +1633,15 @@ Fr.
 2.
 
 Artverwechslung von Enten, sofern es sich um eine jagdbare Art
-gemäss Artikel 5 JSG handelt
 
 Fr.
 
 100.–
 
+3
+
+740.025-A1
+gemäss Artikel 5 JSG handelt
 3.
 
 Auslegen von Kadavern und Kadaverteilen von Nutztieren und
@@ -1695,9 +1738,6 @@ Fr.
 
 300.–
 
-4
-
-740.025-A1
 9.
 
 Rehbock mit abgeworfenem Gehörn (Art. 71 Abs. 1 JBV)
@@ -1721,6 +1761,10 @@ Säugende Bache (Art. 73 JBV)
 Fr.
 
 150.–
+
+4
+
+740.025-A1
 
 12.
 
@@ -1842,7 +1886,7 @@ Fr.
 
 Anhang 2: Bewirtschaftungsmassnahmen in
 Wildschutzgebieten (Art. 32 Abs. 2 und Art. 32a)
-(Stand 1. August 2019)
+(Stand 1. August 2020)
 
 a) Total- oder Teilöffnungen für die Hirschjagd, kein
 Betretungsverbot
@@ -1850,9 +1894,17 @@ Zeit: ganze Hochjagd
 Vorschriften: jagdbar sind nichtsäugende Hirschkühe und Schmaltiere
 -
 
+104. Nalps (Tujetsch)
+Grenzen: Staumauer – Bach – Wasserfassung Stavel Crap (markiert) –
+Bachlauf in Runs – Wanderweg – Wanderweg von Alpetta – Val dil Run
+(markiert) – Val dil Run – Rein da Nalps (markiert) – Rein da Nalps –
+Staumauer (Ausgangspunkt).
+
+-
+
 113. Tschenclinas (Sumvitg)
-Grenzen: Suschnas (marcau) – Val Cuolmet (marcau) – Höhenkurve 1700
-Sut Greppa (marcau) – Tegia Nova – Valetta (marcau) – Tegia Nova (marcau) – punct da partenza.
+Grenzen: westlicher Teil des Wildschutzgebietes – Höhenkurve 1700 m ü.
+M. (markiert).
 
 -
 
@@ -1895,10 +1947,97 @@ Segnalazioni visive verranno apposte sul terreno.
 
 -
 
-1255. Salums-Bundettis (Churwalden)
-Teilöffnung südwestliches Viertel.
+922. Muotta Preir (Zernez)
+Totalöffnung.
 
-b) Teilöffnungen, mit Betretungsverbot, ganze Hochjagd,
+b) Total- oder Teilöffnungen für die Hirschjagd, kein
+Betretungsverbot
+Zeit: 3. bis und mit 13. September 2020 (1. Phase)
+Vorschriften: jagdbar sind nichtsäugende Hirschkühe und Schmaltiere
+-
+
+100. Eidgenössisches Banngebiet Pez Vial (Sumvitg)
+Grenzen: nordöstlicher Teil des eidgenössischen Banngebietes – Höhenkurve 1600 m ü. M. (Anfang- und Endpunkt markiert).
+
+-
+
+105. Cazirauns (Medel/Lucmagn)
+Grenzen: westlicher Teil des Wildschutzgebietes – Höhenkurve 1850 m ü.
+M. (Anfang- und Endpunkt markiert).
+
+-
+
+107. Cristallina (Medel/Lucmagn)
+Grenzen: östlicher Teil des Wildschutzgebietes – Höhenkurve 2000 m ü. M.
+(Anfang- und Endpunkt markiert).
+
+-
+
+115. Garvera (Sumvitg)
+Grenzen: Teilstück vom nördlichen Bereich des Wildschutzgebietes – Höhenkurve 1800 m ü. M. (markiert).
+- 210. Grenerberg (Obersaxen Mundaun/Lumnezia)
+Teilöffnung unterhalb der Höhenkurve 2000 m ü. M.
+Vor Schusszeit Betretungsverbot.
+
+-
+
+2
+
+500. Ela (Bergün Filisur)
+Teilöffnung: Äussere Fuorcla Mulix (2869) – Pt. 3046 – Piz Bleis Marscha
+(3127) – Pt. 2789 – Pt. 2873 – Piz Mulix (2887) – Pt. 2770 – Grat – Quellen
+Foras d’Nes – Markierung Fallò – Pt. 2252 – Markierung Richtung Val Rots
+– Ava da Rots – RhB-Linie – Viadukt Albula II (km 81,210) – Albula – La
+Rabgiugsa – Brücke oberhalb Naz – Alpweg Mulix – Ausgangspunkt.
+
+740.025-A2
+-
+
+502. Dischma (Davos)
+Teilöffnung nördlicher Teil, Alp Rüedischtälli: Markierung Tafel (rot/blau)
+am Dischmabach – Markierung Richtung Grat – Pt. 2520 – Markierung Grat
+– Markierung Richtung Wanderwegbrücke Rüedisch Tällibach – Wanderwegbrücke (Tafel rot/blau) – Rüedischtällibach – Tafel – Markierung Felsband taleinwärts – Markierung Lawinenzug – Dischmabach – Ausgangspunkt.
+
+-
+
+507. Brunnentöbel-Schaftälli (Davos)
+Teilöffnung: Fusswegbrücke Brunnentöbelbach – Fussweg Richtung Monstein – Markierung Hüttenzug – Tafel – Markierung Brunnentöbel – Ausgangspunkt.
+
+-
+
+524. Alp Nova (Davos)
+Totalöffnung.
+
+-
+
+603. Marmorera (Surses)
+Teilöffnung: südlicher Teil: Markierung südlichster Punkt am Wanderweg
+Marmorera/Alp Flix – Wanderweg – Tafel (rot/blau) – Bächlein – Markierung Richtung Muttariel – Tafel (rot/blau) – Markierung – Pt. 2132 (Branclettas) – Markierung in Richtung Marmorerasee – Ausgangspunkt.
+
+-
+
+606. Pizzet (Surses)
+Teilöffnung: nördlicher Teil, Somma Pare: Wanderwegbrücke Ual da Livizung (Tafel rot/blau) – Ual da Livizung – Markierung nördlicher Geländeeinschnitt – Markierung Richtung Piz Arlos – Tafel rot/blau - Markierung in
+Richtung Alp Tscharnoz – Wanderweg – Pt. 1944 – Wanderweg – Pt. 1856
+– Ausgangspunkt.
+
+-
+
+623. Piz Mitgel (Surses)
+Teilöffnung: Teil westlich des Wanderweges: La Crousch (2036) – Markierung – Hütte Spinatscha (2074) – Fussweg Promastgel – Markierung – Markierung Wanderweg (Tafel rot/blau) – Wanderweg in Richtung Plang la
+Curvanera – Markierung Wanderweg (Tafel rot/blau) – Markierung – Ausgangspunkt.
+
+-
+
+630. Rasgliung (Surses)
+Teilöffnung: südwestlicher Teil, Schanancas: Brücke Weg Ual Pajer – Markierung Val Pajer – Tafel (rot/blau) – Höhenkurve 2200 m ü. M. – Tafel
+(rot/blau) – Bach Alp Pitschna – Markierung – Weg Richtung Punt Pajer –
+Ausgangspunkt.
+
+3
+
+740.025-A2
+c) Teilöffnungen, mit Betretungsverbot, ganze Hochjagd,
 Kahlwild
 Zeit: ganze Hochjagd
 Vorschriften: jagdbar sind nichtsäugende Hirschkühe und Schmaltiere
@@ -1908,7 +2047,7 @@ Bergung von erlegtem Wild sowie zur Kontrolle eines Anschussorts betreten
 werden. Bei Bedarf werden Beginn und Ende der "weichen" Grenzen mit einer
 Tafel rot/blau markiert.
 
-2
+4
 
 -
 
@@ -1918,14 +2057,13 @@ Westseite.
 -
 
 107. Cristallina (Medel/Lucmagn)
-Punt da Cristallina, Pt. 1616 – marcau – Rein da Cristallina – marcau –
-Sbuccada digl ual da Garviel en il Rein da Cristallina und Teilstück Südseite
-(anschliessend an bestehende Ostseite bis Höhekurve 1800).
+Punt da Cristallina, Pt. 1616 – Markierung – Rein da Cristallina – Markierung – Sbuccada digl ual da Garviel en il Rein da Cristallina und Teilstück
+Südseite (anschliessend an bestehende Ostseite – Höhekurve 1800).
 
 -
 
 109. Las Vals (Disentis/Mustér)
-Ostseite und Teilstück Nordseite (anschliessend an bestehende Ostseite bis
+Ostseite und Teilstück Nordseite (anschliessend an bestehende Ostseite –
 Höhenkurve 1400).
 
 -
@@ -1935,34 +2073,28 @@ Teilstück Ostseite (Markierung).
 
 -
 
-115. Garvera (Sumvitg)
-Westseite und Nordseite.
+117. Vallesa-Rentiert (Sumvitg)
+Teilstück Westseite (Markierung).
 
 -
 
-201. Salischina (Lumnezia)
-Abschnitte Nord- und Ostseite.
+141. Pitgogna (Breil/Brigels)
+Teilstück Ostseite (Markierung).
 
 -
 
 202. Cresta (Lumnezia)
 Abschnitte Nordost- und Westseite.
 
-740.025-A2
 -
 
 208. Muretg (Ilanz/Glion)
-Abschnitt Nordseite bis Val Macorta (markiert).
+Abschnitt Nordseite – Val Macorta (markiert).
 
 -
 
 209. Botta Burschina (Ilanz/Glion)
 Abschnitt Südwestseite, Pt. 1660 – Pt. 1540.
-
--
-
-210. Grenerberg (Obersaxen, Lumnezia)
-Abschnitt Südwest- und Ostseite.
 
 -
 
@@ -1974,6 +2106,7 @@ Abschnitt Westseite.
 212. Schmuer (Andiast)
 Abschnitt Nordostseite (Wanderweg herausgenommen).
 
+740.025-A2
 -
 
 213. Draus (Pigniu, Rueun)
@@ -1987,7 +2120,7 @@ Abschnitt West- und Südseite.
 -
 
 246. Wäschchrut (Vals)
-Abschnitt Nordseite.
+Abschnitt Westseite, entlang Valserrhein.
 
 -
 
@@ -2020,11 +2153,6 @@ Entlang der Asylgrenze.
 
 -
 
-315. Unterm Fat (Avers)
-Abschnitt Kantonsstrasse ab Abzweigung Val di Lei – Niedermatta.
-
--
-
 316. Andies (Andeer)
 Abschnitt 1 Aua Granda – Aua Pintga.
 
@@ -2032,12 +2160,6 @@ Abschnitt 1 Aua Granda – Aua Pintga.
 
 317. Zes (Zillis-Reischen)
 Entlang der Asylgrenze.
-
-3
-
-740.025-A2
-
-4
 
 -
 
@@ -2048,13 +2170,6 @@ Abschnitt 1 Sunntigsweid.
 
 361. Vizan (Andeer-Casti-Wergenstein)
 Entlang der Asylgrenze.
-
--
-
-400. Trescolmen Teil Misox (Mesocco – Andrana)
-Andrana: solo zona aperta (2'736'849/1'142'770), limite perimetrale (orlo bosco), nessuna marcazione in loco.
-Usenich – Cif: lungo la tratta della strada tra Usenich (2'736'261/1'143'012),
-fino a Cif (2'735'267/1'143'405).
 
 -
 
@@ -2073,10 +2188,62 @@ Abschnitt 2 Dischmabach (Chintsch Hus-Gadmen) – Börterhorn.
 Abschnitt 1 Val Mela – Saneva – Fatschel.
 Abschnitt 2 Ava da Crealetsch.
 
+5
+
+740.025-A2
 -
 
 505. Val Tisch (Bergün/Bravuogn)
 Abschnitt Blais.
+
+-
+
+1202. Schafrügg (Arosa)
+Ab Pt. 2'771'665/1'182'073 nördlich "Schafbrüggli" entlang der Asylgrenze
+(Fussweg Ramoz) – Markierung vor dem Sandbodenbrückli.
+
+-
+
+1204. Fulenberg/Tuleu (Churwalden)
+Abschnitt Pt. 1561 Wanderweg nach Scheid – unter Fulhorn.
+Abschnitt Nordgrenze im Pargitscher Tobel zwischen 1540 und 2180 m
+ü. M.
+Abschnitt Wititobel.
+
+-
+
+1249. Arsass (Arosa)
+Abschnitt 1 Lafet.
+Abschnitt 2 Prapadiera.
+
+-
+
+1256. Haupt (Churwalden)
+Abschnitt Südostgrenze zwischen Joch und Haupt.
+
+-
+
+1258. Valaulta (Domat/Ems)
+Abschnitt Nordseite.
+
+d) Teilöffnungen, mit Betretungsverbot, ganze Hochjagd,
+Hirschwild gemäss den Bestimmungen der Hochjagd
+Zeit: ganze Hochjagd
+Vorschriften: Hirschwild gemäss den Bestimmungen der Hochjagd
+In den nachfolgend bezeichneten Asylbereichen beziehungsweise im Bereich
+von maximal 150 m ab Grenze darf während der ganzen Hochjagd von ausserhalb der Asylgrenzen Hirschwild erlegt werden. Die Asyle dürfen nur zur
+Bergung von erlegtem Wild sowie zur Kontrolle eines Anschussorts betreten
+werden. Bei Bedarf werden Beginn und Ende der "weichen" Grenzen mit einer
+Tafel rot/blau markiert.
+
+6
+
+-
+
+400. Trescolmen Teil Misox (Mesocco – Andrana)
+Andrana: solo zona aperta (2'736'849/1'142'770), limite perimetrale (orlo bosco), nessuna marcazione in loco.
+Usenich – Cif: lungo la tratta della strada tra Usenich (2'736'261/1'143'012),
+fino a Cif (2'735'267/1'143'405).
 
 -
 
@@ -2085,9 +2252,10 @@ Abschnitt Alp Spinas.
 
 -
 
-- 716. Splars (S-chanf)
+716. Splars (S-chanf)
 Ganze Grenze unterhalb 1900 m ü. M.
 
+740.025-A2
 -
 
 721. Cloter (Bever, La Punt Chamues-ch)
@@ -2101,8 +2269,8 @@ Abschnitt Val Lavirun.
 -
 
 808. Falalta (Poschiavo, Brusio)
-Fascia a sud-est della ZdP: marcazione strada boschile Golbia – solcun da
-Golbia – marcazione salt da la piscia.
+Fascia a sud-est della ZdP: marcazione strada boschile Golbia – Solcun da
+Golbia – marcazione Salt da la Piscia.
 
 -
 
@@ -2114,7 +2282,6 @@ Fascia a sud-est della ZdP: marcazione sentiero Salina – Val Sarasca – marca
 829. Grava Puriva (Brusio, Poschiavo)
 Fascia a nord della ZdP: marcazione angolo nord-ovest della ZdP (Val Trevisina) – marcazione Grava Puiriva (lungo confine est della ZdP).
 
-740.025-A2
 -
 
 831. Plan Alt (Poschiavo)
@@ -2123,31 +2290,31 @@ Val Scüri.
 
 -
 
-833. Pilinghel (Brusio)
+833. Pilinghel (Poschiavo)
 Fascia a ovest-nord/ovest e nord/est della ZdP: marcazione a nord di Pilinghel – marcazione limite prati Alp Braita.
 
 -
 
 902. Sursassa (Zernez)
-Südliche vertikale Grenze: Pt. 1776 – Val Gondas – bis 2000 m ü. M.
-Nördliche vertikale Grenze: Ils Lavinars – bis 2000 m ü. M.
+Südliche vertikale Grenze: Pt. 1776 – Val Gondas – 2000 m ü. M.
+Nördliche vertikale Grenze: Ils Lavinars – 2000 m ü. M.
 
 -
 
 903. Champatsch (Zernez)
-Westliche vertikale Grenze: Breita Zug – bis 2500 m ü. M.
+Westliche vertikale Grenze: Breita Zug – 2500 m ü. M.
 
 -
 
 919. Vallanzun (Zernez)
-Südliche vertikale Grenze: Vallun Quadratscha – bis Wanderweg 2185 m ü. M.
-Nördliche vertikale Grenze: Pt. 1597 – Val Schivò – bis Wanderweg 2185 m
+Südliche vertikale Grenze: Vallun Quadratscha – Wanderweg 2185 m ü. M.
+Nördliche vertikale Grenze: Pt. 1597 – Val Schivò – Wanderweg 2185 m
 ü. M.
 
 -
 
 921. Ruinatscha (Zernez)
-Nordöstliche Grenze: Waldweg Pradè – bis Fop Tiamarsch.
+Nordöstliche Grenze: Waldweg Pradè – Fop Tiamarsch.
 
 -
 
@@ -2157,13 +2324,19 @@ Nordöstliche Grenze: Waldweg Pradè – bis Fop Tiamarsch.
 -
 
 930. Laschadura (Zernez)
-Westliche vertikale Grenze: Prasval Pt. 2054 – bis Foppinas.
-Östliche vertikale Grenze: Truoi Vallun Laschadura – bis Foppinas.
+Westliche vertikale Grenze: Prasval Pt. 2054 – Foppinas.
+Östliche vertikale Grenze: Truoi Vallun Laschadura – Foppinas.
 
 -
 
 1001. Tardanna (Scuol)
 Abschnitt Nordseite zwischen Val da Cuas Pitschna – Bocca da Tiral.
+
+7
+
+740.025-A2
+
+8
 
 -
 
@@ -2173,8 +2346,9 @@ Abschnitt Nordseite entlang Markierung Sesvennabach.
 -
 
 1006. Tavrü (Scuol)
-Abschnitt 1 Mündung Aua da Mingér – Brücke Ravitschana – Mündung
-Aua da Tavrü – entlang markierter Grenze bis Pt. 2006 entlang der vertikalen Markierung vor der Alp Tavrü sowie Markierung entlang der SNPGrenze bis Blaisch Bella.
+Mündung Aua da Mingèr der Clemgia entlang – Mündung Aua da Tavrü –
+Val Tavrü entlang markierter Grenze – Pt. 2006 entlang der vertikalen Markierung vor der Alp Tavrü sowie Markierung entlang der SNP-Grenze –
+Blaisch Bella.
 
 -
 
@@ -2190,12 +2364,6 @@ Abschnitt Schlappinbach.
 
 1104. Schaniela (Küblis, Luzein)
 Lägertobel (Verbauung) – Schanielabach.
-
-5
-
-740.025-A2
-
-6
 
 -
 
@@ -2213,6 +2381,11 @@ Abschnitt Chleibach – Sattel.
 
 1107. Chuonzen (Jenaz)
 Abschnitt Faninerbach – Sturchel.
+
+-
+
+1108. Laub (Jenaz)
+Wanderweg Varneza – Pt.1995 – Pt. 1693 – Varnezatobel
 
 -
 
@@ -2242,11 +2415,11 @@ unterhalb Freschidörsch.
 1138. Sardasca (Klosters)
 Abschnitt Verstanklabach.
 
+740.025-A2
 -
 
 1139. Badwald (Fideris)
-Abschnitt obere Asylgrenze Badwald – Asylgrenze – Malanserbach – bis
-Einmündung Arieschbach.
+Abschnitt obere Asylgrenze Badwald – Asylgrenze – Malanserbach – Einmündung Arieschbach.
 
 -
 
@@ -2259,648 +2432,7 @@ Entlang der ganzen Asylgrenze.
 Abschnitt Markierung Brandtobel – Brandtobel – untere Asylgrenze Brand –
 Hirzentobel Pt. 1701 – Asylgrenze – Grat Höhe 2000.
 
--
-
-1202. Schafrügg (Arosa)
-Ab Pt. 2'771'665/1'182'073 nördlich "Schafbrüggli" entlang der Asylgrenze
-(Fussweg Ramoz) bis Markierung vor dem Sandbodenbrückli.
-
--
-
-1204. Fulenberg/Tuleu (Churwalden)
-Abschnitt Pt. 1561 Wanderweg nach Scheid – unter Fulhorn.
-Abschnitt Nordgrenze im Pargitscher Tobel zwischen 1540 und 2180 m ü.
-M.
-Abschnitt Wititobel.
-
-740.025-A2
--
-
-1249. Arsass (Arosa)
-Abschnitt 1 Lafet.
-Abschnitt 2 Prapadiera.
-
--
-
-1256. Haupt (Churwalden)
-Abschnitt Südostgrenze zwischen Joch und Haupt.
-
--
-
-1258. Valaulta (Domat/Ems)
-Abschnitt Nordseite.
-
-c) Total- oder Teilöffnungen für die Hirschjagd, zeitlich
-befristet, kein Betretungsverbot
-Zeit: 7. und 8. September 2019
-Vorschriften: Es werden die nachfolgend genannten Wildschutzgebiete beziehungsweise Wildschutzgebietsteile zur Bejagung von nicht führenden weiblichen Tieren und Hirschspiessern unabhängig der Stangenlänge geöffnet. Der
-Abschuss von männlichen Tieren ist im ganzen Kanton auf zwei Stück kontingentiert. Jede Jägerin und jeder Jäger darf an diesen zwei Tagen inner- und ausserhalb der freigegebenen Wildschutzgebiete insgesamt einen Hirschspiesser
-unabhängig der Stangenlänge und ausserhalb der freigegebenen Wildschutzgebiete einen Hirschstier gemäss den Bestimmungen der Hochjagd erlegen. Der
-beidseitige Kronenhirsch mit einer Stangenlänge von 60 cm und mehr ist geschützt.
--
-
-100. Eidgenössisches Jagdbanngebiet Péz Vial-Greina (Sumvitg)
-Teilöffnung: unterhalb Höhenkurve 1600 m ü. M.
-
--
-
-104. Nalps (Tujetsch)
-Teilöffnung: unterhalb Höhenkurve 2100 m ü. M.
-Vor Schusszeit Betretungsverbot!
-
--
-
-107. Cristallina (Medel Lucmagn)
-Teilöffnung: unterhalb Höhenkurve 2000 m ü. M.
-Vor Schusszeit Betretungsverbot!
-
--
-
-111. Bova Gronda (Disentis/Mustér)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-113. Tschenclinas (Sumvitg)
-Teilöffnung: unterhalb Höhenkurve 1700 m ü. M.
-
--
-
-115. Garvera (Sumvitg)
-Teilöffnung: unterhalb Höhenkurve 1850 m ü. M.
-
--
-
-117. Valesa (Sumvitg)
-Teilöffnung: unterhalb Höhenkurve 2100 m ü. M.
-7
-
-740.025-A2
-
-8
-
--
-
-141. Pitgogna (Breil/Brigels)
-Totalöffnung.
-
--
-
-202. Cresta (Lumnezia)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-203. Péz Regina (Lumnezia)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-209. Botta Burschina (Ilanz/Glion)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-210. Grenerberg (Obersaxen Mundaun, Lumnezia)
-Teilöffnung: unterhalb Höhenkurve 2000 m ü. M.
-Vor Schusszeit Betretungsverbot!
-
--
-
-212. Schmuer (Breil/Brigels)
-Teilöffnung: Abschnitt Sur Plattas – Pala Guvlatsch. Grenze mit rotblau
-markiert. Vor Schusszeit Betretungsverbot!
-
--
-
-213. Draus (Breil/Brigels)
-Teilöffnung: unterhalb Höhenkurve 2000 m ü. M.
-Vor Schusszeit Betretungsverbot!
-
--
-
-214. Valledras (Ilanz/Glion)
-Teilöffnung: unterhalb des Weges von der Alp da Schnaus über Tegia Crap
-nach Alp Dadens da Ladir. Dieser Weg darf während der ganzen Hochjagd
-von 09.00 bis 17.00 Uhr mit ungeladener Waffe begangen werden. Vor
-Schusszeit Betretungsverbot!
-
--
-
-215. Muladera (Laax)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-223. Alp da Sevgein (Ilanz/Glion)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-300. Piz Beverin (Tschappina, Lohn, Mathon)
-Teilöffnung. Vor Schusszeit Betretungsverbot!
-Abschnitt 1: Grosswald Parpeina – Masügg.
-Unterhalb Wanderweg Dros Stafel – Sattel – Parpeina – Mittelberg – Wiss Nolla.
-Abschnitt 2: Kuhwang – Rütiwang.
-Kuhwang – Rütiwang unterhalb Höhenkurve 2100 m ü. M. –
-Bach nördlich Rütiwang – Carnusbach.
-
-740.025-A2
-Abschnitt 3: Zwölfihorn – Einshorn – Alp digl Oberst.
-Schnittpunkt Bach Val Mirer/Grenze Banngebiet Beverin –
-Bachlauf Val Mirer – Pt. 2595 – Pt. 2602 – Pt. 2525 – Einshorn (2457) – Gratkante – Pt. 2285 – Gratkante – Pt. 2199 –
-Gratkante – Pt. 2292 – Zwölfihorn (2280) – Gratkante – Grenze Banngebiet Beverin – Ausgangspunkt.
--
-
-301. Eggschiwald (Safiental)
-Totalöffnung.
-
--
-
-310. Muttans (Sufers, Andeer)
-Totalöffnung.
-
--
-
-313. Cröt-Ramsa (Avers)
-Teilöffnung. Abschnitt "grüen Schluacht" – Ramsbärg: Ramsbärg Pt. 2106 –
-über Felsbänder – Markierung zum Madrischer Rhein.
-
--
-
-316 Andies (Ferrera, Andeer)
-Teilöffnung. Abschnitt Alp Andies – Alp Tobel – Alp Lambegn, unterhalb
-Wanderweg Alp Andies – Alp Lambegn.
-
--
-
-317. Zes (Zillis-Reischen)
-Teilöffnung Tschingla – Cuolm digls Bovs: Tafel Brücke Ual da Reischen –
-Tschingla – Cuolm digls Bovs unterhalb Höhenkurve 2200 m ü. M.
-
--
-
-319. Piz Scalottas (Scharans)
-Teilöffnung Abschnitt Cugniel – Piz Scalottas: Tafel Wanderweg Carvenna
-– Alp Parnegl – Markierung und Gratkante Piz Scalottas.
-
--
-
-361. Vizan (Casti-Wergenstein)
-Teilöffnung Abschnitt Plan da Beglias: unterhalb Höhenkurve 2100 m ü. M.
-
--
-
-365. Traversina (Sils i.D., Zillis, Thusis)
-Totalöffnung.
-
--
-
-403. Nomnom (Rossa)
-Apertura parziale: Semid de Cassinè – Strada alta – Fil de Nomnom – Alp
-de Nomnom (cascine; marcazione sul terreno).
-
--
-
-421. Cugn (Roveredo; San Vittore)
-Apertura totale.
-
--
-
-430. Stagn (Roveredo, Grono)
-Apertura parziale: solo il versante di Roveredo.
-
-9
-
-740.025-A2
-
-10
-
--
-
-500. Ela (Bergün Filisur)
-Teilöffnung: Äussere Fuorcla Mulix (2869) – Pt. 3046 – Piz Bleis Marscha
-(3127) – Pt. 2789 – Pt. 2873 – Piz Mulix (2887) – Pt. 2770 – Grat – Quellen
-Foras d'Nes – Markierung Fallò – Pt. 2252 – Markierung Richtung Val Rots
-– Ava da Rots – RhB-Linie – Viadukt Albula II (km 81.210) – Albula – La
-Rabgiugsa – Brücke oberhalb Naz – Alpweg Mulix – Ausgangspunkt.
-
--
-
-502. Dischma (Davos)
-Totalöffnung.
-
--
-
-504. Val Tuors (Bergün Filisur)
-Teilöffnung: Punts d'Alp (1781) – Strasse Val Tuors – Val Mela – Markierung Kante Val Mela – Markierung Richtung Fatschel – Tafel – Val Fatschel
-– Ausgangspunkt.
-
--
-
-505. Val Tisch (Bergün Filisur)
-Teilöffnung: Alp Tisch (1985) – Markierung – Ava da Tisch – Markierung
-Richtung Muot/Zavretta Grad – Markierung Richtung Muot – Höhenkurve
-2300 m ü. M. – Markierung – Ava da Tisch – Ausgangspunkt.
-
--
-
-506. Spid Miez (Bergün Filisur)
-Teilöffnung: unterhalb Höhenkurve 2000 m ü. M. mit zusätzlicher Markierung.
-
--
-
-507. Brunnentobel-Schaftälli (Davos)
-Teilöffnung: Fusswegbrücke Brunnentöbelbach – Fussweg Richtung Montstein – Markierung Hüttenzug – Tafel – Markierung Brunnentöbel – Ausgangspunkt.
-
--
-
-508. Häfeli (Davos, Schmitten, Arosa)
-Teilöffnung: unterhalb Höhenkurve 2200 m ü. M. mit zusätzlicher Markierung.
-
--
-
-509. Mulain (Albula/Alvra)
-Teilöffnung: unterhalb Höhenkurve 2200 m ü. M. mit zusätzlicher Markierung.
-
--
-
-510. Amselflue (Davos)
-Teilöffnung: unterhalb Höhenkurve 2200 m ü. M. mit zusätzlichen Markierungen.
-
--
-
-523. Val da Stugl (Bergün Filisur)
-Totalöffnung.
-
--
-
-524. Alp Nova (Davos)
-Totalöffnung.
-
--
-
-603. Marmorera (Surses)
-Totalöffnung.
-
-740.025-A2
--
-
-604. Tgarnet (Surses)
-Totalöffnung.
-
--
-
-606. Pizzet (Surses)
-Teilöffnung: unterhalb Höhenkurve 2100 m ü. M. mit zusätzlicher Markierung.
-
--
-
-609. Toissa (Surses)
-Teilöffnung: unterhalb Höhenkurve 2200 m ü. M. mit zusätzlicher Markierung.
-
--
-
-610. Muttnertobel (Surses, Thusis)
-Totalöffnung.
-
--
-
-611. Lenzer Horn (Lantsch/Lenz, Vaz/Obervaz)
-Teilöffnung: unterhalb Höhenkurve 2100 m ü. M.
-
--
-
-622. Flei (Surses)
-Totalöffnung.
-
--
-
-623. Piz Mitgel (Surses)
-Teilöffnung: unterhalb Höhenkurve 2200 m ü. M. mit zusätzlicher Markierung.
-
--
-
-630. Rasgliung (Surses)
-Teilöffnung: Schanancas, südwestlicher Teil: Brücke Weg Ual Pajer – Markierung Val Pajer – Tafel – Höhenkurve 2200 m ü. M. – Tafel – Bach Alp
-Pitschna – Markierung – Weg Richtung Punt Pajer – Ausgangspunkt.
-
--
-
-700. Bernina Albris (Pontresina, Samedan)
-Vor Schusszeit Betretungsverbot!
-Teilöffnung: Pt. 1806 (Militärbrücke über Ova da Roseg) Markierung God
-da las Rusellas – Muot Dadour (Pt. 2277) – Muottas da Puntraschigna –
-Chalchagn unterhalb der Höhenkurve von 2300 m ü. M. – Ova da la Chünetta – Grenze Banngebiet – Ausgangspunkt.
-
--
-
-703. Arpschella (S-chanf)
-Vor Schusszeit Betretungsverbot!
-Teilöffnung: unterhalb Höhenkurve 2300 m ü. M.
-
--
-
-716. Splars (S-chanf)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-721. Cloter (Bever, La Punt Chamues-ch)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-722. Pentsch (Zuoz, La Punt Chamues-ch)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-723. Murtiröl (La Punt Chamues-ch)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-11
-
-740.025-A2
-
-12
-
--
-
-801. Maloggia (Bregaglia)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-804. Lan Pensa (Bregaglia)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-808. Falalta (Poschiavo, Brusio)
-Vor Schusszeit Betretungsverbot!
-Teilöffnung: unterhalb Höhenkurve 1900 m ü. M.
-
--
-
-826. Predacia (Bregaglia)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-828. Pizzo Ometto (Brusio)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-830. Sassalb (Poschiavo)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-833. Pilinghel (Poschiavo)
-Totalöffnung. Vor Schusszeit Betretungsverbot!
-
--
-
-903. Champatsch (Zernez)
-Teilöffnung: Via Flüela Pt. 1944 (God Ars) – Pt. 2489 – Höhenkurve
-2500 m ü. M. – Breita-Zug – davo marcaziun fin Via Flüela – Via Flüela fin
-pt. da partenza 1944.
-
--
-
-906. Plaun da la Multa (Val Müstair)
-Totalöffnung.
-
--
-
-919. Vallanzun (Zernez)
-Totalöffnung.
-
--
-
-922. Muotta Preir (Zernez)
-Totalöffnung.
-
--
-
-1006. Tavrü (Scuol)
-Totalöffnung.
-
--
-
-1021. Vallorcha (Scuol)
-Totalöffnung.
-
--
-
-1027. Ruinains (Valsot)
-Totalöffnung.
-
--
-
-1028. Vinadi (Valsot)
-Totalöffnung.
-
--
-
-1102. Novaier-Litzi (Klosters)
-Totalöffnung.
-
-740.025-A2
--
-
-1103. Schlappin (Klosters)
-Totalöffnung.
-
--
-
-1104. Schaniela (Küblis, St. Antönien)
-Totalöffnung.
-
--
-
-1105. Buchnertobel (Luzein)
-Totalöffnung.
-
--
-
-1106. Schafnüd-Stein (Luzein, Schiers)
-Teilöffnung: unterhalb Höhenkurve 1600 m ü. M.
-
--
-
-1108. Laub (Jenaz, Furna)
-Totalöffnung.
-
--
-
-1110. Girenspitz (Schiers, Grüsch)
-Totalöffnung.
-
--
-
-1112. Sanalada (Seewis, Maienfeld)
-Totalöffnung.
-
--
-
-1132. Picardi (Seewis, Grüsch)
-Totalöffnung.
-
--
-
-1139. Badwald (Fideris)
-Totalöffnung.
-
--
-
-1203. Weisshorn/Ochsenalp (Tschiertschen-Praden, Arosa)
-Teilöffnung: unterhalb Ochsenalpweg.
-
--
-
-1206. Tschenghel (Trin)
-Teilöffnung: unterhalb Höhenkurve 1800 m ü. M.
-
--
-
-1207. Lawoi (Tamins)
-Teilöffnung: unterhalb Höhenkurve 1800 m ü. M.
-
--
-
-1208. Schreus (Tamins)
-Teilöffnung: unterhalb Höhenkurve 1800 m ü. M.
-
--
-
-1233. Grünsee (Arosa)
-Teilöffnung: unterhalb Höhenkurve 2000 m ü. M.
-
--
-
-1234. Gadastett (Arosa)
-Totalöffnung.
-
--
-
-1236. Loriwald (Untervaz)
-Totalöffnung.
-
--
-
-1243. Schlümpf (Arosa)
-Totalöffnung.
-
-13
-
-740.025-A2
-
-14
-
--
-
-1245. Guot (Arosa)
-Totalöffnung.
-
--
-
-1246. Parfils (Arosa)
-Totalöffnung.
-
--
-
-1247. Seebachtobel (Arosa)
-Totalöffnung.
-
--
-
-1248. Spinaggi (Arosa)
-Totalöffnung.
-
--
-
-1249. Arsass (Arosa)
-Totalöffnung.
-
--
-
-1250. Cajauniseri (Arosa)
-Totalöffnung.
-
--
-
-1251. Clasaurertobel (Arosa)
-Teilöffnung: unterhalb Forststrasse Sulsch – Bargun.
-
--
-
-1254. Oberwald (Tschiertschen-Praden)
-Totalöffnung.
-
--
-
-1255. Salums-Bundettis (Churwalden)
-Totalöffnung.
-
--
-
-1257. Ravinas (Flims)
-Teilöffnung: unterhalb Höhenkurve 1700 m ü. M.
-
--
-
-1258. Valaulta (Domat/Ems, Churwalden)
-Teilöffnung: unterhalb Höhenkurve 1700 m ü. M.
-
--
-
-1259. Calfetscha (Haldenstein)
-Totalöffnung.
-
--
-
-1264. Tschuggen (Arosa)
-Totalöffnung.
-
--
-
-1265. Grüsti (Arosa)
-Totalöffnung.
-
--
-
-1268. Unter Sax (Maladers)
-Totalöffnung.
-
--
-
-1269. Brüschen (Tschiertschen-Praden)
-Totalöffnung.
-
--
-
-1270. Belvedra (Churwalden)
-Totalöffnung.
-
--
-
-1271. Pintrun (Trin)
-
-740.025-A2
-Totalöffnung.
--
-
-1272. Brenntenwald (Tamins)
-Teilöffnung: unterhalb Höhenkurve 1800 m ü. M.
-
--
-
-1273. Cauma (Bonaduz, Rhäzüns)
-Totalöffnung.
-
-d) Ausnahmen von Zutrittsverboten in Wildschutzgebieten
+e) Ausnahmen von Zutrittsverboten in Wildschutzgebieten
 Für die nachfolgenden Wildschutzgebiete gelten die folgenden Ausnahmen vom
 generellen Betretungsverbot für Jägerinnen und Jäger.
 -
@@ -2916,13 +2448,13 @@ Zeitlich beschränkte Ausnahme vom Durchgangsverbot für den Abtransport
 von Schalenwild von 10.00 Uhr bis 15.00 Uhr, nach vorgängiger Benachrichtigung der örtlichen Wildhut, auf dem markierten Wanderweg Punteglias
 – Alp da Schlans Sut.
 
-15
+9
 
 740.025-A3
 
 Anhang 3: Schwerpunktbejagung Hirschwild (Art. 36 Abs.
 2)
-(Stand 1. August 2019)
+(Stand 1. August 2020)
 
 a)
 
@@ -2943,15 +2475,27 @@ A16 und A17 mindestens 120 weibliche Tiere zu erlegen.
 
 d)
 
-Hirschregion Mittelbünden, Jagdbezirk V/VI, Areal 5.2.
+Hirschareal 3.1 Domleschg/Schwerpunktbejagung B05
+Im Jagdsektor B05 sind mindestens 15 Hirsche zu erlegen.
+
+e)
+
+Hirschregion Mittelbünden, Jagdbezirk V/VI, Areal 5.2
 Bergün-Filisur
 In den Sektoren F09, F10 und F11 sind mindestens 115 weibliche Tiere zu erlegen.
 
+f)
+
+Hirschregion Mittelbünden, Jagdbezirk V/VI, Areal 6.2
+Raum Tinizong
+Für die Wildbestände im Einflussbereich der Schutzwälder oberhalb Tinizong
+werden bei der Planung der Sonderjagd im Oktober quantitative Vorgaben in
+Bezug auf die zu erlegenden Anzahl Hirsche und Rehe erlassen.
 1
 
 740.025-A3
-e) Schwerpunktbejagung St. Antönien
-Während der ganzen Hochjagd 2019 sind im nachfolgend bezeichneten Teilgebiet der Gemeinde Luzein alle männlichen Hirsche, inkl. Spiesser über Lauscherhöhe sowie ein- und beidseitige Kronenhirsche ohne Einschränkungen und
+g) Schwerpunktbejagung St. Antönien
+Während der ganzen Hochjagd 2020 sind im nachfolgend bezeichneten Teilgebiet der Gemeinde Luzein alle männlichen Hirsche, inkl. Spiesser über Lauscherhöhe sowie ein- und beidseitige Kronenhirsche ohne Einschränkungen und
 Kontingentierung jagdbar: Talstation Skilift Junker – Skilift – Junker – Weg –
 Spitzi Obersäss – Pt. 1773 – Grenze Wildschutzgebiet Schafnüd-Stein – Tschatschuggen – Chüenihorn – Girenspitz – Alp Garschina – Garschinaalpbach –
 Schanielabach – Brücke Innerascharina – Kantonsstrasse – Pt. 1393 – Ausgangspunkt. Alle Tiere, die in diesem Perimeter erlegt werden, sind vorzuweisen.
@@ -2961,8 +2505,8 @@ Schanielabach – Brücke Innerascharina – Kantonsstrasse – Pt. 1393 – Aus
 740.025-A4
 
 Anhang 4: Hirsch-, Rehregionen, Jagdbezirke, Jagdareale
-und Hirschabschussplan 2019 (Art. 35 Abs. 3)
-(Stand 1. August 2019)
+und Hirschabschussplan 2020 (Art. 35 Abs. 3)
+(Stand 1. August 2020)
 
 Hirsch- und
 Rehregionen
@@ -3025,7 +2569,7 @@ XII
 12.4. Bonaduz
 
 C01
-190 (105**)
+190 (114**)
 
 Hinterrhein
 
@@ -3062,7 +2606,7 @@ B01-B03
 290
 Dreibündenstein
 
-340 (188**)
+310 (186**)
 *Die Umsetzung des Abschussplans erfolgt gemäss Artikel 35 und 66 der Verordnung über den Jagdbetrieb
 (Jagdbetriebsvorschriften)
 **Anzahl weiblicher Tiere, sofern der Anteil der weiblichen Tiere grösser als 50 Prozent ist
@@ -3159,7 +2703,7 @@ VIII
 H01-H09
 160
 J01-J10
-100
+110 (61**)
 
 Val Poschiavo
 
@@ -3168,7 +2712,7 @@ VIII
 8.2. Val Poschiavo
 
 K01-K08
-200
+200 (110**)
 
 Zernez-Ardez
 
@@ -3195,7 +2739,7 @@ X
 10.1. TschlinRamosch-Samnaun
 
 N01-N04
-100
+110
 
 *Die Umsetzung des Abschussplans erfolgt gemäss Artikel 35 und 66 der Verordnung über den Jagdbetrieb
 (Jagdbetriebsvorschriften)
@@ -3232,7 +2776,7 @@ X
 rechte Innseite
 
 N08-N13
-180
+190
 
 Herrschaft-Seewis
 
@@ -3302,7 +2846,7 @@ T01-T07
 Total Kanton
 Graubünden
 
-5'560 (3'116**)
+5560 (3154**)
 Hirsche
 
 *Die Umsetzung des Abschussplans erfolgt gemäss Artikel 35 und 66 der Verordnung über den Jagdbetrieb
@@ -3317,20 +2861,20 @@ Hirsche
 Anhang 5: Höhenkurven für die Gämsjagd (Art. 42 Abs. 1)
 und Grenzen von Schwerpunktbejagungen Gämswild (Art.
 42a)
-(Stand 1. August 2019)
+(Stand 1. August 2020)
 
-a) Bis und mit 1400 m ü.M.
+a) Bis und mit 1400 m ü. M.
 Folgende Teile der Jagdbezirke III, IV, VI und XII: Zusammenfluss Hinterrhein/Vorderrhein – Hinterrhein – Albula – Julia – Aua da Nandro – Ava da
 Schmorras – Fuorcla da Saletscha – Alp Starlera – Starlerabach – Averserrhein –
-Landesgrenze Schweiz/Italien – Kantonsgrenze GR/TI – Rheinwaldhorn – Güferhorn – Chilchalphorn – Bärenhorn – Grenze Jagdbezrik II/III – Rabiusa –
+Landesgrenze Schweiz/Italien – Kantonsgrenze GR/TI – Rheinwaldhorn – Güferhorn – Chilchalphorn – Bärenhorn – Grenze Jagdbezirk II/III – Rabiusa –
 Vorderrhein – Ausgangspunkt.
 Jagdbezirk VIII.2 (Val Poschiavo).
-b) Bis und mit 1600 m ü.M.
+b) Bis und mit 1600 m ü. M.
 Jagdbezirke I (ohne Gebiete Stagias – Muota Pigniel und Uaul Puzzastg), II, V,
-X, XI sowie Gebiete der Jagdbezirke III, VI und XII, in denen nicht die Höhenlimite 1400 m ü.M. gilt.
-c) Bis und mit 1800 m ü.M.
+X, XI sowie Gebiete der Jagdbezirke III, VI und XII, in denen nicht die Höhenlimite 1400 m ü. M. gilt.
+c) Bis und mit 1800 m ü. M.
 Jagdbezirke VII, VIII.1und IX, ohne Sektoren M01 und M02.
-d) Bis und mit 2200 m ü.M.
+d) Bis und mit 2200 m ü. M.
 Jagdbezirke IX, Val Müstair, Sektoren M01 und M02.
 e) Keine Höhenlimite, Schwerpunktbejagung im forstlichen Problemgebiet
 Uaul Puzzastg (Sumvitg)
@@ -3346,153 +2890,189 @@ entlang – Caplazi – dem Bachlauf der Val Mulina folgend zum Ausgangspunkt.
 f) Keine Höhenlimite, Problemgebiet Stagias – Muota Pigniel
 Punt da Mutschnengia – Strasse – Mutschnengia – Stagias – Alpstrasse Pazzola
 – Pt. 1706 – Wanderweg Val da Crusch Pt. 1726 – Wasser Pt. 1825 – Alpstrasse
-Pazzola Pt. 1865 – Weg – Tobel 1780 m ü.M. – Tobel – Rein dalla Val Gierm –
+Pazzola Pt. 1865 – Weg – Tobel 1780 m ü. M. – Tobel – Rein dalla Val Gierm –
 Einmündung Vorderrhein – Vorderrhein – Einmündung Rein da Medel – Rein
 da Medel – Ausgangspunkt.
 g) Grenze Schweizerischer Nationalpark
 Für folgende Teile der Jagdbezirke VII und IX ist als Höhenlimite die Grenze
 des Schweizerischen Nationalparks massgebend: auf Gebiet der Gemeinden Schanf und Zernez, zwischen Ova da Varusch, Inn, Spöl und Parkgrenze.
-h) Grenze Gemeinde Roveredo, südlich Moesa
+h) Keine Höhenlimite, Grenze Gemeinde Roveredo, südlich Moesa
 Strasse Monti Loga (TI) – Kantonsgrenze TI/GR – Croce Grande – Monte Laura
 – der Strasse zum Stausee Roggiasca folgend – Stausee Roggiasca – Weg nach
-Mont di Lanés – Pt. 1206 – Höhenlinie 1200 m ü.M. – Gemeindegrenze Roveredo/Grono.
+Mont di Lanés – Pt. 1206 – Höhenlinie 1200 m ü. M. – Gemeindegrenze Roveredo/Grono.
 i) Schwerpunktbejagung im forstlichen Problemgebiet Prau Pign (Rhäzüns,
 Cazis)
 Undrau Rhäzüns hinter Mineralquelle – Kantonsstrasse in Richtung Thusis –
 EW Station Rothenbrunnen – Druckleitung Oberer Plattawald – Balveins – Lag
 Miert – Clavadatsch – Pt. 1212 – Penzas – Val Curtgin – Ausgangspunkt.
+j) Keine Höhenlimite, forstliches Problemgebiet "Surmin – Cuolm da Latsch"
+(Gem. Bergün Filisur)
+Albulabrücke Frevgias (Pt. 1019) – Albula Richtung Filisur – Einmündung Faleinerbach – Bachverlauf Faleinertobel – Pt. 1570 – Kehrplatz Lochwaldstrasse –
+Waldstrasse – Curtins dador – Fahrstrasse – Plattialas – Wanderweg – Pt. 1778 –
+Wanderweg – Runsolas (Pt. 1724) – Ava da Stugl Richtung Alp da Stugl –
+Wanderwegbrücke Alp da Stugl – Alp Zavretta - Pt. 2190 – Val Striela (Hexentobel) – Bachverlauf Richtung Ava da Tuors - Resgia da Latsch - Ava da Tuors
+Richtung Bergün – Einmündung Albula – Albula Richtung Filisur – Ausgangspunkt.
+k) Keine Höhenlimite, forstliches Problemgebiet "God sur Vischnanca", Tinizong (Gemeinde Surses)
+Einlauf Ragn d'Err in Gelgia (Julia) – Gelgia – Einmündung Ual davos Flex
+(Savognin) – Ual davos Flex –Vallatscha – Höhenlinie 2000 m ü. M. (Plang Begls – Battagliang – Promigiocr) – Ragn da Tigiel – Einlauf Ragn d'Err – Ragn
+d'Err – Ausgangspunkt Einmündung in Gelgia.
 
 2
 
+740.025-A5
+l) Keine Höhenlimite, forstliches Problemgebiet "Criepel Calaz – Motta
+Tscharnoz", Tinizong (Gemeinde Surses)
+Zentrale EWZ Tinizong (Pt. 1200) – Gelgia in Richtung Rona – Einmündung
+Ragn da Livizung – Ragn da Livizung – Wanderwegbrücke Ual da Livizung –
+Pt. 1853 – Wanderweg zur Alp Tscharnoz – Fahrweg zur Alp Tarvisch (Pt.
+1943) – Pt. 1545 – EWZ Druckleitung – Ausgangspunkt.
+m) Verlängerung der Jagd auf männliche Gämsen im Jagdbezirk XI aufgrund
+der forstlichen Probleme
+In den Sektoren P01-P06 sowie P13, R03 und R04 des Jagdbezirkes XI Herrschaft-Prättigau, sind Gämsböcke und Bockjährlinge im Rahmen des Gämskontingents, unterhalb der Höhenlimite von 1600 m ü. M. bis zum 30. September
+2020 jagdbar.
+
+3
+
 740.025-A6
 
-Anhang 6: Bestimmung über die Bejagung des Reh- und
-Gämswilds, Kontingente (Art. 43 und Art. 44)
-(Stand 1. August 2019)
+Anhang 6: Bestimmungen über die Bejagung des Reh- und
+Gämswilds im Rahmen des Rehkontingents und des
+Gämskontingents (Art. 43 und Art. 44)
+(Stand 1. August 2020)
 
-a) Dreierkontingent
-1. Tier
+a) Rehkontingent
+Jede Jägerin und jeder Jäger darf im Rahmen des Rehkontingents erlegen:
+R1
 
-2. Tier
+1 Rehbock
 
-3. Tier
+Einen Rehbock bis und mit 30. September.
+Jagdbar sind:
+Sechser (gerade und ungerade) aufwärts mit einer Stangenhöhe
+von mindestens 16 cm;
+Gabler und Spiesser mit einer Stangenhöhe von weniger als 16
+cm.
+Jede Jägerin und jeder Jäger darf insgesamt nur
+- einen Rehbock gemäss R1 oder
+- einen Gämsbock gemäss G1 erlegen.
 
-Jede Jägerin und jeder Jäger darf im Rahmen des Dreierkontingents von Rehund Gämswild erlegen:
--
+R2
 
-Eine nichtsäugende Rehgeiss bis und mit 25. September oder ein
-Schmalreh bis und mit 29. September
+1 Rehgeiss
 
--
+Eine nichtsäugende Rehgeiss bis und mit 26. September oder
+ein Schmalreh bis 30.9.
 
-Ein Rehbock, Gämsbock oder Gämsjährlingsbock
-Jede Jägerin und jeder Jäger darf innerhalb des Dreierkontingents nur
- einen Rehbock oder
- einen 2¼-jährigen oder älteren Gämsbock oder einen Gämsjährlingsbock
-erlegen.
-Der Gämsbock darf erst nach Abschuss einer erlaubten Gämsgeiss (Geissjährling oder ältere Geiss) oder eines als Hegeabschuss von der Wildhut anerkannten Bockjährlings unter 13 kg erlegt werden. Ansonsten gilt der
-Gämsbock als widerrechtlich erlegt.
-Der Bockjährling darf auch an erster Stelle geschossen werden. Bockjährlinge mit einem Krickelmass von 15 cm und mehr sind oberhalb der festgelegten Höhenkurve geschützt.
+R3
 
--
+1 Rehgeiss
 
-Eine nichtsäugende weibliche Gämse oder Gämsjährlingsgeiss
-Geissjährlinge mit einem Krickelmass von 13 cm und mehr sind oberhalb
-der festgelegten Höhenkurve geschützt. 2¼-jährige Gämsgeissen mit einem
-krickelmass von 17 cm und mehr sind oberhalb der festgelegten Höhenkurve
-geschützt.
+Eine nichtsäugende Rehgeiss bis und mit 26. September oder
+ein Schmalreh bis 30.9.
 
--
+R4
 
-Im Rahmen des Dreierkontingents darf nur ein Gämsjährling (männlich oder weiblich) erlegt werden.
+1 Rehgeiss
 
-Erlegt eine Jägerin oder ein Jäger innerhalb des Dreierkontingents widerrechtlich eine zweite Gämsgeiss, darf er beziehungsweise sie keinen Gäms- oder
-Rehbock mehr erlegen.
+Eine nichtsäugende Rehgeiss bis und mit 26. September oder
+ein Schmalreh bis 30.9.
+
+R5
+
+1 Rehkitz
+
+Ein Rehkitz vom 27. bis und mit 30. September.
+
+R6
+
+1 RehbockHegeabschuss
+
+Einen Rehbock-Hegeabschuss bei Vorweisung und Bestätigung
+durch die Wildhut auf der Abschussliste, sofern die nachfolgenden Kriterien erfüllt sind:
+Rehbock, 1¼-jährig oder älter, unter 14 kg und wenn die Jägerin oder der Jäger noch keinen Bock gemäss G1 oder R1 erlegt
+hat. Gewogen wird das Tier im Fell mit Haupt sauber ausgenommen. Massgebend ist das Gewicht des ausgenommenen
+Tiers zum Zeitpunkt der Vorweisung.
+
 1
 
 740.025-A6
-b) Besondere Bestimmungen für die Jagdbezirke III, IV, V/VI
+b) Gämskontingent
+Jede Jägerin und jeder Jäger darf im Rahmen des Gämskontingents erlegen:
+G1
+
+1 Gämsbock
+oder Gämsjährlingsbock
+
+G2
+
+1 Gämsgeiss
+oder Gämsjährlingsgeiss
+
+G3
+
+1 Bockjährling unter der
+Höhenkurve
+1 GämsHegeabschuss
+
+G4
+
+2
+
+Einen Gämsbock oder Gämsjährlingsbock
+Der Gämsbock darf erst nach Abschuss einer erlaubten Gämsgeiss (Geissjährling oder ältere Geiss) oder eines als Hegeabschuss von der Wildhut anerkannten Bockjährlings unter 13 kg
+erlegt werden. Ansonsten gilt er als widerrechtlich erlegt.
+Der Bockjährling darf auch an erster Stelle geschossen werden.
+Bockjährlinge mit einem Krickelmass von 15 cm und mehr sind
+oberhalb der festgelegten Höhenkurve geschützt.
+Jede Jägerin und jeder Jäger darf insgesamt nur
+- einen Gämsbock gemäss G1 oder
+- einen Rehbock gemäss R1 erlegen.
+Eine nichtsäugende weibliche Gämse oder Gämsjährlingsgeiss
+Geissjährlinge mit einem Krickelmass von 13 cm und mehr sowie 2¼-jährige Gämsgeissen mit einem Krickelmass von 17 cm
+und mehr sind oberhalb der festgelegten Höhenkurve geschützt.
+Im Rahmen des Kontingents G1 und G2 darf nur ein Gämsjährling (männlich oder weiblich) erlegt werden. Erlegt eine
+Jägerin oder ein Jäger widerrechtlich eine zweite weibliche
+Gämse gemäss G2 darf er oder sie keinen Gämsbock gemäss
+G1 oder Rehbock gemäss R1 mehr erlegen.
+Einen Gämsbockjährling unterhalb der festgelegten Höhenkurve unabhängig von Gewicht und Krickelmass.
+Einen Gäms-Hegeabschuss bei Vorweisung und Bestätigung
+durch die Wildhut auf der Abschussliste, sofern eines der nachfolgenden Kriterien erfüllt ist:
+- Geiss- oder Bockjährling unter 13 kg, oder
+- Gämsgeiss, 2¼-jährig, nichtsäugend, unter 16 kg, oder
+- Gämsgeiss, 3¼-jährig und älter, nichtsäugend, unter 18 kg,
+oder
+- Gämsbock, 2¼-jährig, unter 21 kg oder einen Gämsbock,
+3¼-jährig und älter, unter 23 kg, beide Kategorien jedoch
+erst nach dem Abschuss einer erlaubten weiblichen Gämse und
+wenn die Jägerin/der Jäger noch keinen Bock gemäss G1 oder
+R1 erlegt hat.
+Gewogen wird das Tier im Fell mit Haupt. Massgebend ist das
+Gewicht des ausgenommenen Tiers zum Zeitpunkt der Vorweisung. Ein nachträglicher Abtausch ist nicht möglich.
+Für die Gämsgebiete 1.5 und 1.6 im Gebiet Crap da Flem –
+Calanda (Sektoren S01 - S05), Jagdbezirk XII, gelten jeweils um
+1 kg tiefere Hegegewichte.
+
+740.025-A6
+c) Besondere Bestimmungen für die Jagdbezirke III, IV, V/VI
 und XI
-In folgenden Sektoren der Jagdbezirke III Hinterrhein-Heinzenberg und IV Moesa (D03-D10) dauert die Jagd auf weibliche Gämsen vom 2. bis und mit 8. September 2019 und vom 16. bis und mit 21. September 2019.
+In folgenden Sektoren der Jagdbezirke III Hinterrhein-Heinzenberg und IV Moesa (D03-D10) dauert die Jagd auf weibliche Gämsen vom 3. bis und mit 13.
+September 2020 und vom 21. bis und mit 22. September 2020.
 Im Jagdbezirk V/VI Davos-Albula-Surses sowie im Jagdbezirk XI, östlich der
 Linie Grünhorn – Drostobel – Schlappinbach – Büelenbach – Furggabach –
 Schlappiner Joch, gelten folgende, vom übrigen Kantonsgebiet abweichende
 Schutzbestimmungen: Geissjährlinge von 12 cm und mehr, 2¼-jährige Gämsgeissen mit einem Krickelmass von 16 cm und mehr sowie Bockjährlinge von
 14 cm und mehr sind oberhalb der Höhenlimite geschützt.
 
-c) Zusatzkontingent
-Ein RehbockHegeabschuss
-
-Zwei Rehgeissen
-bis 25.9. oder
-zwei Schmalrehe
-bis 29.9.
-
-Ein Rehkitz
-26.-29.9.
-
-Ein GämsHegeabschuss
-
-Ein Gämsbockjährling unter der
-Höhenkurve
-
-Jede Jägerin und jeder Jäger darf im Rahmen des Zusatzkontingents von Rehund Gämswild erlegen:
-
-2
-
--
-
-Ein Rehbock-Hegeabschuss
-Bei Vorweisung und Bestätigung durch die Wildhut auf der Abschussliste
-wird pro Jägerin und Jäger ein Hegeabschuss dem Zusatzkontingent angerechnet, sofern eines der nachfolgenden Kriterien erfüllt ist:
- Rehbock, 1¼-jährig oder älter, unter 14 kg und wenn die Jägerin oder
-der Jäger im Dreierkontingent noch keinen Gämsbock, Gämsbockjährling oder Rehbock erlegt hat.
-Gewogen wird das Tier im Fell mit Haupt. Massgebend ist das Gewicht des
-ausgenommenen Tiers zum Zeitpunkt der Vorweisung.
-
--
-
-Zwei nichtsäugende Rehgeissen bis und mit 25. September 2019 oder
-zwei Schmalrehe bis und mit 29. September 2019.
-
--
-
-Ein Rehkitzabschuss vom 26. bis und mit 29. September 2019
-
-740.025-A6
--
-
-Ein Gäms-Hegeabschuss
-Bei Vorweisung und Bestätigung durch die Wildhut auf der Abschussliste
-wird pro Jägerin und Jäger ein Hegeabschuss zum Zusatzkontingent angerechnet, sofern eines der nachfolgenden Kriterien erfüllt ist:
- Geiss- oder Bockjährling unter 13 kg;
- Gämsgeiss, 2¼-jährig, nichtsäugend, unter 16 kg;
- Gämsgeiss, 3¼-jährig und älter, nichtsäugend, unter 18 kg oder
- Gämsbock, 2¼-jährig, unter 21 kg, oder Gämsbock, 3¼-jährig und älter,
-unter 23 kg, jedoch erst nach dem Abschuss einer erlaubten weiblichen
-Gämse und wenn die Jägerin oder der Jäger im Dreierkontingent noch
-keinen Gämsbock, Bockjährling oder Rehbock erlegt hat.
-Gewogen wird das Tier im Fell mit Haupt. Massgebend ist das Gewicht des
-ausgenommenen Tiers zum Zeitpunkt der Vorweisung. Für die Gämsgebiete
-1.5 und 1.6 im Gebiet Crap da Flem – Calanda (Sektoren S01 – S05), Jagdbezirk XII, gelten jeweils um 1 kg tiefere Hegegewichte.
-
--
-
-Ein Gämsbockjährling unterhalb der festgelegten Höhenkurve
-Wird ein Gämsbockjährling unterhalb der festgelegten Höhenkurve erlegt,
-so wird er unabhängig von Krickelmass und Gewicht dem Zusatzkontingent
-angerechnet.
-
 3
 
 740.025-A7
 
 Anhang 7: Gästekarte (Art. 51 Abs. 2)
-(Stand 1. August 2019)
+(Stand 1. August 2020)
 
 a) Grundsatz
 Bündner Jägerinnen und Jäger sind berechtigt, auf der Hochjagd frühestens ab
-dem 4. September 2019 einen Gast für maximal zwei Tage an ihrer Jagd zu beteiligen. Dazu ist vorgängig eine Gästekarte zu lösen. Der Gast darf die Jagd nur
+dem 5. September 2020 einen Gast für maximal zwei Tage an ihrer Jagd zu beteiligen. Dazu ist vorgängig eine Gästekarte zu lösen. Der Gast darf die Jagd nur
 in Begleitung der gastgebenden Jägerin oder des gastgebenden Jägers ausüben.
 Erlegtes Wild wird dem Beutekontingent der Gastgeberin oder des Gastgebers
 angerechnet. Ein Gast kann bei mehreren Gastgebern Gästekarten (jeweils maximal zwei) beziehen.
@@ -3503,28 +3083,27 @@ Für das Lösen einer Gästekarte sind folgende Dokumente des Jagdgasts vorzuwei
 - ausgefülltes und unterschriebenes Bestätigungsformular für Jagdgäste im Original;
 - Angabe der vereinbarten Jagdtage (Datum);
 - Kopie des Ausweises über eine in einem Schweizer Kanton abgelegte Jagdprüfung;
-- Kopie des gültigen Treffsicherheitsnachweises (Schiessausweis) des jeweiligen Kalenderjahrs;
 - Kopie des gültigen Versicherungsausweises.
 
 c) Notwendige Dokumente der Gastgeberin oder des Gastgebers
 Übliche Formulare für Bündner Jägerinnen und Jäger
-Gästekarten können bei jeder Patentausgabestelle vom 16. bis und mit 30. August 2019 und vom 9. bis und mit 13. September 2019 gelöst werden.
+Gästekarten können bei jeder Patentausgabestelle vom 19. August bis und mit
+02. September 2020 und vom 14. bis und mit 18. September 2020 gelöst werden.
 
+d) Aufsuchen des Jagdgebiets
+Der Jagdgast darf sich am Vortag der Jagdausübung ab 12.00 Uhr in Jagdausrüstung zur Unterkunft der Gastgeberin oder des Gastgebers begeben. Ein Motorfahrzeuggebrauch ist nur am 20. September 2020 gestattet.
+Die nachträgliche Abänderung der ausgewählten Jagddaten ist nicht möglich.
 1
 
 740.025-A7
-d) Aufsuchen des Jagdgebiets
-Der Jagdgast darf sich am Vortag der Jagdausübung ab 12.00 Uhr in Jagdausrüstung zur Unterkunft der Gastgeberin oder des Gastgebers begeben. Ein Motorfahrzeuggebrauch ist nur am 15. September 2019 gestattet.
-Die nachträgliche Abänderung der ausgewählten Jagddaten ist nicht möglich.
-
 e) Jagdausübung
 Die Jagd darf nur in Begleitung der Gastgeberin oder des Gastgebers ausgeübt
 werden, wobei Begleitung nicht heisst, dass er immer an dessen Seite sein muss.
 Gastgeberin oder Gastgeber und Gast müssen sich im selben Gebiet aufhalten.
 Der Gast schiesst auf das Beutekontingent der Gastgeberin oder des Gastgebers.
-Ein erlegtes Tier ist vor dem Ausweiden in die Abschussliste der Gastgeberin
-oder des Gastgebers einzutragen und als solches zu kennzeichnen (Gastjäger/in).
-Das erlegte Tier ist Eigentum des Gasts.
+Ein erlegtes Tier ist umgehend nach dem Abschuss in die Abschussliste der
+Gastgeberin oder des Gastgebers einzutragen und als solches zu kennzeichnen
+(Gastjäger/in). Das erlegte Tier ist Eigentum des Gasts.
 Die Teilnahme an Treib- und Gruppenjagden ist als Gast möglich. Sämtliche
 gesetzlichen Vorgaben betreffend Jagdausübung gelten auch für den Gast.
 Bei einer Selbstanzeige des Gasts ist dies auf der Abschussliste der Gastgeberin
@@ -3546,8 +3125,8 @@ Jagd ausüben, auch nicht als Treiber.
 
 740.025-A8
 
-Anhang 8: Abschussplan Steinwild 2019 (Art. 78)
-(Stand 1. August 2019)
+Anhang 8: Abschussplan Steinwild 2020 (Art. 78)
+(Stand 1. August 2020)
 
 Böcke
 
@@ -3558,10 +3137,7 @@ MacunTerzaSesvenna
 
 SafienRheinwaldAdulaMesocco
 
-OberalpTödiCalanda
 Total
-
-6-10
 
 11+
 
@@ -3571,8 +3147,6 @@ Geissen
 Total
 
 Gesamttotal
-
-15
 
 10
 
@@ -3647,20 +3221,6 @@ Fergen Seetal
 92
 6
 
-6
-
-6
-
-12
-
-1
-
-13
-
-13
-
-26
-
 Falknis
 
 2
@@ -3669,6 +3229,12 @@ Falknis
 
 2
 
+6
+
+6
+
+12
+
 Macun
 
 6
@@ -3676,6 +3242,14 @@ Macun
 3
 
 3
+
+1
+
+13
+
+13
+
+26
 
 Sesvenna/Terza
 
@@ -3772,8 +3346,6 @@ Vals
 
 18
 
-Caschleglia-Vial
-
 4
 
 2
@@ -3816,7 +3388,6 @@ Calanda
 1
 1
 
-0
 1
 
 4
@@ -3842,6 +3413,20 @@ Calanda
 
 498
 
+Grenerberg
+Mesocco
+
+0
+
+Brione
+Caschleglia-Vial
+
+OberalpTödiCalanda
+
+6-10
+
+15
+
 Umbrail
 RothornWeissfluhHochwang
 
@@ -3854,15 +3439,8 @@ Julier
 
 1-3
 
-Grenerberg
-Mesocco
-
 0
 
-Brione
-
-0
-
-Plan genehmigt vom Bundesamt für Umwelt am 27. Mai 2019
+Plan genehmigt vom Bundesamt für Umwelt am 17. April 2020
 
 1
