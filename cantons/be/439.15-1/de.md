@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/134300/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die
 Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
-vom 01.07.2015 (Stand 01.08.2019)
+vom 01.07.2015 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern, der Staatsrat des Kantons Neuenburg,
 die Regierung des Kantons Jura,
@@ -321,6 +321,17 @@ Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation prof
 
 8
 
+Art. A1-5 *
+1
+Die Änderung vom 12./16./17. Februar 2020 des Anhangs zur BEJUNE-Vereinbarung wird nur in Form eines Verweises veröffentlicht.
+Es kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Mittelschule >
+Ausserkantonaler Schulbesuch > BEJUNE-Vereinbarung
+
 Neuenburg, 6. Juli 2015
 Im Namen des Staatsrates
 Die Präsidentin: Monika Maire-Hefti
@@ -344,21 +355,25 @@ Beschluss
 05.04.2017
 20.04.2018
 28.01.2019
+17.02.2020
 
 Inkrafttreten
 01.08.2015
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 
 Element
 Erlass
 Art. A1-2
 Art. A1-3
 Art. A1-4
+Art. A1-5
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -368,6 +383,7 @@ BAG-Fundstelle
 17-037
 18-046
 19-024
+20-045
 
 439.15-1
 
@@ -379,21 +395,25 @@ Erlass
 Art. A1-2
 Art. A1-3
 Art. A1-4
+Art. A1-5
 
 Beschluss
 01.07.2015
 05.04.2017
 20.04.2018
 28.01.2019
+17.02.2020
 
 Inkrafttreten
 01.08.2015
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -403,3 +423,4 @@ BAG-Fundstelle
 17-037
 18-046
 19-024
+20-045
