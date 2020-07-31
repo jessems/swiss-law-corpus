@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.720"
 title: "Reglement über die Zusatzmodule im Berufsfeld Gesundheit"
 lang: "fr"
-version: "2016-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.720/versions/1344/show_as_json"
+version: "2020-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.720/versions/2706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19639"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>des modules complémentaires santé
 
-du 20.01.2016 (état 01.09.2016)
+du 20.01.2016 (état 01.08.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -31,7 +31,7 @@ vu le règlement concernant l'admission sur dossier (ci-après: ASD) en Bachelor
 
 vu le plan d'études cadre (ci-après: PEC MC HES-SO) des Modules complémentaires Santé du Domaine Santé de la HES-SO du 25 février 2011, reconnu par le Comité directeur les 5 et 6 mai 2011;
 
-sur la proposition du Département de la formation et de la sécurité,
+sur la proposition du Département en charge de la formation, \*
 
 arrête:[^1]
 
@@ -51,7 +51,7 @@ arrête:[^1]
 
 ###### Art. 3 Objectifs
 
-<sup>1</sup> La Haute école de santé délivre une attestation de réussite en vue de l'entrée en formation bachelor HES dans les filières du domaine de la santé.
+<sup>1</sup> La Haute école de santé délivre une attestation de réussite en vue de l'entrée en formation bachelor HES dans les filières du domaine de la santé. L’attestation de réussite peut comporter une mention “bilingue“ si les exigence fixées à l’article 15 alinéa 3 sont remplies. \*
 
 <sup>2</sup> L'organisation des MCSa repose sur les objectifs fondamentaux suivants:
 
@@ -87,6 +87,10 @@ arrête:[^1]
 ###### Art. 6 Admission sur dossier
 
 <sup>1</sup> L'accès à la procédure d'admission aux MCSa est ouvert aux candidats en possession d'un préavis positif à l'issue des ateliers d'admission sur dossier de la HES-SO (ASD) ou qui le seront au plus tard le 31 août de l'année où se déroule la procédure d'admission.
+
+###### Art. 6a \* Admission en cursus MCSa bilingue
+
+<sup>1</sup> La demande d’admission en MCSa avec mention “bilingue“ est déposée lors de l’inscription.
 
 ###### Art. 7 Domicile dans le canton du Valais
 
@@ -157,6 +161,12 @@ arrête:[^1]
 
 <sup>2</sup> Les modalités d'organisation des stages et du travail personnel ainsi que les modalités d'évaluation des cours théoriques sont précisées dans les directives relatives à l'organisation des MCSa.
 
+<sup>3</sup> Le cursus bilingue exige la réussite exclusive de la formation au sens de l'alinéa 1 du présent article selon les modalités suivantes: \*
+
+- a) \* 14 semaines de cours dans la langue complémentaire;
+- b) \* 8 semaines de stage spécifique dans la langue complémentaire. Les 6 semaines de stage dans le monde du travail au sens large peuvent être réalisées dans la langue d’étude principale ou dans la langue complémentaire;
+- c) \* 4 semaines consacrées à la préparation et à la rédaction du travail personnel dans la langue d’étude principale.
+
 ###### Art. 16 Dispenses et équivalences
 
 <sup>1</sup> La direction de la Haute école de santé peut accorder, sur demande écrite, des dispenses ou équivalences pour un ou plusieurs modules ou parties de modules.
@@ -217,7 +227,8 @@ arrête:[^1]
 - c) les données personnelles du titulaire de l'attestation;
 - d) le titre ayant permis l'accès aux MCSa;
 - e) la signature de la direction de l'école;
-- f) le lieu et la date.
+- f) \* le lieu et la date;
+- g) \* éventuellement la mention "bilingue".
 
 # 5 Obligations de l'étudiant
 
@@ -280,6 +291,12 @@ arrête:[^1]
 
 <sup>1</sup> Le présent règlement entre en vigueur pour l'année scolaire 2015-2016 et s'applique à tous les étudiants de cette volée.
 
+# T1 Dispositions transitoires de la modification du 03.08.2020 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Pour l’année scolaire 2020/2021, la demande d’admission en MCSa avec mention “bilingue“ peut exceptionnellement être déposée jusqu’au 31 août 2020.
+
 RCV BO/Abl. 5/2015
 
 # Tableau des modifications par date de décision
@@ -287,11 +304,33 @@ RCV BO/Abl. 5/2015
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 20.01.2016 | 01.09.2016 | Acte législatif | première version | BO/Abl. 5/2015 |
+| 03.08.2020 | 01.08.2020 | Préambule | modifié | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 3 al. 1 | modifié | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 6a | introduit | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 15 al. 3 | introduit | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 22 al. 1, f) | modifié | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 22 al. 1, g) | introduit | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Titre T1 | introduit | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. T1-1 | introduit | RO/AGS 2020-059 |
+| 08.09.2020 | 01.08.2020 | Art. 15 al. 3, a) | modifié | RO/AGS 2020-067 |
+| 08.09.2020 | 01.08.2020 | Art. 15 al. 3, b) | modifié | RO/AGS 2020-067 |
+| 08.09.2020 | 01.08.2020 | Art. 15 al. 3, c) | modifié | RO/AGS 2020-067 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.01.2016 | 01.09.2016 | première version | BO/Abl. 5/2015 |
+| Préambule | 03.08.2020 | 01.08.2020 | modifié | RO/AGS 2020-059 |
+| Art. 3 al. 1 | 03.08.2020 | 01.08.2020 | modifié | RO/AGS 2020-059 |
+| Art. 6a | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
+| Art. 15 al. 3 | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
+| Art. 15 al. 3, a) | 08.09.2020 | 01.08.2020 | modifié | RO/AGS 2020-067 |
+| Art. 15 al. 3, b) | 08.09.2020 | 01.08.2020 | modifié | RO/AGS 2020-067 |
+| Art. 15 al. 3, c) | 08.09.2020 | 01.08.2020 | modifié | RO/AGS 2020-067 |
+| Art. 22 al. 1, f) | 03.08.2020 | 01.08.2020 | modifié | RO/AGS 2020-059 |
+| Art. 22 al. 1, g) | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
+| Titre T1 | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
+| Art. T1-1 | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
