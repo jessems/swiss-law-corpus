@@ -4,8 +4,8 @@ sr: "814.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/404"
 title: "Ordinanza del 5 giugno 2020 concernente agevolazioni in materia di diritto ambientale in relazione al coronavirus (COVID-19) (Ordinanza COVID-19 diritto ambientale)"
 lang: "it"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-404-20200615-it-pdf-a.pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-404-20200801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di diritto ambientale in relazione al coronavirus
 814.203
 
 (Ordinanza COVID-19 diritto ambientale)
-del 5 giugno 2020 (Stato 15 giugno 2020)
+del 5 giugno 2020 (Stato 1° agosto 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettera a e 38 della legge federale
@@ -95,11 +95,7 @@ mensilmente, ma al più tardi entro il 15 dicembre 2020.
 sulle sostanze contenenti COV contenute in disinfettanti di cui ai numeri di tariffa
 3003.9000 e 3004.9000.
 
-Art. 5
-
-Tensione di vapore per la benzina per motori
-
-La tensione di vapore massima di 60 kPa per la benzina per motori di cui all’allegato 5 numero 5 capoverso 1 dell’ordinanza del 16 dicembre 19856 contro l’inquinamento atmosferico non si applica.
+Art. 56
 Art. 6
 
 Proroga del termine per l’utilizzo di carta termica con bisfenoli
@@ -109,22 +105,7 @@ Il divieto di utilizzo di carta termica con bisfenolo A (n. CAS 80-05-7) o bisfe
 cui all’allegato 1.10 numero 1 capoverso 3 dell’ordinanza del 18 maggio 20057 sulla
 riduzione dei rischi inerenti ai prodotti chimici non si applica sino al 15 dicembre
 2020.
-
-5
-6
-7
-
-2
-
-RS 814.018
-RS 814.318.142.1
-RS 814.81
-
-Ordinanza COVID-19 diritto ambientale
-
 Art. 7
-
-814.203
 
 Entrata in vigore e durata di validità
 
@@ -134,6 +115,21 @@ e 4, con effetto sino al 15 dicembre 2020.
 2 L’articolo 3 entra retroattivamente in vigore il 28 febbraio 2020 con effetto sino al
 
 31 agosto 2020.
+
+5
+6
+7
+
+2
+
+RS 814.018
+Vedi l’art. 7 cpv. 3.
+RS 814.81
+
+Ordinanza COVID-19 diritto ambientale
+
+814.203
+
 3 L’articolo 5 entra retroattivamente in vigore il 1° maggio 2020 con effetto sino al
 
 31 luglio 2020.

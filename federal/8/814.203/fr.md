@@ -4,8 +4,8 @@ sr: "814.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/404"
 title: "Ordonnance du 5 juin 2020 instaurant des assouplissements dans le domaine de l'environnement en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 droit environnemental)"
 lang: "fr"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-404-20200615-fr-pdf-a.pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-404-20200801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instaurant des assouplissements dans le domaine
 de l’environnement en lien avec le coronavirus (COVID-19)
 (Ordonnance COVID-19 droit environnemental)
-du 5 juin 2020 (Etat le 15 juin 2020)
+du 5 juin 2020 (Etat le 1er août 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -97,12 +97,7 @@ mensuellement, toutefois au plus tard jusqu’au 15 décembre 2020.
 
 perçue sur les substances contenant des COV présentes dans les désinfectants des
 numéros du tarif douanier 3808.9410 et 3808.9480.
-Art. 5
-
-Tension de vapeur dans l’essence pour moteurs
-
-La valeur maximale de 60 kPa pour la tension de vapeur dans l’essence pour moteurs prévue à l’annexe 5, ch. 5, al. 1, de l’ordonnance du 16 décembre 1985 sur la
-protection de l’air6 n’est pas appliquée.
+Art. 56
 Art. 6
 
 Prolongation du délai pour l’emploi de papier thermique contenant
@@ -121,28 +116,15 @@ et 4, et a effet jusqu’au 15 décembre 2020.
 2 L’art. 3 entre en vigueur avec effet rétroactif au 28 février 2020 et a effet jusqu’au
 
 31 août 2020.
+3 L’art. 5 entre en vigueur avec effet rétroactif au 1er mai 2020 et a effet jusqu’au
+
+31 juillet 2020.
+4 L’art. 6 entre en vigueur avec effet rétroactif au 1er juin 2020.
 
 6
 7
 
 2
 
-RS 814.318.142.1
+Voir l’art. 7 al. 3.
 RS 814.81
-
-O COVID-19 droit environnemental
-
-814.203
-
-3 L’art. 5 entre en vigueur avec effet rétroactif au 1er mai 2020 et a effet jusqu’au
-
-31 juillet 2020.
-4 L’art. 6 entre en vigueur avec effet rétroactif au 1er juin 2020.
-
-3
-
-814.203
-
-4
-
-Protection de l’équilibre écologique
