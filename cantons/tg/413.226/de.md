@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.226"
 title: "Verordnung des Regierungsrates über die Maturitätsabteilung an den thurgauischen Kantonsschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/184328/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/207745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18397"
 format: "pdf"
 ---
@@ -12,15 +12,18 @@ format: "pdf"
 413.226
 
 Verordnung des Regierungsrates über die
-Maturitätsabteilung an den thurgauischen Kantonsschulen
-vom 6. Juli 1999 (Stand 1. August 2008)
+Maturitätsabteilung an den thurgauischen
+Kantonsschulen * (MKV)
+vom 6. Juli 1999 (Stand 1. August 2020)
 
 1. Unterricht
 § 1
-Ausbildungsdauer
-1 Die Ausbildung an der Maturitätsabteilung dauert 4 Jahre.
+Ausbildungsdauer, Stundentafel *
+1 Die Ausbildung an der Maturitätsabteilung dauert vier Jahre und richtet sich nach
+der Rahmenstundentafel im Anhang. *
+2 Die Kantonsschulen erlassen eine Stundentafel, die vom Departement für Erziehung und Kultur zu genehmigen ist. *
 § 2*
-Maturitätsfächer
+Maturitätsfächer und obligatorische Fächer *
 1 Die Grundlagenfächer, ein Schwerpunktfach, ein Ergänzungsfach und die Maturaarbeit bilden die Maturitätsfächer.
 2 Grundlagenfächer sind:
 1.
@@ -42,7 +45,7 @@ Geschichte
 9.
 Geographie
 10. Bildnerisches Gestalten und Musik
-3 Schwerpunktfächer sind:
+3 Mögliche Schwerpunktfächer sind: *
 1.
 Latein
 2.
@@ -55,7 +58,18 @@ Physik und Anwendungen der Mathematik
 Biologie und Chemie
 6.
 Wirtschaft und Recht
-4 Ergänzungsfächer sind:
+7. * Bildnerisches Gestalten
+
+* Änderungstabelle am Schluss des Erlasses
+
+1
+
+413.226
+
+MKV
+
+8. * Russisch
+4 Mögliche Ergänzungsfächer sind: *
 1.
 Physik
 2.
@@ -64,42 +78,34 @@ Chemie
 Biologie
 4.
 Anwendungen der Mathematik
-
-* Änderungstabelle am Schluss des Erlasses
-
-1
-
-413.226
-4bis
+4bis Informatik
 5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-
-RRV Maturitätsabteilung an den thurgauischen Kantonsschulen
-
-Informatik
 Geschichte
+6.
 Geographie
+7.
 Wirtschaft und Recht
+8.
 Philosophie
+9.
 Pädagogik/Psychologie
-Bildnerisches Gestalten
-Musik
-Sport
+10. Bildnerisches Gestalten
+11. Musik
+12. Sport
+5 Alle Schülerinnen und Schüler belegen als weitere obligatorische Fächer: *
+1.
+Wirtschaft und Recht
+2.
+Informatik
 
 2. Promotion
 § 3
-Promotionstermin
+Promotionstermin und Promotionsfächer *
 1 Am Ende eines Semesters entscheidet der Konvent aufgrund der Zeugnisnoten in
 den Promotionsfächern, ob eine Schülerin oder ein Schüler in das nächste Semester
-befördert werden kann.
-2 Soweit nicht als Freifach gewählt, gelten als Promotionsfächer für die einzelnen
-Semester: *
+befördert werden kann. Für das 3. und 4. Schuljahr kann der Konvent eine Jahrespromotion festlegen. *
+1bis Der Konvent regelt bei der Jahrespromotion Notenmitteilungen und Zwischenzeugnisse insbesondere für provisorisch beförderte Schülerinnen und Schüler. *
+2 Als Promotionsfächer gelten: *
 1.
 Deutsch
 2.
@@ -108,6 +114,7 @@ Französisch
 Englisch
 4.
 Mathematik
+4bis. * Informatik
 5.
 Biologie
 6.
@@ -118,11 +125,19 @@ Physik
 Geschichte
 9.
 Geographie
-10. Einführung Wirtschaft und Recht
+10. * Wirtschaft und Recht
+
+2
+
+MKV
+
+413.226
+
 11. Bildnerisches Gestalten
 12. Musik
 13. Schwerpunktfach
 14. Ergänzungsfach
+3 Freifächer zählen nicht für die Promotion. *
 § 4
 Bewertung
 1 Die Leistungen werden in jedem Fach wie folgt bewertet:
@@ -136,19 +151,12 @@ Note 4: genügend
 Note 3: ungenügend
 5.
 Note 2: schwach
-
-2
-
-RRV Maturitätsabteilung an den thurgauischen Kantonsschulen
-
-413.226
-
 6.
 Note 1: sehr schwach
 2 Halbe Noten sind gestattet.
 § 5
 Definitive Promotion
-1 Eine Schülerin oder ein Schüler wird definitiv befördert, wenn unter den massgebenden Semesternoten
+1 Eine Schülerin oder ein Schüler wird definitiv befördert, wenn von den massgebenden Noten *
 1.
 nicht mehr als drei Noten unter 4 erteilt wurden, und
 2.
@@ -156,10 +164,10 @@ die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser
 ist als die einfache Summe der Notenabweichungen nach oben.
 § 6
 Provisorische Promotion
-1 Wer die Bedingungen für eine definitive Promotion nicht erfüllt, wird für das
-nächste Semester provisorisch befördert, sofern die Schülerin oder der Schüler für
-das vorhergehende Semester definitiv befördert wurde und an der Kantonsschule
-nicht mehr als einmal provisorisch befördert worden ist.
+1 Wer bei der Promotion die Bedingungen für eine definitive Promotion nicht erfüllt,
+wird für das nächste Semester oder Schuljahr provisorisch befördert, sofern die
+Schülerin oder der Schüler bei der vorhergehenden Promotion definitiv befördert
+wurde und an der Kantonsschule nicht mehr als einmal provisorisch befördert worden ist. *
 § 7
 Nichtpromotion, Repetition
 1 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zuletzt besuchte Klasse wiederholen. An der Kantonsschule kann nur einmal repetiert werden.
@@ -169,9 +177,18 @@ Ausnahmsweise Promotion
 Schülers von den Promotionsbestimmungen abgewichen werden. Die Gründe sind
 zu protokollieren und dem Departement für Erziehung und Kultur zur Kenntnis zu
 bringen.
+
+3
+
+413.226
 § 9
+1
+
+MKV
+
 Promotionsentscheid
-1 Der Promotionsentscheid wird im Zeugnis festgehalten.
+
+Der Promotionsentscheid wird im Zeugnis festgehalten.
 
 3. Maturitätsprüfung
 § 10
@@ -181,23 +198,13 @@ Lehrpersonen abgenommen, welche die Schülerinnen und Schüler in den Prüfungsf
 2 Das Amt für Mittel- und Hochschulen ernennt auf Vorschlag der Schulleitung die
 Expertinnen und Experten. Diese überwachen die mündlichen Prüfungen und wirken
 bei der Notengebung mit. *
-
-3
-
-413.226
 § 11
-
-RRV Maturitätsabteilung an den thurgauischen Kantonsschulen
-
 Prüfungskommission
-
-Die Prüfungskommission besteht aus den Hauptlehrpersonen, den übrigen an den
+1 Die Prüfungskommission besteht aus den Hauptlehrpersonen, den übrigen an den
 Prüfungen beteiligten Lehrpersonen sowie den Expertinnen und Experten. *
 2 Den Vorsitz führt die Rektorin oder der Rektor.
 3 Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über das
 Bestehen der Maturität. Sie kann unter Würdigung aller Umstände eine Maturitätsnote verändern.
-1
-
 § 12 *
 
 …
@@ -226,9 +233,20 @@ schriftlich und mündlich
 Prüfungsdauer
 1 Die schriftlichen Prüfungen dauern in jedem Fach und in jeder Fächergruppe mindestens zwei, höchstens aber vier Stunden. Die Schulleitung entscheidet nach Anhören der Fachlehrperson über Art und Dauer in den einzelnen Fächern oder Fächergruppen. *
 2 Die mündlichen Prüfungen dauern pro Schülerin oder Schüler und Fach oder Fächergruppe je eine Viertelstunde.
+
+4
+
+413.226
+
+MKV
+
 § 15
+
 Hilfsmittel
-1 Die Schulleitung bezeichnet auf Antrag der Fachlehrpersonen die erlaubten Hilfsmittel. *
+
+Die Schulleitung bezeichnet auf Antrag der Fachlehrpersonen die erlaubten Hilfsmittel. *
+1
+
 § 16
 Prüfungsnote
 1 Die Prüfungsnoten werden als Durchschnitt aus der schriftlichen und der mündlichen Note errechnet.
@@ -237,16 +255,7 @@ Erfahrungsnote
 1 Die Erfahrungsnote ist der Durchschnitt der beiden letzten Zeugnisnoten.
 2 Für die Erfahrungsnote in der Fächergruppe Bildnerisches Gestalten und Musik
 werden die beiden Fächer gleichgewichtig berücksichtigt.
-
-4
-
-RRV Maturitätsabteilung an den thurgauischen Kantonsschulen
-
-413.226
-
-Fehlen in einem Fach oder einer Fächergruppe die Grundlagen für die Erfahrungsnote, sind diese durch eine Prüfung zu ermitteln.
-3
-
+3 Fehlen in einem Fach oder einer Fächergruppe die Grundlagen für die Erfahrungsnote, sind diese durch eine Prüfung zu ermitteln.
 § 18
 Maturitätsnote
 1 In den Prüfungsfächern ist die Maturitätsnote der auf halbe Noten gerundete
@@ -269,57 +278,72 @@ die Prüfung einmal wiederholen. § 7 ist nicht anwendbar.
 2 Die Maturaarbeit kann freiwillig mit einem neuen Thema wiederholt werden. Es
 zählt in diesem Fall die Note der zweiten Arbeit.
 3 Für die Ermittlung der Erfahrungsnoten sind die Zeugnisse aus den nicht wiederholten Semestern und aus dem Wiederholungsjahr massgebend.
-§ 21
-Einsichtsrecht
-1 Die Schülerinnen und Schüler haben das Recht, nach Bekanntgabe der Prüfungsergebnisse in ihre Prüfungsarbeiten Einsicht zu nehmen.
-§ 22
-Maturitätszeugnis
-1 Form und Inhalt des Maturitätszeugnisses richten sich nach Artikel 20 des Maturitäts-Anerkennungsreglementes (MAR).
-2 Zusätzlich wird die Note für das Fach Sport eingetragen. Der Konvent bestimmt
-die weiteren Fächer, bei denen ebenfalls Noten eingetragen werden.
-3 … *
 
 5
 
 413.226
+§ 21
 
-RRV Maturitätsabteilung an den thurgauischen Kantonsschulen
+MKV
+
+Einsichtsrecht
+
+Die Schülerinnen und Schüler haben das Recht, nach Bekanntgabe der Prüfungsergebnisse in ihre Prüfungsarbeiten Einsicht zu nehmen.
+1
+
+§ 22
+Maturitätszeugnis
+1 Form und Inhalt des Maturitätszeugnisses richten sich nach Artikel 20 des Reglements der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom
+16. Januar 1995 (MAR) in der Fassung vom 21. Juni 20181). *
+2 Zusätzlich werden die Noten für folgende Fächer eingetragen: *
+1. * Wirtschaft und Recht
+2. * Informatik
+3. * Sport
+3 … *
+4 Der Konvent kann weitere Fächer bestimmen, bei denen Noten eingetragen werden. *
 
 4. Übergangs- und Schlussbestimmungen
 § 23 *
 Übergangsbestimmungen
-1 Diese Verordnung gilt für alle ab Schuljahr 2008/09 ins erste Semester eintretenden Schülerinnen und Schüler.
-2 Das Ergänzungsfach Informatik wird ab 1. August 2008 auch Schülerinnen und
-Schülern, die vor dem 1. August 2008 eingetreten sind, angeboten.
-3 Die Maturitätsprüfung wird letztmals im Sommer 2011 nach altem Recht durchgeführt.
-§ 24
-
-...1)
-
-§ 25
-Inkrafttreten
-1 Diese Verordnung tritt am 1. August 1999 in Kraft und gilt für alle ab Schuljahr
-1997/1998 ins erste Semester eingetretenen Schülerinnen und Schüler. Für die Maturitätsprüfungen wird sie erstmals am Ende des Schuljahres 2000/2001 angewendet.
-
-. Anhang 2)
+1 Die Änderungen von § 1, § 2 Absatz 3, 4 und 5, § 3, § 5, § 6 und § 22 Absatz 2 und
+4 sowie des Anhangs gelten für alle ab Schuljahr 2020/2021 ins erste Semester eintretenden Schülerinnen und Schüler. *
+2–3 … *
+§ 24–25 * …
 
 1)
-2)
 
 6
 
-Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1429.
-Aufgehoben gemäss RRV vom 15. April 2003, in Kraft gesetzt auf den 1. August 2003.
-
-RRV Maturitätsabteilung an den thurgauischen Kantonsschulen
+Rechtssammlung EDK Nr. 4.2.1.1; http://edudoc.ch/record/38112/files/VO_MAR_d.pdf.
 
 413.226
+
+MKV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
+§1
+§ 1 Abs. 1
+§ 1 Abs. 2
 §2
+§2
+§ 2 Abs. 3
+§ 2 Abs. 3, 7.
+§ 2 Abs. 3, 8.
+§ 2 Abs. 4
+§ 2 Abs. 5
+§3
+§ 3 Abs. 1
+§ 3 Abs. 1bis
 § 3 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 2, 4bis.
+§ 3 Abs. 2, 10.
+§ 3 Abs. 3
+§ 5 Abs. 1
+§ 6 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 2
 § 11 Abs. 1
@@ -333,13 +357,39 @@ Erlass
 § 19 Abs. 1, 1.
 § 19 Abs. 1, 2.
 § 20
+§ 22 Abs. 1
+§ 22 Abs. 2
+§ 22 Abs. 2, 1.
+§ 22 Abs. 2, 2.
+§ 22 Abs. 2, 3.
 § 22 Abs. 3
+§ 22 Abs. 4
 § 23
+§ 23 Abs. 1
 
 Beschluss
 06.07.1999
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 12.02.2008
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 15.04.2003
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 11.12.2007
 12.02.2008
 02.03.2004
@@ -353,13 +403,39 @@ Beschluss
 12.02.2008
 12.02.2008
 12.02.2008
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
 12.02.2008
+25.06.2019
 12.02.2008
+25.06.2019
 
 Inkrafttreten
 01.08.1999
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2008
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2003
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2008
 01.08.2008
 01.06.2004
@@ -373,11 +449,37 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2008
+01.08.2020
 01.08.2008
+01.08.2020
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -393,13 +495,39 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
+eingefügt
+geändert
 geändert
 
 Amtsblatt
 ABl. 27/1999
+26/2019
+26/2019
+26/2019
+26/2019
 7/2008
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
 18/2003
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
 7/2008
 10/2004
 7/2008
@@ -409,7 +537,187 @@ ABl. 27/1999
 7/2008
 7/2008
 7/2008
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
 7/2008
+26/2019
 7/2008
+26/2019
 
 7
+
+413.226
+Element
+§ 23 Abs. 2
+§ 23 Abs. 3
+§ 24
+§ 25
+Anhang 1
+
+8
+
+MKV
+
+Beschluss
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+25.06.2019
+
+Inkrafttreten
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+
+Amtsblatt
+26/2019
+26/2019
+26/2019
+26/2019
+26/2019
+
+413.226
+
+MKV
+
+Anhang
+Kantonale Rahmenstundentafel Maturitätsabteilung
+Minimum in
+Semesterlektionen
+
+MAR auf
+Minimum
+
+MAR-Soll
+
+33.9%
+
+30-40%
+
+30.8%
+
+27-37%
+
+12.5%
+
+10-20%
+
+6.3%
+
+5-10%
+
+16.5%
+
+15-25%
+
+Grundlagenfächer und obligatorische Fächer
+Deutsch
+
+28
+
+Französisch
+
+25
+
+Englisch
+
+23
+
+Mathematik
+
+28
+
+Biologie
+
+10
+
+Chemie
+
+10
+
+Physik
+
+13
+
+Informatik
+
+8
+
+Geschichte
+
+16
+
+Geographie
+
+8
+
+Wirtschaft und Recht
+
+4
+
+Bildnerisches Gestalten
+
+7
+
+Musik
+
+7
+
+Wahlbereich
+Schwerpunktfach
+
+23
+
+Ergänzungsfach
+
+11
+
+Maturaarbeit
+
+3 (*)
+
+Einführung in die Maturaarbeit
+
+0
+
+Ergänzungen
+Sport
+
+24
+
+Religionslehre/Philosophie
+
+0
+
+Total ohne Ergänzungen für
+MAR-%
+
+224
+
+100%
+
+1
+
+413.226
+
+MKV
+
+Das Gesamttotal über alle Fächer muss 272 Semesterlektionen betragen.
+(*) Schülerarbeitszeit, aufgeführt wegen des MAR; sind nicht Teil der Stundentafel
+und des Gesamttotals.
+Eine 0 bedeutet, dass die Schule das Fach führen kann, aber nicht muss.
+
+2
