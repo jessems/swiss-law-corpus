@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.115"
 title: "Verordnung zur geleiteten Schule"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.115/versions/2751/show_as_json"
+version: "2020-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.115/versions/2849/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/136"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur geleiteten Schule
 
-Vom 23.11.2005 (Stand 01.01.2020)
+Vom 23.11.2005 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,33 +25,36 @@ beschliesst:
 
 ###### § 1 Geltungsbereich, Zweck
 
-<sup>1</sup> Diese Verordnung regelt für den Bereich Kindergarten und Volksschule die Details zur Schul-, Kreisschulpflege und Schulleitung, zur Mitwirkung der Lehrpersonen sowie zur externen Schulevaluation. \*
+<sup>1</sup> Diese Verordnung regelt für die Volksschule die Details zur Schul-, Kreisschulpflege und Schulleitung, zur Mitwirkung der Lehrpersonen, zur Aufsicht sowie zur kantonalen Qualitätskontrolle. \*
 
-<sup>2</sup> Sie bezweckt den Aufbau und die Stärkung der geleiteten Schule und die damit verbundene Weiterentwicklung der Schulqualität in den Bereichen Organisation, Unterricht und Personal.
+<sup>2</sup> Sie bezweckt die Stärkung der geleiteten Schule und die damit verbundene Weiterentwicklung der Schul- und Unterrichtsqualität. \*
 
-###### § 2 Merkmale der geleiteten Schule
+###### § 2 \* …
 
-<sup>1</sup> Mit der geleiteten Schule werden für die Umsetzung Qualitätsansprüche definiert, namentlich zur Schulführung und zum schulinternen Qualitätsmanagement. \*
+###### § 2a \* Qualitätsansprüche
 
-- a) \* …
-- b) \* …
-- c) \* …
-- d) \* …
-- e) \* …
+<sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) definiert Qualitätsansprüche an die Schulen, insbesondere in den Bereichen
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport formuliert dazu Standards und überprüft deren Einhaltung.
+- a) Schulführung,
+- b) Ressourceneinsatz,
+- c) Umgang mit Vielfalt,
+- d) internes Qualitätsmanagement,
+- e) Schul- und Unterrichtsklima,
+- f) Arbeitsklima,
+- g) Elternkontakte,
+- h) Einhaltung kantonaler Vorschriften.
 
 ###### § 3 Leistungsvereinbarungen
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann zum Erreichen der Qualitätsansprüche und zur Aus- und Weiterbildung von Schulleiterinnen und Schulleitern Leistungsvereinbarungen mit pädagogischen Hochschulen oder anderen fachlich ausgewiesenen Institutionen abschliessen. \*
+<sup>1</sup> Das BKS kann zum Erreichen und zur Prüfung der Qualitätsansprüche sowie zur Aus- und Weiterbildung von Schulleiterinnen und Schulleitern Leistungsvereinbarungen mit pädagogischen Hochschulen oder anderen fachlich ausgewiesenen Institutionen abschliessen. \*
 
-<sup>2</sup> Zum Aufbau und Betrieb einer Stelle für externe Schulevaluation wird eine Leistungsvereinbarung mit der pädagogischen Hochschule der Fachhochschule Nordwestschweiz abgeschlossen.
+<sup>2</sup> … \*
 
 ###### § 4 Beiträge an die Qualitätssicherung
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann im Rahmen seines Budgets den Gemeinden beziehungsweise Gemeindeverbänden für den Aufbau des schulinternen Qualitätsmanagements finanzielle Unterstützung gewähren. Der Betrieb des schulinternen Qualitätsmanagements wird im Rahmen des Aufwands für die Schulleitungen finanziell unterstützt.
+<sup>1</sup> Das BKS kann im Rahmen seines Budgets den Gemeinden beziehungsweise Gemeindeverbänden für den Aufbau des schulinternen Qualitätsmanagements finanzielle Unterstützung gewähren. Der Betrieb des schulinternen Qualitätsmanagements wird im Rahmen des Aufwands für die Schulleitungen finanziell unterstützt. \*
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport gibt Standards vor. Die Schulleitung entscheidet in Absprache mit der Schulpflege über die Verwendung dieser Beiträge und erstattet jeweils am Ende eines Schuljahrs Bericht.
+<sup>2</sup> Das BKS gibt Standards vor. Die Schulleitung entscheidet in Absprache mit der Schulpflege über die Verwendung dieser Beiträge und erstattet jeweils am Ende eines Schuljahrs Bericht. \*
 
 # 2. Schulpflege und Kreisschulpflege
 
@@ -85,7 +88,7 @@ beschliesst:
 - d) \* Festlegung von Leitlinien bezüglich der Förderung von Schülerinnen und Schülern mit besonderen Bedürfnissen,
 - e) \* längerfristige Entwicklungsziele und Mehrjahresplanung.
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport kann bei der Schulpflege die entsprechenden Unterlagen einfordern und Auflagen an die Aus- und Weiterbildung der Schulleiterinnen und Schulleiter machen.
+<sup>2</sup> Das BKS kann bei der Schulpflege die entsprechenden Unterlagen einfordern und Auflagen an die Aus- und Weiterbildung der Schulleiterinnen und Schulleiter machen. \*
 
 <sup>3</sup> Es stellt die notwendigen Arbeitsinstrumente zur Verfügung und vermittelt Fachpersonen.
 
@@ -111,33 +114,46 @@ beschliesst:
 
 # 5. Aufsicht \*
 
-## 5.1. Allgemeines
+## 5.1. … \*
 
 ###### § 13 \* …
 
 ###### § 14 Auskünfte und Akteneinsicht \*
 
-<sup>1</sup> Die Mitarbeitenden des Departements Bildung, Kultur und Sport haben das Recht, unmittelbar von Lehrpersonen, Schulleitungen, Schulpflegen, Eltern sowie Schülerinnen und Schülern die für ihre Arbeit erforderlichen Auskünfte zu verlangen, Einblick in die einschlägigen Unterlagen zu nehmen und diesbezüglich direkte Weisungen an die betroffenen Personen zu erteilen. \*
+<sup>1</sup> Die Mitarbeitenden des BKS sowie des beauftragten Dritten gemäss § 3 haben das Recht, die für ihre Arbeit erforderlichen Auskünfte und Unterlagen von folgenden Personen zu verlangen: \*
+
+- a) \* Lehrpersonen,
+- b) \* Schulleitungen und Schulpflegen,
+- c) \* Eltern,
+- d) \* Schülerinnen und Schülern.
 
 <sup>2</sup> … \*
+
+###### § 14a \* Datengrundlagen
+
+<sup>1</sup> Das BKS kann zur Wahrnehmung seiner Aufsichtsfunktion insbesondere folgende Daten bearbeiten oder durch Dritte bearbeiten lassen:
+
+- a) Daten zur Anstellung von Lehrpersonen und Schulleitungen,
+- b) Daten zur Ressourcierung der Volksschule,
+- c) statistische Daten und Auswertungen,
+- d) anonymisierte Ergebnisse aus vergleichenden Leistungstests von Schülerinnen und Schülern,
+- e) Daten aus Befragungen von Lehrpersonen, Schulleitungen, Schulpflegen, Eltern, Schülerinnen und Schülern sowie allenfalls weiterer Anspruchsgruppen der Volksschule.
 
 ## 5.2. … \*
 
 ###### § 15 \* …
 
-###### § 16 Schulaufsicht
-
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann die Umsetzung von Massnahmen überprüfen, die aus dem Bericht der externen Schulevaluation abgeleitet und von der Schulpflege beschlossen worden sind. \*
+###### § 16 \* …
 
 ###### § 17 \* …
 
-###### § 18 Massnahmen
+###### § 18 Aufsichtsmassnahmen \*
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport kann in begründeten Fällen \*
+<sup>1</sup> Das BKS kann insbesondere \*
 
 - a) \* bei der zuständigen Schulleitung und der Schulpflege einen schriftlichen Bericht einholen,
-- b) \* besondere Massnahmen anordnen,
-- c) der zuständigen Anstellungsbehörde Massnahmen im Rahmen der arbeitsrechtlichen Vorgaben bis hin zur Auflösung von Anstellungsverhältnissen empfehlen.
+- b) \* besondere Massnahmen anordnen, einschliesslich Anordnungen zur Wiederherstellung des rechtmässigen Zustands sowie Ersatzvornahmen.
+- c) \* …
 
 <sup>2</sup> … \*
 
@@ -147,80 +163,55 @@ beschliesst:
 
 ###### § 20 \* …
 
-# 6. Externe Schulevaluation
+# 6. Kantonale Qualitätskontrolle \*
 
-###### § 21 Modalität und Grundlagen
+###### § 21 Allgemeines \*
 
-<sup>1</sup> Die Schulen werden in der Regel im Abstand von 4 bis 6 Jahren evaluiert. Die Schulpflege kann im Einverständnis mit der Schulleitung und den Lehrpersonen dafür zulasten der Gemeinde einen kürzeren Rhythmus vorsehen.
+<sup>1</sup> Die Schulen werden in der Regel im Abstand von 5 Jahren auf die Einhaltung der Qualitätsansprüche gemäss § 2a geprüft. \*
 
-<sup>2</sup> Die zu evaluierenden Schulen werden jährlich vom Departement Bildung, Kultur und Sport bestimmt.
+<sup>2</sup> Die zu prüfenden Schulen werden jährlich vom BKS bestimmt. \*
 
-<sup>3</sup> Grundlagen der externen Schulevaluation sind die in der Leistungsvereinbarung gemäss § 3 Abs. 2 festzuhaltenden Vorgaben des Departements Bildung, Kultur und Sport sowie die von der Schule vorgenommenen Standortbestimmungen und/oder schulinternen Evaluationen.
+<sup>3</sup> Das BKS sowie die von ihm beauftragten Dritten gemäss § 3 (Prüfteams) ziehen insbesondere die Daten gemäss § 14a als Grundlagen bei. \*
 
-###### § 22 Organisation
+###### § 21a \* Standardisierte Prüfung
 
-<sup>1</sup> Die Stelle für externe Schulevaluation setzt Evaluationsteams ein, die sich zusammensetzen aus
+<sup>1</sup> Das BKS prüft die Schulen nach einem standardisierten Prozess.
 
-- a) Personen der Stelle für externe Schulevaluation,
-- b) \* …
-- c) Personen aus dem Kreis der Lehrerschaft, der Schulleitung und der Schulpflege anderer Schulen, wobei nicht jede dieser Funktionen vertreten sein muss.
+<sup>2</sup> Besteht der Verdacht auf Qualitätsdefizite kann das BKS die vertiefte Prüfung einer Schule anordnen.
 
-<sup>2</sup> Sie kann bei Bedarf weitere Personen zuziehen. \*
+###### § 21b \* Vertiefte Prüfung
 
-<sup>3</sup> Es dürfen keine personellen und funktionellen Verflechtungen der Mitglieder mit den Personen der zu evaluierenden Schule vorhanden sein. \*
+<sup>1</sup> Die vertiefte Prüfung einer Schule wird durch ein vom BKS beauftragtes Prüfteam gemäss § 3 durchgeführt.
 
-###### § 23 Rechte der Evaluationsteams
+<sup>2</sup> Das Prüfteam erstattet dem BKS einen detaillierten schriftlichen Bericht zu den Ergebnissen der vertieften Prüfung.
 
-<sup>1</sup> Die Mitglieder des Evaluationsteams haben das Recht, unmittelbar von Schulpflegen, Schulleitungen und vom Lehrerkollegium die für ihre Tätigkeit erforderlichen Auskünfte zu verlangen sowie Einblick in die einschlägigen Unterlagen zu nehmen.
+###### § 21c \* Begleitete Defizitaufarbeitung und Nachkontrolle
 
-<sup>2</sup> Die Evaluationsteams können im Rahmen der externen Schulevaluation vergleichende Leistungstests durchführen oder Ergebnisse aus vergleichenden Leistungstests beiziehen.
+<sup>1</sup> Das BKS ordnet die Begleitung einer Schule bei der Defizitaufarbeitung an, wenn eine vertiefte Prüfung erhebliche Qualitätsdefizite ergab.
 
-###### § 24 Berichterstattung
+<sup>2</sup> Nach Beendigung der begleiteten Defizitaufarbeitung prüft das BKS im Rahmen einer Nachkontrolle, ob die Qualitätsdefizite behoben sind. Es kann ein Prüfteam gemäss § 3 beauftragen.
 
-<sup>1</sup> Die Berichterstattung erfolgt in einem rechenschaftsorientierten und in einem entwicklungsorientierten Teil. Der rechenschaftsorientierte Teil kann drei verschiedene Zustände ausweisen: \*
+###### § 21d \* Ausserordentliche Prüfung
 
-- a) \* Funktionsfähigkeit,
-- b) \* Gefährdung der Funktionsfähigkeit,
-- c) \* Funktionsstörung.
+<sup>1</sup> Bestehen begründete Hinweise auf erhebliche Qualitätsdefizite an einer Schule, kann das BKS jederzeit eine ausserordentliche Prüfung anordnen. Es kann eine vertiefte Prüfung gemäss § 21b anordnen.
 
-<sup>2</sup> Die externe Schulevaluation informiert Schulpflege und Schulleitung sowie das Departement Bildung, Kultur und Sport über die Evaluationsergebnisse und erstattet anschliessend einen detaillierten schriftlichen Bericht. Bei Funktionsstörungen informieren die Evaluationsteams auch die Lehrpersonen direkt. Der Anspruch auf Zugang zum gesamten Evaluationsbericht ist für die vorgenannten Personen gewährleistet. \*
+###### § 22 \* …
 
-<sup>3</sup> … \*
+###### § 23 \* …
 
-<sup>4</sup> … \*
+###### § 24 \* …
 
-###### § 24a \* Information des Departements
+###### § 24a \* …
 
-<sup>1</sup> Die Stelle für externe Schulevaluation erstattet dem Departement Bildung, Kultur und Sport regelmässig einen zusammenfassenden Bericht mit Empfehlungen.
+###### § 25 \* …
 
-<sup>2</sup> Sie informiert das Departement Bildung, Kultur und Sport in der Regel nach erfolgter Evaluation über die Ergebnisse des rechenschaftsorientierten Teils der jeweiligen Schule. Bei Funktionsstörungen ist der Bericht mit dringenden Empfehlungen zu versehen.
+###### § 26 \* …
 
-###### § 25 Schulevaluationskommission
+###### § 27 Information der Öffentlichkeit \*
 
-<sup>1</sup> Die Schulevaluationskommission setzt sich zusammen aus:
+<sup>1</sup> … \*
 
-- a) einem Mitglied des Erziehungsrats (Vorsitz),
-- b) zwei Mitarbeitenden des Departements Bildung, Kultur und Sport;
-- c) einem Mitglied der Vereinigung aargauischer Schulpflegepräsidentinnen und -präsidenten (VASP),
-- d) einem Mitglied des Verbands Schulleiterinnen und Schuleiter Kanton Aargau (VSLAG),
-- e) einem Mitglied des aargauischen Lehrerinnen- und Lehrer-Verbands (alv),
-- f) der Leiterin beziehungsweise des Leiters der Stelle für externe Schulevaluation mit beratender Stimme.
-
-<sup>2</sup> Die Schulevaluationskommission behandelt Einwendungen der Schulen, die sich gegen die im Bericht dargelegten Evaluationsergebnisse richten, und gibt Empfehlungen ab.
-
-###### § 26 Massnahmen; ausserordentliche Schulevaluation
-
-<sup>1</sup> Werden Funktionsstörungen festgestellt, legen Schulpflege und Schulleitung ihre aufgrund des Evaluationsberichts geplanten Massnahmen dem Departement Bildung, Kultur und Sport zur Genehmigung vor. In der Regel findet innerhalb von zwei Jahren eine Nachevaluation statt. \*
-
-<sup>2</sup> Das Departement Bildung, Kultur und Sport kann zusätzliche Massnahmen anordnen, wenn Schulpflege und Schulleitung die festgestellten Qualitätsmängel nicht von sich aus zu beheben vermögen. \*
-
-<sup>3</sup> Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulevaluationskommission oder der betreffenden Schulpflege selber eine ausserordentliche Schulevaluation zur Überprüfung der Massnahmenumsetzung anordnen. \*
-
-###### § 27 Weitergabe und Veröffentlichung von Berichten
-
-<sup>1</sup> Die Schulpflege hat als öffentliches Organ die Verfügungsmacht über die Evaluationsberichte und ist verantwortliche Behörde im Sinne des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^3]. \*
-
-<sup>2</sup> Sie informiert die Öffentlichkeit in geeigneter Weise über die Ergebnisse des rechenschaftsorientierten Teils der Evaluation. \*
+<sup>2</sup> Die Schulpflege informiert die Öffentlichkeit in geeigneter Weise über die Ergebnisse einer standardisierten, vertieften oder ausserordentlichen Prüfung. \*
 
 # 7. Schluss- und Übergangsbestimmungen
 
@@ -228,15 +219,7 @@ beschliesst:
 
 ###### § 29 \* …
 
-###### § 30 Anpassung geltenden Rechts
-
-<sup>1</sup> Die Verordnung über die Volksschule vom 29. April 1985[^4] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
-
-<sup>2</sup> Die Verordnung über die Abschlussprüfung an den Bezirksschulen und den ordentlichen Übertritt an die Mittelschulen (Verordnung Bezirksschulabschlussprüfung, V BAP) vom 13. November 1972[^5] wird wie folgt geändert:
-
-*Text im betreffenden Erlass eingefügt.*
+###### § 30 \* …
 
 ###### § 31 Inkrafttreten
 
@@ -325,6 +308,46 @@ Dr. Grünenfelder
 | 20.03.2019 | 01.01.2020 | § 8 Abs. 1, lit. c) | geändert | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 8 Abs. 1, lit. d) | geändert | 2019/6-01 |
 | 20.03.2019 | 01.01.2020 | § 8 Abs. 1, lit. e) | eingefügt | 2019/6-01 |
+| 12.06.2019 | 01.08.2020 | § 1 Abs. 1 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 1 Abs. 2 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 2 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 2a | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 3 Abs. 1 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 3 Abs. 2 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 4 Abs. 1 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 4 Abs. 2 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 8 Abs. 2 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | Titel 5.1. | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 14 Abs. 1 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 14 Abs. 1, lit. a) | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 14 Abs. 1, lit. b) | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 14 Abs. 1, lit. c) | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 14 Abs. 1, lit. d) | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 14a | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 16 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 18 | Titel geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 18 Abs. 1 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 18 Abs. 1, lit. b) | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 18 Abs. 1, lit. c) | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | Titel 6. | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 21 | Titel geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 21 Abs. 1 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 21 Abs. 2 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 21 Abs. 3 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 21a | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 21b | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 21c | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 21d | eingefügt | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 22 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 23 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 24 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 24a | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 25 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 26 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 27 | Titel geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 27 Abs. 1 | aufgehoben | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 27 Abs. 2 | geändert | 2020/1-01 |
+| 12.06.2019 | 01.08.2020 | § 30 | aufgehoben | 2020/1-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -332,13 +355,21 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 23.11.2005 | 01.01.2006 | Erstfassung | 2005 S. 726 |
 | § 1 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 1 Abs. 1 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 1 Abs. 2 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 2 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | § 2 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 2 Abs. 1, lit. a) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. c) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. d) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 2 Abs. 1, lit. e) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
+| § 2a | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
 | § 3 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 3 Abs. 1 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 3 Abs. 2 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
+| § 4 Abs. 1 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 4 Abs. 2 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
 | § 8 | 20.03.2019 | 01.01.2020 | Titel geändert | 2019/6-01 |
 | § 8 Abs. 1 | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 8 Abs. 1, lit. a) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
@@ -346,30 +377,55 @@ Dr. Grünenfelder
 | § 8 Abs. 1, lit. c) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 8 Abs. 1, lit. d) | 20.03.2019 | 01.01.2020 | geändert | 2019/6-01 |
 | § 8 Abs. 1, lit. e) | 20.03.2019 | 01.01.2020 | eingefügt | 2019/6-01 |
+| § 8 Abs. 2 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
 | § 10 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 | § 11 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 | Titel 5. | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| Titel 5.1. | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | § 13 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 13 Abs. 4 | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 232 |
 | § 13 Abs. 4 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 | § 14 | 26.10.2016 | 01.01.2017 | Titel geändert | 2016/7-28 |
 | § 14 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 14 Abs. 1 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 14 Abs. 1, lit. a) | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
+| § 14 Abs. 1, lit. b) | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
+| § 14 Abs. 1, lit. c) | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
+| § 14 Abs. 1, lit. d) | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
 | § 14 Abs. 2 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
+| § 14a | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
 | Titel 5.2. | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 15 | 17.12.2014 | 01.08.2015 | aufgehoben | 2014/6-22 |
+| § 16 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | § 16 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 17 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
+| § 18 | 12.06.2019 | 01.08.2020 | Titel geändert | 2020/1-01 |
 | § 18 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 18 Abs. 1 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
 | § 18 Abs. 1, lit. a) | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 18 Abs. 1, lit. b) | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 18 Abs. 1, lit. b) | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 18 Abs. 1, lit. c) | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | § 18 Abs. 2 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | Titel 5.3. | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 19 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 20 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
+| Titel 6. | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 21 | 12.06.2019 | 01.08.2020 | Titel geändert | 2020/1-01 |
+| § 21 Abs. 1 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 21 Abs. 2 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 21 Abs. 3 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
+| § 21a | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
+| § 21b | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
+| § 21c | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
+| § 21d | 12.06.2019 | 01.08.2020 | eingefügt | 2020/1-01 |
+| § 22 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | § 22 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 22 Abs. 2 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 22 Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 22 Abs. 3 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
+| § 23 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
+| § 24 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | § 24 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 24 Abs. 1, lit. a) | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
 | § 24 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
@@ -381,19 +437,23 @@ Dr. Grünenfelder
 | § 24 Abs. 3 | 26.10.2016 | 01.01.2017 | aufgehoben | 2016/7-28 |
 | § 24 Abs. 4 | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-33 |
 | § 24a | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
+| § 24a | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
+| § 25 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
+| § 26 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | § 26 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
 | § 26 Abs. 1 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 26 Abs. 2 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
 | § 26 Abs. 3 | 26.10.2016 | 01.01.2017 | geändert | 2016/7-28 |
+| § 27 | 12.06.2019 | 01.08.2020 | Titel geändert | 2020/1-01 |
 | § 27 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-33 |
+| § 27 Abs. 1 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | § 27 Abs. 2 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-33 |
+| § 27 Abs. 2 | 12.06.2019 | 01.08.2020 | geändert | 2020/1-01 |
 | § 28 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 | § 29 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
+| § 30 | 12.06.2019 | 01.08.2020 | aufgehoben | 2020/1-01 |
 | Anhang 1 | 17.11.2010 | 01.01.2011 | Inhalt geändert | 2010/5-33 |
 | Anhang 1 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-08 |
 
 [^1]: SAR 401.100
 [^2]: SAR 411.250
-[^3]: SAR 150.700
-[^4]: AGS Bd. 11 S. 489, 577; Bd. 12 S. 101; Bd. 13 S. 9, 135, 529; Bd. 14 S. 101; 1996 S. 119; 1998 S. 181; 2000 S. 81; 2002 S. 188, 422; 2003 S. 251; 2004 S. 68, 260, 306; 2005 S. 270 (SAR 421.311)
-[^5]: AGS Bd. 8. S. 341; Bd. 9 S. 197; Bd. 10 S. 153, 687; Bd. 11 S. 169; Bd. 12 S. 253; Bd. 14 S. 467; 1998 S. 185; 1999 S. 127 (SAR 421.751)
