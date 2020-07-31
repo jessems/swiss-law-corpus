@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2019-02-25"
-source: "https://zh.odat.ch/cc/413.21-104.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/413.21-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -190,7 +190,9 @@ Die Leistungen der Schülerinnen und Schüler werden in Zeugnissen mit Noten bew
 
 ###### § 17 Unterrichtsbesuch
 
-Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern sowie an den übrigen obligatorischen Schulveranstaltungen teilzunehmen.
+<sup>1</sup> Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern sowie an den übrigen obligatorischen Schulveranstaltungen teilzunehmen.
+
+<sup>2</sup> Die Verordnung regelt das Absenzenwesen, die Gewährung von Jokertagen und die Dispensation vom Unterricht.[^12]
 
 ###### § 18 Schulgemeinschaft
 
@@ -244,7 +246,7 @@ Die Schülerinnen und Schüler können grundsätzlich nach freier Wahl an eine S
 
 <sup>1</sup> Der Bildungsrat erlässt auf Antrag der Schulkommission den Lehrplan, welcher die Ziele und die Stundentafel der obligatorischen Fächer festlegt.
 
-<sup>2</sup> Für Schülerinnen und Schüler, die im Anschluss an die Primarschule in eine kantonale Mittelschule aufgenommen wurden, findet in der 1. oder 2. Klasse eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltsführung, Werken und Nähen in der Form eines dreiwöchigen Internatskurses statt.[^12]
+<sup>2</sup> Für Schülerinnen und Schüler, die im Anschluss an die Primarschule in eine kantonale Mittelschule aufgenommen wurden, findet in der 1. oder 2. Klasse eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltsführung, Werken und Nähen in der Form eines dreiwöchigen Internatskurses statt.[^13]
 
 <sup>3</sup> Das Freifachangebot wird von der Schulleitung bestimmt.
 
@@ -260,7 +262,7 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>2</sup> Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen den Mittelschulen und übernimmt Koordinationsaufgaben.
 
-###### § 30a[^13] Mitwirkung der Lehrerschaft
+###### § 30a[^14] Mitwirkung der Lehrerschaft
 
 <sup>1</sup> Die an einer Mittelschule unterrichtenden Lehrpersonen bilden die Lehrpersonenkonferenz der Mittelschulen. Diese führt höchstens zwei Versammlungen jährlich während der Unterrichtszeit durch.
 
@@ -271,9 +273,9 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 - 1. zu Änderungen wesentlicher gesetzlicher Grundlagen,
 - 2. zu neuen Schulkonzepten.
 
-## F. Ausgleich behinderungsbedingter Erschwernisse[^14]
+## F. Ausgleich behinderungsbedingter Erschwernisse[^15]
 
-###### § 30b[^14]
+###### § 30b[^15]
 
 <sup>1</sup> Der Kanton trägt die Kosten zum Ausgleich behinderungsbedingter Erschwernisse für Schülerinnen und Schüler kantonaler Mittelschulen mit Wohnsitz im Kanton Zürich für:
 
@@ -285,15 +287,15 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>3</sup> Über die Finanzierung von Massnahmen mit Kostenfolge entscheidet die für das Bildungswesen zuständige Direktion. Über Massnahmen ohne Kostenfolge und über die Verwendung von Hilfsmitteln entscheidet die Schulleitung.
 
-## G.[^15] Finanzen
+## G.[^16] Finanzen
 
 ###### § 31 Finanzierung
 
 <sup>1</sup> Der Betrieb der kantonalen Mittelschulen wird leistungsbezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert finanziert.
 
-<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^16]
+<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^17]
 
-<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^16]
+<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^17]
 
 ###### § 32 Benutzungsgebühren
 
@@ -331,7 +333,7 @@ Die Errichtung und Führung nichtstaatlicher Mittelschulen bedarf der Bewilligun
 
 <sup>3</sup> Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr erfüllt sind.
 
-###### § 37[^17] Finanzielle Leistungen
+###### § 37[^18] Finanzielle Leistungen
 
 <sup>1</sup> Der Kanton kann an nichtstaatliche Mittelschulen mit schweizerisch anerkannten Abschlüssen für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
 
@@ -339,7 +341,7 @@ Die Errichtung und Führung nichtstaatlicher Mittelschulen bedarf der Bewilligun
 
 <sup>3</sup> Die für das Bildungswesen zuständige Direktion verfügt die Höhe der Subvention und legt die Auflagen fest. Sie erhält Einblick in die Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung erlassen.
 
-###### § 38[^17] Aufsicht
+###### § 38[^18] Aufsicht
 
 Nichtstaatliche Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse anbieten, unterstehen der Aufsicht des Kantons.
 
@@ -349,7 +351,7 @@ Die Regelung gemäss § 11 a über den Entzug des Lehrdiploms und die Unterricht
 
 # 4. Teil: Rechtspflege
 
-###### § 39[^18] Rechtspflege
+###### § 39[^19] Rechtspflege
 
 <sup>1</sup> Entscheide der Schulorgane kantonaler Mittelschulen unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem Rekurs an die für das Bildungswesen zuständige Direktion.
 
@@ -376,10 +378,10 @@ Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze aufgehoben:
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^19]
-- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^19]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^20]
+- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^20]
 
-###### § 43[^16] Übergangsbestimmung
+###### § 43[^17] Übergangsbestimmung
 
 Die Beiträge gemäss § 31 Abs. 3 werden bis Ende 2004 zur Hälfte erhoben.
 
@@ -394,11 +396,12 @@ Die Beiträge gemäss § 31 Abs. 3 werden bis Ende 2004 zur Hälfte erhoben.
 [^9]: LS 413.211.
 [^10]: Eingefügt durch G vom 3. Februar 2014 (OS 69, 309; ABl 2013-07-05). In Kraft seit 1. August 2014.
 [^11]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
-[^12]: Fassung gemäss G vom 27. August 2012 (OS 71, 170; ABl 2011, 1302). In Kraft seit 1. August 2016.
-[^13]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
-[^14]: Eingefügt durch G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
-[^15]: Fassung gemäss G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
-[^16]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^17]: In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^18]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^19]: Text siehe OS 55, 432.
+[^12]: Eingefügt durch G vom 16. April 2018 (OS 75, 348; ABl 2017-05-26). In Kraft seit 1. August 2020.
+[^13]: Fassung gemäss G vom 27. August 2012 (OS 71, 170; ABl 2011, 1302). In Kraft seit 1. August 2016.
+[^14]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^15]: Eingefügt durch G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
+[^16]: Fassung gemäss G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
+[^17]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^18]: In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^19]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^20]: Text siehe OS 55, 432.
