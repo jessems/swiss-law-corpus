@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2020-05-15"
-source: "https://www.lexfind.ch/tolv/188300/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 542a
 Studien- und Prüfungsordnung
 für die Bachelor- und Masterstufe der Kulturund Sozialwissenschaftlichen Fakultät
 der Universität Luzern
-vom 29. Juni 2016 (Stand 15. Mai 2020)
+vom 29. Juni 2016 (Stand 1. August 2020)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -249,7 +249,8 @@ Im Rahmen integrierter Studiengänge können fächerübergreifend organisierte S
 2
 
 Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen
-geregelt.
+geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen
+Fakultät, welche die Lehrveranstaltung anbietet. *
 
 § 19
 
@@ -308,7 +309,8 @@ Studienprogramme belegt werden.
 2
 
 Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen
-geregelt.
+geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen
+Fakultät, welche die Lehrveranstaltung anbietet. *
 
 § 24
 1
@@ -535,6 +537,10 @@ ersetzt werden. *
 
 Eine Wiederholung einer nicht bestandenen Seminarveranstaltung ist möglich, sofern
 diese zu einem späteren Zeitpunkt noch einmal angeboten wird. Falls sie nicht angeboten wird, kann sie durch eine äquivalente Seminarveranstaltung, d. h. im Sinne der jeweiligen Wegleitungen, ersetzt werden.
+4
+
+Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät,
+welche die Lehrveranstaltung anbietet. *
 
 10
 
@@ -550,6 +556,10 @@ endgültige Ausschluss aus der betreffenden Studienrichtung bzw. dem betreffende
 2
 
 Weitere Gründe für einen Studienausschluss sind in den §§ 38 und 42 geregelt.
+
+3
+
+Bei interfakultären Studiengängen können abweichende Ausschlussregelungen in Wegleitungen festgelegt werden. *
 
 § 36
 
@@ -595,6 +605,10 @@ Orientierungsgespräch
 Funktion: Das Orientierungsgespräch bildet den Abschluss der Assessmentstufe im Bachelorstudium und soll die Studierenden hinsichtlich ihrer Eignung zum Studium orientieren.
 1
 
+Nr. 542a
+
+11
+
 2
 
 Modalitäten:
@@ -603,12 +617,7 @@ Das Orientierungsgespräch findet in den Fächerstudiengängen im Major statt.
 b.
 Die Modalitäten des Orientierungsgespräches für die integrierten Studiengänge
 sind in Wegleitungen geregelt.
-
-Nr. 542a
 c.
-
-11
-
 Organisation und Überprüfung der Orientierungsgespräche regeln die einzelnen
 Seminare bzw. Studiengangleitungen.
 
@@ -653,17 +662,16 @@ Alle Bestandteile des Bachelor- und Masterverfahrens können jeweils höchstens 
 Bachelor- und Masterverfahren gelten als endgültig nicht bestanden, wenn:
 a.
 die Abschlussarbeit nach dem zweiten Versuch erneut nicht bestanden ist,
-b.
-die mündliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist, oder
-c.
-die schriftliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist.
 
 12
 
 Nr. 542a
 
+b.
+die mündliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist, oder
+c.
+die schriftliche Prüfung nach dem zweiten Versuch erneut nicht bestanden ist.
 3
-
 Das Nichtbestehen des Abschlussverfahrens hat zur Folge, dass die Kandidatin oder
 der Kandidat in der betreffenden Studienrichtung oder den betreffenden Studienrichtungen endgültig abgewiesen wird.
 
@@ -830,30 +838,41 @@ Masterarbeit, zehnfach gewichtet: 10/20
 5.
 mündliche Masterprüfung, vierfach gewichtet: 4/20
 dbis. * Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich
-die Gesamtnote wie folgt:
-1.
-eine benotete Masterseminararbeit im Modul Philosophie, zweifach gewichtet: 2/12
-2.
-eine benotete Masterseminararbeit im Modul Politikwissenschaft, zweifach
-gewichtet: 2/12
-3.
-zwei benotete Vorlesungsprüfungen im Modul Ökonomie, jeweils einfach
-gewichtet: 2/12
-4.
-Masterarbeit sechsfach gewichtet: 6/12
+die Gesamtnote, je nach Wahl der Fächerkombination im Vertiefungsmodul und
+des gesetzten Schwerpunktes, wie folgt:
+1. * Philosophie und Politikwissenschaft (Variante 1 gemäss Wegleitung KSF)
+1.1. * zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/12
+1.2. * Masterarbeit, fünffach gewichtet: 5/12
+1.3. * Verteidigung der Masterarbeit, einfach gewichtet: 1/12
+2. * Philosophie oder Politikwissenschaft als Schwerpunktfach und Ökonomie
+(Varianten 2 und 3 gemäss Wegleitung KSF)
+2.1. * zwei benotete Masterseminararbeiten, jeweils einfach gewichtet: 2/12
+2.2. * alle an der Wirtschaftswissenschaftlichen Fakultät erbrachten benoteten
+Studienleistungen, nach Credits gewichteter Durchschnitt, vierfach gewichtet: 4/12
+
+Nr. 542a
+
+15
+
+2.3. * Masterarbeit, fünffach gewichtet: 5/12
+2.4. * Verteidigung der Masterarbeit, einfach gewichtet: 1/12
+3. * Ökonomie als Schwerpunktfach und Philosophie oder Politikwissenschaft
+(gemäss Wegleitung WF)
+3.1. * zwei benotete Masterseminararbeiten, jeweils einfach gewichtet: 2/12
+3.2. * alle an der Wirtschaftswissenschaftlichen Fakultät erbrachten benoteten
+Studienleistungen, nach Credits gewichteter Durchschnitt, sechsfach
+gewichtet: 6/12
+3.3. * schriftliche Masterarbeit, vierfach gewichtet: 4/12
+4. * …
 dter. * Beim integrierten Studiengang Lucerne Master in Computational Social Sciences
 (LUMACSS) errechnet sich die Gesamtnote wie folgt:
 1.
 zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
 2.
 Masterarbeit, zehnfach gewichtet: 10/20
-
-Nr. 542a
-
-15
-
 3.
 mündliche Masterprüfung (Verteidigung), vierfach gewichtet: 4/20
+e.
 Bei spezialisierten, fachspezifischen, Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den jeweiligen Verordnungen festgelegt.
 ebis. * Wird bei einem Fächerstudiengang der Major mit einem externen Minor ergänzt,
 so errechnet sich die Gesamtnote wie folgt:
@@ -873,7 +892,6 @@ schriftliche Masterprüfung, zweifach gewichtet: 2/3
 f.
 Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss
 die Zusammensetzung der Gesamtnote fest.
-e.
 
 § 47
 
@@ -882,13 +900,16 @@ Das Diplom bestätigt den erfolgreichen Abschluss eines Bachelor- oder Masterstu
 1
 
 2
+3
 
 Das Diplom wird von der Dekanin oder dem Dekan unterzeichnet.
 
-3
-
 Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium und zu den in den
 Prüfungen, den Seminarveranstaltungen und den Arbeiten erzielten Einzelbewertungen.
+
+16
+
+Nr. 542a
 
 § 48
 
@@ -913,18 +934,12 @@ Prädikate
 
 a. *
 b. *
-
-Bei einem Durchschnitt von 5.75–6.00: summa cum laude,
-Bei einem Durchschnitt von 5.25–5.74: insigni cum laude,
-
-16
-
-Nr. 542a
-
 c. *
 d. *
 e. *
 
+Bei einem Durchschnitt von 5.75–6.00: summa cum laude,
+Bei einem Durchschnitt von 5.25–5.74: insigni cum laude,
 Bei einem Durchschnitt von 4.75–5.24: magna cum laude,
 Bei einem Durchschnitt von 4.25–4.74: cum laude,
 Bei einem Durchschnitt von 4.00–4.24: rite.
@@ -946,7 +961,19 @@ nach den Bestimmungen des Universitätsgesetzes5 und des Gesetzes über die Verw
 
 2
 
+4
+5
+6
+
 Die Beschwerdefrist beträgt 30 Tage.
+
+SRL Nr. 544
+SRL Nr. 539
+SRL Nr. 40
+
+Nr. 542a
+
+17
 
 § 52
 
@@ -969,21 +996,6 @@ Vor dem 1. August 2011 begonnene Studien werden unter den Bestimmungen der Studi
 
 Vor dem 1. August 2016 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom
 26. Januar 2011, inklusive Änderungen vom 25. April 2012, weitergeführt und beendet.
-
-4
-5
-6
-7
-
-SRL Nr. 544
-SRL Nr. 539
-SRL Nr. 40
-G 2011 113 (SRL Nr. 542a)
-
-Nr. 542a
-
-17
-
 4
 
 Die Änderung vom 28. Juni 2017 gilt für Studienbeginn ab 1. August 2017. Zulassungen zum Masterstudiengang Philosophy, Politics and Economics sind ab dem 1. August
@@ -1005,6 +1017,10 @@ Inkrafttreten
 Die Studien- und Prüfungsordnung tritt am 1. August 2016 in Kraft. Sie ist zu veröffentlichen.
 1
 
+7
+
+G 2011 113 (SRL Nr. 542a)
+
 18
 
 Nr. 542a
@@ -1013,6 +1029,8 @@ Nr. 542a
 Element
 Erlass
 § 10 Abs. 4
+§ 18 Abs. 2
+§ 23 Abs. 2
 § 27 Abs. 1
 § 30 Abs. 1, a.
 § 30 Abs. 1, b.
@@ -1022,6 +1040,8 @@ Erlass
 § 33
 § 33 Abs. 3
 § 34 Abs. 2
+§ 34 Abs. 4
+§ 35 Abs. 3
 § 40 Abs. 2
 § 41 Abs. 2
 § 46 Abs. 1, a., 4.
@@ -1032,6 +1052,21 @@ Erlass
 § 46 Abs. 2, c., 1.
 § 46 Abs. 2, d., 2.
 § 46 Abs. 2, dbis.
+§ 46 Abs. 2, dbis.
+§ 46 Abs. 2, dbis., 1.
+§ 46 Abs. 2, dbis., 1.1.
+§ 46 Abs. 2, dbis., 1.2.
+§ 46 Abs. 2, dbis., 1.3.
+§ 46 Abs. 2, dbis., 2.
+§ 46 Abs. 2, dbis., 2.1.
+§ 46 Abs. 2, dbis., 2.2.
+§ 46 Abs. 2, dbis., 2.3.
+§ 46 Abs. 2, dbis., 2.4.
+§ 46 Abs. 2, dbis., 3.
+§ 46 Abs. 2, dbis., 3.1.
+§ 46 Abs. 2, dbis., 3.2.
+§ 46 Abs. 2, dbis., 3.3.
+§ 46 Abs. 2, dbis., 4.
 § 46 Abs. 2, dter.
 § 46 Abs. 2, ebis.
 § 46 Abs. 2, eter.
@@ -1049,6 +1084,8 @@ Erlass
 Beschlussdatum
 29.06.2016
 11.05.2020
+06.07.2020
+06.07.2020
 28.06.2017
 28.06.2017
 28.06.2017
@@ -1058,6 +1095,8 @@ Beschlussdatum
 25.04.2018
 25.04.2018
 28.06.2017
+06.07.2020
+06.07.2020
 28.06.2017
 28.06.2017
 28.06.2017
@@ -1068,6 +1107,21 @@ Beschlussdatum
 28.06.2017
 28.06.2017
 28.06.2017
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
 27.03.2019
 27.03.2019
 27.03.2019
@@ -1085,6 +1139,8 @@ Beschlussdatum
 Inkrafttreten
 01.08.2016
 15.05.2020
+01.08.2020
+01.08.2020
 01.08.2017
 01.08.2017
 01.08.2017
@@ -1094,6 +1150,8 @@ Inkrafttreten
 01.05.2018
 01.05.2018
 01.08.2017
+01.08.2020
+01.08.2020
 01.08.2017
 01.08.2017
 01.08.2017
@@ -1104,6 +1162,21 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1127,9 +1200,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1140,6 +1217,21 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1157,6 +1249,8 @@ eingefügt
 Fundstelle G
 G 2016 127
 G 2020-036
+G 2020-064
+G 2020-064
 G 2017-077
 G 2017-077
 G 2017-077
@@ -1166,6 +1260,8 @@ G 2017-077
 G 2018-031
 G 2018-031
 G 2017-077
+G 2020-064
+G 2020-064
 G 2017-077
 G 2017-077
 G 2017-077
@@ -1176,6 +1272,21 @@ G 2017-077
 G 2017-077
 G 2017-077
 G 2017-077
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
 G 2019-014
 G 2019-014
 G 2019-014
@@ -1230,6 +1341,25 @@ Beschlussdatum
 27.03.2019
 11.05.2020
 11.05.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
 
 Inkrafttreten
 01.08.2016
@@ -1266,6 +1396,25 @@ Inkrafttreten
 01.08.2019
 15.05.2020
 15.05.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -1302,6 +1451,25 @@ Erlass
 § 53 Abs. 4bis
 § 10 Abs. 4
 § 53 Abs. 4ter
+§ 18 Abs. 2
+§ 23 Abs. 2
+§ 34 Abs. 4
+§ 35 Abs. 3
+§ 46 Abs. 2, dbis.
+§ 46 Abs. 2, dbis., 1.
+§ 46 Abs. 2, dbis., 1.1.
+§ 46 Abs. 2, dbis., 1.2.
+§ 46 Abs. 2, dbis., 1.3.
+§ 46 Abs. 2, dbis., 2.
+§ 46 Abs. 2, dbis., 2.1.
+§ 46 Abs. 2, dbis., 2.2.
+§ 46 Abs. 2, dbis., 2.3.
+§ 46 Abs. 2, dbis., 2.4.
+§ 46 Abs. 2, dbis., 3.
+§ 46 Abs. 2, dbis., 3.1.
+§ 46 Abs. 2, dbis., 3.2.
+§ 46 Abs. 2, dbis., 3.3.
+§ 46 Abs. 2, dbis., 4.
 
 Änderung
 Erstfassung
@@ -1338,6 +1506,25 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 
 Fundstelle G
 G 2016 127
@@ -1374,3 +1561,22 @@ G 2019-014
 G 2019-014
 G 2020-036
 G 2020-036
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
+G 2020-064
