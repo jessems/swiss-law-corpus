@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "74"
 title: "Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2012-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/74/versions/2693/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/74/versions/3606/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11354"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Besoldungsordnung<br>für die Lehrpersonen und die Fachpersonen der schulischen 
 
 (BOL)
 
-vom 02.05.2005 (Stand 01.01.2012)
+vom 02.05.2005 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -83,6 +83,7 @@ beschliesst:
 | B | Tertiärstufe | 26–31 |
 | C | Sekundarstufe II | 21–26 |
 | D | obligatorische Schulzeit | 8–24 |
+| E \* | Musikschullehrpersonen kommunale Musikschulen | 18–20 |
 
 <sup>2</sup> An der Universität sind der Rektor oder die Rektorin, die Dekaninnen und Dekane, die Professorinnen und Professoren und die weiteren Dozierenden den Lohnklassen 26–35 zugeordnet. Der Regierungsrat regelt auf Antrag des Universitätsrates das Nähere.
 
@@ -115,6 +116,7 @@ K 2005 1122 | G 2005 117
 | Erlass | 02.05.2005 | 01.08.2006 | Erstfassung | K 2005 1122 \| G 2005 117 |
 | § 1 | 12.09.2011 | 01.01.2012 | geändert | G 2011 287 |
 | § 2 | 12.09.2011 | 01.01.2012 | geändert | G 2011 287 |
+| § 2 Abs. 1, Tabelle, "E" | 18.02.2019 | 01.08.2020 | eingefügt | G 2019-018 |
 | § 3 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 287 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -125,6 +127,7 @@ K 2005 1122 | G 2005 117
 | 12.09.2011 | 01.01.2012 | § 1 | geändert | G 2011 287 |
 | 12.09.2011 | 01.01.2012 | § 2 | geändert | G 2011 287 |
 | 12.09.2011 | 01.01.2012 | § 3 | aufgehoben | G 2011 287 |
+| 18.02.2019 | 01.08.2020 | § 2 Abs. 1, Tabelle, "E" | eingefügt | G 2019-018 |
 
 [^1]: SRL Nr. 51
 [^2]: GR 2005 611
