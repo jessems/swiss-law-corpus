@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/134300/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais
 d'enseignement (Convention BEJUNE)
-du 01.07.2015 (état au 01.08.2019)
+du 01.07.2015 (état au 01.08.2020)
 
 Le Conseil-exécutif du Canton de Berne, Le Gouvernement de la République
 et Canton du Jura, Le Conseil d'Etat de la République et canton de Neuchâtel,
@@ -337,10 +337,24 @@ Elle est également disponible sur Internet à l’adresse suivante:
 http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles >
 Fréquentation d’une école extracantonale > Conventions sur les contributions
 aux frais d'enseignement
+Art. A1-5 *
+1
+La modification des 12/16/17 février 2020 de l’annexe à la Convention BEJUNE est uniquement publiée sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
 
 439.15-1
 
 8
+
+Direction de l’instruction publique et de la culture du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet à l’adresse suivante:
+http://www.erz.be.ch > Formation professionnelle > Ecoles professionnelles >
+Fréquentation d’une école extracantonale > Conventions sur les contributions
+aux frais d'enseignement
+
 Neuchâtel, le 6 juillet 2015
 Au nom du Conseil d’Etat,
 la présidente: Monika Maire-Hefti
@@ -364,12 +378,14 @@ Décision
 05.04.2017
 20.04.2018
 28.01.2019
+17.02.2020
 
 Entrée en vigueur
 01.08.2015
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 
 Elément
 
@@ -381,8 +397,10 @@ Texte législatif
 Art. A1-2
 Art. A1-3
 Art. A1-4
+Art. A1-5
 
 première version
+introduit
 introduit
 introduit
 introduit
@@ -391,6 +409,7 @@ introduit
 17-037
 18-046
 19-024
+20-045
 
 439.15-1
 
@@ -405,17 +424,20 @@ Texte législatif
 Art. A1-2
 Art. A1-3
 Art. A1-4
+Art. A1-5
 
 01.07.2015
 05.04.2017
 20.04.2018
 28.01.2019
+17.02.2020
 
 Entrée en vigueur
 01.08.2015
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 
 Modification
 
@@ -425,8 +447,10 @@ première version
 introduit
 introduit
 introduit
+introduit
 
 15-51
 17-037
 18-046
 19-024
+20-045
