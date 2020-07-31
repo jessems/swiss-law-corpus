@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2013-08-19"
-source: "https://www.lexfind.ch/tolv/119721/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Schulkommission teilnehmende Personen.
 § 5. 1 Die Mitglieder der Schulkommission haben Antrags- und Beschlüsse
 Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
 
-1. 10. 13 - 82
+1. 10. 20 - 110
 
 1
 
@@ -126,7 +126,7 @@ Jahren; Wiederwahl ist zweimal möglich.
 § 13. Der Gesamtkonvent beschliesst insbesondere über den Zuständigkeit
 Schulbetrieb betreffende Regelungen, sofern diese nicht in die Kompetenzen der Schulleitung, der Schulkommission oder anderer übergeordneter Behörden eingreifen.
 
-1. 10. 13 - 82
+1. 10. 20 - 110
 
 3
 
@@ -191,26 +191,34 @@ sorgen durch die Umteilung von Schülerinnen und Schülern untereinander für de
 Umteilung, wenn keine Einigung erzielt werden kann. Massgebend
 sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
 
-6. Finanzen6
-§ 20 a.6 1 Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes3 Kostenbeitrag
-werden vom Mittelschul- und Berufsbildungsamt bei den für das Ober- der Gemeinden
-stufenschulwesen zuständigen Gemeinden erhoben.
-2 Bei der Berechnung der Freigrenze von 5 Prozent werden nur
-Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen
-berücksichtigt.
-3 Als in einer Gemeinde wohnhaft gelten Schülerinnen und Schüler, deren tatsächlicher Aufenthaltsort in der Gemeinde ist.
-4 Die Beiträge berechnen sich aufgrund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei
-den Mittelschulen, bereinigt um die Abgänge nach der Probezeit.11
-5 Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
-§ 20 b.8 Die Bildungsdirektion regelt die Entschädigung für die Entschädigung
-Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
+6. Absenzen, Dispensationen und Jokertage12
+§ 21.13 §§ 22–35 gelten nicht für die Kantonale Maturitätsschule für Geltungsbereich
+Erwachsene.
+§ 22.13 1 Eine Abwesenheit gilt als Absenz, wenn eine Schülerin Absenzen
+oder ein Schüler dem Unterricht ganz oder teilweise fernbleibt:
+a. Grundsatz
+a. aus unvorhersehbaren Gründen,
+b. bei einer nicht gewährten Dispensation,
+c. bei einem abgelehnten Jokertag.
+2 Als entschuldigt gilt eine Absenz, für welche die Schülerin oder
+der Schüler einen Entschuldigungsgrund nachweisen kann.
+§ 23.13 1 Als Entschuldigungsgründe gelten:
+b. Entschuldigungsgründe
+a. eine Krankheit oder ein Unfall,
+b. aussergewöhnliche Ereignisse im persönlichen Umfeld,
+c. besondere Ereignisse ausserhalb des Einflussbereichs der Schülerinnen und Schüler.
+2 Die Schulleitung kann im Einzelfall weitere besondere Umstände
+als Entschuldigungsgründe anerkennen.
+§ 24.13 1 Möchte eine Schülerin oder ein Schüler dem Unterricht Dispensationen
+aus vorhersehbaren Gründen fernbleiben, ersucht sie oder er vorgängig a. Grundsatz
+um Dispensation.
+2 Die Schulleitung oder die von ihr bezeichnete Stelle dispensiert
+Schülerinnen und Schüler bei Vorliegen eines Dispensationsgrunds für
+einen bestimmten Zeitraum vom Besuch des Unterrichts, eines Fachs
+oder Teilen davon. Sie berücksichtigt dabei die persönlichen, familiären
+und schulischen Verhältnisse.
 
-7. Übergangs- und Schlussbestimmungen
-§ 21. Lehrpersonen kantonaler Mittelschulen, denen der Regie- Professortitel
-rungsrat gestützt auf § 197 des Unterrichtsgesetzes4 den Titel einer
-Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
-
-1. 10. 13 - 82
+1. 10. 20 - 110
 
 5
 
@@ -218,20 +226,137 @@ Professorin oder eines Professors verliehen hat, können diesen weiterhin führe
 
 Mittelschulverordnung
 
+3 Eine vollständige Dispensation von promotionsrelevanten Fächern
+ist nicht zulässig.
+
+b. Dispensationsgründe
+
+§ 25.12 1 Als Dispensationsgründe gelten:
+a. vorhersehbare Abwesenheiten im Zusammenhang mit einer Krankheit oder einem Unfall,
+b. aussergewöhnliche Ereignisse im persönlichen Umfeld,
+c. hohe Feiertage oder besondere Anlässe religiöser oder konfessioneller Art,
+d. Vorbereitung und aktive Teilnahme an bedeutenden kulturellen
+und sportlichen Anlässen,
+e. aussergewöhnlicher Förderbedarf von besonderen schulischen,
+künstlerischen oder sportlichen Begabungen,
+f. Informationsveranstaltungen von Einrichtungen der Tertiärstufe,
+Schnupperlehren oder ähnliche Anlässe für die Berufsvorbereitung,
+g. Militär-, ziviler Ersatz-, Zivilschutz- und Feuerwehrdienst.
+2 Die Schulleitung kann im Einzelfall weitere besondere Umstände
+als Dispensationsgründe anerkennen.
+
+Gesuch
+a. Form
+
+§ 26.12 1 Schülerinnen und Schüler reichen das Gesuch um Entschuldigung einer Absenz oder um Dispensation schriftlich und unterzeichnet der Schulleitung oder der von ihr bezeichneten Stelle ein und
+legen die von der Schulleitung bezeichneten Unterlagen bei.
+2 Sie geben im Gesuch den Entschuldigungs- oder Dispensationsgrund an.
+3 Bis zur Volljährigkeit ist das Gesuch durch die Inhaberin oder
+den Inhaber der elterlichen Sorge oder andere Erziehungsberechtigte
+zu unterzeichnen.
+
+b. ärztliches
+Zeugnis
+
+§ 27.12 1 Bleiben Schülerinnen und Schüler dem Unterricht wegen
+Krankheit oder Unfall fern, reichen sie mit dem Gesuch ein ärztliches
+Zeugnis ein bei
+a. einer Abwesenheit von mehr als vier Tagen,
+b. kurzen, sich wiederholenden Abwesenheiten,
+c. einer Abwesenheit an einer Abschlussprüfung.
+2 Die Schulleitung kann eine Untersuchung bei einer von ihr bezeichneten Vertrauensärztin oder einem von ihr bezeichneten Vertrauensarzt anordnen, wenn begründete Zweifel an der Richtigkeit des ärztlichen Zeugnisses bestehen.
+
+6
+
+Mittelschulverordnung
+
+413.211
+
+§ 28.12 Schülerinnen und Schüler reichen das Gesuch ein bei
+a. Absenzen, sobald es die Umstände erlauben,
+b. Dispensationen mindestens 14 Tage im Voraus.
+
+c. Frist
+
+§ 29.12 Die Schulleitung oder die von ihr bezeichnete Stelle ent- d. Entscheid
+scheidet über das Gesuch schriftlich.
+§ 30.12 1 Schülerinnen und Schüler können dem Unterricht wäh- Jokertage
+rend zweier Tage pro Schuljahr ohne Vorliegen von Dispensationsgrün- a. Grundsatz
+den fernbleiben (Jokertage).
+2 Jeder bezogene Jokertag gilt als ganzer Tag, auch wenn an jenem
+Tag der Unterricht nur während eines Halbtages stattfindet.
+3 Nicht bezogene Jokertage verfallen am Ende jedes Schuljahres.
+§ 31.12 1 Schülerinnen und Schüler teilen der Schulleitung oder der b. Mitteilung
+von ihr bezeichneten Stelle den Bezug eines Jokertages mindestens
+14 Tage im Voraus schriftlich mit.
+2 Bis zur Volljährigkeit ist die Mitteilung durch die Inhaberin oder
+den Inhaber der elterlichen Sorge oder andere Erziehungsberechtigte
+zu unterzeichnen.
+§ 32.12 1 Die Schulleitung kann bestimmen, dass bei besonderen c. Sperrtage
+Veranstaltungen wie Sporttagen oder Projektwochen keine Jokertage
+bezogen werden können.
+2 Schülerinnen und Schüler dürfen an Schultagen, an denen sie Abschlussprüfungen ablegen oder ihre Abschlussarbeit präsentieren, keine
+Jokertage beziehen.
+3 Die Schulleitung teilt die Sperrtage zu Beginn jedes Semesters mit.
+§ 33.12 Die Schulleitung oder die von ihr bezeichnete Stelle teilt der d. Ablehnung
+Schülerin oder dem Schüler eine Ablehnung schriftlich mit.
+§ 34.12 Das Zeugnis enthält keine Angaben zu Absenzen, Dispen- Vermerk
+sationen und Jokertagen. Davon ausgenommen ist der Vermerk, dass im Zeugnis
+eine Schülerin oder ein Schüler von einem Fach vollständig dispensiert
+worden ist.
+§ 35.12 1 Schülerinnen und Schüler, die den Unterricht wegen einer Nachholen von
+Absenz, einer Dispensation oder eines Jokertages verpassen, holen den Unterrichtsstoff
+und Leistungsversäumten Unterrichtsstoff selbstständig nach.
+beurteilungen
+2 Sie holen Leistungsbeurteilungen vor oder nach. Die zuständige
+Lehrperson kann Ausnahmen gewähren.
+
+1. 10. 20 - 110
+
+7
+
+413.211
+
+Mittelschulverordnung
+
+7.14 Finanzen
+Kostenbeitrag
+der Gemeinden
+
+§ 36.6, 14 1 Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes3
+werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
+2 Bei der Berechnung der Freigrenze von 5 Prozent werden nur
+Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen
+berücksichtigt.
+3 Als in einer Gemeinde wohnhaft gelten Schülerinnen und Schüler, deren tatsächlicher Aufenthaltsort in der Gemeinde ist.
+4 Die Beiträge berechnen sich aufgrund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei
+den Mittelschulen, bereinigt um die Abgänge nach der Probezeit.11
+5 Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
+
+Entschädigung
+
+§ 37.8, 14 Die Bildungsdirektion regelt die Entschädigung für die
+Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
+
+8.14 Übergangs- und Schlussbestimmungen
+Professortitel
+
+§ 38.14 Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes4 den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin
+führen.
+
 Zugehörigkeit
 zum
 Gesamtkonvent
 
-§ 22. Bis zur Überführung der Anstellungsverhältnisse der Lehrpersonen gemäss § 15 der Mittel- und Berufsschullehrerverordnung2
-gelten für die Teilnahme der Lehrpersonen die bisherigen Konventsordnungen der Schulen.
+§ 39.14 Bis zur Überführung der Anstellungsverhältnisse der Lehrpersonen gemäss § 15 der Mittel- und Berufsschullehrerverordnung2 gelten für die Teilnahme der Lehrpersonen die bisherigen Konventsordnungen der Schulen.
 
 Amtszeitbeschränkung
 
-§ 23. Die für die Anwendung der Amtszeitbeschränkung massgebliche Amtszeit beginnt mit dem Frühlingssemester 2000.
+§ 40.14 Die für die Anwendung der Amtszeitbeschränkung massgebliche Amtszeit beginnt mit dem Frühlingssemester 2000.
 
 Inkrafttreten
 
-§ 24. Diese Verordnung tritt auf Beginn des Frühlingssemesters
+§ 41.14 Diese Verordnung tritt auf Beginn des Frühlingssemesters
 2000 in Kraft.
 
 1
@@ -239,8 +364,18 @@ Inkrafttreten
 OS 56, 58.
 LS 413.111.
 3 LS 413.21.
-4 Aufgehoben.
-5 Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
+2
+
+8
+
+Mittelschulverordnung
+
+413.211
+
+4
+
+Aufgehoben.
+Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
 6 Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit
 1. Januar 2004.
 7 Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit
@@ -253,6 +388,14 @@ seit 1. August 2012.
 In Kraft seit 1. Januar 2013.
 11 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 257; ABl 2013-06-07). In Kraft
 seit 19. August 2013.
-2
+12 Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft
+seit 1. August 2020.
+13 Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05). In Kraft
+seit 1. August 2020.
+14 Nummerierung gemäss RRB vom 27. Mai 2020 (OS 75, 349; ABl 2020-06-05).
+In Kraft seit 1. August 2020.
+5
 
-6
+1. 10. 20 - 110
+
+9
