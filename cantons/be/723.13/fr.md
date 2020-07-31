@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "723.13"
 title: "Dekret über das Normalbaureglement"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/107827/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/242560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20376"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Décret
 concernant le règlement-norme sur les constructions * (DRN)
-du 10.02.1970 (état au 01.04.2017)
+du 10.02.1970 (état au 01.08.2020)
 
 Le Grand Conseil du canton de Berne,
 en vertu des articles 15, 16 et 111, premier alinéa, de la loi du 7 juin 1970 sur
@@ -28,8 +28,9 @@ Art. 1
 Principe
 1
 Le règlement-norme sur les constructions est applicable aux communes rurales qui connaissent un développement limité en matière de construction et
-que la Direction de la justice, des affaires communales et des affaires ecclésiastiques, en application de l'article 67 de la loi sur les constructions 2) (LC), a
-provisoirement dispensées des tâches liées à l'aménagement local. *
+que la Direction de l’intérieur et de la justice, en application de l'article 67 de la
+loi sur les constructions2) (LC), a provisoirement dispensées des tâches liées à
+l'aménagement local. *
 2
 
 Lorsque les prescriptions communales ne traitent pas d'un fait important en
@@ -62,13 +63,13 @@ Art. 3
 Validité de dispositions de droit privé en tant que droit communal
 sur les constructions
 1
-Les dispositions relatives au droit de voisinage qui figurent dans la loi sur l'introduction du Code civil 1) et qui concernent les murs de soutènement, les clôtures et l'exécution des murs coupe-feu sont applicables en tant que dispositions communales de droit public.
+Les dispositions relatives au droit de voisinage qui figurent dans la loi sur l'introduction du Code civil3) et qui concernent les murs de soutènement, les clôtures et l'exécution des murs coupe-feu sont applicables en tant que dispositions communales de droit public.
 
 2 Conditions requises pour le droit de construire
 Art. 4 *
 Régime du permis
 1
-La loi sur les constructions2) et le décret sur le permis de construire3) déterminent les projets de constructions pour lesquels un permis de construire est
+La loi sur les constructions4) et le décret sur le permis de construire5) déterminent les projets de constructions pour lesquels un permis de construire est
 nécessaire.
 2
 
@@ -95,13 +96,13 @@ d
 il n'existe aucune interdiction de construire, ni restriction ou entrave à la
 construction au sens de l'article 6.
 2
-Les dérogations au sens des articles 27 ss et 81 ss de la loi sur les construc tions4) sont réservées.
+Les dérogations au sens des articles 27 ss et 81 ss de la loi sur les constructions6) sont réservées.
 3
 
-1)
-2)
 3)
 4)
+5)
+6)
 
 …*
 
@@ -119,23 +120,23 @@ Interdiction de construire, restriction et entrave à la construction *
 1
 Les bâtiments et installations ne doivent pas mettre en danger la sécurité et la
 santé des personnes, ni menacer les choses. Conformément à l'article 6 de la
-loi sur les constructions1), leur réalisation dans les zones de danger est en principe interdite. *
+loi sur les constructions7), leur réalisation dans les zones de danger est en principe interdite. *
 2
 
 Les projets doivent être conformes aux dispositions relatives à la protection
 de l'environnement et aux prescriptions de la législation sur l'énergie, et leur
 mode de construction doit satisfaire aux besoins des handicapés (art. 22 et 23
-LC2)). *
+LC8)). *
 3
 
-Dans les zones de nuisances (art. 87 LC 3)), les logements et les bâtiments
+Dans les zones de nuisances (art. 87 LC9)), les logements et les bâtiments
 dont les usagers sont sensibles aux nuisances (hôpitaux, foyers, écoles, etc.)
 ne peuvent être construits que si des mesures de protection suffisantes sont
 prises. *
 4
 
-Sont réservées les entraves à la construction dues à la mise à l'enquête publique de nouveaux plans ou prescriptions (art. 36, 2e al. LC 4)) ou à une zone
-réservée (art. 62 LC5)). *
+Sont réservées les entraves à la construction dues à la mise à l'enquête publique de nouveaux plans ou prescriptions (art. 36, 2e al. LC10)) ou à une zone
+réservée (art. 62 LC11)). *
 
 3 Modes d'utilisation pour les constructions
 Art. 7
@@ -144,7 +145,7 @@ Zone à bâtir *
 Sont réputés zone à bâtir le territoire délimité comme tel par le plan de zones
 et, à défaut de ce plan – mais jusqu'au 31 décembre 1987 au plus tard –, les
 terrains à bâtir délimités provisoirement sur la base de l'ancien droit (art. 67, 2e
-al. LC6)). *
+al. LC12)). *
 2
 
 L'affectation de la zone à bâtir est l'habitation, l'agriculture traditionnelle et l'artisanat villageois usuel (affectation mixte). *
@@ -155,19 +156,19 @@ les édifices relevant d'un autre mode d'utilisation ne seront tolérés que s'i
 peuvent être intégrés dans l'ensemble existant sans en altérer notablement
 l'unité.
 
-1)
-2)
-3)
-4)
-5)
-6)
+7)
 
 RSB 721.0
 RSB 721.0
 RSB 721.0
+10)
 RSB 721.0
+11)
 RSB 721.0
+12)
 RSB 721.0
+8)
+9)
 
 723.13
 
@@ -193,11 +194,13 @@ La définition et l'utilisation de l'aire forestière sont réglementées par la
 2
 
 L'utilisation à des fins de constructions des eaux et de leurs rives est régie par
-l'article 11 de la loi sur les constructions1), dans la mesure où la loi sur les rives
-des lacs et des rivières2) n'est pas applicabls.
+l'article 11 de la loi sur les constructions13), dans la mesure où la loi sur les rives
+des lacs et des rivières14) n'est pas applicabls.
 3
 
-Les projets de construction sont en principe interdits sur les territoires sans affectation propre (haute montagne, champs de névé, rochers, éboulis). Les dérogations au sens des articles 81 ss de la loi sur les constructions 3) sont réservées.
+Les projets de construction sont en principe interdits sur les territoires sans
+affectation propre (haute montagne, champs de névé, rochers, éboulis). Les
+dérogations au sens des articles 81 ss de la loi sur les constructions 15) sont réservées.
 
 4 Manière de bâtir et degré d’affectation *
 Art. 10 *
@@ -208,29 +211,28 @@ La longueur des bâtiments non agricoles et de rangées de maisons, annexes
 2
 
 La construction en ordre contigu ou presque contigu est autorisée dans les limites de la liberté de conception au sens de l'article 75 de la loi sur les
-constructions4).
+constructions16).
 Art. 11
 Degré d'utilisation *
 1
-Le degré d'utilisation est déterminé par les prescriptions relatives aux dimensions autorisées des bâtiments ainsi qu'aux distances à la limite et entre bâti ments. *
-2
+Le degré d'utilisation est déterminé par les prescriptions relatives aux dimensions autorisées des bâtiments ainsi qu'aux distances à la limite et entre bâtiments. *
+2–3
 
-1)
-2)
-3)
-4)
+13)
 
 …*
+
 RSB 721.0
 RSB 704.1
+15)
 RSB 721.0
+16)
 RSB 721.0
+14)
 
 5
-3
 
 723.13
-…*
 
 5 Distances
 Art. 12 *
@@ -239,7 +241,7 @@ Distance à la limite
 Pour les constructions qui font saillie au-dessus du terrain de référence, une
 distance minimale à la limite de trois mètres doit être respectée; elle est de six
 mètres pour la façade la plus longue exposée au soleil. Si la façade la plus
-longue exposée au soleil ne peut être définie, par exemple dans le cas d’im meubles de forme approximativement carrée ou irrégulière, ou lorsque les
+longue exposée au soleil ne peut être définie, par exemple dans le cas d’immeubles de forme approximativement carrée ou irrégulière, ou lorsque les
 pièces d’habitation ou de travail sont orientées dans le sens est-ouest, l’autorité de police des constructions décide à quel côté, à l’exception de la façade
 nord, s’applique la grande distance à la limite. *
 2
@@ -270,16 +272,16 @@ même bien-fonds, elle est calculée comme si une limite les séparait.
 
 Pour les annexes et les petites constructions au sens de l’article 12, alinéa 3,
 il y a lieu d'observer une distance minimale de 2 mètres entre les bâtiments. *
-
-723.13
-
-6
-
 Art. 14
 Constructions rapprochées
 1
 Avec l'accord écrit du voisin, une construction peut être autorisée à une distance à la limite inférieure, à la condition que soit observée la distance entre
 bâtiments prescrite à l'article 13.
+
+723.13
+
+6
+
 2
 
 Les annexes et les petites constructions au sens de l’article 12, alinéa 3,
@@ -295,7 +297,7 @@ Distance par rapport aux routes publiques
 1
 La distance d'un ouvrage par rapport à la voie publique et les constructions et
 éléments de constructions tolérés dans les limites de cette distance sont régis
-par les dispositions de la loi du 4 juin 2008 sur les routes (LR) 1). *
+par les dispositions de la loi du 4 juin 2008 sur les routes (LR)17). *
 
 6 Hauteur des façades, combles aménagés, attique *
 Art. 17 *
@@ -307,7 +309,7 @@ Hauteur des façades *
 1
 Il convient de distinguer entre la façade gouttereau et la façade pignon.
 Lorsque le toit est plat, la hauteur de la façade gouttereau seule est déterminante; celle-ci est mesurée jusqu’à l’arête supérieure du garde-corps lorsque le
-toit est accessible et jusqu’à l’arête supérieure du bord du toit dans le cas in verse. *
+toit est accessible et jusqu’à l’arête supérieure du bord du toit dans le cas inverse. *
 2
 
 La hauteur de la façade gouttereau est de sept mètres; celle de la façade pignon, de dix mètres. L’alinéa 3 est réservé. *
@@ -317,8 +319,13 @@ La hauteur autorisée peut être majorée d’un mètre pour la façade aval d�
 bâtiment sur pente. La pente est définie comme une inclinaison du terrain de
 référence qui, mesurée à l’intérieur du plan du bâtiment, est au minimum de dix
 pour cent. *
+4
 
-1)
+Les silos agricoles et industriels, ainsi que tout autre bâtiment de cette nature,
+peuvent avoir une hauteur de 13 mètres, si leur superficie au sol n’est pas supérieure à 60 m². La hauteur est mesurée du terrain de référence au point le
+plus élevé du toit. *
+
+17)
 
 RSB 732.11
 
@@ -326,11 +333,6 @@ RSB 732.11
 
 723.13
 
-4
-
-Les silos agricoles et industriels, ainsi que tout autre bâtiment de cette nature,
-peuvent avoir une hauteur de 13 mètres, si leur superficie au sol n’est pas supérieure à 60 m². La hauteur est mesurée du terrain de référence au point le
-plus élevé du toit. *
 Art. 19 *
 Combles aménagés; attique
 1
@@ -372,10 +374,6 @@ Dans les zones présentant un type de construction traditionnel, l'implantation
 des nouvelles constructions et l'orientation de leur faîtage seront adaptées à la
 tradition.
 
-723.13
-
-8
-
 8 Aménagement des abords *
 Art. 22
 Aménagement des abords, aires de loisirs, places de jeux
@@ -383,10 +381,15 @@ Aménagement des abords, aires de loisirs, places de jeux
 Les abords des bâtiments (espaces extérieurs) et installations doivent être
 aménagés de telle sorte que le tout s'intègre bien dans le paysage et dans le
 milieu bâti; ils doivent en outre répondre aux besoins des utilisateurs. *
+
+723.13
+
+8
+
 2
 
 L'aménagement des aires de loisirs et des places de jeux est régi par l'article
-15 de la loi sur les constructions1). *
+15 de la loi sur les constructions18). *
 3
 
 Les espaces du milieu bâti, non utilisés à des fins de construction doivent être
@@ -409,7 +412,7 @@ de l'entrée de la maison. *
 2
 
 L'obligation d'aménager des places de stationnement pour véhicules à moteur
-et deux-roues est régie par les articles 16 et 17 de la loi sur les constructions 2).
+et deux-roues est régie par les articles 16 et 17 de la loi sur les constructions19).
 La disposition ci-après est réservée. *
 3
 
@@ -422,8 +425,13 @@ Art. 24
 Compétence
 1
 Le Conseil communal est l'autorité communale compétente.
-1)
-2)
+Art. 25
+Procédure applicable aux permis de construire
+1
+Les demandes de permis de construire et d'autorisations concédant une dérogation seront adressées au conseil communal.
+
+18)
+19)
 
 RSB 721.0
 RSB 721.0
@@ -432,14 +440,10 @@ RSB 721.0
 
 723.13
 
-Art. 25
-Procédure applicable aux permis de construire
-1
-Les demandes de permis de construire et d'autorisations concédant une dérogation seront adressées au conseil communal.
 2
 
 La procédure en cette matière est régie par les dispositions du décret sur les
-permis de construire1).
+permis de construire20).
 Art. 26 *
 
 …
@@ -448,13 +452,13 @@ Art. 26 *
 Art. 27
 Entrée en vigueur
 1
-Le présent règlement-norme entrera en vigueur2) à la date fixée par le
+Le présent règlement-norme entrera en vigueur21) à la date fixée par le
 Conseil-exécutif.
 
 Berne, 10 février 1970
 
-1)
-2)
+20)
+21)
 
 RSB 725.1
 1. 1. 1971
@@ -721,6 +725,7 @@ Entrée en vigueur
 09.06.2016
 09.06.2016
 09.06.2016
+24.06.2020
 
 01.09.2009
 01.09.2009
@@ -745,6 +750,7 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.08.2020
 
 Elément
 
@@ -777,6 +783,7 @@ Art. 19 al. 1
 Art. 20 al. 4
 Titre 10
 Art. 26
+Art. 1 al. 1
 
 modifié
 modifié
@@ -807,6 +814,7 @@ modifié
 abrogé
 modifié
 abrogé
+modifié
 
 09-66
 09-66
@@ -831,6 +839,7 @@ abrogé
 17-009
 17-009
 17-009
+20-065
 
 723.13
 
@@ -854,6 +863,7 @@ Entrée en vigueur
 
 Texte législatif
 Titre de l'acte législatif
+Art. 1 al. 1
 Art. 1 al. 1
 Art. 1 al. 1
 Art. 1 al. 2
@@ -891,7 +901,6 @@ Art. 13 al. 2
 Art. 14 al. 2
 Art. 14 al. 2
 Art. 16 al. 1
-Titre 6
 
 première version
 modifié
@@ -901,6 +910,7 @@ modifié
 
 11.09.1984
 10.11.1993
+24.06.2020
 11.09.1984
 11.09.1984
 11.09.1984
@@ -936,10 +946,10 @@ modifié
 11.09.1984
 09.06.2016
 04.06.2008
-28.01.2009
 
 01.01.1986
 01.01.1994
+01.08.2020
 01.01.1986
 01.01.1986
 01.01.1986
@@ -975,8 +985,8 @@ modifié
 01.01.1986
 01.04.2017
 01.01.2009
-01.09.2009
 
+modifié
 modifié
 modifié
 modifié
@@ -1014,10 +1024,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
 1984 d 129 | f 135
 1993 d 696 | f 714
+20-065
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
@@ -1053,7 +1063,6 @@ modifié
 1984 d 129 | f 135
 17-009
 08-132
-09-66
 
 13
 
@@ -1063,6 +1072,7 @@ Elément
 
 Décision
 
+Titre 6
 Titre 6
 Art. 17
 Art. 18
@@ -1090,6 +1100,7 @@ Art. 26
 Art. 26
 Art. 26 al. 2
 
+28.01.2009
 09.06.2016
 28.01.2009
 28.01.2009
@@ -1118,6 +1129,7 @@ Art. 26 al. 2
 14.12.2004
 
 Entrée en vigueur
+01.09.2009
 01.04.2017
 01.09.2009
 01.09.2009
@@ -1150,6 +1162,7 @@ Modification
 Référence ROB
 
 modifié
+modifié
 abrogé
 modifié
 titre modifié
@@ -1176,6 +1189,7 @@ modifié
 abrogé
 modifié
 
+09-66
 17-009
 09-66
 09-66
