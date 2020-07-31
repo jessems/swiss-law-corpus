@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://zh.odat.ch/cc/414.10-099.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/414.10-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -242,6 +242,8 @@ Die Verordnung regelt:
 
 <sup>4</sup> Der Regierungsrat kann die Zahl der ausländischen Studierenden, die zum Zeitpunkt der Erlangung des Hochschulzulassungsausweises ihren gesetzlichen Wohnsitz im Ausland hatten, beschränken.
 
+<sup>5</sup> Die Regelung gilt sinngemäss für Leistungsbereiche, die nicht der Hochschulstufe zuzurechnen sind.[^7]
+
 ###### § 19[^3] Studiendauer und Studienform
 
 <sup>1</sup> Auf der Bachelorstufe entspricht der Umfang der zu erbringenden Studienleistung einem Vollzeitstudium von drei Jahren, auf der Masterstufe einem solchen von eineinhalb bis zwei Jahren.
@@ -331,9 +333,11 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 <sup>1</sup> Der Kantonsrat bewilligt für jede Hochschule mit einem Globalbudget die Kostenbeiträge für den Betrieb der Hochschule.
 
-<sup>2</sup> Der Kanton stellt den Hochschulen die Bauten gemäss § 40 a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^7] zur Verfügung.[^8]
+<sup>2</sup> Der Kanton kann im Rahmen des Globalbudgets Leistungsbereiche einer Hochschule finanzieren, die nicht der Hochschulstufe zuzurechnen sind und der Vorbildung für Gestaltung und Musik sowie für Tanz in der Berufsbildung dienen. Die für das Bildungswesen zuständige Direktion regelt die Einzelheiten in einer Leistungsvereinbarung mit der Hochschule.[^7]
 
-<sup>3</sup> Der Kanton haftet subsidiär für die Verbindlichkeiten der Hochschulen.
+<sup>3</sup> Der Kanton stellt den Hochschulen die Bauten gemäss § 40 a des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005[^8] zur Verfügung.[^9]
+
+<sup>4</sup> Der Kanton haftet subsidiär für die Verbindlichkeiten der Hochschulen.
 
 ###### § 29[^3] Drittmittel und Dienstleistungen
 
@@ -349,6 +353,8 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 - b. Studiensemestergebühren von Fr. 600 bis Fr. 1200,
 - c. Prüfungsgebühren von Fr. 150 bis Fr. 500,
 - d. Gebühren für Eignungsabklärungen von Fr. 600 bis Fr. 1200.
+- e. [^7] Gebühren für die Benutzung des Angebots einer Einrichtung des Hochschulsports von Fr. 25 bis Fr. 100 pro Semester,
+- f. [^7] Gebühren für Vorbildungsangebote der ZHdK pro Studienjahr: für Hochschulstufe Vollzeit: Fr. 8000 bis Fr. 14 000 für Hochschulstufe Teilzeit: anteilmässig reduzierte Gebühr für Vollzeit für Berufsbildung: Fr. 2000 bis Fr. 3500.
 
 <sup>2</sup> Der Regierungsrat kann den Gebührenrahmen der Teuerung anpassen.
 
@@ -356,13 +362,15 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 <sup>4</sup> Die Hochschulleitung kann in besonderen Fällen die Gebühren ganz oder teilweise erlassen.
 
-###### § 31[^6] b. Zusätzliche Gebühr
+###### § 31[^10] b. Zusätzliche Gebühr
 
-<sup>1</sup> Der Regierungsrat kann von Studierenden mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons eine zusätzliche Gebühr verlangen, sofern sich der entsprechende Wohnsitzkanton nicht im Rahmen einer Vereinbarung an den Kosten der Hochschulen beteiligt. Die Höhe der Gebühr darf die Beitragssätze der Vereinbarung nicht überschreiten.
+<sup>1</sup> Der Regierungsrat verlangt von Studierenden mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons eine zusätzliche Gebühr, sofern sich der entsprechende Wohnsitzkanton nicht im Rahmen einer Vereinbarung an den Kosten der Hochschulen beteiligt. Die Höhe der Gebühr darf die Beitragssätze der Vereinbarung nicht überschreiten.
 
-<sup>2</sup> Diese Regelung gilt sinngemäss für die ausländischen Studierenden.
+<sup>2</sup> Diese Regelung gilt für ausländische Studierende und für Absolvierende der Leistungsbereiche gemäss § 28 Abs. 2 sinngemäss.
 
-<sup>3</sup> Die Verordnung regelt die Einzelheiten.
+<sup>3</sup> Die Hochschulleitung kann in besonderen Fällen die Gebühren ganz oder teilweise erlassen.
+
+<sup>4</sup> Die Verordnung regelt die Einzelheiten.
 
 ###### § 32[^6] c. Von der Hochschulleitung festgesetzte Gebühren
 
@@ -402,13 +410,13 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 ###### § 36[^3] Rechtsmittel
 
-<sup>1</sup> Anordnungen des Fachhochschulrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^9] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^10]
+<sup>1</sup> Anordnungen des Fachhochschulrates können gemäss Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^11] mit Beschwerde beim Verwaltungsgericht angefochten werden.[^12]
 
 <sup>2</sup> Anordnungen staatlicher Hochschulen können mit Rekurs bei der Rekurskommission der Zürcher Hochschulen angefochten werden. Die Verordnung bezeichnet die Entscheide nichtstaatlicher Schulen, die dem Rekurs an die Rekurskommission unterliegen.
 
 <sup>3</sup> Verfügungen über das Ergebnis von Prüfungen und Promotionen werden auf Rechtsverletzungen einschliesslich Verletzung von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>4</sup> Entscheide der Rekurskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^9] der Beschwerde an das Verwaltungsgericht.
+<sup>4</sup> Entscheide der Rekurskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^11] der Beschwerde an das Verwaltungsgericht.
 
 ###### § 37[^3] Titelentzug
 
@@ -418,13 +426,13 @@ Jede Hochschule erstellt einen Entwicklungs- und Finanzplan mit den Zielen und S
 
 # 6. Teil: Schluss- und Übergangsbestimmungen
 
-###### § 38[^11] Übergangsregelung
+###### § 38[^13] Übergangsregelung
 
 <sup>1</sup> Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung.
 
-<sup>2</sup> Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979[^12] und die Ausführungserlasse des Regierungsrates zu diesem Gesetz.
+<sup>2</sup> Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 1979[^14] und die Ausführungserlasse des Regierungsrates zu diesem Gesetz.
 
-###### § 39[^11] Übernahme von Hochschulen und Bildung der neuen Hochschulen
+###### § 39[^13] Übernahme von Hochschulen und Bildung der neuen Hochschulen
 
 <sup>1</sup> Der Regierungsrat ist ermächtigt, die folgenden Hochschulen ganz oder teilweise als staatliche Hochschulen zu führen oder mit den Trägerschaften dieser Hochschulen Vereinbarungen gemäss § 34 Abs. 2 abzuschliessen
 
@@ -446,9 +454,9 @@ Das Fachhochschulgesetz vom 27. September 1998 wird aufgehoben.
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über die Pädagogische Hochschule (PHG) vom 25. Oktober 1999[^13]: . . .[^14]
-- b. Das Universitätsgesetz (UniG) vom 15. März 1998[^15]: . . .[^14]
-- c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^9]: . . .[^14]
+- a. Das Gesetz über die Pädagogische Hochschule (PHG) vom 25. Oktober 1999[^15]: . . .[^16]
+- b. Das Universitätsgesetz (UniG) vom 15. März 1998[^17]: . . .[^16]
+- c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^11]: . . .[^16]
 
 [^1]: OS 62, 189.
 [^2]: ABl 2006, 268.
@@ -456,12 +464,14 @@ Die nachfolgenden Gesetze werden wie folgt geändert:
 [^4]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
 [^5]: LS 170.4.
 [^6]: In Kraft seit 1. Januar 2008 (OS 62, 271).
-[^7]: LS 172.1.
-[^8]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
-[^9]: LS 175.2.
-[^10]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^11]: §§ 38 und 39 in Kraft seit 1. Juni 2007 (OS 62, 203).
-[^12]: LS 611.
-[^13]: LS 414.41.
-[^14]: Text siehe OS 62, 189.
-[^15]: LS 415.11.
+[^7]: Eingefügt durch G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft seit 1. August 2020.
+[^8]: LS 172.1.
+[^9]: Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2018.
+[^10]: Fassung gemäss G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft seit 1. August 2020.
+[^11]: LS 175.2.
+[^12]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^13]: §§ 38 und 39 in Kraft seit 1. Juni 2007 (OS 62, 203).
+[^14]: LS 611.
+[^15]: LS 414.41.
+[^16]: Text siehe OS 62, 189.
+[^17]: LS 415.11.
