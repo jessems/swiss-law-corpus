@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.101"
 title: "Reglement betreffend die Übernahme von Kosten für Schulmaterial und kulturelle und sportliche Aktivitäten in Zusammenhang mit der obligatorischen Schule"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/101195/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/191015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19741"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ concernant la prise en charge des frais pour
 les fournitures scolaires et les activités
 culturelles et sportives relatifs à la scolarité
 obligatoire
-du 17.04.2019 (état 01.08.2019)
+du 17.04.2019 (état 01.08.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 62 alinéa 2 de la Constitution fédérale;
@@ -132,10 +132,11 @@ mise à jour des données relatives aux élèves qui sont saisies par degré
 d'enseignement (de 1H à 11CO) au début de l’année scolaire dans le système de base de données de gestion des écoles.
 1
 
-Les communes doivent valider pour le 28 février de chaque année, la liste
-des élèves scolarisés dans leur(s) établissement(s) scolaire(s) au 31 décembre précédent en vérifiant l'exactitude des informations et notamment
-l'adresse de domicile des élèves via le système de base de données de
-gestion des écoles.
+Chaque commune extrait ensuite à l'aide du système de base de données
+de gestion des écoles, une liste nominative des élèves domiciliés sur son
+territoire. La commune est responsable de valider pour le 28 février de
+chaque année le nombre d'élèves domiciliés sur son territoire au 31 décembre précédent et scolarisés dans le canton. Cette liste comprend également les élèves relevant du domaine de l'asile, à l’exception de ceux scolarisés dans un centre d’accueil cantonal et qui ne fréquentent pas un centre
+scolaire communal ou régional. *
 2
 
 En cas d'erreur, la commune doit contacter la direction d'école concernée,
@@ -144,26 +145,45 @@ communes pour effectuer les modifications dans les délais impartis. En cas
 de litige, le département décide.
 3
 
-Les communes sont responsables de valider les listes des élèves, conformément à l'alinéa 2, qui serviront de base pour le calcul de la subvention
-cantonale. En cas de non validation par une commune de la liste des
-élèves domiciliés sur son territoire dans les délais impartis, les données issues du système de base de données de gestion des écoles arrêtées au
-31 décembre font foi.
+Les communes sont responsables de valider les listes des élèves, conformément à l'alinéa 2, qui serviront de base pour le calcul et le versement de
+la subvention cantonale. En cas de non validation par une commune de la
+liste des élèves domiciliés sur son territoire dans les délais impartis, les
+données issues du système de base de données de gestion des écoles arrêtées au 31 décembre font foi. *
 4
 
+3
+
+400.101
 Les communes sont responsables de budgétiser et de comptabiliser les
 subventions cantonales par degré d'enseignement (de 1H à 11CO) sur la
 base du modèle du plan comptable harmonisé en vigueur.
 5
 
-3
-
-400.101
 La commune prend en charge la différence entre les coûts effectifs découlant des listes fixées par le département et la subvention cantonale définie à l’article 7 du présent règlement.
 6
 
 En cas d'erreur relative au domicile des élèves et imputable à une ou plusieurs communes, les compensations financières éventuelles doivent être
 effectuées entre les communes concernées.
 7
+
+Art. 5a *
+
+Elèves scolarisés dans une autre commune que leur commune
+de domicile
+
+Pour les élèves scolarisés dans une autre commune que leur commune
+de domicile, la commune scolarisant ces élèves, respectivement l’institution
+spécialisée dans laquelle est scolarisé l’élève, refacture à la commune de
+domicile le montant forfaitaire par élève fixé par le Conseil d’Etat. Demeurent réservés d’autres accords entre communes.
+1
+
+L’alinéa 1 du présent article s’applique notamment aux élèves en immersion pour l’apprentissage de la langue 2, scolarisés dans un centre Sport –
+Arts – Formation ou scolarisés dans une institution ou un centre pédagogique spécialisés.
+2
+
+3
+
+Le département décide des cas particuliers.
 
 3 Tâches, responsabilités du canton et subvention cantonale
 Art. 6
@@ -179,6 +199,9 @@ Le département établit les listes mentionnées aux articles 3 alinéa 2 et 4
 alinéa 1 du présent règlement.
 2
 
+4
+
+400.101
 Art. 7
 
 Subvention cantonale
@@ -204,17 +227,12 @@ recours.
 La procédure de recours est régie par la loi sur la procédure et la juridic tion administratives (LPJA).
 2
 
-4
+5
 
 400.101
 
 Tableau des modifications par date de décision
 Décision
-17.04.2019
-
-Entrée en
-vigueur
-01.08.2019
 
 Elément
 
@@ -222,14 +240,39 @@ Modification
 
 Source publication
 
-Acte législatif
+17.04.2019
 
-première
-version
+Entrée en
+vigueur
+01.08.2019
+
+Acte législatif
 
 RO/AGS 2019-042
 
-5
+16.09.2020
+16.09.2020
+16.09.2020
+
+01.08.2020
+01.08.2020
+01.08.2020
+
+Art. 5 al. 2
+Art. 5 al. 4
+Art. 5a
+
+première
+version
+modifié
+modifié
+introduit
+
+6
+
+RO/AGS 2020-069
+RO/AGS 2020-069
+RO/AGS 2020-069
 
 400.101
 
@@ -242,11 +285,21 @@ Acte législatif
 
 17.04.2019
 
-6
-
 Entrée en
 vigueur
 01.08.2019
+
+Art. 5 al. 2
+Art. 5 al. 4
+Art. 5a
+
+16.09.2020
+16.09.2020
+16.09.2020
+
+01.08.2020
+01.08.2020
+01.08.2020
 
 Modification
 
@@ -254,8 +307,16 @@ Source publication
 
 première
 version
+modifié
+modifié
+introduit
 
 RO/AGS 2019-042
+RO/AGS 2020-069
+RO/AGS 2020-069
+RO/AGS 2020-069
+
+7
 
 400.101-A1
 
