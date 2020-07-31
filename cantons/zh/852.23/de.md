@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.23"
 title: "Verordnung über die Bewilligungen im Bereich der ausserfamiliären Betreuung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/128784/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22942"
 format: "pdf"
 ---
@@ -38,13 +38,13 @@ c. zur Aufnahme eines Kindes im eigenen Jugendheim.
 gemäss Art. 20 b Abs. 1 PAVO enthalten.
 2 Das Konzept gemäss Art. 20 b Abs. 1 Bst. d PAVO gibt Auskunft a. Bewilligungsgesuch
 über die Vermittlungsgrundsätze.
-§ 3. Die Vermittlungsgrundsätze orientieren sich am Wohl des b. Vermittlungsgrundsätze
-Kindes. Sie geben insbesondere Auskunft über
+§ 3. Die Vermittlungsgrundsätze orientieren sich am Wohl des Kin- b. Vermittlungsgrundsätze
+des. Sie geben insbesondere Auskunft über
 a. die Auswahl der Pflege- und Heimplätze und
 b. die Zusammenarbeit mit den Beteiligten.
 § 4.12
 
-1. 10. 19 - 106
+1. 10. 20 - 110
 
 1
 
@@ -63,10 +63,11 @@ b. mehrjährige berufliche Erfahrung in der Betreuung von Kindern.
 Bewilligung,
 Vollzug
 
-§ 6.11 1 Das Amt erteilt die Bewilligung gemäss § 10 a des Gesetzes. Es kann damit Auflagen und Bedingungen verbinden.
+§ 6.11 1 Das Amt erteilt die Bewilligung gemäss § 10a des Gesetzes.
+Es kann damit Auflagen und Bedingungen verbinden.
 2 Das eingereichte Konzept ist Bestandteil der Bewilligung.
-3 Die Meldepflicht bei Änderungen der Verhältnisse richtet sich
-nach Art. 20 c PAVO.
+3 Die Meldepflicht bei Änderungen der Verhältnisse richtet sich nach
+Art. 20 c PAVO.
 4 Das Amt übt die Aufsicht gemäss Art. 20 e und Art. 20 f PAVO
 aus. Es entzieht die Bewilligung, wenn:
 a. die angeordneten Massnahmen erfolglos geblieben sind,
@@ -88,20 +89,16 @@ Meldepflicht
 ist nur zu melden, soweit keine Bewilligungspflicht gemäss § 10 a des
 Gesetzes besteht.
 
-C. Bewilligung von Kinder- und Jugendheimen sowie Kinderkrippen13
-Kinderkrippen
-a. Begriff
+C. Bewilligung von Kinder- und Jugendheimen14
+§§ 9 und 10.15
+Bewilligungspflicht und
+-voraussetzungen für
+Kinder- und
+Jugendheime
 
-§ 9.13 Kinderkrippen sind Einrichtungen gemäss Art. 13 Abs. 1
-Bst. b PAVO, die mehr als fünf Kinder aufnehmen können und während
-mindestens fünf halben Tagen pro Woche geöffnet sind.
-
-b. Bewilligungspflicht und
--voraussetzungen
-
-§ 10.13 1 Die Fürsorgebehörde der Standortgemeinde bewilligt den
-Betrieb von Kinderkrippen. Die Standortgemeinde kann eine andere
-Behörde als zuständig bezeichnen.
+§ 10 a. 1 Das Amt bewilligt der Trägerschaft den Betrieb von
+Kinder- und Jugendheimen, wenn diese die Voraussetzungen gemäss
+Art. 15 PAVO erfüllen.11
 
 2
 
@@ -109,30 +106,17 @@ Bewilligungen der ausserfamiliären Betreuung (V BAB)
 
 852.23
 
-2 Die Bewilligung wird erteilt, wenn die Kinderkrippe zusätzlich zu
-den Voraussetzungen von Art. 15 PAVO die sozialpädagogischen Grundsätze und die räumlichen Anforderungen erfüllt. Die Bildungsdirektion
-erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen.
-
-§ 10 a. 1 Das Amt bewilligt der Trägerschaft den Betrieb von BewilligungsKinder- und Jugendheimen, wenn diese die Voraussetzungen gemäss pflicht und
--vorausArt. 15 PAVO erfüllen.11
-setzungen für
-2 Mit dem Bewilligungsgesuch ist ein Konzept einzureichen, das Kinder- und
-zusätzlich zu den Angaben gemäss Art. 14 PAVO Auskunft gibt über: Jugendheime
+2 Mit dem Bewilligungsgesuch ist ein Konzept einzureichen, das
+zusätzlich zu den Angaben gemäss Art. 14 PAVO Auskunft gibt über:
 a. die sozialpädagogischen Grundsätze,
 b. das Qualitätsmanagement.
-3 Die Bildungsdirektion erlässt Ausführungsvorschriften zu den
-Bewilligungsvoraussetzungen.
+3 Die Bildungsdirektion erlässt Ausführungsvorschriften zu den Bewilligungsvoraussetzungen.
+
 § 11.13 1 Die Aufsicht über die Kinder- und Jugendheime richtet sich Aufsicht
 nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober
 19624.
-2 Kinderkrippen unterstehen der Aufsicht der Fürsorgebehörde der
-Standortgemeinde. Die Standortgemeinde kann eine andere Behörde
-als zuständig bezeichnen.
-§ 11 a.8 1 Die Standortgemeinden können die Erteilung der Bewil- Übertragung
-ligung gemäss § 10 Abs. 1 zusammen mit der Aufsicht gemäss § 11 Abs. 2 der Aufgaben
-auf das Amt
-dem Amt übertragen.
-2 Die Standortgemeinde erstattet dem Amt die Kosten.
+2 . . .15
+§ 11 a.15
 
 D.11 Übergangsbestimmung
 § 12. 1 Private Organisationen und Einzelpersonen dürfen ihre
@@ -140,14 +124,6 @@ Vermittlungstätigkeit gemäss § 1 während eines Jahres nach Inkrafttreten von
 im Zeitpunkt des Inkrafttretens von § 10 a des Gesetzes seit mindestens zwei Jahren eine solche Tätigkeit ausgeübt haben.
 2 Gesuche für eine Bewilligung sind spätestens sechs Monate nach
 Inkrafttreten von § 10 a des Gesetzes einzureichen.
-
-1. 10. 19 - 106
-
-3
-
-852.23
-
-Bewilligungen der ausserfamiliären Betreuung (V BAB)
 
 Übergangsbestimmung zur Änderung vom 7. Januar 2014 (OS 69, 33)
 Vor Inkrafttreten der Änderung vom 7. Januar 2014 erteilte Bewilligungen gemäss § 10 a des Gesetzes bleiben gültig. Die Erklärung gemäss Art. 20 b Abs. 1 Bst. c PAVO ist dem Amt spätestens drei Monate
@@ -160,7 +136,19 @@ Inkrafttreten: 1. April 2012.
 3 LS 852.2.
 4 LS 852.21.
 5 SR 211.222.338.
-6 Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
+2
+
+1. 10. 20 - 110
+
+3
+
+852.23
+
+6
+
+Bewilligungen der ausserfamiliären Betreuung (V BAB)
+
+Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
 In Kraft seit 1. Januar 2012.
 7 Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
 In Kraft seit 1. Januar 2012.
@@ -168,14 +156,17 @@ In Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2013.
 9 Fassung gemäss RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
-10 Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In
-Kraft seit 1. Januar 2014.
-11 Fassung gemäss RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In
-Kraft seit 1. Januar 2014.
+10 Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In Kraft
+seit 1. Januar 2014.
+11 Fassung gemäss RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In Kraft
+seit 1. Januar 2014.
 12 Aufgehoben durch RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In
 Kraft seit 1. Januar 2014.
 13 Fassung gemäss RRB vom 12. Juni 2019 (OS 74, 348; ABl 2019-06-21). In Kraft
 seit 1. August 2019.
-2
+14 Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 388; ABl 2020-06-05). In Kraft
+seit 1. August 2020.
+15 Aufgehoben durch RRB vom 27. Mai 2020 (OS 75, 388; ABl 2020-06-05). In
+Kraft seit 1. August 2020.
 
 4
