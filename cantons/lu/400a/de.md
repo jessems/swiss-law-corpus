@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/54040/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/213973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 400a
 Gesetz
 über die Volksschulbildung
 (VBG)
-vom 22. März 1999 (Stand 1. Januar 2020)
+vom 22. März 1999 (Stand 1. August 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
@@ -28,23 +28,9 @@ Volksschule, die Sonderschule, die Förderangebote und die schulischen Dienste s
 die Zusatzangebote zur Volksschule in diesem Bereich.
 1
 
-§ 2
-1
-
-Einbettung der Volksschulbildung
-Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet:
-
-Grafik gemäss Anhang 1 *
-
-§ 3
-1
-
 1
 
 *
-
-Grundsatz
-Die öffentliche Volksschule ist politisch und konfessionell neutral.
 
 GR 1997 1383
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
@@ -54,6 +40,18 @@ K 1999 745 | G 1999 429
 2
 
 Nr. 400a
+
+§ 2
+1
+
+Einbettung der Volksschulbildung
+Die Volksschulbildung ist wie folgt in das Bildungswesen eingebettet: *
+
+§ 3
+1
+
+Grundsatz
+Die öffentliche Volksschule ist politisch und konfessionell neutral.
 
 2 Bildungsziele
 § 4
@@ -74,10 +72,15 @@ Sie befähigt Menschen, Leistungen zu erbringen, Eigenverantwortung zu übernehm
 das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin
 zu bewähren. *
 
+Nr. 400a
+
+3
+
 § 5
 
 Ziele der Volksschule
-Die Volksschule vermittelt den Lernenden Grundwissen, Grundfertigkeiten und Grundhaltungen und fördert die Entwicklung vielseitiger Interessen.
+Die Volksschule vermittelt den Lernenden Grundwissen, Grundfertigkeiten und
+Grundhaltungen und fördert die Entwicklung vielseitiger Interessen.
 1
 
 2
@@ -90,8 +93,8 @@ richtet sich – ausgehend von der christlichen, abendländischen und demokratis
 Toleranz, Solidarität und Chancengleichheit und führt zu ihnen hin,
 c.
 fördert die Achtung und Verantwortung gegenüber sich selbst, den Mitmenschen
-und der Mitwelt sowie die Gleichstellung von Frau und Mann und das Verständnis
-für Religionen und Kulturen und weckt die Bereitschaft und die Fähigkeit, Konflikte gewaltfrei auszutragen und zu lösen,
+und der Mitwelt sowie die Gleichstellung von Frau und Mann und das Verständnis für Religionen und Kulturen und weckt die Bereitschaft und die Fähigkeit,
+Konflikte gewaltfrei auszutragen und zu lösen,
 d.
 vermittelt den Lernenden jene Kenntnisse und Fertigkeiten, die es ihnen ermöglichen, ihre Lebenssituationen zu gestalten und zu bewältigen sowie die Grundlage
 für die spätere berufliche Ausbildung, für den Besuch weiterführender Schulen
@@ -106,9 +109,9 @@ dem Gemeinwohl dienenden Staates zu beteiligen.
 Die Volksschule nimmt ergänzend zu Familie und Erziehungsberechtigten auf partnerschaftliche Weise den gemeinsamen Erziehungsauftrag wahr und berücksichtigt dabei
 die gesellschaftlichen Einflüsse.
 
-Nr. 400a
+4
 
-3
+Nr. 400a
 
 3 Gliederung der Volksschule
 § 6*
@@ -117,7 +120,6 @@ Nr. 400a
 Übersicht
 Die Volksschule gliedert sich wie folgt:
 
-Grafik gemäss Anhang 2
 2
 
 Der zweijährige Kindergarten und die ersten zwei Jahre der Primarschule können auch
@@ -128,7 +130,8 @@ Die Sekundarschule kann nach Niveaus getrennt, organisatorisch eng verknüpft (k
 Im kooperativen und im integrierten Modell werden die Fächer Deutsch, Englisch, Französisch und Mathematik in Niveaugruppen getrennt geführt.
 4
 
-Der Wechsel innerhalb der Volksschule sowie die Übergänge zwischen der Volks-schule und anderen Schulen der Sekundarstufen I und II (Durchlässigkeit) wird durch geeignete Massnahmen gewährleistet.
+Der Wechsel innerhalb der Volksschule sowie die Übergänge zwischen der Volksschule und anderen Schulen der Sekundarstufen I und II (Durchlässigkeit) wird durch
+geeignete Massnahmen gewährleistet.
 
 § 7*
 
@@ -149,7 +152,11 @@ die privaten Sonderschulen und Sonderschulheime.
 3
 Die Sonderschulung gewährleistet die individuelle Bildung, Förderung, Erziehung und
 Pflege von Kindern und Jugendlichen mit Behinderung.
+
+Nr. 400a
 4
+
+5
 
 Der Regierungsrat regelt die Sonderschulung in einer Verordnung.
 
@@ -175,10 +182,6 @@ die Schulen und zur Gewährleistung der bestmöglichen Ausbildung.
 4
 
 Der Regierungsrat regelt die Förderangebote in einer Verordnung.
-
-4
-
-Nr. 400a
 
 § 9
 
@@ -215,6 +218,14 @@ nach Bedarf eine Sonderschulung, ein Förderangebot, einen schulischen Dienst
 oder schul- und familienergänzende Tagesstrukturen besuchen.
 1
 
+2
+
+SRL Nr. 800
+
+6
+
+Nr. 400a
+
 § 11
 
 Besuch der Volksschule
@@ -236,14 +247,6 @@ Sie haben die Schule gemäss den in Lehrplänen festgehaltenen Anforderungen zu 
 4
 
 Der Regierungsrat regelt die Einzelheiten des Schulbesuchs, insbesondere die Aufnahmebedingungen, in Reglementen.
-
-2
-
-SRL Nr. 800
-
-Nr. 400a
-
-5
 
 § 12 *
 
@@ -292,6 +295,10 @@ b.
 ihn verfügen, insbesondere nach dem Besuch von neun Schuljahren an der Primar- und der Sekundarstufe I.
 1
 
+Nr. 400a
+
+7
+
 § 15
 
 Unterricht und Erziehung
@@ -314,10 +321,6 @@ die Anordnungen von Lehrpersonen und Schulbehörden zu befolgen,
 d.
 die Schul- und Hausordnung einzuhalten.
 1
-
-6
-
-Nr. 400a
 
 § 16
 
@@ -361,10 +364,18 @@ Mitwirkung
 Die Erziehungsberechtigten entscheiden darüber, ob die von ihnen Vertretenen die öffentliche Volksschule, eine private Volksschule oder Privatunterricht besuchen.
 1
 
+3
+
+SR 210
+
+8
+
+Nr. 400a
+
 2
 
-Sie wirken im Rahmen der Rechtsordnung beim Eintritt in die Kindergartenstufe, in die
-Primarstufe und in die Sonderschule, bei der Beurteilung der Lernenden sowie beim
+Sie wirken im Rahmen der Rechtsordnung beim Eintritt in die Kindergartenstufe, in
+die Primarstufe und in die Sonderschule, bei der Beurteilung der Lernenden sowie beim
 Übertritt in die Sekundarstufe I und beim Entscheid über die Nutzung von Förderangeboten mit.
 3
 
@@ -372,14 +383,6 @@ Sie haben im Rahmen der Rechtsordnung das Recht, den Unterricht und die Schulver
 4
 
 Der Regierungsrat regelt die allgemeinen, die Bildungskommission die örtlichen Mitwirkungsrechte in Reglementen.
-
-3
-
-SR 210
-
-Nr. 400a
-
-7
 
 § 20
 
@@ -399,8 +402,9 @@ Sie haben im Rahmen der Rechtsordnung das Recht, sich über den Lern- und Erzieh
 § 21
 
 Besuch des Unterrichts und der Schulveranstaltungen
-Die Erziehungsberechtigten sind für den Schulbesuch und die Einhaltung der schulischen Pflichten ihrer Kinder mitverantwortlich. Sie sorgen insbesondere auch dafür, dass
-die Lernenden unter geeigneten Bedingungen lernen können und den Unterricht ausgeruht besuchen. *
+Die Erziehungsberechtigten sind für den Schulbesuch und die Einhaltung der schulischen Pflichten ihrer Kinder mitverantwortlich. Sie sorgen insbesondere auch dafür,
+dass die Lernenden unter geeigneten Bedingungen lernen können und den Unterricht
+ausgeruht besuchen. *
 1
 
 2
@@ -409,8 +413,7 @@ Sie sind berechtigt, für ihre Kinder Urlaub vom Unterricht und von Schulveranst
 3
 
 Der Regierungsrat regelt die Einzelheiten über den Besuch des Unterrichts und der
-Schulveranstaltungen sowie die Folgen von Widerhandlungen gegen diese Verpflichtung
-in Reglementen. *
+Schulveranstaltungen sowie die Folgen von Widerhandlungen gegen diese Verpflichtung in Reglementen. *
 
 § 22
 
@@ -427,14 +430,15 @@ gemäss mit den Lehrpersonen und der Schulleitung zusammen.
 
 Sie nehmen an Gesprächen teil, die ihr Kind betreffen und von einer Lehrperson oder
 der Schulleitung angeordnet werden. *
+
+Nr. 400a
+
+9
+
 4
 
 Erziehungsberechtigte, die ihren Pflichten im Sinn dieses Gesetzes nicht oder ungenügend nachkommen, können von der Schulleitung zum Besuch eines Elternbildungskurses, einer Erziehungs- oder einer Familienberatung verpflichtet werden. Vorbehalten
 bleiben Bussen nach § 63. *
-
-8
-
-Nr. 400a
 
 6 Lehrpersonen und Fachpersonen der schulischen
 Dienste
@@ -484,6 +488,10 @@ Sie sind befugt, gegenüber Lernenden disziplinarische Massnahmen zu ergreifen.
 Sie geniessen bei der Ausübung ihrer Tätigkeit Lehrfreiheit im Rahmen des Leitbilds
 und des Leistungsauftrags der Schule sowie des zugewiesenen Tätigkeitsgebiets.
 
+10
+
+Nr. 400a
+
 § 25
 
 Gestaltung und Weiterentwicklung der Schule
@@ -498,10 +506,6 @@ werden.
 
 Sie wirken bei der Entwicklung der Schule mit und übernehmen für diese besondere
 Aufgaben.
-
-Nr. 400a
-
-9
 
 § 26
 1
@@ -533,11 +537,12 @@ Sie wirken bei der Beurteilung mit.
 § 28
 
 Zusammenarbeit
+
+1
+
 Die Lehrpersonen arbeiten mit den Lernenden, den Erziehungsberechtigten, den andern
 Lehrpersonen, der Schulleitung, den schulischen Diensten sowie den Behörden und
 Amtsstellen zusammen.
-1
-
 2
 
 Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und
@@ -555,6 +560,10 @@ Eigenschaften zur Erfüllung des Bildungs- und Erziehungsauftrags der Volksschul
 Das Bildungs- und Kulturdepartement entscheidet auf Antrag der zuständigen Organe
 der Gemeinden oder von Amtes wegen.
 
+Nr. 400a
+
+11
+
 7 Organisation
 § 29
 
@@ -566,11 +575,6 @@ Der Kanton trägt die Gesamtverantwortung für die Volksschule, die aus dem kant
 
 Das kommunale Volksschulangebot ist eine gemeinsame Aufgabe des Kantons und der
 Gemeinden (Verbundaufgabe).
-
-10
-
-Nr. 400a
-
 3
 
 Der Kanton setzt die von der Volksschule zu erreichenden Ziele fest und kontrolliert
@@ -617,6 +621,10 @@ Die Leistungsaufträge umschreiben für alle kantonalen und kommunalen Volksschu
 sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte der Trägerschaft.
 1
 
+12
+
+Nr. 400a
+
 2
 
 Der Gemeinderat legt den Leistungsauftrag für das kommunale Volksschulangebot
@@ -629,15 +637,12 @@ Das zuständige Departement legt die Leistungsaufträge für das kantonale Volks
 Die Leistungsaufträge berücksichtigen die regionalen und überregionalen Bedürfnisse
 und Angebote.
 
-Nr. 400a
-
-11
-
 § 33
 
 Schule als pädagogische Organisation
-Eine Schule als pädagogische Organisation ist eine geleitete, pädagogische und betriebliche Handlungseinheit, die im Wesentlichen die Schulleitung, die Lehrpersonen, die
-Lernenden und das Betriebspersonal umfasst.
+Eine Schule als pädagogische Organisation ist eine geleitete, pädagogische und
+betriebliche Handlungseinheit, die im Wesentlichen die Schulleitung, die Lehrpersonen,
+die Lernenden und das Betriebspersonal umfasst.
 1
 
 2
@@ -689,18 +694,20 @@ Die Lernenden besuchen den öffentlichen Kindergarten und die öffentliche Prima
 
 Der Regierungsrat legt die Schulkreise für die Sonderschulen fest und bestimmt nach
 Anhörung des Gemeinderates die Schulkreise für die Sekundarschulen, die Förderangebote und die schulischen Dienste. *
+
+Nr. 400a
+
+13
+
 6
 
 Wird der Besuch des Unterrichts ausserhalb des ordentlichen Schulkreises beabsichtigt,
-kann die Bildungskommission des Wohnortes beim Vorliegen spezieller Gründe den auswärtigen Unterrichtsbesuch bewilligen. Sie holt vorher die Zustimmung der Bildungskommission des gewünschten Schulortes ein und auf der Sekundarstufe I hört sie zudem
-die Bildungskommission des bisherigen Schulortes an. *
+kann die Bildungskommission des Wohnortes beim Vorliegen spezieller Gründe den
+auswärtigen Unterrichtsbesuch bewilligen. Sie holt vorher die Zustimmung der Bildungskommission des gewünschten Schulortes ein und auf der Sekundarstufe I hört sie
+zudem die Bildungskommission des bisherigen Schulortes an. *
 7
 
 Die Schulleitung teilt die Lernenden innerhalb eines Primarschul- oder eines Sekundarschulkreises abschliessend einem Schulhaus zu. *
-
-12
-
-Nr. 400a
 
 § 36 *
 
@@ -748,7 +755,14 @@ f.
 legt für die Klassenorganisation Mindest- und Höchstzahlen fest,
 g.
 legt Grundsätze für den Schulbetrieb fest,
+1
+
+14
+
+Nr. 400a
+
 h.
+
 bewilligt zeitlich und örtlich beschränkte Schulversuche und legt allenfalls notwendige Abweichungen von diesem Gesetz und seinen Folgeerlassen in Versuchsanordnungen fest,
 hbis. * bezeichnet die Spezialangebote und die ausserkantonalen Angebote im Volksschulbereich,
 i.
@@ -757,18 +771,11 @@ Konferenzen zusammen,
 k.
 kann eine Gemeinde unter Wahrung ihrer Mitwirkungsrechte dazu verpflichten,
 das kommunale Volksschulangebot für eine oder mehrere andere Gemeinden gegen Entschädigung der vollen Kosten zu erbringen,
-1
-
-Nr. 400a
-
-13
-
 l.
-
 bezeichnet die für die Volksschulbildung zuständigen Dienststellen.
+2
 Der Regierungsrat kann Gemeinden die Organisationsautonomie entziehen, wenn sie
 kantonale Vorgaben nicht erfüllen.
-2
 
 § 38
 
@@ -797,7 +804,8 @@ die Elternbildung.
 
 Zuständige Dienststelle
 Die vom Regierungsrat im Verordnungsrecht bezeichnete Dienststelle ist zuständig für
-alle Vollzugsmassnahmen, die durch Gesetz und Verordnung nicht andern Organen übertragen sind.
+alle Vollzugsmassnahmen, die durch Gesetz und Verordnung nicht andern Organen
+übertragen sind.
 1
 
 2
@@ -816,8 +824,14 @@ d.
 Schulberatung: Beratung der Lehrpersonen und Schulleitungen,
 e. * Sonderschulung: Erbringung des kantonalen Sonderschulangebots,
 f. * Spezialangebote: Abschluss von Leistungsvereinbarungen.
+
+Nr. 400a
 3
+
+15
+
 Sie arbeitet eng mit den Schulleitungen und den Bildungskommissionen zusammen. *
+
 4
 
 Sie sorgt für die Erbringung des kantonalen Weiterbildungsangebots für die Lehrpersonen.
@@ -832,10 +846,6 @@ Der Regierungsrat regelt die einzelnen Aufgaben durch Verordnung.
 § 41 *
 
 …
-
-14
-
-Nr. 400a
 
 § 42 *
 
@@ -879,6 +889,10 @@ Zusammenarbeit
 Der Gemeinderat, die Bildungskommission und die Schulleitung arbeiten eng zusammen. *
 1
 
+16
+
+Nr. 400a
+
 § 46
 
 Gemeinderat
@@ -893,17 +907,10 @@ kantonalen Vorgaben fest,
 b. * legt den Leistungsauftrag der Volksschule mit den zu erreichenden Zielen fest,
 c. * erstellt die mehrjährige Sach- und Finanzplanung, die Kreditanträge sowie das
 Budget und die Rechenschaftsberichte im Bereich des kommunalen Volksschulangebots,
-
-Nr. 400a
 d.
-e. *
-f. *
-
-15
-
 sorgt für Erstellung, Betrieb, Ausrüstung und Unterhalt der Anlagen für das kommunale Volksschulangebot,
-prüft die Einhaltung des Budgets für die Volksschule im Sinn der Rechtskontrolle.
-…
+e. * prüft die Einhaltung des Budgets für die Volksschule im Sinn der Rechtskontrolle.
+f. * …
 
 § 47 *
 
@@ -942,7 +949,14 @@ a.
 plant und gestaltet die Angebote der Schule und fördert deren Entwicklung,
 b. * wirkt bei der Erstellung des Leistungsauftrags mit,
 c. * wählt die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen und trifft die übrigen personalrechtlichen Entscheide,
-d. * ist verantwortlich für die Beurteilung der Lehrpersonen und der Fachpersonen der
+
+Nr. 400a
+
+17
+
+d. *
+
+ist verantwortlich für die Beurteilung der Lehrpersonen und der Fachpersonen der
 schulischen Dienste und der Tagesstrukturen,
 e. * verfügt über die zugeteilten Betriebsmittel,
 f. * sorgt für die Sicherung und Weiterentwicklung der Schul- und Unterrichtsqualität,
@@ -952,13 +966,7 @@ ausserhalb der Schule und mit den Erziehungsberechtigten,
 i. * bildet sich aus und weiter,
 j. * nimmt weitere vom Gemeinderat oder von der Bildungskommission übertragene
 Aufgaben wahr.
-
-16
-
-Nr. 400a
-
 3
-
 Die einzelnen Aufgaben und Zuständigkeiten der Schulleitung werden in Reglementen
 oder Verordnungen geregelt.
 
@@ -969,8 +977,8 @@ Gemeinden
 Mitwirkung
 Die Gemeinden
 a.
-wirken bei der Planung und der Vorbereitung aller wichtigen Entscheidungen nach
-diesem Gesetz mit finanziellen und organisatorischen Auswirkungen auf die
+wirken bei der Planung und der Vorbereitung aller wichtigen Entscheidungen
+nach diesem Gesetz mit finanziellen und organisatorischen Auswirkungen auf die
 Gemeinden mit,
 b.
 unterbreiten Vorschläge für die Schulkreiseinteilung und die Schulorte bei regionalen Volksschulangeboten.
@@ -991,12 +999,15 @@ Der Regierungsrat kann zu diesem Zweck ein Unternehmen gründen, sich an einem b
 Er wird ermächtigt, die für die Verselbständigung des Lehrmittelverlages, für den Zusammenschluss mit anderen Lehrmittelverlagen, für die Beteiligung an einem neuen
 Lehrmittel-Unternehmen oder für andere Verträge erforderlichen Mittel in eigener Kompetenz zu sprechen.
 
-§ 49b *
+§ 49b * Schuladministration
+1
 
-Schuladministration
 Der Kanton und die Gemeinden sorgen gemeinsam für die einheitliche elektronische
 Erfassung und Bearbeitung der schuladministrativen Daten.
-1
+
+18
+
+Nr. 400a
 
 2
 
@@ -1008,16 +1019,13 @@ Die zuständige Dienststelle erlässt für die einheitliche Anwendung Weisungen.
 
 § 50
 1
-2
 
 Interessenvertretung
 Der Verband Luzerner Gemeinden wählt eine Volksschuldelegation.
 
+2
+
 Die Volksschuldelegation vertritt die allgemeinen Interessen der Gemeinden im Bereich der Volksschule.
-
-Nr. 400a
-
-17
 
 11 Private Anbieterinnen
 § 51
@@ -1062,6 +1070,10 @@ eine angemessene Vertretung in den Trägerschaftsorganen beanspruchen,
 b.
 die Trägerschaft zur Beteiligung an der staatlichen Planung und Weiterentwicklung der Volksschulbildung verpflichten.
 
+Nr. 400a
+
+19
+
 § 54
 
 Betriebsbewilligung
@@ -1075,10 +1087,6 @@ den Betrieb und die Aufsicht.
 Förderung der Zusatzangebote
 Der Kanton kann Zusatzangebote zur Volksschule, die dem Erreichen der Bildungsziele dienen, fördern.
 1
-
-18
-
-Nr. 400a
 
 § 55a *
 
@@ -1108,8 +1116,7 @@ Der Regierungsrat regelt das Nähere durch Verordnung.
 § 56 *
 
 Musikschulen
-Die Gemeinden bieten den Lernenden während der obligatorischen Schulzeit Zugang
-zu einer Musikschule.
+Die Gemeinden bieten den Lernenden der Volksschule, der Kantons- und der Fachmittelschulen Zugang zu einer Musikschule. *
 1
 
 2
@@ -1120,6 +1127,11 @@ Die Gemeinden führen die Musikschulen selber oder zusammen mit anderen Gemeinde
 Der Kanton entrichtet jenen Musikschulen, welche seine Qualitätsvorgaben einhalten,
 Staatsbeiträge an die Betriebskosten. Die Elternbeiträge sind in Abzug zu bringen. Die
 Staatsbeiträge decken 50 Prozent der gesamten im Kanton entstehenden Betriebskosten. *
+
+20
+
+Nr. 400a
+
 3bis
 
 Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen ProKopf-Beiträgen. *
@@ -1137,14 +1149,6 @@ Freiwilliger Schulsport
 Der freiwillige Schulsport richtet sich nach dem Gesetz über die Förderung von Sport
 und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013 4.
 1
-
-4
-
-SRL Nr. 804a
-
-Nr. 400a
-
-19
 
 § 58
 
@@ -1176,9 +1180,16 @@ Die Betriebskosten der Volksschule werden unter Einbezug der Investitionen nach 
 3
 
 Die Kosten für den Besuch von Spezialangeboten und ausserkantonalen Angeboten im
-Volksschulbereich richten sich nach den massgebenden Schulabkommen oder Leistungsvereinbarungen. Für den Besuch solcher Angebote entrichtet der Kanton Beiträge analog
-§ 62. Die Wohnortsgemeinden übernehmen für ihre Lernenden die Schulgeldkosten, die
-nach Abzug des Kantonsbeitrags verbleiben. *
+Volksschulbereich richten sich nach den massgebenden Schulabkommen oder Leistungsvereinbarungen. Für den Besuch solcher Angebote entrichtet der Kanton Beiträge
+analog § 62. Die Wohnortsgemeinden übernehmen für ihre Lernenden die Schulgeldkosten, die nach Abzug des Kantonsbeitrags verbleiben. *
+
+4
+
+SRL Nr. 804a
+
+Nr. 400a
+
+21
 
 § 60
 
@@ -1200,10 +1211,6 @@ Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten z
 
 Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen. *
 
-20
-
-Nr. 400a
-
 § 61
 
 Abgeltung zwischen Gemeinden
@@ -1217,8 +1224,7 @@ Standortgemeinden Beiträge, die untereinander vereinbart werden.
 Für den Besuch von regionalen Schulzentren der Sekundarstufe I, von Förderangeboten und von schulischen Diensten entrichten die Wohnortsgemeinden den Standortgemeinden oder den Trägern Beiträge, die untereinander vereinbart werden. *
 3
 
-Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde
-und die Standortgemeinde oder die Träger der Förderangebote und der schulischen
+Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde und die Standortgemeinde oder die Träger der Förderangebote und der schulischen
 Dienste nicht einigen können.
 4
 
@@ -1243,7 +1249,13 @@ die Dienstleistungen, welche Dritte im Auftrag des Kantons für das kommunale
 Volksschulbildungsangebot erbringen,
 d.
 Schulentwicklungsprojekte.
+
+22
+
+Nr. 400a
+
 3
+
 Die Beiträge gemäss den Absätzen 1 und 2 werden von der Gesamtheit der Gemeinden
 nach Massgabe der Einwohnerzahl getragen.
 4
@@ -1260,14 +1272,10 @@ Der Kanton entrichtet den Gemeinden Staatsbeiträge an die Betriebskosten (gemä
 Die Staatsbeiträge decken 50 Prozent der gesamten im Kanton entstehenden Betriebskosten. *
 1
 
-Nr. 400a
-
-21
-
 2
 
-Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen Pro-KopfBeiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule und der
-Sekundarschule sowie für Lernende fremder Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen. *
+Der Kanton entrichtet den Gemeinden seinen Anteil in Form von pauschalen ProKopf-Beiträgen für Lernende des Kindergartens oder der Basisstufe, der Primarschule
+und der Sekundarschule sowie für Lernende fremder Sprache und Lernende in schulund familienergänzenden Tagesstrukturen. *
 2bis
 
 Für die Abgeltung der Kosten von Schulen mit einem hohen Anteil fremdsprachiger
@@ -1293,14 +1301,17 @@ Der Regierungsrat regelt das Nähere in einer Verordnung.
 Rechtsmittelbestimmungen
 § 63
 1
+2
 
 Disziplinar- und Strafbestimmungen
 Der Regierungsrat erlässt eine Disziplinar- und Strafordnung für die Volksschule.
 
-2
-
 Er kann in Verordnungen für Verstösse gegen Bestimmungen dieses Gesetzes oder gegen Verordnungsbestimmungen, die gestützt auf dieses Gesetz erlassen werden, Bussen
 bis zu 3000 Franken vorsehen.
+
+Nr. 400a
+
+23
 
 § 64
 
@@ -1316,14 +1327,6 @@ Gegen Entscheide des zuständigen Departements ist die Verwaltungsgerichtsbeschw
 3
 
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
-
-5
-
-SRL Nr. 40
-
-22
-
-Nr. 400a
 
 15 Schlussbestimmungen
 § 65
@@ -1370,56 +1373,57 @@ widersprechen.
 Die Gemeinden haben das zweijährige Kindergartenangebot innert fünf Jahren seit Inkrafttreten der Änderung dieses Gesetzes vom 24. Januar 2011 zu realisieren. *
 
 § 67a *
+5
+6
+7
+8
 
 …
 
-§ 67b *
+SRL Nr. 40
+G XIV 361 (SRL Nr. 400)
+G XIV 361 (SRL Nr. 400)
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
 
-Übergangsbestimmungen der Änderung vom 14. März 2016
-Die Gemeinden haben die Organe der Gemeinden gemäss § 44 bis zum 1. August 2020
-einzusetzen.
+24
+
+Nr. 400a
+
+§ 67b * Übergangsbestimmungen der Änderung vom 14. März 2016
 1
 
+Die Gemeinden haben die Organe der Gemeinden gemäss § 44 bis zum 1. August 2020
+einzusetzen.
 2
 
 Die Gemeinden haben die Sprachstandserhebung gemäss § 55a Absatz 2 spätestens ab
 1. August 2018 durchzuführen.
 
 § 68
-1
-
-6
-7
-8
-
-9
 
 Inkrafttreten
 
+1
+
 Der Regierungsrat bestimmt das Inkrafttreten. 9
 
-G XIV 361 (SRL Nr. 400)
-G XIV 361 (SRL Nr. 400)
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G
-1999 366; SRL Nr. 400y).
-
-Nr. 400a
 2
-
-10
-
-23
 
 Das Gesetz unterliegt dem fakultativen Referendum. 10
 
+9
+
+10
+
+Der Regierungsrat setzte das Gesetz am 21. Dezember 1999 auf den 1. Januar 2000 in Kraft (G
+1999 366; SRL Nr. 400y).
 Gegen das Gesetz über die Volksschulbildung wurde das Referendum eingereicht (K 1999 1411). In
 der Volksabstimmung vom 12. September 1999 wurde das Gesetz angenommen (K 1999 2314).
 
-24
-
 Nr. 400a
+
+25
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1732,7 +1736,7 @@ G 2016 73
 G 2016 73
 G 2016 73
 
-Nr. 400a
+26
 Element
 § 46 Abs. 2, b.
 § 46 Abs. 2, c.
@@ -1770,6 +1774,7 @@ Element
 § 49b
 § 55a
 § 56
+§ 56 Abs. 1
 § 56 Abs. 3
 § 56 Abs. 3bis
 § 56 Abs. 4
@@ -1798,9 +1803,8 @@ Element
 § 67 Abs. 4
 § 67 Abs. 5
 § 67a
-§ 67b
 
-25
+Nr. 400a
 Beschlussdatum
 14.03.2016
 14.03.2016
@@ -1840,6 +1844,7 @@ Beschlussdatum
 26.01.2009
 18.02.2019
 18.02.2019
+18.02.2019
 14.03.2016
 09.12.2013
 14.03.2016
@@ -1866,7 +1871,6 @@ Beschlussdatum
 14.03.2016
 24.01.2011
 10.09.2007
-14.03.2016
 
 Inkrafttreten
 01.08.2016
@@ -1905,6 +1909,7 @@ Inkrafttreten
 01.02.2017
 01.08.2016
 01.08.2010
+01.08.2020
 01.01.2020
 01.01.2020
 01.08.2016
@@ -1933,7 +1938,6 @@ Inkrafttreten
 01.08.2016
 01.08.2011
 01.01.2008
-01.08.2016
 
 Änderung
 geändert
@@ -1973,6 +1977,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2000,7 +2005,6 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
 
 Fundstelle G
 G 2016 73
@@ -2041,6 +2045,7 @@ G 2016 73
 G 2010 65
 G 2019-017
 G 2019-017
+G 2019-017
 G 2016 73
 G 2014 25
 G 2016 73
@@ -2067,33 +2072,37 @@ G 2008 381
 G 2016 73
 G 2011 153
 G 2007 342
-G 2016 73
 
-26
+Nr. 400a
 Element
+§ 67b
 Anhang 1
 Anhang 2
 
-Nr. 400a
+27
 Beschlussdatum
+14.03.2016
 14.03.2016
 14.03.2016
 
 Inkrafttreten
 01.08.2016
 01.08.2016
+01.08.2016
 
 Änderung
+eingefügt
 Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
 G 2016 73
 G 2016 73
+G 2016 73
+
+28
 
 Nr. 400a
-
-27
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2406,7 +2415,7 @@ G 2015 58
 G 2016 73
 G 2016 73
 
-28
+Nr. 400a
 Beschlussdatum
 14.03.2016
 14.03.2016
@@ -2474,7 +2483,7 @@ Beschlussdatum
 18.02.2019
 18.02.2019
 
-Nr. 400a
+29
 Inkrafttreten
 01.08.2016
 01.08.2016
@@ -2538,7 +2547,7 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.02.2017
-01.01.2020
+01.08.2020
 01.01.2020
 01.01.2020
 
@@ -2605,9 +2614,9 @@ Anhang 2
 § 46 Abs. 2, c.
 § 46 Abs. 2, e.
 § 49b
+§ 56 Abs. 1
 § 56 Abs. 3
 § 56 Abs. 3bis
-§ 61 Abs. 4
 
 Änderung
 geändert
@@ -2673,8 +2682,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
-aufgehoben
 
 Fundstelle G
 G 2016 73
@@ -2743,88 +2752,29 @@ G 2019-017
 G 2019-017
 G 2019-017
 
-Nr. 400a
+30
 Beschlussdatum
 18.02.2019
 18.02.2019
+18.02.2019
 
-29
+Nr. 400a
 Inkrafttreten
+01.01.2020
 01.01.2020
 01.01.2020
 
 Element
+§ 61 Abs. 4
 § 61a
 § 62 Abs. 1
 
 Änderung
+aufgehoben
 eingefügt
 geändert
 
 Fundstelle G
 G 2019-017
 G 2019-017
-
-Nr. 400a-A1
-
-1
-Anhang 1
-(Stand 20.01.2008)
-
-Grafik gemäss § 2
-
-Nr. 400a-A2
-
-1
-Anhang 2
-(Stand 01.08.2016)
-
-Grafik gemäss § 6
-Kindergartenstufe
-
-Primarstufe
-
-Kindergarten
-2 Jahre
-(1 Jahr obligatorischer Besuch)
-
-Sekundarstufe I
-Sekundarschule
-(obligatorischer Besuch
-gemäss Zuweisung)
-
-Primarschule
-(obligatorischer Besuch)
-
-Niveau A
-Niveau B
-Niveau C
-
-Sonderschulung (nach Bedarf)
-Förderangebote (nach Bedarf)
-schulische Dienste (nach Bedarf)
-schul- und familienergänzende Tagesstrukturen (nach Bedarf)
-2
-
-1
-
-0
-
-1
-
-2
-
-3
-
-4
-Jahre
-
-5
-
-6
-
-7
-
-8
-
-9
+G 2019-017
