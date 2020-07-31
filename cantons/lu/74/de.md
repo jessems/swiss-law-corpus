@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "74"
 title: "Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/184672/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189606/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11354"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsordnung
 für die Lehrpersonen und die Fachpersonen
 der schulischen Dienste
 (BOL)
-vom 2. Mai 2005 (Stand 1. Januar 2012)
+vom 2. Mai 2005 (Stand 1. August 2020)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf § 32 Absatz 1 des Personalgesetzes vom 26. Juni 20011,
@@ -205,8 +205,13 @@ Funktionen und Schulstufen
 Lohnklassen
 
 D
+E*
+
 obligatorische Schulzeit
 8–24
+Musikschullehrpersonen
+18–20
+kommunale Musikschulen
 2
 An der Universität sind der Rektor oder die Rektorin, die Dekaninnen und Dekane, die
 Professorinnen und Professoren und die weiteren Dozierenden den Lohnklassen 26–35
@@ -235,6 +240,8 @@ Der Regierungsrat regelt das Nähere.
 § 5
 1
 
+Die Besoldungsordnung für die Lehrpersonen vom 23. März 19993 wird aufgehoben.
+
 § 6
 1
 
@@ -243,7 +250,6 @@ Der Regierungsrat regelt das Nähere.
 
 Aufhebung bisherigen Rechts
 
-Die Besoldungsordnung für die Lehrpersonen vom 23. März 19993 wird aufgehoben.
 Inkrafttreten
 
 Der Regierungsrat bestimmt das Inkrafttreten. 4 Der Beschluss ist zu veröffentlichen.
@@ -263,30 +269,35 @@ Element
 Erlass
 §1
 §2
+§ 2 Abs. 1, Tabelle, "E"
 §3
 
 Beschlussdatum
 02.05.2005
 12.09.2011
 12.09.2011
+18.02.2019
 12.09.2011
 
 Inkrafttreten
 01.08.2006
 01.01.2012
 01.01.2012
+01.08.2020
 01.01.2012
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 aufgehoben
 
 Fundstelle G
 K 2005 1122 | G 2005 117
 G 2011 287
 G 2011 287
+G 2019-018
 G 2011 287
 
 Nr. 74
@@ -299,27 +310,32 @@ Beschlussdatum
 12.09.2011
 12.09.2011
 12.09.2011
+18.02.2019
 
 Inkrafttreten
 01.08.2006
 01.01.2012
 01.01.2012
 01.01.2012
+01.08.2020
 
 Element
 Erlass
 §1
 §2
 §3
+§ 2 Abs. 1, Tabelle, "E"
 
 Änderung
 Erstfassung
 geändert
 geändert
 aufgehoben
+eingefügt
 
 Fundstelle G
 K 2005 1122 | G 2005 117
 G 2011 287
 G 2011 287
 G 2011 287
+G 2019-018
