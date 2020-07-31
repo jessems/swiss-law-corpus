@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.322"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/6674/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1831"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 20. März 2019 (Stand 1. Januar 2020)
+Vom 20. März 2019 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des Schulgesetzes vom
@@ -78,7 +78,8 @@ Bezirksschule
 2. Komponenten und Formeln
 § 5
 Standardkomponente
-1 Mit der Standardkomponente (SK) werden die für das verfassungsmässig garantierte Grundschulangebot erforderlichen Ressourcen pro Schülerin und Schüler
+1
+Mit der Standardkomponente (SK) werden die für das verfassungsmässig garantierte Grundschulangebot erforderlichen Ressourcen pro Schülerin und Schüler
 (SuS) auf der jeweiligen Schulstufe und im jeweiligen Schultyp festgelegt.
 2 Die Standardkomponente pro Schülerin und Schüler wird stufen- und typenbezogen mit dem Verhältnis vom Wert "Menge der Ressourcen" zum Wert "Abteilungsgrösse" gemäss Anhang 1 ermittelt. Sie basiert auf folgender Formel:
 SK in Wochenlektionen (WL) pro SuS = Wert "Menge der Ressourcen pro Abteilung in WL" geteilt durch Wert "Abteilungsgrösse in Anzahl SuS"
@@ -290,7 +291,47 @@ TRIVIGNO
 7
 
 421.322
-Anhang 1 1 (Stand 1. Januar 2020)
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.01.2020
+
+8
+
+Inkrafttreten
+01.08.2020
+
+Element
+Anhang 1
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2020/5-05
+
+421.322
+
+Änderungstabelle - Nach Paragraph
+Element
+Anhang 1
+
+Beschluss
+15.01.2020
+
+Inkrafttreten
+01.08.2020
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2020/5-05
+
+9
+
+421.322
+Anhang 1 1 (Stand 1. August 2020)
 
 Standardkomponente
 Wochenlektionen pro
@@ -305,7 +346,7 @@ Bezirksschule
 
 33.7
 39.3
-44.2
+45.5
 44.5
 39.2
 
