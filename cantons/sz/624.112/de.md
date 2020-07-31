@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.112"
 title: "Reglement über die Notengebung und die Promotion an den gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82420/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/206674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16717"
 format: "pdf-layout"
 ---
@@ -29,7 +29,7 @@ Das Reglement gilt sowohl für die kantonalen wie auch für die privaten gymnasi
 
 ###### § 2 Notenskala für Schulleistungen
 
-<sup>1</sup> Die Notenskala für die Schulleistungen erstreckt sich von 6-1.
+<sup>1</sup> Die Notenskala für die Schulleistungen erstreckt sich von 6–1.
 
 <sup>2</sup> 6 ist die beste, 1 die geringste Note; 6, 5, 4 sind Noten für genügende Leistungen (sehr gut, gut, genügend), 3, 2, 1 für ungenügende Leistungen (ungenügend, schwach, sehr schwach).
 
@@ -48,50 +48,51 @@ Das Reglement gilt sowohl für die kantonalen wie auch für die privaten gymnasi
 <sup>1</sup> Massgeblich sind an den Maturitätsschulen folgende Fächer, sofern sie in der betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Lehrplan unterrichtet wurden.
 
 - a) Grundlagenfächer:
-  - - Deutsch
-  - - zweite Landessprache (Französisch / Italienisch)
-  - - Englisch / Latein
-  - - Mathematik
-  - - Biologie
-  - - Chemie
-  - - Physik
-  - - Geschichte
-  - - Geographie
-  - - Bildnerisches Gestalten und / oder Musik
+  - – Deutsch
+  - – zweite Landessprache (Französisch / Italienisch)
+  - – Englisch / Latein
+  - – Mathematik
+  - – Biologie
+  - – Chemie
+  - – Physik
+  - – Geschichte
+  - – Geographie
+  - – Bildnerisches Gestalten und / oder Musik
 - b) Ein Schwerpunktfach aus folgendem Fächerkatalog:
-  - - Latein / Griechisch
-  - - dritte Landessprache (Französisch / Italienisch) / Englisch / Spanisch / Russisch
-  - - Physik und Anwendungen der Mathematik
-  - - Biologie und Chemie
-  - - Wirtschaft und Recht
-  - - Philosophie / Pädagogik / Psychologie
-  - - Bildnerisches Gestalten
-  - - Musik
-  - - Bildnerisches Gestalten und Musik
+  - – Latein / Griechisch
+  - – dritte Landessprache (Französisch / Italienisch) / Englisch / Spanisch / Russisch
+  - – Physik und Anwendungen der Mathematik
+  - – Biologie und Chemie
+  - – Wirtschaft und Recht
+  - – Philosophie / Pädagogik / Psychologie
+  - – Bildnerisches Gestalten
+  - – Musik
+  - – Bildnerisches Gestalten und Musik
 
 Eine Sprache, die als Schwerpunktfach gewählt wird, darf nicht bereits als Grundlagenfach belegt sein. Zudem schliesst die Wahl von Musik, Bildnerischem Gestalten, oder Musik und Bildnerischem Gestalten als Schwerpunktfach die Wahl von Musik, Bildnerischem Gestalten oder Sport als Ergänzungsfach aus.
 
 - c) Ein Ergänzungsfach aus folgendem Fächerkatalog:
-  - - Physik
-  - - Chemie
-  - - Biologie
-  - - Anwendungen der Mathematik
-  - - Informatik
-  - - Geschichte
-  - - Geographie
-  - - Philosophie
-  - - Religionslehre
-  - - Wirtschaft und Recht
-  - - Pädagogik / Psychologie
-  - - Bildnerisches Gestalten
-  - - Musik
-  - - Sport
+  - – Physik
+  - – Chemie
+  - – Biologie
+  - – Anwendungen der Mathematik
+  - – Informatik
+  - – Geschichte
+  - – Geographie
+  - – Philosophie
+  - – Religionslehre
+  - – Wirtschaft und Recht
+  - – Pädagogik / Psychologie
+  - – Bildnerisches Gestalten
+  - – Musik
+  - – Sport
 
 Das Ergänzungsfach darf nicht mit dem Schwerpunktfach identisch sein.
 
 - d) Obligatorische Zusatzfächer:
-  - - Wirtschaft und Recht
-  - - Philosophie
+  - – Informatik
+  - – Wirtschaft und Recht
+  - – Philosophie
 
 <sup>2</sup> Dazu kommt das obligatorische Fach Sport. Es wird benotet.
 
@@ -152,11 +153,11 @@ Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer a
 
 <sup>2</sup> Sie können nach den Bestimmungen der Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 des Mittelschulgesetzes).
 
-###### § 12[^11] Übergangsbestimmungen
+###### § 12[^11] Übergangsbestimmung zur Änderung vom 26. September 2019
 
-<sup>1</sup> Diese Weisungen finden auf Schüler der Maturitätsschulen, die den Ausbildungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für sie gelten die Weisungen in der Fassung vor der Änderung vom 14. Februar 2008.
+<sup>1</sup> Das obligatorische Zusatzfach Informatik gilt für Schüler der gymnasialen Maturitätsschulen, die vor dem Schuljahr 2020/2021 eingetreten sind, nicht. Für sie gilt weiterhin die bisherige Fassung des Reglements.
 
-<sup>2</sup> Vorbehalten bleibt eine Rückversetzung wegen Nichtpromotion (gemäss § 6 Abs. 1, Bst. b, Abs. 2, 3 und 5) in eine tiefere Klasse, für die die neuen Weisungen Gültigkeit haben.
+<sup>2</sup> Vorbehalten bleibt eine Rückversetzung wegen Nichtpromotion (gemäss § 6 Abs. 2 und Abs. 5 dieses Reglements) in eine tiefere Klasse, in welcher die Änderung Gültigkeit hat.
 
 ###### § 13 Inkraftsetzung
 
@@ -164,18 +165,18 @@ Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer a
 
 <sup>2</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980[^13] werden auf Ende Schuljahr 2000/01 aufgehoben.
+<sup>3</sup> Die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980[^13] werden auf Ende Schuljahr 2000/2001 aufgehoben.
 
-[^1]: GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20-164), vom 14. Februar 2008 (GS 22-12), vom 26. November 2009 (GS 22-83), vom 30. November 2012 (GS 23-71) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+[^1]: GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20-164), vom 14. Februar 2008 (GS 22-12), vom 26. November 2009 (GS 22-83), vom 30. November 2012 (GS 23-71), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98) und vom 26. September 2019 (GS 25-74).
 [^2]: Titel in der Fassung vom 26. November 2009.
 [^3]: SRSZ 623.110.
 [^4]: Fassung vom 26. November 2009.
-[^5]: Abs. 1 Bst. a in der Fassung vom 26. November 2009 und Bst. b in der Fassung vom 25. Mai 2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008; die bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
+[^5]: Abs. 1 Bst. a in der Fassung vom 26. November 2009 und Bst. b in der Fassung vom 25. Mai 2000. Abs. 1 Bst. c in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008; die bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3; Abs. 1 Bst d in der Fassung vom 26. September 2019.
 [^6]: Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
 [^7]: Abs. 4 in der Fassung vom 26. November 2009.
 [^8]: Abs. 1 in der Fassung vom 14. November 2009 und Abs. 2 in der Fassung vom 14. Februar 2008.
 [^9]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 30. November 2012.
 [^10]: Abs. 2 in der Fassung vom 12. Dezember 2013.
-[^11]: Fassung vom 14. Februar 2008 (Abs. 2 neu).
-[^12]: Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272), vom 26. November 2009 am 1. Februar 2010 (Abl 2869), vom 30. November 2012 am 1. August 2013 (Abl 2013 82) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
+[^11]: Fassung 26. September 2019.
+[^12]: Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272), vom 26. November 2009 am 1. Februar 2010 (Abl 2869), vom 30. November 2012 am 1. August 2013 (Abl 2013 82), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) und vom 26. September 2019 am 1. August 2020 (Abl 2019 2708) in Kraft getreten.
 [^13]: GS 17-211.
