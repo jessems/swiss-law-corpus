@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.1"
 title: "Direktionsverordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/116489/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/202065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur le statut du corps enseignant (ODSE)
-du 15.06.2007 (état au 01.08.2018)
+du 15.06.2007 (état au 01.08.2020)
 
 La Direction de l'instruction publique du canton de Berne,
 vu l'article 27, alinéa 3 de la loi du 20 janvier 1993 sur le statut du corps enseignant (LSE)1), l'article 11a, l'article 18, alinéa 4, l'article 29, alinéa 5, l'article 39,
@@ -67,7 +67,7 @@ Rétribution et traitement *
 Les remplaçants ou remplaçantes dont l'engagement ne dépasse pas un
 mois sont rétribués au tarif des leçons ponctuelles selon l'annexe 1. Ces tarifs
 comprennent les indemnités de vacances et de jours fériés ainsi que le 13e
-mois de traitement calculés au prorata. Le statut de remplaçant ou de remplaçante ne donne pas droit au versement de l'allocation d'entretien ni au versement du traitement en cas de maternité, pendant le service militaire, le service
+mois de traitement calculés au prorata. Le statut de remplaçant ou de rempla çante ne donne pas droit au versement de l'allocation d'entretien ni au versement du traitement en cas de maternité, pendant le service militaire, le service
 civil et le service dans la protection civile ainsi qu'en cas de maladie ou d'accident. *
 2
 
@@ -82,11 +82,7 @@ traitement mensuel. *
 
 …*
 
-Art. 6 *
-
-…
-
-Art. 7 *
+Art. 6–7 *
 
 …
 
@@ -95,7 +91,9 @@ Art. 8
 Suppléance pour les fonctions de direction d'école et pour les personnes qui accomplissent des tâches spéciales dans l'intérêt de
 l'école *
 1
-En cas d'absence de titulaires de fonction de direction d'école, l'autorité d'engagement peut mettre en place une suppléance dès le premier jour, si l'absence dure plus d'une semaine. *
+En cas d'absence de titulaires de fonction de direction d'école, l'autorité d'engagement peut mettre en place une suppléance dès le premier jour, si l'absence dure plus d'une semaine. Quelle que soit la durée de l'absence, elle
+peut mettre en place une suppléance si l'absence est justifiée par un congé
+payé pris pour allaiter ou tirer le lait. *
 2
 
 En cas d'absences de personnes qui accomplissent des tâches spéciales
@@ -210,10 +208,10 @@ résilié par l'auxiliaire de classe ou l'autorité d'engagement du jour au lend
 du sixième mois, l'engagement peut être résilié pour la fin d'un mois avec un
 préavis d'un mois.
 
-1.2c Part de vacances pour les engagements à durée déterminée *
+1.2c Part de vacances *
 Art. 9l *
 1
-Une part de vacances est prise en compte dans le traitement lorsqu'un engagement à durée déterminée dépasse un mois mais n'atteint pas un semestre.
+Une part de vacances est prise en compte dans le traitement lorsqu'un engagement dépasse un mois mais n'atteint pas un semestre. *
 
 1.3 Formation continue lors de la résiliation de l'engagement pour
 cause de réorganisation
@@ -263,9 +261,9 @@ classement une demande motivée au cas par cas.
 3
 
 Les services compétents en matière de classement rendent les décisions en
-accord avec la Section du personnel de l'Office des services centralisés de la
-Direction de l'instruction publique et la Section des écoles professionnelles de
-l'Office de l'enseignement secondaire du 2 e degré et de la formation professionnelle.
+accord avec la Section du personnel de l'Office des services centralisés et la
+Section des écoles professionnelles de l'Office des écoles moyennes et de la
+formation professionnelle. *
 4
 
 Le classement spécial est valable jusqu'à un changement de poste, mais au
@@ -311,8 +309,10 @@ Les indemnités sont calculées selon les tarifs définis dans les articles 111 
 Les trajets effectués entre le lieu de domicile et le premier lieu de travail
 (école) et entre le dernier lieu de travail (école) et le lieu de domicile ne sont
 pas indemnisés. La Section du personnel de l'Office des services centralisés
-de la Direction de l'instruction publique peut accorder des dérogations sur demande de l’institut compétent de la Haute école pédagogique germanophone
-pour les étudiants et étudiantes qui participent au projet «Einsatz von Studierenden im Schuldienst bei Studierenden» mis en place par la Direction de l'instruction publique et la Haute école pédagogique germanophone. *
+peut accorder des dérogations sur demande de l’institut compétent de la Haute
+école pédagogique germanophone pour les étudiants et étudiantes qui participent au projet «Einsatz von Studierenden im Schuldienst bei Studierenden»
+mis en place par la Direction de l'instruction publique et de la culture et la
+Haute école pédagogique germanophone. *
 Art. 12
 Corps enseignant spécialisé
 1
@@ -390,7 +390,7 @@ Art. 16a *
 
 Décharge du corps enseignant pour les entretiens avec des spécialistes
 1
-Les membres du corps enseignant de l’école obligatoire et de l’école enfantine visés à l’article 45a OSE voient leur charge de travail augmenter considé rablement en raison d’entretiens avec des spécialistes en cas
+Les membres du corps enseignant de l’école obligatoire et de l’école enfantine visés à l’article 45a OSE voient leur charge de travail augmenter considérablement en raison d’entretiens avec des spécialistes en cas
 a
 
 d’intégration totale ou partielle d’un ou d’une élève présentant un handicap dans une classe régulière ou une classe spéciale,
@@ -496,12 +496,10 @@ directives du 27 juin 1997 concernant le degré d’occupation des enseignants e
 Art. 22
 Entrée en vigueur
 1
-La présente ordonnance de direction entre en vigueur le 1 er août 2007.
+La présente ordonnance de direction entre en vigueur le 1er août 2007.
 
 A1 … *
 Art. A1-1 *
-1
-…*
 
 Berne, le 15 juin 2007
 
@@ -756,6 +754,12 @@ Décision
 02.05.2018
 02.05.2018
 02.05.2018
+03.07.2020
+03.07.2020
+03.07.2020
+03.07.2020
+03.07.2020
+03.07.2020
 
 430.251.1
 Entrée en vigueur
@@ -783,6 +787,12 @@ Entrée en vigueur
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Elément
 
@@ -814,6 +824,12 @@ Art. 16a al. 5
 Titre A1
 Art. A1-1 al. 1
 Annexe 1
+Art. 8 al. 1
+Titre 1.2c
+Art. 9l al. 1
+Art. 10a al. 3
+Art. 11 al. 5
+Annexe 1
 
 introduit
 introduit
@@ -829,9 +845,9 @@ modifié
 modifié
 introduit
 introduit
+modifié
 titre modifié
 modifié
-modifié
 introduit
 modifié
 introduit
@@ -839,6 +855,12 @@ modifié
 abrogé
 abrogé
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
 
 14-46
 14-46
@@ -864,6 +886,12 @@ introduit
 18-038
 18-038
 18-038
+20-067
+20-067
+20-067
+20-067
+20-067
+20-067
 
 430.251.1
 
@@ -894,6 +922,7 @@ Art. 6
 Art. 7
 Art. 8
 Art. 8 al. 1
+Art. 8 al. 1
 Art. 8 al. 2
 Titre 1.2a
 Art. 9a
@@ -909,12 +938,11 @@ Art. 9h
 Art. 9i
 Art. 9k
 Titre 1.2c
+Titre 1.2c
 Art. 9l
+Art. 9l al. 1
 Titre 1a
 Art. 10a
-Art. 10a al. 1
-Art. 10b
-Art. 11 al. 1
 
 15.06.2007
 27.06.2008
@@ -936,6 +964,7 @@ Art. 11 al. 1
 17.06.2010
 28.04.2014
 27.06.2008
+03.07.2020
 28.04.2014
 17.06.2010
 17.06.2010
@@ -951,12 +980,11 @@ Art. 11 al. 1
 28.04.2014
 28.04.2014
 28.04.2014
+03.07.2020
 28.04.2014
+03.07.2020
 17.06.2010
 17.06.2010
-28.04.2014
-01.04.2015
-28.04.2014
 
 Entrée en vigueur
 01.08.2007
@@ -979,6 +1007,7 @@ Entrée en vigueur
 01.08.2010
 01.08.2014
 01.08.2008
+01.08.2020
 01.08.2014
 01.08.2010
 01.08.2010
@@ -994,12 +1023,11 @@ Entrée en vigueur
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2020
 01.08.2014
+01.08.2020
 01.08.2010
 01.08.2010
-01.08.2015
-01.08.2015
-01.08.2014
 
 Modification
 
@@ -1026,6 +1054,7 @@ abrogé
 titre modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -1040,12 +1069,11 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
 modifié
 introduit
 modifié
+introduit
+introduit
 
 07-70
 08-72
@@ -1067,6 +1095,7 @@ modifié
 10-52
 14-46
 08-72
+20-067
 14-46
 10-52
 10-52
@@ -1082,12 +1111,11 @@ modifié
 14-46
 14-46
 14-46
+20-067
 14-46
+20-067
 10-52
 10-52
-14-46
-15-32
-14-46
 
 15
 
@@ -1097,7 +1125,12 @@ Elément
 
 Décision
 
+Art. 10a al. 1
+Art. 10a al. 3
+Art. 10b
+Art. 11 al. 1
 Art. 11 al. 3
+Art. 11 al. 5
 Art. 11 al. 5
 Art. 13 al. 1
 Art. 13 al. 1
@@ -1121,9 +1154,15 @@ Art. A1-1
 Art. A1-1
 Art. A1-1 al. 1
 Annexe 1
+Annexe 1
 
 28.04.2014
+03.07.2020
+01.04.2015
 28.04.2014
+28.04.2014
+28.04.2014
+03.07.2020
 17.06.2010
 28.04.2014
 28.04.2014
@@ -1146,10 +1185,16 @@ Annexe 1
 28.04.2014
 02.05.2018
 02.05.2018
+03.07.2020
 
 Entrée en vigueur
+01.08.2015
+01.08.2020
+01.08.2015
 01.08.2014
 01.08.2014
+01.08.2014
+01.08.2020
 01.08.2010
 01.08.2014
 01.08.2014
@@ -1172,12 +1217,18 @@ Entrée en vigueur
 01.08.2014
 01.08.2018
 01.08.2018
+01.08.2020
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 introduit
+modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -1201,9 +1252,15 @@ modifié
 modifié
 abrogé
 introduit
+Contenu modifié
 
 14-46
+20-067
+15-32
 14-46
+14-46
+14-46
+20-067
 10-52
 14-46
 14-46
@@ -1226,53 +1283,46 @@ introduit
 14-46
 18-038
 18-038
+20-067
+
+Remplacements: tarif A2)
+
+71
+
+79
+
+86
 
 64
-
-92
-
-79
-71
-85
-
-79
-
-85
-
-63
 
 115
 
 99
 
-89
-
-105
+106
 
 120
 
-105
+106
+
+Ecoles
+
+Ecole enfantine, cycle élémentaire, Basisstufe, degré primaire
 
 Degré secondaire I,
-classe spéciale, enseignement spécialisé (soutien pédagogique ambulatoire,
-logopédie, psychomotricité), école spécialisée
+classe spéciale, enseignement spécialisé (soutien pédagogique ambulatoire, logopédie, psychomotricité), école spécialisée
 
 Année scolaire de
 préparation professionnelle, préapprentissage
 
-Ateliers, école de
-métiers (enseigne6)
-ment pratique)
+Ateliers, école de métiers (enseignement
+pratique)6)
 
-Gymnase, enseignement de maturité
-professionnelle, école
-de culture générale
+Gymnase, enseignement de maturité professionnelle, école de
+culture générale
 
 Ecole professionnelle
 (enseign. CT 13)
-
-Ecole professionnelle
-(enseign. CT 10)
 
 Ecole supérieure de
 commerce, école professionnelle commerciale (EDC, langues,
@@ -1283,19 +1333,14 @@ EPG
 
 Cours préparatoire,
 formation continue
-85
-
-96
 
 85
 
-96
+97
 
 85
 
-71
-
-79
+80
 
 92
 
@@ -1305,19 +1350,36 @@ formation continue
 
 64
 
-54
+57
 
-Intervenant-e4)
-s externes :
+Remplacements: tarif B3)
+
+85
+
+97
+
+85
+
+80
+
+92
+
+51
+
+69
+
+64
+
+57
+
+Intervenant-es externes4):
 tarif minimal
 
-166
+167
 
 189
 
-166
-
-140
+167
 
 156
 
@@ -1329,47 +1391,25 @@ tarif minimal
 
 125
 
-106
+111
 
-Intervenant-e4)
-s externes :
-5)
-tarif maximal
+Intervenant-es externes4):
+tarif maximal 5)
 30
 
 Auxiliaires de
-6)
-classe
-
-Montants en francs par leçon
-
-51
-
-69
-
-54
-
-67
-
-Ecole enfantine, cycle élémentaire, Basisstufe, degré primaire
-
-Remplace3)
-ments: tarif B
-
-Remplace2)
-ments: tarif A
-
-Ecoles
+classe 6)
 
 1
 430.251.1-A1
 
 Annexe 1 aux articles 5, alinéa 1, 9d, alinéa 1 et 9i
 
-(état au 01.08.2018)
+(état au 01.08.2020)
 
 Tarif des leçons ponctuelles
-1)
+
+Montants en francs par leçon1)
 
 2
 
@@ -1377,22 +1417,17 @@ Tarif des leçons ponctuelles
 
 1)
 
-La Section du personnel de l’Office des services centralisés de la Direction de l’instruction publique adapte les
-tarifs en fonction de la progression générale des traitements octroyée.
+La Section du personnel de l’Office des services centralisés adapte les tarifs en fonction de la progression générale des traitements octroyée.
 
 2)
 
 Tarif A: Exigences de formation entièrement satisfaites.
-Les remplaçants et les remplaçantes titulaires d'un diplôme d'enseignement d'un type d'école inférieur sont
-indemnisés selon le tarif A de leur diplôme si ce tarif est supérieur au tarif B du type d'école où se déroule le
-remplacement.
+Les remplaçants et les remplaçantes titulaires d'un diplôme d'enseignement d'un type d'école inférieur sont indemnisés selon le tarif A de leur diplôme si ce tarif est supérieur au tarif B du type d'école où se déroule le remplacement.
 
 3)
 
 Tarif B: Exigences de formation non satisfaites ou seulement partiellement.
-Les remplaçants et les remplaçantes titulaires d'un diplôme d'enseignement d'un type d'école inférieur sont
-indemnisés selon le tarif A de leur diplôme si ce tarif est supérieur au tarif B du type d'école où se déroule le
-remplacement.
+Les remplaçants et les remplaçantes titulaires d'un diplôme d'enseignement d'un type d'école inférieur sont indemnisés selon le tarif A de leur diplôme si ce tarif est supérieur au tarif B du type d'école où se déroule le remplacement.
 
 4)
 
@@ -1401,8 +1436,7 @@ ici.
 
 5)
 
-La direction d’un établissement du degré secondaire II ou d’une école supérieure peut, dans les limites du
-budget de l’école, relever le tarif maximal si elle ne peut engager d’enseignants ou d’enseignantes au tarif prévu.
+La direction d’un établissement du degré secondaire II ou d’une école supérieure peut, dans les limites du budget de l’école, relever le tarif maximal si elle ne peut engager d’enseignants ou d’enseignantes au tarif prévu.
 
 6)
 
