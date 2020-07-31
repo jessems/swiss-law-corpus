@@ -5,13777 +5,2224 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/787"
 title: "Verordnung des WBF und des UVEK vom 14. November 2019 zur Pflanzengesundheitsverordnung (PGesV-WBF-UVEK)"
 short: "PGesV-WBF-UVEK"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/787/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-787-20200101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/787/20200801/de/xml/fedlex-data-admin-ch-eli-cc-2019-787-20200801-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung des WBF und des UVEK
-zur Pflanzengesundheitsverordnung
-
 916.201
+
+Verordnung des WBF und des UVEK <br>zur Pflanzengesundheitsverordnung
 
 (PGesV-WBF-UVEK)
-vom 14. November 2019 (Stand am 1. Januar 2020)
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)
-und das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation (UVEK),
-gestützt auf die Artikel 4 Absatz 3, 24 Absatz 2, 29 Absätze 2, 3 und 5, 30, 33
-Absätze 1, 2 und 5, 39 Absatz 2, 40 Absatz 1, 49 Absatz 6, 53 Absatz 1, 60 Absatz
-2, 75 Absätze 5 und 7, 83 Absatz 2, 96 Absatz 1 sowie 97 Absatz 4 der
-Pflanzengesundheitsverordnung vom 31. Oktober 20181 (PGesV),
+vom 14. November 2019 (Stand am 1. August 2020)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF) und das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
+
+gestützt auf die Artikel 4 Absatz 3, 24 Absatz 2, 29 Absätze 2, 3 und 5, 29*b*, 30, 33 Absätze 1, 2 und 5, 38*a*, 39 Absatz 2, 40 Absatz 1, 49 Absatz 6, 53 Absatz 1, 59*a*, 60 Absatz 2, 75 Absätze 5 und 7, 96 Absatz 1 sowie 97 Absatz 4 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^1] (PGesV),[^2]
+
 verordnen:
 
-1. Abschnitt: Gegenstand
-Art. 1
-Diese Verordnung enthält Ausführungsbestimmungen zur PGesV. Sie legt insbesondere die Quarantäneorganismen und die geregelten Nicht-Quarantäneorganismen
-fest sowie die Waren, die nicht oder nur unter bestimmten Voraussetzungen eingeführt oder in Verkehr gebracht werden dürfen.
+# 1. Abschnitt: Gegenstand
 
-2. Abschnitt:
-Quarantäneorganismen, Schutzgebiete und SchutzgebietQuarantäneorganismen
-Art. 2
+###### Art. 1
 
-Quarantäneorganismen
+Diese Verordnung enthält Ausführungsbestimmungen zur PGesV. Sie legt insbesondere die Quarantäneorganismen und die geregelten Nicht-Quarantäneorganismen fest sowie die Waren, die nicht oder nur unter bestimmten Voraussetzungen eingeführt oder in Verkehr gebracht werden dürfen.
 
-1 Besonders
+# 2. Abschnitt: Quarantäneorganismen, Schutzgebiete und Schutzgebiet-Quarantäneorganismen
 
-gefährliche Schadorganismen, die als Quarantäneorganismen gelten,
-sind in Anhang 1 aufgeführt. Dort wird zudem die für den jeweiligen Schadorganismus zuständige Behörde genannt.
+###### Art. 2 Quarantäneorganismen
 
-2 Quarantäneorganismen, die prioritär zu behandeln sind, sind in Anhang 1 entspre-
+<sup>1</sup> Besonders gefährliche Schadorganismen, die als Quarantäneorganismen gelten, sind in Anhang 1 aufgeführt. Dort wird zudem die für den jeweiligen Schadorganismus zuständige Behörde genannt.
 
-chend gekennzeichnet.
-Art. 3
+<sup>2</sup> Quarantäneorganismen, die prioritär zu behandeln sind, sind in Anhang 1 entsprechend gekennzeichnet.
 
-Schutzgebiete und Schutzgebiet-Quarantäneorganismen
+###### Art. 3 Schutzgebiete und Schutzgebiet-Quarantäneorganismen
 
-Schutzgebiete und die betreffenden Schutzgebiet-Quarantäneorganismen sind in
-Anhang 2 aufgeführt.
+Schutzgebiete und die betreffenden Schutzgebiet-Quarantäneorganismen sind in Anhang 2 aufgeführt.
 
-AS 2019 4773
-1
-SR 916.20
+# 3. Abschnitt: Geregelte Nicht-Quarantäneorganismen
 
-1
+###### Art. 4 Befall von spezifischen Pflanzen mit geregelten Nicht-Quarantäneorganismen
 
-916.201
+<sup>1</sup> Die spezifischen zum Anpflanzen bestimmten Pflanzen, die bei Befall mit den in Anhang 3 aufgeführten geregelten Nicht-Quarantäneorganismen nicht zu gewerblichen Zwecken eingeführt und in Verkehr gebracht werden dürfen, sind in Anhang 3 aufgeführt.
 
-Landwirtschaftliche Produktion
+<sup>2</sup> Ebenfalls in Anhang 3 sind die Schwellenwerte für den Befall aufgeführt, unterhalb denen die spezifischen zum Anpflanzen bestimmten Pflanzen auch zu gewerblichen Zwecken eingeführt und in Verkehr gebracht werden dürfen.
 
-3. Abschnitt: Geregelte Nicht-Quarantäneorganismen
-Art. 4
+###### Art. 5 Massnahmen gegen das Auftreten von geregelten Nicht-Quarantäneorganismen
 
-Befall von spezifischen Pflanzen mit geregelten NichtQuarantäneorganismen
+<sup>1</sup> Die spezifischen zum Anpflanzen bestimmten Pflanzen nach Artikel 4 dürfen nur dann zu gewerblichen Zwecken eingeführt und in Verkehr gebracht werden, wenn die in Anhang 4 aufgeführten Massnahmen ergriffen wurden.
 
-1 Die spezifischen zum Anpflanzen bestimmten Pflanzen, die bei Befall mit den in
+<sup>2</sup> Betriebe, die für die Ausstellung von Pflanzenpässen zugelassenen sind, müssen die ergriffenen Massnahmen aufzeichnen und die Aufzeichnungen während mindestens drei Jahren aufbewahren.
 
-Anhang 3 aufgeführten geregelten Nicht-Quarantäneorganismen nicht zu gewerblichen Zwecken eingeführt und in Verkehr gebracht werden dürfen, sind in Anhang 3
-aufgeführt.
-2 Ebenfalls in Anhang 3 sind die Schwellenwerte für den Befall aufgeführt, unter-
+###### Art. 6 Massnahmen gegen das Auftreten von Erwinia amylovora
 
-halb denen die spezifischen zum Anpflanzen bestimmten Pflanzen auch zu gewerblichen Zwecken eingeführt und in Verkehr gebracht werden dürfen.
-Art. 5
+<sup>1</sup> Der zuständige kantonale Dienst kann in Absprache mit dem Bundesamt für Landwirtschaft (BLW) Gebiete ausscheiden, in denen die Häufigkeit des Auftretens von *Erwinia amylovora* (Burr.) Winsl. *et al.* auf Wirtspflanzen (Prävalenz) gering gehalten werden soll.
 
-Massnahmen gegen das Auftreten von geregelten NichtQuarantäneorganismen
+<sup>2</sup>
 
-1 Die spezifischen zum Anpflanzen bestimmten Pflanzen nach Artikel 4 dürfen nur
+Wer in einem nach Absatz 1 ausgeschiedenen Gebiet Pflanzen besitzt, die von*Erwinia amylovora* (Burr.) Winsl. *et al.*befallen werden könnten, muss folgende Massnahmen ergreifen:
 
-dann zu gewerblichen Zwecken eingeführt und in Verkehr gebracht werden, wenn
-die in Anhang 4 aufgeführten Massnahmen ergriffen wurden.
-2 Betriebe, die für die Ausstellung von Pflanzenpässen zugelassenen sind, müssen
+- a. Überwachung der phytosanitären Lage bezüglich *Erwinia amylovora* (Burr.) Winsl. *et al.*;
+- b. Meldung an den zuständigen kantonalen Dienst bei Verdacht oder Feststellung, dass *Erwinia amylovora* (Burr.) Winsl. *et al.*aufgetreten ist; und
+- c. möglichst rasche Entfernung und sachgerechte Vernichtung befallener Pflanzenteile.
 
-die ergriffenen Massnahmen aufzeichnen und die Aufzeichnungen während mindestens drei Jahren aufbewahren.
-Art. 6
+<sup>3</sup> Der zuständige kantonale Dienst kontrolliert die Durchführung der Massnahmen.
 
-Massnahmen gegen das Auftreten von Erwinia amylovora
+<sup>4</sup> Unabhängig davon, ob Gebiete nach Absatz 1 ausgeschieden werden, sind die Einfuhr, die Produktion und das Inverkehrbringen von *Cotoneaster* Ehrh., *Photinia davidiana* Cardot und *Photinia nussia* Cardot verboten.
 
-1 Der
+# 4. Abschnitt: Einfuhr von Waren und Überführen von Waren in Schutzgebiete
 
-zuständige kantonale Dienst kann in Absprache mit dem Bundesamt für
-Landwirtschaft (BLW) Gebiete ausscheiden, in denen die Häufigkeit des Auftretens
-von Erwinia amylovora (Burr.) Winsl. et al. auf Wirtspflanzen (Prävalenz) gering
-gehalten werden soll.
+###### Art. 7 Waren, deren Einfuhr aus Drittländern verboten oder nur unter bestimmten Voraussetzungen erlaubt ist
 
-2 Wer in einem nach Absatz 1 ausgeschiedenen Gebiet Pflanzen besitzt, die von
+<sup>1</sup> Waren, deren Einfuhr aus bestimmten Drittländern verboten ist, sind in Anhang 5 aufgeführt.
 
-Erwinia amylovora (Burr.) Winsl. et al. befallen werden könnten, muss folgende
-Massnahmen ergreifen:
-a.
+<sup>2</sup> Waren, deren Einfuhr aus bestimmten Drittländern nur unter der Voraussetzung erlaubt ist, dass ihnen ein Pflanzengesundheitszeugnis für die Einfuhr beiliegt, sind in Anhang 6 aufgeführt.[^3]
 
-Überwachung der phytosanitären Lage bezüglich Erwinia amylovora (Burr.)
-Winsl. et al.;
+<sup>3</sup> Die spezifischen Voraussetzungen, die bestimmte Waren nach Absatz 2 für die Einfuhr aus bestimmten Drittländern zusätzlich erfüllen müssen, sind in Anhang 7 aufgeführt.[^4]
 
-b.
+###### Art. 8 Samen und weitere Waren, deren Einfuhr aus der EU nur mit einem Pflanzenpass erlaubt ist
 
-Meldung an den zuständigen kantonalen Dienst bei Verdacht oder Feststellung, dass Erwinia amylovora (Burr.) Winsl. et al. aufgetreten ist; und
+Die Samen und die weiteren Waren, deren Einfuhr aus der Europäischen Union (EU) nach Artikel 39 Absatz 2 PGesV unter der Voraussetzung erlaubt ist, dass ihnen ein Pflanzenpass beiliegt, sind in Anhang 8 aufgeführt.
 
-c.
+###### Art. 8a[^5] Warenspezifische Voraussetzungen für die Einfuhr aus der EU
 
-möglichst rasche Entfernung und sachgerechte Vernichtung befallener
-Pflanzenteile.
+Die Waren, die nur aus der EU eingeführt werden dürfen, wenn sie die Voraussetzungen nach Anhang 8*a* erfüllen, sind in Anhang 8*a* aufgeführt.
 
-3 Der zuständige kantonale Dienst kontrolliert die Durchführung der Massnahmen.
-4 Unabhängig davon, ob Gebiete nach Absatz 1 ausgeschieden werden, sind die
+###### Art. 9 Waren, deren Überführen in ein Schutzgebiet und deren Inverkehrbringen im Schutzgebiet verboten oder nur unter bestimmten Voraussetzungen erlaubt sind
 
-Einfuhr, die Produktion und das Inverkehrbringen von Cotoneaster Ehrh., Photinia
-davidiana Cardot und Photinia nussia Cardot verboten.
+<sup>1</sup> Waren, deren Überführen in ein Schutzgebiet und deren Inverkehrbringen im Schutzgebiet verboten sind, sind in Anhang 9 Ziffer 1 aufgeführt.
 
-2
+<sup>2</sup> Waren, deren Überführen in ein Schutzgebiet und deren Inverkehrbringen im Schutzgebiet nur unter der Voraussetzung erlaubt ist, dass ihnen ein Pflanzenpass für Schutzgebiete beiliegt, sind in Anhang 9 Ziffer 2 aufgeführt.
 
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
+<sup>3</sup> Die Waren, die nur in ein Schutzgebiet überführt oder in einem Schutzgebiet in Verkehr gebracht werden dürfen, wenn sie die Voraussetzungen nach Anhang 9 Ziffer 3 erfüllen, sind in Anhang 9 Ziffer 3 aufgeführt.[^6]
 
-916.201
+# 5. Abschnitt: Einfuhrkontrolle
 
-4. Abschnitt:
-Einfuhr von Waren und Überführen von Waren in Schutzgebiete
-Art. 7
+###### Art. 10 Anmeldung beim Eidgenössischen Pflanzenschutzdienst
 
-Waren, deren Einfuhr aus Drittländern verboten oder nur unter
-bestimmten Voraussetzungen erlaubt ist
+<sup>1</sup> Die anmeldepflichtige Person muss die kontrollpflichtige Ware spätestens am Tag vor der Einfuhr beim Eidgenössischen Pflanzenschutzdienst (EPSD) anmelden.
 
-1 Waren, deren Einfuhr aus bestimmten Drittländern verboten ist, sind in Anhang 5
+<sup>2</sup> Sie muss zu diesem Zweck elektronische Kopien der für die Einfuhr relevanten Dokumente, namentlich des Pflanzengesundheitszeugnisses, des Lieferscheins und des Luftfrachtbriefes, dem gemeinsamen Gesundheitseingangsdokument (GGED) anfügen oder per E-Mail an die Eingangsstelle senden.
 
-aufgeführt.
-2 Waren, deren Einfuhr aus Drittländern unter der Voraussetzung erlaubt ist, dass
+<sup>3</sup> Der EPSD kann kürzere Fristen als jene nach Absatz 1 vorsehen. Er gibt diese auf seiner Website[^7] bekannt.
 
-ihnen ein Pflanzengesundheitszeugnis für die Einfuhr beiliegt, sind in Anhang 6
-aufgeführt.
-3 Die spezifischen Voraussetzungen, die bestimmte Waren nach Absatz 2 für die
+###### Art. 11 Massnahmen im Reiseverkehr
 
-Einfuhr aus Drittländern erfüllen müssen, sind in Anhang 7 aufgeführt.
-Art. 8
+<sup>1</sup> Stellen die Zollstellen im Reiseverkehr Waren nach Artikel 7 Absatz 1 oder Waren nach Artikel 7 Absatz 2, denen kein Pflanzengesundheitszeugnis beiliegt, fest, so weisen sie die anmeldepflichtige Person darauf hin, dass die Ware vor Ort entsorgt werden kann oder vom EPSD beschlagnahmt wird.
 
-Samen und weitere Waren, deren Einfuhr aus der EU nur mit einem
-Pflanzenpass erlaubt ist
+<sup>2</sup> Entsorgt die anmeldepflichtige Person die Ware nicht vor Ort, so veranlasst die Zollstelle, dass die zuständige Eingangsstelle des EPSD die Ware beschlagnahmt.
 
-Die Samen und die weiteren Waren, deren Einfuhr aus der Europäischen Union
-(EU) nach Artikel 39 Absatz 2 PGesV unter der Voraussetzung erlaubt ist, dass
-ihnen ein Pflanzenpass beiliegt, sind in Anhang 8 aufgeführt.
-Art. 9
+<sup>3</sup> Stellen die Zollstellen im Reiseverkehr Waren nach Artikel 7 Absatz 2 fest, denen ein Pflanzengesundheitszeugnis beiliegt, so benachrichtigen sie die zuständige Eingangsstelle des EPSD für die Durchführung der Kontrollen.
 
-Waren, deren Überführen in ein Schutzgebiet und deren
-Inverkehrbringen im Schutzgebiet verboten oder nur unter
-bestimmten Voraussetzungen erlaubt sind
+<sup>4</sup> Die Zollstellen unterstützen den EPSD bei der Durchführung von Kontrollkampagnen.
 
-1 Waren,
+# 6. Abschnitt: Quarantänestationen und geschlossene Anlagen
 
-deren Überführen in ein Schutzgebiet und deren Inverkehrbringen im
-Schutzgebiet verboten sind, sind in Anhang 9 Ziffer 1 aufgeführt.
-
-2 Waren,
-
-deren Überführen in ein Schutzgebiet und deren Inverkehrbringen im
-Schutzgebiet nur unter der Voraussetzung erlaubt ist, dass ihnen ein Pflanzenpass
-für Schutzgebiete beiliegt, sind in Anhang 9 Ziffer 2 aufgeführt.
-
-3 Die Voraussetzungen, welche die Waren nach Absatz 2 erfüllen müssen, damit für
-
-sie ein Pflanzenpass für Schutzgebiete ausgestellt wird, sind in Anhang 9 Ziffer 3
-aufgeführt.
-
-5. Abschnitt: Einfuhrkontrolle
-Art. 10
-
-Anmeldung beim Eidgenössischen Pflanzenschutzdienst
-
-1 Die anmeldepflichtige Person muss die kontrollpflichtige Ware spätestens am Tag
-
-vor der Einfuhr beim Eidgenössischen Pflanzenschutzdienst (EPSD) anmelden.
-2 Sie muss zu diesem Zweck elektronische Kopien der für die Einfuhr relevanten
-
-Dokumente, namentlich des Pflanzengesundheitszeugnisses, des Lieferscheins und
-des Luftfrachtbriefes, dem gemeinsamen Gesundheitseingangsdokument (GGED)
-anfügen oder per E-Mail an die Eingangsstelle senden.
-
-3
-
-916.201
-
-Landwirtschaftliche Produktion
-
-3 Der EPSD kann kürzere Fristen als jene nach Absatz 1 vorsehen. Er gibt diese auf
-
-seiner Website2 bekannt.
-Art. 11
-
-Massnahmen im Reiseverkehr
-
-1 Stellen die Zollstellen im Reiseverkehr Waren nach Artikel 7 Absatz 1 oder Waren
-
-nach Artikel 7 Absatz 2, denen kein Pflanzengesundheitszeugnis beiliegt, fest, so
-weisen sie die anmeldepflichtige Person darauf hin, dass die Ware vor Ort entsorgt
-werden kann oder vom EPSD beschlagnahmt wird.
-2 Entsorgt die anmeldepflichtige Person die Ware nicht vor Ort, so veranlasst die
-
-Zollstelle, dass die zuständige Eingangsstelle des EPSD die Ware beschlagnahmt.
-3 Stellen die Zollstellen im Reiseverkehr Waren nach Artikel 7 Absatz 2 fest, denen
-
-ein Pflanzengesundheitszeugnis beiliegt, so benachrichtigen sie die zuständige
-Eingangsstelle des EPSD für die Durchführung der Kontrollen.
-4 Die Zollstellen unterstützen den EPSD bei der Durchführung von Kontrollkam-
-
-pagnen.
-
-6. Abschnitt: Quarantänestationen und geschlossene Anlagen
-Art. 12
-
-Anforderungen an Quarantänestationen und geschlossene Anlagen
+###### Art. 12 Anforderungen an Quarantänestationen und geschlossene Anlagen
 
 Quarantänestationen und geschlossene Anlagen müssen die folgenden Anforderungen erfüllen:
-a.
 
-Die physische Isolation der unter Quarantäne oder unter Verschluss zu haltenden Ware ist gewährleistet.
+- a. Die physische Isolation der unter Quarantäne oder unter Verschluss zu haltenden Ware ist gewährleistet.
+- b. Der Zutritt zur Quarantänestation oder geschlossenen Anlage muss eingeschränkt werden können.
+- c. Die Sterilisierung, Dekontaminierung oder Vernichtung befallener Waren, Abfälle und Ausrüstungen innerhalb der Quarantänestation oder geschlossenen Anlage ist möglich.
+- d. Es steht genügend Personal mit ausreichender Qualifikation zur Verfügung.
+- e. Ein Notfallplan ist vorhanden.
 
-b.
+###### Art. 13 Betrieb von Quarantänestationen und geschlossenen Anlagen
 
-Der Zutritt zur Quarantänestation oder geschlossenen Anlage muss eingeschränkt werden können.
+Die im Rahmen der Anerkennung der Quarantänestation oder der geschlossenen Anlage bestimmte zuständige Person ist verantwortlich für:
 
-c.
+- a. die Überwachung der Quarantänestation oder der geschlossenen Anlage und deren Umgebung im Hinblick auf das Auftreten besonders gefährlicher Schadorganismen;
+- b. das Ergreifen notwendiger Massnahmen bei Auftreten besonders gefährlicher Schadorganismen;
+- c. die Vergabe der Zutrittsberechtigung; und
+- d.
+  die Buchführung über:
+  - 1. Personen, die zutrittsberechtigt sind,
+  - 2. Besucherinnen und Besucher, die in Begleitung einer zutrittsberechtigten Person Zugang zur Quarantänestation oder geschlossenen Anlage erhalten,
+  - 3. Waren, die in die Quarantänestation oder geschlossene Anlage transportiert werden und sie verlassen,
+  - 4. den Ursprung der Waren, die in die Quarantänestation oder geschlossene Anlage transportiert werden, und
+  - 5. das Auftreten von besonders gefährlichen Schadorganismen.
 
-Die Sterilisierung, Dekontaminierung oder Vernichtung befallener Waren,
-Abfälle und Ausrüstungen innerhalb der Quarantänestation oder geschlossenen Anlage ist möglich.
+###### Art. 14 Kontrolle der Quarantänestationen und geschlossenen Anlagen
 
-d.
+<sup>1</sup> Der EPSD kontrolliert regelmässig, ob Quarantänestationen und geschlossene Anlagen die Anforderungen nach Artikel 12 und die Pflichten nach Artikel 13 erfüllen.
 
-Es steht genügend Personal mit ausreichender Qualifikation zur Verfügung.
+<sup>2</sup> Er widerruft die Anerkennung einer Quarantänestation oder geschlossenen Anlage oder knüpft ihre Beibehaltung an Auflagen, wenn die Anforderungen nach Artikel 12 oder die Pflichten nach Artikel 13 nicht mehr erfüllt werden.
 
-e.
+# 7. Abschnitt: Inverkehrbringen von Waren
 
-Ein Notfallplan ist vorhanden.
+###### Art. 15 Samen und weitere Waren, deren Inverkehrbringen nur mit einem Pflanzenpass erlaubt ist[^8]
 
-Art. 13
+Die Samen und die weiteren Waren, deren Inverkehrbringen nach Artikel 60 Absatz 2 PGesV unter der Voraussetzung erlaubt ist, dass ihnen ein Pflanzenpass beiliegt, sind in Anhang 8 aufgeführt.
 
-Betrieb von Quarantänestationen und geschlossenen Anlagen
+###### Art. 15a[^9] Warenspezifische Voraussetzungen für das Inverkehrbringen
 
-Die im Rahmen der Anerkennung der Quarantänestation oder der geschlossenen
-Anlage bestimmte zuständige Person ist verantwortlich für:
-a.
+Die Waren, die nur in Verkehr gebracht werden dürfen, wenn sie die Voraussetzungen nach Anhang 8*a* erfüllen, sind in Anhang 8*a* aufgeführt.
 
-2
+# 8. Abschnitt: Pflanzenpass
 
-4
+###### Art. 16 Formale Anforderungen an den Pflanzenpass
 
-die Überwachung der Quarantänestation oder der geschlossenen Anlage und
-deren Umgebung im Hinblick auf das Auftreten besonders gefährlicher
-Schadorganismen;
+<sup>1</sup> Betriebe, die für die Ausstellung von Pflanzenpässen zugelassen sind, müssen die nach Anhang 7 PGesV vorgeschriebenen Elemente auf dem Pflanzenpass in einem rechteckigen Textfeld anordnen.
 
-www.blw.admin.ch > Nachhaltige Produktion > Pflanzengesundheit
+<sup>2</sup> Sie müssen die Elemente durch Ränder eingrenzen oder auf andere Weise deutlich von anderen Angaben oder Bildzeichen trennen.
 
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
+###### Art. 17 Muster für Pflanzenpässe
 
-b.
+<sup>1</sup> Der Pflanzenpass für die Einfuhr von Waren aus der EU und für das Inverkehrbringen von Waren muss einem der Muster in Anhang 10 Ziffer 2 entsprechen.
 
-916.201
+<sup>2</sup> Der Pflanzenpass für das Überführen von Waren in Schutzgebiete und das Inverkehrbringen von Waren in Schutzgebieten muss einem der Muster in Anhang 10 Ziffer 3 entsprechen.
 
-das Ergreifen notwendiger Massnahmen bei Auftreten besonders gefährlicher Schadorganismen;
+<sup>3</sup> Der Pflanzenpass für die Einfuhr von Waren aus der EU und für das Inverkehrbringen von Waren, der mit einer amtlichen Etikette für die Zertifizierung nach Artikel 17 der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998<sup>[^10]</sup> kombiniert wird, muss einem der Muster in Anhang 10 Ziffer 4 entsprechen.
 
-c.
+<sup>4</sup> Der Pflanzenpass für das Überführen von Waren in Schutzgebiete und für das Inverkehrbringen von Waren in Schutzgebieten, der mit einer amtlichen Etikette für die Zertifizierung nach Artikel 17 der Vermehrungsmaterial-Verordnung kombiniert wird, muss einem der Muster in Anhang 10 Ziffer 5 entsprechen.
 
-die Vergabe der Zutrittsberechtigung; und
+###### Art. 18 Rückverfolgbarkeitscode
 
-d.
+Die Typen und Arten von Pflanzen, für welche die Ausnahme nach Artikel 75 Absatz 6 PGesV betreffend den Rückverfolgbarkeitscode nicht gilt, sind in Anhang 11 aufgeführt.
 
-die Buchführung über:
-1. Personen, die zutrittsberechtigt sind,
-2. Besucherinnen und Besucher, die in Begleitung einer zutrittsberechtigten Person Zugang zur Quarantänestation oder geschlossenen Anlage
-erhalten,
-3. Waren, die in die Quarantänestation oder geschlossene Anlage transportiert werden und sie verlassen,
-4. den Ursprung der Waren, die in die Quarantänestation oder geschlossene Anlage transportiert werden, und
-5. das Auftreten von besonders gefährlichen Schadorganismen.
+###### Art. 19[^11]
 
-Art. 14
+# 9. Abschnitt: Finanzierung im Bereich Landwirtschaft und produzierender Gartenbau
 
-Kontrolle der Quarantänestationen und geschlossenen Anlagen
+###### Art. 20 Kriterien für die Bemessung von Abfindungen
 
-1 Der
+<sup>1</sup>
 
-EPSD kontrolliert regelmässig, ob Quarantänestationen und geschlossene
-Anlagen die Anforderungen nach Artikel 12 und die Pflichten nach Artikel 13
-erfüllen.
+Das BLW berücksichtigt für die Bemessung von Abfindungen nach Artikel 96 PGesV insbesondere folgende Kriterien:
 
-2 Er widerruft die Anerkennung einer Quarantänestation oder geschlossenen Anlage
+- a. Befallssituation zum Zeitpunkt der Anordnung der Massnahmen;
+- b. Höhe des Schadens;
+- c. wirtschaftliche Folgen des Schadens für den Betrieb;
+- d. Vorhandensein anderweitiger Haftungs- oder Versicherungsansprüche;
+- e. Versicherbarkeit des Schadens;
+- f. Möglichkeit der Schadensverhütung oder -verminderung durch den Betrieb.
 
-oder knüpft ihre Beibehaltung an Auflagen, wenn die Anforderungen nach Artikel
-12 oder die Pflichten nach Artikel 13 nicht mehr erfüllt werden.
+<sup>2</sup> Für die Berechnung der Höhe des Schadens ist der Marktwert der vernichteten oder für das Inverkehrbringen gesperrten Waren zum Zeitpunkt, zu dem die Massnahmen verfügt worden sind, massgebend.
 
-7. Abschnitt: Inverkehrbringen von Waren
-Art. 15
-Die Samen und die weiteren Waren, deren Inverkehrbringen nach Artikel 60 Absatz 2 PGesV unter der Voraussetzung erlaubt ist, dass ihnen ein Pflanzenpass
-beiliegt, sind in Anhang 8 aufgeführt.
+###### Art. 21 Anerkannte Kosten für Abgeltungen an Kantone
 
-8. Abschnitt: Pflanzenpass
-Art. 16
+<sup>1</sup> Als anerkannt gelten die Kosten nach Artikel 97 PGesV, wenn die Massnahmen, durch die die Kosten entstanden sind, nach Richtlinien oder Notfallplänen des BLW oder in Absprache mit diesem durchgeführt worden sind. Die Kantone erhalten die Abgeltungen nur, wenn die Massnahmen abgeschlossen sind und die Ausgaben belegt werden können.
 
-Formale Anforderungen an den Pflanzenpass
+<sup>2</sup> Für Personalkosten einschliesslich Spesen und Auslagen wird ein Tagesansatz von 520 Franken anerkannt.
 
-1 Betriebe, die für die Ausstellung von Pflanzenpässen zugelassen sind, müssen die
+<sup>3</sup>
 
-nach Anhang 7 PGesV vorgeschriebenen Elemente auf dem Pflanzenpass in einem
-rechteckigen Textfeld anordnen.
-2 Sie müssen die Elemente durch Ränder eingrenzen oder auf andere Weise deutlich
+Das BLW vergütet Abfindungen, die ein Kanton gewährt hat, sofern der Kanton die Kriterien nach Artikel 20 berücksichtigt hat und die Billigkeit der Abfindung nachvollziehbar ist:
 
-von anderen Angaben oder Bildzeichen trennen.
+- a. zu 75 Prozent beim erstmaligen Auftreten eines Quarantäneorganismus oder eines potenziellen Quarantäneorganismus im Kantonsgebiet;
+- b. zu 50 Prozent bei einem weiteren Auftreten desselben Organismus.
 
-5
+###### Art. 22 Gesuch um Abgeltungen
 
-916.201
-Art. 17
+<sup>1</sup> Gesuche um Abgeltungen sind spätestens sechs Monate nach Abschluss der Massnahmen beim BLW einzureichen. Dem Gesuch sind alle erforderlichen Belege beizulegen.
 
-Landwirtschaftliche Produktion
+<sup>2</sup> Gesuche um Abgeltungen für Überwachungsmassnahmen sind bis spätestens Ende März des Jahres einzureichen, das auf das Jahr folgt, in dem die Überwachungsmassnahmen durchgeführt wurden.
 
-Muster für Pflanzenpässe
+<sup>3</sup> Das BLW stellt das Gesuchsformular in geeigneter Form zur Verfügung.
 
-1 Der Pflanzenpass für die Einfuhr von Waren aus der EU und für das Inverkehr-
+# 10. Abschnitt: Schlussbestimmungen
 
-bringen von Waren muss einem der Muster in Anhang 10 Ziffer 2 entsprechen.
-2 Der Pflanzenpass für das Überführen von Waren in Schutzgebiete und das Inver-
+###### Art. 23 Aufhebung eines anderen Erlasses
 
-kehrbringen von Waren in Schutzgebieten muss einem der Muster in Anhang 10
-Ziffer 3 entsprechen.
-3 Der Pflanzenpass für die Einfuhr von Waren aus der EU und für das Inverkehr-
+Die Verordnung des WBF vom 15. April 2002[^12] über die verbotenen Pflanzen wird aufgehoben.
 
-bringen von Waren, der mit einer amtlichen Etikette für die Zertifizierung nach
-Artikel 17 der Vermehrungsmaterial-Verordnung vom 7. Dezember 19983 kombiniert wird, muss einem der Muster in Anhang 10 Ziffer 4 entsprechen.
-4 Der Pflanzenpass für das Überführen von Waren in Schutzgebiete und für das
-
-Inverkehrbringen von Waren in Schutzgebieten, der mit einer amtlichen Etikette für
-die Zertifizierung nach Artikel 17 der Vermehrungsmaterial-Verordnung kombiniert
-wird, muss einem der Muster in Anhang 10 Ziffer 5 entsprechen.
-Art. 18
-
-Rückverfolgbarkeitscode
-
-Die Typen und Arten von Pflanzen, für welche die Ausnahme nach Artikel 75
-Absatz 6 PGesV betreffend den Rückverfolgbarkeitscode nicht gilt, sind in Anhang 11 aufgeführt.
-Art. 19
-
-Warenspezifische Voraussetzungen für die Ausstellung
-des Pflanzenpasses
-
-Die warenspezifischen Voraussetzungen, die in der Schweiz und in der EU produzierte Waren erfüllen müssen, damit für sie ein Pflanzenpass ausgestellt wird, sind in
-Anhang 12 aufgeführt.
-
-9. Abschnitt:
-Finanzierung im Bereich Landwirtschaft und produzierender
-Gartenbau
-Art. 20
-
-Kriterien für die Bemessung von Abfindungen
-
-1 Das BLW berücksichtigt für die Bemessung von Abfindungen nach Artikel 96
-
-PGesV insbesondere folgende Kriterien:
-
-3
-
-6
-
-a.
-
-Befallssituation zum Zeitpunkt der Anordnung der Massnahmen;
-
-b.
-
-Höhe des Schadens;
-
-c.
-
-wirtschaftliche Folgen des Schadens für den Betrieb;
-
-d.
-
-Vorhandensein anderweitiger Haftungs- oder Versicherungsansprüche;
-
-SR 916.151
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-e.
-
-Versicherbarkeit des Schadens;
-
-f.
-
-Möglichkeit der Schadensverhütung oder -verminderung durch den Betrieb.
-
-2 Für die Berechnung der Höhe des Schadens ist der Marktwert der vernichteten
-
-oder für das Inverkehrbringen gesperrten Waren zum Zeitpunkt, zu dem die Massnahmen verfügt worden sind, massgebend.
-Art. 21
-
-Anerkannte Kosten für Abgeltungen an Kantone
-
-1 Als anerkannt gelten die Kosten nach Artikel 97 PGesV, wenn die Massnahmen,
-
-durch die die Kosten entstanden sind, nach Richtlinien oder Notfallplänen des BLW
-oder in Absprache mit diesem durchgeführt worden sind. Die Kantone erhalten die
-Abgeltungen nur, wenn die Massnahmen abgeschlossen sind und die Ausgaben
-belegt werden können.
-2 Für Personalkosten einschliesslich Spesen und Auslagen wird ein Tagesansatz von
-
-520 Franken anerkannt.
-3 Das BLW vergütet Abfindungen, die ein Kanton gewährt hat, sofern der Kanton
-
-die Kriterien nach Artikel 20 berücksichtigt hat und die Billigkeit der Abfindung
-nachvollziehbar ist:
-a.
-
-zu 75 Prozent beim erstmaligen Auftreten eines Quarantäneorganismus oder
-eines potenziellen Quarantäneorganismus im Kantonsgebiet;
-
-b.
-
-zu 50 Prozent bei einem weiteren Auftreten desselben Organismus.
-
-Art. 22
-
-Gesuch um Abgeltungen
-
-1 Gesuche um Abgeltungen sind spätestens sechs Monate nach Abschluss der Mass-
-
-nahmen beim BLW einzureichen. Dem Gesuch sind alle erforderlichen Belege
-beizulegen.
-2 Gesuche um Abgeltungen für Überwachungsmassnahmen sind bis spätestens Ende
-
-März des Jahres einzureichen, das auf das Jahr folgt, in dem die Überwachungsmassnahmen durchgeführt wurden.
-3 Das BLW stellt das Gesuchsformular in geeigneter Form zur Verfügung.
-
-10. Abschnitt: Schlussbestimmungen
-Art. 23
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung des WBF vom 15. April 20024 über die verbotenen Pflanzen wird
-aufgehoben.
-Art. 24
-
-Änderung anderer Erlasse
+###### Art. 24 Änderung anderer Erlasse
 
 Die Änderung anderer Erlasse wird in Anhang 13 geregelt.
-4
 
-[AS 2002 1098, 2007 4477 Ziff. V 19]
+###### Art. 25 Übergangsbestimmung
 
-7
+Samen, die vor Inkrafttreten dieser Verordnung produziert worden sind, dürfen nach bisherigem Recht in Verkehr gebracht werden.
 
-916.201
-Art. 25
-
-Landwirtschaftliche Produktion
-
-Übergangsbestimmung
-
-Samen, die vor Inkrafttreten dieser Verordnung produziert worden sind, dürfen nach
-bisherigem Recht in Verkehr gebracht werden.
-Art. 26
-
-Inkrafttreten
+###### Art. 26 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 
-8
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
 Anhang 1
+
 (Art. 2)
 
-Quarantäneorganismen
-1.
-
-Quarantäneorganismen, deren Auftreten in der Schweiz nicht
-festgestellt wurde
-Bakterien
-
-1.1
-
-Schadorganismus [EPPO5 Code]
-
-1.1.1
-1.1.2
-1.1.3
-1.1.4
-
-Prioritär zu
-behandeln
-
-1.1.15
-
-Candidatus Liberibacter africanus [LIBEAF]
-–
-Candidatus Liberibacter americanus [LIBEAM]
-–
-–
-Candidatus Liberibacter asiaticus [LIBEAS]
-Curtobacterium flaccumfaciens pv. flaccumfaciens (Hedges) –
-Collins & Jones [CORBFL]
-ja
-Clavibacter sepedonicus Li et al. [CORBSE]
-Pantoea stewartii subsp. stewartii (Smith) Mergaert, Ver–
-donck & Kersters [ERWIST]
-Ralstonia pseudosolanacearum Safni, Cleenwerck, de Vos, –
-Fegan, Sly & Kappler [RALSPS]
-Ralstonia solanacearum (Smith) Yabuuchi et al. [RALSSL] ja
-Ralstonia syzygii subsp. celebesensis (Roberts et al.) Vanee- –
-choutte et al. [RALSSY]
-Ralstonia syzygii subsp. indonesiensis (Roberts et al.) Vanee- –
-choutte et al. [RALSSY]
-Xanthomonas citri pv. aurantifolii Namekata & Oliveira
-–
-[XANTAU]
-Xanthomonas citri pv. citri (ex Hasse) Gabriel, Kingsley,
-–
-Hunter & Gottwald [XANTCI]
-Xanthomonas oryzae pv. oryzae (Fang et al.) Swings et al. –
-[XANTOR]
-Xanthomonas oryzae pv. oryzicola (Fang et al.) Swings et al. –
-[XANTTO]
-Xylella fastidiosa (Well et al.) [XYLEFA]
-ja
-
-1.2
-
-Pilze und Oomyceten
-
-1.1.5
-1.1.6
-1.1.7
-1.1.8
-1.1.9
-1.1.10
-1.1.11
-1.1.12
-1.1.13
-1.1.14
-
-Zuständige
-Behörde
-
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-1.2.1
-1.2.2
-
-–
-–
-
-BLW
-BLW
-
-5
-
-Anisogramma anomala (Peck) E. Müller [CRSPAN]
-Apiosporina morbosa (Schwein.) Arx [DIBOMO]
-
-European and Mediterranean Plant Protection Organization (Pflanzenschutzorganisation
-für Europa und den Mittelmeerraum).
-
-9
-
-916.201
-
-Schadorganismus [EPPO Code]
-
-1.2.3
-1.2.4
-1.2.5
-1.2.6
-1.2.7
-1.2.8
-1.2.9
-1.2.10
-1.2.11
-1.2.12
-1.2.13
-1.2.14
-1.2.15
-1.2.16
-1.2.17
-1.2.18
-
-1.2.19
-1.2.20
-1.2.21
-1.2.22
-1.2.23
-1.2.24
-1.2.25
-
-10
-
-Landwirtschaftliche Produktion
-
-Prioritär zu
-behandeln
-
-Atropellis spp. [1ATRPG]
-–
-Botryosphaeria kuwatsukai (Hara) G.Y. Sun & E. Tanaka
-–
-[PHYOPI]
-Bretziella fagacearum (Bretz) Z.W de Beer, T.A. Duong & ja
-M.J. Wingf. [CERAFA]
-–
-Chrysomyxa arctostaphyli Dietel [CHMYAR]
-Coniferiporia sulphurascens (Pilát) L.W. Zhou & Y.C. Dai –
-[PHELSU]
-–
-Coniferiporia weirii (Murrill) L.W. Zhou & Y.C. Dai
-[INONWE]
-Cronartium spp. [1CRONG], ausgenommen C. gentianeum, –
-C. pini (Willdenow) Jørstad [ENDCPI] und C. ribicola
-Fischer [CRONRI]
-Davidsoniella virescens (R.W. Davidson) Z.W. de Beer, T.A. –
-Duong & M.J. Wingf [CERAVI]
-Elsinoë australis Bitanc. & Jenkins [ELSIAU]
-–
-Elsinoë citricola X.L. Fan, R.W. Barreto & Crous [kein
-–
-EPPO Code vorhanden]
-Elsinoë fawcettii Bitanc. & Jenkins [ELSIFA]
-–
-Fusarium circinatum Nirenberg & O’Donnell [GIBBCI]
-–
-Fusarium oxysporum f. sp. albedinis (Kill. & Maire) W.L.
-–
-Gordon [FUSAAL]
-–
-Geosmithia morbida Kolarík, Freeland, Utley & Tisserat
-[GEOHMO]
-Guignardia laricina (Sawada) W. Yamam & Kaz. Itô
-–
-[GUIGLA]
-Gymnosporangium spp. [1GYMNG], ausser Gymnosporan- –
-gium amelanchieris E. Fisch. Ex F. Kern, Gymnosporangium
-atlanticum Guyot & Malençon, Gymnosporangium clavariiforme (Wulfen) DC [GYMNCF], Gymnosporangium
-confusum Plowr. [GYMNCO], Gymnosporangium cornutum
-Arthur ex F. Kern [GYMNCR], Gymnosporangium fusisporum E. Fisch., Gymnosporangium gaeumannii H. Zogg,
-Gymnosporangium gracile Pat., Gymnosporangium minus
-Crowell, Gymnosporangium orientale P. Syd. & Syd., Gymnosporangium sabinae (Dicks.) G. Winter [GYMNFU],
-Gymnosporangium torminali-juniperini E. Fisch. und Gymnosporangium tremelloides R. Hartig [GYMNTR]
-Melampsora farlowii (Arthur) Davis [MELMFA]
-–
-Melampsora medusae f.sp. tremuloidae Thümen [MELMME] –
-Mycodiella laricis-leptolepidis (Kaz. Itô, K. Satô & M. Ota) –
-Crous [MYCOLL]
-Phoma andina Turkensteen [PHOMAN]
-–
-Phyllosticta citricarpa (McAlpine) Van der Aa [GUIGCI]
-–
-Phyllosticta solitaria Ellis & Everhart [PHYSSL]
-–
-Phymatotrichopsis omnivora (Duggar) Hennebert
-–
-[PHMPOM]
-
-Zuständige
-Behörde
-
-BAFU
-BLW
-BAFU
-BAFU
-BAFU
-BAFU
-BAFU
-BAFU
-BLW
-BLW
-BLW
-BAFU
-BLW
-BLW
-BAFU
-BLW
-
-BAFU
-BAFU
-BAFU
-BLW
-BLW
-BLW
-BLW
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-1.2.26
-
-–
-
-BAFU
-
-–
-
-BLW
-
-–
-
-BAFU
-
-–
-–
-–
-
-BLW
-BLW
-BAFU
-
-–
-–
-–
-–
-
-BAFU
-BLW
-BLW
-BLW
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-1.3.1
-1.3.2
-1.3.3
-1.3.4
-1.3.5
-1.3.6
-1.3.7
-1.3.8
-1.3.9
-1.3.10
-1.3.11
-1.3.12
-1.3.13
-1.3.14
-1.3.15
-1.3.16
-1.3.17
-1.3.18
-1.3.19
-1.3.20
-
-–
-ja
-ja
-–
-–
-–
-–
-–
-ja
-ja
-–
-–
-–
-–
-–
-ja
-–
-–
-–
-–
-
-BLW
-BAFU
-BAFU
-BLW
-BLW
-BLW
-BLW
-BLW
-BAFU
-BAFU
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BAFU
-BLW
-BLW
-BLW
-
-–
-–
-
-BLW
-BAFU
-
-1.2.32
-1.2.33
-1.2.34
-1.2.35
-
-Phytophthora ramorum (nicht-EU Isolate) Werres, De Cock
-& Man in ’t Veld [PHYTRA]
-Pseudocercospora angolensis (T. Carvalho & O. Mendes)
-Crous & U. Braun [CERCAN]
-Pseudocercospora pini-densiflorae (Hori & Nambu) Deighton [CERSPD]
-Puccinia pittieriana Hennings [PUCCPT]
-Septoria malagutii E.T. Cline [SEPTLM]
-Sphaerulina musiva (Peck) Quaedvl., Verkley & Crous.
-[MYCOPP]
-Stegophora ulmea (Fr.) Syd. & P. Syd. [GNOMUL]
-Thecaphora solani Barrus [THPHSO]
-Tilletia indica Mitra [NEOVIN]
-Venturia nashicola S. Tanaka & S. Yamamoto [VENTNA]
-
-1.3
-
-Insekten und Milben
-
-1.2.27
-1.2.28
-1.2.29
-1.2.30
-1.2.31
-
-1.3.21
-1.3.22
-
-Acleris spp. (aussereuropäische Arten) [1ACLRG]
-Agrilus anxius Gory [AGRLAX]
-Agrilus planipennis Fairmaire [AGRLPL]
-Aleurocanthus citriperdus Quaintance & Baker [ALECCT]
-Aleurocanthus spiniferus (Quaintance) [ALECSN]
-Aleurocanthus woglumi Ashby [ALECWO]
-Amauromyza maculosa (Malloch) [AMAZMA]
-Anomala orientalis Waterhouse [ANMLOR]
-Anoplophora chinensis (Thomson) [ANOLCN]
-Anoplophora glabripennis (Motschulsky) [ANOLGL]
-Anthonomus bisignifer Schenkling [ANTHBI]
-Anthonomus eugenii Cano [ANTHEU]
-Anthonomus grandis (Boh.) [ANTHGR]
-Anthonomus quadrigibbus Say [TACYQU]
-Anthonomus signatus Say [ANTHSI]
-Aromia bungii (Faldermann) [AROMBU]
-Arrhenodes minutus Drury [ARRHMI]
-Aschistonyx eppoi Inouye [ASCXEP]
-Bactericera cockerelli (Sulc.) [PARZCO]
-Bemisia tabaci Genn. (nicht-EU Populationen) [BEMITA],
-als Vektor von Viren bekannt
-Carposina sasakii Matsumara [CARSSA]
-Choristoneura spp. (aussereuropäische Arten) [1CHONG]
-
-11
-
-916.201
-
-Schadorganismus [EPPO Code]
-
-1.3.23
-
-1.3.24
-1.3.25
-1.3.26
-1.3.27
-1.3.28
-1.3.29
-1.3.30
-1.3.31
-1.3.32
-1.3.33
-1.3.34
-1.3.35
-1.3.36
-1.3.37
-1.3.38
-1.3.39
-1.3.40
-1.3.41
-
-1.3.42
-1.3.43
-1.3.44
-1.3.45
-1.3.46
-1.3.47
-1.3.48
-1.3.49
-1.3.50
-1.3.51
-1.3.52
-1.3.53
-
-12
-
-Landwirtschaftliche Produktion
-
-Prioritär zu
-behandeln
-
-Cicadellidae (aussereuropäische Arten) [1CICDF], bekannt- –
-lich Vektor für Pierce’s disease (verursacht durch Xylella
-fastidiosa), wie:
-a. Carneocephala fulgida Nottingham [CARNFU]
-b. Draeculacephala minerva Ball [DRAEMI]
-c. Graphocephala atropunctata (Signoret) [GRCPAT]
-d. Homalodisca vitripennis (Germar) [HOMLTR]
-Conotrachelus nenuphar (Herbst) [CONHNE]
-–
-Dendrolimus sibiricus Chetverikov [DENDSI]
-ja
-Diabrotica barberi Smith & Lawrence [DIABLO]
-–
-Diabrotica undecimpunctata howardi Barber [DIABUH]
-–
-Diabrotica undecimpunctata undecimpunctata Mannerheim –
-[DIABUN]
-Diabrotica virgifera zeae Krysan & Smith [DIABVZ]
-–
-Diaphorina citri Kuwayana [DIAACI]
-–
-Eotetranychus lewisi (McGregor) [EOTELE]
-–
-–
-Grapholita inopinata (Heinrich) [CYDIIN]
-Grapholita packardi Zeller [LASPPA]
-–
-Grapholita prunivora (Walsh ) [LASPPR]
-–
-Heliothis zea (Boddie) [HELIZE]
-–
-Hishimonus phycitis (Distant) [HISHPH]
-–
-Keiferia lycopersicella (Walsingham) [GNORLY]
-–
-Lopholeucaspis japonica Cockerell [LOPLJA]
-–
-Liriomyza sativae Blanchard [LIRISA]
-–
-Listronotus bonariensis (Kuschel) [HYROBO]
-–
-Margarodes spp. (aussereuropäische Arten) wie [1MARGG]: –
-a. Margarodes vitis (Philippi) [MARGVI]
-b. Margarodes vredensalensis de Klerk [MARGVR]
-c. Margarodes prieskaensis (Jakubski) [MARGPR]
-–
-Monochamus spp. (aussereuropäische Populationen)
-[1MONCG]
-Myndus crudus van Duzee [MYNDCR]
-–
-Naupactus leucoloma Boheman [GRAGLE]
-.
-Neoleucinodes elegantalis (Guenée) [NEOLEL]
-–
-Numonia pyrivorella (Matsumura) [NUMOPI]
-–
-Oemona hirta (Fabricius) [OEMOHI]
-–
-Oligonychus perditus Pritchard & Baker [OLIGPD]
-–
-Pissodes cibrani
-–
-Pissodes fasciatus Leconte [PISOFA]
-–
-Pissodes nemorensis Germar [PISONE]
-–
-Pissodes nitidus Roelofs [PISONI]
-–
-Pissodes punctatus Langor & Zhang [PISOPU]
-–
-
-Zuständige
-Behörde
-
-BLW
-
-BLW
-BAFU
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-
-BAFU
-BLW
-BLW
-BLW
-BLW
-BLW
-BAFU
-BAFU
-BAFU
-BAFU
-BAFU
-BAFU
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-1.3.54
-1.3.55
-1.3.56
-1.3.57
-1.3.58
-1.3.59
-1.3.60
-1.3.61
-
-–
-–
-–
-–
-–
-–
-–
-–
-
-BAFU
-BAFU
-BAFU
-BAFU
-BLW
-BAFU
-BLW
-BAFU
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-ja (nur
-DACUDO)
-
-BAFU
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BAFU
-BLW
-BLW
-BLW
-BLW
-BLW
-
-1.3.62
-1.3.63
-1.3.64
-1.3.65
-1.3.66
-1.3.67
-1.3.68
-1.3.69
-1.3.70
-1.3.71
-1.3.72
-1.3.73
-1.3.74
-
-Pissodes strobi (Peck) [PISOST]
-Pissodes terminalis Hopping [PISOTE]
-Pissodes yunnanensis Langor & Zhang [PISOYU]
-Pissodes zitacuarense Sleeper
-Pityophthorus juglandis Blackman [PITOJU]
-Polygraphus proximus Blandford [POLGPR]
-Premnotrypes spp. (aussereuropäische Arten) [1PREMG]
-Pseudopityophthorus minutissimus (Zimmermann)
-[PSDPMI]
-Pseudopityophthorus pruinosus (Eichhoff) [PSDPPR]
-Rhizoecus hibisci Kawai & Takagi [RHIOHI]
-Rhynchophorus palmarum (L.) [RHYCPA]
-Saperda candida Fabricius [SAPECN]
-Scirtothrips aurantii Faure [SCITAU]
-Scirtothrips citri (Moulton) [SCITCI]
-Scirtothrips dorsalis Hood [SCITDO]
-Scolytidae spp. (aussereuropäische Arten) [1SCOLF]
-Spodoptera eridania (Cramer) [PRODER]
-Spodoptera frugiperda (Smith) [LAPHFR]
-Spodoptera litura (Fabricus) [PRODLI]
-Tecia solanivora (Povolný) [TECASO]
-Tephritidae (aussereuropäische Arten) [1TEPHF] wie:
-a. Anastrepha fraterculus (Wiedemann) [ANSTFR]
-b. Anastrepha ludens (Loew) [ANSTLU]
-c. Anastrepha obliqua (Macquart) [ANSTOB]
-d. Anastrepha suspensa (Loew) [ANSTSU]
-e. Dacus ciliatus Loew [DACUCI]
-f. Zeugodacus cucurbitae (Coquillett) [DACUCU]
-g. Bactrocera dorsalis (Hendel) [DACUDO]
-h. Bactrocera tryoni (Froggatt) [DACUTR]
-i. Bactrocera tsuneonis (Miyake) [DACUTS]
-j. Bactrocera zonata (Saunders) [DACUZO]
-k. Epochra canadensis (Loew) [EPOCCA]
-l. Pardalaspis cyanescens Bezzi [CERTCY]
-m. Pardalaspis quinaria Bezzi [CERTQU]
-n. Pterandrus rosa (Karsch) [CERTRO]
-o. Rhacochlaena japonica Ito [RHACJA]
-p. Rhagoletis fausta (Osten-Sacken) [RHAGFA]
-q. Rhagoletis indifferens Curran [RHAGIN]
-r. Rhagoletis mendax Curran [RHAGME]
-s. Rhagoletis pomonella (Walsh) [RHAGPO]
-
-13
-
-916.201
-
-Schadorganismus [EPPO Code]
-
-1.3.75
-1.3.76
-1.3.77
-1.3.78
-1.3.79
-
-t. Rhagoletis ribicola Doane [RHAGRI]
-u. Rhagoletis suavis (Loew) [RHAGSU]
-Thaumatotibia leucotreta (Meyrick) [ARGPLE]
-Thrips palmi Karny [THRIPL]
-Toxoptera citricida (Kirkaldy) [TOXOCI]
-Trioza erytreae Del Guercio [TRIZER]
-Unaspis citri (Comstock) [UNASCI]
-
-1.4
-
-Nematoden
-
-Schadorganismus [EPPO Code]
-
-1.4.1
-1.4.2
-
-1.4.3
-1.4.4
-1.4.5
-1.4.6
-1.4.7
-1.4.8
-1.4.9
-1.4.10
-1.4.11
-
-1.5
-
-14
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-–
-ja
-–
-–
-–
-
-BLW
-BLW
-BLW
-BLW
-BLW
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-Bursaphelenchus xylophilus (Steiner & Bührer) Nickle et al. ja
-[BURSXY]
-Hirschmanniella spp. Luc & Goodey [1HIRSG], ausser
-–
-Hirschmanniella gracilis (de Man) Luc & Goodey
-[HIRSGR], Hirschmanniella behningi (Micoletzky) Luc &
-Goodey [HIRSBE], Hirschmanniella halophila Sturhan &
-Hall, Hirschmanniella loofi Sher [HIRSLO] und Hirschmanniella zostericola (Allgén) Luc & Goodey [HIRSZO]
-Longidorus diadecturus Eveleigh & Allen [LONGDI]
-–
-Nacobbus aberrans (Thorne) Thorne & Allen [NACOBA] –
-Xiphinema americanum Cobb sensu stricto [XIPHAM]
-–
-Xiphinema bricolense Ebsary, Vrain & Graham [XIPHBC] –
-Xiphinema californicum Lamberti & Bleve-Zacheo
-–
-[XIPHCA]
-Xiphinema inaequale khan et Ahmad [XIPHNA]
-–
-Xiphinema intermedium Lamberti & Bleve-Zacheo [kein
-–
-EPPO Code vorhanden]
-Xiphinema tarjanense Lamberti & Bleve-Zacheo [XIPHTA] –
-Xiphinema rivesi (nicht-EU Populationen) Dalmasso
-–
-[XIPHRI]
-
-BAFU
-BLW
-
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-
-Parasitische Pflanzen
-
-Schadorganismus [EPPO Code]
-
-1.5.1
-
-Landwirtschaftliche Produktion
-
-Prioritär zu
-behandeln
-
-Arceuthobium spp. [1AREG], ausser Arceuthobium azoricum –
-Wiens & Hawksworth [AREAZ], Arceuthobium gambyi
-Fridl. und Arceuthobium oxycedrum DC. M. Bieb. [AREOX]
-
-Zuständige
-Behörde
-
-BLW
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-1.6
-
-Viren, Viroide und Phytoplasmen
-
-Schadorganismus [EPPO Code]
-
-1.6.1
-1.6.2
-1.6.3
-1.6.4
-1.6.5
-1.6.6
-1.6.7
-1.6.8
-
-1.6.9
-1.6.10
-1.6.11
-1.6.12
-1.6.13
-
-1.6.14
-
-Prioritär zu
-behandeln
-
-Beet curly top virus [BCTV00]
-–
-Black raspberry latent virus [TSVBL0]
-–
-Chrysanthemum stem necrosis virus [CSNV00]
-–
-Citrus leprosis viruses (CiLV-C, CiLV-C2, HGSV-2, Citrus –
-Stamm von OFV und CiLV-N sensu novo) [CILVC0,
-CILVC2, HGSV20, OFV000 (Citrus Stamm), CILV00]
-–
-Citrus tristeza virus (nicht-EU Isolate) [CTV000]
-–
-Coconut cadang-cadang viroid [CCCVD0]
-Palm lethal yellowing phytoplasma [PHYP56]
-–
-Viren, Viroide und Phytoplasmen der Kartoffel wie:
-–
-a. Andean potato latent virus [APLV00]
-b. Andean potato mottle virus [APMOV0]
-c. Arracacha virus B, oca strain [AVBO00]
-d. Potato black ringspot virus [PBRSV0]
-e. Potato virus T [PVT000]
-f. aussereuropäische Isolate der Kartoffelviren A, M, S, V,
-X und Y (einschliesslich Yo, Yn und Yc) und Potato leaf
-roll virus [PVA000, PVM000, PVS000, PVV000,
-PVX000, PVY000 (einschliesslich Yo, PVYN00,
-PVYC00)]
-Satsuma dwarf virus [SDV000]
-–
-Tobacco ringspot virus [TRSV00]
-–
-–
-Tomato leaf curl New Delhi virus [TOLCND]
-Tomato ringspot virus [TORSV0]
-–
-Viren, Viroide und Phytoplasmen von Cydonia Mill., Fraga- –
-ria L., Malus Mill., Prunus L., Pyrus L., Ribes L., Rubus L.
-und Vitis L., wie:
-a. Blueberry leaf mottle virus [BLMOV0]
-b. Cherry rasp leaf virus [CRLV00]
-c. Peach mosaic virus [PCMV00]
-d. Peach rosette mosaic virus [PRMV00]
-e. American plum line pattern virus [APLPV0]
-f. Raspberry leaf curl virus [RLCV00]
-g. Strawberry witches’ broom phytoplasma [SYWB00]
-h. aussereuropäische Viren und virusähnliche Organismen
-von Cydonia Mill., Fragaria L., Malus Mill., Prunus L.,
-Pyrus L., Ribes L., Rubus L. und Vitis L
-Durch Bemisia tabaci Genn. [BEMITA] oder andere Weisse –
-Fliegen übertragene Viren:
-a. Begomoviruses, ausser: Abutilon mosaic virus
-[ABMV00], Sweet potato leaf curl virus [SPLCV0], Tomato leaf curl New Delhi Virus [TOLCND], Tomato yellow leaf curl virus [TYLCV0], Tomato yellow leaf curl
-Sardinia virus [TYLCSV], Tomato yellow leaf curl Mala-
-
-Zuständige
-Behörde
-
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-BLW
-
-BLW
-BLW
-BLW
-BLW
-BLW
-
-BLW
-
-15
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-–
-
-BLW
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-1.7
-
-Pomacea (Perry) [1POMAG]
-
-–
-
-BLW
-
-2.
-
-Quarantäneorganismen, deren Auftreten in der Schweiz lokal
-festgestellt wurde
-Bakterien
-
-1.6.15
-
-1.7
-
-2.1
-
-ga virus [TYLCMA], Tomato yellow leaf curl Axarqia
-virus [TYLCAX]
-b. Cowpea mild mottle virus [CPMMV0]
-c. Lettuce infectious yellows virus [LIYV00]
-d. Melon yellowing-associated virus [MYAV00]
-e. Squash leaf curl virus [SLCV00]
-f. Sweet potato chlorotic stunt virus [SPCSV0]
-g. Sweet potato mild mottle virus [SPMMV0]
-h. Tomato chocolate virus
-i. Tomato marchitez virus [TOANV0]
-j. Tomato mild mottle virus [TOMMOV]
-Witches’ broom disease of lime (WBDL) phytoplasma
-[PHYPAF]
-
-Weichtiere
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-2.2.1
-
-–
-
-BLW
-
-ja
-
-BLW
-
-…
-
-2.2
-
-2.2.2
-
-16
-
-Pilze und Oomyceten
-
-Ceratocystis platani (J. M. Walter) Engelbr. & T. C. Harr
-[CERAFP]
-Synchytrium endobioticum (Schilb.) Percival [SYNCEN]
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-2.3
-
-Insekten und Milben
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-2.3.1
-2.3.2
-
-Diabrotica virgifera virgifera Le Conte [DIABVI]
-Popillia japonica Newman [POPIJA]
-
-–
-ja
-
-BLW
-BLW
-
-2.4
-
-Nematoden
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-Schadorganismus [EPPO Code]
-
-2.4.1
-2.4.2
-2.4.3
-2.4.4
-
-Globodera pallida (Stone) Behrens [HETDPA]
-–
-Globodera rostochiensis (Wollenweber) Behrens [HETDRO] –
-Meloidogyne chitwoodi Golden et al. (alle Populationen)
-–
-[MELGCH]
-–
-Meloidogyne fallax Karssen [MELGFA]
-
-2.5
-
-Parasitische Pflanzen
-
-Schadorganismus [EPPO Code]
-
-BLW
-BLW
-BLW
-BLW
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-Schadorganismus [EPPO Code]
-
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-2.6.1
-
-Grapevine flavescence dorée phytoplasma [PHYP64]
-
-ja
-
-BLW
-
-2.7
-
-Weichtiere
-Prioritär zu
-behandeln
-
-Zuständige
-Behörde
-
-…
-
-2.6
-
-Viren, Viroide und Phytoplasmen
-
-Schadorganismus [EPPO Code]
-
-…
-
-17
-
-916.201
-
-Landwirtschaftliche Produktion
+# Quarantäneorganismen
+
+## 1. Quarantäneorganismen, die in der Schweiz nicht auftreten
+
+### 1.1 Bakterien
+
+| Schadorganismus [EPPO[^13] Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 1.1.1 *Candidatus* Liberibacter africanus [LIBEAF] | ja | BLW |
+| 1.1.2 *Candidatus* Liberibacter americanus [LIBEAM] | ja | BLW |
+| 1.1.3 *Candidatus* Liberibacter asiaticus [LIBEAS] | ja | BLW |
+| 1.1.4 *Curtobacterium flaccumfaciens*pv.*flaccumfaciens* (Hedges) Collins & Jones [CORBFL] | – | BLW |
+| 1.1.5 *Clavibacter**sepedonicus* (Spieckermann & Kottho) Nouioui *et al.* [CORBSE] | ja | BLW |
+| 1.1.6 *Pantoea stewartii* subsp. *stewartii* (Smith) Mergaert, <br>Verdonck & Kersters [ERWIST] | – | BLW |
+| 1.1.7 *Ralstonia pseudosolanacearum* Safni *et al.* [RALSPS] | – | BLW |
+| 1.1.8 *Ralstonia solanacearum*(Smith) Yabuuchi *et al.* emend. Safni *et al.* [RALSSL] | ja | BLW |
+| 1.1.9 *Ralstonia syzygii* subsp. *celebesensis* Safni *et al.* <br>[RALSSY] | – | BLW |
+| 1.1.10 *Ralstonia syzygii* subsp. *indonesiensis* Safni *et al.* <br>[RALSSY] | – | BLW |
+| 1.1.11 *Xanthomonas citri*pv.*aurantifolii*(Schaad *et al.*) <br>Constantin *et al.*[XANTAU] | – | BLW |
+| 1.1.12 *Xanthomonas citri*pv. *citri* (Hasse) Constantin *et al.* [XANTCI] | – | BLW |
+| 1.1.13 *Xanthomonas oryzae*pv.*oryzae*(Ishiyama) Swings *et al.*[XANTOR] | – | BLW |
+| 1.1.14 *Xanthomonas oryzae* pv. *oryzicola* (Fang *et al*.) Swings <br>*et al.* [XANTTO] | – | BLW |
+| 1.1.15 Xylella fastidiosa (Wells et al.) [XYLEFA] | ja | BLW |
+
+### 1.2 Pilze und Oomyceten
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 1.2.1 *Anisogramma anomala* (Peck) E. Müller [CRSPAN] | – | BLW |
+| 1.2.2 *Apiosporina morbosa* (Schwein.) Arx [DIBOMO] | – | BLW |
+| 1.2.3 *Atropellis*spp. [1ATRPG] | – | BAFU |
+| 1.2.4 *Botryosphaeria kuwatsukai* (Hara) G.Y. Sun & E. Tanaka [PHYOPI] | – | BLW |
+| 1.2.5 *Bretziella fagacearum* (Bretz) Z.W de Beer, T.A. Duong & M.J. Wingfield, comb. nov. [CERAFA] | – | BAFU |
+| 1.2.6 *Chrysomyxa arctostaphyli* Dietel [CHMYAR] | – | BAFU |
+| 1.2.7 *Coniferiporia sulphurascens* (Pilát) L.W. Zhou & Y.C. Dai [PHELSU] | – | BAFU |
+| 1.2.8 *Coniferiporia weirii* (Murrill) L.W. Zhou & Y.C. Dai [INONWE] | – | BAFU |
+| 1.2.9 *Cronartium*spp. [1CRONG], ausgenommen *C. gentianeum*, *C. pini* (Willdenow) Jørstad [ENDCPI] und *C. ribicola*Fischer [CRONRI] | – | BAFU |
+| 1.2.10 *Davidsoniella virescens* (R.W. Davidson) Z.W. de Beer, T.A. Duong & M.J. Wingf [CERAVI] | – | BAFU |
+| 1.2.11 *Elsinoë australis* Bitanc. & Jenkins [ELSIAU] | – | BLW |
+| 1.2.12 *Elsinoë citricola* X.L. Fan, R.W. Barreto & Crous [ELSICI] | – | BLW |
+| 1.2.13 *Elsinoë fawcettii* Bitanc. & Jenkins [ELSIFA] | – | BLW |
+| 1.2.14 *Fusarium circinatum* Nirenberg & O’Donnell [GIBBCI] | – | BAFU |
+| 1.2.15 *Fusarium oxysporum* f. sp. *albedinis* (Kill. & Maire) W.L. Gordon [FUSAAL] | – | BLW |
+| 1.2.16 *Geosmithia morbida* Kolarík, Freeland, Utley & Tisserat [GEOHMO] | – | BLW |
+| 1.2.17 *Guignardia laricina* (Sawada) W. Yamam & Kaz. Itô [GUIGLA] | – | BAFU |
+| 1.2.18 *Gymnosporangium* spp. [1GYMNG], ausser *Gymnosporangium amelanchieris* E. Fisch. Ex F. Kern, *Gymnosporangium atlanticum* Guyot & Malençon, *Gymnosporangium clavariiforme* (Wulfen) DC [GYMNCF], *Gymnosporangium confusum* Plowr. [GYMNCO], *Gymnosporangium cornutum* Arthur ex F. Kern [GYMNCR], *Gymnosporangium fusisporum* E. Fisch., *Gymnosporangium gaeumannii* H. Zogg, *Gymnosporangium gracile*Pat., *Gymnosporangium minus* Crowell, *Gymnosporangium orientale* P. Syd. & Syd., *Gymnosporangium sabinae*(Dicks.) G. Winter [GYMNFU], *Gymnosporangium torminali-juniperini* E. Fisch. und *Gymnosporangium tremelloides* R. Hartig [GYMNTR] | – | BLW |
+| 1.2.19 *Melampsora farlowii* (Arthur) Davis [MELMFA] | – | BAFU |
+| 1.2.20 *Melampsora medusae*f.sp. *tremuloidis*Shain [MELMMT] | – | BAFU |
+| 1.2.21 *Mycodiella laricis-leptolepidis* (Kaz. Itô, K. Satô & M. Ota) Crous [MYCOLL] | – | BAFU |
+| 1.2.22 *Phoma andina* Turkensteen [PHOMAN] | – | BLW |
+| 1.2.23 *Phyllosticta citricarpa* (McAlpine) Van der Aa [GUIGCI] | ja | BLW |
+| 1.2.24 *Phyllosticta solitaria*Ellis & Everhart [PHYSSL] | – | BLW |
+| 1.2.25 *Phymatotrichopsis omnivora*(Duggar) Hennebert [PHMPOM] | – | BLW |
+| 1.2.26 *Phytophthora ramorum* (nicht-EU Isolate) Werres, De Cock & Man in ’t Veld [PHYTRA] | – | BAFU |
+| 1.2.27 *Pseudocercospora angolensis* (T. Carvalho & O. Mendes) Crous & U. Braun [CERCAN] | – | BLW |
+| 1.2.28 *Pseudocercospora pini-densiflorae* (Hori & Nambu) Deighton [CERSPD] | – | BAFU |
+| 1.2.29 *Puccinia pittieriana* Hennings [PUCCPT] | – | BLW |
+| 1.2.30 *Septoria malagutii* E.T. Cline [SEPTLM] | – | BLW |
+| 1.2.31 *Sphaerulina musiva* (Peck) Quaedvl., Verkley & Crous. [MYCOPP] | – | BAFU |
+| 1.2.32 *Stegophora ulmea* (Fr.) Syd. & P. Syd. [GNOMUL] | – | BAFU |
+| 1.2.33 *Thecaphora solani* (Thirumulachar & O’Brien) Mordue [THPHSO] | – | BLW |
+| 1.2.34 *Tilletia indica* Mitra [NEOVIN] | – | BLW |
+| 1.2.35 *Venturia nashicola* S. Tanaka & S. Yamamoto [VENTNA] | – | BLW |
+
+### 1.3 Insekten und Milben
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 1.3.1 *Acleris* spp. (aussereuropäische Arten) [1ACLRG] | – | BLW |
+| 1.3.2 *Agrilus anxiu*s Gory [AGRLAX] | ja | BAFU |
+| 1.3.3 *Agrilus planipennis* Fairmaire [AGRLPL] | ja | BAFU |
+| 1.3.4 *Aleurocanthus* *citriperdus* Quaintance & Baker [ALECCT] | – | BLW |
+| 1.3.5 *Aleurocanthus spiniferus*(Quaintance) [ALECSN] | – | BLW |
+| 1.3.6 *Aleurocanthus woglumi*Ashby [ALECWO] | – | BLW |
+| 1.3.7 *Amauromyza maculosa* (Malloch) [AMAZMA] | – | BLW |
+| 1.3.8 *Anomala orientalis* Waterhouse [ANMLOR] | – | BLW |
+| 1.3.9 *Anoplophora chinensis* (Thomson) [ANOLCN] | ja | BAFU |
+| 1.3.10 *Anoplophora glabripennis* (Motschulsky) [ANOLGL] | ja | BAFU |
+| 1.3.11 *Anthonomus bisignifer* Schenkling [ANTHBI] | – | BLW |
+| 1.3.12 *Anthonomus eugenii* Cano [ANTHEU] | ja | BLW |
+| 1.3.13 *Anthonomus grandis*(Boh.) [ANTHGR] | – | BLW |
+| 1.3.14 *Anthonomus quadrigibbus* Say [TACYQU] | – | BLW |
+| 1.3.15 *Anthonomus signatus* Say [ANTHSI] | – | BLW |
+| 1.3.16 *Aromia bungii* (Faldermann) [AROMBU] | ja | BLW |
+| 1.3.17 Arrhenodes*minutus* Drury [ARRHMI] | – | BAFU |
+| 1.3.18 *Aschistonyx eppoi* Inouye [ASCXEP] | – | BLW |
+| 1.3.19 *Bactericera cockerelli* (Sulc.) [PARZCO] | ja | BLW |
+| 1.3.20 *Bemisia tabaci* Genn. (aussereuropäische Populationen) [BEMITA], bekanntermassen Vektor für Viren | – | BLW |
+| 1.3.21 *Carposina sasakii*Matsumara [CARSSA] | – | BLW |
+| 1.3.22 *Choristoneura* spp. (aussereuropäische Arten) [1CHONG] | – | BAFU |
+| 1.3.23 *Cicadellidae* (aussereuropäische Arten) [1CICDF], bekanntlich Vektor für Pierce’s disease (verursacht durch *Xylella fastidiosa*), wie:a. *Carneocephala fulgida* Nottingham [CARNFU]b. *Draeculacephala minerva* Ball [DRAEMI]c. *Graphocephala atropunctata* (Signoret) [GRCPAT]d. *Homalodisca vitripennis* (Germar) [HOMLTR] | – | BLW |
+| 1.3.24 *Conotrachelus* *nenuphar* (Herbst) [CONHNE] | ja | BLW |
+| 1.3.25 *Dendrolimus sibiricus* Chetverikov [DENDSI] | ja | BAFU |
+| 1.3.26 *Diabrotica barberi* Smith & Lawrence [DIABLO] | – | BLW |
+| 1.3.27 *Diabrotica undecimpunctata* *howardi* Barber [DIABUH] | – | BLW |
+| 1.3.28 *Diabrotica undecimpunctata undecimpunctata* Mannerheim [DIABUN] | – | BLW |
+| 1.3.29 *Diabrotica virgifera zeae* Krysan & Smith [DIABVZ] | – | BLW |
+| 1.3.30 *Diaphorina citri* Kuwayana [DIAACI] | – | BLW |
+| 1.3.31 *Eotetranychus lewisi* (McGregor) [EOTELE] | – | BLW |
+| 1.3.32 *Grapholita inopinata* (Heinrich) [CYDIIN] | – | BLW |
+| 1.3.33 *Grapholita packardi* Zeller [LASPPA] | – | BLW |
+| 1.3.34 *Grapholita prunivora* (Walsh ) [LASPPR] | – | BLW |
+| 1.3.35 *Heliothis zea* (Boddie) [HELIZE] | – | BLW |
+| 1.3.36 *Hishimonus phycitis* (Distant) [HISHPH] | – | BLW |
+| 1.3.37 *Keiferia lycopersicella* (Walsingham) [GNORLY] | – | BLW |
+| 1.3.38 *Lopholeucaspis japonica* Cockerell [LOPLJA] | – | BLW |
+| 1.3.39 *Liriomyza sativae* Blanchard [LIRISA] | – | BLW |
+| 1.3.40 *Listronotus bonariensis* (Kuschel) [HYROBO] | – | BLW |
+| 1.3.41 *Margarodes* spp. (aussereuropäische Arten) wie [1MARGG]: a. *Margarodes* *vitis* (Philippi) [MARGVI]b. *Margarodes* *vredensalensis* de Klerk [MARGVR]c. *Margarodes* *prieskaensis* (Jakubski) [MARGPR] | – | BLW |
+| 1.3.42 *Monochamus* spp. (aussereuropäische Populationen) [1MONCG] | – | BAFU |
+| 1.3.43 *Myndus crudus* van Duzee [MYNDCR] | – | BLW |
+| 1.3.44 *Naupactus leucoloma* Boheman [GRAGLE] | . | BLW |
+| 1.3.45 *Neoleucinodes elegantalis* (Guenée) [NEOLEL] | – | BLW |
+| 1.3.46 *Acrobasis pyrivorella* (Matsumura) [NUMOPI] | – | BLW |
+| 1.3.47 *Oemona hirta* (Fabricius) [OEMOHI] | – | BLW |
+| 1.3.48 *Oligonychus perditus* Pritchard & Baker [OLIGPD] | – | BAFU |
+| 1.3.49 *Pissodes cibriani* O’Brien | – | BAFU |
+| 1.3.50 *Pissodes fasciatus*Leconte [PISOFA] | – | BAFU |
+| 1.3.51 *Pissodes* *nemorensis* Germar [PISONE] | – | BAFU |
+| 1.3.52 *Pissodes nitidus* Roelofs [PISONI] | – | BAFU |
+| 1.3.53 *Pissodes punctatus*Langor & Zhang [PISOPU] | – | BAFU |
+| 1.3.54 *Pissodes strobi* (Peck) [PISOST] | – | BAFU |
+| 1.3.55 *Pissodes terminalis* Hopping [PISOTE] | – | BAFU |
+| 1.3.56 *Pissodes yunnanensis*Langor & Zhang [PISOYU] | – | BAFU |
+| 1.3.57 *Pissodes zitacuarense*Sleeper | – | BAFU |
+| 1.3.58 *Pityophthorus juglandis* Blackman [PITOJU] | – | BLW |
+| 1.3.59 *Polygraphus proximus* Blandford [POLGPR] | – | BAFU |
+| 1.3.60 *Premnotrypes* spp. (aussereuropäische Arten) [1PREMG] | – | BLW |
+| 1.3.61 *Pseudopityophthorus minutissimus* (Zimmermann) [PSDPMI] | – | BAFU |
+| 1.3.62 *Pseudopityophthorus pruinosus* (Eichhoff) [PSDPPR] | – | BAFU |
+| 1.3.63 *Rhizoecus hibisci* Kawai & Takagi [RHIOHI] | – | BLW |
+| 1.3.64 *Rhynchophorus palmarum* (L.) [RHYCPA] | – | BLW |
+| 1.3.65 *Saperda candida* Fabricius [SAPECN] | – | BLW |
+| 1.3.66 *Scirtothrips aurantii* Faure [SCITAU] | – | BLW |
+| 1.3.67 *Scirtothrips citri* (Moulton) [SCITCI] | – | BLW |
+| 1.3.68 *Scirtothrips dorsalis* Hood [SCITDO] | – | BLW |
+| 1.3.69 *Scolytidae* spp. (aussereuropäische Arten) [1SCOLF] | – | BAFU |
+| 1.3.70 *Spodoptera eridania* (Cramer) [PRODER] | – | BLW |
+| 1.3.71 *Spodoptera frugiperda* (Smith) [LAPHFR] | ja | BLW |
+| 1.3.72 *Spodoptera litura* (Fabricus) [PRODLI] | – | BLW |
+| 1.3.73 *Tecia solanivora* (Povolný) [TECASO] | – | BLW |
+| 1.3.74 *Tephritidae* (aussereuropäische Arten) [1TEPHF] wie:a. *Anastrepha fraterculus* (Wiedemann) [ANSTFR]b. *Anastrepha ludens* (Loew) [ANSTLU]c. *Anastrepha obliqua* (Macquart) [ANSTOB]d. *Anastrepha suspensa* (Loew) [ANSTSU]e. *Dacus ciliatus* Loew [DACUCI]f. *Zeugodacus cucurbitae*(Coquillett) [DACUCU]g. *Bactrocera dorsalis*(Hendel) [DACUDO]h. *Bactrocera tryoni*(Froggatt) [DACUTR]i. *Bactrocera tsuneonis*(Miyake) [DACUTS]j. *Bactrocera zonata* (Saunders) [DACUZO]k. *Epochra canadensis* (Loew) [EPOCCA]l. *Pardalaspis cyanescens* Bezzi [CERTCY]m. *Pardalaspis quinaria* Bezzi [CERTQU]n. *Pterandrus rosa* (Karsch) [CERTRO]o. *Rhacochlaena japonica* Ito [RHACJA]p. *Rhagoletis fausta* (Osten-Sacken) [RHAGFA]q. *Rhagoletis indifferens* Curran [RHAGIN]r. *Rhagoletis mendax* Curran [RHAGME]s. *Rhagoletis pomonella* (Walsh) [RHAGPO]t. *Rhagoletis ribicola* Doane [RHAGRI]u. *Rhagoletis suavis* (Loew) [RHAGSU] | ja (nur ANSTLU, DACUDO, DACUZO, RHAGPO) | BLW |
+| 1.3.75 *Thaumatotibia leucotret*a (Meyrick) [ARGPLE] | ja | BLW |
+| 1.3.76 *Thrips palmi Karny* [THRIPL] | – | BLW |
+| 1.3.77 *Toxoptera citricida* (Kirkaldy) [TOXOCI] | – | BLW |
+| 1.3.78 *Trioza erytreae* Del Guercio [TRIZER] | – | BLW |
+| 1.3.79 *Unaspis citri* (Comstock) [UNASCI] | – | BLW |
+
+### 1.4 Nematoden
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 1.4.1 *Bursaphelenchus xylophilus* (Steiner & Bührer) Nickle *et al.*[BURSXY] | ja | BAFU |
+| 1.4.2 *Hirschmanniella* spp. Luc & Goodey [1HIRSG], ausser *Hirschmanniella gracilis*(de Man) Luc & Goodey [HIRSGR],*Hirschmanniella behningi* (Micoletzky) Luc & Goodey [HIRSBE]*, Hirschmanniella halophila* Sturhan & Hall*, Hirschmanniella loofi* Sher [HIRSLO] und *Hirschmanniella zostericola* (Allgén) Luc & Goodey [HIRSZO] | – | BLW |
+| 1.4.3 *Longidorus diadecturus* Eveleigh & Allen [LONGDI] | – | BLW |
+| 1.4.4 *Nacobbus aberrans* (Thorne) Thorne & Allen [NACOBA] | – | BLW |
+| 1.4.5 *Xiphinema americanum* Cobb *sensu stricto* [XIPHAM] | – | BLW |
+| 1.4.6 *Xiphinema bricolense*Ebsary, Vrain & Graham [XIPHBC] | – | BLW |
+| 1.4.7 *Xiphinema californicum*Lamberti & Bleve-Zacheo [XIPHCA] | – | BLW |
+| 1.4.8 *Xiphinema inaequale*khan et Ahmad [XIPHNA] | – | BLW |
+| 1.4.9 *Xiphinema intermedium*Lamberti & Bleve-Zacheo [kein EPPO Code vorhanden] | – | BLW |
+| 1.4.10 *Xiphinema tarjanense*Lamberti & Bleve-Zacheo [XIPHTA] | – | BLW |
+| 1.4.11 *Xiphinema rivesi*(nicht-EU Populationen) Dalmasso [XIPHRI] | – | BLW |
+
+### 1.5 Parasitische Pflanzen
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 1.5.1 *Arceuthobium* spp. [1AREG], ausser *Arceuthobium azoricum*Wiens & Hawksworth [AREAZ], *Arceuthobium gambyi* Fridl. und *Arceuthobium oxycedri* DC. M. Bieb. [AREOX] | – | BAFU |
+
+### 1.6 Viren, Viroide und Phytoplasmen
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 1.6.1 Beet curly top virus [BCTV00] | – | BLW |
+| 1.6.2 Black raspberry latent virus [TSVBL0] | – | BLW |
+| 1.6.3 Chrysanthemum stem necrosis virus [CSNV00] | – | BLW |
+| 1.6.4 Citrus leprosis viruses (CiLV-C, CiLV-C2, HGSV-2, Citrus Stamm von OFV und CiLV-N *sensu novo*) [CILVC0, CILVC2, HGSV20, OFV000 (Citrus Stamm), CILV00] | – | BLW |
+| 1.6.5 Citrus tristeza virus (nicht-EU Isolate) [CTV000] | – | BLW |
+| 1.6.6 Coconut cadang-cadang viroid [CCCVD0] | – | BLW |
+| 1.6.7 Palm lethal yellowing phytoplasma [PHYP56] | – | BLW |
+| 1.6.8 Viren, Viroide und Phytoplasmen der Kartoffel wie:a. Andean potato latent virus [APLV00]b. Andean potato mottle virus [APMOV0]c. Arracacha virus B, oca strain [AVBO00]d. Potato black ringspot virus [PBRSV0]e. Potato virus T [PVT000]f. aussereuropäische Isolate der Kartoffelviren A, M, S, V, X und Y (einschliesslich Y<sup>o</sup>, Y<sup>n</sup> und Y<sup>c</sup>) und Potato leaf roll virus [PVA000, PVM000, PVS000, PVV000, PVX000, PVY000 (einschliesslich Y<sup>o</sup>, PVYN00, PVYC00)] | – | BLW |
+| 1.6.9 Satsuma dwarf virus [SDV000] | – | BLW |
+| 1.6.10 Tobacco ringspot virus [TRSV00] | – | BLW |
+| 1.6.11 Tomato leaf curl New Delhi virus [TOLCND] | – | BLW |
+| 1.6.12 Tomato ringspot virus [TORSV0] | – | BLW |
+| 1.6.13 Viren, Viroide und Phytoplasmen von *Cydonia* Mill., *Fragaria* L., *Malus* Mill., *Prunus* L., *Pyrus* L., *Ribes* L., *Rubus* L. und *Vitis* L., wie:a. Blueberry leaf mottle virus [BLMOV0]b. Cherry rasp leaf virus [CRLV00]c. Peach mosaic virus [PCMV00]d. Peach rosette mosaic virus [PRMV00]e. American plum line pattern virus [APLPV0]f. Raspberry leaf curl virus [RLCV00]g. Strawberry witches’ broom phytoplasma [SYWB00]h. aussereuropäische Viren, Viroide und Phytoplasmen von *Cydonia* Mill., *Fragaria* L., *Malus* Mill., *Prunus* L., *Pyrus* L., *Ribes* L., *Rubus* L. und *Vitis* L | – | BLW |
+| 1.6.14 Begomoviren, ausser:Abutilon mosaic virus [ABMV00], Sweet potato leaf curl virus [SPLCV0], Tomato leaf curl New Delhi Virus [TOLCND], Tomato yellow leaf curl virus [TYLCV0], Tomato yellow leaf curl Sardinia virus [TYLCSV], Tomato yellow leaf curl Malaga virus [TYLCMA], Tomato yellow leaf curl Axarqia virus [TYLCAX] | – | BLW |
+| 1.6.14.1 Cowpea mild mottle virus [CPMMV0] | – | BLW |
+| 1.6.14.2 Lettuce infectious yellows virus [LIYV00] | – | BLW |
+| 1.6.14.3 Melon yellowing-associated virus [MYAV00] | – | BLW |
+| 1.6.14.4 Squash vein yellowing virus [SQVYVX] | – | BLW |
+| 1.6.14.5 Sweet potato chlorotic stunt virus [SPCSV0] | – | BLW |
+| 1.6.14.6 Sweet potato mild mottle virus [SPMMV0] | – | BLW |
+| 1.6.14.7 Tomato chocolate virus [TOCHV0] | – | BLW |
+| 1.6.14.8 Tomato marchitez virus [TOANV0] | – | BLW |
+| 1.6.14.9 Tomato mild mottle virus [TOMMOV] | – | BLW |
+| 1.6.15 Witches’ broom disease of lime (WBDL) phytoplasma [PHYPAF] | – | BLW |
+
+### 1.7 Weichtiere
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 1.7 *Pomacea* (Perry) [1POMAG] | – | BLW |
+
+## 2. Quarantäneorganismen, deren Auftreten in der Schweiz nicht weit verbreitet ist
+
+### 2.1 Bakterien
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| [tab]... |  |  |
+
+### 2.2 Pilze und Oomyceten
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 2.2.1 *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr [CERAFP] | – | BLW |
+| 2.2.2 *Synchytrium endobioticum* (Schilb.) Percival [SYNCEN] | – | BLW |
+
+### 2.3 Insekten und Milben
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 2.3.1 Diabrotica virgifera virgifera Le Conte [DIABVI] | – | BLW |
+| 2.3.2 *Popillia japonica* Newman [POPIJA] | ja | BLW |
+
+### 2.4 Nematoden
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 2.4.1 *Globodera pallida* (Stone) Behrens [HETDPA] | – | BLW |
+| 2.4.2 *Globodera rostochiensis* (Wollenweber) Behrens [HETDRO] | – | BLW |
+| 2.4.3 *Meloidogyne chitwoodi* Golden *et al.* (alle Populationen) [MELGCH] | – | BLW |
+| 2.4.4 *Meloidogyne fallax* Karssen [MELGFA] | – | BLW |
+
+### 2.5 Parasitische Pflanzen
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| [tab]... |  |  |
+
+### 2.6 Viren, Viroide und Phytoplasmen
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| 2.6.1 Grapevine flavescence dorée phytoplasma [PHYP64] | – | BLW |
+
+### 2.7 Weichtiere
+
+| Schadorganismus [EPPO Code] | Prioritär zu behandeln | Zuständige Behörde |
+|---|---|---|
+| [tab]... |  |  |
 
 Anhang 2
+
 (Art. 3)
 
-Schutzgebiete und Schutzgebiet-Quarantäneorganismen
-Schutzgebiet-Quarantäneorganismus [EPPO6 Code]
+# Schutzgebiete und Schutzgebiet-Quarantäneorganismen
 
-Schutzgebiet(e)
-
-Zuständige Behörde
-
-1. Erwinia amylovora (Burr.) Winsl. et al. [ERWIAM]
-
-Kanton
-Wallis
-
-BLW
-
-6
-
-18
-
-European and Mediterranean Plant Protection Organization (Pflanzenschutzorganisation
-für Europa und den Mittelmeerraum).
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
+| Schutzgebiet-Quarantäneorganismus [EPPO[^14] Code] | Schutzgebiet(e) | Zuständige Behörde |
+|---|---|---|
+| 1. *Erwinia amylovora* (Burr.) Winsl. *et al.*[ERWIAM] | Kanton <br>Wallis | BLW |
 
 Anhang 3
+
 (Art. 4)
 
-Spezifische zum Anpflanzen bestimmte Pflanzen, die bei Befall mit den aufgeführten geregelten
-Nicht-Quarantäneorganismen (GNQO) nicht zu gwerblichen Zwecken eingeführt und in Verkehr gebracht
-werden dürfen
-Die aufgeführten Kategorien von Vermehrungsmaterial entsprechen jenen der Vermehrungsmaterial-Verordnung vom 7. Dezember 19987.
-
-1.
-1.1
-
-Zum Anpflanzen bestimmte Pflanzen, ausser Samen, für die vegetative Vermehrung von zur Traubenproduktion
-bestimmten Reben
-Befall mit Bakterien
-
-Schadorganismus
-
-1.1.1
-
-7
-
-19
-
-Xylophilus ampelinus
-
-SR 916.151
-
-Pflanzenart
-
-Vitis L.
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-VorstufenVermehrungsmaterial
-
-BasisVermehrungsmaterial
-
-Zertifiziertes Vermehrungsmaterial
-
-Standardmaterial
-
-0%
-
-0%
-
-0%
-
-0%
-
-916.201
-
-Landwirtschaftliche Produktion
-
-1.2
-
-Befall mit Insekten und Milben
-
-Schadorganismus
-
-1.2.1
-1.2.2
-
-1.3
-
-Viteus vitifoliae (Daktulos- Nicht-veredelte Pflanzen von Vitis
-phaira vitifoliae)
-vinifera L.
-Viteus vitifoliae (Daktulos- Veredelte Pflanzen von Vitis vinifera L.
-phaira vitifoliae)
-
-1.3.3
-1.3.4
-1.3.5
-1.3.6
-
-20
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-VorstufenVermehrungsmaterial
-
-BasisVermehrungsmaterial
-
-Zertifiziertes Vermehrungsmaterial
-
-Standardmaterial
-
-0%
-
-0%
-
-0%
-
-0%
-
-–
-
-–
-
-–
-
-–
-
-Befall mit Viren, Viroiden, virenähnlichen Krankheitserregern und Phytoplasmen
-
-Schadorganismus
-
-1.3.1
-1.3.2
-
-Pflanzenart
-
-Pflanzenart
-
-Arabis mosaic virus
-Vitis L.
-Candidatus Phytoplasma
-Vitis L.
-solani (Phytoplasma solani)
-Vitis L.
-Grapevine fanleaf virus
-Grapevine fleck virus
-Vitis Arten und ihre Hybride, ausser Vitis
-vinifera L.
-Grapevine leafroll associa- Vitis L.
-ted virus 1
-Grapevine leafroll associa- Vitis L.
-ted virus 3
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-VorstufenVermehrungsmaterial
-
-BasisVermehrungsmaterial
-
-Zertifiziertes Vermehrungsmaterial
-
-Standardmaterial
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-0%
-–
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-2.
-2.1
-
-Zum Anpflanzen bestimmtes forstliches Vermehrungsmaterial, ausser Samen, für die Verwendung im Wald
-Befall mit Pilzen und Oomyceten
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-
-2.1.1
-
-Castanea sativa Mill.
-
-0%
-
-Pinus L.
-Pinus L.
-
-0%
-0%
-
-Pinus L.
-
-0%
-
-2.1.2
-2.1.3
-2.1.4
-
-3.
-
-Cryphonectria parasitica
-(Murrill) Barr
-Dothistroma pini Hulbary
-Dothistroma septosporum
-(Dorogin) Morelet
-Lecanosticta acicola (von
-Thümen) Sydow (Scirrhia
-acicola)
-
-Zum Anpflanzen bestimmtes Vermehrungsmaterial und Pflanzgut von Obstarten zur Fruchterzeugung
-
-Für das Inverkehrbringen von nicht anerkanntem Vermehrungsmaterial, einschliesslich Pflanzgut von Obstarten zur Fruchterzeugung, gelten die in
-dieser Ziffer aufgeführten pflanzengesundheitlichen Voraussetzungen der Kategorie CAC8 (Conformitas Agraria Communitatis).
-In dieser Ziffer bezeichnet der Ausdruck «praktisch frei von», dass das Ausmass des Auftretens von Schadorganismen auf dem Vermehrungsmaterial und auf dem Pflanzgut von Obstarten so gering ist, dass Qualität und Nutzen des Vermehrungsmaterials annehmbar sind.
-
-8
-
-21
-
-Vermehrungsmaterial-Verordnung vom 7. Dezember 1998
-
-916.201
-
-Landwirtschaftliche Produktion
-
-3.1
-
-Befall mit Bakterien
-
-Schadorganismus
-
-3.1.1
-3.1.2
-3.1.3
-3.1.4
-
-3.1.5
-3.1.6
-3.1.7
-3.1.8
-3.1.9
-3.1.10
-3.1.11
-3.1.12
-
-22
-
-Pflanzenart
-
-Agrobacterium spp.
-Rubus L.
-Agrobacterium tumefaciens Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Agrobacterium tumefaciens Juglans regia L.
-Agrobacterium tumefaciens Prunus amygdalus Batsch, P. armeniaca
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Agrobacterium tumefaciens Vaccinium L.
-Erwinia amylovora (Burr.) Cydonia Mill., Malus Mill. und Pyrus L.
-Winsl. et al.
-Erwinia amylovora (Burr.) Eriobotrya Lindl.
-Winsl. et al.
-Erwinia amylovora (Burr.) Mespilus
-Winsl. et al.
-Phlomobacter fragariae
-Fragaria L.
-(Candidatus Phlomobacter
-fragariae)
-Pseudomonas avellanae
-Corylus avellana L.
-Pseudomonas savastanoi
-Olea europaea L.
-pv. savastonoi
-Pseudomonas syringae pv. Prunus amygdalus Batsch, P. armeniaca
-morsprunorum
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-
-0,1 %
-0%
-
-1%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-0,5 %
-0%
-
-praktisch frei von
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-1%
-
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-3.1.13
-
-Prunus persica (L.) Batsch und P. salici- 0 %
-na Lindley
-
-0%
-
-0%
-
-0%
-
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Prunus armeniaca L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Prunus armeniaca L.
-Rubus L.
-Citrus L., Fortunella Swingle, Poncirus
-Raf. und ihre Hybride
-Corylus avellana L.
-
-0%
-0%
-0%
-
-0%
-0,1 %
-0%
-
-0%
-1%
-0%
-
-praktisch frei von
-praktisch frei von
-0%
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Juglans regia L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Prunus
-
-0%
-
-0%
-
-0%
-
-0%
-
-Ficus carica L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Fragaria L.
-
-0%
-
-0%
-
-0%
-
-0%
-
-Vorstufenmaterial
-
-3.1.14
-3.1.15
-3.1.16
-3.1.17
-3.1.18
-3.1.19
-3.1.20
-3.1.21
-
-3.1.22
-3.1.23
-
-23
-
-Pseudomonas syringae pv.
-persicae (Prunier, Luisetti
-&. Gardan) Young, Dye &
-Wilkie
-Pseudomonas syringae pv.
-syringae
-Pseudomonas syringae pv.
-syringae
-Pseudomonas viridiflava
-Rhodococcus fascians
-Spiroplasma citri
-Xanthomonas arboricola
-pv. corylina
-Xanthomonas arboricola
-pv. juglandi
-Xanthomonas arboricola
-pv. pruni (Smith) Vauterin
-et al. (Xanthomonas campestris pv. pruni)
-Xanthomonas campestris
-pv. fici (Phytomonas fici)
-Xanthomonas fragariae
-
-916.201
-
-Landwirtschaftliche Produktion
-
-3.2
-
-Befall mit Pilzen und Oomyceten
-
-Schadorganismus
-
-3.2.1
-3.2.2
-3.2.3
-3.2.4
-3.2.5
-3.2.6
-3.2.7
-3.2.8
-3.2.9
-3.2.10
-3.2.11
-3.2.12
-3.2.13
-3.2.14
-
-24
-
-Armillariella mellea
-Armillariella mellea
-
-Pflanzenart
-
-Corylus avellana L.
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Armillariella mellea
-Ficus carica L.
-Armillariella mellea
-Juglans regia L.
-Chondrostereum purpureum Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Chondrostereum purpureum Juglans regia L.
-Colletotrichum acutatum
-Fragaria L.
-Castanea sativa Mill.
-Cryphonectria parasitica
-Diaporthe strumella (Pho- Ribes L.
-mopsis ribicola)
-Vaccinium L.
-Exobasidium vaccinii
-(Exobasidium vaccinii var.
-vaccinii)
-Glomerella cingulata
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Vaccinium L.
-Godronia cassandrae
-(anamorph Topospora
-myrtilli)
-Microsphaera grossulariae Ribes L.
-Mycosphaerella punctifor- Castanea sativa Mill.
-mis (Mycosphaerella
-maculiformis)
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-0%
-praktisch frei von
-
-0%
-
-0,5 %
-
-1%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0,1 %
-
-0,5 %
-
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismus
-
-Pflanzenart
-
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-3.2.15
-
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Juglans regia L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Rubus L.
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Fragaria L.
-Juglans regia L.
-Prunus amygdalus Batsch, P. armeniaca
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Castanea sativa Mill.
-Pistacia vera L.
-Castanea sativa Mill.
-Citrus L., Fortunella Swingle, Poncirus
-Raf.
-Pistacia vera L.
-Fragaria L.
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-0%
-
-3.2.19
-3.2.20
-
-Neofabraea alba (Pezicula
-alba)
-Neofabraea malicorticis
-(Pezicula malicorticis)
-Neonectria ditissima
-(Nectria galligena)
-Neonectria ditissima
-(Nectria galligena)
-Peronospora rubi
-Phytophthora cactorum
-
-3.2.21
-3.2.22
-3.2.23
-
-Phytophthora cactorum
-Phytophthora cactorum
-Phytophthora cactorum
-
-3.2.24
-3.2.25
-3.2.26
-3.2.27
-
-Phytophthora cambivora
-Phytophthora cambivora
-Phytophthora cinnamomi
-Phytophthora citrophtora
-
-3.2.28
-3.2.29
-
-Phytophthora cryptogea
-Phytophthora fragariae
-
-3.2.16
-3.2.17
-3.2.18
-
-25
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismus
-
-3.2.30
-3.2.31
-3.2.32
-
-3.2.33
-3.2.34
-3.2.35
-3.2.36
-3.2.37
-3.2.38
-3.2.39
-3.2.40
-3.2.41
-3.2.42
-3.2.43
-3.2.44
-
-26
-
-Pflanzenart
-
-Phytophthora nicotianae
-Citrus L., Fortunella Swingle, Poncirus
-var. parasitica (Phytophtho- Raf.
-ra parasitica)
-Phytophthora spp.
-Rubus L.
-Plenodomus tracheiphilus Citrus L., Fortunella Swingle, Poncirus
-(Petri) Gruyter, Aveskamp Raf. und ihre Hybride
-& Verkley (Phoma tracheiphila)
-Podosphaera aphanis
-Fragaria L.
-(Wallroth) Braun &
-Takamatsu
-Podosphaera mors-uvae
-Ribes L.
-(Sphaerotheca morsuvae)
-Rhizoctonia fragariae
-Fragaria L.
-Rosellinia necatrix
-Pistacia vera L.
-Sclerophora pallida (Roes- Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-leria pallida)
-Verticillium albo-atrum
-Corylus avellana L.
-Verticillium albo-atrum
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Verticillium albo-atrum
-Fragaria L.
-Verticillium dahliae
-Corylus avellana L.
-Verticillium dahliae
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Fragaria L.
-Verticillium dahliae
-Verticillium dahliae
-Humulus lupulus
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-0%
-
-0%
-
-0,5 %
-
-1%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-1%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-0%
-
-0,2 %
-0%
-0%
-
-2%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-
-0,2 %
-0%
-
-2%
-0%
-
-praktisch frei von
-0%
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismus
-
-Pflanzenart
-
-3.2.45
-3.2.46
-3.2.47
-
-Verticillium dahliae
-Verticillium dahliae
-Verticillium dahliae
-
-3.2.48
-
-Verticillium nonalfalfae
-(Verticillium albo-atrum)
-
-Olea europaea L.
-Pistacia vera L.
-Prunus amygdalus Batsch, P. armeniaca
-L., P. domestica L., P. persica (L.)
-Batsch und P. salicina Lindley
-Humulus lupulus
-
-3.3
-
-Befall mit Insekten und Milben
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-0%
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-3.3.1
-
-Aleurotrixus floccosus
-
-3.3.2
-3.3.3
-3.3.4
-3.3.5
-3.3.6
-3.3.7
-
-Cecidophyopsis ribis
-Ceroplastes rusci
-Chaetosiphon fragaefoliae
-Dasyneura tetensi
-Epidiaspis leperii
-Eriosoma lanigerum
-
-3.3.8
-
-Parabemisia myricae
-
-27
-
-Citrus L., Fortunella Swingle und Ponci- 0 %
-rus Raf.
-Ribes L.
-0%
-Ficus carica L.
-0%
-Fragaria L.
-0%
-Ribes L.
-0%
-Juglans regia L.
-0%
-Cydonia oblonga Mill., Malus Mill. und 0 %
-Pyrus L.
-Citrus L., Fortunella Swingle und Ponci- 0 %
-rus Raf.
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-0,5 %
-0%
-0%
-0%
-
-0%
-0%
-1%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismus
-
-3.3.9
-3.3.10
-3.3.11
-3.3.12
-3.3.13
-3.3.14
-3.3.15
-3.3.16
-3.3.17
-
-3.3.18
-3.3.19
-
-28
-
-Pflanzenart
-
-Phytonemus pallidus
-Fragaria L.
-Phytoptus avellanae
-Corylus avellana L.
-Pseudaulacaspis pentagona Juglans regia L.
-Pseudaulacaspis pentagona Prunus amygdalus Batsch, P. armeniaca
-L., P. domestica L., P. persica (L.)
-Batsch und P. salicina Lindley
-Pseudaulacaspis pentagona Ribes L.
-Psylla spp.
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Resseliella theobaldi
-Rubus L.
-Quadraspidiotus pernicio- Juglans regia L.
-sus
-Quadraspidiotus pernicio- Prunus amygdalus Batsch, P. armeniaca
-sus
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Quadraspidiotus pernicio- Ribes L.
-sus
-Ribes L.
-Tetranycus urticae
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-0,1 %
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-0,5 %
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-3.4
-
-Befall mit Nematoden
-
-Schadorganismus
-
-3.4.1
-3.4.2
-3.4.3
-3.4.4
-3.4.5
-3.4.6
-3.4.7
-3.4.8
-3.4.9
-3.4.10
-3.4.11
-3.4.12
-3.4.13
-3.4.14
-3.4.15
-3.4.16
-3.4.17
-3.4.18
-
-29
-
-Pflanzenart
-
-Aphelenchoides besseyi
-Fragaria L.
-Aphelenchoides blastoph- Fragaria L.
-thorus
-Aphelenchoides fragariae Fragaria L.
-Aphelenchoides ritzemabosi Fragaria L.
-Aphelenchoides ritzemabosi Ribes L.
-Ditylenchus dipsaci
-Fragaria L.
-Ditylenchus dipsaci
-Ribes L.
-Heterodera fici
-Ficus carica L.
-Longidorus attenuatus
-Fragaria L.
-Longidorus attenuatus
-Prunus avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Longidorus attenuatus
-Rubus L.
-Longidorus elongatus
-Fragaria L.
-Longidorus elongatus
-Prunus avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Longidorus elongatus
-Ribes L.
-Longidorus elongatus
-Rubus L.
-Longidorus macrosoma
-Fragaria L.
-Longidorus macrosoma
-Prunus avium (L) L. und P. cerasus L.
-Longidorus macrosoma
-Ribes L.
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-
-0,05 %
-0%
-
-0,5 %
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-
-0%
-0%
-0,05 %
-0,5 %
-0%
-0%
-0%
-0%
-
-1%
-0%
-0,5 %
-1%
-0%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismus
-
-Pflanzenart
-
-3.4.19
-3.4.20
-3.4.21
-3.4.22
-
-Longidorus macrosoma
-Meloidogyne arenaria
-Meloidogyne arenaria
-Meloidogyne arenaria
-
-3.4.23
-
-Meloidogyne hapla
-
-3.4.24
-3.4.25
-3.4.26
-3.4.27
-
-Meloidogyne hapla
-Meloidogyne incognita
-Meloidogyne incognita
-Meloidogyne incognita
-
-3.4.28
-
-Meloidogyne javanica
-
-3.4.29
-3.4.30
-3.4.31
-
-Meloidogyne javanica
-Meloidogyne javanica
-Meloidogyne javanica
-
-3.4.32
-
-Pratylenchus penetrans
-
-3.4.33
-
-Pratylenchus penetrans
-
-Rubus L.
-Ficus carica L.
-Olea europaea L.
-Prunus amygdalus Batsch, P. armeniaca
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Fragaria L.
-Ficus carica L.
-Olea europaea L.
-Prunus amygdalus Batsch, P. armeniaca
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Ficus carica L.
-Olea europaea L.
-Prunus amygdalus Batsch, P. armeniaca
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L
-Ficus carica L.
-
-30
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-0%
-0%
-
-0,5 %
-0%
-0%
-0%
-
-1%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-3.4.34
-3.4.35
-
-3.4.36
-3.4.37
-3.4.38
-3.4.39
-3.4.40
-3.4.41
-3.4.42
-
-3.4.43
-3.4.44
-3.4.45
-3.4.46
-3.4.47
-
-3.4.48
-
-31
-
-Pratylenchus penetrans
-Pratylenchus penetrans
-
-Pistacia vera L.
-0%
-Prunus amygdalus Batsch, P. armeniaca 0 %
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Pratylenchus vulnus
-Citrus L., Fortunella Swingle und Ponci- 0 %
-rus Raf.
-Pratylenchus vulnus
-Cydonia oblonga Mill., Malus Mill. und 0 %
-Pyrus L.
-Pratylenchus vulnus
-Ficus carica L.
-0%
-Pratylenchus vulnus
-Fragaria L.
-0%
-Pratylenchus vulnus
-Olea europaea L.
-0%
-Pratylenchus vulnus
-Pistacia vera L.
-0%
-Pratylenchus vulnus
-Prunus amygdalus Batsch, P. armeniaca 0 %
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Tylenchus semipenetrans
-Citrus L., Fortunella Swingle und Ponci- 0 %
-rus Raf.
-Xiphinema diversicaudatum Fragaria L.
-0%
-Xiphinema diversicaudatum Juglans regia L.
-0%
-Xiphinema diversicaudatum Olea europaea L.
-0%
-Xiphinema diversicaudatum Prunus amygdalus Batsch, P. armeniaca 0 %
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Xiphinema diversicaudatum Ribes L.
-0%
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-1%
-0%
-0%
-0%
-
-0%
-1%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-3.4.49
-3.4.50
-
-Xiphinema diversicaudatum Rubus L.
-Xiphinema index
-Pistacia vera L.
-
-3.5
-
-Befall mit Viren, Viroiden, virenähnliche Krankheitserregern und Phytoplasmen
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-3.5.1
-3.5.2
-3.5.3
-3.5.4
-
-Fragaria L.
-Rubus L.
-Vaccinium L.
-Cydonia oblonga Mill., Malus Mill. und
-Pyrus L.
-Prunus amygdalus Batsch, P. armeniaca
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Malus Mill.
-
-3.5.5
-
-3.5.6
-3.5.7
-3.5.8
-3.5.9
-
-32
-
-Alle Viren zusammen
-Alle Viren zusammen
-Alle Viren zusammen
-Apple chlorotic leaf spot
-virus (ACLSV)
-Apple chlorotic leaf spot
-virus (ACLSV)
-Apple dimple fruit viroid
-(ADFVd)
-Apple flat limb agent (flat
-limb)
-Apple mosaic virus
-(ApMV)
-Apple mosaic virus
-(ApMV)
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-0%
-
-0%
-0%
-0%
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Malus Mill.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Corylus avellana L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Malus Mill.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-3.5.10
-
-Apple mosaic virus
-(ApMV)
-
-0%
-
-0%
-
-praktisch frei von
-
-3.5.11
-
-Prunus amygdalus Batsch, P. armeniaca 0 %
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Rubus L.
-0%
-
-Apple mosaic virus
-(ApMV)
-Apple rubbery wood agent Cydonia oblonga Mill., Malus Mill. und
-(Rubbery wood)
-Pyrus L.
-Malus Mill.
-Apple scar skin viroid
-(ASSVd)
-Malus Mill.
-Apple star crack agent
-(Horseshoe wound)
-Apple stem-grooving virus Cydonia oblonga Mill., Malus Mill. und
-(ASGV)
-Pyrus L.
-Cydonia oblonga Mill., Malus Mill. und
-Apple stem-pitting virus
-(ASPV)
-Pyrus L.
-Apricot latent virus (ApLV) Prunus armeniaca L. und P. persica (L.)
-Batsch
-Arabis mosaic virus
-Fragaria L.
-(ArMV)
-Arabis mosaic virus
-Rubus L.
-(ArMV)
-Olea europaea L.
-Arabis mosaic virus
-(ArMV)
-Arabis mosaic virus
-Prunus avium (L.) L. und P. cerasus L.
-(ArMV)
-Arabis mosaic virus
-Ribes L.
-(ArMV)
-
-0%
-
-0,5 %
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Vorstufenmaterial
-
-3.5.12
-3.5.13
-3.5.14
-3.5.15
-3.5.16
-3.5.17
-3.5.18
-3.5.19
-3.5.20
-3.5.21
-3.5.22
-
-33
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismen oder Symptome
-
-3.5.23
-3.5.24
-3.5.25
-3.5.26
-3.5.27
-3.5.28
-3.5.29
-3.5.30
-3.5.31
-3.5.32
-3.5.33
-
-34
-
-Pflanzenarten
-
-Aucuba mosaic agent und Ribes L.
-blackcurrant yellows agent
-zusammen
-Black raspberry necrosis
-Rubus L.
-virus (BRNV)
-Blackcurrant reversion virus Ribes L.
-(BRV)
-Blueberry mosaic associated Vaccinium L.
-virus (Blueberry mosaic
-agent)
-Blueberry red ringspot virus Vaccinium L.
-(BRRV) (Cranberry
-ringspot agent)
-Vaccinium L.
-Blueberry scorch virus
-(BlScV)
-Vaccinium L.
-Blueberry shock virus
-(BlShV)
-Blueberry shoestring virus Vaccinium L.
-(BSSV)
-Fragaria L.
-Candidatus Phytoplasma
-asteris (Aster yellows
-phytoplasma)
-Vaccinium L.
-Candidatus Phytoplasma
-asteris (Aster yellows
-phytoplasma)
-Fragaria L.
-Candidatus Phytoplasma
-australiense (Strawberry
-green petal phytoplasmas)
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-
-0,05 %
-
-0,5 %
-
-praktisch frei von
-
-0%
-
-0%
-
-0,5 %
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0,2 %
-
-1%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-1%
-
-praktisch frei von
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismen oder Symptome
-
-3.5.34
-3.5.35
-
-3.5.36
-3.5.37
-
-3.5.38
-3.5.39
-3.5.40
-3.5.41
-3.5.42
-3.5.43
-
-35
-
-Pflanzenarten
-
-Candidatus Phytoplasma
-Fragaria L.
-fragariae (Phytoplasma
-fragariae)
-Malus Mill.
-Candidatus Phytoplasma
-mali Seemüller & Schneider
-(Apple proliferation mycoplasm)
-Candidatus Phytoplasma
-Fragaria L.
-pruni
-Prunus amygdalus Batsch, P. armeniaca
-Candidatus Phytoplasma
-prunorum Seemüller &
-L., P. avium (L) L., P. cerasus L., P.
-Schneider (Apricot chlorotic domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-leafroll mycoplasm)
-Candidatus Phytoplasma
-Pyrus L.
-pyri Seemüller & Schneider
-(Pear decline mycoplasm)
-Rubus L.
-Candidatus Phytoplasma
-rubi (Rubus stunt phytoplasma)
-Fragaria L.
-Candidatus Phytoplasma
-solani (Phytoplasma solani)
-Vaccinium L.
-Candidatus Phytoplasma
-solani (Phytoplasma solani)
-Prunus avium (L.) L. und P. cerasus L.
-Cherry green ring mottle
-virus (CGRMV)
-Cherry leaf roll virus
-Actinidia
-(CLRV)
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-
-0%
-
-1%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0,2 %
-
-1%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0,2 %
-
-1%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-0%
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-3.5.44
-3.5.45
-3.5.46
-3.5.47
-3.5.48
-3.5.49
-3.5.50
-3.5.51
-3.5.52
-3.5.53
-3.5.54
-3.5.55
-3.5.56
-3.5.57
-
-36
-
-Cherry leaf roll virus
-Fragaria L.
-0%
-(CLRV)
-Cherry leaf roll virus
-Juglans regia L.
-0%
-(CLRV)
-Olea europaea L.
-0%
-Cherry leaf roll virus
-(CLRV)
-Prunus avium (L.) L. und P. cerasus L.
-0%
-Cherry leaf roll virus
-(CLRV)
-Cherry mottle leaf virus
-Prunus avium (L.) L. und P. cerasus L. 0 %
-(ChMLV)
-Cherry necrotic rusty mottle Prunus avium (L.) L. und P. cerasus L. 0 %
-virus (CNRMV)
-Castanea sativa Mill.
-0%
-Chestnut mosaic agent
-Citrus cristacortis agent
-Citrus L., Fortunella Swingle und Ponci- 0 %
-(Impietratura Cristacortis) rus Raf.
-Citrus L., Fortunella Swingle und Ponci- 0 %
-Citrus exocortis viroid
-(CEVd)
-rus Raf.
-Citrus L., Fortunella Swingle und Ponci- 0 %
-Citrus impietratura agent
-(Impietratura Cristacortis) rus Raf.
-Citrus leaf Blotch virus
-Citrus L., Fortunella Swingle und Ponci- 0 %
-rus Raf.
-(CLBV)
-Citrus psorosis virus
-Citrus L., Fortunella Swingle und Ponci- 0 %
-(CPsV)
-rus Raf.
-Citrus tristeza virus (euro- Citrus L., Fortunella Swingle, Poncirus 0 %
-päische Isolate)
-Raf. und ihre Hybride
-Citrus variegation virus
-Citrus L., Fortunella Swingle und Ponci- 0 %
-(CVV)
-rus Raf.
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-3.5.58
-3.5.59
-3.5.60
-3.5.61
-3.5.62
-3.5.63
-
-3.5.64
-3.5.65
-3.5.66
-3.5.67
-3.5.68
-3.5.69
-
-37
-
-Clover phyllody phytoplas- Fragaria L.
-0%
-ma (Strawberry green petal
-phytoplasmas)
-Cranberry false blossom
-Vaccinium L.
-0%
-phytoplasma
-Ribes L.
-0%
-Cucumber mosaic virus
-(CMV)
-Cucumber mosaic virus
-Rubus L.
-0%
-(CMV)
-Ficus carica L.
-0%
-Fig mosaic agent
-Fruit disorders: chat fruit,
-Malus Mill.
-0%
-green crinkle, bumpy fruit
-of Ben Davis, rough skin,
-star crack, russet ring, russet
-wart
-Gooseberry vein banding
-Ribes L.
-0%
-associated virus (GVBaV)
-0%
-Hazelnut maculatura lineare Corylus avellana L.
-phytoplasma
-Citrus L., Fortunella Swingle und Ponci- 0 %
-Hop stunt viroid (HSVd)
-(Cachexia variant)
-rus Raf.
-0%
-Little cherry virus 1 und 2 Prunus avium (L.) L. und P. cerasus L.
-(LChV1, LChV2)
-0%
-Myrobalan latent ringspot Prunus domestica L. und P. salicina
-Lindley
-virus (MLRSV)
-0%
-Olive leaf yellowing associ- Olea europaea L.
-ated virus (Leaf yellowing
-complex disease 3)
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-
-1%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0,5 %
-
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-3.5.70
-
-Olea europaea L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Olea europaea L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Prunus persica (L.) Batsch
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Cydonia oblonga Mill. und Pyrus L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Cydonia oblonga Mill. und Pyrus L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Cydonia oblonga Mill. und Pyrus L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Cydonia oblonga Mill. und Pyrus L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Fragaria L.
-0%
-Prunus amygdalus Batsch, P. armeniaca 0 %
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch, P.
-salicina Lindley und andere Arten von
-Prunus L., die anfällig für Plum pox virus
-sind
-Prunus amygdalus Batsch, P. armeniaca 0 %
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-
-0%
-0%
-
-1%
-0%
-
-praktisch frei von
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-3.5.77
-3.5.78
-
-Olive vein yellowingassociated virus (Leaf
-yellowing complex disease
-3)
-Olive yellow mottling and
-decline associated virus
-(Leaf yellowing complex
-disease 3)
-Peach latent mosaic viroid
-(PLMVd)
-Pear bark necrosis agent
-(bark necrosis)
-Pear bark split agent (Bark
-split)
-Pear blister canker viroid
-(PBCVd)
-Pear rough bark agent
-(Rough bark)
-Phytoplasmen-Krankheiten
-Plum pox virus (Sharka)
-
-3.5.79
-
-Prune dwarf virus (PDV)
-
-3.5.71
-
-3.5.72
-3.5.73
-3.5.74
-3.5.75
-3.5.76
-
-38
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Vorstufenmaterial
-
-3.5.80
-
-3.5.81
-3.5.82
-3.5.83
-3.5.84
-3.5.85
-3.5.86
-3.5.87
-3.5.88
-3.5.89
-3.5.90
-3.5.91
-3.5.92
-
-39
-
-Prunus amygdalus Batsch, P. armeniaca 0 %
-L., P. avium (L) L., P. cerasus L., P.
-domestica L., P. persica (L.) Batsch und
-P. salicina Lindley
-Quince yellow blotch agent Cydonia oblonga Mill. und Pyrus L.
-0%
-Rubus L.
-0%
-Raspberry bushy dwarf
-virus (RBDV)
-Raspberry leaf mottle virus Rubus L.
-0%
-(RLMV) (Raspberry leaf
-spot)
-Fragaria L.
-0%
-Raspberry ringspot virus
-(RpRSV)
-Rubus L.
-0%
-Raspberry ringspot virus
-(RpRSV)
-Prunus avium (L.) L. und P. cerasus L.
-0%
-Raspberry ringspot virus
-(RpRSV)
-Raspberry ringspot virus
-Ribes L.
-0%
-(RpRSV)
-Rubus L.
-0%
-Raspberry vein chlorosis
-virus (RVCV)
-Rubus L.
-0%
-Raspberry yellow spot
-Red currant vein banding
-Ribes L.
-0%
-agent
-Rubus L.
-0%
-Rubus yellow net virus
-(RYNV)
-Strawberry crinkle virus
-Fragaria L.
-0%
-Prunus necrotic ringspot
-virus (PNRSV)
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-0%
-
-0%
-0%
-
-praktisch frei von
-praktisch frei von
-
-0%
-
-0,5 %
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0,5 %
-
-praktisch frei von
-
-0%
-0,05 %
-
-0%
-0,5 %
-
-praktisch frei von
-praktisch frei von
-
-0%
-
-0,5 %
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-Vorstufenmaterial
-
-Basismaterial
-
-Zertifiziertes Material
-
-CAC
-
-3.5.93
-
-Fragaria L.
-
-0%
-
-0%
-
-0%
-
-0%
-
-Olea europaea L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Prunus avium (L.) L., P. cerasus L. und
-P. persica (L.) Batsch
-Ribes L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Rubus L.
-
-0%
-
-0%
-
-0%
-
-0%
-
-Fragaria L.
-
-0%
-
-0%
-
-0%
-
-0%
-
-Fragaria L.
-
-0%
-
-0,1 %
-
-2%
-
-praktisch frei von
-
-Fragaria L.
-
-0%
-
-0,1 %
-
-0,5 %
-
-praktisch frei von
-
-Fragaria L.
-
-0%
-
-0%
-
-0%
-
-0%
-
-Fragaria L.
-
-0%
-
-0%
-
-0%
-
-0%
-
-Prunus avium (L.) L. und P. cerasus L.
-
-0%
-
-0%
-
-0%
-
-praktisch frei von
-
-Rubus L.
-
-0%
-
-0%
-
-0%
-
-0%
-
-Strawberry latent ringspot
-virus (SLRSV)
-3.5.94 Strawberry latent ringspot
-virus (SLRV)
-3.5.95 Strawberry latent ringspot
-virus (SLRSV)
-3.5.96 Strawberry latent ringspot
-virus (SLRSV)
-3.5.97 Strawberry latent ringspot
-virus (SLRSV)
-3.5.98 Strawberry mild yellow
-edge virus
-3.5.99 Strawberry mottle virus
-(SMoV)
-3.5.100 Strawberry multiplier
-disease phytoplasma
-3.5.101 Strawberry vein banding
-virus
-3.5.102 Tomato black ring virus
-(Tomato black ring nepovirus)
-3.5.103 Tomato black ring virus
-(Tomato black ring nepovirus)
-3.5.104 Tomato black ring virus
-(Tomato black ring nepovirus)
-
-40
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-4.
-4.1
-
-Zum Anpflanzen bestimmtes Vermehrungsmaterial von Zierpflanzen
-Befall mit Bakterien
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-
-4.1.1
-
-Erwinia amylovora (Burr.)
-Winsl. et al.
-
-4.1.2
-
-Pseudomonas syringae pv.
-persicae (Prunier, Luisetti
-&. Gardan) Young, Dye &
-Wilkie
-Spiroplasma citri Saglio
-
-Amelanchier Medik., Chaenomeles
-0%
-Lindl., Crataegus Tourn. ex L., Cydonia
-Mill., Eriobtrya Lindl., Malus Mill.,
-Mespilus Bosc ex Spach, Pyracantha M.
-Roem., Pyrus L. und Sorbus L.
-Prunus persicae (L.) Batsch und Prunus 0 %
-salicina Lindl.
-
-Alle Kategorien
-
-4.1.3
-4.1.4
-4.1.5
-4.1.6
-4.1.7
-4.1.8
-
-41
-
-Citrus L., Fortunella Swingle., Poncirus 0 %
-Raf. und ihre Hybride
-Prunus L.
-0%
-
-Xanthomonas arboricola
-pv. pruni (Smith) Vauterin
-et al.
-Xanthomonas euvesicatoria Capsicum L.
-Jones et al.
-Xanthomonas gardneri (ex Capsicum L.
-Šutič) Jones et al.
-Xanthomonas perforans
-Capsicum L.
-Jones et al.
-Xanthomonas vesicatoria
-Capsicum L.
-(ex Doidge) Vauterin et al.
-
-0%
-0%
-0%
-0%
-
-916.201
-
-Landwirtschaftliche Produktion
-
-4.2
-
-Befall mit Pilzen und Oomyceten
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-4.2.1
-4.2.2
-4.2.3
-4.2.4
-4.2.5
-4.2.6
-4.2.7
-
-4.3
-
-Cryphonectria parasitica
-Castanea L.
-(Murrill) Barr
-Dothistroma pini Hulbary Pinus L.
-Dothistroma septosporum Pinus L.
-(Dorogin) Morelet
-Lecanosticta acicola (von Pinus L.
-Thümen) Sydow
-Plasmopara halstedii
-Helianthus annuus L.
-(Farlow) Berlese & de Toni
-Plenodomus tracheiphilus Citrus L., Fortunella Swingle., Poncirus
-(Petri) Gruyter, Aveskamp Raf. und ihre Hybride
-& Verkley
-Puccinia horiana P. HenChrysanthemum L.
-nings
-
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-
-Befall mit Insekten, Milben und Nematoden
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-4.3.1
-4.3.2
-
-42
-
-Aculops fuchsiae Keifer
-Fuchsia L.
-Bemisia tabaci (Gennadius) Euphorbia pulcherrima (Wild ex
-Kletzch) und Hibiscus rosa sinensis L.
-
-0%
-0%
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-4.3.3
-
-4.3.4
-
-4.3.5
-
-43
-
-Ditylenchus dipsaci Kuhn
-
-Allium L., Camassia Lindl., Chionodoxa 0 %
-Boiss., Crocus flavus Weston, Galanthus
-L., Hyacinthus Tourn. ex L., Hymenocallis Salisb., Muscari Mill., Narcissus L.,
-Ornithogalum L., Palmae, Puschkinia
-Adams, Scilla L., Sternbergia Waldst. &
-Kit. und Tulipa L.
-Opogona sacchari Bojer
-Beaucarnea Lem., Bougainvillea Comm. 0 %
-ex Juss., Crassula L., Crinum L., Dracaena Vand. ex L., Ficus L., Musa L.,
-Pachira Aubl., Sansevieria Thunb. und
-Yucca L.
-Rhynchophorus ferrugineus Palmae folgender Gattungen und Arten: 0 %
-(Oliver)
-Areca catechu L.
-Arenga pinnata (Wurmb) Merr.
-Bismarckia Hildebr. & H.Wendl.
-Borassus flabellifer L.
-Brahea armata S. Watson
-Brahea edulis H.Wendl.
-Butia capitata (Mart.) Becc.
-Calamus merrillii Becc.
-Caryota maxima Blume
-Caryota cumingii Lodd. ex Mart.
-Chamaerops humilis L.
-Cocos nucifera L.
-Corypha utan Lam.
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-Copernicia Mart.
-Elaeis guineensis Jacq.
-Howea forsteriana Becc.
-Jubaea chilensis (Molina) Baill.
-Livistona australis C. Martius
-Livistona decora (W. Bull) Dowe
-Livistona rotundifolia (Lam.) Mart.
-Metroxylon sagu Rottb.
-Phoenix canariensis Chabaud
-Phoenix dactylifera L.
-Phoenix reclinata Jacq.
-Phoenix roebelenii O’Brien
-Phoenix sylvestris (L.) Roxb.
-Phoenix theophrasti Greuter
-Pritchardia Seem. & H.Wendl.
-Ravenea rivularis Jum. & H.Perrier
-Roystonea regia (Kunth) O.F. Cook
-Sabal palmetto (Walter) Lodd. ex Schult.
-& Schult.f.
-Syagrus romanzoffiana (Cham.) Glassman
-Trachycarpus fortunei (Hook.) H. Wendl.
-Washingtonia H. Wendl.
-
-44
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-4.4
-
-Befall mit Viren, virusähnliche Organismen und Phytoplasmen
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-4.4.1
-4.4.2
-4.4.3
-4.4.4
-4.4.5
-4.4.6
-4.4.7
-4.4.8
-4.4.9
-4.4.10
-4.4.11
-
-45
-
-Malus Mill.
-0%
-Candidatus Phytoplasma
-mali Seemüller & Schneider
-Candidatus Phytoplasma
-Prunus L.
-0%
-prunorum
-Pyrus L.
-0%
-Candidatus Phytoplasma
-pyri Seemüller & Schneider
-Candidatus Phytoplasma
-Lavandula L.
-0%
-solani Quaglino et al.
-Citrus exocortis viroid
-Citrus L.
-0%
-Citrus tristeza virus (euro- Citrus L., Fortunella Swingle, Poncirus 0 %
-päische Isolate)
-Raf. und ihre Hybride
-Chrysanthemum stunt
-Argyranthemum Webb ex Sch.Bip.,
-0%
-viroid
-Chrysanthemum L.
-Begonia x hiemalis Fotsch und Impatiens 0 %
-Impatiens necrotic spot
-Neuguinea-Hybriden
-tospovirus
-Plum pox virus (Sharka)
-Prunus L.
-0%
-0%
-Potato spindle tuber viroid Capsicum annuum L.
-0%
-Tomato spotted wilt tospo- Begonia x hiemalis Fotsch, Capsicum
-virus
-annuum L., Chrysanthemum L., Gerbera
-L., Impatiens Neuguinea-Hybriden und
-Pelargonium L.
-
-916.201
-
-Landwirtschaftliche Produktion
-
-5.
-5.1
-
-Saatgut von Öl- und Faserpflanzen zur Verwendung in der landwirtschaftlichen Produktion
-Befall mit Pilzen und Oomyceten
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-5.1.1
-
-Alternaria linicola Groves
-& Skolko [ALTELI]
-
-5.1.2
-
-Boeremia exigua var.
-Linum usitatissimum L.
-linicola (Phoma exigua var.
-linicola) (Naumov &
-Vassiljevsky) Aveskamp,
-Gruyter & Verkley
-[PHOMEL]
-Botrytis cinerea de Bary
-Helianthus annuus L.
-[BOTRCI]
-
-5.1.3
-
-Linum usitatissimum L.
-
-5.1.4
-
-Botrytis cinerea de Bary
-[BOTRCI]
-
-5.1.5
-
-Linum usitatissimum L.
-Colletotrichum lini (Colletrichul linicola) Westerdijk [COLLLI]
-Diaporthe caulivora (Dia- Glycine max (L.) Merrill
-porthe phaseolorum var.
-caulivora) (Athow &
-Caldwell) J.M. Santos,
-Vrandecic & A.J.L. Phillips
-[DIAPPC]
-
-5.1.6
-
-46
-
-Linum usitatissimum L.
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Erzeugung von Basissaatgut
-
-Erzeugung von zertifiziertem
-Saatgut
-
-Erzeugung von Handelssaatgut
-
-Feldbestände: –
-Saatgut: 5 %
-Feldbestände: –
-Saatgut: 5 %
-
-Feldbestände: –
-Saatgut: 5 %
-Feldbestände: –
-Saatgut: 5 %
-
-–
-
-Feldbestände: –
-Saatgut: 5 %
-Feldbestände: –
-Saatgut: 5 %
-Feldbestände: –
-Saatgut: 5 %
-
-Feldbestände: –
-Saatgut: 5 %
-Feldbestände: –
-Saatgut: 5 %
-Feldbestände: –
-Saatgut: 5 %
-
-Feldbestände: –
-Saatgut: 5 %
-–
-
-Feldbestände: –
-Saatgut: 15 %
-Phomopsis Komplex
-
-Feldbestände: –
-Saatgut: 15 %
-Phomopsis Komplex
-
-–
-
-–
-
-–
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-5.1.7
-
-Diaporthe phaseolorum var. Glycine max (L.) Merrill
-sojae Lehman [DIAPPS]
-
-5.1.8
-
-Fusarium (anamorphe
-Gattung) Link [1FUSAG]
-
-5.1.9
-
-Plasmopora halstedii
-Helianthus annuus L.
-(Farlow) Berlese & de Toni
-[PLASHA]
-Brassica rapa L., Sinapis alba L.
-Sclerotinia sclerotiorum
-(Libert) de Bary [SCLESC]
-
-5.1.10
-
-9
-
-47
-
-SR 916.151.1
-
-Linum usitatissimum L.
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Erzeugung von Basissaatgut
-
-Erzeugung von zertifiziertem
-Saatgut
-
-Erzeugung von Handelssaatgut
-
-Feldbestände: –
-Saatgut: 15 %
-Phomopsis Komplex
-Feldbestände: –
-Saatgut: 5 %
-Feldbestände: 0 %
-Saatgut: 0 %
-
-Feldbestände: –
-Saatgut: 15 %
-Phomopsis Komplex
-Feldbestände: –
-Saatgut: 5 %
-Feldbestände: 0 %
-Saatgut: 0 %
-
-–
-
-–
-Feldbestände: 0 %
-Saatgut: 0 %
-
-Feldbestände: –
-Feldbestände: –
-Feldbestände: –
-Saatgut: Nicht mehr als 5 Saatgut: Nicht mehr als 5 Saatgut: Nicht mehr als 5
-Sklerotien oder Bruchstü- Sklerotien oder Bruchstü- Sklerotien oder Bruchstücke von Sklerotien, die bei cke von Sklerotien, die bei cke von Sklerotien, die bei
-einer Laboruntersuchung einer Laboruntersuchung einer Laboruntersuchung
-einer repräsentativen
-einer repräsentativen
-einer repräsentativen
-Probe jeder Saatgutpartie Probe jeder Saatgutpartie Probe jeder Saatgutpartie
-von der in Kapitel d Punkt von der in Kapitel d Punkt von der in Kapitel d Punkt
-1 des Anhangs 4 der Saat- 1 des Anhangs 4 der Saat- 1 des Anhangs 4 der Saatund Pflanzgut-Verordnung und Pflanzgut-Verordnung und Pflanzgut-Verordnung
-des WBF angegebenen
-des WBF vom
-des WBF angegebenen
-Grösse gefunden wurden. Grösse gefunden wurden.
-7. Dezember 19989
-angegebenen Grösse
-gefunden wurden.
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismen oder Symptome
-
-5.1.11
-
-6.
-6.1
-
-Sclerotinia sclerotiorum
-Helianthus annuus L. und Brassica
-(Libert) de Bary [SCLESC] napus L.
-
-48
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Erzeugung von Basissaatgut
-
-Erzeugung von zertifiziertem
-Saatgut
-
-Erzeugung von Handelssaatgut
-
-Feldbestände: –
-
-Feldbestände: –
-
-Feldbestände: –
-
-Saatgut: Nicht mehr als 10 Saatgut: Nicht mehr als 10 Saatgut: Nicht mehr als 10
-Sklerotien oder Bruchstü- Sklerotien oder Bruchstü- Sklerotien oder Bruchstücke von Sklerotien, die bei cke von Sklerotien, die bei cke von Sklerotien, die bei
-einer Laboruntersuchung einer Laboruntersuchung einer Laboruntersuchung
-einer repräsentativen
-einer repräsentativen
-einer repräsentativen
-Probe jeder Saatgutpartie Probe jeder Saatgutpartie Probe jeder Saatgutpartie
-von der in Kapitel d Punkt von der in Kapitel d Punkt von der in Kapitel d Punkt
-1 des Anhangs 4 der Saat- 1 des Anhangs 4 der Saat- 1 des Anhangs 4 der Saatund Pflanzgut-Verordnung und Pflanzgut-Verordnung und Pflanzgut-Verordnung
-des WBF angegebenen
-des WBF angegebenen
-des WBF angegebenen
-Grösse gefunden wurden. Grösse gefunden wurden. Grösse gefunden wurden.
-
-Saatgut von Futterpflanzen
-Befall mit Bakterien
-
-Schadorganismen oder Symptome
-
-6.1.1
-
-Pflanzenarten
-
-Clavibacter michiganensis
-subsp. insidiosus
-
-Pflanzenarten
-
-Medicago sativa L.
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Erzeugung von Vorstufensaatgut Erzeugung von Basissaatgut
-
-Erzeugung von zertifiziertem
-Saatgut
-
-Feldbestände: 0 %
-Saatgut: 0 %
-
-Feldbestände: 0 %
-Saatgut: 0 %
-
-Feldbestände: 0 %
-Saatgut: 0 %
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-6.2
-
-Befall mit Nematoden
-
-Schadorganismen oder Symptome
-
-Pflanzenarten
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Erzeugung von Vorstufensaatgut Erzeugung von Basissaatgut
-
-6.2.1
-
-Ditylenchus dipsaci
-
-Medicago sativa L.
-
-6.2.2
-
-Ditylenchus gigas
-
-Vicia faba L.
-
-7.
-7.1
-
-Getreidesaatgut
-Befall mit Pilzen und Oomyceten
-
-Schadorganismus
-
-Pflanzenarten
-
-Feldbestände: 0 %
-Saatgut: 0 %
-Feldbestände: 0 %
-Saatgut: 0 %
-
-Feldbestände: 0 %
-Saatgut: 0 %
-Feldbestände: 0 %
-Saatgut: 0 %
-
-49
-
-Gibberella fujikuroi (Fusa- Oryza sativa L.
-rium fujikuroi)
-
-Feldbestände: 0 %
-Saatgut: 0 %
-Feldbestände: 0 %
-Saatgut: 0 %
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Erzeugung von Vorstufensaatgut Erzeugung von Basissaatgut
-
-7.1.1
-
-Erzeugung von zertifiziertem
-Saatgut
-
-Erzeugung von zertifiziertem
-Saatgut
-
-Feldbestände: Nicht mehr Feldbestände: Nicht mehr Feldbestände:
-als 2 symptomatische
-als 2 symptomatische
-Zertifiziertes Saatgut der
-Pflanzen pro 200 m2, die Pflanzen pro 200 m2, die ersten Generation: Nicht
-bei Feldinspektionen einer bei Feldinspektionen einer mehr als 4 symptomatirepräsentativen Stichprobe repräsentativen Stichprobe sche Pflanzen pro 200 m2,
-der Pflanzen zu geeigneten der Pflanzen zu geeigneten die bei Feldinspektionen
-Zeitenpunkten in jeder
-Zeitenpunkten in jeder
-einer repräsentativen
-Kultur gesehen wurden.
-Kultur gesehen wurden.
-Stichprobe der Pflanzen zu
-Saatgut: –
-Saatgut: –
-geeigneten Zeitenpunkten
-in jeder Kultur gesehen
-wurden.
-Zertifiziertes Saatgut der
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismus
-
-Pflanzenarten
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Erzeugung von Vorstufensaatgut Erzeugung von Basissaatgut
-
-Erzeugung von zertifiziertem
-Saatgut
-
-zweiten Generation: Nicht
-mehr als 8 symptomatische Pflanzen pro 200 m2,
-die bei Feldinspektionen
-einer repräsentativen
-Stichprobe der Pflanzen zu
-geeigneten Zeitenpunkten
-in jeder Kultur gesehen
-wurden.
-Saatgut: –
-
-7.2
-
-Befall mit Nematoden
-
-Schadorganismus
-
-7.2.1
-
-50
-
-Aphelenchoides besseyi
-
-Pflanzenart
-
-Oryza sativa L.
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Erzeugung von Vorstufensaatgut Erzeugung von Basissaatgut
-
-Erzeugung von zertifiziertem
-Saatgut
-
-Feldbestände: 0 %
-Saatgut: 0 %
-
-Feldbestände: 0 %
-Saatgut: 0 %
-
-Feldbestände: 0 %
-Saatgut: 0 %
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-8.
-
-Pflanzkartoffeln
-
-Schadorganismen oder Symptome
-
-8.1
-
-8.2
-8.3
-8.4
-8.5
-
-8.7
-8.8
-
-51
-
-Pflanzenart
-
-Schwarzbeinigkeit (Black- Solanum tuberosum L.
-leg) verursacht durch
-Dickeya Samson et al. spp.
-oder Pectobacterium
-Waldee emend. Hauben et
-al. spp.
-Candidatus Liberibacter
-Solanum tuberosum L.
-solanacearum Liefting et al.
-Solanum tuberosum L.
-Candidatus Phytoplasma
-solani Quaglino et al.
-Alle viralen Infektionen
-Solanum tuberosum L.
-Mosaik-Symptome verur- Solanum tuberosum L.
-sacht durch:
-Potato virus A
-Potato virus M
-Potato virus S
-Potato virus X
-Potato virus Y
-Und:
-Symptome verursacht durch
-Leaf roll virus
-Potato spindle tuber viroid Solanum tuberosum L.
-Ditylenchus destructor
-Solanum tuberosum L.
-Thorne
-
-Schwellenwert für den Befall der Kulturen, unterhalb dem die Pflanzkartoffeln eingeführt und in
-Verkehr gebracht werden dürfen
-Vorstufen
-
-Basis
-
-Zertifiziert
-
-0%
-
-1%
-
-4%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0%
-
-0,5 %
-0,1 %
-
-4%
-0,8 %
-
-10 %
-6%
-
-0%
-0%
-
-0%
-0%
-
-0%
-0%
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Schadorganismen oder Symptome
-
-8.9
-
-52
-
-Pflanzenart
-
-Trocken- und Nassfäule
-Solanum tuberosum L.
-(dry rot und wet rot) kombiniert verursacht durch:
-Alternaria Nees (anamorphe
-Gattung)
-Athelia rolfsii (Curzi) C.C.
-Tu & Kimbr.
-Boeremia Aveskamp,
-Gruyter & Verkley
-(anamorphe Gattung)
-Dickeya Samson et al. spp.
-Fusarium Link (anamorphe
-Gattung)
-Geotrichum candidum Link
-Helicobasidium brebissonii
-(Desm.) Donk
-Pectobacterium Waldee
-emend. Hauben et al. spp.
-Phytophthora erythroseptica Pethybr.
-Phytophthora infestans
-(Mont.) de Bary
-Sclerotinia minor Jagger
-Sclerotinia sclerotiorum
-(Lib.) de Bary
-
-Schwellenwert für den Befall der Kulturen, unterhalb dem die Pflanzkartoffeln eingeführt und in
-Verkehr gebracht werden dürfen
-Vorstufen
-
-Basis
-
-Zertifiziert
-
-0,2 %
-
-0,5 %, davon 0,2 %
-Nassfäule
-
-0,5 %, davon 0,2 %
-Nassfäule
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Schadorganismen oder Symptome
-
-8.10
-
-8.11
-
-8.12
-
-8.13
-
-53
-
-Pflanzenart
-
-Kartoffelschorf (Common Solanum tuberosum L.
-scab), der die Knollen auf
-mehr als einem Drittel ihrer
-Oberfläche befällt, verursacht durch Streptomyces
-Waksman & Henrici spp.
-Wurzeltöterkrankheit
-Solanum tuberosum L.
-(Black scurf), welche die
-Knollen über mehr als
-10,0 % ihrer Oberfläche
-befällt, verursacht durch
-Thanatephorus cucumeris
-(A.B. Frank) Donk
-Pulverschorf (Powdery
-Solanum tuberosum L.
-scab), der die Knollen über
-mehr als 10,0 % ihrer
-Oberfläche befällt, verursacht durch Spongospora
-subterranea (Wallr.) Lagerh.
-Gesammttoleranz pro Partie Solanum tuberosum L.
-
-Schwellenwert für den Befall der Kulturen, unterhalb dem die Pflanzkartoffeln eingeführt und in
-Verkehr gebracht werden dürfen
-Vorstufen
-
-Basis
-
-Zertifiziert
-
-5%
-
-5%
-
-5%
-
-1%
-
-5%
-
-5%
-
-1%
-
-3%
-
-3%
-
-1%
-
-5%
-
-5%
-
-916.201
-
-Landwirtschaftliche Produktion
-
-9.
-9.1
-
-Gemüsesaatgut
-Befall mit Bakterien
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Alle Kategorien
-
-9.1.1
-9.1.2
-9.1.3
-9.1.4
-9.1.5
-9.1.6
-9.1.7
-9.1.8
-9.1.9
-9.1.10
-9.1.11
-
-54
-
-Clavibacter michiganensis Solanum lycopersicum L.
-subsp. michiganensis
-(Smith) Davis et al.
-Xanthomonas axonopodis Phaseolus vulgaris L.
-pv. phaseoli (Smith) Vauterin et al.
-Xanthomonas euvesicatoria Capsicum annuum L.
-Jones et al.
-Xanthomonas euvesicatoria Solanum lycopersicum L.
-Jones et al.
-Xanthomonas fuscans
-Phaseolus vulgaris L.
-subsp. fuscans Schaad et al.
-Xanthomonas gardneri (ex Capsicum annuum L.
-Šutič 1957) Jones et al.
-Xanthomonas gardneri (ex Solanum lycopersicum L.
-Šutič 1957) Jones et al.
-Xanthomonas perforans
-Capsicum annuum L.
-Jones et al.
-Xanthomonas perforans
-Solanum lycopersicum L.
-Jones et al.
-Xanthomonas vesicatoria
-Capsicum annuum L.
-(ex Doidge) Vauterin et al.
-Xanthomonas vesicatoria
-Solanum lycopersicum L.
-(ex Doidge) Vauterin et al.
-
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-9.2
-
-Befall mit Insekten, Milben und Nematoden
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Alle Kategorien
-
-9.2.1
-9.2.2
-9.2.3
-9.2.4
-9.2.5
-9.2.6
-9.2.7
-
-9.3
-
-Acanthoscelides obtectus
-Phaseolus coccineus L.
-(Say)
-Acanthoscelides obtectus
-Phaseolus vulgaris L.
-(Say)
-Bruchus pisorum (L.)
-Pisum sativum L.
-Bruchus rufimanus L.
-Vicia faba L.
-Ditylenchus dipsaci Kuhn Allium cepa L.
-Ditylenchus dipsaci Kuhn Allium porrum L.
-Ditylenchus gigas Vovlas et Vicia faba L.
-al.
-
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-
-Befall mit Viren, virusähnlichen Organismen und Phytoplasmen
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Samen eingeführt und in Verkehr gebracht werden
-dürfen
-Alle Kategorien
-
-9.3.1
-9.3.2
-
-55
-
-Pepino mosaic virus
-Potato spindle tuber viroid
-
-Solanum lycopersicum L.
-Capsicum annuum L., Solanum lycopersicum L.
-
-0%
-0%
-
-916.201
-
-Landwirtschaftliche Produktion
-
-10.
-10.1
-
-Zum Anpflanzen bestimmtes Vermehrungsmaterial und Pflanzgut von Gemüse, ausser Samen
-Befall mit Bakterien
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-10.1.1
-10.1.2
-10.1.3
-10.1.4
-10.1.5
-10.1.6
-10.1.7
-10.1.8
-
-56
-
-Xanthomonas euvesicatoria Capsicum annuum L.
-Jones et al.
-Xanthomonas euvesicatoria Solanum lycopersicum L.
-Jones et al.
-Xanthomonas gardneri (ex Capsicum annuum L.
-Šutič 1957) Jones et al.
-Xanthomonas gardneri (ex Solanum lycopersicum L.
-Šutič 1957) Jones et al.
-Xanthomonas perforans
-Capsicum annuum L.
-Jones et al.
-Xanthomonas perforans
-Solanum lycopersicum L.
-Jones et al.
-Capsicum annuum L.
-Xanthomonas vesicatoria
-(ex Doidge) Vauterin et al.
-Xanthomonas vesicatoria
-Solanum lycopersicum L.
-(ex Doidge) Vauterin et al.
-
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-0%
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-10.2
-
-Befall mit Pilzen und Oomyceten
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-10.2.1
-
-10.2.3
-10.2.4
-10.2.5
-10.2.6
-10.2.7
-
-Fusarium Link (anamorphe
-Gattung)
-Helicobasidium brebissonii
-(Desm.) Donk
-Stromatinia cepivora Berk
-Stromatinia cepivora Berk
-Stromatinia cepivora Berk
-Stromatinia cepivora Berk
-Verticillium dahliae Kleb
-
-10.3
-
-Befall mit Insekten, Milben und Nematoden
-
-10.2.2
-
-Schadorganismus
-
-Asparagus officinalis L.
-
-0%
-
-Asparagus officinalis L.
-
-0%
-
-Allium cepa L.
-Allium fistulosum L.
-Allium porrum L.
-Allium sativum L.
-Cynara scolymus L.
-
-0%
-0%
-0%
-0%
-0%
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-10.3.1
-10.3.2
-
-57
-
-Ditylenchus dipsaci Kuhn
-Ditylenchus dipsaci Kuhn
-
-Allium cepa L.
-Allium sativum L.
-
-0%
-0%
-
-916.201
-
-Landwirtschaftliche Produktion
-
-10.4
-
-Befall mit Viren, virusähnlichen Organismen und Phytoplasmen
-
-Schadorganismus
-
-Pflanzenart
-
-Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden
-darf
-Alle Kategorien
-
-10.4.1
-10.4.2
-10.4.3
-10.4.4
-10.4.5
-10.4.6
-10.4.7
-10.4.8
-
-Citrus exocortis viroid
-Columnea latent viroid
-Leek yellow stripe virus
-Onion yellow dwarf virus
-Onion yellow dwarf virus
-Potato spindle tuber viroid
-Tomato apical stunt viroid
-Tomato chlorotic dwarf
-viroid
-10.4.9 Tomato spotted wilt tospovirus
-10.4.10 Tomato spotted wilt tospovirus
-10.4.11 Tomato spotted wilt tospovirus
-10.4.12 Tomato spotted wilt tospovirus
-10.4.13 Tomato yellow leaf curl
-virus
-
-58
-
-Solanum lycopersicum L.
-Solanum lycopersicum L.
-Allium sativum L.
-Allium cepa L.
-Allium sativum L.
-Solanum lycopersicum L.
-Solanum lycopersicum L.
-Solanum lycopersicum L.
-
-0%
-0%
-1%
-1%
-1%
-0%
-0%
-0%
-
-Capsicum annuum L.
-
-0%
-
-Lactuca sativa L.
-
-0%
-
-Solanum lycopersicum L.
-
-0%
-
-Solanum melongena L.
-
-0%
-
-Solanum lycopersicum L.
-
-0%
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
+# Spezifische zum Anpflanzen bestimmte Pflanzen, die bei Befall mit den aufgeführten geregelten<br>Nicht-Quarantäneorganismen (GNQO) nicht zu gewerblichen Zwecken eingeführt und in Verkehr gebracht werden dürfen
+
+Die aufgeführten Kategorien von Vermehrungsmaterial entsprechen jenen der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^15]*.*
+
+## 1. Saatgut von Futterpflanzen
+
+| Schadorganismen oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |  |  |
+|---|---|---|---|---|
+|  |  | Vorstufensaatgut | Basissaatgut | Zertifiziertes Saatgut |
+| 1.1 Clavibacter*michiganensis* ssp. *insidiosus* (McCulloch 1925) Davis *et al.* [CORBIN] | [tab]*Medicago sativa* L. | 0 % | 0 % | 0 % |
+| 1.2 *Ditylenchus dipsaci* (Kuehn) Filipjev [DITYDI] | [tab]*Medicago sativa* L. | 0 % | 0 % | 0 % |
+
+## 2. Getreidesaatgut
+
+In dieser Ziffer bezeichnet der Ausdruck «praktisch frei», dass das Ausmass des Auftretens von Schadorganismen auf dem Getreidesaatgut so gering ist, dass die Qualität und der Nutzen des Getreidesaatguts annehmbar sind.
+
+### 2.1 Befall mit Nematoden
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |  |  |
+|---|---|---|---|---|
+|  |  | Vorstufensaatgut | Basissaatgut | Zertifiziertes Saatgut |
+| 2.1.1 *Aphelenchoides besseyi*Christie [APLOBE] | [tab]*Oryza sativa*L. | 0 % | 0 % | 0 % |
+
+### 2.2 Befall mit Pilzen und Oomyceten
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |  |  |
+|---|---|---|---|---|
+|  |  | Vorstufensaatgut | Basissaatgut | Zertifiziertes Saatgut |
+| 2.2.1 *Gibberella fujikuroi* Sawada [GIBBFU] | [tab]*Oryza sativa* L. | praktisch frei | praktisch frei | praktisch frei |
+
+## 3. Zum Anpflanzen bestimmte Pflanzen, ausser Samen, für die vegetative Vermehrung <br>von zur Traubenproduktion bestimmten Reben
+
+### 3.1 Befall mit Bakterien
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden darf |  |
+|---|---|---|---|
+|  |  | Vorstufen-Vermehrungsmaterial, Basis-Vermehrungsmaterial und zertifiziertes Vermehrungsmaterial | Standardmaterial |
+| 3.1.1 *Xylophilus ampelinus*Willems *et al.* <br>[XANTAM] | [tab]*Vitis*L. | 0 % | 0 % |
+
+### 3.2 Befall mit Insekten und Milben
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden darf |  |
+|---|---|---|---|
+|  |  | Vorstufen-Vermehrungsmaterial, Basis-Vermehrungsmaterial und zertifiziertes Vermehrungsmaterial | Standardmaterial |
+| 3.2.1 *Viteus vitifoliae*Fitch [VITEVI] | [tab]Nicht-veredelte *Vitis vinifera* L. | 0 % | 0 % |
+| 3.2.2 *Viteus vitifoliae*Fitch [VITEVI] | [tab]*Vitis* L., ausser nicht-veredelte *Vitis vinifera* L. | – | – |
+
+### 3.3 Befall mit Viren, Viroiden, virusähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem die Pflanze eingeführt und in Verkehr gebracht werden darf |  |
+|---|---|---|---|
+|  |  | Vorstufen-Vermehrungsmaterial, Basis-Vermehrungsmaterial und zertifiziertes Vermehrungsmaterial | Standardmaterial |
+| 3.3.1 *Arabis* mosaic virus [ARMV00] | [tab]*Vitis* L. | 0 % | 0 % |
+| 3.3.2 *Candidatus* Phytoplasma solani Quaglino *et al.* [PHYPSO] | [tab]*Vitis* L. | 0 % | 0 % |
+| 3.3.3 Grapevine fanleaf virus [GFLV00] | [tab]*Vitis* L. | 0 % | 0 % |
+| 3.3.4 Grapevine fleck virus [GFKV00] | [tab]Unterlagen von *Vitis* spp. und ihren Hybriden, ausser *Vitis vinifera* L. | 0 % für Vorstufenvermehrungsmaterial. Gilt nicht <br>für Basis­ vermehrungsmaterial und zertifiziertes Material. | – |
+| 3.3.5 Grapevine leafroll associated virus 1 [GLRAV1] | [tab]*Vitis* L. | 0 % | 0 % |
+| 3.3.6 Grapevine leafroll associated virus 3 [GLRAV3] | [tab]*Vitis* L. | 0 % | 0 % |
+
+## 4. Zum Anpflanzen bestimmtes Vermehrungsmaterial von Zierpflanzen und andere zum Anpflanzen bestimmte Pflanzen zu Zierzwecken
+
+### 4.1 Befall mit Bakterien
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 4.1.1 *Erwinia amylovora* (Burrill) Winslow *et al.* [ERWIAM] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Amelanchier* Medik., *Chaenomeles* Lindl., *Cotoneaster* Medik., *Crataegus* Tourn. ex L., *Cydonia* Mill., *Eriobtrya* Lindl., *Malus* Mill., *Mespilus* Bosc ex Spach, *Photinia davidiana* Decne., *Pyracantha* M. Roem., *Pyrus* L., *Sorbus* L. | 0 % |
+| 4.1.2 *Pseudomonas syringae* <br>pv. *persicae* (Prunier, Lui­ setti &. Gardan) Young, Dye & Wilkie [PSDMPE] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus persica* (L.) Batsch, *Prunus salicina* Lindl. | 0 % |
+| 4.1.3 *Spiroplasma citri* Saglio <br>*et al.* [SPIRCI] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. und ihre Hybriden | 0 % |
+| 4.1.4 *Xanthomonas arboricola* pv. *pruni* (Smith) Vau­ terin *et al.* [XANTPR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus* L. | 0 % |
+| 4.1.5 *Xanthomonas euvesicatoria Jones et al.* [XANTEU] | *Capsicum annuum* L. | 0 % |
+| 4.1.6 *Xanthomonas gardneri* <br>(ex Šutič) Jones *et al.* [XANTGA] | *Capsicum annuum*L. | 0 % |
+| 4.1.7 *Xanthomonas perforans* Jones *et al.* [XANTPF] | *Capsicum annuum* L. | 0 % |
+| 4.1.8 *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* [XANTVE] | *Capsicum annuum* L. | 0 % |
+
+### 4.2 Befall mit Pilzen und Oomyceten
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 4.2.1 *Cryphonectria parasitica* (Murrill) Barr [ENDOPA] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen Castanea L. | 0 % |
+| 4.2.2 *Dothistroma pini Hulbary* [DOTSPI] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Pinus*L. | 0 % |
+| 4.2.3 *Dothistroma septosporum*(Dorogin) Morelet [SCIRPI] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen Pinus L. | 0 % |
+| 4.2.4 *Lecanosticta acicola*(von Thümen) Sydow [SCIRAC] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Pinus*L. | 0 % |
+| 4.2.5 *Plasmopara halstedii*(Farlow) Berlese & de Toni [PLASHA] | Samen *Helianthus annuus*L. | 0 % |
+| 4.2.6 *Plenodomus tracheiphilus*(Petri) Gruyter, Aveskamp & Verkley [DEUTTR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. und ihre Hybriden | 0 % |
+| 4.2.7 *Puccinia horiana <br>*P. Hennings [PUCCHN] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Chrysanthemum*L. | 0 % |
+
+### 4.3 Befall mit Insekten und Milben
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 4.3.1 *Aculops fuchsiae*Keifer [ACUPFU] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen Fuchsia L. | 0 % |
+| 4.3.2 *Opogona sacchari*Bo [OPOGSC] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Beaucarnea*Lem., *Bougainvillea*Comm. ex Juss., *Crassula*L., <br>*Crinum*L., *Dracaena*Vand. ex L., *Ficus*L., *Musa*L., *Pachira*Aubl., *Palmae, Sansevieria*Thunb., *Yucca*L. | 0 % |
+| 4.3.3 *Rhynchophorus*ferrugineus (Olivier) [RHYCFE] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Palmae*, folgende Gattungen und Arten: *Areca catechu*L., *Arenga pinnata*(Wurmb) Merr., *Bismarckia*Hildebr. & H. Wendl., *Borassus flabellifer*L., *Brahea armata*S. Watson, *Brahea edulis*H.Wendl., *Butia capitata*(Mart.) Becc., *Calamus merrillii*Becc., *Caryota maxima*Blume, *Caryota cumingii*Lodd. ex Mart., *Chamaerops humilis*L., *Cocos nucifera*L., *Corypha utan*Lam., *Copernicia*Mart., *Elaeis guineensis*Jacq., *Howea forsteriana*Becc., *Jubaea chilensis*(Molina) Baill., *Livistona australis*C. Martius, *Livistona decora*(W. Bull) Dowe, *Livistona rotundifolia*(Lam.) Mart., *Metroxylon sagu*Rottb., *Phoenix canariensis*Chabaud, *Phoenix dactylifera*L., *Phoenix reclinata*Jacq., *Phoenix roebelenii*O’Brien, *Phoenix sylvestris*(L.) Roxb., *Phoenix theophrasti*Greuter, *Pritchardia*Seem. & H. Wendl., *Ravenea rivularis*Jum. & H. Perrier, *Roystonea regia*(Kunth) O.F. Cook, *Sabal palmetto*(Walter) Lodd. ex Schult. & Schult.f., *Syagrus romanzoffiana*(Cham.) Glassman, *Trachycarpus fortunei*(Hook.) H. Wendl., *Washingtonia*H. Wendl. | 0 % |
+
+### 4.4 Befall mit Nematoden
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 4.4.1 *Ditylenchus dipsaci*(Kuehn) Filipjev <br>[DITYDI] | *Allium* L. | 0 % |
+| 4.4.2 *Ditylenchus dipsaci*(Kuehn) Filipjev <br>[DITYDI] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Camassia*Lindl., *Chionodoxa*Boiss., *Crocus flavus*Weston, *Galanthus*L., *Hyacinthus*Tourn. ex L, *Hymenocallis*Salisb., *Muscari*Mill., *Narcissus*L., *Ornithogalum*L., *Puschkinia*Adams, *Scilla*L., *Sternbergia*Waldst. & Kit., *Tulipa*L. | 0 % |
+
+### 4.5 Befall mit Viren, Viroiden, virusähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 4.5.1 *Candidatus*Phytoplasma mali Seemüller & Schneider [PHYPMA] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Malus* Mill. | 0 % |
+| 4.5.2 *Candidatus*Phytoplasma prunorum Seemüller & Schneider [PHYPPR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus* L. | 0 % |
+| 4.5.3 *Candidatus*Phytoplasma pyri Seemüller & Schneider [PHYPPY] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Pyrus* L. | 0 % |
+| 4.5.4 *Candidatus*Phytoplasma solani Quaglino *et al*. [PHYPSO] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Lavandula*L. | 0 % |
+| 4.5.5 *Chrysanthemum* stunt viroid [CSVD00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Argyranthemum*Webb ex Sch.Bip., *Chrysanthemum*L. | 0 % |
+| 4.5.6 *Citrus exocortis*viroid [CEVD00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L. | 0 % |
+| 4.5.7 *Citrus tristeza*virus [CTV000] (EU-Isolate) | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. und ihre Hybriden | 0 % |
+| 4.5.8 *Impatiens*necrotic spot tospovirus [INSV00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Begonia x hiemalis*Fotsch, *Impatiens*L. Neu-Guinea-Hybriden | 0 % |
+| 4.5.9 Potato spindle tuber viroid [PSTVD0] | *Capsicum annuum*L. | 0 % |
+| 4.5.10 Plum pox virus (Sharka) [PPV000] | Pflanzen der folgenden Arten von *Prunus*L., zum Anpflanzen bestimmt, ausser Samen: *Prunus armeniaca*L., *Prunus blireiana*Andre, *Prunus brigantina*Vill., *Prunus cerasifera*Ehrh., *Prunus cistena*Hansen, *Prunus curdica*Fenzl & Fritsch., *Prunus domestica*ssp. *domestica*L., *Prunus domestica*ssp. *insititia*(L.) C.K. Schneid, *Prunus domestica*ssp. *italica*(Borkh.) Hegi., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus glandulosa*Thunb., *Prunus holosericea*Batal., *Prunus hortulana*Bailey, *Prunus japonica*Thunb., *Prunus mandshurica*(Maxim.) Koehne, *Prunus maritima*Marsh., *Prunus mume*Sieb. & Zucc., *Prunus nigra*Ait., *Prunus per­ sica*(L.) Batsch, *Prunus salicina*L., *Prunus sibirica*L., *Prunus simonii*Carr., *Prunus spi­ nosa*L., *Prunus tomentosa*Thunb., *Prunus triloba*Lindl., andere für Plum pox virus anfällige Arten von *Prunus*L. | 0 % |
+| 4.5.11 Tomato spotted wilt tospovirus [TSWV00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Begonia x hiemalis* Fotsch, *Capsicum annuum* L., *Chrysanthemum*L., Gerbera L., Impatiens L. Neu-Guinea-Hybriden, Pelargonium L. | 0 % |
+
+## 5. Zum Anpflanzen bestimmtes forstliches Vermehrungsmaterial, ausser Samen, für die Verwendung im Wald
+
+### 5.1 Befall mit Pilzen und Oomyceten
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+| 5.1.1 *Cryphonectria parasitica*(Murrill) Barr [ENDOPA] | *Castanea sativa* Mill. | 0 % |
+| 5.1.2 *Dothistroma pini* Hulbary [DOTSPI] | *Pinus* L. | 0 % |
+| 5.1.3 *Dothistroma septosporum* (Dorogin) Morelet [SCIRPI] | *Pinus* L. | 0 % |
+| 5.1.4 *Lecanosticta acicola* <br>(von Thümen) Sydow [SCIRAC] | *Pinus* L. | 0 % |
+
+## 6. Gemüsesaatgut
+
+### 6.1 Befall mit Bakterien
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 6.1.1 *Clavibacter michiganensis* ssp. *michiganensis* (Smith) Davis *et al.* [CORBMI] | *Solanum lycopersicum*L. | 0 % |
+| 6.1.2 *Xanthomonas axonopodis pv.* phaseoli (Smith) Vauterin *et al.* [XANTPH] | *Phaseolus vulgaris*L. | 0 % |
+| 6.1.3 *Xanthomonas fuscans* subsp. *fuscans* Schaad <br>*et al.* [XANTFF] | *Phaseolus vulgaris*L. | 0 % |
+| 6.1.4 *Xanthomonas euvesicatoria* Jones *et al.* [XANTEU] | *Capsicum annuum*L., *Solanum lycopersicum*L. | 0 % |
+| 6.1.5 *Xanthomonas gardneri* <br>(ex Šutič 1957) Jones *et al.* [XANTGA] | *Capsicum annuum*L., *Solanum lycopersicum*L. | 0 % |
+| 6.1.6 *Xanthomonas perforans* Jones *et al.* [XANTPF] | *Capsicum annuum*L., *Solanum lycopersicum*L. | 0 % |
+| 6.1.7 *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* [XANTVE] | *Cap**sicum annuum*L., *Solanum lycopersicum*L. | 0 % |
+
+### 6.2 Befall mit Insekten und Milben
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 6.2.1 *Acanthoscelides obtectus* (Say) [ACANOB] | *Phaseolus coccineus* L., *Phaseolus vulgaris* L. | 0 % |
+| 6.2.2 *Bruchus pisorum* (Linnaeus) [BRCHPI] | *Pisum sativum* L. | 0 % |
+| 6.2.3 *Bruchus rufimanus* Boheman [BRCHRU] | *Vicia faba* L. | 0 % |
+
+### 6.3 Befall mit Nematoden
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 6.3.1 *Ditylenchus dipsaci*(Kuehn) Filipjev [DITYDI] | *Allium cepa* L., *Allium porrum* L. | 0 % |
+
+### 6.4 Befall mit Viren, Viroiden, virusähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 6.4.1 Pepino mosaic virus [PEPMV0] | *Solanum lycopersicum* L. | 0 % |
+| 6.4.2 Potato spindle tuber viroid [PSTVD0] | *Capsicum annuum* L., *Solanum lycopersicum* L. | 0 % |
+
+## 7. Pflanzkartoffeln
+
+In dieser Ziffer bezeichnet der Ausdruck «praktisch frei», dass das Ausmass des Auftretens von Schadorganismen auf den Pflanzkartoffeln so gering ist, dass die Qualität und der Nutzen der Pflanzkartoffeln annehmbar sind.
+
+| Schadorganismen oder Symptome | Pflanzenart | Schwellenwert für den Befall der Kulturen, unterhalb dem die Pflanzkartoffeln eingeführt und in Verkehr gebracht werden dürfen |  |  |
+|---|---|---|---|---|
+|  |  | Vorstufenmaterial | Basismaterial | Zertifiziertes Material |
+| 7.1 Anzeichen von Virosen | *Solanum tuberosum* L. | 0,5 % | 4,0 % | 10,0 % |
+| 7.2 Schwarzbeinigkeit <br>(*Dickeya*Samson *et al*. *spp*. [1DICKG]; *Pectobacterium*Waldee emend. Hauben *et al*. spp. [1PECBG]) | *Solanum tuberosum* L. | praktisch frei | praktisch frei | praktisch frei |
+| 7.3 *Candidatus*Liberibacter solanacearum Liefting *et al*. [LIBEPS] | *Solanum tuberosum* L. | 0 % | 0 % | 0 % |
+| 7.4 *Candidatus*Phytoplasma solani Quaglino *et al*. [PHYPSO] | *Solanum tuberosum* L. | 0 % | 0 % | 0 % |
+| 7.5 *Ditylenchus destructor*Thorne [DITYDE] | *Solanum tuberosum* L. | 0 % | 0 % | 0 % |
+| 7.7 Wurzeltöterkrankheit, verursacht durch *Thanatephorus cucumeris*(A.B. Frank) Donk [RHIZSO] | *Solanum tuberosum* L. | 1,0 % Knollen auf mehr als <br>10 % ihrer Oberfläche befallen | 5,0 % Knollen auf mehr als <br>10 % ihrer Oberfläche befallen | 5,0 % Knollen auf mehr als <br>10 % ihrer Oberfläche befallen |
+| 7.8 Pulverschorf, verursacht durch *Spongospora subterranea*(Wallr.) Lagerh. [SPONSU] | *Solanum tuberosum* L. | 1,0 % Knollen auf mehr als <br>10 % ihrer Oberfläche befallen | 3,0 % Knollen auf mehr als<br>10 % ihrer Oberfläche befallen | 3,0 % Knollen auf mehr als <br>10 % ihrer Oberfläche befallen |
+| 7.9 Mosaiksymptome, verursacht durch Viren<br>und Symptome, verursacht durch Blattrollvirus der Kartoffel [PLRV00] | *Solanum tuberosum* L. | 0,1 % | 0,8 % | 6,0 % |
+| 7.10 Potato spindle tuber viroid [PSTVD0] | *Solanum tuberosum* L. | 0 % | 0 % | 0 % |
+
+## 8. Saatgut von Öl- und Faserpflanzen zur Verwendung in der landwirtschaftlichen Produktion
+
+### 8.1 Befall mit Pilzen und Oomyceten
+
+| Schadorganismen oder Symptome | Pflanzenarten | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |  |  |
+|---|---|---|---|---|
+|  |  | Vorstufensaatgut | Basissaatgut | Zertifiziertes Saatgut |
+| 8.1.1 *Alternaria linicola*Groves & Skolko [ALTELI] | *Linum usitatissimum*L. | 5 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. | 5 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. | 5 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. |
+| 8.1.2 *Boeremia exigua var. linicola*(Naumov & Vassiljevsky) Aveskamp, Gruyter & Verkley [PHOMEL] | *Linum usitatissimum* L. — Faserlein (Flachs) | 1 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. | 1 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. | 1 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. |
+| 8.1.3 *Boeremia exigua var. linicola*(Naumov & Vassiljevsky) Aveskamp, Gruyter & Verkley [PHOMEL] | *Linum usitatissimum* L. — Öllein | 5 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. | 5 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. | 5 % 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. |
+| 8.1.4 *Botrytis cinerea*de Bary [BOTRCI] | *Helianthus annuus*L., *Linum usitatissimum*L. | 5 % | 5 % | 5 % |
+| 8.1.5 *Colletotrichum lini* Westerdijk [COLLLI] | *Linum usitatissimum*L. | 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. | 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. | 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotrichium lini*und *Fusarium*spp. |
+| 8.1.6 *Diaporthe caulivora*(Athow & Caldwell) J.M. Santos, Vrandecic & A.J.L. Phillips [DIAPPC]*Diaporthe phaseolorum* var. sojae Lehman [DIAPPS] | *Glycine max*(L.) Merr | 15 % für Infektion mit dem Phomopsis-Komplex | 15 % für Infektion mit dem Phomopsis-Komplex | 15 % für Infektion mit dem Phomopsis-Komplex |
+| 8.1.7 *Fusarium*(anamorphe Gattung) Link [1FUSAG], ausser *Fusarium oxysporum*f. sp. *albedinis*(Kill. & Maire) W.L. Gordon [FUSAAL] und *Fusarium circinatum*Nirenberg & O’Donnell [GIBBCI] | *Linum usitatissimum*L. | 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotri­ chium lini*und *Fusarium*(anamorphe Gattung) Link, ausser *Fusarium oxysporum*f. sp. *albedi­ nis*(Kill. & Maire) W.L. Gordon und *Fusarium circinatum*Nirenberg & O’Donnell | 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotri­ chium lini*und *Fusarium*(anamorphe Gattung) Link, ausser *Fusarium oxysporum*f. sp. *albedi­ nis*(Kill. & Maire) W.L. Gordon und *Fusarium circinatum*Nirenberg & O’Donnell | 5 % befallen von *Alternaria linicola*, *Boeremia exigua var. linicola*, *Colletotri­ chium lini*und *Fusarium*(anamorphe Gattung) Link, ausser *Fusarium oxysporum*f. sp. *albedinis*(Kill. & Maire) W.L. Gordon und *Fusarium circinatum*Nirenberg & O’Donnell |
+| 8.1.8 *Plasmopara halstedii*(Farlow) Berlese & de Toni [PLASHA] | *Helianthus annuus*L. | 0 % | 0 % | 0 % |
+| 8.1.9 *Sclerotinia sclerotiorum*(Libert) de Bary <br>[SCLESC] | *Brassica rapa*L. var. silvestris (Lam.) Briggs | Nicht mehr als 5 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsentativen Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF vom 7. Dezember 1998[^16] angegebenen Gewicht gefunden. | Nicht mehr als 5 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsentativen Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF angegebenen Gewicht gefunden. | Nicht mehr als 5 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsentativen Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF angegebenen Gewicht gefunden. |
+| 8.1.10 *Sclerotinia sclerotiorum*(Libert) de Bary <br>[SCLESC] | *Brassica napus*L. *(partim), Helianthus annuus*L. | Nicht mehr als 10 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsentativen Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF angegebenen Gewicht gefunden. | Nicht mehr als 10 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsenta­tiven Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF angegebenen Gewicht gefunden. | Nicht mehr als 10 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsentativen Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF angegebenen Gewicht gefunden. |
+| 8.1.11 *Sclerotinia sclerotiorum*(Libert) de Bary <br>[SCLESC] | *Sinapis alba* L. | Nicht mehr als 5 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsentativen Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF angegebenen Gewicht gefunden. | Nicht mehr als 5 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsentativen Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF angegebenen Gewicht gefunden. | Nicht mehr als 5 Sklerotien oder Bruchstücke von Sklerotien werden bei einer Laboruntersuchung einer aus jeder Saatgutpartie gezogenen repräsentativen Probe mit dem in Kapitel D Punkt 1 des Anhangs 4 der Saat- und Pflanzgut-Verordnung des WBF angegebenen Gewicht gefunden. |
+
+## 9. Zum Anpflanzen bestimmtes Vermehrungsmaterial und Pflanzgut von Gemüse, ausser Samen
+
+### 9.1 Befall mit Bakterien
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 9.1.1 *Clavibacter michiganensis* ssp. *michiganensis* (Smith) Davis *et al.* [CORBMI] | *Solanum lycopersicum*L. | 0 % |
+| 9.1.2 *Xanthomonas euvesicatoria* Jones et al. [XANTEU] | *Capsicum annuum*L., <br>*Solanum lycopersicum*L. | 0 % |
+| 9.1.3 *Xanthomonas gardneri* <br>(ex Šutič 1957) Jones *et al* [XANTGA] | *Capsicum annuum*L., <br>*Solanum lycopersicum*L. | 0 % |
+| 9.1.4 *Xanthomonas perforans* Jones *et al.* [XANTPF] | *Capsicum annuum*L., <br>*Solanum lycopers**icum*L. | 0 % |
+| 9.1.5 *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* [XANTVE] | *Capsicum annuum*L., <br>*Solanum lycopersicum*L. | 0 % |
+
+### 9.2 Befall mit Pilzen und Oomyceten
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 9.2.1 *Fusarium*Link (anamorphe Gattung) [1FUSAG], ausser *Fusarium oxysporum*f. sp. *albedinis <br>*(Kill. & Maire) W.L. Gordon [FUSAAL] und *Fusarium circinatum*Nirenberg & O’Donnell [GIBBCI] | *Asparagus officinalis*L. | 0 % |
+| 9.2.2 *Helicobasidium brebissonii*(Desm.) Donk [HLCBBR] | *Asparagus officinalis*L. | 0 % |
+| 9.2.3 *Stromatinia cepivora*Berk. [SCLOCE] | *Allium cepa*L., *Allium fistulosum*L., *Allium porrum*L., *Allium sativum*L. | 0 % |
+| 9.2.4 *Verticillium dahliae*Kleb. [VERTDA] | *Cynara cardunculus* L. | 0 % |
+
+### 9.3 Befall mit Insekten, Milben und Nematoden
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 9.3.1 *Ditylenchus dipsaci* (Kuehn) Filipjev [DITYDI] | *Allium cepa* L., *Allium sativum* L. | 0 % |
+
+### 9.4 Befall mit Viren, Viroiden, virusähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 9.4.1 Leek yellow stripe virus [LYSV00] | *Allium sativum*L. | 1 % |
+| 9.4.2 Onion yellow dwarf virus [OYDV00] | *Allium cepa*L., *Allium sativum*L. | 1 % |
+| 9.4.3 Potato spindle tuber viroid [PSTVD0] | *Capsicum annuum*L., <br>*Solanum lycopersicum*L. | 0 % |
+| 9.4.4 Tomato spotted wilt tospovirus [TSWV00] | *Capsicum annuum*L., *Lactuca sativa*L., *Solanum lycopersicum*L., <br>*Solanum melongena*L. | 0 % |
+| 9.4.5 Tomato yellow leaf curl virus [TYLCV0] | *Solanum lycopersicum* L. | 0 % |
+
+## 10. Zum Anpflanzen bestimmtes Vermehrungsmaterial und Pflanzgut von Obstarten zur Fruchterzeugung
+
+### 10.1 Befall mit Bakterien
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| [tab]10.1.1 *Agrobacterium tumefaciens*(Smith & Townsend) <br>Conn [AGRBTU] | *Cydonia obloga*Mill., *Juglans regia*L., *Malus*Mill., *Prunus armeniaca*L., *Prunus avium*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Pyrus*L., *Vaccinium*L. | 0 % |
+| 10.1.2 *Agrobacterium*spp. Conn [1AGRBG] | *Rubus*L. | 0 % |
+| 10.1.3 *Candidatus*Phlomobacter fragariae Zreik, Bové & Garnier [PHMBFR] | *Fragaria*L. | 0 % |
+| 10.1.4 *Erwinia amylovora <br>*(Burrill) Winslow *et al*. [ERWIAM] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Cydonia*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.1.5 *Pseudomonas avellanae*Janse *et al*. [PSDMAL] | *Corylus avellana*L. | 0 % |
+| 10.1.6 *Pseudomonas savastanoi*pv. *savastanoi*(Smith) Gardan *et al*. [PSDMSA] | *Olea europaea*L. | 0 % |
+| 10.1.7 *Pseudomonas syringae*pv. *morsprunorum*(Wormald) Young, Dye & Wilkie [PSDMMP] | *Prunus armeniaca*L., *Prunus avium*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley | 0 % |
+| 10.1.8 *Pseudomonas syringae <br>*pv. *persicae*(Prunier, Luisetti &. Gardan) Young, Dye & Wilkie [PSDMPE] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley | 0 % |
+| 10.1.9 *Pseudomonas syringae <br>*pv. *syringae*van Hall [PSDMSY] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L., *Prunus armeniaca*L. | 0 % |
+| 10.1.10 *Pseudomonas viridiflava*(Burkholder) Dowson [PSDMVF] | *Prunus armeniaca*L. | 0 % |
+| 10.1.11 *Rhodococcus fascians*Tilford [CORBFA] | *Rubus*L. | 0 % |
+| 10.1.12 *Spiroplasma citri*Saglio <br>*et al*. [SPIRCI] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. und ihre Hybriden | 0 % |
+| 10.1.13 *Xanthomonas arboricola*pv. *corylina*(Miller, Bollen, Simmons, Gross & Barss) Vauterin, Hoste, Kersters & Swings [XANTCY] | *Corylus avellana*L. | 0 % |
+| 10.1.14 *Xanthomonas arboricola*pv. *juglandi*(Pierce) Vauterin *et al*. [XANTJU] | *Juglans regia*L. | 0 % |
+| 10.1.15 *Xanthomonas arboricola*pv. *pruni*(Smith) Vauterin *et al.*[XANTPR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus armeniaca*L., *Prunus avium*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley | 0 % |
+| 10.1.16 *Xanthomonas campestris*pv. *fici*(Cavara) Dye [XANTFI] | *Ficus carica*L. | 0 % |
+| 10.1.17 *Xanthomonas fragariae*Kennedy & King [XANTFR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Fragaria* L. | 0 % |
+
+### 10.2 Befall mit Pilzen und Oomyceten
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 10.2.1 *Armillariella mellea*(Vahl) Kummer [ARMIME] | *Corylus avellana*L., *Cydonia oblonga*Mill., *Ficus carica*L., *Juglans regia*L., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.2.2 *Chondrostereum purpureum*Pouzar [STERPU] | *Cydonia oblonga*Mill., *Juglans regia*L., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.2.3 *Colletotrichum acutatum*Simmonds [COLLAC] | *Fragaria*L. | 0 % |
+| 10.2.4 *Cryphonectria parasitica*(Murrill) Barr [ENDOPA] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Castanea sativa*Mill. | 0 % |
+| 10.2.5 *Diaporthe strumella*(Fries) Fuckel [DIAPST] | *Ribes*L. | 0 % |
+| 10.2.6 *Diaporthe vaccinii*Shear [DIAPVA] | *Vaccinium*L. | 0 % |
+| 10.2.7 *Exobasidium vaccinii*(Fuckel) Woronin [EXOBVA] | *Vaccinium*L. | 0 % |
+| 10.2.8 *Glomerella cingulata*(Stoneman) Spaulding & von Schrenk [GLOMCI] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.2.9 *Godronia cassandrae*(anamorphe *Topospora myrtilli*) Peck [GODRCA] | *Vaccinium*L. | 0 % |
+| 10.2.10 *Microsphaera grossulariae*(Wallroth) Léveillé [MCRSGR] | *Ribes*L. | 0 % |
+| 10.2.11 *Mycosphaerella puncti**formis*Verkley & U. Braun [RAMUEN] | *Castanea sativa*Mill. | 0 % |
+| 10.2.12 *Neofabraea alba*Desmazières [PEZIAL] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.2.13 *Neofabraea malicorticis*Jackson [PEZIMA] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.2.14 *Neonectria ditissima*(Tulasne & C. Tulasne) Samuels & Rossman [NECTGA] | *Cydonia oblonga*Mill., *Juglans regia*L., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.2.15 *Peronospora rubi*Rabenhorst [PERORU] | *Rubus*L. | 0 % |
+| 10.2.16 *Phytophthora cactorum* (Lebert & Cohn) J.Schröter [PHYTCC] | *Cydonia oblonga* Mill., *Fragaria* L., *Juglans regia* L., *Malus* Mill., *Prunus armeniaca* L., *Prunus avium* L., *Prunus cerasus* L., *Prunus domestica*L., *Prunus dulcis* (Mill.) D. A. Webb, *Prunus persica* (L.) Batsch, *Prunus salicina* Lindley, *Pyrus* L. | 0 % |
+| 10.2.17 *Phytophthora cambivora*(Petri) Buisman [PHYTCM] | *Castanea sativa*Mill., *Pistacia vera*L. | 0 % |
+| 10.2.18 *Phytophthora cinnamomi*Rands [PHYTCN] | *Castanea sativa*Mill. | 0 % |
+| 10.2.19 *Phytophthora citrophthora*(R.E.Smith & E.H.Smith) Leonian [PHYTCO] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.2.20 *Phytophthora cryptogea*Pethybridge & Lafferty [PHYTCR] | *Pistacia vera*L. | 0 % |
+| 10.2.21 *Phytophthora fragariae*C.J. Hickman [PHYTFR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Fragaria*L. | 0 % |
+| 10.2.22 *Phytophthora nicotianae*var. *parasitica*(Dastur) Waterhouse [PHYTNP] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.2.23 *Phytophthora*spp. de Bary [1PHYTG] | *Rubus*L. | 0 % |
+| 10.2.24 *Plenodomus tracheiphilus*(Petri) Gruyter, Aves­ kamp & Verkley [DEUTTR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. und ihre Hybriden | 0 % |
+| 10.2.25 *Podosphaera aphanis*(Wallroth) Braun & Ta­ kamatsu [PODOAP] | *Fragaria*L. | 0 % |
+| 10.2.26 *Podosphaera mors-uvae*(Schweinitz) Braun & Takamatsu [SPHRMU] | *Ribes*L. | 0 % |
+| 10.2.27 *Rhizoctonia fragariae*Hussain & W.E.McKeen [RHIZFR] | *Fragaria*L. | 0 % |
+| 10.2.28 *Rosellinia necatrix*Prillieux [ROSLNE] | *Pistacia vera*L. | 0 % |
+| 10.2.29 *Sclerophora pallida*Yao & Spooner [SKLPPA] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.2.30 *Verticillium albo-atrum*Reinke & Berthold [VERTAA] | *Corylus avellana*L., *Cydonia oblonga*Mill., *Fragaria*L., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.2.31 *Verticillium dahliae*Kleb [VERTDA] | *Corylus avellana*L., *Cydonia oblonga*Mill., *Fragaria*L. *Malus*Mill., *Olea europaea*L., *Pistacia vera*L., *Prunus armeniaca*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Pyrus*L. | 0 % |
+
+### 10.3 Befall mit Insekten und Milben
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 10.3.1 *Aleurothrixus floccosus*Maskell [ALTHFL] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.3.2 *Cecidophyopsis ribis*Westwood [ERPHRI] | *Ribes*L. | 0 % |
+| 10.3.3 *Ceroplastes rusci*Linnaeus [CERPRU] | *Ficus carica*L. | 0 % |
+| 10.3.4 *Chaetosiphon fragaefolii*Cockerell [CHTSFR] | *Fragaria*L. | 0 % |
+| 10.3.5 *Dasineura tetensi*Rübsaamen [DASYTE] | *Ribes*L. | 0 % |
+| 10.3.6 *Epidiaspis leperii*Signoret [EPIDBE] | *Juglans regia*L. | 0 % |
+| 10.3.7 *Eriosoma lanigerum*Hausmann [ERISLA] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.3.8 *Parabemisia myricae*Kuwana [PRABMY] | *Citrus*L., *Fortunella*Swingle und *Poncirus*Raf. | 0 % |
+| 10.3.9 *Phytoptus avellanae*Nalepa [ERPHAV] | *Corylus avellana*L. | 0 % |
+| 10.3.10 *Phytonemus pallidus*Banks [TARSPA] | *Fragaria*L. | 0 % |
+| 10.3.11 *Pseudaulacaspis pentagona*Targioni-Tozzetti [PSEAPE] | *Juglans regia*L., *Prunus armeniaca*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Ribes*L. | 0 % |
+| 10.3.12 *Psylla*spp. Geoffroy [1PSYLG] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.3.13 *Quadraspidiotus perniciosus*Comstock [QUADPE] | *Juglans regia*L., *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley,*Ribes*L. | 0 % |
+| 10.3.14 *Resseliella theobaldi*Barnes [THOMTE] | *Rubus*L. | 0 % |
+| 10.3.15 *Tetranychus urticae*Koch [TETRUR] | *Ribes* L. | 0 % |
+
+### 10.4 Befall mit Nematoden
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 10.4.1 *Aphelenchoides besseyi*Christie [APLOBE] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Fragaria*L. | 0 % |
+| 10.4.2 *Aphelenchoides blastophthorus*Franklin [APLOBL] | *Fragaria*L. | 0 % |
+| 10.4.3 *Aphelenchoides fragariae*(Ritzema Bos) Christie [APLOFR] | *Fragaria*L. | 0 % |
+| 10.4.4 *Aphelenchoides ritzemabosi*(Schwartz) Steiner & Buhrer [APLORI] | *Fragaria*L., *Ribes*L. | 0 % |
+| 10.4.5 *Ditylenchus dipsaci*(Kuehn) Filipjev [DITYDI] | *Fragaria*L., *Ribes*L. | 0 % |
+| 10.4.6 *Heterodera fici*Kirjanova [HETDFI] | *Ficus carica*L. | 0 % |
+| 10.4.7 *Longidorus attenuatus*Hooper [LONGAT] | *Fragaria*L., *Prunus avium*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Rubus*L. | 0 % |
+| 10.4.8 *Longidorus elongatus*(de Man) Thorne & Swanger [LONGEL] | *Fragaria*L. *Prunus avium*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Ribes*L., *Rubus*L. | 0 % |
+| 10.4.9 *Longidorus macrosoma*Hooper [LONGMA] | *Fragaria*L. *Prunus avium*L., *Prunus cerasus*L., *Ribes*L., *Rubus*L. | 0 % |
+| 10.4.10 *Meloidogyne arenaria*Chitwood [MELGAR] | *Ficus carica*L. *Olea europaea*L., *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley | 0 % |
+| 10.4.11 *Meloidogyne hapla*Chitwood [MELGHA] | *Cydonia oblonga*Mill., *Fragaria*L., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.4.12 *Meloidogyne incognita*(Kofold & White) Chitwood [MELGIN] | *Ficus carica*L. *Olea europaea*L., *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley | 0 % |
+| 10.4.13 *Meloidogyne javanica*Chitwood [MELGJA] | *Cydonia oblonga*Mill., *Ficus carica*L., *Malus*Mill. *Olea europaea*L., *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Pyrus*L. | 0 % |
+| 10.4.14 *Pratylenchus penetrans*(Cobb) Filipjev & Schuurmans-Stekhoven [PRATPE] | *Cydonia oblonga*Mill., *Ficus carica*L.*Malus*Mill., *Pistacia vera*L., *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Pyrus*L. | 0 % |
+| 10.4.15 *Pratylenchus vulnus*Allen & Jensen [PRATVU] | *Citrus*L., *Cydonia oblonga*Mill., *Ficus carica*L., *Fortunella*Swingle, *Fragaria*L., *Malus*Mill., *Olea europaea*L., *Pistacia vera*L., *Poncirus*Raf., *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Pyrus*L | 0 % |
+| 10.4.16 *Tylenchulus semipenetrans*Cobb [TYLESE] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.4.17 *Xiphinema diversicaudatum*(Mikoletzky) Thorne [XIPHDI] | *Fragaria*L., *Juglans regia*L., *Olea europaea*L., *Prunus avium*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Ribes*L., *Rubus*L. | 0 % |
+| 10.4.18 *Xiphinema index*Thorne & Allen [XIPHIN] | *Pistacia vera* L. | 0 % |
+
+### 10.5 Befall mit Viren, Viroiden, virenähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Vermehrungsmaterial eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 10.5.1 Apple chlorotic leaf spot virus [ACLSV0] | *Cydonia oblonga*Mill., *Malus*Mill., *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Pyrus*L. | 0 % |
+| 10.5.2 Apple dimple fruit viroid [ADFVD0] | *Malus*Mill. | 0 % |
+| 10.5.3 Apple flat limb agent [AFL000] | *Malus*Mill. | 0 % |
+| 10.5.4 Apple mosaic virus [APMV00] | *Corylus avellana*L., *Malus*Mill. *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley, *Rubus*L. | 0 % |
+| 10.5.5 Apple star crack agent [APHW00] | *Malus*Mill. | 0 % |
+| 10.5.6 Apple rubbery wood agent [ARW000] | *Cydonia oblonga*Mill., *Malus*Mill. und *Pyrus*L. | 0 % |
+| 10.5.7 Apple scar skin viroid [ASSVD0] | *Malus*Mill. | 0 % |
+| 10.5.8 Apple stem-grooving virus [ASGV00] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.5.9 Apple stem-pitting virus [ASPV00] | *Cydonia oblonga*Mill., *Malus*Mill., *Pyrus*L. | 0 % |
+| 10.5.10 Apricot latent virus [ALV000] | *Prunus armeniaca*L., *Prunus persica*(L.) Batsch | 0 % |
+| 10.5.11 *Arabis*mosaic virus [ARMV00] | *Fragaria*L., *Olea europaea*L., *Prunus avium*L., *Prunus cerasus*L., *Ribes*L., *Rubus*L. | 0 % |
+| 10.5.12 Aucuba mosaic agent und blackcurrant yellows agent in Kombination | *Ribes*L. | 0 % |
+| 10.5.13 Black raspberry necrosis virus [BRNV00] | *Rubus*L. | 0 % |
+| 10.5.14 Blackcurrant reversion virus [BRAV00] | *Ribes*L. | 0 % |
+| 10.5.15 Blueberry mosaic associated virus [BLMAV0] | *Vaccinium*L. | 0 % |
+| 10.5.16 Blueberry red ringspot virus [BRRV00] | *Vaccinium*L. | 0 % |
+| 10.5.17 Blueberry scorch virus [BLSCV0] | *Vaccinium*L. | 0 % |
+| 10.5.18 Blueberry shock virus [BLSHV0] | *Vaccinium*L. | 0 % |
+| 10.5.19 Blueberry shoestring virus [BSSV00] | *Vaccinium*L. | 0 % |
+| 10.5.20 *Candidatus*Phytoplasma asteris Lee *et al*. [PHYPAS] | *Fragaria*L., *Vaccinium*L. | 0 % |
+| 10.5.21 *Candidatus*Phytoplasma australiense Davis *et al*. [PHYPAU] | *Fragaria*L. | 0 % |
+| 10.5.22 *Candidatus*Phytoplasma fragariae Valiunas, Staniulis & Davis [PHYPFG] | *Fragaria*L. | 0 % |
+| 10.5.23 *Candidatus*Phytoplasma mali Seemüller & Schneider [PHYPMA] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Malus*Mill. | 0 % |
+| 10.5.24 *Candidatus*Phytoplasma pruni [PHYPPN] | *Fragaria*L., *Vaccinium*L. | 0 % |
+| 10.5.25 *Candidatus*Phytoplasma prunorum Seemüller & Schneider [PHYPPR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley | 0 % |
+| 10.5.26 *Candidatus*Phytoplasma pyri Seemüller & Schneider [PHYPPY] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Pyrus*L. | 0 % |
+| 10.5.27 *Candidatus*Phytoplasma rubi Malembic-Maher *et al*. [PHYPRU] | *Rubus*L. | 0 % |
+| 10.5.28 *Candidatus*Phytoplasma solani Quaglino *et al*. [PHYPSO] | *Fragaria*L., *Vaccinium*L. | 0 % |
+| 10.5.29 Cherry green ring mottle virus [CGRMV0] | *Prunus avium*L., *Prunus cerasus*L. | 0 % |
+| 10.5.30 Cherry leaf roll virus [CLRV00] | *Juglans regia*L., *Olea europaea*L., *Prunus avium*L., *Prunus cerasus*L. | 0 % |
+| 10.5.31 Cherry mottle leaf virus [CMLV00] | *Prunus avium*L., *Prunus cerasus*L. | 0 % |
+| 10.5.32 Cherry necrotic rusty mottlevirus [CRNRM0] | *Prunus avium*L., *Prunus cerasus*L. | 0 % |
+| 10.5.33 Chestnut mosaic agent | *Castanea sativa*Mill. | 0 % |
+| 10.5.34 *Citrus cristacortis*agent [CSCC00] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.5.35 *Citrus exocortis*viroid [CEVD00] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.5.36 *Citrus impietratura*agent [CSI000] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.5.37 *Citrus*leaf Blotch virus [CLBV00] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.5.38 *Citrus psorosis*virus [CPSV00] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.5.39 *Citrus tristeza*virus [CTV000] (EU-Isolate) | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. und ihre Hybriden | 0 % |
+| 10.5.40 Citrus variegation virus [CVV000] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.5.41 *Clover phyllody*phytoplasma [PHYP03] | *Fragaria*L. | 0 % |
+| 10.5.42 Cranberry false blossom phytoplasma [PHYPFB] | *Vaccinium*L. | 0 % |
+| 10.5.43 Cucumber mosaic virus [CMV000] | *Ribes*L., *Rubus*L. | 0 % |
+| 10.5.44 Fig mosaic agent [FGM000] | *Ficus carica*L. | 0 % |
+| 10.5.45 Fruit disorders: chat fruit [APCF00], green crinkle [APGC00], bumpy fruit of Ben Davis, rough skin [APRSK0], star crack, russet ring [APLP00], russet wart | *Malus*Mill. | 0 % |
+| 10.5.46 Gooseberry vein banding associated virus [GOVB00] | *Ribes*L. | 0 % |
+| 10.5.47 Hop stunt viroid [HSVD00] | *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. | 0 % |
+| 10.5.48 Little cherry virus 1 und 2 [LCHV10], [LCHV20]) | *Prunus avium*L., *Prunus cerasus*L. | 0 % |
+| 10.5.49 Myrobalan latent ringspot virus [MLRSV0] | *Prunus domestica*L., *Prunus salicina*Lindley | 0 % |
+| 10.5.50 Olive leaf yellowing associated virus [OLYAV0] | *Olea europaea*L. | 0 % |
+| 10.5.51 Olive vein yellowing-associated virus [OVYAV0] | *Olea europaea*L. | 0 % |
+| 10.5.52 Olive yellow mottling and decline associated virus [OYMDAV] | *Olea europaea*L. | 0 % |
+| 10.5.53 Peach latent mosaic viroid [PLMVD0] | *Prunus persica*(L.) Batsch | 0 % |
+| 10.5.54 Pear bark necrosis agent [PRBN00] | *Cydonia oblonga*Mill., *Pyrus*L. | 0 % |
+| 10.5.55 Pear bark split agent [PRBS00] | *Cydonia oblonga*Mill., *Pyrus*L. | 0 % |
+| 10.5.56 Pear blister canker viroid [PBCVD0] | *Cydonia oblonga*Mill., *Pyrus*L. | 0 % |
+| 10.5.57 Pear rough bark agent [PRRB00] | *Cydonia oblonga*Mill., *Pyrus*L. | 0 % |
+| 10.5.58 Plum pox virus (Sharka) [PPV000] | *Prunus armeniaca*L., *Prunus avium*L., *Prunus cerasifera*, *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley. Im Fall von *Prunus*-Hybriden, bei denen Material auf Unterlagen gepfropft wird, andere Arten von *Prunus*L.-Unterlagen, die anfällig für Plum pox virus sind. | 0 % |
+| 10.5.59 Prune dwarf virus [PDV000] | *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley | 0 % |
+| 10.5.60 *Prunus*necrotic ringspot virus [PNRSV0] | *Prunus avium*L., *Prunus armeniaca*L., *Prunus cerasus*L., *Prunus domestica*L., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus persica*(L.) Batsch, *Prunus salicina*Lindley | 0 % |
+| 10.5.61 Quince yellow blotch agent [ARW000] | *Cydonia oblonga*Mill., *Pyrus*L. | 0 % |
+| 10.5.62 Raspberry bushy dwarf virus [RBDV00] | *Rubus*L. | 0 % |
+| 10.5.63 Raspberry leaf mottle virus [RLMV00] | *Rubus*L. | 0 % |
+| 10.5.64 Raspberry ringspot virus [RPRSV0] | *Fragaria*L., *Prunus avium*L., *Prunus cerasus*L., *Ribes*L., *Rubus*L. | 0 % |
+| 10.5.65 Raspberry vein chlorosis virus [RVCV00] | *Rubus*L. | 0 % |
+| 10.5.66 Raspberry yellow spot [RYS000] | *Rubus*L. | 0 % |
+| 10.5.67 Rubus yellow net virus [RYNV00] | *Rubus*L. | 0 % |
+| 10.5.68 Strawberry crinkle virus [SCRV00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Fragaria*L. | 0 % |
+| 10.5.69 Strawberry latent ringspot virus [SLRSV0] | *Fragaria*L., *Olea europaea*L., *Prunus avium*L., *Prunus cerasus*L., *Prunus persica*(L.) Batsch, *Ribes*L., *Rubus*L. | 0 % |
+| 10.5.70 Strawberry mild yellow edge virus [SMYEV0] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Fragaria*L. | 0 % |
+| 10.5.71 Strawberry mottle virus [SMOV00] | *Fragaria*L. | 0 % |
+| 10.5.72 Strawberry multiplier disease phytoplasma [PHYP75] | *Fragaria*L. | 0 % |
+| 10.5.73 Strawberry vein banding virus [SVBV00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Fragaria*L. | 0 % |
+| 10.5.74 Tomato black ring virus [TBRV00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen Fragaria L., Prunus avium L., Prunus cerasus L., Rubus L. | 0 % |
+
+## 11. Saatgut von Solanum tuberosum (Kartoffelsamen)
+
+### 11.1 Befall mit Viren, Viroiden, virenähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 11.1.1 Potato spindle tuber viroid [PSTVD0] | *Solanum tuberosum* L. | 0 % |
+
+## 12. Zum Anpflanzen bestimmtes Vermehrungsmaterial und Pflanzgut von Humulus lupulus, ausser Samen
+
+### 12.1 Befall mit Pilzen und Oomyceten
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |
+|---|---|---|
+|  |  | Alle Kategorien |
+| 12.1.1 *Verticillium dahliae* Kleb. [VERTDA] | *Humulus lupulus*L. | 0 % |
+| 12.1.2 *Verticillium nonalfalfae*Inderbitzin, H.W. Platt, Bostock, R.M. Davis & K.V. Subbarao [VERTNO] | *Humulus lupulus*L. | 0 % |
 
 Anhang 4
+
 (Art. 5 Abs. 1)
 
-Massnahmen gegen das Auftreten von geregelten NichtQuarantäneorganismen auf spezifischen zum Anpflanzen
-bestimmten Pflanzen
-Die aufgeführten Kategorien von Vermehrungsmaterial entsprechen jenen der Vermehrungsmaterial-Verordnung vom 7. Dezember 199810.
+# Massnahmen gegen das Auftreten von geregelten Nicht-Quarantäneorganismen (GNQO) auf spezifischen <br>zum Anpflanzen bestimmten Pflanzen
+
+Die aufgeführten Kategorien von Vermehrungsmaterial entsprechen jenen der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^17].
+
 Begriffe
+
 In diesem Anhang bedeuten:
-a.
 
-zuständige amtliche Stelle: für die Schweiz der EPSD oder eine unabhängige
-Kontrollorganisation nach Artikel 106 Absatz 1 Buchstabe c PGesV;
+- a. *zuständige amtliche Stelle*: für die Schweiz der EPSD oder eine unabhängige Kontrollorganisation nach Artikel 106 Absatz 1 Buchstabe c PGesV;
+- b. *Produktionsfläche*: ein bestimmter Teil eines Erzeugungsortes, der als eigene Einheit für pflanzengesundheitliche Zwecke geführt wird;
+- c*.* *Erzeugungsort*: jeder Betrieb oder eine Gruppe von Anbauflächen, die als eine Produktionseinheit oder landwirtschaftliche Einheit betrieben werden;
+- d. *Gebiet*: ein amtlich festgelegtes Land, ein Teil eines Landes, mehrere Länder oder deren Teile.
 
-b.
+## 1. Saatgut von Futterpflanzen
 
-Betriebsteil: ein bestimmter Teil eines Erzeugungsortes, der als eigene Einheit für pflanzengesundheitliche Zwecke geführt wird;
+### 1.1 Feldbesichtigung
 
-c.
+- 1.1.1 Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle besichtigt den Feldbestand, von dem das Futterpflanzensaatgut erzeugt wird, um festzustellen, ob geregelte Nicht-Quarantäneorganismen (GNQO) auftreten, und um sicherzustellen, dass die für GNQO geltenden Schwellenwerte gemäss Anhang 3 Ziffer 1 nicht überschritten werden. Die zuständige amtliche Stelle kann Inspektoren, die keine Unternehmer sind, ermächtigen, die Feldbesichtigungen in ihrem Auftrag und unter ihrer amtlichen Überwachung durchzuführen.
+- 1.1.2 Die Feldbesichtigungen werden durchgeführt, wenn Zustand und Entwicklungsstand des Feldbestands eine angemessene Besichtigung erlauben. Pro Jahr wird mindestens eine Feldbesichtigung zu dem am besten geeigneten Zeitpunkt für den Nachweis der betreffenden GNQO durchgeführt.
+- 1.1.3 Die zuständige amtliche Stelle legt die Grösse, die Anzahl und die Verteilung der zu besichtigenden Feldabschnitte nach geeigneten Methoden fest. Der von der zuständigen amtlichen Stelle zu besichtigende Anteil der Feldbestände zur Saatguterzeugung beträgt mindestens 5 Prozent.
 
-Erzeugungsort: jeder Betrieb oder eine Gruppe von Anbauflächen, die als
-eine Produktionseinheit oder landwirtschaftliche Einheit betrieben werden;
+### 1.2 Beprobung und Untersuchung von Futterpflanzensaatgut
 
-d.
+- 1.2.1
+  Die zuständige amtliche Stelle:
+  - a. nimmt amtliche Proben von Partien von Futterpflanzensaatgut;
+  - b. ermächtigt Saatgutprobenehmer zur Probenahme in ihrem Auftrag und unter ihrer amtlichen Überwachung;
+  - c. vergleicht die von ihr selbst gezogenen Saatgutproben mit den Proben derselben Saatgutpartie, die von den unter Buchstabe b nannten Saatgutprobenehmern unter amtlicher Überwachung gezogen wurden;
+  - d. überwacht die unter Ziffer 1.2.2 beschriebene Tätigkeit der Saatgutprobenehmer.
+- 1.2.2 Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung nimmt eine Beprobung und Untersuchung des Futterpflanzensaatguts nach neuesten internationalen Methoden vor. Ausser bei automatischer Probenahme unterzieht die zuständige amtliche Stelle mindestens 5 Prozent der zur amtlichen Zertifizierung angemeldeten Saatgutpartien einer amtlichen Kontrolle. Dieser Prozentsatz wird so gleichmässig wie möglich auf alle natürlichen und juristischen Personen, die Saatgut zur Zertifizierung anmelden, sowie auf die eingereichten Arten verteilt, kann jedoch zur Beseitigung bestimmter Zweifel auch gezielt ausgewählt werden.
+- 1.2.3 Bei automatischer Probenahme werden geeignete Verfahren angewandt und amtlich überwacht. Bei der Prüfung des zur Zertifizierung angemeldeten Saatguts werden die Proben aus homogenen Partien gezogen. Auf die Gewichte der Partien und Proben findet die Tabelle in Anhang 4 Kapitel C Ziffer 1 der Saat- und Pflanzgut-Verordnung des WBF vom 7. Dezember 1998[^18] Anwendung.
 
-Gebiet: ein amtlich festgelegtes Land, ein Teil eines Landes, mehrere Länder
-oder deren Teile.
+### 1.3 Zusätzliche Massnahmen bei bestimmten Pflanzenarten
 
-1.
+Die zuständigen amtlichen Stellen oder die Betriebe unter amtlicher Überwachung der zuständigen amtlichen Stellen führen bei bestimmten Pflanzenarten die folgenden zusätzlichen Inspektionen oder andere Massnahmen durch, und zwar betreffend:
 
-Zum Anpflanzen bestimmte Pflanzen, ausser Samen,
-für die vegetative Vermehrung von zur Traubenproduktion
-bestimmten Reben
+- 1.3.1 Vorstufensaatgut, Basissaatgut und zertifiziertes Saatgut von *Medicago sativa*L., um das Auftreten von *Clavibacter michiganensis*ssp. insidiosus zu verhindern und sicherzustellen, dass:
+- a. das Saatgut aus Gebieten stammt, die bekanntermassen frei von *Clavibacter michiganensis*ssp. *insidiosus*sind;
+- b. der Feldbestand auf Flächen gewachsen ist, auf denen in den letzten drei Jahren vor der Aussaat kein *Medicago sativa*L. gestanden hat, und keine Symptome von *Clavibacter michiganensis*ssp. *insidiosus*bei Feldbesichtigungen auf der Vermehrungsfläche festgestellt werden oder keine Symptome von *Clavibacter michiganensis*ssp. *insidiosus*bei der Vorkultur auf benachbarten Beständen von *Medicago sativa*L. festgestellt wurden; oder
+- c. der Feldbestand zu einer Sorte gehört, die als besonders resistent gegenüber *Clavibacter michiganensis*ssp. *insidiosus*gilt, und der gewichtsmässige Anteil an unschädlichen Verunreinigungen 0,1 Prozent nicht überschreitet;
+- 1.3.2 Vorstufensaatgut, Basissaatgut und zertifiziertes Saatgut von *Medicago sativa* L., um das Auftreten von *Ditylenchus dipsaci* zu verhindern und um sicherzustellen, dass:
+- a. auf der Vermehrungsfläche während der Vorkultur keine Symptome von *Ditylenchus dipsaci* festgestellt wurden, in den beiden Vorjahren keine der wichtigsten Wirtspflanzen angebaut wurden und angemessene Hygienemassnahmen getroffen wurden, um einen Befall im Vermehrungsbetrieb zu verhindern;
+- b. auf der Vermehrungsfläche während der Vorkultur keine Symptome von *Ditylenchus dipsaci* festgestellt wurden und bei Labortests einer repräsentativen Probe kein *Ditylenchus dipsaci* gefunden wurde; oder
+- c. das Saatgut einer geeigneten physikalischen oder chemischen Behandlung gegen *Ditylenchus dipsaci* unterzogen und bei anschliessenden Labortests anhand einer repräsentativen Probe als frei von diesem Schadorganismus befunden wurde.
+
+## 2. Getreidesaatgut
+
+### 2.1 Feldbesichtigung
+
+- 2.1.1 Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle besichtigt den Feldbestand, von dem das Getreidesaatgut erzeugt wird, um zu bestätigen, dass die für GNQO geltenden Schwellenwerte gemäss dieser Tabelle nicht überschritten werden:
+
+| Schadorganismus oder Symptome | Pflanzenart | Schwellenwert für den Befall, unterhalb dem das Saatgut eingeführt und in Verkehr gebracht werden darf |  |  |
+|---|---|---|---|---|
+|  |  | Vorstufensaatgut | Basissaatgut | Zertifiziertes Saatgut |
+| 2.1.1.1 *Gibberella fujikuroi* Sawada [GIBBFU] | *Oryza sativa* L. | Nicht mehr als 2 Pflanzen mit Symptomen je 200 m2 werden bei Feldbesichtigungen zu geeigneten Zeitpunkten in einer repräsentativen Probe der Pflanzen aus jedem Feldbestand gefunden. | Nicht mehr als 2 Pflanzen mit Symptomen je 200 m2 werden bei Feldbesichtigungen zu geeigneten Zeitpunkten in einer repräsentativen Probe der Pflanzen aus jedem Feldbestand gefunden. | Zertifiziertes Saatgut der ersten Generation (C1): Nicht mehr als 4 Pflanzen mit Symptomen je 200 m2 werden bei Feldbesichtigungen zu geeig­ neten Zeitpunkten in einer repräsentativen Probe der Pflanzen aus jedem Feld­ bestand gefunden. Zertifiziertes Saatgut der zweiten Generation (C2): Nicht mehr als 8 Pflanzen mit Symptomen je 200 m2 werden bei Feldbesichtigungen zu geeigneten Zeitpunkten in einer repräsentativen Probe der Pflanzen aus jedem Feldbestand gefunden. |
+| 2.1.1.2 *Aphelenchoides besseyi* Christie [APLOBE] | *Oryza sativa* L. | 0 % | 0 % | 0 % |
+
+- Die zuständige amtliche Stelle kann Inspektoren, die keine Unternehmer sind, ermächtigen, die Feldbesichtigungen in ihrem Auftrag und unter ihrer amtlichen Überwachung durchzuführen.
+- 2.1.2 Die Feldbesichtigungen werden durchgeführt, wenn Zustand und Entwicklungsstand des Feldbestands eine angemessene Besichtigung erlauben. Pro Jahr wird mindestens eine Feldbesichtigung zu dem am besten geeigneten Zeitpunkt für den Nachweis der betreffenden GNQO durchgeführt.
+- 2.1.3 Die zuständige amtliche Stelle legt die Grösse, die Anzahl und die Verteilung der zu besichtigenden Feldabschnitte nach geeigneten Methoden fest. Mindestens 5 Prozent der für die Saatguterzeugung bestimmten Feldbestände werden von der zuständigen amtlichen Stelle geprüft.
+
+### 2.2 Beprobung und Untersuchung von Getreidesaatgut
+
+- 2.2.1 Die zuständige amtliche Stelle:
+- a. nimmt amtliche Proben von Partien von Getreidesaatgut;
+- b. ermächtigt Saatgutprobenehmer zur Probenahme in ihrem Auftrag und unter amtlicher Überwachung;
+- c. vergleicht die von ihr selbst gezogenen Saatgutproben mit den Proben derselben Saatgutpartie, die von den unter Buchstabe b genannten Saatgutprobenehmern unter amtlicher Überwachung gezogen wurden;
+- d. überwacht die unter Ziffer 2.2.2 beschriebene Tätigkeit der Saatgutprobenehmer.
+- 2.2.2 Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung nimmt eine Beprobung und Untersuchung des Getreidesaatguts nach neuesten internationalen Methoden vor. Ausser bei automatischer Probenahme unterzieht die zuständige amtliche Stelle mindestens 5 Prozent der zur amtlichen Zertifizierung angemeldeten Saatgutpartien einer amtlichen Kontrolle. Dieser Prozentsatz wird so gleichmässig wie möglich auf alle natürlichen und juristischen Personen, die Saatgut zur Zertifizierung anmelden, sowie auf die eingereichten Arten verteilt, kann jedoch zur Beseitigung bestimmter Zweifel auch gezielt ausgewählt werden.
+- 2.2.3 Bei automatischer Probenahme werden geeignete Verfahren angewandt und amtlich überwacht. Bei der Prüfung des zur Zertifizierung angemeldeten Saatguts werden die Proben aus homogenen Partien gezogen. Auf die Gewichte der Partien und Proben finden die Bestimmungen der Tabelle in Anhang 4 Kapitel C Ziffer 1 der Saat- und Pflanzgut-Verordnung des WBF vom 7. Dezember 1998[^19] Anwendung.
+
+### 2.3 Zusätzliche Massnahmen bei Saatgut von Oryza sativa L.
+
+- 2.3.1 Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt die folgenden zusätzlichen Inspektionen oder andere Massnahmen durch, um sicherzustellen, dass das Saatgut von *Oryza sativa* L. eine der folgenden Anforderungen erfüllt:
+- a. Es stammt aus einem Gebiet, das bekanntermassen frei von *Aphelenchoides besseyi* ist;
+- b. es wurde von den zuständigen amtlichen Stellen durch geeignete Nematodentests an einer repräsentativen Probe jeder Partie amtlich getestet und als frei von *Aphelenchoides besseyi* befunden;
+- c. es wurde einer geeigneten Heisswasserbehandlung oder einer anderen geeigneten Behandlung gegen *Aphelenchoides besseyi* unterzogen.
+
+## 3. Zum Anpflanzen bestimmte Pflanzen, ausser Samen, für die vegetative Vermehrung von zur Traubenproduktion bestimmten Reben
+
+Die zu ergreifenden Massnahmen sind in Anhang 1 der Rebenpflanzgutverordnung des WBF vom 2. November 2006[^20] aufgeführt.
+
+## 4. Zum Anpflanzen bestimmtes Vermehrungsmaterial von Zierpflanzen und andere zum Anpflanzen bestimmte Pflanzen zu Zierzwecken
+
+Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt Kontrollen und andere Massnahmen durch, um sicherzustellen, dass die in der folgenden Tabelle genannten Voraussetzungen hinsichtlich der jeweiligen GNQO und zum Anpflanzen bestimmten Pflanzen erfüllt sind:
+
+### 4.1 Befall mit Bakterien
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 4.1.1 *Erwinia amylovora* <br>(Burrill) Winslow *et al.* [ERWIAM] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Amelanchier* Medik., *Chaenomeles* Lindl., *Cotoneaster* Medik., *Crataegus* Tourn. ex L., *Cydonia* Mill., *Eriobtrya* Lindl., *Malus* Mill., *Mespilus* Bosc ex Spach, *Photinia davidiana* Decne., *Pyracantha* M. Roem., *Pyrus* L., *Sorbus* L. | a. Die Pflanzen wurden in Gebieten angezogen, die bekanntermassen frei von *Erwinia*amylovora (Burrill) Winslow *et al.* sind; oderb. die Pflanzen wurden auf einer Produktionsfläche angezogen, die zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus während der letzten Vegetationsperiode visuell kontrolliert wurde, und Pflanzen mit Symptomen eines Befalls mit diesem Schadorganismus sowie alle benachbarten Wirtspflanzen wurden entfernt und unverzüglich vernichtet. |
+| 4.1.2 *Pseudomonas syringae* <br>pv. *persicae* (Prunier, <br>Lui­ setti &. Gardan) Young, Dye & Wilkie [PSDMPE] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus persica* (L.) Batsch, *Prunus salicina* Lindl. | a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Pseudomonas syringae* pv. *persicae* (Prunier, Luisetti &. Gardan) Young, Dye & Wilkie sind; oderb. die Pflanzen wurden auf einer Produktionsfläche angezogen, die während der letzten abgeschlossenen Vegetationsperiode durch visuelle Kontrollen als frei von *Pseudomonas syringae* pv. *persicae* (Prunier, Luisetti &. Gardan) Young, Dye & Wilkie befunden wurde, und alle in unmittelbarer Nähe gefundenen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet; oderc. nicht mehr als 2 % der Pflanzen in der Partie wiesen bei visuellen Kontrollen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der letzten Vegetationsperiode Symptome auf, und diese Pflanzen sowie alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet. |
+| 4.1.3 *Spiroplasma citri* Saglio *et al.* [SPIRCI] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. und ihre Hybriden | Die Pflanzen stammen von Mutterpflanzen, die zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schädling visuell kontrolliert und als frei von *Spiroplasma citri* Saglio befunden wurden, und a. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Spiroplasma citri* Saglio sind; oderb. die Produktionsfläche wurde während der letzten abgeschlossenen Vegetationsperiode durch visuelle Kontrollen der Pflanzen zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus in der letzten Vegetationsperiode als frei von *Spiroplasma citri* Saglio befunden; oderc. nicht mehr als 2 % der Pflanzen wiesen bei einer visuellen Kontrolle zum geeigneten Zeitpunkt für den Nachweis des Schadorganismus während der letzten Vegetationsperiode Symptome auf, und alle befallenen Pflanzen wurden entfernt und unverzüglich vernichtet. |
+| 4.1.4 *Xanthomonas arboricola* pv. *pruni* (Smith) Vau­ terin *et al.* [XANTPR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus* L. | a. Die Pflanzen wurden in einem Gebiet erzeugt, dass bekanntermassen frei von *Xanthomonas arboricola* pv. *pruni* Vauterin *et al.* ist; oderb. die Pflanzen wurden auf einer Produktionsfläche angezogen, die während der letzten abgeschlossenen Vegetationsperiode durch visuelle Kontrollen als frei von *Xanthomonas arboricola* pv. *pruni* Vauterin *et al.* befunden wurde, und alle in unmittelbarer Nähe gefundenen Pflanzen mit Symptomen sowie die benachbarten Pflanzen wurden entfernt und unverzüglich vernichtet, ausser wenn durch Untersuchung einer repräsentativen Probe der Pflanzen mit Symptomen nachgewiesen wurde, dass die Symptome nicht durch *Xanthomonas arboricola* pv. *pruni* Vauterin *et al.* verursacht werden; oderc. an nicht mehr als 2 % der Pflanzen der Partie wurden bei visuellen Kontrollen zu geeigneten Zeitpunkten während der letzten Vegetationsperiode Symptome festgestellt, und diese Pflanzen und alle Pflanzen mit Symptomen auf der Produktionsfläche und in unmittelbarer Nähe sowie die benachbarten Pflanzen wurden entfernt und unverzüglich vernichtet, ausser wenn durch Untersuchung einer repräsentativen Probe der Pflanzen mit Symptomen nachgewiesen wurde, dass die Symptome nicht durch *Xanthomonas arboricola* pv. *pruni* Vauterin *et al.* verursacht werden; oderd. bei immergrünen Arten wurden die Pflanzen vor dem Verbringen visuell kontrolliert und als frei von Symptomen von *Xanthomonas arboricola* pv. *pruni* Vauterin *et al.* befunden. |
+| 4.1.5 *Xanthomonas euvesicatoria* Jones *et al.* [XANTEU] | *Capsicum annuum* L. | 1. Samen:a. Die Samen stammen aus Gebieten, die bekanntermassen frei von *Xanthomonas euvesicatoria* Jones *et al.* sind; oderb. bei visuellen Kontrollen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Produktionsfläche wurden keine Symptome einer durch *Xanthomonas euvesicatoria* Jones *et al.* verursachten Krankheit festgestellt; oderc. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden und gegebenenfalls nach einer geeigneten Behandlung amtlich auf *Xanthomonas euvesicatoria* Jones *et al.* getestet und als frei von *Xanthomonas euvesicatoria* Jones *et al.* befunden.2. Pflanzen ausser Samen:a. Die Jungpflanzen wurden aus Samen gezogen, die die unter Nummer 1 genannten Voraussetzungen erfüllen; undb. die Jungpflanzen wurden unter angemessenen Hygienebedingungen gehalten, um einen Befall zu verhüten. |
+| 4.1.6 *Xanthomonas gardneri* <br>(ex Šutič) Jones *et al.* [XANTGA] | *Capsicum annuum*L. | 1. Samen:a. Die Samen stammen aus Gebieten, die bekanntermassen frei von *Xanthomonas gardneri* (ex Šutič) Jones *et al.* sind; oderb. bei visuellen Kontrollen zu geeigneten Zeitpunkten während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Produktionsfläche wurden keine Symptome einer durch *Xanthomonas gardneri* <br>(ex Šutič) Jones *et al.* verursachten Krankheit festgestellt; oderc. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden (gegebenenfalls nach einer geeigneten Behandlung) amtlich auf *Xanthomonas gardneri* (ex Šutič) Jones *et al.* getestet und dabei als frei von Xanthomonas*gardneri* (ex Šutič) Jones *et al.* befunden.2. Pflanzen ausser Samen:a. Die Jungpflanzen wurden aus Samen gezogen, die die unter Nummer 1 genannten Voraussetzungen erfüllen; undb. die Jungpflanzen wurden unter angemessenen Hygienebedingungen gehalten, um einen Befall zu verhüten. |
+| 4.1.7 *Xanthomonas perforans* Jones *et al.* [XANTPF] | *Capsicum*annuum L. | 1. Samen:a. Die Samen stammen aus Gebieten, die bekanntermassen frei von *Xanthomonas perforans* Jones *et al.* sind; oderb. bei visuellen Kontrollen zu geeigneten Zeitpunkten während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Produktionsfläche wurden keine Symptome einer durch *Xanthomonas perforans* Jones *et al.* verursachten Krankheit festgestellt; oderc. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden (gegebenenfalls nach einer geeigneten Behandlung) amtlich auf *Xanthomonas perforans* Jones *et al.* getestet und dabei als frei von *Xanthomonas perforans* Jones *et al.* befunden.2. Pflanzen ausser Samen:a. Die Jungpflanzen wurden aus Samen gezogen, die die unter Nummer 1 genannten Voraussetzungen erfüllen; undb. die Jungpflanzen wurden unter angemessenen Hygienebedingungen gehalten, um einen Befall zu verhindern. |
+| 4.1.8 *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* [XANTVE] | Capsicum annuum L. | 1. Samen:a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas*vesicatoria* (ex Doidge) Vauterin *et al.* sind; oderb. bei visuellen Kontrollen zu geeigneten Zeitpunkten während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Produktionsfläche wurden keine Symptome einer durch Xanthomonas*vesicatoria* <br>(ex Doidge) Vauterin *et al.* verursachten Krankheit festgestellt; oderc. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden (gegebenenfalls nach einer geeigneten Behandlung) amtlich auf *Xanthomonas vesicatoria*(ex Doidge) Vauterin *et al.* getestet und dabei als frei von *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* befunden.2. Pflanzen ausser Samen:a. Die Jungpflanzen wurden aus Samen gezogen, die die unter Nummer 1 genannten Voraussetzungen erfüllen; undb. die Jungpflanzen wurden unter angemessenen Hygienebedingungen gehalten, um einen Befall zu verhüten. |
+
+### 4.2 Befall mit Pilzen und Oomyceten
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 4.2.1 *Cryphonectria parasitica*(Murrill) Barr [ENDOPA] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Castanea*L. | a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von Cryphonectria*parasitica* (Murrill) Barr sind; oderb. seit Beginn der letzten abgeschlossenen Vegetationsperiode wurden auf der Produktionsfläche keine Symptome von *Cryphonectria parasitica* (Murrill) Barr festgestellt; oderc. Pflanzen mit Symptomen von *Cryphonectria parasitica* (Murrill) Barr wurden entfernt, und die verbleibenden Pflanzen wurden wöchentlich kontrolliert, und mindestens innerhalb der letzten drei Wochen vor der Verbringung wurden auf der Produktionsfläche keine Symptome festgestellt. |
+| 4.2.2 *Dothistroma pini*Hulbary [DOTSPI], *Dothistroma septosporum*(Dorogin) Morelet [SCIRPI], *Lecanosticta acicola <br>*(von Thümen) Sydow [SCIRAC] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Pinus*L. | a. Die Pflanzen stammen aus Gebieten, die bekanntermassen frei von *Dothistroma pini*Hulbary, *Dothistroma septosporum* (Dorogin) Morelet und *Lecanosticta acicola* (von Thümen) Sydow sind; oderb. auf der Produktionsfläche oder in ihrer unmittelbaren Nähe wurden seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome der Nadelbräune, verursacht durch *Dothistroma pini* Hulbary, *Dothistroma septosporum*(Dorogin) Morelet oder *Lecanosticta acicola* (von Thümen) Sydow, festgestellt; oderc. es wurden geeignete Behandlungen gegen Nadelbräune, verursacht durch *Dothistroma pini* Hulbary, *Dothistroma septosporum* (Dorogin) Morelet oder *Lecanosticta acicola* (von Thümen) Sydow, durchgeführt, und die Pflanzen wurden vor der Verbringung kontrolliert und als frei von Symptomen der Nadelbräune befunden. |
+| 4.2.3 *Plasmopara halstedii*(Farlow) Berlese & de Toni [PLASHA] | Samen *Helianthus annuus*L. | a. Die Samen stammen aus Gebieten, die bekanntermassen frei von *Plasmopara halstedii*(Farlow) Berlese & de Toni sind; oderb. bei mindestens zwei Inspektionen zu geeigneten Zeitpunkten für den Nachweis des Schädlings während der Vegetationsperiode wurden auf der Produktionsfläche des Saatguts keine Symptome von *Plasmopara halstedii* (Farlow) Berlese & de Toni festgestellt; oderc. i. auf der Produktionsfläche des Saatguts wurden zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der Vegetationsperiode mindestens zwei Inspektionen durchgeführt, undii. bei diesen Inspektionen wiesen nicht mehr als 5 % der Pflanzen Symptome von *Plasmopara halstedii* (Farlow) Berlese & de Toni auf, und alle Pflanzen mit Symptomen von *Plasmopara halstedii* (Farlow) Berlese & de Toni wurden nach der Inspektion entfernt und unverzüglich vernichtet, undiii. bei der abschliessenden Inspektion wurden keine Pflanzen mit Symptomen von *Plasmopara halstedii*(Farlow) Berlese & de Toni gefunden; oderd. i. auf der Produktionsfläche des Saatguts wurden zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der Vegetationsperiode mindestens zwei Inspektionen durchgeführt, undii. alle Pflanzen mit Symptomen von *Plasmopara halstedii* (Farlow) Berlese & de Toni wurden nach der Inspektion entfernt und unverzüglich vernichtet, undiii. bei der abschliessenden Inspektion wurden keine Pflanzen mit Symptomen von *Plasmopara halstedii* (Farlow) Berlese & de Toni gefunden, und eine repräsentative Probe jeder Partie wurde getestet und als frei von *Plasmopara halstedii* (Farlow) Berlese & de Toni befunden; odere. die Samen wurden einer geeigneten Behandlung unterzogen, die nachweislich gegen alle bekannten Stämme von *Plasmopara halstedii* (Farlow) Berlese & de Toni wirksam ist. |
+| 4.2.4 *Plenodomus tracheiphilus*(Petri) Gruyter, Aveskamp & Verkley [DEUTTR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. und ihre Hybriden | a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkleys sind; oderb. die Pflanzen wurden auf einer Produktionsfläche angezogen, die während der letzten abgeschlossenen Vegetationsperiode bei mindestens zwei visuellen Kontrollen zu geeigneten Zeitpunkten während dieser Periode als frei von *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkley befunden wurde, und alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet; oderc. nicht mehr als 2 % der Pflanzen in der Partie wiesen bei mindestens zwei visuellen Kontrollen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der letzten Vegetationsperiode Symptome auf, und diese Pflanzen sowie alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet. |
+| 4.2.5 *Puccinia horiana*P. Hennings [PUCCHN] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Chrysanthemum*L. | a. Die Pflanzen stammen von Mutterpflanzen, die in den vorangegangenen drei Monaten mindestens einmal monatlich kontrolliert wurden, und auf der Produktionsfläche wurden keine Symptome festgestellt; oderb. Mutterpflanzen mit Symptomen sowie Pflanzen im Umkreis von 1 Meter wurden entfernt und vernichtet, und die Pflanzen wurden einer geeigneten physikalischen oder chemischen Behandlung unterzogen und vor der Verbringung kontrolliert und als frei von Symptomen befunden. |
+
+### 4.3 Befall mit Insekten und Milben
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 4.3.1 *Aculops fuchsiae*Keifer [ACUPFU] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Fuchsia*L. | a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Aculops fuchsiae* Keifer sind; oderb. an den Pflanzen oder den Mutterpflanzen, von denen sie stammen, <br>wurden bei visuellen Kontrollen auf der Produktionsfläche während <br>der vorangegangenen Vegetationsperiode zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus keine Symptome festgestellt; oderc. vor der Verbringung wurden die Pflanzen einer geeigneten chemischen oder physikalischen Behandlung unterzogen und bei einer anschliessenden Kontrolle als frei von dem Schadorganismus befunden. |
+| 4.3.2 *Opogona sacchari*Bo [OPOGSC] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Beaucarnea*Lem., *Bougainvillea*Comm. ex Juss., *Crassula*L., *Crinum*L., *Dracaena*Vand. ex L., *Ficus*L., *Musa*L., *Pachira*Aubl., *Palmae, Sansevieria*Thunb., *Yucca*L. | a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Opogona sacchari* Bojer sind; oderb. die Pflanzen wurden auf einer Produktionsfläche angezogen, in der bei visuellen Kontrollen, die über einen Zeitraum von mindestens sechs Monaten vor dem Verbringen mindestens alle drei Monate stattfanden, keine Symptome oder Anzeichen von *Opogona sacchari* Bojer festgestellt; oderc. auf der Produktionsfläche wird ein System zur Überwachung und Tilgung der Population von *Opogona sacchari* Bojer und zur Entfernung befallener Pflanzen angewandt, und jede Partie wurde vor dem Verbringen zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert und als frei von Symptomen von *Opogona sacchari* Bojer befunden. |
+| 4.3.3 *Rhynchophorus ferrugineus*(Olivier) [RHYCFE] | Zum Anpflanzen bestimmte Pflanzen von Palmae, ausser Früchte und Samen, mit einem Durchmesser an der Basis des Stammes von über 5 cm, die zu folgenden Gattungen und Arten gehören: *Areca catechu*L., *Arenga pinnata*(Wurmb) Merr., *Bismarckia*Hildebr. & H. Wendl., *Borassus flabellifer*L., *Brahea armata*S. Watson, *Brahea edulis*H.Wendl., *Butia capitata*(Mart.) Becc., *Calamus merrillii*Becc., *Caryota maxima*Blume, *Caryota cumingii*Lodd. ex Mart., *Chamaerops humilis*L., *Cocos nucifera*L., *Corypha utan*Lam., *Copernicia*Mart., *Elaeis guineensis*Jacq., *Howea forsteriana*Becc., *Jubaea chilensis*(Molina) Baill., *Livistona australis*C. Martius, *Livistona decora*(W. Bull) Dowe, *Livistona rotundifolia*(Lam.) Mart., *Metroxylon sagu*Rottb., *Phoenix canariensis*Chabaud, *Phoenix dactylifera*L., *Phoenix reclinata*Jacq., *Phoenix roebelenii*O’Brien, *Phoenix sylvestris*(L.) Roxb., *Phoenix theophrasti*Greuter, *Pritchardia*Seem. & H. Wendl., *Ravenea rivularis*Jum. & H. Perrier, *Roystonea regia*(Kunth) O.F. Cook, *Sabal palmetto*(Walter) Lodd. ex Schult. & Schult.f., *Syagrus romanzoffiana*(Cham.) Glassman, *Trachycarpus fortunei*(Hook.) H. Wendl., *Washingtonia*H. Wendl. | a. Die Pflanzen haben ununterbrochen in einem Gebiet gestanden, das von der zuständigen amtlichen Stelle nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Rhynchophorus ferrugineus*(Olivier) anerkannt wurde;b. die Pflanzen standen während der letzten beiden Jahre vor ihrer Verbringung auf einer Produktionsfläche in der Schweiz oder der Europäischen Union unter vollständigem physischen Schutz gegen die Einschleppung von *Rhynchophorus ferrugineus* (Olivier) oder auf einer Produktionsfläche in der Schweiz oder der Europäischen Union, in der geeignete Präventivbehandlungen gegen diesen Schadorganismus angewandt wurden;c. die Pflanzen wurden mindestens einmal alle vier Monate einer visuellen Kontrolle unterzogen und dabei als frei von Rhynchophorus ferrugineus (Olivier) befunden. |
+
+### 4.4 Befall mit Nematoden
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 4.4.1 *Ditylenchus dipsaci*(Kuehn) Filipjev [DITYDI] | *Allium*L. | a. Die Pflanzen oder Samenträger wurden kontrolliert, und seit Beginn der letzten abgeschlossenen Vegetationsperiode wurden in der Partie keine Symptome von *Ditylenchus dipsaci* (Kuehn) Filipjev festgestellt; oderb. die Zwiebeln wurden auf der Grundlage visueller Kontrollen zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus als frei von Symptomen von *Ditylenchus dipsaci* (Kuehn) Filipjev befunden und zur Abgabe an den Endverbraucher verpackt. |
+| 4.4.2 *Ditylenchus dipsaci*(Kuehn) Filipjev [DITYDI] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Camassia*Lindl., *Chionodoxa*Boiss., *Crocus flavus*Weston, *Galanthus*L., *Hyacinthus*Tourn. ex L, *Hymenocallis*Salisb., *Muscari*Mill., *Narcissus*L., *Ornithogalum*L., *Puschkinia*Adams, *Scilla*L., *Sternbergia*Waldst. & Kit., *Tulipa*L. | a. Die Pflanzen wurden kontrolliert, und seit Beginn der letzten abgeschlossenen Vegetationsperiode wurden in der Partie keine Symptome von *Ditylenchus dipsaci*(Kuehn) Filipjev festgestellt; oderb. die Zwiebeln wurden auf der Grundlage visueller Kontrollen zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus als frei von Symptomen von *Ditylenchus dipsaci* (Kuehn) Filipjev befunden und zur Abgabe an den Endverbraucher verpackt. |
+
+### 4.5 Befall mit Viren, Viroiden, virusähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 4.5.1 *Candidatus*Phytoplasma mali Seemüller & Schneider [PHYPMA] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Malus*Mill. | a. Die Pflanzen stammen von Mutterpflanzen, die visuell kontrolliert und als frei von Symptomen von *Candidatus* Phytoplasma mali Seemüller & Schneider befunden wurden; undb. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Candidatus* Phytoplasma mali Seemüller & Schneider sind, oderii. die Pflanzen wurden auf einer Produktionsfläche angezogen, die während der letzten abgeschlossenen Vegetationsperiode aufgrund visueller Kontrollen als frei von *Candidatus* Phytoplasma mali Seemüller & Schneider befunden wurde, und alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet, oderiii. nicht mehr als 2 % der Pflanzen auf der Produktionsfläche wiesen bei visuellen Kontrollen zu geeigneten Zeitpunkten während der letzten Vegetationsperiode Symptome auf, und diese Pflanzen mit Symptomen sowie alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet, und eine repräsentative Probe der übrigen, symptomfreien Pflanzen aus den Partien, in denen Pflanzen mit Symptomen gefunden worden waren, wurde getestet und als frei von *Candidatus* Phytoplasma mali Seemüller & Schneider befunden. |
+| 4.5.2 *Candidatus*Phytoplasma prunorum Seemüller & Schneider [PHYPPR] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Prunus*L. | a. Die Pflanzen stammen von Mutterpflanzen, die einer visuellen Kontrolle unterzogen und als frei von Symptomen von *Candidatus* Phytoplasma prunorum Seemüller & Schneider befunden wurden; undb. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Candidatus* Phytoplasma prunorum Seemüller & Schneider sind, oderii. die Pflanzen wurden auf einer Produktionsfläche angezogen, die während der letzten abgeschlossenen Vegetationsperiode aufgrund visueller Kontrollen als frei von *Candidatus* Phytoplasma prunorum Seemüller & Schneider befunden wurde, und alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet, oderiii. nicht mehr als 1 % der Pflanzen auf der Produktionsfläche wiesen bei visuellen Kontrollen zu geeigneten Zeitpunkten während der letzten Vegetationsperiode Symptome auf, und diese Pflanzen sowie alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet, und eine repräsentative Probe der übrigen, symptomfreien Pflanzen aus den Partien, in denen Pflanzen mit Symptomen gefunden worden waren, wurde getestet und als frei von *Candidatus* Phytoplasma prunorum Seemüller & Schneider befunden. |
+| [tab] |  | [tab] |
+| 4.5.3 *Candidatus*Phytoplasma pyri Seemüller & Schneider [PHYPPY] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Pyrus* L. | a. Die Pflanzen stammen von Mutterpflanzen, die visuell kontrolliert und als frei von Symptomen von *Candidatus* Phytoplasma pyri Seemüller & Schneider befunden wurden; undb. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Candidatus* Phytoplasma pyri Seemüller & Schneider sind, oderii. die Pflanzen wurden auf einer Produktionsfläche angezogen, die während der letzten abgeschlossenen Vegetationsperiode aufgrund visueller Kontrollen als frei von dem Schadorganismus befunden wurde, und alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet; oderc. nicht mehr als 2 % der Pflanzen in der Produktionsfläche wiesen bei visuellen Kontrollen zu geeigneten Zeitpunkten während der letzten Vegetationsperiode Symptome auf, und diese Pflanzen sowie alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet. |
+| 4.5.4 *Candidatus*Phytoplasma solani Quaglino *et al*. [PHYPSO] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Lavandula L.* | a. Die Pflanzen wurden auf einer Produktionsfläche angezogen, die bekanntermassen frei von *Candidatus* Phytoplasma solani Quaglino *et al.* ist; oderb. bei visuellen Kontrollen der Partie in der letzten abgeschlossenen Vegetationsperiode wurden keine Symptome von *Candidatus* Phytoplasma solani Quaglino *et al.* festgestellt; oderc. Pflanzen mit Symptomen von *Candidatus* Phytoplasma solani Quaglino *et al.* wurden entfernt und vernichtet, und die Partie wurde anhand einer repräsentativen Probe der *übrigen* Pflanzen getestet und als frei von dem Schadorganismus befunden. |
+| 4.5.5 *Chrysanthemum* stunt viroid [CSVD00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen Argyranthemum Webb ex Sch.Bip., *Chrysanthemum* L. | Die Pflanzen stammen über drei Vermehrungsgenerationen aus Beständen, die untersucht und als frei von *Chrysanthemum*stunt viroid befunden wurden. |
+| [tab] |  | [tab] |
+| [tab] |  | [tab] |
+| 4.5.6 *Citrus exocortis*viroid [CEVD00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L. | a. Die Pflanzen stammen von Mutterpflanzen, die visuell kontrolliert und als frei von *Citrus exocortis* viroid befunden wurden; undb. die Pflanzen wurden auf einer Produktionsfläche angezogen, die <br>während der letzten abgeschlossenen Vegetationsperiode anhand <br>visueller Kontrollen der Pflanzen zum geeigneten Zeitpunkt für den Nachweis des Schadorganismus als frei von dem Schadorganismus befunden wurde. |
+| 4.5.7 *Citrus tristeza*virus [CTV000] (EU-Isolate) | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Citrus*L., *Fortunella*Swingle, *Poncirus*Raf. und ihre Hybriden | a. Die Pflanzen stammen von Mutterpflanzen, die in den letzten drei Jahren getestet und als frei von *Citrus tristeza* virus befunden wurden; undb. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Citrus tristeza* virus sind, oderii. die Pflanzen wurden auf einer Produktionsfläche angezogen, die während der letzten abgeschlossenen Vegetationsperiode durch Untersuchung einer repräsentativen Probe der Pflanzen zum geeigneten Zeitpunkt für den Nachweis des Schadorganismus als frei von *Citrus tristeza* virus befunden wurde, oderiii. die Pflanzen wurden auf einer Produktionsfläche unter physischem Schutz gegen Vektoren angezogen und durch stichprobenartige Tests der Pflanzen zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus während der letzten abgeschlossenen Vegetationsperiode als frei von *Citrus tristeza* virus befunden, oderiv. bei einem positiven Testergebnis hinsichtlich des Auftretens von *Citrus tristeza* virus in einer Partie wurden alle Pflanzen einzeln untersucht und nicht mehr als 2 % dieser Pflanzen positiv getestet, und die als befallen befundenen Pflanzen wurden entfernt und unverzüglich vernichtet. |
+| 4.5.8 *Impatiens*necrotic spot tospovirus [INSV00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen Begonia x hiemalis Fotsch, Impatiens <br>L. Neu-Guinea-Hybriden | a. Die Pflanzen wurden auf einer Produktionsfläche angezogen, in der eine Überwachung auf relevante Thripse als Vektoren (*Frankliniella occidentalis* Pergande) stattfand, bei deren Nachweis geeignete Behandlungen zur wirksamen Tilgung ihrer Populationen durchgeführt wurden; undb. i. auf der Produktionsflächewurden während der laufenden Vegetationsperiode keine Symptome von *Impatiens* necrotic spot tospovirus festgestellt, oderii. alle Pflanzen auf der Produktionsfläche, die in der laufenden Vegetationsperiode Symptome von *Impatiens* necrotic spot tospovirus aufwiesen, wurden entfernt, und eine repräsentative Probe der zu verbringenden Pflanzen wurde getestet und als frei von *Impatiens* necrotic spot tospovirus befunden. |
+| 4.5.9 Potato spindle tuber viroid [PSTVD0] | *Capsicum annuum*L. | a. Am Erzeugungsort wurden während der abgeschlossenen Vegetationsperiode keine Symptome einer durch Potato spindle tuber viroid verursachten Krankheit festgestellt; oderb. die Pflanzen wurden anhand einer repräsentativen Probe mit geeigneten Methoden amtlich auf Potato spindle tuber viroid getestet und dabei als frei von diesem Schadorganismus befunden. |
+| 4.5.10 Plum pox virus (Sharka) [PPV000] | Pflanzen der folgenden Arten von *Prunus*L., zum Anpflanzen bestimmt, ausser Samen: *Prunus armeniaca*L., *Prunus blireiana*Andre, *Prunus brigantina*Vill., *Prunus cerasifera*Ehrh., *Prunus cistena*Hansen, *Prunus curdica*Fenzl & Fritsch., *Prunus domestica*ssp. *domestica*L., *Prunus domestica*ssp. *insititia*(L.) C.K. Schneid, *Prunus domestica*ssp. *italica*(Borkh.) Hegi., *Prunus dulcis*(Mill.) D. A. Webb, *Prunus glandulosa*Thunb., *Prunus holosericea*Batal., *Prunus hortulana*Bailey, *Prunus japonica*Thunb., *Prunus mandshurica*(Maxim.) Koehne, *Prunus maritima*Marsh., *Prunus mume*Sieb. & Zucc., *Prunus nigra*Ait., *Prunus persica*(L.) Batsch, *Prunus salicina*L., *Prunus sibirica*L., *Prunus simonii*Carr., *Prunus spinosa*L., *Prunus tomentosa*Thunb., *Prunus triloba*Lindl., andere für Plum pox virus anfällige Arten von *Prunus*L. | a. Vegetativ vermehrte Unterlagen von *Prunus*, die von Mutterpflanzen stammen, die in den vorangegangenen fünf Jahren beprobt und getestet und als frei von Plum pox virus befunden wurden; undb. i. das Vermehrungsmaterial wurde in Gebieten erzeugt, die bekanntermassen frei von Plum pox virus sind; oderii. auf der Produktionsfläche wurden während der letzten abgeschlossenen Vegetationsperiode in der hinsichtlich der klimatischen Bedingungen <br>und der Wachstumsbedingungen der Pflanze und der Biologie des Plum pox virus am besten geeigneten Jahreszeit keine Symptome von Plum <br>pox virus festgestellt, und alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet; oderiii. auf nicht mehr als 1 % der Pflanzen auf der Produktionsfläche wurden während der letzten abgeschlossenen Vegetationsperiode in der hinsichtlich der klimatischen Bedingungen und der Wachstumsbedingungen der Pflanze und der Biologie des Plum pox virus am besten geeigneten Jahreszeit Symptome von Plum pox virus festgestellt, und alle in unmittelbarer Nähe befindlichen Pflanzen mit Symptomen wurden entfernt und unverzüglich vernichtet, und eine repräsentative Probe der übrigen, symptomfreien Pflanzen der Partie, in der Pflanzen mit Symptomen gefunden worden waren, wurde getestet und als frei von dem Schadorganismus befunden. Ein repräsentativer Anteil der Pflanzen, die bei visueller Kontrolle keine Symptome von Plum pox virus aufweisen, kann auf der Grundlage einer Bewertung des bei einem Auftreten des Schadorganismus bestehenden Befallsrisikos dieser Pflanzen beprobt und getestet werden. |
+| 4.5.11 Tomato spotted wilt tospovirus [TSWV00] | Zum Anpflanzen bestimmte Pflanzen, ausser Samen *Begonia x hiemalis*Fotsch, *Capsicum annuum*L., *Chrysanthemum*L., *Gerbera*L., *Impatiens*L. Neu-Guinea-Hybriden, *Pelargonium*L. | a. Die Pflanzen wurden auf einer Produktionsfläche angezogen, in der eine Überwachung auf relevante Thripse als Vektoren (*Frankliniella occidentalis* und *Thrips tabaci*) stattfand, bei deren Nachweis geeignete Behandlungen zur wirksamen Tilgung ihrer Populationen durchgeführt wurden; undb. auf der Produktionsfläche wurden während der laufenden Vegetationsperiode keine Symptome von Tomato spotted wilt tospovirus festgestellt; oderc. alle Pflanzen auf der Produktionsfläche, die während der laufenden Vegetationsperiode Symptome von Tomato spotted wilt tospovirus aufwiesen, wurden entfernt, und eine repräsentative Probe der zu verbringenden Pflanzen wurde getestet und als frei von Tomato spotted wilt tospovirus befunden. |
+
+## 5. Zum Anpflanzen bestimmtes forstliches Vermehrungsmaterial, ausser Samen, für die Verwendung im Wald
+
+### 5.1 Visuelle Kontrolle
+
+- 5.1.1
+  Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt Kontrollen und andere Massnahmen durch, um sicherzustellen, dass die Anforderungen hinsichtlich der jeweiligen GNQO und zum Anpflanzen bestimmten Pflanzen erfüllt sind:
+  - a. Forstliches Vermehrungsgut, ausser Saatgut, von *Castanea sativa*Mill. wird bei visuellen Kontrollen auf der Produktionsfläche oder am Erzeugungsort als frei von *Cryphonectria parasitica*befunden;
+  - b. forstliches Vermehrungsgut, ausser Saatgut, von *Pinus*spp. wird bei visuellen Kontrollen auf der Produktionsfläche oder am Erzeugungsort als frei von *Dothistroma pini*, *Dothistroma septosporum*und *Lecanosticta acicola*befunden.
+- 5.1.2 Die visuellen Kontrollen finden einmal im Jahr in der hinsichtlich der klimatischen Bedingungen und der Wachstumsbedingungen der Pflanze und der Biologie der betreffenden Schadorganismen am besten geeigneten Zeit für den Nachweis dieser Schadorganismen statt.
+
+### 5.2 Massnahmen nach Gattung oder Art und Kategorie
+
+- 5.2.1 Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt Kontrollen und alle anderen Massnahmen in Bezug auf die folgenden Gattungen oder Arten durch, um sicherzustellen, dass für:
+- 5.2.1.1 Castanea*sativa*Mill.
+  - a. das forstliche Vermehrungsgut aus Gebieten stammt, die bekanntermassen frei von *Cryphonectria parasitica* sind;
+  - b. am Erzeugungsort oder auf der Produktionsfläche während der letzten abgeschlossenen Vegetationsperiode keine Symptome von *Cryphonectria parasitica*festgestellt wurden; oder
+  - c. forstliches Vermehrungsgut mit Symptomen von *Cryphonectria parasitica* am Erzeugungsort oder auf der Produktionsfläche entfernt wurde und das übrige Material wöchentlich kontrolliert wurde und über einen Zeitraum von mindestens drei Wochen vor der Verbringung des Materials am Erzeugungsort oder auf der Produktionsfläche keine Symptome eines Befalls mit diesem Schadorganismus festgestellt wurden;
+- 5.2.1.2 *Pinus*spp.
+  - a. das forstliche Vermehrungsgut aus Gebieten stammt, die bekanntermassen frei von *Dothistroma pini*, *Dothistroma septosporum* und *Lecanosticta acicola* sind;
+  - b. keine Symptome eines Befalls mit Nadelbräune, verursacht durch *Dothistroma pini*, *Dothistroma septosporum* oder *Lecanosticta acicola*, während der letzten abgeschlossenen Vegetationsperiode am Erzeugungsort oder auf der Produktionsfläche oder in deren unmittelbarer Umbegung festgestellt wurden; oder
+  - c. am Erzeugungsort oder auf der Produktionsfläche geeignete Massnahmen gegen Nadelbräune, verursacht durch *Dothistroma pini*, *Dothistroma septosporum* oder *Lecanosticta aci*cola, durchgeführt wurden und das forstliche Vermehrungsmaterial vor dem Inverkehrbringen visuell kontrolliert und als frei von Symptomen von *Dothistroma pini*, *Dothistroma septosporum* oder *Lecanosticta aci**cola* befunden wurde.
+
+## 6. Gemüsesaatgut
+
+Die folgenden Massnahmen werden in Bezug auf die jeweiligen GNQO und zum Anpflanzen bestimmten Pflanzen durchgeführt. Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt Kontrollen und andere Massnahmen durch, um sicherzustellen, dass die unter dieser Ziffer genannten Voraussetzungen hinsichtlich der jeweiligen GNQO und zum Anpflanzen bestimmten Pflanzen erfüllt sind.
+
+### 6.1. Befall mit Bakterien
+
+| Schadorganismus oder Symptome | Pflanzenart | Massnahmen |
+|---|---|---|
+| 6.1.1 *Clavibacter michiganensis*ssp. *michiganensis*(Smith) Davis *et al*. [CORBMI] | *Solanum lycopersicum* L. | a. Das Saatgut wurde durch eine geeignete Säureextraktionsmethode oder eine gleichwertige Methode gewonnen;undb. i. das Saatgut stammt aus Gebieten, die bekanntermassen frei von *Clavibacter michiganensis* ssp. *michiganensis* (Smith) Davis *et al.*sind;oderii. bei visuellen Kontrollen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der abge­ schlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Clavibacter michiganensis*ssp. *michiganensis* (Smith) Davis *et al.* verursachten Krankheit festgestellt;oderiii. das Saatgut wurde anhand einer repräsentativen Probe mit geeigneten Methoden amtlich auf *Clavibacter michiganensis* ssp. *michiganensis* (Smith) Davis *et al.* getestet und dabei als frei von dem Schadorganismus befunden. |
+| 6.1.2 *Xanthomonas axonopodis pv.*phaseoli (Smith) Vauterin *et al*. [XANTPH] | *Phaseolus vulgaris*L. | a. Das Saatgut stammt aus Gebieten, die bekanntermassen frei von *Xanthomonas axonopodis* pv. *phaseoli* (Smith) Vauterin *et al.* sind;oderb. der Feldbestand, von dem die Samen geerntet wurden, wurde zu geeigneten Zeitpunkten während der Vegetationsperiode visuell kontrolliert und als frei von *Xanthomonas axonopodis* pv. *phaseoli* (Smith) Vauterin *et al.* befunden;oderc. eine repräsentative Probe der Samen wurde getestet und dabei als frei von *Xanthomonas axonopodis* pv. *phaseoli* (Smith) *Vauterin et al.*befunden. |
+| 6.1.3 *Xanthomonas fuscans*subsp.*fuscans*Schaad *et al*. [XANTFF] | *Phaseolus vulgaris*L. | a. Das Saatgut stammt aus Gebieten, die bekanntermassen frei von *Xanthomonas fuscans* subsp. *fuscans* Schaad *et al.* sind;oderb. der Feldbestand, von dem die Samen geerntet wurden, wurde zu geeigneten Zeitpunkten während der Vegetationsperiode visuellen Kontrollen unterzogen und als frei von *Xanthomonas fuscans* subsp. *fuscans* Schaad *et al.* befunden;oderc. eine repräsentative Probe der Samen wurde untersucht und dabei als frei von *Xanthomonas fuscans* subsp. *fuscans* Schaad *et al.* befunden. |
+| 6.1.4 *Xanthomonas euvesicatoria*Jones *et al*. [XANTEU] | Capsicum annuum L. | a. Das Saatgut stammt aus Gebieten, die bekanntermassen frei von *Xanthomonas euvesicatoria* Jones *et al.* sind;oderb. bei visuellen Kontrollen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Xanthomonas euvesicatoria* Jones *et al.* verursachten Krankheit festgestellt;oderc. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden, gegebenenfalls nach einer geeigneten Behandlung, amtlich auf *Xanthomonas euvesicatoria* Jones *et al.* getestet und dabei als frei von *Xanthomonas euvesicatoria*Jones *et al.* befunden. |
+| 6.1.5 *Xanthomonas euvesicatoria*Jones *et al*. [XANTEU] | *Solanum lycopersicum*L. | a. Die Samen wurden durch eine geeignete Säureextraktionsmethode gewonnen; undb. die Samen stammen aus Gebieten, die bekanntermassen frei von *Xanthomonas euvesicatoria* Jones *et al.* sind;oderc. i. bei visuellen Kontrollen zu geeigneten Zeitpunkten für den Nachweis des Schädlings während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Xanthomonas euvesicatoria*Jones *et al.* verursachten Krankheit festgestellt;oderii. die Samen wurden anhand einer repräsentativen Probe mit <br>geeigneten Methoden, gegebenenfalls nach einer geeigneten Behandlung, amtlich auf *Xanthomonas euvesicatoria* Jones *et al.*getestet und dabei a<br>ls frei von *Xanthomonas euvesicatoria*Jones *et al.* <br>befunden. |
+| 6.1.6 *Xanthomonas gardneri <br>*(ex Šutič 1957) Jones *et al*. [XANTGA] | *Capsicum annuum*L. | a. Das Saatgut stammt aus Gebieten, die bekanntermassen frei von *Xanthomonas gardneri* (ex Šutič) Jones *et al.* sind;oderb. bei visuellen Kontrollen zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Xanthomonas gardneri* (ex Šutič) Jones *et al.* verursachten Krankheit festgestellt;oderc. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden, gegebenenfalls nach einer geeigneten Behandlung, amtlich auf *Xanthomonas gardneri* (ex Šutič) Jones *et al.* getestet und dabei als frei von *Xanthomonas gardneri*(ex Šutič) Jones *et al.* befunden. |
+| 6.1.7 *Xanthomona**s gardneri <br>*(ex Šutič 1957) Jones *et al*. [XANTGA] | *Solanum lycopersicum*L. | a. Die Samen wurden durch eine geeignete Säureextraktionsmethode gewonnen; undb. die Samen stammen aus Gebieten, die bekanntermassen frei von *Xanthomonas gardneri* (ex Šutič) Jones *e**t al.* sind;oderc. i. bei visuellen Kontrollen zu geeigneten Zeitpunkten während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Xanthomonas gardneri* (ex Šutič) Jones *et al.* verursachten Krankheit festgestellt;oderii. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden, gegebenenfalls nach einer geeigneten Behandlung, amtlich auf *Xanthomonas gardneri* (ex Šutič) Jones *et al.* getestet und dabei als frei von *Xanthomon**as gardneri* (ex Šutič) Jones *et al.* befunden. |
+| 6.1.8 *Xanthomonas perforans*Jones *et al*. [XANTPF] | *Capsicum annuum* L. | a. Das Saatgut stammt aus Gebieten, die bekanntermassen frei von *Xanthomonas perforans*Jones *et al.* sind;oderb. bei visuellen Kontrollen zu geeigneten Zeitpunkten während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Xanthomonas perforans* Jones *et al.* verursach­ ten Krankheit festgestellt;oderc. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden, gegebenenfalls nach einer geeigneten Behandlung, amtlich auf *Xanthomonas perforans* Jones *et al.* getestet und dabei als frei von *Xanthomonas perforans*Jones *et al.* befunden. |
+| 6.1.9 *Xanthomonas perforans* Jones *et al.* [XANTPF] | *Solanum*lycopersicum L. | a. Die Samen wurden durch eine geeignete Säureextraktionsmethode gewonnen; undb. die Samen stammen aus Gebieten, die bekanntermassen frei von *Xanthomonas perforans*Jones *et al.* sind;oderc. i. bei visuellen Kontrollen zu geeigneten Zeitpunkten während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Xanthomonas perforans* Jones *et al.* verursachten Krankheit festgestellt;oderii. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden, gegebenenfalls nach einer geeigneten Behandlung, amtlich auf *Xanthomonas perforans* Jones *et al.* getestet und dabei als frei von*Xanthomonas perforans*Jones *et al.* befunden. |
+| 6.1.10 *Xanthomonas vesicatoria*(ex Doidge) Vauterin *et al*. [XANTVE] | *Capsicum annuum*L. | a. Die Samen stammen aus Gebieten, die bekanntermassen frei von *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* sind;oderb. bei visuellen Kontrollen zu geeigneten Zeitpunkten während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Xanthomonas vesicatoria* <br>(ex Doidge) Vauterin *et al.* verursachten Krankheit festgestellt;oderc. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden, gegebenenfalls nach einer geeigneten Behandlung, amtlich auf *Xanthomonas vesicatoria*(ex Doidge) Vauterin *et al.* getestet und dabei als frei von *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* befunden. |
+| 6.1.11 *Xanthomonas vesicatoria*(ex Doidge) Vauterin *et al*. [XANTVE] | *Solanum lycopersicum* L. | a. Die Samen wurden durch eine geeignete Säureextraktionsmethode gewonnen; undb. die Samen stammen aus Gebieten, die bekanntermassen frei von *Xanthomonas vesicatoria*(ex Doidge) Vauterin *et al.* sind;oderc. i. bei visuellen Kontrollen zu geeigneten Zeitpunkten während der abgeschlossenen Vegetationsperiode der Pflanzen auf der Vermehrungsfläche wurden keine Symptome einer durch *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* verursachten Krankheit festgestellt;oderii. die Samen wurden anhand einer repräsentativen Probe mit geeigneten Methoden, gegebenenfalls nach einer geeigneten Behandlung, amtlich auf *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* getestet und dabei als frei von *Xanthomonas vesicatoria* (ex Doidge) Vauterin *et al.* befunden. |
+
+### 6.2 Befall mit Insekten und Milben
+
+| Schadorganismus oder Symptome | Pflanzenart | Massnahmen |
+|---|---|---|
+| 6.2.1 *Acanthoscelides obtectus* (Say) [ACANOB] | *Phaseolus coccineus*L., *Phaseolus vulgaris*L. | a. Eine repräsentative Probe des Saatguts wurde zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus, gegebenenfalls nach einer geeigneten Behandlung, einer visuellen Kontrolle unterzogen; undb. das Saatgut wurde als frei von *Acanthoscelides obtectus* (Say) befunden. |
+| 6.2.2 *Bruchus pisorum* (Linnaeus) [BRCHPI] | *Pisum sativum*L. | a. Eine repräsentative Probe des Saatguts wurde zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus, gegebenenfalls nach einer geeigneten Behandlung, einer visuellen Kontrolle unterzogen; undb. das Saatgut wurde als frei von *Bruchus pisorum* (L.) befunden. |
+| 6.2.3 *Bruchus rufimanus* Boheman [BRCHRU] | *Vicia faba*L. | a. Eine repräsentative Probe des Saatguts wurde zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus, gegebenenfalls nach einer geeigneten Behandlung, einer visuellen Kontrolle unterzogen; undb. das Saatgut wurde als frei von *Bruchus rufimanus* Boheman befunden. |
+
+### 6.3 Befall mit Nematoden
+
+| Schadorganismus oder Symptome | Pflanzenart | Massnahmen |
+|---|---|---|
+| 6.3.1 *Ditylenchus dipsaci*(Kuehn) Filipjev [DITYDI] | *Allium cepa*L., *Allium porrum*L. | a. Der Feldbestand wurde seit dem Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert, und dabei wurden keine Symptome von *Ditylenchus dipsaci* (Kuehn) Filipjev festgestellt;oderb. die geernteten Samen wurden nach Labortests an einer repräsentativen Probe als frei von *Ditylenchus dipsaci* (Kuehn) Filipjev befunden;oderc. das Pflanzgut wurde einer geeigneten chemischen oder physikalischen Behandlung gegen *Ditylenchus dipsaci* (Kuehn) Filipjev unterzogen, und nach Labortests an einer repräsentativen Probe wurden die Samen als frei von diesem Schadorganismus befunden. |
+
+### 6.4 Befall mit Viren, Viroiden, virusähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Massnahmen |
+|---|---|---|
+| 6.4.1 Pepino mosaic virus [PEPMV0] | *Solanum lycopersicum*L. | a. Die Samen wurden durch eine geeignete Säureextraktionsmethode oder eine gleichwertige Methode gewonnen; undb. i. die Samen stammen aus Gebieten, in denen Pepino mosaic virus bekanntermassen nicht vorkommt; oderii. an den Pflanzen im Vermehrungsbetrieb wurden in der abgeschlossenen Vegetationsperiode keine Symptome einer durch Pepino mosaic virus verursachten Krankheit festgestellt; oderiii. die Samen wurden anhand einer repräsentativen Probe nach geeigneten Methoden amtlich auf Pepino mosaic virus getestet und dabei als frei von dem Schadorganismus befunden. |
+| 6.4.2 Potato spindle tuber viroid [PSTVD0] | *Capsicum annuum*L., <br>*Solanum lycopersicum*L. | a. Die Samen stammen aus Gebieten, in denen Potato spindle tuber viroid bekanntermassen nicht vorkommt; oderb. im Vermehrungsbetrieb wurden an den Pflanzen in der abgeschlossenen Vegetationsperiode keine Symptome einer durch Potato spindle tuber viroid verursachten Krankheit festgestellt; oderc. die Samen wurden anhand einer repräsentativen Probe nach geeigneten Methoden amtlich auf Pepino spindle tuber viroid getestet und dabei als frei von dem Schadorganismus befunden. |
+
+## 7. Pflanzkartoffeln
+
+### 7.1 Die zuständige amtliche Stelle oder gegebenenfalls der Betrieb unter amtlicher Überwachung <br>der zuständigen amtlichen Stelle führt Kontrollen und andere Massnahmen durch, um sicherzustellen, <br>dass die unter dieser Ziffer genannten Voraussetzungen hinsichtlich der jeweiligen GNQO und zum Anpflanzen <br>bestimmten Pflanzen erfüllt sind.
+
+| Schadorganismen oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 7.1.1 Anzeichen von Virosen | *Solanum tuberosum* L. | Bei amtlichen Kontrollen der direkten Nachkommenschaft darf die Anzahl der Pflanzen, die Symptome aufweisen, den in Anhang 3 genannten Prozentsatz nicht überschreiten. |
+| 7.1.2 Schwarzbeinigkeit <br>(*Dickeya*Samson *et al*. *spp*. [1DICKG]; *Pectobacterium*Waldee emend. Hauben *et al*. spp. [1PECBG]) | *Solanum tuberosum*L. | a. Vorstufenpflanzgut von Kartoffeln: Amtliche Inspektionen ergeben, dass es von Mutterpflanzen stammt, die frei von *Dickeya* Samson *et al.* spp. und *Pectobacterium* Waldee emend. Hauben *et al.* spp. sind.b. Alle Kategorien: Der Vermehrungsbestand wurde amtlichen Feldbesichti­ gungen durch zuständige amtliche Stelle unterzogen. |
+| 7.1.3 *Candidatus*Liberibacter solanacearum Liefting *et al*. [LIBEPS] | *Solanum tuberosum*L. | a. Vorstufenpflanzgut von Kartoffeln: Amtliche Inspektionen ergeben, <br>dass es von Mutterpflanzen stammt, die frei von *Candidatus* Liberibacter solanacearum Liefting *et al.* sind.b. Alle Kategorien:i. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von *Candidatus* Liberibacter solanacearum Liefting *et al.* sind, unter Berücksichtigung des möglichen Auftretens der Vektoren;oderii. bei den von zuständigen amtlichen Stelle durchgeführten amtlichen Feldbesichtigungen der Vermehrungsflächen wurden seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von *Candidatus* Liberibacter solanacearum Liefting *et al.* festgestellt. |
+| 7.1.4 *Candidatus*Phytoplasma solani Quaglino *et al*. [PHYPSO] | *Solanum tuberosum*L. | a. Vorstufenpflanzgut von Kartoffeln: Amtliche Inspektionen ergeben, dass es von Mutterpflanzen stammt, die frei von *Candidatus* Phytoplasma solani Quaglino *et al.* sind.b. Alle Kategorien:i. auf der Vermehrungsfläche wurden bei amtlichen Feldbesichtigungen seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von *Candidatus* Phytoplasma solani Quaglino *et al.* festgestellt;oderii. alle Pflanzen auf der Vermehrungsfläche, die Symptome aufwiesen, wurden mit ihren Tochterknollen entfernt und vernichtet, und bei allen Beständen, in deren Aufwuchs Symptome festgestellt worden waren, wurden Knollen aus jeder Partie amtlichen Nacherntetests unterzogen zur Bestätigung, dass sie frei von *Candidatus* Phytoplasma solani Quaglino *et al* sind. |
+| 7.1.5 *Ditylenchus destructor*Thorne [DITYDE] | *Solanum tuberosum*L. | Die zuständige amtliche Stelle hat eine amtliche Inspektion der Partien vorgenommen und bestätigt, dass die betreffenden Bestimmungen in Anhang 3 eingehalten werden. |
+| 7.1.6 Wurzeltöterkrankheit, verursacht durch *Thanatephorus cucumeris*(A.B. Frank) Donk [RHIZSO] | *Solanum tuberosum*L. | Die zuständige amtliche Stelle hat eine amtliche Inspektion der Partien vorgenommen und bestätigt, dass die betreffenden Bestimmungen in Anhang 3 eingehalten werden. |
+| 7.1.7 Pulverschorf, verursacht durch *Spongospora subterranea*(Wallr.) Lagerh. [SPONSU] | *Solanum tuberosum*L. | Die zuständige amtliche Stelle hat eine amtliche Inspektion der Partien vorgenommen und bestätigt, dass die betreffenden Bestimmungen in Anhang 3 eingehalten werden. |
+| 7.1.8 Mosaiksymptome, verursacht durch VirenundSymptome, verursacht durch Blattrollvirus der Kartoffel [PLRV00] | *Solanum tuberosum*L. | a. Vorstufenpflanzgut von Kartoffeln: Es stammt von Mutterpflanzen, die frei von Kartoffelvirus A, Kartoffelvirus M, Kartoffelvirus S, Kartoffelvirus X, Kartoffelvirus Y und Blattrollvirus sind.<br>Wenn Methoden der Mikrovermehrung angewandt werden, wird durch amtliche Tests oder Tests unter amtlicher Überwachung an der Mutterpflanze festgestellt, ob diese Voraussetzung erfüllt ist.<br>Wenn Methoden der klonalen Selektion angewandt werden, wird durch amtliche Tests oder Tests unter amtlicher Überwachung am Klonbestand festgestellt, ob diese Voraussetzung erfüllt ist.b. Alle Kategorien: Der Vermehrungsbestand wurde einer amtlichen Feld­ besichtigung durch die zuständigen amtliche Stelle unterzogen. |
+| 7.1.9 Potato spindle tuber viroid [PSTVD0] | *Solanum tuberosum*L. | a. Klonbestand: Amtliche Tests oder Tests unter amtlicher Überwachung haben ergeben, dass er von Mutterpflanzen stammt, die frei von Potato spindle tuber viroid sind.b. Vorstufenpflanzgut und Basispflanzgut von Kartoffeln:Es wurden keine Symptome von Potato spindle tuber viroid festgestellt; oderin jeder Partie wurden Knollen amtlichen Nacherntetests unterzogen und als frei von Potato spindle tuber viroid befunden.c. Zertifizierte Pflanzkartoffeln: Bei amtlichen visuellen Kontrollen wurde festgestellt, dass sie frei von dem Schadorganismus sind, und sobald Symptome auf einen Befall hindeuten, werden Tests durchgeführt. |
+
+### 7.2 Zusätzlich führen die zuständigen amtlichen Stellen Feldbesichtigungen durch, um sicherzustellen, dass die für <br>das Auftreten von GNQO im Vermehrungsbestand geltenden Schwellenwerte gemäss der folgenden Tabelle nicht überschritten werden.
+
+| Schadorganismen oder Symptome | Pflanzenart | Schwellenwert für wachsende Pflanzen für Kartoffel-Vorstu­ fenpflanzgut | Schwellenwert für wachsende Pflanzen für Kartoffel-Ba­ sispflanzgut | Schwellenwert für wachsende Pflanzen für zertifizierte Pflanzkartoffeln |
+|---|---|---|---|---|
+| 7.2.1 Schwarzbeinigkeit (*Dickeya*Samson *et al*. *spp*. [1DICKG]; *Pectobacterium*Waldee emend. Hauben *et al*. spp. [1PECBG]) | *Solanum tuberosum*L. | 0 % | 1,0 % | 4,0 % |
+| 7.2.2 *Candidatus*Liberibacter solanacearum Liefting *et al*. [LIBEPS] | *Solanum tuberosum*L. | 0 % | 0 % | 0 % |
+| 7.2.3 *Candidatus*Phytoplasma solani Quaglino *et al*. [PHYPSO] | *Solanum tuberosum*L. | 0 % | 0 % | 0 % |
+| 7.2.4 Mosaiksymptome, verursacht durch VirenundSymptome, verursacht durch Blattrollvirus der Kartoffel [PLRV00] | *Solanum tuberosum*L. | 0,1 % | 0,8 % | 6,0 % |
+| 7.2.5 Potato spindle tuber viroid [PSTVD0] | *Solanum tuberosum*L. | 0 % | 0 % | 0 % |
+
+## 8. Saatgut von Öl- und Faserpflanzen zur Verwendung in der landwirtschaftlichen Produktion
+
+### 8.1 Feldbesichtigung
+
+- 8.1.1 Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle besichtigt den Feldbestand, von dem das Saatgut von Öl- und Faserpflanzen erzeugt wird, um sicherzustellen, dass die für das Auftreten von GNQO geltenden Schwellenwerte gemäss der folgenden Tabelle nicht überschritten werden:
+
+| Schadorganismen oder Symptome | Pflanzenart | Schwellenwert für die Erzeugung von Vorstufensaatgut | Schwellenwert für die Erzeugung von Basissaatgut | Schwellenwert für die Erzeugung von zertifiziertem Saatgut |
+|---|---|---|---|---|
+| 8.1.1 *Plasmopara halstedii* (Farlow) Berlese & de Toni [PLASHA] | *Helianthus annuus* L. | 0 % | 0 % | 0 % |
+
+Die zuständige amtliche Stelle kann Inspektoren, die keine Unternehmer sind, ermächtigen, die Feldbesichtigungen in ihrem Auftrag und unter ihrer amtlichen Überwachung durchzuführen.
+
+- 8.1.2 Die Feldbesichtigungen werden durchgeführt, wenn Zustand und Entwicklungsstand des Feldbestands eine angemessene Besichtigung erlauben. Pro Jahr wird mindestens eine Feldbesichtigung zu dem am besten geeigneten Zeitpunkt für den Nachweis der betreffenden GNQO durchgeführt.
+- 8.1.3 Die zuständige amtliche Stelle legt die Grösse, die Anzahl und die Verteilung der zu besichtigenden Feldabschnitte nach geeigneten Methoden fest. Der von der zuständigen amtlichen Stelle zu besichtigende Anteil der Feldbestände zur Saatguterzeugung beträgt mindestens 5 Prozent.
+
+### 8.2 Beprobung und Untersuchung von Saatgut von Öl- und Faserpflanzen
+
+- 8.2.1
+  Die zuständige amtliche Stelle:
+  - a. nimmt amtlich Proben von Partien von Saatgut von Öl- und Faserpflanzen;
+  - b. ermächtigt Saatgutprobenehmer zur Probenahme in ihrem Auftrag und unter ihrer amtlichen Überwachung;
+  - c. vergleicht die von ihr selbst gezogenen Proben mit den aus derselben Saatgutpartie von den Saatgutprobenehmern unter amtlicher Überwachung gezogenen Proben;
+  - d. überwacht die Tätigkeit der unter Buchstabe b genannten Saatgutprobenehmer.
+- 8.2.2 Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung nimmt eine Beprobung und Untersuchung des Saatguts von Öl- und Faserpflanzen nach neuesten internationalen Methoden vor. Ausser bei automatischer Probenahme nimmt die zuständige amtliche Stelle eine Kontrollbeprobung eines Anteils von mindestens 5 Prozent der zur Zertifizierung angemeldeten Saatgutpartien vor. Dieser Prozentsatz wird so gleichmässig wie möglich auf alle natürlichen und juristischen Personen, die Saatgut zur Zertifizierung anmelden, sowie auf die eingereichten Arten verteilt, kann jedoch zur Beseitigung konkreter Zweifel auch gezielt ausgewählt werden.
+- 8.2.3 Bei automatischer Probenahme werden geeignete Verfahren angewandt, und sie wird amtlich überwacht.
+- 8.2.4 Bei der Prüfung des Saatguts zur Zertifizierung und der Prüfung von Handelssaatgut werden die Proben aus homogenen Partien gezogen. Für die Gewichte der Partien und Proben gelten die Angaben in der Tabelle in Anhang 4 Kapitel C Ziffer 1 der Saat- und Pflanzgut-Verordnung des WBF vom 7. Dezember 1998[^21].
+
+### 8.3 Zusätzliche Massnahmen bei Saatgut von Öl- und Faserpflanzen
+
+Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt die folgenden zusätzlichen Inspektionen und andere Massnahmen durch, um sicherzustellen, dass die Voraussetzungen hinsichtlich der jeweiligen GNQO und zum Anpflanzen bestimmten Pflanzen erfüllt sind:
+
+- 8.3.1
+  Massnahmen in Bezug auf Saatgut von *Helianthus annuus* L. zur Verhütung des Auftretens von *Plasmopora halstedii*:
+  - a. Die Samen von *Helianthus annuus* L. stammen aus Gebieten, die bekanntermassen frei von *Plasmopara halstedii* sind; oder
+  - b. auf der Vermehrungsfläche wurden bei mindestens zwei Inspektionen zu geeigneten Zeitpunkten während der Vegetationsperiode keine Symptome von *Plasmopara halstedii* festgestellt; oder
+  - c. i. auf der Vermehrungsfläche wurden zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der Vegetationsperiode mindestens zwei Feldbesichtigungen durchgeführt; und
+  - ii. bei den Feldbesichtigungen wiesen nicht mehr als 5 Prozent der Pflanzen Symptome von *Plasmopara halstedii* auf, und alle Pflanzen mit Symptomen von *Plasmopara halstedii* wurden nach der Inspektion entfernt und unverzüglich vernichtet; und
+  - iii. bei der abschliessenden Inspektion wurden keine Pflanzen mit Symptomen von *Plasmopara halstedii* gefunden; oder
+  - d. i. auf der Vermehrungsfläche wurden zu geeigneten Zeitpunkten während der Vegetationsperiode mindestens zwei Feldbesichtigungen durchgeführt; und
+  - ii. alle Pflanzen mit Symptomen von *Plasmopara halstedii* wurden nach der Inspektion entfernt und unverzüglich vernichtet; und
+  - iii. bei der abschliessenden Inspektion wurden keine Pflanzen mit Symptomen von *Plasmopara halstedii* gefunden, und eine repräsentative Probe aus jeder Partie wurde getestet und als frei von *Plasmopara halstedii* befunden, oder die Samen wurden einer geeigneten Behandlung unterzogen, die nachweislich gegen alle bekannten Stämme von *Plasmopara halstedii* (Farlow) Berlese & de Toni wirksam ist.
+- 8.3.2
+  Massnahmen in Bezug auf Saatgut von *Helianthus annuus* L. und *Linum usitatissimum* L. zur Verhütung des Auftretens von *Botrytis cinerea*:
+  - a. Eine zugelassene Saatgutbehandlung gegen *Botrytis cinerea* wurde durchgeführt; oder
+  - b. die Toleranzschwelle für Saatgut wird nicht überschritten, wie Labortests einer repräsentativen Probe bestätigen.
+- 8.3.3
+  Massnahmen in Bezug auf Saatgut von *Glycine max* (L.) Merryl zur Verhütung des Auftretens von *Diaporthe caulivora* (*Diaporthe phaseolorum* var. *caulivora*):
+  - a. Eine zugelassene Saatgutbehandlung gegen *Diaporthe caulivora* (*Diaporthe phaseolorum* var. *caulivora*) wurde durchgeführt; oder
+  - b. die Toleranzschwelle für Saatgut wird nicht überschritten, wie Labortests einer repräsentativen Probe bestätigen.
+- 8.3.4
+  Massnahmen in Bezug auf Saatgut von *Glycine max* (L.) Merryl zur Verhütung des Auftretens von *Diaporthe* var. *sojae*:
+  - a. Eine zugelassene Saatgutbehandlung gegen *Diaporthe* var. *sojae* wurde durchgeführt; oder
+  - b. die Toleranzschwelle für Saatgut wird nicht überschritten, wie Labortests einer repräsentativen Probe bestätigen.
+- 8.3.5
+  Massnahmen in Bezug auf *Linum usitatissimum* L. zur Verhütung des Auftretens von *Alternaria linicola*:
+  - a. Eine zugelassene Saatgutbehandlung gegen *Alternaria linicola* wurde durchgeführt; oder
+  - b. die Toleranzschwelle für Saatgut wird nicht überschritten, wie Labortests einer repräsentativen Probe bestätigen.
+- 8.3.6
+  Massnahmen in Bezug auf Saatgut von *Linum usitatissimum* L. zur Verhütung des Auftretens von *Boeremia exigua* var. *linicola*:
+  - a. Eine zugelassene Saatgutbehandlung gegen *Boeremia exigua* var. *linicola* wurde durchgeführt; oder
+  - b. die Toleranzschwelle für Saatgut wird nicht überschritten, wie Laboruntersuchungen einer repräsentativen Probe zeigen.
+- 8.3.7
+  Massnahmen in Bezug auf Saatgut von *Linum usitatissimum* L. zur Verhütung des Auftretens von *Colletotrichum lini*:
+  - a. Eine zugelassene Saatgutbehandlung gegen *Colletotrichum lini* wurde durchgeführt; oder
+  - b. die Toleranzschwelle für Saatgut wird nicht überschritten, wie Laboruntersuchungen einer repräsentativen Probe zeigen.
+- 8.3.8
+  Massnahmen in Bezug auf Saatgut von *Linum usitatissimum* L. zur Verhütung des Auftretens von *Fusarium* (anamorphe Gattung), ausser *Fusarium oxysporum* f. sp. *albedinis* (Kill. & Maire) W.L. Gordon und *Fusarium circinatum* Nirenberg & O’Donnell:
+  - a. Eine zugelassene Saatgutbehandlung gegen *Fusarium* (anamorphe Gattung), ausser *Fusarium oxysporum* f. sp. *albedinis* (Kill. & Maire) W.L. Gordon und *Fusarium circinatum* Nirenberg & O’Donnell, wurde durchgeführt; oder
+  - b. die Toleranzschwelle für Saatgut wird nicht überschritten, wie Labortests einer repräsentativen Probe bestätigen.
+
+## 9. Zum Anpflanzen bestimmtes Vermehrungsmaterial und Pflanzgut von Gemüse, ausser Samen
+
+- 9.1
+  Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt Kontrollen und andere Massnahmen durch, um sicherzustellen, dass:
+  - a. die Pflanzen zumindest bei visueller Kontrolle praktisch frei von den in der Tabelle unter diesem Punkt aufgeführten Schadorganismen, d. h. der betreffenden Gattung oder Art, erscheinen;
+  - b. Pflanzen mit sichtbaren Anzeichen oder Symptomen eines Befalls mit den in den Tabellen unter diesem Punkt aufgeführten Schadorganismen in der Aufwuchsphase nach deren Auftreten unverzüglich angemessen behandelt oder gegebenenfalls entfernt wurden;
+  - c. im Fall von Schalotten- und Knoblauchknollen die Pflanzen direkt von Material stammen, das in der Aufwuchsphase kontrolliert und für praktisch frei von allen in den Tabellen unter diesem Punkt aufgeführten Schadorganismen befunden wurde.
+- 9.2 Zusätzlich führt die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle Kontrollen und andere Massnahmen durch, um sicherzustellen, dass die in der folgenden Tabelle genannten Voraussetzungen hinsichtlich der jeweiligen GNQO und zum Anpflanzen bestimmten Pflanzen erfüllt sind:
+
+### 9.2.1 Befall mit Bakterien
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 9.2.1.1 *Clavibacter michiganensis*ssp. *michiganensis*(Smith) Davis *et al*. [CORBMI] | *Solanum lycopersicum*L. | Die Pflanzen wurden aus Samen gezogen, die die Voraussetzungen in Anhang 4 Ziffer 6 erfüllen und durch geeignete Hygienemassnahmen befallsfrei gehalten wurden. |
+| 9.2.1.2 *Xanthomonas euvesicatoria*Jones *et al*. [XANTEU] | *Capsicum annuum*L., <br>*Solanum lycopersicum*L. | a. Die Jungpflanzen wurden aus Samen gezogen, die die für Gemüsesaatgut geltenden Voraussetzungen in Ziffer 6 erfüllen; undb. die Jungpflanzen wurden unter angemessenen Hygienebedingungen gehalten, um einen Befall zu verhüten. |
+| 9.2.1.3 *Xanthomonas gardneri <br>*(ex Šutič 1957) Jones *et* *al* [XANTGA] | *Capsicum annuum*L., <br>*Solanum lycopersicum*L. | a. Die Jungpflanzen wurden aus Samen gezogen, die die für Gemüsesaatgut geltenden Voraussetzungen in Ziffer 6 erfüllen; undb. die Jungpflanzen wurden unter angemessenen Hygienebedingungen gehalten, um einen Befall zu verhüten. |
+| 9.2.1.4 *Xanthomonas perforans*Jones <br>*et al*. [XANTPF] | *Capsicum annuum*L., *Solanum lycopersicum*L. | a. Die Jungpflanzen wurden aus Samen gezogen, die die für Gemüsesaatgut geltenden Voraussetzungen in Ziffer 6 erfüllen; undb. die Jungpflanzen wurden unter angemessenen Hygienebedingungen gehalten, um einen Befall zu verhüten. |
+| 9.2.1.5 *Xanthomonas vesicatoria <br>*(ex Doidge) Vauterin *et al*. [XANTVE] | *Capsicum annuum*L., *Solanum lycopersicum*L. | a. Die Jungpflanzen wurden aus Samen gezogen, die die für Gemüsesaatgut geltenden Voraussetzungen in Ziffer 6 erfüllen; undb. die Jungpflanzen wurden unter geeigneten Hygienebedingungen gehalten, um einen Befall zu verhüten. |
+
+### 9.2.2 Befall mit Pilzen und Oomyceten
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 9.2.2.1 *Fusarium*Link (anamorphe Gattung) [1FUSAG], ausser *Fusarium oxysporum*f. sp. *albedinis*(Kill. & Maire) W.L. Gordon [FUSAAL] und *Fusarium circinatum*Nirenberg & O’Donnell [GIBBCI] | *Asparagus officinalis*L. | a. i. Der Feldbestand wurde zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus während der Vegetationsperiode visuell kontrolliert; eine repräsentative Probe der Pflanzen wurde gerodet, und es wurden keine Symptome von *Fusarium* Link festgestellt; oderii. der Feldbestand wurde mindestens zweimal zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der Vegetationsperiode visuell kontrolliert, und Pflanzen mit Symptomen von *Fusarium* Link wurden unverzüglich entfernt, sodass bei der abschliessenden Feldbesichtigung keine Symptome festgestellt wurden; undb. die Wurzelkronen wurden vor dem Verbringen visuell kontrolliert, und es wurden keine Symptome von *Fusarium* Link festgestellt. |
+| 9.2.2.2 *Helicobasidium brebissonii*(Desm.) Donk [HLCBBR] | *Asparagus officinalis*L. | a. i. Der Feldbestand wurde zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus in der Vegetationsperiode visuell kontrolliert; eine repräsentative Probe der Pflanzen wurde gerodet, und es wurden keine Symptome von *Helicobasidium brebissonii* (Desm.) Donk festgestellt; oderii. der Feldbestand wurde mindestens zweimal zu geeigneten Zeitpunkten für den Nachweis des Schadorganismus während der Vegetationsperiode visuell kontrolliert, und Pflanzen, die Symptome von *Helicobasidium brebissonii* (Desm.) Donk aufwiesen, wurden unverzüglich entfernt, sodass bei der abschliessenden Feldbesichtigung keine Symptome festgestellt wurden;undb. die Wurzelkronen wurden vor dem Verbringen visuell kontrolliert, und es wurden keine Symptome von *Helicobasidium brebissonii* (Desm.) Donk festgestellt. |
+| 9.2.2.3 *Stromatinia cepivora*Berk. [SCLOCE] | *Allium cepa*L., <br>*Allium fistulosum*L., <br>*Allium porrum*L. | a. Die Pflanzen sind in Kulturgefässen gezogene Jungpflanzen, die auf einem von *Stromatinia cepivora* Berk. freien Substrat gewachsen sind; oderb. i. – der Feldbestand wurde zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus während der Vegetationsperiode visuell kon­ trolliert, und es wurden keine Symptome von *Stromatinia cepivora* Berk. festgestellt;oder– der Feldbestand wurde zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus in der Vegetationsperiode visuell kontrolliert, und Pflanzen, die Symptome von *Stromatinia cepivora* Berk. aufwiesen, wurden unverzüglich entfernt, sodass bei der abschliessenden Feldbesichtigung keine Symptome festgestellt wurden;undii. die Pflanzen oder Pflanzen-Sets wurden vor dem Verbringen visuell kontrolliert, und es wurden keine Symptome von *Stromatinia cepivora* Berk. festgestellt. |
+| 9.2.2.4 *Stromatinia*cepivora Berk. [SCLOCE] | *Allium sativum* L. | a. i. Der Feldbestand wurde zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus während der Vegetationsperiode visuell kontrolliert, und es wurden keine Symptome von *Stromatinia cepivora* Berk. festgestellt;oderii. der Feldbestand wurde während der Vegetationsperiode zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert, und Pflanzen mit Symptomen von *Stromatinia cepivora* Berk. wurden unverzüglich entfernt, sodass bei der abschliessenden Feldbesichtigung keine Symptome festgestellt wurden;undb. die Pflanzen wurden vor dem Verbringen visuell kon­ trolliert, und es wurden keine Symptome von *Stromatinia cepivora* Berk. festgestellt. |
+| 9.2.2.5 *Verticillium dahliae* Kleb. [VERTDA] | *Cynara cardunculus* L. | a. Mutterpflanzen stammen von pathogengetestetem Material; undb. die Pflanzen wurden auf einer Produktionsfläche angezogen, deren Fruchtfolgehistorie bekannt ist und aus der keine Informationen über ein Auftreten von *Verticillium dahliae* Kleb. vorliegen;undc. die Pflanzen wurden zu geeigneten Zeitpunkten seit Beginn der letzten abgeschlossenen Vegetationsperiode visuell kontrolliert und als frei von Symptomen von *Verticillium dahliae* Kleb. befunden. |
+
+### 9.2.3 Befall mit Insekten, Milben und Nematoden
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 9.2.3.1 *Ditylenchus dipsaci* (Kuehn) Filipjev [DITYDI] | *Allium cepa* L., *Allium sativum* L. | Pflanzen, ausser Pflanzen für den Anbau zu kommerziellen Zwecken:a. Der Feldbestand wurde seit Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert, und es wurden keine Symptome von *Ditylenchus dipsaci* (Kuehn) Filipjev festgestellt;oderb. i. der Feldbestand wurde seit Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert, und nicht mehr als 2 % der Pflanzen wiesen Symptome eines Befalls mit *Ditylenchus dipsaci* (Kuehn) Filipjev auf, undii. die von diesem Schadorganismus befallenen Pflanzen wurden unverzüglich entfernt, undiii. die Pflanzen wurden anschliessend durch Labortests einer repräsentativen Probe als frei von diesem Schadorganismus befunden;oderc. die Pflanzen wurden einer geeigneten chemischen oder physikalischen Behandlung gegen *Ditylenchus dipsaci* (Kuehn) Filipjev unterzogen und durch Labortests einer repräsentativen Probe als frei von diesem Schadorganismus befunden. Pflanzen für den Anbau zu kommerziellen Zwecken:a. Der Feldbestand wurde seit Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert, und es wurden keine Symptome von *Ditylenchus dipsaci* (Kuehn) Filipjev festgestellt;oderb. i. der Feldbestand wurde seit Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus kontrolliert;ii. Pflanzen mit Symptomen von *Ditylenchus dipsaci* (Kuehn) Filipjev wurden unverzüglich entfernt, undiii. die Pflanzen wurden durch Labortests einer repräsentativen Probe als frei von diesem Schadorganismus befunden;oderc. die Pflanzen wurden einer geeigneten physikalischen oder chemischen Behandlung unterzogen und durch Labortests einer repräsentativen Probe als frei von *Ditylenchus dipsaci* (Kuehn) Filipjev befunden. |
+
+### 9.2.4 Befall mit Viren, Viroiden, virusähnlichen Krankheiten und Phytoplasmen
+
+| Schadorganismus oder Symptome | Pflanzenart | Voraussetzungen |
+|---|---|---|
+| 9.2.4.1 Leek yellow stripe virus [LYSV00] | *Allium sativum* L. | a. Der Feldbestand wurde seit Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert, und es wurden keine Symptome von Leek yellow stripe virus festgestellt;oderb. der Feldbestand wurde seit Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus einer visuellen Kontrolle unterzogen, bei der nicht mehr als 10 % der Pflanzen Symptome von Leek yellow stripe virus aufwiesen, und nachdem diese Pflanzen unverzüglich entfernt worden waren, wiesen bei einer abschliessenden Inspektion nicht mehr als 1 % der Pflanzen Symptome auf. |
+| 9.2.4.2 Onion yellow dwarf virus [OYDV00] | *Allium cepa*L., *Allium sativum*L. | a. Der Feldbestand wurde seit Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert, und es wurden keine Symptome von Onion yellow dwarf virus festgestellt; oderb. i. der Feldbestand wurde seit Beginn der letzten abgeschlossenen Vegetationsperiode mindestens einmal zu einem geeigneten Zeitpunkt für den Nachweis des Schadorganismus einer visuellen Kontrolle unterzogen, bei der nicht mehr als 10 % der Pflanzen Symptome von Onion yellow dwarf vi­ rus aufwiesen; undii. die von diesem Schadorganismus befallenen Pflanzen wurden unverzüglich entfernt; undiii. bei einer abschliessenden Inspektion wiesen nicht mehr als 1 % der Pflanzen Symptome eines Befalls mit diesem Schadorganismus auf. |
+| 9.2.4.3 Potato spindle tuber viroid [PSTVD0] | *Capsicum annuum*L., *Solanum lycopersicum*L. | a. An den Pflanzen am Erzeugungsort wurden während ihrer abgeschlossenen Vegetationsperiode keine Symptome einer durch Potato spindle tuber viroid verursachten Krankheit festgestellt; oderb. die Pflanzen wurden anhand einer repräsentativen Probe mit geeigneten Methoden amtlich auf Potato spindle tuber viroid getestet und dabei als frei von diesem Schadorganismus befunden. |
+| 9.2.4.4 Tomato spotted wilt tospovirus [TSWV00] | *Capsicum annuum*L., *Lactuca sativa*L., *Solanum lycopersicum*L., *Solanum melongena*L. | a. Die Pflanzen wurden auf einer Produktionsfläche angezogen, auf der eine Überwachung auf relevante Thripse als Vektoren (*Frankliniella occidentalis*Pergande und *Thrips tabaci* Lindeman) stattfand, bei deren Nachweis geeignete Behandlungen zur wirksamen Tilgung ihrer Populationen durchgeführt wurden; undb. i. auf Pflanzen auf der Produktionsfläche wurden in der laufenden Vegetationsperiode keine Symptome von Tomato spotted wilt tospovirus festgestellt; oderii. alle Pflanzen auf der Produktionsfläche, die in der laufenden Vegetationsperiode Symptome von Tomato spotted wilt tospovirus aufwiesen, wurden entfernt, und eine repräsentative Probe der zu verbringenden Pflanzen wurde getestet und als frei von dem Schadorganismus befunden. |
+| 9.2.4.5 Tomato yellow leaf curl virus [TYLCV0] | *Solanum lycopersicum*L. | a. An den Pflanzen wurden keine Symptome von Tomato yellow leaf curl virus festgestellt; oderb. am Erzeugungsort wurden keine Symptome von Tomato yellow leaf curl disease festgestellt. |
+
+## 10. Zum Anpflanzen bestimmtes Vermehrungsmaterial und Pflanzgut von Obstarten zur Fruchterzeugung
+
+Für das Inverkehrbringen von nicht anerkanntem Vermehrungsmaterial, einschliesslich Pflanzgut von Obstarten zur Fruchterzeugung, gelten die in dieser Ziffer aufgeführten pflanzengesundheitlichen Bestimmungen der Kategorie CAC[^22] (Conformitas Agraria Communitatis).
+
+Die visuellen Kontrollen werden durch die zuständige amtliche Stelle und gegebenenfalls durch den Betrieb unter der Aufsicht der zuständigen amtlichen Stelle durchgeführt.
+
+### 10.1 Castanea sativa Mill.
+
+- 10.1.1 Alle Kategorien
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- 10.1.2 Vorstufen- und Basismaterial
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen muss eine der folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen- und Basismaterial müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Cryphonectria parasitica*sind.
+  - b. Während der letzten vollständigen Vegetationsperiode wurden an den Pflanzen der Kategorien Vorstufen- und Basismaterial auf der Produktionsfläche im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Cryphonectria parasitica*keine Symptome von *Cryphonectria parasitica* festgestellt.
+- 10.1.3 Zertifiziertes Material und CAC
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen muss eine der folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorien zertifiziertes Material und CAC müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Cryphonectria parasitica*sind.
+  - b. Während der letzten vollständigen Vegetationsperiode wurden an den Pflanzen der Kategorien zertifiziertes Material und CAC auf der Produktionsfläche im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Cryphonectria parasitica*keine Symptome von *Cryphonectria parasitica* festgestellt.
+  - c. Pflanzen der Kategorien zertifiziertes Material und CAC mit Symptomen von *Cryphonectria parasitica* wurden entfernt, die übrigen Pflanzen wurden in wöchentlichen Abständen kontrolliert, und seit mindestens drei Wochen vor dem Inverkehrbringen wurden auf der Produktionsfläche keine Symptome von *Cryphonectria parasitica* mehr festgestellt.
+
+### 10.2 Citrus L., Fortunella Swingle und Poncirus Raf.
+
+- 10.2.1 Vorstufenmaterial
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen zweimal jährlich durchgeführt werden.
+- **Beprobung und Untersuchung:**
+- Jede Kandidaten-Vorstufenmutterpflanze muss hinsichtlich Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* beprobt und getestet werden. Jede Vorstufenmutterpflanze muss jedes Jahr hinsichtlich des Auftretens von *Spiroplasma citri*beprobt und getestet werden. Jede Vorstufenmutterpflanze muss drei Jahre nach ihrer Anerkennung als Vorstufenmutterpflanze und danach in Abständen von drei Jahren hinsichtlich Citrus tristeza virus (europäische Isolate) beprobt und getestet werden.
+- 10.2.2 Basismaterial
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen zweimal jährlich bezüglich Citrus tristeza virus (europäische Isolate), *Spiroplasma citri*Saglio *et al.* und *Plenodomus tracheiphilus* durchgeführt werden*.*
+- **Beprobung und Untersuchung:**
+- Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss jede Basismutterpflanze alle drei Jahre beprobt und auf das Auftreten von Citrus tristeza virus (europäische Isolate) getestet werden. Ein repräsentativer Teil der Basismutterpflanzen muss alle drei Jahre beprobt und auf das Auftreten von *Spiroplasma citri* getestet werden.
+- Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss jedes Jahr ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Citrus tristeza virus (europäische Isolate) und*Spiroplasma citri*getestet werden. Bei einem für Citrus tristeza virus (europäische Isolate) positiven Testresultat müssen alle Basismutterpflanzen auf der Produktionsfläche beprobt und auf den Schadorganismus getestet werden.
+- 10.2.3 Zertifiziertes Material
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen zweimal jährlich bezüglich Citrus tristeza virus (europäische Isolate), *Spiroplasma citri*Saglio *et al.* und *Plenodomus tracheiphilus* durchgeführt werden*.*
+- **Beprobung und Untersuchung:**
+- Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss ein repräsentativer Teil der zertifizierten Mutterpflanzen jedes Jahr beprobt und auf das Auftreten von Citrus tristeza virus (europäische Isolate) getestet werden. Im Zweifelsfall kann ein repräsentativer Teil der zertifizierten Mutterpflanzen auf andere Schadorganismen als Citrus tristeza virus (europäische Isolate) getestet werden.
+- Bei einem für Citrus tristeza virus (europäische Isolate) positiven Testresultat müssen alle zertifizierten Mutterpflanzen auf der Produktionsfläche beprobt und getestet werden.
+- 10.2.4 Vorstufen-, Basis- und zertifiziertes Material
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen muss eine der folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen frei von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus*sind.
+  - b. Falls die Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material in einer insektensicheren Einrichtung gehalten wurden, wurden an diesen Pflanzen während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* keine Symptome von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* festgestellt.
+  - c. Falls die Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material nicht in einer insektensicheren Einrichtung gehalten wurden, wurden an diesen Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* keine Symptome von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* festgestellt, und ein repräsentativer Teil des Materials wurde vor dem Inverkehrbringen beprobt und hinsichtlich Citrus tristeza virus getestet.
+- 10.2.5 CAC
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- **Beprobung und Untersuchung:**
+- Die identifizierte Quelle des Materials muss basierend auf einer Beprobung und Untersuchung als frei von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* befunden worden sein.
+- Falls die identifizierte Quelle des Materials in insektensicheren Einrichtungen gehalten wurde, muss ein repräsentativer Teil dieses Materials alle acht Jahre beprobt und auf das Auftreten von Citrus tristeza virus (europäische Isolate) getestet werden.
+- Falls die identifizierte Quelle des Materials nicht in insektensicheren Einrichtungen gehalten wurde, muss ein repräsentativer Teil dieses Materials alle drei Jahre beprobt und auf das Auftreten von Citrus tristeza virus (europäische Isolate) getestet werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen hinsichtlich der identifizierten Quelle des Materials müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen aus herkunftsgesichertem Material erzeugt werden, das seit Beginn der letzten Vegetationsperiode als frei von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* befunden wurde.
+  - b.i. CAC-Pflanzen müssen in Gebieten erzeugt werden, die bekanntermassen frei von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus*sind;
+    - [tab] oder
+  - b.ii. Während der letzten vollständigen Vegetationsperiode wurden an den CAC-Pflanzen auf der Produktionsfläche keine Symptome von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus*im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet;
+    - [tab] oder
+  - b.iii. Symptome von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* wurden an höchstens 2 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Citrus tristeza virus (europäische Isolate), *Spiroplasma citri* und *Plenodomus tracheiphilus* festgestellt, und diese Pflanzen sowie alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet; die übrigen Pflanzen müssen vor dem Inverkehrbringen stichprobenartig getestet werden.
+
+### 10.3 Cydonia oblonga Mill.
+
+- 10.3.1 Alle Kategorien
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- 10.3.2 Vorstufenmaterial
+- **Beprobung und Untersuchung:**
+- Jede Vorstufenmutterpflanze muss fünfzehn Jahre nach ihrer Anerkennung als Vorstufenmutterpflanze und danach in Abständen von fünfzehn Jahren hinsichtlich *Erwinia amylovora* beprobt und getestet werden.
+- 10.3.3 Basismaterial
+- **Beprobung und Untersuchung:**
+- Ein repräsentativer Anteil der Basismutterpflanzen muss alle fünfzehn Jahren risikobasiert hinsichtlich *Erwinia amylovora*beprobt und getestet werden.
+- 10.3.4 Zertifiziertes Material
+- **Beprobung und Untersuchung:**
+- Ein repräsentativer Anteil der zertifizierten Mutterpflanzen muss alle fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich *Erwinia amylovora* beprobt und getestet werden. Zertifizierte Obstpflanzen müssen im Zweifelsfall hinsichtlich *Erwinia amylovora* beprobt und getestet werden.
+- 10.3.5 Vorstufen-, Basis- und zertifiziertes Material
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen muss eine der folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Erwinia amylovora* sind.
+  - b. Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Erwinia amylovora* kontrolliert, und alle Pflanzen mit Symptomen von*Erwinia amylovora* sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend vernichtet.
+- 10.3.6 CAC
+- **Beprobung und Untersuchung:**
+- Im Zweifelsfall müssen die Pflanzen hinsichtlich *Erwinia amylovora* beprobt und getestet werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen muss eine der folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Erwinia amylovora* sind.
+  - b. Die CAC-Pflanzen auf der Produktionsfläche wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Erwinia amylovora* kontrolliert, und alle Pflanzen mit Symptomen von*Erwinia amylovora* sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend vernichtet.
+
+### 10.4 Fragaria L.
+
+- 10.4.1 Alle Kategorien
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen zweimal jährlich durchgeführt werden. Die Blätter von *Fragaria* L. müssen visuell hinsichtlich *Phytophthora fragariae* kontrolliert werden.
+- Bei Pflanzen und Material, die durch Mikrovermehrung erzeugt wurden und für eine Dauer von weniger als drei Monaten gehalten werden, ist nur eine visuelle Kontrolle während diesem Zeitraum notwendig.
+- 10.4.2 Vorstufenmaterial
+- **Beprobung und Untersuchung:**
+-
+  Jede Vorstufenmutterpflanze muss ein Jahr nach ihrer Anerkennung als Vorstufenmutterpflanze und danach jede Vegetationsperiode beprobt und hinsichtlich folgender Schadorganismen getestet werden:
+  - – *Aphelenchoides besseyi*
+  - – *Arabis* mosaic virus (ArMV)
+  - – *Phytophthora fragariae*
+  - – Raspberry ringspot virus (RpRSV)
+  - – Strawberry crinkle virus
+  - – Strawberry latent ringspot virus (SLRSV)
+  - – Strawberry mild yellow edge virus
+  - – Strawberry vein banding virus
+  - – Tomato black ring virus
+  - – *Xanthomonas fragariae*
+- 10.4.3 Basismaterial
+- **Beprobung und Untersuchung:**
+- Bei Feststellung von Symptomen von *Phytophthora fragariae* auf den Blättern muss eine repräsentative Wurzelprobe gezogen und in Bezug auf den Schadorganismus getestet werden. Bei uneindeutigen Symptomen von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus oder Tomato black ring virus muss eine Probe gezogen und getestet werden. Im Zweifelsfall müssen die Pflanzen hinsichtlich *Aphelenchoides besseyi* oder *Xanthomonas fragariae* beprobt und getestet werden.
+- 10.4.4 Vorstufen- und Basismaterial
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Beerenobstpflanzen der Kategorien Vorstufen- und Basismaterial müssen aus Mutterpflanzen erzeugt werden, die kontrolliert und als frei von Symptomen von *Xanthomonas fragariae* und *Phytophthora fragariae* befunden wurden.
+  - b. i. Vermehrungsmaterial und Beerenobstpflanzen der Kategorien Vorstufen- und Basismaterial müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Xanthomonas fragariae* und *Phytophthora fragariae* sind;
+    - [tab] oder
+  - [tab] b. ii.
+    - – während der letzten vollständigen Vegetationsperiode wurden an den Pflanzen der Kategorien Vorstufen- und Basismaterial auf der Produktionsfläche keine Symptome von *Xanthomonas fragariae*im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas fragariae* festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren Nachbarpflanzen wurden entfernt und umgehend vernichtet,
+    - und
+    - – während der letzten vollständigen Vegetationsperiode wurden an den Blättern der Pflanzen der Kategorien Vorstufen- und Basismaterial auf der Produktionsfläche keine Symptome von *Phytophthora fragariae*im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Phytophthora fragariae*festgestellt, und alle infizierten Pflanzen sowie Pflanzen in einem Radius von 5 m wurden entfernt und umgehend vernichtet;
+    - und
+    - – Pflanzen der Kategorien Vorstufen- und Basismaterial mit Symptomen von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus wurden entfernt und umgehend vernichtet; ausser ein Test hat bestätigt, dass die Pflanzen nicht durch diese Schadorganismen befallen sind.
+  - c.i. Zwischen dem Auftreten von *Xanthomonas fragariae* und der nächsten Anpflanzung muss eine Ruhezeit von mindestens einem Jahr liegen; Zwischen dem Auftreten von *Phytophthora fragariae* und der nächsten Anpflanzung muss eine Ruhezeit von mindestens zehn Jahren liegen;
+    - [tab] oder
+  - c.ii. im Falle von *Phytophthora fragariae* müssen die verwendeten Anbauflächen und die festgestellten bodenbürtigen Krankheiten für die Produktionsfläche aufgezeichnet werden;
+    - [tab] oder
+  - c.iii. Pflanzen der Kategorien Vorstufen- und Basismaterial auf der Produktionsfläche müssen von anderen Wirtspflanzen isoliert werden. Die Distanz der Isolation der Produktionsfläche muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von *Xanthomonas fragariae*, *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
+- 10.4.5 Zertifiziertes Material
+- **Beprobung und Untersuchung:**
+- Bei Feststellung von Symptomen von *Phytophthora fragariae* auf den Blättern muss eine repräsentative Wurzelprobe gezogen und in Bezug auf den Schadorganismus getestet werden. Bei uneindeutigen Symptomen von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus oder Tomato black ring virus muss eine Probe gezogen und getestet werden. Im Zweifelsfall müssen die Pflanzen hinsichtlich *Aphelenchoides besseyi* oder *Xanthomonas fragariae* beprobt und getestet werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Beerenobstpflanzen der Kategorie zertifiziertes Material müssen aus Mutterpflanzen erzeugt werden, die kontrolliert und als frei von Symptomen von *Xanthomonas fragariae* und *Phytophthora fragariae* befunden wurden.
+  - b. i. Vermehrungsmaterial und Beerenobstpflanzen der Kategorie zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Xanthomonas fragariae* und *Phytophthora fragariae* sind;
+    - [tab] oder
+  - [tab] b. ii.
+    - – während der letzten vollständigen Vegetationsperiode wurden an den Pflanzen der Kategorie zertifiziertes Material auf der Produktionsfläche keine Symptome von *Xanthomonas fragariae*im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas fragariae* festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren Nachbarpflanzen wurden entfernt und umgehend vernichtet,
+    - und
+    - – während der letzten vollständigen Vegetationsperiode wurden an den Blättern der Pflanzen der Kategorie zertifiziertes Material auf der Produktionsfläche keine Symptome von *Phytophthora fragariae*im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Phytophthora fragariae*festgestellt, und alle infizierten Pflanzen sowie Pflanzen in einem Radius von 5 m wurden entfernt und umgehend vernichtet,
+    - und
+    - – Pflanzen der Kategorie zertifiziertes Material mit Symptomen von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus oder Tomato black ring virus wurden entfernt und umgehend vernichtet; ausser ein Test hat bestätigt, dass die Pflanzen nicht durch diese Schadorganismen befallen sind;
+    - oder
+  - b.iii. Während der letzten vollständigen Vegetationsperiode wurden an höchstens 2 Prozent der Pflanzen der Kategorie zertifiziertes Material auf der Produktionsfläche Symptome von *Xanthomonas fragariae* im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas fragariae* festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren Nachbarpflanzen wurden entfernt und umgehend vernichtet.
+  - c.i. Zwischen dem Auftreten von *Xanthomonas fragariae* und der nächsten Anpflanzung muss eine Ruhezeit von mindestens einem Jahr liegen; Zwischen dem Auftreten von *Phytophthora fragariae* und der nächsten Anpflanzung muss eine Ruhezeit von mindestens zehn Jahren liegen;
+    - [tab] oder
+  - c.ii. Im Falle von *Phytophthora fragariae* müssen die verwendeten Anbauflächen und die festgestellten bodenbürtigen Krankheiten für die Produktionsfläche aufgezeichnet werden;
+    - [tab] oder
+  - c.iii. Pflanzen der Kategorien Vorstufen- und Basismaterial auf der Produktionsfläche müssen von anderen Wirtspflanzen isoliert werden. Die Distanz der Isolation der Produktionsfläche muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von *Xanthomonas fragariae*, *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
+- 10.4.6 CAC Material
+- **Beprobung und Untersuchung:**
+- Bei Feststellung von Symptomen von *Phytophthora fragariae* auf den Blättern muss eine repräsentative Wurzelprobe gezogen und in Bezug auf den Schadorganismus getestet werden. Bei uneindeutigen Symptomen von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus oder Tomato black ring virus muss eine Probe gezogen und getestet werden. Im Zweifelsfall müssen die Pflanzen hinsichtlich *Aphelenchoides besseyi* oder *Xanthomonas fragariae* beprobt und getestet werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Beerenobstpflanzen der Kategorie CAC müssen aus herkunftsgesichertem Material erzeugt werden, das kontrolliert und als frei von Symptomen von *Xanthomonas fragariae* und *Phytophthora fragariae* befunden wurde.
+  - b. i. Vermehrungsmaterial und Beerenobstpflanzen der Kategorie CAC müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Xanthomonas fragariae* und *Phytophthora fragariae* sind;
+    - [tab] oder
+  - [tab] b. ii.
+    - – während der letzten vollständigen Vegetationsperiode wurden an den CAC-Pflanzen auf der Produktionsfläche keine Symptome von *Xanthomonas fragariae*im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas fragariae* festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren Nachbarpflanzen wurden entfernt und umgehend vernichtet,
+    - und
+    - – während der letzten vollständigen Vegetationsperiode wurden an den Blättern der CAC-Pflanzen auf der Produktionsfläche keine Symptome von *Phytophthora fragariae*im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Phytophthora fragariae*festgestellt, und alle infizierten Pflanzen sowie Pflanzen in einem Radius von 5 m wurden entfernt und umgehend vernichtet,
+    - und
+    - – CAC-Pflanzen mit Symptomen von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry mild yellow edge virus, Strawberry vein banding virus und Tomato black ring virus wurden entfernt und umgehend vernichtet; ausser ein Test hat bestätigt, dass die Pflanzen nicht durch diese Schadorganismen befallen sind;
+    - oder
+  - c. Während der letzten vollständigen Vegetationsperiode wurden an höchstens 5 Prozent der CAC-Pflanzen auf der Produktionsfläche Symptome von *Xanthomonas fragariae* im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas fragariae* festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren Nachbarpflanzen wurden entfernt und umgehend vernichtet.
+
+### 10.5 Malus Mill.
+
+- 10.5.1 Alle Kategorien
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- 10.5.2 Vorstufenmaterial
+- **Beprobung und Untersuchung:**
+- Jede Vorstufenmutterpflanze muss fünfzehn Jahre nach ihrer Anerkennung als Vorstufenmutterpflanze und danach in Abständen von fünfzehn Jahren hinsichtlich *Erwinia amylovora* und *Candidatus* Phytoplasma mali beprobt und getestet werden.
+- 10.5.3 Basismaterial
+- **Beprobung und Untersuchung:**
+- Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss alle fünfzehn Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma mali getestet werden.
+- Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma mali getestet werden; ein repräsentativer Teil der Basismutterpflanzen muss alle fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich des Auftretens von *Erwinia amylovora* beprobt und getestet werden.
+- Bei einem positiven Testergebnis für *Candidatus* Phytoplasma mali müssen alle Basismutterpflanzen auf der Produktionsfläche beprobt und getestet werden.
+- 10.5.4 Zertifiziertes Material
+- **Beprobung und Untersuchung:**
+- Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss alle fünfzehn Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma mali getestet werden.
+- Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle fünf Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma mali getestet werden; ein repräsentativer Teil der zertifizierten Mutterpflanzen muss alle fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich des Auftretens von *Erwinia amylovora* beprobt und getestet werden.
+- Bei einem positiven Testergebnis für *Candidatus* Phytoplasma mali müssen alle zertifizierten Mutterpflanzen auf der Produktionsfläche beprobt und getestet werden.
+- Zertifizierte Obstpflanzen müssen im Zweifelsfall hinsichtlich *Candidatus* Phytoplasma mali und *Erwinia amylovora* beprobt und getestet werden.
+- 10.5.5 Vorstufen-, Basis- und zertifiziertes Material
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen von Mutterpflanzen stammen, die kontrolliert und als frei von Symptomen von *Candidatus* Phytoplasma mali befunden wurden.
+  - b. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Candidatus* Phytoplasma mali und *Erwinia amylovora* sind;
+    - [tab] oder
+  - [tab] b. ii.
+    - – es wurden keine Symptome von *Candidatus* Phytoplasma mali an Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma mali festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet,
+    - und
+    - – Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material auf der Produktionsfläche wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Erwinia amylovora* kontrolliert, und alle Pflanzen mit Symptomen von *Erwinia amylovora* sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend vernichtet.
+- 10.5.6 CAC
+- **Beprobung und Untersuchung:**
+- Im Zweifelsfall müssen die Pflanzen hinsichtlich *Erwinia amylovora* und *Candidatus* Phytoplasma mali beprobt und getestet werden.
+- Bei Feststellung von CAC-Pflanzen mit Symptomen von *Candidatus* Phytoplasma mali bei visuellen Kontrollen muss ein repräsentativer Teil der übrigen asymptomatischen CAC-Pflanzen auf dieser Produktionsfläche hinsichtlich *Candidatus* Phytoplasma mali beprobt und getestet werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. *Candidatus* Phytoplasma mali:
+  - i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen aus herkunftsgesichertem Material erzeugt werden, das kontrolliert wurde und als frei von Symptomen von *Candidatus* Phytoplasma mali befunden wurde, oder
+  - ii. es wurden keine Symptome von *Candidatus* Phytoplasma mali an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma mali festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet, oder
+  - iii. Symptome von *Candidatus* Phytoplasma mali wurden an höchstens 2 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma mali festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet; und
+  - b. *Erwinia amylovora*:
+  - i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Erwinia amylovora*sind, oder
+  - ii. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC auf der Produktionsfläche wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Erwinia amylovora* untersucht, und alle Pflanzen mit Symptomen von *Erwinia amylovora* sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend vernichtet.
+
+### 10.6 Prunus armeniaca, P. avium, P. cerasus, P. domestica und P. dulcis
+
+- 10.6.1 Vorstufenmaterial
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen zweimal jährlich hinsichtlich *Candidatus* Phytoplasma prunorum, Plum pox virus (Sharka) und *Xanthomonas arboricola* pv. *pruni* durchgeführt werden.
+- **Beprobung und Untersuchung:**
+- Jede Vorstufenmutterpflanze muss fünf Jahre nach ihrer Anerkennung als Vorstufenmutterpflanze und danach in Abständen von fünf Jahren hinsichtlich Plum pox virus und *Candidatus* Phytoplasma prunorum beprobt und getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der Vorstufenmutterpflanzen in Bezug auf *Xanthomonas arboricola* pv. *pruni* beprobt und getestet werden.
+- Vorstufenmutterpflanzen, die für die Erzeugung von Unterlagen von *Prunus* bestimmt sind, wurden in den letzten fünf Vegetationsperioden hinsichtlich des Auftretens von Plum pox virus beprobt und getestet und als frei von diesem Schadorganismus befunden. Vorstufenmutterpflanzen von *Prunus domestica*, die für die Erzeugung von Unterlagen bestimmt sind, wurden in den letzten fünf Vegetationsperioden hinsichtlich des Auftretens von *Candidatus* Phytoplasma prunorum beprobt und getestet und als frei von diesem Schadorganismus befunden.
+- 10.6.2 Basismaterial, zertifiziertes Material und CAC
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- 10.6.3 Basismaterial
+- **Beprobung und Untersuchung:**
+- Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden. Ein repräsentativer Teil der Basismutterpflanzen muss alle zehn Jahre beprobt und auf das Auftreten von *Candidatus* Phytoplasma prunorum getestet werden.
+- Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss jedes Jahr ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden; jede Basismutterpflanze soll dadurch im Zeitraum von zehn Jahren einmal auf Plum pox virus getestet werden.
+- Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der nichtblühenden Basismutterpflanzen aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma prunorum getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der Basismutterpflanzen in Bezug auf *Xanthomonas arboricola* pv. *pruni* beprobt und getestet werden.
+- Ein repräsentativer Teil der Basismutterpflanzen, die für die Erzeugung von Unterlagen bestimmt sind, muss jedes Jahr beprobt, auf das Auftreten von Plum pox virus getestet und als frei von diesem Schadorganismus befunden werden. Basismutterpflanzen von *Prunus domestica*, die für die Erzeugung von Unterlagen bestimmt sind, wurden in den letzten fünf Vegetationsperioden hinsichtlich des Auftretens von *Candidatus* Phytoplasma prunorum beprobt und getestet und als frei von diesem Schadorganismus befunden.
+- Bei einem Nachweis von *Candidatus* Phytoplasma prunorum oder Plum pox virus müssen alle Basismutterpflanzen auf der Produktionsfläche beprobt und getestet werden.
+- 10.6.4 Zertifiziertes Material
+- **Beprobung und Untersuchung:**
+- Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss alle fünf Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden. Ein repräsentativer Teil der zertifizierten Mutterpflanzen muss alle fünfzehn Jahre beprobt und auf das Auftreten von *Candidatus* Phytoplasma prunorum getestet werden.
+- Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden; jede zertifizierte Mutterpflanze soll dadurch im Zeitraum von fünfzehn Jahren einmal auf Plum pox virus getestet werden.
+- Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der nichtblühenden zertifizierten Mutterpflanzen aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma prunorum getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der zertifizierten Mutterpflanzen in Bezug auf *Xanthomonas arboricola* pv. *pruni* beprobt und getestet werden.
+- Ein repräsentativer Teil der zertifizierten Mutterpflanzen, die für die Erzeugung von Unterlagen bestimmt sind, muss jedes Jahr beprobt, auf das Auftreten von Plum pox virus getestet und als frei von diesem Schadorganismus befunden werden. Zertifizierte Mutterpflanzen von *Prunus domestica*, die für die Erzeugung von Unterlagen bestimmt sind, wurden in den letzten fünf Vegetationsperioden hinsichtlich des Auftretens von *Candidatus* Phytoplasma prunorum beprobt und getestet und als frei von diesem Schadorganismus befunden.
+- Bei einem Nachweis von *Candidatus* Phytoplasma prunorum oder Plum pox virus, müssen alle zertifizierten Mutterpflanzen auf der Produktionsfläche beprobt und getestet werden. Ein repräsentativer Teil der zertifizierten Obstpflanzen, die keine Symptome von Plum pox virus bei der visuellen Kontrolle aufweisen, kann beprobt und getestet werden.
+- 10.6.5 Vorstufen-, Basis- und zertifiziertes Material
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen aus Mutterpflanzen erzeugt worden sein, die während der letzten drei Vegetationsperioden hinsichtlich Plum pox virus beprobt, getestet und als frei von diesem Schadorganismus befunden wurden;
+    - und
+  - a. ii. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material wurden aus Mutterpflanzen erzeugt, die kontrolliert und als frei von Symptomen von *Candidatus* Phytoplasma prunorum und *Xanthomonas arboricola* pv. *pruni* befunden wurden;
+    - und
+  - a. iii. Vorstufen-, Basis- und zertifizierte Unterlagen von *Prunus domestica* müssen aus Mutterpflanzen erzeugt werden, die während der letzten fünf Vegetationsperioden hinsichtlich *Candidatus* Phytoplasma prunorum und Plum pox virus beprobt, getestet und als frei von diesen Schadorganismen befunden wurden.
+  - b. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Candidatus* Phytoplasma prunorum, Plum pox virus und *Xanthomonas arboricola* pv. *pruni*sind;
+  - oder
+  - [tab] b. ii.
+  - – während der letzten vollständigen Vegetationsperiode wurden auf der Produktionsfläche am Vermehrungsmaterial und an den Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma prunorum und Plum pox virus keine Symptome von *Candidatus* Phytoplasma prunorum und Plum pox virus festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet,
+    - [tab] und
+  - – während der letzten vollständigen Vegetationsperiode wurden auf der Produktionsfläche am Vermehrungsmaterial und an den Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas arboricola*pv. *pruni* keine Symptome von *Xanthomonas arboricola*pv. *pruni* festgestellt;
+    - 1. Wenn Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* nur aufgrund visueller Kontrollen festgestellt wurden, sind alle symptomatischen Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten;
+    - 2. Wenn ein repräsentativer Teil der Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* beprobt und getestet wird und diese Tests negativ sind, müssen die Pflanzen nicht entfernt und vernichtet werden.
+  - c. Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material auf der Produktionsfläche müssen von anderen Wirtspflanzen isoliert werden. Die Distanz der Isolation der Produktionsfläche muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von *Candidatus* Phytoplasma prunorum und Plum pox virus im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
+- 10.6.6 CAC
+- **Beprobung und Untersuchung:**
+- Bei Feststellung von Symptomen von Plum pox virus ist ein repräsentativer Teil der übrigbleibenden, asymptomatischen CAC-Pflanzen der Partie zu beproben und zu testen und muss sich als frei von diesem Schadorganismus erweisen. Bei Feststellung von Symptomen von *Candidatus* Phytoplasma prunorum ist ein repräsentativer Teil der übrigbleibenden, asymptomatischen CAC-Pflanzen auf dieser Produktionsfläche zu beproben und hinsichtlich des Auftretens von *Candidatus* Phytoplasma prunorum zu testen. Im Zweifelsfall muss ein repräsentativer Teil der CAC-Pflanzen in Bezug auf *Xanthomonas arboricola* pv. *pruni* beprobt und getestet werden.
+- Ein repräsentativer Teil der CAC-Obstpflanzen, die keine Symptome von Plum pox virus aufweisen, können aufgrund einer Bewertung des Infektionsrisikos beprobt und hinsichtlich Plum pox virus getestet werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. i. Vermehrungsmaterial und Pflanzen der Kategorie CAC müssen aus herkunftsgesichertem Material erzeugt worden sein, das während der letzten drei Vegetationsperioden beprobt, getestet und als frei von Plum pox virus befunden wurde;
+    - [tab] und
+  - a. ii. Vermehrungsmaterial und Pflanzen der Kategorie CAC müssen aus herkunftsgesichertem Material erzeugt worden sein, das kontrolliert wurde und als frei von Symptomen von *Candidatus* Phytoplasma prunorum und *Xanthomonas arboricola* pv. *pruni* befunden wurde;
+    - [tab] und
+  - a. iii. CAC-Unterlagen von *Prunus domestica* müssen aus herkunftsgesichertem Material erzeugt worden sein, das während den letzten fünf Jahren beprobt, getestet und als frei von *Candidatus* Phytoplasma prunorum und Plum pox virus befunden wurde;
+  - b. i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in Gebieten erzeugt worden sein, die bekanntermassen frei von *Candidatus* Phytoplasma prunorum, Plum pox virus und *Xanthomonas arboricola* pv. *pruni* sind;
+    - [tab] oder
+  - [tab] b. ii.
+  - – während der letzten vollständigen Vegetationsperiode wurden auf der Produktionsfläche am Vermehrungsmaterial und an den Obstpflanzen der Kategorie CAC im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma prunorum und Plum pox virus keine Symptome von *Candidatus* Phytoplasma prunorum und Plum pox virus festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet,
+    - [tab] und
+  - – während der letzten vollständigen Vegetationsperiode wurden auf der Produktionsfläche am Vermehrungsmaterial und an den Obstpflanzen der Kategorie CAC im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas arboricola*pv. *pruni* keine Symptome von *Xanthomonas arboricola*pv. *pruni* festgestellt;
+    - 1. Wenn Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* nur aufgrund visueller Kontrollen festgestellt wurden, dann sind alle symptomatischen Pflanzen und die symptomatischen Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten
+    - 2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* beprobt und getestet wird und diese Tests zeigen, dass die Symptome nicht von diesem Schadorganismus verursacht wurden, müssen die Pflanzen nicht entfernt und vernichtet werden;
+    - [tab] oder
+  - [tab] b. iii.
+  - – Symptome von Plum pox virus wurden an höchstens 1 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Plum pox virus festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet, und ein repräsentativer Anteil der übrigbleibenden asymptomatischen Pflanzen in den Partien, in welchen symptomatische Pflanzen festgestellt wurden, wurde getestet und als frei von Plum pox virus befunden,
+    - [tab] und
+  - – Symptome von *Candidatus* Phytoplasma prunorum wurden an höchstens 2 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma prunorum festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet,
+    - [tab] und
+  - – Symptome von *Xanthomonas arboricola*pv.*pruni*wurden an höchstens 2 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas arboricola*pv.*pruni* festgestellt;
+    - 1. wenn Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* nur aufgrund visueller Kontrollen festgestellt wurden, sind alle symptomatischen Pflanzen und die symptomatischen Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten
+    - 2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* beprobt und getestet wird und diese Tests zeigen, dass die Symptome nicht von diesem Schadorganismus verursacht wurden, müssen die Pflanzen nicht entfernt und vernichtet werden.
+
+### 10.7 Prunus persica und P. salicina
+
+- 10.7.1 Vorstufenmaterial
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen zweimal jährlich hinsichtlich *Candidatus* Phytoplasma prunorum, Plum pox virus (Sharka), *Pseudomonas syringae* pv. *persicae* und *Xanthomonas arboricola* pv. *pruni* durchgeführt werden.
+- **Beprobung und Untersuchung:**
+- Jede Vorstufenmutterpflanze muss fünf Jahre nach ihrer Anerkennung als Vorstufenmutterpflanze und danach in Abständen von 5 Jahren hinsichtlich Plum pox virus und *Candidatus* Phytoplasma prunorum beprobt und getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der Vorstufenmutterpflanzen in Bezug auf *Xanthomonas arboricola* pv. *pruni* beprobt und getestet werden.
+- Vorstufenmutterpflanzen, die für die Erzeugung von Unterlagen von *Prunus* bestimmt sind, wurden in den letzten fünf Vegetationsperioden hinsichtlich des Auftretens von Plum pox virus beprobt, getestet und als frei von diesem Schadorganismus befunden.
+- 10.7.2 Basismaterial, zertifiziertes Material und CAC
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- 10.7.3 Basismaterial
+- **Beprobung und Untersuchung:**
+- Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden. Ein repräsentativer Teil der Basismutterpflanzen muss alle zehn Jahre beprobt und auf das Auftreten von *Candidatus* Phytoplasma prunorum getestet werden.
+- Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss jedes Jahr ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden; jede Basismutterpflanze soll dadurch im Zeitraum von zehn Jahren einmal auf Plum pox virus getestet werden.
+- Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der nichtblühenden Basismutterpflanzen aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma prunorum getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der Basismutterpflanzen in Bezug auf *Xanthomonas arboricola* pv. *pruni* beprobt und getestet werden.
+- Ein repräsentativer Teil der Basismutterpflanzen, die für die Erzeugung von Unterlagen bestimmt sind, muss jedes Jahr beprobt, auf das Auftreten von Plum pox virus getestet und als frei von diesem Schadorganismus befunden werden.
+- Bei einem Nachweis von *Candidatus* Phytoplasma prunorum oder Plum pox virus müssen alle Basismutterpflanzen auf der Produktionsfläche beprobt und getestet werden.
+- 10.7.4 Zertifiziertes Material
+- **Beprobung und Untersuchung:**
+- Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss alle fünf Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden. Ein repräsentativer Teil der zertifizierten Mutterpflanzen muss alle fünfzehn Jahre beprobt und auf das Auftreten von *Candidatus* Phytoplasma prunorum getestet werden.
+- Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden; jede zertifizierte Mutterpflanze soll dadurch im Zeitraum von fünfzehn Jahren einmal auf Plum pox virus getestet werden.
+- Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der nichtblühenden zertifizierten Mutterpflanzen aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma prunorum getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der zertifizierten Mutterpflanzen in Bezug auf *Xanthomonas arboricola* pv. *pruni* beprobt und getestet werden.
+- Ein repräsentativer Teil der zertifizierten Mutterpflanzen, die für die Erzeugung von Unterlagen bestimmt sind, muss jedes Jahr beprobt, auf das Auftreten von Plum pox virus getestet und als frei von diesem Schadorganismus befunden werden.
+- Bei einem Nachweis von *Candidatus* Phytoplasma prunorum oder Plum pox virus müssen alle zertifizierten Mutterpflanzen auf der Produktionsfläche beprobt und getestet werden. Ein repräsentativer Teil der zertifizierten Obstpflanzen, die keine Symptome von Plum pox virus bei der visuellen Kontrolle aufweisen, können beprobt und getestet werden.
+- 10.7.5 Vorstufen-, Basis- und zertifiziertes Material
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen aus Mutterpflanzen erzeugt worden sein, die während der letzten drei Vegetationsperioden hinsichtlich Plum pox virus beprobt, getestet und als frei von diesem Schadorganismus befunden wurden;
+    - und
+  - a. ii. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material wurden aus Mutterpflanzen erzeugt, die kontrolliert und als frei von Symptomen von *Candidatus* Phytoplasma prunorum, *Pseudomonas syringae*pv. *persicae* und *Xanthomonas arboricola* pv. *pruni* befunden wurden;
+    - und
+  - a. iii. Vorstufen-, Basis- und zertifizierte Unterlagen von *Prunus domestica* müssen aus Mutterpflanzen erzeugt werden, die während der letzten fünf Vegetationsperioden hinsichtlich *Candidatus* Phytoplasma prunorum und Plum pox virus beprobt, getestet und als frei von diesen Schadorganismen befunden wurden.
+  - b. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Candidatus* Phytoplasma prunorum, Plum pox virus, *Pseudomonas syringae*pv. *persicae* und *Xanthomonas arboricola* pv. *pruni*sind;
+    - oder
+  - [tab] b. ii.
+  - – Während der letzten vollständigen Vegetationsperiode wurden auf der Produktionsfläche am Vermehrungsmaterial und an den Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma prunorum, Plum pox virus und *Pseudomonas syringae*pv. *persicae* keine Symptome von *Candidatus* Phytoplasma prunorum, Plum pox virus und *Pseudomonas syringae*pv. *persicae* festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet;
+    - [tab] und
+  - –
+    Während der letzten vollständigen Vegetationsperiode wurden auf der Produktionsfläche am Vermehrungsmaterial und an den Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas arboricola*pv. *pruni* keine Symptome von *Xanthomonas arboricola*pv. *pruni* festgestellt:
+    - 1. wenn Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* nur aufgrund visueller Kontrollen festgestellt wurden, dann sind alle symptomatischen Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten,
+    - 2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* beprobt und getestet wird und diese Tests negativ sind, müssen die Pflanzen nicht entfernt und vernichtet werden.
+  - c. Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material auf der Produktionsfläche müssen von anderen Wirtspflanzen isoliert werden. Die Distanz der Isolation der Produktionsfläche muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von *Candidatus* Phytoplasma prunorum, Plum pox virus und *Pseudomonas syringae*pv. *persicae* im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
+- 10.7.6 CAC
+- **Beprobung und Untersuchung:**
+- Bei Feststellung von Symptomen von Plum pox virus muss ein repräsentativer Teil der übrigbleibenden, asymptomatischen CAC-Pflanzen der Partie beprobt und getestet werden und sich als frei von Plum pox virus erweisen. Bei Feststellung von Symptomen von *Candidatus* Phytoplasma prunorum muss ein repräsentativer Teil der übrigbleibenden, asymptomatischen CAC-Pflanzen auf dieser Produktionsfläche beprobt und hinsichtlich des Auftretens von *Candidatus* Phytoplasma prunorum getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der CAC-Pflanzen in Bezug auf *Xanthomonas arboricola* pv. *pruni* beprobt und getestet werden.
+- Ein repräsentativer Teil der CAC-Obstpflanzen, die keine Symptome von Plum pox virus aufweisen, können aufgrund einer Bewertung des Infektionsrisikos beprobt und hinsichtlich Plum pox virus getestet werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. i. Vermehrungsmaterial und Pflanzen der Kategorie CAC müssen aus herkunftsgesichertem Material erzeugt worden sein, das während der letzten drei Vegetationsperioden beprobt, getestet und als frei von Plum pox virus befunden wurde;
+    - und
+  - a. ii. Vermehrungsmaterial und Pflanzen der Kategorie CAC müssen aus herkunftsgesichertem Material erzeugt worden sein, das kontrolliert wurde und als frei von Symptomen von *Candidatus* Phytoplasma prunorum, *Pseudomonas syringae*pv. *persicae* und *Xanthomonas arboricola* pv. *pruni* befunden wurde;
+    - und
+  - a. iii. CAC-Unterlagen von *Prunus domestica* müssen aus herkunftsgesichertem Materiel erzeugt worden sein, das während den letzten fünf Jahren beprobt, getestet und als frei von *Candidatus* Phytoplasma prunorum und Plum pox virus befunden wurde.
+  - b. i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in Gebieten erzeugt worden sein, die bekanntermassen frei von *Candidatus* Phytoplasma prunorum, Plum pox virus, *Pseudomonas syringae*pv. *persicae* und *Xanthomonas arboricola* pv. *pruni* sind;
+    - oder
+  - [tab] b. ii.
+  - – Während der letzten vollständigen Vegetationsperiode wurden auf der Produktionsfläche am Vermehrungsmaterial und an den Obstpflanzen der Kategorie CAC im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma prunorum, Plum pox virus und *Pseudomonas syringae*pv. *persicae* keine Symptome von *Candidatus* Phytoplasma prunorum, Plum pox virus und *Pseudomonas syringae*pv. *persicae* festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet;
+    - [tab] und
+  - –
+    Während der letzten vollständigen Vegetationsperiode wurden auf der Produktionsfläche am Vermehrungsmaterial und an den Obstpflanzen der Kategorie CAC im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas arboricola*pv. *pruni* keine Symptome von *Xanthomonas arboricola*pv. *pruni* festgestellt:
+    - 1. wenn Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* nur aufgrund visueller Kontrollen festgestellt wurden, dann sind alle symptomatischen Pflanzen und die symptomatischen Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten,
+    - 2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* beprobt und getestet wird und diese Tests zeigen, dass die Symptome nicht von diesem Schadorganismus verursacht wurden, müssen die Pflanzen nicht entfernt und vernichtet werden;
+    - oder
+  - [tab] b. iii.
+  - – Symptome von Plum pox virus wurden an höchstens 1 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Plum pox virus festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet, und ein repräsentativer Anteil der übrigbleibenden asymptomatischen Pflanzen in den Partien, in welchen symptomatische Pflanzen festgestellt wurden, wurde getestet und als frei von Plum pox virus befunden;
+    - [tab] und
+  - – Symptome von *Candidatus* Phytoplasma prunorum und *Pseudomonas syringae*pv. *persicae* wurden an höchstens 2 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma prunorum und *Pseudomonas syringae*pv. *persicae* festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet;
+    - [tab] und
+  - –
+    Symptome von *Xanthomonas arboricola*pv.*pruni*wurden an höchstens 2 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Xanthomonas arboricola*pv.*pruni* festgestellt:
+    - 1. wenn Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* nur aufgrund visueller Kontrollen festgestellt wurden, sind alle symptomatischen Pflanzen und die symptomatischen Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten,
+    - 2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von *Xanthomonas arboricola* pv. *pruni* beprobt und getestet wird und diese Tests zeigen, dass die Symptome nicht von diesem Schadorganismus verursacht wurden, müssen die Pflanzen nicht entfernt und vernichtet werden.
+
+### 10.8 Pyrus L.
+
+- 10.8.1 Alle Kategorien
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- 10.8.2 Vorstufenmaterial
+- **Beprobung und Untersuchung:**
+- Jede Vorstufenmutterpflanze muss fünfzehn Jahre nach ihrer Anerkennung als Vorstufenmutterpflanze und danach in Abständen von fünfzehn Jahren hinsichtlich *Candidatus* Phytoplasma pyri und *Erwinia amylovora* beprobt und getestet werden.
+- 10.8.3 Basismaterial
+- **Beprobung und Untersuchung:**
+- Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss alle fünfzehn Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma pyri getestet werden.
+- Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma pyri getestet werden; ein repräsentativer Teil der Basismutterpflanzen muss alle fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich des Auftretens von *Erwinia amylovora* beprobt und getestet werden.
+- Bei einem positiven Testergebnis für *Candidatus* Phytoplasma pyri müssen alle Basismutterpflanzen auf der Produktionsfläche beprobt und getestet werden.
+- 10.8.4 Zertifiziertes Material
+- **Beprobung und Untersuchung:**
+- Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen gehalten wurden, muss alle fünfzehn Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma pyri getestet werden.
+- Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle fünf Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von *Candidatus* Phytoplasma pyri getestet werden; ein repräsentativer Teil der zertifizierten Mutterpflanzen muss alle fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich des Auftretens von *Erwinia amylovora* beprobt und getestet werden.
+- Bei einem positiven Testergebnis für *Candidatus* Phytoplasma pyri müssen alle zertifizierten Mutterpflanzen auf der Produktionsfläche beprobt und getestet werden.
+- Zertifizierte Obstpflanzen müssen im Zweifelsfall hinsichtlich *Candidatus* Phytoplasma pyri und *Erwinia amylovora* beprobt und getestet werden.
+- 10.8.5 Vorstufen-, Basis- und zertifiziertes Material
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen von Mutterpflanzen stammen, die kontrolliert und als frei von Symptomen von *Candidatus* Phytoplasma pyri befunden wurden.
+  - b. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Candidatus* Phytoplasma pyri und *Erwinia amylovora* sind;
+    - [tab] oder
+  - [tab] b. ii.
+  - – Es wurden keine Symptome von *Candidatus* Phytoplasma pyri an Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma pyri festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet,
+    - [tab] und
+  - – Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material auf der Produktionsfläche wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Erwinia amylovora* kontrolliert, und alle Pflanzen mit Symptomen von *Erwinia amylovora* sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend vernichtet.
+- 10.8.6 CAC
+- **Beprobung und Untersuchung:**
+- Im Zweifelsfall müssen die Pflanzen hinsichtlich *Candidatus* Phytoplasma pyri und *Erwinia amylovora* beprobt und getestet werden.
+- Bei einem für *Candidatus* Phytoplasma pyri positiven Testergebnis muss ein repräsentativer Anteil der asymptomatischen CAC-Pflanzen auf dieser Produktionsfläche beprobt und hinsichtlich *Candidatus* Phytoplasma pyri getestet werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen aus herkunftsgesichertem Material erzeugt werden, das kontrolliert wurde und als frei von Symptomen von *Candidatus* Phytoplasma pyri befunden wurde.
+  - b. i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in Gebieten erzeugt werden, die bekanntermassen frei von *Candidatus* Phytoplasma pyri und *Erwinia amylovora*sind;
+    - [tab] oder
+  - [tab] b. ii.
+  - – Es wurden keine Symptome von *Candidatus* Phytoplasma pyri und *Erwinia amylovora* an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma pyri und *Erwinia amylovora* festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet;
+    - [tab] und
+  - – Vermehrungsmaterial und Obstpflanzen der Kategorie CAC auf der Produktionsfläche wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Erwinia amylovora* untersucht, und alle Pflanzen mit Symptomen von *Erwinia amylovora* sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend vernichtet;
+    - [tab] oder
+  - b. iii. Symptome von *Candidatus* Phytoplasma pyri wurden an höchstens 2 Prozent der CAC-Pflanzen auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von *Candidatus* Phytoplasma pyri festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet.
+
+### 10.9 Rubus L.
+
+- 10.9.1 Vorstufenmaterial
+- **Visuelle Kontrollen:**
+- Visuelle Kontrollen müssen zweimal jährlich durchgeführt werden.
+- **Beprobung und Untersuchung:**
+-
+  Jede Vorstufenmutterpflanze muss zwei Jahre nach ihrer Anerkennung als Vorstufenmutterpflanze und danach alle zwei Jahre beprobt und hinsichtlich folgender Schadorganismen getestet werden:
+  - – *Arabis* mosaic virus (ArMV)
+  - – Raspberry ringspot virus (RpRSV)
+  - – Strawberry latent ringspot virus (SLRSV)
+  - – Tomato black ring virus (Tomato black ring nepovirus)
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Pflanzen der Kategorie Vorstufenmaterial, die Symptome von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus aufweisen, wurden entfernt und umgehend vernichtet, ausser ein Test hat das Freisein dieser Pflanzen in Bezug auf diese Schadorganismen bestätigt.
+  - b. Pflanzen der Kategorie Vorstufenmaterial auf der Produktionsfläche müssen von anderen Wirtspflanzen isoliert werden; die Distanz der Isolation der Produktionsfläche muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
+- 10.9.2 Basismaterial
+- **Visuelle Kontrolle:**
+- Wenn die Pflanzen im Feld oder in Töpfen aufgezogen werden, müssen die visuelle Kontrollen zweimal jährlich durchgeführt werden. Für Pflanzen, die durch Mikrovermehrung erzeugt und für einen Zeitraum von weniger als drei Monaten gehalten werden, ist nur eine visuelle Kontrolle in diesem Zeitpunkt notwendig.
+- **Beprobung und Untersuchung:**
+- Eine Beprobung und Untersuchung muss durchgeführt werden, falls während den visuellen Kontrollen uneindeutige Symptome von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato black ring virus festgestellt werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Pflanzen der Kategorie Basismaterial, die Symptome von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus aufweisen, wurden entfernt und umgehend vernichtet, ausser ein Test hat das Freisein dieser Pflanzen in Bezug auf diese Schadorganismen bestätigt.
+  - b. Pflanzen der Kategorie Basismaterial auf der Produktionsfläche müssen von anderen Wirtspflanzen isoliert werden; die Distanz der Isolation der Produktionsfläche muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden;
+    - [tab] und
+  - c. Symptome von Viren nach Anhang 3 Ziffer 10.5, die in Bezug auf *Rubus* L. geregelt sind, wurden an höchstens 0,25 Prozent der Pflanzen der Kategorie Basismaterial auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie der Viren festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet.
+- 10.9.3 Zertifiziertes Material
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- **Beprobung und Untersuchung:**
+- Eine Beprobung und Untersuchung muss durchgeführt werden, falls während den visuellen Kontrollen uneindeutige Symptome von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato black ring virus festgestellt werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+-
+  Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen die folgenden Voraussetzungen erfüllt sein:
+  - a. Pflanzen der Kategorie zertifiziertes Material, die Symptome von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus aufweisen, wurden entfernt und umgehend vernichtet, ausser ein Test hat das Freisein dieser Pflanzen in Bezug auf diese Schadorganismen bestätigt.
+  - b. Pflanzen der Kategorie zertifiziertes Material auf der Produktionsfläche müssen von anderen Wirtspflanzen isoliert werden; die Distanz der Isolation der Produktionsfläche muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
+  - c. Symptome von Viren nach Anhang 3 Ziffer 10.5, die in Bezug auf *Rubus* L. geregelt sind, wurden an höchstens 0,5 Prozent der Pflanzen der Kategorie zertifiziertes Material auf der Produktionsfläche während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie der Viren festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet.
+- 10.9.4 CAC
+- **Visuelle Kontrolle:**
+- Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
+- **Beprobung und Untersuchung:**
+- Eine Beprobung und Untersuchung muss durchgeführt werden, falls während den visuellen Kontrollen uneindeutige Symptome von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato black ring virus festgestellt werden.
+- **Massnahmen bezüglich Produktionsfläche, Erzeugungsort und Gebiet:**
+- Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen müssen Pflanzen der Kategorie CAC, die Symptome von *Arabis* mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus aufweisen, gerodet und umgehend vernichtet werden, ausser ein Test hat das Freisein dieser Pflanzen in Bezug auf diese Schadorganismen bestätigt.
+
+## 11. Saatgut von Solanum tuberosum (Kartoffelsamen)
+
+Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt Kontrollen und andere Massnahmen durch, um sicherzustellen, dass die folgenden Anforderungen in Bezug auf das Auftreten von GNQO auf Saatgut von *Solanum tuberosum* erfüllt sind:
+
+- a. Das Saatgut stammt aus Gebieten, in denen ein Auftreten von Potato spindle tuber viroid nicht festgestellt wurde; oder
+- b. im Vermehrungsbetrieb wurden an den Pflanzen während ihrer abgeschlossenen Vegetationsperiode keine Symptome einer durch Potato spindle tuber viroid verursachten Krankheit festgestellt; oder
+- c. die Pflanzen wurden anhand einer repräsentativen Probe mit geeigneten Methoden amtlich auf Potato spindle tuber viroid getestet und dabei als frei von diesem Schadorganismus befunden.
+
+## 12. Zum Anpflanzen bestimmtes Vermehrungsmaterial und Pflanzgut von Humulus lupulus, ausser Samen
+
+Die zuständige amtliche Stelle oder der Betrieb unter amtlicher Überwachung der zuständigen amtlichen Stelle führt Kontrollen und andere Massnahmen durch, um sicherzustellen, dass die in der folgenden Tabelle genannten Voraussetzungen hinsichtlich der jeweiligen GNQO und zum Anpflanzen bestimmten Pflanzen erfüllt sind:
+
+| Schadorganismus oder Symptome |  | Pflanzenart | Massnahmen |
+|---|---|---|---|
+| 12.1 *Verticillium dahliae* Kleb. [VERTDA] |  | *Humulus lupulus* L. | a. Die zum Anpflanzen bestimmten Pflanzen stammen von Mutterpflanzen, die zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert und als frei von Symptomen von *Verticillium dahliae* befunden wurden; undb. i. die zum Anpflanzen bestimmten Pflanzen wurden an einem Erzeugungsort erzeugt, der bekanntermassen frei von *Verticilium dahliae* ist; oderii. – die zum Anpflanzen bestimmten Pflanzen wurden von Beständen von *Humulus lupulus* zur Hopfenerzeugung isoliert; und– die Produktionsfläche wurde während der letzten abgeschlossenen Vegetationsperiode zu geeigneten Zeitpunkten durch visuelle Kontrolle des Blattwerks als frei von *Verticillium dahliae* befunden; und– die Historie von Fruchtfolge und Entwicklung bodenbürtiger Krankheiten auf den Feldern wurde dokumentiert, und zwischen dem Nachweis von *Verticillium dahliae*und der nächsten Anpflanzung lag eine Anbaupause für die Wirtspflanzen von mindestens vier Jahren. |
+| 12.2 *Verticillium nonalfalfae*Inderbitzin, H.W. Platt, Bostock, R.M. Davis & K.V. Subbarao [VERTNO] |  | *Humulus lupulus*L. | a. Die zum Anpflanzen bestimmten Pflanzen stammen von Mutterpflanzen, die zu dem am besten geeigneten Zeitpunkt für den Nachweis des Schadorganismus visuell kontrolliert und als frei von Symptomen von *Verticillium nonalfalfae* befunden wurden; undb. i. die zum Anpflanzen bestimmten Pflanzen wurden an einem Erzeugungsort erzeugt, der bekanntermassen frei von *Verticilium nonalfalfae* ist; oderii) – die zum Anpflanzen bestimmten Pflanzen wurden von Beständen von *Humulus lupulus* zur Hopfenerzeugung isoliert; und– die Produktionsfläche wurde während der letzten abgeschlossenen Vegetationsperiode zu geeigneten Zeitpunkten durch visuelle Kontrolle des Blattwerks als frei von *Verticillium nonalfalfae* befunden; und– die Historie von Fruchtfolge und Entwicklung bodenbürtiger Krankheiten auf den Feldern wurde dokumentiert, und zwischen dem Nachweis von *Verticillium nonalfalfae* und der nächsten Anpflanzung lag eine Anbaupause für die Wirtspflanzen von mindestens vier Jahren. |
 
-Die zu ergreifenden Massnahmen sind in Anhang 1 der Rebenpflanzgutverordnung
-des WBF vom 2. November 200611 aufgeführt.
-
-2.
-
-Zum Anpflanzen bestimmtes forstliches Vermehrungsmaterial
-für die Verwendung im Wald
-
-Die visuellen Kontrollen werden durch die zuständige amtliche Stelle und gegebenenfalls durch den Betrieb unter der Aufsicht der zuständigen amtlichen Stelle
-durchgeführt.
-
-2.1
-
-Castanea sativa Mill.
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-
-10
-11
-
-SR 916.151
-SR 916.151.3
-
-59
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen muss eine der folgenden Voraussetzungen erfüllt sein:
-a. Das Ausgangsmaterial muss in Gebieten erzeugt werden, die bekanntermassen frei von Cryphonectria parasitica (Murrill) Barr sind.
-b. Im Betriebsteil wurden während der letzten vollständigen Vegetationsperiode keine Symptome von Cryphonectria parasitica (Murrill) Barr
-festgestellt.
-c. Forstliches Vermehrungsmaterial, ausser Samen, mit Symptomen von
-Cryphonectria parasitica (Murrill) Barr wurde entfernt, das restliche
-Material wurde in wöchentlichen Abständen kontrolliert, und seit mindestens drei Wochen vor dem Inverkehrbringen wurden im Betriebsteil
-keine Symptome von Cryphonectria parasitica (Murrill) Barr mehr
-festgestellt.
-
-2.2
-
-Pinus spp.
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen muss eine der folgenden Voraussetzungen erfüllt sein:
-a. Das Ausgangsmaterial muss in Gebieten erzeugt werden, die bekanntermassen frei von Dothistroma pini Hulbary, Dothistroma septosporum (Dorogin) Morelet und Lecanosticta acicola (von Thümen) Sydow
-sind.
-b. Während der letzten vollständigen Vegetationsperiode wurden keine
-Symptome von Dothistroma pini Hulbary, Dothistroma septosporum
-(Dorogin) Morelet und Lecanosticta acicola (von Thümen) Sydow im
-Betriebsteil oder in der unmittelbaren Umgebung festgestellt.
-c. Gegen den Befall durch Dothistroma pini Hulbary, Dothistroma septosporum (Dorogin) Morelet und Lecanosticta acicola (von Thümen) Sydow wurden geeignete Behandlungen durchgeführt, und das forstliche
-Vermehrungsmaterial, ausser Samen, wurde vor dem Inverkehrbringen
-kontrolliert und als frei von Symptomen von Dothistroma pini Hulbary,
-Dothistroma septosporum (Dorogin) Morelet und Lecanosticta acicola
-(von Thümen) Sydow befunden.
-
-3.
-
-Zum Anpflanzen bestimmtes Vermehrungsmaterial und
-Pflanzgut von Obstarten zur Fruchterzeugung
-
-Für das Inverkehrbringen von nicht anerkanntem Vermehrungsmaterial, einschliesslich Pflanzgut von Obstarten zur Fruchterzeugung, gelten die in dieser Ziffer aufge60
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-führten pflanzengesundheitlichen Bestimmungen der Kategorie CAC12 (Conformitas
-Agraria Communitatis).
-Die visuellen Kontrollen werden durch die zuständige amtliche Stelle und gegebenenfalls durch den Betrieb unter der Aufsicht der zuständigen amtlichen Stelle
-durchgeführt.
-
-3.1
-
-Castanea sativa Mill.
-
-3.1.1
-
-Alle Kategorien
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-
-3.1.2
-
-Vorstufen- und Basismaterial
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen muss eine der folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen- und
-Basismaterial müssen in Gebieten erzeugt werden, die bekanntermassen
-frei von Cryphonectria parasitica sind.
-b. Während der letzten vollständigen Vegetationsperiode wurden an den
-Pflanzen der Kategorien Vorstufen- und Basismaterial im Betriebsteil
-im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der
-Biologie von Cryphonectria parasitica keine Symptome von Cryphonectria parasitica festgestellt.
-
-3.1.3
-
-Zertifiziertes Material und CAC
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen muss eine der folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorien zertifiziertes
-Material und CAC müssen in Gebieten erzeugt werden, die bekanntermassen frei von Cryphonectria parasitica sind.
-b. Während der letzten vollständigen Vegetationsperiode wurden an den
-Pflanzen der Kategorien zertifiziertes Material und CAC im Betriebsteil
-im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der
-Biologie von Cryphonectria parasitica keine Symptome von Cryphonectria parasitica festgestellt.
-c. Pflanzen der Kategorien zertifiziertes Material und CAC mit Symptomen von Cryphonectria parasitica wurden entfernt, die übrigen Pflanzen wurden in wöchentlichen Abständen kontrolliert, und seit mindes-
-
-12
-
-Vermehrungsmaterial-Verordnung vom 7. Dezember 1998
-
-61
-
-916.201
-
-Landwirtschaftliche Produktion
-
-tens drei Wochen vor dem Inverkehrbringen wurden im Betriebsteil
-keine Symptome von Cryphonectria parasitica mehr festgestellt.
-
-3.2
-3.2.1
-
-Citrus L., Fortunella Swingle und Poncirus Raf.
-Vorstufenmaterial
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen zweimal jährlich durchgeführt werden.
-Beprobung und Untersuchung:
-Jede Kandidaten-Vorstufenmutterpflanze muss hinsichtlich Citrus tristeza
-virus (europäische Isolate), Spiroplasma citri und Plenodomus tracheiphilus
-beprobt und getestet werden. Jede Vorstufenmutterpflanze muss jedes Jahr
-hinsichtlich des Auftretens von Spiroplasma citri beprobt und getestet werden. Jede Vorstufenmutterpflanze muss drei Jahre nach ihrer Anerkennung
-als Vorstufenmutterpflanze und danach in Abständen von drei Jahren hinsichtlich Citrus tristeza virus (europäische Isolate) beprobt und getestet werden.
-
-3.2.2
-
-Basismaterial
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen zweimal jährlich bezüglich Citrus tristeza virus
-(europäische Isolate), Spiroplasma citri Saglio et al. und Plenodomus tracheiphilus durchgeführt werden.
-Beprobung und Untersuchung:
-Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten
-wurden, muss jede Basismutterpflanze alle drei Jahre beprobt und auf das
-Auftreten von Citrus tristeza virus (europäische Isolate) getestet werden. Ein
-repräsentativer Teil der Basismutterpflanzen muss alle drei Jahre beprobt
-und auf das Auftreten von Spiroplasma citri getestet werden.
-Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss jedes Jahr ein repräsentativer Teil der Basismutterpflanzen
-beprobt und auf das Auftreten von Citrus tristeza virus (europäische Isolate)
-und Spiroplasma citri getestet werden. Bei einem für Citrus tristeza virus
-(europäische Isolate) positiven Testresultat müssen alle Basismutterpflanzen
-im Betriebsteil beprobt und auf den Schadorganismus getestet werden.
-
-3.2.3
-
-Zertifiziertes Material
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen zweimal jährlich bezüglich Citrus tristeza virus
-(europäische Isolate), Spiroplasma citri Saglio et al. und Plenodomus tracheiphilus durchgeführt werden.
-
-62
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Beprobung und Untersuchung:
-Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen
-gehalten wurden, muss ein repräsentativer Teil der zertifizierten Mutterpflanzen jedes Jahr beprobt und auf das Auftreten von Citrus tristeza virus
-(europäische Isolate) getestet werden. Im Zweifelsfall kann ein repräsentativer Teil der zertifizierten Mutterpflanzen auf andere Schadorganismen als
-Citrus tristeza virus (europäische Isolate) getestet werden.
-Bei einem für Citrus tristeza virus (europäische Isolate) positiven Testresultat müssen alle zertifizierten Mutterpflanzen im Betriebsteil beprobt und getestet werden.
-3.2.4
-
-Vorstufen-, Basis- und zertifiziertes Material
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-muss eine der folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die
-bekanntermassen frei von Citrus tristeza virus (europäische Isolate),
-Spiroplasma citri und Plenodomus tracheiphilus sind.
-b. Falls die Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes
-Material in einer insektensicheren Einrichtung gehalten wurden, wurden an diesen Pflanzen während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der
-klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen
-und der Biologie von Citrus tristeza virus (europäische Isolate), Spiroplasma citri und Plenodomus tracheiphilus keine Symptome von Citrus
-tristeza virus (europäische Isolate), Spiroplasma citri und Plenodomus
-tracheiphilus festgestellt.
-c. Falls die Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes
-Material nicht in einer insektensicheren Einrichtung gehalten wurden,
-wurden an diesen Pflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter
-Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Citrus tristeza virus (europäische Isolate), Spiroplasma citri und Plenodomus tracheiphilus
-keine Symptome von Citrus tristeza virus (europäische Isolate), Spiroplasma citri und Plenodomus tracheiphilus festgestellt, und ein repräsentativer Teil des Materials wurde vor dem Inverkehrbringen beprobt
-und hinsichtlich Citrus tristeza virus getestet.
-
-3.2.5
-
-CAC
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-
-63
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Beprobung und Untersuchung:
-Die identifizierte Quelle des Materials muss basierend auf einer Beprobung
-und Untersuchung als frei von Citrus tristeza virus (europäische Isolate),
-Spiroplasma citri und Plenodomus tracheiphilus befunden worden sein.
-Falls die identifizierte Quelle des Materials in insektensicheren Einrichtungen gehalten wurde, muss ein repräsentativer Teil dieses Materials alle acht
-Jahre beprobt und auf das Auftreten von Citrus tristeza virus (europäische
-Isolate) getestet werden.
-Falls die identifizierte Quelle des Materials nicht in insektensicheren Einrichtungen gehalten wurde, muss ein repräsentativer Teil dieses Materials alle drei Jahre beprobt und auf das Auftreten von Citrus tristeza virus (europäische Isolate) getestet werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-hinsichtlich der identifizierten Quelle des Materials müssen die folgenden
-Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen
-aus herkunftsgesichertem Material erzeugt werden, das seit Beginn der
-letzten Vegetationsperiode als frei von Citrus tristeza virus (europäische
-Isolate), Spiroplasma citri und Plenodomus tracheiphilus befunden
-wurde.
-b.i. CAC-Pflanzen müssen in Gebieten erzeugt werden, die bekanntermassen frei von Citrus tristeza virus (europäische Isolate), Spiroplasma citri
-und Plenodomus tracheiphilus sind;
-oder
-b.ii. Während der letzten vollständigen Vegetationsperiode wurden an den
-CAC-Pflanzen im Betriebsteil keine Symptome von Citrus tristeza virus
-(europäische Isolate), Spiroplasma citri und Plenodomus tracheiphilus
-im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der
-Biologie von Citrus tristeza virus (europäische Isolate), Spiroplasma citri und Plenodomus tracheiphilus festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und
-umgehend vernichtet;
-oder
-b.iii. Symptome von Citrus tristeza virus (europäische Isolate), Spiroplasma
-citri und Plenodomus tracheiphilus wurden an höchstens 2 % der CACPflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung
-der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Citrus tristeza virus (europäische Isolate),
-Spiroplasma citri und Plenodomus tracheiphilus festgestellt, und diese
-Pflanzen sowie alle symptomatischen Pflanzen in der unmittelbaren
-Umgebung wurden entfernt und umgehend vernichtet; die übrigen
-
-64
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Pflanzen müssen vor dem Inverkehrbringen stichprobenartig getestet
-werden.
-
-3.3
-3.3.1
-
-Cydonia oblonga Mill.
-Alle Kategorien
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-
-3.3.2
-
-Vorstufenmaterial
-Beprobung und Untersuchung:
-Jede Vorstufenmutterpflanze muss fünfzehn Jahre nach ihrer Anerkennung
-als Vorstufenmutterpflanze und danach in Abständen von fünfzehn Jahren
-hinsichtlich Erwinia amylovora beprobt und getestet werden.
-
-3.3.3
-
-Basismaterial
-Beprobung und Untersuchung:
-Ein repräsentativer Anteil der Basismutterpflanzen muss alle fünfzehn
-Jahren risikobasiert hinsichtlich Erwinia amylovora beprobt und getestet
-werden.
-
-3.3.4
-
-Zertifiziertes Material
-Beprobung und Untersuchung:
-Ein repräsentativer Anteil der zertifizierten Mutterpflanzen muss alle fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen
-hinsichtlich Erwinia amylovora beprobt und getestet werden. Zertifizierte
-Obstpflanzen müssen im Zweifelsfall hinsichtlich Erwinia amylovora beprobt und getestet werden.
-
-3.3.5
-
-Vorstufen-, Basis- und zertifiziertes Material
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-muss eine der folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die
-bekanntermassen frei von Erwinia amylovora sind.
-b. Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material
-wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen
-Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Erwinia amylovora kontrolliert, und alle Pflanzen mit Symptomen von Erwinia amylovora sowie alle umliegenden Wirtspflanzen
-wurden entfernt und umgehend vernichtet.
-
-65
-
-916.201
-3.3.6
-
-Landwirtschaftliche Produktion
-
-CAC
-Beprobung und Untersuchung:
-Im Zweifelsfall müssen die Pflanzen hinsichtlich Erwinia amylovora beprobt und getestet werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-muss eine der folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in
-Gebieten erzeugt werden, die bekanntermassen frei von Erwinia amylovora sind.
-b. Die CAC-Pflanzen im Betriebsteil wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter
-Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Erwinia amylovora kontrolliert, und alle Pflanzen mit Symptomen von Erwinia amylovora sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend
-vernichtet.
-
-3.4
-
-Fragaria L.
-
-3.4.1
-
-Alle Kategorien
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen zweimal jährlich durchgeführt werden. Die
-Blätter von Fragaria L. müssen visuell hinsichtlich Phytophthora fragariae
-kontrolliert werden.
-Bei Pflanzen und Material, die durch Mikrovermehrung erzeugt wurden und
-für eine Dauer von weniger als drei Monaten gehalten werden, ist nur eine
-visuelle Kontrolle während diesem Zeitraum notwendig.
-
-3.4.2
-
-Vorstufenmaterial
-Beprobung und Untersuchung:
-Jede Vorstufenmutterpflanze muss ein Jahr nach ihrer Anerkennung als
-Vorstufenmutterpflanze und danach jede Vegetationsperiode beprobt und
-hinsichtlich folgender Schadorganismen getestet werden:
-– Aphelenchoides besseyi
-– Arabis mosaic virus (ArMV)
-– Phytophthora fragariae
-– Raspberry ringspot virus (RpRSV)
-– Strawberry crinkle virus
-– Strawberry latent ringspot virus (SLRSV)
-– Strawberry mild yellow edge virus
-– Strawberry vein banding virus
-
-66
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-–
-–
-3.4.3
-
-916.201
-
-Tomato black ring virus
-Xanthomonas fragariae
-
-Basismaterial
-Beprobung und Untersuchung:
-Bei Feststellung von Symptomen von Phytophthora fragariae auf den Blättern muss eine repräsentative Wurzelprobe gezogen und in Bezug auf den
-Schadorganismus getestet werden. Bei uneindeutigen Symptomen von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus,
-Strawberry latent ringspot virus, Strawberry mild yellow edge virus,
-Strawberry vein banding virus oder Tomato black ring virus muss eine Probe
-gezogen und getestet werden. Im Zweifelsfall müssen die Pflanzen hinsichtlich Aphelenchoides besseyi oder Xanthomonas fragariae beprobt und getestet werden.
-
-3.4.4
-
-Vorstufen- und Basismaterial
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Beerenobstpflanzen der Kategorien Vorstufen- und Basismaterial müssen aus Mutterpflanzen erzeugt werden, die
-kontrolliert und als frei von Symptomen von Xanthomonas fragariae
-und Phytophthora fragariae befunden wurden.
-b. i. Vermehrungsmaterial und Beerenobstpflanzen der Kategorien Vorstufen- und Basismaterial müssen in Gebieten erzeugt werden, die bekanntermassen frei von Xanthomonas fragariae und Phytophthora fragariae
-sind;
-oder
-b. ii.
-– während der letzten vollständigen Vegetationsperiode wurden an
-den Pflanzen der Kategorien Vorstufen- und Basismaterial im Betriebsteil keine Symptome von Xanthomonas fragariae im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen
-Bedingungen, der Wachstumsbedingungen der Pflanzen und der
-Biologie von Xanthomonas fragariae festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren
-Nachbarpflanzen wurden entfernt und umgehend vernichtet,
-und
-– während der letzten vollständigen Vegetationsperiode wurden an
-den Blättern der Pflanzen der Kategorien Vorstufen- und Basismaterial im Betriebsteil keine Symptome von Phytophthora fragariae
-im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen
-und der Biologie von Phytophthora fragariae festgestellt, und alle
-infizierten Pflanzen sowie Pflanzen in einem Radius von 5 m wurden entfernt und umgehend vernichtet;
-67
-
-916.201
-
-Landwirtschaftliche Produktion
-
-und
-Pflanzen der Kategorien Vorstufen- und Basismaterial mit Symptomen von Arabis mosaic virus, Raspberry ringspot virus,
-Strawberry crinkle virus, Strawberry latent ringspot virus,
-Strawberry mild yellow edge virus, Strawberry vein banding virus
-und Tomato black ring virus wurden entfernt und umgehend vernichtet; ausser ein Test hat bestätigt, dass die Pflanzen nicht durch
-diese Schadorganismen befallen sind.
-c.i. Zwischen dem Auftreten von Xanthomonas fragariae und der nächsten
-Anpflanzung muss eine Ruhezeit von mindestens einem Jahr liegen;
-Zwischen dem Auftreten von Phytophthora fragariae und der nächsten
-Anpflanzung muss eine Ruhezeit von mindestens zehn Jahren liegen;
-oder
-c.ii. im Falle von Phytophthora fragariae müssen die verwendeten Anbauflächen und die festgestellten bodenbürtigen Krankheiten für den Betriebsteil aufgezeichnet werden;
-oder
-c.iii. Pflanzen der Kategorien Vorstufen- und Basismaterial im Betriebsteil
-müssen von anderen Wirtspflanzen isoliert werden. Die Distanz der Isolation des Betriebsteils muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von Xanthomonas fragariae, Arabis mosaic virus, Raspberry ringspot virus,
-Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry
-mild yellow edge virus, Strawberry vein banding virus und Tomato
-black ring virus im betreffenden Gebiet und von den relevanten Risiken
-gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
-–
-
-3.4.5
-
-Zertifiziertes Material
-Beprobung und Untersuchung:
-Bei Feststellung von Symptomen von Phytophthora fragariae auf den Blättern muss eine repräsentative Wurzelprobe gezogen und in Bezug auf den
-Schadorganismus getestet werden. Bei uneindeutigen Symptomen von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus,
-Strawberry latent ringspot virus, Strawberry mild yellow edge virus,
-Strawberry vein banding virus oder Tomato black ring virus muss eine Probe
-gezogen und getestet werden. Im Zweifelsfall müssen die Pflanzen hinsichtlich Aphelenchoides besseyi oder Xanthomonas fragariae beprobt und getestet werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Beerenobstpflanzen der Kategorie zertifiziertes Material müssen aus Mutterpflanzen erzeugt werden, die kontrolliert
-und als frei von Symptomen von Xanthomonas fragariae und Phytophthora fragariae befunden wurden.
-
-68
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-b. i. Vermehrungsmaterial und Beerenobstpflanzen der Kategorie zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen
-frei von Xanthomonas fragariae und Phytophthora fragariae sind;
-oder
-b. ii.
-– während der letzten vollständigen Vegetationsperiode wurden an
-den Pflanzen der Kategorie zertifiziertes Material im Betriebsteil
-keine Symptome von Xanthomonas fragariae im geeignetsten
-Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Xanthomonas fragariae festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren
-Nachbarpflanzen wurden entfernt und umgehend vernichtet,
-und
-– während der letzten vollständigen Vegetationsperiode wurden an
-den Blättern der Pflanzen der Kategorie zertifiziertes Material im
-Betriebsteil keine Symptome von Phytophthora fragariae im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und
-der Biologie von Phytophthora fragariae festgestellt, und alle infizierten Pflanzen sowie Pflanzen in einem Radius von 5 m wurden
-entfernt und umgehend vernichtet,
-und
-– Pflanzen der Kategorie zertifiziertes Material mit Symptomen von
-Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle
-virus, Strawberry latent ringspot virus, Strawberry mild yellow
-edge virus, Strawberry vein banding virus oder Tomato black ring
-virus wurden entfernt und umgehend vernichtet; ausser ein Test
-hat bestätigt, dass die Pflanzen nicht durch diese Schadorganismen
-befallen sind;
-oder
-b.iii. Während der letzten vollständigen Vegetationsperiode wurden an
-höchstens 2 % der Pflanzen der Kategorie zertifiziertes Material im Betriebsteil Symptome von Xanthomonas fragariae im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen,
-der Wachstumsbedingungen der Pflanzen und der Biologie von Xanthomonas fragariae festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren Nachbarpflanzen wurden entfernt und umgehend vernichtet.
-c.i. Zwischen dem Auftreten von Xanthomonas fragariae und der nächsten
-Anpflanzung muss eine Ruhezeit von mindestens einem Jahr liegen;
-Zwischen dem Auftreten von Phytophthora fragariae und der nächsten
-Anpflanzung muss eine Ruhezeit von mindestens zehn Jahren liegen;
-oder
-c.ii. Im Falle von Phytophthora fragariae müssen die verwendeten Anbauflächen und die festgestellten bodenbürtigen Krankheiten für den Betriebsteil aufgezeichnet werden;
-69
-
-916.201
-
-Landwirtschaftliche Produktion
-
-oder
-c.iii. Pflanzen der Kategorien Vorstufen- und Basismaterial des Betriebsteils
-müssen von anderen Wirtspflanzen isoliert werden. Die Distanz der Isolation des Betriebsteils muss abhängig von den örtlichen Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens von Xanthomonas fragariae, Arabis mosaic virus, Raspberry ringspot virus,
-Strawberry crinkle virus, Strawberry latent ringspot virus, Strawberry
-mild yellow edge virus, Strawberry vein banding virus und Tomato
-black ring im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
-3.4.6
-
-CAC Material
-Beprobung und Untersuchung:
-Bei Feststellung von Symptomen von Phytophthora fragariae auf den Blättern muss eine repräsentative Wurzelprobe gezogen und in Bezug auf den
-Schadorganismus getestet werden. Bei uneindeutigen Symptomen von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus,
-Strawberry latent ringspot virus, Strawberry mild yellow edge virus,
-Strawberry vein banding virus oder Tomato black ring virus muss eine Probe
-gezogen und getestet werden. Im Zweifelsfall müssen die Pflanzen hinsichtlich Aphelenchoides besseyi oder Xanthomonas fragariae beprobt und getestet werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Beerenobstpflanzen der Kategorie CAC
-müssen aus herkunftsgesichertem Material erzeugt werden, das kontrolliert und als frei von Symptomen von Xanthomonas fragariae und Phytophthora fragariae befunden wurde.
-b. i. Vermehrungsmaterial und Beerenobstpflanzen der Kategorie CAC
-müssen in Gebieten erzeugt werden, die bekanntermassen frei von Xanthomonas fragariae und Phytophthora fragariae sind;
-oder
-b. ii.
-– während der letzten vollständigen Vegetationsperiode wurden an
-den CAC-Pflanzen im Betriebsteil keine Symptome von Xanthomonas fragariae im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Xanthomonas fragariae
-festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren Nachbarpflanzen wurden entfernt und
-umgehend vernichtet,
-und
-– während der letzten vollständigen Vegetationsperiode wurden an
-den Blättern der CAC-Pflanzen im Betriebsteil keine Symptome
-
-70
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-c.
-
-916.201
-
-von Phytophthora fragariae im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Phytophthora
-fragariae festgestellt, und alle infizierten Pflanzen sowie Pflanzen
-in einem Radius von 5 m wurden entfernt und umgehend vernichtet,
-und
-– CAC-Pflanzen mit Symptomen von Arabis mosaic virus, Raspberry ringspot virus, Strawberry crinkle virus, Strawberry latent
-ringspot virus, Strawberry mild yellow edge virus, Strawberry vein
-banding virus und Tomato black ring virus wurden entfernt und
-umgehend vernichtet; ausser ein Test hat bestätigt, dass die Pflanzen nicht durch diese Schadorganismen befallen sind;
-oder
-Während der letzten vollständigen Vegetationsperiode wurden an
-höchstens 5 % der CAC-Pflanzen im Betriebsteil Symptome von Xanthomonas fragariae im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen
-der Pflanzen und der Biologie von Xanthomonas fragariae festgestellt,
-und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren
-Umgebung sowie deren Nachbarpflanzen wurden entfernt und umgehend vernichtet.
-
-3.5
-
-Malus Mill.
-
-3.5.1
-
-Alle Kategorien
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-
-3.5.2
-
-Vorstufenmaterial
-Beprobung und Untersuchung:
-Jede Vorstufenmutterpflanze muss fünfzehn Jahre nach ihrer Anerkennung
-als Vorstufenmutterpflanze und danach in Abständen von fünfzehn Jahren
-hinsichtlich Erwinia amylovora und Candidatus Phytoplasma mali beprobt
-und getestet werden.
-
-3.5.3
-
-Basismaterial
-Beprobung und Untersuchung:
-Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten
-wurden, muss alle fünfzehn Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma mali
-getestet werden.
-Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma mali
-71
-
-916.201
-
-Landwirtschaftliche Produktion
-
-getestet werden; ein repräsentativer Teil der Basismutterpflanzen muss alle
-fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich des Auftretens von Erwinia amylovora beprobt und getestet
-werden.
-Bei einem positiven Testergebnis für Candidatus Phytoplasma mali müssen
-alle Basismutterpflanzen im Betriebsteil beprobt und getestet werden.
-3.5.4
-
-Zertifiziertes Material
-Beprobung und Untersuchung:
-Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen
-gehalten wurden, muss alle fünfzehn Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma mali getestet werden.
-Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle fünf Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma mali getestet werden; ein repräsentativer Teil der zertifizierten
-Mutterpflanzen muss alle fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich des Auftretens von Erwinia amylovora beprobt und getestet werden.
-Bei einem positiven Testergebnis für Candidatus Phytoplasma mali müssen
-alle zertifizierten Mutterpflanzen im Betriebsteil beprobt und getestet werden.
-Zertifizierte Obstpflanzen müssen im Zweifelsfall hinsichtlich Candidatus
-Phytoplasma mali und Erwinia amylovora beprobt und getestet werden.
-
-3.5.5
-
-Vorstufen-, Basis- und zertifiziertes Material
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen von Mutterpflanzen stammen,
-die kontrolliert und als frei von Symptomen von Candidatus Phytoplasma mali befunden wurden.
-b. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die
-bekanntermassen frei von Candidatus Phytoplasma mali und Erwinia
-amylovora sind;
-oder
-b. ii.
-– es wurden keine Symptome von Candidatus Phytoplasma mali
-an Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im Betriebsteil während der
-letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum
-im Jahr unter Berücksichtigung der klimatischen Bedingungen, der
-
-72
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-–
-
-3.5.6
-
-916.201
-
-Wachstumsbedingungen der Pflanzen und der Biologie von
-Candidatus Phytoplasma mali festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt
-und umgehend vernichtet,
-und
-Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen, Basis- und zertifiziertes Material im Betriebsteil wurden während
-der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie
-von Erwinia amylovora kontrolliert, und alle Pflanzen mit Symptomen von Erwinia amylovora sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend vernichtet.
-
-CAC
-Beprobung und Untersuchung:
-Im Zweifelsfall müssen die Pflanzen hinsichtlich Erwinia amylovora und
-Candidatus Phytoplasma mali beprobt und getestet werden.
-Bei Feststellung von CAC-Pflanzen mit Symptomen von Candidatus Phytoplasma mali bei visuellen Kontrollen muss ein repräsentativer Teil der übrigen asymptomatischen CAC-Pflanzen in diesem Betriebsteil hinsichtlich
-Candidatus Phytoplasma mali beprobt und getestet werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen
-aus herkunftsgesichertem Material erzeugt werden, das kontrolliert
-wurde und als frei von Symptomen von Candidatus Phytoplasma mali
-befunden wurde.
-b. i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in
-Gebieten erzeugt werden, die bekanntermassen frei von Candidatus
-Phytoplasma mali und Erwinia amylovora sind;
-oder
-b. ii.
-– es wurden keine Symptome von Candidatus Phytoplasma mali an
-Vermehrungsmaterial und Obstpflanzen der Kategorie CAC im
-Betriebsteil während der letzten vollständigen Vegetationsperiode
-im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen
-und der Biologie von Candidatus Phytoplasma mali festgestellt,
-und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet,
-und
-– Vermehrungsmaterial und Obstpflanzen der Kategorie CAC im
-Betriebsteil wurden während der letzten vollständigen Vegetati73
-
-916.201
-
-Landwirtschaftliche Produktion
-
-onsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen
-der Pflanzen und der Biologie von Erwinia amylovora untersucht,
-und alle Pflanzen mit Symptomen von Erwinia amylovora sowie
-alle umliegenden Wirtspflanzen wurden entfernt und umgehend
-vernichtet;
-oder
-b. iii. Symptome von Candidatus Phytoplasma mali wurden an höchstens
-2 % der CAC-Pflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Candidatus Phytoplasma
-mali festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet.
-
-3.6
-3.6.1
-
-Prunus amygdalus, P. armeniaca, P. avium, P. cerasus und
-P. domestica
-Vorstufenmaterial
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen zweimal jährlich hinsichtlich Candidatus Phytoplasma prunorum, Plum pox virus (Sharka) und Xanthomonas arboricola
-pv. pruni durchgeführt werden.
-Beprobung und Untersuchung:
-Jede Vorstufenmutterpflanze muss fünf Jahre nach ihrer Anerkennung als
-Vorstufenmutterpflanze und danach in Abständen von fünf Jahren hinsichtlich Plum pox virus und Candidatus Phytoplasma prunorum beprobt und getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der Vorstufenmutterpflanzen in Bezug auf Xanthomonas arboricola pv. pruni beprobt und
-getestet werden.
-Vorstufenmutterpflanzen, die für die Erzeugung von Unterlagen von Prunus
-bestimmt sind, wurden in den letzten fünf Vegetationsperioden hinsichtlich
-des Auftretens von Plum pox virus beprobt und getestet und als frei von diesem Schadorganismus befunden. Vorstufenmutterpflanzen von Prunus domestica, die für die Erzeugung von Unterlagen bestimmt sind, wurden in den
-letzten fünf Vegetationsperioden hinsichtlich des Auftretens von Candidatus
-Phytoplasma prunorum beprobt und getestet und als frei von diesem Schadorganismus befunden.
-
-3.6.2
-
-Basismaterial, zertifiziertes Material und CAC
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-
-3.6.3
-
-Basismaterial
-Beprobung und Untersuchung:
-
-74
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten
-wurden, muss alle drei Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden. Ein
-repräsentativer Teil der Basismutterpflanzen muss alle zehn Jahre beprobt
-und auf das Auftreten von Candidatus Phytoplasma prunorum getestet werden.
-Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss jedes Jahr ein repräsentativer Teil der Basismutterpflanzen
-beprobt und auf das Auftreten von Plum pox virus getestet werden; jede Basismutterpflanze soll dadurch im Zeitraum von zehn Jahren einmal auf Plum
-pox virus getestet werden.
-Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der nichtblühenden
-Basismutterpflanzen aufgrund einer Bewertung des Infektionsrisikos dieser
-Pflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma prunorum getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der Basismutterpflanzen in Bezug auf Xanthomonas arboricola pv. pruni beprobt
-und getestet werden.
-Ein repräsentativer Teil der Basismutterpflanzen, die für die Erzeugung von
-Unterlagen bestimmt sind, muss jedes Jahr beprobt, auf das Auftreten von
-Plum pox virus getestet und als frei von diesem Schadorganismus befunden
-werden. Basismutterpflanzen von Prunus domestica, die für die Erzeugung
-von Unterlagen bestimmt sind, wurden in den letzten fünf Vegetationsperioden hinsichtlich des Auftretens von Candidatus Phytoplasma prunorum beprobt und getestet und als frei von diesem Schadorganismus befunden.
-Bei einem Nachweis von Candidatus Phytoplasma prunorum oder Plum pox
-virus müssen alle Basismutterpflanzen im Betriebsteil beprobt und getestet
-werden.
-3.6.4
-
-Zertifiziertes Material
-Beprobung und Untersuchung:
-Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen
-gehalten wurden, muss alle fünf Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden. Ein repräsentativer Teil der zertifizierten Mutterpflanzen muss
-alle fünfzehn Jahre beprobt und auf das Auftreten von Candidatus Phytoplasma prunorum getestet werden.
-Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Plum pox virus
-getestet werden; jede zertifizierte Mutterpflanze soll dadurch im Zeitraum
-von fünfzehn Jahren einmal auf Plum pox virus getestet werden.
-Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der nichtblühenden zertifizierten Mutterpflanzen aufgrund einer Bewertung des In75
-
-916.201
-
-Landwirtschaftliche Produktion
-
-fektionsrisikos dieser Pflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma prunorum getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der zertifizierten Mutterpflanzen in Bezug auf Xanthomonas arboricola pv. pruni beprobt und getestet werden.
-Ein repräsentativer Teil der zertifizierten Mutterpflanzen, die für die Erzeugung von Unterlagen bestimmt sind, muss jedes Jahr beprobt, auf das Auftreten von Plum pox virus getestet und als frei von diesem Schadorganismus
-befunden werden. Zertifizierte Mutterpflanzen von Prunus domestica, die
-für die Erzeugung von Unterlagen bestimmt sind, wurden in den letzten fünf
-Vegetationsperioden hinsichtlich des Auftretens von Candidatus Phytoplasma prunorum beprobt und getestet und als frei von diesem Schadorganismus
-befunden.
-Bei einem Nachweis von Candidatus Phytoplasma prunorum oder Plum pox
-virus, müssen alle zertifizierten Mutterpflanzen im Betriebsteil beprobt und
-getestet werden. Ein repräsentativer Teil der zertifizierten Obstpflanzen, die
-keine Symptome von Plum pox virus bei der visuellen Kontrolle aufweisen,
-kann beprobt und getestet werden.
-3.6.5
-
-Vorstufen-, Basis- und zertifiziertes Material
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. i.
-Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-,
-Basis- und zertifiziertes Material müssen aus Mutterpflanzen erzeugt
-worden sein, die während der letzten drei Vegetationsperioden hinsichtlich Plum pox virus beprobt, getestet und als frei von diesem
-Schadorganismus befunden wurden;
-und
-a. ii. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-,
-Basis- und zertifiziertes Material wurden aus Mutterpflanzen erzeugt, die kontrolliert und als frei von Symptomen von Candidatus
-Phytoplasma prunorum und Xanthomonas arboricola pv. pruni befunden wurden;
-und
-a. iii. Vorstufen-, Basis- und zertifizierte Unterlagen von Prunus domestica müssen aus Mutterpflanzen erzeugt werden, die während der letzten fünf Vegetationsperioden hinsichtlich Candidatus Phytoplasma
-prunorum und Plum pox virus beprobt, getestet und als frei von diesen Schadorganismen befunden wurden.
-b. i.
-Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-,
-Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die bekanntermassen frei von Candidatus Phytoplasma prunorum, Plum pox virus und Xanthomonas arboricola pv. pruni sind;
-oder
-
-76
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-b. ii.
-– während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im geeignetsten
-Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von
-Candidatus Phytoplasma prunorum und Plum pox virus keine Symptome von Candidatus Phytoplasma prunorum und Plum pox virus festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet,
-und
-– während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im geeignetsten
-Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von
-Xanthomonas arboricola pv. pruni keine Symptome von Xanthomonas
-arboricola pv. pruni festgestellt;
-1. Wenn Pflanzen mit Symptomen von Xanthomonas arboricola pv.
-pruni nur aufgrund visueller Kontrollen festgestellt wurden, sind
-alle symptomatischen Pflanzen in der unmittelbaren Umgebung zu
-entfernen und umgehend zu vernichten;
-2. Wenn ein repräsentativer Teil der Pflanzen mit Symptomen von
-Xanthomonas arboricola pv. pruni beprobt und getestet wird und
-diese Tests negativ sind, müssen die Pflanzen nicht entfernt und
-vernichtet werden.
-c. Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material
-im Betriebsteil müssen von anderen Wirtspflanzen isoliert werden. Die
-Distanz der Isolation des Betriebsteils muss abhängig von den örtlichen
-Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens
-von Candidatus Phytoplasma prunorum und Plum pox virus im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die
-aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle
-ermessen werden.
-3.6.6
-
-CAC
-Beprobung und Untersuchung:
-Bei Feststellung von Symptomen von Plum pox virus ist ein repräsentativer
-Teil der übrigbleibenden, asymptomatischen CAC-Pflanzen der Partie zu
-beproben und zu testen und muss sich als frei von diesem Schadorganismus
-erweisen. Bei Feststellung von Symptomen von Candidatus Phytoplasma
-prunorum ist ein repräsentativer Teil der übrigbleibenden, asymptomatischen
-CAC-Pflanzen dieses Betriebsteils zu beproben und hinsichtlich des Auftretens von Candidatus Phytoplasma prunorum zu testen. Im Zweifelsfall muss
-ein repräsentativer Teil der CAC-Pflanzen in Bezug auf Xanthomonas arboricola pv. pruni beprobt und getestet werden.
-
-77
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Ein repräsentativer Teil der CAC-Obstpflanzen, die keine Symptome von
-Plum pox virus aufweisen, können aufgrund einer Bewertung des Infektionsrisikos beprobt und hinsichtlich Plum pox virus getestet werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. i. Vermehrungsmaterial und Pflanzen der Kategorie CAC müssen aus
-herkunftsgesichertem Material erzeugt worden sein, das während der
-letzten drei Vegetationsperioden beprobt, getestet und als frei von
-Plum pox virus befunden wurde;
-und
-a. ii. Vermehrungsmaterial und Pflanzen der Kategorie CAC müssen aus
-herkunftsgesichertem Material erzeugt worden sein, das kontrolliert
-wurde und als frei von Symptomen von Candidatus Phytoplasma
-prunorum und Xanthomonas arboricola pv. pruni befunden wurde;
-und
-a. iii. CAC-Unterlagen von Prunus domestica müssen aus herkunftsgesichertem Material erzeugt worden sein, das während den letzten
-fünf Jahren beprobt, getestet und als frei von Candidatus Phytoplasma
-prunorum und Plum pox virus befunden wurde;
-b. i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in
-Gebieten erzeugt worden sein, die bekanntermassen frei von Candidatus Phytoplasma prunorum, Plum pox virus und Xanthomonas arboricola pv. pruni sind;
-oder
-b. ii.
-– während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen der Kategorie CAC im geeignetsten Zeitraum im Jahr unter Berücksichtigung
-der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Candidatus Phytoplasma prunorum und Plum
-pox virus keine Symptome von Candidatus Phytoplasma prunorum und
-Plum pox virus festgestellt, und alle symptomatischen Pflanzen in der
-unmittelbaren Umgebung wurden entfernt und umgehend vernichtet,
-und
-– während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen der Kategorie CAC im geeignetsten Zeitraum im Jahr unter Berücksichtigung
-der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Xanthomonas arboricola pv. pruni keine
-Symptome von Xanthomonas arboricola pv. pruni festgestellt;
-1. Wenn Pflanzen mit Symptomen von Xanthomonas arboricola pv.
-pruni nur aufgrund visueller Kontrollen festgestellt wurden, dann
-sind alle symptomatischen Pflanzen und die symptomatischen
-
-78
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-2.
-
-916.201
-
-Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten
-wenn ein repräsentativer Teil der Pflanzen mit Symptomen von
-Xanthomonas arboricola pv. pruni beprobt und getestet wird und
-diese Tests zeigen, dass die Symptome nicht von diesem Schadorganismus verursacht wurden, müssen die Pflanzen nicht entfernt
-und vernichtet werden;
-
-oder
-b. iii.
-– Symptome von Plum pox virus wurden an höchstens 2 % der CACPflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung
-der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Plum pox virus festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung
-sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet, und ein repräsentativer Anteil der übrigbleibenden asymptomatischen Pflanzen in den Partien, in welchen symptomatische Pflanzen
-festgestellt wurden, wurde getestet und als frei von Plum pox virus befunden,
-und
-– Symptome von Candidatus Phytoplasma prunorum wurden an höchstens 2 % der CAC-Pflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter
-Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Candidatus Phytoplasma
-prunorum festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie die benachbarten Pflanzen
-wurden entfernt und umgehend vernichtet,
-und
-– Symptome von Xanthomonas arboricola pv. pruni wurden an höchstens 2 % der CAC-Pflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter
-Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Xanthomonas arboricola
-pv. pruni festgestellt;
-1. wenn Pflanzen mit Symptomen von Xanthomonas arboricola pv.
-pruni nur aufgrund visueller Kontrollen festgestellt wurden, sind
-alle symptomatischen Pflanzen und die symptomatischen Pflanzen
-in der unmittelbaren Umgebung zu entfernen und umgehend zu
-vernichten
-2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von
-Xanthomonas arboricola pv. pruni beprobt und getestet wird und
-diese Tests zeigen, dass die Symptome nicht von diesem Schadorganismus verursacht wurden, müssen die Pflanzen nicht entfernt
-und vernichtet werden.
-
-79
-
-916.201
-
-3.7
-
-Prunus persica und P. salicina
-
-3.7.1
-
-Vorstufenmaterial
-
-Landwirtschaftliche Produktion
-
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen zweimal jährlich hinsichtlich Candidatus Phytoplasma prunorum, Plum pox virus (Sharka), Pseudomonas syringae pv.
-persicae und Xanthomonas arboricola pv. pruni durchgeführt werden.
-Beprobung und Untersuchung:
-Jede Vorstufenmutterpflanze muss fünf Jahre nach ihrer Anerkennung als
-Vorstufenmutterpflanze und danach in Abständen von 5 Jahren hinsichtlich
-Plum pox virus und Candidatus Phytoplasma prunorum beprobt und getestet
-werden. Im Zweifelsfall muss ein repräsentativer Teil der Vorstufenmutterpflanzen in Bezug auf Xanthomonas arboricola pv. pruni beprobt und getestet werden.
-Vorstufenmutterpflanzen, die für die Erzeugung von Unterlagen von Prunus
-bestimmt sind, wurden in den letzten fünf Vegetationsperioden hinsichtlich
-des Auftretens von Plum pox virus beprobt, getestet und als frei von diesem
-Schadorganismus befunden.
-3.7.2
-
-Basismaterial, zertifiziertes Material und CAC
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-
-3.7.3
-
-Basismaterial
-Beprobung und Untersuchung:
-Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten
-wurden, muss alle drei Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden. Ein
-repräsentativer Teil der Basismutterpflanzen muss alle zehn Jahre beprobt
-und auf das Auftreten von Candidatus Phytoplasma prunorum getestet werden.
-Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss jedes Jahr ein repräsentativer Teil der Basismutterpflanzen
-beprobt und auf das Auftreten von Plum pox virus getestet werden; jede Basismutterpflanze soll dadurch im Zeitraum von zehn Jahren einmal auf Plum
-pox virus getestet werden.
-Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der nichtblühenden
-Basismutterpflanzen aufgrund einer Bewertung des Infektionsrisikos dieser
-Pflanzen beprobt und auf das Auftreten von
-Candidatus Phytoplasma prunorum getestet werden. Im Zweifelsfall muss ein repräsentativer Teil der Basismutterpflanzen in Bezug auf Xanthomonas arboricola pv. pruni beprobt und getestet werden.
-
-80
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Ein repräsentativer Teil der Basismutterpflanzen, die für die Erzeugung von
-Unterlagen bestimmt sind, muss jedes Jahr beprobt, auf das Auftreten von
-Plum pox virus getestet und als frei von diesem Schadorganismus befunden
-werden.
-Bei einem Nachweis von Candidatus Phytoplasma prunorum oder Plum pox
-virus müssen alle Basismutterpflanzen im Betriebsteil beprobt und getestet
-werden.
-3.7.4
-
-Zertifiziertes Material
-Beprobung und Untersuchung:
-Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen
-gehalten wurden, muss alle fünf Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Plum pox virus getestet werden. Ein repräsentativer Teil der zertifizierten Mutterpflanzen muss
-alle fünfzehn Jahre beprobt und auf das Auftreten von Candidatus Phytoplasma prunorum getestet werden.
-Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Plum pox virus
-getestet werden; jede zertifizierte Mutterpflanze soll dadurch im Zeitraum
-von fünfzehn Jahren einmal auf Plum pox virus getestet werden.
-Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der nichtblühenden zertifizierten Mutterpflanzen aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen beprobt und auf das Auftreten von
-Candidatus Phytoplasma prunorum getestet werden. Im Zweifelsfall muss
-ein repräsentativer Teil der zertifizierten Mutterpflanzen in Bezug auf Xanthomonas arboricola pv. pruni beprobt und getestet werden.
-Ein repräsentativer Teil der zertifizierten Mutterpflanzen, die für die Erzeugung von Unterlagen bestimmt sind, muss jedes Jahr beprobt, auf das Auftreten von Plum pox virus getestet und als frei von diesem Schadorganismus
-befunden werden.
-Bei einem Nachweis von Candidatus Phytoplasma prunorum oder Plum pox
-virus müssen alle zertifizierten Mutterpflanzen im Betriebsteil beprobt und
-getestet werden. Ein repräsentativer Teil der zertifizierten Obstpflanzen, die
-keine Symptome von Plum pox virus bei der visuellen Kontrolle aufweisen,
-können beprobt und getestet werden.
-
-3.7.5
-
-Vorstufen-, Basis- und zertifiziertes Material
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-,
-Basis- und zertifiziertes Material müssen aus Mutterpflanzen erzeugt
-worden sein, die während der letzten drei Vegetationsperioden hin81
-
-916.201
-
-Landwirtschaftliche Produktion
-
-sichtlich Plum pox virus beprobt, getestet und als frei von diesem
-Schadorganismus befunden wurden;
-und
-a. ii. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-,
-Basis- und zertifiziertes Material wurden aus Mutterpflanzen erzeugt,
-die kontrolliert und als frei von Symptomen von Candidatus Phytoplasma prunorum, Pseudomonas syringae pv. persicae und Xanthomonas arboricola pv. pruni befunden wurden;
-und
-a. iii. Vorstufen-, Basis- und zertifizierte Unterlagen von Prunus domestica
-müssen aus Mutterpflanzen erzeugt werden, die während der letzten
-fünf Vegetationsperioden hinsichtlich Candidatus Phytoplasma prunorum und Plum pox virus beprobt, getestet und als frei von diesen
-Schadorganismen befunden wurden.
-b. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-,
-Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden,
-die bekanntermassen frei von Candidatus Phytoplasma prunorum,
-Plum pox virus, Pseudomonas syringae pv. persicae und Xanthomonas
-arboricola pv. pruni sind;
-oder
-b. ii.
-– Während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im geeignetsten
-Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von
-Candidatus Phytoplasma prunorum, Plum pox virus und Pseudomonas
-syringae pv. persicae keine Symptome von Candidatus Phytoplasma
-prunorum, Plum pox virus und Pseudomonas syringae pv. persicae
-festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren
-Umgebung wurden entfernt und umgehend vernichtet;
-und
-– Während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im geeignetsten
-Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von
-Xanthomonas arboricola pv. pruni keine Symptome von Xanthomonas
-arboricola pv. pruni festgestellt:
-1. wenn Pflanzen mit Symptomen von Xanthomonas arboricola pv.
-pruni nur aufgrund visueller Kontrollen festgestellt wurden, dann
-sind alle symptomatischen Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten,
-2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von
-Xanthomonas arboricola pv. pruni beprobt und getestet wird und
-
-82
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-c.
-
-3.7.6
-
-916.201
-
-diese Tests negativ sind, müssen die Pflanzen nicht entfernt und
-vernichtet werden.
-Pflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material
-im Betriebsteil müssen von anderen Wirtspflanzen isoliert werden. Die
-Distanz der Isolation des Betriebsteils muss abhängig von den örtlichen
-Begebenheiten, des Typs des Vermehrungsmaterials, des Auftretens
-von Candidatus Phytoplasma prunorum, Plum pox virus und Pseudomonas syringae pv. persicae im betreffenden Gebiet und von den relevanten Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
-
-CAC
-Beprobung und Untersuchung:
-Bei Feststellung von Symptomen von Plum pox virus muss ein repräsentativer Teil der übrigbleibenden, asymptomatischen CAC-Pflanzen der Partie
-beprobt und getestet werden und sich als frei von Plum pox virus erweisen.
-Bei Feststellung von Symptomen von Candidatus Phytoplasma prunorum
-muss ein repräsentativer Teil der übrigbleibenden, asymptomatischen CACPflanzen dieses Betriebsteils beprobt und hinsichtlich des Auftretens von
-Candidatus Phytoplasma prunorum getestet werden. Im Zweifelsfall muss
-ein repräsentativer Teil der CAC-Pflanzen in Bezug auf Xanthomonas arboricola pv. pruni beprobt und getestet werden.
-Ein repräsentativer Teil der CAC-Obstpflanzen, die keine Symptome von
-Plum pox virus aufweisen, können aufgrund einer Bewertung des Infektionsrisikos beprobt und hinsichtlich Plum pox virus getestet werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. i. Vermehrungsmaterial und Pflanzen der Kategorie CAC müssen aus
-herkunftsgesichertem Material erzeugt worden sein, das während der
-letzten drei Vegetationsperioden beprobt, getestet und als frei von
-Plum pox virus befunden wurde;
-und
-a. ii. Vermehrungsmaterial und Pflanzen der Kategorie CAC müssen aus
-herkunftsgesichertem Material erzeugt worden sein, das kontrolliert
-wurde und als frei von Symptomen von Candidatus Phytoplasma
-prunorum, Pseudomonas syringae pv. persicae und Xanthomonas arboricola pv. pruni befunden wurde;
-und
-a. iii. CAC-Unterlagen von Prunus domestica müssen aus herkunftsgesichertem Materiel erzeugt worden sein, das während den letzten
-fünf Jahren beprobt, getestet und als frei von Candidatus Phytoplasma
-prunorum und Plum pox virus befunden wurde.
-b. i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in
-Gebieten erzeugt worden sein, die bekanntermassen frei von Candi83
-
-916.201
-
-Landwirtschaftliche Produktion
-
-datus Phytoplasma prunorum, Plum pox virus, Pseudomonas syringae
-pv. persicae und Xanthomonas arboricola pv. pruni sind;
-oder
-b. ii.
-– Während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen der Kategorie CAC im geeignetsten Zeitraum im Jahr unter Berücksichtigung
-der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Candidatus Phytoplasma prunorum, Plum
-pox virus und Pseudomonas syringae pv. persicae keine Symptome von
-Candidatus Phytoplasma prunorum, Plum pox virus und Pseudomonas
-syringae pv. persicae festgestellt, und alle symptomatischen Pflanzen in
-der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet;
-und
-– Während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen der Kategorie CAC im geeignetsten Zeitraum im Jahr unter Berücksichtigung
-der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Xanthomonas arboricola pv. pruni keine
-Symptome von Xanthomonas arboricola pv. pruni festgestellt:
-1. wenn Pflanzen mit Symptomen von Xanthomonas arboricola pv.
-pruni nur aufgrund visueller Kontrollen festgestellt wurden, dann
-sind alle symptomatischen Pflanzen und die symptomatischen
-Pflanzen in der unmittelbaren Umgebung zu entfernen und umgehend zu vernichten,
-2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von
-Xanthomonas arboricola pv. pruni beprobt und getestet wird und
-diese Tests zeigen, dass die Symptome nicht von diesem Schadorganismus verursacht wurden, müssen die Pflanzen nicht entfernt
-und vernichtet werden;
-oder
-b. iii.
-– Symptome von Plum pox virus wurden an höchstens 2 % der CACPflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung
-der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Plum pox virus festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung
-sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet, und ein repräsentativer Anteil der übrigbleibenden asymptomatischen Pflanzen in den Partien, in welchen symptomatische Pflanzen
-festgestellt wurden, wurde getestet und als frei von Plum pox virus befunden;
-und
-
-84
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-–
-
-–
-
-916.201
-
-Symptome von Candidatus Phytoplasma prunorum und Pseudomonas
-syringae pv. persicae wurden an höchstens 2 % der CAC-Pflanzen im
-Betriebsteil während der letzten vollständigen Vegetationsperiode im
-geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen
-Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Candidatus Phytoplasma prunorum und Pseudomonas syringae
-pv. persicae festgestellt, und diese Pflanzen, alle symptomatischen
-Pflanzen in der unmittelbaren Umgebung sowie die benachbarten
-Pflanzen wurden entfernt und umgehend vernichtet;
-und
-Symptome von Xanthomonas arboricola pv. pruni wurden an höchstens 2 % der CAC-Pflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter
-Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Xanthomonas arboricola
-pv. pruni festgestellt:
-1. wenn Pflanzen mit Symptomen von Xanthomonas arboricola pv.
-pruni nur aufgrund visueller Kontrollen festgestellt wurden, sind
-alle symptomatischen Pflanzen und die symptomatischen Pflanzen
-in der unmittelbaren Umgebung zu entfernen und umgehend zu
-vernichten,
-2. wenn ein repräsentativer Teil der Pflanzen mit Symptomen von
-Xanthomonas arboricola pv. pruni beprobt und getestet wird und
-diese Tests zeigen, dass die Symptome nicht von diesem Schadorganismus verursacht wurden, müssen die Pflanzen nicht entfernt
-und vernichtet werden.
-
-3.8
-
-Pyrus L.
-
-3.8.1
-
-Alle Kategorien
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-
-3.8.2
-
-Vorstufenmaterial
-Beprobung und Untersuchung:
-Jede Vorstufenmutterpflanze muss fünfzehn Jahre nach ihrer Anerkennung
-als Vorstufenmutterpflanze und danach in Abständen von fünfzehn Jahren
-hinsichtlich Candidatus Phytoplasma pyri und Erwinia amylovora beprobt
-und getestet werden.
-
-3.8.3
-
-Basismaterial
-Beprobung und Untersuchung:
-Bei Basismutterpflanzen, die in insektensicheren Einrichtungen gehalten
-wurden, muss alle fünfzehn Jahre ein repräsentativer Teil der Basismutter-
-
-85
-
-916.201
-
-Landwirtschaftliche Produktion
-
-pflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma pyri
-getestet werden.
-Bei Basismutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle drei Jahre ein repräsentativer Teil der Basismutterpflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma pyri
-getestet werden; ein repräsentativer Teil der Basismutterpflanzen muss alle
-fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich des Auftretens von Erwinia amylovora beprobt und getestet
-werden.
-Bei einem positiven Testergebnis für Candidatus Phytoplasma pyri müssen
-alle Basismutterpflanzen im Betriebsteil beprobt und getestet werden.
-3.8.4
-
-Zertifiziertes Material
-Beprobung und Untersuchung:
-Bei zertifizierten Mutterpflanzen, die in insektensicheren Einrichtungen
-gehalten wurden, muss alle fünfzehn Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma pyri getestet werden.
-Bei zertifizierten Mutterpflanzen, die nicht in insektensicheren Einrichtungen gehalten wurden, muss alle fünf Jahre ein repräsentativer Teil der zertifizierten Mutterpflanzen beprobt und auf das Auftreten von Candidatus Phytoplasma pyri getestet werden; ein repräsentativer Teil der zertifizierten
-Mutterpflanzen muss alle fünfzehn Jahre aufgrund einer Bewertung des Infektionsrisikos dieser Pflanzen hinsichtlich des Auftretens von Erwinia amylovora beprobt und getestet werden.
-Bei einem positiven Testergebnis für Candidatus Phytoplasma pyri müssen
-alle zertifizierten Mutterpflanzen im Betriebsteil beprobt und getestet werden.
-Zertifizierte Obstpflanzen müssen im Zweifelsfall hinsichtlich Candidatus
-Phytoplasma pyri und Erwinia amylovora beprobt und getestet werden.
-
-3.8.5
-
-Vorstufen-, Basis- und zertifiziertes Material
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen von Mutterpflanzen stammen,
-die kontrolliert und als frei von Symptomen von Candidatus Phytoplasma pyri befunden wurden.
-b. i. Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material müssen in Gebieten erzeugt werden, die
-bekanntermassen frei von Candidatus Phytoplasma pyri und Erwinia
-amylovora sind;
-oder
-
-86
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-b. ii.
-– Es wurden keine Symptome von Candidatus Phytoplasma pyri an Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basisund zertifiziertes Material im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Candidatus Phytoplasma
-pyri festgestellt, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet,
-und
-– Vermehrungsmaterial und Obstpflanzen der Kategorien Vorstufen-, Basis- und zertifiziertes Material im Betriebsteil wurden während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr
-unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Erwinia amylovora kontrolliert, und alle Pflanzen mit Symptomen von Erwinia amylovora sowie alle umliegenden Wirtspflanzen wurden entfernt und
-umgehend vernichtet.
-3.8.6
-
-CAC
-Beprobung und Untersuchung:
-Im Zweifelsfall müssen die Pflanzen hinsichtlich Candidatus Phytoplasma
-pyri und Erwinia amylovora beprobt und getestet werden.
-Bei einem für Candidatus Phytoplasma pyri positiven Testergebnis muss ein
-repräsentativer Anteil der asymptomatischen CAC-Pflanzen in diesem Betriebsteil beprobt und hinsichtlich Candidatus Phytoplasma pyri getestet
-werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen
-aus herkunftsgesichertem Material erzeugt werden, das kontrolliert
-wurde und als frei von Symptomen von Candidatus Phytoplasma pyri
-befunden wurde.
-b. i. Vermehrungsmaterial und Obstpflanzen der Kategorie CAC müssen in
-Gebieten erzeugt werden, die bekanntermassen frei von Candidatus
-Phytoplasma pyri und Erwinia amylovora sind;
-oder
-b. ii.
-– Es wurden keine Symptome von Candidatus Phytoplasma pyri und Erwinia amylovora an Vermehrungsmaterial und Obstpflanzen der Kategorie CAC im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung
-der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Candidatus Phytoplasma pyri und Erwinia
-87
-
-916.201
-
-Landwirtschaftliche Produktion
-
-amylovora festgestellt, und alle symptomatischen Pflanzen sowie die
-benachbarten Pflanzen wurden entfernt und umgehend vernichtet;
-und
-– Vermehrungsmaterial und Obstpflanzen der Kategorie CAC im Betriebsteil wurden während der letzten vollständigen Vegetationsperiode
-im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der
-Biologie von Erwinia amylovora untersucht, und alle Pflanzen mit
-Symptomen von Erwinia amylovora sowie alle umliegenden Wirtspflanzen wurden entfernt und umgehend vernichtet;
-oder
-b. iii. Symptome von Candidatus Phytoplasma pyri wurden an höchstens
-2 % der CAC-Pflanzen im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie von Candidatus Phytoplasma
-pyri festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet.
-
-3.9
-3.9.1
-
-Rubus L.
-Vorstufenmaterial
-Visuelle Kontrollen:
-Visuelle Kontrollen müssen zweimal jährlich durchgeführt werden.
-Beprobung und Untersuchung:
-Jede Vorstufenmutterpflanze muss zwei Jahre nach ihrer Anerkennung als
-Vorstufenmutterpflanze und danach alle zwei Jahre beprobt und hinsichtlich
-folgender Schadorganismen getestet werden:
-– Arabis mosaic virus (ArMV)
-– Raspberry ringspot virus (RpRSV)
-– Strawberry latent ringspot virus (SLRSV)
-– Tomato black ring virus (Tomato black ring nepovirus)
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Pflanzen der Kategorie Vorstufenmaterial, die Symptome von Arabis
-mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus
-und Tomato black ring virus aufweisen, wurden entfernt und umgehend
-vernichtet, ausser ein Test hat das Freisein dieser Pflanzen in Bezug auf
-diese Schadorganismen bestätigt.
-b. Pflanzen der Kategorie Vorstufenmaterial im Betriebsteil müssen von
-anderen Wirtspflanzen isoliert werden; die Distanz der Isolation des
-Betriebsteils muss abhängig von den örtlichen Begebenheiten, des Typs
-
-88
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-des Vermehrungsmaterials, des Auftretens von Arabis mosaic virus,
-Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato
-black ring virus im betreffenden Gebiet und von den relevanten Risiken
-gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden.
-3.9.2
-
-Basismaterial
-Visuelle Kontrolle:
-Wenn die Pflanzen im Feld oder in Töpfen aufgezogen werden, müssen die
-visuelle Kontrollen zweimal jährlich durchgeführt werden. Für Pflanzen, die
-durch Mikrovermehrung erzeugt und für einen Zeitraum von weniger als
-drei Monaten gehalten werden, ist nur eine visuelle Kontrolle in diesem
-Zeitpunkt notwendig.
-Beprobung und Untersuchung:
-Eine Beprobung und Untersuchung muss durchgeführt werden, falls während den visuellen Kontrollen uneindeutige Symptome von Arabis mosaic
-virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato
-black ring virus festgestellt werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Pflanzen der Kategorie Basismaterial, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und
-Tomato black ring virus aufweisen, wurden entfernt und umgehend
-vernichtet, ausser ein Test hat das Freisein dieser Pflanzen in Bezug auf
-diese Schadorganismen bestätigt.
-b. Pflanzen der Kategorie Basismaterial im Betriebsteil müssen von anderen Wirtspflanzen isoliert werden; die Distanz der Isolation des Betriebsteils muss abhängig von den örtlichen Begebenheiten, des Typs
-des Vermehrungsmaterials, des Auftretens von Arabis mosaic virus,
-Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato
-black ring virus im betreffenden Gebiet und von den relevanten Risiken
-gemacht werden, die aufgrund einer amtlichen Kontrolle durch die zuständige amtliche Stelle ermessen werden;
-und
-c. Symptome von Viren nach Anhang 3 Ziffer 3.5, die in Bezug auf Rubus
-L. geregelt sind, wurden an höchstens 0,25 % der Pflanzen der Kategorie Basismaterial im Betriebsteil während der letzten vollständigen Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der
-Pflanzen und der Biologie der Viren festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und
-umgehend vernichtet.
-
-89
-
-916.201
-3.9.3
-
-Landwirtschaftliche Produktion
-
-Zertifiziertes Material
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-Beprobung und Untersuchung:
-Eine Beprobung und Untersuchung muss durchgeführt werden, falls während den visuellen Kontrollen uneindeutige Symptome von Arabis mosaic
-virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato
-black ring virus festgestellt werden.
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen die folgenden Voraussetzungen erfüllt sein:
-a. Pflanzen der Kategorie zertifiziertes Material, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot
-virus und Tomato black ring virus aufweisen, wurden entfernt und umgehend vernichtet, ausser ein Test hat das Freisein dieser Pflanzen in
-Bezug auf diese Schadorganismen bestätigt.
-b. Pflanzen der Kategorie zertifiziertes Material im Betriebsteil müssen
-von anderen Wirtspflanzen isoliert werden; die Distanz der Isolation
-des Betriebsteils muss abhängig von den örtlichen Begebenheiten, des
-Typs des Vermehrungsmaterials, des Auftretens von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato black ring virus im betreffenden Gebiet und von den relevanten
-Risiken gemacht werden, die aufgrund einer amtlichen Kontrolle durch
-die zuständige amtliche Stelle ermessen werden.
-c. Symptome von Viren nach Anhang 3 Ziffer 3.5, die in Bezug auf Rubus
-L. geregelt sind, wurden an höchstens 0,5 % der Pflanzen der Kategorie
-zertifiziertes Material im Betriebsteil während der letzten vollständigen
-Vegetationsperiode im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der
-Pflanzen und der Biologie der Viren festgestellt, und alle symptomatischen Pflanzen sowie die benachbarten Pflanzen wurden entfernt und
-umgehend vernichtet.
-
-3.9.4
-
-CAC
-Visuelle Kontrolle:
-Visuelle Kontrollen müssen einmal jährlich durchgeführt werden.
-Beprobung und Untersuchung:
-Eine Beprobung und Untersuchung muss durchgeführt werden, falls während den visuellen Kontrollen uneindeutige Symptome von Arabis mosaic
-virus, Raspberry ringspot virus, Strawberry latent ringspot virus oder Tomato
-black ring virus festgestellt werden.
-
-90
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet:
-Zusätzlich zu den visuellen Kontrollen, Beprobungen und Untersuchungen
-müssen Pflanzen der Kategorie CAC, die Symptome von Arabis mosaic virus, Raspberry ringspot virus, Strawberry latent ringspot virus und Tomato
-black ring virus aufweisen, gerodet und umgehend vernichtet werden, ausser
-ein Test hat das Freisein dieser Pflanzen in Bezug auf diese Schadorganismen bestätigt.
-
-4.
-
-Zum Anpflanzen bestimmtes Vermehrungsmaterial von
-Zierpflanzen
-
-Die visuellen Kontrollen werden durch die zuständige amtliche Stelle und gegebenenfalls durch den Betrieb unter der Aufsicht der zuständigen amtlichen Stelle
-durchgeführt.
-
-4.1
-
-Allium L., Camassia Lindl., Chionodoxa Boiss., Crocus flavus
-Weston, Galanthus L., Hyacinthus Tourn. ex L., Hymenocallis
-Salisb., Muscari Mill., Narcissus L., Ornithogalum L., Palmae,
-Puschkinia Adams, Scilla L., Sternbergia Waldst. & Kit. und
-Tulipa L.
-
-4.1.1
-
-Massnahmen bezüglich Ditylenchus dipsaci Kuhn
-a. Die Pflanzen wurden kontrolliert und seit Beginn der letzten vollständigen Vegetationsperiode wurden keine Symptome von Ditylenchus
-dipsaci Kuhn in der Partie festgestellt;
-oder
-b. die Zwiebeln wurden als praktisch frei von Symptomen von Ditylenchus dipsaci Kuhn befunden und sind für den Verkauf an nichtgewerbliche Endverbraucherinnen und Endverbraucher verpackt.
-
-4.2
-
-Amelanchier Medik., Chaenomeles Lindl., Crataegus Tourn. ex
-L., Cydonia Mill., Eriobtrya Lindl., Mespilus Bosc ex Spach,
-Pyracantha M. Roem. und Sorbus L.
-
-4.2.1
-
-Massnahmen bezüglich Erwinia amylovora (Burrill) Winslow et al.
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Erwinia amylovora (Burrill) Winslow et al. sind;
-oder
-b. die Pflanzen wurden in einem Betriebsteil erzeugt, der zu einem geeigneten Zeitpunkt während der letzten Vegetationsperiode kontrolliert
-wurde, und alle Pflanzen mit Symptomen von Erwinia amylovora (Burrill) Winslow et al. sowie alle benachbarten Wirtspflanzen wurden entfernt und vernichtet.
-
-91
-
-916.201
-
-Landwirtschaftliche Produktion
-
-4.3
-
-Argyranthemum Webb ex Sch.Bip.
-
-4.3.1
-
-Massnahmen bezüglich Chrysanthemum stunt viroid
-Die Pflanzen werden innerhalb von drei Vermehrungsgenerationen aus
-einem Bestand gewonnen, der mit geeigneten Tests als frei von Chrysanthemum stunt viroid befunden wurde.
-
-4.4
-
-Beaucarnea Lem., Bougainvillea Comm. ex Juss., Crassula L.,
-Crinum L., Dracaena Vand. ex L., Ficus L., Musa L., Pachira
-Aubl., Sansevieria Thunb. und Yucca L.
-
-4.4.1
-
-Massnahmen bezüglich Opogona sacchari Bojer
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Opogona sacchari Bojer sind;
-oder
-b. die Pflanzen wurden in einem Betriebsteil erzeugt, in dem Kontrollen
-mindestens alle drei Monate im Zeitraum von mindestens 6 Monaten
-vor dem Inverkehrbringen durchgeführt wurden und keine Symptome
-oder Anzeichen von Opgona sacchari Bojer festgestellt wurden;
-oder
-c. i. im Betriebsteil wird eine Regelung zur Überwachung und Unterdrückung der Population von Opogona sacchari Bojer und zur Beseitigung befallener Pflanzen angewandt,
-und
-ii. jede Partie wird vor dem Verkauf kontrolliert und als frei von
-Symptomen von Opogona sacchari Bojer befunden.
-
-4.5
-
-Begonia x hiemalis Fotsch, Capsicum annuum L.,
-Chrysanthemum L., Gerbera L., Impatiens Neuguinea-Hybriden
-und Pelargonium L.
-
-4.5.1
-
-Massnahmen bezüglich Impatiens necrotic spot tospovirus auf Begonia x
-hiemalis Fotsch und Impatiens Neuguinea-Hybriden
-a. Die Pflanzen wurden in einem Betriebsteil erzeugt, der einem Überwachungsregime und geeigneten Behandlungen unterzogen wurde, um eine wirksame Unterdrückung der Populationen von relevanten Vektoren
-(Frankliniella occidentalis Pergande) sicherzustellen;
-und
-b. i. keine Symptome von Impatiens necrotic spot tospovirus wurden
-an den Pflanzen im Betriebsteil während der aktuellen Vegetationsperiode festgestellt,
-oder
-ii. alle Pflanzen im Betriebsteil mit Symptomen von Impatiens necrotic spot tospovirus wurden während der aktuellen Vegetationsperiode gerodet und eine repräsentative Probe der Pflanzen wurde vor
-
-92
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-dem Inverkehrbringen getestet und als frei von Impatiens necrotic
-spot tospovirus befunden.
-4.5.2
-
-Massnahmen bezüglich Tomato spotted wilt tospovirus virus
-a. Die Pflanzen wurden in einem Betriebsteil erzeugt, der einem Überwachungsregime und geeigneten Behandlungen unterzogen wurde, um eine wirksame Unterdrückung der Populationen von relevanten Vektoren
-(Frankliniella occidentalis Pergande und Thrips tabaci Lindeman) sicherzustellen;
-und
-b. i. keine Symptome von Tomato spotted wilt tospovirus wurden an
-den Pflanzen im Betriebsteil während der aktuellen Vegetationsperiode festgestellt,
-oder
-ii. alle Pflanzen im Betriebsteil mit Symptomen von Tomato spotted
-wilt tospovirus wurden während der aktuellen Vegetationsperiode
-gerodet und eine repräsentative Probe der Pflanzen wurde vor dem
-Inverkehrbringen getestet und als frei von Tomato spotted wilt tospovirus befunden.
-
-4.6
-
-Capsicum L.
-
-4.6.1
-
-Massnahmen bezüglich Xanthomonas euvesicatoria Jones et al.
-Samen:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas euvesicatoria Jones et al. sind;
-oder
-b. keine Symptome von Xanthomonas euvesicatoria Jones et al. wurden
-an den Pflanzen im Betriebsteil bei Kontrollen festgestellt, die zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode durchgeführt wurden;
-oder
-c. die Samen wurden in Bezug auf Xanthomonas euvesicatoria Jones et
-al. einer amtlichen Untersuchung einer repräsentativen Probe mit geeigneten Methoden (mit oder ohne geeigneter vorgängiger Behandlung)
-unterzogen und als frei von Xanthomonas euvesicatoria Jones et al. befunden.
-Pflanzen, ausser Samen:
-a. Setzlinge wurden aus Samen erzeugt, welche die Bestimmungen in Bezug auf Xanthomonas euvesicatoria Jones et al. erfüllen;
-und
-b. Jungpflanzen wurden unter geeigneten Hygienebedingungen gehalten,
-um eine Infektion zu vermeiden.
-
-4.6.2
-
-Massnahmen bezüglich Xanthomonas gardneri (ex Šutič) Jones et al.
-Samen:
-93
-
-916.201
-
-Landwirtschaftliche Produktion
-
-a.
-
-Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas gardneri (ex Šutič) Jones et al. sind;
-oder
-keine Symptome von Xanthomonas gardneri (ex Šutič) Jones et al.
-wurden an den Pflanzen im Betriebsteil bei Kontrollen festgestellt, die
-zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode durchgeführt wurden;
-oder
-die Samen wurden in Bezug auf Xanthomonas gardneri (ex Šutič) Jones et al. einer amtlichen Untersuchung einer repräsentativen Probe mit
-geeigneten Methoden (mit oder ohne geeigneter vorgängiger Behandlung) unterzogen und als frei von Xanthomonas gardneri (ex Šutič) Jones et al. befunden.
-
-b.
-
-c.
-
-4.6.3
-
-Massnahmen bezüglich Xanthomonas perforans Jones et al.
-Samen:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas perforans Jones et al. sind;
-oder
-b. keine Symptome von Xanthomonas perforans Jones et al. wurden an
-den Pflanzen im Betriebsteil bei Kontrollen festgestellt, die zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode
-durchgeführt wurden;
-oder
-c. die Samen wurden in Bezug auf Xanthomonas perforans Jones et al. einer amtlichen Untersuchung einer repräsentativen Probe mit geeigneten
-Methoden (mit oder ohne geeigneter vorgängiger Behandlung) unterzogen und als frei von Xanthomonas perforans Jones et al. befunden.
-Pflanzen, ausser Samen:
-a. Setzlinge wurden aus Samen erzeugt, welche die Bestimmungen in Bezug auf Xanthomonas perforans Jones et al. erfüllen;
-und
-b. Jungpflanzen wurden unter geeigneten Hygienebedingungen gehalten,
-um eine Infektion zu vermeiden.
-
-4.6.4
-
-Massnahmen bezüglich Xanthomonas vesicatoria (ex Doidge) Vauterin et
-al.
-Samen:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas vesicatoria (ex Doidge) Vauterin et al. sind;
-oder
-b. keine Symptome von Xanthomonas vesicatoria (ex Doidge) Vauterin et
-al. wurden an den Pflanzen im Betriebsteil bei Kontrollen festgestellt,
-die zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode durchgeführt wurden;
-oder
-
-94
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-c.
-
-die Samen wurden in Bezug auf Xanthomonas vesicatoria (ex Doidge)
-Vauterin et al. einer amtlichen Untersuchung einer repräsentativen Probe mit geeigneten Methoden (mit oder ohne geeigneter vorgängiger
-Behandlung) unterzogen und als frei von Xanthomonas vesicatoria (ex
-Doidge) Vauterin et al. befunden.
-Pflanzen, ausser Samen:
-a. Setzlinge wurden aus Samen erzeugt, welche die Bestimmungen in Bezug auf Xanthomonas vesicatoria (ex Doidge) Vauterin et al. erfüllen;
-und
-b. Jungpflanzen wurden unter geeigneten Hygienebedingungen gehalten,
-um eine Infektion zu vermeiden.
-
-4.7
-
-Castanea L.
-
-4.7.1
-
-Massnahmen bezüglich Cryphonectria parasitica (Murrill) Barr
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Cryphonectria parasitica (Murrill) Barr sind;
-oder
-b. seit Beginn der letzten vollständigen Vegetationsperiode wurden im Betriebsteil keine Symptome von Cryphonectria parasitica (Murrill) Barr
-festgestellt;
-oder
-c. Pflanzen mit Symptomen von Cryphonectria parasitica (Murrill) Barr
-wurden entfernt, verbleibende Pflanzen in wöchentlichen Abständen
-wurden untersucht und seit mindestens drei Wochen vor dem Inverkehrbringen wurden im Betriebsteil keine Symptome von Cryphonectria parasitica (Murrill) Barr mehr festgestellt.
-
-4.8
-
-Chrysanthemum L.
-
-4.8.1
-
-Massnahmen bezüglich Chrysanthemum stunt viroid
-Die Pflanzen werden innerhalb von drei Vermehrungsgenerationen aus
-einem Bestand gewonnen, der mit geeigneten Tests als frei von Chrysanthemum stunt viroid befunden wurde.
-
-4.8.2
-
-Massnahmen bezüglich Puccinia horiana P. Hennings
-a. Die zum Anpflanzen bestimmten Pflanzen wurden aus Mutterpflanzen
-erzeugt, die während den vergangenen drei Monaten mindestens monatlich kontrolliert wurden und keine Symptome von Puccinia horiana P.
-Hennings im Betriebsteil aufwiesen;
-oder
-b. Mutterpflanzen mit Symptomen sowie Pflanzen im Radius von 1 m
-wurden entfernt und vernichtet und die Pflanzen wurden vor dem Verkauf einer geeigneten physikalischen oder chemischen Behandlung un-
-
-95
-
-916.201
-
-Landwirtschaftliche Produktion
-
-terzogen, kontrolliert und als frei von Symptomen von Puccinia horiana P. Hennings befunden.
-
-4.9
-
-Citrus L.
-
-4.9.1
-
-Massnahmen bezüglich Citrus exocortis viroid
-a. Die Pflanzen wurden aus Mutterpflanzen erzeugt, die kontrolliert und
-als frei von Citrus exocortis viroid befunden wurden;
-und
-b. die Pflanzen wurden in einem Betriebsteil erzeugt, der während der
-letzten vollständigen Vegetationsperiode aufgrund einer Kontrolle der
-Pflanzen zu einem geeigneten Zeitpunkt als frei vom Schadorganismus
-befunden wurde.
-
-4.10
-
-Citrus L., Fortunella Swingle., Poncirus Raf. und ihre Hybride
-
-4.10.1 Massnahmen bezüglich Citrus tristeza virus
-a. Die Pflanzen wurden aus Mutterpflanzen erzeugt, die innerhalb der
-letzten drei Jahre getestet und als frei von Citrus tristeza virus befunden
-wurden;
-und
-b. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei
-von Citrus tristeza virus sind, oder
-ii. die Pflanzen wurden in einem Betriebsteil erzeugt, der während
-der letzten vollständigen Vegetationsperiode aufgrund einer Untersuchung einer repräsentativen Probe der Pflanzen zu einem geeigneten Zeitpunkt als frei von Citrus tristeza virus befunden wurde,
-oder
-iii. die Pflanzen wurden in einem Betriebsteil erzeugt, der physisch
-gegen Vektoren geschützt ist, und wurden aufgrund einer Untersuchung einer repräsentativen Probe der Pflanzen zu einem geeigneten Zeitpunkt als frei von Citrus tristeza virus befunden, oder
-iv. falls bei einer Partie der Test positiv ausfällt, wurden alle Pflanzen
-individuell getestet, höchstens 2 % dieser Pflanzen wurden positiv
-getestet, und die positiv getesteten Pflanzen wurden entfernt und
-umgehend vernichtet.
-4.10.2 Massnahmen bezüglich Spiroplasma citri Saglio
-a. Die Pflanzen wurden aus Mutterpflanzen erzeugt, die kontrolliert und
-als frei von Spiroplasma citri Saglio befunden wurden;
-und
-b. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei
-von Spiroplasma citri Saglio sind, oder
-ii. die Pflanzen wurden in einem Betriebsteil erzeugt, der während
-der letzten vollständigen Vegetationsperiode aufgrund einer visu-
-
-96
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-ellen Kontrolle der Pflanzen zu einem geeigneten Zeitpunkt als
-frei von Spiroplasma citri Saglio befunden wurde, oder
-iii. Symptome wurden an höchstens 2 % der Pflanzen während einer
-Kontrolle zu einem geeigneten Zeitpunkt festgestellt, und diese
-Pflanzen wurden entfernt und umgehend vernichtet.
-4.10.3 Massnahmen bezüglich Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp & Verkley
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp & Verkley sind;
-oder
-b. die Pflanzen wurden in einem Betriebsteil erzeugt, der aufgrund einer
-mindestens zweimaligen visuellen Kontrolle zu geeigneten Zeitpunkten
-während der letzten Vegetationsperiode als frei von Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp & Verkley befunden wurde, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden
-entfernt und umgehend vernichtet;
-oder
-c. Symptome von Plenodomus tracheiphilus (Petri) Gruyter, Aveskamp &
-Verkley wurden an höchstens 2 % der Pflanzen der Partie während
-Kontrollen festgestellt, die mindestens zweimal zu geeigneten Zeitpunkten während der letzten Vegetationsperiode durchgeführt wurden,
-und alle symptomatischen Pflanzen in der unmittelbaren Umgebung
-wurden entfernt und umgehend vernichtet.
-
-4.11
-
-Euphorbia pulcherrima (Wild ex Kletzch) und Hibiscus rosa
-sinensis L.
-
-4.11.1 Massnahmen bezüglich Bemisia tabaci (Gennadius)
-a. Eine repräsentative Probe der Wirtspflanzen (einschliesslich Unkräuter)
-wurden im Betriebsteil während der letzten Vegetationsperiode vor dem
-Inverkehrbringen kontrolliert und als frei von Bemisia tabaci (Gennadius) befunden;
-oder
-b. es wurden Massnahmen im Betriebsteil ergriffen, um Bemisia tabaci
-(Gennadius) zu eliminieren, und die Pflanzen wurden kontrolliert und
-als frei von Bemisia tabaci (Gennadius) befunden.
-
-4.12
-
-Fuchsia L.
-
-4.12.1 Massnahmen bezüglich Aculops fuchsiae Keifer
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Aculops fuchsiae Keifer sind;
-oder
-
-97
-
-916.201
-b.
-
-c.
-
-4.13
-
-Landwirtschaftliche Produktion
-
-es wurden während der letzten Vegetationsperiode keine Symptome an
-den Pflanzen und an den Mutterpflanzen, aus denen sie gewonnen wurden, während Kontrollen im Betriebsteil festgestellt;
-oder
-es wurden geeignete physikalische oder chemische Behandlungen vor
-dem Inverkehrbringen durchgeführt, worauf die Pflanzen kontrolliert
-und keine Symptome von Aculops fuchsiae Keifer festgestellt wurden.
-
-Helianthus annuus L.
-
-4.13.1 Massnahmen bezüglich Plasmopara halstedii (Farlow) Berlese & de Toni
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Plasmopara halstedii (Farlow) Berlese & de Toni sind;
-oder
-b. im Betriebsteil der Saatguterzeugung wurden bei mindestens zwei Kontrollen während der Vegetationsperiode keine Symptome von Plasmopara halstedii (Farlow) Berlese & de Toni festgestellt;
-oder
-c. i. der Betriebsteil der Saatguterzeugung wurde mindestens zweimal
-zu geeigneten Zeitpunkten während der Vegetationsperiode kontrolliert, und
-ii. Symptome von Plasmopara halstedii (Farlow) Berlese & de Toni
-wurden während diesen Kontrollen an höchstens 5 % der Pflanzen
-festgestellt und alle symptomatischen Pflanzen wurden nach der
-Kontrolle entfernt und umgehend vernichtet, und
-iii. bei der letzten Kontrolle wurden keine Pflanzen mit Symptomen
-von Plasmopara halstedii (Farlow) Berlese & de Toni festgestellt;
-oder
-d. i.
-der Betriebsteil der Saatguterzeugung wurde mindestens zweimal
-zu geeigneten Zeitpunkten während der Vegetationsperiode kontrolliert, und
-ii. alle Pflanzen mit Symptomen von Plasmopara halstedii (Farlow)
-Berlese & de Toni wurden nach der Kontrolle entfernt und umgehend vernichtet, und
-iii. bei der letzten Kontrolle wurden keine Pflanzen mit Symptomen
-von Plasmopara halstedii (Farlow) Berlese & de Toni festgestellt
-sowie eine repräsentative Probe jeder Partie wurde beprobt, getestet und als frei von Plasmopara halstedii (Farlow) Berlese & de
-Toni befunden;
-oder
-e. die Samen wurden einer geeigneten Behandlung unterzogen, die erwiesenermassen wirkungsvoll gegen alle bekannten Stämme von Plasmopara halstedii (Farlow) Berlese & de Toni ist.
-
-98
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-4.14
-
-916.201
-
-Lavandula L.
-
-4.14.1 Massnahmen bezüglich Candidatus Phytoplasma solani Quaglino et al.
-a. Die Pflanzen wurden in Betriebsteilen erzeugt, die frei von Candidatus
-Phytoplasma solani Quaglino et al. sind;
-oder
-b. während der letzten vollständigen Vegetationsperiode wurden bei visuellen Kontrollen keine Symptome von Candidatus Phytoplasma solani
-Quaglino et al. festgestellt;
-oder
-c. Pflanzen mit Symptomen von Candidatus Phytoplasma solani Quaglino
-et al. wurden entfernt und umgehend vernichtet, und die Partie wurde
-auf Basis einer repräsentativer Probe der übrigen Pflanzen getestet und
-als frei vom Schadorganismus befunden.
-
-4.15
-
-Malus Mill.
-
-4.15.1 Massnahmen bezüglich Candidatus Phytoplasma mali Seemüller & Schneider
-a. Die Pflanzen stammen von Mutterpflanzen, die kontrolliert und als frei
-von Symptomen von Candidatus Phytoplasma mali Seemüller &
-Schneider befunden wurden;
-und
-b. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei
-von Candidatus Phytoplasma mali Seemüller & Schneider sind,
-oder
-ii. die Pflanzen wurden in einem Betriebsteil erzeugt, der während
-der letzten vollständigen Vegetationsperiode aufgrund von visuellen Kontrollen als frei von Candidatus Phytoplasma mali Seemüller & Schneider befunden wurde, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und
-umgehend vernichtet,
-oder
-iii. Symptome von Candidatus Phytoplasma mali Seemüller &
-Schneider wurden an höchstens 2 % der Pflanzen im Betriebsteil
-bei Kontrollen zu geeigneten Zeitpunkten während der letzten Vegetationsperiode festgestellt, und diese Pflanzen sowie alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet; eine repräsentative Probe der
-übrigen, asymptomatischen Pflanzen der Partie, in der die symptomatischen Pflanzen festgestellt wurden, wurde getestet und als
-frei von Candidatus Phytoplasma mali Seemüller & Schneider befunden.
-4.15.2 Massnahmen bezüglich Erwinia amylovora (Burrill) Winslow et al.
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Erwinia amylovora (Burrill) Winslow et al. sind;
-99
-
-916.201
-
-b.
-
-4.16
-
-Landwirtschaftliche Produktion
-
-oder
-die Pflanzen wurden in einem Betriebsteil erzeugt, der zu einem geeigneten Zeitpunkt während der letzten Vegetationsperiode kontrolliert
-wurde, und alle Pflanzen mit Symptomen von Erwinia amylovora (Burrill) Winslow et al. sowie alle benachbarten Wirtspflanzen wurden entfernt und vernichtet.
-
-Palmae folgender Gattungen und Arten: Areca catechu L.,
-Arenga pinnata (Wurmb) Merr., Bismarckia Hildebr. &
-H.Wendl., Borassus flabellifer L., Brahea armata S. Watson,
-Brahea edulis H.Wendl., Butia capitata (Mart.) Becc., Calamus
-merrillii Becc., Caryota maxima Blume, Caryota cumingii Lodd.
-ex Mart., Chamaerops humilis L., Cocos nucifera L., Corypha
-utan Lam., Copernicia Mart., Elaeis guineensis Jacq., Howea
-forsteriana Becc., Jubaea chilensis (Molina) Baill., Livistona
-australis C. Martius, Livistona decora (W. Bull) Dowe, Livistona
-rotundifolia (Lam.) Mart., Metroxylon sagu Rottb., Phoenix
-canariensis Chabaud, Phoenix dactylifera L., Phoenix reclinata
-Jacq., Phoenix roebelenii O’Brien, Phoenix sylvestris (L.) Roxb.,
-Phoenix theophrasti Greuter, Pritchardia Seem. & H.Wendl.,
-Ravenea rivularis Jum. & H.Perrier, Roystonea regia (Kunth)
-O.F. Cook, Sabal palmetto (Walter) Lodd. ex Schult. & Schult.f.,
-Syagrus romanzoffiana (Cham.) Glassman, Trachycarpus fortunei
-(Hook.) H. Wendl., Washingtonia H. Wendl.
-
-4.16.1 Massnahmen bezüglich Rhynchophorus ferrugineus (Olivier)
-Vermehrungsmaterial von Palmae, das zu den aufgeführten Gattungen und
-Arten gehört und einen Stammdurchmesser an der Basis von mehr als 5 cm
-hat, muss eine der folgenden Voraussetzungen erfüllen:
-a. Es muss sein ganzes Leben lang in einem Gebiet gewachsen sein, das
-von der zuständigen amtlichen Stelle gemäss den relevanten Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Rhynchophorus ferrugineus (Olivier) etabliert wurde;
-oder
-b. es muss in den zwei Jahren vor dem Inverkehrbringen innerhalb der
-Schweiz oder der EU in einem Betriebsteil mit vollständigem physischen Schutz vor der Einschleppung von Rhynchophorus ferrugineus
-(Olivier) oder innerhalb der Schweiz oder der EU in einem Betriebsteil,
-in dem geeigneten Vorbeugemassnahmen in Bezug auf diesen Schadorganismus getroffen wurden, erzeugt worden sein; das Vermehrungsmaterial muss mindestens einmal alle vier Monate einer visuellen Kontrolle unterzogen werden, um die Freiheit dieses Materials von
-Rhynchophorus ferrugineus (Olivier) zu bestätigen.
-
-100
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-4.17
-
-916.201
-
-Pinus L.
-
-4.17.1 Massnahmen bezüglich Betriebsteil, Erzeugungsort und Gebiet
-a. Die Pflanzen stammen aus Gebieten, die bekanntermassen frei von
-Dothistroma pini Hulbary, Dothistroma septosporum (Dorogin) Morelet und Lecanosticta acicola (von Thümen) Sydow sind;
-oder
-b. während der letzten vollständigen Vegetationsperiode wurden keine
-Symptome von Dothistroma pini Hulbary, Dothistroma septosporum
-(Dorogin) Morelet und Lecanosticta acicola (von Thümen) Sydow im
-Betriebsteil oder in der unmittelbaren Umgebung festgestellt;
-oder
-c. gegen den Befall durch Dothistroma pini Hulbary, Dothistroma septosporum (Dorogin) Morelet und Lecanosticta acicola (von Thümen) Sydow wurden geeignete Behandlungen durchgeführt und das forstliche
-Vermehrungsmaterial, ausser Samen, wurde vor dem Inverkehrbringen
-kontrolliert und als frei von Symptomen von Dothistroma pini Hulbary,
-Dothistroma septosporum (Dorogin) Morelet und Lecanosticta acicola
-(von Thümen) Sydow befunden.
-
-4.18
-
-Prunus L.
-
-4.18.1 Massnahmen bezüglich Candidatus Phytoplasma prunorum Seemüller &
-Schneider
-a. Die Pflanzen stammen von Mutterpflanzen, die kontrolliert und als frei
-von Symptomen von Candidatus Phytoplasma prunorum Seemüller &
-Schneider befunden wurden;
-und
-b. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei
-von Candidatus Phytoplasma prunorum Seemüller & Schneider
-sind,
-oder
-ii. die Pflanzen wurden in einem Betriebsteil erzeugt, der während
-der letzten vollständigen Vegetationsperiode aufgrund von visuellen Kontrollen als frei von Candidatus Phytoplasma prunorum
-Seemüller & Schneider befunden wurde, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt
-und umgehend vernichtet, oder
-iii. Symptome von Candidatus Phytoplasma prunorum Seemüller &
-Schneider wurden an höchstens 2 % der Pflanzen im Betriebsteil
-bei Kontrollen zu geeigneten Zeitpunkten während der letzten Vegetationsperiode festgestellt, und diese Pflanzen sowie alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet; eine repräsentative Probe der
-übrigen, asymptomatischen Pflanzen der Partie, in der die symptomatischen Pflanzen festgestellt wurden, wurde getestet und als
-101
-
-916.201
-
-Landwirtschaftliche Produktion
-
-frei von Candidatus Phytoplasma prunorum Seemüller & Schneider befunden.
-4.18.2 Massnahmen bezüglich Plum pox virus (Sharka)
-a.i. Vermehrungsmaterial und Obstpflanzen müssen aus einer identifizierten Quelle von Material erzeugt worden sein, die während der letzten
-drei Vegetationsperioden getestet und als frei von Plum pox virus befunden wurde;
-und
-a.ii. Unterlagen von Prunus domestica müssen aus einer identifizierten
-Quelle von Material erzeugt worden sein, die während der letzten fünf
-Vegetationsperioden getestet und als frei von Plum pox virus befunden
-wurde;
-und
-b.i. Vermehrungsmaterial und Obstpflanzen müssen in Gebieten erzeugt
-worden sein, die bekanntermassen frei von Plum pox virus sind;
-oder
-b.ii. während der letzten vollständigen Vegetationsperiode wurden im Betriebsteil am Vermehrungsmaterial und an den Obstpflanzen im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der Biologie
-von Plum pox virus keine Symptome von Plum pox virus festgestellt,
-und alle symptomatischen Pflanzen in der unmittelbaren Umgebung
-wurden entfernt und umgehend vernichtet;
-oder
-b.iii. Symptome von Plum pox virus wurden an höchstens 2 % der Pflanzen
-im Betriebsteil während der letzten vollständigen Vegetationsperiode
-im geeignetsten Zeitraum im Jahr unter Berücksichtigung der klimatischen Bedingungen, der Wachstumsbedingungen der Pflanzen und der
-Biologie von Plum pox virus festgestellt, und diese Pflanzen, alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie die benachbarten Pflanzen wurden entfernt und umgehend vernichtet, und ein
-repräsentativer Anteil der übrigbleibenden asymptomatischen Pflanzen
-in den Partien, in welchen symptomatische Pflanzen festgestellt wurden, wurde getestet und als frei von Plum pox virus befunden; ein repräsentativer Teil von bei den visuellen Kontrollen als frei von Symptomen von Plum pox virus befundenen Pflanzen kann beprobt und auf
-den Schadorganismus getestet werden.
-4.18.3 Massnahmen bezüglich Xanthomonas arboricola pv. pruni (Smith) Vauterin
-et al.
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. sind;
-oder
-b. die Pflanzen wurden in einem Betriebsteil erzeugt, der während der
-letzten vollständigen Vegetationsperiode aufgrund von visuellen Kontrollen als frei von Xanthomonas arboricola pv. pruni (Smith) Vauterin
-102
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-c.
-
-d.
-
-4.19
-
-916.201
-
-et al. befunden wurde, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung sowie deren Nachbarpflanzen wurden entfernt und
-umgehend vernichtet; ausser sie wurden auf Basis einer repräsentativen
-Probe getestet und diese Tests ergaben, dass die Symptome nicht von
-Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. verursacht
-wurden;
-oder
-Symptome von Xanthomonas arboricola pv. pruni (Smith) Vauterin et
-al. wurden an höchstens 2 % der Pflanzen der Partie bei Kontrollen zu
-geeigneten Zeitpunkten während der letzten Vegetationsperiode festgestellt, und diese Pflanzen sowie alle symptomatischen Pflanzen in der
-unmittelbaren Umgebung und deren Nachbarpflanzen wurden entfernt
-und umgehend vernichtet; ausser sie wurden auf Basis einer repräsentativen Probe getestet und diese Tests ergaben, dass die Symptome nicht
-von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. verursacht wurden;
-oder
-falls es sich um immergrüne Pflanzen handelt, wurden sie vor dem
-Verkauf kontrolliert und als frei von Symptomen von Xanthomonas arboricola pv. pruni (Smith) Vauterin et al. befunden.
-
-Prunus persicae (L.) Batsch und P. salicina Lindl.
-
-4.19.1 Massnahmen bezüglich Pseudomonas syringae pv. persicae (Prunier, Luisetti & Gardan) Young, Dye & Wilkie
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Pseudomonas syringae pv. persicae (Prunier, Luisetti & Gardan) Young, Dye & Wilkie sind;
-oder
-b. die Pflanzen wurden in einem Betriebsteil erzeugt, der während der
-letzten vollständigen Vegetationsperiode aufgrund von visuellen Kontrollen als frei von Pseudomonas syringae pv. persicae (Prunier, Luisetti & Gardan) Young, Dye & Wilkie befunden wurde, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt
-und umgehend vernichtet;
-oder
-c. Symptome von Pseudomonas syringae pv. persicae (Prunier, Luisetti &
-Gardan) Young, Dye & Wilkie wurden an höchstens 2 % der Pflanzen
-der Partie bei Kontrollen zu geeigneten Zeitpunkten während der letzten Vegetationsperiode festgestellt, und diese Pflanzen sowie alle
-symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet.
-
-103
-
-916.201
-
-4.20
-
-Landwirtschaftliche Produktion
-
-Pyrus L.
-
-4.20.1 Massnahmen bezüglich Candidatus Phytoplasma pyri Seemüller & Schneider
-a. Die Pflanzen stammen von Mutterpflanzen, die kontrolliert und als frei
-von Symptomen von Candidatus Phytoplasma pyri Seemüller &
-Schneider befunden wurden;
-und
-b. i. die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei
-von Candidatus Phytoplasma pyri Seemüller & Schneider sind,
-oder
-ii. die Pflanzen wurden in einem Betriebsteil erzeugt, der während
-der letzten vollständigen Vegetationsperiode aufgrund von visuellen Kontrollen als frei von Candidatus Phytoplasma pyri Seemüller & Schneider befunden wurde, und alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und
-umgehend vernichtet, oder
-iii. Symptome von Candidatus Phytoplasma pyri Seemüller &
-Schneider wurden an höchstens 2 % der Pflanzen im Betriebsteil
-bei Kontrollen zu geeigneten Zeitpunkten während der letzten Vegetationsperiode festgestellt, und diese Pflanzen sowie alle symptomatischen Pflanzen in der unmittelbaren Umgebung wurden entfernt und umgehend vernichtet; eine repräsentative Probe der
-übrigen, asymptomatischen Pflanzen der Partie, in der die symptomatischen Pflanzen festgestellt wurden, wurde getestet und als
-frei von Candidatus Phytoplasma pyri Seemüller & Schneider befunden.
-4.20.2 Massnahmen bezüglich Erwinia amylovora (Burrill) Winslow et al.
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Erwinia amylovora (Burrill) Winslow et al. sind;
-oder
-b. die Pflanzen wurden in einem Betriebsteil erzeugt, der zu einem geeigneten Zeitpunkt während der letzten Vegetationsperiode kontrolliert
-wurde, und alle Pflanzen mit Symptomen von Erwinia amylovora (Burrill) Winslow et al. sowie alle benachbarten Wirtspflanzen wurden entfernt und vernichtet.
-
-5.
-5.1
-5.1.1
-
-104
-
-Saatgut von Öl- und Faserpflanzen zur Verwendung in
-der landwirtschaftlichen Produktion
-Glycine max
-Massnahmen, die getroffen werden müssen, um das Auftreten von Diaporthe phaseolorum var. sojae auf Samen von Glycine max zu verhindern:
-a. Eine Behandlung, die gegen Diaporthe phaseolorum var. sojae bewilligt ist, wurde durchgeführt;
-oder
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-b.
-
-916.201
-
-der festgelegte Schwellenwert wird auf den Samen basierend auf einem
-Labortest anhand einer repräsentativen Probe nicht überschritten.
-
-5.2
-
-Helianthus annuus
-
-5.2.1
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Plasmopara halstedii auf Samen von Helianthus annuus zu verhindern:
-a. Samen von Helianthus annuus müssen aus Gebieten stammen, die bekanntermassen frei von Plasmopara halstedii sind;
-oder
-b. während der Vegetationsperiode wurden bei mindestens zwei Kontrollen zu geeigneten Zeitpunkten keine Symptome von Plasmopara
-halstedii im Betriebsteil festgestellt;
-oder
-c. i. der Betriebsteil wurde mindestens zwei Feldkontrollen zu geeigneten Zeitpunkten während der Vegetationsperiode unterzogen, und
-ii. der festgelegte Schwellenwert für die Feldbestände wird bei den
-Feldkontrollen nicht überschritten und alle Pflanzen mit Symptomen von Plasmopara halstedii wurden nach der Kontrolle entfernt
-und umgehend vernichtet, und
-iii. bei der letzten Kontrolle wurden keine Pflanzen mit Symptomen
-von Plasmopara halstedii festgestellt;
-oder
-d. i. der Betriebsteil wurde mindestens zwei Feldkontrollen zu geeigneten Zeitpunkten während der Vegetationsperiode unterzogen, und
-ii. alle Pflanzen mit Symptomen von Plasmopara halstedii wurden
-nach der Kontrolle entfernt und umgehend vernichtet, und
-iii. bei der letzten Kontrolle wurden keine Pflanzen mit Symptomen
-von Plasmopara halstedii festgestellt und eine repräsentative Probe von jeder Partie wurde getestet und als frei von Plasmopara
-halstedii befunden;
-oder
-e. die Samen wurden einer geeigneten Behandlung unterzogen, die erwiesenermassen wirkungsvoll gegen alle Stämme von Plasmopara
-halstedii ist.
-
-5.3
-
-Helianthus annuus und Linum usitatissimum
-
-5.3.1
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Botrytis
-cinerea auf Samen von Helianthus annuus und Linum usitatissimum zu verhindern:
-a. Eine Behandlung, die gegen Botrytis cinerea bewilligt ist, wurde
-durchgeführt;
-oder
-
-105
-
-916.201
-b.
-
-Landwirtschaftliche Produktion
-
-der festgelegte Schwellenwert wird auf den Samen basierend auf einem
-Labortest anhand einer repräsentativen Probe nicht überschritten.
-
-5.4
-
-Linum usitatissimum
-
-5.4.1
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Alternaria linicola auf Samen von Linum usitatissimum zu verhindern:
-a. Eine Behandlung, die gegen Alternaria linicola bewilligt ist, wurde
-durchgeführt;
-oder
-b. der festgelegte Schwellenwert wird auf den Samen basierend auf einem
-Labortest anhand einer repräsentativen Probe nicht überschritten.
-
-5.4.2
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Boeremia
-exigua var. linicola (Phoma exigua var. linicola) auf Samen von Linum usitatissimum zu verhindern:
-a. Eine Behandlung, die gegen Boeremia exigua var. linicola bewilligt ist,
-wurde durchgeführt;
-oder
-b. der festgelegte Schwellenwert wird auf den Samen basierend auf einem
-Labortest anhand einer repräsentativen Probe nicht überschritten.
-
-5.4.3
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Colletotrichum lini (Colletrichul linicola) auf Samen von Linum usitatissimum zu
-verhindern:
-a. Eine Behandlung, die gegen Colletotrichum lini (Colletrichul linicola)
-bewilligt ist, wurde durchgeführt;
-oder
-b. der festgelegte Schwellenwert wird auf den Samen basierend auf einem
-Labortest anhand einer repräsentativen Probe nicht überschritten.
-
-5.4.4
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Fusarium
-(anamorphe Gattung) auf Samen von Linum usitatissimum zu verhindern:
-a. Eine Behandlung, die gegen Fusarium (anamorphe Gattung) bewilligt
-ist, wurde durchgeführt;
-oder
-b. der festgelegte Schwellenwert wird auf den Samen basierend auf einem
-Labortest anhand einer repräsentativen Probe nicht überschritten.
-
-6.
-
-Saatgut von Futterpflanzen
-
-Die Kontrollen werden durch die zuständige amtliche Stelle und durch den Betrieb
-unter der Aufsicht der zuständigen amtlichen Stelle durchgeführt.
-
-106
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-6.1
-
-Medicago sativa
-
-6.1.1
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Clavibacter michiganensis subsp. insidiosus auf Samen von Medicago sativa zu verhindern:
-a. Die Samen müssen aus Gebieten stammen, die bekanntermassen frei
-von Clavibacter michiganensis subsp. insidiosus sind;
-oder
-b. i. die Pflanzen für die Erzeugung der Samen wurden auf einem Feld
-angebaut, auf dem während mindestens drei Jahren vor der Aussaat keine Medicago sativa Pflanzen vorhanden waren, und
-ii. am Erzeugungsort wurden bei Feldkontrollen während der letzten
-vollständigen Vegetationsperiode keine Symptome von Clavibacter michiganensis subsp. insidiosus festgestellt;
-oder
-c. die Pflanzen für die Erzeugung der Samen gehören zu einer Sorte, welche als hochresistent gegenüber Clavibacter michiganensis subsp. insidiosus anerkannt wurde.
-
-6.1.2
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Ditylenchus dipsaci auf Samen von Medicago sativa zu verhindern:
-a. i. Im Betriebsteil wurden seit Beginn der letzten vollständigen Vegetationsperiode keine Symptome von Ditylenchus dipsaci festgestellt; und
-ii. in den beiden Vorjahren wurden keine Haupt-Wirtspflanzen (einschliesslich Vicia, Allium, Avena und Beta) im Betriebsteil angebaut; und
-iii. geeignete Hygienemassnahmen wurden ergriffen, um einen Befall
-des Betriebsteils zu verhindern;
-oder
-b. i. im Betriebsteil wurden seit Beginn der letzten vollständigen Vegetationsperiode keine Symptome von Ditylenchus dipsaci festgestellt; und
-ii. in einer repräsentativen Probe wurden bei einem Labortest keine
-Ditylenchus dipsaci festgestellt;
-oder
-c. die Samen wurden einer geeigneten physikalischen oder chemischen
-Behandlung gegen Ditylenchus dipsaci unterzogen und wurde mit Labortests anhand einer repräsentativen Probe als frei vom Schadorganismus befunden.
-
-6.2
-
-Vicia faba
-
-6.2.1
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Ditylenchus gigas auf Samen von Vicia faba zu verhindern:
-a. i. Die Pflanzen für die Erzeugung der Samen wurden mindestens
-einmal zu einem geeigneten Zeitpunkt seit dem Beginn der letzten
-107
-
-916.201
-
-Landwirtschaftliche Produktion
-
-ii.
-b.
-
-vollständigen Vegetationsperiode kontrolliert, und es wurden keine Symptome von Ditylenchus gigas festgestellt, und
-bei Labortests anhand einer repräsentativen Probe wurden keine
-Ditylenchus gigas festgestellt;
-
-oder
-die Samen wurden einer geeigneten physikalischen oder chemischen
-Behandlung gegen Ditylenchus gigas unterzogen und wurden mit Labortests anhand einer repräsentativen Probe als frei vom Schadorganismus befunden.
-
-7.
-7.1
-
-Getreidesaatgut
-Oryza sativa
-
-7.1.1
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Aphelenchoides besseyi auf Samen von Oryza sativa zu verhindern:
-a. Die Samen stammen auf Gebieten, die bekanntermassen frei von Aphelenchoides besseyi sind;
-oder
-b. die Samen wurden von der zuständigen Stelle mit geeigneten nematologischen Tests auf einer repräsentativen Probe von jeder Partie amtlich
-kontrolliert und als frei von Aphelenchoides besseyi befunden;
-oder
-c. die Samen wurden einer geeigneten Warmwasserbehandlung oder einer
-anderen geeigneten Behandlung gegen Aphelenchoides besseyi unterzogen.
-
-8.
-8.1
-
-Pflanzkartoffeln
-Solanum tuberosum L.
-
-8.1.1
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Schwarzbeinigkeit (Blackleg), verursacht durch Dickeya Samson et al. spp. oder Pectobacterium Waldee emend. Hauben et al. spp., zu verhindern:
-Vorstufen-Pflanzkartoffeln:
-Die Pflanzkartoffeln stammen von Mutterpflanzen, die frei von Dickeya
-Samson et al. spp. und Pectobacterium Waldee emend. Hauben et al. spp.
-sind.
-Basis- und zertifizierte Pflanzkartoffeln:
-Die Pflanzen wurden von der zuständigen Stelle einer amtlichen Feldkontrolle unterzogen.
-
-8.1.2
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Candidatus Liberibacter solanacearum Liefting et al. zu verhindern:
-Alle Kategorien:
-
-108
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-a.
-
-b.
-
-8.1.3
-
-916.201
-
-Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Candidatus Liberibacter solanacearum Liefting et al. sind; der Status
-des befallsfreien Gebietes sollte auch die Anwesenheit von Vektoren
-und den Verbreitungsweg über Karotten berücksichtigen;
-oder
-seit dem Beginn der letzten vollständigen Vegetationsperiode wurden
-während amtlichen Kontrollen der Pflanzen am Erzeugungsort durch
-die zuständige Stelle keine Symptome von Candidatus Liberibacter solanacearum Liefting et al. festgestellt.
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Candidatus Phytoplasma solani Quaglino et al. zu verhindern:
-Alle Kategorien:
-a. Seit dem Beginn der letzten vollständigen Vegetationsperiode wurden
-am Erzeugungsort keine Symptome von Candidatus Phytoplasma solani Quaglino et al. festgestellt;
-oder
-b. i. alle Pflanzen im Betriebsteil mit Symptomen wurden mit ihren
-Tochterknollen entfernt und vernichtet, und
-ii. in allen Beständen, in denen Symptome festgestellt wurden, wurde
-für alle Partien ein Labortest der Knollen nach der Ernte durchgeführt, um die Befallsfreiheit von Candidatus Phytoplasma solani
-Quaglino et al. zu bestätigen; Partien, die positiv getestet werden,
-dürfen nicht als Pflanzkartoffeln in Verkehr gebracht werden.
-
-8.1.4
-
-Massnahmen, die getroffen werden müssen, um das Auftreten aller geregelten viralen Infektionen zu verhindern:
-Amtliche Untersuchung der direkten Nachkommenschaft durch die zuständige Stelle.
-
-8.1.5
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von MosaikSymptomen, verursacht durch Potato virus A, Potato virus M, Potato virus S,
-Potato virus X und Potato virus Y, zu verhindern:
-Vorstufen-Pflanzkartoffeln:
-Die Pflanzkartoffeln stammen von Mutterpflanzen, die frei von Potato virus
-A, Potato virus M, Potato virus S, Potato virus X und Potato virus Y sind.
-Basis- und zertifizierte Pflanzkartoffeln:
-Die Pflanzen wurden von der zuständigen Stelle einer amtlichen Feldkontrolle unterzogen.
-
-8.1.6
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Potato
-spindle tuber viroid zu verhindern:
-Nuklear- oder Klonstock:
-Die Pflanzen stammen von Mutterpflanzen, welche frei von Potato spindle
-tuber viroid sind.
-Vorstufen- und Basis-Pflanzkartoffeln:
-109
-
-916.201
-
-Landwirtschaftliche Produktion
-
-a.
-
-Seit dem Beginn der letzten vollständigen Vegetationsperiode wurden
-am Erzeugungsort keine Symptome festgestellt;
-oder
-für alle Partien wurde ein Labortest der Knollen nach der Ernte durchgeführt.
-
-b.
-
-Zertifizierte Pflanzkartoffeln:
-Seit dem Beginn der letzten vollständigen Vegetationsperiode wurden am
-Erzeugungsort keine Symptome festgestellt; bei Feststellung von Symptomen muss ein Labortest durchgeführt werden.
-8.1.7
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Leaf roll
-virus zu verhindern:
-Vorstufen-Pflanzkartoffeln:
-Die Pflanzkartoffeln stammen von Mutterpflanzen, die frei von Leaf roll
-virus sind.
-Basis- und zertifizierte Pflanzkartoffeln:
-Die Pflanzen wurden von der zuständigen Stelle einer amtlichen Feldkontrolle unterzogen.
-
-8.1.8
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Ditylenchus destructor Thorne zu verhindern:
-Alle Kategorien:
-Die Partien wurden von der zuständigen Stelle einer amtlichen Kontrolle
-unterzogen, und es wurde bestätigt, dass sie die entsprechenden Voraussetzungen nach Anhang 3 erfüllen.
-
-8.1.9
-
-Massnahmen, die getroffen werden müssen, um das Auftreten von Trockenund Nassfäule (dry rot und wet rot), kombiniert verursacht durch Alternaria
-Nees (anamorphe Gattung), Athelia rolfsii (Curzi) C.C. Tu & Kimbr., Boeremia Aveskamp, Gruyter & Verkley (anamorphe Gattung), Dickeya Samson et al. spp., Fusarium Link (anamorphe Gattung), Geotrichum candidum
-Link, Helicobasidium brebissonii (Desm.) Donk, Pectobacterium Waldee
-emend. Hauben et al. spp., Phytophthora erythroseptica Pethybr., Phytophthora infestans (Mont.) de Bary, Sclerotinia minor Jagger und Sclerotinia
-sclerotiorum (Lib.) de Bary, zu verhindern:
-Alle Kategorien:
-Die Partien wurden von der zuständigen Stelle einer amtlichen Kontrolle
-unterzogen, und es wurde bestätigt, dass sie die entsprechenden Voraussetzungen nach Anhang 3 erfüllen.
-
-8.1.10 Massnahmen, die getroffen werden müssen, um das Auftreten von Kartoffelschorf (Common scab), der die Knollen auf mehr als einem Drittel ihrer
-Oberfläche befällt, verursacht durch Streptomyces Waksman & Henrici spp.,
-zu verhindern:
-Alle Kategorien:
-110
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Die Partien wurden von der zuständigen Stelle einer amtlichen Kontrolle
-unterzogen, und es wurde bestätigt, dass sie die entsprechenden Voraussetzungen nach Anhang 3 erfüllen.
-8.1.11 Massnahmen, die getroffen werden müssen, um das Auftreten der Wurzeltöterkrankheit (Black scurf), welche die Knollen über mehr als 10,0 % ihrer
-Oberfläche befällt, verursacht durch Thanatephorus cucumeris (A.B. Frank)
-Donk, zu verhindern:
-Alle Kategorien:
-Die Partien wurden von der zuständigen Stelle einer amtlichen Kontrolle
-unterzogen, und es wurde bestätigt, dass sie die entsprechenden Voraussetzungen nach Anhang 3 erfüllen.
-8.1.12 Massnahmen, die getroffen werden müssen, um das Auftreten von Pulverschorf (Powdery scab), der die Knollen über mehr als 10,0 % ihrer Oberfläche befällt, verursacht durch Spongospora subterranea (Wallr.) Lagerh., zu
-verhindern:
-Alle Kategorien:
-Die Partien wurden von der zuständigen Stelle einer amtlichen Kontrolle
-unterzogen, und es wurde bestätigt, dass sie die entsprechenden Voraussetzungen nach Anhang 3 erfüllen.
-
-9.
-9.1
-
-Gemüsesaatgut
-Allium cepa L. und Allium porrum L.
-
-9.1.1
-
-Massnahmen bezüglich Ditylenchus dipsaci Kuhn:
-a. Die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-seit dem Beginn der letzten vollständigen Vegetationsperiode kontrolliert und es wurden keine Symptome von Ditylenchus dipsaci Kuhn
-festgestellt;
-oder
-b. die geernteten Samen wurden nach Labortests anhand einer repräsentativen Probe als frei von Ditylenchus dipsaci Kuhn befunden;
-oder
-c. die Samen wurden einer geeigneten chemischen oder physikalischen
-Behandlung gegen Ditylenchus dipsaci Kuhn unterzogen und nach Labortests anhand einer repräsentativen Probe als frei vom Schadorganismus befunden.
-
-9.2
-
-Capsicum annuum L.
-
-9.2.1
-
-Massnahmen bezüglich Xanthomonas euvesicatoria Jones et al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas euvesicatoria Jones et al. sind;
-oder
-111
-
-916.201
-b.
-
-c.
-
-Landwirtschaftliche Produktion
-
-im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode der Pflanzen keine
-Symptome von Xanthomonas euvesicatoria Jones et al. festgestellt;
-oder
-die Samen wurden einer amtlichen Untersuchung bezüglich Xanthomonas euvesicatoria Jones et al. anhand einer repräsentativen Probe und
-einer geeigneten Methode (ob nach einer geeigneten Behandlung oder
-nicht) unterzogen und auf Basis dieser Tests als frei vom Schadorganismus befunden.
-
-9.2.2
-
-Massnahmen bezüglich Xanthomonas gardneri (ex Šutič 1957) Jones et al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas gardneri (ex Šutič 1957) Jones et al. sind;
-oder
-b. im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode der Pflanzen keine
-Symptome von Xanthomonas gardneri (ex Šutič 1957) Jones et al.
-festgestellt;
-oder
-c. die Samen wurden einer amtlichen Untersuchung bezüglich Xanthomonas gardneri (ex Šutič 1957) Jones et al. anhand einer repräsentativen
-Probe und einer geeigneten Methode (ob nach einer geeigneten Behandlung oder nicht) unterzogen und auf Basis dieser Tests als frei vom
-Schadorganismus befunden.
-
-9.2.3
-
-Massnahmen bezüglich Xanthomonas perforans Jones et al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas perforans Jones et al. sind;
-oder
-b. im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode der Pflanzen keine
-Symptome von Xanthomonas perforans Jones et al. festgestellt;
-oder
-c. die Samen wurden einer amtlichen Untersuchung bezüglich Xanthomonas perforans Jones et al. anhand einer repräsentativen Probe und einer
-geeigneten Methode (ob nach einer geeigneten Behandlung oder nicht)
-unterzogen und auf Basis dieser Tests als frei vom Schadorganismus
-befunden.
-
-9.2.4
-
-Massnahmen bezüglich Xanthomonas vesicatoria (ex Doidge) Vauterin et
-al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas vesicatoria (ex Doidge) Vauterin et al. sind;
-oder
-b. im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode der Pflanzen keine
-
-112
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-c.
-
-916.201
-
-Symptome von Xanthomonas vesicatoria (ex Doidge) Vauterin et al.
-festgestellt;
-oder
-die Samen wurden einer amtlichen Untersuchung bezüglich Xanthomonas vesicatoria (ex Doidge) Vauterin et al. anhand einer repräsentativen
-Probe und einer geeigneten Methode (ob nach einer geeigneten Behandlung oder nicht) unterzogen und auf Basis dieser Tests als frei vom
-Schadorganismus befunden.
-
-9.2.5
-
-Massnahmen bezüglich Potato spindle tuber viroid:
-a. Die Samen wurden aus Mutterpflanzen erzeugt, die von potenziellen Infektionsquellen isoliert gehalten wurden, einschliesslich von Wirtspflanzen, die latent infiziert sein könnten;
-und
-b. im Betriebsteil wurden seit Beginn der letzten vollständigen Vegetationsperiode keine Symptome von Potato spindle tuber viroid an den
-Mutterpflanzen festgestellt oder, falls Symptome festgestellt wurden,
-die symptomatischen Pflanzen wurden getestet und als frei vom Schadorganismus befunden.
-
-9.3
-
-Phaseolus vulgaris L.
-
-9.3.1
-
-Massnahmen bezüglich Xanthomonas axonopodis pv. phaseoli (Smith)
-Vauterin et al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas axonopodis pv. phaseoli (Smith) Vauterin et al. sind;
-oder
-b. die Pflanzen, von denen die Samen geerntet wurden, wurden zu geeigneten Zeitpunkten während der Vegetationsperiode kontrolliert und als
-frei von Xanthomonas axonopodis pv. phaseoli (Smith) Vauterin et al.
-befunden;
-oder
-c. eine repräsentative Probe der Samen wurde getestet und basierend auf
-diesen Tests als frei von Xanthomonas axonopodis pv. phaseoli (Smith)
-Vauterin et al. befunden.
-
-9.4
-
-Phaseolus coccineus L. und Phaseolus vulgaris L.
-
-9.4.1
-
-Massnahmen bezüglich Acanthoscelides obtectus (Say):
-Eine repräsentative Probe wurde einer Kontrolle (die auf eine geeignete
-Behandlung folgen kann) unterzogen und als frei von Acanthoscelides obtectus (Say) befunden.
-
-113
-
-916.201
-
-9.5
-
-Pisum sativum L.
-
-9.5.1
-
-Massnahmen bezüglich Bruchus pisorum (L.):
-
-Landwirtschaftliche Produktion
-
-Eine repräsentative Probe wurde einer Kontrolle (die auf eine geeignete
-Behandlung folgen kann) unterzogen und als frei von Bruchus pisorum (L.)
-befunden.
-
-9.6
-
-Solanum lycopersicum L.
-
-9.6.1
-
-Massnahmen bezüglich Clavibacter michiganensis subsp. michiganensis
-(Smith) Davis et al.:
-a. Die Samen wurden anhand einer geeigneten Säureextraktionsmethode
-oder einer äquivalenten Methode gewonnen;
-und
-b. i. die Samen stammen aus Gebieten, die bekanntermassen frei von
-Clavibacter michiganensis subsp. michiganensis (Smith) Davis et
-al. sind, oder
-ii. im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten
-während der letzten vollständigen Vegetationsperiode der Pflanzen
-keine Symptome von Clavibacter michiganensis subsp. michiganensis (Smith) Davis et al. festgestellt, oder
-iii. die Samen wurden einer amtlichen Untersuchung bezüglich Clavibacter michiganensis subsp. michiganensis (Smith) Davis et al.
-anhand einer repräsentativen Probe und geeigneter Methoden unterzogen und auf Basis dieser Tests als frei vom Schadorganismus
-befunden.
-
-9.6.2
-
-Massnahmen bezüglich Xanthomonas euvesicatoria Jones et al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas euvesicatoria Jones et al. sind;
-oder
-b. im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode der Pflanzen keine
-Symptome von Xanthomonas euvesicatoria Jones et al. festgestellt;
-oder
-c. die Samen wurden einer amtlichen Untersuchung bezüglich Xanthomonas euvesicatoria Jones et al. anhand einer repräsentativen Probe und
-einer geeigneten Methode (ob nach einer geeigneten Behandlung oder
-nicht) unterzogen und auf Basis dieser Tests als frei vom Schadorganismus befunden.
-
-9.6.3
-
-Massnahmen bezüglich Xanthomonas gardneri (ex Šutič 1957) Jones et al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas gardneri (ex Šutič 1957) Jones et al. sind;
-oder
-b. im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode der Pflanzen keine
-
-114
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-c.
-
-916.201
-
-Symptome von Xanthomonas gardneri (ex Šutič 1957) Jones et al.
-festgestellt;
-oder
-die Samen wurden einer amtlichen Untersuchung bezüglich Xanthomonas gardneri (ex Šutič 1957) Jones et al. anhand einer repräsentativen
-Probe und einer geeigneten Methode (ob nach einer geeigneten Behandlung oder nicht) unterzogen und auf Basis dieser Tests als frei vom
-Schadorganismus befunden.
-
-9.6.4
-
-Massnahmen bezüglich Xanthomonas perforans Jones et al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas perforans Jones et al. sind;
-oder
-b. im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode der Pflanzen keine
-Symptome von Xanthomonas perforans Jones et al. festgestellt;
-oder
-c. die Samen wurden einer amtlichen Untersuchung bezüglich Xanthomonas perforans Jones et al. anhand einer repräsentativen Probe und einer
-geeigneten Methode (ob nach einer geeigneten Behandlung oder nicht)
-unterzogen und auf Basis dieser Tests als frei vom Schadorganismus
-befunden.
-
-9.6.5
-
-Massnahmen bezüglich Xanthomonas vesicatoria (ex Doidge) Vauterin et
-al.:
-a. Die Samen stammen aus Gebieten, die bekanntermassen frei von Xanthomonas vesicatoria (ex Doidge) Vauterin et al. sind;
-oder
-b. im Betriebsteil wurden bei Kontrollen zu geeigneten Zeitpunkten während der letzten vollständigen Vegetationsperiode der Pflanzen keine
-Symptome von Xanthomonas vesicatoria (ex Doidge) Vauterin et al.
-festgestellt;
-oder
-c. die Samen wurden einer amtlichen Untersuchung bezüglich Xanthomonas vesicatoria (ex Doidge) Vauterin et al. anhand einer repräsentativen
-Probe und einer geeigneten Methode (ob nach einer geeigneten Behandlung oder nicht) unterzogen und auf Basis dieser Tests als frei vom
-Schadorganismus befunden.
-
-9.6.6
-
-Massnahmen bezüglich Pepino mosaic virus:
-a. Die Samen wurden aus Mutterpflanzen erzeugt, die von potenziellen Infektionsquellen isoliert gehalten wurden, einschliesslich von Wirtspflanzen, die latent infiziert sein könnten;
-und
-b. im Betriebsteil wurden seit Beginn der letzten vollständigen Vegetationsperiode keine Symptome von Pepino mosaic virus an den Mutterpflanzen festgestellt oder, falls Symptome festgestellt wurden, die
-115
-
-916.201
-
-Landwirtschaftliche Produktion
-
-symptomatischen Pflanzen wurden getestet und als frei vom Schadorganismus befunden.
-9.6.7
-
-Massnahmen bezüglich Potato spindle tuber viroid:
-a. Die Samen wurden aus Mutterpflanzen erzeugt, die von potenziellen Infektionsquellen isoliert gehalten wurden, einschliesslich von Wirtspflanzen, die latent infiziert sein könnten;
-und
-b. im Betriebsteil wurden seit Beginn der letzten vollständigen Vegetationsperiode keine Symptome von Potato spindle tuber viroid an den
-Mutterpflanzen festgestellt oder, falls Symptome festgestellt wurden,
-die symptomatischen Pflanzen wurden getestet und als frei vom Schadorganismus befunden.
-
-9.7
-
-Vicia faba L.
-
-9.7.1
-
-Massnahmen bezüglich Bruchus rufimanus L.:
-Eine repräsentative Probe wurden einer Kontrolle (die auf eine geeignete
-Behandlung folgen kann) unterzogen und als frei von Bruchus rufimanus L.
-befunden.
-
-9.7.2
-
-Massnahmen bezüglich Ditylenchus gigas Vovlas et al.:
-a. Die Pflanzen wurden in Gebieten erzeugt, die bekanntermassen frei von
-Ditylenchus gigas Vovlas et al. sind;
-oder
-b. die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-seit dem Beginn der letzten vollständigen Vegetationsperiode kontrolliert, und es wurden keine Symptome von Ditylenchus gigas Vovlas et
-al. festgestellt;
-oder
-c. die geernteten Samen wurden nach Labortests anhand einer repräsentativen Probe als frei von Ditylenchus gigas Vovlas et al. befunden;
-oder
-d. die Samen wurden einer geeigneten chemischen oder physikalischen
-Behandlung gegen Ditylenchus gigas Vovlas et al. unterzogen und nach
-Labortests anhand einer repräsentativen Probe als frei vom Schadorganismus befunden.
-
-10.
-
-Zum Anpflanzen bestimmtes Vermehrungsmaterial und
-Pflanzgut von Gemüse, ausser Samen
-
-10.1
-
-Allium cepa L., Allium fistulosum L., Allium porrum L. und
-Allium sativum L.
-
-10.1.1 Massnahmen bezüglich Stromatinia cepivora Berk.:
-116
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-a.
-
-b.
-
-10.2
-
-916.201
-
-Die Pflanzen stammen aus in vitro hergestelltem Material, das in einem
-Medium angezüchtet wurde, das frei ist von Stromatinia cepivora
-Berk.;
-oder
-i.
-– die Pflanzen wurden zu einem geeigneten Zeitpunkt während der
-Vegetationsperiode kontrolliert, und es wurden keine Symptome
-von Stromatinia cepivora Berk. festgestellt oder
-– die Pflanzen wurden zu einem geeigneten Zeitpunkt während der
-Vegetationsperiode kontrolliert, Pflanzen mit Symptomen von
-Stromatinia cepivora Berk. wurden entfernt und umgehend vernichtet, und bei einer zusätzlichen, abschliessenden Kontrolle
-wurden keine Symptome des Schadorganismus mehr festgestellt,
-und
-ii. die Pflanzen oder Partien wurden vor dem Inverkehrbringen kontrolliert, und keine Symptome von Stromatinia cepivora Berk.
-wurden festgestellt.
-
-Allium cepa L. und Allium sativum L.
-
-10.2.1 Massnahmen bezüglich Ditylenchus dipsaci Kuhn:
-Pflanzen für die weitere Vermehrung:
-a. Die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-während der letzten vollständigen Vegetationsperiode kontrolliert, und
-es wurden keine Symptome von Ditylenchus dipsaci Kuhn festgestellt;
-oder
-b. die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-seit dem Beginn der letzten vollständigen Vegetationsperiode kontrolliert, und es wurden an höchstens 2 % der Pflanzen Symptome von Ditylenchus dipsaci Kuhn festgestellt; diese symptomatischen Pflanzen
-wurden entfernt und umgehend vernichtet und das Pflanzgut nach Labortests anhand einer repräsentativen Probe als frei vom Schadorganismus befunden;
-oder
-c. das Pflanzgut wurde einer geeigneten physikalischen oder chemischen
-Behandlung gegen Ditylenchus dipsaci Kuhn unterzogen und mit Labortests anhand einer repräsentativen Probe als frei vom Schadorganismus befunden.
-Pflanzen für die gewerbliche Gemüseerzeugung:
-a. Die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-während der letzten vollständigen Vegetationsperiode kontrolliert, und
-es wurden keine Symptome von Ditylenchus dipsaci Kuhn festgestellt;
-oder
-b. die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-seit dem Beginn der letzten vollständigen Vegetationsperiode kontrol117
-
-916.201
-
-c.
-
-Landwirtschaftliche Produktion
-
-liert, Pflanzen mit Symptomen von Ditylenchus dipsaci Kuhn wurden
-entfernt und umgehend vernichtet und das Pflanzgut nach Labortests
-anhand einer repräsentativen Probe als frei vom Schadorganismus befunden;
-oder
-das Pflanzgut wurde einer geeigneten physikalischen oder chemischen
-Behandlung gegen Ditylenchus dipsaci Kuhn unterzogen und mit Labortests anhand einer repräsentativen Probe als frei vom Schadorganismus befunden.
-
-10.2.2 Massnahmen bezüglich Onion yellow dwarf virus:
-a. Die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-seit dem Beginn der letzten vollständigen Vegetationsperiode kontrolliert und es wurden keine Symptome von Onion yellow dwarf virus
-festgestellt;
-oder
-b. die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-seit dem Beginn der letzten vollständigen Vegetationsperiode kontrolliert, und es wurden an höchstens 10 % der Pflanzen Symptome von
-Onion yellow dwarf virus festgestellt; diese symptomatischen Pflanzen
-wurden umgehend entfernt, und bei einer zusätzlichen, abschliessenden
-Kontrolle wurden Symptome des Schadorganismus an höchstens 1 %
-der Pflanzen festgestellt.
-
-10.3
-
-Allium sativum L.
-
-10.3.1 Massnahmen bezüglich Leek yellow stripe virus:
-a. Die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-seit dem Beginn der letzten vollständigen Vegetationsperiode kontrolliert, und es wurden keine Symptome von Leek yellow stripe virus festgestellt;
-oder
-b. die Pflanzen wurden mindestens einmal zu einem geeigneten Zeitpunkt
-seit dem Beginn der letzten vollständigen Vegetationsperiode kontrolliert, und es wurden an höchstens 10 % der Pflanzen Symptome von
-Leek yellow stripe virus festgestellt; diese symptomatischen Pflanzen
-wurden umgehend entfernt, und bei einer zusätzlichen, abschliessenden
-Kontrolle wurden Symptome des Schadorganismus an höchstens 1 %
-der Pflanzen festgestellt.
-
-10.4
-
-Asparagus officinalis L.
-
-10.4.1 Massnahmen bezüglich Fusarium Link (anamorphe Gattung):
-a. i. Die Pflanzen wurden mindestens einmal zu einem geeigneten
-Zeitpunkt während der Vegetationsperiode kontrolliert, eine repräsentative Probe der Pflanzen wurde entwurzelt, und es wurden
-118
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-b.
-
-916.201
-
-keine Symptome von Fusarium Link (anamorphe Gattung) festgestellt, oder
-ii. die Pflanzen wurden mindestens zweimal zu geeigneten Zeitpunkten während der Vegetationsperiode kontrolliert, Pflanzen mit
-Symptomen von Fusarium Link (anamorphe Gattung) wurden
-umgehend entfernt, und bei der abschliessenden Kontrolle wurden
-keine Symptome des Schadorganismus mehr festgestellt;
-und
-die Jungpflanzen wurden vor dem Inverkehrbringen kontrolliert, und es
-wurden keine Symptome von Fusarium Link (anamorphe Gattung)
-festgestellt.
-
-10.4.2 Massnahmen bezüglich Helicobasidium brebissonii (Desm.) Donk:
-a. i. Die Pflanzen wurden mindestens einmal zu einem geeigneten
-Zeitpunkt während der Vegetationsperiode kontrolliert, eine repräsentative Probe der Pflanzen wurde entwurzelt, und es wurden
-keine Symptome von Helicobasidium brebissonii (Desm.) Donk
-festgestellt, oder
-ii. die Pflanzen wurden mindestens zweimal zu geeigneten Zeitpunkten während der Vegetationsperiode kontrolliert, Pflanzen mit
-Symptomen von Helicobasidium brebissonii (Desm.) Donk wurden umgehend entfernt, und bei der abschliessenden Kontrolle
-wurden keine Symptome des Schadorganismus mehr festgestellt;
-und
-b. die Jungpflanzen wurden vor dem Inverkehrbringen kontrolliert und es
-wurden keine Symptome von Helicobasidium brebissonii (Desm.)
-Donk festgestellt.
-
-10.5
-
-Capsicum annuum L. und Solanum lycopersicum L.
-
-10.5.1 Massnahmen bezüglich Xanthomonas euvesicatoria Jones et al., Xanthomonas gardneri (ex Šutič 1957) Jones et al., Xanthomonas perforans Jones et al.
-und Xanthomonas vesicatoria (ex Doidge) Vauterin et al.:
-a. Setzlinge wurden aus Samen erzeugt, welche die Voraussetzungen bezüglich des Saatguts nach Ziffer 9 erfüllen;
-und
-b. Jungpflanzen wurden unter geeigneten Hygienebedingungen gehalten,
-um Infektionen zu verhindern.
-
-10.6
-
-Capsicum annuum L., Lactuca sativa L., Solanum lycopersicum L.
-und Solanum melongena L.
-
-10.6.1 Massnahmen bezüglich Tomato spotted wilt tospovirus:
-a. Die Pflanzen wurden in einem Betriebsteil erzeugt, der einem Überwachungsregime und geeigneten Behandlungen unterzogen wurde, um eine wirksame Unterdrückung der Populationen von relevanten Vektoren
-119
-
-916.201
-
-b.
-
-10.7
-
-Landwirtschaftliche Produktion
-
-(Frankliniella occidentalis Pergande und Thrips tabaci Lindeman) sicherzustellen;
-und
-i. Keine Symptome von Tomato spotted wilt tospovirus wurden an
-den Pflanzen im Betriebsteil während der aktuellen Vegetationsperiode festgestellt, oder
-ii. alle Pflanzen im Betriebsteil mit Symptomen von Tomato spotted
-wilt tospovirus wurden während der aktuellen Vegetationsperiode
-gerodet, und eine repräsentative Probe der Pflanzen wurde vor
-dem Inverkehrbringen getestet und als frei von Tomato spotted
-wilt tospovirus befunden.
-
-Cynara scolymus L.
-
-10.7.1 Massnahmen bezüglich Verticillium dahliae Kleb:
-a. Mutterpflanzen wurden aus getestetem Material erzeugt;
-und
-b. die Pflanzen wurden in einem Betriebsteil erzeugt, von dem die Anbaugeschichte bekannt ist, und kein Auftreten von Verticillium dahliae
-Kleb wurde aufgezeichnet;
-und
-c. die Pflanzen wurden zu geeigneten Zeitpunkten seit dem Beginn der
-letzten vollständigen Vegetationsperiode kontrolliert und als frei von
-Symptomen von Verticillium dahliae Kleb befunden.
-
-10.8
-
-Solanum lycopersicum L.
-
-10.8.1 Massnahmen bezüglich Citrus exocortis viroid, Columnea latent viroid,
-Tomato apical stunt viroid und Tomato chlorotic dwarf viroid:
-a. Die Pflanzen wurden aus Samen erzeugt, welche die Voraussetzungen
-bezüglich des Saatguts nach Ziffer 9 erfüllen, und wurden von anderen
-potenziellen Infektionsquellen isoliert, einschliesslich von Wirtspflanzen, die latent infiziert sein könnten;
-und
-b. im Betriebsteil wurden seit dem Beginn der vollständigen Vegetationsperiode keine Symptome der Schadorganismen an den Pflanzen festgestellt.
-
-120
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
 Anhang 5
+
 (Art. 7 Abs. 1)
 
-Waren, deren Einfuhr aus bestimmten Drittländern verboten ist
-Ware
+# Waren, deren Einfuhr aus bestimmten Drittländern verboten ist
 
-Drittländer, aus denen die Einfuhr verboten
-ist
+| Ware | Zolltarifnummer[^23] | Drittländer, aus denen die Einfuhr verboten ist |
+|---|---|---|
+| 1. Pflanzen von *Abies* Mill., *Cedrus* Trew, *Chama**e**cy**paris* Spach, *Juniperus*L.*, Larix* Mill., *Picea* A. Dietr., *Pinus* L., *Pseudotsuga* Carr. und *Tsuga* Carr., ausser Samen und Früchte | ex 0602.10 ex 0602.20 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2021 | Alle Drittländer ausser Albanien, Andorra, Armenien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina, Kanarische Inseln, Färöer-Inseln, Georgien, Island, Moldawien, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Türkei und Ukraine |
+| 2. Pflanzen von *Castanea* <br>Mill. und *Quercus* L., mit Blättern, ausser Samen und Früchte | ex 0602.10 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2029 ex 1404.90 | Alle Drittländer ausser Albanien, Andorra, Armenien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina, Kanarische Inseln, Färöer-Inseln, Georgien, Island, Moldawien, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Türkei und Ukraine |
+| 3. Pflanzen von *Populus* L., <br>mit Blättern, ausser Samen und Früchte | ex 0602.10 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2029 ex 1404.9000 | Kanada, Mexiko und Vereinigte Staaten von Amerika |
+| 4. Lose Rinde von *Castanea* Mill. | ex 1404.9000 ex 4401.4000 | Alle Drittländer |
 
-1. Pflanzen von Abies Mill., Cedrus Trew, ChamaeAlle ausser Albanien, Andorra,
-cyparis Spach, Juniperus L., Larix Mill., Picea A.
-Armenien, Aserbaidschan, WeissDietr., Pinus L., Pseudotsuga Carr. und Tsuga Carr., russland, Bosnien und Herzegowina,
-ausser Samen und Früchte
-Kanarische Inseln, Färöer-Inseln,
-Georgien, Island, Moldawien,
-Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (Zentraler
-Föderalbezirk (Tsentralny Federalny
-okrug), Nordwestlicher Föderalbezirk (Severo-Zapadny federalny
-okrug), Südlicher Föderalbezirk
-(Yuzhny federalny okrug), Nordkaukasischer Föderalbezirk (SeveroKavkazsky federalny okrug) und
-Wolga Föderalbezirk (Privolzhsky
-federalny okrug)), San Marino,
-Serbien, Türkei und Ukraine
-2. Pflanzen von Castanea Mill. und Quercus L., mit
-Alle ausser Albanien, Andorra,
-Blättern, ausser Samen und Früchte
-Armenien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina,
-Kanarische Inseln, Färöer-Inseln,
-Georgien, Island, Moldawien,
-Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (Zentraler
-Föderalbezirk (Tsentralny federalny
-okrug), Nordwestlicher Föderalbezirk (Severo-Zapadny federalny
-okrug), Südlicher Föderalbezirk
-(Yuzhny federalny okrug), Nordkaukasischer Föderalbezirk (SeveroKavkazsky federalny okrug) und
-Wolga Föderalbezirk (Privolzhsky
-federalny okrug)), San Marino,
-Serbien, Türkei und Ukraine
-3. Pflanzen von Populus L., mit Blättern, ausser SaKanada, Mexiko und Vereinigte
-men und Früchte
-Staaten von Amerika
-4. Lose Rinde von Castanea Mill.
-Alle
-Kanada, Mexiko und Vereinigte
-5. Lose Rinde von Quercus L.,
-Staaten von Amerika
-ausser Quercus suber L.
-6. Lose Rinde von Acer saccharum Marsh.
-Kanada, Mexiko und Vereinigte
-Staaten von Amerika
-7. Lose Rinde von Populus L.
-Länder des amerikanischen Kontinents
-Alle ausser Albanien, Andorra,
-8. Pflanzen von Chaenomeles Lindl., Cydonia Mill.,
-Crataegus L., Malus Mill., Prunus L., Pyrus L. und Armenien, Aserbaidschan, WeissRosa L., zum Anpflanzen bestimmt, ausser Pflanzen russland, Bosnien und Herzegowina,
+| Ware | Zolltarifnummer | Drittländer, aus denen die Einfuhr verboten ist |
+|---|---|---|
+| 5. Lose Rinde von *Quercus* L., <br>ausser *Quercus* *suber* L. | ex 1404.9000 ex 4401.4000 | Kanada, Mexiko und Vereinigte Staaten von Amerika |
+| 6. Lose Rinde von *Acer* *saccharum* Marsh. | ex 1404.9000 ex 4401.4000 | Kanada, Mexiko und Vereinigte Staaten von Amerika |
+| 7. Lose Rinde von *Populus* L. | ex 1404.9000 ex 4401.4000 | Alle Länder des amerikanischen Kontinents |
+| 8. Zum Anpflanzen bestimmte Pflanzen von *Chaenomeles* Ldl., *Crateagus* L., *Cydonia* Mill., *Malus* Mill., *Prunus* L., *Pyrus* L. und *Rosa* L., ausser Pflanzen in Vegetationsruhe, ohne Blätter, <br>Blüten und Früchte | ex 0602.1000 ex 0602.2000 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser Albanien, Andorra, Armenien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina, Kanarische Inseln, Färöer-Inseln, Georgien, Island, Moldawien, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Türkei und Ukraine |
+| 9. Pflanzen von *Cydonia* Mill., *Malus* Mill., *Prunus* L., *Pyrus* L. und ihre Hybriden und*Fragaria* L., zum Anpflanzen bestimmt, <br>ausser Samen | ex 0602.1000 ex 0602.2000 ex 0602.9019 | Alle Drittländer ausser Andorra, Armenien, Australien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina, Kanada, Kanarische Inseln, Ägypten, Färöer-Inseln, Georgien, Island, Israel, Jordanien, Libanon, Libyen, Moldawien, Monaco, Montenegro, Marokko, Neuseeland, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Syrien, Tunesien, Türkei, Ukraine und die festländischen Bundesstaaten der Vereinigten Staaten von Amerika, ausser Hawaii |
+| 10. Pflanzen von *Vitis* L., <br>ausser Früchte | ex 0602.10 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0604.2029 ex 0604.2090 ex 1404.9000 | Alle Drittländer |
+| 11. Pflanzen von *Citrus*L., *Fortunella*Swingle, *Ponc**i**rus*Raf., und ihren Hybriden, ausser Samen <br>und Früchte | ex 0602.10 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0602.2029 ex 0604.2090 ex 1404.9000 | Alle Drittländer |
+| 12. Zum Anpflanzen bestimmte Pflanzen von *Photinia* Ldl., ausser Pflanzen in Vegetationsruhe, ohne Blätter, Blüten und Früchte | ex 0602.10 ex 0602.9091 ex 0602.9099 | Vereinigte Staaten von Amerika, China, Japan, Republik Korea und Demokratische Volksrepublik Korea |
+| 13. Pflanzen von *Phoenix*spp. ausser Samen und Früchte | ex 0602.9091 ex 0602.9099 ex 0604.2090 ex 1404.9000 | Algerien, Marokko |
+| 14. Zum Anpflanzen bestimmte Pflanzen der Familie Poaceae, ausser Pflanzen mehrjähriger Ziergräser der Unterfamilien Bambusoideae, Panicoideae und der Gattungen *Buchloe*, *Bouteloua* Lag., *Cal**a**magrostis*, *Cortaderia* Stapf., *Glyceria* R. Br., *Hakonechloa* Mak. ex Honda, *Hystrix*, *Mol**i**nia*, *Phalaris* L., *Shibataea*, *Spartina* Schreb., *Stipa* L. und *Uniola* L., ausser Samen | ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser Albanien, Algerien, Andorra, Armenien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina, Kanarische Inseln, Ägypten, Färöer-Inseln, Georgien, Island, Israel, Jordanien, Libanon, Libyen, Moldawien, Monaco, Montenegro, Marokko, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Syrien, Tunesien, Türkei und Ukraine |
+| 15. Knollen von *Solanum tuberosum* L., Pflanz-<br>kartoffeln | 0701.1000 | Alle Drittländer |
+| 16. Zum Anpflanzen bestimmte ausläufer- oder knollenbildenden Arten von *Solanum*L. oder ihren Hybriden, ausser den in Ziffer 15 genannten Knollen von *Sol**a**num* *tuberosum* L. | ex 0601.1090 ex 0601.2091 ex 0601.2099 ex 0602.9011 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer |
+| 17. Knollen von Arten <br>von *Solanum*L. und <br>ihren Hybriden, ausser <br>den in Ziffern 15 und 16 <br>genannten Knollen | ex 0601.1090 ex 0601.2091 ex 0601.2099 0701.9010 0701.9091 0701.9099 | Alle Drittländer ausser:a. Ägypten, Algerien, Israel, Libyen, Marokko, Syrien, Türkei und Tunesien;b. Albanien, Andorra, Armenien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina, Färöer, Georgien, Island, Kanarische Inseln, Moldawien, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien und Ukraine.Die Einfuhr aus den Ländern nach Bst. b ist nur dann nicht verboten, wenn das BLW:1. die Länder als frei von *Clavibacter sepedonicus*(Spieckermann and Kottho) Nouioui *et al*. anerkannt, oder2. die Rechtsvorschriften des Landes, aus dem die Ware eingeführt wird, zur Bekämpfung von *Clavibacter sepedonicus*(*Spieckermann* and Kottho) Nouioui *et al.* als gleichwertig anerkannt hat. |
+| 18. Zum Anpflanzen bestimmte Pflanzen von Solanaceae, ausser Samen und den unter Ziffern 15, 16 und 17 fallenden Pflanzen | ex 0602.9011 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser Albanien, Algerien, Andorra, Armenien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina, Kanarische Inseln, Ägypten, Färöer-Inseln, Georgien, Island, Israel, Jordanien, Libanon, Libyen, Moldawien, Monaco, Montenegro, Marokko, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Syrien, Tunesien, Türkei und Ukraine |
+| 19. Erde als solche, die teilweise aus festen organischen Stoffen besteht | ex 2530.9000 ex 3824.9993 | Alle Drittländer |
+| 20. Kultursubstrat als solches, ausser Erde, das ganz oder teilweise aus festen organischen Stoffen besteht, ausgenommen solches, das sich vollständig aus zuvor nicht zum Pflanzenanbau oder für landwirtschaftliche Zwecke verwendetem Torf oder verwendeten Fasern von *Cocos nucifera* L. zusammensetzt | ex 2530.1000 ex 2530.9000 ex 2703.0000 ex 3101.0000 ex 3824.9999 | Alle Drittländer |
+| 21. Pflanzen von *Cotoneaster*Ehrh. und *Photinia davidiana* (Dcne.) Cardot | ex 0602.9091 ex 0602.9099 | Alle Drittländer |
 
-121
-
-916.201
-
-Ware
-
-in Keimruhe ohne Blätter, Blüten und Früchte
-
-Landwirtschaftliche Produktion
-
-Drittländer, aus denen die Einfuhr verboten
-ist
-
-Kanarische Inseln, Färöer-Inseln,
-Georgien, Island, Moldawien,
-Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (Zentraler
-Föderalbezirk (Tsentralny federalny
-okrug), Nordwestlicher Föderalbezirk (Severo-Zapadny federalny
-okrug), Südlicher Föderalbezirk
-(Yuzhny federalny okrug), Nordkaukasischer Föderalbezirk (SeveroKavkazsky federalny okrug) und
-Wolga Föderalbezirk (Privolzhsky
-federalny okrug)), San Marino,
-Serbien, Türkei und Ukraine
-9. Pflanzen von Photinia Lindl., ausgenommen Photinia Vereinigte Staaten von Amerika,
-davidiana (Dcne.) Cardot, zum Anpflanzen beChina, Japan, Republik Korea und
-stimmt, ausser Pflanzen in Keimruhe, ohne Blätter, Demokratische Volksrepublik Korea
-Blüten und Früchte
-10. Pflanzen von Cotoneaster Ehrh. und Photinia davidi- Alle
-ana (Dcne.) Cardot
-11. Knollen von Solanum tuberosum L., PflanzAlle
-kartoffeln
-Alle
-12. Pflanzen von ausläufer- oder knollenbildenden
-Arten der Gattung Solanum L. oder ihren Hybriden,
-zum Anpflanzen bestimmt, ausser den in Ziffer 11
-genannten Knollen von Solanum tuberosum L.
-13. Knollen von Arten von Solanum L. und ihren Hybri- Alle ausser Albanien, Algerien,
-den, ausser den in Ziffern 11 und 12 genannten Knol- Andorra, Armenien, Aserbaidschan,
-len
-Weissrussland, Bosnien und Herzegowina, Kanarische Inseln, Ägypten,
-Färöer-Inseln, Georgien, Island,
-Israel, Jordanien, Libanon, Libyen,
-Moldawien, Monaco, Montenegro,
-Marokko, Nordmazedonien, Norwegen, Russland (Zentraler Föderalbezirk (Tsentralny federalny okrug),
-Nordwestlicher Föderalbezirk
-(Severo-Zapadny federalny okrug),
-Südlicher Föderalbezirk (Yuzhny
-federalny okrug), Nordkaukasischer
-Föderalbezirk (Severo-Kavkazsky
-federalny okrug) und Wolga Föderalbezirk (Privolzhsky federalny
-okrug)), San Marino, Serbien,
-Syrien, Tunesien, Türkei und Ukraine, die entweder vom BLW als frei
-von Clavibacter sepedonicus Li et al.
-anerkannt worden sind, oder in denen
-Bestimmungen zur Bekämpfung von
-Clavibacter sepedonicus Li et al.
-eingehalten worden sind, die vom
-BLW anerkannt sind.
-14. Pflanzen von Solanaceae, zum Anpflanzen beAlle ausser Albanien, Algerien,
-stimmt, ausser Samen und den unter Ziffern 11,
-Andorra, Armenien, Aserbaidschan,
-12 oder 13 fallenden Waren
-Weissrussland, Bosnien und Herze-
-
-122
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Ware
-
-916.201
-
-Drittländer, aus denen die Einfuhr verboten
-ist
-
-gowina, Kanarische Inseln, Ägypten,
-Färöer-Inseln, Georgien, Island,
-Israel, Jordanien, Libanon, Libyen,
-Moldawien, Monaco, Montenegro,
-Marokko, Nordmazedonien, Norwegen, Russland (Zentraler Föderalbezirk (Tsentralny federalny okrug),
-Nordwestlicher Föderalbezirk
-(Severo-Zapadny federalny okrug),
-Südlicher Föderalbezirk (Yuzhny
-federalny okrug), Nordkaukasischer
-Föderalbezirk (Severo-Kavkazsky
-federalny okrug) und Wolga Föderalbezirk (Privolzhsky federalny
-okrug)), San Marino, Serbien,
-Syrien, Tunesien, Türkei und Ukraine
-Alle
-
-15. Erde als solche, die teilweise aus festen organischen Stoffen besteht, und Kultursubstrat als solches,
-das ganz oder teilweise aus festen organischen Stoffen besteht, ausser solchem,
-das ausschliesslich besteht aus zuvor nicht für
-den Pflanzenanbau oder für landwirtschaftliche Zwecke verwendetem Torf oder verwendeten Fasern von
-Cocos nucifera L.
-16. Pflanzen von Vitis L., ausser Früchten
-Alle
-17. Pflanzen von Citrus L., Fortunella Swingle, Poncirus Alle
-Raf. und ihren Hybriden, ausser Samen und Früchte
-18. Pflanzen von Phoenix spp. ausser Samen und Früchte Algerien, Marokko
-19. Pflanzen von Cydonia Mill., Malus Mill., Prunus L., Alle ausser Andorra, Armenien,
-Pyrus L. und ihre Hybriden und Fragaria L., zum
-Australien, Aserbaidschan, WeissAnpflanzen bestimmt, ausser Samen
-russland, Bosnien und Herzegowina,
-Kanada, Kanarische Inseln, Ägypten,
-Färöer-Inseln, Georgien, Island,
-Israel, Jordanien, Libanon, Libyen,
-Moldawien, Monaco, Montenegro,
-Marokko, Neuseeland, Nordmazedonien, Norwegen, Russland (Zentraler
-Föderalbezirk (Tsentralny federalny
-okrug), Nordwestlicher Föderalbezirk (Severo-Zapadny federalny
-okrug), Südlicher Föderalbezirk
-(Yuzhny federalny okrug), Nordkaukasischer Föderalbezirk (SeveroKavkazsky federalny okrug) und
-Wolga Föderalbezirk (Privolzhsky
-federalny okrug)), San Marino,
-Serbien, Syrien, Tunesien, Türkei,
-Ukraine und die festländischen
-Bundesstaaten der Vereinigten
-Staaten von Amerika
-Alle ausser Albanien, Algerien,
-20. Pflanzen der Familie Poaceae, ausser Pflanzen
-Andorra, Armenien, Aserbaidschan,
-mehrjähriger Ziergräser der Unterfamilien Bambusoideae, Panicoideae und der Gattungen Buchloe, Weissrussland, Bosnien und HerzeBouteloua Lag., Calamagrostis, Cortaderia Stapf., gowina, Kanarische Inseln, Ägypten,
-
-123
-
-916.201
-
-Ware
-
-Landwirtschaftliche Produktion
-
-Drittländer, aus denen die Einfuhr verboten
-ist
-
-Glyceria R. Br., Hakonechloa Mak. ex Honda,
-Färöer-Inseln, Georgien, Island,
-Hystrix, Molinia, Phalaris L., Shibataea, Spartina
-Israel, Jordanien, Libanon, Libyen,
-Schreb., Stipa L. und Uniola L., zum Anpflanzen be- Moldawien, Monaco, Montenegro,
-stimmt, ausser Samen
-Marokko, Nordmazedonien, Norwegen, Russland (Zentraler Föderalbezirk (Tsentralny federalny okrug),
-Nordwestlicher Föderalbezirk
-(Severo-Zapadny federalny okrug),
-Südlicher Föderalbezirk (Yuzhny
-federalny okrug), Nordkaukasischer
-Föderalbezirk (Severo-Kavkazsky
-federalny okrug) und Wolga Föderalbezirk (Privolzhsky federalny
-okrug)), San Marino, Serbien,
-Syrien, Tunesien, Türkei und Ukraine
-
-124
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
 Anhang 6
+
 (Art. 7 Abs. 2)
 
-Waren, deren Einfuhr aus Drittländern unter der Voraussetzung
-erlaubt ist, dass ihnen ein Pflanzengesundheitszeugnis beiliegt
-1.
+# Waren, deren Einfuhr aus bestimmten Drittländern unter <br>der Voraussetzung erlaubt ist, dass ihnen ein Pflanzengesundheitszeugnis beiliegt
 
-Alle Pflanzen.
-Früchte folgender Arten dürfen ohne Pflanzengesundheitszeugnis eingeführt
-werden:
-– Ananas comosus (L.) Merrill (HS-Code ex 0804.30.00)
-– Cocos nucifera L. (HS-Codes ex 0801.12.00, ex 0801.19.00)
-– Durio zibethinus Murray (HS-Code ex 0810.60.00)
-– Musa L. (HS-Codes ex 0803 10 10, ex 0803.90.10)
-– Phoenix dactylifera L. (HS-Code ex 0804.10.00)
+| Ware | Zolltarifnummer[^24] mit Warenbezeichnung | Ursprungs- oder Versandland, <br>aus dem die Einfuhr nur mit <br>einem Pflanzengesundheitszeugnis erlaubt ist |
+|---|---|---|
+| 1. Alle PflanzenFrüchte folgender Arten dürfen ohne Pflanzengesundheitszeugnis eingeführt werden:– *Ananas comosus* (L.) Merrill (Zolltarifnr. <br>ex 0804.3000)– *Cocos nucifera* L. (Zolltarifnr. ex 0801.1200 und ex 0801.1900)– *Durio zibethinus* Murray (Zolltarifnr. ex 0810.6000)– *Musa* L. (Zolltarifnr. <br>ex 0803.1010 und <br>ex 0803.9010)– *Phoenix dactylifera* L. (Zolltarifnr. ex 0804.1000) | – | Alle Drittländer |
+| 2. Maschinen, Geräte und Fahrzeuge, die für land- <br>oder forstwirtschaftliche Zwecke genutzt wurden | Maschinen, Apparate und Geräte für die Land- und Forstwirtschaft oder den Gartenbau, zum Bearbeiten oder Bestellen des Bodens oder zur Pflege der Pflanzen, bereits genutzt; Walzen für Rasenflächen oder Sportplätze – bereits genutzt: Pflüge: ex 8432.1000 Sämaschinen, Pflanzmaschinen und Pikiermaschinen: | Alle Drittländer |
 
-2.
-
-Lose Rinde von:
-– Nadelbäumen (Pinales) mit Ursprung in aussereuropäischen Ländern
-(HS-Codes 4401.11.00, 4401.21.00, ex 4401.40.10, ex 4401.40.90, ex
-4403.11.00, 4403.21, 4403.22.00, 4403.23, 4403.24.00, 4403.25,
-4403.26.00, ex 4404.10.00, 4406.11.00, 4407.11, 4407.12, 4407.19,
-4408.10, 4409.10, ex 9406.10.00)
-– Acer saccharum Marsh, Populus L. und Quercus L., ausgenommen
-Quercus suber L. (HS-Codes 4407.93, 4401.22.00, 4403.91.00,
-4407.91, 4407.97, 4403.97.00, 4408.90, 4416.00.00, ex 9406.10.00,
-4409.29)
-– Fraxinus L., Juglans L., Ulmus davidiana Planch. und Pterocarya
-Kunth, mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der Republik Korea, Russland,
-Taiwan und den USA (HS-Codes 4407.95, 4406.12.00, 4401.12.00,
-4401.22.00, ex 4401.40, ex 4404.20.00, 4406.12.00, 4408.90, ex
-9406.10.00, 4416.00.00, ex 9406.10.00, 4409.29)
-– Betula L. mit Ursprung in Kanada und den USA (HS-Codes 4403.95,
-4403.96.00, 4407.96, ex 4401.40)
-– Acer macrophyllum Pursh, Aesculus californica (Spach) Nutt., Lithocarpus densiflorus (Hook. & Arn.) Rehd. und Taxus brevifolia Nutt. mit
-Ursprung in den USA (HS-Codes 4407.93, 4401.12.00, 4401.22.00, ex
-4401.40, ex 4404.20.00, 4406.12.00, 4408.90, ex 9406.10.00,
-4416.00.00, ex 9406.10.00, 4409.29)
-
-3.
-
-Holz, das die folgenden Voraussetzungen erfüllt:
-a. Es wurde ganz oder teilweise aus einer der folgenden Gattungen und
-Arten gewonnen, ausgenommen Verpackungsmaterial aus Holz gemäss
-der Begriffsbestimmung von Anhang 7 Ziffer 9:
-– Quercus L., auch Holz ohne seine natürliche Oberflächenrundung,
-mit Ursprung in den USA, ausgenommen Holz, das der unter
-125
-
-916.201
-
-b.
-
-Landwirtschaftliche Produktion
-
-Buchstabe b aufgeführten Warenbezeichnung im HS-Code
-4416.00 00 entspricht und wenn nachgewiesen werden kann, dass
-das Holz unter Anwendung einer Erhitzung auf eine Mindesttemperatur von 176 °C für 20 Minuten verarbeitet oder hergestellt
-worden ist,
-– Platanus L., auch Holz ohne seine natürliche Oberflächenrundung,
-mit Ursprung in Albanien, Armenien, der Türkei und den USA,
-– Populus L., auch Holz ohne seine natürliche Oberflächenrundung,
-mit Ursprung in Ländern des amerikanischen Kontinents,
-– Acer saccharum Marsh., auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in den USA und Kanada,
-– Nadelbäume (Pinales), auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in aussereuropäischen Ländern, Kasachstan, Russland und der Türkei,
-– Fraxinus L., Juglans L, Ulmus davidiana Planch. und Pterocarya
-Kunth, auch Holz ohne seine natürliche Oberflächenrundung, mit
-Ursprung in Kanada, China, der Demokratischen Volksrepublik
-Korea, Japan, der Mongolei, der Republik Korea, Russland, Taiwan und den USA,
-– Betula L., auch Holz ohne seine natürliche Oberflächenrundung
-mit Ursprung in Kanada und den USA,
-– Amelanchier Medik., Aronia Medik., Cotoneaster Medik., Crataegus L., Cydonia Mill., Malus Mill., Pyracantha M. Roem., Pyrus
-L. und Sorbus L., auch Holz ohne seine natürliche Oberflächenrundung, ausgenommen Sägespäne, mit Ursprung in Kanada und
-den USA,
-– Prunus L., auch Holz ohne seine natürliche Oberflächenrundung,
-mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea, der Mongolei, Japan, der Republik Korea, den USA,
-Vietnam und andere Drittländer, in denen Aromia bungii bekanntlich auftritt,
-– Acer L., Aesculus L., Alnus L., Betula L., Carpinus L., Cercidiphyllum Siebold & Zucc., Corylus L., Fagus L., Fraxinus L.,
-Koelreuteria Medikus, Platanus L., Populus L., Salix L., Tilia L.
-und Ulmus L., auch Holz ohne seine natürliche Oberflächenrundung mit Ursprung in Drittländern, wo Anaplophora glabripennis
-bekanntlich auftritt,
-– Acer macrophyllum Pursh, Aesculus californica (Spach) Nutt., Lithocarpus densiflorus (Hook. & Arn.) Rehd. und Taxus brevifolia
-Nutt. mit Ursprung in den USA;
-es entspricht einer der folgenden Warenbezeichnungen:
-HS-Code / Zolltarifnummer
-
-4401.11
-4401.12
-4401.21
-
-126
-
-Warenbezeichnung
-
-Brennholz in Form von Rundlingen, Scheiten, Zweigen,
-Reisigbündeln oder ähnlichen Formen
-Nadelholz in Form von Plättchen oder Schnitzeln
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-HS-Code / Zolltarifnummer
-
-Warenbezeichnung
-
-4401.22
-ex 4401.40
-
-Anderes Holz in Form von Plättchen oder Schnitzeln
-Sägespäne, Holzabfälle und anderer Holzausschuss, nicht zu
-Briketts, Pellets, Scheiten oder ähnlichen Formen zusammengepresst
-Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder
-vierseitig grob zugerichtet, mit Farbe, Beize, Kreosot oder
-anderen Konservierungsmitteln behandelt
-Nadelholz, roh, nicht entrindet, vom Splint befreit oder zweioder vierseitig grob zugerichtet, nicht mit Farbe, Beize,
-Kreosot oder anderen Konservierungsmitteln behandelt
-
-ex 4403.11
-4403.1290
-ex 4403.21
-ex 4403.22
-ex 4403.23
-ex 4403.24
-ex 4403.25
-ex 4403.26
-4403.91
-
-4403.95
-4403.96
-4403.97
-ex 4403.99
-ex 4404
-4406
-4407.11
-4407.12
-4407.19
-4407.91
-
-ex 4407.93
-
-4407.94
-
-4407.95
-
-Eichenholz (Quercus spp.), roh, auch entrindet, vom Splint
-befreit oder zwei- oder vierseitig grob zugerichtet, nicht mit
-Farbe, Beize, Kreosot oder anderen Konservierungsmitteln
-behandelt
-Birkenrohholz (Betula spp.), auch entrindet, vom Splint
-befreit oder zwei- oder vierseitig zugerichtet, nicht mit Farbe,
-Beize, Kreosot oder anderen Konservierungsmitteln behandelt
-mit einem Durchmesser von 15 cm oder mehr
-Pappelrohholz (Populus spp.), auch entrindet, vom Splint
-befreit oder zwei- oder vierseitig zugerichtet, nicht mit Farbe,
-Beize, Kreosot oder anderen Konservierungsmitteln behandelt
-Rohholz, auch entrindet, vom Splint befreit oder zwei- oder
-vierseitig grob zugerichtet, nicht mit Farbe, Beize, Kreosot
-oder anderen Konservierungsmitteln behandelt
-Holzpfähle, gespalten; Pfähle, Pflöcke und Pfosten aus Holz,
-gespitzt, nicht in der Längsrichtung gesägt
-Bahnschwellen aus Holz
-Nadelholz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den
-Enden verbunden, mit einer Dicke von mehr als 6 mm
-Eichenholz (Quercus spp.), in der Längsrichtung gesägt oder
-gesäumt, gemessert oder geschält, auch gehobelt, geschliffen
-oder an den Enden verbunden, mit einer Dicke von mehr als
-6 mm
-Holz von Acer saccharum Marsh, in der Längsrichtung gesägt
-oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von
-mehr als 6 mm
-Kirschbaumholz (Prunus spp.), in der Längsrichtung gesägt
-oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von
-mehr als 6 mm
-Eschenholz (Fraxinus spp.), in der Längsrichtung gesägt oder
-gesäumt, gemessert oder geschält, auch gehobelt, geschliffen
-oder an den Enden verbunden, mit einer Dicke von mehr als
-6 mm
-
-127
-
-916.201
-
-Landwirtschaftliche Produktion
-
-HS-Code / Zolltarifnummer
-
-4407.96
-
-4407.97
-
-ex 4407.99
-
-4408.10
-
-4416.00
-9406.10
-
-Warenbezeichnung
-
-Birkenrohholz (Betula spp.), in der Längsrichtung gesägt oder
-gesäumt, gemessert oder geschält, auch gehobelt, geschliffen
-oder an den Enden verbunden, mit einer Dicke von mehr als
-6 mm
-Pappelrohholz (Populus spp.), in der Längsrichtung gesägt
-oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von
-mehr als 6 mm
-Platanenholz (Platanus spp.), sowie Hölzer von Juglans
-ailantifolia Carr., Juglans mandshurica Maxim., Ulmus
-davidiana Planch. und Pterocarya rhoifolia Siebold & Zucc.,
-in der Längsrichtung gesägt oder gesäumt, gemessert oder
-geschält, auch gehobelt, geschliffen oder an den Enden
-verbunden, mit einer Dicke von mehr als 6 mm
-Furnierblätter aus Nadelholz (einschliesslich der durch
-Messern von Lagenholz gewonnenen Blätter), Blätter für
-Sperrholz oder ähnliches Lagenholz und anderes Holz, in der
-Längsrichtung gesägt, gemessert oder geschält, auch gehobelt,
-geschliffen, an den Kanten oder an den Enden verbunden, mit
-einer Dicke von 6 mm oder weniger
-Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und
-Teile davon, aus Holz, einschliesslich Fassstäbe
-Vorgefertigte Gebäude aus Holz
-
-4.
-
-Kultursubstrat, das Pflanzen anhaftet oder beigefügt ist und der Erhaltung
-der Lebensfähigkeit der Pflanzen dient, mit Ursprung in Drittländern.
-
-5.
-
-Gebrauchte Maschinen und Fahrzeuge, die für land- oder forstwirtschaftliche Zwecke genutzt wurden und einer der folgenden Warenbezeichnungen
-entsprechen:
-HS-Code / Zolltarifnummer
-
-Warenbezeichnung
-
-ex 8432
-
-Maschinen, Apparate und Geräte für die Land- und Forstwirtschaft
-oder den Gartenbau, zum Bearbeiten oder Bestellen des Bodens
-oder zur Pflege der Pflanzen; Walzen für Rasenflächen oder Sportplätze, gebraucht
-Maschinen zum Ernten von Wurzeln oder Knollenfrüchten, gebraucht
-Maschinen, Apparate und Geräte für die Forstwirtschaft, gebraucht
-Sattelschlepper für den Strassenverkehr, die für land- oder forstwirtschaftliche Zwecke genutzt werden, gebraucht
-Ackerschlepper und Forstschlepper, auf Rädern, mit einer Motorleistung von 18 kW oder weniger, gebraucht
-
-ex 8433.53
-ex 8436.80
-ex 8701.20
-ex 8701.9110
-ex 8701.9190
-
-128
-
-916.201
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
+| Ware | Zolltarifnummer mit Warenbezeichnung | Ursprungs- oder Versandland, <br>aus dem die Einfuhr nur mit <br>einem Pflanzengesundheitszeugnis erlaubt ist |
+|---|---|---|
+| [tab] | Eggen, Vertikutierer, Grubber (Kultivatoren), Jätmaschinen und Hackmaschinen: ex 8432.2100 ex 8432.2900 ex 8432.3100 ex 8432.3900 Miststreuer und Düngerverteiler: ex 8432.4100 ex 8432.4200 Andere Maschinen, Apparate und Geräte: ex 8432.8000 Teile: ex 8432.9000 Maschinen, Apparate und Geräte zum Ernten oder Dreschen von landwirtschaftlichen Erzeugnissen, einschliesslich Stroh- oder Futterpressen; Rasenmäher und andere Mähmaschinen; Maschinen zum Reinigen oder Sortieren von Eiern, Obst oder anderen landwirtschaftlichen Erzeugnissen, ausgenommen Maschinen, Apparate und Geräte der Position 8437 – bereits genutzt: Stroh- und Futtermittelpressen, einschliesslich Aufnahmepressen: ex 8433.4000 – Mähdrescher: ex 8433.5100 – Maschinen zum Ernten von Wurzeln oder Knollen: ex 8433.5300 Andere Maschinen, Apparate und Geräte für die Land- und Forstwirtschaft, den Gartenbau, die Geflügel- oder Bienenhaltung, einschliesslich Keimapparate mit mechanischen oder wärmetechnischen Vorrichtungen und Brut- und Aufzuchtapparate für die Geflügelzucht – bereits genutzt: – Maschinen, Apparate und Geräte für die Forstwirtschaft: ex 8436.8000 Traktoren (ausgenommen Zugkarren der Position 8709) – bereits genutzt: Sattelschlepper für den Strassenverkehr: ex 8701.2000 Andere als Einachstraktoren, Sattelschlepper für den Strasseverkehr oder Raupentraktoren: – Traktoren für die Landwirtschaft und Forsttraktoren, auf Rädern: ex 8701.9110 ex 8701.9190 ex 8701.9210 ex 8701.9290 ex 8701.9310 ex 8701.9390 ex 8701.9410 ex 8701.9490 ex 8701.9510 ex 8701.9590 |  |
+| 3. Kultursubstrat, das Pflanzen anhaftet oder beigefügt ist und der Erhaltung der Lebensfähigkeit der Pflanzen dient | – | Alle Drittländer |
+| 4. Körner der Gattungen *Triticum*L., *Secale*L. <br>und x*Triticosecale*Wittm. ex A. Camus | Weizen und Mengkorn, ausser zur Aussaat: 1001.1900 1001.9900 Roggen, ausser zur Aussaat: 1002.9000 Triticale, ausser zur Aussaat: 1008.6020 1008.6031 1008.6039 1008.6041 1008.6049 1008.6050 1008.6090 | Afghanistan, Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und Vereinigte Staaten von Amerika |
+| 5. Lose Rinde von Nadelbäumen (Pinales) | Pflanzliche Erzeugnisse von Rinde, anderweit weder genannt noch inbegriffen: ex 1404.9000 Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Holzabfälle und Holzausschuss, nicht zusammengepresst: ex 4401.4000 | Alle Drittländer ausser Albanien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Kanarische Inseln, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo- Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Türkei und Ukraine |
+| 6. Lose Rinde von *Acer saccharum*Marsh, *Populus* L. und *Quercus* L., ausser *Quercus suber* L. | Pflanzliche Erzeugnisse von Rinde, anderweit weder genannt noch inbegriffen: ex 1404.9000 Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Holzabfälle und Holzausschuss, nicht zusammengepresst: ex 4401.4000 | Alle Drittländer |
+| 7. Lose Rinde von *Fraxinus*L., *Juglans*L., *Pterocarya*Kunth und *Ulmus davidiana*Planch. | Pflanzliche Erzeugnisse von Rinde, anderweit weder genannt noch inbegriffen: ex 1404.9000 Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Holzabfälle und Holzausschuss, nicht zusammengepresst: ex 4401.4000 | China, Demokratische Volksrepublik Korea, Japan, Kanada, Mongolei, Republik Korea, Russland, Taiwan und Vereinigte Staaten von Amerika |
+| 8. Lose Rinde von *Betula* L. | Pflanzliche Erzeugnisse von Birkenrinde (*Betula* spp.), anderweit weder genannt noch inbegriffen: ex 1404.9000 Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Holzabfälle und Holzausschuss, nicht zusammengepresst: ex 4401.4000 | Kanada und Vereinigte Staaten von Amerika |
+| 9. Lose Rinde von *Acer macrophyllum*Pursh, *Aesculus californica*(Spach) Nutt., *Lithocarpus densiflorus*(Hook. & Arn.) Rehd. und *Taxus brevifolia*Nutt. | Pflanzliche Erzeugnisse von Rinde, anderweit weder genannt noch inbegriffen: ex 1404.9000 Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Holzabfälle und Holzausschuss, nicht zusammengepresst: ex 4401.4000 | Vereinigte Staaten von Amerika |
+| 10. Holz, soweit es:a. als Pflanzenerzeugnis <br>im Sinne von Artikel 2 Buchstabe e PGesV betrachtet wird;b. ganz oder teilweise von einer der nachfolgenden Ordnungen, Gattungen oder Arten gewonnen wurde, ausgenommen Verpackungsmaterial aus Holz; undc. unter die betreffende Zolltarifnummer fällt und einer der Warenbezeichnungen in der mittleren Spalte entspricht: |  |  |
+| – *Quercus*L., auch Holz ohne seine natürliche Oberflächenrundung, ausgenommen Holz, das der Warenbezeichnung unter der Zolltarifnummer 4416.0000 entspricht und das nachweislich wärmebehandelt wurde bis zu einer Mindesttemperatur von 176 °C über 20 Minuten | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Kein Nadelholz: ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriert: ex 4401.4000 Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1290 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Eichenholz (*Quercus* spp.): 4403.9100 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert ex 4406.1200 Anderes ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: – Eichenholz (*Quercus* spp.): 4407.9110 4407.9190 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von nicht mehr als 6 mm: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Vereinigte Staaten von Amerika |
+| – *Platanus* L., auch Holz <br>ohne seine natürliche Oberflächenrundung | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Anderes als Nadelholz: ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriert: ex 4401.4000 Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1290 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: ex 4403.9900 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung ge­ sägt: Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert: ex 4406.1200 Anderes: ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: ex 4407.9910 ex 4407.9980 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von nicht mehr als 6 mm: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Albanien, Armenien, Türkei und Vereinigte Staaten von Amerika |
+| – *Populus* L., auch Holz <br>ohne seine natürliche Oberflächenrundung | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Anderes als Nadelholz: ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriert: ex 4401.4000 Rohholz, nicht entrindet, vom Split befreit oder zwei- oder vierseitig grob zugerichtet Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1290 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Pappelholz (*Populus* spp.): 4403.9700 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert: ex 4406.1200 Anderes: ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: – Pappelholz (*Populus* spp.): 4407.9710 4407.9790 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von nicht mehr als 6 mm: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Alle Länder des amerikanischen Kontinents |
+| – *Acer saccharum*Marsh., auch Holz ohne seine natürliche Oberflächenrundung | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Anderes als Nadelholz: ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriert: ex 4401.4000 Rohholz, nicht entrindet, vom Split befreit oder zwei- oder vierseitig grob zugerichtet: Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1290 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: ex 4403.9900 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert: ex 4406.1200 Anderes: ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: – Ahornholz (*Acer* spp.): 4407.9310 4407.9390 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von 6 mm oder weniger: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Kanada und Vereinigte Staaten von Amerika |
+| – Nadelbäume (Pinales), auch Holz ohne seine natürliche Oberflächenrundung | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Nadelholz 4401.1100 Holz in Form von Plättchen oder Schnitzeln: – Nadelholz 4401.2100 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriert: ex 4401.4000 Rohholz, nicht entrindet, vom Split befreit oder zwei- oder vierseitig grob zugerichtet: Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Nadelholz: 4403.1100 Rohholz, nicht entrindet, vom Split befreit oder zwei- oder vierseitig grob zugerichtet: Nadelholz, nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Kiefernholz (*Pinus* spp.): ex 4403.2100 ex 4403.2200 – Tannenholz der Art (*Abies* spp.) und Fichtenholz der Art (*Picea* spp.): ex 4403.2300 ex 4403.2400 – Anderes, Nadelholz: ex 4403.2500 ex 4403.2600 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: Nadelholz: ex 4404.1000 Bahnschwellen aus Nadelholz und dergleichen: Nicht imprägniert: 4406.1100 Anderes: 4406.9100 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: Nadelholz: – Kiefernholz (*Pinus* spp.): 4407.1110 4407.1190 – Tannenholz der Art (*Abies* spp.) und Fichtenholz der Art (*Picea* spp.): 4407.1210 4407.1290 – Anderes, Nadelholz: 4407.1910 4407.1990 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit <br><br>einer Dicke von 6 mm oder weniger: Nadelholz: 4408.1000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassstäbe: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Kasachstan, Russland und Türkei und alle anderen Drittländer ausser Albanien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Kanarische Inseln, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, San Marino, Serbien und Ukraine |
+| – *Fraxinus* L., *Juglans* L., *Pterocarya* Kunth und *Ulmus davidiana* Planch., auch Holz <br>ohne seine natürliche Oberflächenrundung | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Anderes als Nadelholz: ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriert: ex 4401.4000 Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1290 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: ex 4403.9900 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert: ex 4406.1200 Anderes: ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: – Eschenholz (*Fraxinus* spp.): 4407.9510 4407.9590 – Anderes: ex 4407.9910 ex 4407.9980 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von 6 mm oder weniger: ex 4408.9000 Fässer, Tröge, Bottiche, <br>Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | China, Demokratische Volksrepublik Korea, Japan, Kanada, Mongolei, Republik Korea, Russland, Taiwan und Vereinigte Staaten von Amerika |
+| – *Betula* L., auch Holz ohne seine natürliche Oberflächenrundung | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Anderes als Nadelholz: ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriert: ex 4401.4000 Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1200 Rohholz, auch entrindet, <br>vom Splint befreit oder <br>zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Birkenholz (*Betula* spp.): 4403.9500 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert: ex 4406.1200 Anderes: ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: – Birkenholz (*Betula* spp.): 4407.9610 4407.9690 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von 6 mm oder weniger: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Kanada und Vereinigte Staaten von Amerika |
+| – *Amelanchier* Medik., *Aronia* Medik., *Cotoneaster* Medik., *Crataegus* L., *Cydonia* Mill., *Malus* Mill., *Pyracantha* M. Roem., *Pyrus* L. und *Sorbus* L., auch Holz ohne seine natürliche Oberflächenrundung ausser Sägespäne | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen agglomeriert: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Anderes als Nadelholz: ex 4401.2200 – Holzabfälle und Holzausschuss (ausser Sägespäne): ex 4401.4000 Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1200 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: ex 4403.9900 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert: ex 4406.1200 Anderes: ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: ex 4407.9910 ex 4407.9980 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von 6 mm oder weniger: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Kanada und Vereinigte Staaten von Amerika |
+| – *Prunus* L., auch Holz <br>ohne seine natürliche <br>Oberflächenrundung | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen agglomeriert: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Anderes als Nadelholz: ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriert: ex 4401.4000 Rohholz, nicht entrindet, vom Split befreit oder zwei- oder vierseitig grob zugerichtet: Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1200 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: ex 4403.9900 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: – Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert: ex 4406.1290 Anderes: ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: – Kirschbaumholz (*Prunus* spp.): 4407.9410 4407.9490 – Anderes: ex 4407.9910 ex 4407.9980 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von 6 mm oder weniger: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | China, Demokratische Volksrepublik Korea, Japan, Kanada, Mongolei, Republik Korea, Vereinigte Staaten von Amerika, Vietnam und jedes andere Drittland, in dem *Aromia bungii* bekanntermassen auftritt |
+| – *Acer* L., *Aesculus* L., *Alnus* L., *Betula* L., *Carpinus* L., *Cercidiphyllum* Siebold & Zucc., *Corylus* L., *Fagus* L., *Fraxinus* L., *Koelreuteria* Laxm., *Platanus* L., *Populus* L., *Salix* L., *Tilia* L. und *Ulmus* L., auch Holz ohne seine natürliche Oberflächenrundung | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen agglomeriert: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Anderes als Nadelholz: ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Anderes als Nadelholz: ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht zusammengepresst: ex 4401.4000 Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.1200 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Buchenholz (*Fagus* spp.): 4403.9300 4403.9400 – Birkenholz (*Betula* spp.): 4403.9500 4403.9600 – Pappelholz (*Populus* spp.): 4403.9700 – Anderes: ex 4403.9900 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: – Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz, anderes als Nadelholz, und dergleichen: Nicht imprägniert: ex 4406.1200 Anderes: ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: – Buchenholz (*Fagus* spp.): 4407.9210 4407.9290 – Ahornholz (*Acer* spp.): 4407.9310 4407.9390 – Eschenholz (*Fraxinus* spp.): 4407.9510 4407.9590 – Birkenholz (*Betula* spp.): 4407.9610 4407.9690 – Pappelholz (*Populus* spp.): 4407.9710 4407.9790 – Anderes: 4407.9910 4407.9980 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von 6 mm oder weniger: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Alle Drittländer, in denen *Anoplophora glabripennis* bekanntermassen auftritt |
+| – *Acer macrophyllum*Pursh, *Aesculus californica* <br>(Spach) Nutt., *Lithocarpus densiflorus* (Hook. & Arn.) Rehd. und *Taxus brevifolia* Nutt. | Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen; Holz in Form von Plättchen oder Schnitzeln; Sägespäne, Holzabfälle und Holzausschuss, auch zu Pellets, Briketts, Scheiten oder ähnlichen Formen agglomeriert: Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen: – Nadelholz ex 4401.1100 – Anderes als Nadelholz ex 4401.1200 Holz in Form von Plättchen oder Schnitzeln: – Nadelholz ex 4401.2100 – Anderes als Nadelholz ex 4401.2200 Sägespäne, Holzabfälle und Holzausschuss, nicht agglomeriertz: ex 4401.4000 Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet Mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Nadelholz ex 4403.1100 – Anderes als Nadelholz ex 4403.1290 Rohholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: –Anderes, Nadelholz ex 4403.2500 ex 4403.2600 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet: Nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt: – Anderes als Nadelholz: ex 4403.9900 Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt: Nadelholz: ex 4404.1000 Anderes als Nadelholz: ex 4404.2000 Bahnschwellen aus Holz und dergleichen: Nicht imprägniert: – Nadelholz ex 4406.1100 – Anderes als Nadelholz ex 4406.1200 Anderes:– Nadelholz ex 4406.9100 – Anderes als Nadelholz:[tab]ex 4406.9200 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm: Nadelholz: ex 4407.1910 ex 4407.1990 – Ahornholz (*Acer* spp.):[tab]4407.9310 4407.9390 – Anderes: ex 4407.9910 ex 4407.9980 Furnierblätter (einschliesslich der durch Messern von Lagenholz gewonnenen Blätter), Blätter für Sperrholz oder ähnliches Lagenholz und anderes Holz, in der Längsrichtung gesägt, gemessert oder geschält, auch gehobelt, geschliffen, an den Kanten oder an den Enden verbunden, mit einer Dicke von nicht mehr als 6 mm: Nadelholz: ex 4408.1000 Anderes: ex 4408.9000 Fässer, Tröge, Bottiche, Kübel und andere Böttcherwaren und Teile davon, aus Holz, einschliesslich Fassholz: ex 4416.0000 Vorgefertigte Gebäude aus Holz: ex 9406.1000 | Vereinigte Staaten von Amerika |
 
 Anhang 7
+
 (Art. 7 Abs. 3)
 
-Spezifische Voraussetzungen, die bestimmte Waren für die
-Einfuhr aus Drittländern erfüllen müssen
-Begriffe
-In diesem Anhang bedeuten:
-a.
-
-europäische Länder: Albanien, Andorra, Armenien, Aserbaidschan, Weissrussland, Bosnien und Herzegowina, Kanarische Inseln, Färöer-Inseln, Georgien, Island, Moldawien, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Zentraler Föderalbezirk [Tsentralny
-federalny okrug], Nordwestlicher Föderalbezirk [Severo-Zapadny federalny
-okrug], Südlicher Föderalbezirk [Yuzhny federalny okrug], Nordkaukasischer Föderalbezirk [Severo-Kavkazsky federalny okrug] und WolgaFöderalbezirk [Privolzhsky federalny okrug]), San Marino, Serbien, Türkei
-und Ukraine.
-
-b.
-
-Länder des Mittelmeerraums: Algerien, Ägypten, Israel, Jordanien, Libanon,
-Libyen, Marokko, Syrien, Tunesien und Türkei.
-
-Waren und spezifische Voraussetzungen
-Waren
-
-Spezifische Voraussetzungen
-
-1. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Nadelbäumen (Pinales), ausser Thuja L. und
-Taxus L., ausser Holz in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen Nadelbäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
-– Holz von Libocedrus decurrens
-Torr., wenn nachgewiesen werden
-kann, dass das Holz unter Anwendung einer Erhitzung auf eine Min-
-
-Amtliche Feststellung, dass das Holz folgenden
-sachgerechten Verfahren unterzogen wurde:
-a. Erhitzung auf eine Mindesttemperatur von
-56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt
-(einschliesslich des Holzkerns); dies muss
-dadurch nachgewiesen werden, dass die
-Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und in dem Pflanzengesundheitszeugniszeugnis angegeben wird,
-oder
-b. Begasung gemäss einer vom BAFU zugelassenen Spezifikation; dies muss dadurch
-nachgewiesen werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, die
-Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h)
-angegeben werden,
-oder
-c. Kesseldruckimprägnierung mit einem vom
-BAFU zugelassenen Produkt; dies muss
-dadurch nachgewiesen werden, dass in dem
-Pflanzengesundheitszeugnis der Wirkstoff,
-der Druck (psi oder kPa) und die Konzentration (%) angegeben werden,
-und
-
-129
-
-916.201
-
-Waren
-
-desttemperatur von 82 °C für einen
-Zeitraum von 7 bis 8 Tagen bearbeitet oder zu Bleistiften verarbeitet
-worden ist,
-auch Holz ohne seine natürliche Oberflächenrundung mit Ursprung in Kanada, China, Japan, der Republik Korea,
-Mexiko, Taiwan und den USA, wo das
-Auftreten von Bursaphelenchus xylophilus (Steiner & Bührer) Nickle et al. bekannt ist
-2. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Nadelbäumen (Pinales), in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss (ganz oder
-teilweise von diesen Nadelbäumen gewonnen), mit Ursprung in Kanada, China, Japan, der Republik Korea, Mexiko,
-Taiwan und den USA, wo das Auftreten
-von Bursaphelenchus xylophilus (Steiner & Bührer) Nickle et al. bekannt ist
-
-3. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Thuja
-L. und Taxus L., ausser Holz in Form
-von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen Nadelbäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden so-
-
-130
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-amtliche Feststellung, dass das Holz nach seiner Behandlung bis zum Verlassen des Landes,
-das diese Feststellung vornimmt, ausserhalb
-der Flugzeit des Vektors Monochamus befördert wurde, unter Berücksichtigung einer Sicherheitsspanne von weiteren vier Wochen zu
-Beginn und am Ende der voraussichtlichen
-Flugzeit, oder aber mit einer Schutzabdeckung
-(ausser im Fall von rindenfreiem Holz), die gewährleistet, dass ein Befall mit Bursaphelenchus xylophilus (Steiner et Bührer) Nickle et al.
-oder seinem Vektor ausgeschlossen ist.
-Amtliche Feststellung, dass das Holz folgenden
-sachgerechten Verfahren unterzogen wurde:
-a. Erhitzung auf eine Mindesttemperatur von
-56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt
-(einschliesslich des Holzkerns); Letzteres
-ist in dem Pflanzengesundheitszeugnis anzugeben,
-oder
-b. Begasung gemäss einer vom BAFU zugelassenen Spezifikation; dies muss dadurch
-nachgewiesen werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, die
-Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h)
-angegeben werden,
-und
-amtliche Feststellung, dass das Holz nach
-seiner Behandlung bis zum Verlassen des
-Landes, das diese Feststellung vornimmt,
-ausserhalb der Flugzeit des Vektors Monochamus befördert wurde, unter Berücksichtigung einer Sicherheitsspanne von weiteren vier
-Wochen zu Beginn und am Ende der voraussichtlichen Flugzeit, oder aber mit einer
-Schutzabdeckung (ausser im Fall von rindenfreiem Holz), die gewährleistet, dass ein Befall
-mit Bursaphelenchus xylophilus (Steiner et
-Bührer) Nickle et al. oder seinem Vektor
-ausgeschlossen ist.
-Amtliche Feststellung, dass das Holz
-a. frei von Rinde ist,
-oder
-b. bei geeigneter Temperatur/Zeit-Relation bis
-auf einen Feuchtigkeitsgehalt von weniger
-als 20 % TS kammergetrocknet worden ist
-(Kiln-drying); dies muss dadurch nachgewiesen werden, dass die Markierung «Kilndried», «KD» oder eine andere international
-anerkannte Markierung nach üblichem
-Handelsbrauch auf dem Holz oder jeglicher
-Umhüllung angebracht wird,
-oder
-c. sachgerecht auf eine Mindesttemperatur
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-wie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in Kanada, China, Japan, der Republik Korea,
-Mexiko, Taiwan und den USA, wo das
-Auftreten von Bursaphelenchus xylophilus (Steiner & Bührer) Nickle et al. bekannt ist
-
-4. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Nadelbäumen (Pinales), ausser Holz in Form
-von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen Nadelbäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden
-so_wie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-so_wie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung mit Ursprung in Russland, Kasachstan und der Türkei
-
-916.201
-
-Spezifische Voraussetzungen
-
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns)
-erhitzt worden ist; dies muss dadurch nachgewiesen werden, dass die Markierung
-«HT» nach üblichem Handelsbrauch auf
-dem Holz oder jeglicher Umhüllung und in
-dem Pflanzengesundheitszeugnis angegeben wird,
-oder
-d. sachgerecht gemäss einer vom BAFU
-zugelassenen Spezifikation begast worden
-ist; dies muss dadurch nachgewiesen werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, die Mindesttemperatur
-des Holzes, die Dosierung (g/m3) und die
-Expositionsdauer (h) angegeben werden,
-oder
-e. sachgerecht mit einem vom BAFU zugelassenen Produkt kesseldruckimprägniert worden ist; dies muss dadurch nachgewiesen
-werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, der Druck (psi oder
-kPa) und die Konzentration (%) angegeben
-werden.
-Amtliche Erklärung, dass das Holz
-a. aus Gebieten stammt, die bekanntermassen
-frei sind von
-– Monochamus spp. (aussereuropäische
-Populationen),
-– Pissodes nemorensis Germar,
-– Pissodes nitidus Roelofs,
-– Pissodes strobi (Peck),
-– Pissodes terminalis Hopping,
-– Pissodes yunnanensis Langor & Zhang,
-– Scolytidae (aussereuropäische Populationen);
-der Name des Gebiets wird unter der
-Rubrik «Ursprungsort» in dem Pflanzengesundheitszeugnis vermerkt,
-oder
-b. rindenfrei und frei von Wurmlöchern ist,
-die von der Gattung Monochamus spp.
-(aussereuropäische Populationen) verursacht werden und zu diesem Zweck als
-Wurmlöcher mit einem Durchmesser von
-mehr als 3 mm definiert werden,
-oder
-c. bei geeigneter Temperatur/Zeit-Relation bis
-auf einen Feuchtigkeitsgehalt von weniger
-als 20 % TS kammergetrocknet worden ist
-(Kiln-drying); dies muss dadurch nachgewiesen werden, dass die Markierung «Kilndried», «K.D.» oder eine andere international anerkannte Markierung nach üblichem
-Handelsbrauch auf dem Holz oder jeglicher
-Umhüllung angebracht wird,
-
-131
-
-916.201
-
-Waren
-
-5. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Nadelbäumen (Pinales), ausser Holz in Form
-von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen Nadelbäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche
-Oberflächenrundung, mit Ursprung
-in anderen Drittländern als
-– Russland, Kasachstan und der Türkei,
-– europäischen Drittländern,
-
-132
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-oder
-d. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; dies muss dadurch nachgewiesen werden, dass die Markierung
-«HT» nach üblichem Handelsbrauch auf
-dem Holz oder jeglicher Umhüllung und in
-dem Pflanzengesundheitszeugnis angegeben wird,
-oder
-e. sachgerecht gemäss einer vom BAFU
-zugelassenen Spezifikation begast worden
-ist; dies muss dadurch nachgewiesen werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, die Mindesttemperatur
-des Holzes, die Dosierung (g/m3) und die
-Expositionsdauer (h) angegeben werden,
-oder
-f. sachgerecht mit einem vom BAFU zugelassenen Produkt kesseldruckimprägniert worden ist; dies muss dadurch nachgewiesen
-werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, der Druck (psi oder
-kPa) und die Konzentration (%) angegeben
-werden.
-Amtliche Erklärung, dass das Holz
-a. rindenfrei und frei von Wurmlöchern ist,
-die von der Gattung Monochamus spp.
-(aussereuropäische Populationen) verursacht werden und zu diesem Zweck als
-Wurmlöcher mit einem Durchmesser von
-mehr als 3 mm definiert werden,
-oder
-b. bei geeigneter Temperatur/Zeit-Relation bis
-auf einen Feuchtigkeitsgehalt von weniger
-als 20 % TS kammergetrocknet worden ist
-(Kiln-drying); dies muss dadurch nachgewiesen werden, dass die Markierung «Kilndried», «K.D.» oder eine andere international anerkannte Markierung nach üblichem
-Handelsbrauch auf dem Holz oder jeglicher
-Umhüllung angebracht wird,
-oder
-c. sachgerecht gemäss einer vom BAFU
-zugelassenen Spezifikation begast worden
-ist; dies muss dadurch nachgewiesen werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, die Mindesttemperatur
-des Holzes, die Dosierung (g/m3) und die
-Expositionsdauer (h) angegeben werden,
-oder
-d. sachgerecht mit einem vom BAFU zugelassenen Produkt kesseldruckimprägniert worden ist; dies muss dadurch nachgewiesen
-werden, dass in dem Pflanzengesundheits-
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-– Kanada, China, Japan, der Republik
-Korea, Mexiko, Taiwan und den
-USA, wo das Auftreten von Bursaphelenchus xylophilus (Steiner &
-Bührer) Nickle et al. bekannt ist
-
-6. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz in Form
-von Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss, das
-ganz oder teilweise von Nadelbäumen
-(Pinales) gewonnen wurde, mit Ursprung in:
-– Russland, Kasachstan und der Türkei,
-– anderen aussereuropäischen Ländern
-als Kanada, China, Japan, der Republik Korea, Mexiko, Taiwan und
-den USA, Ländern, in denen das
-Auftreten von Bursaphelenchus xylophilus (Steiner & Bührer) Nickle et
-al. bekannt ist
-
-7. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz
-von Juglans L. und Pterocarya Kunth,
-ausser Holz in Form von:
-
-916.201
-
-Spezifische Voraussetzungen
-
-zeugnis der Wirkstoff, der Druck (psi oder
-kPa) und die Konzentration (%) angegeben
-werden,
-oder
-e. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; dies muss dadurch nachgewiesen werden, dass die Markierung
-«HT» nach üblichem Handelsbrauch auf
-dem Holz oder jeglicher Umhüllung und in
-dem Pflanzengesundheitszeugnis angegeben wird.
-Amtliche Feststellung, dass das Holz
-a. aus Gebieten stammt, die als frei von
-– Monochamus spp. (aussereuropäische
-Populationen),
-– Pissodes nemorensis Germar,
-– Pissodes nitidus Roelofs,
-– Pissodes strobi (Peck),
-– Pissodes terminalis Hopping,
-– Pissodes yunnanensis Langor & Zhang,
-– Scolytidae (aussereuropäische Populationen);
-bekannt sind. Der Name des Gebiets wird
-unter der Rubrik «Ursprungsort» in dem
-Pflanzengesundheitszeugnis vermerkt,
-oder
-b. aus entrindetem Rundholz hergestellt
-worden ist,
-oder
-c. einer künstlichen Trocknung bei geeigneter
-Temperatur/Zeit-Relation bis auf einen
-Feuchtigkeitsgehalt von weniger als 20 %
-TS unterzogen worden ist,
-oder
-d. einer sachgerechten Begasung gemäss einer
-vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
-nachgewiesen werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, die
-Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (Std.)
-angegeben werden,
-oder
-e. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; Letzteres ist in dem Pflanzengesundheitszeugnis anzugeben.
-Amtliche Feststellung, dass das Holz
-a. seinen Ursprung in einem Gebiet hat, das
-von der nationalen Pflanzenschutzorganisation nach den einschlägigen Internationalen
-
-133
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Waren
-
-Spezifische Voraussetzungen
-
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-ganz oder teilweise von diesen
-Pflanzen gewonnen,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim
-Transport von Gegenständen aller
-Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung
-von Holzsendungen, das aus Holz
-besteht, das dem Holz in der Sendung in Art und Qualität sowie den
-pflanzengesundheitlichen Anforderungen der Schweiz entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in den
-USA
-8. Gegebenenfalls in den HS-Codes
-von Anhang 6 aufgeführte lose Rinde
-und aufgeführtes Holz von Juglans L.
-und Pterocarya Kunth in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-ganz oder teilweise von diesen
-Pflanzen gewonnen, mit Ursprung in
-den USA
-
-Standards für pflanzengesundheitliche Massnahmen als frei von Geosmithia morbida
-Kolarík, Freeland, Utley & Tisserat und
-seinem Vektor Pityophthorus juglandis
-Blackman befunden wurde, was in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-b. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 40 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist; dies muss
-dadurch nachgewiesen werden, dass die
-Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und in den Pflanzengesundheitszeugnissen angegeben wird,
-oder
-c. bis zur völligen Beseitigung der natürlichen
-Oberflächenrundung abgeviert wurde.
-
-9. Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern,
-Palettenaufsatzwänden sowie Stauholz,
-ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Rohholz
-13
-
-134
-
-Amtliche Feststellung, dass das Holz bzw. die
-lose Rinde
-a. seinen Ursprung in einem Gebiet hat, das
-von der nationalen Pflanzenschutzorganisation nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Massnahmen als frei von Geosmithia morbida
-Kolarík, Freeland, Utley & Tisserat und
-seinem Vektor Pityophthorus juglandis
-Blackman befunden wurde, was in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-b. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 40 Minuten ohne
-Unterbrechung im gesamten Rinden- oder
-Holzquerschnitt erhitzt worden ist; dies ist
-in den Pflanzengesundheitszeugnissen anzugeben.
-Das Verpackungsmaterial aus Holz muss
-– aus entrindetem Holz gemäss Anhang I des
-Internationalen Standards für phytosanitäre
-Massnahmen Nr. 15 der FAO13 «Regelungen für Holzverpackungsmaterial im internationalen Handel» hergestellt sein,
-– einer der zugelassenen Behandlungen
-gemäss Anhang I dieses Internationalen
-Standards unterzogen worden sein
-
-Guidelines for regulating wood packaging material in international trade.
-Dieses Dokument kann unter folgender Adresse eingesehen werden:
-www.ippc.int/en/publications/640/
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Waren
-
-Spezifische Voraussetzungen
-
-von 6 mm Stärke oder weniger, verarbeitetes Holz, das unter Verwendung
-von Leim, Hitze und Druck oder einer
-Kombination davon hergestellt wurde,
-sowie Staumaterial zur Stützung von
-Holzsendungen, das aus Holz besteht,
-das in Art und Qualität sowie in seinem phytosanitären Zustand dem Holz
-in der Sendung entspricht
-10. Holz von Acer saccharum Marsh., auch
-ohne seine natürliche Oberflächenrundung, ausser Holz in Form von
-– Holz zur Furnierherstellung,
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht
-mit Ursprung in den USA und Kanada
-11. Holz von Acer saccharum Marsh., zur
-Furnierherstellung, mit Ursprung in den
-USA und Kanada
-
-und
-– eine Markierung gemäss Anhang II dieses
-Internationalen Standards aufweisen, aus
-der hervorgeht, dass das Verpackungsmaterial aus Holz einer zugelassenen phytosanitären Behandlung im Einklang mit
-diesem Standard unterzogen wurde.
-
-12. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Fraxinus L., Juglans ailantifolia Carr., Juglans mandshurica Maxim., Ulmus davidiana Planch. und Pterocarya rhoifolia
-Siebold & Zucc., ausser Holz in Form
-von
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-
-Amtliche Feststellung, dass das Holz einer
-künstlichen Trocknung bei geeigneter Temperatur/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS unterzogen
-worden ist; dies muss dadurch nachgewiesen
-werden, dass die Markierung «Kiln-dried»,
-«KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch
-auf dem Holz oder jeglicher Umhüllung
-angebracht wird.
-
-Amtliche Feststellung, dass das Holz aus
-Gebieten stammt, die als frei von Ceratocystis
-virescens (Davidson) Moreau bekannt sind,
-und es dazu bestimmt ist, zur Furnierherstellung verwendet zu werden.
-Amtliche Feststellung, dass das Holz
-a. seinen Ursprung in einem Gebiet hat, das
-von der nationalen Pflanzenschutzorganisation des Ausfuhrlandes nach den einschlägigen Internationalen Standards für phytosanitäre Massnahmen als frei von Agrilus
-planipennis Fairmaire anerkannt wurde;
-oder
-b. bis zur völligen Beseitigung der Rundungen
-abgeviert wurde.
-Amtliche Feststellung, dass
-a. das Holz seinen Ursprung in einem Gebiet
-hat, das vom BAFU als frei von Agrilus
-planipennis Fairmaire anerkannt ist; der
-Name des Gebiets ist in dem Pflanzengesundheitszeugnis aufzuführen
-oder
-b. die Rinde und mindestens 2,5 cm des
-äusseren Splintholzes in einer von der nati-
-
-135
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Waren
-
-Spezifische Voraussetzungen
-
-(ganz oder teilweise von diesen
-Bäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung sowie aus unbehandeltem Holz gefertigte Möbel und sonstige
-Gegenstände mit Ursprung in Kanada,
-China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der Republik Korea, Russland, Taiwan und
-den USA
-13. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz in Form
-von Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss, das
-ganz oder teilweise aus Fraxinus L., Juglans ailantifolia Carr., Juglans mandshurica Maxim., Ulmus davidiana
-Planch. und Pterocarya rhoifolia
-Siebold & Zucc. mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der
-Republik Korea, Russland, Taiwan und
-den USA gewonnen wurde
-14. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführte lose Rinde und
-Gegenstände aus Rinde von Fraxinus
-L., Juglans ailantifolia Carr., Juglans
-mandshurica Maxim., Ulmus davidiana
-Planch. und Pterocarya rhoifolia
-Siebold & Zucc. mit Ursprung in Kanada, China, der Demokratischen Volksrepublik Korea, Japan, der Mongolei, der
-Republik Korea, Russland, Taiwan und
-den USA
-15. Holz von Quercus L., ausser Holz in
-Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-– Fässern, Trögen, Bottichen, Kübeln
-und anderen Böttcherwaren und Teilen davon, einschliesslich Fassstä-
-
-onalen Pflanzenschutzorganisation zugelassenen und überwachten Einrichtung entfernt
-wurden,
-oder
-c. das Holz mit ionisierenden Strahlen behandelt wurde, bis im gesamten Holz eine
-Mindestdosis von 1 kGy absorbiert war.
-
-136
-
-Amtliche Feststellung, dass das Holz seinen
-Ursprung in einem Gebiet hat, das vom BAFU
-als frei von Agrilus planipennis Fairmaire
-anerkannt ist. Der Name des Gebiets ist in dem
-Pflanzengesundheitszeugnis aufzuführen.
-
-Amtliche Feststellung, dass die Rinde ihren
-Ursprung in einem Gebiet hat, das vom BAFU
-als frei von Agrilus planipennis Fairmaire
-anerkannt ist. Der Name des Gebiets ist in dem
-Pflanzengesundheitszeugnis aufzuführen.
-
-Amtliche Feststellung, dass das Holz
-a. bis zur völligen Beseitigung der Rundungen
-abgeviert wurde
-oder
-b. rindenfrei ist und der Feuchtigkeitsgehalt
-des Holzes 20 %, ausgedrückt in Prozent
-der Trockenmasse, nicht übersteigt,
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Waren
-
-Spezifische Voraussetzungen
-
-ben, wenn nachgewiesen werden
-kann, dass das Holz unter Anwendung einer Erhitzung auf eine Mindesttemperatur von 176 °C für 20
-Minuten verarbeitet oder hergestellt
-worden ist,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in den
-USA
-16. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Betula
-L., ausser Holz in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss
-(ganz oder teilweise von diesen
-Bäumen gewonnen),
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung sowie aus unbehandeltem Holz gefertigte Möbel und sonstige
-Gegenstände, mit Ursprung in Kanada
-und den USA, wo das Auftreten von Agrilus anxius Gory bekannt ist
-17. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz in Form
-von Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss, das
-
-oder
-c. rindenfrei ist und mit Hilfe einer geeigneten
-Heissluft- oder Heisswasserbehandlung desinfiziertworden ist,
-oder
-d. bei Schnittholz mit oder ohne Rindenreste
-einer künstlichen Trocknung bei geeigneter
-Temperatur/Zeit-Relation bis auf einen
-Feuchtigkeitsgehalt von weniger als 20 %
-TS unterzogen worden ist; dies muss
-dadurch nachgewiesen werden, dass die
-Markierung «Kiln-dried», «KD» oder eine
-andere international anerkannte Markierung
-nach üblichem Handelsbrauch auf dem
-Holz oder jeglicher Umhüllung angebracht
-wird.
-
-Amtliche Feststellung, dass
-a. die Rinde und mindestens 2,5 cm des
-äusseren Splintholzes in einer von der nationalen Pflanzenschutzorganisation zugelassenen und überwachten Einrichtung entfernt
-wurden,
-oder
-b. das Holz mit ionisierenden Strahlen behandelt wurde, bis im gesamten Holz eine
-Mindestdosis von 1 kGy absorbiert war.
-
-Amtliche Feststellung, dass das Holz seinen
-Ursprung in einem Land hat, das bekanntermassen frei von Agrilus anxius Gory ist.
-
-137
-
-916.201
-
-Waren
-
-ganz oder teilweise von Betula L. gewonnen wurde
-18. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführte Rinde und Gegenstände aus Rinde von Betula L., mit
-Ursprung in Kanada und den USA, wo
-das Auftreten von Agrilus anxius Gory
-bekannt ist
-19. Gegebenenfalls in den HS-Codes
-von Anhang 6 aufgeführtes Holz von
-Platanus L., ausgenommen:
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim
-Transport von Gegenständen aller
-Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung
-von Holzsendungen, das aus Holz
-besteht, das dem Holz in der Sendung in Art und Qualität sowie den
-pflanzengesundheitlichen Voraussetzungen der Schweiz entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung sowie Holz in Form
-von Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss, das
-ganz oder teilweise von Platanus L. gewonnen wurde, mit Ursprung in Albanien, Armenien, der Türkei und den
-USA
-20. Holz von Populus L., ausgenommen in
-Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Staumaterial, ob tatsächlich
-beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Staumaterial zur Stützung von Holzsendungen, das aus
-Holz besteht, das in Art und Qualität
-sowie in seinem phytosanitären Zustand dem Holz in der Sendung entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung, mit Ursprung in Län-
-
-138
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-Amtliche Feststellung, dass die Rinde frei von
-Holz ist.
-
-Amtliche Feststellung, dass das Holz
-a. seinen Ursprung in einem Gebiet hat, das
-von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Ceratocystis platani (J. M. Walter) Engelbr.
-& T. C. Harr. befunden wurde, was in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-b. bei geeigneter Temperatur/Zeit-Relation bis
-auf einen Feuchtigkeitsgehalt von weniger
-als 20 % TS kammergetrocknet worden ist
-(Kiln-drying); dies muss dadurch nachgewiesen werden, dass die Markierung «Kilndried», «K.D.» oder eine andere international anerkannte Markierung nach üblichem
-Handelsbrauch auf dem Holz oder jeglicher
-Umhüllung angebracht wird.
-
-Amtliche Feststellung, dass das Holz
-– rindenfrei ist
-oder
-– einer künstlichen Trocknung bei geeigneter
-Temperatur/Zeit-Relation bis auf einen
-Feuchtigkeitsgehalt von weniger als 20 %
-TS unterzogen worden ist; dies muss
-dadurch nachgewiesen werden, dass die
-Markierung «Kiln-dried», «KD» oder eine
-andere international anerkannte Markierung
-nach üblichem Handelsbrauch auf dem
-Holz oder jeglicher Umhüllung angebracht
-wird.
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-dern des amerikanischen Kontinents
-21. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz in Form
-von Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss, das
-ganz oder teilweise von
-– Acer saccharum Marsh., mit Ursprung in den USA und Kanada,
-– Platanus L., mit Ursprung in den
-USA oder Armenien,
-– Populus L., mit Ursprung auf dem
-amerikanischen Kontinent gewonnen
-wurde
-
-22. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz in Form
-von Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss, das
-ganz oder teilweise von
-– Acer saccharum Marsh. mit Ursprung in den USA und Kanada, oder,
-– Populus L. mit Ursprung auf dem
-amerikanischen Kontinent gewonnen
-wurde
-
-23. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz in Form
-
-916.201
-
-Spezifische Voraussetzungen
-
-Amtliche Feststellung, dass das Holz
-a. aus entrindetem Rundholz hergestellt
-worden ist,
-oder
-b. einer künstlichen Trocknung bei geeigneter
-Temperatur/Zeit-Relation bis auf einen
-Feuchtigkeitsgehalt von weniger als 20 %
-TS unterzogen worden ist
-oder
-c. einer sachgerechten Begasung gemäss einer
-vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
-nachgewiesen werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, die
-Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer
-(Std.) angegeben werden,
-oder
-d. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns)
-erhitzt worden ist; Letzteres ist in dem
-Pflanzengesundheitszeugnis anzugeben.
-Amtliche Feststellung, dass das Holz
-a. aus entrindetem Rundholz hergestellt
-worden ist,
-oder
-b. sachgerecht auf eine Mindesttemperatur bei
-geeigneter Temperatur/Zeit-Relation bis auf
-einen Feuchtigkeitsgehalt von weniger als
-20 % TS kammergetrocknet worden ist;
-dies muss dadurch nachgewiesen werden,
-dass die Markierung «Kiln-dried», «KD»
-oder eine andere international anerkannte
-Markierung nach üblichem Handelsbrauch
-auf dem Holz oder jeglicher Umhüllung
-angebracht wird,
-oder
-c. sachgerecht gemäss einer vom BAFU
-zugelassenen Spezifikation begast worden
-ist; dies muss dadurch nachgewiesen werden, dass im Pflanzengesundheitszeugnis
-der Wirkstoff, die Mindesttemperatur des
-Holzes, die Dosierung (g/m3) und die Expositionsdauer (Std.) angegeben werden,
-oder
-d. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns) erhitzt worden ist; dies ist im Pflanzengesundheitszeugnis anzugeben.
-Amtliche Feststellung, dass das Holz
-a. einer künstlichen Trocknung bei geeigneter
-
-139
-
-916.201
-
-Waren
-
-von Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss, das
-ganz oder teilweise von Quercus L. gewonnen wurde, mit Ursprung in den
-USA
-
-24. Lose Rinde von Nadelbäumen (Pinales)
-mit Ursprung in aussereuropäischen
-Ländern
-
-25. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz
-von Amelanchier Medik., Aronia Medik., Cotoneaster Medik., Crataegus L.,
-Cydonia Mill., Malus Mill., Prunus L.,
-Pyracantha M. Roem., Pyrus L. und
-Sorbus L., ausser Holz in Form von
-– Plättchen und Sägespänen, ganz oder
-teilweise von diesen Pflanzen ge-
-
-140
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-Temperatur/Zeit-Relation bis auf einen
-Feuchtigkeitsgehalt von weniger als 20 %
-TS unterzogen worden ist,
-oder
-b. einer sachgerechten Begasung gemäss einer
-vom BAFU zugelassenen Spezifikation unterzogen worden ist; dies muss dadurch
-nachgewiesen werden, dass in dem Pflanzengesundheitszeugnis der Wirkstoff, die
-Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (Std.)
-angegeben werden,
-oder
-c. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt (einschliesslich des Holzkerns)
-erhitzt worden ist; Letzteres ist in dem
-Pflanzengesundheitszeugnis anzugeben.
-Amtliche Feststellung, dass die lose Rinde
-a. sachgerecht mit einem vom BAFU zugelassenen Produkt begast worden ist; dies muss
-dadurch nachgewiesen werden, dass in dem
-Pflanzengesundheitszeugnis der Wirkstoff,
-die Mindesttemperatur der Rinde, die Dosierung (g/m3) und die Expositionsdauer (h)
-angegeben werden,
-oder
-b. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Rindenquerschnitt (einschliesslich des Rindenkerns)
-erhitzt worden ist; Letzteres ist in dem
-Pflanzengesundheitszeugnis anzugeben,
-und
-amtliche Feststellung, dass die Rinde nach ihrer
-Behandlung bis zum Verlassen des Landes, das
-diese Feststellung vornimmt, ausserhalb der
-Flugzeit des Vektors Monochamus befördert
-wurde, unter Berücksichtigung einer Sicherheitsspanne von weiteren vier Wochen zu
-Beginn und am Ende der voraussichtlichen
-Flugzeit, oder aber mit einer Schutzabdeckung,
-die gewährleistet, dass ein Befall mit Bursaphelenchus xylophilus (Steiner et Bührer)
-Nickle et al. oder seinem Vektor ausgeschlossen ist.
-Amtliche Feststellung, dass das Holz
-a. seinen Ursprung in einem Gebiet hat, das
-von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den
-einschlägigen Internationalen Standards für
-phytosanitäree Massnahmen als frei von
-Saperda candida Fabricius befunden wurde,
-was in den Pflanzengesundheitszeugnissen
-unter der Rubrik «Zusätzliche Erklärung»
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Waren
-
-Spezifische Voraussetzungen
-
-wonnen,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen
-Ladungsträgern, Palettenaufsatzwänden sowie Stauholz,
-ob tatsächlich beim Transport von
-Gegenständen aller Art eingesetzt
-oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das
-dem Holz in der Sendung in Art und
-Qualität sowie den phytosanitären
-Anforderungen der Schweiz entspricht,
-jedoch einschliesslich Holz ohne seine
-natürliche Oberflächenrundung, mit Ursprung in Kanada und den USA.
-26. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz in Form
-von Plättchen, ganz oder teilweise gewonnen von Amelanchier Medik., Aronia Medik., Cotoneaster Medik., Crataegus L., Cydonia Mill., Malus Mill., Prunus L., Pyracantha
-M. Roem., Pyrus L. und Sorbus L.
-mit Ursprung in Kanada und den USA.
-
-eingetragen ist,
-oder
-b. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist; dies ist in den
-Pflanzengesundheitszeugnissen anzugeben,
-oder
-c. sachgerecht mit ionisierenden Strahlen
-behandelt wurde, bis im gesamten Holz eine Mindestdosis von 1 kGy absorbiert war;
-dies ist in den Pflanzengesundheitszeugnissen anzugeben.
-
-27. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Prunus
-L., ausser Holz in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-ganz oder teilweise von diesen
-Pflanzen gewonnen,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen
-Verpackungsmitteln, Flachpaletten,
-Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim
-Transport von Gegenständen aller
-Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von
-
-Amtliche Feststellung, dass das Holz
-a. seinen Ursprung in einem Gebiet hat, das
-von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den
-einschlägigen Internationalen Standards für
-phytosanitäre Massnahme als frei von
-Saperda candida Fabricius befunden wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-b. in Teile von höchstens 2,5 cm Stärke und
-Breite zerkleinert worden ist,
-oder
-c. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Plättchenquerschnitt erhitzt worden ist; dies ist in den
-Pflanzengesundheitszeugnissen anzugeben.
-Amtliche Feststellung, dass das Holz
-a. seinen Ursprung in einem Gebiet hat, das
-von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Aromia bungii (Faldermann) befunden
-wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche
-Erklärung» eingetragen ist,
-oder
-b. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist; dies ist in den
-Pflanzengesundheitszeugnissen anzugeben,
-oder
-
-141
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Waren
-
-Spezifische Voraussetzungen
-
-Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung
-in Art und Qualität sowie den pflanzengesundheitlichen Voraussetzungen der Schweiz entspricht,
-auch Holz ohne seine natürliche Oberflächenrundung mit Ursprung in China,
-der Demokratischen Volksrepublik Korea, der Mongolei, Japan, der Republik
-Korea und Vietnam
-28. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz in Form
-von Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss, ganz
-oder teilweise gewonnen von Prunus L.,
-mit Ursprung in China, der Demokratischen Volksrepublik Korea, der Mongolei, Japan, der Republik Korea und Vietnam
-
-c. sachgerecht mit ionisierenden Strahlen
-behandelt wurde, bis im gesamten Holz eine Mindestdosis von 1 kGy absorbiert war;
-dies ist in den Pflanzengesundheitszeugnissen anzugeben.
-
-29. Pflanzen von Nadelbäumen (Pinales),
-ausser Samen und Früchten, mit Ursprung in aussereuropäischen Ländern
-
-30. Pflanzen von Nadelbäumen (Pinales),
-ausser Samen und Früchten, von mehr
-als 3 m Höhe, mit Ursprung in aussereuropäischen Ländern
-31. Pflanzen von Quercus L., ausser Früchten und Samen, mit Ursprung in den
-USA
-32. Pflanzen von Castanea Mill. und
-Quercus L., ausser Früchten und Samen,
-mit Ursprung in aussereuropäischen
-Ländern
-33. Pflanzen von Corylus L., zum Anpflanzen bestimmt, ausser Samen,
-mit Ursprung in Kanada und den USA
-
-142
-
-Amtliche Feststellung, dass das Holz
-a. seinen Ursprung in einem Gebiet hat, das
-von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Aromia bungii (Faldermann) befunden
-wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche
-Erklärung» eingetragen ist,
-oder
-b. in Teile von höchstens 2,5 cm Stärke und
-Breite zerkleinert worden ist,
-oder
-c. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 30 Minuten im
-gesamten Holzquerschnitt erhitzt worden
-ist; dies ist in den Pflanzengesundheitszeugnissen anzugeben.
-Gegebenenfalls amtliche Feststellung, dass die
-Pflanzen aus Baumschulen stammen und dass
-der Ort der Erzeugung frei von Pissodes
-nemorensis Germar, P. nitidus Roelofs, P.
-strobi (Peck), P. terminalis Hopping und P.
-yunnanensis Langor & Zhang ist.
-Gegebenenfalls amtliche Feststellung, dass die
-Pflanzen aus Baumschulen stammen und dass
-der Ort der Erzeugung frei von Scolytidae spp.
-(aussereuropäische Arten) ist.
-Amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in Gebieten haben, die als frei von
-Bretziella fagacearum (Bretz) Z.W de Beer,
-T.A. Duong & M.J. Wingf. bekannt sind.
-Amtliche Feststellung, dass am Ort der Erzeugung oder in dessen unmittelbarer Umgebung
-seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Cronartium spp., ausgenommen C. gentianeum, C. pini
-und C. rubicola, festgestellt wurden.
-Amtliche Feststellung, dass die Pflanzen in
-Baumschulen angezogen wurden und
-a. ihren Ursprung in einem Gebiet haben, das
-im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den einschlägigen internationalen Normen für
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-34. Pflanzen von Fraxinus L., Juglans
-ailantifolia Carr., Juglans mandshurica
-Maxim., Ulmus davidiana Planch. und
-Pterocarya rhoifolia Siebold & Zucc.,
-ausgenommen Früchte und Samen, aber
-einschliesslich abge-schnittener Äste
-mit oder ohne Blattwerk, mit Ursprung
-in Kanada, China, der Demokratischen
-Volksrepublik Korea, Japan, der Mongolei, der Republik Korea, Russland,
-Taiwan und den USA
-35. Pflanzen von Juglans L. und Pterocarya Kunth, zum Anpflanzen bestimmt, ausser Samen, mit Ursprung
-in den USA
-
-916.201
-
-Spezifische Voraussetzungen
-
-Pflanzenschutzmassnahmen als frei von
-Anisogramma anomala (Peck) E. Müller
-befunden wurde und in den Pflanzengesundheitszeugnissen in der Rubrik «Zusätzliche Erklärung» aufgeführt ist,
-oder
-b. ihren Ursprung an einem Erzeugungsort
-haben, der im Ausfuhrland vom nationalen
-Pflanzenschutzdienst dieses Landes bei
-amtlichen Kontrollen auf der Anbaufläche
-oder in deren unmittelbarer Umgebung seit
-Beginn der letzten drei abgeschlossenen
-Vegetationsperioden gemäss den einschlägigen internationalen Normen für Pflanzenschutzmassnahmen als frei von
-Anisogramma anomala (Peck) E. Müller
-befunden wurde, in den Pflanzengesundheitszeugnissen in der Rubrik «Zusätzliche
-Erklärung» aufgeführt ist und als frei von
-Anisogramma anomala (Peck) E. Müller
-befunden wurde.
-Amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in einem Gebiet haben, das vom
-BAFU als frei von Agrilus planipennis
-Fairmaire anerkannt ist. Der Name des Gebiets
-ist in dem Pflanzengesundheitszeugnis aufzuführen.
-
-Amtliche Feststellung, dass die zum Anpflanzen bestimmten Pflanzen
-a. ununterbrochen in einem Gebiet gestanden
-haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
-Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Geosmithia morbida Kolarík, Freeland, Utley & Tisserat und seinem Vektor Pityophthorus juglandis Blackman befunden wurde, was in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-b. ihren Ursprung an einem Erzeugungsort
-haben, einschliesslich dessen unmittelbarer
-Umgebung mit einem Radius von mindestens 5 km, an dem bei den amtlichen Kontrollen in den zwei Jahren vor der Ausfuhr
-weder Anzeichen von Geosmithia morbida
-Kolarík, Freeland, Utley & Tisserat und
-seinem Vektor Pityophthorus juglandis
-Blackman noch das Auftreten des Vektors
-
-143
-
-916.201
-
-Waren
-
-36. Pflanzen von Betula L., ausgenommen
-Früchte und Samen, aber einschliesslich
-abgeschnittener Äste von Betula L. mit
-oder ohne Blattwerk
-37. Pflanzen von Platanus L., zum Anpflanzen bestimmt, ausser Samen,
-mit Ursprung in Albanien, Armenien,
-der Türkei und den USA
-
-38. Pflanzen von Populus L., ausser Samen
-und Früchte, mit Ursprung in Ländern
-des amerikanischen Kontinents
-
-39. Zum Anpflanzen bestimmte Pflanzen,
-ausgenommen Pfropfreiser, Stecklinge, Pflanzen in Gewebekultur, Pollen und Samen von Amelanchier Medik., Aronia Medik., Crataegus L., Cydonia Mill., Malus Mill., Prunus L.,
-Pyracantha M. Roem., Pyrus L. und
-Sorbus L. mit Ursprung in Kanada
-und den USA.
-
-144
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-festgestellt wurden; die zum Anpflanzen
-bestimmten Pflanzen wurden unmittelbar
-vor der Ausfuhr kontrolliert und so gehandhabt und verpackt, dass ein Befall nach
-Verlassen des Erzeugungsortes verhütet
-wurde,
-oder
-c. ihren Ursprung an einem Erzeugungsort
-haben, wo sie unter vollständiger physischer Isolierung gehalten wurden und unmittelbar vor der Ausfuhr kontrolliert und
-so gehandhabt und verpackt wurden, dass
-ein Befall nach Verlassen des Erzeugungsortes verhütet wurde.
-Amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in einem Land haben, das bekanntermassen frei von Agrilus anxius Gory ist.
-Amtliche Feststellung, dass die Pflanzen
-a. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Ceratocystis platani (J. M. Walter) Engelbr.
-& T. C. Harr. befunden wurde, was in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-b. weder am Ort der Erzeugung noch in
-dessen unmittelbarer Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode Anzeichen von Ceratocystis
-platani (J. M. Walter) Engelbr. & T. C.
-Harr. festgestellt wurden.
-Amtliche Feststellung, dass auf der Anbaufläche oder in deren unmittelbarer Umgebung seit
-Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Sphaerulina
-musiva (Peck) Quaedvl, Verkley & Crous.
-festgestellt wurden.
-Amtliche Feststellung, dass die Pflanzen
-a. ununterbrochen in einem Gebiet gestanden
-haben, das von der nationalen Pflanzenschutzorganisation im Ursprungsland nach
-einschlägigen Internationalen Standards für
-phytosanitäre Massnahmen als frei von
-Saperda candida Fabricius befunden wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche
-Erklärung» eingetragen ist, oder
-b. vor der Ausfuhr mindestens zwei Jahre
-lang – oder im Fall von Pflanzen, die jünger
-als zwei Jahre sind, ununterbrochen – an
-einem Erzeugungsort gestanden haben, der
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-40. Zum Anpflanzen bestimmte Pflanzen,
-ausgenommen Pflanzen in Gewebekultur und Samen, von Crataegus L.,
-Cydonia Mill., Malus Mill., Prunus L.,
-Pyrus L. und Vaccinium L. mit Ursprung in Kanada, Mexiko und den
-USA
-
-916.201
-
-Spezifische Voraussetzungen
-
-nach einschlägigen Internationalen Standards für phytosanitäre Massnahmen als
-frei von Saperda candida Fabricius befunden wurde,
-i) und der bei der nationalen Pflanzenschutzorganisation des Ursprungslandes
-registriert ist und von dieser überwacht
-wird, und
-ii) der jährlich zweimal zu geeigneten Zeitpunkten amtlich auf Anzeichen von
-Saperda candida Fabricius untersucht
-wurde, und
-iii) an dem die Anbaufläche der Pflanzen
-– physisch vollständig gegen die Einschleppung von Saperda candida
-Fabricius geschützt war, oder
-– geeigneten Präventivbehandlungen
-unterzogen wurde und von einer
-mindestens 500 m breiten Pufferzone umgeben war, in der Saperda
-candida Fabricius nicht auftritt, was
-jedes Jahr zu geeigneter Zeit durch
-amtliche Erhebungen bestätigt wurde,
-und
-iv) an dem die Pflanzen unmittelbar vor der
-Ausfuhr gewissenhaft auf Saperda
-candida Fabricius untersucht wurden,
-vor allem im Stamm der Pflanzen, gegebenenfalls auch durch destruktive
-Probenahme.
-Amtliche Feststellung, dass die Pflanzen
-a. ununterbrochen in einem Gebiet gestanden
-haben, das von der nationalen Pflanzenschutzorganisation im Ursprungsland nach
-den einschlägigen Internationalen Standards
-für pflanzengesundheitliche Massnahmen
-als frei von Grapholita packardi Zeller befunden wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche Erklärung» eingetragen ist, sofern die
-nationale Pflanzenschutzorganisation des
-betreffenden Drittlandes diesen Status zuvor schriftlich mitgeteilt hat,
-oder
-b. ununterbrochen an einem Erzeugungsort
-gestanden haben, der nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Grapholita packardi Zeller befunden wurde
-i) und der bei der nationalen Pflanzenschutzorganisation des Ursprungslandes
-registriert ist und von dieser überwacht
-wird,
-und
-ii) der jährlich zu geeigneten Zeitpunkten
-auf Anzeichen von Grapholita packardi
-
-145
-
-916.201
-
-Waren
-
-41. Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren Hybriden
-42. Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf., Microcitrus
-Swingle, Naringi Adans., Swinglea
-Merr. und ihren Hybriden
-
-146
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-Zeller untersucht wurde
-und
-iii) an dem die Anbaufläche der Pflanzen
-geeigneten Präventivbehandlungen unterzogen wurde und Grapholita packardi Zeller nicht auftritt, was jedes Jahr zu
-geeigneter Zeit durch amtliche Erhebungen bestätigt wurde,
-und
-iv) an dem die Pflanzen unmittelbar vor der
-Ausfuhr gewissenhaft auf Grapholita
-packardi Zeller untersucht wurden,
-oder
-c) auf einer Fläche gestanden haben, die
-physisch vollständig gegen die Einschleppung von Grapholita packardi Zeller geschützt war.
-Die Früchte müssen frei von Stielen und Laub
-sein und auf ihrer Verpackung eine geeignete
-Ursprungskennzeichnung tragen.
-Amtliche Feststellung, dass
-a. die Früchte ihren Ursprung in einem Land
-haben, das nach einschlägigen Internationalen Standards für phytosanitäre Massnahmen als frei von Xanthomonas citri pv.
-citri und Xanthomonas fuscans pv. aurantifolii anerkannt wurde, sofern die nationale
-Pflanzenschutzorganisation des betreffenden Landes diesen Status zuvor schriftlich
-mitgeteilt hat,
-oder
-b. die Früchte ihren Ursprung in einem Gebiet
-haben, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes
-nach den einschlägigen Internationalen
-Standards für phytosanitäre Massnahmen
-als frei von Xanthomonas citri pv. citri und
-Xanthomonas fuscans pv. aurantifolii befunden wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche Erklärung» eingetragen ist, sofern die
-nationale Pflanzenschutzorganisation des
-betreffenden Landes diesen Status zuvor
-schriftlich mitgeteilt hat,
-oder
-c. die Früchte ihren Ursprung an einem
-Erzeugungsort, der von der nationalen
-Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für phytosanitäre Massnahmen als frei von Xanthomonas citri pv. citri
-und Xanthomonas fuscans pv. aurantifolii
-befunden wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-43. Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren Hybriden
-
-916.201
-
-Spezifische Voraussetzungen
-
-d. auf der Anbaufläche und in ihrer unmittelbaren Umgebung geeignete Behandlungen
-und Anbaumethoden gegen Xanthomonas
-citri pv. citri und Xanthomonas fuscans pv.
-aurantifolii angewandt werden,
-und
-die Früchte einer Behandlung mit Natriumorthophenylphenol oder einer anderen wirksamen Behandlung unterzogen wurden, die
-in den Pflanzengesundheitszeugnissen aufgeführt ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Landes
-diese Behandlungsmethode zuvor schriftlich mitgeteilt hat,
-und
-bei vor der Ausfuhr zu geeigneten Zeitpunkten durchgeführten amtlichen Kontrollen festgestellt wurde, dass die Früchte keine Anzeichen von Xanthomonas citri pv.
-citri und Xanthomonas fuscans pv. aurantifolii aufweisen,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten,
-oder
-e. bei zur industriellen Verarbeitung bestimmten Früchten bei amtlichen Kontrollen vor
-der Ausfuhr festgestellt wurde, dass die
-Früchte keine Anzeichen von Xanthomonas
-citri pv. citri und Xanthomonas fuscans pv.
-aurantifolii aufweisen,
-und
-auf der Anbaufläche und in ihrer unmittelbaren Umgebung geeignete Behandlungen
-und Anbaumethoden gegen Xanthomonas
-citri pv. citri und Xanthomonas fuscans pv.
-aurantifolii angewandt werden,
-und
-die Früchte unter Bedingungen verbracht,
-gelagert und verarbeitet werden, die vom
-BLW genehmigt wurden,
-und
-die Früchte in Einzelverpackungen befördert wurden, die ein Etikett mit einem
-Rückverfolgungscode und der Angabe tragen, dass die Früchte zur industriellen Verarbeitung bestimmt sind,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten.
-Amtliche Feststellung, dass
-a. die Früchte ihren Ursprung in einem Land
-haben, das nach einschlägigen Internationalen Standards für phytosanitäre Massnahmen
-als frei von Pseudocercospora angolensis (T.
-Carvalho & O. Mendes) Crous & U. Braun
-anerkannt wurde, sofern die nationale Pflan-
-
-147
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Waren
-
-Spezifische Voraussetzungen
-
-44. Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren Hybriden, ausser Früchte von Citrus aurantium L. and Citrus latifolia Tanaka
-
-zenschutzorganisation des betreffenden Landes diesen Status zuvor schriftlich mitgeteilt
-hat,
-oder
-b. die Früchte ihren Ursprung in einem von
-Pseudocercospora angolensis (T. Carvalho
-& O. Mendes) Crous & U. Braun freien Gebiet haben, das nach den einschlägigen Internationalen Standards für phytosanitäre Massnahmen anerkannt wurde, was in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» eingetragen
-ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Landes diesen
-Status zuvor schriftlich mitgeteilt hat,
-oder
-c. weder auf der Anbaufläche noch in deren
-unmittelbarer Umgebung seit Beginn der
-letzten Vegetationsperiode Anzeichen von
-Pseudocercospora angolensis (T. Carvalho
-& O. Mendes) Crous & U. Braun beobachtet
-wurden und keine der auf der Anbaufläche
-geernteten Früchte bei einer geeigneten amtlichen Untersuchung Anzeichen für das Auftreten dieses Schadorganismus aufgewiesen
-haben.
-Amtliche Feststellung, dass
-a. die Früchte ihren Ursprung in einem Land
-haben, das nach einschlägigen Internationalen Standards für phytosanitäre
-Massnahmen als frei von Phyllosticta citricarpa (McAlpine) Van der Aa anerkannt
-wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Landes diesen Status zuvor schriftlich mitgeteilt hat,
-oder
-b. die Früchte ihren Ursprung in einem Gebiet
-haben, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes
-nach einschlägigen Internationalen Standards für phytosanitäre Massnahmen als
-frei von Phyllosticta citricarpa (McAlpine)
-Van der Aa befunden wurde, was in den
-Pflanzengesundheitszeugnissen aufgeführt
-ist,
-oder
-c. die Früchte ihren Ursprung an einem
-Erzeugungsort haben, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach einschlägigen Internationalen Standards für phytosanitäre
-Massnahmenals frei von Phyllosticta citricarpa (McAlpine) Van der Aa befunden
-wurde
-und
-der in den Pflanzengesundheitszeugnissen
-unter der Rubrik «Zusätzliche Erklärung»
-
-148
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-916.201
-
-Spezifische Voraussetzungen
-
-eingetragen ist, und die Früchte bei der amtlichen Kontrolle einer nach internationalen
-Standards bestimmten repräsentativen Probe keine Anzeichen von Phyllosticta citricarpa (McAlpine) Van der Aa aufwiesen,
-oder
-d. die Früchte ihren Ursprung auf einer
-Anbaufläche haben, auf der geeignete Behandlungen und Anbaumethoden gegen
-Phyllosticta citricarpa (McAlpine) Van der
-Aa angewandt werden,
-und
-auf der Anbaufläche in der Vegetationsperiode seit Beginn der letzten Vegetationsperiode amtliche Kontrollen durchgeführt
-und an den Früchten dabei keine Anzeichen
-von Phyllosticta citricarpa (McAlpine) Van
-der Aa festgestellt wurden,
-und
-die von dieser Anbaufläche geernteten
-Früchte bei der amtlichen Kontrolle einer
-nach internationalen Standards bestimmten
-repräsentativen Probe vor der Ausfuhr keine Anzeichen von Phyllosticta citricarpa
-(McAlpine) Van der Aa aufwiesen,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten,
-oder
-e. zur industriellen Verarbeitung bestimmte
-Früchte bei der amtlichen Kontrolle einer
-nach internationalen Standards bestimmten
-repräsentativen Probe vor der Ausfuhr keine Anzeichen von Phyllosticta citricarpa
-(McAlpine) van der Aa aufwiesen,
-und
-das Pflanzengesundheitszeugnis unter der
-Rubrik «Zusätzliche Erklärung» eine Feststellung enthält, wonach die Früchte ihren
-Ursprung auf einer Anbaufläche haben, auf
-der zum geeigneten Zeitpunkt geeignete
-Behandlungen gegen Phyllosticta citricarpa
-(McAlpine) Van der Aa angewandt werden,
-und
-die Früchte unter Bedingungen verbracht,
-gelagert und verarbeitet werden, die vom
-BLW genehmigt wurden,
-und
-die Früchte in Einzelverpackungen befördert wurden, die ein Etikett mit einem
-Rückverfolgungscode und der Angabe tragen, dass die Früchte zur industriellen Verarbeitung bestimmt sind,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten.
-
-149
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Waren
-
-Spezifische Voraussetzungen
-
-45. Früchte von Citrus L., Fortunella
-Swingle, Poncirus Raf. und ihren Hybriden, Mangifera L. und Prunus L.
-
-Amtliche Bescheinigung darüber, dass
-a. die Früchte ihren Ursprung in einem Land
-haben, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche
-Massnahmen als frei von Tephritidae (aussereuropäische Arten), für die die genannten
-Früchte bekanntermassen anfällig sind, anerkannt wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor schriftlich mitgeteilt
-hat,
-oder
-b. die Früchte ihren Ursprung in einem Gebiet
-haben, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach
-den einschlägigen Internationalen Standards
-für pflanzengesundheitliche Massnahmen als
-frei von Tephritidae (aussereuropäische Arten), für die die genannten Früchte bekanntermassen anfällig sind, befunden wurde, was
-in den Pflanzengesundheitszeugnissen unter
-der Rubrik «Zusätzliche Erklärung» eingetragen ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor schriftlich mitgeteilt
-hat,
-oder
-c. weder am Ort der Erzeugung noch in dessen
-unmittelbarer Umgebung seit Beginn der
-letzten abgeschlossenen Vegetationsperiode
-bei den in den drei Monaten vor der Ernte
-wenigstens monatlich durchgeführten amtlichen Untersuchungen Anzeichen für das
-Auftreten von Tephritidae (aussereuropäische Arten), für die die genannten
-Früchte bekanntermassen anfällig sind, festgestellt wurden und keine der am Ort der Erzeugung geernteten Früchte bei einer geeigneten amtlichen Untersuchung Anzeichen für
-das Auftreten der betreffenden Schadorganismen erbracht haben
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten,
-oder
-d. die Früchte einer wirksamen Behandlung
-unterzogen wurden, um sicherzustellen, dass
-sie frei sind von Tephritidae (aussereuropäische Arten), für die die genannten Früchte
-bekanntermassen anfällig sind; die Angaben
-über die Behandlung sollten in den Pflanzengesundheitszeugnissen enthalten sein, sofern
-die nationale Pflanzenschutzorganisation des
-betreffenden Drittlandes diese Behandlungsmethode zuvor schriftlich mitgeteilt hat.
-Amtliche Feststellung, dass die Früchte
-
-46. Früchte von Capsicum (L.), Citrus L.,
-
-150
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-ausgenommen Citrus limon (L.)
-Osbeck. und Citrus aurantiifolia
-(Christm.) Swingle, Prunus persica
-(L.) Batsch und Punica granatum L.
-mit Ursprung in Ländern des afrikanischen Kontinents, Cabo Verde,
-St. Helena, Madagaskar, Réunion, Mauritius und Israel
-
-47. Früchte von Malus Mill
-
-916.201
-
-Spezifische Voraussetzungen
-
-a. ihren Ursprung in einem Land haben, das
-nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Massnahmen als frei von Thaumatotibia leucotreta (Meyrick) anerkannt wurde, sofern
-die nationale Pflanzenschutzorganisation
-des betreffenden Drittlandes diesen Status
-zuvor schriftlich mitgeteilt hat,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für
-pflanzengesundheitliche Massnahmen als
-frei von Thaumatotibia leucotreta (Meyrick) befunden wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik
-«Zusätzliche Erklärung» eingetragen ist,
-sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen
-Status zuvor schriftlich mitgeteilt hat,
-oder
-c. ihren Ursprung an einem Erzeugungsort
-haben, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes
-nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Massnahmen als frei von Thaumatotibia leucotreta (Meyrick) befunden wurde, und
-dass die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten und am Erzeugungsort in der Vegetationsperiode zu geeigneten Zeitpunkten
-amtliche Kontrollen durchgeführt wurden,
-einschliesslich einer visuellen Inspektion
-repräsentativer Proben der Früchte, und
-dass dabei Thaumatotibia leucotreta (Meyrick) nicht nachgewiesen wurde,
-oder
-d. einer wirksamen Kältebehandlung oder
-einer anderen wirksamen Behandlung unterzogen wurden, um sicherzustellen, dass
-sie frei sind von Thaumatotibia leucotreta
-(Meyrick); die Angaben über die Behandlung sollten in den Pflanzengesundheitszeugnissen enthalten sein, sofern die nationale Pflanzenschutzorganisation des
-betreffenden Drittlandes diese Behandlungsmethode zusammen mit einem Nachweis über ihre Wirksamkeit zuvor schriftlich mitgeteilt hat.
-Amtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem Land haben, das
-nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Massnahmen als frei von Enarmonia prunivora
-Walsh, Grapholita inopinata Heinrich und
-
-151
-
-916.201
-
-Waren
-
-48. Früchte von Malus Mill. und Pyrus L.
-
-152
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-Rhagoletis pomonella (Walsh) anerkannt
-wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes
-diesen Status zuvor schriftlich mitgeteilt
-hat,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für
-pflanzengesundheitliche Massnahmen als
-frei von Enarmonia prunivora Walsh, Grapholita inopinata Heinrich und Rhagoletis
-pomonella (Walsh) befunden wurde, was in
-den Pflanzengesundheitszeugnissen unter
-der Rubrik «Zusätzliche Erklärung» eingetragen ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor schriftlich
-mitgeteilt hat,
-oder
-c. ihren Ursprung an einem Erzeugungsort
-haben, an dem in der Vegetationsperiode zu
-geeigneten Zeiten amtliche Kontrollen und
-Erhebungen zum Nachweis von Enarmonia
-prunivora Walsh, Grapholita inopinata
-Heinrich und Rhagoletis pomonella (Walsh)
-durchgeführt werden, einschliesslich einer
-visuellen Inspektion einer repräsentativen
-Probe der Früchte, und dass dabei die Schadorganismen nicht nachgewiesen wurden,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten,
-oder
-d. einer wirksamen Behandlung unterzogen
-wurden, um sicherzustellen, dass sie frei
-sind von Enarmonia prunivora Walsh,
-Grapholita inopinata Heinrich und Rhagoletis pomonella (Walsh); die Angaben über
-die Behandlung sollten in den Pflanzengesundheitszeugnissen enthalten sein, sofern
-die nationale Pflanzenschutzorganisation
-des betreffenden Drittlandes diese Behandlungsmethode zuvor schriftlich mitgeteilt
-hat.
-Amtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem Land haben, das
-nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Guignardia piricola (Nosa)
-Yamamoto anerkannt wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor
-schriftlich mitgeteilt hat,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-49. Früchte von Malus Mill. und Pyrus L.
-
-916.201
-
-Spezifische Voraussetzungen
-
-von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Guignardia piricola (Nosa) Yamamoto befunden wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche Erklärung» eingetragen ist, sofern die
-nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor
-schriftlich mitgeteilt hat,
-oder
-c. ihren Ursprung an einem Erzeugungsort
-haben, an dem in der Vegetationsperiode zu
-geeigneten Zeiten amtliche Kontrollen und
-Erhebungen zum Nachweis von Guignardia
-piricola (Nosa) Yamamoto durchgeführt
-werden, einschliesslich einer visuellen Inspektion einer repräsentativen Probe der
-Früchte, und dass dabei der Schadorganismus nicht nachgewiesen wurde,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten,
-oder
-d. einer wirksamen Behandlung unterzogen
-wurden, um sicherzustellen, dass sie frei sind
-von Guignardia piricola (Nosa) Yamamoto;
-die Angaben über die Behandlung sollten in
-den Pflanzengesundheitszeugnissen enthalten sein, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes
-diese Behandlungsmethode zuvor schriftlich
-mitgeteilt hat.
-Amtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem Land haben, das
-nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Tachypterellus quadrigibbus
-Say anerkannt wurde, sofern die nationale
-Pflanzenschutzorganisation des betreffenden
-Drittlandes diesen Status zuvor schriftlich
-mitgeteilt hat,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Tachypterellus quadrigibbus Say befunden
-wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche
-Erklärung» eingetragen ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor
-schriftlich mitgeteilt hat,
-oder
-
-153
-
-916.201
-
-Waren
-
-50. Früchte von Malus Mill., Prunus L.,
-Pyrus L. und Vaccinium L.
-mit Ursprung in Kanada, Mexiko
-und den USA
-
-154
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-c. ihren Ursprung an einem Erzeugungsort
-haben, an dem in der Vegetationsperiode zu
-geeigneten Zeiten amtliche Kontrollen und
-Erhebungen zum Nachweis von Tachypterellus quadrigibbus Say durchgeführt werden,
-einschliesslich einer visuellen Inspektion einer repräsentativen Probe der Früchte, und
-dass dabei der Schadorganismus nicht nachgewiesen wurde,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten,
-oder
-d. einer wirksamen Behandlung unterzogen
-wurden, um sicherzustellen, dass sie frei sind
-von Tachypterellus quadrigibbus Say; die
-Angaben über die Behandlung sollten in den
-Pflanzengesundheitszeugnissen enthalten
-sein, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diese
-Behandlungsmethode zuvor schriftlich mitgeteilt hat.
-Amtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von
-Grapholita packardi Zeller befunden wurde,
-was in den Pflanzengesundheitszeugnissen
-unter der Rubrik «Zusätzliche Erklärung»
-eingetragen ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor schriftlich mitgeteilt hat,
-oder
-b. ihren Ursprung an einem Erzeugungsort
-haben, an dem in der Vegetationsperiode zu
-geeigneten Zeiten amtliche Kontrollen und
-Erhebungen zum Nachweis von Grapholita
-packardi Zeller durchgeführt werden, einschliesslich einer Inspektion einer repräsentativen Probe der Früchte, und dass dabei der
-Schadorganismus nicht nachgewiesen wurde,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten,
-oder
-c. einer wirksamen Behandlung unterzogen
-wurden, um sicherzustellen, dass sie frei sind
-von Grapholita packardi Zeller; die Angaben
-über die Behandlung sollten in den Pflanzengesundheitszeugnissen enthalten sein,
-sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diese Behandlungsmethode zuvor schriftlich mitgeteilt hat.
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Waren
-
-Spezifische Voraussetzungen
-
-51. Pflanzen von Aegle Corrêa, Aeglopsis
-Swingle, Afraegle Engl, Atalantia
-Corrêa, Balsamocitrus Stapf, Burkillanthus Swingle, Calodendrum Thunb.,
-Choisya Kunth, Clausena Burm. f., Limonia L., Microcitrus Swingle, Murraya J. Koenig ex L., Pamburus Swingle, Severinia Ten., Swinglea Merr.,
-Triphasia Lour. und Vepris Comm.,
-ausgenommen Früchte (aber mit Samen); sowie Samen von Citrus L., Fortunella Swingle, Poncirus Raf. und ihren Hybriden, mit Ursprung in
-Drittländern
-52. Pflanzen von Casimiroa La Llave,
-Choisya Kunth, Clausena Burm. f.,
-Murraya J. Koenig ex L., Vepris
-Comm, Zanthoxylum L., ausgenommen Früchte und Samen
-
-Amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in einem Land haben, das vom BLW
-als frei von Candidatus Liberibacter africanus,
-Candidatus Liberibacter americanus und
-Candidatus Liberibacter asiaticus anerkannt ist.
-
-53. Pflanzen von Aegle Corrêa, Aeglopsis
-Swingle, Afraegle Engl., Amyris P.
-Browne, Atalantia Corrêa, Balsamocitrus Stapf, Choisya Kunth, Citropsis
-Swingle & Kellerman, Clausena Burm.
-f., Eremocitrus Swingle, Esenbeckia
-Kunth., Glycosmis Corrêa, Limonia L.,
-Merrillia Swingle, Microcitrus Swingle,
-
-Amtliche Feststellung, dass
-a. die Pflanzen ihren Ursprung in einem Land
-haben, in Trioza erytreae Del Guercio bekanntermassen nicht vorkommt,
-oder
-b. die Pflanzen ihren Ursprung in einem
-Gebiet haben, das von der nationalen Pflanzenschutzorganisation nach einschlägigen
-Internationalen Standards für phytosanitäre
-Massnahmen als frei von Trioza erytreae
-Del Guercio befunden wurde, was in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-c. die Pflanzen an einem Erzeugungsort
-gestanden haben, der bei der nationalen
-Pflanzenschutzorganisation im Ursprungsland registriert ist und von dieser überwacht
-wird,
-und
-an dem die Anbaufläche für die Pflanzen
-physisch vollständig gegen die Einschleppung von Trioza erytreae
-Del Guercio geschützt war,
-und
-an dem während der letzten abgeschlossenen Vegetationsperiode vor der Verbringung zu geeigneten Zeitpunkten zwei amtliche Kontrollen durchgeführt wurden, bei
-denen auf der Fläche und in einem Umkreis
-von mindestens 200 m keine Anzeichen von
-Trioza erytreae Del Guercio festgestellt
-wurden.
-Amtliche Feststellung, dass:
-a. die Pflanzen ihren Ursprung in einem Land
-haben, in dem ein Auftreten von Diaphorina citri Kuway nicht bekannt ist,
-oder
-b. die Pflanzen ihren Ursprung in einem von
-Diaphorina citri Kuwayana freien Gebiet
-haben, das von der nationalen Pflanzen-
-
-155
-
-916.201
-
-Waren
-
-Murraya J. Koenig ex L., Naringi
-Adans., Pamburus Swingle, Severinia
-Ten., Swinglea Merr., Tetradium Lour.,
-Toddalia Juss., Triphasia Lour., Vepris
-Comm., Zanthoxylum L., ausgenommen
-Früchte und Samen, mit Ursprung in
-Drittländern
-54. Pflanzen von Microcitrus Swingle,
-Naringi Adans. und Swinglea Merr.,
-ausgenommen Früchte und Samen
-
-55. Pflanzen von Crataegus L., zum Anpflanzen bestimmt, ausser Samen,
-mit Ursprung in Ländern, in denen
-das Auftreten von Phyllosticta solitaria Ell. & Ev. bekannt ist
-56. Pflanzen von Malus Mill. und Pyrus L.,
-zum Anpflanzen bestimmt, ausser Samen, mit Ursprung in Ländern, in denen
-das Auftreten der betreffenden besonders gefährlichen Schadorganismen
-bei den diesbezüglichen Gattungen bekannt ist.
-Die betreffenden besonders gefährlichen Schadorganismen sind:
-– bei Malus Mill.:
-– Phyllosticta solitaria Ell. & Ev.;
-– bei Pyrus L.:
-– Phyllosticta solitaria Ell. & Ev.;
-57. Pflanzen von Fragaria L., zum Anpflanzen bestimmt, ausser Samen, mit
-Ursprung in Ländern, in denen das Auftreten der betreffenden besonders gefährlichen Schadorganis-men bekannt
-ist.
-Die betreffenden besonders gefährlichen
-
-156
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-schutzorganisation nach den einschlägigen
-Internationalen Standards für phytosanitäre
-Massnahmen anerkannt wurde das und in
-dem Pflanzengesundheitszeugnis unter der
-Rubrik «Zusätzliche Erklärung» eingetragen ist.
-Amtliche Feststellung, dass die Pflanzen
-a. ihren Ursprung in einem Land haben, das
-nach einschlägigen Internationalen Standards für phytosanitäre Massnahmen als
-frei von Xanthomonas citri pv. citri und
-Xanthomonas fuscans pv. aurantifolii anerkannt wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Landes
-diesen Status schriftlich mitgeteilt hat,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den
-einschlägigen Internationalen Standards für
-phytosanitäre Massnahmen als frei von
-Xanthomonas citri pv. citri und Xanthomonas fuscans pv. aurantifolii befunden wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche Erklärung» eingetragen ist, sofern die nationale
-Pflanzenschutzorganisation des betreffenden Drittlstaates diesen Status schriftlich
-mitgeteilt hat.
-Amtliche Feststellung, dass an Pflanzen auf der
-Anbaufläche seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Phyllosticta solitaria Ell. & Ev.
-festgestellt wurden.
-Amtliche Feststellung, dass auf der Anbaufläche seit Beginn der letzten abgeschlossenen
-Vegetationsperiode keine Anzeichen von
-Krankheiten festgestellt wurden, die durch die
-betreffenden besonders gefährlichen Schadorganismen verursacht wurden.
-
-Amtliche Feststellung, dass
-a. die Pflanzen, ausser aus Samen erwachsenes Pflanzgut,
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter
-Linie von Material stammen, das unter
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-Schadorganismen sind:
-– Strawberry witches’ broom phytoplasm
-
-58. Pflanzen von Fragaria L., zum Anpflanzen bestimmt, ausser Samen
-59. Pflanzen von Malus Mill., zum Anpflanzen bestimmt, ausser Samen, mit
-Ursprung in Ländern, in denen das Auftreten der betreffenden besonders gefährlichen Schadorganis-men an Malus
-Mill. bekannt ist.
-Die betreffenden besonders gefährlichen
-Schadorganismen sind:
-– Cherry rasp leaf virus
-– Tomato ringspot virus
-
-916.201
-
-Spezifische Voraussetzungen
-
-geeigneten Bedingungen gehalten wurde
-und einem amtlichen Test auf zumindest
-die betreffenden besonders gefährlichen
-Schadorganismen unter Verwendung
-von geeigneten Indikatorpflanzen oder
-gleichwertigen Verfahren unterzogen
-wurde und sich dabei als frei von diesen
-besonders gefährlichen Schadorganismen erwiesen hat,
-oder
-– in direkter Linie von Material stammen,
-das unter geeigneten Bedingungen gehalten wird und während der letzten drei
-abgeschlossenen Vegetationsperioden
-mindestens einmal einem amtlichen
-Test auf zumindest die betreffenden besonders gefährlichen Schadorganismen
-unter Verwendung von geeigneten Indikatorpflanzen oder gleichwertigen Verfahren unterzogen wurde und sich dabei
-als frei von diesen besonders gefährlichen Schadorganismen erwiesen hat,
-b. an Pflanzen auf der Anbaufläche oder an
-anfälligen Pflanzen in der unmittelbaren
-Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Krankheiten festgestellt wurden, die durch die betreffenden besonders
-gefährlichen Schadorganismen verursacht
-werden.
-Amtliche Feststellung, dass die Pflanzen ihren
-Ursprung in einem Gebiet haben, das als frei
-von Anthonomus signatus Say und Anthonomus
-bisignifer Schenkling bekannt ist.
-Amtliche Feststellung, dass
-a. die Pflanzen
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter
-Linie von Material stammen, das unter
-geeigneten Bedingungen gehalten wurde
-und einem amtlichen Test auf zumindest
-die betreffenden besonders gefährlichen
-Schadorganismen unter Verwendung
-von geeigneten Indikatorpflanzen oder
-gleichwertigen Verfahren unterzogen
-wurde und sich dabei als frei von solchen besonders gefährlichen Schadorganismen erwiesen hat,
-oder
-– in direkter Linie von Material stammen,
-das unter geeigneten Bedingungen gehalten wird und während der letzten drei
-abgeschlossenen Vegetationsperioden
-mindestens einmal einem amtlichen
-Test auf zumindest die betreffenden be-
-
-157
-
-916.201
-
-Waren
-
-60. Pflanzen von Prunus L., zum Anpflanzen bestimmt,
-a. mit Ursprung in Ländern, in denen
-das Auftreten der betreffenden besonders gefährlichen Schadorganismen an Prunus L. bekannt ist
-b. ausser Samen, mit Ursprung in Ländern, in denen das Auftreten der betreffenden besonders gefährlichen
-Schadorganismen bekannt ist,
-c. ausser Samen, mit Ursprung in aussereuropäischen Ländern, in denen
-das Auftreten der massgeblichen besonders gefährlichen Schadorganismen bekannt ist.
-Die betreffenden besonders gefährlichen
-Schadorganismen sind:
-– für den unter Buchstabe a. genannten Fall:
-– Tomato ringspot virus;
-– für den unter Buchstabe b. genannten Fall:
-– Cherry rasp leaf virus,
-– Peach mosaic virus,
-– American plum line pattern virus.
-
-61. Pflanzen von Rubus L., zum Anpflanzen
-bestimmt,
-a. mit Ursprung in Ländern, in denen
-das Auftreten der betreffenden besonders gefährlichen Schadorganismen an Rubus L. bekannt ist
-
-158
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-sonders gefährlichen Schadorganismen
-unter Verwendung von geeigneten Indikatorpflanzen oder gleichwertigen Verfahren unterzogen wurde und sich dabei
-als frei von diesen besonders gefährlichen Schadorganismen erwiesen hat;
-b. an Pflanzen auf der Anbaufläche oder an
-anfälligen Pflanzen in der unmittelbaren
-Umgebung seit Beginn der letzten drei abgeschlossenen Vegetationsperioden keine
-Anzeichen von Krankheiten festgestellt
-wurden, die durch die betreffenden besonders gefährlichen Schadorganismen verursacht werden.
-Amtliche Feststellung, dass
-a. die Pflanzen
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt wurden, das voraussetzt, dass sie in direkter
-Linie von Material stammen, das unter
-geeigneten Bedingungen erhalten wurde
-und mit geeigneten Indikatorpflanzen oder gleichwertigen Verfahren amtlichen Tests, zumindest auf die betreffenden besonders gefährlichen Schadorganismen, unterzogen wurde und sich
-dabei als frei von diesen besonders gefährlichen Schadorganismen erwiesen
-hat,
-oder
-– in direkter Linie von Material stammen,
-das unter geeigneten Bedingungen gehalten wird und während der letzten drei
-abgeschlossenen Vegetationsperioden
-unter Verwendung von geeigneten Indikatorpflanzen oder gleichwertigen Verfahren amtlichen Tests, zumindest auf
-den betreffenden besonders gefährlichen
-Schadorganismus, unterzogen wurde
-und sich dabei als frei von diesem besonders gefährlichen Schadorganismus
-erwiesen hat;
-b. an Pflanzen auf der Anbaufläche oder an
-anfälligen Pflanzen in der unmittelbaren
-Umgebung seit Beginn der letzten drei abgeschlossenen Vegetationsperioden keine
-Anzeichen von Krankheiten festgestellt
-wurden, die durch die betreffenden besonders gefährlichen Schadorganismen verursacht werden.
-a. Pflanzen sind frei von Blattläusen einschliesslich ihrer Eier;
-und
-b. Amtliche Feststellung, dass
-aa.
-die Pflanzen
-– entweder im Rahmen eines Zertifizierungssystems amtlich anerkannt
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-b. ausser Samen, mit Ursprung in Ländern, in denen das Auftreten der betreffenden besonders gefährlichen
-Schadorganismen bekannt ist
-Die betreffenden besonders gefährlichen
-Schadorganismen sind:
-– für den unter Buchstabe a)
-genannten Fall:
-– Tomato ringspot virus
-– Black raspberry latent virus
-– für den unter Buchstabe b)
-genannten Fall:
-– Raspberry leaf curl virus
-– Cherry rasp leaf virus
-
-62. Knollen von Solanum tuberosum L. mit
-Ursprung in Ländern, in denen das Auftreten von Synchytrium endobioticum
-(Schilbersky) Percival bekannt ist
-
-63. Knollen von Solanum tuberosum L.
-
-916.201
-
-Spezifische Voraussetzungen
-
-wurden, das voraussetzt, dass sie in
-direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und mit geeigneten Indikatorpflanzen oder
-gleichwertigen Verfahren amtlichen
-Tests, zumindest auf die betreffenden besonders gefährlichen Schadorganismen, unterzogen wurde und
-sich dabei als frei von diesen besonders gefährlichen Schadorganismen
-erwiesen hat
-oder
-– in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und während
-der letzten drei abgeschlossenen Vegetationsperioden mit geeigneten Indikatorpflanzen oder gleichwertigen
-Verfahren amtlichen Tests, zumindest auf die betreffenden besonders
-gefährlichen Schadorganismen, unterzogen wurde und sich dabei als
-frei von diesen besonders gefährlichen Schadorganismen erwiesen hat;
-bb. an Pflanzen auf der Anbaufläche oder
-an anfälligen Pflanzen in der unmittelbaren
-Umgebung seit Beginn der letzten drei abgeschlossenen Vegetationsperioden keine
-Anzeichen von Krankheiten festgestellt
-wurden, die durch die betreffenden besonders gefährlichen Schadorganismen verursacht werden.
-Amtliche Feststellung, dass
-a. die Knollen ihren Ursprung in Gebieten haben, die als frei von Synchytrium endobioticum (Schilbersky) Percival (alle Rassen
-ausser Rasse 1, der gewöhnlichen europäischen Rasse) bekannt sind, und seit Beginn
-eines angemessenen Zeitraums weder auf
-der Anbaufläche noch in deren unmittelbarer Umgebung Anzeichen von Synchytrium
-endobioticum (Schilbersky) Percival festgestellt wurden
-oder
-b. im Ursprungsland Vorschriften eingehalten
-wurden, die zur Bekämpfung von Synchytrium endobioticum (Schilbersky) Percival, vom BLW anerkannt worden sind.
-Amtliche Feststellung, dass
-a. die Knollen ihren Ursprung in Ländern
-haben, die als frei von Clavibacter sepedonicus Li et al. bekannt sind,
-oder
-b. im Ursprungsland Vorschriften eingehalten
-wurden, die zur Bekämpfung von Clavi-
-
-159
-
-916.201
-
-Waren
-
-64. Knollen von Solanum tuberosum L.,
-zum Anpflanzen bestimmt
-
-160
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-bacter sepedonicus Li et al. vom BLW anerkannt worden sind.
-Amtliche Feststellung, dass sie als frei von
-Globodera rostochiensis (Wollenweber)
-Behrens und Globodera pallida (Stone) Behrens bekannt sind
-und
-a. die Knollen entweder ihren Ursprung in
-Gebieten haben, in denen das Auftreten von
-Ralstonia pseudosolanacearum Safni, Cleenwerck, de Vos, Fegan, Sly & Kappler und
-Ralstonia solanacearum (Smith) Yabuuchi
-et al. nicht bekannt ist,
-oder
-die Knollen in Gebieten, in denen das
-Auftreten von Ralstonia pseudosolanacearum Safni, Cleenwerck, de Vos, Fegan, Sly
-& Kappler oder Ralstonia solanacearum
-(Smith) Yabuuchi et al. bekannt ist, von
-einer Anbaufläche stammen, die infolge der
-Anwendung eines vom BLW anerkannten
-Verfahrens zur Tilgung von Ralstonia
-pseudosolanacearum Safni, Cleenwerck, de
-Vos, Fegan, Sly & Kappler und Ralstonia
-solanacearum (Smith) Yabuuchi et al. sich
-als frei von Ralstonia solanacearum
-(Smith) Yabuuchi et al. erwiesen hat oder
-als frei davon gilt,
-und
-b. die Knollen entweder ihren Ursprung in
-Gebieten haben, in denen das Auftreten von
-Meloidogyne chitwoodi Golden et al. (alle
-Populationen) und Meloidogyne fallax
-Karssen nicht bekannt ist,
-oder in Gebieten, in denen das Auftreten
-von Meloidogyne chitwoodi Golden et al.
-(alle Populationen) und Meloidogyne fallax
-Karssen bekannt ist,
-– die Knollen entweder von einer Anbaufläche stammen, die sich bei einer jährlichen Untersuchung der Wirtskulturen
-durch visuelle Inspektion der Wirtspflanzen zu angemessenen Zeitpunkten
-sowie durch visuelle Inspektion sowohl
-äusserlich als auch bei Aufschneiden der
-Knollen von auf der Anbaufläche wachsenden Kartoffeln nach der Ernte als frei
-von Meloidogyne chitwoodi Golden et
-al. (alle Populationen) und Meloidogyne
-fallax Karssen erwiesen hat,
-oder
-– nach der Ernte zufällige Proben der
-Knollen genommen und entweder nach
-einer geeigneten Methode zur Induzierung von Symptomen auf das Auftreten
-von Symptomen untersucht oder Laboruntersuchungen sowie visuellen Inspek-
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-65. Knollen von Solanum tuberosum L.,
-nicht zum Anpflanzen bestimmt
-
-66. Knollen von Solanum tuberosum L.
-
-67. Pflanzen von Capsicum annuum L.,
-Solanum lycopersicum L., Musa L.,
-Nicotiana L. und Solanum melongena
-L., zum Anpflanzen bestimmt, ausser
-Samen, mit Ursprung in Ländern, in denen das Auftreten von Ralstonia pseudosolanacearum Safni, Cleenwerck, de
-Vos, Fegan, Sly & Kappler oder Ralstonia solanacearum (Smith) Yabuuchi et
-al. bekannt ist
-
-68. Pflanzen von Solanum lycopersicum L.
-und Solanum melongena L., ausgenommen Früchte und Samen
-
-916.201
-
-Spezifische Voraussetzungen
-
-tionen sowohl äusserlich als auch durch
-Aufschneiden der Knollen zu angemessenen Zeitpunkten und auf jeden Fall
-bei der Verschliessung der Verpackungen oder Behälter vor dem Inverkehrbringen unterzogen wurden und keine
-Anzeichen von Meloidogyne chitwoodi
-Golden et al. (alle Populationen) und
-Meloidogyne fallax Karssen festgestellt
-wurden.
-Amtliche Feststellung, dass die Knollen ihren
-Ursprung in Gebieten haben, in denen das
-Auftreten von Ralstonia pseudosolanacearum
-Safni, Cleenwerck, de Vos, Fegan, Sly &
-Kappler und Ralstonia solanacearum (Smith)
-Yabuuchi et al. nicht bekannt ist.
-Amtliche Feststellung, dass
-a. die Knollen ihren Ursprung in einem Land
-haben, in dem das Auftreten von Tecia solanivora (Povolný) nicht bekannt ist; oder
-b. die Knollen ihren Ursprung in einem Gebiet
-haben, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen
-Internationalen Standards für phytosanitäre
-Massnahmen als frei von Tecia solanivora
-(Povolný) anerkannt wurde.
-Amtliche Feststellung, dass
-a. die Pflanzen ihren Ursprung in Gebieten
-haben, die sich als frei von Ralstonia pseudosolanacearum Safni, Cleenwerck, de
-Vos, Fegan, Sly & Kappler und Ralstonia
-solanacearum (Smith) Yabuuchi et al. erwiesen haben, oder
-b. an den Pflanzen auf der Anbaufläche seit
-Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Ralstonia
-pseudosolanacearum Safni, Cleenwerck, de
-Vos, Fegan, Sly & Kappler und Ralstonia
-solanacearum (Smith) Yabuuchi et al. festgestellt wurden.
-Amtliche Feststellung, dass die Pflanzen
-a. ihren Ursprung in einem Land haben, das
-nach einschlägigen Internationalen Standards für phytosanitäre Massnahmen als
-frei von Keiferia lycopersicella (Walsingham) anerkannt wurde,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den
-einschlägigen Internationalen Standards für
-phytosanitäre Massnahmen als frei von Keiferia lycopersicella (Walsingham) befunden
-wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche
-Erklärung» eingetragen ist.
-
-161
-
-916.201
-
-Landwirtschaftliche Produktion
-
-Waren
-
-Spezifische Voraussetzungen
-
-69. Früchte von Solanum lycopersicum L.
-und Solanum melongena L.
-
-Amtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem Land haben, das
-nach einschlägigen Internationalen Standards für phytosanitäre Massnahmen als
-frei von Keiferia lycopersicella (Walsingham) anerkannt wurde,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den
-einschlägigen Internationalen Standards für
-phytosanitäre Massnahmen als frei von Keiferia lycopersicella (Walsingham) befunden
-wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche
-Erklärung» eingetragen ist,
-oder
-c. ihren Ursprung an einem Erzeugungsort
-haben, der von der nationalen Pflanzenschutzorganisation im Ursprungsland bei
-amtlichen Kontrollen und Erhebungen, die
-in den drei Monaten vor der Ausfuhr
-durchgeführt wurden, als frei von Keiferia
-lycopersicella (Walsingham) befunden
-wurde, was in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche
-Erklärung» eingetragen ist.
-Aamtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem Land haben, das
-nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Massnahmen als frei von Neoleucinodes elegantalis (Guenée) anerkannt wurde, sofern die
-nationale Pflanzenschutzorganisation des
-betreffenden Drittlandes diesen Status zuvor schriftlich mitgeteilt hat,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für
-pflanzengesundheitliche Massnahmen als
-frei von Neoleucinodes elegantalis
-(Guenée) befunden wurde, was in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» eingetragen ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor schriftlich
-mitgeteilt hat,
-oder
-c. ihren Ursprung an einem Erzeugungsort
-haben, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes
-nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Mas-
-
-70. Früchte von Capsicum annuum L.,
-Solanum aethiopicum L., Solanum lycopersicum L. und Solanum melongena L.
-
-162
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-71. Früchte von Solanaceae mit Ursprung
-in Australien, Amerika und Neuseeland
-
-916.201
-
-Spezifische Voraussetzungen
-
-snahmen als frei von Neoleucinodes elegantalis (Guenée) befunden wurde, und dass
-am Erzeugungsort in der Vegetationsperiode zu geeigneten Zeitpunkten amtliche
-Kontrollen durchgeführt wurden, einschliesslich einer Inspektion repräsentativer
-Proben der Früchte, und dass dabei Neoleucinodes elegantalis (Guenée) nicht nachgewiesen wurde
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten,
-oder
-d. ihren Ursprung auf einer insektensicheren
-Anbaufläche haben, die von der nationalen
-Pflanzenschutzorganisation des Ursprungslandes auf der Grundlage von amtlichen
-Kontrollen und Erhebungen, die in den drei
-Monaten vor der Ausfuhr durchgeführt
-wurden, als frei von Neoleucinodes elegantalis (Guenée) befunden wurde,
-und
-die Pflanzengesundheitszeugnisse Informationen für die Rückverfolgung enthalten.
-Amtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem Land haben, das
-nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Massnahmen als frei von Bactericera cockerelli
-(Sulc.) anerkannt wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes diesen Status zuvor
-schriftlich mitgeteilt hat,
-oder
-b. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für
-pflanzengesundheitliche Massnahmen als
-frei von Bactericera cockerelli (Sulc.) befunden wurde, was in den Pflanzengesundheitszeugnisse unter der Rubrik «Zusätzliche Erklärung» eingetragen ist, sofern die
-nationale Pflanzenschutzorganisation des
-betreffenden Drittlandes diesen Status zuvor schriftlich mitgeteilt hat,
-oder
-c. ihren Ursprung an einem Erzeugungsort
-haben, an dem sowie in dessen unmittelbarer Umgebung in den drei Monaten vor der
-Ausfuhr amtliche Kontrollen und Erhebungen zum Nachweis von Bactericera
-cockerelli (Sulc.) sowie wirksame Behandlungen durchgeführt werden, um sicherzustellen, dass er frei von dem Schadorganismus ist, und an dem vor der Ausfuhr
-repräsentative Proben der Früchte unter-
-
-163
-
-916.201
-
-Waren
-
-72. Pflanzen von Dendranthema (DC.) Des
-Moul., Dianthus L. und Pelargonium
-l’Hérit. ex Ait., ausser Samen
-
-73. Pflanzen von Dendranthema (DC.) Des
-Moul. und Solanum lycopersicum L.,
-zum Anpflanzen bestimmt, ausser Samen
-
-164
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-sucht wurden,
-und
-dass die Pflanzengesundheitszeugnisse
-Informationen für die Rückverfolgung enthalten,
-oder
-d. ihren Ursprung auf einer insektensicheren
-Anbaufläche haben, die von der nationalen
-Pflanzenschutzorganisation des Ursprungslandes auf der Grundlage von amtlichen
-Kontrollen und Erhebungen, die in den drei
-Monaten vor der Ausfuhr durchgeführt
-wurden, als frei von Bactericera cockerelli
-(Sulc.) befunden wurde,
-und
-dass die Pflanzengesundheitszeugnisse
-Informationen für die Rückverfolgung enthalten.
-Amtliche Feststellung, dass
-a. die Pflanzen ihren Ursprung in einem von
-Spodoptera eridania (Cramer), Spodoptera
-frugiperda Smith und Spodoptera litura
-(Fabricius) freien Gebiet haben, das von der
-nationalen Pflanzenschutzorganisation nach
-den einschlägigen Internationalen Standards
-für phytosanitäre Massnahmen anerkannt
-wurde,
-oder
-b. auf der Anbaufläche seit Beginn der letzten
-abgeschlossenen Vegetationsperiode keine
-Anzeichen von Spodoptera eridania (Cramer), Spodoptera frugiperda Smith oder
-Spodoptera litura (Fabricius) festgestellt
-wurden,
-oder
-c. die Pflanzen einer geeigneten Behandlung
-zum Schutz vor diesen Organismen unterzogen wurden.
-Amtliche Feststellung, dass
-a. die Pflanzen ununterbrochen in einem Land
-gestanden haben, das frei von Chrysanthemum stem necrosis virus ist,
-oder
-b. die Pflanzen ununterbrochen in einem
-Gebiet gestanden haben, das von der nationalen Pflanzenschutzorganisation des Ausfuhrlandes nach den einschlägigen Internationalen Standards für phytosanitäre
-Massnahmen als frei von Chrysanthemum
-stem necrosis virus anerkannt wurde,
-oder
-c. die Pflanzen ununterbrochen an einem Ort
-der Erzeugung gestanden haben, für den die
-Freiheit von Chrysanthemum stem necrosis
-virus festgestellt und dies durch amtliche
-Kontrollen und gegebenenfalls Testungen
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-74. Pflanzen von Pelargonium
-L’Hérit. ex Ait., zum Anpflanzen bestimmt, ausser Samen, mit Ursprung in
-Ländern, in denen das Auftreten von
-Tomato ringspot virus bekannt ist
-a. in denen das Auftreten von Xiphinema americanum Cobb sensu stricto oder anderer Vektoren von Tomato ringspot virus nicht bekannt ist;
-b. in denen das Auftreten von Xiphinema americanum Cobb sensu stricto oder anderer Träger von Tomato
-ringspot virus bekannt ist
-
-75. Pflanzen von krautigen Arten, zum
-Anpflanzen bestimmt, ausser
-– Zwiebeln,
-– Kormi,
-– Pflanzen der Familie Poaceae,
-– Rhizomen,
-– Samen,
-– Knollen,
-mit Ursprung in Ländern, in denen das
-Auftreten von Liriomyza sativae
-Blanchard und Amauromyza maculosa
-(Malloch) bekannt ist
-
-916.201
-
-Spezifische Voraussetzungen
-
-überprüft wurde.
-Amtliche Feststellung, dass die Pflanzen
-a. unmittelbar von Anbauflächen stammen,
-die als frei von Tomato ringspot virus bekannt sind,
-oder
-b. höchstens die F4-Generation von Mutterpflanzen sind, die sich bei amtlich anerkannten Virustests als frei von Tomato
-ringspot virus erwiesen haben;
-amtliche Feststellung, dass die Pflanzen
-a. unmittelbar von Anbauflächen stammen,
-bei denen Boden und Pflanzen als frei von
-Tomato ringspot virus bekannt sind,
-oder
-b. höchstens die F2-Generation von Mutterpflanzen sind, die sich bei amtlich anerkannten Virustests als frei von Tomato
-ringspot virus erwiesen haben.
-Amtliche Feststellung, dass die Pflanzen in
-Baumschulen angezogen wurden und
-a. ihren Ursprung in einem Gebiet haben, das
-im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den einschlägigen internationalen Normen für
-Pflanzenschutzmassnahmen als frei von Liriomyza sativae Blanchard und Amauromyza maculosa (Malloch) befunden wurde und in den
-Pflanzengesundheitszeugnissen unter der
-Rubrik «Zusätzliche Erklärung» aufgeführt
-ist,
-oder
-b. ihren Ursprung an einem Erzeugungsort
-haben, der im Ausfuhrland vom nationalen
-Pflanzenschutzdienst dieses Landes gemäss
-den einschlägigen internationalen Normen
-für Pflanzenschutzmassnahmen als frei von
-Liriomyza sativae Blanchard und Amauromyza maculosa (Malloch) befunden wurde und in den Pflanzengesundheitszeugnissen unter der Rubrik «Zusätzliche
-Erklärung» aufgeführt ist und bei amtlichen
-Kontrollen, die in den drei Monaten vor der
-Ausfuhr mindestens einmal monatlich
-durchgeführt wurden, als frei von Liriomyza
-sativae Blanchard und Amauromyza maculosa (Malloch) befunden wurde,
-oder
-c. unmittelbar vor der Ausfuhr einer geeigneten Behandlung gegen Liriomyza sativae
-Blanchard und Amauromyza maculosa
-(Malloch) unterzogen, amtlich untersucht
-und als frei von Liriomyza sativae
-Blanchard und Amauromyza maculosa
-(Malloch) befunden wurden. Einzelheiten
-
-165
-
-916.201
-
-Waren
-
-76. Schnittblumen von
-Dendranthema (DC) Des. Moul., Dianthus L., Gypsophila L. und Solidago L.,
-und Blattgemüse von Apium graveolens
-L. und Ocimum L.
-
-77. Im Freiland gezogene, bewurzelte
-Pflanzen, eingepflanzt oder zum Anpflanzen bestimmt
-
-78. Kultursubstrat, das Pflanzen anhaftet
-oder beigefügt ist und der Erhaltung der
-Lebensfähigkeit der Pflanzen dient, mit
-Ausnahme des sterilen Substrats von Invitro-Pflanzen, mit Ursprung in Drittländern
-
-166
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-der Behandlung sind in den Pflanzengesundheitszeugnissen aufzuführen
-oder
-d. von Pflanzenmaterial (Explantat) stammen,
-das frei ist von Liriomyza sativae Blanchard
-und Amauromyza maculosa (Malloch), in
-einem sterilen Medium in vitro unter sterilen Bedingungen gezüchtet werden, die einen Befall mit Liriomyza sativae Blanchard
-und Amauromyza maculosa (Malloch) ausschliessen und in durchsichtigen Behältern
-unter sterilen Bedingungen verschickt werden.
-Amtliche Feststellung, dass die Schnittblumen
-und das Blattgemüse
-– ihren Ursprung in einem Gebiet haben, das
-frei von Liriomyza sativae Blanchard und
-Amauromyza maculosa (Malloch) ist,
-oder
-– unmittelbar vor der Ausfuhr amtlich untersucht und als frei von Liriomyza sativae
-Blanchard und Amauromyza maculosa
-(Malloch) befunden worden sind.
-Amtliche Feststellung, dass
-a. der Erzeugungsort bekanntermassen frei
-von Clavibacter sepedonicus Li et al. und
-Synchytrium endobioticum (Schilbersky)
-Percival ist
-und
-b. die Pflanzen ihren Ursprung auf einer
-Anbaufläche haben, die bekanntermassen
-frei von Globodera pallida (Stone) Behrens
-und Globodera rostochiensis (Wollenweber) Behrens ist.
-Amtliche Feststellung, dass
-a. das Kultursubstrat bei der Einpflanzung der
-damit verbundenen Pflanzen
-i) frei von Erde und organischen Stoffen
-war und nicht zuvor zum Pflanzenanbau
-oder für landwirtschaftliche Zwecke
-verwendet wurde
-oder
-ii) sich vollständig aus Torf oder Fasern
-von Cocos nucifera L. zusammensetzte
-und nicht zuvor zum Pflanzenanbau oder für landwirtschaftliche Zwecke verwendet wurde
-oder
-iii) einer wirksamen Behandlung unterzogen wurde, um sicherzustellen, dass es
-frei von Schadorganismen ist; die Angaben über die Behandlung sollten unter
-der Rubrik «Zusätzliche Erklärung» in
-die Pflanzengesundheitszeugnisse eingetragen werden,
-und
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-79. Zwiebeln, Kormi, Rhizome und Knollen, zum Anpflanzen bestimmt, ausgenommen Knollen von Solanum tuberosum, mit Ursprung in Drittländern
-80. Knollen von Solanum tuberosum mit
-Ursprung in Drittländern
-81. Wurzel- und Knollengemüse
-mit Ursprung in Drittländern
-82. Maschinen und Fahrzeuge, die für
-land- oder forstwirtschaftliche Zwecke
-genutzt wurden, eingeführt aus Drittländern
-83. Pflanzen von Beta vulgaris L., zum
-Anpflanzen bestimmt, ausser Samen
-
-84. Pflanzen, zum Anpflanzen bestimmt,
-ausser
-– Zwiebeln,
-– Kormi,
-– Rhizomen,
-– Samen,
-– Knollen
-
-916.201
-
-Spezifische Voraussetzungen
-
-in allen zuvor genannten Fällen unter
-geeigneten Bedingungen gelagert und
-erhalten wurde, um es von Schadorganismen freizuhalten,
-und
-b. seit der Einpflanzung
-i) geeignete Massnahmen getroffen wurden, um das Kultursubstrat von Schadorganismen freizuhalten, mindestens
-durch
-– physische Isolierung des Kultursubstrats von Erde und anderen möglichen Befallsquellen
-– Hygienemassnahmen
-– Verwendung von Wasser, das frei
-von Schadorganismen ist,
-oder
-ii) in den zwei Wochen vor der Ausfuhr
-das Kultursubstrat gegebenenfalls einschliesslich Erde mit schadorganismusfreiem Wasser komplett abgespült wurde; es kann eine Umpflanzung in
-Kultursubstrat vorgenommen werden,
-das den Anforderungen unter Buchstabe
-a genügen muss. Es sind geeignete Bedingungen aufrechtzuerhalten, um das
-Kultursubstrat gemäss Buchstabe b von
-Schadorganismen freizuhalten.
-Amtliche Feststellung, dass die Sendung bzw.
-Partie höchstens 1 Gewichtsprozent Erde und
-Kultursubstrat enthalten darf.
-Amtliche Feststellung, dass die Sendung bzw.
-Partie höchstens 1 Gewichtsprozent Erde und
-Kultursubstrat enthalten darf.
-Amtliche Feststellung, dass die Sendung bzw.
-Partie höchstens 1 Gewichtsprozent Erde und
-Kultursubstrat enthalten darf.
-Amtliche Feststellung, dass die Maschinen
-oder Fahrzeuge gereinigt wurden und frei von
-Erde und Pflanzenresten sind.
-Amtliche Feststellung, dass auf der Anbaufläche seit Beginn der letzten abgeschlossenen
-Vegetationsperiode keine Anzeichen von Beet
-curly top virus (aussereuropäische Isolate)
-festgestellt worden sind.
-Amtliche Feststellung, dass die Pflanzen in
-Baumschulen angezogen worden sind und
-a. ihren Ursprung in einem Gebiet haben, das
-im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den einschlägigen internationalen Normen für
-Pflanzenschutzmassnahmen als frei von
-Thrips palmi Karny befunden wurde und in
-
-167
-
-916.201
-
-Waren
-
-85. Schnittblumen von Orchidaceae und
-Früchte von Momordica L. und Solanum melongena L.
-
-86. Früchte von Capsicum L. mit Ursprung
-in Belize, Costa Rica, der Dominikanischen Republik, El Salvador, Guatemala, Honduras, Jamaika, Mexiko, Nicaragua, Panama, Puerto Rico, den
-Vereinigten Staaten und FranzösischPolynesien, wo das Auftreten von
-Anthonomus eugenii Cano bekannt ist
-
-168
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-den Pflanzengesundheitszeugnissen unter
-der Rubrik «Zusätzliche Erklärung» aufgeführt ist,
-oder
-b. ihren Ursprung an einem Erzeugungsort
-haben, der im Ausfuhrland vom nationalen
-Pflanzenschutzdienst dieses Landes gemäss
-den einschlägigen internationalen Normen
-für Pflanzenschutzmassnahmen als frei von
-Thrips palmi Karny befunden wurde und in
-den Pflanzengesundheitszeugnissen unter
-der Rubrik «Zusätzliche Erklärung» aufgeführt ist und bei amtlichen Kontrollen, die
-in den drei Monaten vor der Ausfuhr mindestens einmal monatlich durchgeführt
-wurden, als frei von Thrips palmi Karny
-befunden wurde,
-oder
-c. unmittelbar vor der Ausfuhr einer geeigneten Behandlung gegen Thrips palmi Karny
-unterzogen, amtlich untersucht und als frei
-von Thrips palmi Karny befunden wurden.
-Einzelheiten der Behandlung sind in den
-Pflanzengesundheitszeugnissen aufzuführen,
-oder
-d. von Pflanzenmaterial (Explantat) stammen,
-das frei ist von Thrips palmi Karny, in einem sterilen Medium in vitro unter sterilen
-Bedingungen gezüchtet werden, die einen
-Befall mit Thrips palmi Karny ausschliessen und in durchsichtigen Behältern unter
-sterilen Bedingungen verschickt werden.
-Amtliche Feststellung, dass die Schnittblumen
-und Früchte
-– ihren Ursprung in einem Land haben, das
-frei von Thrips palmi Karny ist,
-oder
-– unmittelbar vor der Ausfuhr amtlich untersucht und als frei von Thrips palmi Karny
-befunden worden sind.
-Amtliche Feststellung, dass die Früchte
-a. ihren Ursprung in einem von Anthonomus
-eugenii Cano freien Gebiet haben, das von
-der nationalen Pflanzenschutzorganisation
-nach den einschlägigen Internationalen
-Standards für phytosanitäre Massnahmen
-anerkannt wurde und in dem Pflanzengesundheitszeugnis unter der Rubrik «Zusätzliche Erklärung» eingetragen ist,
-oder
-b. ihren Ursprung an einem Erzeugungsort haben, der im Ausfuhrland von der nationalen
-Pflanzenschutzorganisation dieses Landes
-nach den einschlägigen Internationalen
-Standards für phytosanitäre Massnahmen
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-87. Pflanzen von Palmae, zum Anpflanzen
-bestimmt, ausser Samen, mit Ursprung
-in aussereuropäischen Ländern
-
-88. Bäume und Sträucher, zum Anpflanzen
-bestimmt, ausser Samen und Pflanzen in
-Gewebekultur, mit Ursprung in Ländern
-ausserhalb Europas und des Mittelmeerraums
-
-89. Laubbäume und -sträucher, zum Anpflanzen bestimmt, ausser Samen und
-Pflanzen in Gewebekultur, mit Ursprung in Ländern ausserhalb Europas
-und des Mittelmeerraums
-90. Ein- und zweijährige Pflanzen, ausser
-Poaceae, zum Anpflanzen bestimmt,
-ausser Samen, mit Ursprung in Ländern
-
-916.201
-
-Spezifische Voraussetzungen
-
-als frei von Anthonomus eugenii Cano befunden wurde und in dem Pflanzengesundheitszeugnis unter der Rubrik «Zusätzliche
-Erklärung» aufgeführt ist und bei amtlichen
-Kontrollen, die in den zwei Monaten vor
-der Ausfuhr mindestens einmal monatlich
-am Erzeugungsort und in dessen unmittelbarer Nachbarschaft durchgeführt wurden,
-als frei von Anthonomus eugenii Cano befunden wurde.
-Amtliche Feststellung, dass
-a. die Pflanzen entweder aus einem Gebiet
-stammen, das als frei von Palm lethal yellowing phytoplasma und Coconut cadangcadang viroid bekannt ist, und weder am
-Ort der Erzeugung noch in dessen unmittelbarer Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode Anzeichen dafür festgestellt wurden oder
-b. an den Pflanzen seit Beginn der letzten
-abgeschlossenen Vegetationsperiode keine
-Anzeichen für Palm lethal yellowing phytoplasma und Coconut cadang-cadang
-viroid festgestellt wurden, und dass Pflanzen am Ort der Erzeugung, die den Verdacht begründen, dass diese Krankheitserreger eingeschleppt sein könnten, an diesem
-Ort gerodet wurden und die Pflanzen einer
-geeigneten Behandlung zur Tilgung von
-Myndus crudus Van Duzee unterzogen
-wurden,
-c. Gewebekulturen von Material stammen, das
-die Bedingungen gemäss den Buchstaben a
-und b erfüllt.
-Amtliche Feststellung, dass die Pflanzen
-– sauber (d.h. frei von Pflanzenabfall) und
-frei von Blüten und Früchten sind
-– in Baumschulen angezogen wurden
-– zum geeigneten Zeitpunkt und vor der
-Ausfuhr untersucht wurden und sich dabei
-als frei von Anzeichen schädlicher Bakterien, Viren und virusähnlicher Organismen
-erwiesen haben und entweder sich als frei
-von Anzeichen schädlicher Nematoden, Insekten, Milben und Pilze erwiesen haben
-oder einer angemessenen Behandlung zur
-Tilgung solcher Organismen unterzogen
-wurden.
-Amtliche Feststellung, dass sich die Pflanzen in
-Vegetationsruhe befinden und frei von Blättern
-sind.
-Amtliche Feststellung, dass die Pflanzen
-– in Baumschulen angezogen wurden
-– frei von Pflanzenresten, Blüten und Früch-
-
-169
-
-916.201
-
-Waren
-
-ausserhalb Europas und des Mittelmeerraums
-
-91. Pflanzen von Poaceaemehrjähriger Ziergräser der Unterfamilien Bambusoideae, Panicoideae
-und der Gattungen Buchloe, Bouteloua
-Lag., Calamagrostis, Cortaderia Stapf.,
-Glyceria R. Bz., Hakonechloa Mak. ex
-Honda, Hystrix, Molinia, Phalaris L.,
-Shibataea, Spartina Schreb., Stipa L.,
-Uniola L., zum Anpflanzen bestimmt,
-ausser Samen, mit Ursprung in Ländern
-ausserhalb Europas und des Mittelmeerraums
-
-92. Auf natürliche oder künstliche Weise
-kleinwüchsig gehaltene Pflanzen, zum
-Anpflanzen bestimmt, ausser Samen,
-mit Ursprung in aussereuropäischen
-Ländern
-
-170
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-ten sind
-– vor der Ausfuhr zu geeigneten Zeitpunkten
-untersucht wurden
-und
-– sich dabei als frei von Anzeichen schädlicher Bakterien, Viren und virusähnlicher Organismen erwiesen haben
-– sich entweder als frei von Anzeichen
-schädlicher Nematoden, Insekten, Milben und Pilze erwiesen haben oder einer
-geeigneten Behandlung zur Tilgung solcher Organismen unterzogen wurden.
-Amtliche Feststellung, dass die Pflanzen
-– in Baumschulen angezogen wurden
-– frei von Pflanzenresten, Blüten und Früchten sind
-– vor der Ausfuhr zu geeigneten Zeitpunkten
-untersucht wurden
-und
-– sich dabei als frei von Anzeichen schädlicher Bakterien, Viren und virusähnlicher Organismen erwiesen haben
-– entweder sich als frei von Anzeichen
-schädlicher Nematoden, Insekten, Milben und Pilze erwiesen haben oder einer
-geeigneten Behandlung zur Tilgung solcher Organismen unterzogen wurden.
-Amtliche Feststellung, dass:
-a. die Pflanzen, einschliesslich derjenigen, die
-direkt natürlichen Lebensräumen entnommen wurden, vor dem Versand mindestens
-zwei aufeinander folgende Jahre in amtlich
-eingetragenen Baumschulen angepflanzt
-waren, gehalten und beschnitten wurden,
-die einer amtlich überwachten Kontrollregelung unterliegen,
-b. die Pflanzen bei den unter Buchstabe a.
-genannten Baumschulen
-aa. mindestens während des unter Buchstabe a) genannten Zeitraums
-– in Töpfen eingepflanzt sind, die auf
-mindestens 50 cm über dem Boden
-angebrachten Regalen stehen,
-– geeigneten Behandlungen unterzogen wurden, um sicherzustellen, dass
-sie frei von aussereuropäischen
-Rostarten sind; Wirkstoff, Konzentration und Datum der Anwendung
-dieser Behandlungen sind unter der
-Rubrik «Entseuchung und/oder Desinfizierung» in dem Pflanzengesundheitszeugnis anzugeben,
-– mindestens sechsmal jährlich in geeigneten Zeitabständen amtlich auf
-die in den Anhängen 1 und 3 genannten besonders gefährlichen
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-916.201
-
-Spezifische Voraussetzungen
-
-Schadorganismen untersucht wurden. Diese Untersuchungen, die auch
-an Pflanzen in unmittelbarer Nachbarschaft der unter Buchstabe a. genannten Baumschulen vorzunehmen
-sind, umfassen mindestens eine visuelle Inspektion jeder Rei-he des
-Feldes der Baumschule sowie eine
-visuelle Inspektion aller oberhalb
-des Kultursubstrates wachsenden
-Pflanzenteile von Stichprobe von
-mindestens 300 Pflanzen einer bestimmten Gattung, sofern die Zahl
-der Pflanzen dieser Gattung 3000
-Pflanzen nicht übersteigt, oder 10 %
-der Pflanzen, wenn es mehr als 3000
-Pflanzen dieser Gattung gibt,
-– bei diesen Inspektionen als frei von
-den unter dem vorstehenden Gedankenstrich genannten relevanten besonders gefährlichen Schadorganismen befunden wurden. Befallene
-Pflanzen sind zu beseitigen. Die übrigen Pflanzen sind gegebenenfalls
-wirksam zu behandeln und ausserdem für einen angemessenen Zeitraum zu halten und zu untersuchen,
-um sicherzustellen, dass sie von diesen besonders gefährlichen Schadorganismen frei sind,
-– entweder in unbenutztem künstlichem Kultursubstrat oder in einem
-natürlichen Kultursubstrat angepflanzt wurden, das begast oder einer geeigneten Hitzebehandlung unterzogen und bei einer
-anschliessenden Untersuchung als
-frei von Schadorganismen befunden
-wurde;
-– unter Bedingungen gehalten wurden,
-die gewährleisten, dass das Kultursubstrat weiterhin von Schadorganismen frei bleibt; ausserdem
-wurden sie innerhalb von zwei Wochen vor dem Versand:
-– geschüttelt und mit sauberem
-Wasser gewaschen, um das ursprüngliche Kultursubstrat zu
-entfernen, und dann wurzelnackt
-gehalten
-oder
-– geschüttelt und mit sauberem
-Wasser gewaschen, um das ursprüngliche Kultursubstrat zu
-entfernen, und dann in Kultursubstrat wieder angepflanzt, das
-den Bedingungen unter Buchsta-
-
-171
-
-916.201
-
-Waren
-
-93. Krautige mehrjährige Pflanzen, zum
-Anpflanzen bestimmt, ausser Samen,
-der Familien Caryophyllaceae (ausser
-Dianthus L.), Compositae (ausser
-Dendranthema [DC.] Des Moul.), Cruciferae, Leguminosae und Rosaceae
-(ausser Fragaria L.), mit Ursprung in
-Ländern ausserhalb Europas und des
-Mittelmeerraums
-
-94. Pflanzen von krautigen Arten und
-Pflanzen von Ficus L. und Hibiscus L.,
-zum Anpflanzen bestimmt, ausser
-Zwiebeln, Kormi, Rhizomen, Samen
-und Knollen, mit Ursprung in aussereuropäischen Ländern
-
-172
-
-Landwirtschaftliche Produktion
-
-Spezifische Voraussetzungen
-
-be aa. fünfter Gedankenstrich
-entspricht,
-oder
-– geeigneten Behandlungen unterzogen, um sicherzustellen, dass
-das Kultursubstrat frei von Schadorganismen ist; Wirkstoff, Konzentration und Datum der Anwendung dieser Behandlungen
-sind in dem Pflanzengesundheitszeugnis unter der Rubrik
-«Entseuchung und/oder Desinfizierung» anzugeben,
-bb. in verschlossenen Behältern verpackt
-werden, die amtlich verplombt und mit
-der Registriernummer der eingetragenen
-Baumschule versehen werden; diese
-Nummer ist unter der Rubrik «zusätzliche Erklärung» auch in dem Pflanzengesundheitszeugnis anzugeben, damit
-die Sendung identifiziert werden kann.
-Amtliche Feststellung, dass die Pflanzen
-– in Baumschulen angezogen wurden,
-– frei von Pflanzenresten, Blüten und Früchten sind,
-– vor der Ausfuhr zu geeigneten Zeitpunkten
-untersucht wurden
-und
-– sich dabei als frei von Anzeichen besonders gefährlicher Bakterien, Viren und
-virusähnlicher Organismen erwiesen
-haben
-– sich entweder als frei von Anzeichen
-besonders gefährlichen Nematoden, Insekten, Milben und Pilze erwiesen haben oder einer angemessenen Behandlung zur Tilgung solcher Organismen
-unterzogen wurden.
-Amtliche Feststellung, dass die Pflanzen
-a. ihren Ursprung in einem Gebiet haben, das
-im Ausfuhrland vom nationalen Pflanzenschutzdienst dieses Landes gemäss den einschlägigen internationalen Normen für
-Pflanzenschutzmassnahmen als frei von
-Bemisia tabaci Genn. (nicht-EU Populationen) befunden wurde und in den Pflanzengesundheitszeugnissen unter der Rubrik
-«Zusätzliche Erklärung» aufgeführt ist,
-oder
-b. ihren Ursprung an einem Erzeugungsort
-haben, der im Ausfuhrland vom nationalen
-Pflanzenschutzdienst dieses Landes gemäss
-den einschlägigen internationalen Normen
-für Pflanzenschutzmassnahmen als frei von
-Bemisia tabaci Genn. (nicht-EU Populationen) befunden wurde und in den Pflanzen-
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-95. Schnittblumen von Aster spp., Eryngium
-L., Gypsophila L., Hypericum L., Lisianthus L., Rosa L., Solidago L., Trachelium L. und Blattgemüse von Ocimum
-L., mit Ursprung in aussereuropäischen
-Ländern
-
-916.201
-
-Spezifische Voraussetzungen
-
-gesundheitszeugnissen unter der Rubrik
-«Zusätzliche Erklärung» aufgeführt ist und
-bei amtlichen Kontrollen, die in den neun
-Wochen vor der Ausfuhr mindestens einmal
-alle 3 Wochen monatlich durchgeführt
-wurden, als frei von Bemisia tabaci Genn.
-(nicht-EU Populationen) befunden wurde,
-oder
-c. in Fällen, in denen Bemisia tabaci Genn.
-(nicht-EU Populationen) am Erzeugungsort
-festgestellt wurde, die Pflanzen an diesem
-Erzeugungsort aufbewahrt oder erzeugt und
-einer geeigneten Behandlung unterzogen
-wurden, um zu gewährleisten, dass sie frei
-von Bemisia tabaci Genn. (nicht-EU Populationen) sind, und dieser Erzeugungsort anschliessend bei amtlichen Kontrollen, die in
-den neun Wochen vor der Ausfuhr wöchentlich durchgeführt wurden, und bei
-Überwachungsverfahren während desselben
-Zeitraums als frei von Bemisia tabaci Genn.
-(nicht-EU Populationen) befunden wurde,
-weil angemessene Verfahren zur Tilgung
-von Bemisia tabaci Genn. (nicht-EU Populationen) durchgeführt worden sind. Einzelheiten der Behandlung sind in den Pflanzengesundheitszeugnissen aufzuführen,
-oder
-d. von Pflanzenmaterial (Explantat) stammen,
-das frei ist von Bemisia tabaci Genn. (nichtEU Populationen), in einem sterilen Medium in vitro unter sterilen Bedingungen gezüchtet werden, die einen Befall mit Bemisia tabaci Genn. (nicht-EU Populationen)
-ausschliessen und in durchsichtigen Behältern unter sterilen Bedingungen verschickt
-werden.
-Amtliche Feststellung, dass die Schnittblumen
-und das Blattgemüse
-– ihren Ursprung in einem Land haben, das
-frei von Bemisia tabaci Genn. (nicht-EU
-Populationen) ist,
-oder
-– unmittelbar vor der Ausfuhr amtlich untersucht und als frei von Bemisia tabaci Genn.
-(nicht-EU Populationen) befunden worden
-sind.
-
-96. Pflanzen, zum Anpflanzen bestimmt,
-ausser Samen, Zwiebeln, Knollen,
-Kormi und Rhizome, mit Ursprung in
-Ländern, in denen das Auftreten der betreffenden besonders gefährlichen
-Schadorganismen bekannt ist;
-Die betreffenden besonders gefährlichen
-Schadorganismen sind:
-– Bean golden mosaic virus,
-
-173
-
-916.201
-
-Waren
-
-–
-–
-–
-–
-–
-–
-–
-
-Spezifische Voraussetzungen
-
-Cowpea mild mottle virus,
-Lettuce infectious yellows virus,
-Pepper mild tigré virus,
-Squash leaf curl virus,
-Euphorbia mosaic virus,
-Florida tomato virus,
-andere durch Bemisia tabaci Genn.
-übertragene Viren;
-a. Länder, in denen das Aufreten
-von Bemisia tabaci Genn.
-(nicht-EU Populationen) oder
-anderer Vektoren der betreffenden Erreger nicht bekannt ist
-b. Länder, in denen das Auftreten
-von Bemisia tabaci Genn.
-(nicht-EU Populationen) oder
-anderer Vektoren der betreffenden Erreger bekannt ist
-
-97. Samen von Zea mays L.
-
-98. Samen der Gattungen Triticum, Secale
-und X Triticosecale aus Afghanistan,
-Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und den USA, wo das
-Auftreten von Tilletia indica Mitra bekannt ist.
-99. Körner der Gattungen Triticum, Secale
-und X Triticosecale aus Afghanistan,
-Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und den USA, wo das
-Auftreten von Tilletia indica Mitra bekannt ist.
-
-174
-
-Landwirtschaftliche Produktion
-
-Amtliche Feststellung, dass an den Pflanzen
-während der gesamten Vegetationsperiode
-keine Anzeichen der betreffenden besonders
-gefährlichen Schadorganismen festgestellt
-wurden;
-Amtliche Feststellung, dass an den Pflanzen
-während eines angemessenen Zeitraumes keine
-Anzeichen der betreffenden besonders gefährlichen Schadorganismen festgestellt wurden
-und
-a. die Pflanzen von Anbauflächen stammen,
-die bekanntermassen als frei von Bemisia
-tabaci Genn. und anderen Vektoren der betreffenden besonders gefährlichen Schadorganismen sind,
-oder
-b. die Anbaufläche bei den zu geeigneter Zeit
-durchgeführten amtlichen Kontrollen frei
-von Bemisia tabaci Genn. und anderen
-Vektoren war,
-oder
-c. die Pflanzen einer geeigneten Behandlung
-zur Tilgung von Bemisia tabaci Genn. unterzogen wurden.
-Amtliche Feststellung, dass
-a. die Samen ihren Ursprung in Gebieten
-haben, die als frei von Pantoea stewartii
-subsp. stewartii (Smith) Mergaert, Verdonck & Kersters bekannt sind,
-oder
-b. eine repräsentative Probe der Samen
-getestet wurde und sich dabei als frei von
-Pantoea stewartii subsp. stewartii (Smith)
-Mergaert, Verdonck & Kersters erwiesen
-hat.
-Amtliche Feststellung, dass die Samen aus
-einem Gebiet stammen, von dem bekannt ist,
-dass Tilletia indica Mitra nicht auftritt.
-
-Amtliche Feststellung, dass
-a. die Körner aus einem Gebiet stammen, von
-dem bekannt ist, dass Tilletia indica Mitra
-nicht auftritt
-oder
-b. an den Pflanzen auf ihrer Anbaufläche
-während ihrer letzten abgeschlossenen Ve-
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Waren
-
-916.201
-
-Spezifische Voraussetzungen
-
-getationsperiode keine Anzeichen für Tilletia indica Mitra beobachtet wurden und repräsentative Körnerproben, die sowohl bei
-der Ernte als auch vor dem Versand entnommen und untersucht wurden, sich bei
-diesen Untersuchungen als frei von Tilletia
-indica Mitra erwiesen haben.
-
-175
-
-916.201
-
-Landwirtschaftliche Produktion
+# Spezifische Voraussetzungen, die bestimmte Waren für die Einfuhr aus bestimmten Drittländern zusätzlich erfüllen müssen
+
+| Waren | Zolltarifnummer[^25] | Ursprung | Spezifische Voraussetzungen |
+|---|---|---|---|
+| 1. Kultursubstrat, das Pflanzen anhaftet oder beigefügt ist und der Erhaltung der Lebensfähigkeit der Pflanzen dient, mit Ausnahme des sterilen Substrats von In-vitro-Pflanzen | – | Alle Drittländer | Amtliche Feststellung, dass:a. das Kultursubstrat bei der Einpflanzung der dazugehörigen Pflanzen:i. frei von Erde und organischen Stoffen war und nicht zuvor zum Anbau von Pflanzen oder für andere landwirtschaftliche Zwecke verwendet worden war,oderii. vollständig aus Torf oder Fasern von *Cocos nucifera* L. bestand und nicht zuvor zum Anbau von Pflanzen oder für andere landwirtschaftliche Zwecke verwendet worden war,oderiii. einer wirksamen Begasung oder Hitzebehandlung unterzogen wurde, welche die Befallsfreiheit gewährleistet und im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist,[tab]oderiv. in einen wirksamen Systemansatz einbezogen war, der Befallsfreiheit gewährleistet und im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist; |
+| [tab] |  |  | undin allen unter den Ziffern i. bis iv. genannten Fällen unter geeigneten Bedingungen gelagert und gehalten wurde, um es frei von Quarantäneorganisamen zu halten;undb. seit der Einpflanzung:i. geeignete Massnahmen getroffen wurden, um das Kultursubstrat frei von Quarantäneorganismen zu halten, mindestens durch:– physische Isolierung des Kultursubstrats von Erde und anderen möglichen Befallsquellen,– Hygienemassnahmen,– Verwendung von Wasser, das frei von Quarantäneorganismen ist;oderii. in den zwei Wochen vor der Ausfuhr das Kultursubstrat und gegebenenfalls die Erde mit Wasser, das frei von Quarantäneorganismen ist, vollständig abgespült wurde. Eine Umpflanzung kann in dem Kultursubstrat vorgenommen werden, das die Anforderungen unter Buchstabe a erfüllt. Es werden geeignete Bedingungen beibehalten, um die Freiheit von Quarantäneorganismen gemäss Buchstabe b zu sichern. |
+| 2. Maschinen, Geräte und Fahrzeuge, die für land- oder forstwirtschaftliche Zwecke genutzt wurden | ex 8432.1000 ex 8432.2100 ex 8432.2900 ex 8432.3100 ex 8432.3900 ex 8432.4100 ex 8432.4200 ex 8432.8000 ex 8432.9000 ex 8433.4000 ex 8433.5100 ex 8433.5300 ex 8436.8000 ex 8701.2000 ex 8701.9110 ex 8701.9190 ex 8701.9210 ex 8701.9290 ex 8701.9310 ex 8701.9390 ex 8701.9410 ex 8701.9490 ex 8701.9510 ex 8701.9590 | Alle Drittländer | Amtliche Feststellung, dass Maschinen, Geräte und Fahrzeuge gereinigt und frei von Erde und Pflanzenresten sind. |
+| 3. Zum Anpflanzen bestimmte bewurzelte Pflanzen, im Freiland gezogen | ex 0601 ex 0602 | Alle Drittländer | Amtliche Feststellung, dass:a. der Erzeugungsort bekanntermassen frei von *Clavibacter sepedonicus* (Spieckermann and Kottho) Nouioui *et al.* und *Synchytrium endobioticum* (Schilb.) Percival ist;undb. die Pflanzen von einer Anbaufläche stammen, die bekanntermassen frei von *Globodera pallida* (Stone) Behrens und *Globodera rostochiensis* (Wollenweber) Behrens ist. |
+| 4. Zum Anpflanzen bestimmte Pflanzen, ausser Zwiebeln, Kormi, Rhizome, Samen, Knollen und Pflanzen in Gewebekultur | 0602 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen in Baumschulen angezogen wurden und:a. aus einem Gebiet stammen, das im Ursprungsland von der nationalen Pflanzenschutzorganisation dieses Landes nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Thrips palmi* Karny anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. von einem Erzeugungsort stammen, der im Ursprungsland von der nationalen Pflanzenschutzorganisation dieses Landes nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Thrips palmi* Karny anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, und der bei amtlichen Inspektionen, die in den drei Monaten vor der Ausfuhr mindestens einmal monatlich durchgeführt wurden, für frei von *Thrips palmi*Karny erklärt wurde;oderc. unmittelbar vor der Ausfuhr einer geeigneten Behandlung gegen *Thrips palmi* Karny unterzogen wurden, die in den Pflanzengesundheitszeugnissen detailliert angegeben ist, und amtlich kontrolliert und als frei von *Thrips palmi*Karny befunden wurden. |
+| 5. Ein- und zweijährige Pflanzen, zum Anpflanzen bestimmt, ausser Poaceae und Samen | ex 0602.9011 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser Ägypten, Albanien, Algerien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Israel, Jordanien, Kanarische Inseln, Libanon, Libyen, Marokko, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Syrien, Türkei, Tunesien und Ukraine | Amtliche Feststellung, dass die Pflanzen:a. in Baumschulen angezogen wurden;b. frei von Pflanzenresten, Blüten und Früchten sind;c. zu geeigneten Zeitpunkten und vor der Ausfuhr kontrolliert wurden;d. als frei von Symptomen eines Befalls mit schädlichen Bakterien, Viren und virusähnlichen Organismen befunden wurden; unde. entweder als frei von Anzeichen oder Symptomen eines Befalls mit schädlichen Nematoden, Insekten, Milben und Pilzen befunden oder einer geeigneten Behandlung zur Tilgung solcher Organismen unterzogen wurden. |
+| 6. Zum Anpflanzen bestimmte Pflanzen der Familie Poaceae, mehrjähriger Ziergräser der Unterfamilien Bambusoideae, Panicoideae und der Gattungen *Buchloe* Lag., *Bouteloua* Lag., *Calamagrostis* Adan., *Cortaderia* Stapf, *Glyceria* R. Br., *Hakonechloa* Mak. ex Honda, *Hystrix* L., *Molinia* Schnrak, *Phalaris* L., *Shibataea* Mak. Ex Nakai, *Spartina* Schreb., *Stipa* L. und *Uniola* L., ausser Samen | ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser Ägypten, Albanien, Algerien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Israel, Jordanien, Kanarische Inseln, Libanon, Libyen, Marokko, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Syrien, Türkei, Tunesien und Ukraine | Amtliche Feststellung, dass die Pflanzen:a. in Baumschulen angezogen wurden;b. frei von Pflanzenresten, Blüten und Früchten sind;c. zu geeigneten Zeitpunkten und vor der Ausfuhr kontrolliert wurden;d. als frei von Symptomen eines Befalls mit schädlichen Bakterien, Viren und virusähnlichen Organismen befunden wurden; unde. als frei von Anzeichen oder Symptomen eines Befalls mit schädlichen Nematoden, Insekten, Milben und Pilzen befunden oder einer geeigneten Behandlung zur Tilgung solcher Organismen unterzogen wurden. |
+| 7. – Zum Anpflanzen bestimmte Pflanzen, ausser Pflanzen in Vegetationsruhe, Pflanzen in Gewebekultur, Samen, Zwiebeln, Knollen, Kormi und Rhizome.– Die relevanten Quarantäneorganismen sind:– Begomoviren, ausser: Abutilon mosaic virus, Sweet potato leaf curl virus, Tomato yellow leaf curl virus, Tomato yellow leaf curl Sardinia virus, Tomato yellow leaf curl Malaga virus, Tomato yellow leaf curl Axarquia virus,– Cowpea mild mottle virus,– Lettuce infectious yellows virus,– Melon yellowing-associated virus,– Squash vein yellowing virus,– Sweet potato chlorotic stunt virus,– Sweet potato mild mottle virus,– Tomato mild mottle virus | ex 0602 | Alle Drittländer, in denen die relevanten Quarantäbeorganismen bekanntermassen auftreten |  |
+| [tab] |  | a. Wo ein Auftreten von *Bemisia tabaci* Genn. (aussereuropäische Populationen) oder anderen Vektoren der Quarantäneorganismen nicht bekannt ist | Amtliche Feststellung, dass an den Pflanzen während ihrer abgeschlossenen Vegetationsperiode keine Symptome der relevanten Quarantäneorganismen beobachtet wurden. |
+| [tab] |  | b. Wo *Bemisia tabaci* Genn. (aussereuropäische Populationen) oder andere Vektoren der Quarantäneorganismen bekanntermassen auftreten | Amtliche Feststellung, dass an den Pflanzen während ihrer abgeschlossenen Vegetationsperiode keine Symptome der relevanten Quarantäneorganismen beobachtet wurden, und:a. die Pflanzen aus Gebieten stammen, die bekanntermassen frei von *Bemisia tabaci* Genn. und anderen Vektoren der Quarantäneorganismen sind;oderb. die Produktionsfläche bei amtlichen Inspektionen zu geeigneten Zeitpunkten für einen Nachweis des Schädlings als frei von *Bemisia tabaci* Genn. und anderen Vektoren der relevanten Quarantäneorganismen befunden wurde,oderc. die Pflanzen einer wirksamen Behandlung zur Tilgung von *Bemisia tabaci* Genn. und den anderen Vektoren der Quarantäneorganismen unterzogen und vor der Ausfuhr als frei von ihnen befunden wurden. |
+| 8. Zum Anpflanzen bestimmte Pflanzen, ausser Zwiebeln, Kormi, Pflanzen der Familie Poaceae, Rhizome, Samen, Knollen und Pflanzen in Gewebekultur | ex 0602.10 ex 0602.9011 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer, in denen *Liriomyza sativae* (Blanchard) und *Amauromyza maculosa* (Malloch) bekanntermassen auftreten | Amtliche Feststellung, dass die Pflanzen in Baumschulen angezogen wurden und:a. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Liriomyza sativae* (Blanchard) und *Anauromyza maculosa* (Malloch) anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. von einem Erzeugungsort stammen, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Liriomyza sativae* (Blanchard) und *Amauromyza maculosa* (Malloch) anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, und der bei amtlichen Inspektionen, die in den drei Monaten vor der Ausfuhr mindestens einmal monatlich durchgeführt wurden, für frei von *Liriomyza sativae* (Blanchard) und *Amauromyza maculosa*(Malloch) erklärt wurde;oderc. unmittelbar vor der Ausfuhr einer geeigneten Behandlung gegen L*iriomyza sativae* (Blanchard) und *Amauromyza maculosa* (Malloch) unterzogen und amtlich kontrolliert und als frei von *Liriomyza sativae*(Blanchard) und *Amauromyza maculosa*(Malloch) befunden wurden. Einzelheiten der unter Buchstabe c genannten Behandlung werden im Pflanzengesundheitszeugnis angegeben. |
+| 9. Krautige mehrjährige Pflanzen, zum Anpflanzen bestimmt, ausser Samen, der Familien Caryophyllaceae <br>(ausser Dianthus L.), Compositae (ausser Chrysanthemum L.), Cruciferae, Leguminosae und Rosaceae <br>(ausser Fragaria L.) | ex 0602.1000 ex 0602.9011 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser Ägypten, Albanien, Algerien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Israel, Jordanien, Kanarische Inseln, Libanon, Libyen, Marokko, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Syrien, Türkei, Tunesien und Ukraine | Amtliche Feststellung, dass die Pflanzen:a. in Baumschulen angezogen wurden;b. frei von Pflanzenresten, Blüten und Früchten sind;c. zu geeigneten Zeitpunkten und vor der Ausfuhr kontrolliert wurden;d. als frei von Symptomen eines Befalls mit schädlichen Bakterien, Viren und virusähnlichen Organismen befunden wurden; unde. entweder als frei von Anzeichen oder Symptomen eines Befalls mit schädlichen Nematoden, Insekten, Milben und Pilzen befunden oder einer geeigneten Behandlung zur Tilgung solcher Organismen unterzogen wurden. |
+| 10. Bäume und Sträucher, zum Anpflanzen bestimmt, ausser Samen und Pflanzen in Gewebekultur | ex 0602.1000 ex 0602.2011 ex 0602.2019 ex 0602.2021 ex 0602.2029 ex 0602.2031 ex 0602.2039 ex 0602.2041 ex 0602.2049 ex 0602.2051 ex 0602.2059 ex 0602.2071 ex 0602.2072 ex 0602.2079 ex 0602.3000 ex 0602.4000 ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser Ägypten, Albanien, Algerien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Israel, Jordanien, Kanarische Inseln, Libanon, Libyen, Marokko, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Syrien, Türkei, Tunesien und Ukraine | Amtliche Feststellung, dass die Pflanzen:a. sauber (d. h. frei von Pflanzenresten) und frei von Blüten und Früchten sind;b. in Baumschulen angezogen wurden;c. zu geeigneten Zeitpunkten und vor der Ausfuhr kontrolliert und als frei von Symptomen eines Befalls mit schädlichen Bakterien, Viren und virusähnlichen Organismen befunden wurden und entweder als frei von Anzeichen oder Symptomen eines Befalls mit schädlichen Nematoden, Insekten, Milben und Pilzen befunden oder einer geeigneten Behandlung zur Tilgung solcher Organismen unterzogen wurden. |
+| 11. Laubbäume und –sträucher, zum Anpflanzen bestimmt, ausser Samen und Pflanzen in Gewebekultur | ex 0602.1000 ex 0602.2011 ex 0602.2019 ex 0602.2021 ex 0602.2029 ex 0602.2031 ex 0602.2039 ex 0602.2041 ex 0602.2049 ex 0602.2051 ex 0602.2059 ex 0602.2071 ex 0602.2072 ex 0602.2079 ex 0602.3000 ex 0602.4000 ex 0602.9091 ex 0602.9099 | Alle **Drittländer** ausser Ägypten, Albanien, Algerien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Israel, Jordanien, Kanarische Inseln, Libanon, Libyen, Marokko, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Syrien, Türkei, Tunesien und Ukraine | Amtliche Feststellung, dass sich die Pflanzen in Vegetationsruhe befinden und frei von Blättern sind. |
+| 12. Wurzel- und Knollengemüse, ausser Knollen von *Solanum tuberosum* L. | 0706.1000 0706.9011 0706.9018 0706.9019 0706.9021 0706.9028 0706.9029 0706.9030 0706.9031 0706.9039 0706.9050 0706.9051 0706.9059 0706.9060 0706.9061 0706.9069 0706.9090 ex 0709.9990 ex 0714.1000 ex 0714.2010 ex 0714.2090 ex 0714.3010 ex 0714.3090 ex 0714.4010 ex 0714.4090 ex 0714.5010 ex 0714.5090 ex 0714.9020 ex 0714.9090 ex 0910.1100 ex 0910.3000 ex 0910.9900 ex 1212.9110 ex 1212.9190 ex 1212.9410 ex 1212.9490 ex 1212.9920 ex 1212.9990 ex 1214.9011 ex 1214.9019 ex 1214.9090 | Alle Drittländer | Amtliche Feststellung, dass die Sendung oder Partie netto nicht mehr <br>als 1 Gewichtsprozent Erde und Kultursubstrat enthält. |
+| 13. Zwiebeln, Kormi, Rhizome und Knollen, zum Anpflanzen bestimmt, ausser Knollen von *Solanum tuberosum* L. | 0601.1010 0601.1090 0601.2010 0601.2020 0601.2091 0601.2099 ex 0910.1100 ex 0910.2010 ex 0910.3000 | Alle Drittländer | Amtliche Feststellung, dass die Sendung oder Partie netto nicht mehr als <br>1 Gewichtsprozent Erde und Kultursubstrat enthält. |
+| 14. Knollen von *Solanum tuberosum* L. | 0701.1010 0701.1090 0701.9010 0701.9091 0701.9099 | Alle Drittländer | Amtliche Feststellung, dass die Sendung oder Partie netto nicht mehr als <br>1 Gewichtsprozent Erde und Kultursubstrat enthält. |
+| 15. Knollen von *Solanum tuberosum* L. | 0701.1010 0701.1090 0701.9010 0701.9091 0701.9099 | Alle Drittländer | Amtliche Feststellung, dass die Knollen:a. aus einem Land stammen, in dem ein Auftreten von *Tecia solanivora* (Povolný) nicht *festgestellt* wurde;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation nach *einschlägigen* Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Tecia solanivora* (Povolný) anerkannt wurde. |
+| 16. Knollen von *Solanum tuberosum* L. | 0701.1010 0701.1090 0701.9010 0701.9091 0701.9099 | Alle Drittländer | Amtliche Feststellung, dass:a. die Knollen aus Ländern stammen, die bekanntermassen frei von *Clavibacter sepedonicus* (Spieckermann and Kottho) Nouioui *et al.* sind;oderb. Bestimmungen, deren Gleichwertigkeit mit den Bestimmungen zur Bekämpfung von *Clavibacter sepedonicus* (Spieckermann and Kottho) Nouioui *et al.* vom BLW anerkannt ist, im Ursprungsland eingehalten werden. |
+| 17. Knollen von *Solanum tuberosum* L. | 0701.1010 0701.1090 0701.9010 0701.9091 0701.9099 | Alle Drittländer, in denen *Synchytrium endobioticum* (Schilb.) Percival bekanntermassen auftritt | Amtliche Feststellung, dass:a. die Knollen aus Gebieten stammen, die bekanntermassen frei von *Synchytrium endobioticum* (Schilb.) Percival (alle Rassen ausser Rasse 1, der gewöhnlichen europäischen Rasse) sind, und dass während eines angemessenen Zeitraums weder am Erzeugungsort noch in seiner unmittelbaren Nähe Symptome von *Synchytrium endobioticum* (Schilb.) Percival festgestellt wurden;oderb. Bestimmungen, deren Gleichwertigkeit mit den Bestimmungen zur Bekämpfung von *Synchytrium endobioticum* (Schilb.) Percival vom BLW anerkannt ist, im Ursprungsland eingehalten wurden. |
+| 18. Knollen von *Solanum tuberosum* L., zum Anpflanzen bestimmt | 0701.1010 0701.1090 | Alle Drittländer | Amtliche Feststellung, dass die Knollen von einer Vermehrungsfläche stammen, die bekanntermassen frei von *Globodera rostochiensis* (Wollenweber) Behrens und *Globodera pallida* (Stone) Behrens ist. |
+| 19. Knollen von *Solanum tuberosum* L., zum Anpflanzen bestimmt | 0701.1010 0701.1090 | Alle Drittländer | Amtliche Feststellung, dass:a. die Knollen aus Gebieten stammen, in denen *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.*, *Ralstonia pseudosolanacearum* Safni *et al.*, *Ralstonia syzigii* subsp. *celebensis* Safni *et al.* und *Ralstonia syzigii* subsp. *indonesiensis* Safni *et al.*bekanntermassen nicht auftreten;oderb. in Gebieten, in denen Ralstonia solanacearum (Smith) Yabuuchi et al. emend. Safni et al., Ralstonia pseudosolanacearum Safni et al., Ralstonia syzigii subsp. celebensis Safni et al. oder Ralstonia syzigii subsp. indonesiensis Safni et al. bekanntermassen auftreten, die Knollen aus einem Vermehrungsbetrieb stammen, der als frei von Ralstonia solanacearum (Smith) Yabuuchi et al. emend. Safni et al., Ralstonia pseudosolanacearum Safni et al., Ralstonia syzigii subsp. celebensis Safni et al. und Ralstonia syzigii subsp. indonesiensis Safni et al. befunden wurde oder nach durchgeführten Massnahmen zur Tilgung von Ralstonia solanacearum (Smith) Yabuuchi et al. emend. Safni et al., Ralstonia pseudosolanacearum Safni et al., Ralstonia syzigii subsp. celebensis Safni et al. und Ralstonia syzigii subsp. indonesiensis Safni et al. vom BLW als frei von diesen Schadorganismen betrachtet wird. |
+| 20. Knollen von *Solanum tuberosum* L., zum Anpflanzen bestimmt | 0701.1010 0701.1090 | Alle Drittländer | Amtliche Feststellung, dass:a. die Knollen aus Gebieten stammen, in denen *Meloidogyne chitwoodi* Golden *et al.* (alle Populationen) und *Meloidogyne fallax* Karssen bekanntermassen nicht auftreten;oderb. in Gebieten, in denen *Meloidogyne chitwoodi*Golden *et al.* und *Meloidogyne fallax* Karssen bekanntermassen auftreten:i. die Knollen aus einem Vermehrungsbetrieb stammen, der auf der Grundlage einer jährlichen Erhebung über Wirtspflanzen durch visuelle Kontrollen von Wirtspflanzen zu geeigneten Zeitpunkten und durch visuelle Kontrollen sowohl äusserlich als auch durch Zerteilen von Knollen nach der Ernte von im Vermehrungsbetrieb gewachsenen Kartoffeln als frei von *Meloidogyne chitwoodi* Golden *et*al*.* und *Meloidogyne fallax* Karssen befunden wurde, oderii. nach der Ernte Stichproben der Knollen gezogen und entweder nach einer geeigneten Methode zur Induzierung von Symptomen auf Symptome kontrolliert oder im Labor getestet sowie zu geeigneten Zeitpunkten und in jedem Fall beim Verschliessen der Verpackungen oder Behälter vor dem Inverkehrbringen gemäss den Bestimmungen über das Verschliessen in der Saat- und Pflanzgut-Verordnung des WBF vom 7. Dezember 1998[^26] sowohl äusserlich als auch an zerteilten Knollen visuell kontrolliert wurden und keine Symptome von *Meloidogyne chitwoodi* Golden *et al.* und *Meloidogyne fallax* Karssen festgestellt wurden. |
+| 21. Knollen von *Solanum tuberosum* L., ausser zum Anpflanzen bestimmte Knollen | 0701.9010 0701.9091 0701.9099 | Alle Drittländer | Amtliche Feststellung, dass die Knollen aus Gebieten stammen, in denen *Ralstonia solanacearum*(Smith) Yabuuchi*et al*emend. Safni *et al.*, *Ralstonia pseudosolanacearum* Safni *et al.*, *Ralstonia syzigii*subsp. *celebensis* Safni *et al.* und *Ralstonia syzigii* subsp. *indonesiensis* Safni *et al.* bekanntermassen nicht auftreten. |
+| 22. Zum Anpflanzen bestimmte Pflanzen von *Capsicum annuum* L., *Solanum lycopersicum* L., *Musa* L., *Nicotiana* L. und *Solanum melongena* L., ausser Samen | ex 0602.1090 ex 0602.9030 ex 0602.9050 ex 0602.9070 ex 0602.9091 ex 0602.9099 | Alle Drittländer, in denen *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.*, *Ralstonia pseudosolanacearum* Safni *et al.*, *Ralstonia syzigii* subsp. *celebensis* Safni *et al*. oder *Ralstonia syzigii* subsp. *indonesiensis* Safni *et al.* bekanntermassen auftreten | Amtliche Feststellung, dass:a. die Pflanzen aus Gebieten stammen, die als frei von *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.*, *Ralstonia pseudosolanacearum* Safni *et al.*, *Ralstonia syzigii* subsp. *celebensis* Safni *et al.* und *Ralstonia syzigii* subsp. *indonesiensis* Safni *et al.* befunden wurden;oderb. an den Pflanzen am Erzeugungsort seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.*, *Ralstonia pseudosolanacearum* Safni *et al.*, *Ralstonia syzigii* subsp. *celebensis* Safni *et al.* und *Ralstonia syzigii* subsp. *indonesiensis* Safni *et al.* festgestellt wurden. |
+| 23. Pflanzen von *Solanum lycopersicum* L. und *Solanum melongena* L., ausser Früchte und Samen | ex 0602.1000 ex 0602.9011 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2090 ex 1404.9080 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen:a. aus einem Land stammen, das nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Keiferia lycopersicella* (Walsingham) anerkannt ist;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Keiferia lycopersicella* (Walsingham) anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist. |
+| 24. Pflanzen von *Beta vulgaris* L., zum Anpflanzen bestimmt, ausser Samen | ex 0602.9011 ex 0602.9019 | Alle Drittländer | Amtliche Feststellung, dass am Erzeugungsort seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Beet curly top virus festgestellt wurden. |
+| 25. Pflanzen von *Chrysanthemum* L., *Dianthus* L. und *Pelargonium* l’Hérit. ex Ait., ausser Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 0603.1200 0603.1400 ex 0603.1931 ex 0603.9038 | Alle Drittländer | Amtliche Feststellung, dass:a. die Pflanzen aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Spodoptera*eridania (Cramer), *Spodoptera frugiperda*Smith und *Spodoptera litura* (Fabricius) anerkannt wurde;oderb. am Erzeugungsort seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von *Spodoptera eridania* (Cramer), *Spodoptera frugiperda* Smith und *Spodoptera litura* (Fabricius) festgestellt wurden;oderc. die Pflanzen einer geeigneten Behandlung zum Schutz gegen die relevanten Schadorganismen unterzogen wurden. |
+| 26. Pflanzen von *Chrysanthemum* L. und *Solanum* *lycopersicum* L., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.9011 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen ununterbrochen:a. in einem Land gestanden haben, das frei von Chrysanthemum stem necrosis virus ist;oderb. in einem Gebiet gestanden haben, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Chrysanthemum stem necrosis virus anerkannt wurde;oderc. an einem Erzeugungsort gestanden haben, der als frei von Chrysanthemum stem necrosis virus anerkannt ist, was durch amtliche Kontrollen und gegebenenfalls durch Tests bestätigt wurde. |
+| 27. Pflanzen von *Pelargonium* L’Herit. ex Ait., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer, in denen Tomato ringspot virus bekanntermassen auftritt: |  |
+| [tab] |  | a. Wo ein Auftreten von *Xiphinema americanum*Cobb *sensu stricto*, *Xiphinema bricolense* Ebsary, Vrain & Graham, *Xiphinema californicum* Lamberti & Bleve-Zacheo, *Xiphinema inaequale* khan *et* Ahmad, *Xiphinema intermedium* Lamberti & Bleve-Zacheo, *Xiphinema rivesi* (Nicht-EU-Populationen) Dalmasso und *Xiphinema tarjanense* Lamberti & Bleve-Zacheo oder anderen Vektoren des Tomato ringspot virus nicht festgestellt <br>wurde | Amtliche Feststellung, dass die Pflanzen:a. direkt von Orten der Erzeugung stammen, die bekanntermassen frei von Tomato ringspot virus sind;oderb. höchstens die F4-Generation von Mutterpflanzen sind, die bei amtlich anerkannten Virustests als frei von Tomato ringspot virus befunden wurden. |
+| [tab] |  | b. Wo Xiphinema americanum Cobb sensu stricto, Xiphinema bricolense Ebsary, Vrain & Graham, Xiphinema californicum Lamberti & Bleve-Zacheo, Xiphinema inaequale khan et Ahmad, Xiphinema intermedium Lamberti & Bleve-Zacheo, Xiphinema rivesi (Nicht-EU Populationen) Dalmasso und Xiphinema tarjanense Lamberti & Bleve-Zacheo oder andere Vektoren des Tomato ringspot virus bekanntermassen auftreten | Amtliche Feststellung, dass die Pflanzen:a. direkt von Orten der Erzeugung stammen, deren Böden oder Pflanzen bekanntermassen frei von Tomato ringspot virus sind;oderb. höchstens die F2-Generation von Mutterpflanzen sind, die bei amtlich anerkannten Virustests als frei von Tomato ringspot virus befunden wurden. |
+| 28. Schnittblumen, von *Chrysanthemum* L., *Dianthus* L., *Gypsophila* L. und *Solidago* L., und Blattgemüse von *Apium graveolens* L. und *Ocimum* L. | 0603.1200 0603.1400 ex 0603.1970 0709.4000 ex 0709.9990 | Alle Drittländer | Amtliche Feststellung, dass die Schnittblumen und das Blattgemüse:a. aus einem Land stammen, das frei von *Liriomyza sativae* (Blanchard) und *Amauromyza maculosa* (Malloch) ist;oderb. unmittelbar vor der Ausfuhr amtlich kontrolliert und als frei von *Liriomyza sativae* (Blanchard) und *Amauromyza maculosa* (Malloch) befunden wurden. |
+| 29. Schnittblumen, von Orchidaceae | 0603.13 | Alle Drittländer | Amtliche Feststellung, dass die Schnittblumen:a. aus einem Land stammen, das frei von *Thrips palmi* Karny ist;oderb. unmittelbar vor der Ausfuhr amtlich kontrolliert und als frei von *Thrips palmi* Karny befunden wurden. |
+| 30. Auf natürliche oder künstliche Weise kleinwüchsig gehaltene Pflanzen, zum Anpflanzen bestimmt, ausser Samen | ex 0602.2051 ex 0602.2059 ex 0602.3000 ex 0602.4000 ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser: Albanien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Kanarische Inseln, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Türkei und Ukraine | Amtliche Feststellung, dass:a. die Pflanzen, einschliesslich derjenigen, die direkt natürlichen Lebensräumen entnommen wurden, vor dem Versand mindestens zwei aufeinanderfolgende Jahre lang in amtlich eingetragenen Baumschulen angepflanzt waren, gehalten und beschnitten wurden, die einem amtlich überwachten Kontrollsystem unterliegen;b. die Pflanzen in den unter Buchstabe a genannten Baumschulen:i. mindestens in dem unter Buchstabe a genannten Zeitraum:– in Töpfe eingepflanzt waren, die auf mindestens 50 cm über dem Boden angebrachten Regalen stehen;– geeigneten Behandlungen unterzogen wurden, welche die Befallsfreiheit von aussereuropäischen Rostarten gewährleisten; Wirkstoff, Konzentration und Datum der Anwendung dieser Behandlungen sind im Pflanzengesundheitszeugnis in der Rubrik »Entseuchung und/oder Desinfizierung» angegeben;– mindestens sechsmal jährlich in geeigneten Zeitabständen amtlich auf die im Pflanzengesundheitsrecht genannten Quarantäneorganismen kontrolliert wurden und diese Untersuchungen auch an Pflanzen in unmittelbarer Nähe der unter Buchstabe a genannten Baumschulen vorgenommen wurden, mindestens durch visuelle Kontrolle jeder Reihe des Feldes oder der Baumschule und durch visuelle Kontrolle aller oberhalb des Kultursubstrats wachsenden Pflanzenteile bei einer Stichprobe von mindestens 300 Pflanzen einer bestimmten Gattung, sofern die Anzahl der Pflanzen dieser Gattung 3 000 Pflanzen nicht übersteigt, oder 10 % der Pflanzen, wenn mehr als 3 000 Pflanzen dieser Gattung vorhanden sind;– bei diesen Kontrollen als frei von den unter dem vorstehenden Gedankenstrich genannten relevanten Quarantäneorganismen befunden wurden, befallene Pflanzen entfernt wurden und die übrigen Pflanzen gegebenenfalls wirksam behandelt und über einen angemessenen Zeitraum gehalten und kontrolliert wurden, um Freiheit von diesen Schadorganismen zu gewährleisten;– entweder in unbenutztem künstlichen Kultursubstrat oder in einem natürlichen Kultursubstrat angepflanzt wurden, das begast oder einer geeigneten Hitzebehandlung unterzogen und als frei von Quarantäneorganismen befunden wurde;– unter Bedingungen gehalten wurden, die gewährleisten, dass das Kultursubstrat frei von Quarantäneorganismen gehalten wurde, und in den zwei Wochen vor dem Versand:– geschüttelt und mit sauberem Wasser abgespült wurden, um das ursprüngliche Kultursubstrat zu entfernen, und dann wurzelnackt gehalten wurden oder– geschüttelt und mit sauberem Wasser abgespült wurden, um das ursprüngliche Kultursubstrat zu entfernen, und dann erneut in Kultursubstrat gepflanzt wurden, das den unter Ziffer i fünfter Gedankenstrich genannten Bedingungen entspricht, oder– geeigneten Behandlungen unterzogen wurden, um zu gewährleisten, dass das Kultursubstrat frei von Quarantäneorganismen ist; Wirkstoff, Konzentration und Datum der Anwendung dieser Behandlungen sind im Pflanzengesundheitszeugnis in der Rubrik «Entseuchung und/oder Desinfizierung» angegeben;ii. in verschlossenen Behältern verpackt wurden, die amtlich verplombt und mit der Registrierungsnummer der eingetragenen Baumschule versehen sind; diese Nummer ist im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben, damit die Sendungen identifiziert werden können. |
+| 31. Pflanzen von Nadelbäumen (Pinales), ausser Früchte und Samen | ex 0602.1000 ex 0602.9091 ex 0602.9099 ex 0604.2020 0604.2021 0604.2029 ex 1404.9080 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen von einem Erzeugungsort stammen, der frei von *Pissodes cibriani* O’Brien, *Pissodes fasciatus* Leconte, *Pissodes nemorensis* Germar, *Pissodes nitidus* Roelofs, *Pissodes punctatus* Langor & Zhang, *Pissodes strobi* (Peck), *Pissodes terminalis* Hopping, *Pissodes yunnanensis* Langor & Zhang und *Pissodes zitacuarense* Sleeper ist. |
+| 32. Pflanzen von Nadelbäumen (Pinales), ausser Früchte und Samen, von mehr als 3 m Höhe | ex 0602.9091 ex 0602.9099 ex 0604.2021 ex 0604.2029 ex 1404.9080 | Alle Drittländer ausser Albanien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, <br>Kanarische Inseln, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus <br>(Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Türkei und Ukraine | Amtliche Feststellung, dass die Pflanzen an einem Erzeugungsort erzeugt wurden, der frei von *Scolytidae* spp. (aussereuropäisch) ist. |
+| 33. Pflanzen von *Castanea* Mill. und *Quercus* L., ausser Früchte und Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2029 ex 1404.9080 | Alle Drittländer | Amtliche Feststellung, dass seit Beginn der letzten abgeschlossenen Vegetationsperiode weder am Erzeugungsort noch in seiner unmittelbaren Nähe Symptome von *Cronartium* spp., ausgenommen *Cronartium gentianeum*, *Cronartium pini* und *Cronartium ribicola*, festgestellt wurden. |
+| 34. Pflanzen von *Quercus* L., ausser Früchte und Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2029 ex 1404.9080 | Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die Pflanzen aus Gebieten stammen, die bekanntermassen frei von *Bretziella fagacearum* (Bretz) Z.W. deBeer, Marinc., T.A. Duong & M.J. Wingf., comb. nov. sind. |
+| 35. Pflanzen von *Corylus* L., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Kanada und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die Pflanzen:a. aus einem Gebiet stammen, das im Ursprungsland von der nationalen Pflanzenschutzorganisation dieses Landes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Anisogramma anomala* (Peck) E. Müller anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. von einem Erzeugungsort stammen, der im Ursprungsland von der nationalen Pflanzenschutzorganisation dieses Landes bei amtlichen Kontrollen am Erzeugungsort oder in seiner unmittelbaren Nähe seit Beginn der letzten drei abgeschlossenen Vegetationszyklen nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Anisogramma anomala*(Peck) E. Müller anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist. |
+| 36. Pflanzen von *Fraxinus* L., *Juglans ailantifolia* Carr., *Juglans mandshurica*Maxim., *Ulmus davidiana* Planch. und *Pterocarya rhoifolia* Siebold & Zucc., ausser Früchte und Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2090 ex 1404.9000 | China, Demokratische Volksrepublik Korea, Japan, Kanada, Mongolei, Republik Korea, Russland, Taiwan und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die Pflanzen aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Agrilus planipennis* Fairmaire anerkannt wurde, was im Pflanzengesundheitszeugnis angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BAFU oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat. |
+| 37. Pflanzen von *Juglans* L. und *Pterocarya* Kunth, zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die zum Anpflanzen bestimmten Pflanzen:a. ununterbrochen in einem Gebiet gestanden haben, das von der nationalen Pflanzenschutzorganisation nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Geosmithia morbida Kolarík, Freeland, Utley & Tisserat und seinem Vektor Pityophthorus juglandis Blackman anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. von einem Erzeugungsort einschliesslich seiner unmittelbaren Nähe im Umkreis von mindestens 5 km stammen, wo bei amtlichen Kontrollen in den zwei Jahren vor der Ausfuhr weder Symptome von Geosmithia morbida Kolarík, Freeland, Utley & Tisserat und seinem Vektor Pityophthorus juglandis Blackman noch das Auftreten des Vektors festgestellt wurden, wobei die zum Anpflanzen bestimmten Pflanzen unmittelbar vor der Ausfuhr kontrolliert wurden, und durch die Art der Handhabung und Verpackung ein Befall nach Verlassen des Erzeugungsortes verhütet wurde;oderc. von einem Erzeugungsort stammen, wo sie in vollständiger physischer Isolation gehalten und unmittelbar vor der Ausfuhr kontrolliert wurden, und durch die Art der Handhabung und Verpackung ein Befall nach Verlassen des Erzeugungsortes verhütet wurde. |
+| 38. Pflanzen von *Betula* L., ausser Früchte und Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2029 ex 1404.9080 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen aus einem Land stammen, das bekanntermassen frei von *Agrilus anxius* Gory ist. |
+| 39. Pflanzen von *Platanus* L., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Albanien, Armenien, Türkei und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die Pflanzen:a. aus einem Gebiet stammen, dass von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. an einem Erzeugungsort gestanden haben, der nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. anerkannt ist:i. der bei der nationalen Pflanzenschutzorganisation des Ursprungslandes registriert ist und von dieser überwacht wird,undii. der einschliesslich seiner unmittelbaren Umgebung jährlich zu den am besten geeigneten Zeitpunkten des Jahres für den Nachweis des betreffenden Schadorganismus amtlichen Kontrollen im Hinblick auf mögliche Symptome von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr., unterzogen wurde,undiii. in dem eine repräsentative Probe der Pflanzen zu geeigneten Zeitpunkten des Jahres für den Nachweis des Schadorganismus getestet wurde, um ein mögliches Auftreten von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. festzustellen. |
+| 40. Pflanzen von *Populus* L., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer | Amtliche Feststellung, dass seit Beginn der letzten abgeschlossenen Vegetationsperiode am Erzeugungsort oder in seiner unmittelbaren Nähe keine Symptome von *Melampsora medusae* f.sp. *tremuloidis* Shain festgestellt wurden. |
+| 41. Pflanzen von *Populus* L., ausser Früchte und <br>Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0604.2090 ex 1404.9080 | Alle Länder des amerikanischen Kontinents | Amtliche Feststellung, dass weder am Erzeugungsort noch in seiner unmittelbaren Nähe seit Beginn der letzten abgeschlossenen Vegetationsperiode Symptome von *Sphaerulina musiva* (Peck) Quaedvl., Verkley & Crous festgestellt wurden. |
+| 42. Zum Anpflanzen bestimmte Pflanzen, ausgenommen Propfreiser, Stecklinge, Pflanzen in Gewebekultur, Pollen und Samen, von *Amelanchier* Medik., *Aronia* Medik., *Crataegus* L., *Cydonia* Mill., *Malus* Mill., *Prunus* L., *Pyracantha* M. Roem., *Pyrus* L. und *Sorbus* L. | ex 0602.2071 ex 0602.2072 ex 0602.2079 ex 0602.2081 ex 0602.2082 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Kanada und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die Pflanzen:a. ununterbrochen in einem Gebiet gestanden haben, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Saperda candida* Fabricius anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. vor der Ausfuhr mindestens zwei Jahre lang oder, sofern die Pflanzen jünger als zwei Jahre sind, ununterbrochen an einem Erzeugungsort gestanden haben, der nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Saperda candida* Fabricius anerkannt ist:i. der bei der nationalen Pflanzenschutzorganisation des Ursprungslandes registriert ist und von dieser überwacht wird,undii. der zweimal jährlich zu den am besten geeigneten Zeitpunkten des Jahres für den Nachweis des betreffenden Schadorganismus amtlich auf Anzeichen von *Saperda candida* Fabricius untersucht wurde,undiii. wo die Pflanzen:– auf einer insektensicheren Produktionsfläche zum Schutz gegen die Eintragung von Saperda*candida* Fabricius gestanden haben,oder– auf einer von einer mindestens 500 m breiten Pufferzone umgebenen Produktionsfläche unter Anwendung geeigneter Präventivbehandlungen angezogen wurden, deren Befallsfreiheit von *Saperda candida* Fabricius durch jährlich zu geeigneten Zeitpunkten durchgeführte amtliche Erhebungen bestätigt wurde,undiv. wo die Pflanzen unmittelbar vor der Ausfuhr gründlich auf *Saperda candida* Fabricius, vor allem im Stamm der Pflanzen, kontrolliert wurden, gegebenenfalls durch destruktive Probenahme. |
+| 43. Zum Anpflanzen bestimmte Pflanzen, ausser Pflanzen in Gewebekultur und Samen, von *Crataegus* L., *Cydonia* Mill., *Malus* Mill., *Prunus* L., *Pyrus* L. und *Vaccinium* L. | ex 0602.1000 ex 0602.2011 ex 0602.2019 ex 0602.2021 ex 0602.2029 ex 0602.2031 ex 0602.2029 ex 0602.2041 ex 0602.2049 ex 0602.2051 ex 0602.2059 ex 0602.2071 ex 0602.2072 ex 0602.2079 ex 0602.2081 ex 0602.2082 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Kanada, Mexiko und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die Pflanzen:a. ununterbrochen in einem Gebiet gestanden haben, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Grapholita packardi*Zeller anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. ununterbrochen an einem Erzeugungsort gestanden haben, der nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Grapholita packardi* Zeller anerkannt ist:i. der bei der nationalen Pflanzenschutzorganisation des Ursprungslandes registriert ist und von dieser überwacht wird,undii. der jährlich zu den am besten geeigneten Zeitpunkten des Jahres für den Nachweis des betreffenden Schadorganismus amtlich auf Anzeichen von *Grapholita packardi* Zeller kontrolliert wurde,undiii. wo die Pflanzen auf einer Produktionsfläche unter Anwendung geeigneter Präventivbehandlungen angezogen wurden und durch jährlich zu geeigneten Zeitpunkten des Jahres für den Nachweis des betreffenden Schadorganismus durchgeführte amtliche Erhebungen bestätigt wurde, dass sie frei von *Grapholita packardi* Zeller ist,undiv. die Pflanzen unmittelbar vor der Ausfuhr gründlich auf *Grapholita packardi* Zeller kontrolliert wurden;oderc. auf einer insektensicheren Produktionsfläche zum Schutz gegen die Einschleppung von *Grapholita packardi* Zeller gestanden haben. |
+| 44. Pflanzen von *Crataegus* L., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer, in denen *Phyllosticta solitaria*Ell. & Ev. bekanntermassen auftritt | Amtliche Feststellung, dass auf Pflanzen am Erzeugungsort seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von *Phyllosticta solitaria* Ell. & Ev. festgestellt wurden. |
+| 45. Zum Anpflanzen bestimmte Pflanzen von *Cydonia* Mill., *Fragaria* L., *Malus* Mill., *Prunus* L., *Pyrus* L., *Ribes* L., *Rubus* L., ausser Samen | ex 0602.1000 ex 0602.2011 ex 0602.2019 ex 0602.2021 ex 0602.2029 ex 0602.2031 ex 0602.2029 ex 0602.2041 ex 0602.2049 ex 0602.2051 ex 0602.2059 ex 0602.2071 ex 0602.2072 ex 0602.2079 ex 0602.2081 ex 0602.2082 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer, in denen aussereuropäische Viren, Viroide und Phytoplasmen oder *Phyllosticta solitaria* Ell. & Ev. bekanntermassen an den betreffenden Gattungen auftreten | Amtliche Feststellung, dass an den Pflanzen am Erzeugungsort seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome einer durch aussereuropäische Viren, Viroide und Phytoplasmen sowie *Phyllosticta solitaria* Ell. & Ev. verursachten Krankheit festgestellt wurden. |
+| 46. Pflanzen von *Malus* Mill., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.2011 ex 0602.2019 ex 0602.2021 ex 0602.2029 ex 0602.2071 ex 0602.2081 ex 0602.9091 ex 0602.9099 | Alle Drittländer, in denen Cherry rasp leaf virus oder Tomato ringspot virus bekanntermassen auftritt | Amtliche Feststellung, dass:a. die Pflanzen:i. im Rahmen eines Zertifizierungssystems unter der Voraussetzung amtlich anerkannt wurden, dass sie in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und mit geeigneten Indikatoren oder gleichwertigen Verfahren zumindest auf Cherry rasp leaf virus und Tomato ringspot virus amtlich getestet und dabei als frei von diesen Schadorganismen befunden wurde,oderii. in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und während der letzten drei abgeschlossenen Vegetationsperioden mit geeigneten Indikatoren oder gleichwertigen Verfahren zumindest auf Cherry rasp leaf virus und Tomato ringspot virus amtlich getestet und dabei als frei von diesen Schadorganismen befunden wurde;b. weder an Pflanzen am Erzeugungsort noch an anfälligen Pflanzen in seiner unmittelbaren Nähe seit Beginn der letzten abgeschlossenen Vegetationsperiode Symptome einer durch Cherry rasp leaf virus oder Tomato ringspot virus verursachten Krankheit festgestellt wurden. |
+| 47. Pflanzen von *Prunus* L., zum Anpflanzen bestimmt, ausser Samen im Fall von Buchstabe b | ex 0602.1000 ex 0602.2031 ex 0602.2039 ex 0602.2041 ex 0602.2049 ex 0602.2072 ex 0602.2082 ex 0602.9091 ex 0602.9099 ex 1209.9999 | a. Alle Drittländer, in denen Tomato ringspot virus bekanntermassen auftrittb. Alle Drittländer, in denen American plum line pattern virus, Cherry rasp leaf virus, Peach mosaic virus, Peach rosette mosaic virus bekanntermassen auftreten | Amtliche Feststellung, dass:a. die Pflanzen:i. im Rahmen eines Zertifizierungssystems unter der Voraussetzung amtlich anerkannt wurden, dass sie in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und zumindest auf die relevanten Quarantäneorganismen mit geeigneten Indikatoren für das Auftreten dieser Schadorganismen oder gleichwertigen Verfahren amtlich getestet und dabei als frei von diesen Schadorganismen befunden wurde,oderii. in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und während der letzten drei abgeschlossenen Vegetationszyklen zumindest auf die relevanten Quarantäneorganismen mit geeigneten Indikatoren für das Auftreten dieser Schadorganismen oder gleichwertigen Verfahren mindestens einmal amtlich getestet und dabei als frei von diesen Quarantäneorganismen befunden wurde;b. weder an Pflanzen am Erzeugungsort noch an anfälligen Pflanzen in seiner unmittelbaren Nähe seit Beginn der letzten drei abgeschlossenen Vegetationsperioden Symptome einer durch die relevanten Quarantäneorganismen verursachten Krankheit festgestellt wurden. |
+| 48. Pflanzen von *Rubus* L., zum Anpflanzen bestimmt, ausser Samen im Fall von Buchstabe b | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9091 ex 0602.9099 ex 1202.9999 | a. Alle Drittländer, in denen Tomato ringspot virus, Black raspberry latent virus bekanntermassen auftretenb. Alle Drittländer, in denen Raspberry leaf curl virus, Cherry rasp leaf virus bekanntermassen auftreten | a. Die Pflanzen sind frei von Blattläusen einschliesslich ihrer Eier;b. amtliche Feststellung, dassi. die Pflanzen:– im Rahmen eines Zertifizierungssystems unter der Voraussetzung amtlich anerkannt wurden, dass sie in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und zumindest auf die relevanten Quarantäneorganismen mit geeigneten Indikatoren für das Auftreten dieser Schadorganismen oder gleichwertigen Verfahren amtlich getestet und dabei als frei von diesen Quarantäneorganismen befunden wurde,oder– in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und während der letzten drei abgeschlossenen Vegetationsperioden zumindest auf die relevanten Quarantäneorganismen mit geeigneten Indikatoren für das Auftreten dieser Schadorganismen oder gleichwertigen Verfahren mindestens einmal amtlich getestet und dabei als frei von diesen Quarantäneorganismen befunden wurde;ii. weder an Pflanzen am Erzeugungsort noch an anfälligen Pflanzen in seiner unmittelbaren Nähe seit Beginn der letzten drei abgeschlossenen Vegetationsperioden Symptome einer durch die relevanten Quarantäneorganismen verursachten Krankheit festgestellt wurden. |
+| 49. Pflanzen von *Fragaria* L., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.9019 | Alle Drittländer, in denen Strawberry witches‘ broom phytoplasma bekanntermassen auftritt | Amtliche Feststellung, dass:a. die Pflanzen, ausser aus Samen gezogenes Pflanzgut:i. entweder im Rahmen eines Zertifizierungssystems unter der Voraussetzung amtlich anerkannt wurden, dass sie in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und zumindest auf Strawberry witches‘ broom phytoplasma mit geeigneten Indikatoren für das Auftreten dieser Schadorganismen oder gleichwertigen Verfahren amtlich getestet und dabei als frei von Strawberry witches‘ broom phytoplasma befunden wurde,oderii. in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und während der letzten drei abgeschlossenen Vegetationsperioden zumindest auf Strawberry witches‘ broom phytoplasma mit geeigneten Indikatoren für das Auftreten dieser Schadorganismen oder gleichwertigen Verfahren mindestens einmal amtlich getestet und dabei als frei von Strawberry witches‘ broom phytoplasma befunden wurde;b. weder an Pflanzen am Erzeugungsort noch an anfälligen Pflanzen in seiner unmittelbaren Nähe seit Beginn der letzten abgeschlossenen Vegetationsperiode Symptome einer durch Strawberry witches‘ broom phytoplasma verursachten Krankheit festgestellt wurden. |
+| 50. Pflanzen von *Fragaria* L., zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.9019 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen aus einem Gebiet stammen, das bekanntermassen frei von *Anthonomus signatus* Say und *Anthonomus bisignifer* Schenkling ist. |
+| 51. Pflanzen von *Aegle* Corrêa, *Aeglopsis* Swingle, *Afraegle* Engl, *Atalantia* Corrêa, *Balsamocitrus* Stapf, *Burkillanthus* Swingle, *Calodendrum* Thunb., *Choisya* Kunth, *Clausena* Burm. f., *Limonia* L., *Microcitrus* Swingle., *Murraya* J. Koenig ex L., *Pamburus* Swingle, *Severinia* Ten., *Swinglea* Merr., *Triphasia* Lour. und *Vepris* Comm., ausser Früchten (aber einschliesslich Samen); sowie Samen von *Citrus* L., *Fortunella* Swingle und *Poncirus* Raf. und ihren Hybriden | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0603.1931 ex 0603.1938 ex 0604.2029 ex 0604.2090 ex 1209.3000 ex 1209.9991 ex 1209.9999 ex 1404.9080 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen aus einem Land stammen, das nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Candidatus* Liberibacter africanus, *Candidatus* Liberibacter americanus und *Candidatus* Liberibacter asiaticus, Auslöser der Huanglongbing-Krankheit von Citrus (Citrus-Greening-Krankheit), anerkannt ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat. |
+| 52. Pflanzen von *Casimiroa* La Llave, *Choisya* Kunth *Clausena* Burm. f., *Murraya* J.Koenig ex L., *Vepris* Comm, *Zanthoxylum* L., ausser Früchte und Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0603.1931 ex 0603.1338 ex 0604.2029 ex 0604.2090 ex 1404.9080 | Alle Drittländer | Amtliche Feststellung, dass:a. die Pflanzen aus einem Land stammen, in dem *Trioza erytreae* Del Guercio bekanntermassen nicht auftritt;oderb. die Pflanzen aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Trioza erytreae* Del Guercio anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderc. die Pflanzen an einem Erzeugungsort gestanden haben, der bei der nationalen Pflanzenschutzorganisation des Ursprungslandes registriert ist und von dieser überwacht wird,undwo die Pflanzen ein Jahr lang auf einer insektensicheren Produktionsfläche zum Schutz gegen die Einschleppung von *Trioza erytreae*Del Guercio gestanden haben,undwo vor der Verbringung in einem Zeitraum von mindestens einem Jahr zwei amtliche Kontrollen zu geeigneten Zeitpunkten durchgeführt und keine Anzeichen von *Trioza erytreae* Del Guercio festgestellt wurden,unddurch die Art der Handhabung und Verpackung der Pflanzen vor der Verbringung ein Befall nach Verlassen des Erzeugungsortes verhütet wurde. |
+| 53. Pflanzen von *Aegle* Corrêa, *Aeglopsis* Swingle, *Afraegle* Engl., *Amyris* P. Browne, *Atalantia* Corrêa, *Balsamocitrus* Stapf, *Choisya* Kunth, *Citropsis* Swingle & Kellerman, *Clausena* Burm. f., *Eremocitrus* Swingle, *Esenbeckia* Kunth., *Glycosmis* Corrêa, *Limonia* L., *Merrillia* Swingle, *Microcitrus* Swingle, *Murraya* J. Koenig ex L., *Naringi* Adans., *Pamburus* Swingle, *Severinia* Ten., *Swinglea* Merr., *Tetradium* Lour., *Toddalia* Juss., *Triphasia* Lour., *Vepris* Comm., *Zanthoxylum* L., ausser Früchte und Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0603.1931 ex 0603.1938 ex 0604.2029 ex 0604.2090 ex 1404.9080 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen:a. aus einem Land stammen, in dem *Diaphorina citri* Kuway bekanntermassen nicht auftritt;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Diaphorina citri* Kuway anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist. |
+| 54. Pflanzen von Microcitrus Swingle, *Naringi* Adans. und *Swinglea* Merr., ausser Früchte und Samen | ex 0602.1000 ex 0602.2051 ex 0602.2059 ex 0602.2079 ex 0602.2089 ex 0602.9019 ex 0602.9091 ex 0602.9099 ex 0603.1931 ex 0603.1938 ex 0602.2029 ex 0604.2090 ex 1404.9080 | Alle Drittländer | Amtliche Feststellung, dass die Pflanzen:a. aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Xanthomonas <br>citri pv. aurantifolii (Schaad et al.) Constantin et al. und Xanthomonas citri pv. citri ((Hasse) Constantin et al. anerkannt ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. aus einem Gebiet stammen, dass von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Xanthomonas citri* pv. *aurantifolii* (Schaad *et al*.) Constantin *et al.* and *Xanthomonas citri* pv. *citri* (Hasse) Constantin *et al.* anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat. |
+| 55. Pflanzen von *Palmae*, zum Anpflanzen bestimmt, ausser Samen | ex 0602.1000 ex 0602.9019 ex 0602.9091 ex 0602.9099 | Alle Drittländer ausser Albanien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Kanarische Inseln, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Türkei und Ukraine | Amtliche Feststellung, dass:a. die Pflanzen entweder aus einem Gebiet stammen, das bekanntermassen frei von Palm lethal yellowing phytoplasmas und Coconut cadang-cadang viroid ist, und weder am Erzeugungsort noch in seiner unmittelbaren Nähe seit Beginn der letzten abgeschlossenen Vegetationsperiode Symptome eines Befalls festgestellt wurden;oderb. an den Pflanzen seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Palm lethal yellowing phytoplasmas und Coconut cadang-cadang viroid festgestellt wurden und am Erzeugungsort vorhandene Pflanzen mit Symptomen, die auf einen Befall mit diesen Schadorganismen hinweisen könnten, an diesem Ort entfernt wurden und die Pflanzen einer geeigneten Behandlung zur Tilgung von *Myndus crudus* Van Duzee unterzogen wurden;c. im Fall von Pflanzen in Gewebekulturen die Pflanzen von Material stammen, das die unter den Buchstaben a oder b genannten Voraussetzungen erfüllt. |
+| 56. Pflanzen von *Cryptocoryne* sp., *Hygrophila* sp. und *Vallisneria* sp. | ex 0602.1000 ex 0602.9091 ex 0602.9099 ex 0604.2090 | Alle Drittländer | Amtliche Feststellung, dass die Wurzeln anhand einer repräsentativen Probe mit geeigneten Methoden zum Nachweis der Schadorganismen zumindest auf schädliche Nematoden getestet und dabei als frei von den schädlichen Nematoden befunden wurden. |
+| 57. Früchte von *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf., und ihren Hybriden | ex 0805.1000 ex 0805.2100 ex 0805.2200 ex 0805.2900 ex 0805.4000 ex 0805.5000 ex 0805.9000 | Alle Drittländer | Die Früchte sind frei von Stielen und Laub, und die Verpackung ist mit einer geeigneten Ursprungskennzeichnung versehen. |
+| 58. Früchte von *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf., *Microcitrus* Swingle, *Naringi* Adans., *Swinglea* Merr. und ihren Hybriden | ex 0805.1000 ex 0805.2100 ex 0805.2200 ex 0805.2900 ex 0805.4000 ex 0805.5000 ex 0805.9000 | Alle Drittländer | Amtliche Feststellung, dass:a. die Früchte aus einem Land stammen, das nach den einschlägigen Standards für pflanzengesundheitliche Massnahmen als frei von *Xanthomonas citri* pv. *aurantifolii* (Schaad *et al.*) Constantin *et al.* und *Xanthomonas citri* pv. *citri* (Hasse) Constantin *et al.* anerkannt wurde, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. die Früchte aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Xanthomonas *citri* pv. *aurantifolii* (Schaad *et al*.) Constantin *et al*. und *Xanthomonas citri* pv. *citri* (Hasse) Constantin et al. anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. die Früchte von einem Erzeugungsort stammen, der von der nationalen Pflanzenschutzorganisation im Ursprungsland nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Xanthomonas citri* pv. *aurantifolii* (Schaad *et al.*) Constantin *et al.* und *Xanthomonas citri* pv. *citri* (Hasse) Constantin *et al.* anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderd. auf der Produktionsfläche und in ihrer unmittelbaren Nähe geeignete Behandlungen und Anbaumethoden gegen *Xanthomonas citri* pv. *aurantifolii* (Schaad *et al.*) Constantin *et al.* und *Xanthomonas citri* pv. *citri* (Hasse) Constantin *et al.* angewandt werden,unddie Früchte einer Behandlung mit Natriumorthophenylphenat oder einer anderen wirksamen Behandlung unterzogen wurden, die im Pflanzengesundheitszeugnis angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oderder Europäischen Kommission die Behandlungsmethode zuvor schriftlich mitgeteilt hat,undamtliche Kontrollen, die zu geeigneten Zeitpunkten vor der Ausfuhr durchgeführt wurden, ergeben haben, dass die Früchte keine Symptome von *Xanthomonas citri* pv. *aurantifolii* (Schaad *et al.*) Constantin *et al.* und *Xanthomonas citri* pv. *citri* (Hasse) Constantin *et al.* aufweisen,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;odere. bei zur industriellen Verarbeitung bestimmten Früchten amtliche Kontrollen vor der Ausfuhr ergeben haben, dass die Früchte keine Symptome von *Xanthomonas citri* pv. *aurantifolii* (Schaad *et al.*) Constantin *et al.* und *Xanthomonas citri* pv. *citri* (Hasse) Constantin *et al.* aufweisen,undauf der Produktionsfläche und in ihrer unmittelbaren Nähe geeignete Behandlungen und Anbaumethoden gegen *Xanthomonas citri* pv. *aurantifolii* (Schaad *et al.*) Constantin *et al.* und *Xanthomonas citri* pv. *citri* (Hasse) Constantin *et al.* angewandt werden,unddie Früchte unter Bedingungen verbracht, gelagert und verarbeitet werden, die vom BLW oder der Europäischen Kommission genehmigt wurden,unddie Früchte in Einzelverpackungen befördert wurden, die mit einer Etikette mit einem Rückverfolgungscode und dem Hinweis versehen sind, dass die Früchte zur industriellen Verarbeitung bestimmt sind,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind. |
+| 59. Früchte von *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf., und ihren Hybriden | ex 0805.1000 ex 0805.2100 ex 0805.2200 ex 0805.2900 ex 0805.4000 ex 0805.5000 ex 0805.9000 | Alle Drittländer | Amtliche Feststellung, dass:a. die Früchte aus einem Land stammen, das nach den einschlägigen <br>Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Pseudocercospora angolensis*(T. Carvalho & O. Mendes) Crous & U. Braun anerkannt ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen <br>Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. die Früchte aus einem Gebiet stammen, das nach den einschlägigen <br>Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Pseudocercospora angolensis* (T. Carvalho & O. Mendes) Crous & U. Braun anerkannt ist, was im Pflanzengesundheitszeugnis in der Rubrik <br>«Zusätzliche Erklärung» angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen <br>Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt <br>hat;oderc. weder auf der Produktionsfläche noch in deren unmittelbarer Nähe <br>seit Beginn der letzten Vegetationsperiode Symptome von *Pseudocercospora angolensis* (T. Carvalho & O. Mendes) Crous & U. Braun festgestellt wurden und keine auf der Produktionsfläche geernteten Früchte bei einer geeigneten amtlichen Untersuchung Symptome eines Befalls mit diesem Schadorganismus aufwiesen. |
+| 60. Früchte von *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. und ihren Hybriden, ausgenommen Früchte von *Citrus* *aurantium* L. und *Citrus* *latifolia* Tanaka | ex 0805.1000 ex 0805.2100 ex 0805.2200 ex 0805.2900 ex 0805.4000 ex 0805.5000 ex 0805.9000 | Alle Drittländer | Amtliche Feststellung, dass:a. die Früchte aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Phyllosticta citricarpa* (McAlpine) Van der Aa befunden wurde, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes der Europäischen Kommission oder dem BLW diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. die Früchte aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Phyllosticta citricarpa* (McAlpine) Van der Aa befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. die Früchte von einem Erzeugungsort stammen, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Phyllosticta citricarpa* (McAlpine) Van der Aa befunden wurde und der im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist,unddie Früchte bei der amtlichen Inspektion einer nach internationalen Standards bestimmten repräsentativen Probe keine Symptome von *Phyllosticta citricarpa* (McAlpine) Van der Aa aufwiesen;oderd. die Früchte von einer Produktionsfläche stammen, auf der geeignete Behandlungen und Anbaumethoden gegen *Phyllosticta citricarpa* (McAlpine) Van der Aa angewandt werden,undwährend der Vegetationsperiode seit Beginn der letzten Vegetationsperiode amtliche Inspektionen auf der Produktionsfläche durchgeführt und dabei an den Früchten keine Symptome von *Phyllosticta citricarpa* (McAlpine) Van der Aa festgestellt wurden,unddie von dieser Produktionsfläche geernteten Früchte bei einer amtlichen Inspektion einer nach internationalen Standards bestimmten repräsentativen Probe vor der Ausfuhr als frei von Symptomen von *Phyllosticta citricarpa* (McAlpine) Van der Aa befunden werden,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;odere. bei zur industriellen Verarbeitung bestimmten Früchten die Früchte bei einer amtlichen Inspektion einer nach internationalen Standards bestimmten repräsentativen Probe vor der Ausfuhr als frei von Symptomen von *Phyllosticta citricarpa* (McAlpine) van der Aa befunden wurdenunddas Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» eine Feststellung enthält, wonach die Früchte von einer Produktionsfläche stammen, die zum geeigneten Zeitpunkt des Jahres zum Nachweis des Auftretens des betreffenden Schadorganismus geeigneten Behandlungen gegen *Phyllosticta citricarpa* (McAlpine) Van der Aa unterzogen wird,unddie Früchte unter Bedingungen verbracht, gelagert und verarbeitet werden, die vom BLW oder der Europäischen Kommission genehmigt wurden,unddie Früchte in Einzelverpackungen befördert wurden, die mit einem Etikett mit einem Rückverfolgungscode und dem Hinweis versehen sind, dass die Früchte zur industriellen Verarbeitung bestimmt sind,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind. |
+| 61. Früchte von *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. und ihren Hybriden, *Mangifera* L. und *Prunus* L. | ex 0804.5000 ex 0805.1000 ex 0805.2100 ex 0805.2200 ex 0805.2900 ex 0805.4000 ex 0805.5000 ex 0805.9000 0809.10 0809.21 0809.29 0809.3010 0809.3020 0809.40 | Alle Drittländer | Amtliche Feststellung, dass:a. die Früchte aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Tephritidae (aussereuropäische Arten), wofür diese Früchte bekanntermassen anfällig sind, befunden wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. die Früchte aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Tephritidae (aussereuropäische Arten), wofür die genannten Früchte bekanntermassen anfällig sind, befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. weder am Erzeugungsort noch in seiner unmittelbaren Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode bei amtlichen Inspektionen, die in den drei Monaten vor der Ernte mindestens monatlich durchgeführt wurden, Anzeichen von Tephritidae (aussereuropäische Arten), für die diese Früchte bekanntermassen anfällig sind, beobachtet wurden und keine am Erzeugungsort geernteten Früchte bei einer geeigneten amtlichen Untersuchung Anzeichen eines Befalls mit dem relevanten Schadorganismus aufwiesenundAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;oderd. die Früchte in einen wirksamen Systemansatz einbezogen waren oder einer wirksamen Nacherntebehandlung unterzogen wurden, um sicherzustellen, dass sie frei von Tephritidae (aussereuropäische Arten) sind, wofür diese Früchte bekanntermassen anfällig sind, und die Anwendung des Systemansatzes oder Einzelheiten der Behandlungsmethode im Pflanzengesundheitszeugnis angegeben sind, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission den Systemansatz oder die Behandlungsmethode zuvor schriftlich mitgeteilt hat. |
+| 62. Früchte von *Capsicum* (L.), *Citrus* L., ausser *Citrus limon* (L.) Osbeck. und *Citrus* *aurantiifolia* (Christm.) Swingle, *Prunus persica* (L.) Batsch und *Punica granatum* L. | 0709.6011 0709.6012 0709.6090 ex 0805.1000 ex 0805.2100 ex 0805.2200 ex 0805.2900 ex 0805.4000 ex 0805.5000 ex 0805.9000 0809.3010 0809.3020 ex 0810.9098 | Alle Länder des afrikanischen Kontinents, Kap Verde, Sankt Helena, Madagaskar, La Réunion, Mauritius und Israel | Amtliche Feststellung, dass die Früchte:a. aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Thaumatotibia leucotreta* (Meyrick) anerkannt wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Thaumatotibia leucotreta* (Meyrick) befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission den Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. von einem Erzeugungsort stammen, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Thaumatotibia leucotreta* (Meyrick) befunden wurde,und dass Angaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sindund dass am Erzeugungsort zu geeigneten Zeitpunkten während der Vegetationsperiode amtliche Inspektionen, einschliesslich einer visuellen Untersuchung repräsentativer Proben der Früchte durchgeführt wurden und dabei *Thaumatotibia leucotreta* (Meyrick) nicht nachgewiesen wurde;oderd. einer wirksamen Kältebehandlung unterzogen wurden, um sicherzustellen, <br>dass sie frei sind von *Thaumatotibia leucotreta* (Meyrick), oder einem wirksamen Systemansatz oder einer anderen wirksamen Nacherntebehandlung, um sicherzustellen, dass sie frei sind von *Thaumatotibia leucotreta* (Meyrick), und die Anwendung des Systemansatzes oder Einzelheiten der Behandlungsmethode im Pflanzengesundheitszeugnis angegeben sind, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission den Systemansatz oder die Nacherntebehandlung zusammen mit einem Nachweis über ihre Wirksamkeit zuvor schriftlich mitgeteilt hat. |
+| 63. Früchte von Malus Mill., *Prunus* L., *Pyrus* L. und *Vaccinium* L. | 0808.10 0808.30 0809.10 0809.21 0809.29 0809.30 0809.40 0810.40 | Kanada, Mexiko und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die Früchte:a. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Grapholita packardi* Zeller befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. von einem Erzeugungsort stammen, an dem zu geeigneten Zeitpunkten während der Vegetationsperiode amtliche Inspektionen und Erhebungen zum Nachweis von *Grapholita packardi* Zeller durchgeführt werden, einschliesslich der Inspektion einer repräsentativen Probe der Früchte, bei der der Schadorganismus nicht nachgewiesen wurde,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;oderc. in einen wirksamen Systemansatz einbezogen waren oder einer wirksamen Nacherntebehandlung unterzogen wurden, um sicherzustellen, dass sie <br>frei von *Grapholita packardi* Zeller sind, und die Anwendung des Systemansatzes oder Einzelheiten der Behandlungsmethode im Pflanzengesundheitszeugnis angegeben sind, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission den Systemansatz oder die Methode der Nacherntebehandlung zuvor schriftlich mitgeteilt hat. |
+| 64. Früchte von *Malus* Mill. und *Pyrus* L. | 0808.10 0808.30 | Alle Drittländer | Amtliche Feststellung, dass die Früchte:a. aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Botryosphaeria kuwatsukai* (Hara) G.Y. Sun & E. Tanaka befunden wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes gemäss den einschlägigen Internationalen Standards <br>für pflanzengesundheitliche Massnahmen als frei von *Botryosphaeria kuwatsukai* (Hara) G.Y. Sun & E. Tanaka befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern <br>die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. von einem Erzeugungsort stammen, an dem zu geeigneten Zeitpunkten während der Vegetationsperiode zum Nachweis des Schadorganismus amtliche Inspektionen und Erhebungen zum Nachweis von *Botryosphaeria kuwatsukai* (Hara) G.Y. Sun & E. Tanaka durchgeführt werden, einschliesslich der visuellen Inspektion einer repräsentativen Probe der Früchte, bei der der Schadorganismus nicht nachgewiesen wurde,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;oderd. in einen wirksamen Systemansatz einbezogen oder einer wirksamen Nacherntebehandlung unterzogen wurden, um sicherzustellen, dass sie <br>frei von *Botryosphaeria kuwatsukai* (Hara) G.Y. Sun & E. Tanaka sind, <br>und die Anwendung des Systemansatzes oder Einzelheiten der Behandlungsmethode im Pflanzengesundheitszeugnis angegeben sind, <br>sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission den Systemansatz oder <br>die Methode der Nacherntebehandlung zuvor schriftlich mitgeteilt <br>hat. |
+| 65. Früchte von *Malus* Mill. und *Pyrus* L. | 0808.10 0808.30 | Alle Drittländer | Amtliche Feststellung, dass die Früchte a. aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Anthonomus quadrigibbus* Say befunden wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Anthonomus quadrigibbus* Say befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. von einem Erzeugungsort stammen, an dem zu geeigneten Zeitpunkten während der Vegetationsperiode amtliche Inspektionen und Erhebungen zum Nachweis von *Anthonomus quadrigibbus* Say durchgeführt werden, einschliesslich der visuellen Inspektion einer repräsentativen Probe der Früchte, bei der der Schadorganismus nicht nachgewiesen wurde,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;oderd. in einen wirksamen Systemansatz einbezogen oder einer wirksamen Nacherntebehandlung unterzogen wurden, um sicherzustellen, dass sie frei von *Anthonomus quadrigibbus* Say sind, und die Anwendung des Systemansatzes oder Einzelheiten der Behandlungsmethode im Pflanzengesundheitszeugnis angegeben sind, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission den Systemansatz oder die Methode der Nacherntebehandlung zuvor schriftlich mitgeteilt hat. |
+| 66. Früchte von *Malus* Mill. | 0808.10 | Alle Drittländer | Amtliche Feststellung, dass die Früchte:a. aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Grapholita prunivora* (Walsh), *Grapholita inopinata* (Heinrich) und *Rhagoletis pomonella* (Walsh) befunden wurde, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Grapholita prunivora* (Walsh), *Grapholita inopinata* (Heinrich) und *Rhagoletis pomonella* (Walsh) befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. von einem Erzeugungsort stammen, an dem zu geeigneten Zeitpunkten während der Vegetationsperiode zum Nachweis des Schadorganismus bzw. der Schadorganismen amtliche Inspektionen und Erhebungen zum Nachweis von *Grapholita prunivora* (Walsh), *Grapholita inopinata* (Heinrich) und *Rhagoletis pomonella* (Walsh) durchgeführt werden, einschliesslich der visuellen Inspektion einer repräsentativen Probe von Früchten, bei der der Schadorganismus bzw. die Schadorganismen nicht nachgewiesen wurden,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;oderd. in einen wirksamen Systemansatz einbezogen oder einer wirksamen Nacherntebehandlung unterzogen wurden, um sicherzustellen, dass sie frei von *Grapholita prunivora* (Walsh), *Grapholita inopinata* (Heinrich) und *Rhagoletis pomonella* (Walsh) sind, und die Anwendung des Systemansatzes oder Einzelheiten der Behandlungsmethode im Pflanzengesundheitszeugnis angegeben sind, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission den Systemansatz oder die Methode der Nacherntebehandlung zuvor schriftlich mitgeteilt hat. |
+| 67. Früchte von Solanaceae | 0702.00 0709.30 0709.60 ex 0709.9999 | Australien, Neuseeland und alle Länder des amerikanischen Kontinents | Amtliche Feststellung, dass die Früchte:a. aus einem Land stammen, das nach einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Bactericera cockerelli* (Sulc.) befunden wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Bactericera cockerelli* (Sulc.) befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. von einem Erzeugungsort stammen, an dem einschliesslich seiner unmittelbaren Umgebung in den letzten drei Monaten vor der Ausfuhr amtliche Inspektionen und Erhebungen zum Nachweis von *Bactericera cockerelli* (Sulc.) durchgeführt und wirksame Behandlungen angewandt werden, um die Befallsfreiheit zu gewährleisten, und repräsentative Proben der Früchte vor der Ausfuhr kontrolliert wurden,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;oderd. von einem insektensicheren Erzeugungsort stammen, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes auf der Grundlage amtlicher Inspektionen und Erhebungen, die in den drei Monaten vor der Ausfuhr durchgeführt wurden, als frei von *Bactericera cockerelli* (Sulc.) befunden wurde,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind. |
+| 68. Früchte von *Capsicum annuum* L., *Solanum aethiopicum* L., *Solanum lycopersicum* L. und *Solanum melongena*L. | 0702.00 0709.30 ex 0709.6011 ex 0709.6012 ex 0709.6090 ex 0709.9999 | Alle Drittländer | Amtliche Feststellung, dass die Früchte:a. aus einem Land stammen, das nach den einschlägigen Internationalen <br>Standards für pflanzengesundheitliche Massnahmen als frei von *Neoleucinodes elegantalis* (Guenée) befunden wurde, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt <br>hat;[tab]oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Neoleucinodes elegantalis* (Guenée) befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist, sofern die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BLW oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderc. von einem Erzeugungsort stammen, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Neoleucinodes elegantalis* (Guenée) befunden wurde, und am Erzeugungsort zu geeigneten Zeitpunkten während der Vegetationsperiode zum Nachweis des Schadorganismus amtliche Inspektionen durchgeführt wurden, einschliesslich der Untersuchung repräsentativer Proben der Früchte, bei der *Neoleucinodes elegantalis* (Guenée) nicht nachgewiesen wurde,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind;oderd. von einer insektensicheren Produktionsfläche stammen, die von der nationalen Pflanzenschutzorganisation des Ursprungslandes auf der Grundlage amtlicher Inspektionen und Erhebungen, die in den drei Monaten vor der Ausfuhr durchgeführt wurden, als frei von *Neoleucinodes elegantalis* (Guenée) befunden wurde,undAngaben zur Rückverfolgbarkeit im Pflanzengesundheitszeugnis enthalten sind. |
+| 69. Früchte von *Solanum lycopersicum*L. und *Solanum melongena* L. | 0702.00 0709.30 | Alle Drittländer | Amtliche Feststellung, dass die Früchte:a. aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Keiferia lycopersicella* (Walsingham) befunden wurde;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Keiferia lycopersicella* (Walsingham) befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderc. von einem Erzeugungsort stammen, der von der nationalen Pflanzenschutzorganisation des Ursprungslandes auf der Grundlage amtlicher Inspektionen und Erhebungen, die während der letzten drei Monate vor der Ausfuhr durchgeführt wurden, als frei von *Keiferia lycopersicella* (Walsingham) befunden wurde und der im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist. |
+| 70. Früchte von *Solanum melongena* L. | 0709.30 | Alle Drittländer | Amtliche Feststellung, dass die Früchte:a. aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen frei von *Thrips palmi* Karny ist;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für Pflanzenschutzmassnahmen als frei von *Thrips palmi* Karny befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderc. unmittelbar vor der Ausfuhr amtlich kontrolliert und als frei von *Thrips palmi* Karny befunden wurden. |
+| 71. Früchte von *Momordica* L. | ex 0709.9999 | Alle Drittländer | Amtliche Feststellung, dass die Früchte:a. aus einem Land stammen, das nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen frei von *Thrips palmi* Karny ist;oderb. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für Pflanzenschutzmassnahmen als frei von *Thrips palmi* Karny befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist. |
+| 72. Früchte von *Capsicum* L. | 0709.60 | Belize, Costa Rica, Dominikanische Republik, El Salvador, Guatemala, Honduras, Jamaika, Mexiko, Nicaragua, Panama, Puerto Rico, Vereinigte Staaten von Amerika und Französisch-Polynesien, wo *Anthonomus eugenii* Cano bekanntermassen auftritt | Amtliche Feststellung, dass die Früchte:a. aus einem Gebiet stammen, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Anthonomus eugenii* Cano befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. von einem Erzeugungsort stammen, der im Ursprungsland von der nationalen Pflanzenschutzorganisation dieses Landes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Anthonomus eugenii* Cano befunden wurde und der im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist bei amtlichen Inspektionen, die in den zwei Monaten vor der Ausfuhr am Produktionsort und in seiner unmittelbaren Umgebung mindestens einmal monatlich durchgeführt wurden, für frei von *Anthonomus eugenii* Cano erklärt wurde. |
+| 73. Samen von *Zea mays* L. | 1005.1000 | Alle Drittländer | Amtliche Feststellung, dass:a. die Samen aus Gebieten stammen, die bekanntermassen frei von *Pantoea stewartii* subsp. *stewartii* (Smith) Mergaert, Verdonck & Kersters sind;oderb. eine repräsentative Probe der Samen getestet und dabei als frei von *Pantoea ste**wartii* subsp. *stewartii* (Smith) Mergaert, Verdonck & Kersters befunden wurde. |
+| 74. Samen der Gattungen Triticum L., *Secale* L. und *xTriticosecale* Wittm. ex A. Camus | 1001.1100 1001.9100 1002.1000 1008.6010 | Afghanistan, Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und Vereinigte Staaten von Amerika, wo *Tilletia indica* Mitra bekanntermassen auftritt | Amtliche Feststellung, dass die Samen aus einem Gebiet stammen, in dem *Tilletia indica* Mitra bekanntermassen nicht auftritt. Der Name des Gebiets ist im Pflanzengesundheitszeugnis in der Rubrik «Ursprungsort» angegeben. |
+| 75. Korn der Gattungen *Triticum* L., *Secale* L. <br>und *xTriticosecale* Wittm. ex A. Camus | 1001.19 1001.99 1002.9000 ex 1008.6000 | Afghanistan, Indien, Irak, Iran, Mexiko, Nepal, Pakistan, Südafrika und Vereinigte Staaten von Amerika, wo *Tilletia indica* Mitra bekanntermassen auftritt | Amtliche Feststellung, dass:a. das Korn aus einem Gebiet stammt, in dem *Tilletia indica* Mitra bekanntermassen nicht auftritt. Der Name des Gebiets ist im Pflanzengesundheitszeugnis in der Rubrik «Ursprungsort» angegeben;oderb. an den Pflanzen am Produktionsort während ihrer letzten abgeschlossenen Vegetationsperiode keine Symptome von *Tilletia indica* Mitra beobachtet wurden und repräsentative Kornproben, die sowohl bei der Ernte als auch vor dem Versand gezogen wurden, getestet und als frei von *Tilletia indica* Mitra befunden wurden; Letzteres ist im Pflanzengesundheitszeugnis in der Rubrik «Name des Erzeugnisses» als «getestet und als frei von *Tilletia indica* Mitra befunden» angegeben. |
+| 76. Holz von Nadelbäumen (Pinales), ausser *Thuja* L. und Taxus L., ausser Holz in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Nadelbäumen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,– Holz von *Libocedrus decurrens* Torr., wenn nachgewiesen werden kann, dass das Holz unter Anwendung einer Erhitzung auf eine Mindesttemperatur von 82 °C über einen Zeitraum von 7 bis 8 Tagen bearbeitet oder zu Bleistiften verarbeitet worden ist,auch Holz ohne seine natürliche Oberflächenrundung | ex 4401.1100 ex 4403.1100 4403.2100 4403.2200 4403.2300 4403.2400 ex 4403.2500 ex 4403.2600 ex 4404.1000 ex 4406.1100 ex 4406.9100 4407.1110 4407.1190 4407.1210 4407.1290 ex 4407.1910 ex 4407.1990 ex 4408.1000 ex 4416.0000 ex 9406.1000 | China, Japan, Kanada, Republik Korea, Mexiko, Taiwan und Vereinigte Staaten von Amerika, wo *Bursaphelenchus xylophilus* (Steiner et Buhrer) Nickle *et al.* bekanntermassen auftritt | Amtliche Feststellung, dass das Holz folgenden sachgerechten Verfahren unterzogen wurde:a. Erhitzung auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt, was durch die Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und im Pflanzengesundheitszeugnis angegeben wird,undamtliche Feststellung, dass das Holz nach seiner Behandlung bis zum Verlassen des Landes, das diese Feststellung vornimmt, ausserhalb der Flugzeit des Vektors *Monochamus* befördert wurde, unter Berücksichtigung einer Sicherheitsspanne von weiteren vier Wochen zu Beginn und am Ende der voraussichtlichen Flugzeit, oder mit einer Schutzabdeckung (ausser im Fall von rindenfreiem Holz), die gewährleistet, dass ein Befall mit *Bursaphelenchus xylophilus* (Steiner et Buhrer) Nickle *et al.* oder seinem Vektor ausgeschlossen ist;oderb. Begasung gemäss einer vom BAFU zugelassenen Spezifikation; der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer werden im Pflanzengesundheitszeugnis angegeben;oderc. Kesseldruckimprägnierung mit einem vom BAFU zugelassenen Produkt; der Wirkstoff, der Druck (psi oder kPa) und die Konzentration (%) werden im Pflanzengesundheitszeugnis angegeben;oderd. Erhitzung auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt und Kammertrocknung (Kiln-drying) bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS, was durch die Markierung «Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung zusammen mit der Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und im Pflanzengesundheitszeugnis angegeben wird. |
+| 77. Holz von Nadelbäumen (Pinales) in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Nadelbäumen gewonnen | 4401.2100 ex 4401.4000 | China, Japan, Kanada, Republik Korea, Mexiko, Taiwan und Vereinigte Staaten von Amerika, wo *Bursaphelenchus xylophilus* (Steiner et Buhrer) Nickle*et al.* bekanntermassen auftritt | Amtliche Feststellung, dass das Holz folgenden sachgerechten Verfahren unterzogen wurde:a. Erhitzung auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt; dies ist im Pflanzengesundheitszeugnis anzugeben,undamtliche Feststellung, dass das Holz nach seiner Behandlung bis zum Verlassen des Landes, das diese Feststellung vornimmt, ausserhalb der Flugzeit des Vektors *Monochamus* befördert wurde, unter Berücksichtigung einer Sicherheitsspanne von weiteren vier Wochen zu Beginn und am Ende der voraussichtlichen Flugzeit, oder mit einer Schutzabdeckung (ausser im Fall von rindenfreiem Holz), die gewährleistet, dass ein Befall mit *Bursaphelenchus xylophilus* (Steiner et Buhrer) Nickle *et al.* oder seinem Vektor ausgeschlossen ist;oderb. Begasung gemäss einer vom BAFU zugelassenen Spezifikation; der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) werden im Pflanzengesundheitszeugnis angegeben;oderc. Erhitzung auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt und Kammertrocknung <br>(Kiln-drying) bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS, was durch die Markierung <br>«Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung zusammen mit der Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und im Pflanzengesundheitszeugnis angegeben wird. |
+| 78. Holz von *Thuja* L. und *Taxus* L., ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Nadelbäumen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,[tab]auch Holz ohne seine natürliche Oberflächenrundung | ex 4401.1100 ex 4403.1100 ex 4403.2500 ex 4403.2600 ex 4404.1000 ex 4406.1100 ex 4406.9100 ex 4407.1910 ex 4407.1990 ex 4408.1000 ex 4416.0000 ex 9406.1000 | China, Japan, Kanada, Republik Korea, Mexiko, Taiwan und Vereinigte Staaten von Amerika, wo *Bursaphelenchus xylophilus* (Steiner et Buhrer) Nickle *et al.* bekanntermassen auftritt | Amtliche Feststellung, dass das Holz:a. frei von Rinde ist;oderb. bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying), was durch die Markierung «Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird;oderc. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was durch die Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und im Pflanzengesundheitszeugnis angegeben wird;oderd. sachgerecht gemäss einer vom BAFU zugelassenen Spezifikation begast worden ist; der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) werden im Pflanzengesundheitszeugnis angegeben;odere. sachgerecht mit einem vom BAFU zugelassenen Produkt kesseldruckimprägniert worden ist; der Wirkstoff, der Druck (psi oder kPa) und die Konzentration (%) werden im Pflanzengesundheitszeugnis angegeben. |
+| 79. Holz von Nadelbäumen (Pinales), ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Nadelbäumen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung | 4401.1100 4403.1100 4403.2100 4403.2200 4403.2300 4403.2400 4403.2500 4403.2600 4404.1000 4406.1100 4406.9100 4407.1110 4407.1190 4407.1210 4407.1290 4407.1910 4407.1990 4408.1000 ex 4416.0000 ex 9406.1000 | Kasachstan, Russland und Türkei | Amtliche Feststellung, dass das Holz:a. aus Gebieten stammt, die bekanntermassen frei sind von:i. *Monochamus* spp. (aussereuropäische Populationen),ii. *Pissodes cibriani* O’Brien, *Pissodes fasciatus* Leconte, *Pissodes nemorensis* Germar, *Pissodes nitidus* Roelofs, *Pissodes punctatus* Langor & Zhang, *Pissodes strobi* (Peck), *Pissodes terminalis* Hopping, *Pissodes yunnanensis* Langor & Zhang und *Pissodes zitacuarense* Sleeper,iii. *Scolytidae* spp. (aussereuropäisch),und im Pflanzengesundheitszeugnis in der Rubrik «Ursprungsort» angegeben sind;oderb. rindenfrei und frei von Wurmlöchern ist, die von der Gattung *Monochamus* spp. (aussereuropäische Populationen) verursacht werden und zu diesem Zweck als Wurmlöcher mit einem Durchmesser von mehr als 3 mm definiert werden;oderc. bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt <br>von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying), was <br>durch die Markierung «Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder <br>jeglicher Umhüllung angegeben wird;oderd. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was durch die Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und im Pflanzengesundheitszeugnis angegeben wird;odere. sachgerecht gemäss einer vom BAFU zugelassenen Spezifikation begast worden ist; der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) werden im Pflanzengesundheitszeugnis angegeben;oderf. sachgerecht mit einem vom BAFU zugelassenen Produkt kesseldruckimprägniert worden ist; der Wirkstoff, der Druck (psi oder kPa) und die Konzentration (%) werden im Pflanzengesundheitszeugnis angegeben. |
+| 80. Holz von Nadelbäumen (Pinales), ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Nadelbäumen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung | 4401.1100 4403.1100 4403.2100 4403.2200 4403.2300 4403.2400 4403.2500 4403.2600 4404.1000 4406.1100 4406.9100 4407.1110 4407.1190 4407.1210 4407.1290 4407.1910 4407.1990 4408.1000 ex 4416.0000 ex 9406.1000 | Alle Drittländer ausser – Albanien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Kanarische Inseln, Kasachstan, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland, San Marino, Serbien, Türkei und Ukraine,– China, Japan, Kanada, Republik Korea, Mexiko, Taiwan und Vereinigte Staaten von Amerika, wo *Bursaphelenchus xylophilus* (Steiner *et* Buhrer) Nickle *et al.* bekanntermassen auftritt | Amtliche Feststellung, dass das Holz:a. frei von Rinde und von Wurmlöchern ist, die von der Gattung *Monochamus* spp. (aussereuropäische Populationen) verursacht werden und zu diesem Zweck als Wurmlöcher mit einem Durchmesser von mehr als 3 mm definiert werden;oderb. bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying), was durch die Markierung «Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird;oderc. sachgerecht gemäss einer vom BAFU zugelassenen Spezifikation begast worden ist; der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) werden im Pflanzengesundheitszeugnis angegeben;oderd. sachgerecht mit einem vom BAFU zugelassenen Produkt kesseldruckimprägniert worden ist; der Wirkstoff, der Druck (psi oder kPa) und die Konzentration (%) werden im Pflanzengesundheitszeugnis angegeben;odere. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was durch die Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und im Pflanzengesundheitszeugnis angegeben wird. |
+| 81. Holz in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise gewonnen von Nadelbäumen (Pinales) | 4401.2100 ex 4401.4000 | Alle Drittländer ausser – Albanien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Kanarische Inseln, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, San Marino, Serbien und Ukraine,– China, Japan, Kanada, Republik Korea, Mexiko, Taiwan und Vereinigte Staaten von Amerika, wo *Bursaphelenchus xylophilus* (Steiner *et* Buhrer) Nickle *et al.* bekanntermassen auftritt | Amtliche Feststellung, dass das Holz:a. aus Gebieten stammt, die bekanntermassen frei von *Monochamus* spp. (aussereuropäische Populationen), *Pissodes cibriani* O’Brien, *Pissodes fasciatus* Leconte, *Pissodes nemorensis* Germar, *Pissodes nitidus* Roelofs, *Pissodes punctatus* Langor & Zhang, *Pissodes strobi* (Peck), *Pissodes terminalis* Hopping, *Pissodes yunnanensis* Langor & Zhang und *Pissodes zitacuarense* Sleeper, *Scolytidae* spp. (aussereuropäisch) sind.Das Gebiet wird im Pflanzengesundheitszeugnis in der Rubrik «Ursprungsort» angegeben;oderb. aus entrindetem Rundholz hergestellt worden ist;oderc. bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying);oderd. sachgerecht gemäss einer vom BAFU zugelassenen Spezifikation begast worden ist; der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) sind im Pflanzengesundheitszeugnis angegeben;odere. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis angegeben wird. |
+| 82. Lose Rinde <br>von Nadelbäumen <br>(Pinales) | ex 1404.9000 ex 4401.4000 | Alle Drittländer ausser Albanien, Andorra, Armenien, Aserbaidschan, Belarus, Bosnien und Herzegowina, Färöer, Georgien, Island, Kanarische Inseln, Moldau, Monaco, Montenegro, Nordmazedonien, Norwegen, Russland (nur die folgenden Teile: Föderaler Bezirk Zentralrussland (Tsentralny federalny okrug), Föderaler Bezirk Nordwestrussland (Severo-Zapadny federalny okrug), Föderaler Bezirk Südrussland (Yuzhny federalny okrug), Föderaler Bezirk Nordkaukasus (Severo-Kavkazsky federalny okrug) und Föderaler Bezirk Wolga (Privolzhsky federalny okrug)), San Marino, Serbien, Türkei und Ukraine | Amtliche Feststellung, dass die lose Rinde:a. sachgerecht mit einem vom BAFU zugelassenen Mittel begast worden ist; der Wirkstoff, die Mindesttemperatur der Rinde, die Dosierung (g/m3) und die Expositionsdauer (h) sind im Pflanzengesundheitszeugnis angegeben;oderb. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Rindenquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis angegeben ist;undc. nach ihrer Behandlung bis zum Verlassen des Landes, das diese Feststellung vornimmt, ausserhalb der Flugzeit des Vektors *Monochamus* befördert wurde, unter Berücksichtigung einer Sicherheitsspanne von weiteren vier Wochen zu Beginn und am Ende der voraussichtlichen Flugzeit, oder mit einer Schutzabdeckung, die gewährleistet, dass ein Befall mit *Bursaphelenchus xylophilus* (Steiner *et* Buhrer) Nickle *et al.* oder seinem Vektor ausgeschlossen ist. |
+| 83. Holz von *Juglans* L. und *Pterocarya* Kunth, ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss ganz oder teilweise von diesen Pflanzen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung | ex 4401.1200 ex 4403.1290 ex 4403.9900 ex 4404.2000 ex 4406.1200 ex 4407.9910 ex 4407.9980 ex 4408.9000 ex 4416.0000 ex 9406.1000 | Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz:a. aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Geosmithia morbida* Kolarík, Freeland, Utley & Tisserat und seinem Vektor *Pityophthorus juglandis* Blackman befunden wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 40 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was durch die Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung und im Pflanzengesundheitszeugnis angegeben ist;oderc. bis zur vollständigen Beseitigung der natürlichen Oberflächenrundung abgeviert wurde. |
+| 84. Lose Rinde und Holz von *Juglans* L. und Pterocarya Kunth in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Pflanzen gewonnen | ex 1404.9000 ex 4401.2200 ex 4401.4000 | Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz bzw. die lose Rinde:a. aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Geosmithia morbida* Kolarík, Freeland, Utley & Tisserat und seinem Vektor *Pityophthorus juglandis* Blackman befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 40 Minuten ohne Unterbrechung im gesamten Rinden- oder Holzquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis anzugeben ist. |
+| 85. Holz von *Acer saccharum*Marsh., auch Holz ohne seine natürliche Oberflächenrundung, ausser in Form von:– Holz zur Furnierherstellung,– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht | ex 4401.1200 ex 4403.1290 ex 4403.9900 ex 4404.2000 ex 4406.1200 ex 4406.9200 4407.9310 4407.9390 ex 4416.0000 ex 9406.1000 | Kanada und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying), was durch die Markierung «Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird. |
+| 86. Holz von *Acer <br>**saccharum*Marsh. <br>zur Furnierherstellung | ex 4403.1200 4407.9310 4407.9390 ex 4408.90 | Kanada und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz aus Gebieten stammt, die bekanntermassen frei von *Davidsoniella virescens* (R.W. Davidson) Z.W. de Beer, T.A. Duong & M.J. Wingf Moreau sind, und zur Furnierherstellung bestimmt ist. |
+| 87. Holz von *Fraxinus* L., *Juglans ailantifolia* Carr., *Juglans mandshurica* Maxim., *Ulmus davidiana*Planch. und *Pterocarya rhoifolia* Siebold & Zucc., ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Bäumen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung, sowie aus unbehandeltem Holz gefertigte Möbel und sonstige Gegenstände | ex 4401.1200 ex 4403.1290 ex 4403.9900 ex 4404.2000 ex 4406.1200 ex 4406.9200 4407.9510 4407.9590 ex 4407.9910 ex 4407.9980 ex 4408.9000 ex 4416.0000 ex 9406.1000 | China, Demokratische Volksrepublik Korea, Japan, Kanada, Mongolei, Republik Korea, Russland, Taiwan und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass:a. das Holz aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Agrilus planipennis* befunden wurde und das im Pflanzengesundheitszeugnis angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BAFU oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat;oderb. die Rinde und mindestens 2,5 cm des äusseren Splintholzes in einer von der nationalen Pflanzenschutzorganisation zugelassenen und überwachten Einrichtung entfernt wurden;oderc. das Holz mit ionisierenden Strahlen behandelt wurde, bis im gesamten Holz eine Mindestdosis von 1 kGy absorbiert war. |
+| 88. Holz in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise von *Fraxinus* L., *Juglans ailantifolia* Carr., *Juglans mandshurica* Maxim., *Ulmus davidiana* Planch. und *Pterocarya rhoifolia* Siebold & Zucc. gewonnen wurde | ex 4401.2200 ex 4401.4000 | China, Demokratische Volksrepublik Korea, Japan, Kanada, Mongolei, Republik Korea, Russland, Taiwan und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Agrilus planipennis* Fairmaire befunden wurde und das im Pflanzengesundheitszeugnis angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BAFU oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat. |
+| 89. Lose Rinde und Gegenstände aus Rinde von *Fraxinus* L., *Juglans* *ailantifolia* Carr., *Juglans* *mandshurica* Maxim., *Ulmus* *davidiana* Planch. und *Pterocarya* *rhoifolia* Siebold & Zucc. | ex 1404.9000 ex 4401.4000 | China, Demokratische Volksrepublik Korea, Japan, Kanada, Mongolei, Republik Korea, Russland, Taiwan und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass die Rinde aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Agrilus planipennis* Fairmaire befunden wurde und das im Pflanzengesundheitszeugnis angegeben ist, und die nationale Pflanzenschutzorganisation des betreffenden Drittlandes dem BAFU oder der Europäischen Kommission diesen Status der Befallsfreiheit zuvor schriftlich mitgeteilt hat. |
+| 90. Holz von *Quercus* L., ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss,– Fässern, Trögen, Bottichen, Kübeln und anderen Böttcherwaren und Teilen davon, einschliesslich Fassstäben, wenn nachgewiesen werden kann, dass das Holz unter Anwendung einer Erhitzung auf eine Mindesttemperatur von 176 °C für 20 Minuten verarbeitet oder hergestellt worden ist,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz und der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung | ex 4401.1200 ex 4403.1290 4403.9100 ex 4404.2000 ex 4406.1200 ex 4406.9200 4407.9110 4407.9190 ex 4408.9000 ex 4416.0000 ex 9406.1000 | Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz: a. bis zur vollständigen Beseitigung der Rundungen abgeviert wurde; oder b. rindenfrei ist und der Feuchtigkeitsgehalt des Holzes 20 % TS nicht übersteigt; oderc. rindenfrei ist und durch eine geeignete Heissluft- oder Heisswasserbehandlung desinfiziert wurde;oderd. im Fall von Schnittholz mit oder ohne Rindenreste bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying), was durch die Markierung «Kiln-dried» oder«KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird. |
+| 91. Holz in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von *Quercus* L. gewonnen | ex 4401.2200 ex 4401.4000 | Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz:a. bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying);oderb. sachgerecht gemäss einer vom BAFU zugelassenen Spezifikation begast worden ist; der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) sind im Pflanzengesundheitszeugnis angegeben;oderc. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis angegeben wird. |
+| 92. Holz von *Betula* L., ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Bäumen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung, sowie aus unbehandeltem Holz gefertigte Möbel und sonstige Gegenstände | ex 4401.1200 ex 4403.1200 4403.9500 ex 4404.2000 ex 4406.1200 ex 4406.9200 4407.9610 4407.9690 ex 4408.9000 ex 4416.0000 ex 9406.1000 | Kanada und Vereinigte Staaten von Amerika, wo *Agrilus anxius* Gory bekanntermassen auftritt | Amtliche Feststellung, dass:a. die Rinde und mindestens 2,5 cm des äusseren Splintholzes in einer von der nationalen Pflanzenschutzorganisation zugelassenen und überwachten Einrichtung entfernt wurden;oderb. das Holz mit ionisierenden Strahlen behandelt wurde, bis im gesamten Holz eine Mindestdosis von 1 kGy absorbiert war. |
+| 93. Holzplättchen, Holzschnitzel, Sägespäne, Holzabfälle oder Holzausschuss, ganz oder teilweise von *Betula* L. gewonnen | ex 4401.2200 ex 4401.4000 | Alle Drittländer | Amtliche Feststellung, dass das Holz aus einem Land stammt, das bekanntermassen frei von *Agrilus anxius* Gory ist. |
+| 94. Rinde und Gegenstände aus Rinde von *Betula* L. | ex 1404.9000 ex 4401.4000 | Kanada und Vereinigte Staaten von Amerika, wo *Agrilus anxius* Gory bekanntermassen auftritt | Amtliche Feststellung, dass die Rinde frei von Holz ist. |
+| 95. Holz von *Platanus* L., ausser:– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung, sowie Holz in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, das ganz oder teilweise von *Platanus* L. gewonnen wurde | ex 4401.1200 ex 4403.1200 ex 4403.9900 ex 4404.2000 ex 4406.1200 ex 4406.9200 ex 4407.9910 ex 4407.9980 ex 4408.9000 ex 4416.0000 ex 9406.1000 | Albanien, Armenien, Türkei und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz:a. aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von Ceratocystis platani (J. M. Walter) Engelbr. & T. C. Harr. befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying), was durch die Markierung «Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird. |
+| 96. Holz von *Populus* L., ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz und der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung | ex 4401.1200 ex 4403.1200 ex 4403.9700 ex 4404.2000 ex 4406.1200 ex 4406.9200 4407.9710 4407.9790 ex 4408.9000 ex 4416.0000 ex 9406.1000 | Alle Länder des amerikanischen Kontinents | Amtliche Feststellung, dass das Holz:a. frei von Rinde ist;oderb. bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying), was durch die Markierung «Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird. |
+| 97. Holz in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise gewonnen von:a. *Acer saccharum* Marsh.,b. *Populus* L. | ex 4401.2200 ex 4401.4000 | a. Kanada und Vereinigte Staaten von Amerikab. Alle Länder <br>des amerikanischen Kontinents | Amtliche Feststellung, dass das Holz:a. aus entrindetem Rundholz hergestellt worden ist;oderb. bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt <br>von weniger als 20 % TS kammergetrocknet worden ist (Kiln-drying);oderc. sachgerecht gemäss einer vom BAFU zugelassenen Spezifikation begast <br>worden ist; der Wirkstoff, die Mindesttemperatur des Holzes, die Dosierung (g/m3) und die Expositionsdauer (h) sind im Pflanzengesundheitszeugnis <br>angegeben;oderd. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis anzugeben ist. |
+| 98. Holz von Amelanchier Medik., *Aronia* Medik., *Cotoneaster* Medik., *Crataegus* L., *Cydonia* Mill., *Malus* Mill., *Prunus* L., *Pyracantha* M. Roem., *Pyrus* L. und *Sorbus* L., ausser in Form von:– Plättchen, <br>Sägespänen und <br>Holzabfällen, <br>ganz oder teilweise von diesen Pflanzen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung | ex 4401.1200 ex 4403.1200 ex 4403.9900 ex 4404.2000 ex 4406.1200 ex 4406.9200 ex 4407.9910 ex 4407.9980 ex 4408.9000 ex 4416.0000 ex 9406.1000 | Kanada und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz:a. aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für Pflanzenschutzmassnahmen als frei von Saperda candida Fabricius befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis anzugeben ist;oderc. sachgerecht mit ionisierenden Strahlen behandelt wurde, bis im gesamten Holz eine Mindestdosis von 1 kGy absorbiert war, was im Pflanzengesundheitszeugnis anzugeben ist. |
+| 99. Holz in Form von Plättchen, ganz oder teilweise gewonnen von *Amelanchier* Medik., *Aronia* Medik., *Cotoneaster* Medik., *Crataegus* L., *Cydonia* Mill., *Malus* Mill., *Prunus* L., *Pyracantha* M. Roem., *Pyrus* L. und *Sorbus* L. | ex 4401.2200 ex 4401.4000 | Kanada und Vereinigte Staaten von Amerika | Amtliche Feststellung, dass das Holz:a. aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Saperda candida* Fabricius befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. in Teile von höchstens 2,5 cm Stärke und Breite zerkleinert worden ist;oderc. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Plättchenquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis anzugeben ist. |
+| 100. Holz von *Prunus* L., ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Pflanzen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz und der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung | ex 4401.1200 ex 4403.1200 ex 4403.9900 ex 4404.2000 ex 4406.1200 ex 4406.9200 4407.9410 4407.9490 ex 4407.9910 ex 4407.9980 ex 4408.9000 ex 4416.0000 ex 9406.1000 | China, Demokratische Volksrepublik Korea, Japan, Mongolei, Republik Korea und Vietnam | Amtliche Feststellung, dass das Holz:a. aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Aromia bungii* (Falderman) anerkannt wurde, was im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis angegeben wird;oderc. sachgerecht mit ionisierenden Strahlen behandelt wurde, bis im gesamten Holz eine Mindestdosis von 1 kGy absorbiert war, was im Pflanzengesundheitszeugnis angegeben wird. |
+| 101. Holz in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von *Prunus* L. gewonnen | ex 4401.2200 ex 4401.4000 | China, Demokratische Volksrepublik Korea, Japan, Mongolei, Republik Korea und Vietnam | Amtliche Feststellung, dass das Holz:a. aus einem Gebiet stammt, das von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen Internationalen Standards für Pflanzenschutzmassnahmen als frei von *Aromia bungii* (Faldermann) befunden wurde und das im Pflanzengesundheitszeugnis in der Rubrik «Zusätzliche Erklärung» angegeben ist;oderb. in Teile von höchstens 2,5 cm Stärke und Breite zerkleinert worden ist;oderc. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 30 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist, was im Pflanzengesundheitszeugnis anzugeben ist. |
 
 Anhang 8
+
 (Art. 8 und 15)
 
-Samen und weitere Waren, die aus der EU eingeführt und in
-Verkehr gebracht werden dürfen unter der Voraussetzung, dass
-ihnen ein Pflanzenpass beiliegt
-1.
+# Samen und weitere Waren, die aus der EU eingeführt und in Verkehr gebracht werden dürfen unter der Voraussetzung, dass ihnen ein Pflanzenpass beiliegt
 
-Pflanzen, ausgenommen Früchte und Samen, von Choisya Kunth, Citrus L.,
-Fortunella Swingle, Poncirus Raf., und ihren Hybriden, Casimiroa La Llave, Clausena Burm. f., Murraya J. Koenig ex L., Vepris Comm.,
-Zanthoxylum L. und Vitis L.
+- 1. Pflanzen, ausgenommen Früchte und Samen, von *Choisya*Kunth, *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf., und ihren Hybriden, *Casimiroa* La Llave, *Clausena* Burm. f., *Murraya*J. Koenig ex L., *Vepris* Comm., *Zanthoxylum* L. und *Vitis*L.
+- 2. Früchte von *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. und ihren Hybriden, mit Stielen und Blättern.
+- 3.
+  Holz, das die folgenden Voraussetzungen erfüllt:
+  - a. Es gilt als Pflanzenerzeugnis nach Artikel 2 Buchstabe e PGesV.
+  - b. Es wurde ganz oder teilweise aus *Juglans* L., *Platanus*L. und *Pterocarya* Kunth gewonnen, auch ohne seine natürliche Oberflächenrundung.
+  - c. Es entspricht einer der folgenden Warenbezeichnungen:
 
-2.
+| Zolltarifnummer[^27] | Warenbezeichnung |
+|---|---|
+| 4401.12 | Brennholz, anderes als Nadelholz, in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen |
+| 4401.22 | Holz, anderes als Nadelholz, in Form von Plättchen oder Schnitzeln |
+| ex 4401.40 | Holzabfälle und Holzausschuss (ausser Sägespäne), nicht zusammengepresst |
+| 4403.1290 | Rohholz, anderes als Nadelholz, nicht entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet, mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt |
+| ex 4403.99 | Rohholz, anderes als Nadelholz, (ausgenommen tropische Hölzer sowie Holz von Eiche (*Quercus*spp.), Buche (*Fagus*spp.), Birke (*Betula*spp.), Pappel und Aspe (*Populus*spp.) oder Eukalyptus (*Eucalyptus*spp.)), auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet, nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt |
+| ex 4404.20 | Von anderen als Nadelbäumen stammende Holzpfähle, gespalten; Pfähle und Pflöcke aus anderem als Nadelholz, gespitzt, nicht in der Längsrichtung gesägt |
 
-Früchte von Citrus L., Fortunella Swingle, Poncirus Raf. und ihren Hybriden, mit Stielen und Blättern.
+| Zolltarifnummer | Warenbezeichnung |
+|---|---|
+| ex 4407.99 | Holz, anderes als Nadelholz, (ausgenommen tropische Hölzer sowie Holz von Eiche (*Quercus*spp.), Buche (*Fagus*spp.), Ahorn (*Acer*spp.), Kirsche (*Prunus*spp.), Esche (*Fraxinus*spp.), Birke (*Betula*spp.) oder Pappel und Aspe (*Populus*spp.)), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder an den Enden verbunden, mit einer Dicke von mehr als 6 mm |
 
-3.
+- 4.
+  Getreidesamen im Sinne der Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^28] von:
+  - – *Oryza sativa* L.
+- 5.
+  Gemüsesamen im Sinne der Vermehrungsmaterial-Verordnung von:
+  - – *Allium cepa* L.
+  - – *Allium porrum* L.
+  - – *Capsicum annuum* L.
+  - – *Phaseolus coccineus* L.
+  - – *Phaseolus vulgaris* L.
+  - – *Pisum sativum* L.
+  - – *Solanum lycopersicum* L.
+  - – *Vicia faba* L.
+- 6. Samen von *Solanum tuberosum* L. (Echte Kartoffelsamen, *true potato seeds*).
+- 7.
+  Samen von Futterpflanzen im Sinne der Vermehrungsmaterial-Verordnung:
+  - – *Medicago sativa* L.
+- 8.
+  Samen von Öl- und Faserpflanzen im Sinne der Vermehrungsmaterial-Verordnung von:
+  - – *Brassica napus* L.
+  - – *Brassica rapa* L.
+  - – *Glycine max* (L.) Merrill
+  - – *Helianthus annuus* L.
+  - – *Linum usitatissimum* L.
+  - – *Sinapis alba* L.
+- 9.
+  Samen von Zierpflanzen, die zu gewerblichen Zwecken eingeführt oder in Verkehr gebracht werden, von:
+  - – *Allium*L.
+  - – *Capsicum annuum* L.
+  - – *Helianthus annuus* L.
+  - – *Prunus avium* L.
+  - – *Prunus arme*niaca L.
+  - – *Prunus cerasus* L.
+  - – *Prunus domestica* L.
+  - – *Prunus* *dulcis* (Mill.) D. A. Webb
+  - – *Prunus persica* (L.) Batsch
+  - – *Prunus salicina* Lindley
+- 10.
+  Samen von Obstarten im Sinne der Vermehrungsmaterial-Verordnung von:
+  - – *Prunus avium* L.
+  - – *Prunus armeniaca* L.
+  - – *Prunus cerasus* L.
+  - – *Prunus domestica* L.
+  - – *Prunus* *dulcis* (Mill.) D. A. Webb
+  - – *Prunus persica* (L.) Batsch
+  - – *Prunus salicina* Lindley
 
-Holz, das die folgenden Voraussetzungen erfüllt:
-a. Es wurde ganz oder teilweise aus Juglans L., Platanus L. und Pterocarya Kunth gewonnen, auch ohne seine natürliche Oberflächenrundung.
-b. Es entspricht einer der folgenden Warenbezeichnungen:
-HS-Code / Zolltarifnummer
+Anhang 8a
 
-4401.12
-4401.22
-ex 4401.40
-4403.1290
-ex 4403.99
+(Art. 8*a* und 15*a*)
 
-ex 4404.20
-ex 4407.99
+# Waren, die nur unter bestimmten Voraussetzungen <br>aus der EU eingeführt und in der Schweiz in Verkehr gebracht werden dürfen
 
-4.
+| Ware | Warenspezifische Voraussetzungen |
+|---|---|
+| 1. Maschinen, Geräte und Fahrzeuge, die für land- oder forstwirtschaftliche Zwecke genutzt wurden | Die Maschinen oder Fahrzeuge wurden:a. aus einem Gebiet verbracht, das von den zuständigen Behörden nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. befunden wurde;oderb. vor der Verbringung aus einem Gebiet mit Schädlingsbefall gereinigt und von Erde und Pflanzenresten befreit. |
+| 2. Zum Anpflanzen bestimmte bewurzelte Pflanzen, im Freiland gezogen | Amtliche Feststellung, dass der Erzeugungsort bekanntermassen frei von *Clavibacter sepedonicus* (Spieckermann & Kottho) Nouioui *et al.* und *Synchytrium endobioticum* (Schilb.) Percival ist. |
+| 3. Zum Anpflanzen bestimmte Pflanzen von stolon- oder knollenbildenden Arten der Gattung *Solanum* L. oder ihren Hybriden, die in Genbanken oder Genmaterialsammlungen erhalten werden | Amtliche Feststellung, dass die Pflanzen unter Quarantänebedingungen gehalten wurden und im Wege von Labortests als frei von Quarantäneorganismen befunden wurden. Jede Organisation oder Forschungsstelle, die solches Material besitzt, teilt dies den zuständigen Behörden mit. |
+| 4. Zum Anpflanzen bestimmte Pflanzen von stolon- oder knollenbildenden Arten von Solanum L. oder ihren Hybriden ausser den unter den Ziffern 5, 6, 7, 8 oder 9 genannten Knollen von *Solanum tuberosum* L. und ausser Erhaltungszüchtungsmaterial in Genbanken oder Genmaterialsammlungen und den unter Ziffer 21 genannten Samen von *Solanum tuberosum* L. | Amtliche Feststellung, dass die Pflanzen unter Quarantänebedingungen gehalten wurden und im Wege von Labortests als frei von Quarantäneorganismen befunden wurden. [tab]Die Labortests werden:a. von der zuständigen Behörde überwacht und von wissenschaftlich geschultem Personal dieser Behörde oder einer anderen amtlich anerkannten Stelle durchgeführt;b. an einem Ort durchgeführt, der mit geeigneten Einrichtungen ausgestattet ist, die eine Isolierung der Quarantäneorganismen und eine Behandlung des Materials einschliesslich Indikatorpflanzen in der Weise gewährleisten, dass das Risiko einer Ausbreitung von Quarantäneorganismen ausgeschlossen ist;c. an jeder Einheit des Materials durchgeführt:i. durch visuelle Untersuchung auf von Quarantäneorganismen verursachte Symptome, die in regelmässigen Abständen über die Gesamtdauer mindestens einer Vegetationsperiode unter Berücksichtigung der Art des Materials und seiner Entwicklung im Verlauf des Testprogramms vorgenommen wird,ii. durch Labortests, bei sämtlichem Kartoffelzuchtmaterial zumindest auf:– Andean potato latent virus,– Andean potato mottle virus,– Arracacha virus B. oca strain,– Potato black ringspot virus,– Kartoffelvirus T,– aussereuropäische Isolate der Kartoffelviren A, M, S, V, X und Y (einschliesslich Y<sup>o</sup>, Y<sup>n</sup> und Y<sup>c</sup>) sowie des Blattrollvirus (einschliesslich Y<sup>o</sup>),– *Clavibacter sepedonicus* (Spieckermann und Kottho) Nouioui *et al.*,– *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al*., *Ralstonia pseudosolanacearum* Safni *et al*., *Ralstonia syzigii* subsp. *celebensis* Safni *et al*. und *Ralstonia syzigii* subsp. *indonesiensis* Safni *et al*.iii. bei Samen von *Solanum tuberosum* L., ausser den unter Ziffer 21 genannten, zumindest auf die oben angeführten Viren und Viroide, ausgenommen Andean potato mottle virus und aussereuropäische Isolate der Kartoffelviren A, M, S, V, X und Y (einschliesslich Y<sup>o</sup>, Y<sup>n</sup> und Y<sup>c</sup>) und des Blattrollvirus;d. durch geeignete Tests auf alle anderen bei der visuellen Untersuchung festgestellten Symptome durchgeführt, um die diese Symptome verursachenden Quarantäneorganismen zu identifizieren. |
+| 5. Zum Anpflanzen bestimmte Knollen von *Solanum tuberosum* L. | Amtliche Feststellung, dass die Bestimmungen des BLW oder der EU zur *Bekämpfung* von *Synchytrium endobioticum* (Schilb.) Percival eingehalten wurden. |
+| 6. Zum Anpflanzen bestimmte Knollen von *Solanum tuberosum* L. | Amtliche Feststellung, dass:a. die Knollen aus einem Gebiet stammen, das bekanntermassen frei von *Clavibacter sepedonicus* (Spieckermann und Kottho) Nouioui *et al.* ist;oderb. die Bestimmungen des BLW oder der EU zur Bekämpfung von *Clavibacter sepedonicus* (Spieckermann und Kottho) Nouioui *et al*. eingehalten wurden. |
+| 7. Zum Anpflanzen bestimmte Knollen von *Solanum tuberosum* L. | Amtliche Feststellung, dass die Knollen:a. aus Gebieten stammen, in denen *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.* bekanntermassen nicht auftritt;oderb. von einem Erzeugungsort stammen, der als frei von *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.* befunden wurde oder erachtet wird infolge der Anwendung eines geeigneten Verfahrens zur Tilgung von *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.* |
+| 8. Zum Anpflanzen bestimmte Knollen von *Solanum tuberosum* L. | Amtliche Feststellung, dass die Knollen:a. aus Gebieten stammen, in denen *Meloidogyne chitwoodi*Golden *et al.* und *Meloidogyne fallax*Karssen bekanntermassen nicht auftreten;oderb. aus Gebieten stammen, in denen *Meloidogyne chitwoodi* Golden *et al.* und *Meloidogyne fallax* Karssen bekanntermassen auftreten und:i. die Knollen von einem Erzeugungsort stammen, der auf der Grundlage einer jährlichen Erhebung durch visuelle Inspektion von Wirtspflanzen zu geeigneten Zeitpunkten und durch visuelle Inspektion sowohl äusserlich als auch durch Zerteilen von Knollen nach der Ernte von am Erzeugungsort angebauten Kartoffeln als frei von Meloidogyne*chitwoodi* Golden *et al.* und *Meloidogyne fallax* Karssen befunden wurde,oderii. die Knollen nach der Ernte beprobt und nach Anwendung einer geeigneten Methode zur Induzierung von Symptomen auf Symptome untersucht oder einer Laboruntersuchung unterzogen wurden und sowohl äusserlich als auch durch Zerteilen der Knollen zu geeigneten Zeitpunkten zum Nachweis dieser Schadorganismen und auf jeden Fall beim Verschliessen der Verpackungen oder Behälter vor der Verbringung visuell kontrolliert und als frei von Symptomen von *Meloidogyne chitwoodi*Golden *et al.* und *Meloidogyne fallax*Karssen befunden wurden. |
+| 9. Zum Anpflanzen bestimmte Knollen von *Solanum tube**rosum* L. ausser solchen, die an einem einzigen Erzeugungsort in einem amtlich abgegrenzten Gebiet angepflanzt werden sollen | Amtliche Feststellung, dass die Bestimmungen des BLW oder der EU zur Bekämpfung von *Globodera pallida* (Stone) Behrens und *Globodera rostochiensis*(Wollenweber) Behrens eingehalten werden. |
+| 10. Zum Anpflanzen bestimmte Knollen von *Solanum tube**rosum* L. ausser Knollen der in der Schweiz oder in einem oder mehreren EU-Mitgliedstaaten amtlich zugelassenen Sorten | Amtliche Feststellung, dass die Knollen:a. aus fortgeschrittenen Züchtungen stammen;b. in der Schweiz oder der EU erzeugt wurden; undc. in direkter Linie von Material stammen, das unter geeigneten Bedingungen erhalten wurde und in der Schweiz oder der EU amtlichen Quarantänetests unterzogen und dabei als frei von Quarantäneorganismen befunden wurde. |
+| 11. Knollen von *Solanum tuberosum* L. ausser den unter den Ziffern 3, 4, 5, 6, 7, 8, 9 oder 10 genannten Knollen | Anhand einer Zulassungsnummer auf der Verpackung oder, bei in loser Schüttung beförderten Knollen, auf den Begleitpapieren ist festzustellen, dass die Kartoffeln von einem amtlich registrierten Erzeuger angebaut wurden oder aus amtlich registrierten gemeinsamen Lager- oder Versandzentren im Anbaugebiet stammen und dass a. die Knollen frei von *Ralstonia solanacearum* (Smith) Yabuuchi *et al*. emend. Safni *et al.* sind;undb. die Bestimmungen des BLW oder der EU zur Bekämpfung von *Synchytrium endobioticum* (Schilb.) Percivalundgegebenenfalls von *Clavibacter sepedonicus* (Spieckermann und Kottho) Nouioui *et al.* undvon *Globodera pallida* (Stone) Behrens und *Globodera rostochiensis* (Wollenweber) Behrens eingehalten werden. |
+| 12. Zum Anpflanzen bestimmte bewurzelte Pflanzen von *Capsicum* spp., *Solanum lycopersicum* L. und *Solanum melongena* L. ausser solchen, die an demselben Erzeugungsort in einem amtlich abgegrenzten Gebiet gepflanzt werden sollen | Amtliche Feststellung, dass die Bestimmungen des Unionsrechts zur Bekämpfung von *Globodera pallida* (Stone) Behrens und *Globodera rostochiensis* (Wollenweber) Behrens eingehalten werden. |
+| 13. Zum Anpflanzen bestimmte Pflanzen von *Capsicum annuum* L., *Solanum lycopersicum* L., *Musa* L., *Nicotiana* L. und *Solanum* *melongena* L. ausser Samen | Amtliche Feststellung, dass:a. die Pflanzen aus Gebieten stammen, die als frei von *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.* befunden wurden;oderb. an den Pflanzen am Erzeugungsort seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von *Ralstonia solanacearum* (Smith) Yabuuchi *et al*. emend. Safni *et al.* beobachtet wurden. |
+| 14. Zum Anpflanzen bestimmte, im Freiland gezogene, bewurzelte Pflanzen von *Allium porrum* L., *Asparagus officinalis* L., *Beta vulgaris* L., *Brassica* spp. und *Fragaria* L.undim Freiland gezogene Zwiebeln, Knollen und Rhizome von *Allium*ascalonicum L., *Allium cepa* L., *Dahlia* spp., *Gladiolus* Tourn. ex L., *Hyacinthus* spp., *Iris* spp., *Lilium* spp., *Narcissus* L. und *Tulipa* L. ausser solchen Pflanzen, Zwiebeln, Knollen und Rhizomen, die an demselben Erzeugungsort in einem amtlich abgegrenzten Gebiet gepflanzt werden sollen | Es ist nachzuweisen, dass die Bestimmungen des BLW oder der EU zur Bekämpfung von *Globodera pallida* (Stone) Behrens und *Globodera rostochiensis*(Wollenweber) Behrens eingehalten werden. |
+| 15. Zum Anpflanzen bestimmte Pflanzen von Cucurbitaceae und Solanaceae ausser Samen, die aus Gebieten stammen:a. in denen ein Auftreten von *Bemisia tabaci*Genn. oder anderen Vektoren von Tomato Leaf Curl New Delhi Virus nicht festgestellt wurde, | Amtliche Feststellung, dass:a. die Pflanzen aus einem Gebiet stammen, das bekanntermassen frei von Tomato Leaf Curl New Delhi Virus ist;oderb. an den Pflanzen während ihrer abgeschlossenen Vegetationsperiode keine Symptome von Tomato leaf Curl New Delhi Virus beobachtet wurden. |
+| b. in denen *Bemisia tabaci* Genn. oder andere Vektoren von Tomato leaf curl New Delhi Virus bekanntermassen auftreten | [tab]Amtliche Feststellung, dass:a. die Pflanzen aus einem Gebiet stammen, das bekanntermassen frei von Tomato Leaf Curl New Delhi Virus ist;oderb. an den Pflanzen während ihrer abgeschlossenen Vegetationsperiode keine Symptome von Tomato Leaf Curl New Delhi Virus beobachtet wurdenundi. ihre Produktionsfläche bei amtlichen Inspektionen, die zu geeigneten Zeitpunkten zum Nachweis des Schadorganismus durchgeführt wurden, als frei von *Bemisia tabaci* Genn. und anderen Vektoren von Tomato Leaf Curl New Delhi Virus befunden wurde,oderii. die Pflanzen einer wirksamen Behandlung zur Tilgung von *Bemisia tabaci* Genn. und anderen Vektoren von Tomato Leaf Curl New Delhi Virus unterzogen wurden. |
+| 16. Zum Anpflanzen bestimmte Pflanzen von *Juglans* L. und *Pterocarya* Kunth ausser Samen | Amtliche Feststellung, dass die zum Anpflanzen bestimmten Pflanzen:a. ununterbrochen oder seit ihrer Verbringung in die Schweiz oder die Europäische Union in einem Gebiet gestanden haben, das von den zuständigen Behörden nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Geosmithia morbida* Kolarík, Freeland, Utley & Tisserat und seinem Vektor *Pityophthorus juglandis* Blackman befunden wurde;oderb. von einem Erzeugungsort einschliesslich seiner Umgebung in einem Umkreis von mindestens 5 km stammen, wo bei amtlichen Inspektionen in den zwei Jahren vor der Verbringung weder Symptome von *Geosmithia morbida* Kolarík, Freeland, Utley & Tisserat und seinem Vektor *Pityophthorus juglandis* Blackman noch das Auftreten des Vektors beobachtet wurden, und die zum Anpflanzen bestimmten Pflanzen vor der Verbringung visuell kontrolliert wurden und durch die Art der Handhabung und Verpackung der Pflanzen ein Befall nach Verlassen des Erzeugungsortes verhindert wurde;oderc. von einer Produktionsfläche stammen, wo sie unter vollständiger physischer Isolation gehalten und vor der Verbringung visuell kontrolliert wurden und durch die Art der Handhabung und Verpackung der Pflanzen ein Befall nach Verlassen des Erzeugungsortes verhindert wurde. |
+| 17. Zum Anpflanzen bestimmte Pflanzen von *Platanus* L. ausser Samen | Amtliche Feststellung, dass die Pflanzen:a. aus einem Gebiet stammen, das von den zuständigen Behörden nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. befunden wurde;oderb. an einem Erzeugungsort gestanden haben, der nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. befunden wurde und:i. der registriert ist und von den zuständigen Behörden überwacht wirdundii. der einschliesslich seiner unmittelbaren Umgebung jährlich zu den am besten geeigneten Zeitpunkten des Jahres zum Nachweis des betreffenden Schadorganismus amtlichen Inspektionen im Hinblick auf mögliche Symptome von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. unterzogen wurdeundiii. an dem eine repräsentative Probe der Pflanzen zu geeigneten Zeitpunkten des Jahres zum Nachweis des Schadorganismus getestet wurde, um ein mögliches Auftreten von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. nachzuweisen. |
+| 18. Pflanzen von *Citrus* L., *Choisya* Kunth, *Fortunella* Swingle, *Poncirus* Raf. und ihren Hybriden sowie *Casimiroa* La Llave, *Clausena* Burm f., *Murraya* J. *Koenig* ex L., *Vepris* Comm. und *Zanthoxylum* L. ausser Früchte und Samen | Amtliche Feststellung, dass die Pflanzen:a. aus einem Gebiet stammen, das von den zuständigen Behörden nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Trioza erytreae* Del Guercio befunden wurde;oderb. an einem Erzeugungsort gestanden haben, der beim EPSD oder bei den zuständigen Behörden des Ursprungsmitgliedstaats der EU registriert ist und von diesen überwacht wirdundwo die Pflanzen ein Jahr lang auf einer insektensicheren Produktionsfläche zum Schutz gegen die Einschleppung von *Trioza erytreae* Del Guercio gestanden habenundwo vor der Verbringung während eines Zeitraums von mindestens einem Jahr zwei amtliche Inspektionen zu geeigneten Zeitpunkten durchgeführt und keine Anzeichen von *Trioza erytreae* Del Guercio auf dieser Fläche beobachtet wurdenunddurch die Art der Handhabung und Verpackung der Pflanzen vor der Verbringung ein Befall nach Verlassen des Erzeugungsortes verhindert wurde. |
+| 19. Zum Anpflanzen bestimmte Pflanzen von *Vitis* L. ausser Samen | Amtliche Feststellung, dass die zum Anpflanzen bestimmten Pflanzen:a. aus einem Gebiet stammen, das bekanntermassen frei von Grapevine flavescence dorée phytoplasma ist;oderb. von einer Produktionsfläche stammen, wo:i. auf der Produktionsfläche und in ihrer unmittelbaren Umgebung seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Grapevine flavescence dorée phytoplasma auf *Vitis* spp. und im Fall von Pflanzen zur Vermehrung von *Vitis* spp. auf der Produktionsfläche und in ihrer unmittelbaren Umgebung seit Beginn der beiden letzten abgeschlossenen Vegetationsperioden keine Symptome von Grapevine flavescence dorée phytoplasma auf *Vitis* spp. beobachtet wurden,ii. eine Überwachung der Vektoren stattfindet und geeignete Behandlungen zur Bekämpfung der Vektoren von Grapevine flavescence dorée phytoplasma durchgeführt werden,iii. aufgegebene *Vitis* L. aus der unmittelbaren Umgebung der Produktionsfläche während der Vegetationsperiode auf Symptome von Grapevine flavescence dorée phytoplasma überwacht und bei Feststellung von Symptomen entfernt oder getestet und als frei von Grapevine flavescence dorée phytoplasma befunden wurden;[tab]oderc. einer Heisswasserbehandlung nach internationalen Standards unterzogen wurden. |
+| 20. Früchte von *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. und ihren Hybriden | Die Verpackung wird mit einer geeigneten Ursprungskennzeichnung versehen. |
+| 21. Samen von *Solanum tuberosum* L. ausser den unter Ziffer 3 genannten Samen | Amtliche Feststellung:a. dass die Samen von Pflanzen stammen, die, soweit anwendbar, die unter den Ziffern 4, 5, 6, 7, 8 und 9 genannten Voraussetzungen erfüllen;und dass die Samen:b. aus Gebieten stammen, die bekanntermassen frei von *Synchytrium endobioticum* (Schilb.) Percival, *Clavibacter sepedonicus* (Spieckermann & Kottho) Nouioui *et al.* und *Ralstonia solanacearum* (Smith) Yabuuchi *et al.* emend. Safni *et al.* sind,oderalle folgenden Anforderungen erfüllen:i. Sie wurden auf einer Fläche erzeugt, auf der seit Beginn der letzten Vegetationsperiode keine Symptome einer durch die unter Buchstabe a genannten Quarantäneorganismen verursachten Krankheit beobachtet wurden;ii. sie wurden auf einer Fläche erzeugt, auf der die folgenden Massnahmen durchgeführt wurden:– Kontaktvermeidung mit und Hygienemassnahmen für Personal und Gegenstände wie Werkzeuge, Maschinen und Geräte, Fahrzeuge, Behältnisse und Verpackungsmaterial von anderen Flächen, auf denen Nachtschattengewächse angebaut werden, um eine Infektion zu verhindern;– Verwendung ausschliesslich von Wasser, das frei von allen unter dieser Ziffer genannten Quarantäneorganismen ist. |
+| 22. Holz von *Juglans* L. und *Pterocarya* Kunth ausser in Form von:– Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Pflanzen gewonnen,– Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz und der EU entspricht,auch Holz ohne seine natürliche Oberflächenrundung | Amtliche Feststellung, dass das Holz a. aus einem Gebiet stammt, das bekanntermassen frei von *Geosmithia morbida* Kolarík, Freeland, Utley & Tisserat und seinem Vektor *Pityophthorus juglandis* Blackman ist, wie von den zuständigen Behörden nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen befunden wurde;oderb. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 40 Minuten ohne Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist. Dies ist durch die Markierung «HT» nachzuweisen, die nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird;oderc. bis zur vollständigen Beseitigung der natürlichen Oberflächenrundung abgeviert wurde. |
+| 23. Lose Rinde und Holz von *Juglans* L. und *Pterocarya* Kunth in Form von Plättchen, Schnitzeln, Sägespänen, Holzabfällen oder Holzausschuss, ganz oder teilweise von diesen Pflanzen gewonnen | Amtliche Feststellung, dass das Holz bzw. die lose Rinde:a. aus einem Gebiet stammt, das von den zuständigen Behörden nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Geosmithia morbida* Kolarík, Freeland, Utley & Tisserat und seinem Vektor *Pityophthorus juglandis* Blackman befunden wurde;oderb. sachgerecht auf eine Mindesttemperatur von 56 °C für mindestens 40 Minuten ohne Unterbrechung im gesamten Rinden- oder Holzquerschnitt erhitzt worden ist. Dies ist durch die Markierung «HT» nachzuweisen, die nach üblichem Handelsbrauch auf jeglicher Umhüllung angegeben wird. |
+| 24. Holz von *Platanus* L., auch ohne seine natürliche Oberflächenrundung | Amtliche Feststellung, dass:a. das Holz aus Gebieten stammt, die bekanntermassen frei von *Ceratocystis platani* (J. M. Walter) Engelbr. & T. C. Harr. sind;oderb. das Holz bei geeigneter Temperatur-/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 % TS zum Zeitpunkt der Behandlung kammergetrocknet worden ist (Kiln-drying), was durch die Markierung «Kiln-dried» oder «KD» oder eine andere international anerkannte Markierung nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben ist. |
+| 25. Verpackungsmaterial aus Holz in Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Rohholz von 6 mm Stärke oder weniger, verarbeitetes Holz, das unter Verwendung von Leim, Hitze und Druck oder einer Kombination davon hergestellt wurde, sowie Stauholz zur Stützung von Holzsendungen, das aus Holz besteht, das dem Holz in der Sendung in Art und Qualität sowie den pflanzengesundheitlichen Anforderungen der Schweiz oder der EU entspricht | Amtliche Feststellung, dass das Verpackungsmaterial aus Holz:a. aus einem Gebiet stammt, das von den zuständigen Behörden nach den einschlägigen Internationalen Standards für pflanzengesundheitliche Massnahmen als frei von *Geosmithia morbida* Kolarík, Freeland, Utley & Tisserat und seinem Vektor *Pityophthorus juglandis* Blackman befunden wurde;oderb. aus entrindetem Holz gemäss Anhang I des Internationalen Standards für pflanzengesundheitliche Massnahmen Nr. 15 der FAO «Regelungen für Holzverpackungsmaterial im internationalen Handel» hergestellt wurde undi. einer der zugelassenen Behandlungen gemäss Anhang I dieses Internationalen Standards unterzogen wurde undii. eine Markierung gemäss Anhang II dieses Internationalen Standards aufweist, aus der hervorgeht, dass das Verpackungsmaterial aus Holz einer zugelassenen phytosanitären Behandlung im Einklang mit diesem Standard unterzogen wurde. |
 
-14
-
-176
-
-Warenbezeichnung
-
-Brennholz in Form von Rundlingen, Scheiten, Zweigen,
-Reisigbündeln oder ähnlichen Formen
-Holz von anderen als Nadelbäumen, in Form von Plättchen
-oder Schnitzeln
-Holzabfälle und Holzausschuss (ausser Sägespänen), nicht zu
-Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst
-Rohholz, mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt, auch entrindet, vom Splint befreit
-oder zwei- oder vierseitig grob zugerichtet
-Rohholz von Juglans L., Platanus L. und Pterocarya Kunth,
-auch entrindet, vom Splint befreit oder zwei- oder vierseitig
-grob zugerichtet, nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
-Von anderen als Nadelbäumen stammende Holzpfähle,
-gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der
-Längsrichtung gesägt
-Holz von Juglans L., Platanus L. und Pterocarya Kunth, in
-der Längsrichtung gesägt oder gesäumt, gemessert oder
-geschält, auch gehobelt, geschliffen oder an den Enden
-verbunden, mit einer Dicke von mehr als 6 mm
-
-Getreidesamen im Sinne der Vermehrungsmaterial-Verordnung vom 7.
-Dezember 199814 von:
-– Oryza sativa L.
-SR 916.151
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-5.
-
-Gemüsesamen im Sinne der Vermehrungsmaterial-Verordnung von:
-– Allium cepa L.
-– Allium porrum L.
-– Capsicum annuum L.
-– Phaseolus coccineus L.
-– Phaseolus vulgaris L.
-– Pisum sativum L.
-– Solanum lycopersicum L.
-– Vicia faba L.
-
-6.
-
-Samen von Solanum tuberosum L. (Echte Kartoffelsamen, true potato
-seeds).
-
-7.
-
-Samen von Futterpflanzen im Sinne der Vermehrungsmaterial-Verordnung:
-– Medicago sativa L.
-
-8.
-
-Samen von Öl- und Faserpflanzen im Sinne der VermehrungsmaterialVerordnung von:
-– Brassica napus L.
-– Brassica rapa L.
-– Glycine max (L.) Merrill
-– Helianthus annuus L.
-– Linum usitatissimum L.
-– Sinapis alba L.
-
-9.
-
-Samen von Zierpflanzen im Sinne der Vermehrungsmaterial-Verordnung
-von:
-– Allium L.
-– Capsicum L.
-– Prunus amygdalus Batsch
-– Prunus avium L.
-– Prunus armeniaca L.
-– Prunus cerasus L.
-– Prunus domestica L.
-– Prunus persica (L.) Batsch
-– Prunus salicina Lindley
-
-10.
-
-Samen von Obstarten im Sinne der Vermehrungsmaterial-Verordnung von:
-– Prunus amygdalus Batsch
-– Prunus avium L.
-– Prunus armeniaca L.
-– Prunus cerasus L.
-– Prunus domestica L.
-– Prunus persica (L.) Batsch
-177
-
-916.201
-–
-
-178
-
-Landwirtschaftliche Produktion
-
-Prunus salicina Lindley
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
 Anhang 9
+
 (Art. 9)
 
-Überführen von Waren in Schutzgebiete und Inverkehrbringen
-von Waren in Schutzgebieten
-1. Waren, deren Überführen in ein Schutzgebiet und deren
-Inverkehrbringen im Schutzgebiet verboten sind
-Ware
+# Überführen von Waren in Schutzgebiete und Inverkehrbringen von Waren in Schutzgebieten
 
-Schutzgebiet
+## 1. Waren, deren Überführen in ein Schutzgebiet und deren Inverkehrbringen im Schutzgebiet verboten sind
 
-1.1 Pflanzen, ausser Samen und Früchte, und lebender
-Kanton Wallis
-Blütenstaub zur Bestäubung von Amelanchier Med.,
-Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha
-Roem., Pyrus L. und Sorbus L. mit Ursprung
-– in anderen Ländern als solchen, die als frei von Erwinia amylovora (Burr.) Winsl. et al. vom BLW anerkannt worden sind,
-oder
-– in anderen Gebieten als solchen, die nach dem einschlägigen Internationalen Standard für phytosanitäre Massnahmen als frei von Erwinia amylovora
-(Burr.) Winsl. et al. ausgewiesen und vom BLW
-entsprechend anerkannt worden sind,
-oder
-– in anderen Gebieten als jene, die in den Mitgliedstaaten der Europäischen Union:
-– als Schutzgebiet in Bezug auf Erwinia amylovora (Burr.) Winsl. et al.,
-oder
-– als «Pufferzone» erklärt wurde, in der die Wirtspflanzen seit einem geeigneten Zeitpunkt einem
-amtlich zugelassenen und überwachten Bekämpfungssystem unterliegen, das mit dem Ziel eingerichtet wurde, das Risiko der Ausbreitung von
-Erwinia amylovora (Burr.) Winsl. et al. von den
-dort angebauten Pflanzen zu minimieren, aus
-welcher die betreffenden Pflanzen zur Einfuhr in
-Schutzgebiete in Bezug auf Erwinia amylovora
-(Burr.) Winsl. et al. der Mitgliedstaaten der Europäischen Union zugelassen sind.
+| Ware | Schutzgebiet |
+|---|---|
+| 1.1 Pflanzen, ausser Samen und Früchte, und lebender Blütenstaub zur Bestäubung von *Amelanchier*Med., *Chaenomeles* Lindl., *Crataegus* L., *Cydonia* Mill., *Eriobotrya* Lindl., *Malus* Mill., *Mespilus* L., *Pyracantha* Roem., *Pyrus* L. und *Sorbus* L. mit Ursprung– in anderen Ländern als solchen, die als frei von *Erwinia* *amylovora* (Burr.) Winsl. *et al.* vom BLW anerkannt worden sind,oder– in anderen Gebieten als solchen, die nach dem einschlägigen Internationalen Standard für phytosanitäre Massnahmen als frei von *Erwinia amylovora* (Burr.) Winsl. *et al.* ausgewiesen und vom BLW entsprechend anerkannt worden sind,oder– in anderen Gebieten als jene, die in den Mitgliedstaaten der Europäischen Union:– als Schutzgebiet in Bezug auf *Erwinia amylovora* (Burr.) Winsl. *et al.,*oder– als «Pufferzone» erklärt wurde, in der die Wirtspflanzen seit einem geeigneten Zeitpunkt einem amtlich zugelassenen und überwachten Bekämpfungssystem unterliegen, das mit dem Ziel eingerichtet wurde, das Risiko der Ausbreitung von *Erwinia amylovora* (Burr.) Winsl. *et al.* von den dort angebauten Pflanzen zu minimieren, aus welcher die betreffenden Pflanzen zur Einfuhr in Schutzgebiete in Bezug auf *Erwinia amylovora*(Burr.) Winsl. *et al.*der Mitgliedstaaten der Europäischen Union zugelassen sind. | Kanton Wallis |
 
-179
+## 2. Waren, deren Überführen in ein Schutzgebiet und deren Inverkehrbringen im Schutzgebiet nur unter der Voraussetzung erlaubt ist, dass ihnen ein Pflanzenpass für Schutzgebiete beiliegt
 
-916.201
+| Ware | Schutzgebiet |
+|---|---|
+| 2.1 Pflanzen, ausser Früchte und Samen, und lebender Blütenstaub zur Bestäubung von *Amelanchier*Med., *Chaenomeles* Lindl., *Crataegus* L., *Cydonia* Mill., *Eriobotrya* Lindl., *Malus* Mill., *Mespilus* L., *Pyracantha* Roem., *Pyrus* L. und *Sorbus* L. | Kanton Wallis |
 
-Landwirtschaftliche Produktion
+## 3. Voraussetzungen, die Waren erfüllen müssen, damit sie in ein Schutzgebiet überführt und innerhalb des Schutzgebietes in Verkehr gebracht werden dürfen
 
-2. Waren, deren Überführen in ein Schutzgebiet und deren
-Inverkehrbringen im Schutzgebiet nur unter der Voraussetzung
-erlaubt ist, dass ihnen ein Pflanzenpass für Schutzgebiete beiliegt
-Ware
+| Ware | Voraussetzungen | Schutzgebiet |
+|---|---|---|
+| 3.1 Pflanzen, ausser Früchte und Samen, und lebender Blütenstaub zur Bestäubung von Amelanchier Med., Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha Roem., Pyrus L. und Sorbus L. |  | Kanton Wallis |
+| a. mit Ursprung in der Schweiz | Amtliche Feststellung, dass a. die Pflanzen aus einem in Anhang 2 aufgeführten Schutzgebiet in Bezug auf *Erwinia* *amylovora* (Burr.) Winsl. *et al.*stammenoderb. die Pflanzen auf einer Fläche erzeugt wurden bzw. bei Verbringung in eine Sicherheitszone während eines Zeitraums von mindestens sieben Monaten, einschliesslich des Zeitraums vom 1. April bis 31. Oktober der letzten abgeschlossenen Vegetationsperiode, auf einer Fläche erhalten wurden,aa. die mindestens 1 km innerhalb der Grenze einer amtlich bezeichneten <br>Sicherheitszone von mindestens 50 km<sup>2</sup> liegt, in der die Wirtspflanzen einem amtlich zugelassenen und überwachten Bekämpfungssystem unterliegen, das spätestens vor Beginn der vollständigen Vegetationsperiode, die der letzten abgeschlossenen Vegetationsperiode vorausgeht, mit dem Ziel eingerichtet wurde, das Risiko der Ausbreitung von *Erwinia amylovora* (Burr.) Winsl. *et al.* von den dort angebauten Pflanzen zu minimieren. Die Angaben zur Beschreibung dieser Sicherheitszone sind dem Eidgenössischen Pflanzenschutzdienst zu übermitteln. Sobald die Sicherheitszone eingerichtet ist, sind in der Zone ausserhalb der Fläche und deren Umkreis von 500 m Breite mindestens einmal seit Beginn der letzten vollständigen Vegetationsperiode zum geeignetsten Zeitpunkt amtliche Inspektionen durchzuführen. Die Ergebnisse dieser Inspektionen sind dem Eidgenössischen Pflanzenschutzdienst jährlich zu übermitteln; undbb. die ebenso wie die Sicherheitszone vor Beginn der vollständigen Vegetationsperiode, die der letzten voll ständigen Vegetationsperiode vorausgeht, für den Anbau von Pflanzen nach Massgabe dieser Nummer amtlich zugelassen wurde; undcc. die ebenso wie der Umkreis von mindestens 500 m Breite seit Beginn der letzten vollständigen Vegetationsperiode bei amtlichen Inspektionen, die wie folgt durchgeführt wurden, als frei von *Erwinia amyl**o**vora* (Burr) Winsl. *et al.* befunden wurde:– zweimal zum geeignetsten Zeitpunkt auf der Fläche selbst, d.h. einmal in der Zeit von Juni bis August und einmal in der Zeit von August bis Oktober,und– einmal zum geeignetsten Zeitpunkt im genannten Umkreis, d.h. in der Zeit von August bis <br>Oktober;dd. von der Pflanzen anhand von amtlichen Proben, die zu den geeignetsten Zeitpunkten genommen wurden, nach einer geeigneten Labormethode amtlich auf latente Infektionen untersucht wurden.<br> |  |
+| b. mit ausländischem Ursprung |  |  |
+| – Mitgliedstaaten der europäischen Union | Amtliche Feststellung, dass – in Gebieten, die in den Mitgliedstaaten der Europäischen Union als Schutzgebiet in Bezug auf *Erwinia <br>**am**y**lovora* (Burr.) Winsl. *et al* amtlich erklärt sind*.,*oder– die Pflanzen auf einer Fläche erzeugt wurden bzw. bei Verbringung in eine Sicherheitszone während eines Zeitraums von mindestens sieben Monaten, einschliesslich des Zeitraums vom 1. April bis 31. Oktober der letzten abgeschlossenen Vegetationsperiode, auf einer Fläche erhalten wurden, die als «Pufferzone» von mindestens 50 km<sup>2</sup> erklärt wurde, in der die Wirtspflanzen seit einem geeigneten Zeitpunkt einem amtlich zugelassenen und überwachten Bekämpfungssystem unterliegen, das mit dem Ziel eingerichtet wurde, das Risiko der Ausbreitung von *Erwinia amylov**o**ra* (Burr.) Winsl. *et al.* von den dort angebauten Pflanzen zu minimieren, aus welcher die betreffenden Pflanzen zur Einfuhr in Schutzgebiete in Bezug auf *Erwinia amylovora*(Burr.) Winsl. *et al.*der Mitgliedstaaten der Europäischen Union zugelassen sind; |  |
+| – andere Länder | Amtliche Feststellung, dass a. die Pflanzen ihren Ursprung in Ländern haben, die vom BLW als frei von *Erw**i**nia amylovora* (Burr.) Winsl. *et al.*anerkannt sind,oderb. die Pflanzen aus Gebieten stammen, die nach dem einschlägigen Internationalen Standard für phytosanitäre Massnahmen als frei von *Erwinia am**y**lovora* (Burr.) Winsl. *et al.* gelten und vom BLW entsprechend anerkannt worden sind. |  |
+| 3.2 Bienenstöcke, vom 15. März bis 30. Juni | Es muss schriftlich nachgewiesen sein, dass die Bienenstöcke a. aus Ländern stammen, die vom BLW <br>als frei von *Erwinia amylov**o**ra* (Burr.) Winsl. *et al.*anerkannt sind,oderb. aus einem Gebiet stammen, das in einem Mitgliedstaat der Europäischen Union bezüglich *Erwinia am**y**lovora* (Burr.) Winsl. *et al*. amtlich als Schutzgebiet erklärt istoderc. aus den einem in Anhang 2 aufgeführten Schutzgebiet stammenoderd. vor der Verbringung einer geeigneten Quarantänemassnahme unterzogen wurden. | Kanton Wallis |
 
-Schutzgebiet
-
-2.1 Pflanzen, ausser Früchte und Samen, und lebender
-Kanton Wallis
-Blütenstaub zur Bestäubung von Amelanchier Med.,
-Chaenomeles Lindl., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Pyracantha
-Roem., Pyrus L. und Sorbus L.
-
-3. Voraussetzungen, die Waren erfüllen müssen, damit für sie ein
-Pflanzenpass ausgestellt wird
-Ware
-
-Voraussetzungen
-
-Schutzgebiet
-
-3.1 Pflanzen, ausser Früchte und
-Kanton Wallis
-Samen, und lebender Blütenstaub zur Bestäubung von
-Amelanchier Med., Chaenomeles Lindl., Crataegus L.,
-Cydonia Mill., Eriobotrya
-Lindl., Malus Mill., Mespilus
-L., Pyracantha Roem., Pyrus
-L. und Sorbus L.
-a. mit Ursprung in der
-Amtliche Feststellung, dass
-Schweiz
-a. die Pflanzen aus einem in Anhang 2
-aufgeführten Schutzgebiet in Bezug
-auf Erwinia amylovora (Burr.) Winsl.
-et al. stammen
-oder
-b. die Pflanzen auf einer Fläche erzeugt
-wurden bzw. bei Verbringung in eine
-Sicherheitszone während eines Zeitraums von mindestens sieben Monaten, einschliesslich des Zeitraums
-vom 1. April bis 31. Oktober der letzten abgeschlossenen Vegetationsperiode, auf einer Fläche erhalten wurden,
-aa. die mindestens 1 km innerhalb der
-Grenze einer amtlich bezeichneten
-Sicherheitszone von mindestens
-50 km2 liegt, in der die Wirtspflanzen einem amtlich zugelassenen
-und überwachten Bekämpfungssystem unterliegen, das spätestens
-vor Beginn der vollständigen Vegetationsperiode, die der letzten
-abgeschlossenen Vegetationsperiode vorausgeht, mit dem Ziel eingerichtet wurde, das Risiko der
-Ausbreitung von Erwinia amylovora (Burr.) Winsl. et al. von den
-dort angebauten Pflanzen zu minimieren. Die Angaben zur Be-
-
-180
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Ware
-
-Voraussetzungen
-
-916.201
-
-Schutzgebiet
-
-schreibung dieser Sicherheitszone
-sind dem Eidgenössischen Pflanzenschutzdienst zu übermitteln.
-Sobald die Sicherheitszone eingerichtet ist, sind in der Zone ausserhalb der Fläche und deren Umkreis von 500 m Breite mindestens
-einmal seit Beginn der letzten vollständigen Vegetationsperiode zum
-geeignetsten Zeitpunkt amtliche
-Inspektionen durchzuführen. Die
-Ergebnisse dieser Inspektionen
-sind dem Eidgenössischen Pflanzenschutzdienst jährlich zu übermitteln; und
-bb. die ebenso wie die Sicherheitszone vor Beginn der vollständigen
-Vegetationsperiode, die der letzten
-voll ständigen Vegetationsperiode
-vorausgeht, für den Anbau von
-Pflanzen nach Massgabe dieser
-Nummer amtlich zugelassen wurde; und
-cc. die ebenso wie der Umkreis von
-mindestens 500 m Breite seit Beginn der letzten vollständigen Vegetationsperiode bei amtlichen Inspektionen, die wie folgt durchgeführt wurden, als frei von Erwinia
-amylovora (Burr) Winsl. et al. befunden wurde:
-– zweimal zum geeignetsten
-Zeitpunkt auf der Fläche
-selbst, d.h. einmal in der Zeit
-von Juni bis August und einmal in der Zeit von August bis
-Oktober,
-und
-– einmal zum geeignetsten Zeitpunkt im genannten Umkreis,
-d.h. in der Zeit von August bis
-Oktober;
-dd. von der Pflanzen anhand von
-amtlichen Proben, die zu den geeignetsten Zeitpunkten genommen
-wurden, nach einer geeigneten Labormethode amtlich auf latente Infektionen untersucht wurden.
-b. mit ausländischem Ursprung
-– Mitgliedstaaten der eu- Amtliche Feststellung, dass
-ropäischen Union
-– in Gebieten, die in den Mitgliedstaaten der Europäischen Union als
-Schutzgebiet in Bezug auf Erwinia
-amylovora (Burr.) Winsl. et al amtlich
-erklärt sind.,
-
-181
-
-916.201
-
-Ware
-
-– andere Länder
-
-3.2 Bienenstöcke, vom 15. März
-bis 30. Juni
-
-182
-
-Landwirtschaftliche Produktion
-
-Voraussetzungen
-
-Schutzgebiet
-
-oder
-– die Pflanzen auf einer Fläche erzeugt
-wurden bzw. bei Verbringung in eine
-Sicherheitszone während eines Zeitraums von mindestens sieben Monaten, einschliesslich des Zeitraums
-vom 1. April bis 31. Oktober der letzten abgeschlossenen Vegetationsperiode, auf einer Fläche erhalten wurden,
-die als «Pufferzone» von mindestens
-50 km2 erklärt wurde, in der die
-Wirtspflanzen seit einem geeigneten
-Zeitpunkt einem amtlich zugelassenen
-und überwachten Bekämpfungssystem unterliegen, das mit dem Ziel
-eingerichtet wurde, das Risiko der
-Ausbreitung von Erwinia amylovora
-(Burr.) Winsl. et al. von den dort angebauten Pflanzen zu minimieren, aus
-welcher die betreffenden Pflanzen zur
-Einfuhr in Schutzgebiete in Bezug auf
-Erwinia amylovora (Burr.) Winsl. et
-al. der Mitgliedstaaten der Europäischen Union zugelassen sind;
-Amtliche Feststellung, dass
-a. die Pflanzen ihren Ursprung in
-Ländern haben, die vom BLW als frei
-von Erwinia amylovora (Burr.) Winsl.
-et al. anerkannt sind,
-oder
-b. die Pflanzen aus Gebieten stammen,
-die nach dem einschlägigen Internationalen Standard für phytosanitäre
-Massnahmen als frei von Erwinia
-amylovora (Burr.) Winsl. et al. gelten
-und vom BLW entsprechend anerkannt worden sind.
-Es muss schriftlich nachgewiesen sein, Kanton Wallis
-dass die Bienenstöcke
-a. aus Ländern stammen, die vom BLW
-als frei von Erwinia amylovora
-(Burr.) Winsl. et al. anerkannt sind,
-oder
-b. aus einem Gebiet stammen, das in
-einem Mitgliedstaat der Europäischen
-Union bezüglich Erwinia amylovora
-(Burr.) Winsl. et al. amtlich als
-Schutzgebiet erklärt ist
-oder
-c. aus den einem in Anhang 2 aufgeführten Schutzgebiet stammen
-oder
-d. vor der Verbringung einer geeigneten
-Quarantänemassnahme unterzogen
-wurden.
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
 Anhang 10
+
 (Art. 17)
 
-Muster für Pflanzenpässe
-1. Einleitung
-1.1
+# Muster für Pflanzenpässe
 
-In der betreffenden Kategorie muss eines der Muster ausgewählt werden.
+## 1. Einleitung
 
-1.2
+- 1.1 In der betreffenden Kategorie muss eines der Muster ausgewählt werden.
+- 1.2 Für die Zwecke dieser Verordnung bezeichnet der Ausdruck «Rückverfolgbarkeitscode» einen Buchstabencode oder einen numerischen oder alphanumerischen Code, mit dem die Sendung, die Partie oder die Handelseinheit zum Zwecke der Rückverfolgbarkeit gekennzeichnet wird, einschliesslich Codes, die auf eine Partie, ein Los, eine Serie, ein Herstellungsdatum oder Unternehmerdokumente verweisen.
 
-Für die Zwecke dieser Verordnung bezeichnet der Ausdruck «Rückverfolgbarkeitscode» einen Buchstabencode oder einen numerischen oder alphanumerischen Code, mit dem die Sendung, die Partie oder die Handelseinheit
-zum Zwecke der Rückverfolgbarkeit gekennzeichnet wird, einschliesslich
-Codes, die auf eine Partie, ein Los, eine Serie, ein Herstellungsdatum oder
-Unternehmerdokumente verweisen.
+## 2. Pflanzenpass für die Einfuhr aus der EU und das Inverkehrbringen
 
-2. Pflanzenpass für die Einfuhr aus der EU und das Inverkehrbringen
-2.1
+| 2.1 | [Bild] |
+|---|---|
+| 2.2 | [Bild] |
+| 2.3 | [Bild] |
+| 2.4 | [Bild] |
+| 2.5 | [Bild] |
+| 2.6 | [Bild] |
+| 2.7 | [Bild] |
+| 2.8 | [Bild] |
 
-2.2
+## 3. Pflanzenpass für Schutzgebiete
 
-2.3
+| 3.1 | [Bild] |
+|---|---|
+| 3.2 | [Bild] |
+| 3.3 | [Bild] |
+| 3.4 | [Bild] |
+| 3.5 | [Bild] |
+| 3.6 | [Bild] |
+| 3.7 | [Bild] |
+| 3.8 | [Bild] |
 
-183
+## 4. Pflanzenpass für die Einfuhr aus der EU und das Inverkehrbringen kombiniert mit einer Zertifizierungsetikette
 
-916.201
-2.4
+| 4.1 | [Bild] |
+|---|---|
+| 4.2 | [Bild] |
+| 4.3 | [Bild] |
+| 4.4 | [Bild] |
 
-2.5
+## 5. Pflanzenpass für Schutzgebiete kombiniert mit einer Zertifizierungsetikette
 
-2.6
+| 5.1 | [Bild] |
+|---|---|
+| 5.2 | [Bild] |
+| 5.3 | [Bild] |
+| 5.4 | [Bild] |
 
-184
-
-Landwirtschaftliche Produktion
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-2.7
-
-2.8
-
-3. Pflanzenpass für Schutzgebiete
-3.1
-
-185
-
-916.201
-3.2
-
-3.3
-
-3.4
-
-3.5
-
-186
-
-Landwirtschaftliche Produktion
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-3.6
-
-3.7
-
-3.8
-
-187
-
-916.201
-
-Landwirtschaftliche Produktion
-
-4. Pflanzenpass für die Einfuhr aus der EU und das Inverkehrbringen
-kombiniert mit einer Zertifizierungsetikette
-4.1
-
-4.2
-
-188
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-4.3
-
-4.4
-
-5. Pflanzenpass für Schutzgebiete kombiniert mit einer
-Zertifizierungsetikette
-5.1
-
-189
-
-916.201
-5.2
-
-5.3
-
-5.4
-
-190
-
-Landwirtschaftliche Produktion
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
 Anhang 11
+
 (Art. 18)
 
-Typen und Arten von Pflanzen, für welche die Ausnahme
-betreffend den Rückverfolgbarkeitscode nach Artikel 75 Absatz
-6 PGesV nicht gilt
-1.
+# Typen und Arten von Pflanzen, für welche die Ausnahme betreffend den Rückverfolgbarkeitscode nach Artikel 75 Absatz 6 PGesV nicht gilt
 
-Zum Anpflanzen bestimmte Pflanzen, ausser Samen und auf natürliche oder
-künstliche Weise kleinwüchsig gehaltene Pflanzen, von Acacia Mill., Acer
-L., Albizia Durazz., Alnus Mill., Annona L., Bauhinia L., Berberis L., Betula
-L., Caesalpinia L., Cassia L., Castanea Mill., Cornus L., Corylus L.,
-Crataegus L., Diospyros L., Fagus L., Ficus carica L., Fraxinus L., Hamamelis L., Jasminum L., Juglans L., Ligustrum L., Lonicera L., Malus Mill.,
-Nerium L., Persea Mill., Pinus L., Platanus L., Populus L., Prunus L.,
-Quercus L., Robinia L., Salix L., Sorbus L., Taxus L., Tilia L. und Ulmus L.
-
-2.
-
-Zum Anpflanzen bestimmte Pflanzen, ausser Samen, von Amelanchier
-Med., Casimiroa La Llave, Chaenomeles Lindl., Clausena Burm. f., Coffea
-L., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Lavandula dentata L.,
-Mespilus L., Murraya J., Olea europaea L., Polygala myrtifolia L., Pyracantha Roem., Pyrus L. und Vitis L.
-
-3.
-
-Zum Anpflanzen bestimmte Pflanzen von Ausläufer oder Knollen bildenden
-Arten von Solanum L. oder deren Hybriden
-
-4.
-
-Zum Anpflanzen bestimmte Pflanzen, ausser Samen, von Choisya Kunth,
-Citrus L., Fortunella Swingle, Poncirus Raf., und deren Hybriden
-
-191
-
-916.201
-
-Landwirtschaftliche Produktion
+- 1. Zum Anpflanzen bestimmte Pflanzen, ausser Samen und auf natürliche oder künstliche Weise kleinwüchsig gehaltene Pflanzen, von *Acacia*Mill.,*Acer*L.,*Albizia*Durazz.,*Alnus*Mill.,*Annona*L.,*Bauhinia*L.,*Berberis*L.,*Betula*L.,*Caesalpinia*L.,*Cassia*L.,*Castanea*Mill.,*Cornus*L.,*Corylus*L.,*Crataegus*L.,*Diospyros*L.,*Fagus*L.,*Ficus carica*L.,*Fraxinus*L.,*Hamamelis*L.,*Jasminum*L.,*Juglans*L.,*Ligustrum*L.,*Lonicera*L.,*Malus*Mill.,*Nerium*L.,*Persea*Mill., *Pinus* L., *Platanus* L.,*Populus*L.,*Prunus*L.,*Quercus*L.,*Robinia*L.,*Salix*L.,*Sorbus*L.,*Taxus*L., *Tilia*L. und*Ulmus*L.
+- 2. Zum Anpflanzen bestimmte Pflanzen, ausser Samen, von *Amelanchier*Med.,*Casimiroa*La Llave,*Chaenomeles*Lindl.,*Clausena*Burm. f.,*Coffea*L.,*Crataegus*L.,*Cydonia*Mill.,*Eriobotrya*Lindl.,*Lavandula dentata*L.,*Mespilus*L.,*Murraya*J.,*Olea europaea*L.,*Polygala myrtifolia*L.,*Pyracantha*Roem.,*Pyrus*L. und *Vitis* L.
+- 3. Zum Anpflanzen bestimmte Pflanzen von Ausläufer oder Knollen bildenden Arten von *Solanum* L. oder deren Hybriden
+- 4. Zum Anpflanzen bestimmte Pflanzen, ausser Samen, von *Choisya* Kunth, *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf., und deren Hybriden
 
 Anhang 12
-(Art. 19)
 
-Warenspezifische Voraussetzungen für die Ausstellung eines
-Pflanzenpasses
-Ware
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-1. Holz von Platanus L., auch ohne seine
-natürliche Oberflächenrundung
-
-Amtliche Feststellung, dass
-a. das Holz aus Gebieten stammt, die bekanntermassen frei von Ceratocystis platani
-(J. M. Walter) Engelbr. & T. C. Harr. sind,
-oder
-b. durch die Markierung «Kiln-dried», «KD»
-oder eine andere international anerkannte
-Markierung, die nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angebracht ist, nachgewiesen wird,
-dass das Holz zur Zeit der Behandlung bei
-geeigneter Temperatur/Zeit-Relation bis auf
-einen Feuchtigkeitsgehalt von weniger als
-20 % TS kammergetrocknet worden ist
-(Kiln-drying),
-Amtliche Feststellung, dass das Holz
-a. seinen Ursprung in einem Gebiet hat, das
-von den zuständigen Behörden nach den
-einschlägigen Internationalen Standards für
-pflanzengesundheitliche Massnahmen als
-frei von Geosmithia morbida Kolarík, Freeland, Utley & Tisserat und seinem Vektor
-Pityophthorus juglandis Blackman befunden wurde,
-oder
-b. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 40 Minuten ohne
-Unterbrechung im gesamten Holzquerschnitt erhitzt worden ist; dies muss
-dadurch nachgewiesen werden, dass die
-Markierung «HT» nach üblichem Handelsbrauch auf dem Holz oder jeglicher Umhüllung angegeben wird,
-oder
-c. bis zur völligen Beseitigung der natürlichen
-Oberflächenrundung abgeviert wurde.
-
-2. Gegebenenfalls in den HS-Codes von
-Anhang 6 aufgeführtes Holz von Juglans
-L. und Pterocarya Kunth, ausser Holz in
-Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-ganz oder teilweise von diesen Pflanzen gewonnen,
-– Verpackungsmaterial aus Holz in
-Form von Kisten, Kistchen, Verschlägen, Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und anderen
-Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich
-beim Transport von Gegenständen aller Art eingesetzt oder nicht, ausgenommen Stauholz zur Stützung von
-Holzsendungen, das aus Holz besteht,
-das dem Holz in der Sendung
-in Art und Qualität sowie den phytosanitären Anforderungen der Schweiz
-entspricht,
-aber einschliesslich Holz ohne seine
-natürliche Oberflächenrundung
-3. Gegebenenfalls in den HS-Codes
-von Anhang 6 aufgeführte lose Rinde
-und aufgeführtes Holz von Juglans L.
-und Pterocarya Kunth in Form von:
-– Plättchen, Schnitzeln, Sägespänen,
-Holzabfällen oder Holzausschuss,
-ganz oder teilweise von diesen Pflan-
-
-192
-
-Amtliche Feststellung, dass das Holz bzw. die
-lose Rinde
-a. seinen bzw. ihren Ursprung in einem Gebiet
-hat, das von den zuständigen Behörden
-nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Massnahmen als frei von Geosmithia morbida
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Ware
-
-916.201
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-zen gewonnen
-
-4. Verpackungsmaterial aus Holz in Form
-von Kisten, Kistchen, Verschlägen,
-Trommeln und ähnlichen Verpackungsmitteln, Flachpaletten, Boxpaletten und
-anderen Ladungsträgern, Palettenaufsatzwänden sowie Stauholz, ob tatsächlich beim Transport von Gegenständen
-aller Art eingesetzt oder nicht, ausgenommen Rohholz von 6 mm Stärke oder weniger, verarbeitetes Holz, das unter
-Verwendung von Leim, Hitze und Druck
-oder einer Kombination davon hergestellt
-wurde, sowie Stauholz zur Stützung von
-Holzsendungen, das aus Holz besteht,
-das dem Holz in der Sendung in Art und
-Qualität sowie den phytosanitären Anforderungen der Schweiz entspricht
-
-5. Pflanzen von Juglans L. und Pterocarya Kunth, zum Anpflanzen bestimmt, ausser Samen
-
-Kolarík, Freeland, Utley & Tisserat und
-seinem Vektor Pityophthorus juglandis
-Blackman befunden wurde,
-oder
-b. sachgerecht auf eine Mindesttemperatur
-von 56 °C für mindestens 40 Minuten ohne
-Unterbrechung im gesamten Rinden- oder
-Holzquerschnitt erhitzt worden ist; dies
-muss dadurch nachgewiesen werden, dass
-nach üblichem Handelsbrauch die Markierung «HT» auf jeglicher Umhüllung angegeben wird.
-Das Verpackungsmaterial aus Holz muss
-a. seinen Ursprung in einem Gebiet haben, das
-von den zuständigen Behörden nach den
-einschlägigen Internationalen Standards für
-pflanzengesundheitliche Massnahmen als
-frei von Geosmithia morbida Kolarík, Freeland, Utley & Tisserat und seinem Vektor
-Pityophthorus juglandis Blackman befunden wurde,
-oder
-b. aus entrindetem Holz gemäss Anhang 1 des
-Internationalen Standards für pflanzengesundheitliche Massnahmen Nr. 15 der FAO
-«Regelungen für Holzverpackungsmaterial
-im internationalen Handel» hergestellt sein,
-– einer der zugelassenen Behandlungen
-gemäss Anhang 1 dieses Internationalen
-Standards unterzogen worden sein und
-– eine Markierung gemäss Anhang 2 dieses Internationalen Standards aufweisen,
-aus der hervorgeht, dass das Verpackungsmaterial aus Holz einer zugelassenen phytosanitären Behandlung im
-Einklang mit diesem Standard unterzogen wurde.
-Amtliche Feststellung, dass die zum Anpflanzen bestimmten Pflanzen
-a. ununterbrochen oder seit ihrer Verbringung
-in die Schweiz oder in die EU an einem Erzeugungsort in einem Gebiet gestanden haben, das von den zuständigen Behörden
-nach den einschlägigen Internationalen
-Standards für pflanzengesundheitliche Massnahmen als frei von Geosmithia morbida
-Kolarík, Freeland, Utley & Tisserat und
-seinem Vektor Pityophthorus juglandis
-Blackman befunden wurde,
-oder
-b. ihren Ursprung an einem Erzeugungsort
-haben, einschliesslich dessen unmittelbarer
-Umgebung mit einem Radius von mindestens 5 km, an dem bei den amtlichen Kontrollen in den zwei Jahren vor der Verbringung weder Anzeichen von Geosmithia
-
-193
-
-916.201
-
-Ware
-
-6. Pflanzen von Platanus L., zum Anpflanzen bestimmt, ausser Samen
-
-7. Pflanzen von Citrus L., Choisya
-Kunth, Fortunella Swingle, Poncirus
-Raf. und ihre Hybriden und Casimiroa
-La Llave, Clausena Burm f., Murraya
-J. Koenig ex L., Vepris Comm.,
-Zanthoxylum L., ausgenommen Früchte und Samen
-
-8. Pflanzen von Vitis L.,
-ausser Samen und Früchten
-
-194
-
-Landwirtschaftliche Produktion
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-morbida Kolarík, Freeland, Utley & Tisserat und seinem Vektor Pityophthorus juglandis Blackman noch das Auftreten des
-Vektors festgestellt wurden, und vor der
-Verbringung einer visuellen Inspektion unterzogen und so gehandhabt und verpackt
-wurden, dass ein Befall nach Verlassen des
-Erzeugungsortes verhütet wurde,
-oder
-c. ihren Ursprung an einem Erzeugungsort
-haben, wo sie unter vollständiger physischer Isolierung gehalten wurden und vor
-der Verbringung einer visuellen Inspektion
-unterzogen und so gehandhabt und verpackt
-wurden, dass ein Befall nach Verlassen des
-Erzeugungsortes verhütet wurde.
-Amtliche Feststellung, dass
-a. die Pflanzen aus einem Gebiet stammen,
-das bekanntermassen frei von Ceratocystis
-platani (J. M. Walter) Engelbr. & T. C.
-Harr. ist,
-oder
-b. am Ort der Erzeugung oder in dessen
-unmittelbarer Umgebung seit Beginn der
-letzten abgeschlossenen Vegetationsperiode
-keine Anzeichen von Ceratocystis platani
-(J. M. Walter) Engelbr. & T. C. Harr. festgestellt wurden.
-Amtliche Feststellung, dass die Pflanzen
-a. ihren Ursprung in einem Gebiet haben, das
-von der nationalen Pflanzenschutzorganisation nach einschlägigen Internationalen Standards für phytosanitäre Massnahmen als frei von Trioza erytreae
-Del Guercio befunden wurde,
-oder
-b. an einem Erzeugungsort angebaut wurden,
-der für den Pflanzenpass registiert ist und in
-diesem Rahmen überwacht wird,
-und
-an dem die Anbaufläche für die Pflanzen
-physisch vollständig gegen die Einschleppung von Trioza erytreae Del Guercio geschützt war,
-und
-an dem während der letzten abgeschlossenen Vegetationsperiode vor dem Inverkehrbringen zu geeigneten Zeitpunkten zwei
-amtliche Kontrollen durchgeführt wurden,
-bei denen auf der Fläche und in einem Umkreis von mindestens 200 m keine Anzeichen von Trioza erytreae Del Guercio festgestellt wurden.
-Amtliche Feststellung, dass die zum Anpflanzen bestimmten Pflanzen:
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Ware
-
-9. Knollen von Solanum tuberosum L.,
-zum Anpflanzen bestimmt
-
-916.201
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-a. aus einem Gebiet stammen, das bekanntermassen frei von Grapevine flavescence
-dorée phytoplasma ist,
-oder
-b. aus einem Betriebsteil stammen, wo:
-i. seit dem Beginn der letzten vollständigen Vegetationsperiode im Betriebsteil
-und in der unmittelbaren Umgebung
-keine Symptome von Grapevine flavescence dorée phytoplasma auf Vitis
-spp. festgestellt wurden und, im Falle
-von Vemehrungsmaterial von Vitis spp.,
-seit dem Beginn der letzten zwei vollständigen Vegetationsperioden im Betriebsteil und in der unmittelbaren Umgebung keine Symptome von Grapevine
-flavescence dorée phytoplasma festgestellt wurden,
-ii. eine Überwachung der Vektoren durchgeführt wird und geeignete Behandlungen zur Kontrolle von Vektoren von
-Grapevine flavescence dorée phytoplasma durchgeführt werden,
-iii. Pflanzen von Vitis L. in der unmittelbaren Umgebung des Betriebsteils während der Vegetationsperiode in Bezug
-auf Symptome von Grapevine flavescence dorée phytoplasma überwacht
-und bei Auftreten von Symptomen entfernt wurden oder getestet und als frei
-vom Schadorganismus befunden worden
-sind,
-oder
-c. einer Warmwasserbehandlung gemäss
-Internationalen Standards unterzogen wurden.
-Amtliche Feststellung, dass
-a. die Bestimmungen des BLW oder gegebenensfalls die Bestimmungen der EU zur
-Bekämpfung von Synchytrium endobioticum (Schilbersky) Percival eingehalten
-wurden,
-und
-b. die Knollen ihren Ursprung in einem Gebiet
-haben, das bekanntermassen frei von Clavibacter sepedonicus Li et al. ist, oder die
-Bestimmungen der EU zur Bekämpfung
-von Clavibacter sependonicus Li et al. eingehalten wurden
-und
-c. die Bestimmungen des BLW oder gegebenensfalls die Bestimmungen der EU zur
-Bekämpfung von Globodera rostochiensis
-(Wollenweber) Behrens et Globodera pallida (Stone) Behrens, eingehalten wurden,
-und
-
-195
-
-916.201
-
-Ware
-
-Landwirtschaftliche Produktion
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-d. aa. die Knollen entweder ihren Ursprung in
-Gebieten haben, in denen das Auftreten
-von Ralstonia solanacearum (Smith)
-Yabuuchi et al. nicht bekannt ist, oder
-bb. die Knollen in Gebieten, in denen das
-Auftreten von Ralstonia solanacearum
-(Smith) Yabuuchi et al. bekannt ist, von
-einem Erzeugungsort stammen, der frei
-von Ralstonia solanacearum (Smith)
-Yabuuchi et al. ist oder infolge der Anwendung eines angemessenen Verfahrens zur Tilgung von Ralstonia solanacearum (Smith) Yabuuchi et al. als
-frei davon gilt,
-und
-e. die Knollen entweder ihren Ursprung in
-Gebieten haben, von denen bekannt ist, dass
-Meloidogyne chitwoodi Golden et al. (alle
-Populationen) und Meloidogyne fallax
-Karssen dort nicht auftreten, oder in Gebieten, in denen das Auftreten von Meloidogyne chitwoodi Golden et al. (alle Populationen) und Meloidogyne fallax Karssen
-bekannt ist,
-– die Knollen entweder von einem Erzeugungsort stammen, der sich bei einer
-jährlichen Untersuchung der Wirtskulturen durch visuelle Inspektion der Wirtspflanzen zu geeigneten Zeitpunkten und
-durch visuelle Inspektion sowohl
-äusserlich als auch bei Aufschneiden der
-Knollen von den am Erzeugungsort
-wachsenden Kartoffeln nach der Ernte
-als frei von Meloidogyne chitwoodi
-Golden et al. (alle Populationen) und
-Meloidogyne fallax Karssen erwiesen
-hat, oder
-– nach der Ernte Stichproben von den
-Knollen genommen und entweder nach
-einer geeigneten Methode zur Induzierung von Symptomen auf das Auftreten
-von Symptomen untersucht wurden oder
-Laboruntersuchungen und visuellen Inspektionen sowohl äusserlich als auch
-durch Aufschneiden der Knollen zu geeigneten Zeitpunkten und auf jeden Fall
-bei der Verschliessung der Verpackungen oder Behälter vor dem Inverkehrbringen gemäss den Bestimmungen über
-das Verschliessen in der Saat- und
-Pflanzgut-Verordnung des WBF vom
-7. Dezember 199815 unterzogen wurden
-und keine Anzeichen von Meloidogyne
-chitwoodi Golden et al. (alle Populatio15
-
-196
-
-SR 916.151.1
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-Ware
-
-10. Knollen von Solanum tuberosum L., zum
-Anpflanzen bestimmt, ausser Knollen der
-Sorten, die amtlich zugelassen wurden
-
-11. Pflanzen von Ausläufer oder Knollen
-bildenden Arten der Gattung Solanum L.
-oder ihren Hybriden, zum Anpflanzen
-bestimmt, ausser den in den Ziffern 9 oder 10 genannten Knollen von Solanum
-tuberosum L. sowie Erhaltungszüchtungsmaterial in Genbanken oder
-Genmaterialsammlungen sowie den in
-Ziffer 12 genannten Samen von Solanum
-tuberosum L.
-
-916.201
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-nen) und Meloidogyne fallax Karssen
-festgestellt wurden.
-Amtliche Feststellung, dass die Knollen
-– aus fortgeschrittenen Züchtungen stammen,
-wobei diese Feststellung in geeigneter Weise
-auf dem Begleitdokument der Knollen zu
-erfolgen hat,
-– in der Schweiz erzeugt wurden
-und
-– in direkter Linie von Material stammen, das
-unter geeigneten Bedingungen gehalten
-wurde und nach geeigneten Methoden einem amtlichen Labortest unterzogen wurde
-und sich dabei als frei von Quarantäneorganismen erwiesen hat.
-a. Die Pflanzen wurden unter Quarantänebedingungen gehalten und haben sich bei
-Labortests als frei von jeglichen Quarantäneorganismen erwiesen.
-b. Die Quarantänetests gemäss Buchstabe a.
-werden
-aa. überwacht vom BLW oder, gebenenenfalls, vom amtlichen Pflanzenschutzdienst des betroffenen EU-Mitgliedstaats und durchgeführt von wissenschaftlich ausgebildetem Personal dieser
-Stelle oder einer amtlich anerkannten
-Stelle;
-bb. durchgeführt an einem Ort, der mit geeigneten Einrichtungen ausgerüstet ist,
-die eine Isolierung der Quarantäneorganismen sowie eine Behandlung des Materials gewährleisten, sodass die Gefahr
-der Ausbreitung von Quarantäneorganismen ausgeschlossen ist;
-cc. durchgeführt an jeder Materialpartie
-durch
-– Beschau auf Anzeichen für den Befall mit Quarantäneorganismen in
-regelmässigen Abständen während
-mindestens einer abgeschlossenen
-Vegetationsperiode unter Berücksichtigung der Art des Materials und
-seiner Entwicklung im Rahmen des
-Testprogramms,
-– Tests nach geeigneten, vom BLW
-anerkannten Methoden
-– bei allem Kartoffelzuchtmaterial auf
-zumindest
-– Andean potato latent virus
-– Andean potato mottle virus
-– Arracacha virus B, oca strain
-– Potato black ringspot virus
-– Potato virus T
-– aussereuropäische Isolate von
-Kartoffelviren A, M, S, V, X und
-
-197
-
-916.201
-
-Ware
-
-12. Samen von Solanum tuberosum L.,
-ausser die in Ziffer 11 genannten Samen
-
-198
-
-Landwirtschaftliche Produktion
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-Y (einschliesslich Yo, Yn und
-Yc) sowie Blattrollvirus der Kartoffel (einschliesslich Yo)
-– Clavibacter sepedonicus Li et al.
-– Ralstonia solanacearum (Smith)
-Yabuuchi et al., Ralstonia pseudosolanacearum Safni, Cleenwerck, de Vos, Fegan, Sly &
-Kappler, Ralstonia syzigii subsp.
-celebensis (Roberts et al.) Vaneechoutte et al. und Ralstonia
-syzigii subsp. indonesiensis
-(Roberts et al.) Vaneechoutte et
-al.
-– bei Samen von Solanum tuberosum
-L., ausser den in Ziffer 12 genannten
-Samen, zumindest auf die oben genannten Viren und Viroiden;
-dd. durchgeführt durch geeignete Tests auf
-alle anderen bei der Beschau festgestellte Anzeichen zur Identifizierung der
-Quarantäneorganismen, die sie verursacht haben.
-c. Material, das sich bei der Untersuchung
-gemäss Buchstabe b nicht als frei von den
-Quarantäneorganismen gemäss Buchstabe b
-erwiesen hat, wird unverzüglich vernichtet
-oder Verfahren zur Tilgung des Quarantäneorganismus bzw. der Schadorganismen
-unterzogen.
-d. Jede Organisation oder Forschungsstelle in
-der Schweiz, die solches Material besitzt,
-unterrichtet das BLW darüber.
-Amtliche Feststellung, dass die Samen von
-Pflanzen stammen, die jeweils die Anforderungen gemäss den Ziffern 9, 10 und 11 erfüllen,
-und
-a. die Samen aus Gebieten stammen, die
-nachweislich frei von Synchytrium endobioticum (Schilbersky) Percival, Clavibacter
-sepedonicus Li et al. und Ralstonia solanacearum (Smith) Yabuuchi et al. sind,
-oder
-b. die Samen den folgenden Anforderungen
-genügen:
-i. Sie wurden auf einer Fläche erzeugt, auf
-der seit Beginn der letzten Vegetationsperiode keine Anzeichen von Krankheiten beobachtet wurden, die durch die
-Schadorganismen gemäss Buchstabe a
-hervorgerufen wurden;
-ii. sie wurden auf einer Fläche erzeugt mit
-ausschliesslicher Verwendung von Wasser, das frei von jeglichen unter dieser
-Nummer genannten Schadorganismen
-ist.
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
-
-Ware
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-13. Pflanzen von Ausläufer oder Knollen
-bildenden Arten von Solanum L. oder
-ihren Hybriden, zum Anpflanzen bestimmt, die in Genbanken oder Genmaterialsammlungen gehalten werden
-
-Jede Organisation oder Forschungsstelle, die
-solches Material besitzt, unterrichtet das BLW
-darüber.
-Die Pflanzen wurden unter Quarantänebedingungen gehalten und haben sich bei Labortests
-als frei von jeglichen Quarantäneorganismen
-erwiesen.
-Anhand einer Zulassungsnummer auf der
-Verpackung oder bei in loser Schüttung beförderten Kartoffeln auf dem Beförderungsmittel
-ist nachzuweisen, dass die Kartoffeln von
-einem amtlich registrierten Erzeuger angebaut
-wurden oder aus amtlich registrierten gemeinsamen Lager- oder Versandzentren im Anbaugebiet stammen. Ferner ist anzugeben, dass die
-Knollen frei von Ralstonia solanacearum
-(Smith) Yabuuchi et al. sind und gegebenefalls
-die Bestimmungen des BLW oder der EU zur
-Bekämpfung von
-a. Synchytrium endobioticum (Schilbersky)
-Percival,
-b. Clavibacter sepedonicus Li et al. und
-c. Globodera pallida (Stone) Behrens und
-Globodera rostochiensis (Wollenweber)
-Behrens
-eingehalten wurden.
-Amtliche Feststellung, dass die Bestimmungen
-des BLW oder gegebenenfalls die Bestimmungen der EU zur Bekämpfung von Globodera
-pallida (Stone) Behrens und Globodera rostochiensis (Wollenweber) Behrens eingehalten
-wurden.
-Amtliche Feststellung, dass
-a. die Pflanzen ihren Ursprung in Gebieten
-haben, die sich als frei von Ralstonia solanacearum (Smith) Yabuuchi et al. erwiesen haben
-oder
-b. auf den Pflanzen am Erzeugungsort seit
-Beginn der letzten abgeschlossenen Vegetationsperiode keine Anzeichen von Ralstonia
-solanacearum (Smith) Yabuuchi et al. festgestellt wurden.
-Der Erzeugungsort muss nachweislich als frei
-von Clavibacter sepedonicus Li et al. und
-Synchytrium endobioticum (Schilbersky)
-Percival bekannt sein.
-Nachweis erforderlich, dass die Bestimmungen
-der EU oder des BLW zur Bekämpfung von
-Globodera pallida (Stone) Behrens und Globodera rostochiensis (Wollenweber) Behrens
-eingehalten wurden.
-
-14. Knollen von Solanum tuberosum L.,
-ausser den in Ziffern 9, 10, 11 oder
-13 genannten Knollen
-
-15. Zum Anpflanzen bestimmte bewurzelte
-Pflanzen von Capsicum spp., Solanum
-lycopersicum L. und Solanum melongena
-L.
-16. Pflanzen von Capsicum annuum L.,
-Solanum lycopersicum L., Musa L.,
-Nicotiana L. und Solanum melongena L.,
-zum Anpflanzen bestimmt,
-ausser Samen
-
-17. Im Freiland gezogene, bewurzelte
-Pflanzen, eingepflanzt oder zum Anpflanzen bestimmt
-18. Im Freiland gezogene, bewurzelte
-Pflanzen von Allium porrum L., Asparagus officinalis L., Beta vulgaris L., Brassica spp. und Fragaria L., zum Anpflanzen bestimmt, sowie im Freiland
-gezogene Zwiebeln, Knollen und Rhizome von Allium ascalonicum L., Allium
-
-199
-
-916.201
-
-Ware
-
-cepa L., Dahlia spp., Gladiolus Tourn.
-ex L., Hyacinthus spp., Iris spp., Lilium
-spp., Narcissus L. und Tulipa L.
-19. Früchte von Citrus L., Fortunella Swingle, Poncirus Raf. und ihren Hybriden
-20. Pflanzen von Cucurbitaceae und Solanaceae, zum Anpflanzen bestimmt,
-ausser Samen, mit Ursprung in Gebieten:
-a. wo das Auftreten von Bemisia tabaci
-Genn. oder anderen Vektoren von
-Tomato leaf curl New Delhi Virus
-nicht festgestellt wurde
-
-b. wo das Auftreten von Bemisia tabaci
-Genn. oder anderen Vektoren von
-Tomato leaf curl New Delhi Virus
-festgestellt wurde
-
-21. Maschinen und Fahrzeuge, die für
-land- oder forstwirtschaftliche Zwecke genutzt wurden
-
-200
-
-Landwirtschaftliche Produktion
-
-Warenspezifische Voraussetzungen für die Ausstellung
-eines Pflanzenpasses
-
-Die Verpackung muss eine geeignete Ursprungskennzeichnung tragen.
-
-Amtliche Feststellung, dass
-a. die Pflanzen aus Gebieten stamen, die
-bekanntermassen frei von Tomato leaf curl
-New Delhi Virus sind;
-oder
-b. keine Symptome von Tomato leaf curl New
-Delhi Virus während der letzten vollständigen Vegegetationsperiode festgestellt wurden.
-Amtliche Feststellung, dass
-a. die Pflanzen aus Gebieten stamen, die
-bekanntermassen frei von Tomato leaf curl
-New Delhi Virus sind;
-oder
-b. keine Symptome von Tomato leaf curl New
-Delhi Virus während der letzten vollständigen Vegegetationsperiode festgestellt wurden, und
-i. deren Betriebsteil während amtlichen
-Kontrollen zu geeigneten Zeitpunkten
-als frei von Bemisia tabaci Genn. und
-anderen Vektoren von Tomato leaf curl
-New Delhi Virus befunden wurden,
-oder
-ii. die Pflanzen einer wirksamen Behandlung unterzogen wurden, welche die
-Tilgung von Bemisia tabaci Genn. und
-anderen Vektoren von Tomato leaf curl
-New Delhi Virus gewährleistet.
-Die Maschinen oder Fahrzeuge müssen
-a. aus einem Gebiet verbracht werden, das
-von den zuständigen Behörden nach den
-einschlägigen Internationalen Standards für
-pflanzengesundheitliche Massnahmen als
-frei von Ceratocystis platani (J. M. Walter)
-Engelbr. & T. C. Harr. befunden wurde,
-oder
-b. vor der Verbringung aus dem mit
-Ceratocystis platani (J. M. Walter) befallenen Gebiet gereinigt werden und frei von
-Erde und Pflanzenresten sein.
-
-Pflanzengesundheitsverordnung. V des WBF und des UVEK
-
-916.201
 Anhang 13
+
 (Art. 24)
 
-Änderung anderer Erlasse
+# Änderung anderer Erlasse
+
 Die nachstehenden Erlasse werden wie folgt geändert:
-…16
 
-16
+...[^29]
 
-Die Änderungen können unter AS 2019 4773 konsultiert werden.
-
-201
-
-916.201
-
-202
-
-Landwirtschaftliche Produktion
+[^1]: SR 916.20
+[^2]: Fassung gemäss Ziff. I der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^3]: Fassung gemäss Ziff. I der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^4]: Fassung gemäss Ziff. I der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^5]: Eingefügt durch Ziff. I der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^6]: Fassung gemäss Ziff. I der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^7]: www.blw.admin.ch > Nachhaltige Produktion > Pflanzengesundheit
+[^8]: Eingefügt durch Ziff. I der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^9]: Eingefügt durch Ziff. I der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^10]: SR 916.151
+[^11]: Aufgehoben durch Ziff. I der V des WBF und des UVEK vom 19. Juni 2020, mit Wirkung seit 1. Aug. 2020 (AS 2020 3073).
+[^12]: [AS 2002 1098, 2007 4477 Ziff. V 19]
+[^13]: European and Mediterranean Plant Protection Organization (Pflanzenschutzorganisation für Europa und den Mittelmeerraum).
+[^14]: European and Mediterranean Plant Protection Organization (Pflanzenschutzorganisation für Europa und den Mittelmeerraum).
+[^15]: SR 916.151
+[^16]: SR 916.151.1
+[^17]: SR 916.151
+[^18]: SR 916.151.1
+[^19]: SR 916.151.1
+[^20]: SR 916.151.3
+[^21]: SR 916.151.1
+[^22]: Vermehrungsmaterial-Verordnung vom 7. Dezember 1998 (SR 916.151).
+[^23]: SR 632.10 Anhang
+[^24]: SR 632.10 Anhang
+[^25]: SR 632.10 Anhang
+[^26]: SR 916.151.1
+[^27]: SR 632.10 Anhang
+[^28]: SR 916.151
+[^29]: Die Änderungen können unter AS 2019 4773 konsultiert werden.
