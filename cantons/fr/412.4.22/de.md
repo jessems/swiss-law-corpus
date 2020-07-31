@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/25248/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "pdf"
 ---
@@ -12,69 +12,65 @@ format: "pdf"
 412.4.22
 Reglement über die Abschlussprüfungen an
 Fachmittelschulen (FMSPR)
-vom 10.06.2008 (Fassung in Kraft getreten am 01.01.2009)
+vom 10.06.2008 (Fassung in Kraft getreten am 01.08.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
 (MSG);
-gestützt auf das Reglement vom 27. Juni 1995 über den Mittelschulunterricht (MSR);
+gestützt auf das Reglement vom 27. Juni 1995 über den Mittelschulunterricht
+(MSR);
 gestützt auf das Reglement der Schweizerischen Konferenz der kantonalen
 Erziehungsdirektoren (EDK) vom 12. Juni 2003 über die Anerkennung der
 Abschlüsse von Fachmittelschulen;
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-1
-
-Zweck
-
+1 Zweck
 Art. 1
 1
-Dieses Reglement regelt die Bedingungen der Prüfungen und der Erlangung des Fachmittelschulausweises (FMS-Ausweis);
+Dieses Reglement regelt die Bedingungen der Prüfungen und der Erlangung
+des Fachmittelschulausweises (FMS-Ausweis);
 2
-Der FMS-Ausweis wird von der Fachmittelschule Freiburg (FMSF), ehemals Kantonale Diplommittelschule (KDMS), und der FMS-Abteilung des
-Kollegiums des Südens in Bulle ausgestellt.
+Der FMS-Ausweis wird von der Fachmittelschule Freiburg (FMSF) und der
+FMS des Kollegiums des Südens in Bulle ausgestellt.
 2
 
 Organisation
 
 Art. 2
 
-Prüfungskommission – Bildung. Befugnisse der Präsidentin
+Prüfungskommission – Bildung und Befugnisse der Präsidentin
 oder des Präsidenten
 1
-In der FMSF und in der FMS-Abteilung des Kollegiums des Südens wird
-je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von
-der Direktion für Erziehung, Kultur und Sport (die Direktion) bezeichnet
-wird.
+In der FMSF und in der FMS des Kollegiums des Südens wird je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von der Direktion für Erziehung, Kultur und Sport (die Direktion) bezeichnet wird.
 
 1
 
 412.4.22
 
 Abschlussprüfungen an Fachmittelschulen – R
-2
 
 Die Präsidentin oder der Präsident der Prüfungskommission:
 a) sorgt für eine gute Prüfungsorganisation und ergreift die notwendigen
 Massnahmen für deren Durchführung und zur Verhinderung von
 Betrug;
-b) bezeichnet im Einverständnis mit der Direktorin oder dem Direktor
-bzw. mit der Rektorin oder dem Rektor die Sekretärin oder den Sekre tär der Prüfungskommission;
-c) wählt im Einverständnis mit der Direktorin oder dem Direktor bzw
-mit der Rektorin oder dem Rektor die Expertinnen und Experten;
+b) bezeichnet im Einverständnis mit der Direktorin oder dem Direktor die
+Sekretärin oder den Sekretär der Prüfungskommission;
+c) wählt im Einverständnis mit der Direktorin oder dem Direktor die Expertinnen und Experten;
 d) bildet die Prüfungskommission und beruft sie ein;
 e) richtet nach Abschluss jeder Session an die Direktion einen Bericht
 über den Prüfungsverlauf.
 3
 Die Direktion bezeichnet für die Präsidentin oder den Präsidenten der Prüfungskommission eine stellvertretende Person.
+2
+
 Art. 3
 
 Prüfungskommission – Zusammensetzung der Prüfungskommission
 1
 Der Prüfungskommission gehören an:
-a) die Direktorin oder der Direktor, die Rektorin oder der Rektor, die ver antwortlichen Vorsteherinnen und Vorsteher der Abschlussklassen und
-die Sekretärin oder der Sekretär der Prüfungskommission;
+a) die Direktorin oder der Direktor, die verantwortlichen Vorsteherinnen
+und Vorsteher der Abschlussklassen und die Sekretärin oder der Sekretär der Prüfungskommission;
 b) die Examinatorinnen und Examinatoren und die Expertinnen und Experten der einzelnen Fächer.
 Art. 4
 
@@ -83,8 +79,13 @@ Prüfungskommission – Wahl der Examinatorinnen und Examinatoren und der Expert
 Examinatorin oder Examinator ist grundsätzlich die Lehrperson, die den
 Unterricht während des letzten Studienjahres erteilt hat.
 2
-Die Expertin oder der Experte ist, soweit möglich, entweder eine Lehrperson, die das gleiche Fach auf der gleichen Stufe an einer anderen öffentlichen Schule des Kantons unterrichtet, oder eine fachkundige Person, die
-über einen akademischen Titel verfügt, der mindestens demjenigen entspricht, der von der Examinatorin oder vom Examinator verlangt wird.
+Die Expertin oder der Experte ist, soweit möglich, entweder eine Lehrperson, die das gleiche Fach auf mindestens der gleichen Stufe an einer anderen
+öffentlichen Schule des Kantons unterrichtet, oder eine fachkundige Person,
+die über einen akademischen Titel verfügt, der mindestens demjenigen entspricht, der von der Examinatorin oder vom Examinator verlangt wird.
+Art. 5
+Prüfungskommission – Prüfungsausschuss
+1
+Die Präsidentin oder der Präsident der Prüfungskommission und die Direktorin oder der Direktor sowie die verantwortlichen Vorsteherinnen oder Vorsteher der betreffenden Abschlussklassen und die Sekretärin oder der Sekretär der Prüfungskommission bilden den Prüfungsausschuss.
 
 2
 
@@ -92,12 +93,6 @@ Die Expertin oder der Experte ist, soweit möglich, entweder eine Lehrperson, di
 
 Abschlussprüfungen an Fachmittelschulen – R
 
-Art. 5
-Prüfungskommission – Prüfungsausschuss
-1
-Die Präsidentin oder der Präsident der Prüfungskommission und die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor sowie die verantwortlichen Vorsteherinnen oder Vorsteher der betreffenden Abschlussklassen
-und die Sekretärin oder der Sekretär der Prüfungskommission bilden den
-Prüfungsausschuss.
 Art. 6
 Prüfungskommission – Ausstand
 1
@@ -112,7 +107,7 @@ Tritt ein Mitglied der Prüfungskommission in den Ausstand oder ist es an
 der Ausübung seines Amtes verhindert, so bezeichnet die Präsidentin oder
 der Präsident eine Stellvertreterin oder einen Stellvertreter.
 4
-Will eine Kandidatin oder ein Kandidat den Ausstand eines Kommissionsmitglieds beantragen, so muss sie oder er ein entsprechendes Gesuch einrei chen, sobald sie oder er die Zusammensetzung der Prüfungskommission
+Will eine Kandidatin oder ein Kandidat den Ausstand eines Kommissionsmitglieds beantragen, so muss sie oder er ein entsprechendes Gesuch einreichen, sobald sie oder er die Zusammensetzung der Prüfungskommission
 kennt.
 Art. 7
 Prüfungskommission – Schweigepflicht
@@ -126,32 +121,33 @@ Art. 8
 Kantonale Prüfungskommission der Sekundarstufe 2 – Zusammensetzung
 1
 Der kantonalen Prüfungskommission der Sekundarstufe 2 gehören die Präsidentin oder der Präsident der Prüfungskommission, die Direktorin oder der
-Direktor bzw. die Rektorin oder der Rektor und die Sekretärin oder der Sekretär der Prüfungskommission der FMSF und der FMS-Abteilung des
-Kollegiums des Südens an.
+Direktor und die Sekretärin oder der Sekretär der Prüfungskommission der
+FMSF und der FMS des Kollegiums des Südens an.
+Art. 9
 
+Kantonale Prüfungskommission der Sekundarstufe 2 – Befugnisse
+1
+In Bezug auf den Fachmittelschulausweis hat die kantonale Prüfungskommission folgende Befugnisse:
+a) Sie kontrolliert die Anwendung des Reglements in der FMSF und in der
+FMS des Kollegiums des Südens.
+b) Sie bestimmt, welche Nachschlagewerke und Hilfsmittel bei den
+schriftlichen Prüfungen erlaubt sind.
+c) Sie vergewissert sich der Gleichwertigkeit der Prüfungsanforderungen
+in den Schulen.
+d) Sie legt die Daten der ordentlichen Prüfungssession fest.
 3
 
 412.4.22
 
 Abschlussprüfungen an Fachmittelschulen – R
 
-Art. 9
-
-Kantonale Prüfungskommission der Sekundarstufe 2 – Befugnisse
-1
-In Bezug auf den Fachmittelschulausweis hat die kantonale Prüfungskommission folgende Befugnisse:
-a) Sie kontrolliert die Anwendung des Reglements in der FMSF und in
-der FMS-Abteilung des Kollegiums des Südens.
-b) Sie bestimmt, welche Nachschlagewerke und Hilfsmittel bei den
-schriftlichen Prüfungen erlaubt sind.
-c) Sie vergewissert sich der Gleichwertigkeit der Prüfungsanforderungen
-in den Schulen.
-d) Sie legt die Daten der ordentlichen Prüfungssession fest.
-e) Sie setzt die Dauer des Vorbereitungsurlaubs für die Kandidatinnen
-und Kandidaten fest.
+e)
 f)
-Sie beantragt der Direktion allfällige Änderungen des vorliegenden
-Reglements.
+
+Sie setzt die Dauer des Vorbereitungsurlaubs für die Kandidatinnen und
+Kandidaten fest.
+Sie beantragt der Direktion allfällige Änderungen des vorliegenden Reglements.
+
 Art. 10
 Prüfungsort
 1
@@ -164,17 +160,29 @@ Um zu den Prüfungen zugelassen zu werden, muss die Kandidatin oder der
 Kandidat:
 a) den Unterricht während der drei Ausbildungsjahre in einer FMS oder
 einer gleichwertigen anerkannten Schule regelmässig besucht haben;
-b) mindestens das dritte Ausbildungsjahr in der FMSF oder in der FMSAbteilung des Kollegiums des Südens absolviert haben;
+b) mindestens das dritte Ausbildungsjahr in der FMSF oder in der FMS
+des Kollegiums des Südens absolviert haben;
 c) eine eigene, selbstständige Arbeit abgegeben haben;
-d) ein Gesuch um Zulassung zu den Prüfungen eingereicht haben.
+d) ein ausserschulisches Praktikum von mindestens zwei Wochen absolviert haben;
+e) ein Gesuch um Zulassung zu den Prüfungen eingereicht haben.
 2
 Der Prüfungsausschuss entscheidet über die Zulassungen.
 Art. 12
 Ordentliche Prüfungssession – Bekanntmachung
 1
 Die Daten der ordentlichen jährlichen Prüfungssession, die am Ende des
-zweiten Semesters des Schuljahres stattfindet, werden vor dem 31. Januar
-des Prüfungsjahrs im Amtsblatt veröffentlicht.
+zweiten Semesters des Schuljahres stattfindet, werden vor dem 31. Januar des
+Prüfungsjahrs im Amtsblatt veröffentlicht.
+Art. 13
+Ordentliche Prüfungssession – Anmeldung
+1
+Die Prüfungskandidatin oder der Prüfungskandidat meldet sich bis zum 15.
+Februar des Prüfungsjahres mit dem offiziellen Formular bei der Direktion
+der FMSF oder beim Kollegium des Südens an.
+Art. 14
+Ordentliche Prüfungssession – Anmeldegebühr
+1
+Die Kandidatin oder der Kandidat muss die Anmeldegebühr vor Prüfungsbeginn beim Sekretariat der betreffenden Schule einzahlen.
 
 4
 
@@ -182,15 +190,6 @@ des Prüfungsjahrs im Amtsblatt veröffentlicht.
 
 Abschlussprüfungen an Fachmittelschulen – R
 
-Art. 13
-Ordentliche Prüfungssession – Anmeldung
-1
-Die Prüfungskandidatin oder der Prüfungskandidat meldet sich bis zum
-15. Februar des Prüfungsjahres mit dem kantonalen Formular bei der Direktion der FMSF oder beim Kollegium des Südens an.
-Art. 14
-Ordentliche Prüfungssession – Anmeldegebühr
-1
-Die Kandidatin oder der Kandidat muss die Anmeldegebühr vor Prüfungsbeginn beim Sekretariat der betreffenden Schule einzahlen.
 Art. 15
 
 Ordentliche Prüfungssession – Rückzug der Anmeldung und
@@ -213,25 +212,26 @@ Vorverlegung der mündlichen Prüfungen beantragen.
 Das Gesuch um Vorverlegung der mündlichen Prüfungen muss spätestens
 drei Wochen vor Beginn der ordentlichen Prüfungen eingereicht werden.
 3
-Die Präsidentin oder der Präsident entscheidet über die Organisation vorzeitiger mündlicher Prüfungen je nach Vorhersehbarkeit oder Nichtvorhersehbarkeit (höhere Gewalt) des von der Kandidatin oder vom Kandidaten
-angeführten Grundes zur Rechtfertigung des Gesuchs.
+Die Präsidentin oder der Präsident entscheidet über die Organisation vorzeitiger mündlicher Prüfungen je nach Vorhersehbarkeit oder Nichtvorhersehbarkeit (höhere Gewalt) des von der Kandidatin oder vom Kandidaten angeführten Grundes zur Rechtfertigung des Gesuchs.
 Art. 17
 Ausserordentliche Prüfungssession
 1
-Ist eine Kandidatin oder ein Kandidat aus einem triftigen Grund verhindert, an den ordentlichen Prüfungen teilzunehmen, oder hat sie oder er aus
-einem solchen Grund die Anmeldung zurückgezogen, so kann sie oder er bis
-zum 31. Juli bei der Präsidentin oder beim Präsidenten der Prüfungskommission die Durchführung einer ausserordentlichen Prüfungssession beantragen.
+Ist eine Kandidatin oder ein Kandidat aus einem triftigen Grund verhindert,
+an den ordentlichen Prüfungen teilzunehmen, oder hat sie oder er aus einem
+solchen Grund die Anmeldung zurückgezogen, so kann sie oder er bis zum
+31. Juli bei der Präsidentin oder beim Präsidenten der Prüfungskommission
+die Durchführung einer ausserordentlichen Prüfungssession beantragen.
+2
+Im Fall eines triftigen Verhinderungsgrundes muss die Kandidatin oder der
+Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen. Im
+Falle von höherer Gewalt gehen die Kosten zu Lasten des Staates.
 
 5
 
 412.4.22
 
 Abschlussprüfungen an Fachmittelschulen – R
-2
 
-Im Fall eines triftigen Verhinderungsgrundes muss die Kandidatin oder der
-Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen. Im
-Falle von höherer Gewalt gehen die Kosten zu Lasten des Staates.
 3
 
 Fächer und Ausweisnoten
@@ -240,145 +240,55 @@ Art. 18
 
 Prüfungsfächer und integrierte Fächer, deren Noten für die Erlangung des Ausweises zählen
 1
-Folgende Fächer werden für alle Kandidatinnen und Kandidaten im FMSAusweis aufgeführt:
-a) die Erstsprache (1. Sprache), die die Unterrichtssprache ist und
-1.
-entweder Deutsch
-2.
-oder Französisch sein kann;
-b) die zweite Landessprache (2. Sprache), die
-1.
-entweder Französisch
-2.
-oder Deutsch sein kann;
-c) Englisch (3. Sprache);
-d) Mathematik;
-e) Sozialwissenschaften 1:
-1.
-Geschichte
-2.
-Geografie
-3.
-Wirtschaft und Recht;
-f)
-Bildnerisches Gestalten und/oder Musik.
-2
-Die integrierten Fächer des Berufsfeldes Gesundheit sind:
-a) Naturwissenschaften:
-1.
-Physik
-2.
-Chemie;
-b) Sozialwissenschaften 2:
-1.
-Philosophie und Ethik
-2.
-Psychologie
-3.
-Soziologie;
-c) Berufsfeldfächer:
-1.
-Biologie
-2.
-Menschenkunde und Physiologie.
-6
-
-412.4.22
-
-Abschlussprüfungen an Fachmittelschulen – R
-3
-
-Die integrierten Fächer des Sozialerzieherischen Berufsfeldes sind:
-a) Naturwissenschaften:
-1.
-Physik
-2.
-Chemie
-3.
-Biologie;
-b) Sozialwissenschaften 2:
-1.
-Philosophie und Ethik
-2.
-Soziologie;
-c) Berufsfeldfächer:
-1.
-Psychologie
-2.
+Die Fächer und die integrierten Fächer, die für den FMS-Ausweis zählen
+und geprüft werden, werden für die drei folgenden Berufsfelder im Anhang 1
+aufgeführt: Berufsfeld Gesundheit, Berufsfeld Soziale Arbeit und Berufsfeld
 Pädagogik.
+a) …
+b) …
+c) …
+d) …
+e) …
+f)
+…
+2
+…
+3
+…
+4
+Die Note für Sport wird im Ausweis aufgeführt, sie zählt aber nicht zu seiner Erreichung.
 Art. 19
 
-Unterrichtsfächer, deren Noten für die Erlangung des Ausweises
-nicht zählen
-1
-Der Sportunterricht und ein Ergänzungsfach werden in der Notentabelle
-aufgeführt, zählen aber nicht für die Erlangung des Ausweises.
-2
-Das Ergänzungsfach kann unter den von der Schule angebotenen Unterrichtsfächern ausgewählt werden.
+…
+
 Art. 20
-Prüfungsfächer
-1
-Für die Abschlussprüfungen von Fachmittelschulen müssen in folgenden
-Fächern und integrierten Fächern Prüfungen abgelegt werden:
-Fächer
 
-Prüfungsart
-
-a) Gemeinsame Fächer:
-– 1. Sprache: Deutsch oder Französisch
-
-schriftlich + mündlich
-
-– 2. Sprache: Französisch oder Deutsch
-
-schriftlich + mündlich
-
-– 3. Sprache: Englisch
-
-schriftlich + mündlich
-
-– Mathematik
-
-schriftlich + mündlich
-
-b) Zudem für das Berufsfeld Gesundheit:
-– ein Fach der Naturwissenschaften: Physik oder Chemie
-
-schriftlich
-
-– Berufsfeldfach: Menschenkunde und Physiologie
-
-mündlich
-
-c) Zudem für das Sozialerzieherische Berufsfeld:
-– ein Fach der Sozialwissenschaften: Geschichte oder
-Soziologie
-
-schriftlich
-
-– Berufsfeldfach: Psychologie
-
-mündlich
-7
-
-412.4.22
-
-Abschlussprüfungen an Fachmittelschulen – R
+…
 
 Art. 21
 Selbstständige Arbeit
 1
 Im Laufe der zwei Jahre vor der Prüfung muss jede Kandidatin und jeder
-Kandidat, allein oder zu zweit, eine Arbeit eines gewissen Umfangs selbstständig ausführen. Sie wird anhand einer Korrekturtabelle, die von der Direktion festgelegt wird, bewertet. Die Arbeit besteht aus einem schriftlichen
-Teil und einer mündlichen Präsentation vor einer zweiköpfigen Prüfungskommission.
+Kandidat eine Arbeit eines gewissen Umfangs selbstständig ausführen, mit
+der sie oder er die Fähigkeit nachweist, komplexe Aufgaben im gewählten
+Berufsfeld zu lösen und zu präsentieren. Sie wird anhand einer Korrekturtabelle, die von der Direktion festgelegt wird, bewertet. Die Arbeit besteht aus
+einem schriftlichen Teil und einer mündlichen Präsentation vor einer zweiköpfigen Prüfungskommission.
 2
-Bei der Benotung der selbstständigen Arbeit werden sowohl die schriftliche Arbeit als auch die mündliche Präsentation berücksichtigt. Die Note
-zählt für die Erlangung des Ausweises.
+Bei der Benotung der selbstständigen Arbeit werden sowohl die schriftliche
+Arbeit als auch die mündliche Präsentation berücksichtigt. Die Note zählt für
+die Erlangung des Ausweises.
 Art. 22
 Ausweisnoten – Notenskala
 1
 Die Benotung erfolgt gemäss einer Skala von 6 (sehr gut) bis 1 (sehr
 schwach).
+
+6
+
+412.4.22
+
+Abschlussprüfungen an Fachmittelschulen – R
+
 Art. 23
 Ausweisnoten – Erlangung des Ausweises
 1
@@ -389,36 +299,39 @@ c) der Note der selbstständigen Arbeit.
 Art. 24
 Ausweisnoten – Berechnung der Noten
 1
-Die Jahresnote jedes Fachs stellt den Durchschnitt aller erhaltenen Noten
-in diesem Fach während des letzten Unterrichtsjahres dar. Sie wird in Zehnteln angegeben.
+Die Jahresnote jedes Fachs stellt den Durchschnitt aller erhaltenen Noten in
+diesem Fach während des letzten Unterrichtsjahres dar. Sie wird in Zehnteln
+angegeben.
 2
-Die Bewertung der mündlichen und schriftlichen Prüfungen wird in ganzen und halben Noten ausgedrückt.
+Die Bewertung der mündlichen und schriftlichen Prüfungen wird in ganzen
+und halben Noten ausgedrückt.
 3
-In den Fächern, in denen eine schriftliche und eine mündliche Prüfung
-vorgesehen sind, ist die Prüfungsnote der Durchschnitt aus diesen beiden
-Noten. Sie wird in Hundertsteln ausgedrückt. Im Fach, in dem nur eine
-schriftliche oder eine mündliche Prüfung vorgesehen ist, ist die einzige er haltene Note die Prüfungsnote.
+In den Fächern, in denen eine schriftliche und eine mündliche Prüfung vorgesehen sind, ist die Prüfungsnote der Durchschnitt aus diesen beiden Noten.
+Sie wird in Hundertsteln ausgedrückt. Im Fach, in dem nur eine schriftliche
+oder eine mündliche Prüfung vorgesehen ist, ist die einzige erhaltene Note
+die Prüfungsnote.
 4
 Bei den nicht geprüften Fächern gilt die Jahresnote als Fachabschlussnote.
 5
-Bei der Berechnung der Fachabschlussnote für die geprüften Fächer wer den die Jahresnote und die Prüfungsnote gleich gewichtet. Die Fachab schlussnote wird in Hundertsteln angegeben.
-
+Bei der Berechnung der Fachabschlussnote für die geprüften Fächer werden
+die Jahresnote und die Prüfungsnote gleich gewichtet. Die Fachabschlussnote
+wird in Hundertsteln angegeben.
+6
+Der Ausweisdurchschnitt eines Fachs ist die Fachabschlussnote. Der Ausweisdurchschnitt der integrierten Fächer entspricht dem arithmetischen
+Durchschnitt der Abschlussnote der einzelnen Fächer und wird in Hundertsteln angegeben.
+7
+Die Note der selbstständigen Arbeit wird in ganzen und halben Noten angegeben.
 8
+Die Ausweisnote jedes Fachs und jedes integrierten Fachs kann keinen
+anderen Bruchteil als halbe Noten enthalten. Ab 0,25 wird auf die nächste
+halbe Note und ab 0,75 auf die nächste ganze Note aufgerundet.
+
+7
 
 412.4.22
 
 Abschlussprüfungen an Fachmittelschulen – R
-6
 
-Der Ausweisdurchschnitt eines Fachs ist die Fachabschlussnote. Der Ausweisdurchschnitt der integrierten Fächer entspricht dem gewichteten Durchschnitt der Abschlussnote der einzelnen Fächer. Er wird in Hundertsteln
-angegeben.
-7
-Die Note der selbstständigen Arbeit wird in ganzen und halben Noten
-angegeben.
-8
-Die Ausweisnote jedes Fachs kann keinen anderen Bruchteil als halbe
-Noten enthalten. Ab 0,25 wird auf die nächste halbe Note und ab 0,75 auf
-die nächste ganze Note aufgerundet.
 4
 
 Abschlussprüfungen
@@ -434,13 +347,11 @@ Art. 26
 Anzahl Expertinnen oder Experten und Examinatorinnen oder
 Examinatoren
 1
-In jedem Prüfungsfach bewerten mindestens eine Examinatorin oder ein
-Examinator und eine Expertin oder ein Experte die schriftlichen und mündlichen Prüfungen der Kandidatinnen und Kandidaten.
+In jedem Prüfungsfach bewerten mindestens eine Examinatorin oder ein Examinator und eine Expertin oder ein Experte die schriftlichen und mündlichen Prüfungen der Kandidatinnen und Kandidaten.
 Art. 27
 Schriftliche Prüfungen – Themenwahl
 1
-Die Themen und Fragen der schriftlichen Prüfungen werden von den Examinatorinnen oder Examinatoren ausgewählt und den Expertinnen oder
-Experten des jeweiligen Fachs unterbreitet.
+Die Themen und Fragen der schriftlichen Prüfungen werden von den Examinatorinnen oder Examinatoren ausgewählt und den Expertinnen oder Experten des jeweiligen Fachs unterbreitet.
 2
 Den Kandidatinnen und Kandidaten von Parallelklassen des gleichen
 Berufsfeldes und der gleichen sprachlichen Abteilung müssen die gleichen
@@ -456,30 +367,32 @@ Jede Arbeit wird von zwei Mitgliedern der Prüfungskommission, d.h. von
 der Examinatorin oder vom Examinator und von der Expertin oder vom Experten korrigiert und bewertet; diese legen die Note fest.
 2
 Die Darstellung und die sprachliche Formulierung der Prüfungsarbeit werden berücksichtigt.
-9
-
-412.4.22
-
-Abschlussprüfungen an Fachmittelschulen – R
 3
-
 Die Noten der schriftlichen Prüfungen werden der Sekretärin oder dem Sekretär der Prüfungskommission übergeben.
 Art. 29
 Mündliche Prüfungen – Prüfungsfragen
 1
 Die Prüfungsfragen werden von der beauftragten Examinatorin oder vom
 beauftragten Examinator im Voraus vorbereitet und auf Zettel geschrieben,
-die von der Kandidatin oder dem Kandidaten gezogen werden. Die Prüfungsfragen werden vorgängig mit der Expertin oder dem Experten des jeweiligen Fachs besprochen.
-2
+die von der Kandidatin oder dem Kandidaten gezogen werden. Die Prüfungsfragen werden vorgängig mit der Expertin oder dem Experten des jeweiligen
+Fachs besprochen.
+
+8
+
+412.4.22
+
+Abschlussprüfungen an Fachmittelschulen – R
+
 Die Examinatorin oder der Examinator kann während der Prüfung Fragen
 über den gesamten Prüfungsstoff stellen.
+2
+
 Art. 30
 Mündliche Prüfungen – Bewertung
 1
-Die Note der mündlichen Prüfung wird von den beiden Mitgliedern der
-Prüfungskommission, die die Prüfung abgenommen haben, im gegenseitigen Einvernehmen festgelegt. Beide bewahren ein Jahr lang ein kurzes Prüfungsprotokoll auf, das Anfangs- und Endzeit der Prüfung, die gestellten
-Fragen und eine allgemeine Beurteilung der Antworten der Kandidatin oder
-des Kandidaten enthalten muss.
+Die Note der mündlichen Prüfung wird von den beiden Mitgliedern der Prüfungskommission, die die Prüfung abgenommen haben, im gegenseitigen
+Einvernehmen festgelegt. Beide bewahren ein Jahr lang ein kurzes Prüfungsprotokoll auf, das Anfangs- und Endzeit der Prüfung, die gestellten Fragen
+und eine allgemeine Beurteilung der Antworten der Kandidatin oder des Kandidaten enthalten muss.
 Art. 31
 Betrug
 1
@@ -495,7 +408,7 @@ Verleihung des Ausweises, Misserfolge und Rechtsmittel
 Art. 32
 Verleihung des Ausweises
 1
-Der Prüfungsausschuss nimmt die Resultate entgegen, kontrolliert und protokolliert sie. Er bestätigt offiziell den Erfolg oder Misserfolg der Kandida tinnen und Kandidaten.
+Der Prüfungsausschuss nimmt die Resultate entgegen, kontrolliert und protokolliert sie. Er bestätigt offiziell den Erfolg oder Misserfolg der Kandidatinnen und Kandidaten.
 2
 Der Ausweis wird von der Direktion, gestützt auf den Prüfungsbericht der
 Präsidentin oder des Präsidenten, ausgestellt.
@@ -504,38 +417,35 @@ Formeller Ausweisinhalt
 1
 Der FMS-Ausweis enthält folgende Angaben:
 a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für Erziehung, Kultur und Sport des Kantons Freiburg»;
-10
+b) die Bezeichnung der Schule, also entweder Fachmittelschule Freiburg
+oder FMS des Kollegiums des Südens;
+c) den genauen Vermerk «entsprechend den erzielten Resultaten und gemäss dem Reglement über die Abschlussprüfungen an Fachmittelschulen»;
+d) die Angabe des gewählten Berufsfeldes;
+e) gegebenenfalls einen Hinweis auf die Zweisprachigkeit des Ausweises
+mit Angabe der zweiten Sprache und der entsprechenden Fächer;
+9
 
 412.4.22
 
 Abschlussprüfungen an Fachmittelschulen – R
 
-b)
-c)
-d)
-
-e)
-
 f)
-
 g)
+
 h)
 i)
+j)
+k)
 
-die Bezeichnung der Schule, also entweder Fachmittelschule Freiburg
-oder Kollegium des Südens – Abteilung FMS;
-die persönlichen Daten der Absolventin oder des Absolventen, also
-Name und Vorname, Geburtsdatum und Heimatort;
-einen Vermerk, der bestätigt, dass der FMS-Ausweis schweizerisch anerkannt ist und dass die Ausbildung den Richtlinien der Schweizerischen Erziehungsdirektorenkonferenz entspricht;
-den genauen Vermerk «nach drei Ausbildungsjahren, entsprechend den
-erzielten Resultaten und gemäss dem Reglement über die Abschlussprüfungen von Fachmittelschulen»;
-die Bestätigung und Bewertung der allgemeinbildenden Fächer
-(Art. 18 Abs. 1) sowie die Bestätigung und Bewertung der belegten
-berufsfeldbezogenen Fächer;
+die Personalien der Absolventin oder des Absolventen, also Name und
+Vorname, Geburtsdatum und Heimatort;
+die Bestätigung und Bewertung der allgemeinbildenden Fächer (Anhang 1) sowie die Bestätigung und Bewertung der berufsfeldbezogenen
+Fächer;
 das Thema und die Bewertung der selbstständigen Arbeit;
 den Ort und das Datum;
-die Unterschriften der Vorsteherin oder des Vorstehers der Erziehungsdirektion und der Direktorin oder des Direktors der FMSF bzw. der
-Rektorin oder des Rektors des Kollegiums des Südens.
+die Unterschriften der Vorsteherin oder des Vorstehers der Erziehungsdirektion und der Direktorin oder des Direktors der FMS;
+einen Vermerk, der bestätigt, dass der FMS-Ausweis schweizerisch anerkannt ist und dass die Ausbildung dem Anerkennungsreglement der
+Schweizerischen Erziehungsdirektorenkonferenz entspricht.
 
 Art. 34
 Erfolg
@@ -551,17 +461,10 @@ Mitteilung der Resultate
 1
 Nach jeder Prüfungssession erstellt und unterzeichnet die Präsidentin oder
 der Präsident der Prüfungskommission für jede Kandidatin oder jeden Kandidaten ein Prüfungsprotokoll, das die einzelnen Prüfungsnoten enthält. Die
-Übergabe dieses Protokolls an die Kandidatin oder den Kandidaten ist zu gleich die Mitteilung der erzielten Resultate.
+Übergabe dieses Protokolls an die Kandidatin oder den Kandidaten ist zugleich die Mitteilung der erzielten Resultate.
 2
 Die Prüfungsnoten dürfen den Kandidatinnen und Kandidaten während der
 Prüfungssession nicht mitgeteilt werden.
-
-11
-
-412.4.22
-
-Abschlussprüfungen an Fachmittelschulen – R
-
 Art. 36
 Misserfolg
 1
@@ -569,19 +472,27 @@ Kandidatinnen und Kandidaten, die die Prüfungen nicht bestanden haben,
 können nur dann ein zweites Mal zur Prüfung zugelassen werden, wenn sie
 den Unterricht des letzten Schuljahrs in allen Fächern wiederholt haben.
 2
-Die Kandidatin oder der Kandidat kann sich nicht mehr als zweimal zur
-Abschlussprüfung anmelden.
-3
+Die Kandidatin oder der Kandidat kann sich nicht mehr als zweimal zur Abschlussprüfung anmelden.
+
+10
+
+412.4.22
+
+Abschlussprüfungen an Fachmittelschulen – R
+
 Das Aufgeben während der Prüfungen ohne triftigen Grund oder der Ausschluss wegen Betrugs entspricht einem Misserfolg.
+3
+
 Art. 37
 Rechtsmittel – Einsprache
 1
-Gegen die Verweigerung des Ausweises und den Ausschluss von den Prüfungen kann innert 5 Tagen nach Mitteilung der Resultate bei der Präsiden tin oder beim Präsidenten der Prüfungskommission Einsprache erhoben
-werden. Die Einsprache muss schriftlich erfolgen und begründet werden.
+Gegen die Verweigerung des Ausweises und den Ausschluss von den Prüfungen kann innert 5 Tagen nach Mitteilung der Resultate bei der Präsidentin
+oder beim Präsidenten der Prüfungskommission Einsprache erhoben werden.
+Die Einsprache muss schriftlich erfolgen und begründet werden.
 2
 Abgesehen von besonderen Umständen, die der Einsprecherin oder dem
-Einsprecher mitgeteilt werden müssen, fällt der Prüfungsausschuss innerhalb von 20 Tagen einen neuen Entscheid; er hört vorgängig die beteiligten
-Examinatorinnen und Examinatoren sowie Expertinnen und Experten an.
+Einsprecher mitgeteilt werden müssen, fällt der Prüfungsausschuss innerhalb
+von 20 Tagen einen neuen Entscheid; er hört vorgängig die beteiligten Examinatorinnen und Examinatoren sowie Expertinnen und Experten an.
 Art. 38
 Rechtsmittel – Beschwerde
 1
@@ -590,62 +501,889 @@ Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden. Die
 Direktion entscheidet unter Vorbehalt der Beschwerde an das Kantonsgericht.
 2
 …
-6
-
-Schlussbestimmungen
-
+6 Schlussbestimmungen
+Art. 38a Übergangsrecht betreffend die Änderung vom 7. Januar 2020
+1
+Auf Kandidatinnen und Kandidaten, die während der Schuljahre 2020/21
+und 2021/22 ihr letztes Studienjahr absolvieren, findet das bisherige Recht
+Anwendung.
+2
+Die Wiederholung der Abschlussprüfungen findet letztmals im Jahr 2023
+nach bisherigem Recht statt.
 Art. 39
 Aufhebung bisherigen Rechts
 1
-Das Reglement vom 17. Januar 1989 über das Mittelschuldiplom der
-Kantonalen Diplommittelschule (SGF 412.4.22) wird aufgehoben.
+Das Reglement vom 17. Januar 1989 über das Mittelschuldiplom der Kantonalen Diplommittelschule (SGF 412.4.22) wird aufgehoben.
 Art. 40
 Inkrafttreten
 1
 Dieses Reglement wird rückwirkend auf den 1. März 2008 in Kraft gesetzt.
+
+11
+
+412.4.22
+
+Abschlussprüfungen an Fachmittelschulen – R
+
+A1
+
+ANHANG 1 – Unterrichtsfächer für die Erlangung des
+Fachmittelschulausweises im 3. Jahr (Art. 18)
+
+Art. A1-1 Berufsfeld GESUNDHEIT
+1
+Die Fächer und die integrierten Fächer für das Berufsfeld Gesundheit, die
+für den Fachmittelschulausweis im 3. Jahr zählen, sind:
+Unterrichtsfächer
+
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Erste Landessprache
+
+x
+
+x
+
+x
+
+Zweite Landesspra- x
+che
+
+x
+
+x
+
+Englisch
+
+x
+
+x
+
+x
+
+Mathematik
+
+x
+
+x
+
+x
+
+x
+
+x
+
+Biologie
+Chemie
+
+x
+
+x
+
+Physik
+
+x
+
+Informatik
+
+x
+
+Geografie*
+Geschichte*
+
+x
+x
+
+x
+
+Psychologie**
+
+x
+
+Philosophie**
+
+x
+
+Soziologie**
+
+x
+
+Bildnerisches Gestalten
+
+x
+
+Sport
+
+0
+
+Selbstständige
+Arbeit
+
+x
+
+* Geografie und Geschichte sind integrierte Fächer und ergeben eine gemeinsame Note.
+** Psychologie, Philosophie und Soziologie sind integrierte Fächer und ergeben eine gemeinsame Note.
+Art. A1-2 Berufsfeld SOZIALE ARBEIT
+1
+Die Fächer und die integrierten Fächer für das Berufsfeld Soziale Arbeit,
+die für den Fachmittelschulausweis im 3. Jahr zählen, sind:
 
 12
 
 412.4.22
 
 Abschlussprüfungen an Fachmittelschulen – R
+Unterrichtsfächer
 
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Erste Landessprache
+
+x
+
+x
+
+x
+
+Zweite Landesspra- x
+che
+
+x
+
+x
+
+Englisch
+
+x
+
+x
+
+x
+
+Mathematik
+
+x
+
+x
+
+x
+
+Biologie*
+
+x
+
+Chemie*
+
+x
+
+Physik**
+
+x
+
+Informatik**
+
+x
+
+Geografie***
+
+x
+
+Geschichte***
+
+x
+
+x
+
+Wirtschaft und
+Recht
+
+x
+
+x
+
+Psychologie
+
+x
+
+x
+
+Philosophie****
+
+x
+
+Soziologie****
+
+x
+
+Bildnerisches Gestalten*****
+
+x
+
+Musik*****
+
+x
+
+Theater*****
+
+x
+
+Sport
+
+0
+
+Selbstständige
+Arbeit
+
+x
+
+* Biologie und Chemie sind integrierte Fächer und ergeben eine gemeinsame
+Note.
+** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
+*** Geografie und Geschichte sind integrierte Fächer und ergeben eine
+gemeinsame Note.
+**** Philosophie und Soziologie sind integrierte Fächer und ergeben eine
+gemeinsame Note.
+***** Bildnerisches Gestalten, Musik und Theater sind integrierte Fächer
+und ergeben eine gemeinsame Note.
+13
+
+412.4.22
+
+Abschlussprüfungen an Fachmittelschulen – R
+
+Art. A1-3 Berufsfeld PÄDAGOGIK
+1
+Die Fächer und die integrierten Fächer für das Berufsfeld Pädagogik, die für
+den Fachmittelschulausweis im 3. Jahr zählen, sind:
+Unterrichtsfächer
+
+Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
+
+Erste Landessprache
+
+x
+
+x
+
+x
+
+Zweite Landesspra- x
+che
+
+x
+
+x
+
+Englisch
+
+x
+
+x
+
+x
+
+Mathematik
+
+x
+
+x
+
+x
+
+Biologie*
+
+x
+
+Chemie*
+
+x
+
+Physik**
+
+x
+
+Informatik**
+
+x
+
+Geografie
+
+x
+
+Geschichte
+Psychologie
+
+x
+x
+
+x
+x
+
+Philosophie***
+
+x
+
+Soziologie***
+
+x
+
+Bildnerisches Gestalten****
+
+x
+
+Musik****
+
+x
+
+x
+
+Theater****
+
+x
+
+Sport
+
+0
+
+Selbstständige
+Arbeit
+
+x
+
+* Biologie und Chemie sind integrierte Fächer und ergeben eine gemeinsame
+Note.
+** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
+*** Philosophie und Soziologie sind integrierte Fächer und ergeben eine
+gemeinsame Note.
+**** Bildnerisches Gestalten, Musik und Theater sind integrierte Fächer und
+ergeben eine gemeinsame Note.
+
+14
+
+412.4.22
+
+Abschlussprüfungen an Fachmittelschulen – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 10.06.2008
 03.11.2008
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
 
 Berührtes Element
 Erlass
 Art. 38
+Art. 1 Abs. 2
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2, b)
+Art. 2 Abs. 2, c)
+Art. 3 Abs. 1, a)
+Art. 4 Abs. 2
+Art. 5 Abs. 1
+Art. 8 Abs. 1
+Art. 9 Abs. 1, a)
+Art. 11 Abs. 1, b)
+Art. 11 Abs. 1, d)
+Art. 11 Abs. 1, e)
+Art. 13 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 1, c)
+Art. 18 Abs. 1, d)
+Art. 18 Abs. 1, e)
+Art. 18 Abs. 1, f)
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 19
+Art. 20
+Art. 21 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 6
+Art. 24 Abs. 8
+Art. 33 Abs. 1, b)
+Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 1, e)
+Art. 33 Abs. 1, f)
+Art. 33 Abs. 1, g)
+Art. 33 Abs. 1, h)
+Art. 33 Abs. 1, i)
+Art. 33 Abs. 1, j)
+Art. 33 Abs. 1, k)
+Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 38a
+Abschnitt A1
+Art. A1-1
+Art. A1-2
+Art. A1-3
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+15
+
+Inkrafttreten
 01.03.2008
-2008_060
 01.01.2009
-2008_123
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
+Quelle (ASF seit 2002)
+2008_060
+2008_123
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+
+412.4.22
+
+Abschlussprüfungen an Fachmittelschulen – R
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 2
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2, b)
+Art. 2 Abs. 2, c)
+Art. 3 Abs. 1, a)
+Art. 4 Abs. 2
+Art. 5 Abs. 1
+Art. 8 Abs. 1
+Art. 9 Abs. 1, a)
+Art. 11 Abs. 1, b)
+Art. 11 Abs. 1, d)
+Art. 11 Abs. 1, e)
+Art. 13 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 1, c)
+Art. 18 Abs. 1, d)
+Art. 18 Abs. 1, e)
+Art. 18 Abs. 1, f)
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 19
+Art. 20
+Art. 21 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 6
+Art. 24 Abs. 8
+Art. 33 Abs. 1, b)
+Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 1, e)
+Art. 33 Abs. 1, f)
+Art. 33 Abs. 1, g)
+Art. 33 Abs. 1, h)
+Art. 33 Abs. 1, i)
+Art. 33 Abs. 1, j)
+Art. 33 Abs. 1, k)
+Art. 36 Abs. 1
+Art. 37 Abs. 1
 Art. 38
+Art. 38a
+Abschnitt A1
+Art. A1-1
+Art. A1-2
+Art. A1-3
 
 Änderungstyp
 Grunderlass
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 10.06.2008
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
 03.11.2008
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
 
-13
+16
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.03.2008
-2008_060
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2009
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Quelle (ASF seit 2002)
+2008_060
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
 2008_123
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+
+412.4.22
+
+Abschlussprüfungen an Fachmittelschulen – R
+
+17
