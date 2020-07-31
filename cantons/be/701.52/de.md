@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "701.52"
 title: "Verordnung über die kantonalen See- und Flussverkehrsplanungskommissionen"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/108800/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20470"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die kantonalen See- und Flussverkehrsplanungskommissionen
 (SFVKV)
-vom 23.01.1989 (Stand 01.01.1994)
+vom 23.01.1989 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 11, 138 und 144 des Baugesetzes, 1),
@@ -71,22 +71,21 @@ Seeverkehrsplanungskommission Thuner- und Brienzersee
 Seeverkehrsplanungskommission Wohlensee
 Seeverkehrsplanungskommission Bielersee
 2
-Die Justiz-, Gemeinde- und Kirchendirektion wählt auf Antrag der beteiligten
-Regionen als stimmberechtigte Mitglieder eine nach Betroffenheit abgestufte
-Anzahl zwischen 5 und 11 Vertretern der berührten Regionalplanungsvereine
-auf eine Amtsdauer von 4 Jahren. *
+Die Direktion für Inneres und Justiz wählt auf Antrag der beteiligten Regionen
+als stimmberechtigte Mitglieder eine nach Betroffenheit abgestufte Anzahl zwischen 5 und 11 Vertretern der berührten Regionalplanungsvereine auf eine
+Amtsdauer von 4 Jahren. *
 3
 
 Mit beratender Stimme können an den Sitzungen je ein Vertreter bzw. eine
 Vertreterin der
 a*
+b*
+c*
 
-kantonalen Justiz-, Gemeinde- und Kirchendirektion (Amt für Gemeinden
-und Raumordnung,
-b * kantonalen Polizei- und Militärdirektion (Strassenverkehrs- und Schiffahrtsamt, Seepolizei),
-c * kantonalen Volkswirtschaftsdirektion (Fischereiinspektorat und Naturschutzinspektorat),
-d
-kantonalen Erziehungsdirektion (archäologischer Dienst)
+Direktion für Inneres und Justiz (Amt für Gemeinden und Raumordnung),
+Sicherheitsdirektion (Strassenverkehrs- und Schifffahrtsamt, Seepolizei),
+Wirtschafts-, Energie- und Umweltdirektion (Fischereiinspektorat und Abteilung Naturförderung),
+d * Bildungs- und Kulturdirektion (archäologischer Dienst)
 teilnehmen.
 4
 
@@ -95,11 +94,11 @@ einzelnen Kommissionen in ihren Geschäftsreglementen (Art. 7).
 Art. 4
 Sekretariat
 1
-Die Führung der Sekretariate ist Aufgabe der Justiz-, Gemeinde- und Kirchendirektion. Sie kann diese Aufgabe delegieren. *
+Die Führung der Sekretariate ist Aufgabe der Direktion für Inneres und Justiz.
+Sie kann diese Aufgabe delegieren. *
 2
 
-In der Regel delegiert die Justiz-, Gemeinde- und Kirchendirektion die Führung der Sekretariate in Form eines Auftrages an die Geschäftstelle eines
-betroffenen Regionalplanungsvereins. *
+In der Regel delegiert sie die Führung der Sekretariate in Form eines Auftrages an die Geschäftstelle eines betroffenen Regionalplanungsvereins. *
 3
 
 Dem Sekretariat obliegen neben der allgemeinen Administration und Archivführung die Geschäftsvorbereitung sowie die Verwaltung der zur Verfügung der
@@ -107,21 +106,21 @@ Kommission gestellten Kredite.
 4
 
 Über das Stimmrecht des Sekretärs bzw. der Sekretärin entscheidet das Geschäftsreglement.
-
-3
-
-701.52
-
 Art. 5
 Geschäftsbehandlung
 1
 Alle Geschäfte werden den See- und Flussverkehrsplanungskommissionen
 durch den zuständigen Kreis des kantonalen Amtes für Gemeinden und Raumordnung zugewiesen. Die Kommissionsbeschlüsse werden an kantonale Stellen direkt, an Dritte durch Vermittlung des Raumplanungsamtes zugestellt. *
+
+3
+
+701.52
+
 2
 
-Für die Behandlung spezieller Aufgaben können die Kommissionen Unterausschüsse bilden, weitere Direktinteressierte beiziehen und zuhanden der Justiz-,
-Gemeinde- und Kirchendirektion Anträge für Aufträge an Dritte stellen. Die Justiz-, Gemeinde- und Kirchendirektion kann den Kommissionen die Begleitung
-dieser Aufträge übertragen. *
+Für die Behandlung spezieller Aufgaben können die Kommissionen Unterausschüsse bilden, weitere Direktinteressierte beiziehen und zuhanden der Direktion für Inneres und Justiz Anträge für Aufträge an Dritte stellen. Die Direktion für
+Inneres und Justiz kann den Kommissionen die Begleitung dieser Aufträge
+übertragen. *
 Art. 6
 Finanzierung
 1
@@ -157,7 +156,7 @@ Pflichtenhefte,
 Stimmrecht des Sekretärs bzw. der Sekretärin.
 2
 Die Geschäftsreglemente bedürfen zu ihrer Gültigkeit der Genehmigung
-durch die Justiz-, Gemeinde- und Kirchendirektion. *
+durch die Direktion für Inneres und Justiz. *
 Art. 8
 Inkrafttreten; Schlussbestimmung
 1
@@ -167,17 +166,15 @@ Diese Verordnung tritt am 23. Januar 1989 in Kraft.
 Die Baudirektion wählt die neuen Kommissionen erstmals auf den 1. Juli
 1989. Mit der Neuwahl werden die bisherigen Kommissionen aufgelöst.
 
-701.52
 Bern, 23. Januar 1989
 
-4
 Im Namen des Regierungsrates
 Der Präsident: Siegenthaler
 Der Staatsschreiber: Nuspliger
 
-5
-
 701.52
+
+4
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -192,6 +189,15 @@ Beschluss
 10.11.1993
 10.11.1993
 10.11.1993
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 Inkrafttreten
 23.01.1989
@@ -205,6 +211,15 @@ Inkrafttreten
 01.01.1994
 01.01.1994
 01.01.1994
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -218,9 +233,27 @@ Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 6 Abs. 1
 Art. 7 Abs. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 3, a
+Art. 3 Abs. 3, b
+Art. 3 Abs. 3, c
+Art. 3 Abs. 3, d
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 2
+Art. 7 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -244,53 +277,98 @@ BAG-Fundstelle
 1993 d 682 | f 725
 1993 d 682 | f 725
 1993 d 682 | f 725
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+
+5
 
 701.52
-
-6
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 3 Abs. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 3, a
 Art. 3 Abs. 3, a
 Art. 3 Abs. 3, b
+Art. 3 Abs. 3, b
 Art. 3 Abs. 3, c
+Art. 3 Abs. 3, c
+Art. 3 Abs. 3, d
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 2
 Art. 4 Abs. 2
 Art. 5 Abs. 1
 Art. 5 Abs. 2
+Art. 5 Abs. 2
 Art. 6 Abs. 1
+Art. 7 Abs. 2
 Art. 7 Abs. 2
 
 Beschluss
 23.01.1989
 10.11.1993
+24.06.2020
+10.11.1993
+24.06.2020
+10.11.1993
+24.06.2020
+10.11.1993
+24.06.2020
+24.06.2020
+10.11.1993
+24.06.2020
+10.11.1993
+24.06.2020
 10.11.1993
 10.11.1993
+24.06.2020
 10.11.1993
 10.11.1993
-10.11.1993
-10.11.1993
-10.11.1993
-10.11.1993
-10.11.1993
+24.06.2020
 
 Inkrafttreten
 23.01.1989
 01.01.1994
+01.08.2020
+01.01.1994
+01.08.2020
+01.01.1994
+01.08.2020
+01.01.1994
+01.08.2020
+01.08.2020
+01.01.1994
+01.08.2020
+01.01.1994
+01.08.2020
 01.01.1994
 01.01.1994
+01.08.2020
 01.01.1994
 01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
-01.01.1994
+01.08.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -305,12 +383,21 @@ geändert
 BAG-Fundstelle
 1989 d 96 | f 96
 1993 d 682 | f 725
+20-065
+1993 d 682 | f 725
+20-065
+1993 d 682 | f 725
+20-065
+1993 d 682 | f 725
+20-065
+20-065
+1993 d 682 | f 725
+20-065
+1993 d 682 | f 725
+20-065
 1993 d 682 | f 725
 1993 d 682 | f 725
+20-065
 1993 d 682 | f 725
 1993 d 682 | f 725
-1993 d 682 | f 725
-1993 d 682 | f 725
-1993 d 682 | f 725
-1993 d 682 | f 725
-1993 d 682 | f 725
+20-065
