@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/4390/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189528/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 Behinderungen sowie die besonderen Förder- und
 Stützmassnahmen * (V Schulung und Förderung bei
 Behinderungen)
-Vom 8. November 2006 (Stand 1. Januar 2020)
+Vom 8. November 2006 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3 sowie 91
@@ -316,8 +316,7 @@ fachliche Beratung und Anleitung der Lehrpersonen und der Eltern.
 den Kindergarten und endet spätestens mit dem Austritt aus der Volksschule.
 § 26
 Sprachheilunterricht
-1
-Sprachheilunterricht für Kinder und Jugendliche mit einer Störung des Sprechens
+1 Sprachheilunterricht für Kinder und Jugendliche mit einer Störung des Sprechens
 und der Sprache umfasst *
 a)
 Abklärungen und Kontrollen,
@@ -344,10 +343,12 @@ d) * Betreuung während des Unterrichts.
 4.2. Aufnahme, Zuweisung und Durchführung
 § 28
 
-Logopädie für Säuglinge und Kleinkinder, heilpädagogische Früherziehung
+Logopädie für Säuglinge und Kleinkinder, heilpädagogische
+Früherziehung
 1 Die Leitung der Durchführungsstelle von Logopädie für Säuglinge und Kleinkinder beziehungsweise die Leitung des heilpädagogischen Früherziehungsdiensts entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Aufnahme der Säuglinge und Kleinkinder zur Erfassung, Abklärung, Förderung und Therapie.
 2 Logopädische Therapie bei schweren Ess- und Trinkstörungen und heilpädagogische Förderung setzen eine fachärztliche Untersuchung voraus. *
-3 Die Leitung entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
+3
+Die Leitung entscheidet nach fachlichen Kriterien über den wirkungsvollsten Einsatz der vorhandenen Ressourcen.
 4 Für Massnahmen eines vom Kanton nicht anerkannten Früherziehungsdiensts oder
 einer vom Kanton nicht anerkannten Durchführungsstelle entfällt jede Leistungspflicht von Kanton und Gemeinden.
 § 29
@@ -365,8 +366,7 @@ Sprachheilunterricht, Zuweisung und Abklärung
 Schulort. *
 2 Die Zuweisung zur logopädischen Therapie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus. *
 3 Die Zuweisung zur Legasthenietherapie setzt eine Abklärung durch eine Sprachheilfachperson voraus. *
-4
-Bei allgemeinen Lernstörungen und bei schwerer Störung des Sprechens und der
+4 Bei allgemeinen Lernstörungen und bei schwerer Störung des Sprechens und der
 Sprache erfolgt eine zusätzliche Beurteilung durch den Schulpsychologischen
 Dienst. *
 5 Für Abklärungen, die nicht von einer zuständigen Sprachheilfachperson der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurden,
@@ -388,10 +388,8 @@ Räumlichkeiten zur Verfügung.
 § 33
 Sprachheilunterricht für Kinder an Privatschulen *
 1…*
-2
-Auf jeweils 100 Kinder, die eine Privatschule besuchen, werden der Gemeinde
-oder dem Sprachheilverband pro Schuljahr sechs Wochenlektionen zugesprochen.
-Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. *
+2 Auf jeweils 100 Kinder, die einen privaten Kindergarten oder eine private Primarschule besuchen, werden der Gemeinde oder dem Sprachheilverband pro Schuljahr
+sechs Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. *
 2bis … *
 3…*
 § 34 *
@@ -1199,6 +1197,7 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+29.04.2020
 
 Inkrafttreten
 01.01.2019
@@ -1225,6 +1224,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2020
 
 Element
 § 24 Abs. 1
@@ -1251,6 +1251,7 @@ Element
 § 33 Abs. 2bis
 § 33 Abs. 3
 § 34
+§ 33 Abs. 2
 
 Änderung
 geändert
@@ -1277,6 +1278,7 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2018/7-19
@@ -1303,6 +1305,7 @@ AGS 2019/6-01
 AGS 2019/6-01
 AGS 2019/6-01
 AGS 2019/6-01
+AGS 2020/9-07
 
 15
 
@@ -1982,6 +1985,7 @@ AGS 2015/2-3
 428.513
 Element
 § 33 Abs. 2
+§ 33 Abs. 2
 § 33 Abs. 2bis
 § 33 Abs. 2bis
 § 33 Abs. 3
@@ -2010,6 +2014,7 @@ Titel 6.
 
 Beschluss
 20.03.2019
+29.04.2020
 27.04.2011
 20.03.2019
 20.03.2019
@@ -2036,6 +2041,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2020
+01.08.2020
 01.08.2012
 01.01.2020
 01.01.2020
@@ -2061,6 +2067,7 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -2088,6 +2095,7 @@ aufgehoben
 
 AGS Fundstelle
 AGS 2019/6-01
+AGS 2020/9-07
 AGS 2011/3-22
 AGS 2019/6-01
 AGS 2019/6-01
