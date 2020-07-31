@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.11"
 title: "Gesetz über Gewässerunterhalt und Wasserbau"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/107099/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/242565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20297"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'entretien et sur l'aménagement des eaux (Loi sur l'aménagement des
 eaux, LAE)
-du 14.02.1989 (état au 01.04.2017)
+du 14.02.1989 (état au 01.08.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -69,16 +69,16 @@ régi par la loi en question.
 
 3
 
-La Direction des travaux publics, des transports et de l’énergie assure la régulation du débit de l’Aar en aval du lac de Brienz jusqu’à Murgenthal et celle
-du niveau des eaux des lacs de Brienz, de Thoune et de Bienne. A l’exception
-du règlement de régulation pour la IIe correction des eaux du Jura, les règlements de régulation sont édictés sous forme de plan cantonal d’aménagement
-des eaux. *
+La Direction des travaux publics et des transports assure la régulation du débit de l’Aar en aval du lac de Brienz jusqu’à Murgenthal et celle du niveau des
+eaux des lacs de Brienz, de Thoune et de Bienne. A l’exception du règlement
+de régulation pour la IIe correction des eaux du Jura, les règlements de régulation sont édictés sous forme de plan cantonal d’aménagement des eaux. *
 4
 
 Dans la mesure où un projet au sens du 1 er, du 2e ou du 3e alinéa comporte
 des travaux d'aménagement des eaux au sens de l'article 7 de la présente loi,
 les principes fixés à l'article 15 doivent également être respectés. Les autres
-autorités compétentes requièrent les rapports officiels et techniques de la Direction des travaux publics, des transports et de l'énergie et, s'il y a déversement dans un émissaire, son approbation. *
+autorités compétentes requièrent les rapports officiels et techniques de la Direction des travaux publics et des transports et, s'il y a déversement dans un
+émissaire, son approbation. *
 Art. 4a *
 Eaux requérant un niveau de coordination élevé
 1
@@ -130,9 +130,8 @@ eaux, le droit fédéral s'applique par analogie.
 3
 
 Les communes peuvent définir dans leur réglementation fondamentale en
-matière de construction ou dans leurs plans de quartier quelles parties de l'espace réservé aux eaux sont densément bâties au sens du droit fédéral. En l'absence de définition, il revient au service compétent de la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques de décider si une zone
-est densément bâtie.
+matière de construction ou dans leurs plans de quartier quelles parties de l'espace réservé aux eaux sont densément bâties au sens du droit fédéral. En l'absence de définition, il revient au service compétent de la Direction de l’intérieur
+et de la justice de décider si une zone est densément bâtie. *
 4
 
 Le droit fédéral et l'article 11 de la loi du 9 juin 1985 sur les constructions
@@ -152,6 +151,7 @@ S'agissant de l'acquisition de terrains, la procédure des améliorations fonci�
 applicable lorsqu'elle est utile à l'aménagement des eaux ou lorsqu'elle permet
 que le sol devant servir à l'aménagement des eaux soit utilisé conformément à
 sa destination première.
+
 1)
 
 RSB 721.0
@@ -162,19 +162,18 @@ RSB 721.0
 
 2
 
-La Direction des travaux publics, des transports et de l'énergie peut exiger
-qu'il soit procédé aux remaniements parcellaires nécessaires à l'aménagement
-des eaux. Sa demande représente un juste motif au sens de l'article 8, alinéa 1
-de la loi du 16 juin 1997 sur la procédure des améliorations foncières et forestières (LPAF)2) pour ordonner d'office la mise en œuvre d'un projet.
+La Direction des travaux publics et des transports peut exiger qu'il soit procédé aux remaniements parcellaires nécessaires à l'aménagement des eaux. Sa
+demande représente un juste motif au sens de l'article 8, alinéa 1 de la loi du
+16 juin 1997 sur la procédure des améliorations foncières et forestières
+(LPAF)2) pour ordonner d'office la mise en œuvre d'un projet. *
 3
 
-La Direction des travaux publics, des transports et de l'énergie peut exiger
-que
 a
 b
 
 c
 
+La Direction des travaux publics et des transports peut exiger que *
 des immeubles du domaine public soient inclus;
 des réductions équitables de la surface des immeubles compris dans le
 remaniement parcellaire soient consenties et que le terrain ainsi cédé
@@ -186,10 +185,10 @@ imputée sur l'indemnité.
 Art. 5e *
 2 Envoi en possession anticipé
 1
-S'il y a lieu de commencer les travaux d'aménagement des eaux avant la clôture de la procédure de remaniement, la Direction des travaux publics, des
-transports et de l'énergie peut exiger l'envoi en possession anticipé. Avant de
-se prononcer, les services chargés du remaniement entendent les personnes
-concernées et prennent les dispositions nécessaires à l'estimation du terrain.
+S'il y a lieu de commencer les travaux d'aménagement des eaux avant la clôture de la procédure de remaniement, la Direction des travaux publics et des
+transports peut exiger l'envoi en possession anticipé. Avant de se prononcer,
+les services chargés du remaniement entendent les personnes concernées et
+prennent les dispositions nécessaires à l'estimation du terrain. *
 Art. 5f *
 3 Coûts
 1
@@ -297,11 +296,11 @@ se déverse un volume d'eau dépassant le débit de dimensionnement (surcharge).
 6
 
 Les mesures prises dans l'intérêt des eaux contre les mouvements de terrain,
-telles que la stabilisation des pentes par des mesures biologiques et techniques sont aussi assimilées à des aménagements hydrauliques. 1)
+telles que la stabilisation des pentes par des mesures biologiques et techniques sont aussi assimilées à des aménagements hydrauliques.3)
 7
 
 Les mesures actives et passives de protection contre les crues peuvent être
-combinées.2)
+combinées.4)
 Art. 8 *
 Revitalisation
 1
@@ -315,8 +314,8 @@ Définition et assujettis
 L'obligation d'aménager les eaux englobe l'obligation d'entretenir les eaux,
 celle de protéger activement contre les crues et celle de revitaliser. *
 
-1)
-2)
+3)
+4)
 
 Ancien alinéa 4
 Ancien alinéa 5
@@ -327,20 +326,16 @@ Ancien alinéa 5
 751.11
 Elle incombe
 
-à la commune, pour les eaux courantes; l'obligation, faite au canton (3 e
+a * à la commune, pour les eaux courantes; l'obligation, faite au canton (3 e
 al.) et au concessionnaire (4e et 5e al.), d'aménager les eaux est réservée;
 b * au propriétaire du bien-fonds riverain ou au titulaire du droit de superficie
 (riverain des lacs) pour les lacs, à l’exception de l’obligation de revitaliser,
 les revitalisations étant quant à elles du ressort des communes.
 3
 L'obligation d'aménager les eaux incombe au canton *
-a*
-
-a*
-
-si la route cantonale passe à proximité immédiate du cours d'eau ou
+a * si la route cantonale passe à proximité immédiate du cours d'eau ou
 qu'elle l'enjambe;
-b * si les cours d'eau concernés relèvent de la I re ou de la IIe correction des
+b * si les cours d'eau concernés relèvent de la Ire ou de la IIe correction des
 eaux du Jura,
 c * sur l'Aar à partir de Räterichsboden.
 4
@@ -348,8 +343,7 @@ Lorsqu'elle octroie un droit de force hydraulique, l'autorité compétente peut
 déléguer tout ou partie de l'obligation d'aménager les eaux au concessionnaire.
 La procédure est régie par la loi cantonale sur l'utilisation des eaux. L'autorité
 qui délivre la concession entend la commune et requiert le rapport technique
-du service compétent de la Direction des travaux publics, des transports et de
-l'énergie. *
+du service compétent de la Direction des travaux publics et des transports. *
 5
 
 Le concessionnaire d'une petite centrale hydraulique d'une puissance brute
@@ -376,38 +370,36 @@ une corporation de digues.
 La commune peut en outre déléguer au riverain, avec l'accord de ce dernier,
 l'exécution de l'obligation d'entretenir les eaux revêtant peu d'importance pour
 l'aménagement.
-
-751.11
-
-8
-
 Art. 11
 Syndicat de communes
 1
 Plusieurs communes ou corporations de digues peuvent se regrouper en un
 syndicat de communes pour aménager les eaux.
+
+751.11
+
+8
+
 2
 
-Sauf dispositions contraire de la présente loi, la constitution, la modification,
-la dissolution et l'organisation du syndicat de communes sont régies par les
-dispositions de la loi sur les communes 1). Le service compétent de la Direction
-des travaux publics, des transports et de l’énergie approuve le règlement du
-syndicat de communes, après avoir requis le corapport du service compétent
-de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. *
+Sauf disposition contraire de la présente loi, la constitution, la modification, la
+dissolution et l'organisation du syndicat de communes sont régies par les dispositions de la loi du 16 mars 1998 sur les communes (LCo) 5). Le service compétent de la Direction des travaux publics et des transports approuve le règlement du syndicat de communes, après avoir requis le corapport du service
+compétent de la Direction de l’intérieur et de la justice. *
 3
 
 …*
 
 Art. 11a * Coopération en présence de plan directeur des eaux
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie peut, sur requête d'une commune ou d'une corporation de digues, ou
-d'office, fixer un délai aux communes situées dans le périmètre d'un plan directeur des eaux selon l'article 16, afin qu'elles élaborent les bases d'une forme
-appropriée de coopération.
+Le service compétent de la Direction des travaux publics et des transports
+peut, sur requête d'une commune ou d'une corporation de digues, ou d'office,
+fixer un délai aux communes situées dans le périmètre d'un plan directeur des
+eaux selon l'article 16, afin qu'elles élaborent les bases d'une forme appropriée
+de coopération. *
 2
 
-Si aucun contrat de coopération ou règlement approprié n'est soumis au service compétent de la Direction des travaux publics, des transports et de l'énergie dans le délai imparti, celle-ci peut contraindre les communes à coopérer.
-Elle définit
+Si aucun contrat de coopération ou règlement approprié n'est soumis au service compétent de la Direction des travaux publics et des transports dans le
+délai imparti, celle-ci peut contraindre les communes à coopérer. Elle définit *
 a
 b
 c
@@ -416,7 +408,7 @@ les communes concernées par la coopération,
 le contenu et la forme juridique de la coopération,
 les grandes lignes de l'organisation et du financement.
 3
-La Direction des travaux publics, des transports et de l'énergie sollicite le rapport technique de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. La participation des communes est garantie.
+La Direction des travaux publics et des transports sollicite le rapport technique de la Direction de l’intérieur et de la justice. La participation des communes est garantie. *
 Art. 12
 Corporation de digues
 1
@@ -426,32 +418,33 @@ des eaux déterminées,
 a
 b
 c
-1)
+d
+
+5)
 
 l'entretien,
 la planification de l'aménagement des eaux et l'élaboration des projets,
 l'exécution des projets ou
+le financement,
+
 RSB 170.11
 
 9
 
 751.11
 
-d
-
-le financement,
-La corporation de digues est une corporation de droit public; elle est soumise
-à la loi sur les communes1), sauf disposition contraire de la présente loi ou de
-l'ordonnance du Conseil-exécutif. Elle est autonome en ce qui concerne les
-tâches qui lui sont déléguées. La Direction de la justice, des affaires communales et des affaires ecclésiastiques surveille notamment l'organisation et la
-gestion financière de la corporation de digues. *
 2
 
+La corporation de digues est une corporation de droit public; elle est soumise
+à la loi sur les communes6), sauf disposition contraire de la présente loi ou de
+l'ordonnance du Conseil-exécutif. Elle est autonome en ce qui concerne les
+tâches qui lui sont déléguées. La Direction de l’intérieur et de la justice surveille
+notamment l'organisation et la gestion financière de la corporation de digues. *
 3
 
 Le Conseil-exécutif réglemente la procédure de création de nouvelles corporations de digues et de modification de corporations existantes. Le service
-compétent de la Direction des travaux publics, des transports et de l’énergie
-approuve les règlements après avoir consulté le service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. *
+compétent de la Direction des travaux publics et des transports approuve les
+règlements après avoir consulté le service compétent de la Direction de l’intérieur et de la justice. *
 Art. 13
 Obligation de tolérer
 1
@@ -471,25 +464,25 @@ Responsabilité
 1
 La responsabilité de la commune, du syndicat de communes et de la corporation de digues en ce qui concerne les dommages dus à la mauvaise exécution
 ou à la violation de l'obligation d'aménager les eaux est régie par la loi sur les
-communes2). La commune d'une part et le syndicat de communes ou la corporation de digues d'autre part répondent solidairement.
+communes7). La commune d'une part et le syndicat de communes ou la corporation de digues d'autre part répondent solidairement.
 2
 
 La responsabilité du riverain et du propriétaire du bien-fonds riverain d'un lac
 est régie par le droit civil.
-
-1)
-2)
+Art. 14a * Ouvrages hydrauliques sur terrains de tiers
+1
+Tout propriétaire foncier répondant du dommage causé par un ouvrage hydraulique au sens de l'article 58 du Code des obligations (CO) 8) peut faire recours contre les assujettis à l'aménagement des eaux ou à l'exécution de l'ouvrage.
+6)
+7)
+8)
 
 RSB 170.11
 RSB 170.11
+RS 220
 
 751.11
 
 10
-
-Art. 14a * Ouvrages hydrauliques sur terrains de tiers
-1
-Tout propriétaire foncier répondant du dommage causé par un ouvrage hydraulique au sens de l'article 58 du Code des obligations (CO) 1) peut faire recours contre les assujettis à l'aménagement des eaux ou à l'exécution de l'ouvrage.
 
 3 Planification, aménagement et entretien
 3.1 Principes de planification et d'action
@@ -514,7 +507,7 @@ g
 h
 i
 k
-1)
+l
 
 les eaux doivent être maintenues dans un état naturel ou aménagées
 d'une manière proche du naturel, ou encore, revitalisées;
@@ -534,22 +527,19 @@ les chemins de rive servant à l'entretien doivent être préservés et, lorsque
 cela est nécessaire pour l'aménagement des eaux, de nouveaux chemins
 doivent être aménagés; et
 les principes du développement durable doivent être respectés;
-RS 220
+les surfaces d'assolement doivent être préservées.
 
 11
 
 751.11
 
-l
-
-les surfaces d'assolement doivent être préservées.
-
 3.2 Etudes de base, conceptions et plan directeur des eaux
 Art. 16 *
 Compétence, effets
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie élabore les études de base et les projets de conceptions en vertu desquelles les objectifs de la présente loi doivent être réalisés. *
+Le service compétent de la Direction des travaux publics et des transports
+élabore les études de base et les projets de conceptions en vertu desquelles
+les objectifs de la présente loi doivent être réalisés. *
 2
 
 Le Conseil-exécutif édicte un plan directeur des eaux qui requièrent un niveau
@@ -565,7 +555,7 @@ de ces activités dans une région assez étendue ou d’autres motifs l’exige
 
 Le plan directeur des eaux a force obligatoire pour les autorités du canton.
 Faisant partie intégrante du plan directeur cantonal au sens de la loi fédérale
-sur l'aménagement du territoire, il a également force obligatoire pour les autorités de la Confédération et des autres cantons.1)
+sur l'aménagement du territoire, il a également force obligatoire pour les autorités de la Confédération et des autres cantons.9)
 Art. 17
 Objet du plan directeur des eaux
 1
@@ -576,18 +566,16 @@ coordonnées avec d'autres activités ayant des effets sur l'aménagement du ter
 
 Il peut notamment désigner
 
-a*
-b
-c
-
-1)
-
-l'espace réservé aux eaux ainsi que les tronçons de cours d'eau et les
+a * l'espace réservé aux eaux ainsi que les tronçons de cours d'eau et les
 rives qui doivent être maintenus dans un état naturel, aménagés d'une
 manière proche du naturel ou revitalisés;
+b
 les espaces devant servir de zones inondables ou de réservoirs d'écrêtement des crues;
+c
 les zones qui doivent être délimitées comme zones à protéger ou comme
 zones de dangers et dans lesquelles aucun bâtiment ou installation nouveaux ne doivent être construits ou ne peuvent l'être que s'ils sont protégés contre les crues de manière adéquate;
+
+9)
 
 Ancien alinéa 3
 
@@ -608,7 +596,7 @@ g * les principes de l'entretien des eaux;
 h
 les mesures qui revêtent de l'importance pour le bilan alluvionnaire;
 i
-les tronçons de cours d'eau sur lesquels la réalisation d'ouvrages hydrauliques ne nécessite qu'un permis d'aménagement des eaux (art. 20, 2 e al.,
+les tronçons de cours d'eau sur lesquels la réalisation d'ouvrages hydrauliques ne nécessite qu'un permis d'aménagement des eaux (art. 20, 2e al.,
 lit. c);
 k
 les tronçons de cours d'eau et les projets d'aménagement des eaux qui
@@ -621,14 +609,13 @@ Art. 18
 Procédure de promulgation du plan directeur des eaux
 1 Avec force obligatoire pour le canton
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie élabore le projet de plan directeur des eaux en se fondant sur les
-études de base et les conceptions élaborées, et il le fait concorder avec les
-autres activités ayant des effets sur l'aménagement du territoire. Il collabore à
-cet effet avec les autres services cantonaux concernés. *
+Le service compétent de la Direction des travaux publics et des transports
+élabore le projet de plan directeur des eaux en se fondant sur les études de
+base et les conceptions élaborées, et il le fait concorder avec les autres activités ayant des effets sur l'aménagement du territoire. Il collabore à cet effet
+avec les autres services cantonaux concernés. *
 2
 
-Une fois la procédure de participation achevée, la Direction des travaux publics, des transports et de l'énergie adresse une proposition au Conseil-exécutif. *
+Une fois la procédure de participation achevée, la Direction des travaux publics et des transports adresse une proposition au Conseil-exécutif. *
 3
 
 Le Conseil-exécutif arrête le plan directeur des eaux en dernière instance
@@ -638,8 +625,7 @@ cantonale. *
 Si un syndicat d'aménagement des eaux ou une corporation de digues édicte
 un plan directeur des eaux, la procédure selon les articles 58 ss de la loi du 9
 juin 1985 sur les constructions (LC) [RSB 721.0] s'applique par analogie. Le
-service compétent de la Direction des travaux publics, des transports et de
-l'énergie est l'autorité qui procède à l'examen préalable et approuve le plan. *
+service compétent de la Direction des travaux publics et des transports est l'autorité qui procède à l'examen préalable et approuve le plan. *
 
 13
 
@@ -648,13 +634,15 @@ l'énergie est l'autorité qui procède à l'examen préalable et approuve le pl
 Art. 19
 2 Avec force obligatoire pour la Confédération et les cantons
 1
-La Direction des travaux publics, des transports et de l'énergie introduit la procédure d'adaptation du plan directeur cantonal au sens de la loi fédérale sur
-l'aménagement du territoire (art. 9, 2e al. LAT1)), si et dans la mesure où des
-tâches de la Confédération ou des cantons voisins sont concernées. *
+La Direction des travaux publics et des transports introduit la procédure
+d'adaptation du plan directeur cantonal au sens de la loi fédérale du 22 juin
+1979 sur l'aménagement du territoire (loi sur l’aménagement du territoire, LAT)
+(art. 9, 2e al. LAT10)), si et dans la mesure où des tâches de la Confédération ou
+des cantons voisins sont concernées. *
 2
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie élabore le projet et mène la procédure de participation. *
+Le service compétent de la Direction des travaux publics et des transports
+élabore le projet et mène la procédure de participation. *
 
 3.3 Plan d'aménagement des eaux et permis d'aménagement des eaux
 3.3.1 Conditions
@@ -670,10 +658,12 @@ a
 
 pour les mesures sans grandes conséquences pour les eaux sur le plan
 de leur aménagement, mais non pour la délimitation d'une zone inondable;
-b * lorsque le service compétent de la Direction des travaux publics, des
-transports et de l'énergie, d'entente avec les services compétens de la Direction de l'économie publique, lève dans un cas particulier l'obligation
-d'édicter un plan d'aménagement des eaux du fait qu'elle serait disproportionnée au vu des conditions topographiques. La décision du service compétent de la Direction des travaux publics, des transports et de l'énergie
-ne peut pas être contestée en tant que telle;
+b * lorsque le service compétent de la Direction des travaux publics et des
+transports, d'entente avec les services compétens de la Direction de l’économie, de l’énergie et de l’environnement, lève dans un cas particulier
+l'obligation d'édicter un plan d'aménagement des eaux du fait qu'elle serait
+disproportionnée au vu des conditions topographiques. La décision du
+service compétent de la Direction des travaux publics et des transports ne
+peut pas être contestée en tant que telle;
 c
 lorsque le plan directeur des eaux prononce, pour un tronçon de cours
 d'eau déterminé, la levée générale de l'obligation d'édicter un plan d'aménagement des eaux;
@@ -686,8 +676,7 @@ grandissant ne nécessitent pas de plan ni de permis.
 4
 
 Les concessions donnent droit à l'exécution immédiate des travaux d'aménagement des eaux qu'elles décrivent.
-
-1)
+10)
 
 RS 700
 
@@ -708,11 +697,9 @@ Le plan d'aménagement des eaux est édicté par la commune, le syndicat de
 communes ou la corporation de digues.
 2
 
-La Direction des travaux publics, des transports et de l'énergie édicte le plan
-cantonal d'aménagement des eaux afin de sauvegarder des intérêts régionaux
-ou cantonaux menacés, afin de permettre au canton d'exécuter l'obligation
-d'aménager les eaux, ou, à titre de substitution, si une commune ou son assujetti à l'exécution omet d'édicter son plan. Le Conseil-exécutif réglemente la
-procédure. *
+La Direction des travaux publics et des transports édicte le plan cantonal
+d'aménagement des eaux afin de sauvegarder des intérêts régionaux ou cantonaux menacés, afin de permettre au canton d'exécuter l'obligation d'aménager
+les eaux, ou, à titre de substitution, si une commune ou son assujetti à l'exécution omet d'édicter son plan. Le Conseil-exécutif réglemente la procédure. *
 Art. 22
 Objet
 1
@@ -734,7 +721,7 @@ Art. 23
 Procédure
 1 Information et participation de la population; examen préalable
 1
-Les autorités et les organes requièrent suffisamment tôt les conseils du service compétent de la Direction des travaux publics, des transports et de l'énergie pour élaborer les projets. *
+Les autorités et les organes requièrent suffisamment tôt les conseils du service compétent de la Direction des travaux publics et des transports pour élaborer les projets. *
 2
 
 Ils informent la population sur les mesures d'aménagement des eaux prévues
@@ -742,8 +729,8 @@ et lui donnent la possibilité de participer. Ils peuvent y renoncer si le proje
 l'objet du plan directeur des eaux.
 3
 
-Ils remettent le projet accompagné du rapport sur la procédure de participation au service compétent de la Direction des travaux publics, des transports et
-de l’énergie. Une copie est adressée à la préfecture. *
+Ils remettent le projet accompagné du rapport sur la procédure de participation au service compétent de la Direction des travaux publics et des transports.
+Une copie est adressée à la préfecture. *
 
 15
 
@@ -759,21 +746,18 @@ une mesure. Le droit de former opposition doit être mentionné.
 
 Ont qualité pour former opposition
 
-a*
-
-les personnes particulièrement atteintes par le projet et qui peuvent faire
+a * les personnes particulièrement atteintes par le projet et qui peuvent faire
 valoir un intérêt digne de protection;
 b * les organisations privées visées aux articles 35a et 35c, alinéa 3 de la loi
-du 9 juin 1985 sur les constructions (LC)1);
+du 9 juin 1985 sur les constructions (LC)11);
 c * les autorités de la commune et les organes des syndicats de communes,
 des corporations de digues, du canton et de la Confédération, afin de défendre les intérêts publics qui leur sont confiés.
 3
 Les oppositions, motivées, doivent être déposées par écrit auprès de la commune, avant la fin du dépôt public.
 4
 
-Le préfet mène les pourparlers de conciliation. Il peut à cet égard avoir recours au service compétent de la Direction des travaux publics, des transports
-et de l'énergie. Il transmet le projet accompagné de son rapport à l'organe
-compétent pour décider. *
+Le préfet mène les pourparlers de conciliation. Il peut à cet égard avoir recours au service compétent de la Direction des travaux publics et des transports. Il transmet le projet accompagné de son rapport à l'organe compétent
+pour décider. *
 Art. 25
 3 Décision et approbation
 1
@@ -786,17 +770,16 @@ Dans le syndicat de communes et dans la corporation de digues, la compétence ap
 3
 
 Une fois arrêté, le plan d’aménagement des eaux est adressé au préfet qui le
-transmet, accompagné de son rapport et de sa proposition, au service compétent de la Direction des travaux publics, des transports et de l’énergie. *
+transmet, accompagné de son rapport et de sa proposition, au service compétent de la Direction des travaux publics et des transports. *
 4
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie approuve le plan d’aménagement des eaux s’il est opportun,
-conforme à la loi et à l’intérêt public. Il peut modifier un plan contraire à la loi ou
-inopportun, après avoir entendu les intéressés. *
+Le service compétent de la Direction des travaux publics et des transports approuve le plan d’aménagement des eaux s’il est opportun, conforme à la loi et
+à l’intérêt public. Il peut modifier un plan contraire à la loi ou inopportun, après
+avoir entendu les intéressés. *
 5
 
 Si le plan d'aménagement des eaux est en contradiction avec le plan directeur des eaux mais qu'il permette de mieux concrétiser les objectifs de la présente loi, il est néanmoins réputé opportun.
-1)
+11)
 
 RSB 721.0
 
@@ -806,11 +789,10 @@ RSB 721.0
 
 6
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie étudie simultanément les oppositions. Il notifie en général la décision
-d’approbation en même temps que la décision sur les autorisations et permis
-spéciaux. Dans la mesure où ces derniers relèvent également de la compétence de la Direction des travaux publics, des transports et de l’énergie ou d’un
-de ses offices, ils sont réputés accordés dès que le plan est approuvé. *
+Le service compétent de la Direction des travaux publics et des transports
+étudie simultanément les oppositions. Il notifie en général la décision d’approbation en même temps que la décision sur les autorisations et permis spéciaux. Dans la mesure où ces derniers relèvent également de la compétence
+de la Direction des travaux publics et des transports ou d’un de ses offices, ils
+sont réputés accordés dès que le plan est approuvé. *
 Art. 26
 Effets
 1
@@ -828,27 +810,29 @@ des dépenses lorsque celles-ci sont exposées avec suffisamment de précision
 et qu'elles ont été arrêtées par l'organe compétent en matière financière.
 4
 
-La commune, le syndicat de communes ou la corporation de digues acquièrent avec le plan le droit d'exproprier les droits désignés par lui. La procédure d'expropriation est régie par la loi cantonale sur l'expropriation 1).
+La commune, le syndicat de communes ou la corporation de digues acquièrent avec le plan le droit d'exproprier les droits désignés par lui. La procédure d'expropriation est régie par la loi cantonale sur l'expropriation12).
 5
 
-Le plan de quartier au sens de la loi sur les constructions 2) ou le plan de route
-produisent les mêmes effets que le plan d'aménagement des eaux s'ils réglementent des aménagements hydrauliques.
+Le plan de quartier au sens de la loi sur les constructions13) ou le plan de
+route produisent les mêmes effets que le plan d'aménagement des eaux s'ils
+réglementent des aménagements hydrauliques.
 Art. 27
 Procédure accélérée
 1
 S'il y a péril en la demeure, le service compétent de la Direction des travaux
-publics, des transports et de l'énergie peut renoncer à l'information et à la participation de la population, à l'examen préalable et à la tenue de pourparlers de
-conciliation. *
+publics et des transports peut renoncer à l'information et à la participation de la
+population, à l'examen préalable et à la tenue de pourparlers de conciliation. *
 2
 
 Dans ce cas, la durée du dépôt public, le délai d'opposition et le délai de recours sont de dix jours.
 3
 
-La décision du service compétent de la Direction des travaux publics, des
-transports et de l'énergie de mener la procédure accélérée ne peut pas être
-contestée en tant que telle. *
-1)
-2)
+La décision du service compétent de la Direction des travaux publics et des
+transports de mener la procédure accélérée ne peut pas être contestée en tant
+que telle. *
+
+12)
+13)
 
 RSB 711.0
 RSB 721.0
@@ -868,7 +852,7 @@ Avant la décision, les personnes concernées doivent être informées par lettr
 recommandée; le droit de former opposition dans les 30 jours doit leur être signalé.
 3
 
-L'article 25, 3e à 6e alinéas est applicable à l'approbation par le service compétent de la Direction des travaux publics, des transports et de l’énergie. *
+L'article 25, 3e à 6e alinéas est applicable à l'approbation par le service compétent de la Direction des travaux publics et des transports. *
 4
 
 En ce qui concerne le syndicat de communes et la corporation de digues, la
@@ -878,13 +862,14 @@ Retrait de l'approbation
 1
 Si le plan d'aménagement des eaux doit être adapté par suite de modifications considérables des caractéristiques des eaux ou que, par suite de découvertes nouvelles, une autre solution semble plus propre à régler les problèmes
 de l'aménagement des eaux, le service compétent de la Direction des travaux
-publics, des transports et de l’énergie peut retirer l'approbation du plan d'aménagement des eaux, pour autant que les mesures prévues n'aient pas encore
-été réalisées. *
+publics et des transports peut retirer l'approbation du plan d'aménagement des
+eaux, pour autant que les mesures prévues n'aient pas encore été réalisées. *
 2
 
 Il peut alors enjoindre la commune ou l’assujetti à l’exécution d’édicter un
-nouveau plan dans un délai raisonnable. La Direction des travaux publics, des
-transports et de l’énergie peut au besoin édicter un plan cantonal d’aménagement des eaux. *
+nouveau plan dans un délai raisonnable. La Direction des travaux publics et
+des transports peut au besoin édicter un plan cantonal d’aménagement des
+eaux. *
 
 3.3.3 Permis d'aménagement des eaux
 Art. 30
@@ -915,8 +900,7 @@ sont applicables à l'aménagement des eaux et qui ne sont examinées à l'occas
 3
 
 Le permis d'aménagement des eaux n'est en général établi qu'une fois les autorisations et permis spéciaux accordés. Si ces derniers relèvent également de
-la compétence de la Direction des travaux publics, des transports et de l'énergie, ils sont réputés délivrés en même temps que le permis d'aménagement
-des eaux. *
+la compétence de la Direction des travaux publics et des transports, ils sont réputés délivrés en même temps que le permis d'aménagement des eaux. *
 4
 
 L'octroi du permis d'aménagement des eaux peut être assorti de charges relatives à l'entretien.
@@ -935,40 +919,36 @@ le plan d'aménagement des eaux ne peut plus faire l'objet d'une opposition en
 procédure d'octroi du permis d'aménagement des eaux.
 3
 
-La qualité pour former opposition est régie par l'article 24, 2 e alinéa.
+La qualité pour former opposition est régie par l'article 24, 2e alinéa.
 
 4
 
-Le préfet mène les pourparlers de conciliation. Il peut à cet égard avoir recours au service compétent de la Direction des travaux publics, des transports
-et de l'énergie. Il transmet la demande, accompagnée d'un rapport et d'une
-proposition, au service compétent de la Direction des travaux publics, des
-transports et de l'énergie. Ce dernier statue sur la demande et étudie les oppositions. *
+Le préfet mène les pourparlers de conciliation. Il peut à cet égard avoir recours au service compétent de la Direction des travaux publics et des transports. Il transmet la demande, accompagnée d'un rapport et d'une proposition,
+au service compétent de la Direction des travaux publics et des transports. Ce
+dernier statue sur la demande et étudie les oppositions. *
 5
 
 S'il y a péril en la demeure, le service compétent de la Direction des travaux
-publics, des transports et de l'énergie peut ordonner qu'il soit renoncé à la tenue de pourparlers de conciliation. Dans ce cas, la durée du dépôt public, le
-délai d'opposition et le délai de recours sont de dix jours. La décision du service compétent de la Direction des travaux publics, des transports et de l'énergie de mener la procédure accélérée ne peut pas être contestée séparément. *
+publics et des transports peut ordonner qu'il soit renoncé à la tenue de pourparlers de conciliation. Dans ce cas, la durée du dépôt public, le délai d'opposition et le délai de recours sont de dix jours. La décision du service compétent
+de la Direction des travaux publics et des transports de mener la procédure accélérée ne peut pas être contestée séparément. *
+Art. 32
+Révocation
+1
+Le service compétent de la Direction des travaux publics et des transports
+peut révoquer le permis d'aménagement des eaux si les conditions prévues à
+l'article 29, 1er alinéa sont remplies. *
 
 19
 
 751.11
 
-Art. 32
-Révocation
-1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie peut révoquer le permis d'aménagement des eaux si les conditions
-prévues à l'article 29, 1er alinéa sont remplies. *
-
 3.3.4 Exécution anticipée
 Art. 33
 Compétence et conditions
 1
-Après la décision sur le plan d'aménagement des eaux ou, en procédure d'octroi du permis d'aménagement des eaux, après le dépôt public, le service compétent de la Direction des travaux publics, des transports et de l'énergie peut,
-sur demande, autoriser l'exécution anticipée des mesures prévues si aucune
-opposition n'a été formée et que le plan d'aménagement des eaux ou le permis
-d'aménagement des eaux soient susceptibles d'être respectivement approuvé
-ou accordé. *
+Après la décision sur le plan d'aménagement des eaux ou, en procédure d'octroi du permis d'aménagement des eaux, après le dépôt public, le service compétent de la Direction des travaux publics et des transports peut, sur demande,
+autoriser l'exécution anticipée des mesures prévues si aucune opposition n'a
+été formée et que le plan d'aménagement des eaux ou le permis d'aménagement des eaux soient susceptibles d'être respectivement approuvé ou accordé. *
 2
 
 L'autorisation de procéder à l'exécution anticipée n'équivaut pas à une promesse de subventionnement.
@@ -977,8 +957,9 @@ L'autorisation de procéder à l'exécution anticipée n'équivaut pas à une pr
 Art. 34
 1
 Avant la procédure d'approbation du plan d'aménagement des eaux et la procédure d'octroi du permis d'aménagement des eaux, le service compétent de la
-Direction des travaux publics, des transports et de l'énergie requiert les rapports officiels et techniques des unités administratives compétentes, coordonne
-l'obtention des autorisations et permis spéciaux et traite avec les autorités fédérales. *
+Direction des travaux publics et des transports requiert les rapports officiels et
+techniques des unités administratives compétentes, coordonne l'obtention des
+autorisations et permis spéciaux et traite avec les autorités fédérales. *
 
 3.4 Entretien des eaux
 Art. 35
@@ -988,25 +969,24 @@ spéciaux requis sont néanmoins réservés.
 2
 
 Si une contribution financière du canton est escomptée, les travaux d'entretien doivent être annoncés au service compétent de la Direction des travaux
-publics, des transports et de l'énergie au moins 30 jours à l'avance. *
+publics et des transports au moins 30 jours à l'avance. *
 3
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie informe les autres services administratifs cantonaux concernés.
+Le service compétent de la Direction des travaux publics et des transports informe les autres services administratifs cantonaux concernés. *
+4
+
+Le service compétent de la Direction des travaux publics et des transports interdit l'exécution des travaux d'entretien prévus dans les 20 jours à compter de
+l'annonce, *
+a
+
+s'ils vont au-delà du simple entretien des eaux ou
 
 751.11
 
 20
 
-4
-
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie interdit l'exécution des travaux d'entretien prévus dans les 20 jours à
-compter de l'annonce, *
-a
 b
 
-s'ils vont au-delà du simple entretien des eaux ou
 s'ils sont contraires au plan d'aménagement des eaux ou au permis
 d'aménagement des eaux.
 Il détermine simultanément si, pour le projet, il convient de mener la procédure
@@ -1034,25 +1014,27 @@ communes engendrés par l’entretien majeur des eaux. Le Conseil-exécutif déf
 2
 
 La subvention du canton peut être réduite équitablement si les frais en faveur
-desquels elle est allouée sont dus au fait que l’entretien des eaux a été négli gé.
+desquels elle est allouée sont dus au fait que l’entretien des eaux a été négligé.
 Art. 37a * 2 Mesures de protection contre les crues et de revitalisation
 1
-Le canton peut allouer des subventions pour la réalisation de mesures de pro tection contre les crues ou de revitalisation auxquelles la Confédération alloue
+Le canton peut allouer des subventions pour la réalisation de mesures de protection contre les crues ou de revitalisation auxquelles la Confédération alloue
 des contributions. Le Conseil-exécutif définit les coûts imputables.
-
-21
 2
-
-751.11
-
-Les subventions correspondent à
 
 a
 
-60 pour cent au plus des coûts imputables pour la construction, la réfection et le remplacement des ouvrages et installations de protection, l'installation et l'exploitation de stations de mesure et la mise en place de systèmes techniques d'alerte préliminaire,
 b
+
+Les subventions correspondent à
+60 pour cent au plus des coûts imputables pour la construction, la réfection et le remplacement des ouvrages et installations de protection, l'installation et l'exploitation de stations de mesure et la mise en place de systèmes techniques d'alerte préliminaire,
 90 pour cent au plus des coûts imputables pour l'établissement de documents de base sur les dangers, notamment de cartes des dangers,
+
+21
+
+751.11
+
 c
+
 95 pour cent au plus des coûts imputables pour les revitalisations et les
 revitalisations combinées avec la construction ou le remplacement d'ouvrages de protection au sens de la lettre a.
 3
@@ -1083,26 +1065,24 @@ Le canton prend en charge 75 pour cent des coûts des plans directeurs au
 sens de l'article 16. Les frais restants sont à la charge des communes situées
 dans le périmètre du plan directeur. Ils sont répartis entre les communes en
 fonction de leur nombre d'habitants.
+2
+
+Les communes répartissent entre elles les coûts des mesures prescrites par
+le plan directeur. Si elles ne parviennent pas à se mettre d'accord, le service
+compétent de la Direction des travaux publics et des transports détermine la
+clé de répartition des frais compte tenu des avantages que les communes retirent de ces mesures. Pour ce faire, il peut prendre en compte les clés de répartition qui étaient applicables entre les communes concernées dans le cadre
+d'autres projets de protection contre les crues. *
 
 751.11
 
 22
 
-2
-
-Les communes répartissent entre elles les coûts des mesures prescrites par
-le plan directeur. Si elles ne parviennent pas à se mettre d'accord, le service
-compétent de la Direction des travaux publics, des transports et de l'énergie
-détermine la clé de répartition des frais compte tenu des avantages que les
-communes retirent de ces mesures. Pour ce faire, il peut prendre en compte
-les clés de répartition qui étaient applicables entre les communes concernées
-dans le cadre d'autres projets de protection contre les crues.
 Art. 37c * 4 Compensation d'avantages particuliers
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie peut contraindre une commune à verser des contributions équitables
-pour les coûts d'aménagement des eaux à une autre commune ou à l'assujetti
-à l'exécution de cette commune, si un aménagement hydraulique est particulièrement profitable à la commune, en particulier si
+Le service compétent de la Direction des travaux publics et des transports
+peut contraindre une commune à verser des contributions équitables pour les
+coûts d'aménagement des eaux à une autre commune ou à l'assujetti à l'exécution de cette commune, si un aménagement hydraulique est particulièrement
+profitable à la commune, en particulier si *
 a
 b
 
@@ -1113,10 +1093,12 @@ si elle peut modifier considérablement le débit d'un émissaire.
 Art. 38 *
 Eaux des Ire et IIe corrections des eaux du Jura
 1
-Sur décision de la Direction des travaux publics, des transports et de l’énergie, les coûts qu’entraîne pour le canton l’entretien courant du réseau des canaux des Ire et IIe corrections des eaux du Jura sont mis pour moitié à la
-charge des communes riveraines et bénéficiaires. Le Conseil-exécutif fixe une
-clé de répartition qui tient compte de l’utilité et de la longueur des tronçons
-concernés ainsi que du nombre d’habitants des communes. Les frais des renouvellements globaux des systèmes de canaux font l’objet d’une réglementation spéciale.
+Sur décision de la Direction des travaux publics et des transports, les coûts
+qu’entraîne pour le canton l’entretien courant du réseau des canaux des Ire et
+IIe corrections des eaux du Jura sont mis pour moitié à la charge des communes riveraines et bénéficiaires. Le Conseil-exécutif fixe une clé de répartition
+qui tient compte de l’utilité et de la longueur des tronçons concernés ainsi que
+du nombre d’habitants des communes. Les frais des renouvellements globaux
+des systèmes de canaux font l’objet d’une réglementation spéciale. *
 Art. 38a * Aar à partir de Räterichsboden
 1
 Les coûts qu'entraîne pour le canton l'obligation d'aménager les eaux de l'Aar
@@ -1127,11 +1109,6 @@ coûts du plan directeur que le canton supporte seul.
 Le canton assume les coûts à concurrence du montant des subventions selon
 l'article 37, alinéa 1 et l'article 37a. Chaque commune prend en charge les frais
 qui restent après déduction des subventions cantonales pour les mesures exécutées sur son territoire.
-
-23
-
-751.11
-
 Art. 39
 
 Indemnités versées aux personnes lésées dans les zones inondables
@@ -1142,6 +1119,10 @@ plus élevées que la normale. Le Conseil-exécutif fixe le montant des indemnit
 
 Le Grand Conseil inscrit les fonds nécessaires au budget.
 
+23
+
+751.11
+
 3
 
 Le Conseil-exécutif a la compétence financière de verser les indemnités. La
@@ -1149,19 +1130,19 @@ délégation de compétences en matière de dépenses au sens de la loi sur les 
 4
 
 Le Conseil-exécutif peut confier la réparation des dommages à la Direction
-des travaux publics, des transports et de l'énergie ou à des tiers. *
+des travaux publics et des transports ou à des tiers. *
 5
 
 La commune, le syndicat de communes ou la corporation de digues rembourse au canton 33 pour cent de l'indemnité versée aux personnes lésées
-dans les zones inondables. La Direction des travaux publics, des transports et
-de l'énergie fixe le montant par voie de décision. *
+dans les zones inondables. La Direction des travaux publics et des transports
+fixe le montant par voie de décision. *
 Art. 40 *
 Frais supplémentaires suite à l’utilisation des eaux
 1
 Si une installation d’utilisation des eaux augmente le coût de l’entretien ou de
 l’aménagement des eaux, les frais supplémentaires sont mis à la charge du
-concessionnaire. Le service compétent de la Direction des travaux publics, des
-transports et de l’énergie fixe le montant par voie de décision. *
+concessionnaire. Le service compétent de la Direction des travaux publics et
+des transports fixe le montant par voie de décision. *
 Art. 41
 Contribution des propriétaires fonciers *
 1
@@ -1177,16 +1158,16 @@ Est notamment réputée avantage particulier la protection du bien-fonds à prop
 
 La contribution peut être déterminée en fonction de la proximité du bien-fonds
 par rapport aux eaux, de la longueur de la zone de contact, des conditions topographiques, de la surface ou de la valeur du bien-fonds, ou de tout autre critère objectif.
-
-751.11
-
-24
-
 4
 
 Au demeurant, le décret sur les contributions des propriétaires fonciers pour
 les installations d'équipement et pour les ouvrages et mesures d'intérêt public
 est applicable par analogie.
+
+751.11
+
+24
+
 Art. 42
 Corporations de digues *
 1
@@ -1211,13 +1192,12 @@ finançant par ses moyens généraux.
 Art. 43
 Compétence
 1
-Le Conseil-exécutif exerce la haute surveillance des eaux et de leur aménagement; la Direction des travaux publics, des transports et de l'énergie, par l'intermédiaire de ses services compétents concernés, agit pour le compte du
-Conseil-exécutif, sous réserve du 2e alinéa. *
+Le Conseil-exécutif exerce la haute surveillance des eaux et de leur aménagement; la Direction des travaux publics et des transports, par l'intermédiaire
+de ses services compétents concernés, agit pour le compte du Conseil-exécutif, sous réserve du 2e alinéa. *
 2
 
-La surveillance des eaux qui, en vertu du plan directeur des eaux ou d'un ar rêté du Conseil-exécutif, sont subordonnées à une autre Direction pour l'entretien et l'aménagement, est exercée par la Direction en question. Les autres Directions coordonnent leurs activités avec celles de la Direction des travaux publics, des transports et de l'énergie. Elles appliquent par analogie les articles
-44 à 50 de la présente loi, sauf disposition contraire des autres lois (art. 4, 1 er
-al.). *
+La surveillance des eaux qui, en vertu du plan directeur des eaux ou d'un arrêté du Conseil-exécutif, sont subordonnées à une autre Direction pour l'entretien et l'aménagement, est exercée par la Direction en question. Les autres Directions coordonnent leurs activités avec celles de la Direction des travaux publics et des transports. Elles appliquent par analogie les articles 44 à 50 de la
+présente loi, sauf disposition contraire des autres lois (art. 4, 1er al.). *
 3
 
 Le préfet sert d'intermédiaire entre les communes, les assujettis à l'obligation
@@ -1227,123 +1207,109 @@ des travaux d'urgence.
 
 Le service compétent de la Direction concernée conseille les assujettis à
 l'aménagement des eaux et les assujettis à l'exécution. *
+Art. 44
+Contrôle des eaux
+1
+Le service compétent de la Direction des travaux publics et des transports
+contrôle l'état des eaux, les travaux d'entretien et d'aménagement des eaux
+ainsi que le respect des prescriptions de la police des eaux. *
 
 25
 
 751.11
 
-Art. 44
-Contrôle des eaux
-1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie contrôle l'état des eaux, les travaux d'entretien et d'aménagement des
-eaux ainsi que le respect des prescriptions de la police des eaux. *
 2
 
 Les riverains signalent à la commune les nouveaux dangers et dommages affectant les eaux, dès qu'ils en ont connaissance. Les communes, leurs assujettis à l'exécution et les concessionnaires signalent les mises en garde à l'autorité de surveillance et au préfet.
 3
 
-Au besoin, le service compétent de la Direction des travaux publics, des
-transports et de l'énergie, accompagné de l'assujetti à l'obligation d'aménager
-les eaux, de l'assujetti à l'exécution et du préfet se rendent sur place une fois
-par an. *
+Au besoin, le service compétent de la Direction des travaux publics et des
+transports, accompagné de l'assujetti à l'obligation d'aménager les eaux, de
+l'assujetti à l'exécution et du préfet se rendent sur place une fois par an. *
 4
 
-Les organes de la Direction de l'économie publique informent la Direction des
-travaux publics, des transports et de l'énergie de l'appréciation qu'ils portent
-sur les eaux et en particulier sur les dangers imminents. *
+Les organes de la Direction de l’économie, de l’énergie et de l’environnement
+informent la Direction des travaux publics et des transports de l'appréciation
+qu'ils portent sur les eaux et en particulier sur les dangers imminents. *
 Art. 45
 Violation de l'obligation d'aménager les eaux
 1
-Si l'assujetti à l'obligation d'aménager les eaux ou l'assujetti à l'exécution négligent l'entretien ou l'aménagement des eaux, le service compétent de la Direction des travaux publics, des transports et de l'énergie prend les mesures
-requises. *
+Si l'assujetti à l'obligation d'aménager les eaux ou l'assujetti à l'exécution négligent l'entretien ou l'aménagement des eaux, le service compétent de la Direction des travaux publics et des transports prend les mesures requises. *
 2
 
-Si la personne en cause ne donne pas suite aux injonctions du service compétent de la Direction des travaux publics, des transports et de l'énergie, la Direction des travaux publics, des transports et de l'énergie édicte un plan cantonal d'aménagement des eaux là où cela s'impose. Si un permis d'aménagement des eaux est suffisant pour les travaux requis, le service compétent de la
-Direction des travaux publics, des transports et de l'énergie élabore le projet, le
-dépose publiquement dans la commune pendant 30 jours en mentionnant le
-droit de former opposition, mène les pourparlers de conciliation et adopte le
-projet; il étudie les oppositions encore pendantes. L'article 24, 2 e alinéa est applicable à la qualité pour faire opposition. *
+Si la personne en cause ne donne pas suite aux injonctions du service compétent de la Direction des travaux publics et des transports, la Direction des
+travaux publics et des transports édicte un plan cantonal d'aménagement des
+eaux là où cela s'impose. Si un permis d'aménagement des eaux est suffisant
+pour les travaux requis, le service compétent de la Direction des travaux publics et des transports élabore le projet, le dépose publiquement dans la commune pendant 30 jours en mentionnant le droit de former opposition, mène les
+pourparlers de conciliation et adopte le projet; il étudie les oppositions encore
+pendantes. L'article 24, 2e alinéa est applicable à la qualité pour faire opposition. *
 3
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie fixe alors à la personne concernée un délai pour exécuter les travaux,
-sous commination d'exécution par substitution. *
+Le service compétent de la Direction des travaux publics et des transports
+fixe alors à la personne concernée un délai pour exécuter les travaux, sous
+commination d'exécution par substitution. *
 4
 
 Si cette décision n'est pas exécutée dans les délais, le service compétent de
-la Direction des travaux publics, des transports et de l'énergie fait procéder aux
-travaux. *
+la Direction des travaux publics et des transports fait procéder aux travaux. *
+5
+
+Le service compétent de la Direction des travaux publics et des transports
+fixe la part des frais incombant à la personne en cause. Les articles 37 à 40
+sont applicables. L'assujetti à l'obligation d'aménager les eaux ou l'assujetti à
+l'exécution concerné supporte les frais supplémentaires causés par la violation
+de l'obligation d'aménager les eaux et par l'intervention relevant du droit de la
+surveillance. *
 
 751.11
 
 26
 
-5
-
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie fixe la part des frais incombant à la personne en cause. Les articles
-37 à 40 sont applicables. L'assujetti à l'obligation d'aménager les eaux ou l'assujetti à l'exécution concerné supporte les frais supplémentaires causés par la
-violation de l'obligation d'aménager les eaux et par l'intervention relevant du
-droit de la surveillance. *
 6
 
-Si en dépit de l'avertissement, une corporation de digues persiste à négliger
-l'obligation d'exécuter qui lui incombe et que la commune ne lui retire pas ellemême cette obligation, la Direction des travaux publics, des transports et de
-l'énergie peut ordonner la dissolution de la corporation de digues. *
+Si, en dépit de l'avertissement, une corporation de digues persiste à négliger
+l'obligation d'exécuter qui lui incombe et que la commune ne lui retire pas ellemême cette obligation, la Direction des travaux publics et des transports peut
+ordonner la dissolution de la corporation de digues. *
 Art. 46
 Mesures illicites
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie ordonne la suspension des travaux et le rétablissement de l'état légal,
-sous commination d'exécution par substitution et en fixant un délai raisonnable,
-si des tiers procèdent à des interventions interdites, ou que des assujettis à
-l'obligation d'aménager les eaux ou des assujettis à l'exécution effectuent des
-travaux formellement illicites. *
+Le service compétent de la Direction des travaux publics et des transports ordonne la suspension des travaux et le rétablissement de l'état légal, sous commination d'exécution par substitution et en fixant un délai raisonnable, si des
+tiers procèdent à des interventions interdites, ou que des assujettis à l'obligation d'aménager les eaux ou des assujettis à l'exécution effectuent des travaux
+formellement illicites. *
 2
-
-Les dispositions suivantes sont applicables à la suite de la procédure:
 
 a
 
-b
-c*
+Les dispositions suivantes sont applicables à la suite de la procédure:
 
 Si une procédure appropriée de promulgation de plan ou d'octroi de permis est introduite dans les délais, la procédure de rétablissement de l'état
 légal est suspendue jusqu'à ce qu'une décision ait été rendue dans la procédure introduite. La lettre d est réservée.
+b
 L'introduction d'une procédure postérieure est exclue, si une décision exécutoire a déjà été prise au sujet des mesures.
-Lorsque la décision sur la demande de permis ou sur le plan a été ren due, le service compétent de la Direction des travaux publics, des transports et de l'énergie adapte si nécessaire la décision de rétablissement de
-l'état légal et fixe le cas échéant un nouveau délai.
+c * Lorsque la décision sur la demande de permis ou sur le plan a été rendue, le service compétent de la Direction des travaux publics et des transports adapte si nécessaire la décision de rétablissement de l'état légal et
+fixe le cas échéant un nouveau délai.
+d * Si la demande postérieure de permis d'aménagement des eaux ou d'autorisation de police des eaux ou encore de concession est déposée dans
+les 30 jours à compter de la notification de la décision de rétablissement
+de l'état légal, celle-ci perd sa validité. Si la demande ne peut pas être satisfaite ou ne peut l'être qu'en partie, le service compétent de la Direction
+des travaux publics et des transports arrête une nouvelle décision de rétablissement de l'état légal. Le délai de recours contre la décision de rétablissement de l'état légal recommence alors à courir. Si la demande postérieure est retirée, la décision de rétablissement de l'état légal retrouve
+sa validité.
+3
+Le service compétent de la Direction des travaux publics et des transports fait
+exécuter les mesures de rétablissement de l'état légal ordonnées par décision
+exécutoire par des tiers, aux frais de l'assujetti, s'il ne les a pas exécutées dans
+le délai imparti. *
 
 27
 
 751.11
 
-d*
-
-Si la demande postérieure de permis d'aménagement des eaux ou d'autorisation de police des eaux ou encore de concession est déposée dans
-les 30 jours à compter de la notification de la décision de rétablissement
-de l'état légal, celle-ci perd sa validité. Si la demande ne peut pas être satisfaite ou ne peut l'être qu'en partie, le service compétent de la Direction
-des travaux publics, des transports et de l'énergie arrête une nouvelle décision de rétablissement de l'état légal. Le délai de recours contre la décision de rétablissement de l'état légal recommence alors de courir. Si la
-demande postérieure est retirée, la décision de rétablissement de l'état légal retrouve sa validité.
-3
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie fait exécuter les mesures de rétablissement de l'état légal ordonnées
-par décision exécutoire par des tiers, aux frais de l'assujetti, s'il ne les a pas
-exécutées dans le délai imparti.
-
 5.2 Police des eaux
 Art. 47
 Compétence
 1
-Les services compétents de la Direction des travaux publics, des transports et
-de l'énergie exercent la police des eaux placées sous la surveillance de cette
-Direction. *
-2
-
-…*
-
-3
+Les services compétents de la Direction des travaux publics et des transports
+exercent la police des eaux placées sous la surveillance de cette Direction. *
+2–3
 
 …*
 
@@ -1351,7 +1317,7 @@ Direction. *
 
 L'autorité compétente en matière d'utilisation des eaux statue également sur
 l'autorisation de police des eaux, après avoir consulté le service compétent de
-la Direction des travaux publics, des transports et de l'énergie. *
+la Direction des travaux publics et des transports. *
 Art. 48
 
 Autorisation, dérogation, concession
@@ -1360,22 +1326,15 @@ Autorisation, dérogation, concession
 Les bâtiments et installations dans les eaux, au bord, au-dessus ou sous
 celles-ci et dans l’espace réservé aux eaux, ainsi que les autres mesures dans
 le secteur à proximité des eaux nécessitent une autorisation de police des
-eaux s’ils ont une influence sur le débit, l’écoulement, la sécurité et la configu ration du lit et des rives, sur la préservation des fonctions écologiques ou sur
+eaux s’ils ont une influence sur le débit, l’écoulement, la sécurité et la configuration du lit et des rives, sur la préservation des fonctions écologiques ou sur
 l’accès aux eaux. Une concession ou une autorisation sont nécessaires en cas
 d’extraction de gravier. L’alinéa 2 est réservé. *
 2
 
 Les travaux d'entretien et d'aménagement des eaux exécutés par les ayantsdroit ne nécessitent pas d'autorisation de police des eaux.
-
-751.11
-
-28
-
 3
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie accorde l'autorisation, à moins que le projet ne porte atteinte aux
-eaux, à leur entretien ou à leur aménagement. *
+Le service compétent de la Direction des travaux publics et des transports accorde l'autorisation, à moins que le projet ne porte atteinte aux eaux, à leur entretien ou à leur aménagement. *
 4
 
 Il ne peut être dérogé au 3 e alinéa que s'il existe un motif important et qu'aucun intérêt prépondérant ne s'y oppose.
@@ -1390,10 +1349,15 @@ limitée dans le temps.
 Art. 49
 2 Extraction de gravier
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie peut délivrer la concession ou l'autorisation d'extraction de gravier, si
-et aussi longtemps que le bilan alluvionnaire ne s'en trouve pas perturbé. Il
-n'existe pas de droit à l'extraction de gravier. *
+Le service compétent de la Direction des travaux publics et des transports
+peut délivrer la concession ou l'autorisation d'extraction de gravier, si et aussi
+longtemps que le bilan alluvionnaire ne s'en trouve pas perturbé. Il n'existe pas
+de droit à l'extraction de gravier. *
+
+751.11
+
+28
+
 2
 
 Pour l’extraction de gravier dans les eaux à des fins commerciales, une taxe
@@ -1401,10 +1365,9 @@ d’utilisation de 5 à 15 francs par mètre cube est perçue. Le montant est fi
 tenant compte de l’intérêt public à l’extraction de matériau et de son importance économique pour le ou la titulaire de l’autorisation. *
 3
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie révoque la concession ou l'autorisation ou les restreint, lorsqu'on est
-en droit de supposer que l'extraction de gravier perturbe le bilan alluvionnaire.
-Le titulaire de l'autorisation n'est pas indemnisé; les règles du droit de l'expropriation s'appliquent au concessionnaire. *
+Le service compétent de la Direction des travaux publics et des transports révoque la concession ou l'autorisation ou les restreint, lorsqu'on est en droit de
+supposer que l'extraction de gravier perturbe le bilan alluvionnaire. Le titulaire
+de l'autorisation n'est pas indemnisé; les règles du droit de l'expropriation s'appliquent au concessionnaire. *
 4
 
 A la fin de la durée de validité de la concession ou de l'autorisation, l'état originel doit être si possible rétabli. L'ayant droit doit enlever les installations à ses
@@ -1416,20 +1379,16 @@ Procédure
 L'article 31, 1er , 3e et 4e alinéas s'applique par analogie à la procédure. Si aucun intérêt public important n'est touché, il suffit, en lieu et place de la publication, d'adresser une communication écrite aux personnes concernées.
 2
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie coordonne l'obtention des autres autorisations et permis spéciaux requis en liaison avec les eaux. *
-
-29
-
-751.11
+Le service compétent de la Direction des travaux publics et des transports coordonne l'obtention des autres autorisations et permis spéciaux requis en liaison avec les eaux. *
 
 6 Voies de droit et peines
 6.1 Voies de droit
 Art. 51 *
 Contestation de décisions
 1
-Les décisions de la Direction des travaux publics, des transports et de l’énergie concernant le plan cantonal d’aménagement des eaux sont susceptibles de
-recours devant le Conseil-exécutif.
+Les décisions de la Direction des travaux publics et des transports concernant
+le plan cantonal d’aménagement des eaux sont susceptibles de recours devant
+le Conseil-exécutif. *
 2
 
 Les décisions au sens de l’article 11a, alinéa 2 ainsi que les décisions sur la
@@ -1439,7 +1398,15 @@ l’objet d’un recours devant le Conseil-exécutif, qui statue en qualité de 
 instance cantonale. *
 3
 
-Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la ju ridiction administratives (LPJA)1) sont applicables.
+Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)14) sont applicables.
+14)
+
+RSB 155.21
+
+29
+
+751.11
+
 Art. 52
 Contestation de décisions sur des prestations financières
 1
@@ -1449,37 +1416,25 @@ recours administratif au préfet; la décision de ce dernier est susceptible de 
 2
 
 Les décisions rendues par le Conseil-exécutif et par la Direction des travaux
-publics, des transports et de l'énergie au sujet de prestations financières
-peuvent être portées directement devant le Tribunal administratif. *
+publics et des transports au sujet de prestations financières peuvent être portées directement devant le Tribunal administratif. *
 3
 
 Au surplus, les dispositions de la loi sur la procédure et la juridiction administratives sont applicables. *
 Art. 53
 Procédure
 1
-Les dispositions de la loi sur la procédure et la justice administratives 2) sont
+Les dispositions de la loi sur la procédure et la justice administratives 15) sont
 applicables à la procédure. *
 2
 
 En ce qui concerne les travaux d'urgence, les décisions rendues par les autorités compétentes sont immédiatement exécutoires.
-
-1)
-2)
-
-RSB 155.21
-RSB 155.21
-
-751.11
-
-30
-
 Art. 54
 Titre exécutoire
 1
 Les décisions exécutoires sur les frais, les émoluments, les amendes et sur
 d'autres prestations financières, fondées sur la présente loi ou sur les textes
 d'exécution, sont assimilées à un titre de mainlevée d'opposition au sens de
-l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite 3).
+l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite16).
 
 6.2 Peines
 Art. 55
@@ -1497,6 +1452,16 @@ cupidité, l’amende peut être portée à 100'000 francs au plus. *
 
 Dans les cas de peu de gravité, l'amende est comprise entre 50 et 1000
 francs.
+15)
+16)
+
+RSB 155.21
+RS 281.1
+
+751.11
+
+30
+
 Art. 56 *
 Prescription
 1
@@ -1517,22 +1482,15 @@ présente loi.
 Art. 58a * Règlements communaux
 1
 Les communes sans corporation de digues édictent les règlements nécessaires à l'organisation et à l'exécution de l'obligation d'aménager les eaux.
-3)
-
-RS 281.1
-
-31
 2
-
-751.11
 
 Les règlements communaux ne requièrent pas l'approbation du canton.
 
 3
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie élabore des règlements-types, conseille les communes lorsqu'elles
-édictent des règlements et examine ces derniers. *
+Le service compétent de la Direction des travaux publics et des transports
+élabore des règlements-types, conseille les communes lorsqu'elles édictent
+des règlements et examine ces derniers. *
 
 7.2 Dispositions transitoires
 Art. 59
@@ -1545,10 +1503,15 @@ par analogie des articles 29 et 32 est réservée.
 
 En ce qui concerne les projets autorisés globalement sous l'ancien droit, le
 service compétent de la Direction des travaux publics, des transports et de
-l'énergie décide si, pour les étapes n'étant pas encore au bénéfice d'une pro messe de subvention cantonale ou fédérale, un plan d'aménagement des eaux
+l'énergie décide si, pour les étapes n'étant pas encore au bénéfice d'une promesse de subvention cantonale ou fédérale, un plan d'aménagement des eaux
 doit être édicté ou une demande de permis d'aménagement des eaux déposée.
 La décision du service compétent de la Direction des travaux publics, des
 transports et de l'énergie ne peut pas être contestée en tant que telle. *
+
+31
+
+751.11
+
 Art. 60
 
 Adaptation des prescriptions dans les communes sans corporation de digues
@@ -1568,11 +1531,6 @@ Adaptation des règlements de syndicats de communes
 Si le règlement d'un syndicat de communes comporte des dispositions
 contraires à la présente loi ou aux prescriptions d'exécution, le syndicat
 l'adapte dans les trois ans à compter de l'entrée en vigueur de la présente loi.
-
-751.11
-
-32
-
 Art. 63
 Droits acquis des concessionnaires
 1
@@ -1592,7 +1550,16 @@ Art. 64a *
 Art. 65
 Entrée en vigueur
 1
-Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi 1).
+Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi17).
+
+17)
+
+1. 1. 1990
+
+751.11
+
+32
+
 Art. 66
 Abrogation de textes législatifs
 1
@@ -1611,38 +1578,40 @@ l'arrêté du Conseil-exécutif du 4 décembre 1956 concernant les corporations 
 Art. 67
 Adaptation de dispositions
 1
-La loi du 9 juin 1985 sur les constructions2) est modifiée comme suit:
+La loi du 9 juin 1985 sur les constructions18) est modifiée comme suit:
 2
 
 A l'article 42, 1er alinéa, lettre h du décret du 10 février 1970 concernant la
-procédure d'octroi du permis de construire 3), l'expression «législation sur la police des constructions hydrauliques» est remplacée par «loi sur l'aménagement
+procédure d'octroi du permis de construire19), l'expression «législation sur la police des constructions hydrauliques» est remplacée par «loi sur l'aménagement
 des eaux».
-
-1)
-2)
-3)
-
-1. 1. 1990
-RSB 721.0
-Abrogé par D du 22. 3. 1994 concernant la procédure d'octroi du permis de construire; RSB
-725.1
-
-33
-
-751.11
-
 3
 
-L'article premier, 3e alinéa de la loi du 20 mai 1973 1) sur les communes est libellé comme suit:
+L'article premier, 3e alinéa de la loi du 20 mai 1973 20) sur les communes est libellé comme suit:
 4
 
-La loi du 3 décembre 1950 sur l'utilisation des eaux 2) est modifiée comme
+La loi du 3 décembre 1950 sur l'utilisation des eaux 21) est modifiée comme
 suit:
 
 T1 Dispositions transitoires de la modification du 17.03.2014
 Art. T1-1
 1
 Le Conseil-exécutif édicte les plans directeurs conformément à l'article 16, alinéa 2, dans les dix ans suivant l'entrée en vigueur de la modification.
+
+18)
+
+RSB 721.0
+Abrogé par D du 22. 3. 1994 concernant la procédure d'octroi du permis de construire; RSB
+725.1
+20)
+Abrogée par L du 16. 3. 1998 sur les communes; RSB 170.11
+21)
+RSB 752.41
+19)
+
+33
+
+751.11
+
 2
 
 Les communes déterminent l'espace réservé aux eaux dans les délais fixés
@@ -1661,15 +1630,9 @@ a
 
 Berne, le 14 février 1989
 
-1)
-2)
-
 Au nom du Grand Conseil,
 le président: Schmidlin
 le chancelier: Nuspliger
-
-Abrogée par L du 16. 3. 1998 sur les communes; RSB 170.11
-RSB 752.41
 
 751.11
 
@@ -2387,6 +2350,29 @@ Décision
 17.03.2014
 17.03.2014
 09.06.2016
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 751.11
 Entrée en vigueur
@@ -2411,6 +2397,29 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.04.2017
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Elément
 
@@ -2439,6 +2448,29 @@ Art. 63 al. 1
 Art. 64
 Art. 64a
 Art. 37a al. 4
+Art. 4 al. 3
+Art. 4 al. 4
+Art. 5b al. 3
+Art. 5d al. 2
+Art. 5d al. 3
+Art. 5e al. 1
+Art. 9 al. 4
+Art. 11 al. 2
+Art. 11a al. 1
+Art. 11a al. 2
+Art. 11a al. 3
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 16 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 4
+Art. 19 al. 1
+Art. 19 al. 2
+Art. 20 al. 2, b
+Art. 21 al. 2
+Art. 23 al. 1
+Art. 23 al. 3
 
 modifié
 modifié
@@ -2460,6 +2492,29 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 14-89
@@ -2483,10 +2538,303 @@ modifié
 14-89
 14-89
 17-008
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+
+751.11
+Décision
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+
+38
+Entrée en vigueur
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 24 al. 4
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 25 al. 6
+Art. 27 al. 1
+Art. 27 al. 3
+Art. 28 al. 3
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 30 al. 3
+Art. 31 al. 4
+Art. 31 al. 5
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 37b al. 2
+Art. 37c al. 1
+Art. 38 al. 1
+Art. 39 al. 4
+Art. 39 al. 5
+Art. 40 al. 1
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 44 al. 1
+Art. 44 al. 3
+Art. 44 al. 4
+Art. 45 al. 1
+Art. 45 al. 2
+Art. 45 al. 3
+Art. 45 al. 4
+Art. 45 al. 5
+Art. 45 al. 6
+Art. 46 al. 1
+Art. 46 al. 2, c
+Art. 46 al. 2, d
+Art. 46 al. 3
+Art. 47 al. 1
+Art. 47 al. 4
+Art. 48 al. 3
+Art. 49 al. 1
+Art. 49 al. 3
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+
+39
+Décision
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+
+751.11
+Entrée en vigueur
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 50 al. 2
+Art. 51 al. 1
+Art. 52 al. 2
+Art. 58a al. 3
+
+modifié
+modifié
+modifié
+modifié
+
+20-065
+20-065
+20-065
+20-065
 
 751.11
 
-38
+40
 
 Tableau des modifications par disposition
 Elément
@@ -2497,6 +2845,8 @@ Texte législatif
 Art. 1 al. 2
 Art. 4 al. 2
 Art. 4 al. 3
+Art. 4 al. 3
+Art. 4 al. 4
 Art. 4 al. 4
 Art. 4a
 Art. 4a
@@ -2505,9 +2855,13 @@ Art. 5a
 Art. 5a
 Titre 1a
 Art. 5b
+Art. 5b al. 3
 Art. 5c
 Art. 5d
+Art. 5d al. 2
+Art. 5d al. 3
 Art. 5e
+Art. 5e al. 1
 Art. 5f
 Art. 5g
 Art. 6 al. 3
@@ -2523,23 +2877,19 @@ Art. 9 al. 3, a
 Art. 9 al. 3, b
 Art. 9 al. 3, c
 Art. 9 al. 4
+Art. 9 al. 4
+Art. 11 al. 2
 Art. 11 al. 2
 Art. 11 al. 2
 Art. 11 al. 3
-Art. 11 al. 3
-Art. 11a
-Art. 12 al. 2
-Art. 12 al. 3
-Art. 12 al. 3
-Art. 14a
-Art. 15
-Art. 16
 
 14.02.1989
 17.03.2014
 02.05.1995
 17.03.2014
+24.06.2020
 17.03.2014
+24.06.2020
 28.01.2009
 17.03.2014
 28.01.2009
@@ -2547,9 +2897,13 @@ Art. 16
 28.01.2009
 17.03.2014
 17.03.2014
+24.06.2020
 17.03.2014
 17.03.2014
+24.06.2020
+24.06.2020
 17.03.2014
+24.06.2020
 17.03.2014
 17.03.2014
 17.03.2014
@@ -2565,24 +2919,20 @@ Art. 16
 02.05.1995
 17.03.2014
 17.03.2014
+24.06.2020
 10.11.1993
 10.04.2008
+24.06.2020
 10.11.1993
-17.03.2014
-17.03.2014
-10.11.1993
-10.11.1993
-10.04.2008
-17.03.2014
-17.03.2014
-17.03.2014
 
 Entrée en vigueur
 01.01.1990
 01.01.2015
 01.01.1996
 01.01.2015
+01.08.2020
 01.01.2015
+01.08.2020
 01.09.2009
 01.01.2015
 01.09.2009
@@ -2590,9 +2940,13 @@ Entrée en vigueur
 01.09.2009
 01.01.2015
 01.01.2015
+01.08.2020
 01.01.2015
 01.01.2015
+01.08.2020
+01.08.2020
 01.01.2015
+01.08.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2608,17 +2962,11 @@ Entrée en vigueur
 01.01.1996
 01.01.2015
 01.01.2015
+01.08.2020
 01.01.1994
 01.01.2009
+01.08.2020
 01.01.1994
-01.01.2015
-01.01.2015
-01.01.1994
-01.01.1994
-01.01.2009
-01.01.2015
-01.01.2015
-01.01.2015
 
 Modification
 
@@ -2629,6 +2977,8 @@ modifié
 abrogé
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -2636,13 +2986,17 @@ introduit
 titre modifié
 introduit
 introduit
-introduit
-introduit
-introduit
+modifié
 introduit
 introduit
 modifié
 modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2657,12 +3011,6 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 
@@ -2670,7 +3018,9 @@ modifié
 14-89
 95-75
 14-89
+20-065
 14-89
+20-065
 09-64
 14-89
 09-64
@@ -2678,9 +3028,13 @@ modifié
 09-64
 14-89
 14-89
+20-065
 14-89
 14-89
+20-065
+20-065
 14-89
+20-065
 14-89
 14-89
 14-89
@@ -2696,493 +3050,11 @@ modifié
 95-75
 14-89
 14-89
+20-065
 1993 d 696 | f 714
 08-109
+20-065
 1993 d 696 | f 714
-14-89
-14-89
-1993 d 696 | f 714
-1993 d 696 | f 714
-08-109
-14-89
-14-89
-14-89
-
-39
-
-751.11
-
-Elément
-
-Décision
-
-Art. 16 al. 1
-Art. 17 al. 2, a
-Art. 17 al. 2, e
-Art. 17 al. 2, g
-Art. 17 al. 2, l
-Art. 17 al. 2, m
-Art. 17 al. 2, n
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 18 al. 4
-Art. 19 al. 1
-Art. 19 al. 2
-Art. 20 al. 2, b
-Art. 21 al. 2
-Art. 21 al. 2
-Art. 23 al. 1
-Art. 23 al. 3
-Art. 24 al. 2, a
-Art. 24 al. 2, b
-Art. 24 al. 2, c
-Art. 24 al. 4
-Art. 25 al. 3
-Art. 25 al. 3
-Art. 25 al. 4
-Art. 25 al. 6
-Art. 25 al. 6
-Art. 27 al. 1
-Art. 27 al. 3
-Art. 28 al. 3
-Art. 29 al. 1
-Art. 29 al. 2
-Art. 30 al. 3
-Art. 31 al. 4
-Art. 31 al. 4
-Art. 31 al. 5
-Art. 32 al. 1
-Art. 33 al. 1
-Art. 34 al. 1
-Art. 34 al. 1
-Art. 35 al. 2
-Art. 35 al. 2
-Art. 35 al. 4
-Art. 35 al. 5
-
-28.03.2006
-17.03.2014
-17.03.2014
-17.03.2014
-17.03.2014
-17.03.2014
-17.03.2014
-28.03.2006
-28.03.2006
-10.04.2008
-17.03.2014
-28.03.2006
-28.03.2006
-28.03.2006
-07.06.2001
-28.03.2006
-28.03.2006
-28.03.2006
-10.04.2008
-28.01.2009
-07.06.2001
-28.03.2006
-28.03.2006
-10.04.2008
-10.04.2008
-17.09.1992
-10.04.2008
-28.03.2006
-28.03.2006
-10.04.2008
-10.04.2008
-10.04.2008
-28.03.2006
-17.09.1992
-28.03.2006
-17.03.2014
-28.03.2006
-28.03.2006
-28.03.2006
-17.03.2014
-07.06.2001
-17.03.2014
-17.03.2014
-02.05.1995
-
-Entrée en vigueur
-01.01.2010
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2010
-01.01.2010
-01.01.2009
-01.01.2015
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2002
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2009
-01.09.2009
-01.01.2002
-01.01.2010
-01.01.2010
-01.01.2009
-01.01.2009
-15.12.1992
-01.01.2009
-01.01.2010
-01.01.2010
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-15.12.1992
-01.01.2010
-01.01.2015
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2015
-01.01.2002
-01.01.2015
-01.01.2015
-01.01.1996
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-
-08-134, 09-90
-14-89
-14-89
-14-89
-14-89
-14-89
-14-89
-08-134, 09-90
-08-134, 09-90
-08-109
-14-89
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-01-87
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-08-109
-09-64
-01-87
-08-134, 09-90
-08-134, 09-90
-08-109
-08-109
-1992 d 332 | f 346
-08-109
-08-134, 09-90
-08-134, 09-90
-08-109
-08-109
-08-109
-08-134, 09-90
-1992 d 332 | f 346
-08-134, 09-90
-14-89
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-14-89
-01-87
-14-89
-14-89
-95-75
-
-751.11
-
-40
-
-Elément
-
-Décision
-
-Art. 36
-Art. 37
-Art. 37
-Art. 37a
-Art. 37a al. 4
-Art. 37b
-Art. 37c
-Art. 38
-Art. 38
-Art. 38a
-Art. 39 al. 4
-Art. 39 al. 5
-Art. 40
-Art. 40 al. 1
-Art. 41
-Art. 42
-Art. 43 al. 1
-Art. 43 al. 1
-Art. 43 al. 2
-Art. 43 al. 2
-Art. 43 al. 4
-Art. 44 al. 1
-Art. 44 al. 3
-Art. 44 al. 4
-Art. 44 al. 4
-Art. 45 al. 1
-Art. 45 al. 2
-Art. 45 al. 2
-Art. 45 al. 3
-Art. 45 al. 4
-Art. 45 al. 5
-Art. 45 al. 6
-Art. 46 al. 1
-Art. 46 al. 2, c
-Art. 46 al. 2, d
-Art. 47 al. 1
-Art. 47 al. 1
-Art. 47 al. 2
-Art. 47 al. 3
-Art. 47 al. 4
-Art. 47 al. 4
-Art. 48 al. 1
-Art. 48 al. 1
-Art. 48 al. 3
-
-17.03.2014
-02.05.1995
-17.03.2014
-17.03.2014
-09.06.2016
-17.03.2014
-17.03.2014
-02.05.1995
-17.03.2014
-17.03.2014
-28.03.2006
-17.03.2014
-17.03.2014
-02.05.1995
-17.03.2014
-17.03.2014
-29.10.1997
-28.03.2006
-24.03.1993
-28.03.2006
-29.10.1997
-28.03.2006
-28.03.2006
-24.03.1993
-28.03.2006
-28.03.2006
-17.09.1992
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
-24.03.1993
-28.03.2006
-28.03.2006
-28.03.2006
-29.10.1997
-28.03.2006
-29.10.1997
-29.10.1997
-29.10.1997
-28.03.2006
-28.01.2009
-17.03.2014
-17.03.2014
-
-Entrée en vigueur
-01.01.2015
-01.01.1996
-01.01.2015
-01.01.2015
-01.04.2017
-01.01.2015
-01.01.2015
-01.01.1996
-01.01.2015
-01.01.2015
-01.01.2010
-01.01.2015
-01.01.2015
-01.01.1996
-01.01.2015
-01.01.2015
-01.01.1998
-01.01.2010
-01.01.1993
-01.01.2010
-01.01.1998
-01.01.2010
-01.01.2010
-01.01.1993
-01.01.2010
-01.01.2010
-15.12.1992
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.1993
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.1998
-01.01.2010
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.2010
-01.09.2009
-01.01.2015
-01.01.2015
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-
-14-89
-95-75
-14-89
-14-89
-17-008
-14-89
-14-89
-95-75
-14-89
-14-89
-08-134, 09-90
-14-89
-14-89
-95-75
-14-89
-14-89
-97-100
-08-134, 09-90
-1993 d 247 | f 260
-08-134, 09-90
-97-100
-08-134, 09-90
-08-134, 09-90
-1993 d 247 | f 260
-08-134, 09-90
-08-134, 09-90
-1992 d 332 | f 346
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-1993 d 247 | f 260
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-97-100
-08-134, 09-90
-97-100
-97-100
-97-100
-08-134, 09-90
-09-64
-14-89
-14-89
 
 41
 
@@ -3192,69 +3064,376 @@ Elément
 
 Décision
 
-Art. 49 al. 1
-Art. 49 al. 2
-Art. 49 al. 3
-Art. 50 al. 2
-Art. 51
-Art. 51 al. 2
-Art. 52 al. 2
-Art. 52 al. 3
-Art. 52 al. 3
-Art. 53 al. 1
-Art. 55 al. 2
-Art. 56
-Art. 58a
-Art. 58a al. 3
-Art. 58a al. 3
-Art. 59 al. 2
-Art. 63 al. 1
-Art. 63 al. 1
-Art. 64
-Art. 64 al. 1
-Art. 64a
+Art. 11 al. 3
+Art. 11a
+Art. 11a al. 1
+Art. 11a al. 2
+Art. 11a al. 3
+Art. 12 al. 2
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 12 al. 3
+Art. 12 al. 3
+Art. 14a
+Art. 15
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 1
+Art. 17 al. 2, a
+Art. 17 al. 2, e
+Art. 17 al. 2, g
+Art. 17 al. 2, l
+Art. 17 al. 2, m
+Art. 17 al. 2, n
+Art. 18 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 18 al. 4
+Art. 19 al. 1
+Art. 19 al. 1
+Art. 19 al. 2
+Art. 19 al. 2
+Art. 20 al. 2, b
+Art. 20 al. 2, b
+Art. 21 al. 2
+Art. 21 al. 2
+Art. 21 al. 2
+Art. 23 al. 1
+Art. 23 al. 1
+Art. 23 al. 3
+Art. 23 al. 3
+Art. 24 al. 2, a
+Art. 24 al. 2, b
+Art. 24 al. 2, c
 
+17.03.2014
+17.03.2014
+24.06.2020
+24.06.2020
+24.06.2020
+10.11.1993
+24.06.2020
+10.11.1993
+10.04.2008
+24.06.2020
 17.03.2014
 17.03.2014
 17.03.2014
 28.03.2006
+24.06.2020
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
 10.04.2008
 17.03.2014
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+07.06.2001
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
 10.04.2008
-02.05.1995
-10.04.2008
-10.04.2008
-14.12.2004
 28.01.2009
-02.05.1995
-29.10.1997
-29.10.1997
-29.10.1997
+07.06.2001
+
+Entrée en vigueur
+01.01.2015
+01.01.2015
+01.08.2020
+01.08.2020
+01.08.2020
+01.01.1994
+01.08.2020
+01.01.1994
+01.01.2009
+01.08.2020
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2010
+01.08.2020
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2009
+01.01.2015
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2002
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2009
+01.09.2009
+01.01.2002
+
+Modification
+
+Référence ROB
+
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+14-89
+14-89
+20-065
+20-065
+20-065
+1993 d 696 | f 714
+20-065
+1993 d 696 | f 714
+08-109
+20-065
+14-89
+14-89
+14-89
+08-134, 09-90
+20-065
+14-89
+14-89
+14-89
+14-89
+14-89
+14-89
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-109
+14-89
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+01-87
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-109
+09-64
+01-87
+
+751.11
+
+42
+
+Elément
+
+Décision
+
+Art. 24 al. 4
+Art. 24 al. 4
+Art. 25 al. 3
+Art. 25 al. 3
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 25 al. 4
+Art. 25 al. 6
+Art. 25 al. 6
+Art. 25 al. 6
+Art. 27 al. 1
+Art. 27 al. 1
+Art. 27 al. 3
+Art. 27 al. 3
+Art. 28 al. 3
+Art. 28 al. 3
+Art. 29 al. 1
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 29 al. 2
+Art. 30 al. 3
+Art. 30 al. 3
+Art. 31 al. 4
+Art. 31 al. 4
+Art. 31 al. 4
+Art. 31 al. 5
+Art. 31 al. 5
+Art. 32 al. 1
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 34 al. 1
+Art. 34 al. 1
+Art. 35 al. 2
+Art. 35 al. 2
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 35 al. 4
+Art. 35 al. 5
+Art. 36
+Art. 37
+Art. 37
+
+28.03.2006
+24.06.2020
+28.03.2006
+10.04.2008
+24.06.2020
+10.04.2008
+24.06.2020
+17.09.1992
+10.04.2008
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+10.04.2008
+24.06.2020
+10.04.2008
+24.06.2020
+10.04.2008
+24.06.2020
+28.03.2006
+24.06.2020
+17.09.1992
+28.03.2006
+24.06.2020
+17.03.2014
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+17.03.2014
+24.06.2020
 07.06.2001
 17.03.2014
+24.06.2020
+24.06.2020
+17.03.2014
+24.06.2020
+02.05.1995
 17.03.2014
 02.05.1995
 17.03.2014
 
 Entrée en vigueur
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2010
+01.08.2020
 01.01.2010
 01.01.2009
+01.08.2020
+01.01.2009
+01.08.2020
+15.12.1992
+01.01.2009
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2009
+01.08.2020
+01.01.2009
+01.08.2020
+01.01.2009
+01.08.2020
+01.01.2010
+01.08.2020
+15.12.1992
+01.01.2010
+01.08.2020
 01.01.2015
-01.01.2009
-01.01.1996
-01.01.2009
-01.01.2009
-01.01.2007
-01.09.2009
-01.01.1996
-01.01.1998
-01.01.1998
-01.01.1998
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.01.2015
+01.08.2020
 01.01.2002
 01.01.2015
+01.08.2020
+01.08.2020
+01.01.2015
+01.08.2020
+01.01.1996
 01.01.2015
 01.01.1996
 01.01.2015
@@ -3275,7 +3454,27 @@ modifié
 modifié
 modifié
 modifié
-introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3284,14 +3483,519 @@ modifié
 modifié
 modifié
 abrogé
+modifié
+modifié
+modifié
 
-14-89
-14-89
-14-89
+08-134, 09-90
+20-065
 08-134, 09-90
 08-109
+20-065
+08-109
+20-065
+1992 d 332 | f 346
+08-109
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-109
+20-065
+08-109
+20-065
+08-109
+20-065
+08-134, 09-90
+20-065
+1992 d 332 | f 346
+08-134, 09-90
+20-065
+14-89
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+14-89
+20-065
+01-87
+14-89
+20-065
+20-065
+14-89
+20-065
+95-75
+14-89
+95-75
+14-89
+
+43
+
+751.11
+
+Elément
+
+Décision
+
+Art. 37a
+Art. 37a al. 4
+Art. 37b
+Art. 37b al. 2
+Art. 37c
+Art. 37c al. 1
+Art. 38
+Art. 38
+Art. 38 al. 1
+Art. 38a
+Art. 39 al. 4
+Art. 39 al. 4
+Art. 39 al. 5
+Art. 39 al. 5
+Art. 40
+Art. 40 al. 1
+Art. 40 al. 1
+Art. 41
+Art. 42
+Art. 43 al. 1
+Art. 43 al. 1
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 43 al. 2
+Art. 43 al. 2
+Art. 43 al. 4
+Art. 44 al. 1
+Art. 44 al. 1
+Art. 44 al. 3
+Art. 44 al. 3
+Art. 44 al. 4
+Art. 44 al. 4
+Art. 44 al. 4
+Art. 45 al. 1
+Art. 45 al. 1
+Art. 45 al. 2
+Art. 45 al. 2
+Art. 45 al. 2
+Art. 45 al. 3
+Art. 45 al. 3
+Art. 45 al. 4
+Art. 45 al. 4
+Art. 45 al. 5
+Art. 45 al. 5
+
+17.03.2014
+09.06.2016
+17.03.2014
+24.06.2020
+17.03.2014
+24.06.2020
+02.05.1995
+17.03.2014
+24.06.2020
+17.03.2014
+28.03.2006
+24.06.2020
+17.03.2014
+24.06.2020
+17.03.2014
+02.05.1995
+24.06.2020
+17.03.2014
+17.03.2014
+29.10.1997
+28.03.2006
+24.06.2020
+24.03.1993
+28.03.2006
+24.06.2020
+29.10.1997
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+24.03.1993
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+17.09.1992
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+
+Entrée en vigueur
+01.01.2015
+01.04.2017
+01.01.2015
+01.08.2020
+01.01.2015
+01.08.2020
+01.01.1996
+01.01.2015
+01.08.2020
+01.01.2015
+01.01.2010
+01.08.2020
+01.01.2015
+01.08.2020
+01.01.2015
+01.01.1996
+01.08.2020
+01.01.2015
+01.01.2015
+01.01.1998
+01.01.2010
+01.08.2020
+01.01.1993
+01.01.2010
+01.08.2020
+01.01.1998
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.1993
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+15.12.1992
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+14-89
+17-008
+14-89
+20-065
+14-89
+20-065
+95-75
+14-89
+20-065
+14-89
+08-134, 09-90
+20-065
+14-89
+20-065
+14-89
+95-75
+20-065
+14-89
+14-89
+97-100
+08-134, 09-90
+20-065
+1993 d 247 | f 260
+08-134, 09-90
+20-065
+97-100
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+1993 d 247 | f 260
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+1992 d 332 | f 346
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+
+751.11
+
+44
+
+Elément
+
+Décision
+
+Art. 45 al. 6
+Art. 45 al. 6
+Art. 46 al. 1
+Art. 46 al. 1
+Art. 46 al. 2, c
+Art. 46 al. 2, c
+Art. 46 al. 2, d
+Art. 46 al. 2, d
+Art. 46 al. 3
+Art. 47 al. 1
+Art. 47 al. 1
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 47 al. 3
+Art. 47 al. 4
+Art. 47 al. 4
+Art. 47 al. 4
+Art. 48 al. 1
+Art. 48 al. 1
+Art. 48 al. 3
+Art. 48 al. 3
+Art. 49 al. 1
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 3
+Art. 50 al. 2
+Art. 50 al. 2
+Art. 51
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 52 al. 2
+Art. 52 al. 2
+Art. 52 al. 3
+Art. 52 al. 3
+Art. 53 al. 1
+Art. 55 al. 2
+Art. 56
+Art. 58a
+Art. 58a al. 3
+Art. 58a al. 3
+Art. 58a al. 3
+Art. 59 al. 2
+Art. 63 al. 1
+
+24.03.1993
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+24.06.2020
+29.10.1997
+28.03.2006
+24.06.2020
+29.10.1997
+29.10.1997
+29.10.1997
+28.03.2006
+24.06.2020
+28.01.2009
+17.03.2014
+17.03.2014
+24.06.2020
+17.03.2014
+24.06.2020
+17.03.2014
+17.03.2014
+24.06.2020
+28.03.2006
+24.06.2020
+10.04.2008
+24.06.2020
+17.03.2014
+10.04.2008
+24.06.2020
+02.05.1995
+10.04.2008
+10.04.2008
+14.12.2004
+28.01.2009
+02.05.1995
+29.10.1997
+29.10.1997
+24.06.2020
+29.10.1997
+07.06.2001
+
+Entrée en vigueur
+01.01.1993
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.08.2020
+01.01.1998
+01.01.2010
+01.08.2020
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2010
+01.08.2020
+01.09.2009
+01.01.2015
+01.01.2015
+01.08.2020
+01.01.2015
+01.08.2020
+01.01.2015
+01.01.2015
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2009
+01.08.2020
+01.01.2015
+01.01.2009
+01.08.2020
+01.01.1996
+01.01.2009
+01.01.2009
+01.01.2007
+01.09.2009
+01.01.1996
+01.01.1998
+01.01.1998
+01.08.2020
+01.01.1998
+01.01.2002
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+
+1993 d 247 | f 260
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+20-065
+97-100
+08-134, 09-90
+20-065
+97-100
+97-100
+97-100
+08-134, 09-90
+20-065
+09-64
+14-89
+14-89
+20-065
+14-89
+20-065
+14-89
+14-89
+20-065
+08-134, 09-90
+20-065
+08-109
+20-065
 14-89
 08-109
+20-065
 95-75
 08-109
 08-109
@@ -3300,8 +4004,43 @@ abrogé
 95-73
 97-100
 97-100
+20-065
 97-100
 01-87
+
+45
+
+751.11
+
+Elément
+
+Décision
+
+Art. 63 al. 1
+Art. 64
+Art. 64 al. 1
+Art. 64a
+
+17.03.2014
+17.03.2014
+02.05.1995
+17.03.2014
+
+Entrée en vigueur
+01.01.2015
+01.01.2015
+01.01.1996
+01.01.2015
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+abrogé
+
 14-89
 14-89
 95-75

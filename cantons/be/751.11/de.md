@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.11"
 title: "Gesetz über Gewässerunterhalt und Wasserbau"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/107099/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/242565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20297"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über Gewässerunterhalt und Wasserbau (Wasserbaugesetz, WBG)
-vom 14.02.1989 (Stand 01.04.2017)
+vom 14.02.1989 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -29,7 +29,8 @@ Gegenstand dieses Gesetzes sind der Unterhalt der Gewässer und der
 Wasserbau.
 2
 
-Der Wasserbau umfasst den passiven und den aktiven Hochwasserschutz sowie die Revitalisierung. *
+Der Wasserbau umfasst den passiven und den aktiven Hochwasserschutz
+sowie die Revitalisierung. *
 3
 
 Das Gesetz ordnet ferner die Wasserbaupolizei.
@@ -71,15 +72,12 @@ andern Gesetz.
 
 3
 
-Die Bau-, Verkehrs- und Energiedirektion reguliert die Wasserführung der
-Aare unterhalb des Brienzersees bis Murgenthal und den Wasserstand des Brienzer-, Thuner- und Bielersees. Mit Ausnahme des Regulierreglements für die
-II. Juragewässerkorrektion werden die Regulierreglemente als kantonaler
-Wasserbauplan erlassen. *
+Die Bau- und Verkehrsdirektion reguliert die Wasserführung der Aare unterhalb des Brienzersees bis Murgenthal und den Wasserstand des Brienzer-,
+Thuner- und Bielersees. Mit Ausnahme des Regulierreglements für die II. Juragewässerkorrektion werden die Regulierreglemente als kantonaler Wasserbauplan erlassen. *
 4
 
-Soweit ein Vorhaben nach Absatz 1–3 Wasserbau im Sinne von Artikel 7 dieses Gesetzes darstellt, sind auch die Grundsätze des Artikels 15 zu beachten.
-Die anderen zuständigen Behörden holen die Amts- und Fachberichte sowie
-für die Einleitung in den Vorfluter die Zustimmung der kantonalen Bau-, Verkehrs- und Energiedirektion ein. *
+Soweit ein Vorhaben nach den Absätzen 1 bis 3 Wasserbau im Sinne von Artikel 7 dieses Gesetzes darstellt, sind auch die Grundsätze des Artikels 15 zu
+beachten. Die anderen zuständigen Behörden holen die Amts- und Fachberichte sowie für die Einleitung in den Vorfluter die Zustimmung der Bau- und Verkehrsdirektion ein. *
 Art. 4a *
 Gewässer mit erhöhtem Koordinationsbedarf
 1
@@ -129,7 +127,7 @@ die minimale Breite des Gewässerraums 30 Meter plus die Breite der bestehenden 
 3
 
 Die Gemeinden können in der baurechtlichen Grundordnung oder in Überbauungsordnungen festlegen, welche Teile des Gewässerraums im Sinne des
-Bundesrechts dicht überbaut sind. Fehlt diese Festlegung, entscheidet die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion im Baubewilligungsverfahren, ob ein Gebiet dicht überbaut ist.
+Bundesrechts dicht überbaut sind. Fehlt diese Festlegung, entscheidet die zuständige Stelle der Direktion für Inneres und Justiz im Baubewilligungsverfahren, ob ein Gebiet dicht überbaut ist. *
 4
 
 Für die Nutzung des Gewässerraums sind das Bundesrecht und Artikel 11
@@ -156,11 +154,11 @@ BSG 721.0
 
 2
 
-Die Bau-, Verkehrs- und Energiedirektion kann verlangen, dass die für den
-Wasserbau notwendigen Landumlegungen durchgeführt werden. Ihr Begehren
-stellt einen wichtigen Grund im Sinne von Artikel 8 Absatz 1 des Gesetzes vom
-16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen
-(VBWG)2) für die Durchführung eines Unternehmens von Amtes wegen dar.
+Die Bau- und Verkehrsdirektion kann verlangen, dass die für den Wasserbau
+notwendigen Landumlegungen durchgeführt werden. Ihr Begehren stellt einen
+wichtigen Grund im Sinne von Artikel 8 Absatz 1 des Gesetzes vom 16. Juni
+1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)2) für
+die Durchführung eines Unternehmens von Amtes wegen dar. *
 3
 
 a
@@ -168,7 +166,7 @@ b
 
 c
 
-Die Bau-, Verkehrs- und Energiedirektion kann verlangen, dass
+Die Bau- und Verkehrsdirektion kann verlangen, dass *
 Grundstücke des Gemeinwesens einzuwerfen sind,
 von den einbezogenen Grundstückflächen angemessene Abzüge zu machen sind und daraus das für den Wasserbau erforderliche Land vom
 Landumlegungsunternehmen gegen Ersatz des Verkehrswertes zur Verfügung zu stellen ist,
@@ -178,9 +176,7 @@ Entschädigung angerechnet werden.
 Art. 5e *
 2 Vorzeitige Besitzeinweisung
 1
-Wenn mit dem Wasserbau begonnen werden muss, bevor das Umlegungsverfahren abgeschlossen ist, kann die Bau-, Verkehrs- und Energiedirektion die
-vorzeitige Besitzeinweisung verlangen. Vor dem Entscheid hören die Umlegungsorgane die Betroffenen an und treffen die für die Bewertung des Landes
-erforderlichen Anordnungen.
+Wenn mit dem Wasserbau begonnen werden muss, bevor das Umlegungsverfahren abgeschlossen ist, kann die Bau- und Verkehrsdirektion die vorzeitige Besitzeinweisung verlangen. Vor dem Entscheid hören die Umlegungsorgane die Betroffenen an und treffen die für die Bewertung des Landes erforderlichen Anordnungen. *
 Art. 5f *
 3 Kosten
 1
@@ -191,8 +187,7 @@ alle Kosten zulasten des Wasserbaus.
 Art. 5g *
 Bestimmung der Enteignungsentschädigung
 1
-Wird die Verpflichtung zur Abtretung oder Beschränkung des Grundeigentums
-von den Betroffenen nach Art und Umfang anerkannt, so kann die Enteignungsschätzungskommission zur Bestimmung der Entschädigung angerufen
+Wird die Verpflichtung zur Abtretung oder Beschränkung des Grundeigentums von den Betroffenen nach Art und Umfang anerkannt, so kann die Enteignungsschätzungskommission zur Bestimmung der Entschädigung angerufen
 werden, auch wenn kein rechtskräftiger Wasserbauplan vorliegt.
 
 2)
@@ -239,7 +234,7 @@ Art. 7 *
 Wasserbau
 1
 Wo ein Gewässer Personen oder erhebliche Sachwerte ernsthaft gefährdet
-und die Gefahr durch Unterhalts- oder Planungsmassnahmen nicht abgewendet werden kann, sind unter Beachtung der Planungsgrundsätze (Art. 15) ge eignete Massnahmen zu treffen.
+und die Gefahr durch Unterhalts- oder Planungsmassnahmen nicht abgewendet werden kann, sind unter Beachtung der Planungsgrundsätze (Art. 15) geeignete Massnahmen zu treffen.
 2
 
 a
@@ -292,21 +287,16 @@ revitalisieren. Der Kanton erarbeitet die notwendigen Planungsgrundlagen.
 Art. 9
 Begriff und Träger
 1
-Die Wasserbaupflicht umfasst die Pflicht zum Gewässerunterhalt, zum aktiven
-Hochwasserschutz und zur Revitalisierung. *
+Die Wasserbaupflicht umfasst die Pflicht zum Gewässerunterhalt, zum aktiven Hochwasserschutz und zur Revitalisierung. *
 2
 
 Sie obliegt
 
-a*
-
-bei Fliessgewässern der Gemeinde; vorbehalten bleibt die Wasserbaupflicht des Kantons (Abs. 3) und des Konzessionärs (Abs. 4 und 5),
+a * bei Fliessgewässern der Gemeinde; vorbehalten bleibt die Wasserbaupflicht des Kantons (Abs. 3) und des Konzessionärs (Abs. 4 und 5),
 b * Seen dem Eigentümer oder Baurechtsinhaber des Ufergrundstücks (Seeanstösser), wobei die Revitalisierungen Aufgabe der Gemeinden sind.
 3
 Der Kanton trägt die Wasserbaupflicht *
-a*
-
-wo eine Kantonsstrasse unmittelbar am Gewässer liegt oder es überquert,
+a * wo eine Kantonsstrasse unmittelbar am Gewässer liegt oder es überquert,
 
 7
 
@@ -318,7 +308,7 @@ c * der Aare ab Räterichsboden.
 Die Konzessionsbehörde kann dem Konzessionär bei der Erteilung eines
 Wasserkraftrechtes die Wasserbaupflicht ganz oder teilweise übertragen. Das
 Verfahren richtet sich nach dem Wassernutzungsgesetz. Die Konzessionsbehörde hört die Gemeinde an und holt den Fachbericht der zuständigen Stelle
-der Bau-, Verkehrs- und Energiedirektion ein. *
+der Bau- und Verkehrsdirektion ein. *
 5
 
 Die Kleinkraftwerke mit einer Bruttoleistung von weniger als 300 Kilowatt sind
@@ -346,11 +336,11 @@ Gemeindeverbände
 Mehrere Gemeinden oder Schwellenkorporationen können sich zur Betreuung der Gewässer zu einem Gemeindeverband zusammenschliessen.
 2
 
-Soweit dieses Gesetz nichts anderes bestimmt, richten sich Bildung, Änderung, Auflösung und Organisation des Gemeindeverbandes nach den Bestimmungen des Gemeindegesetzes1). Die zuständige Stelle der Bau-, Verkehrsund Energiedirektion genehmigt das Reglement des Verbandes, nachdem sie
-den Mitbericht der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion eingeholt hat. *
+Soweit dieses Gesetz nichts anderes bestimmt, richten sich Bildung, Änderung, Auflösung und Organisation des Gemeindeverbandes nach den Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG) 3). Die zuständige
+Stelle der Bau- und Verkehrsdirektion genehmigt das Reglement des Verbandes, nachdem sie den Mitbericht der zuständigen Stelle der Direktion für Inneres und Justiz eingeholt hat. *
 3
 
-1)
+3)
 
 …*
 
@@ -363,13 +353,13 @@ BSG 170.11
 Art. 11a * Zusammenarbeit bei Gewässern mit Gewässerrichtplan
 1
 Den Gemeinden im Perimeter eines Gewässerrichtplans nach Artikel 16 kann
-die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion auf Antrag einer
-Gemeinde, einer Schwellenkorporation oder von Amtes wegen eine Frist ansetzen, um die Grundlagen zu einer tauglichen Form der Zusammenarbeit auszuarbeiten.
+die zuständige Stelle der Bau- und Verkehrsdirektion auf Antrag einer Gemeinde, einer Schwellenkorporation oder von Amtes wegen eine Frist ansetzen, um
+die Grundlagen zu einer tauglichen Form der Zusammenarbeit auszuarbeiten. *
 2
 
-Wird der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion innert
-Frist nicht ein tauglicher Zusammenarbeitsvertrag oder ein taugliches Reglement vorgelegt, kann die Bau-, Verkehrs- und Energiedirektion die Gemeinden
-zur Zusammenarbeit verpflichten. Sie bestimmt
+Wird der zuständigen Stelle der Bau- und Verkehrsdirektion innert Frist nicht
+ein tauglicher Zusammenarbeitsvertrag oder ein taugliches Reglement vorgelegt, kann die Bau- und Verkehrsdirektion die Gemeinden zur Zusammenarbeit
+verpflichten. Sie bestimmt *
 a
 b
 c
@@ -378,9 +368,8 @@ die Gemeinden, die an der Zusammenarbeit beteiligt sind,
 den Inhalt und die Rechtsform der Zusammenarbeit,
 die Grundzüge der Organisation und der Finanzierung.
 3
-Die Bau-, Verkehrs- und Energiedirektion holt den Fachbericht der Justiz-,
-Gemeinde- und Kirchendirektion ein. Die Mitwirkung der Gemeinden ist
-gewährleistet.
+Die Bau- und Verkehrsdirektion holt den Fachbericht der Direktion für Inneres
+und Justiz ein. Die Mitwirkung der Gemeinden ist gewährleistet. *
 Art. 12
 Schwellenkorporation
 1
@@ -395,16 +384,16 @@ die Wasserbauplanung und Projektierung,
 die Ausführung der Projekte oder
 die Finanzierung.
 2
-Die Schwellenkorporation ist eine öffentlich-rechtliche Körperschaft und untersteht dem Gemeindegesetz1), soweit das vorliegende Gesetz oder die Verordnung des Regierungsrates keine abweichenden Vorschriften enthält. Sie ist im
-Bereich der ihr übertragenen Aufgaben autonom. Die Justiz-, Gemeinde- und
-Kirchendirektion führt namentlich die Aufsicht über die Organisation und Finanzverwaltung der Schwellenkorporation. *
+Die Schwellenkorporation ist eine öffentlich-rechtliche Körperschaft und untersteht dem Gemeindegesetz4), soweit das vorliegende Gesetz oder die Verordnung des Regierungsrates keine abweichenden Vorschriften enthält. Sie ist im
+Bereich der ihr übertragenen Aufgaben autonom. Die Direktion für Inneres und
+Justiz führt namentlich die Aufsicht über die Organisation und Finanzverwaltung der Schwellenkorporation. *
 3
 
-Der Regierungsrat regelt das Verfahren zur Gründung neuer und zur Änderung bestehender Schwellenkorporationen. Die zuständige Stelle der Bau-,
-Verkehrs- und Energiedirektion genehmigt die Reglemente nach Anhörung der
-zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion. *
+Der Regierungsrat regelt das Verfahren zur Gründung neuer und zur Änderung bestehender Schwellenkorporationen. Die zuständige Stelle der Bau- und
+Verkehrsdirektion genehmigt die Reglemente nach Anhörung der zuständigen
+Stelle der Direktion für Inneres und Justiz. *
 
-1)
+4)
 
 BSG 170.11
 
@@ -423,13 +412,12 @@ Auf die Interessen des Anstössers ist Rücksicht zu nehmen. Er ist rechtzeitig
 zu informieren.
 3
 
-Wird Schaden angerichtet, haften der Wasserbaupflichtige und der Erfüllungspflichtige solidarisch für Entschädigung. Sie können auch den ursprünglichen
-Zustand wiederherrichten.
+Wird Schaden angerichtet, haften der Wasserbaupflichtige und der Erfüllungspflichtige solidarisch für Entschädigung. Sie können auch den ursprünglichen Zustand wiederherrichten.
 Art. 14
 Verantwortlichkeit
 1
 Die Haftung der Gemeinde, des Gemeindeverbandes und der Schwellenkorporation für Schäden aus unrichtiger Erfüllung oder Vernachlässigung der
-Wasserbaupflicht richtet sich nach dem Gemeindegesetz 1) Die Gemeinde haftet solidarisch mit dem Gemeindeverband oder der Schwellenkorporation.
+Wasserbaupflicht richtet sich nach dem Gemeindegesetz5) Die Gemeinde haftet solidarisch mit dem Gemeindeverband oder der Schwellenkorporation.
 2
 
 Die Haftung des Anstössers und des Eigentümers eines Seeufergrundstücks
@@ -437,7 +425,7 @@ richtet sich nach dem Zivilrecht.
 Art. 14a * Wasserbauwerke auf fremdem Grund
 1
 Wird eine Grundeigentümerin oder ein Grundeigentümer wegen eines
-Wasserbauwerks aus Artikel 58 des Obligationenrechts (OR) 2) ersatzpflichtig,
+Wasserbauwerks aus Artikel 58 des Obligationenrechts (OR)6) ersatzpflichtig,
 kann sie oder er auf die für das Wasserbauwerk zuständigen Wasserbaupflichtigen oder Erfüllungspflichtigen Rückgriff nehmen.
 
 3 Planung, Bau und Unterhalt
@@ -448,8 +436,8 @@ Hochwasserschutz ist in erster Linie mit Gewässerunterhalt und mit Massnahmen d
 ein akzeptables Mass reduziert werden. Die Eignung der Massnahmen ist in
 Bezug auf ihre Auswirkungen auf das Einzugsgebiet zu beurteilen.
 
-1)
-2)
+5)
+6)
 
 BSG 170.11
 SR 220
@@ -495,9 +483,8 @@ die Fruchtfolgeflächen geschont werden.
 Art. 16 *
 Zuständigkeit, Wirkung
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion erarbeitet die
-Grundlagen und entwirft die Konzepte, nach denen die Ziele dieses Gesetzes
-erreicht werden sollen. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion erarbeitet die Grundlagen und entwirft die Konzepte, nach denen die Ziele dieses Gesetzes erreicht
+werden sollen. *
 2
 
 Der Regierungsrat erlässt einen Gewässerrichtplan für die Gewässer mit erhöhtem Koordinationsbedarf, soweit für diese noch keine überkommunale
@@ -526,9 +513,7 @@ Der Gewässerrichtplan zeigt in den Grundzügen, wie in bestimmten Einzugsgebiet
 
 Er kann unter anderem bezeichnen:
 
-a*
-
-den Gewässerraum sowie die Gewässerstrecken und Uferflächen, die in
+a * den Gewässerraum sowie die Gewässerstrecken und Uferflächen, die in
 natürlichem Zustand erhalten, naturnah gestaltet oder revitalisiert werden
 sollen,
 b
@@ -547,9 +532,8 @@ die Massnahmen, die für den Geschiebehaushalt von Bedeutung sind;
 i
 die Gewässerstrecken, an welchen die Wasserbaubewilligung für die Ausführung der Wasserbauwerke genügt (Art. 20 Abs. 2 Buchst. c);
 k
-die Gewässerstrecken und die Wasserbauvorhaben, die unter ein anderes
-kantonales Gesetz fallen, und die zuständige kantonale Direktion (Art. 4,
-Art. 43 Abs. 2);
+die Gewässerstrecken und die Wasserbauvorhaben, die unter ein anderes kantonales Gesetz fallen, und die zuständige kantonale Direktion (Art.
+4, Art. 43 Abs. 2);
 l * Gebiete, in denen bestimmte Formen der Zusammenarbeit anzustreben
 sind,
 m * die Art und Weise der Aufteilung der Kosten unter den Gemeinden,
@@ -564,31 +548,30 @@ Art. 18
 Verfahren zum Erlass des Gewässerrichtplans
 1 Mit verbindlicher Wirkung innerhalb des Kantons
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion entwirft aufgrund der erarbeiteten Grundlagen und Konzepte den Gewässerrichtplan und
-stimmt ihn auf die weiteren raumwirksamen Tätigkeiten ab. Sie arbeitet dabei
-mit den anderen interessierten Stellen im Kanton zusammen. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion entwirft aufgrund der erarbeiteten Grundlagen und Konzepte den Gewässerrichtplan und stimmt ihn
+auf die weiteren raumwirksamen Tätigkeiten ab. Sie arbeitet dabei mit den
+anderen interessierten Stellen im Kanton zusammen. *
 2
 
-Nach Abwicklung des Mitwirkungsverfahrens stellt die Bau-, Verkehrs- und
-Energiedirektion dem Regierungsrat Antrag. *
+Nach Abwicklung des Mitwirkungsverfahrens stellt die Bau- und Verkehrsdirektion dem Regierungsrat Antrag. *
 3
 
 Der Regierungsrat beschliesst kantonal letztinstanzlich über den Gewässerrichtplan. *
 4
 
 Erlässt ein Wasserbauverband oder eine Schwellenkorporation einen Gewässerrichtplan, findet das Verfahren nach Artikel 58 ff. des Baugesetzes vom 9.
-Juni 1985 (BauG)1) sinngemäss Anwendung. Vorprüfungs- und Genehmigungsbehörde ist die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion. *
+Juni 1985 (BauG)7) sinngemäss Anwendung. Vorprüfungs- und Genehmigungsbehörde ist die zuständige Stelle der Bau- und Verkehrsdirektion. *
 Art. 19
 2 Mit verbindlicher Wirkung für Bund und Kantone
 1
-Die Bau-, Verkehrs- und Energiedirektion leitet das Verfahren zur Anpassung
-des kantonalen Richtplans nach dem Bundesgesetz über die Raumplanung
-(Art. 9 Abs. 2 RPG)2) in die Wege, wenn und soweit Aufgaben des Bundes oder
-der Nachbarkantone berührt werden. *
+Die Bau- und Verkehrsdirektion leitet das Verfahren zur Anpassung des
+kantonalen Richtplans nach Artikel 9 Absatz 2 des Bundesgesetzes vom 22.
+Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)8) in die Wege,
+wenn und soweit Aufgaben des Bundes oder der Nachbarkantone berührt werden. *
 2
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion erarbeitet den
-Entwurf und führt das Mitwirkungsverfahren durch. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion erarbeitet den Entwurf
+und führt das Mitwirkungsverfahren durch. *
 
 3.3 Wasserbauplan und Wasserbaubewilligung
 3.3.1 Voraussetzungen
@@ -600,14 +583,13 @@ Die Massnahme, die über den Unterhalt hinaus geht, erfordert einen Wasserbaupla
 
 a
 
-1)
-2)
+7)
+8)
 
 Eine Wasserbaubewilligung genügt,
 wenn die Massnahmen für das Gewässer von geringer wasserbaulicher
 Bedeutung sind, ausser wenn ein Überflutungsgebiet bezeichnet werden
 soll;
-
 BSG 721.0
 SR 700
 
@@ -615,12 +597,7 @@ SR 700
 
 751.11
 
-b*
-
-wenn die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion im
-Einvernehmen mit den zuständigen Stellen der Volkswirtschaftsdirektion
-im konkreten Fall vom Erfordernis eines Wasserbauplanes entbindet, dessen Erlass angesichts der topographischen Vorgaben unverhältnismässig
-wäre. Der Entscheid der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion ist nicht selbstständig anfechtbar;
+b * wenn die zuständige Stelle der Bau- und Verkehrsdirektion im Einvernehmen mit den zuständigen Stellen der Wirtschafts-, Energie- und Umweltdirektion im konkreten Fall vom Erfordernis eines Wasserbauplanes entbindet, dessen Erlass angesichts der topographischen Vorgaben unverhältnismässig wäre. Der Entscheid der zuständigen Stelle der Bau- und Verkehrsdirektion ist nicht selbstständig anfechtbar;
 c
 wo der Gewässerrichtplan für eine bestimmte Gewässerstrecke generell
 vom Erfordernis des Wasserbauplanes entbindet;
@@ -640,13 +617,14 @@ nach Baugesetz.
 Art. 21
 Recht zum Planerlass
 1
-Der Wasserbauplan wird von der Gemeinde, vom Gemeindeverband oder von
-der Schwellenkorporation erlassen.
+Der Wasserbauplan wird von der Gemeinde, vom Gemeindeverband oder
+von der Schwellenkorporation erlassen.
 2
 
-Die Bau-, Verkehrs- und Energiedirektion erlässt den kantonalen Wasserbauplan zur Wahrung gefährdeter regionaler oder kantonaler Interessen, zur Erfüllung der Wasserbaupflicht des Kantons oder als Ersatz des Wasserbauplans
-einer säumigen Gemeinde oder ihres Erfüllungspflichtigen. Der Regierungsrat
-regelt das Verfahren. *
+Die Bau- und Verkehrsdirektion erlässt den kantonalen Wasserbauplan zur
+Wahrung gefährdeter regionaler oder kantonaler Interessen, zur Erfüllung der
+Wasserbaupflicht des Kantons oder als Ersatz des Wasserbauplans einer säumigen Gemeinde oder ihres Erfüllungspflichtigen. Der Regierungsrat regelt das
+Verfahren. *
 Art. 22
 Gegenstand
 1
@@ -672,8 +650,7 @@ Art. 23
 Verfahren
 1 Information und Mitwirkung der Bevölkerung, Vorprüfung
 1
-Die Behörden und Organe ziehen bei der Erarbeitung der Projekte die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion frühzeitig zur Beratung
-bei. *
+Die Behörden und Organe ziehen bei der Erarbeitung der Projekte die zuständige Stelle der Bau- und Verkehrsdirektion frühzeitig zur Beratung bei. *
 2
 
 Sie informieren die Bevölkerung über vorgesehene Wasserbaumassnahmen
@@ -681,8 +658,7 @@ und geben ihr Gelegenheit zur Mitwirkung. Sie können darauf verzichten, wenn
 das Vorhaben Gegenstand des Gewässerrichtplans ist.
 3
 
-Sie übergeben den Entwurf mit dem Bericht über die Mitwirkung der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion. Eine Kopie geht an das
-Regierungsstatthalteramt. *
+Sie übergeben den Entwurf mit dem Bericht über die Mitwirkung der zuständigen Stelle der Bau- und Verkehrsdirektion. Eine Kopie geht an das Regierungsstatthalteramt. *
 Art. 24
 2 Auflage und Einsprache
 1
@@ -692,10 +668,8 @@ Die Vorlage wird in jeder Gemeinde, auf deren Gebiet der Plan eine Massnahme vor
 
 Zur Einsprache sind befugt
 
-a*
-
-Personen, die durch das Vorhaben besonders berührt und in schutzwürdigen Interessen betroffen sind;
-b * die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni 1985 (BauG1)),
+a * Personen, die durch das Vorhaben besonders berührt und in schutzwürdigen Interessen betroffen sind;
+b * die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni 1985 (BauG9)),
 c * die Behörden der Gemeinde und die Organe von Gemeindeverbänden
 und Schwellenkorporationen, des Kantons und des Bundes zur Wahrung
 der ihnen anvertrauten öffentlichen Interessen.
@@ -704,17 +678,18 @@ Die Einsprache ist schriftlich und begründet während der Auflagefrist bei der
 Gemeinde einzureichen.
 4
 
-Der Regierungsstatthalter führt die Einigungsverhandlung durch. Er kann
-dazu die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion beiziehen.
-Er leitet die Vorlage mit seinem Bericht an das beschlussfassende Organ. *
+Der Regierungsstatthalter führt die Einigungsverhandlung durch. Er kann dazu die zuständige Stelle der Bau- und Verkehrsdirektion beiziehen. Er leitet die
+Vorlage mit seinem Bericht an das beschlussfassende Organ. *
 Art. 25
 3 Beschluss und Genehmigung
 1
 In der Gemeinde sind die Stimmberechtigten zum Beschluss über den
 Wasserbauplan zuständig. Das Gemeindereglement kann die Zuständigkeit
 des Grossen Gemeinderates oder Stadtrates vorsehen.
+2
 
-1)
+Im Gemeindeverband und in der Schwellenkorporation richtet sich die Zuständigkeit nach dem Reglement.
+9)
 
 BSG 721.0
 
@@ -722,26 +697,25 @@ BSG 721.0
 
 751.11
 
-2
-
-Im Gemeindeverband und in der Schwellenkorporation richtet sich die Zuständigkeit nach dem Reglement.
 3
 
-Der beschlossene Wasserbauplan geht an die Bau-, Verkehrs- und Energiedirektion. Eine Kopie geht an das Regierungsstatthalteramt. *
+Der beschlossene Wasserbauplan geht an die Bau- und Verkehrsdirektion.
+Eine Kopie geht an das Regierungsstatthalteramt. *
 4
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion genehmigt
-den Wasserbauplan, wenn er recht- und zweckmässig ist und im öffentlichen
-Interesse liegt. Sie kann einen rechtswidrigen oder unzweckmässigen Plan
-nach Anhörung der Beteiligten mit der Genehmigung ändern. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion genehmigt den Wasserbauplan, wenn er recht- und zweckmässig ist und im öffentlichen Interesse
+liegt. Sie kann einen rechtswidrigen oder unzweckmässigen Plan nach Anhörung der Beteiligten mit der Genehmigung ändern. *
 5
 
 Widerspricht der Wasserbauplan dem Gewässerrichtplan, so gilt er dennoch
 als zweckmässig, wenn er die Ziele dieses Gesetzes besser verwirklicht.
 6
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion setzt sich
-gleichzeitig mit den Einsprachen auseinander. Sie eröffnet den Genehmigungsbeschluss in der Regel zusammen mit dem Entscheid über die besonderen Bewilligungen. Soweit diese ebenfalls in die Zuständigkeit der Bau-, Verkehrsund Energiedirektion oder eines ihrer Ämter fallen, gelten sie mit der Plangenehmigung als erteilt. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion setzt sich gleichzeitig
+mit den Einsprachen auseinander. Sie eröffnet den Genehmigungsbeschluss in
+der Regel zusammen mit dem Entscheid über die besonderen Bewilligungen.
+Soweit diese ebenfalls in die Zuständigkeit der Bau- und Verkehrsdirektion
+oder eines ihrer Ämter fallen, gelten sie mit der Plangenehmigung als erteilt. *
 Art. 26
 Wirkungen
 1
@@ -756,15 +730,16 @@ wenn die Ausgaben genügend genau bezeichnet und vom finanzkompetenten
 Organ beschlossen werden.
 4
 
-Die Gemeinde, der Gemeindeverband oder die Schwellenkorporation erwerben mit dem Wasserbauplan das Enteignungsrecht an den bezeichneten Rechten. Das Enteignungsverfahren richtet sich nach dem kantonalen Enteignungsgesetz1).
+Die Gemeinde, der Gemeindeverband oder die Schwellenkorporation erwerben mit dem Wasserbauplan das Enteignungsrecht an den bezeichneten
+Rechten. Das Enteignungsverfahren richtet sich nach dem kantonalen Enteignungsgesetz10).
 5
 
-Eine Überbauungsordnung nach Baugesetz2) oder ein Strassenplan hat die
+Eine Überbauungsordnung nach Baugesetz11) oder ein Strassenplan hat die
 Wirkungen des Wasserbauplans, soweit wasserbauliche Massnahmen geregelt
 werden.
 
-1)
-2)
+10)
+11)
 
 BSG 711.0
 BSG 721.0
@@ -776,16 +751,16 @@ BSG 721.0
 Art. 27
 Beschleunigtes Verfahren
 1
-Liegt Gefahr im Verzug, kann die zuständige Stelle der Bau-, Verkehrs- und
-Energiedirektion den Verzicht auf die Information und Mitwirkung der Bevölkerung, auf die Vorprüfung und auf die Durchführung von Einigungsverhandlungen anordnen. *
+Liegt Gefahr im Verzug, kann die zuständige Stelle der Bau- und Verkehrsdirektion den Verzicht auf die Information und Mitwirkung der Bevölkerung, auf
+die Vorprüfung und auf die Durchführung von Einigungsverhandlungen anordnen. *
 2
 
 Die Auflage- und Einsprachefrist und die Beschwerdefrist betragen in diesem
 Falle zehn Tage.
 3
 
-Der Entscheid der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion über die Anwendung des beschleunigten Verfahrens ist nicht selbständig
-anfechtbar. *
+Der Entscheid der zuständigen Stelle der Bau- und Verkehrsdirektion über die
+Anwendung des beschleunigten Verfahrens ist nicht selbständig anfechtbar. *
 Art. 28
 Geringfügige Änderungen des Wasserbauplans
 1
@@ -796,8 +771,7 @@ ohne Information und Mitwirkung der Bevölkerung im Sinne von Artikel 23 Absatz 
 Vor dem Beschluss sind die Betroffenen mit eingeschriebenem Brief zu benachrichtigen und auf das Recht der Einsprache innert 30 Tagen hinzuweisen.
 3
 
-Für die Genehmigung durch die zuständige Stelle der Bau-, Verkehrs- und
-Energiedirektion gilt Artikel 25 Absätze 3–6. *
+Für die Genehmigung durch die zuständige Stelle der Bau- und Verkehrsdirektion gilt Artikel 25 Absätze 3 bis 6. *
 4
 
 Beim Gemeindeverband und der Schwellenkorporation richtet sich die Zuständigkeit zum Beschluss über die geringfügige Änderung nach dem Reglement.
@@ -806,13 +780,13 @@ Entzug der Genehmigung
 1
 Muss ein Wasserbauplan den wesentlich veränderten Verhältnissen am
 Gewässer angepasst werden oder erscheint eine andere Lösung der wasserbaulichen Probleme aufgrund neuer Erkenntnisse als zweckmässiger, so kann
-die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion, soweit die vorgesehenen Massnahmen noch nicht ausgeführt sind, dem Wasserbauplan die
-Genehmigung entziehen. *
+die zuständige Stelle der Bau- und Verkehrsdirektion, soweit die vorgesehenen
+Massnahmen noch nicht ausgeführt sind, dem Wasserbauplan die Genehmigung entziehen. *
 2
 
 Sie kann sodann die Gemeinde oder den Erfüllungspflichtigen dazu verhalten,
 innert angemessener Frist einen neuen Plan zu erlassen. Nötigenfalls kann die
-Bau-, Verkehrs- und Energiedirektion einen kantonalen Wasserbauplan erlassen. *
+Bau- und Verkehrsdirektion einen kantonalen Wasserbauplan erlassen. *
 
 17
 
@@ -838,7 +812,8 @@ werden.
 3
 
 Die Wasserbaubewilligung wird in der Regel erst ausgestellt, wenn die besonderen Bewilligungen vorliegen. Soweit diese ebenfalls in die Zuständigkeit der
-Bau-, Verkehrs- und Energiedirektion fallen, gelten sie als mit der Wasserbaubewilligung erteilt. *
+Bau- und Verkehrsdirektion fallen, gelten sie als mit der Wasserbaubewilligung
+erteilt. *
 4
 
 Die Wasserbaubewilligung kann mit Auflagen für den Unterhalt verbunden
@@ -864,28 +839,26 @@ Die Einsprachebefugnis richtet sich nach Artikel 24 Absatz 2.
 4
 
 Der Regierungsstatthalter führt die Einigungsverhandlung durch. Er kann die
-zuständige Stelle der Bau-, Verkehrs- und Energiedirektion beiziehen. Er leitet
-das Gesuch mit Bericht und Antrag an die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion, die über das Gesuch entscheidet und sich mit den
-Einsprachen auseinandersetzt. *
+zuständige Stelle der Bau- und Verkehrsdirektion beiziehen. Er leitet das Gesuch mit Bericht und Antrag an die zuständige Stelle der Bau- und Verkehrsdirektion, die über das Gesuch entscheidet und sich mit den Einsprachen auseinandersetzt. *
 5
 
-Liegt Gefahr im Verzug, kann die zuständige Stelle der Bau-, Verkehrs- und
-Energiedirektion den Verzicht auf die Einigungsverhandlung anordnen. Die Auflage- und Einsprachefrist sowie die Beschwerdefrist betragen in diesem Fall
-zehn Tage. Der Entscheid der zuständigen Stelle der Bau-, Verkehrs- und
-Energiedirektion über die Anwendung des beschleunigten Verfahrens ist nicht
-selbständig anfechtbar. *
+Liegt Gefahr im Verzug, kann die zuständige Stelle der Bau- und Verkehrsdirektion den Verzicht auf die Einigungsverhandlung anordnen. Die Auflage- und
+Einsprachefrist sowie die Beschwerdefrist betragen in diesem Fall zehn Tage.
+Der Entscheid der zuständigen Stelle der Bau- und Verkehrsdirektion über die
+Anwendung des beschleunigten Verfahrens ist nicht selbständig anfechtbar. *
 Art. 32
 Widerruf
 1
-Unter den Voraussetzungen von Artikel 29 Absatz 1 kann die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion die Wasserbaubewilligung widerrufen. *
+Unter den Voraussetzungen von Artikel 29 Absatz 1 kann die zuständige Stelle der Bau- und Verkehrsdirektion die Wasserbaubewilligung widerrufen. *
 
 3.3.4 Vorzeitige Ausführung
 Art. 33
 Zuständigkeit und Voraussetzungen
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann nach
-dem Beschluss über den Wasserbauplan oder im Wasserbaubewilligungsverfahren nach Ablauf der Auflagefrist die vorzeitige Ausführung geplanter Massnahmen auf entsprechendes Gesuch gestatten, wenn keine Einsprachen vorliegen und der Wasserbauplan als genehmigungsfähig, das Wasserbaugesuch
-als bewilligungsfähig erscheint. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion kann nach dem Beschluss über den Wasserbauplan oder im Wasserbaubewilligungsverfahren
+nach Ablauf der Auflagefrist die vorzeitige Ausführung geplanter Massnahmen
+auf entsprechendes Gesuch gestatten, wenn keine Einsprachen vorliegen und
+der Wasserbauplan als genehmigungsfähig, das Wasserbaugesuch als bewilligungsfähig erscheint. *
 2
 
 Die Bewilligung der vorzeitigen Ausführung gilt nicht als Beitragszusicherung.
@@ -893,9 +866,8 @@ Die Bewilligung der vorzeitigen Ausführung gilt nicht als Beitragszusicherung.
 3.3.5 Koordination
 Art. 34
 1
-Vor der Genehmigung des Wasserbauplans und im Wasserbaubewilligungsverfahren holt die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion
-die Amts- und Fachberichte der zuständigen Organisationseinheiten ein, koordiniert die Beschaffung der besonderen Bewilligungen und verkehrt mit den
-Bundesbehörden. *
+Vor der Genehmigung des Wasserbauplans und im Wasserbaubewilligungsverfahren holt die zuständige Stelle der Bau- und Verkehrsdirektion die Amtsund Fachberichte der zuständigen Organisationseinheiten ein, koordiniert die
+Beschaffung der besonderen Bewilligungen und verkehrt mit den Bundesbehörden. *
 
 19
 
@@ -904,18 +876,19 @@ Bundesbehörden. *
 3.4 Gewässerunterhalt
 Art. 35
 1
-Die Gewässerunterhaltsarbeiten können ohne Wasserbaubewilligung und
-ohne Baubewilligung ausgeführt werden. Die erforderlichen besonderen Bewilligungen bleiben jedoch vorbehalten.
+Die Gewässerunterhaltsarbeiten können ohne Wasserbaubewilligung und ohne Baubewilligung ausgeführt werden. Die erforderlichen besonderen Bewilligungen bleiben jedoch vorbehalten.
 2
 
-Wird ein finanzieller Beitrag des Kantons erwartet, so sind die Unterhaltsarbeiten der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion mindestens 30 Tage zum voraus anzuzeigen. *
+Wird ein finanzieller Beitrag des Kantons erwartet, so sind die Unterhaltsarbeiten der zuständigen Stelle der Bau- und Verkehrsdirektion mindestens 30
+Tage zum voraus anzuzeigen. *
 3
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion informiert die
-übrigen betroffenen kantonalen Amtsstellen.
+Die zuständige Stelle der Bau- und Verkehrsdirektion informiert die übrigen
+betroffenen kantonalen Amtsstellen. *
 4
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion untersagt innert 20 Tagen seit der Anzeige die Ausführung der vorgesehenen Unterhaltsarbeiten, wenn sie *
+Die zuständige Stelle der Bau- und Verkehrsdirektion untersagt innert 20 Tagen seit der Anzeige die Ausführung der vorgesehenen Unterhaltsarbeiten,
+wenn sie *
 a
 den Rahmen des Gewässerunterhaltes sprengen oder
 b
@@ -990,8 +963,10 @@ Bei ausserordentlichen Ereignissen, die eine Gemeinde übermässig belasten,
 kann der Regierungsrat den Beitrag angemessen erhöhen.
 Art. 37b * 3 Gewässer mit Gewässerrichtplan
 1
-Von den Kosten der Erstellung der Richtpläne nach Artikel 16 trägt der Kanton
-75 Prozent. Die Restkosten tragen die Gemeinden im Perimeter des Richtplans. Sie werden nach der Einwohnerzahl auf die einzelnen Gemeinden aufgeteilt.
+Von den Kosten der Erstellung der Richtpläne nach Artikel 16 trägt der
+Kanton 75 Prozent. Die Restkosten tragen die Gemeinden im Perimeter des
+Richtplans. Sie werden nach der Einwohnerzahl auf die einzelnen Gemeinden
+aufgeteilt.
 
 21
 
@@ -1001,15 +976,14 @@ Von den Kosten der Erstellung der Richtpläne nach Artikel 16 trägt der Kanton
 
 Die Kosten der Massnahmen gemäss Richtplan teilen die Gemeinden unter
 sich auf. Wenn sie sich nicht einigen können, legt die zuständige Stelle der
-Bau-, Verkehrs- und Energiedirektion den Kostenteiler aufgrund der Vorteile
-fest, die den Gemeinden aus den Massnahmen entstehen. Sie kann dabei
-Kostenteiler berücksichtigen, die unter den beteiligten Gemeinden bei anderen
-Hochwasserschutzprojekten anwendbar gewesen sind.
+Bau- und Verkehrsdirektion den Kostenteiler aufgrund der Vorteile fest, die den
+Gemeinden aus den Massnahmen entstehen. Sie kann dabei Kostenteiler berücksichtigen, die unter den beteiligten Gemeinden bei anderen Hochwasserschutzprojekten anwendbar gewesen sind. *
 Art. 37c * 4 Abgeltung von besonderen Vorteilen
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann eine
-Gemeinde zu angemessenen Beiträgen an die Wasserbaukosten einer anderen Gemeinde oder des dortigen Erfüllungspflichtigen verpflichten, wenn eine
-Wasserbaumassnahme der Gemeinde in ganz besonderem Masse dient, insbesondere wenn sie
+Die zuständige Stelle der Bau- und Verkehrsdirektion kann eine Gemeinde zu
+angemessenen Beiträgen an die Wasserbaukosten einer anderen Gemeinde
+oder des dortigen Erfüllungspflichtigen verpflichten, wenn eine Wasserbaumassnahme der Gemeinde in ganz besonderem Masse dient, insbesondere
+wenn sie *
 a
 b
 
@@ -1022,8 +996,9 @@ Art. 38 *
 Gewässer der I. und II. Juragewässerkorrektion
 1
 Die Kosten, die dem Kanton durch den laufenden Unterhalt des Kanalnetzes
-der I. und II. Juragewässerkorrektion erwachsen, sind auf Verfügung der Bau-,
-Verkehrs- und Energiedirektion zur Hälfte durch die anstossenden und nutzniessenden Gemeinden zu tragen. Der Regierungsrat erlässt einen Kostenteiler, der Nutzen, Anstosslänge und Einwohnerzahl der Gemeinden berücksichtigt. Die Kosten für Gesamterneuerungen von Kanalsystemen werden besonders geregelt.
+der I. und II. Juragewässerkorrektion erwachsen, sind auf Verfügung der Bauund Verkehrsdirektion zur Hälfte durch die anstossenden und nutzniessenden
+Gemeinden zu tragen. Der Regierungsrat erlässt einen Kostenteiler, der Nutzen, Anstosslänge und Einwohnerzahl der Gemeinden berücksichtigt. Die
+Kosten für Gesamterneuerungen von Kanalsystemen werden besonders geregelt. *
 Art. 38a * Aare ab Räterichsboden
 1
 Die Kosten, die dem Kanton aus seiner Wasserbaupflicht an der Aare erwachsen, werden zwischen Kanton und anstossenden Gemeinden aufgeteilt.
@@ -1052,19 +1027,17 @@ Der Regierungsrat hat die Finanzkompetenz zur Ausrichtung der Entschädigung. Di
 bleibt vorbehalten.
 4
 
-Der Regierungsrat kann die Schadenregulierung der Bau-, Verkehrs- und
-Energiedirektion oder Dritten übertragen. *
+Der Regierungsrat kann die Schadenregulierung der Bau- und Verkehrsdirektion oder Dritten übertragen. *
 5
 
 Die Gemeinde, der Gemeindeverband oder die Schwellenkorporation ersetzt
 dem Kanton 33 Prozent der Entschädigung in den Überflutungsgebieten. Die
-Bau-, Verkehrs- und Energiedirektion setzt den Betrag durch Verfügung fest. *
+Bau- und Verkehrsdirektion setzt den Betrag durch Verfügung fest. *
 Art. 40 *
 Mehrkosten infolge von Wassernutzung
 1
 Zieht eine Wassernutzungsanlage Mehrkosten von Gewässerunterhalt oder
-Wasserbau nach sich, kommt der Konzessionär dafür auf. Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion setzt den Betrag durch Verfügung
-fest. *
+Wasserbau nach sich, kommt der Konzessionär dafür auf. Die zuständige Stelle der Bau- und Verkehrsdirektion setzt den Betrag durch Verfügung fest. *
 Art. 41
 Grundeigentümerbeiträge *
 1
@@ -1113,11 +1086,11 @@ Beiträge leisten.
 Art. 43
 Zuständigkeit
 1
-Die Oberaufsicht über die Gewässer und deren Betreuung steht dem Regierungsrat zu, für ihn handelt - unter Vorbehalt von Absatz 2 - die Bau-, Verkehrsund Energiedirektion durch die zuständigen Stellen. *
+Die Oberaufsicht über die Gewässer und deren Betreuung steht dem Regierungsrat zu, für ihn handelt - unter Vorbehalt von Absatz 2 - die Bau- und Verkehrsdirektion durch die zuständigen Stellen. *
 2
 
-Bei Gewässern, die durch Gewässerrichtplan oder durch Beschluss des Regierungsrates für den Unterhalt und den Wasserbau einer andern Direktion unterstellt sind, wird die Aufsicht durch diese Direktion ausgeübt. Die andern Direktionen stimmen ihre Tätigkeiten mit der Bau-, Verkehrs- und Energiedirektion ab. Sie wenden Artikel 44-50 dieses Gesetzes sinngemäss an, soweit die
-anderen Gesetze (Art. 4 Abs. 1) nichts anderes vorsehen. *
+Bei Gewässern, die durch Gewässerrichtplan oder durch Beschluss des Regierungsrates für den Unterhalt und den Wasserbau einer andern Direktion unterstellt sind, wird die Aufsicht durch diese Direktion ausgeübt. Die andern Direktionen stimmen ihre Tätigkeiten mit der Bau- und Verkehrsdirektion ab. Sie
+wenden die Artikel 44 bis 50 dieses Gesetzes sinngemäss an, soweit die anderen Gesetze (Art. 4 Abs. 1) nichts anderes vorsehen. *
 3
 
 Der Regierungsstatthalter vermittelt zwischen Gemeinden, übrigen Wasserbaupflichtigen oder Erfüllungspflichtigen und übernimmt die Koordination bei
@@ -1128,9 +1101,9 @@ Die zuständige Stelle der zur Aufsicht zuständigen Direktion berät Wasserbaup
 Art. 44
 Gewässerkontrolle
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion überwacht
-den Zustand der Gewässer, die Unterhalts- und Wasserbauarbeiten und die
-Einhaltung der wasserbaupolizeilichen Vorschriften. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion überwacht den Zustand
+der Gewässer, die Unterhalts- und Wasserbauarbeiten und die Einhaltung der
+wasserbaupolizeilichen Vorschriften. *
 
 751.11
 
@@ -1143,39 +1116,36 @@ Gewässern, sobald er sie erkennt. Die Gemeinden, ihre Erfüllungspflichtigen
 und die Konzessionäre melden entsprechende Wahrnehmungen der Aufsichtsbehörde und dem Regierungsstatthalter.
 3
 
-Bei Bedarf begeht die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion mit dem Wasserbaupflichtigen, dem Erfüllungspflichtigen und dem Regierungsstatthalter jährlich das Gewässer. *
+Bei Bedarf begeht die zuständige Stelle der Bau- und Verkehrsdirektion mit
+dem Wasserbaupflichtigen, dem Erfüllungspflichtigen und dem Regierungsstatthalter jährlich das Gewässer. *
 4
 
-Die Organe der Volkswirtschaftsdirektion orientieren die Bau-, Verkehrs- und
-Energiedirektion über ihre Beurteilung der Gewässer, besonders über die drohenden Gefahren. *
+Die Organe der Wirtschafts-, Energie- und Umweltdirektion orientieren die
+Bau- und Verkehrsdirektion über ihre Beurteilung der Gewässer, besonders
+über die drohenden Gefahren. *
 Art. 45
 Vernachlässigung der Wasserbaupflicht
 1
 Vernachlässigt der Wasserbaupflichtige oder der Erfüllungspflichtige den
 Gewässerunterhalt oder den Wasserbau, veranlasst die zuständige Stelle der
-Bau-, Verkehrs- und Energiedirektion das Nötige. *
+Bau- und Verkehrsdirektion das Nötige. *
 2
 
-Handelt der Betroffene auf entsprechende Aufforderung der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion nicht, so erlässt die Bau-, Verkehrs- und Energiedirektion wo nötig einen kantonalen Wasserbauplan. Genügt
-für die nötigen Arbeiten eine Wasserbaubewilligung, so erarbeitet die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion das Projekt, legt es in der
-Gemeinde während 30 Tagen mit dem Hinweis auf das Recht der Einsprache
-auf, führt die Einspracheverhandlung durch und beschliesst das Projekt; dabei
-setzt sie sich mit den unerledigten Einsprachen auseinander. Für die Einsprachebefugnis gilt Artikel 24 Absatz 2. *
+Handelt der Betroffene auf entsprechende Aufforderung der zuständigen Stelle der Bau- und Verkehrsdirektion nicht, so erlässt die Bau- und Verkehrsdirektion wo nötig einen kantonalen Wasserbauplan. Genügt für die nötigen Arbeiten eine Wasserbaubewilligung, so erarbeitet die zuständige Stelle der Bauund Verkehrsdirektion das Projekt, legt es in der Gemeinde während 30 Tagen
+mit dem Hinweis auf das Recht der Einsprache auf, führt die Einspracheverhandlung durch und beschliesst das Projekt; dabei setzt sie sich mit den unerledigten Einsprachen auseinander. Für die Einsprachebefugnis gilt Artikel 24
+Absatz 2. *
 3
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion setzt dann
-den Betroffenen Frist zur Ausführung der Arbeiten und stellt für den Fall der
-Nichterfüllung die Ersatzvornahme in Aussicht. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion setzt dann den Betroffenen Frist zur Ausführung der Arbeiten und stellt für den Fall der Nichterfüllung
+die Ersatzvornahme in Aussicht. *
 4
 
 Wird dieser Verfügung nicht fristgerecht nachgelebt, so lässt die zuständige
-Stelle der Bau-, Verkehrs- und Energiedirektion die Arbeiten ausführen. *
+Stelle der Bau- und Verkehrsdirektion die Arbeiten ausführen. *
 5
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion verfügt den
-Kostenanteil des Betroffenen. Artikel 37–40 sind anwendbar. Mehrkosten, die
-durch die Vernachlässigung der Wasserbaupflicht und durch das aufsichtsrechtliche Eingreifen verursacht werden, trägt der betroffene Wasserbau- oder
-Erfüllungspflichtige. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion verfügt den Kostenanteil des Betroffenen. Artikel 37–40 sind anwendbar. Mehrkosten, die durch die
+Vernachlässigung der Wasserbaupflicht und durch das aufsichtsrechtliche Eingreifen verursacht werden, trägt der betroffene Wasserbau- oder Erfüllungspflichtige. *
 
 25
 
@@ -1184,12 +1154,15 @@ Erfüllungspflichtige. *
 6
 
 Vernachlässigt eine Schwellenkorporation trotz Mahnung anhaltend ihre Erfüllungspflicht und wird ihr diese nicht durch die Gemeinde selbst entzogen, so
-kann die Direktion für Bau, Verkehr und Energie die Auflösung der Schwellenkorporation verfügen. *
+kann die Bau- und Verkehrsdirektion die Auflösung der Schwellenkorporation
+verfügen. *
 Art. 46
 Widerrechtliche Vorkehren
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion ordnet die
-Einstellung der Arbeiten und die Wiederherstellung des rechtmässigen Zustandes innert angemessener Frist an, wenn Dritte unzulässige Eingriffe vornehmen, oder Wasserbau- oder Erfüllungspflichtige formell widerrechtliche Arbeiten ausführen. Sie droht gleichzeitig die Ersatzvornahme an. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion ordnet die Einstellung
+der Arbeiten und die Wiederherstellung des rechtmässigen Zustandes innert
+angemessener Frist an, wenn Dritte unzulässige Eingriffe vornehmen, oder
+Wasserbau- oder Erfüllungspflichtige formell widerrechtliche Arbeiten ausführen. Sie droht gleichzeitig die Ersatzvornahme an. *
 2
 
 Für das Verfahren gilt:
@@ -1199,40 +1172,32 @@ a
 Wird innert der Frist ein geeignetes Plan- oder Bewilligungsverfahren eingeleitet, so wird das Wiederherstellungsverfahren bis zum Entscheid in jenem Verfahren eingestellt. Buchstabe d bleibt vorbehalten.
 b
 Ein nachträgliches Verfahren ist ausgeschlossen, wenn bereits rechtskräftig über die Vorkehren entschieden ist.
-c * Wenn über das Gesuch oder den Plan entschieden ist, passt die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion die Wiederherstellungsverfügung soweit notwendig an und setzt gegebenenfalls eine neue
-Frist.
+c * Wenn über das Gesuch oder den Plan entschieden ist, passt die zuständige Stelle der Bau- und Verkehrsdirektion die Wiederherstellungsverfügung soweit notwendig an und setzt gegebenenfalls eine neue Frist.
 d * Wird das nachträgliche Gesuch um eine Wasserbau- oder Wasserbaupolizeibewilligung oder um eine Konzession innert 30 Tagen seit der Eröffnung der Wiederherstellungsverfügung eingereicht, so ist diese ausser
-Kraft gesetzt. Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion erlässt, wenn das Gesuch nicht oder nur teilweise bewilligt werden
-kann, eine neue Wiederherstellungsverfügung; die Frist für die Beschwerde gegen die Wiederherstellungsverfügung beginnt neu zu laufen. Wird
-das nachträgliche Gesuch zurückgezogen, tritt die Wiederherstellungsverfügung wieder in Kraft.
+Kraft gesetzt. Die zuständige Stelle der Bau- und Verkehrsdirektion erlässt, wenn das Gesuch nicht oder nur teilweise bewilligt werden kann, eine neue Wiederherstellungsverfügung; die Frist für die Beschwerde gegen die Wiederherstellungsverfügung beginnt neu zu laufen. Wird das
+nachträgliche Gesuch zurückgezogen, tritt die Wiederherstellungsverfügung wieder in Kraft.
 3
 Rechtskräftig verfügte Wiederherstellungsmassnahmen, die der Pflichtige
-nicht innert der angesetzten Frist ausführt, lässt die zuständige Stelle der Bau-,
-Verkehrs- und Energiedirektion auf dessen Kosten durch Dritte vornehmen.
+nicht innert der angesetzten Frist ausführt, lässt die zuständige Stelle der Bauund Verkehrsdirektion auf dessen Kosten durch Dritte vornehmen. *
 
 5.2 Wasserbaupolizei
 Art. 47
 Zuständigkeit
 1
-Die zuständigen Stellen der Bau-, Verkehrs- und Energiedirektion üben an
-den unter Aufsicht stehenden Gewässern die Wasserbaupolizei aus. *
+Die zuständigen Stellen der Bau- und Verkehrsdirektion üben an den unter
+Aufsicht stehenden Gewässern die Wasserbaupolizei aus. *
 
 751.11
-2
-
-…*
-
-3
-
-…*
+2–3
 
 26
+
+…*
 
 4
 
 Die für die Wassernutzung zuständige Behörde entscheidet nach Anhörung
-der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion auch über
-Wasserbaupolizeibewilligung. *
+der zuständigen Stelle der Bau- und Verkehrsdirektion auch über Wasserbaupolizeibewilligung. *
 Art. 48
 
 Bewilligung, Ausnahme, Konzession
@@ -1250,8 +1215,8 @@ Für Arbeiten des Gewässerunterhaltes oder des Wasserbaus brauchen die
 Berechtigten keine Wasserbaupolizeibewilligung.
 3
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion erteilt die Bewilligung, wenn das Vorhaben das Gewässer, den Gewässerunterhalt und den
-Wasserbau nicht beeinträchtigt. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion erteilt die Bewilligung,
+wenn das Vorhaben das Gewässer, den Gewässerunterhalt und den Wasserbau nicht beeinträchtigt. *
 4
 
 Ausnahmen von Absatz 3 sind nur möglich, wenn ein wichtiger Grund vorliegt
@@ -1267,28 +1232,27 @@ befristet werden.
 Art. 49
 2 Kiesentnahme
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann die Konzession oder die Bewilligung zur Kiesentnahme erteilen, wenn und soweit sie
-den Geschiebehaushalt nicht beeinträchtigt. Es besteht kein Anspruch auf Kiesentnahme. *
-
-27
-
-751.11
-
+Die zuständige Stelle der Bau- und Verkehrsdirektion kann die Konzession
+oder die Bewilligung zur Kiesentnahme erteilen, wenn und soweit sie den Geschiebehaushalt nicht beeinträchtigt. Es besteht kein Anspruch auf Kiesentnahme. *
 2
 
 Für die Kiesentnahme aus Gewässern zu gewerblichen Zwecken wird eine
 Nutzungsgebühr von 5 bis 15 Franken pro Kubikmeter erhoben. Bei der Festsetzung sind das öffentliche Interesse an der Materialentnahme und deren
 wirtschaftliche Bedeutung für die Bewilligungsnehmerin oder den Bewilligungsnehmer zu berücksichtigen. *
+
+27
+
+751.11
+
 3
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion widerruft oder
-beschränkt die Konzession oder Bewilligung, wenn anzunehmen ist, die Kiesentnahme trage zur Beeinträchtigung des Geschiebehaushalts bei. Der Bewilligungsinhaber wird nicht entschädigt, für den Konzessionär gelten die Regeln
+Die zuständige Stelle der Bau- und Verkehrsdirektion widerruft oder beschränkt die Konzession oder Bewilligung, wenn anzunehmen ist, die Kiesentnahme trage zur Beeinträchtigung des Geschiebehaushalts bei. Der Bewilligungsinhaber wird nicht entschädigt, für den Konzessionär gelten die Regeln
 des Enteignungsrechts. *
 4
 
 Auf das Ende der Konzession oder der Bewilligung ist der ursprüngliche Zustand möglichst wiederherzustellen. Installationen sind vom Berechtigten auf
 eigene Kosten zu entfernen. Bei Erteilung der Konzession oder der Bewilligung
-kann für die Kosten einer Ersatzvornahme die Leistung einer Sicherheit ver langt werden.
+kann für die Kosten einer Ersatzvornahme die Leistung einer Sicherheit verlangt werden.
 Art. 50
 Verfahren
 1
@@ -1296,31 +1260,34 @@ Für das Verfahren ist Artikel 31 Absätze 1, 3 und 4 sinngemäss anwendbar.
 Wenn keine wesentlichen öffentlichen Interessen berührt sind, genügt statt einer Publikation die schriftliche Mitteilung an die Betroffenen.
 2
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion koordiniert die
-Einholung der übrigen besonderen Bewilligungen, die im Zusammenhang mit
-dem Gewässer nötig sind. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion koordiniert die Einholung der übrigen besonderen Bewilligungen, die im Zusammenhang mit dem
+Gewässer nötig sind. *
 
 6 Rechtspflege und Strafen
 6.1 Rechtspflege
 Art. 51 *
 Anfechtung von Sachverfügungen
 1
-Gegen die Verfügung der Bau-, Verkehrs- und Energiedirektion über den
-kantonalen Wasserbauplan kann Beschwerde beim Regierungsrat geführt werden.
+Gegen die Verfügung der Bau- und Verkehrsdirektion über den kantonalen
+Wasserbauplan kann Beschwerde beim Regierungsrat geführt werden. *
 2
 
 Gegen Verfügungen gemäss Artikel 11a Absatz 2 sowie gegen Verfügungen
 über die Auflösung von Schwellenkorporationen kann bei der Direktion und gegen deren Entscheid beim Regierungsrat Beschwerde geführt werden. Dieser
 entscheidet kantonal letztinstanzlich. *
+3
+
+Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über
+die Verwaltungsrechtspflege (VRPG12)).
+
+12)
+
+BSG 155.21
 
 751.11
 
 28
 
-3
-
-Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über
-die Verwaltungsrechtspflege (VRPG1)).
 Art. 52
 Anfechtung von Verfügungen auf Geldleistung
 1
@@ -1329,7 +1296,8 @@ den Regierungsstatthalter; dessen Entscheid kann beim Verwaltungsgericht
 angefochten werden.
 2
 
-Verfügungen des Regierungsrates und der Bau-, Verkehrs- und Energiedirektion auf Geldleistungen werden direkt beim Verwaltungsgericht angefochten. *
+Verfügungen des Regierungsrates und der Bau- und Verkehrsdirektion auf
+Geldleistungen werden direkt beim Verwaltungsgericht angefochten. *
 3
 
 Im Übrigen gelten die Bestimmungen des VRPG. *
@@ -1346,7 +1314,7 @@ Vollstreckungstitel
 1
 Rechtskräftig verfügte Kosten, Gebühren, Bussen und Verfügungen über
 andere Geldleistungen, welche sich auf dieses Gesetz oder auf die Ausführungserlasse stützen, sind vollstreckbaren Urteilen im Sinne von Artikel 80 des
-Bundesgesetzes über Schuldbetreibung und Konkurs2) gleichgestellt.
+Bundesgesetzes über Schuldbetreibung und Konkurs13) gleichgestellt.
 
 6.2 Strafen
 Art. 55
@@ -1362,22 +1330,21 @@ In schweren Fällen, im Wiederholungsfall und bei Gewinnsucht kann auf eine
 Busse bis 100'000 Franken erkannt werden. *
 3
 
-1)
-2)
-
 In leichten Fällen beträgt der Bussenrahmen 50 Franken bis 1000 Franken.
 
-BSG 155.21
+Art. 56 *
+Verjährung
+1
+Widerhandlungen nach Artikel 55 verjähren nach sieben Jahren.
+
+13)
+
 SR 281.1
 
 29
 
 751.11
 
-Art. 56 *
-Verjährung
-1
-Widerhandlungen nach Artikel 55 verjähren nach sieben Jahren.
 Art. 57
 Ergänzendes Recht
 1
@@ -1400,7 +1367,7 @@ Die Gemeindereglemente bedürfen zu ihrer Gültigkeit keiner Genehmigung
 des Kantons.
 3
 
-Die zuständige Stelle erlässt Musterreglemente und unterstützt die Gemeinden beim Erlass der Reglemente durch Beratung und Prüfung. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion erlässt Musterreglemente und unterstützt die Gemeinden beim Erlass der Reglemente durch Beratung und Prüfung. *
 
 7.2 Übergangsbestimmungen
 Art. 59
@@ -1457,9 +1424,9 @@ Art. 64a *
 Art. 65
 Inkrafttreten
 1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.1)
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.14)
 
-1)
+14)
 
 1. 1. 1990
 
@@ -1486,19 +1453,20 @@ Prüfung der Jahresrechnungen» vom 4. Dezember 1956.
 Art. 67
 Anpassung von Vorschriften
 1
-Das Baugesetz vom 9. Juni 19851) wird wie folgt geändert:
+Das Baugesetz vom 9. Juni 198515) wird wie folgt geändert:
 2
 
 In Artikel 42 Absatz 1 Buchstabe h Dekret über das Baubewilligungsverfahren
-vom 10. Februar 19702) wird der Begriff «Wasserbaupolizeigesetz» durch
+vom 10. Februar 197016) wird der Begriff «Wasserbaupolizeigesetz» durch
 «Wasserbaugesetz» ersetzt.
 3
 
-Artikel 1 Absatz 3 Gemeindegesetz vom 20. Mai 1973 3) erhält folgenden Wortlaut:
+Artikel 1 Absatz 3 Gemeindegesetz vom 20. Mai 1973 17) erhält folgenden
+Wortlaut:
 4
 
-Das Gesetz über die Nutzung des Wassers vom 3. Dezember 1950 4) wird wie
-folgt geändert:
+Das Gesetz über die Nutzung des Wassers vom 3. Dezember 195018) wird
+wie folgt geändert:
 
 T1 Übergangsbestimmungen der Änderungen vom 17.03.2014
 Art. T1-1
@@ -1513,18 +1481,18 @@ die Festlegung des geschützten Uferbereichs nach bisherigem kantonalen
 Recht weiter, wenn diese Festlegung in der Ortsplanung grundeigentümerverbindlich verankert ist und
 a
 
-1)
-2)
-3)
-4)
+15)
 
 nach dem 1. September 2009 durch die zuständige Stelle der Justiz-,
 Gemeinde- und Kirchendirektion genehmigt worden ist, oder
 
 BSG 721.0
 Aufgehoben durch Dekret vom 22. 3. 1994 über das Baubewilligungsverfahren; BSG 725.1
+17)
 Aufgehoben durch Gemeindegesetz vom 16.3.1998; BSG 170.11
+18)
 BSG 752.41
+16)
 
 751.11
 
@@ -2264,6 +2232,33 @@ Beschluss
 17.03.2014
 17.03.2014
 09.06.2016
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 36
 Inkrafttreten
@@ -2285,6 +2280,33 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.04.2017
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Art. 37b
@@ -2305,6 +2327,33 @@ Art. 63 Abs. 1
 Art. 64
 Art. 64a
 Art. 37a Abs. 4
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 5b Abs. 3
+Art. 5d Abs. 2
+Art. 5d Abs. 3
+Art. 5e Abs. 1
+Art. 9 Abs. 4
+Art. 11 Abs. 2
+Art. 11a Abs. 1
+Art. 11a Abs. 2
+Art. 11a Abs. 3
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 16 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 4
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 20 Abs. 2, b
+Art. 21 Abs. 2
+Art. 23 Abs. 1
+Art. 23 Abs. 3
+Art. 24 Abs. 4
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 25 Abs. 6
 
 Änderung
 eingefügt
@@ -2324,6 +2373,33 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -2345,10 +2421,269 @@ BAG-Fundstelle
 14-89
 14-89
 17-008
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
 
 37
+Beschluss
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 751.11
+Inkrafttreten
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Element
+Art. 27 Abs. 1
+Art. 27 Abs. 3
+Art. 28 Abs. 3
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 30 Abs. 3
+Art. 31 Abs. 4
+Art. 31 Abs. 5
+Art. 32 Abs. 1
+Art. 33 Abs. 1
+Art. 34 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 37b Abs. 2
+Art. 37c Abs. 1
+Art. 38 Abs. 1
+Art. 39 Abs. 4
+Art. 39 Abs. 5
+Art. 40 Abs. 1
+Art. 43 Abs. 1
+Art. 43 Abs. 2
+Art. 44 Abs. 1
+Art. 44 Abs. 3
+Art. 44 Abs. 4
+Art. 45 Abs. 1
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 45 Abs. 4
+Art. 45 Abs. 5
+Art. 45 Abs. 6
+Art. 46 Abs. 1
+Art. 46 Abs. 2, c
+Art. 46 Abs. 2, d
+Art. 46 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 4
+Art. 48 Abs. 3
+Art. 49 Abs. 1
+Art. 49 Abs. 3
+Art. 50 Abs. 2
+Art. 51 Abs. 1
+Art. 52 Abs. 2
+Art. 58a Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+
+751.11
+
+38
 
 Änderungstabelle - nach Artikel
 Element
@@ -2356,6 +2691,8 @@ Erlass
 Art. 1 Abs. 2
 Art. 4 Abs. 2
 Art. 4 Abs. 3
+Art. 4 Abs. 3
+Art. 4 Abs. 4
 Art. 4 Abs. 4
 Art. 4a
 Art. 4a
@@ -2364,9 +2701,13 @@ Art. 5a
 Art. 5a
 Titel 1a
 Art. 5b
+Art. 5b Abs. 3
 Art. 5c
 Art. 5d
+Art. 5d Abs. 2
+Art. 5d Abs. 3
 Art. 5e
+Art. 5e Abs. 1
 Art. 5f
 Art. 5g
 Art. 6 Abs. 3
@@ -2382,25 +2723,21 @@ Art. 9 Abs. 3, a
 Art. 9 Abs. 3, b
 Art. 9 Abs. 3, c
 Art. 9 Abs. 4
+Art. 9 Abs. 4
+Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11 Abs. 3
-Art. 11a
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 12 Abs. 3
-Art. 14a
-Art. 15
-Art. 16
-Art. 16 Abs. 1
 
 Beschluss
 14.02.1989
 17.03.2014
 02.05.1995
 17.03.2014
+24.06.2020
 17.03.2014
+24.06.2020
 28.01.2009
 17.03.2014
 28.01.2009
@@ -2408,9 +2745,13 @@ Beschluss
 28.01.2009
 17.03.2014
 17.03.2014
+24.06.2020
 17.03.2014
 17.03.2014
+24.06.2020
+24.06.2020
 17.03.2014
+24.06.2020
 17.03.2014
 17.03.2014
 17.03.2014
@@ -2426,25 +2767,21 @@ Beschluss
 02.05.1995
 17.03.2014
 17.03.2014
+24.06.2020
 10.11.1993
 10.04.2008
+24.06.2020
 10.11.1993
 17.03.2014
-17.03.2014
-10.11.1993
-10.11.1993
-10.04.2008
-17.03.2014
-17.03.2014
-17.03.2014
-28.03.2006
 
 Inkrafttreten
 01.01.1990
 01.01.2015
 01.01.1996
 01.01.2015
+01.08.2020
 01.01.2015
+01.08.2020
 01.09.2009
 01.01.2015
 01.09.2009
@@ -2452,9 +2789,13 @@ Inkrafttreten
 01.09.2009
 01.01.2015
 01.01.2015
+01.08.2020
 01.01.2015
 01.01.2015
+01.08.2020
+01.08.2020
 01.01.2015
+01.08.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2470,18 +2811,12 @@ Inkrafttreten
 01.01.1996
 01.01.2015
 01.01.2015
+01.08.2020
 01.01.1994
 01.01.2009
+01.08.2020
 01.01.1994
 01.01.2015
-01.01.2015
-01.01.1994
-01.01.1994
-01.01.2009
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2010
 
 Änderung
 Erstfassung
@@ -2489,6 +2824,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2496,13 +2833,17 @@ eingefügt
 Titel geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2513,26 +2854,22 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 1989 d 106 | f 106
 14-89
 95-75
 14-89
+20-065
 14-89
+20-065
 09-64
 14-89
 09-64
@@ -2540,9 +2877,13 @@ BAG-Fundstelle
 09-64
 14-89
 14-89
+20-065
 14-89
 14-89
+20-065
+20-065
 14-89
+20-065
 14-89
 14-89
 14-89
@@ -2558,21 +2899,29 @@ BAG-Fundstelle
 95-75
 14-89
 14-89
+20-065
 1993 d 696 | f 714
 08-109
+20-065
 1993 d 696 | f 714
 14-89
-14-89
-1993 d 696 | f 714
-1993 d 696 | f 714
-08-109
-14-89
-14-89
-14-89
-08-134, 09-90
 
-751.11
+39
 Element
+Art. 11a
+Art. 11a Abs. 1
+Art. 11a Abs. 2
+Art. 11a Abs. 3
+Art. 12 Abs. 2
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 3
+Art. 12 Abs. 3
+Art. 14a
+Art. 15
+Art. 16
+Art. 16 Abs. 1
+Art. 16 Abs. 1
 Art. 17 Abs. 2, a
 Art. 17 Abs. 2, e
 Art. 17 Abs. 2, g
@@ -2580,151 +2929,370 @@ Art. 17 Abs. 2, l
 Art. 17 Abs. 2, m
 Art. 17 Abs. 2, n
 Art. 18 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
 Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 18 Abs. 4
+Art. 18 Abs. 4
+Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 19 Abs. 2
+Art. 19 Abs. 2
+Art. 20 Abs. 2, b
 Art. 20 Abs. 2, b
 Art. 21 Abs. 2
 Art. 21 Abs. 2
+Art. 21 Abs. 2
 Art. 23 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 3
 Art. 23 Abs. 3
 Art. 24 Abs. 2, a
 Art. 24 Abs. 2, b
 Art. 24 Abs. 2, c
 Art. 24 Abs. 4
-Art. 25 Abs. 3
-Art. 25 Abs. 3
-Art. 25 Abs. 4
-Art. 25 Abs. 6
-Art. 25 Abs. 6
-Art. 27 Abs. 1
-Art. 27 Abs. 3
-Art. 28 Abs. 3
-Art. 29 Abs. 1
-Art. 29 Abs. 2
-Art. 30 Abs. 3
-Art. 31 Abs. 4
-Art. 31 Abs. 4
-Art. 31 Abs. 5
-Art. 32 Abs. 1
-Art. 33 Abs. 1
-Art. 34 Abs. 1
-Art. 34 Abs. 1
-Art. 35 Abs. 2
-Art. 35 Abs. 2
-Art. 35 Abs. 4
-Art. 35 Abs. 5
-Art. 36
-Art. 37
+Art. 24 Abs. 4
 
-38
+751.11
 Beschluss
 17.03.2014
+24.06.2020
+24.06.2020
+24.06.2020
+10.11.1993
+24.06.2020
+10.11.1993
+10.04.2008
+24.06.2020
+17.03.2014
+17.03.2014
+17.03.2014
+28.03.2006
+24.06.2020
+17.03.2014
 17.03.2014
 17.03.2014
 17.03.2014
 17.03.2014
 17.03.2014
 28.03.2006
+24.06.2020
 28.03.2006
+24.06.2020
 10.04.2008
 17.03.2014
+24.06.2020
 28.03.2006
+24.06.2020
 28.03.2006
+24.06.2020
 28.03.2006
+24.06.2020
 07.06.2001
 28.03.2006
+24.06.2020
 28.03.2006
+24.06.2020
 28.03.2006
+24.06.2020
 10.04.2008
 28.01.2009
 07.06.2001
 28.03.2006
-28.03.2006
-10.04.2008
-10.04.2008
-17.09.1992
-10.04.2008
-28.03.2006
-28.03.2006
-10.04.2008
-10.04.2008
-10.04.2008
-28.03.2006
-17.09.1992
-28.03.2006
-17.03.2014
-28.03.2006
-28.03.2006
-28.03.2006
-17.03.2014
-07.06.2001
-17.03.2014
-17.03.2014
-02.05.1995
-17.03.2014
-02.05.1995
+24.06.2020
 
 Inkrafttreten
 01.01.2015
+01.08.2020
+01.08.2020
+01.08.2020
+01.01.1994
+01.08.2020
+01.01.1994
+01.01.2009
+01.08.2020
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2010
+01.08.2020
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2010
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2009
 01.01.2015
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2002
 01.01.2010
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2009
 01.09.2009
 01.01.2002
 01.01.2010
+01.08.2020
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+14-89
+20-065
+20-065
+20-065
+1993 d 696 | f 714
+20-065
+1993 d 696 | f 714
+08-109
+20-065
+14-89
+14-89
+14-89
+08-134, 09-90
+20-065
+14-89
+14-89
+14-89
+14-89
+14-89
+14-89
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-109
+14-89
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+01-87
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-109
+09-64
+01-87
+08-134, 09-90
+20-065
+
+751.11
+Element
+Art. 25 Abs. 3
+Art. 25 Abs. 3
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 25 Abs. 4
+Art. 25 Abs. 6
+Art. 25 Abs. 6
+Art. 25 Abs. 6
+Art. 27 Abs. 1
+Art. 27 Abs. 1
+Art. 27 Abs. 3
+Art. 27 Abs. 3
+Art. 28 Abs. 3
+Art. 28 Abs. 3
+Art. 29 Abs. 1
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 2
+Art. 30 Abs. 3
+Art. 30 Abs. 3
+Art. 31 Abs. 4
+Art. 31 Abs. 4
+Art. 31 Abs. 4
+Art. 31 Abs. 5
+Art. 31 Abs. 5
+Art. 32 Abs. 1
+Art. 32 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 2
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 35 Abs. 4
+Art. 35 Abs. 5
+Art. 36
+Art. 37
+Art. 37
+Art. 37a
+Art. 37a Abs. 4
+Art. 37b
+
+40
+Beschluss
+28.03.2006
+10.04.2008
+24.06.2020
+10.04.2008
+24.06.2020
+17.09.1992
+10.04.2008
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+10.04.2008
+24.06.2020
+10.04.2008
+24.06.2020
+10.04.2008
+24.06.2020
+28.03.2006
+24.06.2020
+17.09.1992
+28.03.2006
+24.06.2020
+17.03.2014
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+17.03.2014
+24.06.2020
+07.06.2001
+17.03.2014
+24.06.2020
+24.06.2020
+17.03.2014
+24.06.2020
+02.05.1995
+17.03.2014
+02.05.1995
+17.03.2014
+17.03.2014
+09.06.2016
+17.03.2014
+
+Inkrafttreten
 01.01.2010
 01.01.2009
+01.08.2020
 01.01.2009
+01.08.2020
 15.12.1992
 01.01.2009
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2009
+01.08.2020
 01.01.2009
+01.08.2020
 01.01.2009
+01.08.2020
 01.01.2010
+01.08.2020
 15.12.1992
 01.01.2010
+01.08.2020
 01.01.2015
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2010
+01.08.2020
 01.01.2010
 01.01.2015
+01.08.2020
 01.01.2002
 01.01.2015
+01.08.2020
+01.08.2020
 01.01.2015
+01.08.2020
 01.01.1996
 01.01.2015
 01.01.1996
+01.01.2015
+01.01.2015
+01.04.2017
+01.01.2015
 
 Änderung
 geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -2760,296 +3328,325 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
-14-89
-14-89
-14-89
-14-89
-14-89
-14-89
-08-134, 09-90
 08-134, 09-90
 08-109
-14-89
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-01-87
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
+20-065
 08-109
-09-64
-01-87
-08-134, 09-90
-08-134, 09-90
-08-109
-08-109
+20-065
 1992 d 332 | f 346
 08-109
+20-065
 08-134, 09-90
+20-065
 08-134, 09-90
+20-065
 08-109
+20-065
 08-109
+20-065
 08-109
+20-065
 08-134, 09-90
+20-065
 1992 d 332 | f 346
 08-134, 09-90
+20-065
 14-89
+20-065
 08-134, 09-90
+20-065
 08-134, 09-90
+20-065
 08-134, 09-90
 14-89
+20-065
 01-87
 14-89
+20-065
+20-065
 14-89
+20-065
 95-75
 14-89
 95-75
+14-89
+14-89
+17-008
+14-89
 
-39
+41
 Element
-Art. 37
-Art. 37a
-Art. 37a Abs. 4
-Art. 37b
+Art. 37b Abs. 2
 Art. 37c
+Art. 37c Abs. 1
 Art. 38
 Art. 38
+Art. 38 Abs. 1
 Art. 38a
 Art. 39 Abs. 4
+Art. 39 Abs. 4
+Art. 39 Abs. 5
 Art. 39 Abs. 5
 Art. 40
+Art. 40 Abs. 1
 Art. 40 Abs. 1
 Art. 41
 Art. 42
 Art. 43 Abs. 1
 Art. 43 Abs. 1
+Art. 43 Abs. 1
+Art. 43 Abs. 2
 Art. 43 Abs. 2
 Art. 43 Abs. 2
 Art. 43 Abs. 4
 Art. 44 Abs. 1
+Art. 44 Abs. 1
+Art. 44 Abs. 3
 Art. 44 Abs. 3
 Art. 44 Abs. 4
 Art. 44 Abs. 4
+Art. 44 Abs. 4
+Art. 45 Abs. 1
 Art. 45 Abs. 1
 Art. 45 Abs. 2
 Art. 45 Abs. 2
+Art. 45 Abs. 2
+Art. 45 Abs. 3
 Art. 45 Abs. 3
 Art. 45 Abs. 4
+Art. 45 Abs. 4
+Art. 45 Abs. 5
 Art. 45 Abs. 5
 Art. 45 Abs. 6
+Art. 45 Abs. 6
 Art. 46 Abs. 1
+Art. 46 Abs. 1
+
+751.11
+Beschluss
+24.06.2020
+17.03.2014
+24.06.2020
+02.05.1995
+17.03.2014
+24.06.2020
+17.03.2014
+28.03.2006
+24.06.2020
+17.03.2014
+24.06.2020
+17.03.2014
+02.05.1995
+24.06.2020
+17.03.2014
+17.03.2014
+29.10.1997
+28.03.2006
+24.06.2020
+24.03.1993
+28.03.2006
+24.06.2020
+29.10.1997
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+24.03.1993
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+17.09.1992
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+24.03.1993
+24.06.2020
+28.03.2006
+24.06.2020
+
+Inkrafttreten
+01.08.2020
+01.01.2015
+01.08.2020
+01.01.1996
+01.01.2015
+01.08.2020
+01.01.2015
+01.01.2010
+01.08.2020
+01.01.2015
+01.08.2020
+01.01.2015
+01.01.1996
+01.08.2020
+01.01.2015
+01.01.2015
+01.01.1998
+01.01.2010
+01.08.2020
+01.01.1993
+01.01.2010
+01.08.2020
+01.01.1998
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.1993
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+15.12.1992
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.1993
+01.08.2020
+01.01.2010
+01.08.2020
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-065
+14-89
+20-065
+95-75
+14-89
+20-065
+14-89
+08-134, 09-90
+20-065
+14-89
+20-065
+14-89
+95-75
+20-065
+14-89
+14-89
+97-100
+08-134, 09-90
+20-065
+1993 d 247 | f 260
+08-134, 09-90
+20-065
+97-100
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+1993 d 247 | f 260
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+1992 d 332 | f 346
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+1993 d 247 | f 260
+20-065
+08-134, 09-90
+20-065
+
+751.11
+Element
+Art. 46 Abs. 2, c
 Art. 46 Abs. 2, c
 Art. 46 Abs. 2, d
+Art. 46 Abs. 2, d
+Art. 46 Abs. 3
+Art. 47 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 2
 Art. 47 Abs. 3
 Art. 47 Abs. 4
 Art. 47 Abs. 4
+Art. 47 Abs. 4
 Art. 48 Abs. 1
 Art. 48 Abs. 1
 Art. 48 Abs. 3
+Art. 48 Abs. 3
+Art. 49 Abs. 1
 Art. 49 Abs. 1
 Art. 49 Abs. 2
 Art. 49 Abs. 3
-
-751.11
-Beschluss
-17.03.2014
-17.03.2014
-09.06.2016
-17.03.2014
-17.03.2014
-02.05.1995
-17.03.2014
-17.03.2014
-28.03.2006
-17.03.2014
-17.03.2014
-02.05.1995
-17.03.2014
-17.03.2014
-29.10.1997
-28.03.2006
-24.03.1993
-28.03.2006
-29.10.1997
-28.03.2006
-28.03.2006
-24.03.1993
-28.03.2006
-28.03.2006
-17.09.1992
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
-24.03.1993
-28.03.2006
-28.03.2006
-28.03.2006
-29.10.1997
-28.03.2006
-29.10.1997
-29.10.1997
-29.10.1997
-28.03.2006
-28.01.2009
-17.03.2014
-17.03.2014
-17.03.2014
-17.03.2014
-17.03.2014
-
-Inkrafttreten
-01.01.2015
-01.01.2015
-01.04.2017
-01.01.2015
-01.01.2015
-01.01.1996
-01.01.2015
-01.01.2015
-01.01.2010
-01.01.2015
-01.01.2015
-01.01.1996
-01.01.2015
-01.01.2015
-01.01.1998
-01.01.2010
-01.01.1993
-01.01.2010
-01.01.1998
-01.01.2010
-01.01.2010
-01.01.1993
-01.01.2010
-01.01.2010
-15.12.1992
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.1993
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.1998
-01.01.2010
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.2010
-01.09.2009
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Änderung
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-14-89
-14-89
-17-008
-14-89
-14-89
-95-75
-14-89
-14-89
-08-134, 09-90
-14-89
-14-89
-95-75
-14-89
-14-89
-97-100
-08-134, 09-90
-1993 d 247 | f 260
-08-134, 09-90
-97-100
-08-134, 09-90
-08-134, 09-90
-1993 d 247 | f 260
-08-134, 09-90
-08-134, 09-90
-1992 d 332 | f 346
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-1993 d 247 | f 260
-08-134, 09-90
-08-134, 09-90
-08-134, 09-90
-97-100
-08-134, 09-90
-97-100
-97-100
-97-100
-08-134, 09-90
-09-64
-14-89
-14-89
-14-89
-14-89
-14-89
-
-751.11
-Element
+Art. 49 Abs. 3
+Art. 50 Abs. 2
 Art. 50 Abs. 2
 Art. 51
+Art. 51 Abs. 1
 Art. 51 Abs. 2
+Art. 52 Abs. 2
 Art. 52 Abs. 2
 Art. 52 Abs. 3
 Art. 52 Abs. 3
@@ -3059,6 +3656,7 @@ Art. 56
 Art. 58a
 Art. 58a Abs. 3
 Art. 58a Abs. 3
+Art. 58a Abs. 3
 Art. 59 Abs. 2
 Art. 63 Abs. 1
 Art. 63 Abs. 1
@@ -3066,12 +3664,37 @@ Art. 64
 Art. 64 Abs. 1
 Art. 64a
 
-40
+42
 Beschluss
 28.03.2006
+24.06.2020
+28.03.2006
+24.06.2020
+24.06.2020
+29.10.1997
+28.03.2006
+24.06.2020
+29.10.1997
+29.10.1997
+29.10.1997
+28.03.2006
+24.06.2020
+28.01.2009
+17.03.2014
+17.03.2014
+24.06.2020
+17.03.2014
+24.06.2020
+17.03.2014
+17.03.2014
+24.06.2020
+28.03.2006
+24.06.2020
 10.04.2008
+24.06.2020
 17.03.2014
 10.04.2008
+24.06.2020
 02.05.1995
 10.04.2008
 10.04.2008
@@ -3080,6 +3703,7 @@ Beschluss
 02.05.1995
 29.10.1997
 29.10.1997
+24.06.2020
 29.10.1997
 07.06.2001
 17.03.2014
@@ -3089,9 +3713,34 @@ Beschluss
 
 Inkrafttreten
 01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.08.2020
+01.01.1998
+01.01.2010
+01.08.2020
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.2010
+01.08.2020
+01.09.2009
+01.01.2015
+01.01.2015
+01.08.2020
+01.01.2015
+01.08.2020
+01.01.2015
+01.01.2015
+01.08.2020
+01.01.2010
+01.08.2020
 01.01.2009
+01.08.2020
 01.01.2015
 01.01.2009
+01.08.2020
 01.01.1996
 01.01.2009
 01.01.2009
@@ -3100,6 +3749,7 @@ Inkrafttreten
 01.01.1996
 01.01.1998
 01.01.1998
+01.08.2020
 01.01.1998
 01.01.2002
 01.01.2015
@@ -3108,6 +3758,31 @@ Inkrafttreten
 01.01.2015
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3125,13 +3800,39 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 
 BAG-Fundstelle
 08-134, 09-90
+20-065
+08-134, 09-90
+20-065
+20-065
+97-100
+08-134, 09-90
+20-065
+97-100
+97-100
+97-100
+08-134, 09-90
+20-065
+09-64
+14-89
+14-89
+20-065
+14-89
+20-065
+14-89
+14-89
+20-065
+08-134, 09-90
+20-065
 08-109
+20-065
 14-89
 08-109
+20-065
 95-75
 08-109
 08-109
@@ -3140,6 +3841,7 @@ BAG-Fundstelle
 95-73
 97-100
 97-100
+20-065
 97-100
 01-87
 14-89
