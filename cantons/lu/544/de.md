@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2018-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3279/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2018)
+vom 03.03.2015 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -94,15 +94,15 @@ beschliesst:
 - b. Schulgelder pro Schuljahr:
   -  Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton, nach erfülltem 9. Schuljahr
   -  Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-  -  Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-  -  obligatorisches Instrument oder Gesang (nach Erfüllen der obligatorischen Schulzeit)
-  -  erstes freiwilliges Instrument oder Gesang
-  -  zweites freiwilliges Instrument oder Gesang
-  -  Instrumental- oder Gesangsunterricht für Lernende mit Schwerpunktfach Musik, Lernende von Musikklassen (exkl. allfällige Instrumentenmiete):
-  -  obligatorisches Instrument oder Gesang pro Lektion von 60 Minuten (nach Erfüllen der obligatorischen Schulzeit)
-  -  freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für erstes freiwilliges Instrument oder Gesang
-  -  freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für zweites freiwilliges Instrument oder Gesang
-  -  Für Lernende von Musikklassen bleiben für den Besuch von weiteren Musikfächern an der Musikhochschule Luzern besondere Anordnungen vorbehalten.
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
   -  Mahlzeitenbeiträge (hauswirtschaftlicher Unterricht), pro Jahreskurs
 
 <sup>2</sup> Es werden an der Maturitätsschule für Erwachsene folgende Gebühren und Schulgelder erhoben:
@@ -130,14 +130,8 @@ beschliesst:
 
 - a. Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
 - b. Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
-- c. Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-  -  obligatorisches Instrument oder Gesang
-  -  erstes freiwilliges Instrument oder Gesang
-  -  zweites freiwilliges Instrument oder Gesang
-- d. Instrumental- oder Gesangsunterricht für Lernende von Fachmittelschulen mit Profil Musik (exkl. allfällige Instrumentenmiete):
-  -  obligatorisches Instrument oder Gesang, pro Lektion von 60 Minuten
-  -  freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim ersten freiwilligen Instrument oder Gesang
-  -  freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim zweiten freiwilligen Instrument oder Gesang
+- c. \* …
+- d. \* …
 - e. Vorbereitungskurs auf die Aufnahmeprüfung Berufsmaturität Fachklasse Grafik
 - f. \* Grundlagenkurs Grafik
 
@@ -230,6 +224,7 @@ beschliesst:
   -  Zertifikat
   -  Bachelor-Diplomprüfungen, pro Semester (insgesamt maximal Fr. 420.–)
   -  Master-Diplomprüfungen, pro Semester (insgesamt maximal Fr. 210.–)
+  -  Master-Diplomprüfungen im Masterstudiengang Joint Medical Master der Universitäten Luzern und Zürich, pro Studienjahr
   -  Doktorat
   -  Diplomprüfung Religionspädagogisches Institut
   -  Zertifikat Religionspädagogisches Institut
@@ -275,9 +270,7 @@ beschliesst:
 
 <sup>1</sup> Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse, Deutsch als Zweitsprache) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben. \*
 
-###### § 14a \* Geschwisterrabatt Instrumental- oder Gesangsunterricht
-
-<sup>1</sup> Die Gymnasien, Fachmittelschulen, Wirtschaftsmittelschulen, die Gesundheitsmittelschule, die Informatikmittelschule und die Fachklasse Grafik gewähren einen Geschwisterrabatt für den obligatorischen oder den ersten freiwilligen Instrumental- oder Gesangsunterricht von je Fr. 100.– pro Lernenden oder Lernende.
+###### § 14a \* …
 
 ###### § 15 Benützungsgebühren und Beiträge zur Schadendeckung
 
@@ -297,11 +290,11 @@ beschliesst:
 
 ###### § 19 Aufnahmebestätigung und Abmeldung
 
-<sup>1</sup> Die Schul- und Studiengelder, einschliesslich jener für den Instrumentalunterricht, werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt.
+<sup>1</sup> Die Schul- und Studiengelder werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt. \*
 
 ###### § 20 Erlass und Teilzahlung
 
-<sup>1</sup> In Härtefällen können die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Beim freiwilligen Instrumental- und Gesangsunterricht können die Schulleitungen das Schulgeld anteilsmässig erlassen, wenn besondere Gründe (Relegation, Schulaustritt, Arztzeugnis usw.) vorliegen. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. \*
+<sup>1</sup> In Härtefällen können die Rektorate der Universität Luzern und der Pädagogischen Hochschule Luzern Zahlungspflichtigen das Schul- und Studiengeld ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Bei den übrigen Schulen liegt diese Kompetenz bei Zahlungspflichtigen mit Wohnsitz im Kanton Luzern bei den Schulleitungen, bei ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Werden Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. \*
 
 ###### § 21 Gaststudierende
 
@@ -337,16 +330,27 @@ G 2015 94
 | § 2 Abs. 3, a.<sup>bis</sup> | 12.05.2015 | 01.08.2015 | eingefügt | G 2015 204 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
 | § 2 Abs. 3<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
+| § 3 Abs. 1, b., 3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 3.1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 3 Abs. 1, b., 3.1. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 3.2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 3 Abs. 1, b., 3.2. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
+| § 3 Abs. 1, b., 3.3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
+| § 3 Abs. 1, b., 4. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 4.1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 3 Abs. 1, b., 4.1. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 1, b., 4.2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 3 Abs. 1, b., 4.2. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
+| § 3 Abs. 1, b., 4.3. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
+| § 3 Abs. 1, b., 5. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 3 Abs. 3 | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 | 14.02.2017 | 01.03.2017 | Titel geändert | G 2017-041 |
 | § 4 Abs. 1, b. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
 | § 4 Abs. 2 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 4 Abs. 2, c. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 4 Abs. 2, c., 1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 Abs. 2, c., 2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 4 Abs. 2, d. | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 4 Abs. 2, d., 1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 Abs. 2, d., 2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 Abs. 2, f. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
@@ -379,13 +383,17 @@ G 2015 94
 | § 6 Abs. 4 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 5 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 6 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 10 Abs. 1, a., 3.<sup>bis</sup> | 07.04.2020 | 01.08.2020 | eingefügt | G 2020-030 |
 | § 10 Abs. 1, c.<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
 | § 11 Abs. 1, b. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
 | § 14 Abs. 1 | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 14a | 16.06.2017 | 01.08.2017 | eingefügt | G 2017-067 |
+| § 14a | 10.03.2020 | 01.08.2020 | aufgehoben | G 2020-017 |
 | § 15 Abs. 1 | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
 | § 16 Abs. 1 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 19 Abs. 1 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | § 20 Abs. 1 | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
+| § 20 Abs. 1 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | § 22a | 19.09.2017 | 01.08.2018 | eingefügt | G 2017-095 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -448,6 +456,21 @@ G 2015 94
 | 13.03.2018 | 01.08.2018 | § 11 Abs. 1, b. | geändert | G 2018-021 |
 | 13.03.2018 | 01.08.2018 | § 15 Abs. 1 | geändert | G 2018-021 |
 | 13.03.2018 | 01.08.2018 | § 20 Abs. 1 | geändert | G 2018-021 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 3. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 3.1. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 3.2. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 3.3. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 4. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 4.1. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 4.2. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 4.3. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 3 Abs. 1, b., 5. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 4 Abs. 2, c. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 4 Abs. 2, d. | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 14a | aufgehoben | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 19 Abs. 1 | geändert | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 20 Abs. 1 | geändert | G 2020-017 |
+| 07.04.2020 | 01.08.2020 | § 10 Abs. 1, a., 3.<sup>bis</sup> | eingefügt | G 2020-030 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
