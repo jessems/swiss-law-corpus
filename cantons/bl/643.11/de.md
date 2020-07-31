@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2019-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/2709/show_as_json"
+version: "2020-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/2728/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Gymnasium (Maturitätsschule und Fachmittelschule) \*
 
-Vom 13.05.2003 (Stand 01.08.2019)
+Vom 13.05.2003 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -115,9 +115,11 @@ beschliesst:
 
 ###### § 8a \* Anmeldung
 
-<sup>1</sup> Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium bzw. eine Fachmittelschule des Kantons Basel-Landschaft an. \*
+<sup>1</sup> Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium (Maturitätsschule bzw. Fachmittelschule) des Kantons Basel-Landschaft an. \*
 
-<sup>2</sup> Mit der Anmeldung geben sie 2 Prioritäten betreffend Schulort oder Maturitätsprofil an.
+<sup>2</sup> Mit der Anmeldung geben sie das gewünschte Maturitätsprofil (Maturitätsschule) bzw. Berufsfeld (Fachmittelschule) an. \*
+
+<sup>2<sup>bis</sup></sup> Sie können ein weiteres Maturitätsprofil bzw. Berufsfeld ihres Interesses angeben. \*
 
 <sup>3</sup> … \*
 
@@ -138,9 +140,9 @@ beschliesst:
 
 ###### § 10 \* Zuteilung der Schülerinnen und Schüler \*
 
-<sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf Zuteilung zu einem basellandschaftlichen Gymnasium bzw. einer basellandschaftlichen Fachmittelschule, in der Regel zu demjenigen bzw. derjenigen, welches bzw. welche ihrem Wohnort am nächsten liegt. \*
+<sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf Zuteilung zu einem basellandschaftlichen Gymnasium (Maturitätsschule oder Fachmittelschule). \*
 
-<sup>2</sup> Sie haben unter Vorbehalt von § 8 Abs. 2 Anspruch auf Zuteilung zu einem gewünschten Maturitätsprofil. \*
+<sup>2</sup> Sie haben unter Vorbehalt von § 8 Abs. 2 Anspruch auf Zuteilung zu einem gewünschten Maturitätsprofil (Maturitätsschule) bzw. Berufsfeld (Fachmittelschule). \*
 
 <sup>3</sup> Den Wünschen der Schülerinnen und Schüler in Bezug auf den Schulort wird nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. \*
 
@@ -650,6 +652,11 @@ GS 34.0985
 | 18.06.2019 | 01.08.2019 | § 27a | eingefügt | GS 2019.030 |
 | 18.06.2019 | 01.08.2019 | § 35a Abs. 3, Bst. o. | geändert | GS 2019.030 |
 | 18.06.2019 | 01.08.2019 | § 35a Abs. 3, Bst. p. | eingefügt | GS 2019.030 |
+| 15.09.2020 | 01.08.2020 | § 8a Abs. 1 | geändert | GS 2020.072 |
+| 15.09.2020 | 01.08.2020 | § 8a Abs. 2 | geändert | GS 2020.072 |
+| 15.09.2020 | 01.08.2020 | § 8a Abs. 2<sup>bis</sup> | eingefügt | GS 2020.072 |
+| 15.09.2020 | 01.08.2020 | § 10 Abs. 1 | geändert | GS 2020.072 |
+| 15.09.2020 | 01.08.2020 | § 10 Abs. 2 | geändert | GS 2020.072 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -679,6 +686,9 @@ GS 34.0985
 | § 8 Abs. 3 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 8a | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 8a Abs. 1 | 22.12.2015 | 01.01.2016 | geändert | GS 2015.098 |
+| § 8a Abs. 1 | 15.09.2020 | 01.08.2020 | geändert | GS 2020.072 |
+| § 8a Abs. 2 | 15.09.2020 | 01.08.2020 | geändert | GS 2020.072 |
+| § 8a Abs. 2<sup>bis</sup> | 15.09.2020 | 01.08.2020 | eingefügt | GS 2020.072 |
 | § 8a Abs. 3 | 22.12.2015 | 01.01.2016 | aufgehoben | GS 2015.098 |
 | § 8a Abs. 4 | 22.12.2015 | 01.01.2016 | aufgehoben | GS 2015.098 |
 | § 9 Abs. 1 | 14.02.2012 | 01.03.2012 | geändert | GS 37.833 |
@@ -694,7 +704,9 @@ GS 34.0985
 | § 10 | 14.02.2012 | 01.03.2012 | totalrevidiert | GS 37.833 |
 | § 10 | 28.01.2014 | 01.01.2015 | Titel geändert | GS 2014.010 |
 | § 10 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 10 Abs. 1 | 15.09.2020 | 01.08.2020 | geändert | GS 2020.072 |
 | § 10 Abs. 2 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 10 Abs. 2 | 15.09.2020 | 01.08.2020 | geändert | GS 2020.072 |
 | § 10 Abs. 3 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 10 Abs. 4 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 11 | 11.05.2004 | 01.08.2004 | Titel geändert | GS 35.145 |
