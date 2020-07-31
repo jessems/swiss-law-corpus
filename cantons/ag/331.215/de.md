@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.215"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2018-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.215/versions/2653/show_as_json"
+version: "2020-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.215/versions/3644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1623"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Spitalliste
 
 (SpiliV)
 
-Vom 06.03.2013 (Stand 01.11.2018)
+Vom 06.03.2013 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 <sup>2</sup> Sie müssen zudem die folgenden allgemeinen Anforderungen erfüllen:
 
-- a) \* Bereitschaft zur uneingeschränkten Aufnahme von Patientinnen und Patienten gemäss Art. 41a KVG. Der Anteil ausschliesslich grundversicherter Patientinnen und Patienten muss mindestens 50 % der Gesamtanzahl der stationären Behandlungen betragen,
+- a) \* Bereitschaft zur uneingeschränkten Aufnahme von Patientinnen und Patienten gemäss Art. 41a KVG.
 - b) \* Einhaltung von Mindestmengen und Infrastrukturvorgaben gemäss den Vorgaben in den Bewerbungsunterlagen,
 - c) \* schriftlicher Nachweis zu Qualitätsanforderungen, namentlich zum Beschwerde- und Risikomanagement, zur Personalverfügbarkeit und -qualifikation, zur Spitalhygiene- und Infektionsprävention, zur Patientensicherheit und zur kardiopulmonalen Reanimation gemäss den Vorgaben in den Bewerbungsunterlagen,
 - d) \* …
@@ -201,6 +201,7 @@ Grünenfelder
 | 12.09.2018 | 01.11.2018 | § 10 Abs. 2 | geändert | 2018/6-10 |
 | 12.09.2018 | 01.11.2018 | § 10 Abs. 3 | geändert | 2018/6-10 |
 | 12.09.2018 | 01.11.2018 | § 10 Abs. 4 | eingefügt | 2018/6-10 |
+| 03.06.2020 | 01.08.2020 | § 2 Abs. 2, lit. a) | geändert | 2020/9-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -210,6 +211,7 @@ Grünenfelder
 | § 1a | 12.09.2018 | 01.11.2018 | eingefügt | 2018/6-10 |
 | § 2 Abs. 1 | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
 | § 2 Abs. 2, lit. a) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
+| § 2 Abs. 2, lit. a) | 03.06.2020 | 01.08.2020 | geändert | 2020/9-12 |
 | § 2 Abs. 2, lit. b) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
 | § 2 Abs. 2, lit. c) | 12.09.2018 | 01.11.2018 | geändert | 2018/6-10 |
 | § 2 Abs. 2, lit. d) | 12.09.2018 | 01.11.2018 | aufgehoben | 2018/6-10 |
