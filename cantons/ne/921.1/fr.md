@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.1"
 title: "Loi cantonale sur les forêts"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/188087/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10459"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 cantonale sur les forêts (LCFo)
 
 Etat au
-1er avril 2020
+1er août 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les forêts (LFo), du 4 octobre 19911), et l'ordonnance sur
@@ -154,7 +154,6 @@ Art. 9 Aucun défrichement ne peut être entrepris dans une forêt sans avoir
 été autorisé par l'autorité fédérale ou cantonale compétente.
 
 921.1
-
 Compétence
 
 Art. 10 Le département est l'autorité cantonale compétente pour accorder,
@@ -228,6 +227,7 @@ registre foncier
 Art. 15 Le service est l'autorité cantonale compétente pour faire inscrire au
 registre foncier la mention de l'obligation de fournir une compensation en
 nature ou de prendre des mesures de protection de la nature et du paysage.
+
 4)
 5)
 
@@ -480,7 +480,7 @@ Art. 318) 1Le service chargé des forêts est l'organe d'exécution du
 département.
 2
 
-Il est dirigé par l'ingénieur forestier cantonal.
+Abrogé.
 
 3
 
@@ -492,15 +492,17 @@ cantonale
 
 Art. 32 1Le Conseil d'Etat nomme, au début de chaque période
 administrative, une commission forestière cantonale de dix-sept membres.
-Chaque arrondissement forestier doit être représenté dans la commission,
-ainsi que les milieux et les organisations intéressés.
+
 8)
 
 6
 
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 23 juin 2020 (FO 2020 N° 28)
+avec effet rétroactif au 1er août 2020
 
 921.1
+Chaque arrondissement forestier doit être représenté dans la commission,
+ainsi que les milieux et les organisations intéressés.
 2
 
 Celle-ci est présidée par le conseiller d'Etat, chef du département. Son
@@ -572,14 +574,14 @@ confiée à des forestiers diplômés. Ils en désignent l'autorité exécutive.
 
 Chaque cantonnement peut également comprendre un secteur d'appui aux
 forêts privées.
-3
-
-La répartition des frais incombant à chaque partenaire fait l'objet d'une
-convention soumise à l'approbation du département.
 
 7
 
 921.1
+3
+
+La répartition des frais incombant à chaque partenaire fait l'objet d'une
+convention soumise à l'approbation du département.
 Forestiers de
 cantonnement
 
@@ -649,20 +651,21 @@ privées
 Art. 42 Les forêts privées ne peuvent être partagées sans l'autorisation du
 département.
 
+8
+
+921.1
 Délimitation
 
 Art. 43
-2
 
 1
 
 Chaque propriété en nature de forêt doit être nettement délimitée.
 
+2
+
 Le propriétaire a le droit d'y laisser subsister, d'y replanter et d'y laisser croître
 le bois jusqu'à la ligne séparative du fonds voisin.
-8
-
-921.1
 3
 
 Les plantations forestières faites en pleine terre agricole doivent être distantes
@@ -738,14 +741,14 @@ l'ingénieur forestier d'arrondissement.
 
 Il est soumis à l'approbation de l'autorité exécutive concernée et à la sanction
 du département.
-Forêts privées
-
-Art. 49 1La gestion des forêts privées incombe aux propriétaires. Ceux-ci
-peuvent solliciter les conseils et l'appui du service.
 
 9
 
 921.1
+Forêts privées
+
+Art. 49 1La gestion des forêts privées incombe aux propriétaires. Ceux-ci
+peuvent solliciter les conseils et l'appui du service.
 2
 
 Le plan de gestion des forêts privées peut revêtir une forme simplifiée
@@ -916,11 +919,11 @@ concernant l'apprentissage et l'examen de fin d'apprentissage de forestierbûche
 
 Vulgarisation
 
-Art. 64 1Le département veille à assurer la vulgarisation auprès des
-propriétaires de forêts.
 11
 
 921.1
+Art. 64 1Le département veille à assurer la vulgarisation auprès des
+propriétaires de forêts.
 2
 
 Lors du martelage, les agents du service forestier sont notamment tenus de
@@ -1008,12 +1011,12 @@ c) utilisation
 
 Art. 72 L'utilisation du fonds est du ressort:
 a) du département, pour le fonds cantonal;
-b) du Conseil communal, ou de l'autorité exécutive concernée, pour les autres
-fonds.
 
 12
 
 921.1
+b) du Conseil communal, ou de l'autorité exécutive concernée, pour les autres
+fonds.
 Fonds cantonal
 pour la
 conservation de la
@@ -1082,9 +1085,6 @@ crédits budgétaires.
 
 Elles peuvent être allouées:
 
-a) pour des programmes, sous forme de subventions globales assorties d’un
-accord de prestations;
-b) pour des projets particuliers, sous forme de subventions forfaitaires.
 9)
 
 Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
@@ -1095,6 +1095,9 @@ Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
 13
 
 921.1
+a) pour des programmes, sous forme de subventions globales assorties d’un
+accord de prestations;
+b) pour des projets particuliers, sous forme de subventions forfaitaires.
 Le Conseil d’Etat désigne l’autorité compétente pour fixer les montants des
 subventions forfaitaires.
 3
@@ -1159,19 +1162,6 @@ jusqu'à 40.000 francs.
 
 La tentative et la complicité sont punissables.
 
-Infractions
-commises dans la
-gestion d'une
-entreprise
-
-Art. 82 1Lorsqu'une infraction est commise dans la gestion d'une personne
-morale, d'une société commerciale ou d'une entreprise individuelle, les
-dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
-agir pour elle.
-2
-
-La personne morale, la société ou le propriétaire de l'entreprise sont
-solidairement responsables de l'amende et des frais, à moins qu'ils ne
 12)
 
 Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
@@ -1185,12 +1175,23 @@ Teneur selon L du 6 novembre 2007 (FO 2007 N° 86)
 14
 
 921.1
+Infractions
+commises dans la
+gestion d'une
+entreprise
+
+Art. 82 1Lorsqu'une infraction est commise dans la gestion d'une personne
+morale, d'une société commerciale ou d'une entreprise individuelle, les
+dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
+agir pour elle.
+2
+
+La personne morale, la société ou le propriétaire de l'entreprise sont
+solidairement responsables de l'amende et des frais, à moins qu'ils ne
 prouvent avoir pris toutes mesures utiles pour assurer une gestion conforme
 aux prescriptions légales et réglementaires en vigueur.
 3
-
 Le jugement pénal fixe l'étendue de cette responsabilité.
-
 Communication
 des décisions
 
@@ -1198,6 +1199,7 @@ Art. 83 1Toute décision prise par une autorité pénale du canton en applicatio
 de la loi fédérale sur les forêts, de la présente loi ou de ses dispositions
 d'exécution doit être communiquée d'office au département.
 2
+
 Si celui-ci en fait la demande, le dossier doit lui être soumis.
 
 CHAPITRE 9
@@ -1211,10 +1213,10 @@ Art. 84 1Les autorisations délivrées avant l'entrée en vigueur de la présent
 loi restent valables pour autant que leurs titulaires satisfassent aux nouvelles
 exigences de la loi.
 2
-
 A défaut, elles seront maintenues aux conditions et selon les modalités
 arrêtées par le Conseil d'Etat. Leurs titulaires pourront au besoin bénéficier
 d'un délai pour s'adapter.
+
 b) procédures en
 cours
 
@@ -1251,10 +1253,8 @@ Promulgation
 Art. 89 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
 2
-Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 3 avril 1996.
-L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
+Il fixe la date de son entrée en vigueur.
 
 18)
 19)
@@ -1263,6 +1263,13 @@ RLN I 333
 RSN 461.303
 
 15
+
+921.1
+
+Loi promulguée par le Conseil d'Etat le 3 avril 1996.
+L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
+
+16
 
 921.1
 TABLE DES MATIERES
@@ -1276,6 +1283,7 @@ Définition de la forêt .......................................................
 Forêts publiques ...............................................................................
 Principe .............................................................................................
 
+Article
 1
 2
 3
@@ -1328,10 +1336,6 @@ a) véhicules à moteur ........................................................
 b) cyclisme et équitation ...................................................................
 Autres activités...................................................................................
 
-16
-
-Article
-
 20
 21
 22
@@ -1362,6 +1366,8 @@ Commission forestière cantonale ...............................................
 30
 31
 32
+
+17
 
 921.1
 Section 2: Organisation forestière
@@ -1396,10 +1402,6 @@ a) but et contenu ..............................................................
 b) élaboration et révision ..................................................................
 Sylviculture .......................................................................................
 
-40
-41
-42
-43
 44
 45
 46
@@ -1459,11 +1461,16 @@ Financement de l'organisation forestière ......................................
 Emoluments
 a) en cas d'instruction et de décision ................................................
 b) pour des prestations fournies aux propriétaires privés ..................
+18
+
+40
+41
+42
+43
 
 66
 67
 68
-17
 
 921.1
 Participation de l'Etat à la rémunération des forestiers de
@@ -1480,8 +1487,6 @@ c) formes des subventions et limites ...........................................
 d) formes juridiques ..........................................................................
 Autres aides financières ....................................................................
 Prestations subventionnées avec le concours de la Confédération ...
-
-18
 
 69
 
@@ -1528,3 +1533,5 @@ Promulgation ...................................................................
 87
 88
 89
+
+19
