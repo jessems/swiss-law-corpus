@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/969/show_as_json"
+version: "2020-08-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/1323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisungen<br>über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen
 
-vom 26.05.2010 (Stand 01.01.2016)
+vom 26.05.2010 (Stand 01.08.2020)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -70,7 +70,7 @@ beschliesst:
 
 <sup>2</sup> Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder -kürzungen zur Verfügung steht[^4], keinen Anteil für individuelle Lohnmassnahmen vorsieht.
 
-<sup>3</sup> Das Departement Bildung und Kultur informiert den Regierungsrat jährlich über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die zusätzlichen Anstiege. \*
+<sup>3</sup> … \*
 
 ###### Art. 7 Zeitpunkt und Dauer der Laufbahnqualifikation
 
@@ -126,58 +126,15 @@ beschliesst:
 
 ###### Art. 14 Laufbahnstufen und Besoldungshöhe
 
-<sup>1</sup> Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorie A[^10] bei vollem Pensum jährlich die folgende Besoldung aus[^11]:
+<sup>1</sup> Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorien A, B, C und D[^10] bei vollem Pensum jährlich die Besoldung nach Anhang 3 der Besoldungsverordnung[^11] aus. \*
 
-| Laufbahnstufe | Besoldungshöhe |
-|---|---|
-| 1 | 93 221 |
-| 2 | 98 560 |
-| 3 | 103 899 |
-| 4 | 110 940 |
-| 5 | 114 216 |
-| 6 | 119 678 |
-| 7 | 121 983 |
-| 8 | 124 170 |
-| 9 | 125 262 |
-| 10 | 126 120 |
-| 11 | 135 236 |
-| 12 | 137 424 |
-| 13 | 139 613 |
-| 14 | 141 802 |
-| 15 | 143 992 |
-| 16 | 150 559 |
-| 17 | 153 047 |
-| 18 | 154 143 |
-| 19 | 154 939 |
-| 20 | 156 619 |
-| 21 \* | 157 205 |
-| 22 \* | 157 792 |
-| 23 \* | 158 378 |
-| 24 \* | 158 964 |
-| 25 \* | 159 550 |
-| 26 \* | 160 137 |
-| 27 \* | 160 723 |
-| 28 \* | 161 309 |
-| 29 \* | 161 895 |
-| 30 \* | 162 482 |
-| 31 \* | 163 068 |
-| 32 \* | 163 654 |
-| 33 \* | 164 240 |
-| 34 \* | 164 827 |
-| 35 \* | 165 413 |
-| 36 \* | 165 999 |
-| 37 \* | 166 585 |
-| 38 \* | 167 172 |
-| 39 \* | 167 758 |
-| 40 \* | 168 344 |
-
-<sup>2</sup> Für die Lehrenden der Kategorien B, C und D[^12] gelten die entsprechend tieferen Besoldungswerte.
+<sup>2</sup> … \*
 
 <sup>3</sup> Lehrende, welche in der zweiten Hälfte des Kalenderjahres in eine kantonale Schule eintreten, können erstmals zu Beginn des übernächsten Kalenderjahres auf der nächst höheren Stufe besoldet werden.
 
-<sup>4</sup> Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst[^13], werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
+<sup>4</sup> … \*
 
-<sup>5</sup> Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen.
+<sup>5</sup> Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen. Die Besoldungserhöhungen erfolgen im Rahmen der Gesamtsumme, die für Lohnerhöhungen zur Verfügung steht. \*
 
 ###### Art. 15 Besoldungseinstufung bei Beginn der Tätigkeit
 
@@ -189,7 +146,7 @@ beschliesst:
 
 ###### Art. 16
 
-<sup>1</sup> Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.[^14] Die bestehenden Arbeitsverträge werden beibehalten.
+<sup>1</sup> Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.[^12] Die bestehenden Arbeitsverträge werden beibehalten.
 
 <sup>2</sup> Die weiteren Bestimmungen treten am 1. Januar 2011 in Kraft.
 
@@ -229,6 +186,51 @@ Lf. Nr. / Abl. 1161
 | 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "39" | eingefügt | 1277 / 2014, S. 1356 |
 | 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "40" | eingefügt | 1277 / 2014, S. 1356 |
 | 11.05.2015 | 01.01.2016 | Art. 6 Abs. 3 | geändert | 1287 / 2015, S. 588 |
+| 03.03.2020 | 01.08.2020 | Art. 6 Abs. 3 | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1 | geändert | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "1" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "2" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "3" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "4" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "5" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "6" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "7" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "8" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "9" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "10" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "11" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "12" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "13" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "14" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "15" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "16" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "17" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "18" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "19" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "20" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "21" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "22" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "23" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "24" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "25" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "26" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "27" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "28" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "29" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "30" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "31" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "32" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "33" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "34" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "35" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "36" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "37" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "38" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "39" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 1, Tabelle, "40" | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 2 | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 4 | aufgehoben | 1395 / 2020, S. 278 |
+| 03.03.2020 | 01.08.2020 | Art. 14 Abs. 5 | geändert | 1395 / 2020, S. 278 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -239,26 +241,71 @@ Lf. Nr. / Abl. 1161
 | Art. 5 Abs. 2, b1) | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 5 Abs. 3 | 20.03.2012 | 01.05.2012 | eingefügt | 1218 / 2012, S. 364 |
 | Art. 6 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 6 Abs. 3 | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1 | 03.03.2020 | 01.08.2020 | geändert | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "1" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "2" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "3" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "4" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "5" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "6" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "7" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "8" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "9" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "10" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "11" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "12" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "13" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "14" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "15" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "16" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "17" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "18" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "19" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 1, Tabelle, "20" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "21" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "21" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "22" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "22" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "23" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "23" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "24" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "24" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "25" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "25" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "26" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "26" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "27" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "27" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "28" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "28" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "29" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "29" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "30" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "30" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "31" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "31" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "32" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "32" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "33" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "33" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "34" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "34" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "35" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "35" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "36" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "36" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "37" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "37" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "38" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "38" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "39" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "39" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
 | Art. 14 Abs. 1, Tabelle, "40" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "40" | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 2 | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 4 | 03.03.2020 | 01.08.2020 | aufgehoben | 1395 / 2020, S. 278 |
+| Art. 14 Abs. 5 | 03.03.2020 | 01.08.2020 | geändert | 1395 / 2020, S. 278 |
 
 [^1]: BVO (bGS 142.211)
 [^2]: Art. 1 Abs. 2 Anstellungsverordnung Volksschule (bGS 412.21)
@@ -269,8 +316,6 @@ Lf. Nr. / Abl. 1161
 [^7]: insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
 [^8]: VRPG (bGS 143.1)
 [^9]: Art. 69 Personalgesetz (PG; bGS 142.21)
-[^10]: Art. 18 Abs. 2 BVO
-[^11]: Stand per 1. Januar 2015 (RRB vom 9. Dezember 2014; Abl. 2014, S. 1355)
-[^12]: Art. 18 Abs. 2 BVO
-[^13]: Art. 35 Abs. 3 Personalgesetz (PG; bGS 142.21)
-[^14]: Art. 24 Abs. 2 BVO
+[^10]: Art. 18 Abs. 1 und 2 BVO
+[^11]: bGS 142.211
+[^12]: Art. 24 Abs. 2 BVO
