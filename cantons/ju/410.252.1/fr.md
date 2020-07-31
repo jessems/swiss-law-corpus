@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.252.1"
 title: "Ordonnance concernant le programme horaire des enseignants de la scolarité obligatoire"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/49446/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9331"
 format: "pdf"
 ---
@@ -115,18 +115,7 @@ peut, sur demande, autoriser des dérogations de durée limitée.
 
 2 …7)
 
-Allégement pour
-tâches
-d'encadrement
-et d'animation
-
-Art. 9 Les titulaires de tâches de direction ou d'animation ou d'autres tâches
-faisant l'objet d'un cahier des charges ratifié par le Service de l'enseignement
-bénéficient d'un allégement d'horaire conformément à l'ordonnance sur
-l'indemnisation et la diminution du temps d'enseignement des directeurs,
-médiateurs et titulaires d'autres fonctions dans les écoles enfantines,
-primaires et secondaires2).
-
+Art. 912)
 Allégement pour
 raison d'âge
 a) dès 50 ans
@@ -162,10 +151,6 @@ abrogatoire
 Art. 11 L'ordonnance du 6 décembre 1978 fixant le nombre des leçons
 obligatoires des enseignants est abrogée.
 
-3
-
-410.252.1
-
 Entrée en
 vigueur
 
@@ -177,7 +162,7 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
-4
+3
 
 410.252.1
 
@@ -267,14 +252,14 @@ en %
 96.15
 100.00
 
-5
+4
 
 410.252.1
 
 1)
 
 RSJU 173.11
-RSJU 410.252.24
+…
 3) Nouvelle teneur selon le ch. I de l'ordonnance du 31 mars 2009, en vigueur depuis le
 1er août 2009
 4) Nouvelle teneur selon le ch. I de l'ordonnance du 7 février 2012, en vigueur depuis le
@@ -295,6 +280,13 @@ depuis le 1er janvier 2015 (RSJU 413.254)
 l'administration cantonale du 27 avril 2016, en vigueur depuis le 1er août 2016
 11) Introduit(e) par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1 er août
 2019
+12) Abrogé par l’article 31 de l’ordonnance du 22 juin 2020 concernant les allègements de
+programme accordés aux enseignants de la scolarité obligatoire, en vigueur depuis le
+1er août 2020 (RSJU 410.252.3)
 2)
+
+5
+
+410.252.1
 
 6
