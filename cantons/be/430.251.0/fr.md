@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/116821/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.01.2020)
+du 28.03.2007 (état au 01.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -3050,6 +3050,7 @@ Décision
 19.09.2018
 06.11.2019
 06.11.2019
+18.12.2019
 
 44
 Entrée en vigueur
@@ -3073,6 +3074,7 @@ Entrée en vigueur
 01.08.2019
 01.01.2020
 01.01.2020
+01.08.2020
 
 Elément
 
@@ -3100,6 +3102,7 @@ Annexe 1A
 Annexe 4
 Art. 35 al. 1
 Art. 35 al. 3
+Annexe 1
 
 modifié
 introduit
@@ -3121,6 +3124,7 @@ Contenu modifié
 Contenu modifié
 modifié
 modifié
+Contenu modifié
 
 16-071
 16-071
@@ -3142,6 +3146,7 @@ modifié
 18-067
 19-066
 19-066
+20-003
 
 45
 
@@ -4329,6 +4334,7 @@ Décision
 
 Annexe 1
 Annexe 1
+Annexe 1
 Annexe 1A
 Annexe 1A
 Annexe 1A
@@ -4350,6 +4356,7 @@ Annexe 4
 
 15.02.2017
 30.05.2018
+18.12.2019
 26.02.2014
 26.10.2016
 15.02.2017
@@ -4372,6 +4379,7 @@ Annexe 4
 Entrée en vigueur
 01.08.2017
 01.08.2018
+01.08.2020
 01.08.2014
 01.08.2017
 01.08.2017
@@ -4397,6 +4405,7 @@ Référence ROB
 
 Contenu modifié
 Contenu modifié
+Contenu modifié
 introduit
 Contenu modifié
 Contenu modifié
@@ -4418,6 +4427,7 @@ Contenu modifié
 
 17-010
 18-044
+20-003
 14-31
 16-071
 17-010
@@ -4442,7 +4452,7 @@ Contenu modifié
 430.251.0-A1
 
 Annexe 1 à l’article 27
-(état au 01.08.2018)
+(état au 01.08.2020)
 
 Classes de traitement
 Type d’école, degré scolaire et domaine d’enseignement
@@ -4451,16 +4461,12 @@ Ecole enfantine
 Degré primaire
 Degré secondaire I (sans la première année de la formation gymnasiale dispensée dans une
 école moyenne)
-Enseignement spécialisé dispensé à l’école obligatoire, école spécialisée (y c. services
-ambulatoires)
+Enseignement spécialisé dispensé à l’école obligatoire, école spécialisée (y c. services ambulatoires)
 Classe spéciale du degré primaire et du degré secondaire I
-Co-enseignement dispensé à l’école enfantine, à la Basisstufe, au cycle élémentaire, au
-1
-degré primaire
+Co-enseignement dispensé à l’école enfantine, à la Basisstufe, au cycle élémentaire, au degré primaire1
 Co-enseignement dispensé au degré secondaire I
 Ecole moyenne, y compris la première année de la formation gymnasiale
-2
-Ecole professionnelle artisanale et industrielle: enseignement professionnel pratique
+Ecole professionnelle artisanale et industrielle: enseignement professionnel pratique 2
 Ecole professionnelle artisanale et industrielle: formation professionnelle initiale
 Maturité professionnelle, école supérieure de commerce
 Ecole professionnelle commerciale; économie, droit, civisme, langues, sciences naturelles,
@@ -4472,15 +4478,14 @@ Personnel assistant le corps enseignant
 
 1
 
-Classe de
-traitement
-6
-6
-6
+Classe de traitement
+7
+7
+7
 10
 10
 10
-6
+7
 10
 15
 10
@@ -4492,8 +4497,8 @@ traitement
 15
 8
 
-Membres du corps enseignant avec Master of Arts in Special Needs Education / diplôme
-d’enseignement spécialisé (Master of Arts [MA] in Special Needs Education): classe de traitement 10
+Membres du corps enseignant avec Master of Arts (MA) in Special Needs Education / diplôme
+d’enseignement spécialisé (MA in Special Needs Education): classe de traitement 10
 2
 Membres du corps enseignant avec diplôme fédéral d’enseignement en école professionnelle:
 classe de traitement 13
