@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2018-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/2614/show_as_json"
+version: "2020-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/2874/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Geschäftsführung des Grossen Rates
 
 (Geschäftsordnung, GO)
 
-Vom 04.06.1991 (Stand 01.05.2018)
+Vom 04.06.1991 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -55,7 +55,7 @@ beschliesst:
 - d) er kann einem Redner das Wort entziehen, wenn sich dieser nicht an den Gegenstand der Beratung hält oder ausfällige Bemerkungen macht und eine Mahnung erfolglos bleibt;
 - e) \* er bringt den Ratsmitgliedern vierteljährlich zu Beginn des neuen Quartals ein Verzeichnis aller hängigen Geschäfte und ein Verzeichnis der eingereichten Volksinitiativen zur Kenntnis;
 - e<sup>bis</sup>) \* er lässt dem Büro und den Kommissionspräsidien zu Beginn des neuen Quartals die Quartalsplanung der Sachgeschäfte zukommen und zeigt damit die gewünschten Endtermine der Behandlung sowie allfällige Abhängigkeiten auf;
-- f) er unterzeichnet, zusammen mit dem Protokollführer, die vom Rat ausgehenden Erlasse und Ausfertigungen (Protokollauszüge, Urkunden, Schreiben usw.);
+- f) \* er gibt, zusammen mit dem Protokollführer, die vom Rat ausgehenden Erlasse und Ausfertigungen (Protokollauszüge, Urkunden, Schreiben usw.) frei;
 - g) er führt die Aufsicht über das Protokoll und über die Aktenaufbewahrung;
 - h) \* …
 - i) er weist den Medienvertretern die Arbeitsplätze zu und sorgt dafür, dass sie mit den Sitzungsunterlagen bedient werden;
@@ -257,6 +257,10 @@ beschliesst:
 
 <sup>4</sup> Die Akten der zur Behandlung gelangenden Einbürgerungsgesuche liegen beim Parlamentsdienst zur Einsicht auf.
 
+###### § 20b \* Kommission für öffentliche Sicherheit
+
+<sup>1</sup> Die Kommission für öffentliche Sicherheit (SIK) ist für die Oberaufsicht über den Vollzug des Bundesgesetzes über den Nachrichtendienst (Nachrichtendienstgesetz, NDG) vom 25. September 2015[^6] im Kanton Aargau zuständig. Sie bildet dazu eine besondere Subkommission.
+
 ###### § 21 \* …
 
 ###### § 22 \* …
@@ -311,16 +315,16 @@ beschliesst:
 
 <sup>1</sup> Das Beschlussprotokoll über die Verhandlungen des Grossen Rates erwähnt die Verhandlungsgegenstände und hält die Anträge, die Ergebnisse von Abstimmungen und Wahlen sowie die Beschlüsse fest.
 
-<sup>2</sup> Es wird vom Präsidenten und vom Protokollführer unterzeichnet.
+<sup>2</sup> Es wird vom Präsidenten und vom Protokollführer zur Veröffentlichung freigegeben. \*
 
 ###### § 36 Ratsprotokoll
 
-<sup>1</sup> Das Ratsprotokoll wird vom Präsidenten und vom Protokollführer unterzeichnet. Es enthält wörtlich insbesondere als Bestandteile: \*
+<sup>1</sup> Das Ratsprotokoll enthält wörtlich insbesondere als Bestandteile: \*
 
 - a) \* den Inhalt der Verhandlungen, insbesondere die Wortmeldungen, die Anträge, die Ergebnisse von Abstimmungen und Wahlen sowie die Beschlüsse;
-- b) den Wortlaut der persönlichen Vorstösse;
-- c) \* die schriftliche Stellungnahme des Regierungsrates zu Motionen, Postulaten und Aufträgen;
-- d) \* die schriftliche Beantwortung von Interpellationen.
+- b) \* …
+- c) \* …
+- d) \* …
 
 <sup>2</sup> Das Ratsprotokoll ist jedem Redner zu allfälligen formellen Verbesserungen, die den Inhalt der Rede nicht ändern dürfen, vorzulegen.
 
@@ -392,7 +396,7 @@ beschliesst:
 
 ###### § 43a \* Verordnungen zum Bundesrecht
 
-<sup>1</sup> Der Regierungsrat teilt dem Grossen Rat den Gegenstand der erlassenen Verordnungen zum Vollzug von Bundesrecht im Sinne von § 91 Abs. 2bis lit. a und b der Kantonsverfassung umgehend mit. Gleichzeitig stellt er den zuständigen Fachkommissionen den Wortlaut dieser Verordnungen zu. Zudem sind sie im Jahresbericht aufzulisten.
+<sup>1</sup> Der Regierungsrat teilt dem Grossen Rat den Gegenstand der erlassenen Verordnungen zum Vollzug von Bundesrecht im Sinne von § 91 Abs. 2<sup>bis</sup> lit. a und b der Kantonsverfassung umgehend mit. Gleichzeitig stellt er den zuständigen Fachkommissionen den Wortlaut dieser Verordnungen zu. Zudem sind sie im Jahresbericht aufzulisten.
 
 ## 3.2. Beratung
 
@@ -464,7 +468,7 @@ beschliesst:
 
 <sup>1</sup> Die Vorlagen sind allen Ratsmitgliedern mit den dazugehörenden Unterlagen in der Regel 7 Tage vor der Kommissionsberatung zuzustellen.
 
-<sup>2</sup> Abänderungsanträge der Kommissionen und der Kommissionsminderheiten sollen in der Regel 17 Tage vor der Plenumsberatung im Besitz der Ratsmitglieder sein.[^6] \*
+<sup>2</sup> Abänderungsanträge der Kommissionen und der Kommissionsminderheiten sollen in der Regel 17 Tage vor der Plenumsberatung im Besitz der Ratsmitglieder sein.[^7] \*
 
 ###### § 54 Anträge
 
@@ -618,7 +622,11 @@ beschliesst:
 
 <sup>1</sup> Parlamentarische Vorstösse sind schriftlich einzureichen und zu begründen. Sie sind den Ratsmitgliedern umgehend zur Kenntnis zu bringen. Als Einreichungsdatum gilt die Bekanntgabe im Grossen Rat.
 
+<sup>1<sup>bis</sup></sup> Wenn die Echtheit und die Vollständigkeit der Daten gewährleistet sind, können parlamentarische Vorstösse auch in elektronischer Form eingereicht werden. \*
+
 <sup>2</sup> Wird ein Vorstoss nicht von einer Einzelperson eingereicht, ist ein Sprecher zu bezeichnen. \*
+
+<sup>3</sup> Das Büro legt die Einzelheiten in einem Reglement fest. \*
 
 ###### § 73 Fristverlängerung
 
@@ -722,7 +730,7 @@ beschliesst:
 
 <sup>1</sup> Die Mitglieder des Grossen Rates beziehen für die Teilnahme an den Sitzungen des Rates, des Büros sowie der Kommissionen ein Sitzungsgeld von Fr. 150.–. \*
 
-<sup>2</sup> Dauern eine oder mehrere Sitzungen am gleichen Tag zusammen mehr als drei Stunden, werden zwei, bei mehr als sechs Stunden drei Sitzungsgelder ausgerichtet. § 1 Abs. 2 des Gesetzes über die Entschädigung der Mitglieder des Grossen Rates vom 16. Dezember 1986[^7] bleibt vorbehalten. \*
+<sup>2</sup> Dauern eine oder mehrere Sitzungen am gleichen Tag zusammen mehr als drei Stunden, werden zwei, bei mehr als sechs Stunden drei Sitzungsgelder ausgerichtet. § 1 Abs. 2 des Gesetzes über die Entschädigung der Mitglieder des Grossen Rates vom 16. Dezember 1986[^8] bleibt vorbehalten. \*
 
 ###### § 88 \* Reiseentschädigungen
 
@@ -940,6 +948,15 @@ Bd. 13 S. 547
 | 12.12.2017 | 01.05.2018 | § 6 Abs. 1, lit. t) | geändert | 2018/3-03 |
 | 12.12.2017 | 01.05.2018 | § 6 Abs. 1, lit. u) | geändert | 2018/3-03 |
 | 12.12.2017 | 01.05.2018 | § 20 Abs. 1, lit. 4. | geändert | 2018/3-03 |
+| 12.05.2020 | 01.08.2020 | § 4 Abs. 1, lit. f) | geändert | 2020/11-02 |
+| 12.05.2020 | 01.08.2020 | § 20b | eingefügt | 2020/11-01 |
+| 12.05.2020 | 01.08.2020 | § 35 Abs. 2 | geändert | 2020/11-02 |
+| 12.05.2020 | 01.08.2020 | § 36 Abs. 1 | geändert | 2020/11-02 |
+| 12.05.2020 | 01.08.2020 | § 36 Abs. 1, lit. b) | aufgehoben | 2020/11-02 |
+| 12.05.2020 | 01.08.2020 | § 36 Abs. 1, lit. c) | aufgehoben | 2020/11-02 |
+| 12.05.2020 | 01.08.2020 | § 36 Abs. 1, lit. d) | aufgehoben | 2020/11-02 |
+| 12.05.2020 | 01.08.2020 | § 72 Abs. 1<sup>bis</sup> | eingefügt | 2020/11-02 |
+| 12.05.2020 | 01.08.2020 | § 72 Abs. 3 | eingefügt | 2020/11-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -952,6 +969,7 @@ Bd. 13 S. 547
 | § 4 Abs. 1, lit. e) | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 4 Abs. 1, lit. e) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 4 Abs. 1, lit. e<sup>bis</sup>) | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
+| § 4 Abs. 1, lit. f) | 12.05.2020 | 01.08.2020 | geändert | 2020/11-02 |
 | § 4 Abs. 1, lit. h) | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 4 Abs. 1, lit. k) | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 4 Abs. 1, lit. m) | 11.01.2005 | 01.04.2006 | eingefügt | 2005 S. 82 |
@@ -1008,6 +1026,7 @@ Bd. 13 S. 547
 | § 20 Abs. 2 | 12.03.2013 | 01.01.2014 | aufgehoben | 2013/7-05 |
 | § 20 Abs. 3 | 12.03.2013 | 01.01.2014 | geändert | 2013/7-05 |
 | § 20a | 12.03.2013 | 01.01.2014 | eingefügt | 2013/7-05 |
+| § 20b | 12.05.2020 | 01.08.2020 | eingefügt | 2020/11-01 |
 | § 21 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 22 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 23 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
@@ -1022,10 +1041,15 @@ Bd. 13 S. 547
 | Titel 2.4<sup>bis</sup>. | 20.11.2001 | 01.01.2002 | eingefügt | 2001 S. 266 |
 | § 34a | 20.11.2001 | 01.01.2002 | eingefügt | 2001 S. 266 |
 | Titel 2.5. | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
+| § 35 Abs. 2 | 12.05.2020 | 01.08.2020 | geändert | 2020/11-02 |
 | § 36 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 36 Abs. 1 | 12.05.2020 | 01.08.2020 | geändert | 2020/11-02 |
 | § 36 Abs. 1, lit. a) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 36 Abs. 1, lit. b) | 12.05.2020 | 01.08.2020 | aufgehoben | 2020/11-02 |
 | § 36 Abs. 1, lit. c) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 36 Abs. 1, lit. c) | 12.05.2020 | 01.08.2020 | aufgehoben | 2020/11-02 |
 | § 36 Abs. 1, lit. d) | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 82 |
+| § 36 Abs. 1, lit. d) | 12.05.2020 | 01.08.2020 | aufgehoben | 2020/11-02 |
 | § 36 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | § 37 Abs. 1 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 38 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
@@ -1069,7 +1093,9 @@ Bd. 13 S. 547
 | § 70 Abs. 3, lit. e) | 24.08.2010 | 01.01.2011 | aufgehoben | 2010/5-14 |
 | § 70 Abs. 5 | 24.08.2010 | 01.01.2011 | aufgehoben | 2010/5-14 |
 | § 71 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
+| § 72 Abs. 1<sup>bis</sup> | 12.05.2020 | 01.08.2020 | eingefügt | 2020/11-02 |
 | § 72 Abs. 2 | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
+| § 72 Abs. 3 | 12.05.2020 | 01.08.2020 | eingefügt | 2020/11-02 |
 | § 74 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | § 74 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 76 Abs. 1 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
@@ -1106,5 +1132,6 @@ Bd. 13 S. 547
 [^3]: SAR 612.100
 [^4]: SAR 612.310
 [^5]: SAR 612.310
-[^6]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-[^7]: AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
+[^6]: SR 121
+[^7]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^8]: AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
