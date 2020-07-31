@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/51/versions/3317/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/51/versions/3605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentlich-rechtliche Arbeitsverhältnis
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.01.2019)
+vom 26.06.2001 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung die Dienstverhältnisse für besondere Funktionen, insbesondere für Mitglieder von Kommissionen, für Angestellte im Nebenamt und für Arbeitsverhältnisse mit Ausbildungscharakter, abweichend von diesem Gesetz regeln.
 
-<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste; sie gilt jedoch für die an den Musikschulen tätigen Angestellten unter Vorbehalt der anstellungsrechtlichen Minimalbestimmungen zur Lohneinreihung und zur Arbeitszeit. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden. \*
+<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen der Volksschulen und der Musikschulen sowie für die Fachpersonen der schulischen Dienste. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden. \*
 
 <sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 30a, 36, 42, 43, 59, 62, 63 und 69. Die §§ 31–35 und 60 sind sinngemäss anzuwenden. § 22 gilt nicht für die Mitglieder der obersten Verwaltungsbehörden der übrigen Gemeinwesen und der ihnen gleichgestellten Behörden und Kommissionen. \*
 
@@ -784,6 +784,7 @@ K 2001 1707 | G 2002 305
 |---|---|---|---|---|
 | Erlass | 26.06.2001 | 01.01.2003 | Erstfassung | K 2001 1707 \| G 2002 305 |
 | § 1 Abs. 4 | 26.01.2009 | 01.08.2010 | geändert | G 2010 65 |
+| § 1 Abs. 4 | 18.02.2019 | 01.08.2020 | geändert | G 2019-017 |
 | § 1 Abs. 5 | 12.09.2011 | 01.01.2012 | geändert | G 2011 281 |
 | § 1 Abs. 6 | 11.09.2006 | 01.01.2008 | geändert | G 2007 95 |
 | § 12a | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-060 |
@@ -861,6 +862,7 @@ K 2001 1707 | G 2002 305
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 3, d. | geändert | G 2018-060 |
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 4 | geändert | G 2018-060 |
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 6 | eingefügt | G 2018-060 |
+| 18.02.2019 | 01.08.2020 | § 1 Abs. 4 | geändert | G 2019-017 |
 
 [^1]: GR 2001 429
 [^2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 1, 67 und 75 die Bezeichnungen «Obergericht» und «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
