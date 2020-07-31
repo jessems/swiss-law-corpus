@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.515"
 title: "Ordonnance concernant la délivrance du certificat de l'Ecole de culture générale de Delémont"
 lang: "fr"
-version: "2020-04-30"
-source: "https://www.lexfind.ch/tolv/189189/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/206545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9496"
 format: "pdf"
 ---
@@ -388,7 +388,7 @@ Art. 20 1 Les prestations d'un candidat dans une discipline d'examen sont
 SECTION 2BIS :
 
 Disposition particulière relative à la délivrance du
-certificat pour l’année 2020
+certificat pour l’année 20208)
 
 Annulation des
 examens
@@ -410,8 +410,36 @@ situation d’échec d’école ont la possibilité de passer des examens confor
 
 et suivants. Les examens portent sur la matière enseignée jusqu’au 13 mars
 2020.
-SECTION 3 : Délivrance du certificat
 
+SECTION 2TER : Disposition particulière relative à la délivrance du
+certificat pour l’année 20219)
+Non-accomplissement des
+stages pratiques
+ou des semaines
+intensives
+
+Art. 20b9) En dérogation à l'article 8 et sous réserve de la réalisation des autres
+conditions prévues par cette disposition, sont admis aux examens et inscrits
+d'office les candidats qui ont bénéficié de formes alternatives de stages de
+découverte de la pratique professionnelle en remplacement des stages
+pratiques ou des semaines intensives qui n'ont pas pu être organisés à cause
+de motifs sanitaires impérieux liés à la situation épidémiologique.
+
+Notes de
+certificat
+
+Art. 20c9) 1 Si les examens écrits ou oraux de certificat 2021 ne peuvent pas
+avoir lieu de manière ordinaire à cause de motifs sanitaires impérieux liés à la
+situation épidémiologique, en dérogation à l'article 6, les notes dans les
+disciplines concernées sont déterminées conformément aux modalités prévues
+au chiffre 3 de la décision du 3 février 2021 de la Conférence suisse des
+directeurs cantonaux de l'instruction publique figurant en annexe.
+
+7
+
+412.515
+
+SECTION 3 : Délivrance du certificat
 Disciplines
 déterminantes
 
@@ -448,9 +476,6 @@ Eléments de méthode
 
 Travail de certificat
 
-7
-
-412.515
 b) trois disciplines du domaine professionnel correspondant à l'option choisie :
 Option
 
@@ -485,6 +510,10 @@ histoire et institutions politiques, droit
 Psychologie
 Activités créatrices
 
+8
+
+412.515
+
 Option "Social Musique"
 
 Institutions et connaissances du monde,
@@ -507,11 +536,6 @@ a) huit disciplines ressortissant à la formation générale, à l'exception des
 disciplines du domaine "arts et sport";
 b) deux disciplines liées au domaine artistique ou sportif;
 c) trois disciplines spécifiques selon l'option étudiée.
-
-8
-
-412.515
-
 3 Pour les élèves ressortissant à la structure "Sports-Arts-Etudes" en orientation
 
 musique, les treize disciplines déterminantes s’établissent comme il suit :
@@ -539,6 +563,10 @@ c) travail de certificat :
 l'appréciation finale résulte du jugement d'ensemble porté sur le travail écrit
 et sur sa présentation orale.
 
+9
+
+412.515
+
 Clauses de
 réussite
 
@@ -556,10 +584,6 @@ sous la présidence du directeur.4)
 
 de cette séance qu'ils ont été obtenus conformément aux prescriptions de la
 présente ordonnance. L'article 26 demeure réservé.
-
-9
-
-412.515
 
 Répétition
 
@@ -591,6 +615,10 @@ a) de la santé;
 b) du social;
 c) des arts visuels;
 d) du sport.
+
+10
+
+412.515
 2 Le Département définit dans les directives les modalités d'organisation et
 
 d'évaluation des contenus du certificat de maturité spécialisée.
@@ -604,10 +632,6 @@ l'admission
 Art. 25c6) 1 Les porteurs d'un certificat de culture générale, quelle que soit
 l'option choisie, sont admissibles à la formation menant au certificat de maturité
 spécialisée.
-
-10
-
-412.515
 2 Les porteurs d'un certificat de culture générale d'une option qui ne correspond
 
 pas au domaine visé du certificat de maturité spécialisée sont astreints à des
@@ -647,16 +671,14 @@ du titre
 Art. 25f6) Pour obtenir la maturité spécialisée, l'élève doit avoir :
 a) rempli les conditions fixées par le Département relatives aux prestations
 complémentaires dans le domaine professionnel choisi;
+11
+
+412.515
 b) obtenu au moins la note de 4 à l'évaluation du travail de maturité
 spécialisée;
 c) le cas échéant, avoir rempli les conditions fixées par le Département
 relatives aux compléments de formation exigés des porteurs d'un certificat
 de culture générale d'une option qui ne correspond pas au domaine visé.
-
-11
-
-412.515
-
 SECTION 4 : Voies de droit
 Voies de droit
 
@@ -664,6 +686,29 @@ Art. 264) Les décisions du conseil des maîtres, du directeur, des examinateurs
 et des experts ainsi que du Département sont susceptibles d'opposition et de
 recours conformément aux dispositions du Code de procédure administrative 3).
 SECTION 5 : Dispositions finales et transitoires
+
+Stages de
+découverte de la
+pratique
+professionnelle
+en raison du
+COVID-19
+
+Art. 26a9) Si des formes alternatives de stages de découverte de la pratique
+professionnelle sont mises sur pied en raison de motifs sanitaires impérieux
+dans le contexte de l'épidémie de COVID-19, elles sont considérées comme
+des stages pratiques ou des semaines intensives au sens des articles 4, alinéa
+4, et 5.
+
+Prestations
+complémentaires
+en raison du
+COVID-19
+
+Art. 26b9) Si des formes alternatives de prestations complémentaires dans les
+domaines santé, travail social, arts visuels et théâtre sont mises sur pied en
+raison de motifs sanitaires impérieux dans le contexte de l'épidémie de COVID19, elles sont considérées comme des prestations complémentaires au sens
+des articles 25b, alinéa 3, 25d, alinéa 1, lettre d, et 25f, lettre a.
 
 Abrogation du
 droit en vigueur
@@ -675,6 +720,10 @@ Entrée en
 vigueur
 
 Art. 28 1 La présente ordonnance prend effet le 1er août 2006.
+
+12
+
+412.515
 2 Elle s'applique pour la première fois aux élèves qui ont commencé le cycle
 
 d'études avec l'année scolaire 2004-2005 et qui se présenteront aux examens
@@ -693,9 +742,52 @@ Dispositions finales et transitoires de la modification du 5 juillet 2011
 d'études au début de l'année scolaire 2010-2011 et qui se présenteront aux
 examens à la session d'été 2013.
 
-12
+13
 
 412.515
+
+Annexe9)
+COVID-19; organisation des examens finals pour les certificats
+délivrés par les écoles de culture générale en 2021 : décision
+du 3 février 2021 de la Conférence suisse des directeurs
+cantonaux de l’instruction publique
+(…)
+3.
+
+Si pour des raisons impératives de santé publique des dérogations par
+rapport aux dispositions réglementaires de référence sont nécessaires, les
+principes suivants s’appliquent :
+Examens
+3.1 Si l’organisation des examens n’est pas possible, les notes dans les
+disciplines qui ne peuvent pas être évaluées par un examen sont
+calculées sur la base des notes obtenues durant la deuxième année
+de formation dans laquelle la discipline a été enseignée.
+3.2 Si un seul des deux examens (écrit ou oral) prévus dans une discipline
+peut être organisé, les notes dans la discipline concernée sont
+calculées selon la pondération suivante : les notes obtenues durant
+la dernière année de formation dans laquelle la discipline a été
+enseignée comptent pour ¾, et la note de l’examen écrit ou oral qui a
+été présenté, pour ¼ de la note finale.
+3.3 Dans le domaine "pédagogie", si les prestations complémentaires
+prévues à l’article 17octies du règlement de reconnaissance de 2003
+ne peuvent être organisées ni oralement ni par écrit selon les
+directives du 11 mai 2012 concernant les prestations
+complémentaires requises pour l’obtention de la maturité spécialisée,
+orientation pédagogie, la session complète est annulée. La session
+d’examens est organisée aussi rapidement que possible, au plus tard
+avant le début des études 2021/2022.
+Si les examens écrits ne peuvent pas être organisés, les examens
+oraux sont mis sur pied aussi rapidement que possible, dans tous les
+cas avant le début des études 2021/2022.
+
+14
+
+412.515
+3.4 Les cantons qui décident d’appliquer les points 3.1 à 3.3 offrent aux
+élèves qui n’ont pas réussi la possibilité de passer, avant le début des
+études 2021/2022, les examens qui n’ont pas pu être organisés
+conformément au règlement de reconnaissance.
+(…)
 
 1)
 2)
@@ -707,11 +799,12 @@ examens à la session d'été 2013.
 7)
 
 8)
+9)
 
 RSJU 412.11
 RSJU 412.354
 RSJU 175.1
-Nouvelle teneur selon le ch. I de l'ordonnance du 5 juillet 2011, en vigueur depuis le 1 er août
+Nouvelle teneur selon le ch. I de l'ordonnance du 5 juillet 2011, en vigueur depuis le 1er août
 2011
 Abrogé par le ch. I de l'ordonnance du 5 juillet 2011, en vigueur depuis le 1 er août 2011
 Introduit(e) par le ch. I de l'ordonnance du 5 juillet 2011, en vigueur depuis le 1 er août 2011
@@ -719,9 +812,10 @@ Nouvelle dénomination selon l'art. 16, al. 1, ch. 4, du décret d'organisation 
 Gouvernement et de l'administration cantonale, en vigueur depuis le 1 er septembre 2006
 (RSJU 172.111)
 Introduit(e) par le ch. I de l’ordonnance du 9 juin 2020, en vigueur depuis le 30 avril 2020
+Introduit(e) par le ch. I de l’ordonnance du 13 avril 2021, en vigueur depuis le 1 er août 2020
 
-13
+15
 
 412.515
 
-14
+16
