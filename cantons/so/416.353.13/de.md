@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.353.13"
 title: "Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/81070/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189635/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16407"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 416.353.13
 Absenzen- und Disziplinarordnung der
 kantonalen Berufsfachschulen
-Vom 22. Juni 2009 (Stand 1. August 2015)
+Vom 22. Juni 2009 (Stand 1. August 2020)
 
 Das Departement für Bildung und Kultur
 gestützt auf § 22 des Gesetzes über die Berufsbildung vom 3. September
@@ -23,20 +23,25 @@ verfügt:
 § 1
 Ziel und Zweck
 1
-Diese Absenzen- und Disziplinarordnung dient der Aufrechterhaltung eines geordneten Schulbetriebs und dem Erhalt einer für das erfolgreiche
-Lernen förderlichen Schulgemeinschaft. Sie bezweckt insbesondere den regelmässigen und pünktlichen Schulbesuch sowie kooperatives, wertschätzendes und rücksichtsvolles Verhalten.
+Diese Absenzen- und Disziplinarordnung dient der Aufrechterhaltung
+eines geordneten Schulbetriebs und dem Erhalt einer für das erfolgreiche
+Lernen förderlichen Schulgemeinschaft. Sie bezweckt insbesondere den
+regelmässigen und pünktlichen Schulbesuch sowie kooperatives, wertschätzendes und rücksichtsvolles Verhalten.
 § 2*
 Geltungsbereich
-1
 Diese Ordnung regelt das Absenzen- und Disziplinarwesen der kantonalen Berufsfachschulen.
 2
 Sie gilt auch für gelernte Berufsleute, die an der Berufsmaturitätsschule
 einen Vollzeit- oder Teilzeitstudiengang (BM II) besuchen, soweit nachfolgend keine abweichenden Bestimmungen vorhanden sind.
+
+1
+
 § 3
 Abgabe der Absenzen- und Disziplinarordnung
-1
 Die Schulen geben den Lernenden zuhanden der Erziehungsberechtigten
 und der Ausbildungsverantwortlichen in den Lehrbetrieben die Absenzenund Disziplinarordnung zu Beginn der beruflichen Grundbildung ab.
+
+1
 
 2. Absenzen und Dispensationen
 § 4
@@ -59,15 +64,15 @@ GS 104, 103
 416.353.13
 § 5
 Absenz
-1
 Als Absenz gilt jedes Fernbleiben vom Unterricht, von einer Klausur oder
 von einer anderen obligatorischen Veranstaltung der Schule.
 2
-Als Absenz gilt ebenso das zweimalige Zuspätkommen oder vorzeitige
-Verlassen des Unterrichts innerhalb eines Semesters.
+Als Absenz gilt ebenso das Zuspätkommen oder vorzeitige Verlassen des
+Unterrichts.*
+1
+
 § 6
 Absenzgründe
-1
 Als berechtigte Absenzen gelten folgende Gründe:
 a)
 Teilnahme an überbetrieblichen Kursen und Qualifikationsverfahren;
@@ -76,7 +81,8 @@ Teilnahme an Leiterkursen von Jugend + Sport;
 c)
 Militär-, Ersatz-, Zivilschutz- und Feuerwehrdienst;
 d)
-Erfüllung von gesetzlichen Pflichten und Aufgaben in Ausübung eines öffentlichen Amtes;
+Erfüllung von gesetzlichen Pflichten und Aufgaben in Ausübung
+eines öffentlichen Amtes;
 e)
 Krankheit und Unfall, sofern der Schulbesuch dadurch nicht möglich
 ist;
@@ -89,40 +95,41 @@ andere wichtige, von der Direktion anerkannte Gründe.
 Arzt- und Zahnarztbesuche, Fahrunterricht, praktische und theoretische
 Führerscheinprüfungen, Schularbeiten und Ausdehnung der Ferien werden
 in der Regel nicht als Absenzgründe anerkannt.
+1
+
 § 7
 Dispensationsgesuch für voraussehbare Absenz
 1
 Für eine voraussehbare Absenz ist dem Rektorat spätestens zwei Wochen
 vorher ein schriftliches, begründetes Dispensationsgesuch einzureichen.
 2
-Das Gesuch muss von der lernenden Person, vom Lehrbetrieb und von den
-Erziehungsberechtigten unterzeichnet sein.
+Das Gesuch muss von der lernenden Person, vom Lehrbetrieb und von
+den Erziehungsberechtigten unterzeichnet sein.
 3
 Das Rektorat entscheidet über das Gesuch. Es kann dabei die Leistungen
 und das Verhalten der lernenden Person in der Schule berücksichtigen. Die
 Zuständigkeit kann an die Klassenlehrperson delegiert werden.
 § 8
 Entschuldigungen für nicht voraussehbare Absenzen
-1
-Entschuldigungen sind in schriftlicher Form vorzulegen. Sie müssen das
-Datum und den Grund der Absenz enthalten und von der lernenden Person, vom Lehrbetrieb und von den Erziehungsberechtigten unterzeichnet
-sein.
+Entschuldigungen sind durch die lernende Person im Schulverwaltungssystem zu erfassen. Der Lehrbetrieb nimmt die Absenz zur Kenntnis. Die
+Lehrperson entscheidet, ob eine Absenz als entschuldigt oder unentschuldigt gilt.*
 2
 Für jede krankheitsbedingte Absenz von mehr als einer Schulwoche ist
 ein Arztzeugnis vorzulegen.
 3
-Die Schulen können besondere Entschuldigungsformulare einsetzen.
+…*
 4
-Dauert die Absenz länger als eine Schulwoche, haben die Lernenden das
-Sekretariat der Berufsfachschule zu benachrichtigen.
+…*
+1
+
 § 9
 Unentschuldigte Absenz
-1
 Als unentschuldigt gilt jede Absenz, die nicht vorher bewilligt oder innert
 zwei Wochen nach Wiederaufnahme des Schulbesuches beziehungsweise
 der Arbeit im Lehrbetrieb als begründet anerkannt wird.
 2
 Wird ein Arztzeugnis nicht wie vorgeschrieben beigebracht, gilt die Absenz als unentschuldigt.
+1
 
 2
 
@@ -130,12 +137,11 @@ Wird ein Arztzeugnis nicht wie vorgeschrieben beigebracht, gilt die Absenz als u
 § 10
 Absenzenkontrolle
 1
-An jeder Schule ist eine Absenzenkontrolle zu führen. In deren Gestaltung sind die Schulen frei.
+An jeder Schule wird eine elektronische Absenzenkontrolle geführt.*
 2
-Die Lehrbetriebe und die Erziehungsberechtigten sind über die Absenzen
-der Lernenden zu informieren.
+Der Berufsbildner beziehungsweise die im Lehrbetrieb verantwortliche
+Person hat Einsicht in die elektronische Absenzenkontrolle seiner beziehungsweise ihrer Lernenden.*
 § 10bis* Absenzen an der BM II
-1
 Für Absenzen von Unterrichtslektionen muss kein Dispensationsgesuch
 beziehungsweise keine schriftliche Entschuldigung eingereicht werden.
 2
@@ -149,6 +155,7 @@ das Ausmass der Absenzen fünf Prozent der Unterrichtslektionen überschritten h
 Die Berufsmaturitätsleitung verfügt den Ausschluss beziehungsweise die
 Nichtzulassung von Lernenden zur Maturitätsprüfung, welche mehr als
 zehn Prozent der Unterrichtslektionen des jeweiligen Berufsmaturitätslehrgangs versäumt haben. Sie entscheidet über Sonderfälle.
+1
 
 3. Disziplin
 § 11
@@ -164,7 +171,6 @@ Bei schweren oder wiederholten Verstössen werden auch der Lehrbetrieb,
 die Erziehungsberechtigten der Lernenden und das Amt informiert.
 § 12
 Beeinträchtigung des Schulbetriebs
-1
 Jedes unlautere Verhalten und jede Störung des Unterrichts oder andere
 Beeinträchtigung des Schulbetriebs sind untersagt. Die Lernenden haben
 sich an die Anordnungen der Schule, insbesondere an die Hausordnung, zu
@@ -172,10 +178,15 @@ halten.
 2
 Audio- und Videoaufnahmen sowie Fotografieren während des Schulbetriebs und die Veröffentlichung der Erzeugnisse sind ohne ausdrückliche
 Genehmigung des Rektorats untersagt.
+
+1
+
 § 13
 Rauchen
-1
 Das Rauchen ist in sämtlichen Schulräumlichkeiten verboten.
+
+1
+
 § 14
 Alkohol und Drogen
 1
@@ -190,17 +201,21 @@ grundsätzlich verboten.
 Das Rektorat kann Alkoholkonsum bei speziellen Veranstaltungen ausnahmsweise gestatten.
 § 15
 Gewaltandrohung und -anwendung
+Jede Form von physischer und psychischer Gewaltandrohung oder Gewaltanwendung ist untersagt.
+
 1
-Jede Form von physischer und psychischer Gewaltandrohung oder
-Gewaltanwendung ist untersagt.
+
 § 16
 Sachbeschädigungen
-1
 Jede Art von mutwilliger Sachbeschädigung ist verboten.
+
+1
+
 § 17
 Informatiksysteme
 1
-Die Informatiksysteme sind ausschliesslich im Rahmen des schulischen Unterrichts zu benützen.
+Die Informatiksysteme sind ausschliesslich im Rahmen des schulischen
+Unterrichts zu benützen.
 2
 Die missbräuchliche Nutzung von Daten sowie von Hard- und Software ist
 untersagt.
@@ -221,27 +236,32 @@ In schwerwiegenden Fällen kann die Direktion dem Amt die Auflösung
 des Lehrvertrages beantragen.
 § 19
 Massnahmen gegen Lehrbetriebe
-1
 Lehrbetriebe, die ihre Lernenden ohne Bewilligung des zuständigen Rektorates zur Arbeit im Betrieb statt zum Schulbesuch anhalten, sind dem
 Amt zu melden.
 2
 Das Amt verwarnt diese Lehrbetriebe schriftlich.
 3
 Im Wiederholungsfall kann das Amt dem fehlbaren Lehrbetrieb die Ausbildungsbewilligung entziehen.
+1
+
 § 20
 Unwahre und gefälschte Entschuldigungen
-1
 Lernende, die unwahre oder gefälschte Entschuldigungen für Absenzen
 beibringen, sind disziplinarisch zu bestrafen.
+
+1
+
 § 21
 Disziplinarmassnahmen
-1
 Gegen Lernende, die gegen disziplinarische Vorschriften dieser Ordnung
 verstossen, können folgende Massnahmen ergriffen werden:
 a)
 durch die Lehrperson:
 1.
 mündlicher Verweis;
+
+1
+
 4
 
 416.353.13
@@ -283,26 +303,28 @@ Direktion.
 Ausnahmsweise können zwei Massnahmen miteinander verbunden werden.
 § 22
 Verfügungen
-1
 Die Massnahmen nach den §§ 18 Absätze 1 und 2, 19 Absätze 2 und 3, 21
 Absatz 1 Buchstaben b, c Ziff. 3 und d werden verfügt.
 2
 Die Parteien werden vorgängig angehört.
 3
 Bei Dringlichkeit ist die aufschiebende Wirkung einer allfälligen Beschwerde von der verfügenden Instanz zu entziehen.
+1
+
 § 23
 Strafanzeige
-1
 Kommt bei einem Disziplinarverstoss der Tatbestand einer strafbaren
 Handlung nach eidgenössischem oder kantonalem Recht in Betracht, kann
 die Direktion gegen die lernende Person eine Strafanzeige erstatten.
 
+1
+
 5. Rechtsschutz
 § 24
 Beschwerde
-1
 Gegen Verfügungen aufgrund dieser Ordnung kann innerhalb von zehn
 Tagen schriftlich bei der Beschwerdekommission der Berufsbildung Beschwerde eingereicht werden.
+1
 
 5
 
@@ -330,8 +352,20 @@ Inkrafttreten
 01.08.2010
 
 30.03.2015
+23.03.2020
+23.03.2020
+23.03.2020
+23.03.2020
+23.03.2020
+23.03.2020
 
 01.08.2015
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 §2
@@ -339,6 +373,12 @@ Element
 § 21 Abs. 1, b),
 5.
 § 18 Abs. 2
+§ 5 Abs. 2
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 10 Abs. 1
+§ 10 Abs. 2
 
 Änderung
 totalrevidiert
@@ -349,8 +389,20 @@ GS Fundstelle
 -
 
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 
 GS 2015, 13
+GS 2020, 6
+GS 2020, 6
+GS 2020, 6
+GS 2020, 6
+GS 2020, 6
+GS 2020, 6
 
 7
 
@@ -358,6 +410,12 @@ GS 2015, 13
 * Änderungstabelle - Nach Artikel
 Element
 §2
+§ 5 Abs. 2
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 10 Abs. 1
+§ 10 Abs. 2
 § 10bis
 § 18 Abs. 2
 § 21 Abs. 1, b),
@@ -367,22 +425,46 @@ Element
 
 Beschluss
 25.05.2010
+23.03.2020
+23.03.2020
+23.03.2020
+23.03.2020
+23.03.2020
+23.03.2020
 25.05.2010
 30.03.2015
 25.05.2010
 
 Inkrafttreten
 01.08.2010
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2010
 01.08.2015
 01.08.2010
 
 Änderung
 totalrevidiert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
 
 GS Fundstelle
+GS 2020, 6
+GS 2020, 6
+GS 2020, 6
+GS 2020, 6
+GS 2020, 6
+GS 2020, 6
 GS 2015, 13
 -
