@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539d"
 title: "Berufungsreglement der Universität Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/184724/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9908"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539d
 Berufungsreglement
 der Universität Luzern
-vom 10. April 2002 (Stand 1. August 2013)
+vom 10. April 2002 (Stand 1. August 2020)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1e des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -101,27 +101,22 @@ Universität. Diese Kommissionsmitglieder werden von der Fakultätsversammlung e
 
 2
 
-Der Kommission gehören ausserdem je eine Vertreterin oder ein Vertreter der Assistierenden und der Studierenden an, die oder der auf Vorschlag der entsprechenden Gruppierung von der Fakultätsversammlung ernannt wird.
+Der Kommission gehören ausserdem je eine Vertreterin oder ein Vertreter der Assistierenden und der Studierenden an, die oder der auf Vorschlag der entsprechenden Gruppierung von der Fakultätsversammlung ernannt wird, sowie eine Chancengleichheitsdelegierte oder ein Chancengleichheitsdelegierter, die oder der auf Vorschlag der Dekanin
+oder des Dekans von der Fakultätsversammlung ernannt wird. *
 3
 
-In die Berufungskommission werden entsandt: *
-a.
-eine fakultätsfremde Senatsberichterstatterin oder ein fakultätsfremder Senatsberichterstatter, die oder den die Rektorin oder der Rektor ernennt;
+In die Berufungskommission wird eine fakultätsfremde Senatsberichterstatterin oder
+ein fakultätsfremder Senatsberichterstatter entsandt, die oder den die Rektorin oder der
+Rektor ernennt. Sie oder er hat kein Stimmrecht und ist zur Berichterstattung gegenüber
+dem Senat verpflichtet und gegebenenfalls zur kritischen Beurteilung der Ausschussarbeit berechtigt. *
+a. * …
 
 Nr. 539d
 
 3
 
-b.
-
-eine Chancengleichheitsdelegierte oder ein Chancengleichheitsdelegierter; sie
-oder er wird durch die Gleichstellungskommission aus einer Liste ausgewählt,
-welche die Gleichstellungskommission aufgestellt und der Senat approbiert hat.
-Die beiden in den Unterabsätzen a und b genannten Personen sind zur Berichterstattung
-gegenüber dem Senat verpflichtet und gegebenenfalls zur kritischen Beurteilung der
-Ausschussarbeit berechtigt. Sie haben kein Stimmrecht.
+b. * …
 4
-
 Stehen nicht genügend Fachvertreterinnen und Fachvertreter der berufenden Fakultät
 zur Verfügung, kann die Fakultätsversammlung bis zu drei fakultätsfremde Fachvertreterinnen oder Fachvertreter in die Kommission ernennen. Diese Personen sind stimmberechtigte Mitglieder der Kommission.
 5
@@ -137,13 +132,24 @@ Sämtliche Mitglieder der Berufungskommission haben – unabhängig vom Stimmrec
 Einleitung des Verfahrens und Ausschreibung *
 Die Fakultät ist dafür verantwortlich, dass fachrelevante Kriterien für die Besetzung
 der Professur formuliert werden. Gestützt auf diesen Kriterienkatalog wird die Professur
-national und in der Regel auch international, unter Einschluss des nicht-deutschsprachigen Auslandes, ausgeschrieben. *
+national und in der Regel auch international, unter Einschluss des nicht-deutschsprachigen Auslandes, ausgeschrieben. Die Fakultät muss vor Beschluss des Ausschreibungstextes die Chancengleichheitsdelegierte beziehungsweise den Chancengleichheitsdelegierten der künftigen Berufungskommission zur Konsultation einladen. *
 1
 
+1bis
+
+Die Fakultät klärt im Vorfeld der Ausschreibung die Gleichstellungssituation im Fach
+der betreffenden Professur ab. Ist aufgrund dieser Abklärungen eine geschlechtlich unausgeglichene Bewerbungslage zu erwarten, ist die Berufungskommission gehalten,
+proaktiv nach geeigneten Kandidatinnen beziehungsweise Kandidaten des untervertretenen Geschlechts zu suchen. Die oder der Vorsitzende der Kommission ist verantwortlich
+für die proaktive Suche und lädt geeignete Kandidatinnen beziehungsweise Kandidaten
+persönlich zur Bewerbung ein, gegebenenfalls auch nach Ablauf der Bewerbungsfrist.
+Die oder der Chancengleichheitsdelegierte der Berufungskommission ist verantwortlich
+für die Dokumentation der proaktiven Suchbemühungen und ihres Erfolgs. *
 2
 
-Die Berufungskommission hat die eingegangenen Bewerbungen und die dazugehörigen Publikationen eingehend zu evaluieren und die Aufgaben der Berichterstattung über
-die in die engere Wahl genommenen Kandidatinnen und Kandidaten zu verteilen.
+Die Berufungskommission hat die Gewichtung der Evaluationskriterien vor Sichtung
+der Bewerbungsunterlagen schriftlich festzuhalten, die eingegangenen Bewerbungen
+und die dazugehörigen Publikationen eingehend zu evaluieren und die Aufgaben der Berichterstattung über die in die engere Wahl genommenen Kandidatinnen und Kandidaten
+zu verteilen. *
 3
 
 Die Berufungskommission kann Kandidaturen von Persönlichkeiten erwägen, die keine Bewerbung eingereicht haben.
@@ -151,6 +157,10 @@ Die Berufungskommission kann Kandidaturen von Persönlichkeiten erwägen, die ke
 
 Die Berufungskommission organisiert die Einladung der in die engere Wahl genommenen Kandidatinnen und Kandidaten. Die Bewerbungsvorträge sind fakultätsöffentlich.
 Im Anschluss an die Bewerbungsvorträge sind in der Regel Anhörungen der Kandidatinnen und Kandidaten durch die Berufungskommission vorzusehen.
+
+4
+
+Nr. 539d
 
 § 6
 
@@ -163,10 +173,6 @@ der Fakultätsversammlung zur abschliessenden Prüfung übermittelt.
 2
 
 ... *
-
-4
-
-Nr. 539d
 
 § 7
 
@@ -207,9 +213,16 @@ Erlass
 § 2 Abs. 3
 § 2 Abs. 4
 § 4 Abs. 1
+§ 4 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 3
+§ 4 Abs. 3, a.
+§ 4 Abs. 3, b.
 §5
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 1bis
+§ 5 Abs. 2
 § 6 Abs. 2
 
 Beschlussdatum
@@ -220,9 +233,16 @@ Beschlussdatum
 22.02.2013
 22.02.2013
 22.02.2013
+06.07.2020
 19.01.2005
+06.07.2020
+06.07.2020
+06.07.2020
 20.09.2006
 22.02.2013
+06.07.2020
+06.07.2020
+06.07.2020
 22.02.2013
 
 Inkrafttreten
@@ -233,9 +253,16 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2020
 01.02.2005
+01.08.2020
+01.08.2020
+01.08.2020
 01.11.2006
 01.08.2013
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2013
 
 Änderung
@@ -247,7 +274,14 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 Titel geändert
+geändert
+geändert
+eingefügt
 geändert
 aufgehoben
 
@@ -259,9 +293,16 @@ G 2013 203
 G 2013 203
 G 2013 203
 G 2013 203
+G 2020-063
 G 2005 17
+G 2020-063
+G 2020-063
+G 2020-063
 G 2006 257
 G 2013 203
+G 2020-063
+G 2020-063
+G 2020-063
 G 2013 203
 
 6
@@ -281,6 +322,13 @@ Beschlussdatum
 22.02.2013
 22.02.2013
 22.02.2013
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
+06.07.2020
 
 Inkrafttreten
 01.06.2002
@@ -294,6 +342,13 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -307,6 +362,13 @@ Erlass
 § 4 Abs. 1
 § 5 Abs. 1
 § 6 Abs. 2
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 4 Abs. 3, a.
+§ 4 Abs. 3, b.
+§ 5 Abs. 1
+§ 5 Abs. 1bis
+§ 5 Abs. 2
 
 Änderung
 Erstfassung
@@ -320,6 +382,13 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
 
 Fundstelle G
 G 2002 169
@@ -333,3 +402,10 @@ G 2013 203
 G 2013 203
 G 2013 203
 G 2013 203
+G 2020-063
+G 2020-063
+G 2020-063
+G 2020-063
+G 2020-063
+G 2020-063
+G 2020-063
