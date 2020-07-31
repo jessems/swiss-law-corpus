@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "768.1"
 title: "Kantonale Luftfahrtverordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/106027/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20198"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 768.1
 
 Kantonale Luftfahrtverordnung (KLFV)
-vom 01.12.1999 (Stand 01.01.2015)
+vom 01.12.1999 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf das Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt 1)
@@ -42,19 +42,18 @@ Abs. 1 LFG),
 Konzepten und Sachplänen des Bundes.
 
 Art. 3
-2. Bau-, Verkehrs- und Energiedirektion
+2. Bau- und Verkehrsdirektion *
 1
-Die Bau-, Verkehrs- und Energiedirektion ist unter Vorbehalt der Zuständigkeit
-des Regierungsrates nach Absatz 2 zuständig für
+Die Bau- und Verkehrsdirektion ist unter Vorbehalt der Zuständigkeit des Regierungsrates nach Absatz 2 zuständig für *
 a
-b
+b*
 
 1)
 
 den Antrag auf Ernennung der Vertretung in der eidgenössischen Luftfahrtkommission (Art. 5 LFG3)),
 die Stellungnahme zu Sicherheits- und Lärmzonen (Art. 42 Abs. 3 LFG)
 und für das Weiterleiten von Einsprachen gegen solche Zonen (Art. 43
-Abs. 2 LFG) sowie für die Stellung-nahme zu Projektierungszonen (Art.
+Abs. 2 LFG) sowie für die Stellungnahme zu Projektierungszonen (Art.
 37n Abs. 1 LFG) und zu Baulinien (Art. 37q Abs. 1 LFG),
 
 SR 748.0
@@ -86,9 +85,8 @@ die Stellungnahme zu Betriebsreglementen für die zivile Benützung von
 Militärflugplätzen (Art. 30 Abs. 3 der Verordnung des Bundesrates vom
 23. November 1994 über die Infrastruktur der Luftfahrt, VIL 1)).
 2
-In wichtigen Einzelfällen kann der Regierungsrat die Zuständigkeit der Bau-,
-Verkehrs- und Energiedirektion gemäss den Buchstaben c und f des Absatzes
-1 an sich ziehen.
+In wichtigen Einzelfällen kann der Regierungsrat die Zuständigkeit der Bauund Verkehrsdirektion gemäss den Buchstaben c und f des Absatzes 1 an sich
+ziehen. *
 Art. 4
 3. Das Amt für öffentlichen Verkehr und Verkehrskoordination *
 1
@@ -152,8 +150,7 @@ Der Regierungsrat legt in einem Leitbild die Grundsätze zur bernischen Luftverk
 nichtmotorisierten Fluggeräten (Leitbild Luftverkehr).
 2
 
-Die Bau, Verkehrs- und Energiedirektion erstattet dem Regierungsrat periodisch Bericht über die Realisierung der im Leitbild vorgesehenen Massnahmen. Sie informiert ihn dabei über die Meinung der Luftfahrtkommission und
-setzt sich damit auseinander.
+Die Bau- und Verkehrsdirektion erstattet dem Regierungsrat periodisch Bericht über die Realisierung der im Leitbild vorgesehenen Massnahmen. Sie informiert ihn dabei über die Meinung der Luftfahrtkommission und setzt sich damit auseinander. *
 Art. 10
 
 Luftfahrtkommission
@@ -163,8 +160,7 @@ Die Luftfahrtkommission dient dem Meinungsaustausch ihrer Mitglieder über
 Fragen der den Kanton Bern betreffenden Luftfahrt.
 2
 
-Sie berät die Bau-, Verkehrs- und Energiedirektion bei der Umsetzung und
-Weiterentwicklung des Leitbildes Luftverkehr.
+Sie berät die Bau- und Verkehrsdirektion bei der Umsetzung und Weiterentwicklung des Leitbildes Luftverkehr. *
 
 1)
 2)
@@ -202,10 +198,11 @@ eine Person des Betriebs des Flughafens Bern-Belp,
 eine Person des Linienflugverkehrs des Flughafens Bern-Belp,
 eine Person der general-aviation.
 2
-Die Direktion der Bau-, Verkehrs- und Energiedirektion präsidiert die Kommission.
+Die Bau- und Verkehrsdirektion präsidiert die Kommission. *
 3
 
-Die Kommissionsmitglieder werden von der Bau-, Verkehrs- und Energiedirektion für eine Legislaturperiode ernannt.
+Die Kommissionsmitglieder werden von der Bau- und Verkehrsdirektion für
+eine Legislaturperiode ernannt. *
 4
 
 Das Amt für öffentlichen Verkehr und Verkehrskoordination besorgt das Sekretariat. *
@@ -223,17 +220,15 @@ Aufheben von Erlassen
 Folgende Erlasse werden aufgehoben:
 a
 b
+c
 
 die Verordnung vom 3. Oktober 1950 betreffend Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen,
 die Verordnung vom 26. Januar 1951 zum Bundesgesetz über die Luftfahrt vom 21. Dezember 1948 und
+die Verordnung vom 17. Juni 1987 über die kantonale Fluglärmkommission.
 
 5
 
 768.1
-
-c
-
-die Verordnung vom 17. Juni 1987 über die kantonale Fluglärmkommission.
 
 Art. 14
 Inkrafttreten
@@ -259,6 +254,14 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 Inkrafttreten
 01.03.2000
@@ -268,6 +271,14 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -277,11 +288,27 @@ Art. 4 Abs. 1
 Art. 4 Abs. 2
 Art. 10 Abs. 3
 Art. 11 Abs. 4
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, b
+Art. 3 Abs. 2
+Art. 9 Abs. 2
+Art. 10 Abs. 2
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 
 Änderung
 Erstfassung
 aufgehoben
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -295,6 +322,14 @@ BAG-Fundstelle
 14-100
 14-100
 14-100
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
 
 7
 
@@ -303,29 +338,53 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, b
+Art. 3 Abs. 2
 Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 2
 Art. 7
+Art. 9 Abs. 2
+Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 11 Abs. 2
+Art. 11 Abs. 3
 Art. 11 Abs. 4
 
 Beschluss
 01.12.1999
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 29.10.2014
 29.10.2014
 29.10.2014
 27.10.2010
+24.06.2020
+24.06.2020
 29.10.2014
+24.06.2020
+24.06.2020
 29.10.2014
 
 Inkrafttreten
 01.03.2000
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2011
+01.08.2020
+01.08.2020
 01.01.2015
+01.08.2020
+01.08.2020
 01.01.2015
 
 Änderung
@@ -333,15 +392,31 @@ Erstfassung
 Titel geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
 00-7
+20-065
+20-065
+20-065
+20-065
 14-100
 14-100
 14-100
 10-108
+20-065
+20-065
 14-100
+20-065
+20-065
 14-100
