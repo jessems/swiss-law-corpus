@@ -3,207 +3,131 @@ jurisdiction: "ZH"
 number: "413.211.1"
 title: "Disziplinarreglement der Mittelschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134178/de"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/413.211.1-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24000"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
 Disziplinarreglement der Mittelschulen
 
-413.211.1
+(vom 2. Februar 2015)[^1][^2]
 
-Disziplinarreglement
-der Mittelschulen
-(vom 2. Februar 2015)1, 2
 Der Bildungsrat,
-gestützt auf § 20 Abs. 2 des Mittelschulgesetzes vom 13. Juni 19993,
+
+gestützt auf § 20 Abs. 2 des Mittelschulgesetzes vom 13. Juni 1999[^3],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. Dieses Reglement gilt für Schülerinnen und Schüler der kan- Geltungsbereich
-tonalen Mittelschulen, mit Ausnahme der kantonalen Maturitätsschule
-für Erwachsene.
-§ 2. 1 Der Vollzug dieses Reglements obliegt den Schulleitungen. Vollzug
-2 Weist dieses Reglement einen Entscheid der Schulleitung zu, so
-kann diese die Entscheidkompetenz an einzelne ihrer Mitglieder delegieren.
+# A. Allgemeine Bestimmungen
 
-B. Absenzen
-§ 3. 1 Als Absenzen gelten das Fernbleiben vom Unterricht, das Absenzen
-Zuspätkommen und das vorzeitige Verlassen des Unterrichts.
-2 Als entschuldigt gilt jede Absenz, welche die Anforderungen gemäss
-§§ 4–6 erfüllt.
-§ 4. Als Entschuldigungsgründe gelten:
-Entschuldigungsgründe
-a. Krankheit, Unfall und aussergewöhnliche familiäre Ereignisse,
-b. ausserhalb des Einflussbereichs der Schülerin oder des Schülers
-liegende Ereignisse wie Zugsverspätungen,
-c. Militär-, ziviler Ersatz-, Zivilschutz- und Feuerwehrdienst,
-d. hohe Feiertage oder besondere Anlässe religiöser oder konfessioneller Art,
-e. andere von der Schulleitung im Einzelfall anerkannte besondere
-Umstände.
+###### § 1 Geltungsbereich
 
-1. 7. 15 - 89
+Dieses Reglement gilt für Schülerinnen und Schüler der kantonalen Mittelschulen, mit Ausnahme der kantonalen Maturitätsschule für Erwachsene.
 
-1
+###### § 2 Vollzug
 
-413.211.1
+<sup>1</sup> Der Vollzug dieses Reglements obliegt den Schulleitungen.
 
-Disziplinarreglement der Mittelschulen
+<sup>2</sup> Weist dieses Reglement einen Entscheid der Schulleitung zu, so kann diese die Entscheidkompetenz an einzelne ihrer Mitglieder delegieren.
 
-Entschuldigungsgesuch
-a. Form
+§§ 3–7.[^4]
 
-§ 5. 1 Das Entschuldigungsgesuch ist nach den Vorgaben der
-Schule schriftlich und unterzeichnet, mit Angabe des Entschuldigungsgrundes einzureichen.
-2 Ein ärztliches Zeugnis wegen Krankheit oder Unfall ist vorzulegen bei
-a. Abwesenheiten von 5 Tagen oder länger,
-b. kurzen, sich wiederholenden Abwesenheiten,
-c. Abwesenheit an einer Abschlussprüfung.
-3 Bestehen begründete Zweifel an der Richtigkeit des ärztlichen
-Zeugnisses, kann die Schule eine Untersuchung bei einem von ihr
-bezeichneten Vertrauensarzt anordnen.
+# C. Verhalten in der Schulgemeinschaft
 
-b. Frist
+###### § 8 Beeinträchtigung des Schulbetriebs
 
-§ 6. 1 Das Entschuldigungsgesuch ist einzureichen bei
-a. vorhersehbaren Absenzen mindestens 14 Tage im Voraus,
-b. den übrigen Absenzen unverzüglich, sobald es die Umstände erlauben.
-2 Das Entschuldigungsgesuch wird als rechtzeitig eingereichtes Gesuch behandelt, wenn die Gründe für die Verspätung ausserhalb des
-Einflussbereichs der Schülerin oder des Schülers liegen.
+Jede Beeinträchtigung des Schulbetriebs ist untersagt. Dazu gehören insbesondere
 
-c. Entscheid
+- a. Verstösse gegen die Hausordnung und schulinterne Erlasse,
+- b. Nichtbefolgen von Anweisungen der Schulleitung, Lehrpersonen und anderen von der Schulleitung ermächtigten Personen,
+- c. Stören des Unterrichts,
+- d. physische und psychische Gewaltandrohung oder Gewaltanwendung,
+- e. Übertragung und Aufzeichnung von Bild und Ton auf elektronische Datenträger ohne ausdrückliche Genehmigung der betroffenen Personen,
+- f. öffentliche Herabsetzung von Angehörigen und Gästen der Schule,
+- g. unlauteres Verhalten bei Prüfungen und Hausarbeiten.
 
-§ 7. Der Entscheid über das Entschuldigungsgesuch erfolgt in der
-Regel schriftlich.
+###### § 9 Rauchen und Konsum von psychoaktiven Substanzen
 
-C. Verhalten in der Schulgemeinschaft
-Beeinträchtigung des Schulbetriebs
+<sup>1</sup> Das Rauchen ist auf dem Schulareal verboten. Die Schule kann für Schülerinnen und Schülern des Kurzgymnasiums ab der zweiten Klasse und für Schülerinnen und Schülern des Langgymnasiums ab der vierten Klasse Raucherbereiche bezeichnen.
 
-§ 8. Jede Beeinträchtigung des Schulbetriebs ist untersagt. Dazu
-gehören insbesondere
-a. Verstösse gegen die Hausordnung und schulinterne Erlasse,
-b. Nichtbefolgen von Anweisungen der Schulleitung, Lehrpersonen
-und anderen von der Schulleitung ermächtigten Personen,
-c. Stören des Unterrichts,
-d. physische und psychische Gewaltandrohung oder Gewaltanwendung,
-e. Übertragung und Aufzeichnung von Bild und Ton auf elektronische Datenträger ohne ausdrückliche Genehmigung der betroffenen Personen,
-f. öffentliche Herabsetzung von Angehörigen und Gästen der Schule,
-g. unlauteres Verhalten bei Prüfungen und Hausarbeiten.
+<sup>2</sup> Der Konsum von Alkohol und anderen nicht ärztlich verordneten psychoaktiven Substanzen ist vor und während dem Unterricht, den Schulveranstaltungen und auf dem Schulareal verboten.
 
-2
+<sup>3</sup> Die Schulleitung oder die zuständige Lehrperson kann bei besonderen Veranstaltungen den Konsum von Alkohol gestatten.
 
-Disziplinarreglement der Mittelschulen
+# D. Disziplinarmassnahmen
 
-413.211.1
+###### § 10 Disziplinarmassnahmen – a. Absenzen
 
-§ 9. 1 Das Rauchen ist auf dem Schulareal verboten. Die Schule Rauchen und
-kann für Schülerinnen und Schülern des Kurzgymnasiums ab der zwei- Konsum von
-ten Klasse und für Schülerinnen und Schülern des Langgymnasiums ab psychoaktiven
-Substanzen
-der vierten Klasse Raucherbereiche bezeichnen.
-2 Der Konsum von Alkohol und anderen nicht ärztlich verordneten
-psychoaktiven Substanzen ist vor und während dem Unterricht, den
-Schulveranstaltungen und auf dem Schulareal verboten.
-3 Die Schulleitung oder die zuständige Lehrperson kann bei besonderen Veranstaltungen den Konsum von Alkohol gestatten.
+<sup>1</sup> Bei unentschuldigten Absenzen können folgende Massnahmen nacheinander ergriffen werden:
 
-D. Disziplinarmassnahmen
-§ 10. 1 Bei unentschuldigten Absenzen können folgende Mass- Disziplinarmassnahmen
-nahmen nacheinander ergriffen werden:
-a. Absenzen
-a. durch die Schulleitung:
-1. mündliche oder schriftliche Ermahnung,
-2. schriftlicher Verweis,
-3. Androhung des Antrags auf Ausschluss aus der Schule;
-b. durch die Schulkommission:
-1. Androhung des Ausschlusses aus der Schule,
-2. Ausschluss aus der Schule.
-2 In besonderen Fällen, insbesondere bei aufeinander folgenden
-mehrtägigen unentschuldigten Absenzen, muss die Kaskadenordnung
-gemäss Abs. 1 nicht eingehalten werden.
-3 Massnahmen gemäss Abs. 1 lit. a Ziff. 3 und lit. b können nur bei
-Fernbleiben vom Unterricht, und wenn keine Entschuldigungsgründe
-gemäss § 4 vorliegen, ergriffen werden. Ausserdem ist insbesondere
-dem bisherigen Verhalten der Schülerin oder des Schülers Rechnung
-zu tragen.
-4 In einem Kurs oder einer anderen externen Veranstaltung kann
-die Leitung eine Schülerin oder einen Schüler in Fällen unentschuldigter Absenzen vorübergehend aus dem Kurs bzw. der Veranstaltung
-ausschliessen oder definitiv wegweisen.
-5 Die Lehrperson kann unabhängig von allfälligen Massnahmen
-gemäss Abs. 1 und 4 folgende Massnahmen ergreifen:
-a. Aufbieten zur unterrichtsfreien Zeit,
-b. Erteilen einer Strafarbeit.
+- a. durch die Schulleitung:
+  - 1. mündliche oder schriftliche Ermahnung,
+  - 2. schriftlicher Verweis,
+  - 3. Androhung des Antrags auf Ausschluss aus der Schule;
+- b. durch die Schulkommission:
+  - 1. Androhung des Ausschlusses aus der Schule,
+  - 2. Ausschluss aus der Schule.
 
-1. 7. 15 - 89
+<sup>2</sup> In besonderen Fällen, insbesondere bei aufeinander folgenden mehrtägigen unentschuldigten Absenzen, muss die Kaskadenordnung gemäss Abs. 1 nicht eingehalten werden.
 
-3
+<sup>3</sup> Massnahmen gemäss Abs. 1 lit. a Ziff. 3 und lit. b können nur ergriffen werden, wenn keine Entschuldigungsgründe gemäss § 23 der Mittelschulverordnung vom 26. Januar 2000[^5] vorliegen. Es ist insbesondere dem bisherigen Verhalten der Schülerin oder des Schülers Rechnung zu tragen.[^6]
 
-413.211.1
+<sup>4</sup> In einem Kurs oder einer anderen externen Veranstaltung kann die Leitung eine Schülerin oder einen Schüler in Fällen unentschuldigter Absenzen vorübergehend aus dem Kurs bzw. der Veranstaltung ausschliessen oder definitiv wegweisen.
 
-Disziplinarreglement der Mittelschulen
+<sup>5</sup> Die Lehrperson kann unabhängig von allfälligen Massnahmen gemäss Abs. 1 und 4 folgende Massnahmen ergreifen:
 
-b. Verhalten
+- a. Aufbieten zur unterrichtsfreien Zeit,
+- b. Erteilen einer Strafarbeit.
 
-§ 11. 1 Bei Verstössen gegen §§ 8 und 9 können je nach Schwere
-des Verstosses und Verschuldens folgende Massnahmen ergriffen werden:
-a. durch die Lehrperson:
-1. Erteilen einer Strafarbeit,
-2. Wegweisung aus der Unterrichtsstunde,
-3. Aufbieten zur unterrichtsfreien Zeit,
-4. zeitweiliges Einziehen von Gegenständen während des Unterrichts;
-b. durch die Schulleitung:
-1. Erteilen einer Strafarbeit,
-2. mündliche oder schriftliche Ermahnung,
-3. Aufbieten zur unterrichtsfreien Zeit,
-4. schriftlicher Verweis,
-5. vorübergehendes Verbot des Schulbesuchs,
-6. Androhung des Antrags auf Ausschluss aus der Schule;
-c. durch die Schulkommission:
-1. Androhung des Ausschlusses aus der Schule,
-2. Ausschluss aus der Schule.
-2 Es können gleichzeitig mehrere Massnahmen gemäss Abs. 1 ergriffen werden.
-3 In einem Kurs oder einer anderen externen Veranstaltung kann
-die Leitung eine Schülerin oder einen Schüler vorübergehend aus dem
-Kurs bzw. der Veranstaltung ausschliessen oder definitiv wegweisen.
+###### § 11 b. Verhalten
 
-Rechtliches
-Gehör
+<sup>1</sup> Bei Verstössen gegen §§ 8 und 9 können je nach Schwere des Verstosses und Verschuldens folgende Massnahmen ergriffen werden:
 
-§ 12. 1 Schülerinnen und Schüler haben vor der Anordnung einer
-Disziplinarmassnahme die Möglichkeit, sich zu den erhobenen Vorwürfen zu äussern.
-2 Bei Massnahmen gemäss § 10 Abs. 1 lit. a Ziff. 3 und lit. b sowie
-§ 11 Abs. 1 lit. b Ziff. 6 und lit. c ist bei minderjährigen Schülerinnen
-und Schülern die Inhaberin oder der Inhaber der elterlichen Sorge anzuhören. In besonderen Fällen können weitere Erziehungsberechtigte
-angehört werden.
+- a. durch die Lehrperson:
+  - 1. Erteilen einer Strafarbeit,
+  - 2. Wegweisung aus der Unterrichtsstunde,
+  - 3. Aufbieten zur unterrichtsfreien Zeit,
+  - 4. zeitweiliges Einziehen von Gegenständen während des Unterrichts;
+- b. durch die Schulleitung:
+  - 1. Erteilen einer Strafarbeit,
+  - 2. mündliche oder schriftliche Ermahnung,
+  - 3. Aufbieten zur unterrichtsfreien Zeit,
+  - 4. schriftlicher Verweis,
+  - 5. vorübergehendes Verbot des Schulbesuchs,
+  - 6. Androhung des Antrags auf Ausschluss aus der Schule;
+- c. durch die Schulkommission:
+  - 1. Androhung des Ausschlusses aus der Schule,
+  - 2. Ausschluss aus der Schule.
 
-Mitteilung
+<sup>2</sup> Es können gleichzeitig mehrere Massnahmen gemäss Abs. 1 ergriffen werden.
 
-§ 13. 1 Massnahmen gemäss § 10 Abs. 1 lit. a Ziff. 2 und 3, lit. b
-und Abs. 4 sowie § 11 Abs. 1 lit. b Ziff. 4–6, lit. c und Abs. 3 werden den
-Inhabern der elterlichen Sorge und weiteren Erziehungsberechtigten
-mitgeteilt.
+<sup>3</sup> In einem Kurs oder einer anderen externen Veranstaltung kann die Leitung eine Schülerin oder einen Schüler vorübergehend aus dem Kurs bzw. der Veranstaltung ausschliessen oder definitiv wegweisen.
 
-4
+###### § 12 Rechtliches Gehör
 
-Disziplinarreglement der Mittelschulen
+<sup>1</sup> Schülerinnen und Schüler haben vor der Anordnung einer Disziplinarmassnahme die Möglichkeit, sich zu den erhobenen Vorwürfen zu äussern.
 
-413.211.1
+<sup>2</sup> Bei Massnahmen gemäss § 10 Abs. 1 lit. a Ziff. 3 und lit. b sowie § 11 Abs. 1 lit. b Ziff. 6 und lit. c ist bei minderjährigen Schülerinnen und Schülern die Inhaberin oder der Inhaber der elterlichen Sorge anzuhören. In besonderen Fällen können weitere Erziehungsberechtigte angehört werden.
 
-2 Massnahmen gemäss § 10 Abs. 1 lit. a Ziff. 2 und 3 und lit. b sowie
-§ 11 Abs. 1 lit. b Ziff. 4–6 und lit. c gelten als wichtige Schulangelegenheiten gemäss § 19 der Mittelschulverordnung vom 26. Januar 20004.
+###### § 13 Mitteilung
 
-E. Schlussbestimmung
-§ 14. Die Schulordnung der Kantonsschulen vom 5. April 1977 Änderung biswird wie folgt geändert: Art. 8 Abs. 2, 14 Abs. 2, 17, 29–31, 32 Abs. 2 herigen Rechts
-und Abschnitt IX. Rechtsmittel (Art. 33 und 34) werden aufgehoben.
+<sup>1</sup> Massnahmen gemäss § 10 Abs. 1 lit. a Ziff. 2 und 3, lit. b und Abs. 4 sowie § 11 Abs. 1 lit. b Ziff. 4–6, lit. c und Abs. 3 werden den Inhabern der elterlichen Sorge und weiteren Erziehungsberechtigten mitgeteilt.
 
-1
+<sup>2</sup> Massnahmen gemäss § 10 Abs. 1 lit. a Ziff. 2 und 3 und lit. b sowie § 11 Abs. 1 lit. b Ziff. 4–6 und lit. c gelten als wichtige Schulangelegenheiten gemäss § 19 der Mittelschulverordnung vom 26. Januar 2000[^5].
 
-OS 70, 95; Begründung siehe ABl 2015-02-20.
-Inkrafttreten: 1. August 2015.
-3 LS 413.21.
-4 LS 413.211.
-2
+# E. Schlussbestimmung
 
-1. 7. 15 - 89
+###### § 14 Änderung bisherigen Rechts
 
-5
+Die Schulordnung der Kantonsschulen vom 5. April 1977 wird wie folgt geändert: Art. 8 Abs. 2, 14 Abs. 2, 17, 29–31, 32 Abs. 2 und Abschnitt
+
+- IX. Rechtsmittel (Art. 33 und 34) werden aufgehoben.
+
+[^1]: OS 70, 95; Begründung siehe ABl 2015-02-20.
+[^2]: Inkrafttreten: 1. August 2015.
+[^3]: LS 413.21.
+[^4]: Aufgehoben durch Beschluss des Bildungsrates vom 27. Mai 2020 (OS 75, 424; ABl 2020-08-07). In Kraft seit 1. August 2020.
+[^5]: LS 413.211.
+[^6]: Fassung gemäss Beschluss des Bildungsrates vom 27. Mai 2020 (OS 75, 424; ABl 2020-08-07). In Kraft seit 1. August 2020.
