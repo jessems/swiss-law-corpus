@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/53390/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 502
 Verordnung
 zum Gesetz über die Gymnasialbildung
 (GymBV)
-vom 19. Juni 2001 (Stand 1. August 2019)
+vom 19. Juni 2001 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 20011,
@@ -183,11 +183,10 @@ Die Schulleitung kann Studierende auf begründetes Gesuch hin vom Instrumental- 
 vom Gesangsunterricht dispensieren.
 3
 
-Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Hochschule Luzern – Musik belegt
-werden. *
+Der Instrumental- oder der Sologesangsunterricht wird in der Regel an der kommunalen Musikschule am Standort des Gymnasiums belegt. *
 4
 
-Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. *
+Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt nach Erfüllen der obligatorischen Schulzeit 1030 Franken pro Schuljahr. *
 
 § 9
 1
@@ -1037,6 +1036,25 @@ Die Inanspruchnahme der kantonalen Schulberatung richtet sich nach der Verordnun
 über die Schuldienste vom 21. Dezember 19998.
 1
 
+10a Finanzielles *
+§ 56a *
+
+Gemeindebeiträge
+Die Gemeindebeiträge decken 50 Prozent der gesamten Betriebskosten der Kantonsschulen für die Lernenden während der obligatorischen Schulzeit. Sie werden dem
+Kanton von der Wohnortgemeinde des oder der Lernenden in Form eines Pro-Kopf-Beitrages ausgerichtet.
+1
+
+2
+
+Der Beitrag pro Lernenden und Lernende und Schuljahr wird von der Dienststelle
+Gymnasialbildung gestützt auf die Betriebskosten des vorletzten Jahres jährlich neu berechnet.
+3
+
+Für die Berechnung des Gemeindebeitrages ist die Anzahl Lernender in der obligatorischen Schulzeit am 1. September des laufenden Schuljahres massgebend.
+4
+
+Gemeindebeiträge an private Gymnasien entsprechen den Beiträgen an die Kantonsschulen und stehen unter dem Vorbehalt gemäss § 51 Absatz 4.
+
 8
 
 SRL Nr. 408
@@ -1120,6 +1138,8 @@ Erlass
 § 5 Abs. 2
 § 8 Abs. 1
 § 8 Abs. 3
+§ 8 Abs. 3
+§ 8 Abs. 4
 § 8 Abs. 4
 Titel 2.1
 § 9a
@@ -1159,6 +1179,8 @@ Titel 2.1
 § 50 Abs. 1, d.
 § 50 Abs. 2
 § 56
+Titel 10a
+§ 56a
 § 58a
 
 Beschlussdatum
@@ -1175,7 +1197,9 @@ Beschlussdatum
 15.01.2008
 03.07.2012
 03.07.2012
+10.03.2020
 27.10.2009
+10.03.2020
 15.01.2008
 15.01.2008
 15.01.2008
@@ -1214,6 +1238,8 @@ Beschlussdatum
 15.01.2008
 15.01.2008
 15.01.2008
+24.03.2020
+24.03.2020
 15.01.2008
 
 Inkrafttreten
@@ -1230,7 +1256,9 @@ Inkrafttreten
 20.01.2008
 01.08.2012
 01.08.2012
+01.08.2020
 01.08.2010
+01.08.2020
 20.01.2008
 20.01.2008
 20.01.2008
@@ -1269,6 +1297,8 @@ Inkrafttreten
 20.01.2008
 20.01.2008
 20.01.2008
+01.08.2020
+01.08.2020
 20.01.2008
 
 Änderung
@@ -1286,6 +1316,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1324,6 +1356,8 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
+eingefügt
+eingefügt
 aufgehoben
 
 Fundstelle G
@@ -1340,7 +1374,9 @@ G 2019-022
 G 2008 13
 G 2012 180
 G 2012 180
+G 2020-017
 G 2009 341
+G 2020-017
 G 2008 13
 G 2008 13
 G 2008 13
@@ -1379,6 +1415,8 @@ G 2011 276
 G 2008 13
 G 2008 13
 G 2008 13
+G 2020-022
+G 2020-022
 G 2008 13
 
 20
@@ -1440,6 +1478,10 @@ Beschlussdatum
 16.01.2018
 11.06.2019
 11.06.2019
+10.03.2020
+10.03.2020
+24.03.2020
+24.03.2020
 
 Inkrafttreten
 01.08.2001
@@ -1495,6 +1537,10 @@ Inkrafttreten
 01.02.2018
 01.08.2019
 01.08.2019
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -1550,6 +1596,10 @@ Titel 2.1
 § 33a Abs. 4
 § 4 Abs. 2
 § 34 Abs. 2
+§ 8 Abs. 3
+§ 8 Abs. 4
+Titel 10a
+§ 56a
 
 Änderung
 Erstfassung
@@ -1605,6 +1655,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2001 170
@@ -1660,3 +1714,7 @@ G 2018-008
 G 2018-008
 G 2019-022
 G 2019-022
+G 2020-017
+G 2020-017
+G 2020-022
+G 2020-022
