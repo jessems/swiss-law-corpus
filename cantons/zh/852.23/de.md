@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.23"
 title: "Verordnung über die Bewilligungen im Bereich der ausserfamiliären Betreuung"
 lang: "de"
-version: "2019-08-01"
-source: "https://zh.odat.ch/cc/852.23-106.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/852.23-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22942"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Verordnung über die Bewilligungen im Bereich der ausserfamiliären Betreuung (V
 
 Der Regierungsrat,
 
-gestützt auf Art. 1 und 13 ff. der Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (PAVO)[^4] sowie §§ 10 a und 12 des Gesetzes über die Jugendheime und die Pflegekinderfürsorge vom 1. April 1962[^5][^1]
+gestützt auf Art. 1 und 13ff. der Verordnung vom 19. Oktober 1977 über die Aufnahme von Pflegekindern (PAVO)[^4] sowie §§ 10 a und 12 des Gesetzes über die Jugendheime und die Pflegekinderfürsorge vom 1. April 1962[^5][^1]
 
 beschliesst:
 
@@ -59,7 +59,7 @@ Wer eine Vermittlungstätigkeit ausübt, weist nach:
 
 ###### § 6[^1] Bewilligung, Vollzug
 
-<sup>1</sup> Das Amt erteilt die Bewilligung gemäss § 10 a des Gesetzes. Es kann damit Auflagen und Bedingungen verbinden.
+<sup>1</sup> Das Amt erteilt die Bewilligung gemäss § 10a des Gesetzes. Es kann damit Auflagen und Bedingungen verbinden.
 
 <sup>2</sup> Das eingereichte Konzept ist Bestandteil der Bewilligung.
 
@@ -84,17 +84,9 @@ Wer eine Vermittlungstätigkeit ausübt, weist nach:
 
 <sup>2</sup> Die Vermittlung von Pflegeplätzen gemäss Art. 20 a Bst. a PAVO ist nur zu melden, soweit keine Bewilligungspflicht gemäss § 10 a des Gesetzes besteht.
 
-# C. Bewilligung von Kinder- und Jugendheimen sowie Kinderkrippen[^8]
+# C. Bewilligung von Kinder- und Jugendheimen[^8]
 
-###### § 9[^8] Kinderkrippen – a. Begriff
-
-Kinderkrippen sind Einrichtungen gemäss Art. 13 Abs. 1 Bst. b PAVO, die mehr als fünf Kinder aufnehmen können und während mindestens fünf halben Tagen pro Woche geöffnet sind.
-
-###### § 10[^8] b. Bewilligungspflicht und-voraussetzungen
-
-<sup>1</sup> Die Fürsorgebehörde der Standortgemeinde bewilligt den Betrieb von Kinderkrippen. Die Standortgemeinde kann eine andere Behörde als zuständig bezeichnen.
-
-<sup>2</sup> Die Bewilligung wird erteilt, wenn die Kinderkrippe zusätzlich zu den Voraussetzungen von Art. 15 PAVO die sozialpädagogischen Grundsätze und die räumlichen Anforderungen erfüllt. Die Bildungsdirektion erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen.
+§§ 9 und 10.[^9]
 
 ###### § 10a Bewilligungspflicht und -voraussetzungen für Kinder- und Jugendheime
 
@@ -107,17 +99,13 @@ Kinderkrippen sind Einrichtungen gemäss Art. 13 Abs. 1 Bst. b PAVO, die mehr al
 
 <sup>3</sup> Die Bildungsdirektion erlässt Ausführungsvorschriften zu den Bewilligungsvoraussetzungen.
 
-###### § 11[^8] Aufsicht
+###### § 11[^10] Aufsicht
 
-<sup>1</sup> Die Aufsicht über die Kinder- und Jugendheime richtet sich nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober 1962[^9].
+<sup>1</sup> Die Aufsicht über die Kinder- und Jugendheime richtet sich nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober 1962[^11].
 
-<sup>2</sup> Kinderkrippen unterstehen der Aufsicht der Fürsorgebehörde der Standortgemeinde. Die Standortgemeinde kann eine andere Behörde als zuständig bezeichnen.
+<sup>2</sup> ...[^9]
 
-###### § 11a[^10] Übertragung der Aufgaben auf das Amt
-
-<sup>1</sup> Die Standortgemeinden können die Erteilung der Bewilligung gemäss § 10 Abs. 1 zusammen mit der Aufsicht gemäss § 11 Abs. 2 dem Amt übertragen.
-
-<sup>2</sup> Die Standortgemeinde erstattet dem Amt die Kosten.
+###### § 11a[^9]
 
 # D.[^1] Übergangsbestimmung
 
@@ -140,9 +128,11 @@ Vor Inkrafttreten der Änderung vom 7. Januar 2014 erteilte Bewilligungen gemäs
 [^5]: LS 852.2.
 [^6]: Aufgehoben durch RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In Kraft seit 1. Januar 2014.
 [^7]: Eingefügt durch RRB vom 7. Januar 2014 (OS 69, 33; ABl 2014-01-17). In Kraft seit 1. Januar 2014.
-[^8]: Fassung gemäss RRB vom 12. Juni 2019 (OS 74, 348; ABl 2019-06-21). In Kraft seit 1. August 2019.
-[^9]: LS 852.21.
-[^10]: Eingefügt durch RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^11]: Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
-[^12]: Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
-[^13]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^8]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 388; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^9]: Aufgehoben durch RRB vom 27. Mai 2020 (OS 75, 388; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^10]: Fassung gemäss RRB vom 12. Juni 2019 (OS 74, 348; ABl 2019-06-21). In Kraft seit 1. August 2019.
+[^11]: LS 852.21.
+[^12]: Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
+[^13]: Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
+[^14]: Eingefügt durch RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^15]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
