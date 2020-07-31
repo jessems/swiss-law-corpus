@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.101"
 title: "Reglement betreffend die Übernahme von Kosten für Schulmaterial und kulturelle und sportliche Aktivitäten in Zusammenhang mit der obligatorischen Schule"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/101195/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/191015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19741"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ betreffend die Übernahme von Kosten für
 Schulmaterial und kulturelle und sportliche
 Aktivitäten in Zusammenhang mit der
 obligatorischen Schule
-vom 17.04.2019 (Stand 01.08.2019)
+vom 17.04.2019 (Stand 01.08.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 62 Absatz 2 der Bundesverfassung;
@@ -130,9 +130,10 @@ Unterrichtsstufe (von 1H bis 11OS) in der Datenbank zur Schulverwaltung
 erfasst werden.
 1
 
-Die Gemeinden müssen die Liste mit den per 31. Dezember in ihrer Schule oder ihren Schulen eingeschulten Schülern jedes Jahr bis zum darauffolgenden 28. Februar in der Datenbank zur Schulverwaltung bestätigen und
-dabei die Korrektheit der Angaben und insbesondere die Wohnadresse der
-Schüler überprüfen.
+Jede Gemeinde fragt anschliessend mithilfe der Datenbank zur Schulverwaltung eine nominative Liste sämtlicher Schüler ab, die in der Gemeinde
+ihren Wohnsitz haben. Die Gemeinde ist dafür verantwortlich, bis zum 28.
+Februar jeden Jahres die Anzahl Schüler, die in der Gemeinde per 31. Dezember ihren Wohnsitz hatten und im Kanton eingeschult sind, zu bestätigen. Diese Liste enthält ebenfalls die Schüler aus dem Asylbereich mit Ausnahme jener, die in einem kantonalen Aufnahmezentrum eingeschult sind
+und nicht ein Gemeinde- oder Regionalschulzentrum besuchen. *
 2
 
 Bei Fehlern muss die Gemeinde die betroffene Schuldirektion beziehungsweise die Schulkommission, die Gemeinde oder die Gemeindevereinigung
@@ -143,10 +144,9 @@ kontaktieren, damit die Änderungen innerhalb der gegebenen Fristen vorgenommen 
 
 400.101
 Die Gemeinden sind dafür verantwortlich, die Schülerlisten, wie in Absatz
-2 beschrieben, zu bestätigen, da diese Listen dem Kanton als Berechnungsgrundlage für die Beiträge dienen. Bestätigt eine Gemeinde die Liste
-mit den in ihrem Gemeindegebiet wohnhaften Schülern nicht innerhalb der
-gegebenen Fristen, sind die in der Datenbank zur Schulverwaltung per 31.
-Dezember erfassten Angaben massgebend.
+2 beschrieben, zu bestätigen, da diese Listen dem Kanton als Berechnungsgrundlage und zur Auszahlung der Beiträge dienen. Bestätigt eine
+Gemeinde die Liste mit den in ihrem Gemeindegebiet wohnhaften Schülern
+nicht innerhalb der gegebenen Fristen, sind die in der Datenbank zur Schulverwaltung per 31. Dezember erfassten Angaben massgebend. *
 4
 
 Die Gemeinden sind dafür verantwortlich, ihre kantonalen Beiträge für die
@@ -161,6 +161,25 @@ vorliegenden Reglements festgelegten kantonalen Beiträgen ergeben.
 Bei fehlerhaften Angaben zum Wohnsitz der Schüler, die eine oder mehrere Gemeinden betreffen, haben allfällige Kompensationszahlungen zwischen den betroffenen Gemeinden zu erfolgen.
 7
 
+Art. 5a *
+
+Schüler, die in einer anderen Gemeinde als ihrer Wohngemeinde eingeschult sind
+
+Für Schüler, die in einer anderen Gemeinde als ihrer Wohngemeinde eingeschult sind, stellt die einschulende Gemeinde beziehungsweise die
+spezialisierte Institution, in welcher der Schüler eingeschult ist, für diesen
+der Wohngemeinde die vom Staatsrat pro Schüler festgelegte Pauschale in
+Rechnung. Andere Vereinbarungen unter den Gemeinden bleiben vorbehalten.
+1
+
+Der Absatz 1 dieses Artikels gilt namentlich für Schüler in einer Immersion
+für das Erlernen der zweiten Amtssprache oder für Schüler, die in einem
+Sport-Kunst-Ausbildungszentrum oder in einer Institution oder einem Sonderpädagogikzentrum eingeschult sind.
+2
+
+3
+
+Das Departement entscheidet über Sonderfälle.
+
 3 Aufgaben und Verantwortlichkeiten des Kantons und
 kantonale Beiträge
 Art. 6
@@ -171,6 +190,9 @@ Der Staat stellt den Schuldirektionen und den Gemeinden das für die Nutzung der
 Verfügung.
 1
 
+4
+
+400.101
 Das Departement erstellt die in Artikel 3 Absatz 2 und Artikel 4 Absatz 1
 des vorliegenden Reglements erwähnten Listen.
 2
@@ -188,9 +210,6 @@ Aktivitäten in Zusammenhang mit der obligatorischen Schule.
 Die Subvention des Kantons wird bis spätestens zum 30. April des laufenden Schuljahrs ausbezahlt.
 2
 
-4
-
-400.101
 4 Rechtsmittel
 Art. 8
 
@@ -210,38 +229,68 @@ Das Beschwerdeverfahren wird durch das Gesetz über das Verwaltungsverfahren und
 Änderungstabelle - Nach Beschluss
 Beschluss
 17.04.2019
+16.09.2020
+16.09.2020
+16.09.2020
 
 6
 
 Inkrafttreten
 01.08.2019
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
+Art. 5 Abs. 2
+Art. 5 Abs. 4
+Art. 5a
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 RO/AGS 2019-042
+RO/AGS 2020-069
+RO/AGS 2020-069
+RO/AGS 2020-069
 
 400.101
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 5 Abs. 2
+Art. 5 Abs. 4
+Art. 5a
 
 Beschluss
 17.04.2019
+16.09.2020
+16.09.2020
+16.09.2020
 
 Inkrafttreten
 01.08.2019
+01.08.2020
+01.08.2020
+01.08.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
 RO/AGS 2019-042
+RO/AGS 2020-069
+RO/AGS 2020-069
+RO/AGS 2020-069
 
 7
 
