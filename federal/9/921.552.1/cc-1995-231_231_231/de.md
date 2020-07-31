@@ -4,747 +4,314 @@ sr: "921.552.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/231_231_231"
 title: "Verordnung vom 29. November 1994 über forstliches Vermehrungsgut"
 lang: "de"
-version: "1995-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/231_231_231/19950101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-231_231_231-19950101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/231_231_231/20200801/de/xml/fedlex-data-admin-ch-eli-cc-1995-231_231_231-20200801-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung
-über forstliches Vermehrungsgut
-
 921.552.1
 
-vom 29. November 1994 (Stand am 1. Januar 1995)
+Verordnung <br>über forstliches Vermehrungsgut
 
-Das Eidgenössische Departement des Innern,
-gestützt auf die Artikel 22 Absatz 3 und 24 der Waldverordnung
-vom 30. November 19921 (WaV),
-verordnet:
+vom 29. November 1994 (Stand am 1. August 2020)
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
 
-Geltungsbereich
+gestützt auf die Artikel 22 Absatz 3 und 24 der Waldverordnung vom 30. November 1992[^1] (WaV),
 
-1 Die Bestimmungen dieser Verordnung finden Anwendung auf:
+verordnet:[^2]
 
-a.
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Vermehrungsgut der in Anhang 1 aufgeführten Arten von Waldbäumen;
+###### Art. 1 Geltungsbereich
 
-b.
+<sup>1</sup>
 
-Vermehrungsgut von Pappelarten, die in Anhang 1 nicht aufgeführt sind
-(Zuchtpappeln).
+Die Bestimmungen dieser Verordnung finden Anwendung auf:
 
-2 Die Bestimmungen der Forstlichen Pflanzenschutzverordnung vom 30. November
+- a. Vermehrungsgut der in Anhang 1 aufgeführten Arten von Waldbäumen;
+- b. Vermehrungsgut von Pappelarten, die in Anhang 1 nicht aufgeführt sind (Zuchtpappeln).
 
-19922 bleiben vorbehalten.
-Art. 2
+<sup>2</sup> Die Bestimmungen der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^3] bleiben vorbehalten.[^4]
 
-Begriffe
+###### Art. 2 Begriffe
 
 Folgende in dieser Verordnung verwendeten Begriffe bedeuten:
-Ausgangsmaterial
 
-a. für generatives Vermehrungsgut:
-Bestände und Samenplantagen;
-b. für vegetatives Vermehrungsgut:
-Klone und Mischungen von Klonen mit festgelegten
-Anteilen der verschiedenen Klone.
+| Ausgangsmaterial | a. für generatives Vermehrungsgut: <br>Bestände und Samenplantagen;b. für vegetatives Vermehrungsgut: <br>Klone und Mischungen von Klonen mit festgelegten Anteilen der verschiedenen Klone. |
+|---|---|
+| Herkunft | Standort, an dem sich ein autochthoner, d. h. an Ort und Stelle entstandener, oder ein nicht autochthoner Bestand von Bäumen befindet. |
+| Herkunftsgebiet | a. im allgemeinen: <br>Gebiet oder Gesamtheit von Gebieten mit annähernd gleichen ökologischen Gegebenheiten, in denen sich Bestände einer bestimmten Art, Unterart oder Sorte von Bäumen befinden, die ähnliche phänotypische oder genetische Merkmale aufweisen; als schweizerische Herkunftsgebiete gelten die Forstregionen gemäss Schweizerischer Forststatistik;b. für Vermehrungsgut aus einer Samenplantage: <br>Herkunft des Ausgangsmaterials, das bei der Anlage der betreffenden Samenplantage verwendet worden ist. |
+| Samenplantage | Anpflanzung ausgewählter Klone oder Nachkommen, die mindestens 50 Klone umfasst und die gegen Fremdbestäubung abgeschirmt oder so angelegt ist, das eine solche Bestäubung vermieden oder in Grenzen gehalten wird, und die mit dem Ziel häufiger, reicher und leicht durchführbarer Ernten planmässig bewirtschaftet wird. |
+| Vermehrungsgut | a. Saatgut: <br>Zapfen, Fruchtstände, Früchte und Samen, die zur Pflanzenerzeugung bestimmt sind;b. Pflanzenteile: <br>Stecklinge, Steckhölzer, Ableger, Wurzeln und Propfreiser sowie andere pflanzliche Gewebe, die zur Pflanzenerzeugung bestimmt sind, mit Ausnahme von Setzstangen;c. Pflanzgut: <br>Pflanzen, die aus Saatgut oder Pflanzenteilen gezogen sind, Setzstangen und Wildlinge. |
+| Ausgewähltes <br>Vermehrungsgut | Vermehrungsgut, das aus Ausgangsmaterial hervorgegangen ist, das nach den in Anhang 2 aufgeführten Grundsätzen wegen seiner Güte für die Nachzucht geeignet erscheint und dessen Nachkommenschaft keine für den Wald nachteiligen Eigenschaften erwarten lässt. |
+| Geprüftes <br>Vermehrungsgut | Vermehrungsgut, das aus Ausgangsmaterial hervorgegangen ist, dessen Vermehrungsgut aufgrund von Vergleichsprüfungen einen gegenüber den in Anhang 3 aufgeführten Anforderungen verbesserten Kulturwert besitzt. |
+| Quellengesichertes <br>Vermehrungsgut | Den Anforderungen von Anhang 4 entsprechendes Vermehrungsgut, für welches der Standort des Erntebestandes (Gemeinde, Waldort, Höhenlage und Exposition) der betreffenden Baumart bekannt und registriert ist. |
 
-Herkunft
+# 2. Abschnitt: Gewinnung und Verwendung
 
-Standort, an dem sich ein autochthoner, d. h. an Ort und Stelle
-entstandener, oder ein nicht autochthoner Bestand von Bäumen
-befindet.
+###### Art. 3 Nachgewiesene Herkunft und Herkunftszeugnisse
 
-AS 1995 231
-1
-SR 921.01
-2
-[AS 1993 104, 1995 4932 Art. 3 Ziff. 19, 2000 703 Ziff. II 18. AS 2001 1191 Art. 50
-Ziff. 6]. Siehe heute die Pflanzenschutzverordnung vom 28. Febr. 2001 (SR 916.20).
+<sup>1</sup> Die Herkunft von forstlichem Vermehrungsgut gilt für ausgewähltes, geprüftes und quellengesichertes Vermehrungsgut als nachgewiesen.
 
-1
+<sup>2</sup> Für forstliches Vermehrungsgut nach Absatz 1 stellt die zuständige kantonale Forstbehörde Herkunftszeugnisse aus.
 
-921.552.1
+###### Art. 4 Verwendung von Vermehrungsgut
 
-Herkunftsgebiet
+<sup>1</sup>
 
-Forstwesen
+Für forstliche Zwecke darf forstliches Vermehrungsgut nur verwendet werden, wenn es von der zuständigen kantonalen Forstbehörde als standortgerecht anerkannt ist und wenn es sich handelt um:
 
-a. im allgemeinen:
-Gebiet oder Gesamtheit von Gebieten mit annähernd
-gleichen ökologischen Gegebenheiten, in denen sich
-Bestände einer bestimmten Art, Unterart oder Sorte von
-Bäumen befinden, die ähnliche phänotypische oder
-genetische Merkmale aufweisen; als schweizerische
-Herkunftsgebiete gelten die Forstregionen gemäss
-Schweizerischer Forststatistik;
-b. für Vermehrungsgut aus einer Samenplantage:
-Herkunft des Ausgangsmaterials, das bei der Anlage der
-betreffenden Samenplantage verwendet worden ist.
+- a. generatives und vegetatives Vermehrungsgut der in Anhang 1 aufgeführten Arten von Waldbäumen, dessen Herkunft nach Artikel 3 Absatz 1 nachgewiesen ist;
+- b. geprüftes vegetatives Vermehrungsgut von Zuchtpappeln.
 
-Samenplantage
+<sup>2</sup>
 
-Anpflanzung ausgewählter Klone oder Nachkommen, die
-mindestens 50 Klone umfasst und die gegen Fremdbestäubung
-abgeschirmt oder so angelegt ist, das eine solche Bestäubung
-vermieden oder in Grenzen gehalten wird, und die mit dem
-Ziel häufiger, reicher und leicht durchführbarer Ernten
-planmässig bewirtschaftet wird.
+Anderes forstliches Vermehrungsgut darf nur für folgende forstliche Zwecke verwendet werden:
 
-Vermehrungsgut
+- a. im Rahmen wissenschaftlicher Versuche;
+- b. für Züchtungen.
 
-a. Saatgut:
-Zapfen, Fruchtstände, Früchte und Samen, die zur
-Pflanzenerzeugung bestimmt sind;
-b. Pflanzenteile:
-Stecklinge, Steckhölzer, Ableger, Wurzeln und Propfreiser
-sowie andere pflanzliche Gewebe, die zur Pflanzenerzeugung bestimmt sind, mit Ausnahme von Setzstangen;
-c. Pflanzgut:
-Pflanzen, die aus Saatgut oder Pflanzenteilen gezogen sind,
-Setzstangen und Wildlinge.
+<sup>3</sup> Im eigenen Wald gesammeltes forstliches Vermehrungsgut darf für den Eigenbedarf am Ort der Herkunft verwendet werden.
 
-Ausgewähltes
-Vermehrungsgut
+###### Art. 5 Nationaler Kataster der Erntebestände
 
-Vermehrungsgut, das aus Ausgangsmaterial hervorgegangen
-ist, das nach den in Anhang 2 aufgeführten Grundsätzen wegen
-seiner Güte für die Nachzucht geeignet erscheint und dessen
-Nachkommenschaft keine für den Wald nachteiligen
-Eigenschaften erwarten lässt.
+<sup>1</sup> Das Bundesamt für Umwelt[^5] (Bundesamt) führt einen Kataster der Erntebestände, in dem das Ausgangsmaterial für forstliches Vermehrungsgut aufgelistet wird, dessen Herkunft nachgewiesen ist.
 
-Geprüftes
-Vermehrungsgut
+<sup>2</sup> Das Ausgangsmaterial für ausgewähltes, geprüftes und quellengesichertes Vermehrungsgut wird im Kataster getrennt ausgewiesen.
 
-Vermehrungsgut, das aus Ausgangsmaterial hervorgegangen
-ist, dessen Vermehrungsgut aufgrund von Vergleichsprüfungen
-einen gegenüber den in Anhang 3 aufgeführten Anforderungen
-verbesserten Kulturwert besitzt.
+# 3. Abschnitt: Ein- und Ausfuhr
 
-Quellengesichertes Den Anforderungen von Anhang 4 entsprechendes VermehVermehrungsgut
-rungsgut, für welches der Standort des Erntebestandes
-(Gemeinde, Waldort, Höhenlage und Exposition) der betreffenden Baumart bekannt und registriert ist.
+###### Art. 6 Amtliches Zeugnis für die Einfuhr
 
-2
+<sup>1</sup> Die Importeurin oder der Importeur hat zur Einfuhr von forstlichem Vermehrungsgut ein amtliches Zeugnis vorzulegen, das dem Muster in Anhang 5 entspricht.
 
-Forstliches Vermehrungsgut
+<sup>2</sup> Sofern dieses gleichwertige Angaben enthält, genügt ebenfalls ein anderes amtliches Zeugnis.
 
-921.552.1
+###### Art. 7 Verweigerung der Bewilligung nach Artikel 22 WaV
 
-2. Abschnitt: Gewinnung und Verwendung
-Art. 3
+Ist zu befürchten, dass die Verwendung von forstlichem Vermehrungsgut einer bestimmten Herkunft aufgrund seiner genetischen Eigenschaften einen ungünstigen Einfluss auf den Wald hat, so kann das Bundesamt die Bewilligung zur Einfuhr verweigern oder unter der Auflage erteilen, dass das Vermehrungsgut nur in bestimmten schweizerischen Herkunftsgebieten verwendet werden darf.
 
-Nachgewiesene Herkunft und Herkunftszeugnisse
+###### Art. 8 Warenbuchhaltung der Importeurinnen und Importeure
 
-1 Die Herkunft von forstlichem Vermehrungsgut gilt für ausgewähltes, geprüftes und
+<sup>1</sup> Aus der Warenbuchhaltung der Importeurinnen oder Importeure müssen, getrennt nach den in Artikel 10 Absatz 1 genannten Merkmalen, jederzeit Eingänge, Ausgänge sowie Vorräte an forstlichem Vermehrungsgut ersichtlich sein.
 
-quellengesichertes Vermehrungsgut als nachgewiesen.
-2 Für
+<sup>2</sup> Die entsprechenden Unterlagen sind über den Verkauf hinaus während fünf Jahren aufzubewahren.
 
-forstliches Vermehrungsgut nach Absatz 1 stellt die zuständige kantonale
-Forstbehörde Herkunftszeugnisse aus.
-Art. 4
+###### Art. 9 Bestätigung der Herkunft für die Ausfuhr
 
-Verwendung von Vermehrungsgut
+<sup>1</sup> Das Bundesamt überprüft die Angaben in Ausfuhrdokumenten, die ihm vorgelegt werden, und bestätigt ihre Richtigkeit.
 
-1 Für forstliche Zwecke darf forstliches Vermehrungsgut nur verwendet werden,
+<sup>2</sup>
 
-wenn es von der zuständigen kantonalen Forstbehörde als standortgerecht anerkannt
-ist und wenn es sich handelt um:
-a.
+Die Bestätigung der Richtigkeit durch das Bundesamt setzt voraus, dass:
 
-generatives und vegetatives Vermehrungsgut der in Anhang 1 aufgeführten
-Arten von Waldbäumen, dessen Herkunft nach Artikel 3 Absatz 1 nachgewiesen ist;
+- a. die Ausfuhrdokumente dem Muster nach Anhang 5 oder einem gleichwertigen Zeugnis entsprechen; und
+- b. das für die Ausfuhr oder die Wiederausfuhr bestimmte forstliche Vermehrungsgut den Anforderungen von Artikel 3 Absatz 1 entspricht.
 
-b.
+# 4. Abschnitt: Betriebsführung
 
-geprüftes vegetatives Vermehrungsgut von Zuchtpappeln.
+###### Art. 10 Trennung von Vermehrungsgut
 
-2 Anderes forstliches Vermehrungsgut darf nur für folgende forstliche Zwecke ver-
+<sup>1</sup>
 
-wendet werden:
-a.
+Forstliches Vermehrungsgut ist bei der Ernte, der Aufbereitung, der Lagerung, der Beförderung und der Anzucht nach folgenden Merkmalen in Partien getrennt zu halten und zu kennzeichnen:
 
-im Rahmen wissenschaftlicher Versuche;
+- a. Art sowie gegebenenfalls Unterart, Sorte, Klon;
+- b. Kategorie (ausgewähltes, geprüftes oder quellengesichertes Vermehrungsgut);
+- c. für ausgewähltes und quellengesichertes Vermehrungsgut: Erntebestand;
+- d. für geprüftes Vermehrungsgut: Ausgangsmaterial;
+- e. autochthones oder nicht autochthones Vermehrungsgut;
+- f. für Saatgut: Reifejahr;
+- g. für Pflanzgut: Dauer der Anzucht in einer Baumschule als Sämling oder als ein- oder mehrfach verschulte Pflanze.
 
-b.
+<sup>2</sup> Saatgutmischungen sind nur innerhalb der gleichen Kategorie, des gleichen Herkunftsgebiets und eines bestimmten Höhenbandes (für Lagen unter 1200 m ü. M. ein solches von 400 m, für Lagen von mindestens 1200 m ü. M. ein solches von 200 m) zulässig. Dabei müssen die verschiedenen Komponenten in den Mischungen zu gleichen Teilen enthalten sein. In der Kennzeichnung nach Absatz 1 Buchstaben c und d sind die verwendeten Erntebestände bzw. Ausgangsmaterialien zu nennen.
 
-für Züchtungen.
+<sup>3</sup> Werden in Abweichung von Absatz 2 verschiedene Kategorien von Saatgut gemischt, ist die Mischung nach Absatz 1 Buchstabe b als quellengesichertes Vermehrungsgut zu kennzeichnen.
 
-3 Im eigenen Wald gesammeltes forstliches Vermehrungsgut darf für den Eigen-
+###### Art. 11 Warenbuchhaltung in Klenganstalten
 
-bedarf am Ort der Herkunft verwendet werden.
-Art. 5
+<sup>1</sup>
 
-Nationaler Kataster der Erntebestände
+Aus der Warenbuchhaltung von öffentlichen und privaten Klenganstalten müssen, getrennt nach den in Artikel 10 Absatz 1 genannten Merkmalen, jederzeit ersichtlich sein:
 
-1 Das Bundesamt für Umwelt3 (Bundesamt) führt einen Kataster der Erntebestände,
+- a. die im Betrieb gewonnenen oder zugekauften Mengen an Saatgut;
+- b. die abgegebenen Mengen an Saatgut;
+- c. die im Betrieb verwendeten Mengen an Saatgut;
+- d. die Vorräte an Saatgut.
 
-in dem das Ausgangsmaterial für forstliches Vermehrungsgut aufgelistet wird,
-dessen Herkunft nachgewiesen ist.
-2 Das Ausgangsmaterial für ausgewähltes, geprüftes und quellengesichertes Ver-
+<sup>2</sup> Alle Unterlagen mit Eintragungen nach Absatz 1 sind über den Verkauf hinaus während fünf Jahren aufzubewahren.
 
-mehrungsgut wird im Kataster getrennt ausgewiesen.
+###### Art. 12 Warenbuchhaltung in Forstbaumschulen und Forstgärten
 
-3. Abschnitt: Ein- und Ausfuhr
-Art. 6
+<sup>1</sup>
 
-Amtliches Zeugnis für die Einfuhr
+Aus der Warenbuchhaltung von Forstbaumschulen und Forstgärten müssen, getrennt nach den in Artikel 10 Absatz 1 genannten Merkmalen, jederzeit ersichtlich sein:
 
-1 Die Importeurin oder der Importeur hat zur Einfuhr von forstlichem Vermeh-
+- a. der Eingang sowie die Verwendung des Saatgutes;
+- b. die Vorräte an Saatgut;
+- c. ein Herkunftsblatt für jedes im Betrieb verwendete Saatgut sowie für verschulte Wildlinge oder gekaufte Sämlinge, dem Herkunft und allenfalls weitere Angaben über Erntebestand und Erntebäume sowie Erntedatum zu entnehmen sind; anstelle des Herkunftsblattes kann eine andere gleichwertige Art der Buchführung gewählt werden;
+- d. ein Situationsplan in grossem Massstab für den Betrieb bzw. für jeden Betriebsteil mit Feld- und Beeteinteilung der Saat- und Verschulgärten, auf welchem alljährlich die Belegung der Felder und Beete (Baumart, Herkunft, Saatmenge oder Pflanzenzahl, Alter der Pflanzen) einzutragen ist; anstelle des Situationsplans kann eine andere gleichwertige Art der Buchführung gewählt werden.
 
-rungsgut ein amtliches Zeugnis vorzulegen, das dem Muster in Anhang 5 entspricht.
-2 Sofern dieses gleichwertige Angaben enthält, genügt ebenfalls ein anderes amt-
+<sup>2</sup> Alle Unterlagen mit Eintragungen über Saat- und Verschulgärten und Herkunft des Saatgutes sind über den Verkauf hinaus während fünf Jahren aufzubewahren.
 
-liches Zeugnis.
-3
+###### Art. 13 Kennzeichnung und Verpackung
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+<sup>1</sup>
 
-3
+Forstliches Vermehrungsgut ist in Angeboten, auf Waren und in Rechnungen mit folgenden Angaben zu kennzeichnen:
 
-921.552.1
-Art. 7
+- a. Merkmale nach Artikel 10 Absatz 1;
+- b. botanische Bezeichnung des Vermehrungsguts;
+- c. Bezeichnung der verantwortlichen Lieferantin oder des verantwortlichen Lieferanten;
+- d. Menge;
+- e. für Saatgut aus Samenplantagen und für daraus erzeugtes Pflanzgut: Vermerk «Vermehrungsgut aus einer Samenplantage».
 
-Forstwesen
+<sup>2</sup>
 
-Verweigerung der Bewilligung nach Artikel 22 WaV
+Für Saatgut, welches für die Ausfuhr bestimmt ist, sind folgende zusätzlichen Angaben zu machen:
 
-Ist zu befürchten, dass die Verwendung von forstlichem Vermehrungsgut einer
-bestimmten Herkunft aufgrund seiner genetischen Eigenschaften einen ungünstigen
-Einfluss auf den Wald hat, so kann das Bundesamt die Bewilligung zur Einfuhr
-verweigern oder unter der Auflage erteilen, dass das Vermehrungsgut nur in bestimmten schweizerischen Herkunftsgebieten verwendet werden darf.
-Art. 8
+- a. Anzahl der lebenden Keime pro Kilogramm Saatgut;
+- b. Reinheit;
+- c. Keimfähigkeit der reinen Samen;
+- d. Tausendkorngewicht der Saatgutpartie;
+- e. etwaiger Hinweis betreffend die Aufbewahrung des Saatgutes in einem Kühlraum.
 
-Warenbuchhaltung der Importeurinnen und Importeure
+<sup>3</sup> Auf Waren oder Verpackungen sind entsprechende Etiketten anzubringen oder es ist ihnen eine Urkunde der Lieferantin oder des Lieferanten beizulegen. Für Waren, welche für die Ausfuhr bestimmt sind, ist die Farbe der Etiketten grün für ausgewähltes Vermehrungsgut, blau für geprüftes Vermehrungsgut und gelb für quellengesichertes Vermehrungsgut.
 
-1 Aus der Warenbuchhaltung der Importeurinnen oder Importeure müssen, getrennt
+<sup>4</sup> Für Saatgut sind verschlossene Verpackungen zu verwenden, deren Verschlussvorrichtung so beschaffen ist, dass sie beim Öffnen unbrauchbar wird.
 
-nach den in Artikel 10 Absatz 1 genannten Merkmalen, jederzeit Eingänge, Ausgänge sowie Vorräte an forstlichem Vermehrungsgut ersichtlich sein.
-2 Die entsprechenden Unterlagen sind über den Verkauf hinaus während fünf Jahren
+# 5. Abschnitt: Schlussbestimmungen
 
-aufzubewahren.
-Art. 9
+###### Art. 14 Aufhebung bisherigen Rechts
 
-Bestätigung der Herkunft für die Ausfuhr
+Die Verfügung des Eidgenössischen Departements des Innern vom 22. Oktober 1956[^6] betreffend die Kontrolle über Herkunft und Verwendung von forstlichem Saatgut und Forstpflanzen wird aufgehoben.
 
-1 Das Bundesamt überprüft die Angaben in Ausfuhrdokumenten, die ihm vorgelegt
-
-werden, und bestätigt ihre Richtigkeit.
-2 Die Bestätigung der Richtigkeit durch das Bundesamt setzt voraus, dass:
-
-a.
-
-die Ausfuhrdokumente dem Muster nach Anhang 5 oder einem gleichwertigen Zeugnis entsprechen; und
-
-b.
-
-das für die Ausfuhr oder die Wiederausfuhr bestimmte forstliche Vermehrungsgut den Anforderungen von Artikel 3 Absatz 1 entspricht.
-
-4. Abschnitt: Betriebsführung
-Art. 10
-
-Trennung von Vermehrungsgut
-
-1 Forstliches Vermehrungsgut ist bei der Ernte, der Aufbereitung, der Lagerung, der
-
-Beförderung und der Anzucht nach folgenden Merkmalen in Partien getrennt zu
-halten und zu kennzeichnen:
-
-4
-
-a.
-
-Art sowie gegebenenfalls Unterart, Sorte, Klon;
-
-b.
-
-Kategorie (ausgewähltes, geprüftes oder quellengesichertes Vermehrungsgut);
-
-c.
-
-für ausgewähltes und quellengesichertes Vermehrungsgut: Erntebestand;
-
-d.
-
-für geprüftes Vermehrungsgut: Ausgangsmaterial;
-
-e.
-
-autochthones oder nicht autochthones Vermehrungsgut;
-
-f.
-
-für Saatgut: Reifejahr;
-
-g.
-
-für Pflanzgut: Dauer der Anzucht in einer Baumschule als Sämling oder als
-ein- oder mehrfach verschulte Pflanze.
-
-Forstliches Vermehrungsgut
-
-921.552.1
-
-2 Saatgutmischungen sind nur innerhalb der gleichen Kategorie, des gleichen Her-
-
-kunftsgebiets und eines bestimmten Höhenbandes (für Lagen unter 1200 m ü. M. ein
-solches von 400 m, für Lagen von mindestens 1200 m ü. M. ein solches von 200 m)
-zulässig. Dabei müssen die verschiedenen Komponenten in den Mischungen zu
-gleichen Teilen enthalten sein. In der Kennzeichnung nach Absatz 1 Buchstaben c
-und d sind die verwendeten Erntebestände bzw. Ausgangsmaterialien zu nennen.
-3 Werden in Abweichung von Absatz 2 verschiedene Kategorien von Saatgut ge-
-
-mischt, ist die Mischung nach Absatz 1 Buchstabe b als quellengesichertes Vermehrungsgut zu kennzeichnen.
-Art. 11
-
-Warenbuchhaltung in Klenganstalten
-
-1 Aus der Warenbuchhaltung von öffentlichen und privaten Klenganstalten müssen,
-
-getrennt nach den in Artikel 10 Absatz 1 genannten Merkmalen, jederzeit ersichtlich
-sein:
-a.
-
-die im Betrieb gewonnenen oder zugekauften Mengen an Saatgut;
-
-b.
-
-die abgegebenen Mengen an Saatgut;
-
-c.
-
-die im Betrieb verwendeten Mengen an Saatgut;
-
-d.
-
-die Vorräte an Saatgut.
-
-2 Alle Unterlagen mit Eintragungen nach Absatz 1 sind über den Verkauf hinaus
-
-während fünf Jahren aufzubewahren.
-Art. 12
-
-Warenbuchhaltung in Forstbaumschulen und Forstgärten
-
-1 Aus der Warenbuchhaltung von Forstbaumschulen und Forstgärten müssen, ge-
-
-trennt nach den in Artikel 10 Absatz 1 genannten Merkmalen, jederzeit ersichtlich
-sein:
-a.
-
-der Eingang sowie die Verwendung des Saatgutes;
-
-b.
-
-die Vorräte an Saatgut;
-
-c.
-
-ein Herkunftsblatt für jedes im Betrieb verwendete Saatgut sowie für verschulte Wildlinge oder gekaufte Sämlinge, dem Herkunft und allenfalls weitere Angaben über Erntebestand und Erntebäume sowie Erntedatum zu entnehmen sind; anstelle des Herkunftsblattes kann eine andere gleichwertige
-Art der Buchführung gewählt werden;
-
-d.
-
-ein Situationsplan in grossem Massstab für den Betrieb bzw. für jeden Betriebsteil mit Feld- und Beeteinteilung der Saat- und Verschulgärten, auf
-welchem alljährlich die Belegung der Felder und Beete (Baumart, Herkunft,
-Saatmenge oder Pflanzenzahl, Alter der Pflanzen) einzutragen ist; anstelle
-des Situationsplans kann eine andere gleichwertige Art der Buchführung
-gewählt werden.
-
-2 Alle Unterlagen mit Eintragungen über Saat- und Verschulgärten und Herkunft des
-
-Saatgutes sind über den Verkauf hinaus während fünf Jahren aufzubewahren.
-
-5
-
-921.552.1
-Art. 13
-
-Forstwesen
-
-Kennzeichnung und Verpackung
-
-1 Forstliches Vermehrungsgut ist in Angeboten, auf Waren und in Rechnungen mit
-
-folgenden Angaben zu kennzeichnen:
-a.
-
-Merkmale nach Artikel 10 Absatz 1;
-
-b.
-
-botanische Bezeichnung des Vermehrungsguts;
-
-c.
-
-Bezeichnung der verantwortlichen Lieferantin oder des verantwortlichen
-Lieferanten;
-
-d.
-
-Menge;
-
-e.
-
-für Saatgut aus Samenplantagen und für daraus erzeugtes Pflanzgut: Vermerk «Vermehrungsgut aus einer Samenplantage».
-
-2 Für Saatgut, welches für die Ausfuhr bestimmt ist, sind folgende zusätzlichen
-
-Angaben zu machen:
-a.
-
-Anzahl der lebenden Keime pro Kilogramm Saatgut;
-
-b.
-
-Reinheit;
-
-c.
-
-Keimfähigkeit der reinen Samen;
-
-d.
-
-Tausendkorngewicht der Saatgutpartie;
-
-e.
-
-etwaiger Hinweis betreffend die Aufbewahrung des Saatgutes in einem
-Kühlraum.
-
-3 Auf Waren oder Verpackungen sind entsprechende Etiketten anzubringen oder es
-
-ist ihnen eine Urkunde der Lieferantin oder des Lieferanten beizulegen. Für Waren,
-welche für die Ausfuhr bestimmt sind, ist die Farbe der Etiketten grün für ausgewähltes Vermehrungsgut, blau für geprüftes Vermehrungsgut und gelb für quellengesichertes Vermehrungsgut.
-4 Für Saatgut sind verschlossene Verpackungen zu verwenden, deren Verschluss-
-
-vorrichtung so beschaffen ist, dass sie beim Öffnen unbrauchbar wird.
-
-5. Abschnitt: Schlussbestimmungen
-Art. 14
-
-Aufhebung bisherigen Rechts
-
-Die Verfügung des Eidgenössischen Departements des Innern vom 22. Oktober
-19564 betreffend die Kontrolle über Herkunft und Verwendung von forstlichem
-Saatgut und Forstpflanzen wird aufgehoben.
-Art. 15
-
-Inkrafttreten
+###### Art. 15 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-4
-
-6
-
-[AS 1956 1490]
-
-921.552.1
-
-Forstliches Vermehrungsgut
-
 Anhang 1
+
 (Art. 1 Abs. 1 Bst. a)
 
-Waldbäume, deren Vermehrungsgut
-dieser Verordnung unterliegt
+# Waldbäume, deren Vermehrungsgut dieser Verordnung unterliegt
 
-Nadelgehölze:
+|  | Botanische Bezeichnung | Deutsche Bezeichnung |
+|---|---|---|
+| Nadelgehölze: | Abies alba<sup>1</sup> | Weisstanne |
+|  | Larix sp. |  |
+|  | [tab]*Larix decidua*<sup>1</sup> | Europäische Lärche |
+|  | [tab]*Larix kaempferi* | Japanische Lärche |
+|  | Picea abies<sup>1</sup> | Fichte, Rottanne |
+|  | [tab]*Pinus sp.* |  |
+|  | [tab]*Pinus cembra* | Arve |
+|  | [tab]*Pinus mugo* | Bergföhre |
+|  | [tab]*Pinus mugo mughus* | Legföhre |
+|  | [tab]*Pinus nigra* | Schwarzföhre |
+|  | [tab]*Pinus strobus* | Strobe, Weymoutsföhre |
+|  | [tab]*Pinus sylvestris*<sup>1</sup> | Föhre, Waldföhre |
+|  | Pseudotsuga menziesii | Douglasie |
+| Laubgehölze: | Acer sp. |  |
+|  | [tab]*Acer platanoides* | Spitzahorn |
+|  | [tab]*Acer pseudoplatanus* | Bergahorn |
+|  | Alnus sp. |  |
+|  | [tab]*Alnus glutinosa* | Schwarzerle |
+|  | [tab]*Alnus incana* | Weisserle, Grauerle |
+|  | [tab]*Alnus viridis* | Grünerle, Alpenerle |
+|  | Betula sp. |  |
+|  | [tab]*Betula pendula* | Weissbirke, Sandbirke |
+|  | [tab]*Betula pubescens* | Moorbirke |
+|  | Carpinus betulus | Hagebuche, Hainbuche |
+|  | Castanea sativa<sup>1</sup> | Edelkastanie |
+|  | Fagus silvatica<sup>1</sup> | Buche |
+|  | Fraxinus excelsior | Esche |
+|  | Juglans sp. |  |
+|  | [tab]*Juglans nigra* | Schwarznussbaum |
+|  | [tab]*Juglans regia* | Walnussbaum |
+|  | Ostrya carpinifolia | Hopfenbuche |
+|  | Populus sp. |  |
+|  | [tab]*Populus alba* | Silberpappel |
+|  | [tab]*Populus nigra* | Schwarzpappel |
+|  | [tab]*Populus tremula* | Zitterpappel, Aspe |
+|  | Prunus avium | Vogelkirsche |
+|  | Quercus sp. |  |
+|  | [tab]*Quercus petraea*<sup>1</sup> | Traubeneiche |
+|  | [tab]*Quercus pubescens* | Flaumeiche |
+|  | [tab]*Quercus robur**<sup>1</sup>* | Stieleiche |
+|  | [tab]*Quercus rubra* | Roteiche, Amerikanische Roteiche |
+|  | Robinia pseudoacacia | Robinie, Scheinakazie |
+|  | Salix alba | Weissweide, Silberweide |
+|  | Sorbus sp. |  |
+|  | [tab]*Sorbus aria* | Mehlbeere |
+|  | [tab]*Sorbus aucuparia* | Vogelbeerbaum, Eberesche |
+|  | [tab]*Sorbus torminalis* | Elsbeere |
+|  | Tilia sp. |  |
+|  | [tab]*Tilia cordata* | Winterlinde |
+|  | [tab]*Tilia platyphyllos* | Sommerlinde |
+|  | Ulmus sp. |  |
+|  | [tab]*Ulmus glabra* | Bergulme |
+|  | [tab]*Ulmus minor* | Feldulme |
+| <sup>1</sup> Bestandesbildende Baumarten; die übrigen Arten der Liste gelten als zerstreut vorkommende Baumarten. |  |  |
 
-Laubgehölze:
-
-Botanische Bezeichnung
-
-Deutsche Bezeichnung
-
-Abies alba1
-
-Weisstanne
-
-Larix sp.
-Larix decidua1
-Larix kaempferi
-
-Europäische Lärche
-Japanische Lärche
-
-Picea abies1
-Pinus sp.
-Pinus cembra
-Pinus mugo
-Pinus mugo mughus
-Pinus nigra
-Pinus strobus
-Pinus sylvestris1
-
-Fichte, Rottanne
-Arve
-Bergföhre
-Legföhre
-Schwarzföhre
-Strobe, Weymoutsföhre
-Föhre, Waldföhre
-
-Pseudotsuga menziesii
-
-Douglasie
-
-Acer sp.
-Acer platanoides
-Acer pseudoplatanus
-
-Spitzahorn
-Bergahorn
-
-Alnus sp.
-Alnus glutinosa
-Alnus incana
-Alnus viridis
-
-Schwarzerle
-Weisserle, Grauerle
-Grünerle, Alpenerle
-
-Betula sp.
-Betula pendula
-Betula pubescens
-
-Weissbirke, Sandbirke
-Moorbirke
-
-Carpinus betulus
-
-Hagebuche, Hainbuche
-
-Castanea sativa1
-
-Edelkastanie
-
-Fagus silvatica1
-
-Buche
-
-Fraxinus excelsior
-
-Esche
-
-Juglans sp.
-Juglans nigra
-Juglans regia
-
-Schwarznussbaum
-Walnussbaum
-
-Ostrya carpinifolia
-
-Hopfenbuche
-
-Populus sp.
-Populus alba
-Populus nigra
-
-Silberpappel
-Schwarzpappel
-7
-
-921.552.1
-
-Forstwesen
-
-Botanische Bezeichnung
-
-Populus tremula
-Prunus avium
-Quercus sp.
-Quercus petraea1
-Quercus pubescens
-Quercus robur1
-Quercus rubra
-
-1
-
-8
-
-Deutsche Bezeichnung
-
-Zitterpappel, Aspe
-Vogelkirsche
-Traubeneiche
-Flaumeiche
-Stieleiche
-Roteiche,
-Amerikanische Roteiche
-
-Robinia pseudoacacia
-
-Robinie, Scheinakazie
-
-Salix alba
-
-Weissweide, Silberweide
-
-Sorbus sp.
-Sorbus aria
-Sorbus aucuparia
-Sorbus torminalis
-
-Mehlbeere
-Vogelbeerbaum, Eberesche
-Elsbeere
-
-Tilia sp.
-Tilia cordata
-Tilia platyphyllos
-
-Winterlinde
-Sommerlinde
-
-Ulmus sp.
-Ulmus glabra
-Ulmus minor
-
-Bergulme
-Feldulme
-
-Bestandesbildende Baumarten; die übrigen Arten der Liste gelten als zerstreut
-vorkommende Baumarten.
-
-Forstliches Vermehrungsgut
-
-921.552.1
 Anhang 2
+
 (Art. 2)
 
-Grundsätze für die Auswahl von Ausgangsmaterial
-A. Bestände
-1.
+# Grundsätze für die Auswahl von Ausgangsmaterial
 
-Ausgangsmaterial: Vorzugsweise werden als Ausgangsmaterial autochthone
-oder bereits bewährte nicht autochthone Bestände zugelassen.
+## A. Bestände
 
-2.
+- 1. *Ausgangsmaterial:*Vorzugsweise werden als Ausgangsmaterial autochthone oder bereits bewährte nicht autochthone Bestände zugelassen.
+- 2. *Lage:*Die Bestände liegen von schlechten Beständen der gleichen Art und von Beständen einer Art oder Sorte, durch die eine Einkreuzung geschehen kann, genügend weit entfernt. Der minimale Abstand soll 300 m nicht unterschreiten. Das Merkmal der Lage ist besonders wichtig, wenn die umliegenden Bestände nicht autochthon sind.
+- 3. *Homogenität:*Die Bestände weisen eine normale individuelle Variabilität der morphologischen Merkmale auf.
+- 4. *Massenleistung:*Die Massenleistung ist oft eines der ausschlaggebenden Merkmale für die Auswahl; sie hat in diesem Fall höher zu sein als die unter gleichen ökologischen Bedingungen als durchschnittlich angesehene Massenleistung.
+- 5. *Güte des Holzes:*Die Güte ist in Betracht zu ziehen; sie kann in bestimmten Fällen ein ausschlaggebendes Merkmal sein.
+- 6. *Form:*Die Bestände haben besonders günstige morphologische Merkmale aufzuweisen, die insbesondere hinsichtlich der Gradschaftigkeit des Stamms, der Stellung und Feinheit der Äste und der natürlichen Astreinigung möglichst gut sind. Die Zwieselbildung und der Drehwuchs sollen möglichst selten sein.
+- 7. *Gesundheitszustand und Widerstandsfähigkeit:*Die Bestände müssen im allgemeinen gesund sein und an ihrem Standort eine möglichst gute Widerstandsfähigkeit gegen Schadorganismen sowie gegen ungünstige klimatische Einflüsse aufweisen.
+- 8. *Stammzahl:*Die Bestände umfassen eine oder mehrere Baumgruppen, innerhalb deren und zwischen denen eine ausreichende Befruchtungsmöglichkeit besteht. Zur Vermeidung der ungünstigen Folgen der Inzucht haben Bestände eine ausreichende Stammzahl auf einer Mindestfläche aufzuweisen. Bei den bestandesbildenden Baumarten sind mindestens 100 potentielle Erntebäume oder eine reduzierte Fläche (Deckungsgrad der betreffenden Baumart multipliziert mit der Gesamtfläche des Bestandes) von 100 Aren erforderlich. Bei den zerstreutvorkommenden Baumarten sind mindestens 25 potentielle Erntebäume oder mindestens eine reduzierte Fläche von 25 Aren erforderlich.
+- 9. *Alter:*Die Bestände enthalten in möglichst grossem Umfang Bäume, die ein Alter erreicht haben, das eine klare Beurteilung der oben genannten Merkmale gestattet.
 
-Lage: Die Bestände liegen von schlechten Beständen der gleichen Art und
-von Beständen einer Art oder Sorte, durch die eine Einkreuzung geschehen
-kann, genügend weit entfernt. Der minimale Abstand soll 300 m nicht unterschreiten. Das Merkmal der Lage ist besonders wichtig, wenn die umliegenden Bestände nicht autochthon sind.
+## B. Samenplantagen
 
-3.
+Samenplantagen werden derart angelegt, dass eine ausreichende Gewähr dafür besteht, dass das in ihnen erzeugte Saatgut mindestens die durchschnittliche genetische Qualität des Ausgangsmaterials wiedergibt, dem die Samenplantage entstammt.
 
-Homogenität: Die Bestände weisen eine normale individuelle Variabilität
-der morphologischen Merkmale auf.
+## C. Klone
 
-4.
+- 1. Die Ziffern A.4, A.5, A.6, A.7 und A.9 dieses Anhangs finden entsprechende Anwendung.
+- 2. Die Klone sind nach ihren Unterscheidungsmerkmalen identifizierbar.
+- 3. Die Brauchbarkeit der Klone muss auf Erfahrungen beruhen oder durch ausreichend lange Versuche belegt sein.
 
-Massenleistung: Die Massenleistung ist oft eines der ausschlaggebenden
-Merkmale für die Auswahl; sie hat in diesem Fall höher zu sein als die unter
-gleichen ökologischen Bedingungen als durchschnittlich angesehene Massenleistung.
-
-5.
-
-Güte des Holzes: Die Güte ist in Betracht zu ziehen; sie kann in bestimmten
-Fällen ein ausschlaggebendes Merkmal sein.
-
-6.
-
-Form: Die Bestände haben besonders günstige morphologische Merkmale
-aufzuweisen, die insbesondere hinsichtlich der Gradschaftigkeit des Stamms,
-der Stellung und Feinheit der Äste und der natürlichen Astreinigung möglichst gut sind. Die Zwieselbildung und der Drehwuchs sollen möglichst selten sein.
-
-7.
-
-Gesundheitszustand und Widerstandsfähigkeit: Die Bestände müssen im allgemeinen gesund sein und an ihrem Standort eine möglichst gute Widerstandsfähigkeit gegen Schadorganismen sowie gegen ungünstige klimatische
-Einflüsse aufweisen.
-
-8.
-
-Stammzahl: Die Bestände umfassen eine oder mehrere Baumgruppen, innerhalb deren und zwischen denen eine ausreichende Befruchtungsmöglichkeit
-besteht. Zur Vermeidung der ungünstigen Folgen der Inzucht haben Bestände eine ausreichende Stammzahl auf einer Mindestfläche aufzuweisen. Bei
-den bestandesbildenden Baumarten sind mindestens 100 potentielle Erntebäume oder eine reduzierte Fläche (Deckungsgrad der betreffenden Baumart
-multipliziert mit der Gesamtfläche des Bestandes) von 100 Aren erforderlich. Bei den zerstreutvorkommenden Baumarten sind mindestens 25 potentielle Erntebäume oder mindestens eine reduzierte Fläche von 25 Aren erforderlich.
-
-9.
-
-Alter: Die Bestände enthalten in möglichst grossem Umfang Bäume, die ein
-Alter erreicht haben, das eine klare Beurteilung der oben genannten Merkmale gestattet.
-9
-
-921.552.1
-
-Forstwesen
-
-B. Samenplantagen
-Samenplantagen werden derart angelegt, dass eine ausreichende Gewähr dafür
-besteht, dass das in ihnen erzeugte Saatgut mindestens die durchschnittliche genetische Qualität des Ausgangsmaterials wiedergibt, dem die Samenplantage entstammt.
-
-C. Klone
-
-10
-
-1.
-
-Die Ziffern A.4, A.5, A.6, A.7 und A.9 dieses Anhangs finden entsprechende Anwendung.
-
-2.
-
-Die Klone sind nach ihren Unterscheidungsmerkmalen identifizierbar.
-
-3.
-
-Die Brauchbarkeit der Klone muss auf Erfahrungen beruhen oder durch ausreichend lange Versuche belegt sein.
-
-Forstliches Vermehrungsgut
-
-921.552.1
 Anhang 3
+
 (Art. 2)
 
-Anforderungen für die Vergleichsprüfungen für die
-Zulassung von Ausgangsmaterial zur Erzeugung von
-«Geprüftem Vermehrungsgut»
-Für diesen Anhang gelten die Bestimmungen der Anlage 1 der Zweiten Richtlinie
-Nr. 75/445 des Rates der Europäischen Gemeinschaften vom 26. Juni 1975 zur
-Änderung der Richtlinie Nr. 66/404 über den Verkehr mit forstlichem Vermehrungsgut5.
+# Anforderungen für die Vergleichsprüfungen für die Zulassung von Ausgangsmaterial zur Erzeugung von «Geprüftem Vermehrungsgut»
 
-5
-
-EG-Amtsblatt (ABL.) Nr. L 196 vom 26.7.75, S. 20–22. Der Text dieser Vorschriften
-kann beim Bundesamt für Umwelt, 3003 Bern, bezogen werden.
-
-11
-
-921.552.1
-
-Forstwesen
+Für diesen Anhang gelten die Bestimmungen der Anlage 1 der Zweiten Richtlinie Nr. 75/445 des Rates der Europäischen Gemeinschaften vom 26. Juni 1975 zur Änderung der Richtlinie Nr. 66/404 über den Verkehr mit forstlichem Vermehrungsgut[^7].
 
 Anhang 4
+
 (Art. 2)
 
-Anforderungen an quellengesichertes Vermehrungsgut
-Für bestandesbildende Baumarten nach Anhang 1 sind mindestens 25 potentielle
-Erntebäume oder mindestens eine reduzierte Fläche (Deckungsgrad der betreffenden
-Baumart multipliziert mit der Gesamtfläche des Bestandes) von 25 Aren erforderlich.
+# Anforderungen an quellengesichertes Vermehrungsgut
+
+Für bestandesbildende Baumarten nach Anhang 1 sind mindestens 25 potentielle Erntebäume oder mindestens eine reduzierte Fläche (Deckungsgrad der betreffenden Baumart multipliziert mit der Gesamtfläche des Bestandes) von 25 Aren erforderlich.
+
 Für zerstreutvorkommende Baumarten nach Anhang 1 sind mindestens zehn potentielle Erntebäume erforderlich.
 
-12
-
-Forstliches Vermehrungsgut
-
-921.552.1
 Anhang 5
+
 (Art. 6 Abs. 1 und 9 Abs. 2)
 
-Herkunftszeugnis
+# Herkunftszeugnis
 
-13
+[Bild]
 
-921.552.1
-
-14
-
-Forstwesen
+[^1]: SR 921.01
+[^2]: Fassung gemäss Ziff. III der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^3]: SR 916.20
+[^4]: Fassung gemäss Ziff. III der V des WBF und des UVEK vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 3073).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^6]: [AS 1956 1490]
+[^7]: EG-Amtsblatt (ABL.) Nr. L 196 vom 26.7.75, S. 20–22. Der Text dieser Vorschriften kann beim Bundesamt für Umwelt, 3003 Bern, bezogen werden.
