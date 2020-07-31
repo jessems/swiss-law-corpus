@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/1725/show_as_json"
+version: "2020-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/2114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Gesetz<br>über die kantonalen Schulen
 
-Vom 27. September 1990 (Stand 1. Januar 2018)
+Vom 27. September 1990 (Stand 1. August 2020)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf die §§ 4 und 41 Bst. b der Kantonsverfassung[^1],
+gestützt auf § 4 und § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -88,11 +88,11 @@ Die Direktion für Bildung und Kultur kann in besonderen Fällen Ausnahmen bewil
 
 ###### § 7 Klassengrössen
 
-<sup>1</sup> Für die Klassengrösse gilt die Richtzahl 18 und die Höchstzahl 22.
+<sup>1</sup> Für die Klassengrösse gelten ein Durchschnitt von mindestens 20 Schülerinnen und Schülern pro Klasse und eine Höchstzahl von 24 Schülerinnen und Schülern. \*
 
-<sup>2</sup> Die Einteilungen und Zuweisungen sind so vorzunehmen, dass die einzelnen Klassen, wenn möglich, die Richtzahl erreichen. Die Direktion für Bildung und Kultur kann in besonderen Fällen eine Überschreitung der Höchstzahl bewilligen. \*
+<sup>2</sup> Die Direktion für Bildung und Kultur kann in besonderen Fällen eine Überschreitung der Höchstzahl bewilligen. \*
 
-<sup>3</sup> Sie legt die Klassengrössen für jene Fächer fest, die nicht im Klassenverband erteilt werden. Dabei soll in der Regel die Zahl von zehn Schülern nicht unterschritten werden. \*
+<sup>3</sup> Bei jenen Fächern, die nicht im Klassenverband erteilt werden, gilt ein Durchschnitt von mindestens 12 Schülerinnen und Schülern. \*
 
 ###### § 8 \* Qualitätsentwicklung
 
@@ -333,12 +333,17 @@ GS 23, 727
 | 02.04.2015 | 01.08.2016 | § 20 Abs. 3 | geändert | GS 2015/065 |
 | 02.04.2015 | 01.08.2016 | § 21 Abs. 2 | geändert | GS 2015/065 |
 | 28.11.2017 | 01.01.2018 | § 9 Abs. 2 | geändert | GS 2017/075 |
+| 29.11.2018 | 01.08.2020 | Ingress | geändert | GS 2020/033 |
+| 29.11.2018 | 01.08.2020 | § 7 Abs. 1 | geändert | GS 2020/033 |
+| 29.11.2018 | 01.08.2020 | § 7 Abs. 2 | geändert | GS 2020/033 |
+| 29.11.2018 | 01.08.2020 | § 7 Abs. 3 | geändert | GS 2020/033 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.09.1990 | 01.08.1991 | Erstfassung | GS 23, 727 |
+| Ingress | 29.11.2018 | 01.08.2020 | geändert | GS 2020/033 |
 | § 1 Abs. 1, a) | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 1 Abs. 1, b) | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 1 Abs. 1, d) | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
@@ -354,8 +359,11 @@ GS 23, 727
 | § 6 Abs. 1, a) | 02.04.2015 | 01.08.2016 | eingefügt | GS 2015/065 |
 | § 6 Abs. 1, b) | 02.04.2015 | 01.08.2016 | eingefügt | GS 2015/065 |
 | § 6 Abs. 2 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
+| § 7 Abs. 1 | 29.11.2018 | 01.08.2020 | geändert | GS 2020/033 |
 | § 7 Abs. 2 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
+| § 7 Abs. 2 | 29.11.2018 | 01.08.2020 | geändert | GS 2020/033 |
 | § 7 Abs. 3 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
+| § 7 Abs. 3 | 29.11.2018 | 01.08.2020 | geändert | GS 2020/033 |
 | § 8 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 269 |
 | § 9 Abs. 2 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 | § 9 Abs. 2 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
