@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2020-05-07"
-source: "https://www.lexfind.ch/tolv/188265/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121
 
 Mittelschulverordnung (MiSV)
-vom 07.11.2007 (Stand 07.05.2020)
+vom 07.11.2007 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG 1)),
@@ -1678,13 +1678,7 @@ Kennzahlen sowie
 l
 die Entschädigungen und Spesen.
 2
-Die Bildungs- und Kulturdirektion regelt im Übrigen die Abweichungen von
-dieser Verordnung, insbesondere von den Artikeln 17 und 28, die angesichts
-der Coronavirus-Pandemie für die Bildungsgänge nötig sind, durch Verordnung. *
-
-31
-
-433.121
+…*
 
 13 Übergangs- und Schlussbestimmungen
 Art. 89
@@ -1692,6 +1686,11 @@ Schulreglemente
 1
 Die nach bisherigem Recht erlassenen Schulreglemente sind bis spätestens
 31. Juli 2010 dem neuen Recht anzupassen.
+
+31
+
+433.121
+
 Art. 90
 Beiträge, Leistungsvereinbarungen und Leistungsverträge
 1
@@ -1725,11 +1724,15 @@ Folgende Erlasse werden geändert:
 3.
 4.
 5.
+6.
+7.
 1)
 2)
 3)
 4)
 5)
+6)
+7)
 
 Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
 ERZ)1)
@@ -1737,20 +1740,19 @@ Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebü
 Schulgeldverordnung vom 23. Mai 2001 (SGV)3)
 Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV) 4)
 Volksschulverordnung vom 4. August 1993 (VSV)5)
+Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)6)
+Verordnung vom 5. April 2006 über die Ausbildungsbeiträge (ABV) 7)
 BSG 152.221.181
 BSG 154.21
 Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
 BSG 430.251.0
 Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
+BSG 435.111
+BSG 438.312
 
 433.121
-6.
-7.
 
 32
-
-Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)1)
-Verordnung vom 5. April 2006 über die Ausbildungsbeiträge (ABV) 2)
 
 Art. 94
 Aufhebung von Erlassen
@@ -1787,17 +1789,6 @@ Art. T2-1 *
 Die bisherigen Schulkommissionen des Seeland Gymnasiums Biel, des Gymnase français de Bienne, des Gymnasiums Alpenstrasse, des Gymnasiums
 Thun-Schadau und des Gymnasiums Seefeld werden auf den 31. Juli 2014
 aufgelöst.
-
-1)
-2)
-
-BSG 435.111
-BSG 438.312
-
-33
-
-433.121
-
 2
 
 Die Schulkommissionen des Gymnasiums Biel-Seeland, des Gymnase
@@ -1806,6 +1797,11 @@ erstmals gemäss dieser Änderung ernannt. Die erste Amtsdauer beträgt ein
 Jahr. Die darauf folgende Erneuerung auf den 1. August 2015 wird nicht an die
 Amtszeitbeschränkung gemäss Artikel 2 Absatz 2 angerechnet. Hingegen werden die Amtsdauererneuerungen, welche diese Mitglieder in den Schulkommissionen der jeweiligen Vorgängerschulen angenommen haben (auch die Erneuerung für die letzte, verkürzte Amtsdauer), an die Amtszeitbeschränkung
 gemäss Artikel 2 Absatz 2 für die neuen Schulkommissionen angerechnet.
+
+33
+
+433.121
+
 3
 
 Die laufenden gymnasialen Bildungsgänge können mit den bisherigen
@@ -1837,10 +1833,6 @@ Schülerinnen und Schüler, die im Schuljahr 2018/19 in den Handelsmittelschulbi
 Ausbildungsjahr wiederholen müssen, beenden ihre Ausbildung an der
 Wirtschaftsmittelschule Bern.
 
-433.121
-
-34
-
 A1 Anhang 1 zu den Artikeln 32 Absatz 3 und 44 Absatz 2 *
 Art. A1-1 * Kantonale Mittelschulen, geführte Bildungsgänge, Standortgemeinden (Art. 32 Abs. 3)
 1
@@ -1862,6 +1854,17 @@ Gymnasium Kirchenfeld
 Gymnasialer Bildungsgang
 
 Bern
+
+433.121
+Region
+
+34
+Schule
+
+Bildungsgänge
+
+Standortgemein- Filialklassen
+de
 
 Gymnasium Neufeld
 
@@ -1897,9 +1900,22 @@ EmmentalOberaargau
 Gymnasium Burg- Gymnasialer Bildorf
 dungsgang
 
+EmmentalOberaargau
+
+Gymnasium
+Oberaargau
+
+Oberland
+
+Gymnasium Thun Gymnasialer Bil- Thun
+dungsgang, Fachmittelschulbildungsgang *
+
 Münchenbuchsee
 
 Burgdorf
+
+Gymnasialer Bil- Langenthal
+dungsgang, Fachmittelschulbildungsgang *
 
 Moutier
 
@@ -1913,24 +1929,11 @@ Schule
 
 Bildungsgänge
 
-EmmentalOberaargau
-
-Gymnasium
-Oberaargau
-
-Gymnasialer Bil- Langenthal
-dungsgang, Fachmittelschulbildungsgang *
-
-Oberland
-
-Gymnasium Thun Gymnasialer Bil- Thun
-dungsgang, Fachmittelschulbildungsgang *
 Gymnasium Inter- Gymnasialer Billaken
 dungsgang
 
 Standortgemein- Filialklassen
 de
-
 Interlaken
 
 Saanen
@@ -1950,6 +1953,7 @@ h
 i
 k*
 l*
+m
 
 eine neun Mitglieder zählende Schulkommission für das Gymnasium Kirchenfeld,
 eine neun Mitglieder zählende Schulkommission für das Gymnasium Neufeld,
@@ -1968,12 +1972,6 @@ Langenthal, durch weitere Personen ergänzt wird,
 eine sieben Mitglieder zählende Schulkommission für das Gymnasium
 Thun,
 …
-
-433.121
-m
-
-36
-
 eine sieben Mitglieder zählende Schulkommission für das Gymnasium Interlaken.
 
 Bern, 7. November 2007
@@ -1982,9 +1980,9 @@ Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
-37
-
 433.121
+
+36
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2207,7 +2205,7 @@ BAG-Fundstelle
 14-52
 14-52
 
-433.121
+37
 Beschluss
 21.05.2014
 21.05.2014
@@ -2255,7 +2253,7 @@ Beschluss
 15.02.2017
 15.02.2017
 
-38
+433.121
 Inkrafttreten
 01.08.2014
 01.08.2014
@@ -2444,9 +2442,9 @@ BAG-Fundstelle
 17-010
 17-010
 
-39
-
 433.121
+
+38
 
 Beschluss
 15.02.2017
@@ -2650,9 +2648,9 @@ geändert
 
 17-010
 
-433.121
+39
 
-40
+433.121
 
 Beschluss
 15.02.2017
@@ -2703,7 +2701,9 @@ Inkrafttreten
 01.10.2018
 
 06.05.2020
+06.05.2020
 
+01.08.2020
 07.05.2020
 
 Element
@@ -2732,6 +2732,7 @@ Titel T4
 Art. T4-1
 Art. A1-1 Abs. 1,
 Tabelle, "Oberland" / "Bildungsgänge"
+Art. 88 Abs. 2
 Art. 88 Abs. 2
 
 Änderung
@@ -2782,13 +2783,15 @@ geändert
 18-059
 18-059
 
+aufgehoben
 eingefügt
 
 20-047
-
-41
+20-047
 
 433.121
+
+40
 
 Änderungstabelle - nach Artikel
 Element
@@ -3011,7 +3014,7 @@ BAG-Fundstelle
 11-108
 17-010
 
-433.121
+41
 Element
 Art. 26 Abs. 7
 Art. 26 Abs. 9
@@ -3059,7 +3062,7 @@ Art. 73 Abs. 3, b
 Art. 73 Abs. 4
 Art. 73 Abs. 4
 
-42
+433.121
 Beschluss
 21.09.2011
 15.02.2017
@@ -3248,7 +3251,7 @@ BAG-Fundstelle
 17-010
 17-036
 
-43
+433.121
 Element
 Art. 74
 Art. 74 Abs. 1
@@ -3279,6 +3282,7 @@ Art. 84 Abs. 2
 Art. 84 Abs. 2
 Art. 88 Abs. 1, f
 Art. 88 Abs. 2
+Art. 88 Abs. 2
 Titel T1
 Art. T1-1
 Titel T2
@@ -3291,10 +3295,8 @@ Titel A1
 Art. A1-1
 Art. A1-1 Abs. 1,
 Tabelle, "" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "" / "Bildungsgänge"
 
-433.121
+42
 Beschluss
 05.07.2017
 21.05.2014
@@ -3324,6 +3326,7 @@ Beschluss
 21.09.2011
 15.02.2017
 15.02.2017
+06.05.2020
 06.05.2020
 21.09.2011
 21.09.2011
@@ -3367,6 +3370,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 07.05.2020
+01.08.2020
 01.01.2012
 01.01.2012
 01.08.2014
@@ -3409,6 +3413,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -3451,6 +3456,7 @@ BAG-Fundstelle
 17-010
 17-010
 20-047
+20-047
 11-108
 11-108
 14-52
@@ -3463,16 +3469,10 @@ BAG-Fundstelle
 14-52
 17-010
 
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-433.121
+43
 Element
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
 Art. A1-1 Abs. 1,
 Tabelle, "" /
 "Schule"
@@ -3497,7 +3497,7 @@ Art. A1-2 Abs. 1, g
 Art. A1-2 Abs. 1, k
 Art. A1-2 Abs. 1, l
 
-44
+433.121
 Beschluss
 15.02.2017
 
@@ -3508,6 +3508,14 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
 17-010
 
 15.02.2017

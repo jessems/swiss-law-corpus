@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2020-05-07"
-source: "https://www.lexfind.ch/tolv/188265/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles moyennes (OEM)
-du 07.11.2007 (état au 07.05.2020)
+du 07.11.2007 (état au 01.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 69 de la loi du 27 mars 2007 sur les écoles moyennes (LEM) 1),
@@ -1767,9 +1767,7 @@ correspondants ainsi que
 l
 les indemnités et les frais.
 2
-En outre, la Direction de l’instruction publique et de la culture règle par voie
-d’ordonnance les dérogations à la présente ordonnance, en particulier aux articles 17 et 28, qui sont nécessaires pour les filières de formation en raison de
-la pandémie de coronavirus. *
+…*
 
 33
 
@@ -2800,7 +2798,9 @@ Entrée en vigueur
 01.10.2018
 
 06.05.2020
+06.05.2020
 
+01.08.2020
 07.05.2020
 
 Elément
@@ -2833,6 +2833,7 @@ Titre T4
 Art. T4-1
 Art. A1-1 al. 1, Tableau, "Oberland"
 / "Formations"
+Art. 88 al. 2
 Art. 88 al. 2
 
 modifié
@@ -2889,8 +2890,10 @@ modifié
 18-059
 18-059
 
+abrogé
 introduit
 
+20-047
 20-047
 
 43
@@ -3394,6 +3397,7 @@ Art. 84 al. 2
 Art. 84 al. 2
 Art. 88 al. 1, f
 Art. 88 al. 2
+Art. 88 al. 2
 Titre T1
 Art. T1-1
 Titre T2
@@ -3435,6 +3439,7 @@ Art. A1-1
 21.09.2011
 15.02.2017
 15.02.2017
+06.05.2020
 06.05.2020
 21.09.2011
 21.09.2011
@@ -3479,6 +3484,7 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 07.05.2020
+01.08.2020
 01.01.2012
 01.01.2012
 01.08.2014
@@ -3525,6 +3531,7 @@ modifié
 modifié
 modifié
 introduit
+abrogé
 introduit
 introduit
 introduit
@@ -3566,6 +3573,7 @@ modifié
 11-108
 17-010
 17-010
+20-047
 20-047
 11-108
 11-108
