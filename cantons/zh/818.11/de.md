@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.11"
 title: "Vollzugsverordnung zur eidgenössischen Epidemiengesetzgebung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/818.11-071.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/818.11-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23040"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,7 +34,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 3 Meldestelle
 
-<sup>1</sup> Der Kantonsärztliche Dienst[^1] nimmt die Meldungen der Ärzte und Laboratorien entgegen und leitet sie an das Bundesamt für Gesundheit[^1] und die übrigen Stellen weiter, die von der Bundesgesetzgebung genannt sind oder deren Benachrichtigung aus andern Gründen angezeigt ist.
+<sup>1</sup> Der Kantonsärztliche Dienst[^1] nimmt die Meldungen der Ärzte und Laboratorien entgegen und leitet sie an das Bundesamt für Gesundheit[^1] und die übrigen Stellen weiter, die von der Bundesgesetzgebung genannt sind oder deren Benachrichtigung aus anderen Gründen angezeigt ist.
 
 <sup>2</sup> Er kann anordnen, dass auch übertragbare Krankheiten gemeldet werden müssen, die normalerweise nicht zu melden sind.
 
@@ -74,7 +74,10 @@ weiter.
 
 Für Impfungen gemäss § 6 – ausser für die Verabreichung von oralen Impfstoffen – richtet der Kanton den Impfstellen folgende Entschädigungen aus:
 
-- 1. bei Impfungen im Sprechzimmer des Arztes: für jede Impfung Fr. 12.00 für jede Tuberkulinprobe (Mantoux) Fr. 5.50
+| 1. bei Impfungen im Sprechzimmer des Arztes: für jede Impfung | Fr. 12.00 |
+|---|---|
+| für jede Tuberkulinprobe (Mantoux) | Fr. 5.50 |
+
 - 2. bei Impfungen ausserhalb des Sprechzimmers des Arztes: für jede Impfung Fr. 7.50 für jede Tuberkulinprobe (Mantoux) Fr. 3.50
 
 ###### § 9[^8] Entschädigung bei Kollektivimpfungen
@@ -131,7 +134,7 @@ Die Gesundheitsdirektion[^1] erstattet alljährlich zuhanden des Bundesrates Ber
 
 ###### § 19 Ausschluss von Schulen und ähnlichen Anstalten
 
-<sup>1</sup> Kinder, Schüler, Lehrer und andere Personen, die an einer übertragbaren Krankheit leiden, sind von Schulen, Kindergärten, Kinderkrippen, Kinderhorten, Tagesheimen für Kinder und ähnlichen Einrichtungen auszuschliessen, bis sie nicht mehr ansteckend sind.
+<sup>1</sup> Kinder, Schüler, Lehrer und andere Personen, die an einer übertragbaren Krankheit leiden, sind von Schulen, Kindergärten, Kindertagesstätten[^11], Kinderhorten, Tagesheimen für Kinder und ähnlichen Einrichtungen auszuschliessen, bis sie nicht mehr ansteckend sind.
 
 <sup>2</sup> ...[^9]
 
@@ -147,17 +150,17 @@ Die Gesundheitsdirektion[^1] erstattet alljährlich zuhanden des Bundesrates Ber
 
 <sup>2</sup> Wenn diese Anordnungen nicht ausreichen oder nicht befolgt werden, verfügt die Schulbehörde oder der Bezirksarzt den Ausschluss. Sie können nötigenfalls ganze Schulklassen, alle Klassen desselben Schulhauses oder alle Schulen des Ortes schliessen. Sie lassen sich dabei vom Schularzt beraten.
 
-# VI. Sondermassnahmen[^11]
+# VI. Sondermassnahmen[^12]
 
 ## 1. Allgemeine Massnahmen
 
-###### § 23[^11] Massnahmen ohne Zwang
+###### § 23[^12] Massnahmen ohne Zwang
 
 Der Kantonsärztliche Dienst[^1] kann Gemeinden oder gemeinnützige Organisationen in den ohne Zwang durchführbaren Massnahmen zur Verhütung der Weiterverbreitung übertragbarer Krankheiten unterstützen oder sie mit der Durchführung solcher Massnahmen beauftragen. Er[^1]
 
 kann eigene Massnahmen treffen.
 
-## 2. Massnahmen gegen Tuberkulose[^12]
+## 2. Massnahmen gegen Tuberkulose[^13]
 
 ###### § 24[^1] Fürsorge und Prävention der Weiterverbreitung
 
@@ -183,7 +186,7 @@ Die Schulen und Anstalten bestimmen die Ärzte und tragen die Untersuchungskoste
 
 <sup>3</sup> In privaten Schulen und Anstalten, welche die vorgeschriebenen Massnahmen unterlassen, können diese auf Kosten der Schul- oder Anstaltsinhaber von Amtes wegen angeordnet werden.
 
-## 3. Massnahmen gegen Geschlechtskrankheiten[^11]
+## 3. Massnahmen gegen Geschlechtskrankheiten[^12]
 
 ###### § 29 Zuführung zur Untersuchung
 
@@ -193,7 +196,7 @@ Personen, die mit Geschlechtskranken Geschlechtsverkehr hatten, sich durch ihren
 - wenn sie keinen festen Wohnsitz im Kanton haben oder
 - wenn sie sich bei einer Polizeikontrolle über ihre Personalien nicht ausweisen können.
 
-# VII. Desinfektion und Entwesung[^11]
+# VII. Desinfektion und Entwesung[^12]
 
 ###### § 30 Anordnungs- und Vollzugskompetenz
 
@@ -205,13 +208,13 @@ Personen, die mit Geschlechtskranken Geschlechtsverkehr hatten, sich durch ihren
 
 ###### § 31[^9]
 
-# VIII. Bundesbeiträge[^11]
+# VIII. Bundesbeiträge[^12]
 
 ###### § 32[^9]
 
-# IX. Schlussbestimmungen[^11]
+# IX. Schlussbestimmungen[^12]
 
-§§ 33 und 34.[^13]
+§§ 33 und 34.[^14]
 
 ###### § 35 Mithilfe der Gemeinde
 
@@ -245,6 +248,7 @@ Gegen Anordnungen der Bezirksärzte und ihrer Stellvertreter kann bei der Gesund
 [^8]: Fassung gemäss RRB vom 20. Dezember 1995 (OS 53, 321). In Kraft seit 1. Januar 1996.
 [^9]: Aufgehoben durch RRB vom 6. November 1991 (OS 51, 882). In Kraft seit 1. Januar 1992.
 [^10]: Aufgehoben durch RRB vom 31. August 1994 (OS 52, 815). In Kraft seit 1. Oktober 1994.
-[^11]: Fassung gemäss RRB vom 31. August 1994 (OS 52, 815). In Kraft seit 1. Oktober 1994
-[^12]: Eingefügt durch RRB vom 31. August 1994 (OS 52, 815). In Kraft seit 1. Oktober 1994
-[^13]: Aufgehoben durch RRB vom 6. Oktober 2010 (OS 65, 746; ABl 2010, 2181). In Kraft seit 1. Januar 2011.
+[^11]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 379; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^12]: Fassung gemäss RRB vom 31. August 1994 (OS 52, 815). In Kraft seit 1. Oktober 1994
+[^13]: Eingefügt durch RRB vom 31. August 1994 (OS 52, 815). In Kraft seit 1. Oktober 1994
+[^14]: Aufgehoben durch RRB vom 6. Oktober 2010 (OS 65, 746; ABl 2010, 2181). In Kraft seit 1. Januar 2011.
