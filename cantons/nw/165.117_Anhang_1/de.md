@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.117_Anhang_1"
 title: "Vollzugsverordnung betreffend die Lehrpersonen (Anhang 1: Berufliche Tätigkeiten)"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/67599/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13175"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ Lehrperson für den Kindergarten4
 Unterricht und Betreuung einer Klasse
 Unterrichtsverpflichtung:
 Lohnband:
-- mit Kindergartendiplom
-- mit Lehrdiplom Kindergarten/
+mit Kindergartendiplom
+mit Lehrdiplom Kindergarten/
 Unterstufe
 
 29 Lektionen
@@ -69,7 +69,7 @@ Unterrichtsverpflichtung:
 28 Lektionen
 Lohnband:
 L10
-Stand: 1. August 2018
+Stand: 1. August 2020
 
 17
 
@@ -107,32 +107,20 @@ Unterrichtsverpflichtung:
 29 Lektionen
 Lohnband:
 L12
-Fachperson in logopädischen Schuldiensten
-Für die Abklärungen sind im Rahmen der wöchentlichen Unterrichtsverpflichtung 2 Lektionen vorgesehen.
-Unterrichtsverpflichtung:
-44 Lektionen zu 30 Minuten
-Lohnband:
-L12
+Fachperson in logopädischen Schuldiensten5
 Fachperson in psychomotorischen Schuldiensten
-Für die Abklärungen sind im Rahmen der wöchentlichen Unterrichtsverpflichtung 2 Lektionen vorgesehen.
-Unterrichtsverpflichtung:
-29 Lektionen zu 45 Minuten
-Lohnband:
-L12
+
+Aufgehoben
+5
+
+Aufgehoben
+
 Fachlehrperson II für die Sekundarstufe I
 Unterrichten in einem oder zwei Fächern (z.B. Textiles Werken, Hauswirtschaft, Sport, Bildnerisches Gestalten) in der Regel in Halbklassenoder Gruppenunterricht an der Orientierungsschule oder dem Untergymnasium; Lehrdiplom mit seminaristischer Ausbildung
-18
-
-Anhang 1 165.117
-
-Lehrpersonalverordnung
-
 Unterrichtsverpflichtung:
-Lohnband:
-
 28 Lektionen
+Lohnband:
 L11
-
 Fachlehrperson I für die Sekundarstufe I
 Unterrichten in einem oder zwei Fächern an der Orientierungsschule oder
 dem Untergymnasium; Lehrdiplom mit universitärer Ausbildung oder Ausbildung an höherer Fachschule
@@ -140,6 +128,12 @@ Unterrichtsverpflichtung:
 28 Lektionen
 Lohnband:
 L12
+18
+
+Anhang 1 165.117
+
+Lehrpersonalverordnung
+
 Fächergruppen-Lehrperson für die Sekundarstufe I
 ohne Klassenlehrerfunktion
 Unterrichten einer Fächergruppe im Klassenunterricht ohne Betreuen einer Klasse; Lehrdiplom für die Sekundarstufe I (Integrierte Orientierungsschule, Kooperative Orientierungsschule oder Werkschule)
@@ -167,17 +161,9 @@ sium
 Chemie inkl. Wahlpflichtbereich
 (ohne Laborassistenz)
 
-Stand: 1. August 2018
-
 
 
 20 Lektionen
-
-19
-
-165.117 Anhang 1
-
-Lehrpersonalverordnung
 
 Biologie / Physik inkl.
 Wahlpflichtbereich
@@ -196,9 +182,17 @@ gemäss Stundentafel
 
 alle übrigen Wahlpflichtfächer
 
+Stand: 1. August 2020
+
 
 
 23 Lektionen
+
+19
+
+165.117 Anhang 1
+
+Lehrpersonalverordnung
 
 Weiterbildungskurse
 
@@ -224,8 +218,12 @@ Folgende Ausbildungen werden als gleichwertig beurteilt:
 die Sekundarstufe I;
 - berufspädagogische Bildung von 300 Lernstunden entspricht einer
 Lehrbefähigung für die Primarstufe.
-Unterrichts- Berufsmaturitätsunterricht
+UnterrichtsBerufsmaturitätsunterricht
 verpflichtung:
+
+Lehrperson I:
+
+Lehrperson II:
 
 20
 
@@ -239,28 +237,26 @@ Weiterbildungskurse mit Zertifikatsabschluss
 
 25 Lektionen
 
-alle übrigen Fächer
-
 25 Lektionen3
-
-Lehrpersonalverordnung
-
-Lehrperson I:
-
-Lehrperson II:
-
-Lehrperson III:
-
-Lehrperson IV:
-
-Anhang 1 165.117
+alle übrigen Fächer
 Lohnband:
 L16
 Fachausbildung auf Tertiärstufe A (Fachhochschule, Universität oder ETH mit Master, Lizentiat oder Diplom als Turn- und Sportlehrperson II) im zu unterrichtenden Fachbereich
 Lohnband:
 L15
 - Fachausbildung auf Tertiärstufe A (Fachhochschule, Universität oder ETH mit Bachelor, Sekundarlehrdiplom oder
-- Diplom als Turn- und Sportlehrperson I) im
+
+Anhang 1 165.117
+
+Lehrpersonalverordnung
+
+-
+
+Lehrperson III:
+
+Lehrperson IV:
+
+Diplom als Turn- und Sportlehrperson I) im
 zu unterrichtenden Fachbereich oder
 - Fachausbildung auf Tertiärstufe B (Höhere
 Fachschule oder eidg. höhere Fachprüfung) im zu unterrichtenden Fachbereich
@@ -284,24 +280,12 @@ L12
 - Lehrdiplom staatlich anerkannter Musikberufsschulen
 Lehrperson II:
 
-Stand: 1. August 2018
-
 Lohnband:
 L11
 - Master of Arts in Performance (Konzertdiplom)
 - Master of Arts in Specialiced Music Performance (Solistendiplom)
 
-21
-
-165.117 Anhang 1
 Lehrperson III:
-
-Lehrperson IV:
-
-Lehrperson V:
-Lehrperson VI:
-
-Lehrpersonalverordnung
 
 Lohnband:
 L10
@@ -310,7 +294,23 @@ L10
 Lohnband:
 L9
 - Bachelor of Arts in Music
-- Diploma of Advanced Studies (DAS) mit
+
+Lehrperson IV:
+
+Stand: 1. August 2020
+
+21
+
+165.117 Anhang 1
+
+Lehrpersonalverordnung
+
+-
+
+Lehrperson V:
+Lehrperson VI:
+
+Diploma of Advanced Studies (DAS) mit
 Diplom einer pädagogischen Hochschule
 - Master of Arts in Music (Dirigieren), bei Erteilung von Instrumentalunterricht
 - Primarschul- oder Kindergartendiplom mit
@@ -336,5 +336,8 @@ seit 1. August 2012
 4
 Fassung gemäss Regierungsratsbeschluss vom 22. November 2016, A 2018, 525; in
 Kraft seit 1. August 2018
+5
+Fassung gemäss Regierungsratsbeschluss vom 21. Januar 2020, A 2020, 183; in Kraft
+seit 1. August 2020
 
 22
