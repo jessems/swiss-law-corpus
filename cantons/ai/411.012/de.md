@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/3309/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Landesschulkommissionsbeschluss zum
 Schulgesetz *
 (LSKB SchG)
-vom 18. Mai 2005 (Stand 1. Januar 2019)
+vom 18. Mai 2005 (Stand 1. August 2020)
 Die Landesschulkommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 69 des Schulgesetzes vom 25. April 2004 (SchG) sowie
 Art. 6 Abs. 2 und 3 des Finanzausgleichsgesetzes vom 28. April 2002
@@ -2398,12 +2398,13 @@ Art. 102 * …
 Art. 103 * …
 I.IV. Beiträge an die Musikschule *
 Art. 104 *
-An die Kosten der Musikschule Appenzell leistet der Kanton einen jährlichen Grundbeitrag von Fr. 5'000.--. *
 1
 
-Der Bezirk Oberegg wird ein jährlicher Betrag von Fr. 500.-- an die Kosten
-der Musikschule zugesprochen. *
+…*
+
 2
+
+…*
 
 J. Aufgabenübertragung an Schulvorsteher und Schulleiter *
 Art. 105 * Anforderungen an Schulvorsteher und Schulleitungen *
@@ -7813,6 +7814,26 @@ aufgehoben
 
 ---
 
+24.06.2020
+
+01.08.2020
+
+Art. 104 Abs. 1
+
+aufgehoben
+
+2020-19
+
+24.06.2020
+
+01.08.2020
+
+Art. 104 Abs. 2
+
+aufgehoben
+
+2020-19
+
 60
 
 411.012
@@ -12592,6 +12613,16 @@ geändert
 
 ---
 
+Art. 104 Abs. 1
+
+24.06.2020
+
+01.08.2020
+
+aufgehoben
+
+2020-19
+
 Art. 104 Abs. 2
 
 19.12.2018
@@ -12601,6 +12632,16 @@ Art. 104 Abs. 2
 geändert
 
 ---
+
+Art. 104 Abs. 2
+
+24.06.2020
+
+01.08.2020
+
+aufgehoben
+
+2020-19
 
 Titel J.
 
@@ -12742,6 +12783,21 @@ aufgehoben
 
 ---
 
+74
+
+411.012
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 109
 
 20.06.2012
@@ -12761,21 +12817,6 @@ Art. 109 Abs. 1
 geändert
 
 ---
-
-74
-
-411.012
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 109 Abs. 2
 
