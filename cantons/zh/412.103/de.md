@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2019-08-01"
-source: "https://zh.odat.ch/cc/412.103-105.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/412.103-109.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -69,6 +69,8 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch das Volksschulamt.[^8]
 
+<sup>4</sup> Das Volksschulamt kann einer Gemeinde für ein Schuljahr die Herabsetzung des Mindestangebotes gemäss Abs. 1 bewilligen, wenn der Bedarf an Schulischen Heilpädagoginnen und Heilpädagogen nicht gedeckt werden kann. Die Gemeinde setzt die dadurch frei werdenden Mittel für den Regelklassenunterricht ein. Das Volksschulamt kann die Bewilligung höchstens zweimal um je ein Schuljahr verlängern. Die Bewilligung kann mit Auflagen verbunden werden.[^9]
+
 ## B. Therapien
 
 ###### § 9 Arten
@@ -96,9 +98,9 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>2</sup> Eine Therapieeinheit dauert 45 Minuten.
 
-## C. Unterricht in Deutsch als Zweitsprache[^9]
+## C. Unterricht in Deutsch als Zweitsprache[^10]
 
-###### § 12[^9] Allgemeines – a. Gegenstand
+###### § 12[^10] Allgemeines – a. Gegenstand
 
 <sup>1</sup> Deutsch als Zweitsprache (DaZ) wird fremdsprachigen Schülerinnen und Schülern vermittelt, die nicht über die notwendigen Deutschkompetenzen für den Unterricht in der Regelklasse verfügen.
 
@@ -106,11 +108,11 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 ###### § 13 b. Form
 
-<sup>1</sup> Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss § 15 oder in Aufnahmeklassen gemäss §§ 16 und 16 a.[^10]
+<sup>1</sup> Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss § 15 oder in Aufnahmeklassen gemäss §§ 16 und 16 a.[^11]
 
 <sup>2</sup> Auf der Primar- und der Sekundarstufe wird nach Anfangsunterricht und Aufbauunterricht unterschieden. Der Anfangsunterricht richtet sich an Schülerinnen und Schüler, die über keine oder sehr geringe Deutschkompetenzen verfügen.
 
-###### § 14[^9] c. Umfang
+###### § 14[^10] c. Umfang
 
 <sup>1</sup> Für eine Schülerin oder einen Schüler mit Anspruch auf DaZ-Unterricht beträgt die Unterrichtszeit in DaZ mindestens
 
@@ -126,7 +128,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Die Schulleitung teilt, ausgehend von der durch die Schulpflege festgelegten Gesamtzahl, die Lektionen den Klassen und Gruppen zu. Sie bestimmt die Grösse der Gruppen und die Anzahl Wochenlektionen, die eine Schülerin oder ein Schüler erhält, wobei die in Abs. 1 festgelegte Unterrichtszeit nicht unterschritten werden darf.
 
-###### § 15[^9] Aufnahmeunterricht
+###### § 15[^10] Aufnahmeunterricht
 
 <sup>1</sup> Der DaZ-Unterricht wird auf der Kindergartenstufe in der Regel in den Kindergartenbetrieb integriert.
 
@@ -134,7 +136,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Der Anfangsunterricht dauert längstens ein Jahr.
 
-###### § 16[^9] Aufnahmeklassen
+###### § 16[^10] Aufnahmeklassen
 
 <sup>1</sup> Die Gemeinden können in der 2.–6. Klasse der Primarstufe und auf der Sekundarstufe Aufnahmeklassen gemäss § 34 Abs. 1 und 5 VSG führen.
 
@@ -149,7 +151,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 - a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
 - b. eine angemessene Schulung gleichwohl gewährleistet ist.
 
-###### § 16a[^11] Aufnahmeklassen Asyl
+###### § 16a[^12] Aufnahmeklassen Asyl
 
 <sup>1</sup> Die Gemeinden können für alle Stufen Aufnahmeklassen führen, in denen ausschliesslich Schülerinnen und Schüler aus Durchgangszentren für Asylsuchende beschult werden (Aufnahmeklassen Asyl). Die Schulpflege ordnet die Aufnahmeklassen Asyl in der Regel einer Schule zu.
 
@@ -201,15 +203,15 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 - d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^12] Anwendung.
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^13] Anwendung.
 
-###### § 21a[^13] Versorgungsplanung
+###### § 21a[^14] Versorgungsplanung
 
 <sup>1</sup> Das Volksschulamt schätzt periodisch für jede Behinderungsart in einem Versorgungsplan den künftigen Bedarf an Sonderschulplätzen. Es berücksichtigt hierfür insbesondere den bisherigen Bedarf und die Entwicklung der Gesamtschülerzahl.
 
 <sup>2</sup> Es teilt die gemäss Versorgungsplan notwendigen Plätze den bewilligten Sonderschulen zu.
 
-###### § 22[^14] Integrierte Sonderschulung
+###### § 22[^15] Integrierte Sonderschulung
 
 <sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
 
@@ -271,7 +273,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^14]
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^15]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -283,10 +285,10 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Lehrpersonen an Einschulungs- und Kleinklassen, Förderlehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit Vertiefungsrichtung Schulische Heilpädagogik.
 
-<sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen oder Aufnahmeklassen Asyl unterrichten, benötigen[^10]
+<sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen oder Aufnahmeklassen Asyl unterrichten, benötigen[^11]
 
 - a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
-- b. [^9] einen Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
+- b. [^10] einen Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
 
 <sup>3</sup> Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
 
@@ -309,7 +311,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^15] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^16] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -324,10 +326,11 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 [^6]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 78; ABl 2015-03-27). In Kraft seit 1. August 2017.
 [^7]: LS 412.31. Heute: Lehrpersonalgesetz.
 [^8]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^9]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^10]: Fassung gemässs RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.
-[^11]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.
-[^12]: LS 412.101.
-[^13]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^14]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
-[^15]: LS 412.100.2.
+[^9]: Eingefügt durch RRB vom 29. Januar 2020 (OS 75, 242; ABl 2020-02-07). In Kraft seit 1. August 2020.
+[^10]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^11]: Fassung gemässs RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.^
+[^12]: Eingefügt durch RRB vom 3. Oktober 2018 (OS 73, 449; ABl 2018-10-12). In Kraft seit 1. August 2019.
+[^13]: LS 412.101.
+[^14]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^15]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^16]: LS 412.100.2.
