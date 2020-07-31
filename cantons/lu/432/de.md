@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/184718/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. Oktober 2018)
+vom 6. Juni 2006 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -1443,7 +1443,9 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 3
 
 Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des
-Gesetzes höchstens 50 Prozent der Kosten.
+Gesetzes höchstens 50 Prozent der Kosten. Für Angebote zum Erwerb und zum Erhalt
+von Grundkompetenzen Erwachsener gemäss dem Bundesgesetz über die Weiterbildung
+vom 20. Juni 201411 können höhere Beiträge gewährt werden. *
 
 § 84 *
 
@@ -1465,6 +1467,9 @@ und -experten wird vom Regierungsrat festgelegt. *
 4
 
 Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
+11
+
+SR 419.1
 
 Nr. 432
 
@@ -1498,7 +1503,7 @@ die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden,
 1
 
 Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der
-Schulgeldverordnung des Kantons Luzern11.
+Schulgeldverordnung des Kantons Luzern12.
 
 10 Schlussbestimmungen
 § 87a *
@@ -1513,15 +1518,15 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai
-198212,
+198213,
 b.
 Reglement über das Absenzen- und Disziplinarwesen in den Berufsschulen vom
-2. September 198313,
+2. September 198314,
 1
 
-11
 12
 13
+14
 
 SRL Nr. 544
 G 1982 125 (SRL Nr. 425)
@@ -1530,8 +1535,8 @@ G 1983 175 (SRL Nr. 443)
 28
 
 Nr. 432
-Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 14,
-Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
+Reglement über die Angebote des 10. Schuljahres vom 12. Februar 1998 15,
+Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199416.
 
 c.
 d.
@@ -1539,8 +1544,8 @@ d.
 § 89
 1
 
-14
 15
+16
 
 Inkrafttreten
 Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
@@ -1895,6 +1900,7 @@ Titel 7.2
 § 76 Abs. 2
 § 76 Abs. 3
 § 83 Abs. 1
+§ 83 Abs. 3
 § 84
 § 84 Abs. 3
 § 85 Abs. 1
@@ -1932,6 +1938,7 @@ Beschlussdatum
 15.01.2008
 27.11.2009
 19.06.2009
+16.06.2020
 17.01.2012
 23.05.2017
 05.06.2018
@@ -1968,6 +1975,7 @@ Inkrafttreten
 20.01.2008
 01.01.2010
 01.08.2009
+01.08.2020
 01.02.2012
 01.08.2017
 01.08.2018
@@ -2000,6 +2008,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2040,6 +2049,7 @@ G 2009 423
 G 2008 10
 G 2009 423
 G 2009 189
+G 2020-045
 G 2012 6
 G 2017-058
 G 2018-037
@@ -2396,6 +2406,7 @@ Beschlussdatum
 05.06.2018
 04.09.2018
 04.09.2018
+16.06.2020
 
 Nr. 432
 Inkrafttreten
@@ -2433,6 +2444,7 @@ Inkrafttreten
 01.08.2018
 01.10.2018
 01.10.2018
+01.08.2020
 
 Element
 § 26
@@ -2469,6 +2481,7 @@ Element
 § 85 Abs. 1
 § 73 Abs. 1
 § 73 Abs. 2
+§ 83 Abs. 3
 
 Änderung
 geändert
@@ -2501,6 +2514,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2541,3 +2555,4 @@ G 2018-037
 G 2018-037
 G 2018-053
 G 2018-053
+G 2020-045
