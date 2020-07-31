@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/106986/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/242460/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'aménagement des eaux * (OAE)
-du 15.11.1989 (état au 01.01.2020)
+du 15.11.1989 (état au 01.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 58 de la loi du 14 février 1989 sur l'entretien et sur l'aménagement
@@ -30,21 +30,21 @@ Art. 1 *
 Art. 2
 Application
 1
-Lorsque l'entretien, l'aménagement et la surveillance d'eaux sont subordonnés à une autre Direction que celle des travaux publics, des transports et de
-l'énergie en vertu de la loi sur l'aménagement des eaux 2), du plan directeur des
-eaux ou d'un arrêté du Conseil-exécutif, ces Directions appliquent la loi sur
-l'aménagement des eaux et la présente ordonnance par analogie, sauf prescription contraire des autres lois (art. 4, 1er al. LAE3)). *
+Lorsque l'entretien, l'aménagement et la surveillance d'eaux sont subordonnés à une autre Direction que celle des travaux publics et des transports en
+vertu de la loi sur l'aménagement des eaux2), du plan directeur des eaux ou
+d'un arrêté du Conseil-exécutif, ces Directions appliquent la loi sur l'aménagement des eaux et la présente ordonnance par analogie, sauf prescription
+contraire des autres lois (art. 4, 1er al. LAE3)). *
 Art. 2a *
 Compétences
 1
-Au sein de la Direction des travaux publics, des transports et de l'énergie,
-l'Office des eaux et des déchets est compétent pour la régulation du niveau
-des eaux selon l'article 4, alinéa 3 LAE 4) et pour l’obligation d’aménager les
-eaux de la Ire et IIe correction des eaux du Jura. *
+Au sein de la Direction des travaux publics et des transports, l'Office des eaux
+et des déchets est compétent pour la régulation du niveau des eaux selon l'article 4, alinéa 3 LAE4) et pour l’obligation d’aménager les eaux de la Ire et IIe
+correction des eaux du Jura. *
 2
 
 L'Office des ponts et chaussées est compétent pour toutes les autres tâches
-liées à l'aménagement des eaux de la Direction des travaux publics, des transports et de l'énergie. Dans ce sens, il lui appartient notamment *
+liées à l'aménagement des eaux de la Direction des travaux publics et des
+transports. Dans ce sens, il lui appartient notamment *
 a
 
 1)
@@ -63,11 +63,10 @@ RSB 751.11
 2)
 
 751.111.1
-b*
 
 2
 
-d'ordonner le regroupement en un syndicat de communes, de libérer certaines communes ou corporations de digues de leur obligation d'affiliation
+b * d'ordonner le regroupement en un syndicat de communes, de libérer certaines communes ou corporations de digues de leur obligation d'affiliation
 à un syndicat ainsi que de dissoudre les syndicats (art. 11a LAE);
 c
 d’approuver les règlements des corporations de digues (art. 12, al. 3
@@ -104,8 +103,7 @@ r * de délivrer les concessions ou les autorisations conformément à l’artic
 49 LAE.
 3
 L'Inspection de la pêche et le Service de la promotion de la nature sont les
-services compétents de la Direction de l'économie publique au sens de l'article
-20, 2e alinéa, lettre b de la loi sur l'aménagement des eaux. *
+services compétents de la Direction de l’économie, de l’énergie et de l’environnement au sens de l'article 20, 2e alinéa, lettre b LAE. *
 
 3
 
@@ -164,13 +162,13 @@ Les travaux de réfection ponctuels effectués sur un ouvrage hydraulique, tels
 que la remise en état des niches d'arrachement, la réparation des dégâts (remplacement des enrochements, des longrines; remise en état des murs de rives,
 etc.), les travaux de reprise en sous-œuvre et l'aménagement dans un état plus
 proche du naturel sont en principe des travaux de faible envergure au sens de
-l'article 6, 3e alinéa, lettre b de la loi sur l'aménagement des eaux 1).
+l'article 6, 3e alinéa, lettre b de la loi sur l'aménagement des eaux5).
 2
 
 Par ouvrage au sens du 1er alinéa, on entend le tronçon de rive ayant subi
 des aménagements de même nature. Sont réputés de même nature, dans leur
 catégorie respective, les différents types de murs en béton, de pavages, d'enrochements ou de corrections combinées (pierres et bois avec plantations, stabilisation végétale), etc.
-1)
+5)
 
 RSB 751.11
 
@@ -190,11 +188,11 @@ complet de l'ouvrage.
 5
 
 Est par ailleurs réputé de faible envergure, quel que soit le coût de la mesure,
-le remplacement, par des ouvrages de même nature, des rampes en enrochement, des seuils en rondins, des déversoirs en pierres ou en bois et des ouvrages qui leur sont assimilés, dans la mesure où la hauteur de la chute n'en trave pas la migration des poissons.
+le remplacement, par des ouvrages de même nature, des rampes en enrochement, des seuils en rondins, des déversoirs en pierres ou en bois et des ouvrages qui leur sont assimilés, dans la mesure où la hauteur de la chute n'entrave pas la migration des poissons.
 Art. 5
 2 Autres travaux d'entretien *
 1
-Les interventions au sens de l'article 6, 2 e et 3e alinéas de la loi sur l'aménagement des eaux1) englobent par exemple l'entaillage et le pliage des tiges
+Les interventions au sens de l'article 6, 2e et 3e alinéas de la loi sur l'aménagement des eaux6) englobent par exemple l'entaillage et le pliage des tiges
 principales de la berge, la fixation d'arbres entiers, la remise en état des petites
 niches d'arrachement, l'installation de petites rampes en enrochement ou de
 seuils en rondins, de déversoirs en pierres ou en bois isolés, dans la mesure
@@ -218,7 +216,7 @@ L'Office des eaux et des déchets est compétent pour l'enlèvement et la valori
 
 L'Office des eaux et des déchets est compétent pour l'élimination du bois flottant (dans les eaux) des zones riveraines, pour autant que ce bois flottant
 tombe sous le coup de l'article 6, alinéa 4 LAE. *
-1)
+6)
 
 RSB 751.11
 
@@ -243,7 +241,7 @@ Art. 8
 Mesures sans grandes conséquences sur le plan de l'aménagement des eaux (art. 20, 2e al. LAE)
 1
 Les mesures sans grandes conséquences pour les eaux sur le plan de leur
-aménagement au sens de l'article 20, 2 e alinéa, lettre a de loi sur l'aménagement des eaux1) sont essentiellement
+aménagement au sens de l'article 20, 2e alinéa, lettre a de loi sur l'aménagement des eaux7) sont essentiellement
 a
 b
 
@@ -271,9 +269,9 @@ Il fait appel aux communes et aux régions concernées ainsi qu'aux autres servi
 Art. 10
 2 Procédure de participation
 1
-L'Office des ponts et chaussées mène la procédure de participation en appliquant par analogie l'article 58 de la loi sur les constructions 2).
-1)
-2)
+L'Office des ponts et chaussées mène la procédure de participation en appliquant par analogie l'article 58 de la loi sur les constructions8).
+7)
+8)
 
 RSB 751.11
 RSB 721.0
@@ -286,7 +284,7 @@ Art. 11
 3 Décision
 1
 Une fois que le projet a été mis au point par l'Office des ponts et chaussées,
-la Direction des travaux publics, des transports et de l'énergie mène la procédure de corapport auprès des Directions et soumet une proposition au Conseilexécutif. *
+la Direction des travaux publics et des transports mène la procédure de corapport auprès des Directions et soumet une proposition au Conseil-exécutif. *
 2
 
 Le Conseil-exécutif arrête le plan directeur des eaux en dernière instance
@@ -303,9 +301,8 @@ Art. 13
 1
 Si un plan ou un permis d'aménagement des eaux, en contradiction avec le
 plan directeur des eaux, entre en force (art. 25, al. 5 et art. 30, al. 1, lit. b LAE),
-la Direction des travaux publics, des transports et de l'énergie soumet au
-Conseil-exécutif une proposition d'adaptation du plan directeur des eaux. Il est
-renoncé à la procédure de participation. *
+la Direction des travaux publics et des transports soumet au Conseil-exécutif
+une proposition d'adaptation du plan directeur des eaux. Il est renoncé à la procédure de participation. *
 
 3.2 Procédure de promulgation du plan d'aménagement des eaux et
 d'octroi du permis d'aménagement des eaux *
@@ -317,26 +314,23 @@ Procédure de promulgation du plan d'aménagement des eaux
 Les documents énoncés ci-après sont indispensables à l'appréciation du plan
 d'aménagement des eaux:
 a
-b
-c*
-d*
-e
-f*
-g
-h
-i*
-2)
 
 le rapport technique, y compris la preuve du besoin au sens de l'article 7,
-1er alinéa de la loi sur l'aménagement des eaux2);
+1er alinéa de la loi sur l'aménagement des eaux9);
+b
 le devis;
-le plan d'ensemble;
-le plan de situation;
+c * le plan d'ensemble;
+d * le plan de situation;
+e
 le profil en long;
-les profils en travers typiques;
+f * les profils en travers typiques;
+g
 les profils-type;
+h
 une documentation photographique illustrant la situation;
-au besoin un plan d'acquisition de terrain;
+i * au besoin un plan d'acquisition de terrain;
+
+9)
 
 RSB 751.11
 
@@ -372,11 +366,7 @@ Art. 16
 1
 La forme et le contenu des documents sont définis dans les directives et les
 instructions de l'Office des ponts et chaussées.
-Art. 17 *
-
-…
-
-Art. 18 *
+Art. 17–18 *
 
 …
 
@@ -386,27 +376,24 @@ Procédure d'octroi du permis d'aménagement des eaux; documents
 1
 Les documents énoncés ci-après sont indispensables en procédure d'octroi
 du permis d'aménagement des eaux:
-a
+le rapport technique avec la preuve du besoin au sens de l'article 7, 1 er alinéa de la loi sur l'aménagement des eaux10);
 b
-c*
-d*
-e
-1)
-
-le rapport technique avec la preuve du besoin au sens de l'article 7, 1 er alinéa de la loi sur l'aménagement des eaux1);
 le devis;
-le plan d'ensemble;
-le plan de situation;
+c * le plan d'ensemble;
+d * le plan de situation;
+e
 les profils-type.
+2
+…*
+a
+
+10)
 
 RSB 751.11
 
 751.111.1
-2
 
 8
-
-…*
 
 3
 
@@ -415,13 +402,13 @@ ponts et chaussées peut également demander les profils en long et en travers
 ou une documentation photographique illustrant la situation.
 4
 
-L'article 31 de la loi sur l'aménagement des eaux 2) est applicable à la procédure. L'article 17, 2e alinéa et l'article 18 de la présente ordonnance sont applicables par analogie.
+L'article 31 de la loi sur l'aménagement des eaux 11) est applicable à la procédure. L'article 17, 2e alinéa et l'article 18 de la présente ordonnance sont applicables par analogie.
 
 3.3 Degré de précision du projet et de l'exécution
 Art. 20
 1
-Dans le projet détaillé (art. 26, 1 er al. LAE3)), l'emplacement de l'aménagement
-hydraulique sur le cours d'eau doit être indiqué aussi précisément que possible. Les écarts admis lors de l'exécution, sans qu'il soit nécessaire de modifier le permis ou le plan d'aménagement des eaux, sont les suivants:
+Dans le projet détaillé (art. 26, 1 er al. LAE12)), l'emplacement de l'aménagement hydraulique sur le cours d'eau doit être indiqué aussi précisément que
+possible. Les écarts admis lors de l'exécution, sans qu'il soit nécessaire de modifier le permis ou le plan d'aménagement des eaux, sont les suivants:
 a
 
 hors du milieu bâti: dans le sens de la longueur, ±25 mètres, dans le sens
@@ -436,11 +423,11 @@ lequel l'aménagement hydraulique est prévu.
 
 Pour les eaux stagnantes, on ne doit indiquer, même dans le projet détaillé,
 que le secteur ou la bande dans lesquels un aménagement hydraulique est
-prévu ou peut produire des effets. Si l'aménagement hydraulique doit être réalisé sur la rive, son emplacement doit toutefois être indiqué avec autant de pré cision que le permet le mode de construction prévu, sans qu'il en résulte de
+prévu ou peut produire des effets. Si l'aménagement hydraulique doit être réalisé sur la rive, son emplacement doit toutefois être indiqué avec autant de précision que le permet le mode de construction prévu, sans qu'il en résulte de
 frais disproportionnés.
 4
 
-Les écarts tolérés au sens des 1 er à 3e alinéas ne sont pas applicables à l'acquisition de terrain.
+Les écarts tolérés au sens des 1er à 3e alinéas ne sont pas applicables à l'acquisition de terrain.
 5
 
 S'il est impossible de fixer les détails des aménagements hydrauliques avant
@@ -448,8 +435,9 @@ leur réalisation, il faut, dans le projet détaillé, indiquer au minimum leur 
 avec autant de précision que possible. L'indication du type suffit également
 pour les aménagements hydrauliques réalisés sur les eaux stagnantes. L'Office
 des ponts et chaussées peut publier un catalogue indicatif des divers aménagements hydrauliques.
-2)
-3)
+
+11)
+12)
 
 RSB 751.11
 RSB 751.11
@@ -502,15 +490,15 @@ L'Office des ponts et chaussées examine dès la réception de l'avis s'il répo
 aux exigences formelles fixées à l'article 21. Il peut impartir un délai pour corriger l'avis et, dans le même temps, interdire provisoirement l'exécution des travaux. *
 3
 
-Une fois que l'avis se présente sous la forme requise, il en transmet un exem plaire à l'Inspection de la pêche et au Service de la promotion de la nature ainsi
+Une fois que l'avis se présente sous la forme requise, il en transmet un exemplaire à l'Inspection de la pêche et au Service de la promotion de la nature ainsi
 qu'aux autres services concernés. *
 Art. 23
 Examen matériel
 1
-L'article 35, 4e alinéa de la loi sur l'aménagement des eaux 1) est applicable à
+L'article 35, 4e alinéa de la loi sur l'aménagement des eaux 13) est applicable à
 l'examen matériel.
 
-1)
+13)
 
 RSB 751.11
 
@@ -531,11 +519,7 @@ les eaux ou l'assujetti à l'exécution sur le résultat de l'examen au sens de 
 
 Cette information n'ouvre aucun droit au subventionnement. *
 
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -563,18 +547,18 @@ et chaussées.
 Art. 27
 Décision et effets
 1
-La Direction des travaux publics, des transports et de l'énergie arrête le plan
-cantonal d'aménagement des eaux sur proposition de l'Office des ponts et
-chaussées. Pour être approuvé, le plan doit être opportun, conforme à la loi et
-à l'intérêt public. *
+La Direction des travaux publics et des transports arrête le plan cantonal
+d'aménagement des eaux sur proposition de l'Office des ponts et chaussées.
+Pour être approuvé, le plan doit être opportun, conforme à la loi et à l'intérêt
+public. *
+2
+
+L'article 25, 5e et 6e alinéas de la loi sur l'aménagement des eaux est applicable.
 
 11
 
 751.111.1
 
-2
-
-L'article 25, 5e et 6e alinéas de la loi sur l'aménagement des eaux est applicable.
 3
 
 L'article 26 de la loi sur l'aménagement des eaux s'applique par analogie aux
@@ -582,14 +566,16 @@ effets.
 
 3.6 Aménagement des eaux incombant au canton *
 Art. 28
-Procédure applicable aux cas définis par l'art. 9, 3 e al. LAE
+Procédure applicable aux cas définis par l'art. 9, 3e al. LAE
 1
 Lorsque l'obligation d'aménager les eaux incombe au canton, la Direction des
-travaux publics, des transports et de l'énergie édicte le plan cantonal d'aménagement des eaux. L'article 4, alinéa 1 LAE est réservé. S'il y a péril en la demeure, la Direction des travaux publics, des transports et de l'énergie peut ordonner la procédure accélérée au sens de l'article 27 LAE. *
+travaux publics et des transports édicte le plan cantonal d'aménagement des
+eaux. L'article 4, alinéa 1 LAE est réservé. S'il y a péril en la demeure, la Direction des travaux publics et des transports peut ordonner la procédure accélérée
+au sens de l'article 27 LAE. *
 2
 
 Lorsqu'un permis d'aménagement des eaux est suffisant conformément à l'article 20, alinéa 2 LAE, le projet est élaboré par l'Office des ponts et chaussées
-ou l'Office des eaux et des déchets. L'article 31 LAE est applicable par analogie. L'autorité délivrant le permis est dans ce cas la Direction des travaux publics, des transports et de l'énergie. S'il y a péril en la demeure, elle peut ordonner la procédure accélérée au sens de l'article 31, alinéa 5 LAE. *
+ou l'Office des eaux et des déchets. L'article 31 LAE est applicable par analogie. L'autorité délivrant le permis est dans ce cas la Direction des travaux publics et des transports. S'il y a péril en la demeure, elle peut ordonner la procédure accélérée au sens de l'article 31, alinéa 5 LAE. *
 3
 
 Lorsque l'obligation d'aménager les eaux de l'Aar incombe au canton, l'Office
@@ -629,10 +615,8 @@ Coûts imputables *
 1
 Le canton n'alloue de subventions qu'en faveur des frais attestés, engendrés *
 a
-b*
-
 par les ouvrages hydrauliques exécutés conformément à la loi,
-par les travaux d'entretien majeur des eaux exécutés conformément à la
+b * par les travaux d'entretien majeur des eaux exécutés conformément à la
 loi,
 c
 par les études de base,
@@ -645,9 +629,7 @@ Des dérogations sont possibles dans des cas particuliers qu'il convient de moti
 
 Les frais suivants, notamment, ne donnent pas droit à des subventions: *
 
-a*
-
-les prestations du personnel de bureau et de surveillance de l'assujetti à
+a * les prestations du personnel de bureau et de surveillance de l'assujetti à
 l'exécution;
 b * les frais administratifs, tels que jetons de présence, indemnités pour les
 visites, dépenses engendrées par l'élaboration de propositions et de demandes, frais de bureau et de matériel de bureau, frais de port, frais de
@@ -681,7 +663,7 @@ lacunes dans l'exécution;
 b
 la construction d'ouvrages hydrauliques qui a débuté ou qui a été menée
 à terme sans plan approuvé ni permis d'aménagement des eaux ou autorisation ou permis spécial; les articles 20, 3e alinéa et 33 de la loi sur
-l'aménagement des eaux1) sont réservés;
+l'aménagement des eaux14) sont réservés;
 c
 les travaux d'entretien des eaux qui ont été exécutés en contradiction
 grave avec les termes de l'avis d'entretien ou sans autorisation ou permis
@@ -704,35 +686,30 @@ le canton peut verser des acomptes pour les frais partiels attestés. *
 Art. 31
 Contrôle périodique
 1
-La Direction des travaux publics, des transports et de l'énergie contrôle tous
-les quatre ans que les taux de subventionnement moyens fixés par la loi sur
-l'aménagement des eaux soient respectés. *
+La Direction des travaux publics et des transports contrôle tous les quatre ans
+que les taux de subventionnement moyens fixés par la loi sur l'aménagement
+des eaux soient respectés. *
 
 4.2 Subventions cantonales en faveur de l'entretien *
 Art. 32
 Entretien majeur
 1
 L'entretien au sens de l'article 6 LAE et des articles 4 et 5 est majeur si *
-a*
-
-1)
-
-par avis d'entretien, il engendre des frais subventionnables bruts supérieurs à 8000 francs et
+a * par avis d'entretien, il engendre des frais subventionnables bruts supérieurs à 8000 francs et
+14)
 
 RSB 751.11
 
 751.111.1
-b*
 
 14
 
-il est indispensable pour
+b * il est indispensable pour
 1. garantir la capacité d'écoulement des eaux,
 2. préserver la stabilité du lit des eaux ou l'efficacité des ouvrages hydrauliques,
 3. aménager les eaux dans un état plus proche du naturel,
 4. préserver le chemin de rive lorsque ce dernier sert exclusivement à
 l'entretien des eaux.
-
 Art. 33 *
 
 …
@@ -751,7 +728,7 @@ les frais d'exploitation,
 les coûts de tiers,
 les coûts standard ainsi que
 la part aux frais d'administration et de gestion de la Direction des travaux
-publics, des transports et de l'énergie occasionnés en la matière.
+publics et des transports occasionnés en la matière.
 2
 La quote-part de chaque commune de la zone d'intervention «Réseau des canaux du Grand Marais et Binnenkanal–Sägibach» de la I re correction des eaux
 du Jura se détermine pour un quart en fonction du nombre d'habitants des
@@ -768,10 +745,10 @@ en fonction de la longueur des tronçons de canal concernés et de l'utilité se
 le tableau B de l'annexe V. *
 4
 
-Le nombre d'habitants est déterminé en fonction de la statistique sur la population résidante des communes selon la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC) 1) la plus récente
+Le nombre d'habitants est déterminé en fonction de la statistique sur la population résidante des communes selon la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC)15) la plus récente
 publiée sur le portail du canton de Berne. *
 
-1)
+15)
 
 RSB 631.1
 
@@ -784,7 +761,7 @@ RSB 631.1
 Les communes versent chaque année un acompte correspondant aux frais
 d'entretien budgétisés. Le décompte fondé sur les coûts effectifs est établi au
 deuxième trimestre de l'année suivante par décision de la Direction des travaux
-publics, des transports et de l'énergie. *
+publics et des transports. *
 
 4.3 Indemnités versées aux personnes lésées dans les zones
 inondables
@@ -796,7 +773,7 @@ provoque à elle seule une perte pécuniaire, une indemnité unique d'un montant
 équitable est versée.
 2
 
-Les dispositions de la loi sur l'expropriation2) sont réservées.
+Les dispositions de la loi sur l'expropriation16) sont réservées.
 
 Art. 35
 Dommages dus aux inondations
@@ -806,8 +783,8 @@ usuelles, des difficultés de récolte, des cultures de remplacement et du réta
 subventions en faveur des surprimes d'assurance. *
 2
 
-La réparation des dommages incombe à la Direction des travaux publics, des
-transports et de l'énergie ou aux tiers qu'elle a mandatés. *
+La réparation des dommages incombe à la Direction des travaux publics et
+des transports ou aux tiers qu'elle a mandatés. *
 3
 
 La personne lésée annonce l'inondation à l'Office des ponts et chaussées
@@ -825,7 +802,7 @@ Art. 36 *
 eaux (art. 36, lit. a, d, e, f et g, et art. 40 LAE) *
 Art. 37 *
 
-2)
+16)
 
 RSB 711.0
 
@@ -914,7 +891,7 @@ Projets de règlements, de périmètre et de registre des membres
 1
 Le conseil communal élabore les projets de règlement communal (règlement
 d'organisation ou autre), de règlement de la corporation et de plan du périmètre
-de la propriété foncière à englober. Il dresse en outre un registre des proprié taires des immeubles concernés (art. 655, 2e al., ch. 1 à 3 CCS1)).
+de la propriété foncière à englober. Il dresse en outre un registre des propriétaires des immeubles concernés (art. 655, 2e al., ch. 1 à 3 CCS17)).
 2
 
 Le règlement communal définit les eaux dont la corporation doit s'occuper et
@@ -944,7 +921,7 @@ Examen préalable
 Les projets de règlements et de plan du périmètre sont remis à l'Office des
 ponts et chaussées en trois exemplaires pour examen préalable.
 
-1)
+17)
 
 RS 210
 
@@ -972,9 +949,7 @@ communiqué leur adresse au secrétariat communal doivent être informés par
 
 Ont qualité pour former opposition
 
-a*
-
-les autorités du canton et des communes ainsi que les organes des groupements de communes et des corporations de digues, afin de défendre
+a * les autorités du canton et des communes ainsi que les organes des groupements de communes et des corporations de digues, afin de défendre
 les intérêts publics qui leur sont confiés;
 b * toute personne particulièrement atteinte par la décision et pouvant invoquer un intérêt digne de protection.
 4
@@ -987,21 +962,21 @@ délibère des projets, dans les autres communes, avant la votation communale.
 Art. 45
 Arrêté populaire
 1
-Les dispositions du règlement communal au sens de l'article 42, 2 e alinéa
+Les dispositions du règlement communal au sens de l'article 42, 2e alinéa
 doivent être soumises au corps électoral. Les dispositions de l'ordonnance sur
-les communes1) sont applicables à l'information.
+les communes18) sont applicables à l'information.
 Art. 46
 Approbation du règlement communal et du plan du périmètre
 1
 Le conseil communal adresse le règlement communal et les projets de plan
-du périmètre et de registre des membres à la Direction des travaux publics,
-des transports et de l’énergie pour approbation. Il y joint les oppositions et ses
-propositions ainsi que le projet de règlement de la corporation. *
+du périmètre et de registre des membres à la Direction des travaux publics et
+des transports pour approbation. Il y joint les oppositions et ses propositions
+ainsi que le projet de règlement de la corporation. *
 2
 
-1)
-
 La commune transmet une copie de ces documents à la préfecture. *
+
+18)
 
 RSB 170.111
 
@@ -1042,7 +1017,7 @@ Art. 48
 Assemblée constitutive
 1
 Lors de l'assemblée constitutive, chaque membre futur de la corporation dispose d'une voix par immeuble dont il est propriétaire et par droit de superficie
-et si les titulaires de droits de conduite et de droit de passage doivent être ad mis dans la corporation de digues (art. 42, 4 e al.), d'une voix par droit de
+et si les titulaires de droits de conduite et de droit de passage doivent être admis dans la corporation de digues (art. 42, 4e al.), d'une voix par droit de
 conduite et par droit de passage.
 2
 
@@ -1066,7 +1041,7 @@ statue sur les oppositions non vidées. Il consulte l’Office des affaires comm
 Art. 50
 Effets
 1
-L'approbation de son règlement confère à la corporation de digues la personnalité morale. Elle est soumise à la loi sur les communes 1). Les organes ne
+L'approbation de son règlement confère à la corporation de digues la personnalité morale. Elle est soumise à la loi sur les communes19). Les organes ne
 sont toutefois pas assermentés.
 2
 
@@ -1085,7 +1060,7 @@ les trois mois suivant l'approbation, les auteurs sont libérés de toute respon
 6.2 Modification du périmètre ou du règlement
 Art. 52
 1
-L'ordonnance sur les communes2) est applicable à la modification du règlement communal, du règlement de la corporation ou du périmètre, sauf disposition contraire de la loi sur l'aménagement des eaux ou de la présente ordonnance.
+L'ordonnance sur les communes20) est applicable à la modification du règlement communal, du règlement de la corporation ou du périmètre, sauf disposition contraire de la loi sur l'aménagement des eaux ou de la présente ordonnance.
 2
 
 Tout changement dans les tronçons pris en charge ou dans les tâches endossées par la corporation présuppose la modification du règlement communal.
@@ -1094,8 +1069,8 @@ et de la corporation.
 3
 
 L'assemblée sortante des membres de la corporation et la nouvelle assemblée statuent sur la modification du périmètre. Pour être adoptée, la modification du périmètre doit être approuvée par les deux assemblées. La nouvelle assemblée statue ensuite sur la modification du règlement de la corporation.
-1)
-2)
+19)
+20)
 
 RSB 170.11
 RSB 170.111
@@ -1131,7 +1106,7 @@ contre son gré les tâches de l'aménagement des eaux plus longtemps que ne
 le nécessite une réglementation transitoire adéquate. Dans la décision fixant la
 date de la dissolution, l'Office des ponts et chaussées peut aussi statuer sur la
 manière dont seront achevés les ouvrages hydrauliques dont les travaux ont
-été entamés. La décision de l'Office des ponts et chaussées peut être contestée conformément à l'article 51, alinéa 2 LAE1). *
+été entamés. La décision de l'Office des ponts et chaussées peut être contestée conformément à l'article 51, alinéa 2 LAE21). *
 4
 
 La dissolution est décidée à la majorité des personnes présentes à l'assemblée des membres.
@@ -1148,7 +1123,7 @@ Liquidation
 1
 La liquidation incombe aux organes de la corporation de digues.
 
-1)
+21)
 
 RSB 751.11
 
@@ -1218,17 +1193,12 @@ son compte tout ou partie de l'exécution de l'obligation d'aménager les eaux.
 
 Si la commune exécute elle-même l'obligation d'aménager les eaux, l'article
 60 de la loi sur l'aménagement des eaux est applicable.
-
-751.111.1
-
-24
-
 Art. 60
 3 Adaptation du règlement de la corporation
 1
 La corporation de digues adapte les dispositions de son règlement sur son organisation et sur la perception de contributions aux nouvelles prescriptions
 dans les trois ans qui suivent l'entrée en vigueur de la loi sur l'aménagement
-des eaux1).
+des eaux22).
 2
 
 Si le délai au sens du 1er alinéa n'est pas respecté, l’Office des ponts et
@@ -1249,12 +1219,12 @@ la présente ordonnance.
 8 Dispositions finales
 Art. 63
 1
-La loi sur l'aménagement des eaux2) et la présente ordonnance entrent en vigueur le 1er janvier 1990. *
+La loi sur l'aménagement des eaux23) et la présente ordonnance entrent en vigueur le 1er janvier 1990. *
 
 Berne, le 15 novembre 1989
 
-1)
-2)
+22)
+23)
 
 RSB 751.11
 RSB 751.11
@@ -1263,9 +1233,9 @@ Au nom du Conseil-exécutif,
 le président: Augsburger
 le chancelier: Nuspliger
 
-25
-
 751.111.1
+
+24
 
 Tableau des modifications par date de décision
 Décision
@@ -1486,7 +1456,7 @@ modifié
 95-95 | 95-75
 95-95 | 95-75
 
-751.111.1
+25
 Décision
 18.10.1995
 18.10.1995
@@ -1533,7 +1503,7 @@ Décision
 29.10.2008
 29.10.2008
 
-26
+751.111.1
 Entrée en vigueur
 01.01.1996
 01.01.1996
@@ -1721,10 +1691,10 @@ introduit
 08-122
 08-122
 
-27
+751.111.1
 Décision
 
-751.111.1
+26
 
 29.10.2008
 29.10.2008
@@ -1957,7 +1927,7 @@ modifié
 14-105
 14-105
 
-751.111.1
+27
 Décision
 29.10.2014
 29.10.2014
@@ -2004,7 +1974,7 @@ Décision
 29.10.2014
 29.10.2014
 
-28
+751.111.1
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -2192,7 +2162,7 @@ introduit
 14-105
 14-105
 
-29
+751.111.1
 Décision
 29.10.2014
 29.10.2014
@@ -2208,8 +2178,23 @@ Décision
 29.10.2014
 29.10.2014
 23.10.2019
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
-751.111.1
+28
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -2225,6 +2210,21 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Elément
 
@@ -2246,6 +2246,21 @@ Art. 41
 Annexe 1
 Annexe 5
 Art. 9 al. 1
+Art. 2 al. 1
+Art. 2a al. 1
+Art. 2a al. 2
+Art. 2a al. 3
+Art. 11 al. 1
+Art. 13 al. 1
+Art. 27 al. 1
+Art. 28 al. 1
+Art. 28 al. 2
+Art. 31 al. 1
+Art. 33a al. 1, e
+Art. 33a al. 4
+Art. 33a al. 5
+Art. 35 al. 2
+Art. 46 al. 1
 
 introduit
 modifié
@@ -2260,6 +2275,21 @@ titre modifié
 abrogé
 abrogé
 Contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 14-105
@@ -2276,10 +2306,25 @@ modifié
 14-105
 14-105
 19-069
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+
+29
 
 751.111.1
-
-30
 
 Tableau des modifications par disposition
 Elément
@@ -2303,6 +2348,7 @@ Préambule
 Art. 1
 Art. 2 al. 1
 Art. 2 al. 1
+Art. 2 al. 1
 Art. 2a
 Art. 2a al. 1
 Art. 2a al. 1
@@ -2310,6 +2356,8 @@ Art. 2a al. 1
 Art. 2a al. 1
 Art. 2a al. 1
 Art. 2a al. 1
+Art. 2a al. 1
+Art. 2a al. 2
 Art. 2a al. 2
 Art. 2a al. 2
 Art. 2a al. 2
@@ -2327,16 +2375,13 @@ Art. 2a al. 2, q
 Art. 2a al. 2, r
 Art. 2a al. 3
 Art. 2a al. 3
+Art. 2a al. 3
 Art. 2b
 Art. 2b
 Art. 3
 Art. 4
 Art. 5
 Art. 7
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 7 al. 3
-Art. 7 al. 4
 
 première version
 modifié
@@ -2348,6 +2393,7 @@ modifié
 29.10.2014
 24.03.1993
 29.10.2008
+24.06.2020
 24.03.1993
 29.10.1997
 14.01.2004
@@ -2355,9 +2401,11 @@ modifié
 29.10.2008
 29.10.2008
 29.10.2014
+24.06.2020
 29.10.1997
 29.10.2008
 29.10.2014
+24.06.2020
 29.10.2014
 29.10.2008
 29.10.2008
@@ -2372,11 +2420,8 @@ modifié
 29.10.2008
 29.10.1997
 29.10.2014
+24.06.2020
 24.06.2009
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
@@ -2387,6 +2432,7 @@ modifié
 01.01.2015
 01.01.1993
 01.01.2009
+01.08.2020
 01.01.1993
 01.01.1998
 01.01.2004
@@ -2394,9 +2440,11 @@ modifié
 01.01.2009
 01.01.2009
 01.01.2015
+01.08.2020
 01.01.1998
 01.01.2009
 01.01.2015
+01.08.2020
 01.01.2015
 01.01.2009
 01.01.2009
@@ -2411,29 +2459,29 @@ modifié
 01.01.2009
 01.01.1998
 01.01.2015
+01.08.2020
 01.09.2009
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 modifié
 abrogé
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -2450,21 +2498,19 @@ abrogé
 introduit
 introduit
 modifié
+modifié
 introduit
 modifié
 modifié
 titre modifié
 titre modifié
 titre modifié
-modifié
-modifié
-introduit
-introduit
 
 14-105
 14-105
 1993 d 254 | f 268
 08-122
+20-065
 1993 d 254 | f 268
 97-100
 04-5
@@ -2472,9 +2518,11 @@ introduit
 08-122
 08-125
 14-105
+20-065
 97-100
 08-122
 14-105
+20-065
 14-105
 08-122
 08-122
@@ -2489,25 +2537,26 @@ introduit
 08-122
 97-100
 14-105
+20-065
 09-71
 14-105
 14-105
 14-105
 14-105
 14-105
-14-105
-14-105
-14-105
-14-105
-
-31
 
 751.111.1
+
+30
 
 Elément
 
 Décision
 
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 4
 Art. 7 al. 5
 Art. 7 al. 6
 Art. 9 al. 1
@@ -2519,7 +2568,9 @@ Art. 9 al. 1
 Art. 9 al. 2
 Art. 11 al. 1
 Art. 11 al. 1
+Art. 11 al. 1
 Art. 11 al. 2
+Art. 13 al. 1
 Art. 13 al. 1
 Art. 13 al. 1
 Art. 13 al. 1
@@ -2546,13 +2597,11 @@ Art. 24 al. 1
 Art. 24 al. 1
 Art. 24 al. 2
 Art. 24 al. 2
-Art. 24 al. 3
-Art. 24 al. 3
-Art. 24 al. 4
-Art. 25 al. 1
-Art. 27 al. 1
-Art. 27 al. 1
 
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
 29.10.2014
 29.10.2014
 24.03.1993
@@ -2564,10 +2613,12 @@ Art. 27 al. 1
 22.08.2001
 24.03.1993
 29.10.2008
+24.06.2020
 29.10.2008
 24.03.1993
 29.10.2008
 29.10.2014
+24.06.2020
 22.08.2001
 29.10.2014
 29.10.2014
@@ -2591,14 +2642,12 @@ Art. 27 al. 1
 22.08.2001
 18.10.1995
 22.08.2001
-18.10.1995
-29.10.2014
-29.10.2014
-29.10.2014
-24.03.1993
-29.10.2008
 
 Entrée en vigueur
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.1993
@@ -2610,10 +2659,12 @@ Entrée en vigueur
 01.01.2002
 01.01.1993
 01.01.2009
+01.08.2020
 01.01.2009
 01.01.1993
 01.01.2009
 01.01.2015
+01.08.2020
 01.01.2002
 01.01.2015
 01.01.2015
@@ -2637,19 +2688,19 @@ Entrée en vigueur
 01.01.2002
 01.01.1996
 01.01.2002
-01.01.1996
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.1993
-01.01.2009
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 introduit
 introduit
+introduit
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2686,13 +2737,11 @@ modifié
 modifié
 modifié
 introduit
-introduit
-abrogé
-abrogé
-modifié
-modifié
-modifié
 
+14-105
+14-105
+14-105
+14-105
 14-105
 14-105
 1993 d 254 | f 268
@@ -2704,10 +2753,12 @@ modifié
 01-60
 1993 d 254 | f 268
 08-122
+20-065
 08-122
 1993 d 254 | f 268
 08-122
 14-105
+20-065
 01-60
 14-105
 14-105
@@ -2731,25 +2782,28 @@ modifié
 01-60
 95-95 | 95-75
 01-60
-95-95 | 95-75
-14-105
-14-105
-14-105
-1993 d 254 | f 268
-08-122
+
+31
 
 751.111.1
-
-32
 
 Elément
 
 Décision
 
+Art. 24 al. 3
+Art. 24 al. 3
+Art. 24 al. 4
+Art. 25 al. 1
+Art. 27 al. 1
+Art. 27 al. 1
+Art. 27 al. 1
 Titre 3.6
 Art. 28 al. 1
 Art. 28 al. 1
 Art. 28 al. 1
+Art. 28 al. 1
+Art. 28 al. 2
 Art. 28 al. 2
 Art. 28 al. 2
 Art. 28 al. 2
@@ -2781,6 +2835,201 @@ Art. 29 al. 5
 Art. 29 al. 7
 Art. 29a
 Art. 30 al. 1
+
+18.10.1995
+29.10.2014
+29.10.2014
+29.10.2014
+24.03.1993
+29.10.2008
+24.06.2020
+22.08.2001
+24.03.1993
+29.10.2008
+29.10.2014
+24.06.2020
+24.03.1993
+18.10.1995
+26.10.2005
+29.10.2008
+29.10.2014
+24.06.2020
+18.10.1995
+26.10.2005
+29.10.2014
+18.10.1995
+22.08.2001
+22.08.2001
+29.10.2014
+22.08.2001
+29.10.2014
+22.08.2001
+29.10.2014
+22.08.2001
+18.10.1995
+18.10.1995
+18.10.1995
+18.10.1995
+18.10.1995
+18.10.1995
+18.10.1995
+18.10.1995
+18.10.1995
+18.10.1995
+18.10.1995
+29.10.2014
+29.10.2014
+22.08.2001
+
+Entrée en vigueur
+01.01.1996
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.1993
+01.01.2009
+01.08.2020
+01.01.2002
+01.01.1993
+01.01.2009
+01.01.2015
+01.08.2020
+01.01.1993
+01.01.1996
+01.01.2006
+01.01.2009
+01.01.2015
+01.08.2020
+01.01.1996
+01.01.2006
+01.01.2015
+01.01.1996
+01.01.2002
+01.01.2002
+01.01.2015
+01.01.2002
+01.01.2015
+01.01.2002
+01.01.2015
+01.01.2002
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.2015
+01.01.2015
+01.01.2002
+
+Modification
+
+Référence ROB
+
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+modifié
+
+95-95 | 95-75
+14-105
+14-105
+14-105
+1993 d 254 | f 268
+08-122
+20-065
+01-60
+1993 d 254 | f 268
+08-122
+14-105
+20-065
+1993 d 254 | f 268
+95-95 | 95-75
+05-129
+08-125
+14-105
+20-065
+95-95 | 95-75
+05-129
+14-105
+95-95 | 95-75
+01-60
+01-60
+14-105
+01-60
+14-105
+01-60
+14-105
+01-60
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+14-105
+14-105
+01-60
+
+751.111.1
+
+32
+
+Elément
+
+Décision
+
+Art. 31 al. 1
 Art. 31 al. 1
 Art. 31 al. 1
 Titre 4.2
@@ -2790,211 +3039,21 @@ Art. 32 al. 1, b
 Art. 33
 Art. 33
 Art. 33a
-
-22.08.2001
-24.03.1993
-29.10.2008
-29.10.2014
-24.03.1993
-18.10.1995
-26.10.2005
-29.10.2008
-29.10.2014
-18.10.1995
-26.10.2005
-29.10.2014
-18.10.1995
-22.08.2001
-22.08.2001
-29.10.2014
-22.08.2001
-29.10.2014
-22.08.2001
-29.10.2014
-22.08.2001
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-18.10.1995
-29.10.2014
-29.10.2014
-22.08.2001
-24.03.1993
-29.10.2008
-22.08.2001
-29.10.2014
-18.10.1995
-18.10.1995
-18.10.1995
-22.08.2001
-26.02.1997
-
-Entrée en vigueur
-01.01.2002
-01.01.1993
-01.01.2009
-01.01.2015
-01.01.1993
-01.01.1996
-01.01.2006
-01.01.2009
-01.01.2015
-01.01.1996
-01.01.2006
-01.01.2015
-01.01.1996
-01.01.2002
-01.01.2002
-01.01.2015
-01.01.2002
-01.01.2015
-01.01.2002
-01.01.2015
-01.01.2002
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.2015
-01.01.2015
-01.01.2002
-01.01.1993
-01.01.2009
-01.01.2002
-01.01.2015
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.2002
-01.05.1997
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-
-01-60
-1993 d 254 | f 268
-08-122
-14-105
-1993 d 254 | f 268
-95-95 | 95-75
-05-129
-08-125
-14-105
-95-95 | 95-75
-05-129
-14-105
-95-95 | 95-75
-01-60
-01-60
-14-105
-01-60
-14-105
-01-60
-14-105
-01-60
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-14-105
-14-105
-01-60
-1993 d 254 | f 268
-08-122
-01-60
-14-105
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-01-60
-97-29
-
-33
-
-751.111.1
-
-Elément
-
-Décision
-
 Art. 33a al. 1
 Art. 33a al. 1, a
 Art. 33a al. 1, b
 Art. 33a al. 1, c
 Art. 33a al. 1, d
 Art. 33a al. 1, e
+Art. 33a al. 1, e
 Art. 33a al. 2
 Art. 33a al. 3
 Art. 33a al. 4
+Art. 33a al. 4
+Art. 33a al. 5
 Art. 33a al. 5
 Art. 35 al. 1
+Art. 35 al. 2
 Art. 35 al. 2
 Art. 35 al. 2
 Art. 36
@@ -3014,34 +3073,34 @@ Art. 44 al. 3, a
 Art. 44 al. 3, b
 Art. 46 al. 1
 Art. 46 al. 1
-Art. 46 al. 1
-Art. 46 al. 2
-Art. 46 al. 2
-Art. 46 al. 3
-Art. 46 al. 4
-Art. 46 al. 5
-Art. 46 al. 7
-Art. 49 al. 1
-Art. 52 al. 4
-Art. 52 al. 5
-Art. 53 al. 3
-Art. 57 al. 1
-Art. 57 al. 2
-Art. 60 al. 2
 
+24.03.1993
+29.10.2008
+24.06.2020
+22.08.2001
+29.10.2014
+18.10.1995
+18.10.1995
+18.10.1995
+22.08.2001
+26.02.1997
 29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
+24.06.2020
 29.10.2014
 29.10.2014
 29.10.2014
+24.06.2020
 29.10.2014
+24.06.2020
 22.08.2001
 24.03.1993
 29.10.2008
+24.06.2020
 18.10.1995
 22.08.2001
 22.08.2001
@@ -3059,35 +3118,35 @@ Art. 60 al. 2
 29.10.2008
 24.03.1993
 29.10.2008
-14.10.2009
-29.10.2008
-14.10.2009
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
 
 Entrée en vigueur
+01.01.1993
+01.01.2009
+01.08.2020
+01.01.2002
+01.01.2015
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.2002
+01.05.1997
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
+01.08.2020
 01.01.2015
 01.01.2015
 01.01.2015
+01.08.2020
 01.01.2015
+01.08.2020
 01.01.2002
 01.01.1993
 01.01.2009
+01.08.2020
 01.01.1996
 01.01.2002
 01.01.2002
@@ -3105,31 +3164,31 @@ Entrée en vigueur
 01.01.2009
 01.01.1993
 01.01.2009
-01.01.2010
-01.01.2009
-01.01.2010
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
 introduit
 introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3150,38 +3209,38 @@ titre modifié
 abrogé
 abrogé
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
 modifié
 modifié
 modifié
 modifié
 
+1993 d 254 | f 268
+08-122
+20-065
+01-60
+14-105
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+01-60
+97-29
 14-105
 14-105
 14-105
 14-105
 14-105
 14-105
+20-065
 14-105
 14-105
 14-105
+20-065
 14-105
+20-065
 01-60
 1993 d 254 | f 268
 08-122
+20-065
 95-95 | 95-75
 01-60
 01-60
@@ -3199,29 +3258,30 @@ modifié
 08-122
 1993 d 254 | f 268
 08-122
-09-119
-08-122
-09-119
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
+
+33
 
 751.111.1
-
-34
 
 Elément
 
 Décision
 
+Art. 46 al. 1
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 46 al. 4
+Art. 46 al. 5
+Art. 46 al. 7
+Art. 49 al. 1
+Art. 52 al. 4
+Art. 52 al. 5
+Art. 53 al. 3
+Art. 57 al. 1
+Art. 57 al. 2
+Art. 60 al. 2
 Art. 63 al. 1
 Annexe 1
 Annexe 1
@@ -3237,6 +3297,21 @@ Annexe 5
 Annexe 5
 Annexe 5
 
+14.10.2009
+24.06.2020
+29.10.2008
+14.10.2009
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
 15.12.1993
 18.10.1995
 24.06.2009
@@ -3253,6 +3328,21 @@ Annexe 5
 29.10.2014
 
 Entrée en vigueur
+01.01.2010
+01.08.2020
+01.01.2009
+01.01.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
 14.11.1990
 01.01.1996
 01.09.2009
@@ -3273,6 +3363,21 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 Contenu modifié
 Contenu modifié
 abrogé
@@ -3287,6 +3392,21 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+09-119
+20-065
+08-122
+09-119
+08-122
+08-122
+08-122
+08-122
+08-122
+08-122
+08-122
+08-122
+08-122
+08-122
+08-122
 1993 d 809 | f 847
 95-95 | 95-75
 09-71
