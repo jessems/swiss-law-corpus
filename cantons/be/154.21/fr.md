@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/125189/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2020)
+du 22.02.1995 (état au 01.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -1299,9 +1299,9 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
+01.01.2002
 01.01.2001
 01.08.2001
-01.01.2002
 01.01.2002
 01.01.2002
 01.01.2002
@@ -2567,8 +2567,8 @@ Entrée en vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2817,16 +2817,19 @@ Annexe 05A
 20.11.2019
 20.11.2019
 20.11.2019
+24.06.2020
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2020
 
 Annexe 05B
 Annexe 05C
 Annexe 05A
 Annexe 05C
+Annexe 04B
 
 Titre et contenu
 modifiés
@@ -2852,6 +2855,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 19-062
 19-062
@@ -2869,6 +2873,7 @@ Contenu modifié
 19-078
 19-084
 19-084
+20-066
 
 154.21
 
@@ -4009,7 +4014,7 @@ Annexe 04B
 Annexe 04B
 Annexe 04B
 Annexe 04B
-Annexe 05A
+Annexe 04B
 Annexe 05A
 Annexe 05A
 Annexe 05A
@@ -4028,6 +4033,7 @@ Annexe 05A
 04.09.2013
 03.09.2014
 03.09.2014
+24.06.2020
 20.12.1995
 29.05.1996
 28.04.1999
@@ -4039,7 +4045,6 @@ Annexe 05A
 17.09.2003
 01.03.2006
 25.10.2006
-12.08.2009
 
 01.11.2007
 01.01.2010
@@ -4047,6 +4052,7 @@ Annexe 05A
 01.01.2014
 01.01.2015
 01.01.2015
+01.08.2020
 01.03.1996
 01.08.1996
 01.07.1999
@@ -4058,7 +4064,6 @@ Annexe 05A
 01.01.2004
 01.06.2006
 01.01.2007
-01.01.2010
 
 Modification
 
@@ -4139,6 +4144,7 @@ Contenu modifié
 13-72
 14-77
 14-77
+20-066
 96-11
 96-41
 99-42
@@ -4150,7 +4156,6 @@ Contenu modifié
 03-88
 06-36
 06-115
-09-92
 
 154.21
 
@@ -4166,7 +4171,9 @@ Annexe 05A
 Annexe 05A
 Annexe 05A
 Annexe 05A
+Annexe 05A
 
+12.08.2009
 09.11.2011
 23.05.2012
 11.12.2013
@@ -4175,6 +4182,7 @@ Annexe 05A
 23.10.2019
 
 Entrée en vigueur
+01.01.2010
 01.01.2012
 01.08.2012
 01.03.2014
@@ -4222,7 +4230,6 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
-Annexe 06
 
 20.11.2019
 20.12.1995
@@ -4258,7 +4265,6 @@ Annexe 06
 27.11.2002
 20.10.2004
 27.04.2005
-30.06.2010
 
 01.01.2020
 01.03.1996
@@ -4294,12 +4300,12 @@ Annexe 06
 01.01.2003
 01.01.2005
 01.07.2005
-01.09.2010
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4343,8 +4349,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
+09-92
 11-134
 12-45
 14-15
@@ -4386,7 +4392,6 @@ Contenu modifié
 03-4
 04-86
 05-35
-10-60
 
 35
 
@@ -4400,6 +4405,7 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
+Annexe 06
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4420,6 +4426,7 @@ Annexe 07
 Annexe 07
 Annexe 07
 
+30.06.2010
 09.11.2011
 21.05.2014
 05.11.2014
@@ -4445,6 +4452,7 @@ Annexe 07
 23.10.2019
 
 Entrée en vigueur
+01.09.2010
 01.01.2012
 01.08.2014
 01.01.2015
@@ -4488,7 +4496,6 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 08
 
 17.09.1997
 21.01.1998
@@ -4509,7 +4516,6 @@ Annexe 08
 04.05.2011
 26.10.2011
 09.11.2011
-25.01.2012
 
 01.01.1998
 01.04.1998
@@ -4530,12 +4536,12 @@ Annexe 08
 01.08.2011
 01.01.2012
 01.01.2012
-01.04.2012
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4579,8 +4585,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
+10-60
 11-134
 14-52
 14-109
@@ -4623,7 +4629,6 @@ Contenu modifié
 11-44
 11-125
 11-134
-12-22
 
 154.21
 
@@ -4643,6 +4648,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4658,6 +4664,7 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+25.01.2012
 17.10.2012
 04.09.2013
 18.09.2013
@@ -4684,6 +4691,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.04.2012
 01.01.2013
 01.01.2014
 01.01.2014
@@ -4721,6 +4729,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -4738,6 +4747,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+12-22
 12-86
 13-72
 13-80
@@ -7413,7 +7423,7 @@ de la somme du décompte
 154.21-A4B
 
 Annexe 4B: Emoluments des bureaux du registre foncier
-(état au 01.01.2015)
+(état au 01.08.2020)
 
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
@@ -7431,13 +7441,12 @@ Points
 1.5.1
 1.5.2
 
+1.5.3
 1.6
 
 1.7
 1.7.1
 1.7.2
-
-1.8
 
 Dispositions générales
 Le bureau du registre foncier peut requérir une avance pour ses émoluments.
@@ -7445,40 +7454,49 @@ Outre les ayants droit, les autres parties au contrat répondent du paiement des
 Rejet et retrait
 Lors du rejet ou du retrait d'une affaire, un émolument est perçu pour toutes les prestations
 fournies. L'émolument afférant à la décision de rejet ou au traitement du retrait est calculé en
-fonction du temps employé. Il est de 100 points au moins.
+fonction du temps employé. Il est d’au moins
 Remaniement de plans
 Un émolument calculé en fonction du temps employé est perçu pour toute opération en rapport
-avec un remaniement de plans, et en particulier pour les travaux d'épuration. Il est de 300 points
-au moins.
+avec un remaniement de plans, et en particulier pour les travaux d'épuration. Il est d’au moins
 L'émolument perçu pour l'inscription d'un changement de propriété ou une autre inscription
 nouvelle en relation avec le remaniement de plans est régi par les chiffres 2 ss.
 Réduction d'émoluments
 Le bureau du registre foncier peut réduire l'émolument dû de manière équitable lorsqu'une opération est de nature à simplifier considérablement la tenue du registre ou en cas de forte disproportion par rapport à la prestation fournie.
-Lorsqu'une réquisition a pour effet de supprimer des inscriptions superflues dans le registre, 50
-points au plus sont crédités pour chaque servitude ou charge foncière radiée, pour autant que
-a l'inscription des autorisations de radiation soit requise dans le cadre d'une affaire soumise à
-émolument;
-b les autorisations de radiation ne soient matériellement pas en rapport avec l'affaire soumise à
-émolument et que
-c les radiations soient effectivement opérées lors du traitement de l'affaire soumise à émolument.
+Lorsqu'une réquisition a pour effet de supprimer des inscriptions superflues dans le registre, un
+crédit est prévu pour chaque servitude ou charge foncière radiée, pour autant
+a que l'inscription des autorisations de radiation soit requise dans le cadre d'une affaire soumise
+à émolument;
+b que les autorisations de radiation ne découlent pas de la disparition matérielle de la servitude,
+que les radiations d’usufruit ou de droit d’habitation n’aient pas lieu à la suite d’une renonciation
+et
+c que les radiations soient effectivement opérées lors du traitement de l'affaire soumise à émolument.
 Le montant crédité correspond au plus à celui de l'émolument calculé pour l'affaire en question.
+Lorsque les requêtes sont effectuées par voie électronique, le bureau du registre foncier réduit
+de 20 pour cent l’émolument dû.
 Exonération d'émoluments
 Aucun émolument n'est perçu pour la radiation d'inscriptions, d'annotations ou de mentions, la
 radiation au registre des créanciers et toutes les opérations relatives au registre foncier s'y rapportant directement.
 Réquisition personnelle
 Un émolument calculé en fonction du temps employé est perçu pour la réception et l'examen de
-l'affaire en cas de réquisition personnelle. Il est de 100 points au moins.
+l'affaire en cas de réquisition personnelle. Il est d’au moins
 En cas de réquisition personnelle, l'émolument perçu pour la vérification de l'identité et de la
 capacité civile des requérants est, pour chaque signature à contrôler, de
-En cas de signature collective, l'émolument est perçu pour chaque signature apposée.
-Opérations effectuées dans plusieurs bureaux du registre foncier
 
+100
+
+300
+
+- 50
+
+100
 20
 
 2
 
 154.21-A4B
 Points
+
+1.8
 
 1.9
 
@@ -7501,12 +7519,14 @@ Points
 3.1.4
 3.2
 
+En cas de signature collective, l'émolument est perçu pour chaque signature apposée.
+Opérations effectuées dans plusieurs bureaux du registre foncier
 Lorsqu'une affaire doit être traitée par plus d'un bureau du registre foncier, chaque bureau perçoit ses propres émoluments.
 Documents établis sur place par les clients
-Les bureaux du registre foncier peuvent autoriser des clients à établir eux-mêmes sur place des
-extraits de feuillets d'immeubles non légalisés et à imprimer d'autres documents du registre
-foncier informatisé à partir des appareils désignés à cet effet. Les émoluments sont régis par le
-chiffre 4.
+Les bureaux du registre foncier peuvent autoriser des clients et clientes à établir en personne
+sur place des extraits de feuillets d'immeubles non légalisés et à imprimer d'autres documents
+du registre foncier informatisé à partir des appareils désignés à cet effet. Les émoluments sont
+régis par le chiffre 4.
 Multiplicité des possibilités de traitement
 Si une demande adressée au bureau du registre foncier peut être traitée de plusieurs manières
 en vue de son inscription dans le grand livre, le bureau doit opter pour la démarche occasionnant les émoluments les moins élevés pour le client ou la cliente.
@@ -7541,8 +7561,6 @@ sont directement liées ne sont pas soumises à émolument.
 Servitudes et charges foncières
 L'émolument perçu pour l'inscription ou la modification d'une servitude ou d'une charge foncière
 est,
-a pour l'établissement ou la modification d'une relation juridique (données d'en-tête) dans le
-registre foncier, de
 
 100
 50
@@ -7557,8 +7575,6 @@ registre foncier, de
 100
 20
 
-100
-
 3
 
 154.21-A4B
@@ -7572,7 +7588,6 @@ Points
 3.3.3
 
 3.3.4
-
 3.3.5
 
 3.3.6
@@ -7580,10 +7595,8 @@ Points
 
 3.5
 
-4.
-
-1
-
+a pour l'établissement ou la modification d'une servitude ou charge foncière dans le registre
+foncier ou pour tout complément apporté, de
 b pour chaque fonds servant ou dominant et pour chaque ayant droit dans le ou les groupes de
 relations, de
 Le nombre des immeubles et celui des personnes formant un ou plusieurs groupes de relations
@@ -7599,14 +7612,15 @@ L'émolument perçu pour la modification d'un droit de gage (augmentation du mon
 ou du taux d'intérêt maximum, modification des clauses portant sur l'intérêt et sur l'amortissement, transformation en un autre type de gage, etc.) est de
 Si plusieurs modifications d'un droit de gage sont demandées simultanément sur la base du
 même acte, l'émolument ne sera perçu qu'une seule fois.
+Aucun émolument n'est perçu pour la transformation de cédules hypothécaires sur papier en
+cédules hypothécaires de registre lorsqu’elle a été requise dans le cadre d'une affaire soumise à
+émolument et que les deux opérations ont pu être traitées dans le registre foncier.
 L'émolument perçu pour la modification de l'objet du droit de gage immobilier (répartition, extension, dégrèvement, changement de case hypothécaire, etc.) est,
 a pour un immeuble, de
 b pour chaque autre immeuble, en sus, de
 Si plusieurs modifications concernant un droit de gage sont demandées simultanément sur la
-base dumême acte, l'émolument ne sera perçu qu'une seule fois.
-L'émolument perçu pour des changements de rang, etc., est,
-a pour chaque droit de gage immobilier, de
-b pour chaque immeuble dans le périmètre concerné, en sus, de
+base du même acte, l'émolument ne sera perçu qu'une seule fois.
+…
 L'émolument perçu pour l'inscription ou la modification d'un droit de créancier est, par droit de
 gage, de
 L'émolument comprend le montant dû pour la délivrance du nouveau titre de gage ainsi que pour
@@ -7615,20 +7629,16 @@ Aucun émolument n'est perçu pour l'inscription, la modification ou la radiatio
 références concernant des droits de gage.
 Annotations et mentions
 L'émolument perçu pour l'inscription ou la modification d'une annotation ou d'une mention est
-a pour l'établissement ou la modification d'une relation juridique (données d'en-tête) dans le
-registre foncier, de
+a pour l'établissement ou la modification d'une annotation ou mention dans le registre foncier ou
+pour tout complément apporté, de
 b pour chaque fonds servant ou dominant et pour chaque ayant droit dans le ou les groupes de
 relations, de
 Le nombre des immeubles et celui des personnes formant un ou plusieurs groupes de relations
 recommence à zéro pour chaque fonds servant. Une même personne n'est cependant comptée
 qu'une fois dans une relation juridique.
 Dépendance d'immeubles
-L'émolument perçu pour la création, la modification et la suppression de dépendances d'immeubles (art. 32 de l'ordonnance du Conseil fédéral du 22 février 1910 sur le registre foncier
-[ORF] 1) est, par immeuble concerné, de
-Extraits et renseignements
 
-RS 211.432.1
-
+100
 10
 
 100
@@ -7638,13 +7648,9 @@ RS 211.432.1
 20
 10
 
-20
-10
 30
 
 50
-10
-
 10
 
 4
@@ -7652,7 +7658,16 @@ RS 211.432.1
 154.21-A4B
 Points
 
+L'émolument perçu pour la création, la modification et la suppression de dépendances d'immeubles (art. 95 de l'ordonnance fédérale du 23 septembre 2011 sur le registre foncier [ORF]1)
+est, par immeuble concerné, de
+3.6
+L'émolument perçu pour des changements de rang est,
+a pour chaque inscription, de
+b pour chaque immeuble dans le périmètre concerné, en sus, de
+4.
+Extraits et renseignements
 L'émolument perçu pour des extraits ou extraits partiels non légalisés du grand livre est, pour le
+4.1
 premier immeuble, de
 Si des extraits sont commandés simultanément pour plusieurs immeubles, l'émolument perçu
 pour l'extrait du grand livre concernant chaque immeuble supplémentaire du ou de la même
@@ -7677,7 +7692,7 @@ ments mentionnés aux chiffres 4.1 à 4.3 sont majorés d'un supplément unique 
 de
 L'émolument perçu pour le traitement de demandes préalables est calculé en fonction du temps
 4.5
-employé. Il est d'au moins
+employé. Les émoluments inférieurs à 100 points ne sont pas perçus (art. 28, al. 2 OEmo).
 4.6
 Emolument pour l'établissement de listes de droits de gage
 4.6.1 Sur papier
@@ -7688,26 +7703,23 @@ L'émolument maximum perçu par liste de droits de gage est de
 a Emolument de base, de
 b Temps requis pour l'établissement du support de données par demi-heure (entamée)
 L'émolument maximum perçu par liste de droits de gage est de
+L'émolument perçu pour un extrait des enregistrements liés aux accès conformément à
+4.7
+l’article 30, alinéa 2 ORF est calculé en fonction du temps employé. Il est d'au moins
 5.
 Attestations, légalisations, cédules hypothécaires et autres opérations
 Le bureau du registre foncier atteste sur demande les inscriptions au grand livre et leurs modifi5.1
-cations (art. 25, al. 5 ORF).
+cations (art. 93 ORF).
 L'émolument perçu pour une attestation d'inscription est de
-Si la légalisation d'extraits ou de copies de pièces justificatives est demandée, l'émolument
-5.2
-mentionné au chiffre 4 est majoré, par commande, d'un supplément de
-L'émolument perçu pour la délivrance d'un titre (délivrance d'un premier titre lors de la constitution d'un droit de gage, délivrance d'un nouveau titre en cas de modification du droit de gage, ou
-5.3
-au sens de l'art. 64, al. 3 ORF, ou encore suite à la réunion ou au scindement de cédules hypothécaires, ainsi que remplacement d'un titre annulé par le ou la juge) est de
-L'émolument perçu pour des communications standardisées telles que des avis aux créanciers
-5.4
-lors de mutations ou en cas d'épuration est, pour chaque communication prescrite, de
-L'émolument perçu pour la correspondance est calculé en fonction du temps employé. Il est d'au
-5.5
-moins
-Aucun émolument n'est perçu pour les avis de mutation et les autres communications aux com5.6
-munes et aux géomètres conservateurs.
-4.1
+
+1
+
+RS 211.432.1
+
+10
+
+20
+10
 
 20
 10
@@ -7718,7 +7730,6 @@ munes et aux géomètres conservateurs.
 1
 100
 20
-50
 
 200
 10
@@ -7726,20 +7737,22 @@ munes et aux géomètres conservateurs.
 200
 50
 500
+200
 
 20
-20
-
-20
-
-20
-50
 
 5
 
 154.21-A4B
 Points
 
+5.2
+
+5.3
+
+5.4
+5.5
+5.6
 6.
 6.1
 
@@ -7752,9 +7765,18 @@ Points
 
 1
 
+Si la légalisation d'extraits ou de copies de pièces justificatives est demandée, l'émolument
+mentionné au chiffre 4 est majoré, par commande, d'un supplément de
+L'émolument perçu pour la délivrance d'un titre (délivrance d'un premier titre lors de la constitution d'un droit de gage, délivrance d'un nouveau titre en cas de modification du droit de gage, ou
+au sens de l'article 152, alinéa 2 ORF, ou encore suite à la réunion ou au scindement de cédules
+hypothécaires, ainsi que remplacement d'un titre annulé par le ou la juge) est de
+L'émolument perçu pour des communications standardisées telles que des avis aux créanciers
+lors de mutations ou en cas d'épuration est, pour chaque communication prescrite, de
+L'émolument perçu pour la correspondance est calculé en fonction du temps employé. Il est d'au
+moins
+Aucun émolument n'est perçu pour les avis de mutation et les autres communications aux communes et aux géomètres conservateurs.
 Sursis et remise d'impôts sur les mutations conformément aux articles 11a, 11b, 17, 17a
-1
-et 17b de la loi du 18 mars 1992 concernant les impôts sur les mutations (LIMu)
+et 17b de la loi du 18 mars 1992 concernant les impôts sur les mutations (LIMu)1
 L'émolument perçu pour le traitement d'une demande de sursis conforme à la loi, l'examen des
 conditions du sursis, l'octroi du sursis et de la remise d'impôt lorsque les conditions ne sont pas
 contestées (art. 17a, al. 2 LIMu) est de
@@ -7771,9 +7793,16 @@ L'émolument est dû en plus de celui prévu au chiffre 6.1.
 Si le bureau du registre foncier doit exiger des documents supplémentaires, procéder à des
 recherches ou prendre des mesures qui ne font pas l'objet d'une tarification spéciale au chiffre 6,
 il convient de percevoir pour ces tâches des émoluments conformément aux chiffres 1 à 5 supra.
-Pour l'hypothèque légale (art. 11a, al. 5 LIMu) en particulier, les émoluments sont perçus conformément au chiffre 3.3 supra. Si de tels émoluments ne sont pas prévus, l'émolument se calcule en fonction du temps employé. Il est de 100 points au moins.
+Pour l'hypothèque légale (art. 11a, al. 5 LIMu) en particulier, les émoluments sont perçus conformément au chiffre 3.3 supra. Si de tels émoluments ne sont pas prévus, l'émolument se calcule en fonction du temps employé. Il est d’au moins
 
 RSB 215.326.2
+
+20
+
+20
+
+20
+50
 
 350
 
@@ -7781,6 +7810,8 @@ RSB 215.326.2
 
 150
 300
+
+100
 
 1
 
