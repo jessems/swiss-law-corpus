@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "412.102"
 title: "Verordnung über die Schul- bzw. Studiengelder und die Gebühren im Berufsbildungswesen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/72813/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189631/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14409"
 format: "pdf"
 ---
@@ -22,7 +22,6 @@ Einführungsgesetz zum Berufsbildungsgesetz vom 28. November
 2006,
 verordnet:
 §1
-1
 Für Lernende in arbeitsbegleitenden Berufsvorbereitungslehrgän- Lehrgänge zur
 gen ohne Vorlehrvertrag und für Lernende in vollzeitlichen Berufs- Vorbereitung
 vorbereitungslehrgängen wird bei ausserkantonalem Wohnsitz – auf die berufliche Grundbilvorbehältlich einer anwendbaren interkantonalen Vereinbarung – ein dung
@@ -38,6 +37,7 @@ Härtefällen auf begründetes Gesuch hin ganz oder teilweise erlassen.
 Schuljahr folgende Gebühren erhoben:
 a) von Lernenden in vollzeitlichen Berufsvorbereitungslehrgängen:
 Fr. 900.-;
+1
 
 Amtsblatt 2019, S. 509
 Schaffhauser Rechtsbuch 1997
@@ -57,7 +57,8 @@ c) von Lernenden mit Vorlehrvertrag: Fr. 200.- pro Wochenschultag.
 a) Ersatz von Schüler- oder Lernendenausweisen: pro Ausweis
 Fr. 20.-;
 b) Erstellen von Duplikaten von Semester- oder Schlusszeugnissen: pro Zeugnis Fr. 20.-.
-6 Die zuständige Schulleitung kann die Gebühren gemäss Abs. 3 bis
+6
+Die zuständige Schulleitung kann die Gebühren gemäss Abs. 3 bis
 5 in finanziellen Härtefällen oder bei Vorliegen ausserordentlicher
 Umstände auf begründetes Gesuch hin ganz oder teilweise erlassen.
 §2
@@ -97,21 +98,22 @@ V über Schulgelder und Gebühren im Berufsbildungswesen
 
 e) Abmeldung von vollzeitlichen BM2-Lehrgängen nach erfolgter
 Anmeldung: Fr. 150.-.
-5 Die zuständige Schulleitung kann die Gebühren gemäss Abs. 2 bis
+5
+Die zuständige Schulleitung kann die Gebühren gemäss Abs. 2 bis
 4 in finanziellen Härtefällen oder bei Vorliegen ausserordentlicher
 Umstände auf begründetes Gesuch hin ganz oder teilweise erlassen.
 §3
-1 Von Lernenden gemäss Art. 32 der Verordnung über die BerufsbilBerufsabdung (BBV) erhebt die Abteilung Berufsbildung für die Zulassung schluss für
+Von Lernenden gemäss Art. 32 der Verordnung über die Berufsbil- Berufsabdung (BBV) erhebt die Abteilung Berufsbildung für die Zulassung schluss für
 Erwachsene
 zum Qualifikationsverfahren eine Gebühr von Fr. 250.-.
 2 Lernenden gemäss Art. 32 BBV mit ausserkantonalem Wohnsitz
 wird vorbehältlich einer anwendbaren interkantonalen Vereinbarung
 ein Schulgeld von Fr. 200.- pro Semesterlektion in Rechnung gestellt. In finanziellen Härtefällen kann die zuständige Schulleitung
 das Schulgeld auf begründetes Gesuch hin ganz oder teilweise erlassen.
+1
 
 §4
-1 Die Abteilung Berufsbildung legt jährlich die berufsspezifischen
-QualifikationsPrüfungspauschalen, bestehend aus den Raum- und Materialkos- verfahren in der
+Die Abteilung Berufsbildung legt jährlich die berufsspezifischen QualifikationsPrüfungspauschalen, bestehend aus den Raum- und Materialkos- verfahren in der
 ten, fest. Bei der Festlegung der Prüfungspauschalen wird ausser- beruflichen
 Grundbildung
 ordentlichen Abweichungen Rechnung getragen. Die Rechnungsstellung erfolgt jeweils spätestens im Oktober nach erfolgter Prüfung.
@@ -123,10 +125,12 @@ Expertenhonorare und Administrativgebühren in Rechnung gestellt.
 a) verspätete Abmeldung vom Qualifikationsverfahren: Fr. 200.-;
 b) verspätet eingereichte Gesuche um Nachteilsausgleich für das
 Qualifikationsverfahren: Fr. 200.-.
-5 Die Dienststelle Mittelschul- und Berufsbildung kann die Gebühren
+5
+Die Dienststelle Mittelschul- und Berufsbildung kann die Gebühren
 gemäss Abs. 2 bis 4 in finanziellen Härtefällen oder bei Vorliegen
 ausserordentlicher Umstände auf begründetes Gesuch hin ganz
 oder teilweise erlassen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -145,7 +149,8 @@ sich für Studierende mit Wohnsitz in der Schweiz nach den über
 mehrere Jahre gemittelten Vollkosten abzüglich der ordentlichen
 Kantonsbeiträge gemäss Interkantonaler Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV). Die
 zuständige Aufsichtskommission legt die Höhe der konkret zu entrichtenden Beiträge in einem Reglement fest.
-2 Zusätzliche Gebühren werden erhoben für:
+2
+Zusätzliche Gebühren werden erhoben für:
 a) Erstellen von Duplikaten von Semesterzeugnissen: pro Zeugnis
 Fr. 20.-;
 b) Erstellen von Duplikaten von Notenausweisen: pro Ausweis
@@ -171,13 +176,14 @@ Dienstleistungen
 
 4
 
-1 Die Dienststelle Mittelschul- und Berufsbildung erhebt Gebühren
+Die Dienststelle Mittelschul- und Berufsbildung erhebt Gebühren
 für Dienstleistungen gemäss Abs. 2. Die Gebühren werden pauschal
 oder nach Aufwand mit einem Ansatz von Fr. 100.- pro Stunde festgelegt.
 2 Gebühren werden erhoben für:
 a) Erstellen von Duplikaten von Fähigkeitszeugnissen (EFZ), Berufsattesten (EBA) und Notenausweisen: pro Ausweis Fr. 50.- ;
 b) Neuerstellung von Fähigkeitszeugnissen (EFZ), Berufsattesten
 (EBA) und Notenausweisen aufgrund von nicht ordentlich gemeldeten Änderungen: pro Ausweis Fr. 50.-;
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -198,28 +204,50 @@ weiteren, nicht mehr existierenden berufsbildenden Lehrgängen:
 nach Aufwand, mindestens Fr. 100.-, maximal Fr. 500.-.
 3 Die Dienststelle Mittelschul- und Berufsbildung kann die Gebühren
 in finanziellen Härtefällen oder bei Vorliegen ausserordentlicher Umstände auf begründetes Gesuch hin ganz oder teilweise erlassen.
+§ 7a 2)
+1 Für den Erlass von Verfügungen bei Disziplinarmassnahmen nach
+Disziplinar§§ 25a und 25b der Verordnung zum Einführungsgesetz zum Be- massnahmen
+rufsbildungsgesetz werden Gebühren nach dem Zeit- und Arbeitsaufwand in der Höhe von Fr. 20.- bis Fr. 200.- erhoben.
+2
+Betreffend Verzicht auf Gebühren oder deren Erlass und Stundung
+gelten die Bestimmungen der Verordnung über die Gebühren im
+kantonalen Verwaltungsverfahren (Verwaltungsgebührenverordnung).
+
 §8
 1 Entscheide der Dienststelle Mittelschul- und Berufsbildung, der AbRechtspflege
 teilung Berufsbildung sowie einer zuständigen Schulleitung sind
 beim Erziehungsdepartement und solche des Erziehungsdepartements beim Regierungsrat mit Rekurs anfechtbar.
-2
-Im Übrigen richten sich Verfahren und Rechtsmittel nach Art. 52 ff.
+2 Im Übrigen richten sich Verfahren und Rechtsmittel nach Art. 52 ff.
 des Einführungsgesetzes zum Berufsbildungsgesetz.
 
 §9
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über Aufhebung bisdie Schul bzw. Studiengelder und die Gebühren im Berufsbildungs- herigen Rechts
 wesen vom 10. Juli 2007 aufgehoben.
-§ 10
-1 Diese Verordnung tritt am 1. August 2019 in Kraft.
-Inkrafttreten
-2
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-
-Fussnoten:
-1) Amtsblatt 2019, S. 509.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2021
 
 5
+
+412.102
+
+V über Schulgelder und Gebühren im Berufsbildungswesen
+
+§ 10
+Inkrafttreten
+
+Diese Verordnung tritt am 1. August 2019 in Kraft.
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+
+1
+2
+
+Fussnoten:
+1) Amtsblatt 2019, S. 509.
+2) Eingefügt durch RRB vom 5. Mai 2020, in Kraft getreten am
+1. August 2020 (Amtsblatt 2020, S. 715).
+
+6
+
+Schaffhauser Rechtsbuch 1997
