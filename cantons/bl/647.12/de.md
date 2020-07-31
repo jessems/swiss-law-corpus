@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/183050/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. August 2019)
+Vom 13. Mai 2003 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -342,12 +342,13 @@ Stellenplan
 1
 Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende
 Stellenprozente zur Verfügung:
-a.
-Berufsfachschulen Liestal, Münchenstein und Muttenz
-je 240 %;
+a. * Berufsfachschulen für Gesundheit Münchenstein
+240 %;
+abis. * Berufsbildungszentrum Baselland
+480 %;
+*
 b.
-Berufsfachschule Muttenz für die Führung der Kantonalen
-Techniker / innenschule für Informatik (KTSI)
+Berufsbildungszentrum Baselland für die Führung der Höheren Fachschule für Informations- und Kommunikationstechnologie (hf ict)
 30 %;
 c.
 Gymnasien Muttenz, Münchenstein, Oberwil
@@ -392,7 +393,6 @@ Lohneinreihung
 1
 Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
 werden je nach Ausbildung in die Lohnklasse 10 oder 11 eingereiht.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -1622,6 +1622,36 @@ aufgehoben
 
 GS 2017.025
 
+03.12.2019
+
+01.08.2020
+
+§ 16 Abs. 1, lit. a.
+
+geändert
+
+GS 2019.073
+
+03.12.2019
+
+01.08.2020
+
+§ 16 Abs. 1, lit. abis.
+
+eingefügt
+
+GS 2019.073
+
+03.12.2019
+
+01.08.2020
+
+§ 16 Abs. 1, lit. b.
+
+geändert
+
+GS 2019.073
+
 28.01.2020
 
 01.08.2019
@@ -2188,6 +2218,36 @@ totalrevidiert
 
 GS 37.71
 
+§ 16 Abs. 1, lit. a.
+
+03.12.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.073
+
+§ 16 Abs. 1, lit. abis.
+
+03.12.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.073
+
+§ 16 Abs. 1, lit. b.
+
+03.12.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.073
+
 § 17
 
 09.02.2010
@@ -2458,6 +2518,23 @@ eingefügt
 
 GS 37.21
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32d
 
 04.04.2017
@@ -2487,23 +2564,6 @@ GS 37.1118
 geändert
 
 GS 2017.025
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-19
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 32d Abs. 1, lit. a.
 
