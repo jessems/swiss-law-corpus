@@ -3,13 +3,11 @@ jurisdiction: "SH"
 number: "416.011"
 title: "Verordnung betreffend die Ausrichtung von Stipendien und Studiendarlehen"
 lang: "de"
-version: "2018-02-28"
-source: "https://www.lexfind.ch/tolv/70715/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14007"
 format: "pdf"
 ---
-
-Stipendienverordnung
 
 416.011
 
@@ -31,24 +29,22 @@ Allgemeine Grundsätze
 tragssystem. Die Höhe der Ausbildungsbeiträge ergibt sich aufgrund zur Bemessung
 eines Voranschlags, in welchem die Ausbildungs- und Lebenshal- von Ausbildungsbeiträgen
 tungskosten den zumutbaren Eigenleistungen der gesuchstellenden
-Person und allfällligen Leistungen Dritter gegenübergestellt werden.
+Person und allfälligen Leistungen Dritter gegenübergestellt werden. 5)
 2 Die Bemessung der Ausbildungsbeiträge gilt jeweils für ein Ausbildungsjahr und basiert auf den Verhältnissen zu Beginn der jeweiligen Bemessungsperiode.
-3
-Der ermittelte Ausbildungsbeitrag wird jeweils auf die nächsten
+3 Der ermittelte Ausbildungsbeitrag wird jeweils auf die nächsten
 Fr. 100.– aufgerundet.
 
 §2
 Führen mehrere Ausbildungswege zum Ziel, wird für die Bemes- Weitere
 sung der Beiträge in der Regel auf die kostengünstigste Ausbildung Grundsätze
 abgestellt.
-2
-Die Ansätze gemäss dieser Verordnung gelten für Vollzeitausbildungen pro Ausbildungsjahr.
+2 Die Ansätze gemäss dieser Verordnung gelten für Vollzeitausbildungen pro Ausbildungsjahr.
 1
 
 Amtsblatt 2018, S. 327
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 1
 
@@ -69,10 +65,11 @@ Partnerin und gemeinsamen Kindern im selben Haushalt lebt;
 oder
 c) aufgrund anderer konkreter Umstände von einer engen und dauerhaften Beziehung auszugehen ist, der in ihrer Wirkung eheähnlichen Charakter zukommt.
 
-§3
+§ 3 5)
 Auskunftspflicht
 
-Die Gemeindesteuerämter erteilen der für den Vollzug dieser Verordnung zuständigen Dienststelle Auskunft über sämtliche für die Ermittlung von Ausbildungsbeiträgen notwendigen Steuerdaten gemäss den aktuellsten Veranlagungsmitteilungen für die Kantonsund Gemeindesteuern.
+Kann die gesuchstellende Person die Steuerveranlagung oder -faktoren ihrer Eltern nicht selber beschaffen, fordert die zuständige
+Dienststelle die Eltern direkt auf, die betreffenden Unterlagen einzureichen unter Androhung, im Weigerungsfall die erforderlichen Auskünfte gestützt auf § 19 des Stipendiendekretes direkt bei den Steuerbehörden einzuholen.
 
 2.
 
@@ -83,12 +80,12 @@ Bemessungsart
 
 2
 
-1 Die Höhe des Stipendiums ergibt sich aus der Differenz zwischen
+Die Höhe des Stipendiums ergibt sich aus der Differenz zwischen
 den anerkannten Ausbildungs- und Lebenshaltungskosten und den
-zumutbaren Eigenleistungen der gesuchstellenden Person sowie
-der zumutbaren Elternleistung.
+zumutbaren Eigenleistungen der gesuchstellenden Person, der zumutbaren Elternleistung sowie allfälligen Leistungen Dritter. 5)
 2 Vorbehalten bleiben die Höchstansätze für Stipendien gemäss §
 14 des Dekrets über die Erteilung von Stipendien und Studiendarlehen vom 19. Februar 2018 (Stipendiendekret).
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -99,8 +96,8 @@ Stipendienverordnung
 2.1. Anerkannte Ausbildungs- und
 Lebenshaltungskosten
 §5
-Ausbildungskosten können jährlich in folgender Höhe anerkannt Anerkannte
-Ausbildungswerden:
+Ausbildungskosten können pro Ausbildungsjahr in folgender Höhe Anerkannte
+Ausbildungsanerkannt werden: 5)
 kosten
 a) Schulgeld/Semestergebühren: tatsächliche Kosten, höchstens
 Fr. 10'500.–. Nicht berücksichtigt werden Auslagen für freiwillige
@@ -119,25 +116,26 @@ Kosten der öffentlichen Verkehrsmittel in der preisgünstigsten
 Variante, höchstens die Kosten für ein Generalabonnement 2.
 Klasse.
 §6
+1
 Die anerkannten ausbildungsbedingten und allgemeinen Lebens- Anerkannte
 haltungskosten der gesuchstellenden Person setzen sich aus einem Lebenshaltungskosten
 Grundbetrag und Zuschlägen zusammen.
-2 Der jährliche Grundbetrag beträgt:
-a) im Haushalt der Eltern bzw. eines Elternteils: Fr. 8'000.–;
-b) im eigenen Haushalt: Fr. 15'000.–;
-c) für Alleinerziehende im eigenen Haushalt: Fr. 25'000.–;
-d) im eigenen Haushalt mit Partner bzw. Partnerin: Fr. 30'000.–.
+5)
+2
+Der jährliche Grundbetrag beträgt:
+a) im Haushalt der Eltern bzw. eines Elternteils: Fr. 9'000.–;
+b) im eigenen Haushalt bzw. für Alleinerziehende im Haushalt der
+Eltern bzw. eines Elternteils: Fr. 16'000.–;
+c) für Alleinerziehende im eigenen Haushalt: Fr. 27'000.–;
+d) im eigenen Haushalt mit Partner bzw. Partnerin: Fr. 35'000.–.
 3 Der Grundbetrag für den eigenen Haushalt wird angerechnet, wenn
 eine der nachfolgenden Voraussetzungen erfüllt ist:
-a) der Ort der Ausbildungsstätte vom Wohnort der Eltern bzw. eines
-Elternteils nicht innerhalb von 60 Minuten mit den öffentlichen
-Verkehrsmitteln erreicht werden kann. Für gesuchstellende Personen mit Elternwohnsitz in Schaffhausen, Neuhausen am
-Rheinfall, Beringen oder Thayngen, deren Ausbildungsort Zürich
-1
+a) der Ort der Ausbildungsstätte kann vom Wohnort der Eltern bzw.
+eines Elternteils nicht innerhalb von 60 Minuten mit den öffentlichen Verkehrsmitteln erreicht werden. Für gesuchstellende Personen mit Elternwohnsitz in Schaffhausen, Neuhausen am
 
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 3
 
@@ -145,13 +143,15 @@ Schaffhauser Rechtsbuch 1997
 
 Stipendienverordnung
 
+Rheinfall, Beringen oder Thayngen, deren Ausbildungsort Zürich
 oder Winterthur ist, wird in der Regel nur der Grundbetrag von
-Fr. 8'000.–anerkannt;
+Fr. 9'000.– anerkannt; 5)
 b) die gesuchstellende Person nach Abschluss einer ersten berufsbefähigenden Ausbildung während mindestens zwei Jahren
 durch eigene Erwerbstätigkeit finanziell unabhängig von den Eltern bzw. der Sozialhilfe war;
 c) die gesuchstellende Person ohne Eltern in der Schweiz lebt;
 d) nachweislich gesundheitliche oder familiäre Gründe die Unterkunft bei den Eltern unzumutbar machen.
-4 Für gesuchstellende Personen, die für den Unterhalt von Kindern
+4
+Für gesuchstellende Personen, die für den Unterhalt von Kindern
 im eigenen Haushalt aufkommen müssen, werden zusätzliche Lebenshaltungskosten von Fr. 4'000.– pro Kind angerechnet.
 
 2.2. Eigenleistungen der gesuchstellenden
@@ -160,7 +160,7 @@ Person
 Zumutbare Eigenleistungen
 
 Die zumutbaren Eigenleistungen der gesuchstellenden Person ergeben sich aus
-a) den Einkünften gemäss § 8 f. plus
+a) den Einkünften gemäss § 8 und § 9 zuzüglich 5)
 b) dem anrechenbaren Vermögen gemäss § 10.
 §8
 
@@ -175,7 +175,7 @@ werden folgende Beträge vorausgesetzt:
 a) für Lernende in Vollzeitausbildungen ohne Einkünfte aus dem
 Ausbildungsverhältnis auf der Sekundarstufe II: pauschal
 Fr. 2'000.–;
-b) für Lernende in Ausbildungen mit Einkünften aus dem Ausbildungsverhältnis auf der Sekundarstufe II: jährliches Bruttoeinkommen abzüglich eines Freibetrags von Fr. 1'700.–, im Minimum Fr. 2'000.–;
+b) für Lernende in Ausbildungen mit Einkünften aus dem Ausbildungsverhältnis auf der Sekundarstufe II: jährliches Bruttoeinkommen abzüglich eines Freibetrags von Fr. 2'500.–, im Minimum Fr. 2'000.–; 5)
 c) für Absolventinnen und Absolventen in Vollzeitausbildungen
 ohne Einkünfte aus dem Ausbildungsverhältnis auf der Tertiärstufe: pauschal Fr. 6'000.–;
 d) für Absolventinnen und Absolventen in Ausbildungen mit Einkünften aus dem Ausbildungsverhältnis auf der Tertiärstufe: jährliches Bruttoeinkommen abzüglich eines Freibetrags von
@@ -187,41 +187,44 @@ Stipendienverordnung
 
 416.011
 
-e) für auszubildende Personen, welche eine erste berufsbefähigende Ausbildung abgeschlossen haben und während mindestens zwei Jahren erwerbstätig waren: pauschal Fr. 7'000.–.
+e) für auszubildende Personen, welche eine erste berufsbefähigende Ausbildung abgeschlossen haben und während mindestens zwei Jahren erwerbstätig waren: pauschal Fr. 6'000.–. 5)
 2 Bei Teilzeitausbildungen wird als Einkunft ein minimales jährliches
 Einkommen vorausgesetzt. Dieses errechnet sich folgendermassen:
-12 mal Fr. 3'500.– mal potentielles Arbeitspensum neben der Ausbildung.
+Zwölf mal Fr. 3'500.– mal zumutbares Arbeitspensum neben der
+Ausbildung, abzüglich eines Freibetrags von Fr. 2'500.–. 5)
 3 Den Einkünften werden übrige Beiträge Dritter 3) ebenfalls angerechnet.
 4 Die Beträge können in Härtefällen auf begründetes Gesuch hin herabgesetzt oder ganz erlassen werden.
-§9
+§ 9 5)
 Vom jährlichen, tatsächlichen oder zumutbaren Nettoeinkommen Einkünfte des
 des Partners bzw. der Partnerin der gesuchstellenden Person wer- Partners oder
-den Fr. 20'000.– als Freibetrag zugestanden. Der diesen Betrag der Partnerin
+den Fr. 20'000.– als Freibetrag zugestanden. Das diesen Betrag der Partnerin
 übersteigende Nettoeinkommen des Partners bzw. der Partnerin
 wird der gesuchstellenden Person vollumfänglich als Einkunft angerechnet.
 § 10
-1 Der gesuchstellenden Person wird das eigene Vermögen sowie
-Anrechenbares
+Der gesuchstellenden Person wird das eigene Vermögen sowie Anrechenbares
 das Vermögen ihres etwaigen Partners bzw. ihrer etwaigen Partne- Vermögen
 rin nach Abzug der Freibeträge gemäss Abs. 2 vollumfänglich angerechnet. Massgebend ist das Reinvermögen nach Veranlagung für
 die Kantons- und Gemeindesteuern jener Steuerperiode, die dem
 Kalenderjahr vorangeht, in dem die Bemessungsperiode beginnt.
-2 Der Freibetrag beträgt:
+2
+Der Freibetrag beträgt:
 a) Fr. 10'000.– für die gesuchstellende Person;
 b) Fr. 10'000.– zusätzlich für den etwaigen Partner bzw. die etwaige
 Partnerin;
 c) Fr. 10'000.– zusätzlich für jedes Kind im Haushalt, zu dessen Unterhalt die gesuchstellende Person verpflichtet ist.
-3 Ein zwischenzeitlicher Vermögensverzehr wird auf begründetes
+3
+Ein zwischenzeitlicher Vermögensverzehr wird auf begründetes
 Gesuch hin angerechnet, wenn er in engem Zusammenhang mit der
 Ausbildung steht oder durch andere relevante und nachvollziehbare
 Gründe belegt werden kann.
 4 Das anrechenbare Vermögen der gesuchstellenden Person wird
 auf die verbleibenden, ordentlichen Ausbildungsjahre verteilt und
 den Eigenleistungen zugerechnet.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 5
 
@@ -242,7 +245,8 @@ werden auf der Grundlage ihres steuerrechtlichen Reineinkommens
 und Reinvermögens bestimmt. Massgebend ist die Veranlagung für
 die Kantons- und Gemeindesteuern jener Steuerperiode, die dem
 Kalenderjahr vorangeht, in dem die Bemessungsperiode beginnt.
-2 Bei steuerlich getrennt erfassten Eltern im gemeinsamen Haushalt
+2
+Bei steuerlich getrennt erfassten Eltern im gemeinsamen Haushalt
 werden ihre anrechenbaren Einkommen und Vermögen jeweils zusammengerechnet. Bei steuerlich getrennt erfassten Eltern in örtlich
 separaten Haushalten erfolgt die Bemessung der zumutbaren Elternleistung getrennt.
 3 Bei Eltern mit Wohnsitz im Ausland können das anrechenbare Einkommen und Vermögen ermessensweise festgesetzt werden.
@@ -252,12 +256,14 @@ separaten Haushalten erfolgt die Bemessung der zumutbaren Elternleistung getrenn
 Massgebender
 Basisbetrag
 
-1 Der Basisbetrag zur Bemessung der zumutbaren Elternleistung
+Der Basisbetrag zur Bemessung der zumutbaren Elternleistung
 ergibt sich aus
-a) dem anrechenbaren elterlichen Einkommen gemäss § 13 plus
+a) dem anrechenbaren elterlichen Einkommen gemäss § 13 zuzüglich 5)
 b) 10 % des anrechenbaren elterlichen Vermögens gemäss § 14.
-2 Der gemäss Abs. 1 berechnete Basisbetrag wird auf die nächsten
+2
+Der gemäss Abs. 1 berechnete Basisbetrag wird auf die nächsten
 Fr. 1'000.– auf- oder abgerundet.
+1
 
 § 13
 Anrechenbares
@@ -313,7 +319,7 @@ kann;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2019
+1/2021
 
 7
 
@@ -328,26 +334,26 @@ Bemessungsart
 Die Höhe des möglichen Darlehens ergibt sich aus der Differenz
 zwischen den anerkannten Ausbildungs- und Lebenshaltungskosten
 sowie den zumutbaren Eigenleistungen der gesuchstellenden Person.
-2 Für zusätzliche Lebenshaltungskosten kann in aussergewöhnlichen Fällen ein Zuschlag von höchstens 10 % des Grundbetrags
-gemäss § 6 Abs. 2 angerechnet werden.
-3 Vorbehalten bleiben die Höchstansätze für Darlehen gemäss § 14
+2 Für Lebenshaltungskosten wird ein Zuschlag von höchstens 25 %
+des Grundbetrags gemäss § 6 Abs. 2 angerechnet. 5)
+3
+Vorbehalten bleiben die Höchstansätze für Darlehen gemäss § 14
 des Stipendiendekrets.
 1
 
 4.
 
-Schlussbestimmungen
-
-§ 18
 Vollzug
-
-Für den Vollzug dieser Verordnung ist die Dienststelle Mittelschulund Berufsbildung zuständig.
-§ 19
 
 Übergangsbestimmungen
 
 Inkrafttreten
 
+Schlussbestimmungen
+
+§ 18
+Für den Vollzug dieser Verordnung ist die Dienststelle Mittelschulund Berufsbildung zuständig.
+§ 19
 Die nach bisherigem Recht zugesprochenen Ausbildungsbeiträge
 sind auf Beginn einer neuen Bemessungsperiode den Bestimmungen dieser Verordnung anzupassen.
 § 20
@@ -364,6 +370,8 @@ weiteres Arbeitsmaterial.
 3) Insbesondere Renten, Ergänzungsleistungen, Versicherungsleistungen,
 Alimente.
 4) Amtsblatt 2018, S. 327.
+5) Fassung gemäss RRB vom 23. Juni 2020, in Kraft getreten am 1. August
+2020 (Amtsblatt 2020, S. 988).
 
 8
 
@@ -881,8 +889,9 @@ Stipendienverordnung
 
 40'500
 
-Bei einem massgebenden Basisbetrag von über Fr. 120'000.– erhöht sich die
-zumutbare Elternleistung um Fr. 600.– je weitere Fr. 1'000.– Basisbetrag.
+Bei einem massgebenden Basisbetrag von über Fr. 120'000.–
+erhöht sich die zumutbare Elternleistung um Fr. 600.– je weitere
+Fr. 1'000.– Basisbetrag.
 
 10
 
