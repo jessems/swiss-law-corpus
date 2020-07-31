@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/210782/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/215256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 311.311
 Regionales Schulabkommen Zentralschweiz
 (RSZ)
-vom 19. Mai 2011 (Stand 1. August 2017)
+vom 19. Mai 2011 (Stand 1. August 2020)
 Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden
 und Zug treffen folgendes Abkommen:
 1 Allgemeine Bestimmungen
@@ -443,25 +443,25 @@ Begleitung bei Attestausbildungen *
 …
 
 Berufsfachschulen:
-1'300.–
+…
 Validierungsverfahren,
-Teilpauschale I
+Teilpauschale I *
 
-Berufsfachschulvereinbarung
+…
 
 Berufsfachschulen:
-1'000.–
+…
 Validierungsverfahren,
-Teilpauschale II
+Teilpauschale II *
 
-Berufsfachschulvereinbarung
+…
 
 Berufsfachschulen:
-5'000.–
+…
 Validierungsverfahren,
-Teilpauschale III
+Teilpauschale III *
 
-Berufsfachschulvereinbarung
+…
 
 3
 
@@ -612,11 +612,38 @@ Wohnsitzregelung"
 A 2017, 500; A 2018,
 441
 
+14.02.2020 01.08.2020
+
+Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale I"
+
+aufgehoben 2022-013
+
+14.02.2020 01.08.2020
+
+Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale II"
+
+aufgehoben 2022-013
+
 10
 
 Fundstelle
 
 aufgehoben A 2015, 778
+
+311.311
+Beschluss Inkrafttreten Element
+
+Änderung
+
+14.02.2020 01.08.2020
+
+aufgehoben 2022-013
+
+Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Validierungsverfahren, Teilpauschale III"
+
+Fundstelle
+
+11
 
 311.311
 
@@ -638,6 +665,21 @@ Art. A1-1 Abs. 2, Tabelle, 14.02.2014 01.08.2014
 Fachlich-individuelle Begleitung bei Attestausbildungen"
 
 aufgehoben -
+
+Art. A1-1 Abs. 2, Tabelle, 14.02.2020 01.08.2020
+"Berufsfachschulen: Validierungsverfahren, Teilpauschale I"
+
+aufgehoben 2022-013
+
+Art. A1-1 Abs. 2, Tabelle, 14.02.2020 01.08.2020
+"Berufsfachschulen: Validierungsverfahren, Teilpauschale II"
+
+aufgehoben 2022-013
+
+Art. A1-1 Abs. 2, Tabelle, 14.02.2020 01.08.2020
+"Berufsfachschulen: Validierungsverfahren, Teilpauschale III"
+
+aufgehoben 2022-013
 
 Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
 "Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag
@@ -674,6 +716,15 @@ Art. A1-1 Abs. 3, Tabelle, 10.02.2015 01.08.2015
 
 aufgehoben A 2015, 778
 
+12
+
+311.311
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
 "Pädagogische Hochschulen Luzern und Zug:
 Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je
@@ -684,21 +735,13 @@ geändert
 
 A 2017, 500; A 2018, 441
 
-11
-
-311.311
-Element
-
-Beschluss Inkrafttreten Änderung
-
 Art. A1-1 Abs. 3, Tabelle, 06.03.2017 01.08.2017
 "Pädagogische Hochschulen Luzern und Zug:
 Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je
 ECTS-Punkt" / "Anwendbare Wohnsitzregelung"
 
-12
-
 geändert
 
-Fundstelle
 A 2017, 500; A 2018, 441
+
+13
