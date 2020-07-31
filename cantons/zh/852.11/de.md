@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.11"
 title: "Kinder- und Jugendhilfeverordnung"
 lang: "de"
-version: "2018-06-01"
-source: "https://zh.odat.ch/cc/852.11-101.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/852.11-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22679"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,15 +18,15 @@ Der Regierungsrat beschliesst:
 
 # A. Allgemeines
 
-###### § 1 Gegenstand
+###### § 1[^3] Gegenstand
 
-Diese Verordnung regelt den Vollzug des Kinder- und Jugendhilfegesetzes vom 14. März 2011 (KJHG)[^3] mit Ausnahme der §§ 21–27 (finanzielle Leistungen) und der §§ 28–34 (sonderpädagogische Massnahmen).
+Diese Verordnung regelt den Vollzug des Kinder- und Jugendhilfegesetzes vom 14. März 2011 (KJHG)[^4] mit Ausnahme der §§ 18–18 f (familienergänzende Betreuung), der §§ 21–27 (finanzielle Leistungen) und der §§ 29–34 (sonderpädagogische Massnahmen).
 
 ###### § 2 Vollzug
 
 Das Amt für Jugend und Berufsberatung (Amt) vollzieht die Verordnung, soweit nicht Gemeinden oder Dritte zuständig sind.
 
-# B. Organisation
+# B. Organisation und Leistungen[^3]
 
 ###### § 3 Geschäfts- und Jugendhilfestellen
 
@@ -56,6 +56,39 @@ Das Amt für Jugend und Berufsberatung (Amt) vollzieht die Verordnung, soweit ni
 
 <sup>4</sup> Das Amt führt das Sekretariat der Jugendhilfekommission.
 
+###### § 5a[^5] Aufträge von Kindes- und Erwachsenenschutzbehörden (KESB) gemäss § 17 lit. b, c und f KJHG – a. Leistungskatalog gesetzliche Mandate
+
+Die Jugendhilfestellen übernehmen die folgenden Beistandschaften und Vormundschaften (gesetzliche Mandate):
+
+- a. Beistandschaften gemäss Art. 306 Abs. 2 ZGB[^6],
+- b. Beistandschaften gemäss Art. 308 Abs. 1 ZGB,
+- c. Beistandschaften gemäss Art. 308 Abs. 2 ZGB,
+- d. Beistandschaften gemäss Art. 325 ZGB,
+- e. Vormundschaften gemäss Art. 327 a ZGB.
+
+###### § 5b[^5] b. Leistungskatalog Abklärungen und weitere Aufträge der KESB
+
+<sup>1</sup> Die Jugendhilfestellen führen Abklärungen gemäss Art. 446 Abs. 2 ZGB durch
+
+- a. bei Verdacht auf Kindeswohlgefährdung,
+- b. im Hinblick auf die Regelung der elterlichen Sorge, der Obhut, des persönlichen Verkehrs oder der Betreuungsanteile.
+
+<sup>2</sup> Die Jugendhilfestellen
+
+- a. überwachen Ermahnungen und Weisungen gemäss Art. 273 Abs. 2 und 307 Abs. 3 ZGB,
+- b. beraten nicht miteinander verheiratete Eltern vor der Abgabe der Erklärung über die gemeinsame elterliche Sorge gemäss Art. 298 a Abs. 3 ZGB,
+- c. führen Anhörungen von Kindern gemäss Art. 314 a ZGB durch.
+
+###### § 5c[^5] c. Auftragserfüllung
+
+<sup>1</sup> Die Jugendhilfestelle meldet der KESB auf schriftliche oder elektronische Anfrage und nach Vorlage aller erforderlichen Informationen innert längstens fünf Arbeitstagen eine geeignete Person für die Erfüllung der Aufgaben gemäss §§ 5 a und 5 b.
+
+<sup>2</sup> Nach Abschluss des gesetzlichen Mandats übermitteln die Jugendhilfestellen an sie gerichtete Gesuche um Informationszugang zu Mandatsakten mit den Akten an die zuständige KESB.
+
+###### § 5d[^5] d. Leistungsumfang
+
+Der Regierungsrat legt zur Berechnung der personellen Mittel für die Erfüllung der Aufträge der KESB durch die Jugendhilfestellen den durchschnittlichen Jahresaufwand für die Führung eines Mandats bzw. einer Abklärung fest.
+
 # C. Finanzierung
 
 ###### § 6 Gemeindebeiträge – a. Anrechenbare Kosten
@@ -70,7 +103,7 @@ Zu den Kosten der kantonalen Jugendhilfestellen gemäss § 35 in Verbindung mit 
 
 <sup>3</sup> Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindebeiträge ist der Einwohnerbestand massgebend, den das statistische Amt per 31. Dezember des Vorjahres erhoben hat.
 
-###### § 8[^4] Ausgabenkompetenz
+###### § 8[^7] Ausgabenkompetenz
 
 <sup>1</sup> Das Amt entscheidet im Rahmen der Ausgabenkompetenzen des Regierungsrates endgültig über die Abgeltung
 
@@ -82,9 +115,9 @@ Zu den Kosten der kantonalen Jugendhilfestellen gemäss § 35 in Verbindung mit 
 
 <sup>3</sup> Es kann Pauschalen ausrichten.
 
-###### § 9 Kostenanteil an die Gemeinden
+###### § 9 Kostenanteile
 
-<sup>1</sup> Das Amt berechnet die Kostenanteile gemäss § 39 KJHG und richtet diese aus. Für die Berechnung der Kosten gilt § 6 sinngemäss.
+<sup>1</sup> Das Amt berechnet die Kostenanteile gemäss § 39 KJHG und richtet diese aus.[^3]
 
 <sup>2</sup> Das Amt teilt den Gemeinden den voraussichtlichen Kostenanteil für das Folgejahr bis 30. Juni mit.
 
@@ -96,46 +129,39 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 
 ###### § 11 Revision
 
-<sup>1</sup> Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe der zuständigen Kindes- und Erwachsenenschutzbehörde.[^5]
+<sup>1</sup> Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe der zuständigen Kindes- und Erwachsenenschutzbehörde.[^8]
 
 <sup>2</sup> Verwaltet eine Jugendhilfestelle treuhänderisch Mittel von Dritten, bestimmen diese, wer die Prüfung ihrer Rechnungen vorzunehmen hat.
 
 # D. Gebühren
 
-*Gebührenrahmen*
+*Gebühren*
 
-| § 12. <sup>1</sup>Die Gebühren betragen für: a.<sup>[^5]</sup> Gutachten und Berichte im Auftrag von Gerichten oder Kindes- und Erwachsenenschutzbehörden, pro Stunde Aufwand | Fr. 100 bis 200 |
+| § 12.<sup>[^3]</sup> Die Gebühren betragen für: |  |
 |---|---|
-| b.<sup>[^5]</sup> Anhörung von Kindern im Auftrag von Gerichten oder Kindes- und Erwachsenenschutzbehörden: |  |
-| 1. bis zu einem Aufwand von drei Stunden, pauschal | Fr. 300 bis 600 |
-| 2. pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
-| c. Konflikt- und Scheidungsberatungen bei Paaren mit Kindern, pro Stunde Aufwand | Fr. 100 bis 200 |
-| d. Erarbeitung von Unterhaltsverträgen und Elternvereinbarungen bei mehr als fünf Stunden Zeitaufwand, pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
-| e. Begleitung bei der Ausübung von Besuchsrechten, pro Tag | Fr. 30 bis 70 |
-| f. vorübergehende Betreuung von Kindern und weitere Hilfestellungen zugunsten von Familien vor Ort, pro Stunde Aufwand | bis Fr. 30 |
-| g. Teilnahme an Elternbildungsveranstaltungen, pro Veranstaltungsstunde bis | Fr. 30 |
-| h. Abklärungen und Berichte in Adoptionsverfahren: |  |
-| 1. bis zu einem Aufwand von 20 Stunden, pauschal | Fr. 2000 bis 4000 |
-| 2. pro zusätzliche Stunde Aufwand | Fr. 100 bis 200 |
-
-- i. Abklärungen und Berichte in Adoptionsverfahren bei Stiefkinderadoptionen:
-  - 1. bis zu einem Aufwand von zehn Stunden Fr. 1000 bis 2000
-  - 2. pro zusätzliche Stunde Aufwand Fr. 100 bis 200
-- j. Eignungsbescheinigungen und Bewilligungen in Adoptionsverfahren, pauschal Fr. 300 bis 700
-- k. Nachlassregelungen in Erbschaftsfällen bei Nachlässen von über Fr. 50 000, pro Stunde Aufwand Fr. 100 bis 300
-- l. Erteilung und Erneuerung von Bewilligungen gemäss § 32 KJHG, pauschal Fr. 200 bis 800
-
-<sup>2</sup> Das Amt legt den Gebührentarif fest.
+| a. Gutachten und Berichte im Auftrag von KESB oder Gerichten | Fr. 130 pro Stunde Aufwand, |
+| b. Anhörungen von Kindern im Auftrag von KESB oder Gerichten | Fr. 130 pro Stunde Aufwand, |
+| c. die vorübergehende Betreuung von Kindern vor Ort bei notfall- bedingter Abwesenheit der Eltern | Fr. 30 pro Stunde Aufwand, |
+| d. die Beratung beim Erarbeiten von Unterhaltsverträgen und Elternvereinbarungen | Fr. 130 pro zusätzliche Stunde, |
+| falls der Zeitaufwand die folgenden Grenzen übersteigt: |  |
+| 1. Beratung für ein gemeinsames Kind: | 10 Stunden, |
+| 2. Beratung für zwei gemeinsame Kinder: 15 | Stunden, |
+| 3. Beratung für drei oder mehr gemeinsame Kinder: 20 | Stunden, |
+| e. Abklärungen und Berichte in Adoptionsverfahren | Fr. 130 pro Stunde Aufwand, |
+| f. Eignungsbescheinigungen und Bewilligungen in Adoptionsverfahren | Fr. 500, |
+| g. die Beratung gemäss § 14 b KJHG | Fr. 130 pro Stunde, |
+| h. die Erteilung und Erneuerung von Bewilligungen gemäss § 18 b KJHG | Fr. 500, |
+| i. die Erteilung und Erneuerung von Bewilligungen gemäss § 32 KJHG | Fr. 300. |
 
 ###### § 13 Einkommens- und vermögensabhängige Gebühren
 
-<sup>1</sup> Die Gebühren gemäss § 12 Abs. 1 lit. c–f werden gegenüber Eltern, deren steuerbares Vermögen Fr. 100 000 nicht übersteigt, wie folgt ermässigt:
+<sup>1</sup> Die Gebühren gemäss § 12 Abs. 1 lit. c–d werden gegenüber Eltern, deren steuerbares Vermögen Fr. 100 000 nicht übersteigt, wie folgt ermässigt:[^3]
 
 | Steuerbares Einkommen: | Ermässigung: |
 |---|---|
-| bis Fr. 30 400 | 60% |
-| ab Fr. 30 500–47 500 | 30% |
-| ab Fr. 47 600–61 000 | 15% |
+| bis Fr. 30 400 | 80% |
+| ab Fr. 30 500–47 500 | 60% |
+| ab Fr. 47 600–61 000 | 40% |
 
 <sup>2</sup> Ist ein Elternteil allein gebührenpflichtig, ist für die Ermässigung sein steuerbares Einkommen und Vermögen massgebend. Sind beide Elternteile gebührenpflichtig, ist je die Summe ihrer steuerbaren Einkommen und ihrer steuerbaren Vermögen massgebend. Leben sie nicht in einem gemeinsamen Haushalt, ist die Hälfte dieser Summe massgebend.
 
@@ -143,20 +169,21 @@ Das Amt entscheidet im Rahmen seiner Ausgabenkompetenzen über die Ausrichtung v
 
 <sup>4</sup> Bei erheblichen Veränderungen der finanziellen Verhältnisse kann von der Berücksichtigung der Einkommens- und Vermögensverhältnisse gemäss Abs. 1 abgewichen werden.
 
-###### § 14 Weitere Bestimmungen
+###### § 14[^3] Weitere Bestimmungen
 
 <sup>1</sup> Gebührenpflichtige Stellen und Personen werden vor dem Leistungsbezug auf die Gebührenpflicht aufmerksam gemacht.
 
 <sup>2</sup> Bei einer Beratung wird mindestens eine volle Stunde verrechnet. Ab der zweiten Beratungsstunde werden angebrochene Viertelstunden aufgerundet und die Gebühren anteilmässig festgesetzt.
 
-<sup>3</sup> Meldet sich jemand weniger als 24 Stunden vor einem Termin ab, wird eine Stunde in Rechnung gestellt. Bei Terminen für die Begleitung bei der Ausübung von Besuchsrechten muss die Abmeldung spätestens 72 Stunden vor Öffnung des Besuchstreffs erfolgen. Andernfalls wird die Gebühr für den ganzen Tag in Rechnung gestellt.
+<sup>3</sup> Meldet sich jemand weniger als 24 Stunden vor einem Termin ab, wird eine Stunde in Rechnung gestellt.
 
-<sup>4</sup> Meldet sich jemand nach Anmeldeschluss von einer Veranstaltung ab, ist die volle Gebühr geschuldet.
-
-<sup>5</sup> Auf die Erhebung von Gebühren kann verzichtet werden, wenn jemand aus wichtigen Gründen verhindert ist und die Beratungs- oder Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
+<sup>4</sup> Auf die Erhebung von Gebühren kann verzichtet werden, wenn jemand aus wichtigen Gründen verhindert ist und die Beratungsstelle umgehend darüber in Kenntnis setzt.
 
 [^1]: OS 66, 1003; Begründung siehe ABl 2011, 3592.
 [^2]: Inkrafttreten: 1. Januar 2012 (ABl 2011, 3592).
-[^3]: LS 852.1.
-[^4]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 171; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
-[^5]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^3]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 381; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^4]: LS 852.1.
+[^5]: Eingefügt durch RRB vom 27. Mai 2020 (OS 75, 381; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^6]: SR 210.
+[^7]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 171; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
+[^8]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
