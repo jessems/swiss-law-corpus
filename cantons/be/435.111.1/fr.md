@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/189203/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/202015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (ODFOP)
-du 06.04.2006 (état au 01.06.2020)
+du 06.04.2006 (état au 01.08.2020)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 141 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP) 1),
@@ -113,8 +113,7 @@ a le niveau linguistique A2 à l'oral et à l'écrit selon le CECR et
 e*
 
 est très motivé à suivre l’enseignement et à accéder à une formation professionnelle.
-f* …
-g* …
+f–g * …
 2
 Si les candidats et les candidates remplissant les conditions d'admission
 sont plus nombreux que les places disponibles, l'admission s'effectue selon
@@ -161,16 +160,16 @@ Conditions d'admission pour l'APF et l'APP plus *
 1
 Est admis en APF ou en APP plus quiconque *
 a*
+b
 
 a, en règle générale, achevé la scolarité obligatoire et est âgé de 25 ans
 au plus;
+ne possède pas de diplôme du degré secondaire II;
 
 435.111.1
 
 4
 
-b
-ne possède pas de diplôme du degré secondaire II;
 b1 * dispose d'un niveau linguistique suffisant;
 c
 a participé activement au processus de choix professionnel;
@@ -210,27 +209,24 @@ de terminer leur scolarité obligatoire;
 c * au Case management Formation professionnelle de l’Orientation professionnelle et personnelle pour toutes les autres admissions.
 2b
 La direction de l'école professionnelle statue par voie de décision sur l'admission. *
-3
+3–3a
 
 …*
 
-3a
 4
-
-…*
 
 La décision d'admission autorise à suivre les cours dans l'année scolaire qui
 suit.
-
-5
-
-435.111.1
-
 Art. 4a *
 Evaluation finale
 1
 L'évaluation finale de l'API et de l'APF porte sur les compétences des élèves
 dans les différentes disciplines et sur leurs compétences transversales. *
+
+5
+
+435.111.1
+
 2
 
 L'évaluation finale de l'APP plus porte sur les compétences des élèves dans
@@ -279,16 +275,16 @@ La direction d'école statue par voie de décision sur l'admission. *
 Si les candidats et les candidates remplissant les conditions d'admission sont
 plus nombreux que les places disponibles, l'admission s'effectue en fonction de
 la date à laquelle le contrat de préapprentissage est parvenu à l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle. *
-
-435.111.1
-
-6
-
 Art. 4e *
 Evaluation finale
 1
 L'évaluation finale du préapprentissage porte sur les compétences des élèves
 dans les domaines de formation générale et sur leurs compétences transversales.
+
+435.111.1
+
+6
+
 2
 
 Si moins de 75 pour cent des cours de préapprentissage ont été suivis, seule
@@ -932,45 +928,13 @@ Dans des cas motivés, la direction d’école peut autoriser des exceptions aux
 alinéas 2 à 4.
 
 2.4.3 … *
-Art. 33a *
-
-…
-
-Art. 33b *
+Art. 33a–33i *
 
 …
 
 435.111.1
 
 18
-
-Art. 33c *
-
-…
-
-Art. 33d *
-
-…
-
-Art. 33e *
-
-…
-
-Art. 33f *
-
-…
-
-Art. 33g *
-
-…
-
-Art. 33h *
-
-…
-
-Art. 33i *
-
-…
 
 2.4a Ecoles moyennes d’informatique *
 Art. 33k * Admission
@@ -1001,11 +965,6 @@ Art. 33l * Limites d’âge
 1
 Sont admis dans une école moyenne d’informatique les candidats et les candidates qui n’ont pas encore 18 ans révolus le 30 avril de l’année durant laquelle ils ou elles souhaitent être admis dans la première année de formation
 de l’école moyenne d’informatique.
-
-19
-
-435.111.1
-
 Art. 33m * Examen d’aptitude
 1
 L'examen d'aptitude porte sur les connaissances de base en informatique, la
@@ -1017,13 +976,17 @@ la note 4,0.
 Art. 33n *
 1
 …*
+1a
 
 Examen d'admission
 
-1a
-
 L'examen d'admission porte sur les disciplines suivantes et la durée des
 épreuves est fixée comme suit: *
+
+19
+
+435.111.1
+
 Discipline
 
 Durée de l'examen écrit
@@ -1075,11 +1038,6 @@ Art. 33p * Admission
 1
 La direction d’école statue par voie de décision sur l’admission et notifie sa
 décision en y joignant le relevé des notes. *
-
-435.111.1
-
-20
-
 2
 
 La décision d’admission autorise à suivre les cours dans l’année scolaire qui
@@ -1099,6 +1057,11 @@ Est définitivement admis quiconque remplit les conditions de promotion prévues
 2
 
 Si les conditions de promotion ne sont pas remplies, l’exclusion est prononcée.
+
+435.111.1
+
+20
+
 3
 
 Dans des cas motivés, la direction d’école peut prolonger l’admission provisoire d’un semestre.
@@ -1138,11 +1101,6 @@ Art. 33s * Promotion provisoire, non-promotion, répétition et exclusion
 Quiconque ne remplit pas les conditions de promotion à la fin du semestre est
 promu provisoirement. Une telle promotion est possible pour la dernière fois au
 plus tard six mois avant la fin de la formation.
-
-21
-
-435.111.1
-
 2
 
 Quiconque ne remplit pas les conditions de promotion n’est pas promu et doit
@@ -1159,6 +1117,11 @@ exclu des cours.
 
 Dans des cas motivés, la direction d’école peut autoriser des exceptions aux
 alinéas 2 à 4.
+
+21
+
+435.111.1
+
 Art. 33t * Procédure de qualification et examen de maturité professionnelle
 1
 La procédure de qualification pour l’obtention du certificat fédéral de capacité
@@ -1178,21 +1141,15 @@ Admission sans examen à la MP 1 *
 1
 Est admis sans examen en MP 1 quiconque, *
 a*
-b*
 
 dans la partie germanophone du canton, a été admis définitivement dans
 un gymnase ou une ECG;
-dans la partie germanophone du canton, à la fin du premier semestre de
+b * dans la partie germanophone du canton, à la fin du premier semestre de
 la troisième année du degré secondaire I, est jugé apte, en ce qui
 concerne les compétences (niveau Sekundarschule) et l'attitude face au
 travail et à l'apprentissage en allemand, en français, en mathématiques et
 dans la discipline Natur-Mensch-Mitwelt, à suivre l'enseignement de MP,
 l’évaluation se faisant en appliquant par analogie les dispositions régissant la recommandation pour la fréquentation de la filière gymnasiale figurant dans la législation sur les écoles moyennes;
-
-435.111.1
-
-22
-
 b1 * a été admis définitivement à la formation gymnasiale bilingue allemandfrançais dans un gymnase des régions Bienne-Seeland et Bienne-Jura
 bernois;
 c * dans la partie francophone du canton, fréquente une «section préparant
@@ -1205,6 +1162,11 @@ obligatoire juge l'aptitude du candidat ou de la candidate à suivre l'enseignem
 Si le candidat ou la candidate n'est pas admise sans examen, le représentant
 légal ou la représentante légale peut l'inscrire à l'examen d'admission en
 MP 1. *
+
+435.111.1
+
+22
+
 4
 
 L'admission à la MP orientation Arts visuels et arts appliqués suppose la réussite d'un examen d'aptitude. *
@@ -1233,11 +1195,6 @@ Dans la partie francophone du canton, est admis sans examen à une formation de 
 promotion de la section préparant à une école de maturité (section p) à la fin
 du premier semestre de la troisième année du degré secondaire I fréquentée
 dans une école publique. *
-
-23
-
-435.111.1
-
 2
 
 Dans la partie francophone du canton, est admis sans examen à une formation de quatre ans dans une EC avec MP quiconque totalise au minimum le
@@ -1257,6 +1214,11 @@ français, allemand et mathématiques: *
 3
 Si le nombre d'élèves pouvant être admis sans examen à une formation de
 trois ans dans une EC avec MP est supérieur au nombre de places disponibles, l'école organise un examen d'admission pour tous les candidats et candidates.
+
+23
+
+435.111.1
+
 4
 
 Si le nombre d'élèves pouvant être admis sans examen à une formation de
@@ -1279,11 +1241,6 @@ sont remplies. *
 2
 
 Au moment de l’évaluation, l’élève doit avoir fréquenté l’école privée concernée pendant au moins les trois derniers semestres.
-
-435.111.1
-
-24
-
 Art. 37
 
 Examen d’admission
@@ -1311,6 +1268,11 @@ peuvent être dispensés de l’examen en deuxième langue nationale. *
 
 Pour l'admission en MP orientation Arts visuels et arts appliqués, un examen
 d’aptitude est organisé en plus en éducation visuelle et manuelle. *
+
+435.111.1
+
+24
+
 Art. 38
 2. Programme d’examen
 1
@@ -1335,11 +1297,6 @@ Art. 40 *
 4. Durée des examens
 1
 La durée des examens est fixée comme suit: *
-
-25
-
-435.111.1
-
 Discipline
 
 Durée de l'examen écrit *
@@ -1383,9 +1340,12 @@ Art. 41 *
 5. Pondération des notes
 1
 Les notes de l'examen d'admission sont pondérées comme suit:
+
+25
 Orientation
 de MP
 
+435.111.1
 1re langue na- 2e langue nationale
 tionale
 
@@ -1414,11 +1374,27 @@ Nature, paysage et alimentation
 
 1
 
-1
-
 2
 
 …
+
+1
+
+435.111.1
+
+26
+
+Orientation
+de MP
+
+1re langue na- 2e langue nationale
+tionale
+
+Anglais
+
+Mathématiques
+
+Education visuelle et manuelle *
 
 Economie et
 services, type
@@ -1471,10 +1447,6 @@ Santé et social 1
 
 …
 
-435.111.1
-
-26
-
 Art. 42 *
 6. Réussite de l’examen
 1
@@ -1508,10 +1480,14 @@ décision en y joignant le relevé des notes. *
 
 La décision prise sur la base d'un examen ou de la procédure de recommandation autorise à démarrer les cours *
 a*
-b*
 
 dans l’année scolaire qui suit si elle concerne l'admission à une EC avec
 MP;
+
+27
+b*
+
+435.111.1
 dans les deux années qui suivent si elle concerne l'admission à la MP 1.
 
 2.6.2 Admission à l'enseignement de maturité professionnelle pour les
@@ -1522,11 +1498,6 @@ Admission sans examen
 Est admis sans examen en MP orientation Economie et services, type «économie» quiconque obtient une moyenne d'au moins 4,8 au cinquième semestre
 de la formation professionnelle initiale menant au CFC d'employé de commerce/employée de commerce (profil E) en tenant compte des branches suivantes: allemand, français, anglais et économie et société (compte double). La
 note du quatrième semestre compte si une langue n'est plus enseignée au cin quième semestre. *
-
-27
-
-435.111.1
-
 2
 
 Est admis sans examen en MP 2 d'une autre orientation quiconque possède
@@ -1598,6 +1569,28 @@ sage et alimentation
 
 …
 
+435.111.1
+
+28
+
+Orientation 1re langue
+de MP
+nationale
+
+2e langue
+nationale
+
+Anglais
+
+Mathématiques
+
+Economie
+et société
+
+Education
+visuelle et
+manuelle *
+
 Economie et 1
 services,
 type économie
@@ -1656,10 +1649,6 @@ cial
 
 L’examen d’admission est régi par l’article 42. *
 
-435.111.1
-
-28
-
 4
 
 Les candidates et les candidates qui ne résident pas en Suisse depuis plus
@@ -1698,6 +1687,17 @@ Anglais
 
 45 minutes
 
+29
+
+435.111.1
+
+Branche
+
+MP 2 orientation Economie
+et services, type «économie» *
+
+Autres orientations de MP 2 *
+
 Mathématiques
 
 –
@@ -1730,11 +1730,6 @@ L'admission en MP est toujours provisoire pour un semestre. *
 
 Au surplus, la procédure est régie par les dispositions relatives à l'admission
 en MP 1. *
-
-29
-
-435.111.1
-
 Art. 49a * Procédure d’admission en cas de demande trop importante
 1
 Si la demande de places de formation dans les filières qui mènent à une maturité professionnelle multilingue est supérieure à l’offre, l’admission se fait
@@ -1749,6 +1744,15 @@ Art. 50 *
 1
 En MP 1, la promotion est régie par l'article 17, alinéas 4 et 5, lettre a de l'ordonnance fédérale du 24 juin 2009 sur la maturité professionnelle fédérale
 (OMPr)1). *
+
+1)
+
+RS 412.103.1
+
+435.111.1
+
+30
+
 2
 
 Les branches comptant pour la promotion sont définies dans le plan d'études
@@ -1775,20 +1779,8 @@ Admission
 Est admis à l'examen de MP quiconque
 a*
 
-1)
-2)
-
 assiste à au moins 80 pour cent des cours en MP dans chacune des disciplines jusqu’à la fin de l’attribution des notes et
-
-RS 412.103.1
-https://www.sbfi.admin.ch/sbfi/fr/home/themes/l-espace-suisse-de-formation/maturite/maturiteprofessionnelle.html
-
-435.111.1
-
-30
-
 b
-
 a rendu un travail interdisciplinaire centré sur un projet (TIP) acceptable et
 dans les délais.
 2
@@ -1808,6 +1800,14 @@ Branches, durée des examens et publicité des examens
 Les dispositions relatives aux branches d'examen et à la durée des examens
 pour les différentes orientations de MP ainsi qu’à la maturité professionnelle
 multilingue figurent dans le PEC MP. *
+2)
+
+https://www.sbfi.admin.ch/sbfi/fr/home/themes/l-espace-suisse-de-formation/maturite/maturiteprofessionnelle.html
+
+31
+
+435.111.1
+
 2
 
 Les examens ne sont pas publics. La direction d'école peut édicter une régle mentation dérogatoire pour le TIP. *
@@ -1834,11 +1834,6 @@ Diplômes de langues internationaux
 1
 Lorsqu'un diplôme de langue international remplace l'examen de MP correspondant, le résultat figurant sur le diplôme est converti en une note et pris en
 compte, conformément aux directives intercantonales. *
-
-31
-
-435.111.1
-
 Art. 58 *
 
 …
@@ -1851,14 +1846,6 @@ Les travaux écrits et les procès-verbaux des examens oraux, les bulletins seme
 
 Les certificats de maturité professionnelle et les bulletins de notes sont
 conservés pour une durée indéterminée. *
-a*
-b*
-c*
-
-…
-…
-…
-
 Art. 59a * Certificats de maturité professionnelle
 1
 Les certificats de maturité professionnelle et les bulletins de notes égarés
@@ -1868,6 +1855,10 @@ de la formation professionnelle.
 Art. 60 *
 
 …
+
+435.111.1
+
+32
 
 Art. 61
 Absence aux examens et irrégularités durant les examens
@@ -1893,10 +1884,6 @@ L’examen peut en règle générale être répété après une année. La CCMP 
 
 …*
 
-435.111.1
-
-32
-
 2.7 Evaluation de la procédure d’admission
 Art. 64
 1
@@ -1915,14 +1902,17 @@ a
 b*
 c
 
-d*
-
 assure le secrétariat de la Commission cantonale d’examen;
 organise et coordonne la procédure de qualification en collaboration avec
 l’expert ou l’experte en chef des groupes d’examen et les écoles professionnelles concernées;
 notifie aux entreprises formatrices ainsi qu’aux candidats et candidates
 sans contrat d’apprentissage la convocation aux examens ou vérifie les
 convocations de l’expert ou de l’experte en chef et établit la liste des candidats et candidates;
+
+33
+d*
+
+435.111.1
 assure le secrétariat de l’organe cantonal de validation.
 
 Art. 66
@@ -1936,6 +1926,7 @@ d*
 e
 f
 g*
+h*
 
 est responsable pour les candidats et les candidates qui lui ont été attribués de la préparation et du déroulement de la procédure de qualification
 conformément aux instructions du ou de la responsable des examens;
@@ -1947,13 +1938,6 @@ s’occupe de procurer les sujets et le matériel d’examen et
 veille à l’uniformité des critères d’évaluation;
 rédige une prise de position à l’intention de la commission d’examen dans
 les cas où un recours a été formé contre une décision d’examen;
-
-33
-
-435.111.1
-
-h*
-
 rédige une prise de position à l’intention de l’organe de validation dans les
 cas où un recours a été formé contre l’attestation des acquis délivrée
 dans le cadre de la procédure de validation.
@@ -1978,6 +1962,11 @@ Art. 69
 Examen écrit
 1
 L’examen écrit est évalué par deux experts ou expertes.
+
+435.111.1
+
+34
+
 Art. 70 *
 
 Procédure de qualification en culture générale
@@ -1995,14 +1984,6 @@ Art. 70a * 2. Note d’école
 La note d’école correspond à la moyenne des notes semestrielles obtenues
 dans les domaines d’enseignement «société» et «langue et communication»
 arrondie au point ou au demi-point.
-1)
-
-RS 412.101.241
-
-435.111.1
-
-34
-
 2
 
 Aucune note semestrielle n’est attribuée durant le semestre au cours duquel
@@ -2015,27 +1996,7 @@ Art. 70c * 4. Examen final
 1
 L’examen final consiste en un examen écrit individuel d’une durée de 120 à
 180 minutes.
-Art. 70d *
-
-…
-
-Art. 70e *
-
-…
-
-Art. 70f *
-
-…
-
-Art. 70g *
-
-…
-
-Art. 70h *
-
-…
-
-Art. 70i *
+Art. 70d–70i *
 
 …
 
@@ -2051,6 +2012,15 @@ sera pris en compte de manière appropriée lors de la comptabilisation de l’e
 
 Une éventuelle période d’apprentissage dans le même secteur professionnel
 est comptabilisée de manière appropriée comme expérience professionnelle. *
+
+1)
+
+RS 412.101.241
+
+35
+
+435.111.1
+
 3
 
 Dans certains cas dûment motivés, un travail à temps partiel peut être comptabilisé comme expérience professionnelle à un degré d’occupation supérieur
@@ -2064,11 +2034,6 @@ Conditions d'admission générales
 1
 Les candidats et les candidates doivent justifier des connaissances nécessaires dans la première langue nationale, faute de quoi un examen des
 connaissances linguistiques est exigé.
-
-35
-
-435.111.1
-
 Art. 73
 Compétence
 1
@@ -2088,20 +2053,26 @@ Dispositions générales *
 1
 Les formations encouragées
 a
+b
+c
+d
+e
 
 sont proposées par des institutions qui en garantissent la neutralité
 confessionnelle, politique et économique;
-b
 s’adressent principalement aux habitants et habitantes du canton de
 Berne;
-c
 sont en règle générale annoncées publiquement et accessibles à tout le
 monde;
-d
 durent au moins six heures ou ont une durée conforme à la durée minimale fixée;
-e
 durent au plus huit heures par jour.
+
+435.111.1
+
+36
+
 2
+
 Le nombre minimum de participants et de participantes est fixé par la Section
 de la formation continue et de la formation professionnelle supérieure de l'Office de l'enseignement secondaire du 2 e degré et de la formation professionnelle. *
 3
@@ -2111,10 +2082,6 @@ cinq pour cent des frais totaux de la formation encouragée. Il doit être exclu
 Art. 75 *
 
 …
-
-435.111.1
-
-36
 
 Art. 76
 
@@ -2153,7 +2120,11 @@ professionnelle peut autoriser l’offre d’un service de garde d’enfants pen
 les cours. Le montant de la subvention par heure de cours peut être relevé de
 40 francs par personne assurant ce service. La taxe de cours doit comprendre
 une contribution à ce service de garde d’enfants. *
+
+37
 4
+
+435.111.1
 
 …*
 
@@ -2165,20 +2136,14 @@ l’article 104, alinéa 1, lettre d OFOP
 Les activités concernant les domaines et les contenus suivants donnent droit
 à une subvention:
 a
-b
 
 questions liées au vieillissement, aux générations, à la jeunesse et à la famille,
+b
 compétences de base dans la gestion du quotidien (ménage, santé,
 consommation),
-
-37
-
-435.111.1
-
 c
-d
-
 conciliation du travail et de la vie privée (work-life-balance),
+d
 évolution sociale et répercussions (technologie, économie, migration, valeurs et normes),
 e
 échange interculturel et identité culturelle en vue de l’intégration de l’individu dans la société et dans le monde du travail,
@@ -2213,6 +2178,11 @@ professionnelle peut autoriser l’offre d’un service de garde d’enfants pen
 les cours. Le montant de la subvention par heure de cours peut être relevé de
 40 francs par personne assurant ce service. La taxe de cours doit comprendre
 une contribution à ce service de garde d’enfants. *
+
+435.111.1
+
+38
+
 Art. 78
 
 Subventions allouées pour des mesures d’atténuation de disparités régionales dans le domaine de la formation continue conformément à l’article 104, alinéa 1, lettre e OFOP
@@ -2220,11 +2190,6 @@ Subventions allouées pour des mesures d’atténuation de disparités régional
 Dans les régions à faible densité de population, les formations portant sur des
 thèmes spécifiques sont également subventionnées à partir de six participants
 et participantes. Les cours encouragés qui sont faiblement fréquentés reçoivent une subvention supplémentaire représentant 80 pour cent de l’émolument de cours (EC) conformément au tableau suivant:
-
-435.111.1
-
-38
-
 Nombre de participants
 
 Formations destinées à un
@@ -2276,29 +2241,30 @@ en vue du développement de la qualité.
 2
 
 a
+b
+c
+d
 
 Les conditions suivantes doivent être respectées:
-
 le conseiller ou la conseillère est mandatée par le groupement à
 conseiller. Celui-ci négocie avec le conseiller ou la conseillère les objectifs, les contenus, la manière de procéder, les délais et l’honoraire.
-b
 Six personnes au minimum (conseillère ou conseiller non compris) participent au processus de conseil.
-c
 La durée du conseil est limitée à 20 heures (entretien préalable compris).
-d
 Une interruption du processus de conseil suppose une évaluation entre le
 groupement conseillé et le conseiller ou la conseillère.
-e * La Section de la formation continue et de la formation professionnelle supérieure de l’Office de l’enseignement secondaire du 2 e degré et de la formation professionnelle est informée dans le décompte du résultat du
-conseil mais pas du processus lui-même.
-3
-La subvention correspond à 80 pour cent des frais d’honoraires jusqu’à
-concurrence de 150 francs par heure de conseil et couvre les frais de transport
-jusqu’à concurrence du tarif de 2 e classe des transports publics.
 
 39
 
 435.111.1
 
+e*
+
+La Section de la formation continue et de la formation professionnelle supérieure de l’Office de l’enseignement secondaire du 2 e degré et de la formation professionnelle est informée dans le décompte du résultat du
+conseil mais pas du processus lui-même.
+3
+La subvention correspond à 80 pour cent des frais d’honoraires jusqu’à
+concurrence de 150 francs par heure de conseil et couvre les frais de transport
+jusqu’à concurrence du tarif de 2 e classe des transports publics.
 Art. 80
 
 2. Subventions allouées pour la publication d’un programme de
@@ -2329,6 +2295,11 @@ format A 6/5). *
 
 Des subventions peuvent être versées pour la publication de programmes de
 cours régionaux sur Internet.
+
+435.111.1
+
+40
+
 Art. 81
 
 3. Subventions allouées pour d’autres mesures d’accompagnement *
@@ -2339,11 +2310,6 @@ ou des campagnes de sensibilisation. *
 
 Les subventions sont accordées au cas par cas conformément à l’article 131,
 alinéa 1, lettre d OFOP.
-
-435.111.1
-
-40
-
 Art. 81a * Ordre de priorité
 1
 Si les crédits disponibles ne suffisent pas à satisfaire toutes les demandes de
@@ -2373,9 +2339,6 @@ a
 
 b
 
-c
-d
-
 les conseils personnalisés destinés aux adultes, excepté:
 1. les entretiens brefs dans les infothèques,
 2. les prestations de conseil avant et pendant une première formation
@@ -2387,13 +2350,18 @@ dans des conditions économiques difficiles;
 les prestations de conseil élargies destinées aux adolescents et adolescentes et aux adultes, comme les conseils méthodologiques, le coaching,
 les analyses de potentiels, les évaluations, à l’exclusion des prestations
 du Case management Formation professionnelle;
-les conseils à des groupes de personnes adressées par les offices régionaux de placement (ORP) ou par d’autres institutions avec lesquelles des
-accords contractuels ont été passés;
-d’autres prestations pour le compte de tiers.
 
 41
 
 435.111.1
+
+c
+
+les conseils à des groupes de personnes adressées par les offices régionaux de placement (ORP) ou par d’autres institutions avec lesquelles des
+accords contractuels ont été passés;
+d’autres prestations pour le compte de tiers.
+
+d
 
 5 Délégation à des prestataires privés
 5.1 Procédure d’appel d’offres
@@ -2436,24 +2404,25 @@ qu’elles soient reconnues comme telles, les documents suivants doivent être
 fournis: *
 a
 b
-c
-d
-e
-f
 1)
 
 projet du contrat de bail,
 justification des besoins et degré d’occupation des locaux,
+RSB 731.2
+
+435.111.1
+c
+d
+e
+f
+
+42
+
 année de construction du bâtiment,
 plan de situation,
 plan des locaux, et
 nombre de mètres carrés et indication des hauteurs sous plafond pour
 chaque pièce.
-RSB 731.2
-
-435.111.1
-
-42
 
 Art. 87
 Frais du corps enseignant
@@ -2497,6 +2466,11 @@ Art. 91
 L’indemnité versée aux membres de la Commission cantonale d’examen
 (CEC) et aux spécialistes de la pratique professionnelle se monte à 45 francs
 l’heure. Le temps de déplacement est pris en compte. *
+
+43
+
+435.111.1
+
 1a
 
 L'indemnité versée aux spécialistes de la pratique professionnelle pour les
@@ -2506,10 +2480,6 @@ des demandes d'autorisation de former. *
 2
 
 Les frais de repas sont compris dans l’indemnité visée à l’alinéa 1.
-
-43
-
-435.111.1
 
 3
 
@@ -2550,6 +2520,11 @@ candidate.
 Le montant versé par demi-journée d'examen est au moins égal au montant
 versé pour 18 épreuves et le montant versé par école est au moins égal au
 montant versé pour 24 épreuves.
+
+435.111.1
+
+44
+
 Art. 93
 3. Examens de MP
 1
@@ -2563,11 +2538,6 @@ moins. *
 L’indemnité versée aux experts et expertes de MP se monte à 18 francs par
 candidat ou candidate pour les examens oraux de toutes les branches, le montant versé par demi-journée d’examen équivalant à six examens au moins. Le
 montant versé par école équivaut à huit examens au moins. *
-
-435.111.1
-
-44
-
 3
 
 Le président ou la présidente de la commission d’examen ou l’expert principal
@@ -2591,22 +2561,12 @@ principaux et les expertes principales de MP sont indemnisés selon les disposit
 membres des commissions cantonales.2)
 Art. 93a *
 
-3a. Indemnités et frais pour les examens de MP du printemps et
-de l’été 2020
+…
+
+Art. 94
+4. Corps enseignant
 1
-Les indemnités et frais visés à l’article 93 s’appliquent également aux examens du printemps et de l’été 2020, en tenant compte néanmoins des précisions et restrictions suivantes:
-a
-
-sont réputés examens au sens de l’article 93, alinéas 1 et 2 les examens
-qui ont effectivement eu lieu;
-b
-les indemnités minimales visées à l'article 93, alinéas 1 et 2 ne s’appliquent pas à la répétition des examens au sens de l’article 63.
-2
-Les experts et expertes de MP sont indemnisés pour les travaux de préparation des examens de MP si des indemnités sont versées uniquement pour les
-répétitions des examens qui ont effectivement eu lieu ou si aucune indemnité
-au sens de l’alinéa 1 n’est versée. Le montant des indemnités est fixé en vertu
-des alinéas 3 et 4.
-
+La collaboration des enseignants et des enseignantes en tant qu’examinateurs et examinatrices ou en tant qu’experts et expertes aux examens d’admission et aux examens finaux internes à l’école fait partie de leur mandat.
 1)
 2)
 
@@ -2617,30 +2577,6 @@ Anciens alinéas 3 à 5
 
 435.111.1
 
-3
-
-Les règles suivantes s’appliquent pour les travaux de préparation des examens écrits de MP:
-a
-
-l’indemnité accordée est fonction du nombre d’examens attribués par
-école et par discipline, à concurrence de trois examens au total;
-b
-le montant s’élève à 40 francs par demi-heure d’examen, la durée des
-examens étant basée sur le plan d’études cadre pour la maturité professionnelle, édicté par le Secrétariat d'Etat à la formation, à la recherche et
-à l'innovation (SEFRI) le 18 décembre 20121);
-c
-si les examens ont été préparés pour plusieurs orientations de la MP dans
-les disciplines Arts appliqués, arts, culture, Information et communication,
-Mathématiques (domaine spécifique), Sciences naturelles ou Sciences
-sociales, ils sont considérés comme examens séparés pour chaque orientation; dans les autres disciplines, chaque examen est considéré comme
-un seul examen, indépendamment de l’orientation de la MP.
-4
-Pour les travaux de préparation des examens oraux de MP, une indemnité de
-144 francs par école est accordée, à concurrence de trois écoles au total.
-Art. 94
-4. Corps enseignant
-1
-La collaboration des enseignants et des enseignantes en tant qu’examinateurs et examinatrices ou en tant qu’experts et expertes aux examens d’admission et aux examens finaux internes à l’école fait partie de leur mandat.
 2
 
 Si un mandat est confié à un enseignant ou une enseignante en plus de son
@@ -2660,14 +2596,6 @@ président ou présidente de la Conférence des écoles professionnelles du
 canton de Berne: 3000 francs par année.
 2
 Une indemnité de 60 francs par heure peut être versée aux experts et expertes ainsi qu'aux experts principaux et expertes principales pour des mandats spéciaux en lien avec la maturité professionnelle. *
-1)
-
-https://www.sbfi.admin.ch/dam/sbfi/fr/dokumente/rahmenlehrplan_fuerdieberufsmaturitaet.1.pdf.
-download.pdf/plan_d_etudes_cadrepourlamaturiteprofessionnelle.pdf
-
-435.111.1
-
-46
 
 7 Dispositions transitoires et dispositions finales
 Art. 96
@@ -2698,6 +2626,10 @@ Les dispositions régissant l’admission dans les écoles de maturité professi
 Les autres dispositions de l’ordonnance de Direction entrent en vigueur le 1 er
 juin 2006.
 
+435.111.1
+
+46
+
 T1 Dispositions transitoires de la modification du 27.05.2011 *
 Art. T1-1 *
 1
@@ -2713,10 +2645,6 @@ selon l'ancien droit continuent leur formation selon le nouveau droit. Les modul
 
 Les élèves de la dernière volée ayant débuté la formation selon l'ancien droit
 qui échouent à l'examen de diplôme répètent cet examen selon l'ancien droit.
-
-47
-
-435.111.1
 
 T2 Dispositions transitoires de la modification du 18.06.2013 *
 Art. T2-1 *
@@ -2744,7 +2672,12 @@ avec un animateur ou une animatrice de cours et au moins huit participants et pa
 b
 avec deux animateurs ou animatrices et au moins 16 participants et
 participantes: à concurrence de 115 francs,
+
+47
+
+435.111.1
 c
+
 avec trois animateurs ou animatrices et au moins 24 participants et
 participantes: à concurrence de 165 francs.
 
@@ -2770,10 +2703,6 @@ cours ont débuté avant le 1er août 2015 sont calculés selon l'ancien droit.
 
 Les émoluments pour les cours préparatoires qui ont débuté avant le 1 er janvier 2015 sont calculés selon l'ancien droit.
 
-435.111.1
-
-48
-
 T4 Dispositions transitoires de la modification du 01.05.2015 *
 Art. T4-1 *
 1
@@ -2793,6 +2722,11 @@ Les subventions définitives attribuées aux formations continues proposées
 durant l'année de cours 2020 conformément à l'article 76 sont calculées sur la
 base du pourcentage des frais totaux en vigueur pour la formation considérée.
 Les montants maximaux par heure de cours ne s'appliquent pas.
+
+435.111.1
+
+48
+
 2
 
 Les subventions définitives qui sont attribuées aux formations continues proposées durant l'année de cours 2020 conformément à l'article 77 et qui sont
@@ -2830,15 +2764,13 @@ thèmes spécifiques
 
 Au surplus, l'article 78 s'applique aussi à l'année de cours 2020.
 
-49
 Berne, le 20 octobre 2016
 
-435.111.1
 Le Directeur de l'instruction publique: Pulver
 
-435.111.1
+49
 
-50
+435.111.1
 
 Tableau des modifications par date de décision
 Décision
@@ -3059,7 +2991,7 @@ abrogé
 11-87
 11-87
 
-51
+435.111.1
 Décision
 27.05.2011
 27.05.2011
@@ -3106,7 +3038,7 @@ Décision
 18.06.2013
 18.06.2013
 
-435.111.1
+50
 Entrée en vigueur
 01.08.2011
 01.08.2011
@@ -3294,7 +3226,7 @@ titre modifié
 13-57
 13-57
 
-435.111.1
+51
 Décision
 18.06.2013
 18.06.2013
@@ -3341,7 +3273,7 @@ Décision
 12.12.2014
 12.12.2014
 
-52
+435.111.1
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -3529,7 +3461,7 @@ titre modifié
 15-8
 15-8
 
-53
+435.111.1
 Décision
 12.12.2014
 12.12.2014
@@ -3576,7 +3508,7 @@ Décision
 12.12.2014
 12.12.2014
 
-435.111.1
+52
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3764,7 +3696,7 @@ modifié
 15-8
 15-8
 
-435.111.1
+53
 Décision
 12.12.2014
 12.12.2014
@@ -3811,7 +3743,7 @@ Décision
 20.10.2016
 20.10.2016
 
-54
+435.111.1
 Entrée en vigueur
 01.01.2015
 01.01.2015
@@ -3999,7 +3931,7 @@ introduit
 16-066
 16-066
 
-55
+435.111.1
 Décision
 20.10.2016
 20.10.2016
@@ -4046,7 +3978,7 @@ Décision
 30.06.2017
 30.06.2017
 
-435.111.1
+54
 Entrée en vigueur
 01.11.2016
 01.11.2016
@@ -4234,7 +4166,7 @@ modifié
 17-034
 17-034
 
-435.111.1
+55
 Décision
 30.06.2017
 30.06.2017
@@ -4281,7 +4213,7 @@ Décision
 30.06.2017
 30.06.2017
 
-56
+435.111.1
 Entrée en vigueur
 01.08.2017
 01.08.2017
@@ -4469,10 +4401,10 @@ modifié
 17-034
 17-034
 
-57
+435.111.1
 Décision
 
-435.111.1
+56
 
 30.06.2017
 30.06.2017
@@ -4668,10 +4600,10 @@ introduit
 17-034
 17-034
 
-435.111.1
+57
 Décision
 
-58
+435.111.1
 
 30.06.2017
 30.06.2017
@@ -4874,7 +4806,7 @@ modifié
 18-014
 18-014
 
-59
+435.111.1
 Décision
 06.02.2018
 06.02.2018
@@ -4921,7 +4853,7 @@ Décision
 25.01.2019
 25.01.2019
 
-435.111.1
+58
 Entrée en vigueur
 01.02.2018
 01.02.2018
@@ -5109,7 +5041,7 @@ introduit
 19-007
 19-007
 
-435.111.1
+59
 Décision
 25.01.2019
 25.01.2019
@@ -5132,8 +5064,9 @@ Décision
 19.05.2020
 19.05.2020
 09.07.2020
+09.07.2020
 
-60
+435.111.1
 Entrée en vigueur
 01.03.2019
 01.03.2019
@@ -5155,6 +5088,7 @@ Entrée en vigueur
 20.05.2020
 20.05.2020
 20.05.2020
+01.08.2020
 01.06.2020
 
 Elément
@@ -5184,6 +5118,7 @@ Titre T5
 Art. T5-1
 Art. T5-2
 Art. 93a
+Art. 93a
 
 modifié
 modifié
@@ -5205,6 +5140,7 @@ modifié
 introduit
 introduit
 introduit
+abrogé
 introduit
 
 19-007
@@ -5228,10 +5164,11 @@ introduit
 20-051
 20-051
 20-070
-
-61
+20-070
 
 435.111.1
+
+60
 
 Tableau des modifications par disposition
 Elément
@@ -5453,9 +5390,9 @@ modifié
 19-007
 15-39
 
-435.111.1
+61
 
-62
+435.111.1
 
 Elément
 
@@ -5691,9 +5628,9 @@ modifié
 16-066
 17-034
 
-63
-
 435.111.1
+
+62
 
 Elément
 
@@ -5929,9 +5866,9 @@ modifié
 17-034
 18-014
 
-435.111.1
+63
 
-64
+435.111.1
 
 Elément
 
@@ -6156,9 +6093,9 @@ introduit
 19-007
 19-007
 
-65
-
 435.111.1
+
+64
 
 Elément
 
@@ -6394,9 +6331,9 @@ introduit
 13-57
 13-57
 
-435.111.1
+65
 
-66
+435.111.1
 
 Elément
 
@@ -6632,9 +6569,9 @@ introduit
 17-034
 15-8
 
-67
-
 435.111.1
+
+66
 
 Elément
 
@@ -6840,9 +6777,9 @@ modifié
 15-8
 15-8
 
-435.111.1
+67
 
-68
+435.111.1
 
 Elément
 
@@ -7050,9 +6987,9 @@ titre modifié
 15-8
 17-034
 
-69
-
 435.111.1
+
+68
 
 Elément
 
@@ -7288,9 +7225,9 @@ abrogé
 11-87
 11-87
 
-435.111.1
+69
 
-70
+435.111.1
 
 Elément
 
@@ -7526,9 +7463,9 @@ modifié
 15-8
 15-47
 
-71
-
 435.111.1
+
+70
 
 Elément
 
@@ -7538,6 +7475,7 @@ Art. 93 al. 2
 Art. 93 al. 3
 Art. 93 al. 3
 Art. 93 al. 5
+Art. 93a
 Art. 93a
 Art. 95 al. 2
 Titre T1
@@ -7560,6 +7498,7 @@ Annexe 3
 18.06.2013
 27.05.2015
 30.06.2017
+09.07.2020
 09.07.2020
 25.01.2019
 27.05.2011
@@ -7584,6 +7523,7 @@ Entrée en vigueur
 01.01.2016
 01.08.2017
 01.06.2020
+01.08.2020
 01.03.2019
 01.08.2011
 01.08.2011
@@ -7610,6 +7550,7 @@ modifié
 modifié
 modifié
 introduit
+abrogé
 introduit
 introduit
 introduit
@@ -7631,6 +7572,7 @@ introduit
 13-57
 15-47
 17-034
+20-070
 20-070
 19-007
 11-87
