@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2019-02-25"
-source: "https://www.lexfind.ch/tolv/121684/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190866/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ a. im
 Schülern.
 Allgemeinen
 
-1. 4. 19 - 104
+1. 10. 20 - 110
 
 1
 
@@ -138,7 +138,7 @@ Schulleitung.
 Prorektorinnen und Prorektoren auf eine Amtszeit von vier Jahren.
 Wiederwahl ist zweimal möglich. In Ausnahmefällen kann die Amtszeit verlängert werden.7
 
-1. 4. 19 - 104
+1. 10. 20 - 110
 
 3
 
@@ -218,7 +218,7 @@ einer Prüfung und einer Probezeit abhängig.
 § 15.7 Die Leistungen der Schülerinnen und Schüler werden in Promotion
 Zeugnissen mit Noten bewertet. Der Bildungsrat legt die Promotionsbedingungen fest.
 
-1. 4. 19 - 104
+1. 10. 20 - 110
 
 5
 
@@ -236,8 +236,10 @@ nicht bestandener Prüfungen regeln.
 
 Unterrichtsbesuch
 
-§ 17. Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern
+§ 17. 1 Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern
 sowie an den übrigen obligatorischen Schulveranstaltungen teilzunehmen.
+2 Die Verordnung regelt das Absenzenwesen, die Gewährung von
+Jokertagen und die Dispensation vom Unterricht.20
 
 Schulgemeinschaft
 
@@ -269,15 +271,16 @@ D. Eltern
 Zusammenarbeit
 
 § 22. 1 Die Schulen informieren die Eltern oder andere Erziehungsberechtigte über wichtige Schulangelegenheiten sowie insbesondere über Leistung und Verhalten der Schülerinnen und Schüler.
-2 Die Eltern oder andere Erziehungsberechtigte können sich mit
-Anliegen, welche die Schule betreffen, an die Schulleitung oder an die
-Lehrpersonen wenden.
 
 6
 
 Mittelschulgesetz (MSG)
 
 413.21
+
+2 Die Eltern oder andere Erziehungsberechtigte können sich mit
+Anliegen, welche die Schule betreffen, an die Schulleitung oder an die
+Lehrpersonen wenden.
 
 E. Schulbetrieb
 § 23.7 Das Schuljahr gliedert sich in zwei Semester. Die Ferien Schuljahr
@@ -303,20 +306,24 @@ eines dreiwöchigen Internatskurses statt.15
 § 29. Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn Zusammendadurch die Qualität der Ausbildung oder des Schulbetriebs gefördert arbeit von
 Schulen
 oder eine bessere Nutzung der verfügbaren Mittel erreicht wird.
-§ 30. 1 Die Schulleitungen der kantonalen Mittelschulen bilden Schulleiterkonferenz
-die Schulleiterkonferenz.
-2 Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen
-den Mittelschulen und übernimmt Koordinationsaufgaben.
 
-1. 4. 19 - 104
+1. 10. 20 - 110
 
 7
 
 413.21
-Mitwirkung
-der Lehrerschaft
 
 Mittelschulgesetz (MSG)
+
+Schulleiterkonferenz
+
+§ 30. 1 Die Schulleitungen der kantonalen Mittelschulen bilden
+die Schulleiterkonferenz.
+2 Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen
+den Mittelschulen und übernimmt Koordinationsaufgaben.
+
+Mitwirkung
+der Lehrerschaft
 
 § 30 a.12 1 Die an einer Mittelschule unterrichtenden Lehrpersonen bilden die Lehrpersonenkonferenz der Mittelschulen. Diese führt
 höchstens zwei Versammlungen jährlich während der Unterrichtszeit
@@ -343,7 +350,6 @@ Finanzierung
 
 § 31. 1 Der Betrieb der kantonalen Mittelschulen wird leistungsbezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert
 finanziert.
-
 8
 
 Mittelschulgesetz (MSG)
@@ -382,7 +388,7 @@ Kantonen
 bedarf der Bewilligung der für das Bildungswesen zuständigen Direktion, sofern die Ausbildung innerhalb der Schulpflicht beginnt und der
 Unterricht an die Stelle des obligatorischen öffentlichen Unterrichts tritt.
 
-1. 4. 19 - 104
+1. 10. 20 - 110
 
 9
 
@@ -479,7 +485,7 @@ Kraft seit 1. Juli 2003 (OS 58, 153).
 In Kraft seit 1. Juli 2003 (OS 58, 153).
 2
 
-1. 4. 19 - 104
+1. 10. 20 - 110
 
 11
 
@@ -513,5 +519,7 @@ seit 1. August 2016.
 25. Februar 2019.
 19 Fassung gemäss G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit
 25. Februar 2019.
+20 Eingefügt durch G vom 16. April 2018 (OS 75, 348; ABl 2017-05-26). In Kraft
+seit 1. August 2020.
 
 12
