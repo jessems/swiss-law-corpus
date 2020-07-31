@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/107756/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/202020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Décret
 concernant la procédure d'octroi du permis de construire (DPC)
-du 22.03.1994 (état au 01.04.2017)
+du 22.03.1994 (état au 01.08.2020)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 143, alinéa 1, lettre b de la loi du 9 juin 1985 sur les constructions
@@ -226,8 +226,9 @@ Art. 7 *
 Restrictions posées à l’exemption du permis de construire
 1
 Si un projet de construction au sens des articles 6 ou 6a est sis hors de la
-zone à bâtir et qu’il est susceptible d’avoir une incidence sur l’affectation du sol,
-telle qu’une modification sensible de l’espace extérieur, une sollicitation importante des équipements techniques ou une atteinte à l’environnement, il est soumis à l’octroi d’un permis de construire.
+zone à bâtir et qu’il est susceptible d’avoir une incidence sur l’affectation du
+sol, telle qu’une modification sensible de l’espace extérieur, une sollicitation importante des équipements techniques ou une atteinte à l’environnement, il est
+soumis à l’octroi d’un permis de construire.
 2
 
 Si un projet de construction au sens des articles 6 et 6a concerne l’espace réservé aux eaux, la forêt, une réserve naturelle, une zone de protection des
@@ -337,8 +338,8 @@ l * l’approbation de l’Office fédéral des routes (OFROU) concernant les r�
 2
 La compétence d'octroyer le permis de construire passe de la petite commune au préfet ou à la préfète lorsqu'un projet requiert une étude d'impact sur
 l'environnement ou que sa réalisation revient à plus d'un million de francs. La
-Direction de la justice, des affaires communales et des affaires ecclésiastiques
-peut adapter ce montant à l'indice des coûts de la construction.
+Direction de l’intérieur et de la justice peut adapter ce montant à l'indice des
+coûts de la construction. *
 3
 
 Si elle n'est pas manifestement compétente, la petite commune remet au préfet ou à la préfète une copie de la demande de permis de construire et du plan
@@ -554,7 +555,7 @@ l’achèvement des travaux. Des indications seront inscrites le long de ces
 lignes. *
 3
 
-Les plans doivent en outre permettre de constater la structure prévue du ter rain (raccordement des bâtiments, talus, murs de soutènement), ainsi que les
+Les plans doivent en outre permettre de constater la structure prévue du terrain (raccordement des bâtiments, talus, murs de soutènement), ainsi que les
 clôtures fixes.
 4
 
@@ -602,7 +603,7 @@ Gabarit
 1
 Parallèlement au dépôt de la demande de permis, le requérant ou la requérante doit piqueter et marquer par un gabarit dans le terrain les limites extérieures des constructions et installations projetées. Le gabarit indiquera, notamment dans les angles des bâtiments, la hauteur des façades et l’inclinaison
 des lignes du toit; pour les toits plats, il indiquera la hauteur du garde-corps ou
-du bord du toit ainsi que, éventuellement, la hauteur totale au point de référence. La cote du sol fini des rez-de-chaussée sera marquée au moyen d’une
+du bord du toit ainsi que, éventuellement, la hauteur totale au point de réfé rence. La cote du sol fini des rez-de-chaussée sera marquée au moyen d’une
 latte transversale. *
 2
 
@@ -633,7 +634,7 @@ sont peu importants.
 
 2
 
-Si l'examen provisoire révèle que la décision est du ressort de la petite commune, il convient de procéder conformément à l'article 9, 3e et 4e alinéas.
+Si l'examen provisoire révèle que la décision est du ressort de la petite commune, il convient de procéder conformément à l'article 9, 3 e et 4e alinéas.
 3
 
 Dans tous les cas, l'administration communale fait immédiatement rectifier
@@ -665,8 +666,8 @@ Projets de construction hors de la zone à bâtir
 1
 Lorsqu'une demande concerne un projet de construction hors de la zone à
 bâtir, l'autorité d'octroi du permis de construire la transmet pour décision au
-service compétent de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques, qui statue sur la conformité à l'affectation de la zone.
+service compétent de la Direction de l’intérieur et de la justice, qui statue sur la
+conformité à l'affectation de la zone. *
 Art. 20
 
 Préparation de la décision
@@ -688,10 +689,8 @@ Art. 22
 3. Réserves ou objections de nature particulière
 1
 L’autorité d’octroi du permis de construire consulte les services cantonaux
-spécialisés selon la liste du service compétent de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques lorsqu’un projet fait l’objet
-des réserves ou des objections de nature particulière énoncées ci-après qui
-n’apparaissent pas manifestement injustifiées: *
+spécialisés selon la liste du service compétent de la Direction de l’intérieur et
+de la justice lorsqu’un projet fait l’objet des réserves ou des objections de nature particulière énoncées ci-après qui n’apparaissent pas manifestement injustifiées: *
 a
 b
 c
@@ -882,11 +881,7 @@ RSB 426.41
 18
 
 8 Opposition, réserves de droit
-Art. 29 *
-
-…
-
-Art. 30 *
+Art. 29–30 *
 
 …
 
@@ -923,7 +918,7 @@ Instruction
 1
 Dans les sept jours ouvrables qui suivent l'expiration du délai d'opposition,
 l'autorité d'octroi du permis de construire envoie une copie des oppositions et
-des réserves de droit au requérant ou à la requérante et aux autorités concer nées.
+des réserves de droit au requérant ou à la requérante et aux autorités concernées.
 2
 
 Ceux-ci peuvent prendre position par écrit dans les dix jours ou au plus tard
@@ -932,7 +927,11 @@ jusqu'aux pourparlers de conciliation dans le cas où ces derniers sont organis�
 
 En cas d'oppositions manifestement irrecevables ou non motivées, l'autorité
 d'octroi du permis de construire peut renoncer à demander des prises de position.
-
+Art. 34
+2. Pourparlers de conciliation
+1
+L'autorité d'octroi du permis de construire peut organiser des pourparlers de
+conciliation si les participants n'y renoncent pas.
 1)
 
 RSB 721.0
@@ -941,11 +940,6 @@ RSB 721.0
 
 725.1
 
-Art. 34
-2. Pourparlers de conciliation
-1
-L'autorité d'octroi du permis de construire peut organiser des pourparlers de
-conciliation si les participants n'y renoncent pas.
 2
 
 Les pourparlers sont consignés dans un procès-verbal qui mentionne leurs
@@ -980,38 +974,39 @@ La décision comprend les considérants, un dispositif et l'indication des voies
 de recours.
 2
 
+Les considérants comprennent
+
+a
+
+les motifs des conditions et charges dont le permis de construire est assorti,
+b
+les motifs du rejet de la demande et
+c
+la prise de position relative aux oppositions.
+3
+Le dispositif comprend
 a
 b
-c
 1)
 2)
 3)
 
-Les considérants comprennent
-les motifs des conditions et charges dont le permis de construire est assorti,
-les motifs du rejet de la demande et
-la prise de position relative aux oppositions.
+l'octroi ou le rejet des dérogations demandées,
+l'octroi ou le rejet du permis de construire,
 RSB 721.0
 Anciens alinéas 2 et 3
 Anciens alinéas 2 et 3
 
 725.1
-3
 
 20
 
-Le dispositif comprend
-
-a
-b
 c
 d
 e
 f
 g
 
-l'octroi ou le rejet des dérogations demandées,
-l'octroi ou le rejet du permis de construire,
 les conditions et les charges dont le permis de construire est assorti,
 les autres autorisations requises avant le début des travaux (art. 2a LC 1)),
 en cas de permis partiel, les objets qui restent à autoriser,
@@ -1052,6 +1047,10 @@ Portée, validité
 1
 Le permis de construire donne droit à l'exécution du projet dès que lui-même
 et les autres autorisations requises ne peuvent plus être contestés.
+2
+
+Il est valable pour le requérant ou la requérante et le ou la propriétaire de l'im meuble; il ne l'est pour leurs ayants cause que s'il n'avait pas été accordé eu
+égard à des conditions particulières prouvées.
 
 1)
 
@@ -1061,10 +1060,6 @@ RSB 721.0
 
 725.1
 
-2
-
-Il est valable pour le requérant ou la requérante et le ou la propriétaire de l'im meuble; il ne l'est pour leurs ayants cause que s'il n'avait pas été accordé eu
-égard à des conditions particulières prouvées.
 Art. 39
 Début anticipé des travaux
 1
@@ -1077,7 +1072,7 @@ Si le projet doit être examiné par plusieurs autorités, celles-ci doivent tou
 autoriser le début anticipé des travaux.
 3
 
-Si le projet est fondé sur des prescriptions de construction non encore approuvées, le début anticipé des travaux n'est autorisé qu'avec l'accord du service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques . *
+Si le projet est fondé sur des prescriptions de construction non encore approuvées, le début anticipé des travaux n'est autorisé qu'avec l'accord du service compétent de la Direction de l’intérieur et de la justice. *
 4
 
 Les travaux d'excavation du terrain à bâtir, la pose de conduites et d'autres
@@ -1106,10 +1101,6 @@ Art. 41
 
 2. Prolongation de la durée de validité
 
-725.1
-
-22
-
 2
 
 La requête en prolongation d'un permis de construire est publiée si elle est
@@ -1118,6 +1109,11 @@ susceptible de toucher des intérêts publics importants. S'il n'est procédé �
 
 Les oppositions ne peuvent être formulées que contre la prolongation. L'autorité d'octroi du permis de construire les étudie avant de rendre sa décision sur
 la requête en prolongation. Il n'y a pas de pourparlers de conciliation.
+
+725.1
+
+22
+
 4
 
 La décision concernant la prolongation est susceptible de recours au même
@@ -1153,6 +1149,15 @@ Modification du projet pendant la procédure et durant l'exécution
 1
 Au sens de la présente disposition, il y a modification du projet lorsque ce
 dernier reste le même dans ses éléments fondamentaux.
+2
+
+L'autorité d'octroi du permis de construire peut, après avoir entendu les participants et les tiers touchés par la modification d'un projet, poursuivre la procédure sans nouvelle publication ou autoriser ladite modification sans nouvelle
+procédure de demande de permis, pour autant que des intérêts publics ou des
+intérêts prépondérants des voisins n'en soient pas touchés.
+3
+
+Si le projet est modifié durant la procédure de recours, il convient d'entendre
+la commune, la partie opposée et les tiers touchés par la modification. L'autorité de recours peut renvoyer l'affaire à l'instance inférieure pour qu'elle en continue le traitement.
 
 1)
 
@@ -1162,15 +1167,6 @@ RSB 721.0
 
 725.1
 
-2
-
-L'autorité d'octroi du permis de construire peut, après avoir entendu les participants et les tiers touchés par la modification d'un projet, poursuivre la procédure sans nouvelle publication ou autoriser ladite modification sans nouvelle
-procédure de demande de permis, pour autant que des intérêts publics ou des
-intérêts prépondérants des voisins n'en soient pas touchés.
-3
-
-Si le projet est modifié durant la procédure de recours, il convient d'entendre
-la commune, la partie opposée et les tiers touchés par la modification. L'autori té de recours peut renvoyer l'affaire à l'instance inférieure pour qu'elle en continue le traitement.
 4
 
 Toute modification est exclue en cours de procédure de recours devant le Tribunal administratif. La compétence de ce dernier de renvoyer l'affaire à l'instance inférieure pour examen d'une modification de projet ou de liquider la procédure de recours par transaction est réservée.
@@ -1205,11 +1201,6 @@ pour lesquels il tient lieu de permis général ou de permis ordinaire.
 
 La décision d'approbation désigne les objets pour lesquels le plan de quartier
 a valeur de permis de construire général ou de permis de construire ordinaire.
-
-725.1
-
-24
-
 3
 
 Cette partie du plan de quartier peut également être attaquée selon l'article
@@ -1219,6 +1210,15 @@ Art. 46
 1
 Tant qu'il est en vigueur, le plan de quartier a valeur de permis de construire
 général ou ordinaire selon la décision d'approbation.
+
+1)
+
+RSB 721.0
+
+725.1
+
+24
+
 2
 
 Toutefois, si le maître de l'ouvrage n'a pas fait usage de son droit dans les
@@ -1258,15 +1258,6 @@ les installations d’infiltration.
 5
 Si elle n’a pas octroyé elle-même le permis de construire, elle remet un
 double du procès-verbal de réception des contrôles à l’autorité d’octroi du permis de construire.
-
-1)
-
-RSB 721.0
-
-25
-
-725.1
-
 6
 
 Elle veille à faire rétablir l'état conforme à la loi lorsque les travaux de
@@ -1274,16 +1265,27 @@ construction sont illicites ou que des prescriptions en matière de construction
 ou de conditions et charges n'ont pas été observées ultérieurement (art. 46 et
 47 LC1)). A cet égard, elle respecte les principes de la proportionnalité et de la
 protection de la bonne foi.2)
+
+1)
+2)
+
+RSB 721.0
+Anciens alinéas 2 à 4
+
+25
+
+725.1
+
 7
 
 Elle veille à l'élimination des perturbations de l'ordre public dues à des
 constructions et installations inachevées, entretenues de manière négligente
 ou contraires de toute autre façon à la réglementation (art. 45, 2 e al. lit. c et art.
-47 LC)3).4)
+47 LC)1).2)
 8
 
 Elle communique le début des travaux, par acte judiciaire ou lettre recommandée, aux personnes qui ont annoncé une demande en compensation des
-charges (art. 31, 2e al. LC)5).6)
+charges (art. 31, 2e al. LC)3).4)
 Art. 47a * Déclaration spontanée en matière de police des constructions
 1
 Avant le commencement des travaux et après leur achèvement, la personne
@@ -1306,31 +1308,26 @@ qu’exiger les informations et documents nécessaires.
 
 La déclaration spontanée en matière de police des constructions ne mentionne pas les contrôles incombant au préfet ou à la préfète et aux services
 cantonaux spécialisés. Ces contrôles sont réservés.
-1)
-2)
-3)
-4)
-5)
-6)
-
-RSB 721.0
-Anciens alinéas 2 à 4
-RSB 721.0
-Anciens alinéas 2 à 4
-RSB 721.0
-Anciens alinéas 2 à 4
-
-725.1
-
-26
-
 Art. 48
 Compétences préfectorales *
 1
 Le préfet ou la préfète exerce la surveillance de la police communale des
 constructions et impartit des délais appropriés aux autorités communales de la
 police des constructions et aux autorités d'octroi du permis de construire lorsqu'elles tardent à remplir leurs obligations légales. Il ou elle ordonne, au besoin, les mesures nécessaires.
+1)
+2)
+3)
+4)
+
+RSB 721.0
+Anciens alinéas 2 à 4
+RSB 721.0
+Anciens alinéas 2 à 4
+
+725.1
 2
+
+26
 
 Le préfet ou la préfète a en particulier les attributions suivantes:
 
@@ -1346,12 +1343,12 @@ les facilités au sens des articles 15 et 16, 3e alinéa.
 Art. 49 *
 Information
 1
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques conseille les autorités des communes ainsi que les
-préfets et les préfètes dans les affaires relevant de l'octroi du permis de
-construire. Il prend notamment position sur les questions relatives au régime
-du permis de construire et au régime de la dérogation, à la procédure d'octroi
-du permis de construire, aux prescriptions en matière de police des constructions et au calcul des mesures d’utilisation du sol. *
+Le service compétent de la Direction de l’intérieur et de la justice conseille les
+autorités des communes ainsi que les préfets et les préfètes dans les affaires
+relevant de l'octroi du permis de construire. Il prend notamment position sur les
+questions relatives au régime du permis de construire et au régime de la dérogation, à la procédure d'octroi du permis de construire, aux prescriptions en
+matière de police des constructions et au calcul des mesures d’utilisation du
+sol. *
 Art. 50
 Infractions
 1
@@ -1369,15 +1366,6 @@ Les frais de procédure (frais officiels) se composent des émoluments et des
 dépenses que la commune peut facturer pour son activité en procédure d'octroi
 du permis de construire et pour les opérations qu'elle accomplit en matière de
 police des constructions.
-
-1)
-
-RSB 721.0
-
-27
-
-725.1
-
 2
 
 Les dépenses comprennent les indemnités de déplacement, les indemnités
@@ -1387,7 +1375,16 @@ pas les coûts résultant des actions entreprises selon l'article 33a, 2 e alin�
 la loi sur les constructions2).
 3
 
+1)
+2)
+
 La commune édicte un tarif des émoluments.
+RSB 721.0
+RSB 721.0
+
+27
+
+725.1
 
 Art. 52
 
@@ -1425,14 +1422,6 @@ Procédures pendantes
 1
 Les procédures d'octroi du permis de construire, de recours et de compensation des charges pendantes lors de l'entrée en vigueur du présent décret sont
 menées à terme en application des dispositions de l'ancien droit.
-2)
-
-RSB 721.0
-
-725.1
-
-28
-
 Art. 56
 Abrogation d'un acte législatif
 1
@@ -1443,6 +1432,14 @@ Adaptation de prescriptions
 1
 Le décret du 4 février 1987 sur les prestations financières consenties par
 l'Etat pour l'approvisionnement en énergie1) est modifié comme suit:
+1)
+
+Abrogé par L cantonale du 15. 5. 2011 sur l'énergie (LCEn); RSB 741.1
+
+725.1
+
+28
+
 Art. 58
 Entrée en vigueur
 1
@@ -1456,12 +1453,10 @@ remplacé par la réglementation suivante:
 Art. 6
 Aucun permis de construire n'est nécessaire pour
 a
-b
-
-1)
 
 les capteurs et les cellules solaires jusqu'à 2 m² de surface au maximum
 (petites installations);
+b
 les capteurs et les cellules solaires d'une surface supérieure à 2 m² s'ils
 ne sont pas montés sur des bâtiments dignes de protection ou sur des bâtiments sis hors de la zone à bâtir et qu'ils remplissent les conditions suivantes:
 a
@@ -1478,15 +1473,7 @@ au maximum par rapport à la façade;
 d
 s'ils sont montés sur un toit plat: ils dépassent de 1,0 m au maximum
 par rapport à l'arête supérieure du toit.
-
-Abrogé par L cantonale du 15. 5. 2011 sur l'énergie (LCEn); RSB 741.1
-
-29
-
-725.1
-
 3
-
 Si l'«initiative en faveur des capteurs solaires» est rejetée en votation populaire et que le Conseil-exécutif ait alors déjà mis le décret en vigueur, les articles 6 et 57 entrent en force le lendemain du scrutin. Dans le cas contraire, le
 Conseil-exécutif les met en vigueur en même temps que le décret.
 
@@ -1496,8 +1483,11 @@ Au nom du Grand Conseil,
 le président:Bieri
 le chancelier:Nuspliger
 
+29
 ACE n° 2619 du 24 août 1994:
 entrée en vigueur le 1er janvier 1995
+
+725.1
 
 725.1
 
@@ -1967,6 +1957,11 @@ Décision
 09.06.2016
 09.06.2016
 09.06.2016
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 32
 Entrée en vigueur
@@ -1978,6 +1973,11 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Elément
 
@@ -1993,6 +1993,11 @@ Art. 23
 Art. 27 al. 1
 Art. 27 al. 1, a
 Art. 49 al. 1
+Art. 9 al. 2
+Art. 19 al. 1
+Art. 22 al. 1
+Art. 39 al. 3
+Art. 49 al. 1
 
 modifié
 modifié
@@ -2002,6 +2007,11 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 17-009
 17-009
@@ -2011,6 +2021,11 @@ modifié
 17-009
 17-009
 17-009
+20-065
+20-065
+20-065
+20-065
+20-065
 
 33
 
@@ -2057,11 +2072,11 @@ Art. 9 al. 1, i
 Art. 9 al. 1, k
 Art. 9 al. 1, k
 Art. 9 al. 1, l
+Art. 9 al. 2
 Art. 10 al. 3a
 Art. 11 al. 1, a
 Art. 11 al. 1, l
 Art. 11 al. 2
-Art. 12 al. 1
 
 22.03.1994
 28.01.2009
@@ -2099,11 +2114,11 @@ Art. 12 al. 1
 04.06.2008
 09.06.2016
 09.06.2016
+24.06.2020
 09.06.2016
 28.01.2009
 09.06.2016
 06.09.2000
-28.01.2009
 
 Entrée en vigueur
 01.01.1995
@@ -2142,11 +2157,11 @@ Entrée en vigueur
 01.01.2009
 01.04.2017
 01.04.2017
+01.08.2020
 01.04.2017
 01.09.2009
 01.04.2017
 01.01.2001
-01.09.2009
 
 Modification
 
@@ -2188,8 +2203,8 @@ modifié
 modifié
 modifié
 introduit
-introduit
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -2230,11 +2245,11 @@ modifié
 08-132
 17-009
 17-009
+20-065
 17-009
 09-65
 17-009
 00-128
-09-65
 
 725.1
 
@@ -2244,6 +2259,7 @@ Elément
 
 Décision
 
+Art. 12 al. 1
 Art. 12 al. 2
 Art. 13 al. 1, b
 Art. 13 al. 1, b
@@ -2261,6 +2277,8 @@ Art. 15 al. 3
 Art. 15 al. 3
 Art. 16 al. 1
 Art. 19
+Art. 19 al. 1
+Art. 22 al. 1
 Art. 22 al. 1
 Art. 22 al. 1
 Art. 22 al. 1, f
@@ -2282,13 +2300,11 @@ Art. 31 al. 3
 Art. 35 al. 2
 Art. 39 al. 1
 Art. 39 al. 3
+Art. 39 al. 3
 Art. 40
 Art. 40 al. 1
-Art. 40 al. 2
-Art. 41 al. 1
-Art. 42 al. 1
-Art. 44 al. 1
 
+28.01.2009
 28.01.2009
 28.01.2009
 09.06.2016
@@ -2306,8 +2322,10 @@ Art. 44 al. 1
 28.01.2009
 09.06.2016
 25.11.2004
+24.06.2020
 29.10.1997
 28.01.2009
+24.06.2020
 28.01.2009
 06.09.2000
 09.06.2016
@@ -2327,14 +2345,12 @@ Art. 44 al. 1
 28.01.2009
 28.01.2009
 29.10.1997
+24.06.2020
 28.01.2009
 28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-29.04.1996
 
 Entrée en vigueur
+01.09.2009
 01.09.2009
 01.09.2009
 01.04.2017
@@ -2352,8 +2368,10 @@ Entrée en vigueur
 01.09.2009
 01.04.2017
 01.08.2005
+01.08.2020
 01.01.1998
 01.09.2009
+01.08.2020
 01.09.2009
 01.01.2001
 01.04.2017
@@ -2373,12 +2391,9 @@ Entrée en vigueur
 01.09.2009
 01.09.2009
 01.01.1998
+01.08.2020
 01.09.2009
 01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.07.1996
 
 Modification
 
@@ -2397,7 +2412,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2422,13 +2440,11 @@ abrogé
 modifié
 modifié
 modifié
+modifié
 titre modifié
 abrogé
-modifié
-abrogé
-modifié
-modifié
 
+09-65
 09-65
 09-65
 17-009
@@ -2446,8 +2462,10 @@ modifié
 09-65
 17-009
 05-50
+20-065
 97-100
 09-65
+20-065
 09-65
 00-128
 17-009
@@ -2467,12 +2485,9 @@ modifié
 09-65
 09-65
 97-100
+20-065
 09-65
 09-65
-09-65
-09-65
-09-65
-96-40
 
 35
 
@@ -2482,31 +2497,46 @@ Elément
 
 Décision
 
+Art. 40 al. 2
+Art. 41 al. 1
+Art. 42 al. 1
+Art. 44 al. 1
 Art. 47
 Art. 47a
 Art. 48
 Art. 48 al. 3
 Art. 49
 Art. 49 al. 1
+Art. 49 al. 1
 Art. 50 al. 1
 Art. 50 al. 1
 
+28.01.2009
+28.01.2009
+28.01.2009
+29.04.1996
 28.01.2009
 28.01.2009
 25.11.2004
 25.11.2004
 25.11.2004
 09.06.2016
+24.06.2020
 25.11.2004
 14.12.2004
 
 Entrée en vigueur
 01.09.2009
 01.09.2009
+01.09.2009
+01.07.1996
+01.09.2009
+01.09.2009
 01.08.2005
 01.08.2005
 01.08.2005
 01.04.2017
+01.08.2020
 01.08.2005
 01.01.2007
 
@@ -2515,6 +2545,10 @@ Modification
 Référence ROB
 
 modifié
+abrogé
+modifié
+modifié
+modifié
 introduit
 titre modifié
 abrogé
@@ -2522,12 +2556,18 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
+09-65
+09-65
+09-65
+96-40
 09-65
 09-65
 05-50
 05-50
 05-50
 17-009
+20-065
 05-50
 06-81 | 06-89

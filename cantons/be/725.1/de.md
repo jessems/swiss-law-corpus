@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/107756/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/202020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD)
-vom 22.03.1994 (Stand 01.04.2017)
+vom 22.03.1994 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 143 Absatz 1 Buchstabe b des Baugesetzes vom 9. Juni
@@ -277,7 +277,7 @@ BSG 721.0
 Art. 9
 Zuständigkeit der kleinen Gemeinden
 1
-Die Baubewilligungskompetenz der kleinen Gemeinden nach Artikel 33 Absatz 2 des Baugesetzes 1) ist beschränkt auf Bauvorhaben, die neben der Baubewilligung nicht mehr erfordern als *
+Die Baubewilligungskompetenz der kleinen Gemeinden nach Artikel 33 Absatz 2 des Baugesetzes1) ist beschränkt auf Bauvorhaben, die neben der Baubewilligung nicht mehr erfordern als *
 a
 
 den Anschluss an das Strassen- und Energieleitungsnetz, an die Wasserversorgung und die Kanalisation,
@@ -299,8 +299,8 @@ des Kantonalen Energiegesetzes vom 15. Mai 2011 (KEnG)4) oder
 l * die Genehmigung des Bundesamts für Strassen (ASTRA) zu Reklamestandorten im Nationalstrassenbereich nach Artikel 99 Absatz 1 SSV.
 2
 Die Baubewilligungskompetenz der kleinen Gemeinden entfällt und die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig, wenn das Vorhaben eine Umweltverträglichkeitsprüfung erfordert oder die Baukosten eine
-Million Franken übersteigen. Die Justiz-, Gemeinde- und Kirchendirektion kann
-diesen Betrag dem Baukostenindex anpassen.
+Million Franken übersteigen. Die Direktion für Inneres und Justiz kann diesen
+Betrag dem Baukostenindex anpassen. *
 3
 
 Ist sie nicht offensichtlich selbst zuständig, stellt die kleine Gemeinde der Regierungsstatthalterin oder dem Regierungsstatthalter innert sieben Arbeitstagen
@@ -452,7 +452,7 @@ Grenzen und Nummern der Bauparzelle und der Nachbarparzellen, die
 Namen ihrer Eigentümerinnen oder ihrer Eigentümer und die auf diesen
 Parzellen bereits vorhandenen oder bewilligten Bauten und Anlagen,
 die Nutzungszone, in welcher das Baugrundstück liegt, das Gefahrengebiet, das Schutzgebiet, den Gewässerraum, das Immissionsgebiet oder
-den Übergangsbereich (Art. 6, 86, 87 BauG und Art. 4a WBG)1),
+den Übergangsbereich (Art. 6, 86, 87 BauG und Art. 4a WBG) 1),
 den Massstab und die Nordrichtung sowie die Strassen- und Lokalnamen,
 die Waldbaulinien, bei ihrem Fehlen die Waldränder nach effektivem Verlauf, sofern sie weniger als 30 m von den geplanten Bauten und Anlagen
 entfernt sind,
@@ -613,8 +613,8 @@ Art. 19 *
 Bauvorhaben ausserhalb der Bauzone
 1
 Betrifft ein Gesuch ein Bauvorhaben ausserhalb der Bauzone, stellt es die
-Baubewilligungsbehörde der zuständigen Stelle der Justiz-, Gemeinde- und
-Kirchendirektion zum Entscheid über die Zonenkonformität zu.
+Baubewilligungsbehörde der zuständigen Stelle der Direktion für Inneres und
+Justiz zum Entscheid über die Zonenkonformität zu. *
 Art. 20
 
 Vorbereitung des Entscheids
@@ -630,7 +630,8 @@ oder Stellungnahmen der zuständigen Behörden von Bund und Kanton ein.
 Art. 22
 3. Bedenken oder Einwände besonderer Art
 1
-Die Baubewilligungsbehörde konsultiert die zuständigen kantonalen Fachstellen gemäss Verzeichnis der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion, wenn gegen ein Vorhaben Bedenken oder Einwände der nachgenannten Art bestehen, die nicht offensichtlich unbegründet sind: *
+Die Baubewilligungsbehörde konsultiert die zuständigen kantonalen Fachstellen gemäss Verzeichnis der zuständigen Stelle der Direktion für Inneres und
+Justiz, wenn gegen ein Vorhaben Bedenken oder Einwände der nachgenannten Art bestehen, die nicht offensichtlich unbegründet sind: *
 a
 b
 c
@@ -809,11 +810,7 @@ zum Ablauf der Einsprachefrist nach Artikel 31 bei der Gemeindeverwaltung zur
 Einsichtnahme aufzulegen.
 
 8 Einsprache, Rechtsverwahrung
-Art. 29 *
-
-…
-
-Art. 30 *
+Art. 29–30 *
 
 …
 
@@ -851,6 +848,10 @@ den Gesuchstellenden und den betroffenen Behörden zu.
 
 Diese erhalten Gelegenheit zur schriftlichen Stellungnahme binnen zehn Tagen, längstens bis zur Einigungsverhandlung, wenn eine solche durchgeführt
 wird.
+3
+
+Bei offensichtlich unzulässigen oder unbegründeten Einsprachen kann die
+Baubewilligungsbehörde darauf verzichten, Stellungnahmen einzuholen.
 1)
 
 BSG 721.0
@@ -859,10 +860,6 @@ BSG 721.0
 
 18
 
-3
-
-Bei offensichtlich unzulässigen oder unbegründeten Einsprachen kann die
-Baubewilligungsbehörde darauf verzichten, Stellungnahmen einzuholen.
 Art. 34
 2. Einigungsverhandlung
 1
@@ -902,6 +899,8 @@ Rechtsmittelbelehrung.
 
 a
 b
+c
+
 1)
 2)
 3)
@@ -909,17 +908,17 @@ b
 Die Begründung enthält
 die Gründe für die Bedingungen und Auflagen der Baubewilligung,
 die Gründe für den Bauabschlag und
+die Stellungnahme zu den Einsprachen.
+
 BSG 721.0
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 
 19
-c
 3
 
 725.1
 
-die Stellungnahme zu den Einsprachen.
 Das Dispositiv enthält
 
 a
@@ -964,6 +963,12 @@ Die Baubewilligungsbehörde stellt der Nachführungsgeometerin oder dem
 Nachführungsgeometer Kopien der Baubewilligungen unter Beilage einer Situationsplankopie zu. Ausgenommen sind Baubewilligungen für Vorkehren im
 Innern von bestehenden Bauten und Anlagen.
 
+10 Geltung und Befristung der Baubewilligung
+Art. 38
+Bedeutung; Geltung
+1
+Die Baubewilligung berechtigt zur Ausführung des bewilligten Vorhabens, sobald sie und die weiteren erforderlichen Bewilligungen unanfechtbar geworden
+sind.
 1)
 
 BSG 721.0
@@ -972,12 +977,6 @@ BSG 721.0
 
 20
 
-10 Geltung und Befristung der Baubewilligung
-Art. 38
-Bedeutung; Geltung
-1
-Die Baubewilligung berechtigt zur Ausführung des bewilligten Vorhabens, sobald sie und die weiteren erforderlichen Bewilligungen unanfechtbar geworden
-sind.
 2
 
 Die Baubewilligung gilt für die Gesuchstellenden und die Eigentümerinnen
@@ -996,7 +995,7 @@ alle dem vorzeitigen Baubeginn zustimmen.
 
 Beruht das Bauvorhaben auf noch nicht genehmigten Bauvorschriften, kann
 der vorzeitige Baubeginn nur gestattet werden, wenn die zuständige Stelle der
-Justiz-, Gemeinde- und Kirchendirektion zustimmt. *
+Direktion für Inneres und Justiz zustimmt. *
 4
 
 Der Aushub der Baugrube, das Legen von Leitungen und ähnliche Arbeiten
@@ -1020,15 +1019,15 @@ die Bauherrschaft die zumutbaren Schritte zur Beseitigung der Hinderung unternim
 
 Nach Wegfall der Hinderung läuft die Frist noch mindestens ein Jahr.
 
-21
-
-725.1
-
 Art. 41
 1
 …*
 
 2. Verlängerung der Geltungsdauer
+
+21
+
+725.1
 
 2
 
@@ -1071,6 +1070,7 @@ Projektänderungen während des Verfahrens und während der
 Bauausführung
 1
 Eine Projektänderung im Sinne dieser Bestimmung liegt vor, wenn das Bauvorhaben in seinen Grundzügen gleich bleibt.
+
 1)
 
 BSG 721.0
@@ -1241,8 +1241,7 @@ im Streitfall der Entscheid über besondere Anforderungen oder Erleichterungen n
 Art. 49 *
 Beratung
 1
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion berät
-Gemeindebehörden sowie Regierungsstatthalterinnen und Regierungsstatthalter in Baubewilligungsangelegenheiten. Sie nimmt namentlich Stellung zu Fragen der Bau- und Ausnahmebewilligungspflicht, des Baubewilligungsverfahrens, der baupolizeilichen Vorschriften und der Berechnung der Nutzungsziffern. *
+Die zuständige Stelle der Direktion für Inneres und Justiz berät Gemeindebehörden sowie Regierungsstatthalterinnen und Regierungsstatthalter in Baubewilligungsangelegenheiten. Sie nimmt namentlich Stellung zu Fragen der Bauund Ausnahmebewilligungspflicht, des Baubewilligungsverfahrens, der baupolizeilichen Vorschriften und der Berechnung der Nutzungsziffern. *
 Art. 50
 Widerhandlungen
 1
@@ -1852,6 +1851,11 @@ Beschluss
 09.06.2016
 09.06.2016
 09.06.2016
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 725.1
 Inkrafttreten
@@ -1861,6 +1865,11 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Art. 22 Abs. 3
@@ -1869,11 +1878,21 @@ Art. 23
 Art. 27 Abs. 1
 Art. 27 Abs. 1, a
 Art. 49 Abs. 1
+Art. 9 Abs. 2
+Art. 19 Abs. 1
+Art. 22 Abs. 1
+Art. 39 Abs. 3
+Art. 49 Abs. 1
 
 Änderung
 geändert
 eingefügt
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1885,6 +1904,11 @@ BAG-Fundstelle
 17-009
 17-009
 17-009
+20-065
+20-065
+20-065
+20-065
+20-065
 
 725.1
 
@@ -1928,12 +1952,12 @@ Art. 9 Abs. 1, i
 Art. 9 Abs. 1, k
 Art. 9 Abs. 1, k
 Art. 9 Abs. 1, l
+Art. 9 Abs. 2
 Art. 10 Abs. 3a
 Art. 11 Abs. 1, a
 Art. 11 Abs. 1, l
 Art. 11 Abs. 2
 Art. 12 Abs. 1
-Art. 12 Abs. 2
 
 Beschluss
 22.03.1994
@@ -1972,11 +1996,11 @@ Beschluss
 04.06.2008
 09.06.2016
 09.06.2016
+24.06.2020
 09.06.2016
 28.01.2009
 09.06.2016
 06.09.2000
-28.01.2009
 28.01.2009
 
 Inkrafttreten
@@ -2016,11 +2040,11 @@ Inkrafttreten
 01.01.2009
 01.04.2017
 01.04.2017
+01.08.2020
 01.04.2017
 01.09.2009
 01.04.2017
 01.01.2001
-01.09.2009
 01.09.2009
 
 Änderung
@@ -2060,8 +2084,8 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2104,15 +2128,16 @@ BAG-Fundstelle
 08-132
 17-009
 17-009
+20-065
 17-009
 09-65
 17-009
 00-128
 09-65
-09-65
 
 33
 Element
+Art. 12 Abs. 2
 Art. 13 Abs. 1, b
 Art. 13 Abs. 1, b
 Art. 13 Abs. 1, e
@@ -2129,6 +2154,8 @@ Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 16 Abs. 1
 Art. 19
+Art. 19 Abs. 1
+Art. 22 Abs. 1
 Art. 22 Abs. 1
 Art. 22 Abs. 1
 Art. 22 Abs. 1, f
@@ -2150,17 +2177,15 @@ Art. 31 Abs. 3
 Art. 35 Abs. 2
 Art. 39 Abs. 1
 Art. 39 Abs. 3
+Art. 39 Abs. 3
 Art. 40
 Art. 40 Abs. 1
 Art. 40 Abs. 2
 Art. 41 Abs. 1
-Art. 42 Abs. 1
-Art. 44 Abs. 1
-Art. 47
-Art. 47a
 
 725.1
 Beschluss
+28.01.2009
 28.01.2009
 09.06.2016
 06.09.2000
@@ -2177,8 +2202,10 @@ Beschluss
 28.01.2009
 09.06.2016
 25.11.2004
+24.06.2020
 29.10.1997
 28.01.2009
+24.06.2020
 28.01.2009
 06.09.2000
 09.06.2016
@@ -2198,16 +2225,14 @@ Beschluss
 28.01.2009
 28.01.2009
 29.10.1997
+24.06.2020
 28.01.2009
 28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-29.04.1996
 28.01.2009
 28.01.2009
 
 Inkrafttreten
+01.09.2009
 01.09.2009
 01.04.2017
 01.01.2001
@@ -2224,8 +2249,10 @@ Inkrafttreten
 01.09.2009
 01.04.2017
 01.08.2005
+01.08.2020
 01.01.1998
 01.09.2009
+01.08.2020
 01.09.2009
 01.01.2001
 01.04.2017
@@ -2245,12 +2272,9 @@ Inkrafttreten
 01.09.2009
 01.09.2009
 01.01.1998
+01.08.2020
 01.09.2009
 01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.07.1996
 01.09.2009
 01.09.2009
 
@@ -2267,7 +2291,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2292,16 +2319,14 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+09-65
 09-65
 17-009
 00-128
@@ -2318,8 +2343,10 @@ BAG-Fundstelle
 09-65
 17-009
 05-50
+20-065
 97-100
 09-65
+20-065
 09-65
 00-128
 17-009
@@ -2339,53 +2366,75 @@ BAG-Fundstelle
 09-65
 09-65
 97-100
+20-065
 09-65
 09-65
-09-65
-09-65
-09-65
-96-40
 09-65
 09-65
 
 725.1
 Element
+Art. 42 Abs. 1
+Art. 44 Abs. 1
+Art. 47
+Art. 47a
 Art. 48
 Art. 48 Abs. 3
 Art. 49
+Art. 49 Abs. 1
 Art. 49 Abs. 1
 Art. 50 Abs. 1
 Art. 50 Abs. 1
 
 34
 Beschluss
+28.01.2009
+29.04.1996
+28.01.2009
+28.01.2009
 25.11.2004
 25.11.2004
 25.11.2004
 09.06.2016
+24.06.2020
 25.11.2004
 14.12.2004
 
 Inkrafttreten
+01.09.2009
+01.07.1996
+01.09.2009
+01.09.2009
 01.08.2005
 01.08.2005
 01.08.2005
 01.04.2017
+01.08.2020
 01.08.2005
 01.01.2007
 
 Änderung
+geändert
+geändert
+geändert
+eingefügt
 Titel geändert
 aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
+09-65
+96-40
+09-65
+09-65
 05-50
 05-50
 05-50
 17-009
+20-065
 05-50
 06-81 | 06-89
