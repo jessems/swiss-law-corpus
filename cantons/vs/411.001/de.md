@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.001"
 title: "Verordnung betreffend das Gesetz über die Primarschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/100613/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19621"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 betreffend das Gesetz über die Primarschule
 (VGPS)
-vom 11.02.2015 (Stand 01.08.2015)
+vom 11.02.2015 (Stand 01.08.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Verfassung des Kantons Wallis vom 8. März
@@ -56,14 +56,13 @@ Art. 3
 Grundsätze
 
 Die für das Unterrichtswesen zuständige Dienststelle (nachfolgend: die
-Dienststelle genannt) prüft die von der Schuldirektion eingereichten und
-vom Schulinspektor der betroffenen Schulregion gebilligten Organisationsanträge, wobei die vom Staatsrat dafür festgelegten nötigen Ressourcen
-berücksichtigt werden.
+Dienststelle) prüft die von der Schuldirektion eingereichten und vom
+pädagogischen Berater des Bereichs Sonderschulwesen und vom Schulinspektor der betroffenen Schulregion gebilligten Organisationsanträge, wobei die vom Staatsrat dafür festgelegten nötigen Ressourcen berücksichtigt
+werden müssen. *
 1
 
-Jeder Organisationsmodus, namentlich bei den Klassen 1H bis 2H, Mehrjahrgangsklassen oder anderen Klassen (ausser Sonderschulklassen),
-muss während allen Halbtagen mindestens sieben Schüler umfassen. Wird
-dieser Mindestbestand nicht erreicht, prüft die lokale Behörde die Möglichkeit, mit einer benachbarten Gemeinde oder Schule zusammenzuarbeiten.
+Bei jedem Organisationsmodus (ausser den Sonderschulklassen) müssen
+während allen Halbtagen mindestens sieben Schüler anwesend sein. *
 2
 
 Jedes Gesuch über die Eröffnung einer Klasse wird von der Dienststelle
@@ -71,15 +70,12 @@ entschieden. Dabei müssen folgende Kriterien beachtet werden:
 3
 
 a)
-b)
-c)
-d)
-
 die für die kommenden Jahre voraussichtlichen Schülerbestände;
+b)
 die möglichen Zusammenschlüsse;
-die Gewährung von Sonderschullektionen;
+c) * die Gewährung von Lektionen für die Organisation sonderpädagogischer Massnahmen und Hilfsmassnahmen;
+d)
 die Gewährung von ergänzenden Ressourcen (Lektionen).
-
 Die erste Stufe der Dotation berücksichtigt die Zahl der anerkannten Klassen und die Anzahl Lektionen, die der Stundentafel der Schüler entsprechen.
 4
 
@@ -92,7 +88,7 @@ Fächern, besondere Klassenformen).
 Ein dritter Teil der Dotation berücksichtigt die Bedürfnisse des Schulzentrums hinsichtlich Unterstützungs- und Sonderschulmassnahmen sowie gestalterischen Aktivitäten.
 6
 
-Besondere Situationen in einer Klasse (ein oder mehrere Schüler mit einer Behinderung, grosser Anteil fremdsprachiger Schüler, Mehrjahrgangsklassen oder sehr kleine Klassen) werden von der Dienststelle geprüft.
+Besondere Situationen in einer Klasse (ein oder mehrere Schüler mit besonderen Bedürfnissen, grosser Anteil fremdsprachiger Schüler, Mehrjahrgangsklassen oder sehr kleine Klassen) werden von der Dienststelle überprüft. *
 7
 
 Falls die Entwicklung der Schülerbestände im gleichen Jahr die Schliessung von zwei und mehr Klassen innerhalb einer Gemeinde erfordert, prüft
@@ -106,7 +102,8 @@ Art. 4
 
 Organisationsnormen
 
-Der Staatsrat entscheidet über die Organisationsnormen, welche die Anzahl Klassen in Bezug auf die Schülerzahl und die durchschnittliche Klassengrösse sind.
+Der Staatsrat legt die Organisationsnormen fest, namentlich die Anzahl
+Klassen oder Klassengruppen in Bezug auf die Schülerzahl und die durchschnittliche Klassengrösse. *
 1
 
 3 Organisation der Schulwoche
@@ -128,7 +125,7 @@ Zyklus 1
 In der 1H wird der Unterricht halbtags organisiert. Es ist für eine gleichmässige Verteilung über die ganze Woche zu sorgen.
 1
 
-Für die Schüler der 1H findet die Schulwoche über mindestens vier Halbtage verteilt statt, für die Schüler der 2H über mindestens acht Halbtage.
+Für die Schüler der 1H findet die Schulwoche über mindestens vier Halbtage verteilt statt, für die Schüler der 2H über mindestens sieben Halbtage. *
 2
 
 Das Departement kann Abweichungen bewilligen, um namentlich eine Organisation der Schulwoche in Blockzeiten zu ermöglichen.
@@ -141,22 +138,18 @@ Für die 3H und 4H findet die Schulwoche über acht Halbtage verteilt statt.
 Diese Organisation muss grundsätzlich für mindestens drei aufeinanderfolgende Jahre aufgebaut werden.
 5
 
-Art. 7
+Art. 7 *
 
-Alternierender Stundenplan - Schuljahre 3H und 4H
-
-Je nach Profil der Klasse ist bei einem Schülerbestand von 18 Schülern
-oder mehr oder bei Klassen, die zwei oder mehr Schuljahre umfassen, ein
-alternierender Stundenplan möglich. Die Schuldirektion unterbreitet ihren
-Antrag dem Schulinspektor. Der Entscheid wird von der Dienststelle gefällt.
-1
+…
 
 Art. 8
-1
 
 Zyklus 2 - Schuljahre 5H bis 8H
 
+1
+
 Die Schulwoche findet auf mindestens neun Halbtage verteilt statt.
+
 3
 
 411.001
@@ -167,12 +160,12 @@ Empfang und Pause
 
 Der Empfang der Schüler erfolgt vor Beginn der Unterrichtslektionen.
 
-Falls ein Halbtag drei oder mehr Lektionen dauert, ist eine Pause zwingend. Die Pause findet wenn möglich draussen vor dem Schulgebäude
-statt in einer dazu vorgesehenen Umgebung, die den Bedürfnissen der
-Schüler entspricht.
+Falls ein Halbtag drei oder mehr Lektionen dauert, ist eine grosse Pause
+und, falls nötig, ein kleinerer Unterbruch zwischendurch zwingend. Die
+grosse Pause findet, wenn möglich, draussen vor dem Schulgebäude in einer dazu vorgesehenen Umgebung, die den Bedürfnissen der Schüler entspricht, statt. *
 2
 
-Die Dauer der Pause wird je nach lokalen Gegebenheiten festgelegt, dauert aber mindestens 15 Minuten.
+Die Dauer der grossen Pause wird je nach lokalen Gegebenheiten festgelegt, dauert aber mindestens 15 Minuten. *
 3
 
 Art. 10
@@ -206,21 +199,21 @@ Unterrichtszeit Schüler
 Die Schüler werden gemäss folgender Anzahl Wochenlektionen unterrichtet.
 1
 
-a)
+a) *
 b)
 c)
 d)
 
 4
 
-12 Lektionen für die Schüler der 1H;
+16 Lektionen für die Schüler der 1H;
 24 Lektionen für die Schüler der 2H;
 28 Lektionen für die Schüler der 3H und 4H;
 32 Lektionen für die Schüler der 5H bis 8H.
 
 411.001
-Die Klassen 1H und 2H können in besonderen Situationen mit unterschiedlicher Lektionenzahl organisiert werden, wobei ein Total von 36 Lektionen innerhalb von zwei Schuljahren eingehalten werden muss. Die
-Dienststelle entscheidet über diese Schulorganisation.
+Die Klassen 1H und 2H können in besonderen Situationen mit unterschiedlicher Lektionenzahl organisiert werden, wobei ein Total von 40 Lektionen innerhalb von zwei Schuljahren eingehalten werden muss. Die
+Dienststelle entscheidet über diese Organisation. *
 2
 
 5 Besondere Aktivitäten
@@ -243,8 +236,9 @@ Klassenlehrperson
 
 Das Departement erarbeitet für die Klassenlehrperson ein Pflichtenheft.
 
-Die Klassenlehrperson muss mehr als ein 50 Prozent Pensum in ihrer
-Klasse absolvieren. Besondere Fälle werden durch das Departement entschieden.
+Die Klassenlehrperson muss mehr als ein 50-Prozent-Pensum in ihrer
+Klasse absolvieren. Besondere Fälle bilden Gegenstand eines Entscheides
+des Schulinspektors. *
 2
 
 Die Klassenlehrperson trägt die volle Verantwortung für die Gesamtheit
@@ -263,12 +257,17 @@ von 1'440 Franken, der einer halben Unterrichtslektion entspricht (Fr.
 5
 
 411.001
+Der Stellvertreter der Klassenlehrperson kann die erwähnte Vergütung ab
+der 20. Woche erhalten, d. h. 1/38 für jede zusätzliche Woche. *
+5
+
 Art. 15
 
 Lehrpersonen, die sich eine Stelle teilen und andere Fachpersonen
 
 Lehrpersonen, die sich eine Stelle teilen, arbeiten eng zusammen. Der
-Entscheid fällt in die Zuständigkeit des Direktors.
+Entscheid fällt in die Zuständigkeit des Direktors, der die diesbezüglichen
+Weisungen des Departements befolgt. *
 1
 
 Die Aufteilung der Fächer erfolgt gemäss den pädagogischen Grundsätzen, welche eine kohärente Didaktik fördern.
@@ -353,8 +352,8 @@ Art. 20
 
 Schulische Mediation
 
-Das Konzept zur schulischen Mediation regelt namentlich die Rekrutierung, die Auswahl, die Ausbildung, die Koordination, das Pflichtenheft der
-Schulmediatoren sowie die von ihnen zu erarbeitenden Berichte.
+Die Weisungen zur schulischen Mediation regeln namentlich die Rekrutierung, die Auswahl, die Ausbildung, die Koordination, das Pflichtenheft der
+Schulmediatoren sowie die von ihnen zu erarbeitenden Berichte. *
 1
 
 8 Begleitetes und beaufsichtigtes Studium, Hausaufgaben
@@ -362,9 +361,10 @@ Art. 21
 
 Begleitetes Studium
 
-Die Schüler aus dem Zyklus 2, die für das Erledigen ihrer Hausaufgaben
-besondere Hilfe benötigen, können zum begleiteten Studium zugelassen
-werden.
+Die Schüler aus dem Zyklus 2, die besondere Hilfe benötigen, können
+zum begleiteten Studium zugelassen werden. In besonderen Fällen kann
+die Direktion es einem Schüler der 4H erlauben, am begleiteten Studium
+teilzunehmen. *
 1
 
 Dieses begleitete Studium wird von den Schuldirektionen ausserhalb der
@@ -380,9 +380,7 @@ während des Schuljahres gestellt werden. Grundsätzlich sind beim begleiteten S
 begleiteten Studiums ist zeitlich beschränkt und kann erneuert werden.
 3
 
-Die der Lehrperson, welche in der Regel Inhaberin eines Diploms für den
-Unterricht im Zyklus 2 ist, zugeteilten Lektionen für das begleitete Studium
-werden in die Lehrermeldung eingetragen.
+Die der Lehrperson zugeteilten Lektionen für das begleitete Studium werden in die Lehrermeldung eingetragen. *
 4
 
 Die in den ersten oder letzten Wochen nicht verwendeten Lektionen werden, unter der Verantwortung der Direktion und sofern ein erwiesener
@@ -440,43 +438,49 @@ Privatunterricht zu Hause
 Privatunterricht zu Hause ist speziellen Situationen vorbehalten, namentlich bei Krankheit und Therapie.
 1
 
+Die Bedingungen sind in den Weisungen des Departements betreffend
+Privatunterricht zu Hause festgelegt. *
+2
+
 10 Finanzielle Beteiligung
-Art. 27
+Art. 27 *
 
-Schulbesuch ausserhalb der Wohngemeinde und finanzielle
-Beteiligung
+…
 
-Der Schulbesuch ausserhalb der Wohngemeinde ist während der obligatorischen Schulzeit nur aus folgenden Gründen möglich:
-1
-
-a)
-
-geografische Sachzwänge;
 9
 
 411.001
-b)
+Art. 27a * Schulbesuch ausserhalb der Wohngemeinde – Grundsätze
+Der Schüler besucht die öffentliche Schule seiner Wohngemeinde. Die
+Gemeinden können aber mit der Zustimmung der Dienststelle untereinander Vereinbarungen treffen, die von dieser Regel abweichen.
+1
 
-Besuch einer Schule, an der in der zweiten Amtssprache des Kantons
-unterrichtet wird.
-
-Liegen geografische Sachzwänge vor oder wohnt die Familie nahe der
-Sprachgrenze der beiden Kantonsteile, kann der Schulinspektor auf Gesuch der Eltern oder des gesetzlichen Vertreters des Schülers und mit der
-Zustimmung der Gemeinden über den Einschulungsort entscheiden. In einem Staatsratsentscheid wird festgelegt, welchen Betrag die Wohnsitzgemeinde der Schulgemeinde zu bezahlen hat. Die Eltern werden zu einer
-Beteiligung in der Höhe von maximal 400 Franken pro Schuljahr verpflichtet. Die Beteiligung der Eltern wird der Gemeinde am Schulort überwiesen.
-Sämtliche übrigen Kosten (Anreise, Mahlzeiten und beaufsichtigtes Studium) gehen zulasten der Eltern.
+Sämtliche Gesuche zur Einschulung ausserhalb der Wohngemeinde behandelt die Dienststelle nach Einholen der Vormeinung des Schulinspektors, welcher die Vormeinung der entsprechenden Gemeinden beantragt
+und die Eltern anhört.
 2
 
-Um die Zweisprachigkeit eines Kindes auf schulischer Ebene zu erhalten
-oder zu fördern, kann beim Schulinspektor ein Gesuch eingereicht werden.
-Mit der Zustimmung der Gemeinden kann der Schulinspektor bewilligen,
-dass ein im französischsprachigen Teil des Kantons wohnhafter Schüler die
-seinem Wohnort nahe gelegenste deutschsprachige Schule besucht. Das
-gleiche gilt für Schüler, die im deutschsprachigen Teil des Kantons wohnen.
-In einem Staatsratsentscheid wird festgelegt, welchen Betrag die Wohnsitzgemeinde der Schulgemeinde zu bezahlen hat. Die Eltern werden zu einer
-Beteiligung in der Höhe von maximal 400 Franken pro Schuljahr verpflichtet. Die Beteiligung der Eltern wird der Gemeinde am Schulort überwiesen.
-Sämtliche übrigen Kosten (Anreise, Mahlzeiten und beaufsichtigtes Studium) gehen zulasten der gesetzlichen Vertreter.
+Bei Wohnsitzwechsel während des Schuljahres kann der Schulinspektor
+dem Schüler erlauben, das Schuljahr mit der Klasse zu beenden, mit der er
+es begonnen hat.
 3
+
+Der Besuch einer Schule ausserhalb des Kantons sowie der Empfang von
+Schülern, die aus einem anderen Kanton stammen, werden in interkantonalen Vereinbarungen geregelt.
+4
+
+5
+
+Das Departement erlässt Weisungen in diesem Zusammenhang.
+
+Art. 27b * Schulbesuch ausserhalb der Wohngemeinde – Finanzierung
+Die Schulgemeinde kann bei der Wohnsitzgemeinde des externen Schülers einen finanziellen Beitrag einfordern, der pro Schuljahr 2'400 Franken
+für die Primarstufe und 4'000 Franken für die Sekundarstufe I beträgt.
+1
+
+Die gesetzlichen Vertreter, die einen Wechsel des Schulortes beantragen,
+sind für die Organisation und Finanzierung der Transporte des Kindes verantwortlich. Wird ein Wechsel des Schulortes auferlegt, so gehen die
+Transportkosten zulasten der Wohnsitzgemeinde des Schülers.
+2
 
 11 Verschiedenes
 Art. 28
@@ -491,18 +495,18 @@ betreffend Wohnort des Kindes vorlegen.
 Art. 29
 1
 
+10
+
 Schutz der Persönlichkeit und Datenschutz
 
 Im Rahmen der Schule ist der Schüler in seiner Privatsphäre geschützt.
 
+411.001
 Jede Aufnahme von mündlichen, schriftlichen oder gefilmten Daten durch
 Dritte, welche nicht Teil der Schule sind, müssen vorgängig durch die
 Schuldirektion und den/die gesetzlichen Vertreter bewilligt werden.
 2
 
-10
-
-411.001
 Ohne Zustimmung der Schuldirektion und der Dienststelle dürfen Lehrpersonen keine Schülerdaten herausgeben.
 3
 
@@ -547,37 +551,247 @@ Die vorliegende Verordnung tritt am 1. August 2015 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.02.2015
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
 
 12
 
 Inkrafttreten
 01.08.2015
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3, c)
+Art. 3 Abs. 7
+Art. 4 Abs. 1
+Art. 6 Abs. 2
+Art. 7
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 5
+Art. 15 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 4
+Art. 26 Abs. 2
+Art. 27
+Art. 27a
+Art. 27b
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 8/2015
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
 
 411.001
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3, c)
+Art. 3 Abs. 7
+Art. 4 Abs. 1
+Art. 6 Abs. 2
+Art. 7
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 5
+Art. 15 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 4
+Art. 26 Abs. 2
+Art. 27
+Art. 27a
+Art. 27b
 
 Beschluss
 11.02.2015
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
+04.03.2020
 
 Inkrafttreten
 01.08.2015
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 8/2015
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
+RO/AGS 2020-025
 
 13
