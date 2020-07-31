@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "921.11"
 title: "Verordnung zum Einführungsgesetz Landwirtschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/921.11/versions/842/show_as_json"
+version: "2020-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/921.11/versions/2121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20030"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz Landwirtschaft
 
-Vom 19. Dezember 2000 (Stand 1. Januar 2011)
+Vom 19. Dezember 2000 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -35,6 +35,8 @@ beschliesst:
 
 - a) für einzelbetriebliche Massnahmen bei Beiträgen unter 20 000 Franken;
 - b) für gemeinschaftliche Massnahmen bei Beiträgen unter 30 000 Franken.
+
+<sup>2</sup> Keine Mindestbeträge gelten bei baulichen Massnahmen und Einrichtungen gemäss Art. 18 Abs. 3 der Verordnung über die Strukturverbesserungen in der Landwirtschaft[^2]. \*
 
 ###### § 3 \* …
 
@@ -65,14 +67,14 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende Verordnungen aufgehoben:
 
-- a) Vollziehungsverordnung zum Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen vom 28. Dezember 1946[^2];
-- b) Vollziehungsverordnung zum Bundesgesetz über die Investitionskredite und Betriebshilfe in der Landwirtschaft vom 4. September 1962[^3];
-- c) Verordnung über die Unfallversicherung und die Unfallverhütung in der Landwirtschaft vom 20. November 1970[^4];
-- d) Vollziehungsverordnung zum Bundesgesetz über Bewirtschaftungsbeiträge an die Landwirtschaft vom 13. Januar 1981[^5];
-- e) Vollziehungsverordnung zum Gesetz über die Unterstützung von Bodenverbesserungen und landwirtschaftlichen Bauten (Bodenverbesserungsverordnung) vom 19. Oktober 1964[^6];
-- f) Verordnung über das Qualitätssicherungssystem in der Milchwirtschaft vom 8. Juli 1997[^7].
+- a) Vollziehungsverordnung zum Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen vom 28. Dezember 1946[^3];
+- b) Vollziehungsverordnung zum Bundesgesetz über die Investitionskredite und Betriebshilfe in der Landwirtschaft vom 4. September 1962[^4];
+- c) Verordnung über die Unfallversicherung und die Unfallverhütung in der Landwirtschaft vom 20. November 1970[^5];
+- d) Vollziehungsverordnung zum Bundesgesetz über Bewirtschaftungsbeiträge an die Landwirtschaft vom 13. Januar 1981[^6];
+- e) Vollziehungsverordnung zum Gesetz über die Unterstützung von Bodenverbesserungen und landwirtschaftlichen Bauten (Bodenverbesserungsverordnung) vom 19. Oktober 1964[^7];
+- f) Verordnung über das Qualitätssicherungssystem in der Milchwirtschaft vom 8. Juli 1997[^8].
 
-<sup>2</sup> Mit Inkrafttreten dieser Verordnung werden folgende Verordnungen wie folgt geändert:[^8]
+<sup>2</sup> Mit Inkrafttreten dieser Verordnung werden folgende Verordnungen wie folgt geändert:[^9]
 
 ###### § 8 Inkrafttreten
 
@@ -88,19 +90,22 @@ GS 26, 901
 |---|---|---|---|---|
 | 19.12.2000 | 01.01.2001 | Erlass | Erstfassung | GS 26, 901 |
 | 14.12.2010 | 01.01.2011 | § 3 | aufgehoben | GS 30, 801 |
+| 23.06.2020 | 01.08.2020 | § 2 Abs. 2 | eingefügt | GS 2020/041 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2000 | 01.01.2001 | Erstfassung | GS 26, 901 |
+| § 2 Abs. 2 | 23.06.2020 | 01.08.2020 | eingefügt | GS 2020/041 |
 | § 3 | 14.12.2010 | 01.01.2011 | aufgehoben | GS 30, 801 |
 
 [^1]: BGS 921.1
-[^2]: GS 15, 421
-[^3]: GS 18, 397
-[^4]: GS 19, 829
-[^5]: GS 22, 1
-[^6]: GS 18, 637
-[^7]: GS 25, 623
-[^8]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht aufgeführt.
+[^2]: SR 913.1
+[^3]: GS 15, 421
+[^4]: GS 18, 397
+[^5]: GS 19, 829
+[^6]: GS 22, 1
+[^7]: GS 18, 637
+[^8]: GS 25, 623
+[^9]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht aufgeführt.
