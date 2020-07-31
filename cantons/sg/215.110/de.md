@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "215.110"
-title: "Aufnahmereglement der Mittelschule"
+title: "Aufnahmereglement der Mittelschulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/185251/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17024"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 215.110
 
-Aufnahmereglement der Mittelschule
-vom 25. Juni 2011 (Stand 1. August 2016)
+Aufnahmereglement der Mittelschulen*
+vom 25. Juni 2011 (Stand 1. August 2020)
 
 Der Erziehungsrat des Kantons St.Gallen
 erlässt
@@ -184,8 +184,8 @@ Aufnahmeprüfungskommissionen
 a) Bestand
 
 Den Aufnahmeprüfungskommissionen gehören an:
-a) vom Erziehungsrat gewählte Mittelschul- und Sekundarlehrpersonen; 3
-b) vom Amt für Berufsbildung gewählte Berufsmaturitätslehrpersonen.
+a)* vom Bildungsrat gewählte Mittelschul- und Sekundarlehrpersonen; 3
+b)* von der Fachkommission Berufsmaturität gewählte Berufsmaturitätslehrpersonen.
 1
 
 Art. 11
@@ -226,6 +226,17 @@ Die Prüfung wird durch die von der Rektorin oder dem Rektor bezeichneten
 Lehrpersonen abgenommen.
 1
 
+3
+4
+5
+
+4
+
+Vgl. Art. 72 MSG, sGS 215.1.
+Art. 8 dieses Erlasses.
+Art. 15 dieses Erlasses.
+
+215.110
 Art. 14
 
 Eignungsbericht
@@ -233,19 +244,6 @@ Eignungsbericht
 Die Rektorin oder der Rektor holt bei der zuletzt besuchten Schule einen Eignungsbericht ein.6
 1
 
-3
-4
-5
-6
-
-4
-
-Vgl. Art. 72 MSG, sGS 215.1.
-Art. 8 dieses Erlasses.
-Art. 15 dieses Erlasses.
-Vgl. Art. 35 Abs. 2 MSG, sGS 215.1.
-
-215.110
 Dieser gibt Auskunft über:
 a) Leistung und Arbeitshaltung;
 b) Begabung und Eignung;
@@ -281,6 +279,19 @@ Die Prüfung gilt als nicht bestanden.
 
 Vor der Prüfung wird auf diese Bestimmung aufmerksam gemacht.
 
+Art. 16a*
+
+Prüfungsversäumnis
+
+Bei Prüfungsversäumnis hat Anspruch auf Nachprüfung, wer:
+a) ein ärztliches Zeugnis vorweist und
+b) die Schulleitung vor der Prüfung über die Abwesenheit informiert.
+1
+
+Sind die Voraussetzungen nach Abs. 1 dieser Bestimmung nicht erfüllt, gilt die
+nicht absolvierte Aufnahmeprüfung als nicht bestanden.
+2
+
 4. Prüfungsresultat
 Art. 17
 
@@ -295,6 +306,13 @@ Die Leistungen werden mit Noten von 6 bis 1 bewertet. Die Noten 6 bis 4 bezeichn
 Bei mündlichen Prüfungen sind halbe Noten, bei schriftlichen Zehntelsnoten zulässig.
 2
 
+6
+
+Vgl. Art. 35 Abs. 2 MSG, sGS 215.1.
+
+5
+
+215.110
 Art. 18
 1
 
@@ -309,16 +327,13 @@ schriftlich und mündlich geprüft wurde, wobei die schriftliche Prüfungsnote
 doppelt gezählt wird.
 2
 
-5
-
-215.110
 Art. 19*
 
 Konferenz
 
 Die Prüfungskonferenz beschliesst über den Prüfungserfolg, soweit dieser Erlass
 nichts anderes bestimmt. Ihr gehören an:
-a) zwei vom Erziehungsrat aus seiner Mitte bestimmte Mitglieder als Präsidentin
+a)* zwei vom Bildungsrat aus seiner Mitte bestimmte Mitglieder als Präsidentin
 oder Präsident und Vizepräsidentin oder Vizepräsident;
 b) die Rektorin oder der Rektor;
 c) ein weiteres Mitglied der Schulleitung;
@@ -353,6 +368,9 @@ des Eignungstests nach Art. 9a dieses Erlasses vorbehalten.*
 Wer eine tiefere Prüfungspunktzahl als 16 erreicht, wird abgewiesen. Vorbehalten bleiben Art. 22 und 23 dieses Erlasses.*
 2
 
+6
+
+215.110
 Art. 22
 
 Bandbreite
@@ -369,15 +387,14 @@ Für die übrigen Bewerberinnen und Bewerber ist Abs. 1 dieser Bestimmung nicht
 anwendbar.
 2
 
-6
-
-215.110
 Art. 23
 
 b) Wirtschaftsmittelschule, Informatikmittelschule und Fachmittelschule*
 
-In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule aufgenommen werden können Bewerberinnen und Bewerber, die eine Prüfungspunktzahl von wenigstens 15 erreicht haben. Für die Aufnahme in die Infor matikmittelschule bleibt das zusätzliche Bestehen des Eignungstests nach Art. 9a
-dieses Erlasses vorbehalten.*
+In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule aufgenommen werden können Bewerberinnen und Bewerber, die mit der
+Prüfungsanmeldung einen Eignungsbericht der zuletzt besuchten Schule nach
+Art. 14 dieses Erlasses eingereicht und eine Prüfungspunktzahl von wenigstens 15
+erreicht haben. Für die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen des Eignungstests nach Art. 9a dieses Erlasses vorbehalten.*
 a)* …
 b)* …
 1
@@ -404,6 +421,17 @@ Die Lehrpersonen der zuletzt besuchten Schule können in die Prüfungsarbeiten
 ihrer Schülerinnen und Schüler Einsicht nehmen.
 2
 
+Den Lehrpersonen der zuletzt besuchten Schule kann mitgeteilt werden, ob ihre
+Schülerinnen und Schüler die Probezeit bestanden haben.*
+3
+
+7
+
+Art. 35 Abs. 2 MSG, sGS 215.1.
+
+7
+
+215.110
 5. Probezeit und Wiederholung der Prüfung
 Art. 26
 1
@@ -433,14 +461,8 @@ beim nächsten ordentlichen Termin wiederholen.*
 
 2
 
-7
-
 Eine zweite Wiederholung ist ausgeschlossen.
-Art. 35 Abs. 2 MSG, sGS 215.1.
 
-7
-
-215.110
 6. Klassenbildung*
 Art. 28a*
 
@@ -462,6 +484,13 @@ c) das Schwerpunktfach wechseln.
 Vorbehalten bleibt die Zuteilung an eine andere Schule zur Bildung ausgeglichener Klassen oder zur angemessenen räumlichen Auslastung 8.
 3
 
+8
+
+8
+
+Art. 4bis des Mittelschulgesetzes, sGS 215.1.
+
+215.110
 Art. 29
 
 Wechsel des Schwerpunktfachs oder des Berufsfelds
@@ -492,16 +521,6 @@ Der Wechsel kann von der Rektorin oder dem Rektor abgelehnt werden, wenn
 die Bildung ausgeglichener Klassen beeinträchtigt wird.
 2
 
-8
-9
-
-8
-
-Art. 4bis des Mittelschulgesetzes, sGS 215.1.
-Art. 4bis des Mittelschulgesetzes, sGS 215.1.
-
-215.110
-
 III. Übertritt in eine höhere Klasse
 Art. 31
 
@@ -523,8 +542,15 @@ erfolgt auf eine Probezeit von einem Semester.*
 
 3
 
+9
+
 Verfügungen über Promotion und Disziplinarmassnahmen bleiben gültig.
 
+Art. 4bis des Mittelschulgesetzes, sGS 215.1.
+
+9
+
+215.110
 Art. 32
 
 Andere Mittelschulen
@@ -567,9 +593,6 @@ Wer eine andere Schule wegen eines drohenden Ausschlusses verlässt, kann von
 der Rektorin oder vom Rektor abgewiesen werden.
 3
 
-9
-
-215.110
 Art. 35
 
 Hospitierende
@@ -581,15 +604,24 @@ die definitive Aufnahme von Hospitierenden 10 aufgrund der Leistungen im Unterri
 IV. Schlussbestimmungen
 Art. 36
 
-(4.)
-
 Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
 a) das Aufnahmereglement des Gymnasiums vom 24. Juni 1998;11
-b) das Aufnahmereglement der Wirtschaftsmittelschule und der Fachmittelschule vom 15. Dezember 1999.12
 1
 
+10
+11
+
+10
+
+Art. 20 MSV, sGS 215.11.
+nGS 33–77 (sGS 215.31).
+
+(4.)
+
+215.110
+b) das Aufnahmereglement der Wirtschaftsmittelschule und der Fachmittelschule vom 15. Dezember 1999.12
 Art. 37
 
 Vollzugsbeginn
@@ -598,23 +630,20 @@ Dieser Erlass wird nach der Genehmigung durch die Regierung 13 ab 1. August
 2011 angewendet.
 1
 
-10
-11
 12
 13
 
-10
-
-Art. 20 MSV, sGS 215.11.
-nGS 33–77 (sGS 215.31).
 nGS 35–2 (sGS 215.41).
 Art. 35 Abs. 2 MSG, sGS 215.1.
+
+11
 
 215.110
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Erlasstitel
 Art. 1, Abs. 1, a)
 Art. 1, Abs. 1, b)
 Art. 3
@@ -623,18 +652,24 @@ Art. 3, Abs. 3, b)
 Art. 4, Abs. 1, b)
 Art. 5, Abs. 1, b)
 Art. 9a
+Art. 10, Abs. 1, a)
+Art. 10, Abs. 1, b)
 Art. 12, Abs. 2, c)
 Art. 12, Abs. 2, e)
 Art. 12, Abs. 2, f)
 Art. 12, Abs. 3
+Art. 16a
 Art. 19
+Art. 19, Abs. 1, a)
 Art. 21, Abs. 1
 Art. 21, Abs. 2
 Art. 23
 Art. 23, Abs. 1
+Art. 23, Abs. 1
 Art. 23, Abs. 1, a)
 Art. 23, Abs. 1, b)
 Art. 23, Abs. 2
+Art. 25, Abs. 3
 Art. 28, Abs. 1
 Gliederungstitel 2.6.
 Art. 28a
@@ -643,6 +678,8 @@ Art. 29, Abs. 1, b)
 Art. 29, Abs. 2
 Art. 29, Abs. 3
 Art. 31, Abs. 2
+
+12
 
 Änderungstyp
 Grunderlass
@@ -653,19 +690,26 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
 Artikeltitel geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 geändert
 geändert
 eingefügt
@@ -677,6 +721,7 @@ geändert
 
 nGS-Fundstelle
 46–104
+2020-041
 2017-003
 2017-003
 47–71
@@ -685,17 +730,22 @@ nGS-Fundstelle
 2017-003
 2017-003
 2017-003
+2020-041
+2020-041
 2017-003
 2017-003
 2017-003
 2017-003
+2020-041
 47–71
+2020-041
 2017-003
 2017-003
 2017-003
 
 Erlassdatum
 25.06.2011
+18.03.2020
 17.10.2016
 17.10.2016
 15.02.2012
@@ -704,17 +754,22 @@ Erlassdatum
 17.10.2016
 17.10.2016
 17.10.2016
+18.03.2020
+18.03.2020
 17.10.2016
 17.10.2016
 17.10.2016
 17.10.2016
+18.03.2020
 15.02.2012
+18.03.2020
 17.10.2016
 17.10.2016
 17.10.2016
 
 Vollzugsbeginn
 01.08.2011
+01.08.2020
 01.08.2016
 01.08.2016
 keine Angabe
@@ -723,19 +778,25 @@ keine Angabe
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2020
+01.08.2020
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2020
 keine Angabe
+01.08.2020
 01.08.2016
 01.08.2016
 01.08.2016
 
 2017-003
+2020-041
 2017-003
 2017-003
 2017-003
+2020-041
 2017-003
 2014-048
 2014-048
@@ -746,9 +807,11 @@ keine Angabe
 2017-003
 
 17.10.2016
+18.03.2020
 17.10.2016
 17.10.2016
 17.10.2016
+18.03.2020
 17.10.2016
 14.03.2014
 14.03.2014
@@ -759,9 +822,11 @@ keine Angabe
 17.10.2016
 
 01.08.2016
+01.08.2020
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2020
 01.08.2016
 01.04.2014
 01.04.2014
@@ -771,6 +836,7 @@ keine Angabe
 01.04.2014
 01.08.2016
 
+215.110
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 25.06.2011
@@ -778,6 +844,24 @@ Erlassdatum
 15.02.2012
 14.03.2014
 14.03.2014
+14.03.2014
+14.03.2014
+14.03.2014
+14.03.2014
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
+17.10.2016
 
 Vollzugsbeginn
 01.08.2011
@@ -785,6 +869,24 @@ keine Angabe
 keine Angabe
 01.04.2014
 01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.04.2014
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
 
 Bestimmung
 Erlass
@@ -792,65 +894,6 @@ Art. 3
 Art. 19
 Gliederungstitel 2.6.
 Art. 28a
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-46–104
-47–71
-47–71
-2014-048
-2014-048
-
-11
-
-215.110
-Erlassdatum
-14.03.2014
-14.03.2014
-14.03.2014
-14.03.2014
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-17.10.2016
-
-Vollzugsbeginn
-01.04.2014
-01.04.2014
-01.04.2014
-01.04.2014
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-
-Bestimmung
 Art. 29, Abs. 1, a)
 Art. 29, Abs. 1, b)
 Art. 29, Abs. 2
@@ -876,6 +919,13 @@ Art. 23
 17.10.2016
 17.10.2016
 17.10.2016
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
+18.03.2020
 
 01.08.2016
 01.08.2016
@@ -883,6 +933,13 @@ Art. 23
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Art. 23, Abs. 1
 Art. 23, Abs. 1, a)
@@ -890,10 +947,20 @@ Art. 23, Abs. 1, b)
 Art. 23, Abs. 2
 Art. 28, Abs. 1
 Art. 31, Abs. 2
-
-12
+Erlasstitel
+Art. 10, Abs. 1, a)
+Art. 10, Abs. 1, b)
+Art. 16a
+Art. 19, Abs. 1, a)
+Art. 23, Abs. 1
+Art. 25, Abs. 3
 
 Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -918,12 +985,24 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
+46–104
+47–71
+47–71
 2014-048
 2014-048
 2014-048
 2014-048
+2014-048
+2014-048
 2017-003
 2017-003
 2017-003
@@ -944,3 +1023,12 @@ nGS-Fundstelle
 2017-003
 2017-003
 2017-003
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
+2020-041
+
+13
