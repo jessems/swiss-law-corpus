@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/6871/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Berufsbildung
-Vom 17. März 2009 (Stand 1. Januar 2020)
+Vom 17. März 2009 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -1026,10 +1026,10 @@ GS 36.1022
 § 52
 Zusammensetzung
 1
-Der Schulrat besteht aus 5 bis 9 stimmberechtigten Mitgliedern. Vorbehalten
+Der Schulrat besteht aus 5–12 stimmberechtigten Mitgliedern. Vorbehalten
 bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater
 Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt
-sind.
+sind. *
 2
 Der Schulrat setzt sich in der Regel aus paritätischen Vertretungen der
 Arbeitgeber- und Arbeitnehmerschaft, einer Vertretung des Amtes für Berufsbildung und Berufsberatung und einer Vertretung einer abnehmenden Schule zusammen.
@@ -1039,6 +1039,8 @@ dem Regierungsrat Vorschläge für ihre Vertretung unterbreiten.
 4
 Je eine Vertretung der Schulleitung, der Lehrerinnen und Lehrer sowie der
 Lernenden gehören dem Schulrat mit beratender Stimme an.
+5
+Der Schulrat gibt sich ein Organisationsreglement, überprüft dieses periodisch und passt es gegebenenfalls an. *
 § 53
 Aufgaben
 1
@@ -1065,7 +1067,6 @@ Die Vertretung der Lernenden im Schulrat besteht aus 1 bis 2 Personen, welche f�
 Unterrichtsbesuche
 1
 Die Mitglieder des Schulrates können an ihrer Schule - in der Regel nach vorheriger Absprache - Unterrichtsbesuche durchführen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -1808,6 +1809,26 @@ aufgehoben
 
 GS 2019.035
 
+03.12.2019
+
+01.08.2020
+
+§ 52 Abs. 1
+
+geändert
+
+GS 2019.073
+
+03.12.2019
+
+01.08.2020
+
+§ 52 Abs. 5
+
+eingefügt
+
+GS 2019.073
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -2243,6 +2264,26 @@ GS 2018.026
 eingefügt
 
 GS 2018.026
+
+§ 52 Abs. 1
+
+03.12.2019
+
+01.08.2020
+
+geändert
+
+GS 2019.073
+
+§ 52 Abs. 5
+
+03.12.2019
+
+01.08.2020
+
+eingefügt
+
+GS 2019.073
 
 § 62 Abs. 1, lit. g.
 
