@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.10"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/131843/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23460"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ sichtspunkten und im Hinblick auf ihre möglichen Auswirkungen auf
 Mensch und Umwelt.
 3 Die Hochschulen treffen entsprechende Vorkehrungen.
 
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 1
 
@@ -127,7 +127,7 @@ tur, Wirtschaft, Sozialwesen und Politik zusammen.
 2 Die Amtsdauer der gewählten Mitglieder beträgt vier Jahre. Die
 Wiederwahl ist zweimal möglich.
 
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 3
 
@@ -205,7 +205,7 @@ vorsehen, soweit es die Verhältnisse an den Hochschulen erfordern.
 2 Das Hochschulpersonal hat ein Recht auf Mitwirkung.
 3 Die Verordnung kann privatrechtliche Anstellungen vorsehen.
 
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 5
 
@@ -256,6 +256,9 @@ Fachhochschulgesetz (FaHG)
 
 414.10
 
+5 Die Regelung gilt sinngemäss für Leistungsbereiche, die nicht der
+Hochschulstufe zuzurechnen sind.16
+
 § 19.11 1 Auf der Bachelorstufe entspricht der Umfang der zu er- Studiendauer
 bringenden Studienleistung einem Vollzeitstudium von drei Jahren, und Studienform
 auf der Masterstufe einem solchen von eineinhalb bis zwei Jahren.
@@ -286,9 +289,7 @@ oder er führt den Vorsitz in der Hochschulleitung und vertritt die Rektor
 Hochschule gegen aussen.
 2 Die Rektorin oder der Rektor
 a. beantragt dem Fachhochschulrat die Ernennung einer Stellvertreterin oder eines Stellvertreters aus dem Kreis der Departementsleiterinnen oder Departementsleiter,
-b. entscheidet endgültig, wenn sich die Mitglieder der Hochschulleitung über Anträge an übergeordnete Instanzen nicht einig sind,
-
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 7
 
@@ -296,6 +297,7 @@ b. entscheidet endgültig, wenn sich die Mitglieder der Hochschulleitung über A
 
 Fachhochschulgesetz (FaHG)
 
+b. entscheidet endgültig, wenn sich die Mitglieder der Hochschulleitung über Anträge an übergeordnete Instanzen nicht einig sind,
 c. entscheidet über die Zuteilung der Mittel im Rahmen des Globalbudgets,
 d. ist für alle Belange der Hochschule zuständig, die keinem anderen
 Organ übertragen sind.
@@ -366,28 +368,32 @@ an die Vorgaben des Konsolidierten Entwicklungs- und Finanzplans
 (KEF) des Regierungsrates gebunden.
 § 28.11 1 Der Kantonsrat bewilligt für jede Hochschule mit einem Staatsmittel
 Globalbudget die Kostenbeiträge für den Betrieb der Hochschule.
-2 Der Kanton stellt den Hochschulen die Bauten gemäss § 40 a des
+2 Der Kanton kann im Rahmen des Globalbudgets Leistungsbereiche einer Hochschule finanzieren, die nicht der Hochschulstufe zuzurechnen sind und der Vorbildung für Gestaltung und Musik sowie für
+Tanz in der Berufsbildung dienen. Die für das Bildungswesen zuständige Direktion regelt die Einzelheiten in einer Leistungsvereinbarung
+mit der Hochschule.16
+3 Der Kanton stellt den Hochschulen die Bauten gemäss § 40 a des
 Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 20055 zur Verfügung.15
-3 Der Kanton haftet subsidiär für die Verbindlichkeiten der Hochschulen.
+4 Der Kanton haftet subsidiär für die Verbindlichkeiten der Hochschulen.
 § 29.11 1 Die finanzielle Unterstützung der Hochschulen durch Drittmittel
 Dritte und die Erbringung von Dienstleistungen zugunsten Dritter und Dienstdürfen die Freiheit und Verantwortung von Lehre und Forschung nicht leistungen
 gefährden.
 2 Die Verordnung regelt die Grundsätze für den Einsatz von Drittmitteln und für die Erbringung von Dienstleistungen zugunsten Dritter.
+a.
+b.
+c.
+d.
+
 § 30.12 1 Der Regierungsrat legt folgende Gebühren fest:
+Einschreibgebühren von Fr. 100 bis Fr. 200,
+Studiensemestergebühren von Fr. 600 bis Fr. 1200,
+Prüfungsgebühren von Fr. 150 bis Fr. 500,
+Gebühren für Eignungsabklärungen von Fr. 600 bis Fr. 1200.
+
+1. 7. 20 - 109
+
 Gebühren
 a. Ordentliche
-a. Einschreibgebühren von Fr. 100 bis Fr. 200,
 Gebühren
-b. Studiensemestergebühren von Fr. 600 bis Fr. 1200,
-c. Prüfungsgebühren von Fr. 150 bis Fr. 500,
-d. Gebühren für Eignungsabklärungen von Fr. 600 bis Fr. 1200.
-2 Der Regierungsrat kann den Gebührenrahmen der Teuerung
-anpassen.
-3 Für Studierende, welche die Normstudiendauer überschreiten,
-kann der Regierungsrat die Studien- und Prüfungsgebühren bis zu den
-interkantonal festgelegten Standardkostensätzen erhöhen.
-
-1. 1. 18 - 99
 
 9
 
@@ -395,19 +401,33 @@ interkantonal festgelegten Standardkostensätzen erhöhen.
 
 Fachhochschulgesetz (FaHG)
 
+e.16 Gebühren für die Benutzung des Angebots einer Einrichtung des
+Hochschulsports von Fr. 25 bis Fr. 100 pro Semester,
+f.16 Gebühren für Vorbildungsangebote der ZHdK pro Studienjahr:
+für Hochschulstufe Vollzeit:
+Fr. 8000 bis Fr. 14 000
+für Hochschulstufe Teilzeit:
+anteilmässig reduzierte Gebühr
+für Vollzeit
+für Berufsbildung:
+Fr. 2000 bis Fr. 3500.
+2 Der Regierungsrat kann den Gebührenrahmen der Teuerung
+anpassen.
+3 Für Studierende, welche die Normstudiendauer überschreiten,
+kann der Regierungsrat die Studien- und Prüfungsgebühren bis zu den
+interkantonal festgelegten Standardkostensätzen erhöhen.
 4 Die Hochschulleitung kann in besonderen Fällen die Gebühren
 ganz oder teilweise erlassen.
-
 b. Zusätzliche
 Gebühr
 
-§ 31.12 1 Der Regierungsrat kann von Studierenden mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons eine zusätzliche Gebühr
-verlangen, sofern sich der entsprechende Wohnsitzkanton nicht im
-Rahmen einer Vereinbarung an den Kosten der Hochschulen beteiligt.
-Die Höhe der Gebühr darf die Beitragssätze der Vereinbarung nicht
-überschreiten.
-2 Diese Regelung gilt sinngemäss für die ausländischen Studierenden.
-3 Die Verordnung regelt die Einzelheiten.
+§ 31.17 1 Der Regierungsrat verlangt von Studierenden mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons eine zusätzliche Gebühr, sofern sich der entsprechende Wohnsitzkanton nicht im Rahmen
+einer Vereinbarung an den Kosten der Hochschulen beteiligt. Die Höhe
+der Gebühr darf die Beitragssätze der Vereinbarung nicht überschreiten.
+2 Diese Regelung gilt für ausländische Studierende und für Absolvierende der Leistungsbereiche gemäss § 28 Abs. 2 sinngemäss.
+3 Die Hochschulleitung kann in besonderen Fällen die Gebühren
+ganz oder teilweise erlassen.
+4 Die Verordnung regelt die Einzelheiten.
 
 c. Von der
 Hochschulleitung
@@ -428,29 +448,24 @@ keine Gebühren vorsehen.
 3 Die Hochschulleitung kann in besonderen Fällen die Gebühren
 ganz oder teilweise erlassen.
 
-Finanzhaushalt
-und Rechnungsführung
-
-§ 33.11 1 Die Hochschulen sind dem Gesetz über Controlling und
-Rechnungslegung vom 9. Januar 2006 und den Ausführungserlassen
-des Regierungsrates zu diesem Gesetz unterstellt.
-2 Die Verordnung kann Abweichungen davon vorsehen, soweit es
-die Verhältnisse an den Hochschulen erfordern.
-
-4. Teil: Nichtstaatliche Hochschulen
-Anerkennung
-
-§ 34.11 1 Der Regierungsrat kann Hochschulen, Fachbereiche oder
-Studiengänge nichtstaatlicher Trägerschaften anerkennen, wenn sie
-einem öffentlichen Bedürfnis entsprechen und die qualitativen Anforderungen für eine Akkreditierung nach Bundesrecht erfüllen.
-2 Er kann mit nichtstaatlichen Trägerschaften vereinbaren, dass sie
-einzelne Fachbereiche oder Studiengänge der ZFH führen.
 10
 
 Fachhochschulgesetz (FaHG)
 
 414.10
 
+§ 33.11 1 Die Hochschulen sind dem Gesetz über Controlling und Finanzhaushalt
+Rechnungslegung vom 9. Januar 2006 und den Ausführungserlassen und Rechnungsführung
+des Regierungsrates zu diesem Gesetz unterstellt.
+2 Die Verordnung kann Abweichungen davon vorsehen, soweit es
+die Verhältnisse an den Hochschulen erfordern.
+
+4. Teil: Nichtstaatliche Hochschulen
+§ 34.11 1 Der Regierungsrat kann Hochschulen, Fachbereiche oder Anerkennung
+Studiengänge nichtstaatlicher Trägerschaften anerkennen, wenn sie
+einem öffentlichen Bedürfnis entsprechen und die qualitativen Anforderungen für eine Akkreditierung nach Bundesrecht erfüllen.
+2 Er kann mit nichtstaatlichen Trägerschaften vereinbaren, dass sie
+einzelne Fachbereiche oder Studiengänge der ZFH führen.
 § 35.11 1 Der Regierungsrat kann an die Kosten der gemäss § 34 Subventionen
 anerkannten Hochschulen, Fachbereiche oder Studiengänge und anderen vom Bund genehmigten Hochschulen nichtstaatlicher Trägerschaften Subventionen bis zu 80% der anrechenbaren Kosten leisten,
 wenn die Ausbildungsmöglichkeiten vom Kanton nicht oder nicht in
@@ -466,18 +481,8 @@ Verwaltungsgericht angefochten werden.13
 der Rekurskommission der Zürcher Hochschulen angefochten werden. Die Verordnung bezeichnet die Entscheide nichtstaatlicher Schulen, die dem Rekurs an die Rekurskommission unterliegen.
 3 Verfügungen über das Ergebnis von Prüfungen und Promotionen
 werden auf Rechtsverletzungen einschliesslich Verletzung von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
-4 Entscheide der Rekurskommission unterliegen nach Massgabe
-des Verwaltungsrechtspflegegesetzes6 der Beschwerde an das Verwaltungsgericht.
-§ 37.11 1 Ein zu Unrecht verliehener Titel wird durch die Instanz Titelentzug
-entzogen, die ihn verliehen hat.
-2 Vorbehalten bleiben die strafrechtlichen Bestimmungen über die
-unbefugte Führung akademischer Titel.
 
-6. Teil: Schluss- und Übergangsbestimmungen
-§ 38.3 1 Der Regierungsrat erlässt für die Einführung des Geset- Übergangsregelung
-zes eine Übergangsordnung.
-
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 11
 
@@ -485,6 +490,20 @@ zes eine Übergangsordnung.
 
 Fachhochschulgesetz (FaHG)
 
+4 Entscheide der Rekurskommission unterliegen nach Massgabe
+des Verwaltungsrechtspflegegesetzes6 der Beschwerde an das Verwaltungsgericht.
+
+Titelentzug
+
+§ 37.11 1 Ein zu Unrecht verliehener Titel wird durch die Instanz
+entzogen, die ihn verliehen hat.
+2 Vorbehalten bleiben die strafrechtlichen Bestimmungen über die
+unbefugte Führung akademischer Titel.
+
+6. Teil: Schluss- und Übergangsbestimmungen
+Übergangsregelung
+
+§ 38.3 1 Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung.
 2 Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006 gelten die Vorschriften des Finanzhaushaltsgesetzes vom 2. September 19799 und die Ausführungserlasse
 des Regierungsrates zu diesem Gesetz.
 
@@ -514,10 +533,14 @@ Aufhebung bisherigen Rechts
 § 40.12 Das Fachhochschulgesetz vom 27. September 1998 wird
 aufgehoben.
 
-Änderung bisherigen Rechts
+12
+
+Fachhochschulgesetz (FaHG)
+
+414.10
 
 § 41.11 Die nachfolgenden Gesetze werden wie folgt geändert:
-a. Das Gesetz über die Pädagogische Hochschule (PHG) vom
+Änderung bisa. Das Gesetz über die Pädagogische Hochschule (PHG) vom herigen Rechts
 25. Oktober 19997: . . .10
 b. Das Universitätsgesetz (UniG) vom 15. März 19988: . . .10
 c. Das Verwaltungsrechtspflegegesetz vom 24. Mai 19596: . . .10
@@ -534,18 +557,8 @@ ABl 2006, 268.
 8 LS 415.11.
 9 LS 611.
 10 Text siehe OS 62, 189.
-2
-
-12
-
-Fachhochschulgesetz (FaHG)
-
-414.10
-
-11
-
-In Kraft seit 1. August 2007 (OS 62, 271).
-In Kraft seit 1. Januar 2008 (OS 62, 271).
+11 In Kraft seit 1. August 2007 (OS 62, 271).
+12 In Kraft seit 1. Januar 2008 (OS 62, 271).
 13 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
 14 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
@@ -553,8 +566,12 @@ In Kraft seit 1. Januar 2008 (OS 62, 271).
 71, 463; ABl 2016-10-14).
 15 Fassung gemäss G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In
 Kraft seit 1. Januar 2018.
-12
+16 Eingefügt durch G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft
+seit 1. August 2020.
+17 Fassung gemäss G vom 22. Oktober 2018 (OS 75, 109; ABl 2017-11-24). In Kraft
+seit 1. August 2020.
+2
 
-1. 1. 18 - 99
+1. 7. 20 - 109
 
 13
