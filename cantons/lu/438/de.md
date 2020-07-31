@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/53651/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über die Aufnahme, die Promotion und die
 Abschlussprüfungen an den Fachmittelschulen
 des Kantons Luzern
-vom 14. Dezember 2004 (Stand 1. Januar 2020)
+vom 14. Dezember 2004 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die
@@ -130,7 +130,9 @@ Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan im gewählten Ber
 3
 
 Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet
-werden, in einem Ensemble der Schule mitzuwirken. *
+werden, in einem Ensemble der Schule mitzuwirken. Der Unterricht wird in der Regel
+an der kommunalen Musikschule am Standort der Schule belegt. Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt 1030 Franken pro
+Schuljahr. *
 4
 
 …*
@@ -783,6 +785,7 @@ Ingress
 § 6 Abs. 1
 § 6 Abs. 2
 § 6 Abs. 3
+§ 6 Abs. 3
 § 6 Abs. 4
 § 7 Abs. 2
 § 10
@@ -826,7 +829,6 @@ Ingress
 § 22 Abs. 1
 § 22 Abs. 2
 § 22 Abs. 2
-§ 22 Abs. 2
 
 Beschlussdatum
 14.12.2004
@@ -845,6 +847,7 @@ Beschlussdatum
 05.06.2018
 12.11.2019
 07.06.2005
+10.03.2020
 12.11.2019
 05.06.2018
 02.07.2013
@@ -888,7 +891,6 @@ Beschlussdatum
 12.11.2019
 02.07.2013
 05.06.2018
-12.11.2019
 
 Inkrafttreten
 01.08.2004
@@ -907,6 +909,7 @@ Inkrafttreten
 01.08.2018
 01.01.2020
 01.08.2005
+01.08.2020
 01.01.2020
 01.08.2018
 01.08.2013
@@ -950,7 +953,6 @@ Inkrafttreten
 01.01.2020
 01.08.2013
 01.08.2018
-01.01.2020
 
 Änderung
 Erstfassung
@@ -966,6 +968,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1012,7 +1015,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 Fundstelle G
 G 2004 612
@@ -1031,6 +1033,7 @@ G 2019-050
 G 2018-037
 G 2019-050
 G 2005 129
+G 2020-017
 G 2019-050
 G 2018-037
 G 2013 296
@@ -1074,10 +1077,10 @@ G 2012 272
 G 2019-050
 G 2013 296
 G 2018-037
-G 2019-050
 
 Nr. 438
 Element
+§ 22 Abs. 2
 § 22 Abs. 4
 § 23
 § 23a
@@ -1133,6 +1136,7 @@ Titel 5.4
 Beschlussdatum
 12.11.2019
 12.11.2019
+12.11.2019
 05.06.2018
 12.11.2019
 05.06.2018
@@ -1185,6 +1189,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.2020
 01.01.2020
+01.01.2020
 01.08.2018
 01.01.2020
 01.08.2018
@@ -1235,6 +1240,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -1287,6 +1293,7 @@ geändert
 eingefügt
 
 Fundstelle G
+G 2019-050
 G 2019-050
 G 2019-050
 G 2018-037
@@ -1705,6 +1712,7 @@ Beschlussdatum
 12.11.2019
 12.11.2019
 12.11.2019
+10.03.2020
 
 17
 Inkrafttreten
@@ -1758,6 +1766,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2020
 
 Element
 § 30 Abs. 2bis
@@ -1810,6 +1819,7 @@ Element
 § 30 Abs. 3ter
 § 32 Abs. 2, bbis.
 § 35a
+§ 6 Abs. 3
 
 Änderung
 eingefügt
@@ -1862,6 +1872,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2018-037
@@ -1914,3 +1925,4 @@ G 2019-050
 G 2019-050
 G 2019-050
 G 2019-050
+G 2020-017
