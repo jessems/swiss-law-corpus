@@ -1,322 +1,1115 @@
 ---
 jurisdiction: "SH"
 number: "410.408"
-title: "Verordnung betreffend die Beurteilung der Lehrpersonen an der Pädagogischen Hochschule, der Kantonsschule sowie an den Berufsfachschulen und den Höheren Fachschulen"
+title: "Verordnung betreffend die Beurteilung der Lehrpersonen an der Kantonsschule sowie an den Berufsfachschulen und den Höheren Fachschulen"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/72596/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/246568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14366"
 format: "pdf"
 ---
 
+Kanton Schaffhausen
+
 410.408
 
-Verordnung
-betreffend die Beurteilung der Lehrpersonen
-an der Pädagogischen Hochschule, der
-Kantonsschule sowie an den Berufsfachschulen und den Höheren Fachschulen 2)
-vom 16. Dezember 1997
-
+Verordnung betreffend die Beurteilung der
+Lehrpersonen an der Kantonsschule sowie
+an den Berufsfachschulen und den Höheren
+Fachschulen *
+Vom 16. Dezember 1997 (Stand 1. August 2020)
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 22 Abs. 5 des Personalgesetzes vom 3. Mai 2004,
-§ 14 der Lehrerverordnung vom 25. Oktober 2005 und § 14 der Berufsschullehrerverordnung vom 25. Oktober 2005, 2)
-verordnet:
+gestützt auf Art. 22 Abs. 5 des Personalgesetzes vom 3. Mai 2004, § 14 der
+Lehrerverordnung vom 25. Oktober 2005 und § 14 der Berufsschullehrerverordnung vom 25. Oktober 2005, *
+beschliesst:
 
-I.
-
-Allgemeine Bestimmungen
-
+1 Allgemeine Bestimmungen
 § 1
+
+Geltungsbereich
+
+Diese Verordnung gilt für Lehrpersonen an der Kantonsschule und am
+Berufsbildungszentrum (BBZ) sowie für Dozierende an Höheren Fachschulen. *
 1
-Diese Verordnung gilt für Lehrpersonen an der Pädagogischen Geltungsbereic
-Hochschule, der Kantonsschule und am Berufsbildungszentrum h
-(BBZ) sowie für Dozierende an Höheren Fachschulen. 2)
+
 2
+
 Sie findet auch an der Handelsschule KVS Anwendung.
+
 § 2
+
+Zweck, Zielsetzung
+
+Die Beurteilung der Lehrpersonen dient dem Ziel der Erhaltung und Förderung der Qualität der Schule. Sie schafft Transparenz, wie die Leistung der
+Lehrpersonen beurteilt wird. *
 1
-Die Beurteilung der Lehrpersonen dient dem Ziel der Erhaltung Zweck,
-und Förderung der Qualität der Schule. Sie schafft Transparenz, Zielsetzung
-wie die Leistung der Lehrpersonen beurteilt wird. 2)
+
+Die Beurteilung umfasst insbesondere die Unterrichtstätigkeit, das Engagement und das Verhalten in der Schule.
 2
-Die Beurteilung umfasst insbesondere die Unterrichtstätigkeit, das
-Engagement und das Verhalten in der Schule.
+
+Als Instrument der Qualitätssicherung führt sie zu einem regelmässigen
+Kontakt zwischen beurteilender Instanz und Lehrperson. Damit sollen die
+Zusammenarbeit und das gegenseitige Verständnis gefördert werden. *
 3
-Als Instrument der Qualitätssicherung führt sie zu einem regelmässigen Kontakt zwischen beurteilender Instanz und Lehrperson.
-Damit sollen die Zusammenarbeit und das gegenseitige Verständnis gefördert werden. 2)
-
-Amtsblatt 1998, S. 17.
-Schaffhauser Rechtsbuch 1997
-
-1/2006
 
 1
+* Änderungstabellen am Schluss des Erlasses
 
 410.408
+§ 3
 
+Kanton Schaffhausen
 Verantwortlichkeit, Zusammenarbeit
 
-Regelung der
-Beurteilung
-
-Auswirkungen
-der Beurteilung
-
-Zuständigkeit
-für die Umsetzung der
-Auswirkungen
-
-2
-
-V betreffend Beurteilung der Lehrpersonen an der PHSH,
-Kantonsschule, sowie am BBZ und an Höheren Fachschulen
-§ 3
+Für die Beurteilung der Lehrpersonen ist grundsätzlich die Schulleitung
+verantwortlich. *
 1
-Für die Beurteilung der Lehrpersonen ist grundsätzlich die Schulleitung verantwortlich. 2)
+
+An der Kantonsschule erfüllt sie ihren Auftrag in Zusammenarbeit mit der
+Aufsichtskommission. Am BBZ, an den Höheren Fachschulen und an der
+Handelsschule KVS erfüllt sie ihren Auftrag in Zusammenarbeit mit der Aufsichtskommission und dem Berufsschulinspektorat. *
 2
-An der Pädagogischen Hochschule und der Kantonsschule erfüllt
-sie ihren Auftrag in Zusammenarbeit mit der Aufsichtskommission.
-Am BBZ, an den Höheren Fachschulen und an der Handelsschule
-KVS erfüllt sie ihren Auftrag in Zusammenarbeit mit der Aufsichtskommission und dem Berufsschulinspektorat. 2)
+
+Das Erziehungsdepartement sorgt in Zusammenarbeit mit den Schulleitungen für die Schulung und Weiterbildung der beurteilenden Personen sowie
+für die Koordination zwischen den Schulen.
 3
-Das Erziehungsdepartement sorgt in Zusammenarbeit mit den
-Schulleitungen für die Schulung und Weiterbildung der beurteilenden Personen sowie für die Koordination zwischen den Schulen.
-§ 4 2)
+
+§ 4*
+
+Regelung der Beurteilung
+
+Lehrpersonen mit einem Wochenpensum von wenigstens acht Lektionen
+werden regelmässig besucht und anlässlich eines Gesprächs beurteilt.
 1
-Lehrpersonen mit einem Wochenpensum von wenigstens acht
-Lektionen werden regelmässig besucht und anlässlich eines Gesprächs beurteilt.
-2
+
 Bei Lehrpersonen mit einem Pensum von weniger als acht Wochenlektionen wird die Beurteilung durch die Schulleitung geregelt.
-§ 5
-Auswirkungen der Beurteilung können sein:
-a) Gewährung einer Lohnerhöhung im Rahmen der zur Verfügung
-stehenden Lohnsumme; 2)
-b) Nichtgewährung einer Lohnerhöhung unabhängig von der zur
-Verfügung stehenden Lohnsumme; 2)
-c) Lohnkürzung; 2)
-d) Auflösung des Arbeitsverhältnisses; 2)
-e) Einleitung von Fördermassnahmen.
-§ 6
-1
-Zuständig für die Verfügung der Auswirkungen von § 5 lit. a-c an
-Schulen des Kantons ist die Schulleitung. 2)
 2
-Zuständig für die Umsetzung der Auswirkungen von § 5 lit. a-c an
-der Handelsschule KVS ist die Aufsichtskommission auf Antrag der
-Schulleitung.
+
+§ 5
+1
+
+Auswirkungen der Beurteilung
+
+Auswirkungen der Beurteilung können sein:
+
+a) *
+b) *
+c) *
+d) *
+e)
+§ 6
+
+Gewährung einer Lohnerhöhung im Rahmen der zur Verfügung stehenden Lohnsumme
+Nichtgewährung einer Lohnerhöhung unabhängig von der zur Verfügung stehenden Lohnsumme
+Lohnkürzung
+Auflösung des Arbeitsverhältnisses
+Einleitung von Fördermassnahmen
+Zuständigkeit für die Umsetzung der Auswirkungen
+
+Zuständig für die Verfügung der Auswirkungen von § 5 lit. a–c an Schulen
+des Kantons ist die Schulleitung. *
+1
+
+Zuständig für die Umsetzung der Auswirkungen von § 5 lit. a–c an der Handelsschule KVS ist die Aufsichtskommission auf Antrag der Schulleitung.
+2
+
+Zuständig für die Auflösung des Arbeitsverhältnisses und für die Einleitung
+von Fördermassnahmen ist an allen Schulen die Schulleitung. *
 3
-Zuständig für die Auflösung des Arbeitsverhältnisses und für die
-Einleitung von Fördermassnahmen ist an allen Schulen die Schulleitung. 2)
-4
-... 3)
-5
-... 3)
-6
-... 3)
-Schaffhauser Rechtsbuch 1997
+
+4–6
+
+2
+
+…*
+
+Kanton Schaffhausen
 
 410.408
 
-V betreffend Beurteilung der Lehrpersonen an der PHSH,
-Kantonsschule, sowie am BBZ und an Höheren Fachschulen
+2 Praktische Umsetzung der Beurteilung
+§ 7*
 
-II.
+Art der Zusammenarbeit
 
-Praktische Umsetzung der Beurteilung
-2)
-
-§ 7
-Über die Art der Zusammenarbeit bei der Beurteilung der Lehrper- Art der Zusonen entscheiden die Schulleitung, die Aufsichtskommission und sammenarbeit
-bei den Berufsfachschulen und den Höheren Fachschulen das Berufsschulinspektorat gemeinsam.
-§ 8 2)
+Über die Art der Zusammenarbeit bei der Beurteilung der Lehrpersonen
+entscheiden die Schulleitung, die Aufsichtskommission und bei den Berufsfachschulen und den Höheren Fachschulen das Berufsschulinspektorat
+gemeinsam.
 1
-Neu angestellte Lehrpersonen werden während der ersten zwei Neu angestellte2)
-Lehrpersonen
-Dienstjahre jährlich beurteilt.
+
+§ 8*
+
+Neu angestellte Lehrpersonen
+
+Neu angestellte Lehrpersonen werden während der ersten zwei Dienstjahre jährlich beurteilt.
+1
+
+Eine Weiterbeschäftigung ist nur nach einer Beurteilung mit Auswirkung
+gemäss § 5 lit. a dieser Verordnung möglich.
 2
-Eine Weiterbeschäftigung ist nur nach einer Beurteilung mit Auswirkung gemäss § 5 lit. a dieser Verordnung möglich.
-§ 9 2)
-Unbefristet angestellte Lehrpersonen sowie Lehrbeauftragte mit ei- Lehrpersonen
-mehr als
-nem Pensum von wenigstens acht Lektionen werden mindestens mit
-zwei
-einmal innerhalb von vier Jahren vertieft beurteilt.
-Dienstjahren 2)
+
+§ 9*
+
+Lehrpersonen mit mehr als zwei Dienstjahren
+
+Unbefristet angestellte Lehrpersonen sowie Lehrbeauftragte mit einem
+Pensum von wenigstens acht Lektionen werden mindestens einmal innerhalb von vier Jahren vertieft beurteilt.
+1
+
 § 10
-Wenn es die Schulleitung als notwendig erachtet, kann sie zusätz- Zusätzliche
-Beurteilungen
-lich vertiefte Beurteilungen vornehmen.
-2
-Die Lehrpersonen können bei der Schulleitung selbst zusätzliche
-2)
-vertiefte Beurteilungen beantragen.
+
+Zusätzliche Beurteilungen
+
+Wenn es die Schulleitung als notwendig erachtet, kann sie zusätzlich vertiefte Beurteilungen vornehmen.
 1
 
-§ 11 2)
-Die Schulleitung legt die Gewichtung der Beurteilungsinstrumente Gewichtung
-die
-und die Beurteilungsfelder fest und erarbeitet die dazu notwendigen durch
-Schulleitung
-Arbeitsunterlagen.
+Die Lehrpersonen können bei der Schulleitung selbst zusätzliche vertiefte
+Beurteilungen beantragen. *
+2
 
-§ 12 2)
-Als Beurteilungsfelder sind insbesondere einzubeziehen:
-- die Fachkompetenz;
-- die Methodenkompetenz;
-- die Sozialkompetenz;
-- die Unterrichtswirksamkeit;
-- die Weiterbildungstätigkeit;
-- die Erreichung und Umsetzung der Zielvereinbarungen.
+§ 11 *
 
-Schaffhauser Rechtsbuch 1997
+Gewichtung durch die Schulleitung
+
+Die Schulleitung legt die Gewichtung der Beurteilungsinstrumente und die
+Beurteilungsfelder fest und erarbeitet die dazu notwendigen Arbeitsunterlagen.
+1
+
+§ 12 *
+1
 
 Beurteilungsfelder
 
-1/2006
+Als Beurteilungsfelder sind insbesondere einzubeziehen:
 
+a)
+b)
+
+die Fachkompetenz
+die Methodenkompetenz
 3
 
 410.408
+c)
+d)
+e)
+f)
+§ 13
+1
 
+Kanton Schaffhausen
+
+die Sozialkompetenz
+die Unterrichtswirksamkeit
+die Weiterbildungstätigkeit
+die Erreichung und Umsetzung der Zielvereinbarungen
 Beurteilungsinstrumente
 
-V betreffend Beurteilung der Lehrpersonen an der PHSH,
-Kantonsschule, sowie am BBZ und an Höheren Fachschulen
-§ 13
 Als Beurteilungsinstrumente sind insbesondere einzubeziehen:
- die Besuchsberichte;
- die Beurteilung durch die Schülerinnen und Schüler;
- die Selbstbeurteilung;
- die Beurteilungsbogen, die von den Schulen angewendet werden;
- die Bilanz der Zielvereinbarungen;
- die Bilanz nach Fördermassnahmen.
-2)
 
+a)
+b)
+c)
+d)
+e)
+f)
+§ 14 *
+
+die Besuchsberichte
+die Beurteilung durch die Schülerinnen und Schüler
+die Selbstbeurteilung
+die Beurteilungsbogen, die von den Schulen angewendet werden
+die Bilanz der Zielvereinbarungen
+die Bilanz nach Fördermassnahmen
 Berichterstattung
 
-§ 14
-Bei allen Unterrichtsbesuchen wird ein Besuchsbericht erstellt, der
-in Kopie an die Lehrperson und an die Schulleitung abgegeben
-wird.
+Bei allen Unterrichtsbesuchen wird ein Besuchsbericht erstellt, der in Kopie
+an die Lehrperson und an die Schulleitung abgegeben wird.
+1
 
-Zeitpunkt und
-Modalität
+§ 15 *
 
-§ 15 2)
-Das zuständige Mitglied der Schulleitung vereinbart mit jeder Lehrperson den Zeitpunkt des Beurteilungsgesprächs und die Modalitäten der Beurteilung.
+Zeitpunkt und Modalität
 
-Vertiefte
-Beurteilung
+Das zuständige Mitglied der Schulleitung vereinbart mit jeder Lehrperson
+den Zeitpunkt des Beurteilungsgesprächs und die Modalitäten der Beurteilung.
+1
 
-Beurteilung
-durch
-Schülerinnen
-und Schüler
+§ 16
+
+Vertiefte Beurteilung
+
+Für eine vertiefte Beurteilung finden wenigstens drei Schulbesuche durch
+zwei verschiedene Personen statt.
+1
+
+Mindestens je ein Besuch hat durch das zuständige Mitglied der Aufsichtskommission oder durch den Berufsschulinspektor bzw. die Berufsschulinspektorin zu erfolgen. Es können auch weitere Fachkräfte beigezogen werden. *
+2
+
+§ 17
+
+Beurteilung durch Schülerinnen und Schüler
+
+Die Beurteilung durch die Schülerinnen und Schüler hat nach Möglichkeit
+durch mindestens drei Klassen verschiedener Stufen zu erfolgen.
+1
+
+4
+
+Kanton Schaffhausen
+
+410.408
+
+Sie erfolgt unter Anleitung und Aufsicht des zuständigen Mitglieds der
+Schulleitung.
+2
+
+§ 18
 
 Beurteilungsgespräch
 
-4
-
-§ 16
-1
-Für eine vertiefte Beurteilung finden wenigstens drei Schulbesuche durch zwei verschiedene Personen statt.
-2
-Mindestens je ein Besuch hat durch das zuständige Mitglied der
-Aufsichtskommission oder durch den Berufsschulinspektor bzw. die
-Berufsschulinspektorin zu erfolgen. Es können auch weitere Fachkräfte beigezogen werden. 2)
-§ 17
-Die Beurteilung durch die Schülerinnen und Schüler hat nach
-Möglichkeit durch mindestens drei Klassen verschiedener Stufen
-zu erfolgen.
-2
-Sie erfolgt unter Anleitung und Aufsicht des zuständigen Mitglieds
-der Schulleitung.
+Die vertiefte Beurteilung ist mit dem Beurteilungsgespräch abzuschliessen.
+Das Gespräch beinhaltet eine zusammenfassende, ganzheitliche Beurteilung und eine Zielvereinbarung.
 1
 
-§ 18
-1
-Die vertiefte Beurteilung ist mit dem Beurteilungsgespräch abzuschliessen. Das Gespräch beinhaltet eine zusammenfassende,
-ganzheitliche Beurteilung und eine Zielvereinbarung.
-
-Schaffhauser Rechtsbuch 1997
-
-410.408
-
-V betreffend Beurteilung der Lehrpersonen an der PHSH,
-Kantonsschule, sowie am BBZ und an Höheren Fachschulen
+Am Gespräch nehmen die Lehrperson und das zuständige Mitglied der
+Schulleitung teil. Nach Vereinbarung kann auch eine dritte Person beigezogen werden. *
 2
-Am Gespräch nehmen die Lehrperson und das zuständige Mitglied der Schulleitung teil. Nach Vereinbarung kann auch eine dritte
-Person beigezogen werden. 2)
+
+Die wichtigsten Ergebnisse des Gesprächs sind schriftlich festzuhalten und
+von beiden Seiten zu unterzeichnen.
 3
-Die wichtigsten Ergebnisse des Gesprächs sind schriftlich festzuhalten und von beiden Seiten zu unterzeichnen.
+
+Die beurteilte Lehrperson hat das Recht, zur Beurteilung schriftlich Stellung
+zu nehmen. Ebenso wird ihr das Recht eingeräumt, sich schriftlich zu ihrem
+Arbeitsumfeld zu äussern. *
 4
-Die beurteilte Lehrperson hat das Recht, zur Beurteilung schriftlich
-Stellung zu nehmen. Ebenso wird ihr das Recht eingeräumt, sich
-schriftlich zu ihrem Arbeitsumfeld zu äussern. 2)
 
-§ 19 2)
+§ 19 *
+
+Massnahmen bei Feststellung von Mängeln
+
+Bei der Feststellung von Mängeln stehen zu deren Behebung in der Regel
+Fördermassnahmen im Vordergrund. Die Nichtgewährung einer Lohnerhöhung ist möglich. Die Lehrperson wird nach Abschluss der Fördermassnahmen erneut beurteilt.
 1
-Bei der Feststellung von Mängeln stehen zu deren Behebung in Massnahmen
-Feststellung
-der Regel Fördermassnahmen im Vordergrund. Die Nichtgewäh- bei
-von Mängeln
-rung einer Lohnerhöhung ist möglich. Die Lehrperson wird nach
-Abschluss der Fördermassnahmen erneut beurteilt.
-2
-Werden weiterhin Mängel festgestellt, können erneut Fördermassnahmen angeordnet werden. In diesem Falle kann keine
-Lohnerhöhung gewährt werden. Eine Lohnkürzung oder allenfalls
-eine Entlassung gemäss § 5 dieser Verordnung sind möglich.
 
-III. Rechtspflege
+Werden weiterhin Mängel festgestellt, können erneut Fördermassnahmen
+angeordnet werden. In diesem Falle kann keine Lohnerhöhung gewährt werden. Eine Lohnkürzung oder allenfalls eine Entlassung gemäss § 5 dieser
+Verordnung sind möglich.
+2
+
+3 Rechtspflege
 § 20
-1
-Ist eine Lehrperson an kantonalen Schulen mit der Beurteilung Vermittlungsoder den festgelegten Massnahmen nicht einverstanden, kann sie gespräch
-innert zwanzig Tagen beim Erziehungsdepartement ein Gespräch
-verlangen. 2)
-2
-Ist eine Lehrkraft an der Handelsschule KVS mit der Beurteilung
-oder den festgelegten Massnahmen nicht einverstanden, kann sie
-innert zwanzig Tagen ein Gespräch mit dem Schulvorstand verlangen.
-§ 21
-1
-Gegen die Nichtgewährung einer Lohnerhöhung im Sinne dieser Rechtsmittel 2)
-Verordnung, die Lohnkürzung sowie gegen die verfügte Auflösung
-des Arbeitsverhältnisses an kantonalen Schulen kann beim Regierungsrat Rekurs erhoben werden. 2)
-2
-... 3)
-3
-Bei Nichtgewährung einer Lohnerhöhung, bei Lohnkürzung oder
-bei Auflösung des Arbeitsverhältnisses gilt bei Lehrpersonen an der
-Handelsschule KVS der zivilprozessuale Rechtsweg. 2)
 
-Schaffhauser Rechtsbuch 1997
+Vermittlungsgespräch
 
-1/2006
+Ist eine Lehrperson an kantonalen Schulen mit der Beurteilung oder den
+festgelegten Massnahmen nicht einverstanden, kann sie innert zwanzig Tagen beim Erziehungsdepartement ein Gespräch verlangen. *
+1
+
+Ist eine Lehrkraft an der Handelsschule KVS mit der Beurteilung oder den
+festgelegten Massnahmen nicht einverstanden, kann sie innert zwanzig Tagen ein Gespräch mit dem Schulvorstand verlangen.
+2
 
 5
 
 410.408
+§ 21
 
-V betreffend Beurteilung der Lehrpersonen an der PHSH,
-Kantonsschule, sowie am BBZ und an Höheren Fachschulen
+Kanton Schaffhausen
+Rechtsmittel *
 
-IV. Schlussbestimmungen
+Gegen die Nichtgewährung einer Lohnerhöhung im Sinne dieser Verordnung, die Lohnkürzung sowie gegen die verfügte Auflösung des Arbeitsverhältnisses an kantonalen Schulen kann beim Regierungsrat Rekurs erhoben
+werden. *
+1
+
+2...
+
+…*
+
+Bei Nichtgewährung einer Lohnerhöhung, bei Lohnkürzung oder bei Auflösung des Arbeitsverhältnisses gilt bei Lehrpersonen an der Handelsschule
+KVS der zivilprozessuale Rechtsweg. *
+3
+
+4 Schlussbestimmungen
+§ 22
+1
 
 Inkrafttreten
 
-§ 22
-1
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 
-Fussnoten:
-1) Amtsblatt 1998, S. 17.
-2) Fassung gemäss RRB vom 25. Oktober 2005, in Kraft getreten am 1.
-November 2005 (Amtsblatt 2005, S. 1431).
-3) Aufgehoben durch RRB vom 25. Oktober 2005, in Kraft getreten am
-1. November 2005 (Amtsblatt 2005, S. 1431).
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+2
+
+1)
 
 6
 
-Schaffhauser Rechtsbuch 1997
+Amtsblatt 1998, S. 17.
+
+410.408
+
+Kanton Schaffhausen
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.12.1997
+
+01.01.1998
+
+Erlass
+
+Erstfassung
+
+Abl. 1998, S. 17
+
+25.10.2005
+
+01.11.2005
+
+Ingress
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 2 Abs. 1
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 2 Abs. 3
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 3 Abs. 1
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§4
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 5 Abs. 1, a)
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 5 Abs. 1, b)
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 5 Abs. 1, c)
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 5 Abs. 1, d)
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 6 Abs. 1
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 6 Abs. 3
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 6 Abs. 4
+
+aufgehoben
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 6 Abs. 5
+
+aufgehoben
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 6 Abs. 6
+
+aufgehoben
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§7
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§8
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§9
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 10 Abs. 2
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 11
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 12
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 14
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 15
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 16 Abs. 2
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 18 Abs. 2
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 18 Abs. 4
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 19
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 20 Abs. 1
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 21
+
+Titel geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 21 Abs. 1
+
+geändert
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 21 Abs. 2...
+
+aufgehoben
+
+Abl. 2005, S. 1431
+
+25.10.2005
+
+01.11.2005
+
+§ 21 Abs. 3
+
+geändert
+
+Abl. 2005, S. 1431
+
+7
+
+410.408
+
+Kanton Schaffhausen
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.08.2020
+
+01.08.2020
+
+Erlasstitel
+
+geändert
+
+Abl. 2020, S. 1369
+
+18.08.2020
+
+01.08.2020
+
+§ 1 Abs. 1
+
+geändert
+
+Abl. 2020, S. 1369
+
+18.08.2020
+
+01.08.2020
+
+§ 3 Abs. 2
+
+geändert
+
+Abl. 2020, S. 1369
+
+8
+
+410.408
+
+Kanton Schaffhausen
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+16.12.1997
+
+01.01.1998
+
+Erstfassung
+
+Abl. 1998, S. 17
+
+Erlasstitel
+
+18.08.2020
+
+01.08.2020
+
+geändert
+
+Abl. 2020, S. 1369
+
+Ingress
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 1 Abs. 1
+
+18.08.2020
+
+01.08.2020
+
+geändert
+
+Abl. 2020, S. 1369
+
+§ 2 Abs. 1
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 2 Abs. 3
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 3 Abs. 1
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 3 Abs. 2
+
+18.08.2020
+
+01.08.2020
+
+geändert
+
+Abl. 2020, S. 1369
+
+§4
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§ 5 Abs. 1, a)
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 5 Abs. 1, b)
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 5 Abs. 1, c)
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 5 Abs. 1, d)
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 6 Abs. 1
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 6 Abs. 3
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 6 Abs. 4
+
+25.10.2005
+
+01.11.2005
+
+aufgehoben
+
+Abl. 2005, S. 1431
+
+§ 6 Abs. 5
+
+25.10.2005
+
+01.11.2005
+
+aufgehoben
+
+Abl. 2005, S. 1431
+
+§ 6 Abs. 6
+
+25.10.2005
+
+01.11.2005
+
+aufgehoben
+
+Abl. 2005, S. 1431
+
+§7
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§8
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§9
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§ 10 Abs. 2
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 11
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§ 12
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§ 14
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§ 15
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§ 16 Abs. 2
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 18 Abs. 2
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 18 Abs. 4
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 19
+
+25.10.2005
+
+01.11.2005
+
+totalrevidiert
+
+Abl. 2005, S. 1431
+
+§ 20 Abs. 1
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 21
+
+25.10.2005
+
+01.11.2005
+
+Titel geändert
+
+Abl. 2005, S. 1431
+
+9
+
+410.408
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 21 Abs. 1
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+§ 21 Abs. 2...
+
+25.10.2005
+
+01.11.2005
+
+aufgehoben
+
+Abl. 2005, S. 1431
+
+§ 21 Abs. 3
+
+25.10.2005
+
+01.11.2005
+
+geändert
+
+Abl. 2005, S. 1431
+
+10
