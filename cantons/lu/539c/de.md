@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185556/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539c
 Statut
 der Universität Luzern
-vom 12. Dezember 2001 (Stand 1. April 2020)
+vom 12. Dezember 2001 (Stand 1. August 2020)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1d des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -167,7 +167,7 @@ Wissenschaftern.
 Kommunikation
 Die Universität Luzern pflegt eine umfassende Kommunikation nach innen und aussen.
 
-Die Verantwortung für die Festlegung eines gesamtuniversitären Kommunikationskonzepts liegt bei der Rektorin oder dem Rektor.
+Die Verantwortung für die Festlegung eines gesamtuniversitären Kommunikationskonzepts und die Universitätskommunikation liegt bei der Rektorin oder dem Rektor. *
 
 4
 
@@ -363,7 +363,8 @@ Nr. 539c
 
 3
 
-Sie oder er trägt die Verantwortung für das Finanz- und Rechnungswesen, das Personalmanagement, die Öffentlichkeitsarbeit, das Marketing, die Infrastruktur und das Beschaffungswesen der Universität Luzern. Insbesondere *
+Sie oder er trägt die Verantwortung für das Finanz- und Rechnungswesen, das Personalmanagement, die Infrastruktur und das Beschaffungswesen der Universität Luzern.
+Insbesondere *
 a. * erbringt sie oder er im Auftrag der Rektorin oder des Rektors zentrale Dienstleistungen für die Gesamtuniversität sowie für die Fakultäten und weitere Organisationseinheiten der Universität Luzern,
 b.
 stellt sie oder er den Führungsinstanzen der Universität Luzern Informationen, Instrumente und Dienstleistungen, die für die Führung und Entwicklung der Universität erforderlich sind, stufengerecht zur Verfügung,
@@ -1336,6 +1337,7 @@ Element
 Erlass
 § 2 Abs. 1
 § 5 Abs. 5
+§ 10 Abs. 2
 § 11
 § 12 Abs. 2, a.
 § 12 Abs. 2, b.
@@ -1352,6 +1354,7 @@ Erlass
 § 13 Abs. 2, m.
 § 13 Abs. 2, n.
 § 13 Abs. 2, o.
+§ 14 Abs. 3
 § 14 Abs. 3
 § 14 Abs. 3, a.
 § 14 Abs. 3, c.
@@ -1391,13 +1394,12 @@ Titel 2.2.1a
 § 24 Abs. 3
 § 25 Abs. 1
 § 25 Abs. 1
-§ 25 Abs. 2
-§ 25 Abs. 2
 
 Beschlussdatum
 12.12.2001
 22.02.2013
 22.02.2013
+06.07.2020
 22.02.2013
 22.02.2013
 22.02.2013
@@ -1415,6 +1417,7 @@ Beschlussdatum
 27.03.2019
 27.06.2007
 22.02.2013
+06.07.2020
 22.02.2013
 22.02.2013
 22.02.2013
@@ -1452,14 +1455,13 @@ Beschlussdatum
 27.03.2019
 27.03.2019
 22.02.2013
-15.12.2017
-18.01.2017
 15.12.2017
 
 Inkrafttreten
 01.10.2001
 01.08.2013
 01.08.2013
+01.08.2020
 30.11.2014
 30.11.2014
 01.08.2013
@@ -1477,6 +1479,7 @@ Inkrafttreten
 01.08.2019
 01.07.2007
 01.08.2013
+01.08.2020
 01.08.2013
 01.08.2013
 30.11.2014
@@ -1514,14 +1517,13 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 30.11.2014
-01.01.2018
-01.03.2017
 01.01.2018
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1538,6 +1540,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1577,13 +1580,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 Fundstelle G
 G 2002 65
 G 2013 196
 G 2013 196
+G 2020-062
 G 2014 403
 G 2014 403
 G 2013 196
@@ -1601,6 +1603,7 @@ G 2013 196
 G 2019-013
 G 2007 215
 G 2013 196
+G 2020-062
 G 2013 196
 G 2013 196
 G 2014 403
@@ -1638,12 +1641,12 @@ G 2017-015
 G 2019-013
 G 2019-013
 G 2014 403
-G 2017-120
-G 2017-015
 G 2017-120
 
 26
 Element
+§ 25 Abs. 2
+§ 25 Abs. 2
 § 25 Abs. 2
 § 25 Abs. 3
 § 25 Abs. 3
@@ -1674,6 +1677,8 @@ Titel 2.4
 
 Nr. 539c
 Beschlussdatum
+18.01.2017
+15.12.2017
 27.03.2019
 15.12.2017
 27.03.2019
@@ -1703,6 +1708,8 @@ Beschlussdatum
 22.02.2013
 
 Inkrafttreten
+01.03.2017
+01.01.2018
 01.08.2019
 01.01.2018
 01.08.2019
@@ -1735,6 +1742,8 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1761,6 +1770,8 @@ geändert
 geändert
 
 Fundstelle G
+G 2017-015
+G 2017-120
 G 2019-013
 G 2017-120
 G 2019-013
@@ -2133,6 +2144,8 @@ Beschlussdatum
 27.03.2019
 25.03.2020
 25.03.2020
+06.07.2020
+06.07.2020
 
 Nr. 539c
 Inkrafttreten
@@ -2163,6 +2176,8 @@ Inkrafttreten
 01.08.2019
 01.04.2020
 01.04.2020
+01.08.2020
+01.08.2020
 
 Element
 § 14a Abs. 3
@@ -2192,6 +2207,8 @@ Titel 2.2.1a
 § 25 Abs. 3
 § 25a Abs. 1 bis
 § 25a Abs. 4
+§ 10 Abs. 2
+§ 14 Abs. 3
 
 Änderung
 aufgehoben
@@ -2221,6 +2238,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2017-015
@@ -2250,3 +2269,5 @@ G 2019-013
 G 2019-013
 G 2020-023
 G 2020-023
+G 2020-062
+G 2020-062
