@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "fr"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/189202/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur les écoles moyennes (ODEM)
-du 16.06.2017 (état au 01.06.2020)
+du 16.06.2017 (état au 01.08.2020)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 88, alinéa 1 de l’ordonnance du 7 novembre 2007 sur les écoles
@@ -2769,45 +2769,7 @@ RSB 433.12
 Pour les internats, les coûts directs (sans valeur locative) doivent être couverts.
 
 6.2 Indemnités et frais
-Art. 135a * Indemnités et frais pour les examens du printemps et de l’été
-2020
-1
-Les dispositions des articles 136 à 140 relatives aux indemnités et aux frais
-s’appliquent également aux examens du printemps et de l'été 2020, en tenant
-compte néanmoins des précisions et restrictions suivantes:
-a
-
-est réputé nombre de candidats et candidates à l’examen au sens de l’article 136, alinéa 4 le nombre total de candidats et candidates à l’examen,
-indépendamment du nombre d’examens qui ont effectivement eu lieu;
-b
-sont réputés examens au sens de l’article 137 les examens qui ont effectivement eu lieu;
-c
-l’indemnité minimale visée à l’article 137, alinéa 1 ne s’applique pas;
-d
-les indemnités minimales visées à l’article 137, alinéa 2 sont accordées si
-au moins un examen a effectivement eu lieu.
-2
-En plus des éventuelles indemnités visées à l’alinéa 1, les indemnités suivantes sont accordées aux experts et expertes mobilisés par la commission
-d’examen pour les travaux de préparation relatifs aux examens écrits qui n’ont
-pas eu lieu:
-a
-
-112 francs par série d’examens évaluée pour les examens de deux
-heures,
-b
-160 francs par série d’examens évaluée pour les examens de trois
-heures,
-c
-208 francs par série d’examens évaluée pour les examens de quatre
-heures.
-3
-En plus des éventuelles indemnités visées à l’alinéa 1, est attribuée aux experts et expertes mobilisés par la commission d’examen qui n’ont pas évalué
-de série d’examens écrits une indemnité de 144 francs par école pour les travaux de préparation relatifs aux examens oraux qui n’ont pas eu lieu.
-
-433.121.1
-
-54
-
+Art. 135a * …
 Art. 136
 Commissions d’examen
 1
@@ -2838,22 +2800,23 @@ b
 c
 d
 
+1)
+
 1 à 100 candidats et candidates à l'examen: 900 francs
 101 à 800 candidats et candidates à l'examen: 1500 francs
 801 à 1800 candidats et candidates à l'examen: 2200 francs
 plus de 1800 candidats et candidates à l'examen: 3000 francs
-5
-Les autres membres des commissions d’examen sont indemnisés conformément à l’ordonnance concernant les indemnités journalières et de déplacement
-des membres des commissions cantonales.
-
-1)
 
 RSB 152.256
 
-55
-
 433.121.1
 
+54
+
+5
+
+Les autres membres des commissions d’examen sont indemnisés conformément à l’ordonnance concernant les indemnités journalières et de déplacement
+des membres des commissions cantonales.
 Art. 137
 Experts et expertes
 1
@@ -2890,6 +2853,11 @@ Le président ou la présidente de la commission d’examen ou l’expert princi
 ou l’experte principale peut octroyer une indemnité de 30 francs par heure aux
 experts et aux expertes ou aux experts principaux et aux expertes principales
 pour les activités qui dépassent largement les exigences normales, en particulier pour celles liées à une procédure de recours.
+
+55
+
+433.121.1
+
 Art. 139
 Indemnité dans les écoles suisses à l’étranger
 1
@@ -2897,11 +2865,6 @@ Les personnes agissant comme expert ou experte dans des écoles suisses à
 l’étranger perçoivent une indemnité forfaitaire de 3000 francs. Celle-ci recouvre
 la correction des travaux et la participation aux épreuves écrites et orales ainsi
 que la rédaction d’un rapport à l’attention de la CCM. Les frais effectifs sont indemnisés en sus.
-
-433.121.1
-
-56
-
 Art. 140
 
 Examen complémentaire Passerelle maturité professionnelle et
@@ -2940,19 +2903,15 @@ Quiconque a commencé une formation conformément à l’ancien droit est soumis
 
 Quiconque répète une année scolaire ou reprend la formation gymnasiale
 dans l’année directement supérieure à l’issue d’un congé d’une année est soumis aux dispositions du nouveau droit en matière de promotion.
+
+433.121.1
+
+56
+
 Art. 145
 Modification d'un acte législatif
 1
 L’ordonnance de Direction du 14 mai 2013 concernant l’évaluation et les décisions d’orientation à l’école obligatoire (ODED)1) est modifiée.
-
-1)
-
-RSB 432.213.11
-
-57
-
-433.121.1
-
 Art. 146
 Abrogation d'un acte législatif
 1
@@ -2987,8 +2946,7 @@ les études supérieures (art. 59a) est applicable comme suit:
 a
 b
 c
-d
-
+1)
 2)
 
 pour la première année de la formation gymnasiale dans la partie germanophone du canton: à compter du 1er août 2019,
@@ -2996,14 +2954,17 @@ pour la deuxième année de la formation gymnasiale: à compter du
 1er août 2020,
 pour la troisième année de la formation gymnasiale: à compter du 1 er août
 2021,
-pour la quatrième année de la formation gymnasiale: à compter du
-1er août 2022.
-
+RSB 432.213.11
 RSB 433.121.1
+
+57
 
 433.121.1
 
-58
+d
+
+pour la quatrième année de la formation gymnasiale: à compter du
+1er août 2022.
 
 A1 Annexe 1: Remarques dans le bulletin (art. 15 et 18)
 Art. A1-1
@@ -3060,19 +3021,16 @@ Art. A2-1 Généralités
 1
 L’évaluation de l’aptitude à fréquenter la première année de la formation gymnasiale se fonde sur les principes suivants:
 a*
-b*
 
 l’évaluation des compétences disciplinaires (évaluation des acquis) d’une
 part et des compétences méthodologiques et personnelles dans les disciplines mentionnées à l’article 24 d’autre part est déterminante;
-l’évaluation porte sur la période allant du 1 er août à la mi-janvier de l’année scolaire en cours;
-
-59
 
 433.121.1
 
-c*
+58
 
-l’évaluation des compétences disciplinaires d’une part et des compétences méthodologiques et personnelles d’autre part est effectuée sur les
+l’évaluation porte sur la période allant du 1 er août à la mi-janvier de l’année scolaire en cours;
+c * l’évaluation des compétences disciplinaires d’une part et des compétences méthodologiques et personnelles d’autre part est effectuée sur les
 documents d’évaluation officiels par les enseignants et enseignantes dispensant l’enseignement dans les disciplines mentionnées;
 d * l’évaluation des enseignants et enseignantes des disciplines, pour ce qui
 est des compétences disciplinaires d’une part et des compétences méthodologiques et personnelles d’autre part, débouche pour chaque discipline
@@ -3083,6 +3041,8 @@ sur une recommandation formulée sur la base des appréciations suivantes (sans 
 Ces principes ne délient pas les enseignants et enseignantes de l’obligation,
 dans le cadre de l’évaluation, d’examiner avec attention le cas individuel et de
 motiver si nécessaire leur décision.
+b*
+
 Art. A2-2 Recommandation concernant les compétences disciplinaires *
 1
 Sont déterminantes pour la recommandation les exigences concernant l’enseignement gymnasial dans la discipline correspondante. La recommandation
@@ -3104,22 +3064,21 @@ a*
 b*
 c*
 d*
-e*
 
 le plaisir de s’investir et la volonté d’apprendre;
 la capacité à planifier les processus d’apprentissage et à y réfléchir;
 la capacité à exprimer l’acquis avec ses propres mots;
 la capacité à reconnaître ses erreurs et à appliquer des conseils;
-la capacité à recourir à des stratégies pour traiter des problématiques
-complexes;
+
+59
 
 433.121.1
 
-60
+e*
 
-f*
-
-la capacité à travailler de façon autonome, avec détermination et concentration.
+la capacité à recourir à des stratégies pour traiter des problématiques
+complexes;
+f * la capacité à travailler de façon autonome, avec détermination et concentration.
 2
 Chaque appréciation est validée par la mention «Recommandé-e» ou «Non
 recommandé-e».
@@ -3175,15 +3134,17 @@ Allemand1)
 
 –
 
-1)
+2
 
-Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
-dans la première langue depuis la dernière année du degré primaire ou ultérieurement) peuvent
-choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas la durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
+Français2)
 
-61
+60 min *
+
+5 min3)
 
 433.121.1
+
+60
 
 N°
 
@@ -3193,17 +3154,9 @@ Examen écrit
 
 Examen oral *
 
-2
-
-Français2)
-
-60 min *
-
-5 min3)
-
 3
 
-Mathématiques 14) *
+Mathématiques 11) *
 
 60 min
 
@@ -3211,7 +3164,7 @@ Mathématiques 14) *
 
 4
 
-Mathématiques 25) *
+Mathématiques 22) *
 
 60 min
 
@@ -3247,23 +3200,27 @@ Art. A3-3 Epreuves de l’examen d’admission
 1
 Les épreuves de l’examen d’admission se fondent sur le plan d’études de
 l’école obligatoire, degrés primaire et secondaire I, et tiennent compte des exigences du niveau secondaire. Elles sont publiées chaque année.
+1)
 
 2)
 
 3)
-4)
-5)
+1)
+2)
 
+Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
+dans la première langue depuis la dernière année du degré primaire ou ultérieurement) peuvent
+choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas la durée de l’enseignement dans la première langue est prise en compte dans l’évaluation.
 Les candidats et les candidates ayant des connaissances limitées en français (enseignement
 dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
 Examen par groupes de trois pendant 15 minutes; l'article A3-2 est réservé.
 Examen portant sur les opérations et les désignations.
 Examen portant sur la recherche, l'argumentation, la mathématisation et la représentation.
 
-433.121.1
+61
 2
 
-62
+433.121.1
 
 Elles tiennent compte du fait,
 
@@ -3336,9 +3293,9 @@ choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas
 Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
 dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en allemand ou en anglais.
 
-63
-
 433.121.1
+
+62
 
 Art. A4-2 Recommandation
 1
@@ -3393,9 +3350,9 @@ Première langue (allemand ou français)2)
 
 Il est possible de prévoir une durée de préparation de 15 minutes.
 
-433.121.1
+63
 
-64
+433.121.1
 
 N°
 
@@ -3488,9 +3445,9 @@ première langue est prise en compte dans l’évaluation.
 Les candidats et les candidates ayant des connaissances limitées dans la deuxième langue nationale (enseignement depuis le début du degré secondaire I ou ultérieurement) peuvent choisir
 s’ils préfèrent être interrogés dans la deuxième langue nationale ou en anglais.
 
-65
-
 433.121.1
+
+64
 
 N°
 
@@ -3589,9 +3546,9 @@ Art. A6b-2 Conditions d’admission
 Quiconque obtient dans les épreuves écrites de l’examen d’admission au
 moins 24 points avec les six notes d’examen et n’a pas plus de deux notes inférieures à 4 est admis.
 
-433.121.1
+65
 
-66
+433.121.1
 
 2
 
@@ -3665,9 +3622,9 @@ durée de l’enseignement dans la première langue est prise en compte dans l�
 Les candidats et les candidates ayant des connaissances limitées en français (enseignement
 dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
 
-67
-
 433.121.1
+
+66
 
 Art. A7a-2 Conditions d’admission
 1
@@ -3745,9 +3702,9 @@ durée de l’enseignement dans la première langue est prise en compte dans l�
 Les candidats et les candidates ayant des connaissances limitées en français (enseignement
 dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en français ou en anglais.
 
-433.121.1
+67
 
-68
+433.121.1
 
 Art. A7b-2 Conditions d’admission
 1
@@ -3807,9 +3764,9 @@ choisir s’ils désirent être interrogés uniquement en rédaction, auquel cas
 Les candidats et les candidates ayant des connaissances limitées en allemand (enseignement
 dans la deuxième langue nationale depuis la dernière année du degré primaire ou ultérieurement) peuvent choisir s’ils préfèrent être interrogés en allemand ou en anglais.
 
-69
-
 433.121.1
+
+68
 
 2
 
@@ -3891,9 +3848,9 @@ Si l’épreuve orale est pratique, elle dure 20 minutes.
 Si l’examen porte sur les arts visuels, l’épreuve écrite dure 240 minutes.
 Si l’épreuve orale est pratique, elle dure 20 minutes.
 
-433.121.1
+69
 
-70
+433.121.1
 
 A9 Annexe 9: Disciplines d’examen, type d’examen et durée des
 épreuves pour les examens du certificat ECG (art. 93)
@@ -3995,10 +3952,10 @@ Français
 
 240 min
 
-71
+433.121.1
 N°
 
-433.121.1
+70
 Domaine disciplinaire
 
 Discipline d’exa- Examen écrit
@@ -4123,9 +4080,9 @@ cial
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 11 sont réservées.
 
-433.121.1
+71
 
-72
+433.121.1
 
 A10 Annexe 10: Disciplines d’examen, type d’examen et durée des
 épreuves pour les examens de maturité spécialisée orientation
@@ -4212,9 +4169,9 @@ Géographie
 Les réglementations spéciales s’appliquant aux examens au sens de l’article
 11 sont réservées.
 
-73
-
 433.121.1
+
+72
 
 Tableau des modifications par date de décision
 Décision
@@ -4435,10 +4392,10 @@ modifié
 19-045
 19-045
 
-433.121.1
+73
 Décision
 
-74
+433.121.1
 
 26.06.2019
 26.06.2019
@@ -4504,8 +4461,10 @@ Entrée en vigueur
 01.08.2019
 
 09.07.2020
+09.07.2020
 
 01.06.2020
+01.08.2020
 
 Elément
 
@@ -4542,6 +4501,7 @@ Art. A3-2 al. 4
 Art. A7b-1 al. 1,
 Tableau, "4" /
 "Examen écrit"
+Art. 135a
 Art. 135a
 
 modifié
@@ -4607,12 +4567,14 @@ modifié
 19-045
 
 introduit
+abrogé
 
 20-070
-
-75
+20-070
 
 433.121.1
+
+74
 
 Tableau des modifications par disposition
 Elément
@@ -4657,9 +4619,9 @@ Art. 110 al. 2a
 Art. 127 al. 1
 Art. 128 al. 1
 Art. 135a
+Art. 135a
 Art. 137 al. 1
 Titre T1
-Art. T1-1
 
 16.06.2017
 26.06.2019
@@ -4699,7 +4661,7 @@ Art. T1-1
 26.06.2019
 26.06.2019
 09.07.2020
-26.06.2019
+09.07.2020
 26.06.2019
 26.06.2019
 
@@ -4742,7 +4704,7 @@ Entrée en vigueur
 01.08.2019
 01.08.2019
 01.06.2020
-01.08.2019
+01.08.2020
 01.08.2019
 01.08.2019
 
@@ -4788,8 +4750,8 @@ introduit
 modifié
 modifié
 introduit
+abrogé
 modifié
-introduit
 introduit
 
 17-033
@@ -4830,13 +4792,13 @@ introduit
 19-045
 19-045
 20-070
+20-070
 19-045
 19-045
-19-045
+
+75
 
 433.121.1
-
-76
 
 Elément
 
@@ -4846,6 +4808,7 @@ Modification
 
 Référence ROB
 
+26.06.2019
 26.06.2019
 26.06.2019
 26.06.2019
@@ -4886,7 +4849,9 @@ Entrée en vigueur
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2019
 
+Art. T1-1
 Art. A2-1 al. 1, a
 Art. A2-1 al. 1, b
 Art. A2-1 al. 1, c
@@ -4918,6 +4883,7 @@ Art. A7b-1 al. 1,
 Tableau, "4" /
 "Examen écrit"
 
+introduit
 modifié
 modifié
 modifié
@@ -4938,6 +4904,7 @@ modifié
 modifié
 introduit
 
+19-045
 19-045
 19-045
 19-045
