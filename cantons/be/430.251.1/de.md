@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.1"
 title: "Direktionsverordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/116489/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/202065/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Anstellung der Lehrkräfte (LADV)
-vom 15.06.2007 (Stand 01.08.2018)
+vom 15.06.2007 (Stand 01.08.2020)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 27 Absatz 3 des Gesetzes vom 20. Januar 1993 über die
@@ -79,11 +79,7 @@ angepasst. *
 
 …*
 
-Art. 6 *
-
-…
-
-Art. 7 *
+Art. 6–7 *
 
 …
 
@@ -92,7 +88,8 @@ Art. 8
 Stellvertretung für Schulleitungsfunktionen und für Personen, die
 Spezialaufgaben im Interesse der Schule wahrnehmen *
 1
-Die Anstellungsbehörde kann bei Abwesenheiten von Inhaberinnen und Inhabern von Schulleitungsfunktionen ab dem ersten Abwesenheitstag eine Stellvertretung anstellen, wenn die Abwesenheit länger als eine Woche dauert. *
+Die Anstellungsbehörde kann bei Abwesenheiten von Inhaberinnen und Inhabern von Schulleitungsfunktionen ab dem ersten Abwesenheitstag eine Stellvertretung anstellen, wenn die Abwesenheit länger als eine Woche dauert. Unabhängig von der Abwesenheitsdauer kann die Anstellungsbehörde eine Stellvertretung anstellen, wenn die Abwesenheit mit einem bezahlten Urlaub für das
+Stillen oder Abpumpen von Milch begründet ist. *
 2
 
 Bei Abwesenheiten von Personen, die Spezialaufgaben im Interesse der
@@ -104,15 +101,15 @@ Auflösung
 Anstellungsverhältnisse von Stellvertreterinnen und Stellvertretern enden zum
 Zeitpunkt, wenn die Stelleninhaberin oder der Stelleninhaber die Stelle wieder
 antritt.
-2
-
-Anstellungsverhältnisse von Stellvertreterinnen und Stellvertretern, die für weniger als einen Monat eingegangen worden sind, können auf den nächsten Tag
-durch die Lehrkraft oder durch die Schulleitung aufgelöst werden.
 
 3
 
 430.251.1
 
+2
+
+Anstellungsverhältnisse von Stellvertreterinnen und Stellvertretern, die für weniger als einen Monat eingegangen worden sind, können auf den nächsten Tag
+durch die Lehrkraft oder durch die Schulleitung aufgelöst werden.
 3
 
 Anstellungsverhältnisse von Stellvertreterinnen und Stellvertretern, die für
@@ -154,13 +151,13 @@ der übrigen im Monatsgehalt angestellten Lehrkräfte entspricht.
 Unterrichtet bei einer Anstellung nach Absatz 1 eine Fachreferentin oder ein
 Fachreferent wider Erwarten mehr als 320 Einzellektionen pro Schuljahr, wird
 das Gehalt rückwirkend auf Anstellungsbeginn hin demjenigen der im Monatsgehalt angestellten Lehrkräfte angepasst.
+
+430.251.1
+4
+
 4
 
 …*
-
-430.251.1
-
-4
 
 Art. 9e *
 Auflösung
@@ -197,10 +194,11 @@ Anstellungsverhältnisse von Klassenhilfen können im ersten Monat auf den
 nächsten Tag durch die Klassenhilfe oder durch die Anstellungsbehörde aufgelöst werden. Ab dem zweiten Monat beträgt die Kündigungsfrist sieben Tage.
 Ab dem sechsten Monat beträgt sie einen Monat auf das Ende eines Monats.
 
-1.2c Ferienanteil bei befristeten Anstellungsverhältnissen *
+1.2c Ferienanteil *
 Art. 9l *
 1
-Dauert ein befristetes Anstellungsverhältnis mehr als einen Monat, aber weniger als ein Semester, wird ein Ferienanteil an das Gehalt angerechnet.
+Dauert ein Anstellungsverhältnis mehr als einen Monat, aber weniger als ein
+Semester, wird ein Ferienanteil an das Gehalt angerechnet. *
 
 5
 
@@ -241,7 +239,7 @@ Die Anstellungsbehörde hat ein begründetes Gesuch an die für die Einstufung
 zuständige Stelle im Einzelfall zu stellen.
 3
 
-Die für die Einstufung zuständigen Stellen verfügen mit Zustimmung der Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der Erziehungsdirektion und der Abteilung Berufsschulen des Mittelschul- und Berufsbildungsamtes.
+Die für die Einstufung zuständigen Stellen verfügen mit Zustimmung der Abteilung Personaldienstleistungen des Amtes für zentrale Dienste und der Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamtes. *
 4
 
 Die Sondereinstufung gilt bis zu einem Stellenwechsel, maximal aber zwei
@@ -281,11 +279,9 @@ Die Entschädigungsansätze richten sich nach Artikel 111 und 113 PV.
 
 5
 
-Nicht entschädigt wird die Fahrt vom Wohnort zum ersten Schul- und Arbeitsort und vom letzten Schul- und Arbeitsort zum Wohnort. Die Abteilung Personaldienstleistungen des Amtes für Zentrale Dienste der Erziehungsdirektion
-kann auf Antrag des zuständigen Instituts der Pädagogischen Hochschule Bern
-Ausnahmen bewilligen für Studierende, die wegen Lehrermangel am Projekt
-«Einsatz von Studierenden im Schuldienst» der Erziehungsdirektion und der
-Pädagogischen Hochschule Bern teilnehmen. *
+Nicht entschädigt wird die Fahrt vom Wohnort zum ersten Schul- und Arbeitsort und vom letzten Schul- und Arbeitsort zum Wohnort. Die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste kann auf Antrag des zuständigen Instituts der Pädagogischen Hochschule Bern Ausnahmen bewilligen
+für Studierende, die wegen Lehrermangel am Projekt «Einsatz von Studierenden im Schuldienst» der Bildungs- und Kulturdirektion und der Pädagogischen
+Hochschule Bern teilnehmen. *
 Art. 12
 Lehrkräfte für Spezialunterricht
 1
@@ -346,7 +342,7 @@ in der höheren Berufsbildung oder der Weiterbildung um 76 Jahreslektionen.
 Art. 16
 Maximaler Beschäftigungsgrad
 1
-Übersteigt der gemeldete Gesamtbeschäftigungsgrad aller vom Kanton entschädigten Anstellungen den maximal entlöhnten Beschäftigungsgrad nach Artikel 47 LAV, wird das Gehalt nur bis zum maximal zulässigen Beschäftigungsgrad ausgerichtet. Eine allfällige Gehaltskürzung wird auf der am tiefsten eingestuften Teilanstellung vorgenommen. *
+Übersteigt der gemeldete Gesamtbeschäftigungsgrad aller vom Kanton entschädigten Anstellungen den maximal entlöhnten Beschäftigungsgrad nach Artikel 47 LAV, wird das Gehalt nur bis zum maximal zulässigen Beschäftigungsgrad ausgerichtet. Eine allfällige Gehaltskürzung wird auf der am tiefsten ein gestuften Teilanstellung vorgenommen. *
 Art. 16a * Entlastung für Lehrkräfte wegen Gesprächen mit Fachpersonen
 1
 Lehrkräfte der Volksschule und des Kindergartens nach Artikel 45a LAV sind
@@ -459,8 +455,6 @@ Diese Direktionsverordnung tritt am 1. August 2007 in Kraft.
 
 A1 … *
 Art. A1-1 *
-1
-…*
 
 Bern, 15. Juni 2007
 
@@ -716,6 +710,12 @@ Beschluss
 02.05.2018
 02.05.2018
 02.05.2018
+03.07.2020
+03.07.2020
+03.07.2020
+03.07.2020
+03.07.2020
+03.07.2020
 
 12
 Inkrafttreten
@@ -742,6 +742,12 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Art. 9h
@@ -767,6 +773,12 @@ Art. 16a Abs. 5
 Titel A1
 Art. A1-1 Abs. 1
 Anhang 1
+Art. 8 Abs. 1
+Titel 1.2c
+Art. 9l Abs. 1
+Art. 10a Abs. 3
+Art. 11 Abs. 5
+Anhang 1
 
 Änderung
 eingefügt
@@ -782,9 +794,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 Titel geändert
 geändert
-geändert
 eingefügt
 geändert
 eingefügt
@@ -792,6 +804,12 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 BAG-Fundstelle
 14-46
@@ -817,6 +835,12 @@ BAG-Fundstelle
 18-038
 18-038
 18-038
+20-067
+20-067
+20-067
+20-067
+20-067
+20-067
 
 13
 
@@ -844,6 +868,7 @@ Art. 6
 Art. 7
 Art. 8
 Art. 8 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 2
 Titel 1.2a
 Art. 9a
@@ -859,13 +884,12 @@ Art. 9h
 Art. 9i
 Art. 9k
 Titel 1.2c
+Titel 1.2c
 Art. 9l
+Art. 9l Abs. 1
 Titel 1a
 Art. 10a
 Art. 10a Abs. 1
-Art. 10b
-Art. 11 Abs. 1
-Art. 11 Abs. 3
 
 Beschluss
 15.06.2007
@@ -888,6 +912,7 @@ Beschluss
 17.06.2010
 28.04.2014
 27.06.2008
+03.07.2020
 28.04.2014
 17.06.2010
 17.06.2010
@@ -903,12 +928,11 @@ Beschluss
 28.04.2014
 28.04.2014
 28.04.2014
+03.07.2020
 28.04.2014
+03.07.2020
 17.06.2010
 17.06.2010
-28.04.2014
-01.04.2015
-28.04.2014
 28.04.2014
 
 Inkrafttreten
@@ -932,6 +956,7 @@ Inkrafttreten
 01.08.2010
 01.08.2014
 01.08.2008
+01.08.2020
 01.08.2014
 01.08.2010
 01.08.2010
@@ -947,13 +972,12 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2020
 01.08.2014
+01.08.2020
 01.08.2010
 01.08.2010
 01.08.2015
-01.08.2015
-01.08.2014
-01.08.2014
 
 Änderung
 Erstfassung
@@ -977,6 +1001,7 @@ aufgehoben
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -991,13 +1016,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
 07-70
@@ -1020,6 +1044,7 @@ BAG-Fundstelle
 10-52
 14-46
 08-72
+20-067
 14-46
 10-52
 10-52
@@ -1035,16 +1060,20 @@ BAG-Fundstelle
 14-46
 14-46
 14-46
+20-067
 14-46
+20-067
 10-52
 10-52
-14-46
-15-32
-14-46
 14-46
 
 430.251.1
 Element
+Art. 10a Abs. 3
+Art. 10b
+Art. 11 Abs. 1
+Art. 11 Abs. 3
+Art. 11 Abs. 5
 Art. 11 Abs. 5
 Art. 13 Abs. 1
 Art. 13 Abs. 1
@@ -1068,10 +1097,16 @@ Art. A1-1
 Art. A1-1
 Art. A1-1 Abs. 1
 Anhang 1
+Anhang 1
 
 14
 Beschluss
+03.07.2020
+01.04.2015
 28.04.2014
+28.04.2014
+28.04.2014
+03.07.2020
 17.06.2010
 28.04.2014
 28.04.2014
@@ -1094,9 +1129,15 @@ Beschluss
 28.04.2014
 02.05.2018
 02.05.2018
+03.07.2020
 
 Inkrafttreten
+01.08.2020
+01.08.2015
 01.08.2014
+01.08.2014
+01.08.2014
+01.08.2020
 01.08.2010
 01.08.2014
 01.08.2014
@@ -1119,8 +1160,14 @@ Inkrafttreten
 01.08.2014
 01.08.2018
 01.08.2018
+01.08.2020
 
 Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1144,9 +1191,15 @@ geändert
 geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 
 BAG-Fundstelle
+20-067
+15-32
 14-46
+14-46
+14-46
+20-067
 10-52
 14-46
 14-46
@@ -1169,29 +1222,28 @@ BAG-Fundstelle
 14-46
 18-038
 18-038
+20-067
 
 Stellvertretungen:
 Ansatz A2)
 
-67
+71
 
 79
 
-85
+86
 
-63
+64
 
 115
 
 99
 
-89
-
-105
+106
 
 120
 
-105
+106
 
 Stufe
 
@@ -1211,9 +1263,6 @@ Fachmittelschule
 Berufsfachschule
 (Unterricht in GK 13)
 
-Berufsfachschule
-(Unterricht in GK 10)
-
 Handelsmittelschule,
 kaufm. Berufsfachschule (WRG, Sprachen, Naturwissenschaften, Geschichte)
 
@@ -1225,13 +1274,11 @@ Weiterbildung
 
 85
 
-96
+97
 
 85
 
-71
-
-79
+80
 
 92
 
@@ -1241,20 +1288,18 @@ Weiterbildung
 
 64
 
-54
+57
 
 Stellvertretungen:
 Ansatz B3)
 
 85
 
-96
+97
 
 85
 
-71
-
-79
+80
 
 92
 
@@ -1264,18 +1309,16 @@ Ansatz B3)
 
 64
 
-54
+57
 
 Fachreferentinnen und
 Fachreferenten4): Mindestansatz
 
-166
+167
 
 189
 
-166
-
-140
+167
 
 156
 
@@ -1287,7 +1330,7 @@ Fachreferenten4): Mindestansatz
 
 125
 
-106
+111
 
 Fachreferentinnen undFachreferenten4): Maximalansatz5)
 30
@@ -1299,7 +1342,7 @@ Klassenhilfen6)
 
 Anhang 1 zu den Artikeln 5 Absatz 1, 9d Absatz 1 und 9i
 
-(Stand 01.08.2018)
+(Stand 01.08.2020)
 
 Einzellektionenansätze
 
@@ -1311,7 +1354,7 @@ Beträge in Franken pro gehaltene Lektion1)
 
 1)
 
-Die Abteilung Personaldienstleistungen des Amtes für Zentrale Dienste der Erziehungsdirektion passt die Ansätze im Ausmass des gewährten generellen Gehaltsaufstiegs jeweils an.
+Die Abteilung Personaldienstleistungen des Amtes für Zentrale Dienste passt die Ansätze im Ausmass des gewährten generellen Gehaltsaufstiegs jeweils an.
 
 2)
 
