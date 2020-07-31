@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/188237/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189550/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Regionales Schulabkommen über die gegenseitige Aufnahme von
 Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
-vom 23.11.2007 (Stand 01.08.2019)
+vom 23.11.2007 (Stand 01.08.2020)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
@@ -583,6 +583,17 @@ Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter:
 http://www.nwedk.ch/rsa-listen-sj-1920
+Art. A2-6 *
+1
+Die Änderung vom 17. April 2020 des Anhangs II des RSA 2009 wird nur in
+Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Bildungs- und Kulturdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter:
+http://www.nwedk.ch/node/258
 
 Aarau , 23. November 2007
 
@@ -590,12 +601,16 @@ Nordwestschweizerische Erziehungsdirektorenkonferenz
 Präsident: Klaus Fischer
 Regionalsekretär: Walter Weibel
 
-Der Kanton Bern stimmt dem Beitritt des Kantons Jura zum RSA 2009 auf den
-1. August 2010 zu. Dieser Beschluss tritt am 1. Juni 2010 in Kraft.
-
 13
 
 439.14-1
+
+Der Kanton Bern stimmt dem Beitritt des Kantons Jura zum RSA 2009 auf den
+1. August 2010 zu. Dieser Beschluss tritt am 1. Juni 2010 in Kraft.
+
+439.14-1
+
+14
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -665,13 +680,13 @@ Tabelle, "Kantonsbeiträge pro
 Schujahr / pro Semester in CHF"
 Art. A1-2 Abs. 1
 Art. A1-2 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-2 Abs. 1,
 Tabelle, "Regelklassen" /
 "Kantonsbeiträge
 pro Schujahr / pro
 Semester in CHF"
-Art. A1-2 Abs. 1,
-Tabelle, "Kantonsbeiträge pro
-Schujahr / pro Semester in CHF"
 
 Änderung
 Erstfassung
@@ -708,18 +723,18 @@ umbenannt
 20-046
 
 geändert
-geändert
-
-20-046
-20-046
-
 umbenannt
 
 20-046
+20-046
+
+geändert
+
+20-046
+
+15
 
 439.14-1
-
-14
 
 Beschluss
 12.12.2017
@@ -812,9 +827,9 @@ geändert
 
 20-046
 
-15
-
 439.14-1
+
+16
 
 Beschluss
 12.12.2017
@@ -901,9 +916,9 @@ geändert
 
 20-046
 
-439.14-1
+17
 
-16
+439.14-1
 
 Beschluss
 12.12.2017
@@ -943,13 +958,13 @@ pro Schujahr / pro
 Semester in CHF"
 Art. A1-3
 Art. A1-3 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
+Art. A1-3 Abs. 1,
 Tabelle, "Allgemeine Vorkurse,
 Berufsvorbereitende Schuljahre,
 Integrationsangebote (IBK und
 IIK)" / "Kantonsbeiträge pro
-Schujahr / pro Semester in CHF"
-Art. A1-3 Abs. 1,
-Tabelle, "Kantonsbeiträge pro
 Schujahr / pro Semester in CHF"
 Art. A1-3 Abs. 1,
 Tabelle, "Maturitätsschulen" /
@@ -974,30 +989,30 @@ BAG-Fundstelle
 20-046
 
 Titel geändert
+umbenannt
+
+20-046
+20-046
+
 geändert
 
 20-046
+
+geändert
+
+20-046
+
+geändert
+
 20-046
 
 umbenannt
 
 20-046
-
-geändert
-
-20-046
-
-geändert
-
-20-046
-
-umbenannt
-
-20-046
-
-17
 
 439.14-1
+
+18
 
 Beschluss
 12.12.2017
@@ -1074,9 +1089,9 @@ umbenannt
 
 20-046
 
-439.14-1
+19
 
-18
+439.14-1
 
 Beschluss
 12.12.2017
@@ -1162,9 +1177,9 @@ umbenannt
 
 20-046
 
-19
-
 439.14-1
+
+20
 
 Beschluss
 12.12.2017
@@ -1190,9 +1205,11 @@ Inkrafttreten
 
 10.04.2018
 10.04.2019
+17.04.2020
 
 01.08.2018
 01.08.2019
+01.08.2020
 
 Element
 Art. A1-4 Abs. 1,
@@ -1218,6 +1235,7 @@ Angebote berufsbegleitend (modular)" / "Kantonsbeiträge pro
 Schujahr / pro Semester in CHF"
 Art. A2-4
 Art. A2-5
+Art. A2-6
 
 Änderung
 geändert
@@ -1243,13 +1261,15 @@ geändert
 
 eingefügt
 eingefügt
+eingefügt
 
 18-035
 19-060
+20-043
+
+21
 
 439.14-1
-
-20
 
 Änderungstabelle - nach Artikel
 Element
@@ -1343,7 +1363,7 @@ umbenannt
 
 20-046
 
-21
+439.14-1
 Element
 Art. A1-2 Abs. 1,
 Tabelle, "Angebote für besondere
@@ -1379,7 +1399,7 @@ Tabelle, "Angebote für besondere
 Klassen (Zuschlag 50% zum
 Regeltarif)"
 
-439.14-1
+22
 Beschluss
 12.12.2017
 
@@ -1436,7 +1456,7 @@ umbenannt
 
 20-046
 
-439.14-1
+23
 Element
 Art. A1-2 Abs. 2,
 Tabelle, "Angebote für besondere
@@ -1473,7 +1493,7 @@ Schulpflicht" /
 pro Schujahr / pro
 Semester in CHF"
 
-22
+439.14-1
 Beschluss
 12.12.2017
 
@@ -1526,7 +1546,7 @@ geändert
 
 20-046
 
-23
+439.14-1
 Element
 Art. A1-3
 Art. A1-3 Abs. 1,
@@ -1561,7 +1581,7 @@ JWL/SWL" /
 pro Schujahr / pro
 Semester in CHF"
 
-439.14-1
+24
 Beschluss
 12.12.2017
 12.12.2017
@@ -1618,7 +1638,7 @@ geändert
 
 20-046
 
-439.14-1
+25
 Element
 Art. A1-3 Abs. 1,
 Tabelle, "Fachmittel- und Fachmaturitätsschulen
@@ -1650,7 +1670,7 @@ JWL/SWL" /
 pro Schujahr / pro
 Semester in CHF"
 
-24
+439.14-1
 Beschluss
 12.12.2017
 
@@ -1695,7 +1715,7 @@ geändert
 
 20-046
 
-25
+439.14-1
 Element
 Art. A1-3 Abs. 1,
 Tabelle, "Angebote für besonders
@@ -1718,15 +1738,15 @@ Tabelle, "Allgemein bildende
 Angebote, Vollzeit
 (VZ)"
 Art. A1-4 Abs. 1,
-Tabelle, "Kantonsbeiträge pro
-Schujahr / pro Semester in CHF"
-Art. A1-4 Abs. 1,
 Tabelle, "Allgemein bildende
 Angebote, Vollzeit
 (VZ)" / "Kantonsbeiträge pro
 Schujahr / pro Semester in CHF"
+Art. A1-4 Abs. 1,
+Tabelle, "Kantonsbeiträge pro
+Schujahr / pro Semester in CHF"
 
-439.14-1
+26
 Beschluss
 12.12.2017
 
@@ -1767,7 +1787,7 @@ umbenannt
 
 01.08.2019
 
-umbenannt
+geändert
 
 20-046
 
@@ -1775,11 +1795,11 @@ umbenannt
 
 01.08.2019
 
-geändert
+umbenannt
 
 20-046
 
-439.14-1
+27
 Element
 Art. A1-4 Abs. 1,
 Tabelle, "Allgemein bildende
@@ -1807,8 +1827,9 @@ Art. A2-2
 Art. A2-3
 Art. A2-4
 Art. A2-5
+Art. A2-6
 
-26
+439.14-1
 Beschluss
 12.12.2017
 
@@ -1855,6 +1876,7 @@ geändert
 07.04.2017
 10.04.2018
 10.04.2019
+17.04.2020
 
 01.06.2010
 01.08.2011
@@ -1866,6 +1888,7 @@ geändert
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 
 geändert
 geändert
@@ -1873,6 +1896,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1888,3 +1912,4 @@ eingefügt
 17-022
 18-035
 19-060
+20-043
