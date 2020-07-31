@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "630.1"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2017-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/630.1/versions/1203/show_as_json"
+version: "2020-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/630.1/versions/1799/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13517"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Finanzausgleichsgesetz
 
-vom 24.03.2017 (Stand 01.05.2017)
+(FiAG)
+
+vom 24.03.2017 (Stand 01.08.2020)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -47,7 +49,7 @@ beschliesst:
 
 <sup>2</sup> Der Ressourcenausgleich wird aufgrund des Ressourcenpotenzials der Einwohnergemeinden bemessen.
 
-<sup>3</sup> Kein Anrecht auf Ressourcenausgleich haben Einwohnergemeinden, deren Gesamtsteuerfuss unter dem Gesamtsteuerfuss einer Einwohnergemeinde liegt, die Leistungen zugunsten des Ressourcenausgleichs zu erbringen hat. Unter dem Gesamtsteuerfuss ist der Steuerfuss der Einwohnergemeinde zuzüglich dem Steuerfuss der römisch-katholischen Kirchgemeinde sowie dem Steuerfuss des Kantons zu verstehen.
+<sup>3</sup> … \*
 
 ###### Art. 4 Ressourcenpotenzial
 
@@ -159,6 +161,8 @@ beschliesst:
 
 <sup>3</sup> Die Finanzausgleichsbeiträge für das Jahr 2017 werden im Januar 2018 nach den Bestimmungen dieses Gesetzes berechnet und ausgerichtet.
 
+<sup>4</sup> Der Ressourcenausgleich für das Jahr 2020 wird im Januar 2021 nach den Bestimmungen des Nachtrags vom 26. Juni 2020 berechnet und ausgerichtet. \*
+
 ###### Art. 18 Evaluation
 
 <sup>1</sup> Der Regierungsrat beobachtet und analysiert die Entwicklung des innerkantonalen Finanzausgleichs und erstattet darüber dem Kantonsrat und den Gemeinden in der Regel alle vier Jahre Bericht und Antrag auf allfällige Massnahmen.
@@ -171,13 +175,15 @@ Ursprüngliches Inkrafttreten: 1. Mai 2017 (OGS 2017, 22)
 
 Aufgehobene Erlasse:
 
-- Finanzausgleichsgesetz vom 126. September 1993 (OGS 1993, 123, OGS 2001, 83, OGS 2006, 95
+- Finanzausgleichsgesetz vom 26. September 1993 (OGS 1993, 123, OGS 2001, 83, OGS 2006, 95
 
 OGS 2009, 42, OGS 2010, 13)
 
 - Finanzausgleichsverordnung vom 15. Oktober 1993 (OGS 1993, 130, OGS 2001, 83, OGS 2006, 95
 
 OGS 2009, 42, OGS 2010, 13)
+
+- Nachtrag vom 26. Juni 2020 (OGS 2020, 27), Botschaft und Vorlage des Regierungsrats vom 30. März 2020, Kantonsratssitzungen vom 28. Mai und 26. Juni 2020 (22.20.02), in Kraft seit 1. August 2020 (OGS 2020, 33)
 
 OGS 2017, 12
 
@@ -186,12 +192,16 @@ OGS 2017, 12
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 24.03.2017 | 01.05.2017 | Erlass | Erstfassung | OGS 2017, 12 |
+| 26.06.2020 | 01.08.2020 | Art. 3 Abs. 3 | aufgehoben | OGS 2020, 27 |
+| 26.06.2020 | 01.08.2020 | Art. 17 Abs. 4 | eingefügt | OGS 2020, 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.03.2017 | 01.05.2017 | Erstfassung | OGS 2017, 12 |
+| Art. 3 Abs. 3 | 26.06.2020 | 01.08.2020 | aufgehoben | OGS 2020, 27 |
+| Art. 17 Abs. 4 | 26.06.2020 | 01.08.2020 | eingefügt | OGS 2020, 27 |
 
 [^1]: GDB 101.0
 [^2]: GDB 610.1
