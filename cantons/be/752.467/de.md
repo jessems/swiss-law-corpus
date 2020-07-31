@@ -3,356 +3,173 @@ jurisdiction: "BE"
 number: "752.467"
 title: "Verordnung über die Wasserentnahmen aus Oberflächengewässern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/106739/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/253552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20269"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die Wasserentnahmen aus Oberflächengewässern (VWO)
 
-752.467
-
-Verordnung
-über die Wasserentnahmen aus Oberflächengewässern (VWO)
-vom 20.03.1991 (Stand 01.01.2010)
+vom 20.03.1991 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 91 Absatz 3, 4 und 5 und Artikel 138 Absatz 2 des Gesetzes
-vom 3. Dezember 1950 über die Nutzung des Wassers1) (WNG),
-auf Antrag der Direktion für Bau, Verkehr und Energie, *
+
+gestützt auf Artikel 91 Absatz 3, 4 und 5 und Artikel 138 Absatz 2 des Gesetzes vom 3. Dezember 1950 über die Nutzung des Wassers[^1] (WNG),
+
+auf Antrag der Direktion für Bau, Verkehr und Energie, \*
+
 beschliesst:
-Art. 1
-Grundsatz
-1
-Diese Verordnung regelt die Abgrenzung zwischen der Verleihung der Konzessionen durch den Staat und der Erteilung der Bewilligungen durch die
-Gemeinden.
-2
 
-Wer Wasser aus einem Oberflächengewässer gemäss Art. 91 WNG2) entnehmen will, bedarf
-a
-b
+###### Art. 1 Grundsatz
 
-in der Regel einer staatlichen Konzession;
-in bestimmten Fällen einer Bewilligung der Gemeinde.
+<sup>1</sup> Diese Verordnung regelt die Abgrenzung zwischen der Verleihung der Konzessionen durch den Staat und der Erteilung der Bewilligungen durch die Gemeinden.
 
-Art. 2
-Umfang der Bewilligungen
-1
-Die Gemeinden sind befugt, die Wasserentnahmen aus Oberflächengewässern für industrielle, gewerbliche, landwirtschaftliche oder öffentliche Zwecke
-zu bewilligen, sofern die Entnahmen nur zeitweise und ohne feste Einrichtungen erfolgen.
-Art. 3
-Zeitweise Wasserentnahme
-1
-Unter zeitweiser Wasserentnahme sind zeitlich absehbare und auf kurze Dauer beschränkte Wasserentnahmen zu verstehen.
-2
+<sup>2</sup> Wer Wasser aus einem Oberflächengewässer gemäss Art. 91 WNG[^2] entnehmen will, bedarf
 
-a
+- a in der Regel einer staatlichen Konzession;
+- b in bestimmten Fällen einer Bewilligung der Gemeinde.
 
-1)
+###### Art. 2 Umfang der Bewilligungen
 
-Darunter fallen insbesondere:
-landwirtschaftliche Bewässerungen in Trockenzeiten (ohne gewerbliche
-Gemüse-, Obst- und Beerenkulturen, sowie Baumschulen und Gärtnereien);
+<sup>1</sup> Die Gemeinden sind befugt, die Wasserentnahmen aus Oberflächengewässern für industrielle, gewerbliche, landwirtschaftliche oder öffentliche Zwecke zu bewilligen, sofern die Entnahmen nur zeitweise und ohne feste Einrichtungen erfolgen.
 
-BSG 752.41
-BSG 752.41
-* Änderungstabellen am Schluss des Erlasses
-1991 d 71 | f 71
-2)
+###### Art. 3 Zeitweise Wasserentnahme
 
-752.467
-b
-c
+<sup>1</sup> Unter zeitweiser Wasserentnahme sind zeitlich absehbare und auf kurze Dauer beschränkte Wasserentnahmen zu verstehen.
 
-2
+<sup>2</sup> Darunter fallen insbesondere:
 
-Bauwasser;
-Wasserentnahmen für Feuerwehr und Zivilschutz an vorbereiteten Entnahmestellen.
+- a landwirtschaftliche Bewässerungen in Trockenzeiten (ohne gewerbliche Gemüse-, Obst- und Beerenkulturen, sowie Baumschulen und Gärtnereien);
+- b Bauwasser;
+- c Wasserentnahmen für Feuerwehr und Zivilschutz an vorbereiteten Entnahmestellen.
 
-Art. 4
-Nicht feste Einrichtungen
-1
-Als nicht feste Einrichtungen gelten
-a
-b
-c
+###### Art. 4 Nicht feste Einrichtungen
 
-Anlagen, die nach jedem Einsatz grundsätzlich aus dem Gewässerbereich entfernt werden, mit Ausnahme von Podesten, Stromanschlüssen,
-Wegquerungen und dergleichen;
-solche ohne Eingriffe in die Uferböschungen und die Sohle;
-Anlagen ohne feste Installationen.
+<sup>1</sup> Als nicht feste Einrichtungen gelten
 
-Art. 5 *
-Prüfung der Gesuche
-1
-Die Gemeinden prüfen, ob die Voraussetzungen gemäss Artikel 3 und 4 zutreffen.
-2
+- a Anlagen, die nach jedem Einsatz grundsätzlich aus dem Gewässerbereich entfernt werden, mit Ausnahme von Podesten, Stromanschlüssen, Wegquerungen und dergleichen;
+- b solche ohne Eingriffe in die Uferböschungen und die Sohle;
+- c Anlagen ohne feste Installationen.
 
-Fehlen die Voraussetzungen, leiten sie die Gesuche an die Bau-, Verkehrsund Energiedirektion weiter zur Einleitung eines Konzessionsverfahrens. *
-3
+###### Art. 5 \* Prüfung der Gesuche
 
-Im Zweifelsfalle entscheidet die Bau-, Verkehrs- und Energiedirektion über die
-Bewilligungs- oder Konzessionspflicht. *
-Art. 6
-Dotierwassermenge
-1
-Die Dotierwassermenge ist die im Gewässer zu belassende Wassermenge,
-die an einer bestimmten Entnahmestelle festgelegt wird. Sie berücksichtigt insbesondere die Wasserführung im Gewässer, die bereits bestehenden Rechte
-am Wasser und die Interessen der Unterlieger. Die Dotierwassermenge muss
-dauernd erreicht sein.
-Art. 7 *
-Gewässerkategorien
-1
-Aufgrund ihrer Wasserführung teilt die Bau-, Verkehrs- und Energiedirektion
-die Oberflächengewässer hinsichtlich der Dotierwassermengen in drei Kategorien ein: *
-a
+<sup>1</sup> Die Gemeinden prüfen, ob die Voraussetzungen gemäss Artikel 3 und 4 zutreffen.
 
-Die Seen, Flüsse und grösseren Bäche, an denen die Einhaltung der Dotierwassermengen ohne weitere Nachweise gewährleistet ist;
-b
-die mittleren Bäche, an denen Dotierwassermengen festzulegen sind;
-c
-die kleinen Bäche, von denen auszugehen ist, dass keine ausreichenden
-Dotierwassermengen gewährleistet werden können.
-2
-Die Bau-, Verkehrs- und Energiedirektion entscheidet über die Umteilung eines Gewässers in eine andere Gewässerkategorie. *
+<sup>2</sup> Fehlen die Voraussetzungen, leiten sie die Gesuche an die Bau- und Verkehrsdirektion weiter zur Einleitung eines Konzessionsverfahrens. \*
 
-3
+<sup>3</sup> Im Zweifelsfalle entscheidet die Bau- und Verkehrsdirektion über die Bewilligungs- oder Konzessionspflicht. \*
 
-752.467
+###### Art. 6 Dotierwassermenge
 
-3
+<sup>1</sup> Die Dotierwassermenge ist die im Gewässer zu belassende Wassermenge, die an einer bestimmten Entnahmestelle festgelegt wird. Sie berücksichtigt insbesondere die Wasserführung im Gewässer, die bereits bestehenden Rechte am Wasser und die Interessen der Unterlieger. Die Dotierwassermenge muss dauernd erreicht sein.
 
-Die Bau-, Verkehrs- und Energiedirektion stellt den Gemeinden und Statthalterämtern eine Karte und eine Liste der Oberflächengewässer zur Verfügung.
-Diese dienen als Entscheidungsgrundlage für die Bewilligungserteilung. *
-Art. 8
-Zulässige Wasserentnahmen
-1
-Die Gemeinden können über jene Wassermenge verfügen, die die Dotierwassermenge übersteigt.
-2
+###### Art. 7 \* Gewässerkategorien
 
-In der Gewässerkategorie gemäss Artikel 7 Absatz 1 Buchstabe c können
-grundsätzlich keine Wasserentnahmen bewilligt werden.
-Art. 9
-Inhalt
-1
-Die Gemeinden regeln die Wasserentnahmen einschliesslich der fischereirechtlichen Auflagen.
-2
+<sup>1</sup> Aufgrund ihrer Wasserführung teilt die Bau- und Verkehrsdirektion die Oberflächengewässer hinsichtlich der Dotierwassermengen in drei Kategorien ein: \*
 
-Sie beachten:
+- a Die Seen, Flüsse und grösseren Bäche, an denen die Einhaltung der Dotierwassermengen ohne weitere Nachweise gewährleistet ist;
+- b die mittleren Bäche, an denen Dotierwassermengen festzulegen sind;
+- c die kleinen Bäche, von denen auszugehen ist, dass keine ausreichenden Dotierwassermengen gewährleistet werden können.
 
-a*
-b
+<sup>2</sup> Sie entscheidet über die Umteilung eines Gewässers in eine andere Gewässerkategorie. \*
 
-…
-Einschränkungen, die namentlich an Konzessionsstrecken und in Naturschutzgebieten bestehen;
-c * die generellen Auflagen der Bau-, Verkehrs- und Energiedirektion.
-3
-Die Bewilligungen können auf maximal drei Jahre erteilt werden.
-Art. 10
-Verfahren
-1
-Es findet kein öffentliches Auflageverfahren statt.
-2
+<sup>3</sup> Sie stellt den Gemeinden und Statthalterämtern eine Karte und eine Liste der Oberflächengewässer zur Verfügung. Diese dienen als Entscheidungsgrundlage für die Bewilligungserteilung. \*
 
-Wo gleichzeitig und in grosser Zahl gleichartige Gesuche zu erwarten sind
-(vor allem landwirtschaftliche Bewässerungen) führen die Gemeinden jährlich
-ein Anmeldeverfahren für neue und zu erneuernde Bewilligungen durch.
-Art. 11
-Kennzeichnung
-1
-Die Gemeinden geben mit der Bewilligung eine Kennzeichnung für die Entnahmevorrichtung ab. Diese ist durch den Bewilligungsnehmer an der Entnahmevorrichtung anzubringen.
-Art. 12
-Einhaltung der Bedingungen
-1
-Die Gemeinden überwachen die Einhaltung der Bewilligungsbedingungen
-und treffen die erforderlichen Massnahmen bei Widerhandlungen.
+###### Art. 8 Zulässige Wasserentnahmen
 
-752.467
+<sup>1</sup> Die Gemeinden können über jene Wassermenge verfügen, die die Dotierwassermenge übersteigt.
 
-4
+<sup>2</sup> In der Gewässerkategorie gemäss Artikel 7 Absatz 1 Buchstabe c können grundsätzlich keine Wasserentnahmen bewilligt werden.
 
-Art. 13
-Verhältnis zu Konzessionen
-1
-Die Rechte von Wasserkraft- und Gebrauchswasserkonzessionen an Oberflächengewässern dürfen nicht geschmälert werden. Die Konzessionen haben in
-jedem Fall Vorrang.
-Art. 14 *
-Rechtspflege
-1
-Verfügungen, die gestützt auf diese Verordnung erlassen werden, können
-nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1) )angefochten werden.
-Art. 15
-Inkrafttreten
-1
-Die Verordnung tritt am 1. April 1991 in Kraft.
+###### Art. 9 Inhalt
 
-Bern, 20. März 1991
+<sup>1</sup> Die Gemeinden regeln die Wasserentnahmen einschliesslich der fischereirechtlichen Auflagen.
 
-1)
+<sup>2</sup> Sie beachten:
 
-BSG 155.21
+- a \*…
+- b Einschränkungen, die namentlich an Konzessionsstrecken und in Naturschutzgebieten bestehen;
+- c \* die generellen Auflagen der Bau- und Verkehrsdirektion.
 
-Im Namen des Regierungsrates
-Der Präsident: Schmid
-Der Staatsschreiber: Nuspliger
+<sup>3</sup> Die Bewilligungen können auf maximal drei Jahre erteilt werden.
 
-5
+###### Art. 10 Verfahren
 
-752.467
+<sup>1</sup> Es findet kein öffentliches Auflageverfahren statt.
+
+<sup>2</sup> Wo gleichzeitig und in grosser Zahl gleichartige Gesuche zu erwarten sind (vor allem landwirtschaftliche Bewässerungen) führen die Gemeinden jährlich ein Anmeldeverfahren für neue und zu erneuernde Bewilligungen durch.
+
+###### Art. 11 Kennzeichnung
+
+<sup>1</sup> Die Gemeinden geben mit der Bewilligung eine Kennzeichnung für die Entnahmevorrichtung ab. Diese ist durch den Bewilligungsnehmer an der Entnahmevorrichtung anzubringen.
+
+###### Art. 12 Einhaltung der Bedingungen
+
+<sup>1</sup> Die Gemeinden überwachen die Einhaltung der Bewilligungsbedingungen und treffen die erforderlichen Massnahmen bei Widerhandlungen.
+
+###### Art. 13 Verhältnis zu Konzessionen
+
+<sup>1</sup> Die Rechte von Wasserkraft- und Gebrauchswasserkonzessionen an Oberflächengewässern dürfen nicht geschmälert werden. Die Konzessionen haben in jedem Fall Vorrang.
+
+###### Art. 14 \* Rechtspflege
+
+<sup>1</sup> Verfügungen, die gestützt auf diese Verordnung erlassen werden, können nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG[^3] )angefochten werden.
+
+###### Art. 15 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. April 1991 in Kraft.
+
+Bern, 20. März 1991 Im Namen des Regierungsrates Der Präsident: Schmid Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-20.03.1991
-24.03.1993
-24.03.1993
-24.03.1993
-24.03.1993
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-14.10.2009
 
-Inkrafttreten
-01.04.1991
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.1993
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-
-Element
-Erlass
-Ingress
-Art. 5
-Art. 7
-Art. 9 Abs. 2, c
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 9 Abs. 2, c
-Art. 14
-Art. 9 Abs. 2, a
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-BAG-Fundstelle
-1991 d 71 | f 71
-1993 d 254 | f 268
-1993 d 254 | f 268
-1993 d 254 | f 268
-1993 d 254 | f 268
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-08-122
-09-119
-
-752.467
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 20.03.1991 | 01.04.1991 | Erlass | Erstfassung | 1991 d 71 \| f 71 |
+| 24.03.1993 | 01.01.1993 | Ingress | geändert | 1993 d 254 \| f 268 |
+| 24.03.1993 | 01.01.1993 | Art. 5 | geändert | 1993 d 254 \| f 268 |
+| 24.03.1993 | 01.01.1993 | Art. 7 | geändert | 1993 d 254 \| f 268 |
+| 24.03.1993 | 01.01.1993 | Art. 9 Abs. 2, c | geändert | 1993 d 254 \| f 268 |
+| 29.10.2008 | 01.01.2009 | Art. 5 Abs. 2 | geändert | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 5 Abs. 3 | geändert | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 7 Abs. 1 | geändert | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 7 Abs. 2 | geändert | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 7 Abs. 3 | geändert | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 9 Abs. 2, c | geändert | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 14 | geändert | 08-122 |
+| 14.10.2009 | 01.01.2010 | Art. 9 Abs. 2, a | aufgehoben | 09-119 |
+| 24.06.2020 | 01.08.2020 | Art. 5 Abs. 2 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 5 Abs. 3 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 7 Abs. 1 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 7 Abs. 2 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 7 Abs. 3 | geändert | 20-065 |
+| 24.06.2020 | 01.08.2020 | Art. 9 Abs. 2, c | geändert | 20-065 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Ingress
-Art. 5
-Art. 5 Abs. 2
-Art. 5 Abs. 3
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 9 Abs. 2, a
-Art. 9 Abs. 2, c
-Art. 9 Abs. 2, c
-Art. 14
 
-Beschluss
-20.03.1991
-24.03.1993
-24.03.1993
-29.10.2008
-29.10.2008
-24.03.1993
-29.10.2008
-29.10.2008
-29.10.2008
-14.10.2009
-24.03.1993
-29.10.2008
-29.10.2008
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.03.1991 | 01.04.1991 | Erstfassung | 1991 d 71 \| f 71 |
+| Ingress | 24.03.1993 | 01.01.1993 | geändert | 1993 d 254 \| f 268 |
+| Art. 5 | 24.03.1993 | 01.01.1993 | geändert | 1993 d 254 \| f 268 |
+| Art. 5 Abs. 2 | 29.10.2008 | 01.01.2009 | geändert | 08-122 |
+| Art. 5 Abs. 2 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 5 Abs. 3 | 29.10.2008 | 01.01.2009 | geändert | 08-122 |
+| Art. 5 Abs. 3 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 7 | 24.03.1993 | 01.01.1993 | geändert | 1993 d 254 \| f 268 |
+| Art. 7 Abs. 1 | 29.10.2008 | 01.01.2009 | geändert | 08-122 |
+| Art. 7 Abs. 1 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 7 Abs. 2 | 29.10.2008 | 01.01.2009 | geändert | 08-122 |
+| Art. 7 Abs. 2 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 7 Abs. 3 | 29.10.2008 | 01.01.2009 | geändert | 08-122 |
+| Art. 7 Abs. 3 | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 9 Abs. 2, a | 14.10.2009 | 01.01.2010 | aufgehoben | 09-119 |
+| Art. 9 Abs. 2, c | 24.03.1993 | 01.01.1993 | geändert | 1993 d 254 \| f 268 |
+| Art. 9 Abs. 2, c | 29.10.2008 | 01.01.2009 | geändert | 08-122 |
+| Art. 9 Abs. 2, c | 24.06.2020 | 01.08.2020 | geändert | 20-065 |
+| Art. 14 | 29.10.2008 | 01.01.2009 | geändert | 08-122 |
 
-Inkrafttreten
-01.04.1991
-01.01.1993
-01.01.1993
-01.01.2009
-01.01.2009
-01.01.1993
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.1993
-01.01.2009
-01.01.2009
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1991 d 71 | f 71
-1993 d 254 | f 268
-1993 d 254 | f 268
-08-122
-08-122
-1993 d 254 | f 268
-08-122
-08-122
-08-122
-09-119
-1993 d 254 | f 268
-08-122
-08-122
+[^1]: BSG 752.41
+[^2]: BSG 752.41
+[^3]: BSG 155.21
