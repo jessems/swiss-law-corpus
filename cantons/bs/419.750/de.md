@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "419.750"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/188239/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4625"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ in der beruflichen Grundbildung
 (Berufsfachschulvereinbarung, BFSV)
 1)
 
-Vom 22. Juni 2006 (Stand 1. August 2019)
+Vom 22. Juni 2006 (Stand 1. August 2020)
 
 I. Allgemeine Bestimmungen
 Art. 1
@@ -836,7 +836,7 @@ Berufsfachschulvereinbarung
 
 Anhang zur Interkantonalen Vereinbarung über die Beiträge an die
 Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) 1)
-Schuljahr 2019/2020
+Schuljahr 2020/2021
 1. Angebote und Tarife
 Umfang
 
@@ -850,33 +850,15 @@ Schulischer Anteil
 Schulischer Anteil
 3 - 5 Tage pro Woche
 
-14’600
+14’300
 
-Berufsfachschule
+Berufsfachschule 3)
 
-3)
-
-Einzeljahreslektion
-
-Hinweise
-
-Tarif 2) pro
-Schuljahr
-
-Angebotsbereich
-
-4)
-
-Teilzeit 5)
-
-Vollzeit
-Berufsmaturität
-nach der Lehre
+Einzeljahreslektion 4)
 
 1 - 7 Jahreslektionen
 
-970 pro
-Jahreslektion
+Teilzeit 5)
 
 Duale Lehre (1 - 2 Tage) oder
 Nachholbildung gemäss
@@ -886,12 +868,27 @@ Art. 32 BBV
 
 Lehrwerkstätten, HMS, Basislehrjahr
 
-14’600
+14’300
+
+Vollzeit
+Berufsmaturität
+nach der Lehre
+
+Hinweise
+
+Tarif 2) pro
+Schuljahr
+
+Angebotsbereich
+
+970 pro
+Jahreslektion
 
 Vollzeit 1 Jahr 6)
-14’600
+14’300
 berufsbegleitend,
 2 Jahre 6)
+
 7’800
 
 überbetriebliche
@@ -925,11 +922,11 @@ Pauschale für administ- Reguläres Verfahren gemäss
 rativen Aufwand
 Art. 30 BBV
 
-150 pro Qualifikationsver-
+150 pro Qualifikationsverfahren
 
 1)
 
-Entscheid der Vereinbarungskantone BFSV vom 27. Oktober 2017, Inkrafttreten per 1. August 2019.
+Entscheid der Vereinbarungskantone BFSV vom 26. Oktober 2018, Inkrafttreten per 1. August 2020.
 Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für die Jahre 2013 bis 2015. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe von 10% der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
 3)
 Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den Tarifen enthalten. Dieses umfasst folgende Leistungen, die für die
@@ -943,7 +940,7 @@ Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif
 In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche
 Tarif fällig. Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
 6)
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer CHF 14’600).
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer CHF 14’300).
 7)
 Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
 8)
@@ -962,16 +959,14 @@ Umfang
 
 Hinweise
 
-Tarif 2) pro
-Schuljahr
-fahren
-
 Teilpauschalen pro
 Phase 9)
 
 Validierungsverfahren gemäss
 Art. 31 BBV
 
+Tarif 2) pro
+Schuljahr
 Maximal
 7’800 pro
 Validierungsverfahren
