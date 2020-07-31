@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/116821/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.01.2020)
+vom 28.03.2007 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -2954,6 +2954,7 @@ Beschluss
 19.09.2018
 06.11.2019
 06.11.2019
+18.12.2019
 
 42
 Inkrafttreten
@@ -2972,6 +2973,7 @@ Inkrafttreten
 01.08.2019
 01.01.2020
 01.01.2020
+01.08.2020
 
 Element
 Anhang 1
@@ -2989,6 +2991,7 @@ Anhang 1A
 Anhang 4
 Art. 35 Abs. 1
 Art. 35 Abs. 3
+Anhang 1
 
 Änderung
 Inhalt geändert
@@ -3006,6 +3009,7 @@ Inhalt geändert
 Inhalt geändert
 geändert
 geändert
+Inhalt geändert
 
 BAG-Fundstelle
 16-071
@@ -3023,6 +3027,7 @@ BAG-Fundstelle
 18-067
 19-066
 19-066
+20-003
 
 43
 
@@ -4004,7 +4009,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
-Anhang 1A
+Anhang 1
 Anhang 1A
 Anhang 1A
 
@@ -4052,9 +4057,9 @@ Beschluss
 26.10.2016
 15.02.2017
 30.05.2018
+18.12.2019
 26.02.2014
 26.10.2016
-15.02.2017
 
 Inkrafttreten
 01.08.2015
@@ -4099,8 +4104,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2018
+01.08.2020
 01.08.2014
-01.08.2017
 01.08.2017
 
 Änderung
@@ -4146,8 +4151,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
 Inhalt geändert
+eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
@@ -4193,12 +4198,13 @@ BAG-Fundstelle
 16-071
 17-010
 18-044
+20-003
 14-31
 16-071
-17-010
 
 430.251.0
 Element
+Anhang 1A
 Anhang 1A
 Anhang 2
 Anhang 2
@@ -4217,6 +4223,7 @@ Anhang 4
 
 48
 Beschluss
+15.02.2017
 30.05.2018
 03.03.2010
 26.02.2014
@@ -4234,6 +4241,7 @@ Beschluss
 19.09.2018
 
 Inkrafttreten
+01.08.2017
 01.08.2018
 01.08.2010
 01.08.2014
@@ -4266,8 +4274,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
+17-010
 18-044
 10-27
 14-31
@@ -4289,18 +4299,16 @@ BAG-Fundstelle
 430.251.0-A1
 
 Anhang 1 zu Artikel 27
-(Stand 01.08.2018)
+(Stand 01.08.2020)
 
 Gehaltsklassen
 Schultyp, Schulstufe oder Unterrichtsbereich
 Basisstufe und Cycle élémentaire
 Kindergarten
 Primarstufe
-Sekundarstufe I (ohne erstes Jahr des gymnasialen Bildungsgangs unterrichtet an einer
-Mittelschule)
+Sekundarstufe I (ohne erstes Jahr des gymnasialen Bildungsgangs unterrichtet an einer Mittelschule)
 Spezialunterricht Volksschule, Sonderschule (inkl. deren ambulante Dienste)
-1
-Co-Teaching Kindergarten, Basisstufe, Cycle élémentaire, Primarstufe
+Co-Teaching Kindergarten, Basisstufe, Cycle élémentaire, Primarstufe1
 Co-Teaching Sekundarstufe I
 Besondere Klasse Primarstufe, Sekundarstufe I
 Mittelschule inkl. erstes Jahr des gymnasialen Bildungsgangs
@@ -4315,15 +4323,13 @@ Unterrichtsbegleitendes Personal
 
 1
 
-2
-
 Gehaltsklasse
-6
-6
-6
+7
+7
+7
 10
 10
-6
+7
 10
 10
 15
@@ -4336,8 +4342,9 @@ Gehaltsklasse
 15
 8
 
-Lehrkräfte mit Master of Arts in Special Needs Education, Diplôme d'enseignement spécialisé
-(Master of Arts [MA] in Special Needs Education): Gehaltsklasse 10.
+Lehrkräfte mit Master of Arts (MA) in Special Needs Education, Diplôme d'enseignement spécialisé
+(MA in Special Needs Education): Gehaltsklasse 10.
+2
 Lehrkräfte mit Diplom für eidg. dipl. Berufsfachschullehrer/-in: Gehaltsklasse 13.
 
 1
