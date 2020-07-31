@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.922"
 title: "Verordnung über den Instrumentalunterricht an den Mittelschulen"
 lang: "de"
-version: "2019-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.922/versions/2737/show_as_json"
+version: "2020-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.922/versions/2855/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1797"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Instrumentalunterricht an den Mittelschulen
 
-Vom 03.05.2017 (Stand 01.08.2019)
+Vom 03.05.2017 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -41,13 +41,17 @@ beschliesst:
 
 ###### § 4 Instrumentalunterricht am Gymnasium
 
-<sup>1</sup> Am Gymnasium gehört zum Grundlagenfach Musik wahlweise eine halbe oder eine ganze Lektion, zum Schwerpunkt- und zum Ergänzungsfach Musik eine ganze Lektion Instrumentalunterricht pro Woche auf einem einzelnen Instrument. \*
+<sup>1</sup> Am Gymnasium gehört zum Grundlagenfach Musik eine halbe Lektion, zum Schwerpunkt- und zum Ergänzungsfach Musik eine ganze Lektion Instrumentalunterricht pro Woche auf einem einzelnen Instrument. \*
+
+<sup>1a</sup> Leistungsfähigen und -willigen Schülerinnen und Schülern mit Grundlagenfach Musik kann die Schulleitung im Rahmen der vorhandenen finanziellen Mittel eine zusätzliche halbe Lektion Instrumentalunterricht auf demselben Instrument bewilligen. \*
 
 <sup>2</sup> Schülerinnen und Schüler, die in der 3. Klasse Musik als Grundlagen- und als Schwerpunktfach belegen, erhalten insgesamt eine ganze Lektion Instrumentalunterricht pro Woche.
 
 ###### § 5 Instrumentalunterricht an der Fachmittelschule
 
-<sup>1</sup> Schülerinnen und Schüler an der Fachmittelschule können zum Grundlagenfach Musik wahlweise eine halbe oder eine ganze Lektion Instrumentalunterricht pro Woche auf einem einzelnen Instrument belegen. Diese wird ab der 2. Klasse entweder als Einzel- oder als Gruppenunterricht angeboten. \*
+<sup>1</sup> Schülerinnen und Schüler an der Fachmittelschule können zum Grundlagenfach Musik eine halbe Lektion Instrumentalunterricht pro Woche auf einem einzelnen Instrument belegen. Diese wird ab der 2. Klasse entweder als Einzel- oder als Gruppenunterricht angeboten. \*
+
+<sup>2</sup> Leistungsfähigen und -willigen Schülerinnen und Schülern mit Grundlagenfach Musik kann die Schulleitung im Rahmen der vorhandenen finanziellen Mittel eine zusätzliche halbe Lektion Instrumentalunterricht auf demselben Instrument bewilligen. \*
 
 ###### § 6 Persönliche Beteiligung der Schülerinnen und Schüler
 
@@ -62,13 +66,13 @@ beschliesst:
 - a) am Gymnasium
   -  für die Schülerinnen und Schüler, die keinen obligatorischen Instrumentalunterricht besuchen,
   -  für die Schülerinnen und Schüler mit Schwerpunktfach Musik auf einem Zweitinstrument,
-  -  für die Schülerinnen und Schüler mit Grundlagenfach Musik auf einem Zweitinstrument, wenn die Schulleitung deren Gesuch bewilligt hat,
+  -  …
 - b) \* an der Fachmittelschule für die Schülerinnen und Schüler, die den Instrumentalunterricht ausserhalb des Grundlagenfachs Musik besuchen,
 - c) an der Handels- und an der Informatikmittelschule für alle Schülerinnen und Schüler.
 
 <sup>2</sup> Im 2. Semester der Abschlussklasse des Gymnasiums und der Fachmittelschule, der Abschlussklasse der schulischen Ausbildung der Handels- und der Informatikmittelschule sowie in den Fachmaturitätslehrgängen wird das Freifach Instrumentalunterricht nicht angeboten.
 
-<sup>3</sup> Im Rahmen des Freifachunterrichts kann eine Schülerin oder ein Schüler eine halbe oder eine ganze Lektion Instrumentalunterricht pro Woche belegen. Es besteht keine Wahl hinsichtlich der Lehrperson, die den Instrumentalunterricht erteilt.
+<sup>3</sup> Im Rahmen des Freifachunterrichts kann eine Schülerin oder ein Schüler eine halbe Lektion Instrumentalunterricht pro Woche belegen. Es besteht keine Wahl hinsichtlich der Lehrperson, die den Instrumentalunterricht erteilt. \*
 
 ###### § 8 Anmeldung
 
@@ -76,7 +80,7 @@ beschliesst:
 
 ###### § 9 Kostenbeteiligung
 
-<sup>1</sup> Die Kostenbeteiligung einer Schülerin oder eines Schülers im Freifach Instrumentalunterricht beträgt für eine halbe Lektion pauschal Fr. 1'000.– und für eine ganze Lektion pauschal Fr. 2'000.– pro Schuljahr respektive jeweils die Hälfte für ein halbes Schuljahr.
+<sup>1</sup> Die Kostenbeteiligung einer Schülerin oder eines Schülers im Freifach Instrumentalunterricht beträgt für eine halbe Lektion pauschal Fr. 1'000.– pro Schuljahr respektive die Hälfte für ein halbes Schuljahr. \*
 
 <sup>2</sup> Wer die Kostenbeteiligung nicht fristgerecht bezahlt, ist ab Beginn des jeweiligen Schuljahrs vom Besuch des Freifachs Instrumentalunterricht ausgeschlossen.
 
@@ -137,6 +141,13 @@ Trivigno
 | 15.05.2019 | 01.08.2019 | § 7 Abs. 1 | geändert | 2019/3-15 |
 | 15.05.2019 | 01.08.2019 | § 7 Abs. 1, lit. b) | geändert | 2019/3-15 |
 | 15.05.2019 | 01.08.2019 | Titel 4. | aufgehoben | 2019/3-15 |
+| 25.09.2019 | 01.08.2020 | § 4 Abs. 1 | geändert | 2020/9-03 |
+| 25.09.2019 | 01.08.2020 | § 4 Abs. 1a | eingefügt | 2020/9-03 |
+| 25.09.2019 | 01.08.2020 | § 5 Abs. 1 | geändert | 2020/9-03 |
+| 25.09.2019 | 01.08.2020 | § 5 Abs. 2 | eingefügt | 2020/9-03 |
+| 25.09.2019 | 01.08.2020 | § 7 Abs. 1, lit. a), 3. | aufgehoben | 2020/9-03 |
+| 25.09.2019 | 01.08.2020 | § 7 Abs. 3 | geändert | 2020/9-03 |
+| 25.09.2019 | 01.08.2020 | § 9 Abs. 1 | geändert | 2020/9-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -146,13 +157,20 @@ Trivigno
 | Titel 1. | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-15 |
 | Titel 2. | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-15 |
 | § 4 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
+| § 4 Abs. 1 | 25.09.2019 | 01.08.2020 | geändert | 2020/9-03 |
+| § 4 Abs. 1a | 25.09.2019 | 01.08.2020 | eingefügt | 2020/9-03 |
 | § 5 Abs. 1 | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | § 5 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
+| § 5 Abs. 1 | 25.09.2019 | 01.08.2020 | geändert | 2020/9-03 |
+| § 5 Abs. 2 | 25.09.2019 | 01.08.2020 | eingefügt | 2020/9-03 |
 | Titel 3. | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-15 |
 | § 7 | 15.05.2019 | 01.08.2019 | Titel geändert | 2019/3-15 |
 | § 7 Abs. 1 | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
+| § 7 Abs. 1, lit. a), 3. | 25.09.2019 | 01.08.2020 | aufgehoben | 2020/9-03 |
 | § 7 Abs. 1, lit. b) | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | § 7 Abs. 1, lit. b) | 15.05.2019 | 01.08.2019 | geändert | 2019/3-15 |
+| § 7 Abs. 3 | 25.09.2019 | 01.08.2020 | geändert | 2020/9-03 |
+| § 9 Abs. 1 | 25.09.2019 | 01.08.2020 | geändert | 2020/9-03 |
 | Titel 4. | 09.05.2018 | 01.08.2018 | geändert | 2018/4-19 |
 | Titel 4. | 15.05.2019 | 01.08.2019 | aufgehoben | 2019/3-15 |
 | § 11a | 09.05.2018 | 01.08.2018 | eingefügt | 2018/4-19 |
