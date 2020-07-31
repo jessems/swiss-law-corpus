@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.51"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/74495/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/193588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14748"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 211.51
 
 Stipendienverordnung
-vom 13. Mai 2003 (Stand 1. August 2019)
+vom 13. Mai 2003 (Stand 1. August 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -306,6 +306,14 @@ wenn sie gerichtlich verfügt oder genehmigt sind.
 5
 
 211.51
+Art. 20a*
+
+2. schulisch organisierte berufliche Grundbildung privater Anbieter 14
+
+Der gesuchstellenden Person, die eine schulisch organisierte berufliche Grundbildung mit Beginn im Schuljahr 2020/2021 bei einem privaten Anbieter absolviert,
+wird je Ausbildungsjahr ein Zuschlag von Fr. 2'000.– angerechnet.
+1
+
 Art. 21*
 
 …
@@ -348,6 +356,13 @@ Der gesuchstellenden Person wird der nach Abzug eines Freibetrags verbleibende
 Rest des Vermögens als Eigenleistung angerechnet. Massgebend ist das Reinvermögen nach Veranlagung für die Staats- und Gemeindesteuern jener Steuerperiode, die dem Kalenderjahr vorangeht, in dem die erste Bemessungsperiode beginnt.*
 1
 
+14
+
+6
+
+In Vollzug ab 1. August 2020 bis 31. Juli 2025.
+
+211.51
 Ein zwischenzeitlicher Vermögensverzehr wird angerechnet, wenn er in engem
 Zusammenhang mit der beitragsberechtigten Ausbildung steht.*
 1bis
@@ -358,9 +373,6 @@ b) für eine verheiratete Person Fr. 30‘000.--;
 c) zusätzlich für jede Person, für welche die gesuchstellende Person unterhaltspflichtig ist und Unterhaltsbeiträge leistet, Fr. 10‘000.--.
 2
 
-6
-
-211.51
 Das anrechenbare Vermögen wird auf die verbleibende ordentliche Ausbildungsdauer anteilmässig verteilt. Erhöht sich das Reinvermögen während der Ausbildung, wird das anrechenbare Vermögen neu berechnet und anteilmässig auf die
 verbleibenden Ausbildungsjahre verteilt.*
 3
@@ -398,24 +410,17 @@ c) den Liegenschaftsaufwand, soweit dieser den Pauschalabzug von 20 Prozent
 der Mieteinnahmen übersteigt.
 1
 
-Bei der Berechnung des anrechenbaren Vermögens nach Abs. 1 Bst. a dieser Bestimmung von Eltern mit Wohnsitz ausserhalb des Kantons:*
-a) wird auf die Sozialabzüge nach Art. 64 Abs. 1 des Steuergesetzes vom 9. April
-199814 abgestellt;
-b) kann die Bewertung von Liegenschaften nach dem Steuerrecht des Kantons
-St.Gallen15 vorgenommen werden, wenn die steuerliche Bewertung am
-Wohnsitz erheblich davon abweicht.
-2
-
-14
-15
-
-sGS 811.1.
-Art. 57 Abs. 1 und Art. 58 des Steuergesetzes, sGS 811.1, i.V.m. Art. 30bis der Steuerverordnung, sGS 811.11, und dem Gesetz über die Durchführung der Grundstückschätzung, sGS
-814.1.
-
 7
 
 211.51
+Bei der Berechnung des anrechenbaren Vermögens nach Abs. 1 Bst. a dieser Bestimmung von Eltern mit Wohnsitz ausserhalb des Kantons:*
+a) wird auf die Sozialabzüge nach Art. 64 Abs. 1 des Steuergesetzes vom 9. April
+199815 abgestellt;
+b) kann die Bewertung von Liegenschaften nach dem Steuerrecht des Kantons
+St.Gallen16 vorgenommen werden, wenn die steuerliche Bewertung am
+Wohnsitz erheblich davon abweicht.
+2
+
 Art. 27*
 
 c) Abzüge
@@ -456,6 +461,16 @@ ihrer angerechneten Eigenleistung und dem angerechneten Elternbeitrag anderseits
 
 Vorbehalten bleiben die Höchstansätze nach Art. 30 dieses Erlasses.
 
+15
+16
+
+8
+
+sGS 811.1.
+Art. 57 Abs. 1 und Art. 58 des Steuergesetzes, sGS 811.1, i.V.m. Art. 30bis der Steuerverordnung, sGS 811.11, und dem Gesetz über die Durchführung der Grundstückschätzung, sGS
+814.1.
+
+211.51
 Art. 30
 
 Höchstansätze
@@ -474,9 +489,6 @@ Obhut der gesuchstellenden Person erhöht.*
 Die jährlichen Höchstansätze werden um die den Betrag von Fr. 4000.-- übersteigenden Schul- und Studiengelder erhöht.
 3
 
-8
-
-211.51
 3. Studiendarlehen
 Art. 31
 
@@ -523,6 +535,9 @@ b) die Rückforderung von Stipendien und Studiendarlehen;
 c) die Verzinsung und die Rückzahlung von Studiendarlehen.
 1
 
+9
+
+211.51
 Art. 34
 
 Auskunft
@@ -545,9 +560,6 @@ Stipendiengesuche.
 Nach Ablauf der Eingabefrist eingereichte Gesuche werden für die nächste Bemessungsperiode entgegengenommen.
 2
 
-9
-
-211.51
 Art. 36
 
 Auszahlung
@@ -591,6 +603,9 @@ Zinsen und Rückzahlung
 Das Amt für Finanzdienstleistungen stellt für Zinsen und Rückzahlung der Studiendarlehen vor dem Zahlungstermin Rechnung.
 1
 
+10
+
+211.51
 Werden Zinsen oder Rückzahlungen von Studiendarlehen nicht rechtzeitig geleistet, mahnt das Amt für Finanzdienstleistungen die pflichtige Person unter Ansetzung einer Verzugsfrist von 30 Tagen. Nach Ablauf der Verzugsfrist wird ein
 Verzugszins erhoben. Überdies sind die Barauslagen zu erstatten, die dem Kanton
 aus dem Inkasso erwachsen.
@@ -604,20 +619,11 @@ Art. 41
 Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
-a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 1969;16
+a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 1969;17
 b) Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen
-vom 3. Dezember 1974.17
+vom 3. Dezember 1974.18
 1
 
-16
-17
-
-10
-
-nGS 26–81 (sGS 211.51).
-nGS 28–54 (sGS 211.53).
-
-211.51
 Art. 42
 
 Übergangsrecht
@@ -654,17 +660,26 @@ Der Grundbetrag für eine Person im eigenen Haushalt nach Art. 19 Abs. 1 Bst. b
 dieses Erlasses beträgt im Schul- oder Studienjahr 2019/20 Fr. 18‘500.–.
 1
 
-Übergangsbestimmung des II. Nachtrags vom 27. Mai 201418
+17
+18
+
+nGS 26–81 (sGS 211.51).
+nGS 28–54 (sGS 211.53).
+
+11
+
+211.51
+Übergangsbestimmung des II. Nachtrags vom 27. Mai 201419
 Für zusätzliche Lebenshaltungskosten kann bei der Bemessung der Stipendien in
 aussergewöhnlichen Fällen ein Zuschlag von höchstens 10 Prozent des Grundbetrages nach Art. 19 angerechnet werden, wenn bereits vor dem 1. August 2014 für
 eine andere Ausbildungsperiode der gleichen Ausbildung Stipendien ausgerichtet
 wurden.
 
-18
+19
+
+12
 
 nGS 2014-047.
-
-11
 
 211.51
 
@@ -686,6 +701,7 @@ Art. 16, Abs. 1
 Art. 16, Abs. 1, a)
 Art. 16, Abs. 1, b)
 Art. 19, Abs. 1, b)
+Art. 20a
 Art. 21
 Art. 24, Abs. 1
 Art. 24, Abs. 1bis
@@ -721,6 +737,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 aufgehoben
 geändert
 eingefügt
@@ -756,6 +773,7 @@ nGS-Fundstelle
 2019-039
 2019-039
 2019-039
+2020-059
 2014-047
 2015-053
 2015-053
@@ -791,6 +809,7 @@ Erlassdatum
 04.06.2019
 04.06.2019
 04.06.2019
+30.06.2020
 27.05.2014
 28.04.2015
 28.04.2015
@@ -826,6 +845,7 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2020
 01.08.2014
 01.08.2015
 01.08.2015
@@ -846,25 +866,21 @@ keine Angabe
 
 Änderungstyp
 Grunderlass
-geändert
 
 nGS-Fundstelle
 38–41
-42–63
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 13.05.2003
 01.08.2003
 Erlass
-09.01.2007
-keine Angabe
-Art. 27
 
-12
+13
 
 211.51
 Erlassdatum
+09.01.2007
 30.10.2007
 11.12.2012
 27.05.2014
@@ -896,8 +912,12 @@ Erlassdatum
 04.06.2019
 04.06.2019
 04.06.2019
+30.06.2020
+
+14
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 01.01.2013
 01.08.2014
@@ -929,8 +949,10 @@ keine Angabe
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2020
 
 Bestimmung
+Art. 27
 Art. 40
 Art. 8
 Art. 21
@@ -962,8 +984,10 @@ Art. 16, Abs. 1, b)
 Art. 19, Abs. 1, b)
 Art. 31, Abs. 1bis
 Art. 45
+Art. 20a
 
 Änderungstyp
+geändert
 geändert
 geändert
 aufgehoben
@@ -995,8 +1019,10 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+eingefügt
 
 nGS-Fundstelle
+42–63
 42–101
 48–47
 2014-047
@@ -1028,8 +1054,7 @@ nGS-Fundstelle
 2019-039
 2019-039
 2019-039
-
-13
+2020-059
 
 211.51
 Anhang1
