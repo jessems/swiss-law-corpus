@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2598/show_as_json"
+version: "2020-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.08.2018)
+Vom 17.03.1981 (Stand 01.08.2020)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -146,7 +146,7 @@ beschliesst:
 
 ###### § 13a \* Laufbahnentscheide
 
-<sup>1</sup> Die Promotion innerhalb der Primarschule und der Oberstufe findet aufgrund eines leistungsbezogenen und selektiven Notenzeugnisses statt. Vorbehalten bleibt die Promotion von Schülerinnen und Schülern in der 1. Klasse der Primarschule sowie von Schülerinnen und Schülern mit besonderen schulischen Bedürfnissen.
+<sup>1</sup> Die Promotion innerhalb der Primarschule und der Oberstufe findet aufgrund eines leistungsbezogenen und selektiven Notenzeugnisses statt. Es können weitere Leistungsbelege beigezogen werden. Vorbehalten bleibt die Promotion von Schülerinnen und Schülern in der 1. Klasse der Primarschule sowie von Schülerinnen und Schülern mit besonderen schulischen Bedürfnissen. \*
 
 <sup>2</sup> Für den Stufen- und Typenwechsel gilt ein Empfehlungsverfahren. Bei fehlender Übereinstimmung zwischen der Schulpflege und den Eltern der betroffenen Schülerin oder des betroffenen Schülers können Stufen- und Typenwechsel von einer Prüfung abhängig gemacht werden.
 
@@ -1345,6 +1345,7 @@ Bd. 10 S. 529
 | 22.11.2016 | 01.01.2018 | § 64 | aufgehoben | 2017/8-02 |
 | 22.11.2016 | 01.01.2018 | § 65 | aufgehoben | 2017/8-02 |
 | 25.10.2017 | 01.08.2018 | § 14b | eingefügt | 2018/4-02 |
+| 01.05.2019 | 01.08.2020 | § 13a Abs. 1 | geändert | 2019/3-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1393,6 +1394,7 @@ Bd. 10 S. 529
 | § 13 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 13 Abs. 3 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 13a | 04.12.2007 | 01.08.2010 | eingefügt | 2010 S. 39 |
+| § 13a Abs. 1 | 01.05.2019 | 01.08.2020 | geändert | 2019/3-09 |
 | § 13b | 02.07.2014 | 01.08.2015 | eingefügt | 2015/2-02 |
 | § 14 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 14 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
