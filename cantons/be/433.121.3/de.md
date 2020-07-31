@@ -3,112 +3,69 @@ jurisdiction: "BE"
 number: "433.121.3"
 title: "Direktionsverordnung über den Lehrplan für den zweisprachigen gymnasialen Bildungsgang Deutsch-Französisch der Gymnasien der Regionen Biel-Seeland und Bienne-Jura bernois"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/134497/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/253830/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24113"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Direktionsverordnung über den Lehrplan für den zweisprachigen gymnasialen Bildungsgang Deutsch-Französisch der Gymnasien der Regionen Biel-Seeland und Bienne-Jura bernois
 
-433.121.3
-
-Direktionsverordnung
-über den Lehrplan für den zweisprachigen gymnasialen Bildungsgang
-Deutsch-Französisch der Gymnasien der Regionen Biel-Seeland und
-Bienne-Jura bernois
-vom 26.05.2017 (Stand 01.08.2017)
+vom 26.05.2017 (Stand 01.08.2020)
 
 Die Erziehungsdirektion des Kantons Bern,
-gestützt auf Artikel 12 Absatz 2 des Mittelschulgesetzes vom 27. März 2007
-(MiSG)1) und auf Artikel 6 der Mittelschulverordnung vom 7. November 2007
-(MiSV)2),
+
+gestützt auf Artikel 12 Absatz 2 des Mittelschulgesetzes vom 27. März 2007 (MiSG)[^1] und auf Artikel 6 der Mittelschulverordnung vom 7. November 2007 (MiSV)[^2],
+
 beschliesst:
-Art. 1
-Geltungsbereich
-1
-Der im Anhang 1 veröffentlichte Lehrplan regelt den zweisprachigen gymnasialen Bildungsgang Deutsch-Französisch der Gymnasien der Regionen BielSeeland und Bienne-Jura bernois.
-Art. 2
-Inkrafttreten
-1
-Der Lehrplan für den zweisprachigen gymnasialen Bildungsgang DeutschFranzösisch der Gymnasien der Regionen Biel-Seeland und Bienne-Jura bernois tritt wie folgt in Kraft:
-a
-b
-c
-d
 
-1)
+###### Art. 1 Geltungsbereich
 
-für das erste gymnasiale Ausbildungsjahr: 1. August 2017,
-für das zweite gymnasiale Ausbildungsjahr: 1. August 2018,
-für das dritte gymnasiale Ausbildungsjahr: 1. August 2019,
-für das vierte gymnasiale Ausbildungsjahr: 1. August 2020.
+<sup>1</sup> Der im Anhang 1 veröffentlichte Lehrplan regelt den zweisprachigen gymnasialen Bildungsgang Deutsch-Französisch der Gymnasien der Regionen Biel-Seeland und Bienne-Jura bernois.
 
-BSG 433.12
-BSG 433.121
-* Änderungstabellen am Schluss des Erlasses
-17-040
-2)
+###### Art. 2 Inkrafttreten
 
-433.121.3
+<sup>1</sup> Der Lehrplan für den zweisprachigen gymnasialen Bildungsgang Deutsch-Französisch der Gymnasien der Regionen Biel-Seeland und Bienne-Jura bernois tritt wie folgt in Kraft:
 
-2
+- a für das erste gymnasiale Ausbildungsjahr: 1. August 2017,
+- b für das zweite gymnasiale Ausbildungsjahr: 1. August 2018,
+- c für das dritte gymnasiale Ausbildungsjahr: 1. August 2019,
+- d für das vierte gymnasiale Ausbildungsjahr: 1. August 2020.
 
-A1 Anhang 1 Lehrplan für den zweisprachigen gymnasialen
-Bildungsgang Deutsch-Französisch der Gymnasien der Regionen
-Biel-Seeland und Bienne-Jura bernois
-Art. A1-1
-1
-Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom
-18. Januar 1993 (PuG)1) in der Bernischen Amtlichen Gesetzessammlung nur
-in der Form eines Verweises veröffentlicht.
+# A1 Anhang 1 Lehrplan für den zweisprachigen gymnasialen Bildungsgang Deutsch-Französisch der Gymnasien der Regionen Biel-Seeland und Bienne-Jura bernois
+
+###### Art. A1-1
+
+<sup>1</sup> Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes vom 18. Januar 1993 (PuG)[^3] in der Bernischen Amtlichen Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+
 Er ist auf Internet verfügbar unter:
+
 http://www.erz.be.ch > Mittelschule > Gymnasien > Zweisprachige Maturität
 
-Bern, 26. Mai 2017
+###### Art. A1-2 \*
 
-1)
+<sup>1</sup> Die Änderung vom 29. Januar 2021 des Anhangs 1 Lehrplan für den zweisprachigen gymnasialen Bildungsgang Deutsch-Französisch der Gymnasien der Regionen Biel-Seeland und Bienne-Jura bernois wird nur in Form eines Verweises publiziert.
 
-BSG 103.1
+Sie ist auf Internet verfügbar unter:
 
-Der Erziehungsdirektor: Pulver
+http://www.bkd.be.ch > Mittelschule > Gymnasien > Zweisprachige Maturität
 
-3
-
-433.121.3
+Bern, 26. Mai 2017 Der Erziehungsdirektor: Pulver
 
 Änderungstabelle - nach Beschluss
-Beschluss
-26.05.2017
 
-Inkrafttreten
-01.08.2017
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-17-040
-
-433.121.3
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 26.05.2017 | 01.08.2017 | Erlass | Erstfassung | 17-040 |
+| 29.01.2021 | 01.08.2020 | Art. A1-2 | eingefügt | 21-008 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-26.05.2017
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.05.2017 | 01.08.2017 | Erstfassung | 17-040 |
+| Art. A1-2 | 29.01.2021 | 01.08.2020 | eingefügt | 21-008 |
 
-Inkrafttreten
-01.08.2017
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-17-040
+[^1]: BSG 433.12
+[^2]: BSG 433.121
+[^3]: BSG 103.1
