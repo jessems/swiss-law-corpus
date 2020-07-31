@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/124633/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190889/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ d. das Verhalten der oder des Asylsuchenden gegenüber den zuständigen Behörde
 § 4. Das kantonale Sozialamt vollzieht die dem Kanton in der Vollzug
 Betreuung, Unterbringung und Unterstützung der Asylsuchenden übertragenen Aufgaben. Vorbehalten bleibt die Zuständigkeit des Amtes
 für Jugend und Berufsberatung gemäss § 13.
-1. 4. 19 - 104
+1. 10. 20 - 110
 
 1
 
@@ -115,13 +115,10 @@ dürfnissen geeignete Einrichtungen zur Verfügung stellen, in denen mit besonde
 Bedürfnissen
 die Leistungen gemäss § 2 Abs. 1 erbracht werden.
 2 Die Unterbringung und Betreuung in einer Einrichtung für besondere Bedürfnisse bewirkt keine Änderung in der Sozialhilfezuständigkeit.
-§ 13. 1 Das Amt für Jugend und Berufsberatung erfüllt die Auf- Unbegleitete
-gaben nach Art. 7 Abs. 2 der Asylverordnung 14. Entscheide in der minderjährige
-Kompetenz der Kindes- und Erwachsenenschutzbehörde9 sind vorbe- Asylsuchende
-halten.
-2 Zur Finanzierung der Aufgaben gemäss Abs. 1 erhebt das Amt für
-Jugend und Berufsberatung von den Gemeinden einen nach der
-Bevölkerungszahl abgestuften Beitrag.
+§ 13.13 Das Amt für Jugend und Berufsberatung erfüllt die Auf- Unbegleitete
+gaben nach Art. 7 Abs. 2quater und 2quinquies der Asylverordnung 14. Ent- minderjährige
+scheide in der Kompetenz der Kindes- und Erwachsenenschutzbehörde Asylsuchende
+sind vorbehalten.
 § 14. 1 Kanton und Gemeinden können die Erfüllung ihrer Auf- Aufgabenübertragung
 gaben im Asylwesen ganz oder teilweise Dritten überlassen.
 2 Erfüllt der Kanton Aufgaben aus dem Zuständigkeitsbereich der
@@ -134,7 +131,14 @@ den persönlichen Verhältnissen der Asylsuchenden unverzüglich zu
 melden. Sie haben dem Kanton die durch eine verspätete Meldung
 entstehenden Kosten zu ersetzen.
 
-1. 4. 19 - 104
+III. Pflichten der Asylsuchenden
+§ 16. 1 Die Asylsuchenden sind verpflichtet, in den Unterkünften Wahrung
+von Ruhe
+Ruhe und Ordnung zu wahren.
+
+und Ordnung
+
+1. 10. 20 - 110
 
 3
 
@@ -142,13 +146,6 @@ entstehenden Kosten zu ersetzen.
 
 Asylfürsorgeverordnung (AfV)
 
-III. Pflichten der Asylsuchenden
-Wahrung
-von Ruhe
-und Ordnung
-
-§ 16. 1 Die Asylsuchenden sind verpflichtet, in den Unterkünften
-Ruhe und Ordnung zu wahren.
 2 Die Betreiberinnen und Betreiber von Asylunterkünften erlassen
 mit Genehmigung der für die Unterbringung zuständigen Behörde
 eine Hausordnung. Sie ergreifen Massnahmen, wenn dies zur Wahrung
@@ -185,6 +182,10 @@ von Leistungen
 § 18. 1 Wer unter unwahren oder unvollständigen Angaben Sozialhilfe erwirkt hat, ist zur Rückerstattung der bezogenen Leistungen verpflichtet. Ist die Person weiterhin auf Sozialhilfe angewiesen, können
 die Leistungen auf ein Minimum gekürzt werden, unter Anrechnung
 des gekürzten Teils auf die Rückerstattung.
+2 Asylsuchende haben erhaltene Sozialhilfe insbesondere auch dann
+zurückzuerstatten, wenn
+a. sie rückwirkend Leistungen von Sozial- oder Privatversicherungen,
+haftpflichtigen oder anderen Dritten erhalten, davon ausgenommen sind Genugtuungsleistungen,
 
 4
 
@@ -192,10 +193,6 @@ Asylfürsorgeverordnung (AfV)
 
 851.13
 
-2 Asylsuchende haben erhaltene Sozialhilfe insbesondere auch dann
-zurückzuerstatten, wenn
-a. sie rückwirkend Leistungen von Sozial- oder Privatversicherungen,
-haftpflichtigen oder anderen Dritten erhalten, davon ausgenommen sind Genugtuungsleistungen,
 b. sie aus Erbschaft, Lotteriegewinn oder anderen nicht auf eigene
 Arbeitsleistung zurückzuführenden Gründen in finanziell günstige
 Verhältnisse gelangen.
@@ -204,7 +201,6 @@ Privatversicherungen, von haftpflichtigen oder anderen Dritten rückwirkend gesc
 zuständige Behörde im Umfang der Rückerstattungspflicht die direkte
 Auszahlung an sich verlangen.
 4 Im Übrigen richtet sich die Rückerstattung von Sozialhilfeleistungen nach Bundesrecht.
-
 § 19. 1 Die zuständige Behörde kann für die Leistung von Sozial- Abtretung von
 hilfe von der oder dem Asylsuchenden die Abtretung bestehender Ansprüchen
 oder künftiger vermögensrechtlicher Ansprüche gegenüber Dritten
@@ -222,7 +218,13 @@ Inkrafttreten
 Das Kantonale Sozialamt und die Gemeinden können die Leistungen an die vorläufig Aufgenommenen bis spätestens 30. April 2012
 weiterhin nach dieser Verordnung bemessen.
 
-1. 4. 19 - 104
+Übergangsbestimmungen zur Änderung vom 25. Oktober 2017
+(OS 73, 10)
+I. Die Gemeinden können die Unterstützungsleistungen zugunsten der vorläufig Aufgenommenen noch längstens bis 30. Juni 2018
+nach § 17 der Verordnung zum Sozialhilfegesetz vom 21. Oktober 1981
+bemessen.
+
+1. 10. 20 - 110
 
 5
 
@@ -230,11 +232,6 @@ weiterhin nach dieser Verordnung bemessen.
 
 Asylfürsorgeverordnung (AfV)
 
-Übergangsbestimmungen zur Änderung vom 25. Oktober 2017
-(OS 73, 10)
-I. Die Gemeinden können die Unterstützungsleistungen zugunsten der vorläufig Aufgenommenen noch längstens bis 30. Juni 2018
-nach § 17 der Verordnung zum Sozialhilfegesetz vom 21. Oktober 1981
-bemessen.
 II. Die Leistungen des Kantons an die Gemeinden für Unterstützungsleistungen zugunsten von vorläufig Aufgenommenen richten sich
 bis zum 30. Juni 2018 nach §§ 44 und 45 des Sozialhilfegesetzes vom
 14. Juni 1981.
@@ -261,6 +258,8 @@ Kraft seit 1. März 2018.
 Kraft seit 1. März 2018.
 12 Fassung gemäss RRB vom 22. August 2018 (OS 73, 442; ABl 2018-08-31). In
 Kraft seit 1. März 2019.
+13 Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 380; ABl 2020-06-05). In Kraft
+seit 1. August 2020.
 2
 
 6
