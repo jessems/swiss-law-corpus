@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "836.01"
 title: "LOI d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en faveur de la famille"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/200460/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/211283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20447"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 25.02.2021
+Entrée en vigueur dès le 01.08.2020 (Actuelle)
+Document généré le : 01.01.2022
 
 LOI
 836.01
@@ -30,11 +30,12 @@ Titre I
 Art. 1
 
 But
-But de la loi
+But de la loi 7
 
-1 La présente loi régit l'octroi des prestations d'aide à la famille destinées à compenser partiellement la
+1 Le montant minimum de l'allocation de formation au sens de l'article 3, alinéa 1bis, de la loi s'élève
 
-charge financière représentée par un ou plusieurs enfants.
+à 300 francs jusqu'au 31 août 2016. Il est fixé à 330 francs dès le 1er septembre 2016 et à 360 francs
+du 1er janvier 1er 2019 au 31 décembre 2021.
 2 Les prestations octroyées sont composées :
 
 1.
@@ -45,6 +46,10 @@ d'allocations familiales au sens de la loi fédérale du 24 mars 2006 sur les al
 
 d'allocations et prestations cantonales en faveur de la famille.
 [A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+
+7
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.08.2020
 
 1
 
@@ -74,17 +79,16 @@ les caisses d'allocations familiales au sens de l'article 14, lettres a) et c) L
 
 Art. 3
 
-Genres d'allocations et montants 2, 3
+Genres d'allocations et montants 2, 3, 7
 
 1 Le montant minimum de l'allocation pour enfant s'élève à 300 francs.
-1bis Le montant minimum de l'allocation de formation professionnelle s'élève à 400 francs.
+1bis Le montant minimum de l'allocation de formation s'élève à 400 francs.
 1ter Les montants fixés aux alinéas 1 et 1bis sont augmentés de 40 francs au minimum dès et y compris
 
 le 3ème enfant.
 
-2 Une allocation pour enfant dont le montant correspond à celui de l'allocation de formation
+2 Une allocation pour enfant dont le montant correspond à celui de l'allocation de formation est versée :
 
-professionnelle est versée :
 a.
 
 à l'enfant incapable de gagner sa vie au sens de la loi fédérale du 6 octobre 2000 sur la partie
@@ -94,8 +98,7 @@ l'accomplissement des 16 ans mais au plus tard jusqu'à 20 ans révolus ;
 b.
 
 à l'enfant dès le début de la formation ou des études si celles-ci débutent avant que l'enfant ait
-atteint l'âge de 16 ans et jusqu'au début du droit à l'allocation de formation professionnelle au sens
-du droit fédéral.
+atteint l'âge de 16 ans et jusqu'au début du droit à l'allocation de formation au sens du droit fédéral.
 
 3 Une allocation de naissance ou une allocation d'adoption, d'un montant de Fr. 1500.- au minimum, est
 
@@ -112,9 +115,11 @@ fixées par la LAFam[A] pour les montants minimaux des allocations familiales.
 
 2
 3
+7
 
 Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.09.2016
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.08.2020
 
 2
 
@@ -273,7 +278,7 @@ Modifié par la loi du 05.11.2019 entrée en vigueur le 01.01.2020
 3 Un rapport annuel sur la surcompensation est soumis à l'approbation du Conseil d'Etat.
 
 [A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
-[E] Code civil suisse du 10.12.1907 (RS 210)
+[E] Code civil suisse du 10 décembre 1907, RS 210
 [F] Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
 
 Art. 7a
@@ -292,19 +297,26 @@ indépendante. Le règlement du Fonds définit son fonctionnement et ses attribu
 soumis à l'approbation du Conseil d'Etat.
 3 Le Fonds de compensation est géré par le Fonds de sur compensation au sens de l'article 7.
 
-[E] Code civil suisse du 10.12.1907 (RS 210)
+[E] Code civil suisse du 10 décembre 1907, RS 210
 
 Section II
 Art. 8
 
 Personnes sans activité lucrative
-Droit aux allocations 2
+Droit aux allocations 2, 7
 
 1 Sont assimilées aux personnes sans activité lucrative au sens de la LAFam[A] celles dont le revenu
 
 imposable est égal ou inférieur à deux fois le montant d'une rente de vieillesse complète maximale de
 l'AVS et qui ne perçoivent aucune prestation complémentaire de l'AVS/AI.
+1bis Les mères seules au chômage sont assimilées aux personnes sans activité au sens de l'article 19,
+
+alinéa 1ter LAFam. L'alinéa 1 n'est pas applicable.
+
 2 Sont également assimilées aux personnes sans activité lucrative, aux conditions de l'alinéa 1 :
+
+2
+7
 
 a.
 
@@ -328,14 +340,14 @@ e.
 
 les conjoints séparés sans activité lucrative d'assurés exerçant une activité lucrative, au sens de
 l'article 3, alinéa 3, lettre a) LAVS[D] , en l'absence d'enfants communs.
-[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
-[D] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-
-2
 
 Modifié par la loi du 11.12.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.08.2020
 
 5
+
+[A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
+[D] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 9
 
@@ -873,7 +885,7 @@ d'exécution de la présente loi.
 [G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
 familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
-[P] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[P] Voir l'organigramme de l'Etat de Vaud
 
 5
 2
@@ -1061,7 +1073,7 @@ au sens de l'alinéa 2.
 [G] Règlement du 29.10.2008 concernant la loi d'application de la loi fédérale sur les allocations
 
 familliales et sur des prestations cantonales en faveur de la famille ( BLV 836.01.1)
-[P] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[P] Voir l'organigramme de l'Etat de Vaud
 
 Art. 41b
 
@@ -1240,7 +1252,7 @@ l'alinéa 1 sont remplies. Il peut révoquer sa décision si ces conditions ne s
 après une mise en demeure préalable écrite du département et écoulement du délai imparti à cet effet,
 la situation n'est pas régularisée.
 [A] Loi fédérale du 24.03.2006 sur les allocations familiales (RS 836.2)
-[P] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[P] Voir l'organigramme de l'Etat de Vaud
 
 Art. 46
 
@@ -1341,7 +1353,7 @@ précédemment.
 
 48b
 
-Dispositions transitoires de la loi du 29 septembre 2015[T]
+Dispositions transitoires de la loi du 29 septembre 2015
 
 1 Le montant minimum de l'allocation pour enfant au sens de l'article 3, alinéa 1, de la loi s'élève
 
@@ -1356,11 +1368,10 @@ la loi s'élève à 300 francs jusqu'au 31 août 2016. Il est fixé à 330 franc
 
 à 140 francs jusqu'au 31 août 2016. Cette augmentation est fixée à 120 francs à compter du 1er
 septembre 2016 et à 80 francs du 1er janvier 2019 au 31 décembre 2021.
-[T] Correspond à l'article 2 de la loi modifiante du 29.09.2015
 
 48c
 
-Dispositions transitoires de la loi du 29 septembre 2015[U]
+Dispositions transitoires de la loi du 29 septembre 2015[T]
 
 1 La charge financière en lien avec les hausses suivantes est supportée par l'Etat pour la période
 
@@ -1379,17 +1390,17 @@ baisse de l'allocation augmentée de 140 à 120 francs.
 
 2 Le Conseil d'Etat fixe les modalités de prise en charge des montants correspondants.
 
-[U] Correspond à l'article 3 de la loi modifiante du 29.09.2015
+[T] Correspond à l'article 3 de la loi modifiante du 29.09.2015
 
 48d
 
-Dispositions transitoires de la loi du 29 septembre 2015[V]
+Dispositions transitoires de la loi du 29 septembre 2015[U]
 
 1 Le montant total des allocations perçues par un ayant droit au 31 décembre 2021 ne sera pas réduit
 
 conformément aux nouvelles dispositions en vigueur dès le 1er janvier 2022, tant et aussi longtemps
 que le nombre d'enfants de la famille et le type d'allocations versées restent identiques.
-[V] Correspond à l'article 4 de la loi modifiante du 29.09.2015
+[U] Correspond à l'article 4 de la loi modifiante du 29.09.2015
 
 20
 
