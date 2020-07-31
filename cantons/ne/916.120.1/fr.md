@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.1"
 title: "Arrêté concernant l'appellation d'origine contrôlée des vins de Neuchâtel"
 lang: "fr"
-version: "2016-06-20"
-source: "https://www.lexfind.ch/tolv/60826/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11510"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'appellation d'origine contrôlée des vins de
 Neuchâtel
 
 État au
-20 juin 2016
+1er août 2020
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l’ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
@@ -79,17 +79,11 @@ Boudry
 
 Le Landeron
 
-o
-
-FO 2016 N 25
-1)
-RS 916.140
-2)
-RS 817.022.110
-3)
-RSN 910.1
-4)
-RSN 910.10
+FO 2016 No 25
+1) RS 916.140
+2) RS 817.022.110
+3) RSN 910.1
+4) RSN 910.10
 
 1
 
@@ -146,11 +140,11 @@ cépage
 Art. 6 1Les vins AOC, à l'exception des vins élaborés à partir de Chasselas
 ou de Pinot noir et des vins mousseux, doivent mentionner le nom du cépage
 sur l'étiquette.
-2
-
 Les vins d’assemblage, à l'exception des vins mousseux, doivent porter sur
 l'étiquette la mention "assemblage de cépages" ou la liste des cépages
 concernés dans l’ordre pondéral décroissant.
+2
+
 Qualité
 
 Art. 7 Les teneurs minimales en sucre naturel des raisins sont fixées à
@@ -435,7 +429,7 @@ Il est interdit de reclasser en mousseux une vendange déclassée.
 6
 
 916.120.1
-Annexe 3
+Annexe 38)
 (art. 8)
 Quantités maximales
 a) Pour les cépages permettant l'élaboration de vins d'appellation d'origine
@@ -459,23 +453,27 @@ Pinot noir
 Sauvignon
 Viognier
 
-0,8
+0,9
+0,9
+0,9
+0,9
+0,9
+0,9
+0,9
+0,9
 0,9
 0,8
-0,8
-0,8
-0,8
 0,9
-0,8
-0,8
-0,8
-0,8
-0,8
+0,9
 
 b) Pour les vins mousseux, la limitation de production est fixée pour tous les
 cépages à 1,0 kg/m2, pour autant que les parcelles destinées à cette
 production aient été annoncées aux autorités cantonales au plus tard le 31
 juillet.
+
+8)
+
+Teneur selon A du 18 août 2020 (FO 2020 N° 34) avec effet rétroactif au 1er août 2020
 
 7
 
