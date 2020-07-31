@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.132"
 title: "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/119087/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21586"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Promotionsordnung für das Langzeitgymnasium der
 Kantonsschule Menzingen
 (PO LZG KSM)
-Vom 26. März 2015 (Stand 1. August 2019)
+Vom 26. März 2015 (Stand 1. August 2020)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom
@@ -145,10 +145,11 @@ Mathematik, Biologie, Bildnerisches Gestalten, Musik, Religionskunde (2. Semeste
 b) * 2. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geografie,
 Mathematik, Chemie (ein Semester), Physik (ein Semester), Bildnerisches Gestalten, Musik, Sprachwelten (ein Semester), Religionskunde
 (1. Semester);
-c) 3. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Basissprache Latein oder Italienisch),
-Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
-d) 4. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte,
-Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
+c) * 3. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Basissprache Latein oder Italienisch),
+Geschichte, Geografie, Informatik, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
+d) * 4. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte,
+Geografie, Wirtschaft und Recht, Mathematik, Informatik, Physik,
+Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
 e) 5. Klasse: Deutsch, zweite Landessprache (Französisch oder Italienisch), dritte Sprache (Englisch, Italienisch oder Latein), Geschichte,
 Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach;
 f)
@@ -243,6 +244,14 @@ Inkrafttreten
 
 01.08.2019
 
+23.10.2019
+
+01.08.2020
+
+23.10.2019
+
+01.08.2020
+
 Element
 Erlass
 § 10 Abs. 1,
@@ -251,6 +260,10 @@ b)
 b)
 § 10 Abs. 1,
 b)
+§ 10 Abs. 1,
+c)
+§ 10 Abs. 1,
+d)
 
 Änderung
 Erstfassung
@@ -267,6 +280,14 @@ GS 2017/011
 geändert
 
 GS 2019/044
+
+geändert
+
+GS 2020/037
+
+geändert
+
+GS 2020/037
 
 7
 
@@ -278,6 +299,8 @@ Erlass
 § 10 Abs. 1, b)
 § 10 Abs. 1, b)
 § 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 10 Abs. 1, d)
 
 8
 
@@ -286,15 +309,21 @@ Beschluss
 06.06.2016
 23.01.2017
 17.06.2019
+23.10.2019
+23.10.2019
 
 Inkrafttreten
 01.08.2015
 16.07.2016
 01.08.2017
 01.08.2019
+01.08.2020
+01.08.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -304,3 +333,5 @@ GS 2015/026
 GS 2016/024
 GS 2017/011
 GS 2019/044
+GS 2020/037
+GS 2020/037
