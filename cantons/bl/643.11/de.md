@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/189313/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/191001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Gymnasium (Maturitätsschule und
 Fachmittelschule) *
-Vom 13. Mai 2003 (Stand 1. August 2019)
+Vom 13. Mai 2003 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -161,8 +161,7 @@ Kunst.
 § 8a *
 Anmeldung
 1
-Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium bzw.
-eine Fachmittelschule des Kantons Basel-Landschaft an. *
+Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium (Maturitätsschule bzw. Fachmittelschule) des Kantons Basel-Landschaft an. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -174,7 +173,10 @@ GS 34.0985
 
 2
 
-Mit der Anmeldung geben sie 2 Prioritäten betreffend Schulort oder Maturitätsprofil an.
+Mit der Anmeldung geben sie das gewünschte Maturitätsprofil (Maturitätsschule) bzw. Berufsfeld (Fachmittelschule) an. *
+2bis
+Sie können ein weiteres Maturitätsprofil bzw. Berufsfeld ihres Interesses
+angeben. *
 3
 …*
 4
@@ -198,11 +200,10 @@ b. * …
 § 10 *
 Zuteilung der Schülerinnen und Schüler *
 1
-Die Schülerinnen und Schüler haben Anspruch auf Zuteilung zu einem basel landschaftlichen Gymnasium bzw. einer basellandschaftlichen Fachmittelschule, in der Regel zu demjenigen bzw. derjenigen, welches bzw. welche ihrem
-Wohnort am nächsten liegt. *
+Die Schülerinnen und Schüler haben Anspruch auf Zuteilung zu einem basel landschaftlichen Gymnasium (Maturitätsschule oder Fachmittelschule). *
 2
 Sie haben unter Vorbehalt von § 8 Abs. 2 Anspruch auf Zuteilung zu einem
-gewünschten Maturitätsprofil. *
+gewünschten Maturitätsprofil (Maturitätsschule) bzw. Berufsfeld (Fachmittelschule). *
 3
 Den Wünschen der Schülerinnen und Schüler in Bezug auf den Schulort wird
 nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. *
@@ -216,7 +217,6 @@ folgende Kursgrössen einzuhalten (( )* gilt für das Regionale Gymnasium Lau fe
 a.
 Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)*,
 max. 12;
-
 1) SGS 649.2
 2) SGS 643.12
 3) SGS 649.212
@@ -1775,6 +1775,73 @@ GS 34.0985
 643.11
 
 20
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.09.2020
+
+01.08.2020
+
+§ 8a Abs. 1
+
+geändert
+
+GS 2020.072
+
+15.09.2020
+
+01.08.2020
+
+§ 8a Abs. 2
+
+geändert
+
+GS 2020.072
+
+15.09.2020
+
+01.08.2020
+
+§ 8a Abs. 2bis
+
+eingefügt
+
+GS 2020.072
+
+15.09.2020
+
+01.08.2020
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2020.072
+
+15.09.2020
+
+01.08.2020
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2020.072
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+21
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2027,6 +2094,36 @@ geändert
 
 GS 2015.098
 
+§ 8a Abs. 1
+
+15.09.2020
+
+01.08.2020
+
+geändert
+
+GS 2020.072
+
+§ 8a Abs. 2
+
+15.09.2020
+
+01.08.2020
+
+geändert
+
+GS 2020.072
+
+§ 8a Abs. 2bis
+
+15.09.2020
+
+01.08.2020
+
+eingefügt
+
+GS 2020.072
+
 § 8a Abs. 3
 
 22.12.2015
@@ -2137,6 +2234,23 @@ eingefügt
 
 GS 37.833
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+22
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 9 Abs. 4
 
 28.01.2014
@@ -2167,23 +2281,6 @@ Titel geändert
 
 GS 2014.010
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-21
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 10 Abs. 1
 
 28.01.2014
@@ -2194,6 +2291,16 @@ geändert
 
 GS 2014.010
 
+§ 10 Abs. 1
+
+15.09.2020
+
+01.08.2020
+
+geändert
+
+GS 2020.072
+
 § 10 Abs. 2
 
 28.01.2014
@@ -2203,6 +2310,16 @@ GS 2014.010
 eingefügt
 
 GS 2014.010
+
+§ 10 Abs. 2
+
+15.09.2020
+
+01.08.2020
+
+geändert
+
+GS 2020.072
 
 § 10 Abs. 3
 
@@ -2544,6 +2661,23 @@ geändert
 
 GS 37.530
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+23
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 43 Abs. 1, lit. e.
 
 17.05.2011
@@ -2595,13 +2729,5 @@ eingefügt
 GS 37.530
 
 * Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-22
-
-* Änderungstabellen am Schluss des Erlasses
-
-643.11
 
 GS 34.0985
