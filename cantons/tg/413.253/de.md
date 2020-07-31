@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.253"
 title: "Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/91141/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/201904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18344"
 format: "pdf"
 ---
@@ -13,50 +13,37 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Ausbildung an
 den Fachmittelschulen der Thurgauischen Kantonsschulen
-vom 25. Januar 2005 (Stand 1. August 2019)
+(RRV FMS)
+vom 25. Januar 2005 (Stand 1. August 2020)
 
 1. Unterricht
 § 1
 Ausbildungsgänge; Ausbildungsdauer
 1 In den Fachmittelschulen können Studiengänge mit folgenden Berufsfeldern
 gewählt werden: *
-1. * Gesundheit/Pädagogik
+1. * Gesundheit/Naturwissenschaften
 2. * Soziale Arbeit
 3. * Kommunikation und Information
 4. * …
-2 Die Ausbildung dauert drei Jahre. Sie schliesst mit einem Fachmittelschulausweis
-ab.
+5. * Pädagogik
+2 Die Ausbildung dauert drei Jahre und richtet sich nach der kantonalen Stundentafel
+im Anhang. Sie schliesst mit einem Fachmittelschulausweis ab. *
+2bis Das gewählte Berufsfeld kann nur bis Ende des ersten Ausbildungsjahres gewechselt werden. In begründeten Fällen kann die Schulleitung Ausnahmen bewilligen. *
 3 Ein viertes Ausbildungsjahr führt in den Berufsfeldern Gesundheit, Pädagogik,
-Soziale Arbeit sowie Kommunikation und Information zur Fachmatura. *
+Soziale Arbeit, Kommunikation und Information sowie Naturwissenschaften zur
+Fachmatura. In begründeten Fällen kann ein zeitlicher Unterbruch von höchstens
+drei Jahren nach Erhalt des Fachmittelschulausweises akzeptiert werden. *
 § 2
 Fachmittelschulausweisfächer
-1 Grundlagenfächer und berufsfeldspezifische Fächer bilden die Fachmittelschulausweisfächer. *
-2 Grundlagenfächer sind:
-1.
-Deutsch
-2.
-Französisch
-3.
-Englisch
-4.
-Mathematik
-5.
-Fächergruppe Biologie, Physik, Chemie
-6.
-Geschichte
-7.
-Fächergruppe Wirtschaft/Recht, Geographie
-8.
-Sport
-3 Berufsfeldspezifische Fächer im Berufsfeld Gesundheit/Pädagogik sind: *
-1.
-Biologie (im Rahmen von Naturwissenschaften)
-2.
-Fächergruppe Physik, Chemie (im Rahmen von Naturwissenschaften)
-3.
-Pädagogik/Psychologie
-4.
-Fächergruppe Bildnerisches Gestalten/Werken, Musik
+1 Fachmittelschulausweisfächer für alle Berufsfelder sind: *
+1. * Deutsch
+2. * Französisch oder Italienisch
+3. * Englisch
+4. * Mathematik
+5. * Fächergruppe Biologie, Chemie, Physik (gleich gewichtet)
+6. * Geschichte
+7. * Fächergruppe Wirtschaft und Recht, Geografie (gleich gewichtet)
+8. * Psychologie
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -64,46 +51,79 @@ Fächergruppe Bildnerisches Gestalten/Werken, Musik
 
 413.253
 
-RRV Ausbildung an den Fachmittelschulen
+RRV FMS
 
-Berufsfeldspezifische Fächer in den anderen Berufsfeldern sind: *
-1.
-Wirtschaft/Recht
-2.
-Pädagogik/Psychologie
-3.
-Sozialkunde
-4.
-Medienkunde
-5.
-Fächergruppe Bildnerisches Gestalten/Werken, Musik
-5 ... *
-4
-
+9. * Fächergruppe Bildnerisches Gestalten/Werken, Musik (gleich gewichtet)
+10. * Sport
+11. * Selbständige Arbeit
+2 Fachmittelschulausweisfächer im Berufsfeld Gesundheit/Naturwissenschaften sind
+zusätzlich: *
+1. * Biologie
+2. * Chemie, Physik (gleich gewichtet)
+3. * Berufsfeldspezifische Ethik
+4.–8. *…
+3 Fachmittelschulausweisfächer im Berufsfeld Pädagogik sind zusätzlich: *
+1. * Biologie
+2. * Chemie, Physik (gleich gewichtet)
+3. * Pädagogik
+4. * …
+4 Fachmittelschulausweisfächer im Berufsfeld Kommunikation und Information sind
+zusätzlich: *
+1. * Kommunikation/Medienkunde
+2. * Wirtschaft und Recht
+3. * Bild und Kommunikation
+4.–5. *…
+5 Fachmittelschulausweisfächer im Berufsfeld Soziale Arbeit sind zusätzlich: *
+1. * Kommunikation/Medienkunde
+2. * Wirtschaft und Recht
+3. * Sozialkunde/Soziologie
 § 3*
-Weitere Fächer
-1 Weitere Promotionsfächer sind:
-1.
-Musik
-2.
-Bildnerisches Gestalten/Werken
-2 Weitere Pflichtfächer sind:
-1.
-Informatik
-2.
-Interkulturelle Ethik
-3.
-Lernbegleitung
-4.
-Projekte
+
+…
 
 2. Promotion
+§ 3a *
+Promotionsfächer
+1 Promotionsfächer sind:
+1.
+Deutsch
+2.
+Französisch oder Italienisch
+3.
+Englisch
+4.
+Mathematik
+5.
+Biologie
+6.
+Chemie
+7.
+Physik
+8.
+Geschichte
+
+2
+
+RRV FMS
+
+413.253
+
+9.
+Geografie
+10. Wirtschaft und Recht
+11. Psychologie
+12. Sport
+13. Musik
+14. Bildnerisches Gestalten/Werken
+15. die berufsfeldspezifischen Fächer gemäss § 2 Absatz 2 – 5
+2 In den Berufsfeldern Gesundheit/Naturwissenschaften und Pädagogik zählen die
+berufsfeldspezifischen Fächer Biologie, Chemie und Physik jeweils einzeln als Promotionsfach.
 § 4
 Promotionstermine
 1 Am Ende eines Semesters entscheidet der Konvent aufgrund der Zeugnisnoten in
 den Promotionsfächern, ob eine Schülerin oder ein Schüler in das nächste Semester
 befördert werden kann.
-2 Die Promotionsfächer ergeben sich aus der Stundentafel im Anhang.
+2 … *
 § 5
 Bewertung
 1 Die Leistungen werden in jedem Fach wie folgt bewertet:
@@ -120,18 +140,9 @@ Note 2: schwach
 6.
 Note 1: sehr schwach
 2 Halbe Noten sind gestattet.
-
-2
-
-RRV Ausbildung an den Fachmittelschulen
-
 § 6
-
-413.253
-
 Definitive Promotion
-
-Eine Schülerin oder ein Schüler wird definitiv befördert, wenn
+1 Eine Schülerin oder ein Schüler wird definitiv befördert, wenn
 1.
 der Notendurchschnitt in den Promotionsfächern mindestens 4 beträgt;
 2.
@@ -139,16 +150,24 @@ höchstens zwei Promotionsnoten ungenügend sind und
 3.
 die Summe der Differenzen der ungenügenden Promotionsnoten zur Note 4
 den Wert 2 nicht übersteigt.
-1
-
 § 7
 Provisorische Promotion
 1 Eine Schülerin oder ein Schüler, die oder der die Bedingungen für eine definitive
 Promotion nicht erfüllt, wird für das nächste Semester provisorisch promoviert, sofern sie oder er für das vorhergehende Semester definitiv promoviert wurde und an
 der Fachmittelschule nicht mehr als einmal provisorisch promoviert worden ist.
+
+3
+
+413.253
 § 8
+
+RRV FMS
+
 Nichtpromotion, Repetition
-1 Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zuletzt besuchte Klasse wiederholen. An der Fachmittelschule kann nur einmal repetiert werden.
+
+Wer die Voraussetzungen für eine Promotion nicht erfüllt, kann die zuletzt besuchte Klasse wiederholen. An der Fachmittelschule kann nur einmal repetiert werden.
+1
+
 § 9
 Ausnahmsweise Promotion
 1 Ausnahmsweise kann der Konvent aus wichtigen Gründen zugunsten der Schülerin
@@ -165,23 +184,17 @@ Organisation
 Expertinnen und Experten. Diese überwachen die mündlichen Prüfungen und wirken
 bei der Notengebung mit. *
 § 12
+
 Prüfungskommission
-1 Die Prüfungskommission besteht aus den Hauptlehrerinnen und Hauptlehrern und
+
+Die Prüfungskommission besteht aus den Hauptlehrerinnen und Hauptlehrern und
 den übrigen an den Prüfungen beteiligten Lehrpersonen sowie den Expertinnen und
 Experten. *
-
-3
-
-413.253
-
-RRV Ausbildung an den Fachmittelschulen
-
-Den Vorsitz führt ein Mitglied der Schulleitung.
-Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über den
+2 Den Vorsitz führt ein Mitglied der Schulleitung.
+3 Die Prüfungskommission hält die Prüfungsergebnisse fest und entscheidet über den
 Erwerb des Fachmittelschulausweises. Sie kann unter Würdigung aller Umstände
 eine Fachmittelschulausweisnote verändern.
-2
-3
+1
 
 § 13
 Selbstständige Arbeit FMS
@@ -189,39 +202,95 @@ Selbstständige Arbeit FMS
 Arbeit FMS anzufertigen. *
 2 Die selbstständige Arbeit FMS wird mit einer halben oder ganzen Note bewertet.
 Diese zählt als Fachmittelschulausweisnote.
+
+4
+
+413.253
+
+RRV FMS
+
 § 14 *
-Gemeinsame Prüfungsfächer
-1 Gemeinsame Prüfungsfächer sind:
+
+Prüfungsfächer *
+
+Prüfungsfächer im Berufsfeld Gesundheit/Naturwissenschaften sind: *
 1.
 Deutsch
-2.
-Französisch oder Englisch
-3.
-Mathematik
+schriftlich und mündlich
+2. * Eine Fremdsprache
+schriftlich und mündlich
+3. * Mathematik
+schriftlich
 4.
 Geschichte
-
-schriftlich und mündlich
-schriftlich und mündlich
-schriftlich und mündlich
 mündlich
+5. * Psychologie
+mündlich
+6. * Biologie (berufsfeldspezifisch)
+schriftlich und mündlich
+2 Prüfungsfächer im Berufsfeld Pädagogik sind: *
+1.
+Deutsch
+schriftlich und mündlich
+2.
+Eine Fremdsprache
+schriftlich und mündlich
+3.
+Mathematik
+schriftlich
+4.
+Geschichte
+mündlich
+5.
+Psychologie
+mündlich
+6.
+Biologie (berufsfeldspezifisch)
+schriftlich und mündlich
+3 Prüfungsfächer im Berufsfeld Kommunikation und Information sind: *
+1.
+Deutsch
+schriftlich und mündlich
+2.
+Eine Fremdsprache
+schriftlich und mündlich
+3.
+Mathematik
+schriftlich
+4.
+Geschichte
+mündlich
+5.
+Wirtschaft und Recht (berufsfeldspezifisch)
+schriftlich und mündlich
+6.
+Kommunikation/Medienkunde (berufsfeldspezifisch)
+mündlich
+4 Prüfungsfächer im Berufsfeld Soziale Arbeit sind: *
+1.
+Deutsch
+schriftlich und mündlich
+2.
+Eine Fremdsprache
+schriftlich und mündlich
+3.
+Mathematik
+schriftlich
+4.
+Geschichte
+mündlich
+5.
+Wirtschaft und Recht (berufsfeldspezifisch)
+schriftlich und mündlich
+6.
+Sozialkunde/Soziologie (berufsfeldspezifisch)
+mündlich
+1
 
 § 15 *
-Berufsfeldspezifische Prüfungsfächer
-1 Im Berufsfeld Gesundheit/Pädagogik werden folgende Fächer zusätzlich geprüft: *
-1.
-Pädagogik/Psychologie
-mündlich
-2.
-Biologie
-mündlich
-2 In den anderen Berufsfeldern werden folgende Fächer zusätzlich geprüft:
-1.
-Pädagogik/Psychologie
-mündlich
-2.
-Wirtschaft/Recht
-mündlich
+
+…
+
 § 16
 Prüfungsdauer
 1 Die schriftlichen Prüfungen dauern in jedem Fach mindestens zwei und höchstens
@@ -230,32 +299,27 @@ Art und Dauer in den einzelnen Fächern. *
 2 Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder Schüler eine
 Viertelstunde.
 3 … *
-§ 17
-Hilfsmittel
-1 Die Schulleitung bezeichnet auf Antrag der Lehrpersonen die erlaubten Hilfsmittel. *
 
-4
-
-RRV Ausbildung an den Fachmittelschulen
-
-§ 18
+5
 
 413.253
+§ 17
 
-Prüfungsnote
+RRV FMS
 
-Falls schriftlich und mündlich geprüft wird, errechnen sich die Prüfungsnoten als
-Durchschnitt aus der schriftlichen und der mündlichen Note.
+Hilfsmittel
+
+Die Schulleitung bezeichnet auf Antrag der Lehrpersonen die erlaubten Hilfsmittel. *
 1
 
+§ 18
+Prüfungsnote
+1 Falls schriftlich und mündlich geprüft wird, errechnen sich die Prüfungsnoten als
+Durchschnitt aus der schriftlichen und der mündlichen Note.
 § 19
 Erfahrungsnote
 1 Die Erfahrungsnote ist der Durchschnitt der beiden letzten Zeugnisnoten.
-2 In den Grundlagenfächergruppen, der Fächergruppe Biologie, Physik, Chemie und
-der Fächergruppe Wirtschaft/Recht, Geographie, werden für die Ermittlung der Erfahrungsnoten die einzelnen Fächer gleichgewichtig berücksichtigt. *
-3 In der berufsfeldspezifischen Fächergruppe Bildnerisches Gestalten/Werken, Musik wird je die letzte Zeugnisnote gleichgewichtig berücksichtigt. *
-4 Im Berufsfeld Gesundheit/Pädagogik werden in der Fächergruppe Physik, Chemie
-(im Rahmen von Naturwissenschaften) die beiden Fächer gleichgewichtig berücksichtigt. *
+2–4 … *
 5 Fehlen bei einzelnen Schülerinnen oder Schülern in einem Fach oder einer Fächergruppe die Grundlagen für die Erfahrungsnote, so sind diese durch eine Prüfung zu
 ermitteln. *
 § 20
@@ -279,19 +343,21 @@ verschafft, hat die Prüfung nicht bestanden.
 Wiederholung der Prüfung
 1 Wer die Prüfung nicht bestanden hat, kann das letzte Schuljahr und anschliessend
 die Prüfung einmal wiederholen.
+2 Für die Ermittlung der Erfahrungsnoten sind die Zeugnisse aus den nicht wiederholten Semestern und aus dem Wiederholungsjahr massgebend.
 
-5
+6
 
 413.253
 
-RRV Ausbildung an den Fachmittelschulen
-
-Für die Ermittlung der Erfahrungsnoten sind die Zeugnisse aus den nicht wiederholten Semestern und aus dem Wiederholungsjahr massgebend.
-2
+RRV FMS
 
 § 23
+
 Einsichtsrecht
-1 Die Schülerinnen und Schüler haben das Recht, nach Bekanntgabe der Prüfungsergebnisse in ihre Prüfungsarbeiten Einsicht zu nehmen.
+
+Die Schülerinnen und Schüler haben das Recht, nach Bekanntgabe der Prüfungsergebnisse in ihre Prüfungsarbeiten Einsicht zu nehmen.
+1
+
 § 24
 Fachmittelschulausweis
 1 Wer die Prüfung bestanden hat, erhält den Fachmittelschulausweis, der von der
@@ -301,8 +367,8 @@ Rektorin oder dem Rektor unterzeichnet wird. Er enthält die Fachmittelschulausw
 4. Erwerb der Fachmatura Gesundheit *
 § 25 *
 Vorausgesetzte Leistungen
-1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Pädagogik sind folgende
-Leistungen zu erbringen: *
+1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Naturwissenschaften sind
+folgende Leistungen zu erbringen: *
 1. * Einführungskurs am Bildungszentrum für Gesundheit und Soziales von fünf
 Wochen sowie Vertiefungstage. Der Einführungskurs umfasst mindestens 20
 Kurstage zu acht Stunden;
@@ -315,43 +381,26 @@ einer schriftlichen Prüfung abgeschlossen und mit einer Note bewertet. *
 2 Bei einer ungenügenden Note ist die Prüfung zu wiederholen. *
 3 Wer die Wiederholungsprüfung nicht bestanden hat, kann Einführungskurs und
 Prüfung einmal im Folgejahr wiederholen. *
-§ 26a *
+§ 26a–26f *
 
 …
-
-§ 26b *
-
-…
-
-§ 26c *
-
-…
-
-6
-
-RRV Ausbildung an den Fachmittelschulen
-
-§ 26d *
-
-…
-
-§ 26e *
-
-…
-
-§ 26f *
-
-…
-
-413.253
 
 § 27 *
 Bewertung der Fachmaturaarbeit
 1 Die Fachmaturaarbeit mit Bezug zum Praktikum wird von der betreuenden Lehrperson unter Beizug einer Expertin oder eines Experten bewertet
 2 Die Expertin oder der Experte ist in der Regel die Betreuungsperson des Praktikumsbetriebs.
-3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
+
+7
+
+413.253
+
+RRV FMS
+
+Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
 Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
 zu 1/3 gewichtet.
+3
+
 § 28 *
 Bestehen des Praktikums
 1 Der Praktikumsbetrieb entscheidet über das Bestehen oder das Nichtbestehen des
@@ -372,28 +421,29 @@ Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
 das erfolgreiche Absolvieren des Praktikums sowie das Thema und die Beurteilung
 der Fachmaturaarbeit.
-
-7
-
-413.253
-
-RRV Ausbildung an den Fachmittelschulen
-
-Zusätzlich wird die Note der Prüfung über den Einführungskurs am Bildungszentrum für Gesundheit ausgewiesen, im Falle einer Wiederholung der Prüfung die
+2 Zusätzlich wird die Note der Prüfung über den Einführungskurs am Bildungszentrum für Gesundheit ausgewiesen, im Falle einer Wiederholung der Prüfung die
 Note der zweiten Prüfung.
 3 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departementes sowie von der Rektorin oder vom Rektor unterzeichnet.
-2
 
 4a. Erwerb der Fachmatura Pädagogik *
 § 31bis * Zulassung
 1 Die Zulassung zur Fachmatura Pädagogik ist auf eine Klasse beschränkt.
 2 Massgebend für die Zulassung ist die Platzierung auf der Rangliste aufgrund des
 Notenschnittes des Zeugnisses vom 5. Semester.
-3 Nicht aufgenommene Schülerinnen und Schüler werden in einer Warteliste nach
+
+8
+
+RRV FMS
+
+413.253
+
+Nicht aufgenommene Schülerinnen und Schüler werden in einer Warteliste nach
 Rangierung geführt. Wird ein Platz frei, wird der oder die erste auf der Liste aufgenommen.
+3
+
 § 31a * Vorausgesetzte Leistungen
-1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Pädagogik sind folgende
-Leistungen zu erbringen:
+1 Nach Erwerb des Fachmittelschulausweises Pädagogik sind folgende Leistungen
+zu erbringen: *
 1.
 Besuch des Unterrichts gemäss § 31b;
 2.
@@ -428,29 +478,28 @@ Geistes- und Sozialwissenschaften
 3
 2 Zusätzlich zum Präsenzunterricht gemäss Absatz 1 sind im gleichen Umfang Leistungen für die Vor- und Nachbereitung des Unterrichtes sowie für die Arbeit an
 Selbstlernaufträgen zu erbringen.
-
-8
-
-RRV Ausbildung an den Fachmittelschulen
-
+3 Die Schülerinnen und Schüler absolvieren ein einwöchiges Hospitationspraktikum
+im Kindergarten oder in der Primarschule. *
 § 31c *
-
-413.253
-
 Fachmaturaarbeit
-
-Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
-Bei einer ungenügenden Bewertung der schriftlichen Arbeit ist eine einmalige
+1 Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
+2 Bei einer ungenügenden Bewertung der schriftlichen Arbeit ist eine einmalige
 Nachbesserung möglich. Bei einer Nachbesserung der Arbeit kann höchstens die
 Note 4 erzielt werden. *
 2bis Eine genügende schriftliche Arbeit ist Voraussetzung, um an die Präsentation zugelassen zu werden. *
 3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
 Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
 zu 1/3 gewichtet.
-4 Sollte die Fachmaturaarbeit aufgrund der Präsentation ungenügend werden, kann
+
+9
+
+413.253
+
+RRV FMS
+
+Sollte die Fachmaturaarbeit aufgrund der Präsentation ungenügend werden, kann
 diese vor den Prüfungen noch einmal präsentiert werden. Bei einer erneuten Präsentation kann höchstens die Note 4 erzielt werden. *
-1
-2
+4
 
 § 31d * Zulassung zur Prüfung
 1 Für eine Zulassung zur Prüfung muss die Note für die Fachmaturaarbeit mindestens 4 betragen.
@@ -474,53 +523,53 @@ Naturwissenschaften
 Geistes- und Sozialwissenschaften
 5.1 Geschichte
 5.2 Geografie
+
+schriftlich und mündlich
+schriftlich und mündlich
+schriftlich und mündlich
+mündlich
+mündlich
+mündlich
+mündlich
+mündlich
+
 § 31f *
 Prüfungsdauer
 1 Die Dauer der schriftlichen Prüfungen beträgt
 1.
 Deutsch
+180 Minuten
 2.
 Mathematik
+120 Minuten
 3.
 Englisch
-
-schriftlich und mündlich
-schriftlich und mündlich
-schriftlich und mündlich
-mündlich
-mündlich
-mündlich
-mündlich
-mündlich
-
-180 Minuten
 120 Minuten
-120 Minuten
+2 Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder Schüler eine
+Viertelstunde.
+§ 31g * Bewertung der Prüfungsfächer
+1 Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen, die gleichgewichtig berücksichtigt werden, zusammen. Sie werden auf ganze oder halbe Noten gerundet.
+2 … *
 
-9
+10
 
 413.253
 
-RRV Ausbildung an den Fachmittelschulen
+RRV FMS
 
-Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder Schüler eine
-Viertelstunde.
-2
+§ 31h *
 
-§ 31g * Bewertung der Prüfungsfächer
-1 Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen, die gleichgewichtig berücksichtigt werden, zusammen. Sie werden auf ganze oder halbe Noten gerundet.
-2 Wer über ein extern erworbenes anerkanntes Sprachzertifikat Englisch mindestens
-im Niveau B2 gemäss Gemeinsamem Europäischen Referenzrahmen verfügt, kann
-von der Prüfung dispensiert werden. Für die Umrechnung der Prüfungsergebnisse
-von Punkten in Noten gilt die Empfehlung Nr. 11 der Schweizerischen Berufsbildungsämter-Konferenz (SBBK). *
-§ 31h * Bestehen der Prüfung
-1 Die Prüfung ist bestanden, wenn
+Bestehen der Prüfung
+
+Die Prüfung ist bestanden, wenn
 1. * der Notendurchschnitt aller fünf Noten der Prüfungsfächer sowie der Fachmaturaarbeit mindestens 4 beträgt;
 2.
 höchstens zwei Noten der Prüfungsfächer ungenügend sind;
 3.
 die Summe der Notenabweichungen der fünf Prüfungsfächer von 4 nach unten
 nicht mehr als 1 beträgt.
+1
+
 § 31i *
 Wiederholung der Prüfung
 1 Wer die Prüfung nicht bestanden hat, kann die Prüfung einmal wiederholen. Es
@@ -532,12 +581,6 @@ Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, das Thema und die
 Beurteilung der Fachmaturaarbeit sowie die Noten der Prüfungsfächer.
 2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
-
-10
-
-RRV Ausbildung an den Fachmittelschulen
-
-413.253
 
 5. Erwerb der Fachmatura Soziale Arbeit *
 § 32 *
@@ -554,10 +597,20 @@ Bewertung der Fachmaturaarbeit
 3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
 Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
 zu 1/3 gewichtet.
+
+11
+
+413.253
 § 34 *
+
+RRV FMS
+
 Bestehen des Praktikums
-1 Der Praktikumsbetrieb entscheidet über das Bestehen oder das Nichtbestehen des
+
+Der Praktikumsbetrieb entscheidet über das Bestehen oder das Nichtbestehen des
 Praktikums. Das Nichtbestehen muss schriftlich begründet werden.
+1
+
 § 35 *
 Bestehen der Fachmatura
 1 Das Fachmaturazeugnis Soziale Arbeit wird abgegeben, wenn das Praktikum bestanden, die Bewertung der Fachmaturaarbeit genügend und der Nachweis der
@@ -571,15 +624,7 @@ Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
 das erfolgreiche Absolvieren des Praktikums sowie das Thema und die Beurteilung
 der Fachmaturaarbeit.
-
-11
-
-413.253
-
-RRV Ausbildung an den Fachmittelschulen
-
-Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
-2
+2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
 
 6. Erwerb der Fachmatura Kommunikation und Information *
 § 38 *
@@ -589,20 +634,20 @@ folgende Leistungen zu erbringen: *
 1. * Nachweis von mindestens 24 Wochen Praktikum. Die Festlegung der genauen
 Dauer und der Art des Praktikums erfolgt im Rahmen der Bestimmungen für
 die Zulassung zum Aufnahmeverfahren einer Fachhochschule;
-2. * Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, Spanisch oder Italienisch), wovon das eine Zertifikat mindestens das Niveau B2, das andere mindestens das Niveau B1 nachweisen muss (gemäss
-Gemeinsamen Europäischen Referenzrahmen);
+2. * Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, Spanisch oder Italienisch), die mindestens das Niveau B2 nachweisen
+müssen (gemäss Gemeinsamem Europäischen Referenzrahmen);
 3. * Nachweis von je einem mindestens dreiwöchigen Sprachaufenthalt in den
 zwei für die Sprachzertifikate gewählten Sprachgebieten;
 4. * Abfassen und Präsentieren einer Fachmaturaarbeit. Die Arbeit kann in
 Deutsch, Französisch, Englisch, Spanisch oder Italienisch verfasst werden.
-§ 39 *
 
-…
+12
 
-§ 40 *
+RRV FMS
 
-…
+413.253
 
+§ 39–40 * …
 § 41 *
 Bewertung der Fachmaturaarbeit
 1 Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
@@ -618,24 +663,13 @@ Bestehen der Fachmatura
 1 Das Fachmaturazeugnis Kommunikation und Information wird abgegeben, wenn
 das Praktikum bestanden wurde, die Bewertung der Fachmaturaarbeit genügend ist
 und die weiteren Nachweise gemäss § 38 erbracht worden sind. *
-
-12
-
-RRV Ausbildung an den Fachmittelschulen
-
 § 44 *
-
-413.253
-
 Wiederholung der Fachmatura
-
-Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen. *
+1 Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen. *
 2 Eine Wiederholung ist einmal möglich.
 3 Wenn der Nachweis für die Sprachaufenthalte oder Sprachzertifikate nicht erbracht
 wurde, kann dieser im darauffolgenden Fachmaturajahr erbracht werden. Eine genügende Fachmaturaarbeit und ein bestandenes Praktikum müssen nicht wiederholt
 werden.
-1
-
 § 45 *
 Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
@@ -643,23 +677,75 @@ das erfolgreiche Absolvieren des Praktikums, das Thema und die Beurteilung der
 Fachmaturaarbeit und die gemäss § 38 verlangten Nachweise. *
 2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
 
-7. Übergangs- und Schlussbestimmungen *
-§ 46 *
-Übergangsbestimmung
-1 Diese Verordnung gilt für alle ab Schuljahr 2011/12 ins erste oder dritte Semester
-eintretenden Schülerinnen und Schüler.
-2 Die Prüfung für den Fachmittelschulausweis wird letztmals im Sommer 2012 nach
-der Verordnung über die Ausbildung an den Fachmittelschulen der Thurgauischen
-Kantonsschulen vom 25. Januar 2005 in der Fassung vom 27. Mai 2008 durchgeführt.
-§ 47 *
-Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
-
 13
 
 413.253
 
-RRV Ausbildung an den Fachmittelschulen
+RRV FMS
+
+6a. Erwerb der Fachmatura Naturwissenschaften *
+§ 45a * Vorausgesetzte Leistungen
+1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Naturwissenschaften sind
+folgende Leistungen zu erbringen:
+1.
+Nachweis von mindestens 24 Wochen Praktikum im Berufsfeld Naturwissenschaften;
+2.
+Absolvieren eines berufsfeldspezifischen Kurses gemäss Vorgaben der Schulleitung;
+3.
+Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
+§ 45b * Qualitätssicherung Praktikum
+1 Das Amt erlässt eine Richtlinie zur Sicherstellung der Qualität der Praktika.
+§ 45c *
+Bewertung der Fachmaturaarbeit
+1 Die Fachmaturaarbeit mit Bezug zum Praktikum wird von der betreuenden Lehrperson unter Beizug einer Expertin oder eines Experten bewertet.
+2 Die Expertin oder der Experte ist in der Regel die Betreuungsperson des Praktikumsbetriebs.
+3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
+Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
+zu 1/3 gewichtet.
+§ 45d * Bestehen des Praktikums
+1 Der Praktikumsbetrieb entscheidet über das Bestehen oder Nichtbestehen des Praktikums. Das Nichtbestehen muss schriftlich begründet werden.
+§ 45e *
+Bestehen der Fachmatura
+1 Das Fachmaturazeugnis Naturwissenschaften wird abgegeben, wenn das Praktikum
+und der berufsfeldspezifische Kurs bestanden und die Bewertung der Fachmaturaarbeit genügend ist.
+§ 45f *
+Wiederholung der Fachmatura
+1 Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen.
+2 Eine Wiederholung ist einmal möglich.
+
+14
+
+413.253
+
+RRV FMS
+
+§ 45g *
+
+Fachmaturazeugnis
+
+Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
+das erfolgreiche Absolvieren des Praktikums sowie das Thema und die Beurteilung
+der Fachmaturaarbeit.
+2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departementes sowie von der Rektorin oder dem Rektor unterzeichnet.
+1
+
+7. Übergangs- und Schlussbestimmungen *
+§ 46 *
+Übergangsbestimmung
+1 Die Änderungen von § 1, § 2, § 3, § 3a, § 4, § 14, § 15, § 19, § 25, § 31a und § 38
+gelten fürdie ab Schuljahr 2020/21 ins erste Semester der Fachmittelschule eintretenden Schülerinnen und Schüler. Ab Schuljahr 2024/25 gelten sie für alle Schülerinnen und Schüler. *
+2 Die Fachmatura Naturwissenschaften (Kapitel 6a, § 45a bis § 45g) wird per Schuljahr 2020/21 eingeführt. Der Fachmittelschulausweis Gesundheit/Pädagogik berechtigt zum Eintritt in die Fachmatura Naturwissenschaften. *
+3 Die Prüfung für den Fachmittelschulausweis wird letztmals im Sommer 2022 gemäss der Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen vom 25. Januar 2005 in der Fassung
+vom 3. Mai 2016 durchgeführt. *
+§ 47 *
+
+…
+
+15
+
+413.253
+
+RRV FMS
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -667,140 +753,140 @@ Erlass
 § 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1, 1.
+§ 1 Abs. 1, 1.
 § 1 Abs. 1, 2.
 § 1 Abs. 1, 3.
 § 1 Abs. 1, 4.
+§ 1 Abs. 1, 5.
+§ 1 Abs. 2
+§ 1 Abs. 2bis
+§ 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 3
 § 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 1, 1.
+§ 2 Abs. 1, 2.
+§ 2 Abs. 1, 3.
+§ 2 Abs. 1, 4.
+§ 2 Abs. 1, 5.
+§ 2 Abs. 1, 6.
+§ 2 Abs. 1, 7.
+§ 2 Abs. 1, 8.
+§ 2 Abs. 1, 9.
+§ 2 Abs. 1, 10.
+§ 2 Abs. 1, 11.
+§ 2 Abs. 2
+§ 2 Abs. 2, 1.
+§ 2 Abs. 2, 2.
+§ 2 Abs. 2, 3.
+§ 2 Abs. 2, 4.
+§ 2 Abs. 2, 5.
+§ 2 Abs. 2, 6.
+§ 2 Abs. 2, 7.
+§ 2 Abs. 2, 8.
 § 2 Abs. 3
 § 2 Abs. 3
 § 2 Abs. 3
-§ 2 Abs. 4
-§ 2 Abs. 4
-§ 2 Abs. 5
-§3
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 12 Abs. 1
-§ 13 Abs. 1
-§ 14
-§ 14
-§ 15
-§ 15
-§ 15 Abs. 1
-§ 16 Abs. 1
-§ 16 Abs. 3
-§ 17 Abs. 1
-§ 19 Abs. 2
-§ 19 Abs. 3
-§ 19 Abs. 4
-§ 19 Abs. 4
-§ 19 Abs. 4
-§ 19 Abs. 5
-Titel 4.
-Titel 4.
-§ 25
-§ 25
-§ 25 Abs. 1
-§ 25 Abs. 1
-§ 25 Abs. 1, 1.
-§ 25 Abs. 1, 2.
+§ 2 Abs. 3
+§ 2 Abs. 3, 1.
+§ 2 Abs. 3, 2.
+§ 2 Abs. 3, 3.
 
-14
+16
 
 Beschluss
 25.01.2005
 15.12.2009
 14.12.2010
 03.05.2016
+14.05.2019
 03.05.2016
 03.05.2016
 03.05.2016
+14.05.2019
+14.05.2019
+14.05.2019
 15.12.2009
 14.12.2010
 03.05.2016
+14.05.2019
 15.12.2009
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
 15.12.2009
 14.12.2010
 03.05.2016
-15.12.2009
-14.12.2010
-15.12.2009
-15.12.2009
-27.05.2008
-27.05.2008
-27.05.2008
-27.05.2008
-15.12.2009
-14.12.2010
-15.12.2009
-14.12.2010
-03.05.2016
-27.05.2008
-15.12.2009
-27.05.2008
-15.12.2009
-15.12.2009
-15.12.2009
-15.12.2010
-03.05.2016
-15.12.2009
-27.05.2008
-14.12.2010
-27.05.2008
-14.12.2010
-15.12.2009
-03.05.2016
-03.05.2016
-03.05.2016
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
 
 Inkrafttreten
 01.08.2005
 01.01.2010
 01.01.2011
 01.08.2016
+01.08.2020
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2010
 01.01.2011
 01.08.2016
+01.08.2020
 01.01.2010
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2010
 01.01.2011
 01.08.2016
-01.01.2010
-01.01.2011
-01.01.2010
-01.01.2010
-31.05.2008
-31.05.2008
-31.05.2008
-31.05.2008
-01.01.2010
-01.01.2011
-01.01.2010
-01.01.2011
-01.08.2016
-31.05.2008
-01.01.2010
-31.05.2008
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2011
-01.08.2016
-01.01.2010
-31.05.2008
-01.01.2011
-31.05.2008
-01.01.2011
-01.01.2010
-01.08.2016
-01.08.2016
-01.08.2016
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Änderung
 Erstfassung
@@ -809,37 +895,37 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -853,52 +939,307 @@ ABl. 4/2005
 51/2009
 50/2010
 19/2016
+20/2019
 19/2016
 19/2016
 19/2016
+20/2019
+20/2019
+20/2019
 51/2009
 50/2010
 19/2016
+20/2019
 51/2009
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
 51/2009
 50/2010
 19/2016
-51/2009
-50/2010
-51/2009
-51/2009
-22/2008
-22/2008
-22/2008
-22/2008
-51/2009
-50/2010
-51/2009
-50/2010
-19/2016
-22/2008
-51/2009
-22/2008
-51/2009
-51/2009
-51/2009
-50/2010
-19/2016
-51/2009
-22/2008
-50/2010
-22/2008
-50/2010
-51/2009
-19/2016
-19/2016
-19/2016
+20/2019
+20/2019
+20/2019
+20/2019
 
 413.253
 
-RRV Ausbildung an den Fachmittelschulen
+RRV FMS
 
 Element
+§ 2 Abs. 3, 4.
+§ 2 Abs. 4
+§ 2 Abs. 4
+§ 2 Abs. 4
+§ 2 Abs. 4, 1.
+§ 2 Abs. 4, 2.
+§ 2 Abs. 4, 3.
+§ 2 Abs. 4, 4.
+§ 2 Abs. 4, 5.
+§ 2 Abs. 5
+§ 2 Abs. 5
+§ 2 Abs. 5, 1.
+§ 2 Abs. 5, 2.
+§ 2 Abs. 5, 3.
+§3
+§3
+§ 3a
+§ 4 Abs. 2
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12 Abs. 1
+§ 13 Abs. 1
+§ 14
+§ 14
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 1, 2.
+§ 14 Abs. 1, 3.
+§ 14 Abs. 1, 5.
+§ 14 Abs. 1, 6.
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14 Abs. 4
+§ 15
+§ 15
+§ 15
+§ 15 Abs. 1
+§ 16 Abs. 1
+§ 16 Abs. 3
+§ 17 Abs. 1
+§ 19 Abs. 2
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 19 Abs. 3
+§ 19 Abs. 4
+§ 19 Abs. 4
+
+Beschluss
+14.05.2019
+15.12.2009
+14.12.2010
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+15.12.2009
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+15.12.2009
+14.05.2019
+14.05.2019
+14.05.2019
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+15.12.2009
+14.12.2010
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+15.12.2009
+14.12.2010
+14.05.2019
+03.05.2016
+27.05.2008
+15.12.2009
+27.05.2008
+15.12.2009
+14.05.2019
+15.12.2009
+14.05.2019
+15.12.2009
+15.12.2010
+
+Inkrafttreten
+01.08.2020
+01.01.2010
+01.01.2011
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.01.2010
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.01.2010
+01.08.2020
+01.08.2020
+01.08.2020
+31.05.2008
+31.05.2008
+31.05.2008
+31.05.2008
+01.01.2010
+01.01.2011
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.01.2010
+01.01.2011
+01.08.2020
+01.08.2016
+31.05.2008
+01.01.2010
+31.05.2008
+01.01.2010
+01.08.2020
+01.01.2010
+01.08.2020
+01.01.2010
+01.01.2011
+
+Änderung
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+
+Amtsblatt
+20/2019
+51/2009
+50/2010
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+51/2009
+20/2019
+20/2019
+20/2019
+20/2019
+51/2009
+20/2019
+20/2019
+20/2019
+22/2008
+22/2008
+22/2008
+22/2008
+51/2009
+50/2010
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
+51/2009
+50/2010
+20/2019
+19/2016
+22/2008
+51/2009
+22/2008
+51/2009
+20/2019
+51/2009
+20/2019
+51/2009
+50/2010
+
+17
+
+413.253
+Element
+§ 19 Abs. 4
+§ 19 Abs. 4
+§ 19 Abs. 5
+Titel 4.
+Titel 4.
+§ 25
+§ 25
+§ 25 Abs. 1
+§ 25 Abs. 1
+§ 25 Abs. 1
+§ 25 Abs. 1, 1.
+§ 25 Abs. 1, 2.
 § 25 Abs. 1, 3.
 § 26
 § 26
@@ -928,15 +1269,220 @@ Element
 Titel 4a.
 § 31bis
 § 31a
+§ 31a Abs. 1
 § 31b
+§ 31b Abs. 3
 § 31c
 § 31c Abs. 2
+
+18
+
+RRV FMS
+
+Beschluss
+03.05.2016
+14.05.2019
+15.12.2009
+27.05.2008
+14.12.2010
+27.05.2008
+14.12.2010
+15.12.2009
+03.05.2016
+14.05.2019
+03.05.2016
+03.05.2016
+03.05.2016
+27.05.2008
+14.12.2010
+03.05.2016
+15.12.2009
+03.05.2016
+27.05.2008
+14.12.2010
+27.05.2008
+14.12.2010
+27.05.2008
+14.12.2010
+27.05.2008
+14.12.2010
+15.12.2009
+27.05.2008
+14.12.2010
+15.12.2009
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+03.05.2016
+14.12.2010
+03.05.2016
+14.12.2010
+03.05.2016
+02.05.2017
+03.05.2016
+14.05.2019
+03.05.2016
+09.06.2020
+03.05.2016
+02.05.2017
+
+Inkrafttreten
+01.08.2016
+01.08.2020
+01.01.2010
+31.05.2008
+01.01.2011
+31.05.2008
+01.01.2011
+01.01.2010
+01.08.2016
+01.08.2020
+01.08.2016
+01.08.2016
+01.08.2016
+31.05.2008
+01.01.2011
+01.08.2016
+01.01.2010
+01.08.2016
+31.05.2008
+01.01.2011
+31.05.2008
+01.01.2011
+31.05.2008
+01.01.2011
+31.05.2008
+01.01.2011
+01.01.2010
+31.05.2008
+01.01.2011
+01.01.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.08.2016
+01.01.2011
+01.08.2016
+01.01.2011
+01.08.2016
+01.06.2017
+01.08.2016
+01.08.2020
+01.08.2016
+01.08.2020
+01.08.2016
+01.06.2017
+
+Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+Amtsblatt
+19/2016
+20/2019
+51/2009
+22/2008
+50/2010
+22/2008
+50/2010
+51/2009
+19/2016
+20/2019
+19/2016
+19/2016
+19/2016
+22/2008
+50/2010
+19/2016
+51/2009
+19/2016
+22/2008
+50/2010
+22/2008
+50/2010
+22/2008
+50/2010
+22/2008
+50/2010
+51/2009
+22/2008
+50/2010
+51/2009
+50/2010
+50/2010
+50/2010
+50/2010
+19/2016
+50/2010
+19/2016
+50/2010
+19/2016
+18/2017
+19/2016
+20/2019
+19/2016
+24/2020
+19/2016
+18/2017
+
+413.253
+
+RRV FMS
+
+Element
 § 31c Abs. 2bis
 § 31c Abs. 4
 § 31d
 § 31e
 § 31f
 § 31g
+§ 31g Abs. 2
 § 31g Abs. 2
 § 31h
 § 31h Abs. 1, 1.
@@ -945,203 +1491,6 @@ Titel 4a.
 § 31j
 Titel 5.
 § 32
-
-Beschluss
-03.05.2016
-27.05.2008
-14.12.2010
-03.05.2016
-15.12.2009
-03.05.2016
-27.05.2008
-14.12.2010
-27.05.2008
-14.12.2010
-27.05.2008
-14.12.2010
-27.05.2008
-14.12.2010
-15.12.2009
-27.05.2008
-14.12.2010
-15.12.2009
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-03.05.2016
-14.12.2010
-03.05.2016
-14.12.2010
-03.05.2016
-02.05.2017
-03.05.2016
-03.05.2016
-03.05.2016
-02.05.2017
-14.05.2019
-02.05.2017
-03.05.2016
-03.05.2016
-03.05.2016
-03.05.2016
-14.05.2019
-03.05.2016
-14.05.2019
-03.05.2016
-02.05.2017
-03.05.2016
-14.12.2010
-14.12.2010
-
-Inkrafttreten
-01.08.2016
-31.05.2008
-01.01.2011
-01.08.2016
-01.01.2010
-01.08.2016
-31.05.2008
-01.01.2011
-31.05.2008
-01.01.2011
-31.05.2008
-01.01.2011
-31.05.2008
-01.01.2011
-01.01.2010
-31.05.2008
-01.01.2011
-01.01.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.08.2016
-01.01.2011
-01.08.2016
-01.01.2011
-01.08.2016
-01.06.2017
-01.08.2016
-01.08.2016
-01.08.2016
-01.06.2017
-01.08.2019
-01.06.2017
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.06.2017
-01.08.2016
-01.01.2011
-01.01.2011
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-
-Amtsblatt
-19/2016
-22/2008
-50/2010
-19/2016
-51/2009
-19/2016
-22/2008
-50/2010
-22/2008
-50/2010
-22/2008
-50/2010
-22/2008
-50/2010
-51/2009
-22/2008
-50/2010
-51/2009
-50/2010
-50/2010
-50/2010
-50/2010
-19/2016
-50/2010
-19/2016
-50/2010
-19/2016
-18/2017
-19/2016
-19/2016
-19/2016
-18/2017
-20/2019
-18/2017
-19/2016
-19/2016
-19/2016
-19/2016
-20/2019
-19/2016
-20/2019
-19/2016
-18/2017
-19/2016
-50/2010
-50/2010
-
-15
-
-413.253
-Element
 § 32
 § 32 Abs. 1, 2.
 § 33
@@ -1154,6 +1503,7 @@ Titel 6.
 § 38
 § 38 Abs. 1
 § 38 Abs. 1, 1.
+§ 38 Abs. 1, 2.
 § 38 Abs. 1, 2.
 § 38 Abs. 1, 3.
 § 38 Abs. 1, 4.
@@ -1169,16 +1519,26 @@ Titel 6.
 § 44 Abs. 1
 § 45
 § 45 Abs. 1
-Titel 7.
-§ 46
-§ 47
-Anhang 1
-
-16
-
-RRV Ausbildung an den Fachmittelschulen
+Titel 6a.
+§ 45a
+§ 45b
 
 Beschluss
+14.05.2019
+02.05.2017
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+14.05.2019
+09.06.2020
+03.05.2016
+14.05.2019
+03.05.2016
+02.05.2017
+03.05.2016
+14.12.2010
+14.12.2010
 03.05.2016
 03.05.2016
 14.12.2010
@@ -1192,6 +1552,7 @@ Beschluss
 03.05.2016
 03.05.2016
 03.05.2016
+14.05.2019
 03.05.2016
 03.05.2016
 14.12.2010
@@ -1206,12 +1567,26 @@ Beschluss
 03.05.2016
 14.12.2010
 03.05.2016
-14.12.2010
-14.12.2010
-14.12.2010
-03.05.2016
+14.05.2019
+14.05.2019
+14.05.2019
 
 Inkrafttreten
+01.08.2019
+01.06.2017
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2019
+01.08.2020
+01.08.2016
+01.08.2019
+01.08.2016
+01.06.2017
+01.08.2016
+01.01.2011
+01.01.2011
 01.08.2016
 01.08.2016
 01.01.2011
@@ -1225,6 +1600,7 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.08.2020
 01.08.2017
 01.08.2017
 01.01.2011
@@ -1239,12 +1615,26 @@ Inkrafttreten
 01.08.2017
 01.01.2011
 01.08.2017
-01.01.2011
-01.01.2011
-01.01.2011
-01.08.2016
+01.08.2020
+01.08.2020
+01.08.2020
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -1255,6 +1645,7 @@ eingefügt
 eingefügt
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1275,9 +1666,23 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
 
 Amtsblatt
+20/2019
+18/2017
+19/2016
+19/2016
+19/2016
+19/2016
+20/2019
+24/2020
+19/2016
+20/2019
+19/2016
+18/2017
+19/2016
+50/2010
+50/2010
 19/2016
 19/2016
 50/2010
@@ -1291,6 +1696,7 @@ Amtsblatt
 19/2016
 19/2016
 19/2016
+20/2019
 19/2016
 19/2016
 50/2010
@@ -1305,653 +1711,262 @@ Amtsblatt
 19/2016
 50/2010
 19/2016
+20/2019
+20/2019
+20/2019
+
+19
+
+413.253
+Element
+§ 45c
+§ 45d
+§ 45e
+§ 45f
+§ 45g
+Titel 7.
+§ 46
+§ 46 Abs. 1
+§ 46 Abs. 2
+§ 46 Abs. 3
+§ 47
+§ 47
+Anhang 1
+Anhang 1
+Anhang 1
+
+20
+
+RRV FMS
+
+Beschluss
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.05.2019
+14.12.2010
+14.12.2010
+14.05.2019
+14.05.2019
+14.05.2019
+14.12.2010
+14.05.2019
+03.05.2016
+14.05.2019
+14.05.2019
+
+Inkrafttreten
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.01.2011
+01.01.2011
+01.08.2020
+01.08.2020
+01.08.2020
+01.01.2011
+01.08.2020
+01.08.2016
+01.08.2020
+01.08.2020
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Inhalt geändert
+aufgehoben
+eingefügt
+
+Amtsblatt
+20/2019
+20/2019
+20/2019
+20/2019
+20/2019
 50/2010
 50/2010
+20/2019
+20/2019
+20/2019
 50/2010
+20/2019
 19/2016
+20/2019
+20/2019
 
 413.253
 
-RRV Ausbildung an den Fachmittelschulen
+RRV FMS
 
 Anhang
-Stundentafel Berufsfeld Gesundheit/Pädagogik1)
+Kantonale Stundentafel Fachmittelschulen
 
-Promotionsfächer
+Allgemeinbildende Fächer
 Deutsch
-Französisch
+Französisch / Italienisch
 Englisch
 Mathematik
-Physik
-Chemie
-Biologie
-Naturwissenschaften
-Geographie
-Geschichte
-Wirtschaft/Recht
-Pädagogik/Psychologie
-Musik
-Bildn. Gestalten/Werken
-Sport
-Weitere Pflichtfächer
 Informatik
-Interkulturelle Ethik
-Lernbegleitung
-Projekte
-Selbständige Arbeit FMS5)
-Sozialpraktikum5)
-Total
-Anzahl Promotionsfächer
+Biologie
+Chemie
+Physik
+Geschichte
+Geografie
+Wirtschaft und Recht
+Psychologie
+Sport
+Musik
+Bildnerisches Gestalten /
+Werken
+Selbständige Arbeit
+Projekt
 
-1. Klasse
-HS FS
-
-2. Klasse
-HS FS
-
-3. Klasse
-HS FS
-
-4
-3
-3
-3
-2
-2
-
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-2
-4
-
-2
-4
-
-72)
-
-92)
-
-3
-
-3
-
-2
-
-2
-
-2
-
-2
-3
-
-4
-3
-3
-3
-2
-2
-
-3
-
-3
-
-3
-
-3
-
-2
-2
-3
-
-2
-2
-3
-
-2
-13)
-23)
-3
-
-2
-13)
-23)
-24)
-
-1
-
-1
-
-1
-
-1
-3
-
-1
-3
-
-1
-3
-
-1
-2
-1
-3
-
-35
-11
-
-1
-35
-10
-
-35
-10
-
-35
-11
-
-HS=Herbstsemester
-
-3
-3
-
-3
-
-1
-1
-3
-1
-
-1
-3
-1
-
-35
-9
-
-36
-9
-
-Semesterstunden
+Gesundheit/
+KommuniNaturwis- Pädagogik kation und
+senschaften
+Information
+Semesterlektionen
 20
 18
 18
 18
+5
 4
 4
 4
-24
-6
 10
 6
+4
 8
+18
+6
+
+Soziale
+Arbeit
+
 9
-11
-17
-5
 2
 6
-18
-2
-1
-
-FS=Frühlingssemester
-
-1) Fassung gemäss RRB vom 3. Mai 2016, in Kraft gesetzt auf den 1. August 2016.
-2) Die Note in den Naturwissenschaften ergibt sich aus den beiden Teilnoten Physik/Chemie
-
-und Biologie, welche je zu 50 % zählen.
-
-3) Ergeben eine gemeinsame Zeugnisnote (BG/Werken: 2/3, MU: 1/3).
-4) Die dritte Lektion findet in einem Projekt statt.
-5) Ungefähre Arbeitsbelastung, keine eigentlichen Unterrichtslektionen.
 
 1
 
 413.253
 
-RRV Ausbildung an den Fachmittelschulen
+RRV FMS
 
-Stundentafel Berufsfeld Soziale Arbeit
-
-Promotionsfächer
-Deutsch
-Französisch
-Englisch
-Mathematik
-Physik
-Chemie
+Gesundheit/
+KommuniNaturwis- Pädagogik kation und
+senschaften
+Information
+Berufsfeldspezifische
+Fächer
 Biologie
-Geographie
-Geschichte
-Wirtschaft/Recht
-Pädagogik/Psychologie
-Sozialkunde
-Medienkunde
-Musik
-Bildn. Gestalten/Werken
-Sport
-Weitere Pflichtfächer
-Informatik
-Interkulturelle Ethik
-Lernbegleitung
-Projekte
-Selbständige Arbeit FMS3)
-Sozialpraktikum3)
+Chemie
+Physik
+Berufsfeldspezifisches
+Praktikum
+Berufsfeldspezifischer
+Unterricht / Projekte
+Pädagogik
+Berufsfeldspezifische
+Ethik
+Bild und Kommunikation
+Kommunikation / Medienkunde
+Wirtschaft und Recht
+Sprachzertifikatskurs
+Sozialkunde / Soziologie
+Summe allgemeinbildend
+Summe berufsfeldspezifisch
+Berufsfeldspezifischer
+Anteil
 Total
-Anzahl Promotionsfächer
 
-1. Klasse
-HS FS
+2
 
-2. Klasse
-HS FS
+Soziale
+Arbeit
 
-3. Klasse
-HS FS
+Semesterlektionen
+Total 24,
+minimal 6 pro Fach
+
+-
+
+-
 
 4
-3
-3
-3
-2
-2
 
 4
-3
-3
-3
-2
-2
 
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-2
-
-2
-
-3
-
-3
-
-3
-
-3
-
-3
-2
-3
-2
-
-3
-2
-3
-2
-
-2
-2
-3
-2
-2
-
-2
-2
-3
-
-2
-2
-3
-
-11)
-21)
-3
-
-11)
-21)
-22)
-
-2
-2
-3
-2
-2
-3
-
-1
-
-1
-
-1
-
-1
-3
-
-1
-3
-
-1
-3
-
-1
-2
-1
-3
-
-35
-11
-
-35
-11
-
-1
-36
-11
-
-36
-11
-
-HS=Herbstsemester
-
-3
-3
-
-3
-
-1
-1
-3
-1
-
-1
-3
-1
-
-35
-11
-
-34
-11
-
-FS=Frühlingssemester
-
-1) Ergeben eine gemeinsame Zeugnisnote (BG/Werken: 2/3, MU: 1/3).
-2) Die dritte Lektion findet in einem Projekt statt.
-3)
-
-2
-
-Ungefähre Arbeitsbelastung, keine eigentlichen Unterrichtslektionen.
-
-Semesterstunden
-20
-18
-18
-18
 4
+
 4
-4
-6
-10
-14
+
+8
+
+8
+
 12
+
+12
+
+-
+
+4
+
+-
+
+-
+
+4
+
+-
+
+-
+
+-
+
+-
+
+-
+
+4
+
+-
+
+-
+
+-
+
+8
+
+8
+
+-
+
+-
+
 8
 4
-9
-11
-17
-5
-2
-6
-18
-2
-1
+-
 
-413.253
-
-RRV Ausbildung an den Fachmittelschulen
-
-Stundentafel Berufsfeld Kommunikation und Information1)
-
-Promotionsfächer
-Deutsch
-Französisch
-Englisch
-Mathematik
-Physik
-Chemie
-Biologie
-Geographie
-Geschichte
-Wirtschaft/Recht
-Pädagogik/Psychologie
-Sozialkunde
-Medienkunde
-Musik
-Bildn. Gestalten/Werken
-Sport
-Weitere Pflichtfächer
-Informatik
-Interkulturelle Ethik
-Lernbegleitung
-Projekte
-Selbständige Arbeit FMS4)
-Sozialpraktikum4)
-Total
-Anzahl Promotionsfächer
-HS=Herbstsemester
-
-1. Klasse
-HS FS
-
-2. Klasse
-HS FS
-
-3. Klasse
-HS FS
-
-4
-3
-3
-3
-2
-2
-
-4
-3
-3
-3
-2
-2
-
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-3
-3
-3
-3
-
-2
-
-2
-
-3
-
-3
-
-3
-
-3
-
-3
-2
-3
-2
-
-3
-2
-3
-2
-
-2
-2
-3
-2
-2
-
-2
-2
-3
-
-2
-2
-3
-
-12)
-22)
-3
-
-12)
-22)
-23)
-
-2
-2
-3
-2
-2
-3
-
-1
-
-1
-
-1
-
-1
-3
-
-1
-3
-
-1
-3
-
-1
-2
-1
-3
-
-35
-11
-
-35
-11
-
-1
-36
-11
-
-36
-11
-
-3
-3
-
-3
-
-1
-1
-3
-1
-
-1
-3
-1
-
-35
-11
-
-34
-11
-
-Semesterstunden
-20
-18
-18
-18
-4
-4
-4
-6
-10
-14
-12
 8
-4
-9
-11
-17
-5
-2
-6
-18
-2
-1
+8
 
-FS=Frühlingssemester
-
-1) Fassung gemäss RRV vom 14. Dezember 2010, in Kraft gesetzt auf den 1. Januar 2011.
-2) Ergeben eine gemeinsame Zeugnisnote (BG/Werken: 2/3, MU: 1/3).
-3) Die dritte Lektion findet in einem Projekt statt.
-4) Ungefähre Arbeitsbelastung, keine eigentlichen Unterrichtslektionen.
-
-3
+160
+40
+20 %
+200
