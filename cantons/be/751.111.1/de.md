@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.111.1"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/106986/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/242460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20286"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 751.111.1
 
 Wasserbauverordnung * (WBV)
-vom 15.11.1989 (Stand 01.01.2020)
+vom 15.11.1989 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 58 des Gesetzes vom 14. Februar 1989 über Gewässerunterhalt und Wasserbau (Wasserbaugesetz, WBG1)), *
@@ -28,29 +28,28 @@ Art. 1 *
 Art. 2
 Anwendung
 1
-Bei Gewässern, die durch das Wasserbaugesetz 2), den Gewässerrichtplan
+Bei Gewässern, die durch das Wasserbaugesetz2), den Gewässerrichtplan
 oder durch Beschluss des Regierungsrates für den Unterhalt, den Wasserbau
-und die Aufsicht einer andern als der Bau-, Verkehrs- und Energiedirektion unterstellt sind, wenden diese Direktionen das Wasserbaugesetz und diese Verordnung sinngemäss an, soweit die andern Gesetze (Art. 4 Abs. 1 WBG 3))
-nichts anderes vorsehen. *
+und die Aufsicht einer andern als der Bau- und Verkehrsdirektion unterstellt
+sind, wenden diese Direktionen das Wasserbaugesetz und diese Verordnung
+sinngemäss an, soweit die andern Gesetze (Art. 4 Abs. 1 WBG 3)) nichts anderes vorsehen. *
 Art. 2a *
 Zuständigkeiten
 1
-Innerhalb der Bau-, Verkehrs- und Energiedirektion ist das Amt für Wasser
-und Abfall für die Wasserstandsregulierung gemäss Artikel 4 Absatz 3 WBG
-und für die Wasserbaupflicht an den Gewässern der I. und II. Juragewässerkorrektion zuständig. *
+Innerhalb der Bau- und Verkehrsdirektion ist das Amt für Wasser und Abfall
+für die Wasserstandsregulierung gemäss Artikel 4 Absatz 3 WBG und für die
+Wasserbaupflicht an den Gewässern der I. und II. Juragewässerkorrektion zuständig. *
 2
 
-Das Tiefbauamt ist für alle übrigen Wasserbauaufgaben der Bau-, Verkehrsund Energiedirektion zuständig, namentlich: *
+Das Tiefbauamt ist für alle übrigen Wasserbauaufgaben der Bau- und Verkehrsdirektion zuständig, namentlich: *
 a
-b*
-
-1)
 
 es genehmigt die Reglemente der Gemeindeverbände (Art. 11 Abs. 2
 WBG),
-es entscheidet über die Anordnung des Zusammenschlusses zu einem
+b * es entscheidet über die Anordnung des Zusammenschlusses zu einem
 Gemeindeverband, die Entlassung einzelner Gemeinden oder Schwellenkorporationen aus dem Gemeindeverband und die Auflösung des
 Gemeindeverbandes (Art. 11a WBG),
+1)
 
 BSG 751.11
 BSG 751.11
@@ -98,8 +97,7 @@ p * es übt die Wasserbaupolizei aus (Art. 47 WBG),
 q* …
 r * es erteilt Konzessionen oder Bewilligungen nach Artikel 49 WBG.
 3
-Das Fischereiinspektorat und die Abteilung Naturförderung sind die nach Artikel 20 Absatz 2 Buchstabe b des Wasserbaugesetzes zuständigen Stellen der
-Volkswirtschaftsdirektion. *
+Das Fischereiinspektorat und die Abteilung Naturförderung sind die nach Artikel 20 Absatz 2 Buchstabe b WBG zuständigen Stellen der Wirtschafts-, Energie- und Umweltdirektion. *
 Art. 2b *
 Gewässer mit erhöhtem Koordinationsbedarf
 1
@@ -155,7 +153,7 @@ WBG) *
 1
 Punktuelle Erneuerungsarbeiten an Wasserbauwerken, wie die Sanierung
 von Uferanrissen, das Reparieren schadhafter Stellen (Ersetzen von Blocksteinen, Auswechseln von Längshölzern, Ausbessern von Ufermauern und ähnliches), Unterfangungen und die naturnähere Gestaltung sind grundsätzlich von
-geringem Ausmass im Sinne von Artikel 6 Absatz 3 Buchstabe b des Wasserbaugesetzes1).
+geringem Ausmass im Sinne von Artikel 6 Absatz 3 Buchstabe b des Wasserbaugesetzes4).
 2
 
 Als Wasserbauwerk im Sinne von Absatz 1 gilt der Uferabschnitt, der gleichartig verbaut ist. Als gleichartig gelten jeweils unter sich alle Arten von Betonmauern, Pflästerungen, Uferrollierungen, Blocksatz oder kombinierten Verbauungen (Block und Holz mit Bestockung, Lebendverbau) und dergleichen.
@@ -166,7 +164,7 @@ Zeitlich und sachlich zusammenhängende Erneuerungsarbeiten sind als Einheit zu 
 
 Die Erneuerungsarbeiten gelten jedoch nicht mehr als gering, wenn der Aufwand dafür mehr als ein Viertel der Kosten des vollen Ersatzes des Wasserbauwerkes beträgt.
 
-1)
+4)
 
 BSG 751.11
 
@@ -182,7 +180,7 @@ beeinträchtigt ist.
 Art. 5
 2 Weiterer Unterhalt *
 1
-Vorkehren im Sinne von Artikel 6 Absatz 2 und 3 des Wasserbaugesetzes 1)
+Vorkehren im Sinne von Artikel 6 Absatz 2 und 3 des Wasserbaugesetzes 5)
 sind beispielsweise auch das Einhicken der Ufergehölze, das Einhängen von
 Rauhbäumen, das Ausbessern kleiner Uferanrisse, das Erstellen kleiner Blockrampen oder das Errichten einzelner Tromholzschwellen, Block- oder Holzüberfälle, sofern die Arbeiten auf naturnahe Art und Weise ausgeführt werden
 und die Fischwanderung nicht beeinträchtigt wird.
@@ -215,7 +213,7 @@ Für die Bergung und Entsorgung von Schwemmholz aus Häfen sind die Hafenbetreib
 
 Für die Bergung und Entsorgung von gestrandetem Schwemmholz in kantonalen Naturschutzgebieten ist das Amt für Landwirtschaft und Natur zuständig. *
 
-1)
+5)
 
 BSG 751.11
 
@@ -233,7 +231,7 @@ Massnahmen von geringer wasserbaulicher Bedeutung (Art. 20
 Abs. 2 WBG)
 1
 Zu den Massnahmen von geringer wasserbaulicher Bedeutung im Sinne von
-Artikel 20 Absatz 2 Buchstabe a des Wasserbaugesetzes1) gehören vor allem
+Artikel 20 Absatz 2 Buchstabe a des Wasserbaugesetzes6) gehören vor allem
 a
 b
 
@@ -262,14 +260,14 @@ Art. 10
 2 Mitwirkungsverfahren
 1
 Das Tiefbauamt führt das Mitwirkungsverfahren in sinngemässer Anwendung
-von Artikel 58 des Baugesetzes2) durch.
+von Artikel 58 des Baugesetzes7) durch.
 Art. 11
 3 Beschluss
 1
-Nach Bereinigung des Entwurfs durch das Tiefbauamt führt die Bau-, Verkehrs- und Energiedirektion das Mitberichtsverfahren unter den Direktionen
-durch und stellt dem Regierungsrat Antrag. *
-1)
-2)
+Nach Bereinigung des Entwurfs durch das Tiefbauamt führt die Bau- und Verkehrsdirektion das Mitberichtsverfahren unter den Direktionen durch und stellt
+dem Regierungsrat Antrag. *
+6)
+7)
 
 BSG 751.11
 BSG 721.0
@@ -291,9 +289,8 @@ Art. 13
 2 Änderung im Zusammenhang mit einem Wasserbauprojekt
 1
 Wird ein Wasserbauplan oder eine Wasserbaubewilligung, die dem Gewässerrichtplan nicht entspricht (Art. 25 Abs. 5 und Art. 30 Abs. 1 Bst. b WBG)
-rechtskräftig, stellt die Bau-, Verkehrs- und Energiedirektion dem Regierungsrat
-Antrag, den Gewässerrichtplan anzupassen. Auf das Mitwirkungsverfahren
-wird verzichtet. *
+rechtskräftig, stellt die Bau- und Verkehrsdirektion dem Regierungsrat Antrag,
+den Gewässerrichtplan anzupassen. Auf das Mitwirkungsverfahren wird verzichtet. *
 
 3.2 Wasserbauplan- und Wasserbaubewilligungsverfahren *
 Art. 14
@@ -305,7 +302,7 @@ Für die Beurteilung eines Wasserbauplans sind mindestens folgende Unterlagen er
 a
 
 technischer Bericht mit Nachweis des Bedürfnisses im Sinne von Artikel 7
-Absatz 1 des Wasserbaugesetzes1);
+Absatz 1 des Wasserbaugesetzes8);
 b
 Kostenvoranschlag;
 c * Übersichtsplan;
@@ -326,7 +323,7 @@ der Bericht über die Umweltverträglichkeit, wo er bundesrechtlich vorgeschrieb
 Bei der Kombination eines generellen Projekts mit Ausführungsprojekten sind
 die Teile, die ohne Wasserbaubewilligungsverfahren ausgeführt werden sollen,
 deutlich zu bezeichnen.
-1)
+8)
 
 BSG 751.11
 
@@ -349,11 +346,7 @@ Art. 16
 3 Form und Inhalt
 1
 Form und Inhalt der Unterlagen richten sich nach den Wegleitungen und Weisungen des Tiefbauamtes.
-Art. 17 *
-
-…
-
-Art. 18 *
+Art. 17–18 *
 
 …
 
@@ -364,7 +357,7 @@ Im Wasserbaubewilligungsverfahren sind mindestens folgende Unterlagen erforderli
 a
 
 technischer Bericht mit Nachweis des Bedürfnisses im Sinne von Artikel 7
-Absatz 1 des Wasserbaugesetzes1);
+Absatz 1 des Wasserbaugesetzes9);
 b
 Kostenvoranschlag;
 c * Übersichtsplan;
@@ -378,11 +371,11 @@ Normalprofile.
 Artikel 14 Absatz 4, 15 und 16 sind anwendbar. Bei Bedarf kann das Tiefbauamt auch Längen- und Querprofile oder eine Fotodokumentation über die bestehenden Verhältnisse verlangen.
 4
 
-Für das Verfahren gilt Artikel 31 des Wasserbaugesetzes 2). Artikel 17 Absatz 2
-und Artikel 18 dieser Verordnung sind sinngemäss anwendbar.
+Für das Verfahren gilt Artikel 31 des Wasserbaugesetzes 10). Artikel 17 Absatz
+2 und Artikel 18 dieser Verordnung sind sinngemäss anwendbar.
 
-1)
-2)
+9)
+10)
 
 BSG 751.11
 BSG 751.11
@@ -394,7 +387,7 @@ BSG 751.11
 3.3 Anforderungen an die Projekt- und Ausführungsgenauigkeit
 Art. 20
 1
-Im detaillierten Projekt (Art. 26 Abs. 1 WBG 2)) ist die örtliche Lage einer
+Im detaillierten Projekt (Art. 26 Abs. 1 WBG11)) ist die örtliche Lage einer
 Wasserbaumassnahme an einem Fliessgewässer so genau wie möglich anzugeben. Die ohne Änderung der Bewilligung oder des Wasserbauplans zulässigen Abweichungen bei der Ausführung betragen
 a
 
@@ -404,8 +397,7 @@ b
 innerhalb des Siedlungsbereiches: in der Längsrichtung ±5 Meter, quer
 zum Gewässer ±1 Meter.
 2
-Im generellen Projekt (Art. 26 Abs. 2 WBG 3)) genügt die Angabe des Bereichs,
-in welchem die Massnahme vorgesehen ist.
+Im generellen Projekt (Art. 26 Abs. 2 WBG 12)) genügt die Angabe des Bereichs, in welchem die Massnahme vorgesehen ist.
 3
 
 Bei stehenden Gewässern muss auch im detaillierten Projekt nur der Bereich
@@ -428,12 +420,13 @@ Die Unterhaltsanzeige erfolgt auf dem Formular des Tiefbauamtes mindestens 30 Ta
 eingereicht.
 2
 
+Sie umfasst
+
 a
 b
-2)
-3)
+11)
+12)
 
-Sie umfasst
 den Situations- oder Übersichtsplan;
 das Normalprofil (Skizzen oder Normblätter genügen);
 BSG 751.11
@@ -475,7 +468,7 @@ weiter. *
 Art. 23
 Materielle Prüfung
 1
-Für die materielle Prüfung gilt Artikel 35 Absatz 4 des Wasserbaugesetzes 1).
+Für die materielle Prüfung gilt Artikel 35 Absatz 4 des Wasserbaugesetzes13).
 2
 
 Das Tiefbauamt prüft zusätzlich, ob die angezeigten Arbeiten den Handlungsgrundsätzen von Artikel 15 des Wasserbaugesetzes und dem Gewässerrichtplan entsprechen.
@@ -488,15 +481,11 @@ Ergebnis der Prüfung nach Artikel 23. *
 
 Die Orientierung bewirkt keine Beitragsansprüche. *
 
-3
+3–4
 
 …*
 
-4
-
-…*
-
-1)
+13)
 
 BSG 751.11
 
@@ -518,20 +507,20 @@ Das Tiefbauamt legt das Projekt zusammen mit dem Mitwirkungsbericht in jeder Gem
 öffentlich auf und publiziert die Auflage mit dem Hinweis auf das Recht zur Einsprache.
 2
 
-Für das Recht zur Einsprache und für die Form der Einsprache gelten die Absätze 2 und 3 des Artikels 24 des Wasserbaugesetzes1).
+Für das Recht zur Einsprache und für die Form der Einsprache gelten die Absätze 2 und 3 des Artikels 24 des Wasserbaugesetzes14).
 3
 
 Der Regierungsstatthalter führt die Einigungsverhandlung in Gegenwart einer
-Vertretung des Tiefbauamtes. Mit dem Protokoll und mit seinem Bericht leitet er
-die Vorlage an das Tiefbauamt.
+Vertretung des Tiefbauamtes. Mit dem Protokoll und mit seinem Bericht leitet
+er die Vorlage an das Tiefbauamt.
 Art. 27
 Beschluss und Wirkung
 1
-Auf Antrag des Tiefbauamtes beschliesst die Bau-, Verkehrs- und Energiedirektion den kantonalen Wasserbauplan, wenn er recht- und zweckmässig ist
-und im öffentlichen Interesse liegt. *
+Auf Antrag des Tiefbauamtes beschliesst die Bau- und Verkehrsdirektion den
+kantonalen Wasserbauplan, wenn er recht- und zweckmässig ist und im öffentlichen Interesse liegt. *
 2
 
-Die Absätze 5 und 6 des Artikels 25 des Wasserbaugesetzes 2) sind anwendbar.
+Die Absätze 5 und 6 des Artikels 25 des Wasserbaugesetzes 15) sind anwendbar.
 3
 
 Für die Wirkungen gilt Artikel 26 des Wasserbaugesetzes sinngemäss.
@@ -540,12 +529,11 @@ Für die Wirkungen gilt Artikel 26 des Wasserbaugesetzes sinngemäss.
 Art. 28
 Anwendbares Verfahren im Falle von Art. 9 Abs. 3 WBG
 1
-Wo der Kanton selbst die Wasserbaupflicht trägt, erlässt die Bau-, Verkehrsund Energiedirektion für Wasserbauprojekte den kantonalen Wasserbauplan.
-Artikel 4 Absatz 1 WBG bleibt vorbehalten. Liegt Gefahr im Verzug, kann die
-Bau-, Verkehrs- und Energiedirektion das beschleunigte Verfahren nach Artikel
-27 WBG anordnen. *
-1)
-2)
+Wo der Kanton selbst die Wasserbaupflicht trägt, erlässt die Bau- und Verkehrsdirektion für Wasserbauprojekte den kantonalen Wasserbauplan. Artikel 4
+Absatz 1 WBG bleibt vorbehalten. Liegt Gefahr im Verzug, kann die Bau- und
+Verkehrsdirektion das beschleunigte Verfahren nach Artikel 27 WBG anordnen. *
+14)
+15)
 
 BSG 751.11
 BSG 751.11
@@ -557,8 +545,7 @@ BSG 751.11
 2
 
 Wenn gemäss Artikel 20 Absatz 2 WBG eine Wasserbaubewilligung genügt,
-erarbeitet das Tiefbauamt oder das Amt für Wasser und Abfall das Projekt. Artikel 31 WBG ist sinngemäss anwendbar. Bewilligungsbehörde ist in diesem Falle die kantonale Bau-, Verkehrs- und Energiedirektion. Liegt Gefahr im Verzug,
-kann sie das beschleunigte Verfahren nach Artikel 31 Absatz 5 WBG anordnen. *
+erarbeitet das Tiefbauamt oder das Amt für Wasser und Abfall das Projekt. Artikel 31 WBG ist sinngemäss anwendbar. Bewilligungsbehörde ist in diesem Falle die Bau- und Verkehrsdirektion. Liegt Gefahr im Verzug, kann sie das beschleunigte Verfahren nach Artikel 31 Absatz 5 WBG anordnen. *
 3
 
 Wo der Kanton an der Aare wasserbaupflichtig ist, erarbeitet das Tiefbauamt
@@ -566,16 +553,14 @@ ein Unterhaltskonzept für den planbaren Gewässerunterhalt. *
 4
 
 Der Gewässerunterhalt wird vom Tiefbauamt beziehungsweise vom Amt für
-Wasser und Abfall in Absprache mit den übrigen betroffenen kantonalen Stellen
-durchgeführt.
+Wasser und Abfall in Absprache mit den übrigen betroffenen kantonalen Stellen durchgeführt.
 Art. 28a *
 
 Wasserbaupflicht des Kantons betreffend Kantonsstrassen (Art. 9
 Abs. 3 Bst. a WBG) *
 1
 Wo die Strasse entlang einem Gewässer führt, übernimmt der Kanton die
-Kosten für Gewässerunterhalt und Wasserbau am strassenseitigen Ufer, soweit
-dies für den Schutz der Kantonsstrasse notwendig ist (Objektschutz). *
+Kosten für Gewässerunterhalt und Wasserbau am strassenseitigen Ufer, soweit dies für den Schutz der Kantonsstrasse notwendig ist (Objektschutz). *
 2
 
 Eine Kostenübernahme für Gewässerunterhalt und Wasserbau am gegenüberliegenden Ufer ist ausnahmsweise möglich, sofern der Schutz der
@@ -618,11 +603,9 @@ Begleitmassnahmen können Ausnahmen gewährt werden. *
 
 Zu keinem Beitrag berechtigen insbesondere *
 
-a*
-b*
-
-Leistungen des eigenen Büro- und Aufsichtspersonals,
-Verwaltungskosten, wie Sitzungsgelder, Entschädigungen für Besichtigungen, Aufwendungen für die Erarbeitung der Anträge und Gesuche, Auslagen für Büro und Büromaterialien, Porti, Telefonspesen und ähnliches,
+a * Leistungen des eigenen Büro- und Aufsichtspersonals,
+b * Verwaltungskosten, wie Sitzungsgelder, Entschädigungen für Besichtigungen, Aufwendungen für die Erarbeitung der Anträge und Gesuche,
+Auslagen für Büro und Büromaterialien, Porti, Telefonspesen und ähnliches,
 c * Kosten für Zinsendienst,
 d * Versicherungsprämien,
 e * Aufwendungen für die Anschaffung von beweglichem Inventar,
@@ -645,16 +628,16 @@ sind;
 b
 Wasserbauwerke, die ohne Plangenehmigung, Wasserbaubewilligung
 oder besondere Bewilligung angefangen oder erstellt worden sind; Artikel
-20 Absatz 3 und Artikel 33 des Wasserbaugesetzes1) bleiben vorbehalten;
+20 Absatz 3 und Artikel 33 des Wasserbaugesetzes 16) bleiben vorbehalten;
 c
 Gewässerunterhaltsmassnahmen, die in wesentlicher Abweichung von
 der Unterhaltsanzeige oder ohne besondere Bewilligung ausgeführt worden sind.
 Die nachträgliche Bewilligung oder Genehmigung bleibt vorbehalten.
 7
 
-1)
-
 …*
+
+16)
 
 BSG 751.11
 
@@ -676,8 +659,7 @@ leisten. *
 Art. 31
 Periodische Prüfung
 1
-Die Bau-, Verkehrs- und Energiedirektion überprüft alle vier Jahre, ob die
-durchschnittlichen Beitragssätze des Wasserbaugesetzes 1) eingehalten werden. *
+Die Bau- und Verkehrsdirektion überprüft alle vier Jahre, ob die durchschnittlichen Beitragssätze des Wasserbaugesetzes17) eingehalten werden. *
 
 4.2 Beiträge des Kantons an den Unterhalt *
 Art. 32
@@ -685,18 +667,14 @@ Wesentlicher Unterhalt
 1
 Der Unterhalt im Sinne von Artikel 6 WBG und den Artikeln 4 und 5 gilt als
 wesentlich, wenn er *
-a*
-b*
-
-pro Unterhaltsanzeige zu einer Subvention berechtigende Bruttokosten
+a * pro Unterhaltsanzeige zu einer Subvention berechtigende Bruttokosten
 von mehr als 8000 Franken verursacht und
-notwendig ist, um
+b * notwendig ist, um
 1. das Durchflussvermögen des Gewässers zu gewährleisten,
 2. die Stabilität des Gewässerbettes oder die Funktionstüchtigkeit der
 Wasserbauwerke zu erhalten,
 3. das Gewässer naturnäher zu gestalten,
 4. den Uferweg zu erhalten, falls dieser ausschliesslich dem Gewässerunterhalt dient.
-
 Art. 33 *
 
 …
@@ -707,11 +685,13 @@ Die Kosten für den laufenden Unterhalt des Kanalnetzes der I. und II. Juragewä
 a*
 b*
 c*
-1)
+d*
+17)
 
 Arbeitsaufwand,
 Betriebskosten,
 Drittkosten,
+kalkulatorischen Kosten sowie
 
 BSG 751.11
 
@@ -719,13 +699,8 @@ BSG 751.11
 
 14
 
-d*
-e*
-
-kalkulatorischen Kosten sowie
-demjenigen Anteil an den Administrations- und Verwaltungskosten der
-Bau,- Verkehrs- und Energiedirektion, der durch den laufenden Unterhalt
-des Kanalnetzes der I. und II. Juragewässerkorrektion verursacht wird.
+e * demjenigen Anteil an den Administrations- und Verwaltungskosten der
+Bau- und Verkehrsdirektion, der durch den laufenden Unterhalt des Kanalnetzes der I. und II. Juragewässerkorrektion verursacht wird.
 2
 Der Kostenanteil der einzelnen Gemeinden im Einsatzgebiet «Binnenkanalnetz Grosses Moos und Binnenkanal/Sägibach» der I. Juragewässerkorrektion
 richtet sich zu einem Viertel nach der Einwohnerzahl der anstossenden
@@ -740,11 +715,10 @@ drei Vierteln nach der Anstosslänge und dem Nutzen gemäss Tabelle B im Anhang 
 
 Für die Einwohnerzahl ist jeweils die neuste, auf dem Portal des Kantons
 Bern publizierte Statistik über die Wohnbevölkerung nach dem Gesetz vom 27.
-November 2000 über den Finanz- und Lastenausgleich (FILAG) ) massgebend. *
+November 2000 über den Finanz- und Lastenausgleich (FILAG)18) massgebend. *
 5
 
-Die Gemeinden leisten jährlich einen Akontobeitrag in der Höhe der budgetierten Unterhaltskosten. Die Abrechnung aufgrund der effektiven Kosten erfolgt
-im zweiten Quartal des darauffolgenden Jahres durch Verfügung der Bau-, Verkehrs- und Energiedirektion. *
+Die Gemeinden leisten jährlich einen Akontobeitrag in der Höhe der budgetierten Unterhaltskosten. Die Abrechnung aufgrund der effektiven Kosten erfolgt im zweiten Quartal des darauffolgenden Jahres durch Verfügung der Bauund Verkehrsdirektion. *
 
 4.3 Entschädigung in Überflutungsgebieten
 Art. 34
@@ -755,10 +729,12 @@ nachweislich eine Vermögenseinbusse entsteht, wird dafür eine einmalige
 angemessene Entschädigung ausgerichtet.
 2
 
-1)
+Die Vorschriften des Enteignungsgesetzes19) bleiben vorbehalten.
 
-Die Vorschriften des Enteignungsgesetzes1) bleiben vorbehalten.
+18)
+19)
 
+BSG 631.1
 BSG 711.0
 
 15
@@ -774,8 +750,8 @@ des ursprünglichen Zustandes. Sie erfolgt zusammen mit der Festsetzung der
 Beiträge an höhere Versicherungsprämien. *
 2
 
-Die Schadenregulierung ist Sache der Bau-, Verkehrs- und Energiedirektion
-oder eines von ihr beauftragten Dritten. *
+Die Schadenregulierung ist Sache der Bau- und Verkehrsdirektion oder eines
+von ihr beauftragten Dritten. *
 3
 
 Der Geschädigte meldet eine Überflutung so rechtzeitig dem Tiefbauamt oder
@@ -790,7 +766,7 @@ Art. 36 *
 …
 
 4.4 Beiträge des Kantons an die übrigen Wasserbaukosten (Art. 36 Bst.
-a, d, e, f und g und Art. 40 WBG2)) *
+a, d, e, f und g und Art. 40 WBG20)) *
 Art. 37 *
 
 …
@@ -810,7 +786,7 @@ Wasserbaupolizei
 Wo kein Gewässerraum ausgeschieden ist, sind Gesuche für Bauten und Anlagen innerhalb von 15 Metern ab Mittelwasserlinie bzw. bei eingedolten
 Gewässern innerhalb von 15 Metern ab Mittelachse dem Tiefbauamt vorzulegen. Das Tiefbauamt entscheidet, ob eine Wasserbaupolizeibewilligung nach
 Artikel 48 WBG nötig ist.
-2)
+20)
 
 BSG 751.11
 
@@ -820,8 +796,7 @@ BSG 751.11
 
 Art. 39a * 2 Bewilligungsvoraussetzungen nach Artikel 48 Absatz 3 WBG
 1
-Das Gewässer, der Gewässerunterhalt und der Wasserbau sind insbesondere
-beeinträchtigt, wenn
+Das Gewässer, der Gewässerunterhalt und der Wasserbau sind insbesondere beeinträchtigt, wenn
 a
 b
 c
@@ -845,7 +820,7 @@ Art. 40
 3 Kiesentnahmen *
 1
 Für die Erteilung einer Konzession oder einer wasserbaupolizeilichen Bewilligung für die Kiesentnahme gelten vorab die Voraussetzungen von Artikel 49
-des Wasserbaugesetzes1).
+des Wasserbaugesetzes21).
 2
 
 Eine Konzession darf im Unterschied zur Bewilligung nur dann erteilt werden,
@@ -865,7 +840,7 @@ Bewilligung mit andern Bedingungen oder Auflagen versehen oder befristen.
 
 Art. 41 *
 
-1)
+21)
 
 BSG 751.11
 
@@ -883,7 +858,7 @@ Entwurf der Reglemente, des Perimeters und des Mitgliederverzeichnisses
 1
 Der Gemeinderat arbeitet Entwürfe für das Gemeindereglement (Organisationsreglement oder sonst ein Reglement), das Korporationsreglement und den
 Perimeterplan des einzubeziehenden Grundeigentums aus und erstellt ein Verzeichnis der Eigentümer der betroffenen Grundstücke (Art. 655 Abs. 2 Ziff. 1
-bis 3 ZGB2)).
+bis 3 ZGB22)).
 2
 
 Im Gemeindereglement wird festgelegt, welche Gewässer die Korporation zu
@@ -920,7 +895,7 @@ Einspracheverfahren
 Der Gemeinderat lässt die Reglementsentwürfe sowie die Entwürfe des Perimeterplans und des Mitgliederverzeichnisses während 30 Tagen mit Hinweis
 auf die Einsprachebefugnis öffentlich auflegen.
 
-2)
+22)
 
 SR 210
 
@@ -936,9 +911,7 @@ auf der Gemeindeschreiberei hinterlegt haben, sind schriftlich zu benachrichtige
 
 Zur Einsprache berechtigt sind
 
-a*
-
-die Behörden des Kantons und der Gemeinden und die Organe von
+a * die Behörden des Kantons und der Gemeinden und die Organe von
 Gemeindeverbindungen und Schwellenkorporationen zur Wahrung der ihnen anvertrauten öffentlichen Interessen;
 b * wer besonders berührt und in schutzwürdigen Interessen betroffen ist.
 4
@@ -947,19 +920,18 @@ Gemeindeverwaltung einzureichen.
 5
 
 Einspracheverhandlungen sind in Gemeinden mit Grossem Gemeinderat oder
-Stadtrat vor der Beratung der Vorlagen in diesem Rat, in den übrigen Gemein den vor der Gemeindeabstimmung abzuhalten.
+Stadtrat vor der Beratung der Vorlagen in diesem Rat, in den übrigen Gemeinden vor der Gemeindeabstimmung abzuhalten.
 Art. 45
 Beschlussfassung durch die Stimmberechtigten
 1
 Die Regelung im Gemeindereglement gemäss Artikel 42 Absatz 2 ist den
-Stimmberechtigten zur Abstimmung zu unterbreiten. Für die Orientierung gelten die Vorschriften der Gemeindeverordnung1).
+Stimmberechtigten zur Abstimmung zu unterbreiten. Für die Orientierung gelten die Vorschriften der Gemeindeverordnung23).
 Art. 46
 
 Genehmigung des Gemeindereglementes und des Perimeterplans
 1
 Der Gemeinderat reicht das Gemeindereglement und den Entwurf des Perimeterplans und des Mitgliederverzeichnisses mit den Einsprachen und seinen
-Anträgen bei der Bau-, Verkehrs- und Energiedirektion zur Genehmigung zur
-Genehmigung durch das Tiefbauamt ein. Er legt den Entwurf des Korporationsreglementes bei. *
+Anträgen bei der Bau- und Verkehrsdirektion zur Genehmigung zur Genehmigung durch das Tiefbauamt ein. Er legt den Entwurf des Korporationsreglementes bei. *
 2
 
 Die Gemeinde überweist eine Kopie dieser Unterlagen an das Regierungsstatthalteramt. *
@@ -968,9 +940,9 @@ Die Gemeinde überweist eine Kopie dieser Unterlagen an das Regierungsstatthalte
 Das Tiefbauamt überprüft das Gemeindereglement und den Entwurf des Perimeterplans auf ihre Recht- und Zweckmässigkeit und bereinigt das Mitgliederverzeichnis. Es hört dabei das Amt für Gemeinden und Raumordnung an. *
 4
 
-Das Tiefbauamt kann nach Anhörung des Gemeinderates und der betroffenen
-Grundeigentümer gesetzwidrige oder unzweckmässige Regelungen im Genehmigungsbeschluss ändern. *
-1)
+Das Tiefbauamt kann nach Anhörung des Gemeinderates und der betroffenen Grundeigentümer gesetzwidrige oder unzweckmässige Regelungen im
+Genehmigungsbeschluss ändern. *
+23)
 
 BSG 170.111
 
@@ -1028,7 +1000,7 @@ Art. 50
 Wirkung
 1
 Mit der Genehmigung ihres Reglementes erwirbt die Schwellenkorporation
-die Rechtspersönlichkeit. Sie steht unter den Bestimmungen des Gemeindegesetzes1). Die Organe werden jedoch nicht vereidigt.
+die Rechtspersönlichkeit. Sie steht unter den Bestimmungen des Gemeindegesetzes24). Die Organe werden jedoch nicht vereidigt.
 2
 
 Die Erfüllungspflicht für die übertragenen Wasserbauaufgaben geht mit der
@@ -1047,7 +1019,7 @@ nach der Genehmigung von der Schwellenkorporation übernommen, so werden die Han
 Art. 52
 1
 Für die Änderung des Gemeindereglementes, des Korporationsreglementes
-oder des Perimeters gilt die Gemeindeverordnung 2), soweit das Wasserbaugesetz3) oder diese Verordnung nichts anderes bestimmen.
+oder des Perimeters gilt die Gemeindeverordnung25), soweit das Wasserbaugesetz26) oder diese Verordnung nichts anderes bestimmen.
 2
 
 Eine Änderung der betreuten Gewässerstrecken oder der von der Korporation
@@ -1065,14 +1037,15 @@ Die Änderungen unterliegen der Genehmigung durch das Tiefbauamt. Diese
 hört das Amt für Gemeinden und Raumordnung an. *
 5
 
-1)
-2)
-3)
-
 …*
+
+24)
+
 BSG 170.11
 BSG 170.111
+26)
 BSG 751.11
+25)
 
 21
 
@@ -1087,13 +1060,11 @@ ein Jahr vor der geplanten Auflösungsversammlung dem Gemeinderat und
 dem Tiefbauamt an.
 2
 
-Ist der Gemeinderat der Ansicht, die Auflösung erfolge zur Unzeit, und können
-sich der Gemeinderat und die Korporation über den Auflösungszeitpunkt nicht
-einigen, so kann die Gemeinde innerhalb von 60 Tagen seit der Ankündigung
-gemäss Absatz 1 beim Tiefbauamt beantragen, es habe verbindlich festzulegen, auf welchen Zeitpunkt die Auflösung zulässig sei.
+Ist der Gemeinderat der Ansicht, die Auflösung erfolge zur Unzeit, und können sich der Gemeinderat und die Korporation über den Auflösungszeitpunkt
+nicht einigen, so kann die Gemeinde innerhalb von 60 Tagen seit der Ankündigung gemäss Absatz 1 beim Tiefbauamt beantragen, es habe verbindlich festzulegen, auf welchen Zeitpunkt die Auflösung zulässig sei.
 3
 
-Die Korporation kann vom Tiefbauamt nicht verpflichtet werden, die Wasserbauaufgaben gegen ihren Willen länger zu erfüllen, als dies für eine zweckmässige Übergangsregelung erforderlich ist. Das Tiefbauamt kann im Entscheid über den Zeitpunkt der Auflösung auch über Art und Weise der Fertigstellung angefangener Wasserbauwerke entscheiden. Der Entscheid des Tiefbauamtes kann gemäss Artikel 51 Absatz 2 WBG1) angefochten werden. *
+Die Korporation kann vom Tiefbauamt nicht verpflichtet werden, die Wasserbauaufgaben gegen ihren Willen länger zu erfüllen, als dies für eine zweckmässige Übergangsregelung erforderlich ist. Das Tiefbauamt kann im Entscheid über den Zeitpunkt der Auflösung auch über Art und Weise der Fertigstellung angefangener Wasserbauwerke entscheiden. Der Entscheid des Tiefbauamtes kann gemäss Artikel 51 Absatz 2 WBG27) angefochten werden. *
 4
 
 Die Auflösung ist beschlossen, wenn ihr die Mehrheit der Anwesenden an der
@@ -1116,7 +1087,7 @@ Ergibt sich ein Liquidationsüberschuss und hat die Gemeinde der Korporation
 in den letzten fünf Jahren Beiträge geleistet, die nicht projektgebunden waren,
 so sind die Beiträge der Gemeinde anteilmässig zurückzuerstatten.
 
-1)
+27)
 
 BSG 751.11
 
@@ -1128,9 +1099,9 @@ BSG 751.11
 
 Das verbleibende Vermögen darf nur an die Korporationsmitglieder verteilt
 werden, falls das Korporationsreglement dies vorsieht. Andernfalls geht es an
-die Gemeinde zur Erfüllung ihrer Wasserbauaufgaben an den ehemals der Korporation unterstellten Gewässern. Die Korporation kann es der Gemeinde auch
-zur freien Verfügung überlassen, doch kann sie keine andere Zweckbindung
-vorbehalten.
+die Gemeinde zur Erfüllung ihrer Wasserbauaufgaben an den ehemals der
+Korporation unterstellten Gewässern. Die Korporation kann es der Gemeinde
+auch zur freien Verfügung überlassen, doch kann sie keine andere Zweckbindung vorbehalten.
 
 7 Übergangsbestimmungen
 Art. 56
@@ -1138,7 +1109,7 @@ Art. 56
 Allgemeines
 1 Abschliessende Regelung im Wasserbaugesetz
 1
-Wo das Wasserbaugesetz1) einen Gegenstand abschliessend regelt, sind widersprechende Bestimmungen eines Gemeinde-, Gemeindeverbands- oder
+Wo das Wasserbaugesetz28) einen Gegenstand abschliessend regelt, sind widersprechende Bestimmungen eines Gemeinde-, Gemeindeverbands- oder
 Korporationsreglementes sofort aufgehoben. Das gilt insbesondere für Umfang
 und Träger der Wasserbaupflicht, Planungs- und Handlungsgrundsätze, Verfahren, Vorteilsabgaben und Aufsicht.
 Art. 57
@@ -1157,10 +1128,10 @@ Schwellenkorporationen (Art. 61 WBG)
 1 Grundsatz
 1
 Solange in der Gemeinde und in der Schwellenkorporation nichts anderes beschlossen wird, gilt die Erfüllung der Wasserbauaufgaben an den Gewässern,
-die unter altem Recht von der Schwellenkorporation betreut wurden, als übertragen im Sinne von Artikel 12 Absatz 2 des Wasserbaugesetzes 2).
+die unter altem Recht von der Schwellenkorporation betreut wurden, als übertragen im Sinne von Artikel 12 Absatz 2 des Wasserbaugesetzes29).
 
-1)
-2)
+28)
+29)
 
 BSG 751.11
 BSG 751.11
@@ -1172,7 +1143,7 @@ BSG 751.11
 Art. 59
 2 Gemeindebeschluss
 1
-Die Gemeinde entscheidet innert eines Jahres seit Inkrafttreten des Wasserbaugesetzes1), ob sie die übrigen Gewässer ebenfalls der Schwellenkorporation übertragen will, oder ob sie die Erfüllung der Wasserbaupflicht teilweise
+Die Gemeinde entscheidet innert eines Jahres seit Inkrafttreten des Wasserbaugesetzes30), ob sie die übrigen Gewässer ebenfalls der Schwellenkorporation übertragen will, oder ob sie die Erfüllung der Wasserbaupflicht teilweise
 oder ganz zurücknehmen will.
 2
 
@@ -1182,7 +1153,7 @@ Art. 60
 3 Anpassung des Korporationsreglementes
 1
 Die Schwellenkorporation passt innert drei Jahren seit Inkrafttreten des
-Wasserbaugesetzes2) die Bestimmungen des Korporationsreglementes über
+Wasserbaugesetzes31) die Bestimmungen des Korporationsreglementes über
 ihre Organisation und die Erhebung ihrer Beiträge den neuen Vorschriften an.
 2
 
@@ -1206,8 +1177,8 @@ Kraft. *
 
 Bern, 15. November 1989
 
-1)
-2)
+30)
+31)
 
 BSG 751.11
 BSG 751.11
@@ -2163,6 +2134,21 @@ Beschluss
 29.10.2014
 29.10.2014
 23.10.2019
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
 28
 Inkrafttreten
@@ -2175,6 +2161,21 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Art. 38
@@ -2186,6 +2187,21 @@ Art. 41
 Anhang 1
 Anhang 5
 Art. 9 Abs. 1
+Art. 2 Abs. 1
+Art. 2a Abs. 1
+Art. 2a Abs. 2
+Art. 2a Abs. 3
+Art. 11 Abs. 1
+Art. 13 Abs. 1
+Art. 27 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 31 Abs. 1
+Art. 33a Abs. 1, e
+Art. 33a Abs. 4
+Art. 33a Abs. 5
+Art. 35 Abs. 2
+Art. 46 Abs. 1
 
 Änderung
 Titel geändert
@@ -2196,6 +2212,21 @@ Titel geändert
 aufgehoben
 aufgehoben
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -2208,6 +2239,21 @@ BAG-Fundstelle
 14-105
 14-105
 19-069
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
 
 29
 
@@ -2221,6 +2267,7 @@ Ingress
 Art. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
+Art. 2 Abs. 1
 Art. 2a
 Art. 2a Abs. 1
 Art. 2a Abs. 1
@@ -2228,6 +2275,8 @@ Art. 2a Abs. 1
 Art. 2a Abs. 1
 Art. 2a Abs. 1
 Art. 2a Abs. 1
+Art. 2a Abs. 1
+Art. 2a Abs. 2
 Art. 2a Abs. 2
 Art. 2a Abs. 2
 Art. 2a Abs. 2
@@ -2245,6 +2294,7 @@ Art. 2a Abs. 2, q
 Art. 2a Abs. 2, r
 Art. 2a Abs. 3
 Art. 2a Abs. 3
+Art. 2a Abs. 3
 Art. 2b
 Art. 2b
 Art. 3
@@ -2253,10 +2303,6 @@ Art. 5
 Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 7 Abs. 5
-Art. 7 Abs. 6
 
 Beschluss
 15.11.1989
@@ -2265,6 +2311,7 @@ Beschluss
 29.10.2014
 24.03.1993
 29.10.2008
+24.06.2020
 24.03.1993
 29.10.1997
 14.01.2004
@@ -2272,9 +2319,11 @@ Beschluss
 29.10.2008
 29.10.2008
 29.10.2014
+24.06.2020
 29.10.1997
 29.10.2008
 29.10.2014
+24.06.2020
 29.10.2014
 29.10.2008
 29.10.2008
@@ -2289,11 +2338,8 @@ Beschluss
 29.10.2008
 29.10.1997
 29.10.2014
+24.06.2020
 24.06.2009
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
@@ -2309,6 +2355,7 @@ Inkrafttreten
 01.01.2015
 01.01.1993
 01.01.2009
+01.08.2020
 01.01.1993
 01.01.1998
 01.01.2004
@@ -2316,9 +2363,11 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2015
+01.08.2020
 01.01.1998
 01.01.2009
 01.01.2015
+01.08.2020
 01.01.2015
 01.01.2009
 01.01.2009
@@ -2333,11 +2382,8 @@ Inkrafttreten
 01.01.2009
 01.01.1998
 01.01.2015
+01.08.2020
 01.09.2009
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2353,14 +2399,17 @@ geändert
 aufgehoben
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2377,6 +2426,7 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2385,10 +2435,6 @@ Titel geändert
 Titel geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 1989 d 409 | f 422
@@ -2397,6 +2443,7 @@ BAG-Fundstelle
 14-105
 1993 d 254 | f 268
 08-122
+20-065
 1993 d 254 | f 268
 97-100
 04-5
@@ -2404,9 +2451,11 @@ BAG-Fundstelle
 08-122
 08-125
 14-105
+20-065
 97-100
 08-122
 14-105
+20-065
 14-105
 08-122
 08-122
@@ -2421,11 +2470,8 @@ BAG-Fundstelle
 08-122
 97-100
 14-105
+20-065
 09-71
-14-105
-14-105
-14-105
-14-105
 14-105
 14-105
 14-105
@@ -2436,6 +2482,10 @@ BAG-Fundstelle
 
 751.111.1
 Element
+Art. 7 Abs. 3
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Art. 7 Abs. 6
 Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 9 Abs. 1
@@ -2445,7 +2495,9 @@ Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 11 Abs. 1
 Art. 11 Abs. 1
+Art. 11 Abs. 1
 Art. 11 Abs. 2
+Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 1
@@ -2475,15 +2527,13 @@ Art. 24 Abs. 2
 Art. 24 Abs. 3
 Art. 24 Abs. 3
 Art. 24 Abs. 4
-Art. 25 Abs. 1
-Art. 27 Abs. 1
-Art. 27 Abs. 1
-Titel 3.6
-Art. 28 Abs. 1
-Art. 28 Abs. 1
 
 30
 Beschluss
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
 24.03.1993
 10.11.1993
 22.10.2003
@@ -2493,10 +2543,12 @@ Beschluss
 22.08.2001
 24.03.1993
 29.10.2008
+24.06.2020
 29.10.2008
 24.03.1993
 29.10.2008
 29.10.2014
+24.06.2020
 22.08.2001
 29.10.2014
 29.10.2014
@@ -2523,14 +2575,12 @@ Beschluss
 18.10.1995
 29.10.2014
 29.10.2014
-29.10.2014
-24.03.1993
-29.10.2008
-22.08.2001
-24.03.1993
-29.10.2008
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.1993
 01.01.1994
 01.01.2004
@@ -2540,10 +2590,12 @@ Inkrafttreten
 01.01.2002
 01.01.1993
 01.01.2009
+01.08.2020
 01.01.2009
 01.01.1993
 01.01.2009
 01.01.2015
+01.08.2020
 01.01.2002
 01.01.2015
 01.01.2015
@@ -2570,14 +2622,14 @@ Inkrafttreten
 01.01.1996
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.1993
-01.01.2009
-01.01.2002
-01.01.1993
-01.01.2009
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2617,14 +2669,12 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+14-105
+14-105
+14-105
+14-105
 1993 d 254 | f 268
 1993 d 682 | f 725
 03-97
@@ -2634,10 +2684,12 @@ BAG-Fundstelle
 01-60
 1993 d 254 | f 268
 08-122
+20-065
 08-122
 1993 d 254 | f 268
 08-122
 14-105
+20-065
 01-60
 14-105
 14-105
@@ -2664,16 +2716,19 @@ BAG-Fundstelle
 95-95 | 95-75
 14-105
 14-105
-14-105
-1993 d 254 | f 268
-08-122
-01-60
-1993 d 254 | f 268
-08-122
 
 31
 Element
+Art. 25 Abs. 1
+Art. 27 Abs. 1
+Art. 27 Abs. 1
+Art. 27 Abs. 1
+Titel 3.6
 Art. 28 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 2
 Art. 28 Abs. 2
 Art. 28 Abs. 2
 Art. 28 Abs. 2
@@ -2707,26 +2762,26 @@ Art. 29a
 Art. 30 Abs. 1
 Art. 31 Abs. 1
 Art. 31 Abs. 1
+Art. 31 Abs. 1
 Titel 4.2
-Art. 32 Abs. 1
-Art. 32 Abs. 1, a
-Art. 32 Abs. 1, b
-Art. 33
-Art. 33
-Art. 33a
-Art. 33a Abs. 1
-Art. 33a Abs. 1, a
-Art. 33a Abs. 1, b
-Art. 33a Abs. 1, c
 
 751.111.1
 Beschluss
 29.10.2014
 24.03.1993
+29.10.2008
+24.06.2020
+22.08.2001
+24.03.1993
+29.10.2008
+29.10.2014
+24.06.2020
+24.03.1993
 18.10.1995
 26.10.2005
 29.10.2008
 29.10.2014
+24.06.2020
 18.10.1995
 26.10.2005
 29.10.2014
@@ -2755,25 +2810,25 @@ Beschluss
 22.08.2001
 24.03.1993
 29.10.2008
+24.06.2020
 22.08.2001
-29.10.2014
-18.10.1995
-18.10.1995
-18.10.1995
-22.08.2001
-26.02.1997
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
 
 Inkrafttreten
 01.01.2015
 01.01.1993
+01.01.2009
+01.08.2020
+01.01.2002
+01.01.1993
+01.01.2009
+01.01.2015
+01.08.2020
+01.01.1993
 01.01.1996
 01.01.2006
 01.01.2009
 01.01.2015
+01.08.2020
 01.01.1996
 01.01.2006
 01.01.2015
@@ -2802,17 +2857,8 @@ Inkrafttreten
 01.01.2002
 01.01.1993
 01.01.2009
+01.08.2020
 01.01.2002
-01.01.2015
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.2002
-01.05.1997
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
 geändert
@@ -2823,6 +2869,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -2851,23 +2906,23 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 14-105
+1993 d 254 | f 268
+08-122
+20-065
+01-60
+1993 d 254 | f 268
+08-122
+14-105
+20-065
 1993 d 254 | f 268
 95-95 | 95-75
 05-129
 08-125
 14-105
+20-065
 95-95 | 95-75
 05-129
 14-105
@@ -2896,27 +2951,32 @@ BAG-Fundstelle
 01-60
 1993 d 254 | f 268
 08-122
+20-065
 01-60
-14-105
-95-95 | 95-75
-95-95 | 95-75
-95-95 | 95-75
-01-60
-97-29
-14-105
-14-105
-14-105
-14-105
 
 751.111.1
 Element
+Art. 32 Abs. 1
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, b
+Art. 33
+Art. 33
+Art. 33a
+Art. 33a Abs. 1
+Art. 33a Abs. 1, a
+Art. 33a Abs. 1, b
+Art. 33a Abs. 1, c
 Art. 33a Abs. 1, d
+Art. 33a Abs. 1, e
 Art. 33a Abs. 1, e
 Art. 33a Abs. 2
 Art. 33a Abs. 3
 Art. 33a Abs. 4
+Art. 33a Abs. 4
+Art. 33a Abs. 5
 Art. 33a Abs. 5
 Art. 35 Abs. 1
+Art. 35 Abs. 2
 Art. 35 Abs. 2
 Art. 35 Abs. 2
 Art. 36
@@ -2937,36 +2997,36 @@ Art. 44 Abs. 3, b
 Art. 46 Abs. 1
 Art. 46 Abs. 1
 Art. 46 Abs. 1
+Art. 46 Abs. 1
 Art. 46 Abs. 2
 Art. 46 Abs. 2
 Art. 46 Abs. 3
-Art. 46 Abs. 4
-Art. 46 Abs. 5
-Art. 46 Abs. 7
-Art. 49 Abs. 1
-Art. 52 Abs. 4
-Art. 52 Abs. 5
-Art. 53 Abs. 3
-Art. 57 Abs. 1
-Art. 57 Abs. 2
-Art. 60 Abs. 2
-Art. 63 Abs. 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 2
 
 32
 Beschluss
 29.10.2014
+18.10.1995
+18.10.1995
+18.10.1995
+22.08.2001
+26.02.1997
 29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
+29.10.2014
+24.06.2020
+29.10.2014
+29.10.2014
+29.10.2014
+24.06.2020
+29.10.2014
+24.06.2020
 22.08.2001
 24.03.1993
 29.10.2008
+24.06.2020
 18.10.1995
 22.08.2001
 22.08.2001
@@ -2985,35 +3045,35 @@ Beschluss
 24.03.1993
 29.10.2008
 14.10.2009
+24.06.2020
 29.10.2008
 14.10.2009
 29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-29.10.2008
-15.12.1993
-18.10.1995
-24.06.2009
-29.10.2014
-18.10.1995
 
 Inkrafttreten
 01.01.2015
+01.01.1996
+01.01.1996
+01.01.1996
+01.01.2002
+01.05.1997
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
+01.08.2020
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2020
+01.01.2015
+01.08.2020
 01.01.2002
 01.01.1993
 01.01.2009
+01.08.2020
 01.01.1996
 01.01.2002
 01.01.2002
@@ -3032,28 +3092,28 @@ Inkrafttreten
 01.01.1993
 01.01.2009
 01.01.2010
+01.08.2020
 01.01.2009
 01.01.2010
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-14.11.1990
-01.01.1996
-01.09.2009
-01.01.2015
-01.01.1996
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3083,31 +3143,31 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-Inhalt geändert
 
 BAG-Fundstelle
 14-105
+95-95 | 95-75
+95-95 | 95-75
+95-95 | 95-75
+01-60
+97-29
 14-105
 14-105
 14-105
 14-105
 14-105
+14-105
+20-065
+14-105
+14-105
+14-105
+20-065
+14-105
+20-065
 01-60
 1993 d 254 | f 268
 08-122
+20-065
 95-95 | 95-75
 01-60
 01-60
@@ -3126,9 +3186,118 @@ BAG-Fundstelle
 1993 d 254 | f 268
 08-122
 09-119
+20-065
 08-122
 09-119
 08-122
+
+33
+Element
+Art. 46 Abs. 4
+Art. 46 Abs. 5
+Art. 46 Abs. 7
+Art. 49 Abs. 1
+Art. 52 Abs. 4
+Art. 52 Abs. 5
+Art. 53 Abs. 3
+Art. 57 Abs. 1
+Art. 57 Abs. 2
+Art. 60 Abs. 2
+Art. 63 Abs. 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 4
+Anhang 4
+Anhang 5
+Anhang 5
+Anhang 5
+Anhang 5
+
+751.111.1
+Beschluss
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+29.10.2008
+15.12.1993
+18.10.1995
+24.06.2009
+29.10.2014
+18.10.1995
+22.08.2001
+22.08.2001
+14.11.1990
+15.12.1993
+22.02.1995
+26.02.1997
+14.01.2005
+07.11.2012
+29.10.2014
+
+Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+14.11.1990
+01.01.1996
+01.09.2009
+01.01.2015
+01.01.1996
+01.01.2002
+01.01.2002
+22.12.1990
+14.11.1990
+01.05.1995
+01.05.1997
+01.01.2004
+01.01.2013
+01.01.2015
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+aufgehoben
+aufgehoben
+eingefügt
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
 08-122
 08-122
 08-122
@@ -3144,54 +3313,6 @@ BAG-Fundstelle
 09-71
 14-105
 95-95 | 95-75
-
-33
-Element
-Anhang 2
-Anhang 3
-Anhang 4
-Anhang 4
-Anhang 4
-Anhang 5
-Anhang 5
-Anhang 5
-Anhang 5
-
-751.111.1
-Beschluss
-22.08.2001
-22.08.2001
-14.11.1990
-15.12.1993
-22.02.1995
-26.02.1997
-14.01.2005
-07.11.2012
-29.10.2014
-
-Inkrafttreten
-01.01.2002
-01.01.2002
-22.12.1990
-14.11.1990
-01.05.1995
-01.05.1997
-01.01.2004
-01.01.2013
-01.01.2015
-
-Änderung
-aufgehoben
-aufgehoben
-eingefügt
-Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-BAG-Fundstelle
 01-60
 01-60
 1990 d 475 | f 491
