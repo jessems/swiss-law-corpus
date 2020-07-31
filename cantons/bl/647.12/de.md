@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2019-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/2582/show_as_json"
+version: "2020-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/2700/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Schulleitung und die Schulsekretariate \*
 
-Vom 13.05.2003 (Stand 01.08.2019)
+Vom 13.05.2003 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -202,8 +202,9 @@ beschliesst:
 
 <sup>1</sup> Den Schulen der Sekundarstufe II stehen für Schulleitungsaufgaben folgende Stellenprozente zur Verfügung:
 
-- a. Berufsfachschulen Liestal, Münchenstein und Muttenz
-- b. Berufsfachschule Muttenz für die Führung der Kantonalen Techniker / innenschule für Informatik (KTSI)
+- a. \* Berufsfachschulen für Gesundheit Münchenstein
+- a<sup>bis</sup>. \* Berufsbildungszentrum Baselland
+- b. \* Berufsbildungszentrum Baselland für die Führung der Höheren Fachschule für Informations- und Kommunikationstechnologie (hf ict)
 - c. Gymnasien Muttenz, Münchenstein, Oberwil
 - d. Gymnasium Liestal
 - e. Gymnasium Laufental-Thierstein
@@ -516,6 +517,9 @@ GS 34.1027
 | 04.04.2017 | 01.08.2017 | § 32d Abs. 2 | aufgehoben | GS 2017.025 |
 | 04.04.2017 | 01.08.2017 | § 32d Abs. 3 | aufgehoben | GS 2017.025 |
 | 04.04.2017 | 01.08.2017 | § 32d Abs. 4 | aufgehoben | GS 2017.025 |
+| 03.12.2019 | 01.08.2020 | § 16 Abs. 1, Bst. a. | geändert | GS 2019.073 |
+| 03.12.2019 | 01.08.2020 | § 16 Abs. 1, Bst. a<sup>bis</sup>. | eingefügt | GS 2019.073 |
+| 03.12.2019 | 01.08.2020 | § 16 Abs. 1, Bst. b. | geändert | GS 2019.073 |
 | 28.01.2020 | 01.08.2019 | § 11 Abs. 5 | eingefügt | GS 2020.012 |
 | 28.01.2020 | 01.08.2019 | § 11 Abs. 6 | eingefügt | GS 2020.012 |
 | 28.01.2020 | 01.08.2019 | § 13a Abs. 3 | eingefügt | GS 2020.012 |
@@ -574,6 +578,9 @@ GS 34.1027
 | § 14 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 15 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 16 | 27.04.2010 | 01.08.2010 | totalrevidiert | GS 37.71 |
+| § 16 Abs. 1, Bst. a. | 03.12.2019 | 01.08.2020 | geändert | GS 2019.073 |
+| § 16 Abs. 1, Bst. a<sup>bis</sup>. | 03.12.2019 | 01.08.2020 | eingefügt | GS 2019.073 |
+| § 16 Abs. 1, Bst. b. | 03.12.2019 | 01.08.2020 | geändert | GS 2019.073 |
 | § 17 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 18 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 18a | 28.01.2020 | 01.08.2019 | eingefügt | GS 2020.012 |
