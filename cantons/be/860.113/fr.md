@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182806/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.01.2020)
+du 02.11.2011 (état au 01.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -1233,8 +1233,19 @@ Sont admises à la compensation des charges les dépenses encourues par
 les communes pour les bons de garde émis, déduction faite d’une franchise.
 2
 
-La franchise se monte à 20 pour cent des dépenses.
+La franchise se monte à 20 pour cent des dépenses, sous réserve de l'alinéa
+2a. *
 
+23
+
+860.113
+
+2a
+
+Aucune franchise n’est déduite pour les dépenses encourues pour les bons
+de garde émis en faveur des personnes visées à l’article 2, alinéa 1 de la loi du
+3 décembre 2019 sur l’aide sociale dans le domaine de l’asile et des réfugiés
+(LAAR)1). *
 3
 
 Elle est calculée sur la base des dépenses moyennes encourues dans le canton pour un taux de prise en charge subventionné de 100 pour cent.
@@ -1243,10 +1254,6 @@ Elle est calculée sur la base des dépenses moyennes encourues dans le canton p
 L’OAS détermine chaque année la franchise en se fondant sur les dépenses
 de l’année précédente et la communique aux communes pour le décompte de
 compensation des charges de l’exercice suivant.
-
-23
-
-860.113
 
 3 Animation de jeunesse
 3.1 Généralités
@@ -1284,23 +1291,27 @@ Prestations du canton
 1
 Le canton met sur pied des prestations visant en particulier
 a
+
+1)
+
+la mise en réseau et la collaboration des fournisseurs de prestations ainsi
+que des personnes actives dans l’animation de jeunesse,
+RSB 861.1
+
+860.113
 b
 c*
 d
 e
 
-la mise en réseau et la collaboration des fournisseurs de prestations ainsi
-que des personnes actives dans l’animation de jeunesse,
+24
+
 la formation continue et le perfectionnement des personnes actives dans
 l’animation de jeunesse,
 le développement de l’animation de jeunesse,
 le travail de relations publiques,
 la mise sur pied de prestations suprarégionales à l’intention des enfants et
 des adolescents.
-
-860.113
-
-24
 
 3.2 Exigences
 Art. 48
@@ -1341,17 +1352,17 @@ Art. 51
 1
 Le domaine de prestations Information et conseil s’adresse aux enfants et
 adolescents ainsi qu’à leurs personnes de référence et comprend la transmission de connaissances et le soutien par le biais de conseils.
+
+25
+
+860.113
+
 Art. 52
 4. Promotion et sensibilisation
 1
 Le domaine de prestations Promotion et sensibilisation concerne en premier
 lieu les institutions, les autorités et les collectivités publiques. Il vise à promouvoir un environnement et des structures adaptés aux besoins et aux intérêts
 des enfants et des adolescents.
-
-25
-
-860.113
-
 Art. 53
 Collaboration
 1
@@ -1389,15 +1400,15 @@ Principe
 Les subventions imputables allouées aux fournisseurs de prestations par les
 communes sont admises à la compensation des charges à hauteur de 80 pour
 cent.
-2
-
-Les communes doivent assumer 20 pour cent des subventions imputables à
-titre de franchise.
 
 860.113
 
 26
 
+2
+
+Les communes doivent assumer 20 pour cent des subventions imputables à
+titre de franchise.
 Art. 58
 Subventions imputables
 1
@@ -2083,6 +2094,8 @@ Décision
 03.02.2020
 03.02.2020
 03.02.2020
+20.05.2020
+20.05.2020
 
 32
 Entrée en vigueur
@@ -2123,6 +2136,8 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2020
+01.08.2020
 
 Elément
 
@@ -2167,6 +2182,8 @@ Art. 37 al. 2, b
 Art. 59 al. 1, a
 Titre T5
 Art. T5-1
+Art. 43a al. 2
+Art. 43a al. 2a
 
 introduit
 introduit
@@ -2204,6 +2221,8 @@ modifié
 modifié
 modifié
 introduit
+introduit
+modifié
 introduit
 
 19-009
@@ -2243,6 +2262,8 @@ introduit
 20-017
 20-017
 20-017
+20-052
+20-052
 
 33
 
@@ -2727,6 +2748,8 @@ Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 37 al. 2, b
 Art. 43a
+Art. 43a al. 2
+Art. 43a al. 2a
 Art. 47 al. 1, c
 Art. 59 al. 1
 Art. 59 al. 1, a
@@ -2765,6 +2788,8 @@ Annexe 1a
 08.02.2019
 03.02.2020
 13.02.2019
+20.05.2020
+20.05.2020
 16.11.2016
 03.03.2014
 27.04.2015
@@ -2804,6 +2829,8 @@ Entrée en vigueur
 01.01.2019
 01.01.2020
 01.04.2019
+01.08.2020
+01.08.2020
 01.01.2017
 01.01.2014
 01.01.2015
@@ -2847,6 +2874,8 @@ modifié
 modifié
 introduit
 modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -2884,6 +2913,8 @@ introduit
 19-005
 20-017
 19-009
+20-052
+20-052
 16-083
 14-33
 15-38

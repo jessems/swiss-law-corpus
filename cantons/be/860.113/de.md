@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182806/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.01.2020)
+vom 02.11.2011 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -1199,8 +1199,11 @@ Zum Lastenausgleich zugelassen sind die Aufwendungen der Gemeinden für
 die ausgerichteten Betreuungsgutscheine abzüglich eines Selbstbehalts.
 2
 
-Der Selbstbehalt beträgt 20 Prozent der Aufwendungen.
+Der Selbstbehalt beträgt, unter Vorbehalt von Absatz 2a, 20 Prozent der Aufwendungen. *
+2a
 
+Für Aufwendungen für ausgerichtete Betreuungsgutscheine für Personen
+nach Artikel 2 Absatz 1 des Gesetzes vom 3. Dezember 2019 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)1) besteht kein Selbstbehalt. *
 3
 
 Für die Berechnung des Selbstbehalts werden die im Kanton durchschnittlichen Aufwendungen für ein vergünstigtes Betreuungspensum von 100 Prozent
@@ -1226,13 +1229,20 @@ b
 c
 d
 e
-f
+1)
 
 Integration,
 Sozialisation,
 Mitwirkung,
 Gesundheitsförderung und Prävention,,
 Stärkung der Jugendkultur,
+BSG 861.1
+
+860.113
+f
+
+24
+
 kinder- und jugendgerechte Rahmenbedingungen.
 
 Art. 46
@@ -1240,11 +1250,6 @@ Zielgruppe
 1
 Die offene Kinder- und Jugendarbeit richtet sich primär an alle Kinder und Jugendlichen von sechs bis 20 Jahren, an nicht institutionell organisierte Gruppen
 von Kindern und Jugendlichen sowie an deren Umfeld.
-
-860.113
-
-24
-
 Art. 47
 Leistungsangebote des Kantons
 1
@@ -1288,6 +1293,10 @@ Animation und Begleitung
 Information und Beratung,
 Entwicklung und Fachberatung.
 
+25
+
+860.113
+
 Art. 50
 2. Animation und Begleitung
 1
@@ -1296,11 +1305,6 @@ soziales Lernen.
 2
 
 Die Umsetzung erfolgt in Anwendung von gruppen-, gemeinwesen- und sozialraumorientierten Methoden.
-
-25
-
-860.113
-
 Art. 51
 3. Information und Beratung
 1
@@ -1335,14 +1339,14 @@ Animation, Sozialarbeit oder Sozialpädagogik an einer Universität, Fachhochsch
 Personen, deren im Ausland abgeschlossene Ausbildung in soziokultureller Animation, Sozialarbeit oder Sozialpädagogik vom Bundesamt für
 Berufsbildung und Technologie als gleichwertig anerkannt ist.
 
+860.113
+
+26
+
 Art. 56
 Standorte und Räumlichkeiten
 1
 Die Standorte und Räumlichkeiten der Leistungsangebote haben den Bedürfnissen der Kinder und Jugendlichen zu entsprechen.
-
-860.113
-
-26
 
 3.3 Lastenausgleichsberechtigte Aufwendungen der Gemeinden
 Art. 57
@@ -1385,15 +1389,17 @@ Die Berechnung der Zusatzbeträge erfolgt gemäss der im Anhang wiedergegebenen 
 3
 
 Der Grundbetrag wird um einen Franken pro Altersjahr gekürzt, für das in einem Einzugsgebiet keine Angebote bereitgestellt werden.
+
+27
+
+860.113
+
 4
 
 Die GEF kann den Grundbetrag gemäss Absatz 1 Buchstabe a jeweils auf
 Jahresbeginn im Umfang der vom Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter anpassen.
-
-27
 Art. 60 *
 
-860.113
 …
 
 3.4 Verfahren
@@ -1434,17 +1440,17 @@ dieser Verordnung spätestens ab dem 1. Januar 2013 zu erfüllen.
 Die bestehenden Ermächtigungen behalten bis zur Ausstellung einer Ermächtigung gemäss dieser Verordnung, längstens jedoch bis 31. Dezember 2012,
 ihre Gültigkeit.
 
+860.113
+
+28
+
 5 Schlussbestimmungen
 Art. 64
 Aufhebung eines Erlasses
 1
 Die Verordnung vom 4. Mai 2005 über die Angebote zur sozialen Integration
 (ASIV) wird unter Vorbehalt von Absatz 2 aufgehoben (BSG 860.113).
-
-860.113
 2
-
-28
 
 Die Artikel 35 bis 49 treten am 1. August 2012 ausser Kraft.
 
@@ -1481,12 +1487,6 @@ T4 Übergangsbestimmungen der Änderung vom 13.02.2019 *
 Art. T4-1 * Systemwechsel
 1
 Der Wechsel einer Gemeinde zum Betreuungsgutscheinsystem ist definitiv.
-2
-
-Der Wechsel einer Gemeinde zum Betreuungsgutscheinsystem ist ab 1. August 2019 möglich.
-3
-
-Führt eine Gemeinde ein Angebot für Schulkinder ab der 1. Klasse nach Artikel 9 Absatz 2 Buchstabe b, gelten dafür weiterhin die Bestimmungen des Ge bührensystems.
 
 1)
 
@@ -1496,6 +1496,12 @@ BSG 103.1
 
 860.113
 
+2
+
+Der Wechsel einer Gemeinde zum Betreuungsgutscheinsystem ist ab 1. August 2019 möglich.
+3
+
+Führt eine Gemeinde ein Angebot für Schulkinder ab der 1. Klasse nach Artikel 9 Absatz 2 Buchstabe b, gelten dafür weiterhin die Bestimmungen des Ge bührensystems.
 Art. T4-2 * Aufsicht
 1
 Bei einem Wechsel der Gemeinde zum Betreuungsgutscheinsystem verbleiben die bisher nach den Artikeln 5 und 11 Absatz 1 von ihr beaufsichtigten Kindertagesstätten unter der Aufsicht der Gemeinde.
@@ -2021,6 +2027,8 @@ Beschluss
 03.02.2020
 03.02.2020
 03.02.2020
+20.05.2020
+20.05.2020
 
 32
 Inkrafttreten
@@ -2059,6 +2067,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2020
+01.08.2020
 
 Element
 Art. 34g
@@ -2096,6 +2106,8 @@ Art. 37 Abs. 2, b
 Art. 59 Abs. 1, a
 Titel T5
 Art. T5-1
+Art. 43a Abs. 2
+Art. 43a Abs. 2a
 
 Änderung
 eingefügt
@@ -2132,6 +2144,8 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -2170,6 +2184,8 @@ BAG-Fundstelle
 20-017
 20-017
 20-017
+20-052
+20-052
 
 33
 
@@ -2646,6 +2662,8 @@ Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 43a
+Art. 43a Abs. 2
+Art. 43a Abs. 2a
 Art. 47 Abs. 1, c
 Art. 59 Abs. 1
 Art. 59 Abs. 1, a
@@ -2684,6 +2702,8 @@ Beschluss
 08.02.2019
 03.02.2020
 13.02.2019
+20.05.2020
+20.05.2020
 16.11.2016
 03.03.2014
 27.04.2015
@@ -2721,6 +2741,8 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.04.2019
+01.08.2020
+01.08.2020
 01.01.2017
 01.01.2014
 01.01.2015
@@ -2756,6 +2778,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -2795,6 +2819,8 @@ BAG-Fundstelle
 19-005
 20-017
 19-009
+20-052
+20-052
 16-083
 14-33
 15-38
