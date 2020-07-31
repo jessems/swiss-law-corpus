@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.100"
 title: "Legge sull’ordinamento degli impiegati dello Stato e dei docenti"
 lang: "it"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/120875/it"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/192161/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21864"
 format: "pdf"
 ---
@@ -12,14 +12,13 @@ format: "pdf"
 173.100
 
 Legge
-sull’ordinamento degli impiegati dello Stato
-e dei docenti
+sull’ordinamento degli impiegati dello Stato e dei docenti
 (LORD)
 (del 15 marzo 1995)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visti il messaggio 12 agosto 1994 n. 4279 del Consiglio di Stato e il rapporto 9 febbraio 1995 n. 4279
-R della Commissione della gestione e delle finanze;
+R della Commissione della gestione e delle finanze,
 decreta:
 Legge sull’ordinamento degli impiegati dello Stato e dei docenti (LORD);
 TITOLO I
@@ -36,44 +35,46 @@ b) ai direttori e ai vicedirettori delle scuole cantonali e ai docenti delle scu
 2Le denominazioni professionali utilizzate nella presente legge si intendono al maschile e al
 femminile.
 3Dove i comuni sono consorziati per l’istituzione delle loro scuole, le competenze affidate ai Municipi
-dalla presente legge sono esercitate dalla Delegazione consortile.
-Capitolo II1
+dalla presente legge si applicano per analogia alla Delegazione consortile e le norme riferite ai
+docenti comunali si applicano per analogia ai docenti consortili.1
+Capitolo II2
 Funzione dell’Amministrazione cantonale
 Funzione
-Art. 1a2 L’Amministrazione cantonale, sulla base della Costituzione e della legge:
+Art. 1a3 L’Amministrazione cantonale, sulla base della Costituzione e della legge:
 a) rende esecutive le decisioni del Consiglio di Stato e applica le direttive dei Direttori di
 Dipartimento;
 b) fornisce supporto, assistenza e consulenza tecnica al Consiglio di Stato e ai Direttori di
 Dipartimento per l’adozione delle decisioni politiche;
 c) fornisce servizi e prestazioni di qualità e in modo efficiente al cittadino, ad enti e associazioni
 privati e ad altri enti pubblici.
-Capitolo III3
+Capitolo III4
 Politica del personale
 Obiettivi e strumenti
-Art. 1b4 1Lo Stato promuove la qualità, l’efficacia e l’efficienza dei propri servizi; a tale scopo:
+Art. 1b5 1Lo Stato promuove la qualità, l’efficacia e l’efficienza dei propri servizi; a tale scopo:
 a) attua una politica del personale fondata sul conseguimento di obiettivi collettivi e individuali;
 b) valuta le prestazioni dei propri servizi e controlla periodicamente gli obiettivi, collettivi e
 individuali, che ha loro posto;
 c) favorisce lo sviluppo professionale dei titolari delle funzioni pubbliche;
 d) rende attrattiva la funzione pubblica così da stimolare una collaborazione durevole di personale
 qualificato;
-e) concretizza il sistema di indicatori relativo al carico di lavoro degli impiegati;
+Cpv. modificato dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 348.
 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-3 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-4 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+3 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+4 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+5 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 1
 2
 
 1
 
 173.100
+e) concretizza il sistema di indicatori relativo al carico di lavoro degli impiegati;
 f) realizza indagini periodiche sul clima di lavoro e sulla soddisfazione dell’utenza;
 g) favorisce, laddove possibile, l’impiego a tempo parziale.
 2Il Governo stabilisce obiettivi annuali di gestione da declinare nei singoli dipartimenti grazie a un
-sistema di indicatori che ne permetta la valutazione.5
+sistema di indicatori che ne permetta la valutazione.6
 Principi
-Art. 1c6 1La politica del personale, definita e attuata dal Consiglio di Stato, è subordinata al
+Art. 1c7 1La politica del personale, definita e attuata dal Consiglio di Stato, è subordinata al
 rispetto dei compiti istituzionali e alle disponibilità finanziarie dello Stato. Lo Stato impiega il suo
 personale in modo adeguato, economico e socialmente responsabile, e persegue lo scopo di
 avvicinare l’Amministrazione al cittadino.
@@ -95,7 +96,7 @@ assicurare un’informazione adeguata del personale.
 3Il datore di lavoro promuove una gestione per obiettivi e applica un sistema di valutazione periodica
 per il personale.
 Consultazione delle organizzazioni del personale
-Art. 1d7 1Il Consiglio di Stato informa il personale e le sue organizzazioni in merito alla politica
+Art. 1d8 1Il Consiglio di Stato informa il personale e le sue organizzazioni in merito alla politica
 del personale.
 2Consulta il personale, tramite le sue organizzazioni:
 a) prima di procedere a modifiche delle leggi e dei regolamenti che definiscono le condizioni di
@@ -106,7 +107,7 @@ d) sulle questioni relative alla formazione del personale.
 3Le organizzazioni del personale e singoli dipendenti possono prendere posizione e presentare
 proposte su questioni professionali o concernenti l’Amministrazione cantonale in generale.
 Dotazione di personale
-Art. 1e8 1Il fabbisogno di personale nominato o incaricato dell’Amministrazione cantonale è
+Art. 1e9 1Il fabbisogno di personale nominato o incaricato dell’Amministrazione cantonale è
 stabilito dal Consiglio di Stato nell’ambito del piano dei posti autorizzati (PPA).
 2Il fabbisogno di personale nominato o incaricato del Tribunale di appello, del Ministero pubblico e
 delle altre Magistrature permanenti viene stabilito da queste autorità giudiziarie d’intesa con il
@@ -117,18 +118,17 @@ dall’Ufficio presidenziale del Gran Consiglio d’intesa con il Consiglio di S
 Tribunale di appello, del Ministero pubblico e delle altre Magistrature permanenti, da queste autorità
 giudiziarie d’intesa con il Consiglio di Stato; quello dei Servizi del Gran Consiglio, dall’Ufficio
 presidenziale del Gran Consiglio d’intesa con il Consiglio di Stato.
-Capitolo IV9
+Capitolo IV10
 Assunzione e gestione del personale
-
 Cpv. modificato dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 89.
 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-7 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-8 Art. modificato dalla L 24.2.2015; in vigore dal 17.4.2015 - BU 2015, 127; precedente modifica: BU 2013,
+8 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+9 Art. modificato dalla L 24.2.2015; in vigore dal 17.4.2015 - BU 2015, 127; precedente modifica: BU 2013,
 317.
-9 Capitolo modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317; precedente modifica: BU
+10 Capitolo modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317; precedente modifica: BU
 2012, 297.
-5
 6
+7
 
 2
 
@@ -137,76 +137,77 @@ A. Norme generali
 I. Autorità competente
 1Il conferimento della nomina e dell’incarico è di competenza:
 Art. 2
-a) del Consiglio di Stato per gli impiegati dell’amministrazione cantonale e per i docenti delle
-scuole cantonali;10
-b) del Municipio o della delegazione scolastica consortile per i docenti delle scuole comunali;11
+a) del Consiglio di Stato per gli impiegati dell’amministrazione cantonale, per i docenti delle scuole
+cantonali e per i docenti di competenza cantonale attivi nelle scuole comunali (docenti di
+sostegno pedagogico, docenti delle unità scolastiche differenziate, docenti di lingua e
+integrazione, docenti di appoggio delegati);11
+b) del Municipio per i docenti comunali;12
 c) del Tribunale di appello, del Ministero pubblico e delle altre Magistrature permanenti per i propri
-dipendenti;12
+dipendenti;13
 d) del Gran Consiglio, su proposta dell’Ufficio presidenziale, per il Segretario generale del Gran
-Consiglio;13
+Consiglio;14
 e) dell’Ufficio presidenziale del Gran Consiglio per gli altri dipendenti dei Servizi del Gran
-Consiglio.14
+Consiglio.15
 2È di competenza delle autorità di cui alle lett. a), b), c) ed e) l’incarico del personale ausiliario e dei
 supplenti.
 II. Nazionalità, domicilio e sede di servizio
-1Le persone nominate devono godere dell’esercizio dei diritti civili.15
+1Le persone nominate devono godere dell’esercizio dei diritti civili.16
 Art. 3
 2A giudizio del Consiglio di Stato la nomina può essere subordinata al domicilio effettivo in Svizzera
 o nel Cantone.
 3Il Consiglio di Stato designa le funzioni legate all’esercizio della pubblica potestà e destinate a
 tutelare gli interessi generali dello Stato o di altre collettività pubbliche che possono essere occupate
-soltanto da persone di nazionalità svizzera.16
+soltanto da persone di nazionalità svizzera.17
 4A ogni dipendente è assegnata una sede di servizio, se prevista dalla funzione.
 III. Docenti comunali
 Art. 4
 Per le scuole comunali l’incarico e la nomina di docenti di nazionalità straniera o di
 docenti in possesso di titoli di abilitazione rilasciati da altri Cantoni o da istituti esteri sono subordinati
 all’autorizzazione del Consiglio di Stato.
-IV. Persone disabili17
-Art. 518
+IV. Persone disabili18
+Art. 519
 Il Consiglio di Stato si adopera per garantire ai dipendenti e ai candidati disabili o con
 problemi sociali pari opportunità.
-Art. 5a19 1Il Consiglio di Stato promuove l’assunzione di persone disabili o con problemi sociali,
+Art. 5a20 1Il Consiglio di Stato promuove l’assunzione di persone disabili o con problemi sociali,
 favorendone la reintegrazione, compatibilmente con le esigenze di servizio.
 2Esso prende i necessari provvedimenti per adeguare l’ambiente professionale alle esigenze dei
 suoi dipendenti disabili o con problemi sociali, segnatamente per quanto concerne la sistemazione
 dei locali di lavoro, l’equipaggiamento, l’orario di lavoro e le possibilità di perfezionamento
 professionale.
-Art. 5b20 Se ha ragioni fondate di sospettare che la sua candidatura è stata respinta a causa della
+Art. 5b21 Se ha ragioni fondate di sospettare che la sua candidatura è stata respinta a causa della
 sua disabilità il candidato disabile o con problemi sociali può esigere che l’autorità di nomina gli
 esponga per iscritto le ragioni di tale decisione.
 V. Mobilità interna
-1Il Consiglio di Stato promuove la mobilità interna tenendo conto delle esigenze del
-Art. 621
-personale e di quelle di servizio.
-Lett. modificata dalla L 24.2.2015; in vigore dal 17.4.2015 - BU 2015, 127.
-Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-12 Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2013 - BU 2012, 297, BU 2013, 317 e BU 2019, 55.
-13 Lett. modificata dalla L 24.2.2015; in vigore dal 17.4.2015 - BU 2015, 127.
+Lett. modificata dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 348; precedente modifica: BU 2015,
+127.
+12 Lett. modificata dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 348; precedente modifica: BU 2012,
+297.
+13 Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2013 - BU 2012, 297, BU 2013, 317 e BU 2019, 55.
 14 Lett. modificata dalla L 24.2.2015; in vigore dal 17.4.2015 - BU 2015, 127.
-15 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+15 Lett. modificata dalla L 24.2.2015; in vigore dal 17.4.2015 - BU 2015, 127.
 16 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-17 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-18 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-19 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297; precedente modifica: BU 2002,
+17 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+18 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+19 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+20 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297; precedente modifica: BU 2002,
 195.
-20 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-21 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297; precedente modifica: BU 2002,
-195.
-10
+21 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 11
 
 3
 
 173.100
+1Il Consiglio di Stato promuove la mobilità interna tenendo conto delle esigenze del
+Art. 622
+personale e di quelle di servizio.
 2I Servizi centrali del personale organizzano e coordinano la mobilità interna e l’attività professionale
-
 esterna, prevista dall’art. 55 della presente legge, sentiti i funzionari dirigenti o le istanze competenti.
 3Per i dipendenti, gli scambi possono essere autorizzati dall’autorità di nomina quando vi sia
 l’accordo tra i dipendenti ed i rispettivi funzionari dirigenti. Per i docenti comunali, gli scambi sono
 possibili per accordo tra i docenti e le rispettive autorità di nomina.
 4…
 5…
+
 B. Nomina
 I. In generale
 1. definizione
@@ -215,7 +216,7 @@ La nomina è l’atto amministrativo con cui il dipendente viene assunto a tempo
 indeterminato e assegnato ad una funzione.
 2. presupposti
 1La nomina è subordinata ai titoli di studio e ai requisiti di età, di idoneità e di
-Art. 822
+Art. 823
 preparazione contemplati nella descrizione della funzione individuale e pubblicati nel bando di
 concorso.
 2In presenza di candidati con requisiti di idoneità equivalenti, la conoscenza delle lingue nazionali,
@@ -226,20 +227,20 @@ supplire, a giudizio dell’autorità di nomina, alla carenza di un titolo di st
 4La nomina può essere subordinata all’esito di una visita preventiva da parte di un medico di fiducia
 dell’autorità di nomina che attesti l’idoneità psicofisica del candidato allo svolgimento della funzione
 per la quale egli concorre.
-3. somme di riscatto23
-Art. 924
+3. somme di riscatto24
+Art. 925
 Lo Stato può contribuire al pagamento di eventuali somme di riscatto nella misura
 massima del 50%, se la nomina è nell’evidente suo interesse. Il pagamento a favore dell’Istituto di
 previdenza del Cantone Ticino avviene mediante versamento unico al momento dell’assunzione.
 4. grado d’occupazione
-Art. 1025 1La nomina avviene a orario completo o parziale, ritenuto che il grado di occupazione
+Art. 1026 1La nomina avviene a orario completo o parziale, ritenuto che il grado di occupazione
 non può essere inferiore alla metà dell’orario completo.
 2Il Cantone favorisce l’impiego a tempo parziale, con pari diritti tra chi lavora con questa formula e
 chi lavora a tempo pieno (classe di stipendio, indennità, gratifiche, riconoscimento delle ore
 straordinarie, promozioni, aggiornamenti). La nomina a orario parziale, se richiesta, deve essere
 concessa quando le esigenze di servizio lo permettono; alle stesse condizioni l’autorità di nomina
 può concedere riduzioni d’orario ai dipendenti già in servizio.
-3…26
+3…27
 4Il lavoro ripartito (job sharing) quale speciale contratto di lavoro mediante il quale due lavoratori
 assumono l’adempimento di un’unica ed identica obbligazione lavorativa può essere ammesso.
 5Al docente cantonale già nominato può essere concesso di ridurre il grado di occupazione a meno
@@ -248,33 +249,32 @@ ridotta, ritenuto che può essergli chiesto per ogni nuovo anno scolastico di op
 metà tempo oppure perdere la nomina.
 6In caso di pensionamento parziale il dipendente mantiene la nomina per il grado d’occupazione
 residuo.
+
+22 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297; precedente modifica: BU 2002,
+195.
+23 Art. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2012, 1.
+24 Nota marginale modificata dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637; precedente
+modifica: BU 2012, 297.
+25 Art. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637; precedente modifica: BU 2012,
+297.
+26 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+27 Cpv. abrogato dalla L 13.12.2017; in vigore dal 1.3.2018 - BU 2018, 69.
+
+4
+
+173.100
 5. scuole
 1Nelle scuole cantonali la nomina è data per grado e ordine scolastico.
 Art. 11
 2Un docente può essere nominato anche quando le condizioni siano adempiute cumulando gradi
 d’occupazione, assicurati in modo duraturo, in diversi gradi e ordini scolastici.
-Art. modificato dalla L 7.11.2011; in vigore dal 1.1.2012 - BU 2012, 1.
-Nota marginale modificata dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637; precedente
-modifica: BU 2012, 297.
-24 Art. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637; precedente modifica: BU 2012,
-297.
-25 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-26 Cpv. abrogato dalla L 13.12.2017; in vigore dal 1.3.2018 - BU 2018, 69.
-22
-23
-
-4
-
-173.100
 3Per il passaggio dall’incarico alla nomina dei docenti cantonali viene allestita una graduatoria in
-
 base ai criteri stabiliti dal regolamento.
 4D’intesa tra i Municipi, può essere nominato il docente che raggiunge la metà dell’orario completo
-
 solo sommando gli incarichi a tempo indeterminato alle dipendenze di più comuni.
 II. Concorso
 1. in generale
-Art. 1227 1La nomina ha luogo in base ad un concorso pubblicato nel Foglio ufficiale cantonale per
+Art. 1228 1La nomina ha luogo in base ad un concorso pubblicato nel Foglio ufficiale cantonale per
 la durata minima di 15 giorni.
 2In caso di urgenza, la durata del concorso può essere ridotta ad un minimo di 8 giorni dalla
 pubblicazione.
@@ -288,8 +288,8 @@ docenti comunali, l’autorità di nomina deve informare i rispettivi Legislativ
 2. documentazione
 1I candidati presentano la candidatura, se non specificato altrimenti, in forma elettronica
 Art. 13
-completa dei documenti indicati nel bando di concorso.28
-2…29
+completa dei documenti indicati nel bando di concorso.29
+2…30
 3I requisiti di idoneità, di attitudine psicofisica o di preparazione possono essere accertati, a giudizio
 dell’autorità di nomina, mediante esame.
 4I concorsi per i docenti comunali sono coordinati dall’autorità cantonale.
@@ -297,42 +297,42 @@ dell’autorità di nomina, mediante esame.
 1Il preavviso di assunzione all’intenzione dell’autorità di nomina è formulato:
 Art. 14
 a) per i docenti delle scuole comunali dai direttori sulla base di una graduatoria allestita
-dall’ispettorato scolastico;30
+dall’ispettorato scolastico;31
 b) per i docenti delle scuole cantonali dai direttori sulla base di una graduatoria allestita dal
-Dipartimento competente;31
+Dipartimento competente;32
 c) per gli impiegati dai Direttori dei Dipartimenti interessati, sentiti i rispettivi funzionari dirigenti e i
-servizi centrali del personale.32
+servizi centrali del personale.33
 2Se la competenza di conferire la nomina è stata delegata al Dipartimento delle istituzioni giusta
 l’art. 17a della presente legge, il preavviso di assunzione è formulato dal Tribunale di appello, dal
 Ministero pubblico e dalle altre Magistrature permanenti; in questo caso, esso ha per principio
-carattere vincolante quanto alla persona prescelta.33
+carattere vincolante quanto alla persona prescelta.34
 C. Incarico
 I. Definizione
-Art. 1534 1L’incarico è l’atto amministrativo con cui il dipendente viene assunto per un periodo
+Art. 1535 1L’incarico è l’atto amministrativo con cui il dipendente viene assunto per un periodo
 determinato.
 2L’incarico è conferito secondo i presupposti e la procedura previsti per la nomina. Il bando di
 concorso indica la durata dello stesso.
-3L’incarico può essere rinnovato.
-4La durata complessiva dell’incarico non può superare 3 anni; rimangono riservati i casi di cui all’art.
-16.
-
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Cpv. modificato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-29 Cpv. abrogato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-30 Lett. modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250; precedente modifica: BU 2013,
+30 Cpv. abrogato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+31 Lett. modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250; precedente modifica: BU 2013,
 357.
-31 Lett. modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250; precedente modifica: BU 2012,
+32 Lett. modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250; precedente modifica: BU 2012,
 1.
-32 Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-33 Cpv. reintrodotto dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317; precedente modifica: BU 2012,
+33 Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+34 Cpv. reintrodotto dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317; precedente modifica: BU 2012,
 297.
-34 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-27
+35 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 28
+29
 
 5
 
 173.100
+3L’incarico può essere rinnovato.
+4La durata complessiva dell’incarico non può superare 3 anni; rimangono riservati i casi di cui all’art.
+
+16.
 II. Casi di applicazione
 Art. 16
 L’incarico è conferito in luogo della nomina:
@@ -343,16 +343,16 @@ nomina;
 d) quando il posto nelle scuole comunali è istituito a titolo provvisorio e non è occupato da un
 docente nominato;
 e) quando un posto si rende vacante nel corso dell’anno scolastico;
-f) …;35
+f) …;36
 g) per il personale in formazione compreso quello in apprendistato.
-h) quando l’assunzione è vincolata alla durata effettiva di un progetto.36
+h) quando l’assunzione è vincolata alla durata effettiva di un progetto.37
 III. Procedura
-Art. 1737 1…
+Art. 1738 1…
 2Nei casi dell’art. 16 lett. a), b) e d), segnatamente per i docenti incaricati annualmente, si può
 prescindere dalla procedura di concorso per rinnovare l’incarico ai dipendenti che hanno dato buona
 prova e che confermano la loro disponibilità entro un termine assegnato.
 Competenze delle autorità giudiziarie
-Art. 17a38 1Per l’esercizio delle competenze che spettano all’autorità di nomina, il Tribunale di
+Art. 17a39 1Per l’esercizio delle competenze che spettano all’autorità di nomina, il Tribunale di
 appello, il Ministero pubblico e le altre Magistrature permanenti possono avvalersi della
 collaborazione del Dipartimento delle istituzioni o anche delegare le loro competenze in settori
 specifici a tale Dipartimento; queste competenze delegate vengono definite dal Consiglio di Stato,
@@ -360,75 +360,75 @@ su proposta del Tribunale di appello, del Ministero pubblico e delle altre Magis
 con apposito regolamento.
 2Le autorità giudiziarie devono attenersi ai regolamenti e alle direttive sulla gestione del personale
 emanati dal Consiglio di Stato; il Consiglio della magistratura vigila sull’osservanza di quest’obbligo.
-Capitolo V39
+Capitolo V40
 Regime del rapporto d’impiego
 A. In generale
 Periodo di prova
 1I primi sei mesi di servizio sono considerati di prova. Per i docenti il periodo di prova è
 Art. 18
-di un anno scolastico.40
+di un anno scolastico.41
 1bisPer il personale in formazione compreso quello in apprendistato il periodo di formazione non è
 considerato quale periodo di prova. I primi sei mesi, a contare dall’entrata in funzione al termine
-della formazione del personale di cui all’art. 16 lett. g), sono considerati di prova.41
+della formazione del personale di cui all’art. 16 lett. g), sono considerati di prova.42
 2Se la prova non è soddisfacente, l’autorità di nomina può dare in ogni tempo la disdetta
 all’interessato con preavviso di un mese; la disdetta deve essere motivata.
 3Analogo diritto di disdetta spetta all’interessato.
 4Nei casi dubbi, l’autorità di nomina ha la facoltà di prolungare il periodo di prova sino a un massimo
-di un anno.42
+di un anno.43
 Trasferimento e assegnazione ad altra funzione
-Art. 18a43 1Se le esigenze di servizio lo richiedono, l’autorità di nomina può trasferire i dipendenti
+Art. 18a44 1Se le esigenze di servizio lo richiedono, l’autorità di nomina può trasferire i dipendenti
 da una sede di servizio ad un’altra, nell’ambito della stessa funzione, o da una funzione ad un’altra
 funzione adeguata nella medesima sede di servizio o in altra sede.
-2Se il dipendente viene trasferito nel settore di un’altra autorità di nomina, l’autorità fino a quel
-momento competente decide il trasferimento d’intesa con la nuova autorità di nomina, sentiti,
-laddove esistono, i servizi del personale.
-3Il dipendente dev’essere sentito.
 Lett. abrogata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Lett. introdotta dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-37 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-38 Art. introdotto dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
-39 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-40 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-41 Cpv. introdotto dalla L 11.3.2014; in vigore dal 1.1.2014 - BU 2014, 219.
-42 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-43 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-35
+38 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+39 Art. introdotto dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
+40 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+41 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+42 Cpv. introdotto dalla L 11.3.2014; in vigore dal 1.1.2014 - BU 2014, 219.
+43 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+44 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 36
+37
 
 6
 
 173.100
+2Se il dipendente viene trasferito nel settore di un’altra autorità di nomina, l’autorità fino a quel
+
+momento competente decide il trasferimento d’intesa con la nuova autorità di nomina, sentiti,
+laddove esistono, i servizi del personale.
+3Il dipendente dev’essere sentito.
 4La decisione di trasferimento dev’essere motivata e comunicata tempestivamente all’interessato.
 5Le esigenze del dipendente trasferito, nella misura del possibile, devono essere tenute in
-
 considerazione.
 B. Rapporti speciali
-I. Collaboratori personali44
-Art. 1945 Il rapporto d’impiego dei collaboratori personali dei Consiglieri di Stato è legato al
+I. Collaboratori personali45
+Art. 1946 Il rapporto d’impiego dei collaboratori personali dei Consiglieri di Stato è legato al
 mandato elettorale degli stessi ed è disciplinato da uno specifico regolamento.
 II. Personale ausiliario
 1Il personale stagista, supplente, avventizio e consimile è assunto quale personale
 Art. 20
-ausiliario.46
+ausiliario.47
 2Il rapporto d’impiego del personale ausiliario è retto dal diritto privato (art. 319 segg. CO) ed è
 disciplinato da un apposito regolamento.
-Capitolo VI47
+Capitolo VI48
 Valutazione periodica
 Valutazione periodica
-Art. 2148 1L’operato e il potenziale di sviluppo del dipendente devono essere valutati annualmente
+Art. 2149 1L’operato e il potenziale di sviluppo del dipendente devono essere valutati annualmente
 dal proprio superiore gerarchico.
 2Il Consiglio di Stato ne disciplina i particolari con apposito regolamento.
 3Di principio se al collaboratore si conferma per il secondo anno consecutivo una valutazione
 insufficiente, allora l’Autorità di nomina verifica la possibilità di offrire un’altra funzione più semplice
 o, in assenza di alternative, si dà avvio alla procedura di disdetta.
-Capitolo VII49
+Capitolo VII50
 Doveri del dipendente
 A. Doveri di servizio
 I. In generale
 1I dipendenti agiscono in conformità alle leggi e agli interessi dello Stato, svolgendo
 Art. 22
 personalmente il proprio servizio e dedicandovi la loro intera attività lavorativa; durante il tempo di
-lavoro non possono occuparsi di attività estranee alla funzione.50
+lavoro non possono occuparsi di attività estranee alla funzione.51
 2Essi svolgono coscienziosamente i compiti loro affidati, contribuendo con spirito di iniziativa e di
 collaborazione al miglioramento della qualità e dell’efficienza del servizio alla collettività.
 3Essi sono tenuti a partecipare ai corsi di formazione e aggiornamento definiti obbligatori dal
@@ -444,28 +444,29 @@ III. Funzionari dirigenti
 1I funzionari dirigenti organizzano, dirigono, coordinano e verificano il lavoro dei loro
 Art. 24
 collaboratori.
-2Essi contribuiscono a promuovere ed attuare tutti i provvedimenti atti a migliorare l’efficienza e la
-qualità delle prestazioni del loro servizio, assicurandone il corretto funzionamento.
 
 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-46 Cpv. modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
-47 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-48 Art. modificato dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 89.
-49 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-50 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-44
+47 Cpv. modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
+48 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+49 Art. modificato dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 89.
+50 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+51 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 45
+46
 
 7
 
 173.100
+2Essi contribuiscono a promuovere ed attuare tutti i provvedimenti atti a migliorare l’efficienza e la
+
+qualità delle prestazioni del loro servizio, assicurandone il corretto funzionamento.
 IV. Docenti
 Art. 25
 Al docente è vietato ricorrere a mezzi di correzione lesivi della salute e della dignità
 dell’allievo; sono in ogni caso vietate le percosse.
 B. Occupazioni accessorie
-Art. 2651 1Per l’esercizio di un’occupazione accessoria rimunerata, anche se temporanea, occorre
+Art. 2652 1Per l’esercizio di un’occupazione accessoria rimunerata, anche se temporanea, occorre
 l’autorizzazione preventiva dell’autorità di nomina.
 2Il dipendente non può esercitare un’occupazione accessoria rimunerata o non rimunerata che sia
 incompatibile con la funzione o che vi arrechi pregiudizio, che comprometta l’adempimento dei
@@ -473,7 +474,7 @@ doveri di servizio o che costituisca concorrenza nel campo professionale.
 3L’autorità di nomina può subordinare il rilascio dell’autorizzazione alla riduzione temporanea del
 grado di occupazione.
 C. Cariche pubbliche
-Art. 2752 1Per esercitare una carica pubblica il dipendente deve ottenere il permesso dall’autorità
+Art. 2753 1Per esercitare una carica pubblica il dipendente deve ottenere il permesso dall’autorità
 di nomina.
 2Il permesso deve essere negato quando dalla carica pubblica derivano limitazioni importanti
 nell’esercizio della funzione; l’autorità di nomina può far dipendere il permesso dal trasferimento ad
@@ -491,9 +492,8 @@ E. Segreto d’ufficio
 Art. 29
 loro carattere, per le circostanze o in virtù d’istruzioni speciali.
 2Tale obbligo sussiste anche dopo la cessazione del rapporto d’impiego.
-F. Attività private dopo la cessazione
-del rapporto d’impiego
-Art. 29a53 1Dopo la cessazione del rapporto d’impiego, le persone che intraprendono un’attività
+F. Attività private dopo la cessazione del rapporto d’impiego
+Art. 29a54 1Dopo la cessazione del rapporto d’impiego, le persone che intraprendono un’attività
 privata dipendente o indipendente non possono assumere mandati di rappresentanza nell’ambito di
 pratiche che hanno già trattato in precedenza come dipendenti dello Stato.
 2In questi casi, l’autorità competente invita gli interessati a designare un altro rappresentante.
@@ -504,8 +504,7 @@ documenti d’ufficio né deporre in giudizio come parte, teste o perito giudizi
 egli conosce in virtù della sua carica o delle sue funzioni.
 2Il permesso è necessario anche dopo la cessazione del rapporto d’impiego.
 3L’autorizzazione può essere rifiutata soltanto se lo esige un preminente interesse pubblico.
-H. Diritti sulle opere, sulle invenzioni e
-su altri beni immateriali
+H. Diritti sulle opere, sulle invenzioni e su altri beni immateriali
 1Tutti i diritti sulle opere, sulle invenzioni e su altri beni immateriali, ai sensi della
 Art. 31
 legislazione federale in materia di proprietà intellettuale, costituiti nell’esercizio della funzione o in
@@ -515,12 +514,11 @@ b) quando essi costituiscano il risultato di esperimenti ufficiali;
 c) quando, in caso di mandati o di attività accessorie, l’autorità se ne sia riservata la proprietà.
 2Nel caso in cui il bene immateriale ha notevole importanza economica o appartiene allo Stato
 secondo il cpv. 1 lett. c), il dipendente ha diritto ad una equa indennità.
-
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-53 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-51
+54 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 52
+53
 
 8
 
@@ -529,21 +527,21 @@ Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 
 Stato e se siano stati impiegati impianti o materiali d’esercizio dello Stato.
 I. Obbligo di denuncia
-Art. 31a54 Il dipendente che, nell’esercizio delle sue funzioni, ha notizia di un reato di azione
+Art. 31a55 Il dipendente che, nell’esercizio delle sue funzioni, ha notizia di un reato di azione
 pubblica, è tenuto a farne immediato rapporto al Consiglio di Stato o al Ministero pubblico,
 trasmettendogli i verbali e gli atti relativi; qualora ne informi il Consiglio di Stato, quest’ultimo è tenuto
 a trasmettere immediatamente la segnalazione al Ministero pubblico.
-Capitolo VIII55
+Capitolo VIII56
 Violazione dei doveri di servizio
 A. Sanzioni disciplinari
 I. In generale
-Art. 3256 1Le trasgressioni ai doveri di servizio sono punite con le seguenti sanzioni disciplinari:
+Art. 3257 1Le trasgressioni ai doveri di servizio sono punite con le seguenti sanzioni disciplinari:
 a) l’ammonimento;
 b) la multa sino a fr. 3’000.--;
 c) la riduzione dello stipendio fino ad un massimo del 10%, durante un anno al massimo;
 d) la sospensione dall’impiego con privazione totale o parziale dello stipendio fino a 8 mesi.
 2…
-3…57
+3…58
 4Sono riservate le disposizioni contenute nella legge organica giudiziaria, in altre leggi e nei
 regolamenti speciali.
 II. Commisurazione
@@ -552,18 +550,17 @@ Nello stabilire i provvedimenti disciplinari si tiene conto della colpa, dei mot
 condotta precedente, del grado e della responsabilità del dipendente come pure dell’estensione e
 dell’importanza degli interessi di servizio lesi o compromessi.
 III. Autorità competenti
-Art. 3458 1L’autorità di nomina è competente a infliggere sanzioni disciplinari agli impiegati e ai
-docenti cantonali.
+Art. 3459 1L’autorità di nomina è competente a infliggere sanzioni disciplinari agli impiegati e ai
+docenti da essa nominati o incaricati.
 2Essa può delegare tale competenza alle istanze subordinate limitatamente alle sanzioni di cui alle
 lettere a) e b) dell’art. 32 cpv. 1.
-3La competenza a infliggere sanzioni disciplinari ai docenti delle scuole comunali spetta ai Municipi.
-Il Consiglio di Stato può avocare a sé questa competenza, dandone al Municipio tempestiva
-comunicazione.
+3La competenza a infliggere sanzioni disciplinari ai docenti comunali spetta ai Municipi. Il Consiglio
+di Stato può avocare a sé questa competenza, dandone al Municipio tempestiva comunicazione.
 4…
 
 Art. 35
 
-…59
+…60
 
 B. Inchiesta disciplinare
 I. In generale
@@ -577,33 +574,36 @@ dei termini di ricorso.
 dipendente ai sensi degli art. 13-28 della legge sulla responsabilità civile degli enti pubblici e degli
 agenti pubblici del 24 ottobre 1988.
 II. Competenza
-
-54 Art. modificato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337; precedente modifica: BU 2010,
+Art. 3761 1L’inchiesta disciplinare è condotta dall’autorità competente per infliggere le sanzioni.
+55 Art. modificato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337; precedente modifica: BU 2010,
 253.
-55 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-56 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-57 Cpv. abrogato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
-58 Art. modificato dalla L 25.3.2015; in vigore dal 22.5.2015 - BU 2015, 241; precedente modifica: BU
-2012, 297.
-59 Art. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+56 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+57 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+58 Cpv. abrogato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
+59 Art. modificato dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 348; precedenti modifiche: BU 2012,
+297; BU 2015, 241.
+60 Art. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+61 Art. modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
 
 9
 
 173.100
-Art. 3760 1L’inchiesta disciplinare è condotta dall’autorità competente per infliggere le sanzioni.
 2Tale competenza può essere delegata ad istanze subordinate.
-3Nei confronti dei dipendenti del Tribunale di appello, del Ministero pubblico e delle altre
+3Nei confronti dei dipendenti del Tribunale di appello, del
+
+Ministero pubblico e delle altre
 Magistrature permanenti, l’inchiesta disciplinare può essere affidata al Dipartimento delle istituzioni.
+
 C. Sospensione in caso d’inchiesta
-Art. 3861 1Se l’interesse dell’Amministrazione o dell’inchiesta lo esige, l’autorità di nomina ha la
+Art. 3862 1Se l’interesse dell’Amministrazione o dell’inchiesta lo esige, l’autorità di nomina ha la
 facoltà di sospendere anche immediatamente dalla carica oppure trasferire provvisoriamente ad
 altra funzione il dipendente nei confronti del quale è stata avviata un’inchiesta disciplinare.
 2La decisione di sospensione provvisionale, debitamente motivata e con l’indicazione dei mezzi e
 dei termini di ricorso, è notificata immediatamente all’interessato. Il ricorso non ha effetto
 sospensivo.
-3I Municipi, sentito l’Ispettorato scolastico, decidono la sospensione dei docenti delle scuole
-comunali. Il Consiglio di Stato può avocare a sé questa competenza, dandone al Municipio
-tempestiva comunicazione.
+3I Municipi, sentito l’Ispettorato scolastico, decidono la sospensione dei docenti comunali. Il
+Consiglio di Stato può avocare a sé questa competenza, dandone al Municipio tempestiva
+comunicazione.63
 D. Prescrizione, termini e abbandono
 1La facoltà di punire disciplinarmente si prescrive in cinque anni a decorrere dalla
 Art. 39
@@ -614,17 +614,17 @@ chiusura dell’inchiesta.
 3Se i presupposti per una sanzione disciplinare non sono dati, il procedimento formalmente aperto
 dev’essere chiuso con una decisione di abbandono.
 E. Obbligo di notifica dell’autorità giudiziaria
-Art. 4062 Il procuratore pubblico notifica all’autorità di nomina, al più presto ma al massimo entro
+Art. 4064 Il procuratore pubblico notifica all’autorità di nomina, al più presto ma al massimo entro
 tre mesi dall’apertura dell’istruzione, l’esistenza di un procedimento penale a carico di un
 dipendente, ad eccezione dei casi senza rilevanza per la funzione.
-Capitolo IX63
+Capitolo IX65
 Diritti del dipendente
 A. Stipendio
-Art. 40a64 I dipendenti percepiscono, per l’attività prestata, lo stipendio, i supplementi e le indennità
+Art. 40a66 I dipendenti percepiscono, per l’attività prestata, lo stipendio, i supplementi e le indennità
 previsti dalla legge sugli stipendi e dai regolamenti.
 B. Vacanze
 I. Impiegati
-1. In generale65
+1. In generale67
 1Gli impiegati hanno diritto alle seguenti vacanze annue:
 Art. 41
 a) 4 settimane da 20 anni compiuti e sino a 49 anni compiuti;
@@ -640,24 +640,20 @@ non coincidono con sabati o domeniche liberi.
 2Chi entra in servizio nel corso dell’anno civile o chi lo interrompe temporaneamente a seguito
 dell’ottenimento di un congedo non pagato o per altra analoga circostanza, ha diritto alle vacanze
 proporzionalmente alla durata del servizio prestato.
-60
-
-Art. modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
-
-61 Art. modificato dalla L 25.3.2015; in vigore dal 22.5.2015 – BU 2015, 241; precedente modifica: BU 2012,
-
-297.
-Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
-63 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-64 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-65 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+3Il diritto alle vacanze si estingue il 31 agosto dell’anno successivo.
+Art. modificato dalla L 25.3.2015; in vigore dal 22.5.2015 – BU 2015, 241; precedente modifica: BU
+2012, 297.
+63 Cpv. modificato dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 348.
+64 Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
+65 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+66 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+67 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 62
 
 10
 
 173.100
-3Il diritto alle vacanze si estingue il 31 agosto dell’anno successivo.
-4…66
+4…68
 
 3. in caso di assenze
 1Quando le assenze per servizio militare obbligatorio, protezione civile svizzera
@@ -665,7 +661,7 @@ Art. 43
 obbligatoria, servizio civile sostitutivo svizzero, malattia o infortunio senza colpa dell’impiegato
 superano i due mesi nel corso dell’anno civile, il periodo delle vacanze è ridotto proporzionalmente
 a tale eccedenza, fermo restando il diritto alla metà dei giorni di vacanza previsti, se ha lavorato
-almeno tre mesi.67
+almeno tre mesi.69
 2Il diritto alle vacanze non viene ridotto per assenze dovute a congedo pagato di maternità.
 II. Docenti
 1Le vacanze dei docenti sono effettuate durante il periodo di chiusura degli istituti
@@ -674,13 +670,12 @@ scolastici secondo il calendario scolastico.
 2Durante la chiusura degli istituti, ai docenti può essere richiesta la presenza in sede o altrove, due
 settimane prima dell’inizio dell’anno scolastico e due settimane dopo la fine per riunioni,
 organizzazione del lavoro, esami, altre necessità dell’istituto, aggiornamento e attività professionali.
-3...68
-C. Protezione delle donne
-in gravidanza69
-Art. 4570 Le donne in gravidanza possono essere occupate solo nell’orario normale e possono
+3...70
+C. Protezione delle donne in gravidanza71
+Art. 4572 Le donne in gravidanza possono essere occupate solo nell’orario normale e possono
 assentarsi mediante semplice avviso.
-D. Congedi pagati71
-Art. 4672 1I dipendenti possono beneficiare dei seguenti congedi pagati:
+D. Congedi pagati73
+Art. 4674 1I dipendenti possono beneficiare dei seguenti congedi pagati:
 a) per affari sindacali come pure per la formazione sindacale, al massimo 12 giorni lavorativi
 all’anno; nei limiti definiti dal regolamento è concesso il cumulo dei giorni di congedo su un
 numero determinato di membri dei comitati;
@@ -697,40 +692,38 @@ h) per decesso dei genitori, di fratelli o sorelle 3 giorni lavorativi;
 i)
 per malattia dei figli in età inferiore ai 15 anni, al massimo 5 giorni lavorativi all’anno, con
 presentazione di un certificato medico a partire dal 4° evento nell’anno o in caso di un singolo
-evento che duri più di 3 giorni;73
+evento che duri più di 3 giorni;75
 l)
-per nascite di figli 10 giorni lavorativi (congedo paternità);74
+per nascite di figli 10 giorni lavorativi (congedo paternità);76
 m) per decesso di nonni, suoceri, genero, nuora, cognati, nipoti e zii e per analoghi gradi di
 parentela del partner registrato, per matrimonio di figli, fratelli, sorelle e genitori, 1 giorno
-lavorativo;75
+lavorativo;77
 n) per trasloco 1 giorno lavorativo.
 2I congedi di cui al cpv. 1 lett. a), b), c), d) sono concessi compatibilmente con le esigenze di servizio
 e non possono superare, se cumulati, un limite massimo di 12 giorni all’anno.
 3Se per ragioni di servizio il dipendente non gode di una o più feste infrasettimanali, egli ha diritto
 entro il medesimo mese al loro ricupero con altrettanti giorni di congedo.
+4Ai docenti può essere accordato fino ad un massimo di 3 giorni di congedo per affari personali a
+condizione che le ore d’insegnamento perse siano ricuperate nel corso dell’anno scolastico.
 Cpv. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Cpv. modificato dalla L 5.12.2000; in vigore dal 9.2.2001 - BU 2001, 31.
-68 Cpv. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203; precedente modifica: BU 2002,
+70 Cpv. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203; precedente modifica: BU 2002,
 104.
-69 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-70 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 71 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 72 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-73 Lett. modificata dalla L 13.12.2017; in vigore dal 1.3.2018 - BU 2018, 69.
-74 Lett. modificata dalla L 13.12.2017; in vigore dal 1.3.2018 - BU 2018, 69.
-75 Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 418.
-66
-67
+73 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+74 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+75 Lett. modificata dalla L 13.12.2017; in vigore dal 1.3.2018 - BU 2018, 69.
+76 Lett. modificata dalla L 13.12.2017; in vigore dal 1.3.2018 - BU 2018, 69.
+77 Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 418.
+68
+69
 
 11
 
 173.100
-4Ai docenti può essere accordato fino ad un massimo di 3 giorni di congedo per affari personali a
-
-condizione che le ore d’insegnamento perse siano ricuperate nel corso dell’anno scolastico.
-E. Congedo maternità, parentale
-e allattamento76
-Art. 4777 1In caso di maternità, la dipendente ha diritto a un congedo pagato di 16 settimane. Le
+E. Congedo maternità, parentale e allattamento78
+Art. 4779 1In caso di maternità, la dipendente ha diritto a un congedo pagato di 16 settimane. Le
 16 settimane possono comprendere, dopo la 14esima settimana, anche un periodo di lavoro a
 tempo parziale, almeno del 50%, per un massimo di 4 settimane.
 2Il congedo di maternità inizia al più tardi al momento del parto; nell’ambito di questo congedo, 2
@@ -740,8 +733,8 @@ massimo di 9 mesi, estensibile per le docenti fino al termine dell’anno scolas
 4Nei limiti stabiliti dal cpv. 3, il congedo può essere concesso interamente o parzialmente al padre.
 5Le madri allattanti possono usufruire del tempo necessario per allattare, in base alla legislazione
 federale sul lavoro.
-F. Congedo per adozione78
-Art. 4879 1In caso di adozione di minorenni estranei alla famiglia, il dipendente, per giustificati
+F. Congedo per adozione80
+Art. 4881 1In caso di adozione di minorenni estranei alla famiglia, il dipendente, per giustificati
 motivi, ha diritto a un congedo pagato fino a un massimo di 16 settimane. Le 16 settimane possono
 comprendere, dopo la 14esima settimana, anche un periodo di lavoro a tempo parziale, almeno del
 50%, per un massimo di 4 settimane.
@@ -749,52 +742,53 @@ comprendere, dopo la 14esima settimana, anche un periodo di lavoro a tempo parzi
 un massimo di 9 mesi, estensibile per i docenti fino al termine dell’anno scolastico.
 3I congedi pagati e non pagati non sono cumulabili se entrambi i genitori sono dipendenti dello Stato.
 In questo caso essi possono comunque ripartirsi liberamente il periodo di congedo.
-G. Congedo per aggiornamento e
-perfezionamento80
-Art. 4981 1Ai dipendenti possono essere concessi congedi pagati o non pagati per l’aggiornamento
+G. Congedo per aggiornamento e perfezionamento82
+Art. 4983 1Ai dipendenti possono essere concessi congedi pagati o non pagati per l’aggiornamento
 e il perfezionamento professionale secondo le modalità definite dal regolamento.
 2…
-H. Congedi non pagati82
-Art. 5083 1L’autorità di nomina può concedere al dipendente nel corso della carriera un congedo
+H. Congedi non pagati84
+Art. 5085 1L’autorità di nomina può concedere al dipendente nel corso della carriera un congedo
 totale o parziale con deduzione di stipendio e relativi supplementi e indennità, conservando per un
 periodo massimo di 3 anni la validità del rapporto d’impiego.
 2In casi eccezionali, l’autorità di nomina può prolungare la durata complessiva di un congedo
 parziale sino a 6 anni.
-I. Attestato di servizio84
+I. Attestato di servizio86
 1A ogni dipendente che lascia il servizio viene rilasciato un attestato che indica la natura
 Art. 51
 e la durata del rapporto d’impiego e si pronuncia sulle sue prestazioni e sulla sua condotta.
 2A richiesta esplicita del dipendente, l’attestato deve essere limitato alla natura e alla durata del
 rapporto d’impiego.
-L. Diritti sindacali85
+L. Diritti sindacali87
 1I dipendenti hanno il diritto di affiliarsi ad organizzazioni sindacali.
 Art. 52
 2È ammessa l’esplicazione di attività sindacali sul posto di lavoro compatibilmente con i doveri
 relativi alla funzione e con le esigenze del servizio.
+M. Protezione della sfera personale
+Art. 52a88 1I dipendenti hanno diritto al rispetto della loro dignità e della loro integrità fisica e
+psichica.
 
 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-78 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-79 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 80 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 81 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 82 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 83 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 84 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-85 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-76
-77
+85 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+86 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+87 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+88 Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+78
+79
 
 12
 
 173.100
-M. Protezione della sfera personale
-Art. 52a86 1I dipendenti hanno diritto al rispetto della loro dignità e della loro integrità fisica e
-psichica.
 2A tutela della loro personalità, segnatamente in materia di molestie psicologiche e sessuali, il
+
 Consiglio di Stato adotta le necessarie misure di informazione e di prevenzione.
-N. Conciliazione87
-Art. 5388 1Ogni dipendente al quale viene prospettata la disdetta del rapporto d’impiego al di fuori
+N. Conciliazione89
+Art. 5390 1Ogni dipendente al quale viene prospettata la disdetta del rapporto d’impiego al di fuori
 del periodo di prova può sottoporre il suo caso, entro un termine di 15 giorni, alla Commissione
 conciliativa per il personale dello Stato; il regolamento ne stabilisce composizione e funzionamento.
 2La Commissione è tenuta ad indire, entro un termine di 15 giorni, un’udienza di conciliazione ed a
@@ -802,14 +796,14 @@ comunicare al più presto all’autorità di nomina se le parti hanno raggiunto 
 3Le controversie relative a discriminazioni ai sensi della legge federale sulla parità dei sessi del 24
 marzo 1995 sottostanno all’esperimento di conciliazione conformemente alla legge di applicazione
 della legge federale sulla parità dei sessi nei rapporti di lavoro di diritto pubblico del 24 giugno
-2010.89
+2010.91
 4L’avvio di una procedura di conciliazione esclude l’altra.
 5Durante la fase di conciliazione, la procedura di disdetta rimane sospesa; sono in ogni caso riservati
 i disposti dell’art. 60a cpv. 3.
-Capitolo X90
+Capitolo X92
 Formazione professionale
 A. Perfezionamento professionale
-Art. 5491 1Il Consiglio di Stato promuove lo sviluppo delle risorse umane; esso organizza, a tale
+Art. 5493 1Il Consiglio di Stato promuove lo sviluppo delle risorse umane; esso organizza, a tale
 scopo, la formazione, il perfezionamento e l’aggiornamento professionale dei dipendenti, tenuto
 conto delle esigenze della pubblica amministrazione e dei dipendenti stessi.
 2Il Consiglio di Stato può subordinare la frequenza di corsi di perfezionamento professionale alla
@@ -827,40 +821,38 @@ presso altri enti, allo scopo di completare o di aggiornare le sue competenze pr
 modo tale da integrare lo stipendio e/o la previdenza professionale.
 3Il dipendente ha diritto di restare affiliato all'istituto di previdenza del Cantone Ticino e mantiene il
 suo statuto.
-Capitolo XI92
+Capitolo XI94
 Previdenza e assicurazioni
-A. Previdenza professionale93
-Art. 5694 1I dipendenti dello Stato sono affiliati all’Istituto di previdenza del Cantone Ticino secondo
+A. Previdenza professionale95
+Art. 5696 1I dipendenti dello Stato sono affiliati all’Istituto di previdenza del Cantone Ticino secondo
 le disposizioni del relativo regolamento di previdenza.
+2Per le categorie che non sottostanno alla presente legge, nella misura in cui i requisiti minimi
+previsti dalla legge federale sulla previdenza professionale sono dati, valgono le disposizioni del
+relativo regolamento di previdenza.
+B. Assicurazione contro gli infortuni
 
-Art. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-88 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297; precedente modifica: BU 2004,
+Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297; precedente modifica: BU 2004,
 32.
-89 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
-90 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-91 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+91 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
 92 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-93 Nota marginale modificata dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637.
-94 Art. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637.
-86
-87
+93 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+94 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+95 Nota marginale modificata dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637.
+96 Art. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637.
+89
+90
 
 13
 
 173.100
-2Per le categorie che non sottostanno alla presente legge, nella misura in cui i requisiti minimi
-
-previsti dalla legge federale sulla previdenza professionale sono dati, valgono le disposizioni del
-relativo regolamento di previdenza.
-B. Assicurazione contro gli infortuni
 Art. 57
 Lo Stato assicura tutti i dipendenti contro i rischi dell’infortunio professionale e non
 professionale e delle malattie professionali, secondo la legislazione federale.
-Capitolo XII95
+Capitolo XII97
 Cessazione del rapporto d’impiego
 A. Cessazione del rapporto d’impiego
-Art. 5896 La cessazione del rapporto d’impiego avviene per:
+Art. 5898 La cessazione del rapporto d’impiego avviene per:
 a) scadenza dell’incarico;
 b) dimissioni;
 c) disdetta;
@@ -874,10 +866,10 @@ il preavviso di tre mesi.
 2Per i funzionari dirigenti il preavviso è di sei mesi.
 3Su richiesta dell’interessato, l’autorità di nomina può ridurre questi termini.
 4Il rapporto d’impiego dei docenti cessa di regola il 31 agosto; le eccezioni sono stabilite dal
-regolamento.97
+regolamento.99
 C. Disdetta
 I. Presupposti
-Art. 6098 1L’autorità di nomina può sciogliere il rapporto d’impiego per la fine di un mese con il
+Art. 60100 1L’autorità di nomina può sciogliere il rapporto d’impiego per la fine di un mese con il
 preavviso di tre mesi, prevalendosi di giustificati motivi.
 2Il termine di preavviso nei confronti dei dipendenti con almeno 15 anni di servizio o 45 anni di età
 è di 6 mesi.
@@ -903,27 +895,27 @@ che dipendono direttamente dal collegio governativo o da parte di un direttore d
 nei confronti di un direttore di Divisione.
 4In caso di gravi violazioni dei doveri di servizio, assolutamente inconciliabili con la funzione
 esercitata, l’autorità di nomina può disdire immediatamente il rapporto d’impiego.
+5Le decisioni di disdetta concernenti i docenti comunali devono essere ratificate dal Dipartimento
+competente, il quale ha la facoltà di proporre tale misura all’autorità di nomina; se la disdetta viene
+pronunciata su proposta del Dipartimento la ratifica è superflua.101
+6…
 Capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-97 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-98 Art. modificato dalla L 25.3.2015; in vigore dal 22.5.2015 - BU 2015, 241; precedente modifica: BU
+99 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+100 Art. modificato dalla L 25.3.2015; in vigore dal 22.5.2015 - BU 2015, 241; precedente modifica: BU
 2012, 297.
-95
-96
+101 Cpv. modificato dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 348.
+97
+98
 
 14
 
 173.100
-5Le decisioni di disdetta concernenti i docenti delle scuole comunali devono essere ratificate dal
-
-Dipartimento competente, il quale ha la facoltà di proporre tale misura all’autorità di nomina; se la
-disdetta viene pronunciata su proposta del Dipartimento la ratifica è superflua.
-6…
 II. Procedura
-Art. 60a99 1La procedura di disdetta è condotta dall’autorità di nomina, che può delegare tale
+Art. 60a102 1La procedura di disdetta è condotta dall’autorità di nomina, che può delegare tale
 competenza ad istanze subordinate; nei confronti dei dipendenti del Tribunale di appello, del
 Ministero pubblico e delle altre Magistrature permanenti, la procedura di disdetta può essere affidata
-al Dipartimento delle istituzioni.100
+al Dipartimento delle istituzioni.103
 2Il dipendente dev’essere sentito e può farsi assistere da un patrocinatore.
 3Durante la procedura di disdetta, il dipendente può essere sospeso provvisoriamente dalla carica
 e privato totalmente o parzialmente dello stipendio, se l’interesse dell’Amministrazione o della
@@ -933,13 +925,13 @@ termini di ricorso, è notificata immediatamente all’interessato. Il ricorso n
 5I Municipi, sentito l’Ispettorato scolastico, decidono la sospensione dei docenti comunali. Il
 Consiglio di Stato può avocare a sé questa competenza, dandone al Municipio tempestiva
 comunicazione.
-III. Prestazioni dello Stato101
+III. Prestazioni dello Stato104
 1Le prestazioni a cui il dipendente ha diritto in caso di disdetta sono stabilite dalla legge
 Art. 61
 sugli stipendi.
 2Sono inoltre applicabili le disposizioni del regolamento di previdenza dell’Istituto di previdenza del
-Cantone Ticino.102
-IV. Piano sociale103
+Cantone Ticino.105
+IV. Piano sociale106
 1In caso di disdette per soppressione di posti o funzioni, quando le conseguenze
 Art. 62
 legalmente previste in materia di pensionamento e liquidazione risultino inadeguate alle circostanze,
@@ -947,15 +939,15 @@ l’autorità di nomina elabora, d’intesa con le organizzazioni dei dipendenti
 2Sono riservate le competenze finanziarie del Gran Consiglio.
 3I dipendenti ai quali è stata data disdetta per soppressione del posto, senza altri motivi loro
 imputabili, hanno diritto di priorità, a parità di requisiti, nei concorsi per nuovi posti indetti entro
-quattro anni dalla medesima autorità di nomina.104
+quattro anni dalla medesima autorità di nomina.107
 Art. 63
 
-…105
+…108
 
 D. Limite di età
-Art. 64106 1Il rapporto di impiego cessa per limite d’età fra i 60 e i 65 anni.
+Art. 64109 1Il rapporto di impiego cessa per limite d’età fra i 60 e i 65 anni.
 2Il dipendente che ha compiuto i 58 anni di età ha diritto di chiedere il collocamento a riposo
-anticipato secondo il regolamento di previdenza dell'Istituto di previdenza del Cantone Ticino.107
+anticipato secondo il regolamento di previdenza dell'Istituto di previdenza del Cantone Ticino.110
 3Il rapporto d'impiego cessa in ogni caso nell'anno di compimento dei 65 anni:
 a) per gli impiegati alla fine del mese in cui raggiungono questo limite di età;
 b) per i docenti il 31 agosto.
@@ -963,45 +955,47 @@ b) per i docenti il 31 agosto.
 osservati i termini di preavviso prescritti dall’art. 59.
 5Il rapporto d’impiego può sussistere oltre i 65 anni solo a titolo eccezionale, nella forma dell’incarico,
 ritenuto un limite massimo di 70 anni di età.
-Capitolo XIII108
+Capitolo XIII111
+Contestazioni relative al rapporto d’impiego
+A. Ricorso al Consiglio di Stato112
+
 Art. modificato dalla L 25.3.2015; in vigore dal 22.5.2015 - BU 2015, 241; precedente modifica: BU
 2012, 297.
-100 Cpv. modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
-101 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-102 Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637.
-103 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-104 Cpv. modificato dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 89.
-105 Art. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-106 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-107 Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637.
-108 Titolo del capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-99
+103 Cpv. modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317.
+104 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+105 Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637.
+106 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+107 Cpv. modificato dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 89.
+108 Art. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+109 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+110 Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 637.
+111 Titolo del capitolo modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+112 Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+102
 
 15
 
 173.100
-Contestazioni relative al rapporto d’impiego
-A. Ricorso al Consiglio di Stato109
-Art. 65110 Contro le decisioni delle istanze subordinate e dei Municipi è dato ricorso al Consiglio di
+Art. 65113 Contro le decisioni delle istanze subordinate e dei Municipi è dato ricorso al Consiglio di
 Stato.
 B. Ricorsi
-Art. 66111 1Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
+Art. 66114 1Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale
 amministrativo.
 2Contro le decisioni del Tribunale di appello, del Ministero pubblico e delle altre Magistrature
 permanenti è dato ricorso alla Commissione di ricorso sulla magistratura. Sono applicabili le norme
 sul ricorso al Tribunale cantonale amministrativo secondo la legge sulla procedura amministrativa
-del 24 settembre 2013.112
+del 24 settembre 2013.115
 3Il ricorso alla Commissione di ricorso sulla magistratura è dato anche contro le decisioni del
 Dipartimento delle istituzioni prese su delega del Tribunale di appello, del Ministero pubblico o delle
 altre Magistrature permanenti.
 4Il ricorso contro la decisione di disdetta non ha effetto sospensivo.
 5Rimane riservata l’applicazione dell’articolo 91 della legge sulla procedura amministrativa del 24
-settembre 2013 in caso di disdetta ingiustificata.113
+settembre 2013 in caso di disdetta ingiustificata.116
 Art. 67
 Art. 68
 
-…114
-…115
+…117
+…118
 TITOLO II
 Disposizioni speciali per gli impiegati
 
@@ -1021,33 +1015,33 @@ a) supera il normale orario settimanale,
 b) è svolto al di fuori della normale fascia oraria,
 c) è ordinato o giustificato dal proprio superiore.
 II. Obbligo
-Art. 71116 1Il lavoro straordinario deve rivestire carattere eccezionale e deve essere ricuperato, in
+Art. 71119 1Il lavoro straordinario deve rivestire carattere eccezionale e deve essere ricuperato, in
 linea di principio, nella forma del congedo.
 2Quando le circostanze esigono un tempo di lavoro maggiore di quello previsto dalla legge,
 l’impiegato è tenuto a prestare ore supplementari nella misura in cui sia in grado di farlo e lo si possa
 ragionevolmente pretendere da lui secondo le regole della buona fede.
 3Le ore di lavoro straordinario effettuate dagli impiegati iscritti nelle classi di stipendio superiori alla
-4 sono compensate unicamente nella forma del congedo.117
+4 sono compensate unicamente nella forma del congedo.120
 4Il lavoro straordinario non può in ogni caso superare le 150 ore annuali.
-Nota marginale modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+C. Mansioni integrative
+
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-111 Art. modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317; precedenti modifiche: BU 2009,
+Art. modificato dalla L 7.5.2013; in vigore dal 1.8.2013 - BU 2013, 317; precedenti modifiche: BU 2009,
 23; BU 2012, 297.
-112 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472; precedente modifica: BU
+115 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472; precedente modifica: BU
 2012, 297, BU 2013, 317 e BU 2019, 55.
-113 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
-114 Art. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-115 Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
-116 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297; precedente modifica: BU 2012,
+116 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
+117 Art. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+118 Art. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 23.
+119 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297; precedente modifica: BU 2012,
 78.
-117 Cpv. modificato dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 89.
-109
-110
+120 Cpv. modificato dalla L 23.1.2017; in vigore dal 1.1.2018 - BU 2017, 89.
+113
+114
 
 16
 
 173.100
-C. Mansioni integrative
 Art. 72
 Se ragioni di servizio lo esigono, all’impiegato possono essere assegnate, nel limite
 dell’orario normale di lavoro, oltre alle mansioni derivanti dall’atto di nomina, altre mansioni o
@@ -1058,20 +1052,20 @@ Art. 73
 sono pure il pomeriggio delle vigilie di Natale e di Capodanno, al mattino del mercoledì delle Ceneri
 e in circostanze particolari per disposizione del Consiglio di Stato.
 2Il pomeriggio delle vigilie dei giorni festivi riconosciuti, l’onere lavorativo giornaliero è ridotto di
-un’ora.118
+un’ora.121
 E. Alloggio di servizio e uso dei posteggi
 1Per determinate funzioni può essere imposto al dipendente l’obbligo di risiedere
 Art. 74
 nell’abitazione di servizio.
-2…119
+2…122
 3Le norme per l’assegnazione ai dipendenti degli alloggi di servizio e per il calcolo dei compensi, da
 dedurre dallo stipendio, come pure le indennità sostitutive in caso di mancata assegnazione degli
-appartamenti di servizio, sono stabilite dal Consiglio di Stato mediante regolamento.120
-4…121
+appartamenti di servizio, sono stabilite dal Consiglio di Stato mediante regolamento.123
+4…124
 F. Uniformi ed equipaggiamento
 1Lo Stato fornisce gratuitamente ai propri dipendenti le uniformi e l’equipaggiamento
 Art. 75
-personale obbligatori.122
+personale obbligatori.125
 2In caso di equipaggiamento utile ma non obbligatorio, lo Stato può partecipare alla spesa d’acquisto
 fatta dal dipendente.
 G. Commissioni del personale
@@ -1091,34 +1085,34 @@ Art. 77
 L’attività delle Commissioni del personale è di carattere consultivo; esse danno il loro
 parere in particolare per quanto concerne:
 a) i suggerimenti e le proposte che si riferiscono alla semplificazione e al miglioramento del
-servizio e alla definizione degli obiettivi;123
+servizio e alla definizione degli obiettivi;126
 b) i suggerimenti circa le istituzioni per il benessere del personale, l’istruzione professionale e gli
 esami;
 c) le questioni di carattere generale concernenti il personale del servizio rispettivo;
-d) gli aspetti relativi all’applicazione della presente legge.124
+d) gli aspetti relativi all’applicazione della presente legge.127
 TITOLO III
-Disposizioni speciali per i docenti e gli operatori scolastici specializzati125
-
+Disposizioni speciali per i docenti e gli operatori scolastici specializzati128
+A. Onere di servizio dei docenti129
 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
 Cpv. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-120 Cpv. modificato dalla L 8.11.2005; in vigore dal 1.2.2006 - BU 2006, 27.
-121 Cpv. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-122 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-123 Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-124 Lett. introdotta dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
-125 Titolo modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
-118
-119
+123 Cpv. modificato dalla L 8.11.2005; in vigore dal 1.2.2006 - BU 2006, 27.
+124 Cpv. abrogato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+125 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+126 Lett. modificata dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+127 Lett. introdotta dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 297.
+128 Titolo modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
+129 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
+121
+122
 
 17
 
 173.100
-A. Onere di servizio dei docenti126
-Art. 78127 L’onere di servizio dei docenti, oltre alle lezioni, comprende tutte le attività attinenti
+Art. 78130 L’onere di servizio dei docenti, oltre alle lezioni, comprende tutte le attività attinenti
 all’insegnamento, alla formazione continua, alla conduzione delle classi e dell’istituto, nonché alle
 relazioni con le diverse componenti della scuola.
-B. Onere di insegnamento dei docenti128
-Art. 79129 1Nelle scuole dell’infanzia, elementari e speciali, l’orario settimanale d’insegnamento dei
+B. Onere di insegnamento dei docenti131
+Art. 79132 1Nelle scuole dell’infanzia, elementari e speciali, l’orario settimanale d’insegnamento dei
 docenti a tempo pieno corrisponde all’intero orario settimanale di lezione per gli allievi,
 conformemente ai parametri stabiliti da leggi e regolamenti scolastici.
 2Nelle scuole medie e postobbligatorie, l’orario settimanale d’insegnamento a tempo pieno di
@@ -1128,11 +1122,10 @@ sede prevale sulla preparazione e lo svolgimento di lezioni, esso può essere es
 applicato l’orario settimanale di cui all’art. 69 cpv. 1.
 Art. 79a
 
-...130
+...133
 
-C. Onere di lavoro degli operatori
-scolastici specializzati131
-Art. 79b132 1L’orario settimanale degli operatori scolastici specializzati è quello di cui all’art. 69 cpv.
+C. Onere di lavoro degli operatori scolastici specializzati134
+Art. 79b135 1L’orario settimanale degli operatori scolastici specializzati è quello di cui all’art. 69 cpv.
 1; le vacanze durante l’anno scolastico sono quelle di calendario, mentre quelle estive sono dal 1°
 luglio al 15 agosto.
 2Il Consiglio di Stato definisce esaustivamente nei regolamenti scolastici quali siano gli operatori
@@ -1140,55 +1133,54 @@ sottoposti a questo statuto lavorativo, inteso che gli altri mantengono quello d
 Stato.
 Art. 80
 
-…133
+…136
 
-D. Attribuzione agli istituti134
-Art. 81135 1Il Consiglio di Stato attribuisce il personale docente e gli operatori scolastici specializzati
+D. Attribuzione agli istituti137
+Art. 81138 1Il Consiglio di Stato attribuisce il personale docente e gli operatori scolastici specializzati
 ad ogni istituto scolastico cantonale sulla base del numero di allievi, dei piani di studio e delle
 necessità di gestione dell’istituto, conformemente ai parametri stabiliti da leggi e regolamenti
 scolastici.
 2L’istituto provvede all’equa ripartizione delle ore-lezione e degli altri compiti tra i suoi docenti.
 3Il Consiglio di Stato può inoltre riservare una dotazione di risorse per compiti generali che
 interessano più istituti.
-E. Supplenze136
+E. Supplenze139
 1I docenti delle scuole cantonali sono tenuti a supplire gratuitamente i loro colleghi
 Art. 82
 assenti per un massimo di 3 ore di lezione settimanali.
 2Le norme che regolano le supplenze nelle scuole sono stabilite da regolamento.
-F. Direttori e vicedirettori137
+F. Direttori e vicedirettori140
 1Ai direttori e ai vicedirettori delle scuole cantonali si applicano le disposizioni valide per
 Art. 83
 i funzionari dirigenti.
 2Essi adeguano il proprio orario di lavoro e le vacanze alle esigenze dell’istituto scolastico da loro
 diretto.
-Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
+E. Compatibilità con la carica di deputato al Gran Consiglio
 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
-128 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
-129 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250; precedente modifica: BU 2004,
+Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
+132 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250; precedente modifica: BU 2004,
 245.
-130 Art. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203; precedente modifica: BU 2002,
+133 Art. abrogato dalla L 17.3.2009; in vigore dal 12.5.2009 - BU 2009, 203; precedente modifica: BU 2002,
 104.
-131 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
-132 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250; precedente modifica: BU 2012,
-297.
-133 Art. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
 134 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
-135 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
-136 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
+135 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250; precedente modifica: BU 2012,
+297.
+136 Art. abrogato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
 137 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
-126
-127
+138 Art. modificato dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
+139 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
+140 Nota marginale modificata dalla L 22.3.2016; in vigore dal 1.8.2016 - BU 2016, 250.
+130
+131
 
 18
 
 173.100
-E. Compatibilità con la carica di deputato al Gran Consiglio
-Art. 83a138 La funzione di docente di una scuola cantonale con un grado di occupazione fino al
+Art. 83a141 La funzione di docente di una scuola cantonale con un grado di occupazione fino al
 cinquanta per cento è compatibile con la carica di deputato al Gran Consiglio.
 TITOLO IV
-Protezione dei dati139
+Protezione dei dati142
 Sistemi d’informazione
-Art. 84140 1I Servizi centrali del personale e l’unità amministrativa competente per la gestione
+Art. 84143 1I Servizi centrali del personale e l’unità amministrativa competente per la gestione
 amministrativa dei docenti comunali sono gli organi responsabili dell’elaborazione dei dati necessari
 alla gestione del personale e degli stipendi. Essi gestiscono sistemi d’informazione e di
 documentazione informatizzati per:
@@ -1205,11 +1197,11 @@ alle procedure e sanzioni disciplinari e penali.
 4Il Centro sistemi informativi e il Servizio informatica dell’Istituto delle assicurazioni sociali
 garantiscono la gestione e la sicurezza tecnica dei sistemi d’informazione.
 Digitalizzazione dei documenti cartacei
-Art. 84a141 Gli organi responsabili possono digitalizzare e riprendere nei sistemi d’informazione i
+Art. 84a144 Gli organi responsabili possono digitalizzare e riprendere nei sistemi d’informazione i
 documenti cartacei. La copia digitale del documento, con le necessarie misure di sicurezza, è
 presunta equivalente all’originale cartaceo. In seguito, l’originale cartaceo può essere distrutto.
 Trasmissione sistematica di dati
-Art. 84b142 1Gli organi responsabili possono trasmettere regolarmente, se del caso tramite
+Art. 84b145 1Gli organi responsabili possono trasmettere regolarmente, se del caso tramite
 procedura di richiamo, i dati personali necessari all’adempimento dei seguenti compiti legali:
 a) ai funzionari dirigenti e al personale espressamente designato, per la gestione delle unità
 amministrative e del personale attribuiti;
@@ -1222,28 +1214,28 @@ e) al Centro sistemi informativi e al Servizio informatica dell’Istituto delle
 lo sviluppo e il mantenimento di sistemi informativi contenenti dati dei dipendenti.
 2È riservata la trasmissione sistematica di dati personali secondo altre leggi.
 Trasmissione puntuale di dati
-Art. 84c143 Gli organi responsabili possono trasmettere, in singoli casi, dati personali ad organi
+Art. 84c146 Gli organi responsabili possono trasmettere, in singoli casi, dati personali ad organi
 pubblici o a privati se è previsto dalla legge, se sussiste una necessità per l’adempimento di compiti
 legali o se la persona interessata ha dato il suo consenso scritto, libero e informato.
-
-138 Art. reintrodotto dalla L 19.11.2018; in vigore dal 1.9.2019 - BU 2019, 294; precedenti modifiche: BU
+Altre elaborazioni di dati
+Art. 84d147 Gli organi responsabili possono elaborare dati del personale per scopi che esulano da
+quelli previsti all’art. 84 cpv. 1, se ciò è necessario per l’adempimento di compiti legali o in garanzia
+d’interessi legittimi dei dipendenti o dell’Amministrazione pubblica.
+141 Art. reintrodotto dalla L 19.11.2018; in vigore dal 1.9.2019 - BU 2019, 294; precedenti modifiche: BU
 2002, 102; BU 2009, 23.
-139 Titolo modificato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-140 Art. reintrodotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337; precedente modifica: BU
+142 Titolo modificato dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+143 Art. reintrodotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337; precedente modifica: BU
 2012, 297.
-141 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-142 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-143 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+144 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+145 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+146 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+147 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
 
 19
 
 173.100
-Altre elaborazioni di dati
-Art. 84d144 Gli organi responsabili possono elaborare dati del personale per scopi che esulano da
-quelli previsti all’art. 84 cpv. 1, se ciò è necessario per l’adempimento di compiti legali o in garanzia
-d’interessi legittimi dei dipendenti o dell’Amministrazione pubblica.
 Dati personali relativi alla salute
-Art. 84e145 1Il Servizio medico del personale dell’Amministrazione cantonale, come pure il servizio
+Art. 84e148 1Il Servizio medico del personale dell’Amministrazione cantonale, come pure il servizio
 corrispettivo dello IAS per la propria unità amministrativa, sono gli organi responsabili
 dell’elaborazione dei dati personali sulla salute dei dipendenti, in particolare quelli relativi alla
 valutazione della loro idoneità lavorativa e al loro accompagnamento medico.
@@ -1252,7 +1244,7 @@ all’idoneità rispettivamente inidoneità lavorativa della persona interessata
 durata presumibile dell’inabilità lavorativa e eventuali altre conclusioni necessarie all’assunzione e
 alla gestione del rapporto d’impiego.
 Sorveglianza sul posto di lavoro
-Art. 84f146 1Non è ammesso l’impiego di sistemi di sorveglianza nominativa, durevole e in tempo
+Art. 84f149 1Non è ammesso l’impiego di sistemi di sorveglianza nominativa, durevole e in tempo
 reale della sfera privata o personale dei dipendenti sul posto di lavoro.
 2La violazione di norme comportamentali sull’uso delle risorse informatiche, o il relativo sospetto, va
 costatato tramite una sorveglianza non nominativa dei dati raccolti, o grazie ad indizi fortuiti.
@@ -1264,7 +1256,7 @@ prevenire gli abusi.
 5I sistemi di sorveglianza o di controllo, se sono necessari per altre ragioni, devono essere concepiti
 e disposti in modo da non pregiudicare la salute e la libertà di movimento dei dipendenti.
 Conservazione dei dati
-Art. 84g147 1I dati dei candidati non assunti sono eliminati dopo tre mesi dal termine della procedura
+Art. 84g150 1I dati dei candidati non assunti sono eliminati dopo tre mesi dal termine della procedura
 di assunzione, ad eccezione della lettera di candidatura e dei dati anagrafici ivi contenuti che, in
 quanto corrispondenza indirizzata al datore di lavoro, sono conservati per un anno.
 2I dati personali dei dipendenti possono essere conservati dieci anni dalla fine del rapporto
@@ -1275,28 +1267,15 @@ l’allocazione organizzativa, la funzione ricoperta, l’entrata in servizio e 
 dipendente.
 4I dati del personale possono essere conservati in forma anonimizzata a scopo statistico.
 Diritto suppletivo
-Art. 84h148 Rimangono riservate le disposizioni della legge sulla protezione dei dati personali del 9
+Art. 84h151 Rimangono riservate le disposizioni della legge sulla protezione dei dati personali del 9
 marzo 1987.
 Disposizioni esecutive
-Art. 84i149 Il Consiglio di Stato disciplina i particolari, segnatamente i diritti e le modalità di accesso
+Art. 84i152 Il Consiglio di Stato disciplina i particolari, segnatamente i diritti e le modalità di accesso
 ai sistemi d’informazione tramite procedura di richiamo, la digitalizzazione dei documenti cartacei,
 le modalità di conservazione, le misure di sicurezza dei dati e la procedura di analisi dei dati
 sull’utilizzo dell’infrastruttura elettronica secondo l’art. 84f.
 TITOLO V
 Disposizioni transitorie, abrogative e finali
-
-Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-146 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-147 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-148 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-149 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
-144
-145
-
-20
-
-173.100
 A. Disposizioni transitorie
 1Con l’entrata in vigore della presente legge gli attuali rapporti di nomina con scadenza
 Art. 85
@@ -1306,6 +1285,17 @@ quadriennale o sesennale divengono automaticamente rapporti di nomina a tempo in
 medesima al più tardi entro un anno dall’entrata in vigore.
 3Ai dipendenti che usufruiscono di un alloggio di servizio sono garantiti i diritti acquisiti fino all’entrata
 in vigore della presente legge.
+Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+150 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+151 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+152 Art. introdotto dalla L 21.6.2018; in vigore dal 1.9.2018 - BU 2018, 337.
+148
+149
+
+20
+
+173.100
 B. Disposizioni abrogative
 Art. 86
 La presente legge abroga la legge sull’ordinamento degli impiegati dello Stato e dei
@@ -1329,7 +1319,6 @@ dei docenti (LORD), al 1° settembre 1995;
 Norme transitorie
 Le modifiche della legge sull’ordinamento degli impiegati dello Stato e dei docenti (LORD) si
 applicano alle procedure avviate dopo l’entrata in vigore della presente legge.
-
 Pubblicata nel BU 1995, 237 e 297.
 
 21
