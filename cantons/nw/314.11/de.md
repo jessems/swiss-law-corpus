@@ -3,1220 +3,802 @@ jurisdiction: "NW"
 number: "314.11"
 title: "Vollzugsverordnung zum Gesetz über die kantonale Mittelschule"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/66179/de"
+version: "2020-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/314.11/versions/587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12838"
-format: "pdf"
+format: "lexwork"
 ---
 
 314.11
-Vollzugsverordnung
-zum Gesetz über die kantonale Mittelschule
-(Mittelschulverordnung, MSV)16
-vom 12. Juni 20071
 
-De r Reg ieru ngsr a t von N idw alden ,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 21 Abs. 2 und Art. 22 Abs. 2 des Gesetzes vom 7. Februar 2007
-über die kantonale Mittelschule (Mittelschulgesetz)2 und von Art. 26 des
-Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)3,
-beschliess t:
-I.
+Vollzugsverordnung<br>zum Gesetz über die kantonale Mittelschule \*
 
-AUFNAHME
+(Mittelschulverordnung, MSV)
 
-A.
+vom 12.06.2007 (Stand 01.08.2020)
 
-Voraussetzungen
+Der Regierungsrat von Nidwalden,
 
-§1
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 21 Abs. 2 und Art. 22 Abs. 2 des Gesetzes vom 7. Februar 2007 über die kantonale Mittelschule (Mittelschulgesetz)[^1] und von Art. 26 des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz)[^2],
 
-Grundsatz
+beschliesst:
 
-In die 1. Klasse der Mittelschule werden Schülerinnen und Schüler aufgenommen, welche die Primarschule abgeschlossen haben.
-1
+# 1 Aufnahme
 
-2 In die 3. Klasse der Mittelschule werden Schülerinnen und Schüler aufgenommen, welche die 3. Klasse der Orientierungsschule abgeschlossen
-haben.
+## 1.1 Voraussetzungen
 
-§2
+###### § 1 Grundsatz
 
-Aufnahmekriterien
-1. allgemein
+<sup>1</sup> In die 1. Klasse der Mittelschule werden Schülerinnen und Schüler aufgenommen, welche die Primarschule abgeschlossen haben.
 
-Voraussetzung für die Aufnahme in die Mittelschule ist der Nachweis der
-erforderlichen Fähigkeiten, um dem Unterricht an der Mittelschule folgen
-zu können. Als Nachweis gelten die im Zeugnis ausgewiesene Leistungsbeurteilung sowie die Aufnahmeempfehlung der Klassenlehrperson.
-§3
+<sup>2</sup> In die 3. Klasse der Mittelschule werden Schülerinnen und Schüler aufgenommen, welche die 3. Klasse der Orientierungsschule abgeschlossen haben.
 
-2. Leistungsbeurteilung
+###### § 2 Aufnahmekriterien 1. allgemein
 
-Stand: 1. August 2018
+<sup>1</sup> Voraussetzung für die Aufnahme in die Mittelschule ist der Nachweis der erforderlichen Fähigkeiten, um dem Unterricht an der Mittelschule folgen zu können. Als Nachweis gelten die im Zeugnis ausgewiesene Leistungsbeurteilung sowie die Aufnahmeempfehlung der Klassenlehrperson.
 
-1
+###### § 3 2. Leistungsbeurteilung
 
-314.11
+<sup>1</sup> Massgebend für die Aufnahme sind die gemittelten Noten der beiden letzten vor dem Aufnahmeentscheid ausgestellten Semesterzeugnisse in den Bereichen Deutsch, Mathematik und Fremdsprachen (Französisch und Englisch). \*
 
-Mittelschulverordnung, MSV
+<sup>2</sup> Der Durchschnitt aus der doppelt gewichteten Mathematiknote und den Noten der anderen beiden Bereiche muss folgenden Wert erreichen:
 
-1 Massgebend für die Aufnahme sind die gemittelten Noten der beiden
-letzten vor dem Aufnahmeentscheid ausgestellten Semesterzeugnisse in
-den Bereichen Deutsch, Mathematik und Fremdsprachen (Französisch
-und Englisch).15
-2 Der Durchschnitt aus der doppelt gewichteten Mathematiknote und
-den Noten der anderen beiden Bereiche muss folgenden Wert erreichen:
-1. für den Übertritt aus der Primarschule mindestens 5.2;
-2. für den Übertritt aus der Orientierungsschule mindestens 5.0.
-3 Für den Übertritt aus der Orientierungsschule wird zudem vorausgesetzt, dass der Unterricht in allen Fächern, die in Niveaus geführt werden,
-im Niveau A besucht wurde.
+- 1. für den Übertritt aus der Primarschule mindestens 5.2;
+- 2. für den Übertritt aus der Orientierungsschule mindestens 5.0.
 
-§4
+<sup>3</sup> Für den Übertritt aus der Orientierungsschule wird zudem vorausgesetzt, dass der Unterricht in allen Fächern, die in Niveaus geführt werden, im Niveau A besucht wurde.
 
-3. Aufnahmeempfehlung
+###### § 4 3. Aufnahmeempfehlung
 
-1 Die Klassenlehrperson gibt eine Aufnahmeempfehlung ab. Sie kann
-„empfohlen“, „bedingt empfohlen“ oder „nicht empfohlen“ lauten.
-2 Die Empfehlung stützt sich auf eine Beurteilung des Lern- und Arbeitsverhaltens in allen Fächern und wird auf einem Beurteilungsformular festgehalten, das vom Mittelschulrat zu genehmigen ist. Die Eltern werden
-über die Empfehlung schriftlich orientiert.
-3 Die Lehrperson kann in begründeten Fällen auch dann eine Aufnahme
-empfehlen, wenn der für den Übertritt massgebende Notendurchschnitt
-nicht erreicht wird.
+<sup>1</sup> Die Klassenlehrperson gibt eine Aufnahmeempfehlung ab. Sie kann «empfohlen», «bedingt empfohlen» oder «nicht empfohlen» lauten.
 
-B.
-§5
+<sup>2</sup> Die Empfehlung stützt sich auf eine Beurteilung des Lern- und Arbeitsverhaltens in allen Fächern und wird auf einem Beurteilungsformular festgehalten, das vom Mittelschulrat zu genehmigen ist. Die Eltern werden über die Empfehlung schriftlich orientiert.
 
-Verfahren
-Kantonale Übertrittskommission
+<sup>3</sup> Die Lehrperson kann in begründeten Fällen auch dann eine Aufnahme empfehlen, wenn der für den Übertritt massgebende Notendurchschnitt nicht erreicht wird.
 
-Die Mittelschule wird in der kantonalen Übertrittskommission gemäss
-§ 65 der Volksschulverordnung4 vertreten durch:
-1. die Schulleitung;
-2. eine Lehrperson, die von der Lehrerkonferenz der Bildungsdirektion
-zur Wahl vorgeschlagen wird.
-§6
+## 1.2 Verfahren
 
-Anmeldetermin
+###### § 5 Kantonale Übertrittskommission
 
-Der Anmeldetermin für den Übertritt aus der Primarschule und der Orientierungsschule in die Mittelschule sowie der Zeitplan für das Aufnahmeverfahren wird von der kantonalen Übertrittskommission jeweils vor Beginn des der Aufnahme vorangehenden Schuljahres festgelegt sowie den
-Schulleitungen der Gemeindeschulen und der Mittelschule mitgeteilt.
-2
+<sup>1</sup> Die Mittelschule wird in der kantonalen Übertrittskommission gemäss § 65 der Volksschulverordnung[^3] vertreten durch:
 
-Mittelschulverordnung, MSV
+- 1. die Schulleitung;
+- 2. eine Lehrperson, die von der Lehrerkonferenz der Bildungsdirektion zur Wahl vorgeschlagen wird.
 
-§7
+###### § 6 Anmeldetermin
 
-314.11
+<sup>1</sup> Der Anmeldetermin für den Übertritt aus der Primarschule und der Orientierungsschule in die Mittelschule sowie der Zeitplan für das Aufnahmeverfahren wird von der kantonalen Übertrittskommission jeweils vor Beginn des der Aufnahme vorangehenden Schuljahres festgelegt sowie den Schulleitungen der Gemeindeschulen und der Mittelschule mitgeteilt.
 
-Information
+###### § 7 Information
 
-1 Die Schulleitung veröffentlicht die Anmeldetermine und die Aufnahmebedingungen bis Ende Januar im Amtsblatt.
-2 Sie führt jährlich Informationsveranstaltungen für Eltern, Schülerinnen
-und Schüler durch.
+<sup>1</sup> Die Schulleitung veröffentlicht die Anmeldetermine und die Aufnahmebedingungen bis Ende Januar im Amtsblatt.
 
-§8
+<sup>2</sup> Sie führt jährlich Informationsveranstaltungen für Eltern, Schülerinnen und Schüler durch.
 
-Anmeldung
+###### § 8 Anmeldung
 
-Für Primarschülerinnen und -schüler ist die Anmeldung bis zum festgelegten Zeitpunkt der Klassenlehrperson zu übergeben. Diese leitet die
-Anmeldung zusammen mit den erforderlichen Zeugniskopien und der
-Aufnahmeempfehlung fristgerecht an die Schulleitung der Mittelschule
-weiter.
-1
+<sup>1</sup> Für Primarschülerinnen und ‑schüler ist die Anmeldung bis zum festgelegten Zeitpunkt der Klassenlehrperson zu übergeben. Diese leitet die Anmeldung zusammen mit den erforderlichen Zeugniskopien und der Aufnahmeempfehlung fristgerecht an die Schulleitung der Mittelschule weiter.
 
-2 Für Schülerinnen und Schüler der Orientierungsschule erfolgt die Anmeldung durch die Eltern bis zum festgelegten Zeitpunkt an die Schulleitung der Mittelschule. Die Eltern informieren gleichzeitig die Klassenlehrperson. Der Anmeldung sind die erforderlichen Zeugniskopien sowie die
-Aufnahmeempfehlung beizulegen.
+<sup>2</sup> Für Schülerinnen und Schüler der Orientierungsschule erfolgt die Anmeldung durch die Eltern bis zum festgelegten Zeitpunkt an die Schulleitung der Mittelschule. Die Eltern informieren gleichzeitig die Klassenlehrperson. Der Anmeldung sind die erforderlichen Zeugniskopien sowie die Aufnahmeempfehlung beizulegen.
 
-§9
+###### § 9 Stellungnahme der Übertrittskommission
 
-Stellungnahme der Übertrittskommission
+<sup>1</sup> In folgenden Fällen werden die Anmeldungen der kantonalen Übertrittskommission zur Stellungnahme übermittelt:
 
-1 In folgenden Fällen werden die Anmeldungen der kantonalen Übertrittskommission zur Stellungnahme übermittelt:
-1. Schülerinnen und Schüler, welche zwar den erforderlichen Notendurchschnitt gemäss § 3 erreichen, aber nur über eine bedingte Aufnahmeempfehlung verfügen;
-2. Schülerinnen und Schüler, welche zwar über eine unbedingte Aufnahmeempfehlung gemäss § 4 verfügen, aber den erforderlichen
-Notendurchschnitt nicht erreichen.
+- 1. Schülerinnen und Schüler, welche zwar den erforderlichen Notendurchschnitt gemäss § 3 erreichen, aber nur über eine bedingte Aufnahmeempfehlung verfügen;
+- 2. Schülerinnen und Schüler, welche zwar über eine unbedingte Aufnahmeempfehlung gemäss § 4 verfügen, aber den erforderlichen Notendurchschnitt nicht erreichen.
 
-§ 64 und § 68 der Volksschulverordnung4 sind sinngemäss anwendbar.
-2
+<sup>2</sup> § 64 und § 68 der Volksschulverordnung[^4] sind sinngemäss anwendbar.
 
-§ 10
+###### § 10 Aufnahmeentscheid
 
-Aufnahmeentscheid
+<sup>1</sup> Die Schulleitung entscheidet über die Aufnahme und teilt den schriftlichen Entscheid den Eltern mit.
 
-1 Die Schulleitung entscheidet über die Aufnahme und teilt den schriftlichen Entscheid den Eltern mit.
-2 Sie informiert die zuständige Schulbehörde und die Klassenlehrperson
-über den Entscheid.
+<sup>2</sup> Sie informiert die zuständige Schulbehörde und die Klassenlehrperson über den Entscheid.
 
-Stand: 1. August 2018
+## 1.3 Schülerinnen und Schüler ausserkantonaler Schulen
 
-3
+###### § 11 Aufnahme bei ausserkantonalem Wohnsitz
 
-314.11
+<sup>1</sup> Schülerinnen und Schüler mit Wohnsitz in einem Kanton, mit welchem ein Schulabkommen besteht, werden gemäss den entsprechenden Bestimmungen aufgenommen.
 
-Mittelschulverordnung, MSV
+<sup>2</sup> Schülerinnen und Schüler mit Wohnsitz in anderen Kantonen können in die Mittelschule aufgenommen werden, wenn dadurch keine zusätzliche Klasse geführt werden muss und wenn sich die Eltern zur Zahlung eines Schulgeldes verpflichten.
 
-C.
+###### § 12 Übertritt aus ausserkantonalen Primar- und Orientierungsschulen
 
-Schülerinnen und Schüler ausserkantonaler Schulen
+<sup>1</sup> Schülerinnen und Schüler ausserkantonaler Primarschulen richten ihre Anmeldung direkt an die Schulleitung der Mittelschule. Im Übrigen finden die Aufnahmekriterien und das Aufnahmeverfahren dieser Verordnung sinngemäss Anwendung.
 
-§ 11
+<sup>2</sup> Für Schülerinnen und Schüler ausserkantonaler Schulen der Sekundarstufe I findet diese Verordnung sinngemäss Anwendung, sofern die Schulverhältnisse vergleichbar sind.
 
-Aufnahme bei ausserkantonalem Wohnsitz
+<sup>3</sup> Die Schulleitung kann eine Stellungnahme der kantonalen Übertrittskommission einholen.
 
-1 Schülerinnen und Schüler mit Wohnsitz in einem Kanton, mit welchem
-ein Schulabkommen besteht, werden gemäss den entsprechenden Bestimmungen aufgenommen.
-2 Schülerinnen und Schüler mit Wohnsitz in anderen Kantonen können
-in die Mittelschule aufgenommen werden, wenn dadurch keine zusätzliche Klasse geführt werden muss und wenn sich die Eltern zur Zahlung
-eines Schulgeldes verpflichten.
+###### § 13 Übertritt aus ausserkantonalen Mittelschulen
 
-§ 12
+<sup>1</sup> Schülerinnen und Schüler aus ausserkantonalen Mittelschulen mit schweizerisch anerkannter Maturität werden zu den Promotionsbedingungen aufgenommen, unter denen sie die vorher besuchte Schule verlassen haben.
 
-Übertritt aus ausserkantonalen Primar- und Orientierungsschulen
+<sup>2</sup> Es werden in der Regel keine Schülerinnen und Schüler aus ausserkantonalen Mittelschulen in das letzte Schuljahr der Mittelschule aufgenommen.
 
-1 Schülerinnen und Schüler ausserkantonaler Primarschulen richten
-ihre Anmeldung direkt an die Schulleitung der Mittelschule. Im Übrigen
-finden die Aufnahmekriterien und das Aufnahmeverfahren dieser Verordnung sinngemäss Anwendung.
-2 Für Schülerinnen und Schüler ausserkantonaler Schulen der Sekundarstufe I findet diese Verordnung sinngemäss Anwendung, sofern die
-Schulverhältnisse vergleichbar sind.
-3 Die Schulleitung kann eine Stellungnahme der kantonalen Übertrittskommission einholen.
+# 2 Schulbesuch
 
-§ 13
+## 2.1 Schulzeit
 
-Übertritt aus ausserkantonalen Mittelschulen
+###### § 14 \* Jährlich
 
-Schülerinnen und Schüler aus ausserkantonalen Mittelschulen mit
-schweizerisch anerkannter Maturität werden zu den Promotionsbedingungen aufgenommen, unter denen sie die vorher besuchte Schule verlassen haben.
-1
+<sup>1</sup> Das Schuljahr umfasst 37 bis 38 Unterrichtswochen.
 
-2 Es werden in der Regel keine Schülerinnen und Schüler aus ausserkantonalen Mittelschulen in das letzte Schuljahr der Mittelschule aufgenommen.
+###### § 15 \* Wöchentlich
 
-4
+<sup>1</sup> Der Unterricht findet von Montag bis Freitag statt.
 
-Mittelschulverordnung, MSV
+###### § 16 Täglich
 
-II.
+<sup>1</sup> Beginn und Dauer des täglichen Unterrichts in den einzelnen Klassen richten sich nach dem Stundenplan.
 
-SCHULBESUCH
+###### § 17 Pflichtlektionen
 
-A.
+<sup>1</sup> Die wöchentliche Unterrichtszeit beträgt zwischen 34 und 38 Lektionen. \*
 
-Schulzeit
+<sup>2</sup> Eine Lektion dauert in der Regel 45 Minuten.
 
-§ 14
+## 2.2 Absenzen
 
-314.11
+###### § 18 Grundsatz
 
-Jährlich16
+<sup>1</sup> Als Absenz gilt jede nicht besuchte Unterrichtsstunde.
 
-Das Schuljahr umfasst 37 bis 38 Unterrichtswochen.
-§ 15
+###### § 19 Nicht vorhersehbare Absenzen
 
-Wöchentlich
+<sup>1</sup> Als nicht vorhersehbare Absenzen gelten insbesondere Absenzen wegen Krankheit oder Unfall.
 
-1 Die wöchentliche Unterrichtszeit beträgt neun halbe Tage. Der Samstag ist schulfrei.
-2 Der Mittelschulrat kann ausnahmsweise die Ausdehnung der Unterrichtszeit auf einen zehnten Halbtag genehmigen, sofern dies aus schulorganisatorischen Gründen nötig ist.
+<sup>2</sup> Nicht vorhersehbare Absenzen sind dem Sekretariat umgehend zu melden.
 
-§ 16
+<sup>3</sup> Nach einer nicht vorhersehbaren Absenz ist der Klassenlehrperson binnen zehn Tagen eine begründete Entschuldigung vorzulegen. Bei minderjährigen Schülerinnen und Schülern muss diese von den Eltern unterzeichnet sein. \*
 
-Täglich
+###### § 20 Vorhersehbare Absenzen
 
-Beginn und Dauer des täglichen Unterrichts in den einzelnen Klassen
-richten sich nach dem Stundenplan.
-§ 17
+<sup>1</sup> Als Gründe für vorhersehbare Absenzen gelten insbesondere:
 
-Pflichtlektionen
+- 1. wichtige Anlässe in der Familie;
+- 2. berufs- und studienkundliche Anlässe;
+- 3. militärische Aufgebote;
+- 4. die Teilnahme an Leiterkursen von Jugend und Sport.
 
-1
+<sup>2</sup> Für vorhersehbare Absenzen ist der Schulleitung spätestens fünf Schultage vor Beginn der Abwesenheit ein begründetes Gesuch einzureichen.
 
-Die wöchentliche Unterrichtszeit beträgt 36 Lektionen.
+<sup>3</sup> Die Schulleitung entscheidet über das Gesuch und orientiert die Gesuchstellerin oder den Gesuchsteller sowie die betroffenen Lehrpersonen.
 
-2
+<sup>4</sup> Termine für ärztliche Behandlungen, Beratungen usw. sind nach Möglichkeit auf die unterrichtsfreie Zeit zu legen.
 
-Eine Lektion dauert in der Regel 45 Minuten.
+<sup>5</sup> Gesuche um Ferienverlängerung werden grundsätzlich nicht bewilligt.
 
-B.
-§ 18
+###### § 21 Dispensation vom Besuch einzelner Fächer
 
-Absenzen
-Grundsatz
+<sup>1</sup> Die Schulleitung kann in besonderen Fällen Schülerinnen und Schüler vom Besuch eines oder mehrerer Fächer beziehungsweise einzelner Lektionen dispensieren. Ein entsprechendes Gesuch erfolgt bei minderjährigen Schülerinnen und Schülern durch die Eltern. \*
 
-Als Absenz gilt jede nicht besuchte Unterrichtsstunde.
-§ 19
+<sup>2</sup> Werden gesundheitliche Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
 
-Nicht vorhersehbare Absenzen
+<sup>3</sup> Bei Sportdispensen hat die Schülerin oder der Schüler grundsätzlich in der Sportstunde anwesend zu sein; die Sportlehrperson entscheidet über die Teilnahme.
 
-1 Als nicht vorhersehbare Absenzen gelten insbesondere Absenzen wegen Krankheit oder Unfall.
-2 Nicht vorhersehbare Absenzen sind dem Sekretariat umgehend zu
-melden.
-3 Nach einer nicht vorhersehbaren Absenz ist der Klassenlehrperson
-binnen zehn Tagen eine begründete Entschuldigung vorzulegen. Bei minderjährigen Schülerinnen und Schülern muss diese von den Eltern unterzeichnet sein.19
+<sup>4</sup> Schülerinnen und Schüler, die Französisch, Englisch, Italienisch oder Spanisch als Muttersprache haben, können bis zur 4. Klasse im entsprechenden Fach dispensiert werden. Alle Prüfungen müssen absolviert werden.
 
-Stand: 1. August 2018
+###### § 22 Nacharbeit
 
-5
+<sup>1</sup> Die Schülerin oder der Schüler ist verpflichtet, den versäumten Unterrichtsstoff so rasch als möglich selbständig nachzuarbeiten.
 
-314.11
-§ 20
-1
+###### § 23 Absenzenkontrolle
 
-1.
-2.
-3.
-4.
+<sup>1</sup> Die Schulleitung regelt die Absenzenkontrolle.
 
-Mittelschulverordnung, MSV
+###### § 24 Unentschuldigte Absenzen
 
-Vorhersehbare Absenzen
+<sup>1</sup> Als unentschuldigt gilt:
 
-Als Gründe für vorhersehbare Absenzen gelten insbesondere:
-wichtige Anlässe in der Familie;
-berufs- und studienkundliche Anlässe;
-militärische Aufgebote;
-die Teilnahme an Leiterkursen von Jugend und Sport.
+- 1. jede nicht bewilligte Absenz;
+- 2. jede Absenz, deren Entschuldigung von der Klassenlehrperson oder der Schulleitung als unbegründet abgelehnt wurde.
 
-2 Für vorhersehbare Absenzen ist der Schulleitung spätestens fünf
-Schultage vor Beginn der Abwesenheit ein begründetes Gesuch einzureichen.
-3 Die Schulleitung entscheidet über das Gesuch und orientiert die Gesuchstellerin oder den Gesuchsteller sowie die betroffenen Lehrpersonen.
-4 Termine für ärztliche Behandlungen, Beratungen usw. sind nach Möglichkeit auf die unterrichtsfreie Zeit zu legen.
-5
+<sup>2</sup> Bei unentschuldigten Absenzen trifft die Klassenlehrperson disziplinarische Massnahmen gemäss Art. 25 Abs. 1 des Mittelschulgesetzes[^5]; vorbehalten bleiben Massnahmen der Schulleitung oder des Mittelschulrates gemäss Art. 25 Abs. 2 und 3 des Mittelschulgesetzes sowie die Einreichung eines Strafantrages gemäss § 88.
 
-Gesuche um Ferienverlängerung werden grundsätzlich nicht bewilligt.
+## 2.3 Schulpflicht
 
-§ 21
+###### § 25 Grundsatz
 
-Dispensation vom Besuch einzelner Fächer
+<sup>1</sup> Verlässt eine Schülerin oder ein Schüler vor Erfüllung der Schulpflicht die Mittelschule, ist sie oder er dadurch nicht von der Schulpflicht befreit.
 
-1 Die Schulleitung kann in besonderen Fällen Schülerinnen und Schüler
-vom Besuch eines oder mehrerer Fächer beziehungsweise einzelner
-Lektionen dispensieren. Ein entsprechendes Gesuch erfolgt bei minderjährigen Schülerinnen und Schülern durch die Eltern.19
-2 Werden gesundheitliche Gründe geltend gemacht, ist ein ärztliches
-Zeugnis vorzulegen.
-3 Bei Sportdispensen hat die Schülerin oder der Schüler grundsätzlich
-in der Sportstunde anwesend zu sein; die Sportlehrperson entscheidet
-über die Teilnahme.
-4 Schülerinnen und Schüler, die Französisch, Englisch, Italienisch oder
-Spanisch als Muttersprache haben, können bis zur 4. Klasse im entsprechenden Fach dispensiert werden. Alle Prüfungen müssen absolviert
-werden.
+<sup>2</sup> Die Schulleitung teilt den Austritt der zuständigen Schulbehörde mit.
 
-§ 22
+# 3 Unterricht
 
-Nacharbeit
+## 3.1 Grundsätze
 
-Die Schülerin oder der Schüler ist verpflichtet, den versäumten Unterrichtsstoff so rasch als möglich selbständig nachzuarbeiten.
-§ 23
+###### § 26 Gestaltung des Unterrichts
 
-Absenzenkontrolle
+<sup>1</sup> Die Lehrperson hat das Recht, im Rahmen des Lehrplans und unter Verwendung der obligatorischen Lehrmittel den Unterricht frei zu gestalten.
 
-Die Schulleitung regelt die Absenzenkontrolle.
-6
+###### § 27 \* Obligatorische Fächer
 
-Mittelschulverordnung, MSV
+<sup>1</sup> Obligatorische Fächer sind:
 
-§ 24
-1
+- 1. die Grundlagenfächer gemäss Art. 9 Abs. 2 des Reglements der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (MAR)[^6], wobei die Fächer Bildnerisches Gestalten und Musik unterreichtet werden;
+- 2. das Grundlagenfach Philosophie gemäss Art. 9 Abs. 2 bis MAR;
+- 3. ein Schwerpunktfach gemäss Art. 9 Abs. 3 MAR, im Rahmen von § 28;
+- 4. ein Ergänzungsfach gemäss Art. 9 Abs. 3 MAR, im Rahmen von § 34;
+- 5. die obligatorischen Fächer gemäss Art. 9 Abs. 5 bis MAR;
+- 6. die weiteren Pflichtfächer:
+  -  Sport;
+  -  Naturlehre;
+  -  Religion/Ethik;
+  -  Technisch angewandtes Gestalten;
+  -  Hauswirtschaft;
+  -  Medien und Informatik;
+  -  Wahlpflichtfächer gemäss §§ 38 ff.
 
-1.
-2.
+<sup>2</sup> Im Grundlagenbereich werden folgende Sprachen bestimmt:
 
-314.11
+- 1. Erstsprache: Deutsch;
+- 2. zweite Landessprache: Französisch;
+- 3. dritte Sprache: Englisch.
 
-Unentschuldigte Absenzen
+## 3.2 Schwerpunktfächer
 
-Als unentschuldigt gilt:
-jede nicht bewilligte Absenz;
-jede Absenz, deren Entschuldigung von der Klassenlehrperson oder
-der Schulleitung als unbegründet abgelehnt wurde.
+###### § 28 Angebot, Voraussetzung
 
-2 Bei unentschuldigten Absenzen trifft die Klassenlehrperson disziplinarische Massnahmen gemäss Art. 25 Abs. 1 des Mittelschulgesetzes2; vorbehalten bleiben Massnahmen der Schulleitung oder des Mittelschulrates
-gemäss Art. 25 Abs. 2 und 3 des Mittelschulgesetzes sowie die Einreichung eines Strafantrages gemäss § 88.
+<sup>1</sup> Der Mittelschulrat legt das Angebot der Schwerpunktfächer im Rahmen des MAR[^7] fest. \*
 
-C.
+<sup>2</sup> Ein Schwerpunktfach wird geführt, wenn sich mindestens sechs Schülerinnen oder Schüler dafür entscheiden.
 
-Schulpflicht
+###### § 29 Repetition eines Schuljahres 1. nach dem 1. oder 2. Semester der 4. Klasse
 
-§ 25
+<sup>1</sup> Die Schülerinnen und Schüler wählen unter den zustande gekommenen Schwerpunktfächern eines aus.
 
-Grundsatz
+###### § 30 2. nach dem 1. Semester der 5. Klasse
 
-1 Verlässt eine Schülerin oder ein Schüler vor Erfüllung der Schulpflicht
-die Mittelschule, ist sie oder er dadurch nicht von der Schulpflicht befreit.
-2
+<sup>1</sup> Die Schülerinnen und Schüler besuchen dasselbe Schwerpunktfach.
 
-Die Schulleitung teilt den Austritt der zuständigen Schulbehörde mit.
+<sup>2</sup> Wird dieses nicht geführt, wählen sie aus den durchgeführten Schwerpunktfächern eines aus und erarbeiten sich den fehlenden Unterrichtsstoff selbständig.
 
-III.
+###### § 31 3. nach dem 2. Semester der 5. Klasse oder nach dem 1. Semester der 6. Klasse
 
-UNTERRICHT
+<sup>1</sup> Die Schülerinnen und Schüler besuchen dasselbe Schwerpunktfach.
 
-A.
+<sup>2</sup> Wird dieses nicht geführt, beenden sie mit ihrer bisherigen Klasse das Schwerpunktfach und absolvieren die entsprechende Maturitätsprüfung.
 
-Grundsätze
+<sup>3</sup> Massgebend für die Promotion und die Maturität sind in jedem Fall die zuletzt erzielten Noten der beiden Semester der 6. Klasse.
 
-§ 26
+<sup>4</sup> Eine repetitionsbedingt verminderte Zahl an Wochenlektionen ist durch Belegung von zusätzlichen Wahlpflichtfächern zu kompensieren.
 
-Gestaltung des Unterrichts
+###### § 32 4. bei nicht bestandener Maturitätsprüfung
 
-Die Lehrperson hat das Recht, im Rahmen des Lehrplans und unter Verwendung der obligatorischen Lehrmittel den Unterricht frei zu gestalten.
-§ 27
+<sup>1</sup> Die Maturitätsverordnung[^8] regelt die Wiederholung.
 
-Obligatorische Fächer
+###### § 33 Austauschschülerinnen und ‑schüler
 
-Obligatorische Fächer sind:
-1. Deutsch;
-2. Französisch;
-3. Englisch;
-4. Mathematik;
-5. Biologie;
-6. Chemie;
-7. Physik;
-8. Naturlehre;
-Stand: 1. August 2018
+<sup>1</sup> Für Schülerinnen und Schüler, die nach der 4. Klasse ein Austauschjahr absolvieren und anschliessend in eine 5. Klasse eintreten, in der ihr Schwerpunktfach nicht geführt wird, gilt § 31 sinngemäss.
 
-7
+## 3.3 Ergänzungsfächer
 
-314.11
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-B.
+###### § 34 Angebot, Voraussetzung
 
-Mittelschulverordnung, MSV
+<sup>1</sup> Der Mittelschulrat legt das Angebot der Ergänzungsfächer im Rahmen des MAR[^9] fest. \*
 
-Geschichte;
-Philosophie;
-Religion/Ethik;
-Geografie;
-Einführung in Wirtschaft und Recht;
-Bildnerisches Gestalten;
-Technisch angewandtes Gestalten;
-Musik;
-Sport;
-Hauswirtschaft;
-Tastaturschreiben/Informatik;
-ein Schwerpunktfach;
-ein Ergänzungsfach;
-Wahlpflichtfächer.
-Schwerpunktfächer
+<sup>2</sup> Ein Ergänzungsfach wird geführt, wenn sich mindestens sechs Schülerinnen oder Schüler dafür entscheiden.
 
-§ 28
+<sup>3</sup> Das Ergänzungsfach Musik kann nur gewählt werden, wenn zusätzlich Instrumental- oder Gesangsunterricht besucht wird.
 
-Angebot, Voraussetzung
+<sup>4</sup> Damit ein Ergänzungsfach auch als Wahlpflichtfach geführt werden kann, muss es von mindestens fünf Schülerinnen oder Schülern als Ergänzungsfach gewählt werden.
 
-1 Der Mittelschulrat legt das Angebot der Schwerpunktfächer im Rahmen des Maturitäts-Anerkennungsreglements5 fest.
-2 Ein Schwerpunktfach wird geführt, wenn sich mindestens sechs Schülerinnen oder Schüler dafür entscheiden.
+###### § 35 Repetition eines Schuljahres 1. nach dem 1. oder 2. Semester der 5. Klasse
 
-§ 29
+<sup>1</sup> Die Schülerinnen und Schüler wählen unter den zustande gekommenen Ergänzungsfächern der 5. Klasse eines aus.
 
-Repetition eines Schuljahres
-1. nach dem 1. oder 2. Semester der 4. Klasse
+###### § 36 2. nach dem 1. Semester der 6. Klasse
 
-Die Schülerinnen und Schüler wählen unter den zustande gekommenen
-Schwerpunktfächern eines aus.
-§ 30
-1
+<sup>1</sup> Die Schülerinnen und Schüler besuchen dasselbe Ergänzungsfach.
 
-2. nach dem 1. Semester der 5. Klasse
+<sup>2</sup> Wird dieses nicht geführt, besuchen sie das Ergänzungsfach weiterhin in der 6. Klasse sofern:
 
-Die Schülerinnen und Schüler besuchen dasselbe Schwerpunktfach.
+- 1. sie im 1. Semester im Ergänzungsfach mindestens die Note 5 erreichten und
+- 2. der Besuch des Ergänzungsfachs vom Stundenplan her möglich ist.
 
-2 Wird dieses nicht geführt, wählen sie aus den durchgeführten Schwerpunktfächern eines aus und erarbeiten sich den fehlenden Unterrichtsstoff selbständig.
+<sup>3</sup> Massgebend für die Promotion und die Maturität sind in jedem Fall die zuletzt erzielten Noten der beiden Semester der 6. Klasse.
 
-§ 31
-1
+<sup>4</sup> Wird das gewählte Ergänzungsfach in der 5. Klasse nicht geführt und ist eine der oben genannten Voraussetzungen nicht erfüllt, müssen die Schülerinnen und Schüler aus den durchgeführten Ergänzungsfächern neu auswählen. Allenfalls muss der Unterrichtsstoff des 1. Semesters selbständig nachgeholt werden.
 
-8
+<sup>5</sup> Eine repetitionsbedingt verminderte Zahl an Wochenlektionen ist durch Belegung von zusätzlichen Wahlpflichtfächern zu kompensieren.
 
-3. nach dem 2. Semester der 5. Klasse oder nach dem
-1. Semester der 6. Klasse
+###### § 37 3. bei nicht bestandener Maturitätsprüfung
 
-Die Schülerinnen und Schüler besuchen dasselbe Schwerpunktfach.
+<sup>1</sup> Die Schülerinnen und Schüler besuchen dasselbe Ergänzungsfach.
 
-Mittelschulverordnung, MSV
+<sup>2</sup> Wird dieses nicht geführt, werden sie vom Besuch des Ergänzungsfachs für die 6. Klasse dispensiert, falls sie in den beiden Semestern der 6. Klasse im Ergänzungsfach einen Notendurchschnitt von mindestens 5.0 erreichten.
 
-314.11
+<sup>3</sup> Massgebend für die Promotion und die Maturität sind in jedem Fall die zuletzt erzielten Noten der beiden Semester der 6. Klasse.
 
-2 Wird dieses nicht geführt, beenden sie mit ihrer bisherigen Klasse das
-Schwerpunktfach und absolvieren die entsprechende Maturitätsprüfung.
-3 Massgebend für die Promotion und die Maturität sind in jedem Fall die
-zuletzt erzielten Noten der beiden Semester der 6. Klasse.
-4 Eine repetitionsbedingt verminderte Zahl an Wochenlektionen ist
-durch Belegung von zusätzlichen Wahlpflichtfächern zu kompensieren.
+<sup>4</sup> Wird das gewählte Ergänzungsfach in der neuen 6. Klasse nicht geführt und ist die oben genannte Voraussetzung nicht erfüllt, müssen die Schülerinnen und Schüler aus den durchgeführten Ergänzungsfächern neu auswählen. Allenfalls muss der Unterrichtsstoff der 5. Klasse selbständig nachgeholt werden.
 
-§ 32
+<sup>5</sup> Eine repetitionsbedingt verminderte Zahl an Wochenlektionen ist durch Belegung von zusätzlichen Wahlpflichtfächern zu kompensieren.
 
-4. bei nicht bestandener Maturitätsprüfung
+## 3.4 Wahlpflichtfächer
 
-Die Maturitätsverordnung6 regelt die Wiederholung.
-§ 33
+###### § 38 Begriff
 
-Austauschschülerinnen und –schüler
+<sup>1</sup> Wahlpflichtfächer sind Pflichtlektionen gemäss Stundentafel, welche die Schülerinnen und Schüler aus einem jährlich wechselnden Angebot auswählen.
 
-Für Schülerinnen und Schüler, die nach der 4. Klasse ein Austauschjahr
-absolvieren und anschliessend in eine 5. Klasse eintreten, in der ihr
-Schwerpunktfach nicht geführt wird, gilt § 31 sinngemäss.
-C.
+###### § 39 Voraussetzung
 
-Ergänzungsfächer
+<sup>1</sup> Ein Wahlpflichtfach wird geführt, wenn die dafür erforderliche Mindestzahl erreicht wird:
 
-§ 34
+- 1. bei Wahlpflichtfächern, die von einer Lehrperson unterrichtet werden: acht Schülerinnen und Schüler;
+- 2. bei Wahlpflichtfächern, die von zwei Lehrpersonen unterrichtet werden: 12 Schülerinnen und Schüler.
 
-Angebot, Voraussetzung
+<sup>2</sup> Bei den Wahlpflichtfächern Chor, Orchester und Blasmusik werden die ebenfalls teilnehmenden Schülerinnen und Schüler der 1. bis 3. Klasse mitgezählt.
 
-1 Der Mittelschulrat legt das Angebot der Ergänzungsfächer im Rahmen
-des Maturitäts-Anerkennungsreglements5 fest.
-2 Ein Ergänzungsfach wird geführt, wenn sich mindestens sechs Schülerinnen oder Schüler dafür entscheiden.
-3 Das Ergänzungsfach Musik kann nur gewählt werden, wenn zusätzlich
-Instrumental- oder Gesangsunterricht besucht wird.
-4 Damit ein Ergänzungsfach auch als Wahlpflichtfach geführt werden
-kann, muss es von mindestens fünf Schülerinnen oder Schülern als Ergänzungsfach gewählt werden.
+###### § 40 Anzahl Wochenlektionen
 
-§ 35
+<sup>1</sup> Ein Wahlpflichtfach umfasst in der Regel zwei Wochenlektionen.
 
-Repetition eines Schuljahres
-1. nach dem 1. oder 2. Semester der 5. Klasse
+<sup>2</sup> Die Schülerinnen und Schüler können neben den obligatorisch zu belegenden weitere Wahlpflichtfächer besuchen, wobei ihr Wochenpensum 40 Lektionen nicht übersteigen darf.
 
-Die Schülerinnen und Schüler wählen unter den zustande gekommenen
-Ergänzungsfächern der 5. Klasse eines aus.
-§ 36
-1
+<sup>3</sup> Die Belegung eines Wahlpflichtfachs verpflichtet zum Besuch während des ganzen Schuljahres.
 
-2. nach dem 1. Semester der 6. Klasse
+###### § 41 Organisation
 
-Die Schülerinnen und Schüler besuchen dasselbe Ergänzungsfach.
+<sup>1</sup> Jede Fachschaft erstellt ein Konzept für die Wahlpflichtfächer aus ihrem Bereich.
 
-Stand: 1. August 2018
+<sup>2</sup> Die Lehrerkonferenz genehmigt die Konzepte und entscheidet über das Angebot der Wahlpflichtfächer.
 
-9
+<sup>3</sup> Der Schulleitung obliegt die Organisation.
 
-314.11
+###### § 42 Ergänzungsfächer als Wahlpflichtfächer
 
-Mittelschulverordnung, MSV
+<sup>1</sup> Ein Ergänzungsfach, das als Wahlpflichtfach belegt wird, kann auch nur während eines einzelnen Schuljahres besucht werden.
 
-2 Wird dieses nicht geführt, besuchen sie das Ergänzungsfach weiterhin
-in der 6. Klasse sofern:
-1. sie im 1. Semester im Ergänzungsfach mindestens die Note 5 erreichten und
-2. der Besuch des Ergänzungsfachs vom Stundenplan her möglich ist.
-3 Massgebend für die Promotion und die Maturität sind in jedem Fall die
-zuletzt erzielten Noten der beiden Semester der 6. Klasse.
-4 Wird das gewählte Ergänzungsfach in der 5. Klasse nicht geführt und
-ist eine der oben genannten Voraussetzungen nicht erfüllt, müssen die
-Schülerinnen und Schüler aus den durchgeführten Ergänzungsfächern
-neu auswählen. Allenfalls muss der Unterrichtsstoff des 1. Semesters
-selbständig nachgeholt werden.
-5 Eine repetitionsbedingt verminderte Zahl an Wochenlektionen ist
-durch Belegung von zusätzlichen Wahlpflichtfächern zu kompensieren.
+###### § 43 Öffentlichkeit von Wahlpflichtfächern
 
-§ 37
-1
+<sup>1</sup> Wahlpflichtfächer, die aufgrund der Schülerzahl zustande gekommen sind, können im Rahmen der Erwachsenenbildung öffentlich ausgeschrieben werden.
 
-3. bei nicht bestandener Maturitätsprüfung
+###### § 44 Instrumental- und Gesangsunterricht
 
-Die Schülerinnen und Schüler besuchen dasselbe Ergänzungsfach.
+<sup>1</sup> Der Instrumental- und Gesangsunterricht steht grundsätzlich allen Schülerinnen und Schülern der Mittelschule offen. Der Unterricht wird durch den Kanton und durch Beiträge der Eltern finanziert.
 
-2 Wird dieses nicht geführt, werden sie vom Besuch des Ergänzungsfachs für die 6. Klasse dispensiert, falls sie in den beiden Semestern der
-6. Klasse im Ergänzungsfach einen Notendurchschnitt von mindestens
-5.0 erreichten.
-3 Massgebend für die Promotion und die Maturität sind in jedem Fall die
-zuletzt erzielten Noten der beiden Semester der 6. Klasse.
-4 Wird das gewählte Ergänzungsfach in der neuen 6. Klasse nicht geführt und ist die oben genannte Voraussetzung nicht erfüllt, müssen die
-Schülerinnen und Schüler aus den durchgeführten Ergänzungsfächern
-neu auswählen. Allenfalls muss der Unterrichtsstoff der 5. Klasse selbständig nachgeholt werden.
-5 Eine repetitionsbedingt verminderte Zahl an Wochenlektionen ist
-durch Belegung von zusätzlichen Wahlpflichtfächern zu kompensieren.
+<sup>2</sup> Schülerinnen und Schülern der 4. Klasse, die den Instrumental- oder Gesangsunterricht besuchen wollen, sowie solchen der 5. und 6. Klasse, die das Ergänzungsfach Musik oder eines der Wahlpflichtfächer Chor, Orchester und Blasmusik besuchen, wird der Einzelunterricht zu wöchentlich 45 Minuten unentgeltlich erteilt.
 
-D.
+<sup>3</sup> Wird dieser Einzelunterricht an einer anderen Musikschule besucht, übernimmt die Mittelschule die Kosten ganz oder teilweise.
 
-Wahlpflichtfächer
+###### § 45 Organisation
 
-§ 38
+<sup>1</sup> Die Schulleitung ist zuständig für die Organisation des Instrumental- und Gesangsunterrichts.
 
-Begriff
+<sup>2</sup> Sie kann diese einer Lehrperson übertragen und deren Aufgaben sowie die Entschädigung in einem Pflichtenheft regeln.
 
-Wahlpflichtfächer sind Pflichtlektionen gemäss Stundentafel, welche die
-Schülerinnen und Schüler aus einem jährlich wechselnden Angebot auswählen.
-10
+## 3.5 Maturaarbeit
 
-Mittelschulverordnung, MSV
+###### § 46 \* Grundsatz
 
-§ 39
+<sup>1</sup> Die Schülerinnen und Schüler verfassen während des 2. Semesters der 5. Klasse und des 1. Semesters der 6. Klasse allein oder in einer Gruppe eine eigenständige schriftliche Maturaarbeit.
 
-314.11
+<sup>2</sup> Die Note der Maturaarbeit ist Bestandteil des Maturitätsabschlusses.
 
-Voraussetzung
+###### § 47 Repetition
 
-1 Ein Wahlpflichtfach wird geführt, wenn die dafür erforderliche Mindestzahl erreicht wird:
-1. bei Wahlpflichtfächern, die von einer Lehrperson unterrichtet werden: acht Schülerinnen und Schüler;
-2. bei Wahlpflichtfächern, die von zwei Lehrpersonen unterrichtet werden: 12 Schülerinnen und Schüler.
-2 Bei den Wahlpflichtfächern Chor, Orchester und Blasmusik werden die
-ebenfalls teilnehmenden Schülerinnen und Schüler der 1. bis 3. Klasse
-mitgezählt.
+<sup>1</sup> Bei einer Repetition nach dem 1. Semester der 5. Klasse erstellen die Schülerinnen und Schüler die Maturaarbeit im gleichen zeitlichen Rahmen, der für die neue Klasse gilt.
 
-§ 40
-1
+<sup>2</sup> Bei einer Repetition nach dem 2. Semester der 5. Klasse kann die Maturaarbeit wahlweise mit der alten oder der neuen Klasse erstellt werden.
 
-Anzahl Wochenlektionen
+<sup>3</sup> Bei einer Repetition nach dem 1. Semester der 6. Klasse kann die Maturaarbeit in der neuen Klasse wiederholt werden.
 
-Ein Wahlpflichtfach umfasst in der Regel zwei Wochenlektionen.
+<sup>4</sup> Bei nicht bestandener Maturitätsprüfung wird die Maturaarbeit nicht wiederholt.
 
-2 Die Schülerinnen und Schüler können neben den obligatorisch zu belegenden weitere Wahlpflichtfächer besuchen, wobei ihr Wochenpensum
-40 Lektionen nicht übersteigen darf.
-3 Die Belegung eines Wahlpflichtfachs verpflichtet zum Besuch während
-des ganzen Schuljahres.
+###### § 47a \* Ablehnung der Maturaarbeit
 
-§ 41
+<sup>1</sup> Die Maturaarbeit wird bei verspäteter Abgabe, unselbständigem Verfassen oder systematischem Unterschlagen von Quellenangaben nicht angenommen.
 
-Organisation
+<sup>2</sup> Die Ausführungsbestimmungen des Mittelschulrates können für Härtefälle Ausnahmen vorsehen.
 
-1 Jede Fachschaft erstellt ein Konzept für die Wahlpflichtfächer aus ihrem Bereich.
-2 Die Lehrerkonferenz genehmigt die Konzepte und entscheidet über
-das Angebot der Wahlpflichtfächer.
-3
+###### § 48 \* Ausführungsbestimmungen
 
-Der Schulleitung obliegt die Organisation.
+<sup>1</sup> Der Mittelschulrat erlässt die Ausführungsbestimmungen.
 
-§ 42
+## 3.6 Séjour linguistique et culturel
 
-Ergänzungsfächer als Wahlpflichtfächer
+###### § 49 Grundsatz
 
-Ein Ergänzungsfach, das als Wahlpflichtfach belegt wird, kann auch nur
-während eines einzelnen Schuljahres besucht werden.
-§ 43
+<sup>1</sup> Der Séjour linguistique et culturel ist ein obligatorischer Aufenthalt in der französischen Schweiz oder der übrigen Frankophonie.
 
-Öffentlichkeit von Wahlpflichtfächern
+<sup>2</sup> Er bietet den Schülerinnen und Schülern die Möglichkeit:
 
-Wahlpflichtfächer, die aufgrund der Schülerzahl zustande gekommen
-sind, können im Rahmen der Erwachsenenbildung öffentlich ausgeschrieben werden.
+- 1. die im Unterricht erworbenen Kenntnisse der zweiten Landessprache anzuwenden und gezielt zu erweitern;
+- 2. in direkten Kontakt mit der frankophonen Bevölkerung zu treten;
+- 3. einen Einblick in die kulturelle Vielfalt der gewählten Region zu erhalten;
+- 4. ihre Selbst- und Sozialkompetenz zu entfalten;
+- 5. den Aufenthalt gemäss ihren individuellen Bedürfnissen zu gestalten.
 
-Stand: 1. August 2018
+###### § 50 \* Dauer und Zeitpunkt
 
-11
+<sup>1</sup> Der Aufenthalt dauert in der Regel 21 aufeinander folgende Tage, Hin- und Rückreise inbegriffen. Die Schulleitung kann auf Gesuch hin in begründeten Fällen eine Aufteilung des Aufenthalts in zwei Teile von jeweils 14 aufeinander folgenden Tagen bewilligen.
 
-314.11
-§ 44
+<sup>2</sup> Der Aufenthalt muss zwischen dem Abschluss der 2. und vor Beginn der 6. Klasse absolviert werden.
 
-Mittelschulverordnung, MSV
+<sup>3</sup> In der 3. Klasse stellt die Mittelschule eine Schulwoche zur Verfügung, die restliche Dauer geht zu Lasten der Schulferien.
 
-Instrumental- und Gesangsunterricht
+###### § 51 Kosten
 
-1 Der Instrumental- und Gesangsunterricht steht grundsätzlich allen
-Schülerinnen und Schülern der Mittelschule offen. Der Unterricht wird
-durch den Kanton und durch Beiträge der Eltern finanziert.
-2 Schülerinnen und Schülern der 4. Klasse, die den Instrumental- oder
-Gesangsunterricht besuchen wollen, sowie solchen der 5. und 6. Klasse,
-die das Ergänzungsfach Musik oder eines der Wahlpflichtfächer Chor,
-Orchester und Blasmusik besuchen, wird der Einzelunterricht zu wöchentlich 45 Minuten unentgeltlich erteilt.
-3 Wird dieser Einzelunterricht an einer anderen Musikschule besucht,
-übernimmt die Mittelschule die Kosten ganz oder teilweise.
+<sup>1</sup> Die individuellen Kosten sind von den Eltern zu tragen.
 
-§ 45
+###### § 52 Ausführungsbestimmungen
 
-Organisation
+<sup>1</sup> Die Schulleitung erlässt die Ausführungsbestimmungen.
 
-1 Die Schulleitung ist zuständig für die Organisation des Instrumentalund Gesangsunterrichts.
-2 Sie kann diese einer Lehrperson übertragen und deren Aufgaben sowie die Entschädigung in einem Pflichtenheft regeln.
+# 4 Beurteilung und Promotion
 
-E.
+## 4.1 Zeugnis und Zwischenberichte
 
-Maturaarbeit
+###### § 53 Zeugnis
 
-§ 46
+<sup>1</sup> Am Ende jedes Semesters wird ein Zeugnis ausgestellt, das von der Klassenlehrperson kontrolliert und unterzeichnet wird.
 
-Grundsatz15
+###### § 54 Zwischenbericht
 
-1 Die Schülerinnen und Schüler verfassen während des 2. Semesters
-der 5. Klasse und des 1. Semesters der 6. Klasse allein oder in einer
-Gruppe eine eigenständige schriftliche Maturaarbeit.
-2
+<sup>1</sup> Neu eingetretenen Schülerinnen und Schülern sowie jenen, deren Leistungen eine Beförderung in Frage stellen, wird bis zur Semestermitte ein Zwischenbericht ausgestellt.
 
-Die Note der Maturaarbeit ist Bestandteil des Maturitätsabschlusses.
+## 4.2 Beurteilung von Leistung und Verhalten
 
-§ 47
+###### § 55 Beurteilung der Leistung
 
-Repetition
+<sup>1</sup> Die Leistungen in den einzelnen Fächern werden mit Noten bewertet. Die Bewertung erfolgt mit den Ziffern 6 bis 1 sowie mit halben Noten (5.5; 4.5; 3.5; 2.5; 1.5).
 
-1 Bei einer Repetition nach dem 1. Semester der 5. Klasse erstellen die
-Schülerinnen und Schüler die Maturaarbeit im gleichen zeitlichen Rahmen, der für die neue Klasse gilt.
-2 Bei einer Repetition nach dem 2. Semester der 5. Klasse kann die Maturaarbeit wahlweise mit der alten oder der neuen Klasse erstellt werden.
-3 Bei einer Repetition nach dem 1. Semester der 6. Klasse kann die Maturaarbeit in der neuen Klasse wiederholt werden.
-4 Bei nicht bestandener Maturitätsprüfung wird die Maturaarbeit nicht
-wiederholt.
+<sup>2</sup> Bedeutung der Noten:
 
-12
+- 1. 6 = sehr gut
+- 2. 5 = gut
+- 3. 4 = genügend
+- 4. 3 = ungenügend
+- 5. 2 = schwach
+- 6. 1 = sehr schwach
 
-Mittelschulverordnung, MSV
+<sup>3</sup> In den Wahlpflichtfächern kann auf eine Benotung verzichtet werden.
 
-§ 47a
+###### § 55a \* Unregelmässigkeiten bei Prüfungen
 
-314.11
+<sup>1</sup> Die Benützung unerlaubter Hilfsmittel sowie andere Unregelmässigkeiten führen zu einer Bewertung der Prüfung mit der Note 1 (sehr schwach).
 
-Ablehnung der Maturaarbeit18
+<sup>2</sup> Liegt lediglich der Verdacht einer Unregelmässigkeit vor, hat die Schülerin oder der Schüler die Prüfung mit neuen Aufgaben zu wiederholen.
 
-1 Die Maturaarbeit wird bei verspäteter Abgabe, unselbständigem Verfassen oder systematischem Unterschlagen von Quellenangaben nicht
-angenommen.
-2 Die Ausführungsbestimmungen des Mittelschulrates können für Härtefälle Ausnahmen vorsehen.
+###### § 56 Beurteilung von Einsatz und Betragen
 
-§ 48
+<sup>1</sup> Schülerinnen und Schülern, deren Einsatz oder Betragen in einem bestimmten Fach zu beanstanden ist, wird zur Leistungsnote eine Bemerkung eingetragen.
 
-Ausführungsbestimmungen15
+<sup>2</sup> Zulässig sind folgende Bemerkungen: «Einsatz unbefriedigend», «Einsatz schlecht», «Betragen unbefriedigend», «Betragen schlecht».
 
-Der Mittelschulrat erlässt die Ausführungsbestimmungen.
-F.
-§ 49
+###### § 57 Jahresexamen
 
-Séjour linguistique et culturel
-Grundsatz
+<sup>1</sup> Die Schulleitung bestimmt zwei Fächer, in denen ein Jahresexamen durchgeführt wird.
 
-Der Séjour linguistique et culturel ist ein obligatorischer Aufenthalt in
-der französischen Schweiz oder der übrigen Frankophonie.
-1
+<sup>2</sup> Für das Zeugnis des zweiten Semesters zählt die Note des Jahresexamens im entsprechenden Fach ein Drittel.
 
-Er bietet den Schülerinnen und Schülern die Möglichkeit:
-die im Unterricht erworbenen Kenntnisse der zweiten Landessprache anzuwenden und gezielt zu erweitern;
-2. in direkten Kontakt mit der frankophonen Bevölkerung zu treten;
-3. einen Einblick in die kulturelle Vielfalt der gewählten Region zu erhalten;
-4. ihre Selbst- und Sozialkompetenz zu entfalten;
-5. den Aufenthalt gemäss ihren individuellen Bedürfnissen zu gestalten.
-2
+## 4.3 Promotion
 
-1.
+###### § 58 \* Promotionsfächer
 
-§ 50
+<sup>1</sup> Für die Promotion werden berücksichtigt: \*
 
-Dauer und Zeitpunkt21
+- 1. die Fächer gemäss § 27 Abs. 1 Ziff. 1–5;
+- 2. das Pflichtfach Naturlehre gemäss § 27 Abs. 1 Ziff. 6 lit. b.
 
-1 Der Aufenthalt dauert in der Regel 21 aufeinander folgende Tage, Hinund Rückreise inbegriffen. Die Schulleitung kann auf Gesuch hin in begründeten Fällen eine Aufteilung des Aufenthalts in zwei Teile von jeweils
-14 aufeinander folgenden Tagen bewilligen.
-2 Der Aufenthalt muss zwischen dem Abschluss der 2. und vor Beginn
-der 6. Klasse absolviert werden.
-3 In der 3. Klasse stellt die Mittelschule eine Schulwoche zur Verfügung,
-die restliche Dauer geht zu Lasten der Schulferien.
+<sup>2</sup> Im ersten Semester der 6. Klasse wird auch die Bewertung der Maturaarbeit für die Promotion berücksichtigt.
 
-Stand: 1. August 2018
+###### § 59 \* Definitive Promotion
 
-13
+<sup>1</sup> Eine Schülerin oder ein Schüler wird definitiv befördert, wenn in den Promotionsfächern:
 
-314.11
-§ 51
+- 1. die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
+- 2. nicht mehr als vier Noten unter 4 liegen.
 
-Mittelschulverordnung, MSV
+###### § 60 \* Provisorische Promotion
 
-Kosten
+<sup>1</sup> Soweit die nachfolgenden Regelungen nichts anderes bestimmen, werden Schülerinnen und Schüler, welche die Bedingungen zur definitiven Promotion nicht erfüllen, provisorisch befördert.
 
-Die individuellen Kosten sind von den Eltern zu tragen.
-§ 52
+<sup>2</sup> Während der 1. und 2. Klasse kann eine Schülerin oder ein Schüler nur einmal, während der 3. bis 6. Klasse höchstens zweimal provisorisch befördert werden.
 
-Ausführungsbestimmungen
+###### § 61 \* Repetition
 
-Die Schulleitung erlässt die Ausführungsbestimmungen.
-IV.
+<sup>1</sup> Schülerinnen und Schüler müssen die letzten beiden Semester wiederholen, wenn sie die Bedingungen:
 
-BEURTEILUNG UND PROMOTION
+- 1. \* zur definitiven Promotion in zwei aufeinanderfolgenden Semestern oder am Ende des 2. Semesters der 5. Klasse nicht erfüllen; oder
+- 2. zur provisorischen Promotion nicht erfüllen.
+- 3. \* für die Annahme der Maturaarbeit nicht erfüllen.
 
-A.
+<sup>2</sup> Eine Repetition ist frühestens am Ende der 2. Klasse möglich.
 
-Zeugnis und Zwischenberichte
+<sup>3</sup> Während der Gymnasialzeit kann eine Schülerin oder ein Schüler nur einmal repetieren. In besonderen Fällen kann die Lehrerkonferenz eine zweite Repetition zulassen.
 
-§ 53
+<sup>4</sup> Für die Wiederholung der Maturitätsprüfung ist eine zweite Repetition möglich.
 
-Zeugnis
+<sup>5</sup> Repetierende Schülerinnen und Schüler gelten im ersten Semester ihrer Rückversetzung als definitiv befördert.
 
-Am Ende jedes Semesters wird ein Zeugnis ausgestellt, das von der Klassenlehrperson kontrolliert und unterzeichnet wird.
-§ 54
+###### § 62 \* Ausschluss
 
-Zwischenbericht
+<sup>1</sup> Wer die Voraussetzungen weder für eine definitive oder provisorische Promotion noch für eine Repetition erfüllt, wird vom weiteren Besuch der Mittelschule ausgeschlossen.
 
-Neu eingetretenen Schülerinnen und Schülern sowie jenen, deren Leistungen eine Beförderung in Frage stellen, wird bis zur Semestermitte ein
-Zwischenbericht ausgestellt.
-B.
+# 5 Lehrpersonen
 
-Beurteilung von Leistung und Verhalten
+###### § 63 \* …
 
-§ 55
+###### § 64 Klassenlehrperson
 
-Beurteilung der Leistung
+<sup>1</sup> Die Schulleitung bestimmt für jede Klasse eine verantwortliche Klassenlehrperson.
 
-1 Die Leistungen in den einzelnen Fächern werden mit Noten bewertet.
-Die Bewertung erfolgt mit den Ziffern 6 bis 1 sowie mit halben Noten (5.5;
-4.5; 3.5; 2.5; 1.5).
+<sup>2</sup> Die Klassenlehrperson ist Kontaktperson zwischen Schule und Klasse und ist erste Ansprechperson für Schülerinnen und Schüler sowie deren Eltern.
 
-6
-5
+<sup>3</sup> Sie ist insbesondere zuständig für die Beratung der Schülerinnen und Schüler in schulischen und persönlichen Fragen.
 
-Bedeutung der Noten:
-sehr gut
-4
-gut
-3
+<sup>4</sup> Sie kann die Lehrpersonen ihrer Klasse zu Besprechungen einladen.
 
-3
+###### § 65 Fachberatung
 
-In den Wahlpflichtfächern kann auf eine Benotung verzichtet werden.
+<sup>1</sup> Die Fachberatung bezweckt, die Unterrichtsqualität in pädagogischer, fachlicher und methodisch-didaktischer Hinsicht zu sichern und kontinuierlich weiterzuentwickeln.
 
-2
+<sup>2</sup> Das Verfahren und die Aufgaben der Fachberatung werden im Qualitätskonzept geregelt.
 
-§ 55a
+###### § 66–73 \* …
 
-genügend
-ungenügend
+# 6 Lehrerkonferenz
 
-2
-1
+###### § 74 Aufgaben
 
-schwach
-sehr schwach
+<sup>1</sup> Die Lehrerkonferenz ist zuständig für die ihr durch das Mittelschulgesetz[^10] zugewiesenen Aufgaben.
 
-Unregelmässigkeiten bei Prüfungen20
+<sup>2</sup> Sie wählt:
 
-1 Die Benützung unerlaubter Hilfsmittel sowie andere Unregelmässigkeiten führen zu einer Bewertung der Prüfung mit der Note 1 (sehr
-schwach).
+- 1. einen Ausschuss von drei bis fünf Mitgliedern zur Wahrnehmung spezieller, ihm von der Lehrerkonferenz oder der Schulleitung übertragener Aufgaben;
+- 2. weitere Kommissionen und Arbeitsgruppen.
 
-14
+<sup>3</sup> Sie regelt das Promotionsverfahren.
 
-Mittelschulverordnung, MSV
+###### § 75 Einberufung
 
-314.11
+<sup>1</sup> Die Schulleitung beruft die Lehrerkonferenz nach Bedarf ein.
 
-2 Liegt lediglich der Verdacht einer Unregelmässigkeit vor, hat die Schülerin oder der Schüler die Prüfung mit neuen Aufgaben zu wiederholen.
+<sup>2</sup> Der Ausschuss oder ein Drittel der stimmberechtigten Mitglieder können die Einberufung einer Lehrerkonferenz verlangen.
 
-§ 56
+###### § 76 Traktanden
 
-Beurteilung von Einsatz und Betragen
+<sup>1</sup> Die Schulleitung legt in Absprache mit dem Ausschuss die Traktanden fest und veröffentlicht sie mindestens eine Woche vor der Konferenz.
 
-1 Schülerinnen und Schülern, deren Einsatz oder Betragen in einem bestimmten Fach zu beanstanden ist, wird zur Leistungsnote eine Bemerkung eingetragen.
-2 Zulässig sind folgende Bemerkungen: „Einsatz unbefriedigend“, „Einsatz schlecht“, „Betragen unbefriedigend“, „Betragen schlecht“.
+<sup>2</sup> Jede Lehrperson kann bis 14 Tage vor der Konferenz bei der Schulleitung Traktanden einreichen.
 
-§ 57
-Jahresexamen
-1 Die Schulleitung bestimmt zwei Fächer, in denen ein Jahresexamen
-durchgeführt wird.
-2 Für das Zeugnis des zweiten Semesters zählt die Note des Jahresexamens im entsprechenden Fach ein Drittel.
-C.
-§ 58
+###### § 77 Fachschaft
 
-Promotion
-Promotionsfächer17
+<sup>1</sup> Die Fachschaft besteht aus allen Lehrpersonen eines Fachs. Sie konstituiert sich selbst und tritt mindestens einmal je Semester zusammen.
 
-1 Folgende Fächer werden für die Promotion berücksichtigt:
-1. Deutsch;
-2. Französisch;
-3. Englisch;
-4. Mathematik;
-5. Biologie;
-6. Chemie;
-7. Physik;
-8. Naturlehre;
-9. Geschichte;
-10. Philosophie;
-11. Geographie;
-12. Einführung in Wirtschaft und Recht;
-13. Bildnerisches Gestalten;
-14. Musik;
-15. das Schwerpunktfach;
-16. das Ergänzungsfach.
-2 Im ersten Semester der 6. Klasse wird auch die Bewertung der Maturaarbeit für die Promotion berücksichtigt.
+<sup>2</sup> Die Fachschaft nimmt die Interessen ihres Fachgebiets insbesondere in der Unterrichtsgestaltung und in schulischen Belangen wahr.
 
-Stand: 1. August 2018
+<sup>3</sup> Die Aufgaben der Fachschaft werden im Qualitätskonzept geregelt.
 
-15
+# 7 Schulärztlicher Dienst
 
-314.11
-§ 59
+###### § 78 Bezeichnung und Aufgabe
 
-Mittelschulverordnung, MSV
+<sup>1</sup> Die Schulleitung bezeichnet die Schulärztinnen oder Schulärzte.
 
-Definitive Promotion17
+<sup>2</sup> Die Schulärztinnen oder Schulärzte führen unter Beizug der Fachstelle für Gesundheitsförderung und Prävention und in Zusammenarbeit mit der Schulleitung und den Lehrpersonen gesundheitsfördernde sowie präventive Massnahmen für die Schülerinnen und Schüler durch.
 
-Eine Schülerin oder ein Schüler wird definitiv befördert, wenn in den Promotionsfächern:
-1. die doppelte Summe aller Notenabweichungen von 4 nach unten
-nicht grösser ist als die Summe aller Notenabweichungen von 4
-nach oben;
-2. nicht mehr als vier Noten unter 4 liegen.
-§ 60
+<sup>3</sup> Sie beraten die Schulleitung und die Lehrpersonen in allen schulärztlichen Fragen.
 
-Provisorische Promotion17
+<sup>4</sup> Sie werden ihrerseits vom Kantonsarzt beraten.
 
-1 Soweit die nachfolgenden Regelungen nichts anderes bestimmen,
-werden Schülerinnen und Schüler, welche die Bedingungen zur definitiven Promotion nicht erfüllen, provisorisch befördert.
-2 Während der 1. und 2. Klasse kann eine Schülerin oder ein Schüler
-nur einmal, während der 3. bis 6. Klasse höchstens zweimal provisorisch
-befördert werden.
+###### § 79 Gesundheitsberatung
 
-§ 61
+<sup>1</sup> Im Verlauf des 1. Semesters der 3. Klasse führt die Schulärztin oder der Schularzt in Zusammenarbeit mit der Klassenlehrperson während einer Doppellektion eine Gesundheitsberatung durch.
 
-Repetition17
+<sup>2</sup> Die Schülerinnen und Schüler haben nachfolgend die Möglichkeit eines Individualgesprächs mit der Schulärztin oder dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher Probleme oder persönlicher Fragen.
 
-1 Schülerinnen und Schüler müssen die letzten beiden Semester wiederholen, wenn sie die Bedingungen:
-1. zur definitiven Promotion in zwei aufeinanderfolgenden Semestern
-oder am Ende des 1. Semesters der 6. Klasse nicht erfüllen; oder
-2. zur provisorischen Promotion nicht erfüllen.
-3.18 für die Annahme der Maturaarbeit nicht erfüllen.
-2
+<sup>3</sup> Sie erhalten einen Gutschein für das Individualgespräch.
 
-Eine Repetition ist frühestens am Ende der 2. Klasse möglich.
+<sup>4</sup> Der Gutschein kann von der Schülerin oder dem Schüler spätestens bis zum 30. Juni eingelöst werden.
 
-3 Während der Gymnasialzeit kann eine Schülerin oder ein Schüler nur
-einmal repetieren. In besonderen Fällen kann die Lehrerkonferenz eine
-zweite Repetition zulassen.
-4 Für die Wiederholung der Maturitätsprüfung ist eine zweite Repetition
-möglich.
-5 Repetierende Schülerinnen und Schüler gelten im ersten Semester ihrer Rückversetzung als definitiv befördert.
+<sup>5</sup> Die Vergütung eines ärztlichen Individualgesprächs richtet sich sinngemäss nach der Volksschulverordnung[^11].
 
-16
+###### § 79a \* Schulzahnärztliche Untersuchung
 
-Mittelschulverordnung, MSV
+<sup>1</sup> Im 3. Schuljahr der kantonalen Mittelschule erhalten die Schülerinnen und Schüler eine Vergütung für eine schulzahnärztliche Untersuchung.
 
-314.11
+<sup>2</sup> Diese Untersuchung umfasst eine Bestandsaufnahme und zwei Röntgenbilder. Die Schülerinnen und Schüler erhalten für die Untersuchung einen Gutschein, welcher bei einer Zahnarztpraxis ihrer Wahl binnen 6 Monaten eingelöst werden kann.
 
-Ausschluss17
+<sup>3</sup> Die Untersuchung in der Praxis wird je Schülerin und Schüler mit 74.10 Taxpunkten entschädigt; der Wert eines Taxpunktes beträgt Fr. 1.–.
 
-§ 62
+# 8 Erwachsenenbildung
 
-Wer die Voraussetzungen weder für eine definitive oder provisorische
-Promotion noch für eine Repetition erfüllt, wird vom weiteren Besuch der
-Mittelschule ausgeschlossen.
-V.
+###### § 80 Angebot
 
-LEHRPERSONEN
+<sup>1</sup> Die Mittelschule organisiert bedarfs- und marktgerechte Weiterbildungsangebote für Erwachsene.
 
-§ 63
+<sup>2</sup> Das Amt für Berufsbildung und Mittelschule sorgt für die Koordination der kantonalen Weiterbildungsangebote.
 
-...14
+###### § 81 Entlöhnung
 
-§ 64
+<sup>1</sup> Die Entlöhnung der in der Weiterbildung für Erwachsene tätigen Lehrpersonen richtet sich nach der Lehrpersonalverordnung[^12].
 
-Klassenlehrperson
+# 9 Qualitätssicherung und ‑entwicklung
 
-1 Die Schulleitung bestimmt für jede Klasse eine verantwortliche Klassenlehrperson.
-2 Die Klassenlehrperson ist Kontaktperson zwischen Schule und Klasse
-und ist erste Ansprechperson für Schülerinnen und Schüler sowie deren
-Eltern.
-3 Sie ist insbesondere zuständig für die Beratung der Schülerinnen und
-Schüler in schulischen und persönlichen Fragen.
-4
+###### § 82 Konzept
 
-Sie kann die Lehrpersonen ihrer Klasse zu Besprechungen einladen.
+<sup>1</sup> Die Schulleitung erarbeitet unter Mitwirkung der Lehrerkonferenz ein Konzept zur Qualitätssicherung und ‑entwicklung.
 
-§ 65
+<sup>2</sup> Es berücksichtigt die Interessen der Schule als Betrieb sowie diejenigen aller Beteiligten und verpflichtet sie zur kontinuierlichen Schulentwicklung.
 
-Fachberatung
+<sup>3</sup> Es wird vom Mittelschulrat auf Antrag der Schulleitung genehmigt.
 
-1 Die Fachberatung bezweckt, die Unterrichtsqualität in pädagogischer,
-fachlicher und methodisch-didaktischer Hinsicht zu sichern und kontinuierlich weiterzuentwickeln.
-2 Das Verfahren und die Aufgaben der Fachberatung werden im Qualitätskonzept geregelt.
+###### § 83 Anforderungen
 
-§ 66-73
+<sup>1</sup> Im Konzept legt die Mittelschule ihre Qualitätsanforderungen für den Unterricht und die Schule fest.
 
-...14
+<sup>2</sup> Die Anforderungen sind für alle Beteiligten verbindlich, realisierbar und überprüfbar.
 
-VI.
+###### § 84 Verfahren
 
-LEHRERKONFERENZ
+<sup>1</sup> Das Konzept regelt insbesondere die Verfahren:
 
-§ 74
+- 1. zur periodischen Beurteilung der Lehrpersonen;
+- 2. zur Förderung und Entwicklung der Lehrpersonen;
+- 3. zum Vorgehen bei erheblichen individuellen Qualitätsdefiziten von Lehrpersonen;
+- 4. zur periodischen Überprüfung der Schulorganisation und des Schulbetriebs.
 
-Aufgaben
+<sup>2</sup> Die Beurteilung des übrigen Personals erfolgt gemäss der Personalgesetzgebung[^13].
 
-1 Die Lehrerkonferenz ist zuständig für die ihr durch das Mittelschulgesetz2 zugewiesenen Aufgaben.
+###### § 85 Organisation
 
-Stand: 1. August 2018
+<sup>1</sup> Im Konzept werden die Aufgaben und Zuständigkeiten für die Qualitätssicherung und ‑entwicklung geregelt.
 
-17
+###### § 86 Dokumentation
 
-314.11
+<sup>1</sup> Die Aktivitäten im Bereich der Qualitätssicherung und ‑entwicklung werden dokumentiert.
 
-Mittelschulverordnung, MSV
+<sup>2</sup> Das Konzept regelt den Zugang zu den Dokumenten.
 
-Sie wählt:
-einen Ausschuss von drei bis fünf Mitgliedern zur Wahrnehmung
-spezieller, ihm von der Lehrerkonferenz oder der Schulleitung übertragener Aufgaben;
-2. weitere Kommissionen und Arbeitsgruppen.
-2
+# 10 Anlässe und Veranstaltungen
 
-1.
+###### § 87 Grundsatz
 
-3
+<sup>1</sup> Für Schulanlässe und ‑veranstaltungen erlässt die Schulleitung insbesondere Weisungen für:
 
-Sie regelt das Promotionsverfahren.
+- 1. Sonderwochen;
+- 2. Exkursionen;
+- 3. sportliche, gesellschaftliche und kulturelle Anlässe.
 
-§ 75
-1
+# 11 Straf-, Übergangs- und Schlussbestimmungen
 
-Einberufung
+###### § 88 \* Strafantrag
 
-Die Schulleitung beruft die Lehrerkonferenz nach Bedarf ein.
+<sup>1</sup> Der Mittelschulrat ist zuständig, bei Verstössen gemäss Art. 29 des Mittelschulgesetzes[^14] bei der Staatsanwaltschaft einen Strafantrag einzureichen.
 
-2 Der Ausschuss oder ein Drittel der stimmberechtigten Mitglieder können die Einberufung einer Lehrerkonferenz verlangen.
+###### § 89 \* Übergangsbestimmung zur Änderung vom 8. Mai 2012
 
-§ 76
+<sup>1</sup> Schülerinnen und Schüler werden nach denjenigen Promotions- und Repetitionsregeln beurteilt, die bei ihrem Schuleintritt galten.
 
-Traktanden
+###### § 89a \* Übergangsbestimmung zur Änderung vom 23. April 2018
 
-1 Die Schulleitung legt in Absprache mit dem Ausschuss die Traktanden
-fest und veröffentlicht sie mindestens eine Woche vor der Konferenz.
-2 Jede Lehrperson kann bis 14 Tage vor der Konferenz bei der Schulleitung Traktanden einreichen.
+<sup>1</sup> Für Schülerinnen und Schüler, die vor dem Schuljahr 2018/2019 bereits die 3. oder eine höhere Klasse der Mittelschule besucht haben, gelten für die Erfüllung des Séjour linguistique et culturel weiterhin die bisherigen Bestimmungen.
 
-§ 77
+###### § 89b \* Übergangsbestimmung zur Änderung vom 15. Oktober 2019
 
-Fachschaft
+<sup>1</sup> Schülerinnen und Schüler, die im Schuljahr 2020/2021 die 3. bis 6. Klasse beginnen, beenden ihre Ausbildung mit Ausnahme von § 61 Abs. 1 Ziff. 1 gemäss dem bisherigen Recht.
 
-1 Die Fachschaft besteht aus allen Lehrpersonen eines Fachs. Sie konstituiert sich selbst und tritt mindestens einmal je Semester zusammen.
-2 Die Fachschaft nimmt die Interessen ihres Fachgebiets insbesondere
-in der Unterrichtsgestaltung und in schulischen Belangen wahr.
-3
+###### § 90 Aufhebung bisherigen Rechts
 
-Die Aufgaben der Fachschaft werden im Qualitätskonzept geregelt.
+<sup>1</sup> Alle mit dieser Vollzugsverordnung in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-VII.
-§ 78
-1
+- 1. der Landratsbeschluss vom 6. Juli 1988 über die Führung einer Mensa an der kantonalen Mittelschule[^15];
+- 2. das Reglement vom 19. Juni 1997 betreffend die Aufnahme in die kantonale Mittelschule (Mittelschul-Aufnahmereglement)[^16];
+- 3. das Reglement vom 28. Mai 1997 betreffend den Klassenübertritt in die kantonale Mittelschule (Mittelschul-Promotionsreglement)[^17];
+- 4. das Reglement vom 20. Mai 2005 betreffend den Séjour linguistique et culturel[^18].
 
-SCHULÄRZTLICHER DIENST
-Bezeichnung und Aufgabe
+###### § 91 Inkrafttreten
 
-Die Schulleitung bezeichnet die Schulärztinnen oder Schulärzte.
-
-2 Die Schulärztinnen oder Schulärzte führen unter Beizug der Fachstelle
-für Gesundheitsförderung und Prävention und in Zusammenarbeit mit der
-Schulleitung und den Lehrpersonen gesundheitsfördernde sowie präventive Massnahmen für die Schülerinnen und Schüler durch.
-3 Sie beraten die Schulleitung und die Lehrpersonen in allen schulärztlichen Fragen.
-
-18
-
-Mittelschulverordnung, MSV
-
-4
-
-314.11
-
-Sie werden ihrerseits vom Kantonsarzt beraten.
-
-§ 79
-
-Gesundheitsberatung
-
-1 Im Verlauf des 1. Semesters der 3. Klasse führt die Schulärztin oder
-der Schularzt in Zusammenarbeit mit der Klassenlehrperson während einer Doppellektion eine Gesundheitsberatung durch.
-2 Die Schülerinnen und Schüler haben nachfolgend die Möglichkeit eines Individualgesprächs mit der Schulärztin oder dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher
-Probleme oder persönlicher Fragen.
-3
-
-Sie erhalten einen Gutschein für das Individualgespräch.
-
-4 Der Gutschein kann von der Schülerin oder dem Schüler spätestens
-bis zum 30. Juni eingelöst werden.
-5 Die Vergütung eines ärztlichen Individualgesprächs richtet sich sinngemäss nach der Volksschulverordnung4.
-
-VIII.
-§ 80
-
-ERWACHSENENBILDUNG
-Angebot
-
-1 Die Mittelschule organisiert bedarfs- und marktgerechte Weiterbildungsangebote für Erwachsene.
-2 Das Amt für Berufsbildung und Mittelschule sorgt für die Koordination
-der kantonalen Weiterbildungsangebote.
-
-§ 81
-
-Entlöhnung
-
-Die Entlöhnung der in der Weiterbildung für Erwachsene tätigen Lehrpersonen richtet sich nach der Lehrpersonalverordnung8.
-IX.
-§ 82
-
-QUALITÄTSSICHERUNG UND -ENTWICKLUNG
-Konzept
-
-1 Die Schulleitung erarbeitet unter Mitwirkung der Lehrerkonferenz ein
-Konzept zur Qualitätssicherung und -entwicklung.
-
-Stand: 1. August 2018
-
-19
-
-314.11
-
-Mittelschulverordnung, MSV
-
-2 Es berücksichtigt die Interessen der Schule als Betrieb sowie diejenigen aller Beteiligten und verpflichtet sie zur kontinuierlichen Schulentwicklung.
-3
-
-Es wird vom Mittelschulrat auf Antrag der Schulleitung genehmigt.
-
-§ 83
-
-Anforderungen
-
-Im Konzept legt die Mittelschule ihre Qualitätsanforderungen für den
-Unterricht und die Schule fest.
-1
-
-2 Die Anforderungen sind für alle Beteiligten verbindlich, realisierbar und
-überprüfbar.
-
-§ 84
-
-Verfahren
-
-Das Konzept regelt insbesondere die Verfahren:
-zur periodischen Beurteilung der Lehrpersonen;
-zur Förderung und Entwicklung der Lehrpersonen;
-zum Vorgehen bei erheblichen individuellen Qualitätsdefiziten von
-Lehrpersonen;
-4. zur periodischen Überprüfung der Schulorganisation und des Schulbetriebs.
-1
-
-1.
-2.
-3.
-
-2 Die Beurteilung des übrigen Personals erfolgt gemäss der Personalgesetzgebung9.
-
-§ 85
-
-Organisation
-
-Im Konzept werden die Aufgaben und Zuständigkeiten für die Qualitätssicherung und -entwicklung geregelt.
-§ 86
-
-Dokumentation
-
-1 Die Aktivitäten im Bereich der Qualitätssicherung und -entwicklung
-werden dokumentiert.
-2
-
-Das Konzept regelt den Zugang zu den Dokumenten.
-
-X.
-§ 87
-
-ANLÄSSE UND VERANSTALTUNGEN
-Grundsatz
-
-Für Schulanlässe und -veranstaltungen erlässt die Schulleitung insbesondere Weisungen für:
-20
-
-Mittelschulverordnung, MSV
-
-1.
-2.
-3.
-
-314.11
-
-Sonderwochen;
-Exkursionen;
-sportliche, gesellschaftliche und kulturelle Anlässe.
-
-XI.
-§ 88
-
-STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Strafantrag20
-
-Der Mittelschulrat ist zuständig, bei Verstössen gemäss Art. 29 des Mittelschulgesetzes2 bei der Staatsanwaltschaft einen Strafantrag einzureichen.
-§ 89
-
-Übergangsbestimmung zur Änderung
-vom 8. Mai 201217
-
-Schülerinnen und Schüler werden nach denjenigen Promotions- und Repetitionsregeln beurteilt, die bei ihrem Schuleintritt galten.
-§ 89a
-
-Übergangsbestimmung zur Änderung
-vom 23. April 201821
-
-Für Schülerinnen und Schüler, die vor dem Schuljahr 2018/2019 bereits
-die 3. oder eine höhere Klasse der Mittelschule besucht haben, gelten für
-die Erfüllung des Séjour linguistique et culturel weiterhin die bisherigen
-Bestimmungen.
-§ 90
-
-Aufhebung bisherigen Rechts
-
-Alle mit dieser Vollzugsverordnung in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
-1. der Landratsbeschluss vom 6. Juli 1988 über die Führung einer
-Mensa an der kantonalen Mittelschule11;
-2. das Reglement vom 19. Juni 1997 betreffend die Aufnahme in die
-kantonale Mittelschule (Mittelschul-Aufnahmereglement)10,
-3. das Reglement vom 28. Mai 1997 betreffend den Klassenübertritt in
-die kantonale Mittelschule (Mittelschul-Promotionsreglement)12;
-4. das Reglement vom 20. Mai 2005 betreffend den Séjour linguistique
-et culturel13.
-§ 91
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. August 2007 in Kraft.
-
-Stand: 1. August 2018
-
-21
-
-314.11
-
-1
-
-Mittelschulverordnung, MSV
+<sup>1</sup> Diese Verordnung tritt auf den 1. August 2007 in Kraft.
 
 A 2007, 1015
-NG 314.1
-3
-NG 311.1
-4
-NG 312.11
-5
-NG 314.21
-6
-NG 314.12
-7
-NG 165.114
-8
-NG 165.117
-9
-NG 165.1, 165.111
-10
-A 1997, 989
-11
-A 1988, 1365
-12
-A 1997,995; 2001,1527; 2003, 845
-13
-A 2005, 1020
-14
-Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraft
-seit 1. August 2008
-15
-Fassung gemäss Regierungsratsbeschluss vom 8. Juli 2008, A 2008, 1621; in Kraft seit
-1. August 2008
-16
-Fassung gemäss Regierungsratsbeschluss vom 13. Juli 2010, A 2010, 1383; in Kraft
-seit 1. August 2010
-17
-Fassung gemäss Regierungsratsbeschluss vom 8. Mai 2012, A 2012, 850; in Kraft seit
-1. August 2012
-18
-Fassung gemäss Regierungsratsbeschluss vom 6. November 2012, A 2012, 1717; in
-Kraft seit 15. November 2012
-19
-Fassung gemäss Regierungsratsbeschluss vom 4. Dezember 2012, A 2012, 1851; in
-Kraft seit 1. Januar 2013
-20
-Fassung gemäss Regierungsratsbeschluss vom 1. Juli 2014, A 2014, 1279; in Kraft seit
-1. August 2014
-21
-Fassung gemäss Regierungsratsbeschluss vom 23. April 2018, A 2019, 827; in Kraft
-seit 1. August 2018
-2
 
-22
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.06.2007 | 01.08.2007 | Erlass | Erstfassung | A 2007, 1015 |
+| 24.06.2008 | 01.08.2008 | § 63 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 66 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 67 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 68 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 69 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 70 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 71 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 72 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 73 | aufgehoben | A 2008, 1527 |
+| 08.07.2008 | 01.08.2008 | § 3 Abs. 1 | geändert | A 2008, 1621 |
+| 08.07.2008 | 01.08.2008 | § 46 | totalrevidiert | A 2008, 1621 |
+| 08.07.2008 | 01.08.2008 | § 48 | totalrevidiert | A 2008, 1621 |
+| 13.07.2010 | 01.08.2010 | Erlasstitel | geändert | A 2010, 1383 |
+| 13.07.2010 | 01.08.2010 | § 14 | totalrevidiert | A 2010, 1383 |
+| 08.05.2012 | 01.08.2012 | § 58 | totalrevidiert | A 2012, 850 |
+| 08.05.2012 | 01.08.2012 | § 59 | totalrevidiert | A 2012, 850 |
+| 08.05.2012 | 01.08.2012 | § 60 | totalrevidiert | A 2012, 850 |
+| 08.05.2012 | 01.08.2012 | § 61 | totalrevidiert | A 2012, 850 |
+| 08.05.2012 | 01.08.2012 | § 62 | totalrevidiert | A 2012, 850 |
+| 08.05.2012 | 01.08.2012 | § 89 | totalrevidiert | A 2012, 850 |
+| 06.11.2012 | 15.11.2012 | § 47a | eingefügt | A 2012, 1717 |
+| 06.11.2012 | 15.11.2012 | § 61 Abs. 1, 3. | geändert | A 2012, 1717 |
+| 04.12.2012 | 01.01.2013 | § 19 Abs. 3 | geändert | A 2012, 1851 |
+| 04.12.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | A 2012, 1851 |
+| 01.07.2014 | 01.08.2014 | § 55a | eingefügt | A 2014, 1279 |
+| 01.07.2014 | 01.08.2014 | § 88 | totalrevidiert | A 2014, 1279 |
+| 23.04.2018 | 01.08.2018 | § 50 | totalrevidiert | A 2019, 827 |
+| 23.04.2018 | 01.08.2018 | § 89a | eingefügt | A 2019, 827 |
+| 15.10.2019 | 01.08.2020 | § 15 | totalrevidiert | A 2019, 1770 |
+| 15.10.2019 | 01.08.2020 | § 17 Abs. 1 | geändert | A 2019, 1770 |
+| 15.10.2019 | 01.08.2020 | § 27 | totalrevidiert | A 2019, 1770 |
+| 15.10.2019 | 01.08.2020 | § 28 Abs. 1 | geändert | A 2019, 1770 |
+| 15.10.2019 | 01.08.2020 | § 34 Abs. 1 | geändert | A 2019, 1770 |
+| 15.10.2019 | 01.08.2020 | § 58 Abs. 1 | geändert | A 2019, 1770 |
+| 15.10.2019 | 01.08.2020 | § 61 Abs. 1, 1. | geändert | A 2019, 1770 |
+| 15.10.2019 | 01.08.2020 | § 89b | eingefügt | A 2019, 1770 |
+| 03.12.2019 | 01.08.2020 | § 79a | eingefügt | A 2019, 2120 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.06.2007 | 01.08.2007 | Erstfassung | A 2007, 1015 |
+| Erlasstitel | 13.07.2010 | 01.08.2010 | geändert | A 2010, 1383 |
+| § 3 Abs. 1 | 08.07.2008 | 01.08.2008 | geändert | A 2008, 1621 |
+| § 14 | 13.07.2010 | 01.08.2010 | totalrevidiert | A 2010, 1383 |
+| § 15 | 15.10.2019 | 01.08.2020 | totalrevidiert | A 2019, 1770 |
+| § 17 Abs. 1 | 15.10.2019 | 01.08.2020 | geändert | A 2019, 1770 |
+| § 19 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | A 2012, 1851 |
+| § 21 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | A 2012, 1851 |
+| § 27 | 15.10.2019 | 01.08.2020 | totalrevidiert | A 2019, 1770 |
+| § 28 Abs. 1 | 15.10.2019 | 01.08.2020 | geändert | A 2019, 1770 |
+| § 34 Abs. 1 | 15.10.2019 | 01.08.2020 | geändert | A 2019, 1770 |
+| § 46 | 08.07.2008 | 01.08.2008 | totalrevidiert | A 2008, 1621 |
+| § 47a | 06.11.2012 | 15.11.2012 | eingefügt | A 2012, 1717 |
+| § 48 | 08.07.2008 | 01.08.2008 | totalrevidiert | A 2008, 1621 |
+| § 50 | 23.04.2018 | 01.08.2018 | totalrevidiert | A 2019, 827 |
+| § 55a | 01.07.2014 | 01.08.2014 | eingefügt | A 2014, 1279 |
+| § 58 | 08.05.2012 | 01.08.2012 | totalrevidiert | A 2012, 850 |
+| § 58 Abs. 1 | 15.10.2019 | 01.08.2020 | geändert | A 2019, 1770 |
+| § 59 | 08.05.2012 | 01.08.2012 | totalrevidiert | A 2012, 850 |
+| § 60 | 08.05.2012 | 01.08.2012 | totalrevidiert | A 2012, 850 |
+| § 61 | 08.05.2012 | 01.08.2012 | totalrevidiert | A 2012, 850 |
+| § 61 Abs. 1, 1. | 15.10.2019 | 01.08.2020 | geändert | A 2019, 1770 |
+| § 61 Abs. 1, 3. | 06.11.2012 | 15.11.2012 | geändert | A 2012, 1717 |
+| § 62 | 08.05.2012 | 01.08.2012 | totalrevidiert | A 2012, 850 |
+| § 63 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 66 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 67 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 68 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 69 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 70 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 71 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 72 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 73 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 79a | 03.12.2019 | 01.08.2020 | eingefügt | A 2019, 2120 |
+| § 88 | 01.07.2014 | 01.08.2014 | totalrevidiert | A 2014, 1279 |
+| § 89 | 08.05.2012 | 01.08.2012 | totalrevidiert | A 2012, 850 |
+| § 89a | 23.04.2018 | 01.08.2018 | eingefügt | A 2019, 827 |
+| § 89b | 15.10.2019 | 01.08.2020 | eingefügt | A 2019, 1770 |
+
+[^1]: NG 314.1
+[^2]: NG 311.1
+[^3]: NG 312.11
+[^4]: NG 312.11
+[^5]: NG 314.1
+[^6]: https://edudoc.ch/record/38112/files/VO_MAR_d.pd
+[^7]: https://edudoc.ch/record/38112/files/VO_MAR_d.pdf
+[^8]: NG 314.12
+[^9]: https://edudoc.ch/record/38112/files/VO_MAR_d.pdf
+[^10]: NG 314.1
+[^11]: NG 312.11
+[^12]: NG 165.117
+[^13]: NG 165.1, 165.111
+[^14]: NG 314.1
+[^15]: A 1988, 1365
+[^16]: A 1997, 989
+[^17]: A 1997, 995; 2001, 1527; 2003, 845
+[^18]: A 2005, 1020
