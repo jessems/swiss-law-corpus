@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182482/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -31,11 +31,10 @@ Basiswert × 100
 
 Die Schülerzahl entspricht der Anzahl Schülerinnen und Schüler,
 die eine Gemeinde am 15. September des Vorjahres aufweist.
-3 Der Basiswert beträgt:20
-43
-a. auf der Kindergartenstufe 22,97
-b.45 auf der Primarstufe 18,10
-c.47 auf der Sekundarstufe 17,31.
+3 Der Basiswert beträgt:49
+a. auf der Kindergartenstufe 22,41
+b. auf der Primarstufe 17,65
+c. auf der Sekundarstufe 16,88.
 4 Der Korrekturfaktor verhindert, dass sich die Gesamtzahl der
 zugeteilten Vollzeiteinheiten durch eine Änderung des durchschnittlichen Sozialindexes von 112,6 erhöht oder vermindert. Das Volksschulamt legt ihn jährlich fest.31
 5 Die Schulpflegen melden dem Volksschulamt bis zum 1. März den
@@ -45,7 +44,7 @@ tung der Gemeinde. Er liegt zwischen den Werten 100 für die tiefste
 soziale Belastung und 120 für die höchste soziale Belastung und wird
 auf eine Stelle nach dem Komma berechnet.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 1
 
@@ -72,11 +71,11 @@ nach ihrer Bevölkerungszahl gewichtet.
 Zusätzliche
 Vollzeiteinheiten
 
-§ 2 c. 1 Die Bildungsdirektion teilt den Gemeinden für die Schulleitung folgende zusätzliche Vollzeiteinheiten zu:38
-a. 0,2 in jeder Gemeinde,
-b. 0,04 pro Vollzeiteinheit,
-c. in Gemeinden mit 25 oder mehr Vollzeiteinheiten weitere 0,125
-pro 25 Vollzeiteinheiten.
+§ 2 c. 1 Die Bildungsdirektion teilt den Gemeinden für die Schulleitung folgende zusätzliche Vollzeiteinheiten zu:49
+a. 0,204 in jeder Gemeinde,
+b. 0,041 pro Vollzeiteinheit,
+c. in Gemeinden mit 25 oder mehr Vollzeiteinheiten weitere 0,128 pro
+25 Vollzeiteinheiten.
 2 Die Vollzeiteinheiten für die Schulleitungen werden jeweils für
 drei Jahre zugeteilt. Vorbehalten bleiben grössere Veränderungen der
 Lehrerstellen, die sich in Vollzeiteinheiten in einer Gemeinde auswirken.
@@ -107,8 +106,8 @@ a. für kleine Gemeinden,
 b. für Gemeinden mit besonderer Siedlungsstruktur,
 c. für Gemeinden mit einem überdurchschnittlichen Anteil von Schülerinnen und Schülern in der Aufnahmeklasse,
 d. bei unvorhergesehenen Veränderungen.
-§ 2 d.43 Die Schulpflegen setzen pro Vollzeiteinheit gemäss § 2 Einsatz der
-28 Wochenlektionen Unterricht sowie zusätzlich pro Regelklasse der VollzeitKindergartenstufe 0,02 Vollzeiteinheiten für Tätigkeiten gemäss §§ 10 a, einheiten
+§ 2 d.49 Die Schulpflegen setzen pro Vollzeiteinheit gemäss § 2 Einsatz der
+27,3 Wochenlektionen Unterricht sowie zusätzlich pro Regelklasse der VollzeitKindergartenstufe 0,02 Vollzeiteinheiten für Tätigkeiten gemäss §§ 10 a, einheiten
 10 b, 10 c und 10 f ein.
 § 2 e.42 1 Die Gemeinden setzen für jede ihnen auf der Sekundar- Gemeindestufe zugeteilte Vollzeiteinheit 0,011 Vollzeiteinheiten auf eigene Kos- eigene Vollzeitten für Koordinationsaufgaben ein. Der Beschäftigungsumfang der einheiten
 Lehrpersonen oder der Schulleitungen wird entsprechend erhöht.
@@ -127,7 +126,7 @@ bewilligt hat,
 g. den zusätzlichen Mittelbedarf aufgrund des erhöhten Ferienanspruchs für Lehrpersonen vom Beginn des Schuljahres an, in
 dem sie das 50. Altersjahr vollenden.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 3
 
@@ -210,7 +209,7 @@ Schulleiter können nicht zur Erhöhung ihres Pensums verpflichtet werden.
 personen
 2 Der Beschäftigungsgrad einer Lehrperson bestimmt die zu leistende Arbeitszeit.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 5
 
@@ -314,7 +313,7 @@ auf das nächste
 b. die Lehrperson in Bezug auf die Tätigkeitsbereiche gemäss §§ 10 a Schuljahr
 und 10 b ausserordentliche, nicht vorgesehene Leistungen erbringen muss und darüber die Schulleitung innert zweier Wochen informiert hat.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 7
 
@@ -402,7 +401,7 @@ ab dem vollendeten 22. (Kindergartenstufe), dem vollendeten 23. (Primarstufe) od
 schriftlichen Nachweis wie folgt angerechnet24
 a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG4, an Sonderschulen oder in Sonderschulheimen,
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 9
 
@@ -482,7 +481,7 @@ teilweise vergüten.31
 3 Es bestimmt die Ansätze; es kann Spesen pauschal abgelten.31
 4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Schulpflege13 die Spesen vergüten.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 11
 
@@ -572,7 +571,7 @@ die Schulpflege von der Stellvertretung absehen, insbesondere bei
 Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
 4 Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 13
 
@@ -659,7 +658,7 @@ Urlaub
 2 Für die Bewilligung von unbezahltem Urlaub ist die Schulpflege
 zuständig.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 15
 
@@ -702,8 +701,8 @@ Lohnanspruch
 
 § 31. 1 Der Lohn wird für die tatsächlich erteilten Unterrichtslektionen ausgerichtet. Die Lektionenansätze gemäss Teil C des Anhangs
 enthalten die Vergütungen für Sonntage, weitere Ruhetage und Ferien.32
-2 Als Berechnungsgrundlage dienen die §§ 7, 14 und 18 sowie die
-Stufen 1 der Lohnskalen gemäss Anhang.
+2 Als Berechnungsgrundlage dienen die §§ 2 d, 14 und 18 sowie die
+Stufen 1 der Lohnskalen gemäss Anhang.49
 3 Die Lektionenansätze gemäss Anhang umfassen die Vergütung
 für sämtliche Tätigkeitsbereiche gemäss §§ 10 a, 10 b, 10 c und 10 f.
 Die Vikarin oder der Vikar mit Entlöhnung auf der Basis des Lektionenansatzes erbringt keinen Arbeitszeitnachweis.42
@@ -742,7 +741,7 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.17
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 17
 
@@ -813,7 +812,7 @@ Lohneinstufung übernommen. Die weitere Lohnentwicklung wird ausgesetzt, bis die
 3 Hat die Gemeinde eine Lehrperson gegenüber den kantonalen
 Vorgaben betragsmässig tiefer eingestuft, wird die Lehrperson gemäss
 den kantonalen Vorgaben eingestuft.
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 19
 
@@ -892,7 +891,7 @@ seit 16. August 2008.
 Kraft seit 16. August 2008.
 2
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 21
 
@@ -967,8 +966,10 @@ Kraft seit 1. Januar 2019.
 Kraft seit 1. August 2019.
 48 Fassung gemäss RRB vom 30. Oktober 2019 (OS 75, 13; ABl 2019-11-08). In
 Kraft seit 1. Januar 2020.
+49 Fassung gemäss RRB vom 17. April 2019 (OS 74, 314; ABl 2019-04-26). In Kraft
+seit 1. August 2020.
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 23
 
@@ -1148,7 +1149,7 @@ Lehrpersonalverordnung (LPVO)
 B.36
 
 C. Vikariate, Lektionenansatz29
-1 Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:48
+1 Vikarinnen und Vikare mit Lehrdiplom erhalten bei einem Ferienanspruch ab Beginn des Schuljahres, in dem sie das 21. Altersjahr vollenden, folgenden Lohn:49
 
 Anstellung
 
@@ -1163,7 +1164,7 @@ an Regelklassen der Primarstufe
 f. Lehrperson und Fachlehrperson
 an Aufnahmeklassen der Primarstufe
 g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie
-Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe
+Fachlehrperson an Einschulungs- und Kleinklassen der Primarstufe
 h. Förderlehrperson und Lehrperson an Einschulungs- und Kleinklassen der Primarstufe
 mit Lehrdiplom in Schulischer Heilpädagogik
 i. Lehrperson und Fachlehrperson
@@ -1174,27 +1175,27 @@ k. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogi
 l. Förderlehrperson und Lehrperson an Kleinklassen der Sekundarstufe mit Lehrdiplom
 in Schulischer Heilpädagogik
 
-1. 4. 20 - 108
+1. 7. 20 - 109
 
 Lohn pro Unterrichtslektion
 in Franken
 
-85.33
-83.12
-88.69
+87.18
+85.16
+90.88
 
-88.69
-88.69
+90.88
+90.88
 
-88.69
+90.88
 
-93.98
-93.98
-93.98
+96.30
+96.30
+96.30
 
-93.98
+96.30
 
-100.57
+103.04
 
 25
 
