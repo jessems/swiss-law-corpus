@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.111"
 title: "Ausführungsbestimmungen über das Beurteilen, die Promotion und das Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/412.111/versions/1108/show_as_json"
+version: "2020-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/412.111/versions/1445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13237"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über das Beurteilen, die Promotion und das Übertrittsverfahren in der Volksschule
 
-vom 11.01.2005 (Stand 01.08.2017)
+vom 11.01.2005 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### Art. 1 Beurteilen und Fördern
 
-<sup>1</sup> In der Volksschule wird kompetenz- und förderorientiert beurteilt. Die Lernziele sind in Form von Kompetenzen definiert; sie beinhalten neben dem zu erwerbenden Wissen auch dessen Anwendung. \*
+<sup>1</sup> In der Volksschule wird kompetenz- und förderorientiert beurteilt. Die Lernziele orientieren sich an den Kompetenzen des Lehrplans und beinhalten neben dem zu erwerbenden Wissen auch dessen Anwendung. \*
 
 <sup>2</sup> Die Beurteilung der Lernenden vom Kindergarten bis zum Ende der obligatorischen Schulzeit stützt sich auf:
 
@@ -147,12 +147,13 @@ beschliesst:
 
 ###### Art. 11 \* b. bei besonderen pädagogischen Bedürfnissen
 
-<sup>1</sup> Für Lernende mit besonderen pädagogischen Bedürfnissen können in einem oder in mehreren Fächern individuelle Lernziele (ILZ) vereinbart werden. Anstelle von Noten wird im Zeugnis der Vermerk „ILZ“ eingesetzt und unter Bemerkungen eine der folgenden Begründungen eingetragen:
+<sup>1</sup> Für Lernende mit besonderen pädagogischen Bedürfnissen können in einem oder in mehreren Fächern individuelle Lernziele (ILZ) vereinbart werden. Anstelle von Noten werden im Zeugnis folgende Bemerkungen eingetragen: \*
 
-- a. ILZ infolge Mehrsprachigkeit;
-- b. ILZ infolge Lese- und Rechtschreibstörung;
-- c. ILZ aufgrund Integrativer Förderung;
-- d. ILZ aufgrund Integrativer Sonderschulung.
+- a. \* ILZ: Individuelle Lernziele infolge Mehrsprachigkeit;
+- b. \* ILZ: Individuelle Lernziele.
+- c.–d. \* …
+
+<sup>1a</sup> Bei Lernenden mit einer Verhaltensbehinderung können in einer oder mehreren überfachlichen Kompetenzen individuelle Lernziele vereinbart und im Zeugnis eingetragen werden. \*
 
 <sup>2</sup> Bei Lernenden mit individuellen Lernzielen ist dem Schulzeugnis das Beiblatt „Beurteilungsformular ILZ“ beizulegen.
 
@@ -164,7 +165,9 @@ beschliesst:
 
 <sup>1</sup> In der Rubrik Bemerkungen sind ausschliesslich administrative Eintragungen zulässig.
 
-<sup>2</sup> Diese umfassen beispielsweise den Ein- und Austritt während des Schuljahres, die Begründung längerer Absenzen oder die Vermerke „Erstsprache: ...“, „Erweiterte Lernziele im Fach / in den Fächern...“, „Begabtenförderung im Bereich...“, „Klassenwiederholung“ sowie „Klasse übersprungen“.
+<sup>2</sup> Diese umfassen beispielsweise den Ein- und Austritt während des Schuljahres, die Begründung längerer Absenzen oder die Vermerke „Erstsprache: ...“, „Erweiterte Lernziele im Fach / in den Fächern...“, „Klassenwiederholung“ sowie „Klasse übersprungen“. \*
+
+<sup>2a</sup> Bei Lernenden mit verstärkten Massnahmen und mindestens einem individuellen Lernziel wird unter den Bemerkungen der Eintrag "Integrative Sonderschulung" getätigt. \*
 
 <sup>3</sup> Entschuldigte Absenzen werden ab der 1. Klasse in Anzahl Halbtagen eingetragen, unentschuldigte Absenzen in Anzahl Lektionen, sofern diese vier Lektionen pro Semester übersteigen.
 
@@ -342,7 +345,8 @@ geändert durch
 
 - Nachtrag vom 28. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 42 und 45),
 - Nachtrag vom 2. Mai 2016, in Kraft seit 1. August 2017 (OGS 2016, 31),
-- Nachtrag vom 2. Mai 2016, in Kraft seit 1. August 2017 (OGS 2016, 31)
+- Nachtrag vom 2. Mai 2016, in Kraft seit 1. August 2017 (OGS 2016, 31),
+- Nachtrag vom 23. Juni 2020, in Kraft seit 1. August 2020 (OGS, 2020, 31)
 
 OGS 2005, 4
 
@@ -406,6 +410,15 @@ OGS 2005, 4
 | 02.05.2016 | 01.08.2017 | Art. 24 Abs. 1 | geändert | OGS 2016, 31 |
 | 02.05.2016 | 01.08.2017 | Art. 24 Abs. 2 | geändert | OGS 2016, 31 |
 | 02.05.2016 | 01.08.2017 | Art. 24 Abs. 4 | geändert | OGS 2016, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 1 Abs. 1 | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1 | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1, a. | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1, b. | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1, c. | aufgehoben | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1, d. | aufgehoben | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 11 Abs. 1a | eingefügt | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 12 Abs. 2 | geändert | OGS 2020, 31 |
+| 13.06.2020 | 01.08.2020 | Art. 12 Abs. 2a | eingefügt | OGS 2020, 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -414,6 +427,7 @@ OGS 2005, 4
 | Erlass | 11.01.2005 | 01.08.2005 | Erstfassung | OGS 2005, 4 |
 | Ingress | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
 | Art. 1 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 1 | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
 | Art. 1 Abs. 2, b. | 02.05.2016 | 01.08.2017 | aufgehoben | OGS 2016, 31 |
 | Art. 1 Abs. 3 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 1 Abs. 3, a. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
@@ -440,7 +454,15 @@ OGS 2005, 4
 | Art. 10 Abs. 1, c. | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
 | Art. 10 Abs. 1, c. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 11 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 11 Abs. 1 | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 11 Abs. 1, a. | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 11 Abs. 1, b. | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 11 Abs. 1, c. | 13.06.2020 | 01.08.2020 | aufgehoben | OGS 2020, 31 |
+| Art. 11 Abs. 1, d. | 13.06.2020 | 01.08.2020 | aufgehoben | OGS 2020, 31 |
+| Art. 11 Abs. 1a | 13.06.2020 | 01.08.2020 | eingefügt | OGS 2020, 31 |
 | Art. 12 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 12 Abs. 2 | 13.06.2020 | 01.08.2020 | geändert | OGS 2020, 31 |
+| Art. 12 Abs. 2a | 13.06.2020 | 01.08.2020 | eingefügt | OGS 2020, 31 |
 | Art. 13 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
 | Art. 13 Abs. 2 | 02.05.2016 | 01.08.2017 | eingefügt | OGS 2016, 31 |
 | Art. 14 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
