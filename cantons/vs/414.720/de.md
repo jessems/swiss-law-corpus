@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "414.720"
 title: "Reglement über die Zusatzmodule im Berufsfeld Gesundheit"
 lang: "de"
-version: "2016-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/414.720/versions/1344/show_as_json"
+version: "2020-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.720/versions/2706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19639"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Zusatzmodule im Berufsfeld Gesundheit
 
-vom 20.01.2016 (Stand 01.09.2016)
+vom 20.01.2016 (Stand 01.08.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -31,7 +31,11 @@ eingesehen das Reglement betreffend die Zulassung sur Dossier (nachfolgend: ZSD)
 
 eingesehen den Rahmenstudienplan der Zusatzmodule Gesundheit (nachfolgend: ZMGe) für den Bereich Gesundheit der HES-SO vom 25. Februar 2011, der vom Leistungsausschuss am 5. und 6. Mai 2011 angenommen wurde;
 
-auf Antrag des Departements für Bildung und Sicherheit,
+eingesehen die Verordnung über die Verwendung von Französisch und/oder Deutsch im Unterricht an der Fachhochschule Westschweiz Valais/Wallis (HES-SO Valais/Wallis) und in ihren Beziehungen zu den Studierenden vom 14. August 2019;
+
+auf Antrag des für die Bildung zuständigen Departements,
+
+\*
 
 beschliesst:[^1]
 
@@ -51,7 +55,7 @@ beschliesst:[^1]
 
 ###### Art. 3 Ziele
 
-<sup>1</sup> Die Fachhochschule für Gesundheit stellt eine Abschlussbestätigung aus, mit der ein FH-Bachelorstudium im Bereich Gesundheit aufgenommen werden kann.
+<sup>1</sup> Die Fachhochschule für Gesundheit stellt eine Abschlussbestätigung aus, mit der ein FH-Bachelorstudium im Bereich Gesundheit aufgenommen werden kann. Die Abschlussbestätigung kann den Vermerk “zweisprachig“ aufweisen, wenn die in Artikel 15 Absatz 3 definierten Bedingungen erfüllt sind. \*
 
 <sup>2</sup> Mit der Organisation der ZMGe verfolgt man folgende grundlegenden Ziele:
 
@@ -87,6 +91,10 @@ beschliesst:[^1]
 ###### Art. 6 Zulassung "sur Dossier"
 
 <sup>1</sup> Zum Aufnahmeverfahren der ZMGe werden jene Kandidaten zugelassen, welche an den ZSD Ateliers der HES-SO eine positive Vormeinung erhalten haben oder diese bis spätestens 31. August des Jahres, in welchem das Aufnahmeverfahren stattfindet, haben werden.
+
+###### Art. 6a \* Zulassung zu den zweisprachigen ZMGe
+
+<sup>1</sup> Das Gesuch um Zulassung zu den ZMGe mit dem Vermerk “zweisprachig“ ist bei der Einschreibung zu hinterlegen.
 
 ###### Art. 7 Wohnsitz im Kanton Wallis
 
@@ -157,6 +165,12 @@ beschliesst:[^1]
 
 <sup>2</sup> Die Bestimmungen über die Organisation der Praktika und der persönlichen Arbeit sowie über die Beurteilung der Theoriekurse werden in den Richtlinien über die Organisation der ZMGe detailliert festgehalten.
 
+<sup>3</sup> Die Ausbildung mit dem Vermerk "zweisprachig" erfordert den erfolgreichen Abschluss der Ausbildung im Sinne von Absatz 1 des vorliegenden Artikels gemäss den folgenden Modalitäten: \*
+
+- a) \* 14 Kurswochen in der Zweitsprache;
+- b) \* 8 Wochen spezifische praktische Erfahrung in der Zweitsprache. Die 6 Wochen nicht spezifische praktische Erfahrung in der Arbeitswelt im erweiterten Sinn können in der Hauptstudiensprache oder in der Zweitsprache absolviert werden;
+- c) \* 4 Wochen für die Vorbereitung und das Verfassen der persönlichen Arbeit in der Hauptstudiensprache.
+
 ###### Art. 16 Dispensationen und Gleichwertigkeiten
 
 <sup>1</sup> Die Direktion der Fachhochschule für Gesundheit kann auf schriftliches Gesuch hin für ein oder mehrere Module oder für Teile eines Moduls eine Dispens oder eine Gleichwertigkeit beschliessen.
@@ -217,7 +231,8 @@ beschliesst:[^1]
 - c) die persönlichen Angaben des Inhabers;
 - d) den Abschluss, welcher Zugang zu den ZMGe bot;
 - e) die Unterschrift der Schuldirektion;
-- f) Ort und Datum.
+- f) \* Ort und Datum;
+- g) \* gegebenenfalls den Vermerk “zweisprachig“.
 
 # 5 Pflichten der Studierenden
 
@@ -280,6 +295,12 @@ beschliesst:[^1]
 
 <sup>1</sup> Das vorliegende Reglement tritt auf das Schuljahr 2015-2016 in Kraft und ist auf sämtliche Studierenden dieses Lehrgangs anwendbar.
 
+# T1 Übergangsbestimmung der Änderung vom 03.08.2020 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Für das Schuljahr 2020/21 kann das Gesuch zur zweisprachigen Ausbildung ausnahmsweise bis am 31. August 2020 eingereicht werden.
+
 CSW BO/Abl. 5/2015
 
 # Änderungstabelle - Nach Beschluss
@@ -287,11 +308,33 @@ CSW BO/Abl. 5/2015
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 20.01.2016 | 01.09.2016 | Erlass | Erstfassung | BO/Abl. 5/2015 |
+| 03.08.2020 | 01.08.2020 | Ingress | geändert | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 3 Abs. 1 | geändert | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 6a | eingefügt | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 15 Abs. 3 | eingefügt | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 22 Abs. 1, f) | geändert | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 22 Abs. 1, g) | eingefügt | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Titel T1 | eingefügt | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-059 |
+| 08.09.2020 | 01.08.2020 | Art. 15 Abs. 3, a) | geändert | RO/AGS 2020-067 |
+| 08.09.2020 | 01.08.2020 | Art. 15 Abs. 3, b) | geändert | RO/AGS 2020-067 |
+| 08.09.2020 | 01.08.2020 | Art. 15 Abs. 3, c) | geändert | RO/AGS 2020-067 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.01.2016 | 01.09.2016 | Erstfassung | BO/Abl. 5/2015 |
+| Ingress | 03.08.2020 | 01.08.2020 | geändert | RO/AGS 2020-059 |
+| Art. 3 Abs. 1 | 03.08.2020 | 01.08.2020 | geändert | RO/AGS 2020-059 |
+| Art. 6a | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
+| Art. 15 Abs. 3 | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
+| Art. 15 Abs. 3, a) | 08.09.2020 | 01.08.2020 | geändert | RO/AGS 2020-067 |
+| Art. 15 Abs. 3, b) | 08.09.2020 | 01.08.2020 | geändert | RO/AGS 2020-067 |
+| Art. 15 Abs. 3, c) | 08.09.2020 | 01.08.2020 | geändert | RO/AGS 2020-067 |
+| Art. 22 Abs. 1, f) | 03.08.2020 | 01.08.2020 | geändert | RO/AGS 2020-059 |
+| Art. 22 Abs. 1, g) | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
+| Titel T1 | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
+| Art. T1-1 | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
 
 [^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
