@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/188237/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention scolaire régionale concernant l'accueil réciproque d'élèves et
 le versement de contributions (CSR 2009)
-du 23.11.2007 (état au 01.08.2019)
+du 23.11.2007 (état au 01.08.2020)
 
 Les cantons d'Argovie, de Bâle-Campagne, de Bâle-Ville, de Berne, de Fribourg, de Lucerne, de Soleure, du Valais et de Zurich, ci-après nommés cantons signataires, concluent la convention suivante:
 
@@ -612,6 +612,21 @@ Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet à l’adresse suivante:
 http://www.nwedk.ch/rsa-listen-sj-1920
+Art. A2-6 *
+1
+La modification du 17 avril 2020 de l’annexe II à la CSR 2009 est publiée uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique et de la culture du canton de Berne
+Secrétariat général
+
+13
+
+439.14-1
+
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet à l’adresse suivante:
+https://www.nwedk.ch/node/258
 
 Aarau, le 23 novembre 2007
 
@@ -623,9 +638,9 @@ le secrétaire régional: Walter Weibel
 Le canton de Berne approuve l'adhésion du canton du Jura à la CSR 2009 au
 1er août 2010 (ROB 10–36).
 
-13
-
 439.14-1
+
+14
 
 Tableau des modifications par date de décision
 Décision
@@ -697,14 +712,14 @@ année scolaire /
 par semestre
 CHF"
 Art. A1-2 al. 1
-Art. A1-2 al. 1, Tableau, "Classes
-régulières" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
 Art. A1-2 al. 1, Tableau, "Contribution cantonale par
 année scolaire /
 par semestre
 CHF"
+Art. A1-2 al. 1, Tableau, "Classes
+régulières" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
 
 première version
 modifié
@@ -739,19 +754,19 @@ renommé
 20-046
 
 modifié
-modifié
-
-20-046
-20-046
-
 renommé
 
 20-046
+20-046
 
-439.14-1
+modifié
+
+20-046
+
+15
 Décision
 
-14
+439.14-1
 
 12.12.2017
 
@@ -828,10 +843,10 @@ renommé
 
 20-046
 
-15
+439.14-1
 Décision
 
-439.14-1
+16
 
 12.12.2017
 
@@ -907,10 +922,10 @@ modifié
 
 20-046
 
-439.14-1
+17
 Décision
 
-16
+439.14-1
 
 12.12.2017
 
@@ -954,10 +969,10 @@ l'école obligatoire"
 cantonale par année scolaire / par
 semestre CHF"
 Art. A1-3
-Art. A1-3 al. 1, Tableau, "Cours préparatoires généraux, année scolaire de préparation professionnelle, formations
-d'intégration (IBK
-et IIK)" / "Contribution cantonale
-par année scolaire / par semestre CHF"
+Art. A1-3 al. 1, Tableau, "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
 
 modifié
 
@@ -972,92 +987,9 @@ modifié
 20-046
 
 titre modifié
-modifié
-
-20-046
-20-046
-
-17
-Décision
-
-439.14-1
-
-12.12.2017
-
-Entrée en vigueur
-01.08.2019
-
-12.12.2017
-
-01.08.2019
-
-12.12.2017
-
-01.08.2019
-
-12.12.2017
-
-01.08.2019
-
-12.12.2017
-
-01.08.2019
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. A1-3 al. 1, Tableau, "Contribution cantonale par
-année scolaire /
-par semestre
-CHF"
-Art. A1-3 al. 1, Tableau, "Ecoles de
-maturité" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-3 al. 1, Tableau, "Ecoles de
-maturité pour
-adultes, temps
-plein (Tpl)" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-Art. A1-3 al. 1, Tableau, "Ecoles de
-maturité pour
-adultes, temps
-partiel (Tpa) par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle"
-Art. A1-3 al. 1, Tableau, "Ecoles de
-maturité pour
-adultes, temps
-partiel (Tpa) par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
-
 renommé
 
 20-046
-
-modifié
-
-20-046
-
-modifié
-
-20-046
-
-renommé
-
-20-046
-
-modifié
-
 20-046
 
 439.14-1
@@ -1078,46 +1010,51 @@ Entrée en vigueur
 
 01.08.2019
 
+12.12.2017
+
+01.08.2019
+
 Elément
 
 Modification
 
-Art. A1-3 al. 1, Ta- modifié
-bleau, "Ecoles de
-culture générale
-et de maturité
-spécialisée
-(EMSp); formation jusqu'au certificat de culture
-générale" /
+Référence ROB
+
+Art. A1-3 al. 1, Tableau, "Cours préparatoires généraux, année scolaire de préparation professionnelle, formations
+d'intégration (IBK
+et IIK)" / "Contribution cantonale
+par année scolaire / par semestre CHF"
+Art. A1-3 al. 1, Tableau, "Ecoles de
+maturité" /
 "Contribution cantonale par année
 scolaire / par semestre CHF"
-Art. A1-3 al. 1, Ta- renommé
-bleau, "Ecoles de
-culture générale
-et de maturité
-spécialisée
-(EMSp); formation pour le certificat de maturité
-spécialisée, par
+Art. A1-3 al. 1, Tableau, "Ecoles de
+maturité pour
+adultes, temps
+plein (Tpl)" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1, Tableau, "Ecoles de
+maturité pour
+adultes, temps
+partiel (Tpa) par
 leçon hebdomadaire sur une
 base annuelle /
 semestrielle"
-Art. A1-3 al. 1, Ta- modifié
-bleau, "Ecoles de
-culture générale
-et de maturité
-spécialisée
-(EMSp); formation pour le certificat de maturité
-spécialisée, par
-leçon hebdomadaire sur une
-base annuelle /
-semestrielle" /
-"Contribution cantonale par année
-scolaire / par semestre CHF"
 
-Référence ROB
-20-046
+modifié
 
 20-046
+
+modifié
+
+20-046
+
+modifié
+
+20-046
+
+renommé
 
 20-046
 
@@ -1139,55 +1076,44 @@ Entrée en vigueur
 
 01.08.2019
 
-12.12.2017
-
-01.08.2019
-
 Elément
 
 Modification
 
+Art. A1-3 al. 1, Ta- modifié
+bleau, "Ecoles de
+maturité pour
+adultes, temps
+partiel (Tpa) par
+leçon hebdomadaire sur une
+base annuelle /
+semestrielle" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1, Ta- modifié
+bleau, "Ecoles de
+culture générale
+et de maturité
+spécialisée
+(EMSp); formation jusqu'au certificat de culture
+générale" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1, Ta- renommé
+bleau, "Ecoles de
+culture générale
+et de maturité
+spécialisée
+(EMSp); formation pour le certificat de maturité
+spécialisée, par
+leçon hebdomadaire sur une
+base annuelle /
+semestrielle"
+
 Référence ROB
-
-Art. A1-3 al. 1, Tableau, "Cours préparatoires aux filières des hautes
-écoles, par leçon
-hebdomadaire sur
-une base annuelle / semestrielle"
-Art. A1-3 al. 1, Tableau, "Cours préparatoires aux filières des hautes
-écoles, par leçon
-hebdomadaire sur
-une base annuelle / semestrielle" / "Contribution cantonale par
-année scolaire /
-par semestre
-CHF"
-Art. A1-3 al. 1, Tableau, "Formations pour les
-élèves particulièrement doués (+
-supplément de
-10% par rapport
-au tarif de base),
-écoles de maturité"
-Art. A1-3 al. 1, Tableau, "Formations pour les
-élèves particulièrement doués (+
-supplément de
-10% par rapport
-au tarif de base),
-écoles de maturité" / "Contribution
-cantonale par année scolaire / par
-semestre CHF"
-
-renommé
-
 20-046
 
-modifié
-
 20-046
-
-renommé
-
-20-046
-
-modifié
 
 20-046
 
@@ -1209,6 +1135,53 @@ Entrée en vigueur
 
 01.08.2019
 
+Elément
+
+Modification
+
+Art. A1-3 al. 1, Ta- modifié
+bleau, "Ecoles de
+culture générale
+et de maturité
+spécialisée
+(EMSp); formation pour le certificat de maturité
+spécialisée, par
+leçon hebdomadaire sur une
+base annuelle /
+semestrielle" /
+"Contribution cantonale par année
+scolaire / par semestre CHF"
+Art. A1-3 al. 1, Ta- renommé
+bleau, "Cours préparatoires aux filières des hautes
+écoles, par leçon
+hebdomadaire sur
+une base annuelle / semestrielle"
+Art. A1-3 al. 1, Ta- modifié
+bleau, "Cours préparatoires aux filières des hautes
+écoles, par leçon
+hebdomadaire sur
+une base annuelle / semestrielle" / "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
+
+Référence ROB
+20-046
+
+20-046
+
+20-046
+
+21
+Décision
+
+439.14-1
+
+12.12.2017
+
+Entrée en vigueur
+01.08.2019
+
 12.12.2017
 
 01.08.2019
@@ -1236,6 +1209,20 @@ Art. A1-3 al. 1, Tableau, "Formations pour les
 supplément de
 10% par rapport
 au tarif de base),
+écoles de maturité"
+Art. A1-3 al. 1, Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de base),
+écoles de maturité" / "Contribution
+cantonale par année scolaire / par
+semestre CHF"
+Art. A1-3 al. 1, Tableau, "Formations pour les
+élèves particulièrement doués (+
+supplément de
+10% par rapport
+au tarif de base),
 écoles de culture
 générale et de
 maturité spécialisée (EMSp)"
@@ -1246,6 +1233,67 @@ Art. A1-4 al. 1, Tableau, "Contribution cantonale par
 année scolaire /
 par semestre
 CHF"
+
+renommé
+
+20-046
+
+modifié
+
+20-046
+
+introduit
+
+20-046
+
+renommé
+
+20-046
+
+renommé
+
+20-046
+
+439.14-1
+Décision
+
+22
+
+12.12.2017
+
+Entrée en vigueur
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+12.12.2017
+
+01.08.2019
+
+10.04.2018
+10.04.2019
+17.04.2020
+
+01.08.2018
+01.08.2019
+01.08.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
 Art. A1-4 al. 1, Tableau, "Formation
 générale, temps
 plein (Tpl)" /
@@ -1262,76 +1310,47 @@ scolaire / par semestre CHF"
 Art. A1-4 al. 1, Tableau, "Formation
 générale en cours
 d'emploi (modulaire)"
-
-introduit
-
-20-046
-
-renommé
-
-20-046
-
-renommé
-
-20-046
-
-modifié
-
-20-046
-
-renommé
-
-20-046
-
-modifié
-
-20-046
-
-renommé
-
-20-046
-
-21
-Décision
-
-439.14-1
-
-12.12.2017
-
-Entrée en vigueur
-01.08.2019
-
-10.04.2018
-10.04.2019
-
-01.08.2018
-01.08.2019
-
-Elément
-
-Modification
-
-Art. A1-4 al. 1, Ta- modifié
-bleau, "Formation
+Art. A1-4 al. 1, Tableau, "Formation
 générale en cours
 d'emploi (modulaire)" / "Contribution cantonale par
 année scolaire /
 par semestre
 CHF"
 Art. A2-4
-introduit
 Art. A2-5
-introduit
+Art. A2-6
 
-Référence ROB
+modifié
+
 20-046
+
+renommé
+
+20-046
+
+modifié
+
+20-046
+
+renommé
+
+20-046
+
+modifié
+
+20-046
+
+introduit
+introduit
+introduit
 
 18-035
 19-060
+20-043
+
+23
 
 439.14-1
-
-22
 
 Tableau des modifications par disposition
 Elément
@@ -1426,9 +1445,9 @@ renommé
 
 20-046
 
-23
-
 439.14-1
+
+24
 
 Elément
 
@@ -1498,9 +1517,9 @@ modifié
 
 20-046
 
-439.14-1
+25
 
-24
+439.14-1
 
 Elément
 
@@ -1588,9 +1607,9 @@ modifié
 
 20-046
 
-25
-
 439.14-1
+
+26
 
 Elément
 
@@ -1659,9 +1678,9 @@ renommé
 
 20-046
 
-439.14-1
+27
 
-26
+439.14-1
 
 Elément
 
@@ -1731,10 +1750,10 @@ modifié
 
 20-046
 
-27
+439.14-1
 Elément
 
-439.14-1
+28
 Décision
 
 Art. A1-3 al. 1, Ta- 12.12.2017
@@ -1792,9 +1811,9 @@ modifié
 
 20-046
 
-439.14-1
+29
 
-28
+439.14-1
 
 Elément
 
@@ -1863,9 +1882,9 @@ modifié
 
 20-046
 
-29
-
 439.14-1
+
+30
 
 Elément
 
@@ -1891,15 +1910,15 @@ maturité spécialisée (EMSp)"
 Art. A1-4 al. 1, Tableau, "Formation
 générale, temps
 plein (Tpl)"
-Art. A1-4 al. 1, Tableau, "Contribution cantonale par
-année scolaire /
-par semestre
-CHF"
 Art. A1-4 al. 1, Tableau, "Formation
 générale, temps
 plein (Tpl)" /
 "Contribution cantonale par année
 scolaire / par semestre CHF"
+Art. A1-4 al. 1, Tableau, "Contribution cantonale par
+année scolaire /
+par semestre
+CHF"
 Art. A1-4 al. 1, Tableau, "Formation
 générale, temps
 partiel (Tpa)"
@@ -1928,6 +1947,22 @@ renommé
 
 01.08.2019
 
+modifié
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
+renommé
+
+20-046
+
+12.12.2017
+
+01.08.2019
+
 renommé
 
 20-046
@@ -1948,25 +1983,9 @@ renommé
 
 20-046
 
-12.12.2017
-
-01.08.2019
-
-modifié
-
-20-046
-
-12.12.2017
-
-01.08.2019
-
-renommé
-
-20-046
+31
 
 439.14-1
-
-30
 
 Elément
 
@@ -1997,6 +2016,7 @@ Art. A2-2
 Art. A2-3
 Art. A2-4
 Art. A2-5
+Art. A2-6
 
 modifié
 
@@ -2012,6 +2032,7 @@ modifié
 07.04.2017
 10.04.2018
 10.04.2019
+17.04.2020
 
 01.06.2010
 01.08.2011
@@ -2023,6 +2044,7 @@ modifié
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 
 modifié
 modifié
@@ -2030,6 +2052,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -2045,3 +2068,4 @@ introduit
 17-022
 18-035
 19-060
+20-043
