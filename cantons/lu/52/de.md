@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188937/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Juli 2020)
+vom 24. September 2002 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -1833,8 +1833,8 @@ Für die kommunalen Volksschulen finden die §§ 2 und 68–74 keine Anwendung.
 § 83b *
 
 Berechnung des Pensums der Schulleitung
-Das Pensum der Schulleitung einer Volksschule berechnet sich gemäss Anhang 2 dieser
-Verordnung.
+Das Pensum der Schulleitung einer Volksschule und einer Musikschule berechnet sich
+gemäss Anhang 2 dieser Verordnung. *
 1
 
 32
@@ -2281,12 +2281,12 @@ Titel 16.1
 Titel 16.1a
 § 83a
 § 83b
+§ 83b Abs. 1
 Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
-Anhang 2
-Anhang 2
+Anhang 1
 Anhang 2
 Anhang 2
 
@@ -2349,14 +2349,14 @@ Beschlussdatum
 15.01.2019
 15.01.2019
 15.01.2019
+10.03.2020
 24.03.2015
 14.04.2016
 10.01.2017
 15.01.2019
+04.02.2020
 04.12.2012
 24.05.2016
-24.05.2016
-15.01.2019
 
 Inkrafttreten
 01.01.2007
@@ -2416,14 +2416,14 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2020
 01.08.2015
 12.06.2016
 01.08.2017
 01.08.2019
+01.08.2020
 01.08.2015
 01.08.2016
-01.01.2017
-01.08.2019
 
 Änderung
 geändert
@@ -2483,14 +2483,14 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2006 377
@@ -2550,31 +2550,51 @@ G 2017-037
 G 2019-003
 G 2019-003
 G 2019-003
+G 2020-017
 G 2015 109
 G 2016 113
 G 2017-007
 G 2019-003
+G 2020-011
 G 2012 377
 G 2016 83
-G 2016 83
-G 2019-003
 
 36
 Element
 Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
 
 Nr. 52
 Beschlussdatum
+24.05.2016
+15.01.2019
 03.09.2019
+04.02.2020
+10.03.2020
 
 Inkrafttreten
+01.01.2017
+01.08.2019
 01.01.2020
+01.08.2020
+01.08.2020
 
 Änderung
 Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
 
 Fundstelle G
+G 2016 83
+G 2019-003
 G 2019-039
+G 2020-011
+G 2020-017
 
 Nr. 52
 
@@ -2968,8 +2988,8 @@ Inkrafttreten
 03.09.2019
 04.02.2020
 04.02.2020
-07.04.2020
-07.04.2020
+04.02.2020
+04.02.2020
 
 01.08.2017
 01.08.2017
@@ -3026,8 +3046,8 @@ Inkrafttreten
 01.01.2020
 01.07.2020
 01.07.2020
-01.07.2020
-01.07.2020
+01.08.2020
+01.08.2020
 
 Element
 § 34 Abs. 1, Tabelle, "bis
@@ -3093,8 +3113,8 @@ Anhang 2
 Anhang 2
 § 11 Abs. 1
 § 77 Abs. 4
-§ 42 Abs. 2
-§ 43 Abs. 2
+Anhang 1
+Anhang 2
 
 Änderung
 geändert
@@ -3169,8 +3189,8 @@ eingefügt
 Inhalt geändert
 geändert
 geändert
-geändert
-geändert
+Name und Inhalt geändert
+Inhalt geändert
 
 G 2017-010
 G 2017-037
@@ -3227,33 +3247,53 @@ G 2019-039
 G 2019-039
 G 2020-011
 G 2020-011
-G 2020-031
-G 2020-031
+G 2020-011
+G 2020-011
 
 Nr. 52
 Beschlussdatum
+10.03.2020
+10.03.2020
+07.04.2020
+07.04.2020
 07.04.2020
 
 39
 Inkrafttreten
+01.08.2020
+01.08.2020
+01.07.2020
+01.07.2020
 01.07.2020
 
 Element
+§ 83b Abs. 1
+Anhang 2
+§ 42 Abs. 2
+§ 43 Abs. 2
 § 43 Abs. 5
 
 Änderung
 geändert
+Name und Inhalt geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
+G 2020-017
+G 2020-017
+G 2020-031
+G 2020-031
 G 2020-031
 
 Nr. 52-A1
 
 1
 Anhang 1
-(Stand 01.08.2019)
+(Stand 01.08.2020)
 
-Unterrichtsverpflichtungen (§ 77 Absatz 3)
+Unterrichtsverpflichtungen (§ 77 Absatz 4)
 A. Volksschulen
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
@@ -3266,29 +3306,37 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 –
 
+–
+
 Lehrpersonen für den Kindergarten
-30 Lektionen zu 45 Minuten
+29 Lektionen zu 45 Minuten
 Lehrpersonen für die Primarschule
-30 Lektionen zu 45 Minuten
+29 Lektionen zu 45 Minuten
 (inkl. Lehrpersonen für die Sonderschulen)
 Lehrpersonen für die Sekundarschule
-29 Lektionen zu 45 Minuten
+28 Lektionen zu 45 Minuten
 (inkl. Lehrpersonen für die Sonderschulen)
 Lehrpersonen für die Fächer Textiles und
-30 Lektionen zu 45 Minuten
+29 Lektionen zu 45 Minuten
 Technisches Gestalten sowie Bewegung und Sport
 Lehrpersonen in Gruppen- und Einzelunterricht
-30 Lektionen zu 45 Minuten
-Lehrpersonen für Integrative Förderung
-30 Lektionen zu 45 Minuten
-im Kindergarten und in der Primarschule
+29 Lektionen zu 45 Minuten
 Lehrpersonen für Integrative Förderung
 29 Lektionen zu 45 Minuten
+im Kindergarten und in der Primarschule
+Lehrpersonen für Integrative Förderung
+28 Lektionen zu 45 Minuten
 in der Sekundarschule
 Lehrpersonen für die Musikschule
-38 Lektionen zu 45 Minuten
+37 Lektionen zu 45 Minuten
+Lehrpersonen für die Musikschule für
+31 Lektionen zu 45 Minuten
+Instrumentalunterricht und Sologesang der
+Gymnasien mit Schwerpunkt-, Ergänzungs- oder
+Grundlagenfach Musik im Hinblick auf die
+Musikmatura
 Lehrpersonen für Musik und Bewegung
-30 Lektionen zu 45 Minuten
+29 Lektionen zu 45 Minuten
 
 Entlastung für Klassenlehrpersonen der Regelklassen
 Entlastung für Klassenlehrpersonen der Sonderschulen
@@ -3313,17 +3361,15 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 –
 
-Lehrpersonen für die Fächer
-Instrumentalunterricht und Sologesang
+…
 Lehrpersonen für die Fächer Technisches
 Gestalten und Hauswirtschaft
 Lehrpersonen für das Fach Sport
 Lehrpersonen an Untergymnasien
 
-34 Lektionen zu 45 Minuten
-29 Lektionen zu 45 Minuten
-27 Lektionen zu 45 Minuten
+28 Lektionen zu 45 Minuten
 26 Lektionen zu 45 Minuten
+25 Lektionen zu 45 Minuten
 
 Entlastung für
 –
@@ -3374,7 +3420,6 @@ D. Kantonale Schulen der Sekundarstufe II
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 –
-
 –
 –
 –
@@ -3382,13 +3427,8 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
 –
 
-Lehrpersonen in den Fächern
-Instrumentalunterricht und Sologesang an
-Gymnasien
-Lehrpersonen in den Fächern
-Instrumentalunterricht und Sologesang an
-Gymnasien mit Schwerpunkt-, Ergänzungsoder Grundlagenfach Musik im Hinblick auf
-die Musikmatura
+…
+…
 Lehrpersonen für das Fach Sport an
 Gymnasien, Fachmittelschulen und
 Berufsfachschulen
@@ -3414,15 +3454,12 @@ Klassenlehrpersonen an Obergymnasien
 Klassenlehrpersonen an Kurzzeitgymnasien
 (2. bis 4. Klasse)
 
-34 Lektionen zu 45 Minuten
-32 Lektionen zu 45 Minuten
-
-26 Lektionen zu 45 Minuten
 25 Lektionen zu 45 Minuten
 24 Lektionen zu 45 Minuten
-24 Lektionen zu 45 Minuten
-24 Lektionen zu 45 Minuten
-21 Lektionen zu 45 Minuten
+23 Lektionen zu 45 Minuten
+23 Lektionen zu 45 Minuten
+23 Lektionen zu 45 Minuten
+20 Lektionen zu 45 Minuten
 
 1⁄4 Lektion pro Woche und Klasse
 1⁄2 Lektion pro Woche und Klasse
@@ -3445,16 +3482,8 @@ Tertiärschulen im Nichthochschulbereich
 Der Leistungsauftrag der Lehrpersonen umfasst die Elemente Unterricht, Betreuung der
 Studierenden, Wissenstransfer sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung der einzelnen Lehrpersonen wird gemäss Weisung der zuständigen Behörde
 von der Schulleitung im Rahmen von 21–24 Lektionen, abzüglich der weiteren Elemente des Leistungsauftrags, festgelegt.
-Fachhochschulen
-Der Leistungsauftrag der Dozierenden umfasst die Elemente Lehre, Betreuung der Studierenden, angewandte Forschung und Entwicklung, Dienstleistungen, Wissens- und
-Technologietransfer sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung der
-einzelnen Dozierenden wird gemäss Weisung der zuständigen Behörde von der Schulleitung im Rahmen von 19–24 Lektionen, abzüglich der weiteren Elemente des Leistungsauftrags, festgelegt.
-Pädagogische Hochschule Luzern
-Dozierende in den Fächern Instrumentalunterricht
-und Sologesang
-
-30–33 Lektionen zu 45 Minuten
-
+…
+…
 Universität Luzern
 Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Lehre
 und Forschung, Betreuung der Studierenden, Dienstleistungen sowie Führungsaufgaben.
@@ -3465,10 +3494,11 @@ Nr. 52-A2
 
 1
 Anhang 2
-(Stand 01.01.2020)
+(Stand 01.08.2020)
 
-Entlastungen (§ 80)
-A. Kantonsschulen
+Entlastungen und Berechnung Schulleitungspensen
+A. Entlastungen (§ 80)
+1. Kantonsschulen
 Schulleitungen an Kantonsschulen:
 Die Basisentlastung beträgt
 –
@@ -3537,6 +3567,11 @@ Die Zusatzentlastung beträgt pro Klasse
 0,3 Lektionen
 
 Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
+
+2
+
+Nr. 52-A2
+
 Abteilungsleiterinnen und -leiter, Fachvorstände:
 –
 –
@@ -3547,16 +3582,12 @@ Fachvorstände
 bis höchstens
 bis höchstens
 
-Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
-
 4 Lektionen
 1 Lektion
 
-2
+Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
 
-Nr. 52-A2
-
-B. Berufsschulen
+2. Berufsschulen
 Entlastungspool an Berufsschulen:
 Die Basisentlastung beträgt pro Vollzeitpensum
 –
@@ -3600,7 +3631,7 @@ an der Berufsschule mit über 30 Lehrpersonen
 Bei der Berechnung der Basisentlastung entspricht ein Vollzeitpensum 25 Pflichtlektionen.
 Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
 
-C. Volksschulen
+3. Volksschulen
 Entlastung Sonderfunktionen (Schulpool)
 –
 
@@ -3613,8 +3644,12 @@ Lektion
 Integrative Förderung und schulische Dienste sind speziell zu berücksichtigen. Die
 Schulleitung ist für die Verwendung des Schulpools verantwortlich.
 
-Berechnung der Schulleitungspensen an der
-Volksschule (§ 83b)
+Nr. 52-A2
+
+3
+
+B. Berechnung der Schulleitungspensen (§ 83b)
+1. Volksschule
 –
 –
 
@@ -3624,7 +3659,10 @@ zusätzliches Sockelpensum in Gemeinden mit
 – 61 bis 120 Lernenden
 – 121 bis 180 Lernenden
 
-5,25 Stellenprozente
+5,5
+
+Stellenprozente
+
 7
 Stellenprozente
 8,75 Stellenprozente
@@ -3633,3 +3671,18 @@ Stellenprozente
 Integrative Förderung, integrative Sonderschulung, Tagesstrukturen und schulische
 Dienste sind speziell zu berücksichtigen. Die Dienststelle Volksschulbildung erlässt
 Richtlinien.
+
+2. Musikschule
+Sockelpensum
+und
+pro 100 Fachbelegungen (Anzahl Lernende pro Fach)
+
+30
+
+Stellenprozente
+
+8
+
+Stellenprozente
+
+Die Dienststelle Volksschulbildung erlässt Richtlinien. Die Anrechnung der Fachbelegungen für das Fach «Musik und Bewegung» wird in den Richtlinien geregelt.
