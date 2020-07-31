@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/4689/show_as_json"
+version: "2020-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20411.600/versions/4991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung für die Schulen der Gemeinden Bettingen und Riehen
 
 (Schulordnung)
 
-Vom 25. März 2009 (Stand 1. August 2019)
+Vom 25. März 2009 (Stand 1. August 2020)
 
 Der Einwohnerrat Riehen
 
@@ -257,7 +257,7 @@ erlässt, auf Antrag des Gemeinderats und der Sachkommission für Bildung, Sozia
 
 ###### § 28a \*
 
-<sup>1</sup> Die §§ 20 Abs. 1 und 21 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik. \*
+<sup>1</sup> Die §§ 20 Abs. 1, 21 und 22 sowie die §§ 24 bis 26 und 28 gelten auch für die Fachpersonen Logopädie und Psychomotorik. \*
 
 # V. Verschiedene Bestimmungen
 
@@ -552,7 +552,6 @@ KB 01.04.2009
 | 25.09.2013 | 01.01.2014 | § 23 Abs. 1, lit. a) | geändert | - |
 | 25.09.2013 | 01.01.2014 | § 23 Abs. 1, lit. b) | geändert | - |
 | 29.04.2015 | 01.08.2015 | § 25 Abs. 1 | geändert | KB 09.05.2015 |
-| 29.04.2015 | 01.08.2015 | § 28a Abs. 1 | geändert | KB 09.05.2015 |
 | 26.10.2016 | 01.01.2017 | § 23 Abs. 1 | geändert | KB 02.11.2016 |
 | 19.06.2019 | 01.08.2019 | § 7 | Titel geändert | KB 22.06.2019 |
 | 19.06.2019 | 01.08.2019 | § 7 Abs. 1 | geändert | KB 22.06.2019 |
@@ -563,6 +562,7 @@ KB 01.04.2009
 | 19.06.2019 | 01.08.2019 | § 8 Abs. 3 | geändert | KB 22.06.2019 |
 | 19.06.2019 | 01.08.2019 | § 9 Abs. 3 | geändert | KB 22.06.2019 |
 | 19.06.2019 | 01.08.2019 | § 12 Abs. 5, lit. c) | geändert | KB 22.06.2019 |
+| 17.06.2020 | 01.08.2020 | § 28a Abs. 1 | geändert | KB 20.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -595,7 +595,7 @@ KB 01.04.2009
 | § 27 Abs. 5 | 30.05.2012 | 09.07.2012 | geändert | - |
 | Titel (IV.)4. | 30.05.2012 | 09.07.2012 | eingefügt | - |
 | § 28a | 30.05.2012 | 09.07.2012 | eingefügt | - |
-| § 28a Abs. 1 | 29.04.2015 | 01.08.2015 | geändert | KB 09.05.2015 |
+| § 28a Abs. 1 | 17.06.2020 | 01.08.2020 | geändert | KB 20.06.2020 |
 | § 30 Abs. 2, lit. d) | 30.05.2012 | 09.07.2012 | geändert | - |
 | § 30 Abs. 2, lit. e) | 30.05.2012 | 09.07.2012 | geändert | - |
 | Titel (VIII.)2. | 24.08.2011 | 30.09.2011 | geändert | - |
