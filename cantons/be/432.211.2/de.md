@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183077/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.211.2
 
 Tagesschulverordnung (TSV)
-vom 28.05.2008 (Stand 01.03.2020)
+vom 28.05.2008 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 14d Absatz 5, 14e Absatz 2, 14f Absatz 3, 14h Absatz 3,
@@ -146,8 +146,8 @@ Die Normlohnkosten für die Betreuung je Kind und Stunde betragen
 a*
 b*
 
-10.46 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-5.23 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+10.55 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+5.28 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 2
 Die Normlohnkosten für eine Betreuungsstunde von Kindern mit besonderen
 Massnahmen oder besonderen Betreuungsanforderungen können bis zum eineinhalbfachen Ansatz von Absatz 1 Buchstabe a betragen. *
@@ -287,7 +287,7 @@ BSG 661.11
 Art. 15 *
 Gebührenansatz
 1
-Der Minimalansatz beträgt 0.78 Franken je verrechenbare Betreuungsstunde. *
+Der Minimalansatz beträgt 0.79 Franken je verrechenbare Betreuungsstunde. *
 2
 
 Der Maximalansatz beträgt je verrechenbare Betreuungsstunde
@@ -295,8 +295,8 @@ Der Maximalansatz beträgt je verrechenbare Betreuungsstunde
 a*
 b*
 
-12.24 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
-6.11 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
+12.35 Franken für Tagesschulangebote gemäss Artikel 4 Absatz 1,
+6.17 Franken für Tagesschulangebote mit tiefen pädagogischen Ansprüchen.
 3
 Bis zu einem massgebenden Einkommen von 43'000 Franken wird der Minimalansatz erhoben; ab einem massgebenden Einkommen von 160'000 Franken wird der Maximalansatz erhoben. *
 4
@@ -630,6 +630,11 @@ Beschluss
 29.01.2020
 29.01.2020
 29.01.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
 
 432.211.2
 Inkrafttreten
@@ -671,6 +676,11 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Art. 15 Abs. 3
@@ -711,6 +721,11 @@ Art. 8 Abs. 4
 Art. 9 Abs. 1
 Art. 9 Abs. 4
 Art. 15 Abs. 5
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 15 Abs. 1
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
 
 Änderung
 geändert
@@ -747,6 +762,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -791,6 +811,11 @@ BAG-Fundstelle
 20-015
 20-015
 20-015
+20-042
+20-042
+20-042
+20-042
+20-042
 
 432.211.2
 
@@ -806,6 +831,8 @@ Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, a
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, b
@@ -838,8 +865,6 @@ Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
 Art. 14 Abs. 1, b
-Art. 14 Abs. 1, c
-Art. 14 Abs. 1, c
 
 Beschluss
 28.05.2008
@@ -850,6 +875,7 @@ Beschluss
 06.02.2017
 30.01.2018
 08.02.2019
+03.03.2020
 22.04.2009
 18.01.2012
 20.02.2014
@@ -857,6 +883,7 @@ Beschluss
 06.02.2017
 30.01.2018
 08.02.2019
+03.03.2020
 18.01.2012
 18.01.2012
 29.01.2020
@@ -882,8 +909,6 @@ Beschluss
 06.02.2017
 30.01.2018
 13.02.2019
-18.01.2012
-20.02.2014
 
 Inkrafttreten
 01.08.2008
@@ -894,6 +919,7 @@ Inkrafttreten
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 01.08.2009
 01.08.2012
 01.08.2014
@@ -901,6 +927,7 @@ Inkrafttreten
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 01.08.2012
 01.08.2012
 01.03.2020
@@ -926,11 +953,11 @@ Inkrafttreten
 01.08.2017
 01.08.2018
 01.04.2019
-01.08.2012
-01.08.2014
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -970,8 +997,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
 08-64
@@ -982,6 +1007,7 @@ BAG-Fundstelle
 17-016
 18-022
 19-008
+20-042
 09-48
 12-20
 14-30
@@ -989,6 +1015,7 @@ BAG-Fundstelle
 17-016
 18-022
 19-008
+20-042
 12-20
 12-20
 20-015
@@ -1014,11 +1041,11 @@ BAG-Fundstelle
 17-016
 18-022
 19-009
-12-20
-14-30
 
 11
 Element
+Art. 14 Abs. 1, c
+Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
@@ -1035,12 +1062,15 @@ Art. 15 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 1
+Art. 15 Abs. 1
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
 Art. 15 Abs. 2, a
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
 Art. 15 Abs. 2, b
@@ -1060,10 +1090,6 @@ Anhang 1
 
 432.211.2
 Beschluss
-29.01.2016
-06.02.2017
-30.01.2018
-13.02.2019
 18.01.2012
 20.02.2014
 29.01.2016
@@ -1075,19 +1101,28 @@ Beschluss
 29.01.2016
 06.02.2017
 30.01.2018
+13.02.2019
+18.01.2012
+20.02.2014
+29.01.2016
+06.02.2017
+30.01.2018
 08.02.2019
+03.03.2020
 22.04.2009
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
 08.02.2019
+03.03.2020
 22.04.2009
 20.02.2014
 29.01.2016
 06.02.2017
 30.01.2018
 08.02.2019
+03.03.2020
 20.02.2014
 29.01.2016
 06.02.2017
@@ -1100,10 +1135,6 @@ Beschluss
 18.01.2012
 
 Inkrafttreten
-01.08.2016
-01.08.2017
-01.08.2018
-01.04.2019
 01.08.2012
 01.08.2014
 01.08.2016
@@ -1115,19 +1146,28 @@ Inkrafttreten
 01.08.2016
 01.08.2017
 01.08.2018
+01.04.2019
+01.08.2012
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2018
 01.08.2019
+01.08.2020
 01.08.2009
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 01.08.2009
 01.08.2014
 01.08.2016
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 01.08.2014
 01.08.2016
 01.08.2017
@@ -1140,11 +1180,16 @@ Inkrafttreten
 01.08.2012
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1180,10 +1225,6 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
-16-015
-17-016
-18-022
-19-009
 12-20
 14-30
 16-015
@@ -1195,19 +1236,28 @@ BAG-Fundstelle
 16-015
 17-016
 18-022
+19-009
+12-20
+14-30
+16-015
+17-016
+18-022
 19-008
+20-042
 09-48
 14-30
 16-015
 17-016
 18-022
 19-008
+20-042
 09-48
 14-30
 16-015
 17-016
 18-022
 19-008
+20-042
 14-30
 16-015
 17-016
