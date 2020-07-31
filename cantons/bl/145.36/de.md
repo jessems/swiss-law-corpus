@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.36"
 title: "Verordnung über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2020-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.36/versions/2671/show_as_json"
+version: "2020-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.36/versions/2681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3109"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle \*
 
-Vom 07.12.2004 (Stand 01.07.2020)
+Vom 07.12.2004 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -97,7 +97,9 @@ beschliesst:
 - c. \* Versicherungswechsel
 - d. \* …
 - e. \* …
-- f. \* Jahresvignetten für Motorfahrräder
+- f. \* Jahresvignetten für Motorfahrräder (ohne Versicherungsprämie)
+- f<sup>bis</sup>. \* Mofa-Ersatzvignettte (Verlust eines Vignettenteils)
+- f<sup>ter</sup>. \* Mofa-Ersatzvignettte (Verlust beider Vignettenteile)
 - g. \* die Einleitung des Fahrzeugausweis- und Kontrollschilderentzugsverfahrens aufgrund von Versicherungskündigungen
 - h. \* die Ausschreibung von Kontrollschildern im Fahndungsregister des Bundes (RIPOL) aufgrund von Versicherungskündigungen, Nichtvorführung von Fahrzeugen, missbräuchliche Verwendung von Kontrollschildern und Fahrzeugausweisen sowie Nichtbezahlung der Verkehrsabgaben und/oder der Gebühren der MFK
 - i. \* die schriftliche Auskunftserteilung auf Gesuch hin von Angaben aus dem Fahrzeugausweis
@@ -114,18 +116,18 @@ beschliesst:
 
 <sup>2</sup> Die Gebühren betragen für:
 
-- a. \* die Gesuchsbehandlung um Erteilung eines Lernfahrausweises der Kategorien A, A1, B, B1, BE, F und G (inkl. Strafregisterauszug und Unterlagen)
-- a.<sup>bis</sup> \* die Gesuchsbehandlung um Erteilung eines Lernfahrausweises oder Zulassungsbewilligung der Kategorien C, C1, CE, C1E, D, D1, DE, D1E und BPT (inkl. Strafregisterauszug und Unterlagen)
-- b. \* die Gesuchsbehandlung der Kategorie M (inkl. Unterlagen)
+- a. \* die Gesuchsbehandlung um Erteilung eines Lernfahr- und Führerausweises aller Kategorien
+- a.<sup>bis</sup> \* …
+- b. \* …
 - c. \* die Gesuchsbehandlung um Erteilung einer Ausbildungsbewilligung für LKW-Lehrlinge
 
 ###### § 8 Führerausweise
 
 <sup>1</sup> Die Gebühren betragen für:
 
-- a. \* die 1. Ausstellung eines Führerausweises im Kreditkartenformat (FAK) der Kategorien A, A1, B, B1, BE, C, C1, CE, C1E, D, D1, DE, D1E, F und G
-- b. \* die erste Ausstellung eines Führerausweises im Kreditkartenformat der Kategorie M
-- c. \* die Ausstellung eines weiteren Führerausweises im Kreditkartenformat infolge Nachträgen und/oder Ergänzungen
+- a. \* die Ausstellung eines Führerausweises im Kreditkartenformat sowie Nachträge und / oder Ergänzungen eines Führerausweises im Kreditkartenformat (FAK)
+- b. \* …
+- c. \* …
 - d. \* internationale Führerausweise
 
 <sup>2</sup> … \*
@@ -358,6 +360,28 @@ GS 35.0356
 | 20.12.2016 | 01.07.2017 | § 11 Abs. 2 | eingefügt | GS 2016.082 |
 | 20.12.2016 | 01.07.2017 | § 11a | eingefügt | GS 2016.082 |
 | 02.06.2020 | 01.07.2020 | § 3 Abs. 1, Bst. e<sup>bis</sup>. | eingefügt | GS 2020.049 |
+| 16.06.2020 | 01.08.2020 | § 2 Abs. 1, Bst. a. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 2 Abs. 1, Bst. b. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 6 Abs. 1, Bst. f. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 6 Abs. 1, Bst. f<sup>bis</sup>. | eingefügt | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 6 Abs. 1, Bst. f<sup>ter</sup>. | eingefügt | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 7 Abs. 1, Bst. a. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 7 Abs. 1, Bst. b. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 7 Abs. 1, Bst. c. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 7 Abs. 2, Bst. a. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 7 Abs. 2, Bst. a.<sup>bis</sup> | aufgehoben | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 7 Abs. 2, Bst. b. | aufgehoben | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 7 Abs. 2, Bst. c. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 8 Abs. 1, Bst. a. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 8 Abs. 1, Bst. b. | aufgehoben | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 8 Abs. 1, Bst. c. | aufgehoben | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 8 Abs. 1, Bst. d. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 8 Abs. 3, Bst. a. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 8 Abs. 3, Bst. f. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 9 Abs. 1, Bst. a. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 9 Abs. 1, Bst. d. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 9 Abs. 1, Bst. q. | geändert | GS 2020.055 |
+| 16.06.2020 | 01.08.2020 | § 9 Abs. 1, Bst. t. | geändert | GS 2020.055 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -371,7 +395,9 @@ GS 35.0356
 | § 1 Abs. 1 | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | Titel 2 | 12.03.2013 | 01.05.2013 | geändert | wg. GS 38.77 |
 | § 2 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 2 Abs. 1, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 2 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 2 Abs. 1, Bst. b. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 2 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 2 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 2 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
@@ -417,22 +443,37 @@ GS 35.0356
 | § 6 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 6 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 6 Abs. 1, Bst. f. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 6 Abs. 1, Bst. f. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
+| § 6 Abs. 1, Bst. f<sup>bis</sup>. | 16.06.2020 | 01.08.2020 | eingefügt | GS 2020.055 |
+| § 6 Abs. 1, Bst. f<sup>ter</sup>. | 16.06.2020 | 01.08.2020 | eingefügt | GS 2020.055 |
 | § 6 Abs. 1, Bst. g. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 6 Abs. 1, Bst. h. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 6 Abs. 1, Bst. i. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 7 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 7 Abs. 1, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 7 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 7 Abs. 1, Bst. b. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 7 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 7 Abs. 1, Bst. c. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 7 Abs. 2, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 7 Abs. 2, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 7 Abs. 2, Bst. a.<sup>bis</sup> | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
+| § 7 Abs. 2, Bst. a.<sup>bis</sup> | 16.06.2020 | 01.08.2020 | aufgehoben | GS 2020.055 |
 | § 7 Abs. 2, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 7 Abs. 2, Bst. b. | 16.06.2020 | 01.08.2020 | aufgehoben | GS 2020.055 |
 | § 7 Abs. 2, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 7 Abs. 2, Bst. c. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 8 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 8 Abs. 1, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 8 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 8 Abs. 1, Bst. b. | 16.06.2020 | 01.08.2020 | aufgehoben | GS 2020.055 |
 | § 8 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 8 Abs. 1, Bst. c. | 16.06.2020 | 01.08.2020 | aufgehoben | GS 2020.055 |
 | § 8 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 8 Abs. 1, Bst. d. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 8 Abs. 2 | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 8 Abs. 3, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 8 Abs. 3, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 8 Abs. 3, Bst. b. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 8 Abs. 3, Bst. c. | 21.03.2006 | 01.04.2006 | geändert | GS 35.911 |
 | § 8 Abs. 3, Bst. c. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
@@ -442,11 +483,14 @@ GS 35.0356
 | § 8 Abs. 3, Bst. e. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 8 Abs. 3, Bst. f. | 21.03.2006 | 01.04.2006 | eingefügt | GS 35.911 |
 | § 8 Abs. 3, Bst. f. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 8 Abs. 3, Bst. f. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 9 Abs. 1, Bst. a. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 9 Abs. 1, Bst. a. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 9 Abs. 1, Bst. b. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 9 Abs. 1, Bst. c. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 9 Abs. 1, Bst. d. | 21.03.2006 | 01.01.2007 | geändert | GS 35.911 |
 | § 9 Abs. 1, Bst. d. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 9 Abs. 1, Bst. d. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 9 Abs. 1, Bst. e. | 21.03.2006 | 01.04.2006 | geändert | GS 35.911 |
 | § 9 Abs. 1, Bst. e. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 9 Abs. 1, Bst. f. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
@@ -460,9 +504,11 @@ GS 35.0356
 | § 9 Abs. 1, Bst. o. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 9 Abs. 1, Bst. p. | 20.12.2016 | 01.07.2017 | aufgehoben | GS 2016.082 |
 | § 9 Abs. 1, Bst. q. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
+| § 9 Abs. 1, Bst. q. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 9 Abs. 1, Bst. r. | 20.12.2016 | 01.07.2017 | geändert | GS 2016.082 |
 | § 9 Abs. 1, Bst. s. | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
 | § 9 Abs. 1, Bst. t. | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
+| § 9 Abs. 1, Bst. t. | 16.06.2020 | 01.08.2020 | geändert | GS 2020.055 |
 | § 9 Abs. 1, Bst. u. | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
 | § 9 Abs. 1, Bst. v. | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
 | § 9 Abs. 1, Bst. w. | 20.12.2016 | 01.07.2017 | eingefügt | GS 2016.082 |
