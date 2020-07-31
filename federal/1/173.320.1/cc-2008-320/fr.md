@@ -5,1615 +5,664 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20190801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20190801-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20200801/fr/xml/fedlex-data-admin-ch-eli-cc-2008-320-20200801-fr-xml-1.xml"
+format: "akn"
 ---
 
-Règlement
-du Tribunal administratif fédéral
-
 173.320.1
+
+Règlement<br>du Tribunal administratif fédéral
 
 (RTAF)
-du 17 avril 2008 (Etat le 1er août 2019)
+
+du 17 avril 2008 (Etat le 1<sup>er</sup> août 2020)
 
 Le Tribunal administratif fédéral,
-vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral
-(LTAF)1,
+
+vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)[^1],
+
 édicte le règlement suivant:
 
-Chapitre 1
-Section 1
+# Chapitre 1 Organes
 
-Organes
-Cour plénière
+## Section 1 Cour plénière
 
-Art. 1
-
-Tâches
+###### Art. 1 Tâches
 
 La Cour plénière est compétente pour:
-a.
 
-édicter les règlements relatifs à l’organisation et à l’administration du Tribunal administratif fédéral (tribunal), à la répartition des affaires, à l’information, aux émoluments judiciaires et aux dépens alloués aux parties, aux mandataires d’office, aux experts et aux témoins;
+- a. édicter les règlements relatifs à l’organisation et à l’administration du Tribunal administratif fédéral (tribunal), à la répartition des affaires, à l’information, aux émoluments judiciaires et aux dépens alloués aux parties, aux mandataires d’office, aux experts et aux témoins;
+- b. élire les membres de la Commission administrative qui ne font pas partie de la présidence;
+- c. élire, sur proposition de la cour compétente pour les questions d’expropriation, les présidents des commissions fédérales d’estimation, leurs remplaçants ainsi que les membres de la Commission supérieure d’estimation qui doivent être élus par le tribunal;
+- d. élire les membres du Comité de conciliation qui n’en font pas partie d’office;
+- e. se prononcer sur les modifications du taux d’occupation des juges durant la période de fonction;
+- f. adopter le rapport de gestion;
+- g. constituer les cours et nommer leur président sur proposition de la Commission administrative;
+- h. faire une proposition à l’Assemblée fédérale pour l’élection du président et du vice-président;
+- i. nommer le secrétaire général et son suppléant sur proposition de la Commission administrative;
+- j. statuer sur l’adhésion à des associations internationales;
+- k. exercer les autres tâches que la LTAF lui attribue.
 
-b.
+###### Art. 2[^2]
 
-élire les membres de la Commission administrative qui ne font pas partie de
-la présidence;
+###### Art. 3 Convocation
 
-c.
+<sup>1</sup>
 
-élire, sur proposition de la cour compétente pour les questions d’expropriation, les présidents des commissions fédérales d’estimation, leurs remplaçants ainsi que les membres de la Commission supérieure d’estimation qui
-doivent être élus par le tribunal;
+La Cour plénière est convoquée par le président du tribunal. La convocation peut être demandée par:
 
-d.
+- a. la Commission administrative;
+- b. une cour;
+- c. un cinquième au moins des membres de la Cour plénière.
 
-élire les membres du Comité de conciliation qui n’en font pas partie
-d’office;
+<sup>2</sup> Les membres de la Cour plénière sont convoqués aux séances par écrit. La convocation doit leur être adressée avec l’ordre du jour au moins cinq jours avant la séance. La documentation éventuelle doit y être jointe ou mise à disposition pour consultation.
 
-e.
+###### Art. 4 Décisions
 
-se prononcer sur les modifications du taux d’occupation des juges durant la
-période de fonction;
+La Cour plénière rend ses arrêts, prend ses décisions et procède aux nominations et élections conformément aux art. 16, al. 2 et 3, et 22 LTAF. Lorsqu’une cour ou un cinquième au moins des membres de la Cour plénière exige qu’une affaire soit mise en discussion, les décisions par voie de circulation sont exclues.
 
-f.
+###### Art. 5 Élections
 
-adopter le rapport de gestion;
+<sup>1</sup>
 
-g.
+Seules sont éligibles les personnes dont la candidature a été annoncée dans la convocation adressée aux membres de la Cour plénière. Ce principe s’applique notamment à:
 
-constituer les cours et nommer leur président sur proposition de la Commission administrative;
+- a. la proposition à l’Assemblée fédérale pour l’élection du président et du vice-président;
+- b. l’élection des membres de la Commission administrative prévus à l’art. 11, al. 1, let. c;
+- c. l’élection des membres du Comité de conciliation prévus à l’art. 16, al. 2.
 
-h.
+<sup>2</sup> Le président du Tribunal administratif fédéral fixe le délai pour le dépôt des propositions. Il communique le nom des candidats aux membres de la Cour plénière au plus tard cinq jours avant l’élection.
 
-faire une proposition à l’Assemblée fédérale pour l’élection du président et
-du vice-président;
+<sup>3</sup> Tout membre de la Cour plénière peut proposer la candidature d’un autre membre; celui-ci doit donner son accord au plus tard à l’ouverture de l’assemblée électorale.
 
-i.
+###### Art. 6 Élection des présidents de cours
 
-nommer le secrétaire général et son suppléant sur proposition de la Commission administrative;
+<sup>1</sup> Ne peuvent être élues président d’une cour que les personnes dont la candidature a été préalablement annoncée et soumise à l’examen de la Commission administrative.
 
-RO 2008 2189
-1
-RS 173.32
+<sup>2</sup> La Commission administrative fixe le délai de dépôt des candidatures et les communique à la Cour plénière.
 
-1
+<sup>3</sup> Elle examine les candidatures et consulte la cour concernée.
 
-173.320.1
+<sup>4</sup> Elle communique sa proposition et le nom des autres candidats examinés aux membres de la Cour plénière au plus tard cinq jours avant l’élection.
 
-Autorités judiciaires fédérales
+<sup>5</sup> Si la Commission administrative ne propose qu’une personne et qu’elle n’a pas examiné d’autres candidatures, le candidat n’est élu que si la majorité absolue des membres participants à la séance approuve la proposition. À défaut, l’affaire est renvoyée à la Commission administrative.
 
-j.
+###### Art. 7 Élection dans les commissions prévues par la loi fédérale sur l’expropriation
 
-statuer sur l’adhésion à des associations internationales;
+<sup>1</sup> Ne peuvent être élues à la présidence d’une commission d’estimation au sens de l’art. 59 de la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)[^3] ou membre de la Commission supérieure d’estimation au sens de l’art. 80 LEx que les personnes dont la candidature a été préalablement annoncée à la première cour.
 
-k.
+<sup>2</sup> La cour examine les candidatures déposées.
 
-exercer les autres tâches que la LTAF lui attribue.
+<sup>3</sup> Ses propositions sont communiquées aux membres de la Cour plénière au plus tard cinq jours avant l’élection.
 
-Art. 22
-Art. 3
-
-Convocation
-
-1 La Cour plénière est convoquée par le président du tribunal. La convocation peut
-
-être demandée par:
-a.
-
-la Commission administrative;
-
-b.
-
-une cour;
-
-c.
-
-un cinquième au moins des membres de la Cour plénière.
-
-2 Les membres de la Cour plénière sont convoqués aux séances par écrit. La convo-
-
-cation doit leur être adressée avec l’ordre du jour au moins cinq jours avant la
-séance. La documentation éventuelle doit y être jointe ou mise à disposition pour
-consultation.
-Art. 4
-
-Décisions
-
-La Cour plénière rend ses arrêts, prend ses décisions et procède aux nominations et
-élections conformément aux art. 16, al. 2 et 3, et 22 LTAF. Lorsqu’une cour ou un
-cinquième au moins des membres de la Cour plénière exige qu’une affaire soit mise
-en discussion, les décisions par voie de circulation sont exclues.
-Art. 5
-
-Elections
-
-1 Seules sont éligibles les personnes dont la candidature a été annoncée dans la
-
-convocation adressée aux membres de la Cour plénière. Ce principe s’applique
-notamment à:
-a.
-
-la proposition à l’Assemblée fédérale pour l’élection du président et du viceprésident;
-
-b.
-
-l’élection des membres de la Commission administrative prévus à l’art. 11,
-al. 1, let. c;
-
-c.
-
-l’élection des membres du Comité de conciliation prévus à l’art. 16, al. 2.
-
-2 Le président du Tribunal administratif fédéral fixe le délai pour le dépôt des propo-
-
-sitions. Il communique le nom des candidats aux membres de la Cour plénière au
-plus tard cinq jours avant l’élection.
-3 Tout membre de la Cour plénière peut proposer la candidature d’un autre membre;
-
-celui-ci doit donner son accord au plus tard à l’ouverture de l’assemblée électorale.
-
-2
-
-2
-
-Abrogé par le ch. I de la D du TAF du 17 nov. 2015, avec effet au 1er juil. 2016
-(RO 2016 1373).
-
-Tribunal administratif fédéral. R
-
-Art. 6
-
-173.320.1
-
-Election des présidents de cours
-
-1 Ne peuvent être élues président d’une cour que les personnes dont la candidature a
-
-été préalablement annoncée et soumise à l’examen de la Commission administrative.
-2 La Commission administrative fixe le délai de dépôt des candidatures et les com-
-
-munique à la Cour plénière.
-3 Elle examine les candidatures et consulte la cour concernée.
-4 Elle communique sa proposition et le nom des autres candidats examinés aux
-membres de la Cour plénière au plus tard cinq jours avant l’élection.
-5 Si la Commission administrative ne propose qu’une personne et qu’elle n’a pas
-
-examiné d’autres candidatures, le candidat n’est élu que si la majorité absolue des
-membres participants à la séance approuve la proposition. A défaut, l’affaire est
-renvoyée à la Commission administrative.
-Art. 7
-
-Election dans les commissions prévues par la loi fédérale sur
-l’expropriation
-
-1 Ne peuvent être élues à la présidence d’une commission d’estimation au sens de
-
-l’art. 59 de la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)3 ou membre de
-la Commission supérieure d’estimation au sens de l’art. 80 LEx que les personnes
-dont la candidature a été préalablement annoncée à la première cour.
-2 La cour examine les candidatures déposées.
-3 Ses propositions sont communiquées aux membres de la Cour plénière au plus tard
-
-cinq jours avant l’élection.
-Art. 8
-
-Nomination du secrétaire général
+###### Art. 8 Nomination du secrétaire général
 
 La Commission administrative fait une proposition à la Cour plénière pour la nomination du secrétaire général et de son suppléant. Celle-ci accepte ou rejette la proposition.
-Art. 9
 
-Procédure de vote
+###### Art. 9 Procédure de vote
 
-1 Les élections et nominations ont lieu à bulletin secret.
-2 Est élue la personne qui réunit sur son nom plus de la moitié des bulletins valables.
-3 Les bulletins nuls et blancs ne sont pas pris en compte dans le calcul de la majorité
+<sup>1</sup> Les élections et nominations ont lieu à bulletin secret.
 
-absolue prévue à l’art. 22 LTAF. L’art. 6, al. 5, est réservé.
-4 Si aucun candidat n’obtient la majorité absolue, un nouveau tour de scrutin est
+<sup>2</sup> Est élue la personne qui réunit sur son nom plus de la moitié des bulletins valables.
 
-organisé, le candidat recueillant le moins de voix étant éliminé.
+<sup>3</sup> Les bulletins nuls et blancs ne sont pas pris en compte dans le calcul de la majorité absolue prévue à l’art. 22 LTAF. L’art. 6, al. 5, est réservé.
 
-3
+<sup>4</sup> Si aucun candidat n’obtient la majorité absolue, un nouveau tour de scrutin est organisé, le candidat recueillant le moins de voix étant éliminé.
 
-RS 711
+## Section 2 Présidence
 
-3
+###### Art. 10
 
-173.320.1
+<sup>1</sup>
 
-Section 2
+Le président du tribunal est notamment chargé de:
 
-Autorités judiciaires fédérales
+- a. représenter le tribunal à l’extérieur;
+- b. présider la Cour plénière et la Commission administrative;
+- c. convoquer la Cour plénière et la Commission administrative et de décider de la procédure de circulation.
 
-Présidence
+<sup>2</sup> Le vice-président remplace et assiste le président et exerce avec lui les tâches dévolues à la présidence.
 
-Art. 10
-1 Le président du tribunal est notamment chargé de:
+<sup>3</sup> Le président et le vice-président sont déchargés de leurs tâches judiciaires, dans la mesure où leur activité présidentielle l’exige.
 
-a.
+## Section 3 Commission administrative
 
-représenter le tribunal à l’extérieur;
+###### Art. 11 Organisation et tâches
 
-b.
+<sup>1</sup>
 
-présider la Cour plénière et la Commission administrative;
+La Commission administrative se compose:
 
-c.
+- a. du président du tribunal;
+- b. du vice-président;
+- c. de trois autres juges au plus.
 
-convoquer la Cour plénière et la Commission administrative et de décider de
-la procédure de circulation.
+<sup>2</sup> Les membres de la Commission administrative ne peuvent pas être en même temps présidents de cour.
 
-2 Le vice-président remplace et assiste le président et exerce avec lui les tâches
+<sup>3</sup>
 
-dévolues à la présidence.
-3 Le président et le vice-président sont déchargés de leurs tâches judiciaires, dans la
+La Commission administrative est compétente pour:
 
-mesure où leur activité présidentielle l’exige.
+- a. adopter les projets de budget et de comptes annuels destinés à l’Assemblée fédérale;
+- b. planifier la gestion de la charge de travail;
+- c. prendre les décisions relatives aux rapports de travail des juges, pour autant que la loi ou le présent règlement n’attribue pas cette compétence à une autre autorité;
+- d. octroyer aux juges l’autorisation d’exercer une activité en dehors du tribunal;
+- e. désigner les juges appelés à décharger une autre cour;
+- f. engager les greffiers et les affecter aux cours sur proposition de celles-ci;
+- g. traiter toutes les autres affaires en matière de personnel concernant les juges ou les greffiers, sous réserve de l’art. 1, let. d;
+- h. assurer une formation continue adéquate du personnel;
+- i. veiller à ce que les prestations scientifiques et administratives répondent aux besoins du tribunal;
+- j. surveiller l’activité du secrétaire général et de son suppléant;
+- k. donner les instructions générales concernant l’enregistrement des affaires, la tenue des dossiers et l’archivage;
+- l.
+  approuver:
+  - 1. l’affectation des juges aux chambres (art. 25, al. 2) et la nomination du second président de chambre (art. 25, al. 3),
+  - 2. les directives concernant la répartition des affaires entre les chambres (art. 26),
+  - 3. la clé de répartition des affaires (art. 31, al. 3);
+- m. traiter les autres affaires administratives qui ne relèvent pas de la compétence de la Cour plénière ou de la Conférence des présidents.
 
-Section 3
+<sup>4</sup> Sous réserve des cas prévus à l’al. 3, let. a, c, d, f et j, la Commission administrative peut déléguer certaines affaires au président, au secrétariat général ou aux cours.
 
-Commission administrative
+<sup>5</sup> Les membres de la Commission administrative sont déchargés de leurs tâches judiciaires, dans la mesure où leur activité de direction l’exige.
 
-Art. 11
+###### Art. 12 Décisions
 
-Organisation et tâches
+<sup>1</sup> La Commission administrative rend ses décisions conformément à l’art. 22 LTAF.
 
-1 La Commission administrative se compose:
+<sup>2</sup> Elle décide valablement lorsque trois membres au moins ont participé à la séance ou à la procédure par voie de circulation.
 
-a.
+###### Art. 13 Collaboration avec d’autres organes
 
-du président du tribunal;
+<sup>1</sup> La Commission administrative consulte la Conférence des présidents avant de se prononcer sur des mesures relatives à la gestion de la charge de travail, à la composition des cours dans leur ensemble ou à d’autres questions importantes les concernant toutes; les collaborateurs concernés sont consultés si nécessaire.
 
-b.
+<sup>2</sup> Lorsqu’une décision ne concerne pas toutes les cours, seules celles qui sont concernées sont consultées au préalable; les collaborateurs concernés sont consultés si nécessaire.
 
-du vice-président;
+## Section 4 Conférence des présidents
 
-c.
+###### Art. 14
 
-de trois autres juges au plus.
+<sup>1</sup> La Conférence des présidents se compose des présidents des cours. Le président du tribunal peut participer aux séances avec voix consultative.
 
-2 Les membres de la Commission administrative ne peuvent pas être en même temps
+<sup>2</sup>
 
-présidents de cour.
-3 La Commission administrative est compétente pour:
+La Conférence des présidents est notamment compétente pour:
 
-4
+- a. édicter des directives et des règles uniformes pour la procédure par voie de circulation, la rédaction des arrêts (mode de citation, abréviations, etc.) et leur anonymisation;
+- b. coordonner la jurisprudence entre les cours, sous réserve de l’art. 25 LTAF (changement de jurisprudence et précédents); lorsqu’une affaire ne concerne que certaines cours, la coordination incombe à leurs présidents;
+- c. prendre position sur des projets d’actes normatifs;
+- d. faire des propositions à la Commission administrative concernant la répartition des affaires conformément à l’art. 24, al. 4;
+- e. élire les membres de la Commission de rédaction.
 
-a.
+<sup>3</sup> La Conférence des présidents se constitue elle-même. En cas d’empêchement, ses membres doivent se faire remplacer (art. 20, al. 2, LTAF).
 
-adopter les projets de budget et de comptes annuels destinés à l’Assemblée
-fédérale;
+<sup>4</sup> La Conférence des présidents peut déléguer une affaire à un ou plusieurs de ses membres, ou au secrétariat général.
 
-b.
+## Section 4a[^4] Présidence de cour
 
-planifier la gestion de la charge de travail;
+###### Art. 14a
 
-c.
+<sup>1</sup> Le président de cour dirige la cour au niveau administratif et organisationnel.
 
-prendre les décisions relatives aux rapports de travail des juges, pour autant
-que la loi ou le présent règlement n’attribue pas cette compétence à une autre
-autorité;
+<sup>2</sup>
 
-d.
+Il est notamment compétent pour:
 
-octroyer aux juges l’autorisation d’exercer une activité en dehors du tribunal;
+- a. assurer la coordination de la jurisprudence au sein de la cour;
+- b. veiller à la réalisation des objectifs de la cour;
+- c. veiller à ce que les affaires soient traitées avec diligence;
+- d. veiller à une répartition équilibrée de la charge de travail au sein de la cour;
+- e. convoquer les juges et diriger les séances de la cour;
+- f. exercer la fonction de supérieur hiérarchique du chef de la chancellerie de cour;
+- g. traiter les affaires d’ordre administratif et organisationnel qui ne sont pas du ressort de l’ensemble des membres de la cour.
 
-e.
+<sup>3</sup> Le président de cour est déchargé des tâches judiciaires dans la mesure où l’activité présidentielle l’exige.
 
-désigner les juges appelés à décharger une autre cour;
+## Section 5 Secrétariat général
 
-f.
+###### Art. 15
 
-engager les greffiers et les affecter aux cours sur proposition de celles-ci;
+<sup>1</sup>
 
-g.
+Le secrétaire général dirige l’administration du tribunal, y compris les services scientifiques. Il est chargé de la préparation et de l’exécution des décisions de la Cour plénière, de la Commission administrative et de la Conférence des présidents. Il lui incombe notamment:
 
-traiter toutes les autres affaires en matière de personnel concernant les juges
-ou les greffiers, sous réserve de l’art. 1, let. d;
+- a. d’édicter des directives et des règles uniformes, en particulier dans le domaine du personnel, de l’enregistrement des affaires, de la tenue des dossiers, de la sécurité et de l’archivage;
+- b. de gérer les immeubles (entretien, utilisation, constructions, loyers);
+- c. de préparer les comptes annuels, le budget et le plan financier et de contrôler les finances;
+- d. de s’occuper de l’information et des relations publiques conformément au règlement du 21 février 2008 du Tribunal administratif fédéral relatif à l’information[^5];
+- e. de préparer et d’exécuter les décisions en matière de personnel concernant les juges ou les greffiers;
+- f. de prendre les décisions en matière de personnel concernant le reste des effectifs du tribunal; les cours sont associées, dans une forme appropriée, à la prise de décision;
+- g. d’assurer la sécurité;
+- h. d’assurer des prestations adéquates en matière d’informatique;
+- i. de régler les autres affaires qui lui sont confiées par les autres organes de direction.
 
-h.
+<sup>2</sup> Le secrétaire général participe aux séances de la Cour plénière, de la Commission administrative et de la Conférence des présidents avec voix consultative. Il est responsable de l’établissement des procès-verbaux.
 
-assurer une formation continue adéquate du personnel;
+<sup>3</sup> Le suppléant assiste le secrétaire général et exerce avec lui les tâches dévolues au secrétariat général.
 
-Tribunal administratif fédéral. R
+## Section 6 Organes de conciliation[^6]
 
-i.
+###### Art. 16 Comité de conciliation[^7]
 
-173.320.1
+<sup>1</sup> Un Comité de conciliation est créé pour aplanir les différends entre juges. Il se compose du président du tribunal et de six autres membres.[^8]
 
-veiller à ce que les prestations scientifiques et administratives répondent aux
-besoins du tribunal;
+<sup>2</sup> Les membres sont élus par la Cour plénière pour la période de fonction prévue à l’art. 9, al. 1, LTAF. Ils ne doivent pas appartenir à la Commission administrative ou être présidents de cour.
 
-j.
+<sup>3</sup> Le Comité de conciliation entend les personnes concernées par le différend. Il peut émettre des recommandations à leur intention et leur soumettre des propositions d’accord à l’amiable.
 
-surveiller l’activité du secrétaire général et de son suppléant;
+<sup>4</sup> Il propose à la Cour plénière ou à la Commission administrative les mesures nécessaires au règlement du différend, si celles-ci relèvent de leur compétence.
 
-k.
+<sup>5</sup> Il se dote d’un règlement concernant la procédure devant lui; il le soumet à l’approbation de la Cour plénière.
 
-donner les instructions générales concernant l’enregistrement des affaires, la
-tenue des dossiers et l’archivage;
+###### Art. 16a[^9] Commission de conciliation
 
-l.
+<sup>1</sup> La Commission de conciliation prévue par la loi du 24 mars 1995 sur l’égalité[^10] est composée d’un président et d’un vice-président de sexe différent ainsi que de quatre membres et de quatre membres suppléants, représentant paritairement l’employeur et les employés. Elle compte autant de femmes que d’hommes.
 
-approuver:
-1. l’affectation des juges aux chambres (art. 25, al. 2) et la nomination du
-second président de chambre (art. 25, al. 3),
-2. les directives concernant la répartition des affaires entre les chambres
-(art. 26),
-3. la clé de répartition des affaires (art. 31, al. 3);
+<sup>2</sup> L’employeur est représenté par un juge au moins et un collaborateur exerçant une fonction dirigeante, chacun de sexe différent. Il en va de même pour les deux membres suppléants. Les représentants de l’employeur sont désignés par la Commission administrative.
 
-m. traiter les autres affaires administratives qui ne relèvent pas de la compétence de la Cour plénière ou de la Conférence des présidents.
-4 Sous réserve des cas prévus à l’al. 3, let. a, c, d, f et j, la Commission administra-
+<sup>3</sup> La Commission du personnel désigne et élit deux membres de sexe différent et deux membres suppléants de sexe différent:un membre au moins est issu de la Commission du personnel.
 
-tive peut déléguer certaines affaires au président, au secrétariat général ou aux cours.
-5 Les membres de la Commission administrative sont déchargés de leurs tâches judi-
+<sup>4</sup> La présidence est assurée par un président et un vice-président de sexe différent. Ils sont désignés par la Commission administrative. Il est également possible de désigner des experts externes.
 
-ciaires, dans la mesure où leur activité de direction l’exige.
-Art. 12
+<sup>5</sup> Le choix des membres doit tenir compte de manière équilibrée des différentes langues officielles.
 
-Décisions
+<sup>6</sup> La durée de fonction des membres de la Commission de conciliation, président et vice-président compris, est de quatre ans. La réélection n’est possible qu’une fois.
 
-1 La Commission administrative rend ses décisions conformément à l’art. 22 LTAF.
-2 Elle décide valablement lorsque trois membres au moins ont participé à la séance
-ou à la procédure par voie de circulation.
+<sup>7</sup> Les dispositions de l’ordonnance du 10 décembre 2004 concernant la commission de conciliation selon la loi sur l’égalité[^11] s’appliquent par analogie à la procédure.
 
-Art. 13
+## Section 7 Signatures
 
-Collaboration avec d’autres organes
+###### Art. 17
 
-1 La Commission administrative consulte la Conférence des présidents avant de se
+<sup>1</sup> Pour les affaires ressortissant à la Cour plénière ou à la Commission administrative, le président du tribunal et le secrétaire général signent collectivement.
 
-prononcer sur des mesures relatives à la gestion de la charge de travail, à la composition des cours dans leur ensemble ou à d’autres questions importantes les concernant toutes; les collaborateurs concernés sont consultés si nécessaire.
-2 Lorsqu’une décision ne concerne pas toutes les cours, seules celles qui sont con-
+<sup>2</sup> Pour les affaires ressortissant à la Conférence des présidents, celui qui la préside et le secrétaire général signent collectivement.[^12]
 
-cernées sont consultées au préalable; les collaborateurs concernés sont consultés si
-nécessaire.
+<sup>3</sup> Pour les affaires ressortissant exclusivement au président du tribunal, le président signe seul.
 
-Section 4
+<sup>4</sup> Pour les affaires d’ordre administratif, le secrétaire général signe seul. Il peut déléguer cette compétence à d’autres personnes pour certaines affaires.
 
-Conférence des présidents
+# Chapitre 2 Organisation de l’activité judiciaire
 
-Art. 14
-1 La Conférence des présidents se compose des présidents des cours. Le président du
+## Section 1 Cours
 
-tribunal peut participer aux séances avec voix consultative.
-2 La Conférence des présidents est notamment compétente pour:
+###### Art. 18 Nombre et composition
 
-5
+<sup>1</sup> Le tribunal se compose de six cours.[^13]
 
-173.320.1
+<sup>2</sup> Les cours se composent des juges qui leur ont été attribués par la Cour plénière.
 
-Autorités judiciaires fédérales
+<sup>3</sup> Les juges sont tenus de décharger d’autres cours, lorsque la Commission administrative le leur demande.
 
-a.
+###### Art. 19 Constitution
 
-édicter des directives et des règles uniformes pour la procédure par voie de
-circulation, la rédaction des arrêts (mode de citation, abréviations, etc.) et
-leur anonymisation;
+<sup>1</sup> Sur proposition de la Commission administrative, la Cour plénière constitue les cours pour une période de deux ans; elle rend publique leur composition.
 
-b.
+<sup>2</sup> Les demandes de transfert dans une autre cour doivent être adressées à la Commission administrative. Celle-ci invite les cours concernées à se déterminer.
 
-coordonner la jurisprudence entre les cours, sous réserve de l’art. 25 LTAF
-(changement de jurisprudence et précédents); lorsqu’une affaire ne concerne
-que certaines cours, la coordination incombe à leurs présidents;
+<sup>3</sup> Un transfert dans une autre cour n’est possible avant l’échéance de la période de deux ans qu’en cas de vacance ou pour dejustes motifs.
 
-c.
+###### Art. 20 Vacance
 
-prendre position sur des projets d’actes normatifs;
+En cas de vacance d’un poste de juge, le tribunal décide si ce poste est repourvu par un transfert interne, avant qu’il soit mis au concours par la Commission judiciaire. La procédure est régie par l’art. 19.
 
-d.
+###### Art. 21 Organisation
 
-faire des propositions à la Commission administrative concernant la répartition des affaires conformément à l’art. 24, al. 4;
+Les cours s’organisent elles-mêmes, dans la mesure où les tâches et l’organisation ne sont pas définies par la LTAF ou le présent règlement.
 
-e.
+###### Art. 22[^14] Cours réunies
 
-élire les membres de la Commission de rédaction.
+<sup>1</sup> La séance des cours réunies est présidée par le président de la Conférence des présidents.
 
-3 La Conférence des présidents se constitue elle-même. En cas d’empêchement, ses
+<sup>2</sup> Le président désigne le membre du tribunal chargé du rapport sur la question juridique à trancher. Il est possible de nommer un second rapporteur.
 
-membres doivent se faire remplacer (art. 20, al. 2, LTAF).
-4 La Conférence des présidents peut déléguer une affaire à un ou plusieurs de ses
+<sup>3</sup> L’abstention est exclue. Le président participe au vote s’il est membre de l’une des cours réunies.
 
-membres, ou au secrétariat général.
+<sup>4</sup> En cas d’égalité des voix, la voix du président est prépondérante s’il vote; si tel n’est pas le cas, il lui appartient de trancher.
 
-Section 4a4 Présidence de cour
-Art. 14a
-1 Le président de cour dirige la cour au niveau administratif et organisationnel.
-2 Il est notamment compétent pour:
+<sup>5</sup> La Conférence des présidents règle dans une directive la procédure des cours réunies.
 
-a.
+<sup>6</sup> Les Cours IV, V et VI règlent la procédure de leurs cours réunies. L’al. 1 ne s’applique pas à cette procédure.[^15]
 
-assurer la coordination de la jurisprudence au sein de la cour;
+###### Art. 23 Compétences
 
-b.
+<sup>1</sup> La première cour traite les affaires concernant principalement les infrastructures, l’environnement, les redevances et le personnel, ainsi que les procédures selon la loi fédérale du 25 septembre 2015 sur le renseignement[^16]. Elle exerce la surveillance de l’activité des commissions d’estimation et de leurs présidents.[^17]
 
-veiller à la réalisation des objectifs de la cour;
+<sup>2</sup> La deuxième cour traite les affaires concernant principalement l’économie, la concurrence et la formation. Elle est compétente pour traiter des recours contre les mesures de recherche soumises à autorisation en vertu de la loi sur le renseignement.[^18]
 
-c.
+<sup>3</sup> La troisième cour traite les affaires concernant principalement les assurances sociales et la santé.[^19]
 
-veiller à ce que les affaires soient traitées avec diligence;
+<sup>4</sup> Les quatrième et cinquième cours traitent les affaires relevant principalement de l’asile.[^20]
 
-d.
+<sup>5</sup> La sixième cour traite les affaires concernant principalement le droit des étrangers et le droit de cité.[^21]
 
-veiller à une répartition équilibrée de la charge de travail au sein de la cour;
+<sup>6</sup> La répartition des affaires est détaillée dans l’annexe.[^22]
 
-e.
+###### Art. 24 Attribution et gestion des affaires
 
-convoquer les juges et diriger les séances de la cour;
+<sup>1</sup> L’attribution d’une affaire à une cour s’effectue en fonction de la question juridique prépondérante pour son règlement.
 
-f.
+<sup>2</sup> Il peut être dérogé à la répartition prévue à l’art. 23 et dans l’annexe lorsque la nature de l’affaire, sa connexité avec d’autres ou une répartition adéquate de la charge de travail le justifie.
 
-exercer la fonction de supérieur hiérarchique du chef de la chancellerie de
-cour;
+<sup>3</sup> Les présidents des cours s’entendent sur la répartition des affaires dans les cas prévus aux al. 1 et 2. En cas de désaccord, le président du tribunal tranche.
 
-g.
+<sup>4</sup> Sur proposition de la Conférence des présidents, la Commission administrative peut aussi répartir momentanément des groupes d’affaires en dérogeant à l’art. 23 et à l’annexe.
 
-traiter les affaires d’ordre administratif et organisationnel qui ne sont pas du
-ressort de l’ensemble des membres de la cour.
+## Section 2 Chambres
 
-3 Le président de cour est déchargé des tâches judiciaires dans la mesure où l’activité
+###### Art. 25 Nombre et composition
 
-présidentielle l’exige.
+<sup>1</sup> Les cours se composent de deux chambres. Une subdivision en plus de deux chambres nécessite l’accord de la Commission administrative; il en va de même lorsqu’il est renoncé à la création de chambres.
 
-4
+<sup>2</sup> Les juges des cours constituent les chambres conformément à l’art. 19 LTAF; la constitution des chambres est soumise à l’approbation de la Commission administrative.
 
-6
+<sup>3</sup> Le président de cour est aussi président d’une chambre. Le second président de chambre est choisi par les juges de la cour conformément à l’art. 20 LTAF; sa nomination doit être approuvée par la Commission administrative. Les chambres peuvent en outre désigner un remplaçant à leur président.
 
-Introduite par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1373).
+<sup>4</sup> La limitation de la durée de fonction du président d’une cour (art. 20, al. 3, LTAF) s’applique aussi aux présidents de chambre. Lorsque l’un d’eux est nommé président de cour, la durée de sa précédente fonction n’est pas prise en compte.
 
-Tribunal administratif fédéral. R
+<sup>5</sup>
 
-Section 5
+Les présidents de chambre sont compétents pour:
 
-173.320.1
+- a. attribuer les affaires aux juges conformément à l’art. 31, al. 2;
+- b. désigner le collège de juges appelé à statuer sur une affaire conformément à l’art. 32, al. 1;
+- c. ordonner la tenue de débats publics;
+- d. ordonner la tenue d’une audience;
+- e. ordonner la tenue d’une audience publique;
+- f. déléguer des tâches aux greffiers.
 
-Secrétariat général
+###### Art. 26 Répartition des affaires
 
-Art. 15
-1 Le secrétaire général dirige l’administration du tribunal, y compris les services
+<sup>1</sup> Les cours édictent des directives concernant la répartition des affaires entre les chambres.
 
-scientifiques. Il est chargé de la préparation et de l’exécution des décisions de la
-Cour plénière, de la Commission administrative et de la Conférence des présidents.
-Il lui incombe notamment:
-a.
+<sup>2</sup> Les directives sont soumises à l’approbation de la Commission administrative.
 
-d’édicter des directives et des règles uniformes, en particulier dans le
-domaine du personnel, de l’enregistrement des affaires, de la tenue des dossiers, de la sécurité et de l’archivage;
+## Section 3 Juges
 
-b.
+###### Art. 27 Taux d’occupation
 
-de gérer les immeubles (entretien, utilisation, constructions, loyers);
+<sup>1</sup> Le taux d’occupation est fixé lors de l’élection par l’Assemblée fédérale. La Cour plénière est compétente pour toute modification de celui-ci durant la période de fonction.
 
-c.
+<sup>2</sup> Toute demande de modification du taux d’occupation durant la période de fonction doit être adressée à la cour à laquelle le juge est affecté. Celle-ci la fait suivre avec son préavis à la Commission administrative à l’intention de la Cour plénière.
 
-de préparer les comptes annuels, le budget et le plan financier et de contrôler
-les finances;
+<sup>3</sup> Il n’existe aucun droit à une modification du taux d’occupation.
 
-d.
+###### Art. 28 Exercice d’une activité en dehors du tribunal
 
-de s’occuper de l’information et des relations publiques conformément au
-règlement du 21 février 2008 du Tribunal administratif fédéral relatif à
-l’information5;
+<sup>1</sup> Le juge qui souhaite exercer une activité en dehors du tribunal doit demander une autorisation à sa cour.
 
-e.
+<sup>2</sup> La cour transmet la demande avec son préavis à la Commission administrative.
 
-de préparer et d’exécuter les décisions en matière de personnel concernant
-les juges ou les greffiers;
+<sup>3</sup> L’autorisation ne peut être accordée que si l’activité, compte tenu du temps nécessaire à son exécution, n’empêche pas le juge de se consacrer pleinement à sa fonction. Les règles concernant l’incompatibilité (art. 6 LTAF) doivent dans tous les cas être respectées.
 
-f.
+## Section 4 Greffiers
 
-de prendre les décisions en matière de personnel concernant le reste des
-effectifs du tribunal; les cours sont associées, dans une forme appropriée, à
-la prise de décision;
+###### Art. 29 Tâches
 
-g.
+<sup>1</sup> Les greffiers sont compétents pour les tâches que leur confère l’art. 26, al. 1 et 2, LTAF.
 
-d’assurer la sécurité;
+<sup>2</sup>
 
-h.
+Ils sont également compétents pour:
 
-d’assurer des prestations adéquates en matière d’informatique;
+- a. la tenue du procès-verbal lors des débats et des audiences;
+- b. la préparation et l’anonymisation des arrêts destinés à la publication ou remis à des tiers;
+- c. la communication par écrit du dispositif de l’arrêt en cas d’audience publique.
 
-i.
+<sup>3</sup> Le juge instructeur peut autoriser un greffier à signer en son nom une décision incidente de peu d’importance.
 
-de régler les autres affaires qui lui sont confiées par les autres organes de
-direction.
+<sup>4</sup> Les présidents de cours peuvent confier aux greffiers des tâches permanentes internes aux cours; ils peuvent notamment désigner un secrétaire présidentiel.
 
-2 Le secrétaire général participe aux séances de la Cour plénière, de la Commission
-
-administrative et de la Conférence des présidents avec voix consultative. Il est
-responsable de l’établissement des procès-verbaux.
-3 Le suppléant assiste le secrétaire général et exerce avec lui les tâches dévolues au
-
-secrétariat général.
-
-5
-
-RS 173.320.4
-
-7
-
-173.320.1
-
-Autorités judiciaires fédérales
-
-Section 6
-
-Organes de conciliation6
-
-Art. 16
-
-Comité de conciliation7
-
-1 Un Comité de conciliation est créé pour aplanir les différends entre juges. Il se
-
-compose du président du tribunal et de six autres membres.8
-2 Les membres sont élus par la Cour plénière pour la période de fonction prévue à
-
-l’art. 9, al. 1, LTAF. Ils ne doivent pas appartenir à la Commission administrative ou
-être présidents de cour.
-3 Le Comité de conciliation entend les personnes concernées par le différend. Il peut
-
-émettre des recommandations à leur intention et leur soumettre des propositions
-d’accord à l’amiable.
-4 Il propose à la Cour plénière ou à la Commission administrative les mesures néces-
-
-saires au règlement du différend, si celles-ci relèvent de leur compétence.
-5 Il
-
-se dote d’un règlement concernant la procédure devant lui; il le soumet à
-l’approbation de la Cour plénière.
-Art. 16a9
-
-Commission de conciliation
-
-1 La Commission de conciliation prévue par la loi du 24 mars 1995 sur l’égalité10 est
-
-composée d’un président et d’un vice-président de sexe différent ainsi que de quatre
-membres et de quatre membres suppléants, représentant paritairement l’employeur
-et les employés. Elle compte autant de femmes que d’hommes.
-2 L’employeur est représenté par un juge au moins et un collaborateur exerçant une
-
-fonction dirigeante, chacun de sexe différent. Il en va de même pour les deux
-membres suppléants. Les représentants de l’employeur sont désignés par la Commission administrative.
-3 La Commission du personnel désigne et élit deux membres de sexe différent et
-
-deux membres suppléants de sexe différent:un membre au moins est issu de la
-Commission du personnel.
-4 La présidence est assurée par un président et un vice-président de sexe différent. Ils
-
-sont désignés par la Commission administrative. Il est également possible de désigner des experts externes.
-5 Le choix des membres doit tenir compte de manière équilibrée des différentes
-
-langues officielles.
-
-6
-7
-8
-9
-10
-
-8
-
-Nouvelle teneur selon le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le
-1er juil. 2017 (RO 2017 3401).
-Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017
-(RO 2017 3401).
-Nouvelle teneur selon le ch. I de la D du TAF du 25 juin 2019, en vigueur depuis le
-1er août 2019 (RO 2019 2203).
-Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017
-(RO 2017 3401).
-RS 151.1
-
-Tribunal administratif fédéral. R
-
-173.320.1
-
-6 La durée de fonction des membres de la Commission de conciliation, président et
-
-vice-président compris, est de quatre ans. La réélection n’est possible qu’une fois.
-7 Les dispositions de l’ordonnance du 10 décembre 2004 concernant la commission
-
-de conciliation selon la loi sur l’égalité11 s’appliquent par analogie à la procédure.
-
-Section 7
-
-Signatures
-
-Art. 17
-1 Pour les affaires ressortissant à la Cour plénière ou à la Commission administrati-
-
-ve, le président du tribunal et le secrétaire général signent collectivement.
-2 Pour les affaires ressortissant à la Conférence des présidents, celui qui la préside et
-
-le secrétaire général signent collectivement.12
-3 Pour les affaires ressortissant exclusivement au président du tribunal, le président
-
-signe seul.
-4 Pour les affaires d’ordre administratif, le secrétaire général signe seul. Il peut
-
-déléguer cette compétence à d’autres personnes pour certaines affaires.
-
-Chapitre 2
-Section 1
-
-Organisation de l’activité judiciaire
-Cours
-
-Art. 18
-
-Nombre et composition
-
-1 Le tribunal se compose de six cours.13
-2 Les cours se composent des juges qui leur ont été attribués par la Cour plénière.
-3 Les juges sont tenus de décharger d’autres cours, lorsque la Commission admi-
-
-nistrative le leur demande.
-Art. 19
-
-Constitution
-
-1 Sur proposition de la Commission administrative, la Cour plénière constitue les
-
-cours pour une période de deux ans; elle rend publique leur composition.
-2 Les demandes de transfert dans une autre cour doivent être adressées à la Commis-
-
-sion administrative. Celle-ci invite les cours concernées à se déterminer.
-3 Un transfert dans une autre cour n’est possible avant l’échéance de la période de
-
-deux ans qu’en cas de vacance ou pour de justes motifs.
-
-11
-12
-13
-
-RS 172.327.1
-Nouvelle teneur selon le ch. I de la D du TAF du 12 déc. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2018 3).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-
-9
-
-173.320.1
-Art. 20
-
-Autorités judiciaires fédérales
-
-Vacance
-
-En cas de vacance d’un poste de juge, le tribunal décide si ce poste est repourvu par
-un transfert interne, avant qu’il soit mis au concours par la Commission judiciaire.
-La procédure est régie par l’art. 19.
-Art. 21
-
-Organisation
-
-Les cours s’organisent elles-mêmes, dans la mesure où les tâches et l’organisation ne
-sont pas définies par la LTAF ou le présent règlement.
-Art. 2214
-
-Cours réunies
-
-1 La séance des cours réunies est présidée par le président de la Conférence des
-
-présidents.
-2 Le président désigne le membre du tribunal chargé du rapport sur la question
-
-juridique à trancher. Il est possible de nommer un second rapporteur.
-3 L’abstention est exclue. Le président participe au vote s’il est membre de l’une des
-
-cours réunies.
-4 En cas d’égalité des voix, la voix du président est prépondérante s’il vote; si tel
-
-n’est pas le cas, il lui appartient de trancher.
-5 La Conférence des présidents règle dans une directive la procédure des cours
-
-réunies.
-6 Les Cours IV, V et VI règlent la procédure de leurs cours réunies. L’al. 1 ne
-
-s’applique pas à cette procédure.15
-Art. 23
-
-Compétences
-
-1 La première cour traite les affaires concernant principalement les infrastructures,
-
-l’environnement, les redevances et le personnel, ainsi que les procédures selon la loi
-fédérale du 25 septembre 2015 sur le renseignement16. Elle exerce la surveillance de
-l’activité des commissions d’estimation et de leurs présidents.17
-2 La
-
-deuxième cour traite les affaires concernant principalement l’économie, la
-concurrence et la formation. Elle est compétente pour traiter des recours contre les
-mesures de recherche soumises à autorisation en vertu de la loi sur le renseignement.18
-
-14
-15
-16
-17
-18
-
-10
-
-Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis le
-1er avr. 2014 (RO 2014 695).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-RS 121
-Nouvelle teneur selon le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le
-1er sept. 2017 (RO 2017 3805).
-Nouvelle teneur selon le ch. I de la D du TAF du 6 nov. 2018, en vigueur depuis le
-1er janv. 2019 (RO 2018 4305).
-
-Tribunal administratif fédéral. R
-
-173.320.1
-
-3 La troisième cour traite les affaires concernant principalement les assurances
-sociales et la santé.19
-4 Les quatrième et cinquième cours traitent les affaires relevant principalement de
-
-l’asile.20
-5 La sixième cour traite les affaires concernant principalement le droit des étrangers
-
-et le droit de cité.21
-6 La répartition des affaires est détaillée dans l’annexe.22
-
-Art. 24
-
-Attribution et gestion des affaires
-
-1 L’attribution d’une affaire à une cour s’effectue en fonction de la question juri-
-
-dique prépondérante pour son règlement.
-2 Il peut être dérogé à la répartition prévue à l’art. 23 et dans l’annexe lorsque la
-
-nature de l’affaire, sa connexité avec d’autres ou une répartition adéquate de la
-charge de travail le justifie.
-3 Les présidents des cours s’entendent sur la répartition des affaires dans les cas
-prévus aux al. 1 et 2. En cas de désaccord, le président du tribunal tranche.
-4 Sur proposition de la Conférence des présidents, la Commission administrative
-
-peut aussi répartir momentanément des groupes d’affaires en dérogeant à l’art. 23 et
-à l’annexe.
-
-Section 2
-
-Chambres
-
-Art. 25
-
-Nombre et composition
-
-1 Les cours se composent de deux chambres. Une subdivision en plus de deux cham-
-
-bres nécessite l’accord de la Commission administrative; il en va de même lorsqu’il
-est renoncé à la création de chambres.
-2 Les juges des cours constituent les chambres conformément à l’art. 19 LTAF; la
-
-constitution des chambres est soumise à l’approbation de la Commission administrative.
-3 Le président de cour est aussi président d’une chambre. Le second président de
-
-chambre est choisi par les juges de la cour conformément à l’art. 20 LTAF; sa nomination doit être approuvée par la Commission administrative. Les chambres peuvent
-en outre désigner un remplaçant à leur président.
-
-19
-20
-21
-22
-
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1373).
-
-11
-
-173.320.1
-
-Autorités judiciaires fédérales
-
-4 La limitation de la durée de fonction du président d’une cour (art. 20, al. 3, LTAF)
-
-s’applique aussi aux présidents de chambre. Lorsque l’un d’eux est nommé président
-de cour, la durée de sa précédente fonction n’est pas prise en compte.
-5 Les présidents de chambre sont compétents pour:
-
-a.
-
-attribuer les affaires aux juges conformément à l’art. 31, al. 2;
-
-b.
-
-désigner le collège de juges appelé à statuer sur une affaire conformément à
-l’art. 32, al. 1;
-
-c.
-
-ordonner la tenue de débats publics;
-
-d.
-
-ordonner la tenue d’une audience;
-
-e.
-
-ordonner la tenue d’une audience publique;
-
-f.
-
-déléguer des tâches aux greffiers.
-
-Art. 26
-
-Répartition des affaires
-
-1 Les cours édictent des directives concernant la répartition des affaires entre les
-
-chambres.
-2 Les directives sont soumises à l’approbation de la Commission administrative.
-
-Section 3
-
-Juges
-
-Art. 27
-
-Taux d’occupation
-
-1 Le taux d’occupation est fixé lors de l’élection par l’Assemblée fédérale. La Cour
-
-plénière est compétente pour toute modification de celui-ci durant la période de
-fonction.
-2 Toute demande de modification du taux d’occupation durant la période de fonction
-
-doit être adressée à la cour à laquelle le juge est affecté. Celle-ci la fait suivre avec
-son préavis à la Commission administrative à l’intention de la Cour plénière.
-3 Il n’existe aucun droit à une modification du taux d’occupation.
-
-Art. 28
-
-Exercice d’une activité en dehors du tribunal
-
-1 Le juge qui souhaite exercer une activité en dehors du tribunal doit demander une
-
-autorisation à sa cour.
-2 La cour transmet la demande avec son préavis à la Commission administrative.
-3 L’autorisation ne peut être accordée que si l’activité, compte tenu du temps néces-
-
-saire à son exécution, n’empêche pas le juge de se consacrer pleinement à sa fonction. Les règles concernant l’incompatibilité (art. 6 LTAF) doivent dans tous les cas
-être respectées.
-
-12
-
-Tribunal administratif fédéral. R
-
-Section 4
-
-Greffiers
-
-Art. 29
-
-Tâches
-
-173.320.1
-
-1 Les greffiers sont compétents pour les tâches que leur confère l’art. 26, al. 1 et 2,
-
-LTAF.
-2 Ils sont également compétents pour:
-
-a.
-
-la tenue du procès-verbal lors des débats et des audiences;
-
-b.
-
-la préparation et l’anonymisation des arrêts destinés à la publication ou
-remis à des tiers;
-
-c.
-
-la communication par écrit du dispositif de l’arrêt en cas d’audience publique.
-
-3 Le juge instructeur peut autoriser un greffier à signer en son nom une décision
-
-incidente de peu d’importance.
-4 Les présidents de cours peuvent confier aux greffiers des tâches permanentes inter-
-
-nes aux cours; ils peuvent notamment désigner un secrétaire présidentiel.
-Art. 30
-
-Affectation et rapport de subordination
+###### Art. 30 Affectation et rapport de subordination
 
 Les cours règlent elles-mêmes l’affectation et les rapports de subordination des greffiers.
 
-Chapitre 3
+# Chapitre 3 Déroulement des affaires et procédure
 
-Déroulement des affaires et procédure
+###### Art. 31 Répartition des affaires
 
-Art. 31
+<sup>1</sup> Les présidents de cour répartissent les affaires entre les chambres conformément à l’art. 26.
 
-Répartition des affaires
+<sup>2</sup> Lorsqu’ils ne dirigent pas eux-mêmes la procédure, les présidents de chambre attribuent les affaires aux juges, lesquels procèdent à leur instruction et à leur liquidation.
 
-1 Les présidents de cour répartissent les affaires entre les chambres conformément à
+<sup>3</sup> L’attribution des affaires au sens de l’al. 2 s’effectue selon une clé fixée à l’avance par la cour. Cette clé est soumise à l’approbation de la Commission administrative. L’ordre d’entrée des affaires est déterminant pour la fixation de la clé. Celle-ci doit également tenir compte de manière adéquate des langues officielles, du taux d’occupation des juges et de la charge de travail occasionnée par leur participation à des organes du tribunal, ainsi que d’autres critères, comme par exemple les compétences spécifiques d’une chambre ou du fait qu’un juge s’est déjà occupé d’une affaire.
 
-l’art. 26.
-2 Lorsqu’ils ne dirigent pas eux-mêmes la procédure, les présidents de chambre
+###### Art. 32 Composition du collège de juges
 
-attribuent les affaires aux juges, lesquels procèdent à leur instruction et à leur liquidation.
-3 L’attribution des affaires au sens de l’al. 2 s’effectue selon une clé fixée à l’avance
-par la cour. Cette clé est soumise à l’approbation de la Commission administrative.
-L’ordre d’entrée des affaires est déterminant pour la fixation de la clé. Celle-ci doit
-également tenir compte de manière adéquate des langues officielles, du taux d’occupation des juges et de la charge de travail occasionnée par leur participation à des
-organes du tribunal, ainsi que d’autres critères, comme par exemple les compétences
-spécifiques d’une chambre ou du fait qu’un juge s’est déjà occupé d’une affaire.
+<sup>1</sup> Lorsqu’il appert qu’une affaire ne relève pas du juge unique, le président de chambre désigne le deuxième et le troisième juge du collège appelé à statuer. L’art. 31, al. 3, est applicable par analogie.
 
-Art. 32
+<sup>2</sup> Tant que le jugement n’a pas été prononcé, chaque membre du collège peut demander à ce qu’il soit rendu à cinq juges. Lorsque le président de chambre n’est pas simultanément président de la cour, il lui soumet cette requête, après avoir entendu le juge instructeur et avec son préavis, afin que le président de cour se prononce conformément à l’art. 21, al. 2, LTAF.
 
-Composition du collège de juges
+<sup>3</sup>
 
-1 Lorsqu’il
+Le collège de cinq juges est composé:
 
-appert qu’une affaire ne relève pas du juge unique, le président de
-chambre désigne le deuxième et le troisième juge du collège appelé à statuer. L’art.
-31, al. 3, est applicable par analogie.
-13
+- a. des trois juges du collège ordinaire ;
+- b. du président de la chambre compétente, lorsqu’il ne fait pas déjà partie du collège ordinaire ;
+- c. si nécessaire d’un ou deux autres membres de la cour, lesquels doivent être désignés conformément à l’art. 31 al. 3, pour autant que la participation du président de la cour ne résulte pas du règlement de la cour.
 
-173.320.1
+<sup>3bis</sup> Le collège peut comprendre des juges de différentes cours, notamment lorsqu’il s’agit de statuer sur une question qui concerne des domaines juridiques communs.[^23]
 
-Autorités judiciaires fédérales
+<sup>4</sup> Les cours règlent si et de quelle manière s’effectue la communication aux parties de la composition du collège.
 
-2 Tant
+###### Art. 33 Jugement
 
-que le jugement n’a pas été prononcé, chaque membre du collège peut
-demander à ce qu’il soit rendu à cinq juges. Lorsque le président de chambre n’est
-pas simultanément président de la cour, il lui soumet cette requête, après avoir
-entendu le juge instructeur et avec son préavis, afin que le président de cour se
-prononce conformément à l’art. 21, al. 2, LTAF.
+<sup>1</sup> Le tribunal statue sur une affaire par voie de circulation ou en audience (art. 41 LTAF).
 
-3 Le collège de cinq juges est composé:
+<sup>2</sup> La procédure par voie de circulation est dirigée par le juge instructeur.
 
-a.
+<sup>3</sup> Le président de la cour ou de la chambre dirige les débats ou l’audience, lorsqu’il fait partie du collège appelé à statuer. Si tel n’est pas le cas, le juge instructeur exerce cette fonction.
 
-des trois juges du collège ordinaire ;
+<sup>4</sup> Le tribunal communique immédiatement le dispositif de l’arrêt aux parties à l’issue de l’audience publique.
 
-b.
+###### Art. 34 Approbation de la motivation du jugement
 
-du président de la chambre compétente, lorsqu’il ne fait pas déjà partie du
-collège ordinaire ;
+<sup>1</sup> Lorsqu’un arrêt est rendu par voie de circulation, la motivation du jugement ne peut être modifiée à l’issue de la circulation qu’avec l’accord de tous les juges concernés, sauf s’il s’agit de corrections de nature rédactionnelle.
 
-c.
+<sup>2</sup> Lorsqu’un arrêt est rendu en audience, la motivation écrite du jugement est soumise par voie de circulation aux juges concernés pour approbation; l’al. 1 s’applique par analogie.
 
-si nécessaire d’un ou deux autres membres de la cour, lesquels doivent être
-désignés conformément à l’art. 31 al. 3, pour autant que la participation du
-président de la cour ne résulte pas du règlement de la cour.
+###### Art. 35 Signature des arrêts
 
-3bis Le collège peut comprendre des juges de différentes cours, notamment lorsqu’il
-s’agit de statuer sur une question qui concerne des domaines juridiques communs.23
-4 Les cours règlent si et de quelle manière s’effectue la communication aux parties
+<sup>1</sup> Les arrêts sont signés par le juge qui préside le collège et par le greffier. En cas d’empêchement, un autre membre du collège signe.
 
-de la composition du collège.
-Art. 33
+<sup>2</sup> Les arrêts rendus par un juge unique (art. 23 LTAF) sont signés par le juge qui a statué et par le greffier. En cas d’empêchement, l’arrêt est signé par un membre du tribunal désigné par le juge qui a statué.
 
-Jugement
+<sup>3</sup> Les décisions incidentes sont signées par le juge instructeur, sous réserve du cas prévu par l’art. 29, al. 3. En cas d’empêchement, la décision incidente est signée par un membre du tribunal désigné par le juge instructeur.
 
-1 Le tribunal statue sur une affaire par voie de circulation ou en audience (art. 41
+###### Art. 36 Tenue vestimentaire
 
-LTAF).
-2 La procédure par voie de circulation est dirigée par le juge instructeur.
-3 Le président de la cour ou de la chambre dirige les débats ou l’audience, lorsqu’il
+Lors des audiences publiques du tribunal, les juges, les greffiers et les représentants des parties portent une tenue sombre et correcte.
 
-fait partie du collège appelé à statuer. Si tel n’est pas le cas, le juge instructeur
-exerce cette fonction.
-4 Le tribunal communique immédiatement le dispositif de l’arrêt aux parties à l’issue
+###### Art. 37 Enregistrements audio et vidéo
 
-de l’audience publique.
-Art. 34
+<sup>1</sup> Les prises de son ou de vues sont interdites durant les débats et les audiences; sont réservés les prononcés publics des arrêts, pour lesquels le président du collège peut accorder une autorisation d’enregistrement.
 
-Approbation de la motivation du jugement
+<sup>2</sup> Le secrétariat général désigne les locaux du tribunal où les prises de son ou de vues sont possibles. En dehors de ceux-ci, l’autorisation du secrétariat général est nécessaire.
 
-1 Lorsqu’un arrêt est rendu par voie de circulation, la motivation du jugement ne
+# Chapitre 4 Dispositions finales
 
-peut être modifiée à l’issue de la circulation qu’avec l’accord de tous les juges
-concernés, sauf s’il s’agit de corrections de nature rédactionnelle.
-2 Lorsqu’un arrêt est rendu en audience, la motivation écrite du jugement est soumise par voie de circulation aux juges concernés pour approbation; l’al. 1 s’applique
-par analogie.
+###### Art. 38 Abrogation et modification du droit en vigueur
 
-Art. 35
+<sup>1</sup> Le règlement du 11 décembre 2006 du Tribunal administratif fédéral[^24] est abrogé.
 
-Signature des arrêts
+<sup>2</sup> ...[^25]
 
-1 Les arrêts sont signés par le juge qui préside le collège et par le greffier. En cas
+###### Art. 39 Disposition transitoire concernant l’art. 19
 
-d’empêchement, un autre membre du collège signe.
-23
+L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173, ch. 5, de la loi du 13 décembre 2002 sur le Parlement[^26] (disposition transitoire concernant l’art. 40*a*) est valable jusqu’au 31 décembre 2008. Sont réservés les transferts au sens de l’art. 19, al. 3.
 
-14
+###### Art. 40 Disposition transitoire concernant l’art. 31
 
-Introduit par le ch. I de la D du TAF du 19 sept. 2017, en vigueur depuis le 1er déc. 2017
-(RO 2017 5767).
+Il peut être dérogé à la clé de répartition prévue à l’art. 31, al. 3, lors de l’attribution des affaires reprises par le tribunal des commissions fédérales de recours ou d’arbitrage et des services de recours des départements en vertu de l’art. 53, al. 2, LTAF.
 
-Tribunal administratif fédéral. R
+###### Art. 41 Disposition transitoire concernant les art. 32 et 35
 
-173.320.1
+<sup>1</sup> Le nouveau droit est applicable aux affaires pendantes.
 
-2 Les arrêts rendus par un juge unique (art. 23 LTAF) sont signés par le juge qui a
+<sup>2</sup> La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règlement du 11 décembre 2006 du Tribunal administratif fédéral[^27] avant l’entrée en vigueur du présent règlement n’est pas modifiée.
 
-statué et par le greffier. En cas d’empêchement, l’arrêt est signé par un membre du
-tribunal désigné par le juge qui a statué.
-3 Les décisions incidentes sont signées par le juge instructeur, sous réserve du cas
+###### Art. 42 Entrée en vigueur
 
-prévu par l’art. 29, al. 3. En cas d’empêchement, la décision incidente est signée par
-un membre du tribunal désigné par le juge instructeur.
-Art. 36
+Le présent règlement entre en vigueur le 1<sup>er</sup> juin 2008.
 
-Tenue vestimentaire
+Annexe
 
-Lors des audiences publiques du tribunal, les juges, les greffiers et les représentants
-des parties portent une tenue sombre et correcte.
-Art. 37
-
-Enregistrements audio et vidéo
-
-1 Les prises de son ou de vues sont interdites durant les débats et les audiences; sont
-
-réservés les prononcés publics des arrêts, pour lesquels le président du collège peut
-accorder une autorisation d’enregistrement.
-2 Le secrétariat général désigne les locaux du tribunal où les prises de son ou de vues
-
-sont possibles. En dehors de ceux-ci, l’autorisation du secrétariat général est nécessaire.
-
-Chapitre 4
-
-Dispositions finales
-
-Art. 38
-
-Abrogation et modification du droit en vigueur
-
-1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral24 est abrogé.
-2 …25
-
-Art. 39
-
-Disposition transitoire concernant l’art. 19
-
-L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173,
-ch. 5, de la loi du 13 décembre 2002 sur le Parlement26 (disposition transitoire
-concernant l’art. 40a) est valable jusqu’au 31 décembre 2008. Sont réservés les
-transferts au sens de l’art. 19, al. 3.
-Art. 40
-
-Disposition transitoire concernant l’art. 31
-
-Il peut être dérogé à la clé de répartition prévue à l’art. 31, al. 3, lors de l’attribution
-des affaires reprises par le tribunal des commissions fédérales de recours ou d’arbitrage et des services de recours des départements en vertu de l’art. 53, al. 2, LTAF.
-
-24
-25
-26
-
-[RO 2006 5287]
-La mod. peut être consultée au RO 2008 2189.
-RS 171.10
-
-15
-
-173.320.1
-Art. 41
-
-Autorités judiciaires fédérales
-
-Disposition transitoire concernant les art. 32 et 35
-
-1 Le nouveau droit est applicable aux affaires pendantes.
-2 La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règle-
-
-ment du 11 décembre 2006 du Tribunal administratif fédéral27 avant l’entrée en
-vigueur du présent règlement n’est pas modifiée.
-Art. 42
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er juin 2008.
-
-27
-
-16
-
-[RO 2006 5287]
-
-Tribunal administratif fédéral. R
-
-173.320.1
-Annexe28
 (art. 23, al. 6)
 
-Répartition des affaires
-1
-
-Première cour
-
-Sont attribuées à la première cour les affaires concernant les domaines juridiques
-suivants:
-
-28
-
-–
-
-responsabilité de l’Etat et action récursoire;
-
-–
-
-personnel de Confédération (y compris les contrôles de sécurité en matière
-de personnel et les autorisations de poursuite pénale du personnel de la
-Confédération);
-
-–
-
-protection des données;
-
-–
-
-procédures selon la loi fédérale sur le renseignement, à l’exception des
-recours contre les mesures de recherche soumises à autorisation;
-
-–
-
-écoles polytechniques fédérales;
-
-–
-
-gymnastique et sport;
-
-–
-
-protection de la nature et du paysage;
-
-–
-
-armée et administration militaire;
-
-–
-
-matériel de guerre;
-
-–
-
-protection de la population et protection civile;
-
-–
-
-affaires douanières;
-
-–
-
-redevances;
-
-–
-
-impôts;
-
-–
-
-alcool;
-
-–
-
-prévoyance professionnelle vieillesse, survivants et invalidité;
-
-–
-
-projets d’infrastructure;
-
-–
-
-aménagement du territoire;
-
-–
-
-chemins pour piétons et chemins de randonnée pédestre;
-
-–
-
-expropriations;
-
-–
-
-eaux;
-
-–
-
-routes nationales;
-
-–
-
-énergie;
-
-–
-
-circulation et transports;
-Nouvelle teneur selon le ch. II de la D du TAF du 15 nov. 2015 (RO 2016 1373). Mise à
-jour selon le ch. II des D du TAF du 21 mars 2017 (RO 2017 3805) et du 6 nov. 2018, en
-vigueur depuis le 1er janv. 2019 (RO 2018 4305).
-
-17
-
-173.320.1
-–
-
-protection de l’environnement et des eaux;
-
-–
-
-poste et télécommunications;
-
-Autorités judiciaires fédérales
-
-–
-
-radio et télévision;
-
-–
-
-forêts;
-
-–
-
-chasse;
-
-–
-
-assistance administrative ou entraide judiciaire, pour les affaires relevant de
-la compétence de la première cour;
-
-–
-
-recours du Tribunal pénal fédéral en matière de rapports de travail de ses
-juges et de son personnel.
-
-2
-
-Deuxième cour
-
-1 Sont attribuées à la deuxième cour les affaires concernant les domaines juridiques
-
-suivants:
-
-18
-
-–
-
-marchés publics;
-
-–
-
-surveillance des fondations;
-
-–
-
-registre du commerce et raisons de commerce;
-
-–
-
-propriété intellectuelle;
-
-–
-
-cartels et surveillance des prix;
-
-–
-
-formation professionnelle;
-
-–
-
-formation de base et formation postgrade en matière médicale;
-
-–
-
-examens fédéraux de maturité;
-
-–
-
-promotion des hautes écoles universitaires;
-
-–
-
-fondation Pro Helvetia;
-
-–
-
-langues, art et culture;
-
-–
-
-encouragement de la recherche;
-
-–
-
-protection des animaux;
-
-–
-
-approvisionnement économique du pays;
-
-–
-
-sociétés de capital-risque;
-
-–
-
-droit du travail;
-
-–
-
-assurance-chômage;
-
-–
-
-encouragement des logements à loyer ou à prix modérés ainsi que de la
-construction et de l’accès à la propriété de logements;
-
-–
-
-aides financières à l’accueil extra-familial pour enfants;
-
-–
-
-agriculture, régions de montagne;
-
-–
-
-épizooties;
-
-Tribunal administratif fédéral. R
-
-173.320.1
-
-–
-
-produits de construction;
-
-–
-
-encouragement du tourisme et des investissements;
-
-–
-
-loteries, jeux de hasard et maisons de jeux, pour autant qu’il ne s’agisse pas
-de questions relatives à des redevances;
-
-–
-
-accréditation et désignation de laboratoires d’essais et d’organismes d’évaluation de la conformité, d’enregistrement et d’homologation;
-
-–
-
-contrôle des métaux précieux;
-
-–
-
-explosifs;
-
-–
-
-produits chimiques;
-
-–
-
-commerce extérieur (y compris l’encouragement à l’exportation);
-
-–
-
-Banque nationale;
-
-–
-
-surveillance des instituts de crédit et des bourses;
-
-–
-
-blanchiment d’argent;
-
-–
-
-surveillance des assurances privées;
-
-–
-
-assistance administrative ou entraide judiciaire, pour les affaires relevant de
-la compétence de la deuxième cour;
-
-–
-
-recours contre les mesures de recherche soumises à autorisation en vertu de
-la loi sur le renseignement.
-
-2 Sont aussi attribuées à la deuxième cour toutes les affaires qui ne peuvent être
-
-déférées à une autre cour conformément à la présente annexe.
-
-3
-
-Troisième cour
-
-Sont attribuées à la troisième cour les affaires concernant les domaines juridiques
-suivants:
-–
-
-substances thérapeutiques;
-
-–
-
-stupéfiants, radioprotection, procréation médicalement assistée, denrées alimentaires, lutte contre les maladies et les épidémies;
-
-–
-
-AVS/AI pour les personnes domiciliées à l’étranger;
-
-–
-
-prestations collectives de l’AVS/AI;
-
-–
-
-assurance-maladie (y compris liste des spécialités);
-
-–
-
-assurance-accidents;
-
-–
-
-archivage;
-
-–
-
-protection des monuments;
-
-–
-
-assistance administrative ou entraide judiciaire, pour les affaires relevant de
-la compétence de la troisième cour.
-
-19
-
-173.320.1
-
-4
-
-Autorités judiciaires fédérales
-
-Quatrième et cinquième cours
-
-1 Sont attribuées aux quatrième et cinquième cours toutes les affaires relatives au
-
-domaine de l’asile, pour autant que la sixième cour ne soit pas compétente.
-2 Les quatrième et cinquième cours sont en particulier compétentes pour les cas:
-
-–
-
-de levée d’une admission provisoire prononcée dans le cadre d’une procédure d’asile;
-
-–
-
-de refus provisoire de l’entrée en Suisse et assignation d’un lieu de séjour à
-l’aéroport (droit d’asile);
-
-–
-
-d’assistance administrative ou d’entraide judiciaire, pour les affaires relevant
-de la compétence des quatrième et cinquième cours.
-
-3 La répartition des affaires entre les deux cours s’effectue de manière égale et selon
-
-un mode aléatoire. Sont réservés les impératifs linguistiques et les accords spéciaux
-entre les deux cours.
-
-5
-
-Sixième cour
-
-1 Sont
-
-attribuées à la sixième cour toutes les affaires concernant le droit des
-étrangers et le droit de cité, pour autant que la quatrième ou la cinquième cour ne
-soit pas compétente.
-
-2 La sixième cour connaît en outre des affaires relatives aux domaines juridiques
-
-suivants:
-
-29
-30
-
-20
-
-–
-
-reconnaissance de l’apatridie;
-
-–
-
-documents d’identité;
-
-–
-
-frais d’asile;
-
-–
-
-fonctionnement des centres d’enregistrement;
-
-–
-
-attribution des requérants d’asile aux cantons;
-
-–
-
-activité d’intermédiaire en vue de l’adoption;
-
-–
-
-prestations de la Confédération pour l’exécution des peines et mesures;
-
-–
-
-aide financière aux ressortissants suisses séjournant temporairement à
-l’étranger;
-
-–
-
-aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les
-Suisses de l’étranger29;
-
-–
-
-refus provisoire de l’entrée en Suisse et assignation d’un lieu de séjour à
-l’aéroport (droit des étrangers);
-
-–
-
-interdiction de se rendre dans un pays donné conformément à la loi fédérale
-du 21 mars 1997 instituant des mesures visant au maintien de la sûreté
-intérieure30;
-RS 195.1
-RS 120
-
-Tribunal administratif fédéral. R
-
-173.320.1
-
-–
-
-partage des valeurs patrimoniales confisquées;
-
-–
-
-droit des armes;
-
-–
-
-assistance administrative ou entraide judiciaire, pour les affaires relevant de
-la compétence de la sixième cour.
-
-3 D’autres affaires relatives au droit d’asile peuvent être attribuées à la sixième cour.
-
-21
-
-173.320.1
-
-22
-
-Autorités judiciaires fédérales
+# Répartition des affaires
+
+## 1 Première cour
+
+Sont attribuées à la première cour les affaires concernant les domaines juridiques suivants:
+
+- – responsabilité de l’État et action récursoire;
+- – personnel de Confédération (y compris les contrôles de sécurité en matière de personnel et les autorisations de poursuite pénale du personnel de la Confédération);
+- – protection des données;
+- – procédures selon la loi fédérale sur le renseignement, à l’exception des recours contre les mesures de recherche soumises à autorisation;
+- – écoles polytechniques fédérales;
+- – gymnastique et sport;
+- – protection de la nature et du paysage;
+- – armée et administration militaire;
+- – matériel de guerre;
+- – protection de la population et protection civile;
+- – affaires douanières;
+- – redevances;
+- – impôts;
+- – alcool;
+- – projets d’infrastructure;
+- – aménagement du territoire;
+- – chemins pour piétons et chemins de randonnée pédestre;
+- – expropriations;
+- – eaux;
+- – routes nationales;
+- – énergie;
+- – circulation et transports;
+- – protection de l’environnement et des eaux;
+- – poste et télécommunications;
+- – radio et télévision;
+- – forêts;
+- – chasse;
+- – assistance administrative ou entraide judiciaire, pour les affaires relevant de la compétence de la première cour;
+- – recours du Tribunal pénal fédéral en matière de rapports de travail de ses juges et de son personnel.
+
+## 2 Deuxième cour
+
+<sup>1</sup> Sont attribuées à la deuxième cour les affaires concernant les domaines juridiques suivants:
+
+- – marchés publics;
+- – surveillance des fondations;
+- – registre du commerce et raisons de commerce;
+- – propriété intellectuelle;
+- – cartels et surveillance des prix;
+- – formation professionnelle;
+- – formation de base et formation postgrade en matière médicale;
+- – examens fédéraux de maturité;
+- – promotion des hautes écoles universitaires;
+- – fondation Pro Helvetia;
+- – langues, art et culture;
+- – encouragement de la recherche;
+- – protection des animaux;
+- – approvisionnement économique du pays;
+- – sociétés de capital-risque;
+- – droit du travail;
+- – assurance-chômage;
+- – encouragement des logements à loyer ou à prix modérés ainsi que de la construction et de l’accès à la propriété de logements;
+- – aides financières à l’accueil extra-familial pour enfants;
+- – agriculture, régions de montagne;
+- – épizooties;
+- – produits de construction;
+- – encouragement du tourisme et des investissements;
+- – loteries, jeux de hasard et maisons de jeux, pour autant qu’il ne s’agisse pas de questions relatives à des redevances;
+- – accréditation et désignation de laboratoires d’essais et d’organismes d’éva-luation de la conformité, d’enregistrement et d’homologation;
+- – contrôle des métaux précieux;
+- – explosifs;
+- – produits chimiques;
+- – commerce extérieur (y compris l’encouragement à l’exportation);
+- – Banque nationale;
+- – surveillance des instituts de crédit et des bourses;
+- – blanchiment d’argent;
+- – surveillance des assurances privées;
+- – assistance administrative ou entraide judiciaire, pour les affaires relevant de la compétence de la deuxième cour;
+- – recours contre les mesures de recherche soumises à autorisation en vertu de la loi sur le renseignement.
+
+<sup>2</sup> Sont aussi attribuées à la deuxième cour toutes les affaires qui ne peuvent être déférées à une autre cour conformément à la présente annexe.
+
+## 3 Troisième cour
+
+Sont attribuées à la troisième cour les affaires concernant les domaines juridiques suivants:
+
+- – produits thérapeutiques;
+- – stupéfiants, radioprotection, procréation médicalement assistée, denrées alimentaires, lutte contre les maladies et les épidémies;
+- – AVS/AI pour les personnes domiciliées à l’étranger;
+- – prestations collectives de l’AVS/AI;
+- – assurance-maladie (y compris liste des spécialités);
+- – assurance-accidents;
+- – archivage;
+- – protection des monuments;
+- – assistance administrative ou entraide judiciaire, pour les affaires relevant de la compétence de la troisième cour;
+- – prévoyance professionnelle vieillesse, survivants et invalidité.
+
+## 4 Quatrième et cinquième cours
+
+<sup>1</sup> Sont attribuées aux quatrième et cinquième cours toutes les affaires relatives au domaine de l’asile, pour autant que la sixième cour ne soit pas compétente.
+
+<sup>2</sup> Les quatrième et cinquième cours sont en particulier compétentes pour les cas:
+
+- – de levée d’une admission provisoire prononcée dans le cadre d’une procédure d’asile;
+- – de refus provisoire de l’entrée en Suisse et assignation d’un lieu de séjour à l’aéroport (droit d’asile);
+- – d’assistance administrative ou d’entraide judiciaire, pour les affaires relevant de la compétence des quatrième et cinquième cours.
+
+<sup>3</sup> La répartition des affaires entre les deux cours s’effectue de manière égale et selon un mode aléatoire. Sont réservés les impératifs linguistiques et les accords spéciaux entre les deux cours.
+
+## 5 Sixième cour
+
+<sup>1</sup> Sont attribuées à la sixième cour toutes les affaires concernant le droit des étrangers et le droit de cité, pour autant que la quatrième ou la cinquième cour ne soit pas compétente.
+
+<sup>2</sup> La sixième cour connaît en outre des affaires relatives aux domaines juridiques suivants:
+
+- – reconnaissance de l’apatridie;
+- – documents d’identité;
+- – frais d’asile;
+- – fonctionnement des centres d’enregistrement;
+- – attribution des requérants d’asile aux cantons;
+- – activité d’intermédiaire en vue de l’adoption;
+- – prestations de la Confédération pour l’exécution des peines et mesures;
+- – aide financière aux ressortissants suisses séjournant temporairement à l’étranger;
+- – aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les Suisses de l’étranger[^28];
+- – refus provisoire de l’entrée en Suisse et assignation d’un lieu de séjour à l’aéroport (droit des étrangers);
+- – interdiction de se rendre dans un pays donné conformément à la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^29];
+- – partage des valeurs patrimoniales confisquées;
+- – droit des armes;
+- – assistance administrative ou entraide judiciaire, pour les affaires relevant de la compétence de la sixième cour.
+
+<sup>3</sup> D’autres affaires relatives au droit d’asile peuvent être attribuées à la sixième cour.
+
+[^1]: RS 173.32
+[^2]: Abrogé par le ch. I de la D du TAF du 17 nov. 2015, avec effet au 1er juil. 2016 (RO 2016 1373).
+[^3]: RS 711
+[^4]: Introduite par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^5]: RS 173.320.4
+[^6]: Nouvelle teneur selon le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
+[^7]: Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
+[^8]: Nouvelle teneur selon le ch. I de la D du TAF du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2203).
+[^9]: Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017 (RO 2017 3401).
+[^10]: RS 151.1
+[^11]: RS 172.327.1
+[^12]: Nouvelle teneur selon le ch. I de la D du TAF du 12 déc. 2017, en vigueur depuis le 1er janv. 2018 (RO 2018 3).
+[^13]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^14]: Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 695).
+[^15]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^16]: RS 121
+[^17]: Nouvelle teneur selon le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er sept. 2017 (RO 2017 3805).
+[^18]: Nouvelle teneur selon le ch. I de la D du TAF du 6 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4305).
+[^19]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^20]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^21]: Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^22]: Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016 (RO 2016 1373).
+[^23]: Introduit par le ch. I de la D du TAF du 19 sept. 2017, en vigueur depuis le 1er déc. 2017 (RO 2017 5767).
+[^24]: [RO 2006 5287]
+[^25]: La mod. peut être consultée au RO 2008 2189.
+[^26]: RS 171.10
+[^27]: [RO 2006 5287]
+[^28]: RS 195.1
+[^29]: RS 120
