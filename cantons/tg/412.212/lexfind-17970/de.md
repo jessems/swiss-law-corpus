@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.212"
 title: "Verordnung des Regierungsrates über die berufliche Grundbildung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/1471/show_as_json"
+version: "2020-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/1812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates über die berufliche Grundbildung
 
 (BbG)
 
-vom 25.11.2014 (Stand 01.01.2018)
+vom 25.11.2014 (Stand 01.08.2020)
 
 # 1. Unterricht an den Berufsfachschulen
 
@@ -174,42 +174,77 @@ vom 25.11.2014 (Stand 01.01.2018)
 
 # 3. Qualifikationsverfahren
 
-###### § 18 Prüfungskommissionen
+###### § 18 \* …
 
-<sup>1</sup> Das Departement setzt Prüfungskommissionen ein, welchen folgende Aufgaben obliegen:
+###### § 18a \* Prüfungskommission Thurgau
 
-- 1. in Zusammenarbeit mit dem Amt Durchführung der Abschlussprüfungen;
-- 2. Festlegen der Prüfungstermine in Absprache mit den Chefexperten und -expertinnen sowie den Schulleitungen der betroffenen Schulen;
-- 3. Einsetzen von Experten und Expertinnen unter angemessener Berücksichtigung der Arbeitgeber- und Arbeitnehmerseite;
-- 4. Eröffnung der Prüfungsergebnisse;
-- 5. Bearbeitung von Einsprachen;
-- 6. Berichterstattung.
+<sup>1</sup> Die Prüfungskommission Thurgau setzt sich aus den Präsidien der einzelnen Kommissionen gemäss § 19a, einer Vertretung des Gewerbeverbandes Thurgau und der Industrie- und Handelskammer Thurgau, dem Amtschef oder der Amtschefin sowie einer weiteren Person des Amtes zusammen.
 
-<sup>2</sup> Die Prüfungskommissionen geben sich eine Geschäftsordnung, die vom Departement zu genehmigen ist.
+<sup>2</sup> Die Leitung obliegt dem Amtschef oder der Amtschefin. Die Administration erfolgt durch das Amt.
 
-###### § 19 Leiter Qualifikationsverfahren Grundbildung
+<sup>3</sup> Die Mitglieder werden vom Departement gewählt.
 
-<sup>1</sup> Das Amt setzt einen Leiter oder eine Leiterin Qualifikationsverfahren Grundbildung ein.
+###### § 18b \* Aufgaben
 
-<sup>2</sup> Er oder sie ist gegenüber den Prüfungskommissionen weisungsbefugt und übernimmt die Koordination des Prüfungswesens.
+<sup>1</sup> Die Prüfungskommission Thurgau übt die Oberaufsicht über das gesamte Qualifikationsverfahren aus.
 
-###### § 20 Chefexperten und -expertinnen
+<sup>2</sup> Sie wählt die Chefexperten und Chefexpertinnen und schlägt die Mitglieder der einzelnen Kommissionen gemäss § 19a vor.
 
-<sup>1</sup> Das Departement ernennt auf Vorschlag der zuständigen Organisation der Arbeitswelt und der Prüfungskommissionen die Chefexperten und -expertinnen.
+<sup>3</sup> Sie regelt ihre Organisation in einer Geschäftsordnung, die der Genehmigung des Departements bedarf.
 
-###### § 21 Prüfungsexperten und -expertinnen
+###### § 19 Prüfungsleitung \*
 
-<sup>1</sup> Als Prüfungsexperten oder -expertinnen sind erfahrene, gelernte Berufsleute mit Erfahrung als Berufsbildner oder -bildnerin einzusetzen, die einen Basiskurs für Prüfungsexperten und -expertinnen besucht oder sich zum Besuch eines solchen verpflichtet haben.
+<sup>1</sup> Das Amt setzt die Prüfungsleitung ein. \*
+
+<sup>2</sup> Die Prüfungsleitung ist für die administrative Durchführung des Qualifikationsverfahrens verantwortlich. \*
+
+<sup>3</sup> Sie stellt den Austausch zwischen den Kantonen sicher. \*
+
+###### § 19a \* Kommissionen
+
+<sup>1</sup> Es werden drei Kommissionen gebildet, die sich aus der folgenden Anzahl von Vertreterinnen und Vertretern der entsprechenden Branchen zusammensetzen:
+
+- 1. Kommission Gewerbe, Industrie, Gesundheit und Soziales (Kommission GIGS):
+- 2. Kommission Kaufmännische Berufe (Kommission KB):
+- 3. Kommission Detailhandel (Kommission DH):
+
+<sup>2</sup> Als Beisitzende wirken die Prüfungsleitung und ein Schulleitungsmitglied einer Berufsfachschule mit.
+
+<sup>3</sup> Die Leitung der Kommissionen obliegt dem Präsidenten oder der Präsidentin. Die Administration erfolgt durch das Amt.
+
+<sup>4</sup> Die Mitglieder werden vom Departement gewählt.
+
+###### § 19b \* Aufgaben
+
+<sup>1</sup> Die Kommissionen üben die Aufsicht über die Durchführung des Qualifikationsverfahrens in den ihnen zugeteilten Berufen aus.
+
+<sup>2</sup> Sie wählen die Prüfungsexperten und Prüfungsexpertinnen und schlagen die Chefexperten und Chefexpertinnen vor und sorgen für deren Schulung.
+
+<sup>3</sup> Sie erlassen unter Einbezug der Chefexperten und Chefexpertinnen Prüfungsentscheide und behandeln dagegen erhobene Einsprachen.
+
+<sup>4</sup> Sie geben sich eine Geschäftsordnung, die der Genehmigung des Amtes bedarf.
+
+###### § 20 Chefexperten und Chefexpertinnen \*
+
+<sup>1</sup> Pro Berufsfachschule wird für jeden Beruf oder jede Berufsgruppe eine Chefexpertin oder ein Chefexperte eingesetzt. \*
+
+<sup>2</sup> Ihre Aufgaben richten sich nach dem entsprechenden Handbuch des Eidgenössischen Hochschulinstituts für Berufsbildung. \*
+
+###### § 21 Prüfungsexperten und Prüfungsexpertinnen \*
+
+<sup>1</sup> Als Prüfungsexpertinnen und Prüfungsexperten sind erfahrene und gelernte Berufsleute, vorzugsweise mit Erfahrung als Berufsbildnerinnen oder Berufsbildner, einzusetzen, die einen Basiskurs für Prüfungsexpertinnen und Prüfungsexperten besucht oder sich zum Besuch eines solchen verpflichtet haben. \*
 
 <sup>2</sup> In den in der Verantwortung der Berufsfachschulen stehenden schulischen Prüfungsfächern des Qualifikationsverfahrens sind in erster Linie Lehrpersonen für die Prüfungsausarbeitung, Prüfungsabnahme, Korrektur und Bewertung einzusetzen. \*
 
-<sup>3</sup> In den übrigen, in der Verantwortung der Chefexperten und Chefexpertinnen des jeweiligen Lehrberufs stehenden Prüfungsfächern des Qualifikationsverfahrens können Lehrpersonen dieser Fächer nach Rücksprache mit dem Rektor oder der Rektorin an den Prüfungen eingesetzt werden, namentlich bei der Erstellung der Prüfungsaufgaben, der Prüfungsabnahme und der Korrektur. \*
+<sup>3</sup> In den übrigen Prüfungsfächern des Qualifikationsverfahrens, für die die Chefexpertinnen und Chefexperten des jeweiligen Lehrberufs verantwortlich sind, können Lehrpersonen dieser Fächer nach Rücksprache mit dem Rektor oder der Rektorin an den Prüfungen eingesetzt werden, namentlich bei der Erstellung der Prüfungsaufgaben, der Prüfungsabnahme und der Korrektur. \*
+
+<sup>4</sup> Ihre Aufgaben richten sich nach dem entsprechenden Handbuch des Eidgenössischen Hochschulinstituts für Berufsbildung. \*
 
 ###### § 22 Expertenkurse
 
-<sup>1</sup> Prüfungsexperten und -expertinnen sind verpflichtet, Aus- und Weiterbildungskurse zu besuchen. Die Prüfungskommissionen können Kurse obligatorisch erklären.
+<sup>1</sup> Prüfungsexpertinnen und Prüfungsexperten sind verpflichtet, Aus- und Weiterbildungskurse zu besuchen. \*
 
-<sup>2</sup> Fehlen Aus- oder Weiterbildungskurse des Bundes für Prüfungsexperten und -expertinnen, kann die jeweilige Prüfungskommission die zuständige Organisation der Arbeitswelt dazu anhalten, solche durchzuführen. Das Kursprogramm bedarf der Genehmigung durch die Prüfungskommission und des Amtes.
+<sup>2</sup> Fehlen Aus- oder Weiterbildungskurse des Bundes für Prüfungsexpertinnen und Prüfungsexperten, kann die jeweilige Kommission gemäss § 19a die zuständige Organisation der Arbeitswelt dazu anhalten, solche durchzuführen. Das Kursprogramm bedarf der Genehmigung durch die Kommission gemäss § 19a und des Amtes. \*
 
 <sup>3</sup> Das Amt legt die Kursentschädigungen fest.
 
@@ -229,7 +264,7 @@ vom 25.11.2014 (Stand 01.01.2018)
 
 ###### § 26 Zutritt zu den Prüfungen
 
-<sup>1</sup> Ausser den Mitgliedern der zuständigen Prüfungskommission haben nur Vertreter oder Vertreterinnen von Bund und Kanton Zutritt zu den Prüfungen.
+<sup>1</sup> Ausser den Mitgliedern der zuständigen Kommission gemäss § 19a haben nur Vertreter oder Vertreterinnen von Bund und Kanton Zutritt zu den Prüfungen. \*
 
 ###### § 27 Prüfungsmaterial und Raumkosten
 
@@ -237,13 +272,13 @@ vom 25.11.2014 (Stand 01.01.2018)
 
 ###### § 28 Prüfungsresultate
 
-<sup>1</sup> Die Prüfungskommission meldet unmittelbar nach Abschluss des Qualifikationsverfahrens dem Leiter oder der Leiterin Qualifikationsverfahren die Prüfungsresultate.
+<sup>1</sup> Die Kommission gemäss § 19a meldet unmittelbar nach Abschluss des Qualifikationsverfahrens dem Amt die Prüfungsresultate. \*
 
 <sup>2</sup> Sie eröffnet den Parteien des Lehrvertrages nach abgelegter Teilprüfung das Ergebnis mittels Entscheid.
 
 ###### § 29 Prüfungsordnung
 
-<sup>1</sup> Die Prüfungskommission erlässt eine Prüfungsordnung gemäss Leitfaden der Eidgenössischen Hochschule für Berufsbildung.
+<sup>1</sup> Die Kommission gemäss § 19a erlässt eine Prüfungsordnung gemäss Leitfaden der Eidgenössischen Hochschule für Berufsbildung, die der Genehmigung durch die Prüfungskommission Thurgau bedarf. \*
 
 ###### § 30 Unerlaubte Hilfsmittel
 
@@ -263,7 +298,7 @@ vom 25.11.2014 (Stand 01.01.2018)
 
 ###### § 33 Ausweis und Auszeichnung
 
-<sup>1</sup> Das Eidgenössische Fähigkeitszeugnis und das Eidgenössische Berufsattest werden vom Amt, der Notenausweis von der jeweiligen Prüfungskommission ausgestellt.
+<sup>1</sup> Das Eidgenössische Fähigkeitszeugnis und das Eidgenössische Berufsattest werden vom Amt, der Notenausweis von der Kommission gemäss § 19a ausgestellt. \*
 
 <sup>2</sup> Eine vorherige Mitteilung der Noten an die Prüfungskandidaten und -kandidatinnen oder die Ausbildungsbetriebe ist ausgeschlossen
 
@@ -340,8 +375,30 @@ vom 25.11.2014 (Stand 01.01.2018)
 | § 10 Abs. 2, 1. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 10 Abs. 2, 2. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 10 Abs. 2, 3. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 18 | 30.06.2020 | 01.08.2020 | aufgehoben | 27/2020 |
+| § 18a | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 18b | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 19 | 30.06.2020 | 01.08.2020 | Titel geändert | 27/2020 |
+| § 19 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 19 Abs. 2 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 19 Abs. 3 | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 19a | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 19b | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 20 | 30.06.2020 | 01.08.2020 | Titel geändert | 27/2020 |
+| § 20 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 20 Abs. 2 | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 21 | 30.06.2020 | 01.08.2020 | Titel geändert | 27/2020 |
+| § 21 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
 | § 21 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 21 Abs. 3 | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 21 Abs. 3 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 21 Abs. 4 | 30.06.2020 | 01.08.2020 | eingefügt | 27/2020 |
+| § 22 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 22 Abs. 2 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 26 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 28 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 29 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
+| § 33 Abs. 1 | 30.06.2020 | 01.08.2020 | geändert | 27/2020 |
 
 [^1]: SR 412.101
 [^2]: SR 220
