@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/71494/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -49,7 +49,6 @@ p) Bewilligung von Lotterie- und Ausspielgeschäften (OR Art.
 515) 21)
 q) Alimenteninkassohilfe und -bevorschussung 51).
 r) Informatik 58)
-
 Amtsblatt 1986, S. 435.
 Schaffhauser Rechtsbuch 1997
 
@@ -61,8 +60,7 @@ Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
-2
-Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
 Anstalten gebildet:
 a) Sekretariat (mit Veterinäramt und Koordinationsstelle für Umweltschutz) 57)
 b) Migrationsamt und Passbüro 31)
@@ -75,12 +73,13 @@ h) Sozialversicherungsamt
 i) KSD 58)
 3 Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen zugeordnet. 18)
 
+§ 2 23)
 Erziehungsdepartement
 
 2
 
-§ 2 23)
-Der Aufgabenbereich des Erziehungsdepartementes umfasst:
+1 Der Aufgabenbereich des Erziehungsdepartementes umfasst:
+
 a) Kindergarten / Vorschule
 b) Primarschule, Schulen der Sekundarstufe I
 c) Sonderpädagogik
@@ -104,7 +103,6 @@ b) Primar- und Sekundarstufe I
 c) Mittelschul- und Berufsbildung
 d) Berufsbildungszentrum BBZ mit höheren Fachschulen
 e) Kantonsschule
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -112,15 +110,15 @@ Organisationsverordnung
 
 172.101
 
-f) Pädagogische Hochschule
+f) … 62)
 g) Dienststelle Sport, Familie und Jugend (mit Inspektorat für den
 Sport) 56)
 3 Ausserdem werden dem Erziehungsdepartement die Fachstelle
-für Kulturfragen und die Schaffhauser Sonderschulen sowie mit
-privater Trägerschaft und Leistungsvereinbarung die Handelsschule des Kaufmännischen Verbandes zugeordnet. 33)
+für Kulturfragen, die Schaffhauser Sonderschulen, die Pädagogische Hochschule sowie mit privater Trägerschaft und Leistungsvereinbarung die Handelsschule des Kaufmännischen Verbandes
+zugeordnet. 63)
 § 3 3)
-BauDer Aufgabenbereich des Baudepartementes umfasst:
-departement
+1 Der Aufgabenbereich des Baudepartementes umfasst:
+Baudepartement
 a) Hochbau
 b) Tiefbau (inkl. Nationalstrassen)
 c) Strassenverkehr und Schifffahrt
@@ -134,7 +132,8 @@ j) Wasserwirtschaft
 k) Denkmalpflege und Archäologie
 l) Energie
 m) ... 55)
-2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
+2
+Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
 a) Sekretariat (mit Rechtsdienst und Energiefachstelle) 46)
 b) … 47)
 c) … 24)
@@ -145,19 +144,17 @@ g) Hochbauamt 49)
 h) Kantonsforstamt
 i) Koordinationsstelle öffentlicher Verkehr 7)
 j) Amt für Denkmalpflege und Archäologie 50)
-3 Dem Baudepartement werden zugeordnet: 7)
+3
+Dem Baudepartement werden zugeordnet: 7)
 a) Elektrizitätswerk des Kantons Schaffhausen AG
 b) … 61)
-1
-
 § 4 3)
 1 Der Aufgabenbereich des Volkswirtschaftsdepartementes um- Volkswirtschaftsdepartement
 fasst:
 a) Industrie, Gewerbe und Arbeit
-b) Wirtschaftsförderung
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2021
 
 3
 
@@ -165,6 +162,7 @@ Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
+b) Wirtschaftsförderung
 c) Landwirtschaft
 d) Tourismus
 e) Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
@@ -356,8 +354,6 @@ am 1. Januar 2009 (Amtsblatt 2008, S. 1354).
 am 11. November 2008 (Amtsblatt 2008, S. 1662).
 31) Fassung gemäss RRB vom 2. September 2009, in Kraft getreten am
 1. März 2010 (Amtsblatt 2009, S. 1807).
-33) Fassung gemäss RRB vom 5. Januar 2010, in Kraft getreten am
-1. April 2010 (Amtsblatt 2010, S. 41).
 35) Fassung gemäss RRB vom 20. April 2010, in Kraft getreten am
 1. Juli 2010 (Amtsblatt 2010, S. 643).
 36) Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am
@@ -374,9 +370,11 @@ am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 1. Januar 2012 (Amtsblatt 2011, S.1666).
 43) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
 1. Januar 2013 (Amtsblatt 2012, S. 1817).
+44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
+1. Januar 2014 (Amtsblatt 2013, S. 1801).
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2021
 
 7
 
@@ -384,8 +382,6 @@ Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
-44) Fassung gemäss RRB vom 3. Dezember 2013, in Kraft getreten am
-1. Januar 2014 (Amtsblatt 2013, S. 1801).
 46) Fassung gemäss RRB vom 15. Dezember 2015, in Kraft getreten
 am 1. Januar 2016 (Amtsblatt 2015, S. 1978).
 47) Aufgehoben durch RRB vom 15. Dezember 2015, in Kraft getreten
@@ -418,6 +414,10 @@ am 1. Januar 2018 (Amtsblatt 2017, S. 2054).
 1. Juli 2019 (Amtsblatt 2019, S. 1067).
 61) Aufgehoben durch RRB vom 6. August 2019, in Kraft getreten am
 1. August 2019 (Amtsblatt 2019, S. 1316).
+62) Aufgehoben durch RRB vom 18. August 2020, in Kraft getreten am
+1. August 2020 (Amtsblatt 2020, S. 1375).
+63) Fassung gemäss RRB vom 18. August 2020, in Kraft getreten am
+1. August 2020 (Amtsblatt 2020, S. 1375).
 
 8
 
