@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/13/2"
 title: "Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2125/show_as_json"
+version: "2020-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20D/13/2/versions/2169/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7365"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Erg
 
 (Ergänzungsleistungsverordnung, ELV)
 
-Vom 27.11.2007 (Stand 01.01.2020)
+Vom 27.11.2007 (Stand 01.08.2020)
 
 Der Regierungsrat,
 
@@ -261,6 +261,19 @@ verordnet:
 - 2. \* Die Beiträge für die Pension und die Betreuungs- und N-KLV werden anhand des Landesindexes der Konsumentenpreise indexiert (100 Punkte, Basis Dezember 2010). Eine Anpassung erfolgt bei einer Veränderung um mehr als fünf Punkte des Standes per Ende Oktober jeweils auf den 1. Januar des Folgejahres.
 - 3. \* Beiträge an die berechtigten Pflegekosten (Ø Pflegeminuten pro Stufe x 1.10 Franken) werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge (9.60 Franken pro Stufe) diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG; 23.04 Franken).
 
+###### Art. A1-1a \* Stationäre Betreuung im Hospiz
+
+<sup>1</sup> Die maximalen täglichen EL-Beiträge bei einem Aufenthalt im Hospiz des Alters- und Pflegeheims Salem sind:
+
+- a. Pension
+- b. Betreuung, nicht kassenpflichtige Leistungen (N-KLV)
+- c. KLV (Pflege)
+  -  Stufe 1
+  -  Stufe 2
+  -  ab Stufe 3
+
+<sup>2</sup> Beiträge an die berechtigten Pflegekosten (Ø Pflegeminuten pro Stufe x 1.10 Franken) werden nur ausgerichtet, soweit die Sozialversicherungsbeiträge (9.60 Franken pro Stufe) diese nicht decken und höchstens bis zur Höhe der maximalen Pflegekostenbeteiligung der Versicherten (Art. 25a Abs. 5 KVG; 23.04 Franken).
+
 ###### Art. A1-2 \* Betreuung von Kindern und Jugendlichen
 
 <sup>1</sup> Die maximalen täglichen EL-Beiträge sind:
@@ -396,6 +409,7 @@ SBE X/6 414
 | 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 1, c., 3. | geändert | SBE 2019 30 |
 | 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 1, c., 4. | aufgehoben | SBE 2019 30 |
 | 01.10.2019 | 01.01.2020 | Art. A1-1 Abs. 2, 3. | geändert | SBE 2019 30 |
+| 02.07.2020 | 01.08.2020 | Art. A1-1a | eingefügt | SBE 2020 24 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -473,6 +487,7 @@ SBE X/6 414
 | Art. A1-1 Abs. 2, 1. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. A1-1 Abs. 2, 2. | 01.12.2015 | 01.01.2016 | geändert | SBE 2015 58 |
 | Art. A1-1 Abs. 2, 3. | 01.10.2019 | 01.01.2020 | geändert | SBE 2019 30 |
+| Art. A1-1a | 02.07.2020 | 01.08.2020 | eingefügt | SBE 2020 24 |
 | Art. A1-2 | 01.12.2015 | 01.01.2016 | eingefügt | SBE 2015 58 |
 
 [^1]: GS VIII D/13/1
