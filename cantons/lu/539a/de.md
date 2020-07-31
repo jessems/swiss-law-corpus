@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539a"
 title: "Personalverordnung der Universität Luzern"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/52776/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9914"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539a
 Personalverordnung
 der Universität Luzern
-vom 25. Oktober 2005 (Stand 1. Dezember 2013)
+vom 25. Oktober 2005 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 24 Absatz 2 des Universitätsgesetzes vom 17. Januar 2000 1 und § 2 Absatz
@@ -256,7 +256,10 @@ vollamtlichen und hauptamtlichen Professorinnen und Professoren. Sie gelten für
 
 2
 
-Als Nebentätigkeiten im Sinn dieser Bestimmungen gelten Leistungen von Professorinnen und Professoren, welche diese ausserhalb ihrer universitären Aufgaben in eigenem Namen für Dritte erbringen und welche für ihre Tätigkeit an der Universität förderlich sind.
+Als Nebentätigkeiten im Sinn dieser Bestimmungen gelten: *
+a. * Leistungen von Professorinnen und Professoren, welche diese ausserhalb ihrer
+universitären Aufgaben in eigenem Namen für Dritte erbringen und welche für
+ihre Tätigkeit an der Universität förderlich sind,
 
 4
 
@@ -265,6 +268,11 @@ SRL Nr. 51
 6
 
 Nr. 539a
+
+b. *
+
+Tätigkeiten von Professorinnen und Professoren in Angeboten der Weiterbildung
+der Universität Luzern.
 
 § 14
 
@@ -299,7 +307,11 @@ b.
 die Universität durch solche Tätigkeiten unmittelbar konkurrenziert wird,
 c.
 die Aufgaben an der Universität nicht zufriedenstellend erfüllt werden.
+3bis
+Professorinnen und Professoren informieren die Rektorin oder den Rektor über die
+Höhe der Entschädigungen, die sie für ihre bewilligten Nebentätigkeiten erhalten. *
 4
+
 Die Rektorin oder der Rektor berichtet dem Universitätsrat jährlich über Zahl und Art
 der Nebentätigkeiten der Professorinnen und Professoren.
 5
@@ -325,16 +337,10 @@ Nr. 539a
 
 7
 
-3.7 Entschädigung für selbst erbrachte Dienstleistungen *
+3.7 … *
 § 17a *
-1
 
-Die Mitglieder der Institutsleitungen sowie der Geschäftsleitungen können an einem
-allfälligen Gewinn der Institute für selbst erbrachte Dienstleistungen beteiligt werden.
-2
-
-Eine Beteiligung kann bis zur Höhe von 25 Prozent des Lohns gewährt werden. Die
-weiteren Rahmenbedingungen werden vom Universitätsrat festgelegt.
+…
 
 4 Schlussbestimmungen
 § 18
@@ -376,7 +382,13 @@ Titel 3.4
 § 11c
 § 11d
 § 11e
+§ 13 Abs. 2
+§ 13 Abs. 2, a.
+§ 13 Abs. 2, b.
+§ 15 Abs. 3bis
 Titel 3.7
+Titel 3.7
+§ 17a
 § 17a
 Anhang 1
 
@@ -391,8 +403,14 @@ Beschlussdatum
 22.11.2011
 22.11.2011
 22.11.2011
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
 16.12.2008
+16.06.2020
 16.12.2008
+16.06.2020
 22.11.2011
 
 Inkrafttreten
@@ -406,8 +424,14 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2009
+01.08.2020
 01.01.2009
+01.08.2020
 01.08.2012
 
 Änderung
@@ -421,8 +445,14 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 
 Fundstelle G
@@ -436,8 +466,14 @@ G 2011 334
 G 2011 334
 G 2011 334
 G 2011 334
+G 2020-046
+G 2020-046
+G 2020-046
+G 2020-046
 G 2008 489
+G 2020-046
 G 2008 489
+G 2020-046
 G 2011 334
 
 Nr. 539a
@@ -459,6 +495,12 @@ Beschlussdatum
 22.11.2011
 12.11.2013
 12.11.2013
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
 
 Inkrafttreten
 01.01.2006
@@ -474,6 +516,12 @@ Inkrafttreten
 01.08.2012
 01.12.2013
 01.12.2013
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -489,6 +537,12 @@ Titel 3.4
 Anhang 1
 § 11 Abs. 2
 § 11 Abs. 3
+§ 13 Abs. 2
+§ 13 Abs. 2, a.
+§ 13 Abs. 2, b.
+§ 15 Abs. 3bis
+Titel 3.7
+§ 17a
 
 Änderung
 Erstfassung
@@ -504,6 +558,12 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
 Fundstelle G
 G 2005 368
@@ -519,6 +579,12 @@ G 2011 334
 G 2011 334
 G 2013 589
 G 2013 589
+G 2020-046
+G 2020-046
+G 2020-046
+G 2020-046
+G 2020-046
+G 2020-046
 
 Nr. 539a-A1
 
