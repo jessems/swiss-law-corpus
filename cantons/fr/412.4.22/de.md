@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "de"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/5175/show_as_json"
+version: "2020-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/6437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Abschlussprüfungen an Fachmittelschulen
 
 (FMSPR)
 
-vom 10.06.2008 (Fassung in Kraft getreten am 01.01.2009)
+vom 10.06.2008 (Fassung in Kraft getreten am 01.08.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -35,19 +35,19 @@ beschliesst:
 
 <sup>1</sup> Dieses Reglement regelt die Bedingungen der Prüfungen und der Erlangung des Fachmittelschulausweises (FMS-Ausweis);
 
-<sup>2</sup> Der FMS-Ausweis wird von der Fachmittelschule Freiburg (FMSF), ehemals Kantonale Diplommittelschule (KDMS), und der FMS-Abteilung des Kollegiums des Südens in Bulle ausgestellt.
+<sup>2</sup> Der FMS-Ausweis wird von der Fachmittelschule Freiburg (FMSF) und der FMS des Kollegiums des Südens in Bulle ausgestellt.
 
 # 2 Organisation
 
-###### Art. 2 Prüfungskommission – Bildung. Befugnisse der Präsidentin oder des Präsidenten
+###### Art. 2 Prüfungskommission – Bildung und Befugnisse der Präsidentin oder des Präsidenten
 
-<sup>1</sup> In der FMSF und in der FMS-Abteilung des Kollegiums des Südens wird je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von der Direktion für Erziehung, Kultur und Sport (die Direktion) bezeichnet wird.
+<sup>1</sup> In der FMSF und in der FMS des Kollegiums des Südens wird je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von der Direktion für Erziehung, Kultur und Sport (die Direktion) bezeichnet wird.
 
 <sup>2</sup> Die Präsidentin oder der Präsident der Prüfungskommission:
 
 - a) sorgt für eine gute Prüfungsorganisation und ergreift die notwendigen Massnahmen für deren Durchführung und zur Verhinderung von Betrug;
-- b) bezeichnet im Einverständnis mit der Direktorin oder dem Direktor bzw. mit der Rektorin oder dem Rektor die Sekretärin oder den Sekretär der Prüfungskommission;
-- c) wählt im Einverständnis mit der Direktorin oder dem Direktor bzw mit der Rektorin oder dem Rektor die Expertinnen und Experten;
+- b) bezeichnet im Einverständnis mit der Direktorin oder dem Direktor die Sekretärin oder den Sekretär der Prüfungskommission;
+- c) wählt im Einverständnis mit der Direktorin oder dem Direktor die Expertinnen und Experten;
 - d) bildet die Prüfungskommission und beruft sie ein;
 - e) richtet nach Abschluss jeder Session an die Direktion einen Bericht über den Prüfungsverlauf.
 
@@ -57,18 +57,18 @@ beschliesst:
 
 <sup>1</sup> Der Prüfungskommission gehören an:
 
-- a) die Direktorin oder der Direktor, die Rektorin oder der Rektor, die verantwortlichen Vorsteherinnen und Vorsteher der Abschlussklassen und die Sekretärin oder der Sekretär der Prüfungskommission;
+- a) die Direktorin oder der Direktor, die verantwortlichen Vorsteherinnen und Vorsteher der Abschlussklassen und die Sekretärin oder der Sekretär der Prüfungskommission;
 - b) die Examinatorinnen und Examinatoren und die Expertinnen und Experten der einzelnen Fächer.
 
 ###### Art. 4 Prüfungskommission – Wahl der Examinatorinnen und Examinatoren und der Expertinnen und Experten
 
 <sup>1</sup> Examinatorin oder Examinator ist grundsätzlich die Lehrperson, die den Unterricht während des letzten Studienjahres erteilt hat.
 
-<sup>2</sup> Die Expertin oder der Experte ist, soweit möglich, entweder eine Lehrperson, die das gleiche Fach auf der gleichen Stufe an einer anderen öffentlichen Schule des Kantons unterrichtet, oder eine fachkundige Person, die über einen akademischen Titel verfügt, der mindestens demjenigen entspricht, der von der Examinatorin oder vom Examinator verlangt wird.
+<sup>2</sup> Die Expertin oder der Experte ist, soweit möglich, entweder eine Lehrperson, die das gleiche Fach auf mindestens der gleichen Stufe an einer anderen öffentlichen Schule des Kantons unterrichtet, oder eine fachkundige Person, die über einen akademischen Titel verfügt, der mindestens demjenigen entspricht, der von der Examinatorin oder vom Examinator verlangt wird.
 
 ###### Art. 5 Prüfungskommission – Prüfungsausschuss
 
-<sup>1</sup> Die Präsidentin oder der Präsident der Prüfungskommission und die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor sowie die verantwortlichen Vorsteherinnen oder Vorsteher der betreffenden Abschlussklassen und die Sekretärin oder der Sekretär der Prüfungskommission bilden den Prüfungsausschuss.
+<sup>1</sup> Die Präsidentin oder der Präsident der Prüfungskommission und die Direktorin oder der Direktor sowie die verantwortlichen Vorsteherinnen oder Vorsteher der betreffenden Abschlussklassen und die Sekretärin oder der Sekretär der Prüfungskommission bilden den Prüfungsausschuss.
 
 ###### Art. 6 Prüfungskommission – Ausstand
 
@@ -86,13 +86,13 @@ beschliesst:
 
 ###### Art. 8 Kantonale Prüfungskommission der Sekundarstufe 2 – Zusammensetzung
 
-<sup>1</sup> Der kantonalen Prüfungskommission der Sekundarstufe 2 gehören die Präsidentin oder der Präsident der Prüfungskommission, die Direktorin oder der Direktor bzw. die Rektorin oder der Rektor und die Sekretärin oder der Sekretär der Prüfungskommission der FMSF und der FMS-Abteilung des Kollegiums des Südens an.
+<sup>1</sup> Der kantonalen Prüfungskommission der Sekundarstufe 2 gehören die Präsidentin oder der Präsident der Prüfungskommission, die Direktorin oder der Direktor und die Sekretärin oder der Sekretär der Prüfungskommission der FMSF und der FMS des Kollegiums des Südens an.
 
 ###### Art. 9 Kantonale Prüfungskommission der Sekundarstufe 2 – Befugnisse
 
 <sup>1</sup> In Bezug auf den Fachmittelschulausweis hat die kantonale Prüfungskommission folgende Befugnisse:
 
-- a) Sie kontrolliert die Anwendung des Reglements in der FMSF und in der FMS-Abteilung des Kollegiums des Südens.
+- a) Sie kontrolliert die Anwendung des Reglements in der FMSF und in der FMS des Kollegiums des Südens.
 - b) Sie bestimmt, welche Nachschlagewerke und Hilfsmittel bei den schriftlichen Prüfungen erlaubt sind.
 - c) Sie vergewissert sich der Gleichwertigkeit der Prüfungsanforderungen in den Schulen.
 - d) Sie legt die Daten der ordentlichen Prüfungssession fest.
@@ -108,9 +108,10 @@ beschliesst:
 <sup>1</sup> Um zu den Prüfungen zugelassen zu werden, muss die Kandidatin oder der Kandidat:
 
 - a) den Unterricht während der drei Ausbildungsjahre in einer FMS oder einer gleichwertigen anerkannten Schule regelmässig besucht haben;
-- b) mindestens das dritte Ausbildungsjahr in der FMSF oder in der FMS-Abteilung des Kollegiums des Südens absolviert haben;
+- b) mindestens das dritte Ausbildungsjahr in der FMSF oder in der FMS des Kollegiums des Südens absolviert haben;
 - c) eine eigene, selbstständige Arbeit abgegeben haben;
-- d) ein Gesuch um Zulassung zu den Prüfungen eingereicht haben.
+- d) ein ausserschulisches Praktikum von mindestens zwei Wochen absolviert haben;
+- e) ein Gesuch um Zulassung zu den Prüfungen eingereicht haben.
 
 <sup>2</sup> Der Prüfungsausschuss entscheidet über die Zulassungen.
 
@@ -120,7 +121,7 @@ beschliesst:
 
 ###### Art. 13 Ordentliche Prüfungssession – Anmeldung
 
-<sup>1</sup> Die Prüfungskandidatin oder der Prüfungskandidat meldet sich bis zum 15. Februar des Prüfungsjahres mit dem kantonalen Formular bei der Direktion der FMSF oder beim Kollegium des Südens an.
+<sup>1</sup> Die Prüfungskandidatin oder der Prüfungskandidat meldet sich bis zum 15. Februar des Prüfungsjahres mit dem offiziellen Formular bei der Direktion der FMSF oder beim Kollegium des Südens an.
 
 ###### Art. 14 Ordentliche Prüfungssession – Anmeldegebühr
 
@@ -150,75 +151,28 @@ beschliesst:
 
 ###### Art. 18 Prüfungsfächer und integrierte Fächer, deren Noten für die Erlangung des Ausweises zählen
 
-<sup>1</sup> Folgende Fächer werden für alle Kandidatinnen und Kandidaten im FMS-Ausweis aufgeführt:
+<sup>1</sup> Die Fächer und die integrierten Fächer, die für den FMS-Ausweis zählen und geprüft werden, werden für die drei folgenden Berufsfelder im Anhang 1 aufgeführt: Berufsfeld Gesundheit, Berufsfeld Soziale Arbeit und Berufsfeld Pädagogik.
 
-- a) die Erstsprache (1. Sprache), die die Unterrichtssprache ist und
-  -  entweder Deutsch
-  -  oder Französisch sein kann;
-- b) die zweite Landessprache (2. Sprache), die
-  -  entweder Französisch
-  -  oder Deutsch sein kann;
-- c) Englisch (3. Sprache);
-- d) Mathematik;
-- e) Sozialwissenschaften 1:
-  -  Geschichte
-  -  Geografie
-  -  Wirtschaft und Recht;
-- f) Bildnerisches Gestalten und/oder Musik.
+- a) …
+- b) …
+- c) …
+- d) …
+- e) …
+- f) …
 
-<sup>2</sup> Die integrierten Fächer des Berufsfeldes Gesundheit sind:
+<sup>2</sup> …
 
-- a) Naturwissenschaften:
-  -  Physik
-  -  Chemie;
-- b) Sozialwissenschaften 2:
-  -  Philosophie und Ethik
-  -  Psychologie
-  -  Soziologie;
-- c) Berufsfeldfächer:
-  -  Biologie
-  -  Menschenkunde und Physiologie.
+<sup>3</sup> …
 
-<sup>3</sup> Die integrierten Fächer des Sozialerzieherischen Berufsfeldes sind:
+<sup>4</sup> Die Note für Sport wird im Ausweis aufgeführt, sie zählt aber nicht zu seiner Erreichung.
 
-- a) Naturwissenschaften:
-  -  Physik
-  -  Chemie
-  -  Biologie;
-- b) Sozialwissenschaften 2:
-  -  Philosophie und Ethik
-  -  Soziologie;
-- c) Berufsfeldfächer:
-  -  Psychologie
-  -  Pädagogik.
+###### Art. 19 …
 
-###### Art. 19 Unterrichtsfächer, deren Noten für die Erlangung des Ausweises nicht zählen
-
-<sup>1</sup> Der Sportunterricht und ein Ergänzungsfach werden in der Notentabelle aufgeführt, zählen aber nicht für die Erlangung des Ausweises.
-
-<sup>2</sup> Das Ergänzungsfach kann unter den von der Schule angebotenen Unterrichtsfächern ausgewählt werden.
-
-###### Art. 20 Prüfungsfächer
-
-<sup>1</sup> Für die Abschlussprüfungen von Fachmittelschulen müssen in folgenden Fächern und integrierten Fächern Prüfungen abgelegt werden:
-
-| Fächer | Prüfungsart |
-|---|---|
-| a) Gemeinsame Fächer: |  |
-| – 1. Sprache: Deutsch oder Französisch | schriftlich + mündlich |
-| – 2. Sprache: Französisch oder Deutsch | schriftlich + mündlich |
-| – 3. Sprache: Englisch | schriftlich + mündlich |
-| – Mathematik | schriftlich + mündlich |
-| b) Zudem für das Berufsfeld Gesundheit: |  |
-| – ein Fach der Naturwissenschaften: Physik oder Chemie | schriftlich |
-| – Berufsfeldfach: Menschenkunde und Physiologie | mündlich |
-| c) Zudem für das Sozialerzieherische Berufsfeld: |  |
-| – ein Fach der Sozialwissenschaften: Geschichte oder Soziologie | schriftlich |
-| – Berufsfeldfach: Psychologie | mündlich |
+###### Art. 20 …
 
 ###### Art. 21 Selbstständige Arbeit
 
-<sup>1</sup> Im Laufe der zwei Jahre vor der Prüfung muss jede Kandidatin und jeder Kandidat, allein oder zu zweit, eine Arbeit eines gewissen Umfangs selbstständig ausführen. Sie wird anhand einer Korrekturtabelle, die von der Direktion festgelegt wird, bewertet. Die Arbeit besteht aus einem schriftlichen Teil und einer mündlichen Präsentation vor einer zweiköpfigen Prüfungskommission.
+<sup>1</sup> Im Laufe der zwei Jahre vor der Prüfung muss jede Kandidatin und jeder Kandidat eine Arbeit eines gewissen Umfangs selbstständig ausführen, mit der sie oder er die Fähigkeit nachweist, komplexe Aufgaben im gewählten Berufsfeld zu lösen und zu präsentieren. Sie wird anhand einer Korrekturtabelle, die von der Direktion festgelegt wird, bewertet. Die Arbeit besteht aus einem schriftlichen Teil und einer mündlichen Präsentation vor einer zweiköpfigen Prüfungskommission.
 
 <sup>2</sup> Bei der Benotung der selbstständigen Arbeit werden sowohl die schriftliche Arbeit als auch die mündliche Präsentation berücksichtigt. Die Note zählt für die Erlangung des Ausweises.
 
@@ -246,11 +200,11 @@ beschliesst:
 
 <sup>5</sup> Bei der Berechnung der Fachabschlussnote für die geprüften Fächer werden die Jahresnote und die Prüfungsnote gleich gewichtet. Die Fachabschlussnote wird in Hundertsteln angegeben.
 
-<sup>6</sup> Der Ausweisdurchschnitt eines Fachs ist die Fachabschlussnote. Der Ausweisdurchschnitt der integrierten Fächer entspricht dem gewichteten Durchschnitt der Abschlussnote der einzelnen Fächer. Er wird in Hundertsteln angegeben.
+<sup>6</sup> Der Ausweisdurchschnitt eines Fachs ist die Fachabschlussnote. Der Ausweisdurchschnitt der integrierten Fächer entspricht dem arithmetischen Durchschnitt der Abschlussnote der einzelnen Fächer und wird in Hundertsteln angegeben.
 
 <sup>7</sup> Die Note der selbstständigen Arbeit wird in ganzen und halben Noten angegeben.
 
-<sup>8</sup> Die Ausweisnote jedes Fachs kann keinen anderen Bruchteil als halbe Noten enthalten. Ab 0,25 wird auf die nächste halbe Note und ab 0,75 auf die nächste ganze Note aufgerundet.
+<sup>8</sup> Die Ausweisnote jedes Fachs und jedes integrierten Fachs kann keinen anderen Bruchteil als halbe Noten enthalten. Ab 0,25 wird auf die nächste halbe Note und ab 0,75 auf die nächste ganze Note aufgerundet.
 
 # 4 Abschlussprüfungen
 
@@ -307,14 +261,16 @@ beschliesst:
 <sup>1</sup> Der FMS-Ausweis enthält folgende Angaben:
 
 - a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für Erziehung, Kultur und Sport des Kantons Freiburg»;
-- b) die Bezeichnung der Schule, also entweder Fachmittelschule Freiburg oder Kollegium des Südens – Abteilung FMS;
-- c) die persönlichen Daten der Absolventin oder des Absolventen, also Name und Vorname, Geburtsdatum und Heimatort;
-- d) einen Vermerk, der bestätigt, dass der FMS-Ausweis schweizerisch anerkannt ist und dass die Ausbildung den Richtlinien der Schweizerischen Erziehungsdirektorenkonferenz entspricht;
-- e) den genauen Vermerk «nach drei Ausbildungsjahren, entsprechend den erzielten Resultaten und gemäss dem Reglement über die Abschlussprüfungen von Fachmittelschulen»;
-- f) die Bestätigung und Bewertung der allgemeinbildenden Fächer (Art. 18 Abs. 1) sowie die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
-- g) das Thema und die Bewertung der selbstständigen Arbeit;
-- h) den Ort und das Datum;
-- i) die Unterschriften der Vorsteherin oder des Vorstehers der Erziehungsdirektion und der Direktorin oder des Direktors der FMSF bzw. der Rektorin oder des Rektors des Kollegiums des Südens.
+- b) die Bezeichnung der Schule, also entweder Fachmittelschule Freiburg oder FMS des Kollegiums des Südens;
+- c) den genauen Vermerk «entsprechend den erzielten Resultaten und gemäss dem Reglement über die Abschlussprüfungen an Fachmittelschulen»;
+- d) die Angabe des gewählten Berufsfeldes;
+- e) gegebenenfalls einen Hinweis auf die Zweisprachigkeit des Ausweises mit Angabe der zweiten Sprache und der entsprechenden Fächer;
+- f) die Personalien der Absolventin oder des Absolventen, also Name und Vorname, Geburtsdatum und Heimatort;
+- g) die Bestätigung und Bewertung der allgemeinbildenden Fächer (Anhang 1) sowie die Bestätigung und Bewertung der berufsfeldbezogenen Fächer;
+- h) das Thema und die Bewertung der selbstständigen Arbeit;
+- i) den Ort und das Datum;
+- j) die Unterschriften der Vorsteherin oder des Vorstehers der Erziehungsdirektion und der Direktorin oder des Direktors der FMS;
+- k) einen Vermerk, der bestätigt, dass der FMS-Ausweis schweizerisch anerkannt ist und dass die Ausbildung dem Anerkennungsreglement der Schweizerischen Erziehungsdirektorenkonferenz entspricht.
 
 ###### Art. 34 Erfolg
 
@@ -352,6 +308,12 @@ beschliesst:
 
 # 6 Schlussbestimmungen
 
+###### Art. 38a Übergangsrecht betreffend die Änderung vom 7. Januar 2020
+
+<sup>1</sup> Auf Kandidatinnen und Kandidaten, die während der Schuljahre 2020/21 und 2021/22 ihr letztes Studienjahr absolvieren, findet das bisherige Recht Anwendung.
+
+<sup>2</sup> Die Wiederholung der Abschlussprüfungen findet letztmals im Jahr 2023 nach bisherigem Recht statt.
+
 ###### Art. 39 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Das Reglement vom 17. Januar 1989 über das Mittelschuldiplom der Kantonalen Diplommittelschule (SGF 412.4.22) wird aufgehoben.
@@ -359,6 +321,104 @@ beschliesst:
 ###### Art. 40 Inkrafttreten
 
 <sup>1</sup> Dieses Reglement wird rückwirkend auf den 1. März 2008 in Kraft gesetzt.
+
+# A1 ANHANG 1 – Unterrichtsfächer für die Erlangung des Fachmittelschulausweises im 3. Jahr (Art. 18)
+
+###### Art. A1-1 Berufsfeld GESUNDHEIT
+
+<sup>1</sup> Die Fächer und die integrierten Fächer für das Berufsfeld Gesundheit, die für den Fachmittelschulausweis im 3. Jahr zählen, sind:
+
+| Unterrichtsfächer | Schriftliche Prüfung | Mündliche Prüfung | Note im letzten Unterrichtsjahr |
+|---|---|---|---|
+| Erste Landessprache | x | x | x |
+| Zweite Landessprache | x | x | x |
+| Englisch | x | x | x |
+| Mathematik | x | x | x |
+| Biologie |  | x | x |
+| Chemie | x |  | x |
+| Physik |  |  | x |
+| Informatik |  |  | x |
+| Geografie\* |  |  | x |
+| Geschichte\* |  | x | x |
+| Psychologie\*\* |  |  | x |
+| Philosophie\*\* |  |  | x |
+| Soziologie\*\* |  |  | x |
+| Bildnerisches Gestalten |  |  | x |
+| Sport |  |  | 0 |
+| Selbstständige Arbeit |  |  | x |
+
+\* Geografie und Geschichte sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+\*\* Psychologie, Philosophie und Soziologie sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+###### Art. A1-2 Berufsfeld SOZIALE ARBEIT
+
+<sup>1</sup> Die Fächer und die integrierten Fächer für das Berufsfeld Soziale Arbeit, die für den Fachmittelschulausweis im 3. Jahr zählen, sind:
+
+| Unterrichtsfächer | Schriftliche Prüfung | Mündliche Prüfung | Note im letzten Unterrichtsjahr |
+|---|---|---|---|
+| Erste Landessprache | x | x | x |
+| Zweite Landessprache | x | x | x |
+| Englisch | x | x | x |
+| Mathematik | x | x | x |
+| Biologie\* |  |  | x |
+| Chemie\* |  |  | x |
+| Physik\*\* |  |  | x |
+| Informatik\*\* |  |  | x |
+| Geografie\*\*\* |  |  | x |
+| Geschichte\*\*\* |  | x | x |
+| Wirtschaft und Recht |  | x | x |
+| Psychologie | x |  | x |
+| Philosophie\*\*\*\* |  |  | x |
+| Soziologie\*\*\*\* |  |  | x |
+| Bildnerisches Gestalten\*\*\*\*\* |  |  | x |
+| Musik\*\*\*\*\* |  |  | x |
+| Theater\*\*\*\*\* |  |  | x |
+| Sport |  |  | 0 |
+| Selbstständige Arbeit |  |  | x |
+
+\* Biologie und Chemie sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+\*\* Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+\*\*\* Geografie und Geschichte sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+\*\*\*\* Philosophie und Soziologie sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+\*\*\*\*\* Bildnerisches Gestalten, Musik und Theater sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+###### Art. A1-3 Berufsfeld PÄDAGOGIK
+
+<sup>1</sup> Die Fächer und die integrierten Fächer für das Berufsfeld Pädagogik, die für den Fachmittelschulausweis im 3. Jahr zählen, sind:
+
+| Unterrichtsfächer | Schriftliche Prüfung | Mündliche Prüfung | Note im letzten Unterrichtsjahr |
+|---|---|---|---|
+| Erste Landessprache | x | x | x |
+| Zweite Landessprache | x | x | x |
+| Englisch | x | x | x |
+| Mathematik | x | x | x |
+| Biologie\* |  |  | x |
+| Chemie\* |  |  | x |
+| Physik\*\* |  |  | x |
+| Informatik\*\* |  |  | x |
+| Geografie |  |  | x |
+| Geschichte |  | x | x |
+| Psychologie | x |  | x |
+| Philosophie\*\*\* |  |  | x |
+| Soziologie\*\*\* |  |  | x |
+| Bildnerisches Gestalten\*\*\*\* |  |  | x |
+| Musik\*\*\*\* |  | x | x |
+| Theater\*\*\*\* |  |  | x |
+| Sport |  |  | 0 |
+| Selbstständige Arbeit |  |  | x |
+
+\* Biologie und Chemie sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+\*\* Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+\*\*\* Philosophie und Soziologie sind integrierte Fächer und ergeben eine gemeinsame Note.
+
+\*\*\*\* Bildnerisches Gestalten, Musik und Theater sind integrierte Fächer und ergeben eine gemeinsame Note.
 
 2008_060
 
@@ -368,10 +428,104 @@ beschliesst:
 |---|---|---|---|---|
 | 10.06.2008 | Erlass | Grunderlass | 01.03.2008 | 2008_060 |
 | 03.11.2008 | Art. 38 | geändert | 01.01.2009 | 2008_123 |
+| 07.01.2020 | Art. 1 Abs. 2 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 2 | Titel geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 2 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 2 Abs. 2, b) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 2 Abs. 2, c) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 3 Abs. 1, a) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 4 Abs. 2 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 5 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 8 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 9 Abs. 1, a) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 11 Abs. 1, b) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 11 Abs. 1, d) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 11 Abs. 1, e) | eingefügt | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 13 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 1, a) | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 1, b) | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 1, c) | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 1, d) | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 1, e) | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 1, f) | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 2 | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 3 | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 18 Abs. 4 | eingefügt | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 19 | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 20 | aufgehoben | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 21 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 24 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 24 Abs. 6 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 24 Abs. 8 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, b) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, c) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, d) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, e) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, f) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, g) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, h) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, i) | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, j) | eingefügt | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 33 Abs. 1, k) | eingefügt | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 36 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 37 Abs. 1 | geändert | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. 38a | eingefügt | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Abschnitt A1 | eingefügt | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. A1-1 | eingefügt | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. A1-2 | eingefügt | 01.08.2020 | 2020_004 |
+| 07.01.2020 | Art. A1-3 | eingefügt | 01.08.2020 | 2020_004 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.06.2008 | 01.03.2008 | 2008_060 |
+| Art. 1 Abs. 2 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 | Titel geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 Abs. 2, b) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 Abs. 2, c) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 3 Abs. 1, a) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 4 Abs. 2 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 5 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 8 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 9 Abs. 1, a) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 11 Abs. 1, b) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 11 Abs. 1, d) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 11 Abs. 1, e) | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 13 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 1, a) | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 1, b) | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 1, c) | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 1, d) | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 1, e) | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 1, f) | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 2 | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 3 | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 18 Abs. 4 | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 19 | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 20 | aufgehoben | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 21 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 24 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 24 Abs. 6 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 24 Abs. 8 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, b) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, c) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, d) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, e) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, f) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, g) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, h) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, i) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, j) | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, k) | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 36 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 37 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 38 | geändert | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 38a | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Abschnitt A1 | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. A1-1 | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. A1-2 | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. A1-3 | eingefügt | 07.01.2020 | 01.08.2020 | 2020_004 |
