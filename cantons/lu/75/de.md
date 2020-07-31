@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/184713/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. August 2019)
+vom 17. Juni 2005 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35, 38 und 81 Absatz 1 des Personalgesetzes vom
@@ -446,6 +446,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 
@@ -488,8 +490,10 @@ Beschlussdatum
 23.02.2016
 14.04.2016
 15.01.2019
+10.03.2020
 04.12.2012
 19.09.2017
+10.03.2020
 
 Inkrafttreten
 01.08.2006
@@ -530,8 +534,10 @@ Inkrafttreten
 01.08.2016
 12.06.2016
 01.08.2019
+01.08.2020
 01.08.2015
 01.10.2017
+01.08.2020
 
 Änderung
 Erstfassung
@@ -568,6 +574,8 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -614,8 +622,10 @@ G 2015 18
 G 2016 9
 G 2016 113
 G 2019-003
+G 2020-017
 G 2012 382
 G 2017-096
+G 2020-017
 
 Nr. 75
 
@@ -663,6 +673,8 @@ Beschlussdatum
 20.11.2018
 15.01.2019
 15.01.2019
+10.03.2020
+10.03.2020
 
 Inkrafttreten
 01.08.2006
@@ -705,6 +717,8 @@ Inkrafttreten
 01.01.2019
 01.08.2019
 01.08.2019
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -747,6 +761,8 @@ Titel 2a
 § 2 Abs. 1, h.
 § 6 Abs. 8
 Anhang 1
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -788,6 +804,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -831,12 +849,14 @@ G 2018-036
 G 2018-073
 G 2019-003
 G 2019-003
+G 2020-017
+G 2020-017
 
 Nr. 75-A1
 
 1
 Anhang 1
-(Stand 01.08.2019)
+(Stand 01.08.2020)
 
 Umschreibung der Funktionen
 1.
@@ -1082,6 +1102,11 @@ Projekten)
 – Entwickeln und Evaluieren der eigenen Musikschule
 – Evaluieren der eigenen Tätigkeit
 – Sichweiterbilden in allen Tätigkeitsbereichen (inkl. Sichern der eigenen Fachkompetenz)
+Zusätzliche Aufgaben bei Instrumental- und Sologesangsunterricht von Lernenden an
+Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick
+auf die Musikmatura
+– Erteilen von Zeugnisnoten
+– Mitarbeiten und Examinieren bei Abschluss- und Maturitätsprüfungen
 Fachkompetenz:
 –
 
@@ -1505,28 +1530,8 @@ und
 berufspädagogische Bildung
 24.
 
-Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien und
-Fachmittelschulen
+aufgehoben
 
-Funktionsgruppe C/D; Lohnklasse 21
-Aufgaben:
-Unterrichten in den Fächern Instrumentalunterricht und Sologesang
-– Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
-(inkl. persönliches Üben)
-– Beraten und Begleiten der Lernenden
-– Beurteilen der Lernenden
-– Zusammenarbeiten mit Erziehungsberechtigten und Fachstellen
-– Mitarbeiten und Examinieren bei Diplom- und Maturitätsprüfungen
-– Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
-– Entwickeln und Evaluieren der Schule
-– Evaluieren der eigenen Tätigkeit
-– Sichweiterbilden in allen Tätigkeitsbereichen
-Fachkompetenz:
-–
-
-Master of Arts in Musikpädagogik oder andere gleichwertige Ausbildung
-
-Nr. 75-A1
 25.
 
 Lehrperson für Instrumentalunterricht und Sologesang an Tertiärschulen
@@ -1548,7 +1553,11 @@ Fachkompetenz:
 – Master of Arts in Musikpädagogik oder andere gleichwertige Ausbildung
 und
 – erwachsenendidaktische oder hochschuldidaktische Qualifikationen
+
+Nr. 75-A1
 26.
+
+17
 
 Lehrperson an Tertiärschulen im Nichthochschulbereich
 
@@ -1564,13 +1573,6 @@ Unterrichten und Führen von Erwachsenen mit Sekundarstufe-II-Abschluss
 – Entwickeln und Evaluieren der eigenen Schule
 – Evaluieren der eigenen Tätigkeit
 – Sichweiterbilden in allen Tätigkeitsbereichen
-
-17
-
-18
-
-Nr. 75-A1
-
 Fachkompetenz:
 –
 
@@ -1597,11 +1599,19 @@ der Wirtschaft
 – Mitwirken bei der Planung, der Entwicklung und der Evaluation der eigenen
 Bildungsinstitution (Mitarbeit in Projekten innerhalb der Institution)
 – Evaluieren der eigenen Tätigkeit im Rahmen des FH-Evaluationssystems
-– Betreiben anwendungsorientierter Forschung und Entwicklung, Wissens- und
+
+18
+–
+–
+–
+
+Nr. 75-A1
+Betreiben anwendungsorientierter Forschung und Entwicklung, Wissens- und
 Technologietransfers sowie Erbringen von Dienstleistungen gemäss persönlichem
 Leistungsauftrag
-– Führen der zugeordneten Mitarbeiterinnen und Mitarbeiter
-– Sichweiterbilden in allen Tätigkeitsbereichen
+Führen der zugeordneten Mitarbeiterinnen und Mitarbeiter
+Sichweiterbilden in allen Tätigkeitsbereichen
+
 Fachkompetenz:
 –
 
@@ -1613,11 +1623,7 @@ und
 und
 – mehrjährige Berufserfahrung in den richtungsspezifischen Fächern oder
 Forschungserfahrung
-
-Nr. 75-A1
 28.
-
-19
 
 Schulleiterin/Schulleiter
 
@@ -1635,6 +1641,8 @@ und
 Bei der Einreihung werden die Schulstufe, die Grösse der zu leitenden Schule, die Komplexität der Aufgaben und das Schulleitungsmodell berücksichtigt.
 Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums, wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss
 Einreihung als Schulleiterin oder Schulleiter besoldet.
+
+Nr. 75-A1
 29. Lehrperson im Weiterbildungsbereich
 Lohnklassen 13–26, individuelle Festlegung in der Kompetenz der Dienststelle
 Aufgaben:
@@ -1651,17 +1659,24 @@ Fachkompetenz:
 
 abhängig vom Unterrichtsfach und -niveau des Kurses/Lehrganges
 
+19
+
 Nr. 75-A2
 
 1
 Anhang 2
-(Stand 01.10.2017)
+(Stand 01.08.2020)
 
 Funktionszulagen und besondere Entschädigungen
-A. Volksschulen
-Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter:
+A. Volksschulen und Musikschulen
+1. Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter:
 Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht
 zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
+2. Kurzzeit-Stellvertretungen:
+Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt
+der Lohn für den Unterricht am Kindergarten und in der Primarschule 70 Franken, an
+der Musikschule 60 Franken und an der Sekundarschule 85 Franken pro Lektion. Diese
+Ansätze entsprechen dem Stand im Jahr 2020. Sie erhöhen sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige Umrechnung in Zeitgutschriften.
 
 B. Kantonale Schulen
 1. Die Funktionszulagen betragen für:
@@ -1681,16 +1696,16 @@ im Rahmen der gewährten generellen Lohnanpassungen.
 2. Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter:
 Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht
 zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
-3. Kurzzeit-Stellvertretungen:
-Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt
-der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er
-erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle
-Personal regelt die allfällige Umrechnung in Zeitgutschriften.
 
 2
 
 Nr. 75-A2
 
+3. Kurzzeit-Stellvertretungen:
+Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt
+der Lohn 100 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2020.
+Er erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle
+Personal regelt die allfällige Umrechnung in Zeitgutschriften.
 4. Freikurse Sekundarstufe II:
 Für Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser
 Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der gewährten
