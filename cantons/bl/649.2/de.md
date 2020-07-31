@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "649.2"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/188597/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/207089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1953"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 19. August 2008 (Stand 1. August 2011)
+Vom 19. August 2008 (Stand 1. August 2020)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
@@ -85,16 +85,17 @@ der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
 Art. 5
 Voraussetzungen für die Beitragsleistung
 1
-Die Leistung von Kantonsbeiträgen gemäss Anhang I1) für den ausserkantonalen Schulbesuch setzt die Erteilung einer Bewilligung durch den Wohnsitzkanton voraus.
+Die Leistung von Kantonsbeiträgen gemäss Anhang I für den ausserkantonalen Schulbesuch setzt die Erteilung einer Bewilligung durch den Wohnsitzkanton voraus.
 2
 Der Wohnsitzkanton kann eine Bewilligung aus geographischen oder anderen
 wichtigen Gründen erteilen.
 3
 Die ausserkantonalen Auszubildenden auf der Sekundarstufe II und der Tertiärstufe werden vom Standortkanton nur aufgenommen, sofern sie die Aufnahmebestimmungen des Standort- und des Wohnsitzkantons erfüllen.
-
-1) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
-den jeweiligen Schuljahren eingesehen werden.
-
+Art. 6
+Liste der beitragsberechtigten Schulen
+1
+Als Anhang II zu diesem Abkommen wird die Liste der beitragsberechtigten
+Schulen und Ausbildungsgänge geführt.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0189
@@ -103,12 +104,8 @@ GS 37.0189
 
 649.2
 
-Art. 6
-Liste der beitragsberechtigten Schulen
-1
-Als Anhang II2) zu diesem Abkommen wird die Liste der beitragsberechtigten
-Schulen und Ausbildungsgänge geführt.
 2
+
 Die Konferenz der Abkommenskantone entscheidet auf Antrag des Standortkantons über die Aufnahme öffentlicher und privater, subventionierter Schulen
 in die Liste der beitragsberechtigten Schulen; der entsendende Kanton entscheidet über die Leistung von Kantonsbeiträgen. Allfällige Einschränkungen
 werden mit einem Code vereinbart.
@@ -123,7 +120,8 @@ Festsetzung der Kantonsbeiträge
 1
 Die Kantonsbeiträge werden in Form von Pauschalbeiträgen, abgestuft nach
 Schulstufe und Ausbildungsgang, pro Auszubildenden und Jahr, für die Dauer
-von 2 Jahren festgelegt (vgl. Anhang I3)). Sie sind jeweils für ein volles Semester geschuldet.
+von 2 Jahren festgelegt (vgl. Anhang I). Sie sind jeweils für ein volles Semester
+geschuldet.
 2
 Massgebend für die Festlegung der Kantonsbeiträge sind die durchschnittlichen gewichteten Netto-Ausbildungskosten, d.h. die Betriebs- und die Infrastrukturkosten (inkl. Zins- und Kapitalkosten), abzüglich allfälliger Schul- bzw.
 Kurs- und Studiengebühren sowie Beiträge Dritter.
@@ -134,11 +132,11 @@ Nicht beitragsberechtigte Auszubildende
 1
 Auszubildende sowie Anwärterinnen und Anwärter aus Nichtabkommenskantonen oder aus Kantonen, welche ein Angebot gemäss Liste der beitragsberechtigten Schulen belegen, das vom Wohnsitzkanton nicht als beitragsberechtigt anerkannt worden ist, haben keinen Anspruch auf Gleichbehandlung. Sie
 können zu einem Ausbildungsgang zugelassen werden, wenn die Auszubildenden aus den Abkommenskantonen, die das Angebot als beitragsberechtigt anerkennen, Aufnahme gefunden haben und die Finanzierung geregelt ist.
-
-2) Anhang II kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
-den jeweiligen Schuljahren eingesehen werden. Er ist aufgeteilt in Codeliste und nach Kantonen geordneten Listen.
-3) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
-den jeweiligen Schuljahren eingesehen werden.
+2
+Auszubildenden aus Nichtabkommenskantonen oder aus Kantonen, welche
+ein Angebot belegen, das vom Wohnsitzkanton in der Liste der beitragsberechtigten Schulen nicht als beitragsberechtigt anerkannt worden ist, wird neben
+den Schul- bzw. Kurs- und Studiengebühren ein Schulgeld auferlegt, welches
+mindestens der Abgeltung gemäss Anhang I zu diesem Abkommen entspricht.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -148,12 +146,6 @@ GS 37.0189
 
 649.2
 
-2
-
-Auszubildenden aus Nichtabkommenskantonen oder aus Kantonen, welche
-ein Angebot belegen, das vom Wohnsitzkanton in der Liste der beitragsberechtigten Schulen nicht als beitragsberechtigt anerkannt worden ist, wird neben
-den Schul- bzw. Kurs- und Studiengebühren ein Schulgeld auferlegt, welches
-mindestens der Abgeltung gemäss Anhang I 2) zu diesem Abkommen entspricht.
 Art. 9
 Wohnsitzwechsel von Auszubildenden
 1
@@ -161,7 +153,7 @@ Verlegen die Eltern ihren zivilrechtlichen Wohnsitz in einen anderen Abkommenska
 2 Jahren.
 2
 Bei Auszubildenden, die vom Bund nicht anerkannte tertiäre Bildungsgänge
-besuchen, gilt der zum Zeitpunkt des Ausbildungsbeginns gemäss Artikel 4
+besuchen, gilt der zum Zeitpunkt des Ausbildungsbeginns gemäss Art. 4
 massgebende Wohnsitz für die ganze Ausbildungsdauer.
 
 4 Vollzug
@@ -180,18 +172,6 @@ Stichdaten für die Ermittlung der Auszubildenden aus den Abkommenskantonen und 
 Der Standortkanton regelt die Zuständigkeit für die Rechnungsstellung an die
 Abkommenskantone. Die Rechnungsstellung erfolgt semesterweise am
 15. November und am 15. Mai. Die Rechnung ist innert 60 Tagen zu begleichen.
-
-2) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
-den jeweiligen Schuljahren eingesehen werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0189
-
-5
-
-649.2
-
 Art. 12 Konferenz der Abkommenskantone
 1
 Die Konferenz der Abkommenskantone setzt sich aus je 1 Vertretung der
@@ -201,19 +181,30 @@ Ihr obliegen die folgenden Aufgaben:
 a.
 die Revision (Aufnahme bzw. Streichung von Schulen/Ausbildungsgängen) der Liste der beitragsberechtigten Schulen;
 b.
-die Festlegung der Kantonsbeiträge für eine jeweilige Dauer von 2
-Jahren;
+die Festlegung der Kantonsbeiträge für eine jeweilige Dauer von
+2 Jahren;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0189
+
+5
+
+649.2
+
 c.
-die Behandlung der von der vorberatenden Kommission (Sekretärenkommission) in Bezug auf dieses Abkommen z.H. der Konferenz der Abkommenskantone vorbereiteten Geschäfte;
+
+die Behandlung der von der vorberatenden Kommission (Sekretärenkommission) in Bezug auf dieses Abkommen zuhanden der Konferenz der
+Abkommenskantone vorbereiteten Geschäfte;
 d.
 die Abnahme der Berichterstattung der Kommission zum Vollzug des Abkommens;
 e.
-die Wahl der/s Vorsitzenden der Kommission zum Vollzug des Abkommens;
+die Wahl des/r Vorsitzenden der Kommission zum Vollzug des Abkommens;
 f.
 die Zustimmung zur Revision des Abkommens zu erteilen.
 3
-Entscheide im Sinne von Absatz 2 erfordern die Zustimmung der Mehrheit
-der Mitglieder der Konferenz der Abkommenskantone.
+Entscheide im Sinne von Abs. 2 erfordern die Zustimmung der Mehrheit der
+Mitglieder der Konferenz der Abkommenskantone.
 4
 Sie bestimmt die Geschäftsstelle und wählt die begleitende Kommission zum
 Vollzug des Abkommens.
@@ -231,12 +222,27 @@ a.
 Vorschläge für die Anpassung und Weiterentwicklung des Abkommens
 ausarbeiten (Initialfunktion);
 b.
-gegenseitiger Austausch von Erfahrungen und praktische interkantonale
+Gegenseitiger Austausch von Erfahrungen und praktische interkantonale
 Kooperation bei der kantonalen Aufgabenerfüllung (Kooperationsfunktion);
 c.
 Erarbeitung von Stellungnahmen (Begutachterfunktion);
 d.
 die Antragstellung zur Revision der Liste der beitragsberechtigten Schulen;
+e.
+die Antragstellung zur Überprüfung und allfälligen Anpassung der
+Kantonsbeiträge;
+f.
+die regelmässige Durchführung von Kostenerhebungen;
+g.
+die periodengerechte Aufgabenplanung;
+h.
+Koordinationsaufgaben;
+i.
+die Regelung von Verfahrensfragen;
+j.
+die Erstellung von Richtlinien zum RSA 2009;
+k.
+weitere Vollzugsaufgaben.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -245,24 +251,6 @@ GS 37.0189
 6
 
 649.2
-
-e.
-
-die Antragstellung zur Überprüfung und allfälligen Anpassung der
-Kantonsbeiträge;
-die regelmässige Durchführung von Kostenerhebungen;
-die periodengerechte Aufgabenplanung;
-Koordinationsaufgaben;
-die Regelung von Verfahrensfragen;
-die Erstellung von Richtlinien zum RSA 2009;
-weitere Vollzugsaufgaben.
-
-f.
-g.
-h.
-i.
-j.
-k.
 
 Art. 15 Schiedsinstanz
 1
@@ -286,11 +274,18 @@ Dieses Abkommen tritt durch Beschluss der Konferenz der Abkommenskantone auf Beg
 Bedingung für das Inkrafttreten ist, dass mindestens 5 Kantone den Beitritt
 zum RSA 2009 erklärt haben.
 3
-Das Regionale Schulabkommen (RSA 2000)1) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft,
+Das Regionale Schulabkommen (RSA 2000) 1) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft,
 Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich wird mit der Liste
 der beitragsberechtigten Schulen vom 1. August 2008 auf den Zeitpunkt des
 Inkrafttretens2) des neuen Abkommens durch Beschluss der Konferenz der Abkommenskantone aufgehoben.
-
+Art. 18 Kündigung
+1
+Das Abkommen kann unter Einhaltung einer Frist von zwei Jahren jeweils auf
+den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach 5 Beitrittsjahren.
+Art. 19 Weiterdauer der Verpflichtungen
+1
+Kündigt ein Kanton das Abkommen oder streicht er die Zahlungsbereitschaft
+für einen Ausbildungsgang, bleiben seine Verpflichtungen aus diesem Abkommen für die zum Zeitpunkt des Austritts eingeschriebenen Auszubildenden weiter bestehen. In gleicher Weise bleibt der Anspruch auf Gleichstellung erhalten.
 1) GS 34.240
 2) In Kraft seit 1. August 2009.
 
@@ -302,36 +297,21 @@ GS 37.0189
 
 649.2
 
-Art. 18 Kündigung
-1
-Das Abkommen kann unter Einhaltung einer Frist von 2 Jahren jeweils auf
-den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach 5 Beitrittsjahren.
-Art. 19 Weiterdauer der Verpflichtungen
-1
-Kündigt ein Kanton das Abkommen oder streicht er die Zahlungsbereitschaft
-für einen Ausbildungsgang, bleiben seine Verpflichtungen aus diesem Abkommen für die zum Zeitpunkt des Austritts eingeschriebenen Auszubildenden weiter bestehen. In gleicher Weise bleibt der Anspruch auf Gleichstellung erhalten.
 Art. 20 Revision des Abkommens
 1
 Das Abkommen kann durch Mehrheitsbeschluss der Konferenz der Abkommenskantone revidiert werden.
 2
-Die Liste der beitragsberechtigten Schulen wird durch die Konferenz der Abkommenskantone alle 2 Jahre revidiert, erstmals frühestens per 1. August
-2011. Bei Bedarf kann die Liste der beitragsberechtigten Schulen auch nach
-1 Jahr revidiert werden, erstmals frühestens per 1. August 2010.
+Die Liste der beitragsberechtigten Schulen wird durch die Konferenz der Abkommenskantone alle 2 Jahre revidiert, erstmals frühestens per 1. August 2011. Bei Bedarf kann die Liste der beitragsberechtigten Schulen auch
+nach 1 Jahr revidiert werden, erstmals frühestens per 1. August 2010.
 3
-Die im Anhang I1) zu diesem Abkommen festgelegten Kantonsbeiträge werden alle 2 Jahre, erstmals auf den 1. August 2011 überprüft und durch Beschluss der Konferenz der Abkommenskantone angepasst. Massgebend sind
-die Berechnungsgrundsätze nach Artikel 7.
+Die im Anhang I zu diesem Abkommen festgelegten Kantonsbeiträge werden
+alle 2 Jahre, erstmals auf den 1. August 2011 überprüft und durch Beschluss
+der Konferenz der Abkommenskantone angepasst. Massgebend sind die Berechnungsgrundsätze nach Art. 7.
 Art. 21 Übergangsbestimmungen
 1
 Der zahlungspflichtige Wohnsitzkanton leistet die Kantonsbeiträge für seine
 Auszubildenden, die einen Ausbildungsgang gemäss RSA 2000 in einem Abkommenskanton belegen bis zum Abschluss der ordentlichen Ausbildung. In
 gleicher Weise bleibt der Anspruch auf Gleichstellung erhalten.
-
-Anhang I zum RSA 20092) *
-
-1) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
-den jeweiligen Schuljahren eingesehen werden.
-2) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
-den jeweiligen Schuljahren eingesehen werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -362,16 +342,6 @@ Erstfassung
 
 GS 37.0189
 
-20.05.2011
-
-01.08.2011
-
-Titel Anhang
-
-geändert
-
-GS 37.1111
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0189
@@ -401,16 +371,29 @@ Erstfassung
 
 GS 37.0189
 
-Titel Anhang
-
-20.05.2011
-
-01.08.2011
-
-geändert
-
-GS 37.1111
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0189
+
+1
+
+649.2
+
+Anhang I: Tarifliste Kantonsbeiträge RSA 2009
+
+Die Tariflisten der Kantonsbeiträge können auf der entsprechenden Webseite
+der NW EDK http://www.nwedk.ch/regionales-schulabkommen unter den dort
+am linken Rand aufgeführten RSA-Listen zu den entsprechenden Schuljahren
+eingesehen werden.
+
+1
+
+649.2
+
+Anhang II: Listen der beitragsberechtigten Schulen und
+Ausbildungslehrgänge der Kantone Aargau, BaselLandschaft, Basel-Stadt, Bern, Freiburg, Jura, Luzern,
+Solothurn, Wallis und Zürich RSA 2009
+
+Die Listen der beitragsberechtigten Schulen und Ausbildungslehrgänge können
+auf der entsprechenden Webseite der NW EDK http://www.nwedk.ch/regionales-schulabkommen unter den dort am linken Rand aufgeführten RSA-Listen zu
+den entsprechenden Schuljahren eingesehen werden.
