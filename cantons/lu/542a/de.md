@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2020-05-15"
-source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3574/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3622/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 15.05.2020)
+vom 29.06.2016 (Stand 01.08.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -141,7 +141,7 @@ beschliesst:
 
 <sup>1</sup> Im Rahmen integrierter Studiengänge können fächerübergreifend organisierte Studienprogramme belegt werden.
 
-<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
+<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet. \*
 
 ###### § 19 Sozialkompetenz und Informationskompetenz
 
@@ -171,7 +171,7 @@ beschliesst:
 
 <sup>1</sup> Im Rahmen integrierter Masterstudiengänge können fächerübergreifend organisierte Studienprogramme belegt werden.
 
-<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt.
+<sup>2</sup> Die spezifischen Studien-, Sprach- und Prüfungsanforderungen sind in Wegleitungen geregelt. Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet. \*
 
 ###### § 24 Spezialisierte Studiengänge
 
@@ -285,11 +285,15 @@ beschliesst:
 
 <sup>3</sup> Eine Wiederholung einer nicht bestandenen Seminarveranstaltung ist möglich, sofern diese zu einem späteren Zeitpunkt noch einmal angeboten wird. Falls sie nicht angeboten wird, kann sie durch eine äquivalente Seminarveranstaltung, d. h. im Sinne der jeweiligen Wegleitungen, ersetzt werden.
 
+<sup>4</sup> Bei integrierten Studiengängen gelten in der Regel die Regelungen derjenigen Fakultät, welche die Lehrveranstaltung anbietet. \*
+
 ###### § 35 Studienausschluss
 
 <sup>1</sup> Die Anzahl der Credits für Studienleistungen, die im Wiederholungsversuch nicht bestanden wurden oder aufgrund von Handlungen, die unter § 38 fallen, als nicht bestanden gewertet wurden, darf die Summe von 7 nicht übersteigen. Andernfalls erfolgt der endgültige Ausschluss aus der betreffenden Studienrichtung bzw. dem betreffenden Studiengang.
 
 <sup>2</sup> Weitere Gründe für einen Studienausschluss sind in den §§ 38 und 42 geregelt.
+
+<sup>3</sup> Bei interfakultären Studiengängen können abweichende Ausschlussregelungen in Wegleitungen festgelegt werden. \*
 
 ###### § 36 Unkorrektheiten bei Prüfungen
 
@@ -435,11 +439,21 @@ beschliesst:
   -  eine benotete Masterseminararbeit aus dem sozialwissenschaftlichen Schwerpunktmodul, zweifach gewichtet: 2/20
   -  Masterarbeit, zehnfach gewichtet: 10/20
   -  mündliche Masterprüfung, vierfach gewichtet: 4/20
-- d<sup>bis</sup>. \* Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich die Gesamtnote wie folgt:
-  -  eine benotete Masterseminararbeit im Modul Philosophie, zweifach gewichtet: 2/12
-  -  eine benotete Masterseminararbeit im Modul Politikwissenschaft, zweifach gewichtet: 2/12
-  -  zwei benotete Vorlesungsprüfungen im Modul Ökonomie, jeweils einfach gewichtet: 2/12
-  -  Masterarbeit sechsfach gewichtet: 6/12
+- d<sup>bis</sup>. \* Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich die Gesamtnote, je nach Wahl der Fächerkombination im Vertiefungsmodul und des gesetzten Schwerpunktes, wie folgt:
+  -  Philosophie und Politikwissenschaft (Variante 1 gemäss Wegleitung KSF)
+  -  zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/12
+  -  Masterarbeit, fünffach gewichtet: 5/12
+  -  Verteidigung der Masterarbeit, einfach gewichtet: 1/12
+  -  Philosophie oder Politikwissenschaft als Schwerpunktfach und Ökonomie (Varianten 2 und 3 gemäss Wegleitung KSF)
+  -  zwei benotete Masterseminararbeiten, jeweils einfach gewichtet: 2/12
+  -  alle an der Wirtschaftswissenschaftlichen Fakultät erbrachten benoteten Studienleistungen, nach Credits gewichteter Durchschnitt, vierfach gewichtet: 4/12
+  -  Masterarbeit, fünffach gewichtet: 5/12
+  -  Verteidigung der Masterarbeit, einfach gewichtet: 1/12
+  -  Ökonomie als Schwerpunktfach und Philosophie oder Politikwissenschaft (gemäss Wegleitung WF)
+  -  zwei benotete Masterseminararbeiten, jeweils einfach gewichtet: 2/12
+  -  alle an der Wirtschaftswissenschaftlichen Fakultät erbrachten benoteten Studienleistungen, nach Credits gewichteter Durchschnitt, sechsfach gewichtet: 6/12
+  -  schriftliche Masterarbeit, vierfach gewichtet: 4/12
+  -  …
 - d<sup>ter</sup>. \* Beim integrierten Studiengang Lucerne Master in Computational Social Sciences (LUMACSS) errechnet sich die Gesamtnote wie folgt:
   -  zwei benotete Masterseminararbeiten, jeweils dreifach gewichtet: 6/20
   -  Masterarbeit, zehnfach gewichtet: 10/20
@@ -525,6 +539,8 @@ G 2016 127
 |---|---|---|---|---|
 | Erlass | 29.06.2016 | 01.08.2016 | Erstfassung | G 2016 127 |
 | § 10 Abs. 4 | 11.05.2020 | 15.05.2020 | eingefügt | G 2020-036 |
+| § 18 Abs. 2 | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
+| § 23 Abs. 2 | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
 | § 27 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 30 Abs. 1, a. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 30 Abs. 1, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
@@ -534,6 +550,8 @@ G 2016 127
 | § 33 | 25.04.2018 | 01.05.2018 | Titel geändert | G 2018-031 |
 | § 33 Abs. 3 | 25.04.2018 | 01.05.2018 | eingefügt | G 2018-031 |
 | § 34 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 34 Abs. 4 | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 35 Abs. 3 | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
 | § 40 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 41 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 1, a., 4. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
@@ -544,6 +562,21 @@ G 2016 127
 | § 46 Abs. 2, c., 1. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 2, d., 2. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
 | § 46 Abs. 2, d<sup>bis</sup>. | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
+| § 46 Abs. 2, d<sup>bis</sup>. | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 1. | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 1.1. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 1.2. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 1.3. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 2. | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 2.1. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 2.2. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 2.3. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 2.4. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 3. | 06.07.2020 | 01.08.2020 | geändert | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 3.1. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 3.2. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 3.3. | 06.07.2020 | 01.08.2020 | eingefügt | G 2020-064 |
+| § 46 Abs. 2, d<sup>bis</sup>., 4. | 06.07.2020 | 01.08.2020 | aufgehoben | G 2020-064 |
 | § 46 Abs. 2, d<sup>ter</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 46 Abs. 2, e<sup>bis</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
 | § 46 Abs. 2, e<sup>ter</sup>. | 27.03.2019 | 01.08.2019 | eingefügt | G 2019-014 |
@@ -596,6 +629,25 @@ G 2016 127
 | 27.03.2019 | 01.08.2019 | § 53 Abs. 4<sup>bis</sup> | eingefügt | G 2019-014 |
 | 11.05.2020 | 15.05.2020 | § 10 Abs. 4 | eingefügt | G 2020-036 |
 | 11.05.2020 | 15.05.2020 | § 53 Abs. 4<sup>ter</sup> | eingefügt | G 2020-036 |
+| 06.07.2020 | 01.08.2020 | § 18 Abs. 2 | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 23 Abs. 2 | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 34 Abs. 4 | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 35 Abs. 3 | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>. | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 1. | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 1.1. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 1.2. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 1.3. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2. | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2.1. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2.2. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2.3. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 2.4. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3. | geändert | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3.1. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3.2. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 3.3. | eingefügt | G 2020-064 |
+| 06.07.2020 | 01.08.2020 | § 46 Abs. 2, d<sup>bis</sup>., 4. | aufgehoben | G 2020-064 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539c
