@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/129364/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/190862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23030"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Steuerzahlenden mit der absoluten Steuerkraft der jeweiligen Gruppe
 multipliziert; die Summe dieser Produkte wird durch die Summe der
 absoluten Steuerkraft der Gruppen geteilt. Massgebend ist die Formel 7 im Anhang zu dieser Verordnung.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 1
 
@@ -134,7 +134,7 @@ wirken.
 § 13. 1 Das ARE ermittelt die Fläche der Gemeinden (Gemeinde- ARE an Statisgebiet) und das Neigungsgebiet der Gemeinden gemäss §§ 24 und 25. tisches Amt
 2 Das ARE meldet die entsprechenden Werte bis 31. März dem Statistischen Amt.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 3
 
@@ -219,7 +219,7 @@ Schüler gemäss § 14 Abs. 1 lit. o.
 mittelfrist die Ausgleichsfaktoren gemäss § 16 Abs. 1 umgehend elektronisch auf seiner Website. Es gibt an, welche der Ausgleichsfaktoren
 strittig sind.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 5
 
@@ -284,7 +284,7 @@ Gemeinde.
 Abgeltung des demografischen Sonderlastenausgleichs einbezogen:
 a. Bildung, ohne Bildungswesen Übriges,
 b. Schulgesundheitsdienst,
-c. Jugend, Kinder- und Jugendheime, Kinderkrippen.
+c. Jugend, Kinder- und Jugendheime, Kindertagesstätten12.
 § 23. Nach Erhalt des Beitrags zahlt die politische Gemeinde den Zahlung
 Schulgemeinden den Beitrag unverzüglich aus.
 
@@ -303,7 +303,7 @@ des Bundesamtes für Landestopografie swisstopo unter Anwendung des
 geglätteten 25-Meter-Rasters.
 3 Massgebend ist die Formel 13 im Anhang zu dieser Verordnung.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 7
 
@@ -388,7 +388,7 @@ Beitrags
 3 Die endgültige Festlegung des Beitrags erfolgt bis spätestens Ende
 Oktober des Nachjahres.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 9
 
@@ -485,7 +485,7 @@ Vorjahres dem Gemeindeamt ein. Sie legen die Budgetentwürfe und Festlegung des
 Vorjahresrechnungen von politischer Gemeinde und Schulgemeinden Beitrags
 mit allen weiteren zur Prüfung erforderlichen Unterlagen bei.
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 11
 
@@ -583,9 +583,11 @@ Kraft seit 1. August 2017.
 Kraft seit 1. August 2017.
 11 Fassung gemäss RRB vom 29. August 2018 (OS 73, 395; ABl 2018-09-07). In
 Kraft seit 1. Januar 2019.
+12 Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 378; ABl 2020-06-05). In Kraft
+seit 1. August 2020.
 2
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 13
 
@@ -683,7 +685,7 @@ Ei;t–2
 SKAi;t–2
 SKRi;t–2
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 = SKAi;t–2 / Ei;t–2
 
@@ -756,7 +758,7 @@ Ni,35+;t–2
 
 Si;t–2
 
-1. 1. 19 - 103
+1. 10. 20 - 110
 
 = (Ni,35+,i,t–2 / ARi;t–2)
 
