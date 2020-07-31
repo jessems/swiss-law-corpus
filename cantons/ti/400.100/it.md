@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.100"
 title: "Legge della scuola"
 lang: "it"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/188626/it"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/192166/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21547"
 format: "pdf"
 ---
@@ -951,9 +951,9 @@ perequazione finanziaria intercomunale del 25 giugno 2002.
 2I contributi sono versati in tre rate nei mesi di febbraio, luglio e novembre di ogni anno.
 Riduzione lineare
 Art. 79c99 I contributi calcolati in base agli art. 79a e 79b sono ridotti linearmente di una quota fissa per
-tipo di contributo determinata annualmente dal Consiglio di Stato ritenuto che l’insieme delle quote fisse
-di riduzione corrisponde al 22% del totale del finanziamento cantonale delle scuole comunali prima della
-riduzione lineare.
+tipo di contributo determinata annualmente dal Consiglio di Stato, ritenuto che l’insieme delle quote fisse
+di riduzione corrisponde ad una percentuale degressiva, che parte dal 22% e scende progressivamente
+fino al 13% del totale del finanziamento cantonale delle scuole comunali prima della riduzione lineare.
 TITOLO IX100
 Insegnamento privato
 Libertà dell’insegnamento privato
@@ -971,7 +971,7 @@ Art. abrogati dalla L 4.2.1998; in vigore dal 1.9.1998 - BU 1998, 332.
 96 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
 97 Art. introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
 98 Art. introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
-99 Art. introdotto dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
+99 Art. modificato dalla L 22.9.2020; in vigore dal 1.8.2020 - BU 2020, 349; precedente modifica: BU 2016, 68.
 100 Titolo modificato dal DL 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 68.
 101 Nota marginale modificata dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
 102 Cpv. modificato dalla L 7.11.2011; in vigore dal 1.7.2015 - BU 2011, 651.
