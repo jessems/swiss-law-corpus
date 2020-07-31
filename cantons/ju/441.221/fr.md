@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "441.221"
 title: "Ordonnance concernant les bibliothèques et la promotion de la lecture publique"
 lang: "fr"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/46790/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8794"
 format: "pdf"
 ---
@@ -388,23 +388,19 @@ b) définition
 
 c) gestion
 
-Art. 26 1 La responsabilité des bibliothèques scolaires est assumée en
-principe par un membre du corps enseignant qui bénéficie d'une décharge
-d'enseignement pour autant qu'il satisfasse aux exigences de formation
-requises des bibliothécaires scolaires.
+Art. 2632) 1 La responsabilité des bibliothèques scolaires est assumée en
+principe par un membre du corps enseignant.
 
 Ces bibliothèques regroupent les ouvrages destinés aux maîtres et aux
 élèves. Elles comprennent à la fois des ouvrages documentaires destinés à
 illustrer ou à compléter le programme des diverses disciplines enseignées et
 des ouvrages relevant de la littérature pour la jeunesse.
 
-2 L'ampleur de la décharge d'enseignement est fixée par des directives du
+2 Le Département fixe, par voie de directives, les conditions auxquelles une
 
-Département.
-3 Ces directives fixent les conditions auxquelles une personne ne faisant pas
-
-partie du corps enseignant de l'établissement considéré peut assumer la
-responsabilité de la bibliothèque d'une école primaire ou secondaire.
+personne ne faisant pas partie du corps enseignant de l’établissement
+considéré peut assumer la responsabilité de la bibliothèque d’une école
+primaire ou secondaire.
 Subventions
 
 Art. 27 1 L'Etat subventionne les frais de construction, de transformation et
@@ -426,10 +422,6 @@ critères retenus pour les bibliothèques scolaires. Dans ce cas, les montants
 subventionnables sont déterminés en fonction du nombre de classes
 desservies et incluent la contre-valeur des décharges d'enseignement.
 
-8
-
-441.221
-
 Conditions
 d'octroi des
 subventions
@@ -437,6 +429,11 @@ subventions
 Art. 29 1 Les subventions de l'Etat aux bibliothèques scolaires ne sont
 accordées que dans la mesure où les directives du Département sont
 respectées.
+
+8
+
+441.221
+
 2 Ces directives portent notamment sur les techniques bibliothéconomiques,
 
 sur l'accès des élèves à la bibliothèque, sur l'acquisition et le renouvellement
@@ -485,16 +482,15 @@ les subventions dues au Bibliobus. Il peut verser des avances allant jusqu'à
 bouclement des comptes.9)18)
 2 Celui-ci requiert le préavis du délégué aux affaires culturelles.
 
-9
-
-441.221
-
 SECTION 4 : Procédure de subventionnement
 Subvention
 d'exploitation
 
 Art. 35 1 Les responsables des bibliothèques remplissent, à la fin de chaque
 année civile, la formule officielle pour requérir la subvention cantonale.
+9
+
+441.221
 2 Les pièces justificatives doivent être jointes à la formule officielle.
 3 Les demandes de subvention doivent être adressées jusqu'au 31 mars de
 
@@ -533,22 +529,27 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Pierre Boillat
 Le chancelier : Joseph Boinay
 
-10
-
-441.221
-
 1)
+2)
+3)
+
+4)
 
 RSJU 410.11
 RSJU 443.1
-3) Nouvelle dénomination selon le décret d'organisation du
-Gouvernement et de
+Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111)
-4) Nouvelle teneur selon le ch. I de l'ordonnance du 5 octobre 1999, en vigueur depuis le 1 er
-novembre 1999
-5) RSJU 410.316
-6) RSJU 410.316.1
+Nouvelle teneur selon le ch. I de l'ordonnance du 5 octobre 1999, en vigueur depuis le
+1er novembre 1999
+
+10
+
+441.221
+5)
+
+RSJU 410.316
+RSJU 410.316.1
 7) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991. Il a
 été tenu compte de cette modification dans toute la présente ordonnance (RSJU 172.111).
@@ -570,7 +571,7 @@ Gouvernement et de l’administration cantonale, en vigueur depuis le 1er janvie
 18) Nouvelle teneur selon le ch. l de l'ordonnance du 19 février 2008
 19) Introduit par le ch. l de l'ordonnance du 19 février 2008
 20) Nouvelle teneur selon le ch. XI de l'ordonnance du 29 mai 2012 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
 21) Nouvelle teneur selon le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le
 1er janvier 2015
 22) Abrogé par le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le 1 er janvier
@@ -578,9 +579,8 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 23) RSJU 621
 24) Nouvelle teneur selon le ch. I de l'ordonnance du 26 janvier 2016, en vigueur depuis le
 1er janvier 2016
-25) Nouvelle dénomination selon l'article 68, lettre a, du décret d’organisation
-du
-Gouvernement et de l’administration cantonale, en vigueur depuis le 1 er août 2012 (RSJU
+25) Nouvelle dénomination selon l'article 68, lettre a, du décret d’organisation du
+Gouvernement et de l’administration cantonale, en vigueur depuis le 1er août 2012 (RSJU
 172.111)
 26) Nouvelle teneur du préambule selon le ch. I de l'ordonnance du 23 août 2016, en vigueur
 depuis le 1er octobre 2016
@@ -592,7 +592,10 @@ depuis le 1er octobre 2016
 2016
 30) RSJU 173.11
 31) RSJU 172.356
-2)
+32) Nouvelle teneur selon l’article 34 de l’ordonnance du 22 juin 2020 concernant les
+allègements de programme accordés aux enseignants de la scolarité obligatoire, en
+vigueur depuis le 1er août 2020 (RSJU 410.252.3)
+6)
 
 11
 
