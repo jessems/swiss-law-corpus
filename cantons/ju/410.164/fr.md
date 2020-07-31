@@ -1,83 +1,69 @@
 ---
 jurisdiction: "JU"
 number: "410.164"
-title: "Arrêté fixant les indemnités de repas susceptibles d'être versées aux parents d'élèves des écoles primaires et secondaires"
+title: "Arrêté fixant les indemnités de repas versées aux parents d'élèves de la scolarité obligatoire"
 lang: "fr"
-version: "1994-10-24"
-source: "https://www.lexfind.ch/tolv/47341/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8891"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-410.164
+Arrêté fixant les indemnités de repas versées aux parents d'élèves de l'école obligatoire
 
-Arrêté
-fixant les indemnités de repas susceptibles d'être versées aux
-parents d'élèves des écoles primaires et secondaires
-du 24 octobre 1994
+du 22 juin 2020
 
-Le Département de l'Education,
-vu l'article 8, alinéa 2, de la loi scolaire du 20 décembre 1990 1),
-vu l'article 18, alinéa 2, de l'ordonnance scolaire du 29 juin 1993 2),
+Le Département de la formation, de la culture et des sports,
+
+vu l'article 18 de l'ordonnance scolaire du 29 juin 1993[^1],
+
 arrête :
-1 Les parents des élèves des écoles primaires et
-Article premier
-secondaires qui, du fait du régime des transports scolaires ou de
-l'organisation de leur horaire obligatoire d'enseignement, ne peuvent pas
-rejoindre leur domicile à midi en y disposant d'au moins trente minutes pour le
-repas ont droit à des indemnités pour les repas effectivement consommés en
-dehors du domicile.
-2 Le droit à l'indemnité est en principe déterminé en fonction des horaires des
 
-prestations de transport public entre le lieu de l'école et l'arrêt de transport
-public le plus proche du domicile de l'élève. Ce droit est toutefois admis
-lorsqu'une distance significative sépare l'arrêt de transport public de la
-demeure effective de l'élève.
-3 Pour les cercles scolaires gérant un restaurant scolaire, le versement de
+###### Article premier
 
-l'indemnité est en principe lié, selon des modalités convenues par le cercle
-scolaire, à la consommation des repas dans ledit restaurant.
-Art. 2 L'indemnité est fixée à six francs par repas pour tous les élèves.
-Art. 3 1 Les parents concernés présentent une demande sur un formulaire
-officiel.
-2 Les directeurs d'école procèdent aux contrôles nécessaires et adressent les
+<sup>1</sup> Les parents d'élèves de l'école obligatoire qui, du fait du régime des transports scolaires ou de l'organisation de leur horaire obligatoire d'enseignement, ne peuvent pas rejoindre leur domicile à midi en y disposant d'au moins trente minutes pour le repas ou pour lesquels la durée du trajet aller-retour entre l’école et le domicile dépasse le temps passé à domicile, ont droit à des indemnités pour les repas effectivement consommés en dehors du domicile.
 
-demandes au Service de l'enseignement.
-3
+<sup>2</sup> Le droit à l'indemnité est déterminé en fonction des horaires des transports publics entre l'école et l'arrêt le plus proche du domicile de l'élève. Ce droit est également admis lorsqu'une distance significative sépare l'arrêt de transport public du domicile effectif de l'élève.
 
-Le Service de l'enseignement statue sur la reconnaissance du droit à
-l'indemnité.
+<sup>3</sup> Pour les cercles scolaires gérant un restaurant scolaire, le versement de l'indemnité est lié à la consommation des repas dans ledit restaurant.
 
-1
+###### Art. 2
 
-410.164
-4 Les décisions du Service de l'enseignement sont aussitôt portées par les
+L’indemnité est fixée à :
 
-directeurs à la connaissance des parents concernés. Elles sont susceptibles
-d'opposition et de recours au sens du Code de procédure administrative 3).
-Art. 4 1 Les indemnités reconnues sont dues aux parents à la fin de chaque
-semestre sur la base du nombre de repas attestés.
-2
+- a) six francs par repas pour les élèves qui ne peuvent pas rentrer à domicile en y disposant d’au moins trente minutes;
+- b) quatre francs par repas pour les élèves pour lesquels la durée du trajet excède le temps passé à domicile.
 
-Les versements sont effectués sur proposition du directeur d'école par
-l'organe chargé des paiements du cercle scolaire.
-3
+###### Art. 3
 
-Les sommes ainsi versées ont valeur de prestations préalables de la
-commune concernée dans le cadre de la répartition des charges de l'année
-civile concernée.
-Art. 5 Le Service de l'enseignement émet les directives d'application et établit
-les formules administratives.
-Art. 6 1 Le présent arrêté entre en vigueur immédiatement.
-2 Il remplace et abroge l'arrêté du 27 septembre 1993 sur le même objet.
+<sup>1</sup> Les parents concernés présentent une demande sur le formulaire officiel.
 
-Delémont, le 24 octobre 1994
+<sup>2</sup> Les directeurs d'école procèdent aux contrôles nécessaires et adressent les demandes au Service de l'enseignement.
 
-AU NOM DU DEPARTEMENT DE L'EDUCATON
-La ministre : Odile Montavon
+<sup>3</sup> Le Service de l'enseignement valide et verse les indemnités aux organes chargés des paiements du cercle scolaire sur la base du nombre de repas attestés.
 
-1) RSJU 410.11
-2) RSJU 410.111
-3) RSJU 175.1
+<sup>4</sup> En cas de contestation, le Service de l’enseignement rend une décision quant au droit à l’indemnité.
 
-2
+###### Art. 4
+
+<sup>1</sup> L’organe chargé des paiements du cercle scolaire est responsable de la gestion de l’attribution des indemnités aux parents.
+
+<sup>2</sup> Les sommes ainsi versées ont valeur de prestations préalables de la commune concernée dans le cadre de la répartition des charges de l'année civile concernée.
+
+###### Art. 5
+
+Le Service de l'enseignement édicte les directives d'application et établit les formules administratives nécessaires.
+
+###### Art. 6
+
+L'arrêté du 15 janvier 2020 fixant les indemnités de repas versées aux parents d’élèves de l’école obligatoire ainsi que l’arrêté du 30 janvier 2020 reportant l’entrée en vigueur de l’arrêté du Département de la formation, de la culture et des sports fixant les indemnités de repas versées aux parents d’élèves de la scolarité obligatoire sont abrogés.
+
+###### Art. 7
+
+Le présent arrêté entre en vigueur le 1er août 2020.
+
+Delémont, le 22 juin 2020
+
+DEPARTEMENT DE LA FORMATION, DE LA CULTURE ET DES SPORTS Le ministre : Martial Courtet
+
+[^1]: RSJU 410.111
