@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.15"
 title: "Verordnung über den Mittagstisch an der Sekundarschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/642.15/versions/2724/show_as_json"
+version: "2020-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/642.15/versions/3745/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3794"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über den Mittagstisch an der Sekundarschule
 
-Vom 01.07.2008 (Stand 01.08.2017)
+Vom 01.07.2008 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie auf § 10 Abs. 3 und § 15 Bst. g des Bildungsgesetzes vom 6. Juni 2002[^2],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie auf das Bildungsgesetz vom 6. Juni 2002[^2],
 
 beschliesst:
 
@@ -66,6 +66,7 @@ beschliesst:
 - c. \* Sie nimmt in Bezug auf das Mittagtischpersonal befristete und unbefristete Anstellungen vor.
 - d. Sie kann innerhalb des Kostenrahmens der BKSD Leistungsvereinbarungen für den Mittagstisch mit Dritten abschliessen.
 - e. Sie beaufsichtigt das Mittagstischangebot.
+- f. \* Sie entscheidet über Anträge auf reduzierte Beiträge der Erziehungsberechtigten von Schülerinnen und Schülern mit unzumutbarem Schulweg oder aus schulorganisatorischen Gründen.
 
 <sup>2</sup> Das Schulsekretariat erledigt die administrativen Arbeiten im Zusammenhang mit dem Mittagstisch, insbesondere die An- und Abmeldungen, die Bedarfsabklärung für die Betreuungsplätze und die Rechnungsstellung, das Inkasso und die Buchhaltung.
 
@@ -117,6 +118,8 @@ beschliesst:
 
 <sup>3</sup> Die Erziehungsberechtigten bezahlen pro Kind und Tag für die Inanspruchnahme des Mittagstischs ohne Bezug des ordentlichen Mahlzeitenangebots CHF 6.– an die Betreuungskosten.
 
+<sup>3<sup>bis</sup></sup> Wo die Schülerinnen und Schüler aufgrund eines unzumutbaren Schulwegs oder aus schulorganisatorischen Gründen die Mittagsverpflegung nicht zu Hause einnehmen können, bezahlen die Erziehungsberechtigten auf Antrag an die Schulleitung für die Inanspruchnahme des Mittagstischangebots CHF 5.– für Schülerinnen und Schüler bis 13 Jahre bzw. CHF 7.50 für Schülerinnen und Schüler ab 14 Jahren an die Verpflegung. Die übrigen Kosten gehen zulasten des Schulträgers. \*
+
 <sup>4</sup> Die Schulleitung kann veranlassen, dass die Kosten für die Verpflegung durch die Leistungserbringer bei den Erziehungsberechtigten direkt in Rechnung gestellt werden. \*
 
 ###### § 15 Unentgeltliche Inanspruchnahme
@@ -151,6 +154,8 @@ GS 36.0718
 | 13.06.2017 | 01.08.2017 | § 14 Abs. 4 | geändert | GS 2017.034 |
 | 13.06.2017 | 01.08.2017 | § 15 Abs. 1 | aufgehoben | GS 2017.034 |
 | 13.06.2017 | 01.08.2017 | § 16 | aufgehoben | GS 2017.034 |
+| 15.09.2020 | 01.08.2020 | § 7 Abs. 1, Bst. f. | eingefügt | GS 2020.070 |
+| 15.09.2020 | 01.08.2020 | § 14 Abs. 3<sup>bis</sup> | eingefügt | GS 2020.070 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -166,7 +171,9 @@ GS 36.0718
 | § 5 | 13.06.2017 | 01.08.2017 | aufgehoben | GS 2017.034 |
 | § 6 Abs. 2 | 13.06.2017 | 01.08.2017 | aufgehoben | GS 2017.034 |
 | § 7 Abs. 1, Bst. c. | 13.06.2017 | 01.08.2017 | geändert | GS 2017.034 |
+| § 7 Abs. 1, Bst. f. | 15.09.2020 | 01.08.2020 | eingefügt | GS 2020.070 |
 | § 8 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
+| § 14 Abs. 3<sup>bis</sup> | 15.09.2020 | 01.08.2020 | eingefügt | GS 2020.070 |
 | § 14 Abs. 4 | 13.06.2017 | 01.08.2017 | geändert | GS 2017.034 |
 | § 15 Abs. 1 | 13.06.2017 | 01.08.2017 | aufgehoben | GS 2017.034 |
 | § 16 | 13.06.2017 | 01.08.2017 | aufgehoben | GS 2017.034 |
