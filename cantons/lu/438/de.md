@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/3514/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/3611/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.01.2020)
+vom 14.12.2004 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>2</sup> Die berufsfeldbezogenen Fächer richten sich nach dem Lehrplan im gewählten Berufsfeld. \*
 
-<sup>3</sup> Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken. \*
+<sup>3</sup> Für Lernende mit Berufsfeld Pädagogik oder Musik ist Instrumental- oder Sologesangsunterricht obligatorisch. Die Lernenden können von der Schulleitung verpflichtet werden, in einem Ensemble der Schule mitzuwirken. Der Unterricht wird in der Regel an der kommunalen Musikschule am Standort der Schule belegt. Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt 1030 Franken pro Schuljahr. \*
 
 <sup>4</sup> … \*
 
@@ -438,6 +438,7 @@ G 2004 612
 | § 6 Abs. 1 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 6 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 6 Abs. 3 | 07.06.2005 | 01.08.2005 | geändert | G 2005 129 |
+| § 6 Abs. 3 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | § 6 Abs. 4 | 12.11.2019 | 01.01.2020 | aufgehoben | G 2019-050 |
 | § 7 Abs. 2 | 05.06.2018 | 01.08.2018 | geändert | G 2018-037 |
 | § 10 | 02.07.2013 | 01.08.2013 | geändert | G 2013 296 |
@@ -647,6 +648,7 @@ G 2004 612
 | 12.11.2019 | 01.01.2020 | § 30 Abs. 3<sup>ter</sup> | eingefügt | G 2019-050 |
 | 12.11.2019 | 01.01.2020 | § 32 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2019-050 |
 | 12.11.2019 | 01.01.2020 | § 35a | eingefügt | G 2019-050 |
+| 10.03.2020 | 01.08.2020 | § 6 Abs. 3 | geändert | G 2020-017 |
 
 [^1]: SRL Nr. 430
 [^2]: vgl. www.edk.ch, Rechtssammlung der EDK, Nr. 4.2.1.2
