@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2019-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/5949/show_as_json"
+version: "2020-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/7198/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Mittelschulunterricht
 
 (MSG)
 
-vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2019)
+vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2020)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -295,7 +295,7 @@ beschliesst:
 
 ###### Art. 34 Aufnahme – Aufnahmeprüfung
 
-<sup>1</sup> In den Aufnahmebedingungen kann eine Prüfung vorgesehen werden.
+<sup>1</sup> In den Aufnahmebedingungen kann eine Prüfung vorgesehen werden, ausser für die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen.
 
 <sup>2</sup> Die Schülerin oder der Schüler legt eine Prüfung ab, wenn ihre oder seine in einem anderen Kanton, Land oder an einer Privatschule erlangte Vorbildung nicht als gleichwertig anerkannt wird.
 
@@ -744,14 +744,16 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 11.12.2018 | Erlass | Grunderlass | 01.08.2019 | 2018_121 |
+| 15.12.2020 | Art. 34 Abs. 1 | geändert | 01.08.2020 | 2020_191 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.12.2018 | 01.08.2019 | 2018_121 |
+| Art. 34 Abs. 1 | geändert | 15.12.2020 | 01.08.2020 | 2020_191 |
 
-[^1]: Heute: Direktion für Erziehung, Kultur und Sport.
+[^1]: Heute: Direktion für Bildung und kulturelle Angelegenheiten.
 [^2]: Heute: Amt für Unterricht der Sekundarstufe.
 [^3]: Heute: Direktion für Gesundheit und Soziales.
 [^4]: Heute: Amt für Berufsberatung und Erwachsenenbildung.

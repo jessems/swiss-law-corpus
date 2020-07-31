@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2019-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/5949/show_as_json"
+version: "2020-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.1/versions/7198/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'enseignement secondaire supérieur
 
 (LESS)
 
-du 11.12.2018 (version entrée en vigueur le 01.08.2019)
+du 11.12.2018 (version entrée en vigueur le 01.08.2020)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -295,7 +295,7 @@ Décrète:
 
 ###### Art. 34 Admission – Examen d'admission
 
-<sup>1</sup> Les conditions d'admission peuvent prévoir un examen.
+<sup>1</sup> Les conditions d'admission peuvent prévoir un examen, sauf pour la passerelle de la maturité professionnelle ou spécialisée aux hautes écoles universitaires.
 
 <sup>2</sup> L'élève admissible passe un examen si la formation préalable acquise dans un autre canton, dans un autre pays ou dans une école privée n'est pas considérée comme équivalente.
 
@@ -744,14 +744,16 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 11.12.2018 | Acte | acte de base | 01.08.2019 | 2018_121 |
+| 15.12.2020 | Art. 34 al. 1 | modifié | 01.08.2020 | 2020_191 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.12.2018 | 01.08.2019 | 2018_121 |
+| Art. 34 al. 1 | modifié | 15.12.2020 | 01.08.2020 | 2020_191 |
 
-[^1]: Actuellement: Direction de l'instruction publique, de la culture et du sport.
+[^1]: Actuellement: Direction de la formation et des affaires culturelles.
 [^2]: Actuellement: Service de l'enseignement secondaire du deuxième degré.
 [^3]: Actuellement: Direction de la santé et des affaires sociales.
 [^4]: Actuellement: Service de l'orientation professionnelle et de la formation des adultes.
