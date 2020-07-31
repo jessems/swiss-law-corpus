@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/53945/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung, VBV)
-vom 16. Dezember 2008 (Stand 1. Januar 2020)
+vom 16. Dezember 2008 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 37, 61a Absatz 4 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom 22. März 19991,
@@ -150,21 +150,28 @@ Beim integrierten Modell werden die Stammklassen niveauübergreifend geführt.
 …*
 
 § 3d *
-1
 
 Organisation der Niveaufächer in der Sekundarschule
-Die Niveaufächer werden in Jahrgangsgruppen geführt.
+Die Fächer Deutsch, Mathematik, Französisch und Englisch werden in Jahrgangsgruppen und in Niveaugruppen geführt (Niveaufächer). *
+1
 
+1bis
+
+Das Fach Deutsch oder das Fach Mathematik kann binnendifferenziert (niveauübergreifend) gemeinsam unterrichtet werden. *
 2
 
-Bei weniger als 6 Lernenden im Niveau A oder im Niveau B können die beiden Niveaus binnendifferenziert gemeinsam unterrichtet oder es kann die Lektionenzahl in den
-Niveaugruppen reduziert werden. *
+Bei weniger als 6 Lernenden im Niveau A oder im Niveau B können die Niveaufächer
+binnendifferenziert gemeinsam unterrichtet oder die Lektionenzahl kann in den beiden
+Niveaugruppen um je eine Lektion pro Niveaufach reduziert werden. Im Fach Englisch
+ist die Reduktion der Lektionenzahl nicht möglich. *
 2bis
 
-Die Niveaugruppen im Niveau C in den Fächern Englisch, Französisch und Mathematik werden immer separat geführt. Bei weniger als 6 Lernenden kann die Lektionenzahl um je eine pro Niveaufach reduziert werden. *
+Im Niveau C werden die Niveaugruppen in den Fächern Englisch und Französisch
+immer separat geführt. Bei weniger als 6 Lernenden kann die Lektionenzahl um je eine
+Lektion pro Niveaufach reduziert werden. Im Fach Englisch ist die Reduktion der Lektionenzahl nicht möglich. *
 3
 
-Deutsch kann auch bei mehr als 6 Lernenden binnendifferenziert unterrichtet werden.
+…*
 
 § 3e *
 
@@ -182,15 +189,15 @@ Für die Führung des kooperativen Modells werden in der Sekundarschule mindeste
 Für die Führung des integrierten Modells werden in der Sekundarschule mindestens 15
 Lernende pro Jahrgang benötigt.
 
+4
+
+Nr. 405
+
 § 4
 
 Schulkreise
 Der Gemeinderat legt auf Antrag der Bildungskommission die Schulkreise für die Kindergartenstufe und die Primarstufe fest. *
 1
-
-4
-
-Nr. 405
 
 § 5
 
@@ -951,8 +958,13 @@ Ingress
 § 3c Abs. 1
 § 3c Abs. 6
 § 3d
+§ 3d Abs. 1
+§ 3d Abs. 1bis
+§ 3d Abs. 2
 § 3d Abs. 2
 § 3d Abs. 2bis
+§ 3d Abs. 2bis
+§ 3d Abs. 3
 § 3e
 § 4 Abs. 1
 § 6 Abs. 1
@@ -989,11 +1001,6 @@ Ingress
 § 22c
 § 22c Abs. 1
 § 23
-§ 23a
-§ 23a Abs. 1
-§ 24 Abs. 1
-§ 24 Abs. 3
-§ 25 Abs. 1
 
 Beschlussdatum
 16.12.2008
@@ -1013,8 +1020,13 @@ Beschlussdatum
 24.05.2016
 24.05.2016
 24.05.2011
+07.04.2020
+07.04.2020
 05.03.2013
+07.04.2020
 01.05.2018
+07.04.2020
+07.04.2020
 24.05.2011
 24.05.2016
 24.05.2016
@@ -1051,11 +1063,6 @@ Beschlussdatum
 14.02.2017
 17.09.2019
 24.05.2016
-29.09.2009
-11.06.2019
-24.05.2016
-24.05.2016
-05.03.2013
 
 Inkrafttreten
 01.01.2009
@@ -1075,8 +1082,13 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2011
+01.08.2020
+01.08.2020
 01.04.2013
+01.08.2020
 01.08.2018
+01.08.2020
+01.08.2020
 01.08.2011
 01.08.2016
 01.08.2016
@@ -1113,11 +1125,6 @@ Inkrafttreten
 01.08.2017
 01.01.2020
 01.08.2016
-01.01.2010
-01.08.2019
-01.08.2016
-01.08.2016
-01.04.2013
 
 Änderung
 Erstfassung
@@ -1139,6 +1146,11 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -1175,11 +1187,6 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
 Fundstelle G
 G 2008 478
@@ -1199,8 +1206,13 @@ G 2011 162
 G 2016 83
 G 2016 83
 G 2011 162
+G 2020-029
+G 2020-029
 G 2013 59
+G 2020-029
 G 2018-029
+G 2020-029
+G 2020-029
 G 2011 162
 G 2016 83
 G 2016 83
@@ -1237,14 +1249,14 @@ G 2019-041
 G 2017-037
 G 2019-041
 G 2016 83
-G 2009 283
-G 2019-021
-G 2016 83
-G 2016 83
-G 2013 59
 
 Nr. 405
 Element
+§ 23a
+§ 23a Abs. 1
+§ 24 Abs. 1
+§ 24 Abs. 3
+§ 25 Abs. 1
 § 25 Abs. 1
 § 25 Abs. 3
 § 25 Abs. 3
@@ -1271,6 +1283,11 @@ Element
 
 17
 Beschlussdatum
+29.09.2009
+11.06.2019
+24.05.2016
+24.05.2016
+05.03.2013
 11.06.2019
 05.03.2013
 24.05.2016
@@ -1296,6 +1313,11 @@ Beschlussdatum
 24.05.2011
 
 Inkrafttreten
+01.01.2010
+01.08.2019
+01.08.2016
+01.08.2016
+01.04.2013
 01.08.2019
 01.04.2013
 01.08.2016
@@ -1321,6 +1343,11 @@ Inkrafttreten
 01.08.2011
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1346,6 +1373,11 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2009 283
+G 2019-021
+G 2016 83
+G 2016 83
+G 2013 59
 G 2019-021
 G 2013 59
 G 2016 83
@@ -1710,6 +1742,11 @@ Beschlussdatum
 17.09.2019
 17.09.2019
 17.09.2019
+07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
+07.04.2020
 
 19
 Inkrafttreten
@@ -1736,6 +1773,11 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 § 7 Abs. 3, a.
@@ -1761,6 +1803,11 @@ Ingress
 § 28b
 § 29a
 § 29b
+§ 3d Abs. 1
+§ 3d Abs. 1bis
+§ 3d Abs. 2
+§ 3d Abs. 2bis
+§ 3d Abs. 3
 
 Änderung
 eingefügt
@@ -1786,6 +1833,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2018-029
@@ -1811,3 +1863,8 @@ G 2019-041
 G 2019-041
 G 2019-041
 G 2019-041
+G 2020-029
+G 2020-029
+G 2020-029
+G 2020-029
+G 2020-029
