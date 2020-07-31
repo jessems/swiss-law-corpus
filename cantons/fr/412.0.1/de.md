@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/18805/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/220514/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
 
 412.0.1
 Gesetz über den Mittelschulunterricht (MSG)
-vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2019)
+vom 11.12.2018 (Fassung in Kraft getreten am 01.08.2020)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Bestimmungen der Bundesgesetzgebung über die Berufsbildung, welche die Handelsmittelschulen und die Berufsmaturität betreffen;
@@ -44,7 +44,7 @@ c) die Fachmittelschulausbildung;
 d) besondere Bildungsgänge, die auf den Eintritt in bestimmte Hochschulen vorbereiten.
 1)
 
-Heute: Direktion für Erziehung, Kultur und Sport.
+Heute: Direktion für Bildung und kulturelle Angelegenheiten.
 
 1
 
@@ -424,7 +424,7 @@ sofern dies den Interessen dieser Schule nicht zuwiderläuft.
 Art. 34
 Aufnahme – Aufnahmeprüfung
 1
-In den Aufnahmebedingungen kann eine Prüfung vorgesehen werden.
+In den Aufnahmebedingungen kann eine Prüfung vorgesehen werden, ausser für die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen.
 2
 Die Schülerin oder der Schüler legt eine Prüfung ab, wenn ihre oder seine in
 einem anderen Kanton, Land oder an einer Privatschule erlangte Vorbildung
@@ -450,7 +450,6 @@ gemeinsam mit einer Schülergruppe eine Anfrage oder einen Vorschlag zu
 unterbreiten.
 4
 Sie nehmen an der Qualitätsentwicklung und an den Projekten zur Schulentwicklung teil.
-
 9
 
 412.0.1
@@ -1136,29 +1135,39 @@ Mittelschulunterricht - G
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 11.12.2018
+15.12.2020
 
 Berührtes Element
 Erlass
+Art. 34 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.08.2019
 2018_121
+01.08.2020
+2020_191
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 34 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 11.12.2018
+15.12.2020
 
 24
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.08.2019
 2018_121
+01.08.2020
+2020_191

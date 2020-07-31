@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.1"
 title: "Gesetz über den Mittelschulunterricht"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/18805/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/220514/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4380"
 format: "pdf"
 ---
 
 412.0.1
 Loi sur l'enseignement secondaire supérieur (LESS)
-du 11.12.2018 (version entrée en vigueur le 01.08.2019)
+du 11.12.2018 (version entrée en vigueur le 01.08.2020)
 
 Le Grand Conseil du canton de Fribourg
 Vu les dispositions relatives aux écoles de commerce et à la maturité professionnelle contenues dans la législation fédérale sur la formation professionnelle;
@@ -44,7 +44,7 @@ d) des filières de formation spéciales préparant à l'entrée dans certaines
 hautes écoles.
 1)
 
-Actuellement: Direction de l'instruction publique, de la culture et du sport.
+Actuellement: Direction de la formation et des affaires culturelles.
 
 1
 
@@ -428,7 +428,7 @@ dans une autre école de ce degré, sauf si l'intérêt de celle-ci s'y oppose.
 Art. 34
 Admission – Examen d'admission
 1
-Les conditions d'admission peuvent prévoir un examen.
+Les conditions d'admission peuvent prévoir un examen, sauf pour la passerelle de la maturité professionnelle ou spécialisée aux hautes écoles universitaires.
 2
 L'élève admissible passe un examen si la formation préalable acquise dans
 un autre canton, dans un autre pays ou dans une école privée n'est pas considérée comme équivalente.
@@ -1098,12 +1098,6 @@ les écoles du degré secondaire supérieur.
 Pour remplir ses tâches, la Direction dispose du Service.
 2
 
-22
-
-412.0.1
-
-Enseignement secondaire supérieur - L
-
 12
 
 Dispositions finales
@@ -1135,7 +1129,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 5)
 
 Date d'entrée en vigueur: 1er août 2019 (ACE 28.01.2019).
 
-23
+22
 
 412.0.1
 
@@ -1146,38 +1140,48 @@ Adoption
 Elément touché
 
 11.12.2018
+15.12.2020
 
 Acte
+Art. 34 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.08.2019
+01.08.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.08.2019
+01.08.2020
 
 Source (ROF depuis 2002)
 
 2018_121
+2020_191
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 34 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 11.12.2018
+15.12.2020
 
-24
+23
 
 2018_121
+2020_191
