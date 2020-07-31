@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.123"
 title: "Verordnung über die Mittelschule"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/6514/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1738"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Mittelschule (Mittelschulverordnung)
-Vom 3. Juni 2015 (Stand 1. August 2019)
+Vom 3. Juni 2015 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -39,11 +39,6 @@ e)
 Kantonsschule Wohlen,
 f)
 Kantonsschule Zofingen.
-2 Die Mittelschulen führen folgende Schultypen:
-a)
-das Gymnasium an sämtlichen Kantonsschulen,
-b)
-die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und der Kantonsschule Baden,
 
 1)
 2)
@@ -59,8 +54,14 @@ AGS 2015/6-3
 1
 
 423.123
+2 Die Mittelschulen führen folgende Schultypen:
+
+a)
+b)
 c)
 
+das Gymnasium an sämtlichen Kantonsschulen,
+die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und der Kantonsschule Baden,
 die Fachmittelschule mit den Berufsfeldern Erziehung und Gestaltung, Gesundheit, Soziale Arbeit und Kommunikation sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung an der Neuen Kantonsschule Aarau und an der Kantonsschule Wettingen. An der Fachmittelschule Wohlen werden die vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme des Berufsfelds und des
 Fachmaturitätslehrgangs Kommunikation geführt.
 
@@ -68,8 +69,7 @@ Fachmaturitätslehrgangs Kommunikation geführt.
 Anhänge und Ressourcenzuteilung
 1 Die Anhänge regeln die Stundentafeln sowie die dazugehörigen Bestimmungen
 zum betrieblichen Praxisaufenthalt (Langzeitpraktikum) und die Lehrpläne.
-2
-Das Departement Bildung, Kultur und Sport (BKS) teilt den Schulen die verfügbaren Ressourcen gestützt auf die Stundentafeln im Rahmen des Globalbudgets zu.
+2 Das Departement Bildung, Kultur und Sport (BKS) teilt den Schulen die verfügbaren Ressourcen gestützt auf die Stundentafeln im Rahmen des Globalbudgets zu.
 3 Die Kantonsschulen können im Rahmen der bewilligten Kredite zweisprachige
 Maturitätslehrgänge mit International Baccalaureate (IB) Diploma Programme anbieten.
 
@@ -83,6 +83,11 @@ Unterrichtsbesuch
 1 Die Schülerinnen und Schüler sind verpflichtet, den Unterricht in den obligatorischen Fächern und in den gewählten Freifächern zu besuchen.
 2 Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
 dem Unterricht für obligatorisch erklären.
+
+2
+
+423.123
+
 § 4a * Angebote zur Begabtenförderung
 1 Die Mittelschulen bieten Schülerinnen und Schülern im Rahmen der Begabtenförderung die Möglichkeit, sich selbständig oder in kleinen Gruppen intensiv mit einem
 Fachgebiet auseinander zu setzen. Es handelt sich namentlich um folgende Angebote:
@@ -94,10 +99,6 @@ c)
 Teilnahme an Veranstaltungen der universitären Hochschulen.
 2 Leistungsfähigen und -willigen Schülerinnen und Schülern kann das Überspringen
 einer Klasse gestattet werden.
-
-2
-
-423.123
 § 4b * Teilnahmevoraussetzungen und Entscheid
 1 An den Angeboten der Begabtenförderung können Schülerinnen und Schüler teilnehmen,
 a)
@@ -122,9 +123,16 @@ Absenzen und Urlaub
 Schulordnung geregelt.
 § 7
 Schulfreie Tage
-1
-In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volksschule vom 27. Juni 2012 1) anwendbar.
+1 In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volksschule vom 27. Juni 2012 1) anwendbar.
 2 Die Schulleitung entscheidet über allfällige zusätzliche schulfreie Tage.
+
+1)
+
+SAR 421.313
+
+3
+
+423.123
 § 8
 Einhaltung der Schulordnung
 1 Die Schülerinnen und Schüler haben die Schulordnung zu befolgen.
@@ -139,17 +147,7 @@ im Übrigen durch die Abteilungslehrperson und die Schulleitung.
 Freiwilliger Austritt
 1 Der freiwillige Austritt einer Schülerin oder eines Schülers aus der Mittelschule im
 Lauf der Schulzeit ist der Schulleitung schriftlich mitzuteilen.
-
-1)
-
-SAR 421.313
-
-3
-
-423.123
-2 Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbe-
-
-suchs.
+2 Die Austretenden erhalten eine Bestätigung über die Art und Dauer ihres Schulbesuchs.
 § 10
 Schülerorganisation
 1 Die Schülerinnen und Schüler können eine Schülerorganisation bilden. Die Statuten bedürfen der Genehmigung durch die Schulleitung.
@@ -165,9 +163,12 @@ Schulleitung wenden.
 3.1. Allgemeines
 § 12
 Altersgrenze
-1 Schülerinnen und Schüler werden bis zum vollendeten 18. Altersjahr in eine
-1. Klasse einer Mittelschule aufgenommen.
+1 Schülerinnen und Schüler werden in der Regel bis zum vollendeten 18. Altersjahr
+in eine 1. Klasse einer Mittelschule aufgenommen. *
 
+4
+
+423.123
 3.2. Prüfungsfreie Aufnahme in die 1. Klasse aller Schultypen
 § 13
 Anmeldung
@@ -179,13 +180,7 @@ Aufnahme in die 1. Klasse des Gymnasiums
 1 Wer am Ende der Abschlussklasse der Bezirksschule in den Fächern und nach
 Berechnung gemäss Anhang 23 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat, wird definitiv in die 1. Klasse
 des Gymnasiums aufgenommen.
-
-4
-
-423.123
-2 Wer am Ende des 1. Semesters der Abschlussklasse der Bezirksschule in den Fä-
-
-chern und nach Berechnung gemäss Anhang 24 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat und diesen
+2 Wer am Ende des 1. Semesters der Abschlussklasse der Bezirksschule in den Fächern und nach Berechnung gemäss Anhang 24 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat und diesen
 Notendurchschnitt am Ende der Abschlussklasse der Bezirksschule nicht erreicht,
 wird provisorisch in die 1. Klasse des Gymnasiums aufgenommen.
 § 15
@@ -203,25 +198,22 @@ Fachmittelschule aufgenommen.
 § 16
 Gültigkeit
 1 Die Notendurchschnitte gemäss den §§ 14 und 15 berechtigen zum einmaligen
-Übertritt an eine entsprechende Mittelschule auf Beginn eines der beiden Schuljahre,
-die im Anschluss an die Abschlussklasse der Bezirks- oder Sekundarschule folgen.
+Eintritt in einen Mittelschullehrgang auf Beginn eines der beiden Schuljahre, die im
+Anschluss an die 3. Klasse der Bezirks- oder Sekundarschule folgen. *
 
+5
+
+423.123
 3.3. Aufnahme in die 1. Klasse aller Schultypen mittels
 Aufnahmeprüfung
 § 17
 Zulassung zur Aufnahmeprüfung
 1 Zur Aufnahmeprüfung an das Gymnasium wird zugelassen, wer im Vorjahr die
-Abschlussklasse der Bezirksschule absolviert hat oder über eine Vorbildung verfügt,
-wie sie von der entsprechenden Stufe anderer gleichwertiger Schulen vermittelt
-wird.
+3. Klasse der Bezirksschule absolviert hat oder über eine Vorbildung verfügt, wie sie
+von der entsprechenden Stufe anderer gleichwertiger Schulen vermittelt wird. *
 2 Zur Aufnahmeprüfung an die Handels-, Informatik- und Fachmittelschulen wird
-zugelassen, wer im Vorjahr die Abschlussklasse der Bezirks- oder Sekundarschule
-absolviert hat oder über eine Vorbildung verfügt, wie sie von der entsprechenden
-Stufe anderer gleichwertiger Schulen vermittelt wird.
-
-5
-
-423.123
+zugelassen, wer im Vorjahr die 3. Klasse der Bezirks- oder Sekundarschule absolviert hat oder über eine Vorbildung verfügt, wie sie von der entsprechenden Stufe
+anderer gleichwertiger Schulen vermittelt wird. *
 § 18
 Leitung, Anmeldetermin und -verfahren
 1 Die Aufnahmeprüfungen stehen unter der Leitung der jeweils zuständigen Mittelschule. Das BKS legt in Absprache mit der Rektorenkonferenz jährlich fest, welche
@@ -244,6 +236,10 @@ dem BKS zur Genehmigung.
 Prüfungsfächer
 1 An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch
 und Mathematik schriftlich geprüft.
+
+6
+
+423.123
 § 22
 Bestehensnorm
 1 Der Durchschnitt der Prüfungsnoten in Englisch und Französisch ergibt die Fachnote Fremdsprachen.
@@ -257,16 +253,12 @@ auf halbe Noten gerundet. Der Durchschnitt der drei Fachnoten wird auf eine Dezi
 § 23
 Aufnahme und Wiederholung der Aufnahmeprüfung
 1 In die 1. Klasse einer Mittelschule wird definitiv aufgenommen, wer die Aufnahmeprüfung in den jeweiligen Schultyp besteht.
-
-6
-
-423.123
 2 Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
 3 Die Aufnahmeprüfung kann einmal wiederholt werden.
-
 § 24
 Gültigkeit
-1 Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in den entsprechenden Schultyp auf Beginn eines der beiden auf die Prüfung folgenden Schuljahre.
+1 Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in einen
+Mittelschullehrgang auf Beginn eines der beiden auf die Prüfung folgenden Schuljahre. *
 § 25
 Verstösse gegen die Prüfungsordnung *
 1 Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig, wenn unredliche Handlungen begangen, insbesondere wenn unerlaubte Hilfsmittel mitgeführt
@@ -279,10 +271,14 @@ hat.
 3.4. Aufnahme in die 1. Klasse auf Gesuch
 § 26
 Aufnahme in die 1. Klasse aller Schultypen
-1 Wer die Abschlussklasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus
-wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
-1. Klasse einer Mittelschule aufgenommen werden.
+1 Wer die 3. Klasse der Bezirks- oder Sekundarschule besucht hat, jedoch aus wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notendurchschnitt gemäss den §§ 14 und 15 nicht erzielt hat, kann auf Gesuch hin in eine
+1. Klasse einer Mittelschule aufgenommen werden. *
+
+7
+
+423.123
 2 Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
+
 an der die Aufnahme erfolgen soll. Dem Gesuch sind beizulegen:
 a)
 ein Empfehlungsschreiben der abgebenden Schule, das die Entwicklungsprognose der Schülerin oder des Schülers im gewünschten Schultyp an der
@@ -297,12 +293,7 @@ anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine pro
 § 27
 Vorzeitige Aufnahme in die 1. Klasse des Gymnasiums
 1 Sehr leistungsfähige Schülerinnen und Schüler der Bezirksschule können auf Gesuch der Eltern vorzeitig in die 1. Klasse des Gymnasiums aufgenommen werden.
-7
-
-423.123
-2 Über
-
-die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers
+2 Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers
 entscheidet die Schulleitung und eröffnet den Entscheid.
 3 Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule
 anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
@@ -315,15 +306,19 @@ im Rahmen der verfügbaren Plätze in einen zweisprachigen Lehrgang aufgenommen
 werden.
 2 Übersteigen an einer Schule die Anmeldungen die Anzahl Plätze, entscheidet die
 Schulleitung über die Aufnahme nach Massgabe der Leistungen im Zeugnis der
-Abschlussklasse der Bezirksschule oder in der Aufnahmeprüfung und aufgrund
-schulorganisatorischer Gegebenheiten.
+3. Klasse der Bezirksschule oder in der Aufnahmeprüfung und aufgrund schulorganisatorischer Gegebenheiten. *
 3 Über die Vergabe von im Lauf eines Lehrgangs frei werdenden Plätzen entscheidet
 die Schulleitung aufgrund der Leistungen in den Promotionsfächern.
 § 29
 Aufnahme in das zweisprachige IB Diploma Programme
 1 Schülerinnen und Schüler, die bereits einen zweisprachigen Lehrgang besuchen,
 können im Rahmen der verfügbaren Plätze zu Beginn der 3. Klasse in das IB Diploma Programme aufgenommen werden.
+
+8
+
+423.123
 2 Über die Aufnahme entscheidet die Schulleitung nach Massgabe der Leistungen in
+
 den Promotionsfächern im Zeugnis der 1. Klasse und aufgrund eines Motivationsgesprächs.
 3 Das IB Diploma Programme oder Teile davon können nicht wiederholt werden.
 4 Wer am Ende der 3. Klasse die erforderlichen Leistungen für den weiteren Besuch
@@ -334,9 +329,6 @@ Aufnahme in den Lehrgang für Spitzensportlerinnen und -sportler
 im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen und
 -sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen.
 
-8
-
-423.123
 3.6. Aufnahme ins Hospitium und Übertritt ins Definitivum
 § 31
 Hospitantinnen und Hospitanten
@@ -355,20 +347,21 @@ Aufnahme von Schülerinnen und Schülern im Laufe des Lehrgangs
 § 33
 
 Übertritt vom Gymnasium in die Handels-, Informatik- oder Fachmittelschule
-1 Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden und im Laufe des ersten Schuljahrs austreten, sind berechtigt, in die Handels-, Informatik- oder
-Fachmittelschule überzutreten.
-2 Die austretenden Schülerinnen und Schüler werden definitiv in die Handels-, Informatik- oder Fachmittelschule aufgenommen.
+1 Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden, sind berechtigt, im Laufe des ersten Schuljahrs in die Handels-, Informatik- oder Fachmittelschule überzutreten. *
+
+9
+
+423.123
+2 Die
+
+übertretenden Schülerinnen und Schüler werden definitiv in die Handels-,
+Informatik- oder Fachmittelschule aufgenommen. *
 
 3.8. Aufnahme in Fachmaturitätslehrgänge
 § 34
 Aufnahme in den Fachmaturitätslehrgang Pädagogik
 1 Wer den Fachmittelschulausweis im Berufsfeld Erziehung und Gestaltung erworben hat, wird in den Fachmaturitätslehrgang Pädagogik aufgenommen. *
-
-9
-
-423.123
 2 Wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat, muss
-
 während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder
 Freifach belegt haben sowie entweder *
 a)
@@ -387,7 +380,13 @@ Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerw�
 § 36
 Aufnahme in den Fachmaturitätslehrgang Soziale Arbeit
 1 In den Fachmaturitätslehrgang Soziale Arbeit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Soziale Arbeit oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Sozialwissenschaften absolviert hat.
-2 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Sozialpädagogin/Sozialpädagoge HF an der Höheren Fachschule Gesundheit und Soziales
+
+10
+
+423.123
+2 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertie-
+
+fungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Sozialpädagogin/Sozialpädagoge HF an der Höheren Fachschule Gesundheit und Soziales
 Aarau absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zum vorerwähnten Bildungsgang erfolgreich durchlaufen haben, um
 in den Fachmaturitätslehrgang aufgenommen zu werden.
 § 37
@@ -396,9 +395,6 @@ Aufnahme in den Fachmaturitätslehrgang Kommunikation
 Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren
 (2. und 3. Klasse) Informatik als berufsfeldbezogenes Fach oder Freifach besucht
 und die selbständige Arbeit im Bereich Medienkunde absolviert hat.
-10
-
-423.123
 § 38
 Aufnahme in den Fachmaturitätslehrgang Gestaltung
 1 In den Fachmaturitätslehrgang Gestaltung wird aufgenommen, wer einen Fachmittelschulausweis erworben und das Aufnahmeverfahren in das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich durchlaufen hat.
@@ -406,7 +402,8 @@ Aufnahme in den Fachmaturitätslehrgang Gestaltung
 4. Lehrpersonen und weitere Mitarbeitende
 § 39
 Abteilungslehrperson
-1 Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungslehrperson ein.
+1
+Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungslehrperson ein.
 2 Die Aufgaben als Abteilungslehrperson umfassen insbesondere die Betreuung der
 Abteilung und der Schülerinnen und Schüler, den Kontakt zu den Eltern und deren
 Beratung sowie organisatorische und administrative Arbeiten.
@@ -417,6 +414,9 @@ technische Mitarbeitende. Sie sind der Rektorin beziehungsweise dem Rektor unter
 2 Die Rektorin beziehungsweise der Rektor erlässt Pflichtenhefte für die Aufgaben
 und Pflichten dieser Mitarbeitenden.
 
+11
+
+423.123
 5. Lehrpersonenkonferenz
 5.1. Gesamtkonferenz
 § 41
@@ -431,11 +431,7 @@ betreffen.
 § 42
 Aufgaben und Befugnisse
 1 Die Gesamtkonferenz behandelt Geschäfte, die ihr von der Rektorin beziehungsweise vom Rektor zugewiesen oder die von der Lehrerschaft eingebracht werden.
-11
-
-423.123
 2 Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen
-
 Anträge zur Prüfung unterbreiten.
 
 5.2. Konferenzausschuss
@@ -452,7 +448,9 @@ Abteilungskonferenz
 2 Die Abteilungskonferenz hat den Unterricht der Abteilung in den verschiedenen
 Fächern abzustimmen und erzieherische Fragen zu behandeln.
 3 Sie behandelt im Übrigen die ihr von der Schulleitung vorgelegten Geschäfte.
+12
 
+423.123
 5.4. Promotionskonferenz
 § 45
 Promotionskonferenz
@@ -462,9 +460,6 @@ der Schulleitung bilden die Promotionskonferenz. Bei Bedarf können weitere Lehr
 3 Die Promotionsentscheide werden von der am Unterricht der Abteilung beteiligten
 Lehrpersonen gefällt.
 
-12
-
-423.123
 5.5. Fachschaftskonferenz und Konferenz der
 Fachschaftsvorsitzenden
 § 46
@@ -490,6 +485,9 @@ Konferenztermine
 1 Alle Konferenzen mit Ausnahme der Promotionskonferenz finden ausserhalb der
 Unterrichtszeit statt.
 
+13
+
+423.123
 6. Organe der einzelnen Schule
 6.1. Schulleitung
 § 49
@@ -498,9 +496,6 @@ Aufgaben und Kompetenzen
 der weiteren Mitglieder der Schulleitung ergeben sich im Wesentlichen aus dem
 Berufsauftrag der Schulleitung und den vereinbarten Pflichtenheften.
 
-13
-
-423.123
 6.2. Schulkommission
 § 50
 Organisation
@@ -511,7 +506,8 @@ mindestens einem Drittel der Mitglieder. Die Sitzungen sind durch eine Vertretun
 der Schule zu protokollieren.
 3 Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Bei Stimmengleichheit hat die Präsidentin beziehungsweise der Präsident
 den Stichentscheid.
-4 Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
+4
+Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
 § 51
 Aufgaben und Kompetenzen
 1 Die Schulkommission ist insbesondere zuständig für die
@@ -527,6 +523,9 @@ Planungen, Ergebnisse, Problemstellungen und Massnahmen informiert.
 3 Sie kann dem BKS in allen mit der Schule zusammenhängenden Fragen Anträge
 zur Prüfung unterbreiten.
 
+14
+
+423.123
 7. Schulübergreifende Organe
 7.1. Rektorenkonferenz
 § 52
@@ -536,9 +535,6 @@ beziehungsweise der Rektor der Aargauischen Maturitätsschule für Erwachsene
 bilden die Rektorenkonferenz.
 2 Die Präsidentin beziehungsweise der Präsident der Rektorenkonferenz ist die direkte Ansprechperson des BKS. Sie beziehungsweise er ist zuständig für den Informationsfluss zwischen der Rektorenkonferenz und der vorgesetzten Behörde.
 3 Eine Vertreterin beziehungsweise ein Vertreter des BKS hat Einsitz in der Rektorenkonferenz.
-14
-
-423.123
 § 53
 Aufgaben und Befugnisse
 1 Neben den der Rektorenkonferenz in § 46 des Mittelschuldekrets übertragenen
@@ -560,6 +556,11 @@ Organisation
 1 Die Kantonale Mittelschulkommission wird von ihrer Präsidentin beziehungsweise
 ihrem Präsidenten zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder
 auf Begehren aus dem Kreis ihrer Mitglieder.
+
+15
+
+423.123
+
 § 55
 Aufgaben und Befugnisse
 1 Neben den der Kantonalen Mittelschulkommission in § 47 des Mittelschuldekrets
@@ -574,6 +575,7 @@ die Behandlung der ihr vom BKS zugewiesenen Geschäfte.
 
 8. Übergangs- und Schlussbestimmungen
 § 56
+Übergangsbestimmungen
 1…*
 2…*
 3…*
@@ -581,15 +583,7 @@ die Behandlung der ihr vom BKS zugewiesenen Geschäfte.
 5…*
 6…*
 7…*
-
-Übergangsbestimmungen
-
-15
-
-423.123
-8 Für
-
-Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und
+8 Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und
 Spitzensportler vor dem Schuljahr 2016/17 begonnen haben und ihre Maturitätsprüfung nach 2017 ablegen, gilt die Stundentafel gemäss Anhang 3a. *
 9…*
 10 Für Schülerinnen und Schüler, die den Lehrgang an der Fachmittelschule im Bereich Erziehung und Gestaltung im Schuljahr 2017/18 begonnen haben, gelten die
@@ -602,6 +596,10 @@ und hinsichtlich der Aufnahme in den Fachmaturitätslehrgang Pädagogik die Best
 13 Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule ab
 Beginn des Schuljahrs 2015/16 und vor dem Schuljahr 2019/20 begonnen haben, gilt
 die Stundentafel gemäss Anhang 13a. *
+
+16
+
+423.123
 § 57
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
@@ -614,7 +612,7 @@ HOFMANN
 Staatsschreiber
 GRÜNENFELDER
 
-16
+17
 
 423.123
 
@@ -683,6 +681,8 @@ Beschluss
 15.05.2019
 15.05.2019
 
+18
+
 Inkrafttreten
 01.08.2016
 01.08.2016
@@ -939,8 +939,6 @@ AGS 2019/3-14
 AGS 2019/3-14
 AGS 2019/3-14
 
-17
-
 423.123
 Beschluss
 15.05.2019
@@ -963,8 +961,20 @@ Beschluss
 15.05.2019
 15.05.2019
 15.05.2019
-
-18
+25.09.2019
+25.09.2019
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
 
 Inkrafttreten
 01.08.2019
@@ -987,6 +997,20 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Anhang 02
@@ -1009,6 +1033,20 @@ Anhang 14b
 Anhang 14c
 Anhang 15a
 Anhang 15b
+Anhang 15a
+Anhang 15b
+§ 12 Abs. 1
+§ 16 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 24 Abs. 1
+§ 26 Abs. 1
+§ 28 Abs. 2
+§ 33 Abs. 1
+§ 33 Abs. 2
+Anhang 16
+Anhang 17
+Anhang 18
 
 Änderung
 aufgehoben
@@ -1031,6 +1069,20 @@ Inhalt geändert
 eingefügt
 Inhalt geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2019/3-14
@@ -1053,6 +1105,22 @@ AGS 2019/3-14
 AGS 2019/3-14
 AGS 2019/3-15
 AGS 2019/3-15
+AGS 2020/9-03
+AGS 2020/9-03
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+
+19
 
 423.123
 
@@ -1060,8 +1128,17 @@ AGS 2019/3-15
 Element
 § 4a
 § 4b
+§ 12 Abs. 1
+§ 16 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 24 Abs. 1
 § 25
 § 25 Abs. 1
+§ 26 Abs. 1
+§ 28 Abs. 2
+§ 33 Abs. 1
+§ 33 Abs. 2
 § 34 Abs. 1
 § 34 Abs. 2
 § 56 Abs. 1
@@ -1111,6 +1188,267 @@ Anhang 10
 Anhang 10
 Anhang 11
 Anhang 11
+
+20
+
+Beschluss
+28.02.2018
+28.02.2018
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+09.05.2018
+09.05.2018
+13.05.2020
+13.05.2020
+13.05.2020
+13.05.2020
+09.05.2018
+09.05.2018
+03.05.2017
+03.05.2017
+15.05.2019
+15.05.2019
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
+28.10.2015
+29.08.2018
+09.05.2018
+09.05.2018
+09.05.2018
+15.05.2019
+09.05.2018
+15.05.2019
+29.08.2018
+03.05.2017
+28.10.2015
+03.05.2017
+15.05.2019
+28.10.2015
+03.05.2017
+28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
+28.10.2015
+28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+28.10.2015
+15.05.2019
+09.12.2015
+15.05.2019
+
+Inkrafttreten
+01.08.2018
+01.08.2018
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2018
+01.08.2018
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2018
+01.08.2018
+01.08.2017
+01.08.2017
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2016
+01.08.2019
+01.08.2018
+01.08.2018
+01.08.2018
+01.08.2019
+01.08.2018
+01.08.2019
+01.08.2019
+01.08.2017
+01.08.2016
+01.08.2017
+01.08.2019
+01.08.2016
+01.08.2017
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
+
+Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+eingefügt
+aufgehoben
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2018/4-13
+AGS 2018/4-13
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2018/4-18
+AGS 2018/4-18
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2020/9-08
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2019/3-14
+AGS 2019/3-14
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2019/3-04
+AGS 2018/4-19
+AGS 2018/4-19
+AGS 2018/4-18
+AGS 2019/3-14
+AGS 2018/4-18
+AGS 2019/3-14
+AGS 2019/3-04
+AGS 2017/5-21
+AGS 2016/3-3
+AGS 2017/5-21
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2017/5-21
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2019/3-14
+AGS 2016/3-12
+AGS 2019/3-14
+
+423.123
+Element
 Anhang 11a
 Anhang 12
 Anhang 12a
@@ -1120,267 +1458,6 @@ Anhang 12b
 Anhang 12b
 Anhang 13
 Anhang 13
-
-Beschluss
-28.02.2018
-28.02.2018
-09.05.2018
-09.05.2018
-09.05.2018
-09.05.2018
-03.05.2017
-03.05.2017
-15.05.2019
-15.05.2019
-15.05.2019
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
-28.10.2015
-28.10.2015
-29.08.2018
-09.05.2018
-09.05.2018
-09.05.2018
-15.05.2019
-09.05.2018
-15.05.2019
-29.08.2018
-03.05.2017
-28.10.2015
-03.05.2017
-15.05.2019
-28.10.2015
-03.05.2017
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
-28.10.2015
-28.10.2015
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
-28.10.2015
-15.05.2019
-09.12.2015
-15.05.2019
-09.12.2015
-15.05.2019
-28.10.2015
-09.05.2018
-15.05.2019
-09.05.2018
-15.05.2019
-09.12.2015
-15.05.2019
-
-Inkrafttreten
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2017
-01.08.2017
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2016
-01.08.2019
-01.08.2018
-01.08.2018
-01.08.2018
-01.08.2019
-01.08.2018
-01.08.2019
-01.08.2019
-01.08.2017
-01.08.2016
-01.08.2017
-01.08.2019
-01.08.2016
-01.08.2017
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2019
-01.08.2016
-01.08.2018
-01.08.2019
-01.08.2018
-01.08.2019
-01.08.2016
-01.08.2019
-
-Änderung
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-eingefügt
-aufgehoben
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-
-AGS Fundstelle
-AGS 2018/4-13
-AGS 2018/4-13
-AGS 2018/4-18
-AGS 2018/4-18
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2017/5-21
-AGS 2017/5-21
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2019/3-04
-AGS 2018/4-19
-AGS 2018/4-19
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2019/3-04
-AGS 2017/5-21
-AGS 2016/3-3
-AGS 2017/5-21
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2017/5-21
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2019/3-14
-AGS 2016/3-12
-AGS 2019/3-14
-AGS 2016/3-12
-AGS 2019/3-14
-AGS 2016/3-3
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2018/4-18
-AGS 2019/3-14
-AGS 2016/3-12
-AGS 2019/3-14
-
-19
-
-423.123
-Element
 Anhang 13a
 Anhang 13a
 Anhang 13b
@@ -1395,16 +1472,28 @@ Anhang 15
 Anhang 15
 Anhang 15a
 Anhang 15a
+Anhang 15a
 Anhang 15b
+Anhang 15b
+Anhang 16
 Anhang 17
+Anhang 17
+Anhang 18
 Anhang 23
 Anhang 24
 Anhang 25
 Anhang 26
 
-20
-
 Beschluss
+09.12.2015
+15.05.2019
+28.10.2015
+09.05.2018
+15.05.2019
+09.05.2018
+15.05.2019
+09.12.2015
+15.05.2019
 09.12.2015
 29.08.2018
 29.08.2018
@@ -1419,8 +1508,13 @@ Beschluss
 09.05.2018
 09.05.2018
 15.05.2019
+25.09.2019
 15.05.2019
+25.09.2019
+13.05.2020
 03.05.2017
+13.05.2020
+13.05.2020
 03.05.2017
 03.05.2017
 03.05.2017
@@ -1429,6 +1523,15 @@ Beschluss
 Inkrafttreten
 01.08.2016
 01.08.2019
+01.08.2016
+01.08.2018
+01.08.2019
+01.08.2018
+01.08.2019
+01.08.2016
+01.08.2019
+01.08.2016
+01.08.2019
 01.08.2019
 01.08.2019
 01.08.2016
@@ -1441,8 +1544,13 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2019
+01.08.2020
 01.08.2019
+01.08.2020
+01.08.2020
 01.08.2017
+01.08.2020
+01.08.2020
 01.08.2017
 01.08.2017
 01.08.2017
@@ -1450,6 +1558,15 @@ Inkrafttreten
 
 Änderung
 Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+Inhalt geändert
 Inhalt geändert
 eingefügt
 aufgehoben
@@ -1463,7 +1580,12 @@ Inhalt geändert
 Inhalt geändert
 eingefügt
 Inhalt geändert
+Inhalt geändert
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1471,6 +1593,15 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+AGS 2016/3-12
+AGS 2019/3-14
+AGS 2016/3-3
+AGS 2018/4-18
+AGS 2019/3-14
+AGS 2018/4-18
+AGS 2019/3-14
+AGS 2016/3-12
+AGS 2019/3-14
 AGS 2016/3-12
 AGS 2019/3-04
 AGS 2019/3-04
@@ -1485,12 +1616,19 @@ AGS 2017/5-21
 AGS 2018/4-19
 AGS 2018/4-19
 AGS 2019/3-15
+AGS 2020/9-03
 AGS 2019/3-15
+AGS 2020/9-03
+AGS 2020/9-08
+AGS 2017/5-21
+AGS 2020/9-08
+AGS 2020/9-08
 AGS 2017/5-21
 AGS 2017/5-21
 AGS 2017/5-21
 AGS 2017/5-21
-AGS 2017/5-21
+
+21
 
 423.123
 
@@ -214955,8 +215093,7 @@ Schulleitung gemäss den Vorgaben des Regierungsrats.
 3
 
 423.123
-
-Anhang 15a * (Stand 1. August 2019)
+Anhang 15a * (Stand 1. August 2020)
 Dieser Anhang gilt für die Schülerinnen und Schüler, die den Bildungsgang vor dem Schuljahr
 2019/20 begonnen haben.
 
@@ -215052,8 +215189,7 @@ Anhang 15a zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3.
 A. Obligatorische Fächer
 2. Berufspraktikum
 
-3. Projektunterricht und selbst- ständige
-Arbeit
+3. Projektunterricht und selbstständige Arbeit
 4. Berufsfeldbezogene Fächer
 4.1 Bereich Kommunikation
 Medienkunde
@@ -215067,7 +215203,7 @@ In der 1. oder 2. Klasse
 haben die Schülerinnen
 und Schüler ein Berufspraktikum von in der
 Regel drei Wochen zu
-absolvieren
+absolvieren.
 2,5 3)
 
 3.
@@ -215147,8 +215283,8 @@ Total Wochenlektionen 4)
 Die Aufteilung der Jahreslektion auf das 3. und 4. Semester kann unterschiedlich erfolgen.
 Die Schulleitung setzt die Aufteilung fest.
 2)
-Eine Lektion Instrumentalunterricht zusätzlich zu den zwei Lektionen im Grundlagenfach
-Musik.
+Eine halbe Lektion Instrumentalunterricht zusätzlich zu den zwei Lektionen im
+Grundlagenfach Musik.
 3)
 Die Aufteilung der 2,5 Jahreslektionen auf das 4. und 5. Semester kann unterschiedlich
 erfolgen (2/3 oder 3/2). Die Schulleitung setzt die Aufteilung fest.
@@ -215203,8 +215339,7 @@ Schulleitung gemäss den Vorgaben des Regierungsrats.
 3
 
 423.123
-
-Anhang 15b * (Stand 1. August 2019)
+Anhang 15b * (Stand 1. August 2020)
 
 1. Stundentafel Fachmittelschule
 A. Obligatorische Fächer
@@ -215301,8 +215436,7 @@ Anhang 15b zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3.
 A. Obligatorische Fächer
 2. Berufspraktikum
 
-3. Projektunterricht und selbst- ständige
-Arbeit
+3. Projektunterricht und selbstständige Arbeit
 4. Berufsfeldbezogene Fächer
 4.1 Bereich Kommunikation
 Medienkunde
@@ -215316,7 +215450,7 @@ In der 1. oder 2. Klasse
 haben die Schülerinnen
 und Schüler ein Berufspraktikum von in der
 Regel drei Wochen zu
-absolvieren
+absolvieren.
 2,5 3)
 
 3.
@@ -215396,7 +215530,7 @@ Total Wochenlektionen 4)
 Die Aufteilung der Jahreslektion auf das 3. und 4. Semester kann unterschiedlich erfolgen.
 Die Schulleitung setzt die Aufteilung fest.
 2)
-Freiwillig eine Lektion Instrumentalunterricht zusätzlich zu den zwei Lektionen im
+Freiwillig eine halbe Lektion Instrumentalunterricht zusätzlich zu den zwei Lektionen im
 Grundlagenfach Musik.
 3)
 Die Aufteilung der 2,5 Jahreslektionen auf das 4. und 5. Semester kann unterschiedlich
@@ -215412,6 +215546,7 @@ berufsfeldbezogene Fach Bildnerisches Gestalten belegt werden.
 2
 
 423.123
+
 B. Freifächer
 Französisch
 Italienisch
@@ -215451,15 +215586,15 @@ Schulleitung gemäss den Vorgaben des Regierungsrats.
 
 3
 
-423.123
 Anhang 16 *
-_______________________________________________________________________________
+
+423.123
 
 Fachmittelschule
 Aargau
 Lehrplan
 
-1. Oktober 2002, Stand August 2008
+1. Oktober 2002, Stand August 2020
 * Anhang 16 zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123)
 
 Inhaltsverzeichnis
@@ -215467,7 +215602,7 @@ Inhaltsverzeichnis
 Vorwort................................................................................................................3
 A
 
-Aufgabe und Bildungsziel der Fachmittelschule........................................... 4
+Aufgabe und Bildungsziel der Fachmittelschule ........................................... 4
 
 B
 
@@ -215491,19 +215626,19 @@ Grundlagenfächer...............................................................
 
 Deutsch .............................................................................................................. 6
 Französisch / Italienisch ................................................................................... 11
-Englisch............................................................................................................ 19
-Mathematik....................................................................................................... 24
-Biologie............................................................................................................. 28
-Physik............................................................................................................... 31
+Englisch ............................................................................................................ 19
+Mathematik ....................................................................................................... 24
+Biologie ............................................................................................................. 28
+Physik ............................................................................................................... 31
 Chemie ............................................................................................................. 34
 Naturwissenschaften ........................................................................................ 38
 Gesellschaftswissenschaften (inkl. Geschichte u. Geographie) ....................... 40
 Wirtschaft und Recht ........................................................................................ 46
-Bildnerisches Gestalten.................................................................................... 49
+Bildnerisches Gestalten .................................................................................... 49
 Musik ................................................................................................................ 53
 Psychologie/Pädagogik .................................................................................... 58
-Informatik.......................................................................................................... 60
-Sport................................................................................................................. 62
+Informatik .......................................................................................................... 60
+Sport ................................................................................................................. 62
 
 C
 
@@ -215519,36 +215654,36 @@ Berufsfeldbezogene Fächer .....................................................
 
 8.
 
-Medienkunde .................................................................................................... 69
-Informatik.......................................................................................................... 71
-Naturwissenschaften mit Praktikum.................................................................. 73
-Biologie ........................................................................................................ 73
-Physik........................................................................................................... 75
-Chemie......................................................................................................... 77
-Psychologie/Pädagogik .................................................................................... 79
-Gestalten: ......................................................................................................... 81
-Bildnerisches Gestalten................................................................................ 82
-Gestalterisches Werken ............................................................................... 84
-Individuum und Gesellschaft ............................................................................ 89
+Medienkunde .................................................................................................... 67
+Informatik .......................................................................................................... 69
+Naturwissenschaften mit Praktikum.................................................................. 71
+Biologie ........................................................................................................ 71
+Physik........................................................................................................... 73
+Chemie ......................................................................................................... 75
+Psychologie/Pädagogik .................................................................................... 77
+Gestalten: ......................................................................................................... 79
+Bildnerisches Gestalten................................................................................ 80
+Gestalterisches Werken ............................................................................... 82
+Individuum und Gesellschaft ............................................................................ 87
 
 F
 
-Freifächer ........................................................................................................ 92
+Freifächer ........................................................................................................ 90
 
 1.
 2.
 3.
 
-Gestalterisches Werken ................................................................................... 92
-Textile Fächer................................................................................................... 96
-Hauswirtschaft ................................................................................................ 100
+Gestalterisches Werken ................................................................................... 90
+Textile Fächer ................................................................................................... 94
+Hauswirtschaft .................................................................................................. 98
 
 6.
 7.
 
 Lehrplan FMS
 
-67
+65
 
 2
 
@@ -215583,7 +215718,8 @@ Formulierungen z.T. uneinheitlich aus. Auch der Detaillierungsgrad der einzelnen
 recht unterschiedlich. Als Beispiel sei auf das Fach Informatik hingewiesen, das einem schnellen
 Wandel unterstellt ist. Die Lehrpläne wurden bewusst allgemein gehalten, damit ihre Gültigkeit längerfristig erhalten werden kann.
 Detaillierte Angaben werden in den bereits erwähnten Fachrichtlinien festgehalten, die dem Lehrplan untergeordnet sind, an den einzelnen Schulen fachschaftsintern festgelegt werden und genauere Angaben über den zu vermittelnden Stoff und die verwendeten Lehrbücher beinhalten. Die
-Fachrichtlinien werden von der Schulleitung validiert und sind auf Wunsch einsehbar. Die Fachrichtlinien können auf der Basis der Lehrpläne kurzfristig (d.h. von Jahr zu Jahr) überarbeitet und angepasst werden. Sie dienen auch einer Orientierungshilfe für neueintretende Lehrpersonen. Für die Orientierung der Schülerinnen und Schüler steht eine spezielle Informationsbroschüre zur Verfügung.
+Fachrichtlinien werden von der Schulleitung validiert und sind auf Wunsch einsehbar. Die Fachrichtlinien können auf der Basis der Lehrpläne kurzfristig (d.h. von Jahr zu Jahr) überarbeitet und angepasst werden. Sie dienen auch einer Orientierungshilfe für neueintretende Lehrpersonen. Für die
+Orientierung der Schülerinnen und Schüler steht eine spezielle Informationsbroschüre zur Verfügung.
 
 Lehrplan FMS
 
@@ -215644,11 +215780,11 @@ auf die Geschlechter erfolgt. In einem Praktikum erhalten die Schülerinnen und 
 
 Didaktische Leitideen
 Der Unterricht an der FMS ist:
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Exemplarisch. Er greift wesentliche Sach- und Wissensbereiche heraus, um sie in ihrer allgemeinen Bedeutung zu erschliessen.
 Lebensnah. Er knüpft im Erfahrungsbereich der Schülerinnen und Schüler an und vermittelt
@@ -215695,19 +215831,19 @@ Der Deutschunterricht trägt der Tatsache Rechnung, dass in den Berufsfeldern, a
 Fachmittelschule vorbereitet, „Verstehen“ und „Sich-verständlich-Machen“ von besonderer Bedeutung sind.
 
 Er fördert die Fähigkeit,
-•
-•
-•
+
+
+
 
 sich auszudrücken und sich und andere zu verstehen;
 differenziertes Denken zu entwickeln und sprachlich bewusst zu handeln;
 eine sprachlich-kulturelle Identität aufzubauen.
 
 Er vermittelt Zugänge zur Literatur und ermöglicht es,
-•
-•
-•
-•
+
+
+
+
 
 sich mit Sprache in ihren verschiedenen Erscheinungsformen zu beschäftigen;
 Sprache als ein sich wandelndes System zu verstehen;
@@ -215715,7 +215851,8 @@ die historische Dimension von Texten zu erkennen und interpretierend zu berücks
 Kriterien ästhetischer Wertungen zu bilden.
 
 Der Deutschunterricht macht bewusst, dass Sprache oft Mittel und Gegenstand der Betrachtung ist.
-Der grundlegende Charakter der Erstsprache erfordert, dass vernetzt gearbeitet wird und verschiedenste Themen in den Deutschunterricht integriert werden. Handlungs- und projektorientierter Unterricht unterstützt die Vernetzung.
+Der grundlegende Charakter der Erstsprache erfordert, dass vernetzt gearbeitet wird und verschiedenste Themen in den Deutschunterricht integriert werden. Handlungs- und projektorientierter
+Unterricht unterstützt die Vernetzung.
 Der Deutschunterricht vertieft die Fähigkeit, Sprache als Mittel der Erkenntnis, der Kommunikation,
 der Beeinflussung sowie der Kunst oder des Spiels einzusetzen. Er reflektiert Sprachsystem,
 Sprachhandeln sowie die Produktion und Interpretation von Literatur auch aus der Geschlechterperspektive.
@@ -215731,32 +215868,31 @@ Grundlagenfach
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Grundgesetze der sprachlichen Kommunikation kennen
 die Gefahren sprachlicher Manipulation kennen
 Gruppen- und Sondersprachen unterscheiden und ihre Verwendungsarten kennen
 die Sprache der Medien kennen
 literaturgeschichtliche Einblicke gewinnen; exemplarisch ausgewählte Werke kennen (vorwiegend aus dem 19. und 20. Jahrhundert)
-• verschiedene Textsorten und ihre Funktionen kennen
-• Methoden der Textanalyse und der Literaturbetrachtung kennen
-
+ verschiedene Textsorten und ihre Funktionen kennen
+ Methoden der Textanalyse und der Literaturbetrachtung kennen
 Fähigkeiten und Fertigkeiten
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
+
+
+
 
 sich mündlich und schriftlich situationsgerecht ausdrücken
 das Regelsystem der deutschen Sprache korrekt handhaben
@@ -215772,17 +215908,17 @@ Informationsangebote wie Nachschlagewerke, Presse, Radio, Fernsehen, neue Medien
 einsetzen können
 
 Haltungen
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
+
+
+
 
 sich informieren, mitteilen und verständigen wollen
 mit sprachlichem Handeln das Selbstbewusstsein weiterentwickeln
@@ -215875,13 +216011,13 @@ Hinweise
 
 Lehrplan FMS
 
-Fremdsprachen
 Formal korrekter Sprachgebrauch. Ausgewählte Kapitel der Grammatik: Die Themen
+Fremdsprachen
 orientieren sich an aktuellen Anwendungsfällen
-Pädagogik/Psychologie
 Fragen der Kommunikation (z.B. einfache Modelle, Störungen)
 Pädagogik/Psychologie
 Sprachstrategien erkennen (z.B. Werbesprache, Rhetorik usw.)
+Pädagogik/Psychologie
 Gebrauch von Nachschlagewerken
 kritischer Umgang mit Informationsmedien: Beschaffung und Wertung von Informatio- Medienkunde, Informatik
 nen
@@ -215904,59 +216040,44 @@ Inhalte
 Sprachrezeption:
 Hören und Lesen
 
-
-
-
-
+
+
+
+
 
 Sprachproduktion:
 Sprechen und Schreiben
 
-
-
-
-
-
-
-
+
+
+
+
+
+
+
 
 Sprachreflexion
 
-
-
-
-
+
+
+
+
 
 Lehrplan FMS
 
-Didaktisch-methodische Hinweise
-(Querverbindungen)
-
- Im Fach Deutsch werden vielfältige UnCharakteristische Merkmale verschiedener Textsorten und liteterrichts- und Sozialformen eingesetzt.
-rarischer Gattungen
- Der Deutschunterricht ist so gestaltet,
+Charakteristische Merkmale verschiedener Textsorten und literarischer Gattungen
 Methoden zur Analyse und Interpretation von fiktionalen und
-dass sich die Schülerinnen und Schüler
 nicht fiktionalen Texten
-in hohem Masse beteiligen können; paVergleichende Analyse und Interpretation ausgewählter literarirallel dazu soll eigenständiges Lernen
-scher Texte aus unterschiedlichen Gattungen und Epochen
-gefördert werden.
-Überblick über Literaturgeschichte sowie vertiefte Kenntnis aus Im Deutschunterricht wird vielfältig gegewählter Epochen
-prüft.
+Vergleichende Analyse und Interpretation ausgewählter literarischer Texte aus unterschiedlichen Gattungen und Epochen
+Überblick über Literaturgeschichte sowie vertiefte Kenntnis
+ausgewählter Epochen
 Grundformen des mündlichen und schriftlichen
-
-Die Beurteilung von Prüfungen ist kriteAusdrucks
-rienorientiert.
+Ausdrucks
 Schreibschulung in verschiedenen Textsorten
-Strategien und Techniken der Schreibplanung sowie der ÜberSchwerpunkte
-arbeitung von Texten
- Überblick über die Literaturgeschichte
+Strategien und Techniken der Schreibplanung sowie der Überarbeitung von Texten
 Grundkenntnisse in Rhetorik
-an Hand der Kinder- und Jugendliteratur
 Kreative und spielerische Zugänge zur Sprache
-
-Literarische Texte selbstständig aufbeGrundzüge der Kommunikationslehre
-reiten (für Lerngruppen)
+Grundzüge der Kommunikationslehre
 Praxis der Gesprächskultur; situations- und partnergerechtes
 Sprechen
 Grammatik der deutschen Sprache, insbesondere: Wortarten,
@@ -215966,6 +216087,27 @@ sowie Sprachverwendung
 Formale und funktionale Bedeutung von Sprache
 Überblick über Geschichte und Entwicklungstendenzen der
 deutschen Sprache
+
+Didaktisch-methodische Hinweise
+(Querverbindungen)
+
+
+
+
+
+
+Im Fach Deutsch werden vielfältige Unterrichts- und Sozialformen eingesetzt.
+Der Deutschunterricht ist so gestaltet,
+dass sich die Schülerinnen und Schüler
+in hohem Masse beteiligen können; parallel dazu soll eigenständiges Lernen
+gefördert werden.
+Im Deutschunterricht wird vielfältig geprüft.
+Die Beurteilung von Prüfungen ist kriterienorientiert.
+
+Schwerpunkte
+ Überblick über die Literaturgeschichte
+an Hand der Kinder- und Jugendliteratur
+ Literarische Texte selbstständig aufbereiten (für Lerngruppen)
 
 10
 
@@ -215985,27 +216127,27 @@ Das Erreichen dieser Ziele wird durch den konsequenten Einsatz von Französisch 
 
 Lernziele
 Kenntnisse
-• über grundlegende Kenntnisse der gesprochenen und geschriebenen Sprache auf dem Niveau B2 des europäischen Sprachenportfolios verfügen
-• einzelne Aspekte des fremdsprachigen Lebens- und Kulturraumes kennen
+ über grundlegende Kenntnisse der gesprochenen und geschriebenen Sprache auf dem Niveau B2 des europäischen Sprachenportfolios verfügen
+ einzelne Aspekte des fremdsprachigen Lebens- und Kulturraumes kennen
 Fertigkeiten und Fähigkeiten
-• über die vier Grundfertigkeiten der Kommunikation (Hör- und Leseverstehen, mündlicher und
+ über die vier Grundfertigkeiten der Kommunikation (Hör- und Leseverstehen, mündlicher und
 schriftlicher Ausdruck) verfügen
-• sich unter Verwendung verschiedener Medien mit mündlichen und schriftlichen Zeugnissen
+ sich unter Verwendung verschiedener Medien mit mündlichen und schriftlichen Zeugnissen
 der fremdsprachigen Kulturen, insbesondere stufengerechten Sach- und Literaturtexten,
 auseinandersetzen
-• im Hinblick auf die zukünftigen beruflichen Anforderungen, schriftlich und mündlich, differenzierend und argumentierend Stellung beziehen
-• sich durch das Gehörte und Gelesene zu weiterführenden schriftlichen und mündlichen Produktionen anregen lassen
-• Techniken zur Erweiterung der sprachlichen Kompetenz entwickeln
+ im Hinblick auf die zukünftigen beruflichen Anforderungen, schriftlich und mündlich, differenzierend und argumentierend Stellung beziehen
+ sich durch das Gehörte und Gelesene zu weiterführenden schriftlichen und mündlichen Produktionen anregen lassen
+ Techniken zur Erweiterung der sprachlichen Kompetenz entwickeln
 Haltungen
-• sich auf Gesprächssituationen einstellen, anderen Standpunkten mit Respekt und Toleranz
+ sich auf Gesprächssituationen einstellen, anderen Standpunkten mit Respekt und Toleranz
 begegnen und den eigenen Standpunkt vertreten
-• einen korrekten, differenzierten Ausdruck anstreben
-• die Fremdsprache als integrierten Teil der eigenen Kommunikationsmöglichkeiten erleben
-• der französischen bzw. italienischen Kultur, gerade in Hinblick auf die Dialogfähigkeit der
+ einen korrekten, differenzierten Ausdruck anstreben
+ die Fremdsprache als integrierten Teil der eigenen Kommunikationsmöglichkeiten erleben
+ der französischen bzw. italienischen Kultur, gerade in Hinblick auf die Dialogfähigkeit der
 Sprachgruppen in der Schweiz, grosse Bedeutung beimessen
-• der Vielfalt von Kulturen und Lebensformen mit Interesse und Neugierde begegnen
-• die Geschlechterrollen in der eigenen und der fremden Kultur reflektieren
-• die Bereitschaft zeigen, sich an Planung und Gestaltung des Unterrichts zu beteiligen
+ der Vielfalt von Kulturen und Lebensformen mit Interesse und Neugierde begegnen
+ die Geschlechterrollen in der eigenen und der fremden Kultur reflektieren
+ die Bereitschaft zeigen, sich an Planung und Gestaltung des Unterrichts zu beteiligen
 
 Lehrplan FMS
 
@@ -216183,7 +216325,7 @@ Hinweise
 Querverbindungen
 Muttersprache
 
-die in der ersten und zweiten Klasse behandelten Inhalte nach Bedarf wiederholen, verandere Fremdsprachen
+die in der ersten und zweiten Klasse behandelten Inhalte nach Bedarf wiederholen, ver- andere Fremdsprachen
 tiefen und erweitern, insbesondere den Gebrauch der Zeiten und der Modi, Verbkonstruktionen und Präpositionen, Steigerung der Adjektive und Adverbien, Vergleichssätze,
 Konjunktionen
 
@@ -216230,7 +216372,8 @@ Texte zum aktuellen Geschehen lesen
 Informationen aus verschiedenen Medien beziehen und auswerten
 
 projektartiges Arbeiten (z.B. in
-Zusammenarbeit mit Geschichte, Geographie, Wirtschaft, bildnerisches Gestalten,...)
+Zusammenarbeit mit Geschichte, Geographie, Wirtschaft,
+bildnerisches Gestalten,...)
 
 -
 
@@ -216358,7 +216501,8 @@ das Vokabular erarbeiten anhand von Alltags- und berufsbezogenen Situationen
 
 -
 
-die Eigenheiten des italophonen Sprachraums (Tessin / Italien) in Bezug auf den Sprachgebrauch, die Kultur und die Zivilisation kennen lernen
+die Eigenheiten des italophonen Sprachraums (Tessin / Italien) in Bezug auf den
+Sprachgebrauch, die Kultur und die Zivilisation kennen lernen
 
 Kommunikation
 
@@ -216499,20 +216643,20 @@ Schülerinnen und Schüler später den Anforderungen im Beruf gerecht werden kö
 
 Lernziele
 Kenntnisse
-•
-•
+
+
 
 über Kenntnisse der gesprochenen und geschriebenen Sprache auf dem Niveau B2 des
 europäischen Sprachenportfolios verfügen
 ausgewählte Aspekte des fremdsprachigen Lebens- und Kulturraumes kennen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 über die vier Grundfertigkeiten der Kommunikation (Hör- und Leseverstehen, mündlicher
 und schriftlicher Ausdruck) verfügen
@@ -216528,11 +216672,11 @@ verfassen
 vor Publikum einen Vortrag halten oder Theater spielen
 
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 im Unterricht selbstverständlich Englisch sprechen
 aktiv zuhören, Gedanken austauschen und sich mit Selbstvertrauen ausdrücken
@@ -216749,19 +216893,19 @@ Englisch
 7. Semester
 Grobziele: Sprachkompetenzen gemäss dem Europäischen Sprachenportfolio: Zielniveau B2 bis C1
 Hörverstehen
-• Längere Vorträge und Redebeiträge verstehen
-• Reportagen und Nachrichtensendungen aus den
+ Längere Vorträge und Redebeiträge verstehen
+ Reportagen und Nachrichtensendungen aus den
 Medien zu aktuellen Themen verstehen
 Leseverstehen
-• Informations- und Sachtexte oder Berichte zu ausgewählten Themen verstehen
-• Authentische Texte zu vielfältigen Themen rasch
+ Informations- und Sachtexte oder Berichte zu ausgewählten Themen verstehen
+ Authentische Texte zu vielfältigen Themen rasch
 lesen und Informationen herausfiltern
-• Kurze literarische Texte analysieren
+ Kurze literarische Texte analysieren
 
 Sprechen
-• Sich fliessend an einem Alltagsgespräch oder einer
+ Sich fliessend an einem Alltagsgespräch oder einer
 Diskussion mit muttersprachlichen Gesprächspartnern beteiligen
-• Mit adäquatem Wortschatz einen persönlichen
+ Mit adäquatem Wortschatz einen persönlichen
 Standpunkt erklären und vertreten
 
 Fachmaturität Pädagogik
@@ -216773,35 +216917,37 @@ Formelle Briefe und Berichte schreiben
 
 Lehrplan FMS
 
-•
+
 
 Individuelle Standortbestimmung und geplantes
 und begleitetes Erarbeiten
 von gewählten Zielen, z.B.
 mittels Lernjournal
 
-•
+
 
 Anwendungsbezogene
 Sprachübungen auf Niveau
 B2 bisC1
 
-•
+
 
 Vertiefung der Analyse von
 literarisch anspruchsvollen
 Texten im historischen Kontext
 
-•
+
 
 Abschlussprüfung
 Schriftlich: Verschiedene
 Aufgabenformate in Anlehnung an die praxisbezogenen Prüfungsformen der
 Cambridge Exams, inkl.
 argumentativer Aufsatz
-Mündlich: Literarische Textanalyse
+Mündlich: Literarische
+Textanalyse
 
-Originaltexte aus englischsprachigen Medien oder verschiedenen Lehrmitteln, mit Hörverständnisübungen analog zu den Cambridge Exams
+Originaltexte aus englischsprachigen Medien oder verschiedenen Lehrmitteln, mit Hörverständnisübungen
+analog zu den Cambridge Exams
 
 Sachtexte und literarische Werke analysieren, Leseverständnisübungen
 Eine Auswahl von Texten von namhafter Autoren, z.B.
@@ -216811,9 +216957,9 @@ Verschiedenartige Sprechanlässe, z.B. Kommentar, Beschreibung, Anfrage, Interak
 Diskussionen, offene Unterrichtsformen
 
 Schreiben
-•
-•
-•
+
+
+
 
 Didaktisch-methodische Hinweise
 
@@ -216838,10 +216984,10 @@ Fähigkeiten gewinnen, selbständig mathematische Inhalte zu erforschen und verm
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
+
+
+
+
 
 mit mathematischen Grundbegriffen, Ergebnissen und Methoden der elementaren Algebra,
 der Geometrie und der Stochastik vertraut sein
@@ -216851,10 +216997,10 @@ Nutzen und Grenzen einfacher mathematischer Modelle in Anwendungen kennen
 hat vertiefte Kenntnisse in einem weiterführenden Themengebiet (FMPäd)
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
+
+
+
+
 
 grundlegende Rechentechniken beherrschen
 Probleme erfassen und in die Sprache der Mathematik übersetzen
@@ -216862,11 +217008,11 @@ mathematische Sachverhalte mündlich und schriftlich korrekt darstellen
 Hilfsmittel zweckmässig einsetzen
 
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 der Mathematik positiv begegnen und bereit sein, Fantasie und Ideenvielfalt bei der Lösung
 mathematischer Probleme einzusetzen
@@ -217048,10 +217194,10 @@ Die Schülerinnen und Schüler wissen über die beobachtete Natur und den mensch
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
+
+
+
+
 
 Funktionsweise der Zelle als Grundeinheit des Lebens erkennen
 Zusammenhänge in der Ökologie verstehen
@@ -217060,14 +217206,14 @@ Gesetzmässigkeiten erkennen
 Grundzüge der Genetik und deren aktuelle Bedeutung kennen
 
 Fertigkeiten
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
 
 Methoden biologischen Erkennens anwenden: Fragen stellen, Hypothesen entwickeln, Experimente planen, beobachten, beschreiben, darstellen und interpretieren
 biologische Sachverhalte klar, nach logischem Aufbau und mit wissenschaftlichem
@@ -217080,10 +217226,10 @@ Informationsquellen erschliessen und einfache wissenschaftliche Texte verarbeite
 interessante Naturbeobachtungen weitergeben können (FMPäd)
 
 Haltung
-•
-•
-•
-•
+
+
+
+
 
 Verantwortung gegenüber der Umwelt wahrnehmen und in persönliche, politische und
 wirtschaftliche Entscheidungsvorgänge einfliessen lassen
@@ -217156,7 +217302,7 @@ Lehrplan FMS
 Didakt.-meth.Hinweise (Querverbindungen)
 Handhabung des Mikroskops und mikroskopischer Techniken
 eigenständiges Beobachten, Zeichnen,
-Pro tokollieren, Auswerten.
+Protokollieren, Auswerten.
 Modelle als Denkhilfen (z.B. Zellorganellen)
 Querverbindungen
 Optik in der Physik
@@ -217199,10 +217345,13 @@ Ausgewählte Aspekte zum Blütenbau wichtiger Pflanzenfamilien der Blütenpflanz
 
 Herbst: z.B. Lippenblütler, Körbchenblütler, Schmetterlingsblütler, Rosengewächse, Gräser
 
+Lebenszyklus von Blütenpflanzen (Samen, Keimung, Bestäubung,
+Fruchtbildung, Früchte)
+
+Herbst/Winter: z.B. Früchte und Verbreitung, Überwinterungsformen
+
 Botanik
 
-Lebenszyklus von Blütenpflanzen (Samen, Keimung, Bestäubung, Frucht- Herbst/Winter: z.B. Früchte und Verbreitung, Überwinbildung, Früchte)
-terungsformen
 Merkmale von Nadelhölzern (z.B. Fichte, Föhre, Lärche)
 Moose, Farne, Pilze und Flechten erkennen
 
@@ -217251,9 +217400,9 @@ Berufsrichtungen.
 Lernziele
 Kenntnisse
 
-•
-•
-•
+
+
+
 
 Physikalische Grunderscheinungen kennen, ihre Zusammenhänge verstehen sowie über
 die zu ihrer Beschreibung notwendigen Begriffe verfügen
@@ -217262,12 +217411,12 @@ Einfache technische Anwendungen verstehen und wichtige technische Anwendungen
 kennen
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 physikalische Erscheinungen im Alltag und im beruflichen Umfeld erkennen
 die physikalischen Zusammenhänge sprachlich und auch mathematisch formulieren
@@ -217278,10 +217427,10 @@ anwenden
 allein und in Gruppen arbeiten
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 Neugierde, Interesse und Verständnis für Natur und Technik aufbringen
 Verbindungen zu anderen Fächern erkennen, entsprechende Kenntnisse an beiden Orten
@@ -217413,14 +217562,14 @@ besonderer Bedeutung. (FMPäd)
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
 
 verschiedene naturwissenschaftliche Modelle und die Grenzen ihrer Anwendbarkeit kennen
 die Ordnung der Stoffe und Stoffgruppen kennen
@@ -217434,12 +217583,12 @@ Wege kennen, die in der Chemie zu naturwissenschaftlicher Erkenntnis führen
 sicherheitsrelevante Aspekte experimentellen Arbeitens kennen (FMPäd)
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 theoretisches Wissen mit Alltagserfahrungen und experimentellen Beobachtungen
 verknüpfen können
@@ -217452,10 +217601,10 @@ durchführen können (FMPäd)
 naturwissenschaftliche Informationen aus Medien und Fachquellen zur selbständigen Bearbeitung von Fragen aus der Alltagswelt nutzen können (FMPäd)
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 neugierig sein und Phänomene entdecken und erklären wollen
 sich der Bedeutung chemischer Aspekte in verschiedenen Lebens- und Wissensbereichen
@@ -217498,23 +217647,23 @@ Ordnung und Gesetzmässigkeiten im Periodensystem der Elemente
 -
 
 Elektronenpaarbindung, zwischenmolekulare Kräfte Hinweis:
-• Die Bindungstypen mit den Eigenschaften der Stoffe
+ Die Bindungstypen mit den Eigenschaften der Stoffe
 Ionenbindung
 in Zusammenhang bringen
 Querverbindungen:
 Metallbindung
-• Geografie: Boden, Mineralien und Gesteine
-• Biologie: Wasser, Boden, Luft, Medizin
-Hinweis:
+ Geografie: Boden, Mineralien und Gesteine
+ Biologie: Wasser, Boden, Luft, Medizin
 Formulieren von Reaktionsgleichungen
-• Chemische Reaktionen beobachten, beschreiben und
+Hinweis:
+ Chemische Reaktionen beobachten, beschreiben und
 Energieumsatz bei chemischen Reaktionen
 in die Formelsprache umsetzen
 Querverbindungen:
 Grundlegende Stoffmengenberechnungen
-• Biologie: Umweltchemie, Ökologie, Stoffwechselvorgänge und Enzyme
-• Physik: Energie, Energieumwandlung, Gasgesetze
-• Gesellschaftswissenschaften: Wirtschaftliche und gesellschaftliche Bedeutung der chemischen Industrie
+ Biologie: Umweltchemie, Ökologie, Stoffwechselvorgänge und Enzyme
+ Physik: Energie, Energieumwandlung, Gasgesetze
+ Gesellschaftswissenschaften: Wirtschaftliche und gesellschaftliche Bedeutung der chemischen Industrie
 
 Atombau
 
@@ -217531,14 +217680,14 @@ Lehrplan FMS
 Didakt.-meth. Hinweise
 (Querverbindungen)
 Hinweis:
-• Denken in Modellen üben, Modellbegriff
+ Denken in Modellen üben, Modellbegriff
 Querverbindungen:
-• Geschichte: Geschichte der Naturwissenschaften
+ Geschichte: Geschichte der Naturwissenschaften
 (z.B. Biografien, auch berühmter Frauen)
-• Wirtschaft: Stoffliche Basis der Industrialisierung
-• Biologie: Diffusion und Osmose in Zellen
+ Wirtschaft: Stoffliche Basis der Industrialisierung
+ Biologie: Diffusion und Osmose in Zellen
 Querverbindung:
-• Physik: Energie, Energieformen (kinetische/potentielle
+ Physik: Energie, Energieformen (kinetische/potentielle
 Energie), Elektrostatik und –dynamik, Radioaktivität
 
 35
@@ -217585,8 +217734,6 @@ Organische Chemie
 Ausgewählte Naturstoffe:
 Kohlenwasserstoffe
 
--
-
 Lehrplan FMS
 
 -
@@ -217599,29 +217746,29 @@ Reaktionen in der organischen Chemie:
 z.B. Veresterung
 
 Hinweis:
-• Beispiele von Säure-Base-Reaktionen im Alltag
+ Beispiele von Säure-Base-Reaktionen im Alltag
 Querverbindungen:
-• Biologie: Umweltchemie, Ökologie
-• Geografie: Luftschadstoffe und Klima
+ Biologie: Umweltchemie, Ökologie
+ Geografie: Luftschadstoffe und Klima
 
 Didakt.-meth. Hinweise
 (Querverbindungen)
 Hinweis:
-• Anwendungen von Redoxvorgängen im Alltag unter
+ Anwendungen von Redoxvorgängen im Alltag unter
 Einbezug der spezifischen Lebenswelten von
 Schülerinnen und Schülern
 Querverbindungen:
-• Biologie: Ökologie, Umweltchemie
-• Geografie: Abfall und Recycling
+ Biologie: Ökologie, Umweltchemie
+ Geografie: Abfall und Recycling
 Hinweis:
-• Stoffliche Grundlagen lebender Organismen
-• Verwendung von Naturstoffen in Produkten des
+ Stoffliche Grundlagen lebender Organismen
+ Verwendung von Naturstoffen in Produkten des
 Alltags
 Querverbindungen:
-• Geografie: Rohstoffe und Energieträger
-• Biologie: Stoffwechselvorgänge, Ernährung Enzyme,
+ Geografie: Rohstoffe und Energieträger
+ Biologie: Stoffwechselvorgänge, Ernährung Enzyme,
 Biomoleküle, Medizin
-• Wirtschaft: Industrialisierung und chemische Technik
+ Wirtschaft: Industrialisierung und chemische Technik
 
 36
 
@@ -217696,20 +217843,20 @@ eines verantwortungsvollen Umgangs mit Natur und Umwelt bewusst.
 
 Lernziele
 Kenntnisse
-•
-•
+
+
 
 die Kenntnisse in Biologie, Chemie, Physik und Geografie fächerübergreifend erweitern
 die Arbeitsmethoden von Biologie, Chemie, Physik und Geografie in ihrem Zusammenspiel
 einüben und anwenden
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 naturwissenschaftliche Erscheinungen im Alltag und im beruflichen Umfeld erkennen
 Zusammenhänge und Gesetzmässigkeiten erkennen und mit den Mitteln der verschiedenen
@@ -217721,10 +217868,10 @@ aus Medien und Fachquellen verstehen, auswerten und umsetzen
 allein und in Gruppen arbeiten
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 Neugierde, Interesse und Verständnis für Natur und Technik aufbringen
 Natur und Technik ganzheitlich auffassen
@@ -217770,19 +217917,19 @@ Didakt.-meth. Hinweise und
 
 Querverbindungen
 Beispiele:
-Zusammenhang zwischen Lebensstil und EnerEnergieproduktion, Energieverteilung und -verbrauch
+Energieproduktion, Energieverteilung und -verbrauch
+Zusammenhang zwischen Lebensstil und EnerChemische Energieformen: Energiereaktionen, Elektrochemie
 giekonsum erkennen.
-Chemische Energieformen: Energiereaktionen, Elektrochemie
 Energietechnik
 Vor- und Nachteile verschiedener Methoden zur
 Umweltproblematik
 Energiegewinnung kennen und sich der Bedeutung des Energiesparens bewusst sein.
-Sich des komplexen Zusammenspiels der Natur
 Wasser
-und seiner verschiedenen Subsysteme bewusst
+Sich des komplexen Zusammenspiels der Natur
 Boden
-sein.
+und seiner verschiedenen Subsysteme bewusst
 Luft
+sein.
 Untersuchungen von Ökosystemen ( u.a. Sukzession, Wassergüte)
 Vor- und Nachteile der Anwendung fossiler und
 Kartierung von Flechten und höheren Pflanzen, Auswertung
@@ -217791,10 +217938,10 @@ Entsorgung
 Einfluss auf das Klima, das Ökosystem und die
 fossile Energieträger
 Gesundheit bewusst werden.
-Das gesellschaftliche Veränderungspotential neuBio- und Gentechnologie
-er und innovativer Technologien kritisch reflektieFertilisationstechnologien
+Bio- und Gentechnologie
+Das gesellschaftliche Veränderungspotential neuFertilisationstechnologien
+er und innovativer Technologien kritisch reflektieStammzellentechnologie
 ren.
-Stammzellentechnologie
 Integrierte Produktion und Biolandbau versus Intensivlandwirtschaft
 Ethische und juristische Konflikte, die sich durch
 Werkstoffe
@@ -217802,8 +217949,8 @@ die Implementierung neuer Technologien ergeben,
 Nukleartechnologie
 nachvollziehen können.
 Sehen und Hören
-Vor- und Nachteile der hormonellen Schwangerschaftsverhütung erkennen.
-Regelungsvorgänge
+Vor- und Nachteile der hormonellen SchwangerRegelungsvorgänge
+schaftsverhütung erkennen.
 Kommunikationstechnik
 Sinneswahrnehmungen, deren neuronale VerarNeurologie: Gehirn, Synapsen, Nervengifte, Wirkung von Medikamen- beitung und der damit einhergehenden Konstruktiten und Drogen
 on von Wirklichkeiten betrachten.
@@ -217838,12 +217985,12 @@ mitzugestalten.
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 verschiedene Gesellschaftsformen und politische Systeme in ihrer Struktur und Entwicklung verstehen. Grundzüge der schweizerischen Verhältnisse kennen
 Verständnis für wirtschaftliche Fragen und Zusammenhänge im internationalen Beziehungsgefüge schaffen und die Stellung der Schweiz in der Weltwirtschaft begreifen
@@ -217857,10 +218004,10 @@ regionaler und nationaler Begebenheiten - hinsichtlich der politischen Strukture
 (FM Päd)
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
+
+
+
+
 
 fähig sein, selbständig Daten zu erheben, zu ordnen und kritisch zu hinterfragen.
 Probleme stichhaltig diskutieren und Lösungsmöglichkeiten formulieren.
@@ -217868,10 +218015,10 @@ Erkenntnisse auf verschiedene Arten präsentieren.
 historische Quellen und Literatur in ihrem Kontext verstehen und kritisch bearbeiten
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 offen sein gegenüber anderen Menschen und Kulturkreisen.
 verantwortungsbewusstes Verhalten gegenüber Natur- und Kulturlandschaften
@@ -217897,13 +218044,6 @@ Inhalte
 
 -
 
-Geschichte:
-Chronologischer Durchgang 20. Jahrhundert
-
--
-
-Lehrplan FMS
-
 Erde als Himmelskörper
 (Erde als Planet, Mondphasen, Gezeiten, Zeitzonen, Jahreszeiten etc.)
 Klimatologie und Meteorologie
@@ -217915,6 +218055,22 @@ etc.)
 Wirtschaftsgeographie
 (Standortfaktoren, Modelle, Länderbeispiele etc.)
 
+Didakt.-meth. Hinweise
+(Querverbindungen)
+In Anbetracht der Fülle des Stoffprogrammes ist ein exemplarisches Unterrichten unumgänglich – wobei die
+Schwerpunkte je nach Interessen der
+Abteilung und Lehrkräfte – unterschiedlich gesetzt werden können.
+Mögliche Querverbindungen:
+Physik, Biologie, Chemie, Wirtschaft
+u. Recht, Mathematik, Informatik.
+
+Geschichte:
+Chronologischer Durchgang 20. Jahrhundert
+
+-
+
+Lehrplan FMS
+
 Durchbruch des Totalen Krieges (Erster Weltkrieg, Frauen und Krieg)
 Die Revolution in Russland
 Totalitarismus und Zweiter Weltkrieg (Faschismus, Nationalsozialismus, Stalinismus)
@@ -217923,16 +218079,6 @@ Nachkriegsordnung und Kalter Krieg
 Grundbegriffe der Politik und Demokratie
 Aktuelle staatskundliche Themen
 Kultureller und gesellschaftlicher Wandel im 20. Jahrhundert (Geschlechterrollen, Arbeitswelt, Jugendkultur etc.)
-
-Didakt.-meth. Hinweise
-(Querverbindungen)
-In Anbetracht der Fülle des
-Stoffprogrammes ist ein exemplarisches Unterrichten unumgänglich –
-wobei die Schwerpunkte je nach Interessen der Abteilung und Lehrkräfte –
-unterschiedlich gesetzt werden können.
-Mögliche Querverbindungen:
-Physik, Biologie, Chemie, Wirtschaft
-u. Recht, Mathematik, Informatik.
 
 Mögliche Querverbindungen:
 Bildnerisches Gestalten, Philosophie,
@@ -217997,17 +218143,17 @@ Inhalte aller drei Jahre gemäss Lehrplan FMS
 Didakt.-meth. Hinweise
 (Querverbindungen)
 
-Die Behandlung von sozialgeschichtlichen Themen der Ur- und Frühgeschichte, der Antike und des Mittelalters werden im gesellschaftswissenschaftlichen Unterricht der FMS in der Regel nicht behandelt. Aus diesem Lokalhistorische wie auch handlungsorientierte Aspekte sollen berücksichtigt werden.
-Grund setzt sich der Geschichtsunterricht dieses Fachmaturitätskurses
+Die Behandlung von sozialgeschichtlichen Themen der Ur- und Frühgeschichte, der Antike und des Mittelalters werden im gesellschaftswissenschaftlichen Unterricht der FMS in der Regel nicht behandelt. Aus diesem Lokalhistorische wie auch handlungsorientierte AsGrund setzt sich der Geschichtsunterricht dieses Fachmaturitätskurses
+pekte sollen berücksichtigt werden.
 vor allem mit ausgewählten Themen der genannten Epochen auseinander.
 
 Ur- und Frühgeschichte
 
-Auf den Spuren der Steinzeit (z.B. Schöpfungsmythen vs. Evolutionsleh- Beschreibung und kritische Analyse von Grabungsbere, Steinzeit: Fakten und Fiktionen, Neandertaler, Neolithische Revolution, funden, Analogiebildung und Vergleiche mit der historischen Überlieferung.
-vorgeschichtliche Kunst)
+Auf den Spuren der Steinzeit (z.B. Schöpfungsmythen vs. Evolutionsleh- Beschreibung und kritische Analyse von Grabungsbere, Steinzeit: Fakten und Fiktionen, Neandertaler, Neolithische Revolution, funden, Analogiebildung und Vergleiche mit der histovorgeschichtliche Kunst)
+rischen Überlieferung.
 Regionalhistorische Aspekte der Frühgeschichte (z.B. Pfahlbau, Hallstatt- Exkursionen, z.B. Pfahlbausiedlung bei Gletterens,
-Landesmuseum Zürich, Burghalde Museum Lenzburg
 gräber, Siedlungen, Helvetier)
+Landesmuseum Zürich, Burghalde Museum Lenzburg
 (Urgeschichtswerkstatt).
 Frühe Hochkulturen (Stadtkultur, z. B. Ägypten oder Zweistromland)
 Querverbindungen:
@@ -218038,7 +218184,9 @@ Längsschnitte, Querschnitte, Fallstudien
 Aspekte mittelalterlichen Lebens (z.B. Alltag in der Agrargesellschaft,
 Wirtschaft, Stadtkultur, Religion, Kunst, Klöster)
 
-Exkursionen: z.B. Baden: Altstadt, Burgruine und neuzeitliche Festung Stein; Wettingen: Ehemaliges Zisterzienserkloster.
+Exkursionen: z.B. Baden: Altstadt, Burgruine und
+neuzeitliche Festung Stein; Wettingen: Ehemaliges
+Zisterzienserkloster.
 
 Alte Eidgenossenschaft
 Querverbindungen:
@@ -218059,7 +218207,8 @@ Bereich
 Inhalte
 (Querverbindungen)
 Die nachfolgende Zusammenstellung von geografischen Themen ist in Anbetracht des zeitlich begrenzten Rahmens als Auswahl zu verstehen. Es sollen insgesamt drei Themen behandelt werden. Sie müssen aus beiden Bereichen
-stammen. Die vorliegende Zusammenstellung baut auf den in der FMS erarbeiteten Grundfertigkeiten auf, wobei insbesondere die nationalen und regionalen Ebenen aufgezeigt und miteinander vernetzt werden sollen.
+stammen. Die vorliegende Zusammenstellung baut auf den in der FMS erarbeiteten Grundfertigkeiten auf, wobei insbesondere die nationalen und regionalen
+Ebenen aufgezeigt und miteinander vernetzt werden sollen.
 
 Physisch geografische Grundlagen:
 
@@ -218115,9 +218264,9 @@ aus Familie und Beruf selbständig zu beurteilen.
 
 Lernziele
 Kenntnisse
-•
-•
-•
+
+
+
 
 wirtschaftliche und rechtliche Zusammenhänge des Alltags primär aus Sicht des privaten Haushaltes erkennen
 Aufbau der schweizerischen Rechtsordnung sowie Grundzüge des öffentlichen Rechts und des
@@ -218126,9 +218275,9 @@ volkswirtschaftliche und betriebswirtschaftliche Grundbegriffe und –zusammenh�
 und die Vernetzung mit anderen Lebensbereichen wahrnehmen
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
+
+
+
 
 elementare ökonomische Erkenntnisse und Methoden auf konkrete Probleme des privaten Haushaltes anwenden
 im Zusammenhang mit einer konkreten Problemstellung vielfältige Informationsquellen auffinden,
@@ -218136,10 +218285,10 @@ beurteilen und nutzen
 häufige, alltagsrelevante Fälle aus dem Privatrecht mit Hilfe von Gesetzestexten lösen
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 wirtschaftliche und rechtliche Gegebenheiten kritisch hinterfragen
 im eigenen Lebensumfeld verantwortlich handeln
@@ -218298,12 +218447,12 @@ Durch Zusammenarbeit mit anderen Fächern werden fachübergreifende Bezüge sich
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 vertiefte gestalterische Kenntnisse besitzen
 Bedeutung und Funktion menschlicher Wahrnehmung kennen
@@ -218313,12 +218462,12 @@ Methoden der Kunstbetrachtung und Bildanalyse kennen
 über Materialkenntnis verfügen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 Grundfertigkeiten besitzen, sich eigenständig gestalterisch auszudrücken
 fähig sein zu analysieren, zu reflektieren, zu urteilen, zu kritisieren
@@ -218329,11 +218478,11 @@ Medien und Präsentationstechniken sinnvoll einsetzen
 vertraut sein im Umgang mit Werkzeugen, Geräten und Medien
 
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 bereit sein, sich mit Kunst und Kultur auseinanderzusetzen
 Experimentierfreude und Risikobereitschaft zeigen
@@ -218389,8 +218538,8 @@ Methoden der Bildbetrachtung kennenlernen
 2. Klasse
 Gestalterische Grund- Raumdarstellungsmethoden
 lagen und Arbeitsbe- grafisches Gestalten, Schrift, Zeichen
-dreidimensionales Gestalten
 reiche
+dreidimensionales Gestalten
 Zufall, Ordnung, Variation
 Farbwirkung, Farbsysteme
 Gestalterische Techniken
@@ -218531,11 +218680,11 @@ Geschlechtsspezifische Inhalte sind integrierter Teil der Ausbildung.
 Lernziele
 Kenntnisse
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Gestaltungsprinzipien und Strukturen von Musik erfassen
 verschiedene Musikarten kennen und erkennen
@@ -218546,11 +218695,11 @@ eigenen Instrumentes kennen
 
 Fähigkeiten und Fertigkeiten
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 eine differenzierte Hörfähigkeit erhalten und erweitern
 sich mit Stimme und Instrument ausdrücken können
@@ -218560,9 +218709,9 @@ sinnvoll üben können
 
 Haltungen
 
-•
-•
-•
+
+
+
 
 für Musik anderer offen sein
 kritisch und aktiv an einem vielfältigen musikalischen Leben teilnehmen
@@ -218736,9 +218885,9 @@ Fachmaturität Pädagogik
 7. Semester
 Melodik und Harmonik
 Die Studierenden sind in der Lage, musikalische Verläufe selbständig zu entziffern und
-musikalisch adäquat umzusetzen (Singen, auf dem eigenen Instrument). Für einfache Lieder können Begleitungen in Form von Ostinati oder Begleitpattern entworfen und auf das
-entsprechende Instrumentarium übertragen werden. Aufgrund der Akkordsymbolschrift
-können bei entsprechend instrumentalen Fertigkeiten Lieder begleitet werden.
+musikalisch adäquat umzusetzen (Singen, auf dem eigenen Instrument). Für einfache
+Lieder können Begleitungen in Form von Ostinati oder Begleitpattern entworfen und auf
+das entsprechende Instrumentarium übertragen werden. Aufgrund der Akkordsymbolschrift können bei entsprechend instrumentalen Fertigkeiten Lieder begleitet werden.
 
 Instrument / Instrumentalunterricht /Ensemblespiel
 
@@ -218782,9 +218931,9 @@ Das Grundlagenfach schafft die Voraussetzungen für eine kontinuierliche Weitera
 
 Lernziele
 Kenntnisse
-•
-•
-•
+
+
+
 
 Aspekte ausgewählter Theorien sowie grundlegende psychologische und pädagogische Begriffe kennen.
 Die Mechanismen sozialer Wahrnehmung und sozialen Verhaltens kennen, vor allem die
@@ -218792,9 +218941,9 @@ Entstehung von Normen, Rollen und Werten.
 Verschiedene Kommunikationsmodelle, Konfliktlösungsstrategien und das Wesen der Beziehungsdynamik kennen.
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
+
+
+
 
 Situationen beobachten, beschreiben und analysieren sowie eigene und fremde Handlungsmuster analysieren können. Emotionalität als wertvollen Aspekt des Lebens wahrnehmen
 und erleben.
@@ -218802,8 +218951,8 @@ Psychologische und pädagogische Texte, Fallbeispiele usw. selbständig bearbeit
 Zur Zusammenarbeit in Gruppen fähig sein. Problemlösungen sowohl einzeln als auch im Dialog und im Gruppengespräch erarbeiten können.
 
 Haltungen
-•
-•
+
+
 
 Wichtige Entscheidungen im Vertrauen auf die eigenen Gefühle und die eigene Selbst- und
 Sachkompetenz fällen können.
@@ -218880,10 +219029,10 @@ dem Internet. Die unterschiedlichen Zugangsweisen von Frauen und Männern werden
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
+
+
+
+
 
 Grundbegriffe, Standards, Funktionsweise eines Computers, seine Komponenten und ihr Zusammenspiel (Hardware und Software), Installation von Hard- und Software sowie den Umgang mit den wichtigsten Fehlermeldungen und auftretenden technischen Problemen kennen
 Grundbegriffe der Kommunikation und Verbindungsmöglichkeiten kennen
@@ -218891,9 +219040,9 @@ die wichtigsten Aspekte bezüglich Datenschutz, Datensicherheit und Virenschutz 
 die Bedeutung der Informationstechnologien, deren Anwendungen im Alltag und die Auswirkungen auf Individuen und Gesellschaft erkennen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
+
+
+
 
 Standardsoftwarepakete kennen und einsetzen (Text, Grafik, Tabellen, Datenbanken).
 Ein Akzent soll bei den gestalterischen Grundsätzen liegen.
@@ -218903,10 +219052,10 @@ kennen
 die verfügbaren Informationstechnologien im Unterricht und im Alltag sinnvoll und nutzbringend einsetzen können
 
 Haltungen
-• den Informationstechnologien als Arbeitshilfsmittel positiv gegenübertreten
-• Informationen und deren Herkunft kritisch beurteilen
-• mit den verfügbaren Informatikmitteln verantwortungsbewusst umgehen
-• bereit sein, über die persönliche Nutzung der Informatikmittel zu reflektieren
+ den Informationstechnologien als Arbeitshilfsmittel positiv gegenübertreten
+ Informationen und deren Herkunft kritisch beurteilen
+ mit den verfügbaren Informatikmitteln verantwortungsbewusst umgehen
+ bereit sein, über die persönliche Nutzung der Informatikmittel zu reflektieren
 Fragen des Datenschutzes in den Umgang mit Informatikmitteln einbeziehen
 
 Lehrplan FMS
@@ -218927,12 +219076,8 @@ Internet
 
 Lehrplan FMS
 
--
-
 Inhalte
-
-Didakt. –meth. Hinweise
-Querverbindungen
+-
 
 Aufbau und Funktionsweise eines Computers
 Peripheriegeräte
@@ -218957,6 +219102,8 @@ Geschichte
 Netzwerkdienste
 Informationen effizient suchen und kritisch bewerten
 
+Didakt. –meth. Hinweise
+Querverbindungen
 am offenen Modell demonstrieren
 
 Deutsch, Gesellschaftswissenschaften
@@ -218994,22 +219141,22 @@ Der Sportunterricht bringt Ausgleich im schulischen und ausserschulischen Leben 
 
 Lernziele
 Kenntnisse
-
-
-
+
+
+
 
 Grundlagen, Strukturen und Zusammenhänge in verschiedenen Spiel- und Sportarten kennen
 die sportliche Leistungsfähigkeit als Teil der Gesundheit und des Wohlbefindens erkennen
 Grundsätze der Trainingslehre kennen
 
 Fertigkeiten und Fähigkeiten
-
-
-
-
-
-
-
+
+
+
+
+
+
+
 
 sportliche Fähigkeiten und Fertigkeiten erwerben, erweitern und anwenden
 die körperliche Leistungsfähigkeit verbessern
@@ -219021,11 +219168,11 @@ daraus
 mit Bewegung kreativ umgehen
 
 Haltungen
-
-
-
-
-
+
+
+
+
+
 
 bereit sein zum Erbringen von Leistungen, zu aktivem Handeln, zur Überwindung von Widerständen, zu fairem Verhalten und zu Teamfähigkeit
 Bewegung, Spiel und Sport als Teil des kulturellen Lebens wahrnehmen
@@ -219104,7 +219251,8 @@ Sportspezifische Grundlagen der Physiologie und Anatomie kennen
 Grundlagen der Trainingslehre kennen
 
 Physik: Drall
-Pädagogik/Psychologie: Umgang mit Emotionen
+Pädagogik/Psychologie: Umgang mit
+Emotionen
 Biologie: Physiologische Aspekte der
 Ausdauer-Sportarten
 Physik: Widerstandskräfte
@@ -219173,106 +219321,6 @@ Biologie, Chemie
 
 64
 
-Sport
-
-Fachmaturität Pädagogik
-
-7. Semester
-Die Schülerinnen und Schüler sollen einen erweiterten Zugang zu spezifisch ausgewählten Themen im Sportunterricht erhalten. Um die Auseinandersetzung mit dem Fach
-Sport in der Schule anzuregen, werden sie bei der Auswahl der konkreten Inhalte aktiv miteinbezogen. Der Fokus wird dabei auf den Sportunterricht an der Primarstufe gerichtet. Das eigene Handeln und Erleben soll im Zentrum stehen, da es durch neue, zielgerichtete Erfahrungen vielfältig reflektiert und mit erworbenem Wissen verknüpft
-werden kann (theoriegestützte Praxis). Die Schülerinnen und Schüler erweitern ihre Kenntnisse über das Bewegungslernen und sollen die persönlichen Fertigkeiten weiter
-entwickeln und festigen können.
-
-Inhalte
-Bewegen,
-Darstellen, Tanzen
-
--
-
-Balancieren, Klettern, Drehen
-
--
-
-Laufen, Springen,
-Werfen
-
--
-
-Spielen
-
--
-
-Lehrplan FMS
-
-Hör-Spiele, Beobachtungsspiele, Tast- und Erkennungsspiele, Hand-Tuch-Spiele, mein Körper,
-Körperhaltungen, Spiele mit dem Physioball
-Alltagsrhythmen, Rhythmusspiele, Schwungseil-Rhythmen, rhythmische Bewegungsbegleitung
-Darstellungs- und Ratespiele, Themen: „Im Traumland“, „Miteinander unterwegs“
-Themenbewusst und kreativ Tanzen, vom Break-Mixer zum Hip-Hop, Volkstänze
-
-Didakt.-meth. Hinweise
-(Querverbindungen)
-Musik, Instrument
-
-Auf Langbank, Schwebekante, Schaukelbrett, bewegliche Geräte, wackliger Unterlage
-Auf allen Vieren, auf der hohen Stange, auf Armen und Schultern, stützend über Hindernisse,
-Klettergarten, Sprossenwand, Kletterwand
-Kopf steuert, Rollen vorwärts, von oben nach unten, Grundmuster Drehen, Rundherum
-Spielerisches Schaukeln: Bsp. „Achtung Krokodile“, „Wie eine Fledermaus“
-Das Rollbrett entdecken, Spielformen mit Pedalo, Fahrrad, Zirkus-Akrobatik, kleine Wettkämpfe
-
-Physik: Biomechanische
-Grundgesetze
-
-Fang- und Laufspiele, Wie laufen Tiere? Wie laufen Menschen?
-Starten-schnell davonrennen, Gräben und Hindernisse überlaufen, lange laufen - laufe dein Alter
-Mit Rhythmus laufen, herausforderndes Springen, in die Weite springen, in die Höhe springen
-Spielerische Herausforderungen beim Werfen, kleine Wettkämpfe
-
-Physik:Bewegungsgesetze
-Biologie: Physio. Aspekte
-Psych.: Ehrgeiz, Leistung,
-Angst
-
-Pädagogik/Psychologie:
-Vertrauen
-
-Physik: Drall
-Jongliertücher/-bälle, Ballone, Goba, Speckbrettli, Minitennis, etc.
-Fertigkeiten: Rollen, Tragen, Werfen-Fangen, Prellen, Ballkunststücke, Ziele treffen, Zehnerlei,
-Miteinander-Gegeneinander Spielen, Matten-Ball-Spiele, Volley-Ball-Spiele
-Ballgefühl mit den Füssen entwickeln, Fuss-Ball-Spiele, Hand-Stock-Gefühl entwickeln, Hockeyspiele
-Spielteams bilden, Leistungsunterschiede im Spiel, Übersicht im Spiel behalten resp. gewinnen, Pädagogik/Psychologie:
-Umgang mit Emotionen
-Brennballspiele, Völker- und Jägerballspiele, Linien-Ball-Spiele
-
-65
-
-Sport
-
-Fachmaturität Pädagogik
-
-7. Semester
-
-Sport im Freien
-
--
-
--
-
-Lehrplan FMS
-
-Umgebung und Wald: Verstecken und entdecken, rund ums Schulhaus, Pläne vergleichen - Tücken erkennen, Orientierungsspiele (OL), Laufen und gut beobachten, Gruppenspiele auf Wiesen, grossen Plätzen und im Wald
-Wasser: Auftrieb erfahren, Wasserlage erfahren, unter Wasser, Tauchen, Wettkämpfe, Ballspiele, Springen ins Wasser, Distanzschwimmen, Schwimmen in Brust- und Rückenlage
-Schnee und Eis: Rutschen und Gleiten auf Schnee oder Eis
-
-Biologie
-
-Sicherheitsaspekte
-Physik: Widerstandskräfte
-
-66
-
 C. Projektunterricht und Abschlussarbeit;
 Fachmaturitätsarbeit
 Bedeutung des Fachs und Bildungsziele
@@ -219313,7 +219361,7 @@ Sie vermeiden Plagiate.
 
 Lehrplan FMS
 
-67
+65
 
 Projektunterricht und Abschlussarbeit; Fachmaturitätsarbeit
 2. Jahr/2. Sem.
@@ -219339,10 +219387,10 @@ Aspekte der Projekttheorie
 - Methoden der Präsentation/Archivierung
 - Beurteilungsinstrumente
 - Gruppendynamik
-- Themenwahl (Projektideen einbringen, Auswahlverfahren)
 3. Jahr/1. Sem.
-- Ziele und Produkt/Produkte bestimmen (Projektbeschrieb)
+- Themenwahl (Projektideen einbringen, Auswahlverfahren)
 Abschlussarbeit
+- Ziele und Produkt/Produkte bestimmen (Projektbeschrieb)
 - Planung/Grundlagenbeschaffung (Projektskizzen, Projektpläne,
 Arbeits- und Zeitpläne)
 - Realisierung des Projektes (Arbeit am Projekt, Koordination)
@@ -219363,7 +219411,7 @@ Lehrplan FMS
 Didaktisch - methodische Hinweise
 (Querverbindungen)
 Im Kurzprojekt werden projektrelevante Inhalte und Methoden erprobt.
-• alle Fachbereiche möglich
+ alle Fachbereiche möglich
 
 Die Projekttheorie richtet sich nach den Anforderungen
 eines schulischen Lernprojektes.
@@ -219381,7 +219429,7 @@ zur Seite. Die inhaltlichen und formalen Anforderungen
 werden von den Schulen definiert. Die Schülerinnen und
 Schüler bestätigen schriftlich, alle verwendeten Quellen
 angegeben zu haben.
-68
+66
 
 D.
 
@@ -219395,22 +219443,22 @@ Bedeutung des Fachs und Bildungsziele
 Im berufsfeldbezogenen Fach Medienkunde erwerben die Schülerinnen und Schüler die notwendigen Fähigkeiten zur aktiven und kritischen Nutzung von verschiedenen Kommunikationsund Informationstechniken. Sie erhalten Einblicke in den Informationsprozess der Gesellschaft,
 in die Produktionsbetriebe und Marktverhältnisse, die sie befähigen, Mitteilungen und Bilder historisch, sozial, kulturell und ästhetisch einzuordnen. Projektorientiertes Arbeiten und Exkursionen zu Medienunternehmungen stellen einen engen Bezug zur Berufspraxis her.
 Der Unterricht im Fach Medienkunde
-• fördert die Kompetenz in der Nutzung von Medien bei der Beschaffung, Verarbeitung und
+ fördert die Kompetenz in der Nutzung von Medien bei der Beschaffung, Verarbeitung und
 Darstellung von Informationen in Wort, Bild und Ton
-• lässt die Schülerinnen und Schüler das Medienangebot in seinem sozialen, ökonomischen,
+ lässt die Schülerinnen und Schüler das Medienangebot in seinem sozialen, ökonomischen,
 politischen und kulturellen Umfeld erfassen
-• fördert die Kreativität im eigenen Einsatz von Medien (z.B. Reportage, OnlineSchülerzeitung, Werbespot usw.)
+ fördert die Kreativität im eigenen Einsatz von Medien (z.B. Reportage, OnlineSchülerzeitung, Werbespot usw.)
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
 
 über ein begriffliches Instrumentarium zur Arbeit mit Medien verfügen
 die Medienlandschaft und ihre Entwicklung überblicken
@@ -219423,11 +219471,11 @@ und historischen gesellschaftlichen Kontext analysieren
 Medienarbeitsplätze kennen lernen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
 
 traditionelle und neue Medien effizient zur Informationsbeschaffung nutzen
 Informationen auswählen, ordnen, bewerten
@@ -219437,11 +219485,11 @@ nutzen
 eigene Medienprojekte mit der geeigneten Technik umsetzen
 
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 mit Massenmedien und Medienprodukten kritisch umgehen
 bezüglich Formen der Beeinflussung durch Medien sensibilisiert sein
@@ -219452,7 +219500,7 @@ Einsatzmöglichkeiten unterschiedlicher Medien kreativ nutzen
 
 Lehrplan FMS
 
-69
+67
 
 Medienkunde
 2. und 3. Klasse
@@ -219505,7 +219553,7 @@ Produktion von audiovisuellen
 Dokumenten.
 Realisation von Medienprojekten
 
-70
+68
 
 Informatik
 
@@ -219523,18 +219571,18 @@ Fremdinformationen gezielt und kritisch nutzen.
 Lernziele
 
 Kenntnisse
-•
-•
+
+
 
 die im ersten Jahr errungenen Kenntnisse im Bereich der Office- und Multimediaanwendungen
 vertiefen
 grundlegende Begriffe und Arten der Netzwerktechnologien kennen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
+
+
+
+
 
 Einsatz der Standardsoftwarepakete, insbesondere anhand von anwendungsübergreifenden
 Aufgaben, vertiefen
@@ -219544,13 +219592,13 @@ umsetzen.
 Handbücher und Online Hilfen sinnvoll nützen
 
 Haltungen
-•
+
 
 bereit sein, selbstständig Probleme zu lösen und die erworbenen Kenntnisse zu erweitern
 
 Lehrplan FMS
 
-71
+69
 
 Informatik
 2. und 3. Klasse
@@ -219560,11 +219608,10 @@ Office
 Multimedia
 
 Berufsfeldbezogenes Fach
-Inhalte
-
 Didakt. –meth. Hinweise,
 Querverbindungen
 
+Inhalte
 -
 
 Gestalten von Dokumenten
@@ -219648,7 +219695,7 @@ Animationen
 Dynamische Pages
 Publizieren
 
-72
+70
 
 Naturwissenschaften mit Praktikum
 
@@ -219668,51 +219715,51 @@ welche die Entfaltung ihrer Persönlichkeit fördern. Durch den Schwerpunkt auf 
 
 Lernziele
 Kenntnisse
-•
+
 
 Grundlagen der Humanbiologie kennen
 
-•
+
 
 Einfluss von Umweltbelastungen und dem eigenen Verhalten auf unsere Gesundheit
 erkennen (z.B. Krankheiten, Sucht und Drogen)
 
 Fähigkeiten und Fertigkeiten
-•
+
 
 Methoden biologischen Erkennens anwenden: Experimente planen, beobachten,
 beschreiben, darstellen und interpretieren
 
-•
+
 
 sowohl alleine arbeiten können als auch die Teamfähigkeit stärken
 
-•
+
 
 Modelle als Denkhilfen einsetzen
 
-•
+
 
 einfache technische Hilfsmittel einsetzen und sachgerecht damit umgehen
 
 Haltungen
-•
+
 
 Bewusstsein für die Komplexität des eigenen Körpers entwickeln, was zu einer
 gesundheitsbewussten Lebenshaltung beitragen soll
 
-•
+
 
 sich der Stellung des Menschen in der Natur bewusst werden und sich der Umwelt
 gegenüber verantwortlich fühlen
 
-•
+
 
 sich seiner Fähigkeiten bewusst sein und diese gezielt einsetzen können
 
 Lehrplan FMS
 
-73
+71
 
 Naturwissenschaften mit Praktikum
 Biologie
@@ -219800,7 +219847,7 @@ Gesundheit verstehen
 (Querverbindungen mit Chemie, Physik und
 Psychologie)
 
-74
+72
 
 Naturwissenschaften mit Praktikum
 Physik
@@ -219816,27 +219863,27 @@ Das Arbeiten mit verschiedenen modernen Geräten in kleinsten Gruppen fördert p
 Lernziele
 Kenntnisse
 
-• Physikalische Grunderscheinungen im allgemeinen kennen, ihre Zusammenhänge mit biologisch-physiologischen Vorgängen verstehen sowie über die zu ihrer Beschreibung notwendigen Begriffe verfügen
-• Physikalische Arbeitsweisen kennen: Beobachtung, Experiment, Modell, Gesetz, Theorie
-• Technische Anwendungen, besonders im beruflichen Umfeld, kennen und verstehen
+ Physikalische Grunderscheinungen im allgemeinen kennen, ihre Zusammenhänge mit biologisch-physiologischen Vorgängen verstehen sowie über die zu ihrer Beschreibung notwendigen Begriffe verfügen
+ Physikalische Arbeitsweisen kennen: Beobachtung, Experiment, Modell, Gesetz, Theorie
+ Technische Anwendungen, besonders im beruflichen Umfeld, kennen und verstehen
 Fertigkeiten und Fähigkeiten
-• physikalische Grundgesetze in den Erscheinungen im Alltag und im beruflichen Umfeld
+ physikalische Grundgesetze in den Erscheinungen im Alltag und im beruflichen Umfeld
 erkennen
-• einfache physikalischen Zusammenhänge sprachlich und auch mathematisch formulieren
-• praxisnahe Probleme verstehen und mathematisch lösen
-• mit gängigen Geräten und Instrumenten sachgemäss umgehen
-• Mittel der Informatik einsetzen können
-• Resultate in geeigneter Form darstellen
-• verschiedenartige Experimente selbstständig durchführen und auswerten
-• naturwissenschaftliche Informationen aus Medien und Fachquellen verstehen und anwenden
+ einfache physikalischen Zusammenhänge sprachlich und auch mathematisch formulieren
+ praxisnahe Probleme verstehen und mathematisch lösen
+ mit gängigen Geräten und Instrumenten sachgemäss umgehen
+ Mittel der Informatik einsetzen können
+ Resultate in geeigneter Form darstellen
+ verschiedenartige Experimente selbstständig durchführen und auswerten
+ naturwissenschaftliche Informationen aus Medien und Fachquellen verstehen und anwenden
 können
-• allein und in Gruppen arbeiten
+ allein und in Gruppen arbeiten
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Neugierde, Interesse und Verständnis für Natur und Technik aufbringen
 Freude am Einsatz und Umgang technischer Hilfsmittel
@@ -219847,7 +219894,7 @@ Schlüsselrolle einnehmen
 
 Lehrplan FMS
 
-75
+73
 
 Naturwissenschaften mit Praktikum
 Physik
@@ -219901,7 +219948,7 @@ Atomkerne, Isotope, Röntgenstrahlung, radioaktive Strahlung, radioak- Medizin: 
 tiver Zerfall, Kernenergie
 Technik: Kernkraftwerke
 
-76
+74
 
 Naturwissenschaften mit Praktikum
 
@@ -219918,12 +219965,12 @@ Hilfe wissenschaftlicher Experimente Erkenntnisse gewonnen werden können.
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 verschiedene chemische Methoden und die Möglichkeiten und Grenzen ihrer Anwendbarkeit
 kennen
@@ -219936,11 +219983,11 @@ Umweltproblemen beitragen kann
 Wege kennen, die in der Chemie zu naturwissenschaftlicher Erkenntnis führen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
 
 theoretisches Wissen mit Alltagserfahrungen und experimentellen Beobachtungen verknüpfen
 können
@@ -219952,15 +219999,15 @@ die Formelsprache anwenden können
 sich in fachlich korrekter Sprache mündlich und schriftlich ausdrücken können
 
 Haltungen
-• neugierig sein und Phänomene entdecken und erklären wollen
-• sich der Bedeutung chemischer Versuche und Methoden in verschiedenen Lebens- und
+ neugierig sein und Phänomene entdecken und erklären wollen
+ sich der Bedeutung chemischer Versuche und Methoden in verschiedenen Lebens- und
 Wissensbereichen bewusst sein
-• sich kritisch mit Aussagen in den Medien und mit neuen Entwicklungen auseinandersetzen
-• massvoll und verantwortungsbewusst mit Stoffen umgehen
+ sich kritisch mit Aussagen in den Medien und mit neuen Entwicklungen auseinandersetzen
+ massvoll und verantwortungsbewusst mit Stoffen umgehen
 
 Lehrplan FMS
 
-77
+75
 
 Naturwissenschaften mit Praktikum
 Chemie
@@ -219974,8 +220021,8 @@ Berufsfeldbezogenes Fach
 Didakt.-meth. Hinweise
 (Querverbindungen)
 Querverbindungen:
-• Geografie: Kernkraft
-•
+ Geografie: Kernkraft
+
 
 Vertiefung von
 Säure-BaseReaktionen
@@ -220003,11 +220050,11 @@ Radioaktivität (z.B. Röntgen, Kontrastmittel,
 Forschung)
 
 Hinweis:
-• Experimente korrekt durchführen, beobachten
+ Experimente korrekt durchführen, beobachten
 und interpretieren
 
 Querverbindungen:
-• Biologie: Umweltchemie, Farbstoffe, Pflanzeninhaltsstoffe, Drogen, Methoden in der
+ Biologie: Umweltchemie, Farbstoffe, Pflanzeninhaltsstoffe, Drogen, Methoden in der
 Medizin
 
 Ausgewählte analytische Methoden:
@@ -220028,21 +220075,21 @@ Aufschlüsse
 Ausgewählte Reaktionen und Synthesen
 z.B. Verseifung, Aspirinsynthese
 
-•
+
 
 Geografie: Boden, Gesteine
 
-•
+
 
 Querverbindungen:
 Biologie: Medizin
 
-•
+
 
 Geografie/Wirtschaft: Rohstoffe, chemische
 Industrie
 
-78
+76
 
 Psychologie – Pädagogik
 
@@ -220061,20 +220108,21 @@ Ein weiteres Ziel des Unterrichts ist, eine kritische Einstellung zu Ideologien,
 
 Lernziele
 Kenntnisse
-•
-•
-•
+
+
+
 
-Grundlegende psychologische und pädagogische Begriffe sowie ausgewählte Theorien kennen. Exemplarische Fragestellungen und Argumentationsweisen begreifen und anwenden.
+Grundlegende psychologische und pädagogische Begriffe sowie ausgewählte Theorien kennen.
+Exemplarische Fragestellungen und Argumentationsweisen begreifen und anwenden.
 Einflussfaktoren in Bezug auf soziale Wahrnehmung und soziales Verhalten sowie konstituierende
 und dynamisierende Elemente von Gruppen kennen, vor allem die Entstehung von Normen, Rollen
 und Werten.
 Erkennen, dass eigene Handlungen die Mitwelt beeinflussen und dass eine veränderte Mitwelt ihrerseits die eigene Weltsicht verändert.
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
+
+
+
 
 Die eigene Meinung argumentativ begründen und vertreten. Argumente anderer nachvollziehen und
 auf ihre Stichhaltigkeit hin prüfen, die eigene Meinung kritisch hinterfragen sowie Differenzen und
@@ -220084,9 +220132,9 @@ Zur Zusammenarbeit in Gruppen fähig sein. Konflikte analysieren und die Suche n
 können.
 
 Haltungen
-•
-•
-•
+
+
+
 
 Bereit sein, Dingen und Ereignissen, Meinungen und Zeitströmungen fragend zu begegnen und immer wieder über das Gegebene hinauszublicken.
 Wichtige Entscheidungen im Vertrauen auf die eigenen Gefühle und die eigene Selbst- und Sachkompetenz fällen können.
@@ -220094,7 +220142,7 @@ Jeden Menschen als kompetentes Wesen mit Entwicklungsmöglichkeiten betrachten.
 
 Lehrplan FMS
 
-79
+77
 
 Psychologie - Pädagogik
 
@@ -220152,18 +220200,18 @@ Gesellschaftswissenschaften,
 Biologie, Sprachen
 
 Methodisch-didaktische Hinweise
-• Ausgehend von der Tatsache, dass die Adoleszenz die zweite Chance im Leben des Menschen darstellt, wo er seine kindliche Prägung korrigieren
+ Ausgehend von der Tatsache, dass die Adoleszenz die zweite Chance im Leben des Menschen darstellt, wo er seine kindliche Prägung korrigieren
 und erweitern kann, wo er verbindlich von der Familie in die Gesellschaft eintritt und wo sich sein Verhältnis zu sich selbst, zu Partnerschaft und Arbeit,
 zu Gruppen und Institutionen gestaltet, stellt dieses Fach ein wichtiges Versuchs-, Übungs- und Bewährungsfeld dar.
-• Der Unterricht ist exemplarisch, problembezogen und orientiert sich an den Interessen der Schülerinnen und Schüler. Es geht um Fragen der eigenen
+ Der Unterricht ist exemplarisch, problembezogen und orientiert sich an den Interessen der Schülerinnen und Schüler. Es geht um Fragen der eigenen
 Existenz, der Identität, des Zusammenlebens sowie des individuellen und des sozialen Wandels.
-• Die am Unterricht Beteiligten bringen eigenständige Inhalte, Ideen und Erfahrungen aus ihrem Leben in den Lernprozess ein. Dadurch übernehmen
+ Die am Unterricht Beteiligten bringen eigenständige Inhalte, Ideen und Erfahrungen aus ihrem Leben in den Lernprozess ein. Dadurch übernehmen
 die Studierenden auch Mitverantwortung für den Unterricht.
-• Die Studierenden erarbeiten Wissensinhalte selbständig und im Klassengespräch. Die Eigenverantwortung und die Gruppenarbeit werden gezielt gefördert.
+ Die Studierenden erarbeiten Wissensinhalte selbständig und im Klassengespräch. Die Eigenverantwortung und die Gruppenarbeit werden gezielt gefördert.
 
 Lehrplan FMS
 
-80
+78
 
 Gestalten
 
@@ -220184,7 +220232,7 @@ Gestalten und als Gestalterisches Werken oder integrativ unterrichtet werden.
 
 Lehrplan FMS
 
-81
+79
 
 Gestalten
 Bildnerisches Gestalten
@@ -220224,7 +220272,7 @@ Toleranz und Offenheit im Umgang mit Mensch und Umwelt zeigen
 
 Lehrplan FMS
 
-82
+80
 
 Gestalten
 Bildnerisches Gestalten
@@ -220234,18 +220282,18 @@ Inhalte
 
 Gestalterische Grund- Raumdarstellungsmethoden
 lagen und Arbeitsbe- Grafisches Gestalten, Schrift, Zeichen
-Dreidimensionales Gestalten
 reiche
+Dreidimensionales Gestalten
 Zufall, Ordnung, Variation
 Farbwirkung, Farbsysteme
-Die aus dem 1. Jahr bekannten Techniken werden ergänzt durch
 Gestalterische
-Fotografie und andere Medien
+Die aus dem 1. Jahr bekannten Techniken werden ergänzt durch
 Techniken
+Fotografie und andere Medien
 Dreidimensionale Techniken
 Gestalterische Theo- Spezifische Themen aus der Farbenlehre
-Überblick über die Kunstgeschichte des 20. und 21. Jh.
 rien
+Überblick über die Kunstgeschichte des 20. und 21. Jh.
 Fachspezifisches Vokabular
 
 Berufsfeldbezogenes Fach
@@ -220289,7 +220337,7 @@ Ausstellungsbesuche
 Atelierbesuche, Kontakte mit Künstlerinnen und Künstlern
 Präsentationstechniken
 
-83
+81
 
 Gestalten
 Gestalterisches Werken
@@ -220298,12 +220346,12 @@ Berufsfeldbezogenes Fach
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 Die Schülerinnen und Schüler kennen verschiedene Gestaltungsansätze.
 Sie haben Grundkenntnisse in Kunst-, Kultur- und Designtheorie.
@@ -220313,11 +220361,11 @@ Sie können selbstständig ein Projekt planen, durchführen und beurteilen.
 Sie können Werkprozesse analysieren und reflektieren.
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Die Schülerinnen und Schüler erarbeiten Konzepte, Pläne und Modelle anhand von Beobachtungen, Wissen, Fantasien und Gefühlen.
 Sie können diese materialgerecht in Gegenstände, Objekte, Produkte umsetzen.
@@ -220326,10 +220374,10 @@ Sie berücksichtigen und bevorzugen umweltschonende und ungefährliche Verarbeit
 Sie analysieren und reflektieren eigene und fremde Prozesse und Produkte.
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 Die Schülerinnen und Schüler sind an aktuellen gestalterischen und kulturellen Prozessen
 interessiert.
@@ -220340,7 +220388,7 @@ Sie sind sich der Verantwortung des Menschen gegenüber der Natur bewusst.
 
 Lehrplan FMS
 
-84
+82
 
 Gestalten
 Gestalterisches Werken
@@ -220353,6 +220401,9 @@ Skulptur
 Objekt
 
 Gestalten von einfachen Skulpturen / Objekten
+
+Design
+
 - kennen lernen einfacher Gestaltungsgrundlagen
 - sich auseinandersetzen mit aktuellem Kunstgeschehen
 - analysieren, entwerfen, experimentieren, verdichten, auswählen
@@ -220360,9 +220411,6 @@ Gestalten von einfachen Skulpturen / Objekten
 Holz, Acryl o.ä.)
 - präsentieren, besprechen, beurteilen der Objekte/Figuren
 - reflektieren der Prozesse und Erfahrungen
-
-Design
-
 Entwickeln und gestalten eines Gebrauchsgegenstandes
 
 Eigenes Projekt
@@ -220395,7 +220443,7 @@ Bildnerisches Gestalten
 Einbezug anderer Fachbereiche und externer
 Personen nach Bedarf
 
-85
+83
 
 Gestalten
 Gestalterisches Werken
@@ -220461,7 +220509,7 @@ Projektunterricht
 Projektunterricht
 Weitere Fachbereiche je nach Projektthema
 
-86
+84
 
 Individuum und Gesellschaft
 
@@ -220480,46 +220528,46 @@ sowohl das Zusammenleben von Menschen unterschiedlicher Herkunft und kultureller
 der Berufs- und Arbeitswelt und im privaten Leben zu bestimmen. Es ermutigt sie, eigene Handlungsmöglichkeiten zu erkennen und Verständigungsprozesse mitzugestalten.
 Lernziele
 Kenntnisse
-• sich Kenntnisse über die eigenen Lebensbedingungen aneignen und ein Bewusstsein
+ sich Kenntnisse über die eigenen Lebensbedingungen aneignen und ein Bewusstsein
 entwickeln für die eigene Sozialisation
-• erkennen, was es bedeutet, unter erschwerten Bedingungen aufzuwachsen und zu leben
-• andere Kulturen und ihre Lebensbedingungen kennen und Unterschiede und Ähnlichkeiten zur eigenen Kultur wahrnehmen
-• den rechtlichen Status der ausländischen Wohnbevölkerung in der Schweiz kennen
-• wichtige Vorgänge der Globalisierung und ökonomisch–ökologisch-soziale Zielkonflikte
+ erkennen, was es bedeutet, unter erschwerten Bedingungen aufzuwachsen und zu leben
+ andere Kulturen und ihre Lebensbedingungen kennen und Unterschiede und Ähnlichkeiten zur eigenen Kultur wahrnehmen
+ den rechtlichen Status der ausländischen Wohnbevölkerung in der Schweiz kennen
+ wichtige Vorgänge der Globalisierung und ökonomisch–ökologisch-soziale Zielkonflikte
 kennen
-• Geschichte, Funktion und Erscheinungsformen von Ein- und Auswanderung, Diskriminierung, Nationalismus und Rassismus an ausgewählten Beispielen kennen
-• weit reichende Wirkungen von Konsumverhalten und wirtschaftlichem Handeln kennen
-• die Verflechtung wichtiger Entscheidungsebenen (persönliche, lokale, regionale, nationale, globale) kennen
+ Geschichte, Funktion und Erscheinungsformen von Ein- und Auswanderung, Diskriminierung, Nationalismus und Rassismus an ausgewählten Beispielen kennen
+ weit reichende Wirkungen von Konsumverhalten und wirtschaftlichem Handeln kennen
+ die Verflechtung wichtiger Entscheidungsebenen (persönliche, lokale, regionale, nationale, globale) kennen
 Fertigkeiten und Fähigkeiten
-• eigene Wahrnehmungen, Urteile, Empfindungen, Verhaltensgewohnheiten bei der Begegnung mit Fremdem oder Fremden (z.B. Ausländern, Minderheiten oder Randgruppen) erkennen und verstehen
-• eigene Stärken kennen und Selbstwertgefühl ausbilden
-• die Prozesse, Risiken und Gestaltungsmöglichkeiten der Globalisierung reflektieren und
+ eigene Wahrnehmungen, Urteile, Empfindungen, Verhaltensgewohnheiten bei der Begegnung mit Fremdem oder Fremden (z.B. Ausländern, Minderheiten oder Randgruppen) erkennen und verstehen
+ eigene Stärken kennen und Selbstwertgefühl ausbilden
+ die Prozesse, Risiken und Gestaltungsmöglichkeiten der Globalisierung reflektieren und
 an Beispielen darstellen
-• Urteilsbildung und Entwicklung von Handlungsoptionen am Leitbild einer nachhaltigen
+ Urteilsbildung und Entwicklung von Handlungsoptionen am Leitbild einer nachhaltigen
 Entwicklung und an geltenden Menschenrechten orientieren
-• gemeinsame Handlungsrichtlinien aus unterschiedlichen Traditionen entwickeln
-• Dialog- und Konfliktfähigkeit ohne Gewalt entwickeln
-• auf der Grundlage gesicherter Kenntnisse sowie sprachlicher und methodischer Fähigkeiten den Lernprozess selbst organisieren
+ gemeinsame Handlungsrichtlinien aus unterschiedlichen Traditionen entwickeln
+ Dialog- und Konfliktfähigkeit ohne Gewalt entwickeln
+ auf der Grundlage gesicherter Kenntnisse sowie sprachlicher und methodischer Fähigkeiten den Lernprozess selbst organisieren
 
 Lehrplan FMS
 
-87
+85
 
 Haltungen
-• Offenheit für Erfahrungen und Begegnungen aufbringen, sich auf Perspektivenwechsel
+ Offenheit für Erfahrungen und Begegnungen aufbringen, sich auf Perspektivenwechsel
 einlassen
-• das eigene Handeln und das Handeln anderer im Kontext ihrer jeweiligen Lebensbedingungen, historischen Erfahrungen und Wertvorstellungen sehen
-• Andersartigkeit respektieren und schätzen
-• Konflikte nicht verdrängen, sondern gewaltfrei austragen und nach gemeinsam gefundenen Regeln beilegen
-• solidarische Verhaltensweisen entwickeln, Verständigungsprozesse mitgestalten
-•
+ das eigene Handeln und das Handeln anderer im Kontext ihrer jeweiligen Lebensbedingungen, historischen Erfahrungen und Wertvorstellungen sehen
+ Andersartigkeit respektieren und schätzen
+ Konflikte nicht verdrängen, sondern gewaltfrei austragen und nach gemeinsam gefundenen Regeln beilegen
+ solidarische Verhaltensweisen entwickeln, Verständigungsprozesse mitgestalten
+
 .
 
 Sie sind sich der Verantwortung des Menschen gegenüber der Natur bewusst.
 
 Lehrplan FMS
 
-88
+86
 
 Individuum und Gesellschaft
 
@@ -220529,7 +220577,8 @@ Lerninhalte und Fächerkombinationen gelten für eine Einführungsphase von zwei
 Das Fach Individuum und Gesellschaft ergänzt und vertieft das Grundlagenfach Gesellschaftswissenschaften im Berufsfeld Soziale Arbeit. Es dient der
 Förderung der eigenständigen Arbeit, der Eigeninitiative sowie der Zusammenarbeit in Gruppen. Es knüpft an der eigenen Lebenswelt der Lernenden an
 und berücksichtigt aktuelle Themen.
-Die Inhalte sollen und können jeweils aus der Perspektive der beiden Fachbereiche untersucht und dargestellt werden. Die Inhalte verstehen sich als exemplarisch. Je nach Vorleistung in anderen Fächern werden Themen ausgewählt.
+Die Inhalte sollen und können jeweils aus der Perspektive der beiden Fachbereiche untersucht und dargestellt werden. Die Inhalte verstehen sich als
+exemplarisch. Je nach Vorleistung in anderen Fächern werden Themen ausgewählt.
 Geschichte / Psychologie und Pädagogik
 
 (2. Klasse)
@@ -220542,11 +220591,11 @@ Didaktisch-methodische Hinweise, Querverbindungen
 
 Soziale Identität (Kindheit/Jugendalter)
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Bildungs- und Chancengleichheit
 Familienstrukturen
@@ -220554,14 +220603,14 @@ Working poors
 Siedlungssoziologie
 Medien und Gewalt
 
-•
+
 
 Generationen (Alt und
 Jung)
 
-•
-•
-•
+
+
+
 
 Generationenvertrag und soziale Sicherheit
 Demographie
@@ -220569,10 +220618,10 @@ Umgang mit dem Alter
 
 Migration und Fremdsein
 
-•
-•
-•
-•
+
+
+
+
 
 Aus- und Einwanderungsgeschichte der Schweiz
 Heimatbegriff
@@ -220581,10 +220630,10 @@ Rassismus, FremdenFeindlichkeit
 
 Gender Studies
 
-•
-•
-•
-•
+
+
+
+
 
 Geschlechtsspezifische Sozialisation
 Gleichberechtigung zwischen Mann und Frau
@@ -220596,15 +220645,15 @@ Anknüpfen an der eigenen Lebenswelt
 
 Folgende Arbeitsformen werden angemessen in den
 Unterricht integriert bzw. eingeübt:
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
+
 
 Präsentationen / Vorträge
 Gruppenarbeiten
@@ -220618,16 +220667,16 @@ Umfragen
 
 Folgende Arbeitstechniken werden gezielt angewendet
 
-89
+87
 
 Erleben der Gesellschaft
 (Normen und Abweichungen)
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Gesellschaftsmodelle (Milieu, Schicht etc.)
 Leistungsgesellschaft und Arbeitslosigkeit
@@ -220638,9 +220687,9 @@ Hilflose Helfer
 Geographie / Wirtschaft und Recht
 
 und gefördert
-• protokollieren / dokumentieren
-• Statistiken erstellen / darstellen / interpretieren
-• Medienrecherche (Mediothek, Internet) und Medienanalyse
+ protokollieren / dokumentieren
+ Statistiken erstellen / darstellen / interpretieren
+ Medienrecherche (Mediothek, Internet) und Medienanalyse
 
 (3. Klasse)
 
@@ -220652,11 +220701,11 @@ Didaktisch-methodische Hinweise, Querverbindungen
 
 Globalisierung
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 internationale Arbeitsteilung (Konsumgüter, Dienstleistungen)
 internationale Organisationen und multinationale Unternehmen
@@ -220664,16 +220713,16 @@ globale Umweltprobleme, Ressourcenknappheit
 Handelsströme
 Ferntourismus
 
-•
+
 
 Schweiz und Europa
 
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 bilaterale Verträge / EU-Beitrittsfrage
 Verkehrströme
@@ -220684,10 +220733,10 @@ EU-Verfassung
 
 Soziale Sicherheit
 
-•
-•
-•
-•
+
+
+
+
 
 Sozialversicherungen, Sozialhilfe, Working Poor
 Demographie
@@ -220696,9 +220745,9 @@ Gesundheit und deren Kosten
 
 Strafe
 
-• Strafrecht, Strafprozess, Zwecke von Strafen
-• Strafe in verschiedenen Kulturen
-• Todesstrafe
+ Strafrecht, Strafprozess, Zwecke von Strafen
+ Strafe in verschiedenen Kulturen
+ Todesstrafe
 
 Lehrplan FMS
 
@@ -220706,15 +220755,15 @@ Anknüpfen an der eigenen Lebenswelt
 
 Folgende Arbeitsformen werden angemessen in den
 Unterricht integriert bzw. eingeübt:
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
+
 
 Präsentationen / Vorträge
 Gruppenarbeiten
@@ -220729,7 +220778,7 @@ Umfragen
 Folgende Arbeitstechniken werden gezielt angewendet
 und gefördert:
 
-90
+88
 
 Mensch und Arbeit
 
@@ -220737,25 +220786,25 @@ Wohnen
 
 Lehrplan FMS
 
-• Arbeitsrecht, Gewerkschaften, Verbände, Gesamtarbeitsverträge
-• Lohngerechtigkeit / Einkommensverteilung
-• Arbeitsbedingungen weltweit, Kinderarbeit
-• Arbeitswelten
-•
-•
-•
-•
+ Arbeitsrecht, Gewerkschaften, Verbände, Gesamtarbeitsverträge
+ Lohngerechtigkeit / Einkommensverteilung
+ Arbeitsbedingungen weltweit, Kinderarbeit
+ Arbeitswelten
+
+
+
+
 
-• protokollieren / dokumentieren
-• Statistiken erstellen / darstellen / interpretieren
-• Medienrecherche (Mediothek, Internet) und Medienanalyse
+ protokollieren / dokumentieren
+ Statistiken erstellen / darstellen / interpretieren
+ Medienrecherche (Mediothek, Internet) und Medienanalyse
 
 Miete oder Eigentum? / Mietrecht
 Wohnen in aller Welt / Lebensqualität-Lebensstandard
 Standortfaktoren
 urbane und ländliche Räume
 
-91
+89
 
 E
 
@@ -220776,12 +220825,12 @@ leisten und so auch Impulse für eine aktive Freizeitgestaltung geben.
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 Die Schülerinnen und Schüler kennen verschiedene Gestaltungsansätze.
 Sie haben Grundkenntnisse in Kunst-, Kultur- und Designtheorie.
@@ -220790,13 +220839,13 @@ Sie haben Kenntnisse über verschiedene Werkstoffe und ihre Verarbeitungsmöglic
 Sie können selbstständig ein Projekt planen, durchführen und beurteilen.
 Sie können Werkprozesse analysieren und reflektieren.
 
-•
+
 
 Fertigkeiten und Fähigkeiten
 
-•
+
 
-•
+
 
 Die Schülerinnen und Schüler erarbeiten Konzepte, Pläne und Modelle anhand von Beobachtungen, Wissen, Fantasien und Gefühlen.
 Sie können diese materialgerecht in Gegenstände, Objekte, Produkte umsetzen.
@@ -220804,29 +220853,29 @@ Sie können mit verschiedenen Werkstoffen, Werkzeugen, Geräten und Maschinen fa
 Sie berücksichtigen und bevorzugen umweltschonende und ungefährliche Verarbeitungsverfahren.
 Sie analysieren und reflektieren eigene und fremde Prozesse und Produkte.
 
-•
+
 
 Haltungen
 
-•
+
 
 Die Schülerinnen und Schüler sind an aktuellen gestalterischen und kulturellen Prozessen interessiert.
 Sie sind bereit, sich mit gestalterischen, technischen und handwerklichen Themen auseinander zu setzen.
 Sie erachten Offenheit, Hartnäckigkeit und Kritikfähigkeit als wesentliche Aspekte dieses Faches.
 Sie sind sich der Verantwortung des Menschen gegenüber der Natur bewusst.
 
-•
-•
-•
+
+
+
 
-•
-•
+
+
 
-•
+
 
 Lehrplan FMS
 
-92
+90
 
 Gestalterisches Werken
 1. Jahr
@@ -220873,7 +220922,7 @@ Geschichte
 Bildnerisches Gestalten
 Biologie
 
-93
+91
 
 Gestalterisches Werken
 2. Jahr
@@ -220929,7 +220978,7 @@ Bildnerisches Gestalten
 Biologie
 Physik
 
-94
+92
 
 Gestalterisches Werken
 3. Jahr
@@ -220984,7 +221033,7 @@ Prozesse, Lösungen und Erfahrungen festgehalten
 Projektunterricht
 Weitere Fachbereiche je nach Projektthema
 
-95
+93
 
 Textile Fächer
 
@@ -220999,11 +221048,11 @@ leisten und so auch Impulse für eine aktive Freizeitgestaltung geben.
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Die Schülerinnen und Schüler kennen verschiedene Gestaltungsansätze.
 Sie haben Grundkenntnisse in Kunst-, Kultur- und Designtheorie.
@@ -221012,11 +221061,11 @@ Sie können selbstständig ein Projekt planen, durchführen und beurteilen.
 Sie können Werkprozesse analysieren und reflektieren.
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Die Schülerinnen und Schüler erarbeiten Konzepte, Pläne und Modelle anhand von Beobachtungen, Wissen, Fantasien und Gefühlen.
 Sie können diese materialgerecht umsetzen.
@@ -221025,11 +221074,11 @@ Sie analysieren und reflektieren eigene und fremde Prozesse und Produkte.
 Sie pflegen einen umweltschonenden Umgang mit Werkstoffen und Verarbeitungsprozessen.
 
 Haltungen
-•
-•
-•
+
+
+
 
-•
+
 
 Die Schülerinnen und Schüler interessieren sich für gesellschaftliche und kulturelle Prozesse.
 Sie sind bereit, sich mit gestalterischen, technischen und handwerklichen Themen auseinander zu setzen.
@@ -221038,7 +221087,7 @@ Sie sind sich der Verantwortung des Menschen gegenüber der Natur bewusst.
 
 Lehrplan FMS
 
-96
+94
 
 Textile Fächer
 
@@ -221096,7 +221145,7 @@ realitätsnahe Projekte/Produkte
 Einbezug anderer Fachbereiche und externer Personen
 nach Bedarf
 
-97
+95
 
 Textile Fächer
 
@@ -221154,7 +221203,7 @@ Projektunterricht
 Weitere Fachbereiche je nach
 Projektthema
 
-98
+96
 
 Textile Fächer
 3. Jahr
@@ -221213,7 +221262,7 @@ Projektthema
 
 Lehrplan FMS
 
-99
+97
 
 Hauswirtschaft
 
@@ -221227,13 +221276,12 @@ Erkenntnisse dazu gewonnen. Dank des vielseitigen und realitätsbezogenen Stoffa
 der sozialen Aspekte und der Förderung unterschiedlichster Fähigkeiten schafft hauswirtschaftliche Bildung gute Voraussetzungen für eine Vielfalt von Berufen.
 
 Lernziele
-
 Kenntnisse
-•
-•
-•
+
+
+
 
-•
+
 
 Die Schülerinnen und Schüler setzen sich mit den eigenen Lebensgewohnheiten auseinander.
 Sie erkennen Zusammenhänge zwischen Alltagsgestaltung, Ernährung, Gesundheit und
@@ -221245,9 +221293,9 @@ Schülerinnen und Schüler eine effiziente Zeit- und Arbeitsplanung sowie eine l
 Arbeitsplatzgestaltung kennen, anwenden und beurteilen.
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
+
+
+
 
 Die Schülerinnen und Schüler werden den alltäglichen Anforderungen eines Haushalts
 gerecht und können ihre Kenntnisse in verschiedenen Situationen umsetzen.
@@ -221256,9 +221304,9 @@ Sie sind in der Lage, die Erkenntnisse über umweltgerechtes Handeln umzusetzen 
 bei der Alltagsgestaltung, der Kleider- und Wohnungspflege anzuwenden
 
 Haltungen
-•
-•
-•
+
+
+
 
 Die Studierenden sind bereit, sich mit Wechselwirkungen und Kreisläufen in sozialen,
 wirtschaftlichen und ökologischen Zusammenhängen auseinander zu setzen.
@@ -221267,7 +221315,7 @@ Sie pflegen einen verantwortungsvollen Umgang mit Konsumgütern und Ressourcen j
 
 Lehrplan FMS
 
-100
+98
 
 Hauswirtschaft
 
@@ -221329,11 +221377,11 @@ Exkursionen
 Wirtschaft und Recht
 Informatik
 
-101
+99
 
 423.123
 
-Anhang 17 * (Stand 1. August 2017)
+Anhang 17 * (Stand 1. August 2020)
 
 Stundentafel Fachmaturitätslehrgang Pädagogik 1)
 Obligatorische Fächer
@@ -221348,7 +221396,6 @@ Physik
 Geistes- und Sozialwissenschaften
 Geschichte
 Geografie
-Sport
 2. Wahlpflichtfächer
 Bildnerisches Gestalten oder Musik 2)
 Total Präsenzlektionen
@@ -221372,13 +221419,12 @@ Lektionen
 2
 2
 2
+21
 2
 23
-2
-25
 
-Die Schulen können festlegen, ob sie den Fachmaturitätslehrgang im 1. oder
-2. Semester des jeweiligen Schuljahrs anbieten.
+Die Schulen können festlegen, ob sie den Fachmaturitätslehrgang im 1. oder 2. Semester
+des jeweiligen Schuljahrs anbieten.
 Es muss eines der beiden Wahlpflichtfächer besucht werden.
 
 Anhang 17 (zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3. Juni
@@ -221386,24 +221432,24 @@ Anhang 17 (zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3.
 
 1
 
-Anhang 18 *
 423.123
-__________________________________________________________________________________
+
+Anhang 18 *
 
 Fachmittelschule
 Aargau
 Lehrplan
 
-1. Oktober 2002, Stand August 2008
-* Anhang 18 zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123). Dieser Anhang
-gilt sowohl für die Fachmittelschule als auch die Fachmaturität Pädagogik.
+1. Oktober 2002, Stand August 2020
+* Anhang 18 zur Verordnung über die Mittelschule (Mittelschulverordnung) vom 3. Juni 2015 (SAR 423.123).
+Dieser Anhang gilt sowohl für die Fachmittelschule als auch die Fachmaturität Pädagogik.
 
 Inhaltsverzeichnis
 
 Vorwort................................................................................................................3
 A
 
-Aufgabe und Bildungsziel der Fachmittelschule........................................... 4
+Aufgabe und Bildungsziel der Fachmittelschule ........................................... 4
 
 B
 
@@ -221427,19 +221473,19 @@ Grundlagenfächer...............................................................
 
 Deutsch .............................................................................................................. 6
 Französisch / Italienisch ................................................................................... 11
-Englisch............................................................................................................ 19
-Mathematik....................................................................................................... 24
-Biologie............................................................................................................. 28
-Physik............................................................................................................... 31
+Englisch ............................................................................................................ 19
+Mathematik ....................................................................................................... 24
+Biologie ............................................................................................................. 28
+Physik ............................................................................................................... 31
 Chemie ............................................................................................................. 34
 Naturwissenschaften ........................................................................................ 38
 Gesellschaftswissenschaften (inkl. Geschichte u. Geographie) ....................... 40
 Wirtschaft und Recht ........................................................................................ 46
-Bildnerisches Gestalten.................................................................................... 49
+Bildnerisches Gestalten .................................................................................... 49
 Musik ................................................................................................................ 53
 Psychologie/Pädagogik .................................................................................... 58
-Informatik.......................................................................................................... 60
-Sport................................................................................................................. 62
+Informatik .......................................................................................................... 60
+Sport ................................................................................................................. 62
 
 C
 
@@ -221455,36 +221501,36 @@ Berufsfeldbezogene Fächer .....................................................
 
 8.
 
-Medienkunde .................................................................................................... 69
-Informatik.......................................................................................................... 71
-Naturwissenschaften mit Praktikum.................................................................. 73
-Biologie ........................................................................................................ 73
-Physik........................................................................................................... 75
-Chemie......................................................................................................... 77
-Psychologie/Pädagogik .................................................................................... 79
-Gestalten: ......................................................................................................... 81
-Bildnerisches Gestalten................................................................................ 82
-Gestalterisches Werken ............................................................................... 84
-Individuum und Gesellschaft ............................................................................ 89
+Medienkunde .................................................................................................... 67
+Informatik .......................................................................................................... 69
+Naturwissenschaften mit Praktikum.................................................................. 71
+Biologie ........................................................................................................ 71
+Physik........................................................................................................... 73
+Chemie ......................................................................................................... 75
+Psychologie/Pädagogik .................................................................................... 77
+Gestalten: ......................................................................................................... 79
+Bildnerisches Gestalten................................................................................ 80
+Gestalterisches Werken ............................................................................... 82
+Individuum und Gesellschaft ............................................................................ 87
 
 F
 
-Freifächer ........................................................................................................ 92
+Freifächer ........................................................................................................ 90
 
 1.
 2.
 3.
 
-Gestalterisches Werken ................................................................................... 92
-Textile Fächer................................................................................................... 96
-Hauswirtschaft ................................................................................................ 100
+Gestalterisches Werken ................................................................................... 90
+Textile Fächer ................................................................................................... 94
+Hauswirtschaft .................................................................................................. 98
 
 6.
 7.
 
 Lehrplan FMS
 
-67
+65
 
 2
 
@@ -221519,7 +221565,8 @@ Formulierungen z.T. uneinheitlich aus. Auch der Detaillierungsgrad der einzelnen
 recht unterschiedlich. Als Beispiel sei auf das Fach Informatik hingewiesen, das einem schnellen
 Wandel unterstellt ist. Die Lehrpläne wurden bewusst allgemein gehalten, damit ihre Gültigkeit längerfristig erhalten werden kann.
 Detaillierte Angaben werden in den bereits erwähnten Fachrichtlinien festgehalten, die dem Lehrplan untergeordnet sind, an den einzelnen Schulen fachschaftsintern festgelegt werden und genauere Angaben über den zu vermittelnden Stoff und die verwendeten Lehrbücher beinhalten. Die
-Fachrichtlinien werden von der Schulleitung validiert und sind auf Wunsch einsehbar. Die Fachrichtlinien können auf der Basis der Lehrpläne kurzfristig (d.h. von Jahr zu Jahr) überarbeitet und angepasst werden. Sie dienen auch einer Orientierungshilfe für neueintretende Lehrpersonen. Für die Orientierung der Schülerinnen und Schüler steht eine spezielle Informationsbroschüre zur Verfügung.
+Fachrichtlinien werden von der Schulleitung validiert und sind auf Wunsch einsehbar. Die Fachrichtlinien können auf der Basis der Lehrpläne kurzfristig (d.h. von Jahr zu Jahr) überarbeitet und angepasst werden. Sie dienen auch einer Orientierungshilfe für neueintretende Lehrpersonen. Für die
+Orientierung der Schülerinnen und Schüler steht eine spezielle Informationsbroschüre zur Verfügung.
 
 Lehrplan FMS
 
@@ -221580,11 +221627,11 @@ auf die Geschlechter erfolgt. In einem Praktikum erhalten die Schülerinnen und 
 
 Didaktische Leitideen
 Der Unterricht an der FMS ist:
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Exemplarisch. Er greift wesentliche Sach- und Wissensbereiche heraus, um sie in ihrer allgemeinen Bedeutung zu erschliessen.
 Lebensnah. Er knüpft im Erfahrungsbereich der Schülerinnen und Schüler an und vermittelt
@@ -221631,19 +221678,19 @@ Der Deutschunterricht trägt der Tatsache Rechnung, dass in den Berufsfeldern, a
 Fachmittelschule vorbereitet, „Verstehen“ und „Sich-verständlich-Machen“ von besonderer Bedeutung sind.
 
 Er fördert die Fähigkeit,
-•
-•
-•
+
+
+
 
 sich auszudrücken und sich und andere zu verstehen;
 differenziertes Denken zu entwickeln und sprachlich bewusst zu handeln;
 eine sprachlich-kulturelle Identität aufzubauen.
 
 Er vermittelt Zugänge zur Literatur und ermöglicht es,
-•
-•
-•
-•
+
+
+
+
 
 sich mit Sprache in ihren verschiedenen Erscheinungsformen zu beschäftigen;
 Sprache als ein sich wandelndes System zu verstehen;
@@ -221651,7 +221698,8 @@ die historische Dimension von Texten zu erkennen und interpretierend zu berücks
 Kriterien ästhetischer Wertungen zu bilden.
 
 Der Deutschunterricht macht bewusst, dass Sprache oft Mittel und Gegenstand der Betrachtung ist.
-Der grundlegende Charakter der Erstsprache erfordert, dass vernetzt gearbeitet wird und verschiedenste Themen in den Deutschunterricht integriert werden. Handlungs- und projektorientierter Unterricht unterstützt die Vernetzung.
+Der grundlegende Charakter der Erstsprache erfordert, dass vernetzt gearbeitet wird und verschiedenste Themen in den Deutschunterricht integriert werden. Handlungs- und projektorientierter
+Unterricht unterstützt die Vernetzung.
 Der Deutschunterricht vertieft die Fähigkeit, Sprache als Mittel der Erkenntnis, der Kommunikation,
 der Beeinflussung sowie der Kunst oder des Spiels einzusetzen. Er reflektiert Sprachsystem,
 Sprachhandeln sowie die Produktion und Interpretation von Literatur auch aus der Geschlechterperspektive.
@@ -221667,32 +221715,31 @@ Grundlagenfach
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Grundgesetze der sprachlichen Kommunikation kennen
 die Gefahren sprachlicher Manipulation kennen
 Gruppen- und Sondersprachen unterscheiden und ihre Verwendungsarten kennen
 die Sprache der Medien kennen
 literaturgeschichtliche Einblicke gewinnen; exemplarisch ausgewählte Werke kennen (vorwiegend aus dem 19. und 20. Jahrhundert)
-• verschiedene Textsorten und ihre Funktionen kennen
-• Methoden der Textanalyse und der Literaturbetrachtung kennen
-
+ verschiedene Textsorten und ihre Funktionen kennen
+ Methoden der Textanalyse und der Literaturbetrachtung kennen
 Fähigkeiten und Fertigkeiten
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
+
+
+
 
 sich mündlich und schriftlich situationsgerecht ausdrücken
 das Regelsystem der deutschen Sprache korrekt handhaben
@@ -221708,17 +221755,17 @@ Informationsangebote wie Nachschlagewerke, Presse, Radio, Fernsehen, neue Medien
 einsetzen können
 
 Haltungen
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
+
+
+
 
 sich informieren, mitteilen und verständigen wollen
 mit sprachlichem Handeln das Selbstbewusstsein weiterentwickeln
@@ -221811,13 +221858,13 @@ Hinweise
 
 Lehrplan FMS
 
-Fremdsprachen
 Formal korrekter Sprachgebrauch. Ausgewählte Kapitel der Grammatik: Die Themen
+Fremdsprachen
 orientieren sich an aktuellen Anwendungsfällen
-Pädagogik/Psychologie
 Fragen der Kommunikation (z.B. einfache Modelle, Störungen)
 Pädagogik/Psychologie
 Sprachstrategien erkennen (z.B. Werbesprache, Rhetorik usw.)
+Pädagogik/Psychologie
 Gebrauch von Nachschlagewerken
 kritischer Umgang mit Informationsmedien: Beschaffung und Wertung von Informatio- Medienkunde, Informatik
 nen
@@ -221840,59 +221887,44 @@ Inhalte
 Sprachrezeption:
 Hören und Lesen
 
-
-
-
-
+
+
+
+
 
 Sprachproduktion:
 Sprechen und Schreiben
 
-
-
-
-
-
-
-
+
+
+
+
+
+
+
 
 Sprachreflexion
 
-
-
-
-
+
+
+
+
 
 Lehrplan FMS
 
-Didaktisch-methodische Hinweise
-(Querverbindungen)
-
- Im Fach Deutsch werden vielfältige UnCharakteristische Merkmale verschiedener Textsorten und liteterrichts- und Sozialformen eingesetzt.
-rarischer Gattungen
- Der Deutschunterricht ist so gestaltet,
+Charakteristische Merkmale verschiedener Textsorten und literarischer Gattungen
 Methoden zur Analyse und Interpretation von fiktionalen und
-dass sich die Schülerinnen und Schüler
 nicht fiktionalen Texten
-in hohem Masse beteiligen können; paVergleichende Analyse und Interpretation ausgewählter literarirallel dazu soll eigenständiges Lernen
-scher Texte aus unterschiedlichen Gattungen und Epochen
-gefördert werden.
-Überblick über Literaturgeschichte sowie vertiefte Kenntnis aus Im Deutschunterricht wird vielfältig gegewählter Epochen
-prüft.
+Vergleichende Analyse und Interpretation ausgewählter literarischer Texte aus unterschiedlichen Gattungen und Epochen
+Überblick über Literaturgeschichte sowie vertiefte Kenntnis
+ausgewählter Epochen
 Grundformen des mündlichen und schriftlichen
-
-Die Beurteilung von Prüfungen ist kriteAusdrucks
-rienorientiert.
+Ausdrucks
 Schreibschulung in verschiedenen Textsorten
-Strategien und Techniken der Schreibplanung sowie der ÜberSchwerpunkte
-arbeitung von Texten
- Überblick über die Literaturgeschichte
+Strategien und Techniken der Schreibplanung sowie der Überarbeitung von Texten
 Grundkenntnisse in Rhetorik
-an Hand der Kinder- und Jugendliteratur
 Kreative und spielerische Zugänge zur Sprache
-
-Literarische Texte selbstständig aufbeGrundzüge der Kommunikationslehre
-reiten (für Lerngruppen)
+Grundzüge der Kommunikationslehre
 Praxis der Gesprächskultur; situations- und partnergerechtes
 Sprechen
 Grammatik der deutschen Sprache, insbesondere: Wortarten,
@@ -221902,6 +221934,27 @@ sowie Sprachverwendung
 Formale und funktionale Bedeutung von Sprache
 Überblick über Geschichte und Entwicklungstendenzen der
 deutschen Sprache
+
+Didaktisch-methodische Hinweise
+(Querverbindungen)
+
+
+
+
+
+
+Im Fach Deutsch werden vielfältige Unterrichts- und Sozialformen eingesetzt.
+Der Deutschunterricht ist so gestaltet,
+dass sich die Schülerinnen und Schüler
+in hohem Masse beteiligen können; parallel dazu soll eigenständiges Lernen
+gefördert werden.
+Im Deutschunterricht wird vielfältig geprüft.
+Die Beurteilung von Prüfungen ist kriterienorientiert.
+
+Schwerpunkte
+ Überblick über die Literaturgeschichte
+an Hand der Kinder- und Jugendliteratur
+ Literarische Texte selbstständig aufbereiten (für Lerngruppen)
 
 10
 
@@ -221921,27 +221974,27 @@ Das Erreichen dieser Ziele wird durch den konsequenten Einsatz von Französisch 
 
 Lernziele
 Kenntnisse
-• über grundlegende Kenntnisse der gesprochenen und geschriebenen Sprache auf dem Niveau B2 des europäischen Sprachenportfolios verfügen
-• einzelne Aspekte des fremdsprachigen Lebens- und Kulturraumes kennen
+ über grundlegende Kenntnisse der gesprochenen und geschriebenen Sprache auf dem Niveau B2 des europäischen Sprachenportfolios verfügen
+ einzelne Aspekte des fremdsprachigen Lebens- und Kulturraumes kennen
 Fertigkeiten und Fähigkeiten
-• über die vier Grundfertigkeiten der Kommunikation (Hör- und Leseverstehen, mündlicher und
+ über die vier Grundfertigkeiten der Kommunikation (Hör- und Leseverstehen, mündlicher und
 schriftlicher Ausdruck) verfügen
-• sich unter Verwendung verschiedener Medien mit mündlichen und schriftlichen Zeugnissen
+ sich unter Verwendung verschiedener Medien mit mündlichen und schriftlichen Zeugnissen
 der fremdsprachigen Kulturen, insbesondere stufengerechten Sach- und Literaturtexten,
 auseinandersetzen
-• im Hinblick auf die zukünftigen beruflichen Anforderungen, schriftlich und mündlich, differenzierend und argumentierend Stellung beziehen
-• sich durch das Gehörte und Gelesene zu weiterführenden schriftlichen und mündlichen Produktionen anregen lassen
-• Techniken zur Erweiterung der sprachlichen Kompetenz entwickeln
+ im Hinblick auf die zukünftigen beruflichen Anforderungen, schriftlich und mündlich, differenzierend und argumentierend Stellung beziehen
+ sich durch das Gehörte und Gelesene zu weiterführenden schriftlichen und mündlichen Produktionen anregen lassen
+ Techniken zur Erweiterung der sprachlichen Kompetenz entwickeln
 Haltungen
-• sich auf Gesprächssituationen einstellen, anderen Standpunkten mit Respekt und Toleranz
+ sich auf Gesprächssituationen einstellen, anderen Standpunkten mit Respekt und Toleranz
 begegnen und den eigenen Standpunkt vertreten
-• einen korrekten, differenzierten Ausdruck anstreben
-• die Fremdsprache als integrierten Teil der eigenen Kommunikationsmöglichkeiten erleben
-• der französischen bzw. italienischen Kultur, gerade in Hinblick auf die Dialogfähigkeit der
+ einen korrekten, differenzierten Ausdruck anstreben
+ die Fremdsprache als integrierten Teil der eigenen Kommunikationsmöglichkeiten erleben
+ der französischen bzw. italienischen Kultur, gerade in Hinblick auf die Dialogfähigkeit der
 Sprachgruppen in der Schweiz, grosse Bedeutung beimessen
-• der Vielfalt von Kulturen und Lebensformen mit Interesse und Neugierde begegnen
-• die Geschlechterrollen in der eigenen und der fremden Kultur reflektieren
-• die Bereitschaft zeigen, sich an Planung und Gestaltung des Unterrichts zu beteiligen
+ der Vielfalt von Kulturen und Lebensformen mit Interesse und Neugierde begegnen
+ die Geschlechterrollen in der eigenen und der fremden Kultur reflektieren
+ die Bereitschaft zeigen, sich an Planung und Gestaltung des Unterrichts zu beteiligen
 
 Lehrplan FMS
 
@@ -222119,7 +222172,7 @@ Hinweise
 Querverbindungen
 Muttersprache
 
-die in der ersten und zweiten Klasse behandelten Inhalte nach Bedarf wiederholen, verandere Fremdsprachen
+die in der ersten und zweiten Klasse behandelten Inhalte nach Bedarf wiederholen, ver- andere Fremdsprachen
 tiefen und erweitern, insbesondere den Gebrauch der Zeiten und der Modi, Verbkonstruktionen und Präpositionen, Steigerung der Adjektive und Adverbien, Vergleichssätze,
 Konjunktionen
 
@@ -222166,7 +222219,8 @@ Texte zum aktuellen Geschehen lesen
 Informationen aus verschiedenen Medien beziehen und auswerten
 
 projektartiges Arbeiten (z.B. in
-Zusammenarbeit mit Geschichte, Geographie, Wirtschaft, bildnerisches Gestalten,...)
+Zusammenarbeit mit Geschichte, Geographie, Wirtschaft,
+bildnerisches Gestalten,...)
 
 -
 
@@ -222294,7 +222348,8 @@ das Vokabular erarbeiten anhand von Alltags- und berufsbezogenen Situationen
 
 -
 
-die Eigenheiten des italophonen Sprachraums (Tessin / Italien) in Bezug auf den Sprachgebrauch, die Kultur und die Zivilisation kennen lernen
+die Eigenheiten des italophonen Sprachraums (Tessin / Italien) in Bezug auf den
+Sprachgebrauch, die Kultur und die Zivilisation kennen lernen
 
 Kommunikation
 
@@ -222435,20 +222490,20 @@ Schülerinnen und Schüler später den Anforderungen im Beruf gerecht werden kö
 
 Lernziele
 Kenntnisse
-•
-•
+
+
 
 über Kenntnisse der gesprochenen und geschriebenen Sprache auf dem Niveau B2 des
 europäischen Sprachenportfolios verfügen
 ausgewählte Aspekte des fremdsprachigen Lebens- und Kulturraumes kennen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 über die vier Grundfertigkeiten der Kommunikation (Hör- und Leseverstehen, mündlicher
 und schriftlicher Ausdruck) verfügen
@@ -222464,11 +222519,11 @@ verfassen
 vor Publikum einen Vortrag halten oder Theater spielen
 
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 im Unterricht selbstverständlich Englisch sprechen
 aktiv zuhören, Gedanken austauschen und sich mit Selbstvertrauen ausdrücken
@@ -222685,19 +222740,19 @@ Englisch
 7. Semester
 Grobziele: Sprachkompetenzen gemäss dem Europäischen Sprachenportfolio: Zielniveau B2 bis C1
 Hörverstehen
-• Längere Vorträge und Redebeiträge verstehen
-• Reportagen und Nachrichtensendungen aus den
+ Längere Vorträge und Redebeiträge verstehen
+ Reportagen und Nachrichtensendungen aus den
 Medien zu aktuellen Themen verstehen
 Leseverstehen
-• Informations- und Sachtexte oder Berichte zu ausgewählten Themen verstehen
-• Authentische Texte zu vielfältigen Themen rasch
+ Informations- und Sachtexte oder Berichte zu ausgewählten Themen verstehen
+ Authentische Texte zu vielfältigen Themen rasch
 lesen und Informationen herausfiltern
-• Kurze literarische Texte analysieren
+ Kurze literarische Texte analysieren
 
 Sprechen
-• Sich fliessend an einem Alltagsgespräch oder einer
+ Sich fliessend an einem Alltagsgespräch oder einer
 Diskussion mit muttersprachlichen Gesprächspartnern beteiligen
-• Mit adäquatem Wortschatz einen persönlichen
+ Mit adäquatem Wortschatz einen persönlichen
 Standpunkt erklären und vertreten
 
 Fachmaturität Pädagogik
@@ -222709,35 +222764,37 @@ Formelle Briefe und Berichte schreiben
 
 Lehrplan FMS
 
-•
+
 
 Individuelle Standortbestimmung und geplantes
 und begleitetes Erarbeiten
 von gewählten Zielen, z.B.
 mittels Lernjournal
 
-•
+
 
 Anwendungsbezogene
 Sprachübungen auf Niveau
 B2 bisC1
 
-•
+
 
 Vertiefung der Analyse von
 literarisch anspruchsvollen
 Texten im historischen Kontext
 
-•
+
 
 Abschlussprüfung
 Schriftlich: Verschiedene
 Aufgabenformate in Anlehnung an die praxisbezogenen Prüfungsformen der
 Cambridge Exams, inkl.
 argumentativer Aufsatz
-Mündlich: Literarische Textanalyse
+Mündlich: Literarische
+Textanalyse
 
-Originaltexte aus englischsprachigen Medien oder verschiedenen Lehrmitteln, mit Hörverständnisübungen analog zu den Cambridge Exams
+Originaltexte aus englischsprachigen Medien oder verschiedenen Lehrmitteln, mit Hörverständnisübungen
+analog zu den Cambridge Exams
 
 Sachtexte und literarische Werke analysieren, Leseverständnisübungen
 Eine Auswahl von Texten von namhafter Autoren, z.B.
@@ -222747,9 +222804,9 @@ Verschiedenartige Sprechanlässe, z.B. Kommentar, Beschreibung, Anfrage, Interak
 Diskussionen, offene Unterrichtsformen
 
 Schreiben
-•
-•
-•
+
+
+
 
 Didaktisch-methodische Hinweise
 
@@ -222774,10 +222831,10 @@ Fähigkeiten gewinnen, selbständig mathematische Inhalte zu erforschen und verm
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
+
+
+
+
 
 mit mathematischen Grundbegriffen, Ergebnissen und Methoden der elementaren Algebra,
 der Geometrie und der Stochastik vertraut sein
@@ -222787,10 +222844,10 @@ Nutzen und Grenzen einfacher mathematischer Modelle in Anwendungen kennen
 hat vertiefte Kenntnisse in einem weiterführenden Themengebiet (FMPäd)
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
+
+
+
+
 
 grundlegende Rechentechniken beherrschen
 Probleme erfassen und in die Sprache der Mathematik übersetzen
@@ -222798,11 +222855,11 @@ mathematische Sachverhalte mündlich und schriftlich korrekt darstellen
 Hilfsmittel zweckmässig einsetzen
 
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 der Mathematik positiv begegnen und bereit sein, Fantasie und Ideenvielfalt bei der Lösung
 mathematischer Probleme einzusetzen
@@ -222984,10 +223041,10 @@ Die Schülerinnen und Schüler wissen über die beobachtete Natur und den mensch
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
+
+
+
+
 
 Funktionsweise der Zelle als Grundeinheit des Lebens erkennen
 Zusammenhänge in der Ökologie verstehen
@@ -222996,14 +223053,14 @@ Gesetzmässigkeiten erkennen
 Grundzüge der Genetik und deren aktuelle Bedeutung kennen
 
 Fertigkeiten
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
 
 Methoden biologischen Erkennens anwenden: Fragen stellen, Hypothesen entwickeln, Experimente planen, beobachten, beschreiben, darstellen und interpretieren
 biologische Sachverhalte klar, nach logischem Aufbau und mit wissenschaftlichem
@@ -223016,10 +223073,10 @@ Informationsquellen erschliessen und einfache wissenschaftliche Texte verarbeite
 interessante Naturbeobachtungen weitergeben können (FMPäd)
 
 Haltung
-•
-•
-•
-•
+
+
+
+
 
 Verantwortung gegenüber der Umwelt wahrnehmen und in persönliche, politische und
 wirtschaftliche Entscheidungsvorgänge einfliessen lassen
@@ -223092,7 +223149,7 @@ Lehrplan FMS
 Didakt.-meth.Hinweise (Querverbindungen)
 Handhabung des Mikroskops und mikroskopischer Techniken
 eigenständiges Beobachten, Zeichnen,
-Pro tokollieren, Auswerten.
+Protokollieren, Auswerten.
 Modelle als Denkhilfen (z.B. Zellorganellen)
 Querverbindungen
 Optik in der Physik
@@ -223135,10 +223192,13 @@ Ausgewählte Aspekte zum Blütenbau wichtiger Pflanzenfamilien der Blütenpflanz
 
 Herbst: z.B. Lippenblütler, Körbchenblütler, Schmetterlingsblütler, Rosengewächse, Gräser
 
+Lebenszyklus von Blütenpflanzen (Samen, Keimung, Bestäubung,
+Fruchtbildung, Früchte)
+
+Herbst/Winter: z.B. Früchte und Verbreitung, Überwinterungsformen
+
 Botanik
 
-Lebenszyklus von Blütenpflanzen (Samen, Keimung, Bestäubung, Frucht- Herbst/Winter: z.B. Früchte und Verbreitung, Überwinbildung, Früchte)
-terungsformen
 Merkmale von Nadelhölzern (z.B. Fichte, Föhre, Lärche)
 Moose, Farne, Pilze und Flechten erkennen
 
@@ -223187,9 +223247,9 @@ Berufsrichtungen.
 Lernziele
 Kenntnisse
 
-•
-•
-•
+
+
+
 
 Physikalische Grunderscheinungen kennen, ihre Zusammenhänge verstehen sowie über
 die zu ihrer Beschreibung notwendigen Begriffe verfügen
@@ -223198,12 +223258,12 @@ Einfache technische Anwendungen verstehen und wichtige technische Anwendungen
 kennen
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 physikalische Erscheinungen im Alltag und im beruflichen Umfeld erkennen
 die physikalischen Zusammenhänge sprachlich und auch mathematisch formulieren
@@ -223214,10 +223274,10 @@ anwenden
 allein und in Gruppen arbeiten
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 Neugierde, Interesse und Verständnis für Natur und Technik aufbringen
 Verbindungen zu anderen Fächern erkennen, entsprechende Kenntnisse an beiden Orten
@@ -223349,14 +223409,14 @@ besonderer Bedeutung. (FMPäd)
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
 
 verschiedene naturwissenschaftliche Modelle und die Grenzen ihrer Anwendbarkeit kennen
 die Ordnung der Stoffe und Stoffgruppen kennen
@@ -223370,12 +223430,12 @@ Wege kennen, die in der Chemie zu naturwissenschaftlicher Erkenntnis führen
 sicherheitsrelevante Aspekte experimentellen Arbeitens kennen (FMPäd)
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 theoretisches Wissen mit Alltagserfahrungen und experimentellen Beobachtungen
 verknüpfen können
@@ -223388,10 +223448,10 @@ durchführen können (FMPäd)
 naturwissenschaftliche Informationen aus Medien und Fachquellen zur selbständigen Bearbeitung von Fragen aus der Alltagswelt nutzen können (FMPäd)
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 neugierig sein und Phänomene entdecken und erklären wollen
 sich der Bedeutung chemischer Aspekte in verschiedenen Lebens- und Wissensbereichen
@@ -223434,23 +223494,23 @@ Ordnung und Gesetzmässigkeiten im Periodensystem der Elemente
 -
 
 Elektronenpaarbindung, zwischenmolekulare Kräfte Hinweis:
-• Die Bindungstypen mit den Eigenschaften der Stoffe
+ Die Bindungstypen mit den Eigenschaften der Stoffe
 Ionenbindung
 in Zusammenhang bringen
 Querverbindungen:
 Metallbindung
-• Geografie: Boden, Mineralien und Gesteine
-• Biologie: Wasser, Boden, Luft, Medizin
-Hinweis:
+ Geografie: Boden, Mineralien und Gesteine
+ Biologie: Wasser, Boden, Luft, Medizin
 Formulieren von Reaktionsgleichungen
-• Chemische Reaktionen beobachten, beschreiben und
+Hinweis:
+ Chemische Reaktionen beobachten, beschreiben und
 Energieumsatz bei chemischen Reaktionen
 in die Formelsprache umsetzen
 Querverbindungen:
 Grundlegende Stoffmengenberechnungen
-• Biologie: Umweltchemie, Ökologie, Stoffwechselvorgänge und Enzyme
-• Physik: Energie, Energieumwandlung, Gasgesetze
-• Gesellschaftswissenschaften: Wirtschaftliche und gesellschaftliche Bedeutung der chemischen Industrie
+ Biologie: Umweltchemie, Ökologie, Stoffwechselvorgänge und Enzyme
+ Physik: Energie, Energieumwandlung, Gasgesetze
+ Gesellschaftswissenschaften: Wirtschaftliche und gesellschaftliche Bedeutung der chemischen Industrie
 
 Atombau
 
@@ -223467,14 +223527,14 @@ Lehrplan FMS
 Didakt.-meth. Hinweise
 (Querverbindungen)
 Hinweis:
-• Denken in Modellen üben, Modellbegriff
+ Denken in Modellen üben, Modellbegriff
 Querverbindungen:
-• Geschichte: Geschichte der Naturwissenschaften
+ Geschichte: Geschichte der Naturwissenschaften
 (z.B. Biografien, auch berühmter Frauen)
-• Wirtschaft: Stoffliche Basis der Industrialisierung
-• Biologie: Diffusion und Osmose in Zellen
+ Wirtschaft: Stoffliche Basis der Industrialisierung
+ Biologie: Diffusion und Osmose in Zellen
 Querverbindung:
-• Physik: Energie, Energieformen (kinetische/potentielle
+ Physik: Energie, Energieformen (kinetische/potentielle
 Energie), Elektrostatik und –dynamik, Radioaktivität
 
 35
@@ -223521,8 +223581,6 @@ Organische Chemie
 Ausgewählte Naturstoffe:
 Kohlenwasserstoffe
 
--
-
 Lehrplan FMS
 
 -
@@ -223535,29 +223593,29 @@ Reaktionen in der organischen Chemie:
 z.B. Veresterung
 
 Hinweis:
-• Beispiele von Säure-Base-Reaktionen im Alltag
+ Beispiele von Säure-Base-Reaktionen im Alltag
 Querverbindungen:
-• Biologie: Umweltchemie, Ökologie
-• Geografie: Luftschadstoffe und Klima
+ Biologie: Umweltchemie, Ökologie
+ Geografie: Luftschadstoffe und Klima
 
 Didakt.-meth. Hinweise
 (Querverbindungen)
 Hinweis:
-• Anwendungen von Redoxvorgängen im Alltag unter
+ Anwendungen von Redoxvorgängen im Alltag unter
 Einbezug der spezifischen Lebenswelten von
 Schülerinnen und Schülern
 Querverbindungen:
-• Biologie: Ökologie, Umweltchemie
-• Geografie: Abfall und Recycling
+ Biologie: Ökologie, Umweltchemie
+ Geografie: Abfall und Recycling
 Hinweis:
-• Stoffliche Grundlagen lebender Organismen
-• Verwendung von Naturstoffen in Produkten des
+ Stoffliche Grundlagen lebender Organismen
+ Verwendung von Naturstoffen in Produkten des
 Alltags
 Querverbindungen:
-• Geografie: Rohstoffe und Energieträger
-• Biologie: Stoffwechselvorgänge, Ernährung Enzyme,
+ Geografie: Rohstoffe und Energieträger
+ Biologie: Stoffwechselvorgänge, Ernährung Enzyme,
 Biomoleküle, Medizin
-• Wirtschaft: Industrialisierung und chemische Technik
+ Wirtschaft: Industrialisierung und chemische Technik
 
 36
 
@@ -223632,20 +223690,20 @@ eines verantwortungsvollen Umgangs mit Natur und Umwelt bewusst.
 
 Lernziele
 Kenntnisse
-•
-•
+
+
 
 die Kenntnisse in Biologie, Chemie, Physik und Geografie fächerübergreifend erweitern
 die Arbeitsmethoden von Biologie, Chemie, Physik und Geografie in ihrem Zusammenspiel
 einüben und anwenden
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 naturwissenschaftliche Erscheinungen im Alltag und im beruflichen Umfeld erkennen
 Zusammenhänge und Gesetzmässigkeiten erkennen und mit den Mitteln der verschiedenen
@@ -223657,10 +223715,10 @@ aus Medien und Fachquellen verstehen, auswerten und umsetzen
 allein und in Gruppen arbeiten
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 Neugierde, Interesse und Verständnis für Natur und Technik aufbringen
 Natur und Technik ganzheitlich auffassen
@@ -223706,19 +223764,19 @@ Didakt.-meth. Hinweise und
 
 Querverbindungen
 Beispiele:
-Zusammenhang zwischen Lebensstil und EnerEnergieproduktion, Energieverteilung und -verbrauch
+Energieproduktion, Energieverteilung und -verbrauch
+Zusammenhang zwischen Lebensstil und EnerChemische Energieformen: Energiereaktionen, Elektrochemie
 giekonsum erkennen.
-Chemische Energieformen: Energiereaktionen, Elektrochemie
 Energietechnik
 Vor- und Nachteile verschiedener Methoden zur
 Umweltproblematik
 Energiegewinnung kennen und sich der Bedeutung des Energiesparens bewusst sein.
-Sich des komplexen Zusammenspiels der Natur
 Wasser
-und seiner verschiedenen Subsysteme bewusst
+Sich des komplexen Zusammenspiels der Natur
 Boden
-sein.
+und seiner verschiedenen Subsysteme bewusst
 Luft
+sein.
 Untersuchungen von Ökosystemen ( u.a. Sukzession, Wassergüte)
 Vor- und Nachteile der Anwendung fossiler und
 Kartierung von Flechten und höheren Pflanzen, Auswertung
@@ -223727,10 +223785,10 @@ Entsorgung
 Einfluss auf das Klima, das Ökosystem und die
 fossile Energieträger
 Gesundheit bewusst werden.
-Das gesellschaftliche Veränderungspotential neuBio- und Gentechnologie
-er und innovativer Technologien kritisch reflektieFertilisationstechnologien
+Bio- und Gentechnologie
+Das gesellschaftliche Veränderungspotential neuFertilisationstechnologien
+er und innovativer Technologien kritisch reflektieStammzellentechnologie
 ren.
-Stammzellentechnologie
 Integrierte Produktion und Biolandbau versus Intensivlandwirtschaft
 Ethische und juristische Konflikte, die sich durch
 Werkstoffe
@@ -223738,8 +223796,8 @@ die Implementierung neuer Technologien ergeben,
 Nukleartechnologie
 nachvollziehen können.
 Sehen und Hören
-Vor- und Nachteile der hormonellen Schwangerschaftsverhütung erkennen.
-Regelungsvorgänge
+Vor- und Nachteile der hormonellen SchwangerRegelungsvorgänge
+schaftsverhütung erkennen.
 Kommunikationstechnik
 Sinneswahrnehmungen, deren neuronale VerarNeurologie: Gehirn, Synapsen, Nervengifte, Wirkung von Medikamen- beitung und der damit einhergehenden Konstruktiten und Drogen
 on von Wirklichkeiten betrachten.
@@ -223774,12 +223832,12 @@ mitzugestalten.
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 verschiedene Gesellschaftsformen und politische Systeme in ihrer Struktur und Entwicklung verstehen. Grundzüge der schweizerischen Verhältnisse kennen
 Verständnis für wirtschaftliche Fragen und Zusammenhänge im internationalen Beziehungsgefüge schaffen und die Stellung der Schweiz in der Weltwirtschaft begreifen
@@ -223793,10 +223851,10 @@ regionaler und nationaler Begebenheiten - hinsichtlich der politischen Strukture
 (FM Päd)
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
+
+
+
+
 
 fähig sein, selbständig Daten zu erheben, zu ordnen und kritisch zu hinterfragen.
 Probleme stichhaltig diskutieren und Lösungsmöglichkeiten formulieren.
@@ -223804,10 +223862,10 @@ Erkenntnisse auf verschiedene Arten präsentieren.
 historische Quellen und Literatur in ihrem Kontext verstehen und kritisch bearbeiten
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 offen sein gegenüber anderen Menschen und Kulturkreisen.
 verantwortungsbewusstes Verhalten gegenüber Natur- und Kulturlandschaften
@@ -223833,13 +223891,6 @@ Inhalte
 
 -
 
-Geschichte:
-Chronologischer Durchgang 20. Jahrhundert
-
--
-
-Lehrplan FMS
-
 Erde als Himmelskörper
 (Erde als Planet, Mondphasen, Gezeiten, Zeitzonen, Jahreszeiten etc.)
 Klimatologie und Meteorologie
@@ -223851,6 +223902,22 @@ etc.)
 Wirtschaftsgeographie
 (Standortfaktoren, Modelle, Länderbeispiele etc.)
 
+Didakt.-meth. Hinweise
+(Querverbindungen)
+In Anbetracht der Fülle des Stoffprogrammes ist ein exemplarisches Unterrichten unumgänglich – wobei die
+Schwerpunkte je nach Interessen der
+Abteilung und Lehrkräfte – unterschiedlich gesetzt werden können.
+Mögliche Querverbindungen:
+Physik, Biologie, Chemie, Wirtschaft
+u. Recht, Mathematik, Informatik.
+
+Geschichte:
+Chronologischer Durchgang 20. Jahrhundert
+
+-
+
+Lehrplan FMS
+
 Durchbruch des Totalen Krieges (Erster Weltkrieg, Frauen und Krieg)
 Die Revolution in Russland
 Totalitarismus und Zweiter Weltkrieg (Faschismus, Nationalsozialismus, Stalinismus)
@@ -223859,16 +223926,6 @@ Nachkriegsordnung und Kalter Krieg
 Grundbegriffe der Politik und Demokratie
 Aktuelle staatskundliche Themen
 Kultureller und gesellschaftlicher Wandel im 20. Jahrhundert (Geschlechterrollen, Arbeitswelt, Jugendkultur etc.)
-
-Didakt.-meth. Hinweise
-(Querverbindungen)
-In Anbetracht der Fülle des
-Stoffprogrammes ist ein exemplarisches Unterrichten unumgänglich –
-wobei die Schwerpunkte je nach Interessen der Abteilung und Lehrkräfte –
-unterschiedlich gesetzt werden können.
-Mögliche Querverbindungen:
-Physik, Biologie, Chemie, Wirtschaft
-u. Recht, Mathematik, Informatik.
 
 Mögliche Querverbindungen:
 Bildnerisches Gestalten, Philosophie,
@@ -223933,17 +223990,17 @@ Inhalte aller drei Jahre gemäss Lehrplan FMS
 Didakt.-meth. Hinweise
 (Querverbindungen)
 
-Die Behandlung von sozialgeschichtlichen Themen der Ur- und Frühgeschichte, der Antike und des Mittelalters werden im gesellschaftswissenschaftlichen Unterricht der FMS in der Regel nicht behandelt. Aus diesem Lokalhistorische wie auch handlungsorientierte Aspekte sollen berücksichtigt werden.
-Grund setzt sich der Geschichtsunterricht dieses Fachmaturitätskurses
+Die Behandlung von sozialgeschichtlichen Themen der Ur- und Frühgeschichte, der Antike und des Mittelalters werden im gesellschaftswissenschaftlichen Unterricht der FMS in der Regel nicht behandelt. Aus diesem Lokalhistorische wie auch handlungsorientierte AsGrund setzt sich der Geschichtsunterricht dieses Fachmaturitätskurses
+pekte sollen berücksichtigt werden.
 vor allem mit ausgewählten Themen der genannten Epochen auseinander.
 
 Ur- und Frühgeschichte
 
-Auf den Spuren der Steinzeit (z.B. Schöpfungsmythen vs. Evolutionsleh- Beschreibung und kritische Analyse von Grabungsbere, Steinzeit: Fakten und Fiktionen, Neandertaler, Neolithische Revolution, funden, Analogiebildung und Vergleiche mit der historischen Überlieferung.
-vorgeschichtliche Kunst)
+Auf den Spuren der Steinzeit (z.B. Schöpfungsmythen vs. Evolutionsleh- Beschreibung und kritische Analyse von Grabungsbere, Steinzeit: Fakten und Fiktionen, Neandertaler, Neolithische Revolution, funden, Analogiebildung und Vergleiche mit der histovorgeschichtliche Kunst)
+rischen Überlieferung.
 Regionalhistorische Aspekte der Frühgeschichte (z.B. Pfahlbau, Hallstatt- Exkursionen, z.B. Pfahlbausiedlung bei Gletterens,
-Landesmuseum Zürich, Burghalde Museum Lenzburg
 gräber, Siedlungen, Helvetier)
+Landesmuseum Zürich, Burghalde Museum Lenzburg
 (Urgeschichtswerkstatt).
 Frühe Hochkulturen (Stadtkultur, z. B. Ägypten oder Zweistromland)
 Querverbindungen:
@@ -223974,7 +224031,9 @@ Längsschnitte, Querschnitte, Fallstudien
 Aspekte mittelalterlichen Lebens (z.B. Alltag in der Agrargesellschaft,
 Wirtschaft, Stadtkultur, Religion, Kunst, Klöster)
 
-Exkursionen: z.B. Baden: Altstadt, Burgruine und neuzeitliche Festung Stein; Wettingen: Ehemaliges Zisterzienserkloster.
+Exkursionen: z.B. Baden: Altstadt, Burgruine und
+neuzeitliche Festung Stein; Wettingen: Ehemaliges
+Zisterzienserkloster.
 
 Alte Eidgenossenschaft
 Querverbindungen:
@@ -223995,7 +224054,8 @@ Bereich
 Inhalte
 (Querverbindungen)
 Die nachfolgende Zusammenstellung von geografischen Themen ist in Anbetracht des zeitlich begrenzten Rahmens als Auswahl zu verstehen. Es sollen insgesamt drei Themen behandelt werden. Sie müssen aus beiden Bereichen
-stammen. Die vorliegende Zusammenstellung baut auf den in der FMS erarbeiteten Grundfertigkeiten auf, wobei insbesondere die nationalen und regionalen Ebenen aufgezeigt und miteinander vernetzt werden sollen.
+stammen. Die vorliegende Zusammenstellung baut auf den in der FMS erarbeiteten Grundfertigkeiten auf, wobei insbesondere die nationalen und regionalen
+Ebenen aufgezeigt und miteinander vernetzt werden sollen.
 
 Physisch geografische Grundlagen:
 
@@ -224051,9 +224111,9 @@ aus Familie und Beruf selbständig zu beurteilen.
 
 Lernziele
 Kenntnisse
-•
-•
-•
+
+
+
 
 wirtschaftliche und rechtliche Zusammenhänge des Alltags primär aus Sicht des privaten Haushaltes erkennen
 Aufbau der schweizerischen Rechtsordnung sowie Grundzüge des öffentlichen Rechts und des
@@ -224062,9 +224122,9 @@ volkswirtschaftliche und betriebswirtschaftliche Grundbegriffe und –zusammenh�
 und die Vernetzung mit anderen Lebensbereichen wahrnehmen
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
+
+
+
 
 elementare ökonomische Erkenntnisse und Methoden auf konkrete Probleme des privaten Haushaltes anwenden
 im Zusammenhang mit einer konkreten Problemstellung vielfältige Informationsquellen auffinden,
@@ -224072,10 +224132,10 @@ beurteilen und nutzen
 häufige, alltagsrelevante Fälle aus dem Privatrecht mit Hilfe von Gesetzestexten lösen
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 wirtschaftliche und rechtliche Gegebenheiten kritisch hinterfragen
 im eigenen Lebensumfeld verantwortlich handeln
@@ -224234,12 +224294,12 @@ Durch Zusammenarbeit mit anderen Fächern werden fachübergreifende Bezüge sich
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 vertiefte gestalterische Kenntnisse besitzen
 Bedeutung und Funktion menschlicher Wahrnehmung kennen
@@ -224249,12 +224309,12 @@ Methoden der Kunstbetrachtung und Bildanalyse kennen
 über Materialkenntnis verfügen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 Grundfertigkeiten besitzen, sich eigenständig gestalterisch auszudrücken
 fähig sein zu analysieren, zu reflektieren, zu urteilen, zu kritisieren
@@ -224265,11 +224325,11 @@ Medien und Präsentationstechniken sinnvoll einsetzen
 vertraut sein im Umgang mit Werkzeugen, Geräten und Medien
 
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 bereit sein, sich mit Kunst und Kultur auseinanderzusetzen
 Experimentierfreude und Risikobereitschaft zeigen
@@ -224325,8 +224385,8 @@ Methoden der Bildbetrachtung kennenlernen
 2. Klasse
 Gestalterische Grund- Raumdarstellungsmethoden
 lagen und Arbeitsbe- grafisches Gestalten, Schrift, Zeichen
-dreidimensionales Gestalten
 reiche
+dreidimensionales Gestalten
 Zufall, Ordnung, Variation
 Farbwirkung, Farbsysteme
 Gestalterische Techniken
@@ -224467,11 +224527,11 @@ Geschlechtsspezifische Inhalte sind integrierter Teil der Ausbildung.
 Lernziele
 Kenntnisse
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Gestaltungsprinzipien und Strukturen von Musik erfassen
 verschiedene Musikarten kennen und erkennen
@@ -224482,11 +224542,11 @@ eigenen Instrumentes kennen
 
 Fähigkeiten und Fertigkeiten
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 eine differenzierte Hörfähigkeit erhalten und erweitern
 sich mit Stimme und Instrument ausdrücken können
@@ -224496,9 +224556,9 @@ sinnvoll üben können
 
 Haltungen
 
-•
-•
-•
+
+
+
 
 für Musik anderer offen sein
 kritisch und aktiv an einem vielfältigen musikalischen Leben teilnehmen
@@ -224672,9 +224732,9 @@ Fachmaturität Pädagogik
 7. Semester
 Melodik und Harmonik
 Die Studierenden sind in der Lage, musikalische Verläufe selbständig zu entziffern und
-musikalisch adäquat umzusetzen (Singen, auf dem eigenen Instrument). Für einfache Lieder können Begleitungen in Form von Ostinati oder Begleitpattern entworfen und auf das
-entsprechende Instrumentarium übertragen werden. Aufgrund der Akkordsymbolschrift
-können bei entsprechend instrumentalen Fertigkeiten Lieder begleitet werden.
+musikalisch adäquat umzusetzen (Singen, auf dem eigenen Instrument). Für einfache
+Lieder können Begleitungen in Form von Ostinati oder Begleitpattern entworfen und auf
+das entsprechende Instrumentarium übertragen werden. Aufgrund der Akkordsymbolschrift können bei entsprechend instrumentalen Fertigkeiten Lieder begleitet werden.
 
 Instrument / Instrumentalunterricht /Ensemblespiel
 
@@ -224718,9 +224778,9 @@ Das Grundlagenfach schafft die Voraussetzungen für eine kontinuierliche Weitera
 
 Lernziele
 Kenntnisse
-•
-•
-•
+
+
+
 
 Aspekte ausgewählter Theorien sowie grundlegende psychologische und pädagogische Begriffe kennen.
 Die Mechanismen sozialer Wahrnehmung und sozialen Verhaltens kennen, vor allem die
@@ -224728,9 +224788,9 @@ Entstehung von Normen, Rollen und Werten.
 Verschiedene Kommunikationsmodelle, Konfliktlösungsstrategien und das Wesen der Beziehungsdynamik kennen.
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
+
+
+
 
 Situationen beobachten, beschreiben und analysieren sowie eigene und fremde Handlungsmuster analysieren können. Emotionalität als wertvollen Aspekt des Lebens wahrnehmen
 und erleben.
@@ -224738,8 +224798,8 @@ Psychologische und pädagogische Texte, Fallbeispiele usw. selbständig bearbeit
 Zur Zusammenarbeit in Gruppen fähig sein. Problemlösungen sowohl einzeln als auch im Dialog und im Gruppengespräch erarbeiten können.
 
 Haltungen
-•
-•
+
+
 
 Wichtige Entscheidungen im Vertrauen auf die eigenen Gefühle und die eigene Selbst- und
 Sachkompetenz fällen können.
@@ -224816,10 +224876,10 @@ dem Internet. Die unterschiedlichen Zugangsweisen von Frauen und Männern werden
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
+
+
+
+
 
 Grundbegriffe, Standards, Funktionsweise eines Computers, seine Komponenten und ihr Zusammenspiel (Hardware und Software), Installation von Hard- und Software sowie den Umgang mit den wichtigsten Fehlermeldungen und auftretenden technischen Problemen kennen
 Grundbegriffe der Kommunikation und Verbindungsmöglichkeiten kennen
@@ -224827,9 +224887,9 @@ die wichtigsten Aspekte bezüglich Datenschutz, Datensicherheit und Virenschutz 
 die Bedeutung der Informationstechnologien, deren Anwendungen im Alltag und die Auswirkungen auf Individuen und Gesellschaft erkennen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
+
+
+
 
 Standardsoftwarepakete kennen und einsetzen (Text, Grafik, Tabellen, Datenbanken).
 Ein Akzent soll bei den gestalterischen Grundsätzen liegen.
@@ -224839,10 +224899,10 @@ kennen
 die verfügbaren Informationstechnologien im Unterricht und im Alltag sinnvoll und nutzbringend einsetzen können
 
 Haltungen
-• den Informationstechnologien als Arbeitshilfsmittel positiv gegenübertreten
-• Informationen und deren Herkunft kritisch beurteilen
-• mit den verfügbaren Informatikmitteln verantwortungsbewusst umgehen
-• bereit sein, über die persönliche Nutzung der Informatikmittel zu reflektieren
+ den Informationstechnologien als Arbeitshilfsmittel positiv gegenübertreten
+ Informationen und deren Herkunft kritisch beurteilen
+ mit den verfügbaren Informatikmitteln verantwortungsbewusst umgehen
+ bereit sein, über die persönliche Nutzung der Informatikmittel zu reflektieren
 Fragen des Datenschutzes in den Umgang mit Informatikmitteln einbeziehen
 
 Lehrplan FMS
@@ -224863,12 +224923,8 @@ Internet
 
 Lehrplan FMS
 
--
-
 Inhalte
-
-Didakt. –meth. Hinweise
-Querverbindungen
+-
 
 Aufbau und Funktionsweise eines Computers
 Peripheriegeräte
@@ -224893,6 +224949,8 @@ Geschichte
 Netzwerkdienste
 Informationen effizient suchen und kritisch bewerten
 
+Didakt. –meth. Hinweise
+Querverbindungen
 am offenen Modell demonstrieren
 
 Deutsch, Gesellschaftswissenschaften
@@ -224930,22 +224988,22 @@ Der Sportunterricht bringt Ausgleich im schulischen und ausserschulischen Leben 
 
 Lernziele
 Kenntnisse
-
-
-
+
+
+
 
 Grundlagen, Strukturen und Zusammenhänge in verschiedenen Spiel- und Sportarten kennen
 die sportliche Leistungsfähigkeit als Teil der Gesundheit und des Wohlbefindens erkennen
 Grundsätze der Trainingslehre kennen
 
 Fertigkeiten und Fähigkeiten
-
-
-
-
-
-
-
+
+
+
+
+
+
+
 
 sportliche Fähigkeiten und Fertigkeiten erwerben, erweitern und anwenden
 die körperliche Leistungsfähigkeit verbessern
@@ -224957,11 +225015,11 @@ daraus
 mit Bewegung kreativ umgehen
 
 Haltungen
-
-
-
-
-
+
+
+
+
+
 
 bereit sein zum Erbringen von Leistungen, zu aktivem Handeln, zur Überwindung von Widerständen, zu fairem Verhalten und zu Teamfähigkeit
 Bewegung, Spiel und Sport als Teil des kulturellen Lebens wahrnehmen
@@ -225040,7 +225098,8 @@ Sportspezifische Grundlagen der Physiologie und Anatomie kennen
 Grundlagen der Trainingslehre kennen
 
 Physik: Drall
-Pädagogik/Psychologie: Umgang mit Emotionen
+Pädagogik/Psychologie: Umgang mit
+Emotionen
 Biologie: Physiologische Aspekte der
 Ausdauer-Sportarten
 Physik: Widerstandskräfte
@@ -225109,106 +225168,6 @@ Biologie, Chemie
 
 64
 
-Sport
-
-Fachmaturität Pädagogik
-
-7. Semester
-Die Schülerinnen und Schüler sollen einen erweiterten Zugang zu spezifisch ausgewählten Themen im Sportunterricht erhalten. Um die Auseinandersetzung mit dem Fach
-Sport in der Schule anzuregen, werden sie bei der Auswahl der konkreten Inhalte aktiv miteinbezogen. Der Fokus wird dabei auf den Sportunterricht an der Primarstufe gerichtet. Das eigene Handeln und Erleben soll im Zentrum stehen, da es durch neue, zielgerichtete Erfahrungen vielfältig reflektiert und mit erworbenem Wissen verknüpft
-werden kann (theoriegestützte Praxis). Die Schülerinnen und Schüler erweitern ihre Kenntnisse über das Bewegungslernen und sollen die persönlichen Fertigkeiten weiter
-entwickeln und festigen können.
-
-Inhalte
-Bewegen,
-Darstellen, Tanzen
-
--
-
-Balancieren, Klettern, Drehen
-
--
-
-Laufen, Springen,
-Werfen
-
--
-
-Spielen
-
--
-
-Lehrplan FMS
-
-Hör-Spiele, Beobachtungsspiele, Tast- und Erkennungsspiele, Hand-Tuch-Spiele, mein Körper,
-Körperhaltungen, Spiele mit dem Physioball
-Alltagsrhythmen, Rhythmusspiele, Schwungseil-Rhythmen, rhythmische Bewegungsbegleitung
-Darstellungs- und Ratespiele, Themen: „Im Traumland“, „Miteinander unterwegs“
-Themenbewusst und kreativ Tanzen, vom Break-Mixer zum Hip-Hop, Volkstänze
-
-Didakt.-meth. Hinweise
-(Querverbindungen)
-Musik, Instrument
-
-Auf Langbank, Schwebekante, Schaukelbrett, bewegliche Geräte, wackliger Unterlage
-Auf allen Vieren, auf der hohen Stange, auf Armen und Schultern, stützend über Hindernisse,
-Klettergarten, Sprossenwand, Kletterwand
-Kopf steuert, Rollen vorwärts, von oben nach unten, Grundmuster Drehen, Rundherum
-Spielerisches Schaukeln: Bsp. „Achtung Krokodile“, „Wie eine Fledermaus“
-Das Rollbrett entdecken, Spielformen mit Pedalo, Fahrrad, Zirkus-Akrobatik, kleine Wettkämpfe
-
-Physik: Biomechanische
-Grundgesetze
-
-Fang- und Laufspiele, Wie laufen Tiere? Wie laufen Menschen?
-Starten-schnell davonrennen, Gräben und Hindernisse überlaufen, lange laufen - laufe dein Alter
-Mit Rhythmus laufen, herausforderndes Springen, in die Weite springen, in die Höhe springen
-Spielerische Herausforderungen beim Werfen, kleine Wettkämpfe
-
-Physik:Bewegungsgesetze
-Biologie: Physio. Aspekte
-Psych.: Ehrgeiz, Leistung,
-Angst
-
-Pädagogik/Psychologie:
-Vertrauen
-
-Physik: Drall
-Jongliertücher/-bälle, Ballone, Goba, Speckbrettli, Minitennis, etc.
-Fertigkeiten: Rollen, Tragen, Werfen-Fangen, Prellen, Ballkunststücke, Ziele treffen, Zehnerlei,
-Miteinander-Gegeneinander Spielen, Matten-Ball-Spiele, Volley-Ball-Spiele
-Ballgefühl mit den Füssen entwickeln, Fuss-Ball-Spiele, Hand-Stock-Gefühl entwickeln, Hockeyspiele
-Spielteams bilden, Leistungsunterschiede im Spiel, Übersicht im Spiel behalten resp. gewinnen, Pädagogik/Psychologie:
-Umgang mit Emotionen
-Brennballspiele, Völker- und Jägerballspiele, Linien-Ball-Spiele
-
-65
-
-Sport
-
-Fachmaturität Pädagogik
-
-7. Semester
-
-Sport im Freien
-
--
-
--
-
-Lehrplan FMS
-
-Umgebung und Wald: Verstecken und entdecken, rund ums Schulhaus, Pläne vergleichen - Tücken erkennen, Orientierungsspiele (OL), Laufen und gut beobachten, Gruppenspiele auf Wiesen, grossen Plätzen und im Wald
-Wasser: Auftrieb erfahren, Wasserlage erfahren, unter Wasser, Tauchen, Wettkämpfe, Ballspiele, Springen ins Wasser, Distanzschwimmen, Schwimmen in Brust- und Rückenlage
-Schnee und Eis: Rutschen und Gleiten auf Schnee oder Eis
-
-Biologie
-
-Sicherheitsaspekte
-Physik: Widerstandskräfte
-
-66
-
 C. Projektunterricht und Abschlussarbeit;
 Fachmaturitätsarbeit
 Bedeutung des Fachs und Bildungsziele
@@ -225249,7 +225208,7 @@ Sie vermeiden Plagiate.
 
 Lehrplan FMS
 
-67
+65
 
 Projektunterricht und Abschlussarbeit; Fachmaturitätsarbeit
 2. Jahr/2. Sem.
@@ -225275,10 +225234,10 @@ Aspekte der Projekttheorie
 - Methoden der Präsentation/Archivierung
 - Beurteilungsinstrumente
 - Gruppendynamik
-- Themenwahl (Projektideen einbringen, Auswahlverfahren)
 3. Jahr/1. Sem.
-- Ziele und Produkt/Produkte bestimmen (Projektbeschrieb)
+- Themenwahl (Projektideen einbringen, Auswahlverfahren)
 Abschlussarbeit
+- Ziele und Produkt/Produkte bestimmen (Projektbeschrieb)
 - Planung/Grundlagenbeschaffung (Projektskizzen, Projektpläne,
 Arbeits- und Zeitpläne)
 - Realisierung des Projektes (Arbeit am Projekt, Koordination)
@@ -225299,7 +225258,7 @@ Lehrplan FMS
 Didaktisch - methodische Hinweise
 (Querverbindungen)
 Im Kurzprojekt werden projektrelevante Inhalte und Methoden erprobt.
-• alle Fachbereiche möglich
+ alle Fachbereiche möglich
 
 Die Projekttheorie richtet sich nach den Anforderungen
 eines schulischen Lernprojektes.
@@ -225317,7 +225276,7 @@ zur Seite. Die inhaltlichen und formalen Anforderungen
 werden von den Schulen definiert. Die Schülerinnen und
 Schüler bestätigen schriftlich, alle verwendeten Quellen
 angegeben zu haben.
-68
+66
 
 D.
 
@@ -225331,22 +225290,22 @@ Bedeutung des Fachs und Bildungsziele
 Im berufsfeldbezogenen Fach Medienkunde erwerben die Schülerinnen und Schüler die notwendigen Fähigkeiten zur aktiven und kritischen Nutzung von verschiedenen Kommunikationsund Informationstechniken. Sie erhalten Einblicke in den Informationsprozess der Gesellschaft,
 in die Produktionsbetriebe und Marktverhältnisse, die sie befähigen, Mitteilungen und Bilder historisch, sozial, kulturell und ästhetisch einzuordnen. Projektorientiertes Arbeiten und Exkursionen zu Medienunternehmungen stellen einen engen Bezug zur Berufspraxis her.
 Der Unterricht im Fach Medienkunde
-• fördert die Kompetenz in der Nutzung von Medien bei der Beschaffung, Verarbeitung und
+ fördert die Kompetenz in der Nutzung von Medien bei der Beschaffung, Verarbeitung und
 Darstellung von Informationen in Wort, Bild und Ton
-• lässt die Schülerinnen und Schüler das Medienangebot in seinem sozialen, ökonomischen,
+ lässt die Schülerinnen und Schüler das Medienangebot in seinem sozialen, ökonomischen,
 politischen und kulturellen Umfeld erfassen
-• fördert die Kreativität im eigenen Einsatz von Medien (z.B. Reportage, OnlineSchülerzeitung, Werbespot usw.)
+ fördert die Kreativität im eigenen Einsatz von Medien (z.B. Reportage, OnlineSchülerzeitung, Werbespot usw.)
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
 
 über ein begriffliches Instrumentarium zur Arbeit mit Medien verfügen
 die Medienlandschaft und ihre Entwicklung überblicken
@@ -225359,11 +225318,11 @@ und historischen gesellschaftlichen Kontext analysieren
 Medienarbeitsplätze kennen lernen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
 
 traditionelle und neue Medien effizient zur Informationsbeschaffung nutzen
 Informationen auswählen, ordnen, bewerten
@@ -225373,11 +225332,11 @@ nutzen
 eigene Medienprojekte mit der geeigneten Technik umsetzen
 
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 mit Massenmedien und Medienprodukten kritisch umgehen
 bezüglich Formen der Beeinflussung durch Medien sensibilisiert sein
@@ -225388,7 +225347,7 @@ Einsatzmöglichkeiten unterschiedlicher Medien kreativ nutzen
 
 Lehrplan FMS
 
-69
+67
 
 Medienkunde
 2. und 3. Klasse
@@ -225441,7 +225400,7 @@ Produktion von audiovisuellen
 Dokumenten.
 Realisation von Medienprojekten
 
-70
+68
 
 Informatik
 
@@ -225459,18 +225418,18 @@ Fremdinformationen gezielt und kritisch nutzen.
 Lernziele
 
 Kenntnisse
-•
-•
+
+
 
 die im ersten Jahr errungenen Kenntnisse im Bereich der Office- und Multimediaanwendungen
 vertiefen
 grundlegende Begriffe und Arten der Netzwerktechnologien kennen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
+
+
+
+
 
 Einsatz der Standardsoftwarepakete, insbesondere anhand von anwendungsübergreifenden
 Aufgaben, vertiefen
@@ -225480,13 +225439,13 @@ umsetzen.
 Handbücher und Online Hilfen sinnvoll nützen
 
 Haltungen
-•
+
 
 bereit sein, selbstständig Probleme zu lösen und die erworbenen Kenntnisse zu erweitern
 
 Lehrplan FMS
 
-71
+69
 
 Informatik
 2. und 3. Klasse
@@ -225496,11 +225455,10 @@ Office
 Multimedia
 
 Berufsfeldbezogenes Fach
-Inhalte
-
 Didakt. –meth. Hinweise,
 Querverbindungen
 
+Inhalte
 -
 
 Gestalten von Dokumenten
@@ -225584,7 +225542,7 @@ Animationen
 Dynamische Pages
 Publizieren
 
-72
+70
 
 Naturwissenschaften mit Praktikum
 
@@ -225604,51 +225562,51 @@ welche die Entfaltung ihrer Persönlichkeit fördern. Durch den Schwerpunkt auf 
 
 Lernziele
 Kenntnisse
-•
+
 
 Grundlagen der Humanbiologie kennen
 
-•
+
 
 Einfluss von Umweltbelastungen und dem eigenen Verhalten auf unsere Gesundheit
 erkennen (z.B. Krankheiten, Sucht und Drogen)
 
 Fähigkeiten und Fertigkeiten
-•
+
 
 Methoden biologischen Erkennens anwenden: Experimente planen, beobachten,
 beschreiben, darstellen und interpretieren
 
-•
+
 
 sowohl alleine arbeiten können als auch die Teamfähigkeit stärken
 
-•
+
 
 Modelle als Denkhilfen einsetzen
 
-•
+
 
 einfache technische Hilfsmittel einsetzen und sachgerecht damit umgehen
 
 Haltungen
-•
+
 
 Bewusstsein für die Komplexität des eigenen Körpers entwickeln, was zu einer
 gesundheitsbewussten Lebenshaltung beitragen soll
 
-•
+
 
 sich der Stellung des Menschen in der Natur bewusst werden und sich der Umwelt
 gegenüber verantwortlich fühlen
 
-•
+
 
 sich seiner Fähigkeiten bewusst sein und diese gezielt einsetzen können
 
 Lehrplan FMS
 
-73
+71
 
 Naturwissenschaften mit Praktikum
 Biologie
@@ -225736,7 +225694,7 @@ Gesundheit verstehen
 (Querverbindungen mit Chemie, Physik und
 Psychologie)
 
-74
+72
 
 Naturwissenschaften mit Praktikum
 Physik
@@ -225752,27 +225710,27 @@ Das Arbeiten mit verschiedenen modernen Geräten in kleinsten Gruppen fördert p
 Lernziele
 Kenntnisse
 
-• Physikalische Grunderscheinungen im allgemeinen kennen, ihre Zusammenhänge mit biologisch-physiologischen Vorgängen verstehen sowie über die zu ihrer Beschreibung notwendigen Begriffe verfügen
-• Physikalische Arbeitsweisen kennen: Beobachtung, Experiment, Modell, Gesetz, Theorie
-• Technische Anwendungen, besonders im beruflichen Umfeld, kennen und verstehen
+ Physikalische Grunderscheinungen im allgemeinen kennen, ihre Zusammenhänge mit biologisch-physiologischen Vorgängen verstehen sowie über die zu ihrer Beschreibung notwendigen Begriffe verfügen
+ Physikalische Arbeitsweisen kennen: Beobachtung, Experiment, Modell, Gesetz, Theorie
+ Technische Anwendungen, besonders im beruflichen Umfeld, kennen und verstehen
 Fertigkeiten und Fähigkeiten
-• physikalische Grundgesetze in den Erscheinungen im Alltag und im beruflichen Umfeld
+ physikalische Grundgesetze in den Erscheinungen im Alltag und im beruflichen Umfeld
 erkennen
-• einfache physikalischen Zusammenhänge sprachlich und auch mathematisch formulieren
-• praxisnahe Probleme verstehen und mathematisch lösen
-• mit gängigen Geräten und Instrumenten sachgemäss umgehen
-• Mittel der Informatik einsetzen können
-• Resultate in geeigneter Form darstellen
-• verschiedenartige Experimente selbstständig durchführen und auswerten
-• naturwissenschaftliche Informationen aus Medien und Fachquellen verstehen und anwenden
+ einfache physikalischen Zusammenhänge sprachlich und auch mathematisch formulieren
+ praxisnahe Probleme verstehen und mathematisch lösen
+ mit gängigen Geräten und Instrumenten sachgemäss umgehen
+ Mittel der Informatik einsetzen können
+ Resultate in geeigneter Form darstellen
+ verschiedenartige Experimente selbstständig durchführen und auswerten
+ naturwissenschaftliche Informationen aus Medien und Fachquellen verstehen und anwenden
 können
-• allein und in Gruppen arbeiten
+ allein und in Gruppen arbeiten
 Haltungen
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Neugierde, Interesse und Verständnis für Natur und Technik aufbringen
 Freude am Einsatz und Umgang technischer Hilfsmittel
@@ -225783,7 +225741,7 @@ Schlüsselrolle einnehmen
 
 Lehrplan FMS
 
-75
+73
 
 Naturwissenschaften mit Praktikum
 Physik
@@ -225837,7 +225795,7 @@ Atomkerne, Isotope, Röntgenstrahlung, radioaktive Strahlung, radioak- Medizin: 
 tiver Zerfall, Kernenergie
 Technik: Kernkraftwerke
 
-76
+74
 
 Naturwissenschaften mit Praktikum
 
@@ -225854,12 +225812,12 @@ Hilfe wissenschaftlicher Experimente Erkenntnisse gewonnen werden können.
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 verschiedene chemische Methoden und die Möglichkeiten und Grenzen ihrer Anwendbarkeit
 kennen
@@ -225872,11 +225830,11 @@ Umweltproblemen beitragen kann
 Wege kennen, die in der Chemie zu naturwissenschaftlicher Erkenntnis führen
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
 
 theoretisches Wissen mit Alltagserfahrungen und experimentellen Beobachtungen verknüpfen
 können
@@ -225888,15 +225846,15 @@ die Formelsprache anwenden können
 sich in fachlich korrekter Sprache mündlich und schriftlich ausdrücken können
 
 Haltungen
-• neugierig sein und Phänomene entdecken und erklären wollen
-• sich der Bedeutung chemischer Versuche und Methoden in verschiedenen Lebens- und
+ neugierig sein und Phänomene entdecken und erklären wollen
+ sich der Bedeutung chemischer Versuche und Methoden in verschiedenen Lebens- und
 Wissensbereichen bewusst sein
-• sich kritisch mit Aussagen in den Medien und mit neuen Entwicklungen auseinandersetzen
-• massvoll und verantwortungsbewusst mit Stoffen umgehen
+ sich kritisch mit Aussagen in den Medien und mit neuen Entwicklungen auseinandersetzen
+ massvoll und verantwortungsbewusst mit Stoffen umgehen
 
 Lehrplan FMS
 
-77
+75
 
 Naturwissenschaften mit Praktikum
 Chemie
@@ -225910,8 +225868,8 @@ Berufsfeldbezogenes Fach
 Didakt.-meth. Hinweise
 (Querverbindungen)
 Querverbindungen:
-• Geografie: Kernkraft
-•
+ Geografie: Kernkraft
+
 
 Vertiefung von
 Säure-BaseReaktionen
@@ -225939,11 +225897,11 @@ Radioaktivität (z.B. Röntgen, Kontrastmittel,
 Forschung)
 
 Hinweis:
-• Experimente korrekt durchführen, beobachten
+ Experimente korrekt durchführen, beobachten
 und interpretieren
 
 Querverbindungen:
-• Biologie: Umweltchemie, Farbstoffe, Pflanzeninhaltsstoffe, Drogen, Methoden in der
+ Biologie: Umweltchemie, Farbstoffe, Pflanzeninhaltsstoffe, Drogen, Methoden in der
 Medizin
 
 Ausgewählte analytische Methoden:
@@ -225964,21 +225922,21 @@ Aufschlüsse
 Ausgewählte Reaktionen und Synthesen
 z.B. Verseifung, Aspirinsynthese
 
-•
+
 
 Geografie: Boden, Gesteine
 
-•
+
 
 Querverbindungen:
 Biologie: Medizin
 
-•
+
 
 Geografie/Wirtschaft: Rohstoffe, chemische
 Industrie
 
-78
+76
 
 Psychologie – Pädagogik
 
@@ -225997,20 +225955,21 @@ Ein weiteres Ziel des Unterrichts ist, eine kritische Einstellung zu Ideologien,
 
 Lernziele
 Kenntnisse
-•
-•
-•
+
+
+
 
-Grundlegende psychologische und pädagogische Begriffe sowie ausgewählte Theorien kennen. Exemplarische Fragestellungen und Argumentationsweisen begreifen und anwenden.
+Grundlegende psychologische und pädagogische Begriffe sowie ausgewählte Theorien kennen.
+Exemplarische Fragestellungen und Argumentationsweisen begreifen und anwenden.
 Einflussfaktoren in Bezug auf soziale Wahrnehmung und soziales Verhalten sowie konstituierende
 und dynamisierende Elemente von Gruppen kennen, vor allem die Entstehung von Normen, Rollen
 und Werten.
 Erkennen, dass eigene Handlungen die Mitwelt beeinflussen und dass eine veränderte Mitwelt ihrerseits die eigene Weltsicht verändert.
 
 Fähigkeiten und Fertigkeiten
-•
-•
-•
+
+
+
 
 Die eigene Meinung argumentativ begründen und vertreten. Argumente anderer nachvollziehen und
 auf ihre Stichhaltigkeit hin prüfen, die eigene Meinung kritisch hinterfragen sowie Differenzen und
@@ -226020,9 +225979,9 @@ Zur Zusammenarbeit in Gruppen fähig sein. Konflikte analysieren und die Suche n
 können.
 
 Haltungen
-•
-•
-•
+
+
+
 
 Bereit sein, Dingen und Ereignissen, Meinungen und Zeitströmungen fragend zu begegnen und immer wieder über das Gegebene hinauszublicken.
 Wichtige Entscheidungen im Vertrauen auf die eigenen Gefühle und die eigene Selbst- und Sachkompetenz fällen können.
@@ -226030,7 +225989,7 @@ Jeden Menschen als kompetentes Wesen mit Entwicklungsmöglichkeiten betrachten.
 
 Lehrplan FMS
 
-79
+77
 
 Psychologie - Pädagogik
 
@@ -226088,18 +226047,18 @@ Gesellschaftswissenschaften,
 Biologie, Sprachen
 
 Methodisch-didaktische Hinweise
-• Ausgehend von der Tatsache, dass die Adoleszenz die zweite Chance im Leben des Menschen darstellt, wo er seine kindliche Prägung korrigieren
+ Ausgehend von der Tatsache, dass die Adoleszenz die zweite Chance im Leben des Menschen darstellt, wo er seine kindliche Prägung korrigieren
 und erweitern kann, wo er verbindlich von der Familie in die Gesellschaft eintritt und wo sich sein Verhältnis zu sich selbst, zu Partnerschaft und Arbeit,
 zu Gruppen und Institutionen gestaltet, stellt dieses Fach ein wichtiges Versuchs-, Übungs- und Bewährungsfeld dar.
-• Der Unterricht ist exemplarisch, problembezogen und orientiert sich an den Interessen der Schülerinnen und Schüler. Es geht um Fragen der eigenen
+ Der Unterricht ist exemplarisch, problembezogen und orientiert sich an den Interessen der Schülerinnen und Schüler. Es geht um Fragen der eigenen
 Existenz, der Identität, des Zusammenlebens sowie des individuellen und des sozialen Wandels.
-• Die am Unterricht Beteiligten bringen eigenständige Inhalte, Ideen und Erfahrungen aus ihrem Leben in den Lernprozess ein. Dadurch übernehmen
+ Die am Unterricht Beteiligten bringen eigenständige Inhalte, Ideen und Erfahrungen aus ihrem Leben in den Lernprozess ein. Dadurch übernehmen
 die Studierenden auch Mitverantwortung für den Unterricht.
-• Die Studierenden erarbeiten Wissensinhalte selbständig und im Klassengespräch. Die Eigenverantwortung und die Gruppenarbeit werden gezielt gefördert.
+ Die Studierenden erarbeiten Wissensinhalte selbständig und im Klassengespräch. Die Eigenverantwortung und die Gruppenarbeit werden gezielt gefördert.
 
 Lehrplan FMS
 
-80
+78
 
 Gestalten
 
@@ -226120,7 +226079,7 @@ Gestalten und als Gestalterisches Werken oder integrativ unterrichtet werden.
 
 Lehrplan FMS
 
-81
+79
 
 Gestalten
 Bildnerisches Gestalten
@@ -226160,7 +226119,7 @@ Toleranz und Offenheit im Umgang mit Mensch und Umwelt zeigen
 
 Lehrplan FMS
 
-82
+80
 
 Gestalten
 Bildnerisches Gestalten
@@ -226170,18 +226129,18 @@ Inhalte
 
 Gestalterische Grund- Raumdarstellungsmethoden
 lagen und Arbeitsbe- Grafisches Gestalten, Schrift, Zeichen
-Dreidimensionales Gestalten
 reiche
+Dreidimensionales Gestalten
 Zufall, Ordnung, Variation
 Farbwirkung, Farbsysteme
-Die aus dem 1. Jahr bekannten Techniken werden ergänzt durch
 Gestalterische
-Fotografie und andere Medien
+Die aus dem 1. Jahr bekannten Techniken werden ergänzt durch
 Techniken
+Fotografie und andere Medien
 Dreidimensionale Techniken
 Gestalterische Theo- Spezifische Themen aus der Farbenlehre
-Überblick über die Kunstgeschichte des 20. und 21. Jh.
 rien
+Überblick über die Kunstgeschichte des 20. und 21. Jh.
 Fachspezifisches Vokabular
 
 Berufsfeldbezogenes Fach
@@ -226225,7 +226184,7 @@ Ausstellungsbesuche
 Atelierbesuche, Kontakte mit Künstlerinnen und Künstlern
 Präsentationstechniken
 
-83
+81
 
 Gestalten
 Gestalterisches Werken
@@ -226234,12 +226193,12 @@ Berufsfeldbezogenes Fach
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 Die Schülerinnen und Schüler kennen verschiedene Gestaltungsansätze.
 Sie haben Grundkenntnisse in Kunst-, Kultur- und Designtheorie.
@@ -226249,11 +226208,11 @@ Sie können selbstständig ein Projekt planen, durchführen und beurteilen.
 Sie können Werkprozesse analysieren und reflektieren.
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Die Schülerinnen und Schüler erarbeiten Konzepte, Pläne und Modelle anhand von Beobachtungen, Wissen, Fantasien und Gefühlen.
 Sie können diese materialgerecht in Gegenstände, Objekte, Produkte umsetzen.
@@ -226262,10 +226221,10 @@ Sie berücksichtigen und bevorzugen umweltschonende und ungefährliche Verarbeit
 Sie analysieren und reflektieren eigene und fremde Prozesse und Produkte.
 
 Haltungen
-•
-•
-•
-•
+
+
+
+
 
 Die Schülerinnen und Schüler sind an aktuellen gestalterischen und kulturellen Prozessen
 interessiert.
@@ -226276,7 +226235,7 @@ Sie sind sich der Verantwortung des Menschen gegenüber der Natur bewusst.
 
 Lehrplan FMS
 
-84
+82
 
 Gestalten
 Gestalterisches Werken
@@ -226289,6 +226248,9 @@ Skulptur
 Objekt
 
 Gestalten von einfachen Skulpturen / Objekten
+
+Design
+
 - kennen lernen einfacher Gestaltungsgrundlagen
 - sich auseinandersetzen mit aktuellem Kunstgeschehen
 - analysieren, entwerfen, experimentieren, verdichten, auswählen
@@ -226296,9 +226258,6 @@ Gestalten von einfachen Skulpturen / Objekten
 Holz, Acryl o.ä.)
 - präsentieren, besprechen, beurteilen der Objekte/Figuren
 - reflektieren der Prozesse und Erfahrungen
-
-Design
-
 Entwickeln und gestalten eines Gebrauchsgegenstandes
 
 Eigenes Projekt
@@ -226331,7 +226290,7 @@ Bildnerisches Gestalten
 Einbezug anderer Fachbereiche und externer
 Personen nach Bedarf
 
-85
+83
 
 Gestalten
 Gestalterisches Werken
@@ -226397,7 +226356,7 @@ Projektunterricht
 Projektunterricht
 Weitere Fachbereiche je nach Projektthema
 
-86
+84
 
 Individuum und Gesellschaft
 
@@ -226416,46 +226375,46 @@ sowohl das Zusammenleben von Menschen unterschiedlicher Herkunft und kultureller
 der Berufs- und Arbeitswelt und im privaten Leben zu bestimmen. Es ermutigt sie, eigene Handlungsmöglichkeiten zu erkennen und Verständigungsprozesse mitzugestalten.
 Lernziele
 Kenntnisse
-• sich Kenntnisse über die eigenen Lebensbedingungen aneignen und ein Bewusstsein
+ sich Kenntnisse über die eigenen Lebensbedingungen aneignen und ein Bewusstsein
 entwickeln für die eigene Sozialisation
-• erkennen, was es bedeutet, unter erschwerten Bedingungen aufzuwachsen und zu leben
-• andere Kulturen und ihre Lebensbedingungen kennen und Unterschiede und Ähnlichkeiten zur eigenen Kultur wahrnehmen
-• den rechtlichen Status der ausländischen Wohnbevölkerung in der Schweiz kennen
-• wichtige Vorgänge der Globalisierung und ökonomisch–ökologisch-soziale Zielkonflikte
+ erkennen, was es bedeutet, unter erschwerten Bedingungen aufzuwachsen und zu leben
+ andere Kulturen und ihre Lebensbedingungen kennen und Unterschiede und Ähnlichkeiten zur eigenen Kultur wahrnehmen
+ den rechtlichen Status der ausländischen Wohnbevölkerung in der Schweiz kennen
+ wichtige Vorgänge der Globalisierung und ökonomisch–ökologisch-soziale Zielkonflikte
 kennen
-• Geschichte, Funktion und Erscheinungsformen von Ein- und Auswanderung, Diskriminierung, Nationalismus und Rassismus an ausgewählten Beispielen kennen
-• weit reichende Wirkungen von Konsumverhalten und wirtschaftlichem Handeln kennen
-• die Verflechtung wichtiger Entscheidungsebenen (persönliche, lokale, regionale, nationale, globale) kennen
+ Geschichte, Funktion und Erscheinungsformen von Ein- und Auswanderung, Diskriminierung, Nationalismus und Rassismus an ausgewählten Beispielen kennen
+ weit reichende Wirkungen von Konsumverhalten und wirtschaftlichem Handeln kennen
+ die Verflechtung wichtiger Entscheidungsebenen (persönliche, lokale, regionale, nationale, globale) kennen
 Fertigkeiten und Fähigkeiten
-• eigene Wahrnehmungen, Urteile, Empfindungen, Verhaltensgewohnheiten bei der Begegnung mit Fremdem oder Fremden (z.B. Ausländern, Minderheiten oder Randgruppen) erkennen und verstehen
-• eigene Stärken kennen und Selbstwertgefühl ausbilden
-• die Prozesse, Risiken und Gestaltungsmöglichkeiten der Globalisierung reflektieren und
+ eigene Wahrnehmungen, Urteile, Empfindungen, Verhaltensgewohnheiten bei der Begegnung mit Fremdem oder Fremden (z.B. Ausländern, Minderheiten oder Randgruppen) erkennen und verstehen
+ eigene Stärken kennen und Selbstwertgefühl ausbilden
+ die Prozesse, Risiken und Gestaltungsmöglichkeiten der Globalisierung reflektieren und
 an Beispielen darstellen
-• Urteilsbildung und Entwicklung von Handlungsoptionen am Leitbild einer nachhaltigen
+ Urteilsbildung und Entwicklung von Handlungsoptionen am Leitbild einer nachhaltigen
 Entwicklung und an geltenden Menschenrechten orientieren
-• gemeinsame Handlungsrichtlinien aus unterschiedlichen Traditionen entwickeln
-• Dialog- und Konfliktfähigkeit ohne Gewalt entwickeln
-• auf der Grundlage gesicherter Kenntnisse sowie sprachlicher und methodischer Fähigkeiten den Lernprozess selbst organisieren
+ gemeinsame Handlungsrichtlinien aus unterschiedlichen Traditionen entwickeln
+ Dialog- und Konfliktfähigkeit ohne Gewalt entwickeln
+ auf der Grundlage gesicherter Kenntnisse sowie sprachlicher und methodischer Fähigkeiten den Lernprozess selbst organisieren
 
 Lehrplan FMS
 
-87
+85
 
 Haltungen
-• Offenheit für Erfahrungen und Begegnungen aufbringen, sich auf Perspektivenwechsel
+ Offenheit für Erfahrungen und Begegnungen aufbringen, sich auf Perspektivenwechsel
 einlassen
-• das eigene Handeln und das Handeln anderer im Kontext ihrer jeweiligen Lebensbedingungen, historischen Erfahrungen und Wertvorstellungen sehen
-• Andersartigkeit respektieren und schätzen
-• Konflikte nicht verdrängen, sondern gewaltfrei austragen und nach gemeinsam gefundenen Regeln beilegen
-• solidarische Verhaltensweisen entwickeln, Verständigungsprozesse mitgestalten
-•
+ das eigene Handeln und das Handeln anderer im Kontext ihrer jeweiligen Lebensbedingungen, historischen Erfahrungen und Wertvorstellungen sehen
+ Andersartigkeit respektieren und schätzen
+ Konflikte nicht verdrängen, sondern gewaltfrei austragen und nach gemeinsam gefundenen Regeln beilegen
+ solidarische Verhaltensweisen entwickeln, Verständigungsprozesse mitgestalten
+
 .
 
 Sie sind sich der Verantwortung des Menschen gegenüber der Natur bewusst.
 
 Lehrplan FMS
 
-88
+86
 
 Individuum und Gesellschaft
 
@@ -226465,7 +226424,8 @@ Lerninhalte und Fächerkombinationen gelten für eine Einführungsphase von zwei
 Das Fach Individuum und Gesellschaft ergänzt und vertieft das Grundlagenfach Gesellschaftswissenschaften im Berufsfeld Soziale Arbeit. Es dient der
 Förderung der eigenständigen Arbeit, der Eigeninitiative sowie der Zusammenarbeit in Gruppen. Es knüpft an der eigenen Lebenswelt der Lernenden an
 und berücksichtigt aktuelle Themen.
-Die Inhalte sollen und können jeweils aus der Perspektive der beiden Fachbereiche untersucht und dargestellt werden. Die Inhalte verstehen sich als exemplarisch. Je nach Vorleistung in anderen Fächern werden Themen ausgewählt.
+Die Inhalte sollen und können jeweils aus der Perspektive der beiden Fachbereiche untersucht und dargestellt werden. Die Inhalte verstehen sich als
+exemplarisch. Je nach Vorleistung in anderen Fächern werden Themen ausgewählt.
 Geschichte / Psychologie und Pädagogik
 
 (2. Klasse)
@@ -226478,11 +226438,11 @@ Didaktisch-methodische Hinweise, Querverbindungen
 
 Soziale Identität (Kindheit/Jugendalter)
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Bildungs- und Chancengleichheit
 Familienstrukturen
@@ -226490,14 +226450,14 @@ Working poors
 Siedlungssoziologie
 Medien und Gewalt
 
-•
+
 
 Generationen (Alt und
 Jung)
 
-•
-•
-•
+
+
+
 
 Generationenvertrag und soziale Sicherheit
 Demographie
@@ -226505,10 +226465,10 @@ Umgang mit dem Alter
 
 Migration und Fremdsein
 
-•
-•
-•
-•
+
+
+
+
 
 Aus- und Einwanderungsgeschichte der Schweiz
 Heimatbegriff
@@ -226517,10 +226477,10 @@ Rassismus, FremdenFeindlichkeit
 
 Gender Studies
 
-•
-•
-•
-•
+
+
+
+
 
 Geschlechtsspezifische Sozialisation
 Gleichberechtigung zwischen Mann und Frau
@@ -226532,15 +226492,15 @@ Anknüpfen an der eigenen Lebenswelt
 
 Folgende Arbeitsformen werden angemessen in den
 Unterricht integriert bzw. eingeübt:
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
+
 
 Präsentationen / Vorträge
 Gruppenarbeiten
@@ -226554,16 +226514,16 @@ Umfragen
 
 Folgende Arbeitstechniken werden gezielt angewendet
 
-89
+87
 
 Erleben der Gesellschaft
 (Normen und Abweichungen)
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Gesellschaftsmodelle (Milieu, Schicht etc.)
 Leistungsgesellschaft und Arbeitslosigkeit
@@ -226574,9 +226534,9 @@ Hilflose Helfer
 Geographie / Wirtschaft und Recht
 
 und gefördert
-• protokollieren / dokumentieren
-• Statistiken erstellen / darstellen / interpretieren
-• Medienrecherche (Mediothek, Internet) und Medienanalyse
+ protokollieren / dokumentieren
+ Statistiken erstellen / darstellen / interpretieren
+ Medienrecherche (Mediothek, Internet) und Medienanalyse
 
 (3. Klasse)
 
@@ -226588,11 +226548,11 @@ Didaktisch-methodische Hinweise, Querverbindungen
 
 Globalisierung
 
-•
-•
-•
-•
-•
+
+
+
+
+
 
 internationale Arbeitsteilung (Konsumgüter, Dienstleistungen)
 internationale Organisationen und multinationale Unternehmen
@@ -226600,16 +226560,16 @@ globale Umweltprobleme, Ressourcenknappheit
 Handelsströme
 Ferntourismus
 
-•
+
 
 Schweiz und Europa
 
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 bilaterale Verträge / EU-Beitrittsfrage
 Verkehrströme
@@ -226620,10 +226580,10 @@ EU-Verfassung
 
 Soziale Sicherheit
 
-•
-•
-•
-•
+
+
+
+
 
 Sozialversicherungen, Sozialhilfe, Working Poor
 Demographie
@@ -226632,9 +226592,9 @@ Gesundheit und deren Kosten
 
 Strafe
 
-• Strafrecht, Strafprozess, Zwecke von Strafen
-• Strafe in verschiedenen Kulturen
-• Todesstrafe
+ Strafrecht, Strafprozess, Zwecke von Strafen
+ Strafe in verschiedenen Kulturen
+ Todesstrafe
 
 Lehrplan FMS
 
@@ -226642,15 +226602,15 @@ Anknüpfen an der eigenen Lebenswelt
 
 Folgende Arbeitsformen werden angemessen in den
 Unterricht integriert bzw. eingeübt:
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
+
+
+
 
 Präsentationen / Vorträge
 Gruppenarbeiten
@@ -226665,7 +226625,7 @@ Umfragen
 Folgende Arbeitstechniken werden gezielt angewendet
 und gefördert:
 
-90
+88
 
 Mensch und Arbeit
 
@@ -226673,25 +226633,25 @@ Wohnen
 
 Lehrplan FMS
 
-• Arbeitsrecht, Gewerkschaften, Verbände, Gesamtarbeitsverträge
-• Lohngerechtigkeit / Einkommensverteilung
-• Arbeitsbedingungen weltweit, Kinderarbeit
-• Arbeitswelten
-•
-•
-•
-•
+ Arbeitsrecht, Gewerkschaften, Verbände, Gesamtarbeitsverträge
+ Lohngerechtigkeit / Einkommensverteilung
+ Arbeitsbedingungen weltweit, Kinderarbeit
+ Arbeitswelten
+
+
+
+
 
-• protokollieren / dokumentieren
-• Statistiken erstellen / darstellen / interpretieren
-• Medienrecherche (Mediothek, Internet) und Medienanalyse
+ protokollieren / dokumentieren
+ Statistiken erstellen / darstellen / interpretieren
+ Medienrecherche (Mediothek, Internet) und Medienanalyse
 
 Miete oder Eigentum? / Mietrecht
 Wohnen in aller Welt / Lebensqualität-Lebensstandard
 Standortfaktoren
 urbane und ländliche Räume
 
-91
+89
 
 E
 
@@ -226712,12 +226672,12 @@ leisten und so auch Impulse für eine aktive Freizeitgestaltung geben.
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
-•
+
+
+
+
+
+
 
 Die Schülerinnen und Schüler kennen verschiedene Gestaltungsansätze.
 Sie haben Grundkenntnisse in Kunst-, Kultur- und Designtheorie.
@@ -226726,13 +226686,13 @@ Sie haben Kenntnisse über verschiedene Werkstoffe und ihre Verarbeitungsmöglic
 Sie können selbstständig ein Projekt planen, durchführen und beurteilen.
 Sie können Werkprozesse analysieren und reflektieren.
 
-•
+
 
 Fertigkeiten und Fähigkeiten
 
-•
+
 
-•
+
 
 Die Schülerinnen und Schüler erarbeiten Konzepte, Pläne und Modelle anhand von Beobachtungen, Wissen, Fantasien und Gefühlen.
 Sie können diese materialgerecht in Gegenstände, Objekte, Produkte umsetzen.
@@ -226740,29 +226700,29 @@ Sie können mit verschiedenen Werkstoffen, Werkzeugen, Geräten und Maschinen fa
 Sie berücksichtigen und bevorzugen umweltschonende und ungefährliche Verarbeitungsverfahren.
 Sie analysieren und reflektieren eigene und fremde Prozesse und Produkte.
 
-•
+
 
 Haltungen
 
-•
+
 
 Die Schülerinnen und Schüler sind an aktuellen gestalterischen und kulturellen Prozessen interessiert.
 Sie sind bereit, sich mit gestalterischen, technischen und handwerklichen Themen auseinander zu setzen.
 Sie erachten Offenheit, Hartnäckigkeit und Kritikfähigkeit als wesentliche Aspekte dieses Faches.
 Sie sind sich der Verantwortung des Menschen gegenüber der Natur bewusst.
 
-•
-•
-•
+
+
+
 
-•
-•
+
+
 
-•
+
 
 Lehrplan FMS
 
-92
+90
 
 Gestalterisches Werken
 1. Jahr
@@ -226809,7 +226769,7 @@ Geschichte
 Bildnerisches Gestalten
 Biologie
 
-93
+91
 
 Gestalterisches Werken
 2. Jahr
@@ -226865,7 +226825,7 @@ Bildnerisches Gestalten
 Biologie
 Physik
 
-94
+92
 
 Gestalterisches Werken
 3. Jahr
@@ -226920,7 +226880,7 @@ Prozesse, Lösungen und Erfahrungen festgehalten
 Projektunterricht
 Weitere Fachbereiche je nach Projektthema
 
-95
+93
 
 Textile Fächer
 
@@ -226935,11 +226895,11 @@ leisten und so auch Impulse für eine aktive Freizeitgestaltung geben.
 
 Lernziele
 Kenntnisse
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Die Schülerinnen und Schüler kennen verschiedene Gestaltungsansätze.
 Sie haben Grundkenntnisse in Kunst-, Kultur- und Designtheorie.
@@ -226948,11 +226908,11 @@ Sie können selbstständig ein Projekt planen, durchführen und beurteilen.
 Sie können Werkprozesse analysieren und reflektieren.
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
-•
-•
+
+
+
+
+
 
 Die Schülerinnen und Schüler erarbeiten Konzepte, Pläne und Modelle anhand von Beobachtungen, Wissen, Fantasien und Gefühlen.
 Sie können diese materialgerecht umsetzen.
@@ -226961,11 +226921,11 @@ Sie analysieren und reflektieren eigene und fremde Prozesse und Produkte.
 Sie pflegen einen umweltschonenden Umgang mit Werkstoffen und Verarbeitungsprozessen.
 
 Haltungen
-•
-•
-•
+
+
+
 
-•
+
 
 Die Schülerinnen und Schüler interessieren sich für gesellschaftliche und kulturelle Prozesse.
 Sie sind bereit, sich mit gestalterischen, technischen und handwerklichen Themen auseinander zu setzen.
@@ -226974,7 +226934,7 @@ Sie sind sich der Verantwortung des Menschen gegenüber der Natur bewusst.
 
 Lehrplan FMS
 
-96
+94
 
 Textile Fächer
 
@@ -227032,7 +226992,7 @@ realitätsnahe Projekte/Produkte
 Einbezug anderer Fachbereiche und externer Personen
 nach Bedarf
 
-97
+95
 
 Textile Fächer
 
@@ -227090,7 +227050,7 @@ Projektunterricht
 Weitere Fachbereiche je nach
 Projektthema
 
-98
+96
 
 Textile Fächer
 3. Jahr
@@ -227149,7 +227109,7 @@ Projektthema
 
 Lehrplan FMS
 
-99
+97
 
 Hauswirtschaft
 
@@ -227163,13 +227123,12 @@ Erkenntnisse dazu gewonnen. Dank des vielseitigen und realitätsbezogenen Stoffa
 der sozialen Aspekte und der Förderung unterschiedlichster Fähigkeiten schafft hauswirtschaftliche Bildung gute Voraussetzungen für eine Vielfalt von Berufen.
 
 Lernziele
-
 Kenntnisse
-•
-•
-•
+
+
+
 
-•
+
 
 Die Schülerinnen und Schüler setzen sich mit den eigenen Lebensgewohnheiten auseinander.
 Sie erkennen Zusammenhänge zwischen Alltagsgestaltung, Ernährung, Gesundheit und
@@ -227181,9 +227140,9 @@ Schülerinnen und Schüler eine effiziente Zeit- und Arbeitsplanung sowie eine l
 Arbeitsplatzgestaltung kennen, anwenden und beurteilen.
 
 Fertigkeiten und Fähigkeiten
-•
-•
-•
+
+
+
 
 Die Schülerinnen und Schüler werden den alltäglichen Anforderungen eines Haushalts
 gerecht und können ihre Kenntnisse in verschiedenen Situationen umsetzen.
@@ -227192,9 +227151,9 @@ Sie sind in der Lage, die Erkenntnisse über umweltgerechtes Handeln umzusetzen 
 bei der Alltagsgestaltung, der Kleider- und Wohnungspflege anzuwenden
 
 Haltungen
-•
-•
-•
+
+
+
 
 Die Studierenden sind bereit, sich mit Wechselwirkungen und Kreisläufen in sozialen,
 wirtschaftlichen und ökologischen Zusammenhängen auseinander zu setzen.
@@ -227203,7 +227162,7 @@ Sie pflegen einen verantwortungsvollen Umgang mit Konsumgütern und Ressourcen j
 
 Lehrplan FMS
 
-100
+98
 
 Hauswirtschaft
 
@@ -227265,7 +227224,7 @@ Exkursionen
 Wirtschaft und Recht
 Informatik
 
-101
+99
 
 423.123
 
