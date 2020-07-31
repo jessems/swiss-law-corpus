@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9492/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/244295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Weisungen
 über die Kriterien zur individuellen
 Lohnbestimmung für Lehrende an kantonalen
 Schulen
-vom 26. Mai 2010 (Stand 1. Januar 2016)
+vom 26. Mai 2010 (Stand 1. August 2020)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 18 Abs. 5 der Besoldungsverordnung vom 30. Oktober
@@ -83,7 +83,7 @@ Mitarbeitendengespräch
 
 1
 
-Unter dem Vorbehalt von Art. 5 absolvieren Lehrende in jedem Kalenderjahr mindestens ein Mitarbeitendengespräch.1)
+Unter dem Vorbehalt von Art. 5 absolvieren Lehrende in jedem Kalenderjahr mindestens ein Mitarbeitendengespräch.3)
 Art. 5
 
 Laufbahnqualifikation
@@ -96,22 +96,25 @@ Im Rahmen des Laufbahnqualifikationsverfahrens wird die Qualität der Erfüllung
 An Stelle des Mitarbeitendengesprächs wird in den folgenden Fällen eine
 Laufbahnqualifikation eingeleitet:
 a)
-generell im ersten Jahr nach dem Anstellungsbeginn;
-b) * jeweils im zweiten Semester der 5., 10., 15. und 20. Laufbahnstufe;
-b1) * mindestens einmal zwischen der 21. und 40. Laufbahnstufe nach Absprache zwischen der oder dem Lehrenden und der Schulleitung;
+b) *
+b1) *
 c)
-falls im Rahmen des Mitarbeitendengesprächs die Leistungen nicht als
-gut beurteilt werden;
 d)
-jederzeit auf Anordnung der Schulleitung oder auf Antrag der oder des
-Lehrenden.
+
+generell im ersten Jahr nach dem Anstellungsbeginn;
+jeweils im zweiten Semester der 5., 10., 15. und 20. Laufbahnstufe;
+mindestens einmal zwischen der 21. und 40. Laufbahnstufe nach Absprache zwischen der oder dem Lehrenden und der Schulleitung;
+falls im Rahmen des Mitarbeitendengesprächs die Leistungen nicht
+als gut beurteilt werden;
+jederzeit auf Anordnung der Schulleitung oder auf Antrag der oder
+des Lehrenden.
+
 3
 
-Unter Vorbehalt von Abs. 2 lit. c) und d) liegt zwischen zwei Laufbahnqualifikationsverfahren ein zeitlicher Abstand von mindestens drei Jahren. Der
-Zeitpunkt von Laufbahnqualifikationen nach Abs. 2 lit. b) wird gegebenenfalls
-entsprechend angepasst. *
+Unter Vorbehalt von Abs. 2 lit. c) und d) liegt zwischen zwei Laufbahnquali fikationsverfahren ein zeitlicher Abstand von mindestens drei Jahren. Der
+Zeitpunkt von Laufbahnqualifikationen nach Abs. 2 lit. b) wird gegebenenfalls entsprechend angepasst. *
 
-1)
+3)
 
 2
 
@@ -139,13 +142,11 @@ Beförderung erfolgt ist.
 
 2
 
-Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder
--kürzungen zur Verfügung steht1), keinen Anteil für individuelle Lohnmassnahmen vorsieht.
+Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder kürzungen zur Verfügung steht4), keinen Anteil für individuelle Lohnmassnahmen vorsieht.
 3
 
-Das Departement Bildung und Kultur informiert den Regierungsrat jährlich
-über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die
-zusätzlichen Anstiege. *
+…*
+
 Art. 7
 
 Zeitpunkt und Dauer der Laufbahnqualifikation
@@ -177,9 +178,9 @@ Handen der Schulleitung schriftlich Stellung nehmen.
 3
 
 In besonderen Fällen können die Beurteilungsinstrumente auf Antrag der
-oder des Lehrenden oder auf Anordnung der Schulleitung spezifisch ausgestaltet werden (Anpassen oder Weglassen von Instrumenten nach Abs. 1
-resp. Hinzufügen von zusätzlichen Instrumenten).
-1)
+oder des Lehrenden oder auf Anordnung der Schulleitung spezifisch ausgestaltet werden (Anpassen oder Weglassen von Instrumenten nach Abs. 1 resp. Hinzufügen von zusätzlichen Instrumenten).
+
+4)
 
 Art. 35 Abs. 2 Personalgesetz (PG; bGS 142.21)
 
@@ -224,7 +225,7 @@ Eröffnung der Entscheide aus der Laufbahnqualifikation
 
 Im Anschluss an das Beurteilungsgespräch eröffnet die beurteilende Person der oder dem Lehrenden mündlich den Antrag an die Schulleitung auf
 Beförderung oder Nichtbeförderung sowie allfällig beantragte Massnahmen.
-Die Beförderung setzt eine gute Leistung voraus.1)
+Die Beförderung setzt eine gute Leistung voraus.5)
 2
 
 Die Schulleitung entscheidet über die Beförderung oder Nichtbeförderung
@@ -238,7 +239,7 @@ Einsprache und Verfügung
 Lehrende, die mit Entscheiden nach Art. 11 nicht einverstanden sind, können bei der Schulleitung innert 14 Tagen schriftlich und unter Angabe der
 Gründe Einsprache erheben.
 
-1)
+5)
 
 4
 
@@ -251,9 +252,9 @@ Ausserrhodische Gesetzessammlung
 2
 
 Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare
-Verfügung.1) Hinsichtlich der aufschiebenden Wirkung, der Kosten und der
-weiteren Verfahrensbestimmungen kommen das Personalgesetz 2) und das
-Gesetz über die Verwaltungsrechtspflege3) zur Anwendung.
+Verfügung.6) Hinsichtlich der aufschiebenden Wirkung, der Kosten und der
+weiteren Verfahrensbestimmungen kommen das Personalgesetz7) und das
+Gesetz über die Verwaltungsrechtspflege8) zur Anwendung.
 Art. 13
 
 Folgen bei Ausbleiben von guten Leistungen oder Nichtbestehen der Laufbahnqualifikation
@@ -269,23 +270,7 @@ Besteht eine Lehrende oder ein Lehrender das Laufbahnqualifikationsverfahren nic
 bestanden ist.
 3
 
-Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.4)
-
-1)
-
-Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
-insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
-3)
-VRPG (bGS 143.1)
-4)
-Art. 69 Personalgesetz (PG; bGS 142.21)
-2)
-
-5
-
-142.211.3
-
-Ausserrhodische Gesetzessammlung
+Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.9)
 
 III. Besoldung
 Art. 14
@@ -296,212 +281,43 @@ Laufbahnstufen und Besoldungshöhe
 
 1
 
-Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorie A 1) bei
-vollem Pensum jährlich die folgende Besoldung aus2):
-Laufbahnstufe
-
-Besoldungshöhe
-
-1
-
-93 221
-
+Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorien A, B, C
+und D10) bei vollem Pensum jährlich die Besoldung nach Anhang 3 der Besoldungsverordnung11) aus. *
 2
 
-98 560
+…*
 
-3
+6)
 
-103 899
-
-4
-
-110 940
+Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
+insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
+VRPG (bGS 143.1)
+9)
+Art. 69 Personalgesetz (PG; bGS 142.21)
+10)
+Art. 18 Abs. 1 und 2 BVO
+11)
+bGS 142.211
+7)
+8)
 
 5
 
-114 216
-
-6
-
-119 678
-
-7
-
-121 983
-
-8
-
-124 170
-
-9
-
-125 262
-
-10
-
-126 120
-
-11
-
-135 236
-
-12
-
-137 424
-
-13
-
-139 613
-
-14
-
-141 802
-
-15
-
-143 992
-
-16
-
-150 559
-
-17
-
-153 047
-
-18
-
-154 143
-
-19
-
-154 939
-
-20
-
-156 619
-
-1)
-2)
-
-6
-
-Art. 18 Abs. 2 BVO
-Stand per 1. Januar 2015 (RRB vom 9. Dezember 2014; Abl. 2014, S. 1355)
+142.211.3
 
 Ausserrhodische Gesetzessammlung
 
-Laufbahnstufe
-
-Besoldungshöhe
-
-21 *
-
-157 205
-
-22 *
-
-157 792
-
-23 *
-
-158 378
-
-24 *
-
-158 964
-
-25 *
-
-159 550
-
-26 *
-
-160 137
-
-27 *
-
-160 723
-
-28 *
-
-161 309
-
-29 *
-
-161 895
-
-30 *
-
-162 482
-
-31 *
-
-163 068
-
-32 *
-
-163 654
-
-33 *
-
-164 240
-
-34 *
-
-164 827
-
-35 *
-
-165 413
-
-36 *
-
-165 999
-
-37 *
-
-166 585
-
-38 *
-
-167 172
-
-39 *
-
-167 758
-
-40 *
-
-168 344
-
-142.211.3
-
-2
-
-Für die Lehrenden der Kategorien B, C und D1) gelten die entsprechend
-tieferen Besoldungswerte.
 3
 
 Lehrende, welche in der zweiten Hälfte des Kalenderjahres in eine kantonale Schule eintreten, können erstmals zu Beginn des übernächsten Kalenderjahres auf der nächst höheren Stufe besoldet werden.
-
-1)
-
-Art. 18 Abs. 2 BVO
-
-7
-
-142.211.3
-
-Ausserrhodische Gesetzessammlung
-
 4
 
-Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst2), werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
+…*
+
 5
 
-Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen.
+Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen. Die Besoldungserhöhungen erfolgen im Rahmen der Gesamtsumme,
+die für Lohnerhöhungen zur Verfügung steht. *
 Art. 15
 
 Besoldungseinstufung bei Beginn der Tätigkeit
@@ -524,7 +340,7 @@ IV. Inkrafttreten
 Art. 16
 1
 
-Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.1) Die
+Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.12) Die
 bestehenden Arbeitsverträge werden beibehalten.
 2
 
@@ -535,18 +351,15 @@ Die weiteren Bestimmungen treten am 1. Januar 2011 in Kraft.
 Per 1. Januar 2011 werden alle Lehrenden auf der nächst höheren Laufbahnstufe besoldet, ausser
 a)
 b)
+12)
 
-2)
-1)
-
-8
+6
 
 beim Mitarbeitendengespräch 2010 sind die Leistungen nicht als gut
 beurteilt worden;
 der oder die Lehrende hat die Arbeitsstelle am 1. August 2010 oder
 später angetreten.
 
-Art. 35 Abs. 3 Personalgesetz (PG; bGS 142.21)
 Art. 24 Abs. 2 BVO
 
 Ausserrhodische Gesetzessammlung
@@ -643,8 +456,14 @@ Inkrafttreten
 01.01.2015
 
 11.05.2015
+03.03.2020
+03.03.2020
+03.03.2020
 
 01.01.2016
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Art. 5 Abs. 2, b)
@@ -671,6 +490,9 @@ Art. 14 Abs. 1, Tabelle, "38"
 Art. 14 Abs. 1, Tabelle, "39"
 Art. 14 Abs. 1, Tabelle, "40"
 Art. 6 Abs. 3
+Art. 6 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 1, Tabelle, "1"
 
 Änderung
 geändert
@@ -761,8 +583,408 @@ eingefügt
 1277 / 2014, S. 1356
 
 geändert
+aufgehoben
+geändert
+aufgehoben
 
 1287 / 2015, S. 588
+1395 / 2020, S. 278
+1395 / 2020, S. 278
+1395 / 2020, S. 278
+
+7
+
+142.211.3
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+03.03.2020
+
+Inkrafttreten
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+8
+
+Element
+Art. 14 Abs. 1, Tabelle, "2"
+Art. 14 Abs. 1, Tabelle, "3"
+Art. 14 Abs. 1, Tabelle, "4"
+Art. 14 Abs. 1, Tabelle, "5"
+Art. 14 Abs. 1, Tabelle, "6"
+Art. 14 Abs. 1, Tabelle, "7"
+Art. 14 Abs. 1, Tabelle, "8"
+Art. 14 Abs. 1, Tabelle, "9"
+Art. 14 Abs. 1, Tabelle, "10"
+Art. 14 Abs. 1, Tabelle, "11"
+Art. 14 Abs. 1, Tabelle, "12"
+Art. 14 Abs. 1, Tabelle, "13"
+Art. 14 Abs. 1, Tabelle, "14"
+Art. 14 Abs. 1, Tabelle, "15"
+Art. 14 Abs. 1, Tabelle, "16"
+Art. 14 Abs. 1, Tabelle, "17"
+Art. 14 Abs. 1, Tabelle, "18"
+Art. 14 Abs. 1, Tabelle, "19"
+Art. 14 Abs. 1, Tabelle, "20"
+Art. 14 Abs. 1, Tabelle, "21"
+Art. 14 Abs. 1, Tabelle, "22"
+Art. 14 Abs. 1, Tabelle, "23"
+Art. 14 Abs. 1, Tabelle, "24"
+Art. 14 Abs. 1, Tabelle, "25"
+Art. 14 Abs. 1, Tabelle, "26"
+Art. 14 Abs. 1, Tabelle, "27"
+Art. 14 Abs. 1, Tabelle, "28"
+
+Änderung
+aufgehoben
+
+Lf. Nr. / Abl.
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+03.03.2020
+
+Inkrafttreten
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+
+01.08.2020
+
+03.03.2020
+03.03.2020
+03.03.2020
+
+01.08.2020
+01.08.2020
+01.08.2020
+
+Element
+Art. 14 Abs. 1, Tabelle, "29"
+Art. 14 Abs. 1, Tabelle, "30"
+Art. 14 Abs. 1, Tabelle, "31"
+Art. 14 Abs. 1, Tabelle, "32"
+Art. 14 Abs. 1, Tabelle, "33"
+Art. 14 Abs. 1, Tabelle, "34"
+Art. 14 Abs. 1, Tabelle, "35"
+Art. 14 Abs. 1, Tabelle, "36"
+Art. 14 Abs. 1, Tabelle, "37"
+Art. 14 Abs. 1, Tabelle, "38"
+Art. 14 Abs. 1, Tabelle, "39"
+Art. 14 Abs. 1, Tabelle, "40"
+Art. 14 Abs. 2
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+
+142.211.3
+
+Änderung
+aufgehoben
+
+Lf. Nr. / Abl.
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+aufgehoben
+aufgehoben
+geändert
+
+1395 / 2020, S. 278
+1395 / 2020, S. 278
+1395 / 2020, S. 278
 
 9
 
@@ -776,26 +998,29 @@ Art. 5 Abs. 2, b)
 Art. 5 Abs. 2, b1)
 Art. 5 Abs. 3
 Art. 6 Abs. 3
+Art. 6 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 1, Tabelle, "1"
+Art. 14 Abs. 1, Tabelle, "2"
+Art. 14 Abs. 1, Tabelle, "3"
+Art. 14 Abs. 1, Tabelle, "4"
+Art. 14 Abs. 1, Tabelle, "5"
+Art. 14 Abs. 1, Tabelle, "6"
+Art. 14 Abs. 1, Tabelle, "7"
+Art. 14 Abs. 1, Tabelle, "8"
+Art. 14 Abs. 1, Tabelle, "9"
+Art. 14 Abs. 1, Tabelle, "10"
+Art. 14 Abs. 1, Tabelle, "11"
+Art. 14 Abs. 1, Tabelle, "12"
+Art. 14 Abs. 1, Tabelle, "13"
+Art. 14 Abs. 1, Tabelle, "14"
+Art. 14 Abs. 1, Tabelle, "15"
+Art. 14 Abs. 1, Tabelle, "16"
+Art. 14 Abs. 1, Tabelle, "17"
+Art. 14 Abs. 1, Tabelle, "18"
+Art. 14 Abs. 1, Tabelle, "19"
+Art. 14 Abs. 1, Tabelle, "20"
 Art. 14 Abs. 1, Tabelle, "21"
-Art. 14 Abs. 1, Tabelle, "22"
-Art. 14 Abs. 1, Tabelle, "23"
-Art. 14 Abs. 1, Tabelle, "24"
-Art. 14 Abs. 1, Tabelle, "25"
-Art. 14 Abs. 1, Tabelle, "26"
-Art. 14 Abs. 1, Tabelle, "27"
-Art. 14 Abs. 1, Tabelle, "28"
-Art. 14 Abs. 1, Tabelle, "29"
-Art. 14 Abs. 1, Tabelle, "30"
-Art. 14 Abs. 1, Tabelle, "31"
-Art. 14 Abs. 1, Tabelle, "32"
-Art. 14 Abs. 1, Tabelle, "33"
-Art. 14 Abs. 1, Tabelle, "34"
-Art. 14 Abs. 1, Tabelle, "35"
-Art. 14 Abs. 1, Tabelle, "36"
-Art. 14 Abs. 1, Tabelle, "37"
-Art. 14 Abs. 1, Tabelle, "38"
-Art. 14 Abs. 1, Tabelle, "39"
-Art. 14 Abs. 1, Tabelle, "40"
 
 10
 
@@ -804,28 +1029,188 @@ Beschluss
 09.12.2014
 20.03.2012
 11.05.2015
-09.12.2014
+03.03.2020
+03.03.2020
+03.03.2020
 
 Inkrafttreten
 01.05.2012
 01.01.2015
 01.05.2012
 01.01.2016
-01.01.2015
+01.08.2020
+01.08.2020
+01.08.2020
 
 Änderung
 geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
+aufgehoben
+geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 1218 / 2012, S. 364
 1277 / 2014, S. 1356
 1218 / 2012, S. 364
 1287 / 2015, S. 588
-1277 / 2014, S. 1356
+1395 / 2020, S. 278
+1395 / 2020, S. 278
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
 
 09.12.2014
 
@@ -835,53 +1220,50 @@ eingefügt
 
 1277 / 2014, S. 1356
 
-09.12.2014
+Ausserrhodische Gesetzessammlung
 
-01.01.2015
+Element
+Art. 14 Abs. 1, Tabelle, "21"
+Art. 14 Abs. 1, Tabelle, "22"
+Art. 14 Abs. 1, Tabelle, "22"
+Art. 14 Abs. 1, Tabelle, "23"
+Art. 14 Abs. 1, Tabelle, "23"
+Art. 14 Abs. 1, Tabelle, "24"
+Art. 14 Abs. 1, Tabelle, "24"
+Art. 14 Abs. 1, Tabelle, "25"
+Art. 14 Abs. 1, Tabelle, "25"
+Art. 14 Abs. 1, Tabelle, "26"
+Art. 14 Abs. 1, Tabelle, "26"
+Art. 14 Abs. 1, Tabelle, "27"
+Art. 14 Abs. 1, Tabelle, "27"
+Art. 14 Abs. 1, Tabelle, "28"
+Art. 14 Abs. 1, Tabelle, "28"
+Art. 14 Abs. 1, Tabelle, "29"
+Art. 14 Abs. 1, Tabelle, "29"
+Art. 14 Abs. 1, Tabelle, "30"
+Art. 14 Abs. 1, Tabelle, "30"
+Art. 14 Abs. 1, Tabelle, "31"
+Art. 14 Abs. 1, Tabelle, "31"
+Art. 14 Abs. 1, Tabelle, "32"
+Art. 14 Abs. 1, Tabelle, "32"
+Art. 14 Abs. 1, Tabelle, "33"
+Art. 14 Abs. 1, Tabelle, "33"
+Art. 14 Abs. 1, Tabelle, "34"
+Art. 14 Abs. 1, Tabelle, "34"
 
-eingefügt
+142.211.3
 
-1277 / 2014, S. 1356
+Beschluss
+03.03.2020
 
-09.12.2014
+Inkrafttreten
+01.08.2020
 
-01.01.2015
+Änderung
+aufgehoben
 
-eingefügt
-
-1277 / 2014, S. 1356
-
-09.12.2014
-
-01.01.2015
-
-eingefügt
-
-1277 / 2014, S. 1356
-
-09.12.2014
-
-01.01.2015
-
-eingefügt
-
-1277 / 2014, S. 1356
-
-09.12.2014
-
-01.01.2015
-
-eingefügt
-
-1277 / 2014, S. 1356
-
-09.12.2014
-
-01.01.2015
-
-eingefügt
-
-1277 / 2014, S. 1356
+Lf. Nr. / Abl.
+1395 / 2020, S. 278
 
 09.12.2014
 
@@ -891,21 +1273,13 @@ eingefügt
 
 1277 / 2014, S. 1356
 
-09.12.2014
+03.03.2020
 
-01.01.2015
+01.08.2020
 
-eingefügt
+aufgehoben
 
-1277 / 2014, S. 1356
-
-09.12.2014
-
-01.01.2015
-
-eingefügt
-
-1277 / 2014, S. 1356
+1395 / 2020, S. 278
 
 09.12.2014
 
@@ -915,21 +1289,13 @@ eingefügt
 
 1277 / 2014, S. 1356
 
-09.12.2014
+03.03.2020
 
-01.01.2015
+01.08.2020
 
-eingefügt
+aufgehoben
 
-1277 / 2014, S. 1356
-
-09.12.2014
-
-01.01.2015
-
-eingefügt
-
-1277 / 2014, S. 1356
+1395 / 2020, S. 278
 
 09.12.2014
 
@@ -939,21 +1305,13 @@ eingefügt
 
 1277 / 2014, S. 1356
 
-09.12.2014
+03.03.2020
 
-01.01.2015
+01.08.2020
 
-eingefügt
+aufgehoben
 
-1277 / 2014, S. 1356
-
-09.12.2014
-
-01.01.2015
-
-eingefügt
-
-1277 / 2014, S. 1356
+1395 / 2020, S. 278
 
 09.12.2014
 
@@ -963,6 +1321,14 @@ eingefügt
 
 1277 / 2014, S. 1356
 
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
 09.12.2014
 
 01.01.2015
@@ -971,6 +1337,14 @@ eingefügt
 
 1277 / 2014, S. 1356
 
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
 09.12.2014
 
 01.01.2015
@@ -978,3 +1352,263 @@ eingefügt
 eingefügt
 
 1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+11
+
+142.211.3
+Element
+Art. 14 Abs. 1, Tabelle, "35"
+Art. 14 Abs. 1, Tabelle, "35"
+Art. 14 Abs. 1, Tabelle, "36"
+Art. 14 Abs. 1, Tabelle, "36"
+Art. 14 Abs. 1, Tabelle, "37"
+Art. 14 Abs. 1, Tabelle, "37"
+Art. 14 Abs. 1, Tabelle, "38"
+Art. 14 Abs. 1, Tabelle, "38"
+Art. 14 Abs. 1, Tabelle, "39"
+Art. 14 Abs. 1, Tabelle, "39"
+Art. 14 Abs. 1, Tabelle, "40"
+Art. 14 Abs. 1, Tabelle, "40"
+Art. 14 Abs. 2
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+
+12
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+09.12.2014
+
+Inkrafttreten
+01.01.2015
+
+Änderung
+eingefügt
+
+Lf. Nr. / Abl.
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+03.03.2020
+
+01.08.2020
+
+aufgehoben
+
+1395 / 2020, S. 278
+
+03.03.2020
+03.03.2020
+03.03.2020
+
+01.08.2020
+01.08.2020
+01.08.2020
+
+aufgehoben
+aufgehoben
+geändert
+
+1395 / 2020, S. 278
+1395 / 2020, S. 278
+1395 / 2020, S. 278
