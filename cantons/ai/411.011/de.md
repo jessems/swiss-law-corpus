@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/2419/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zum
 Schulgesetz
-vom 16. August 2005 (Stand 1. August 2018)
+vom 16. August 2005 (Stand 1. August 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -1492,6 +1492,26 @@ Anhang 1
 Name und Inhalt 2019-11
 geändert
 
+30.06.2020
+
+01.08.2020
+
+Anhang 1
+
+aufgehoben
+
+2020-21
+
+30.06.2020
+
+01.08.2020
+
+Anhang 2
+
+eingefügt
+
+2020-21
+
 13
 
 411.011
@@ -2405,6 +2425,26 @@ Anhang 1
 Name und Inhalt 2019-11
 geändert
 
+Anhang 1
+
+30.06.2020
+
+01.08.2020
+
+aufgehoben
+
+2020-21
+
+Anhang 2
+
+30.06.2020
+
+01.08.2020
+
+eingefügt
+
+2020-21
+
 16
 
 Kanton Appenzell Innerrhoden
@@ -2412,13 +2452,12 @@ Kanton Appenzell Innerrhoden
 411.011-A1
 
 Anhang 1: Besoldung der Lehrpersonen für
-das Schuljahr 2019/2020
-(Stand 12. Juni 2019)
+das Schuljahr 2020/2021
+(Stand 17. Juni 2020)
 
-Besoldung der Lehrpersonen für das Schuljahr 2019/2020
-(Entscheid der Schulrätekonferenz vom 12. Juni 2019)
+Besoldung der Lehrpersonen für das Schuljahr 2020/2021
+(Entscheid der Schulrätekonferenz vom 17. Juni 2020)
 Stufe
-
 1
 2
 3
@@ -2452,70 +2491,70 @@ Stufe
 
 Kindergarten / Primarstufe
 Grundgehalt bei 31 Lektionen
-76’978
-76’978
-79’708
-82’439
-85’135
-88’128
-90’850
-93’435
-96’022
-98’622
-101’210
-104’703
-105’434
-107’056
-108’697
-110’336
-111’959
-113’599
-115’219
-116’860
-117’093
-117’093
-117’093
-117’093
-117’093
-117’093
-117’093
-118’601
-120’108
-121’977
+77’209
+77’209
+79’947
+82’686
+85’390
+88’392
+91’122
+93’715
+96’310
+98’918
+101’513
+105’017
+105’751
+107’377
+109’023
+110’667
+112’295
+113’940
+115’564
+117’211
+117’444
+117’444
+117’444
+117’444
+117’444
+117’444
+117’444
+118’957
+120’468
+122’343
 
 Sekundarstufe I und
 Schulische Heilpädagogik
 Grundgehalt bei 29 Lektionen
-95’077
-95’077
-99’124
-103’155
-107’223
-111’591
-115’653
-118’777
-121’897
-124’987
-128’106
-131’211
-132’237
-133’277
-134’316
-135’341
-136’364
-137’388
-139’435
-139’435
-139’714
-139’714
-139’714
-139’714
-139’714
-139’714
-139’714
-140’523
-141’362
-142’595
+95’362
+95’362
+99’421
+103’465
+107’545
+111’926
+116’000
+119’133
+122’263
+125’362
+128’490
+131’604
+132’634
+133’677
+134’719
+135’747
+136’774
+137’800
+139’854
+139’854
+140’133
+140’133
+140’133
+140’133
+140’133
+140’133
+140’133
+140’944
+141’787
+143’023
 
 1
 
@@ -2527,7 +2566,7 @@ Stundenansatz für Hausaufgabenhilfe
 
 pro Stunde Fr. 34.– (inkl. Ferienentschädigung)
 
-WHA/TTG: Primarstufe
+WAH/TTG: Primarstufe
 Sekundarstufe I
 
 Gehalt wie Primarlehrpersonen
@@ -2535,15 +2574,6 @@ Gehalt wie Sekundarlehrpersonen
 
 Lehrpersonen für DaZ
 
-Gehalt wie Primarlehrlehrpersonen
-
-Englischlehrpersonen für Neuzuzüger
-
-Gehalt entsprechend der zu unterrichtenden
-Stufe
-
-BBSS-Ausweis
-
-Der BBSS-Ausweis berechtigt zu einem Lohnzuschlag von 2%.
+Gehalt wie Primarlehrpersonen
 
 2
