@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/184806/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11690"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822d
 Tarifreglement
 für die Luzerner Psychiatrie
-vom 18. Januar 2008 (Stand 1. Juli 2017)
+vom 18. Januar 2008 (Stand 1. August 2020)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 20061, *
@@ -128,19 +128,15 @@ haben vorgängig ein Depot zu leisten.
 Die Depotleistung beträgt
 a.
 für die allgemeine Abteilung
-1.
-Patientinnen und Patienten mit Wohnsitz in der Schweiz:
-Fr. 6 000.–
-2.
-ausländische Patientinnen und Patienten:
-Fr. 10 000.–
+1. * Patientinnen und Patienten mit Wohnsitz in der Schweiz:
+Fr. 12 000.–
+2. * ausländische Patientinnen und Patienten:
+Fr. 15 000.–
 b.
 für die Privat- und Halbprivatabteilung
-1.
-Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat:
-Fr. 10 000.–
-2.
-Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: Fr. 12 000.–
+1. * Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat:
+Fr. 13 000.–
+2. * Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: Fr. 17 000.–
 3.
 ausländische Patientinnen und Patienten halbprivat:
 Fr. 18 000.–
@@ -149,11 +145,9 @@ ausländische Patientinnen und Patienten privat:
 Fr. 25 000.–
 c.
 für die Privat- und Halbprivatabteilung und eine Kostengutsprache nur für die allgemeine Abteilung
-1.
-Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat:
-Fr. 5 000.–
-2.
-Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: Fr. 6 000.–
+1. * Patientinnen und Patienten mit Wohnsitz in der Schweiz halbprivat:
+Fr. 6 000.–
+2. * Patientinnen und Patienten mit Wohnsitz in der Schweiz privat: Fr. 7 000.–
 3.
 ausländische Patientinnen und Patienten halbprivat:
 Fr. 18 000.–
@@ -175,11 +169,11 @@ Ein- und Austritt
 Für den Ein- und den Austrittstag wird die volle Tagespauschale verrechnet.
 
 § 7
+1
 
 Urlaub
-Für den Tag, an dem der Patient oder die Patientin seinen oder ihren Urlaub antritt oder
-beendet, wird eine Tagespauschale verrechnet.
-1
+
+…*
 
 2
 
@@ -217,10 +211,13 @@ gewähren oder die Forderung reduzieren.
 Rechnungsstellung und Beanstandung
 Die Verwaltung stellt nach Austritt des Patienten oder der Patientin Rechnung.
 
+1bis
+
+Es gelten jeweils die Abrechnungsregeln und Preise des Kalenderjahres, in dem der
+Austritt erfolgt ist. *
 2
 
-Für Aufenthalte, die länger als 30 Tage dauern, kann eine Zwischenrechnung gestellt
-werden.
+Für Aufenthalte, die länger als 30 Tage dauern und nicht unter die Tarpsy-Abrechnungsregeln fallen, kann eine Zwischenrechnung gestellt werden. *
 3
 
 Rechnungen sind innert 30 Tagen zu beanstanden.
@@ -265,34 +262,22 @@ Nr. 822d
 § 14
 
 Tagespauschalen
-Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen: *
+Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen (Baserate gemäss Abrechnungsmodell Tarpsy): *
 a. * Wohnsitz in der Schweiz
-1.
-Akutpsychiatrie
-Fr. 680.–
-2.
-spezialisierte psychiatrische Langzeitbehandlung
-Fr. 510.–
-3.
-Übergangsheim Berghof
-Fr. 290.–
-4.
-Kinder- und Jugendpsychiatrie (ohne Schulgeld)
-Fr. 900.–
+1. * Akutpsychiatrie
+Fr. 705.–
+2. * …
+3. * …
+4. * Kinder- und Jugendpsychiatrie (ohne Schulgeld)
+Fr. 705.–
 b.
 Wohnsitz im Ausland
-1.
-Akutpsychiatrie
-Fr. 880.–
-2.
-spezialisierte psychiatrische Langzeitbehandlung
-Fr. 590.–
-3.
-Übergangsheim Berghof
-Fr. 380.–
-4.
-Kinder- und Jugendpsychiatrie (ohne Schulgeld)
-Fr. 1090.–
+1. * Akutpsychiatrie
+Fr. 905.–
+2. * …
+3. * …
+4. * Kinder- und Jugendpsychiatrie (ohne Schulgeld)
+Fr. 905.–
 2
 Mit den Tagespauschalen gemäss Absatz 1 sind die Kosten für Verpflegung und Unterkunft, Krankenpflege, ärztliche Behandlung sowie diagnostische und therapeutische
 Leistungen abgegolten.
@@ -300,9 +285,8 @@ Leistungen abgegolten.
 
 3
 
-Bei einer spezialisierten psychiatrischen Langzeitbehandlung wird dem Patienten oder
-der Patientin der Tarif gemäss Absatz 1 abzüglich der von den Versicherern und der vom
-zuständigen Kanton bezahlten Beiträge in Rechnung gestellt. *
+…*
+
 4
 
 Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
@@ -321,16 +305,16 @@ Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von int
 Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit,
 c.
 Kosten für Sachbeschädigungen,
+d.
+Schulkosten.
+2
+Die zusätzlichen Kosten werden von der Direktion im Einzelfall festgelegt.
 1
 
 6
 
 Nr. 822d
 
-d.
-Schulkosten.
-2
-Die zusätzlichen Kosten werden von der Direktion im Einzelfall festgelegt.
 3
 
 Die Direktion kann zudem für bestimmte Leistungen, die nicht Pflichtleistungen im
@@ -360,6 +344,11 @@ Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder t
 4
 
 Wird der grundversicherte Patient oder die grundversicherte Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt.
+5
+
+Bei Wegfall der Spitalbedürftigkeit ist eine Verlegung in eine Pflegeeinrichtung vorzunehmen. Die Differenz zwischen der entsprechenden Taxe gemäss Tarifreglement und
+den von den Versicherern übernommenen Leistungen gehen zu Lasten der Patientinnen
+und Patienten, sofern nicht eine andere Finanzierung zur Anwendung kommt. *
 
 2.3 Für UV-, MV- und IV-Patientinnen und Patienten
 § 18
@@ -394,15 +383,13 @@ Privatabteilung
 § 20
 
 Tagespauschalen
-Für Patientinnen und Patienten der Halbprivat- und Privatabteilung gelten folgende Tagespauschalen: *
-a.
-Wohnsitz in der Schweiz
-1.
-stationäre Patientinnen und Patienten: Fr. 810.– Halbprivatabteilung, Fr. 935.– Privatabteilung
-2.
-Tages- und Nachtpatientinnen und -patienten: Fr. 490.– Halbprivatabteilung, Fr. 560.– Privatabteilung
-b.
-Wohnsitz im Ausland: Fr. 1010.– Halbprivatabteilung, Fr. 1135.– Privatabteilung
+Für Patientinnen und Patienten der Halbprivat- und Privatabteilung werden zu den
+nach den Tarpsy-Abrechnungsregeln berechneten Tagespauschalen folgende Zuschläge
+pro Aufenthaltstag verrechnet: *
+a. * Wohnsitz in der Schweiz: Fr. 130.– Halbprivatabteilung, Fr. 250.– Privatabteilung
+1. * …
+2. * …
+b. * Wohnsitz im Ausland: Fr. 200.– Halbprivatabteilung, Fr. 320.– Privatabteilung
 2
 Die ärztlichen Leistungen sind in den Tagespauschalen gemäss Absatz 1 enthalten.
 1
@@ -418,18 +405,17 @@ Zu den Tagespauschalen gemäss § 20 Absatz 1 sind zusätzlich zu bezahlen
 a.
 die Kosten für Gutachten, Patiententransporte, Medikamente, die bei der Entlassung oder in den Urlaub mitgegeben werden, medizinisches Material, Verbandsmaterial, persönliche Bedürfnisse, Leistungen im Zusammenhang mit Sterbefällen
 sowie die Mahngebühr und der Verzugszins,
+b.
+die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch
+eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner
+Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der
+Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit,
 1
 
 8
 
 Nr. 822d
 
-b.
-
-die Kosten für spezielle Untersuchungen, Laborarbeiten, Behandlungen durch
-eine andere ärztlich geleitete Klinik, Behandlungen durch einen frei praktizierenden Arzt oder eine frei praktizierende Ärztin, soweit sie in der Luzerner
-Psychiatrie nicht selbst durchgeführt werden können und der Behandlung von interkurrenten Krankheiten dienen, sowie Mehrkosten bei Ferienaufenthalten der
-Patientinnen und Patienten und Zuschläge bei ausserordentlicher Pflegebedürftigkeit,
 c.
 Kosten für Sachbeschädigungen.
 2
@@ -460,7 +446,7 @@ Die Gebühren für die medizin-technischen Leistungen und für die ärztlichen L
 Taxpunktwerte
 Sind die Kosten für eine Leistung nach Taxpunkten zu berechnen, gelten folgende Taxpunktwerte:
 a. * Tarmed:
-Fr. 1.70
+Fr. 1.60
 b.
 Eidgenössische Analysenliste:
 Fr. 1.–
@@ -473,18 +459,16 @@ Fr. 1.05
 e.
 Tarif für die Leistungen der Neuropsychologie:
 Fr. 1.–
+2
+Vorbehalten bleiben besondere Vereinbarungen mit Versicherern und Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten
+anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
 1
 
 Nr. 822d
 
-9
-
-2
-
-Vorbehalten bleiben besondere Vereinbarungen mit Versicherern und Dritten. Der Direktor oder die Direktorin kann insbesondere für Privatpatientinnen und Privatpatienten
-anstelle der Einzelberechnung Fallpreispauschalen vereinbaren.
-
 § 25
+
+9
 
 Festlegung der Kosten im Einzelfall
 Ist eine Leistung weder im anwendbaren Tarif noch im Tarifreglement enthalten und
@@ -513,8 +497,9 @@ Fr. 28.–. Zusätzlich werden die verwendeten Substitutionsmedikamente verrechn
 § 27 *
 
 Leistungen der Tageskliniken
-Für Leistungen der Tageskliniken im Kanton Luzern gilt eine Tagespauschale
-von Fr. 385.–. *
+Für Leistungen der Tageskliniken gelten folgende Tagespauschalen: *
+a. * Erwachsenenpsychiatrie: Fr. 385.–
+b. * Kinder- und Jugendpsychiatrie: Fr. 682.–
 1
 
 § 27a *
@@ -538,13 +523,39 @@ Nr. 822d
 Element
 Erlass
 Ingress
+§ 5 Abs. 2, a., 1.
+§ 5 Abs. 2, a., 2.
+§ 5 Abs. 2, b., 1.
+§ 5 Abs. 2, b., 2.
+§ 5 Abs. 2, c., 1.
+§ 5 Abs. 2, c., 2.
+§ 7 Abs. 1
+§ 11 Abs. 1bis
+§ 11 Abs. 2
+§ 14 Abs. 1
 § 14 Abs. 1
 § 14 Abs. 1, a.
+§ 14 Abs. 1, a., 1.
+§ 14 Abs. 1, a., 2.
+§ 14 Abs. 1, a., 3.
+§ 14 Abs. 1, a., 4.
+§ 14 Abs. 1, b., 1.
+§ 14 Abs. 1, b., 2.
+§ 14 Abs. 1, b., 3.
+§ 14 Abs. 1, b., 4.
+§ 14 Abs. 3
 § 14 Abs. 3
 § 17 Abs. 1
 § 17 Abs. 2
+§ 17 Abs. 5
 § 20 Abs. 1
+§ 20 Abs. 1
+§ 20 Abs. 1, a.
+§ 20 Abs. 1, a., 1.
+§ 20 Abs. 1, a., 2.
+§ 20 Abs. 1, b.
 § 24
+§ 24 Abs. 1, a.
 § 24 Abs. 1, a.
 § 26
 § 26 Abs. 1
@@ -552,44 +563,105 @@ Ingress
 § 26 Abs. 2
 § 27
 § 27 Abs. 1
+§ 27 Abs. 1
+§ 27 Abs. 1, a.
+§ 27 Abs. 1, b.
 § 27a
 
 Beschlussdatum
 18.01.2008
 15.12.2011
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
 13.12.2012
+25.06.2020
 21.11.2013
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
 13.12.2012
+25.06.2020
 15.12.2011
 18.05.2017
+25.06.2020
 13.12.2012
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
 15.12.2011
 17.12.2015
+25.06.2020
 15.12.2011
 13.12.2012
 18.05.2017
 18.05.2017
 13.12.2012
 18.05.2017
+25.06.2020
+25.06.2020
+25.06.2020
 13.12.2012
 
 Inkrafttreten
 01.02.2008
 01.01.2012
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2013
+01.08.2020
 01.01.2014
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2013
+01.08.2020
 01.01.2012
 01.07.2017
+01.08.2020
 01.01.2013
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2012
 01.01.2016
+01.08.2020
 01.01.2012
 01.01.2013
 01.07.2017
 01.07.2017
 01.01.2013
 01.07.2017
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2013
 
 Änderung
@@ -597,37 +669,95 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 Fundstelle G
 G 2008 64
 G 2011 408
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
 G 2012 404
+G 2020-049
 G 2014 595
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
 G 2012 404
+G 2020-049
 G 2011 408
 G 2017-066
+G 2020-049
 G 2012 404
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
 G 2011 408
 G 2015 376
+G 2020-049
 G 2011 408 | G 2012 12
 G 2012 404
 G 2017-066
 G 2017-066
 G 2012 404
 G 2017-066
+G 2020-049
+G 2020-049
+G 2020-049
 G 2012 404
 
 Nr. 822d
@@ -653,6 +783,35 @@ Beschlussdatum
 18.05.2017
 18.05.2017
 18.05.2017
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
+25.06.2020
 
 Inkrafttreten
 01.02.2008
@@ -672,6 +831,35 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Element
 Erlass
@@ -691,6 +879,35 @@ Ingress
 § 26 Abs. 1
 § 26 Abs. 2
 § 27 Abs. 1
+§ 5 Abs. 2, a., 1.
+§ 5 Abs. 2, a., 2.
+§ 5 Abs. 2, b., 1.
+§ 5 Abs. 2, b., 2.
+§ 5 Abs. 2, c., 1.
+§ 5 Abs. 2, c., 2.
+§ 7 Abs. 1
+§ 11 Abs. 1bis
+§ 11 Abs. 2
+§ 14 Abs. 1
+§ 14 Abs. 1, a., 1.
+§ 14 Abs. 1, a., 2.
+§ 14 Abs. 1, a., 3.
+§ 14 Abs. 1, a., 4.
+§ 14 Abs. 1, b., 1.
+§ 14 Abs. 1, b., 2.
+§ 14 Abs. 1, b., 3.
+§ 14 Abs. 1, b., 4.
+§ 14 Abs. 3
+§ 17 Abs. 5
+§ 20 Abs. 1
+§ 20 Abs. 1, a.
+§ 20 Abs. 1, a., 1.
+§ 20 Abs. 1, a., 2.
+§ 20 Abs. 1, b.
+§ 24 Abs. 1, a.
+§ 27 Abs. 1
+§ 27 Abs. 1, a.
+§ 27 Abs. 1, b.
 
 Änderung
 Erstfassung
@@ -710,6 +927,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2008 64
@@ -729,3 +975,32 @@ G 2017-066
 G 2017-066
 G 2017-066
 G 2017-066
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
+G 2020-049
