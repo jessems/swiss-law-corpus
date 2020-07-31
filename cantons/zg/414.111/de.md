@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZG"
 number: "414.111"
-title: "Verordnung über die Kantonsschule"
+title: "Verordnung über die Kantonsschule Zug"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/102591/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19860"
 format: "pdf"
 ---
@@ -14,20 +14,18 @@ Kanton Zug
 414.111
 
 Verordnung
-über die Kantonsschule
-Vom 4. Dezember 2007 (Stand 1. August 2018)
+über die Kantonsschule Zug *
+Vom 4. Dezember 2007 (Stand 1. August 2020)
 
 Der Regierungsrat des Kantons Zug,
-in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Geset­
-zes über die kantonalen Schulen vom 27. September 19902),
+in Vollziehung des Schulgesetzes vom 27. September 1990 1) und des Gesetzes über die kantonalen Schulen vom 27. September 19902),
 beschliesst:
 
 1. Schülerinnen und Schüler
 § 1
 Eintritt
 1
-Der Eintritt in die Kantonsschule richtet sich nach der Verordnung betref­
-fend das Übertrittsverfahren3) bzw. nach dem Reglement über die Promotion
+Der Eintritt in die Kantonsschule richtet sich nach der Verordnung betreffend das Übertrittsverfahren3) bzw. nach dem Reglement über die Promotion
 an den öffentlichen Schulen4).
 § 2
 Rechte und Pflichten
@@ -35,15 +33,13 @@ Rechte und Pflichten
 Die Rechte und Pflichten der Schülerinnen und Schüler richten sich nach
 dem Gesetz über die kantonalen Schulen und nach der Schulordnung.
 2
-Die Schülerorganisation hat das Recht, in allen Belangen der Schule zu­
-handen der zuständigen Instanzen Anträge zu stellen.
+Die Schülerorganisation hat das Recht, in allen Belangen der Schule zuhanden der zuständigen Instanzen Anträge zu stellen.
 § 3
 Unterrichtszeit
 1
-Im Gymnasium darf das wöchentliche Pflichtpensum der Schülerinnen
-und Schüler ohne Klassenstunde 35 Lektionen, in der Wirtschaftsmittel­
-schule 36 Lektionen nicht überschreiten. *
-
+Im Langzeitgymnasium darf das folgende wöchentliche Pflichtpensum der
+Schülerinnen und Schüler (ohne Klassenstunde) nicht überschritten werden: *
+a) * 35 Lektionen in der 1., 2., 5. und 6. Klasse
 1)
 2)
 3)
@@ -59,42 +55,42 @@ GS 29, 481
 1
 
 414.111
+b) * 36 Lektionen in der 3. und 4. Klasse
+2
+In der Wirtschaftsmittelschule darf das wöchentliche Pflichtpensum der
+Schülerinnen und Schüler (ohne Klassenstunde) 36 Lektionen nicht überschreiten. *
 § 4
-Schülerinnen­ und Schülerberatung
+Schülerinnen- und Schülerberatung
 1
-Die Schulkommission beauftragt eine oder mehrere Personen für die Dau­
-er von vier Jahren mit der Schülerinnen­ und Schülerberatung. Der Auftrag
+Die Schulkommission beauftragt eine oder mehrere Personen für die Dauer von vier Jahren mit der Schülerinnen- und Schülerberatung. Der Auftrag
 kann höchstens zweimal auf insgesamt zwölf Jahre verlängert werden.
 2
 Die Beratung ist der Schulkommission unterstellt.
 3
-Die Beratungen sind kostenlos und stehen auch den Erziehungsberechtig­
-ten zur Verfügung.
+Die Beratungen sind kostenlos und stehen auch den Erziehungsberechtigten zur Verfügung.
 § 5
-Studien­ und Berufsberatung
+Studien- und Berufsberatung
 1
-Die Studien­ und Berufsberatung und deren Ausleihdokumentation steht
+Die Studien- und Berufsberatung und deren Ausleihdokumentation steht
 den Schülerinnen und Schülern zur individuellen Beratung kostenlos zur
 Verfügung.
 2
-Sie unterstützt die Schule bei der Studien­ und Berufwahlvorbereitung.
+Sie unterstützt die Schule bei der Studien- und Berufwahlvorbereitung.
 3
-Die Zusammenarbeit mit der Studien­ und Berufsberatung wird in einer
+Die Zusammenarbeit mit der Studien- und Berufsberatung wird in einer
 Vereinbarung geregelt.
 § 6
 Mediothek
 1
-Die Mediothek ist die schulinterne Dokumentations­ und Verleihstelle für
+Die Mediothek ist die schulinterne Dokumentations- und Verleihstelle für
 schulische Medien.
 2
-Die Leitung der Mediothek ist der Direktorin bzw. dem Direktor unter­
-stellt.
+Die Leitung der Mediothek ist der Direktorin bzw. dem Direktor unterstellt.
 § 7
-Schularzt­Dienst
+Schularzt-Dienst
 1
 Die Kantonsärztin bzw. der Kantonsarzt, allenfalls deren Stellvertretung,
-ist mit dem Schularzt­Dienst beauftragt, der insbesondere in der medizini­
-schen Beratung der Schule besteht und den Untersuch der Schülerinnen und
+ist mit dem Schularzt-Dienst beauftragt, der insbesondere in der medizinischen Beratung der Schule besteht und den Untersuch der Schülerinnen und
 Schüler im achten Schuljahr einschliesst.
 § 8
 Mensa
@@ -103,12 +99,13 @@ Die Direktion für Bildung und Kultur wird ermächtigt, im Einvernehmen
 mit der Finanzdirektion mit einer Institution einen Vertrag über die Führung
 der Mensa abzuschliessen.
 2
+
+414.111
+2
+
 Die Schulleitung verhandelt mit der Leitung der Mensa über die Höhe der
 Konsumationspreise.
 
-2
-
-414.111
 2. Erziehungsberechtigte
 § 9
 Zusammenarbeit
@@ -120,30 +117,22 @@ dem Gesetz über die kantonalen Schulen und nach der Schulordnung.
 § 10
 Beiträge
 1
-Die Schulleitung ist berechtigt, für folgende Bereiche Beiträge zu verlan­
-gen:
+Die Schulleitung ist berechtigt, für folgende Bereiche Beiträge zu verlangen:
 a) Sprachaufenthalte;
-b) Schul­ und Klassenlager;
-c) Arbeits­ und Projektwochen, Schulreisen, Studienreisen und Exkursio­
-nen;
-d) Lehrmittel ab dem 10. Schuljahr; für Lehrmittel, die in der obligatori­
-schen Schulzeit abgegeben werden und in der nachobligatorischen
-noch Verwendung finden, kann ein Kostenbeitrag eingefordert wer­
-den;
+b) Schul- und Klassenlager;
+c) Arbeits- und Projektwochen, Schulreisen, Studienreisen und Exkursionen;
+d) Lehrmittel ab dem 10. Schuljahr; für Lehrmittel, die in der obligatorischen Schulzeit abgegeben werden und in der nachobligatorischen
+noch Verwendung finden, kann ein Kostenbeitrag eingefordert werden;
 e) Materialien und Unterlagen für einzelne Fächer;
 f)
 Veranstaltungsbesuche;
 g) Kosten für zusätzliche Schulangebote.
 2
-Die Rektorinnen und Rektoren können die Beiträge gemäss b–g in Härte­
-fällen reduzieren oder erlassen.
+Die Rektorinnen und Rektoren können die Beiträge gemäss b–g in Härtefällen reduzieren oder erlassen.
 2a
-Die Kosten für eigene, obligatorische Hardware, beispielsweise ein Ta­
-blet­Computer oder ein Notebook gehen zu Lasten der Erziehungsberechtig­
-ten (Bring Your Own Device). Die Rektorinnen und Rektoren können in
+Die Kosten für eigene, obligatorische Hardware, beispielsweise ein Tablet-Computer oder ein Notebook gehen zu Lasten der Erziehungsberechtigten (Bring Your Own Device). Die Rektorinnen und Rektoren können in
 Härtefällen auf begründetes Gesuch hin den jeweiligen Schülerinnen und
-Schülern ein entsprechendes Gerät vergünstigt oder kostenlos zur Verfü­
-gung stellen. *
+Schülern ein entsprechendes Gerät vergünstigt oder kostenlos zur Verfügung stellen. *
 3
 Die Direktion für Bildung und Kultur legt die Gebühren für Anmeldung
 sowie für die Abschlussprüfungen fest.
@@ -158,44 +147,33 @@ Falle des Nichteintritts verfällt.
 § 11
 Anstellung
 1
-Hauptlehrerinnen und ­lehrer werden unbefristet angestellt. Die Anstellung
+Hauptlehrerinnen und -lehrer werden unbefristet angestellt. Die Anstellung
 setzt das Lehrdiplom für Maturitätsschulen oder eine andere fachliche und
-pädagogische Ausbildung mit gleichem Niveau voraus. Für Fächer, in de­
-nen die wissenschaftliche Ausbildung an einer universitären Hochschule
-möglich ist, ist als Abschluss ein universitärer Master verlangt.
+pädagogische Ausbildung mit gleichem Niveau voraus. Für Fächer, in denen
+die wissenschaftliche Ausbildung an einer universitären Hochschule möglich ist, ist als Abschluss ein universitärer Master verlangt.
 2
-Lehrbeauftragte werden befristet angestellt. Der Arbeitsvertrag kann er­
-neuert werden, darf jedoch insgesamt die Dauer von sechs Jahren nicht
-überschreiten. Einjährige Verträge sind ohne, zweijährige Verträge mit ei­
-ner Kündigungsmöglichkeit auszustellen.
+Lehrbeauftragte werden befristet angestellt. Der Arbeitsvertrag kann erneuert werden, darf jedoch insgesamt die Dauer von sechs Jahren nicht
+überschreiten. Einjährige Verträge sind ohne, zweijährige Verträge mit einer
+Kündigungsmöglichkeit auszustellen.
 3
-Stellvertreterinnen und Stellvertreter werden zur vorübergehenden Vertre­
-tung einer Lehrperson während höchstens eines halben Jahres angestellt.
+Stellvertreterinnen und Stellvertreter werden zur vorübergehenden Vertretung einer Lehrperson während höchstens eines halben Jahres angestellt.
 Diese Frist kann einmal verlängert werden.
 § 12
 Berufsauftrag
 1
 Die Lehrpersonen erfüllen einen dreiteiligen Berufsauftrag:
-a) Unterricht, einschliesslich Vor­ und Nachbereiten des Unterrichts, Be­
-ratung und Betreuung einzelner Schülerinnen und Schüler sowie Zu­
-sammenarbeit im Lehrerkollegium, mit den Erziehungsberechtigten
+a) Unterricht, einschliesslich Vor- und Nachbereiten des Unterrichts, Beratung und Betreuung einzelner Schülerinnen und Schüler sowie Zusammenarbeit im Lehrerkollegium, mit den Erziehungsberechtigten
 und allen an der Ausbildung Beteiligten;
-b) Mitarbeit bei der Gestaltung des Schullebens, Mitwirkung bei der Er­
-füllung organisatorischer Aufgaben der Schule, Mitwirkung an der
-Schul­ und Qualitätsentwicklung, Mitverantwortung für die Einhal­
-tung schulinterner Reglemente, Zusammenarbeit mit Schulbehörden;
+b) Mitarbeit bei der Gestaltung des Schullebens, Mitwirkung bei der Erfüllung organisatorischer Aufgaben der Schule, Mitwirkung an der
+Schul- und Qualitätsentwicklung, Mitverantwortung für die Einhaltung schulinterner Reglemente, Zusammenarbeit mit Schulbehörden;
 c) Erhaltung und Förderung der eigenen, berufsbezogenen Kompetenzen,
-insbesondere durch fachliche, methodisch­didaktische und pädagogi­
-sche Weiterbildung.
+insbesondere durch fachliche, methodisch-didaktische und pädagogische Weiterbildung.
 2
-Lehrpersonen, die ein Pensum von geringem Umfang unterrichten, erfül­
-len einen reduzierten Berufsauftrag und können durch die zuständige Rekto­
-rin bzw. den zuständigen Rektor von der Mitarbeit in der Schule nach
+Lehrpersonen, die ein Pensum von geringem Umfang unterrichten, erfüllen einen reduzierten Berufsauftrag und können durch die zuständige Rektorin bzw. den zuständigen Rektor von der Mitarbeit in der Schule nach
 Abs. 1 Bst. b teilweise dispensiert werden.
 3
 Unterrichtet eine Lehrperson an mehreren Schulen im Kanton, können die
-Rektorinnen und Rektoren regeln, an welcher Schule der Hauptteil der Mit­
-arbeit gemäss Abs. 1 Bst. b zu erbringen ist.
+Rektorinnen und Rektoren regeln, an welcher Schule der Hauptteil der Mitarbeit gemäss Abs. 1 Bst. b zu erbringen ist.
 
 4
 
@@ -203,31 +181,27 @@ arbeit gemäss Abs. 1 Bst. b zu erbringen ist.
 § 13
 Arbeitszeit
 1
-Die Gesamtarbeitszeit gemäss § 12 Abs. 1 Bst. a–c teilt sich auf in die Un­
-terrichtszeit, in die von der Schulleitung festgelegte und in die von den
+Die Gesamtarbeitszeit gemäss § 12 Abs. 1 Bst. a–c teilt sich auf in die Unterrichtszeit, in die von der Schulleitung festgelegte und in die von den
 Lehrpersonen frei gestaltbare Arbeitszeit.
 2
 Die Schulleitung stellt sicher, dass die Lehrpersonen alle drei Teile des
 Berufsauftrags angemessen erfüllen.
 3
-Unterrichtszeit und Freistellungen vom Unterricht sowie besondere Ent­
-schädigungen sind in separaten Beschlüssen des Regierungsrats geregelt.
+Unterrichtszeit und Freistellungen vom Unterricht sowie besondere Entschädigungen sind in separaten Beschlüssen des Regierungsrats geregelt.
 § 14
 Weiterbildung / Studienurlaub
 1
 Die Rektorin bzw. der Rektor kann die Lehrpersonen zur Teilnahme an
 Weiterbildungskursen verpflichten.
 2
-Für die Einzelheiten der Unterstützung gelten die Bestimmungen des Re­
-glements über die Weiter­ oder Zusatzausbildung sowie den Studienurlaub
+Für die Einzelheiten der Unterstützung gelten die Bestimmungen des Reglements über die Weiter- oder Zusatzausbildung sowie den Studienurlaub
 des Staatspersonals vom 17. Mai 20051).
 
 4. Schulorganisation
 § 15
 Gliederung
 1
-Die Kantonsschule führt ein Gymnasium und eine Wirtschaftsmittelschu­
-le.
+Die Kantonsschule führt ein Gymnasium und eine Wirtschaftsmittelschule.
 a) Das Gymnasium ist in folgende drei Abteilungen gegliedert:
 1.
 Gymnasium Unterstufe mit dem 7. und 8. Schuljahr (1. und 2.
@@ -239,12 +213,11 @@ Klasse);
 Gymnasium Oberstufe mit dem 11. und 12. Schuljahr (5. und 6.
 Klasse).
 b) Die Wirtschaftsmittelschule umfasst das 10.–12. Schuljahr (4.–6.
-Klasse) und das berufliche Praxisjahr für die kaufmännische Berufs­
-maturität.
+Klasse) und das berufliche Praxisjahr für die kaufmännische Berufsmaturität.
 2
-Die Kantonsschule wird durch eine Direktorin bzw. einen Direktor ge­
-führt. Der Wirtschaftsmittelschule und den drei Abteilungen des Gymnasi­
-ums steht je eine Rektorin bzw. ein Rektor vor.
+Die Kantonsschule wird durch eine Direktorin bzw. einen Direktor geführt.
+Der Wirtschaftsmittelschule und den drei Abteilungen des Gymnasiums
+steht je eine Rektorin bzw. ein Rektor vor.
 
 1)
 
@@ -260,21 +233,18 @@ Die Schulleitung besteht aus der Direktorin bzw. dem Direktor und den
 Rektorinnen bzw. Rektoren. Sie wird von der Direktorin bzw. vom Direktor
 geführt.
 2
-Die Mitglieder der Schulleitung erfüllen bezüglich ihrer Ausbildung ver­
-gleichbare Anforderungen wie Hauptlehrerinnen und Hauptlehrer gemäss
+Die Mitglieder der Schulleitung erfüllen bezüglich ihrer Ausbildung vergleichbare Anforderungen wie Hauptlehrerinnen und Hauptlehrer gemäss
 § 11 Abs. 1 und verfügen über mehrjährige Unterrichtserfahrung. *
 3
 Die Mitglieder der Schulleitung unterrichten in der Regel ein Teilpensum.
 Dieses wird von der Direktion für Bildung und Kultur festgelegt. *
 4
-Die Schulleitung ist für alle Bereiche zuständig, die nicht in den Kompe­
-tenzbereich des Amtes für Mittelschulen, der Direktorin bzw. des Direktors
+Die Schulleitung ist für alle Bereiche zuständig, die nicht in den Kompetenzbereich des Amtes für Mittelschulen, der Direktorin bzw. des Direktors
 oder einer Rektorin bzw. eines Rektors fallen. Sie hat insbesondere folgende
 Aufgaben: Sie
 a) ist für die personelle, pädagogische, organisatorische sowie
 administrative Führung der Schule zuständig;
-b) veranlasst die für die Weiterentwicklung der Schule notwendigen Pla­
-nungen;
+b) veranlasst die für die Weiterentwicklung der Schule notwendigen Planungen;
 c) erlässt die in der Schulordnung genannten Reglemente, soweit nicht
 andere Instanzen zuständig sind;
 d) koordiniert die Zuteilung der Unterrichtslektionen an die einzelnen
@@ -292,16 +262,14 @@ legt die Jahresziele für die Schule fest und bespricht und genehmigt
 die Jahresziele der Rektorate;
 k) regelt das Feedback der Schülerinnen und Schüler zum Unterricht;
 l)
-ist verantwortlich für eine zwischen den einzelnen Fächern und Lehr­
-personen vergleichbare Leistungsbeurteilung;
+ist verantwortlich für eine zwischen den einzelnen Fächern und Lehrpersonen vergleichbare Leistungsbeurteilung;
 m) behandelt weitere, ihr von der Schulkommission und der Direktion für
 Bildung und Kultur übertragene Aufgaben.
 5
 Die Schulleitung organisiert sich bezüglich der Zuteilung der Fachschaften
 und Lehrpersonen sowie spezieller Funktionen und Projekte selber.
 6
-Die Beschlüsse der Schulleitung werden nach dem Mehrheitsprinzip ge­
-fasst. Die Direktorin bzw. der Direktor hat den Stichentscheid.
+Die Beschlüsse der Schulleitung werden nach dem Mehrheitsprinzip gefasst. Die Direktorin bzw. der Direktor hat den Stichentscheid.
 
 6
 
@@ -319,23 +287,18 @@ b) vertritt die Schule nach aussen;
 c) stellt abteilungsübergreifend gleiche Anwendung und Durchsetzung
 der gesetzlichen Vorschriften und der Weisungen der übergordneten
 Organe sicher;
-d) ist für die Qualitätsentwicklung der Schule verantwortlich und veran­
-lasst die notwendigen Planungen und Massnahmen. Sie legt der Schul­
-kommission Rechenschaft über die interne Evaluation ab;
+d) ist für die Qualitätsentwicklung der Schule verantwortlich und veranlasst die notwendigen Planungen und Massnahmen. Sie legt der Schulkommission Rechenschaft über die interne Evaluation ab;
 e) ist verantwortlich für die Stundenplanung;
 f)
 koordiniert die Arbeit der Konferenzen sowie der Abteilungen und
 Fachbereiche;
 g) hat den Vorsitz in der Lehrerkonferenz;
-h) bewilligt im Rahmen ihrer bzw. seiner Kompetenzen die Weiterbil­
-dungsgesuche der Lehrpersonen auf Antrag der Rektorinnen und Rek­
-toren;
+h) bewilligt im Rahmen ihrer bzw. seiner Kompetenzen die Weiterbildungsgesuche der Lehrpersonen auf Antrag der Rektorinnen und Rektoren;
 i)
 nimmt mit beratender Stimme an den Sitzungen der Schulkommission
 teil;
 j)
-gewährleistet den Kontakt zum Lehrerkonvent und zur Schülerorgani­
-sation;
+gewährleistet den Kontakt zum Lehrerkonvent und zur Schülerorganisation;
 k) bewilligt gesamtschulische Anlässe und veranlasst eine angemessene
 Aufsicht;
 l)
@@ -349,11 +312,8 @@ Rektorinnen bzw. Rektoren
 Die Rektorinnen und Rektoren führen ihre Abteilungen.
 2
 Sie haben insbesondere folgende Aufgaben: Sie
-a) schlagen der Schulleitung die Klassenlehrpersonen vor und unterstüt­
-zen diese;
-b) sind dafür verantwortlich, dass die gesetzlichen Vorschriften, die Wei­
-sungen der übergeordneten Organe und die Entscheide der Schullei­
-tung in ihren Abteilungen eingehalten werden;
+a) schlagen der Schulleitung die Klassenlehrpersonen vor und unterstützen diese;
+b) sind dafür verantwortlich, dass die gesetzlichen Vorschriften, die Weisungen der übergeordneten Organe und die Entscheide der Schulleitung in ihren Abteilungen eingehalten werden;
 7
 
 414.111
@@ -368,16 +328,14 @@ teilen die Unterrichtslektionen an die einzelnen Lehrpersonen nach
 Rücksprache mit dem Fachvorstand zu;
 entscheiden über die Durchführung von Arbeitswochen, Exkursionen
 und Studienreisen;
-entscheiden in allen Aufnahme­, Promotions­, Prüfungs­, Disziplin­
-und Absenzenfragen, soweit Gesetze, Verordnungen oder Reglemente
+entscheiden in allen Aufnahme-, Promotions-, Prüfungs-, Disziplinund Absenzenfragen, soweit Gesetze, Verordnungen oder Reglemente
 diese Kompetenzen nicht anderen Instanzen zuweisen;
 erstatten der Direktorin bzw. dem Direktor jährlich Bericht.
 
 § 19
 Verfahren für die Auswahl der Schulleitungsmitglieder
 1
-Die Direktorin bzw. der Direktor wird vom Regierungsrat, die Rektorin­
-nen bzw. die Rektoren werden von der Direktion für Bildung und Kultur
+Die Direktorin bzw. der Direktor wird vom Regierungsrat, die Rektorinnen bzw. die Rektoren werden von der Direktion für Bildung und Kultur
 angestellt. *
 2
 Das Auswahlverfahren wird wie folgt durchgeführt:
@@ -385,29 +343,21 @@ a) * Die Stellen der Schulleitungsmitglieder werden in der Regel öffentlich
 ausgeschrieben.
 b) Eine Vorbereitungskommission trifft eine Vorauswahl zuhanden der
 Schulkommission. Die Vorbereitungskommission setzt sich paritätisch
-aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mit­
-gliedern der Schulkommission und der Direktion für Bildung und Kul­
-tur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit
+aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission und der Direktion für Bildung und Kultur andererseits zusammen. Ein Mitglied der Schulleitung nimmt mit
 beratender Stimme teil.
 c) * …
 § 20
 Verwaltungsleiterin bzw. Verwaltungsleiter
 1
-Die Schulverwaltung wird durch eine Verwaltungsleiterin bzw. einen Ver­
-waltungsleiter geführt.
+Die Schulverwaltung wird durch eine Verwaltungsleiterin bzw. einen Verwaltungsleiter geführt.
 2
-Die Verwaltungsleiterin bzw. der Verwaltungsleiter wird von der Direkto­
-rin bzw. vom Direktor angestellt.
+Die Verwaltungsleiterin bzw. der Verwaltungsleiter wird von der Direktorin bzw. vom Direktor angestellt.
 3
-Sie bzw. er nimmt an den Sitzungen der Schulleitung mit beratender Stim­
-me teil.
+Sie bzw. er nimmt an den Sitzungen der Schulleitung mit beratender Stimme teil.
 4
-Die Verwaltungsleiterin bzw. der Verwaltungsleiter hat insbesondere fol­
-gende Aufgaben: Sie bzw. er
+Die Verwaltungsleiterin bzw. der Verwaltungsleiter hat insbesondere folgende Aufgaben: Sie bzw. er
 a) vertritt das Verwaltungspersonal in der Schulleitung;
-b) ist im Rahmen der Vorgaben der Direktorin bzw. des Direktors zu­
-ständig für das Dienstleistungsangebot der Verwaltung (Sekretariat,
-Hausdienst, Technische Dienste, Informatik, Mensa);
+b) ist im Rahmen der Vorgaben der Direktorin bzw. des Direktors zuständig für das Dienstleistungsangebot der Verwaltung (Sekretariat, Hausdienst, Technische Dienste, Informatik, Mensa);
 
 8
 
@@ -416,8 +366,7 @@ c)
 d)
 e)
 
-ist verantwortlich für die Führung des Rechnungswesens, der Perso­
-naladministration sowie des Lohn­ und Versicherungswesens;
+ist verantwortlich für die Führung des Rechnungswesens, der Personaladministration sowie des Lohn- und Versicherungswesens;
 ist zuständig für den Unterhalt, die Überwachung, die schulexterne
 Nutzung und in Zusammenarbeit mit der Schulleitung für die Planung
 und Weiterentwicklung der Infrastruktur der Schule;
@@ -431,8 +380,7 @@ gleiche Fach unterrichten.
 2
 Innerhalb der Fachschaft besitzt jede Lehrperson ein Stimmrecht.
 3
-In Abstimmungen, welche die gesamte Schule betreffen, besitzt jede Lehr­
-person eine Stimme.
+In Abstimmungen, welche die gesamte Schule betreffen, besitzt jede Lehrperson eine Stimme.
 4
 Über die Bildung von Fachschaften entscheidet die Direktion für Bildung
 und Kultur auf Antrag der Schulleitung.
@@ -454,36 +402,30 @@ a) sind verantwortlich für die Einhaltung des Lehrplans, die Verwendung
 der bewilligten Lehrmittel innerhalb der Fachschaft;
 b) wirken bei der Anstellung und Beförderung der Lehrpersonen für ihre
 Fachschaft mit;
-c) sind Kontaktpersonen zwischen Fachschaft und der zuständigen Rek­
-torin bzw. dem zuständigen Rektor;
+c) sind Kontaktpersonen zwischen Fachschaft und der zuständigen Rektorin bzw. dem zuständigen Rektor;
 d) koordinieren die fachschaftsinterne Weiterbildung;
 e) koordinieren die Zusammenarbeit zwischen den Fachschaften;
 f)
-sind verantwortlich für das Budget gegenüber der zuständigen Rekto­
-rin bzw. dem zuständigen Rektor;
-g) sind in Zusammenarbeit mit der Verwaltungsleiterin bzw. dem Ver­
-waltungsleiter verantwortlich für die Führung der Assistentin bzw. des
-Assistenten, sofern eine Assistentin bzw. ein Assistent in der Fach­
-schaft angestellt ist;
+sind verantwortlich für das Budget gegenüber der zuständigen Rektorin bzw. dem zuständigen Rektor;
+g) sind in Zusammenarbeit mit der Verwaltungsleiterin bzw. dem Verwaltungsleiter verantwortlich für die Führung der Assistentin bzw. des
+Assistenten, sofern eine Assistentin bzw. ein Assistent in der Fachschaft angestellt ist;
 9
 
 414.111
 4
 
-Die zuständige Rektorin bzw. der zuständige Rektor kann den Fachvor­
-ständen weitere Aufgaben übertragen.
+Die zuständige Rektorin bzw. der zuständige Rektor kann den Fachvorständen weitere Aufgaben übertragen.
 § 23
 Mentorat
 1
-Junglehrerinnen und ­lehrer werden durch einen Mentor bzw. eine Mento­
-rin begleitet.
+Junglehrerinnen und -lehrer werden durch einen Mentor bzw. eine Mentorin begleitet.
 2
 Die Schulleitung erlässt ein Mentoratsreglement.
 § 24
 Projekte
 1
-Auf Antrag der Schulleitung kann die Direktion für Bildung und Kultur
-für bestimmte Projekte eine Projektleitung auf Zeit ernennen.
+Auf Antrag der Schulleitung kann die Direktion für Bildung und Kultur für
+bestimmte Projekte eine Projektleitung auf Zeit ernennen.
 2
 Im Antrag sind Ziele, Auftrag, Kompetenzen, Zeitplan, Kostenrahmen,
 Unterrichtsentlastung und Unterstellung zu umschreiben.
@@ -491,10 +433,9 @@ Unterrichtsentlastung und Unterstellung zu umschreiben.
 Die Schulleitung kann zur Behandlung von Spezialfragen schulinterne
 Arbeitsgruppen einsetzen.
 § 25
-Lehrerinnen­ und Lehrerkonferenz
+Lehrerinnen- und Lehrerkonferenz
 1
-Die Lehrpersonen bilden die Lehrerinnen­ und Lehrerkonferenz; die Stell­
-vertreterinnen und Stellvertreter haben das Recht, mit beratender Stimme
+Die Lehrpersonen bilden die Lehrerinnen- und Lehrerkonferenz; die Stellvertreterinnen und Stellvertreter haben das Recht, mit beratender Stimme
 teilzunehmen.
 2
 Delegierte der Schülerschaft können mit beratender Stimme teilnehmen.
@@ -508,13 +449,11 @@ zuständigen Instanzen Anträge an die Direktion für Bildung und Kultur zu
 stellen. Die Konferenz kann zu wichtigen Erlassen des Regierungsrats und
 der Schulkommission Stellung nehmen.
 5
-Die Konferenz hat das Recht, dem Regierungsrat eine Lehrperson als Ver­
-treterin bzw. Vertreter in der Schulkommission zu beantragen.
+Die Konferenz hat das Recht, dem Regierungsrat eine Lehrperson als Vertreterin bzw. Vertreter in der Schulkommission zu beantragen.
 § 26
 Klassenkonferenz
 1
-Alle Lehrpersonen, die die Schülerinnen und Schüler einer Klasse in obli­
-gatorischen Fächern unterrichten, bilden die Klassenkonferenz.
+Alle Lehrpersonen, die die Schülerinnen und Schüler einer Klasse in obligatorischen Fächern unterrichten, bilden die Klassenkonferenz.
 2
 Sie behandelt pädagogische und organisatorische Fragen der betreffenden
 Klasse.
@@ -525,14 +464,11 @@ Klasse.
 § 27
 Klassenlehrpersonen
 1
-Jede Klasse wird von einer Klassenlehrperson betreut. Die Schulleitung er­
-lässt ein Reglement über die Aufgaben der Klassenlehrpersonen.
+Jede Klasse wird von einer Klassenlehrperson betreut. Die Schulleitung erlässt ein Reglement über die Aufgaben der Klassenlehrpersonen.
 § 28
 Klassenvertretung
 1
-Jede Klasse wählt eine Klassenvertretung mit der Aufgabe, die Klasse ge­
-genüber den Lehrpersonen und der zuständigen Rektorin bzw. dem zustän­
-digen Rektor zu vertreten.
+Jede Klasse wählt eine Klassenvertretung mit der Aufgabe, die Klasse gegenüber den Lehrpersonen und der zuständigen Rektorin bzw. dem zuständigen Rektor zu vertreten.
 
 5. Schulkommission
 § 29
@@ -542,23 +478,19 @@ Die Aufgaben der Schulkommission richten sich nach dem Gesetz über die
 kantonalen Schulen1).
 2
 Die Schulkommission hat zudem im Wesentlichen folgende Aufgaben: Sie
-a) genehmigt die strategischen Elemente der Schulentwicklung und be­
-teiligt sich an deren Entwicklung;
-b) überprüft die Umsetzung der internen Evaluation anhand der Rechen­
-schaftsberichte der Schule;
+a) genehmigt die strategischen Elemente der Schulentwicklung und beteiligt sich an deren Entwicklung;
+b) überprüft die Umsetzung der internen Evaluation anhand der Rechenschaftsberichte der Schule;
 c) genehmigt das Konzept für die Personalführung;
 d) entscheidet über eine Vertretung der Schülerschaft an ihren Sitzungen;
-e) bewilligt und beaufsichtigt die Schülerinnen­ und Schülerberatung;
+e) bewilligt und beaufsichtigt die Schülerinnen- und Schülerberatung;
 f)
-legt Höchstansätze für die Beiträge an Sprachaufenthalte, Schul­ und
-Klassenlager, Arbeits­ und Projektwochen sowie Schul­ und Studien­
-reisen fest.
+legt Höchstansätze für die Beiträge an Sprachaufenthalte, Schul- und
+Klassenlager, Arbeits- und Projektwochen sowie Schul- und Studienreisen fest.
 3
 Die Schulkommission beantragt
 a) die Ausgestaltung und die Organisation des Schulangebotes, u.a. die
-Führung von Schwerpunkt­ und Ergänzungsfächern am Gymnasium;
-b) die für die Führung und Entwicklung der Schule notwendigen Rah­
-menbedingungen;
+Führung von Schwerpunkt- und Ergänzungsfächern am Gymnasium;
+b) die für die Führung und Entwicklung der Schule notwendigen Rahmenbedingungen;
 c) die Anstellung der Mitglieder der Schulleitung.
 
 1)
@@ -591,7 +523,7 @@ GS 25, 681
 
 414.111
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
 04.12.2007
 18.08.2009
@@ -614,9 +546,23 @@ Inkrafttreten
 
 12.07.2016
 10.07.2018
+05.03.2019
+05.03.2019
+05.03.2019
 
 01.08.2016
 01.08.2018
+01.08.2020
+01.08.2020
+01.08.2020
+
+05.03.2019
+
+01.08.2020
+
+05.03.2019
+
+01.08.2020
 
 Element
 Erlass
@@ -630,6 +576,13 @@ a)
 c)
 § 3 Abs. 1
 § 10 Abs. 2a
+Erlasstitel
+§ 3 Abs. 1
+§ 3 Abs. 1,
+a)
+§ 3 Abs. 1,
+b)
+§ 3 Abs. 2
 
 Änderung
 Erstfassung
@@ -653,18 +606,37 @@ GS 2015/054
 
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
 
 GS 2016/026
 GS 2018/025
+GS 2020/034
+GS 2020/034
+GS 2020/034
+
+eingefügt
+
+GS 2020/034
+
+eingefügt
+
+GS 2020/034
 
 13
 
 414.111
 
-Änderungstabelle ­ Nach Artikel
+Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 § 3 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
+§ 3 Abs. 2
 § 10 Abs. 2a
 § 16 Abs. 2
 § 16 Abs. 3
@@ -677,7 +649,12 @@ Erlass
 
 Beschluss
 04.12.2007
+05.03.2019
 12.07.2016
+05.03.2019
+05.03.2019
+05.03.2019
+05.03.2019
 10.07.2018
 26.10.2010
 18.08.2009
@@ -688,7 +665,12 @@ Beschluss
 
 Inkrafttreten
 01.12.2007
+01.08.2020
 01.08.2016
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2018
 30.10.2010
 22.08.2009
@@ -700,6 +682,11 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -710,7 +697,12 @@ aufgehoben
 
 GS Fundstelle
 GS 29, 481
+GS 2020/034
 GS 2016/026
+GS 2020/034
+GS 2020/034
+GS 2020/034
+GS 2020/034
 GS 2018/025
 GS 30, 615
 GS 30, 249
