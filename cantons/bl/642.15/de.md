@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.15"
 title: "Verordnung über den Mittagstisch an der Sekundarschule"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/16316/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/232763/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3794"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 über den Mittagstisch an der Sekundarschule
-Vom 1. Juli 2008 (Stand 1. August 2017)
+Vom 1. Juli 2008 (Stand 1. August 2020)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) sowie auf § 10 Absatz 3 und § 15 Buchstabe g des Bildungsgesetzes vom 6. Juni 20022),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) sowie auf das Bildungsgesetz vom 6. Juni 20022),
 beschliesst:
 § 1
 Zweck
@@ -49,10 +49,12 @@ Die Betreuung wird durch die Schule selbst, durch Dritte oder in einer kombinier
 § 4
 Aufgaben der Bildungs-, Kultur- und Sportdirektion (BKSD)
 1
-Die BKSD erlässt auf Antrag des Amtes für Volksschulen AVS Richtlinien für
+Die BKSD erlässt auf Antrag des Amts für Volksschulen AVS Richtlinien für
 die Umsetzung im vorgegebenen kantonalen Budgetrahmen. *
-1) GS 29.276, SGS 100
-2) GS 34.637, SGS 640
+2
+…*
+1) SGS 100
+2) SGS 640
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -61,10 +63,8 @@ GS 36.0718
 642.15
 
 2
-2
 3
 
-…*
 Die BKSD regelt das Controlling und die Berichterstattung. *
 
 § 5*
@@ -72,7 +72,7 @@ Die BKSD regelt das Controlling und die Berichterstattung. *
 …
 
 § 6
-Aufgaben des Schulrates
+Aufgaben des Schulrats
 1
 Der Schulrat genehmigt das von der Schulleitung erarbeitete Konzept für den
 Mittagstisch.
@@ -83,15 +83,16 @@ Aufgaben der Schulleitung
 1
 Die Schulleitung hat folgende Aufgaben:
 a.
-Sie ist für die Bedarfsabklärung zuständig;
+Sie ist für die Bedarfsabklärung zuständig.
 b.
-sie arbeitet das Konzept für den Mittagstisch aus auf der Basis der Bedarfserhebung und unter Einhaltung des Kostenrahmens der BKSD;
-c. * sie nimmt in Bezug auf das Mittagtischpersonal befristete und unbefristete
-Anstellungen vor;
+Sie arbeitet das Konzept für den Mittagstisch aus auf der Basis der Bedarfserhebung und unter Einhaltung des Kostenrahmens der BKSD.
+c. * Sie nimmt in Bezug auf das Mittagtischpersonal befristete und unbefristete Anstellungen vor.
 d.
-sie kann innerhalb des Kostenrahmens der BKSD Leistungsvereinbarungen für den Mittagstisch mit Dritten abschliessen;
+Sie kann innerhalb des Kostenrahmens der BKSD Leistungsvereinbarungen für den Mittagstisch mit Dritten abschliessen.
 e.
-sie beaufsichtigt das Mittagstischangebot.
+Sie beaufsichtigt das Mittagstischangebot.
+f. * Sie entscheidet über Anträge auf reduzierte Beiträge der Erziehungsberechtigten von Schülerinnen und Schülern mit unzumutbarem Schulweg
+oder aus schulorganisatorischen Gründen.
 2
 Das Schulsekretariat erledigt die administrativen Arbeiten im Zusammenhang
 mit dem Mittagstisch, insbesondere die An- und Abmeldungen, die Bedarfsabklärung für die Betreuungsplätze und die Rechnungsstellung, das Inkasso und
@@ -105,18 +106,13 @@ Aufgaben der Mittagstischleitung
 1
 Die Mittagstischleitung hat folgende Aufgaben:
 a.
-Sie organisiert das Mittagstischangebot;
+Sie organisiert das Mittagstischangebot.
 b.
-sie beaufsichtigt das Mittagstischpersonal und beurteilt die Leistungen der
-Mitarbeiter und Mitarbeiterinnen;
+Sie beaufsichtigt das Mittagstischpersonal und beurteilt die Leistungen
+der Mitarbeiter und Mitarbeiterinnen.
 c.
-sie berät die Schulleitung in allen Belangen, die den Mittagstisch betreffen.
-§ 10
-Aufgaben des Mittagstischpersonals
-1
-Die Aufgaben des Mittagstischpersonals bestehen aus:
-a.
-der Abgabe einer Mahlzeit;
+Sie berät die Schulleitung in allen Belangen, die den Mittagstisch betreffen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0718
@@ -125,18 +121,22 @@ GS 36.0718
 
 642.15
 
+§ 10
+Aufgaben des Mittagstischpersonals
+1
+Die Aufgaben des Mittagstischpersonals bestehen aus:
+a.
+der Abgabe einer Mahlzeit;
 b.
-
 der Betreuung der Schüler und Schülerinnen während der unterrichtsfreien Mittagszeit;
-der Aufsicht über die anwesenden Schüler und Schülerinnen.
-
 c.
+der Aufsicht über die anwesenden Schüler und Schülerinnen.
 § 11
 
 Arbeitszeit der Mittagstischleitung und des Mittagstischpersonals
 1
 Der Stellenumfang für die Leitungsaufgaben der Mittagstischleitung beträgt
-vier Stellenprozente pro 10 Betreuungsplätze.
+4 Stellenprozente pro 10 Betreuungsplätze.
 2
 Die tägliche Arbeitszeit des Mittagstischpersonals ergibt sich aus der Dauer
 der Mittagspause zwischen Unterrichtsende am Vormittag und Unterrichtsanfang am Nachmittag zuzüglich eines Zeitzuschlags von 15 Minuten.
@@ -146,11 +146,11 @@ Betreuungsschlüssel
 Das Mittagstischpersonal setzt sich aus einer Mittagstischleitung sowie weiteren Mitarbeiterinnen und Mitarbeitern zusammen:
 a.
 Für bis zu 19 Schüler und Schülerinnen ist die Mittagstischleitung alleine
-verantwortlich;
+verantwortlich.
 b.
-für 20 - 39 Schüler und Schülerinnen sind 2 Personen verantwortlich;
+Für 20–39 Schüler und Schülerinnen sind 2 Personen verantwortlich.
 c.
-für je 20 weitere Schüler und Schülerinnen ist 1 weitere Person einzuset zen.
+Für je 20 weitere Schüler und Schülerinnen ist 1 weitere Person einzusetzen.
 § 13
 Anmeldung
 1
@@ -158,7 +158,7 @@ Die Erziehungsberechtigten melden ihr Kind oder ihre Kinder semesterweise
 für das Mittagstischangebot an.
 2
 Die Schulleitung informiert die Erziehungsberechtigten über die wesentlichen
-Punkte des Mittagstischangebotes.
+Punkte des Mittagstischangebots.
 3
 Bei wichtigen Gründen können die Erziehungsberechtigten ihre Kinder auch
 im laufenden Semester für das Mittagstischangebot an- oder abmelden. Die
@@ -167,14 +167,11 @@ Kosten werden anteilmässig erhoben respektive rückerstattet.
 Beitrag der Erziehungsberechtigten
 1
 Die Erziehungsberechtigten bezahlen an die Kosten für die Mahlzeit und die
-Betreuung pauschal für das 1. Kind CHF 12 pro Tag.
+Betreuung pauschal für das 1. Kind CHF 12.– pro Tag.
 2
 Der Beitrag der Erziehungsberechtigten für jedes weitere am Mittagstisch der
-Sekundarschule teilnehmende Kind verringert sich um CHF 4 je Kind und Tag.
-3
-Die Erziehungsberechtigten bezahlen pro Kind und Tag für die Inanspruchnahme des Mittagstisches ohne Bezug des ordentlichen Mahlzeitenangebotes
-CHF 6 an die Betreuungskosten.
-
+Sekundarschule teilnehmende Kind verringert sich um CHF 4.– je Kind und
+Tag.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0718
@@ -183,17 +180,28 @@ GS 36.0718
 
 4
 
-Die Schulleitung kann veranlassen, dass die Kosten für die Verpflegung durch
-die Leistungserbringer bei den Erziehungsberechtigten direkt in Rechnung gestellt werden. *
+Die Erziehungsberechtigten bezahlen pro Kind und Tag für die Inanspruchnahme des Mittagstischs ohne Bezug des ordentlichen Mahlzeitenangebots
+CHF 6.– an die Betreuungskosten.
+3bis
+Wo die Schülerinnen und Schüler aufgrund eines unzumutbaren Schulwegs
+oder aus schulorganisatorischen Gründen die Mittagsverpflegung nicht zu Hause einnehmen können, bezahlen die Erziehungsberechtigten auf Antrag an die
+Schulleitung für die Inanspruchnahme des Mittagstischangebots CHF 5.– für
+Schülerinnen und Schüler bis 13 Jahre bzw. CHF 7.50 für Schülerinnen und
+Schüler ab 14 Jahren an die Verpflegung. Die übrigen Kosten gehen zulasten
+des Schulträgers. *
 4
+Die Schulleitung kann veranlassen, dass die Kosten für die Verpflegung
+durch die Leistungserbringer bei den Erziehungsberechtigten direkt in Rechnung gestellt werden. *
+3
 
 § 15
 Unentgeltliche Inanspruchnahme
 1
-…*
+*
+…
 2
-Liegt ein finanzieller Härtefall vor, so kann die Schulleitung die Erziehungsberechtigten auf deren schriftlichen Antrag hin von der Zahlung des Beitrages
-ganz oder teilweise befreien.
+Liegt ein finanzieller Härtefall vor, so kann die Schulleitung die Erziehungsbe rechtigten auf deren schriftlichen Antrag hin von der Zahlung des Beitrags ganz
+oder teilweise befreien.
 § 16 *
 
 …
@@ -362,6 +370,26 @@ aufgehoben
 
 GS 2017.034
 
+15.09.2020
+
+01.08.2020
+
+§ 7 Abs. 1, lit. f.
+
+eingefügt
+
+GS 2020.070
+
+15.09.2020
+
+01.08.2020
+
+§ 14 Abs. 3bis
+
+eingefügt
+
+GS 2020.070
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0718
@@ -481,6 +509,16 @@ geändert
 
 GS 2017.034
 
+§ 7 Abs. 1, lit. f.
+
+15.09.2020
+
+01.08.2020
+
+eingefügt
+
+GS 2020.070
+
 §8
 
 04.04.2017
@@ -490,6 +528,16 @@ GS 2017.034
 aufgehoben
 
 GS 2017.025
+
+§ 14 Abs. 3bis
+
+15.09.2020
+
+01.08.2020
+
+eingefügt
+
+GS 2020.070
 
 § 14 Abs. 4
 
