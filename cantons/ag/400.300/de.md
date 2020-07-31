@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.300"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/2234/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/193685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/779"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 23. November 2007 (Stand 1. August 2019)
+Vom 23. November 2007 (Stand 1. August 2020)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone genannt,
 wird folgendes Abkommen getroffen:
@@ -40,7 +40,7 @@ Auszubildende aus den Abkommenskantonen sind solchen aus dem Standortkanton
 rechtlich gleichgestellt, insbesondere hinsichtlich Klassenbildung, Promotion, Ausschluss sowie Schul- bzw. Kurs- und Studiengebühren. Wenn in einem Ausbildungsgang die Ausbildungskapazitäten ausgeschöpft sind, kann der Standortkanton die
 Anwärterinnen und Anwärter auf eine Ausbildung an andere Schulen mit dem gleichen Ausbildungsangebot umleiten, sofern diese freie Ausbildungsplätze zur Verfügung haben.
 * Änderungstabellen am Schluss des Erlasses
-AGS 2009 S. 149
+2009 S. 149
 
 1
 
@@ -364,6 +364,7 @@ Anhang I
 30.05.2018
 12.06.2019
 12.06.2019
+10.06.2020
 
 01.08.2015
 01.08.2016
@@ -372,6 +373,7 @@ Anhang I
 01.08.2018
 01.08.2019
 01.08.2019
+01.08.2020
 
 Anhang II
 Anhang II
@@ -379,6 +381,7 @@ Anhang I
 Anhang II
 Anhang II
 Anhang I
+Anhang II
 Anhang II
 
 Änderung
@@ -391,17 +394,19 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2014/3-21
-AGS 2015/3-21
-AGS 2015/3-21
-AGS 2016/5-3
-AGS 2017/6-1
-AGS 2017/6-1
-AGS 2018/4-24
-AGS 2019/4-01
-AGS 2019/4-01
+2014/3-21
+2015/3-21
+2015/3-21
+2016/5-03
+2017/6-01
+2017/6-01
+2018/4-24
+2019/4-01
+2019/4-01
+2020/9-13
 
 11
 
@@ -425,6 +430,7 @@ Anhang II
 Anhang II
 Anhang II
 Anhang II
+Anhang II
 
 14.06.2017
 12.06.2019
@@ -434,6 +440,7 @@ Anhang II
 14.06.2017
 30.05.2018
 12.06.2019
+10.06.2020
 
 01.08.2017
 01.08.2019
@@ -443,6 +450,7 @@ Anhang II
 01.08.2017
 01.08.2018
 01.08.2019
+01.08.2020
 
 12
 
@@ -456,17 +464,19 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2015/3-21
-AGS 2017/6-1
-AGS 2019/4-01
-AGS 2014/3-21
-AGS 2015/3-21
-AGS 2016/5-3
-AGS 2017/6-1
-AGS 2018/4-24
-AGS 2019/4-01
+2015/3-21
+2017/6-01
+2019/4-01
+2014/3-21
+2015/3-21
+2016/5-03
+2017/6-01
+2018/4-24
+2019/4-01
+2020/9-13
 
 400.300
 
