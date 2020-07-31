@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.411"
 title: "Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2018-09-01"
-source: "https://zh.odat.ch/cc/415.411-102.html"
+version: "2020-08-01"
+source: "https://zh.odat.ch/cc/415.411-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21911"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,7 +12,7 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Zürich
 
-(vom 3. Juli 2018)<sup>1,</sup>[^1]
+(vom 3. Juli 2018)[^1][^2]
 
 Die Erweiterte Universitätsleitung beschliesst:
 
@@ -43,9 +43,13 @@ Die Organe der Fakultät sind:
 
 ###### § 4 Organisationseinheiten
 
-<sup>1</sup> Die Organisationseinheiten der Fakultät sind:
+<sup>1</sup> Die Organisationseinheiten der Fakultät sind:[^3]
 
 - 1. das Dekanat,
+- 1. a das Studiendekanat,
+- 1. b das Prodekanat Forschung und Nachwuchsförderung,
+- 1. c das Prodekanat Aussenbeziehungen,
+- 1. d die Rechtsstelle,
 - 2. das Rechtswissenschaftliche Institut,
 - 3. die Fachgruppen.
 
@@ -66,8 +70,8 @@ Die Organe der Fakultät sind:
 
 <sup>2</sup> Ihr obliegt die Antragstellung zuhanden der Erweiterten Universitätsleitung in folgenden Bereichen:
 
-- 1. Erlass der Rahmenverordnungen für das Studium und für die Habilitation sowie die Promotionsverordnungen,
-- 2. Verleihung und Entzug des Titels einer Privatdozentin oder eines Privatdozenten sowie Erteilung der Venia Legendi,
+- 1. [^3] Erlass der Rahmenverordnung für das Studium, der Promotionsverordnungen, der Habilitationsordnung sowie der Verordnung über die Titularprofessur[^4],
+- 2. [^3] Ernennung zur Privatdozentin oder zum Privatdozenten sowie Erteilung und Entzug der Venia Legendi,
 - 3. Ernennung zur Titularprofessorin oder zum Titularprofessor, Verlängerung der Titularprofessur sowie Entzug des Titels der Titularprofessorin oder des Titularprofessors,
 - 4. Bewilligung zur Weiterführung sowie Entzug des Titels einer Titularprofessorin oder eines Titularprofessors bei vorzeitigem Rücktritt,
 - 5. Genehmigung des Organisationsreglements der Fakultät.
@@ -82,7 +86,7 @@ Die Organe der Fakultät sind:
 - 6. die Verabschiedung von Studienordnungen und Wegleitungen,
 - 7. die Regelung der Weiterbildung,
 - 8. die Entsendung von Mitgliedern in gesamt- und ausseruniversitäre Ämter und Kommissionen,
-- 9. die Wahl von Delegierten,
+- 9. . . .[^5]
 - 10. die Wahl der Geschäftsstellenleiterinnen oder Geschäftsstellenleiter des Dekanats sowie des Rechtswissenschaftlichen Instituts,
 - 11. die Verabschiedung des Stundenplans,
 - 12. die Genehmigung von Lehranstellungen und weiterer Entschädigungen für Lehrtätigkeit.
@@ -93,7 +97,7 @@ Die Organe der Fakultät sind:
 
 <sup>1</sup> Die Fakultätsversammlung setzt sich zusammen aus der Gesamtheit der Professorenschaft.
 
-<sup>2</sup> Dazu kommen drei Vertreterinnen oder Vertreter jedes Standes.
+<sup>2</sup> Dazu kommen drei Delegierte jedes Standes.[^3]
 
 <sup>3</sup> An der Fakultätsversammlung nehmen die Geschäftsstellenleiterinnen oder Geschäftsstellenleiter des Dekanats sowie des Rechtswissenschaftlichen Instituts mit beratender Stimme teil.
 
@@ -109,11 +113,11 @@ Die Organe der Fakultät sind:
 
 ## B. Fakultätsausschuss
 
-###### § 8 Zusammensetzung und Wahl
+###### § 8[^3] Zusammensetzung und Wahl
 
-<sup>1</sup> Der Fakultätsausschuss setzt sich zusammen aus dem Fakultätsvorstand, aus je einer Vertreterin oder einem Vertreter der Fachgruppen sowie aus je einer Vertreterin oder einem Vertreter der Stände.
+<sup>1</sup> Der Fakultätsausschuss setzt sich zusammen aus dem Fakultätsvorstand, aus je einer Vertreterin oder einem Vertreter der Fachgruppen sowie aus je einer oder einem Delegierten der Stände.
 
-<sup>2</sup> Die Vertreterinnen oder die Vertreter der Fachgruppen im Fakultätsausschuss und ihre Stellvertreterinnen oder Stellvertreter werden von den Fachgruppen auf eine Amtsdauer von zwei Jahren gewählt.
+<sup>2</sup> Die Vertreterinnen oder Vertreter der Fachgruppen im Fakultätsausschuss und ihre Stellvertreterinnen oder Stellvertreter werden von den Fachgruppen auf eine Amtsdauer von zwei Jahren gewählt.
 
 ###### § 9 Aufgaben
 
@@ -128,9 +132,15 @@ Die Organe der Fakultät sind:
 
 ###### § 10 Zusammensetzung und Wahl
 
-<sup>1</sup> Der Fakultätsvorstand setzt sich zusammen aus der Dekanin oder dem Dekan sowie zwei Prodekaninnen oder Prodekanen.
+<sup>1</sup> Der Fakultätsvorstand setzt sich zusammen aus:[^3]
 
-<sup>2</sup> Die Geschäftsstellenleiterinnen oder Geschäftsstellenleiter des Dekanats, die Geschäftsleiterin oder der Geschäftsleiter des Rechtswissenschaftlichen Instituts sowie die Leitungen des Bereichs Studium und der Rechtsstelle nehmen grundsätzlich an den Sitzungen des Fakultätsvorstands teil, soweit Geschäfte aus ihrem Bereich betroffen sind. Sie haben beratende Stimme.
+- 1. der Dekanin oder dem Dekan,
+- 2. der Studiendekanin oder dem Studiendekan (Prodekanin oder Prodekan Lehre und Weiterbildung),
+- 3. der Prodekanin oder dem Prodekan Forschung und Nachwuchsförderung,
+- 4. der Prodekanin oder dem Prodekan Aussenbeziehungen,
+- 5. der Prodekanin oder dem Prodekan Ressourcen.
+
+<sup>2</sup> Die Geschäftsstellenleiterin oder der Geschäftsstellenleiter des Dekanats, die Geschäftsleiterin oder der Geschäftsleiter des Rechtswissenschaftlichen Instituts sowie die Leitungen des Studiendekanats und der Rechtsstelle nehmen grundsätzlich an den Sitzungen des Fakultätsvorstands teil, soweit Geschäfte aus ihrem Bereich betroffen sind. Sie haben beratende Stimme.[^3]
 
 <sup>3</sup> Der Fakultätsvorstand kann weitere Personen, mit beratender Stimme an seinen Sitzungen teilnehmen lassen.
 
@@ -138,9 +148,21 @@ Die Organe der Fakultät sind:
 
 <sup>5</sup> Zur Sicherstellung der Kontinuität werden gestaffelte Amtszeiten angestrebt.
 
+###### § 10a[^6] Findungsverfahren
+
+<sup>1</sup> Für die Vorbereitung der Wahl der Dekanin oder des Dekans setzt die Fakultätsversammlung eine Findungskommission ein. Diese besteht aus drei Vertreterinnen oder Vertretern der Professorenschaft, einer Vertretung der Stände sowie einem Mitglied der Universitätsleitung.
+
+<sup>2</sup> Für die Vorbereitung der Wahl der übrigen Mitglieder des Fakultätsvorstands setzt die Fakultätsversammlung eine Findungskommission ein. Diese besteht aus drei Fakultätsmitgliedern; ein Mitglied kann ein ehemaliges Fakultätsmitglied sein.
+
+<sup>3</sup> Stellen sich die bisherigen Mitglieder des Fakultätsvorstands für eine Wiederwahl zur Verfügung, kann die Fakultätsversammlung auf die Einsetzung einer Findungskommission verzichten.
+
+<sup>4</sup> Die Findungskommission konstituiert sich selbst.
+
+<sup>5</sup> Die Fakultätsversammlung regelt das Findungsverfahren.
+
 ###### § 11 Aufgaben
 
-<sup>1</sup> Dem Fakultätsvorstand obliegt die Vorbereitung der Strategieentwicklung und die Entwicklungs- und Finanzplanung der Fakultät zuhanden der Fakultätsversammlung.
+<sup>1</sup> Dem Fakultätsvorstand obliegt die Vorbereitung der Strategieentwicklung sowie die Entwicklungs- und Finanzplanung der Fakultät zuhanden der Fakultätsversammlung.[^3]
 
 <sup>2</sup> Er verabschiedet zuhanden der Universitätsleitung das Fakultätsbudget unter Einschluss der Budgets der einzelnen Organisationseinheiten.
 
@@ -155,35 +177,74 @@ Die Organe der Fakultät sind:
 - 7. die Förderung der Forschung,
 - 8. die Aufsicht über das Lehr- und Weiterbildungsangebot,
 - 9. die Gewährleistung der Beratung der Studierenden in Fragen der Studiengestaltung,
-- 10. die Anstellung der Leitungen des Bereichs Studium und der Rechtsstelle.
+- 10. [^3] die Anstellung der Leitungen des Studiendekanats und der Rechtsstelle.
 
 ###### § 12 Zusammenarbeit
 
 <sup>1</sup> Der Fakultätsvorstand erfüllt seine Aufgaben in kollegialer Zusammenarbeit.
 
-<sup>2</sup> Die einzelnen Aufgaben des Fakultätsvorstands werden nach dem Konsensprinzip auf der Grundlage der §§ 13–15 unter den Mitgliedern verteilt. Kommt kein Konsens zustande, entscheidet die Dekanin oder der Dekan nach § 75 Abs. 2 UniO[^2].
+<sup>2</sup> Die einzelnen Aufgaben des Fakultätsvorstands werden nach dem Konsensprinzip auf der Grundlage der §§ 13–15 unter den Mitgliedern verteilt. Kommt kein Konsens zustande, entscheidet die Dekanin oder der Dekan nach § 75 Abs. 2 UniO[^7].
 
 <sup>3</sup> Wichtige Geschäfte werden gemeinsam beraten und entschieden.
 
-<sup>4</sup> Der Fakultätsvorstand regelt die Einzelheiten der Zusammenarbeit sowie der Aufgabenverteilung in einer Geschäftsordnung mit einem Funktionsdiagramm.
+<sup>4</sup> Der Fakultätsvorstand regelt die Einzelheiten der Zusammenarbeit sowie der Aufgabenverteilung in einer Geschäftsordnung.[^3]
 
-###### § 13 Dekanin oder Dekan
+###### § 13[^3] Dekanin oder Dekan
 
 <sup>1</sup> Die Dekanin oder der Dekan leitet die Fakultät und vertritt sie gegen aussen.
 
+<sup>1bis</sup> Sie oder er erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss Universitätsgesetz (UniG)[^8], Universitätsordnung der Universität Zürich (UniO)[^7] und Personalverordnung der Universität Zürich (PVO-UZH)[^9].
+
 <sup>2</sup> Sie oder er leitet die Fakultätsversammlung, den Fakultätsausschuss sowie den Fakultätsvorstand.
 
-<sup>3</sup> Sie oder er hat die Aufsicht über die Tätigkeit der Prodekaninnen oder Prodekane, der Delegierten, der Geschäftsstellenleiterin oder des Geschäftsstellenleiters des Dekanats sowie der Leiterin oder des Leiters der Rechtsstelle.
+<sup>3</sup> Sie oder er hat die Aufsicht über die Tätigkeit der Prodekaninnen oder Prodekane, der Geschäftsstellenleiterin oder des Geschäftsstellenleiters des Dekanats sowie der Leiterin oder des Leiters der Rechtsstelle.
 
-<sup>4</sup> Sie oder er ist überdies zuständig für Strategie und Planung, Professorenschaft, Berufungen, Gleichstellung, Habilitationen, Nachwuchsförderung, Forschung sowie Weiterbildung.
+<sup>4</sup> Sie oder er ist überdies zuständig für Strategie und Planung, Professorenschaft, Berufungen, Gleichstellung, Habilitationen sowie das Einsprache- und Rekurswesen.
 
 <sup>5</sup> Sie oder er ist für alle Angelegenheiten zuständig, die keinem anderen Organ übertragen sind.
 
-###### § 14 Prodekanin oder Prodekan Lehre
+###### § 14[^3] Studiendekanin oder Studiendekan
 
-<sup>1</sup> Die Prodekanin oder der Prodekan Lehre ist zuständig für Fragen des Studiums und für das Prüfungswesen.
+<sup>1</sup> Die Studiendekanin oder der Studiendekan ist zuständig für Lehre und Studium sowie für die Weiterbildung auf Stufe der Fakultät.
 
-<sup>2</sup> Sie oder er hat die Aufsicht über die Tätigkeit der Leiterin oder des Leiters des Bereichs Studium.
+<sup>1bis</sup> Sie oder er ist insbesondere zuständig für:
+
+- 1. die Entwicklung und Umsetzung der Strategien in den Bereichen Lehre, Studium und Weiterbildung,
+- 2. den reibungslosen Prozessablauf sowie die Qualitätssicherung im Bereich Lehre und Studium einschliesslich Prüfungswesen.
+
+<sup>1ter</sup> Sie oder er leitet die Kommissionen Lehre und Weiterbildung sowie die Bolognakommission.
+
+<sup>1quater</sup> Sie oder er vertritt die Fakultät in den Gremien für Lehre und Weiterbildung der Universität.
+
+<sup>1quinquies</sup> Sie oder er nimmt auch die Funktion der Studienprogrammdirektorin oder des Studienprogrammdirektors wahr.
+
+<sup>2</sup> Sie oder er hat die Aufsicht über die Tätigkeit der Leiterin oder des Leiters des Studiendekanats.
+
+###### § 14a[^6] Prodekanin oder Prodekan Forschung und Nachwuchsförderung
+
+<sup>1</sup> Die Prodekanin oder der Prodekan Forschung und Nachwuchsförderung ist zuständig für die Betreuung und Entwicklung der Forschung und Nachwuchsförderung auf Stufe der Fakultät.
+
+<sup>2</sup> Sie oder er ist insbesondere zuständig für:
+
+- 1. die Entwicklung und Umsetzung der Strategien in den Bereichen Forschung und Nachwuchsförderung,
+- 2. die Unterstützung und Förderung der Nachwuchskräfte an der Rechtswissenschaftlichen Fakultät.
+
+<sup>3</sup> Sie oder er leitet die Kommission Forschung und Nachwuchsförderung.
+
+<sup>4</sup> Sie oder er vertritt die Fakultät in den Gremien der Universität für Forschung und Nachwuchsförderung.
+
+###### § 14b[^6] Prodekanin oder Prodekan Aussenbeziehungen
+
+<sup>1</sup> Die Prodekanin oder der Prodekan Aussenbeziehungen ist zuständig für die Pflege und Entwicklung der Aussenbeziehungen auf Stufe der Fakultät.
+
+<sup>2</sup> Sie oder er ist insbesondere zuständig für:
+
+- 1. die Entwicklung und Umsetzung der Strategien im Bereich Aussenbeziehungen,
+- 2. die Pflege der fakultären Kontakte zu auswärtigen wissenschaftlichen Partnerinstitutionen.
+
+<sup>3</sup> Sie oder er leitet die Kommission Aussenbeziehungen.
+
+<sup>4</sup> Sie oder er vertritt die Fakultät in den Gremien der Universität für Aussenbeziehungen.
 
 ###### § 15 Prodekanin oder Prodekan Ressourcen
 
@@ -193,39 +254,83 @@ Die Organe der Fakultät sind:
 
 ###### § 16 Stellvertretung
 
-<sup>1</sup> Ist die Dekanin oder der Dekan an der Amtsausübung verhindert, so wird sie oder er durch die Prodekanin oder den Prodekan Lehre oder Ressourcen vertreten.
+<sup>1</sup> Ist die Dekanin oder der Dekan an der Amtsausübung verhindert, wird sie oder er durch eine Prodekanin oder einen Prodekan vertreten.[^3]
 
 <sup>2</sup> Sind auch die Prodekaninnen oder Prodekane verhindert, so erfolgt die Vertretung durch die Altdekaninnen oder -dekane in rückwärts gerichteter Reihenfolge.
 
-###### § 17 Delegierte mit bestimmten Aufgabenbereichen
+###### § 17[^5]
 
-<sup>1</sup> Die Fakultätsversammlung wählt zur Unterstützung des Fakultätsvorstands aus dem Kreis der Fakultätsmitglieder Delegierte, namentlich für Aussenbeziehungen, Forschung und Nachwuchsförderung. Die Amtsdauer beträgt vier Jahre.
-
-<sup>2</sup> Der Fakultätsvorstand legt mit den Delegierten den Aufgabenbereich fest.
-
-###### § 18 Delegation von Einzelaufgaben
+###### § 18[^3] Delegation von Einzelaufgaben
 
 Der Fakultätsvorstand kann einzelne Aufgaben delegieren an:
 
 - 1. andere Fakultätsmitglieder,
-- 2. die Geschäftsstellenleiterin oder den Geschäftsstellenleiter des Dekanats,
-- 3. die Geschäftsleiterin oder den Geschäftsleiter des Rechtswissenschaftlichen Instituts,
-- 4. die Leiterin oder den Leiter des Bereichs Studium,
-- 5. die Leiterin oder den Leiter der Rechtsstelle.
+- 2. die Bereichsleitungen oder Geschäftsstellen der Organisationseinheiten gemäss §§ 19 und 20.
 
 # 3. Abschnitt: Organisationseinheiten
 
-###### § 19 Dekanat
+###### § 19[^3] Dekanat
 
-<sup>1</sup> Das Dekanat ist zuständig für die Sicherstellung des Betriebs der Fakultät.
+<sup>1</sup> Das Dekanat unterstützt die Dekanin oder den Dekan sowie die übrigen Fakultätsorgane bei der Erfüllung ihrer Aufgaben.
 
-<sup>2</sup> Es unterstützt die Fakultätsorgane bei der Erfüllung ihrer Aufgaben.
+<sup>2</sup> Ihm obliegen insbesondere:
 
-<sup>3</sup> Ihm obliegen Planung und Organisation der Lehre und des Prüfungswesens sowie die Studienberatung.
+- 1. die Entwicklungs- und Finanzplanung,
+- 2. das Budgetwesen auf Stufe der Fakultät und das Controlling,
+- 3. das Berufungs- und Beförderungswesen,
+- 4. die Habilitationsverfahren,
+- 5. die Planung und Vorbereitung von Sitzungen der Fakultätsorgane.
+
+###### § 19a[^6] Studiendekanat
+
+<sup>1</sup> Das Studiendekanat ist für die Sicherstellung des Lehr- und Studienbetriebs sowie die Koordination des Weiterbildungsangebots zuständig.
+
+<sup>2</sup> Es unterstützt die Studiendekanin oder den Studiendekan bei der Erfüllung ihrer oder seiner Aufgaben.
+
+<sup>3</sup> Ihm obliegen insbesondere:
+
+- 1. die Planung und Organisation der Lehre,
+- 2. die Planung und Organisation der Prüfungen,
+- 3. die Studienberatung,
+- 4. die Förderung der Weiterbildung in Zusammenarbeit und Koordination mit internen und externen Anbietern von Weiterbildungsveranstaltungen.
+
+###### § 19b[^6] Prodekanat Forschung und Nachwuchsförderung
+
+<sup>1</sup> Das Prodekanat Forschung und Nachwuchsförderung ist insbesondere zuständig für:
+
+- 1. die Unterstützung bei der Planung und Durchführung von Forschungsprojekten an der Fakultät,
+- 2. die Unterstützung von Nachwuchskräften der Fakultät bei der Planung und Durchführung von wissenschaftlichen Aktivitäten.
+
+<sup>2</sup> Es unterstützt die Prodekanin oder den Prodekan Forschung und Nachwuchsförderung bei der Erfüllung ihrer oder seiner Aufgaben.
+
+###### § 19c[^6] Prodekanat Aussenbeziehungen
+
+<sup>1</sup> Das Prodekanat Aussenbeziehungen ist insbesondere zuständig für:
+
+- 1. die Entwicklung von Strategien für die Beziehungen zu rechtswissenschaftlichen Einrichtungen für Lehre und Forschung im In- und Ausland,
+- 2. die Pflege der Beziehungen zu wissenschaftlichen Partnerinstitutionen im In- und Ausland.
+
+<sup>2</sup> Es unterstützt die Prodekanin oder den Prodekan Aussenbeziehungen bei der Erfüllung ihrer oder seiner Aufgaben.
+
+###### § 19d[^6] Rechtsstelle
+
+<sup>1</sup> Die Rechtsstelle ist zuständig für die rechtlichen Belange der Fakultät.
+
+<sup>2</sup> Ihr obliegen insbesondere:
+
+- 1. die Behandlung von Einsprachen und die Betreuung von weiteren Rechtsmittelverfahren,
+- 2. die Ausarbeitung von Reglementen und weiteren Rechtstexten der Fakultät,
+- 3. die Ausarbeitung von Stellungnahmen im Rahmen von Vernehmlassungen der Universitätsorgane.
+
+<sup>3</sup> Sie unterstützt die Fakultätsorgane in rechtlichen Angelegenheiten.
+
+###### § 19e[^6] Prodekanat Ressourcen
+
+Die Aufgaben des Prodekanats Ressourcen werden von der Verwaltung des Rechtswissenschaftlichen Instituts erfüllt.
 
 ###### § 20 Rechtswissenschaftliches Institut
 
-<sup>1</sup> Das Rechtswissenschaftliche Institut unterstützt die Fakultätsmitglieder in Lehre und Forschung.
+<sup>1</sup> Das Rechtswissenschaftliche Institut (RWI, Institut) unterstützt die Fakultätsmitglieder in Lehre und Forschung.[^3]
 
 <sup>2</sup> Ihm obliegt die Ausstattung der Lehrstühle und weiteren Organisationseinheiten mit Bezug auf Personal, Räume und Informatik.
 
@@ -239,7 +344,7 @@ Der Fakultätsvorstand kann einzelne Aufgaben delegieren an:
 
 <sup>2</sup> Das Stimmrecht der Professorinnen und Professoren besteht nur in einer Fachgruppe. In anderen Fachgruppen können sie mit beratender Stimme teilnehmen.
 
-<sup>3</sup> Die Fachgruppen können Titularprofessorinnen und -professoren und die Privatdozentinnen und -dozenten, die ihnen zugewiesen sind, als Gäste mit beratender Stimme zu ihren Sitzungen einladen.
+<sup>3</sup> Die Fachgruppen können die Titularprofessorinnen und -professoren sowie die Privatdozentinnen und -dozenten, die ihnen zugewiesen sind, als Gäste mit beratender Stimme zu ihren Sitzungen einladen.[^3]
 
 <sup>4</sup> Über die Zugehörigkeit der Professorinnen und Professoren zur Fachgruppe, die das Stimmrecht einschliesst, sowie der Titularprofessorinnen und -professoren und der Privatdozentinnen und -dozenten zu einer Fachgruppe entscheidet die Fakultätsversammlung.
 
@@ -276,7 +381,7 @@ Der Fakultät sind gestützt auf übergeordnetes Recht weitere Organisationseinh
 
 ###### § 23 Befangenheit und Ausstand
 
-<sup>1</sup> Der Ausstand richtet sich nach der Kantonsverfassung[^3] und dem Verwaltungsrechtspflegegesetz[^4].
+<sup>1</sup> Der Ausstand richtet sich nach der Kantonsverfassung[^10] und dem Verwaltungsrechtspflegegesetz[^11].
 
 <sup>2</sup> Für besondere Sachbereiche erlässt die Fakultätsversammlung ergänzende Richtlinien.
 
@@ -354,6 +459,8 @@ Zu den Abstimmungsverfahren erlässt der Fakultätsvorstand einen Leitfaden.
 
 <sup>2</sup> Sie oder er kann diese Zuständigkeit für einzelne Bereiche delegieren.
 
+<sup>3</sup> In ihren Verantwortungsbereichen sind die Prodekaninnen und Prodekane in Abstimmung mit der Dekanin oder dem Dekan für die Kommunikation zuständig.[^6]
+
 ###### § 33 Geheimhaltung
 
 <sup>1</sup> Der Geheimhaltungspflicht unterstehen:
@@ -381,10 +488,30 @@ Zu den Abstimmungsverfahren erlässt der Fakultätsvorstand einen Leitfaden.
 
 <sup>3</sup> Die Delegierten der Stände haben das Recht, die Angehörigen ihres jeweiligen Standes mündlich oder schriftlich über die in den Fakultätsgremien zu beratenden Traktanden sowie über die gefällten und protokollierten Beschlüsse zu orientieren. Dabei dürfen sie, vorbehältlich der Schweigepflicht, die Stimmenverhältnisse, die wesentlichen Anträge und die während der Sitzung vertretenen hauptsächlichen Ansichten, aber keine Personen oder Namen nennen.
 
-<sup>4</sup> In Angelegenheiten von Ernennungen, Beförderungen und Lehraufträgen dürfen die Delegierten der Stände über die Anträge der Fakultätsgremien an die oberen Instanzen sowie über ihre eigenen, in den Sitzungen der Fakultätsgremien gestellten Anträge und geäusserten Meinungen orientieren. Vorbehalten bleiben Beschlüsse der Fakultätsgremien über Beschränkungen der Information mit Rücksicht auf Persönlichkeitsrechte der Betroffenen.
+<sup>4</sup> In Angelegenheiten von Ernennungen, Beförderungen und Lehranstellungen dürfen die Delegierten der Stände über die Anträge der Fakultätsgremien an die oberen Instanzen sowie über ihre eigenen, in den Sitzungen der Fakultätsgremien gestellten Anträge und geäusserten Meinungen orientieren. Vorbehalten bleiben Beschlüsse der Fakultätsgremien über Beschränkungen der Information mit Rücksicht auf Persönlichkeitsrechte der Betroffenen.[^3]
 
-[^1]: Inkrafttreten: 1. September 2018.
-[^2]: LS 415.111.
-[^3]: LS 101.
-[^4]: LS 175.2.
-[^5]: OS 73, 340; Begründung siehe ABl 2018-07-13.
+# 6. Abschnitt: Schluss- und Übergangsbestimmungen[^6]
+
+###### § 35[^6] Inkrafttreten
+
+Die Änderungen vom 1. April 2020 treten nach der Genehmigung durch die Erweiterte Universitätsleitung am 1. August 2020 in Kraft.
+
+###### § 36[^6] Übergangsregelung
+
+<sup>1</sup> Die nach bisherigem Recht gewählten oder ernannten Funktionsträgerinnen und Funktionsträger bleiben ohne neue Wahl oder Ernennung bis zum Ablauf ihrer Amtszeit oder bis zur Beendigung ihrer Anstellung im Amt.
+
+<sup>2</sup> Die bisherigen Delegierten für Forschung, Nachwuchsförderung und Aussenbeziehungen bleiben im Amt, bis die Prodekaninnen oder Prodekane Forschung und Nachwuchsförderung bzw. Aussenbeziehungen ihr Amt antreten.
+
+<sup>3</sup> Der Fakultätsvorstand entscheidet über weitere übergangsrechtliche Fragen.
+
+[^1]: OS 73, 340; Begründung siehe ABl 2018-07-13.
+[^2]: Inkrafttreten: 1. September 2018.
+[^3]: Fassung gemäss B vom 1. April 2020 (OS 75, 360; ABl 2020-06-19). In Kraft seit 1. August 2020.
+[^4]: LS 415.24.
+[^5]: Aufgehoben durch B vom 1. April 2020 (OS 75, 360; ABl 2020-06-19). In Kraft seit 1. August 2020.
+[^6]: Eingefügt durch B vom 1. April 2020 (OS 75, 360; ABl 2020-06-19). In Kraft seit 1. August 2020.
+[^7]: LS 415.111.
+[^8]: LS 415.11.
+[^9]: LS 415.21.
+[^10]: LS 101.
+[^11]: LS 175.2.
