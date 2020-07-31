@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "768.1"
 title: "Kantonale Luftfahrtverordnung"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/106027/fr"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20198"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l'aviation (OCSAv)
-du 01.12.1999 (état au 01.01.2015)
+du 01.12.1999 (état au 01.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu la loi fédérale du 21 décembre 1948 sur l'aviation (LA) 1),
-sur proposition de la Direction des travaux publics, des transports et de
-l'énergie,
+sur proposition de la Direction des travaux publics, des transports et de l'énergie,
 arrête:
 Art. 1
 Objet
@@ -44,11 +43,10 @@ les demandes d'approbation des plans d'un nouvel aérodrome (art. 37d,
 les conceptions et les plans sectoriels de la Confédération.
 
 Art. 3
-2. Direction des travaux publics, des transports et de l'énergie
+2. Direction des travaux publics et des transports *
 1
-La Direction des travaux publics, des transports et de l'énergie est, sous
-réserve de la compétence du Conseil-exécutif en vertu du 2 e alinéa,
-compétente pour
+La Direction des travaux publics et des transports est, sous réserve de la
+compétence du Conseil-exécutif en vertu du 2e alinéa, compétente pour *
 a
 
 1)
@@ -84,30 +82,25 @@ e
 prendre position sur les concessions de routes (art. 28, 6 e al. LA) pour le
 trafic de lignes ouvert toute l'année,
 f
-prendre position sur les demandes de modification du règlement
-d'exploitation, qui induisent une augmentation sensible de l'exposition des
-riverains au bruit (art. 36d, 1er al. LA),
+prendre position sur les demandes de modification du règlement d'exploitation, qui induisent une augmentation sensible de l'exposition des riverains au bruit (art. 36d, 1er al. LA),
 g
 prendre position sur les règlements d'exploitation pour l'utilisation civile
 d'aérodromes militaires (art. 30, 3e al. de l'odonnance du Conseil fédéral
 du 23 novembre 1994 sur l'infrastructure aéronautique, OSIA 1)).
 2
 Le Conseil-exécutif peut, dans des cas importants, exercer les compétences
-de la Direction des travaux publics, des transports et de l'énergie au sens du
-1er alinéa, lettres c et f.
-b
+de la Direction des travaux publics et des transports au sens du 1 er alinéa,
+lettres c et f. *
+b*
 
 Art. 4
 
-3.Office des transports publics et de la coordination des
-transports *
+3.Office des transports publics et de la coordination des transports *
 1
-L'Office des transports publics et de la coordination des transports est
-compétent pour *
+L'Office des transports publics et de la coordination des transports est compétent pour *
 a
 
-prendre position sur toutes les autres affaires à propos desquelles le
-canton est consulté par la Confédération,
+prendre position sur toutes les autres affaires à propos desquelles le canton est consulté par la Confédération,
 b
 prendre toutes les autres mesures requises dans le cadre de l'exécution
 du droit fédéral sur l'aviation.
@@ -136,8 +129,7 @@ c
 d
 e
 
-procédures d'approbation des plans auxquelles est appliquée la
-procédure ordinaire;
+procédures d'approbation des plans auxquelles est appliquée la procédure ordinaire;
 demandes de concessions de routes pour le trafic de ligne ouvert toute
 l'année;
 routes aériennes et espaces aériens;
@@ -152,10 +144,9 @@ Prescriptions des communes
 Les communes sont autorisées, pour les aéronefs sans occupants dont le
 poids est inférieur à 30 kg, en particulier pour les modèles réduits d'aéronefs, à
 édicter des prescriptions visant à réduire les nuisances et le danger auquel
-personnes et biens sont exposés au sol (au sens de l'art. 2a, 2 e al. de
-l'ordonnance du Conseil fédéral du 14 novembre 1973 sur l'aviation, OSAv 1) et
-de l'art. 19 de l'ordonnance du DFTCE du 24 novembre 1994 sur les aéronefs
-de catégories spéciales, OACS2) ).
+personnes et biens sont exposés au sol (au sens de l'art. 2a, 2 e al. de l'ordonnance du Conseil fédéral du 14 novembre 1973 sur l'aviation, OSAv 1) et de
+l'art. 19 de l'ordonnance du DFTCE du 24 novembre 1994 sur les aéronefs de
+catégories spéciales, OACS2) ).
 Art. 7 *
 
 …
@@ -186,14 +177,13 @@ Schéma directeur
 Le Conseil-exécutif fixe dans un schéma directeur les principes de la politique
 bernoise en matière de transports aériens, en particulier pour l'aéroport de
 Berne-Belp, les champs d'aviation, les héliports, les terrains d'atterrissage de
-montagne et les appareils volants non motorisés (schéma directeur des
-transports aériens).
+montagne et les appareils volants non motorisés (schéma directeur des transports aériens).
 2
 
-La Direction des travaux publics, des transports et de l'énergie informe
-périodiquement le Conseil-exécutif sur la réalisation des mesures prévues au
-schéma directeur. Elle l'informe, à ce propos, de l'avis de la commission de
-l'aviation et s'explique à ce sujet.
+La Direction des travaux publics et des transports informe périodiquement le
+Conseil-exécutif sur la réalisation des mesures prévues au schéma directeur.
+Elle l'informe, à ce propos, de l'avis de la commission de l'aviation et s'explique
+à ce sujet. *
 Art. 10
 
 Commission de l'aviation
@@ -204,15 +194,14 @@ membres sur les questions de navigation aérienne intéressant le canton de
 Berne.
 2
 
-Elle conseille la Direction des travaux publics, des transports et de l'énergie
-pour la mise en œ..uvre et le développement du schéma directeur des
-transports aériens.
+Elle conseille la Direction des travaux publics et des transports pour la mise
+en œuvre et le développement du schéma directeur des travaux publics et des
+transports aériens. *
 3
 
 La Direction convoque la commission deux fois l'an. L'Office des transports
 publics et de la coordination des transports et, au besoin, d'autres services
-cantonaux donnent des informations sur les affaires en cours relatives à la
-navigation aérienne. *
+cantonaux donnent des informations sur les affaires en cours relatives à la navigation aérienne. *
 Art. 11
 2. Composition
 1
@@ -221,7 +210,7 @@ a
 b
 
 une personne de la commission de l'aéroport de Berne-Belp;
-deux à quatre personnes des organisations de défense de l'envronnement;
+deux à quatre personnes des organisations de défense de l'env-ronnement;
 c
 une personne des associations économiques cantonales;
 d
@@ -233,17 +222,15 @@ une personne du trafic aérien de ligne de l'aéroport de Berne-Belp;
 g
 une personne de l'aviation générale.
 2
-La Direction des travaux publics, des transports et de l'énergie préside la
-commission.
+La Direction des travaux publics et des transports préside la commission. *
+3
+
+Les membres de la commission sont nommés pour une législature par la Direction des travaux publics et des transports. *
 
 5
 
 768.1
 
-3
-
-Les membres de la commission sont nommés pour une législature par la
-Direction des travaux publics, des transports et de l'énergie.
 4
 
 L'Office des transports publics et de la coordination des transports se charge
@@ -254,14 +241,12 @@ Art. 12
 La commission invite en règle générale à ses séances une représentation de
 l'Office fédéral de l'aviation civile (OACI), de l'Office fédéral de l'environnement,
 des forêts et du paysage (OFEFP) ainsi que des services qui utilisent l'aéroport
-dans l'intérêt de la Confédération. Elle peut aussi, pour expliquer certaines
-affaires de la commission, y convier d'autres experts de la Confédération ou du
+dans l'intérêt de la Confédération. Elle peut aussi, pour expliquer certaines affaires de la commission, y convier d'autres experts de la Confédération ou du
 canton ainsi que des tiers.
 2
 
-Elle peut inviter d'autres tiers et personnes concernées pour faciliter
-l'information et la communication entre les intéressés et les participants de
-l'aviation bernoise.
+Elle peut inviter d'autres tiers et personnes concernées pour faciliter l'information et la communication entre les intéressés et les participants de l'aviation
+bernoise.
 Art. 13
 Abrogation de textes législatifs
 1
@@ -301,9 +286,16 @@ Décision
 29.10.2014
 29.10.2014
 29.10.2014
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.03.2000
 01.01.2011
 01.01.2015
@@ -311,6 +303,14 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 
 Elément
 
@@ -325,10 +325,26 @@ Art. 4 al. 1
 Art. 4 al. 2
 Art. 10 al. 3
 Art. 11 al. 4
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 1, b
+Art. 3 al. 2
+Art. 9 al. 2
+Art. 10 al. 2
+Art. 11 al. 2
+Art. 11 al. 3
 
 première version
 abrogé
 titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -341,6 +357,14 @@ modifié
 14-100
 14-100
 14-100
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
+20-065
 
 7
 
@@ -352,29 +376,52 @@ Elément
 Décision
 
 Texte législatif
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 1, b
+Art. 3 al. 2
 Art. 4
 Art. 4 al. 1
 Art. 4 al. 2
 Art. 7
+Art. 9 al. 2
+Art. 10 al. 2
 Art. 10 al. 3
+Art. 11 al. 2
+Art. 11 al. 3
 Art. 11 al. 4
 
 01.12.1999
+24.06.2020
+24.06.2020
+24.06.2020
+24.06.2020
 29.10.2014
 29.10.2014
 29.10.2014
 27.10.2010
+24.06.2020
+24.06.2020
 29.10.2014
+24.06.2020
+24.06.2020
 29.10.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.03.2000
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2015
 01.01.2015
 01.01.2015
 01.01.2011
+01.08.2020
+01.08.2020
 01.01.2015
+01.08.2020
+01.08.2020
 01.01.2015
 
 Modification
@@ -385,14 +432,30 @@ première version
 titre modifié
 modifié
 modifié
+modifié
+titre modifié
+modifié
+modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
 00-7
+20-065
+20-065
+20-065
+20-065
 14-100
 14-100
 14-100
 10-108
+20-065
+20-065
 14-100
+20-065
+20-065
 14-100
