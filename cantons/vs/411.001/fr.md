@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.001"
 title: "Verordnung betreffend das Gesetz über die Primarschule"
 lang: "fr"
-version: "2015-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/411.001/versions/1722/show_as_json"
+version: "2020-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/411.001/versions/2631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19621"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant la loi sur l'enseignement primaire
 
 (OLEP)
 
-du 11.02.2015 (état 01.08.2015)
+du 11.02.2015 (état 01.08.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -41,15 +41,15 @@ ordonne:[^1]
 
 ###### Art. 3 Principes
 
-<sup>1</sup> Le Service en charge de l'enseignement (ci-après: le Service) analyse les demandes d'organisation déposées par la direction et préavisées par l'inspecteur de la région scolaire concernée, selon les ressources nécessaires définies par le Conseil d'Etat.
+<sup>1</sup> Le Service en charge de l'enseignement (ci-après: le Service) analyse les demandes d'organisation déposées par la direction et préavisées par le conseiller pédagogique pour le domaine de l'enseignement spécialisé et l'inspecteur de la région scolaire concernée, selon les ressources nécessaires définies par le Conseil d'Etat. \*
 
-<sup>2</sup> Toute organisation, à savoir classe 1H à 2H, classe à degrés multiples ou autre classe (sauf classes d'adaptation), doit comporter au moins sept élèves durant toutes les demi-journées. Si cet effectif minimal n'est pas atteint, l'autorité locale étudie la possibilité de collaborer avec une commune ou un établissement voisin.
+<sup>2</sup> Toute organisation (sauf classes d'adaptation) doit comporter au moins sept élèves durant toutes les demi-journées. \*
 
 <sup>3</sup> Toute demande d'ouverture de classe sera décidée par le Service. Les critères suivants doivent être pris en compte:
 
 - a) les effectifs prévisibles sur les années futures;
 - b) les possibles regroupements;
-- c) l'attribution des périodes d'enseignement spécialisé;
+- c) \* l'attribution des périodes pour les mesures d'aide et d'enseignement spécialisé;
 - d) l'attribution de ressources complémentaires (périodes).
 
 <sup>4</sup> Un premier niveau de dotation prend en compte le nombre de classes reconnues et le nombre de périodes correspondant à la grille horaire de l'élève.
@@ -58,13 +58,13 @@ ordonne:[^1]
 
 <sup>6</sup> Un troisième niveau de dotation prend en compte les besoins du centre scolaire pour les mesures d'aide et d'enseignement spécialisé, ainsi que les activités artistiques.
 
-<sup>7</sup> Les situations particulières de classe (comportant un ou des élèves en situation de handicap, un fort pourcentage d'élèves allophones, classes à degrés multiples ou à très faible effectif) sont analysées par le service.
+<sup>7</sup> Les situations particulières de classe (comportant un ou des élèves ayant des besoins particuliers, un fort pourcentage d'élèves allophones, classes à degrés multiples ou à très faible effectif) sont analysées par le Service. \*
 
 <sup>8</sup> Si l'évolution des effectifs nécessite la fermeture de deux classes ou plus la même année dans la même commune, le Service en analyse les incidences sur l'emploi. Il peut décider des fermetures échelonnées dans le temps.
 
 ###### Art. 4 Normes d'organisation
 
-<sup>1</sup> Le Conseil d'Etat décide les normes d'organisation, à savoir le nombre de classes par rapport au nombre d'élèves et la moyenne d'élèves par classe.
+<sup>1</sup> Le Conseil d'Etat fixe les normes d'organisation, à savoir le nombre de classes ou de groupes-classe par rapport au nombre d'élèves et la moyenne d'élèves par classe. \*
 
 # 3 Organisation de la semaine
 
@@ -78,7 +78,7 @@ ordonne:[^1]
 
 <sup>1</sup> En 1H, la scolarisation est organisée à mi-temps. Une répartition équilibrée doit être effective sur l'ensemble de la semaine.
 
-<sup>2</sup> La semaine scolaire se déroule au minimum sur quatre demi-journées pour les 1H et, au minimum sur huit demi-journées pour les 2H.
+<sup>2</sup> La semaine scolaire se déroule au minimum sur quatre demi-journées pour les 1H et, au minimum sur sept demi-journées pour les 2H. \*
 
 <sup>3</sup> Le Département peut accorder des dérogations, notamment pour une organisation en horaires blocs.
 
@@ -86,9 +86,7 @@ ordonne:[^1]
 
 <sup>5</sup> En principe, cette organisation doit être mise en place pour trois années consécutives au moins.
 
-###### Art. 7 Horaire alterné - Degrés 3H et 4H
-
-<sup>1</sup> Selon le profil de la classe, l'horaire alterné est possible pour un effectif de dix-huit élèves et plus ou pour des classes à deux degrés et plus. La direction soumet sa requête à l'inspecteur. Le Service décide.
+###### Art. 7 \* …
 
 ###### Art. 8 Cycle 2 - Degrés 5H à 8H
 
@@ -98,9 +96,9 @@ ordonne:[^1]
 
 <sup>1</sup> L'accueil des élèves s'effectue avant le début des périodes d'enseignement.
 
-<sup>2</sup> Si la durée de la demi-journée est égale ou supérieure à trois périodes, la récréation est obligatoire et se déroule si possible à l'extérieur du bâtiment scolaire dans des espaces prévus à cet effet et répondant aux besoins des élèves.
+<sup>2</sup> Si la durée de la demi-journée est égale ou supérieure à trois périodes, la récréation est obligatoire, voire une pause dans certaines situations, et se déroule si possible à l'extérieur du bâtiment scolaire dans des espaces prévus à cet effet et répondant aux besoins des élèves. \*
 
-<sup>3</sup> Sa durée est fixée en fonction des spécificités locales, mais est au minimum de 15 minutes.
+<sup>3</sup> La durée de la récréation est fixée en fonction des spécificités locales, mais est au minimum de 15 minutes. \*
 
 ###### Art. 10 Journée à horaire continu
 
@@ -118,12 +116,12 @@ ordonne:[^1]
 
 <sup>1</sup> Les élèves sont scolarisés selon le nombre de périodes hebdomadaires suivant:
 
-- a) 12 périodes pour les élèves de 1H;
+- a) \* 16 périodes pour les élèves de 1H;
 - b) 24 périodes pour les élèves de 2H;
 - c) 28 périodes pour les élèves de 3H et 4H;
 - d) 32 périodes pour les élèves de 5H à 8H.
 
-<sup>2</sup> Dans les situations particulières, les classes de 1H et 2H peuvent être organisées selon un nombre différent de périodes. Un total de 36 périodes doit être respecté sur les deux ans. La décision sur l'organisation incombe au Service.
+<sup>2</sup> Dans les situations particulières, les classes de 1H et 2H peuvent être organisées selon un nombre différent de périodes. Un total de 40 périodes doit être respecté sur les deux ans. La décision sur l'organisation incombe au Service. \*
 
 # 5 Activités particulières
 
@@ -139,15 +137,17 @@ ordonne:[^1]
 
 <sup>1</sup> Le Département élabore un cahier des charges relatif au titulariat.
 
-<sup>2</sup> Le titulaire doit dispenser plus de 50 pour cent d'activité dans sa classe. Les cas particuliers font l'objet d'une décision du Département.
+<sup>2</sup> Le titulaire doit dispenser plus de 50 pour cent d'activité à sa classe. Les cas particuliers font l'objet d'une décision de l'inspecteur. \*
 
 <sup>3</sup> Le titulaire garde l'entière responsabilité de l'ensemble des élèves de sa classe, également lors d'interventions pour le soutien et l'appui pédagogique, les stages en responsabilité pour les étudiants (HEP) ou d'autres formes d'aide, selon les cadres pédagogiques et organisationnels définis par le Département.
 
 <sup>4</sup> Pour l'ensemble des tâches émargeant du cahier des charges ordinaire de tout enseignant, le titulaire désigné est défrayé d'un montant annuel de 1'440 francs correspondant à une demi-période d'enseignement (Fr. 5'910.65 / 32 x 0.5 x 130% =Fr. 120.05 par mois / Fr. 120.05 X 12 = Fr. 1'440.60 par année).
 
+<sup>5</sup> Le remplaçant du titulaire peut recevoir ledit défraiement dès la 20e semaine, soit 1/38e pour chaque semaine supplémentaire. \*
+
 ###### Art. 15 Duo pédagogique et autres intervenants
 
-<sup>1</sup> Les enseignants formant un duo pédagogique collaborent étroitement. La décision incombe au directeur.
+<sup>1</sup> Les enseignants formant un duo pédagogique collaborent étroitement. La décision incombe au directeur dans le respect des directives du département en la matière. \*
 
 <sup>2</sup> La répartition des disciplines se fait dans le respect des principes pédagogiques favorisant une cohérence didactique.
 
@@ -188,19 +188,19 @@ ordonne:[^1]
 
 ###### Art. 20 Médiation scolaire
 
-<sup>1</sup> Le concept cantonal de pédagogie spécialisée concernant la médiation scolaire règlent notamment le recrutement, la sélection, la formation, la coordination, le cahier des charges des médiateurs scolaires et les rapports qu'ils doivent produire.
+<sup>1</sup> Les directives concernant la médiation scolaire règlent notamment le recrutement, la sélection, la formation, la coordination, le cahier des charges des médiateurs scolaires et les rapports qu'ils doivent produire. \*
 
 # 8 Etudes dirigées, études surveillées et tâches à domicile
 
 ###### Art. 21 Etudes dirigées
 
-<sup>1</sup> Les élèves du cycle 2 qui ont besoin d'une aide particulière dans l'exécution des tâches à domicile peuvent être admis aux études dirigées.
+<sup>1</sup> Les élèves du cycle 2 qui ont besoin d'une aide particulière peuvent être admis aux études dirigées. Dans des cas particuliers, la direction peut autoriser un élève de 4H à suivre une étude dirigée. \*
 
 <sup>2</sup> Ces études sont organisées par les directions, hors de la grille horaire de l'élève.
 
 <sup>3</sup> Sur la base du nombre d'élèves du cycle 2 et après reconnaissance et validation des besoins effectifs, le Département alloue une enveloppe globale de périodes hebdomadaires pour l'organisation d'études dirigées selon une organisation présentée par la direction et validée par l'inspecteur. La demande peut être déposée avant ou pendant l'année scolaire. En principe, les études ne regroupent pas plus de dix élèves. La durée de ces études est limitée dans le temps et peut être renouvelée.
 
-<sup>4</sup> Les périodes d'études dirigées allouées à un enseignant, en principe titulaire d'un diplôme permettant d'exercer son activité au cycle 2, sont inscrites à son état nominatif.
+<sup>4</sup> Les périodes d'études dirigées allouées à un enseignant sont inscrites à son état nominatif. \*
 
 <sup>5</sup> Sous la responsabilité du directeur et selon les besoins pédagogiques avérés, les périodes non utilisées dans les premières ou dernières semaines sont compensées intégralement.
 
@@ -232,18 +232,29 @@ ordonne:[^1]
 
 <sup>1</sup> L'enseignement à domicile est strictement réservé à des situations particulières, notamment la maladie et le suivi thérapeutique.
 
+<sup>2</sup> Des directives du département concernant la scolarisation à domicile fixent les conditions. \*
+
 # 10 Participation financière
 
-###### Art. 27 Scolarisation hors école de domicile et participation financière
+###### Art. 27 \* …
 
-<sup>1</sup> La scolarisation ordinaire hors domicile n'est possible, durant l'école obligatoire, que pour les motifs suivants:
+###### Art. 27a \* Scolarisation hors école de domicile - Principes
 
-- a) contraintes géographiques;
-- b) fréquentation d'une école enseignant dans l'autre langue officielle du canton.
+<sup>1</sup> L'élève fréquente l'école publique de sa commune de domicile. Toutefois, avec l'accord du service, les communes peuvent conclure entre elles des accords dérogeant à cette règle.
 
-<sup>2</sup> Pour des raisons de contraintes géographiques ou dans la zone limitrophe des deux parties linguistiques du canton, l'inspecteur peut, sur demande des représentants légaux de l'élève et avec l'accord des communes, désigner le lieu de scolarisation. Une décision du Conseil d'Etat fixe le montant de la contribution de la commune de domicile à la commune de scolarisation. Les représentants légaux peuvent être appelés à contribution à hauteur de 400 francs maximum par année scolaire. Cette participation est versée à la commune du lieu de scolarisation. Tous les autres frais (déplacement, repas et études surveillées) sont à la charge des représentants légaux.
+<sup>2</sup> Le Service traite toute demande de scolarisation hors lieu de domicile, sur préavis de l'inspecteur scolaire, qui demande le préavis aux communes concernées et entend les parents.
 
-<sup>3</sup> Pour développer ou maintenir au plan scolaire la capacité bilingue d'un enfant, les représentants légaux d'un élève peuvent déposer une requête auprès de l'inspecteur. Avec l'accord des communes, l'inspecteur peut, dans la partie francophone du canton autoriser l'élève à être scolarisé à l'école allemande la plus proche de son lieu de domicile; et inversement dans la partie germanophone. Une décision du Conseil d'Etat fixe le montant de la contribution de la commune de domicile à la commune de scolarisation. Les représentants légaux peuvent être appelés à contribution à hauteur de 400 francs maximum par année scolaire. Cette participation est versée à la commune du lieu de scolarisation. Tous les autres frais (déplacement, repas et études surveillées) sont à la charge des représentants légaux.
+<sup>3</sup> En cas de changement de domicile en cours d’année scolaire, l’inspecteur scolaire peut autoriser l’élève à terminer l'année scolaire dans la classe dans laquelle il l'a commencée.
+
+<sup>4</sup> La fréquentation d'une école située dans un autre canton ainsi que l'accueil d'élèves issus d'autres cantons sont réglés par conventions intercantonales.
+
+<sup>5</sup> Le Département édicte des directives relatives en la matière.
+
+###### Art. 27b \* Scolarisation hors école de domicile - Financement
+
+<sup>1</sup> La commune de scolarisation a le droit d'exiger de la commune de domicile de l’élève externe une contribution financière, par année scolaire, de 2'400 francs pour les degrés primaires et 4'000 francs pour le secondaire du premier degré.
+
+<sup>2</sup> Les représentants légaux qui sollicitent un changement de lieu de scolarisation assument l'organisation et le financement du transport de leur enfant. Lorsque le changement de lieu de scolarisation est imposé, les frais de transport sont à la charge de la commune de domicile de l'élève.
 
 # 11 Divers
 
@@ -286,11 +297,53 @@ RCV BO/Abl. 8/2015
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 11.02.2015 | 01.08.2015 | Acte législatif | première version | BO/Abl. 8/2015 |
+| 04.03.2020 | 01.08.2020 | Art. 3 al. 1 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 3 al. 2 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 3 al. 3, c) | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 3 al. 7 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 4 al. 1 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 6 al. 2 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 7 | abrogé | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 9 al. 2 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 9 al. 3 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 12 al. 1, a) | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 12 al. 2 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 14 al. 2 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 14 al. 5 | introduit | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 15 al. 1 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 20 al. 1 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 21 al. 1 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 21 al. 4 | modifié | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 26 al. 2 | introduit | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 27 | abrogé | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 27a | introduit | RO/AGS 2020-025 |
+| 04.03.2020 | 01.08.2020 | Art. 27b | introduit | RO/AGS 2020-025 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 11.02.2015 | 01.08.2015 | première version | BO/Abl. 8/2015 |
+| Art. 3 al. 1 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 3 al. 2 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 3 al. 3, c) | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 3 al. 7 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 4 al. 1 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 6 al. 2 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 7 | 04.03.2020 | 01.08.2020 | abrogé | RO/AGS 2020-025 |
+| Art. 9 al. 2 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 9 al. 3 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 12 al. 1, a) | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 12 al. 2 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 14 al. 2 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 14 al. 5 | 04.03.2020 | 01.08.2020 | introduit | RO/AGS 2020-025 |
+| Art. 15 al. 1 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 20 al. 1 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 21 al. 1 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 21 al. 4 | 04.03.2020 | 01.08.2020 | modifié | RO/AGS 2020-025 |
+| Art. 26 al. 2 | 04.03.2020 | 01.08.2020 | introduit | RO/AGS 2020-025 |
+| Art. 27 | 04.03.2020 | 01.08.2020 | abrogé | RO/AGS 2020-025 |
+| Art. 27a | 04.03.2020 | 01.08.2020 | introduit | RO/AGS 2020-025 |
+| Art. 27b | 04.03.2020 | 01.08.2020 | introduit | RO/AGS 2020-025 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction concerne indifféremment l'homme ou la femme.
