@@ -4,8 +4,8 @@ sr: "814.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/404"
 title: "Verordnung vom 5. Juni 2020 über Erleichterungen im Umweltrecht im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Umweltrecht)"
 lang: "de"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-404-20200615-de-pdf-a.pdf"
+version: "2020-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-404-20200801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Erleichterungen im Umweltrecht
 im Zusammenhang mit dem Coronavirus (Covid-19)
 (Covid-19-Verordnung Umweltrecht)
-vom 5. Juni 2020 (Stand am 15. Juni 2020)
+vom 5. Juni 2020 (Stand am 1. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstabe a und 38 des Chemikaliengesetzes
@@ -98,13 +98,7 @@ nicht ausbezahlt.
 
 VOC-haltigen Stoffen, die in Desinfektionsmitteln der Zolltarifnummern 3003.9000
 und 3004.9000 enthalten sind.
-Art. 5
-
-Dampfdruck bei Motorenbenzin
-
-Der Höchstwert von 60 kPa für den Dampfdruck bei Motorenbenzin gemäss Anhang
-5 Ziffer 5 Absatz 1 der Luftreinhalte-Verordnung vom 16. Dezember 19856 wird
-nicht angewendet.
+Art. 56
 Art. 6
 
 Fristverlängerung für die Verwendung von Thermopapier mit
@@ -113,20 +107,7 @@ Bisphenolen
 Das Verbot der Verwendung von Thermopapier mit Bisphenol A (CAS-Nr. 80-05-7)
 oder Bisphenol S (CAS-Nr. 80-09-1) mit einem Massengehalt von 0,02 Prozent oder
 mehr gemäss Anhang 1.10 Ziffer 1 Absatz 3 Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20057 wird bis zum 15. Dezember 2020 nicht angewendet.
-
-6
-7
-
-2
-
-SR 814.318.142.1
-SR 814.81
-
-Covid-19-Verordnung Umweltrecht
-
 Art. 7
-
-814.203
 
 Inkrafttreten und Geltungsdauer
 
@@ -143,10 +124,10 @@ Kraft und gilt bis zum 15. Dezember 2020.
 
 4 Artikel 6 tritt rückwirkend auf den 1. Juni 2020 in Kraft.
 
-3
+6
+7
 
-814.203
+2
 
-4
-
-Schutz des ökologischen Gleichgewichts
+Siehe Art. 7 Abs. 3.
+SR 814.81
