@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2017-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/822d/versions/3078/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/822d/versions/3618/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11690"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tarifreglement<br>für die Luzerner Psychiatrie
 
-vom 18.01.2008 (Stand 01.07.2017)
+vom 18.01.2008 (Stand 01.08.2020)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
@@ -92,7 +92,7 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 ###### § 7 Urlaub
 
-<sup>1</sup> Für den Tag, an dem der Patient oder die Patientin seinen oder ihren Urlaub antritt oder beendet, wird eine Tagespauschale verrechnet.
+<sup>1</sup> … \*
 
 <sup>2</sup> Nimmt der Patient oder die Patientin während des Klinikaufenthalts Urlaub, ohne dies zuvor mit der zuständigen Stelle abgeklärt zu haben, kann eine Pauschale in Rechnung gestellt werden.
 
@@ -112,7 +112,9 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 <sup>1</sup> Die Verwaltung stellt nach Austritt des Patienten oder der Patientin Rechnung.
 
-<sup>2</sup> Für Aufenthalte, die länger als 30 Tage dauern, kann eine Zwischenrechnung gestellt werden.
+<sup>1<sup>bis</sup></sup> Es gelten jeweils die Abrechnungsregeln und Preise des Kalenderjahres, in dem der Austritt erfolgt ist. \*
+
+<sup>2</sup> Für Aufenthalte, die länger als 30 Tage dauern und nicht unter die Tarpsy-Abrechnungsregeln fallen, kann eine Zwischenrechnung gestellt werden. \*
 
 <sup>3</sup> Rechnungen sind innert 30 Tagen zu beanstanden.
 
@@ -136,22 +138,22 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 ###### § 14 Tagespauschalen
 
-<sup>1</sup> Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen: \*
+<sup>1</sup> Für Selbstzahler und Selbstzahlerinnen der allgemeinen Abteilung gelten folgende Tagespauschalen (Baserate gemäss Abrechnungsmodell Tarpsy): \*
 
 - a. \* Wohnsitz in der Schweiz
   -  Akutpsychiatrie
-  -  spezialisierte psychiatrische Langzeitbehandlung
-  -  Übergangsheim Berghof
+  -  …
+  -  …
   -  Kinder- und Jugendpsychiatrie (ohne Schulgeld)
 - b. Wohnsitz im Ausland
   -  Akutpsychiatrie
-  -  spezialisierte psychiatrische Langzeitbehandlung
-  -  Übergangsheim Berghof
+  -  …
+  -  …
   -  Kinder- und Jugendpsychiatrie (ohne Schulgeld)
 
 <sup>2</sup> Mit den Tagespauschalen gemäss Absatz 1 sind die Kosten für Verpflegung und Unterkunft, Krankenpflege, ärztliche Behandlung sowie diagnostische und therapeutische Leistungen abgegolten.
 
-<sup>3</sup> Bei einer spezialisierten psychiatrischen Langzeitbehandlung wird dem Patienten oder der Patientin der Tarif gemäss Absatz 1 abzüglich der von den Versicherern und der vom zuständigen Kanton bezahlten Beiträge in Rechnung gestellt. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
 
@@ -184,6 +186,8 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 <sup>4</sup> Wird der grundversicherte Patient oder die grundversicherte Patientin auf eigenes Begehren auf der Privatabteilung behandelt, werden die Tarife und Preise für Privatpatientinnen und -patienten in Rechnung gestellt.
 
+<sup>5</sup> Bei Wegfall der Spitalbedürftigkeit ist eine Verlegung in eine Pflegeeinrichtung vorzunehmen. Die Differenz zwischen der entsprechenden Taxe gemäss Tarifreglement und den von den Versicherern übernommenen Leistungen gehen zu Lasten der Patientinnen und Patienten, sofern nicht eine andere Finanzierung zur Anwendung kommt. \*
+
 ## 2.3 Für UV-, MV- und IV-Patientinnen und Patienten
 
 ###### § 18 Anwendbare Taxen
@@ -204,12 +208,12 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 ###### § 20 Tagespauschalen
 
-<sup>1</sup> Für Patientinnen und Patienten der Halbprivat- und Privatabteilung gelten folgende Tagespauschalen: \*
+<sup>1</sup> Für Patientinnen und Patienten der Halbprivat- und Privatabteilung werden zu den nach den Tarpsy-Abrechnungsregeln berechneten Tagespauschalen folgende Zuschläge pro Aufenthaltstag verrechnet: \*
 
-- a. Wohnsitz in der Schweiz
-  -  stationäre Patientinnen und Patienten: Fr. 810.– Halbprivatabteilung, Fr. 935.– Privatabteilung
-  -  Tages- und Nachtpatientinnen und -patienten: Fr. 490.– Halbprivatabteilung, Fr. 560.– Privatabteilung
-- b. Wohnsitz im Ausland: Fr. 1010.– Halbprivatabteilung, Fr. 1135.– Privatabteilung
+- a. \* Wohnsitz in der Schweiz: Fr. 130.– Halbprivatabteilung, Fr. 250.– Privatabteilung
+  -  …
+  -  …
+- b. \* Wohnsitz im Ausland: Fr. 200.– Halbprivatabteilung, Fr. 320.– Privatabteilung
 
 <sup>2</sup> Die ärztlichen Leistungen sind in den Tagespauschalen gemäss Absatz 1 enthalten.
 
@@ -267,7 +271,10 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 ###### § 27 \* Leistungen der Tageskliniken
 
-<sup>1</sup> Für Leistungen der Tageskliniken im Kanton Luzern gilt eine Tagespauschale von Fr. 385.–. \*
+<sup>1</sup> Für Leistungen der Tageskliniken gelten folgende Tagespauschalen: \*
+
+- a. \* Erwachsenenpsychiatrie: Fr. 385.–
+- b. \* Kinder- und Jugendpsychiatrie: Fr. 682.–
 
 ###### § 27a \* Leistungen der gemeindeintegrierten Akutpsychiatrie
 
@@ -287,20 +294,49 @@ G 2008 64
 |---|---|---|---|---|
 | Erlass | 18.01.2008 | 01.02.2008 | Erstfassung | G 2008 64 |
 | Ingress | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
+| § 5 Abs. 2, a., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, a., 2. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, b., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, b., 2. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, c., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 5 Abs. 2, c., 2. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 7 Abs. 1 | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 11 Abs. 1<sup>bis</sup> | 25.06.2020 | 01.08.2020 | eingefügt | G 2020-049 |
+| § 11 Abs. 2 | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 | § 14 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+| § 14 Abs. 1 | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 | § 14 Abs. 1, a. | 21.11.2013 | 01.01.2014 | geändert | G 2014 595 |
+| § 14 Abs. 1, a., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 14 Abs. 1, a., 2. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 14 Abs. 1, a., 3. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 14 Abs. 1, a., 4. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 14 Abs. 1, b., 1. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 14 Abs. 1, b., 2. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 14 Abs. 1, b., 3. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 14 Abs. 1, b., 4. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 | § 14 Abs. 3 | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 404 |
+| § 14 Abs. 3 | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
 | § 17 Abs. 1 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
 | § 17 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
+| § 17 Abs. 5 | 25.06.2020 | 01.08.2020 | eingefügt | G 2020-049 |
 | § 20 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+| § 20 Abs. 1 | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 20 Abs. 1, a. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 20 Abs. 1, a., 1. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 20 Abs. 1, a., 2. | 25.06.2020 | 01.08.2020 | aufgehoben | G 2020-049 |
+| § 20 Abs. 1, b. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 | § 24 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
 | § 24 Abs. 1, a. | 17.12.2015 | 01.01.2016 | geändert | G 2015 376 |
+| § 24 Abs. 1, a. | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
 | § 26 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 \| G 2012 12 |
 | § 26 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
 | § 26 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
 | § 26 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
 | § 27 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
 | § 27 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
+| § 27 Abs. 1 | 25.06.2020 | 01.08.2020 | geändert | G 2020-049 |
+| § 27 Abs. 1, a. | 25.06.2020 | 01.08.2020 | eingefügt | G 2020-049 |
+| § 27 Abs. 1, b. | 25.06.2020 | 01.08.2020 | eingefügt | G 2020-049 |
 | § 27a | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 404 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -324,6 +360,35 @@ G 2008 64
 | 18.05.2017 | 01.07.2017 | § 26 Abs. 1 | geändert | G 2017-066 |
 | 18.05.2017 | 01.07.2017 | § 26 Abs. 2 | geändert | G 2017-066 |
 | 18.05.2017 | 01.07.2017 | § 27 Abs. 1 | geändert | G 2017-066 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, a., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, a., 2. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, b., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, b., 2. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, c., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 5 Abs. 2, c., 2. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 7 Abs. 1 | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 11 Abs. 1<sup>bis</sup> | eingefügt | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 11 Abs. 2 | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1 | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, a., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, a., 2. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, a., 3. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, a., 4. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, b., 1. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, b., 2. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, b., 3. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 1, b., 4. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 14 Abs. 3 | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 17 Abs. 5 | eingefügt | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1 | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1, a. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1, a., 1. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1, a., 2. | aufgehoben | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 20 Abs. 1, b. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 24 Abs. 1, a. | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 27 Abs. 1 | geändert | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 27 Abs. 1, a. | eingefügt | G 2020-049 |
+| 25.06.2020 | 01.08.2020 | § 27 Abs. 1, b. | eingefügt | G 2020-049 |
 
 [^1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 832.10
