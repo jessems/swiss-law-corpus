@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "215.110"
-title: "Aufnahmereglement der Mittelschule"
+title: "Aufnahmereglement der Mittelschulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/2173/show_as_json"
+version: "2020-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.110/versions/2989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17024"
 format: "lexwork"
 ---
 
 215.110
 
-Aufnahmereglement der Mittelschule
+Aufnahmereglement der Mittelschulen\*
 
-vom 25.06.2011 (Stand 01.08.2016)
+vom 25.06.2011 (Stand 01.08.2020)
 
 Der Erziehungsrat des Kantons St.Gallen
 
@@ -112,8 +112,8 @@ als Reglement:[^2]
 
 <sup>1</sup> Den Aufnahmeprüfungskommissionen gehören an:
 
-- a) vom Erziehungsrat gewählte Mittelschul- und Sekundarlehrpersonen;[^3]
-- b) vom Amt für Berufsbildung gewählte Berufsmaturitätslehrpersonen.
+- a)\* vom Bildungsrat gewählte Mittelschul- und Sekundarlehrpersonen;[^3]
+- b)\* von der Fachkommission Berufsmaturität gewählte Berufsmaturitätslehrpersonen.
 
 ###### Art. 11 b) Aufgaben
 
@@ -165,6 +165,15 @@ als Reglement:[^2]
 
 <sup>3</sup> Vor der Prüfung wird auf diese Bestimmung aufmerksam gemacht.
 
+###### Art. 16a\* Prüfungsversäumnis
+
+<sup>1</sup> Bei Prüfungsversäumnis hat Anspruch auf Nachprüfung, wer:
+
+- a) ein ärztliches Zeugnis vorweist und
+- b) die Schulleitung vor der Prüfung über die Abwesenheit informiert.
+
+<sup>2</sup> Sind die Voraussetzungen nach Abs. 1 dieser Bestimmung nicht erfüllt, gilt die nicht absolvierte Aufnahmeprüfung als nicht bestanden.
+
 ## (2.4.) 4. Prüfungsresultat
 
 ###### Art. 17 Noten a) im Allgemeinen
@@ -186,7 +195,7 @@ als Reglement:[^2]
 
 <sup>1</sup> Die Prüfungskonferenz beschliesst über den Prüfungserfolg, soweit dieser Erlass nichts anderes bestimmt. Ihr gehören an:
 
-- a) zwei vom Erziehungsrat aus seiner Mitte bestimmte Mitglieder als Präsidentin oder Präsident und Vizepräsidentin oder Vizepräsident;
+- a)\* zwei vom Bildungsrat aus seiner Mitte bestimmte Mitglieder als Präsidentin oder Präsident und Vizepräsidentin oder Vizepräsident;
 - b) die Rektorin oder der Rektor;
 - c) ein weiteres Mitglied der Schulleitung;
 - d) die prüfenden Lehrpersonen.
@@ -216,7 +225,7 @@ als Reglement:[^2]
 
 ###### Art. 23 b) Wirtschaftsmittelschule, Informatikmittelschule und Fachmittelschule\*
 
-<sup>1</sup> In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule aufgenommen werden können Bewerberinnen und Bewerber, die eine Prüfungspunktzahl von wenigstens 15 erreicht haben. Für die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen des Eignungstests nach Art. 9a dieses Erlasses vorbehalten.\*
+<sup>1</sup> In die Wirtschaftsmittelschule, die Informatikmittelschule oder die Fachmittelschule aufgenommen werden können Bewerberinnen und Bewerber, die mit der Prüfungsanmeldung einen Eignungsbericht der zuletzt besuchten Schule nach Art. 14 dieses Erlasses eingereicht und eine Prüfungspunktzahl von wenigstens 15 erreicht haben. Für die Aufnahme in die Informatikmittelschule bleibt das zusätzliche Bestehen des Eignungstests nach Art. 9a dieses Erlasses vorbehalten.\*
 
 - a)\* …
 - b)\* …
@@ -232,6 +241,8 @@ als Reglement:[^2]
 <sup>1</sup> Die Resultate werden der zuletzt besuchten Schule abgegeben.
 
 <sup>2</sup> Die Lehrpersonen der zuletzt besuchten Schule können in die Prüfungsarbeiten ihrer Schülerinnen und Schüler Einsicht nehmen.
+
+<sup>3</sup> Den Lehrpersonen der zuletzt besuchten Schule kann mitgeteilt werden, ob ihre Schülerinnen und Schüler die Probezeit bestanden haben.\*
 
 ## (2.5.) 5. Probezeit und Wiederholung der Prüfung
 
@@ -334,6 +345,7 @@ nGS 46–104
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–104 | 25.06.2011 | 01.08.2011 |
+| Erlasstitel | geändert | 2020-041 | 18.03.2020 | 01.08.2020 |
 | Art. 1, Abs. 1, a) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 1, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 3 | geändert | 47–71 | 15.02.2012 | *keine Angabe* |
@@ -342,18 +354,24 @@ nGS 46–104
 | Art. 4, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 5, Abs. 1, b) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 9a | eingefügt | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 10, Abs. 1, a) | geändert | 2020-041 | 18.03.2020 | 01.08.2020 |
+| Art. 10, Abs. 1, b) | geändert | 2020-041 | 18.03.2020 | 01.08.2020 |
 | Art. 12, Abs. 2, c) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 12, Abs. 2, e) | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 12, Abs. 2, f) | eingefügt | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 12, Abs. 3 | eingefügt | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 16a | eingefügt | 2020-041 | 18.03.2020 | 01.08.2020 |
 | Art. 19 | geändert | 47–71 | 15.02.2012 | *keine Angabe* |
+| Art. 19, Abs. 1, a) | geändert | 2020-041 | 18.03.2020 | 01.08.2020 |
 | Art. 21, Abs. 1 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 21, Abs. 2 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 23 | Artikeltitel geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 23, Abs. 1 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 23, Abs. 1 | geändert | 2020-041 | 18.03.2020 | 01.08.2020 |
 | Art. 23, Abs. 1, a) | aufgehoben | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 23, Abs. 1, b) | aufgehoben | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Art. 23, Abs. 2 | aufgehoben | 2017-003 | 17.10.2016 | 01.08.2016 |
+| Art. 25, Abs. 3 | eingefügt | 2020-041 | 18.03.2020 | 01.08.2020 |
 | Art. 28, Abs. 1 | geändert | 2017-003 | 17.10.2016 | 01.08.2016 |
 | Gliederungstitel 2.6. | geändert | 2014-048 | 14.03.2014 | 01.04.2014 |
 | Art. 28a | eingefügt | 2014-048 | 14.03.2014 | 01.04.2014 |
@@ -396,6 +414,13 @@ nGS 46–104
 | 17.10.2016 | 01.08.2016 | Art. 23, Abs. 2 | aufgehoben | 2017-003 |
 | 17.10.2016 | 01.08.2016 | Art. 28, Abs. 1 | geändert | 2017-003 |
 | 17.10.2016 | 01.08.2016 | Art. 31, Abs. 2 | geändert | 2017-003 |
+| 18.03.2020 | 01.08.2020 | Erlasstitel | geändert | 2020-041 |
+| 18.03.2020 | 01.08.2020 | Art. 10, Abs. 1, a) | geändert | 2020-041 |
+| 18.03.2020 | 01.08.2020 | Art. 10, Abs. 1, b) | geändert | 2020-041 |
+| 18.03.2020 | 01.08.2020 | Art. 16a | eingefügt | 2020-041 |
+| 18.03.2020 | 01.08.2020 | Art. 19, Abs. 1, a) | geändert | 2020-041 |
+| 18.03.2020 | 01.08.2020 | Art. 23, Abs. 1 | geändert | 2020-041 |
+| 18.03.2020 | 01.08.2020 | Art. 25, Abs. 3 | eingefügt | 2020-041 |
 
 [^1]: sGS 215.1.
 [^2]: Veröffentlicht im Amtlichen Schulblatt am 15. Oktober 2011, Nr. 10, und im Amtsblatt am 3. Oktober 2011, ABl 2011, 2513; in Vollzug ab 1. August 2011.
