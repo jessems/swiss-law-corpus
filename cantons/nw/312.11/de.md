@@ -3,2459 +3,1646 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181214/de"
+version: "2020-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/312.11/versions/1073/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
-format: "pdf"
+format: "lexwork"
 ---
 
 312.11
-Vollzugsverordnung
-zum Gesetz über die Volksschule
-(Volksschulverordnung, VSV)24
-vom 01. Juli 20031
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 76 des Gesetzes vom 17. April 2002 über die Volksschule
-(Volksschulgesetz, VSG)2 und von Art. 26 des Gesetzes vom 17. April
-2002 über das Bildungswesen (Bildungsgesetz, BiG)3,
-bes c h l ies s t:
+Vollzugsverordnung<br>zum Gesetz über die Volksschule \*
 
-I.
-§1
+(Volksschulverordnung, VSV)
 
-ALLGEMEINE BESTIMMUNGEN
-Gegenstand24
+vom 01.07.2003 (Stand 01.08.2020)
 
-Diese Verordnung regelt die Führung und Organisation der Volksschule.
-§2
+Der Regierungsrat von Nidwalden,
 
-Elternbeiträge
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 76 des Gesetzes vom 17. April 2002 über die Volksschule (Volksschulgesetz, VSG)[^1] und von Art. 26 des Gesetzes vom 17. April 2002 über das Bildungswesen (Bildungsgesetz, BiG)[^2],
 
-1 Elternbeiträge je Schülerin beziehungsweise je Schüler können einverlangt werden:
-1.31 für die Verpflegung im Rahmen des Fachs Wirtschaft, Arbeit, Haushalt höchstens Fr. 160.- je Schuljahr;
-2. für die Verpflegung anlässlich von Exkursionen, Schulreisen und
-Schulverlegungen höchstens Fr. 10.- pro Tag;
-3. für übrige Kosten je Schuljahr insgesamt höchstens Fr. 100.- auf der
-Kindergarten- beziehungsweise Primarschulstufe und Fr. 200.- an
-der Orientierungsschule.
-2 Höhere Beiträge können nur im Einvernehmen mit den Eltern erhoben
-werden.
+beschliesst:
 
-§3
+# 1 Allgemeine Bestimmungen
 
-Entschädigungspflicht
+###### § 1 \* Gegenstand
 
-Die Eltern sind für die mutwillige Beschädigung oder den Verlust von
-Lehrmitteln und Schulmaterial entschädigungspflichtig.
-Stand: 15. Januar 2020
+<sup>1</sup> Diese Verordnung regelt die Führung und Organisation der Volksschule.
 
-1
+###### § 2 Elternbeiträge
 
-312.11
-§4
+<sup>1</sup> Elternbeiträge je Schülerin beziehungsweise je Schüler können einverlangt werden:
 
-Volksschulverordnung, VSV
+- 1. \* für die Verpflegung im Rahmen des Fachs Wirtschaft, Arbeit, Haushalt höchstens Fr. 160.– je Schuljahr;
+- 2. für die Verpflegung anlässlich von Exkursionen, Schulreisen und Schulverlegungen höchstens Fr. 10.– pro Tag;
+- 3. für übrige Kosten je Schuljahr insgesamt höchstens Fr. 100.– auf der Kindergarten- beziehungsweise Primarschulstufe und Fr. 200.– an der Orientierungsschule.
 
-Einschreibung
+<sup>2</sup> Höhere Beiträge können nur im Einvernehmen mit den Eltern erhoben werden.
 
-Die Eltern werden über die Einschreibung für den Besuch des Kindergartens und der 1. Primarklasse jeweils im März durch eine Publikation im
-Amtsblatt orientiert.
-§5
+###### § 3 Entschädigungspflicht
 
-Dispensation, Absenzen
+<sup>1</sup> Die Eltern sind für die mutwillige Beschädigung oder den Verlust von Lehrmitteln und Schulmaterial entschädigungspflichtig.
 
-1 Schülerinnen und Schüler können auf begründetes Gesuch der Eltern
-vom Unterricht ganz oder teilweise dispensiert werden.
-2 Dispensationen vom Unterricht bis zu einem Tag bewilligt die Klassenlehrperson und solche bis zu einer Woche die Schulleitung; längere sowie
-generelle Dispensationen von einzelnen Fächern bewilligt die Schulbehörde.
-3 Die Abmeldung einer Schülerin oder eines Schülers vom konfessionellen Religionsunterricht hat von den Eltern schriftlich über das zuständige
-Pfarramt zu erfolgen.
-4 Das Pfarramt informiert die zuständige Schulleitung und die Lehrperson.
-5 Die Bildungsdirektion erlässt Richtlinien zur Handhabung der Dispensationen im 1. Kindergartenjahr.
+###### § 4 Einschreibung
 
-§6
+<sup>1</sup> Die Eltern werden über die Einschreibung für den Besuch des Kindergartens und der 1. Primarklasse jeweils im März durch eine Publikation im Amtsblatt orientiert.
 
-Schülerinnen- und Schülertransport, Verpflegungsdienst
+###### § 5 Dispensation, Absenzen
 
-1 Ist der Schulweg unzumutbar, sorgen die Gemeinden für den Transport der Schülerinnen und Schüler. Sie übernehmen die Kosten für die
-Benützung der öffentlichen Verkehrsmittel oder organisieren zu Lasten
-der Schulrechnung einen Transportdienst.
-2 Richten sie aus gleichem Grund einen Verpflegungsdienst ein, können
-sie die Kosten ganz oder teilweise übernehmen.
+<sup>1</sup> Schülerinnen und Schüler können auf begründetes Gesuch der Eltern vom Unterricht ganz oder teilweise dispensiert werden.
 
-§7
+<sup>2</sup> Dispensationen vom Unterricht bis zu einem Tag bewilligt die Klassenlehrperson und solche bis zu einer Woche die Schulleitung; längere sowie generelle Dispensationen von einzelnen Fächern bewilligt die Schulbehörde.
 
-Haftpflichtversicherung
+<sup>3</sup> Die Abmeldung einer Schülerin oder eines Schülers vom konfessionellen Religionsunterricht hat von den Eltern schriftlich über das zuständige Pfarramt zu erfolgen.
 
-1 Der Schulträger hat sich gegen die Folgen einer allfälligen Haftung als
-Eigentümer von Anlagen und Gebäuden sowie als Träger des Schulunterrichts und von Veranstaltungen der Schule zu versichern.
-2 Die Haftung des Schulträgers, der Schulbehörden sowie der Mitarbeiterinnen und Mitarbeiter der Schulträger richtet sich nach dem Gesetz
-über die Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz)4.
+<sup>4</sup> Das Pfarramt informiert die zuständige Schulleitung und die Lehrperson.
 
-2
+<sup>5</sup> Die Bildungsdirektion erlässt Richtlinien zur Handhabung der Dispensationen im 1. Kindergartenjahr.
 
-Volksschulverordnung, VSV
+###### § 6 Schülerinnen- und Schülertransport, Verpflegungsdienst
 
-312.11
+<sup>1</sup> Ist der Schulweg unzumutbar, sorgen die Gemeinden für den Transport der Schülerinnen und Schüler. Sie übernehmen die Kosten für die Benützung der öffentlichen Verkehrsmittel oder organisieren zu Lasten der Schulrechnung einen Transportdienst.
 
-3 Haftet der Schulträger nicht, hat er auch keine Zahlungen für die Franchise und den Selbstbehalt gemäss dem Bundesgesetz über die Krankenversicherung5 zu leisten.
+<sup>2</sup> Richten sie aus gleichem Grund einen Verpflegungsdienst ein, können sie die Kosten ganz oder teilweise übernehmen.
 
-§8
+###### § 7 Haftpflichtversicherung
 
-Wohnsitzwechsel
+<sup>1</sup> Der Schulträger hat sich gegen die Folgen einer allfälligen Haftung als Eigentümer von Anlagen und Gebäuden sowie als Träger des Schulunterrichts und von Veranstaltungen der Schule zu versichern.
 
-1 Beim Wechsel des Wohnsitzes sind die Eltern verpflichtet, ihre schulpflichtigen Kinder unverzüglich der Schulbehörde der neuen Wohnsitzgemeinde zu melden.
-2 Spätestens drei Tage nach dem Zuzug hat das schulpflichtige Kind die
-Schule zu besuchen; die Überschreitung dieser Frist gilt als unentschuldigte Absenz.
-3 Die Schulbehörde des bisherigen Schulorts hat binnen acht Tagen der
-Schulbehörde des neuen Wohnorts mit der Austrittsanzeige das Zeugnis
-und die schulärztlichen Ausweise zuzustellen.
-4 Findet ein Wohnsitzwechsel innerhalb des Kantons während des laufenden Schuljahres statt, kann das schulpflichtige Kind auf Wunsch der
-Eltern ohne Kostenfolge für die Wohngemeinde das Schuljahr am bisherigen Schulort beenden.
+<sup>2</sup> Die Haftung des Schulträgers, der Schulbehörden sowie der Mitarbeiterinnen und Mitarbeiter der Schulträger richtet sich nach dem Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre (Haftungsgesetz)[^3].
 
-§9
+<sup>3</sup> Haftet der Schulträger nicht, hat er auch keine Zahlungen für die Franchise und den Selbstbehalt gemäss dem Bundesgesetz über die Krankenversicherung[^4] zu leisten.
 
-Zusammenarbeit zwischen den Lehrpersonen
+###### § 8 Wohnsitzwechsel
 
-1 Zur Förderung der Zusammenarbeit zwischen den Lehrpersonen wird
-in jeder Schule eine feste Präsenzzeit festgelegt. Während dieser Zeit
-finden Besprechungen, Konferenzen, schulinterne Weiterbildungen und
-Arbeiten zur Qualitätsentwicklung statt.
-2 Die Präsenzzeit beträgt im Durchschnitt zwei Wochenstunden; sie wird
-im Rahmen der kantonalen Koordination von der Schulleitung festgelegt.
+<sup>1</sup> Beim Wechsel des Wohnsitzes sind die Eltern verpflichtet, ihre schulpflichtigen Kinder unverzüglich der Schulbehörde der neuen Wohnsitzgemeinde zu melden.
 
-§ 10
+<sup>2</sup> Spätestens drei Tage nach dem Zuzug hat das schulpflichtige Kind die Schule zu besuchen; die Überschreitung dieser Frist gilt als unentschuldigte Absenz.
 
-Lehrpersonen für den konfessionellen
-Religionsunterricht
+<sup>3</sup> Die Schulbehörde des bisherigen Schulorts hat binnen acht Tagen der Schulbehörde des neuen Wohnorts mit der Austrittsanzeige das Zeugnis und die schulärztlichen Ausweise zuzustellen.
 
-Die Lehrerinnen und Lehrer für den konfessionellen Religionsunterricht
-werden von den Kirchen angestellt und entlöhnt.
-§ 11
+<sup>4</sup> Findet ein Wohnsitzwechsel innerhalb des Kantons während des laufenden Schuljahres statt, kann das schulpflichtige Kind auf Wunsch der Eltern ohne Kostenfolge für die Wohngemeinde das Schuljahr am bisherigen Schulort beenden.
 
-Rechtliches Gehör
+###### § 9 Zusammenarbeit zwischen den Lehrpersonen
 
-Bei Streitigkeiten zwischen Schülerinnen oder Schülern, Eltern oder Drittpersonen einerseits und Lehrpersonen andererseits hat die zuständige
-Instanz vor ihrem Entscheid die Parteien anzuhören.
+<sup>1</sup> Zur Förderung der Zusammenarbeit zwischen den Lehrpersonen wird in jeder Schule eine feste Präsenzzeit festgelegt. Während dieser Zeit finden Besprechungen, Konferenzen, schulinterne Weiterbildungen und Arbeiten zur Qualitätsentwicklung statt.
 
-Stand: 15. Januar 2020
+<sup>2</sup> Die Präsenzzeit beträgt im Durchschnitt zwei Wochenstunden; sie wird im Rahmen der kantonalen Koordination von der Schulleitung festgelegt.
 
-3
-
-312.11
+###### § 10 Lehrpersonen für den konfessionellen Religionsunterricht
 
-Volksschulverordnung, VSV
-
-II.
-
-SCHULBETRIEB
-
-A.
+<sup>1</sup> Die Lehrerinnen und Lehrer für den konfessionellen Religionsunterricht werden von den Kirchen angestellt und entlöhnt.
 
-Bestimmungen zum Unterricht auf allen Stufen
+###### § 11 Rechtliches Gehör
 
-§ 12
+<sup>1</sup> Bei Streitigkeiten zwischen Schülerinnen oder Schülern, Eltern oder Drittpersonen einerseits und Lehrpersonen andererseits hat die zuständige Instanz vor ihrem Entscheid die Parteien anzuhören.
 
-Klassengrösse, Abweichungen
+# 2 Schulbetrieb
 
-Die Klassengrösse richtet sich nach Art. 28 des Volksschulgesetzes2.
-Zusätzlich gilt für die Fächer Textiles und Technisches Gestalten sowie
-Wirtschaft, Arbeit, Haushalt eine Klassengrösse von 7-12 Schülerinnen
-oder Schülern.31
-1
+## 2.1 Bestimmungen zum Unterricht auf allen Stufen
 
-2 Die Höchstzahl der im Volksschulgesetz festgelegten Klassengrösse
-kann um bis zu zwei Schülerinnen oder Schüler überschritten werden,
-wenn diese Überschreitung voraussichtlich höchstens drei Jahre dauern
-wird; weitergehende Ausnahmen bedürfen der Genehmigung durch den
-Regierungsrat.
-3 Wird die minimale Schülerzahl je Abteilung voraussichtlich während
-mehr als drei Jahren nicht erreicht, sind Abteilungen zusammenzulegen
-oder gegebenenfalls Mehrklassenabteilungen zu bilden; Art. 10 Abs. 3
-des Volksschulgesetzes bleibt vorbehalten.
+###### § 12 Klassengrösse, Abweichungen
 
-Die Führung von kleineren Schulabteilungen ist zulässig:
-bei einem grossen Anteil fremdsprachiger Schülerinnen und Schüler;
-bei der Integration von Kleinklassenschülerinnen und -schülern;
-bei einem grossen Anteil von Schülerinnen und Schülern, die durch
-sonderpädagogische Massnahmen gefördert werden;
-4. bei besonderen örtlichen Verhältnissen.
-4
+<sup>1</sup> Die Klassengrösse richtet sich nach Art. 28 des Volksschulgesetzes[^5]. Zusätzlich gilt für die Fächer Textiles und Technisches Gestalten sowie Wirtschaft, Arbeit, Haushalt eine Klassengrösse von 7–12 Schülerinnen oder Schülern. \*
 
-1.
-2.
-3.
+<sup>2</sup> Die Höchstzahl der im Volksschulgesetz festgelegten Klassengrösse kann um bis zu zwei Schülerinnen oder Schüler überschritten werden, wenn diese Überschreitung voraussichtlich höchstens drei Jahre dauern wird; weitergehende Ausnahmen bedürfen der Genehmigung durch den Regierungsrat.
 
-§ 13
+<sup>3</sup> Wird die minimale Schülerzahl je Abteilung voraussichtlich während mehr als drei Jahren nicht erreicht, sind Abteilungen zusammenzulegen oder gegebenenfalls Mehrklassenabteilungen zu bilden; Art. 10 Abs. 3 des Volksschulgesetzes bleibt vorbehalten.
 
-Schuljahr
+<sup>4</sup> Die Führung von kleineren Schulabteilungen ist zulässig:
 
-1 Die Bildungsdirektion legt Beginn und Dauer des Schuljahres und der
-Ferien fest; der Ferienplan für die zwei folgenden Schuljahre ist zu Beginn
-jedes Schuljahres im Amtsblatt zu veröffentlichen.
-2 Das Schuljahr wird in zwei Semester eingeteilt, wobei das 1. Semester
-bis Ende Januar dauert.
-3 Schulfrei sind die öffentlichen Ruhetage gemäss dem Ruhetagsgesetz6, der Pfingstmontag, der Freitag nach Auffahrt sowie der 24. Dezember.
-4
+- 1. bei einem grossen Anteil fremdsprachiger Schülerinnen und Schüler;
+- 2. bei der Integration von Kleinklassenschülerinnen und ‑schülern;
+- 3. bei einem grossen Anteil von Schülerinnen und Schülern, die durch sonderpädagogische Massnahmen gefördert werden;
+- 4. bei besonderen örtlichen Verhältnissen.
 
-4
+###### § 13 Schuljahr
 
-Der Unterricht in der letzten Schulwoche dauert bis zum Freitagmittag.
+<sup>1</sup> Die Bildungsdirektion legt Beginn und Dauer des Schuljahres und der Ferien fest; der Ferienplan für die zwei folgenden Schuljahre ist zu Beginn jedes Schuljahres im Amtsblatt zu veröffentlichen.
 
-Volksschulverordnung, VSV
+<sup>2</sup> Das Schuljahr wird in zwei Semester eingeteilt, wobei das 1. Semester bis Ende Januar dauert.
 
-§ 14
+<sup>3</sup> Schulfrei sind die öffentlichen Ruhetage gemäss dem Ruhetagsgesetz[^6], der Pfingstmontag, der Freitag nach Auffahrt sowie der 24. Dezember.
 
-312.11
+<sup>4</sup> Der Unterricht in der letzten Schulwoche dauert bis zum Freitagmittag.
 
-Wöchentliche Unterrichtszeit
-1. Umfang
+###### § 14 Wöchentliche Unterrichtszeit 1. Umfang
 
-1 Für die Schülerinnen und Schüler beträgt die wöchentliche Unterrichtszeit:
-1. Kindergarten
-1. Jahr (einschliesslich Auffangzeit)
-18 – 20 Lektionen
-2. Jahr (einschliesslich Auffangzeit)
-24 – 26 Lektionen
-2. Primarschule und Kleinklassen
-26 – 31 Lektionen
-35 Lektionen31
-3. Orientierungsschule
-2 Für eine Schülerin oder einen Schüler der 3. Klasse der Orientierungsschule darf die Unterrichtszeit bei der Belegung von Wahlfächern die Zahl
-von 35 Lektionen übersteigen.31
-3 Für den konfessionellen Religionsunterricht und den Schulgottesdienst werden den öffentlich-rechtlich anerkannten Kirchen höchstens folgende wöchentliche Unterrichtszeiten eingeräumt:
-1. 1 Lektion für die Klassen des 1. sowie 7. bis 10. Schuljahres;
-2. 2 Lektionen für die Klassen des 2. bis 6. Schuljahres.31
-4 Die wöchentliche Unterrichtszeit für die Schülerinnen und Schüler der
-Heilpädagogischen Schule wird von der Bildungsdirektion festgelegt.
+<sup>1</sup> Für die Schülerinnen und Schüler beträgt die wöchentliche Unterrichtszeit: \*
 
-§ 15
-2. Aufteilung
-1 Die wöchentliche Unterrichtszeit ist möglichst gleichmässig auf acht
-bis neun halbe Tage aufzuteilen.
-2 Der Mittwochnachmittag ist schulfrei; die Bildungsdirektion kann für die
-Heilpädagogische Schule sowie für die Orientierungsschule im Rahmen
-der Stundentafel oder im Einzelfall Ausnahmen bewilligen.
-3 Die Schulbehörde kann für den Kindergarten folgende Reduktionen
-bewilligen:
-1. für das 1. Kindergartenjahr auf 5 Halbtage;
-2. für das 2. Kindergartenjahr auf 7 Halbtage.31
-§ 16
+- 1. Kindergarten
+  -  1. Jahr (einschliesslich Auffangzeit):
+  -  2. Jahr (einschliesslich Auffangzeit):
+- 2. Primarschule und Kleinklassen
+- 3. Orientierungsschule
 
-Tägliche Unterrichtszeit
-1. Dauer
-1 Beginn und Schluss des Unterrichts am Vor- und Nachmittag werden
-für die einzelnen Schulen und Klassen von der Schulbehörde festgelegt.
-2 Am Vormittag sowie an Nachmittagen mit mehr als drei Lektionen Unterrichtszeit ist jeweils eine Pause von mindestens 15 Minuten vorzusehen.
-Stand: 15. Januar 2020
+<sup>2</sup> Für eine Schülerin oder einen Schüler der 3. Klasse der Orientierungsschule darf die Unterrichtszeit bei der Belegung von Wahlfächern die Zahl von 35 Lektionen übersteigen. \*
 
-5
+<sup>3</sup> Für den konfessionellen Religionsunterricht und den Schulgottesdienst werden den öffentlich-rechtlich anerkannten Kirchen höchstens folgende wöchentliche Unterrichtszeiten eingeräumt: \*
 
-312.11
+- 1. 1 Lektion für die Klassen des 1. sowie 7. bis 10. Schuljahres;
+- 2. 2 Lektionen für die Klassen des 2. bis 6. Schuljahres.
 
-Volksschulverordnung, VSV
+<sup>4</sup> Die wöchentliche Unterrichtszeit für die Schülerinnen und Schüler der Heilpädagogischen Schule wird von der Bildungsdirektion festgelegt.
 
-3 Die Unterrichtszeit pro Lektion beträgt 45 Minuten. Zwischen den Lektionen ist eine Pause von mindestens 5 Minuten einzusetzen. Die Pausen
-werden nicht an die Unterrichtszeiten angerechnet.23
+###### § 15 2. Aufteilung
 
-§ 17
+<sup>1</sup> Die wöchentliche Unterrichtszeit ist möglichst gleichmässig auf acht bis neun halbe Tage aufzuteilen.
 
-2. Blockzeit
+<sup>2</sup> Der Mittwochnachmittag ist schulfrei; die Bildungsdirektion kann für die Heilpädagogische Schule sowie für die Orientierungsschule im Rahmen der Stundentafel oder im Einzelfall Ausnahmen bewilligen.
 
-1 Am Vormittag von ordentlichen Unterrichtstagen ist für jede Schule –
-unter Einbezug der Pausen – eine zusammenhängende, regelmässige
-Unterrichtszeit von mindestens 3½ Stunden oder vier Lektionen zu gewährleisten.
-2 Diese Blockzeit gilt für Schülerinnen und Schüler des 2. Kindergartenjahres und der Primarschule.31
-3 Die Auffangzeiten für die Schülerinnen und Schüler des 1. und 2. Kindergartenjahres werden durch die Schulbehörde bestimmt.31
+<sup>3</sup> Die Schulbehörde kann für den Kindergarten folgende Reduktionen bewilligen: \*
 
-§ 18
+- 1. für das 1. Kindergartenjahr auf 5 Halbtage;
+- 2. für das 2. Kindergartenjahr auf 7 Halbtage.
 
-Zwischenstunden
+###### § 16 Tägliche Unterrichtszeit 1. Dauer
 
-1 Eine Zwischenstunde ist die unterrichtsfreie Zeit, die am Morgen oder
-am Nachmittag zwischen zwei im Stundenplan vorgesehenen Lektionen
-liegt.
-2 Verlassen Schülerinnen oder Schüler während einer Zwischenstunde
-das Schulareal, stehen sie unter der Verantwortung der Eltern.
+<sup>1</sup> Beginn und Schluss des Unterrichts am Vor- und Nachmittag werden für die einzelnen Schulen und Klassen von der Schulbehörde festgelegt.
 
-§ 19
+<sup>2</sup> Am Vormittag sowie an Nachmittagen mit mehr als drei Lektionen Unterrichtszeit ist jeweils eine Pause von mindestens 15 Minuten vorzusehen.
 
-Stundenplan
+<sup>3</sup> Die Unterrichtszeit pro Lektion beträgt 45 Minuten. Zwischen den Lektionen ist eine Pause von mindestens 5 Minuten einzusetzen. Die Pausen werden nicht an die Unterrichtszeiten angerechnet. \*
 
-1 Der Stundenplan dient der Festlegung der Unterrichtszeiten für die
-Schülerinnen und Schüler sowie für die Lehrpersonen.
-2 Im Stundenplan werden die Unterrichtszeiten der Fachlehrpersonen
-sowie diejenigen Lektionen, in denen regelmässig Spezialräume belegt
-werden, ausgewiesen.
-3 Die Unterrichtszeiten für den konfessionellen Religionsunterricht sind
-im Stundenplan anzugeben.31
+###### § 17 2. Blockzeit
 
-§ 20
+<sup>1</sup> Am Vormittag von ordentlichen Unterrichtstagen ist für jede Schule – unter Einbezug der Pausen – eine zusammenhängende, regelmässige Unterrichtszeit von mindestens 3½ Stunden oder vier Lektionen zu gewährleisten.
 
-Stundenplangenehmigung
+<sup>2</sup> Diese Blockzeit gilt für Schülerinnen und Schüler des 2. Kindergartenjahres und der Primarschule. \*
 
-1 Die Schulleitung genehmigt die Stundenpläne für das kommende
-Schuljahr und stellt sie dem Amt für Volksschulen jeweils spätestens zwei
-Wochen vor den Sommerferien zu.
-2 In begründeten Fällen kann das Amt für Volksschulen befristete Abweichungen von den gesetzlichen Bestimmungen bewilligen.
+<sup>3</sup> Die Auffangzeiten für die Schülerinnen und Schüler des 1. und 2. Kindergartenjahres werden durch die Schulbehörde bestimmt. \*
 
-6
+###### § 18 Zwischenstunden
 
-Volksschulverordnung, VSV
+<sup>1</sup> Eine Zwischenstunde ist die unterrichtsfreie Zeit, die am Morgen oder am Nachmittag zwischen zwei im Stundenplan vorgesehenen Lektionen liegt.
 
-§ 21
+<sup>2</sup> Verlassen Schülerinnen oder Schüler während einer Zwischenstunde das Schulareal, stehen sie unter der Verantwortung der Eltern.
 
-…31
+###### § 19 Stundenplan
 
-§ 22
+<sup>1</sup> Der Stundenplan dient der Festlegung der Unterrichtszeiten für die Schülerinnen und Schüler sowie für die Lehrpersonen.
 
-Schulanlässe
+<sup>2</sup> Im Stundenplan werden die Unterrichtszeiten der Fachlehrpersonen sowie diejenigen Lektionen, in denen regelmässig Spezialräume belegt werden, ausgewiesen.
 
-312.11
+<sup>3</sup> Die Unterrichtszeiten für den konfessionellen Religionsunterricht sind im Stundenplan anzugeben. \*
 
-1 Während der ordentlichen Schulzeit kann die Schulleitung die Durchführung ausserordentlicher Schulanlässe auf Antrag der Klassenlehrperson bewilligen.
-2
+###### § 20 Stundenplangenehmigung
 
-Alljährlich findet mindestens eine öffentliche Schulveranstaltung statt.
+<sup>1</sup> Die Schulleitung genehmigt die Stundenpläne für das kommende Schuljahr und stellt sie dem Amt für Volksschulen jeweils spätestens zwei Wochen vor den Sommerferien zu.
 
-§ 23
+<sup>2</sup> In begründeten Fällen kann das Amt für Volksschulen befristete Abweichungen von den gesetzlichen Bestimmungen bewilligen.
 
-Schulverlegungen
+###### § 21 \* …
 
-Die Schulbehörde kann auf Antrag der Klassenlehrperson mehrtägige
-Exkursionen oder Klassenlager bewilligen.
-§ 24
+###### § 22 Schulanlässe
 
-Sportlager
+<sup>1</sup> Während der ordentlichen Schulzeit kann die Schulleitung die Durchführung ausserordentlicher Schulanlässe auf Antrag der Klassenlehrperson bewilligen.
 
-Die Schulbehörde kann während der Ferien Sportlager oder Freizeitprogramme anbieten; der Besuch ist freiwillig.
-B.
-§ 25
+<sup>2</sup> Alljährlich findet mindestens eine öffentliche Schulveranstaltung statt.
 
-Kindergarten
-Meldung der Kinder
+###### § 23 Schulverlegungen
 
-1 Das Einwohneramt meldet auf Verlangen der Schulbehörde die Kinder, welche das Alter für den Besuch des Kindergartens erreichen.
-2 Das Verzeichnis hat Name, Vorname, Geburtsdatum, Geschlecht und
-Konfession des Kindes sowie Name, Vorname, Bürgerort, Konfession,
-Beruf und Wohnadresse der Eltern zu enthalten.
+<sup>1</sup> Die Schulbehörde kann auf Antrag der Klassenlehrperson mehrtägige Exkursionen oder Klassenlager bewilligen.
 
-§ 26
+###### § 24 Sportlager
 
-Eintritt in den Kindergarten22
+<sup>1</sup> Die Schulbehörde kann während der Ferien Sportlager oder Freizeitprogramme anbieten; der Besuch ist freiwillig.
 
-1 Die Schulbehörde kann das Aufschieben des Eintritts in den Kindergarten im Sinne von Art. 33 Abs. 3 des Volksschulgesetzes2 bewilligen:
-1. auf begründetes, schriftliches Gesuch der Eltern und nach erfolgtem
-Gespräch zwischen Eltern und Schulbehörde;
-2. bei Vorliegen medizinischer oder psychologischer Fachgutachten.
-2 Die Eltern sowie die Schulbehörden können einen Bericht des Schulpsychologischen Dienstes einholen.
+## 2.2 Kindergarten
 
-Stand: 15. Januar 2020
+###### § 25 Meldung der Kinder
 
-7
+<sup>1</sup> Das Einwohneramt meldet auf Verlangen der Schulbehörde die Kinder, welche das Alter für den Besuch des Kindergartens erreichen.
 
-312.11
-C.
-§ 27
+<sup>2</sup> Das Verzeichnis hat Name, Vorname, Geburtsdatum, Geschlecht und Konfession des Kindes sowie Name, Vorname, Bürgerort, Konfession, Beruf und Wohnadresse der Eltern zu enthalten.
 
-Volksschulverordnung, VSV
+###### § 26 \* Eintritt in den Kindergarten
 
-Primarstufe
-Stundentafel, Unterrichtsfächer31
+<sup>1</sup> Die Schulbehörde kann das Aufschieben des Eintritts in den Kindergarten im Sinne von Art. 33 Abs. 3 des Volksschulgesetzes[^7] bewilligen:
 
-1 Die wöchentliche Unterrichtszeit der Primarschule wird gemäss der folgenden Stundentafel gegliedert:
-Fach / Klasse
-1. 2. 3. 4. 5. 6.
+- 1. auf begründetes, schriftliches Gesuch der Eltern und nach erfolgtem Gespräch zwischen Eltern und Schulbehörde;
+- 2. bei Vorliegen medizinischer oder psychologischer Fachgutachten.
 
-1.
+<sup>2</sup> Die Eltern sowie die Schulbehörden können einen Bericht des Schulpsychologischen Dienstes einholen.
 
-Sprachen:
-- Deutsch
-- Englisch
-- Französisch
-2. Mathematik
-3. Natur, Mensch, Gesellschaft
-4. Gestalten, Musik, Sport:
-- Bildnerisches Gestalten
-- Musik
-- Textiles und Technisches Gestalten
-- Bewegung und Sport
-Lektionen je Woche
-Zusätzliche individuelle Förderung gemäss
-§ 28, höchstens
-Zusätzlich konfessioneller Religionsunterricht
-gemäss § 10, höchstens
+## 2.3 Primarstufe
 
-6
+###### § 27 \* Stundentafel, Unterrichtsfächer
 
-6
+<sup>1</sup> Die wöchentliche Unterrichtszeit der Primarschule wird gemäss der folgenden Stundentafel gegliedert:
 
-6
-3
+| Fach | 1. | 2. | 3. | 4. | 5. | 6. |
+|---|---|---|---|---|---|---|
+| Sprachen: Deutsch | 6 | 6 | 6 | 5 | 6 | 6 |
+| Sprachen: Englisch |  |  | 3 | 3 | 2 | 2 |
+| Sprachen: Französisch |  |  |  |  | 3 | 3 |
+| Mathematik | 6 | 6 | 5 | 6 | 6 | 6 |
+| Natur, Mensch, Gesellschaft | 5 | 5 | 6 | 6 | 5 | 5 |
+| Gestalten, Musik, Sport: Bildnerisches Gestalten | 2 | 2 | 2 | 2 | 2 | 2 |
+| Gestalten, Musik, Sport: Musik | 2 | 2 | 2 | 2 | 1 | 1 |
+| Gestalten, Musik, Sport: Textiles und Technisches Gestalten | 2 | 2 | 2 | 2 | 3 | 3 |
+| Gestalten, Musik, Sport: Bewegung und Sport | 3 | 3 | 3 | 3 | 3 | 3 |
+| Total Lektionen je Woche | 26 | 26 | 29 | 29 | 31 | 31 |
+| Zusätzliche individuelle Förderung gemäss § 28, höchstens | 1 | 1 | 1 | 1 |  |  |
+| Zusätzlich konfessioneller Religionsunterricht gemäss § 10, höchstens | 1 | 2 | 2 | 2 | 2 | 2 |
 
-5
-3
-6
-6
+<sup>2</sup> Das Modul Medien und Informatik ist in den Fächern Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft integriert.
 
-6
-2
-3
-6
-5
+<sup>3</sup> Die Grundausbildung des Schreibens erfolgt in den ersten Schuljahren hauptsächlich im Rahmen des Faches Deutsch. Die Pflege der Handschrift findet im Rahmen aller Unterrichtsfächer statt, insbesondere in den Fächern Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft.
 
-6
-2
-3
-6
-5
+###### § 27a–27b \* …
 
-6
-5
+###### § 28 \* Alternierender Unterricht, individuelle Förderung
 
-6
-5
+<sup>1</sup> In der 1. bis 4. Klasse kann der Unterricht in einzelnen Lektionen alterniert werden. Der Umfang des alternierenden Unterrichts beträgt in der 1. und 2. Klasse maximal fünf Lektionen, in der 3. und 4. Klasse zwei Lektionen.
 
-5
-6
+<sup>2</sup> Für die individuelle Förderung kann in der 1. bis 4. Klasse je Woche eine Lektion vorgesehen werden, während der die Lehrperson mit einzelnen Schülerinnen und Schülern oder mit einer Gruppe arbeitet. \*
 
-2
-2
-2
-3
-26
+<sup>3</sup> Die Schulleitung entscheidet mit der Genehmigung des Stundenplans über den Anteil an alternierendem Unterricht beziehungsweise individueller Förderung in den einzelnen Abteilungen.
 
-2
-2
-2
-3
-26
+<sup>4</sup> Die Lehrperson legt fest, welche Schülerinnen und Schüler jeweils am Individuellen Unterricht teilnehmen und informiert die betreffenden Kinder spätestens am Vortag.
 
-2
-2
-2
-3
-29
+<sup>5</sup> Wird der Fremdsprachenunterricht in Doppelklassen erteilt oder beträgt die Abteilungsgrösse mehr als 16 Kinder, kann vom Schulträger für jede Fremdsprache der Besuch einer alternierenden Lektion ermöglicht werden. \*
 
-2
-2
-2
-3
-29
+###### § 28a \* Unterricht in den Kleinkassen
 
-2
-1
-3
-3
-31
+<sup>1</sup> Im Unterricht sind den Schülerinnen und Schülern der Kleinklasse jene Kenntnisse und Fertigkeiten zu vermitteln, die ihren individuellen Leistungsfähigkeiten entsprechen. Die Lehrpersonen orientieren sich bei der Gestaltung des Unterrichts an den Lehrplänen der Primarschule.
 
-2
-1
-3
-3
-31
+## 2.4 Orientierungsschule
 
-1
+###### § 29 Stammklassen
 
-1
+<sup>1</sup> In der Kooperativen Orientierungsschule werden Stammklassen mit unterschiedlichen Niveaus geführt.
 
-1
+<sup>2</sup> Die Zuweisung zu den Stammklassen erfolgt gemäss § 76.
 
-1
+###### § 30 Niveaufächer
 
-1
+<sup>1</sup> Die Kooperative Orientierungsschule führt die Fächer Mathematik, Englisch und Französisch in zwei Niveaus. Die Integrierte Orientierungsschule führt zusätzlich das Fach Deutsch in zwei Niveaus.
 
-2
+<sup>2</sup> Die Zuweisung zu den Niveaufächern erfolgt gemäss § 83.
 
-2
+###### § 31 Bezeichnung der Niveaus
 
-2
+<sup>1</sup> Im Niveau A werden erhöhte Leistungsanforderungen, im Niveau B Grundanforderungen gestellt.
 
-2
+###### § 32 \* Stundentafel, Unterrichtsfächer
 
-2
+<sup>1</sup> Die wöchentliche Unterrichtszeit der Orientierungsschule wird gemäss der folgenden Stundentafel gegliedert:
 
-2 Das Modul Medien und Informatik ist in den Fächern Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft integriert.
-3 Die Grundausbildung des Schreibens erfolgt in den ersten Schuljahren
-hauptsächlich im Rahmen des Faches Deutsch. Die Pflege der Handschrift findet im Rahmen aller Unterrichtsfächer statt, insbesondere in den
-Fächern Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft.
+| Fach | 1. Klasse Pflichtfach | 2. Klasse Pflichtfach | 3. Klasse Pflichtfach | 3. Klasse Wahlfach |
+|---|---|---|---|---|
+| Sprachen: Deutsch | 5 | 4 | 4 |  |
+| Sprachen: Französisch | 3 | 3 |  | 3 |
+| Sprachen: Englisch | 3 | 2 |  | 3 |
+| Sprachen: Italienisch |  |  |  | 3 |
+| Mathematik | 6 | 5 | 5 |  |
+| Mathematik: Technisches Zeichnen |  |  |  | 2 |
+| Natur, Mensch, Gesellschaft: Natur und Technik | 3 | 3 | 3 | 2 |
+| Natur, Mensch, Gesellschaft: Geografie und Geschichte | 3 | 3 | 4 |  |
+| Natur, Mensch, Gesellschaft: Wirtschaft, Arbeit, Haushalt |  | 4 | 1 | 3 |
+| Natur, Mensch, Gesellschaft: Lebenskunde (einschliesslich Ethik, Religionen, Gemeinschaft und Berufliche Orientierung) | 2 | 2 | 1 |  |
+| Natur, Mensch, Gesellschaft: Medien und Informatik | 1 | 1 |  | 1 |
+| Gestalten, Musik, Sport: Musik | 1 | 1 | 1 | 1 |
+| Gestalten, Musik, Sport: Bildnerisches Gestalten | 2 | 2 | 2[^8] |  |
+| Gestalten, Musik, Sport: Textiles und Technisches Gestalten | 3 | 2 | 3[^9] |  |
+| Gestalten, Musik, Sport: Bewegung und Sport | 3 | 3 | 3 |  |
+| Projektunterricht |  |  | 2 |  |
+| minimale Lektionen je Woche | 35 | 35 | 26–27 (Total: 35) | 8–9 (Total: 35) |
+| zusätzlich konfessioneller Religionsunterricht gemäss § 10, höchstens | 1 | 1 | 1 |  |
 
-§ 27a
+<sup>2</sup> In der 2. Klasse können Lernende des Niveaus B eine Fremdsprache abwählen. Diese Lernenden besuchen stattdessen im gleichen Umfang die Fächer Deutsch oder Mathematik.
 
-...20
+###### § 33 \* Projektunterricht
 
-§ 27b
+<sup>1</sup> Die Begleitung und Betreuung der Lernenden im Projektunterricht wird durch die Lehrperson im Rahmen der vorgegebenen zwei Projektlektionen geleistet.
 
-...20
+<sup>2</sup> Im 2. Semester der 3. Klasse der Orientierungsschule haben die Lernenden eine Abschlussarbeit zu verfassen.
 
-§ 28
+<sup>3</sup> Die Abschlussarbeit wird gemäss § 46 bewertet und in das Zeugnis aufgenommen.
 
-Alternierender Unterricht, individuelle Förderung17
+<sup>4</sup> Ist auf Grund von Unredlichkeiten keine Beurteilung der Abschlussarbeit möglich, wird im Zeugnis für diese Abschlussarbeit keine Note, sondern der Vermerk «keine beurteilbare Abschlussarbeit abgegeben» eingetragen.
 
-1 In der 1. bis 4. Klasse kann der Unterricht in einzelnen Lektionen alterniert werden. Der Umfang des alternierenden Unterrichts beträgt in der
-1. und 2. Klasse maximal fünf Lektionen, in der 3. und 4. Klasse zwei
-Lektionen.
+###### § 34 \* Wahlpflichtfächer
 
-8
+<sup>1</sup> In der 3. Klasse ist entweder Bildnerisches Gestalten mit zwei Lektionen oder Textiles und Technisches Gestalten mit drei Lektionen zu belegen. Es steht den Lernenden frei, beide Fächer zu belegen.
 
-Volksschulverordnung, VSV
+<sup>2</sup> Die Schulgemeinden sind verpflichtet, diese Wahlpflichtfächer anzubieten.
 
-312.11
+###### § 35 \* Wahlfächer
 
-2 Für die individuelle Förderung kann in der 1. bis 4. Klasse je Woche
-eine Lektion vorgesehen werden, während der die Lehrperson mit einzelnen Schülerinnen und Schülern oder mit einer Gruppe arbeitet.31
-3 Die Schulleitung entscheidet mit der Genehmigung des Stundenplans
-über den Anteil an alternierendem Unterricht beziehungsweise individueller Förderung in den einzelnen Abteilungen.
-4 Die Lehrperson legt fest, welche Schülerinnen und Schüler jeweils am
-Individuellen Unterricht teilnehmen und informiert die betreffenden Kinder
-spätestens am Vortag.
-5 Wird der Fremdsprachenunterricht in Doppelklassen erteilt oder beträgt die Abteilungsgrösse mehr als 16 Kinder, kann vom Schulträger für
-jede Fremdsprache der Besuch einer alternierenden Lektion ermöglicht
-werden.20
+<sup>1</sup> In der 3. Klasse sind zusätzlich zu den Wahlpflichtfächern gemäss § 34 mindestens Wahlfächer im Umfang von acht beziehungsweise neun Lektionen zu besuchen.
 
-§ 28a
+<sup>2</sup> Das Wahlfach wird in der Regel nur durchgeführt, wenn sich mindestens sechs Schülerinnen und Schüler einschreiben.
 
-Unterricht in den Kleinkassen24
+<sup>3</sup> Der Besuch eines Wahlfaches kann an die Erfüllung von Bedingungen geknüpft werden.
 
-Im Unterricht sind den Schülerinnen und Schülern der Kleinklasse jene
-Kenntnisse und Fertigkeiten zu vermitteln, die ihren individuellen Leistungsfähigkeiten entsprechen. Die Lehrpersonen orientieren sich bei der
-Gestaltung des Unterrichts an den Lehrplänen der Primarschule.
-D.
+###### § 35a \* Sport
 
-Orientierungsschule
+<sup>1</sup> Zusätzliche Schulsportangebote, insbesondere Sporttage, Sportlager und Projektwochen zum Thema Sport, können in der 2. und 3. Klasse der Orientierungsschule gemäss Art. 1a der eidgenössischen Verordnung über die Förderung von Turnen und Sport[^10] höchstens zur Hälfte an den Unterricht angerechnet werden.
 
-§ 29
+<sup>2</sup> Je Tag können höchstens vier Lektionen angerechnet werden.
 
-Stammklassen
+<sup>3</sup> Zusätzliche Schulsportangebote können nur angerechnet werden, wenn sie vorgängig für alle Schülerinnen und Schüler obligatorisch erklärt worden sind.
 
-1 In der Kooperativen Orientierungsschule werden Stammklassen mit
-unterschiedlichen Niveaus geführt.
-2
+###### § 35b \* Werkschule 1. Zweck
 
-Die Zuweisung zu den Stammklassen erfolgt gemäss § 76.
+<sup>1</sup> Die Werkschule dient dem Unterricht von Schülerinnen und Schülern der Orientierungsschule, die aufgrund einer Lernschwäche oder spezieller Lernbedürfnisse einer sonderpädagogischen Förderung bedürfen. Ein zentrales Ziel ist die berufliche und soziale Integration.
 
-§ 30
+<sup>2</sup> Diese Förderung wird durch speziell ausgebildete Lehrpersonen, durch eine kleinere Abteilungsgrösse sowie durch eine auf die Möglichkeiten der Jugendlichen abgestimmte Unterrichtsgestaltung erreicht.
 
-Niveaufächer
+###### § 35c \* 2. Gestaltung des Unterrichts
 
-1 Die Kooperative Orientierungsschule führt die Fächer Mathematik,
-Englisch und Französisch in zwei Niveaus. Die Integrierte Orientierungsschule führt zusätzlich das Fach Deutsch in zwei Niveaus.
-2
+<sup>1</sup> Im Unterricht sind den Schülerinnen und Schülern der Werkschule diejenigen Kenntnisse und Fertigkeiten zu vermitteln, die ihrer individuellen Leistungsfähigkeit entsprechen. Die Lehrpersonen orientieren sich bei der Gestaltung des Unterrichts an den Lehrplänen der Orientierungsschule (Niveau B).
 
-Die Zuweisung zu den Niveaufächern erfolgt gemäss § 83.
+###### § 35d \* 3. Dauer
 
-§ 31
+<sup>1</sup> Die Werkschule dauert in der Regel drei Jahre.
 
-Bezeichnung der Niveaus
+<sup>2</sup> Wenn es die berufliche Eingliederung erfordert, kann der Schulrat des Schulortes nach Rücksprache mit dem Schulrat der Wohngemeinde ein viertes Werkschuljahr genehmigen.
 
-Im Niveau A werden erhöhte Leistungsanforderungen, im Niveau B
-Grundanforderungen gestellt.
+## 2.5 Heilpädagogische Schule \*
 
-Stand: 15. Januar 2020
+###### § 35e \* Aufgaben
 
-9
+<sup>1</sup> Die Heilpädagogische Schule führt Lerngruppen für geistig- und mehrfachbehinderte Kinder und Jugendliche.
 
-312.11
-§ 32
+<sup>2</sup> Sie berät und unterstützt die Gemeinden bei der integrierten Sonderschulung im Rahmen der Gemeindeschulen.
 
-Volksschulverordnung, VSV
+###### § 35f \* Schulkommission
 
-Stundentafel, Unterrichtsfächer31
+<sup>1</sup> Die Schulkommission für die Heilpädagogische Schule begleitet und berät die Schulleitung.
 
-1 Die wöchentliche Unterrichtszeit der Orientierungsschule wird gemäss
-der folgenden Stundentafel gegliedert:
-1. Klasse 2. Klasse
-3. Klasse
-Fach
+<sup>2</sup> Sie hat insbesondere folgende Aufgaben:
 
-Pflichtfach
+- 1. Genehmigung des Leitbildes und der Konzepte;
+- 2. Genehmigung des Jahresplanes und der Jahresziele;
+- 3. Beaufsichtigung des Schulbetriebs sowie der Führung und der Organisation der Schule; sie führt zu diesem Zweck auch Schulbesuche durch.
 
-Pflichtfach
+<sup>3</sup> Die Schulleitung nimmt an den Sitzungen der Schulkommission mit beratender Stimme teil.
 
-Pflichtfach Wahlfach
+###### § 35g \* Schulleitung
 
-5
-3
-3
+<sup>1</sup> Die Schulleitung ist für die pädagogische, betriebliche und personelle Leitung und Entwicklung der Schule verantwortlich. Sie vertritt die Schule im Rahmen ihrer Zuständigkeit und in Abstimmung mit der Schulkommission nach aussen.
 
-4
-3
-2
+<sup>2</sup> Sie hat insbesondere folgende Aufgaben:
 
-4
+- 1. Antragstellung an die Schulkommission betreffend Jahresplan und Jahresziele;
+- 2. Planung und Gestaltung des Angebots der Schule;
+- 3. Planung und Förderung der Entwicklung der Schule;
+- 4. Leitung der Schulkonferenz;
+- 5. Information innerhalb der Schule und Öffentlichkeitsarbeit;
+- 6. Entscheid als Anstellungsinstanz für das Personal im Sinne von Art. 11 Abs. 2 des Personalgesetzes[^11];
+- 7. Beurteilung und Förderung der Lehrpersonen;
+- 8. Förderung und Koordination der Weiterbildung der Lehrpersonen;
+- 9. Durchführung der Selbstevaluation der Schule;
+- 10. Entscheid über die Aufnahme, die Entlassung oder den Ausschluss aus der Heilpädagogischen Schule;
+- 11. Entscheid über die Zuteilung von Schülerinnen und Schülern zu den Klassen;
+- 12. Kontrolle und Genehmigung der Stundenpläne;
+- 13. Entscheid über die Nutzung von Schulräumen durch Dritte.
 
-6
+###### § 35h \* Schulkonferenz
 
-5
+<sup>1</sup> Alle an der Heilpädagogischen Schule unterrichtenden Lehrpersonen sowie Therapeutinnen und Therapeuten bilden die Schulkonferenz.
 
-5
+<sup>2</sup> Weitere Mitarbeiterinnen und Mitarbeiter, insbesondere Klassenhilfen, können aufgrund eines Beschlusses der Schulleitung an der Schulkonferenz mit beratender Stimme teilnehmen.
 
-1. Sprachen:
+<sup>3</sup> Die Schulkonferenz berät die Schulleitung insbesondere in Bezug auf folgende Bereiche:
 
-- Deutsch
-- Französisch
-- Englisch
-- Italienisch
-2. Mathematik:
-- Mathematik
-- Technisches Zeichnen
-3. Natur, Mensch, Gesellschaft:
-- Natur und Technik
-- Geografie und Geschichte
-- Wirtschaft, Arbeit, Haushalt
-- Lebenskunde (einschliesslich
-Ethik, Religionen, Gemeinschaft und Berufliche Orientierung)
-- Medien und Informatik
-4. Gestalten, Musik, Sport:
-- Musik
-- Bildnerisches Gestalten
-- Textiles und Technisches
-Gestalten
-- Bewegung und Sport
-5. Projektunterricht
-minimale Lektionen je Woche
-zusätzlich konfessioneller
-Religionsunterricht gemäss § 10,
-höchstens
+- 1. Jahresplan und Jahresziele;
+- 2. Klassenbildung;
+- 3. Schul- und Qualitätsentwicklung;
+- 4. Gestaltung des Unterrichts;
+- 5. Schulorganisation;
+- 6. Zusammenarbeit mit dem therapeutischen Personal.
 
-3
-3
-3
+###### § 35i \* Einzelförderung
 
-2
-3
-3
+<sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf therapeutische oder sonderpädagogische Einzelförderung, wenn eine Kostengutsprache aufgrund einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des Volksschulgesetzes[^12] vorliegt.
 
-3
-3
-4
+###### § 35k \* Schulweg
 
-3
-4
-1
+<sup>1</sup> Die Schülerinnen und Schüler benutzen nach Möglichkeit öffentliche Verkehrsmittel.
 
-2
+<sup>2</sup> Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des Volksschulgesetzes[^13] den Transport.
 
-2
+# 3 Sonderpädagogische Massnahmen und schulische Fördermassnahmen \*
 
-2
+## 3.1 Allgemeine Bestimmungen \*
 
-1
+###### § 36 \* Organisation
 
-1
+<sup>1</sup> Das Zentrum für Sonderpädagogik untersteht dem Amt für Volksschulen und Sport.
 
-1
+<sup>2</sup> Das Zentrum für Sonderpädagogik umfasst die Heilpädagogische Schule einschliesslich dem Heilpädagogischen Kindergarten, die Heilpädagogische Früherziehung sowie die Logopädie und die Psychomotorik.
 
-1
-2
+<sup>3</sup> Der Heilpädagogische Kindergarten ist der Heilpädagogischen Schule angegliedert.
 
-1
-2
+###### § 36a \* Besondere Ausbildung
 
-1
-2*
+<sup>1</sup> Förderlehrpersonen, sowie Lehrpersonen an der Werkschule, in der Kleinklasse oder in der Sonderschulung müssen folgende Voraussetzungen erfüllen:
 
-3
+- 1. ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom als Regelklassenlehrperson; und
+- 2. einen von der EDK anerkannten Hochschulabschluss in Schulischer Heilpädagogik.
 
-2
+<sup>2</sup> Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK anerkannte Ausbildung verfügen; § 36n Abs. 3 bleibt vorbehalten.
 
-3*
+<sup>3</sup> Bei nicht vorhandener EDK-Anerkennung muss die Ausbildung in Schulischer Heilpädagogik spätestens nach zwei Jahren Anstellungsdauer begonnen werden, sonst ist das Arbeitsverhältnis aufzulösen.
 
-3
+<sup>4</sup> Förderlehrpersonen für Begabungsförderung benötigen keinen Abschluss in Schulischer Heilpädagogik.
 
-3
+<sup>5</sup> Vorbehalten bleibt Art. 21 Abs. 3 des Bildungsgesetzes[^14].
 
-35
+###### § 36b \* Besondere pädagogische Bedürfnisse
 
-35
+<sup>1</sup> Besondere pädagogische Bedürfnisse liegen insbesondere vor bei:
 
-3
-2
-26-27
-8-9
-35
+- 1. Leistungsschwäche;
+- 2. auffälliger Verhaltensweise;
+- 3. Behinderung;
+- 4. Erlernen von Deutsch als Zweitsprache;
+- 5. ausgeprägter Begabung.
 
-1
+<sup>2</sup> Inwieweit eine Schülerin oder ein Schüler mit einem besonderen pädagogischen Bedürfnis in der Regelklasse unterrichtet werden kann, ist nach den konkreten Umständen zu beurteilen.
 
-1
+###### § 36c \* Verstärkte sonderpädagogische Massnahmen
 
-1
+<sup>1</sup> Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Massnahmen als ungenügend, ist aufgrund der Ermittlung des individuellen Bedarfs über die Anordnung verstärkter sonderpädagogischer Massnahmen zu entscheiden.
 
-3
+<sup>2</sup> Verstärkte Massnahmen zeichnen sich durch einzelne oder alle der folgenden Merkmale aus:
 
-1
-1
+- 1. lange Dauer;
+- 2. hohe Intensität;
+- 3. hoher Spezialisierungsgrad der Fachpersonen;
+- 4. einschneidende Konsequenzen auf den Alltag, das soziale Umfeld oder den Lebenslauf des Kindes oder des Jugendlichen.
 
-*Wahlpflichtfach gemäss § 34
-2 In der 2. Klasse können Lernende des Niveaus B eine Fremdsprache
-abwählen. Diese Lernenden besuchen stattdessen im gleichen Umfang
-die Fächer Deutsch oder Mathematik.
+<sup>3</sup> Verstärkte sonderpädagogische Massnahmen werden als separative Sonderschulung durchgeführt. Integrierte Sonderschulung wird nur für Lernende mit einer geistigen oder körperlichen Behinderung oder mit einer Seh-, Sprach- oder Hörbehinderung durchgeführt. \*
 
-10
+###### § 36d \* Angebotsverpflichtung
 
-Volksschulverordnung, VSV
+<sup>1</sup> Für die integrative Förderung im Kindergarten, der Primarschule und der Orientierungsstufe setzen die Gemeinden je Schülerin oder Schüler ihrer Schule wenigstens 0.25 aber höchstens 0.4 Förderlektionen je Woche ein.
 
-§ 33
+<sup>2</sup> In dieser Angebotsverpflichtung sind Massnahmen bei Lern- und Verhaltensschwierigkeiten, sowie Massnahmen der Begabungsförderung enthalten; ausgenommen sind verstärkte sonderpädagogische Massnahmen und Deutsch als Zweitsprache.
 
-312.11
+<sup>3</sup> Je Schülerin oder Schüler, die in einer Kleinklasse oder Werkschulklasse unterrichtet werden, verkleinert sich das höchst mögliche Angebot von Förderlektionen der integrativen Förderung um pauschal 1.75 Lektionen eines Lehrpensums.
 
-Projektunterricht31
+<sup>4</sup> Für die Logopädie setzen die Gemeinden in der Kindergarten- und Primarstufe je 600–700 Schülerinnen oder Schüler eine Vollzeitstelle ein.
 
-1 Die Begleitung und Betreuung der Lernenden im Projektunterricht wird
-durch die Lehrperson im Rahmen der vorgegebenen zwei Projektlektionen geleistet.
-2 Im 2. Semester der 3. Klasse der Orientierungsschule haben die Lernenden eine Abschlussarbeit zu verfassen.
-3 Die Abschlussarbeit wird gemäss § 46 bewertet und in das Zeugnis
-aufgenommen.
-4 Ist auf Grund von Unredlichkeiten keine Beurteilung der Abschlussarbeit möglich, wird im Zeugnis für diese Abschlussarbeit keine Note, sondern der Vermerk „keine beurteilbare Abschlussarbeit abgegeben“ eingetragen.
+<sup>5</sup> Für die Psychomotorik setzen die Gemeinden in der Kindergarten- und Primarstufe je 1‘300–1‘500 Schülerinnen oder Schüler eine Vollzeitstelle ein.
 
-§ 34
+<sup>6</sup> Für die Heilpädagogische Früherziehung setzt der Kanton je 750–800 Kinder im Vorschulalter eine Vollzeitstelle ein. Als Berechnungsgrundlage gelten die kantonalen Geburtenzahlen der vier jüngsten vollständigen Kalenderjahre.
 
-Wahlpflichtfächer31
+<sup>7</sup> Kinder, die aufgrund ihrer Beeinträchtigung behindertenspezifischen Früherziehungsstellen zugewiesen werden müssen, werden in der Berechnung nicht berücksichtigt.
 
-1 In der 3. Klasse ist entweder Bildnerisches Gestalten mit zwei Lektionen oder Textiles und Technisches Gestalten mit drei Lektionen zu belegen. Es steht den Lernenden frei, beide Fächer zu belegen.
-2 Die Schulgemeinden sind verpflichtet, diese Wahlpflichtfächer anzubieten.
+## 3.2 Sonderpädagogische Massnahmen \*
 
-§ 35
+###### § 36e \* Heilpädagogische Früherziehung 1. Angebot
 
-Wahlfächer31
+<sup>1</sup> In der Heilpädagogischen Früherziehung werden Kinder mit Behinderungen, Entwicklungsstörungen und ‑gefährdungen ab Geburt bis längstens zwei Jahre nach dem Schuleintritt mittels Abklärungen, präventiver und erzieherischer Unterstützung sowie angemessener Förderung im familiären Kontext behandelt.
 
-1 In der 3. Klasse sind zusätzlich zu den Wahlpflichtfächern gemäss
-§ 34 mindestens Wahlfächer im Umfang von acht beziehungsweise neun
-Lektionen zu besuchen.
-2 Das Wahlfach wird in der Regel nur durchgeführt, wenn sich mindestens sechs Schülerinnen und Schüler einschreiben.
-3 Der Besuch eines Wahlfaches kann an die Erfüllung von Bedingungen
-geknüpft werden.
+<sup>2</sup> Als besondere Therapien werden Logopädie und Psychomotorik angeboten.
 
-§ 35a
+###### § 36f \* 2. Verfahren
 
-Sport24
+<sup>1</sup> Eltern, die Fachperson für heilpädagogische Früherziehung und die Leitung des Zentrums für Sonderpädagogik entscheiden gemeinsam über die zu treffenden Massnahmen.
 
-1 Zusätzliche Schulsportangebote, insbesondere Sporttage, Sportlager
-und Projektwochen zum Thema Sport, können in der 2. und 3. Klasse der
-Orientierungsschule gemäss Art. 1a der eidgenössischen Verordnung
-über die Förderung von Turnen und Sport7 höchstens zur Hälfte an den
-Unterricht angerechnet werden.
-2
+<sup>2</sup> Wird auch nach durchgeführter schulpsychologischer Abklärung keine Einigung erzielt, entscheidet die Direktion.
 
-Je Tag können höchstens vier Lektionen angerechnet werden.
+###### § 36g \* Integrative Förderung 1. Unterrichtsform
 
-Stand: 15. Januar 2020
+<sup>1</sup> Die Regel- und die Förderlehrperson sprechen sich insbesondere ab über:
 
-11
+- 1. die gemeinsam erteilten Lektionen;
+- 2. die persönlichen Lernziele im Rahmen der Lehrpläne;
+- 3. die Beurteilung.
 
-312.11
+<sup>2</sup> Die Regellehrperson koordiniert die Zusammenarbeit mit den Eltern und der Schulleitung, sowie mit den übrigen Beteiligten. Sie wird dabei von der Förderlehrperson unterstützt.
 
-Volksschulverordnung, VSV
+<sup>3</sup> Für die Zusammenarbeit werden den beteiligten Regel- und Förderlehrpersonen eine oder mehrere Lektionen zur Verfügung gestellt. Der Schulrat entscheidet über die Anzahl der Lektionen und deren Zuteilung an die Lehrpersonen. \*
 
-3 Zusätzliche Schulsportangebote können nur angerechnet werden,
-wenn sie vorgängig für alle Schülerinnen und Schüler obligatorisch erklärt
-worden sind.
+###### § 36h \* 2. persönliche Lernziele
 
-§ 35b
+<sup>1</sup> Es dürfen erst persönliche Lernziele festgelegt werden, wenn die Schülerin oder der Schüler dem Lehrplan der Regelschule ohne zusätzliche Unterstützung nachweislich nicht oder nur teilweise folgen kann.
 
-Werkschule24
-1. Zweck
+<sup>2</sup> Zwischen den Eltern und der Schulleitung wird eine Vereinbarung geschlossen. Die Eltern sind über mögliche Konsequenzen einer individuellen Beurteilung nach persönlichen Lernzielen zu orientieren.
 
-1 Die Werkschule dient dem Unterricht von Schülerinnen und Schülern
-der Orientierungsschule, die aufgrund einer Lernschwäche oder spezieller Lernbedürfnisse einer sonderpädagogischen Förderung bedürfen. Ein
-zentrales Ziel ist die berufliche und soziale Integration.
-2 Diese Förderung wird durch speziell ausgebildete Lehrpersonen,
-durch eine kleinere Abteilungsgrösse sowie durch eine auf die Möglichkeiten der Jugendlichen abgestimmte Unterrichtsgestaltung erreicht.
+<sup>3</sup> Die Leistungsbeurteilung richtet sich nach den §§ 44–48. Dem Zeugnis wird jährlich ein Lernbericht beigelegt.
 
-§ 35c
+###### § 36i \* Therapie 1. Logopädie
 
-2. Gestaltung des Unterrichts24
+<sup>1</sup> In der Logopädie werden insbesondere folgende Störungen diagnostiziert:
 
-Im Unterricht sind den Schülerinnen und Schülern der Werkschule diejenigen Kenntnisse und Fertigkeiten zu vermitteln, die ihrer individuellen
-Leistungsfähigkeit entsprechen. Die Lehrpersonen orientieren sich bei
-der Gestaltung des Unterrichts an den Lehrplänen der Orientierungsschule (Niveau B).
-§ 35d
-1
+- 1. der mündlichen und schriftlichen Sprache;
+- 2. des Sprechens;
+- 3. der Kommunikation;
+- 4. des Redeflusses;
+- 5. der Stimme;
+- 6. des Schluckens.
 
-3. Dauer24
+<sup>2</sup> Gestützt auf die Diagnose werden die entsprechenden Massnahmen geplant, durchgeführt und ausgewertet.
 
-Die Werkschule dauert in der Regel drei Jahre.
+<sup>3</sup> Logopädie findet einzeln oder in Kleingruppen statt.
 
-2 Wenn es die berufliche Eingliederung erfordert, kann der Schulrat des
-Schulortes nach Rücksprache mit dem Schulrat der Wohngemeinde ein
-viertes Werkschuljahr genehmigen.
+###### § 36k \* 2. Psychomotorik
 
-E.24
-§ 35e
+<sup>1</sup> In der Psychomotorik werden psychomotorische Entwicklungsauffälligkeiten, ‑störungen oder ‑behinderungen diagnostiziert.
 
-Heilpädagogische Schule
-Aufgaben
+<sup>2</sup> Gestützt auf die Diagnose werden die entsprechenden Massnahmen geplant, durchgeführt und ausgewertet.
 
-1 Die Heilpädagogische Schule führt Lerngruppen für geistig- und mehrfachbehinderte Kinder und Jugendliche.
-2 Sie berät und unterstützt die Gemeinden bei der integrierten Sonderschulung im Rahmen der Gemeindeschulen.
+<sup>3</sup> Psychomotorik findet einzeln oder in Kleingruppen statt.
 
-12
+###### § 36l \* Sonderschulung 1. Kosten
 
-Volksschulverordnung, VSV
+<sup>1</sup> Die Kosten der Sonderschulung werden durch den Kanton im Rahmen der nachstehenden Bestimmungen, gestützt auf einen rechtskräftigen Entscheid oder eine Einigung gemäss Art. 67 und 68 des Volksschulgesetzes[^15], übernommen.
 
-§ 35f
+###### § 36m \* 2. integrierte Sonderschulung
 
-312.11
+<sup>1</sup> Schülerinnen und Schüler, welche nach dem Modell der integrierten Sonderschulung in den Gemeindeschulen unterrichtet werden, müssen mindestens zur Hälfte der wöchentlichen Unterrichtszeit am Regelklassenunterricht teilnehmen.
 
-Schulkommission
+<sup>2</sup> Für die integrierte Sonderschulung von Kindern und Jugendlichen mit einer Behinderung stehen als verstärkte Massnahme höchstens 10 Lektionen Unterstützung je Woche zur Verfügung. Diese Unterstützung kann Schulische Heilpädagogik, Therapie (Logopädie und Psychomotorik) und persönliche Assistenz beinhalten. \*
 
-1 Die Schulkommission für die Heilpädagogische Schule begleitet und
-berät die Schulleitung.
-2
+<sup>3</sup> Für die Koordination bei der Integration von Schülerinnen und Schülern, welche nach dem Modell der integrierten Sonderschulung in den Gemeindeschulen unterrichtet werden, wird den betroffenen Klassenlehrpersonen eine Lektion im Rahmen der Unterrichtsverpflichtung angerechnet. Die Kosten dieser Lektion trägt der Kanton. \*
 
-1.
-2.
-3.
+###### § 36n \* 3. persönliche Assistenz
 
-Sie hat insbesondere folgende Aufgaben:
-Genehmigung des Leitbildes und der Konzepte;
-Genehmigung des Jahresplanes und der Jahresziele;
-Beaufsichtigung des Schulbetriebs sowie der Führung und der Organisation der Schule; sie führt zu diesem Zweck auch Schulbesuche durch.
+<sup>1</sup> Die persönliche Assistenz übernimmt Betreuungsaufgaben, die notwendig sind, um der oder dem Lernenden mit einer Behinderung die Teilnahme am Unterricht zu ermöglichen. Diese Betreuungsaufgaben umfassen je nach persönlichem Bedarf unterrichtsbegleitende, unterstützende oder pflegerische Tätigkeiten.
 
-3 Die Schulleitung nimmt an den Sitzungen der Schulkommission mit
-beratender Stimme teil.
+<sup>2</sup> Art und Umfang der persönlichen Assistenz werden im Rahmen des Abklärungsverfahrens festgelegt.
 
-§ 35g
+<sup>3</sup> Die persönliche Assistenz wird durch Personen ausgeführt, die über die notwendigen Voraussetzungen für ihre Tätigkeit verfügen. Sie wird von der Gemeinde angestellt. Die Kosten trägt der Kanton.
 
-Schulleitung
+<sup>4</sup> Lektionen für die persönliche Assistenz werden bei der Berechnung von verstärkten Massnahmen als halbe Lektionen gezählt.
 
-1 Die Schulleitung ist für die pädagogische, betriebliche und personelle
-Leitung und Entwicklung der Schule verantwortlich. Sie vertritt die Schule
-im Rahmen ihrer Zuständigkeit und in Abstimmung mit der Schulkommission nach aussen.
+###### § 36o \* 4. Audio- und Visiopädagogik
 
-Sie hat insbesondere folgende Aufgaben:
-Antragstellung an die Schulkommission betreffend Jahresplan und
-Jahresziele;
-2. Planung und Gestaltung des Angebots der Schule;
-3. Planung und Förderung der Entwicklung der Schule;
-4. Leitung der Schulkonferenz;
-5. Information innerhalb der Schule und Öffentlichkeitsarbeit;
-6. Entscheid als Anstellungsinstanz für das Personal im Sinne von
-Art. 11 Abs. 2 des Personalgesetzes26;
-7. Beurteilung und Förderung der Lehrpersonen;
-8. Förderung und Koordination der Weiterbildung der Lehrpersonen;
-9. Durchführung der Selbstevaluation der Schule;
-10. Entscheid über die Aufnahme, die Entlassung oder den Ausschluss
-aus der Heilpädagogischen Schule;
-11. Entscheid über die Zuteilung von Schülerinnen und Schülern zu den
-Klassen;
-12. Kontrolle und Genehmigung der Stundenpläne;
-13. Entscheid über die Nutzung von Schulräumen durch Dritte.
-2
+<sup>1</sup> In der Audio- beziehungsweise Visiopädagogik werden hör- oder sehbehinderte Kinder und Jugendliche in schulischer, sozialer, psychischer und behindertenspezifischer Hinsicht begleitet.
 
-1.
+## 3.3 Schulische Fördermassnahmen \*
 
-Stand: 15. Januar 2020
+###### § 36p \* Begabungsförderung
 
-13
+<sup>1</sup> Als Massnahmen der Begabungsförderung gelten insbesondere:
 
-312.11
-§ 35h
+- 1. differenzierter und individualisierter Unterricht in der Regelklasse;
+- 2. Beratung der Regelklassenperson und der Erziehungsberechtigten durch die Förderlehrperson;
+- 3. Anreicherung der Unterrichtsangebote, die den Interessen und Fähigkeiten der Lernenden Rechnung tragen;
+- 4. beschleunigtes Durcharbeiten des Lernstoffs;
+- 5. klassenübergreifende Projekte;
+- 6 Überspringen einer Klasse gemäss Art. 31 des Volksschulgesetzes[^16].
 
-Volksschulverordnung, VSV
+###### § 36q \* Deutsch als Zweitsprache
 
-Schulkonferenz
+<sup>1</sup> Schülerinnen und Schüler mit Deutsch als Zweitsprache und mangelnden Kenntnissen erhalten eine Förderung in Deutsch. Während der Dauer eines halben Jahres erfolgt eine intensive Förderung im Umfang von wöchentlich vier bis acht Lektionen. Danach wird die Förderung in angemessener Intensität fortgeführt.
 
-1 Alle an der Heilpädagogischen Schule unterrichtenden Lehrpersonen
-sowie Therapeutinnen und Therapeuten bilden die Schulkonferenz.
-2 Weitere Mitarbeiterinnen und Mitarbeiter, insbesondere Klassenhilfen,
-können aufgrund eines Beschlusses der Schulleitung an der Schulkonferenz mit beratender Stimme teilnehmen.
-3 Die Schulkonferenz berät die Schulleitung insbesondere in Bezug auf
-folgende Bereiche:
-1. Jahresplan und Jahresziele;
-2. Klassenbildung;
-3. Schul- und Qualitätsentwicklung;
-4. Gestaltung des Unterrichts;
-5. Schulorganisation;
-6. Zusammenarbeit mit dem therapeutischen Personal.
+# 4 Beurteilung und Promotion
 
-§ 35i
+## 4.1 Beurteilung
 
-Einzelförderung
+###### § 37 Grundsatz
 
-Die Schülerinnen und Schüler haben Anspruch auf therapeutische oder
-sonderpädagogische Einzelförderung, wenn eine Kostengutsprache aufgrund einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des
-Volksschulgesetzes2 vorliegt.
-§ 35k
+<sup>1</sup> Die Beurteilung der Schülerinnen und Schüler erfolgt ganzheitlich.
 
-Schulweg
+###### § 38 \* Standortgespräch 1. Zweck
 
-1 Die Schülerinnen und Schüler benutzen nach Möglichkeit öffentliche
-Verkehrsmittel.
-2 Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund
-einer Einigung oder eines Entscheides gemäss Art. 68 Abs. 2 des Volksschulgesetzes2 den Transport.
+<sup>1</sup> Das Standortgespräch zwischen der Klassenlehrperson und den Eltern dient dem Austausch von Informationen über die schulische Entwicklung, die Leistungsanforderungen, den Leistungsstand, den Leistungsfortschritt, das Arbeitsverhalten und das Sozialverhalten.
 
-III.24
+<sup>2</sup> Es findet in der Regel im Beisein der Schülerin oder des Schülers statt.
 
-SONDERPÄDAGOGISCHE MASSNAHMEN UND
-SCHULISCHE FÖRDERMASSNAHMEN
+###### § 39 \* 2. Durchführung
 
-A.
+<sup>1</sup> In der 1. bis 6. Klasse findet jeweils mindestens ein Standortgespräch im Verlauf des Schuljahres statt; bei Bedarf werden weitere Standortgespräche durchgeführt.
 
-Allgemeine Bestimmungen
+<sup>2</sup> Im Verlauf der Schulzeit in der Orientierungsschule finden mindestens zwei Gespräche zur Standortbestimmung statt, eines davon im 8. Schuljahr.
 
-§ 36
+<sup>3</sup> In der Werkschule findet jährlich mindestens ein Standortgespräch statt.
 
-Organisation
+###### § 39a \* Leistungsbeurteilung 1. Beurteilungsanlässe
 
-1 Das Zentrum für Sonderpädagogik untersteht dem Amt für Volksschulen und Sport.
+<sup>1</sup> Die Leistungsbeurteilung in den einzelnen Fächern erfolgt im Rahmen von Beurteilungsanlässen mit Noten.
 
-14
+<sup>2</sup> Die Anzahl der Beurteilungsanlässe muss genügend gross sein, um eine aussagekräftige und ausgewogene Beurteilung zu gewährleisten.
 
-Volksschulverordnung, VSV
+<sup>3</sup> Als Beurteilungsanlässe gelten schriftliche, mündliche und praktische Leistungserhebungen sowie Schülerprojekte.
 
-312.11
+###### § 39b \* 2. Anforderungen
 
-2 Das Zentrum für Sonderpädagogik umfasst die Heilpädagogische
-Schule einschliesslich dem Heilpädagogischen Kindergarten, die Heilpädagogische Früherziehung sowie die Logopädie und die Psychomotorik.
-3 Der Heilpädagogische Kindergarten ist der Heilpädagogischen Schule
-angegliedert.
+<sup>1</sup> Die Beurteilungen müssen rechtsgleich und nachvollziehbar sein sowie sich nach vorgegebenen Kriterien richten.
 
-§ 36a
+<sup>2</sup> Die Bildungsdirektion erlässt Richtlinien zur Leistungsbeurteilung
 
-Besondere Ausbildung
+###### § 40 \* Beurteilung des Arbeits- und Sozialverhaltens
 
-1 Förderlehrpersonen, sowie Lehrpersonen an der Werkschule, in der
-Kleinklasse oder in der Sonderschulung müssen folgende Voraussetzungen erfüllen:
-1. ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom als Regelklassenlehrperson; und
-2. einen von der EDK anerkannten Hochschulabschluss in Schulischer
-Heilpädagogik.
-2 Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für
-ihre Tätigkeit über eine von der EDK anerkannte Ausbildung verfügen;
-§ 36n Abs. 3 bleibt vorbehalten.
-3 Bei nicht vorhandener EDK-Anerkennung muss die Ausbildung in
-Schulischer Heilpädagogik spätestens nach zwei Jahren Anstellungsdauer begonnen werden, sonst ist das Arbeitsverhältnis aufzulösen.
-4 Förderlehrpersonen für Begabungsförderung benötigen keinen Abschluss in Schulischer Heilpädagogik.
-5
+<sup>1</sup> Im Arbeitsverhalten werden die Lernziele «selbständig arbeiten», «sorgfältig arbeiten», «sich aktiv am Unterricht beteiligen» und «eigene Fähigkeiten realistisch einschätzen» beurteilt.
 
-Vorbehalten bleibt Art. 21 Abs. 3 des Bildungsgesetzes3.
+<sup>2</sup> Im Sozialverhalten werden die Lernziele «mit anderen Zusammenarbeiten», «konstruktiv mit Kritik umgehen», «respektvoll mit anderen umgehen» und «Regeln einhalten» beurteilt.
 
-§ 36b
-1
+<sup>3</sup> Die Lernziele im Arbeits- und Sozialverhalten werden mit den Prädikaten «vollumfänglich erfüllt», «mehrheitlich erfüllt», «teilweise erfüllt» und «nicht erfüllt» beurteilt.
 
-1.
-2.
-3.
-4.
-5.
+<sup>4</sup> Die Beurteilung der Schülerinnen und Schüler im Arbeits- und Sozialverhalten erfolgt durch die Klassenlehrperson. Sie bezieht die anderen Lehrpersonen, welche die Klasse unterrichten, in die Beurteilung ein.
 
-Besondere pädagogische Bedürfnisse
+###### § 41 Zeugnisse
 
-Besondere pädagogische Bedürfnisse liegen insbesondere vor bei:
-Leistungsschwäche;
-auffälliger Verhaltensweise;
-Behinderung;
-Erlernen von Deutsch als Zweitsprache;
-ausgeprägter Begabung.
+<sup>1</sup> Zeugnisse geben Auskunft über die erbrachten schulischen Leistungen, über die Schullaufbahn sowie über das Arbeits- und Sozialverhalten. \*
 
-2 Inwieweit eine Schülerin oder ein Schüler mit einem besonderen pädagogischen Bedürfnis in der Regelklasse unterrichtet werden kann, ist
-nach den konkreten Umständen zu beurteilen.
+<sup>2</sup> Für die Zeugnisse sind die von der Bildungsdirektion bestimmten Zeugnisformulare zu verwenden.
 
-Stand: 15. Januar 2020
+<sup>3</sup> Im Zeugnis eingetragen werden: \*
 
-15
+- 1. Angaben zur Schülerin oder zum Schüler;
+- 2. Schulstufe, Schulart und Klasse;
+- 3. die integrierte sonderpädagogische Förderung und pädagogisch-therapeutische Massnahmen;
+- 4. das Datum des Standortgesprächs in der 1. und 2. Klasse;
+- 5. die Beurteilung der Leistungen;
+- 6. die Beurteilung des Arbeits- und Sozialverhaltens;
+- 7. Bemerkungen;
+- 8. der Promotionsentscheid;
+- 9. die Stammklasse und das Niveau der betreffenden Fächer in der Orientierungsschule.
 
-312.11
-§ 36c
+<sup>4</sup> Gegen den Promotionsentscheid kann bei der Schulbehörde Einsprache erhoben werden. \*
 
-Volksschulverordnung, VSV
+###### § 42 \* Zeugnisabgabe
 
-Verstärkte sonderpädagogische Massnahmen
+<sup>1</sup> In der 1. und 2. Klasse wird das Zeugnis am Ende des Schuljahres abgegeben.
 
-1 Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Massnahmen als ungenügend, ist aufgrund der Ermittlung des
-individuellen Bedarfs über die Anordnung verstärkter sonderpädagogischer Massnahmen zu entscheiden.
-2 Verstärkte Massnahmen zeichnen sich durch einzelne oder alle der
-folgenden Merkmale aus:
-1. lange Dauer;
-2. hohe Intensität;
-3. hoher Spezialisierungsgrad der Fachpersonen;
-4. einschneidende Konsequenzen auf den Alltag, das soziale Umfeld
-oder den Lebenslauf des Kindes oder des Jugendlichen.
-3 Verstärkte sonderpädagogische Massnahmen werden als separative
-Sonderschulung durchgeführt. Integrierte Sonderschulung wird nur für
-Lernende mit einer geistigen oder körperlichen Behinderung oder mit einer Seh-, Sprach- oder Hörbehinderung durchgeführt.32
+<sup>2</sup> In der 3. bis 9. Klasse wird das Zeugnis jeweils am Ende des 1. und des 2. Semesters abgegeben.
 
-§ 36d
+###### § 43 Einsichtnahme ins Zeugnis
 
-Angebotsverpflichtung25
+<sup>1</sup> Das Zeugnis ist von den Eltern einzusehen, zu unterschreiben und der Klassenlehrperson zurückzugeben.
 
-1 Für die integrative Förderung im Kindergarten, der Primarschule und
-der Orientierungsstufe setzen die Gemeinden je Schülerin oder Schüler
-ihrer Schule wenigstens 0.25 aber höchstens 0.4 Förderlektionen je Woche ein.
-2 In dieser Angebotsverpflichtung sind Massnahmen bei Lern- und Verhaltensschwierigkeiten, sowie Massnahmen der Begabungsförderung
-enthalten; ausgenommen sind verstärkte sonderpädagogische Massnahmen und Deutsch als Zweitsprache.
-3 Je Schülerin oder Schüler, die in einer Kleinklasse oder Werkschulklasse unterrichtet werden, verkleinert sich das höchst mögliche Angebot
-von Förderlektionen der integrativen Förderung um pauschal 1.75 Lektionen eines Lehrpensums.
-4 Für die Logopädie setzen die Gemeinden in der Kindergarten- und Primarstufe je 600-700 Schülerinnen oder Schüler eine Vollzeitstelle ein.
-5 Für die Psychomotorik setzen die Gemeinden in der Kindergarten- und
-Primarstufe je 1‘300-1‘500 Schülerinnen oder Schüler eine Vollzeitstelle
-ein.
-6 Für die Heilpädagogische Früherziehung setzt der Kanton je 750-800
-Kinder im Vorschulalter eine Vollzeitstelle ein. Als Berechnungsgrundlage
+<sup>2</sup> Die Eltern bestätigen mit ihrer Unterschrift die Einsichtnahme ins Zeugnis, die Teilnahme am Standortgespräch oder die Kenntnisnahme eines schriftlichen Lernberichts. Eine weitere Bedeutung kommt der Unterschrift nicht zu. \*
 
-16
+<sup>3</sup> Wird die Unterschrift von den Eltern verweigert, ist dies von der Lehrperson mit «Unterschrift verweigert» im Zeugnis zu vermerken.
 
-Volksschulverordnung, VSV
+###### § 44 \* Beurteilung in der 1. und 2. Klasse
 
-312.11
+<sup>1</sup> Das Zeugnis für die 1. und 2. Klasse bestätigt lediglich den Schulbesuch sowie den Promotionsentscheid. Die eigentliche Beurteilung der Leistungen, des Arbeits- und Sozialverhaltens sowie der schulischen Entwicklung findet in der 1. und 2. Klasse anlässlich der Standortgespräche statt.
 
-gelten die kantonalen Geburtenzahlen der vier jüngsten vollständigen Kalenderjahre.
-7 Kinder, die aufgrund ihrer Beeinträchtigung behindertenspezifischen
-Früherziehungsstellen zugewiesen werden müssen, werden in der Berechnung nicht berücksichtigt.
+###### § 45 \* …
 
-B.
-§ 36e
+###### § 46 \* Bewertung im Zeugnis
 
-Sonderpädagogische Massnahmen
-Heilpädagogische Früherziehung
-1. Angebot
+<sup>1</sup> In der 3. bis 9. Klasse werden die Leistungen in den Fächern zusammenfassend mit Noten bewertet. Die Bewertung erfolgt mit den Ziffern 6 bis 1 sowie mit halben Noten (5.5; 4.5; 3.5; 2.5; 1.5).
 
-1 In der Heilpädagogischen Früherziehung werden Kinder mit Behinderungen, Entwicklungsstörungen und –gefährdungen ab Geburt bis längstens zwei Jahre nach dem Schuleintritt mittels Abklärungen, präventiver
-und erzieherischer Unterstützung sowie angemessener Förderung im familiären Kontext behandelt.
-2 Als besondere Therapien werden Logopädie und Psychomotorik angeboten.
+<sup>2</sup> Bedeutung der Noten:
 
-§ 36f
+- 1. 6 = sehr gut
+- 2. 5 = gut
+- 3. 4 = genügend
+- 4. 3 = ungenügend
+- 5. 2 = schwach
+- 6. 1 = sehr schwach
 
-2. Verfahren
+<sup>3</sup> Die Beurteilung des Arbeits- und Sozialverhaltens richtet sich nach § 40.
 
-1 Eltern, die Fachperson für heilpädagogische Früherziehung und die
-Leitung des Zentrums für Sonderpädagogik entscheiden gemeinsam
-über die zu treffenden Massnahmen.
-2 Wird auch nach durchgeführter schulpsychologischer Abklärung keine
-Einigung erzielt, entscheidet die Direktion.
+###### § 47 \* Fächer ohne Noten
 
-§ 36g
+<sup>1</sup> Im Zeugnis der Primarschule werden für das Modul Medien und Informatik sowie für den konfessionellen Religionsunterricht keine Beurteilungen ausgewiesen.
 
-Integrative Förderung
-1. Unterrichtsform
+<sup>2</sup> Im Zeugnis der Orientierungsschule werden für das Fach Lebenskunde sowie für den konfessionellen Religionsunterricht keine Beurteilungen ausgewiesen.
 
-1 Die Regel- und die Förderlehrperson sprechen sich insbesondere ab
-über:
-1. die gemeinsam erteilten Lektionen;
-2. die persönlichen Lernziele im Rahmen der Lehrpläne;
-3. die Beurteilung.
-2 Die Regellehrperson koordiniert die Zusammenarbeit mit den Eltern
-und der Schulleitung, sowie mit den übrigen Beteiligten. Sie wird dabei
-von der Förderlehrperson unterstützt.
-3 Für die Zusammenarbeit werden den beteiligten Regel- und Förderlehrpersonen eine oder mehrere Lektionen zur Verfügung gestellt. Der
+<sup>3</sup> Für diese Fächer wird im Zeugnis lediglich der Besuch des Unterrichts bestätigt.
 
-Stand: 15. Januar 2020
+###### § 48 \* Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen
 
-17
+<sup>1</sup> Das Zeugnis der Regelschule gilt grundsätzlich für alle Schülerinnen und Schüler.
 
-312.11
+<sup>2</sup> Schülerinnen und Schüler, die sonderpädagogisch gefördert werden, können mit dem Einverständnis der Eltern in jenen Fächern nach individuellen Massstäben beurteilt werden, in denen sie dem regulären Unterricht nicht zu folgen vermögen. Im Zeugnis werden diese Fächer nicht benotet, sondern mit einem Sternvermerk gekennzeichnet. In der Rubrik Bemerkungen erfolgt der Eintrag: «Persönliche Lernziele, spezielle Förderung». \*
 
-Volksschulverordnung, VSV
+<sup>3</sup> Fremdsprachige Kinder können während der ersten zwei Jahre nach ihrem Zuzug in einzelnen Fächern aufgrund individueller Massstäbe beurteilt werden. Im Zeugnis werden diese Fächer mit folgendem Vermerk gekennzeichnet «Fremdsprachigkeit. Die Beurteilung beruht auf persönlichen Lernzielen».
 
-Schulrat entscheidet über die Anzahl der Lektionen und deren Zuteilung
-an die Lehrpersonen.25
-§ 36h
+<sup>4</sup> Schülerinnen und Schüler der Kleinklassen erhalten das Zeugnis der Primarschule mit dem Vermerk: «Kleinklasse».
 
-2. persönliche Lernziele31
+<sup>5</sup> Schülerinnen und Schüler der Werkschule erhalten das Zeugnis der Orientierungsschule mit dem Vermerk: «Werkschule».
 
-1 Es dürfen erst persönliche Lernziele festgelegt werden, wenn die
-Schülerin oder der Schüler dem Lehrplan der Regelschule ohne zusätzliche Unterstützung nachweislich nicht oder nur teilweise folgen kann.
-2 Zwischen den Eltern und der Schulleitung wird eine Vereinbarung geschlossen. Die Eltern sind über mögliche Konsequenzen einer individuellen Beurteilung nach persönlichen Lernzielen zu orientieren.
-3 Die Leistungsbeurteilung richtet sich nach den §§ 44-48. Dem Zeugnis
-wird jährlich ein Lernbericht beigelegt.
+<sup>6</sup> … \*
 
-§ 36i
+###### § 49 \* …
 
-Therapie
-1. Logopädie
+###### § 50 \* Administrative Eintragungen
 
-1 In der Logopädie werden insbesondere folgende Störungen diagnostiziert:
-1. der mündlichen und schriftlichen Sprache;
-2. des Sprechens;
-3. der Kommunikation;
-4. des Redeflusses;
-5. der Stimme;
-6. des Schluckens.
-2 Gestützt auf die Diagnose werden die entsprechenden Massnahmen
-geplant, durchgeführt und ausgewertet.
-3
+<sup>1</sup> In der Rubrik «Bemerkungen» erfolgen administrative Eintragungen sowie der Vermerk zu den persönlichen Lernzielen.
 
-Logopädie findet einzeln oder in Kleingruppen statt.
+<sup>2</sup> Administrative Eintragungen umfassen beispielsweise die Begründung längerer Absenzen, den Ein- oder Austritt während des Schuljahres, Fremdsprachigkeit, den Besuch des Deutschunterrichts für Fremdsprachige.
 
-§ 36k
+###### § 51 Absenzen
 
-2. Psychomotorik
+<sup>1</sup> In der Primarschule werden entschuldigte und unentschuldigte Absenzen in Anzahl Halbtagen eingetragen. Längere Abwesenheiten werden in der Rubrik «Bemerkungen» begründet. \*
 
-1 In der Psychomotorik werden psychomotorische Entwicklungsauffälligkeiten, -störungen oder –behinderungen diagnostiziert.
-2 Gestützt auf die Diagnose werden die entsprechenden Massnahmen
-geplant, durchgeführt und ausgewertet.
-3
+<sup>2</sup> In der Orientierungsschule werden entschuldigte Absenzen in Anzahl Halbtagen eingetragen, unentschuldigte Absenzen in Anzahl Lektionen.
 
-18
+###### § 52 Korrekturen
 
-Psychomotorik findet einzeln oder in Kleingruppen statt.
+<sup>1</sup> Korrekturen im Zeugnis sind nicht gestattet.
 
-Volksschulverordnung, VSV
+## 4.2 Promotion
 
-§ 36l
+###### § 53 Grundsatz
 
-312.11
+<sup>1</sup> Massgebend für die Promotion ist die Beurteilung der Leistungen in den Promotionsbereichen.
 
-Sonderschulung
-1. Kosten
+<sup>2</sup> Den Promotionsentscheid gemäss Art. 31 des Volksschulgesetzes[^17] bereitet die Klassenlehrperson vor.
 
-Die Kosten der Sonderschulung werden durch den Kanton im Rahmen
-der nachstehenden Bestimmungen, gestützt auf einen rechtskräftigen
-Entscheid oder eine Einigung gemäss Art. 67 und 68 des Volksschulgesetzes2, übernommen.
-§ 36m
+<sup>3</sup> Die Klassenlehrperson trägt den Promotionsentscheid am Ende des Schuljahres ins Zeugnis ein.
 
-2. integrierte Sonderschulung
+###### § 54 \* Primarstufe 1. Promotionsbereiche
 
-1 Schülerinnen und Schüler, welche nach dem Modell der integrierten
-Sonderschulung in den Gemeindeschulen unterrichtet werden, müssen
-mindestens zur Hälfte der wöchentlichen Unterrichtszeit am Regelklassenunterricht teilnehmen.
-2 Für die integrierte Sonderschulung von Kindern und Jugendlichen mit
-einer Behinderung stehen als verstärkte Massnahme höchstens 10 Lektionen Unterstützung je Woche zur Verfügung. Diese Unterstützung kann
-Schulische Heilpädagogik, Therapie (Logopädie und Psychomotorik) und
-persönliche Assistenz beinhalten.25
-3 Für die Koordination bei der Integration von Schülerinnen und Schülern, welche nach dem Modell der integrierten Sonderschulung in den
-Gemeindeschulen unterrichtet werden, wird den betroffenen Klassenlehrpersonen eine Lektion im Rahmen der Unterrichtsverpflichtung angerechnet. Die Kosten dieser Lektion trägt der Kanton.32
+<sup>1</sup> Auf der Primarstufe gibt es die Promotionsbereiche Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft.
 
-§ 36n
+###### § 55 2. Beförderung in die nächste Klasse
 
-3. persönliche Assistenz
+<sup>1</sup> Schülerinnen und Schüler der Primarstufe, die am Ende des 2. Semesters eines Schuljahres in zwei der drei Promotionsbereiche genügende Beurteilungen vorweisen, steigen in die nächste Klasse auf.
 
-1 Die persönliche Assistenz übernimmt Betreuungsaufgaben, die notwendig sind, um der oder dem Lernenden mit einer Behinderung die Teilnahme am Unterricht zu ermöglichen. Diese Betreuungsaufgaben umfassen je nach persönlichem Bedarf unterrichtsbegleitende, unterstützende
-oder pflegerische Tätigkeiten.
-2 Art und Umfang der persönlichen Assistenz werden im Rahmen des
-Abklärungsverfahrens festgelegt.
-3 Die persönliche Assistenz wird durch Personen ausgeführt, die über
-die notwendigen Voraussetzungen für ihre Tätigkeit verfügen. Sie wird
-von der Gemeinde angestellt. Die Kosten trägt der Kanton.
-4 Lektionen für die persönliche Assistenz werden bei der Berechnung
-von verstärkten Massnahmen als halbe Lektionen gezählt.
+###### § 56 3. Ausnahmen
 
-Stand: 15. Januar 2020
+<sup>1</sup> Schülerinnen und Schüler, die durch Deutschunterricht für Fremdsprachige oder durch pädagogisch-therapeutische Massnahmen gefördert werden und die Voraussetzungen für die Promotion nicht erfüllen, können durch Entscheid der Klassenlehrperson und der Schulleitung dennoch promovieren.
 
-19
+<sup>2</sup> Schülerinnen und Schüler, die durch heilpädagogische Schulungsformen mit persönlichen Lernzielen gefördert werden, steigen in der Regel in die nächste Klasse auf.
 
-312.11
-§ 36o
+###### § 56a \* 4. Übertritt von der Kleinklasse
 
-Volksschulverordnung, VSV
+<sup>1</sup> Entwickelt sich eine Schülerin oder ein Schüler in der Kleinklasse derart, dass sie oder er den Anforderungen der Primarschule wahrscheinlich gewachsen sein wird, bewilligt der Schulrat nach Rücksprache mit den Eltern und der Lehrperson den Übertritt in die Primarschule. Zur Erleichterung des Übertritts kann der Schulrat einen zeitlich befristeten Zusatzunterricht bewilligen.
 
-4. Audio- und Visiopädagogik
+<sup>2</sup> Der Übertritt in die Orientierungsschule richtet sich nach den §§ 63 ff.
 
-In der Audio- beziehungsweise Visiopädagogik werden hör- oder sehbehinderte Kinder und Jugendliche in schulischer, sozialer, psychischer und
-behindertenspezifischer Hinsicht begleitet.
-C.
-§ 36p
+###### § 57 \* Orientierungsschule 1. Promotionsbereiche
 
-Schulische Fördermassnahmen
-Begabungsförderung
+<sup>1</sup> In der Orientierungsschule gibt es die Promotionsbereiche Deutsch, Fremdsprachen, Mathematik sowie Natur, Mensch, Gesellschaft. Dabei umfasst:
 
-Als Massnahmen der Begabungsförderung gelten insbesondere:
-1. differenzierter und individualisierter Unterricht in der Regelklasse;
-2. Beratung der Regelklassenperson und der Erziehungsberechtigten
-durch die Förderlehrperson;
-3. Anreicherung der Unterrichtsangebote, die den Interessen und Fähigkeiten der Lernenden Rechnung tragen;
-4. beschleunigtes Durcharbeiten des Lernstoffs;
-5. klassenübergreifende Projekte;
-6
-Überspringen einer Klasse gemäss Art. 31 des Volksschulgesetzes2.
-§ 36q
+- 1. der Promotionsbereich Deutsch das Fach Deutsch;
+- 2. der Promotionsbereich Fremdsprachen die Fächer Englisch und Französisch;
+- 3. der Promotionsbereich Mathematik das Fach Mathematik;
+- 4. der Promotionsbereich Natur, Mensch, Gesellschaft die Fächergruppe Geografie, Geschichte sowie Natur und Technik.
 
-Deutsch als Zweitsprache
+###### § 58 2. Beförderung in die nächste Klasse
 
-Schülerinnen und Schüler mit Deutsch als Zweitsprache und mangelnden
-Kenntnissen erhalten eine Förderung in Deutsch. Während der Dauer eines halben Jahres erfolgt eine intensive Förderung im Umfang von wöchentlich vier bis acht Lektionen. Danach wird die Förderung in angemessener Intensität fortgeführt.
-IV.
+<sup>1</sup> Schülerinnen und Schüler der Orientierungsschule, die am Ende des 2. Semesters eines Schuljahres in drei der vier Promotionsbereiche genügende Noten vorweisen, steigen in die nächste Klasse auf. \*
 
-BEURTEILUNG UND PROMOTION
+<sup>2</sup> Damit ein Promotionsbereich als erfüllt gilt, muss:
 
-A.
+- 1. im Promotionsbereich Deutsch eine genügende Note erreicht werden;
+- 2. im Promotionsbereich Fremdsprachen mindestens in einer obligatorischen Fremdsprache eine genügende Note erreicht werden;
+- 3. im Promotionsbereich Mathematik eine genügende Note erreicht werden;
+- 4. \* im Promotionsbereich Natur, Mensch, Gesellschaft im Durchschnitt der Fächer Geografie, Geschichte sowie Natur und Technik eine genügende Note erreicht werden, wobei der Durchschnitt auf halbe Noten zu runden ist.
 
-Beurteilung
+<sup>3</sup> Schülerinnen und Schüler der Stammklasse A beziehungsweise des Niveaus A mit ungenügenden Leistungen gemäss § 89 und § 92 steigen in die nächste Klasse auf, werden jedoch in die Stammklasse B beziehungsweise ins Niveau B versetzt.
 
-§ 37
+###### § 59 \* 3. Ausnahme
 
-Grundsatz
+<sup>1</sup> Schülerinnen und Schüler, die gemäss § 77 eine integrative Förderung erhalten oder die durch Deutschunterricht für Fremdsprachige gefördert werden und die Voraussetzungen für die Promotion nicht erfüllen, können durch Entscheid der Klassenlehrperson und der Schulleitung dennoch promovieren.
 
-Die Beurteilung der Schülerinnen und Schüler erfolgt ganzheitlich.
+###### § 60 Gemeinsame Bestimmungen 1. Gefährdete Promotion
 
-20
+<sup>1</sup> Ist die Promotion gefährdet, sind die Eltern durch die Schulleitung und die Klassenlehrperson spätestens drei Monate vor Ende des Schuljahres schriftlich darüber zu informieren.
 
-Volksschulverordnung, VSV
+###### § 61 2. Rückversetzung
 
-§ 38
+<sup>1</sup> Eine Rückversetzung in die nächsttiefere Klasse ist im gegenseitigen Einvernehmen jederzeit möglich.
 
-312.11
+###### § 62 3. Nichtpromotion
 
-Standortgespräch28
-1. Zweck
+<sup>1</sup> Wer die Voraussetzung für die Promotion gemäss § 55 und § 58 nicht erfüllt, wiederholt die Klasse; vorbehalten bleiben Ausnahmen gemäss § 56 und § 59. \*
 
-1 Das Standortgespräch zwischen der Klassenlehrperson und den Eltern dient dem Austausch von Informationen über die schulische Entwicklung, die Leistungsanforderungen, den Leistungsstand, den Leistungsfortschritt, das Arbeitsverhalten und das Sozialverhalten.
-2
+<sup>2</sup> Die 6. Klasse der Primarschule kann nur mit Bewilligung der Schulbehörde wiederholt werden. Eine Wiederholung kann bewilligt werden, wenn besondere Umstände, insbesondere längere Krankheit der Schülerin oder des Schülers, Zuzug aus anderen Schulverhältnissen oder Fremdsprachigkeit, vorliegen.
 
-Es findet in der Regel im Beisein der Schülerin oder des Schülers statt.
+## 4.3 Übertritt in die Kooperative und die Integrierte Orientierungsschule oder in die Werkschule
 
-§ 39
+### 4.3.1 Allgemeine Bestimmungen
 
-2. Durchführung31
+###### § 63 Begriff
 
-1 In der 1. bis 6. Klasse findet jeweils mindestens ein Standortgespräch
-im Verlauf des Schuljahres statt; bei Bedarf werden weitere Standortgespräche durchgeführt.
-2 Im Verlauf der Schulzeit in der Orientierungsschule finden mindestens
-zwei Gespräche zur Standortbestimmung statt, eines davon im 8. Schuljahr.
-3 In der Werkschule findet jährlich mindestens ein Standortgespräch
-statt.
+<sup>1</sup> In diesem Abschnitt wird als Übertritt der Wechsel von der 6. Klasse der Primarschule oder der Kleinklasse in die 1. Klasse der Kooperativen beziehungsweise der Integrierten Orientierungsschule oder der Werkschule bezeichnet.
 
-§ 39a
+<sup>2</sup> Für den Übertritt von der Primarschule oder der Orientierungsschule in die Mittelschule gilt die Mittelschulgesetzgebung[^18].
 
-Leistungsbeurteilung33
-1. Beurteilungsanlässe
+###### § 64 Grundsatz
 
-1 Die Leistungsbeurteilung in den einzelnen Fächern erfolgt im Rahmen
-von Beurteilungsanlässen mit Noten.
-2 Die Anzahl der Beurteilungsanlässe muss genügend gross sein, um
-eine aussagekräftige und ausgewogene Beurteilung zu gewährleisten.
-3 Als Beurteilungsanlässe gelten schriftliche, mündliche und praktische
-Leistungserhebungen sowie Schülerprojekte.
+<sup>1</sup> Das Übertrittsverfahren soll eine möglichst eignungsgerechte Zuweisung der Schülerinnen und Schüler zu den Schultypen der Orientierungsschule gewährleisten.
 
-§ 39b
+<sup>2</sup> Der Zuweisungsentscheid ist in enger Zusammenarbeit zwischen den Eltern, den Lehrpersonen sowie den Schülerinnen und Schülern zu treffen.
 
-2. Anforderungen
+###### § 65 Kantonale Übertrittskommission
 
-1 Die Beurteilungen müssen rechtsgleich und nachvollziehbar sein sowie sich nach vorgegebenen Kriterien richten.
+<sup>1</sup> Die Bildungsdirektion wählt eine kantonale Übertrittskommission. Sie setzt sich zusammen aus Vertreterinnen und Vertretern des Amtes für Volksschulen sowie aus Lehrpersonen aller am Übertrittsverfahren beteiligten Schulen.
 
-Die Bildungsdirektion erlässt Richtlinien zur Leistungsbeurteilung
-§ 40
+<sup>2</sup> Die Übertrittskommission hat folgende Aufgaben:
 
-Beurteilung des Arbeits- und Sozialverhaltens28
+- 1. sie legt jährlich den Zeitplan für das Übertrittsverfahren fest;
+- 2. sie begleitet das Übertrittsverfahren;
+- 3. sie berät die zuständige Schulleitung;
+- 4. sie prüft jährlich die anteilsmässige Verteilung auf die verschiedenen Schultypen. Bei starken Veränderungen klärt sie im Gespräch mit den betroffenen Lehrpersonen die Ursachen ab.
 
-1 Im Arbeitsverhalten werden die Lernziele „selbständig arbeiten“, „sorgfältig arbeiten“, „sich aktiv am Unterricht beteiligen“ und „eigene Fähigkeiten realistisch einschätzen“ beurteilt.
+###### § 66 \* Zuweisungskriterien
 
-Stand: 15. Januar 2020
+<sup>1</sup> Für die Zuweisung der Schülerinnen und Schüler zu den Schultypen der Kooperativen beziehungsweise Integrierten Orientierungsschule oder der Werkschule sind die gemittelten Zeugnisnoten der beiden letzten vor dem Übertrittsentscheid ausgestellten Semesterzeugnisse massgebend.
 
-21
+###### § 67 Versetzung
 
-312.11
+<sup>1</sup> Schülerinnen und Schüler sind grundsätzlich berechtigt, den Schultyp der Orientierungsschule, dem sie zugewiesen wurden, während eines Jahres zu besuchen.
 
-Volksschulverordnung, VSV
+<sup>2</sup> Während des Schuljahres ist die Versetzung in einen anderen Schultyp nur ausnahmsweise und im Einverständnis mit den Eltern möglich.
 
-2 Im Sozialverhalten werden die Lernziele „mit anderen Zusammenarbeiten“, „konstruktiv mit Kritik umgehen“, „respektvoll mit anderen umgehen“ und „Regeln einhalten“ beurteilt.
-3 Die Lernziele im Arbeits- und Sozialverhalten werden mit den Prädikaten „vollumfänglich erfüllt“, „mehrheitlich erfüllt“, „teilweise erfüllt“ und
-„nicht erfüllt“ beurteilt.
-4 Die Beurteilung der Schülerinnen und Schüler im Arbeits- und Sozialverhalten erfolgt durch die Klassenlehrperson. Sie bezieht die anderen
-Lehrpersonen, welche die Klasse unterrichten, in die Beurteilung ein.
+###### § 68 Neu zugezogene Schülerinnen und Schüler
 
-§ 41
+<sup>1</sup> Ergebnisse von Zuweisungsverfahren anderer Kantone werden anerkannt.
 
-Zeugnisse
+<sup>2</sup> Bei Schülerinnen und Schülern, die im Jahr vor dem Zuweisungsentscheid neu in die Schule der Gemeinde eingetreten sind, ist die Beurteilung durch die ehemalige Lehrperson beim Zuweisungsentscheid nach Möglichkeit zu berücksichtigen.
 
-1 Zeugnisse geben Auskunft über die erbrachten schulischen Leistungen, über die Schullaufbahn sowie über das Arbeits- und Sozialverhalten.28
-2 Für die Zeugnisse sind die von der Bildungsdirektion bestimmten
-Zeugnisformulare zu verwenden.
+###### § 69 Privatschulen
 
-Im Zeugnis eingetragen werden:
-Angaben zur Schülerin oder zum Schüler;
-Schulstufe, Schulart und Klasse;
-die integrierte sonderpädagogische Förderung und pädagogischtherapeutische Massnahmen;
-4. das Datum des Standortgesprächs in der 1. und 2. Klasse;
-5. die Beurteilung der Leistungen;
-6. die Beurteilung des Arbeits- und Sozialverhaltens;
-7. Bemerkungen;
-8. der Promotionsentscheid;
-9. die Stammklasse und das Niveau der betreffenden Fächer in der
-Orientierungsschule.28
-3
+<sup>1</sup> Für den Übertritt von Schülerinnen und Schülern, die eine Privatschule besucht haben, richtet sich das Verfahren sinngemäss nach §§ 63–82.
 
-1.
-2.
-3.
+### 4.3.2 Übertrittsverfahren
 
-4 Gegen den Promotionsentscheid kann bei der Schulbehörde Einsprache erhoben werden.30
+###### § 70 Zeitplan
 
-§ 42
+<sup>1</sup> Die Anmeldetermine und der Zeitplan für das Übertrittsverfahren werden von der Übertrittskommission jeweils vor Schuljahresbeginn festgelegt und den Schulgemeinden sowie der Mittelschule mitgeteilt.
 
-Zeugnisabgabe28
+###### § 71 \* Elterninformation
 
-1 In der 1. und 2. Klasse wird das Zeugnis am Ende des Schuljahres
-abgegeben.
-2 In der 3. bis 9. Klasse wird das Zeugnis jeweils am Ende des 1. und
-des 2. Semesters abgegeben.
+<sup>1</sup> Die Lehrperson orientiert die Eltern spätestens bis zum 1. November der 5. Klasse im Rahmen eines Elternabends über das Übertrittsverfahren.
 
-22
+<sup>2</sup> Die Lehrperson informiert die Eltern bis Ende November der 6. Klasse im Rahmen eines Elternabends über weiterführende Bildungswege.
 
-312.11
+###### § 72 Objektivierung der Leistungsbeurteilung
 
-Volksschulverordnung, VSV
+<sup>1</sup> Als Hilfe für die Beurteilung werden in der 5. und 6. Klasse standardisierte Schulleistungsmessungen durchgeführt. \*
 
-§ 43
+<sup>2</sup> Die Lehrperson kann Schülerinnen und Schüler mit persönlichen Lernzielen davon befreien.
 
-Einsichtnahme ins Zeugnis
+###### § 73 Übertrittsgespräche
 
-1 Das Zeugnis ist von den Eltern einzusehen, zu unterschreiben und der
-Klassenlehrperson zurückzugeben.
-2 Die Eltern bestätigen mit ihrer Unterschrift die Einsichtnahme ins
-Zeugnis, die Teilnahme am Standortgespräch oder die Kenntnisnahme
-eines schriftlichen Lernberichts. Eine weitere Bedeutung kommt der Unterschrift nicht zu.28
-3 Wird die Unterschrift von den Eltern verweigert, ist dies von der Lehrperson mit „Unterschrift verweigert“ im Zeugnis zu vermerken.
+<sup>1</sup> In der 6. Klasse bespricht die Lehrperson mit den Eltern und der Schülerin oder dem Schüler, welcher Schultyp der Orientierungsschule den Fähigkeiten der Schülerin oder des Schülers entspricht.
 
-§ 44
+<sup>2</sup> Die Eltern können zu diesen Gesprächen eine Person ihres Vertrauens beiziehen, wenn sie die Interessen des Kindes nur ungenügend vertreten können.
 
-Beurteilung in der 1. und 2. Klasse28
+###### § 74 \* Übertritt in die Orientierungsschule
 
-Das Zeugnis für die 1. und 2. Klasse bestätigt lediglich den Schulbesuch
-sowie den Promotionsentscheid. Die eigentliche Beurteilung der Leistungen, des Arbeits- und Sozialverhaltens sowie der schulischen Entwicklung findet in der 1. und 2. Klasse anlässlich der Standortgespräche statt.
-§ 45
+<sup>1</sup> Für den Übertritt in die Kooperative oder Integrierte Orientierungsschule ist in mindestens zwei der drei Leistungsbereiche Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft die Note 4.0 erforderlich.
 
-…28
+###### § 75 Ausnahme
 
-§ 46
+<sup>1</sup> Schülerinnen und Schüler, die durch Deutschunterricht für Fremdsprachige gefördert werden und die Voraussetzungen für den Übertritt nicht erfüllen, können durch Entscheid der Klassenlehrperson und der Schulleitung dennoch an die Orientierungsschule übertreten.
 
-Bewertung im Zeugnis28
+###### § 76 \* Zuweisung zu den Stammklassen der Kooperativen Orientierungsschule
 
-1 In der 3. bis 9. Klasse werden die Leistungen in den Fächern zusammenfassend mit Noten bewertet. Die Bewertung erfolgt mit den Ziffern 6
-bis 1 sowie mit halben Noten (5.5; 4.5; 3.5; 2.5; 1.5).
-2 Bedeutung der Noten:
-6 sehr gut
-4 genügend
-5 gut
-3 ungenügend
+<sup>1</sup> Für den Eintritt in die Stammklasse A sind die Fächer Deutsch sowie Natur, Mensch, Gesellschaft massgebend.
 
-2 schwach
-1 sehr schwach
+<sup>2</sup> Der Durchschnitt der doppelt gewichteten Deutschnote und der Note für Natur, Mensch, Gesellschaft der beiden massgebenden Semesterzeugnisse muss mindestens 4.8 ergeben.
 
-3 Die Beurteilung des Arbeits- und Sozialverhaltens richtet sich nach
-§ 40.
+<sup>3</sup> Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in die Stammklasse B ein; vorbehalten bleibt § 74.
 
-§ 47
+###### § 77 Übertritt in die Werkschule
 
-Fächer ohne Noten31
+<sup>1</sup> Schülerinnen und Schüler, die in mindestens zwei der drei Leistungsbereiche Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft die Note 4.0 nicht erreichen oder deren Beurteilung auf persönlichen Lernzielen beruht, treten in die Werkschule ein. \*
 
-1 Im Zeugnis der Primarschule werden für das Modul Medien und Informatik sowie für den konfessionellen Religionsunterricht keine Beurteilungen ausgewiesen.
-2 Im Zeugnis der Orientierungsschule werden für das Fach Lebenskunde sowie für den konfessionellen Religionsunterricht keine Beurteilungen ausgewiesen.
-3 Für diese Fächer wird im Zeugnis lediglich der Besuch des Unterrichts
-bestätigt.
+<sup>2</sup> Schülerinnen und Schüler, die in die Werkschule einzuteilen wären, können in der Orientierungsschule unterrichtet werden, sofern die notwendige sonderpädagogische Förderung gewährleistet ist.
 
-Stand: 15. Januar 2020
+<sup>3</sup> Bei der integrativen Förderung hat die Schülerin oder der Schüler mindestens zwei Drittel des wöchentlichen Unterrichts in der Regelklasse zu besuchen.
 
-23
+###### § 78 Zuweisungsempfehlung der Lehrperson
 
-312.11
-§ 48
+<sup>1</sup> Die Lehrperson teilt den Eltern ihre Zuweisungsempfehlung schriftlich mit. Der Termin richtet sich nach dem Zeitplan der Übertrittskommission.
 
-Volksschulverordnung, VSV
+###### § 79 Anmeldung durch die Eltern
 
-Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen24
+<sup>1</sup> Die Eltern melden ihr Kind bis zum Termin gemäss Zeitplan der Übertrittskommission für den von ihnen gewünschten Schultyp an. Die Anmeldungen werden von der Lehrperson entgegen genommen und an die Schulleitung weitergeleitet.
 
-1 Das Zeugnis der Regelschule gilt grundsätzlich für alle Schülerinnen
-und Schüler.
-2 Schülerinnen und Schüler, die sonderpädagogisch gefördert werden,
-können mit dem Einverständnis der Eltern in jenen Fächern nach individuellen Massstäben beurteilt werden, in denen sie dem regulären Unterricht nicht zu folgen vermögen. Im Zeugnis werden diese Fächer nicht
-benotet, sondern mit einem Sternvermerk gekennzeichnet. In der Rubrik
-Bemerkungen erfolgt der Eintrag: „Persönliche Lernziele, spezielle Förderung“.28
-3 Fremdsprachige Kinder können während der ersten zwei Jahre nach
-ihrem Zuzug in einzelnen Fächern aufgrund individueller Massstäbe beurteilt werden. Im Zeugnis werden diese Fächer mit folgendem Vermerk
-gekennzeichnet „Fremdsprachigkeit. Die Beurteilung beruht auf persönlichen Lernzielen“.
-4 Schülerinnen und Schüler der Kleinklassen erhalten das Zeugnis der
-Primarschule mit dem Vermerk: "Kleinklasse".
-5 Schülerinnen und Schüler der Werkschule erhalten das Zeugnis der
-Orientierungsschule mit dem Vermerk: "Werkschule".
-6
+###### § 80 \* Verfahren bei Uneinigkeit 1. Einleitung des Verfahrens
 
-…28
+<sup>1</sup> Die Anmeldung wird von der Schulleitung an das Amt für Volksschulen zuhanden der kantonalen Übertrittskommission weitergeleitet, wenn:
 
-§ 49
+- 1. die Eltern ihr Kind für einen anderen Schultyp anmelden als für den von der Lehrperson empfohlenen (Integrierte beziehungsweise kooperative Orientierungsschule an Stelle der Werkschule oder Stammklassenunterschied); oder
+- 2. die Schulleitung mit der Zuweisungsempfehlung der Lehrperson und der Anmeldung der Eltern nicht einverstanden ist.
 
-…28
+<sup>2</sup> Der Übertrittskommission sind die Kopien der Zeugnisse der letzten drei Schuljahre sowie ein Bericht der Lehrperson beizulegen.
 
-§ 50
-Administrative Eintragungen28
-1 In der Rubrik „Bemerkungen“ erfolgen administrative Eintragungen sowie der Vermerk zu den persönlichen Lernzielen.
-2 Administrative Eintragungen umfassen beispielsweise die Begründung längerer Absenzen, den Ein- oder Austritt während des Schuljahres,
-Fremdsprachigkeit, den Besuch des Deutschunterrichts für Fremdsprachige.
-§ 51
+###### § 81 2. kantonale Übertrittskommission
 
-Absenzen
+<sup>1</sup> Die Übertrittskommission stellt der Schulbehörde nach Anhörung der Eltern, der Lehrperson und der Schulleitung sowie aufgrund eigener Abklärungen einen Zuweisungsantrag. \*
 
-1 In der Primarschule werden entschuldigte und unentschuldigte Absenzen in Anzahl Halbtagen eingetragen. Längere Abwesenheiten werden in
-der Rubrik „Bemerkungen“ begründet.28
+<sup>2</sup> Die Übertrittskommission kann:
 
-24
+- 1. insbesondere im Zusammenhang mit Übertritten aus der Kleinklasse oder in die Werkschule den Schulpsychologischen Dienst beiziehen;
+- 2. Schülerinnen und Schüler zu Prüfungen aufbieten.
 
-Volksschulverordnung, VSV
+###### § 82 3. Entscheid
 
-312.11
+<sup>1</sup> Die Schulbehörde entscheidet bis zum Termin gemäss Zeitplan der Übertrittskommission über die Zuweisung zum Schultyp oder zur Stammklasse. Für den Entscheid berücksichtigt sie:
 
-2 In der Orientierungsschule werden entschuldigte Absenzen in Anzahl
-Halbtagen eingetragen, unentschuldigte Absenzen in Anzahl Lektionen.
+- 1. die Zuweisungsempfehlung der Lehrperson;
+- 2. die Anmeldung der Eltern;
+- 3. einen allfälligen Zuweisungsantrag der kantonalen Übertrittskommission.
 
-§ 52
+<sup>2</sup> Der Zuweisungsentscheid ist den Eltern schriftlich mitzuteilen.
 
-Korrekturen
+###### § 83 \* Zuweisung zu den Niveaus in einzelnen Fächern
 
-Korrekturen im Zeugnis sind nicht gestattet.
-B.
-§ 53
+<sup>1</sup> Auf Beginn der Orientierungsschule erfolgt die Zuweisung zu den Niveaus in folgenden Fächern:
 
-Promotion
-Grundsatz
+- 1. Mathematik in der Kooperativen und Integrierten Orientierungsschule;
+- 2. Deutsch in der Integrierten Orientierungsschule;
+- 3. Französisch und Englisch in der Kooperativen und Integrierten Orientierungsschule.
 
-1 Massgebend für die Promotion ist die Beurteilung der Leistungen in
-den Promotionsbereichen.
+<sup>2</sup> Für die Zuweisung zum Niveau A ist die Note 4.8 erforderlich. Massgebend sind die gemittelten Zeugnisnoten der beiden letzten vor dem Übertrittsentscheid ausgestellten Semesterzeugnisse. Wer diese Leistungen nicht erfüllt, wird dem Niveau B zugewiesen. \*
 
-Den Promotionsentscheid gemäss Art. 31 des Volksschulgesetzes2
-bereitet die Klassenlehrperson vor.
-2
+###### § 84 Rückmeldegespräche
 
-3 Die Klassenlehrperson trägt den Promotionsentscheid am Ende des
-Schuljahres ins Zeugnis ein.
+<sup>1</sup> Gegen Ende des 1. Semesters führen die Lehrpersonen der 1. Klasse der Orientierungsschule mit den im vorangegangenen Schuljahr unterrichtenden Lehrpersonen ein Gespräch über die schulische Entwicklung der Schülerinnen und Schüler.
 
-§ 54
+## 4.4 Wechsel der Stammklasse und des Niveaus in der Orientierungsschule
 
-Primarstufe
-1. Promotionsbereiche31
+###### § 85 Grundsatz
 
-Auf der Primarstufe gibt es die Promotionsbereiche Deutsch, Mathematik
-sowie Natur, Mensch, Gesellschaft.
-§ 55
+<sup>1</sup> In der Kooperativen Orientierungsschule erfolgt der Wechsel der Stammklasse gemäss § 90.
 
-2. Beförderung in die nächste Klasse
+<sup>2</sup> In der Kooperativen und in der Integrierten Orientierungsschule erfolgt in einzelnen Fächern der Wechsel des Niveaus gemäss den §§ 86–89.
 
-Schülerinnen und Schüler der Primarstufe, die am Ende des 2. Semesters eines Schuljahres in zwei der drei Promotionsbereiche genügende
-Beurteilungen vorweisen, steigen in die nächste Klasse auf.
-§ 56
+###### § 86 Wechsel in einem Fach vom Niveau B ins Niveau A 1. Voraussetzungen
 
-3. Ausnahmen
+<sup>1</sup> Voraussetzung für ein Gesuch auf probeweisen Wechsel sind gute bis sehr gute Leistungen im betreffenden Fach im Niveau B während mindestens zehn Schulwochen sowie der Wille, Rückstände im Lernstoff aufzuarbeiten.
 
-1 Schülerinnen und Schüler, die durch Deutschunterricht für Fremdsprachige oder durch pädagogisch-therapeutische Massnahmen gefördert
-werden und die Voraussetzungen für die Promotion nicht erfüllen, können
-durch Entscheid der Klassenlehrperson und der Schulleitung dennoch
-promovieren.
-2 Schülerinnen und Schüler, die durch heilpädagogische Schulungsformen mit persönlichen Lernzielen gefördert werden, steigen in der Regel
-in die nächste Klasse auf.
+###### § 87 2. Gesuch
 
-Stand: 15. Januar 2020
+<sup>1</sup> Das Gesuch kann durch die Eltern oder die zuständige Lehrperson jeweils in der zweiten Hälfte des Monats November, beim Zeugnistermin im Januar sowie am Ende des Schuljahres mündlich gestellt werden.
 
-25
+<sup>2</sup> Über das Gesuch entscheidet die Klassenlehrperson nach Absprache mit den betroffenen Lehrpersonen.
 
-312.11
-§ 56a
+<sup>3</sup> Wird der probeweise Wechsel abgelehnt, können die Eltern Einsprache bei der Schulbehörde erheben. \*
 
-Volksschulverordnung, VSV
+###### § 88 \* 3. Probezeit und Entscheid
 
-4. Übertritt von der Kleinklasse24
+<sup>1</sup> Die Probezeit dauert acht bis zehn Schulwochen.
 
-1 Entwickelt sich eine Schülerin oder ein Schüler in der Kleinklasse derart, dass sie oder er den Anforderungen der Primarschule wahrscheinlich
-gewachsen sein wird, bewilligt der Schulrat nach Rücksprache mit den
-Eltern und der Lehrperson den Übertritt in die Primarschule. Zur Erleichterung des Übertritts kann der Schulrat einen zeitlich befristeten Zusatzunterricht bewilligen.
-2
+<sup>2</sup> Sie ist bestanden, wenn die Leistungen im Niveau A genügend sind.
 
-Der Übertritt in die Orientierungsschule richtet sich nach den §§ 63 ff.
+<sup>3</sup> Die Schulleitung entscheidet über den Wechsel.
 
-§ 57
+<sup>4</sup> Gegen den Entscheid kann bei der Schulbehörde Einsprache erhoben werden.
 
-Orientierungsschule
-1. Promotionsbereiche31
+###### § 89 Wechsel in einem Fach vom Niveau A ins Niveau B
 
-In der Orientierungsschule gibt es die Promotionsbereiche Deutsch,
-Fremdsprachen, Mathematik sowie Natur, Mensch, Gesellschaft. Dabei
-umfasst:
-1. der Promotionsbereich Deutsch das Fach Deutsch;
-2. der Promotionsbereich Fremdsprachen die Fächer Englisch und
-Französisch;
-3. der Promotionsbereich Mathematik das Fach Mathematik;
-4. der Promotionsbereich Natur, Mensch, Gesellschaft die Fächergruppe Geografie, Geschichte sowie Natur und Technik.
-§ 58
+<sup>1</sup> Ist eine Schülerin oder ein Schüler im Niveau A überfordert, kann in Absprache zwischen Eltern, Schülerin oder Schüler und Lehrperson ein Wechsel ins Niveau B erfolgen. Das Einverständnis der Eltern wird schriftlich festgehalten.
 
-2. Beförderung in die nächste Klasse
+<sup>2</sup> Nach einer nicht genügenden Note in einem Semesterzeugnis, folgt eine Bewährungsphase von zehn Schulwochen. Werden in dieser Zeit mindestens genügende Leistungen erbracht, verbleibt die Schülerin oder der Schüler im Niveau A.
 
-1 Schülerinnen und Schüler der Orientierungsschule, die am Ende des
-2. Semesters eines Schuljahres in drei der vier Promotionsbereiche genügende Noten vorweisen, steigen in die nächste Klasse auf.31
+<sup>3</sup> Ein Wechsel vom Niveau A ins Niveau B findet statt, wenn in der Bewährungsphase keine genügenden Leistungen erzielt wurden oder im nächsten Semesterzeugnis erneut keine genügende Note erreicht wurde.
 
-Damit ein Promotionsbereich als erfüllt gilt, muss:
-im Promotionsbereich Deutsch eine genügende Note erreicht werden;
-2. im Promotionsbereich Fremdsprachen mindestens in einer obligatorischen Fremdsprache eine genügende Note erreicht werden;
-3. im Promotionsbereich Mathematik eine genügende Note erreicht
-werden;
-4. im Promotionsbereich Natur, Mensch, Gesellschaft im Durchschnitt
-der Fächer Geografie, Geschichte sowie Natur und Technik eine genügende Note erreicht werden, wobei der Durchschnitt auf halbe Noten zu runden ist.31
-2
+<sup>4</sup> Die Schulleitung entscheidet über den Wechsel. \*
 
-1.
+<sup>5</sup> Gegen den Entscheid kann bei der Schulbehörde Einsprache erhoben werden. \*
 
-3 Schülerinnen und Schüler der Stammklasse A beziehungsweise des
-Niveaus A mit ungenügenden Leistungen gemäss § 89 und § 92 steigen
+###### § 90 Wechsel der Stammklasse in der Kooperativen Orientierungsschule 1. Grundsatz
 
-26
+<sup>1</sup> Für den Wechsel der Stammklasse werden die Leistungen im Fach Deutsch und in der Fächergruppe Geografie, Geschichte sowie Natur und Technik berücksichtigt. \*
 
-Volksschulverordnung, VSV
+<sup>2</sup> Ein Wechsel der Stammklasse findet in der Regel am Ende des Schuljahres statt. Die Eltern können bis spätestens zum 25. März einen Wechsel beantragen.
 
-312.11
+###### § 91 2. Wechsel der Stammklasse B in die Stammklasse A
 
-in die nächste Klasse auf, werden jedoch in die Stammklasse B beziehungsweise ins Niveau B versetzt.
-§ 59
+<sup>1</sup> Voraussetzung für den Wechsel sind gute bis sehr gute Leistungen im Fach Deutsch und in der Fächergruppe Geografie, Geschichte sowie Natur und Technik. Es wird der Wille vorausgesetzt, Rückstände im Lernstoff aufzuarbeiten. \*
 
-3. Ausnahme24
+<sup>2</sup> Im Übrigen gelten für das Gesuch, die Probezeit und den Entscheid § 87 und § 88 sinngemäss.
 
-Schülerinnen und Schüler, die gemäss § 77 eine integrative Förderung
-erhalten oder die durch Deutschunterricht für Fremdsprachige gefördert
-werden und die Voraussetzungen für die Promotion nicht erfüllen, können
-durch Entscheid der Klassenlehrperson und der Schulleitung dennoch
-promovieren.
-§ 60
+###### § 92 3. Wechsel der Stammklasse A in die Stammklasse B
 
-Gemeinsame Bestimmungen
-1. Gefährdete Promotion
+<sup>1</sup> Schülerinnen und Schüler, die im Fach Deutsch und der Fächergruppe Geografie, Geschichte sowie Natur und Technik im Durchschnitt keine genügenden Leistungen erbringen, werden von der Stammklasse A in die Stammklasse B versetzt. \*
 
-Ist die Promotion gefährdet, sind die Eltern durch die Schulleitung und die
-Klassenlehrperson spätestens drei Monate vor Ende des Schuljahres
-schriftlich darüber zu informieren.
-§ 61
+<sup>2</sup> Ein Wechsel ist den Eltern bis spätestens drei Monate vor Ende des Schuljahres schriftlich anzukündigen.
 
-2. Rückversetzung
+# 5 Lehrpersonen
 
-Eine Rückversetzung in die nächsttiefere Klasse ist im gegenseitigen Einvernehmen jederzeit möglich.
-§ 62
+###### § 93–113 \* …
 
-3. Nichtpromotion
+# 6 Schulärztlicher und Schulzahnärztlicher Dienst
 
-1 Wer die Voraussetzung für die Promotion gemäss § 55 und § 58 nicht
-erfüllt, wiederholt die Klasse; vorbehalten bleiben Ausnahmen gemäss
-§ 56 und § 59.30
-2 Die 6. Klasse der Primarschule kann nur mit Bewilligung der Schulbehörde wiederholt werden. Eine Wiederholung kann bewilligt werden,
-wenn besondere Umstände, insbesondere längere Krankheit der Schülerin oder des Schülers, Zuzug aus anderen Schulverhältnissen oder
-Fremdsprachigkeit, vorliegen.
+## 6.1 Allgemeine Bestimmungen
 
-C.
+###### § 114 Zweck
 
-Übertritt in die Kooperative und die Integrierte Orientierungsschule oder in die Werkschule
+<sup>1</sup> Die Arbeit der schulärztlichen und schulzahnärztlichen Dienste bezweckt:
 
-1.
+- 1. die Vermittlung von Kenntnissen über medizinische und gesundheitsbezogene Themen sowie die Förderung eines verantwortungsvollen Gesundheitsverhaltens in allen Lebensbereichen;
+- 2. \* das rechtzeitige Erkennen von gesundheitlichen Problemen durch Untersuchungen des allgemeinen Gesundheitszustandes sowie der Zähne;
+- 3. die Durchführung vorbeugender Massnahmen.
 
-Allgemeine Bestimmungen
+###### § 115 Schweigepflicht
 
-§ 63
+<sup>1</sup> Die Schulbehörden, die Lehrpersonen sowie die Mitarbeiterinnen und Mitarbeiter des schulärztlichen sowie des schulzahnärztlichen Dienstes sind verpflichtet, über Tatsachen, die ihnen im Zusammenhang mit dem schulärztlichen und schulzahnärztlichen Dienst zur Kenntnis gelangen, zu schweigen.
 
-Begriff
+###### § 116 Berichterstattung
 
-1 In diesem Abschnitt wird als Übertritt der Wechsel von der 6. Klasse
-der Primarschule oder der Kleinklasse in die 1. Klasse der Kooperativen
+<sup>1</sup> Der schulärztliche und der schulzahnärztliche Dienst orientieren die Schulbehörden jährlich summarisch über das Ergebnis der Untersuchungen in den Schulen.
 
-Stand: 15. Januar 2020
+###### § 117 \* Formulare
 
-27
+<sup>1</sup> Die Benutzung der folgenden Formulare ist verbindlich:
 
-312.11
+- 1. Untersuchungskarte des schulärztlichen Dienstes;
+- 2. Elterninformationsbrief für die 1. Primarklasse;
+- 3. Elterninformationsbrief für das 9. Schuljahr;
+- 4. Fragebogen für die Untersuchung im 9. Schuljahr;
+- 5. Schulzahnpflegeheft.
 
-Volksschulverordnung, VSV
+## 6.2 Schulärztlicher Dienst
 
-beziehungsweise der Integrierten Orientierungsschule oder der Werkschule bezeichnet.
-2 Für den Übertritt von der Primarschule oder der Orientierungsschule
-in die Mittelschule gilt die Mittelschulgesetzgebung16.
+###### § 118 Bezeichnung und Unterstellung
 
-§ 64
+<sup>1</sup> Die Schulbehörde bezeichnet eine oder mehrere Schulärztinnen oder Schulärzte.
 
-Grundsatz
+<sup>2</sup> Der schulärztliche Dienst ist der Schulbehörde unterstellt.
 
-1 Das Übertrittsverfahren soll eine möglichst eignungsgerechte Zuweisung der Schülerinnen und Schüler zu den Schultypen der Orientierungsschule gewährleisten.
-2 Der Zuweisungsentscheid ist in enger Zusammenarbeit zwischen den
-Eltern, den Lehrpersonen sowie den Schülerinnen und Schülern zu treffen.
+###### § 119 Aufgaben
 
-§ 65
+<sup>1</sup> Der schulärztliche Dienst führt in Zusammenarbeit mit der Schulbehörde und den Lehrpersonen gesundheitsfördernde sowie präventive Massnahmen für die Schülerinnen und Schüler durch.
 
-Kantonale Übertrittskommission
+<sup>2</sup> Die Schulärztinnen und Schulärzte: \*
 
-1 Die Bildungsdirektion wählt eine kantonale Übertrittskommission. Sie
-setzt sich zusammen aus Vertreterinnen und Vertretern des Amtes für
-Volksschulen sowie aus Lehrpersonen aller am Übertrittsverfahren beteiligten Schulen.
-2
+- 1. beraten die Schulbehörde und die Lehrpersonen in allen schulärztlichen Fragen;
+- 2. beantragen den Schulbehörden den medizinisch bedingten Schulausschluss von Schülerinnen und Schülern;
+- 3. beantragen nach Rücksprache mit dem Schulpsychologischen Dienst die Überweisung von Schülerinnen und Schülern in Spezialschulen oder in stationäre Einrichtungen;
+- 4. wirken im Rahmen der schulinternen Weiterbildung der Lehrpersonen bei medizinischen Themen sowie Fragen der Gesundheitsförderung und Prävention mit;
+- 5. führen Reihenimpfungen gemäss § 125 durch;
+- 6. bilden sich weiter.
 
-1.
-2.
-3.
-4.
+<sup>3</sup> Therapeutische Massnahmen gehören nicht zum Arbeitsbereich des schulärztlichen Dienstes.
 
-Die Übertrittskommission hat folgende Aufgaben:
-sie legt jährlich den Zeitplan für das Übertrittsverfahren fest;
-sie begleitet das Übertrittsverfahren;
-sie berät die zuständige Schulleitung;
-sie prüft jährlich die anteilsmässige Verteilung auf die verschiedenen
-Schultypen. Bei starken Veränderungen klärt sie im Gespräch mit
-den betroffenen Lehrpersonen die Ursachen ab.
+###### § 120 Kantonsärztin beziehungsweise Kantonsarzt
 
-§ 66
-Zuweisungskriterien27
-Für die Zuweisung der Schülerinnen und Schüler zu den Schultypen der
-Kooperativen beziehungsweise Integrierten Orientierungsschule oder der
-Werkschule sind die gemittelten Zeugnisnoten der beiden letzten vor dem
-Übertrittsentscheid ausgestellten Semesterzeugnisse massgebend.
-§ 67
-Versetzung
-1 Schülerinnen und Schüler sind grundsätzlich berechtigt, den Schultyp
-der Orientierungsschule, dem sie zugewiesen wurden, während eines
-Jahres zu besuchen.
-2 Während des Schuljahres ist die Versetzung in einen anderen Schultyp nur ausnahmsweise und im Einverständnis mit den Eltern möglich.
-28
+<sup>1</sup> Die Kantonsärztin beziehungsweise der Kantonsarzt:
 
-Volksschulverordnung, VSV
+- 1. berät die Schulärztinnen und Schulärzte;
+- 2. organisiert in Zusammenarbeit mit der Fachstelle Lehrerinnen- und Lehrerweiterbildung die Weiterbildung der Lehrpersonen in medizinischen Belangen der Schule;
+- 3. organisiert oder vermittelt Weiterbildungsveranstaltungen für die schulärztlichen Dienste.
 
-312.11
+###### § 121 Mitwirkung der Lehrpersonen
 
-§ 68
-Neu zugezogene Schülerinnen und Schüler
-1 Ergebnisse von Zuweisungsverfahren anderer Kantone werden anerkannt.
-2 Bei Schülerinnen und Schülern, die im Jahr vor dem Zuweisungsentscheid neu in die Schule der Gemeinde eingetreten sind, ist die Beurteilung durch die ehemalige Lehrperson beim Zuweisungsentscheid nach
-Möglichkeit zu berücksichtigen.
-§ 69
-Privatschulen
-Für den Übertritt von Schülerinnen und Schülern, die eine Privatschule
-besucht haben, richtet sich das Verfahren sinngemäss nach § 63 - § 82.
-2.
+<sup>1</sup> Die Lehrpersonen wirken bei der Organisation und Durchführung von schulärztlichen Massnahmen mit.
 
-Übertrittsverfahren
+<sup>2</sup> Sie haben insbesondere: \*
 
-§ 70
-Zeitplan
-Die Anmeldetermine und der Zeitplan für das Übertrittsverfahren werden
-von der Übertrittskommission jeweils vor Schuljahresbeginn festgelegt
-und den Schulgemeinden sowie der Mittelschule mitgeteilt.
-§ 71
+- 1. Beobachtungen an Schülerinnen und Schülern, die auf eine Krankheit oder eine körperliche Anomalie schliessen lassen, den Eltern und, soweit nötig, dem schulärztlichen Dienst oder der Schulbehörde zu melden;
+- 2. Wahrnehmungen über abnormes psychisches Verhalten, Milieuschäden, Misshandlung oder Vernachlässigung der Schulleitung zu melden;
+- 3. in Absprache mit dem schulärztlichen Dienst die Schülerinnen und Schüler sowie die Eltern über bevorstehende Untersuchungen oder Impfungen zu informieren;
+- 4. das Schulzahnpflegeheft ihrer Schülerinnen und Schüler unter Verschluss zu halten und bei Klassenwechsel der neuen Klassenlehrperson zu übergeben;
+- 5. bei der Übernahme einer neuen Klasse diejenigen Schülerinnen und Schüler einer Nachuntersuchung zuzuweisen, die in der 1. Klasse nicht untersucht wurden;
+- 6. beim Wegzug einer Schülerin oder eines Schülers das Schulzahnpflegeheft der Schulleitung zur Weiterleitung an die Schulbehörde des neuen Schulortes zu übergeben;
+- 7. am Ende der Schulpflicht den austretenden Schülerinnen und Schülern das Schulzahnpflegeheft auszuhändigen.
 
-Elterninformation27
+###### § 122 \* Ärztliche Untersuchung im 1. Schuljahr 1. Verantwortung
 
-1 Die Lehrperson orientiert die Eltern spätestens bis zum 1. November
-der 5. Klasse im Rahmen eines Elternabends über das Übertrittsverfahren.
-2 Die Lehrperson informiert die Eltern bis Ende November der 6. Klasse
-im Rahmen eines Elternabends über weiterführende Bildungswege.
+<sup>1</sup> Die Eltern sind verantwortlich für die ärztliche Untersuchung ihres Kindes im Verlauf des ersten Schuljahres.
 
-§ 72
+<sup>2</sup> Sie bestimmen die Ärztin oder den Arzt.
 
-Objektivierung der Leistungsbeurteilung
+<sup>3</sup> Die Untersuchung hat bis zum 30. April des ersten Schuljahres zu erfolgen.
 
-1 Als Hilfe für die Beurteilung werden in der 5. und 6. Klasse standardisierte Schulleistungsmessungen durchgeführt.27
-2 Die Lehrperson kann Schülerinnen und Schüler mit persönlichen Lernzielen davon befreien.
+###### § 122a \* 2. Gutschein
 
-§ 73
+<sup>1</sup> Die Eltern erhalten zu Beginn des ersten Schuljahres einen Gutschein für eine ärztliche Untersuchung ihres Kindes.
 
-Übertrittsgespräche
+<sup>2</sup> Die Ärztin oder der Arzt rechnet spätestens bis zum 31. Mai den Gutschein zu Handen der zuständigen Schulleitung ab.
 
-1 In der 6. Klasse bespricht die Lehrperson mit den Eltern und der Schülerin oder dem Schüler, welcher Schultyp der Orientierungsschule den
-Fähigkeiten der Schülerin oder des Schülers entspricht.
+###### § 122b \* 3. Umfang
 
-Stand: 15. Januar 2020
+<sup>1</sup> Die Untersuchung umfasst die auf der Untersuchungskarte aufgeführten Organe und Organsysteme und dauert rund eine halbe Stunde. Die Befunde sind in die Untersuchungskarte einzutragen. Die Karte bleibt bei der Ärztin oder beim Arzt.
 
-29
+<sup>2</sup> Der Inhalt der Untersuchungskarte wird nach Rücksprache mit der Kantonsärztin oder dem Kantonsarzt durch die Bildungsdirektion festgelegt.
 
-312.11
+<sup>3</sup> Eine allfällige Behandlung ist nicht Bestandteil der Untersuchung. Dafür sind die Eltern verantwortlich und kostenpflichtig.
 
-Volksschulverordnung, VSV
+###### § 122c \* 4. Kontrolle
 
-2 Die Eltern können zu diesen Gesprächen eine Person ihres Vertrauens beiziehen, wenn sie die Interessen des Kindes nur ungenügend vertreten können.
+<sup>1</sup> Die Schulleitung kontrolliert anhand der eingegangenen Gutscheine, ob alle Schülerinnen und Schüler fristgerecht untersucht worden sind.
 
-§ 74
+<sup>2</sup> Ist die ärztliche Untersuchung bis zum 30. April nicht durchgeführt worden, ordnet die Schulleitung die Untersuchung bei der Schulärztin oder beim Schularzt an.
 
-Übertritt in die Orientierungsschule31
+###### § 123 \* Schulärztliche Gesundheitsberatung im 9. Schuljahr
 
-Für den Übertritt in die Kooperative oder Integrierte Orientierungsschule
-ist in mindestens zwei der drei Leistungsbereiche Deutsch, Mathematik
-sowie Natur, Mensch, Gesellschaft die Note 4.0 erforderlich.
-§ 75
+<sup>1</sup> Im Verlauf des ersten Semesters des 9. Schuljahres führt die Schulärztin oder der Schularzt in Zusammenarbeit mit der Klassenlehrperson während einer Doppellektion eine Gesundheitsberatung durch.
 
-Ausnahme
+<sup>2</sup> Die Schülerinnen und Schüler haben nachfolgend die Möglichkeit eines Individualgesprächs mit der Schulärztin oder dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher Probleme oder persönlicher Fragen.
 
-Schülerinnen und Schüler, die durch Deutschunterricht für Fremdsprachige gefördert werden und die Voraussetzungen für den Übertritt nicht
-erfüllen, können durch Entscheid der Klassenlehrperson und der Schulleitung dennoch an die Orientierungsschule übertreten.
-§ 76
+<sup>3</sup> Sie erhalten einen Gutschein für das Individualgespräch.
 
-Zuweisung zu den Stammklassen der Kooperativen
-Orientierungsschule31
+<sup>4</sup> Der Gutschein kann von der Schülerin oder dem Schüler spätestens bis zum 30. Juni eingelöst werden.
 
-1 Für den Eintritt in die Stammklasse A sind die Fächer Deutsch sowie
-Natur, Mensch, Gesellschaft massgebend.
-2 Der Durchschnitt der doppelt gewichteten Deutschnote und der Note
-für Natur, Mensch, Gesellschaft der beiden massgebenden Semesterzeugnisse muss mindestens 4.8 ergeben.
-3 Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in
-die Stammklasse B ein; vorbehalten bleibt § 74.
+###### § 124 Aus dem Ausland zuziehende Kinder
 
-§ 77
+<sup>1</sup> Die Schulleitung meldet Schülerinnen und Schüler, die aus dem Ausland kommend neu in die Schule eintreten, umgehend dem schulärztlichen Dienst zur Untersuchung an. Die Erstuntersuchung umfasst zusätzlich zur Untersuchung gemäss Untersuchungskarte eine Tuberkulinprobe sowie eine Kontrolle der Impfungen.
 
-Übertritt in die Werkschule
+###### § 125 \* Reihenimpfungen
 
-1 Schülerinnen und Schüler, die in mindestens zwei der drei Leistungsbereiche Deutsch, Mathematik sowie Natur, Mensch, Gesellschaft die
-Note 4.0 nicht erreichen oder deren Beurteilung auf persönlichen Lernzielen beruht, treten in die Werkschule ein.31
-2 Schülerinnen und Schüler, die in die Werkschule einzuteilen wären,
-können in der Orientierungsschule unterrichtet werden, sofern die notwendige sonderpädagogische Förderung gewährleistet ist.
-3 Bei der integrativen Förderung hat die Schülerin oder der Schüler mindestens zwei Drittel des wöchentlichen Unterrichts in der Regelklasse zu
-besuchen.
+<sup>1</sup> Auf Weisung der Kantonsärztin beziehungsweise des Kantonsarztes führt der schulärztliche Dienst Reihenimpfungen gemäss dem Impfplan des Bundesamtes für Gesundheit durch.
 
-30
+<sup>2</sup> Die Impfungen sind für die Schülerinnen und Schüler freiwillig und werden nur mit schriftlicher Zustimmung der Eltern durchgeführt.
 
-Volksschulverordnung, VSV
+###### § 126 Information
 
-§ 78
+<sup>1</sup> Die Schülerinnen und Schüler sowie die Eltern sind über alle vorgesehenen Untersuchungen und Impfungen rechtzeitig zu informieren.
 
-312.11
+<sup>2</sup> … \*
 
-Zuweisungsempfehlung der Lehrperson
+###### § 127 \* …
 
-Die Lehrperson teilt den Eltern ihre Zuweisungsempfehlung schriftlich mit.
-Der Termin richtet sich nach dem Zeitplan der Übertrittskommission.
-§ 79
+###### § 128 Lehrerinnen- und Lehrerweiterbildung
 
-Anmeldung durch die Eltern
+<sup>1</sup> Die Lehrerinnen und Lehrer werden im Rahmen der Weiterbildung über die wichtigsten Grundsätze sowie aktuelle Themen der Gesundheitsförderung und Prävention orientiert; dabei werden insbesondere die folgenden Themen behandelt:
 
-Die Eltern melden ihr Kind bis zum Termin gemäss Zeitplan der Übertrittskommission für den von ihnen gewünschten Schultyp an. Die Anmeldungen werden von der Lehrperson entgegen genommen und an die
-Schulleitung weitergeleitet.
-§ 80
+- 1. Missbrauch von Sucht- und Betäubungsmitteln sowie von Medikamenten;
+- 2. Geschlechtskrankheiten und andere ansteckende Erkrankungen;
+- 3. gesundheitsschädigende Umwelteinflüsse;
+- 4. persönliche Hygiene, Ernährung und Sexualität;
+- 5. Sportmedizin.
 
-Verfahren bei Uneinigkeit
-1. Einleitung des Verfahrens30
+## 6.3 Schulzahnärztlicher Dienst
 
-1 Die Anmeldung wird von der Schulleitung an das Amt für Volksschulen
-zuhanden der kantonalen Übertrittskommission weitergeleitet, wenn:
-1. die Eltern ihr Kind für einen anderen Schultyp anmelden als für den
-von der Lehrperson empfohlenen (Integrierte beziehungsweise kooperative Orientierungsschule an Stelle der Werkschule oder
-Stammklassenunterschied); oder
-2. die Schulleitung mit der Zuweisungsempfehlung der Lehrperson und
-der Anmeldung der Eltern nicht einverstanden ist.
-2 Der Übertrittskommission sind die Kopien der Zeugnisse der letzten
-drei Schuljahre sowie ein Bericht der Lehrperson beizulegen.
+###### § 129 Bezeichnung
 
-§ 81
-2. kantonale Übertrittskommission
-1 Die Übertrittskommission stellt der Schulbehörde nach Anhörung der
-Eltern, der Lehrperson und der Schulleitung sowie aufgrund eigener Abklärungen einen Zuweisungsantrag.30
-2 Die Übertrittskommission kann:
-1. insbesondere im Zusammenhang mit Übertritten aus der Kleinklasse
-oder in die Werkschule den Schulpsychologischen Dienst beiziehen;
-2. Schülerinnen und Schüler zu Prüfungen aufbieten.
-§ 82
-3. Entscheid
-1 Die Schulbehörde entscheidet bis zum Termin gemäss Zeitplan der
-Übertrittskommission über die Zuweisung zum Schultyp oder zur Stammklasse. Für den Entscheid berücksichtigt sie:
-1. die Zuweisungsempfehlung der Lehrperson;
-2. die Anmeldung der Eltern;
+<sup>1</sup> Die Schulbehörde bezeichnet eine oder mehrere Schulzahnärztinnen oder Schulzahnärzte.
 
-Stand: 15. Januar 2020
+<sup>2</sup> Der schulzahnärztliche Dienst ist der Schulbehörde unterstellt.
 
-31
+###### § 130 \* Aufgabe
 
-312.11
+<sup>1</sup> Der schulzahnärztliche Dienst führt während der obligatorischen Kindergarten- und Schulzeit jährlich bei allen Schülerinnen und Schülern eine Detailuntersuchung durch.
 
-Volksschulverordnung, VSV
+<sup>2</sup> In der 3. Klasse der Orientierungsschule findet eine Schulabschlussuntersuchung statt. Diese umfasst eine Bestandsaufnahme und zwei Röntgenbilder. Die Schülerinnen und Schüler erhalten für die Schulabschlussuntersuchung einen Gutschein, welcher bei einer Zahnarztpraxis ihrer Wahl binnen 6 Monaten eingelöst werden kann. \*
 
-3.
+###### § 131 Schulzahnpflegeheft
 
-einen allfälligen Zuweisungsantrag der kantonalen Übertrittskommission.
-2 Der Zuweisungsentscheid ist den Eltern schriftlich mitzuteilen.
+<sup>1</sup> Die Ergebnisse der Zahnuntersuchung werden in das Schulzahnpflegeheft eingetragen.
 
-§ 83
-Zuweisung zu den Niveaus in einzelnen Fächern20
-1 Auf Beginn der Orientierungsschule erfolgt die Zuweisung zu den Niveaus in folgenden Fächern:
-1. Mathematik in der Kooperativen und Integrierten Orientierungsschule;
-2. Deutsch in der Integrierten Orientierungsschule;
-3. Französisch und Englisch in der Kooperativen und Integrierten Orientierungsschule.
-2 Für die Zuweisung zum Niveau A ist die Note 4.8 erforderlich. Massgebend sind die gemittelten Zeugnisnoten der beiden letzten vor dem
-Übertrittsentscheid ausgestellten Semesterzeugnisse. Wer diese Leistungen nicht erfüllt, wird dem Niveau B zugewiesen.27
-§ 84
-Rückmeldegespräche
-Gegen Ende des 1. Semesters führen die Lehrpersonen der 1. Klasse
-der Orientierungsschule mit den im vorangegangenen Schuljahr unterrichtenden Lehrpersonen ein Gespräch über die schulische Entwicklung
-der Schülerinnen und Schüler.
-D.
+###### § 132 Verzicht auf die Untersuchung
 
-§ 85
+<sup>1</sup> Auf die jährliche schulzahnärztliche Untersuchung kann verzichtet werden, wenn der Schüler oder die Schülerin im laufenden Schuljahr in zahnärztlicher Behandlung ist. Die Eltern haben die individuelle zahnärztliche Untersuchung durch den Privatzahnarzt nachzuweisen und den Verzicht schriftlich zu bestätigen.
 
-Wechsel der Stammklasse und des Niveaus in der
-Orientierungsschule
-Grundsatz
+###### § 132a \* Kontrolle
 
-1 In der Kooperativen Orientierungsschule erfolgt der Wechsel der
-Stammklasse gemäss § 90.
-2 In der Kooperativen und in der Integrierten Orientierungsschule erfolgt
-in einzelnen Fächern der Wechsel des Niveaus gemäss den §§ 86 - 89.
+<sup>1</sup> Die Schulzahnärztin oder der Schulzahnarzt meldet der Klassenlehrperson vernachlässigte Fälle.
 
-§ 86
+<sup>2</sup> Die Klassenlehrperson kontrolliert anhand des Schulzahnpflegehefts, ob die Schülerinnen und Schüler mit einem festgestellten Zahnschaden behandelt worden sind.
 
-Wechsel in einem Fach vom Niveau B ins Niveau A
-1. Voraussetzungen
+<sup>3</sup> Eltern, welche ihr Kind innerhalb des vorgegebenen Zeitraums keiner Behandlung zugeführt haben, werden von der Schulleitung oder der Klassenlehrperson auf die Notwendigkeit einer Behandlung gemäss dem Befund im Zahnpflegeheft hingewiesen.
 
-Voraussetzung für ein Gesuch auf probeweisen Wechsel sind gute bis
-sehr gute Leistungen im betreffenden Fach im Niveau B während mindestens zehn Schulwochen sowie der Wille, Rückstände im Lernstoff aufzuarbeiten.
-32
+###### § 133 Zahnbehandlung
 
-Volksschulverordnung, VSV
+<sup>1</sup> Die Zahnbehandlung kann im Einvernehmen mit der Klassenlehrperson während der Unterrichtszeit stattfinden.
 
-§ 87
+###### § 134 Vorbeugende Massnahmen
 
-312.11
+<sup>1</sup> Zur Prävention von Zahn- und Zahnfleischerkrankungen können die Schulbehörden folgende Massnahmen veranlassen:
 
-2. Gesuch
+- 1. \* Aufklärung der Kinder, der Lehrpersonen und der Eltern über die Zähne und ihre Funktion, über die Zahn- und Zahnfleischkrankheiten sowie über die Mund- und Zahnpflege durch entsprechende Fachpersonen;
+- 2. \* Abgabe von Informationsmaterialien über die Prophylaxe an die Lehrpersonen;
+- 3. unentgeltliche Abgabe von vorbeugenden Mitteln gegen Karies wie Fluortabletten, Fluorlösungen und dergleichen;
+- 4. Information über gesunde Pausenverpflegungen.
 
-1 Das Gesuch kann durch die Eltern oder die zuständige Lehrperson jeweils in der zweiten Hälfte des Monats November, beim Zeugnistermin
-im Januar sowie am Ende des Schuljahres mündlich gestellt werden.
-2 Über das Gesuch entscheidet die Klassenlehrperson nach Absprache
-mit den betroffenen Lehrpersonen.
-3 Wird der probeweise Wechsel abgelehnt, können die Eltern Einsprache bei der Schulbehörde erheben.30
+###### § 135 Ergänzende Bestimmungen
 
-§ 8830
+<sup>1</sup> Im Übrigen finden die Bestimmungen über den schulärztlichen Dienst sinngemäss Anwendung.
 
-3. Probezeit und Entscheid
+## 6.4 Finanzielle Bestimmungen
 
-1
+###### § 136 \* Untersuchungen und Impfungen
 
-Die Probezeit dauert acht bis zehn Schulwochen.
+<sup>1</sup> Die durch den schulärztlichen und schulzahnärztlichen Dienst durchgeführten Untersuchungen sowie die schulärztlichen Impfungen sind für die Schülerinnen und Schüler unentgeltlich.
 
-2
+<sup>2</sup> Die Kosten für die Untersuchung tragen: \*
 
-Sie ist bestanden, wenn die Leistungen im Niveau A genügend sind.
+- 1. die Gemeinden in den Gemeindeschulen;
+- 2. der Kanton in der Heilpädagogischen Schule.
 
-3
+<sup>3</sup> Die Gesundheits- und Sozialdirektion vereinbart mit den Krankenkassen die Entschädigung für die Reihenimpfungen gemäss § 125.
 
-Die Schulleitung entscheidet über den Wechsel.30
+###### § 137 Zahnbehandlung
 
-4 Gegen den Entscheid kann bei der Schulbehörde Einsprache erhoben
-werden.30
+<sup>1</sup> Die Kosten für die Zahnbehandlung der Schülerinnen und Schüler tragen die Eltern.
 
-§ 89
-Wechsel in einem Fach vom Niveau A ins Niveau B
-1 Ist eine Schülerin oder ein Schüler im Niveau A überfordert, kann in
-Absprache zwischen Eltern, Schülerin oder Schüler und Lehrperson ein
-Wechsel ins Niveau B erfolgen. Das Einverständnis der Eltern wird
-schriftlich festgehalten.
-2 Nach einer nicht genügenden Note in einem Semesterzeugnis, folgt
-eine Bewährungsphase von zehn Schulwochen. Werden in dieser Zeit
-mindestens genügende Leistungen erbracht, verbleibt die Schülerin oder
-der Schüler im Niveau A.
-3 Ein Wechsel vom Niveau A ins Niveau B findet statt, wenn in der Bewährungsphase keine genügenden Leistungen erzielt wurden oder im
-nächsten Semesterzeugnis erneut keine genügende Note erreicht wurde.
-30
-4 Die Schulleitung entscheidet über den Wechsel.
-5 Gegen den Entscheid kann bei der Schulbehörde Einsprache erhoben
-werden.30
+<sup>2–3</sup> … \*
 
-Stand: 15. Januar 2020
+###### § 138 \* Tarife 1. ärztliche und schulärztliche Aufgaben
 
-33
+<sup>1</sup> Die Vergütung einer 35 Minuten dauernden ärztlichen Untersuchung im 1. Schuljahr erfolgt über das Gutschein-System und beträgt je Schülerin oder Schüler 118.90 Franken. \*
 
-312.11
+<sup>2</sup> Die Vergütung für die klassenweise schulärztliche Gesundheitsberatung im 9. Schuljahr im Umfang einer Doppellektion inklusive Vorbereitung und Absprache mit der zuständigen Lehrperson beträgt 400 Franken.
 
-Volksschulverordnung, VSV
+<sup>3</sup> Die Vergütung eines ärztlichen Individualgesprächs im 9. Schuljahr über das Gutschein-System beträgt 65 Franken.
 
-§ 90
+<sup>4</sup> Für die Durchführung von Reihenimpfungen gelten die zwischen den einzelnen Krankenversicherern und der Gesundheits- und Sozialdirektion vertraglich vereinbarten Entschädigungen. \*
 
-Wechsel der Stammklasse in der Kooperativen
-Orientierungsschule
-1. Grundsatz
-1 Für den Wechsel der Stammklasse werden die Leistungen im Fach
-Deutsch und in der Fächergruppe Geografie, Geschichte sowie Natur und
-Technik berücksichtigt.31
-2 Ein Wechsel der Stammklasse findet in der Regel am Ende des Schuljahres statt. Die Eltern können bis spätestens zum 25. März einen Wechsel beantragen.
-§ 91
-2. Wechsel der Stammklasse B in die Stammklasse A
-1 Voraussetzung für den Wechsel sind gute bis sehr gute Leistungen im
-Fach Deutsch und in der Fächergruppe Geografie, Geschichte sowie Natur und Technik. Es wird der Wille vorausgesetzt, Rückstände im Lernstoff aufzuarbeiten.31
-2 Im Übrigen gelten für das Gesuch, die Probezeit und den Entscheid
-§ 87 und § 88 sinngemäss.
-§ 92
-3. Wechsel der Stammklasse A in die Stammklasse B
-1 Schülerinnen und Schüler, die im Fach Deutsch und der Fächergruppe
-Geografie, Geschichte sowie Natur und Technik im Durchschnitt keine
-genügenden Leistungen erbringen, werden von der Stammklasse A in die
-Stammklasse B versetzt.31
-2 Ein Wechsel ist den Eltern bis spätestens drei Monate vor Ende des
-Schuljahres schriftlich anzukündigen.
+###### § 139 \* 2. schulzahnärztliche Untersuchungen
 
-V.
+<sup>1</sup> Für die schulzahnärztlichen Untersuchungen gelten folgende Taxpunkte (TP):
 
-LEHRPERSONEN
+- 1. Reihenuntersuchung: Triage in der Praxis einschliesslich Dentalassistenz je ¼ Std.:
+- 2. Schulabschlussuntersuchung in der Praxis je Schülerin oder Schüler:
 
-§§ 93-113
+<sup>2</sup> Der Wert eines Taxpunktes beträgt Fr. 1.–.
 
-...21
+# 7 Strafbestimmung
 
-VI.
+###### § 140 \* Anzeige
 
-SCHULÄRZTLICHER UND SCHULZAHNÄRZTLICHER DIENST
+<sup>1</sup> Widerhandlungen gegen die Bestimmungen des Absenzenwesens, die Dispensation sowie die schulärztliche und die schulzahnärztliche Untersuchungspflicht zeigt die Schulbehörde bei der Staatsanwaltschaft an.
 
-A.
+# 8 Übergangs- und Schlussbestimmungen
 
-Allgemeine Bestimmungen
+###### § 141 Einführung der Blockzeit
 
-§ 114
+<sup>1</sup> Die Gemeinden führen die Blockzeit gemäss § 163 bis spätestens auf den Beginn des Schuljahres 2005 / 2006 ein.
 
-Zweck
+###### § 142 Promotion
 
-Die Arbeit der schulärztlichen und schulzahnärztlichen Dienste bezweckt:
-34
+<sup>1</sup> Promotionsentscheide mit Wirkung für das Schuljahr 2004/05 richten sich nach den neuen Bestimmungen gemäss den §§ 53–62.
 
-Volksschulverordnung, VSV
+###### § 143 \* Übertritt in die Orientierungsschule
 
-312.11
+<sup>1</sup> Entscheide zum Übertritt in die Orientierungsschule mit Wirkung für das Schuljahr 2011/2012 richten sich nach den Bestimmungen der bisherigen §§ 66, 76 und 83[^19].
 
-1.
+###### § 144 Wechsel der Stammklasse und des Niveaus in der Orientierungsschule
 
-die Vermittlung von Kenntnissen über medizinische und gesundheitsbezogene Themen sowie die Förderung eines verantwortungsvollen Gesundheitsverhaltens in allen Lebensbereichen;
-2.18 das rechtzeitige Erkennen von gesundheitlichen Problemen durch
-Untersuchungen des allgemeinen Gesundheitszustandes sowie der
-Zähne;
-3. die Durchführung vorbeugender Massnahmen.
-§ 115
+<sup>1</sup> Entscheide über den Wechsel der Stammklasse und des Niveaus in der Orientierungsschule mit Wirkung für das Schuljahr 2004 / 2005 richten sich nach den Bestimmungen gemäss den §§ 85–92.
 
-Schweigepflicht
+###### § 144a \* Stundentafel
 
-Die Schulbehörden, die Lehrpersonen sowie die Mitarbeiterinnen und
-Mitarbeiter des schulärztlichen sowie des schulzahnärztlichen Dienstes
-sind verpflichtet, über Tatsachen, die ihnen im Zusammenhang mit dem
-schulärztlichen und schulzahnärztlichen Dienst zur Kenntnis gelangen,
-zu schweigen.
-§ 116
+<sup>1</sup> § 27 und § 83 in der Fassung vom 1. Juli 2003 gelten im Schuljahr 2007/08 für die 6. Klasse.
 
-Berichterstattung
+###### § 144b \* Ärztliche Untersuchung im 1. Schuljahr
 
-Der schulärztliche und der schulzahnärztliche Dienst orientieren die
-Schulbehörden jährlich summarisch über das Ergebnis der Untersuchungen in den Schulen.
-§ 117
+<sup>1</sup> Die ärztliche Untersuchung im 1. Schuljahr gemäss den §§ 122–122c wird erst wirksam ab dem Schuljahr 2006/07.
 
-Formulare18
+###### § 144c \* Übergangsbestimmung zur Änderung vom 19. Januar 2016
 
-Die Benutzung der folgenden Formulare ist verbindlich:
-1. Untersuchungskarte des schulärztlichen Dienstes;
-2. Elterninformationsbrief für die 1. Primarklasse;
-3. Elterninformationsbrief für das 9. Schuljahr;
-4. Fragebogen für die Untersuchung im 9. Schuljahr;
-5. Schulzahnpflegeheft.
-B.
+<sup>1</sup> In den Schuljahren 2017/2018 und 2018/2019 ist die Beschulung des Tastaturschreibens für die Lernenden der 1. Klasse der Orientierungsschule sicherzustellen.
 
-Schulärztlicher Dienst
+###### § 145 Aufhebung bisherigen Rechts
 
-§ 118
+<sup>1</sup> Alle mit dieser Verordnung in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-Bezeichnung und Unterstellung
+- 1. das Reglement vom 24. Juni 1997 betreffend den Übertritt in die Orientierungsstufe[^20];
+- 2. das Reglement vom 13. Mai 1997 über die schulärztlichen und schulzahnärztlichen Dienste[^21];
+- 3. das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und ‑lehrer[^22];
+- 4. das Reglement vom 1. Dezember 2000 über die Unterrichtsorganisation der Volksschule[^23];
+- 5. das Reglement vom 23. April 2001 betreffend die Beratung von Lehrpersonen während der Berufseinführung und der Ausbildung[^24];
+- 6. die Weisungen vom 17. September 2002 zum Zeugnis der Primarschule und der Kleinklasse[^25];
+- 7. die Weisungen vom 17. September 2002 zum Zeugnis der Orientierungsschule[^26].
 
-1 Die Schulbehörde bezeichnet eine oder mehrere Schulärztinnen oder
-Schulärzte.
-2
+###### § 146 Inkrafttreten
 
-Der schulärztliche Dienst ist der Schulbehörde unterstellt.
-
-Stand: 15. Januar 2020
-
-35
-
-312.11
-§ 119
-
-Volksschulverordnung, VSV
-
-Aufgaben
-
-1 Der schulärztliche Dienst führt in Zusammenarbeit mit der Schulbehörde und den Lehrpersonen gesundheitsfördernde sowie präventive
-Massnahmen für die Schülerinnen und Schüler durch.
-
-Die Schulärztinnen und Schulärzte:18
-1. beraten die Schulbehörde und die Lehrpersonen in allen schulärztlichen Fragen;
-2. beantragen den Schulbehörden den medizinisch bedingten Schulausschluss von Schülerinnen und Schülern;
-3. beantragen nach Rücksprache mit dem Schulpsychologischen
-Dienst die Überweisung von Schülerinnen und Schülern in Spezialschulen oder in stationäre Einrichtungen;
-4. wirken im Rahmen der schulinternen Weiterbildung der Lehrpersonen bei medizinischen Themen sowie Fragen der Gesundheitsförderung und Prävention mit;
-5. führen Reihenimpfungen gemäss § 125 durch;
-6. bilden sich weiter.
-2
-
-3 Therapeutische Massnahmen gehören nicht zum Arbeitsbereich des
-schulärztlichen Dienstes.
-
-§ 120
-
-Kantonsärztin beziehungsweise Kantonsarzt
-
-Die Kantonsärztin beziehungsweise der Kantonsarzt:
-1. berät die Schulärztinnen und Schulärzte;
-2. organisiert in Zusammenarbeit mit der Fachstelle Lehrerinnen- und
-Lehrerweiterbildung die Weiterbildung der Lehrpersonen in medizinischen Belangen der Schule;
-3. organisiert oder vermittelt Weiterbildungsveranstaltungen für die
-schulärztlichen Dienste.
-§ 121
-
-Mitwirkung der Lehrpersonen
-
-1 Die Lehrpersonen wirken bei der Organisation und Durchführung von
-schulärztlichen Massnahmen mit.
-
-Sie haben insbesondere:18
-1. Beobachtungen an Schülerinnen und Schülern, die auf eine Krankheit oder eine körperliche Anomalie schliessen lassen, den Eltern
-und, soweit nötig, dem schulärztlichen Dienst oder der Schulbehörde
-zu melden;
-2
-
-36
-
-Volksschulverordnung, VSV
-
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
-
-312.11
-
-Wahrnehmungen über abnormes psychisches Verhalten, Milieuschäden, Misshandlung oder Vernachlässigung der Schulleitung zu
-melden;
-in Absprache mit dem schulärztlichen Dienst die Schülerinnen und
-Schüler sowie die Eltern über bevorstehende Untersuchungen oder
-Impfungen zu informieren;
-das Schulzahnpflegeheft ihrer Schülerinnen und Schüler unter Verschluss zu halten und bei Klassenwechsel der neuen Klassenlehrperson zu übergeben;
-bei der Übernahme einer neuen Klasse diejenigen Schülerinnen und
-Schüler einer Nachuntersuchung zuzuweisen, die in der 1. Klasse
-nicht untersucht wurden;
-beim Wegzug einer Schülerin oder eines Schülers das Schulzahnpflegeheft der Schulleitung zur Weiterleitung an die Schulbehörde
-des neuen Schulortes zu übergeben;
-am Ende der Schulpflicht den austretenden Schülerinnen und Schülern das Schulzahnpflegeheft auszuhändigen.
-
-§ 122
-
-Ärztliche Untersuchung im 1. Schuljahr18
-1. Verantwortung
-
-1 Die Eltern sind verantwortlich für die ärztliche Untersuchung ihres Kindes im Verlauf des ersten Schuljahres.
-2
-
-Sie bestimmen die Ärztin oder den Arzt.
-
-Die Untersuchung hat bis zum 30. April des ersten Schuljahres zu erfolgen.
-3
-
-§ 122a
-
-2. Gutschein18
-
-1 Die Eltern erhalten zu Beginn des ersten Schuljahres einen Gutschein
-für eine ärztliche Untersuchung ihres Kindes.
-2 Die Ärztin oder der Arzt rechnet spätestens bis zum 31. Mai den Gutschein zu Handen der zuständigen Schulleitung ab.
-
-§ 122b
-
-3. Umfang18
-
-1 Die Untersuchung umfasst die auf der Untersuchungskarte aufgeführten Organe und Organsysteme und dauert rund eine halbe Stunde. Die
-Befunde sind in die Untersuchungskarte einzutragen. Die Karte bleibt bei
-der Ärztin oder beim Arzt.
-
-Stand: 15. Januar 2020
-
-37
-
-312.11
-
-Volksschulverordnung, VSV
-
-2 Der Inhalt der Untersuchungskarte wird nach Rücksprache mit der
-Kantonsärztin oder dem Kantonsarzt durch die Bildungsdirektion festgelegt.
-3 Eine allfällige Behandlung ist nicht Bestandteil der Untersuchung. Dafür sind die Eltern verantwortlich und kostenpflichtig.
-
-§ 122c
-
-4. Kontrolle18
-
-1 Die Schulleitung kontrolliert anhand der eingegangenen Gutscheine,
-ob alle Schülerinnen und Schüler fristgerecht untersucht worden sind.
-2 Ist die ärztliche Untersuchung bis zum 30. April nicht durchgeführt worden, ordnet die Schulleitung die Untersuchung bei der Schulärztin oder
-beim Schularzt an.
-
-§ 123
-
-Schulärztliche Gesundheitsberatung im 9. Schuljahr18
-
-1 Im Verlauf des ersten Semesters des 9. Schuljahres führt die Schulärztin oder der Schularzt in Zusammenarbeit mit der Klassenlehrperson
-während einer Doppellektion eine Gesundheitsberatung durch.
-2 Die Schülerinnen und Schüler haben nachfolgend die Möglichkeit eines Individualgesprächs mit der Schulärztin oder dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher
-Probleme oder persönlicher Fragen.
-3
-
-Sie erhalten einen Gutschein für das Individualgespräch.
-
-4 Der Gutschein kann von der Schülerin oder dem Schüler spätestens
-bis zum 30. Juni eingelöst werden.
-
-§ 124
-
-Aus dem Ausland zuziehende Kinder
-
-Die Schulleitung meldet Schülerinnen und Schüler, die aus dem Ausland
-kommend neu in die Schule eintreten, umgehend dem schulärztlichen
-Dienst zur Untersuchung an. Die Erstuntersuchung umfasst zusätzlich
-zur Untersuchung gemäss Untersuchungskarte eine Tuberkulinprobe sowie eine Kontrolle der Impfungen.
-§ 125
-
-Reihenimpfungen18
-
-1 Auf Weisung der Kantonsärztin beziehungsweise des Kantonsarztes
-führt der schulärztliche Dienst Reihenimpfungen gemäss dem Impfplan
-des Bundesamtes für Gesundheit durch.
-
-38
-
-Volksschulverordnung, VSV
-
-312.11
-
-2 Die Impfungen sind für die Schülerinnen und Schüler freiwillig und werden nur mit schriftlicher Zustimmung der Eltern durchgeführt.
-
-§ 126
-Information
-1 Die Schülerinnen und Schüler sowie die Eltern sind über alle vorgesehenen Untersuchungen und Impfungen rechtzeitig zu informieren.
-18
-2 ...
-§ 127
-
-...18
-
-§ 128
-
-Lehrerinnen- und Lehrerweiterbildung
-
-Die Lehrerinnen und Lehrer werden im Rahmen der Weiterbildung über
-die wichtigsten Grundsätze sowie aktuelle Themen der Gesundheitsförderung und Prävention orientiert; dabei werden insbesondere die folgenden Themen behandelt:
-1. Missbrauch von Sucht- und Betäubungsmitteln sowie von Medikamenten;
-2. Geschlechtskrankheiten und andere ansteckende Erkrankungen;
-3. gesundheitsschädigende Umwelteinflüsse;
-4. persönliche Hygiene, Ernährung und Sexualität;
-5. Sportmedizin.
-C.
-
-Schulzahnärztlicher Dienst
-
-§ 129
-
-Bezeichnung
-
-1 Die Schulbehörde bezeichnet eine oder mehrere Schulzahnärztinnen
-oder Schulzahnärzte.
-2
-
-Der schulzahnärztliche Dienst ist der Schulbehörde unterstellt.
-
-§ 130
-
-Aufgabe18
-
-Der schulzahnärztliche Dienst führt während der obligatorischen Kindergarten- und Schulzeit jährlich bei allen Schülerinnen und Schülern eine
-Detailuntersuchung durch.
-§ 131
-
-Schulzahnpflegeheft
-
-Die Ergebnisse der Zahnuntersuchung werden in das Schulzahnpflegeheft eingetragen.
-
-Stand: 15. Januar 2020
-
-39
-
-312.11
-§ 132
-
-Volksschulverordnung, VSV
-
-Verzicht auf die Untersuchung
-
-Auf die jährliche schulzahnärztliche Untersuchung kann verzichtet werden, wenn der Schüler oder die Schülerin im laufenden Schuljahr in zahnärztlicher Behandlung ist. Die Eltern haben die individuelle zahnärztliche
-Untersuchung durch den Privatzahnarzt nachzuweisen und den Verzicht
-schriftlich zu bestätigen.
-§ 132a
-
-Kontrolle18
-
-1 Die Schulzahnärztin oder der Schulzahnarzt meldet der Klassenlehrperson vernachlässigte Fälle.
-2 Die Klassenlehrperson kontrolliert anhand des Schulzahnpflegehefts,
-ob die Schülerinnen und Schüler mit einem festgestellten Zahnschaden
-behandelt worden sind.
-3 Eltern, welche ihr Kind innerhalb des vorgegebenen Zeitraums keiner
-Behandlung zugeführt haben, werden von der Schulleitung oder der Klassenlehrperson auf die Notwendigkeit einer Behandlung gemäss dem Befund im Zahnpflegeheft hingewiesen.
-
-§ 133
-
-Zahnbehandlung
-
-Die Zahnbehandlung kann im Einvernehmen mit der Klassenlehrperson
-während der Unterrichtszeit stattfinden.
-§ 134
-
-Vorbeugende Massnahmen
-
-Zur Prävention von Zahn- und Zahnfleischerkrankungen können die
-Schulbehörden folgende Massnahmen veranlassen:
-1.18 Aufklärung der Kinder, der Lehrpersonen und der Eltern über die
-Zähne und ihre Funktion, über die Zahn- und Zahnfleischkrankheiten
-sowie über die Mund- und Zahnpflege durch entsprechende Fachpersonen;
-2.18 Abgabe von Informationsmaterialien über die Prophylaxe an die
-Lehrpersonen;
-3. unentgeltliche Abgabe von vorbeugenden Mitteln gegen Karies wie
-Fluortabletten, Fluorlösungen und dergleichen;
-4. Information über gesunde Pausenverpflegungen.
-§ 135
-
-Ergänzende Bestimmungen
-
-Im Übrigen finden die Bestimmungen über den schulärztlichen Dienst
-sinngemäss Anwendung.
-40
-
-Volksschulverordnung, VSV
-
-D.
-
-312.11
-
-Finanzielle Bestimmungen
-
-§ 136
-
-Untersuchungen und Impfungen18
-
-1 Die durch den schulärztlichen und schulzahnärztlichen Dienst durchgeführten Untersuchungen sowie die schulärztlichen Impfungen sind für
-die Schülerinnen und Schüler unentgeltlich.
-2
-
-Die Kosten für die Untersuchungen tragen die Schulgemeinden.
-
-Die Gesundheits- und Sozialdirektion vereinbart mit den Krankenkassen die Entschädigung für die Reihenimpfungen gemäss § 125.
-3
-
-§ 137
-
-Zahnbehandlung
-
-1 Die Kosten für die Zahnbehandlung der Schülerinnen und Schüler tragen die Eltern.
-2
-
-…18
-
-3
-
-…18
-
-§ 138
-
-Tarife18
-1. ärztliche und schulärztliche Aufgaben
-
-1 Die Vergütung einer halbstündigen ärztlichen Untersuchung im
-1. Schuljahr über das Gutschein-System beträgt je Schülerin oder Schüler 89 Franken.
-2 Die Vergütung für die klassenweise schulärztliche Gesundheitsberatung im 9. Schuljahr im Umfang einer Doppellektion inklusive Vorbereitung und Absprache mit der zuständigen Lehrperson beträgt 400 Franken.
-3 Die Vergütung eines ärztlichen Individualgesprächs im 9. Schuljahr
-über das Gutschein-System beträgt 65 Franken.
-4 Für die Durchführung von Reihenimpfungen gelten die zwischen dem
-Zentralschweizer Krankenversicherer-Verband „santésuisse Zentralschweiz“ und der Gesundheits- und Sozialdirektion vertraglich vereinbarten Entschädigungen.
-
-§ 139
-
-2. schulzahnärztliche Untersuchungen
-
-1 Für die schulzahnärztlichen Untersuchungen gelten folgende Tarife:
-1. Reihenuntersuchung in der Schule
-je ¼ Std.: 20 TP;
-2. Reihenuntersuchung in der Praxis
-je ¼ Std.: 23 TP;
-3. Reihenuntersuchung in der Praxis je Schülerin bzw. Schüler: 6 TP.
-
-Stand: 15. Januar 2020
-
-41
-
-312.11
-
-Volksschulverordnung, VSV
-
-2 Bei mehr als 15 Schülerinnen oder Schülern je Stunde wird der Tarif
-nach Zeitaufwand verrechnet.18
-3
-
-Der Wert eines Taxpunktes beträgt Fr. 3.10.18
-
-VII.
-
-STRAFBESTIMMUNG
-
-§ 140
-Anzeige34
-Widerhandlungen gegen die Bestimmungen des Absenzenwesens, die
-Dispensation sowie die schulärztliche und die schulzahnärztliche Untersuchungspflicht zeigt die Schulbehörde bei der Staatsanwaltschaft an.
-VIII.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-§ 141
-Einführung der Blockzeit
-Die Gemeinden führen die Blockzeit gemäss § 163 bis spätestens auf
-den Beginn des Schuljahres 2005 / 2006 ein.
-§ 142
-Promotion
-Promotionsentscheide mit Wirkung für das Schuljahr 2004/05 richten sich
-nach den neuen Bestimmungen gemäss den §§ 53-62.
-§ 143
-
-Übertritt in die Orientierungsschule27
-
-Entscheide zum Übertritt in die Orientierungsschule mit Wirkung für das
-Schuljahr 2011/2012 richten sich nach den Bestimmungen der bisherigen
-§§ 66, 76 und 831.
-§ 144
-
-Wechsel der Stammklasse und des Niveaus in der
-Orientierungsschule
-
-Entscheide über den Wechsel der Stammklasse und des Niveaus in der
-Orientierungsschule mit Wirkung für das Schuljahr 2004 / 2005 richten
-sich nach den Bestimmungen gemäss den §§ 85-92.
-§ 144a
-
-Stundentafel20
-
-§ 27 und § 83 in der Fassung vom 1. Juli 2003 gelten im Schuljahr
-2007/08 für die 6. Klasse.
-
-42
-
-Volksschulverordnung, VSV
-
-§ 144b
-
-312.11
-
-Ärztliche Untersuchung im 1. Schuljahr18
-
-Die ärztliche Untersuchung im 1. Schuljahr gemäss den §§ 122-122c wird
-erst wirksam ab dem Schuljahr 2006/07.
-§ 144c
-
-Übergangsbestimmung zur Änderung vom 19. Januar
-201631
-
-In den Schuljahren 2017/2018 und 2018/2019 ist die Beschulung des
-Tastaturschreibens für die Lernenden der 1. Klasse der Orientierungsschule sicherzustellen.
-§ 145
-
-Aufhebung bisherigen Rechts
-
-Alle mit dieser Verordnung in Widerspruch stehenden Bestimmungen
-sind aufgehoben, insbesondere:
-1. das Reglement vom 24. Juni 1997 betreffend den Übertritt in die Orientierungsstufe9;
-2. das Reglement vom 13. Mai 1997 über die schulärztlichen und
-schulzahnärztlichen Dienste10;
-3. das Reglement vom 12. März 1996 betreffend die Fort- und Weiterbildung der Volksschullehrerinnen und –lehrer11;
-4. das Reglement vom 1. Dezember 2000 über die Unterrichtsorganisation der Volksschule12;
-5. das Reglement vom 23. April 2001 betreffend die Beratung von
-Lehrpersonen während der Berufseinführung und der Ausbildung13;
-6. die Weisungen vom 17. September 2002 zum Zeugnis der Primarschule und der Kleinklasse14;
-7. die Weisungen vom 17. September 2002 zum Zeugnis der Orientierungsschule15.
-§ 146
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. August 2003 in Kraft.
-____________________
-1
+<sup>1</sup> Diese Verordnung tritt auf den 1. August 2003 in Kraft.
 
 A 2003, 847
-NG 312.1
-3
-NG 311.1
-4
-NG 161.2
-5
-SR 832.10
-6
-NG 921.1
-7
-SR 415.01
-8
-NG 165.117
-2
 
-Stand: 15. Januar 2020
+# Änderungstabelle - Nach Beschluss
 
-43
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.07.2003 | 01.08.2003 | Erlass | Erstfassung | A 2003, 847 |
+| 09.11.2004 | 01.08.2005 | § 28 | totalrevidiert | A 2004, 1923 |
+| 14.06.2005 | 01.08.2005 | § 114 Abs. 1, 2. | geändert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 117 | totalrevidiert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 119 Abs. 2 | geändert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 121 Abs. 2 | geändert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 122 | totalrevidiert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 122a | eingefügt | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 122b | eingefügt | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 122c | eingefügt | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 123 | totalrevidiert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 125 | totalrevidiert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 126 Abs. 2 | aufgehoben | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 127 | aufgehoben | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 130 | totalrevidiert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 132a | eingefügt | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 134 Abs. 1, 1. | geändert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 134 Abs. 1, 2. | geändert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 136 | totalrevidiert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 137 Abs. 2 | aufgehoben | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 137 Abs. 3 | aufgehoben | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 138 | totalrevidiert | A 2005, 973 |
+| 14.06.2005 | 01.08.2005 | § 144b | eingefügt | A 2005, 973 |
+| 27.03.2007 | 01.08.2007 | § 27a | aufgehoben | A 2007, 501 |
+| 27.03.2007 | 01.08.2007 | § 27b | aufgehoben | A 2007, 501 |
+| 27.03.2007 | 01.08.2007 | § 28 Abs. 5 | geändert | A 2007, 501 |
+| 27.03.2007 | 01.08.2007 | § 83 | totalrevidiert | A 2007, 501 |
+| 27.03.2007 | 01.08.2007 | § 144a | eingefügt | A 2007, 501 |
+| 24.06.2008 | 01.08.2008 | § 93 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 94 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 95 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 96 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 97 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 98 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 99 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 100 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 101 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 102 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 103 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 104 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 105 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 106 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 107 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 108 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 109 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 110 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 111 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 112 | aufgehoben | A 2008, 1527 |
+| 24.06.2008 | 01.08.2008 | § 113 | aufgehoben | A 2008, 1527 |
+| 09.12.2008 | 17.12.2008 | § 26 | totalrevidiert | A 2008, 2484 |
+| 03.03.2009 | 01.08.2009 | § 16 Abs. 3 | geändert | A 2009, 359 |
+| 22.06.2010 | 01.08.2010 | Erlasstitel | geändert | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 1 | totalrevidiert | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 28a | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35a | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35b | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35c | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35d | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | Titel 2.5 | geändert | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35e | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35f | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35g | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35h | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35i | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 35k | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | Titel 3 | geändert | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | Titel 3.1 | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36 | totalrevidiert | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36a | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36b | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36c | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2011 | § 36d | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | Titel 3.2 | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36e | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36f | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36g | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2011 | § 36g Abs. 3 | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36h | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36i | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36k | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36l | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36m | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2011 | § 36m Abs. 2 | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36n | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36o | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | Titel 3.3 | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36p | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 36q | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 48 | totalrevidiert | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 56a | eingefügt | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 59 | totalrevidiert | A 2010, 1253 |
+| 22.06.2010 | 01.08.2010 | § 66 | totalrevidiert | A 2010, 1266 |
+| 22.06.2010 | 01.08.2010 | § 71 | totalrevidiert | A 2010, 1266 |
+| 22.06.2010 | 01.08.2010 | § 72 Abs. 1 | geändert | A 2010, 1266 |
+| 22.06.2010 | 01.08.2010 | § 83 Abs. 2 | geändert | A 2010, 1266 |
+| 22.06.2010 | 01.08.2010 | § 143 | totalrevidiert | A 2010, 1266 |
+| 28.02.2012 | 01.08.2012 | § 38 | totalrevidiert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 40 | totalrevidiert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 41 Abs. 1 | geändert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 41 Abs. 3 | geändert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 42 | totalrevidiert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 43 Abs. 2 | geändert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 44 | totalrevidiert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 45 | aufgehoben | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 46 | totalrevidiert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 48 Abs. 2 | geändert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 48 Abs. 6 | aufgehoben | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 49 | aufgehoben | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 50 | totalrevidiert | A 2012, 371 |
+| 28.02.2012 | 01.08.2012 | § 51 Abs. 1 | geändert | A 2012, 371 |
+| 03.11.2015 | 01.01.2016 | § 41 Abs. 4 | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 62 Abs. 1 | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 80 | totalrevidiert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 81 Abs. 1 | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 87 Abs. 3 | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 88 | totalrevidiert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 89 Abs. 4 | geändert | A 2015, 1771 |
+| 03.11.2015 | 01.01.2016 | § 89 Abs. 5 | geändert | A 2015, 1771 |
+| 19.01.2016 | 01.08.2017 | § 2 Abs. 1, 1. | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 12 Abs. 1 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 14 Abs. 1 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 14 Abs. 2 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 14 Abs. 3 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 15 Abs. 3 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 17 Abs. 2 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 17 Abs. 3 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 19 Abs. 3 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 21 | aufgehoben | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 27 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 28 Abs. 2 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 32 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 33 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 34 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 35 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 36h | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 39 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 47 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 54 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 57 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 58 Abs. 1 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 58 Abs. 2, 4. | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 74 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 76 | totalrevidiert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 77 Abs. 1 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 90 Abs. 1 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 91 Abs. 1 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 92 Abs. 1 | geändert | A 2016, 151 |
+| 19.01.2016 | 01.08.2017 | § 144c | eingefügt | A 2016, 151 |
+| 13.11.2018 | 01.01.2019 | § 36c Abs. 3 | geändert | A 2018, 1963 |
+| 13.11.2018 | 01.01.2019 | § 36m Abs. 3 | geändert | A 2018, 1963 |
+| 24.09.2019 | 01.01.2020 | § 39a | eingefügt | A 2019, 1766 |
+| 24.09.2019 | 01.01.2020 | § 39b | eingefügt | A 2019, 1766 |
+| 03.12.2019 | 01.08.2020 | § 130 Abs. 2 | geändert | A 2019, 2120 |
+| 03.12.2019 | 01.08.2020 | § 136 Abs. 2 | geändert | A 2019, 2120 |
+| 03.12.2019 | 01.08.2020 | § 138 Abs. 1 | geändert | A 2019, 2120 |
+| 03.12.2019 | 01.08.2020 | § 138 Abs. 4 | geändert | A 2019, 2120 |
+| 03.12.2019 | 01.08.2020 | § 139 | totalrevidiert | A 2019, 2120 |
+| 10.12.2019 | 01.01.2020 | § 140 | totalrevidiert | A 2019, 2233 |
 
-312.11
-9
+# Änderungstabelle - Nach Artikel
 
-Volksschulverordnung, VSV
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.07.2003 | 01.08.2003 | Erstfassung | A 2003, 847 |
+| Erlasstitel | 22.06.2010 | 01.08.2010 | geändert | A 2010, 1253 |
+| § 1 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1253 |
+| § 2 Abs. 1, 1. | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 12 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 14 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 14 Abs. 2 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 14 Abs. 3 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 15 Abs. 3 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 16 Abs. 3 | 03.03.2009 | 01.08.2009 | geändert | A 2009, 359 |
+| § 17 Abs. 2 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 17 Abs. 3 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 19 Abs. 3 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 21 | 19.01.2016 | 01.08.2017 | aufgehoben | A 2016, 151 |
+| § 26 | 09.12.2008 | 17.12.2008 | totalrevidiert | A 2008, 2484 |
+| § 27 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 27a | 27.03.2007 | 01.08.2007 | aufgehoben | A 2007, 501 |
+| § 27b | 27.03.2007 | 01.08.2007 | aufgehoben | A 2007, 501 |
+| § 28 | 09.11.2004 | 01.08.2005 | totalrevidiert | A 2004, 1923 |
+| § 28 Abs. 2 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 28 Abs. 5 | 27.03.2007 | 01.08.2007 | geändert | A 2007, 501 |
+| § 28a | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 32 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 33 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 34 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 35 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 35a | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35b | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35c | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35d | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| Titel 2.5 | 22.06.2010 | 01.08.2010 | geändert | A 2010, 1253 |
+| § 35e | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35f | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35g | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35h | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35i | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 35k | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| Titel 3 | 22.06.2010 | 01.08.2010 | geändert | A 2010, 1253 |
+| Titel 3.1 | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1253 |
+| § 36a | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36b | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36c | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36c Abs. 3 | 13.11.2018 | 01.01.2019 | geändert | A 2018, 1963 |
+| § 36d | 22.06.2010 | 01.08.2011 | eingefügt | A 2010, 1253 |
+| Titel 3.2 | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36e | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36f | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36g | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36g Abs. 3 | 22.06.2010 | 01.08.2011 | eingefügt | A 2010, 1253 |
+| § 36h | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36h | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 36i | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36k | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36l | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36m | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36m Abs. 2 | 22.06.2010 | 01.08.2011 | eingefügt | A 2010, 1253 |
+| § 36m Abs. 3 | 13.11.2018 | 01.01.2019 | geändert | A 2018, 1963 |
+| § 36n | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36o | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| Titel 3.3 | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36p | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 36q | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 38 | 28.02.2012 | 01.08.2012 | totalrevidiert | A 2012, 371 |
+| § 39 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 39a | 24.09.2019 | 01.01.2020 | eingefügt | A 2019, 1766 |
+| § 39b | 24.09.2019 | 01.01.2020 | eingefügt | A 2019, 1766 |
+| § 40 | 28.02.2012 | 01.08.2012 | totalrevidiert | A 2012, 371 |
+| § 41 Abs. 1 | 28.02.2012 | 01.08.2012 | geändert | A 2012, 371 |
+| § 41 Abs. 3 | 28.02.2012 | 01.08.2012 | geändert | A 2012, 371 |
+| § 41 Abs. 4 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 42 | 28.02.2012 | 01.08.2012 | totalrevidiert | A 2012, 371 |
+| § 43 Abs. 2 | 28.02.2012 | 01.08.2012 | geändert | A 2012, 371 |
+| § 44 | 28.02.2012 | 01.08.2012 | totalrevidiert | A 2012, 371 |
+| § 45 | 28.02.2012 | 01.08.2012 | aufgehoben | A 2012, 371 |
+| § 46 | 28.02.2012 | 01.08.2012 | totalrevidiert | A 2012, 371 |
+| § 47 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 48 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1253 |
+| § 48 Abs. 2 | 28.02.2012 | 01.08.2012 | geändert | A 2012, 371 |
+| § 48 Abs. 6 | 28.02.2012 | 01.08.2012 | aufgehoben | A 2012, 371 |
+| § 49 | 28.02.2012 | 01.08.2012 | aufgehoben | A 2012, 371 |
+| § 50 | 28.02.2012 | 01.08.2012 | totalrevidiert | A 2012, 371 |
+| § 51 Abs. 1 | 28.02.2012 | 01.08.2012 | geändert | A 2012, 371 |
+| § 54 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 56a | 22.06.2010 | 01.08.2010 | eingefügt | A 2010, 1253 |
+| § 57 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 58 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 58 Abs. 2, 4. | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 59 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1253 |
+| § 62 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 66 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1266 |
+| § 71 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1266 |
+| § 72 Abs. 1 | 22.06.2010 | 01.08.2010 | geändert | A 2010, 1266 |
+| § 74 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 76 | 19.01.2016 | 01.08.2017 | totalrevidiert | A 2016, 151 |
+| § 77 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 80 | 03.11.2015 | 01.01.2016 | totalrevidiert | A 2015, 1771 |
+| § 81 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 83 | 27.03.2007 | 01.08.2007 | totalrevidiert | A 2007, 501 |
+| § 83 Abs. 2 | 22.06.2010 | 01.08.2010 | geändert | A 2010, 1266 |
+| § 87 Abs. 3 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 88 | 03.11.2015 | 01.01.2016 | totalrevidiert | A 2015, 1771 |
+| § 89 Abs. 4 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 89 Abs. 5 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
+| § 90 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 91 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 92 Abs. 1 | 19.01.2016 | 01.08.2017 | geändert | A 2016, 151 |
+| § 93 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 94 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 95 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 96 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 97 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 98 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 99 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 100 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 101 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 102 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 103 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 104 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 105 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 106 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 107 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 108 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 109 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 110 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 111 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 112 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 113 | 24.06.2008 | 01.08.2008 | aufgehoben | A 2008, 1527 |
+| § 114 Abs. 1, 2. | 14.06.2005 | 01.08.2005 | geändert | A 2005, 973 |
+| § 117 | 14.06.2005 | 01.08.2005 | totalrevidiert | A 2005, 973 |
+| § 119 Abs. 2 | 14.06.2005 | 01.08.2005 | geändert | A 2005, 973 |
+| § 121 Abs. 2 | 14.06.2005 | 01.08.2005 | geändert | A 2005, 973 |
+| § 122 | 14.06.2005 | 01.08.2005 | totalrevidiert | A 2005, 973 |
+| § 122a | 14.06.2005 | 01.08.2005 | eingefügt | A 2005, 973 |
+| § 122b | 14.06.2005 | 01.08.2005 | eingefügt | A 2005, 973 |
+| § 122c | 14.06.2005 | 01.08.2005 | eingefügt | A 2005, 973 |
+| § 123 | 14.06.2005 | 01.08.2005 | totalrevidiert | A 2005, 973 |
+| § 125 | 14.06.2005 | 01.08.2005 | totalrevidiert | A 2005, 973 |
+| § 126 Abs. 2 | 14.06.2005 | 01.08.2005 | aufgehoben | A 2005, 973 |
+| § 127 | 14.06.2005 | 01.08.2005 | aufgehoben | A 2005, 973 |
+| § 130 | 14.06.2005 | 01.08.2005 | totalrevidiert | A 2005, 973 |
+| § 130 Abs. 2 | 03.12.2019 | 01.08.2020 | geändert | A 2019, 2120 |
+| § 132a | 14.06.2005 | 01.08.2005 | eingefügt | A 2005, 973 |
+| § 134 Abs. 1, 1. | 14.06.2005 | 01.08.2005 | geändert | A 2005, 973 |
+| § 134 Abs. 1, 2. | 14.06.2005 | 01.08.2005 | geändert | A 2005, 973 |
+| § 136 | 14.06.2005 | 01.08.2005 | totalrevidiert | A 2005, 973 |
+| § 136 Abs. 2 | 03.12.2019 | 01.08.2020 | geändert | A 2019, 2120 |
+| § 137 Abs. 2 | 14.06.2005 | 01.08.2005 | aufgehoben | A 2005, 973 |
+| § 137 Abs. 3 | 14.06.2005 | 01.08.2005 | aufgehoben | A 2005, 973 |
+| § 138 | 14.06.2005 | 01.08.2005 | totalrevidiert | A 2005, 973 |
+| § 138 Abs. 1 | 03.12.2019 | 01.08.2020 | geändert | A 2019, 2120 |
+| § 138 Abs. 4 | 03.12.2019 | 01.08.2020 | geändert | A 2019, 2120 |
+| § 139 | 03.12.2019 | 01.08.2020 | totalrevidiert | A 2019, 2120 |
+| § 140 | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2233 |
+| § 143 | 22.06.2010 | 01.08.2010 | totalrevidiert | A 2010, 1266 |
+| § 144a | 27.03.2007 | 01.08.2007 | eingefügt | A 2007, 501 |
+| § 144b | 14.06.2005 | 01.08.2005 | eingefügt | A 2005, 973 |
+| § 144c | 19.01.2016 | 01.08.2017 | eingefügt | A 2016, 151 |
 
-A 1997, 1115
-A 1997, 891
-A 1996, 817
-12
-NG 312.19
-13
-A 2001, 654
-14
-A 2002, 1556
-15
-A 2002, 1560
-16
-NG 314
-17
-Fassung gemäss Regierungsratsbeschluss vom 9. November 2004, A 2004, 1923; in
-Kraft seit 1. August 2005
-18
-Fassung gemäss Regierungsratsbeschluss vom 14. Juni 2005, A 2005, 973; in Kraft seit
-1. August 2005
-19
-Fassung gemäss Regierungsratsbeschluss vom 16. August 2005, A 2005, 1296; in Kraft
-seit 1. September 2005
-20
-Fassung gemäss Regierungsratsbeschluss vom 27. März 2007, A 2007, 501; in Kraft
-seit 1. August 2007
-21
-Fassung gemäss Regierungsratsbeschluss vom 24. Juni 2008, A 2008, 1527; in Kraft
-seit: 1. August 2008
-22
-Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2008, A 2008, 2484; in
-Kraft seit 17. Dezember 2008
-23
-Fassung gemäss Regierungsratsbeschluss vom 3. März 2009, A 2009, 359; in Kraft seit
-1. August 2009
-24
-Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1253; in Kraft
-seit 1. August 2010
-25
-Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1253; in Kraft
-seit 1. August 2011
-26
-NG 165.1
-27
-Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1266; in Kraft
-seit 1. August 2010
-28
-Fassung gemäss Regierungsratsbeschluss vom 28. Februar 2012, A 2012, 371; in Kraft
-seit 1. August 2012
-29
-Fassung gemäss Regierungsratsbeschluss vom 27. Mai 2014, A 2014, 1004; in Kraft
-seit 1. August 2015
-30
-Fassung gemäss Regierungsratsbeschluss vom 3. November 2015; A 2015, 1771, in
-Kraft seit 1. Januar 2016
-31
-Fassung gemäss Regierungsratsbeschluss vom 19. Januar 2016, A 2016, 151; in Kraft
-seit 1. August 2017
-32
-Fassung gemäss Regierungsratsbeschluss vom 13. November 2018, A 2018, 1963; in
-Kraft seit 1. Januar 2019
-33
-Fassung gemäss Regierungsratsbeschluss vom 24. September 2019, A 2019, 1766; in
-Kraft seit 1. Januar 2020
-34
-Fassung gemäss Regierungsratsbeschluss vom 10. Dezember 2019, A 2019, 2233; in
-Kraft seit 1. Januar 2020
-10
-11
-
-44
+[^1]: NG 312.1
+[^2]: NG 311.1
+[^3]: NG 161.2
+[^4]: SR 832.10
+[^5]: NG 312.1
+[^6]: NG 921.1
+[^7]: NG 312.1
+[^8]: Wahlpflichtfach gemäss § 34
+[^9]: Wahlpflichtfach gemäss § 34
+[^10]: SR 415.01
+[^11]: NG 165.1
+[^12]: NG 312.1
+[^13]: NG 312.1
+[^14]: NG 311.1
+[^15]: NG 312.1
+[^16]: NG 312.1
+[^17]: NG 312.1
+[^18]: NG 314
+[^19]: A 2003, 847
+[^20]: A 1997, 1115
+[^21]: A 1997, 891
+[^22]: A 1996, 817
+[^23]: NG 312.19
+[^24]: A 2001, 654
+[^25]: A 2002, 1556
+[^26]: A 2002, 1560
