@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2019-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/3423/show_as_json"
+version: "2020-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/3615/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Gymnasialbildung
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2019)
+vom 19.06.2001 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -96,9 +96,9 @@ beschliesst:
 
 <sup>2</sup> Die Schulleitung kann Studierende auf begründetes Gesuch hin vom Instrumental- oder vom Gesangsunterricht dispensieren.
 
-<sup>3</sup> Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Hochschule Luzern – Musik belegt werden. \*
+<sup>3</sup> Der Instrumental- oder der Sologesangsunterricht wird in der Regel an der kommunalen Musikschule am Standort des Gymnasiums belegt. \*
 
-<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. \*
+<sup>4</sup> Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. Das Schulgeld beträgt nach Erfüllen der obligatorischen Schulzeit 1030 Franken pro Schuljahr. \*
 
 ###### § 9 Klassenbestände
 
@@ -561,6 +561,18 @@ beschliesst:
 
 <sup>1</sup> Die Inanspruchnahme der kantonalen Schulberatung richtet sich nach der Verordnung über die Schuldienste vom 21. Dezember 1999[^8].
 
+# 10a Finanzielles \*
+
+###### § 56a \* Gemeindebeiträge
+
+<sup>1</sup> Die Gemeindebeiträge decken 50 Prozent der gesamten Betriebskosten der Kantonsschulen für die Lernenden während der obligatorischen Schulzeit. Sie werden dem Kanton von der Wohnortgemeinde des oder der Lernenden in Form eines Pro-Kopf-Beitrages ausgerichtet.
+
+<sup>2</sup> Der Beitrag pro Lernenden und Lernende und Schuljahr wird von der Dienststelle Gymnasialbildung gestützt auf die Betriebskosten des vorletzten Jahres jährlich neu berechnet.
+
+<sup>3</sup> Für die Berechnung des Gemeindebeitrages ist die Anzahl Lernender in der obligatorischen Schulzeit am 1. September des laufenden Schuljahres massgebend.
+
+<sup>4</sup> Gemeindebeiträge an private Gymnasien entsprechen den Beiträgen an die Kantonsschulen und stehen unter dem Vorbehalt gemäss § 51 Absatz 4.
+
 # 11 Schlussbestimmungen
 
 ###### § 57 Rechtsmittel
@@ -604,7 +616,9 @@ G 2001 170
 | § 5 Abs. 2 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
 | § 8 Abs. 1 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
 | § 8 Abs. 3 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
+| § 8 Abs. 3 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | § 8 Abs. 4 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
+| § 8 Abs. 4 | 10.03.2020 | 01.08.2020 | geändert | G 2020-017 |
 | Titel 2.1 | 15.01.2008 | 20.01.2008 | eingefügt | G 2008 13 |
 | § 9a | 15.01.2008 | 20.01.2008 | eingefügt | G 2008 13 |
 | § 10 Abs. 3 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
@@ -643,6 +657,8 @@ G 2001 170
 | § 50 Abs. 1, d. | 15.01.2008 | 20.01.2008 | eingefügt | G 2008 13 |
 | § 50 Abs. 2 | 15.01.2008 | 20.01.2008 | aufgehoben | G 2008 13 |
 | § 56 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
+| Titel 10a | 24.03.2020 | 01.08.2020 | eingefügt | G 2020-022 |
+| § 56a | 24.03.2020 | 01.08.2020 | eingefügt | G 2020-022 |
 | § 58a | 15.01.2008 | 20.01.2008 | aufgehoben | G 2008 13 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -702,6 +718,10 @@ G 2001 170
 | 16.01.2018 | 01.02.2018 | § 33a Abs. 4 | geändert | G 2018-008 |
 | 11.06.2019 | 01.08.2019 | § 4 Abs. 2 | geändert | G 2019-022 |
 | 11.06.2019 | 01.08.2019 | § 34 Abs. 2 | geändert | G 2019-022 |
+| 10.03.2020 | 01.08.2020 | § 8 Abs. 3 | geändert | G 2020-017 |
+| 10.03.2020 | 01.08.2020 | § 8 Abs. 4 | geändert | G 2020-017 |
+| 24.03.2020 | 01.08.2020 | Titel 10a | eingefügt | G 2020-022 |
+| 24.03.2020 | 01.08.2020 | § 56a | eingefügt | G 2020-022 |
 
 [^1]: SRL Nr. 501
 [^2]: SRL Nr. 506. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
