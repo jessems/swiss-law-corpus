@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "413.412"
 title: "Laufbahnreglement für die Volksschule"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/188250/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/189626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16440"
 format: "pdf"
 ---
 
 413.412
 Laufbahnreglement für die Volksschule
-Vom 18. März 2016 (Stand 1. Mai 2020)
+Vom 18. März 2016 (Stand 1. August 2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 25 Absatz 3 des Volksschulgesetzes vom 14. September
@@ -121,8 +121,7 @@ Schülerin in einem Dossier.
 § 8
 Standortgespräch
 1
-Im Standortgespräch bespricht die Klassenlehrperson mit den Erziehungsberechtigten und dem Schüler bzw. der Schülerin die fachlichen Leistungen
-sowie das Arbeits-, Lern- und Sozialverhalten.
+Im Standortgespräch bespricht die Klassenlehrperson mit den Erziehungsberechtigten und dem Schüler bzw. der Schülerin die fachlichen Leistungen sowie das Arbeits-, Lern- und Sozialverhalten.
 
 2
 
@@ -179,8 +178,6 @@ Am Ende des Schuljahres treten Schüler und Schülerinnen der Primarschule in di
 3
 
 413.412
-2
-
 In speziellen Fällen, insbesondere bei Wohnortwechsel, Krankheit,
 schwierigen familiären Verhältnissen oder Fremdsprachigkeit kann die
 Schulleitung, auf Antrag der Erziehungsberechtigten und nach Anhörung
@@ -189,6 +186,8 @@ bewilligen.
 3
 Für die Schüler und Schülerinnen mit einem speziellen Förderbedarf ist
 einmal eine Verlangsamung der Schullaufbahn bzw. die Wiederholung einer Klasse möglich. Die Schulleitung entscheidet nach Anhörung der Lehrund Fachlehrperson und der Erziehungsberechtigten.
+2
+
 § 15
 Benotete Fächer und Zeugnistermine
 1
@@ -350,10 +349,10 @@ die Schulleitungskonferenz weiter.
 6
 
 413.412
-3
-
 Sind die Erziehungsberechtigten mit dem Antrag der Klassenlehrperson
 nicht einverstanden, können sie ihr Kind bei der Schulleitung der Primarschule zur Kontrollprüfung anmelden.
+3
+
 § 31
 Kontrollprüfung
 1
@@ -512,8 +511,6 @@ Innerhalb der Sekundarschule B, E und P kann einmal eine Klasse wieder holt werd
 9
 
 413.412
-2
-
 Schüler und Schülerinnen der zweiten Klasse der Sekundarschule P, die
 die Promotionsbedingungen am Ende des zweiten Semesters erstmals nicht
 erfüllen, können die zweite Klasse der Sekundarschule P bei günstiger Entwicklungsprognose wiederholen. Ist eine Repetition nicht möglich, treten
@@ -525,12 +522,12 @@ die Klassenkonferenz die Repetition empfiehlt.
 Schüler und Schülerinnen der Sekundarschule B, die bereits einmal eine
 Klasse wiederholt haben und die Promotionsbedingungen in den darauf
 folgenden Semestern wiederum nicht erfüllen, verbleiben in der Sekundarschule B. Es muss geklärt werden, ob ein spezieller Förderbedarf besteht.
+2
+
 § 48
 Freiwillige Repetition der Sekundarschule B, E und P
 1
-Die freiwillige Repetition der ersten oder zweiten Klasse der Sekundarschule B, E und P ist in speziellen Fällen, insbesondere bei Wohnortwechsel,
-Krankheit, schwierigen familiären Verhältnissen oder Fremdsprachigkeit
-möglich. Die Erziehungsberechtigten reichen einen Antrag ein.
+Die freiwillige Repetition der ersten oder zweiten Klasse der Sekundarschule B, E und P ist in speziellen Fällen, insbesondere bei Wohnortwech sel, Krankheit, schwierigen familiären Verhältnissen oder Fremdsprachigkeit möglich. Die Erziehungsberechtigten reichen einen Antrag ein.
 2
 Die freiwillige Repetition der dritten Klasse der Sekundarschule B und E
 ist in speziellen Fällen möglich, insbesondere bei starker Entwicklungsverzögerung. Sie kann jedoch nicht verbunden werden mit einem Wechsel in
@@ -630,11 +627,11 @@ Im Zeugnis erfolgt im entsprechenden Fach der Eintrag „nach individuellen Lern
 11
 
 413.412
-3
-
 In der Sekundarschule werden fremdsprachige Schüler und Schülerinnen
 ohne Deutschkenntnisse im ersten Jahr der unterstützenden Massnahmen
 von der Promotion ausgenommen.
+3
+
 § 57
 Zeitlich befristete Spezialangebote (§ 36septies ff. VSG)*
 1
@@ -675,9 +672,7 @@ schriftlich und begründet beim Departement für Bildung und Kultur Beschwerde e
 12
 
 413.412
-
 8. Übergangs- und Schlussbestimmungen
-
 § 61
 Übergangsbestimmungen
 1
@@ -691,56 +686,13 @@ Für die auslaufenden Sekundarschulen K gelten die Bestimmungen des
 Laufbahnreglements in der Fassung vom 18. März 2016. *
 § 62*
 
-Spezialbestimmungen für den Übertritt von der Primarstufe in die
-Sekundarstufe I im Schuljahr 2019/2020
-1
-In Abweichung zu den Bestimmungen dieses Reglements gilt für das
-Übertrittsverfahren im Schuljahr 2019/2020 Folgendes:
-a)
-Die Schulleitungskonferenz verfügt den Übertritt in die Sekundarschule ausschliesslich bei Einigkeit über die Zuteilung gemäss § 30
-Absatz 2 bis spätestens 15. Mai 2020.
-b)
-Schüler und Schülerinnen, die für die Kontrollprüfung vom 25. März
-2020 angemeldet waren, gelten für die Kontrollprüfung vom
-24. Juni 2020 als angemeldet.
-c)
-Nach erfolgter Kontrollprüfung verfügt die Schulleitungskonferenz
-den Übertritt in die Sekundarschule der betroffenen Schüler und
-Schülerinnen bis spätestens 2. Juli 2020.
-§ 63* Spezialbestimmungen für die Beurteilung im Schuljahr 2019/2020
-1
-In Abweichung zu den Bestimmungen dieses Reglements gilt für die Beurteilung im Schuljahr 2019/2020 Folgendes:
-a)
-Die Bestätigung für den Kindergarten am Ende des Schuljahres
-2019/2020 umfasst die Zeit des Präsenzunterrichts. Das Jahreszeugnis
-für die Primarschule am Ende des Schuljahres 2019/2020 stützt sich
-auf die während der Zeit des Präsenzunterrichts beurteilten Leistungen. In der Bestätigung und im Zeugnis wird eine Bemerkung zum
-Zeitraum des Präsenzunterrichtes eingefügt.
-b)
-Die Schüler und Schülerinnen der Sekundarschule erhalten am Ende
-des Schuljahres 2019/2020 ein Semesterzeugnis. Die Beurteilung der
-Fachleistungen wird nicht durch Noten ausgedrückt. Die Fachleistungen werden lediglich mit dem Vermerk «besucht» im Zeugnis aufgeführt. Im Zeugnis wird eine Bemerkung zum Zeitraum des Präsenzunterrichts eingefügt.
-c)
-Die Schüler und Schülerinnen behalten ihren bisherigen Promotionsstand bei. Am Ende des Schuljahres 2019/2020 werden keine neuen
-Promotionsentscheide gefällt. Die Schüler und Schülerinnen treten
-mit dem Promotionsstand im ersten Semester in die nächsthöhere
-Klasse ein.
-d)
-Der Zwischenbericht gemäss § 45 entfällt. Beanstandungen zum
-Arbeits-, Lern- und Sozialverhalten müssen den Erziehungsberechtigten bis Mitte Juni 2020 in schriftlicher Form mitgeteilt werden.
-e)
-Die Standortgespräche für die Empfehlungen in ein höheres Anforderungsniveau gemäss § 50 Absatz 2 müssen bis Mitte Juni 2020 in
-geeigneter Form erfolgen.
+…
+
+§ 63*
+
+…
+
 13
-
-413.412
-f)
-
-14
-
-Für den Wechsel in ein höheres Anforderungsniveau gemäss §§ 51
-und 52 ist die Notensumme im Zeitraum von Anfang Schuljahr bis
-zum 13. März 2020 massgebend.
 
 413.412
 * Änderungstabelle - Nach Beschluss
@@ -794,18 +746,29 @@ Anhang 1
 06.06.2019
 30.04.2020
 30.04.2020
+30.04.2020
+30.04.2020
+08.07.2020
 
 01.08.2019
 01.08.2019
 01.08.2019
+01.08.2020
 01.05.2020
+01.08.2020
 01.05.2020
+01.08.2020
 
 § 15 Abs. 1
 § 16 Abs. 1, c)
 § 28 Abs. 1
 § 62
+§ 62
 § 63
+§ 63
+Anhang 1
+
+14
 
 Änderung
 geändert
@@ -824,8 +787,11 @@ Name und Inhalt geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+Inhalt geändert
 
 GS Fundstelle
 GS 2018, 16
@@ -845,8 +811,9 @@ GS 2019, 23
 GS 2019, 23
 GS 2020, 17
 GS 2020, 17
-
-15
+GS 2020, 17
+GS 2020, 17
+GS 2020, 42
 
 413.412
 * Änderungstabelle - Nach Artikel
@@ -893,6 +860,8 @@ Inkrafttreten
 § 61 Abs. 1
 § 61 Abs. 2
 § 62
+§ 62
+§ 63
 § 63
 Anhang 1
 
@@ -901,16 +870,24 @@ Anhang 1
 06.07.2018
 30.04.2020
 30.04.2020
+30.04.2020
+30.04.2020
 06.07.2018
 
 01.08.2018
 01.08.2018
 01.08.2018
 01.05.2020
+01.08.2020
 01.05.2020
+01.08.2020
 01.08.2018
 
-16
+Anhang 1
+
+08.07.2020
+
+01.08.2020
 
 Änderung
 geändert
@@ -929,8 +906,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 Name und Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2018, 16
@@ -949,7 +929,12 @@ GS 2018, 16
 GS 2018, 16
 GS 2020, 17
 GS 2020, 17
+GS 2020, 17
+GS 2020, 17
 GS 2018, 16
+GS 2020, 42
+
+15
 
 413.412
 Anhänge1)
@@ -997,7 +982,7 @@ ________________
 2)
 3)
 
-Anhänge Fassung vom 6. Juli 2018.
+Anhänge Fassung vom 8. Juli 2020.
 Anhang 1 Fassung vom 6. Juli 2018.
 Anhang 2 Fassung vom 6. Juli 2018.
 
@@ -1073,7 +1058,7 @@ ________________
 2
 
 Anhang 2a Fassung vom 6. Juli 2018.
-Anhang 3 Fassung vom 6. Juli 2018.
+Anhang 3 Fassung vom 8. Juli 2020.
 
 1.-3.
 1.-3.
@@ -1082,15 +1067,26 @@ Anhang 3 Fassung vom 6. Juli 2018.
 
 413.412
 Keine Promotions-, aber benotete Fächer
-(Wahlfächer)
+(Wahlfächer/Wahlpflichtfächer)
+Wahlfächer
 Musik/Chor
 Technisches Gestalten/Bildnerisches Gestalten
 Italienisch
+Wahlpflichtfächer1)
+Sprachen (Deutsch, Französisch, Englisch)
+Naturwissenschaften (Mathematik, Natur und Technik
+mit Biologie, Physik, Chemie)
+Bildnerisches Gestalten
+Technisches Gestalten
 
 Klasse
 1.-3.
 2./3.
 2./3.
+3.
+3.
+3.
+3.
 
 Im Zeugnis wird eine Note eingetragen.
 
@@ -1105,6 +1101,12 @@ Selbstgesteuertes Arbeiten/Projektarbeit
 3.
 
 Im Zeugnis wird der Vermerk „besucht“ eingetragen.
+
+________________
+
+1)
+
+Abschnitt Wahlpflichtfächer angefügt am 8. Juli 2020.
 
 3
 
