@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.113"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83854/de"
+version: "2020-08-01"
+source: "https://www.lexfind.ch/tolv/206648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16979"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Erziehungsrat des Kantons Schwyz,[^2]
 
-gestützt auf §§ 6 und 13 des Mittelschulgesetzes vom 20. Mai 2009[^2] und auf die Verordnung des Bundesrates bzw. das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsschulen vom 16. Januar/15. Februar 1995 (MAR),
+gestützt auf §§ 6 und 13 des Mittelschulgesetzes vom 20. Mai 20092 und auf die Verordnung des Bundesrates bzw. das Reglement der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsschulen vom 16. Januar/15. Februar 1995 (MAR),
 
 beschliesst:
 
@@ -57,47 +57,49 @@ Grundlagenfächer
 
 <sup>2</sup> Die Grundlagenfächer sind:
 
-- - Deutsch
-- - eine zweite Landessprache (Französisch / Italienisch)
-- - eine dritte Sprache (Englisch / Latein)
-- - Mathematik
-- - Biologie
-- - Chemie
-- - Physik
-- - Geschichte
-- - Geografie
-- - Bildnerisches Gestalten und / oder Musik
+- – Deutsch
+- – eine zweite Landessprache (Französisch / Italienisch)
+- – eine dritte Sprache (Englisch / Latein)
+- – Mathematik
+- – Biologie
+- – Chemie
+- – Physik
+- – Geschichte
+- – Geografie
+- – Bildnerisches Gestalten und / oder Musik
 
 Schwerpunktfächer
 
 <sup>3</sup> mögliche Schwerpunktfächer sind:
 
-- - eine alte Sprache (Latein / Griechisch)
-- - eine moderne Sprache (dritte Landessprache [Französisch / Italienisch] / Englisch / Spanisch / Russisch)
-- - Physik und Anwendungen der Mathematik
-- - Biologie und Chemie
-- - Wirtschaft und Recht
-- - Philosophie / Pädagogik / Psychologie
-- - Bildnerisches Gestalten
-- - Musik
-- - Bildnerisches Gestalten und Musik Ergänzungsfächer
+- – eine alte Sprache (Latein / Griechisch)
+- – eine moderne Sprache (dritte Landessprache [Französisch / Italienisch] / Englisch / Spanisch / Russisch)
+- – Physik und Anwendungen der Mathematik
+- – Biologie und Chemie
+- – Wirtschaft und Recht
+- – Philosophie / Pädagogik / Psychologie
+- – Bildnerisches Gestalten
+- – Musik
+- – Bildnerisches Gestalten und Musik
+
+Ergänzungsfächer
 
 <sup>4</sup> mögliche Ergänzungsfächer sind:
 
-- - Physik
-- - Chemie
-- - Biologie
-- - Anwendungen der Mathematik
-- - Informatik
-- - Geschichte
-- - Geografie
-- - Philosophie
-- - Religionslehre
-- - Wirtschaft und Recht
-- - Pädagogik / Psychologie
-- - Bildnerisches Gestalten
-- - Musik
-- - Sport
+- – Physik
+- – Chemie
+- – Biologie
+- – Anwendungen der Mathematik
+- – Informatik
+- – Geschichte
+- – Geografie
+- – Philosophie
+- – Religionslehre
+- – Wirtschaft und Recht
+- – Pädagogik / Psychologie
+- – Bildnerisches Gestalten
+- – Musik
+- – Sport
 
 Auflagen bei der Wahl des Schwerpunkt- und Ergänzungsfaches
 
@@ -105,7 +107,7 @@ Auflagen bei der Wahl des Schwerpunkt- und Ergänzungsfaches
 
 Zusatzfächer
 
-<sup>6</sup> Als weitere obligatorische Fächer belegen alle Schüler die Fächer Wirtschaft und Recht, Philosophie sowie Sport. Die Fächer werden benotet und bewertet.
+<sup>6</sup> Als weitere obligatorische Fächer belegen alle Schüler die Fächer Informatik, Wirtschaft und Recht, Philosophie sowie Sport. Die Fächer werden benotet und bewertet.
 
 ###### § 5[^5] Maturaarbeit Grundsatz
 
@@ -344,9 +346,7 @@ Die Maturitätsnoten sind in ganzen oder halben Zahlen auszudrücken. 6 ist die 
 
 <sup>2</sup> Die Prüfungsnote entspricht dem Durchschnitt der in den Teilprüfungen (schriftlich; mündlich) erreichten Noten.
 
-###### § 29[^21] Weitere Bestimmungen zu den Noten
-
-Auf- oder Abrundung
+###### § 29[^21] Weitere Bestimmungen zu den Noten Auf- oder Abrundung
 
 <sup>1</sup> Ergibt sich bei der Berechnung der Maturitätsnote ein Bruch, der zwischen zwei halben Zahlen liegt, so wird die Maturitätsnote nach der Seite der nächsten halben oder ganzen Zahl auf- oder abgerundet. Liegt das Ergebnis genau in der Mitte zwischen einer halben und einer ganzen Zahl, so ist die Auf- oder Abrundung nach der Seite der Prüfungsnote vorzunehmen.
 
@@ -393,10 +393,11 @@ Maturaarbeit:
 
 Zusatzfächer:
 
-- 14. Wirtschaft und Recht
-- 15. Philosophie
-- 16. Sport
-- 17. Weitere Fächer
+- 14. Informatik
+- 15. Wirtschaft und Recht
+- 16. Philosophie
+- 17. Sport
+- 18. Weitere Fächer
 
 Bestehensnormen
 
@@ -436,8 +437,7 @@ Der Maturitätsausweis muss enthalten:
 - e) die Noten der Maturitätsfächer sowie der zusätzlichen Fächer gemäss § 31 Abs. 1;
 - f) das Thema der Maturaarbeit;
 - g) gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit Angabe der zweiten Sprache;
-
-### h) die Unterschrift des Vorstehers des Bildungsdepartements, des Präsidenten der Maturitätskommission sowie des Rektors der Schule.
+- h) die Unterschrift des Vorstehers des Bildungsdepartements, des Präsidenten der Maturitätskommission sowie des Rektors der Schule.
 
 ###### § 35[^25] Beschwerdeverfahren
 
@@ -445,15 +445,11 @@ Streitigkeiten, dies sich aus der Anwendung dieses Reglements ergeben, werden vo
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 36[^26] Übergangsbestimmungen
+###### § 36[^26] Übergangsbestimmung zur Änderung vom 26. September 2019
 
-# [^1] Dieses Reglement findet auf Schüler der Maturitätsschulen, die den Ausbil-
+<sup>1</sup> Das Zusatzfach Informatik gilt für Schüler der gymnasialen Maturitätsschulen, die vor dem Schuljahr 2020/2021 eingetreten sind, nicht. Für sie gilt weiterhin das bisherige Recht.
 
-dungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für sie gilt weiterhin das Reglement über die Maturitätsprüfungen in der Fassung vor der Änderung vom 14. Februar 2008.
-
-<sup>2</sup> Vorbehalten bleibt eine Wiederholung der Maturitätsprüfung wegen Nichtbestehens des ersten Versuchs (gemäss § 33). Eine solche Wiederholung erfolgt nach bisherigem Recht, wobei die Vorbereitung innerhalb des Unterrichts gemäss dem neuen Recht zu erfolgen hat. Es sind Absprachen zwischen Schulleitung und Kandidat sowie entsprechende Flexibilität notwendig.
-
-<sup>3</sup> Die Änderungen des Reglements vom 11. September 2009 gelten für alle Schüler der Maturitätsschulen.
+<sup>2</sup> Vorbehalten bleibt eine Wiederholung der Maturitätsprüfung wegen Nichtbestehens des ersten Versuchs (gemäss § 33 Abs. 1 dieses Reglements). Eine solche Wiederholung erfolgt nach bisherigem Recht, wobei die Vorbereitung innerhalb des Unterrichts gemäss den Bestimmungen nach neuem Recht zu erfolgen hat. Es sind Absprachen zwischen Schulleitung und Kandidat sowie entsprechende Flexibilität notwendig.
 
 ###### § 37 Aufhebung des bisherigen Rechts
 
@@ -465,10 +461,10 @@ Das Reglement über die Maturitätsprüfungen vom 16. Dezember 1987[^27] und die
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-336 mit Änderungen vom 25. Mai 2000 (GS 19-612), vom 18. Februar 2005 (GS 21-10), vom 14. Februar 2008 (GS 22-11), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75b), vom 6. Juli 2011 (GS 23-9) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+[^1]: GS 19-336 mit Änderungen vom 25. Mai 2000 (GS 19-612), vom 18. Februar 2005 (GS 21-10), vom 14. Februar 2008 (GS 22-11), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75b), vom 6. Juli 2011 (GS 23-9), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98) und vom 26. September 2019 (GS 25-75).
 [^2]: Ingress in der Fassung vom 11. September 2009.
 [^3]: Abs. 1 in der Fassung vom 11. September 2009.
-[^4]: Abs. 1, 2, 4 und 6 (neu) in der Fassung vom 14. Februar 2008 und Abs. 5 in der Fassung vom 6. Juli 2011.
+[^4]: Abs. 1, 2 und 4 in der Fassung vom 14. Februar 2008; Abs. 5 in der Fassung vom 6. Juli 2011; Abs. 6 in der Fassung vom 26. September 2019.
 [^5]: Abs. 1 und 3 in der Fassung vom 14. Februar 2008.
 [^6]: Abs. 1 und 2 in der Fassung vom 11. September 2009.
 [^7]: Fassung vom 11. September 2009.
@@ -486,10 +482,10 @@ Das Reglement über die Maturitätsprüfungen vom 16. Dezember 1987[^27] und die
 [^19]: Abs. 4 in der Fassung vom 14. Februar 2008.
 [^20]: Fassung vom 14. Februar 2008.
 [^21]: Abs. 1 in der Fassung vom 14. Februar 2008; Abs. 2 in der Fassung vom 11. September 2009; Abs. 3 in der Fassung vom und Abs. 4 aufgehoben am 6. Juli 2011.
-[^22]: Abs. 1 und 2 in der Fassung vom 14. Februar 2008.
+[^22]: Abs. 2 in der Fassung vom 14. Februar 2008; Abs. 1 in der Fassung vom 26. September 2019.
 [^23]: Abs. 1 bis 3 in der Fassung vom 14. Februar 2008.
 [^24]: Bst, e, f und h in der Fassung vom 14. Februar 2008.
 [^25]: Fassung vom 12. Dezember 2013.
-[^26]: Abs. 1 und 2 in der Fassung vom 14. Februar 2008; Abs. 3 neu eingefügt am 11. September 2009.
+[^26]: Fassung vom 26. September 2019
 [^27]: GS 17-751.
-[^28]: Änderungen vom 25. Mai 2000 am 25. Mai 2000 (Abl 2000 958), vom 18. Februar 2005 am 1. März 2005 (Abl 2005 346), vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1271), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 6. Juli 2011 am 1. Oktober 2011 (Abl 2011 1587) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
+[^28]: Änderungen vom 25. Mai 2000 am 25. Mai 2000 (Abl 2000 958), vom 18. Februar 2005 am 1. März 2005 (Abl 2005 346), vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1271), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 6. Juli 2011 am 1. Oktober 2011 (Abl 2011 1587), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) und vom 26. September 2019 am 1. August 2020 (Abl 2019 2709) in Kraft getreten.
