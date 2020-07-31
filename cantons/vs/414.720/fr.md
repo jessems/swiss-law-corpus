@@ -3,660 +3,334 @@ jurisdiction: "VS"
 number: "414.720"
 title: "Reglement über die Zusatzmodule im Berufsfeld Gesundheit"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/100726/fr"
+version: "2020-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.720/versions/2706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19639"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.720
 
-Règlement
-des modules complémentaires santé
-du 20.01.2016 (état 01.09.2016)
+Règlement<br>des modules complémentaires santé
+
+du 20.01.2016 (état 01.08.2020)
 
 Le Conseil d'Etat du canton du Valais
-vu l'accord intercantonal sur les Hautes Ecoles Spécialisées à partir de
-2005 du 10 février 2005 (AHES);
-vu l'ordonnance du DEFR concernant l'admission aux études dans les
-hautes écoles spécialisées du 2 septembre 2005;
-vu la Convention intercantonale sur la Haute Ecole Spécialisée de Suisse
-occidentale du 26 mai 2011 (HES-SO);
-vu le protocole de décision no 1/1/2011 du Comité stratégique HESS2 concernant le transfert de l'année préparatoire du 3 février 2011;
-vu les directives d'admission en Bachelor dans le domaine Santé HES-SO,
-du 21 octobre 2011 et ses dispositions d'application relatives à la régulation
-des admissions du 20 décembre 2006, aux modalités pédagogiques et organisationnelles des modules complémentaires du 21 octobre 2011 et à
-l'évaluation des aptitudes personnelles du 22 octobre 2010;
+
+vu l'accord intercantonal sur les Hautes Ecoles Spécialisées à partir de 2005 du 10 février 2005 (AHES);
+
+vu l'ordonnance du DEFR concernant l'admission aux études dans les hautes écoles spécialisées du 2 septembre 2005;
+
+vu la Convention intercantonale sur la Haute Ecole Spécialisée de Suisse occidentale du 26 mai 2011 (HES-SO);
+
+vu le protocole de décision no 1/1/2011 du Comité stratégique HES-S2 concernant le transfert de l'année préparatoire du 3 février 2011;
+
+vu les directives d'admission en Bachelor dans le domaine Santé HES-SO, du 21 octobre 2011 et ses dispositions d'application relatives à la régulation des admissions du 20 décembre 2006, aux modalités pédagogiques et organisationnelles des modules complémentaires du 21 octobre 2011 et à l'évaluation des aptitudes personnelles du 22 octobre 2010;
+
 vu le règlement concernant l'admission sur dossier (ci-après: ASD) en Bachelor HES-SO du 30 octobre 2012;
-vu le plan d'études cadre (ci-après: PEC MC HES-SO) des Modules complémentaires Santé du Domaine Santé de la HES-SO du 25 février 2011,
-reconnu par le Comité directeur les 5 et 6 mai 2011;
-sur la proposition du Département de la formation et de la sécurité,
-arrête: 1)
 
-1)
+vu le plan d'études cadre (ci-après: PEC MC HES-SO) des Modules complémentaires Santé du Domaine Santé de la HES-SO du 25 février 2011, reconnu par le Comité directeur les 5 et 6 mai 2011;
 
-Dans le présent règlement, toute désignation de personne, de statut ou de fonction
-vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
+sur la proposition du Département en charge de la formation, \*
 
-1
+arrête:[^1]
 
-414.720
-1 Généralités
-Art. 1
+# 1 Généralités
 
-Champ d'application
+###### Art. 1 Champ d'application
 
-Le présent règlement fixe les dispositions relatives à l'admission et l'organisation des études des Modules Complémentaires Santé (ci-après: MCSa)
-et les conditions de leur réussite pour l'accès aux filières du domaine Santé
-ainsi que le statut, les droits et les devoirs des étudiants.
-1
+<sup>1</sup> Le présent règlement fixe les dispositions relatives à l'admission et l'organisation des études des Modules Complémentaires Santé (ci-après: MCSa) et les conditions de leur réussite pour l'accès aux filières du domaine Santé ainsi que le statut, les droits et les devoirs des étudiants.
 
-Il s'applique aux étudiants admis aux MCSa équivalents à une année d'expérience du monde du travail et candidats à une filière bachelor HES-SO
-du domaine santé titulaires d'une maturité académique ou d'une autre maturité (maturité professionnelle autre que santé-social, maturité spécialisée
-autre que santé, titre étranger jugé équivalent).
-2
+<sup>2</sup> Il s'applique aux étudiants admis aux MCSa équivalents à une année d'expérience du monde du travail et candidats à une filière bachelor HES-SO du domaine santé titulaires d'une maturité académique ou d'une autre maturité (maturité professionnelle autre que santé-social, maturité spécialisée autre que santé, titre étranger jugé équivalent).
 
-Art. 2
+###### Art. 2 Définition
 
-Définition
+<sup>1</sup> L'année de MCSa est une filière dépendant du département en charge de la formation (ci-après: le département) par son Service des Hautes écoles.
 
-L'année de MCSa est une filière dépendant du département en charge de
-la formation (ci-après: le département) par son Service des Hautes écoles.
-1
+<sup>2</sup> Le département délivre à la Haute école spécialisée santé Valais (ci-après: Haute école de santé) le mandat de mettre en place et d'organiser les MCSa conformément au plan d'études cadre reconnu par le Comité directeur de la Haute école spécialisée de Suisse occidentale (HES-SO).
 
-Le département délivre à la Haute école spécialisée santé Valais (ciaprès: Haute école de santé) le mandat de mettre en place et d'organiser
-les MCSa conformément au plan d'études cadre reconnu par le Comité directeur de la Haute école spécialisée de Suisse occidentale (HES-SO).
-2
+###### Art. 3 Objectifs
 
-Art. 3
+<sup>1</sup> La Haute école de santé délivre une attestation de réussite en vue de l'entrée en formation bachelor HES dans les filières du domaine de la santé. L’attestation de réussite peut comporter une mention “bilingue“ si les exigence fixées à l’article 15 alinéa 3 sont remplies. \*
 
-Objectifs
+<sup>2</sup> L'organisation des MCSa repose sur les objectifs fondamentaux suivants:
 
-La Haute école de santé délivre une attestation de réussite en vue de l'entrée en formation bachelor HES dans les filières du domaine de la santé.
-1
+- a) permettre aux étudiants d'avoir un accès direct à la HES-SO domaine santé, sous réserve de la régulation prévue à l'article 2 des directives d'admission en bachelor dans le domaine santé de la HES-SO du 22 octobre 2010;
+- b) attester des connaissances, des savoir-faire et une aptitude générale à accéder à une formation de niveau HES dans le domaine de la santé.
 
-2
+<sup>3</sup> Les MCSa favorisent le développement de la personnalité de l'étudiant en renforçant ses compétences personnelles et sociales.
 
-L'organisation des MCSa repose sur les objectifs fondamentaux suivants:
+# 2 Conditions d'admission
 
-a)
+###### Art. 4 Titres suisses
 
-b)
+<sup>1</sup> L'accès à la procédure d'admission aux MCSa est ouvert aux candidats en possession d'un des titres suivants ou qui le seront au plus tard le 31 août de l'année où se déroule la procédure d'admission:
 
-permettre aux étudiants d'avoir un accès direct à la HES-SO domaine
-santé, sous réserve de la régulation prévue à l'article 2 des directives
-d'admission en bachelor dans le domaine santé de la HES-SO du 22
-octobre 2010;
-attester des connaissances, des savoir-faire et une aptitude générale
-à accéder à une formation de niveau HES dans le domaine de la santé.
+- a) maturité professionnelle santé ou d'un autre domaine, consécutive à un certificat fédéral de capacité dans une profession non apparentée au domaine de la santé;
+- b) maturité spécialisée dans une autre orientation que santé;
+- c) maturité gymnasiale;
+- d) diplôme d'école supérieure (ES) en dehors du domaine de la santé.
 
-Les MCSa favorisent le développement de la personnalité de l'étudiant en
-renforçant ses compétences personnelles et sociales.
-3
+###### Art. 5 Titres étrangers
 
-2
+<sup>1</sup> L'accès à la procédure d'admission aux MCSa est ouvert aux candidats en possession d'un des titres étrangers suivants:
 
-414.720
-2 Conditions d'admission
-Art. 4
+- a) diplôme reconnu comme équivalent d'une Haute Ecole suisse ou étrangère;
+- b) titre étranger d'études secondaires reconnu, selon la liste établie par le Centre suisse d'information sur les questions de reconnaissance (Swiss ENIC), comme équivalent aux titres suisses requis.
 
-Titres suisses
+<sup>2</sup> Le candidat étranger doit être en possession de son titre d'accès au moment du dépôt de dossier d'inscription.
 
-L'accès à la procédure d'admission aux MCSa est ouvert aux candidats
-en possession d'un des titres suivants ou qui le seront au plus tard le 31
-août de l'année où se déroule la procédure d'admission:
-1
+<sup>3</sup> Pour la personne de langue maternelle étrangère, il est exigé un Diplôme de l'Alliance française de niveau DELF II ou B2 validé (pour les personnes concernées par l'allemand). La maîtrise du français à l'écrit et à l'oral est nécessaire.
 
-a)
+<sup>4</sup> Tous diplômes et documents exigés pour la procédure d'admission, à l'exception de ceux écrits en allemand, italien ou anglais, doivent être traduits en français par un traducteur agréé.
 
-b)
-c)
-d)
+###### Art. 6 Admission sur dossier
 
-maturité professionnelle santé ou d'un autre domaine, consécutive à
-un certificat fédéral de capacité dans une profession non apparentée
-au domaine de la santé;
-maturité spécialisée dans une autre orientation que santé;
-maturité gymnasiale;
-diplôme d'école supérieure (ES) en dehors du domaine de la santé.
+<sup>1</sup> L'accès à la procédure d'admission aux MCSa est ouvert aux candidats en possession d'un préavis positif à l'issue des ateliers d'admission sur dossier de la HES-SO (ASD) ou qui le seront au plus tard le 31 août de l'année où se déroule la procédure d'admission.
 
-Art. 5
+###### Art. 6a \* Admission en cursus MCSa bilingue
 
-Titres étrangers
+<sup>1</sup> La demande d’admission en MCSa avec mention “bilingue“ est déposée lors de l’inscription.
 
-L'accès à la procédure d'admission aux MCSa est ouvert aux candidats
-en possession d'un des titres étrangers suivants:
-1
+###### Art. 7 Domicile dans le canton du Valais
 
-a)
-b)
+<sup>1</sup> La procédure d'admission est ouverte aux candidats domiciliés dans le canton du Valais.
 
-diplôme reconnu comme équivalent d'une Haute Ecole suisse ou
-étrangère;
-titre étranger d'études secondaires reconnu, selon la liste établie par
-le Centre suisse d'information sur les questions de reconnaissance
-(Swiss ENIC), comme équivalent aux titres suisses requis.
+<sup>2</sup> Est considéré comme domicilié dans le canton du Valais:
 
-Le candidat étranger doit être en possession de son titre d'accès au moment du dépôt de dossier d'inscription.
-2
+- a) le candidat dont le domicile civil des parents se trouve dans le canton du Valais;
+- b) le candidat majeur qui a résidé en permanence pendant deux ans au moins dans le canton du Valais (au moment où il commence les modules complémentaires) et y a exercé, sans être simultanément en formation, une activité lucrative qui lui a permis d'être financièrement indépendant. La gestion d'un ménage familial ainsi que l'accomplissement du service militaire et du service civil sont également considérés comme activités lucratives;
+- c) le candidat étranger majeur dont le domicile civil se trouve dans le canton du Valais, si ses parents résident à l'étranger ou sont décédés;
+- d) le candidat de nationalité suisse, originaire du canton du Valais, si ses parents résident à l'étranger ou, en cas de décès de ceux-ci, si le candidat lui-même vit à l'étranger;
+- e) le candidat majeur, réfugié ou apatride, attribué au canton du Valais, si ses parents résident à l'étranger ou sont décédés.
 
-Pour la personne de langue maternelle étrangère, il est exigé un Diplôme
-de l'Alliance française de niveau DELF II ou B2 validé (pour les personnes
-concernées par l'allemand). La maîtrise du français à l'écrit et à l'oral est
-nécessaire.
-3
+###### Art. 8 Exception à l'exigence du domicile dans le canton du Valais
 
-Tous diplômes et documents exigés pour la procédure d'admission, à l'exception de ceux écrits en allemand, italien ou anglais, doivent être traduits
-en français par un traducteur agréé.
-4
+<sup>1</sup> Les exceptions suivantes sont faites à l'exigence du domicile dans le canton du Valais:
 
-Art. 6
+- a) les candidats domiciliés (au sens de l'article 5 de l'accord intercantonal sur les Hautes écoles spécialisées du 12 juin 2003 (AHES)) dans un canton signataire de la Convention HES-SO (Berne, Fribourg, Vaud, Neuchâtel, Genève, Jura) ont accès à la procédure d'admission dans le canton du Valais s'ils obtiennent de leur canton de domicile une dérogation au lieu de formation;
+- b) les candidats domiciliés (au sens de l'article 5 de l'accord intercantonal AHES) dans un canton non signataire de la Convention HES-SO ont accès à la procédure d'admission dans le canton du Valais à condition que leur canton de domicile n'organise pas de modules complémentaires reconnus par la HES-SO et qu'ils visent une formation Bachelor du domaine de la santé dispensée en Valais;
+- c) au cas où le candidat choisit d'entreprendre sa formation Bachelor dans une filière de la santé en dehors du canton du Valais, il est tenu de payer la totalité des frais d'écolage de l'année de MCSa;
+- d) les candidats étrangers domiciliés à l'étranger ont accès à la procédure d'admission dans le canton du Valais. Ils ne peuvent pas déposer simultanément leur candidature aux modules complémentaires dans d'autres cantons signataires de la Convention HES-SO.
 
-Admission sur dossier
+###### Art. 9 Permis de séjour
 
-L'accès à la procédure d'admission aux MCSa est ouvert aux candidats
-en possession d'un préavis positif à l'issue des ateliers d'admission sur
-dossier de la HES-SO (ASD) ou qui le seront au plus tard le 31 août de
-l'année où se déroule la procédure d'admission.
-1
+<sup>1</sup> La procédure d'admission est ouverte aux candidats de nationalité suisse ou en possession d'un permis de séjour valable en Suisse. La démarche de demande du permis de séjour pour études en Suisse et la procédure qui en découle est sous son entière responsabilité. Les personnes vivant à l'étranger et souhaitant faire leurs études en Suisse doivent suivre la procédure de demande de permis de séjour pour études en Suisse, selon les prescriptions fédérales et cantonales en la matière.
 
-3
+# 3 Procédure d'admission
 
-414.720
-Art. 7
+###### Art. 10 Dossier de candidature
 
-Domicile dans le canton du Valais
+<sup>1</sup> Les candidats déposent leur dossier de candidature auprès de la Haute école de santé.
 
-La procédure d'admission est ouverte aux candidats domiciliés dans le
-canton du Valais.
-1
+<sup>2</sup> Les dossiers doivent être déposés dans les délais fixés par les directions des hautes écoles.
 
-2
+<sup>3</sup> Les dossiers remis hors délai ou incomplets ne sont pas pris en considération.
 
-Est considéré comme domicilié dans le canton du Valais:
+###### Art. 11 Finance d'inscription
 
-a)
-b)
+<sup>1</sup> Une taxe d'inscription est due pour chaque procédure d'admission et n'est pas remboursée, même en cas de désistement.
 
-c)
+<sup>2</sup> La taxe d'inscription doit être acquittée au plus tard avant le début de la formation.
 
-d)
+###### Art. 12 Préadmission
 
-e)
+<sup>1</sup> L'accès aux modules complémentaires peut être limité pour les candidats qui souhaitent ultérieurement s'orienter vers une filière bachelor HES-SO régulée.
 
-le candidat dont le domicile civil des parents se trouve dans le canton
-du Valais;
-le candidat majeur qui a résidé en permanence pendant deux ans au
-moins dans le canton du Valais (au moment où il commence les modules complémentaires) et y a exercé, sans être simultanément en
-formation, une activité lucrative qui lui a permis d'être financièrement
-indépendant. La gestion d'un ménage familial ainsi que l'accomplissement du service militaire et du service civil sont également considérés
-comme activités lucratives;
-le candidat étranger majeur dont le domicile civil se trouve dans le
-canton du Valais, si ses parents résident à l'étranger ou sont décédés;
-le candidat de nationalité suisse, originaire du canton du Valais, si ses
-parents résident à l'étranger ou, en cas de décès de ceux-ci, si le
-candidat lui-même vit à l'étranger;
-le candidat majeur, réfugié ou apatride, attribué au canton du Valais,
-si ses parents résident à l'étranger ou sont décédés.
+###### Art. 13 Décision relative à l'admission
 
-Art. 8
+<sup>1</sup> La Haute école de santé statue sur les demandes d'admission.
 
-Exception à l'exigence du domicile dans le canton du Valais
+<sup>2</sup> Les décisions refusant l'admission sont motivées et indiquent les voies de recours.
 
-Les exceptions suivantes sont faites à l'exigence du domicile dans le canton du Valais:
-1
+###### Art. 14 Contenu de la formation
 
-a)
+<sup>1</sup> Les MCSa comprennent:
 
-b)
+- a) des cours théoriques et pratiques;
+- b) des stages pratiques;
+- c) un travail personnel en lien avec le domaine santé.
 
-4
+###### Art. 15 Organisation de la formation
 
-les candidats domiciliés (au sens de l'article 5 de l'accord intercantonal sur les Hautes écoles spécialisées du 12 juin 2003 (AHES)) dans
-un canton signataire de la Convention HES-SO (Berne, Fribourg,
-Vaud, Neuchâtel, Genève, Jura) ont accès à la procédure d'admission
-dans le canton du Valais s'ils obtiennent de leur canton de domicile
-une dérogation au lieu de formation;
-les candidats domiciliés (au sens de l'article 5 de l'accord intercantonal AHES) dans un canton non signataire de la Convention HES-SO
-ont accès à la procédure d'admission dans le canton du Valais à
-condition que leur canton de domicile n'organise pas de modules
-complémentaires reconnus par la HES-SO et qu'ils visent une formation Bachelor du domaine de la santé dispensée en Valais;
+<sup>1</sup> La formation s'étend sur 32 semaines et s'organise de la manière suivante:
 
-414.720
-c)
+- a) 14 semaines de cours permettant l'acquisition de prérequis théoriques et de compétences pratiques;
+- b) 14 semaines d'approche du monde du travail dont 8 semaines dans des organisations et institutions socio-sanitaires (ci-après: stage spécifique) et 6 semaines de stage dans le monde du travail au sens large;
+- c) 4 semaines consacrées à la préparation et à la rédaction du travail personnel. Le travail personnel est réalisé dans le domaine de la santé. Il est présenté sous la forme d'un rapport attestant de la capacité du candidat à mener une réflexion personnelle approfondie sur une activité en lien avec le stage. Il doit consister en un document écrit et être défendu oralement.
 
-d)
+<sup>2</sup> Les modalités d'organisation des stages et du travail personnel ainsi que les modalités d'évaluation des cours théoriques sont précisées dans les directives relatives à l'organisation des MCSa.
 
-au cas où le candidat choisit d'entreprendre sa formation Bachelor
-dans une filière de la santé en dehors du canton du Valais, il est tenu
-de payer la totalité des frais d'écolage de l'année de MCSa;
-les candidats étrangers domiciliés à l'étranger ont accès à la procédure d'admission dans le canton du Valais. Ils ne peuvent pas déposer simultanément leur candidature aux modules complémentaires
-dans d'autres cantons signataires de la Convention HES-SO.
+<sup>3</sup> Le cursus bilingue exige la réussite exclusive de la formation au sens de l'alinéa 1 du présent article selon les modalités suivantes: \*
 
-Art. 9
+- a) \* 14 semaines de cours dans la langue complémentaire;
+- b) \* 8 semaines de stage spécifique dans la langue complémentaire. Les 6 semaines de stage dans le monde du travail au sens large peuvent être réalisées dans la langue d’étude principale ou dans la langue complémentaire;
+- c) \* 4 semaines consacrées à la préparation et à la rédaction du travail personnel dans la langue d’étude principale.
 
-Permis de séjour
+###### Art. 16 Dispenses et équivalences
 
-La procédure d'admission est ouverte aux candidats de nationalité suisse
-ou en possession d'un permis de séjour valable en Suisse. La démarche de
-demande du permis de séjour pour études en Suisse et la procédure qui en
-découle est sous son entière responsabilité. Les personnes vivant à l'étranger et souhaitant faire leurs études en Suisse doivent suivre la procédure
-de demande de permis de séjour pour études en Suisse, selon les prescriptions fédérales et cantonales en la matière.
-1
+<sup>1</sup> La direction de la Haute école de santé peut accorder, sur demande écrite, des dispenses ou équivalences pour un ou plusieurs modules ou parties de modules.
 
-3 Procédure d'admission
-Art. 10
+<sup>2</sup> La dispense s'entend par la possibilité de ne pas suivre tout ou partie d'un module mais demeure l'obligation par l'élève de se soumettre aux évaluations du module.
 
-Dossier de candidature
+<sup>3</sup> S'agissant du stage dans le monde du travail au sens large, des équivalences peuvent être reconnues pour des expériences professionnelles antérieures lorsqu'elles ont été réalisées dans les deux ans qui précèdent l'admission en MCSa, étant précisé que cette faculté n'est pas ouverte aux étudiants inscrits en Maturité spécialisée santé (MSSa).
 
-Les candidats déposent leur dossier de candidature auprès de la Haute
-école de santé.
-1
+# 4 Certification
 
-Les dossiers doivent être déposés dans les délais fixés par les directions
-des hautes écoles.
-2
+###### Art. 17 Validation de la formation
 
-Les dossiers remis hors délai ou incomplets ne sont pas pris en considération.
-3
+<sup>1</sup> Les stages pratiques de 6 semaines dans le monde du travail au sens large doivent avoir été effectués, attestés par l'employeur et validés par la Haute école de santé.
 
-Art. 11
+<sup>2</sup> Le stage spécifique de 8 semaines doit avoir été effectué, attesté par l'employeur et validé par la Haute école de santé.
 
-Finance d'inscription
+<sup>3</sup> Les cours théoriques et pratiques doivent avoir été suivis et validés par la Haute école de santé.
 
-Une taxe d'inscription est due pour chaque procédure d'admission et n'est
-pas remboursée, même en cas de désistement.
-1
+<sup>4</sup> Le travail personnel doit avoir été validé par la Haute école de santé.
 
-La taxe d'inscription doit être acquittée au plus tard avant le début de la
-formation.
-2
+<sup>5</sup> Les modalités de validation des stages, des cours théoriques et pratiques et du travail personnel sont précisées dans les directives relatives à l'organisation des MCSa.
 
-5
+###### Art. 18 Obtention du titre
 
-414.720
-Art. 12
+<sup>1</sup> L'attestation de réussite des MCSa est obtenue si les conditions suivantes sont remplies de façon cumulative:
 
-Préadmission
+- a) les stages pratiques au sens larges ont été validés par la Haute école de santé;
+- b) le stage spécifique de 8 semaines a été validé par la Haute école de santé;
+- c) les cours théoriques et pratiques et ont été réussis dans les quatre domaines d'activité prévus par le plan d'études et validés par la Haute école de santé;
+- d) le travail personnel a été exécuté, rendu dans les délais fixés, défendu oralement et a obtenu au moins la mention "suffisant".
 
-L'accès aux modules complémentaires peut être limité pour les candidats
-qui souhaitent ultérieurement s'orienter vers une filière bachelor HES-SO
-régulée.
-1
+###### Art. 19 Fraude ou plagiat dans le cadre du travail personnel
 
-Art. 13
-1
+<sup>1</sup> Toute fraude ou plagiat est passible d'une sanction qui va de l'échec aux MCSa à la perte de tout droit à l'attestation de réussite.
 
-Décision relative à l'admission
+###### Art. 20 Présence de tiers
 
-La Haute école de santé statue sur les demandes d'admission.
+<sup>1</sup> Seuls sont admis à assister à la soutenance du travail personnel, l'expert HES, cas échéant l'expert de la pratique, le répondant de l'établissement de stage, (selon options retenues) le directeur de la Haute école de santé ou son représentant.
 
-Les décisions refusant l'admission sont motivées et indiquent les voies de
-recours.
-2
+###### Art. 21 Cas d'échec
 
-Art. 14
-1
+<sup>1</sup> La non validation du stage non spécifique dans les délais requis conduit à un échec.
 
-Contenu de la formation
+<sup>2</sup> En cas de non validation du stage spécifique, celui-ci peut être remédié une seule fois par le suivi et la réussite d'un nouveau stage de huit semaines, en principe dans l'année scolaire en cours.
 
-Les MCSa comprennent:
+<sup>3</sup> En cas d'échec au travail personnel, l'étudiant à quatre semaines pour remédier. Si l'échec est confirmé, le travail personnel doit être refait dans le cadre d'un nouveau stage de quatre semaines.
 
-a)
-b)
-c)
+<sup>4</sup> La non validation des cours conduit à une remédiation. Si l'échec est confirmé, les cours doivent être refaits.
 
-des cours théoriques et pratiques;
-des stages pratiques;
-un travail personnel en lien avec le domaine santé.
+<sup>5</sup> Dans les cas présentés aux alinéas 1 à 4 du présent article, un deuxième échec s'entend comme un échec définitif aux MCSa.
 
-Art. 15
+###### Art. 22 Indications figurant sur l'attestation de réussite
 
-Organisation de la formation
+<sup>1</sup> Le certificat de MCSa, délivré par la Haute école de santé, porte les indications suivantes:
 
-La formation s'étend sur 32 semaines et s'organise de la manière suivante:
-1
+- a) la dénomination de l'école délivrant l'attestation;
+- b) le titre de l'attestation;
+- c) les données personnelles du titulaire de l'attestation;
+- d) le titre ayant permis l'accès aux MCSa;
+- e) la signature de la direction de l'école;
+- f) \* le lieu et la date;
+- g) \* éventuellement la mention "bilingue".
 
-a)
-b)
+# 5 Obligations de l'étudiant
 
-c)
+###### Art. 23 Devoirs et sanctions
 
-14 semaines de cours permettant l'acquisition de prérequis théoriques et de compétences pratiques;
-14 semaines d'approche du monde du travail dont 8 semaines dans
-des organisations et institutions socio-sanitaires (ci-après: stage spécifique) et 6 semaines de stage dans le monde du travail au sens
-large;
-4 semaines consacrées à la préparation et à la rédaction du travail
-personnel. Le travail personnel est réalisé dans le domaine de la santé. Il est présenté sous la forme d'un rapport attestant de la capacité
-du candidat à mener une réflexion personnelle approfondie sur une
-activité en lien avec le stage. Il doit consister en un document écrit et
-être défendu oralement.
+<sup>1</sup> L'étudiant est tenu de se conformer aux directives et procédures qualité appliquées par la Haute école de santé. Il doit également traiter correctement les objets, appareils et outils qui lui sont confiés pour les travaux pratiques. Il est responsable des dommages causés aux équipements et aux locaux.
 
-Les modalités d'organisation des stages et du travail personnel ainsi que
-les modalités d'évaluation des cours théoriques sont précisées dans les directives relatives à l'organisation des MCSa.
-2
+<sup>2</sup> L'étudiant qui viole les dispositions normatives ou se rend coupable de faute grave est passible des sanctions disciplinaires suivantes, selon le degré de gravité de la cause:
 
-6
+- a) mise en garde orale;
+- b) avertissement écrit;
+- c) suspension temporaire;
+- d) exclusion de la formation.
 
-414.720
-Art. 16
+<sup>3</sup> Avant le prononcé d'une sanction, l'étudiant doit être entendu.
 
-Dispenses et équivalences
+<sup>4</sup> La décision est motivée, comporte les voies de droit et est notifiée à l'étudiant par écrit.
 
-La direction de la Haute école de santé peut accorder, sur demande
-écrite, des dispenses ou équivalences pour un ou plusieurs modules ou
-parties de modules.
-1
+###### Art. 24 Taxes et contributions aux frais d'études
 
-La dispense s'entend par la possibilité de ne pas suivre tout ou partie d'un
-module mais demeure l'obligation par l'élève de se soumettre aux évaluations du module.
-2
+<sup>1</sup> Les étudiants ne perçoivent aucune indemnité pour les stages effectués dans le cadre de leur formation.
 
-S'agissant du stage dans le monde du travail au sens large, des équivalences peuvent être reconnues pour des expériences professionnelles antérieures lorsqu'elles ont été réalisées dans les deux ans qui précèdent
-l'admission en MCSa, étant précisé que cette faculté n'est pas ouverte aux
-étudiants inscrits en Maturité spécialisée santé (MSSa).
-3
+<sup>2</sup> Les étudiants domiciliés en Valais et qui accomplissent les MCSa auprès de la Haute école de santé s'acquittent des taxes et contributions suivantes:
 
-4 Certification
-Art. 17
+- a) une taxe d'inscription est perçue par la Haute école de santé pour chaque procédure d'admission et n'est pas remboursée, même en cas de désistement;
+- b) une taxe forfaitaire annuelle est perçue par la Haute école de santé à titre de contribution financière des étudiants aux prestations fournies par la Haute école de santé, telles que documentation scolaire, préparation et suivi de stages, frais de photocopie, etc.
 
-Validation de la formation
+<sup>3</sup> Les étudiants domiciliés dans un autre canton suisse, situé hors du périmètre de la HES-SO, s'acquittent des taxes mentionnées à l'alinéa 2, à l'exclusion de toute autre contribution, si leur canton de domicile n'organise pas de modules complémentaires reconnus par la HES-SO. Dans le cas contraire, en sus des taxes mentionnées à l'alinéa 2, ils s'acquittent personnellement du montant des frais d'écolage annuel des MCSa fixés par le Département.
 
-Les stages pratiques de 6 semaines dans le monde du travail au sens
-large doivent avoir été effectués, attestés par l'employeur et validés par la
-Haute école de santé.
-1
+<sup>4</sup> Les étudiants domiciliés dans un canton, situé dans le périmètre de la HES-SO s'acquittent des taxes mentionnées à l'alinéa 2, à l'exclusion de toute autre contribution, s'ils obtiennent de leur canton de domicile une dérogation au lieu de formation. Dans le cas contraire, en sus des taxes mentionnées à l'alinéa 2, ils s'acquittent personnellement le montant des frais d'écolage annuel des MCSa fixés par le Département.
 
-Le stage spécifique de 8 semaines doit avoir été effectué, attesté par
-l'employeur et validé par la Haute école de santé.
-2
+<sup>5</sup> Les étudiants non domiciliés en Suisse s'acquittent des taxes mentionnées à l'alinéa 2 ainsi que des frais d'écolage annuel des MCSa fixés par le Département.
 
-Les cours théoriques et pratiques doivent avoir été suivis et validés par la
-Haute école de santé.
-3
+<sup>6</sup> Le non-paiement des factures dans les délais impartis sans motifs justifiés peut entraîner la suspension du droit à la fréquentation des cours.
 
-4
+<sup>7</sup> Les cas particuliers sont réservés.
 
-Le travail personnel doit avoir été validé par la Haute école de santé.
+# 6 Procédure de recours
 
-Les modalités de validation des stages, des cours théoriques et pratiques
-et du travail personnel sont précisées dans les directives relatives à l'organisation des MCSa.
-5
+###### Art. 25 Procédure
 
-Art. 18
+<sup>1</sup> Les décisions prises en application du présent règlement sont soumises aux dispositions de la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA).
 
-Obtention du titre
+###### Art. 26 Recours
 
-L'attestation de réussite des MCSa est obtenue si les conditions suivantes
-sont remplies de façon cumulative:
-1
+<sup>1</sup> Les décisions de la Haute Ecole de Santé de la HES-SO Valais-Wallis sont susceptibles de recours au Conseil d'Etat dans les trente jours ou, s'il s'agit d'une décision incidente (art. 41 al. 2 et 42 LPJA), dans les dix jours dès la notification.
 
-a)
-b)
+<sup>2</sup> Peuvent notamment faire l'objet de recours les décisions concernant:
 
-les stages pratiques au sens larges ont été validés par la Haute école
-de santé;
-le stage spécifique de 8 semaines a été validé par la Haute école de
-santé;
-7
+- a) les sanctions en cas de fraude;
+- b) le refus de délivrer l'attestation de réussite (échec).
 
-414.720
-c)
+# 7 Dispositions finales
 
-d)
+###### Art. 27 Cas non prévus
 
-les cours théoriques et pratiques et ont été réussis dans les quatre
-domaines d'activité prévus par le plan d'études et validés par la Haute
-école de santé;
-le travail personnel a été exécuté, rendu dans les délais fixés, défendu oralement et a obtenu au moins la mention "suffisant".
+<sup>1</sup> Tous les cas non prévus par le présent règlement sont de la compétence du département.
 
-Art. 19
+###### Art. 28 Entrée en vigueur
 
-Fraude ou plagiat dans le cadre du travail personnel
+<sup>1</sup> Le présent règlement entre en vigueur pour l'année scolaire 2015-2016 et s'applique à tous les étudiants de cette volée.
 
-Toute fraude ou plagiat est passible d'une sanction qui va de l'échec aux
-MCSa à la perte de tout droit à l'attestation de réussite.
-1
+# T1 Dispositions transitoires de la modification du 03.08.2020 \*
 
-Art. 20
+###### Art. T1-1 \*
 
-Présence de tiers
+<sup>1</sup> Pour l’année scolaire 2020/2021, la demande d’admission en MCSa avec mention “bilingue“ peut exceptionnellement être déposée jusqu’au 31 août 2020.
 
-Seuls sont admis à assister à la soutenance du travail personnel, l'expert
-HES, cas échéant l'expert de la pratique, le répondant de l'établissement
-de stage, (selon options retenues) le directeur de la Haute école de santé
-ou son représentant.
-1
+RCV BO/Abl. 5/2015
 
-Art. 21
+# Tableau des modifications par date de décision
 
-Cas d'échec
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 20.01.2016 | 01.09.2016 | Acte législatif | première version | BO/Abl. 5/2015 |
+| 03.08.2020 | 01.08.2020 | Préambule | modifié | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 3 al. 1 | modifié | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 6a | introduit | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 15 al. 3 | introduit | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 22 al. 1, f) | modifié | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 22 al. 1, g) | introduit | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Titre T1 | introduit | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. T1-1 | introduit | RO/AGS 2020-059 |
+| 08.09.2020 | 01.08.2020 | Art. 15 al. 3, a) | modifié | RO/AGS 2020-067 |
+| 08.09.2020 | 01.08.2020 | Art. 15 al. 3, b) | modifié | RO/AGS 2020-067 |
+| 08.09.2020 | 01.08.2020 | Art. 15 al. 3, c) | modifié | RO/AGS 2020-067 |
 
-La non validation du stage non spécifique dans les délais requis conduit à
-un échec.
-1
+# Tableau des modifications par disposition
 
-En cas de non validation du stage spécifique, celui-ci peut être remédié
-une seule fois par le suivi et la réussite d'un nouveau stage de huit semaines, en principe dans l'année scolaire en cours.
-2
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 20.01.2016 | 01.09.2016 | première version | BO/Abl. 5/2015 |
+| Préambule | 03.08.2020 | 01.08.2020 | modifié | RO/AGS 2020-059 |
+| Art. 3 al. 1 | 03.08.2020 | 01.08.2020 | modifié | RO/AGS 2020-059 |
+| Art. 6a | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
+| Art. 15 al. 3 | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
+| Art. 15 al. 3, a) | 08.09.2020 | 01.08.2020 | modifié | RO/AGS 2020-067 |
+| Art. 15 al. 3, b) | 08.09.2020 | 01.08.2020 | modifié | RO/AGS 2020-067 |
+| Art. 15 al. 3, c) | 08.09.2020 | 01.08.2020 | modifié | RO/AGS 2020-067 |
+| Art. 22 al. 1, f) | 03.08.2020 | 01.08.2020 | modifié | RO/AGS 2020-059 |
+| Art. 22 al. 1, g) | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
+| Titre T1 | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
+| Art. T1-1 | 03.08.2020 | 01.08.2020 | introduit | RO/AGS 2020-059 |
 
-En cas d'échec au travail personnel, l'étudiant à quatre semaines pour remédier. Si l'échec est confirmé, le travail personnel doit être refait dans le
-cadre d'un nouveau stage de quatre semaines.
-3
-
-La non validation des cours conduit à une remédiation. Si l'échec est
-confirmé, les cours doivent être refaits.
-4
-
-Dans les cas présentés aux alinéas 1 à 4 du présent article, un deuxième
-échec s'entend comme un échec définitif aux MCSa.
-5
-
-Art. 22
-
-Indications figurant sur l'attestation de réussite
-
-Le certificat de MCSa, délivré par la Haute école de santé, porte les indications suivantes:
-1
-
-a)
-b)
-8
-
-la dénomination de l'école délivrant l'attestation;
-le titre de l'attestation;
-
-414.720
-c)
-d)
-e)
-f)
-
-les données personnelles du titulaire de l'attestation;
-le titre ayant permis l'accès aux MCSa;
-la signature de la direction de l'école;
-le lieu et la date.
-
-5 Obligations de l'étudiant
-Art. 23
-
-Devoirs et sanctions
-
-L'étudiant est tenu de se conformer aux directives et procédures qualité
-appliquées par la Haute école de santé. Il doit également traiter correctement les objets, appareils et outils qui lui sont confiés pour les travaux pratiques. Il est responsable des dommages causés aux équipements et aux
-locaux.
-1
-
-L'étudiant qui viole les dispositions normatives ou se rend coupable de
-faute grave est passible des sanctions disciplinaires suivantes, selon le degré de gravité de la cause:
-2
-
-a)
-b)
-c)
-d)
-3
-
-mise en garde orale;
-avertissement écrit;
-suspension temporaire;
-exclusion de la formation.
-
-Avant le prononcé d'une sanction, l'étudiant doit être entendu.
-
-La décision est motivée, comporte les voies de droit et est notifiée à l'étu diant par écrit.
-4
-
-Art. 24
-
-Taxes et contributions aux frais d'études
-
-Les étudiants ne perçoivent aucune indemnité pour les stages effectués
-dans le cadre de leur formation.
-1
-
-Les étudiants domiciliés en Valais et qui accomplissent les MCSa auprès
-de la Haute école de santé s'acquittent des taxes et contributions suivantes:
-2
-
-a)
-
-une taxe d'inscription est perçue par la Haute école de santé pour
-chaque procédure d'admission et n'est pas remboursée, même en
-cas de désistement;
-
-9
-
-414.720
-b)
-
-une taxe forfaitaire annuelle est perçue par la Haute école de santé à
-titre de contribution financière des étudiants aux prestations fournies
-par la Haute école de santé, telles que documentation scolaire, préparation et suivi de stages, frais de photocopie, etc.
-
-Les étudiants domiciliés dans un autre canton suisse, situé hors du périmètre de la HES-SO, s'acquittent des taxes mentionnées à l'alinéa 2, à l'exclusion de toute autre contribution, si leur canton de domicile n'organise
-pas de modules complémentaires reconnus par la HES-SO. Dans le cas
-contraire, en sus des taxes mentionnées à l'alinéa 2, ils s'acquittent personnellement du montant des frais d'écolage annuel des MCSa fixés par le Département.
-3
-
-Les étudiants domiciliés dans un canton, situé dans le périmètre de la
-HES-SO s'acquittent des taxes mentionnées à l'alinéa 2, à l'exclusion de
-toute autre contribution, s'ils obtiennent de leur canton de domicile une dérogation au lieu de formation. Dans le cas contraire, en sus des taxes men tionnées à l'alinéa 2, ils s'acquittent personnellement le montant des frais
-d'écolage annuel des MCSa fixés par le Département.
-4
-
-Les étudiants non domiciliés en Suisse s'acquittent des taxes mentionnées à l'alinéa 2 ainsi que des frais d'écolage annuel des MCSa fixés par le
-Département.
-5
-
-Le non-paiement des factures dans les délais impartis sans motifs justifiés
-peut entraîner la suspension du droit à la fréquentation des cours.
-6
-
-7
-
-Les cas particuliers sont réservés.
-
-6 Procédure de recours
-Art. 25
-
-Procédure
-
-Les décisions prises en application du présent règlement sont soumises
-aux dispositions de la loi sur la procédure et la juridiction administratives du
-6 octobre 1976 (LPJA).
-1
-
-Art. 26
-
-Recours
-
-Les décisions de la Haute Ecole de Santé de la HES-SO Valais-Wallis
-sont susceptibles de recours au Conseil d'Etat dans les trente jours ou, s'il
-s'agit d'une décision incidente (art. 41 al. 2 et 42 LPJA), dans les dix jours
-dès la notification.
-1
-
-10
-
-414.720
-2
-
-Peuvent notamment faire l'objet de recours les décisions concernant:
-
-a)
-b)
-
-les sanctions en cas de fraude;
-le refus de délivrer l'attestation de réussite (échec).
-
-7 Dispositions finales
-Art. 27
-
-Cas non prévus
-
-Tous les cas non prévus par le présent règlement sont de la compétence
-du département.
-1
-
-Art. 28
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur pour l'année scolaire 2015-2016 et
-s'applique à tous les étudiants de cette volée.
-1
-
-11
-
-414.720
-
-Tableau des modifications par date de décision
-Décision
-20.01.2016
-
-12
-
-Entrée en
-vigueur
-01.09.2016
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 5/2015
-
-414.720
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-20.01.2016
-
-Entrée en
-vigueur
-01.09.2016
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 5/2015
-
-13
+[^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.

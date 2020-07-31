@@ -3,643 +3,338 @@ jurisdiction: "VS"
 number: "414.720"
 title: "Reglement über die Zusatzmodule im Berufsfeld Gesundheit"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/100726/de"
+version: "2020-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.720/versions/2706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19639"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.720
 
-Reglement
-über die Zusatzmodule im Berufsfeld
-Gesundheit
-vom 20.01.2016 (Stand 01.09.2016)
+Reglement<br>über die Zusatzmodule im Berufsfeld Gesundheit
+
+vom 20.01.2016 (Stand 01.08.2020)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Interkantonale Fachhochschulvereinbarung vom 12. Juni
-2003 ab 2005 vom 10. Februar 2005 (FHV);
+
+eingesehen die Interkantonale Fachhochschulvereinbarung vom 12. Juni 2003 ab 2005 vom 10. Februar 2005 (FHV);
+
 eingesehen die Verordnung des WBF über die Zulassung zu Fachhochschulstudien vom 2. September 2005;
-eingesehen die Interkantonale Vereinbarung über die Fachhochschule
-Westschweiz vom 26. Mai 2011 (HES-SO);
-eingesehen das Entscheidungsprotokoll Nr. 1/1/2011 des strategischen
-Ausschusses der FH-GS vom 3. Februar 2011 betreffend den Transfer des
-Vorbereitungsjahrs;
-eingesehen die Richtlinien für die Zulassung zu den Bachelorstudiengängen im Bereich Gesundheit an der HES-SO vom 21. Oktober 2011 und deren Ausführungsbestimmungen betreffend die Zulassungsbeschränkungen
-vom 20. Dezember 2006, betreffend die pädagogischen und organisatorischen Modalitäten der Zusatzmodule vom 21. Oktober 2011 sowie betreffend die Bewertung der persönlichen Befähigung 22. Oktober 2010;
-eingesehen das Reglement betreffend die Zulassung sur Dossier (nachfolgend: ZSD) zu den Bachelorstudiengängen der HES-SO vom 30. Oktober
-2012;
-eingesehen den Rahmenstudienplan der Zusatzmodule Gesundheit (nachfolgend: ZMGe) für den Bereich Gesundheit der HES-SO vom 25. Februar
-2011, der vom Leistungsausschuss am 5. und 6. Mai 2011 angenommen
-wurde;
-auf Antrag des Departements für Bildung und Sicherheit,
-beschliesst: 1)
 
-1)
+eingesehen die Interkantonale Vereinbarung über die Fachhochschule Westschweiz vom 26. Mai 2011 (HES-SO);
 
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der
-Funktion in gleicher Weise für Mann oder Frau.
-* Änderungstabellen am Schluss des Erlasses
+eingesehen das Entscheidungsprotokoll Nr. 1/1/2011 des strategischen Ausschusses der FH-GS vom 3. Februar 2011 betreffend den Transfer des Vorbereitungsjahrs;
 
-1
+eingesehen die Richtlinien für die Zulassung zu den Bachelorstudiengängen im Bereich Gesundheit an der HES-SO vom 21. Oktober 2011 und deren Ausführungsbestimmungen betreffend die Zulassungsbeschränkungen vom 20. Dezember 2006, betreffend die pädagogischen und organisatorischen Modalitäten der Zusatzmodule vom 21. Oktober 2011 sowie betreffend die Bewertung der persönlichen Befähigung 22. Oktober 2010;
 
-414.720
-1 Allgemeines
-Art. 1
+eingesehen das Reglement betreffend die Zulassung sur Dossier (nachfolgend: ZSD) zu den Bachelorstudiengängen der HES-SO vom 30. Oktober 2012;
 
-Geltungsbereich
+eingesehen den Rahmenstudienplan der Zusatzmodule Gesundheit (nachfolgend: ZMGe) für den Bereich Gesundheit der HES-SO vom 25. Februar 2011, der vom Leistungsausschuss am 5. und 6. Mai 2011 angenommen wurde;
 
-Im vorliegenden Reglement sind die Bestimmungen zur Zulassung und
-der Organisation der ZMGe, die Bestehensbedingungen für die Zulassung
-zu den FH-Studiengängen im Bereich Gesundheit sowie das Statut und die
-Rechte und Pflichten der Studierenden festgelegt.
-1
+eingesehen die Verordnung über die Verwendung von Französisch und/oder Deutsch im Unterricht an der Fachhochschule Westschweiz Valais/Wallis (HES-SO Valais/Wallis) und in ihren Beziehungen zu den Studierenden vom 14. August 2019;
 
-Es findet Anwendung auf die Studierenden mit einem Maturitätsausweis
-(gymnasiale Matura bzw. Berufs- oder Fachmatura ohne Bezug zum Bereich Gesundheit, gleichwertiger ausländischer Abschluss), die zu den
-ZMGe, welche einem Jahr Berufserfahrung gleichgesetzt werden, zugelassen sind und an der HES-SO ein Bachelor-Studium im Bereich Gesundheit
-anstreben.
-2
+auf Antrag des für die Bildung zuständigen Departements,
 
-Art. 2
+\*
 
-Definition
+beschliesst:[^1]
 
-Das ZMGe-Jahr ist eine Ausbildungsrichtung, die über die Dienststelle für
-Hochschulwesen dem für Bildung zuständigen Departement (nachfolgend:
-das Departement) angegliedert ist.
-1
+# 1 Allgemeines
 
-Das Departement erteilt der Fachhochschule für Gesundheit den Auftrag,
-die ZMGe gemäss dem vom Leistungsausschuss der Fachhochschule
-Westschweiz (HES-SO) anerkannten Rahmenstudienplan umzusetzen und
-zu organisieren.
-2
+###### Art. 1 Geltungsbereich
 
-Art. 3
+<sup>1</sup> Im vorliegenden Reglement sind die Bestimmungen zur Zulassung und der Organisation der ZMGe, die Bestehensbedingungen für die Zulassung zu den FH-Studiengängen im Bereich Gesundheit sowie das Statut und die Rechte und Pflichten der Studierenden festgelegt.
 
-Ziele
+<sup>2</sup> Es findet Anwendung auf die Studierenden mit einem Maturitätsausweis (gymnasiale Matura bzw. Berufs- oder Fachmatura ohne Bezug zum Bereich Gesundheit, gleichwertiger ausländischer Abschluss), die zu den ZMGe, welche einem Jahr Berufserfahrung gleichgesetzt werden, zugelassen sind und an der HES-SO ein Bachelor-Studium im Bereich Gesundheit anstreben.
 
-Die Fachhochschule für Gesundheit stellt eine Abschlussbestätigung aus,
-mit der ein FH-Bachelorstudium im Bereich Gesundheit aufgenommen werden kann.
-1
+###### Art. 2 Definition
 
-Mit der Organisation der ZMGe verfolgt man folgende grundlegenden Ziele:
-2
+<sup>1</sup> Das ZMGe-Jahr ist eine Ausbildungsrichtung, die über die Dienststelle für Hochschulwesen dem für Bildung zuständigen Departement (nachfolgend: das Departement) angegliedert ist.
 
-a)
+<sup>2</sup> Das Departement erteilt der Fachhochschule für Gesundheit den Auftrag, die ZMGe gemäss dem vom Leistungsausschuss der Fachhochschule Westschweiz (HES-SO) anerkannten Rahmenstudienplan umzusetzen und zu organisieren.
 
-b)
+###### Art. 3 Ziele
 
-2
+<sup>1</sup> Die Fachhochschule für Gesundheit stellt eine Abschlussbestätigung aus, mit der ein FH-Bachelorstudium im Bereich Gesundheit aufgenommen werden kann. Die Abschlussbestätigung kann den Vermerk “zweisprachig“ aufweisen, wenn die in Artikel 15 Absatz 3 definierten Bedingungen erfüllt sind. \*
 
-den Studierenden soll unter Vorbehalt der Regelungen, die in Artikel 2
-der Richtlinien für die Zulassung zu den Bachelorstudiengängen im
-Bereich Gesundheit an der HES-SO vom 22. Oktober 2010 vorgesehen sind, der direkte Zugang zu den Studiengängen "Gesundheit" der
-HES-SO ermöglicht werden;
-die Kenntnisse, das Know-how und die nötige Allgemeinbildung für
-den Zugang zu einem Fachhochschulstudium im Bereich Gesundheit
-sollen so attestiert werden.
+<sup>2</sup> Mit der Organisation der ZMGe verfolgt man folgende grundlegenden Ziele:
 
-414.720
-Die ZMGe lassen der Persönlichkeitsbildung besondere Aufmerksamkeit
-zukommen, indem sie die Selbst- und Sozialkompetenzen der Studierenden stärken.
-3
+- a) den Studierenden soll unter Vorbehalt der Regelungen, die in Artikel 2 der Richtlinien für die Zulassung zu den Bachelorstudiengängen im Bereich Gesundheit an der HES-SO vom 22. Oktober 2010 vorgesehen sind, der direkte Zugang zu den Studiengängen "Gesundheit" der HES-SO ermöglicht werden;
+- b) die Kenntnisse, das Know-how und die nötige Allgemeinbildung für den Zugang zu einem Fachhochschulstudium im Bereich Gesundheit sollen so attestiert werden.
 
-2 Aufnahmebedingungen
-Art. 4
+<sup>3</sup> Die ZMGe lassen der Persönlichkeitsbildung besondere Aufmerksamkeit zukommen, indem sie die Selbst- und Sozialkompetenzen der Studierenden stärken.
 
-Schweizerische Abschlüsse
+# 2 Aufnahmebedingungen
 
-Das Aufnahmeverfahren für die ZMGe steht jenen Kandidaten offen, die
-einen der folgenden Abschlüsse vorweisen können oder diesen bis spätestens 31. August des Jahres, in welchem sie sich bewerben, erhalten:
-1
+###### Art. 4 Schweizerische Abschlüsse
 
-a)
+<sup>1</sup> Das Aufnahmeverfahren für die ZMGe steht jenen Kandidaten offen, die einen der folgenden Abschlüsse vorweisen können oder diesen bis spätestens 31. August des Jahres, in welchem sie sich bewerben, erhalten:
 
-b)
-c)
-d)
+- a) Berufsmaturität im Bereich Gesundheit oder einem anderen Bereich, im Anschluss an ein eidgenössisches Fähigkeitszeugnis in einem mit dem Bereich Gesundheit nicht verwandten Berufsbereich;
+- b) Fachmaturität mit einer anderen Ausrichtung als Gesundheit;
+- c) gymnasiale Maturität;
+- d) Diplom einer höheren Fachschule (HF) ausserhalb des Bereichs Gesundheit.
 
-Berufsmaturität im Bereich Gesundheit oder einem anderen Bereich,
-im Anschluss an ein eidgenössisches Fähigkeitszeugnis in einem mit
-dem Bereich Gesundheit nicht verwandten Berufsbereich;
-Fachmaturität mit einer anderen Ausrichtung als Gesundheit;
-gymnasiale Maturität;
-Diplom einer höheren Fachschule (HF) ausserhalb des Bereichs Gesundheit.
+###### Art. 5 Ausländische Abschlüsse
 
-Art. 5
+<sup>1</sup> Das Aufnahmeverfahren für die ZMGe steht jenen Kandidaten offen, die einen der folgenden ausländischen Abschlüsse vorweisen können:
 
-Ausländische Abschlüsse
+- a) Diplom, das den Abschlüssen einer schweizerischen oder ausländischen Hochschule gleichgestellt ist;
+- b) anerkannter ausländischer Mittelschulabschluss, der gemäss der von der Infostelle für Anerkennungsfragen/Swiss ENIC erstellten Liste den Schweizer Abschlüssen gleichgestellt ist.
 
-Das Aufnahmeverfahren für die ZMGe steht jenen Kandidaten offen, die
-einen der folgenden ausländischen Abschlüsse vorweisen können:
-1
+<sup>2</sup> Der ausländische Kandidat muss beim Einreichen seines Anmeldedossiers über den erforderten Abschluss verfügen.
 
-a)
-b)
+<sup>3</sup> Von Kandidaten, deren Muttersprache nicht Deutsch oder Französisch ist, wird ein Diplom der Alliance française DELF II oder B2 für das Deutsche verlangt. Es werden mündliche und schriftliche Kenntnisse der französischen Sprache vorausgesetzt.
 
-Diplom, das den Abschlüssen einer schweizerischen oder ausländischen Hochschule gleichgestellt ist;
-anerkannter ausländischer Mittelschulabschluss, der gemäss der von
-der Infostelle für Anerkennungsfragen/Swiss ENIC erstellten Liste den
-Schweizer Abschlüssen gleichgestellt ist.
+<sup>4</sup> Alle für das Aufnahmeverfahren verlangten Diplome und Dokumente müssen, mit Ausnahmen von Unterlagen, die in Deutsch, Französisch, Italienisch oder Englisch vorliegen, von einem amtlich beglaubigten Übersetzer ins Deutsche oder Französische übersetzt werden.
 
-Der ausländische Kandidat muss beim Einreichen seines Anmeldedossiers über den erforderten Abschluss verfügen.
-2
+###### Art. 6 Zulassung "sur Dossier"
 
-Von Kandidaten, deren Muttersprache nicht Deutsch oder Französisch ist,
-wird ein Diplom der Alliance française DELF II oder B2 für das Deutsche
-verlangt. Es werden mündliche und schriftliche Kenntnisse der französischen Sprache vorausgesetzt.
-3
+<sup>1</sup> Zum Aufnahmeverfahren der ZMGe werden jene Kandidaten zugelassen, welche an den ZSD Ateliers der HES-SO eine positive Vormeinung erhalten haben oder diese bis spätestens 31. August des Jahres, in welchem das Aufnahmeverfahren stattfindet, haben werden.
 
-Alle für das Aufnahmeverfahren verlangten Diplome und Dokumente müssen, mit Ausnahmen von Unterlagen, die in Deutsch, Französisch, Italienisch oder Englisch vorliegen, von einem amtlich beglaubigten Übersetzer
-ins Deutsche oder Französische übersetzt werden.
-4
+###### Art. 6a \* Zulassung zu den zweisprachigen ZMGe
 
-3
+<sup>1</sup> Das Gesuch um Zulassung zu den ZMGe mit dem Vermerk “zweisprachig“ ist bei der Einschreibung zu hinterlegen.
 
-414.720
-Art. 6
+###### Art. 7 Wohnsitz im Kanton Wallis
 
-Zulassung "sur Dossier"
+<sup>1</sup> Das Aufnahmeverfahren steht allen Kandidaten offen, die ihren Wohnsitz im Kanton Wallis haben.
 
-Zum Aufnahmeverfahren der ZMGe werden jene Kandidaten zugelassen,
-welche an den ZSD Ateliers der HES-SO eine positive Vormeinung erhalten
-haben oder diese bis spätestens 31. August des Jahres, in welchem das
-Aufnahmeverfahren stattfindet, haben werden.
-1
+<sup>2</sup> Als Wohnsitz im Kanton Wallis gilt:
 
-Art. 7
+- a) wenn die Eltern des Kandidaten ihren zivilrechtlichen Wohnsitz im Kanton Wallis haben;
+- b) wenn der volljährige Kandidat ununterbrochen während mindestens zweier Jahre (zum Zeitpunkt des Beginns der ZMGe) im Kanton Wallis gewohnt hat und dort auch - ohne gleichzeitig in Ausbildung zu sein - eine Erwerbstätigkeit ausgeübt hat, die ihm seine finanzielle Unabhängigkeit ermöglichte. Als Erwerbstätigkeit gelten in diesem Sinne auch das Führen eines Familienhaushaltes sowie das Leisten von Militär- oder Zivildienst;
+- c) wenn der ausländische volljährige Kandidat seinen zivilrechtlichen Wohnsitz im Kanton Wallis hat und seine Eltern im Ausland wohnen oder verstorben sind;
+- d) wenn der Kandidat die Schweizer Staatsbürgerschaft hat, ursprünglich aus dem Wallis stammt und seine Eltern im Ausland wohnen oder, falls diese verstorben sind, der Kandidat selbst im Ausland wohnt;
+- e) wenn der volljährige staatenlose oder als Flüchtling anerkannte Kandidat dem Kanton Wallis zugeteilt worden ist und seine Eltern im Ausland wohnen oder verstorben sind.
 
-Wohnsitz im Kanton Wallis
+###### Art. 8 Ausnahme von der Bedingung des Wohnsitzes im Kanton Wallis
 
-Das Aufnahmeverfahren steht allen Kandidaten offen, die ihren Wohnsitz
-im Kanton Wallis haben.
-1
+<sup>1</sup> Von der Bedingung, den Wohnsitz im Kanton Wallis zu haben, werden folgende Ausnahmen gemacht:
 
-2
+- a) Kandidaten mit Wohnsitz (im Sinne von Artikel 5 der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003 (FHV)) in einem Unterzeichnerkanton der HES-SO-Vereinbarung (Bern, Freiburg, Genf, Jura, Neuenburg, Waadt) sind zum Aufnahmeverfahren im Kanton Wallis zugelassen, sofern sie von ihrem Wohnsitzkanton eine Sonderregelung in Bezug auf ihren Ausbildungsort erhalten;
+- b) Kandidaten mit Wohnsitz (im Sinne von Artikel 5 der Interkantonalen Fachhochschulvereinbarung FHV) in einem Kanton, der die HES-SO-Vereinbarung nicht unterzeichnet hat, sind zum Aufnahmeverfahren im Kanton Wallis zugelassen, sofern ihr Wohnsitzkanton keine eigenen von der HES-SO anerkannten Zusatzmodule anbietet und sie ein Bachelorstudium im Bereich Gesundheit im Wallis anstreben;
+- c) Kandidaten, die ihr Bachelorstudium im Bereich Gesundheit in einem anderen Kanton antreten, sind verpflichtet, sämtliche Schulkosten für das ZMGe-Jahr zu erstatten;
+- d) ausländische Kandidaten mit Wohnsitz im Ausland sind zum Aufnahmeverfahren im Kanton Wallis zugelassen. Es ist ihnen aber untersagt, sich gleichzeitig für die Aufnahme in andere Zusatzmodule in einem anderen Unterzeichnerkanton der HES-SO-Vereinbarung zu bewerben.
 
-Als Wohnsitz im Kanton Wallis gilt:
+###### Art. 9 Aufenthaltsbewilligung
 
-a)
-b)
+<sup>1</sup> Das Aufnahmeverfahren steht allen Kandidaten offen, die die Schweizer Staatsbürgerschaft oder eine gültige Aufenthaltsbewilligung für die Schweiz besitzen. Die Beantragung einer Aufenthaltsbewilligung zu Studienzwecken sowie das damit verbundene Verfahren liegen in der Verantwortung des Kandidaten. Personen, die im Ausland leben und ihr Studium in der Schweiz absolvieren möchten, müssen einen Antrag auf Erteilung einer Aufenthaltsbewilligung zu Studienzwecken gemäss den einschlägigen eidgenössischen und kantonalen Bestimmungen stellen.
 
-c)
+# 3 Aufnahmeverfahren
 
-d)
+###### Art. 10 Bewerbungsdossier
 
-e)
+<sup>1</sup> Die Kandidaten reichen ihr Bewerbungsdossier bei der Fachhochschule für Gesundheit ein.
 
-4
+<sup>2</sup> Die Dossiers müssen innerhalb der von den Direktionen der Hochschulen festgelegten Fristen eingehen.
 
-wenn die Eltern des Kandidaten ihren zivilrechtlichen Wohnsitz im
-Kanton Wallis haben;
-wenn der volljährige Kandidat ununterbrochen während mindestens
-zweier Jahre (zum Zeitpunkt des Beginns der ZMGe) im Kanton Wallis gewohnt hat und dort auch - ohne gleichzeitig in Ausbildung zu sein
-- eine Erwerbstätigkeit ausgeübt hat, die ihm seine finanzielle Unabhängigkeit ermöglichte. Als Erwerbstätigkeit gelten in diesem Sinne
-auch das Führen eines Familienhaushaltes sowie das Leisten von Militär- oder Zivildienst;
-wenn der ausländische volljährige Kandidat seinen zivilrechtlichen
-Wohnsitz im Kanton Wallis hat und seine Eltern im Ausland wohnen
-oder verstorben sind;
-wenn der Kandidat die Schweizer Staatsbürgerschaft hat, ursprünglich aus dem Wallis stammt und seine Eltern im Ausland wohnen oder,
-falls diese verstorben sind, der Kandidat selbst im Ausland wohnt;
-wenn der volljährige staatenlose oder als Flüchtling anerkannte Kandidat dem Kanton Wallis zugeteilt worden ist und seine Eltern im Ausland wohnen oder verstorben sind.
+<sup>3</sup> Verspätet eingereichte oder unvollständige Dossiers werden nicht berücksichtigt.
 
-414.720
-Art. 8
+###### Art. 11 Anmeldegebühr
 
-Ausnahme von der Bedingung des Wohnsitzes im Kanton Wallis
+<sup>1</sup> Für jedes Aufnahmeverfahren ist eine Anmeldegebühr zu bezahlen, die auch im Falle eines Rückzugs der Bewerbung nicht rückerstattet wird.
 
-Von der Bedingung, den Wohnsitz im Kanton Wallis zu haben, werden folgende Ausnahmen gemacht:
-1
+<sup>2</sup> Die Anmeldegebühr ist spätestens vor Antritt der Ausbildung zu entrichten.
 
-a)
+###### Art. 12 Vorzeitige Aufnahme
 
-b)
+<sup>1</sup> Die Zulassung zu den Zusatzmodulen kann für jene Kandidaten beschränkt werden, die später einen HES-SO-Bachelor-Studiengang mit einer begrenzten Anzahl Studienplätze wählen möchten.
 
-c)
+###### Art. 13 Entscheid über die Aufnahme
 
-d)
+<sup>1</sup> Über die Aufnahmegesuche entscheidet die Fachhochschule für Gesundheit.
 
-Kandidaten mit Wohnsitz (im Sinne von Artikel 5 der Interkantonalen
-Fachhochschulvereinbarung vom 12. Juni 2003 (FHV)) in einem Unterzeichnerkanton der HES-SO-Vereinbarung (Bern, Freiburg, Genf,
-Jura, Neuenburg, Waadt) sind zum Aufnahmeverfahren im Kanton
-Wallis zugelassen, sofern sie von ihrem Wohnsitzkanton eine Sonderregelung in Bezug auf ihren Ausbildungsort erhalten;
-Kandidaten mit Wohnsitz (im Sinne von Artikel 5 der Interkantonalen
-Fachhochschulvereinbarung FHV) in einem Kanton, der die HES-SOVereinbarung nicht unterzeichnet hat, sind zum Aufnahmeverfahren
-im Kanton Wallis zugelassen, sofern ihr Wohnsitzkanton keine eigenen von der HES-SO anerkannten Zusatzmodule anbietet und sie ein
-Bachelorstudium im Bereich Gesundheit im Wallis anstreben;
-Kandidaten, die ihr Bachelorstudium im Bereich Gesundheit in einem
-anderen Kanton antreten, sind verpflichtet, sämtliche Schulkosten für
-das ZMGe-Jahr zu erstatten;
-ausländische Kandidaten mit Wohnsitz im Ausland sind zum Aufnahmeverfahren im Kanton Wallis zugelassen. Es ist ihnen aber untersagt, sich gleichzeitig für die Aufnahme in andere Zusatzmodule in einem anderen Unterzeichnerkanton der HES-SO-Vereinbarung zu bewerben.
+<sup>2</sup> Wird die Aufnahme verweigert, ist dies unter Angabe der Rechtsmittel zu begründen.
 
-Art. 9
+###### Art. 14 Inhalt der Ausbildung
 
-Aufenthaltsbewilligung
+<sup>1</sup> Die ZMGe beinhalten:
 
-Das Aufnahmeverfahren steht allen Kandidaten offen, die die Schweizer
-Staatsbürgerschaft oder eine gültige Aufenthaltsbewilligung für die Schweiz
-besitzen. Die Beantragung einer Aufenthaltsbewilligung zu Studienzwecken
-sowie das damit verbundene Verfahren liegen in der Verantwortung des
-Kandidaten. Personen, die im Ausland leben und ihr Studium in der
-Schweiz absolvieren möchten, müssen einen Antrag auf Erteilung einer
-Aufenthaltsbewilligung zu Studienzwecken gemäss den einschlägigen eidgenössischen und kantonalen Bestimmungen stellen.
-1
+- a) theoretische und praktische Kurse;
+- b) praktische Erfahrung;
+- c) eine persönliche Arbeit mit Bezug zum Bereich Gesundheit.
 
-5
+###### Art. 15 Organisation der Ausbildung
 
-414.720
-3 Aufnahmeverfahren
-Art. 10
+<sup>1</sup> Die Ausbildung erstreckt sich über 32 Wochen und wird wie folgt organisiert:
 
-Bewerbungsdossier
+- a) 14 Wochen Kurse, in denen die theoretischen Kenntnisse und praktischen Kompetenzen erworben werden;
+- b) 14 Wochen in der Arbeitswelt, wovon 8 Wochen in Gesundheits- und Sozialeinrichtungen/-organisation (nachfolgend: spezifische praktische Erfahrung) und 6 Wochen nicht spezifische praktische Erfahrung in der Arbeitswelt im erweiterten Sinn;
+- c) 4 Wochen für die Vorbereitung und das Verfassen der persönlichen Arbeit. Die persönliche Arbeit wird im Berufsfeld Gesundheit realisiert. Die Arbeit wird als Bericht präsentiert und soll die Fähigkeiten des Kandidaten unter Beweis stellen, grundlegende persönliche Überlegungen zu einer Tätigkeit, die während des Praktikums anfiel, zu formulieren. Die Arbeit muss schriftlich eingereicht und mündlich verteidigt werden.
 
-Die Kandidaten reichen ihr Bewerbungsdossier bei der Fachhochschule
-für Gesundheit ein.
-1
+<sup>2</sup> Die Bestimmungen über die Organisation der Praktika und der persönlichen Arbeit sowie über die Beurteilung der Theoriekurse werden in den Richtlinien über die Organisation der ZMGe detailliert festgehalten.
 
-Die Dossiers müssen innerhalb der von den Direktionen der Hochschulen
-festgelegten Fristen eingehen.
-2
+<sup>3</sup> Die Ausbildung mit dem Vermerk "zweisprachig" erfordert den erfolgreichen Abschluss der Ausbildung im Sinne von Absatz 1 des vorliegenden Artikels gemäss den folgenden Modalitäten: \*
 
-Verspätet eingereichte oder unvollständige Dossiers werden nicht berücksichtigt.
-3
+- a) \* 14 Kurswochen in der Zweitsprache;
+- b) \* 8 Wochen spezifische praktische Erfahrung in der Zweitsprache. Die 6 Wochen nicht spezifische praktische Erfahrung in der Arbeitswelt im erweiterten Sinn können in der Hauptstudiensprache oder in der Zweitsprache absolviert werden;
+- c) \* 4 Wochen für die Vorbereitung und das Verfassen der persönlichen Arbeit in der Hauptstudiensprache.
 
-Art. 11
+###### Art. 16 Dispensationen und Gleichwertigkeiten
 
-Anmeldegebühr
+<sup>1</sup> Die Direktion der Fachhochschule für Gesundheit kann auf schriftliches Gesuch hin für ein oder mehrere Module oder für Teile eines Moduls eine Dispens oder eine Gleichwertigkeit beschliessen.
 
-Für jedes Aufnahmeverfahren ist eine Anmeldegebühr zu bezahlen, die
-auch im Falle eines Rückzugs der Bewerbung nicht rückerstattet wird.
-1
+<sup>2</sup> Die Dispens beinhaltet die Möglichkeit, ein Modul oder einen Teil davon nicht zu besuchen, und die Pflicht, sich der Evaluation des Moduls zu unterziehen.
 
-2
+<sup>3</sup> Was die Erfahrung in der allgemeinen Arbeitswelt betrifft, können Gleichwertigkeiten für frühere berufliche Erfahrungen erteilt werden, wenn diese in den zwei Jahren vor Aufnahme in die ZMGe realisiert wurden, wobei darauf hingewiesen werden muss, dass die Module nicht von Absolventen der Fachmaturität Gesundheit (FM Ge) belegt werden können.
 
-Die Anmeldegebühr ist spätestens vor Antritt der Ausbildung zu entrichten.
+# 4 Zertifizierung
 
-Art. 12
+###### Art. 17 Validierung der Ausbildung
 
-Vorzeitige Aufnahme
+<sup>1</sup> Die nicht spezifischen praktischen Erfahrungen von 6 Wochen in der allgemeinen Arbeitswelt müssen absolviert, vom Arbeitgeber bestätigt und von der Fachhochschule für Gesundheit validiert worden sein.
 
-Die Zulassung zu den Zusatzmodulen kann für jene Kandidaten beschränkt werden, die später einen HES-SO-Bachelor-Studiengang mit einer
-begrenzten Anzahl Studienplätze wählen möchten.
-1
+<sup>2</sup> Die spezifische praktische Erfahrung von 8 Wochen muss absolviert, vom Arbeitgeber bestätigt und von der Fachhochschule für Gesundheit validiert worden sein.
 
-Art. 13
+<sup>3</sup> Die theoretischen und praktischen Kurse müssen besucht und von der Fachhochschule für Gesundheit validiert worden sein.
 
-Entscheid über die Aufnahme
+<sup>4</sup> Die persönliche Arbeit muss von Fachhochschule für Gesundheit validiert worden sein.
 
-Über die Aufnahmegesuche entscheidet die Fachhochschule für Gesundheit.
-1
+<sup>5</sup> Die Bestimmungen über die Validierung der Praktika, der theoretischen und praktischen Kurse sowie der persönlichen Arbeit werden in den Richtlinien über die Organisation der ZMGe detailliert festgehalten.
 
-Wird die Aufnahme verweigert, ist dies unter Angabe der Rechtsmittel zu
-begründen.
-2
+###### Art. 18 Erhalt des Titels
 
-Art. 14
-1
+<sup>1</sup> Die Abschlussbestätigung ZMGe wird erteilt, wenn sämtliche nachfolgenden Bestimmungen erfüllt sind:
 
-Die ZMGe beinhalten:
+- a) die praktischen Erfahrungen in der allgemeinen Arbeitswelt im weiteren Sinn wurden von der Fachhochschule für Gesundheit validiert;
+- b) die spezifische praktische Erfahrung von 8 Wochen wurde von der Fachhochschule für Gesundheit validiert;
+- c) die theoretischen und praktischen Kurse wurden in allen vier im Rahmenstudienplan vorgesehenen Tätigkeitsbereichen bestanden und wurden von der Fachhochschule für Gesundheit validiert;
+- d) die persönliche Arbeit wurde erarbeitet, fristgerecht eingereicht, mündlich verteidigt und erhielt mindestens die Beurteilung "genügend".
 
-a)
-b)
-c)
+###### Art. 19 Betrug oder Plagiat bei der persönlichen Arbeit
 
-6
+<sup>1</sup> Jeglicher Betrug bzw. jegliches Plagiat wird sanktioniert und kann das Nichtbestehen der ZMGe oder gar den Verlust des Anspruchs auf den Erhalt der Abschlussbestätigung zur Folge haben.
 
-Inhalt der Ausbildung
+###### Art. 20 Anwesenheit von Drittpersonen
 
-theoretische und praktische Kurse;
-praktische Erfahrung;
-eine persönliche Arbeit mit Bezug zum Bereich Gesundheit.
+<sup>1</sup> Zur Verteidigung der persönlichen Arbeit sind nur der FH-Experte, allenfalls ein Experte aus der Arbeitswelt, die Betreuungsperson aus dem Praktikumsbetrieb, (je nach Richtung) der Direktor der Fachhochschule für Gesundheit oder sein Stellvertreter zugelassen.
 
-414.720
-Art. 15
+###### Art. 21 Nichtbestehen
 
-Organisation der Ausbildung
+<sup>1</sup> Wird die nicht spezifische praktische Erfahrung nicht innerhalb der gegebenen Frist validiert, führt dies zum Nichtbestehen der Ausbildung.
 
-Die Ausbildung erstreckt sich über 32 Wochen und wird wie folgt organisiert:
-1
+<sup>2</sup> Wird die spezifische praktische Erfahrung nicht validiert, kann dies einmalig durch das Absolvieren und das Bestehen eines neuen achtwöchigen Praktikums grundsätzlich während des Verlaufs des Schuljahrs behoben werden.
 
-a)
-b)
+<sup>3</sup> Bei Nichtbestehen der persönlichen Arbeit hat der Studierende vier Wochen Zeit, die Arbeit zu verbessern. Besteht der Kandidat die persönliche Arbeit definitiv nicht, muss diese im Rahmen eines neuen vierwöchigen Praktikums neu verfasst werden.
 
-c)
+<sup>4</sup> Werden die Kurse nicht validiert, führt dies zu einer Zusatzarbeit oder einer Wiederholung der Prüfung. Falls das Nichtbestehen bestätigt wird, müssen die Kurse wiederholt werden.
 
-14 Wochen Kurse, in denen die theoretischen Kenntnisse und praktischen Kompetenzen erworben werden;
-14 Wochen in der Arbeitswelt, wovon 8 Wochen in Gesundheits- und
-Sozialeinrichtungen/-organisation (nachfolgend: spezifische praktische Erfahrung) und 6 Wochen nicht spezifische praktische Erfahrung
-in der Arbeitswelt im erweiterten Sinn;
-4 Wochen für die Vorbereitung und das Verfassen der persönlichen
-Arbeit. Die persönliche Arbeit wird im Berufsfeld Gesundheit realisiert.
-Die Arbeit wird als Bericht präsentiert und soll die Fähigkeiten des
-Kandidaten unter Beweis stellen, grundlegende persönliche Überlegungen zu einer Tätigkeit, die während des Praktikums anfiel, zu formulieren. Die Arbeit muss schriftlich eingereicht und mündlich verteidigt werden.
+<sup>5</sup> In allen in den Absätzen 1 bis 4 dieses Artikles beschriebenen Fällen führt ein zweiter Misserfolg zum definitiven Nichtbestehen der ZMGe.
 
-Die Bestimmungen über die Organisation der Praktika und der persönlichen Arbeit sowie über die Beurteilung der Theoriekurse werden in den
-Richtlinien über die Organisation der ZMGe detailliert festgehalten.
-2
+###### Art. 22 Indications figurant sur l'attestation de réussite
 
-Art. 16
+<sup>1</sup> Die von der Fachhochschule für Gesundheit ausgestellte ZMGe-Abschlussbestätigung beinhaltet folgende Angaben:
 
-Dispensationen und Gleichwertigkeiten
+- a) den Namen der Schule, welche die Bestätigung ausstellt;
+- b) die Bezeichnung der Bestätigung;
+- c) die persönlichen Angaben des Inhabers;
+- d) den Abschluss, welcher Zugang zu den ZMGe bot;
+- e) die Unterschrift der Schuldirektion;
+- f) \* Ort und Datum;
+- g) \* gegebenenfalls den Vermerk “zweisprachig“.
 
-Die Direktion der Fachhochschule für Gesundheit kann auf schriftliches
-Gesuch hin für ein oder mehrere Module oder für Teile eines Moduls eine
-Dispens oder eine Gleichwertigkeit beschliessen.
-1
+# 5 Pflichten der Studierenden
 
-Die Dispens beinhaltet die Möglichkeit, ein Modul oder einen Teil davon
-nicht zu besuchen, und die Pflicht, sich der Evaluation des Moduls zu unterziehen.
-2
+###### Art. 23 Pflichten und Sanktionen
 
-Was die Erfahrung in der allgemeinen Arbeitswelt betrifft, können Gleichwertigkeiten für frühere berufliche Erfahrungen erteilt werden, wenn diese
-in den zwei Jahren vor Aufnahme in die ZMGe realisiert wurden, wobei darauf hingewiesen werden muss, dass die Module nicht von Absolventen der
-Fachmaturität Gesundheit (FM Ge) belegt werden können.
-3
+<sup>1</sup> Die Studierenden sind verpflichtet, die Weisungen und die von der Fachhochschule für Gesundheit angewendeten Verfahren zu befolgen. Sie sind für eine korrekte Handhabung für die ihnen im Rahmen der praktischen Ausbildung zur Verfügungen gestellten Gegenstände, Geräte und Werkzeuge, verantwortlich. Sie tragen ausserdem die Verantwortung für allfällige Sachbeschädigungen oder Verluste, die sie verursacht haben.
 
-7
+<sup>2</sup> Studierende, die Ordnungsbestimmungen verletzen oder sich grobfahrlässig Vergehen zuschulden lassen kommen, werden je nach Schwere des Vergehens mit folgenden Disziplinarmassnahmen bestraft:
 
-414.720
-4 Zertifizierung
-Art. 17
+- a) der mündlichen Warnung;
+- b) dem schriftlichen Verweis;
+- c) der vorübergehenden Suspendierung;
+- d) dem Ausschluss aus der Ausbildung.
 
-Validierung der Ausbildung
+<sup>3</sup> Bevor eine Sanktion verhängt wird, muss der Studierende angehört werden.
 
-Die nicht spezifischen praktischen Erfahrungen von 6 Wochen in der allgemeinen Arbeitswelt müssen absolviert, vom Arbeitgeber bestätigt und
-von der Fachhochschule für Gesundheit validiert worden sein.
-1
+<sup>4</sup> Der Entscheid wird dem Studierenden unter Angabe der Rechtsmittel und der Begründung schriftlich mitgeteilt.
 
-Die spezifische praktische Erfahrung von 8 Wochen muss absolviert, vom
-Arbeitgeber bestätigt und von der Fachhochschule für Gesundheit validiert
-worden sein.
-2
+###### Art. 24 Gebühren und Beiträge an die Studienkosten
 
-Die theoretischen und praktischen Kurse müssen besucht und von der
-Fachhochschule für Gesundheit validiert worden sein.
-3
+<sup>1</sup> Die Studierenden erhalten kein Entgelt für die im Rahmen ihrer Ausbildung absolvierten Praktika.
 
-Die persönliche Arbeit muss von Fachhochschule für Gesundheit validiert
-worden sein.
-4
+<sup>2</sup> Studierende mit Wohnsitz im Wallis, welche an der Fachhochschule für Gesundheit die ZMGe absolvieren, bezahlen folgende Gebühren und Beiträge:
 
-Die Bestimmungen über die Validierung der Praktika, der theoretischen
-und praktischen Kurse sowie der persönlichen Arbeit werden in den Richtlinien über die Organisation der ZMGe detailliert festgehalten.
-5
+- a) eine Anmeldegebühr, die von der Fachhochschule für Gesundheit für jedes Aufnahmeverfahren erhoben wird und die auch bei Rückzug der Bewerbung nicht rückerstattet wird;
+- b) eine jährliche Pauschalgebühr, die von der Fachhochschule für Gesundheit im Sinne einer finanziellen Beteiligung der Studierenden an den Leistungen der Fachhochschule für Gesundheit wie Kursunterlagen, Vorbereitung und Betreuung der Praktika, Fotokopien usw. erhoben wird.
 
-Art. 18
+<sup>3</sup> Studierende, die ihren Wohnsitz in einem anderen Kanton haben, der nicht zu den Unterzeichnerparteien der HES-SO-Vereinbarung gehört, bezahlen die unter Absatz 2 erwähnten Gebühren und sind von weiteren Beiträgen befreit, sofern ihr Wohnsitzkanton keine eigenen von der HES-SO anerkannten Zusatzmodule anbietet. Ansonsten bezahlen sie nebst den unter Absatz 2 erwähnten Gebühren auch eigens die vom Departement für die ZMGe festgelegten jährlichen Schulgelder.
 
-Erhalt des Titels
+<sup>4</sup> Studierende, die ihren Wohnsitz in einem Unterzeichnerkanton der HES-SO-Vereinbarung haben, bezahlen die unter Absatz 2 erwähnten Gebühren und sind von weiteren Beiträgen befreit, wenn sie von ihrem Wohnsitzkanton eine Sonderregelung in Bezug auf ihren Ausbildungsort erhalten. Ansonsten bezahlen sie nebst den unter Absatz 2 erwähnten Gebühren auch eigens die vom Departement für die ZMGe festgelegten jährlichen Schulgelder.
 
-Die Abschlussbestätigung ZMGe wird erteilt, wenn sämtliche nachfolgenden Bestimmungen erfüllt sind:
-1
+<sup>5</sup> Studierende, die ihren Wohnsitz nicht in der Schweiz haben, bezahlen die unter Absatz 2 erwähnten Gebühren sowie die vom Departement festgelegten jährlichen Schulgelder.
 
-a)
-b)
-c)
+<sup>6</sup> Werden die Rechnungen ohne Begründung innerhalb der gegebenen Fristen nicht beglichen, kann dies zur Aufhebung des Anspruchs auf den Besuch der Kurse führen.
 
-d)
+<sup>7</sup> Sonderfälle bleiben vorbehalten.
 
-die praktischen Erfahrungen in der allgemeinen Arbeitswelt im weiteren Sinn wurden von der Fachhochschule für Gesundheit validiert;
-die spezifische praktische Erfahrung von 8 Wochen wurde von der
-Fachhochschule für Gesundheit validiert;
-die theoretischen und praktischen Kurse wurden in allen vier im Rahmenstudienplan vorgesehenen Tätigkeitsbereichen bestanden und
-wurden von der Fachhochschule für Gesundheit validiert;
-die persönliche Arbeit wurde erarbeitet, fristgerecht eingereicht,
-mündlich verteidigt und erhielt mindestens die Beurteilung "genügend".
+# 6 Beschwerdeverfahren
 
-Art. 19
+###### Art. 25 Verfahren
 
-Betrug oder Plagiat bei der persönlichen Arbeit
+<sup>1</sup> Die bei der Anwendung dieses Reglements gefällten Entscheide sind den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG) unterworfen.
 
-Jeglicher Betrug bzw. jegliches Plagiat wird sanktioniert und kann das
-Nichtbestehen der ZMGe oder gar den Verlust des Anspruchs auf den Erhalt der Abschlussbestätigung zur Folge haben.
-1
+###### Art. 26 Beschwerde
 
-8
+<sup>1</sup> Gegen die Entscheide der Hochschule für Gesundheit der HES-SO Valais-Wallis kann innert 30 Tagen nach deren Bekanntgabe beim Staatsrat Beschwerde erhoben werden. Wenn es sich um eine Vor- oder Zwischenverfügung handelt (Art. 41 Abs. 2 und 42 VVRG), beträgt die Frist zehn Tage.
 
-414.720
-Art. 20
+<sup>2</sup> Gegenstand einer Beschwerde können Entscheide sein über:
 
-Anwesenheit von Drittpersonen
+- a) die Sanktionen im Falle eines Betrugs;
+- b) die Verweigerung auf Ausstellung der Abschlussbestätigung (Nichtbe-stehen).
 
-Zur Verteidigung der persönlichen Arbeit sind nur der FH-Experte, allenfalls ein Experte aus der Arbeitswelt, die Betreuungsperson aus dem Praktikumsbetrieb, (je nach Richtung) der Direktor der Fachhochschule für Gesundheit oder sein Stellvertreter zugelassen.
-1
+# 7 Schlussbestimmungen
 
-Art. 21
+###### Art. 27 Nicht vorgesehene Fälle
 
-Nichtbestehen
+<sup>1</sup> Alle im vorliegenden Reglement nicht vorgesehenen Fälle fallen in die Zuständigkeit des Departements.
 
-Wird die nicht spezifische praktische Erfahrung nicht innerhalb der gegebenen Frist validiert, führt dies zum Nichtbestehen der Ausbildung.
-1
+###### Art. 28 Inkrafttreten
 
-Wird die spezifische praktische Erfahrung nicht validiert, kann dies einmalig durch das Absolvieren und das Bestehen eines neuen achtwöchigen
-Praktikums grundsätzlich während des Verlaufs des Schuljahrs behoben
-werden.
-2
+<sup>1</sup> Das vorliegende Reglement tritt auf das Schuljahr 2015-2016 in Kraft und ist auf sämtliche Studierenden dieses Lehrgangs anwendbar.
 
-Bei Nichtbestehen der persönlichen Arbeit hat der Studierende vier Wochen Zeit, die Arbeit zu verbessern. Besteht der Kandidat die persönliche
-Arbeit definitiv nicht, muss diese im Rahmen eines neuen vierwöchigen
-Praktikums neu verfasst werden.
-3
+# T1 Übergangsbestimmung der Änderung vom 03.08.2020 \*
 
-Werden die Kurse nicht validiert, führt dies zu einer Zusatzarbeit oder einer Wiederholung der Prüfung. Falls das Nichtbestehen bestätigt wird,
-müssen die Kurse wiederholt werden.
-4
+###### Art. T1-1 \*
 
-In allen in den Absätzen 1 bis 4 dieses Artikles beschriebenen Fällen führt
-ein zweiter Misserfolg zum definitiven Nichtbestehen der ZMGe.
-5
+<sup>1</sup> Für das Schuljahr 2020/21 kann das Gesuch zur zweisprachigen Ausbildung ausnahmsweise bis am 31. August 2020 eingereicht werden.
 
-Art. 22
+CSW BO/Abl. 5/2015
 
-Indications figurant sur l'attestation de réussite
+# Änderungstabelle - Nach Beschluss
 
-Die von der Fachhochschule für Gesundheit ausgestellte ZMGeAbschlussbestätigung beinhaltet folgende Angaben:
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 20.01.2016 | 01.09.2016 | Erlass | Erstfassung | BO/Abl. 5/2015 |
+| 03.08.2020 | 01.08.2020 | Ingress | geändert | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 3 Abs. 1 | geändert | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 6a | eingefügt | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 15 Abs. 3 | eingefügt | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 22 Abs. 1, f) | geändert | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. 22 Abs. 1, g) | eingefügt | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Titel T1 | eingefügt | RO/AGS 2020-059 |
+| 03.08.2020 | 01.08.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-059 |
+| 08.09.2020 | 01.08.2020 | Art. 15 Abs. 3, a) | geändert | RO/AGS 2020-067 |
+| 08.09.2020 | 01.08.2020 | Art. 15 Abs. 3, b) | geändert | RO/AGS 2020-067 |
+| 08.09.2020 | 01.08.2020 | Art. 15 Abs. 3, c) | geändert | RO/AGS 2020-067 |
 
-a)
-b)
-c)
-d)
-e)
-f)
+# Änderungstabelle - Nach Artikel
 
-den Namen der Schule, welche die Bestätigung ausstellt;
-die Bezeichnung der Bestätigung;
-die persönlichen Angaben des Inhabers;
-den Abschluss, welcher Zugang zu den ZMGe bot;
-die Unterschrift der Schuldirektion;
-Ort und Datum.
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 20.01.2016 | 01.09.2016 | Erstfassung | BO/Abl. 5/2015 |
+| Ingress | 03.08.2020 | 01.08.2020 | geändert | RO/AGS 2020-059 |
+| Art. 3 Abs. 1 | 03.08.2020 | 01.08.2020 | geändert | RO/AGS 2020-059 |
+| Art. 6a | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
+| Art. 15 Abs. 3 | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
+| Art. 15 Abs. 3, a) | 08.09.2020 | 01.08.2020 | geändert | RO/AGS 2020-067 |
+| Art. 15 Abs. 3, b) | 08.09.2020 | 01.08.2020 | geändert | RO/AGS 2020-067 |
+| Art. 15 Abs. 3, c) | 08.09.2020 | 01.08.2020 | geändert | RO/AGS 2020-067 |
+| Art. 22 Abs. 1, f) | 03.08.2020 | 01.08.2020 | geändert | RO/AGS 2020-059 |
+| Art. 22 Abs. 1, g) | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
+| Titel T1 | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
+| Art. T1-1 | 03.08.2020 | 01.08.2020 | eingefügt | RO/AGS 2020-059 |
 
-9
-
-414.720
-5 Pflichten der Studierenden
-Art. 23
-
-Pflichten und Sanktionen
-
-Die Studierenden sind verpflichtet, die Weisungen und die von der Fachhochschule für Gesundheit angewendeten Verfahren zu befolgen. Sie sind
-für eine korrekte Handhabung für die ihnen im Rahmen der praktischen
-Ausbildung zur Verfügungen gestellten Gegenstände, Geräte und Werkzeuge, verantwortlich. Sie tragen ausserdem die Verantwortung für allfällige
-Sachbeschädigungen oder Verluste, die sie verursacht haben.
-1
-
-Studierende, die Ordnungsbestimmungen verletzen oder sich grobfahrlässig Vergehen zuschulden lassen kommen, werden je nach Schwere des
-Vergehens mit folgenden Disziplinarmassnahmen bestraft:
-2
-
-a)
-b)
-c)
-d)
-
-der mündlichen Warnung;
-dem schriftlichen Verweis;
-der vorübergehenden Suspendierung;
-dem Ausschluss aus der Ausbildung.
-
-Bevor eine Sanktion verhängt wird, muss der Studierende angehört werden.
-3
-
-Der Entscheid wird dem Studierenden unter Angabe der Rechtsmittel und
-der Begründung schriftlich mitgeteilt.
-4
-
-Art. 24
-
-Gebühren und Beiträge an die Studienkosten
-
-Die Studierenden erhalten kein Entgelt für die im Rahmen ihrer Ausbildung absolvierten Praktika.
-1
-
-Studierende mit Wohnsitz im Wallis, welche an der Fachhochschule für
-Gesundheit die ZMGe absolvieren, bezahlen folgende Gebühren und Beiträge:
-2
-
-a)
-
-b)
-
-10
-
-eine Anmeldegebühr, die von der Fachhochschule für Gesundheit für
-jedes Aufnahmeverfahren erhoben wird und die auch bei Rückzug der
-Bewerbung nicht rückerstattet wird;
-eine jährliche Pauschalgebühr, die von der Fachhochschule für Gesundheit im Sinne einer finanziellen Beteiligung der Studierenden an
-den Leistungen der Fachhochschule für Gesundheit wie Kursunterlagen, Vorbereitung und Betreuung der Praktika, Fotokopien usw. erhoben wird.
-
-414.720
-Studierende, die ihren Wohnsitz in einem anderen Kanton haben, der
-nicht zu den Unterzeichnerparteien der HES-SO-Vereinbarung gehört, bezahlen die unter Absatz 2 erwähnten Gebühren und sind von weiteren Beiträgen befreit, sofern ihr Wohnsitzkanton keine eigenen von der HES-SO
-anerkannten Zusatzmodule anbietet. Ansonsten bezahlen sie nebst den unter Absatz 2 erwähnten Gebühren auch eigens die vom Departement für
-die ZMGe festgelegten jährlichen Schulgelder.
-3
-
-Studierende, die ihren Wohnsitz in einem Unterzeichnerkanton der HESSO-Vereinbarung haben, bezahlen die unter Absatz 2 erwähnten Gebühren
-und sind von weiteren Beiträgen befreit, wenn sie von ihrem Wohnsitzkanton eine Sonderregelung in Bezug auf ihren Ausbildungsort erhalten. Ansonsten bezahlen sie nebst den unter Absatz 2 erwähnten Gebühren auch
-eigens die vom Departement für die ZMGe festgelegten jährlichen Schulgelder.
-4
-
-Studierende, die ihren Wohnsitz nicht in der Schweiz haben, bezahlen die
-unter Absatz 2 erwähnten Gebühren sowie die vom Departement festgelegten jährlichen Schulgelder.
-5
-
-Werden die Rechnungen ohne Begründung innerhalb der gegebenen Fristen nicht beglichen, kann dies zur Aufhebung des Anspruchs auf den Besuch der Kurse führen.
-6
-
-7
-
-Sonderfälle bleiben vorbehalten.
-
-6 Beschwerdeverfahren
-Art. 25
-
-Verfahren
-
-Die bei der Anwendung dieses Reglements gefällten Entscheide sind den
-Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom 6. Oktober 1976 (VVRG) unterworfen.
-1
-
-Art. 26
-
-Beschwerde
-
-Gegen die Entscheide der Hochschule für Gesundheit der HES-SO
-Valais-Wallis kann innert 30 Tagen nach deren Bekanntgabe beim Staatsrat
-Beschwerde erhoben werden. Wenn es sich um eine Vor- oder Zwischenverfügung handelt (Art. 41 Abs. 2 und 42 VVRG), beträgt die Frist zehn
-Tage.
-1
-
-2
-
-Gegenstand einer Beschwerde können Entscheide sein über:
-
-a)
-
-die Sanktionen im Falle eines Betrugs;
-11
-
-414.720
-b)
-
-die Verweigerung auf Ausstellung der Abschlussbestätigung (Nichtbestehen).
-
-7 Schlussbestimmungen
-Art. 27
-
-Nicht vorgesehene Fälle
-
-Alle im vorliegenden Reglement nicht vorgesehenen Fälle fallen in die Zuständigkeit des Departements.
-1
-
-Art. 28
-
-Inkrafttreten
-
-Das vorliegende Reglement tritt auf das Schuljahr 2015-2016 in Kraft und
-ist auf sämtliche Studierenden dieses Lehrgangs anwendbar.
-1
-
-12
-
-414.720
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-20.01.2016
-
-Inkrafttreten
-01.09.2016
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 5/2015
-
-13
-
-414.720
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-14
-
-Beschluss
-20.01.2016
-
-Inkrafttreten
-01.09.2016
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 5/2015
+[^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
