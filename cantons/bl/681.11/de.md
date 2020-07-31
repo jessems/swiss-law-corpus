@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2440/show_as_json"
+version: "2020-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.11/versions/2701/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Berufsbildung
 
-Vom 17.03.2009 (Stand 01.01.2020)
+Vom 17.03.2009 (Stand 01.08.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -607,13 +607,15 @@ beschliesst:
 
 ###### § 52 Zusammensetzung
 
-<sup>1</sup> Der Schulrat besteht aus 5 bis 9 stimmberechtigten Mitgliedern. Vorbehalten bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind.
+<sup>1</sup> Der Schulrat besteht aus 5–12 stimmberechtigten Mitgliedern. Vorbehalten bleiben abweichende vertragliche Regelungen mit den Trägerschaften privater Berufsfachschulen, die dem Bundesgesetz über die Berufsbildung unterstellt sind. \*
 
 <sup>2</sup> Der Schulrat setzt sich in der Regel aus paritätischen Vertretungen der Arbeitgeber- und Arbeitnehmerschaft, einer Vertretung des Amtes für Berufsbildung und Berufsberatung und einer Vertretung einer abnehmenden Schule zusammen.
 
 <sup>3</sup> Die Berufsorganisationen der Arbeitgeber- und Arbeitnehmerschaft können dem Regierungsrat Vorschläge für ihre Vertretung unterbreiten.
 
 <sup>4</sup> Je eine Vertretung der Schulleitung, der Lehrerinnen und Lehrer sowie der Lernenden gehören dem Schulrat mit beratender Stimme an.
+
+<sup>5</sup> Der Schulrat gibt sich ein Organisationsreglement, überprüft dieses periodisch und passt es gegebenenfalls an. \*
 
 ###### § 53 Aufgaben
 
@@ -828,6 +830,8 @@ GS 36.1022
 | 18.06.2019 | 01.01.2020 | § 25 Abs. 2, Bst. d., 3. | geändert | GS 2019.035 |
 | 18.06.2019 | 01.01.2020 | § 67 | aufgehoben | GS 2019.035 |
 | 18.06.2019 | 01.01.2020 | § 68 | aufgehoben | GS 2019.035 |
+| 03.12.2019 | 01.08.2020 | § 52 Abs. 1 | geändert | GS 2019.073 |
+| 03.12.2019 | 01.08.2020 | § 52 Abs. 5 | eingefügt | GS 2019.073 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -873,6 +877,8 @@ GS 36.1022
 | § 49 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
 | Titel 4.1a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
 | § 51a | 10.04.2018 | 01.07.2018 | eingefügt | GS 2018.026 |
+| § 52 Abs. 1 | 03.12.2019 | 01.08.2020 | geändert | GS 2019.073 |
+| § 52 Abs. 5 | 03.12.2019 | 01.08.2020 | eingefügt | GS 2019.073 |
 | § 62 Abs. 1, Bst. g. | 11.06.2013 | 01.08.2014 | aufgehoben | wg. GS 38.147 |
 | § 67 | 18.06.2019 | 01.01.2020 | aufgehoben | GS 2019.035 |
 | § 68 | 18.06.2019 | 01.01.2020 | aufgehoben | GS 2019.035 |
