@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200717/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200717-de-pdf-a.pdf"
+version: "2020-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200806/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200806-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 17. Juli 2020)
+vom 18. November 2015 (Stand am 6. August 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -237,18 +237,18 @@ Richtlinie
 5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016 (AS
-2016 3437), vom 31. Okt. 2016 (AS 2016 3697), vom 3. Nov. 2016 (AS 2016 3701), vom
-30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom 27. Juni 2017
-(AS 2017 3635), vom 29. Dez. 2017 (AS 2018 1), vom 27. Sept. 2018 (AS 2018 3261),
-vom 27. März 2019 (AS 2019 1049), vom 2. April 2019 (AS 2019 1087), vom 27. Juni
-2019 (AS 2019 1955), vom 25. Juli 2019 (AS 2019 2271), vom 22. Aug. 2019 (AS 2019
-2631), vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom 18.
-Nov. 2019 (AS 2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019 (AS
-2019 5019), vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635), vom 8.
-April 2020 (AS 2020 1205), vom 14. Mai 2020 (AS 2020 1599), Ziff. I Abs. 1 der V des
-BLV vom 13. Juli 2020 (AS 2020 2911) und Ziff. I der V des BLV vom 15. Juli 2020, in
-Kraft seit 17. Juli 2020 (AS 2020 2921).
+14. Jan. 2016 (AS 2016 55), vom 27. Mai 2016 (AS 2016 1661), vom 11. Okt. 2016
+(AS 2016 3437), vom 31. Okt. 2016 (AS 2016 3697), vom 3. Nov. 2016 (AS 2016 3701),
+vom 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom
+27. Juni 2017 (AS 2017 3635), vom 29. Dez. 2017 (AS 2018 1), vom 27. Sept. 2018
+(AS 2018 3261), vom 27. März 2019 (AS 2019 1049), vom 27. Juni 2019
+(AS 2019 1955), vom 25. Juli 2019 (AS 2019 2271), vom 22. Aug. 2019 (AS 2019 2631),
+vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom
+18. Nov. 2019 (AS 2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019
+(AS 2019 5019), vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635), vom
+8. April 2020 (AS 2020 1205), vom 14. Mai 2020 (AS 2020 1599), Ziff. I Abs. 1 der V
+des BLV vom 13. Juli 2020 (AS 2020 2911), Ziff. I der V des BLV vom 15. Juli 2020
+(AS 2020 2921) und vom 4. Aug. 2020, in Kraft seit 6. Aug. 2020 (AS 2020 3505).
 
 4
 
@@ -775,8 +775,8 @@ Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 20
 Beschluss 2011/163/EU der Kommission vom 16. März 2011 zur
 Genehmigung der von Drittländern gemäss Artikel 29 der Richtlinie
 96/23/EG des Rates vorgelegten Pläne, ABl. L 70 vom 17.3.2011,
-S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/525,
-ABl. L 86 vom 28.3.2019, S. 72.
+S. 40; zuletzt geändert durch Durchführungsbeschluss (EU)
+2020/1141, ABl. L 248 vom 31.7.2020, S. 12.
 
 66. Durchführungsbeschluss
 2011/630/EU

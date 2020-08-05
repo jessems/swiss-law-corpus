@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-07-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200717/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200717-fr-pdf-a.pdf"
+version: "2020-08-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200806-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 17 juillet 2020)
+du 18 novembre 2015 (Etat le 6 août 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -250,14 +250,14 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2016 3437), du 31 oct. 2016 (RO 2016 3697), du 3 nov. 2016 (RO 2016 3701), du
 30 janv. 2017 (RO 2017 471), du 24 mars 2017 (RO 2017 1679), du 27 juin 2017
 (RO 2017 3635), du 29 déc. 2017 (RO 2018 1), du 27 sept. 2018 (RO 2018 3261), du
-27 mars 2019 (RO 2019 1049), du 2 avr. 2019 (RO 2019 1087), du 27 juin 2019
-(RO 2019 1955), du 25 juil. 2019 (RO 2019 2271), du 22 août 2019 (RO 2019 2631), du
-31 oct. 2019 (RO 2019 3301), du 12 nov. 2019 (RO 2019 3535), du 18 nov. 2019
-(RO 2019 3689), du 19 déc. 2019 (RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du
-7 janv. 2020 (RO 2020 35), du 5 mars 2020 (RO 2020 635), du 8 avr. 2020
-(RO 2020 1205), du 14 mai 2020(RO 2020 1599), le ch. I al. 1 de l’O de l’OSAV du
-13 juil. 2020 (RO 2020 2911) et le ch. I de l’O de l’OSAV du 15 juil. 2020, en vigueur
-depuis le 17 juil. 2020 (RO 2020 2921).
+27 mars 2019 (RO 2019 1049), du 27 juin 2019 (RO 2019 1955), du 25 juil. 2019
+(RO 2019 2271), du 22 août 2019 (RO 2019 2631), du 31 oct. 2019 (RO 2019 3301), du
+12 nov. 2019 (RO 2019 3535), du 18 nov. 2019 (RO 2019 3689), du 19 déc. 2019
+(RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020 (RO 2020 35), du
+5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205), du 14 mai 2020
+(RO 2020 1599), le ch. I al. 1 de l’O de l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I
+des O de l’OSAV du 15 juil. 2020 (RO 2020 2921) et du 4 août 2020, en vigueur depuis
+le 6 août 2020 (RO 2020 3505).
 
 4
 
@@ -769,7 +769,7 @@ Décision 2011/163/UE de la Commission du 16 mars 2011 relative
 à l’approbation des plans soumis par les pays tiers conformément
 à l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011,
 p. 40; modifiée en dernier lieu par la décision d’exécution (UE)
-2019/525, JO L 86 du 28.3.2019, p. 72
+2020/1141, JO L 248 du 31.7.2020, p. 12
 
 66. Décision
 d’exécution
@@ -1377,20 +1377,16 @@ produits similaires,
 6. compléments alimentaires emballés pour les consommateurs finaux qui
 ne contiennent aucun produit d’origine animale non transformé;
 
-d.
-
-autres denrées alimentaires composées, à condition qu’elles:
-
 916.443.106
 
 Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
-–
-–
+d.
 
-ne contiennent ni viande, ni produits à base de viande, ni lait, ni produits laitiers;
-comportent une part d’ovoproduits ou de produits à base de poisson inférieure à 50 %.
+autres denrées alimentaires composées, à condition qu’elles:
+– ne contiennent ni viande, ni produits à base de viande, ni lait, ni produits laitiers;
+– comportent une part d’ovoproduits ou de produits à base de poisson inférieure à 50 %.
 
 III. Les produits animaux suivants ne peuvent être importés en Suisse ou transiter
 par celle-ci que dans les quantités mentionnées ci-après:
