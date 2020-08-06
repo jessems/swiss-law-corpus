@@ -3,93 +3,119 @@ jurisdiction: "TI"
 number: "821.100"
 title: "Legge sul registro dei tumori"
 lang: "it"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/120787/it"
+version: "2020-08-07"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/285"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21857"
-format: "pdf"
+format: "portal-html"
 ---
 
-821.100
-
 Legge
+
 sul registro dei tumori
+
 (del 21 giugno 1994)
+
 IL GRAN CONSIGLIO
+
 DELLA REPUBBLICA E CANTONE TICINO
-vista l’iniziativa popolare elaborata in materia legislativa del 23 febbraio 1993 concernente la legge
-che istituisce il registro dei tumori;
+
+vista l’iniziativa popolare elaborata in materia legislativa del 23 febbraio 1993 concernente la legge che istituisce il registro dei tumori;
+
 visto il rapporto 2 maggio 1994 della Commissione speciale sanitaria;
-richiamati gli art. 57 e 59 della Costituzione cantonale e la legge sull’iniziativa popolare, sul
-referendum e sulla revoca del Consiglio di Stato del 22 febbraio 1954,
+
+richiamati gli art. 57 e 59 della Costituzione cantonale e la legge sull’iniziativa popolare, sul referendum e sulla revoca del Consiglio di Stato del 22 febbraio 1954,
+
 decreta:
-Registro dei tumori
-Art. 1
-È istituito il Registro cantonale dei tumori (di seguito Registro). Esso è diretto da un
-medico esperto in epidemiologia ed è amministrativamente attribuito e subordinato all’Istituto
-cantonale di patologia.
-Scopo
-1Il Registro ha lo scopo primario di raccogliere ed elaborare in modo sistematico i dati
-Art. 2
-concernenti i casi di patologie tumorali (maligne e semi maligne) comunicati dai medici titolari di
-studi privati, dagli istituti ospedalieri pubblici e privati, dalle cliniche, dalle case per anziani o dalle
-altre strutture sanitarie del Cantone, atti ad accrescere le conoscenze sull’incidenza e la diffusione
-delle malattie tumorali nella popolazione del Cantone.
-2I dati contenuti nel Registro, anonimizzati, sono a disposizione di ricercatori e di organismi
-specializzati nazionali ed internazionali.
-Trasmissione dei dati
-1I dati sono trasmessi al Registro in modo tale che sia rispettato il segreto medico
-Art. 3
-previsto dall’art. 321 del Codice penale svizzero.
-2Qualora il Registro abbia ricevuto dalla Commissione peritale del segreto professionale in materia
-di ricerca medica (Commissione peritale), prevista dall’Ordinanza federale 14 giugno 19931
-concernente l’autorizzazione a togliere il segreto professionale in materia di ricerca medica,
-un’autorizzazione generale che lo abiliti a ricevere dati non ancora anonimizzati, la trasmissione
-avviene senza preventiva anonimizzazione.
-3In tal caso il direttore del Registro è tenuto ad anonimizzare i dati secondo le direttive contenute
-nell’Ordinanza federale 14 giugno 1993 e nella decisione di autorizzazione.
-Conservazione dei dati non anonimizzati
-Art. 4
-I dati non anonimizzati sono conservati secondo le direttive contenute nell’Ordinanza
-federale del 14 giugno 1993 e nella decisione di autorizzazione.
-Diritto di rettifica
-1Le persone i cui dati non anonimizzati sono stati trasmessi al Registro, hanno diritto di
-Art. 5
-essere informate sulle registrazioni che le riguardano e di ottenere la rettifica di eventuali errori.
-2Le domande di informazione e di rettifica sono di regola presentate per il tramite del medico
-curante.
-Obbligo di mantenere il segreto
 
-1
+###### Art. 1[^1] Registro cantonale dei tumori
 
-RS 235.154
-1
+<sup>1</sup> È istituito il Registro cantonale dei tumori (di seguito Registro). Esso è diretto da un medico esperto in epidemiologia.
 
-821.100
-Art. 6
-Il direttore medico così come ogni collaboratore del Registro hanno l’obbligo di
-mantenere il segreto sui fatti e sui dati di cui vengono a conoscenza durante l’attività di servizio al
-Registro e che sono per loro di natura confidenziale.
-Vigilanza
-1Il Registro è sottoposto alla vigilanza di una Commissione cantonale di vigilanza.
-Art. 72
-2Il Consiglio di Stato nomina la Commissione cantonale dopo aver sentito il Direttore dell’Istituto
-cantonale di patologia e l’Ordine dei medici del Cantone Ticino. Della medesima fa parte anche
-l’Incaricato cantonale della protezione dei dati.
-Regolamento d’applicazione
-Art. 8
-Il Regolamento d’applicazione stabilisce i particolari, in specie relativi alla trasmissione
-dei dati, all’organizzazione del Registro e della Commissione di vigilanza.
-Entrata in vigore
-1La presente legge, se accolta in votazione popolare o - in caso di ritiro dell’iniziativa Art. 9
-trascorsi i termini per l’esercizio del diritto di referendum, è pubblicata nel Bollettino ufficiale delle
-leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.3
-Pubblicata nel BU 1994, 509.
+<sup>2</sup> Presso il Registro è inserito il Centro Programma Screening Ticino (di seguito CPST).
 
-2
-3
+###### Art. 2[^2] Scopo
 
-2
+Il Registro ha per scopo:
 
-Art. modificato dal R 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 552.
-Entrata in vigore: 1° ottobre 1994 - BU 1994, 509.
+- a) raccogliere e registrare in modo sistematico i dati concernenti i casi di patologia tumorali (maligne e semi maligne) atti ad accrescere le conoscenze sull’incidenza e la prevalenza delle malattie tumorali nell’intera popolazione del Cantone;
+- b) trasmettere i dati al servizio nazionale di registrazione dei tumori;
+- c) elaborare e attuare misure di prevenzione e di diagnosi precoce assegnate dal Cantone;
+- d) sostenere la pianificazione sanitaria e la ricerca epidemiologica, in collaborazione con istituzioni nazionali ed internazionali.
+
+###### Art. 2a[^3] Dati
+
+<sup>1</sup> Il Registro raccoglie i dati di base e i dati supplementari previsti dalla legge federale sulla registrazione delle malattie tumorali del 18 marzo 2016 (LRMT) e dall’ordinanza sulla registrazione delle malattie tumorali dell’11 aprile 2018 (ORMT).
+
+<sup>2</sup> Su decisione del Consiglio di Stato il Registro raccoglie ulteriori dati a scopo di ricerca.
+
+###### Art. 3[^4] Obbligo di notifica
+
+<sup>1</sup> Le persone soggette all’obbligo di notifica notificano gratuitamente i dati al Registro.
+
+<sup>2</sup> In caso di mancato rispetto dell’obbligo di notifica il responsabile del Registro può infliggere una misura disciplinare ai sensi dell’art. 59 della legge sulla promozione della salute e il coordinamento sanitario del 18 aprile 1989 (Legge sanitaria, LSan).
+
+<sup>3</sup> Le decisioni del responsabile del Registro sono impugnabili ai sensi dell’art. 99a cpv. 1 LSan.
+
+###### Art. 3a[^5] Registrazione dei dati
+
+<sup>1</sup> Il Registro registra e codifica i dati dei pazienti adulti domiciliati al momento della diagnosi nel Cantone Ticino. In caso di incompetenza il Registro trasmette i dati notificati al registro cantonale dei tumori competente o al registro dei tumori pediatrici.
+
+<sup>2</sup> Per verificare, completare e rettificare i dati il Registro raccoglie dati presso:
+
+- a) persone e istituzioni soggette all’obbligo di notifica;
+- b) l’Ufficio federale di statistica (Sezione sanità);
+- c) i registri svizzeri dei tumori;
+- d) la banca dati sul movimento della popolazione (MovPop).
+
+###### Art. 3b[^6] Comunicazione dei dati
+
+Il Registro comunica al CPST e ad altri programmi di diagnosi precoce rivolti all’intera popolazione del Cantone i dati necessari per la garanzia della qualità e il numero d’assicurato, a condizione che il paziente abbia preso parte al programma di diagnosi precoce.
+
+###### Art. 4[^7] Elaborazione dei dati
+
+<sup>1</sup> La protezione dei dati è assicurata da appropriate misure tecniche e organizzative.
+
+<sup>2</sup> È riservata la legge sulla protezione dei dati personali del 9 marzo 1987 (LPDP).
+
+###### Art. 5
+
+…[^8]
+
+###### Art. 6
+
+…[^9]
+
+###### Art. 7[^10] Vigilanza
+
+<sup>1</sup> Il Registro è sottoposto alla vigilanza di una Commissione cantonale di vigilanza.
+
+<sup>2</sup> Il Consiglio di Stato nomina la Commissione cantonale di vigilanza dopo avere sentito l’Ordine dei medici del Cantone Ticino. Della medesima deve far parte anche un esperto sulla protezione dei dati.[^11]
+
+<sup>3</sup> Il Consiglio di Stato stabilisce tramite regolamento le modalità di composizione e di funzionamento della Commissione cantonale di vigilanza.[^12]
+
+###### Art. 8
+
+…[^13]
+
+###### Art. 9 Entrata in vigore
+
+<sup>1</sup> La presente legge, se accolta in votazione popolare o - in caso di ritiro dell’iniziativa - trascorsi i termini per l’esercizio del diritto di referendum, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+
+<sup>2</sup> Il Consiglio di Stato ne stabilisce la data di entrata in vigore.[^14]
+
+Pubblicata nel BU **1994**, 509.
+
+[^1]: Art. modificato dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^2]: Art. modificato dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^3]: Art. introdotto dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^4]: Art. modificato dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^5]: Art. introdotto dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^6]: Art. introdotto dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^7]: Art. modificato dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^8]: Art. abrogato dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^9]: Art. abrogato dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^10]: Art. modificato dal R 23.6.2008; in vigore dal 1.10.2008 - BU 2008, 552.
+[^11]: Cpv. modificato dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^12]: Cpv. introdotto dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^13]: Art. abrogato dalla L 27.5.2020; in vigore dal 7.8.2020 - BU 2020, 249.
+[^14]: Entrata in vigore: 1° ottobre 1994 - BU 1994, 509.
