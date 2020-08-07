@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.12"
 title: "Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/183056/de"
+version: "2020-08-08"
+source: "https://www.lexfind.ch/tolv/214385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18110"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Steuerschätzung
 der Grundstücke (Schätzungsverordnung; SchäV)
-vom 24. November 1992 (Stand 1. Januar 2017)
+vom 24. November 1992 (Stand 8. August 2020)
 
 1. Allgemeine Bestimmungen
 § 1
 Begriff
-1 Gegenstand der Bewertung sind die Grundstücke im Sinne von Artikel 655 des
+1 Gegenstand der Bewertung sind die Grundstücke im Sinne von Art. 655 des
 Schweizerischen Zivilgesetzbuches (ZGB)1).
 § 2
 Umfang der Schätzung
@@ -26,8 +26,8 @@ Umfang der Schätzung
 zusammen bewertet.
 § 3
 Gesamthafte Neuschätzung
-1 Jedes nichtlandwirtschaftliche Grundstück im Sinne von § 1 wird in der Regel
-alle 15 Jahre gesamthaft neu geschätzt. Diese Frist wird durch allfällige Zwischenschätzungen gemäss den § 4 und § 5 nicht berührt. *
+1 Jedes nichtlandwirtschaftliche Grundstück im Sinne von § 1 wird in der Regel alle
+15 Jahre gesamthaft neu geschätzt. Diese Frist wird durch allfällige Zwischenschätzungen gemäss § 4 und § 5 nicht berührt. *
 2 Die Frist beginnt ungeachtet einer späteren Eröffnung in jenem Zeitpunkt zu lau fen, in welchem die letzte gesamthafte Neuschätzung tatsächlich durchgeführt worden ist.
 § 4*
 Zwischenschätzung auf Antrag
@@ -69,7 +69,7 @@ Bewirtschaftungsart dauernd entfremdet worden sind;
 wenn bei land- und forstwirtschaftlichen Grundstücken in wesentlichem Ausmass eine Umstellung auf Intensivkulturen erfolgt oder diese erheblich vermehrt oder vermindert worden sind;
 6.
 wenn Bauten durch Brand oder Abbruch untergegangen sind;
-7. * wenn die Gründe, die nach § 4 Ziffern 2 und 3 zu einer Zwischenschätzung
+7. * wenn die Gründe, die nach § 4 Ziff. 2 und Ziff. 3 zu einer Zwischenschätzung
 Anlass gegeben haben, weggefallen sind.
 8. * wenn bei land- und forstwirtschaftlichen Grundstücken eine Wertveränderung
 wesentlichen Ausmasses aufgrund einer Änderung der Anleitung zur Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes, Anhang zur
@@ -91,8 +91,8 @@ Durchführung der Schätzung
 Schätzung land- und forstwirtschaftlicher Grundstücke *
 1 Land- und forstwirtschaftliche Grundstücke, welche zu einem landwirtschaftlichen
 Betrieb gehören, werden durch das Landwirtschaftsamt im Auftrag der Steuerverwaltung geschätzt. *
-2 … *
-3 … *
+2–3 … *
+
 1)
 
 2
@@ -112,14 +112,14 @@ Die Grundeigentümer sind im Sinne von § 157 des Steuergesetzes (StG)1) zur Mit
 
 § 11 *
 Verfahren
-1 Das Schätzungsverfahren richtet sich sinngemäss nach den §§ 142 ff. des Steuergesetzes.
+1 Das Schätzungsverfahren richtet sich sinngemäss nach § 142 ff. StG.
 
 2. Schätzung nichtlandwirtschaftlicher Grundstücke
 § 12
 Verkehrswert
 1 Der Verkehrswert eines Grundstückes bestimmt sich aus der Gesamtheit aller wertbildenden Faktoren, wie Land- und Bauwert, rechtliche Gegebenheiten, Nutzungsmöglichkeiten, tatsächliche Eigenschaften, besondere Lage und Beschaffenheit.
 2 Der Verkehrswert wird in der Regel aus dem Ertrags- und dem Realwert ermittelt.
-Vorbehalten bleiben die Vorschriften der § 15 und § 17 bis § 19. *
+Vorbehalten bleiben die Vorschriften von § 15 und § 17 bis § 19. *
 § 13
 Ertragswert
 1 Der Ertragswert entspricht dem kapitalisierten Mietwert des Grundstückes. Der Kapitalisierungssatz ist so festzulegen, dass er einer angemessenen Verzinsung des investierten Kapitals und der Deckung der Unterhalts- und Betriebskosten für das
@@ -239,7 +239,7 @@ wird.
 
 1)
 
-Jetzt Anhang 1 der Verordnung über das bäuerliche Bodenrecht; SR 211.412.110.
+Heute: Anhang zur Verordnung über das bäuerliche Bodenrecht (SR 211.412.110). Der Anhang ist in der AS und der SR nicht publiziert. www.blw.admin.ch -> Instrumente -> Boden- und Pachtrecht -> Bodenrecht -> rechtliche Grundlagen -> Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes
 
 5
 
@@ -263,12 +263,19 @@ der Rechtskraft der Mitteilung wirksam. Für die Vermögenssteuer gilt § 24.
 
 ...
 
-§ 25
-Inkrafttreten
-1 Diese Verordnung ersetzt die Verordnung des Regierungsrates betreffend die Steuerschätzung der Liegenschaften vom 4. März 1981 und tritt auf den 1. Januar 1993
-in Kraft.
+§ 24a * Zwischenschätzung infolge Kleinsiedlungsverordnung
+1 Wer durch die Kleinsiedlungsverordnung (KSV) 1) steuerrechtlich beschwert ist,
+kann eine Zwischenschätzung im Sinne von § 4 verlangen. Der Antrag kann nicht
+mehr zurückgezogen werden.
+§ 25 *
+
+1)
 
 6
+
+RB 700.3
+
+…
 
 640.12
 
@@ -304,6 +311,8 @@ Erlass
 § 21 Abs. 2
 § 21a
 § 24
+§ 24a
+§ 25
 
 Beschluss
 24.11.1992
@@ -334,6 +343,8 @@ Beschluss
 21.10.2003
 04.12.2012
 04.12.2012
+03.08.2020
+03.08.2020
 
 Inkrafttreten
 01.01.1993
@@ -364,6 +375,8 @@ Inkrafttreten
 01.01.2004
 01.01.2013
 01.01.2013
+08.08.2020
+08.08.2020
 
 Änderung
 Erstfassung
@@ -394,9 +407,11 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
+aufgehoben
 
 Amtsblatt
-keine Angabe
+51/1992
 49/2012
 13/2016
 42/2003
@@ -424,5 +439,7 @@ keine Angabe
 42/2003
 49/2012
 49/2012
+32/2020
+32/2020
 
 7
