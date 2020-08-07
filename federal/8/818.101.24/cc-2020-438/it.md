@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200720-it-pdf-a.pdf"
+version: "2020-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 20 luglio 2020)
+del 19 giugno 2020 (Stato 8 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -732,15 +732,11 @@ Allegato 125
 (art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
-Tutti gli Stati al di fuori dello spazio Schengen, tranne
+Tutti gli Stati al di fuori dello spazio Schengen, tranne:
 
 25
 
 12
-
-–
-
-Algeria
 
 –
 
@@ -822,8 +818,8 @@ Tunisia
 
 Uruguay
 
-Nuovo testo giusta il n. I dell’O del DFGP del 16 lug. 2020, in vigore dal 20 lug. 2020
-(RU 2020 2927).
+Nuovo testo giusta il n. I dell’O del DFGP del 5 ago. 2020, in vigore dall’8 ago. 2020
+(RU 2020 3507).
 
 Ordinanza 3 COVID-19
 
