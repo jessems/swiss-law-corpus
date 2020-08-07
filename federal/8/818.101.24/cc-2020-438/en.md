@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "en"
-version: "2020-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200720/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200720-en-pdf-a.pdf"
+version: "2020-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200808/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200808-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 3)
-of 19 June 2020 (Status as of 20 July 2020)
+of 19 June 2020 (Status as of 8 August 2020)
 
 The Swiss Federal Council,
 on the basis of Article 185 paragraph 3 of the Federal Constitution1,
@@ -752,7 +752,7 @@ Commencement and term
 Disease Control
 
 Annex 125
-(Art. 3 para. 2, Art. 10)
+(Art. 3 para. 2)
 
 List of high-risk countries and regions
 All states outside the Schengen area, with the exception of:
@@ -760,10 +760,6 @@ All states outside the Schengen area, with the exception of:
 25
 
 12
-
-–
-
-Algeria
 
 –
 
@@ -845,8 +841,8 @@ Tunisia
 
 Uruguay
 
-Amended by No I of the O of the FDGP of 16 July 2020, in force since 20 July 2020
-(AS 2020 2927).
+Amended by No I of the FDJP O of 5 August 2020, in force since 8 August 2020
+(AS 2020 3507).
 
 COVID-19 Ordinance 3
 
