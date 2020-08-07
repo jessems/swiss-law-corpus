@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200723/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200723-it-pdf-a.pdf"
+version: "2020-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 2020 (Stato 23 luglio 2020)
+del 2 luglio 2020 (Stato 8 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -169,7 +169,7 @@ Elenco degli Stati e delle regioni con rischio elevato di contagio
 Arabia Saudita
 Argentina
 Armenia
-Azerbaigian
+Bahamas
 Bahrein
 Bolivia
 Bosnia e Erzegovina
@@ -180,9 +180,9 @@ Colombia
 Costa Rica
 Ecuador
 El Salvador
-Emirati arabi uniti
 Eswatini (Swasiland)
 Guatemala
+Guinea equatoriale
 Honduras
 Iraq
 Isole Turks e Caicos
@@ -198,8 +198,8 @@ Maldive
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFI del 21 lug. 2020, in vigore dal 23 lug. 2020
-(RU 2020 3347).
+Nuovo testo giusta il n. I dell’O del DFI del 5 ago. 2020, in vigore dall’8 ago. 2020
+(RU 2020 3501).
 
 Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori
@@ -214,8 +214,12 @@ Panama
 Perù
 Qatar
 Repubblica Dominicana
-Russia
+Romania
+Sao Tomé e Principe
 Serbia
+Singapore
+Sint Maarten
+Spagna (ad eccezione delle Isole Baleari e Canarie)
 Stati Uniti (incluso Puerto Rico e Isole Vergini americane)
 Sudafrica
 Suriname
