@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.12"
 title: "Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.12/versions/2342/show_as_json"
+version: "2020-08-08"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.12/versions/2346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18110"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung des Regierungsrates über die Steuerschätzung der Grundstücke
 
 (Schätzungsverordnung; SchäV)
 
-vom 24.11.1992 (Stand 01.01.2017)
+vom 24.11.1992 (Stand 08.08.2020)
 
 # 1. Allgemeine Bestimmungen
 
 ###### § 1 Begriff
 
-<sup>1</sup> Gegenstand der Bewertung sind die Grundstücke im Sinne von Artikel 655 des Schweizerischen Zivilgesetzbuches (ZGB)[^1].
+<sup>1</sup> Gegenstand der Bewertung sind die Grundstücke im Sinne von Art. 655 des Schweizerischen Zivilgesetzbuches (ZGB)[^1].
 
 ###### § 2 Umfang der Schätzung
 
@@ -29,7 +29,7 @@ vom 24.11.1992 (Stand 01.01.2017)
 
 ###### § 3 Gesamthafte Neuschätzung
 
-<sup>1</sup> Jedes nichtlandwirtschaftliche Grundstück im Sinne von § 1 wird in der Regel alle 15 Jahre gesamthaft neu geschätzt. Diese Frist wird durch allfällige Zwischenschätzungen gemäss den § 4 und § 5 nicht berührt. \*
+<sup>1</sup> Jedes nichtlandwirtschaftliche Grundstück im Sinne von § 1 wird in der Regel alle 15 Jahre gesamthaft neu geschätzt. Diese Frist wird durch allfällige Zwischenschätzungen gemäss § 4 und § 5 nicht berührt. \*
 
 <sup>2</sup> Die Frist beginnt ungeachtet einer späteren Eröffnung in jenem Zeitpunkt zu laufen, in welchem die letzte gesamthafte Neuschätzung tatsächlich durchgeführt worden ist.
 
@@ -51,7 +51,7 @@ vom 24.11.1992 (Stand 01.01.2017)
 - 4. wenn land- oder forstwirtschaftlich eingeschätzte Grundstücke der bisherigen Bewirtschaftungsart dauernd entfremdet worden sind;
 - 5. wenn bei land- und forstwirtschaftlichen Grundstücken in wesentlichem Ausmass eine Umstellung auf Intensivkulturen erfolgt oder diese erheblich vermehrt oder vermindert worden sind;
 - 6. wenn Bauten durch Brand oder Abbruch untergegangen sind;
-- 7. \* wenn die Gründe, die nach § 4 Ziffern 2 und 3 zu einer Zwischenschätzung Anlass gegeben haben, weggefallen sind.
+- 7. \* wenn die Gründe, die nach § 4 Ziff. 2 und Ziff. 3 zu einer Zwischenschätzung Anlass gegeben haben, weggefallen sind.
 - 8. \* wenn bei land- und forstwirtschaftlichen Grundstücken eine Wertveränderung wesentlichen Ausmasses aufgrund einer Änderung der Anleitung zur Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes, Anhang zur Verordnung über das bäuerliche Bodenrecht (VBB)[^2], stattgefunden hat.
 
 ###### § 6 \* Liegenschaftenschätzer
@@ -78,7 +78,7 @@ vom 24.11.1992 (Stand 01.01.2017)
 
 ###### § 11 \* Verfahren
 
-<sup>1</sup> Das Schätzungsverfahren richtet sich sinngemäss nach den §§ 142 ff. des Steuergesetzes.
+<sup>1</sup> Das Schätzungsverfahren richtet sich sinngemäss nach § 142 ff. StG.
 
 # 2. Schätzung nichtlandwirtschaftlicher Grundstücke
 
@@ -86,7 +86,7 @@ vom 24.11.1992 (Stand 01.01.2017)
 
 <sup>1</sup> Der Verkehrswert eines Grundstückes bestimmt sich aus der Gesamtheit aller wertbildenden Faktoren, wie Land- und Bauwert, rechtliche Gegebenheiten, Nutzungsmöglichkeiten, tatsächliche Eigenschaften, besondere Lage und Beschaffenheit.
 
-<sup>2</sup> Der Verkehrswert wird in der Regel aus dem Ertrags- und dem Realwert ermittelt. Vorbehalten bleiben die Vorschriften der § 15 und § 17 bis § 19. \*
+<sup>2</sup> Der Verkehrswert wird in der Regel aus dem Ertrags- und dem Realwert ermittelt. Vorbehalten bleiben die Vorschriften von § 15 und § 17 bis § 19. \*
 
 ###### § 13 Ertragswert
 
@@ -184,9 +184,11 @@ vorzunehmen.
 
 ###### § 24 \* ...
 
-###### § 25 Inkrafttreten
+###### § 24a \* Zwischenschätzung infolge Kleinsiedlungsverordnung
 
-<sup>1</sup> Diese Verordnung ersetzt die Verordnung des Regierungsrates betreffend die Steuerschätzung der Liegenschaften vom 4. März 1981 und tritt auf den 1. Januar 1993 in Kraft.
+<sup>1</sup> Wer durch die Kleinsiedlungsverordnung (KSV)[^5] steuerrechtlich beschwert ist, kann eine Zwischenschätzung im Sinne von § 4 verlangen. Der Antrag kann nicht mehr zurückgezogen werden.
+
+###### § 25 \* …
 
 51/1992
 
@@ -222,8 +224,11 @@ vorzunehmen.
 | § 21 Abs. 2 | 21.10.2003 | 01.01.2004 | aufgehoben | 42/2003 |
 | § 21a | 04.12.2012 | 01.01.2013 | eingefügt | 49/2012 |
 | § 24 | 04.12.2012 | 01.01.2013 | aufgehoben | 49/2012 |
+| § 24a | 03.08.2020 | 08.08.2020 | eingefügt | 32/2020 |
+| § 25 | 03.08.2020 | 08.08.2020 | aufgehoben | 32/2020 |
 
 [^1]: SR 210
 [^2]: SR 211.412.110
 [^3]: RB 640.1
-[^4]: Jetzt Anhang 1 der Verordnung über das bäuerliche Bodenrecht; SR 211.412.110.
+[^4]: Heute: Anhang zur Verordnung über das bäuerliche Bodenrecht (SR 211.412.110). Der Anhang ist in der AS und der SR nicht publiziert. www.blw.admin.ch -> Instrumente -> Boden- und Pachtrecht -> Bodenrecht -> rechtliche Grundlagen -> Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes
+[^5]: RB 700.3
