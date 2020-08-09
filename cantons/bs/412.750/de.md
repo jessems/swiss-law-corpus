@@ -3,26 +3,24 @@ jurisdiction: "BS"
 number: "412.750"
 title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung"
 lang: "de"
-version: "2019-12-19"
-source: "https://www.lexfind.ch/tolv/186331/de"
+version: "2020-08-10"
+source: "https://www.lexfind.ch/tolv/240585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "pdf"
 ---
 
-412.750
-
 Sonderpädagogik: Verordnung
 
-Verordnung über die Schulung und Förderung von Schülerinnen und
-Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung
-(Sonderpädagogik- und Spitalschulverordnung, SPSSV)
-1)
+412.750
 
-Vom 21. Dezember 2010 (Stand 19. Dezember 2019)
+Verordnung über die Schulung und Förderung von Schülerinnen und
+Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung *
+(Sonderpädagogik- und Spitalschulverordnung, SPSSV)
+Vom 21. Dezember 2010 (Stand 10. August 2020)
 Der Regierungsrat,
-gestützt auf §§ 74 Abs. 2 lit. g und 130 Abs. 3 des Schulgesetzes vom 4. April 1929 2), in Ausführung der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik
-vom 25. Oktober 2007 3) und der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) vom
-13. Dezember 2002 4), auf Antrag des Erziehungsrates,
+gestützt auf §§ 74 Abs. 2 lit. g und 130 Abs. 3 des Schulgesetzes vom 4. April 1929 1), in Ausführung der Interkantonalen Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik
+vom 25. Oktober 2007 2) und der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) vom
+13. Dezember 2002 3), auf Antrag des Erziehungsrates,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -32,9 +30,9 @@ Gegenstand
 
 Diese Verordnung regelt die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf während der obligatorischen und nachobligatorischen Schulzeit bis längstens zum
 20. Altersjahr sowie von Schülerinnen und Schülern mit oder ohne besonderem Bildungsbedarf in
-Spitalschulen. 5)
+Spitalschulen. *
 2
-Die Förderung und Unterstützung von Kindern im Vorschulalter ist nicht Gegenstand dieser Verord nung; sie richtet sich nach § 64a des Schulgesetzes oder nach dem Gesetz betreffend die kantonale Ju gendhilfe vom 17. Oktober 1984.
+Die Förderung und Unterstützung von Kindern im Vorschulalter ist nicht Gegenstand dieser Verordnung; sie richtet sich nach § 64a des Schulgesetzes oder nach dem Gesetz betreffend die kantonale Ju gendhilfe vom 17. Oktober 1984.
 1
 
 § 2
@@ -58,22 +56,16 @@ Bildungsbedarf so unterstützen, dass sie eine ihren Begabungen und Fähigkeiten
 Die sonderpädagogische Schulung und Förderung soll angemessen und ausreichend sein. Die Schülerinnen und Schüler, welche der Förderung am dringendsten bedürfen, sind vorrangig zu berücksichtigen.
 3
 Die sonderpädagogische Schulung und Förderung soll, soweit wie möglich, integrativ im Rahmen
-der Regelschulen erfolgen. 6)
+der Regelschulen erfolgen. *
 1
 
 1)
 2)
 3)
-4)
-5)
-6)
 
-Fassung vom 10. Dezember 2019, in Kraft seit 19. Dezember 2019 (KB 14.12.2019)
 SG 410.100.
 SG 419.630.
 SG 869.100.
-Fassung vom 10. Dezember 2019, in Kraft seit 19. Dezember 2019 (KB 14.12.2019)
-§ 3 Abs. 3 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
 
 1
 
@@ -87,19 +79,23 @@ II. Förderangebote
 Förderangebote
 
 Im Rahmen der Regelschulen werden für Schülerinnen und Schüler mit besonderem Bildungsbedarf
-die folgenden Förderangebote bereitgestellt: 7)
+die folgenden Förderangebote bereitgestellt: *
 a)
 Unterricht in Deutsch als Zweitsprache;
-b) Förderangebote für besonders leistungsfähige Schülerinnen und Schüler;
+b)
+Förderangebote für besonders leistungsfähige Schülerinnen und Schüler;
 c)
 Schulische Heilpädagogik;
-d) Logopädie;
-e)
-Psychomotorik.
+d)
+Logopädie;
+e) *
+Psychomotorik;
+f) *
+Einführungsklassen.
 1
 
 In der Sekundarschule werden nur die Förderangebote nach Abs. 1 lit. a–c, in den weiterführenden
-Schulen nur die Förderangebote nach Abs. 1 lit. a–b angeboten. 8)
+Schulen nur die Förderangebote nach Abs. 1 lit. a–b angeboten. *
 3
 Die Förderangebote umfassen auch die Beratung der Schülerin oder des Schülers, der Erziehungsberechtigten, der Lehrpersonen und der Schulleitung.
 4
@@ -119,7 +115,7 @@ Pädagogische Teams
 Das zuständige pädagogische Team nach § 63b Abs. 2 des Schulgesetzes besteht aus den Lehrpersonen und Fachpersonen, die für den Unterricht und die Förderung einer oder mehrerer Klassen zuständig sind.
 1
 
-§ 6 9)
+§ 6*
 
 Entscheid über Förderangebote und Verteilung der Förderressourcen
 
@@ -130,7 +126,7 @@ den Schülerinnen und Schülern und allfällige Stellungnahmen von Fachpersonen.
 3
 Die Schulleitung entscheidet, mit welchen Förderangeboten die Schülerinnen und Schüler unterstützt
 werden und verteilt die Förderressourcen wenn immer möglich auf die einzelnen Klassen, Gruppen
-und wo nötig einzelne Schülerinnen und Schüler. Sie kann Förderressourcen auch an die pädagogi schen Teams verteilen, die die Förderressourcen eigenständig einsetzen können.
+und wo nötig einzelne Schülerinnen und Schüler. Sie kann Förderressourcen auch an die pädagogischen Teams verteilen, die die Förderressourcen eigenständig einsetzen können.
 4
 Beim Entscheid über die Förderangebote und bei der Verteilung der Förderressourcen werden vorrangig die Schülerinnen und Schüler berücksichtigt, die den dringendsten Förderbedarf haben.
 5
@@ -142,7 +138,7 @@ der Regelschulen gefördert.
 1
 2
 
-§ 6a 10)
+§ 6a *
 
 Förderform und Förderpersonen
 
@@ -151,16 +147,6 @@ Gruppe oder wo nötig auch einzeln gefördert werden.
 2
 Die Förderung übernehmen Fach- oder Lehrpersonen. Sie können von Assistenzpersonen mit Qualifikation oder von Praktikantinnen und Praktikanten unterstützt werden.
 1
-
-7)
-8)
-9)
-10)
-
-§ 4 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 4 Abs. 2 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 6 samt Titel in der Fassung des RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 6a eingefügt durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
 
 2
 
@@ -172,7 +158,7 @@ Bei der Wahl der Förderform und der für die Förderung zuständigen Personen b
 Schulleitung die Vorschläge der pädagogischen Teams und die der Schule insgesamt für Förderangebote zur Verfügung stehenden Ressourcen.
 3
 
-§ 7 11)
+§ 7*
 
 Umsetzung und periodische Überprüfung der Förderangebote
 
@@ -191,75 +177,51 @@ schulische Heilpädagogik.
 2
 Die Gestaltung des Förderangebots sowie die Verteilung der entsprechenden Förderressourcen auf
 die Klassen, Gruppen oder wo nötig einzelnen Schülerinnen und Schüler erfolgt gemeinsam durch die
-beteiligten Schulleitungen. 12)
+beteiligten Schulleitungen. *
 3
 Für alle anderen Aufgaben, insbesondere für die Anstellung der Fachpersonen, ist die Schulleitung
 zuständig, an deren Standort das Förderangebot bereitgestellt wird.
 1
 
-§ 8a 13)
+§ 8a *
 
-Zugang der Schülerinnen und Schüler von Privatschulen zu den Förderangeboten Logopädie und Psychomotorik 14)
+Zugang der Schülerinnen und Schüler von Privatschulen zu den Förderangeboten Logopädie und Psychomotorik *
 
 Die Schulleitung der Privatschule meldet der zuständigen Stelle der Volksschulleitung Schülerinnen
-und Schüler, die möglicherweise einen Förderbedarf in Logopädie oder Psychomotorik haben. 15)
+und Schüler, die möglicherweise einen Förderbedarf in Logopädie oder Psychomotorik haben. *
 2
 Die zuständige Stelle der Volksschulleitung stellt den Förderbedarf der Schülerinnen und Schüler in
-Logopädie oder Psychomotorik fest. 16)
+Logopädie oder Psychomotorik fest. *
 3
 Die zuständige Stelle der Volksschulleitung entscheidet, ob die Schülerinnen und Schüler der Privatschulen Logopädie oder Psychomotorik erhalten und verteilt die zur Verfügung stehenden Förderressourcen wenn immer möglich auf die einzelnen Klassen, Gruppen und wo nötig einzelne Schülerinnen
-und Schüler. 17)
+und Schüler. *
 4
-Beim Entscheid über die Förderangebote und bei der Verteilung der Förderressourcen werden vorrangig die Schülerinnen und Schüler berücksichtigt, die den dringendsten Förderbedarf haben. 18)
+Beim Entscheid über die Förderangebote und bei der Verteilung der Förderressourcen werden vorrangig die Schülerinnen und Schüler berücksichtigt, die den dringendsten Förderbedarf haben. *
 5
 Wenn sich während der Förderung der Förderbedarf, die sachliche oder die zeitliche Dringlichkeit
-verändert, so verlagert die zuständige Stelle der Volksschulleitung die Förderressourcen. 19)
+verändert, so verlagert die zuständige Stelle der Volksschulleitung die Förderressourcen. *
 1
 
-§ 8b 20)
+§ 8b *
 
-Förderung der Schülerinnen und Schüler von Privatschulen in Logopädie und
-Psychomotorik
+Förderung der Schülerinnen und Schüler von Privatschulen in Logopädie und Psychomotorik
 
 Fachpersonen der zuständigen Stelle der Volksschulleitung fördern die Schülerinnen und Schüler der
 Privatschulen durch Förderung der gesamten Klasse, innerhalb einer Gruppe oder wo nötig auch einzeln.
 2
-Die Privatschulen haben mit den Fachpersonen der zuständigen Stelle der Volksschulleitung zusammenzuarbeiten. Sie haben die nötigen Voraussetzungen dafür zu schaffen, dass die Förderungen be darfsgerecht durchgeführt werden können.
+Die Privatschulen haben mit den Fachpersonen der zuständigen Stelle der Volksschulleitung zusammenzuarbeiten. Sie haben die nötigen Voraussetzungen dafür zu schaffen, dass die Förderungen bedarfsgerecht durchgeführt werden können.
+3
+Die Förderung der Schülerinnen und Schüler, die ausserkantonale Privatschulen besuchen, wird in
+Räumlichkeiten der zuständigen Stelle der Volksschulleitung angeboten.
 1
-
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-19)
-20)
-
-§ 7 in der Fassung des RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 8 Abs. 2 in der Fassung des RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 8a eingefügt durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Eingefügt am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Eingefügt am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Eingefügt am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Eingefügt am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
 
 3
 
 Sonderpädagogik: Verordnung
 
+§ 8c *
+
 412.750
-
-Die Förderung der Schülerinnen und Schüler, die ausserkantonale Privatschulen besuchen, wird in
-Räumlichkeiten der zuständigen Stelle der Volksschulleitung angeboten.
-3
-
-§ 8c 21)
 
 Zugang der Schülerinnen und Schüler von Privatschulen zu den Förderangeboten
 Heilpädagogik, Unterricht in Deutsch als Zweitsprache und Förderangebote für besonders leistungsfähige Schülerinnen und Schüler einer Privatschule
@@ -278,14 +240,18 @@ Verstärkte Massnahmen
 Verstärkte Massnahmen sind Unterstützungsangebote, die sich durch eines oder mehrere der folgenden Merkmale auszeichnen:
 a)
 lange Dauer;
-b) hohe Intensität;
-c) 22) hoher Spezialisierungsgrad der Fach- und Lehrpersonen sowie
-d) einschneidende Eingriffe in den Alltag, das soziale Umfeld oder den Lebenslauf der Schülerin oder des Schülers.
+b)
+hohe Intensität;
+c) *
+hoher Spezialisierungsgrad der Fach- und Lehrpersonen sowie
+d)
+einschneidende Eingriffe in den Alltag, das soziale Umfeld oder den Lebenslauf der
+Schülerin oder des Schülers.
 1
 
 2
 
-Sie werden durch die den Schülerinnen und Schülern individuell zugeteilten Ressourcen finanziert. 23)
+Sie werden durch die den Schülerinnen und Schülern individuell zugeteilten Ressourcen finanziert. *
 
 § 10
 
@@ -302,25 +268,23 @@ dem Übertritt vom Kindergarten in die Primarschule.
 Die Schulleitung meldet die Schülerin oder den Schüler beim schulpsychologischen Dienst zur Ab klärung an und informiert die Erziehungsberechtigten über die Anmeldung.
 4
 Der schulpsychologische Dienst stellt auf der Grundlage des Antrags der Schulleitung und des standardisierten Abklärungsverfahrens (SAV) den Förderbedarf der Schülerin oder des Schülers fest. Er
-holt die Stellungnahme der Erziehungsberechtigten zu seiner Abklärung und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit der Stellungnahme der Erziehungsberechtigten und dem Antrag der Schulleitung der Stabsstelle Zusätzliche Unterstützung zur Vorbereitung des Entscheids zuhanden der Leiterin oder des Leiters Volksschule bzw. der zuständigen Stelle der Gemeinden zugestellt. 24)
+holt die Stellungnahme der Erziehungsberechtigten zu seiner Abklärung und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit der Stellungnahme der Erziehungsberechtigten und dem Antrag der Schulleitung der Stabsstelle Zusätzliche Unterstützung zur Vorbereitung des Entscheids zuhanden der Leiterin oder des Leiters Volksschule bzw. der zuständigen Stelle der Gemeinden zugestellt. *
 5
 Wenn die Grundlagen für die Entscheidung nicht eindeutig oder die Beteiligten sich uneinig sind,
 wird der Entscheid durch die Stabsstelle Zusätzliche Unterstützung gemeinsam mit der Leiterin oder
 dem Leiter der zuständigen Abklärungsstelle und der zuständigen Stelle der Volksschulleitung oder
-der zuständigen Stelle der Gemeinden vorbereitet. 25)
+der zuständigen Stelle der Gemeinden vorbereitet. *
+6
+Die Leiterin oder der Leiter Volksschule bzw. die zuständige Stelle der Gemeinden entscheidet über
+die Zuteilung der verstärkten Massnahme. Sie oder er berücksichtigt dabei das Kindeswohl, den Ab klärungsbericht, die Stellungnahme der Erziehungsberechtigten, die Positionen der betroffenen Schulleitungen, das zur Verfügung stehende Angebot und die zur Verfügung stehenden Ressourcen. Sie
+oder er legt insbesondere fest: *
+a)
+die Schulungsform (§§ 11 - 13);
+b)
+den Beginn und die Dauer der Massnahme;
+c)
+die Leistungsanbieterin und den Leistungsanbieter.
 1
-
-21)
-22)
-23)
-24)
-25)
-
-Eingefügt am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-§ 9 Abs. 1 lit. c geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 9 Abs 2 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 10 Abs. 4 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-Fassung vom 10. Dezember 2019, in Kraft seit 19. Dezember 2019 (KB 14.12.2019)
 
 4
 
@@ -328,40 +292,30 @@ Sonderpädagogik: Verordnung
 
 412.750
 
-Die Leiterin oder der Leiter Volksschule bzw. die zuständige Stelle der Gemeinden entscheidet über
-die Zuteilung der verstärkten Massnahme. Sie oder er berücksichtigt dabei das Kindeswohl, den Ab klärungsbericht, die Stellungnahme der Erziehungsberechtigten, die Positionen der betroffenen Schulleitungen, das zur Verfügung stehende Angebot und die zur Verfügung stehenden Ressourcen. Sie
-oder er legt insbesondere fest: 26)
-a)
-die Schulungsform (§§ 11 - 13);
-b) den Beginn und die Dauer der Massnahme;
-c)
-die Leistungsanbieterin und den Leistungsanbieter.
-6
-
 Bei der Zuteilung werden vorrangig die Schülerinnen und Schüler berücksichtigt, die den dringendsten Förderbedarf haben.
 8
 Schülerinnen und Schüler, die keine verstärkten Massnahmen erhalten, werden im Rahmen des
-Grund- und Förderangebots der Regelschulen gefördert. 27)
+Grund- und Förderangebots der Regelschulen gefördert. *
 7
 
-§ 10a 28)
+§ 10a *
 
 Zuteilung von verstärkten Massnahmen für Schülerinnen und Schüler einer Privatschule
 
 Stehen für Schülerinnen und Schüler einer Privatschule keine wirksamen Massnahmen im Rahmen
 des Grund- und Förderangebots zur Verfügung oder soll eine bestehende verstärkte Massnahme in einer Privatschule verlängert werden, können Schulleitungen einer Privatschule bei der Leiterin oder
 dem Leiter Volksschulen bzw. der zuständigen Stelle der Gemeinden einen Antrag auf verstärkte
-Massnahmen stellen. 29)
+Massnahmen stellen. *
 1bis
-Der Antrag auf verstärkte Massnahmen ist zu begründen. In der Begründung ist die bisherige Unter stützung der betroffenen Schülerinnen und Schüler mit dem Grund- und Förderangebot ode der verstärkten Massnahme aufzuzeigen. 30)
+Der Antrag auf verstärkte Massnahmen ist zu begründen. In der Begründung ist die bisherige Unterstützung der betroffenen Schülerinnen und Schüler mit dem Grund- und Förderangebot ode der verstärkten Massnahme aufzuzeigen. *
 2
-Im Übrigen gelten für das Verfahren auf Zuteilung einer verstärkten Massnahme sinngemäss die Bestimmungen von § 10 Abs. 3 – 7. 31)
+Im Übrigen gelten für das Verfahren auf Zuteilung einer verstärkten Massnahme sinngemäss die Bestimmungen von § 10 Abs. 3 – 7. *
 3
 Schülerinnen und Schüler, die keine verstärkte Massnahmen erhalten, müssen im Rahmen des
-Grund- und Förderangebots gefördert werden. 32)
+Grund- und Förderangebots gefördert werden. *
 1
 
-§ 11 33)
+§ 11 *
 
 Schulungsform
 
@@ -381,28 +335,28 @@ Integrative Schulung
 
 Bei der integrativen Schulung mit verstärkten Massnahmen werden die Schülerinnen und Schüler mit
 besonderem Bildungsbedarf in der Regelklasse mit zusätzlicher Unterstützung durch eine Fach- oder
-Lehrperson geschult. Darüber hinaus können Assistenzpersonen mit Qualifikation oder Praktikantinnen und Praktikanten eingesetzt werden. 34)
+Lehrperson geschult. Darüber hinaus können Assistenzpersonen mit Qualifikation oder Praktikantinnen und Praktikanten eingesetzt werden. *
+2
+Die unterstützende Fach- oder Lehrperson setzt in Absprache mit der für die Klasse zuständigen Regellehrperson den überwiegenden Teil ihres Pensums für den gemeinsamen Unterricht ein.
+3
+Die unterstützende Fach- oder Lehrperson und die für die Klasse zuständige Regellehrperson sprechen sich über die gemeinsam erteilten Lektionen, über die Lernziele und die Beurteilung ab.
 1
 
-26)
-27)
-28)
-29)
-30)
-31)
-32)
-33)
-34)
+§ 12a *
 
-§ 10 Abs. 6 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 10 Abs. 8 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 10a eingefügt durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Eingefügt am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-§ 11 samt Titel in der Fassung des RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 12 Abs. 1 in der Fassung des RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+Integrative Schulung von Schülerinnen und Schülern einer Privatschule mit verstärkten Massnahmen *
+
+Schülerinnen und Schüler einer Privatschule können integrativ mit verstärkten Massnahmen in der
+Privatschule geschult werden, wenn ihnen im Rahmen des Grund- und des ihrem Bedarf entsprechen den Förderangebots keine wirksamen Massnahmen zur Verfügung stehen. *
+a) *
+…
+b) *
+…
+c) *
+…
+d) *
+…
+1
 
 5
 
@@ -410,32 +364,15 @@ Sonderpädagogik: Verordnung
 
 412.750
 
-Die unterstützende Fach- oder Lehrperson setzt in Absprache mit der für die Klasse zuständigen Regellehrperson den überwiegenden Teil ihres Pensums für den gemeinsamen Unterricht ein.
-3
-Die unterstützende Fach- oder Lehrperson und die für die Klasse zuständige Regellehrperson sprechen sich über die gemeinsam erteilten Lektionen, über die Lernziele und die Beurteilung ab.
-2
-
-§ 12a 35)
-
-Integrative Schulung von Schülerinnen und Schülern einer Privatschule mit verstärkten Massnahmen 36)
-
-Schülerinnen und Schüler einer Privatschule können integrativ mit verstärkten Massnahmen in der
-Privatschule geschult werden, wenn ihnen im Rahmen des Grund- und des ihrem Bedarf entsprechen den Förderangebots keine wirksamen Massnahmen zur Verfügung stehen. 37)
-a) 38) …
-b) 39) …
-c) 40) …
-d) 41) …
-1
-
 Das Förderangebot und die verstärkte Massnahme an der Privatschule müssen in Art und Umfang
 dem Angebot der Volksschulen entsprechen. Sie sind durch Lehr- und Fachpersonen durchzuführen,
 die über eine entsprechende von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
-EDK anerkannte Qualifikation verfügen. 42)
+EDK anerkannte Qualifikation verfügen. *
 3
-Der Staat übernimmt als verstärkte Massnahme nur die Kosten, die zusätzlich zum Grund- und Förderangebot anfallen. Es werden höchstens die Kosten übernommen, die bei einer integrativen Schu lung in einer staatlichen Schule anfallen würden. 43)
+Der Staat übernimmt als verstärkte Massnahme nur die Kosten, die zusätzlich zum Grund- und Förderangebot anfallen. Es werden höchstens die Kosten übernommen, die bei einer integrativen Schulung in einer staatlichen Schule anfallen würden. *
 4
 Kosten für Fahrten werden übernommen, wenn die Schülerinnen und Schüler den Weg aufgrund ih res besonderen Bildungsbedarfs nicht selbständig zu Fuss oder mit den öffentlichen Verkehrsmitteln
-bewältigen können. 44)
+bewältigen können. *
 2
 
 § 13
@@ -446,10 +383,12 @@ Bei der separativen Schulung werden die Schülerinnen und Schüler mit besondere
 geschult:
 a)
 in sonderschulischen Spezialangeboten der Volksschule;
-b) in nichtstaatlichen Sonderschulen;
+b)
+in nichtstaatlichen Sonderschulen;
 c)
-in Privatschulen, sofern kein ausreichendes Angebot an staatlichen Schulen oder nichtstaatli chen Sonderschulen besteht;
-d) 45) …
+in Privatschulen, sofern kein ausreichendes Angebot an staatlichen Schulen oder nichtstaatlichen Sonderschulen besteht;
+d) *
+…
 1
 
 § 14
@@ -461,39 +400,40 @@ Beginn und Dauer
 Die verstärkte Massnahme beginnt in der Regel mit dem neuen Schuljahr.
 Die verstärkte Massnahme wird befristet. Sie dauert längstens bis zum Ende der Schulstufe.
 
-§ 15 46)
+§ 15 *
 
 Änderung der Schulungsform, der Leistungsanbieterin oder des Leistungsanbieters
 
 Eine Änderung der Schulungsform, der Leistungsanbieterin oder des Leistungsanbieters muss nach
 dem in § 10 festgelegten Verfahren beantragt und entschieden werden.
+2
+Die Änderung der Schulungsform, der Leistungsanbieterin oder des Leistungsanbieters beginnt in der
+Regel mit dem neuen Schuljahr.
 1
 
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-43)
-44)
-45)
-46)
+§ 16
 
-§ 12a eingefügt durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Aufgehoben am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Aufgehoben am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Aufgehoben am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Aufgehoben am 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-§ 13 Abs. 1 lit. d aufgehoben durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 15 samt Titel in der Fassung des RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
+Fahrten
+
+Schülerinnen und Schüler, die aufgrund einer Behinderung oder des Besuchs eines sonderschulischen
+Spezialangebots den Weg zur Schule nicht selbstständig zu Fuss oder mit den öffentlichen Verkehrsmitteln bewältigen können, haben Anspruch darauf, dass die Fahrt zur Schule von der Schule übernommen wird.
+2
+Bis zum Ende des dritten Schuljahres entscheidet die Schulleitung auf der Grundlage von Richtlinien
+der Volksschulleitung.
+3
+Ab dem vierten Schuljahr entscheidet die Leiterin oder der Leiter Volksschule bzw. die zuständige
+Stelle der Gemeinden auf Antrag der Schulleitung. Sie oder er kann die Notwendigkeit einer Fahrt zur
+Schule zuvor durch den Kinder- und Jugendgesundheitsdienst 4) oder den schulpsychologischen Dienst
+abklären lassen. *
+4
+Bei den Entscheiden werden die Ergebnisse von Gesprächen mit den Erziehungsberechtigten berücksichtigt.
+5
+Für die Organisation der Fahrten ist die zuständige Schulleitung verantwortlich.
+1
+
+4)
+
+Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
 
 6
 
@@ -501,39 +441,16 @@ Sonderpädagogik: Verordnung
 
 412.750
 
-Die Änderung der Schulungsform, der Leistungsanbieterin oder des Leistungsanbieters beginnt in der
-Regel mit dem neuen Schuljahr.
-2
-
-§ 16
-
-Fahrten
-
-Schülerinnen und Schüler, die aufgrund einer Behinderung oder des Besuchs eines sonderschulischen
-Spezialangebots den Weg zur Schule nicht selbstständig zu Fuss oder mit den öffentlichen Verkehrsmitteln bewältigen können, haben Anspruch darauf, dass die Fahrt zur Schule von der Schule über nommen wird.
-2
-Bis zum Ende des dritten Schuljahres entscheidet die Schulleitung auf der Grundlage von Richtlinien
-der Volksschulleitung.
-3
-Ab dem vierten Schuljahr entscheidet die Leiterin oder der Leiter Volksschule bzw. die zuständige
-Stelle der Gemeinden auf Antrag der Schulleitung. Sie oder er kann die Notwendigkeit einer Fahrt zur
-Schule zuvor durch den Kinder- und Jugendgesundheitsdienst oder den schulpsychologischen Dienst
-abklären lassen. 47)
-4
-Bei den Entscheiden werden die Ergebnisse von Gesprächen mit den Erziehungsberechtigten berücksichtigt.
-5
-Für die Organisation der Fahrten ist die zuständige Schulleitung verantwortlich.
-1
-
 IV. Verstärkte Massnahmen nach der obligatorischen Schulzeit
-§ 17 48)
+§ 17 *
 Nach der obligatorischen Schulzeit können ausnahmsweise verstärkte Massnahmen verlängert werden.
 2
 Eine Verlängerung ist möglich, wenn die folgenden beiden Voraussetzungen vorliegen:
 a)
 Die Schülerinnen und Schüler haben eine Behinderung, aufgrund derer sie Anspruch auf
 Leistungen der Invalidenversicherung haben oder haben werden;
-b) Die Eingliederungsmassnahme oder die Anschlusslösung der Invalidenversicherung steht
+b)
+Die Eingliederungsmassnahme oder die Anschlusslösung der Invalidenversicherung steht
 noch nicht zur Verfügung,
 ba)
 weil die Schülerinnen und Schüler die von der Invalidenversicherung an die entsprechende Eingliederungsmassnahme oder Anschlusslösung gestellten Bedingungen noch
@@ -561,27 +478,14 @@ Die zuständige Abklärungsstelle stellt auf der Grundlage des standardisierten 
 (SAV) den Förderbedarf des Kindes fest. Sie holt die Stellungnahme der Erziehungsberechtigten zu
 ihrer Abklärung und den möglichen Massnahmen ein. Der Abklärungsbericht wird mit der Stellungnahme der Erziehungsberechtigten der Schulleitung zugestellt, die nach der Einschulung zuständig ist.
 3
-Die Schulleitung entscheidet über die Zuteilung von Förderangeboten oder stellt einen Antrag auf
-eine verstärkte Massnahme. Die §§ 4–16 gelten analog.
+Die Schulleitung entscheidet über die Zuteilung von Förderangeboten oder stellt einen Antrag auf ei ne verstärkte Massnahme. Die §§ 4–16 gelten analog.
 1
-
-47)
-48)
-
-§ 16 Abs. 3 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 17 in der Fassung des RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-
-7
-
-Sonderpädagogik: Verordnung
 
 § 19
 
-412.750
-
 Verfahren beim Stufenwechsel
 
-Wird vor einem Stufenwechsel bei einer Schülerin oder einem Schüler mit besonderem Bildungsbedarf angenommen, dass in der nächsten Schulstufe die Weiterführung einer bestehenden verstärkten
+Wird vor einem Stufenwechsel bei einer Schülerin oder einem Schüler mit besonderem Bildungsbe darf angenommen, dass in der nächsten Schulstufe die Weiterführung einer bestehenden verstärkten
 Massnahme angezeigt ist, meldet die bisher zuständige Schulleitung frühzeitig die Schülerin oder den
 Schüler beim schulpsychologischen Dienst zur Abklärung an und informiert die Erziehungsberechtigten über die Anmeldung.
 2
@@ -592,13 +496,19 @@ die Stellungnahme der Erziehungsberechtigten und wird der Schulleitung zugestell
 Die nach dem Stufenwechsel zuständige Schulleitung entscheidet über die Zuteilung von Förderangeboten oder stellt einen Antrag auf eine verstärkte Massnahme. Es gelten die §§ 4–16.
 1
 
+7
+
+Sonderpädagogik: Verordnung
+
+412.750
+
 VI. Förderplanung, Verpflichtungen und Dispensation
 § 20
 
 Förderplanung
 
 Für jede Schülerin und jeden Schüler, die bzw. der Förderangebote oder eine verstärkte Massnahme
-erhält, wird durch die zuständige schulische Heilpädagogin oder den zuständigen schulischen Heilpädagogen oder die zuständige Fachperson eine Förderplanung erstellt. Bei der Erstellung der Förderplanung wird das zuständige pädagogische Team einbezogen. 49)
+erhält, wird durch die zuständige schulische Heilpädagogin oder den zuständigen schulischen Heilpädagogen oder die zuständige Fachperson eine Förderplanung erstellt. Bei der Erstellung der Förderplanung wird das zuständige pädagogische Team einbezogen. *
 2
 Am Ende der Schulstufe informiert die abgebende Schulleitung die aufnehmende Schulleitung über
 die bisherige Förderung und die mit der Förderung befassten Personen, sofern davon auszugehen ist,
@@ -611,11 +521,13 @@ oder einem Förderangebot unterstützt werden wird.
 Verpflichtungen und Dispensationen
 
 Die Schulleitung kann nach § 66 des Schulgesetzes Schülerinnen und Schüler zu zusätzlichem Unterricht und zu Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist,
-oder im Rahmen der Absenzen- und Disziplinarverordnung vom Unterricht oder von einzelnen Unterrichtsfächern oder -stunden dispensieren. 50)
+oder im Rahmen der Absenzen- und Disziplinarverordnung vom Unterricht oder von einzelnen Unterrichtsfächern oder -stunden dispensieren. *
 1
 
-VIbis. Individuelle Lernziele 51)
-§ 21a 52)
+VIbis. Individuelle Lernziele *
+§ 21a *
+
+…
 
 VII. Übertragung von Aufgaben an Private
 § 22
@@ -628,42 +540,30 @@ verstärkten Massnahmen, insbesondere der Sonderschulung, beauftragen.
 2
 Zu diesem Zweck schliesst die Leiterin oder der Leiter der Volksschulen mit der Leistungsanbieterin
 oder dem Leistungsanbieter eine Leistungsvereinbarung ab. In der Vereinbarung werden insbesondere
-festgelegt: 53)
+festgelegt: *
 a)
 Art, Umfang und Qualität der Leistungen der Leistungsanbieterin bzw. des Leistungsanbieters;
+b)
+die finanzielle Abgeltung durch den Kanton bzw. die Gemeinden;
+c)
+die Berichterstattung, das Controlling, das Finanz- und Rechnungswesen;
+d)
+die Geltungsdauer und Auflösung der Vereinbarung.
 1
 
-49)
-50)
-51)
-52)
-53)
-
-§ 20 Abs. 1 geändert durch RRB vom 24. 5. 2011 (wirksam seit 15. 8. 2011).
-§ 21 geändert durch RRB vom 18. 6. 2013 (wirksam seit 1. 1. 2014).
-Titel VIbis eingefügt durch RRB vom 24. 5. 2011 (wirksam seit 15. 8. 2011).
-§ 21a (eingefügt durch RRB vom 24. 5. 2011) aufgehoben durch Ziff. II des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
-§ 22 Abs. 2 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-
-8
-
-Sonderpädagogik: Verordnung
-
-b)
-c)
-d)
 § 23
 
-412.750
-
-die finanzielle Abgeltung durch den Kanton bzw. die Gemeinden;
-die Berichterstattung, das Controlling, das Finanz- und Rechnungswesen;
-die Geltungsdauer und Auflösung der Vereinbarung.
 Schulung durch eine nicht anerkannte Privatschule im Einzelfall
 
 Besteht für die Schulung und Förderung einer Schülerin oder eines Schülers mit besonderem Bildungsbedarf an der Volksschule oder bei einer anerkannten Leistungsanbieterin oder einem anerkannten Leistungsanbieter kein geeignetes Angebot, so kann die Leiterin oder der Leiter Volksschule eine
 nicht als Leistungsanbieterin anerkannte Privatschule mit der Schulung und Förderung dieser Schülerin oder dieses Schülers betrauen.
 1
+
+8
+
+Sonderpädagogik: Verordnung
+
+412.750
 
 VIII. Anerkennung und Liste gemäss der interkantonalen Vereinbarung für soziale
 Einrichtungen (IVSE)
@@ -671,16 +571,17 @@ Einrichtungen (IVSE)
 
 Anerkennung von nichtstaatlichen Leistungsanbieterinnen und Leistungsanbietern
 
-Nichtstaatliche Leistungsanbieterinnen und Leistungsanbieter im Bereich der Sonderschulung bedürfen einer Anerkennung durch die Stabsstelle Zusätzliche Unterstützung. 54)
+Nichtstaatliche Leistungsanbieterinnen und Leistungsanbieter im Bereich der Sonderschulung bedürfen einer Anerkennung durch die Stabsstelle Zusätzliche Unterstützung. *
 2
 Voraussetzung für die Anerkennung sind, dass die Leistungsanbieterin oder der Leistungsanbieter
 a)
-die Qualitätsstandards der Kantone zur Anerkennung von Leistungsanbietern im Bereich der
-Sonderpädagogik der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
-(EDK) erfüllt;
-b) sich an den Lehrplänen der staatlichen Schulen orientiert;
-c) 55) den Unterricht so gestaltet, dass ein Übertritt einer Schülerin oder eines Schülers in ein dem
-Bildungsbedarf angemessenes Angebot der staatlichen Schulen möglich ist.
+die Qualitätsstandards der Kantone zur Anerkennung von Leistungsanbietern im Bereich
+der Sonderpädagogik der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erfüllt;
+b)
+sich an den Lehrplänen der staatlichen Schulen orientiert;
+c) *
+den Unterricht so gestaltet, dass ein Übertritt einer Schülerin oder eines Schülers in ein
+dem Bildungsbedarf angemessenes Angebot der staatlichen Schulen möglich ist.
 1
 
 Die Anerkennung kann befristet, an Bedingungen geknüpft oder mit Auflagen verbunden werden. Sie
@@ -692,7 +593,7 @@ wird widerrufen, wenn die Anerkennungsvoraussetzungen nicht mehr gegeben sind.
 Aufsicht
 
 Die Stabsstelle Zusätzliche Unterstützung übt die Aufsicht über die anerkannten nichtstaatlichen
-Leistungsanbieterinnen und -anbieter aus. 56)
+Leistungsanbieterinnen und -anbieter aus. *
 1
 
 § 26
@@ -701,40 +602,27 @@ Liste gemäss der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)
 
 Die Stabsstelle Zusätzliche Unterstützung kann dem Sekretariat der Konferenz der kantonalen Sozialdirektoren (SODK) Leistungsanbieterinnen und Leistungsanbieter im Bereich der Sonderschulung
 melden, die auf die Liste gemäss der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE)
-aufgenommen werden sollen. 57)
+aufgenommen werden sollen. *
 2
 Nichtstaatliche Leistungsanbieterinnen und Leistungsanbieter können gemeldet werden, wenn die
 folgenden Voraussetzungen erfüllt sind:
 a)
 der Bedarf ist im sonderpädagogischen Konzept ausgewiesen;
-b) die nichtstaatliche Leistungsanbieterin oder der nichtstaatliche Leistungsanbieter ist nach §
-24 anerkannt;
+b)
+die nichtstaatliche Leistungsanbieterin oder der nichtstaatliche Leistungsanbieter ist nach
+§ 24 anerkannt;
 c)
-mit der nichtstaatlichen Leistungsanbieterin oder dem nichtstaatlichen Leistungsanbieter wurde eine Leistungsvereinbarung nach § 22 abgeschlossen;
-d) die Leistungsanbieterin oder der Leistungsanbieter verfolgt einen gemeinnützigen Zweck;
+mit der nichtstaatlichen Leistungsanbieterin oder dem nichtstaatlichen Leistungsanbieter
+wurde eine Leistungsvereinbarung nach § 22 abgeschlossen;
+d)
+die Leistungsanbieterin oder der Leistungsanbieter verfolgt einen gemeinnützigen Zweck;
 e)
 die operative und strategische Leitung der nichtstaatlichen Leistungsanbieterin oder des
 nichtstaatlichen Leistungsanbieters sind personell getrennt.
 1
 
-54)
-55)
-56)
-57)
-
-§ 24 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 24 Abs. 2 lit. c geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 25 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 26 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-
-9
-
-Sonderpädagogik: Verordnung
-
-412.750
-
-VIIIbis. Spitalschulung 58)
-§ 26a 59)
+VIIIbis. Spitalschulung *
+§ 26a *
 Für Schülerinnen und Schüler mit Aufenthaltsort im Kanton Basel-Stadt ist der Besuch eines Spitalschulangebots kostenlos.
 2
 In ihrem Zuständigkeitsbereich erteilen die Leiterin oder der Leiter Volksschulen, die Leiterin oder
@@ -744,12 +632,18 @@ oder eines Schülers mit Aufenthalt im Kanton Basel-Stadt in einem ausserkantona
 ausserkantonalen Klinik.
 1
 
+9
+
+Sonderpädagogik: Verordnung
+
+412.750
+
 IX. Zuständigkeiten
 § 27
 
-Stabsstelle Zusätzliche Unterstützung 60)
+Stabsstelle Zusätzliche Unterstützung *
 
-Die Stabsstelle Zusätzliche Unterstützung ist zuständig für die kantonale Planung, Entwicklung, Beaufsichtigung und übergeordnete Finanzplanung der verstärkten Massnahmen. 61)
+Die Stabsstelle Zusätzliche Unterstützung ist zuständig für die kantonale Planung, Entwicklung, Beaufsichtigung und übergeordnete Finanzplanung der verstärkten Massnahmen. *
 2
 Sie ist die Kontaktstelle zur Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)
 für den Bereich der Sonderpädagogik.
@@ -772,8 +666,8 @@ X. Rechtsmittel
 Entscheide der Schulleitungen können in den vom Kanton geführten Schulen nach den Bestimmun gen des Organisationsgesetzes bei der zuständigen Departementsvorsteherin bzw. dem zuständigen
 Departementsvorsteher angefochten werden, in den von den Gemeinden geführten Schulen bei der zuständigen Stelle der Gemeinden.
 2
-Entscheide der Leiterin oder des Leiters Volksschule, der zuständigen Stelle der Volksschulleitung und der Stabsstelle Zusätzliche Unterstützung können nach den Bestimmungen des Organisationsgesetzes bei der zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden, Entscheide der zuständigen Stelle der Gemeinden bei der zuständigen Stelle
-der Gemeinden. 62)
+Entscheide der Leiterin oder des Leiters Volksschule, der zuständigen Stelle der Volksschullei tung und der Stabsstelle Zusätzliche Unterstützung können nach den Bestimmungen des Organisationsgesetzes bei der zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden, Entscheide der zuständigen Stelle der Gemeinden bei der zuständigen Stelle
+der Gemeinden. *
 1
 
 XI. Übergangs- und Schlussbestimmungen
@@ -783,28 +677,9 @@ Gültigkeit der bisherigen Verfügungen
 
 Die auf der Grundlage der Verordnung für die Schulung und Förderung von Kindern und Jugendlichen mit Behinderungen (Sonderschulverordnung) vom 17. Juni 2008 ergangenen Verfügungen behalten ihre Gültigkeit. Bei den Verfügungen betreffend Logopädie oder Psychomotorik kann die zuständige Schulleitung einen Wechsel der Therapeutin oder des Therapeuten verlangen, wenn die Schule
 die Therapie selber anbietet.
-1
-
-58)
-59)
-60)
-61)
-62)
-
-Eingefügt am 10. Dezember 2019, in Kraft seit 19. Dezember 2019 (KB 14.12.2019)
-Eingefügt am 10. Dezember 2019, in Kraft seit 19. Dezember 2019 (KB 14.12.2019)
-§ 27 Titel geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-§ 27 Abs. 1 geändert durch RRB vom 18. 6. 2013 (wirksam seit 23. 6. 2013).
-Fassung vom 12. Dezember 2017, in Kraft seit 14. August 2017 (KB 16.12.2017)
-
-10
-
-Sonderpädagogik: Verordnung
 2
-
-412.750
-
 Die ergangenen Verfügungen für die Privatschulung im Einzelfall behalten ihre Gültigkeit.
+1
 
 § 31
 
@@ -817,4 +692,1336 @@ Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2011 wirksam. Auf den gleichen Zeitpunkt
 wird die Verordnung für die Schulung und Förderung von Kindern und Jugendlichen mit Behinderungen (Sonderschulverordnung) vom 17. Juni 2008 aufgehoben.
 
+10
+
+412.750
+
+Sonderpädagogik: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.12.2010
+
+01.01.2011
+
+Erlass
+
+Erstfassung
+
+KB 29.12.2010
+
+24.05.2011
+
+15.08.2011
+
+§ 20 Abs. 1
+
+geändert
+
+-
+
+24.05.2011
+
+15.08.2011
+
+Titel VI .
+
+eingefügt
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 3 Abs. 3
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 4 Abs. 1
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 4 Abs. 2
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§6
+
+totalrevidiert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 6a
+
+eingefügt
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§7
+
+totalrevidiert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 8 Abs. 2
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 8a
+
+eingefügt
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 9 Abs. 1, lit. c)
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 9 Abs. 2
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 10 Abs. 4
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 10 Abs. 6
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 10 Abs. 8
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 10a
+
+eingefügt
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 11
+
+totalrevidiert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 12 Abs. 1
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 12a
+
+eingefügt
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 13 Abs. 1, lit. d)
+
+aufgehoben
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 15
+
+totalrevidiert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 16 Abs. 3
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 17
+
+totalrevidiert
+
+-
+
+18.06.2013
+
+01.01.2014
+
+§ 21 Abs. 1
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 22 Abs. 2
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 24 Abs. 1
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 24 Abs. 2, lit. c)
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 25 Abs. 1
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 26 Abs. 1
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 27
+
+Titel geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 27 Abs. 1
+
+geändert
+
+-
+
+18.06.2013
+
+23.06.2013
+
+§ 29 Abs. 2
+
+geändert
+
+-
+
+08.07.2014
+
+13.07.2014
+
+§ 21a
+
+aufgehoben
+
+-
+
+12.12.2017
+
+14.08.2017
+
+§ 8a
+
+Titel geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 8a Abs. 1
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 8a Abs. 2
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 8a Abs. 3
+
+eingefügt
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 8a Abs. 4
+
+eingefügt
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 8a Abs. 5
+
+eingefügt
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 8b
+
+eingefügt
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 8c
+
+eingefügt
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 10a Abs. 1
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 10a Abs. 1
+
+eingefügt
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 10a Abs. 2
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 10a Abs. 3
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 12a
+
+Titel geändert
+
+KB 16.12.2017
+
+bis
+
+bis
+
 11
+
+412.750
+
+Sonderpädagogik: Verordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+12.12.2017
+
+14.08.2017
+
+§ 12a Abs. 1
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 12a Abs. 1, lit. a)
+
+aufgehoben
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 12a Abs. 1, lit. b)
+
+aufgehoben
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 12a Abs. 1, lit. c)
+
+aufgehoben
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 12a Abs. 1, lit. d)
+
+aufgehoben
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 12a Abs. 2
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 12a Abs. 3
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 12a Abs. 4
+
+geändert
+
+KB 16.12.2017
+
+12.12.2017
+
+14.08.2017
+
+§ 29 Abs. 2
+
+geändert
+
+KB 16.12.2017
+
+10.12.2019
+
+19.12.2019
+
+Erlasstitel
+
+geändert
+
+KB 14.12.2019
+
+10.12.2019
+
+19.12.2019
+
+§ 1 Abs. 1
+
+geändert
+
+KB 14.12.2019
+
+10.12.2019
+
+10.08.2020
+
+§ 4 Abs. 1, lit. e)
+
+geändert
+
+KB 14.12.2019
+
+10.12.2019
+
+10.08.2020
+
+§ 4 Abs. 1, lit. f)
+
+eingefügt
+
+KB 14.12.2019
+
+10.12.2019
+
+19.12.2019
+
+§ 10 Abs. 5
+
+geändert
+
+KB 14.12.2019
+
+10.12.2019
+
+19.12.2019
+
+Titel VIII .
+
+eingefügt
+
+KB 14.12.2019
+
+10.12.2019
+
+19.12.2019
+
+§ 26a
+
+eingefügt
+
+KB 14.12.2019
+
+bis
+
+12
+
+412.750
+
+Sonderpädagogik: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+21.12.2010
+
+01.01.2011
+
+Erstfassung
+
+KB 29.12.2010
+
+Erlasstitel
+
+10.12.2019
+
+19.12.2019
+
+geändert
+
+KB 14.12.2019
+
+§ 1 Abs. 1
+
+10.12.2019
+
+19.12.2019
+
+geändert
+
+KB 14.12.2019
+
+§ 3 Abs. 3
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 4 Abs. 1
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 4 Abs. 1, lit. e)
+
+10.12.2019
+
+10.08.2020
+
+geändert
+
+KB 14.12.2019
+
+§ 4 Abs. 1, lit. f)
+
+10.12.2019
+
+10.08.2020
+
+eingefügt
+
+KB 14.12.2019
+
+§ 4 Abs. 2
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§6
+
+18.06.2013
+
+23.06.2013
+
+totalrevidiert
+
+-
+
+§ 6a
+
+18.06.2013
+
+23.06.2013
+
+eingefügt
+
+-
+
+§7
+
+18.06.2013
+
+23.06.2013
+
+totalrevidiert
+
+-
+
+§ 8 Abs. 2
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 8a
+
+18.06.2013
+
+23.06.2013
+
+eingefügt
+
+-
+
+§ 8a
+
+12.12.2017
+
+14.08.2017
+
+Titel geändert
+
+KB 16.12.2017
+
+§ 8a Abs. 1
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 8a Abs. 2
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 8a Abs. 3
+
+12.12.2017
+
+14.08.2017
+
+eingefügt
+
+KB 16.12.2017
+
+§ 8a Abs. 4
+
+12.12.2017
+
+14.08.2017
+
+eingefügt
+
+KB 16.12.2017
+
+§ 8a Abs. 5
+
+12.12.2017
+
+14.08.2017
+
+eingefügt
+
+KB 16.12.2017
+
+§ 8b
+
+12.12.2017
+
+14.08.2017
+
+eingefügt
+
+KB 16.12.2017
+
+§ 8c
+
+12.12.2017
+
+14.08.2017
+
+eingefügt
+
+KB 16.12.2017
+
+§ 9 Abs. 1, lit. c)
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 9 Abs. 2
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 10 Abs. 4
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 10 Abs. 5
+
+10.12.2019
+
+19.12.2019
+
+geändert
+
+KB 14.12.2019
+
+§ 10 Abs. 6
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 10 Abs. 8
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 10a
+
+18.06.2013
+
+23.06.2013
+
+eingefügt
+
+-
+
+§ 10a Abs. 1
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 10a Abs. 1bis
+
+12.12.2017
+
+14.08.2017
+
+eingefügt
+
+KB 16.12.2017
+
+§ 10a Abs. 2
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 10a Abs. 3
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 11
+
+18.06.2013
+
+23.06.2013
+
+totalrevidiert
+
+-
+
+§ 12 Abs. 1
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 12a
+
+18.06.2013
+
+23.06.2013
+
+eingefügt
+
+-
+
+§ 12a
+
+12.12.2017
+
+14.08.2017
+
+Titel geändert
+
+KB 16.12.2017
+
+§ 12a Abs. 1
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 12a Abs. 1, lit. a)
+
+12.12.2017
+
+14.08.2017
+
+aufgehoben
+
+KB 16.12.2017
+
+§ 12a Abs. 1, lit. b)
+
+12.12.2017
+
+14.08.2017
+
+aufgehoben
+
+KB 16.12.2017
+
+§ 12a Abs. 1, lit. c)
+
+12.12.2017
+
+14.08.2017
+
+aufgehoben
+
+KB 16.12.2017
+
+§ 12a Abs. 1, lit. d)
+
+12.12.2017
+
+14.08.2017
+
+aufgehoben
+
+KB 16.12.2017
+
+§ 12a Abs. 2
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 12a Abs. 3
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 12a Abs. 4
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+§ 13 Abs. 1, lit. d)
+
+18.06.2013
+
+23.06.2013
+
+aufgehoben
+
+-
+
+§ 15
+
+18.06.2013
+
+23.06.2013
+
+totalrevidiert
+
+-
+
+§ 16 Abs. 3
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+13
+
+412.750
+
+Sonderpädagogik: Verordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 17
+
+18.06.2013
+
+23.06.2013
+
+totalrevidiert
+
+-
+
+§ 20 Abs. 1
+
+24.05.2011
+
+15.08.2011
+
+geändert
+
+-
+
+§ 21 Abs. 1
+
+18.06.2013
+
+01.01.2014
+
+geändert
+
+-
+
+Titel VIbis.
+
+24.05.2011
+
+15.08.2011
+
+eingefügt
+
+-
+
+§ 21a
+
+08.07.2014
+
+13.07.2014
+
+aufgehoben
+
+-
+
+§ 22 Abs. 2
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 24 Abs. 1
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 24 Abs. 2, lit. c)
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 25 Abs. 1
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 26 Abs. 1
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+Titel VIII .
+
+10.12.2019
+
+19.12.2019
+
+eingefügt
+
+KB 14.12.2019
+
+§ 26a
+
+10.12.2019
+
+19.12.2019
+
+eingefügt
+
+KB 14.12.2019
+
+§ 27
+
+18.06.2013
+
+23.06.2013
+
+Titel geändert
+
+-
+
+§ 27 Abs. 1
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 29 Abs. 2
+
+18.06.2013
+
+23.06.2013
+
+geändert
+
+-
+
+§ 29 Abs. 2
+
+12.12.2017
+
+14.08.2017
+
+geändert
+
+KB 16.12.2017
+
+bis
+
+14
