@@ -1,25 +1,25 @@
 ---
 jurisdiction: "BS"
 number: "815.150"
-title: "Verordnung betreffend ergänzende Beiträge für die Kinderbetreuung in Spielgruppen mit Deutschförderung"
+title: "Verordnung betreffend ergänzende Beiträge für die frühkindliche Förderung in Spielgruppen mit Deutschförderung"
 lang: "de"
-version: "2016-05-05"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.150/versions/3792/show_as_json"
+version: "2020-08-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.150/versions/4990/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4737"
 format: "lexwork"
 ---
 
 815.150
 
-Verordnung betreffend ergänzende Beiträge für die Kinderbetreuung in Spielgruppen mit Deutschförderung
+Verordnung betreffend ergänzende Beiträge für die frühkindliche Förderung in Spielgruppen mit Deutschförderung \*
 
 (Spielgruppenbeitragsverordnung; SBV)
 
-Vom 3. August 2010 (Stand 5. Mai 2016)
+Vom 3. August 2010 (Stand 10. August 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 9a des Gesetzes betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003[^1],
+in Ausführung von § 56a des Schulgesetzes vom 4. April 1929[^1], \*
 
 beschliesst:
 
@@ -39,11 +39,12 @@ beschliesst:
 
 | Prämiengruppe | Beitrag je Kind und Spielgruppenhalbtag |
 |---|---|
-| 1-2 | CHF 15 |
-| 3-5 | CHF 12 |
-| 6-9 | CHF 9 |
-| 10-12 | CHF 6 |
-| 13-18 | CHF 3 |
+| 1-2 | Fr. 15.00 \* |
+| 3-5 | Fr. 12.00 \* |
+| 6-9 | Fr. 9.00 \* |
+| 10-12 | Fr. 6.00 \* |
+| 13-18 | Fr. 3.00 \* |
+| 19-22 \* | Fr. 1.00 |
 
 <sup>2</sup> Die Beiträge für Bezügerinnen und Bezüger von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung oder von Sozialhilfe werden gemäss der Prämiengruppe 1–2 berechnet. \*
 
@@ -55,15 +56,15 @@ beschliesst:
 
 <sup>2</sup> Das Erziehungsdepartement bzw. die zuständige Stelle der Gemeinden überprüft die Angabe der Erziehungsberechtigten betreffend die Prämiengruppe.
 
-<sup>3</sup> Das Erziehungsdepartement bzw. die zuständige Stelle der Gemeinden erstattet der Spielgruppenleitung bzw. der Trägerschaft der Spielgruppe quartalsweise die Mindereinnahmen infolge der Reduktion des Tarifs für den Spielgruppenbesuch.
+<sup>3</sup> Das Erziehungsdepartement bzw. die zuständige Stelle der Gemeinden überweist der Spielgruppenleitung bzw. der Trägerschaft der Spielgruppe quartalsweise die Beiträge für den Spielgruppenbesuch gemäss § 2. \*
 
 ###### § 4 Zuständige Stellen
 
-<sup>1</sup> Das zuständige Departement gemäss Tagesbetreuungsgesetz ist das Erziehungsdepartement.
+<sup>1</sup> Das zuständige Departement gemäss Schulgesetz ist das Erziehungsdepartement. \*
 
 <sup>2</sup> Die zuständige Stelle der Gemeinden wird von den Gemeinden Bettingen und Riehen bezeichnet.
 
-<sup>3</sup> Massgebend für die Zuständigkeit sind für die Ausrichtung der Beiträge der Wohnort der Erziehungsberechtigten und für die administrativen Abläufe mit der Spielgruppenleitung bzw. der Trägerschaft der Spielgruppe das Domizil der Spielgruppe.
+<sup>3</sup> Massgebend für die Zuständigkeit sind für die Ausrichtung der Beiträge der Wohnsitz des Kindes und für die administrativen Abläufe mit der Spielgruppenleitung bzw. der Trägerschaft der Spielgruppe das Domizil der Spielgruppe. \*
 
 ###### § 5 Datenschutz
 
@@ -71,7 +72,7 @@ beschliesst:
 
 ###### § 6 Schlussbestimmung
 
-<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2010/11 am 9. August 2010 wirksam.
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2010/11 am 9. August 2010 wirksam. \*
 
 KB 07.08.2010
 
@@ -83,14 +84,38 @@ KB 07.08.2010
 | 04.12.2012 | 01.01.2013 | § 1 Abs. 3 | geändert | - |
 | 26.04.2016 | 05.05.2016 | § 1 Abs. 1 | geändert | KB 04.05.2016 |
 | 26.04.2016 | 05.05.2016 | § 2 Abs. 2 | geändert | KB 04.05.2016 |
+| 23.06.2020 | 10.08.2020 | Erlasstitel | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | Ingress | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 2 Abs. 1, Tabelle, "1-2" / "Beitrag je Kind und Spielgruppenhalbtag" | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 2 Abs. 1, Tabelle, "3-5" / "Beitrag je Kind und Spielgruppenhalbtag" | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 2 Abs. 1, Tabelle, "6-9" / "Beitrag je Kind und Spielgruppenhalbtag" | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 2 Abs. 1, Tabelle, "10-12" / "Beitrag je Kind und Spielgruppenhalbtag" | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 2 Abs. 1, Tabelle, "13-18" / "Beitrag je Kind und Spielgruppenhalbtag" | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 2 Abs. 1, Tabelle, "19-22" | eingefügt | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 3 Abs. 3 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 4 Abs. 1 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 4 Abs. 3 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 6 Abs. 1 | geändert | KB 27.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.08.2010 | 09.08.2010 | Erstfassung | KB 07.08.2010 |
+| Erlasstitel | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| Ingress | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
 | § 1 Abs. 1 | 26.04.2016 | 05.05.2016 | geändert | KB 04.05.2016 |
 | § 1 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | - |
+| § 2 Abs. 1, Tabelle, "1-2" / "Beitrag je Kind und Spielgruppenhalbtag" | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 2 Abs. 1, Tabelle, "3-5" / "Beitrag je Kind und Spielgruppenhalbtag" | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 2 Abs. 1, Tabelle, "6-9" / "Beitrag je Kind und Spielgruppenhalbtag" | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 2 Abs. 1, Tabelle, "10-12" / "Beitrag je Kind und Spielgruppenhalbtag" | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 2 Abs. 1, Tabelle, "13-18" / "Beitrag je Kind und Spielgruppenhalbtag" | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 2 Abs. 1, Tabelle, "19-22" | 23.06.2020 | 10.08.2020 | eingefügt | KB 27.06.2020 |
 | § 2 Abs. 2 | 26.04.2016 | 05.05.2016 | geändert | KB 04.05.2016 |
+| § 3 Abs. 3 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 4 Abs. 1 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 4 Abs. 3 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 6 Abs. 1 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
 
-[^1]: SG 815.100.
+[^1]: SG 410.100
