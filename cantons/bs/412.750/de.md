@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.750"
 title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf sowie die Spitalschulung"
 lang: "de"
-version: "2019-12-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/4724/show_as_json"
+version: "2020-08-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/5978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit
 
 (Sonderpädagogik- und Spitalschulverordnung, SPSSV)
 
-Vom 21. Dezember 2010 (Stand 19. Dezember 2019)
+Vom 21. Dezember 2010 (Stand 10. August 2020)
 
 Der Regierungsrat,
 
@@ -55,7 +55,8 @@ beschliesst:
 - b) Förderangebote für besonders leistungsfähige Schülerinnen und Schüler;
 - c) Schulische Heilpädagogik;
 - d) Logopädie;
-- e) Psychomotorik.
+- e) \* Psychomotorik;
+- f) \* Einführungsklassen.
 
 <sup>2</sup> In der Sekundarschule werden nur die Förderangebote nach Abs. 1 lit. a–c, in den weiterführenden Schulen nur die Förderangebote nach Abs. 1 lit. a–b angeboten. \*
 
@@ -234,7 +235,7 @@ beschliesst:
 
 <sup>2</sup> Bis zum Ende des dritten Schuljahres entscheidet die Schulleitung auf der Grundlage von Richtlinien der Volksschulleitung.
 
-<sup>3</sup> Ab dem vierten Schuljahr entscheidet die Leiterin oder der Leiter Volksschule bzw. die zuständige Stelle der Gemeinden auf Antrag der Schulleitung. Sie oder er kann die Notwendigkeit einer Fahrt zur Schule zuvor durch den Kinder- und Jugendgesundheitsdienst oder den schulpsychologischen Dienst abklären lassen. \*
+<sup>3</sup> Ab dem vierten Schuljahr entscheidet die Leiterin oder der Leiter Volksschule bzw. die zuständige Stelle der Gemeinden auf Antrag der Schulleitung. Sie oder er kann die Notwendigkeit einer Fahrt zur Schule zuvor durch den Kinder- und Jugendgesundheitsdienst[^4] oder den schulpsychologischen Dienst abklären lassen. \*
 
 <sup>4</sup> Bei den Entscheiden werden die Ergebnisse von Gesprächen mit den Erziehungsberechtigten berücksichtigt.
 
@@ -450,6 +451,8 @@ KB 29.12.2010
 | 12.12.2017 | 14.08.2017 | § 29 Abs. 2 | geändert | KB 16.12.2017 |
 | 10.12.2019 | 19.12.2019 | Erlasstitel | geändert | KB 14.12.2019 |
 | 10.12.2019 | 19.12.2019 | § 1 Abs. 1 | geändert | KB 14.12.2019 |
+| 10.12.2019 | 10.08.2020 | § 4 Abs. 1, lit. e) | geändert | KB 14.12.2019 |
+| 10.12.2019 | 10.08.2020 | § 4 Abs. 1, lit. f) | eingefügt | KB 14.12.2019 |
 | 10.12.2019 | 19.12.2019 | § 10 Abs. 5 | geändert | KB 14.12.2019 |
 | 10.12.2019 | 19.12.2019 | Titel VIII<sup>bis</sup>. | eingefügt | KB 14.12.2019 |
 | 10.12.2019 | 19.12.2019 | § 26a | eingefügt | KB 14.12.2019 |
@@ -463,6 +466,8 @@ KB 29.12.2010
 | § 1 Abs. 1 | 10.12.2019 | 19.12.2019 | geändert | KB 14.12.2019 |
 | § 3 Abs. 3 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 4 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
+| § 4 Abs. 1, lit. e) | 10.12.2019 | 10.08.2020 | geändert | KB 14.12.2019 |
+| § 4 Abs. 1, lit. f) | 10.12.2019 | 10.08.2020 | eingefügt | KB 14.12.2019 |
 | § 4 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 6 | 18.06.2013 | 23.06.2013 | totalrevidiert | - |
 | § 6a | 18.06.2013 | 23.06.2013 | eingefügt | - |
@@ -523,3 +528,4 @@ KB 29.12.2010
 [^1]: SG 410.100.
 [^2]: SG 419.630.
 [^3]: SG 869.100.
+[^4]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
