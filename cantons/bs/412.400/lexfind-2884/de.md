@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.400"
 title: "Verordnung über die sprachliche Förderung in Deutsch vor der Einschulung"
 lang: "de"
-version: "2016-05-05"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.400/versions/3791/show_as_json"
+version: "2020-08-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.400/versions/5977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2884"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung über die sprachliche Förderung in Deutsch vor der Einschulung
 
-Vom 26. April 2016 (Stand 5. Mai 2016)
+Vom 26. April 2016 (Stand 10. August 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 74 Abs. 1 des Schulgesetzes vom 4. April 1929[^1], auf Antrag des Erziehungsrats, unter Verweis auf seine Erläuterungen Nr. P160602,
+in Ausführung von § 56a des Schulgesetzes vom 4. April 1929[^1], \*
 
 beschliesst:
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Für Kinder mit Förderbedarf in Deutsch ist vor der Einschulung während eines Schuljahres frühe Deutschförderung obligatorisch.
 
-<sup>2</sup> Die frühe Deutschförderung hat in der Regel in einer Einrichtung mit integrierter Sprachförderung während der Schulzeit und an zwei halben Tagen pro Woche mit je einer Dauer von mindestens zweieinhalb Stunden stattzufinden.
+<sup>2</sup> Die frühe Deutschförderung hat in der Regel in einer Einrichtung mit integrierter Sprachförderung mit Ausnahme der Schulferien an zwei halben Tagen pro Woche mit je einer Dauer von mindestens zweieinhalb Stunden stattzufinden. \*
 
 # II. Ermittlung des Förderbedarfs in Deutsch
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>3</sup> Die Erziehungsberechtigten sind verpflichtet, den Fragebogen wahrheitsgemäss und fristgerecht auszufüllen und zurückzusenden.
 
-<sup>4</sup> Der Fragebogen wird vom Fachbereich frühe Deutschförderung oder von einer von der Volksschulleitung beauftragten externen Stelle ausgewertet.
+<sup>4</sup> Der Fragebogen wird vom Fachbereich frühe Deutschförderung oder von einer beauftragten externen Stelle ausgewertet. \*
 
 ###### § 6 Entscheid über die Verpflichtung
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>3</sup> Sind die Erziehungsberechtigten mit dem Entscheid nicht einverstanden, haben sie dies dem Fachbereich frühe Deutschförderung oder der zuständigen Stelle der Gemeinden innert 10 Tagen seit Erhalt des Schreibens schriftlich mitzuteilen.
 
-<sup>4</sup> Kann keine einvernehmliche Lösung mit den Erziehungsberechtigten gefunden werden, erlässt die Leitung Volksschulen oder die zuständige Stelle der Gemeinden innert angemessener Frist eine Verfügung.
+<sup>4</sup> Kann keine einvernehmliche Lösung mit den Erziehungsberechtigten gefunden werden, erlässt die Leitung Jugend, Familie und Sport oder die zuständige Stelle der Gemeinden innert angemessener Frist eine Verfügung. \*
 
 # III. Besuch einer Einrichtung mit integrierter Sprachförderung oder eines alternativen Förderortes
 
@@ -97,17 +97,17 @@ beschliesst:
 
 <sup>1</sup> Die Förderorte haben zu prüfen, ob die Kinder mit Förderbedarf in Deutsch der Verpflichtung zur frühen Deutschförderung nachkommen. Bei Abwesenheiten oder anderen Vorkommnissen, die den Erfolg der Förderung beeinträchtigen, ist der Fachbereich frühe Deutschförderung, die Fachstelle Tagesbetreuung oder die zuständige Stelle der Gemeinden zu informieren.
 
-<sup>2</sup> Fehlen Kinder wiederholt aus gesundheitlichen Gründen, kann der Fachbereich frühe Deutschförderung oder die zuständige Stelle der Gemeinden ein Arztzeugnis verlangen. Kommen die Erziehungsberechtigten einer solchen Aufforderung nicht nach, kann der Volksschulleitung bzw. der zuständigen Stelle beantragt werden, die Besuchsfähigkeit durch den Kinder- und Jugendgesundheitsdienst abklären zu lassen.
+<sup>2</sup> Fehlen Kinder wiederholt aus gesundheitlichen Gründen, kann der Fachbereich frühe Deutschförderung oder die zuständige Stelle der Gemeinden ein Arztzeugnis verlangen. Kommen die Erziehungsberechtigten einer solchen Aufforderung nicht nach, kann der Leitung Jugend, Familie und Sport bzw. der zuständigen Stelle beantragt werden, die Besuchsfähigkeit durch den Kinder- und Jugendgesundheitsdienst[^2] abklären zu lassen. \*
 
 # IV. Finanzierung
 
 ###### § 11 Beiträge des Staates und der Erziehungsberechtigten an den Besuch einer Einrichtung mit einer Zusammenarbeitsvereinbarung
 
-<sup>1</sup> Erziehungsberechtigte, die ihr Kind in einer Einrichtung mit integrierter Sprachförderung fördern lassen, mit der eine Zusammenarbeitsvereinbarung besteht, müssen für zwei halbe Tage mit einer Dauer von je mindestens zweieinhalb Stunden pro Woche während der Schulzeit keine Elternbeiträge bezahlen, soweit die Kosten für das Angebot die vom Staat dafür ausgerichtete Pauschale pro Kind nicht übersteigen.
+<sup>1</sup> Erziehungsberechtigte, die ihr Kind in einer Einrichtung mit integrierter Sprachförderung fördern lassen, mit der eine Zusammenarbeitsvereinbarung besteht, bezahlen für zwei halbe Tage mit einer Dauer von je mindestens zweieinhalb Stunden pro Woche keine Elternbeiträge, soweit die Kosten für das Angebot die vereinbarte Pauschale pro Kind nicht übersteigen. \*
 
 <sup>2</sup> Bleibt ein Kind wiederholt unbegründet der Einrichtung fern, ohne die versäumten halben Tage nachzuholen, kann der Fachbereich frühe Deutschförderung oder die zuständige Stelle der Gemeinden die für die Erziehungsberechtigten übernommenen Elternbeiträge von den Erziehungsberechtigten zurückfordern.
 
-<sup>3</sup> Wenn die Erziehungsberechtigten die Einrichtung mit integrierter Sprachförderung wechseln, richtet der Staat seine Pauschale bis zur regulären Beendigung des Betreuungsvertrages der bisherigen Einrichtung und nach Ablauf dieser Frist der neuen Einrichtung aus.
+<sup>3</sup> Wenn die Erziehungsberechtigten die Einrichtung mit integrierter Sprachförderung wechseln, richtet der Kanton bzw. die Gemeinden die Pauschale bis zur regulären Beendigung des Betreuungsvertrages der bisherigen Einrichtung und nach Ablauf dieser Frist der neuen Einrichtung aus. \*
 
 ###### § 12 Beiträge der Erziehungsberechtigten an den Besuch einer Kindertagesstätte oder einer Tagesfamilie
 
@@ -130,7 +130,7 @@ beschliesst:
 <sup>2</sup> In dieser Zusammenarbeitsvereinbarung werden insbesondere festgelegt:
 
 - a) Art, Umfang und Qualität des Förderangebots;
-- b) Höhe der vom Staat ausgerichteten Pauschale pro Kind;
+- b) \* Höhe der Pauschale pro Kind;
 - c) Regelungen zum Informationsaustausch;
 - d) Geltungsdauer und Auflösung.
 
@@ -144,9 +144,9 @@ beschliesst:
 
 <sup>2</sup> Daten können zwischen den beteiligten Stellen und den Förderorten ausgetauscht werden, sofern es im Rahmen der Erfüllung ihres Auftrages erfolgt und verhältnismässig ist.
 
-<sup>3</sup> In begründeten Fällen können Informationen, insbesondere Informationen über die Verletzung von elterlichen Pflichten, an Mitarbeitende der Volksschulen weitergegeben werden.
+<sup>3</sup> In begründeten Fällen können Informationen, insbesondere Informationen über die Verletzung von elterlichen Pflichten, innerhalb des Erziehungsdepartements bzw. den zuständigen Stellen der Gemeinden weitergegeben werden. \*
 
-<sup>4</sup> Die verantwortlichen Stellen und Förderorte können sich mit den Mitarbeitenden der Volksschulen über die Sprachentwicklung der verpflichteten Kinder austauschen.
+<sup>4</sup> Die verantwortlichen Stellen und Förderorte können sich mit den Mitarbeiterinnen und Mitarbeitern der Schulen über die Sprachentwicklung der verpflichteten Kinder austauschen. \*
 
 <sup>5</sup> Es gelten die Bestimmungen des Informations- und Datenschutzgesetzes vom 9. Juni 2010.
 
@@ -154,7 +154,7 @@ beschliesst:
 
 ###### § 17 Ordnungsbusse
 
-<sup>1</sup> Erziehungsberechtigte, die ihre Pflichten nach dieser Verordnung wiederholt verletzen, können auf Antrag der Leiterin oder des Leiters Volksschulen oder der zuständigen Stelle der Gemeinden mit einer Ordnungsbusse nach § 91 Abs. 8 lit. e in Verbindung mit Abs. 9 des Schulgesetzes belegt werden.
+<sup>1</sup> Erziehungsberechtigte, die ihre Pflichten nach dieser Verordnung wiederholt verletzen, können auf Antrag der Leiterin oder des Leiters Jugend, Familie und Sport oder der zuständigen Stelle der Gemeinden mit einer Ordnungsbusse nach § 91 Abs. 8 lit. e in Verbindung mit Abs. 9 des Schulgesetzes belegt werden. \*
 
 <sup>2</sup> Für den Verantwortungsbereich der Stadt Basel entscheidet die zuständige Departementsvorsteherin oder der zuständige Departementsvorsteher, für den Verantwortungsbereich der Gemeinden die zuständige Stelle der Gemeinden.
 
@@ -166,7 +166,7 @@ beschliesst:
 
 Schlussbestimmung
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2]
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^3]
 
 KB 04.05.2016
 
@@ -175,12 +175,35 @@ KB 04.05.2016
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.04.2016 | 05.05.2016 | Erlass | Erstfassung | KB 04.05.2016 |
+| 23.06.2020 | 10.08.2020 | Ingress | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 4 Abs. 2 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 5 Abs. 4 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 6 Abs. 4 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 10 Abs. 2 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 11 Abs. 1 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 11 Abs. 3 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 15 Abs. 2, lit. b) | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 16 Abs. 3 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 16 Abs. 4 | geändert | KB 27.06.2020 |
+| 23.06.2020 | 10.08.2020 | § 17 Abs. 1 | geändert | KB 27.06.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.04.2016 | 05.05.2016 | Erstfassung | KB 04.05.2016 |
+| Ingress | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 4 Abs. 2 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 5 Abs. 4 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 6 Abs. 4 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 10 Abs. 2 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 11 Abs. 1 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 11 Abs. 3 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 15 Abs. 2, lit. b) | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 16 Abs. 3 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 16 Abs. 4 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
+| § 17 Abs. 1 | 23.06.2020 | 10.08.2020 | geändert | KB 27.06.2020 |
 
 [^1]: SG 410.100.
-[^2]: Wirksam seit 5. 5. 2016.
+[^2]: Umbenennung von «Kinder- und Jugendgesundheitsdienst» in «Schulärztlicher Dienst» per 1. August 2023.
+[^3]: Wirksam seit 5. 5. 2016.
