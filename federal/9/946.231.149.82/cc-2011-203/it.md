@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2019-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20190822/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20190822-it-pdf-a.pdf"
+version: "2020-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200813-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 22 agosto 2019)
+del 30 marzo 2011 (Stato 13 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -34,7 +34,6 @@ relativi accessori e pezzi di ricambio.
 Libia o per un uso in Libia, di beni di cui all’allegato 1 che possono essere utilizzati
 per la repressione interna.
 3 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
-
 servizi di mediazione, la consulenza tecnica e la messa a disposizione di mercenari
 armati, nonché la concessione di mezzi finanziari in relazione con la vendita, la
 fornitura, l’esportazione, il transito, la fabbricazione o l’impiego di beni di cui ai
@@ -237,9 +236,7 @@ Art. 7
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2 e 6.
-2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
-
-colo 4.
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 4.
 3 …6
 4 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
@@ -271,7 +268,6 @@ mente all’articolo 9 LEmb.7
 
 viola l’articolo 8 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
-
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; essa può ordinare sequestri o confische.
@@ -472,11 +468,18 @@ Nota bene
 competente del Consiglio di sicurezza delle Nazioni Unite17.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
 Management) il giorno feriale successivo al comunicato delle Nazioni Unite18.
+Allegato 319
+(art. 2 cpv. 1)
+
+Persone fisiche, imprese e organizzazioni interessate dalle
+sanzioni finanziarie
 
 16
 
 17
 18
+
+19
 
 Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
@@ -486,6 +489,10 @@ Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
 La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
 Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
 settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 2971, 2016 477,
+2017 2805, 2018 3023, 2019 2629 e 2020 3551). È possibile ordinarne il contenuto presso
+il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+Sanzioni / Embarghi.
 
 9
 
@@ -493,25 +500,6 @@ settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 Commercio con l’estero
 
-Allegato 319
-(art. 2 cpv. 1)
-
-Persone fisiche, imprese e organizzazioni interessate dalle
-sanzioni finanziarie
-
-19
-
-10
-
-Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 2971, 2016 477,
-2017 2805, 2018 3023 e 2019 2629). È possibile ordinarne il contenuto presso il settore
-Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi.
-
-Provvedimenti nei confronti della Libia. O
-
-946.231.149.82
 Allegato 420
 (art. 4 cpv.1 e 2, 9a e 9b)
 
@@ -521,11 +509,19 @@ Nota bene
 sicurezza delle Nazioni Unite21.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
 Management) il giorno feriale successivo al comunicato delle Nazioni Unite22.
+Allegato 523
+(art. 4)
+
+Persone fisiche interessante dal divieto di entrata e di transito
 
 20
 
 21
 22
+
+23
+
+10
 
 Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
@@ -535,24 +531,8 @@ Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
 La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
 Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
 settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-
-11
-
-946.231.149.82
-
-Commercio con l’estero
-
-Allegato 523
-(art. 4)
-
-Persone fisiche interessante dal divieto di entrata e di transito
-
-23
-
-12
-
 Non pubblicato nella RU (RU 2013 255 2073, 2015 985 2971, 2016 477, 2017 2805,
-2018 3023 e 2019 2629).
+2018 3023, 2019 2629 e 2020 3551).
 È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg
 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch >
 Temi > Politica economica esterna > Sanzioni / Embarghi.
