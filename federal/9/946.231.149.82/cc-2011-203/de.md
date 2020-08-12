@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2019-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20190822/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20190822-de-pdf-a.pdf"
+version: "2020-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200813/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200813-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 22. August 2019)
+vom 30. März 2011 (Stand am 13. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -246,7 +246,7 @@ Kontrolle und Vollzug
 
 und 6.
 2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
-3 …6
+3 ...6
 4 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 5 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -261,8 +261,8 @@ Meldepflichten
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
-
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
 Art. 9
 
 Strafbestimmungen
@@ -270,7 +270,6 @@ Strafbestimmungen
 1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.7
 2 Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
-
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 5
@@ -559,9 +558,11 @@ Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktio
 > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
 Holzikofenweg 36, 3003 Bern, bestellt werden.
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2073, 2014 541,
-2015 985 2971, 2016 477, 2017 2805, 2018 3023, 2019 2629). Der Inhalt des Anhangs
-kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+2015 985 2971, 2016 477, 2017 2805, 2018 3023, 2019 2629, 2020 3551). Der Inhalt des
+Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt
+oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit >
+Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos >
+Sanktionsmassnahmen eingesehen werden.
 
 9
 
@@ -601,6 +602,5 @@ Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktio
 > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
 Holzikofenweg 36, 3003 Bern, bestellt werden.
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 2073, 2015 985 2971,
-2016 477, 2017 2805, 2018 3023, 2019 2629). Der Inhalt des Anhangs kann beim SECO,
-Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+2016 477, 2017 2805, 2018 3023, 2019 2629, 2020 3551). Der Inhalt des Anhangs kann
+beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
