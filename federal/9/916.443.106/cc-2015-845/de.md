@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200806/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200806-de-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 6. August 2020)
+vom 18. November 2015 (Stand am 15. August 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -248,7 +248,8 @@ vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom
 (AS 2019 5019), vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635), vom
 8. April 2020 (AS 2020 1205), vom 14. Mai 2020 (AS 2020 1599), Ziff. I Abs. 1 der V
 des BLV vom 13. Juli 2020 (AS 2020 2911), Ziff. I der V des BLV vom 15. Juli 2020
-(AS 2020 2921) und vom 4. Aug. 2020, in Kraft seit 6. Aug. 2020 (AS 2020 3505).
+(AS 2020 2921), vom 4. Aug. 2020 (AS 2020 3505) und vom 13. Aug. 2020, in Kraft seit
+15. Aug. 2020 (AS 2020 3555).
 
 4
 
@@ -625,8 +626,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Durchführungsverordnung (EU) 2020/626, ABl. L 146
-vom 8.5.2020, S. 1.
+geändert durch Durchführungsverordnung (EU) 2020/1166,
+ABl. L 258 vom 7.8.2020, S. 11.
 
 50. ...
 51. Entscheidung
