@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Verordnung des BLW vom 29. November 2019 über phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden Gartenbau (VpM-BLW)"
 short: "VpM-BLW"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200601-de-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW
 über phytosanitäre Massnahmen für die Landwirtschaft
 und den produzierenden Gartenbau
 (VpM-BLW)
-vom 29. November 2019 (Stand am 1. Juni 2020)
+vom 29. November 2019 (Stand am 15. August 2020)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 3 Buchstabe b, 22, 23, 31 Absatz 1, 32 und 36 der
@@ -65,14 +65,14 @@ SR 916.201
 1
 
 916.202.1
-Art. 5
+Art. 54
 
 Landwirtschaftliche Produktion
 
 Vorsorgliches Einfuhrverbot für Waren mit hohem phytosanitärem
 Risiko
 
-Für Waren nach Anhang I der Durchführungsverordnung 2018/2019/EU4 gilt aufgrund des hohen phytosanitären Risikos aus bestimmten Drittländern ein vorsorgliches Einfuhrverbot.
+Die Waren aus bestimmten Drittländern, für die aufgrund eines hohen phytosanitären Risikos ein vorsorgliches Einfuhrverbot gilt, sind in Anhang 5 aufgeführt.
 Art. 6
 
 Aufhebung eines anderen Erlasses
@@ -85,16 +85,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2020 in Kraft
 
 4
-
 5
 
 2
 
-Durchführungsverordnung (EU) 2018/2019 der Kommission vom 18. Dezember 2018
-zur Erstellung einer vorläufigen Liste von Pflanzen, Pflanzenerzeugnissen und anderen
-Gegenständen mit hohem Risiko im Sinne des Artikels 42 der Verordnung (EU)
-2016/2031 und einer Liste von Pflanzen, für die gemäss Artikel 73 der genannten Verordnung für das Einführen in die Union kein Pflanzengesundheitszeugnis benötigt wird,
-ABl. L 323 vom 19.12.2018, S. 10.
+Fassung gemäss Ziff. I der V des BLW vom 10. Juli 2020, in Kraft seit 15. Aug. 2020
+(AS 2020 3371).
 [AS 2017 7587, 2018 847 Ziff. II 2383, 2019 1819]
 
 Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
@@ -102,7 +98,7 @@ Gartenbau. V des BLW
 
 916.202.1
 
-Anhang 1
+Anhang 16
 (Art. 1)
 
 Entsprechung von Ausdrücken und anwendbares Recht
@@ -114,25 +110,15 @@ Soweit die Anhänge 2–4 nichts anderes bestimmen, entsprechen sich die nachste
 Verordnung wie folgt:
 Europäische Union
 
-Schweiz
-
 a. Deutsche Ausdrücke
-Europäische Gemeinschaft / Gemein- Schweiz
-schaft
+Europäische Gemeinschaft / Gemeinschaft
 Europäische Union / Union
-Schweiz
-Europäische Kommission / Kommissi- Eidgenössischer Pflanzenschutzdienst
-on
-(EPSD)
+Europäische Kommission / Kommission
 Mitgliedstaaten
-Kantone
-Einfuhr in das Gebiet der Union / Ge- Einfuhr aus einem Drittstaat in die
-meinschaft
-Schweiz
+Einfuhr in das Gebiet der Union /
+Gemeinschaft
 Befallszone
-Befallsherd
 Ausrottung
-Tilgung
 b. Französische Ausdrücke
 Union européenne / Union
 Commission européenne / Commission
@@ -140,6 +126,17 @@ Commission européenne / Commission
 Importation dans l’Union / la Communauté
 Zone contaminée
 
+Schweiz
+
+Schweiz
+Schweiz
+Eidgenössischer Pflanzenschutzdienst
+(EPSD)
+Kantone
+Einfuhr aus einem Drittstaat in die
+Schweiz
+Befallsherd
+Tilgung
 Suisse
 Service phytosanitaire fédéral (SPF)
 Cantons
@@ -159,6 +156,11 @@ Importazione in Svizzera da Stati terzi
 dell’Unione / della Comunità
 Zona infestata
 Focolaio d’infestazione
+
+6
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des BLW vom 10. Juli 2020, in Kraft seit
+15. Aug. 2020 (AS 2020 3371).
 
 3
 
@@ -181,22 +183,23 @@ Art. 7 und 12 der Richtlinie 77/93/EWG Art. 33, 43, 65–70 PGesV
 des Rates vom 21. Dezember 1976 über
 Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und
 Ausbreitung von Schadorganismen der
-Pflanzen und Pflanzenerzeugnisse,
-ABl. L 26 vom 31.1.1977, S. 20.
+Pflanzen und Pflanzenerzeugnisse in die
+Mitgliedstaaten, ABl. L 26 vom
+31.1.1977, S. 20.
 Richtlinie 92/90/EWG der Kommission Art. 76–82 PGesV
 vom 3. November 1992 über die Verpflichtungen der Erzeuger und Einführer
 von Pflanzen, Pflanzenerzeugnissen
 oder anderen Gegenständen sowie über
 die Einzelheiten ihrer Registrierung,
 ABl. L 344 vom 26.11.1992, S. 38.
-Art. 83–88 PGesV
-Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine
+Richtlinie 92/105/EWG der Kommissi- Art. 83–88 PGesV
+on vom 3. Dezember 1992 über eine
 begrenzte Vereinheitlichung der bei der
 Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse oder anderer Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe, zur Festlegung
 des Verfahrens für ihre Ausstellung sowie
 der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4 vom
-8.1.1993, S. 22
-Richtlinie 93/50/EWG der Kommission Anhang 12 Ziff. 14 PGesV-WBF-UVEK6
+8.1.1993, S. 22.
+Richtlinie 93/50/EWG der Kommission Anhang 12 Ziff. 14 PGesV-WBF-UVEK7
 vom 24. Juni 1993 über die amtliche
 Registrierung der Erzeuger bestimmter,
 nicht in Anhang V Teil A der Richtlinie
@@ -204,7 +207,7 @@ nicht in Anhang V Teil A der Richtlinie
 im Gebiet der Erzeugung, ABl. L 205
 vom 17.8.1993, S. 22.
 
-6
+7
 
 4
 
@@ -215,46 +218,88 @@ Gartenbau. V des BLW
 
 Europäische Union
 
+916.202.1
+
 Schweiz
 
+PGesV
 Richtlinie 2000/29/EG des Rates vom
-8. Mai 2000 über Massnahmen zum
+8. Mai 2000 über Maßnahmen zum
 Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse, ABl. L 169 vom 10.7.2000,
 S. 1.
-Art. 4 Abs. 1
 Art. 13 Abs. 1
+Art. 7 Abs. 2 und 3 PGesV-WBF-UVEK
 Art. 13a Abs. 1
+Art. 43 Abs. 1, 46 und 49 Abs. 1 und 4
+PGesV
+Art. 13c Abs. 1
+Art. 43 Abs. 2–4 und 64 Abs. 1 PGesV
+Art. 13c Abs. 8
+Art. VI Abs. 2 Bst. e des Internationalen
+Pflanzenschutzübereinkommens vom
+6. Dezember 19518
+Verordnung (EU) 2016/2031 des Europäischen Parlaments und des Rates vom
+26. Oktober 2016 über Maßnahmen
+zum Schutz vor Pflanzenschädlingen,
+zur Änderung der Verordnungen (EU)
+Nr. 228/2013, (EU) Nr. 652/2014 und
+(EU) Nr. 1143/2014 des Europäischen
+Parlaments und des Rates und zur Aufhebung der Richtlinien 69/464/EWG,
+74/647/EWG, 93/85/EWG, 98/57/EG,
+2000/29/EG, 2006/91/EG und
+2007/33/EG des Rates, ABl. L 317
+vom 23.11.2016, S. 4.
+Art. 9 Abs. 1 und 2
+Art. 13
+Art. 29
+Art. 40 Abs. 1
 
 PGesV
 
-Art. 13c Abs. 1
-Art. 13c Abs. 8
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Anh. I
-Anh. II
-Anh. III
-Anh. IV
-Anh. V
+Art. 104 Abs. 1 und 2 Bst. a PGesV
+Art. 104 Abs. 2 Bst. a PGesV
+Art. 23 PGesV
+Art. 7 Abs. 1 PGesV
+
+Durchführungsverordnung (EU)
+PGesV-WBF-UVEK
+2019/2072 der Kommission vom
+28. November 2019 zur Festlegung
+einheitlicher Bedingungen für die
+Durchführung der Verordnung (EU)
+2016/2031 des Europäischen Parlaments
+und des Rates in Bezug auf Maßnahmen
+zum Schutz vor Pflanzenschädlingen und
+zur Aufhebung der Verordnung (EG)
+Nr. 690/2008 der Kommission sowie zur
+Änderung der Durchführungs8
+
+SR 0.916.20
+
+5
 
 916.202.1
 
-Art. 7 Abs. 1 PGesV
-Art. 7 Abs. 2 und 3 PGesV-WBF-UVEK
-Art. 43 Abs. 1, 46 und 49 Abs. 1 und 4
-PGesV
-Art. 43 Abs. 2 bis 4 und Art. 64 Abs. 1
-PGesV
-Art. VI Abs. 2 Bst. e des Internationalen
-Pflanzenschutzübereinkommens vom
-6. Dez. 19517
-Art. 104 Abs. 1 und 2 Bst. a PGesV
-Art. 23 und 104 Abs. 2 Bst. a PGesV
+Landwirtschaftliche Produktion
+
+Europäische Union
+
+Schweiz
+
+verordnung (EU) 2018/2019 der
+Kommission, ABl. L 319 vom
+10.12.2019, S. 1.
+Anh. II
+Anh. IV
+Anh. V
+Anh. VI
+Anh. VII
+
 Anh. 1 PGesV-WBF-UVEK
 Anh. 3 PGesV-WBF-UVEK
+Anh. 4 PGesV-WBF-UVEK
 Anh. 5 PGesV-WBF-UVEK
-Anh. 4 und 7 PGesV-WBF-UVEK
-Anh. 6 PGesV-WBF-UVEK
+Anh. 6 und 7 PGesV-WBF-UVEK
 
 Art. 47 Abs. 2 PGesV
 Richtlinie 2004/103/EG der Kommission vom 7. Oktober 2004 zur Regelung
@@ -263,24 +308,9 @@ Teil B der Richtlinie 2000/29/EG des
 Rates genannten Pflanzen, Pflanzenerzeugnissen und anderen Gegenständen,
 die an einem anderen Ort als dem Ort
 des Eingangs in das Gebiet der Gemeinschaft oder an einem nahe gelegenen
-Ort durchgeführt werden können.
+Ort durchgeführt werden können,
 ABl. L 313 vom 12.10.2004, S 16.
-
-7
-
-SR 0.916.20
-
-5
-
-916.202.1
-
-Europäische Union
-
-Landwirtschaftliche Produktion
-
-Schweiz
-
-Richtlinie 2008/61/EG der Kommission Art. 7 Abs. 1 und Art. 37 Abs. 1 PGesV
+Richtlinie 2008/61/EG der Kommission Art. 7 Abs. 1 und 37 Abs. 1 PGesV
 vom 17.6.2008 mit den Bedingungen,
 unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
 gemäss den Anhängen I bis V der Richtlinie 2000/29/EG des Rates zu Versuchs-,
@@ -288,17 +318,18 @@ Forschungs- und Züchtungszwecken in
 die Gemeinschaft oder bestimmte Schutzgebiete derselben eingeführt oder darin
 verbracht werden dürfen, ABl. L 158
 vom 18.6.2008, S. 41.
-Durchführungsbeschluss 2014/917/EU Art. 9 Abs. 1 von Anhang 4 des Abkommens vom 21. Juni 19998 zwischen der
+Durchführungsbeschluss 2014/917/EU Art. 9 Abs. 1 von Anhang 4 des Abkommens vom 21. Juni 19999 zwischen der
 der Kommission vom 15. Dezember
 2014 mit Durchführungsvorschriften
 Schweizerischen Eidgenossenschaft und
 für die Richtlinie 2000/29/EG des Rates der Europäischen Gemeinschaft über den
-betreffend die Meldung des VorkomHandel mit landwirtschaftlichen Erzeugmens von Schadorganismen und der von nissen
-den Mitgliedstaaten ergriffenen oder
+betreffend die Meldung des VorkomHandel mit landwirtschaftlichen Erzeugmens von Schadorganismen und der
+nissen
+von den Mitgliedstaaten ergriffenen oder
 beabsichtigten Massnahmen, ABl. L 360
 vom 17.12.2014, S. 59.
 
-8
+9
 
 6
 
@@ -329,13 +360,13 @@ nicht zum Anpflanzen bestimmt sind;
 
 b.
 
-aus Gebieten stammen, die auf der von Ägypten nach den Vorgaben des Internationalen FAO-Standards für Pflanzenschutzmassnahmen Nr. 4 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM Nr. 4)9
-erstellten Liste der schadorganismusfreien Gebiete aufgeführt sind und gemäss Artikel 1 Absatz 2 des Durchführungsbeschlusses 2011/787/EU10 von
+aus Gebieten stammen, die auf der von Ägypten nach den Vorgaben des Internationalen FAO-Standards für Pflanzenschutzmassnahmen Nr. 4 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM Nr. 4)10
+erstellten Liste der schadorganismusfreien Gebiete aufgeführt sind und gemäss Artikel 1 Absatz 2 des Durchführungsbeschlusses 2011/787/EU11 von
 der EU als solche anerkannt worden sind; und
 
 c.
 
-zusätzlich zu den in Anhang 3 PGesV-WBF-UVEK11 festgelegten Anforderungen an Knollen von Solanum tuberosum L. die Anforderungen nach dem
+zusätzlich zu den in Anhang 3 PGesV-WBF-UVEK12 festgelegten Anforderungen an Knollen von Solanum tuberosum L. die Anforderungen nach dem
 Anhang Ziffern 1 und 2 des Durchführungsbeschlusses 2011/787/EU erfüllen.
 
 1.2
@@ -347,11 +378,11 @@ Ziffer 2.1 des Durchführungsbeschlusses 2011/787/EU durchgeführt werden, oder
 anlässlich der Einfuhrkontrollen gemäss Ziffer 1.4 ein Befall von Ralstonia solanacearum (Smith) Yabuuchi et al. festgestellt, so gilt für Kartoffeln aus dem betroffenen Ursprungsgebiet mindestens so lange wieder ein Einfuhrverbot, bis das
 betreffende Gebiet aufgrund der Ergebnisse der von Ägypten durchgeführten Untersuchungen wieder als schadorganismusfrei gilt.
 
-9
-
 10
 
 11
+
+12
 
 Der ISPM Nr. 4 «Requirements for the establishment of pest free areas» (Ausgabe vom
 29.5.2011) kann kostenlos abgerufen werden unter: www.ippc.int > Core Activities >
@@ -405,12 +436,12 @@ Die Ausnahme vom Einfuhrverbot wird spätestens am 31. Dezember 2020 überprüft
 Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
-Anhang 312
+Anhang 313
 (Art. 3)
 
 Massnahmen gegen die Einschleppung und Ausbreitung
 von neuen, potenziell besonders gefährlichen Schadorganismen,
-die nicht in Anhang 1 PGesV-WBF-UVEK13 aufgeführt sind
+die nicht in Anhang 1 PGesV-WBF-UVEK14 aufgeführt sind
 1
 1.1
 
@@ -418,7 +449,7 @@ Pepino Mosaic Virus
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Pepino Mosaic Virus
-gelten die Artikel 1–4 der Entscheidung 2004/200/EG14 sowie der darin genannte
+gelten die Artikel 1–4 der Entscheidung 2004/200/EG15 sowie der darin genannte
 Anhang.
 
 1.2
@@ -445,20 +476,21 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Epitrix cucumeris
 (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) und Epitrix tuberis
-(Gentner) gelten die Artikel 1–5 des Durchführungsbeschlusses 2012/270/EU15
+(Gentner) gelten die Artikel 1–5 des Durchführungsbeschlusses 2012/270/EU16
 sowie die darin genannten Anhänge I und II.
 
-12
 13
 14
-
 15
 
-Bereinigt gemäss Ziff. I der V des BLW vom 26. Mai 2020, in Kraft seit 1. Juni 2020
-(AS 2020 1831).
+16
+
+Bereinigt gemäss Ziff. I der V des BLW vom 26. Mai 2020 (AS 2020 1831) und Ziff. II
+Abs. 1 der V des BLW vom 10. Juli 2020, in Kraft seit 15. Aug. 2020 (AS 2020 3371).
 SR 916.201
 Entscheidung der Kommission 2004/200/EG vom 27. Februar 2004 mit Massnahmen
-zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung des Pepino Mosaic Virus, Fassung gemäss ABl. L 64 vom 2.3.2004, S. 43.
+zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung des Pepino
+Mosaic Virus, Fassung gemäss ABl. L 64 vom 2.3.2004, S. 43.
 Durchführungsbeschluss 2012/270/EU der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung
 von Epitrix cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.)
 und Epitrix tuberis (Gentner), ABl. L 132 vom 23.5.2012, S. 18; zuletzt geändert durch
@@ -494,7 +526,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung der Schneckenarten der
 Gattung Pomacea (Perry) gelten die Artikel 1–5 des Durchführungsbeschlusses
-2012/697/EU16 sowie die darin genannten Anhänge I und II.
+2012/697/EU17 sowie die darin genannten Anhänge I und II.
 
 3.2
 
@@ -520,41 +552,29 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 4.1
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Pseudomonas syringae
-pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto gelten die Artikel 1–5 des Durchführungsbeschlusses (EU) 2017/19817 und die darin genannten
-Anhänge I und II.
-
-16
+pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto gelten die Artikel 1–9 des Durchführungsbeschlusses (EU) 2020/88518.
 
 17
+
+18
 
 10
 
 Durchführungsbeschluss 2012/697/EU der Kommission vom 8. November 2012 hinsichtlich Massnahmen zum Schutz vor der Einschleppung der Gattung Pomacea (Perry) in die
 EU und ihrer Ausbreitung in der EU, ABl. L 311 vom 10.11.2012, S. 14.
-Durchführungsbeschluss (EU) 2017/198 der Kommission vom 2. Februar 2017 über
-Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von
-Pseudomonas syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto,
-Fassung gemäss ABl. L 31 vom 4.2.2017, S. 29.
+Durchführungsbeschluss (EU) 2020/885 der Kommission vom 26. Juni 2020 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Pseudomonas syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto, Fassung gemäss ABl. L 205 vom 29.6.2020, S. 9.
 
 Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
-916.202.1
-
 4.2
 
-Besondere Bestimmungen
+916.202.1
 
-4.2.1
+Besondere Bestimmung
 
-Spezifizierte Pflanzen, die in der EU die Anforderungen an die Verbringung
-innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2017/198 erfüllen, dürfen auch in die Schweiz eingeführt werden.
-
-4.2.2
-
-Anstelle der Frist nach Artikel 4 Absatz 1 des Durchführungsbeschlusses
-2012/697/EU gilt die vom EPSD festgelegte Frist. Dieser gibt die Frist den
-Kantonen in geeigneter Form bekannt.
+Spezifizierte Pflanzen, die in der EU die Anforderungen an die Verbringung innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2020/885 erfüllen, dürfen
+auch in die Schweiz eingeführt werden.
 
 5
 5.1
@@ -564,7 +584,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung des Tomato brown rugose
 fruit virus (ToBRFV) gelten die Artikel 1–7 und 9 des Durchführungsbeschlusses
-(EU) 2019/161518.
+(EU) 2019/161519.
 
 5.2
 
@@ -576,7 +596,7 @@ von Solanum lycopersicum L. und Capsicum annuum L.
 Wer den Verdacht hat oder feststellt, dass Pflanzen von Solanum lycopersicum L. oder Capsicum annuum L. vom ToBRFV befallen sind, muss dies so
 schnell wie möglich dem zuständigen kantonalen Dienst melden. Betrifft der
 Befallsverdacht oder die Feststellung des Befalls einen zugelassenen Betrieb
-nach Artikel 76 oder 89 der Pflanzengesundheitsverordnung vom 31. Oktober 201819 (PGesV), so muss der Verdacht beziehungsweise die Feststellung
+nach Artikel 76 oder 89 der Pflanzengesundheitsverordnung vom 31. Oktober 201820 (PGesV), so muss der Verdacht beziehungsweise die Feststellung
 dem EPSD gemeldet werden
 
 5.2.2
@@ -594,10 +614,11 @@ werden:
 a. das Unterquarantänestellen der betroffenen Kulturen sowie der in solchen Kulturen geernteten Früchte und Samen;
 b. Hygienemassnahmen, insbesondere eine Zutrittsregelung, wie Schleusen und die Verwendung von persönlichen Schutzausrüstungen, sowie
 die Desinfektion der Arbeitsgeräte und Räumlichkeiten im potenziell
-
-18
+befallenen Betriebsteil einerseits und in den anderen Betriebsteilen anderseits.
 
 19
+
+20
 
 Durchführungsbeschluss (EU) 2019/1615 der Kommission vom 26. September 2019 über
 Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Tomato brown rugose fruit virus (ToBRFV), Fassung gemäss ABl. L 250 vom
@@ -610,7 +631,6 @@ SR 916.20
 
 Landwirtschaftliche Produktion
 
-befallenen Betriebsteil einerseits und in den anderen Betriebsteilen anderseits.
 5.2.4
 
 Bestätigt die Diagnose eines vom EPSD benannten Laboratoriums, dass der
@@ -642,9 +662,9 @@ Rose-rosette-Virus
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung des Rose-rosette-Virus
-gelten die Artikel 1–7 und 9 des Durchführungsbeschlusses (EU) 2019/173920.
+gelten die Artikel 1–7 und 9 des Durchführungsbeschlusses (EU) 2019/173921.
 
-20
+21
 
 12
 
@@ -661,7 +681,7 @@ Anhang 4
 
 Besondere Massnahmen gegen die Einschleppung
 und Ausbreitung von Schadorganismen nach Anhang 1
-PGesV-WBF-UVEK21 bei erhöhtem phytosanitärem Risiko
+PGesV-WBF-UVEK22 bei erhöhtem phytosanitärem Risiko
 1
 1.1
 
@@ -669,7 +689,7 @@ Thrips palmi Karny mit Ursprung in Thailand
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Thrips palmi Karny gilt
-für die Einfuhr von Schnittblumen von Orchidaceae mit Ursprung in Thailand Artikel 1 der Entscheidung 98/109/EG22 und der darin genannte Anhang.
+für die Einfuhr von Schnittblumen von Orchidaceae mit Ursprung in Thailand Artikel 1 der Entscheidung 98/109/EG23 und der darin genannte Anhang.
 
 1.2
 
@@ -687,7 +707,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 Zum Schutz gegen die Einschleppung und Ausbreitung von Xylella fastidiosa (Wells
 et al.) gelten die Artikel 1, 2, 3 Absätze 1 und 2, 3a Absätze 1–3, 4 Absätze 1–3
 und 5–7, die Artikel 5–7, 9 Absätze 1–8 und Absatz 9 Unterabsatz 2 und die Artikel
-9a–18 des Durchführungsbeschlusses (EU) 2015/78923 sowie die Anhänge I–III.
+9a–18 des Durchführungsbeschlusses (EU) 2015/78924 sowie die Anhänge I–III.
 
 2.2
 
@@ -698,10 +718,10 @@ Besondere Bestimmungen
 Anstelle der in den Artikeln 3 Absatz 1 und 6 Absatz 7 des Durchführungsbeschlusses (EU) 2015/789 genannten technischen Leitlinien haben die Kantone für die Durchführung der Erhebungen die entsprechende Richtlinie des
 EPSD zu beachten.
 
-21
 22
-
 23
+
+24
 
 SR 916.201
 Entscheidung der Kommission 98/109/EG vom 2. Februar 1998 zur Ermächtigung der
@@ -893,7 +913,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Phyllosticta citricarpa
 (McAlpine) Van der Aa gelten die Artikel 1–10, 11 Absatz 1, 12–13 und 15–17 des
-Durchführungsbeschlusses (EU) 2016/71524.
+Durchführungsbeschlusses (EU) 2016/71525.
 
 3.2
 
@@ -927,7 +947,7 @@ Spodoptera frugiperda (Smith)
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Spodoptera frugiperda
-(Smith) gelten die Artikel 1–5, 6 Absätze 1 und 2 sowie Artikel 8 des Durchführungsbeschlusses (EU) 2018/63825.
+(Smith) gelten die Artikel 1–5, 6 Absätze 1 und 2 sowie Artikel 8 des Durchführungsbeschlusses (EU) 2018/63826.
 
 4.2
 
@@ -939,9 +959,9 @@ In der Schweiz ist die in den Artikeln 2 Absätze 1–3 und 6 Absatz 2 des
 Durchführungsbeschlusses (EU) 2018/638 genannte zuständige amtliche
 Stelle der jeweils zuständige kantonale Pflanzenschutzdienst. Ausgenommen
 
-24
-
 25
+
+26
 
 Durchführungsbeschluss (EU) 2016/715 der Kommission vom 11. Mai 2016 über Massnahmen hinsichtlich bestimmter Früchte mit Ursprung in bestimmten Drittländern zum
 Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Phyllosticta citricarpa (McAlpine) Van der Aa, ABl. L 125 vom 13.5.2016, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/449, ABl. L 77 vom 20.3.2019, S. 76.
@@ -980,7 +1000,7 @@ im vorangegangenen Kalenderjahr durchgeführten Erhebungen mit.
 Aromia bungii (Faldermann)
 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von Aromia bungii (Faldermann) gelten die Artikel 1–13 des Durchführungsbeschlusses (EU) 2018/150326.
+Zum Schutz gegen die Einschleppung und Ausbreitung von Aromia bungii (Faldermann) gelten die Artikel 1–13 des Durchführungsbeschlusses (EU) 2018/150327.
 
 5.2
 
@@ -1006,7 +1026,7 @@ innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2018/1503 erfüllen, d
 Spezifiziertes Holz und spezifiziertes Verpackungsholz, das in der EU die
 Anforderungen an die Verbringung innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2018/1503 erfüllen, dürfen auch in die Schweiz eingeführt werden.
 
-26
+27
 
 18
 
@@ -1029,6 +1049,332 @@ den Kantonen in geeigneter Form bekannt.
 
 916.202.1
 
+Landwirtschaftliche Produktion
+
+Anhang 528
+(Art. 5)
+
+Waren aus bestimmten Drittländern,
+für die aufgrund eines hohen phytosanitären Risikos
+ein vorsorgliches Einfuhrverbot gilt
+1
+
+Waren, für die ein vorsorgliches Einfuhrverbot gilt
+
+1.1
+
+Zum Anpflanzen bestimmte Pflanzen mit Ausnahme von Samen, In-vitroMaterial und auf natürliche oder künstliche Weise kleinwüchsig gehaltenen
+zum Anpflanzen bestimmten Gehölzen, die zu folgenden Gattungen oder
+Arten gehören:
+
+Zolltarifnummer29
+
+Bezeichnung der Gattung oder Art
+
+ex 0602
+ex 0602
+ex 0602
+
+Acacia Mill.
+Alle Drittländer
+Acer L.
+Albizia Durazz.; das vorsorgliche Einfuhrverbot gilt
+nicht für nacktwurzelige veredelte zum Anpflanzen
+bestimmte Pflanzen in Vegetationsruhe mit einem
+maximalen Durchmesser von 2,5 cm von Albizia
+julibrissin Durazzini mit Ursprung in Israel, sofern die
+Anforderungen nach Ziffer 2 erfüllt sind.
+Alnus Mill.
+Annona L.
+Bauhinia L.
+Berberis L.
+Betula L.
+Caesalpinia L.
+Cassia L.
+Castanea Mill.
+Cornus L.
+Corylus L.
+Crataegus L.
+Diospyros L.
+Fagus L.
+Ficus carica L.
+Fraxinus L.
+Hamamelis L.
+Jasminum L.
+Juglans L.
+Ligustrum L.
+
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+28
+29
+
 20
 
+Ursprungsland
+
+Eingefügt durch Ziff. II Abs. 2 der V des BLW vom 10. Juli 2020, in Kraft seit
+15. Aug. 2020 (AS 2020 3371).
+SR 632.10 Anhang
+
+Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
+Gartenbau. V des BLW
+
+Zolltarifnummer
+
+Bezeichnung der Gattung oder Art
+
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+
+Lonicera L.
+Malus Mill.
+Nerium L.
+Persea Mill.
+Populus L.
+Prunus L.
+Quercus L.
+Robinia L.; das vorsorgliche Einfuhrverbot gilt nicht
+für nacktwurzelige veredelte zum Anpflanzen bestimmte Pflanzen in Vegetationsruhe mit einem
+maximalen Durchmesser von 2,5 cm von Robinia
+pseudoacacia L. mit Ursprung in Israel, sofern die
+Anforderungen nach Ziffer 2 erfüllt sind.
+Salix L.
+Sorbus L.
+Taxus L.
+Tilia L.
+Ulmus L.
+
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+
+1.2
+
+Ursprungsland
+
+Pflanzen von Ullucus tuberosus, die zu folgender Gattung oder Art gehören
+und aus einem beliebigen Drittland stammen:
+
+Zolltarifnummer
+
+Bezeichnung der Gattung oder Art
+
+ex 0601.1090
+ex 0601.2091
+ex 0601.2099
+ex 0714.90
+
+Ullucus tuberosus Loz
+
+1.3
+
+916.202.1
+
+Früchte von Momordica L., die zu folgender Gattung oder Art gehören und
+aus Drittländern oder Gebieten von Drittländern stammen, in denen Thrips
+palmi Karny bekanntermassen auftritt und in denen keine wirksamen Massnahmen zur Eindämmung des Schädlings ergriffen wurden:
+
+Zolltarifnummer
+
+Bezeichnung der Gattung oder Art
+
+ex 0709.9999
+
+Momordica L.
+
+21
+
+916.202.1
+1.4
+
 Landwirtschaftliche Produktion
+
+Holz von Ulmus L., das zu folgender Gattung oder Art gehört und aus Drittländern oder Gebieten von Drittländern stammt, in denen Saperda tridentata
+Olivier bekanntermassen auftritt:
+
+Zolltarifnummer
+
+Bezeichnung der Gattung oder Art
+
+ex 4401.22
+ex 4401.39
+ex 4403.1290
+ex 4403.99
+ex 4409.99
+
+Ulmus L.
+
+2
+
+Waren, für die gemäss Ziffer 1 das vorsorgliche Einfuhrverbot
+nicht gilt, wenn sie die folgenden Anforderungen erfüllen
+
+Warenbezeichnung
+
+1.
+
+22
+
+Zolltarifnummer
+
+Nacktwurzelige vere- ex 0602.90
+delte zum Anpflanzen
+bestimmte Pflanzen
+in Vegetationsruhe
+mit einem maximalen
+Durchmesser von
+2,5 cm von Albizia julibrissin Durazzini
+
+Ursprungsland
+
+Anforderungen
+
+Israel
+
+Amtliche Feststellung, dass:
+a. die Pflanzen aus einem
+Erzeugungsort stammen,
+der bei der nationalen
+Pflanzenschutzorganisation des Ursprungslandes
+registriert ist und von dieser überwacht wird;
+b. die Pflanzen von Anbauflächen stammen, die für
+die Produktion von Pflanzen für den Export bestimmt sind, mit genügend
+Distanz zu anderen Anbauflächen, damit genügend
+Schutz vor einer Infizierung mit Aonidiella orientalis, Euwallacea fornicatus und Fusarium
+euwallacea besteht;
+c. die Pflanzen von Anbauflächen stammen, die
+wirksamen Behandlungen
+gegen Aonidiella orientalis, Euwallacea fornicatus
+und Fusarium euwallacea
+unterzogen wurden und die
+Behandlungen zu den
+sachgemässen Zeitpunkten
+angewendet wurden;
+d. amtliche Untersuchungen
+in angemessenen Intervallen auf den Anbauflächen
+durchgeführt wurden und
+basierend auf diesen Untersuchungen die Anbau-
+
+Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
+Gartenbau. V des BLW
+
+Warenbezeichnung
+
+Zolltarifnummer
+
+Ursprungsland
+
+916.202.1
+
+Anforderungen
+
+flächen als frei von Aonidiella orientalis, Euwallacea fornicatus und
+Fusarium euwallacea befunden wurden;
+e. die Pflanzen als frei von
+Aonidiella orientalis, Euwallacea fornicatus und
+Fusarium euwallacea befunden wurden; sofern
+Symptome dieser Schadorganismen festgestellt
+werden, ist die Abwesenheit der Schadorganismen
+durch die Anwendung von
+Tests zu bestätigen;
+f. die Pflanzen von Betrieben
+stammen oder von Betrieben gehandelt wurden, die
+zum Zweck der Rückverfolgbarkeit amtlich registriert wurden; und
+g. den Pflanzen während des
+Transports von der Anbaufläche bis zum Eingangsort
+Dokumente beiliegen, die
+unter Aufsicht der Nationalen Pflanzenschutzorganisation ausgestellte wurden und die die Rückverfolgbarkeit der Pflanzen
+sicherstellen.
+2. Nacktwurzelige
+ex 0602.90
+veredelte zum Anpflanzen
+bestimmte Pflanzen in
+Vegetationsruhe mit einem maximalen Durchmesser von 2,5 cm von
+Robinia pseudoacacia L.
+
+Israel
+
+Amtliche Feststellung, dass:
+a. die Pflanzen aus einem
+Erzeugungsort stammen,
+der bei der nationalen
+Pflanzenschutzorganisation des Ursprungslandes
+registriert ist und von dieser überwacht wird;
+b. die Pflanzen von Anbauflächen stammen, die für
+die Produktion von Pflanzen für den Export bestimmt sind, mit genügend
+Distanz zu anderen Anbauflächen, damit genügend
+Schutz vor einer Infizierung mit Aonidiella orientalis, Euwallacea fornicatus und Fusarium
+euwallacea besteht;
+
+23
+
+916.202.1
+
+Warenbezeichnung
+
+Landwirtschaftliche Produktion
+
+Zolltarifnummer
+
+Ursprungsland
+
+Anforderungen
+
+c. die Pflanzen von Anbauflächen stammen, die
+wirksamen Behandlungen
+gegen Aonidiella orientalis, Euwallacea fornicatus
+und Fusarium euwallacea
+unterzogen wurden und die
+Behandlungen zu den
+sachgemässen Zeitpunkten
+angewendet wurden;
+d. amtliche Untersuchungen
+in angemessenen Intervallen auf den Anbauflächen
+durchgeführt wurden und
+basierend auf diesen Untersuchungen die Anbauflächen als frei von Aonidiella orientalis,
+Euwallacea fornicatus und
+Fusarium euwallacea befunden wurden;
+e. die Pflanzen als frei von
+Aonidiella orientalis, Euwallacea fornicatus und
+Fusarium euwallacea befunden wurden; sofern
+Symptome dieser Schadorganismen festgestellt
+werden, ist die Abwesenheit der Schadorganismen
+durch die Anwendung von
+Tests zu bestätigen;
+f. die Pflanzen von Betrieben
+stammen oder von Betrieben gehandelt wurden, die
+zum Zweck der Rückverfolgbarkeit amtlich registriert wurden; und
+g. den Pflanzen während des
+Transports von der Anbaufläche bis zum Eingangsort
+in der Schweiz Dokumente
+beiliegen, die unter Aufsicht der Nationalen Pflanzenschutzorganisation ausgestellte wurden und die
+die Rückverfolgbarkeit der
+Pflanzen sicherstellen.
+
+24
