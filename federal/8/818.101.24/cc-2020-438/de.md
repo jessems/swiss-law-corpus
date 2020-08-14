@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200808-de-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 8. August 2020)
+vom 19. Juni 2020 (Stand am 15. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -705,22 +705,30 @@ Krankheitsbekämpfung
 Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 22. Juni 2020 um 00.00 Uhr in Kraft.
-2 Sie gilt unter dem Vorbehalt von Absatz 3 bis zum 13. September 2020.
-3 Artikel 27 gilt bis zum 31. August 2020.
+2 Sie gilt bis zum 13. September 2020.25
+3 ...26
+
+25
+26
 
 12
+
+Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
+Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
+Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
+Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
 
 Covid-19-Verordnung 3
 
 818.101.24
-Anhang 125
+Anhang 127
 (Art. 3 Abs. 2)
 
 Liste der Risikoländer und -regionen
 Alle Staaten ausserhalb des Schengen-Raums, mit Ausnahme von:
 –
 
-25
+27
 
 Andorra
 
@@ -809,9 +817,9 @@ Fassung gemäss Ziff. I der V des EJPD vom 5. Aug. 2020, in Kraft seit 8. Aug. 2
 
 Krankheitsbekämpfung
 
-Anhang 226
+Anhang 228
 
-26
+28
 
 14
 
