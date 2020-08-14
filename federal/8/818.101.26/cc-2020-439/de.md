@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200706-de-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bekämpfung der Covid-19-Epidemie
 818.101.26
 
 (Covid-19-Verordnung besondere Lage)
-vom 19. Juni 2020 (Stand am 6. Juli 2020)
+vom 19. Juni 2020 (Stand am 15. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 Absatz 2 Buchstaben a und b des Epidemiengesetzes
@@ -69,21 +69,29 @@ Reisende im öffentlichen Verkehr
 
 1 Reisende in Fahrzeugen des öffentlichen Verkehrs wie Zügen, Strassenbahnen,
 
-Bussen, Schiffen und Seilbahnen müssen eine Gesichtsmaske tragen. Davon ausgenommen sind:
+Bussen, Schiffen, Luftfahrzeugen und Seilbahnen müssen eine Gesichtsmaske
+tragen. Davon ausgenommen sind:
 a.
 
 Kinder vor ihrem 12. Geburtstag;
 
 b.
 
-Personen, die aus besonderen Gründen, insbesondere medizinischen, keine
-Gesichtsmasken tragen können.
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
 
-2 Als Fahrzeuge des öffentlichen Verkehrs nach Absatz 1 gelten Fahrzeuge von
+2 Als Fahrzeuge des öffentlichen Verkehrs nach Absatz 1 gelten:
 
-Unternehmen mit einer Konzession nach Artikel 6 oder einer Bewilligung nach
-Artikel 8 des Personenbeförderungsgesetzes vom 20. März 20095. Davon ausgenommen sind Skilifte und Sesselbahnen; für diese gelten die Massnahmen, die der
-Betreiber im Schutzkonzept festlegt.
+a.
+
+Fahrzeuge von Unternehmen mit einer Konzession nach Artikel 6 oder einer
+Bewilligung nach Artikel 8 des Personenbeförderungsgesetzes vom
+20. März 20095; davon ausgenommen sind Skilifte und Sesselbahnen; für
+diese gelten die Massnahmen, die der Betreiber im Schutzkonzept festlegt;
+
+b.
+
+Luftfahrzeuge von Unternehmen mit einer Betriebsbewilligung nach Artikel
+27 oder 29 des Luftfahrtgesetzes vom 21. Dezember 19486, die im Linienoder Charterverkehr eingesetzt werden.
 
 3. Abschnitt:
 Massnahmen betreffend öffentlich zugängliche Einrichtungen und
@@ -97,6 +105,13 @@ Schutzkonzept
 Bildungseinrichtungen, sowie Organisatoren von Veranstaltungen müssen ein
 Schutzkonzept erarbeiten und umsetzen.
 2 Für das Schutzkonzept gelten folgende Vorgaben:
+
+4
+
+5
+6
+
+2
 
 a.
 
@@ -113,24 +128,21 @@ Dauer weder der erforderliche Abstand eingehalten noch Schutzmassnahmen
 ergriffen werden, so muss die Erhebung von Kontaktdaten der anwesenden
 Personen nach Artikel 5 vorgesehen werden.
 
+Eingefügt durch Ziff. I der V vom 2. Juli 2020 (AS 2020 2735). Fassung gemäss Ziff. I
+der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in
+Kraft seit 15. Aug. 2020 (AS 2020 3547).
+SR 745.1
+SR 748.0
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
+
 3 Die Vorgaben nach Absatz 2 werden im Anhang näher ausgeführt. Das Eidgenössische Departement des Innern (EDI) führt diesen im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) entsprechend dem aktuellen Stand der Wissenschaften nach.
 4 Im Schutzkonzept muss eine für die Umsetzung des Konzepts und für den Kontakt
 
 mit den zuständigen Behörden verantwortliche Person bezeichnet werden.
-
-4
-5
-
-2
-
-Eingefügt durch Ziff. I der V vom 2. Juli 2020, in Kraft seit 6. Juli 2020 (AS 2020 2735).
-SR 745.1
-
-Covid-19-Verordnung besondere Lage
-
 Art. 5
-
-818.101.26
 
 Erhebung von Kontaktdaten
 
@@ -187,26 +199,23 @@ nach Artikel 4 Absätze 2–4 sowie den Artikeln 5 und 6 bewilligen, wenn:
 a.
 
 überwiegende öffentliche Interessen dies gebieten; und
+3
 
+818.101.26
 b.
+
+Art. 8
+
+Krankheitsbekämpfung
 
 vom Veranstalter oder Betreiber ein Schutzkonzept nach Artikel 4 vorgelegt
 wird, das spezifische Massnahmen umfasst, welche die Verbreitung des
 Coronavirus (Covid-19) verhindern und Übertragungsketten unterbrechen.
-
-Art. 8
-
 Zusätzliche Massnahmen der Kantone
 
 1 Erhöht sich die Anzahl Personen, die nach Artikel 33 EpG identifiziert und be-
 
 nachrichtigt werden müssen, derart, dass diese Massnahme nicht praktikabel ist, so
-3
-
-818.101.26
-
-Krankheitsbekämpfung
-
 kann der Kanton für eine begrenzte Zeit vorsehen, dass die Anzahl Gäste, Besucherinnen und Besucher oder Teilnehmerinnen und Teilnehmer in Einrichtungen und
 Betrieben sowie an Veranstaltungen über die Vorgaben dieser Verordnung hinaus
 beschränkt wird.
@@ -249,27 +258,20 @@ Massnahmen, persönliche Schutzausrüstung) zu treffen, namentlich die Möglichk
 von Homeoffice, die physische Trennung, getrennte Teams oder das Tragen von
 Masken.
 
+4
+
+Covid-19-Verordnung besondere Lage
+
 Art. 11
+
+818.101.26
 
 Vollzug, Kontrollen und Mitwirkungspflichten
 
 1 In Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsge-
 
-setzes vom 13. März 19646 obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 19817 über die
+setzes vom 13. März 19647 obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 19818 über die
 Unfallversicherung.
-
-6
-7
-
-4
-
-SR 822.11
-SR 832.20
-
-Covid-19-Verordnung besondere Lage
-
-818.101.26
-
 2 Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten
 
 jederzeit unangemeldet Kontrollen durchführen.
@@ -285,6 +287,10 @@ Meldepflicht der Kantone betreffend die Kapazitäten in der
 Gesundheitsversorgung
 Art. 12
 Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Folgendes zu melden:
+
+7
+8
+
 a.
 
 Gesamtzahl und Auslastung der Spitalbetten;
@@ -311,6 +317,15 @@ f.
 
 maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von Covid-19-Patientinnen und -Patienten, die von ihren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
 
+SR 822.11
+SR 832.20
+
+5
+
+818.101.26
+
+Krankheitsbekämpfung
+
 6. Abschnitt: Strafbestimmungen
 Art. 13
 Mit Busse wird bestraft, wer:
@@ -324,19 +339,13 @@ b.
 eine nach Artikel 6 Absatz 1 verbotene Veranstaltung organisiert oder
 durchführt.
 
-5
-
-818.101.26
-
-Krankheitsbekämpfung
-
 7. Abschnitt: Schlussbestimmungen
 Art. 14
 
 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-...8
+...9
 Art. 15
 
 Inkrafttreten und Geltungsdauer
@@ -346,13 +355,20 @@ Inkrafttreten und Geltungsdauer
 00.00 Uhr in Kraft.
 2 Artikel 6 Absatz 4 und Artikel 14 Ziffer 2 treten am 20. Juni 2020 um 00.00 Uhr in
 Kraft.
-3 Artikel 6 Absatz 1 gilt bis zum 31. August 2020.
+3 ...10
+4 Die Artikel 6 Absatz 1 und 13 Buchstabe b gelten bis zum 30. September 2020.11
 
-8
+9
+10
+11
 
 6
 
 Die Änderungen können unter AS 2020 2213 konsultiert werden.
+Aufgehoben durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
+Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
+Eingefügt durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
+Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
 
 Covid-19-Verordnung besondere Lage
 
