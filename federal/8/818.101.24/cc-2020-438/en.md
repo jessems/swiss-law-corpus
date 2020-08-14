@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "en"
-version: "2020-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200808/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200808-en-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200815/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200815-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 3)
-of 19 June 2020 (Status as of 8 August 2020)
+of 19 June 2020 (Status as of 15 August 2020)
 
 The Swiss Federal Council,
 on the basis of Article 185 paragraph 3 of the Federal Constitution1,
@@ -737,13 +737,19 @@ Art. 29
 Commencement and term
 
 1 This Ordinance comes into force on 22 June 2020 at 00.00.
-2 Subject to paragraph 3, it applies until 13 September 2020.
-3 Article 27 applies until 31 August 2020.
+2 It applies until 13 September 2020.25
+3 ...26
 
 24
+25
+26
 
 [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213]
+Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
+Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
+Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
 
 11
 
@@ -751,13 +757,13 @@ Commencement and term
 
 Disease Control
 
-Annex 125
+Annex 127
 (Art. 3 para. 2)
 
 List of high-risk countries and regions
 All states outside the Schengen area, with the exception of:
 
-25
+27
 
 12
 
@@ -847,9 +853,9 @@ Amended by No I of the FDJP O of 5 August 2020, in force since 8 August 2020
 COVID-19 Ordinance 3
 
 818.101.24
-Annex 226
+Annex 228
 
-26
+28
 
 Rendered obsolete by the repeal of Art. 8 (see Art. 6 No 1 of the Covid-19 Ordinance on
 International Passenger Transport Measures of 2 July 2020; AS 2020 2737).
