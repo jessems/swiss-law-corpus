@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2020-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200808-fr-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200815-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures destinées à lutter contre le coronavirus
 de voyageurs
 (Ordonnance COVID-19 mesures dans le domaine
 du transport international de voyageurs)
-du 2 juillet 2020 (Etat le 8 août 2020)
+du 2 juillet 2020 (Etat le 15 août 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 3, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -90,7 +90,8 @@ dont l’activité est absolument nécessaire au maintien:
 1. des capacités du système de santé,
 2. de la sécurité et de l’ordre public,
 3. du fonctionnement des bénéficiaires institutionnels au sens de l’art. 2,
-al. 1, de la loi du 22 juin 2007 sur l’État hôte2;
+al. 1, de la loi du 22 juin 2007 sur l’État hôte2,
+4.3 des relations diplomatiques et consulaires de la Suisse;
 
 c.
 
@@ -124,36 +125,39 @@ d’autres dérogations à la quarantaine obligatoire ou accorder des allégemen
 
 4 L’al. 1 ne s’applique pas aux personnes qui présentent des symptômes du COVID19 à moins que les symptômes puissent être attribués à une autre cause.
 
+2
+3
+
+2
+
+RS 192.12
+Introduit par le ch. I de l’O du 12 août 2020 (Diplomates), en vigueur depuis le
+15 août 2020 (RO 2020 3549).
+
+O COVID-19 mesures dans le domaine
+du transport international de voyageurs
+
 Art. 5
+
+818.101.27
 
 Déclaration obligatoire pour les personnes entrant en Suisse
 
 Toute personne obligée de se mettre en quarantaine en vertu de la présente ordonnance doit communiquer son entrée en Suisse aux autorités cantonales compétentes
 dans un délai de 2 jours et suivre leurs instructions.
-2
-
-2
-
-RS 192.12
-
-O COVID-19 mesures dans le domaine
-du transport international de voyageurs
-
 Art. 6
-
-818.101.27
 
 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
-...3
+...4
 Art. 7
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 6 juillet 2020 à 0 h 00.
 
-3
+4
 
 Les mod. peuvent être consultées au RO 2020 2737.
 
@@ -163,7 +167,7 @@ Les mod. peuvent être consultées au RO 2020 2737.
 
 Lutte contre les maladies
 
-Annexe4
+Annexe5
 (art. 3, al. 2)
 
 Liste des États et zones présentant un risque élevé d’infection
@@ -195,7 +199,7 @@ Kazakhstan
 Kirghizistan
 Kosovo
 Koweït
-4
+5
 
 4
 

@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200808-it-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 2020 (Stato 8 agosto 2020)
+del 2 luglio 2020 (Stato 15 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -90,7 +90,8 @@ b.
 svolgono un’attività assolutamente necessaria per mantenere:
 1. il funzionamento del settore sanitario,
 2. l’ordine e la sicurezza pubblici,
-3. il funzionamento dei beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 20072 sullo Stato ospite;
+3. il funzionamento dei beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 20072 sullo Stato ospite,
+4.3 le relazioni diplomatiche e consolari della Svizzera;
 
 c.
 
@@ -121,38 +122,40 @@ all’obbligo di quarantena o concedere agevolazioni.
 4 Il capoverso 1 non si applica alle persone che presentano sintomi da COVID-19, a
 meno che i sintomi non siano riconducibili ad altra causa.
 
+2
+3
+
+2
+
+RS 192.12
+Introdotto dal n. I dell’O del 12 ago. 2020 (Diplomatici), in vigore dal 15 ago. 2020
+(RU 2020 3549).
+
+Ordinanza COVID-19 provvedimenti nel settore del traffico
+internazionale viaggiatori
+
 Art. 5
+
+818.101.27
 
 Obbligo di notifica per le persone in entrata
 
 1 Chi è tenuto a mettersi in quarantena secondo questa ordinanza deve notificare
 
 la sua entrata entro due giorni all’autorità cantonale competente e seguirne le istruzioni.
-
-2
-
-2
-
-RS 192.12
-
-Ordinanza COVID-19 provvedimenti nel settore del traffico
-internazionale viaggiatori
-
 Art. 6
-
-818.101.27
 
 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
-...3
+...4
 Art. 7
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 6 luglio 2020 alle ore 00.00.
 
-3
+4
 
 Le mod. possono essere consultate alla RU 2020 2737.
 
@@ -162,7 +165,7 @@ Le mod. possono essere consultate alla RU 2020 2737.
 
 Lotta contro le malattie
 
-Allegato4
+Allegato5
 (art. 3 cpv. 2)
 
 Elenco degli Stati e delle regioni con rischio elevato di contagio
@@ -194,7 +197,7 @@ Kuwait
 Lussemburgo
 Macedonia del Nord
 Maldive
-4
+5
 
 4
 
