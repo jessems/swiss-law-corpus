@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200808-it-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 8 agosto 2020)
+del 19 giugno 2020 (Stato 15 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -509,29 +509,29 @@ DPI (ODPI) se il loro impiego per prevenire e combattere il coronavirus in Svizz
 è nell’interesse della salute pubblica oppure della sicurezza o della salute dei pazienti.
 2 Sono ammesse deroghe secondo il capoverso 1 se è garantito un livello di sicurezza adeguato conformemente ai requisiti legali previsti dall’ODPI e se la fabbricazione avviene secondo:
 
+a.
+
 14
 15
 
 8
 
-a.
-
 una norma europea armonizzata con procedura di valutazione della conformità in corso;
-
-b.
-
-una norma menzionata nelle direttive dell’OMS; o
 
 RS 812.213
 RS 930.115
 
 Ordinanza 3 COVID-19
 
+b.
+
+una norma menzionata nelle direttive dell’OMS; o
+
 c.
 
-818.101.24
-
 un’altra norma non europea o un’altra soluzione tecnica.
+
+818.101.24
 
 3 Gli organi di controllo che, secondo l’articolo 3 dell’ordinanza del DEFR del
 
@@ -628,8 +628,7 @@ centri di test gestiti dal Cantone o su suo incarico.
 5 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201420 sulla
 
 vigilanza sull’assicurazione malattie (LVAMal) e l’assicurazione militare sono
-debitrici nei confronti dei fornitori di prestazioni secondo il capoverso 4 della rimunerazione della prestazione secondo il sistema del terzo pagante ai sensi
-dell’articolo 42 capoverso 2 LAMal.
+debitrici nei confronti dei fornitori di prestazioni secondo il capoverso 4 della rimunerazione della prestazione secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal.
 6 Per le prestazioni di cui i capoversi 1–3 non è dovuta nessuna partecipazione ai
 
 costi secondo l’articolo 64 LAMal.
@@ -707,13 +706,6 @@ Art. 28
 Abrogazione di un altro atto normativo
 
 L’ordinanza 2 COVID-19 del 13 marzo 202024 è abrogata.
-Art. 29
-
-Entrata in vigore e durata di validità
-
-1 La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
-2 Fatto salvo il capoverso 3, si applica fino al 13 settembre 2020.
-3 L’articolo 27 si applica fino al 31 agosto 2020.
 
 23
 24
@@ -725,18 +717,36 @@ RS 832.10
 11
 
 818.101.24
+Art. 29
 
 Lotta contro le malattie
 
-Allegato 125
+Entrata in vigore e durata di validità
+
+1 La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
+2 Si applica fino al 13 settembre 2020.25
+3 ...26
+
+25
+26
+
+12
+
+Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli
+aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
+Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
+grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+
+Ordinanza 3 COVID-19
+
+818.101.24
+Allegato 127
 (art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
 Tutti gli Stati al di fuori dello spazio Schengen, tranne:
 
-25
-
-12
+27
 
 –
 
@@ -821,33 +831,35 @@ Uruguay
 Nuovo testo giusta il n. I dell’O del DFGP del 5 ago. 2020, in vigore dall’8 ago. 2020
 (RU 2020 3507).
 
-Ordinanza 3 COVID-19
-
-818.101.24
-Allegato 226
-
-26
-
-Privo di oggetto a seguito dell’abrogazione dell’art. 8 (art. 6 n. 1 dell’O del 2 giu. 2020
-sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico
-internazionale viaggiatori; RU 2020 2737).
-
 13
 
 818.101.24
 
 Lotta contro le malattie
 
+Allegato 228
+
+28
+
+14
+
+Privo di oggetto a seguito dell’abrogazione dell’art. 8 (art. 6 n. 1 dell’O del 2 giu. 2020
+sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico
+internazionale viaggiatori; RU 2020 2737).
+
+Ordinanza 3 COVID-19
+
+818.101.24
 Allegato 3
 (art. 9 cpv. 3)
 
 Restrizioni del traffico transfrontaliero delle persone
 
-14
+15
 
 818.101.24
 
-Ordinanza 3 COVID-19
+Lotta contro le malattie
 
 Allegato 4
 (art. 11 cpv. 1, 19 cpv. 1, 21 cpv. 2, 24 cpv. 1 e 3)
@@ -884,11 +896,11 @@ elencati
 26. Meropenem
 27. Imipenem/Cilastatina
 28. Cefuroxima
-15
+16
+
+Ordinanza 3 COVID-19
 
 818.101.24
-
-Lotta contro le malattie
 
 29. Ceftriaxone
 30. Amikacina
@@ -919,11 +931,12 @@ Lotta contro le malattie
 9. Articoli d’igiene per la medicina intensiva (p. es. traverse assorbenti, pannolini
 per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaringeo)
 
-16
-
-Ordinanza 3 COVID-19
+17
 
 818.101.24
+
+Lotta contro le malattie
+
 Allegato 5
 (art. 21 cpv. 1 e 3, 22 cpv. 1)
 
@@ -933,10 +946,4 @@ Elenco dei principi attivi per il trattamento della COVID-19
 3. Remdesivir
 4. Tocilizumab somm. intravenosa in mg
 
-17
-
-818.101.24
-
 18
-
-Lotta contro le malattie
