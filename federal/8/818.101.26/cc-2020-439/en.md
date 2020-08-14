@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "en"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200706/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200706-en-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200815/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200815-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Ordinance
 on Measures during the Special Situation
 to combat the COVID-19 Epidemic
 (COVID-19 Ordinance Special Situation)
-of 19 June 2020 (Status as of 6 July 2020)
+of 19 June 2020 (Status as of 15 August 2020)
 
 The Swiss Federal Council,
 on the basis of Article 6 paragraph 2 letters a and b of the Epidemics Act
@@ -75,24 +75,31 @@ Disease Control
 
 Persons travelling on public transport
 
-1 Persons travelling on public transport vehicles, such as trains, trams, buses, ships
+1 Persons travelling on public transport vehicles, such as trains, trams, buses, ships,
 
-and cableways, must wear a face mask. The following persons are exempted from
-this requirement:
+aircraft and cableways, must wear a face mask. The following persons are exempted
+from this requirement:
 a.
 
 children under the age of 12;
 
 b.
 
-persons who are unable to wear face masks for compelling reasons, in particular medical reasons.
+persons who can prove that they are unable to wear face masks for compelling reasons, in particular medical reasons.
 
-2 Public transport vehicles under paragraph 1 are vehicles operated by companies
+2 Public transport vehicles under paragraph 1 are:
 
-with a concession under Article 6 or a licence under Article 8 of the Passenger
-Transport Act of 20 March 20095. Exempted therefrom are ski lifts and chair lifts, in
-the case of which the measures apply that the operator sets out in its precautionary
-measures plan.
+a.
+
+vehicles operated by companies with a concession under Article 6 or a licence under Article 8 of the Passenger Transport Act of 20 March 20095;
+exempted therefrom are ski lifts and chair lifts, in the case of which the
+measures apply that the operator sets out in its precautionary measures plan.
+
+b.
+
+Aircraft operated by companies holding an operating licence in accordance
+with Articles 27 or 29 of the Civil Aviation Act of 21 December 19486 that
+are used for scheduled or charter flights.
 
 Section 3
 Measures relating to Publicly Accessible Establishments, Businesses
@@ -105,6 +112,7 @@ Precautionary measures plan
 
 tion and training institutions, and organisers of events must draw up and implement
 a precautionary measures plan.
+
 2 The precautionary measures plan must meet the following requirements:
 
 a.
@@ -122,26 +130,29 @@ If, because of the nature of the activity or the on-site conditions or for opera
 3 The requirements of paragraph 2 are specified in more detail in the Annex. The
 
 Federal Department of Home Affairs (FDHA) shall update these requirements in
-consultation with the Federal Department of Economic Affairs, Education and
-Research (EAER) in line with the latest scientific advice.
-
-4 A person must be designated in the precautionary measures plan as responsible for
-
-implementing the plan and as the contact for the competent authorities.
-
 4
+
 5
+6
 
 2
 
-Inserted by No I of the O of 2 July 2020, in force since 6 July 2020 (AS 2020 2735).
+Inserted by No I of the O of 2 July 2020 (AS 2020 2735). Amended by No I of the O of
+12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since
+15 Aug. 2020 (AS 2020 3547).
 SR 745.1
+SR 748.0
 
 COVID-19 Ordinance Special Situation
 
-Art. 5
-
 818.101.26
+
+consultation with the Federal Department of Economic Affairs, Education and
+Research (EAER) in line with the latest scientific advice.
+4 A person must be designated in the precautionary measures plan as responsible for
+
+implementing the plan and as the contact for the competent authorities.
+Art. 5
 
 Recording contact details
 
@@ -151,12 +162,10 @@ concerned must be informed about the recording and its purpose. If the contact
 details are already known, as in the case of education and training institutions or
 private events, the persons concerned must be informed that their details may be
 used for this purpose.
-
 2 The contact details must on request be passed on to the competent authority or
 
 organisation in the canton in accordance with Article 33 EpidA for the purpose of
 identifying and notifying persons who may have been infected.
-
 3 The contact details recorded may not be used for any other purposes, must be
 
 retained for 14 days after the persons concerned participated in the event or visited
@@ -168,17 +177,18 @@ Special provisions for events
 1 Large-scale events with over 1000 persons in attendance or over 1000 participants
 
 are prohibited.
+
 2 If contact details are recorded in accordance with Article 4 paragraph 2 letter b at
 
 events with over 300 persons in attendance, the venue must be divided into standing
 or seated sectors that accommodate a maximum of 300 persons.
+
 3 For private events, in particular family events, that are not held in publicly accessi-
 
 ble establishments or businesses and whose participants are known to the organisers,
 only Article 3 applies. If the required distance cannot be kept and protective
 measures cannot be taken, the organisers shall be subject to the obligation to pass on
 the contact details of the persons present in accordance with Article 5 paragraph 2.
-
 4 For political and civil society demonstrations only the following applies:
 
 a.
@@ -205,8 +215,12 @@ b.
 
 the organiser or operator submits a precautionary measures plan under Article 4 that includes specific measures to prevent the spread of the coronavirus
 (COVID-19) and to break transmission chains.
+3
 
+818.101.26
 Art. 8
+
+Disease Control
 
 Additional measures by the cantons
 
@@ -214,14 +228,9 @@ Additional measures by the cantons
 
 EpidA increases to the extent that this measure is not practicable, the canton may for
 a limited time introduce restrictions that exceed the requirements of this Ordinance
-3
-
-818.101.26
-
-Disease Control
-
 on the number of guests, persons in attendance or participants in establishments and
 businesses and at events.
+
 2 If a high number of infections occur or are imminent in a localised area, the canton
 
 may introduce regionally applicable measures for a limited time under Article 40
@@ -266,15 +275,11 @@ Implementation, inspections and obligations to cooperate
 
 1 Pursuant to the health protection provisions in Article 6 of the Employment Act of
 
-13 March 19646, the authorities implementing the Employment Act and the Federal
-Act of 20 March 19817 on Accident Insurance are responsible for implementing
+13 March 19647, the authorities implementing the Employment Act and the Federal
+Act of 20 March 19818 on Accident Insurance are responsible for implementing
 Article 10.
-2 The responsible implementing authorities may conduct inspections of businesses
-
-and locations at any time without prior notice.
-
-6
 7
+8
 
 4
 
@@ -285,6 +290,9 @@ COVID-19 Ordinance Special Situation
 
 818.101.26
 
+2 The responsible implementing authorities may conduct inspections of businesses
+
+and locations at any time without prior notice.
 3 Employers must allow the responsible implementing authorities access to their
 
 premises and locations.
@@ -357,7 +365,7 @@ Art. 14
 Amendment of other legislation
 
 The following Ordinances are amended as follows:
-...8
+...9
 Art. 15
 
 Commencement and duration
@@ -368,13 +376,20 @@ Commencement and duration
 2 Article 6 paragraph 4 and Article 14 number 2 come into force on 20 June 2020 at
 
 00.00.
-3 Article 6 paragraph 1 applies until the 31 August 2020.
+3 ...10
+4 Article 6 paragraph 1 and 13 letter b apply until 30 September 2020.11
 
-8
+9
+10
+11
 
 6
 
 The amendments may be consulted under AS 2020 2213.
+Repealed by No I of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
+Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+Inserted by No I of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
+Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
 
 818.101.26
 

@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200706-it-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sui provvedimenti per combattere l’epidemia di COVID-19
 nella situazione particolare
 (Ordinanza COVID-19 situazione particolare)
-del 19 giugno 2020 (Stato 6 luglio 2020)
+del 19 giugno 2020 (Stato 15 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 2 lettere a e b della legge del 28 settembre 20121
@@ -65,9 +65,9 @@ Lotta contro le malattie
 
 Viaggiatori sui trasporti pubblici
 
-1 Chi viaggia sui veicoli del trasporto pubblico come treni, tranvie, autobus, battelli e
+1 Chi viaggia sui veicoli del trasporto pubblico come treni, tranvie, autobus, battelli,
 
-impianti a fune deve portare una mascherina facciale. Sono esentati da
+aeromobili e impianti a fune deve portare una mascherina facciale. Sono esentati da
 quest’obbligo:
 a.
 
@@ -75,14 +75,21 @@ i bambini fino al compimento dei 12 anni;
 
 b.
 
-le persone che per motivi particolari, segnatamente di natura medica, non
-possono portare mascherine facciali.
+le persone che possono dimostrare che per motivi particolari, segnatamente
+di natura medica, non possono portare mascherine facciali.
 
-2 Per veicoli del trasporto pubblico di cui al capoverso 1 s’intendono i veicoli di
-imprese titolari di una concessione secondo l’articolo 6 o di un’autorizzazione
-secondo l’articolo 8 della legge del 20 marzo 20095 sul trasporto di viaggiatori. Sono
-escluse le sciovie e le seggiovie; a queste si applicano i provvedimenti stabiliti dal
-gestore nel piano di protezione.
+2 Per veicoli del trasporto pubblico di cui al capoverso 1 s’intendono:
+
+a.
+
+i veicoli di imprese titolari di una concessione secondo l’articolo 6 o di
+un’autorizzazione secondo l’articolo 8 della legge del 20 marzo 20095 sul
+trasporto di viaggiatori, escluse le sciovie e le seggiovie; a queste si applicano i provvedimenti stabiliti dal gestore nel piano di protezione;
+
+b.
+
+aeromobili di imprese titolari di un’autorizzazione di esercizio secondo
+l’articolo 27 o 29 della legge federale del 21 dicembre 19486 sulla navigazione aerea, utilizzati nel traffico di linea o charter.
 
 Sezione 3:
 Provvedimenti concernenti le strutture accessibili al pubblico e le
@@ -111,26 +118,31 @@ l’articolo 5.
 3 Le prescrizioni di cui al capoverso 2 sono precisate nell’allegato. Il Dipartimento
 
 federale dell’interno (DFI) le aggiorna d’intesa con il Dipartimento federale
+
+4
+
+5
+6
+
+2
+
+Introdotto dal n. I dell’O del 2 lug. 2020 (RU 2020 2735). Nuovo testo giusta il n. I dell’O
+del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in
+vigore dal 15 ago. 2020 (RU 2020 3547).
+RS 745.1
+RS 748.0
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
 dell’economia, della formazione e della ricerca (DEFR) in base allo stato attuale
 della scienza.
 4 Nel
 
 piano di protezione deve essere designata una persona responsabile
 dell’attuazione del piano e dei contatti con le autorità competenti.
-
-4
-5
-
-2
-
-Introdotto dal n. I dell’O del 2 lug. 2020, in vigore dal 6 lug. 2020 (RU 2020 2735).
-RS 745.1
-
-Ordinanza COVID-19 situazione particolare
-
 Art. 5
-
-818.101.26
 
 Registrazione dei dati di contatto
 
@@ -178,6 +190,13 @@ Art. 7
 Agevolazioni da parte dei Cantoni
 
 L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2-4 e agli articoli 5 e 6 se:
+
+3
+
+818.101.26
+
+Lotta contro le malattie
+
 a.
 
 lo impongono interessi pubblici preponderanti; e
@@ -187,12 +206,7 @@ b.
 l’organizzatore o il gestore presentano un piano di protezione secondo
 l’articolo 4, che comprenda provvedimenti specifici per impedire la diffusione del coronavirus (COVID-19) e interrompere le catene di trasmissione.
 
-3
-
-818.101.26
 Art. 8
-
-Lotta contro le malattie
 
 Provvedimenti supplementari dei Cantoni
 
@@ -221,10 +235,8 @@ b.
 concedere alle autorità cantonali competenti l’accesso alle strutture e alle
 manifestazioni.
 
-2 Se constatano che non è disponibile o non è rispettato un piano di protezione
-
-adeguato, le autorità cantonali competenti prendono opportuni provvedimenti.
-Possono chiudere singole strutture oppure vietare o disperdere singole manifestazioni.
+2 Se constatano che non è disponibile o non è rispettato un piano di protezione adeguato, le autorità cantonali competenti prendono opportuni provvedimenti. Possono
+chiudere singole strutture oppure vietare o disperdere singole manifestazioni.
 
 Sezione 4: Provvedimenti di protezione dei lavoratori
 Art. 10
@@ -240,27 +252,21 @@ provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure
 organizzative, misure di protezione individuale), segnatamente la possibilità di
 lavorare da casa, la separazione fisica, squadre separate o l’uso di mascherine.
 
+4
+
+Ordinanza COVID-19 situazione particolare
+
 Art. 11
+
+818.101.26
 
 Esecuzione, controlli e obblighi di collaborazione
 
 1 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
 
-della legge del 13 marzo 19646 sul lavoro, l’esecuzione dell’articolo 10 compete alle
+della legge del 13 marzo 19647 sul lavoro, l’esecuzione dell’articolo 10 compete alle
 autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
-19817 sull’assicurazione contro gli infortuni.
-6
-7
-
-4
-
-RS 822.11
-RS 832.20
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
+19818 sull’assicurazione contro gli infortuni.
 2 Le autorità esecutive
 
 competenti possono effettuare in ogni momento e senza
@@ -278,13 +284,18 @@ Obbligo dei Cantoni di notificare le capacità nell’assistenza sanitaria
 Art. 12
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
+
+7
+8
+
 a.
 
 numero totale e occupazione dei posti letto ospedalieri;
 
 b.
 
-numero totale e occupazione dei posti letto ospedalieri destinati al trattamento dei malati di COVID-19, nonché numero dei degenti malati di COVID19;
+numero totale e occupazione dei posti letto ospedalieri destinati al trattamento dei malati di COVID-19, nonché numero dei degenti malati di
+COVID-19;
 
 c.
 
@@ -306,6 +317,15 @@ capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
+RS 822.11
+RS 832.20
+
+5
+
+818.101.26
+
+Lotta contro le malattie
+
 Sezione 6: Disposizioni penali
 Art. 13
 È punito con la multa chi:
@@ -317,18 +337,12 @@ b.
 
 organizza o svolge una manifestazione vietata secondo l’articolo 6 capoverso 1.
 
-5
-
-818.101.26
-
-Lotta contro le malattie
-
 Sezione 7: Disposizioni finali
 Art. 14
 
 Modifica di altri atti normativi
 
-...8
+...9
 Art. 15
 
 Entrata in vigore e durata di validità
@@ -339,13 +353,20 @@ alle ore 00.00.
 2 L’articolo 6 capoverso 4 e l’articolo 14 numero 2 entrano in vigore il 20 giugno
 
 2020 alle ore 00.00.
-3 L’articolo 6 capoverso 1 si applica fino al 31 agosto 2020.
+3 ...10
+4 Gli articoli 6 capoverso 1 e 13 lettera b si applicano fino al 30 settembre 2020.11
 
-8
+9
+10
+11
 
 6
 
 Le mod. possono essere consultate alla RU 2020 2213.
+Abrogato dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
+grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+Introdotto dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
+grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
 
 818.101.26
 

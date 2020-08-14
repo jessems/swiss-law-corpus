@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200706-fr-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200815-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière
 (Ordonnance COVID-19 situation particulière)
-du 19 juin 2020 (Etat le 6 juillet 2020)
+du 19 juin 2020 (Etat le 15 août 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 6, al. 2, let. a et b, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -66,30 +66,34 @@ comment nous protéger
 1
 
 818.101.26
-Art. 3a4
 
 Lutte contre les maladies
 
-Voyageurs dans les transports publics
-
+Art. 3a4 Voyageurs dans les transports publics
 1 Les voyageurs dans les véhicules de transports publics comme les trains, les trams,
 
-les bus, les bateaux et les remontées mécaniques doivent porter un masque facial.
-Sont exemptés de cette obligation:
+les bus, les bateaux, les aéronefs et les remontées mécaniques doivent porter un
+masque facial. Sont exemptés:
 a.
 
-les enfants avant leur douzième anniversaire;
+les enfants de moins de 12 ans;
 
 b.
 
-les personnes qui ne peuvent pas porter de masque facial pour des raisons
-particulières, notamment médicales.
+les personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales.
 
-2 Sont réputés véhicules de transports publics au sens de l’al. 1 les véhicules des
+2 Sont réputés véhicules de transports publics au sens de l’al. 1:
 
-entreprises titulaires d’une concession au sens de l’art. 6 ou d’une autorisation au
-sens de l’art. 8 de la loi du 20 mars 2009 sur le transport de voyageurs5. Font exception les téléskis et les télésièges; pour ceux-ci, les mesures définies par l’exploitant
-dans le plan de protection s’appliquent.
+a.
+
+les véhicules des entreprises titulaires d’une concession au sens de l’art. 6 ou
+d’une autorisation au sens de l’art. 8 de la loi du 20 mars 2009 sur le transport de voyageurs5; font exception les téléskis et les télésièges; pour ceux-ci,
+les mesures définies par l’exploitant dans le plan de protection s’appliquent;
+
+b.
+
+les aéronefs d’entreprises titulaires d’une autorisation d’exploitation conformément à l’art. 27 ou 29 de la loi fédérale du 21 décembre 1948 sur
+l’aviation6, utilisés pour le trafic de lignes ou charter.
 
 Section 3
 Mesures visant les installations, les établissements et les manifestations
@@ -119,26 +123,28 @@ prendre des mesures de protection pendant un certain temps, il doit être prévu
 3 Les prescriptions visées à l’al. 2 sont détaillées en annexe. En accord avec le
 
 Département fédéral de l’économie, de la formation et de la recherche (DEFR), le
+4
+
+5
+6
+
+2
+
+Introduit par le ch. I de l’O du 2 juil. 2020 (RO 2020 2735). Nouvelle teneur selon le ch. I
+de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
+SR 745.1
+RS 748.0
+
+O COVID-19 situation particulière
+
+818.101.26
+
 Département fédéral de l’intérieur (DFI) met à jour l’annexe en fonction de l’état
 actuel des connaissances scientifiques.
 4 Le plan de protection désigne une personne responsable de la mise en œuvre du
 
 plan et des contacts avec les autorités compétentes.
-
-4
-5
-
-2
-
-Introduit par le ch. I de l’O du 2 juil. 2020, en vigueur depuis le 6 juil. 2020
-(RO 2020 2735).
-RS 745.1
-
-O COVID-19 situation particulière
-
 Art. 5
-
-818.101.26
 
 Collecte des coordonnées
 
@@ -183,8 +189,8 @@ b.
 les participants doivent porter un masque facial.
 
 5 S’agissant des manifestations comptant 30 personnes ou moins, seul l’art. 3 est
-
 applicable.
+
 Art. 7
 
 Allégements accordés par les cantons
@@ -194,19 +200,18 @@ prescriptions énoncées aux art. 4, al. 2 à 4, 5 et 6 si:
 a.
 
 des intérêts publics prépondérants l’exigent, et
+3
 
+818.101.26
 b.
+
+Lutte contre les maladies
 
 l’organisateur ou l’exploitant présente un plan de protection au sens de
 l’art. 4 qui prévoit des mesures spécifiques pour empêcher la propagation du
 coronavirus (COVID-19) et interrompre les chaînes de transmission.
 
-3
-
-818.101.26
 Art. 8
-
-Lutte contre les maladies
 
 Mesures supplémentaires des cantons
 
@@ -261,21 +266,18 @@ Exécution, contrôles et obligations de collaborer
 
 1 En application des dispositions relatives à la protection de la santé fixées à l’art. 6
 
-de la loi du 13 mars 1964 sur le travail6, l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents7.
-
-6
-7
+de la loi du 13 mars 1964 sur le travail7, l’exécution de l’art. 10 incombe aux autori7
 
 4
 
 RS 822.11
-RS 832.20
 
 O COVID-19 situation particulière
 
 818.101.26
 
+tés d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
+l’assurance-accidents8.
 2 Les autorités d’exécution peuvent en tout temps effectuer des contrôles sans préa-
 
 vis dans les établissements et dans des lieux.
@@ -328,6 +330,8 @@ Dispositions pénales
 Art. 13
 1 Est puni de l’amende, quiconque:
 
+8
+
 a.
 
 en tant qu’exploitant ou qu’organisateur, enfreint intentionnellement les
@@ -336,6 +340,8 @@ obligations visées à l’art. 4, al. 1 et 2, ou à l’art. 6, al. 2 et 3;
 b.
 
 organise ou effectue une manifestation interdite visée à l’art. 6, al. 1.
+
+RS 832.20
 
 5
 
@@ -352,7 +358,7 @@ Art. 14
 Modification d’autres actes
 
 Les ordonnances suivantes sont modifiées comme suit:
-...8
+...9
 Art. 15
 
 Entrée en vigueur et durée de validité
@@ -361,13 +367,19 @@ Entrée en vigueur et durée de validité
 
 l’al. 2.
 2 Les art. 6, al. 4, et 14, ch. 2, entrent en vigueur le 20 juin 2020 à 0 h 00.
-3 L’art. 6, al. 1, a effet jusqu’au 31 août 2020.
+3 ...10
+4 Les art. 6, al. 1, et 13, let. b, ont effet jusqu’au 30 septembre 2020.11
 
-8
+9
+10
+11
 
 6
 
 Les mod. peuvent être consultées au RO 2020 2213.
+Abrogé par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs;
+grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
+Introduit par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
 
 O COVID-19 situation particulière
 
