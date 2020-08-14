@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Ordonnance de l'OFAG du 29 novembre 2019 sur les mesures phytosanitaires pour l'agriculture et l'horticulture productrice (OMP-OFAG)"
 short: "OMP-OFAG"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200601-fr-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200815-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG
 sur les mesures phytosanitaires pour l’agriculture et
 l’horticulture productrice
 (OMP-OFAG)
-du 29 novembre 2019 (Etat le 1er juin 2020)
+du 29 novembre 2019 (Etat le 15 août 2020)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 3, let. b, 22, 23, 31, al. 1, 32 et 36 de l’ordonnance du 31 octobre 2018
@@ -65,15 +65,15 @@ RS 916.201
 1
 
 916.202.1
-Art. 5
+Art. 54
 
 Production agricole
 
-Interdiction d’importer à titre de précaution
+Interdiction d’importer à titre de précaution les marchandises
+présentant un risque phytosanitaire élevé
 
-L’importation des marchandises indiquées à l’annexe 1 du règlement d’exécution
-(UE) 2018/20194 est interdite en provenance de certains pays tiers par mesure de
-précaution en raison d’un risque phytosanitaire élevé.
+Les marchandises en provenance de certains pays tiers pour lesquelles une interdiction d’importer à titre de précaution s’applique en raison d’un risque phytosanitaire
+élevé sont énumérées à l’annexe 5.
 Art. 6
 
 Abrogation d’un autre acte
@@ -87,15 +87,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2020.
 
 4
-
 5
 
 2
 
-Règlement d’exécution (UE) 2018/2019 de la Commission du 18 décembre 2018 établissant une liste provisoire de végétaux, produits végétaux ou autres objets à haut risque, au
-sens de l’art. 42 du règlement (UE) 2016/2031 et une liste des végétaux pour lesquels un
-certificat phytosanitaire n’est pas exigé pour l’introduction sur le territoire de l’Union, au
-sens de l’art. 73 dudit règlement, JO L 323 du 19.12.2018, p. 10.
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 10 juil. 2020, en vigueur depuis le
+15 août 2020 (RO 2020 3371).
 RO 2017 7587, 2018 847 ch. II 2383, 2019 1819
 
 Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
@@ -103,7 +100,7 @@ O de l’OFAG
 
 916.202.1
 
-Annexe 1
+Annexe 16
 (art. 1)
 
 Correspondances terminologiques et droit applicable
@@ -123,6 +120,16 @@ Commission européenne / Commission
 États membres
 Importation dans l’Union / la Communauté
 Zone contaminée
+b. Expressions en allemand
+Europäische Gemeinschaft /
+Gemeinschaft
+Europäische Union / Union
+Europäische Kommission / Kommission
+Mitgliedstaaten
+Einfuhr in das Gebiet der Union /
+Gemeinschaft
+Befallszone
+Ausrottung
 
 Suisse
 
@@ -132,24 +139,16 @@ Service phytosanitaire fédéral (SPF)
 Cantons
 Importation en provenance d’un État tiers
 Foyer de contamination
-
-b. Expressions en allemand
-Europäische Gemeinschaft / GeSchweiz
-meinschaft
-Europäische Union / Union
 Schweiz
-Europäische Kommission / Kommis- Eidgenössischer Pflanzenschutzdienst
-sion
+Schweiz
+Eidgenössischer Pflanzenschutzdienst
 (EPSD)
-Mitgliedstaaten
 Kantone
-Einfuhr in das Gebiet der Union / Ge- Einfuhr aus einem Drittstaat in die
-meinschaft
+Einfuhr aus einem Drittstaat in die
 Schweiz
-Befallszone
 Befallsherd
-Ausrottung
 Tilgung
+
 c. Expressions en italien
 Comunità europea / Comunità
 Svizzera
@@ -163,6 +162,11 @@ Importazione in Svizzera da Stati terzi
 dell’Unione / della Comunità
 Zona infestata
 Focolaio d’infestazione
+
+6
+
+Mise à jour par le ch. II al. 1 de l’O de l’OFAG du 10 juil. 2020, en vigueur depuis le
+15 août 2020 (RO 2020 3371).
 
 3
 
@@ -180,20 +184,17 @@ Union européenne
 
 Suisse
 
+Art. 33, 43 et 65 à 70 OSaVé
 Art. 7 et 12 de la Directive 77/93/CEE
-Art. 33, 43, et 65 à 70 OSaVé
 du Conseil, du 21 décembre 1976, concernant les mesures de protection contre
 l’introduction dans la Communauté
 d’organismes nuisibles aux végétaux ou
 aux produits végétaux et contre leur
 propagation à l’intérieur de la Communauté, JO L 26 du 31.1.1977, p. 20.
 Directive 92/90/CEE de la Commission, Art. 76 à 82 OSaVé
-du 3 novembre 1992, établissant certaines
-obligations auxquelles sont soumis les
-producteurs et importateurs de végétaux,
-produits végétaux ou autres objets ainsi
-que les modalités de leur immatriculation,
-JO L 344 du 26.11.1992, p. 38.
+du 3 novembre 1992, établissant certaines obligations auxquelles sont soumis
+les producteurs et importateurs de végétaux, produits végétaux ou autres objets
+ainsi que les modalités de leur immatriculation, JO L 344 du 26.11.1992, p. 38.
 Directive 92/105/CEE de la CommisArt. 83 à 88 OSaVé
 sion, du 3 décembre 1992, établissant
 une certaine normalisation des passeports
@@ -203,8 +204,8 @@ la Communauté et fixant les modalités
 relatives à la délivrance de tels passeports
 phytosanitaires, ainsi que les conditions
 et modalités de leur remplacement,
-JO L 4 du 8.1.1993, p. 22
-Directive 93/50/CEE de la Commission, Annexe 12, ch. 14 OSaVé-DEFRDETEC6
+JO L 4 du 8.1.1993, p. 22.
+Directive 93/50/CEE de la Commission, Annexe 12, ch. 14, OSaVé-DEFRDETEC7
 du 24 juin 1993, déterminant certains
 végétaux non énumérés à l’annexe V
 partie A de la directive 77/93/CEE du
@@ -214,7 +215,7 @@ végétaux, doivent être inscrits sur un
 registre officiel, JO L 205 du 17.8.1993,
 p. 22.
 
-6
+7
 
 4
 
@@ -238,8 +239,6 @@ végétaux ou aux produits végétaux et
 contre leur propagation à l’intérieur de la
 Communauté, JO L 169 du 10.7.2000,
 p. 1.
-Art. 4, al. 1
-Art. 7, al. 1, OSaVé
 Art. 13, al. 1
 Art. 7, al. 2 et 3, OSaVé-DEFR-DETEC
 Art. 13a, al. 1
@@ -249,33 +248,38 @@ Art. 43, al. 2 à 4, et 64, al. 1, OSaVé
 Art. 13c, al. 8
 Art. VI, al. 2, let. e, de la Convention
 internationale du 6 décembre 1951 sur la
-protection des végétaux7
-Art. 16, al. 1
+protection des végétaux8
+Règlement (UE) 2016/2013 du ParleOSaVé
+ment européen et du Conseil du
+26 octobre 2016 relatif aux mesures de
+protection contre les organismes nuisibles
+aux végétaux, modifiant les règlements du
+Parlement européen et du Conseil (UE)
+no 228/2013, (UE) no 652/2014 et (UE)
+no 1143/2014 et abrogeant les directives
+du Conseil 69/464/CEE, 74/647/CEE,
+93/85/CEE, 98/57/CE, 2000/29/CE,
+2006/91/CE et 2007/33/CE, JO L 317
+du 23.11.2016, p. 4.
+Art. 9, al 1 et 2
 Art. 104, al. 1 et 2, let. a, OSaVé
-Art. 16, al. 2
-Art. 23, et 104, al. 2, let. a, OSaVé
-Annexe I
-Annexe 1 OSaVé-DEFR-DETEC
-Annexe II
-Annexe 3 OSaVé-DEFR-DETEC
-Annexe III
-Annexe 5 OSaVé-DEFR-DETEC
-Annexe IV
-Annexe 4 et 7 OSaVé-DEFR-DETEC
-Annexe V
-Annexe 6 OSaVé-DEFR-DETEC
-Directive 2004/103/CE de la CommisArt. 47, al. 2, OSaVé
-sion du 7 octobre 2004 relative aux contrôles d’identité et aux contrôles sanitaires
-des végétaux, produits végétaux et autres
-objets inscrits à l’annexe V, partie B, de
-la directive 2000/29/CE du Conseil, qui
-peuvent être effectués dans un autre lieu
-que le point d’entrée dans la Communauté
-ou dans un endroit situé à proximité, et
-établissant les conditions régissant ces
-contrôles, JO L 313 du 12.10.2004, p. 16.
-
-7
+Art. 13
+Art. 104, al. 2, let. a, OSaVé
+Art. 29
+Art. 23 OSaVé
+Art. 40, al 1
+Art. 7, al. 1, OSaVé
+Règlement d’exécution (UE) 2019/2072 OSaVé-DEFR-DETEC
+de la Commission du 28 novembre 2019
+établissant des conditions uniformes pour
+la mise en œuvre du règlement (UE)
+2016/2031 du Parlement européen et du
+Conseil, en ce qui concerne les mesures
+de protection contre les organismes nuisibles aux végétaux, abrogeant le règlement (CE) no 690/2008 de la Commission
+et modifiant le règlement d’exécution
+(UE) 2018/2019 de la Commission,
+JO L 319 du 10.12.2019, p. 1.
+8
 
 RS 0.916.20
 
@@ -285,29 +289,59 @@ RS 0.916.20
 
 Union européenne
 
+Annexe II
+Annexe IV
+Annexe V
+Annexe VI
+Annexe VII
+
 Production agricole
 
 Suisse
 
-Directive 2008/61/CE de la Commission Art. 7, al. 1, et 37, al. 1, OSaVé
-du 17.6.2008 fixant les conditions dans
-lesquelles certains organismes nuisibles,
-végétaux, produits végétaux et autres
-objets énumérés aux annexes I à V de la
-directive 2000/29/CE du Conseil peuvent
-être introduits ou circuler dans la Communauté ou dans certaines zones protégées de la Communauté pour des travaux
-à des fins d’essai ou à des fins scientifiques ou pour des travaux sur les sélections variétales, JO L 158 du 18.6.2008,
-p. 41.
-Décision d’exécution 2014/917/UE de la Art. 9, al. 1, de l’annexe 4 de l’Accord du
-Commission du 15 décembre 2014 por- 21 juin 1999 entre la Confédération suisse
-tant modalités d’application de la direc- et la Communauté européenne relatif aux
-échanges de produits agricoles8
-tive 2000/29/CE du Conseil en ce qui
-concerne la notification de la présence
-d’organismes nuisibles et des mesures
-prises ou envisagées par les États membres, JO L 360 du 17.12.2014, p. 59.
+Annexe 1 OSaVé-DEFR-DETEC
+Annexe 3 OSaVé-DEFR-DETEC
+Annexe 4 OSaVé-DEFR-DETEC
+Annexe 5 OSaVé-DEFR-DETEC
+Annexe 6 et 7 OSaVé-DEFR-DETEC
 
-8
+Directive 2004/103/CE de la ComArt. 47, al. 2, OSaVé
+mission du 7 octobre 2004 relative aux
+contrôles d’identité et aux contrôles
+sanitaires des végétaux, produits végétaux
+et autres objets inscrits à l’annexe V,
+partie B, de la directive 2000/29/CE du
+Conseil, qui peuvent être effectués dans
+un autre lieu que le point d’entrée dans la
+Communauté ou dans un endroit situé à
+proximité, et établissant les conditions
+régissant ces contrôles, JO L 313 du
+12.10.2004, p. 16.
+Art. 7, al. 1, et 37, al. 1, OSaVé
+Directive 2008/61/CE de la Commission du 17.6.2008 fixant les conditions
+dans lesquelles certains organismes nuisibles, végétaux, produits végétaux et
+autres objets énumérés aux annexes I à V
+de la directive 2000/29/CE du Conseil
+peuvent être introduits ou circuler dans la
+Communauté ou dans certaines zones
+protégées de la Communauté pour des
+travaux à des fins d’essai ou à des fins
+scientifiques ou pour des travaux sur les
+sélections variétales, JO L 158 du
+18.6.2008, p. 41.
+Art. 9, al. 1, de l’annexe 4 de l’Accord du
+Décision d’exécution 2014/917/UE de
+21 juin 1999 entre la Confédération suisse
+la Commission du 15 décembre 2014
+et la Communauté européenne relatif aux
+portant modalités d’application de la
+échanges de produits agricoles9
+directive 2000/29/CE du Conseil en ce
+qui concerne la notification de la présence d’organismes nuisibles et des
+mesures prises ou envisagées par les États
+membres, JO L 360 du 17.12.2014, p. 59.
+
+9
 
 6
 
@@ -339,14 +373,14 @@ les pommes de terre ne sont pas destinées à la plantation;
 
 b.
 
-elles proviennent de zones qui figurent sur la liste des zones indemnes fournie par l’Égypte, établie conformément aux prescriptions de la norme internationale pour les mesures phytosanitaires no 4 (NIMP no 4)9 de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) et
+elles proviennent de zones qui figurent sur la liste des zones indemnes fournie par l’Égypte, établie conformément aux prescriptions de la norme internationale pour les mesures phytosanitaires no 4 (NIMP no 4)10 de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) et
 reconnues en tant que telles par l’Union européenne en vertu de l’art. 1,
-al. 2, de la décision d’exécution 2011/787/UE10;
+al. 2, de la décision d’exécution 2011/787/UE11;
 
 c.
 
 elles répondent aux exigences fixées dans l’annexe, ch. 1 et 2, de la décision
-d’exécution 2011/787/UE en plus de celles fixées pour les tubercules de Solanum tuberosum L. dans l’annexe 3 OSaVé-DEFR-DETEC11.
+d’exécution 2011/787/UE en plus de celles fixées pour les tubercules de Solanum tuberosum L. dans l’annexe 3 OSaVé-DEFR-DETEC12.
 
 1.2
 
@@ -359,11 +393,11 @@ les pommes de terre provenant de la zone concernée au moins jusqu’à ce que c
 zone soit de nouveau considérée comme indemne sur la base des conclusions des
 enquêtes réalisées par l’Égypte.
 
-9
-
 10
 
 11
+
+12
 
 La norme NIMP no 4 «Exigences pour l’établissement de zones indemnes» (version du
 29.5.2017) peut être consultée gratuitement sous www.ippc.int/fr/ > Activités de base >
@@ -420,20 +454,20 @@ O de l’OFAG
 
 916.202.1
 
-Annexe 312
+Annexe 313
 (art. 3)
 
 Mesures contre l’introduction et la propagation de nouveaux
 organismes nuisibles pouvant s’avérer particulièrement
-dangereux qui ne figurent ni à l’annexe 1 ni à l’annexe 2
-OSaVé-DEFR-DETEC13
+dangereux qui ne figurent pas à l’annexe 1
+OSaVé-DEFR-DETEC14
 1
 1.1
 
 Virus de la mosaïque du pépino
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 4 de la décision 2004/200/CE14 et l’annexe qui y est mentionnée
+Les art. 1 à 4 de la décision 2004/200/CE15 et l’annexe qui y est mentionnée
 s’appliquent afin de prévenir l’introduction et la propagation du virus de la mosaïque
 du pépino.
 
@@ -461,18 +495,19 @@ Mesures contre l’introduction et la propagation
 
 2.1
 
-Les art. 1 à 5 de la décision d'exécution (UE) 2012/27015 et les annexes I et II qui y
+Les art. 1 à 5 de la décision d’exécution (UE) 2012/27016 et les annexes I et II qui y
 sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation
-d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita
-(Lec.) et d’Epitrix tuberis (Gentner).
-12
-13
-14
 
+13
+
+14
 15
 
-Mise à jour par le ch. I de l’O de l’OFAG du 26 mai 2020, en vigueur depuis le
-1er juin 2020 (RO 2020 1831).
+16
+
+Mise à jour par le ch. I de l’O de l’OFAG du 26 mai 2020 (RO 2020 1831) et le ch. II
+al. 1 de l’O de l’OFAG du 10 juil. 2020, en vigueur depuis le 15 août 2020
+(RO 2020 3371).
 RS 916.201
 Décision 2004/200/CE de la Commission du 27 février 2004 relative à des mesures visant
 à éviter l’introduction et la propagation dans la Communauté du virus de la mosaïque du
@@ -489,6 +524,9 @@ la décision d’exécution (UE) 2018/5 de la Commission du 3.1.2018, JO L 2 du
 916.202.1
 
 Production agricole
+
+d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita
+(Lec.) et d’Epitrix tuberis (Gentner).
 
 2.2
 
@@ -512,7 +550,7 @@ ce délai aux cantons sous une forme appropriée.
 Escargots du genre Pomacea (Perry)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 5 de la décision d’exécution 2012/697/UE16 et les annexes I et II qui y
+Les art. 1 à 5 de la décision d’exécution 2012/697/UE17 et les annexes I et II qui y
 sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation des
 escargots du genre Pomacea (Perry).
 
@@ -540,45 +578,34 @@ Mesures contre l’introduction et la propagation
 
 4.1
 
-Les art. 1 à 5 de la décision d’exécution (UE) 2017/19817 et les annexes I et II qui y
-sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation de
-Pseudomonas syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu et
-Goto.
-
-16
+Les art. 1 à 9 de la décision d’exécution (UE) 2020/88518 s’appliquent afin de prévenir l’introduction et la propagation de Pseudomonas syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu et Goto.
 
 17
+
+18
 
 10
 
 Décision d’exécution 2012/697/UE de la Commission du 8 novembre 2012 relative à
 des mesures destinées à prévenir l’introduction et la propagation dans l’Union du genre
 Pomacea (Perry), version du JO L 311 du 10.11.2012, p. 14.
-Décision d’exécution (UE) 2017/198 de la Commission du 2 février 2017 relative à des
+Décision d’exécution (UE) 2020/885 de la Commission du 26 Juin 2020 relative à des
 mesures visant à prévenir l’introduction et la propagation dans l’Union de Pseudomonas
 syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu et Goto, version du
-JO L 31 du 4.2.2017, p. 29.
+JO L 205 du 29.06.2020, p. 9.
 
 Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
 O de l’OFAG
 
-916.202.1
-
 4.2
 
-Dispositions spéciales
+916.202.1
 
-4.2.1
+Disposition spéciale
 
-Les plantes spécifiées qui remplissent les exigences concernant le transport à
-l’intérieur de l’UE conformément à la décision d’exécution (UE) 2017/198
-peuvent également être importées en Suisse.
-
-4.2.2
-
-Le délai fixé par le SPF s’applique en lieu et place du délai figurant à
-l’art. 4, al. 1, de la décision d’exécution 2012/697/UE. Le SPF communique
-ce délai aux cantons sous une forme appropriée.
+Les végétaux spécifiés qui remplissent les exigences concernant le transport à
+l’intérieur de l’UE conformément à la décision d’exécution (UE) 2020/885 peuvent
+également être importés en Suisse.
 
 5
 5.1
@@ -586,7 +613,7 @@ ce délai aux cantons sous une forme appropriée.
 Virus du fruit de la tomate brune (ToBRFV)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 7 et 9 de la décision d'exécution (UE) 2019/161518 s’appliquent afin de
+Les art. 1 à 7 et 9 de la décision d’exécution (UE) 2019/161519 s’appliquent afin de
 prévenir l’introduction et la propagation du virus du fruit rugueux de la tomate brune
 (ToBRFV).
 
@@ -602,7 +629,7 @@ lycopersicum L. et Capsicum annuum L. sont contaminés par le ToBRFV est
 tenu de l’annoncer sans tarder au service cantonal compétent. Lorsque le
 soupçon ou le constat d’infestation concerne une entreprise agréée selon
 l’art. 76 ou 89 de l’ordonnance du 31 octobre 2018 sur la santé des végétaux
-(OSaVé)19, le soupçon ou le constat doit être annoncé au SPF.
+(OSaVé)20, le soupçon ou le constat doit être annoncé au SPF.
 
 5.2.2
 
@@ -619,9 +646,15 @@ b. mesures d’hygiène, notamment la réglementation des accès (sas, utilisati
 outils de travail et des locaux dans les parties de l’entreprise potentiellement infestées, d’une part, et les autres parties de l’entreprise, d’autre
 part.
 
-18
+5.2.4
+
+Si le diagnostic d’un laboratoire désigné par le SPF ne confirme pas la
+présence de l’infestation supposée visée au ch. 5.2.3, la quarantaine et les
+mesures d’hygiène sont levées.
 
 19
+
+20
 
 Décision d’exécution (UE) 2019/1615 de la Commission du 26 septembre 2019 établissant des mesures d’urgence destinées à éviter l’introduction et la propagation du virus du
 fruit rugueux de la tomate brune (ToBRFV) dans l’Union, version du JO L 250 du
@@ -634,12 +667,6 @@ RS 916.20
 
 Production agricole
 
-5.2.4
-
-Si le diagnostic d’un laboratoire désigné par le SPF ne confirme pas la
-présence de l’infestation supposée visée au ch. 5.2.3, la quarantaine et les
-mesures d’hygiène sont levées.
-
 5.2.5
 
 Si un foyer de contamination de ToBRFV est découvert sur des végétaux des
@@ -647,20 +674,18 @@ espèces Solanum lycopersicum L. et Capsicum annuum L., les mesures appropriées
 Ces mesures comprennent en particulier:
 a. la destruction de l’intégralité du matériel végétal des espèces Solanum
 lycopersicum L. et Capsicum annuum L. qui est infesté ou dont il y a
-lieu de présumer qu’il est infesté, dans une usine d’incinération des
-déchets ou au moyen d’une autre procédure fournissant les garanties
-phytosanitaires requises;
+lieu de présumer qu’il est infesté, dans une usine d’incinération des déchets ou au moyen d’une autre procédure fournissant les garanties phytosanitaires requises;
 b. la désinfection du site, des appareils et des objets qui sont entrés en
 contact avec le matériel végétal;
 c. l’interdiction de planter ou de cultiver des végétaux des espèces Solanum lycopersicum L. et Capsicum annuum L. dans les parties concernées de l’entreprise tant que celles-ci ne sont pas considérées comme
 assainies.
 
 5.2.6
+
 Dans les entreprises agréées par le SPF pour l’établissement des passeports
-phytosanitaires, le SPF est responsable de l’édiction des mesures visées aux ch. 5.2.3
-et 5.2.5. En ce qui concerne les autres entreprises, ainsi que tous les autres sites tels
-que les jardins privés, le service cantonal compétent est responsable de l’édiction des
-mesures visées aux ch. 5.2.3 et 5.2.5.
+phytosanitaires, le SPF est responsable de l’édiction des mesures visées aux
+ch. 5.2.3 et 5.2.5. En ce qui concerne les autres entreprises, ainsi que tous les
+autres sites tels que les jardins privés, le service cantonal compétent est responsable de l’édiction des mesures visées aux ch. 5.2.3 et 5.2.5.
 
 6
 6.1
@@ -668,10 +693,10 @@ mesures visées aux ch. 5.2.3 et 5.2.5.
 Virus de la rosette de la rose
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 7 et 9 de la décision d'exécution (UE) 2019/173920 s’appliquent afin de
+Les art. 1 à 7 et 9 de la décision d’exécution (UE) 2019/173921 s’appliquent afin de
 prévenir l’introduction et la propagation du virus de la rosette de la rose.
 
-20
+21
 
 12
 
@@ -689,14 +714,14 @@ Annexe 4
 (art. 4)
 
 Mesures particulières contre l’introduction et la propagation
-d’organismes nuisibles visés à l’annexe 1 OSaVé-DEFRDETEC21 en cas de risque phytosanitaire accru
+d’organismes nuisibles visés à l’annexe 1 OSaVé-DEFRDETEC22 en cas de risque phytosanitaire accru
 1
 1.1
 
 Thrips palmi Karny originaire de Thaïlande
 Mesures contre l’introduction et la propagation
 
-L’art. 1 de la décision 98/109/CE22 et l’annexe qui y est mentionnée s’appliquent à
+L’art. 1 de la décision 98/109/CE23 et l’annexe qui y est mentionnée s’appliquent à
 l’importation de fleurs coupées d’Orchidaceae en provenance de Thaïlande, afin de
 prévenir l’introduction et la propagation de Thrips palmi Karny.
 
@@ -714,7 +739,7 @@ Xylella fastidiosa (Wells et al.)
 Mesures contre l’introduction et la propagation
 
 Les art. 1, 2, 3, al. 1 et 2, 3bis, al. 1 à 3, 4, al. 1 à 3 et 5 à 7, art. 5 à 7, 9, al. 1 à 8 et 9,
-2e sous-al., et 9bis à 18 de la décision d’exécution (UE) 2015/78923 et les annexes I à
+2e sous-al., et 9bis à 18 de la décision d’exécution (UE) 2015/78924 et les annexes I à
 III qui y sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation de Xylella fastidiosa (Wells et al.).
 
 2.2
@@ -727,10 +752,10 @@ directive correspondante du SPF pour la réalisation des enquêtes.
 
 2.2.2
 
-21
 22
-
 23
+
+24
 
 Les tests supplémentaires visés à l’art. 3, al. 2, de la décision d’exécution
 (UE) 2015/789 en cas de résultats positifs sont réalisés sous la supervision
@@ -872,7 +897,8 @@ Rosa canina L.
 
 c.
 
-16
+3
+3.1
 
 Production agricole
 
@@ -910,19 +936,26 @@ Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
-
-3
-3.1
-
-916.202.1
-
 Phyllosticta citricarpa (McAlpine) Van der Aa
 Mesures contre l’introduction et la propagation
 
 Les art. 1 à 10, 11, al. 1, 12, 13 et 15 à 17 de la décision d’exécution (UE)
-2016/71524 s’appliquent afin de prévenir l’introduction et la propagation de Phyllosticta citricarpa (McAlpine) Van der Aa.
+2016/71525 s’appliquent afin de prévenir l’introduction et la propagation de Phyllosticta citricarpa (McAlpine) Van der Aa.
+
+25
+
+16
+
+Décision d’exécution (UE) 2016/715 de la Commission du 11 mai 2016 établissant des
+mesures à l’égard de certains fruits originaires de certains pays tiers visant à éviter
+l’introduction et la propagation dans l’Union de l’organisme nuisible Phyllosticta
+citricarpa (McAlpine) Van der Aa, JO L 125 du 13.5.2016, p. 16; modifiée en dernier
+lieu par la décision d’exécution (UE) 2019/449, JO L 77 du 20.3.2019, p. 76.
+
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
+
+916.202.1
 
 3.2
 
@@ -954,7 +987,7 @@ d’exécution (UE) 2016/715 est le SPF.
 Spodoptera frugiperda (Smith)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63825
+Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63826
 s’appliquent afin de prévenir l’introduction et la propagation de Spodoptera frugiperda (Smith).
 
 4.2
@@ -965,27 +998,9 @@ Dispositions spéciales
 
 En Suisse, l’organisme officiel responsable visé aux art. 2, al. 1 à 3, et 6,
 al. 2, de la décision d’exécution (UE) 2018/638 est le service phytosanitaire
-
-24
-
-25
-
-Décision d’exécution (UE) 2016/715 de la Commission du 11 mai 2016 établissant des
-mesures à l’égard de certains fruits originaires de certains pays tiers visant à éviter
-l’introduction et la propagation dans l’Union de l’organisme nuisible Phyllosticta citricarpa (McAlpine) Van der Aa, JO L 125 du 13.5.2016, p. 16; modifiée en dernier lieu par
-la décision d’exécution (UE) 2019/449, JO L 77 du 20.3.2019, p. 76.
-Décision d’exécution (UE) 2018/638 de la Commission du 23 avril 2018 établissant des
-mesures d’urgence destinées à éviter l’introduction et la propagation de l’organisme nuisible Spodoptera frugiperda (Smith) dans l’Union, JO L 105 du 25.4.2018, p. 31; modifiée en dernier lieu par la décision d’exécution (UE) 2019/1598, JO L 248 du 26.9.2019,
-p. 86.
-
-17
-
-916.202.1
-
-Production agricole
-
 cantonal. Font exception les enquêtes dans les entreprises agréées au sens de
 l’art. 76 OSaVé, qui sont menées par le SPF.
+
 4.2.2
 
 Aux art. 3 et 5 de la décision d’exécution (UE) 2018/638, on entend par
@@ -1003,13 +1018,27 @@ OSaVé, l’organisme officiel responsable est le SPF.
 Les cantons communiquent au SPF, au plus tard le 31 mars de chaque année,
 les résultats des enquêtes effectuées au cours de l’année civile précédente.
 
+26
+
+Décision d’exécution (UE) 2018/638 de la Commission du 23 avril 2018 établissant des
+mesures d’urgence destinées à éviter l’introduction et la propagation de l’organisme
+nuisible Spodoptera frugiperda (Smith) dans l’Union, JO L 105 du 25.4.2018, p. 31;
+modifiée en dernier lieu par la décision d’exécution (UE) 2019/1598, JO L 248 du
+26.9.2019, p. 86.
+
+17
+
+916.202.1
+
 5
 5.1
+
+Production agricole
 
 Aromia bungii (Faldermann)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 13 de la décision d’exécution (UE) 2018/150326 s’appliquent afin de
+Les art. 1 à 13 de la décision d’exécution (UE) 2018/150327 s’appliquent afin de
 prévenir l’introduction et la propagation d’Aromia bungii (Faldermann).
 
 5.2
@@ -1045,7 +1074,7 @@ d’exécution (UE) 2018/1503 peuvent également être importés en Suisse.
 Le délai fixé par le SPF s’applique en lieu et place du délai figurant à
 l’art. 10, par. 1, de la décision d’exécution (UE) 2018/1503. Le SPF communique ce délai aux cantons sous une forme appropriée.
 
-26
+27
 
 18
 
@@ -1053,3 +1082,369 @@ Décision d’exécution (UE) 2018/1503 de la Commission du 8 octobre 2018 étab
 des mesures destinées à prévenir l’introduction dans l’Union et la propagation à
 l’intérieur de celle-ci d’Aromia bungii (Faltermann), version du JO L 254 du 10.10.2018,
 p. 9.
+
+916.202.1
+
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
+
+Annexe 528
+(art. 5)
+
+Marchandises en provenance de certains pays tiers pour
+lesquelles une interdiction d’importer à titre de précaution
+s’applique en raison d’un risque phytosanitaire élevé
+1
+
+Marchandises pour lesquelles une interdiction d’importer à titre
+de précaution s’applique
+
+1.1
+
+Végétaux destinés à la plantation, autres que les semences, matériel in vitro
+et plantes ligneuses destinées à la plantation dont la croissance est inhibée
+naturellement ou artificiellement, appartenant aux genres ou espèces suivants:
+
+N° du tarif des douanes29 Désignation du genre ou de l’espèce
+
+Pays
+d’origine
+
+ex 0602
+
+Acacia Mill.
+
+Tous les
+pays tiers
+
+ex 0602
+ex 0602
+
+Acer L.
+Albizia Durazz.; l’interdiction d’importer à titre de précaution
+ne s’applique pas aux plantes en dormance d’Albizia julibrissin Durazzini originaires d’Israël destinées à la plantation, à
+racines nues, non greffées avec un diamètre maximal de 2,5
+cm, tant que les exigences visées au ch. 2 sont remplies.
+Alnus Mill.
+Annona L.
+Bauhinia L.
+Berberis L.
+Betula L.
+Caesalpinia L.
+Cassia L.
+Castanea Mill.
+Cornus L.
+Corylus L.
+Crataegus L.
+Diospyros L.
+Fagus L.
+Ficus carica L.
+Fraxinus L.
+Hamamelis L.
+Jasminum L.
+
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+28
+29
+
+Introduite par le ch. II al. 2 de l’O de l’OFAG du 10 juil. 2020, en vigueur depuis le
+15 août 2020 (RO 2020 3371).
+RS 632.10 Annexe
+
+19
+
+916.202.1
+
+Production agricole
+
+N° du tarif des douanes
+
+Désignation du genre ou de l’espèce
+
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+
+Juglans L.
+Ligustrum L.
+Lonicera L.
+Malus Mill.
+Nerium L.
+Persea Mill.
+Populus L.
+Prunus L.
+Quercus L.
+Robinia L.; l’interdiction d’importer à titre de précaution ne
+s’applique pas aux plantes en dormance de Robinia pseudoacacia L. originaires d’Israël destinées à la plantation, à
+racines nues, non greffées avec un diamètre maximal de
+2,5 cm, tant que les exigences visées au ch. 2 sont satisfaites.
+Salix L.
+Sorbus L.
+Taxus L.
+Tilia L.
+Ulmus L.
+
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+ex 0602
+
+1.2
+
+Végétaux d’Ullucus tuberosus appartenant au genre ou à l’espèce ci-dessous
+et originaires de tous les pays tiers:
+
+N° du tarif des douanes
+
+Désignation du genre ou de l’espèce
+
+ex 0601.1090
+ex 0601.2091
+ex 0601.2099
+ex 0714.90
+
+Ullucus tuberosus Loz
+
+1.3
+
+Fruits de Momordica L. appartenant au genre ou à l’espèce ci-dessous et
+originaires de pays tiers ou de zones de pays tiers où la présence de Thrips
+palmi est avérée et qui ne disposent pas de mesures d’enrayement efficaces
+pour cet organisme nuisible:
+
+N° du tarif des douanes
+
+Désignation du genre ou de l’espèce
+
+ex 0709.9999
+
+Momordica L.
+
+20
+
+Pays
+d’origine
+
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
+
+1.4
+
+Bois d’Ulmus L. appartenant au genre ou à l’espèce ci-dessous et originaire
+de pays tiers ou de zones de pays tiers où la présence de Saperda tridentata
+Olivier est avérée:
+
+N° du tarif des douanes
+
+Désignation du genre ou de l’espèce
+
+ex 4401.22
+ex 4401.39
+ex 4403.1290
+ex 4403.99
+ex 4409.99
+
+Ulmus L.
+
+2
+
+Marchandises pour lesquelles, conformément au ch. 1,
+l’interdiction d’importer à titre de précaution ne s’applique pas,
+si les exigences suivantes sont remplies
+
+Désignation de la marchandise
+
+1.
+
+916.202.1
+
+N° du tarif des
+douanes
+
+Végétaux de l’espèce ex 0602.90
+Albizia julibrissin Durazzini en dormance
+destinées à la plantation, racines nues et
+greffées, avec un
+diamètre maximal de
+2,5 cm
+
+Pays d’origine
+
+Exigences
+
+Israël
+
+Constatation officielle que:
+a. les plantes sont issues d’un
+lieu de production qui est
+enregistré auprès de
+l’organisation de protection
+des plantes du pays
+d’origine et qui est surveillé par celle-ci;
+b. les plantes sont issues de
+sites de production qui sont
+dédiés à la production de
+plantes destinées à
+l’exportation, assez éloignés d’autres sites de production afin d’avoir une
+protection suffisante contre
+Aonidiella orientalis,
+Euwallacea fornicatus et
+Fusarium euwallacea;
+c. les plantes sont issues de
+sites de production qui ont
+été soumis à des traitements efficaces contre Aonidiella orientalis, Euwallacea fornicatus et
+Fusarium euwallacea et
+que les traitements ont été
+effectués aux moments appropriés;
+d. des contrôles officiels des
+sites de production ont été
+effectués à intervalles ap-
+
+21
+
+916.202.1
+
+Désignation de la marchandise
+
+Production agricole
+
+N° du tarif des
+douanes
+
+Pays d’origine
+
+Exigences
+
+propriés, à la suite desquels
+les sites de production sont
+considérés comme étant
+exempts d’Aonidiella
+orientalis, Euwallacea fornicatus et Fusarium euwallacea;
+e. les plantes sont considérées
+comme étant exemptes
+d’Aonidiella orientalis,
+Euwallacea fornicatus et
+Fusarium euwallacea; si
+des symptômes de ces organismes nuisibles sont
+constatés, l’absence de ces
+organismes nuisibles doit
+être confirmée suite à la
+réalisation de tests;
+f. les plantes sont issues ou
+marchandées par des entreprises qui ont été enregistrées officiellement dans le
+but d’assurer la traçabilité;
+et;
+g. les plantes sont accompagnées durant le transport,
+du site de production au
+lieu d’entrée, par des documents qui ont été émis
+par l’organisation de protection des plantes du pays
+d’origine et qui assurent la
+traçabilité des plantes.
+2. Végétaux de l’espèce
+ex 0602.90
+Robinia pseudoacacia L.
+en dormance destinés à la
+plantation, racines nues et
+greffées, avec un diamètre
+maximal de 2,5 cm
+
+22
+
+Israël
+
+Constatation officielle que:
+a. les plantes sont issues d’un
+lieu de production qui est
+enregistré auprès de
+l’organisation de protection
+des plantes du pays
+d’origine et qui est surveillé par celle-ci;
+b. les plantes sont issues de
+sites de production qui sont
+dédiés à la production de
+plantes destinées à
+l’exportation, assez éloignés d’autres sites de production afin d’avoir une
+protection suffisante contre
+Aonidiella orientalis,
+Euwallacea fornicatus et
+Fusarium euwallacea;
+
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
+
+Désignation de la marchandise
+
+N° du tarif des
+douanes
+
+Pays d’origine
+
+916.202.1
+
+Exigences
+
+c. les plantes sont issues de
+sites de production qui ont
+été soumis à des traitements efficaces contre Aonidiella orientalis, Euwallacea fornicatus et
+Fusarium euwallacea et
+que les traitements ont été
+effectués aux moments appropriés;
+d. des contrôles officiels des
+sites de production ont été
+effectués à intervalles appropriés, à la suite desquels
+les sites de production sont
+considérés comme étant
+exempts d’Aonidiella
+orientalis, Euwallacea fornicatus et Fusarium euwallacea;
+e. les plantes sont considérées
+comme étant exemptes
+d’Aonidiella orientalis,
+Euwallacea fornicatus et
+Fusarium euwallacea; si
+des symptômes de ces organismes nuisibles sont
+constatés, l’absence de ces
+organismes nuisibles doit
+être confirmée suite à la
+réalisation de tests;
+f. les plantes sont issues ou
+marchandées par des entreprises qui ont été enregistrées officiellement dans le
+but d’assurer la traçabilité;
+et;
+g. les plantes sont accompagnées durant le transport,
+du site de production au
+lieu d’entrée, par des documents qui ont été émis
+par l’organisation de protection des plantes du pays
+d’origine et qui assurent la
+traçabilité des plantes.
+
+23
+
+916.202.1
+
+24
+
+Production agricole
