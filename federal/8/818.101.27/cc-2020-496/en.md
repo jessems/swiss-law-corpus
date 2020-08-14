@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200808/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200808-en-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200815/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200815-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 8 August 2020)
+of 2 July 2020 (Status as of 15 August 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -96,7 +96,9 @@ b.
 persons whose work is essential to maintain:
 1. the efficiency of the health service,
 2. public security and order,
-3. the efficiency of institutional beneficiaries as defined in Article 2 paragraph 1 of the Host State Act of 22 June 20072;
+3. the efficiency of institutional beneficiaries as defined in Article 2 paragraph 1 of the Host State Act of 22 June 20072,
+3
+4. Switzerland’s diplomatic and consular relations;
 
 c.
 
@@ -129,10 +131,13 @@ from the quarantine requirement or relax certain conditions.
 unless the symptoms have a different cause.
 
 2
+3
 
 2
 
 SR 192.12
+Inserted by No I of the O of 12 Aug. 2020 (Diplomats), in force since 15 Aug. 2020
+(AS 2020 3549).
 
 COVID-19 Ordinance on International Passenger Transport Measures
 
@@ -150,14 +155,14 @@ Art. 6
 Amendment of other legislation
 
 The following enactments are amended as follows:
-...3
+...4
 Art. 7
 
 Commencement
 
 This Ordinance comes into force on 6 July 2020 at 00.00.
 
-3
+4
 
 The amendments may be consulted under AS 2020 2737.
 
@@ -167,7 +172,7 @@ The amendments may be consulted under AS 2020 2737.
 
 Disease Control
 
-Annex4
+Annex5
 (Art. 3 para. 2)
 
 List of the states and areas with an increased risk of infection
@@ -199,7 +204,7 @@ Luxembourg
 Maldives
 Mexico
 Moldova
-4
+5
 
 4
 

@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200808-de-pdf-a.pdf"
+version: "2020-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen
 Personenverkehrs)
-vom 2. Juli 2020 (Stand am 8. August 2020)
+vom 2. Juli 2020 (Stand am 15. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 3 des Epidemiengesetzes vom 28. September 20121
@@ -98,7 +98,9 @@ deren Tätigkeit zwingend notwendig ist für die Aufrechterhaltung:
 1. der Funktionsfähigkeit des Gesundheitswesens,
 2. der öffentlichen Sicherheit und Ordnung,
 3. der Funktionsfähigkeit von institutionellen Begünstigten im Sinne von
-Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 20072;
+Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 20072,
+3
+4. der diplomatischen und konsularischen Beziehungen der Schweiz;
 
 c.
 
@@ -132,10 +134,13 @@ von der Pflicht zur Quarantäne bewilligen oder Erleichterungen gewähren.
 1 nicht anwendbar, es sei denn, die Symptome sind auf eine andere Ursache zurückzuführen.
 
 2
+3
 
 2
 
 SR 192.12
+Eingefügt durch Ziff. I der V vom 12. Aug. 2020 (Diplomatinnen und Diplomaten), in
+Kraft seit 15. Aug. 2020 (AS 2020 3549).
 
 Covid-19-Verordnung
 Massnahmen im Bereich des internationalen Personenverkehrs
@@ -154,14 +159,14 @@ Art. 6
 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-...3
+...4
 Art. 7
 
 Inkrafttreten
 
 Diese Verordnung tritt am 6. Juli 2020 um 00.00 Uhr in Kraft.
 
-3
+4
 
 Die Änderungen können unter AS 2020 2737 konsultiert werden.
 
@@ -171,7 +176,7 @@ Die Änderungen können unter AS 2020 2737 konsultiert werden.
 
 Krankheitsbekämpfung
 
-Anhang4
+Anhang5
 (Art. 3 Abs. 2)
 
 Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
@@ -203,7 +208,7 @@ Kosovo
 Kuwait
 Luxemburg
 Malediven
-4
+5
 
 4
 
