@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200815-fr-pdf-a.pdf"
+version: "2020-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200816-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 15 août 2020)
+du 19 juin 2020 (Etat le 16 août 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -820,10 +820,6 @@ Japon
 
 –
 
-Maroc
-
-–
-
 Monaco
 
 –
@@ -858,8 +854,8 @@ Tunisie
 
 Uruguay
 
-Nouvelle teneur selon le ch. I de l’O du DFJP du 5 août 2020, en vigueur depuis le
-8 août 2020 (RO 2020 3507).
+Nouvelle teneur selon le ch. I de l’O du DFJP du 13 août 2020, en vigueur depuis le
+16 août 2020 (RO 2020 3553).
 
 13
 
