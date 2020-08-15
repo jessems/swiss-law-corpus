@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200815-de-pdf-a.pdf"
+version: "2020-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200816-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 15. August 2020)
+vom 19. Juni 2020 (Stand am 16. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -770,10 +770,6 @@ Kroatien
 
 –
 
-Marokko
-
-–
-
 Monaco
 
 –
@@ -808,8 +804,8 @@ Uruguay
 
 Zypern
 
-Fassung gemäss Ziff. I der V des EJPD vom 5. Aug. 2020, in Kraft seit 8. Aug. 2020
-(AS 2020 3507).
+Fassung gemäss Ziff. I der V des EJPD vom 13. Aug. 2020, in Kraft seit 16. Aug. 2020
+(AS 2020 3553).
 
 13
 
