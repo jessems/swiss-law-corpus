@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/63341/fr"
+version: "2020-08-17"
+source: "https://www.lexfind.ch/tolv/206472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,12 +22,12 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-1er juin 2017
+17 août 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
-répartition des tâches entre la Confédération et les cantons (RPT), du 3
-octobre 2003;
+répartition des tâches entre la Confédération et les cantons (RPT), du 3 octobre
+2003;
 vu la loi fédérale concernant l’adoption et la modification d’actes dans le cadre
 de la réforme de la péréquation financière et de la répartition des tâches entre
 la Confédération et les cantons (RPT), du 6 octobre 2006;
@@ -50,50 +50,40 @@ But
 Article premier Le présent règlement vise à garantir aux enfants, aux
 adolescents et aux jeunes de zéro à vingt ans révolus (ci-après: les enfants), la
 prise en charge par le canton des prestations de l’assurance-invalidité en
-matière de formation scolaire spéciale, dans la même mesure que sous
-l’ancien droit.
+matière de formation scolaire spéciale, dans la même mesure que sous l’ancien
+droit.
 
-o
-
-FO 2007 N 97
-1)
-RS 151.3
-2)
-er
-RSN 410.102; Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre
-2015
-3)
-RSN 410.10
-4)
-RSN 832.10
-5)
-RSN 820.22
-6)
-RSN 800.1
+Conditions d’octroi
+FO 2007 No 97
+1) RS 151.3
+2) RSN 410.102; Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015
+3) RSN 410.10
+4) RSN 832.10
+5) RSN 820.22
+6) RSN 800.1
 
 1
 
 410.131.6
-Conditions d’octroi
+Art. 27) 1Les conditions d'octroi des prestations sont liées aux critères
+médicaux définis par l'ancien droit ainsi qu’aux dispositions réglant le lieu de
+scolarisation des élèves.
+2
 
-Art. 27) Les conditions d'octroi des prestations sont liées aux critères
-médicaux définis par l'ancien droit ainsi qu'aux dispositions réglant le lieu de
-scolarisation des élèves et aux dispositions transitoires adoptées en matière
-de psychomotricité.
-
+Sont réservées les mesures et prestations résultant du concept cantonal de
+pédagogie spécialisée telles que déterminées par le Département de l'éducation
+et de la famille (ci-après: le département) conformément aux dispositions
+transitoires.
 Définitions
 
 Art. 38) 1Par formation scolaire spéciale on entend la scolarisation proprement
-dite et les mesures qui y sont liées (nourriture, logement, transport), les
-mesures dispensées à des enfants invalides d’âge préscolaire, notamment
-pour la préparation à leur scolarisation et les mesures complémentaires
-nécessaires pour suivre cet enseignement, ainsi que, pour les autres enfants
-incapables ou peu capables d’assimiler les disciplines scolaires élémentaires,
-des mesures destinées à développer soit leur habileté manuelle, soit leur
-aptitude à accomplir les actes ordinaires de la vie ou à établir des contacts
-avec leur entourage.
-2
-
+dite et les mesures qui y sont liées (nourriture, logement, transport), les mesures
+dispensées à des enfants invalides d’âge préscolaire, notamment pour la
+préparation à leur scolarisation et les mesures complémentaires nécessaires
+pour suivre cet enseignement, ainsi que, pour les autres enfants incapables ou
+peu capables d’assimiler les disciplines scolaires élémentaires, des mesures
+destinées à développer soit leur habileté manuelle, soit leur aptitude à accomplir
+les actes ordinaires de la vie ou à établir des contacts avec leur entourage.
 Par mesures pédago-thérapeutiques, on entend les prestations d’orthophonie
 pour les enfants atteints de graves difficultés d’élocution, y compris la thérapie
 de la dyslexie, mais sans celle de la dyscalculie, l’enseignement de la lecture
@@ -105,6 +95,8 @@ infirmités congénitales du système nerveux central selon les anciens codes AI
 390.6 et 404 et selon les dispositions transitoires) destinée à développer la
 motricité des enfants souffrant de troubles des organes sensoriels ou d’une
 grave débilité mentale.
+2
+
 3
 
 Par écoles spécialisées, on entend les institutions et les personnes reconnues
@@ -121,38 +113,36 @@ RPT
 
 Art. 4 1L’office de l’enseignement spécialisé (ci-après: l’office) est rattaché au
 service de l’enseignement obligatoire.
+Il assume les compétences exercées sous l’ancien droit par l’office cantonal de
+l’assurance-invalidité en matière de formation scolaire spéciale.
 2
 
-Il assume les compétences exercées sous l’ancien droit par l’office cantonal
-de l’assurance-invalidité en matière de formation scolaire spéciale.
 3
 
 A cet effet, il procède aux investigations nécessaires, rend les décisions et
 contrôle l’application du présent règlement.
-4
-
 Il collabore avec les services compétents en matière d’enseignement et
 d’établissements spécialisés, ainsi qu’avec les autorités scolaires, institutions,
 organes et personnes concernés.
-5
+4
 
 Pour les enfants domiciliés dans d’autres cantons scolarisés dans des
 établissements spécialisés neuchâtelois, ou domiciliés dans le canton de
 Neuchâtel et scolarisés dans des établissements spécialisés d’autres cantons,
-l’office assure le suivi des dossiers transmis par l’office de liaison au sens de
+5
 
 7)
+
 8)
 
 2
 
-er
-
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
-er
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et A du 1er
+juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015
 
 410.131.6
+l’office assure le suivi des dossiers transmis par l’office de liaison au sens de
 l’article 10 de la Convention intercantonale relative aux institutions sociales
 (CIIS), du 13 décembre 20029).
 6
@@ -162,21 +152,20 @@ des dossiers et documents nécessaires au traitement des demandes de prise
 en charge régies par le présent règlement.
 7
 
-Il élabore le plan stratégique en matière de formation scolaire spéciale au
-sens de l’article 197, chiffre 2, des dispositions transitoires de la Constitution
-fédérale.
+Il élabore le plan stratégique en matière de formation scolaire spéciale au sens
+de l’article 197, chiffre 2, des dispositions transitoires de la Constitution fédérale.
+Il prépare la mise en œuvre du projet d’accord intercantonal sur la collaboration
+dans le domaine de la pédagogie spécialisée de la Conférence suisse des
+directeurs cantonaux de l’instruction publique (CDIP).
 8
 
-Il prépare la mise en œuvre du projet d’accord intercantonal sur la
-collaboration dans le domaine de la pédagogie spécialisée de la Conférence
-suisse des directeurs cantonaux de l’instruction publique (CDIP).
 2. En général
 
 Art. 510)
 
-1
-
 L’office favorise, en collaboration avec les partenaires impliqués:
+
+1
 
 a) une réflexion continue pour les élèves ayant des difficultés d’apprentissage
 et/ou de comportement;
@@ -188,8 +177,8 @@ Il assure:
 a) le contrôle pédagogique et administratif des écoles spécialisées en
 collaboration avec les directions des institutions concernées;
 b) le lien fonctionnel avec l’office de l’assurance-invalidité lorsque nécessaire;
-c) la coordination des mesures et des prestations d’orthophonie en
-collaboration avec le colloque des responsables de l’orthophonie (CRO);
+c) la coordination des mesures et des prestations d’orthophonie en collaboration
+avec le colloque des responsables de l’orthophonie (CRO);
 d) la coordination des mesures et des prestations de psychomotricité en
 collaboration avec le centre de psychomotricité et les psychomotriciens;
 e) la coordination des mesures et des prestations d’éducation précoce
@@ -201,35 +190,33 @@ postobligatoires et de l’orientation (SFPO);
 g) la conduite et la gestion de la structure spécialisée pour le soutien itinérant
 aux élèves sourds et malentendants;
 h) le lien fonctionnel avec le soutien itinérant pour les élèves malvoyants;
-i) le lien fonctionnel avec le service de l’enseignement obligatoire et les
-services socio-éducatifs;
+i) le lien fonctionnel avec le service de l’enseignement obligatoire et les services
+socio-éducatifs;
 j) le lien fonctionnel avec d’autres services ou entités lorsque nécessaire.
-3
-
 Il collabore sur demande avec les partenaires associés à l’enseignement
 spécialisé, dont la HEP-BEJUNE, notamment en matière de formation
 complémentaire pour l’enseignement spécialisé.
-4
+3
 
-Il prend part aux travaux de la Commission romande de l’enseignement
-spécialisé (CES), ainsi qu’à toute forme de représentation ou de délégation à
-des rencontres intercantonales en lien avec l’enseignement spécialisé.
 9)
 10)
 
 Non publiée
-er
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011, A du 21
-septembre 2011 (FO 2011 N° 38) avec effet au 21 septembre 2011 et A du 22 novembre
-er
-2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 er juillet 2011, A du 21
+septembre 2011 (FO 2011 N° 38) avec effet au 21 septembre 2011 et A du 22 novembre 2017
+(FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
 
 3
 
 410.131.6
-5
+Il prend part aux travaux de la Commission romande de l’enseignement
+spécialisé (CES), ainsi qu’à toute forme de représentation ou de délégation à
+des rencontres intercantonales en lien avec l’enseignement spécialisé.
+4
 
 Il représente l’Etat dans les conseils de fondation qui lui sont attribués.
+
+5
 
 TITRE III
 Mesures pédago-thérapeutiques ambulatoires
@@ -238,9 +225,9 @@ Disposition générale
 Mesures
 concernées
 
-Art. 6 Le présent titre régit les modalités d’octroi des traitements
-d’orthophonie et de psychomotricité, de l’éducation précoce spécialisée, ainsi
-que du soutien pédagogique spécialisé intégralement financés par le canton.
+Art. 6 Le présent titre régit les modalités d’octroi des traitements d’orthophonie
+et de psychomotricité, de l’éducation précoce spécialisée, ainsi que du soutien
+pédagogique spécialisé intégralement financés par le canton.
 
 CHAPITRE 2
 Organisation et procédure
@@ -255,16 +242,16 @@ l’établissement scolaire concerné à un prestataire reconnu par le canton.
 
 Pour les enfants non scolarisés, les demandes sont directement adressées
 audit prestataire.
-3
-
 Ce dernier procède aux examens nécessaires à l’établissement d’un premier
 bilan.
+3
+
 2. Psychomotricité Art. 811)
 
 1
 
-Les demandes de premier bilan, qui émanent des parents ou de
-toute autre personne ou autorité en relation avec l’enfant, sont transmises par
+Les demandes de premier bilan, qui émanent des parents ou de toute
+autre personne ou autorité en relation avec l’enfant, sont transmises par
 l'établissement scolaire concerné directement à l'office.
 2
 
@@ -274,19 +261,18 @@ prestataire pour procéder aux examens nécessaires à son établissement.
 
 Les frais de premier bilan sont pris en charge entièrement lorsqu'il conclut à la
 nécessité d'un traitement pris en charge par l'office. A défaut, ils le sont
-partiellement dans la mesure prescrite par le département de l'éducation et de
-la famille (ci-après: le département).
+partiellement dans la mesure prescrite par le département.
 3. Education
 précoce
 spécialisée
 
 Art. 9 1Les demandes de premier bilan, qui émanent des parents ou de toute
-autre personne ou autorité en relation avec l’enfant, sont transmises
-directement au service éducatif itinérant.
-2
-
+autre personne ou autorité en relation avec l’enfant, sont transmises directement
+au service éducatif itinérant.
 Ce dernier procède aux examens nécessaires à l’établissement d’un premier
 bilan.
+2
+
 Prise en charge
 
 Art. 10 Le canton prend en charge le premier bilan d’orthophonie dont il
@@ -296,9 +282,8 @@ assume les frais de traitement au sens de l’article 14 du présent règlement.
 
 4
 
-er
-
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et A du 1er
+juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
 
 410.131.6
 Section 2: Procédure
@@ -316,14 +301,14 @@ complémentaire
 Art. 12 1Lorsqu’il estime qu’un avis complémentaire de nature médicale est
 nécessaire, l’office en informe les représentants légaux de l’enfant, à charge
 pour ces derniers de requérir un tel avis auprès du spécialiste ad hoc.
-2
-
 L’office prend en charge les frais d’établissement des avis qui ne sont pas
 remboursés par les caisses-maladie.
+2
+
 Décision
 
-Art. 1312) 1L'office décide en principe de l'octroi de mesures en vue de leur
-mise en œuvre durant l'année scolaire suivante.
+Art. 1312) 1L'office décide en principe de l'octroi de mesures en vue de leur mise
+en œuvre durant l'année scolaire suivante.
 2
 
 Les mesures peuvent être déployées en cours d'année ou à l'échéance d'un
@@ -331,8 +316,8 @@ semestre lorsque l'office conclut à des besoins urgents ou hautement
 prioritaires.
 3
 
-L'office précise les modalités d'application et fixe les délais applicables au
-dépôt des demandes.
+L'office précise les modalités d'application et fixe les délais applicables au dépôt
+des demandes.
 Prise en charge
 
 Art. 14 Seuls les traitements entrepris après réception de la décision positive
@@ -355,16 +340,16 @@ Signalement
 Art. 16 Sur demande ou avec l’accord de leurs représentants légaux, les
 enfants sourds, malentendants, malvoyants ou atteints de graves troubles de
 l’élocution ou du langage font l’objet d’un signalement à l’office par
-l’établissement scolaire concerné, accompagné du préavis positif de
-l’inspection de l’enseignement spécialisé.
+l’établissement scolaire concerné, accompagné du préavis positif de l’inspection
+de l’enseignement spécialisé.
 
 Expertise
 
 Art. 17
 
-1
-
 L’office procède aux investigations nécessaires.
+
+1
 
 2
 
@@ -373,9 +358,7 @@ Il requiert en cas de besoin une expertise médicale ou autre.
 12)
 13)
 
-er
-
-Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 janvier 2017
+Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 er janvier 2017
 RSN 152.130
 
 5
@@ -400,14 +383,14 @@ Organisation et procédure
 Section 1: Signalements et indications
 Signalement
 
-Art. 19 1Sur demande des représentants légaux ou de toute autre personne
-ou autorité en relation avec l’enfant, l’établissement scolaire concerné signale
-le cas à l’office.
-2
-
+Art. 19 1Sur demande des représentants légaux ou de toute autre personne ou
+autorité en relation avec l’enfant, l’établissement scolaire concerné signale le
+cas à l’office.
 Le signalement est accompagné de l’accord écrit des représentants légaux,
 ainsi que des informations nécessaires à une première évaluation du cas par
 l’office.
+2
+
 3
 
 Pour les enfants en âge préscolaire, le signalement est adressé directement à
@@ -433,10 +416,10 @@ Communication
 
 Art. 22 1L’indication est communiquée aux représentants légaux et aux
 partenaires concernés.
-2
-
 L’école spécialisée concernée reçoit également de l’office le dossier de
 l’intéressé.
+2
+
 Accès au dossier
 
 Art. 23 Sur demande, le dossier peut être consulté par les représentants
@@ -458,31 +441,37 @@ Art. 25 A l’issue du stage, un projet de prise en charge scolaire et éducativ
 en coordination avec une éventuelle prise en charge thérapeutique, est discuté
 avec les représentants légaux, puis soumis à l’office.
 
-Procédure
+Décision
 
-Art. 26 1L’office rend sa décision dans un délai maximal de trois mois dès que
-le dossier est complet.
+Art. 2614) 1L’office décide en principe de l’octroi de mesures en vue de leur mise
+en œuvre durant l’année scolaire suivante.
+Les mesures peuvent être déployées en cours d’année ou à l’échéance d’un
+semestre lorsque l’office conclut à des besoins urgents ou hautement
+prioritaires.
 2
 
-Les modalités de recours sont régies par l’article 15 du présent règlement.
+L’office précise les modalités d’application et fixe les délais applicables au
+dépôt des demandes.
+3
 
 Section 3: Communication de données
-Communication de Art. 27 Lors du dépôt d’une demande de prise en charge pour une formation
-données
+Lors du dépôt d’une demande de prise en charge pour une formation
 professionnelle initiale auprès de l’office de l’assurance-invalidité compétent, le
-
 dossier de l’intéressé est transmis à cet office, ainsi que toutes les données
 nécessaires au traitement de la demande.
+
+Communication de Art. 27
+données
 
 TITRE V
 Commission de conseil et d’expertise
 Nomination et
 composition
 
-Art. 2814) La commission de conseil et d’expertise en matière de pédagogie
-spécialisée (ci-après: la commission), est une commission consultative
-nommée au début de chaque législature par le département, et composée des
-personnes suivantes:
+Art. 2815) La commission de conseil et d’expertise en matière de pédagogie
+spécialisée (ci-après: la commission), est une commission consultative nommée
+au début de chaque législature par le département, et composée des personnes
+suivantes:
 a) un-e représentant-e par école spécialisée au sens de l’article 18;
 b) deux représentants des directions de l’enseignement obligatoire;
 c) un-e représentant-e de la filière 4 de l’ANMEA (Association neuchâteloise
@@ -497,21 +486,20 @@ j) un-e représentant-e du SPAJ;
 k) un-e représentant-e de l'OCOSP;
 l) un médecin;
 m) un membre de l’association neuchâteloise de pédiatrie;
-n) deux représentants des associations de parents siégeant au sein de la
-commission cantonale d’intégration scolaire;
-o) le-la chef-fe de l’office, qui en assure la présidence.
 
 14)
+15)
 
-er
-
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015 et A du 22
-er
-novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+Teneur selon A du 1er juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015 et A du 22
+novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 
 7
 
 410.131.6
+n) deux représentants des associations de parents siégeant au sein de la
+commission cantonale d’intégration scolaire;
+o) le-la chef-fe de l’office, qui en assure la présidence.
 Tâches
 
 Art. 29 La commission a pour tâches de prendre connaissance et d’examiner
@@ -543,8 +531,8 @@ présidé par le-la chef-fe d’office.
 
 Le bureau, dont le nombre de membres est inférieur à celui de la commission,
 mais au moins égal à trois, invite au minimum deux autres membres de la
-commission, des experts et toute autre personne dont l’apport est nécessaire
-au traitement des questions et dossiers mis à l’ordre du jour.
+commission, des experts et toute autre personne dont l’apport est nécessaire au
+traitement des questions et dossiers mis à l’ordre du jour.
 3
 
 Le bureau se réunit aussi souvent que nécessaire.
@@ -562,8 +550,8 @@ Art. 33 1Les membres de la commission, du bureau et leurs invités sont tenus
 à un devoir général de réserve et de discrétion.
 2
 
-Les dispositions particulières applicables en matière de secret de fonction et
-de secret médical demeurent réservées.
+Les dispositions particulières applicables en matière de secret de fonction et de
+secret médical demeurent réservées.
 
 TITRE VI
 Dispositions financières
@@ -571,28 +559,25 @@ CHAPITRE PREMIER
 Disposition générale
 Principe
 
-Art. 3415) 1Le canton assure le paiement des prestations individuelles en
+Art. 3416) 1Le canton assure le paiement des prestations individuelles en
 matière de formation scolaire spéciale auparavant prises en charge par
 l’assurance-invalidité, les charges occasionnées par la scolarisation spéciale
 extracantonale, ainsi que les frais de construction et d’exploitation des écoles
 spécialisées au sens de l’article 18.
-2
 
-Sous réserve des dispositions ci-dessous, le règlement d'exécution de la loi
-sur l'aide financière aux établissements spécialisés pour enfants et
-adolescents du canton (RELESEA)16) est applicable.
-
-15)
 16)
 
 8
 
-er
-
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
-RSN 832.101
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
 
 410.131.6
+2
+
+Sous réserve des dispositions ci-dessous, le règlement d'exécution de la loi sur
+l'aide financière aux établissements spécialisés pour enfants et adolescents du
+canton (RELESEA)17) est applicable.
+
 CHAPITRE 2
 Mesures pédago-thérapeutiques ambulatoires
 Modalités
@@ -601,9 +586,9 @@ Art. 35 1Les tarifs applicables aux prestations allouées au titre de mesures
 pédago-thérapeutiques ambulatoires sont fixés dans le cadre des conventions
 tarifaires négociées entre les associations professionnelles concernées et le
 département.
-2
-
 Si aucun accord ne peut être trouvé, les tarifs sont fixés par le Conseil d’Etat.
+
+2
 
 CHAPITRE 3
 Ecoles spécialisées
@@ -615,15 +600,12 @@ surveillance financière et pédagogique de l’office.
 Participation des
 parents
 
-Art. 3717) 1Le montant de la participation équitable des parents aux frais de
+Art. 3718) 1Le montant de la participation équitable des parents aux frais de
 pension d’un interne s’élève à 22 francs par jour, et à 11.50 francs par repas
 principal pour un externe.
 2
 
-En outre, lorsqu’un interne perçoit une allocation pour impotent (API) ainsi que
-la contribution aux frais de pension de la part de l’assurance-invalidité, les
-représentants légaux en versent l’intégralité à l’établissement qui l’accueille, au
-prorata du nombre de jours de présence effectifs de l’enfant en internat.
+Abrogé.
 
 CHAPITRE 4
 Organismes formant des spécialistes
@@ -642,68 +624,105 @@ traitements effectués avant le 1er janvier 2008, le solde étant pris en charge
 l’office.
 
 Disposition
-transitoire
+transitoire relative
+au concept
+cantonal de
+pédagogie
+spécialisée
 
-Art. 39bis18) 1Outre les critères médicaux définis à l'article 3 du présent
-règlement, sont pris en charge par des mesures pédago-thérapeutiques les
-troubles psychomoteurs graves diagnostiqués sur la base des tests M-ABC,
-NP-MOT.
+Art. 39bis19) 1Outre les critères définis à l'article 3 du présent règlement, sont
+pris en charge par des mesures pédago-thérapeutiques les troubles
+psychomoteurs graves diagnostiqués sur la base des tests M-ABC, NP-MOT.
 2
 
-D'autres troubles psychomoteurs graves diagnostiqués par observation
-clinique sur la base des échelles de développement reconnues peuvent être
-pris en charge.
+D'autres troubles psychomoteurs graves diagnostiqués par observation clinique
+sur la base des échelles de développement reconnues peuvent être pris en
+charge.
 
 17)
 
-er
-
-Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1 avril 2008 et A du
-er
-16 novembre 2011 (FO 2011 N° 46) avec effet au 1 janvier 2012
+RSN 832.101
+Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1er avril 2008, A du 16
+novembre 2011 (FO 2011 N° 46) avec effet au 1 er janvier 2012
+19) Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et modifié par
+A du 1er juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
 18)
-er
-Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
 
 9
 
 410.131.6
+3
+
+Outre les critères définis à l'article 3 du présent règlement, sont pris en charge
+par des mesures d’orthophonie, aux conditions fixées dans les directives de
+l’office, les troubles du développement du langage oral, de la communication,
+du débit, de la voix et de la tonalité, de l’oralité, d’apprentissage de la lecture,
+d’apprentissage de la production écrite et d’apprentissage de la numération et
+du calcul.
+4
+
+Dans les limites du concept cantonal de pédagogie spécialisée, le département
+peut déterminer, dans une directive, la prise en charge d’autres mesures et
+prestations.
 Modification du
 droit antérieur
 
 Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
-culture et des sports, du 18 octobre 200619), est modifié comme suit:
-Art. 4, al. 4 et 5, let. c20)
-Art. 5, al. 4, let. c (nouvelle)21)
-Art. 7a (nouveau)22)
+culture et des sports, du 18 octobre 200620), est modifié comme suit:
+Art. 4, al. 4 et 5, let. c21)
+Art. 5, al. 4, let. c (nouvelle)22)
+Art. 7a (nouveau)23)
+Le règlement d’exécution de la loi sur l’aide financière aux établissements
+spécialisés pour enfants et adolescents du canton, du 29 mars 198924), est
+modifié comme suit:
 2
 
-Le règlement d’exécution de la loi sur l’aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 198923), est
-modifié comme suit:
-Article 3a (nouveau)24)
+Article 3a (nouveau)25)
+Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
+29 mars 198926), est modifié comme suit:
 3
 
-Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
-29 mars 198925), est modifié comme suit:
-Article 4a (nouveau)26)
+Article 4a (nouveau)27)
+L’arrêté concernant l’orthophonie, du 2 février 200528), est modifié comme suit:
+
 4
 
-L’arrêté concernant l’orthophonie, du 2 février 200527), est modifié comme suit:
-Article premier28)
-Art. 229)
-Art. 3, note marginale (nouvelle)30)
-Art. 431)
-
+Article premier29)
+Art. 230)
+Art. 3, note marginale (nouvelle)31)
+Art. 432)
+Le règlement concernant l’exercice des professions médicales et des autres
+professions de la santé, du 2 mars 199833), est modifié comme suit:
 5
 
-Le règlement concernant l’exercice des professions médicales et des autres
-professions de la santé, du 2 mars 199832), est modifié comme suit:
-Art. 41, al. 233)
+Art. 41, al. 234)
+
+20)
+
+RSN 152.100.05
+Abrogés dans ledit R
+22) Texte inséré dans ledit R
+23) Texte inséré dans ledit R
+24) RSN 832.101
+25) Texte inséré dans ledit R
+26) RSN 820.221
+27) Texte inséré dans ledit R
+28) RSN 410.840
+29) Texte inséré dans ledit A
+30) Texte inséré dans ledit A
+31) Texte inséré dans ledit A
+32) Texte inséré dans ledit A
+33) RSN 801.100
+34) Texte inséré dans ledit R
+21)
+
+10
+
+410.131.6
 Abrogation
 
 Art. 41 L’article 6 de l’arrêté fixant les modalités de subventionnement des
-dépenses scolaires (scolarité obligatoire), du 20 décembre 200034), est abrogé.
+dépenses scolaires (scolarité obligatoire), du 20 décembre 200035), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -719,38 +738,8 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-19)
+35)
 
-RSN 152.100.05
-Abrogés dans ledit R
-21)
-Texte inséré dans ledit R
-22)
-Texte inséré dans ledit R
-23)
-RSN 832.101
-24)
-Texte inséré dans ledit R
-25)
-RSN 820.221
-26)
-Texte inséré dans ledit R
-27)
-RSN 410.840
-28)
-Texte inséré dans ledit A
-29)
-Texte inséré dans ledit A
-30)
-Texte inséré dans ledit A
-31)
-Texte inséré dans ledit A
-32)
-RSN 801.100
-33)
-Texte inséré dans ledit R
-34)
 RSN 410.106
-20)
 
-10
+11
