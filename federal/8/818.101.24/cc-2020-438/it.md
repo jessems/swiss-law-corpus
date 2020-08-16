@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200816-it-pdf-a.pdf"
+version: "2020-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200817-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 16 agosto 2020)
+del 19 giugno 2020 (Stato 17 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -744,10 +744,11 @@ Allegato 127
 (art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
-Tutti gli Stati al di fuori dello spazio Schengen, tranne
-–
+Tutti gli Stati al di fuori dello spazio Schengen, tranne:
 
 27
+
+–
 
 Andorra
 
@@ -856,67 +857,90 @@ Restrizioni del traffico transfrontaliero delle persone
 
 Lotta contro le malattie
 
-Allegato 4
+Allegato 429
 (art. 11 cpv. 1, 19 cpv. 1, 21 cpv. 2, 24 cpv. 1 e 3)
 
 Elenco dei medicamenti, dei dispositivi medici e dei dispositivi
 di protezione importanti (materiale medico importante)
 1. Principi attivi nonché medicamenti contenenti i principi attivi
 elencati
-1. Lopinavir/Ritonavir
-2. Idrossiclorochina
-3. Tocilizumab
-4. Remdesivir
-5. Propofol
-6. Midazolam
-7. Chetamina
-8. Desmedetomidina
-9. Etomidato
-10. Sufentanil
-11. Remifentanyl
-12. Bromuro di rocuronio
-13. Atracurio besilato
-14. Sussametonio
-15. Cisatracurio
-16. Noradrenalina
-17. Adrenalina
-18. Insulina
-19. Fentanyl
-20. Eparina
-21. Morfina
+1. Tocilizumab
+2. Remdesivir
+3. Propofol
+4. Midazolam
+5. Chetamina
+6. Desmedetomidina
+7. Dobutamina
+8. Sufentanil
+9. Remifentanyl
+10. Rocuronio
+11. Atracurio
+12. Sussametonio
+13. Noradrenalina
+14. Adrenalina
+15. Insulina
+16. Fentanyl
+17. Eparina
+18. Argatroban
+19. Morfina
+20. Paracetamolo (parenterale)
+21. Metamizolo (parenterale)
 22. Lorazepam
-23. Azitromicina
+23. Desametasone
 24. Amoxicillina-acido clavulanico
 25. Piperacillina/Tazobactam
 26. Meropenem
-27. Imipenem/Cilastatina
-28. Cefuroxima
+29
+
 16
+
+Nuovo testo giusta il n. I dell’O dell’UFSP del 5 ago. 2020, in vigore dal 17 ago. 2020
+(RU 2020 3515).
 
 Ordinanza 3 COVID-19
 
 818.101.24
 
+27. Imipenem/Cilastatina
+28. Cefuroxima
 29. Ceftriaxone
 30. Amikacina
 31. Posaconazolo
-32. Vaccino contro la COVID-19
-33. Vaccino antinfluenzale
-34. Vaccini contro le polmoniti batteriche (Prevenar 13 e Pneumovax 23)
-35. Gas medicinali
+32. Fluconazolo
+33. Voriconazolo
+34. Caspofungina
+35. Esmololo (parenterale)
+36. Metoprololo (parenterale)
+37. Labetalolo (parenterale)
+38. Clonidina
+39. Amiodarone
+40. Furosemide
+41. Vaccini contro la COVID-19
+42. Vaccino antinfluenzale
+43. Vaccino contro la polmonite batterica (Prevenar 13)
+44. Immunoterapia contro la COVID-19
+45. Gas medicinali
 
 2. Dispositivi medici
 1. Respiratori
 2. Apparecchi di monitoraggio per la medicina intensiva
-3. Dispositivi medico-diagnostici in vitro («test COVID-19»)
-4. Mascherine chirurgiche / Mascherine da sala operatoria
+3. Dispositivi medico-diagnostici in vitro («test COVID-19», inclusi i componenti
+preanalitici e gli strumenti)
+4. Mascherine chirurgiche / Mascherine da sala operatoria (Mascherine igieniche)
 5. Guanti chirurgici / Guanti per visita medica
 6. Ossigeno medicinale
 7. Soluzioni per infusioni
+8. Set per i prelievi (tubi e tamponi)
 
 3. Dispositivi di protezione individuale e altri dispositivi
-1. Mascherine igieniche
+1. Mascherine di protezione delle vie respiratorie
 2. Mascherine di protezione
+17
+
+818.101.24
+
+Lotta contro le malattie
+
 3. Guanti monouso
 4. Camici protettivi
 5. Indumenti protettivi
@@ -925,13 +949,13 @@ Ordinanza 3 COVID-19
 8. Disinfettanti per le superfici
 9. Articoli d’igiene per la medicina intensiva (p. es. traverse assorbenti, pannolini
 per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaringeo)
+10. Etanolo
 
-17
+18
+
+Ordinanza 3 COVID-19
 
 818.101.24
-
-Lotta contro le malattie
-
 Allegato 5
 (art. 21 cpv. 1 e 3, 22 cpv. 1)
 
@@ -941,4 +965,10 @@ Elenco dei principi attivi per il trattamento della COVID-19
 3. Remdesivir
 4. Tocilizumab somm. intravenosa in mg
 
-18
+19
+
+818.101.24
+
+20
+
+Lotta contro le malattie

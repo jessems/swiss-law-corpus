@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200816-de-pdf-a.pdf"
+version: "2020-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200817/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200817-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 16. August 2020)
+vom 19. Juni 2020 (Stand am 17. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -836,67 +836,89 @@ Einschränkungen des grenzüberschreitenden Personenverkehrs
 
 Krankheitsbekämpfung
 
-Anhang 4
+Anhang 429
 (Art. 11 Abs. 1, 19 Abs. 1, 21 Abs. 2 sowie 24 Abs. 1 und 3)
 
 Liste der wichtigen Arzneimittel, Medizinprodukte
 und Schutzausrüstungen (wichtige medizinische Güter)
 1. Wirkstoffe sowie Arzneimittel mit den aufgeführten Wirkstoffen
-1. Lopinavir/Ritonavir
-2. Hydroxychloroquine
-3. Tocilizumab
-4. Remdesivir
-5. Propofol
-6. Midazolam
-7. Ketamine
-8. Dexmedetomidine
-9. Etomidat
-10. Sufentanil
-11. Remifentanyl
-12. Rocuronium Bromide
-13. Atracurium Besilate
-14. Suxamethonium
-15. Cisatracurium
-16. Noradrenalin
-17. Adrenalin
-18. Insulin
-19. Fentanyl
-20. Heparin
-21. Morphin
+1. Tocilizumab
+2. Remdesivir
+3. Propofol
+4. Midazolam
+5. Ketamin
+6. Dexmedetomidin
+7. Dobutamin
+8. Sufentanil
+9. Remifentanyl
+10. Rocuronium
+11. Atracurium
+12. Suxamethonium
+13. Noradrenalin
+14. Adrenalin
+15. Insulin
+16. Fentanyl
+17. Heparin
+18. Argatroban
+19. Morphin
+20. Paracetamol (parenteral)
+21. Metamizol (parenteral)
 22. Lorazepam
-23. Azithromycin
+23. Dexamethason
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-27. Imipenem/Cilastatin
-28. Cefuroxim
+29
 
 16
+
+Fassung gemäss Ziff. I der V des BAG vom 5. Aug. 2020, in Kraft seit 17. Aug. 2020
+(AS 2020 3515).
 
 Covid-19-Verordnung 3
 
 818.101.24
 
+27. Imipenem/Cilastatin
+28. Cefuroxim
 29. Ceftriaxon
 30. Amikazin
 31. Posaconazol
-32. Covid-19-Impfstoffe
-33. Impfstoff gegen Influenza
-34. Impfstoffe gegen bakterielle Pneumonie (Prevenar 13 und Pneumovax 23)
-35. Medizinalgase
+32. Fluconazol
+33. Voriconazol
+34. Caspofungin
+35. Esmolol (parenteral)
+36. Metoprolol (parenteral)
+37. Labetalol (parenteral)
+38. Clonidin
+39. Amiodaron
+40. Furosemid
+41. Covid-19-Impfstoffe
+42. Impfstoffe gegen Influenza
+43. Impfstoff gegen bakterielle Pneumonie (Prevenar 13)
+44. Covid-19-Immun-Therapeutika
+45. Medizinalgase
 
 2. Medizinprodukte
 1. Beatmungsgeräte
 2. Überwachungsgeräte in der Intensivmedizin
-3. In-vitro-Diagnostika («Covid-19-Tests»)
-4. Chirurgische Masken / OP-Masken
+3. In-vitro-Diagnostika («Covid-19-Tests», einschliesslich präanalytische
+Bestandteile und Instrumente)
+4. Chirurgische Masken / OP-Masken (Hygienemasken)
 5. Chirurgische Handschuhe / Untersuchungshandschuhe
 6. Medizinischer Sauerstoff
 7. Infusionslösungen
+8. Probenahme-Kits (Röhrchen und Tupfer)
 
 3. Persönliche Schutzausrüstungen und weitere Ausrüstung
-1. Hygienemasken
+1. Atemschutzmasken
 2. Schutzmasken
+17
+
+818.101.24
+
+Krankheitsbekämpfung
+
 3. Einweghandschuhe
 4. Überschürzen
 5. Schutzanzüge
@@ -906,12 +928,13 @@ Covid-19-Verordnung 3
 9. Hygieneartikel in der Intensivmedizin (z. B. absorbierende Unterlagen, Windeln,
 
 Rectalkollektoren, Artikel zur Mund- und Rachenhygiene)
+10. Ethanol
 
-17
+18
 
 818.101.24
 
-Krankheitsbekämpfung
+Covid-19-Verordnung 3
 
 Anhang 5
 (Art. 21 Abs. 1 und 3 sowie 22 Abs. 1)
@@ -922,4 +945,10 @@ Liste der Wirkstoffe für die Behandlung von Covid-19
 3. Remdesivir
 4. Tocilizumab i.v.in mg
 
-18
+19
+
+818.101.24
+
+20
+
+Krankheitsbekämpfung

@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200816-fr-pdf-a.pdf"
+version: "2020-08-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200817-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 16 août 2020)
+du 19 juin 2020 (Etat le 17 août 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -887,67 +887,90 @@ Limitation du trafic transfrontalier des personnes
 
 Lutte contre les maladies
 
-Annexe 4
+Annexe 429
 (art. 11, al. 1, 19, al. 1, 21, al. 2, et 24, al. 1 et 3)
 
 Liste des médicaments, dispositifs médicaux et équipements
 de protection importants (biens médicaux importants)
 1. Substances actives et médicaments contenant les substances actives
 mentionnées
-1. Lopinavir/Ritonavir
-2. Hydroxychloroquine
-3. Tocilizumab
-4. Remdésivir
-5. Propofol
-6. Midazolam
-7. Kétamine
-8. Dexmédétomidine
-9. Étomidat
-10. Sufentanil
-11. Rémifentanil
-12. Rocuronium bromure
-13. Atracurium bésilate
-14. Suxaméthonium
-15. Cisatracurium
-16. Noradrénaline
-17. Adrénaline
-18. Insuline
-19. Fentanyl
-20. Héparine
-21. Morphine
+1. Tocilizumab
+2. Remdésivir
+3. Propofol
+4. Midazolam
+5. Kétamine
+6. Dexmédétomidine
+7. Dobutamine
+8. Sufentanil
+9. Rémifentanil
+10. Rocuronium
+11. Atracurium
+12. Suxaméthonium
+13. Noradrénaline
+14. Adrénaline
+15. Insuline
+16. Fentanyl
+17. Héparine
+18. Argatroban
+19. Morphine
+20. Paracétamol (parentéral)
+21. Métamizole (parentéral)
 22. Lorazépam
-23. Azithromycine
+23. Dexaméthasone
 24. Co-Amoxicilline
 25. Pipéracilline/Tazobactam
 26. Méropénem
-27. Imipénem/Cilastatine
-28. Céfuroxime
+29
+
 16
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 août 2020, en vigueur depuis le
+17 août 2020 (RO 2020 3515).
 
 O 3 COVID-19
 
 818.101.24
 
+27. Imipénem/Cilastatine
+28. Céfuroxime
 29. Ceftriaxone
 30. Amikacine
 31. Posaconazole
-32. Vaccins contre le COVID-19
-33. Vaccin contre l’influenza
-34. Vaccin contre la pneumonie bactérienne (Prevenar 13 et Pneumovax 23)
-35. Gaz médicaux
+32. Fluconazole
+33. Voriconazole
+34. Caspofungine
+35. Esmolol (parentéral)
+36. Métoprolol (parentéral)
+37. Labétalol (parentéral)
+38. Clonidine
+39. Amiodarone
+40. Furosémide
+41. Vaccins contre le COVID-19
+42. Vaccins contre l’influenza
+43. Vaccin contre la pneumonie bactérienne (Prevenar 13)
+44. Immunothérapie contre le COVID-19
+45. Gaz médicaux
 
 2. Dispositifs médicaux
 1. Appareils de respiration
-2. Systèmes de mesure des états et des fonctions de l’organisme
-3. Diagnostic in vitro («tests COVID-19»)
-4. Masques chirurgicaux/ masques OP
+2. Appareils de surveillance en médicine intensive
+3. Diagnostics in vitro («tests COVID-19», y compris les composantes
+pré-analytiques et les instruments)
+4. Masques chirurgicaux / masques OP (masques d’hygiène)
 5. Gants chirurgicaux / gants d’examen
 6. Oxygène médical
 7. Solutions de perfusion
+8. Set de prélèvements (tubes et écouvillons)
 
 3. Équipements de protection individuelle et autres équipements
-1. Masques d’hygiène
+1. Masques de protection respiratoire
 2. Masques de protection
+17
+
+818.101.24
+
+Lutte contre les maladies
+
 3. Gants à usage unique
 4. Surblouses
 5. Vêtements de protection
@@ -955,14 +978,15 @@ O 3 COVID-19
 7. Désinfectant pour les mains
 8. Désinfectant de surfaces
 9. Articles d’hygiène en médecine intensive (p. ex. tapis médicaux absorbants,
-couches, entérocollecteurs rectaux, articles pour l’hygiène buccale et de la gorge)
+couches, entérocollecteurs rectaux, articles pour l’hygiène buccale et de la
+gorge)
+10. Éthanol
 
-17
+18
+
+O 3 COVID-19
 
 818.101.24
-
-Lutte contre les maladies
-
 Annexe 5
 (art. 21, al. 1 et 3, et 22, al. 1)
 
@@ -972,4 +996,10 @@ Liste des substances actives pour le traitement du COVID-19
 3. Remdésivir
 4. Tocilizumab i.v. en mg
 
-18
+19
+
+818.101.24
+
+20
+
+Lutte contre les maladies
