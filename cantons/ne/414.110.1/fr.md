@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2018-08-20"
-source: "https://www.lexfind.ch/tolv/57537/fr"
+version: "2020-08-17"
+source: "https://www.lexfind.ch/tolv/190935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général des filières de maturité professionnelle
 
 Etat au
-20 août 2018
+17 août 2020
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -57,20 +57,12 @@ s'organisent selon les modèles suivants:
 professionnels durant trois ou quatre ans en fonction de la formation initiale
 choisie;
 
-o
-
-FO 2015 N 34
-1)
-RS 412.10
-2)
-RS 412.103.1
-3)
-RSN 414.10
-4)
-RSN 414.110
-5)
-er
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+FO 2015 No 34
+1) RS 412.10
+2) RS 412.103.1
+3) RSN 414.10
+4) RSN 414.110
+5) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
 
 1
 
@@ -130,12 +122,11 @@ b) avoir suivi au moins 3 disciplines de niveau 2 parmi les 5 suivantes:
 français, mathématiques, allemand, sciences de la nature et anglais au
 second semestre de la 11e;
 c) comptabiliser 29 points sur les 5 disciplines ci-dessus en fin d’année.
-2
-
 Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
 minimum les conditions fixées par directive du département. Ces conditions
 font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
 l’élève n’est pas admissible en fin d’année.
+2
 
 6)
 
@@ -162,12 +153,12 @@ b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
 français, mathématiques, allemand, sciences de la nature et anglais au
 second semestre de la 11e;
 c) comptabiliser 26 points sur les 5 disciplines ci-dessus en fin d’année.
-2
-
 Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
 minimum les conditions fixées par directive du département. Ces conditions
 font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
 l’élève n’est pas admissible en fin d’année.
+2
+
 3
 
 Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
@@ -188,12 +179,12 @@ b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
 français, mathématiques, allemand, sciences de la nature et anglais au
 second semestre de la 11e;
 c) comptabiliser 26 points sur les 5 disciplines ci-dessus en fin d’année.
-2
-
 Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
 minimum les conditions fixées par directive du département. Ces conditions
 font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
 l’élève n’est pas admissible en fin d’année.
+2
+
 3
 
 Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
@@ -253,12 +244,12 @@ Art. 1010) 1Les élèves d’autres cantons issus de l’école publique sont ad
 comme élèves réguliers s’ils remplissent les conditions d’admission de leur
 canton pour la filière visée. Les conditions particulières fixées dans les accords
 intercantonaux restent réservées.
-2
-
 Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
 dossier par la direction de l’école sous un statut provisoire. La direction peut
 décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
 atteintes pour des raisons de maîtrise de la langue d’enseignement.
+2
+
 3
 
 Le statut provisoire implique que les conditions de promotion doivent être
@@ -266,20 +257,20 @@ atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
 de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se
 présenter dans une filière présentant des conditions d’accès au moins
 équivalentes.
-4
-
 Les conditions d’accès pour les élèves issus d’une école privée suisse sont
 définies dans une directive du département.
-5
+4
 
 Sur décision de la direction de l’école, un élève peut être soumis à un examen
 d’admission.
-6
+5
 
 En principe, les titulaires d’une maturité gymnasiale, d’une maturité
 professionnelle ou une maturité spécialisée n’ont pas la possibilité de suivre
 gratuitement une voie de maturité professionnelle subséquente. Le service se
 prononce sur une éventuelle dérogation.
+6
+
 Clause d'âge
 
 Art. 11 L'école se prononce, dans chaque cas, sur l'admission des élèves et
@@ -301,8 +292,7 @@ candidats est supérieur à la capacité d'accueil;
 
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-11)
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+11) Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 10)
 
 4
@@ -376,19 +366,18 @@ Les filières CFC/MP1 sont intégrées dans la pratique.
 
 Un stage en entreprise ou institution peut être imposé durant la formation. La
 personne en formation ne peut s’y soustraire.
-3
-
 Une directive de la direction de l’école précise les modalités et conditions du
 stage.
-4
+3
 
 Un contrat de stage est signé entre la personne en formation, l’entreprise et
 l’école. Les contrats d’une durée supérieure à 6 mois doivent être soumis au
 service.
-5
+4
 
 L’entreprise qui accueille un ou une stagiaire pour une durée supérieure à 6
 mois doit être au bénéfice d’une autorisation de former.
+5
 
 12)
 
@@ -476,9 +465,7 @@ c) obtenir dans les branches maturité professionnelle:
 
 6
 
-er
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016, A du 30 août
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A du 30 août
 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018 et A du 26 juin 2018 (FO
 2018 N° 28) avec effet au 20 août 2018
 
@@ -558,8 +545,7 @@ pas aux conditions de promotion.
 15)
 
 Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
-er
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
 
 7
 
@@ -648,9 +634,7 @@ professionnelle.
 
 8
 
-er
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
 
 414.110.1
 2
@@ -728,11 +712,8 @@ l'obtenir.
 17)
 18)
 
-er
-
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
-er
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 août 2016
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
 
 9
 
@@ -815,25 +796,14 @@ Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 414.110.1
 Promotion
 
-Art. 48 1En dérogation à l'article 23, les résultats sont suffisants lorsque
-l'élève satisfait aux conditions cumulatives suivantes:
-a) obtenir une moyenne semestrielle de toutes les branches de 4.0 au moins;
-b) obtenir une moyenne semestrielle dans la branche "Atelier" de 4.0 au
-moins;
-c) ne pas avoir plus de deux moyennes semestrielles de branche inférieures à
-4.0;
-d) la somme des écarts entre les moyennes semestrielles de branches de
-maturité insuffisantes et 4.0 doit être inférieure ou égale à 2.0;
-e) la somme des écarts entre les moyennes semestrielles de toutes les
-branches insuffisantes et 4.0 doit être inférieure ou égale à 3.0;
-f) ne pas avoir de moyenne semestrielle de branche inférieure à 2.0;
-g) l'ensemble des moyennes finales de branches de maturité déjà obtenues ne
-doit pas constituer en soi une situation d'échec à la maturité
-professionnelle.
+Art. 4820) 1En complément à l’article 23 et pour être promues dans le
+semestre subséquent, l’ensemble des moyennes finales de branches de
+maturité déjà obtenues par les personnes en formation ne doit pas constituer
+en soi une situation d’échec à la maturité professionnelle.
 2
 
-En dérogation à la lettre c), une insuffisance supplémentaire, mais supérieure
-ou égale à 3.0 est admise dans les branches de la formation CFC.
+Abrogé.
+
 Examen de
 maturité
 professionnelle
@@ -848,9 +818,6 @@ Arts appliqués, arts, culture
 Information et communication
 Mathématiques
 
-Diplôme de l'Ecole Art. 50
-d'arts appliqués
-
 Forme
 oral
 écrit et oral
@@ -859,10 +826,10 @@ pratique et oral
 pratique et écrit
 écrit
 
-1
-
-Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
+Diplôme de l'Ecole Art. 50 1Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
+d'arts appliqués
 N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au
+
 terme de sa formation, l'élève doit satisfaire aux conditions cumulatives
 suivantes:
 a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
@@ -878,21 +845,29 @@ f) obtenir une moyenne au travail de diplôme de 4.0 au moins.
 Les modalités du travail de diplôme pour les formations concernées sont
 fixées dans des directives de l'école.
 
-11
-
-414.110.1
 CHAPITRE 2
 Maturité économie et services, type "économie"
-Art. 5120)
+Art. 5121)
 Formation en
 école à plein
 temps
 
 Art. 52 Les filières maturité économie et services, type "économie" en école à
 plein temps font l'objet de deux règlements cantonaux séparés:
-a) filière selon le modèle 3i (intégré)21);
-b) filière selon le modèle 3+1 (concentré)22).
+a) filière selon le modèle 3i (intégré)22);
+b) filière selon le modèle 3+1 (concentré)23).
 
+20)
+
+Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet à la rentrée scolaire 2020-2021
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+22) RSN 414.110.15.1
+23) RSN 414.110.15.2
+21)
+
+11
+
+414.110.1
 Promotion dans la
 filière CFC/MP
 intégrée au CFC
@@ -900,7 +875,7 @@ d'employé de
 commerce voie
 duale
 
-Art. 5323) 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
+Art. 5324) 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
 non-promotion pour les branches CFC et qui n'a bénéficié d'aucune promotion
 conditionnelle dans le profil M, est soit promu conditionnellement dans le profil
 M ou soit recommandé pour un passage en profil E.
@@ -943,25 +918,12 @@ Economie et droit
 écrit
 écrit
 
-20)
-
-Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-RSN 414.110.15.1
-22)
-RSN 414.110.15.2
-23)
-Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
-21)
-
-12
-
-414.110.1
 Prise en compte
-Art. 54a24) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
+Art. 54a25) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
 des notes de
 la formation professionnelle initiale d'Employée de commerce/employé de
 branche de
-commerce avec certificat fédéral de capacité (CFC), du 26 septembre 201125),
+commerce avec certificat fédéral de capacité (CFC), du 26 septembre 201126),
 maturité dans le
 CFC d'employé de les prestations CFC pour les branches communes (français, allemand, italien)
 commerce profil E, sont arrondies au demi-point ou à l'entier.
@@ -995,9 +957,18 @@ gestionnaire du commerce de détail pour autant qu'ils remplissent les
 conditions.
 
 Branches de maturité
+24)
 
 Branches de CFC
 
+Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
+Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
+26) RS 412.101.221.73
+25)
+
+12
+
+414.110.1
 Français
 Allemand/Anglais/Italien
 Economie et droit,
@@ -1014,7 +985,7 @@ CHAPITRE 3
 Maturité santé et maturité travail social
 Admission
 
-Art. 5726) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
+Art. 5727) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
 cours de maturité et sensibilisation à la profession.
 
 Promotion pour le
@@ -1048,19 +1019,6 @@ promotion dans le semestre subséquent de la formation CFC sont:
 supérieure ou égale à 4.0;
 – une évaluation du stage accompli durant le semestre, s'il a lieu, supérieure
 ou égale à 4.0.
-24)
-
-er
-
-Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 avril 2016
-RS 412.101.221.73
-26)
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-25)
-
-13
-
-414.110.1
 2
 
 Un stage interrompu, sauf cas exceptionnel, est sanctionné par la note 1.0.
@@ -1099,6 +1057,13 @@ Examen de
 maturité
 
 Art. 61 L'examen de maturité porte sur les branches suivantes:
+27)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+13
+
+414.110.1
 Branches
 Français
 Allemand
@@ -1119,8 +1084,8 @@ Forme
 
 CHAPITRE 5
 Maturité technique, architecture et sciences de la vie
-Art. 6227)
-Art. 6328)
+Art. 6228)
+Art. 6329)
 Examen de
 maturité
 
@@ -1133,11 +1098,6 @@ Mathématiques (branche fondamentale)
 Sciences naturelles (physique, chimie)
 Mathématiques (branche spécifique)
 
-27)
-28)
-
-14
-
 Forme
 écrit et oral
 écrit et oral
@@ -1146,10 +1106,6 @@ Forme
 écrit
 écrit
 
-Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-
-414.110.1
 TITRE III
 Dispositions finales
 Entrée en vigueur
@@ -1168,7 +1124,7 @@ Abrogation
 
 Art. 66 Le présent règlement abroge:
 – le règlement organique des lycées d'enseignement professionnel, du 12 mai
-199929).
+199930).
 
 Recours
 
@@ -1178,12 +1134,21 @@ Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197930).
+et la juridiction administratives (LPJA), du 27 juin 197931).
 
+28)
+
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+30) FO 1999 N° 37
 29)
-30)
 
-FO 1999 N° 37
+14
+
+414.110.1
+
+31)
+
 RSN 152.130
 
 15
