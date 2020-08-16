@@ -3,188 +3,218 @@ jurisdiction: "NE"
 number: "414.110.02"
 title: "Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57621/fr"
+version: "2020-08-17"
+source: "https://www.lexfind.ch/tolv/200563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10906"
 format: "pdf"
 ---
 
 414.110.02
-28
-janvier
-2008
+17
+février
+2021
 
 Arrêté
 relatif au subventionnement des cours interentreprises
 dans le canton et hors du canton
 
-Etat au
-er
-1 août 2013
+État en
+août 2020
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la formation professionnelle, du 22 février 20051);
-vu le règlement d'application de la loi sur la formation professionnelle, du
-16 août 20062);
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur la formation professionnelle, du 22 février 20051) ;
+vu le règlement d'application de la loi sur la formation professionnelle, du 16 août
+20062) ;
+vu la loi sur le fonds pour la formation et le perfectionnement professionnels, du
+17 août 19993) ;
+vu le règlement d'exécution de la loi concernant la création d'un fonds pour la
+formation et le perfectionnement professionnels, du 3 mai 20004) ;
 vu le règlement relatif au subventionnement des cours interentreprises de la
-Conférence suisse des offices de la formation professionnelle, du 21 août
-2007;
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation, de la culture et des sports,
-arrête:
+Conférence suisse des offices de la formation professionnelle, du 21 août 2007 ;
+sur la proposition de la conseillère d'État, cheffe du département de l'éducation
+et de la famille,
+arrête :
 
-Principe
+Principes
 
-Article premier Les frais occasionnés par l'organisation des cours
-interentreprises sont subventionnés par un forfait versé par apprenant et par
-jour de cours.
+Article premier 1Les frais occasionnés par l'organisation des cours
+interentreprises sont financés par un subventionnement versé par apprenti-e
+sous contrat d’apprentissage neuchâtelois et par jour de cours.
+2
 
+Le subventionnement est accordé uniquement pour le nombre de jours
+maximum de cours interentreprises fixés par profession dans le plan de
+formation fédéral correspondant ou, s’il n’y est pas défini, dans l’ordonnance de
+formation pour la profession correspondante. Les jours dépassant ce nombre
+maximum ne sont pas financés et peuvent être facturés directement aux
+entreprises et institutions formatrices par le prestataire de cours.
+3
+
+Dans tous les cas, le versement du subventionnement ne doit pas entraîner de
+bénéfice pour le prestataire de cours.
+Base de référence
+du subventionnement
+Coût moyen
+suisse
+Exception au coût
+moyen suisse
+
+Art. 2 1Ce subventionnement est déterminé sur la base du règlement sur le
+subventionnement des cours interentreprises de la Conférence suisse des
+offices de la formation professionnelle (ci-après : CSFP). Il équivaut pour les
+apprenti-e-s sous contrat neuchâtelois au double du forfait fixé et publié selon le
+règlement précité.
+2
+
+La référence est le coût moyen suisse par profession, déterminé annuellement
+selon le règlement CSFP.
+
+FO 2021 No 7
+1) RSN 414.10
+2) RSN 414.110
+3) RSN 414.111
+4) RSN 414.111.0
+
+1
+
+414.110.02
+3
+
+La participation du fonds pour la formation et le perfectionnement
+professionnels (ci-après : FFPP) se réfère au coût moyen suisse. Sous réserve
+de l’alinéa 4 de l’article 2.
+4
+
+Le service en charge de la formation professionnelle (ci-après : le service) peut
+conclure avec un centre professionnel, de manière exceptionnelle, des accordscadres fixant un coût des cours interentreprises différent de celui de l’article 2,
+alinéa 2, sur une période déterminée.
 A. Cours
 organisés par
 les centres
 professionnels
 
-Art. 2 Les subventions cantonales et fédérales forfaitaires relatives aux cours
-interentreprises sont comprises dans le budget annuel des centres.
-
-Montant forfaitaire
-
-Art. 3 1Ces montants sont déterminés sur la base du règlement de la
-Conférence suisse des offices de la formation professionnelle. Lesdits
-montants bénéficient d'un coefficient de pondération de 2.
+Art. 3 1Les centres professionnels adressent une demande de subvention,
+pour les apprenti-e-s sous contrat neuchâtelois, au service en utilisant la
+plateforme dédiée à cet effet.
 2
 
-Par apprenant sous contrat d'apprentissage neuchâtelois et par jour de cours,
-un montant forfaitaire minimum de Fr. 100.- est attribué.
-Participation du
-FFPP
+Après examen de la demande, le service subventionne les cours
+interentreprises des apprenti-e-s sous contrat neuchâtelois conformément à
+l’article 2, alinéa 1.
+3
 
-Art. 4 Les centres professionnels ont la possibilité de réclamer au fonds pour
-la formation et le perfectionnement professionnels (ci-après: FFPP) de
-contribuer à la partie non-couverte par les contributions cantonales au sens du
-présent arrêté et par les recettes encaissées pour les apprenants d'autres
-cantons.
+Le FFPP verse une contribution pour la partie non-couverte par le canton pour
+les apprenti-e-s sous contrat neuchâtelois, mais au maximum du coût moyen
+suisse de l’article 2, alinéa 2. Le pourcentage de cette couverture est défini pour
+chaque année scolaire par le FFPP et validé par voie d’arrêté par le
+Département de l’éducation et de la famille.
+4
 
-Apprenants hors
+Le montant non couvert par le canton et le FFPP est à charge des centres
+professionnels.
+Apprenti-e-s avec
+contrat hors
 canton
 
-Art. 5 Pour les apprenants hors canton, les centres adressent aux offices
-concernés une facture annuelle, calculée conformément au règlement relatif
-au subventionnement des cours interentreprises de la Conférence des offices
-de la formation professionnelle.
-
-o
-
-FO 2008 N 9
-1)
-RSN 414.10
-2)
-RSN 414.110
-
-1
-
-414.110.02
-Participation des
-Art. 6 Pour les apprenants hors canton, les centres établissent à l'intention
-associations
-des associations professionnelles et/ou des formateurs une facture annuelle
-professionnelles et
-correspondant au solde non couvert par le versement prévu à l’article 5.
-des formateurs
-Durée
-supplémentaire
-
-Art. 7 1Pour tous les apprenants cantonaux ou hors canton, les frais liés aux
-jours de cours interentreprises excédant ceux prévus par les ordonnances sur
-la formation professionnelle initiale seront facturés aux associations
-professionnelles et/ou aux formateurs.
-2
-
-Les formateurs neuchâtelois pourront s'adresser au FFPP afin d'obtenir un
-remboursement partiel.
-Liste des
-contributions
-
-Art. 83) Le service des formations postobligatoires et de l'orientation tiendra à
-jour une liste des contributions par profession pour les durées légales comme
-pour les durées supplémentaires.
+Art. 4 Pour les apprenti-e-s sous contrat hors canton, les centres
+professionnels adressent aux offices et/ou entreprises formatrices concernés
+une facture annuelle, calculée conformément au règlement relatif au
+subventionnement des cours interentreprises de la CSFP.
 
 B. Cours
-organisés par
-des associations au plan
-cantonal
+Art. 5 1Les associations professionnelles mandatées au plan cantonal (ciorganisés par
+après : associations) adressent une demande de subvention, pour les apprentiles associations
+e-s sous contrat neuchâtelois, au service en utilisant la plateforme dédiée à cet
+mandatées
+dans le canton effet.
+2
 
-Art. 94) Les associations mandatées pour organiser des cours
-interentreprises dans le canton bénéficient d'une contribution fixée
+Après examen de la demande, le service subventionne les cours
+interentreprises des apprenti-e-s sous contrat neuchâtelois conformément à
+l’article 2, alinéa 1.
+3
+
+Le FFPP complète cette subvention pour la partie non-couverte par le canton,
+mais au maximum jusqu’au coût moyen suisse.
+4
+
+La partie qui dépasse le coût moyen suisse est à charge des associations ou
+facturée par les associations aux entreprises et institutions formatrices.
+5
+
+Pour les apprenti-e-s sous contrat hors canton, les associations adressent aux
+offices et entreprises formatrices concernés une facture annuelle, calculée
 conformément au règlement relatif au subventionnement des cours
-interentreprises de la Conférence suisse des offices de formation
-professionnelle.
-
-Participation du
-FFPP
-
-Art. 10 1Lesdites associations doivent s'adresser au FFPP pour obtenir la
-contribution pour les apprenants neuchâtelois.
-2
-
-Elles adresseront une facture aux offices concernés, pour obtenir les
-subventions cantonales et fédérales pour les apprenants non neuchâtelois,
-établie conformément à l'article 3 ci-dessus.
-Participation des
-Art. 11 Pour la partie non couverte par les contributions des cantons et du
-associations
-FFPP, elles établiront une facture à l'intention des associations et/ou des
-professionnelles et
-formateurs.
-des formateurs
-C. Cours
-organisés hors
-canton
-
-Art. 12 Le canton versera aux organisations qui mettent sur pied des cours
-interentreprises dans un autre canton, une contribution conformément au
-règlement relatif au subventionnement des cours interentreprises de la
-Conférence suisse des offices de formation professionnelle.
-
-Justification
-
-Art. 13 Dans tous les cas, le versement des subventions cantonales et
-fédérales ne doit pas entraîner de bénéfices pour l'organisateur.
-
-Abrogation
-
-Art. 14 Le présent arrêté abroge l'arrêté relatif au subventionnement des
-cours interentreprises du secteur commercial, du 3 novembre 20035).
-
-3)
-
-4)
-5)
+interentreprises de la CSFP.
+Après préavis favorable d’une association professionnelle, le service peut
+autoriser un centre de formation dans une entreprise ou un groupement
+d’entreprises à dispenser des cours interentreprises. Le subventionnement est
+celui applicable à l’association professionnelle.
+6
 
 2
-
-er
-
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-er
-2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-er
-Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet rétroactif au 1 janvier 2010
-FO 2003 N° 9
 
 414.110.02
+C. Cours
+Art. 6 1Les prestataires hors canton adressent une demande de subvention,
+organisés hors pour les apprenti-e-s sous contrat neuchâtelois, au service en utilisant la
+canton pour des
+plateforme dédiée à cet effet.
+apprenti-e-s
+sous contrat
+2
+Après examen de la demande, le service subventionne les cours
+neuchâtelois
+
+interentreprises des apprenti-e-s sous contrat neuchâtelois conformément à
+l’article 2, alinéa 1.
+3
+
+Le FFPP complète cette subvention pour la partie non-couverte par le canton,
+mais au maximum jusqu’au coût moyen suisse.
+4
+
+La partie qui dépasse le coût moyen suisse est à charge du prestataire ou
+facturée par le prestataire hors canton aux entreprises et institutions formatrices.
+Délais
+
+Art. 7 1Les demandes de subventions doivent être déposées au plus tard le 30
+juin de l’année scolaire en cours. À défaut, il n’est pas entré en matière sur la
+demande.
+2
+
+Un délai supplémentaire peut être accordé par le service, sur demande, mais
+celui-ci ne peut pas dépasser le 31 décembre qui suit l’année scolaire
+concernée.
+Abrogation
+
+Art. 8 Le présent arrêté abroge l’arrêté relatif au subventionnement des cours
+interentreprises dans le canton et hors du canton, du 28 janvier 20085).
+
+Droit transitoire
+
+Art. 9 1L’article 1, alinéa 2 ne sera applicable qu’à partir de l’année scolaire
+2022-2023 pour les centres professionnels qui ont, avant l’année scolaire 20202021, tenu compte du nombre de jours maximal selon l’ordonnance de formation
+correspondante. Dans l’intervalle, l’article 7, alinéa 1 de l’arrêté relatif au
+subventionnement des cours interentreprises dans le canton et hors du canton,
+du 28 janvier 2008 reste applicable.
+Pour les associations qui ont, avant l’année scolaire 2020-2021, tenu compte
+du nombre de jours maximal selon l’ordonnance de formation correspondante,
+l’article 9, alinéa 1, s’applique par analogie.
+2
+
 Entrée en vigueur
+et publication
 
-Art. 156) Le Département de l'éducation et de la famille est chargé de
-l'application du présent arrêté qui entre en vigueur au 1er janvier 2008.
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Art. 10 1Le présent arrêté entre en vigueur avec effet rétroactif à la rentrée
+scolaire 2020-2021.
+2
 
-6)
+Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
+législation neuchâteloise.
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+5)
+
+FO 2008 N° 9
 
 3
