@@ -1,72 +1,133 @@
 ---
 jurisdiction: "NE"
 number: "410.831"
-title: "Arrêté concernant la prise en charge par les bénéficiaires de prestations dans le domaine de la psychomotricité"
+title: "Arrêté concernant la reconnaissance par l’État des prestataires en psychomotricité"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/57269/fr"
+version: "2020-08-17"
+source: "https://www.lexfind.ch/tolv/190931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10835"
 format: "pdf"
 ---
 
 410.831
-18
-décembre
-2013
+1er
+juillet
+2020
 
 Arrêté
-concernant la prise en charge par les bénéficiaires de
-prestations dans le domaine de la psychomotricité
+concernant la reconnaissance par l’État des prestataires
+en psychomotricité
 
-Etat au
-er
-1 janvier 2014
+État au
+17 août 2020
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
+Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l'accord intercantonal sur la collaboration dans le domaine de la pédagogie
-spécialisée, du 25 octobre 20071);
-vu la loi concernant les émoluments, du 10 novembre 19202);
-vu la loi sur l'organisation scolaire (LOS), du 28 mars 19843);
+spécialisée, du 25 octobre 20071) ;
+vu la loi sur les subventions (LSub), du 1er février 19992) ;
 vu le règlement transitoire d'exécution de la loi fédérale concernant l'adoption
 et la modification d'actes dans le cadre de la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons
 (RPT) en matière de formation scolaire spéciale (REFOSCOS), du 19
-décembre 20074);
-sur la proposition de la conseillère d'Etat, cheffe du Département de
+décembre 20073) ;
+sur la proposition de la conseillère d'État, cheffe du Département de
 l'éducation et de la famille,
-arrête:
+arrête :
 
-Article premier 1Les prestations prodiguées par les thérapeutes du Centre
-de psychomotricité du canton de Neuchâtel, hors des besoins éducatifs
-particuliers reconnus par l'office de l'enseignement spécialisé, font l'objet d'une
-facturation au bénéficiaire ou à ses responsables légaux au tarif de 96 francs
-l'heure.
+Désignation des
+prestataires
+
+Article premier L'État, par le département en charge de l’éducation (ciaprès : le département), désigne les prestataires de service de mesures
+renforcées en psychomotricité.
+
+Conditions de la
+reconnaissance
+
+Art. 2 1Le département peut reconnaître comme prestataires de service en
+psychomotricité dans le domaine des mesures renforcées, les prestataires
+indépendant-e-s qui répondent aux critères suivants :
+a) détenir un diplôme reconnu par la CDIP dans le domaine de la
+psychomotricité ;
+b) justifier d’une pratique professionnelle équivalente à deux ans d’activité à
+plein temps ;
+c) assurer le suivi des enfants et jeunes avec diligence ;
+d) respecter les normes fixées par le département et l’office de l’enseignement
+spécialisé (ci-après : l’office) s’agissant du traitement administratif des
+dossiers, notamment en matière de communication des pièces et de délais.
+À titre exceptionnel et dans l’intérêt des bénéficiaires des prestations, une
+reconnaissance peut être accordée, en dérogation à l’alinéa 1, lettre b, à
+charge pour le bénéficiaire d’acquérir ou compléter ensuite, sous supervision
+d’un prestataire reconnu, la durée d’expérience professionnelle exigée.
 2
 
-Le tarif est appliqué au quart d'heure entier ou entamé.
+3
 
-Art. 2 L'arrêté relatif à la prise en charge, par le patient, de prestations
-médicales prodiguées par les médecins de l'office médico-pédagogique, du 22
-décembre 19975), est abrogé.
-Art. 3 1Le département de l'éducation et de la famille est chargé de
-l'application du présent arrêté qui entre en vigueur le 1er janvier 2014.
-2Il
-
-sera publié dans la Feuille officielle et inséré au recueil de la législation
-neuchâteloise.
-
-o
-
-FO 2013 N 51
-1)
-RSN 410.102
-2)
-RSN 152.150
-3)
-RSN 410.10
-4)
-RSN 410.131.6
-5)
-FO 1998 N° 9
+Lorsque tout ou partie des critères mentionnés à l'alinéa 1 ne sont plus
+respectés ou en cas de justes motifs, le département peut retirer la
+reconnaissance.
+FO 2020 No 27
+1) RSN 410.102
+2) RSN 601.8
+3) RSN 410.131.6
 
 1
+
+410.831
+Région de
+reconnaissance
+
+Art. 3 1Seuls les prestataires reconnus peuvent facturer à l’office des
+prestations en psychomotricité dans le domaine des mesures renforcées.
+2
+
+La reconnaissance de prestataire est octroyée par le département pour la
+facturation de prestations en faveur de bénéficiaires domiciliés dans une
+région déterminée.
+La reconnaissance peut être refusée en fonction de l’activité des prestataires
+reconnus exerçant déjà pour cette région.
+3
+
+4
+
+L'office peut exceptionnellement, si la situation particulière du bénéficiaire le
+justifie, autoriser un prestataire reconnu à facturer des prestations renforcées
+en dérogation à l’alinéa 2 du présent article.
+Centre de
+psychomotricité
+
+Art. 4 La reconnaissance des thérapeutes en psychomotricité exerçant dans
+le domaine des mesures renforcées pour le compte du Centre de
+psychomotricité est réglée dans les directives internes de l’office.
+
+Dispositions
+transitoires et
+abrogation
+
+Art. 5 1L'arrêté concernant la limitation provisoire de la reconnaissance par
+l'office de l'enseignement spécialisé de nouveaux prestataires en
+psychomotricité habilités à lui adresser leurs factures pour prise en charge par
+l'État, du 18 septembre 20134), est abrogé.
+2
+
+Les prestataires conservent le bénéfice de principe de la reconnaissance
+octroyée en application des anciennes dispositions. Est réservée sa
+modification sous forme d’une clause, au sens de l’article 3, alinéa 2.
+Entrée en vigueur
+et publication
+
+Art. 6
+
+1
+
+Le présent arrêté entre en vigueur le 17 août 2020.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+4)
+
+2
+
+FO 2013 N° 51
