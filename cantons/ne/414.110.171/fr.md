@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.171"
 title: "Règlement portant sur le cours préparatoire et l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires"
 lang: "fr"
-version: "2019-01-31"
-source: "https://www.lexfind.ch/tolv/64885/fr"
+version: "2020-08-17"
+source: "https://www.lexfind.ch/tolv/190934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12534"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ fédéral de maturité professionnelle ou d’un certificat de
 maturité spécialisée reconnu au niveau suisse d’être
 admis aux hautes écoles universitaires
 
-État au
-31 janvier 2019
+État en
+août 2020
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu l’ordonnance relative à l’examen complémentaire permettant aux titulaires
@@ -199,40 +199,44 @@ e) la personne candidate a échoué à l’examen du certificat de maturité
 professionnelle ou de maturité spécialisée.
 Écolage
 
-Art. 11 1Un écolage annuel, dont le montant est fixé par le Conseil d’État, est
+Art. 114) 1Un écolage annuel, dont le montant est fixé par le Conseil d’État, est
 exigé de tous les élèves.
 2
 
 La facturation se fait en deux fois et le délai de paiement est fixé au 31 juillet
-précédant la rentrée scolaire pour le premier semestre et au 31 janvier de
+précédant la rentrée scolaire pour le premier semestre et au 31 décembre de
 l’année scolaire en cours pour le deuxième semestre.
 La taxe d’inscription est décomptée du montant de l’écolage du premier
 semestre.
 3
 
 Le premier semestre débute formellement à la rentrée scolaire d’août, le
-deuxième semestre le 1er février.
+deuxième semestre le 1er janvier.
 4
 
 L’écolage n’est pas remboursé pour un semestre en cours.
 
 5
 
-Des frais d’écolage sont facturés, en sus, à l’élève domicilié dans un autre
-canton ou à l'étranger ainsi qu’à l’élève répétant la formation suite à un échec à
-6
+4)
+
+Teneur selon A du 21 août 2020 (FO 2020 N° 35) avec effet rétroactif à la rentrée scolaire
+2020-2021
 
 3
 
 414.110.171
+Des frais d’écolage sont facturés, en sus, à l’élève domicilié dans un autre
+canton ou à l'étranger ainsi qu’à l’élève répétant la formation suite à un échec à
 l’examen d’un montant équivalent à la contribution intercantonale et aux
 conditions prévus par l’accord intercantonal applicable.
+6
 
 CHAPITRE 4
 Fréquentation des cours, horaire et calendrier
 Fréquentation
 
-Art. 12 1L’école attend de l’élève une participation régulière aux cours, la
+Art. 125) 1L’école attend de l’élève une participation régulière aux cours, la
 réalisation du travail à faire à domicile, la préparation systématique des cours à
 venir et l’accomplissement dans les délais des travaux à mener de manière
 autonome.
@@ -243,7 +247,7 @@ parallèle aux études ne devrait pas excéder un taux d’occupation de 20%.
 
 L‘élève doit atteindre au minimum 80% de fréquentation des cours sur chaque
 semestre, quel que soit le motif de l’absence, pour pouvoir être admis au cours
-au 2ème semestre et pouvoir se présenter à l’examen.
+du 2ème semestre et pour pouvoir se présenter à l’examen.
 3
 
 La direction de l’école peut refuser l’accès au 2ème semestre à l’élève ne
@@ -252,7 +256,8 @@ remplissant pas les critères des alinéas 1, 2 et 3 de manière satisfaisante.
 
 En cas de répétition de l’année, il est possible d’obtenir du directeur ou de la
 directrice, sur demande et après analyse de la situation, une dispense de
-fréquentation d’une ou de plusieurs disciplines au 1er semestre.
+fréquentation d’une ou de plusieurs disciplines au 1er semestre. Le cours
+préparatoire ne peut être répété qu’une fois.
 5
 
 Les élèves sont soumis au règlement interne de l’école.
@@ -262,8 +267,8 @@ Les élèves sont soumis au règlement interne de l’école.
 Calendrier et
 horaire
 
-Art. 13 1Les cours se déroulent sur 38 semaines, selon le calendrier scolaire
-annuel de l’école.
+Art. 136) 1L’année scolaire, englobant les cours et l’examen, se déroule sur 38
+semaines, selon le calendrier annuel de l’école.
 2
 
 Les cours ont lieu à raison de 19 périodes par semaine.
@@ -283,25 +288,33 @@ l’état d’acquisition des connaissances. Elles ont une valeur indicative.
 
 CHAPITRE 6
 Examen complémentaire
-Inscription à
+Admission à
 l’examen
 complémentaire
 
-Art. 15 1L‘élève qui a suivi l’entier de la formation, sous réserve des
-éventuelles dispenses octroyées selon l’article 12, alinéa 5, peut s’inscrire à
-l’examen complémentaire.
-L‘élève candidat aux examens doit s’inscrire auprès de la direction de l’école
-jusqu’au 15 mars au plus tard.
-2
+5)
 
-La direction de l’école décide de l’admission à l’examen complémentaire de fin
-de formation sur la base des critères formulés à l’article 12 et des indications
-fournies par les enseignant-e-s.
-3
+6)
 
 4
 
+Teneur selon A du 21 août 2020 (FO 2020 N° 35) avec effet rétroactif à la rentrée scolaire
+2020-2021
+Teneur selon A du 21 août 2020 (FO 2020 N° 35) avec effet rétroactif à la rentrée scolaire
+2020-2021
+
 414.110.171
+Art. 157) 1La direction de l’école décide de l’admission des élèves à l’examen
+complémentaire de fin de formation sur la base des critères formulés à l’article
+12 du présent règlement et des indications fournies par les enseignant-e-s.
+Les élèves qui souhaitent ne pas se présenter à l’examen doivent en avertir la
+direction par écrit jusqu’au 15 mai précédant la session.
+2
+
+En cas de désistement tardif ou de non-présentation à l’examen, une décision
+d’échec est prononcée à la session.
+3
+
 Organisation
 
 Art. 16 L’examen ne peut pas être scindé ; une seule session est organisée
@@ -354,6 +367,14 @@ Experts
 Art. 20 1Les épreuves sont appréciées et notées par un jury qui comprend
 deux membres : l’enseignant-e examinateur ou examinatrice et un-e expert-e
 choisi-e en dehors du lycée.
+7)
+
+Teneur selon A du 21 août 2020 (FO 2020 N° 35) avec effet rétroactif à la rentrée scolaire
+2020-2021
+
+5
+
+414.110.171
 Lorsqu’un des membres du jury est victime d’un empêchement, le directeur ou
 la directrice prend les mesures nécessaires pour garantir le nombre requis
 d’experts.
@@ -369,10 +390,6 @@ caractère interdisciplinaire de certaines branches.
 Les sujets et les questions des épreuves écrites sont choisis par les
 examinateurs ou examinatrices et soumis aux experts-es des disciplines
 respectives.
-
-5
-
-414.110.171
 3
 
 Chaque épreuve est corrigée et évaluée par l'examinateur-trice et l'expert-e,
@@ -431,11 +448,14 @@ c) n’a aucune note finale inférieure à 2.
 
 Art. 25 A échoué, l’élève qui :
 a) ne satisfait pas aux conditions fixées à l’article 24 ;
+
+6
+
+414.110.171
 b) ne se présente pas ou partiellement aux examens sans donner de motifs
 valables ;
 c) s’est servi d’instruments de travail ou d’ouvrages non autorisés ou a commis
 une autre irrégularité.
-
 Répétition de
 l’examen
 
@@ -464,9 +484,6 @@ En cas de nouvelle présentation aux examens après plus de 12 mois, tous les
 examens doivent être répétés.
 2
 
-6
-
-414.110.171
 Certificat
 
 Art. 27 1Le ou la directeur-trice reçoit, contrôle et prend acte des résultats. Il
@@ -499,7 +516,7 @@ Recours
 Art. 28 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours dans les 30 jours auprès du Département de l'éducation
 et de la famille, Château, 2001 Neuchâtel, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19794).
+procédure et la juridiction administratives (LPJA), du 27 juin 19798).
 
 Entrée en vigueur
 
@@ -513,8 +530,7 @@ Le présent règlement entre en vigueur le 31 janvier 2019.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-4)
+8)
 
 RSN 152.130
 
