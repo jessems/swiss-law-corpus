@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20160101/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20160101-de-xml.xml"
+version: "2020-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20200818/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20200818-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS**1977** 1084; BBl**1975** I 929
 
 Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 1. Januar 2016)
+(Stand am 18. August 2020)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
@@ -1033,7 +1033,7 @@ Anhang IV
 - a) ein Stück orangefarbenes Segeltuch mit einem schwarzen Quadrat oder Kreis oder mit einem anderen entsprechenden Zeichen (zur Erkennung aus der Luft);
 - b) ein Seewasserfärber.
 
-Geltungsbereich am 20. März 2014
+Geltungsbereich am 18. August 2020
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1089,6 +1089,7 @@ Geltungsbereich am 20. März 2014
 | Honduras | 24. September | 1985 B | 24. September | 1985 |
 | Indien | 30. Mai | 1973 U | 15. Juli | 1977 |
 | Indonesien | 13. November | 1979 | 13. November | 1979 |
+| Irak | 4. Januar | 2018 B | 4. Januar | 2018 |
 | Iran | 17. Januar | 1989 B | 17. Januar | 1989 |
 | Irland | 19. Dezember | 1977 | 19. Dezember | 1977 |
 | Island | 21. April | 1975 | 15. Juli | 1977 |
@@ -1121,6 +1122,7 @@ Geltungsbereich am 20. März 2014
 | Libyen | 28. April | 2005 B | 28. April | 2005 |
 | Litauen | 4. Dezember | 1991 B | 4. Dezember | 1991 |
 | Luxemburg | 14. Februar | 1991 B | 14. Februar | 1991 |
+| Madagaskar | 27. Juli | 2017 B | 27. Juli | 2017 |
 | Malaysia | 23. Dezember | 1980 B | 23. Dezember | 1980 |
 | Malediven | 14. Januar | 1981 B | 14. Januar | 1981 |
 | Malta | 20. März | 1989 B | 20. März | 1989 |
@@ -1136,6 +1138,7 @@ Geltungsbereich am 20. März 2014
 | Mosambik | 30. Oktober | 1991 B | 30. Oktober | 1991 |
 | Myanmar | 11. November | 1987 B | 11. November | 1987 |
 | Namibia | 27. November | 2000 B | 27. November | 2000 |
+| Nauru | 18. Juni | 2018 B | 18. Juni | 2018 |
 | Neuseeland | 26. November | 1976 | 15. Juli | 1977 |
 | Nicaragua | 2. Dezember | 1999 B | 2. Dezember | 1999 |
 | Niederlande | 4. Februar | 1976 B | 15. Juli | 1977 |
@@ -1189,6 +1192,7 @@ Geltungsbereich am 20. März 2014
 | Türkei | 16. Mai | 1980 B | 16. Mai | 1980 |
 | Turkmenistan | 4. Februar | 2009 B | 4. Februar | 2009 |
 | Tuvalu | 22. August | 1985 N | 1. Oktober | 1978 |
+| Uganda | 3. April | 2019 B | 3. April | 2019 |
 | Ukraine | 5. März | 1993 B | 5. März | 1993 |
 | Ungarn | 15. Dezember | 1976 B | 15. Juli | 1977 |
 | Uruguay | 15. August | 1979 B | 15. August | 1979 |
@@ -1204,7 +1208,7 @@ Geltungsbereich am 20. März 2014
 | Palmyra | 1. April | 1977 B | 15. Juli | 1977 |
 | Pazifik-Inseln unter ameri-<br> kanischer Verwaltung | 1. April | 1977 B | 15. Juli | 1977 |
 | Puerto Rico | 1. April | 1977 B | 15. Juli | 1977 |
-| Wake, Midway, <br> Johnston-Inseln | 1. April | 1977 B | 15. Juli | 1977 |
+| Wake, Midway, Johnston- <br> Inseln | 1. April | 1977 B | 15. Juli | 1977 |
 | Vereinigtes Königreich* ** <sup>d</sup> | 28. Juni | 1974 | 15. Juli | 1977 |
 | Bermudas | 8. August | 1977 B | 15. Juli | 1977 |
 | Britische Jungferninseln | 8. August | 1977 B | 15. Juli | 1977 |
@@ -1220,13 +1224,13 @@ Geltungsbereich am 20. März 2014
 | Turks- und Caicosinseln | 8. August | 1977 B | 15. Juli | 1977 |
 | Vietnam | 18. Dezember | 1990 B | 18. Dezember | 1990 |
 | Zypern | 4. November | 1980 B | 4. November | 1980 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-| ** | Einwendungen. |  |  |  |
-|  | Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): http://www.imo.org/ (s. Legal) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Vom 15. Juli 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
-| <sup>b</sup> | Vom 22. März 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 11. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |
-| <sup>c</sup> | Der im Jahre 1977 zwischen den Vereinigten Staaten von Amerika und Panama <br>vereinbarte schrittweise Rückgabeprozess der Kanalzone an Panama wurde am <br>31. Dez. 1999 abgeschlossen. Ab diesem Datum übt Panama die vollständige <br>Hoheitsgewalt über die Kanalzone und den Kanal aus. |  |  |  |
-| <sup>d</sup> | Ausdehnung des Geltungsbereiches gemäss Art. III des Übereink. |  |  |  |
+| * Vorbehalte und Erklärungen. |  |  |  |  |
+| ** Einwendungen. |  |  |  |  |
+| Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Vom 15. Juli 1977 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| <sup>b</sup> Vom 22. März 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 11. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
+| <sup>c</sup> Der im Jahre 1977 zwischen den Vereinigten Staaten von Amerika und Panama <br>vereinbarte schrittweise Rückgabeprozess der Kanalzone an Panama wurde am <br>31. Dez. 1999 abgeschlossen. Ab diesem Datum übt Panama die vollständige <br>Hoheitsgewalt über die Kanalzone und den Kanal aus. |  |  |  |  |
+| <sup>d</sup> Ausdehnung des Geltungsbereiches gemäss Art. III des Übereink. |  |  |  |  |
 
 [^1]: Art. 1 Bst. A des BB vom 24. Sept. 1975 (AS 1977 1074)
 [^2]: [AS 1965 695]

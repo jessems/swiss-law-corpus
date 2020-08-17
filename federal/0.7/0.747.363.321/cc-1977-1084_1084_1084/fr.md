@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20160101-fr-xml.xml"
+version: "2020-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20200818/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20200818-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 1<sup>er</sup> janvier 2016)
+(État le 18 août 2020)
 
 Les parties à la présente Convention,
 
@@ -1035,7 +1035,7 @@ Annexe IV
 - a) morceau de toile de couleur orange soit avec un carré et un cercle de couleur noire soit avec un autre symbole approprié (pour repérage aérien);
 - b) colorant.
 
-Champ d’application le 20 mars 2014
+Champ d’application le 18 août 2020
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1123,6 +1123,7 @@ Champ d’application le 20 mars 2014
 | Inde | 30 mai | 1973 Si | 15 juillet | 1977 |
 | Indonésie | 13 novembre | 1979 | 13 novembre | 1979 |
 | Iran | 17 janvier | 1989 A | 17 janvier | 1989 |
+| Iraq | 4 janvier | 2018 A | 4 janvier | 2018 |
 | Irlande | 19 décembre | 1977 | 19 décembre | 1977 |
 | Islande | 21 avril | 1975 | 15 juillet | 1977 |
 | Israël | 24 juin | 1977 A | 15 juillet | 1977 |
@@ -1139,6 +1140,7 @@ Champ d’application le 20 mars 2014
 | Libye | 28 avril | 2005 A | 28 avril | 2005 |
 | Lituanie | 4 décembre | 1991 A | 4 décembre | 1991 |
 | Luxembourg | 14 février | 1991 A | 14 février | 1991 |
+| Madagascar | 27 juillet | 2017 A | 27 juillet | 2017 |
 | Malaisie | 23 décembre | 1980 A | 23 décembre | 1980 |
 | Maldives | 14 janvier | 1981 A | 14 janvier | 1981 |
 | Malte | 20 mars | 1989 A | 20 mars | 1989 |
@@ -1153,12 +1155,14 @@ Champ d’application le 20 mars 2014
 | Mozambique | 30 octobre | 1991 A | 30 octobre | 1991 |
 | Myanmar | 11 novembre | 1987 A | 11 novembre | 1987 |
 | Namibie | 27 novembre | 2000 A | 27 novembre | 2000 |
+| Nauru | 18 juin | 2018 A | 18 juin | 2018 |
 | Nicaragua | 2 décembre | 1999 A | 2 décembre | 1999 |
 | Nigéria | 17 janvier | 1974 A | 15 juillet | 1977 |
 | Nioué | 18 mai | 2012 A | 18 mai | 2012 |
 | Norvège | 13 août | 1974 | 15 juillet | 1977 |
 | Nouvelle-Zélande | 26 novembre | 1976 | 15 juillet | 1977 |
 | Oman | 25 avril | 1985 A | 25 avril | 1985 |
+| Ouganda | 3 avril | 2019 A | 3 avril | 2019 |
 | Pakistan | 14 décembre | 1977 A | 14 décembre | 1977 |
 | Palaos | 29 septembre | 2011 A | 29 septembre | 2011 |
 | Panama <sup>c</sup> | 14 mars | 1979 A | 14 mars | 1979 |
