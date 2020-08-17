@@ -5,640 +5,286 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/225"
 title: "Ordonnance du DDPS du 26 mars 2018 sur l'acquisition, l'utilisation et la mise hors service du matériel (Ordonnance du DDPS sur le matériel, OMat)"
 short: "OMat"
 lang: "fr"
-version: "2018-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/225/20181120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-225-20181120-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/225/20200818/fr/xml/fedlex-data-admin-ch-eli-cc-2018-225-20200818-fr-xml-6.xml"
+format: "akn"
 ---
 
-Ordonnance du DDPS
-sur l’acquisition, l’utilisation et la mise hors service
-du matériel
-
 514.20
+
+Ordonnance du DDPS<br>sur l’acquisition, l’utilisation et la mise hors service<br>du matériel
 
 (Ordonnance du DDPS sur le matériel, OMat)
-du 26 mars 2018 (Etat le 20 novembre 2018)
 
-Le Département fédéral de la défense, de la protection de la population et des sports
-(DDPS),
-vu l’art. 3, al. 2, de l’ordonnance du 7 mars 2003 sur l’organisation du Département
-fédéral de la défense, de la protection de la population et des sports (Org-DDPS)1,
+du 26 mars 2018 (État le 18 août 2020)
+
+Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),
+
+vu l’art. 3, al. 2, de l’ordonnance du 7 mars 2003 sur l’organisation du Département fédéral de la défense, de la protection de la population et des sports (Org-DDPS)[^1],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Champ d’application
 
-Art. 1
+La présente ordonnance s’applique au Groupement Défense, aux offices du DDPS et à l’armée.
 
-Champ d’application
+###### Art. 2 Définitions
 
-La présente ordonnance s’applique au Groupement Défense, aux offices du DDPS et
-à l’armée.
-Art. 2
+<sup>1</sup>
 
-Définitions
+Dans la présente ordonnance, on entend par:
 
-1 Dans la présente ordonnance, on entend par:
+- a. *matériel du DDPS:* les biens et les services du DDPS dont l’armée et l’administration ont besoin pour accomplir leurs tâches;
+- b.[^2] *matériel de l’armée:*notamment les armes, les munitions, le matériel de guerre, l’équipement personnel, diverses livraisons de biens, les services ou les prestations de recherche et de développement, ainsi que les stocks correspondants dont l’armée a besoin pour accomplir sa mission;
+- c. *mise hors service:* action qui consiste à réformer du matériel en tenant compte des besoins militaires, des bases légales, des directives politiques et des conditions financières.
 
-a.
+<sup>2</sup> Sont également applicables à la présente ordonnance, les termes définis aux art. 6 et 9.
 
-matériel du DDPS: les biens et les services du DDPS dont l’armée et
-l’administration ont besoin pour accomplir leurs tâches;
+# Chapitre 2 Dispositions communes à tout le matériel du DDPS
 
-b.
+###### Art. 3 Tâches et compétences
 
-matériel de l’armée: notamment les armes, les munitions, le matériel de
-guerre, l’équipement personnel, diverses livraisons de biens, les services ou
-les prestations de recherche et de développement, ainsi que les stocks correspondants dont l’armée a besoin pour accomplir sa mission;
+<sup>1</sup> Les tâches et les compétences des services demandeurs sont définies à l’art. 16 et à l’annexe 1 de l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale (Org-OMP)[^3].
 
-c.
+<sup>2</sup>
 
-mise hors service: action qui consiste à réformer du matériel en tenant
-compte des besoins militaires, des bases légales, des directives politiques et
-des conditions financières.
+Les services demandeurs annoncent leurs besoins au service d’achat central compétent au moyen d’une annonce de besoin. Celle-ci indique:
 
-2 Sont également applicables à la présente ordonnance, les termes définis aux art. 6
+- a. les exigences;
+- b. le volume d’acquisition;
+- c. la déclaration confirmant la prise en compte des aspects opérationnels, y compris du financement, durant la phase d’utilisation.
 
-et 9.
+<sup>3</sup> Le service d’achat peut exiger des documents supplémentaires.
 
-RO 2018 1391
-1
-RS 172.214.1
+###### Art. 4 Tiers mandatés
 
-1
+Lorsque des tiers agissent sur mandat des unités administratives visées à l’art. 1, une réglementation analogue à la présente ordonnance sera conclue avec eux.
 
-514.20
+# Chapitre 3 Phases du cycle de vie du matériel de l’armée
 
-Equipement militaire
+## Section 1 Collaboration entre le Groupement Défense et armasuisse
 
-Chapitre 2
+###### Art. 5
 
-Dispositions communes à tout le matériel du DDPS
+Le Groupement Défense et l’Office fédéral de l’armement (armasuisse) règlent les modalités de leur collaboration.
 
-Art. 3
+## Section 2 Planification militaire générale
 
-Tâches et compétences
+###### Art. 6
 
-1 Les tâches et les compétences des services demandeurs sont définies à l’art. 16 et à
+<sup>1</sup> L’État-major de l’armée est responsable de la planification militaire générale. À cet effet, il prend notamment en compte les principes du Conseil fédéral en matière de politique d’armement du DDPS.
 
-l’annexe 1 de l’ordonnance du 24 octobre 2012 sur l’organisation des marchés
-publics de l’administration fédérale (Org-OMP)2.
-2 Les services demandeurs annoncent leurs besoins au service d’achat central com-
+<sup>2</sup>
 
-pétent au moyen d’une annonce de besoin. Celle-ci indique:
-a.
+Les tâches de l’État-major de l’armée sont notamment:
 
-les exigences;
+- a. de prouver le besoin et la rentabilité, de définir le besoin et de transmettre l’information au service d’achat central compétent;
+- b. d’évaluer en permanence la disponibilité, l’efficacité et l’utilité pour l’armée des systèmes qui y sont introduits;
+- c. d’ordonner la mise hors service du matériel dont l’armée n’a plus besoin.
 
-b.
+<sup>3</sup> L’État-major de l’armée décide si des essais à la troupe sont nécessaires dans le cadre des mandats ou des projets d’acquisition.
 
-le volume d’acquisition;
+<sup>4</sup> L’essai à la troupe consiste à faire valider les exigences spécifiques ou les critères d’adjudication pour l’acquisition de matériel de l’armée dans un processus d’examen indépendant réalisé par la troupe en tant que représentante des utilisateurs.
 
-c.
+## Section 3 Acquisition de matériel de l’armée
 
-la déclaration confirmant la prise en compte des aspects opérationnels, y
-compris du financement, durant la phase d’utilisation.
+###### Art. 7 Mandat d’acquisition
 
-3 Le service d’achat peut exiger des documents supplémentaires.
+Les acquisitions non liées à un projet nécessitent un mandat d’acquisition indiquant l’objet et la quantité à acquérir.
 
-Art. 4
+###### Art. 8 Projets d’acquisition
 
-Tiers mandatés
+<sup>1</sup> Les acquisitions complexes se déroulent sous forme de projets.
 
-Lorsque des tiers agissent sur mandat des unités administratives visées à l’art. 1, une
-réglementation analogue à la présente ordonnance sera conclue avec eux.
+<sup>2</sup> La méthode de gestion de projet HERMES est appliquée pour le pilotage, la conduite et la réalisation des projets d’acquisition. Les modalités du déroulement des projets sont illustrées en annexe.
 
-Chapitre 3
-Phases du cycle de vie du matériel de l’armée
-Section 1
-Collaboration entre le Groupement Défense et armasuisse
-Art. 5
-Le Groupement Défense et l’Office fédéral de l’armement (armasuisse) règlent les
-modalités de leur collaboration.
+###### Art. 9 Tâches supplémentaires du service demandeur lors de l’acquisition de matériel de l’armée
 
-Section 2
+<sup>1</sup>
 
-Planification militaire générale
+En cas d’acquisition de matériel de l’armée, le service demandeur assume, en plus des tâches prévues à l’art. 3, les tâches ci-après liées à la maturité d’acquisition:
 
-Art. 6
-1 L’État-major de l’armée est responsable de la planification militaire générale. À
+- a. il définit les exigences spécifiques au projet;
+- b. il définit le besoin immobilier;
+- c.
+  il prépare le cas échéant:
+  - 1. le plan d’engagement,
+  - 2. le plan d’instruction,
+  - 3. le plan de gestion du système,
+  - 4. le plan d’exploitation pour les systèmes informatiques,
+  - 5. le rapport de sécurité ou le plan de sécurité de l’information conformément au niveau attribué par le service chargé de la sécurité des informations et des objets (SIO);
+- d. il évalue les conséquences sur l’organisation de l’armée, l’immobilier, le besoin en termes de personnel et de finances, le déploiement, l’utilisation, la gestion du système et l’instruction dans la perspective du message sur l’armée;
+- e. il déclare le matériel adapté à l’usage de la troupe.
 
-cet effet, il prend notamment en compte les principes du Conseil fédéral en matière
-de politique d’armement du DDPS.
-2 Les tâches de l’État-major de l’armée sont notamment:
+<sup>2</sup> Les exigences tiennent compte de la nature et de la complexité du matériel ou du service à acquérir et sont décrites plus précisément au cours du projet par le service compétent. Elles sont définies notamment en termes de fonctionnalité, d’engagement, d’instruction, de technologie, de technique, de logistique, d’environnement système, d’architecture système, de sécurité de l’information, de protection et de sécurité, d’infrastructure et d’environnement.
 
-a.
+<sup>3</sup> Dans le déroulement du projet, les exigences sont gérées selon une procédure méthodique.
 
-2
+<sup>4</sup>
 
-2
+Le plan de gestion du système selon l’al. 1, let. c, ch. 3, règle tous les aspects logistiques, en particulier:
 
-de prouver le besoin et la rentabilité, de définir le besoin et de transmettre
-l’information au service d’achat central compétent;
+- a. l’organisation des remises en état civiles (loin de la troupe) et militaires (proches de la troupe);
+- b. le ravitaillement;
+- c. les ressources humaines et matérielles;
+- d. les activités et les compétences;
+- e. la périodicité, et
+- f. les formations nécessaires.
 
-RS 172.056.15
+<sup>5</sup> Le plan de gestion du système contient les données et informations logistiques pertinentes pour l’acquisition et règle la mise en œuvre logistique dans la phase d’utilisation afin de garantir la disponibilité opérationnelle requise des systèmes et des objets en fonction des aspects économiques.
 
-O du DDPS sur le matériel
+<sup>6</sup>
 
-514.20
+On entend par systèmes informatiques au sens de l’al. 1, let. c, ch. 4, les applications, plates-formes ou réseaux des technologies de l’information et de la communication. Outre les compétences ordinnaires, ils couvrent notamment:
 
-b.
+- a. les systèmes de défense militaire contre les cybermenaces et les systèmes de guerre électronique;
+- b. les droits de propriété intellectuelle connexes tels que les licences.
 
-d’évaluer en permanence la disponibilité, l’efficacité et l’utilité pour l’armée
-des systèmes qui y sont introduits;
+###### Art. 10 Déclaration d’utilisation finale
 
-c.
+<sup>1</sup> Une déclaration d’utilisation finale est requise si le fournisseur ou le pays fournisseur a établi quele matériel acquis doit rester auprès du destinataire et ne peut être utlisé que par celui-ci.
 
-d’ordonner la mise hors service du matériel dont l’armée n’a plus besoin.
+<sup>2</sup> La déclaration d’utilisation finale est signée par armasuisse.
 
-3 L’État-major de l’armée décide si des essais à la troupe sont nécessaires dans le
+<sup>3</sup> Le transfert du matériel requiert l’accord du fournisseur ou du pays fournisseur.
 
-cadre des mandats ou des projets d’acquisition.
-4 L’essai à la troupe consiste à faire valider les exigences spécifiques ou les critères
+###### Art. 11 Examen de la conformité au droit international des nouvelles armes et des nouveaux moyens et méthodes de guerre ainsi que de leur modification et de leur utilisation à d’autres fins
 
-d’adjudication pour l’acquisition de matériel de l’armée dans un processus d’examen
-indépendant réalisé par la troupe en tant que représentante des utilisateurs.
+<sup>1</sup> Lors de l’acquisition de nouvelles armes et de nouveaux moyens et méthodes de guerre (systèmes d’armes), de leur modification ou de leur utilisation à d’autres fins, leur conformité au droit international doit être examinée.
 
-Section 3
+<sup>2</sup>
 
-Acquisition de matériel de l’armée
+Doivent être examinés les systèmes d’armes suivants:
 
-Art. 7
+- a. tous les moyens conçus pour tuer, blesser ou nuire temporairement à l’efficacité des personnes;
+- b. tous les moyens conçus, dans le cadre de la guerre, pour détruire, endommager ou rendre des objets temporairement inutilisables;
+- c. les munitions, les projectiles ou les substances qui produisent les effets visés aux let. a et b;
+- d. les plates-formes permettant d’utiliser les moyens visés aux let. a, b et c.
 
-Mandat d’acquisition
+<sup>3</sup> Lors du processus d’acquisition, le service demandeur ou le service d’achat doit demander la collaboration du service chargé d’examiner la conformité au droit international au sein de l’État-major de l’armée. Le service compétent procède à un examen indépendant et a accès aux informations pertinentes à cet effet.
 
-Les acquisitions non liées à un projet nécessitent un mandat d’acquisition indiquant
-l’objet et la quantité à acquérir.
-Art. 8
+<sup>4</sup> Avant la conception, la réalisation et le déploiement d’un système d’armes, une déclaration positive de conformité au droit international doit avoir été rendue.
 
-Projets d’acquisition
+###### Art. 12 Maturité d’acquisition
 
-1 Les acquisitions complexes se déroulent sous forme de projets.
-2 La méthode de gestion de projet HERMES est appliquée pour le pilotage, la con-
+La maturité d’acquisition est déclarée par armasuisse dès lors que le service deman-deur a rempli les obligations définies aux art. 3 et 9 et que les conditions ci-après sont remplies:[^4]
 
-duite et la réalisation des projets d’acquisition. Les modalités du déroulement des
-projets sont illustrées en annexe.
-Art. 9
+- a. le mandat d’acquisition est établi ou la décision concernant le type de matériel est prise;
+- b. des offres fermes sont disponibles ou les accords nécessaires ont été conclus avec le fournisseur.
 
-Tâches supplémentaires du service demandeur lors de l’acquisition
-de matériel de l’armée
+## Section 4 Utilisation
 
-1 En cas d’acquisition de matériel de l’armée, le service demandeur assume, en plus
+###### Art. 13
 
-des tâches prévues à l’art. 3, les tâches ci-après liées à la maturité d’acquisition:
-a.
+<sup>1</sup> La Base logistique de l’armée gère le matériel de l’armée.
 
-il définit les exigences spécifiques au projet;
+<sup>2</sup> Le Groupement Défense peut attribuer la gestion de systèmes informatiques à la Base d’aide au commandement.
 
-b.
+<sup>3</sup>
 
-il définit le besoin immobilier;
+La gestion du matériel de l’armée comprend:
 
-c.
+- a. la responsabilité du système;
+- b. l’ensemble des processus logistiques.
 
-il prépare le cas échéant:
-1. le plan d’engagement,
-2. le plan d’instruction,
-3. le plan de gestion du système,
-4. le plan d’exploitation pour les systèmes informatiques,
-5. le rapport de sécurité ou le plan de sécurité de l’information conformément au niveau attribué par le service chargé de la sécurité des informations et des objets (SIO);
+## Section 5 Mise hors service
 
-3
-
-514.20
-
-Equipement militaire
-
-d.
-
-il évalue les conséquences sur l’organisation de l’armée, l’immobilier, le
-besoin en termes de personnel et de finances, le déploiement, l’utilisation, la
-gestion du système et l’instruction dans la perspective du message sur
-l’armée;
-
-e.
-
-il déclare le matériel adapté à l’usage de la troupe.
-
-2 Les exigences tiennent compte de la nature et de la complexité du matériel ou du
-
-service à acquérir et sont décrites plus précisément au cours du projet par le service
-compétent. Elles sont définies notamment en termes de fonctionnalité, d’engagement, d’instruction, de technologie, de technique, de logistique, d’environnement
-système, d’architecture système, de sécurité de l’information, de protection et de
-sécurité, d’infrastructure et d’environnement.
-3 Dans le déroulement du projet, les exigences sont gérées selon une procédure
-
-méthodique.
-4 Le plan de gestion du système selon l’al. 1, let. c, ch. 3, règle tous les aspects
-
-logistiques, en particulier:
-a.
-
-l’organisation des remises en état civiles (loin de la troupe) et militaires
-(proches de la troupe);
-
-b.
-
-le ravitaillement;
-
-c.
-
-les ressources humaines et matérielles;
-
-d.
-
-les activités et les compétences;
-
-e.
-
-la périodicité, et
-
-f.
-
-les formations nécessaires.
-
-5 Le plan de gestion du système contient les données et informations logistiques
-
-pertinentes pour l’acquisition et règle la mise en œuvre logistique dans la phase
-d’utilisation afin de garantir la disponibilité opérationnelle requise des systèmes et
-des objets en fonction des aspects économiques.
-6 On entend par systèmes informatiques au sens de l’al. 1, let. c, ch. 4, les applica-
-
-tions, plates-formes ou réseaux des technologies de l’information et de la communication. Outre les compétences ordinnaires, ils couvrent notamment:
-a.
-
-les systèmes de défense militaire contre les cybermenaces et les systèmes de
-guerre électronique;
-
-b.
-
-les droits de propriété intellectuelle connexes tels que les licences.
-
-Art. 10
-
-Déclaration d’utilisation finale
-
-1 Une déclaration d’utilisation finale est requise si le fournisseur ou le pays fournis-
-
-seur a établi quele matériel acquis doit rester auprès du destinataire et ne peut être
-utlisé que par celui-ci.
-2 La déclaration d’utilisation finale est signée par armasuisse.
-3 Le transfert du matériel requiert l’accord du fournisseur ou du pays fournisseur.
-
-4
-
-O du DDPS sur le matériel
-
-Art. 11
-
-514.20
-
-Examen de la conformité au droit international des nouvelles armes
-et des nouveaux moyens et méthodes de guerre ainsi que de leur
-modification et de leur utilisation à d’autres fins
-
-1 Lors de l’acquisition de nouvelles armes et de nouveaux moyens et méthodes de
-
-guerre (systèmes d’armes), de leur modification ou de leur utilisation à d’autres fins,
-leur conformité au droit international doit être examinée.
-2 Doivent être examinés les systèmes d’armes suivants:
-
-a.
-
-tous les moyens conçus pour tuer, blesser ou nuire temporairement à
-l’efficacité des personnes;
-
-b.
-
-tous les moyens conçus, dans le cadre de la guerre, pour détruire, endommager ou rendre des objets temporairement inutilisables;
-
-c.
-
-les munitions, les projectiles ou les substances qui produisent les effets visés
-aux let. a et b;
-
-d.
-
-les plates-formes permettant d’utiliser les moyens visés aux let. a, b et c.
-
-3 Lors du processus d’acquisition, le service demandeur ou le service d’achat doit
-
-demander la collaboration du service chargé d’examiner la conformité au droit
-international au sein de l’État-major de l’armée. Le service compétent procède à un
-examen indépendant et a accès aux informations pertinentes à cet effet.
-4 Avant la conception, la réalisation et le déploiement d’un système d’armes, une
-
-déclaration positive de conformité au droit international doit avoir été rendue.
-Art. 12
-
-Maturité d’acquisition
-
-La maturité d’acquisition est déclarée par armasuisse dès lors que le service demandeur a rempli les obligations définies aux art. 3 et 9 et que les conditions ci-après
-sont remplies:3
-a.
-
-le mandat d’acquisition est établi ou la décision concernant le type de matériel est prise;
-
-b.
-
-des offres fermes sont disponibles ou les accords nécessaires ont été conclus
-avec le fournisseur.
-
-Section 4
-
-Utilisation
-
-Art. 13
-1 La Base logistique de l’armée gère le matériel de l’armée.
-2 Le Groupement Défense peut attribuer la gestion de systèmes informatiques à la
-
-Base d’aide au commandement.
-
-3
-
-Erratum du 20 nov. 2018 (RO 2018 4091).
-
-5
-
-514.20
-
-Equipement militaire
-
-3 La gestion du matériel de l’armée comprend:
-
-a.
-
-la responsabilité du système;
-
-b.
-
-l’ensemble des processus logistiques.
-
-Section 5
-
-Mise hors service
-
-Art. 14
-
-Mise hors service de matériel de l’armée
+###### Art. 14 Mise hors service de matériel de l’armée
 
 La mise hors service est effectuée en suivant le principe de rentabilité sous forme de:
-a.
 
-réutilisation;
+- a. réutilisation;
+- b. vente;
+- c. valorisation;
+- d. attribution à la collection de matériel historique de l’armée suisse;
+- e. remise gratuite à des tiers;
+- f. élimination.
 
-b.
+###### Art. 15 Compétences lors de la mise hors service de matériel de l’armée
 
-vente;
+<sup>1</sup> Le chef du DDPS décide de la mise hors service de systèmes d’armes lorsque celle-ci a des effets sur l’organisation de l’armée et qu’elle ne doit pas être adoptée par le Parlement.
 
-c.
+<sup>2</sup> Le chef de l’Armée ou un service désigné par lui décide de la mise hors service de systèmes d’armes lorsque celle-ci n’a pas d’effet sur l’organisation de l’armée.
 
-valorisation;
+<sup>3</sup> Lorsqu’une déclaration d’utilisation finale a été établie au moment de l’acquisition, armasuisse doit délivrer une autorisation pour réaliser la mise hors service.
 
-d.
+###### Art. 16 Vente, valorisation et élimination de matériel de l’armée
 
-attribution à la collection de matériel historique de l’armée suisse;
+<sup>1</sup> La responsabilité de la vente, de la valorisation et de l’élimination de matériel de l’armée incombe à armasuisse.
 
-e.
+<sup>2</sup> L’État-major de l’armée peut désigner le matériel à mettre hors service qui doit obligatoirement être éliminé.
 
-remise gratuite à des tiers;
+###### Art. 17 Collection de matériel historique de l’armée suisse
 
-f.
+<sup>1</sup> La collection de matériel historique de l’armée suisse réunit des objets et des documents qui permettent de comprendre l’évolution technique et historique de l’armée et de son matériel. Elle est accessible aux personnes intéressées.
 
-élimination.
+<sup>2</sup> En accord avec le chef de l’armement, le chef de l’Armée règle la sélection, la conservation et la maintenance professionnelles ainsi que la gestion scientifique des objets et des documents de la collection. Il détermine également les conditions de remise d’objets et de documents à des musées reconnus sur le plan national.
 
-Art. 15
+## Section 6 Protection et traitement du matériel de l’armée
 
-Compétences lors de la mise hors service de matériel de l’armée
+###### Art. 18
 
-1 Le chef du DDPS décide de la mise hors service de systèmes d’armes lorsque
+<sup>1</sup> En accord avec la SIO DDPS, le chef de l’Armée édicte des directives sur la protection du matériel de l’armée.
 
-celle-ci a des effets sur l’organisation de l’armée et qu’elle ne doit pas être adoptée
-par le Parlement.
-2 Le chef de l’Armée ou un service désigné par lui décide de la mise hors service de
+<sup>2</sup> Les directives définissent les degrés de protection attribués au matériel de l’armée, les principes de traitement et l’établissement des règles de traitement.
 
-systèmes d’armes lorsque celle-ci n’a pas d’effet sur l’organisation de l’armée.
-3 Lorsqu’une déclaration d’utilisation finale a été établie au moment de l’acquisition,
+# Chapitre 4 Dispositions communes pour le reste du matériel du DDPS
 
-armasuisse doit délivrer une autorisation pour réaliser la mise hors service.
-Art. 16
+###### Art. 19 Acquisition
 
-Vente, valorisation et élimination de matériel de l’armée
+<sup>1</sup> Les offices gèrent les acquisitions complexes dans le cadre de projets élaborés conformément à la version de la méthode de gestion de projet HERMES valable pour l’administration générale de la Confédération.
 
-1 La responsabilité de la vente, de la valorisation et de l’élimination de matériel de
+<sup>2</sup> Pour autant qu’il soit le service d’achat central responsable de l’acquisition de biens et services au sens de l’Org-OMP[^5], armasuisse peut, en vertu des art. 12 à 14 Org-OMP, octroyer une délégation pour des acquisitions d’une valeur inférieure à la valeur seuil aux offices qui en font la demande.
 
-l’armée incombe à armasuisse.
-2 L’État-major de l’armée peut désigner le matériel à mettre hors service qui doit
+<sup>3</sup> Les délégations supplémentaires pour des acquisitions liées à un projet sont réservées.
 
-obligatoirement être éliminé.
-Art. 17
+###### Art. 20 Utilisation, entretien et sécurité
 
-Collection de matériel historique de l’armée suisse
+Les offices du DDPS édictent les directives nécessaires à l’utilisation, à l’entretien et à la sécurité de leur matériel.
 
-1 La collection de matériel historique de l’armée suisse réunit des objets et des
-
-documents qui permettent de comprendre l’évolution technique et historique de
-l’armée et de son matériel. Elle est accessible aux personnes intéressées.
-2 En accord avec le chef de l’armement, le chef de l’Armée règle la sélection, la
-
-conservation et la maintenance professionnelles ainsi que la gestion scientifique des
-objets et des documents de la collection. Il détermine également les conditions de
-remise d’objets et de documents à des musées reconnus sur le plan national.
-6
-
-O du DDPS sur le matériel
-
-Section 6
-
-514.20
-
-Protection et traitement du matériel de l’armée
-
-Art. 18
-1 En accord avec la SIO DDPS, le chef de l’Armée édicte des directives sur la pro-
-
-tection du matériel de l’armée.
-2 Les directives définissent les degrés de protection attribués au matériel de l’armée,
-
-les principes de traitement et l’établissement des règles de traitement.
-
-Chapitre 4
-
-Dispositions communes pour le reste du matériel du DDPS
-
-Art. 19
-
-Acquisition
-
-1 Les offices gèrent les acquisitions complexes dans le cadre de projets élaborés
-
-conformément à la version de la méthode de gestion de projet HERMES valable
-pour l’administration générale de la Confédération.
-2 Pour autant qu’il soit le service d’achat central responsable de l’acquisition de
-
-biens et services au sens de l’Org-OMP4, armasuisse peut, en vertu des art. 12 à 14
-Org-OMP, octroyer une délégation pour des acquisitions d’une valeur inférieure à la
-valeur seuil aux offices qui en font la demande.
-3 Les délégations supplémentaires pour des acquisitions liées à un projet sont réser-
-
-vées.
-Art. 20
-
-Utilisation, entretien et sécurité
-
-Les offices du DDPS édictent les directives nécessaires à l’utilisation, à l’entretien et
-à la sécurité de leur matériel.
-Art. 21
-
-Mise hors service
+###### Art. 21 Mise hors service
 
 Les offices vendent ou éliminent le matériel dont ils n’ont plus besoin.
 
-Chapitre 5
-Art. 22
+# Chapitre 5 Dispositions finales
 
-Dispositions finales
-Abrogation d’un autre acte
+###### Art. 22 Abrogation d’un autre acte
 
-L’ordonnance du DDPS du 6 décembre 2007 sur le matériel de l’armée5 est abrogée.
-Art. 23
+L’ordonnance du DDPS du 6 décembre 2007 sur le matériel de l’armée[^6] est abrogée.
 
-Entrée en vigueur
+###### Art. 23 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er mai 2018.
-
-4
-5
-
-RS 172.056.15
-[RO 2007 6801, 2008 547, 2009 3547, 2010 6099 ch. I 3]
-
-7
-
-514.20
-
-Equipement militaire
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2018.
 
 Annexe
+
 (art. 8, al. 2)
 
-Les phases de projet et leurs jalons selon HERMES DDPS,
-scénario Acquisition Défense
+# Les phases de projet et leurs jalons selon HERMES DDPS, scénario Acquisition Défense
+
 Illustration 1
-Mandat d'initialisation
-du projet
 
-Libération
-du projet
+[Bild]
 
-10
+- 1. Explication
+- 1.1 Jalon 10: mandat d’initialisation de projet. L’établissement du mandat incombe à l’État-major de l’armée.
+- 1.2 Phase d’initialisation, jalons 10 à 20: définition du contenu de l’acquisition. La conduite de cette phase incombe à l’État-major de l’armée.
+- 1.3 Jalon 20: décision concernant la libération du projet et signature du mandat de projet.
+- 1.4 Phase de conception, jalons 20 à 30: évaluation préalable, évaluation, élaboration des plans. La conduite de cette phase incombe à armasuisse.
+- 1.5 Jalon 25: décision concernant la libération de l’évaluation.
+- 1.6 Avant le jalon 30: décision concernant le choix du type de matériel et décision concernant la maturité d’acquisition (art. 9) par armasuisse.
+- 1.7 Jalon 30: décision concernant la libération de la réalisation.
+- 1.8 Phase de réalisation, jalons 30 à 40: réalisation de l’acquisition et de la réception. La conduite de cette phase incombe à armasuisse.
+- 1.9 Jalon 40: décision concernant la libération du déploiement.
+- 1.10 Phase de déploiement, jalons 40 à 50: activation du système et du matériel, organisation de l’engagement et de la formation, gestion du système et organisation de l’exploitation. La conduite de cette phase incombe à armasuisse.
+- 1.11 Jalon 45: déclaration de la disponibilité opérationnelle par le service demandeur.
+- 1.12 Jalon 50: remise au service demandeur. Clôture du projet et dissolution de l’organisation de projet.
 
-20
-
-Initialisation
-
-Libération Libération
-de
-de
-l'évaluation la phase
-
-25
-
-Conception
-
-Décision concernant le choix du type de matériel
-Décision concernant la maturité d'acquisition
-
-Libération
-De
-la phase
-
-Clôture
-du projet
-
-40
-
-30
-
-Réalisation
-
-50
-
-Déploiement
-
-Décision concernant la
-disponibilité opérationnelle
-
-1.
-
-Explication
-
-1.1
-
-Jalon 10: mandat d’initialisation de projet. L’établissement du mandat
-incombe à l’État-major de l’armée.
-
-1.2
-
-Phase d’initialisation, jalons 10 à 20: définition du contenu de l’acquisition.
-La conduite de cette phase incombe à l’État-major de l’armée.
-
-1.3
-
-Jalon 20: décision concernant la libération du projet et signature du mandat
-de projet.
-
-1.4
-
-Phase de conception, jalons 20 à 30: évaluation préalable, évaluation, élaboration des plans. La conduite de cette phase incombe à armasuisse.
-
-1.5
-
-Jalon 25: décision concernant la libération de l’évaluation.
-
-1.6
-
-Avant le jalon 30: décision concernant le choix du type de matériel et décision concernant la maturité d’acquisition (art. 9) par armasuisse.
-
-1.7
-
-Jalon 30: décision concernant la libération de la réalisation.
-
-1.8
-
-Phase de réalisation, jalons 30 à 40: réalisation de l’acquisition et de la
-réception. La conduite de cette phase incombe à armasuisse.
-
-1.9
-
-Jalon 40: décision concernant la libération du déploiement.
-
-1.10
-
-Phase de déploiement, jalons 40 à 50: activation du système et du matériel,
-organisation de l’engagement et de la formation, gestion du système et
-organisation de l’exploitation. La conduite de cette phase incombe à armasuisse.
-
-8
-
-O du DDPS sur le matériel
-
-514.20
-
-1.11
-
-Jalon 45: déclaration de la disponibilité opérationnelle par le service demandeur.
-
-1.12
-
-Jalon 50: remise au service demandeur. Clôture du projet et dissolution de
-l’organisation de projet.
-
-9
-
-514.20
-
-10
-
-Equipement militaire
+[^1]: RS 172.214.1
+[^2]: Erratum du 18 août 2020, ne concerne que le texte italien (RO 2020 3583).
+[^3]: RS 172.056.15
+[^4]: Erratum du 20 nov. 2018 (RO 2018 4091).
+[^5]: RS 172.056.15
+[^6]: [RO 2007 6801, 2008 547, 2009 3547, 2010 6099 ch. I 3]
