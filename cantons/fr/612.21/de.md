@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "de"
-version: "2019-05-22"
-source: "https://www.lexfind.ch/tolv/29723/de"
+version: "2020-08-19"
+source: "https://www.lexfind.ch/tolv/190965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 612.21
 Verordnung über die massgebenden Beträge
 gemäss der letzten Staatsrechnung
-vom 04.06.2019 (Fassung in Kraft getreten am 22.05.2019)
+vom 01.09.2020 (Fassung in Kraft getreten am 19.08.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45 und 46 der Verfassung des Kantons Freiburg vom
@@ -23,8 +23,8 @@ gestützt auf Artikel 134b des Gesetzes vom 6. April 2001 über die Ausübung
 der politischen Rechte (PRG);
 gestützt auf die Artikel 30, 43 und 44 des Gesetzes vom 25. November 1994
 über den Finanzhaushalt des Staates (FHG);
-gestützt auf das Dekret vom 22. Mai 2019 zur Staatsrechnung des Kantons
-Freiburg für das Jahr 2018;
+gestützt auf das Dekret vom 19. August 2020 zur Staatsrechnung des Kantons
+Freiburg für das Jahr 2019;
 in Erwägung:
 Die Gesamtausgaben oder der Gesamtaufwand der Staatsrechnung dienen
 laut der Kantonsverfassung und den oben genannten Gesetzen als Berechnungsgrundlage für die Beträge, ab denen ein Erlass dem Finanzreferendum
@@ -49,8 +49,8 @@ Für die Berechnung der Beträge nach Artikel 2 ist die Staatsrechnung
 massgebend, die vom Grossen Rat vor der Annahme des Gesetzes- oder Dekretsentwurfs durch den Staatsrat oder vor dem Entscheid des Staatsrats genehmigt worden ist.
 Art. 2
 1
-Auf der Grundlage der Staatsrechnung 2018 des Kantons Freiburg, die vom
-Grossen Rat am 22. Mai 2019 genehmigt worden ist, gelten die folgenden
+Auf der Grundlage der Staatsrechnung 2019 des Kantons Freiburg, die vom
+Grossen Rat am 19. August 2020 genehmigt worden ist, gelten die folgenden
 massgebenden Beträge:
 Verfassungs- und Rechtsgrundlagen
 
@@ -64,37 +64,37 @@ Beträge
 
 >1%
 
-Gesamtausgaben * > Fr. 37'616'557
+Gesamtausgaben * > Fr. 38'708'522
 
 – fakultatives Finanzreferendum
 
 >¼%
 
-Gesamtausgaben * > Fr. 9'404'139
+Gesamtausgaben * > Fr. 9'677'130
 
 – einmalige Ausgaben
 
 >⅛%
 
-Gesamtausgaben * > Fr. 4'702'070
+Gesamtausgaben * > Fr. 4'838'565
 
 – wiederkehrende Ausgaben
 
-> 1/40 % Gesamtausgaben * > Fr. 940'414
+> 1/40 % Gesamtausgaben * > Fr. 967'713
 
 – Einnahmenreduktionen
 
 >⅛%
 
-Gesamtausgaben * > Fr. 4'702'070
+Gesamtausgaben * > Fr. 4'838'565
 
 >½‰
 
-Gesamtausgaben * > Fr. 1'880'828
+Gesamtausgaben * > Fr. 1'935'426
 
 >⅛%
 
-Gesamtausgaben * > Fr. 4'702'070
+Gesamtausgaben * > Fr. 4'838'565
 
 ♦ Verfassung des Kantons Freiburg vom 16. Mai 2004 (Art. 45
 und 46)
@@ -130,11 +130,11 @@ Rates
 >½%
 Vermögenswerten des Finanzvermögens
 
-Gesamtaufwand ** > Fr. 17'911'566
+Gesamtaufwand ** > Fr. 18'446'703
 
 • weitere finanzielle Befugnisse
 
-Gesamtaufwand ** > Fr. 716'463
+Gesamtaufwand ** > Fr. 737'868
 
 > 0,2 ‰
 
@@ -143,18 +143,18 @@ Gesamtaufwand ** > Fr. 716'463
 ≤½%
 Vermögenswerten des Finanzvermögens
 
-Gesamtaufwand ** ≤ Fr. 17'911'566
+Gesamtaufwand ** ≤ Fr. 18'446'703
 
 • weitere finanzielle Befugnisse
 
-Gesamtaufwand ** ≤ Fr. 716'463
+Gesamtaufwand ** ≤ Fr. 737'868
 
 ≤ 0,2 ‰
 
-* Gesamtaufwand und -ausgaben 2018: Seite 3 der Sonderpublikation zur
-Staatsrechnung 2018 des Kantons Freiburg.
-** Gesamtaufwand der Erfolgsrechnung 2018: Seite 3 der Sonderpublikation
-zur Staatsrechnung 2018 des Kantons Freiburg.
+* Gesamtaufwand und -ausgaben 2019: Seite 3 der Sonderpublikation zur
+Staatsrechnung 2019 des Kantons Freiburg.
+** Gesamtaufwand der Erfolgsrechnung 2019: Seite 3 der Sonderpublikation
+zur Staatsrechnung 2019 des Kantons Freiburg.
 
 3
 
@@ -163,7 +163,7 @@ zur Staatsrechnung 2018 des Kantons Freiburg.
 Beträge gemäss der letzten Staatsrechnung – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-04.06.2019
+01.09.2020
 
 Berührtes Element
 Erlass
@@ -172,8 +172,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-22.05.2019
-2019_042
+19.08.2020
+2020_105
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -183,10 +183,10 @@ Erlass
 Grunderlass
 
 Beschluss
-04.06.2019
+01.09.2020
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-22.05.2019
-2019_042
+19.08.2020
+2020_105

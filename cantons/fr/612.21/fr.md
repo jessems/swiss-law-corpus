@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "fr"
-version: "2019-05-22"
-source: "https://www.lexfind.ch/tolv/29723/fr"
+version: "2020-08-19"
+source: "https://www.lexfind.ch/tolv/190965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 612.21
 Ordonnance précisant certains montants
 liés aux derniers comptes de l'Etat
-du 04.06.2019 (version entrée en vigueur le 22.05.2019)
+du 01.09.2020 (version entrée en vigueur le 19.08.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 45 et 46 de la Constitution du canton de Fribourg du 16 mai
@@ -23,8 +23,8 @@ Vu l'article 134b de la loi du 6 avril 2001 sur l'exercice des droits politiques
 (LEDP);
 Vu les articles 30, 43 et 44 de la loi du 25 novembre 1994 sur les finances de
 l'Etat (LFE);
-Vu le décret du 22 mai 2019 relatif au compte d'Etat du canton de Fribourg
-pour l'année 2018;
+Vu le décret du 19 août 2020 relatif au compte d'Etat du canton de Fribourg
+pour l'année 2019;
 Considérant:
 Tant la Constitution cantonale que les lois susmentionnées se réfèrent au total
 des dépenses ou des charges des comptes pour déclencher le referendum financier, pour entraîner un vote à la majorité des membres du Grand Conseil
@@ -36,10 +36,6 @@ par le Grand Conseil du décret approuvant les comptes, les montants déterminan
 Sur la proposition de la Direction des finances,
 
 Arrête:
-Art. 1
-1
-Les comptes de référence pour le calcul des montants mentionnés à l'article 2 sont les derniers comptes qu'a arrêtés le Grand Conseil avant l'adoption du projet de loi ou de décret par le Conseil d'Etat ou avant la décision du
-Conseil d'Etat.
 
 1
 
@@ -47,11 +43,14 @@ Conseil d'Etat.
 
 Montants liés aux derniers comptes de l'Etat – O
 
+Art. 1
+1
+Les comptes de référence pour le calcul des montants mentionnés à l'article 2 sont les derniers comptes qu'a arrêtés le Grand Conseil avant l'adoption du projet de loi ou de décret par le Conseil d'Etat ou avant la décision du
+Conseil d'Etat.
 Art. 2
 1
-Sur la base des comptes 2018 de l'Etat de Fribourg adoptés par le Grand
-Conseil le 22 mai 2019, les montants déterminants à prendre en considération
-sont les suivants:
+Sur la base des comptes 2019 de l'Etat de Fribourg adoptés par le Grand
+Conseil le 19 août 2020, les montants déterminants à prendre en considération sont les suivants:
 Bases constitutionnelles et légales
 
 Taux
@@ -64,40 +63,37 @@ Montants
 
 >1%
 
-Total des dépenses * > Fr. 37'616'557
+Total des dépenses * > Fr. 38'708'522
 
 – Referendum financier facultatif
 
 >¼%
 
-Total des dépenses * > Fr. 9'404'139
+Total des dépenses * > Fr. 9'677'130
 
 – Dépenses uniques
 
 >⅛%
 
-Total des dépenses * > Fr. 4'702'070
+Total des dépenses * > Fr. 4'838'565
 
 – Dépenses périodiques
 
-> 1/40 % Total des dépenses * > Fr. 940'414
+> 1/40 % Total des dépenses * > Fr. 967'713
 
 – Diminution de recettes
 
 >⅛%
 
-Total des dépenses * > Fr. 4'702'070
+Total des dépenses * > Fr. 4'838'565
 
 >½‰
 
-Total des dépenses * > Fr. 1'880'828
+Total des dépenses * > Fr. 1'935'426
 
-– Art. 30: crédit d'engagement
 >⅛%
-pour dépenses d'investissements,
-de transformation et de rénovation et pour les subventions d'investissements
 
-Total des dépenses * > Fr. 4'702'070
+Total des dépenses * > Fr. 4'838'565
 
 ♦ Constitution du canton de Fribourg du 16 mai 2004 (art. 45 et
 46)
@@ -110,19 +106,11 @@ Grand Conseil (art. 141)
 – Crédits d'étude
 ♦ Loi du 25 novembre 1994 sur
 les finances de l'Etat
-
-– Art. 43: compétences financières du Grand Conseil
-• achat et aliénation du patrimoine financier
-
->½%
-
-Total des charges ** > Fr. 17'911'566
-
-• autres compétences financières > 0,2 ‰
+– Art. 30: crédit d'engagement
+pour les dépenses d'investissements, de transformation et de
+rénovation et pour les subventions d'investissements
 
 2
-
-Total des charges ** > Fr. 716'463
 
 612.21
 
@@ -135,21 +123,32 @@ Base de référence
 
 Montants
 
-≤½%
+>½%
 
-Total des charges ** ≤ Fr. 17'911'566
+Total des charges ** > Fr. 18'446'703
+
+– Art. 43: compétences financières du Grand Conseil
+• achat et aliénation du patrimoine financier
+
+• autres compétences financières > 0,2 ‰
+
+Total des charges ** > Fr. 737'868
 
 – Art. 44: compétences financières du Conseil d'Etat
 • achat et aliénation du patrimoine financier
 
+≤½%
+
+Total des charges ** ≤ Fr. 18'446'703
+
 • autres compétences financières ≤ 0,2 ‰
 
-Total des charges ** ≤ Fr. 716'463
+Total des charges ** ≤ Fr. 737'868
 
-* Total des charges et dépenses 2018: page 2 du fascicule des comptes de
-l'Etat de Fribourg 2018.
-** Total des charges du compte de résultat 2018: page 2 du fascicule des
-comptes de l'Etat de Fribourg 2018.
+* Total des charges et dépenses 2019: page 2 du fascicule des comptes de
+l'Etat de Fribourg 2019.
+** Total des charges du compte de résultat 2019: page 2 du fascicule des
+comptes de l'Etat de Fribourg 2019.
 
 3
 
@@ -161,7 +160,7 @@ Adoption
 
 Elément touché
 
-04.06.2019
+01.09.2020
 
 Acte
 
@@ -171,17 +170,17 @@ acte de base
 
 Entrée en
 vigueur
-22.05.2019
+19.08.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-22.05.2019
+19.08.2020
 
 Source (ROF depuis 2002)
 
-2019_042
+2020_105
 
 Tableau des modifications – Par article
 Elément touché
@@ -192,8 +191,8 @@ modification
 acte de base
 
 Adoption
-04.06.2019
+01.09.2020
 
 4
 
-2019_042
+2020_105
