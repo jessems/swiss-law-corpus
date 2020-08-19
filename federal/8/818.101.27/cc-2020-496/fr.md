@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200815-fr-pdf-a.pdf"
+version: "2020-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200820-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures destinées à lutter contre le coronavirus
 de voyageurs
 (Ordonnance COVID-19 mesures dans le domaine
 du transport international de voyageurs)
-du 2 juillet 2020 (Etat le 15 août 2020)
+du 2 juillet 2020 (Etat le 20 août 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 3, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -172,26 +172,45 @@ Annexe5
 
 Liste des États et zones présentant un risque élevé d’infection
 Afrique du Sud
-Arabie saoudite
+Albanie
+Andorre
 Argentine
 Arménie
+Aruba
 Bahamas
 Bahreïn
+Belgique
+Belize
 Bolivie
-Bosnie et Hérzegovine
+Bosnie et Herzégovine
 Brésil
-Cabo Verde
+Cap-Vert
 Chili
 Colombie
 Costa Rica
 El Salvador
 Équateur
-Espagne (à l’exception des Îles Baléares et des Îles Canaries)
+Espagne (à l’exception des Îles Canaries)
 Eswatini (Swaziland)
 États-Unis (y compris Porto Rico et les Îles Vierges des États-Unis)
+Gibraltar
+Guam
 Guatemala
-Guinée équatoriale
+Inde
 Honduras
+Îles Féroé
+5
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 18 août 2020, en vigueur depuis le
+20 août 2020 (RO 2020 3587).
+
+O COVID-19 mesures dans le domaine
+du transport international de voyageurs
+
+818.101.27
+
 Îles Turques-et-Caïques
 Irak
 Israël
@@ -199,33 +218,21 @@ Kazakhstan
 Kirghizistan
 Kosovo
 Koweït
-5
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 5 août 2020, en vigueur depuis le
-8 août 2020 (RO 2020 3501).
-
-O COVID-19 mesures dans le domaine
-du transport international de voyageurs
-
-818.101.27
-
 Luxembourg
 Macédoine du Nord
 Maldives
+Malte
 Mexique
 Moldova
+Monaco
 Monténégro
+Namibie
 Oman
 Panama
 Pérou
 Qatar
 République dominicaine
 Roumanie
-Sao Tomé-et-Principe
-Serbie
-Singapour
 Sint Maarten
 Suriname
 Territoire palestinien occupé
