@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200815-it-pdf-a.pdf"
+version: "2020-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200820/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200820-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 2020 (Stato 15 agosto 2020)
+del 2 luglio 2020 (Stato 20 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -169,11 +169,15 @@ Allegato5
 (art. 3 cpv. 2)
 
 Elenco degli Stati e delle regioni con rischio elevato di contagio
-Arabia Saudita
+Albania
+Andorra
 Argentina
 Armenia
+Aruba
 Bahamas
 Bahrein
+Belgio
+Belize
 Bolivia
 Bosnia e Erzegovina
 Brasile
@@ -185,11 +189,26 @@ Ecuador
 El Salvador
 Eswatini (Swasiland)
 Guatemala
-Guinea equatoriale
+Gibilterra
+Guam
 Honduras
+India
 Iraq
+Isole Faroe
 Isole Turks e Caicos
 Israele
+5
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFI del 18 ago. 2020, in vigore dal 20 ago. 2020
+(RU 2020 3587).
+
+Ordinanza COVID-19 provvedimenti nel settore del traffico
+internazionale viaggiatori
+
+818.101.27
+
 Kazakstan
 Kirghizistan
 Kosovo
@@ -197,32 +216,20 @@ Kuwait
 Lussemburgo
 Macedonia del Nord
 Maldive
-5
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFI del 5 ago. 2020, in vigore dall’8 ago. 2020
-(RU 2020 3501).
-
-Ordinanza COVID-19 provvedimenti nel settore del traffico
-internazionale viaggiatori
-
-818.101.27
-
+Malta
 Messico
 Moldova
+Monaco
 Montenegro
+Namibia
 Oman
 Panama
 Perù
 Qatar
 Repubblica Dominicana
 Romania
-Sao Tomé e Principe
-Serbia
-Singapore
 Sint Maarten
-Spagna (ad eccezione delle Isole Baleari e Canarie)
+Spagna (ad eccezione delle Isole Canarie)
 Stati Uniti (incluso Puerto Rico e Isole Vergini americane)
 Sudafrica
 Suriname
