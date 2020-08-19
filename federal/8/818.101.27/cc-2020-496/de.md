@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200815-de-pdf-a.pdf"
+version: "2020-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200820/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200820-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen
 Personenverkehrs)
-vom 2. Juli 2020 (Stand am 15. August 2020)
+vom 2. Juli 2020 (Stand am 20. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 3 des Epidemiengesetzes vom 28. September 20121
@@ -180,26 +180,47 @@ Anhang5
 (Art. 3 Abs. 2)
 
 Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
-Äquatorialguinea
+Albanien
+Andorra
 Argentinien
 Armenien
+Aruba
 Bahamas
 Bahrain
+Belgien
+Belize
 Besetztes Palästinensisches Gebiet
 Bolivien
 Bosnien und Herzegowina
 Brasilien
-Kap Verde
 Chile
 Costa Rica
 Dominikanische Republik
 Ecuador
 El Salvador
 Eswatini (Swasiland)
+Färöer
+Gibraltar
+Guam
 Guatemala
 Honduras
+Indien
 Irak
 Israel
+
+5
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 18. Aug. 2020, in Kraft seit 20. Aug. 2020
+(AS 2020 3587).
+
+Covid-19-Verordnung
+Massnahmen im Bereich des internationalen Personenverkehrs
+
+818.101.27
+
+Kap Verde
 Kasachstan
 Katar
 Kirgisistan
@@ -208,32 +229,19 @@ Kosovo
 Kuwait
 Luxemburg
 Malediven
-5
-
-4
-
-Fassung gemäss Ziff. I der V des EDI vom 5. Aug. 2020, in Kraft seit 8. Aug. 2020
-(AS 2020 3501).
-
-Covid-19-Verordnung
-Massnahmen im Bereich des internationalen Personenverkehrs
-
-818.101.27
-
+Malta
 Mexiko
 Moldau
+Monaco
 Montenegro
+Namibia
 Nordmazedonien
 Oman
 Panama
 Peru
 Rumänien
-Sao Tomé und Principe
-Saudi-Arabien
-Serbien
-Singapur
 Sint Maarten
-Spanien (mit Ausnahme der Balearen und der Kanaren)
+Spanien (mit Ausnahme der Kanarischen Inseln)
 Südafrika
 Suriname
 Turks- und Caicos-Inseln
