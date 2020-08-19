@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.300"
 title: "Verordnung über den Pendlerfonds"
 lang: "de"
-version: "2012-12-23"
-source: "https://www.lexfind.ch/tolv/187364/de"
+version: "2020-08-20"
+source: "https://www.lexfind.ch/tolv/223309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5059"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pendlerfondsverordnung
 
 Verordnung über den Pendlerfonds
 (Pendlerfondsverordnung)
-Vom 18. Dezember 2012 (Stand 23. Dezember 2012)
+Vom 18. Dezember 2012 (Stand 20. August 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 19 Abs. 5 Umweltschutzgesetz Basel-Stadt (USG BS) vom 13. März 1991 1),
 beschliesst:
@@ -33,7 +33,7 @@ Diese Verordnung regelt die Vergabe der Beiträge aus dem Pendlerfonds.
 Zweck des Fonds
 
 Mit Mitteln aus dem Pendlerfonds können im Perimeter der trinationalen Agglomeration Basel 2) Parkierungsanlagen und Massnahmen zugunsten eines umweltverträglichen Pendlerverkehrs mitfinanziert
-werden.
+werden. 3)
 2
 Beiträge werden ausgerichtet an Private und öffentlich-rechtliche Körperschaften und Anstalten inund ausserhalb des Kantons.
 1
@@ -41,20 +41,22 @@ Beiträge werden ausgerichtet an Private und öffentlich-rechtliche Körperschaf
 2. Grundsätze der Beitragsvergabe
 § 3
 
-Beiträge an Infrastrukturkosten
+Beiträge an Investitionskosten 4)
 
-Beiträge an Projektierungs- und Baukosten von Projekten können ausgerichtet werden, wenn diese
-Projekte zu einer dauerhaften Reduktion der Verkehrsleistung des motorisierten Individualverkehrs im
-Kanton beitragen oder den Parkierdruck auf Allmend reduzieren. Solche Projekte können namentlich
-sein:
+Beiträge an Investitionskosten von Projekten können ausgerichtet werden, wenn diese Projekte zu einer dauerhaften Reduktion der Verkehrsleistung des motorisierten Individualverkehrs im Kanton beitragen oder den Parkierdruck auf Allmend reduzieren. Solche Projekte können namentlich sein: 5)
 a)
 Park-and-Ride-Anlagen, sofern von der Parkierungsanlage keine wesentliche Konkurrenzierung des öffentlichen Verkehrs erfolgt;
-b) Bike-and-Ride-Anlagen;
+b)
+Bike-and-Ride-Anlagen;
 c)
 Temporäre Park-and-Ride- und Bike-and-Ride-Anlagen;
-d) Quartierparkings;
+d)
+Quartierparkings;
+6)
 e)
-Infrastrukturprojekte des öffentlichen Verkehrs.
+Infrastrukturprojekte des öffentlichen Verkehrs;
+f) 7)
+Sharingangebote.
 1
 
 § 4
@@ -63,28 +65,42 @@ Beiträge an Betriebskosten
 
 Beiträge an Betriebskosten können in den folgenden Fällen an Unternehmen des öffentlichen Verkehrs ausgerichtet werden. Diese Beiträge sind befristet auf drei Jahre:
 a)
-Einmalige Anschubfinanzierung eines neuen Angebotes des öffentlichen Verkehrs ausserhalb
-des Kantons, das der Anbindung einer Park-and-Ride-Anlage mit dem Kanton dient;
-b) Zur Vergünstigung von kombinierten Park-and-Ride-Tarifen.
+Einmalige Anschubfinanzierung eines neuen Angebotes des öffentlichen Verkehrs ausserhalb des Kantons, das der Anbindung einer Park-and-Ride-Anlage mit dem Kanton
+dient;
+b)
+Zur Vergünstigung von kombinierten Park-and-Ride-Tarifen.
 1
-
-Eine einmalige Anschubfinanzierung kann auch an neue Arbeitnehmertransporte ausgerichtet werden, die der Anbindung einer Park- and-Ride-Anlage ausserhalb des Kantons mit einer Arbeitsstätte
-innerhalb des Kantons dienen.
-2
 
 1)
 2)
+3)
+4)
+5)
+6)
+7)
 
 SG 780.100.
-§ 2 Abs. 1: Gemäss Definition des Bundesamtes für Statistik.
+§ 2 Abs. 1: Gemäss Definition der Trägerschaft des Agglomerationsprogramms Basel.
+Fassung vom 11. August 2020, in Kraft seit 20. August 2020 (KB 15.08.2020)
+Fassung vom 11. August 2020, in Kraft seit 20. August 2020 (KB 15.08.2020)
+Fassung vom 11. August 2020, in Kraft seit 20. August 2020 (KB 15.08.2020)
+Fassung vom 11. August 2020, in Kraft seit 20. August 2020 (KB 15.08.2020)
+Eingefügt am 11. August 2020, in Kraft seit 20. August 2020 (KB 15.08.2020)
 
 1
 
 Pendlerfondsverordnung
 
-§ 5
-
 780.300
+
+Eine einmalige Anschubfinanzierung kann auch an neue Arbeitnehmertransporte ausgerichtet werden, die der Anbindung einer Park- and-Ride-Anlage ausserhalb des Kantons mit einer Arbeitsstätte
+innerhalb des Kantons dienen.
+3
+Es können Beiträge an die Betriebskosten von Sharingangeboten ausgerichtet werden. Diese Beiträge
+sind befristet auf fünf Jahre. 8)
+2
+
+§ 5
 
 Von der Beitragsvergabe ausgeschlossene Projekte
 
@@ -153,6 +169,16 @@ Entscheidung über die Beitragsvergabe
 Der Fondsrat unterbreitet dem zuständigen Departement zweimal jährlich Antrag über die Beitrags gesuche.
 1
 
+8)
+
+Eingefügt am 11. August 2020, in Kraft seit 20. August 2020 (KB 15.08.2020)
+
+2
+
+Pendlerfondsverordnung
+
+780.300
+
 4. Einreichung und Prüfung der Beitragsgesuche
 § 11
 
@@ -163,13 +189,7 @@ die bis zum 31. März vollständig vorliegen, behandelt der Fondsrat bis zum 31.
 die bis zum 30. September vollständig vorliegen, behandelt der Fondsrat bis zum 31. Januar des Folgejahres.
 1
 
-2
-
-Pendlerfondsverordnung
-
 § 12
-
-780.300
 
 Notwendige Unterlagen
 
@@ -178,10 +198,12 @@ Notwendige Unterlagen
 Beitragsgesuche haben insbesondere zu enthalten:
 a)
 Angaben zur Gesuchstellerin oder zum Gesuchsteller,
-b) Beschreibung des Projekts,
+b)
+Beschreibung des Projekts,
 c)
 Nutzen für den Kanton,
-d) gewünschter Beitrag.
+d)
+gewünschter Beitrag.
 
 2
 
@@ -213,9 +235,9 @@ Das Rückforderungsrecht verjährt nach fünf Jahren.
 1
 
 Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 3)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 9)
 
-3)
+9)
 
 Wirksam seit 23. 12. 2012.
 
