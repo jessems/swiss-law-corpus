@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.300"
 title: "Verordnung über den Pendlerfonds"
 lang: "de"
-version: "2012-12-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.300/versions/2412/show_as_json"
+version: "2020-08-20"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.300/versions/4994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5059"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Pendlerfonds
 
 (Pendlerfondsverordnung)
 
-Vom 18. Dezember 2012 (Stand 23. Dezember 2012)
+Vom 18. Dezember 2012 (Stand 20. August 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,21 +31,22 @@ beschliesst:
 
 ###### § 2 Zweck des Fonds
 
-<sup>1</sup> Mit Mitteln aus dem Pendlerfonds können im Perimeter der trinationalen Agglomeration Basel[^2] Parkierungsanlagen und Massnahmen zugunsten eines umweltverträglichen Pendlerverkehrs mitfinanziert werden.
+<sup>1</sup> Mit Mitteln aus dem Pendlerfonds können im Perimeter der trinationalen Agglomeration Basel[^2] Parkierungsanlagen und Massnahmen zugunsten eines umweltverträglichen Pendlerverkehrs mitfinanziert werden. \*
 
 <sup>2</sup> Beiträge werden ausgerichtet an Private und öffentlich-rechtliche Körperschaften und Anstalten in- und ausserhalb des Kantons.
 
 # 2. Grundsätze der Beitragsvergabe
 
-###### § 3 Beiträge an Infrastrukturkosten
+###### § 3 Beiträge an Investitionskosten \*
 
-<sup>1</sup> Beiträge an Projektierungs- und Baukosten von Projekten können ausgerichtet werden, wenn diese Projekte zu einer dauerhaften Reduktion der Verkehrsleistung des motorisierten Individualverkehrs im Kanton beitragen oder den Parkierdruck auf Allmend reduzieren. Solche Projekte können namentlich sein:
+<sup>1</sup> Beiträge an Investitionskosten von Projekten können ausgerichtet werden, wenn diese Projekte zu einer dauerhaften Reduktion der Verkehrsleistung des motorisierten Individualverkehrs im Kanton beitragen oder den Parkierdruck auf Allmend reduzieren. Solche Projekte können namentlich sein: \*
 
 - a) Park-and-Ride-Anlagen, sofern von der Parkierungsanlage keine wesentliche Konkurrenzierung des öffentlichen Verkehrs erfolgt;
 - b) Bike-and-Ride-Anlagen;
 - c) Temporäre Park-and-Ride- und Bike-and-Ride-Anlagen;
 - d) Quartierparkings;
-- e) Infrastrukturprojekte des öffentlichen Verkehrs.
+- e) \* Infrastrukturprojekte des öffentlichen Verkehrs;
+- f) \* Sharingangebote.
 
 ###### § 4 Beiträge an Betriebskosten
 
@@ -55,6 +56,8 @@ beschliesst:
 - b) Zur Vergünstigung von kombinierten Park-and-Ride-Tarifen.
 
 <sup>2</sup> Eine einmalige Anschubfinanzierung kann auch an neue Arbeitnehmertransporte ausgerichtet werden, die der Anbindung einer Park- and-Ride-Anlage ausserhalb des Kantons mit einer Arbeitsstätte innerhalb des Kantons dienen.
+
+<sup>3</sup> Es können Beiträge an die Betriebskosten von Sharingangeboten ausgerichtet werden. Diese Beiträge sind befristet auf fünf Jahre. \*
 
 ###### § 5 Von der Beitragsvergabe ausgeschlossene Projekte
 
@@ -152,13 +155,25 @@ KB 22.12.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 18.12.2012 | 23.12.2012 | Erlass | Erstfassung | KB 22.12.2012 |
+| 11.08.2020 | 20.08.2020 | § 2 Abs. 1 | geändert | KB 15.08.2020 |
+| 11.08.2020 | 20.08.2020 | § 3 | Titel geändert | KB 15.08.2020 |
+| 11.08.2020 | 20.08.2020 | § 3 Abs. 1 | geändert | KB 15.08.2020 |
+| 11.08.2020 | 20.08.2020 | § 3 Abs. 1, lit. e) | geändert | KB 15.08.2020 |
+| 11.08.2020 | 20.08.2020 | § 3 Abs. 1, lit. f) | eingefügt | KB 15.08.2020 |
+| 11.08.2020 | 20.08.2020 | § 4 Abs. 3 | eingefügt | KB 15.08.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.12.2012 | 23.12.2012 | Erstfassung | KB 22.12.2012 |
+| § 2 Abs. 1 | 11.08.2020 | 20.08.2020 | geändert | KB 15.08.2020 |
+| § 3 | 11.08.2020 | 20.08.2020 | Titel geändert | KB 15.08.2020 |
+| § 3 Abs. 1 | 11.08.2020 | 20.08.2020 | geändert | KB 15.08.2020 |
+| § 3 Abs. 1, lit. e) | 11.08.2020 | 20.08.2020 | geändert | KB 15.08.2020 |
+| § 3 Abs. 1, lit. f) | 11.08.2020 | 20.08.2020 | eingefügt | KB 15.08.2020 |
+| § 4 Abs. 3 | 11.08.2020 | 20.08.2020 | eingefügt | KB 15.08.2020 |
 
 [^1]: SG 780.100.
-[^2]: § 2 Abs. 1: Gemäss Definition des Bundesamtes für Statistik.
+[^2]: § 2 Abs. 1: Gemäss Definition der Trägerschaft des Agglomerationsprogramms Basel.
 [^3]: Wirksam seit 23. 12. 2012.
