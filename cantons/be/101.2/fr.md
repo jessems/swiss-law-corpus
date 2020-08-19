@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.2"
 title: "Verordnung über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise"
 lang: "fr"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188658/fr"
+version: "2020-08-20"
+source: "https://www.lexfind.ch/tolv/200190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32335"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures urgentes destinées à maîtriser la crise du coronavirus *
 (OCCV)
-du 20.03.2020 (état au 03.06.2020)
+du 20.03.2020 (état au 20.08.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 91, alinéa 1 de la Constitution cantonale (ConstC) 1),
@@ -81,58 +81,12 @@ attestent de difficultés de liquidités. *
 3 Allègements financiers
 Art. 5
 
-Sursis au paiement des loyers, fermages et rentes du droit de superficie *
-1
-Les services compétents de la Direction des travaux publics et des transports
-accordent un sursis au paiement des loyers, fermages et rentes de droit de su perficie pour les mois d'avril, de mai et de juin 2020 si les locataires, fermiers,
-fermières ou titulaires d'un droit de superficie se retrouvent dans une situation
-de détresse économique à cause des mesures prises pour maîtriser la crise du
-coronavirus. *
-2
-
-Le Conseil-exécutif fixera ultérieurement par voie d'arrêté le délai de remboursement des montants au paiement desquels il a été sursis.
-3
-
-Les services compétents de la Direction des travaux publics et des transports
-peuvent accorder une remise totale ou partielle des loyers nets, fermages et
-rentes du droit de superficie pour les mois d’avril, de mai et de juin 2020 si les
-locataires, fermiers, fermières ou titulaires d’un droit de superficie d’établissements au sens de l'article 6, alinéa 2 de l’ordonnance 2 du Conseil fédéral du
-13 mars 2020 sur les mesures destinées à lutter contre le coronavirus (ordon nance 2 COVID-19)1) se retrouvent dans une situation de détresse économique. *
-
-1)
-
-RS 818.101.24
-
-3
-
-101.2
+…*
 
 Art. 6
-Délais de paiement
-1
-S’agissant des créances que le canton détient à l’égard de tiers en matière
-d’impôts, d’émoluments et de taxes, une suspension des délais vaut jusqu’au
-30 juin 2020. Les débiteurs et débitrices ne peuvent pas être soumis à des rappels ni faire l’objet de poursuites jusqu’au 30 juin 2020.
-2
 
-S’agissant des créances de l’année 2020, les taux d’intérêts suivants sont applicables conformément à l’article 12 de l’ordonnance du 18 octobre 2000 sur
-la perception des redevances et autres créances transmises à l’encaissement,
-sur les facilités de paiement, sur la remise, sur les éliminations de créances irrécouvrables ainsi que sur les intérêts que portent les créances à recouvrer
-(ordonnance sur la perception, OPER)1):
-a
-b
+…
 
-intérêt moratoire: 0 pour cent,
-intérêts dégagés par les paiements anticipés: 0,5 pour cent.
-3
-Les contribuables peuvent raccourcir le paiement par acomptes pour l’année
-fiscale 2020 de manière à ne payer que l’impôt vraisemblablement dû pour
-l’année fiscale 2020.
-4
-
-Les créances d’entreprises, d’institutions, d'établissements et de personnes
-exerçant une activité lucrative indépendante, qui sont concernés par les mesures visant à maîtriser la crise du coronavirus, sont réglées dans les meilleurs
-délais. La présente mesure vaut jusqu’au 30 juin 2020.
 Art. 7
 Exemption d'émoluments
 1
@@ -140,103 +94,40 @@ Les émoluments à payer dans le cadre des mesures prises pour maîtriser la
 crise du coronavirus ne sont pas perçus. Les dispositions du droit fédéral sont
 réservées.
 Art. 8
-Suspension de l’amortissement de prêts
-1
-La Promotion économique peut suspendre, sur demande, entièrement ou partiellement, les paiements d’amortissements de prêts de la Nouvelle politique régionale exigibles en 2020.
+
+…
+
 Art. 8a *
 
-Sursis au paiement de la taxe d'hébergement et remise de cette
-dernière. *
-1
-Il est sursis à la perception de toutes les taxes d'hébergement dues en vertu
-de la loi du 20 juin 2005 sur le développement du tourisme (LDT) 2) jusqu'au 31
-décembre 2020.
-1)
-2)
+…*
 
-RSB 661.733
-RSB 935.211
-
-101.2
-
-4
-
-1a
-
-Une remise des taxes d'hébergement dues pour les nuitées enregistrées
-entre le 1er avril et le 31 décembre 2020 est octroyée pour autant que ces taxes
-ne soient pas payées sous forme forfaitaire. *
-2
-
-L'obligation faite aux logeurs et logeuses d'annoncer les nuitées en vertu de
-l'article 23, alinéa 2 LDT est maintenue.
 Art. 8b *
-Remise de la redevance d'alcool
-1
-Il est octroyé aux établissements titulaires d'une autorisation d'exploiter A et C
-une remise de la redevance d'alcool due en vertu de la loi du 11 novembre
-1993 sur l'hôtellerie et la restauration (LHR)2) pour l'année 2020.
+
+…
+
 Art. 8c *
-Subventions à l'encouragement de la commercialisation
-1
-Par dérogation à l'article 16, alinéa 2, lettre a de l'ordonnance du 5 novembre
-1997 sur la production et la commercialisation dans l'agriculture (OPCA) 3), des
-subventions sont aussi versées pour les animaux mis aux enchères sur des
-plateformes électroniques ou cédés en vente directe.
-2
 
-Les ventes effectuées selon les modalités décrites à l'alinéa 1 doivent être déclarées au Berner Bauernverband.
-3
-
-Le droit aux subventions conféré par l'alinéa 1 est garanti jusqu'à 30 jours
-après la levée de l'interdiction frappant les marchés en vertu de l'article 6, alinéa 2, lettre a de l'ordonnance 2 COVID-19.
+…
 
 4 Soutiens financiers
 Art. 9
-Aides accordées à des entreprises technologiques
-1
-La Promotion économique peut octroyer, en sus des contributions financières
-ordinaires, des contributions à des entreprises technologiques et des petites
-entreprises pour des projets de recherche et de développement existants.
-2
 
-Elle fixe elle-même le montant des contributions et les conditions d’octroi.
+…
 
 Art. 10
-Instruments de promotion économique
-1
-La Promotion économique peut mettre en place des instruments de promotion
-économique supplémentaires, notamment pour soutenir les activités d’innovation des entreprises ou en assurer la continuité.
 
-2)
-3)
+…
 
-RSB 935.11
-RSB 910.111
+Art. 11
 
-5
+…
+
+3
 
 101.2
 
-2
-
-Elle tient compte du principe de subsidiarité, notamment par rapport aux instruments de promotion économique de la Confédération, dans la mise en place
-de ces nouveaux instruments.
-3
-
-Elle peut compenser l’arrêt de contributions versées par des tiers à des organisations partenaires, notamment BE! Tourismus AG et les destinations, qui
-agissent en principe sur mandat de la Promotion économique du canton de
-Berne ou avec qui elle a conclu une convention de prestations.
-4
-
-Elle fixe elle-même le montant des contributions et les conditions d’octroi.
-
-Art. 11
-Crédit-cadre pour la promotion économique
-1
-Le Conseil-exécutif accorde dans un arrêté séparé un crédit-cadre pour le financement des mesures énoncées aux articles 9 et 10.
-
 5 Freins à l’endettement
+1)
 Art. 12
 1
 Les dépenses du canton découlant des mesures prises pour maîtriser la crise
@@ -263,10 +154,6 @@ Les compétences en matière d’autorisation de dépenses pour l’octroi de pr
 aux institutions fournissant des prestations de santé selon les articles 3 et 4
 sont déléguées aux services compétents de la Direction de la santé, des affaires sociales et de l’intégration. *
 
-101.2
-
-6
-
 7 Organisation
 Art. 14
 1
@@ -276,7 +163,16 @@ visioconférence ou par voie de circulation.
 7a … *
 Art. 14a *
 
+1)
+
 …
+
+Cet article n'est plus applicable suite à la décision du Grand Conseil du 7 septembre 2020 de ne
+pas approuver l'article 15, alinéa 2, lettre l (ROB 20-093).
+
+101.2
+
+4
 
 8 Dispositions finales
 Art. 15
@@ -290,29 +186,43 @@ les articles 1 à 8 et 12 à 15: le 21 mars 2020,
 les articles 9 à 11: à une date ultérieure qui sera fixée par arrêté du
 Conseil-exécutif.1)
 2
-La validité de la présente ordonnance est limitée au 20 mars 2021. *
+Elle est abrogée comme suit: *
+a * les articles 1 et 2, le 20 mars 2021,
+b * les articles 3 et 4, le 20 mars 2021,
+c * l'article 5, le 30 septembre 2020,
+d * l'article 6, le 30 septembre 2020,
+e * l'article 7, le 20 mars 2021,
+f * l'article 8, le 30 septembre 2020,
+g * l'article 8a, le 31 décembre 2020,
+h * l'article 8b, le 31 décembre 2020,
+i * l'article 8c, le 30 septembre 2020,
+k * les articles 9 à 11, le 30 septembre 2020,
+l * l'article 12, le 20 mars 2021,2)
+m * l'article 13, le 20 mars 2021,
+n * l'article 14, le 20 mars 2021,
+o * l'article 15, le 20 mars 2021.
 3
-
 La présente ordonnance est soumise à l'approbation du Grand Conseil.
-
 4
 
 Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles (LPO)2) (publication extraordinaire).
+sur les publications officielles (LPO)3) (publication extraordinaire).
 
 Berne, le 20 mars 2020
 
 1)
 2)
+3)
 
 Au nom du Conseil-exécutif,
 le président: Ammann
 le chancelier: Auer
 
 Entrés en vigueur le 26.03.2020 (ROB 20-025; ACE n° 336 du 26.03.2020)
+Approbation refusée par le Grand Conseil le 7 septembre 2020, ROB 20-093
 RSB 103.1
 
-7
+5
 
 101.2
 
@@ -375,6 +285,16 @@ Entrée en vigueur
 03.06.2020
 03.06.2020
 03.06.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
 
 01.04.2020
 27.05.2020
@@ -382,6 +302,16 @@ Entrée en vigueur
 03.06.2020
 03.06.2020
 03.06.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
 
 Elément
 
@@ -417,6 +347,16 @@ Art. 8a al. 1a
 Titre 7a
 Art. 14a
 Art. 15 al. 2
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 2, c
+Art. 15 al. 2, d
+Art. 15 al. 2, e
+Art. 15 al. 2, f
+Art. 15 al. 2, g
+Art. 15 al. 2, h
+Art. 15 al. 2, i
 
 première version
 modifié
@@ -474,6 +414,16 @@ introduit
 abrogé
 abrogé
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 20-030
 20-057
@@ -481,10 +431,60 @@ modifié
 20-058
 20-058
 20-058
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
 
 101.2
+Décision
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
 
-8
+6
+Entrée en vigueur
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 15 al. 2, k
+Art. 15 al. 2, l
+Art. 15 al. 2, m
+Art. 15 al. 2, n
+Art. 15 al. 2, o
+
+introduit
+introduit
+introduit
+introduit
+introduit
+
+20-080
+20-080
+20-080
+20-080
+20-080
+
+7
+
+101.2
 
 Tableau des modifications par disposition
 Elément
@@ -530,6 +530,16 @@ Titre 7a
 Art. 14a
 Art. 14a
 Art. 15 al. 2
+Art. 15 al. 2
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 2, c
+Art. 15 al. 2, d
+Art. 15 al. 2, e
+Art. 15 al. 2, f
+Art. 15 al. 2, g
+Art. 15 al. 2, h
+Art. 15 al. 2, i
 
 première version
 modifié
@@ -577,6 +587,16 @@ modifié
 08.04.2020
 03.06.2020
 03.06.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
 
 01.04.2020
 01.04.2020
@@ -602,6 +622,16 @@ modifié
 01.04.2020
 03.06.2020
 03.06.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
 
 introduit
 introduit
@@ -627,6 +657,16 @@ abrogé
 introduit
 abrogé
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 20-027
 20-027
@@ -652,3 +692,56 @@ modifié
 20-029
 20-058
 20-058
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+
+101.2
+
+8
+
+Elément
+
+Décision
+
+Art. 15 al. 2, k
+Art. 15 al. 2, l
+Art. 15 al. 2, m
+Art. 15 al. 2, n
+Art. 15 al. 2, o
+
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+
+Entrée en vigueur
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+introduit
+introduit
+
+20-080
+20-080
+20-080
+20-080
+20-080
