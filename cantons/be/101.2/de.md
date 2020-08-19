@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.2"
 title: "Verordnung über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise"
 lang: "de"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188658/de"
+version: "2020-08-20"
+source: "https://www.lexfind.ch/tolv/200190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32335"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Sofortmassnahmen zur Bewältigung der Coronavirus-Krise * (CKV)
-vom 20.03.2020 (Stand 03.06.2020)
+vom 20.03.2020 (Stand 20.08.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 91 Absatz 1 der Kantonsverfassung (KV)1),
@@ -71,154 +71,52 @@ der bestehenden Geldflüsse ausserordentliche Zahlungen in Form eines zinslosen 
 
 3 Finanzielle Entlastungen
 Art. 5
-Stundung von Miet-, Pacht- und Baurechtszinsen *
-1
-Die zuständigen Stellen der Bau- und Verkehrsdirektion stunden auf Gesuch
-hin Miet-, Pacht- und Baurechtszinse für die Monate April, Mai und Juni 2020,
-wenn Mieterinnen und Mieter, Pächterinnen und Pächter oder Baurechtsnehmerinnen und Baurechtsnehmer aufgrund der Massnahmen zur Bewältigung
-der Coronavirus-Krise in eine wirtschaftliche Notlage geraten. *
-2
 
-Der Regierungsrat legt die Frist zur Rückzahlung der gestundeten Zinsen zu
-einem späteren Zeitpunkt durch Beschluss fest.
-3
+…*
 
-Die zuständigen Stellen der Bau- und Verkehrsdirektion können Nettomiet-,
-Pacht- und Baurechtszinse für die Monate April, Mai und Juni 2020 ganz oder
-teilweise erlassen, wenn Mieterinnen und Mieter, Pächterinnen und Pächter
-oder Baurechtsnehmerinnen und Baurechtsnehmer von Einrichtungen nach Artikel 6 Absatz 2 der Verordnung 2 des Bundesrates vom 13. März 2020 über
-Massnahmen zur Bekämpfung des Coronavirus (COVID-19-Verordnung 2) 1) in
-eine wirtschaftliche Notlage geraten. *
 Art. 6
-Zahlungsfristen
-1
-Für Forderungen des Kantons gegenüber Dritten für Steuern, Gebühren und
-Abgaben gilt bis 30. Juni 2020 ein Fristenstillstand. Schuldnerinnen und
-Schuldner dürfen für diese Forderungen bis zum 30. Juni 2020 weder gemahnt
-noch betrieben werden.
 
-1)
+…
 
-SR 818.101.24
-
-3
-
-101.2
-
-2
-
-Für Forderungen des Jahres 2020 gelten folgende Zinssätze gemäss Artikel
-12 der Verordnung vom 18. Oktober 2000 über den Bezug und die Verzinsung
-von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit
-(Bezugsverordnung, BEZV1):
-a
-b
-
-Verzugszinsen: 0 Prozent,
-Vorauszahlungszinsen für Steuerforderungen: 0.5 Prozent.
-3
-Steuerpflichtige Personen können Ratenrechnungen für das Steuerjahr 2020
-kürzen, so dass nur die voraussichtlich tatsächlich geschuldeten Steuern des
-Steuerjahres 2020 bezahlt werden.
-4
-
-Forderungen von Unternehmen, Einrichtungen, Betrieben und Selbstständigerwerbenden, die von den Massnahmen zur Bewältigung der Coronavirus-Krise betroffen sind, werden möglichst rasch beglichen. Diese Massnahme gilt bis
-zum 30. Juni 2020.
 Art. 7
 Gebührenerlass
 1
 Gebühren, die im Zusammenhang mit Massnahmen zur Bewältigung der Coronavirus-Krise anfallen, werden nicht erhoben. Vorbehalten bleiben Bestimmungen des Bundesrechts.
 Art. 8
-Sistierung der Amortisation von Darlehen
-1
-Die Wirtschaftsförderung kann die im Jahr 2020 fälligen Amortisationszahlungen von Darlehen der Neuen Regionalpolitik auf Gesuch hin ganz oder teilweise sistieren.
+
+…
+
 Art. 8a *
-Stundung und Erlass der Beherbergungsabgabe *
-1
-Sämtliche Beherbergungsabgaben gemäss Tourismusentwicklungsgesetz
-vom 20. Juni 2005 (TEG)2) sind bis zum 31. Dezember 2020 gestundet.
-1a
 
-Für sämtliche zwischen 1. April 2020 und 31. Dezember 2020 anfallenden
-Übernachtungen wird die Beherbergungsabgabe erlassen, sofern sie nicht als
-Pauschale bezahlt wird. *
-2
-
-Die Pflicht der Beherbergerinnen und Beherberger zu Meldung der Übernachtungen gemäss Artikel 23 Absatz 2 TEG bleibt bestehen.
-
-1)
-2)
-
-BSG 661.733
-BSG 935.211
-
-101.2
-
-4
+…*
 
 Art. 8b *
-Erlass der Alkoholabgabe
-1
-Betrieben mit einer Betriebsbewilligung A und C wird die Alkoholabgabe gemäss Gastgewerbegesetz von 11. November 1993 (GGG) 1) für das Jahr 2020
-erlassen.
+
+…
+
 Art. 8c *
-Vermarktungsbeiträge
-1
-In Abweichung von Artikel 16 Absatz 2 Buchstabe a der Verordnung über Produktion und Vermarktung in der Landwirtschaft vom 5. November
-1997 (PVLV)2) werden auch Beiträge gewährt für Tiere, die über elektronische
-Plattformen versteigert oder über Direktverkauf veräussert werden.
-2
 
-Die Verkäufe gemäss Absatz 1 sind dem Berner Bauernverband zu melden.
-
-3
-
-Das Recht auf Beiträge gemäss Absatz 1 gilt 30 Tage über die Aufhebung des
-Verbots von Märkten gemäss Artikel 6 Absatz 2 Buchstabe a COVID-19-Verordnung 2 hinaus.
+…
 
 4 Finanzielle Unterstützungen
 Art. 9
-Leistungen an technologieorientierte Unternehmen
-1
-Die Wirtschaftsförderung kann zusätzlich zu ihrer ordentlichen Förderung neu
-Beiträge an bestehende Forschungs- und Entwicklungsprojekte von technologieorientierten Unternehmen und Kleinunternehmen gewähren.
-2
 
-Sie legt hierzu die Beitragshöhen und Bedingungen fest.
+…
 
 Art. 10
-Instrumente der Wirtschaftsförderung
-1
-Die Wirtschaftsförderung kann zusätzliche Förderinstrumente schaffen, namentlich zur Unterstützung und Aufrechterhaltung von Innovationstätigkeiten
-der Unternehmen.
-2
 
-Sie berücksichtigt bei der Ausgestaltung zusätzlicher Förderinstrumente die
-Subsidiarität, namentlich im Verhältnis zu Förderinstrumenten des Bundes.
+…
+
+Art. 11
+
+…
+
 3
-
-Sie kann den Ausfall von Beiträgen Dritter an Partnerorganisationen, namentlich BE!Tourismus AG und Destinationen, kompensieren, die grundsätzlich im
-Auftrag der Wirtschaftsförderung handeln oder Leistungsvereinbarungen mit
-dieser abgeschlossen haben.
-4
-
-1)
-2)
-
-Sie legt hierzu die Beitragshöhen und Bedingungen fest.
-BSG 935.11
-BSG 910.111
-
-5
 
 101.2
 
-Art. 11
-Rahmenkredit Wirtschaftsförderung
-1
-Zur Finanzierung der Massnahmen nach Artikel 9 und 10 bewilligt der Regierungsrat mit separatem Beschluss einen Rahmenkredit.
-
 5 Schuldenbremsen
+1)
 Art. 12
 1
 Ausgaben des Kantons als Folge der Massnahmen zur Bewältigung der Coronavirus-Krise werden bei der Anwendung der Schuldenbremsen gemäss Artikel 101a und 101b KV für das Jahr 2020 nicht berücksichtigt.
@@ -257,40 +155,58 @@ Inkrafttreten und Befristung
 Diese Verordnung tritt wie folgt in Kraft:
 a
 
+1)
+
 Artikel 1 bis 8 und 12 bis 15: am 21. März 2020,
+
+Dieser Artikel ist nicht mehr anwendbar, nachdem der Grosse Rat die Genehmigung von Artikel 15 Absatz 2 Buchstabe l mit Beschluss vom 7. September 2020 verweigert hat (BAG 20093).
 
 101.2
 
-6
+4
 
 b
 
 Artikel 9 bis 11: zu einem späteren Zeitpunkt, den der Regierungsrat
 durch Beschluss festlegt.1)
 2
-Sie gilt bis zum 20. März 2021. *
+Sie tritt wie folgt ausser Kraft: *
+a * Artikel 1 und 2 am 20. März 2021,
+b * Artikel 3 und 4 am 20. März 2021,
+c * Artikel 5 am 30. September 2020,
+d * Artikel 6 am 30. September 2020,
+e * Artikel 7 am 20. März 2021,
+f * Artikel 8 am 30. September 2020,
+g * Artikel 8a am 31. Dezember 2020,
+h * Artikel 8b am 31. Dezember 2020,
+i * Artikel 8c am 30. September 2020,
+k * Artikel 9 bis 11 am 30. September 2020,
+l * Artikel 12 am 20. März 2021,2)
+m * Artikel 13 am 20. März 2021,
+n * Artikel 14 am 20. März 2021,
+o * Artikel 15 am 20. März 2021.
 3
-
 Sie wird dem Grossen Rat zur Genehmigung unterbreitet.
-
 4
 
 Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
-Januar 1993 (PuG)2) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Januar 1993 (PuG)3) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 Bern, 20. März 2020
 
 1)
 2)
+3)
 
 Im Namen des Regierungsrates
 Der Präsident: Ammann
 Der Staatsschreiber: Auer
 
-Inkraftgetreten am 26.03.2020 (BAG 20-025; RRB Nr. 336 vom 26.03.2020)
+In Kraft getreten am 26.03.2020 (BAG 20-025; RRB Nr. 336 vom 26.03.2020)
+Genehmigung durch den Grossen Rat verweigert am 7. September 2020, BAG 20-093
 BSG 103.1
 
-7
+5
 
 101.2
 
@@ -324,6 +240,20 @@ Beschluss
 03.06.2020
 03.06.2020
 03.06.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
 
 Inkrafttreten
 21.03.2020
@@ -354,6 +284,20 @@ Inkrafttreten
 03.06.2020
 03.06.2020
 03.06.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
 
 Element
 Erlass
@@ -384,6 +328,20 @@ Art. 8a Abs. 1a
 Titel 7a
 Art. 14a
 Art. 15 Abs. 2
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 2, c
+Art. 15 Abs. 2, d
+Art. 15 Abs. 2, e
+Art. 15 Abs. 2, f
+Art. 15 Abs. 2, g
+Art. 15 Abs. 2, h
+Art. 15 Abs. 2, i
+Art. 15 Abs. 2, k
+Art. 15 Abs. 2, l
+Art. 15 Abs. 2, m
+Art. 15 Abs. 2, n
 
 Änderung
 Erstfassung
@@ -414,6 +372,20 @@ eingefügt
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 20-022
@@ -444,10 +416,41 @@ BAG-Fundstelle
 20-058
 20-058
 20-058
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
 
 101.2
+Beschluss
+19.08.2020
 
-8
+6
+Inkrafttreten
+20.08.2020
+
+Element
+Art. 15 Abs. 2, o
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+20-080
+
+7
+
+101.2
 
 Änderungstabelle - nach Artikel
 Element
@@ -479,6 +482,20 @@ Titel 7a
 Art. 14a
 Art. 14a
 Art. 15 Abs. 2
+Art. 15 Abs. 2
+Art. 15 Abs. 2, a
+Art. 15 Abs. 2, b
+Art. 15 Abs. 2, c
+Art. 15 Abs. 2, d
+Art. 15 Abs. 2, e
+Art. 15 Abs. 2, f
+Art. 15 Abs. 2, g
+Art. 15 Abs. 2, h
+Art. 15 Abs. 2, i
+Art. 15 Abs. 2, k
+Art. 15 Abs. 2, l
+Art. 15 Abs. 2, m
+Art. 15 Abs. 2, n
 
 Beschluss
 20.03.2020
@@ -509,6 +526,20 @@ Beschluss
 08.04.2020
 03.06.2020
 03.06.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
+19.08.2020
 
 Inkrafttreten
 21.03.2020
@@ -539,6 +570,20 @@ Inkrafttreten
 01.04.2020
 03.06.2020
 03.06.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
+20.08.2020
 
 Änderung
 Erstfassung
@@ -569,6 +614,20 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 20-022
@@ -599,3 +658,34 @@ BAG-Fundstelle
 20-029
 20-058
 20-058
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+20-080
+
+101.2
+Element
+Art. 15 Abs. 2, o
+
+8
+Beschluss
+19.08.2020
+
+Inkrafttreten
+20.08.2020
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+20-080
