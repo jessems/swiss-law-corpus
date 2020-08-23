@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "417.31.1"
 title: "RÈGLEMENT d'application de la loi du 1er septembre 2015 sur la pédagogie spécialisée"
 lang: "fr"
-version: "2019-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/04072019-0824-3280-1234-812020746098/html"
+version: "2020-08-24"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/417.31.1?id=8c5daff7-ecc5-4847-9f23-4238aecf6783"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19360"
 format: "portal-html"
 ---
@@ -385,7 +385,7 @@ arrête
 
 <sup>3</sup> Les évaluations, les pièces et rapports collectés en vue de l'octroi de mesures de pédagogie spécialisée, de leur mise en œuvre et de leur suivi ne sont transmis au futur établissement que s'ils sont nécessaires à la scolarisation et à la prise en charge de l'élève.
 
-<sup>4</sup> L'accord des parents n'est exceptionnellement pas requis pour la transmission, par les prestataires de la pédagogie spécialisée, des renseignements nécessaires à la commission cantonale d'évaluation dans le cadre de l'article 32, alinéa 2, de la loi[^1]. Les données couvertes par l'article 321 du Code pénal suisse du 21 décembre 1937 sont réservées.
+<sup>4</sup> L'accord des parents n'est exceptionnellement pas requis pour la transmission, par les prestataires de la pédagogie spécialisée, des renseignements nécessaires à la commission cantonale d'évaluation dans le cadre de l'article 32, alinéa 2, de la loi[^1]. Les données couvertes par l'article 321 du Code pénal suisse du 21 décembre 1937[^8] sont réservées.
 
 <sup>5</sup> Les données peuvent être utilisées à des fins épidémiologiques et statistiques de façon anonymisée.
 
@@ -403,7 +403,7 @@ arrête
 
 ###### Art. 42 Répartition des ressources (art. 44)
 
-<sup>1</sup> Les ressources liées aux mesures ordinaires d'enseignement spécialisé au sein des établissements scolaires de la scolarité obligatoire et de l'école de la transition au sens des articles 134a et suivants du règlement du 30 juin 2010 d'application de la loi du 9 juin 2009 sur la formation professionnelle (RLVLFPr)[^8] sont allouées sous forme d'enveloppe qu'ils gèrent dans la limite de leur autonomie.
+<sup>1</sup> Les ressources liées aux mesures ordinaires d'enseignement spécialisé au sein des établissements scolaires de la scolarité obligatoire et de l'école de la transition au sens des articles 134a et suivants du règlement du 30 juin 2010 d'application de la loi du 9 juin 2009 sur la formation professionnelle (RLVLFPr)[^9] sont allouées sous forme d'enveloppe qu'ils gèrent dans la limite de leur autonomie.
 
 <sup>2</sup> Le conseil de direction des autres établissements de la scolarité postobligatoire doit requérir l'accord financier du service avant d'octroyer une mesure ordinaire d'enseignement spécialisé.
 
@@ -469,7 +469,7 @@ arrête
 
 <sup>4</sup> L'autorisation de pratiquer peut être retirée si une des conditions de son obtention n'est plus remplie.
 
-<sup>5</sup> Pour le personnel en charge de prestations médicales et paramédicales, les dispositions légales qui les régissent, en particulier la loi du 25 mai 1985 sur la santé publique (LSP)[^9], sont applicables.
+<sup>5</sup> Pour le personnel en charge de prestations médicales et paramédicales, les dispositions légales qui les régissent, en particulier la loi du 25 mai 1985 sur la santé publique (LSP)[^10], sont applicables.
 
 <sup>6</sup> Des conditions supplémentaires spécifiques peuvent être prévues dans la convention de subventionnement.
 
@@ -578,7 +578,7 @@ arrête
 - a. le remboursement des subventions d'investissement octroyées par l'Etat dans ce cadre pro rata temporis conformément aux règles d'amortissement définies par directives ;
 - b. l'annulation de la garantie de l'Etat pour des emprunts et prêts liés à des investissements immobiliers.
 
-<sup>2</sup> Pour le surplus, les règles générales de la loi du 22 février 2005 sur les subventions (LSubv)[^10] sont applicables.
+<sup>2</sup> Pour le surplus, les règles générales de la loi du 22 février 2005 sur les subventions (LSubv)[^11] sont applicables.
 
 ###### Art. 59 Planification des investissements immobiliers (art. 57)
 
@@ -644,7 +644,7 @@ arrête
 
 <sup>5</sup> Les conventions de subventionnement d'une durée pluriannuelle font l'objet d'un avenant annuel conclu d'entente entre les parties tenant compte de toute modification du contenu ou de l'ampleur des prestations concernées.
 
-###### Art. 64 Cas particulier des psychologues, psychomotriciens et logopédistes indépendants[^11]
+###### Art. 64 Cas particulier des psychologues, psychomotriciens et logopédistes indépendants[^12]
 
 <sup>1</sup> La délégation prévue à l'article 23, alinéa 1 de la loi[^1] tient compte d'une planification basée sur un découpage du territoire cantonal défini par le service.
 
@@ -653,6 +653,8 @@ arrête
 <sup>3</sup> Les modalités de calcul mentionnées à l'article 63, alinéa 3, tiennent compte des différentes formes d'intervention et permettent d'établir un barème.
 
 <sup>4</sup> Le service exige un relevé régulier notamment du nombre, de la durée et de la forme des interventions, pour chaque bénéficiaire.
+
+<sup>5</sup> Les bénéficiaires d'une subvention individuelle supérieure à 100'000 francs par an, à moins qu'ils emploient des psychologues, des psychomotriciens ou des logopédistes au sens des articles 319 et suivants du Code des obligations[^13], ne sont pas soumis aux règles relatives à la tenue de la comptabilité et à la révision des comptes prévues à l'article 9, alinéa 1, du règlement du 22 novembre 2006 d'application de la loi sur les subventions (RLSubv)[^14].
 
 ###### Art. 65 Cas particulier des lieux d'accueil collectif au sens de la LAJE[^5]
 
@@ -666,11 +668,11 @@ arrête
 
 <sup>1</sup> Le recours au département conformément à l'article 65 de la loi[^1] est applicable aux décisions prises par une autorité autre que le département en vertu du présent règlement ou d'une délégation de compétence du Conseil d'Etat.
 
-###### Art. 67 Disposition transitoire[^12]
+###### Art. 67 Disposition transitoire[^15]
 
 <sup>1</sup> Les établissements de pédagogie spécialisée reconnus lors de l'entrée en vigueur de la loi[^1] conservent leur reconnaissance.
 
-<sup>2</sup> L'article 64, alinéa 1 n'est pas applicable aux prestations déléguées à des prestataires indépendants entre l'entrée en vigueur de la loi et le 31 juillet 2020.
+<sup>2</sup> L'article 64, alinéa 1, n'est pas applicable aux prestations déléguées à des prestataires indépendants entre l'entrée en vigueur de la loi et le 31 juillet 2021.
 
 <sup>3</sup> Durant cette même période, l'article 63, alinéa 1, n'est pas applicable aux prestations déléguées à des logopédistes indépendants qui ont été reconnus conformément au dispositif applicable jusqu'à l'entrée en vigueur de la loi.
 
@@ -691,11 +693,11 @@ arrête
 [^5]: Loi du 20.06.2006 sur l'accueil de jour des enfants (BLV 211.22)
 [^6]: Loi du 12.06.1984 sur l'enseignement privé (BLV 400.455)
 [^7]: Règlement du 02.07.2012 d'application de la loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02.1)
-[^8]: Règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation professionnelle (BLV 413.01.1)
-[^9]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^10]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^11]: Historique: Modif. 1 du 01.07.2020 (Introduction Al. 5; entrée en vigueur au 24.08.2020)
-[^12]: Historique: Modif. 1 du 01.07.2020 (Introduction Art. 64, Al. 5; entrée en vigueur au 24.08.2020; Modification Al. 2; entrée en vigueur au 24.08.2020)
-[^13]: Code pénal suisse du 21.12.1937, RS 311.0
-[^14]: Code des obligations du 30 mars 1911, RS 220
-[^15]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
+[^8]: Code pénal suisse du 21.12.1937, RS 311.0
+[^9]: Règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation professionnelle (BLV 413.01.1)
+[^10]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^11]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^12]: Historique: Modif. 1 du 01.07.2020 (Introduction Al. 5; entrée en vigueur au 24.08.2020)
+[^13]: Code des obligations du 30 mars 1911, RS 220
+[^14]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
+[^15]: Historique: Modif. 1 du 01.07.2020 (Modification Al. 2; entrée en vigueur au 24.08.2020)
