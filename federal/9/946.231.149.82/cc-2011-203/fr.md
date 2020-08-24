@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2020-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200813-fr-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 13 août 2020)
+du 30 mars 2011 (Etat le 25 août 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -136,26 +136,26 @@ Art. 3
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
-
-2
-
-2
-
-avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
+a.3 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et
 titres de dette, les certificats de titres, les obligations, les titres de créances,
-les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les divi2
+3
+
+2
+
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
 (RO 2011 4857).
+Erratum du 25 août 2020 (RO 2020 3607).
 
 Mesures à l’encontre de la Libye. O
 
 946.231.149.82
 
-les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
-des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+dendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout
+autre instrument de financement des exportations;
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -179,7 +179,7 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées aux annexes 4 et 5.
-2 Le Secrétariat d’État aux migrations (SEM)3 peut, en conformité avec les décisions
+2 Le Secrétariat d’État aux migrations (SEM)4 peut, en conformité avec les décisions
 
 du comité compétent du Conseil de sécurité de l’ONU, accorder des dérogations
 pour des personnes physiques visées à l’annexe 4.
@@ -198,24 +198,22 @@ c.
 
 si la sauvegarde d’intérêts suisses l’exige.
 
-Art. 54
+Art. 55
 Art. 6
 
 Interdiction d’honorer certaines créances
 
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
-suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance ou l’ordonnance du 21 février 2011 instituant des
-mesures à l’encontre de certaines personnes originaires de la Libye5:
-3
+suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée directement ou indirectement par des mesures impo-
 
 4
+
 5
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 27 oct. 2011 (RO 2011 4857).
-[RO 2011 869 961 1195]
 
 3
 
@@ -223,6 +221,8 @@ Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 27 oct. 2011 (RO 20
 
 Commerce extérieur
 
+sées par la présente ordonnance ou l’ordonnance du 21 février 2011 instituant des
+mesures à l’encontre de certaines personnes originaires de la Libye6:
 a.
 
 le gouvernement de la Libye;
@@ -251,7 +251,7 @@ Contrôle et exécution
 SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 l’art. 4.
 
-3 ...6
+3 ...7
 4 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 5 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -274,7 +274,7 @@ Dispositions pénales
 
 1 Quiconque viole les dispositions des art. 1, 2, 4 ou 6 est puni conformément à
 
-l’art. 9 LEmb.7
+l’art. 9 LEmb.8
 2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
 
 LEmb.
@@ -284,9 +284,11 @@ ordonner des saisies ou des confiscations.
 
 6
 7
+8
 
 4
 
+[RO 2011 869 961 1195]
 Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 27 oct. 2011 (RO 2011 4857).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
 (RO 2011 4857).
@@ -296,15 +298,15 @@ Mesures à l’encontre de la Libye. O
 946.231.149.82
 
 Section 3
-Reprise automatique de listes, publication et dispositions finales8
-Art. 9a9
+Reprise automatique de listes, publication et dispositions finales9
+Art. 9a10
 
 Reprise automatique des listes des personnes physiques, entreprises
 et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
 sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexes 2 et 4) sont reprises automatiquement.
-Art. 9b10
+Art. 9b11
 
 Publication
 
@@ -315,7 +317,7 @@ Art. 10
 Abrogation du droit en vigueur
 
 L’ordonnance du 21 février 2011 instituant des mesures à l’encontre de certaines
-personnes originaires de la Libye11 est abrogée.
+personnes originaires de la Libye12 est abrogée.
 Art. 11
 
 Disposition transitoire
@@ -323,7 +325,7 @@ Disposition transitoire
 Quiconque a déclaré des avoirs ou des ressources économiques à la Direction du
 droit international public du DFAE en vertu de l’art. 4 de l’ordonnance du 21 février
 2011 instituant des mesures à l’encontre de certaines personnes originaires de la
-Libye12 n’est pas tenu de les déclarer à nouveau au SECO conformément à l’art. 8
+Libye13 n’est pas tenu de les déclarer à nouveau au SECO conformément à l’art. 8
 de la présente ordonnance.
 Art. 12
 
@@ -331,14 +333,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 31 mars 2011.
 
-8
-
 9
 
 10
 
 11
+
 12
+13
 
 Nouvelle teneur selon le ch. I 13 de l’O du 4 mars 2016 sur la reprise automatique des
 listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
@@ -366,8 +368,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)13 et dans l’annexe 3 de
-l’ordonnance du 3 juin 201614 sur le contrôle des biens (OCB)15.
+du 25 février 1998 sur le matériel de guerre (OMG)14 et dans l’annexe 3 de
+l’ordonnance du 3 juin 201615 sur le contrôle des biens (OCB)16.
 
 2
 
@@ -400,8 +402,8 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-13
 14
+15
 
 RS 514.511
 Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
@@ -410,7 +412,7 @@ RS 946.202.1. L’annexe 3 peut être consultée sur le site internet suivant:
 www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
 l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
 
-15
+16
 
 6
 
@@ -519,7 +521,7 @@ l’utilisation des biens cités dans la présente liste.
 Mesures à l’encontre de la Libye. O
 
 946.231.149.82
-Annexe 216
+Annexe 217
 (art. 2, al. 1, let. a et b, 9a et 9b)
 
 Personnes physiques, entreprises et entités visées par les
@@ -527,23 +529,23 @@ sanctions financières
 Remarque
 1. La présente annexe correspond aux listes des personnes physiques, entreprises et
 entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
-compétent17.
+compétent18.
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
-par les Nations Unies18.
-Annexe 319
+par les Nations Unies19.
+Annexe 320
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités visées par les
 sanctions financières
-
-16
 
 17
 
 18
 
 19
+
+20
 
 Nouvelle teneur selon le ch. I 13 de l’O du 4 mars 2016 sur la reprise automatique des
 listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
@@ -566,7 +568,7 @@ www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Em
 
 Commerce extérieur
 
-Annexe 420
+Annexe 421
 (art. 4, al. 1 et 2, 9a et 9b)
 
 Personnes physiques visées par l’interdiction d’entrée et
@@ -574,23 +576,23 @@ de transit
 Remarque
 1. La présente annexe correspond aux listes des personnes physiques, entreprises et
 entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
-compétent21.
+compétent22.
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
-par les Nations Unies22.
-Annexe 523
+par les Nations Unies23.
+Annexe 524
 (art. 4)
 
 Personnes physiques visées par l’interdiction d’entrée et de
 transit
-
-20
 
 21
 
 22
 
 23
+
+24
 
 10
 
