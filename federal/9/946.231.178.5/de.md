@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Verordnung vom 28. März 2018 über Massnahmen gegenüber Venezuela"
 lang: "de"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200707-de-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200825-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.178.5
 
-vom 28. März 2018 (Stand am 7. Juli 2020)
+vom 28. März 2018 (Stand am 25. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -23,9 +23,7 @@ verordnet:
 1. Abschnitt: Begriffe
 Art. 1
 In dieser Verordnung bedeuten:
-a.
-
-Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
+a.2 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapieren und
 Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere
@@ -33,7 +31,6 @@ Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf
 Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen,
 Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen
 Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
-
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
@@ -53,6 +50,9 @@ Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 AS 2018 1217
 1
 SR 946.231
+2
+Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text
+(AS 2020 3607).
 
 1
 
@@ -217,7 +217,7 @@ die auf deren Anweisung handeln, Dienstleistungen zur Überwachung oder zum
 Abhören des Internets oder des Telefonverkehrs zu erbringen.
 4 Das SECO bewilligt Ausnahmen von den Verboten nach den Absätzen 1–3 im
 
-Verfahren nach Artikel 27 der Güterkontrollverordnung vom 3. Juni 20162 (GKV),
+Verfahren nach Artikel 27 der Güterkontrollverordnung vom 3. Juni 20163 (GKV),
 sofern sichergestellt ist, dass die betroffenen Güter und Dienstleistungen nicht zur
 Überwachung oder zum Abhören des Internets oder des Telefonverkehrs benützt
 werden.
@@ -259,7 +259,7 @@ Meldepflichten
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
-2
+3
 
 4
 
@@ -307,14 +307,14 @@ Diese Verordnung tritt am 28. März 2018 um 18 Uhr in Kraft.
 
 Aussenhandel
 
-Anhang 13
+Anhang 14
 (Art. 2 Abs. 1 Bst. a, 3 Abs. 1, 6 Bst. a und 10)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
 das Ein- und Durchreiseverbot richten, sowie Unternehmen und
 Organisationen, gegen die sich die Finanzsanktionen richten
 
-3
+4
 
 6
 
@@ -330,12 +330,12 @@ Anhang 2
 
 Güter, die zur internen Repression verwendet werden können
 
-4
 5
+6
 
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19984 (KMV) und nicht von Anhang 3 GKV5 erfasst
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19985 (KMV) und nicht von Anhang 3 GKV6 erfasst
 werden;
 
 2
