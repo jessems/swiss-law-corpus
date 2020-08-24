@@ -4,285 +4,122 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan"
 lang: "fr"
-version: "2016-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20160304-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20200825/fr/xml/fedlex-data-admin-ch-eli-cc-2005-371-20200825-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-instituant des mesures à l’encontre du Soudan
-
 946.231.18
 
-du 25 mai 2005 (Etat le 4 mars 2016)
+Ordonnance<br>instituant des mesures à l’encontre du Soudan
+
+du 25 mai 2005 (Etat le 25 août 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
-vu les résolutions 1556 (2004) et 1591 (2005)2 du Conseil de sécurité des
-Nations Unies,
+
+vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)[^1], <br>vu les résolutions 1556 (2004) et 1591 (2005)[^2] du Conseil de sécurité des <br>Nations Unies,
+
 arrête:
 
-Section 1
+# Section 1 Mesures de coercition
 
-Mesures de coercition
+###### Art. 1 Interdiction de fournir des biens d’équipement militaires et du matériel connexe
 
-Art. 1
+<sup>1</sup> La fourniture, la vente, le transit ainsi que le courtage à destination du Soudan de biens d’équipement militaires de toute sorte, y compris d’armes et de munitions, de véhicules et d’équipement militaires, de matériels paramilitaires, de même que leurs accessoires et pièces de rechange, sont interdits.
 
-Interdiction de fournir des biens d’équipement militaires et du
-matériel connexe
+<sup>2</sup> La fourniture, la vente et le courtage de conseils techniques et de moyens de formation ou d’assistance liés à la fourniture, à la production, à l’entretien et à l’utilisation des biens visés par l’al. 1 sont interdits.
 
-1 La fourniture, la vente, le transit ainsi que le courtage à destination du Soudan de
+<sup>3</sup>
 
-biens d’équipement militaires de toute sorte, y compris d’armes et de munitions, de
-véhicules et d’équipement militaires, de matériels paramilitaires, de même que leurs
-accessoires et pièces de rechange, sont interdits.
-2 La fourniture, la vente et le courtage de conseils techniques et de moyens de for-
+Le Secrétariat d’État à l’économie (SECO) peut, après consultation des offices compétents du Département fédéral des affaires étrangères (DFAE), autoriser des exceptions aux interdictions prévues aux al. 1 et 2:
 
-mation ou d’assistance liés à la fourniture, à la production, à l’entretien et à l’utilisation des biens visés par l’al. 1 sont interdits.
-3 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des offices
+- a. pour des fournitures destinées exclusivement à la Mission des Nations Unies au Soudan (MINUS);
+- b. pour des fournitures destinées exclusivement à des opérations d’observation, de vérifications ou de soutien à la paix dirigées par des organisations régionales;
+- c. pour la fourniture de matériel militaire non létal destiné exclusivement à un usage humanitaire ou de protection;
+- d. pour la fourniture de vêtements de protection (p.ex. des gilets pare-balles) pour l’usage du personnel des Nations Unies, des représentants des médias et des agents humanitaires;
+- e. à l’appui de la mise en œuvre de l’Accord de paix global de Nairobi du 9 janvier 2005.
 
-compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
-exceptions aux interdictions prévues aux al. 1 et 2:
-a.
+<sup>4</sup> Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens[^3] et de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^4] sont réservées.
 
-pour des fournitures destinées exclusivement à la Mission des Nations Unies
-au Soudan (MINUS);
+###### Art. 2 Gel des avoirs et des ressources économiques
 
-b.
+<sup>1</sup> Les avoirs et les ressources économiques appartenant à ou sous contrôle des personnes, entreprises et entités citées à l’annexe sont gelés.
 
-pour des fournitures destinées exclusivement à des opérations d’observation,
-de vérifications ou de soutien à la paix dirigées par des organisations régionales;
+<sup>2</sup> Il est interdit de fournir des avoirs aux personnes, entreprises et entités visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
 
-c.
+<sup>3</sup> Le SECO peut, exceptionnellement, après avoir consulté les offices compétents du DFAE et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.
 
-pour la fourniture de matériel militaire non létal destiné exclusivement à un
-usage humanitaire ou de protection;
-
-d.
-
-pour la fourniture de vêtements de protection (p.ex. des gilets pare-balles)
-pour l’usage du personnel des Nations Unies, des représentants des médias
-et des agents humanitaires;
-
-RO 2005 2223
-1
-RS 946.231
-2
-www.un.org/fr/documents/scres.shtml
-
-1
-
-946.231.18
-e.
-
-Commerce extérieur
-
-à l’appui de la mise en œuvre de l’Accord de paix global de Nairobi du
-9 janvier 2005.
-
-4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
-
-loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
-Art. 2
-
-Gel des avoirs et des ressources économiques
-
-1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
-
-sonnes, entreprises et entités citées à l’annexe sont gelés.
-2 Il est interdit de fournir des avoirs aux personnes, entreprises et entités visées par le
-
-gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des
-avoirs ou des ressources économiques.
-3 Le SECO peut, exceptionnellement, après avoir consulté les offices compétents du
-
-DFAE et du Département fédéral des finances, autoriser des versements prélevés sur
-des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir des
-cas de rigueur.
-Art. 3
-
-Définitions
+###### Art. 3 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-3
-4
+- a*.*[^5] *avoirs*: tous les actifs financiers, y compris le numéraire, les chèques, les créances monétaires, les lettres de change, les mandats ou autres moyens de paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+- b. *gel des avoirs:*le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
+- c. *ressources économiques:*les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+- d. *gel des ressources économiques:*toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
-2
+###### Art. 4 Interdiction d’entrée en Suisse et de transit par la Suisse
 
-a.
+<sup>1</sup> L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques citées à l’annexe.
 
-avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
-créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+<sup>2</sup> Le Secrétariat d’État aux migrations[^6] peut accorder des dérogations en conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies ou si la protection d’intérêts suisses l’exige.
 
-b.
+# Section 2 Exécution et dispositions pénales
 
-gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
-l’utilisation des avoirs, à l’exception des actions administratives normales
-effectuées par des instituts financiers;
+###### Art. 5 Contrôle et exécution
 
-c.
+<sup>1</sup> Le SECO surveille l’exécution des mesures de coercition selon les art. 1 et 2.
 
-ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+<sup>2</sup> Le Secrétariat d’État aux migrations surveille l’exécution de l’interdiction d’entrée et de transit selon l’art. 4.
 
-d.
+<sup>3</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
-gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
-que ce soit, y compris par leur vente, leur location ou leur hypothèque.
+<sup>4</sup> Sur instructions du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, p.ex. la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 
-RS 946.202
-RS 514.51
+###### Art. 6 Déclaration obligatoire
 
-Mesures à l’encontre du Soudan. O
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel selon l’art. 2, al. 1, doivent les déclarer sans délai au SECO.
 
-Art. 4
+<sup>2</sup> Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
 
-946.231.18
+###### Art. 7 Dispositions pénales
 
-Interdiction d’entrée en Suisse et de transit par la Suisse
+<sup>1</sup> Quiconque viole les dispositions des art. 1, 2 ou 4 est puni conformément à l’art. 9 LEmb.
 
-1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
+<sup>2</sup> Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10 LEmb.
 
-citées à l’annexe.
-2 Le Secrétariat d’Etat aux migrations5 peut accorder des dérogations en conformité
+<sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-avec les décisions du comité compétent du Conseil de sécurité des Nations Unies ou
-si la protection d’intérêts suisses l’exige.
+# Section 3 Reprise automatique de listes et entrée en vigueur[^7]
 
-Section 2
+###### Art. 7a[^8] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
 
-Exécution et dispositions pénales
+Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
-Art. 5
-
-Contrôle et exécution
-
-1 Le SECO surveille l’exécution des mesures de coercition selon les art. 1 et 2.
-2 Le Secrétariat d’Etat aux migrations surveille l’exécution de l’interdiction d’entrée
-
-et de transit selon l’art. 4.
-3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-4 Sur instructions du SECO, les autorités compétentes prennent les mesures néces-
-
-saires pour le gel des ressources économiques, p.ex. la mention d’un blocage du
-registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
-Art. 6
-
-Déclaration obligatoire
-
-1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont
-
-connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
-coup du gel selon l’art. 2, al. 1, doivent les déclarer sans délai au SECO.
-2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
-
-avoirs et des ressources économiques gelés.
-Art. 7
-
-Dispositions pénales
-
-1 Quiconque viole les dispositions des art. 1, 2 ou 4 est puni conformément
-
-à l’art. 9
-
-LEmb.
-2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
-LEmb.
-3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
-
-ordonner des saisies ou des confiscations.
-
-5
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-3
-
-946.231.18
-
-Commerce extérieur
-
-Section 3
-
-Reprise automatique de listes et entrée en vigueur6
-
-Art. 7a7
-
-Reprise automatique des listes des personnes physiques, entreprises
-et entités visées par les sanctions
-
-Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
-sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont
-publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du
-droit fédéral (RS).
-Art. 8
-
-Entrée en vigueur8
+###### Art. 8 Entrée en vigueur[^9]
 
 La présente ordonnance entre en vigueur le 26 mai 2005.
 
-6
+Annexe
 
-7
+(art. 2, al. 1, 4, al. 1, et 7*a*)
 
-8
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières
 
-4
+**Remarque**
 
-Nouvelle teneur selon le ch. I 7 de l’O du 4 mars 2016 sur la reprise automatique des
-listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
-4 mars 2016 (RO 2016 671).
-Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 7 de l’O du
-4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des
-Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux
-O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent*[^10]*.
 
-Mesures à l’encontre du Soudan. O
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies*[^11]*.
 
-946.231.18
-Annexe9
-(art. 2, al. 1, 4, al. 1, et 7a)
-
-Personnes physiques visées par les sanctions financières et par
-l’interdiction d’entrée et de transit, et entreprises et entités visées
-par les sanctions financières
-Remarque
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et
-entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
-compétent10.
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données
-SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
-par les Nations Unies11.
-
-9
-
-10
-
-11
-
-Nouvelle teneur selon le ch. I 7 de l’O du 4 mars 2016 sur la reprise automatique des
-listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
-4 mars 2016 (RO 2016 671).
-La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc/ > Organes
-subsidiaires > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
-La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
-Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
-> Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-
-5
-
-946.231.18
-
-6
-
-Commerce extérieur
+[^1]: RS 946.231
+[^2]: www.un.org/fr/documents/scres.shtml
+[^3]: RS 946.202
+[^4]: RS 514.51
+[^5]: Erratum du 25 août 2020 (RO 2020 3607).
+[^6]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^8]: Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I 7 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^9]: Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^10]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
+[^11]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
