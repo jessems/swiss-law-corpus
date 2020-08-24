@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2016-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20160301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20160301-it-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20200825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20200825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Bielorussia
 
 946.231.116.9
 
-del 28 giugno 2006 (Stato 1° marzo 2016)
+del 28 giugno 2006 (Stato 25 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -43,13 +43,12 @@ Art. 2
 Definizioni
 
 Nella presente ordinanza si intende per:
-a.
-
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
+a.4 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
 diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
-accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
-
+accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia,
+documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e
+qualsiasi altro strumento di finanziamento delle esportazioni;
 RU 2006 2749
 1
 RS 946.231
@@ -59,6 +58,8 @@ degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 20
 3
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+4
+Correzione del 25 ago. 2020 (RU 2020 3607).
 
 1
 
@@ -90,8 +91,8 @@ Divieto di entrata e di transito
 
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
-fisiche elencate nell’allegato.4
-2 La Segreteria di Stato della migrazione (SEM)5 può concedere deroghe per ragioni
+fisiche elencate nell’allegato.5
+2 La Segreteria di Stato della migrazione (SEM)6 può concedere deroghe per ragioni
 umanitarie comprovate, per la partecipazione a riunioni di organizzazioni internazionali o a dialoghi politici concernenti la Bielorussia oppure per tutelare interessi
 svizzeri.
 
@@ -101,14 +102,9 @@ Art. 4
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
-2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
-
-colo 3.
-3 Il
-
-controllo al confine è di competenza dell’Amministrazione federale delle
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
+3 Il controllo al confine è di competenza dell’Amministrazione federale delle
 dogane.
-
 4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
 
@@ -120,8 +116,8 @@ Dichiarazioni obbligatorie
 
 conoscenza di risorse economiche, presumibilmente rientranti nel campo
 d’applicazione del blocco di cui all’articolo 1 capoverso 1, li dichiarano senza indugio alla SECO.
-4
 5
+6
 
 2
 
@@ -149,13 +145,12 @@ all’articolo 9 LEmb.
 
 viola l’articolo 5 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
-
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; quest’ultima può ordinare sequestri e confische.
 
-Sezione 3: Pubblicazione ed entrata in vigore6
-Art. 6a7
+Sezione 3: Pubblicazione ed entrata in vigore7
+Art. 6a8
 
 Pubblicazione
 
@@ -163,13 +158,13 @@ Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale dell
 federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 Art. 7
 
-Entrata in vigore8
+Entrata in vigore9
 
 La presente ordinanza entra in vigore il 29 giugno 2006.
 
-6
 7
 8
+9
 
 Nuovo testo giusta il n. I 10 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
@@ -184,14 +179,14 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 Commercio con l’estero
 
-Allegato9
+Allegato10
 (art. 1 cpv. 1 e 3 cpv. 1)
 
 Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
 di entrata e di transito nonché imprese e organizzazioni
 interessate dalle sanzioni finanziarie
 
-9
+10
 
 4
 
@@ -205,9 +200,9 @@ Embarghi.
 Provvedimenti nei confronti della Bielorussia. O
 
 946.231.116.9
-Allegato 210
+Allegato 211
 
-10
+11
 
 Abrogato dal n. I 10 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli
 allegati alle ordinanze sugli embarghi, con effetto dal 1° feb. 2013 (RU 2013 255).
