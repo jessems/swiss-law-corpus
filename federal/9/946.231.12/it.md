@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2019-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20191220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20191220-it-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20200825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20200825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 20 dicembre 2019)
+del 22 giugno 2005 (Stato 25 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),2
@@ -32,7 +32,6 @@ Repubblica democratica del Congo di materiale d’armamento d’ogni genere,
 comprese armi e munizioni, di veicoli e di equipaggiamento militari, di attrezzature
 paramilitari nonché dei relativi accessori e pezzi di ricambio.
 2 Sono vietate la fornitura, la vendita e la mediazione di consulenza, formazione o
-
 assistenza, compresi il finanziamento e l’assistenza finanziaria, connessi con la
 fornitura, la produzione, la manutenzione o l’utilizzazione del materiale d’armamento
 di cui al capoverso 1 nonché con attività militari nella Repubblica democratica del
@@ -126,19 +125,18 @@ Art. 3
 Definizioni
 
 Nella presente ordinanza si intende per:
-a.
-
+a.9 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
+dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
+diritti a compensazione, fideiussioni, cauzione a garanzia dell’esecuzione del
 4
 5
 6
 7
 8
+9
 
 2
 
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
-dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, fideiussioni, cauzione a garanzia dell’esecuzione del
 Introdotto dal n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008 (RU 2008 3185).
 RS 946.202
 RS 514.51
@@ -146,14 +144,16 @@ Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018
 (RU 2018 863).
 Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018
 (RU 2018 863).
+Correzione del 25 ago. 2020 (RU 2020 3607).
 
 Provvedimenti nei confronti della Repubblica democratica del Congo. O
 
 946.231.12
 
-contratto o altri impegni finanziari; accrediti, polizze di carico, cessione
-fiduciaria, documenti di titolarizzazione di quote di fondi o altre risorse
-finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+contratto o altri impegni finanziari; accrediti, polizze di carico, trasferimenti
+della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di
+fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento
+delle esportazioni;
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -172,7 +172,7 @@ blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
 costituzione in pegno delle risorse medesime.
 
-Art. 49
+Art. 410
 
 Divieto di entrata e di transito
 
@@ -208,10 +208,10 @@ Controllo ed esecuzione
 
 Conformemente alla risoluzione 1807 (2008) essa notifica in via preliminare al
 Comitato competente del Consiglio di sicurezza dell’ONU la fornitura di beni e
-servizi di cui all’articolo 1 capoverso 3 lettere b e c.10
+servizi di cui all’articolo 1 capoverso 3 lettere b e c.11
 
-9
 10
+11
 
 Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018
 (RU 2018 863).
@@ -224,7 +224,7 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2008, in vigore dal 15 lug. 2008
 
 Commercio con l’estero
 
-2 La Segreteria di Stato della migrazione 11 sorveglia l’esecuzione del divieto di
+2 La Segreteria di Stato della migrazione 12 sorveglia l’esecuzione del divieto di
 entrata e di transito di cui all’articolo 4.
 3 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
 4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro
@@ -254,13 +254,12 @@ all’articolo 9 LEmb.
 
 viola l’articolo 6 della presente ordinanza è punito conformemente
 all’articolo 10 LEmb.
-
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; esso può ordinare sequestri o confische.
 
-Sezione 3: Recepimento automatico di liste ed entrata in vigore12
-Art. 7a13
+Sezione 3: Recepimento automatico di liste ed entrata in vigore13
+Art. 7a14
 
 Recepimento automatico di liste delle persone fisiche, imprese e
 organizzazioni soggette alle sanzioni
@@ -269,11 +268,11 @@ Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate d
 Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio
 di sicurezza delle Nazioni Unite (allegato 1), sono recepite automaticamente. La
 pubblicazione delle voci secondo l’allegato 1 non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
-11
-
 12
 
 13
+
+14
 
 4
 
@@ -293,11 +292,11 @@ Art. 8
 
 946.231.12
 
-Entrata in vigore14
+Entrata in vigore15
 
 La presente ordinanza entra in vigore il 23 giugno 2005.
 
-14
+15
 
 Introdotta dal n. I 6 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati
 alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
@@ -308,7 +307,7 @@ alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
 Commercio con l’estero
 
-Allegato 115
+Allegato 116
 (art. 2 cpv. 1, 4 cpv. 1 e 2, 7a)
 
 Persone fisiche soggette alle sanzioni finanziarie e
@@ -316,23 +315,23 @@ al divieto di entrata e di transito; imprese e organizzazioni
 soggette alle sanzioni finanziarie
 Nota bene
 
-15
 16
-
 17
+
+18
 
 6
 
 1.
 
 Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal
-Comitato competente del Consiglio di sicurezza delle Nazioni Unite16.
+Comitato competente del Consiglio di sicurezza delle Nazioni Unite17.
 
 2.
 
 In generale, la SECO inserisce le liste nella banca dati SESAM (SECO
 Sanctions Management) il giorno feriale successivo alla loro comunicazione
-da parte delle Nazioni Unite17.
+da parte delle Nazioni Unite18.
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 21 feb. 2018, in vigore dal 21 feb. 2018
 (RU 2018 863).
@@ -348,14 +347,14 @@ Provvedimenti nei confronti della Repubblica democratica del Congo. O
 
 946.231.12
 
-Allegato 218
+Allegato 219
 (art. 2 cpv. 1, 4 cpv. 1 e 3)
 
 Persone fisiche soggette alle sanzioni finanziarie e
 al divieto di entrata e di transito; imprese e organizzazioni
 soggette alle sanzioni finanziarie
 
-18
+19
 
 7
 
