@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200707/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200707-it-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 7 luglio 2020)
+dell’11 novembre 2015 (Stato 25 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -22,13 +22,13 @@ ordina:
 Sezione 1: Definizioni
 Art. 1
 Ai sensi della presente ordinanza si intende per:
-a.
-
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni,
+a.2 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni,
 titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi
 o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a
-compensazione, fideiussioni, cauzioni a garanzia dell’esecuzione del contratto o altri impegni finanziari; lettere di credito, polizze di carico, atti di cessione fiduciaria, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
-
+compensazione, fideiussioni, cauzioni a garanzia dell’esecuzione del contratto o altri impegni finanziari; lettere di credito, polizze di carico, trasferimenti
+della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di
+fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento
+delle esportazioni;
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -48,22 +48,25 @@ Iran,
 posseduta o controllata, direttamente o indirettamente, da una o più
 delle persone od organizzazioni suddette;
 
+RU 2016 59
+1
+RS 946.231
+2
+Correzione del 25 ago. 2020 (RU 2020 3607).
+
+1
+
+946.231.143.6
+
+Commercio con l’estero
+
 d.
 
 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
 dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
 gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
 
-RU 2016 59
-1
-RS 946.231
-
-1
-
-946.231.143.6
 e.
-
-Commercio con l’estero
 
 blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
@@ -116,26 +119,24 @@ nucleari, di beni a duplice impiego, di tecnologie e software di cui all’alleg
 2 Il capoverso 1 si applica anche ad altri beni che potrebbero essere destinati, total-
 
 mente o in parte, alle attività dell’Iran nel campo dell’arricchimento di uranio, del
-ritrattamento di combustibili nucleari e dell’acqua pesante che non sarebbero conci-
-
 2
 
 Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
 
-liabili con il piano d’azione congiunto globale del 14 luglio 20152 sulla questione
+ritrattamento di combustibili nucleari e dell’acqua pesante che non sarebbero conciliabili con il piano d’azione congiunto globale del 14 luglio 20153 sulla questione
 nucleare iraniana e sulla revoca delle sanzioni internazionali nei confronti dell’Iran
 (Joint Comprehensive Plan of Action, JCPOA).
 3 La Segreteria di Stato dell’economia (SECO) rilascia l’autorizzazione per i beni di
 cui al capoverso 2 e all’allegato 2 parte 1 e per i servizi connessi procedendo
-secondo l’articolo 16 dell’ordinanza del 3 giugno 20163 sul controllo dei beni a
-duplice impiego (OBDI)4, se:
+secondo l’articolo 16 dell’ordinanza del 3 giugno 20164 sul controllo dei beni a
+duplice impiego (OBDI)5, se:
 
 a.
 
 sono soddisfatti i requisiti previsti dalle direttive del 13 novembre 2013,
-rispettivamente di giugno 2013 del Gruppo dei fornitori nucleari (NSG)5;
+rispettivamente di giugno 2013 del Gruppo dei fornitori nucleari (NSG)6;
 
 b.
 
@@ -145,34 +146,35 @@ modo efficace;
 
 c.
 
-le attività sono conciliabili con il JCPOA.6
+le attività sono conciliabili con il JCPOA.7
 
 3bis La SECO rilascia l’autorizzazione per i beni di cui all’allegato 2 parte 2 e per i
+
 servizi connessi se non vi è motivo di ritenere che l’attività possa contribuire totalmente o in parte alle attività dell’Iran nel campo dell’arricchimento di uranio, del
 ritrattamento di combustibili nucleari e dell’acqua pesante o ad altre attività in
-ambito nucleare non conciliabili con il JCPOA.7
+ambito nucleare non conciliabili con il JCPOA.8
 3ter L’obbligo di autorizzazione di cui al capoverso 1 lettera b non si applica ai
 
 servizi relativi a beni per i quali la SECO ha rilasciato un’autorizzazione secondo il
-capoverso 3bis.8
+capoverso 3bis.9
 4 Se previsto dalla risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU del
 
-20 luglio 20159, la SECO chiede il parere di quest’ultimo o della Commissione
+20 luglio 201510, la SECO chiede il parere di quest’ultimo o della Commissione
 congiunta del JCPOA.
 5 L’esercizio di un’attività di cui al capoverso 1 deve essere notificato alla SECO
 
 entro cinque giorni lavorativi. La SECO comunica l’esercizio dell’attività al Consiglio di sicurezza dell’ONU e dell’Agenzia internazionale per l’energia atomica
 conformemente alla risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU.
 
-2
-
 3
+
 4
 5
 6
 7
 8
 9
+10
 
 Il testo del piano d’azione congiunto globale è contenuto nell’all. A della risoluzone
 dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni
@@ -261,7 +263,7 @@ Provvedimenti nei confronti dell’Iran. O
 
 4 La SECO autorizza deroghe ai divieti di cui ai capoversi 1 e 2 procedendo secondo
 
-l’articolo 2710 OBDI11, purché i beni e i servizi interessati non siano utilizzati per il
+l’articolo 2711 OBDI12, purché i beni e i servizi interessati non siano utilizzati per il
 controllo e l’intercettazione di Internet e del traffico telefonico.
 
 Sezione 3: Restrizioni al finanziamento e alle partecipazioni
@@ -281,27 +283,27 @@ b.
 
 sviluppano o fabbricano i seguenti beni, tecnologie o software:
 1. materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre
-200412 sull’energia nucleare,
-2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI13,
+200413 sull’energia nucleare,
+2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI14,
 3. beni, tecnologie e software di cui all’allegato 2 n.2.
 
 2 Le imprese di cui al capoverso 1 devono richiedere un’autorizzazione prima di
 
 accettare prestiti o crediti da parte di persone od organizzazioni iraniane.
-3 La SECO rilascia un’autorizzazione se le attività sono conciliabili con il JCPOA14.
+3 La SECO rilascia un’autorizzazione se le attività sono conciliabili con il JCPOA15.
 4 Se la risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU del 20 luglio
 
-201515 lo prevede, la SECO chiede il parere del Consiglio di sicurezza dell’ONU o
+201516 lo prevede, la SECO chiede il parere del Consiglio di sicurezza dell’ONU o
 della Commissione congiunta del JCPOA.
 
-10
 11
 12
 13
-
 14
 
 15
+
+16
 
 Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
 pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
@@ -370,7 +372,7 @@ oppure
 
 e.
 
-attuare il JCPOA16;
+attuare il JCPOA17;
 
 f.
 
@@ -392,7 +394,7 @@ SECO.
 
 delle risorse economiche.
 
-16
+17
 
 6
 
@@ -457,12 +459,12 @@ Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni
 se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 201117 che istituisce provvedimenti
+direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 201118 che istituisce provvedimenti
 nei confronti della Repubblica Islamica dell’Iran o dall’ordinanza del 14 febbraio
-200718 che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
+200719 che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
 
-17
 18
+19
 
 a.
 
@@ -516,8 +518,8 @@ all’articolo 10 LEmb.
 essa può disporre sequestri o confische.
 
 Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni
-finali19
-Art. 1420
+finali20
+Art. 1421
 
 Recepimento automatico di liste delle persone fisiche, imprese e
 organizzazioni soggette alle sanzioni
@@ -525,9 +527,9 @@ organizzazioni soggette alle sanzioni
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
 Consiglio di sicurezza delle Nazioni Unite (allegato 5), sono recepite automaticamente.
 
-19
-
 20
+
+21
 
 8
 
@@ -540,7 +542,7 @@ di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar.
 
 Provvedimenti nei confronti dell’Iran. O
 
-Art. 14a21
+Art. 14a22
 
 946.231.143.6
 
@@ -552,7 +554,7 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 gennaio 201122 che istituisce provvedimenti nei confronti della
+L’ordinanza del 19 gennaio 201123 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran è abrogata.
 Art. 16
 
@@ -560,9 +562,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 17 gennaio 2016 alle ore 12.00.
 
-21
-
 22
+
+23
 
 Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di
 sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
@@ -583,8 +585,8 @@ Beni, tecnologie e software che rientrano nell’ambito
 d’applicazione dei divieti di cui all’articolo 2
 Beni, tecnologie e software
 
-23
 24
+25
 
 10
 
@@ -595,7 +597,7 @@ completi.
 
 2.
 
-Beni giusta l’allegato 2, 2a parte OBDI23 dal numero di controllo delle
+Beni giusta l’allegato 2, 2a parte OBDI24 dal numero di controllo delle
 esportazioni codice 101–199.
 
 3.
@@ -603,7 +605,7 @@ esportazioni codice 101–199.
 Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
 di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati
 dall’allegato 2, 2a parte OBDI, dall’allegato 3 OBDI e dall’allegato 1
-dell’ordinanza del 25 febbraio 199824 concernente il materiale bellico
+dell’ordinanza del 25 febbraio 199825 concernente il materiale bellico
 (OMB).
 
 RS 946.202.1
@@ -620,12 +622,12 @@ d’applicazione dei divieti di cui all’articolo 3
 A. Beni, tecnologie e software
 1.
 
-Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 200425
+Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 200426
 sull’energia nucleare.
 
 2.
 
-Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI26.
+Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI27.
 
 3.
 
@@ -664,8 +666,8 @@ in 0A001, come segue:
 1. dispositivi di tenuta;
 2. componenti interni;
 3. apparecchiature per sigillare, collaudare e misurare.
-25
 26
+27
 
 RS 732.11
 RS 946.202.1
@@ -2119,8 +2121,8 @@ Allegato 3
 Beni che possono essere utilizzati per la repressione interna
 1
 
-Bombe e bombe a mano non menzionate nell’allegato 1 OMB27 e
-nell’allegato 3 OBDI28.
+Bombe e bombe a mano non menzionate nell’allegato 1 OMB28 e
+nell’allegato 3 OBDI29.
 
 2
 
@@ -2158,8 +2160,8 @@ I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
 dell’allegato 3 OBDI e non appositamente progettati per discipline sportive
 o a fini di sicurezza e di lavoro:
 
-27
 28
+29
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet:
@@ -2401,21 +2403,21 @@ Commercio con l’estero
 Provvedimenti nei confronti dell’Iran. O
 
 946.231.143.6
-Allegato 529
+Allegato 530
 (art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b, 14 e 14a)
 
 Persone fisiche soggette alle sanzioni finanziarie e al divieto di
 entrata e di transito; imprese e organizzazioni soggette alle
 sanzioni finanziarie
 Nota bene
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite30.
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite31.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite31.
-
-29
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite32.
 
 30
+
 31
+32
 
 Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
@@ -2432,14 +2434,14 @@ settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 Commercio con l’estero
 
-Allegato 632
+Allegato 633
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
 di ingresso e di transito nonché imprese e organizzazioni
 interessate dalle sanzioni finanziarie
 
-32
+33
 
 44
 
@@ -2453,12 +2455,12 @@ Sanzioni della Svizzera.
 
 Provvedimenti nei confronti dell’Iran. O
 
-Allegato 733
+Allegato 734
 (art. 7 cpv. 1 e 11 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie
 
-33
+34
 
 Non pubblicato nella RU (RU 2016 1477, 2017 2697, 2018 1657, 2019 1341 e 2020
 1411). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,

@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200707-de-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20200825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20200825-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 11. November 2015 (Stand am 7. Juli 2020)
+vom 11. November 2015 (Stand am 25. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -24,9 +24,7 @@ verordnet:
 1. Abschnitt: Begriffe
 Art. 1
 In dieser Verordnung bedeuten:
-a.
-
-Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
+a.2 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel,
 Guthaben, Schulden und Schuldverpflichtungen, Wertpapieren und Schuldtiteln,
 Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen,
@@ -34,7 +32,6 @@ Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere Einkünfte oder We
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
-
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung von Geldern ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
@@ -49,14 +46,12 @@ das in offizieller Funktion im Iran tätig ist,
 4. jede juristische Person oder Organisation innerhalb oder ausserhalb des
 Iran, die sich im Eigentum oder unter der direkten oder indirekten Kontrolle einer oder mehrerer der vorgenannten Personen oder Organisationen befindet;
 
-d.
-
-wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
-ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbe-
-
 AS 2016 59
 1
 SR 946.231
+2
+Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text
+(AS 2020 3607).
 
 1
 
@@ -64,8 +59,12 @@ SR 946.231
 
 Aussenhandel
 
-sondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
+d.
+
+wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
+ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
 Buchstabe a;
+
 e.
 
 Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
@@ -116,27 +115,27 @@ sowie Investitionen, Beteiligungen und Joint Ventures, im Zusammenhang
 mit dem Verkauf, der Lieferung, der Ausfuhr, der Durchfuhr, der Bereitstellung, der Instandhaltung, der Herstellung oder der Verwendung von Gütern,
 Technologie und Software nach Anhang 2;
 
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
 c.
+
+946.231.143.6
 
 die Beschaffung, die Einfuhr, die Durchfuhr, die Beförderung und die Vermittlung von Nukleargütern, doppelt verwendbaren Gütern, Technologie und
 Software nach Anhang 2 aus dem Iran.
 
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
 2 Absatz 1 gilt auch für andere Güter, die ganz oder teilweise für die Aktivitäten des
 
 Iran im Bereich der Anreicherung von Uran, der Wiederaufarbeitung von Kernbrennstoffen und des Schweren Wassers bestimmt sein könnten, die nicht mit dem
-Gemeinsamen umfassenden Aktionsplan vom 14. Juli 20152 zur iranischen Atomfrage und zur Aufhebung der internationalen Sanktionen gegenüber dem Iran (Joint
+Gemeinsamen umfassenden Aktionsplan vom 14. Juli 20153 zur iranischen Atomfrage und zur Aufhebung der internationalen Sanktionen gegenüber dem Iran (Joint
 Comprehensive Plan of Action, JCPOA) vereinbar sind.
 3 Das Staatssekretariat für Wirtschaft (SECO) erteilt die Bewilligung für Güter nach
-Absatz 2 sowie nach Anhang 2 Teil 1 und damit zusammenhängende Dienstleistungen im Verfahren nach Artikel 16 der Güterkontrollverordnung vom 3. Juni 20163
-(GKV)4, wenn:
+Absatz 2 sowie nach Anhang 2 Teil 1 und damit zusammenhängende Dienstleistungen im Verfahren nach Artikel 16 der Güterkontrollverordnung vom 3. Juni 20164
+(GKV)5, wenn:
 
 a.
 
-die Anforderungen der Richtlinien vom 13. November 2013 beziehungsweise vom Juni 2013 der Gruppe der Nuklearlieferländer (NSG)5 erfüllt sind;
+die Anforderungen der Richtlinien vom 13. November 2013 beziehungsweise vom Juni 2013 der Gruppe der Nuklearlieferländer (NSG)6 erfüllt sind;
 
 b.
 
@@ -145,27 +144,21 @@ wahrgenommen werden können;
 
 c.
 
-die Tätigkeiten mit dem JCPOA vereinbar sind.6
+die Tätigkeiten mit dem JCPOA vereinbar sind.7
 
 3bis Das SECO erteilt die Bewilligung für Güter nach Anhang 2 Teil 2 und damit
-
 zusammenhängende Dienstleistungen, wenn kein Grund zur Annahme besteht, dass
 die Tätigkeit ganz oder teilweise für die Aktivitäten des Iran im Bereich der Anreicherung von Uran, der Wiederaufbereitung von Kernbrennstoffen und des Schweren
 Wassers oder anderen Aktivitäten im Nuklearbereich beitragen könnte, die nicht mit
-dem JCPOA vereinbar sind.7
+dem JCPOA vereinbar sind.8
 3ter Von
 
 der Bewilligungspflicht nach Absatz 1 Buchstabe b ausgenommen sind
 Dienstleistungen für Güter, für welche das SECO eine Bewilligung nach Absatz 3bis
-erteilt hat.8
-
-4 Sofern dies aufgrund der Resolution 2231 (2015) des UNO-Sicherheitsrats vom
-
-20. Juli 20159 erforderlich ist, holt das SECO die Stellungnahme des UNOSicherheitsrats oder der Gemeinsamen Kommission nach dem JCPOA ein.
-
-2
+erteilt hat.9
 
 3
+
 4
 5
 6
@@ -185,9 +178,6 @@ Eingefügt durch Ziff. I der V vom 18. Mai 2016, in Kraft seit 18. Mai 2016
 (AS 2016 1479).
 Eingefügt durch Ziff. I der V vom 18. Mai 2016, in Kraft seit 18. Mai 2016
 (AS 2016 1479).
-Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet
-unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace
-and Security > Security Council > Documents > Resolutions
 
 3
 
@@ -195,6 +185,9 @@ and Security > Security Council > Documents > Resolutions
 
 Aussenhandel
 
+4 Sofern dies aufgrund der Resolution 2231 (2015) des UNO-Sicherheitsrats vom
+
+20. Juli 201510 erforderlich ist, holt das SECO die Stellungnahme des UNOSicherheitsrats oder der Gemeinsamen Kommission nach dem JCPOA ein.
 5 Die Ausübung einer Tätigkeit nach Absatz 1 ist dem SECO innerhalb von fünf
 
 Arbeitstagen zu melden. Das SECO meldet die Ausübung dem UNO-Sicherheitsrat
@@ -229,6 +222,11 @@ Vereinten Nationen, der Europäischen Union oder des Bundes, durch Medienvertret
 
 sischen Departements für auswärtige Angelegenheiten (EDA), Ausnahmen von den
 Verboten nach den Absätzen 1–4 bewilligen für:
+
+10
+
+4
+
 a.
 
 nichtletales militärisches Gerät, das ausschliesslich für humanitäre Zwecke
@@ -239,7 +237,15 @@ b.
 
 Jagd- und Sportwaffen sowie Munition, Zubehör und Ersatzteile dafür.
 
+Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet
+unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace
+and Security > Security Council > Documents > Resolutions
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
 Art. 5
+
+946.231.143.6
 
 Verbote betreffend Ausrüstung, Technologie und Software zu
 Überwachungszwecken
@@ -250,12 +256,6 @@ Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung,
 Technologie und Software nach Anhang 4, die für das Überwachen und Abhören des
 Internets und des Telefonverkehrs benützt werden können, an iranische Personen
 oder Organisationen oder zur Verwendung im Iran sind verboten.
-
-4
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
 
 2 Die Erbringung von technischer Hilfe oder von Vermittlungsdiensten sowie die
 
@@ -268,7 +268,7 @@ nehmen und Agenturen des Iran sowie für Personen oder Organisationen, die in
 deren Namen oder auf deren Anweisung handeln, Dienstleistungen zum Überwachen und Abhören des Internets und des Telefonverkehrs zu erbringen.
 4 Das SECO bewilligt Ausnahmen von den Verboten nach den Absätzen 1 und 2 im
 
-Verfahren nach Artikel 2710 GKV11, sofern sichergestellt ist, dass die betroffenen
+Verfahren nach Artikel 2711 GKV12, sofern sichergestellt ist, dass die betroffenen
 Güter und Dienstleistungen nicht zum Überwachen und Abhören des Internets und
 des Telefonverkehrs benützt werden.
 
@@ -288,22 +288,17 @@ b.
 
 folgende Güter, Technologien oder Software entwickeln oder herstellen:
 1. Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom
-10. Dezember 200412,
-2. Güter, Technologie oder Software nach Anhang 2 Teil 1 GKV13,
+10. Dezember 200413,
+2. Güter, Technologie oder Software nach Anhang 2 Teil 1 GKV14,
 3. Güter, Technologie oder Software nach Anhang 2 Ziffer 2.
 
 2 Unternehmen nach Absatz 1 müssen für die Entgegennahme von Darlehen oder
 
 Krediten von iranischen Personen oder Organisationen eine Bewilligung einholen.
-3 Das SECO erteilt die Bewilligung sofern die Tätigkeit mit dem JCPOA14 verein-
 
-bar ist.
-
-10
 11
 12
 13
-
 14
 
 Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
@@ -312,7 +307,6 @@ SR 946.202.1
 SR 732.11
 SR 946.202.1; der Inhalt von Anhang 2 GKV kann im Internet abgerufen werden unter
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolution 2231 (2015) enthalten. Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace and Security > Security Council > Documents > Resolutions
 
 5
 
@@ -320,9 +314,10 @@ Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolu
 
 Aussenhandel
 
+3 Das SECO erteilt die Bewilligung sofern die Tätigkeit mit dem JCPOA15 vereinbar ist.
 4 Sofern dies aufgrund der Resolution 2231 (2015) des UNO-Sicherheitsrats vom
 
-20. Juli 201515 erforderlich ist, holt das SECO die Stellungnahme des UNOSicherheitsrats oder der Gemeinsamen Kommission nach dem JCPOA ein.
+20. Juli 201516 erforderlich ist, holt das SECO die Stellungnahme des UNOSicherheitsrats oder der Gemeinsamen Kommission nach dem JCPOA ein.
 
 4. Abschnitt:
 Sperrung von Vermögenswerten und Bereitstellungsverbot
@@ -351,6 +346,15 @@ Finanzdaten verwendet werden.
 
 SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter
 Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+
+15
+
+16
+
+17
+
+6
+
 a.
 
 Vermeidung von Härtefällen;
@@ -370,23 +374,12 @@ Erfüllung der amtlichen Tätigkeit iranischer diplomatischer oder konsularische
 
 e.
 
-Umsetzung des JCPOA16; oder
+Umsetzung des JCPOA17; oder
 
 f.
 
 Wahrung schweizerischer Interessen.
-
-4 Das SECO bewilligt Ausnahmen nach Absatz 3 nach Rücksprache mit den zustän-
-
-digen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD) und,
-falls anwendbar, gemäss den massgeblichen Resolutionen des UNO-Sicherheitsrats.
-
-15
-
-16
-
-6
-
+Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolution 2231 (2015) enthalten. Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace and Security > Security Council > Documents > Resolutions
 Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet
 unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace
 and Security > Security Council > Documents > Resolutions
@@ -394,9 +387,12 @@ Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolu
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
-Art. 8
-
 946.231.143.6
+
+4 Das SECO bewilligt Ausnahmen nach Absatz 3 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD) und,
+falls anwendbar, gemäss den massgeblichen Resolutionen des UNO-Sicherheitsrats.
+
+Art. 8
 
 Meldepflicht für gesperrte Vermögenswerte
 
@@ -455,21 +451,20 @@ c.
 
 zur Wahrung schweizerischer Interessen.
 
+7
+
+946.231.143.6
 Art. 11
+
+Aussenhandel
 
 Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach
-7
-
-946.231.143.6
-
-Aussenhandel
-
-dieser Verordnung, nach der Verordnung vom 19. Januar 201117 über Massnahmen
+dieser Verordnung, nach der Verordnung vom 19. Januar 201118 über Massnahmen
 gegenüber der Islamischen Republik Iran oder nach der Verordnung vom
-14. Februar 200718 über Massnahmen gegenüber der Islamischen Republik Iran
+14. Februar 200719 über Massnahmen gegenüber der Islamischen Republik Iran
 verhindert oder beeinträchtigt wurden:
 a.
 
@@ -507,8 +502,8 @@ Strafbestimmungen
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-17
 18
+19
 
 8
 
@@ -521,7 +516,7 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 946.231.143.6
 
 7. Abschnitt: Veröffentlichung und Inkrafttreten
-Art. 1419
+Art. 1420
 
 Automatische Übernahme von Listen der natürlichen Personen,
 Unternehmen und Organisationen, die Gegenstand von Sanktionen
@@ -529,7 +524,7 @@ sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen betreffend natürliche
 Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang 5), werden automatisch übernommen.
-Art. 14a20
+Art. 14a21
 
 Veröffentlichung
 
@@ -540,18 +535,18 @@ Art. 15
 
 Aufhebung anderer Erlasse
 
-Die Verordnung vom 19. Januar 201121 über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
+Die Verordnung vom 19. Januar 201122 über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 17. Januar 2016 um 12.00 Uhr in Kraft.
 
-19
-
 20
 
 21
+
+22
 
 Fassung gemäss Ziff. I 12 der V vom 4. März 2016 über die automatische Übernahme
 von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
@@ -575,8 +570,8 @@ Güter, Technologie und Software, die unter die Verbote
 nach Artikel 2 fallen
 Güter, Technologie und Software
 
-22
 23
+24
 
 10
 
@@ -586,14 +581,14 @@ Vollständige Raketen- und unbemannte Luftfahrzeugsysteme, einschliesslich volls
 
 2.
 
-Güter nach Anhang 2 Teil 2 der GKV22 mit den KontrollregimeCodes 101-199.
+Güter nach Anhang 2 Teil 2 der GKV23 mit den KontrollregimeCodes 101-199.
 
 3.
 
 Alle übrigen Güter, die im Zusammenhang mit Raketen- und unbemannten
 Luftfahrzeugsystemen verwendet werden können und die von Anhang 2
 Teil 2 GKV, Anhang 3 GKV oder Anhang 1 der Kriegsmaterialverordnung
-vom 25. Februar 199823 (KMV) erfasst werden.
+vom 25. Februar 199824 (KMV) erfasst werden.
 
 SR 946.202.1
 SR 514.511
@@ -609,11 +604,11 @@ Bewilligungspflicht nach Artikel 3 fallen
 A. Güter, Technologie und Software
 1.
 
-Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200424.
+Kernmaterialien nach Artikel 1 der Kernenergieverordnung vom 10. Dezember 200425.
 
 2.
 
-Güter, Technologie und Software nach Anhang 2 Teil 1 GKV25.
+Güter, Technologie und Software nach Anhang 2 Teil 1 GKV26.
 
 3.
 
@@ -649,8 +644,8 @@ nicht in Nummer 0A001 erfasst, wie folgt:
 3. Ausrüstung für das Verschliessen sowie für das
 Prüfen und Messen der Verschlüsse.
 II.A0.006 Nukleare Nachweissysteme zum Nachweis, zur Identifizierung und zur Quantifizierung radioaktiver
-24
 25
+26
 
 0A001j
 1A004c
@@ -1855,7 +1850,7 @@ Anhang 3
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 KMV26 und nicht von Anhang 3 GKV27 erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 KMV27 und nicht von Anhang 3 GKV28 erfasst werden.
 
 2
 
@@ -1886,8 +1881,8 @@ d) Pentaerythrittetranitrat (PETN);
 e) Pikrylchlorid;
 f) 2,4,6-Trinitrotoluol (TNT).
 
-26
 27
+28
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden:
@@ -2110,7 +2105,7 @@ Software, die allgemein zugänglich ist.
 
 Aussenhandel
 
-Anhang 528
+Anhang 529
 (Art. 7 Abs. 1, 10 Abs. 1 und 2, 11 Bst. b sowie Art. 14 und 14a)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen
@@ -2118,14 +2113,14 @@ und das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 Anmerkung
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.29
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.30
 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
-durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.30
-
-28
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.31
 
 29
+
 30
+31
 
 40
 
@@ -2143,7 +2138,7 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
-Anhang 631
+Anhang 632
 (Art. 7 Abs. 1, 10 Abs. 1 und 3 sowie 11 Bst. b)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen
@@ -2151,7 +2146,7 @@ und das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-31
+32
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2016 383 1477 3699, 2017 243,
 2018 2421, 2019 1893 4093, 2020 2831). Er kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft &
@@ -2163,13 +2158,13 @@ Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Em
 
 Aussenhandel
 
-Anhang 732
+Anhang 733
 (Art. 7 Abs. 1 und 11 Bst. b)
 
 Natürliche Personen, gegen die sich
 die Finanzsanktionen richten
 
-32
+33
 
 42
 
