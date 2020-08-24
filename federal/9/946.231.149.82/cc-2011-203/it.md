@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2020-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200813/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200813-it-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 13 agosto 2020)
+del 30 marzo 2011 (Stato 25 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -132,22 +132,24 @@ Art. 3
 Definizioni
 
 Nella presente ordinanza s’intende per:
-a.
-
-2
-
-2
-
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
+a.3 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; acNuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011
+2
+3
+
+2
+
+Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011
 (RU 2011 4857).
+Correzione del 25 ago. 2020 (RU 2020 3607).
 
 Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 
-crediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia,
+documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e
+qualsiasi altro strumento di finanziamento delle esportazioni;
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -173,7 +175,7 @@ Divieto di entrata e di transito
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche elencate negli allegati 4 e 5.
-2 La Segreteria di Stato della migrazione (SEM)3 può concedere deroghe alle perso-
+2 La Segreteria di Stato della migrazione (SEM)4 può concedere deroghe alle perso-
 
 ne fisiche di cui all’allegato 4 in conformità delle decisioni del competente Comitato
 del Consiglio di sicurezza dell’ONU.
@@ -191,20 +193,20 @@ c.
 
 se la tutela di interessi svizzeri lo esige.
 
-Art. 54
+Art. 55
 Art. 6
 
 Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni
 se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 21 febbraio 20115 che istituisce provvedimenti nei
+direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 21 febbraio 20116 che istituisce provvedimenti nei
 confronti di talune persone originarie della Libia:
 
-3
-
 4
+
 5
+6
 
 a.
 
@@ -237,7 +239,7 @@ Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2 e 6.
 2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 4.
-3 …6
+3 …7
 4 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
 ne.
@@ -263,7 +265,7 @@ Disposizioni penali
 
 1 Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conforme-
 
-mente all’articolo 9 LEmb.7
+mente all’articolo 9 LEmb.8
 2 Chiunque
 
 viola l’articolo 8 della presente ordinanza è punito conformemente
@@ -272,8 +274,8 @@ all’articolo 10 LEmb.
 
 SECO; essa può ordinare sequestri o confische.
 
-6
 7
+8
 
 4
 
@@ -285,9 +287,9 @@ Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
 
-Sezione 3: Recepimento automatico di liste, pubblicazione e disposizioni
-finali8
-Art. 9a9
+Sezione 3:
+Recepimento automatico di liste, pubblicazione e disposizioni finali9
+Art. 9a10
 
 Recepimento automatico di liste delle persone fisiche, imprese e
 organizzazioni soggette alle sanzioni
@@ -295,7 +297,7 @@ organizzazioni soggette alle sanzioni
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
 Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del
 Consiglio di sicurezza delle Nazioni Unite (allegati 2 e 4), sono recepite automaticamente.
-Art. 9b10
+Art. 9b11
 
 Pubblicazione
 
@@ -305,13 +307,13 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 21 febbraio 201111 che istituisce provvedimenti nei confronti di
+L’ordinanza del 21 febbraio 201112 che istituisce provvedimenti nei confronti di
 talune persone originarie della Libia è abrogata.
 Art. 11
 
 Disposizione transitoria
 
-Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 201112 che
+Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 201113 che
 istituisce provvedimenti nei confronti di talune persone originarie della Libia ha
 inviato una dichiarazione alla Direzione del diritto internazionale pubblico del
 DFAE, non deve dichiarare alla SECO gli stessi averi o le stesse risorse economiche
@@ -322,14 +324,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 31 marzo 2011.
 
-8
-
 9
 
 10
 
 11
+
 12
+13
 
 Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
@@ -354,8 +356,8 @@ Allegato 1
 
 Beni che possono essere utilizzati per la repressione interna
 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25
-febbraio 199813 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del
-3 giugno 201614 sul controllo dei beni a duplice impiego (OBDI)15.
+febbraio 199814 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del
+3 giugno 201615 sul controllo dei beni a duplice impiego (OBDI)16.
 2 I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la
 lotta antincendio:
 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a
@@ -383,10 +385,10 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-13
 14
-
 15
+
+16
 
 6
 
@@ -458,28 +460,28 @@ articoli di cui al presente elenco.
 Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
-Allegato 216
+Allegato 217
 (art. 2 cpv. 1 lett.a e b, 9a e 9b)
 
 Persone fisiche, imprese e organizzazioni soggette alle
 sanzioni finanziarie
 Nota bene
 1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
-competente del Consiglio di sicurezza delle Nazioni Unite17.
+competente del Consiglio di sicurezza delle Nazioni Unite18.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite18.
-Allegato 319
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite19.
+Allegato 320
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni interessate dalle
 sanzioni finanziarie
 
-16
-
 17
-18
 
+18
 19
+
+20
 
 Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
@@ -500,26 +502,26 @@ Sanzioni / Embarghi.
 
 Commercio con l’estero
 
-Allegato 420
+Allegato 421
 (art. 4 cpv.1 e 2, 9a e 9b)
 
 Persone fisiche soggette al divieto di entrata e di transito
 Nota bene
 1. Il presente allegato corrisponde alle liste delle persone fisiche indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di
-sicurezza delle Nazioni Unite21.
+sicurezza delle Nazioni Unite22.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite22.
-Allegato 523
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite23.
+Allegato 524
 (art. 4)
 
 Persone fisiche interessante dal divieto di entrata e di transito
 
-20
-
 21
-22
 
+22
 23
+
+24
 
 10
 

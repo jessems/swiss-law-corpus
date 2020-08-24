@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2020-08-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200813/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200813-de-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200825-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 13. August 2020)
+vom 30. März 2011 (Stand am 25. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -136,23 +136,24 @@ Art. 3
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
-a.
-
-2
-
-2
-
-Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
+a.3 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapieren und
-Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere
+Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Opti2
+3
+
+2
+
 Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011
 (AS 2011 4857).
+Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text
+(AS 2020 3607).
 
 Massnahmen gegenüber Libyen. V
 
 946.231.149.82
 
+onsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere
 Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf
 Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen,
 Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen
@@ -181,7 +182,7 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in den
 
 Anhängen 4 und 5 aufgeführten natürlichen Personen verboten.
-2 Das Staatssekretariat für Migration (SEM)3 kann in Übereinstimmung mit den
+2 Das Staatssekretariat für Migration (SEM)4 kann in Übereinstimmung mit den
 
 Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen für
 natürliche Personen nach Anhang 4 gewähren.
@@ -199,7 +200,7 @@ c.
 
 zur Wahrung schweizerischer Interessen.
 
-Art. 54
+Art. 55
 Art. 6
 
 Verbot der Erfüllung bestimmter Forderungen
@@ -207,9 +208,9 @@ Verbot der Erfüllung bestimmter Forderungen
 Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung oder
 
-3
-
 4
+
+5
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -222,7 +223,7 @@ Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
 
 Aussenhandel
 
-nach der Verordnung vom 21. Februar 20115 über Massnahmen gegen gewisse
+nach der Verordnung vom 21. Februar 20116 über Massnahmen gegen gewisse
 Personen aus Libyen direkt oder indirekt verhindert oder beeinträchtigt wurde:
 a.
 
@@ -246,7 +247,7 @@ Kontrolle und Vollzug
 
 und 6.
 2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
-3 ...6
+3 ...7
 4 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 5 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -267,14 +268,14 @@ Art. 9
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.7
+1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.8
 2 Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-5
 6
 7
+8
 
 4
 
@@ -291,8 +292,8 @@ Massnahmen gegenüber Libyen. V
 946.231.149.82
 
 3. Abschnitt: Automatische Übernahme von Listen, Veröffentlichung
-und Schlussbestimmungen8
-Art. 9a9
+und Schlussbestimmungen9
+Art. 9a10
 
 Automatische Übernahme von Listen der natürlichen Personen,
 Unternehmen und Organisationen, die Gegenstand von Sanktionen
@@ -301,7 +302,7 @@ sind
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen,
 Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhänge 2 und 4),
 werden automatisch übernommen.
-Art. 9b10
+Art. 9b11
 
 Veröffentlichung
 
@@ -312,13 +313,13 @@ Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 21. Februar 201111 über Massnahmen gegen gewisse Personen
+Die Verordnung vom 21. Februar 201112 über Massnahmen gegen gewisse Personen
 aus Libyen wird aufgehoben.
 Art. 11
 
 Übergangsbestimmung
 
-Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 201112 über
+Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 201113 über
 Massnahmen gegen gewisse Personen aus Libyen der Direktion für Völkerrecht des
 EDA eine Meldung erstattet hat, muss dem SECO dieselben Gelder oder wirtschaftlichen Ressourcen nicht nach Artikel 8 dieser Verordnung melden.
 Art. 12
@@ -327,14 +328,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 31. März 2011 in Kraft.
 
-8
-
 9
 
 10
 
 11
+
 12
+13
 
 Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme
 von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
@@ -361,7 +362,7 @@ Güter, die zur internen Repression verwendet werden können
 1
 
 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung
-vom 25. Februar 199813 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 201614 (GKV)15 erfasst werden.
+vom 25. Februar 199814 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 201615 (GKV)16 erfasst werden.
 
 2
 
@@ -394,10 +395,10 @@ c.
 d.
 e.
 
-13
 14
-
 15
+
+16
 
 6
 
@@ -526,28 +527,28 @@ in dieser Liste aufgeführten Güter.
 Massnahmen gegenüber Libyen. V
 
 946.231.149.82
-Anhang 216
+Anhang 217
 (Art. 2 Abs. 1 Bst. a und b sowie Art. 9a und 9b)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Finanzsanktionen richten
 Anmerkung
 1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
-bezeichneten natürlichen Personen, Unternehmen und Organisationen.17
+bezeichneten natürlichen Personen, Unternehmen und Organisationen.18
 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
-durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.18
-Anhang 319
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.19
+Anhang 320
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Finanzsanktionen richten
 
-16
-
 17
-18
 
+18
 19
+
+20
 
 Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme
 von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
@@ -570,27 +571,27 @@ Sanktionsmassnahmen eingesehen werden.
 
 Aussenhandel
 
-Anhang 420
+Anhang 421
 (Art. 4 Abs. 1 und 2 sowie Art. 9a und 9b)
 
 Natürliche Personen, gegen die sich das Ein- und
 Durchreiseverbot richtet
 Anmerkung
 1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
-bezeichneten natürlichen Personen.21
+bezeichneten natürlichen Personen.22
 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
-durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.22
-Anhang 523
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.23
+Anhang 524
 (Art. 4)
 
 Natürliche Personen, gegen die sich das Ein- und
 Durchreiseverbot richtet
 
-20
 21
 22
-
 23
+
+24
 
 10
 
