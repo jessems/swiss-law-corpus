@@ -4,325 +4,152 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordinanza del 5 dicembre 2014 che istituisce provvedimenti nei confronti dello Yemen"
 lang: "it"
-version: "2020-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20200615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20200615-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2014-761-20200825-it-xml-2.xml"
+format: "akn"
 ---
 
 946.231.179.8
-Ordinanza
-che istituisce provvedimenti nei confronti dello Yemen
-del 5 dicembre 2014 (Stato 15 giugno 2020)
+
+Ordinanza<br>che istituisce provvedimenti nei confronti dello Yemen
+
+del 5 dicembre 2014 (Stato 25 agosto 2020) (Stato 25 agosto 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
-in esecuzione delle risoluzioni 2140 (2014), 2216 (2015) e 2511 (2020)2
-del Consiglio di sicurezza delle Nazioni Unite,3
+
+visto l’articolo 2 della legge del 22 marzo 2002[^1] sugli embarghi (LEmb); <br>in esecuzione delle risoluzioni 2140 (2014), 2216 (2015) e 2511 (2020)[^2] del Consiglio di sicurezza delle Nazioni Unite,[^3]
+
 ordina:
 
-Sezione 1: Misure coercitive
-Art. 14
+# Sezione 1: Misure coercitive
 
-Divieto di fornire materiale d’armamento e materiale affine
+###### Art. 1[^4] Divieto di fornire materiale d’armamento e materiale affine
 
-1 Sono vietati la vendita, la fornitura, l’esportazione e il transito di materiale d’arma-
+<sup>1</sup>
 
-mento di ogni genere, comprese armi e munizioni, veicoli ed equipaggiamento
-militari, attrezzature paramilitari nonché relativi accessori e pezzi di ricambio:
-a.
+Sono vietati la vendita, la fornitura, l’esportazione e il transito di materiale d’armamento di ogni genere, comprese armi e munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari nonché relativi accessori e pezzi di ricambio:
 
-alle persone fisiche e giuridiche, ai gruppi e alle organizzazioni menzionati
-nell’allegato;
+- a. alle persone fisiche e giuridiche, ai gruppi e alle organizzazioni menzionati nell’allegato;
+- b. alle persone fisiche e giuridiche, ai gruppi e alle organizzazioni che agiscono in nome o per conto delle persone, dei gruppi o delle organizzazioni di cui alla lettera a.
 
-b.
+<sup>2</sup> Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i servizi di mediazione e la consulenza tecnica, così come la concessione di mezzi finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, la fabbricazione o l’impiego di materiale d’armamento di ogni genere, nonché la concessione di mezzi finanziari in relazione ad attività militari, compresa la messa a disposizione di mercenari armati alle persone fisiche e giuridiche, ai gruppi e alle organizzazioni di cui al capoverso 1.
 
-alle persone fisiche e giuridiche, ai gruppi e alle organizzazioni che agiscono
-in nome o per conto delle persone, dei gruppi o delle organizzazioni di cui
-alla lettera a.
+<sup>3</sup> Sono fatte salve le disposizioni della legge del 13 dicembre 1996[^5] sul controllo dei beni a duplice impiego e della legge del 13 dicembre 1996[^6] sul materiale bellico.
 
-2 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
-servizi di mediazione e la consulenza tecnica, così come la concessione di mezzi
-finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, la
-fabbricazione o l’impiego di materiale d’armamento di ogni genere, nonché la
-concessione di mezzi finanziari in relazione ad attività militari, compresa la messa a
-disposizione di mercenari armati alle persone fisiche e giuridiche, ai gruppi e alle
-organizzazioni di cui al capoverso 1.
-3 Sono fatte salve le disposizioni della legge del 13 dicembre 19965 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19966 sul materiale bellico.
+###### Art. 1a[^7] Blocco degli averi e delle risorse economiche
 
-RU 2014 4555
-1
-RS 946.231
-2
-I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite possono essere
-consultati online all’indirizzo Internet: www.un.org > Peace and Security > Security
-Council > Documents > Resolutions.
-3
-Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020
-(RU 2020 2071).
-4
-Introdotto dal n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015 (RU 2015 2031).
-5
-RS 946.202
-6
-RS 514.51
+<sup>1</sup>
 
-1
+Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo:
 
-946.231.179.8
-Art. 1a7
+- a. delle persone fisiche, imprese e organizzazioni menzionate nell’allegato;
+- b. delle persone fisiche, imprese e organizzazioni che agiscono in nome o per conto delle persone fisiche, imprese e organizzazioni di cui alla lettera a;
+- c. delle imprese e organizzazioni di proprietà o sotto il controllo delle persone fisiche, imprese e organizzazioni di cui alle lettere a o b.
 
-Commercio con l’estero
+<sup>2</sup> È vietato trasferire averi alle persone fisiche, imprese o organizzazioni che sottostanno al blocco degli averi, oppure mettere a loro disposizione, direttamente o indirettamente, averi o risorse economiche.
 
-Blocco degli averi e delle risorse economiche
+<sup>3</sup>
 
-1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo:
+La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per:
 
-a.
+- a. prevenire casi di rigore;
+- b. rispettare contratti esistenti;
+- c. rispettare crediti oggetto di una misura o di una sentenza giudiziaria, amministrativa o arbitrale; o
+- d. tutelare interessi svizzeri.
 
-delle persone fisiche, imprese e organizzazioni menzionate nell’allegato;
+<sup>4</sup> La SECO rilascia le autorizzazioni di cui al capoverso 3 d’intesa con gli uffici competenti del Dipartimento federale degli affari esteri (DFAE) e del Dipartimento federale delle finanze (DFF) nonché, se del caso, previa notificazione al competente Comitato del Consiglio di sicurezza delle Nazioni Unite e, se applicabili, in conformità delle decisioni di tale Comitato.[^8]
 
-b.
+###### Art. 1b[^9] Deroghe a scopi umanitari
 
-delle persone fisiche, imprese e organizzazioni che agiscono in nome o per
-conto delle persone fisiche, imprese e organizzazioni di cui alla lettera a;
+La SECO può, d’intesa con gli uffici competenti del DFAE e del DFF e in conformità con le decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni Unite, concedere deroghe ai divieti di cui agli articoli 1 e 1*a*:
 
-c.
+- a. per agevolare il lavoro delle Nazioni Unite e di altre organizzazioni umanitarie nello Yemen; o
+- b. per qualsiasi altra finalità coerente con gli obiettivi delle risoluzioni 2140 (2014) e 2216 (2015).
 
-delle imprese e organizzazioni di proprietà o sotto il controllo delle persone
-fisiche, imprese e organizzazioni di cui alle lettere a o b.
-
-2 È vietato trasferire averi alle persone fisiche, imprese o organizzazioni che sottostanno al blocco degli averi, oppure mettere a loro disposizione, direttamente o
-indirettamente, averi o risorse economiche.
-3 La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare
-prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la
-liberazione delle risorse economiche bloccate per:
-
-a.
-
-prevenire casi di rigore;
-
-b.
-
-rispettare contratti esistenti;
-
-c.
-
-rispettare crediti oggetto di una misura o di una sentenza giudiziaria, amministrativa o arbitrale; o
-
-d.
-
-tutelare interessi svizzeri.
-
-4 La SECO rilascia le autorizzazioni di cui al capoverso 3 d’intesa con gli uffici
-
-competenti del Dipartimento federale degli affari esteri (DFAE) e del Dipartimento
-federale delle finanze (DFF) nonché, se del caso, previa notificazione al competente
-Comitato del Consiglio di sicurezza delle Nazioni Unite e, se applicabili, in conformità delle decisioni di tale Comitato.8
-Art. 1b9
-
-Deroghe a scopi umanitari
-
-La SECO può, d’intesa con gli uffici competenti del DFAE e del DFF e in conformità con le decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni
-Unite, concedere deroghe ai divieti di cui agli articoli 1 e 1a:
-a.
-
-per agevolare il lavoro delle Nazioni Unite e di altre organizzazioni umanitarie nello Yemen; o
-
-b.
-
-per qualsiasi altra finalità coerente con gli obiettivi delle risoluzioni 2140
-(2014) e 2216 (2015).
-
-Art. 2
-
-Definizioni
+###### Art. 2 Definizioni
 
 Ai sensi della presente ordinanza si intende per:
 
-7
-8
-9
+- a.[^10] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- b. *blocco degli averi:*l’impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni amministrative effettuate dagli istituti finanziari;
+- c. *risorse economiche:*i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
+- d. *blocco delle risorse economiche:* l’impedimento dell’impiego di tali risorse per acquisire averi, merci o servizi, compresa la vendita, la locazione o la costituzione in pegno delle risorse medesime.
 
-2
+###### Art. 3 Divieto di entrata e di transito
 
-Originario art. 1.
-Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020
-(RU 2020 2071).
-Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 2071).
+<sup>1</sup> L’entrata o il transito in Svizzera sono vietati alle persone fisiche elencate nell’allegato.
 
-Provvedimenti nei confronti dello Yemen. O
+<sup>2</sup>
 
-946.231.179.8
+La Segreteria di Stato della migrazione (SEM)[^11] può concedere deroghe:
 
-a.
+- a. se l’entrata o il transito sono necessari ai fini di una procedura giudiziaria;
+- b.[^12] in conformità con i paragrafi 16 della risoluzione 2140 (2014) e 3 della risoluzione 2511 (2020) nonché con le decisioni corrispondenti del competente Comitato del Consiglio di sicurezza delle Nazioni Unite.
 
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
-dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
-accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+# Sezione 2: Esecuzione e disposizioni penali
 
-b.
+###### Art. 4 Controllo ed esecuzione
 
-blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
-l’utilizzazione degli averi, fatte salve le normali operazioni amministrative
-effettuate dagli istituti finanziari;
+<sup>1</sup> La SECO sorveglia l’esecuzione delle misure di cui agli articoli 1–1*b*.[^13]
 
-c.
+<sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
 
-risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
-dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
-gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
+<sup>3</sup> Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
 
-d.
+<sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
-blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
-per acquisire averi, merci o servizi, compresa la vendita, la locazione o la
-costituzione in pegno delle risorse medesime.
+###### Art. 5 Dichiarazioni obbligatorie
 
-Art. 3
+<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 1*a* capoverso 1 sono tenute a dichiararlo senza indugio alla SECO.[^14]
 
-Divieto di entrata e di transito
+<sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
-1 L’entrata
+###### Art. 6 Disposizioni penali
 
-o il transito in Svizzera sono vietati alle persone fisiche elencate
-nell’allegato.
+<sup>1</sup> Chiunque viola gli articoli 1, 1*a* o 3 è punito conformemente all’articolo 9 LEmb.[^15]
 
-2 La Segreteria di Stato della migrazione (SEM)10 può concedere deroghe:
+<sup>2</sup> Chiunque viola l’articolo 5 è punito conformemente all’articolo 10 LEmb.
 
-a.
+<sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri e confische.
 
-se l’entrata o il transito sono necessari ai fini di una procedura giudiziaria;
+# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^16]
 
-b.11
+###### Art. 7[^17] Recepimento automatico di liste delle persone fisiche e giuridiche, gruppi e organizzazioni soggetti alle sanzioni
 
-in conformità con i paragrafi 16 della risoluzione 2140 (2014) e 3 della risoluzione 2511 (2020) nonché con le decisioni corrispondenti del competente
-Comitato del Consiglio di sicurezza delle Nazioni Unite.
+Le liste delle persone fisiche e giuridiche, gruppi e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-Sezione 2: Esecuzione e disposizioni penali
-Art. 4
-
-Controllo ed esecuzione
-
-1 La SECO sorveglia l’esecuzione delle misure di cui agli articoli 1–1b.12
-2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
-
-10
-
-11
-12
-
-La desigazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
-dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020
-(RU 2020 2071).
-Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020
-(RU 2020 2071).
-
-3
-
-946.231.179.8
-
-Commercio con l’estero
-
-3 Il controllo al confine è di competenza dell’Amministrazione federale delle
-dogane.
-4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
-beni di lusso.
-
-Art. 5
-
-Dichiarazioni obbligatorie
-
-1 Le persone e le istituzioni che detengono o amministrano averi oppure sono a
-
-conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 1a capoverso 1 sono tenute a dichiararlo senza
-indugio alla SECO.13
-2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
-
-averi e delle risorse economiche bloccati.
-Art. 6
-
-Disposizioni penali
-
-1 Chiunque viola gli articoli 1, 1a o 3 è punito conformemente all’articolo 9 LEmb.14
-2 Chiunque viola l’articolo 5 è punito conformemente all’articolo 10 LEmb.
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
-
-SECO; essa può ordinare sequestri e confische.
-
-Sezione 3: Recepimento automatico di liste ed entrata in vigore15
-Art. 716
-
-Recepimento automatico di liste delle persone fisiche e giuridiche,
-gruppi e organizzazioni soggetti alle sanzioni
-
-Le liste delle persone fisiche e giuridiche, gruppi e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella
-Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto
-federale (RS).
-
-13
-14
-15
-
-16
-
-4
-
-Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
-(RU 2015 2031).
-Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
-(RU 2015 2031).
-Nuovo testo giusta il n. I 16 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
-2016 671).
-Nuovo testo giusta il n. I 16 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
-2016 671).
-
-Provvedimenti nei confronti dello Yemen. O
-
-Art. 8
-
-946.231.179.8
-
-Entrata in vigore
+###### Art. 8 Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 dicembre 2014 alle ore 18.00.
 
-5
+Allegato
 
-946.231.179.8
+(art. 1 cpv. 1 lett. a, 1*a* cpv. 1 lett. a, 3 cpv. 1 e 7)
 
-Commercio con l’estero
+# Persone fisiche e giuridiche, gruppi e organizzazioni soggette alle sanzioni finanziarie, al divieto di entrata e di transito e al divieto di fornire armamenti
 
-Allegato17
-(art. 1 cpv. 1 lett. a, 1a cpv. 1 lett. a, 3 cpv. 1 e 7)
+**Nota bene**
 
-Persone fisiche e giuridiche, gruppi e organizzazioni soggette alle
-sanzioni finanziarie, al divieto di entrata e di transito e al divieto
-di fornire armamenti
-Nota bene
-1. Il presente allegato corrisponde alle liste delle persone fisiche e giuridiche,
-gruppi e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal
-comitato competente del Consiglio di sicurezza delle Nazioni Unite18.
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite19.
+1. Il presente allegato corrisponde alle liste delle persone fisiche e giuridiche, gruppi e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite*[^18]*.
 
-17
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite*[^19]*.
 
-18
-19
-
-6
-
-Nuovo testo giusta il n. I 16 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
-di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU
-2016 671).
-La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
-Organs > Sanctions > 2140 Sanctions Committee (Yemen) > Sanctions List Materials.
-La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
-Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
-settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^1]: RS 946.231
+[^2]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite possono essere consultati online all’indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
+[^3]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 2071).
+[^4]: Introdotto dal n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015 (RU 2015 2031).
+[^5]: RS 946.202
+[^6]: RS 514.51
+[^7]: Originario art. 1.
+[^8]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 2071).
+[^9]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 2071).
+[^10]: Correzione del 25 ago. 2020 (RU 2020 3607).
+[^11]: La desigazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^12]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 2071).
+[^13]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 2071).
+[^14]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015 (RU 2015 2031).
+[^15]: Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015 (RU 2015 2031).
+[^16]: Nuovo testo giusta il n. I 16 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^17]: Nuovo testo giusta il n. I 16 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^18]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 2140 Sanctions Committee (Yemen) > Sanctions List Materials.
+[^19]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
