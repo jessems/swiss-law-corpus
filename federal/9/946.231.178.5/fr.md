@@ -4,15 +4,15 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordonnance du 28 mars 2018 instituant des mesures à l'encontre du Venezuela"
 lang: "fr"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200707-fr-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.178.5
 Ordonnance
 instituant des mesures à l’encontre du Venezuela
-du 28 mars 2018 (Etat le 7 juillet 2020)
+du 28 mars 2018 (Etat le 25 août 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -24,17 +24,14 @@ Définitions
 
 Art. 1
 Au sens de la présente ordonnance, on entend par:
-a.
-
-avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
+a.2 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les dettes et reconnaissances de dette, les titres et titres
 de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou
 autres revenus ou plus-values engendrés par des biens en capital; les crédits,
 les droits à des compensations, les cautions, les garanties d’exécution de
-contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
-
+contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre
+instrument de financement des exportations;
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -53,6 +50,8 @@ vente, leur location ou leur hypothèque.
 RO 2018 1217
 1
 RS 946.231
+2
+Erratum du 25 août 2020 (RO 2020 3607).
 
 1
 
@@ -220,7 +219,7 @@ des personnes ou entités agissant selon leurs instructions.
 4 Le SECO autorise des dérogations aux interdictions prévues aux al. 1 à 3 dans le
 
 cadre de la procédure fixée à l’art. 27 de l’ordonnance du 3 juin 2016 sur le contrôle
-des biens (OCB)2, dans la mesure où il est garanti que les biens et services concernés
+des biens (OCB)3, dans la mesure où il est garanti que les biens et services concernés
 ne serviront pas à la surveillance ou à l’interception d’Internet ou de communications téléphoniques.
 Art. 6
 
@@ -268,7 +267,7 @@ gel des avoirs et des ressources économiques prévu à l’art. 2, al. 1, doive
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
-2
+3
 
 4
 
@@ -322,14 +321,14 @@ La présente ordonnance entre en vigueur le 28 mars 2018 à 18 heures.
 
 Commerce extérieur
 
-Annexe 13
+Annexe 14
 (art. 2, al. 1, let. a, 3, al. 1, 6, let. a, et 10)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-3
+4
 
 6
 
@@ -347,13 +346,13 @@ Annexe 2
 
 Biens susceptibles d’être utilisés à des fins de répression interne
 
-4
 5
+6
 
 1
 
 Bombes et grenades autres que celles visées à l’annexe 1 de l’ordonnance du
-25 février 1998 sur le matériel de guerre (OMG)4 et à l’annexe 3 OCB5.
+25 février 1998 sur le matériel de guerre (OMG)5 et à l’annexe 3 OCB6.
 
 2
 
