@@ -4,15 +4,15 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordinanza del 4 dicembre 2015 che istituisce provvedimenti nei confronti del Burundi"
 lang: "it"
-version: "2019-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20191108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20191108-it-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20200825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20200825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.121.8
 Ordinanza
 che istituisce provvedimenti nei confronti del Burundi
-del 4 dicembre 2015 (Stato 8 novembre 2019)
+del 4 dicembre 2015 (Stato 25 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 2002 sugli embarghi (LEmb)1,
@@ -40,14 +40,12 @@ c.
 delle imprese e organizzazioni di proprietà o sotto il controllo delle persone
 fisiche, imprese e organizzazioni di cui alle lettere a o b.
 
-2 È vietato trasferire averi alle persone fisiche, imprese o organizzazioni che sotto-
-
-stanno al blocco degli averi, oppure mettere a loro disposizione, direttamente o
+2 È vietato trasferire averi alle persone fisiche, imprese o organizzazioni che sottostanno al blocco degli averi, oppure mettere a loro disposizione, direttamente o
 indirettamente, averi o risorse economiche.
 3 La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizzare
-
 prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la
 liberazione delle risorse economiche bloccate per:
+
 a.
 
 prevenire casi di rigore;
@@ -83,12 +81,11 @@ Commercio con l’estero
 Definizioni
 
 Ai sensi della presente ordinanza si intende per:
-a.
-
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
-accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
-
+a.2 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
+dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
+diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia,
+documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e
+qualsiasi altro strumento di finanziamento delle esportazioni;
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -113,11 +110,8 @@ Art. 3
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui all’articolo 1.
-2 Il
-
-controllo al confine è di competenza dell’Amministrazione federale delle
+2 Il controllo al confine è di competenza dell’Amministrazione federale delle
 dogane.
-
 3 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
 
@@ -132,8 +126,11 @@ indugio alla SECO.
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
 
 averi e delle risorse economiche bloccati.
+2
 
 2
+
+Correzione del 25 ago. 2020 (RU 2020 3607).
 
 Istituzione di provvedimenti nei confronti del Burundi. O
 
@@ -168,13 +165,13 @@ La presente ordinanza entra in vigore il 4 dicembre 2015 alle ore 18.00.
 
 Commercio con l’estero
 
-Allegato2
+Allegato3
 (art. 1 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni soggette
 alle sanzioni finanziarie
 
-2
+3
 
 4
 

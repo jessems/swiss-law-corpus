@@ -4,15 +4,15 @@ sr: "946.231.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/849"
 title: "Ordonnance du 4 décembre 2015 instituant des mesures à l'encontre du Burundi"
 lang: "fr"
-version: "2019-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20191108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20191108-fr-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/849/20200825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-849-20200825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.121.8
 Ordonnance
 instituant des mesures à l’encontre du Burundi
-du 4 décembre 2015 (Etat le 8 novembre 2019)
+du 4 décembre 2015 (Etat le 25 août 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -85,17 +85,14 @@ Commerce extérieur
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a.
-
-avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
+a.2 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les dettes et reconnaissances de dette, les titres et titres
 de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou
 autres revenus ou plus-values engendrés par des biens en capital; les crédits,
 les droits à des compensations, les cautions, les garanties d’exécution de
-contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
-
+contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre
+instrument de financement des exportations;
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -138,8 +135,11 @@ SECO.
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
+2
 
 2
+
+Erratum du 25 août 2020 (RO 2020 3607).
 
 Mesures à l’encontre du Burundi. O
 
@@ -179,13 +179,13 @@ La présente ordonnance entre en vigueur le 4 décembre 2015 à 18 heures.
 
 Commerce extérieur
 
-Annexe2
+Annexe3
 (art. 1, al. 1)
 
 Personnes physiques, entreprises et entités visées par
 les sanctions financières
 
-2
+3
 
 4
 
