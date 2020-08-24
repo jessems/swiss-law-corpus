@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordinanza del 28 marzo 2018 che istituisce provvedimenti nei confronti del Venezuela"
 lang: "it"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200707/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200707-it-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20200825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2018-191-20200825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ del Venezuela
 
 946.231.178.5
 
-del 28 marzo 2018 (Stato 7 luglio 2020)
+del 28 marzo 2018 (Stato 25 agosto 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -24,13 +24,11 @@ ordina:
 Sezione 1: Definizioni
 Art. 1
 Ai sensi della presente ordinanza si intende per:
-a.
-
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
+a.2 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento
-di finanziamento delle esportazioni;
-
+diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia,
+documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e
+qualsiasi altro strumento di finanziamento delle esportazioni;
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -49,6 +47,18 @@ blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, compresa la vendita, la locazione o la
 costituzione in pegno delle risorse medesime.
 
+RU 2018 1217
+1
+RS 946.231
+2
+Correzione del 25 ago. 2020 (RU 2020 3607).
+
+1
+
+946.231.178.5
+
+Commercio con l’estero
+
 Sezione 2: Misure coercitive
 Art. 2
 
@@ -57,16 +67,6 @@ Blocco degli averi e delle risorse economiche
 1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo
 
 diretto o indiretto:
-RU 2018 1217
-1
-RS 946.231
-
-1
-
-946.231.178.5
-
-Commercio con l’estero
-
 a.
 
 delle persone fisiche, imprese e organizzazioni menzionate nell’allegato 1;
@@ -144,18 +144,17 @@ essere utilizzati per la repressione interna
 1 Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione del
 
 Venezuela o per un uso in Venezuela, di materiale d’armamento d’ogni genere,
-compresi armi e munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari, nonché i relativi componenti, accessori e pezzi di ricambio.
-2 Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione del
-
-Venezuela o per un uso in Venezuela, dei beni di cui all’allegato 2, che possono
-essere utilizzati per la repressione interna.
-
 2
 
 Provvedimenti nei confronti del Venezuela. O
 
 946.231.178.5
 
+compresi armi e munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari, nonché i relativi componenti, accessori e pezzi di ricambio.
+2 Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione del
+
+Venezuela o per un uso in Venezuela, dei beni di cui all’allegato 2, che possono
+essere utilizzati per la repressione interna.
 3 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
 servizi di mediazione, la consulenza tecnica e la manutenzione, la concessione di
 mezzi finanziari, nonché la messa a disposizione e l’intermediazione assicurativa e
@@ -202,10 +201,6 @@ apparecchiature, tecnologie o software di cui all’allegato 3 e destinati a ope
 controlli o intercettazioni sulle comunicazioni via Internet o telefoniche, a destinazione del Venezuela o per un uso in Venezuela.
 2 È vietato fornire aiuto tecnico o servizi di intermediazione nonché mezzi finanziari
 concernenti la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di beni di cui al capoverso 1.
-3 È vietato fornire qualsiasi tipo di servizio di controllo o intercettazione di teleco-
-
-municazioni o di comunicazioni Internet a persone od organizzazioni venezuelane o
-a qualsiasi persona o entità che agisce per loro conto.
 
 3
 
@@ -213,8 +208,12 @@ a qualsiasi persona o entità che agisce per loro conto.
 
 Commercio con l’estero
 
+3 È vietato fornire qualsiasi tipo di servizio di controllo o intercettazione di teleco-
+
+municazioni o di comunicazioni Internet a persone od organizzazioni venezuelane o
+a qualsiasi persona o entità che agisce per loro conto.
 4 La SECO autorizza deroghe ai divieti di cui ai capoversi 1–3 procedendo secondo
-l’articolo 27 dell’ordinanza del 3 giugno 20162 sul controllo dei beni a duplice
+l’articolo 27 dell’ordinanza del 3 giugno 20163 sul controllo dei beni a duplice
 impiego (OBDI), purché i beni e i servizi interessati non siano utilizzati per il controllo o l’intercettazione di Internet e del traffico telefonico.
 
 Art. 6
@@ -263,14 +262,8 @@ senza indugio alla SECO.
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
 
 averi e delle risorse economiche bloccati.
-Art. 9
 
-Disposizioni penali
-
-1 Chiunque viola gli articoli 2–6 è punito conformemente all’articolo 9 LEmb.
-2 Chiunque viola l’articolo 8 è punito conformemente all’articolo 10 LEmb.
-
-2
+3
 
 4
 
@@ -278,8 +271,14 @@ RS 946.202.1
 
 Provvedimenti nei confronti del Venezuela. O
 
+Art. 9
+
 946.231.178.5
 
+Disposizioni penali
+
+1 Chiunque viola gli articoli 2–6 è punito conformemente all’articolo 9 LEmb.
+2 Chiunque viola l’articolo 8 è punito conformemente all’articolo 10 LEmb.
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; quest’ultima può ordinare sequestri e confische.
@@ -310,14 +309,14 @@ La presente ordinanza entra in vigore il 28 marzo 2018 alle ore 18.00.
 
 Commercio con l’estero
 
-Allegato 13
+Allegato 14
 (art. 2 cpv. 1 lett. a e 3 cpv. 1, 6 lett. a e 10)
 
 Persone fisiche soggette alle sanzioni finanziarie e
 al divieto di entrata e di transito e imprese e organizzazioni
 soggette alle sanzioni finanziarie
 
-3
+4
 
 6
 
@@ -334,12 +333,12 @@ Allegato 2
 
 Beni che potrebbero essere utilizzati per la repressione interna
 
-4
 5
+6
 
 1
 
-Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 19984 sul materiale bellico (OMB) e nell’allegato 3 OBDI5;
+Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 19985 sul materiale bellico (OMB) e nell’allegato 3 OBDI6;
 
 2
 
@@ -527,10 +526,10 @@ contenuto di una chiamata o dei dati della rete.
 
 4. Eccezioni
 Sono esclusi dalle disposizioni dei numeri 1–3:
-a.
 
-b.
 10
+
+a.
 
 software che sono progettati per essere installati dall’utilizzatore senza ulteriore significativa assistenza da parte del fornitore e che sono generalmente
 disponibili al pubblico in quanto venduti direttamente, senza restrizioni, nei
@@ -539,4 +538,7 @@ punti di vendita al dettaglio, in uno dei seguenti modi:
 2. per corrispondenza,
 3. per transazione elettronica, o
 4. su ordinazione telefonica; o
+
+b.
+
 software che sono di pubblico dominio.
