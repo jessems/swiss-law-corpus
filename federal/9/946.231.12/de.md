@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo"
 lang: "de"
-version: "2019-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20191220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20191220-de-pdf-a.pdf"
+version: "2020-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20200825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20200825-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Republik Kongo
 
 946.231.12
 
-vom 22. Juni 2005 (Stand am 20. Dezember 2019)
+vom 22. Juni 2005 (Stand am 25. August 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),2
@@ -83,9 +83,7 @@ Sperrung von Geldern und wirtschaftlichen Ressourcen
 1 Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kon-
 
 trolle der natürlichen Personen, Unternehmen und Organisationen nach den Anhängen 1 und 2 befinden, sind gesperrt.5
-2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
-
-nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
+2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
 3 In Ausnahmefällen kann das SECO nach Rücksprache mit den zuständigen Stellen
 
@@ -119,33 +117,34 @@ Art. 3
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
-a.
-
-4
-5
-6
-
-2
-
-Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
+a.7 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine,
 Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
 Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
-Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+4
+5
+6
+7
+
+2
+
 Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 15. Juli 2008
 (AS 2008 3185).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 21. Febr. 2018
 (AS 2018 863).
 Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 21. Febr. 2018
 (AS 2018 863).
+Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text
+(AS 2020 3607).
 
 Massnahmen gegenüber der Demokratischen Republik Kongo. V
 
 946.231.12
 
+Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
@@ -162,7 +161,7 @@ Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 
-Art. 47
+Art. 48
 
 Ein- und Durchreiseverbot
 
@@ -194,13 +193,13 @@ Kontrolle und Vollzug
 
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
 
-und 2. Entsprechend der Resolution 1807 (2008) meldet es dem zuständigen Komitee des UNO-Sicherheitsrates vorgängig die Lieferung von Gütern und die Erbringung von Dienstleistungen nach Artikel 1 Absatz 3 Buchstaben b und c.8
-2 Das Staatssekretariat für Migration9 überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
-3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+und 2. Entsprechend der Resolution 1807 (2008) meldet es dem zuständigen Komitee des UNO-Sicherheitsrates vorgängig die Lieferung von Gütern und die Erbringung von Dienstleistungen nach Artikel 1 Absatz 3 Buchstaben b und c.9
+2 Das Staatssekretariat für Migration10 überwacht den Vollzug des Ein- und Durch-
 
-7
+reiseverbots nach Artikel 4.
 8
 9
+10
 
 Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 21. Febr. 2018
 (AS 2018 863).
@@ -216,6 +215,7 @@ angepasst. Diese Anpassung wurdeim ganzen Text vorgenommen.
 
 Aussenhandel
 
+3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
 rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
@@ -229,8 +229,8 @@ Meldepflichten
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
-
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+
 Art. 7
 
 Strafbestimmungen
@@ -238,11 +238,10 @@ Strafbestimmungen
 1 Wer gegen Artikel 1, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
-
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten10
-Art. 7a11
+3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten11
+Art. 7a12
 
 Automatische Übernahme von Listen der natürlichen Personen,
 Unternehmen und Organisationen, die Gegenstand von Sanktionen
@@ -254,15 +253,15 @@ automatisch übernommen. Die Einträge nach Anhang 1 werden weder in der Amtlich
 Bundesrechts (SR) veröffentlicht.
 Art. 8
 
-Inkrafttreten12
+Inkrafttreten13
 
 Diese Verordnung tritt am 23. Juni 2005 in Kraft.
-
-10
 
 11
 
 12
+
+13
 
 4
 
@@ -279,7 +278,7 @@ Massnahmen gegenüber der Demokratischen Republik Kongo. V
 
 946.231.12
 
-Anhang 113
+Anhang 114
 (Art. 2 Abs. 1, 4 Abs. 1 und 2 sowie 7a)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -287,19 +286,19 @@ das Ein- und Durchreiseverbot richten, sowie Unternehmen und
 Organisationen, gegen die sich die Finanzsanktionen richten
 Anmerkung
 
-13
 14
-
 15
+
+16
 
 1.
 
 Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten
-Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.14
+Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.15
 
 2.
 
-Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.15
+Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.16
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 21. Febr. 2018, in Kraft seit 21. Febr. 2018
 (AS 2018 863).
@@ -316,14 +315,14 @@ Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 Aussenhandel
 
-Anhang 216
+Anhang 217
 (Art. 2 Abs. 1 sowie 4 Abs. 1 und 3)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
 das Ein- und Durchreiseverbot richten, sowie Unternehmen und
 Organisationen, gegen die sich die Finanzsanktionen richten
 
-16
+17
 
 6
 
