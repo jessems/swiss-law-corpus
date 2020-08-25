@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2019-07-24"
-source: "https://www.lexfind.ch/tolv/171038/fr"
+version: "2020-08-26"
+source: "https://www.lexfind.ch/tolv/190255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ B 5 15.01
 
 Tableau historique
 du 17 octobre 1979
-(Entrée en vigueur : 1 er janvier 1980)
+(Entrée en vigueur : 1er janvier 1980)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les titres I et II de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (30),
@@ -89,11 +89,11 @@ d) le niveau salarial du titulaire promu ne peut être inférieur aux normes fix
 5 Pour les collaborateurs déjà membres de la fonction publique au 31 décembre 2008 bénéficiant d’un solde de compensation, le calcul s’effectue conformément à l’article 16, alinéa
 5.(23)
 Art. 9 Changement de fonction avec rétrogradation (19)
+
 1 Lorsqu’un titulaire postule une fonction moins bien classée que celle qu’il occupe et que sa demande est acceptée, son nouveau traitement est fixé dans la classe correspondant à sa
 nouvelle fonction.
 2 Lorsqu’un titulaire est affecté dans une fonction moins bien classée que celle qu’il occupe pour des motifs relevant de l’article 12, alinéa 3, de la loi générale relative au personnel de
 l’administration, du pouvoir judiciaire et des établissements publics médicaux(30), du 4 décembre 1997, son nouveau traitement est fixé dans la classe correspondant à sa nouvelle
-
 fonction. (19)
 3 Les normes prévues lors de la promotion s’appliquent dans ce cas de manière inverse; toutefois, le niveau de rémunération atteint ne subit pas de réduction lorsqu’il est inférieur au
 montant maximum de la nouvelle classe. Le traitement est, dans ce cas, bloqué jusqu’au moment où, par le jeu des annuités, le niveau salarial fixé dans la nouvelle classe dépasse le
@@ -164,10 +164,11 @@ Art. 13D(4) Gratification pour années de service
 La gratification visée à l’article 20 de la loi est versée au bénéficiaire, dans le premier cas avec le traitement du mois coïncidant avec ses 25 ans de service et, dans le deuxième cas,
 avec le traitement du mois coïncidant avec ses 30 ans de service.
 Art. 13E (4) Allocation à la naissance
-1 L’allocation prévue par l’article 21 de la loi est versée au père ou à la mère lorsque :
-a) les deux conjoints travaillent à l’Etat de Genève, ou dans l’un de ses établissements publics médicaux, et que l’avis de naissance, dûment accompagné de la renonciation écrite
-de l’un des parents au versement de l’allocation, a été notifié; à défaut de renonciation écrite, l’allocation est versée par moitié au père et par moitié à la mère;
-b) seul l’un des conjoints travaille à l’Etat de Genève, ou dans l’un de ses établissements publics médicaux, et que l’avis de naissance a été notifié. (42)
+1 L’allocation prévue par l’article 21 de la loi est versée à l'un des deux parents lorsque :
+a) ceux-ci travaillent à l’Etat de Genève, ou dans l’un de ses établissements publics médicaux, et que l’avis de naissance, dûment accompagné de la renonciation écrite de l’un
+des deux parents au versement de l’allocation, a été notifié; à défaut de renonciation écrite, l’allocation est versée par moitié à chacun des deux parents;
+b) seul l’un des deux parents travaille à l’Etat de Genève, ou dans l’un de ses établissements publics médicaux, et que l’avis de naissance a été notifié. (48)
+
 2 Le placement d’un enfant en vue d’adoption donne droit à une allocation d’accueil de 500 francs le mois au cours duquel l’enfant est placé dans sa future famille et pour autant que
 l’enfant soit âgé de moins de 10 ans. Le versement de l’allocation d’accueil est soumis aux mêmes conditions que le versement de l’allocation à la naissance.(25)
 Art. 13F(23) Prestations aux survivants
@@ -175,7 +176,6 @@ L’allocation globale visée à l’article 22 de la loi, qui correspond à 3/1
 Art. 13G(24)Indemnité prévue à l’article 23B de la loi (46)
 La liste des fonctions concernées est énoncée à l’annexe du présent règlement.
 Art. 14 Clause abrogatoire
-
 1 Le règlement concernant la classification des fonctions exercées dans l’administration cantonale, du 23 octobre 1964, est abrogé.
 2 Le règlement d’exécution de la loi accordant diverses prestations aux magistrats, au personnel de l’Etat ainsi qu’au personnel des établissements hospitaliers, du 6 juin 1977, est
 abrogé.(1)
@@ -236,13 +236,6 @@ N°
 16
 17
 18
-19
-20
-21
-22
-23
-24
-25
 
 UO libellé
 
@@ -321,32 +314,6 @@ AP – Service de soins intensifs
 
 Médecin adjoint agrégé
 
-AP – Service de soins intensifs
-
-Médecin chef de service
-
-CH – Service de chirurgie cardiovasculaire
-
-Médecin adjoint agrégé
-
-CH – Service de chirurgie cardiovasculaire
-
-Médecin adjoint responsable d'unité
-
-CH – Service de chirurgie cardiovasculaire
-
-Médecin chef de service
-
-CH – Service de chirurgie maxillo-faciale et buccale
-
-Médecin adjoint agrégé responsable d'unité
-
-CH – Service de chirurgie maxillo-faciale et buccale
-
-Médecin chef de service
-
-CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé
-
 Classe de fonction
 
 27
@@ -367,14 +334,14 @@ Classe de fonction
 27
 27
 27
-30
-27
-27
-30
-28
-30
-27
 
+19
+20
+21
+22
+23
+24
+25
 26
 27
 28
@@ -413,15 +380,32 @@ Classe de fonction
 61
 62
 63
-64
-65
-66
-67
-68
-69
-70
-71
 
+AP – Service de soins intensifs
+
+Médecin chef de service
+
+CH – Service de chirurgie cardiovasculaire
+
+Médecin adjoint agrégé
+
+CH – Service de chirurgie cardiovasculaire
+
+Médecin adjoint responsable d'unité
+
+CH – Service de chirurgie cardiovasculaire
+
+Médecin chef de service
+
+CH – Service de chirurgie maxillo-faciale et buccale
+
+Médecin adjoint agrégé responsable d'unité
+
+CH – Service de chirurgie maxillo-faciale et buccale
+
+Médecin chef de service
+
+CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé
 CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé
 CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint agrégé
 CH – Service de chirurgie orthopédique et traumatologie de l'appareil moteur Médecin adjoint responsable d'unité
@@ -553,38 +537,13 @@ EA – Service de néonatalogie et soins intensifs
 
 Médecin chef de service
 
-EA – Service de pédiatrie générale
-
-Médecin adjoint agrégé
-
-EA – Service de pédiatrie générale
-
-Médecin adjoint agrégé responsable d'unité
-
-EA – Service de pédiatrie générale
-
-Médecin adjoint agrégé responsable d'unité
-
-EA – Service de pédiatrie générale
-
-Médecin adjoint agrégé responsable d'unité
-
-EA – Service de pédiatrie générale
-
-Médecin adjoint agrégé responsable d'unité
-
-EA – Service de pédiatrie générale
-
-Médecin chef de service
-
-EA – Service de psychiatrie de l'enfant et de l'adolescent
-
-Médecin adjoint responsable d'unité
-
-EA – Service de psychiatrie de l'enfant et de l'adolescent
-
-Médecin adjoint responsable d'unité
-
+30
+27
+27
+30
+28
+30
+27
 27
 27
 27
@@ -623,15 +582,15 @@ Médecin adjoint responsable d'unité
 28
 28
 30
-27
-28
-28
-28
-28
-30
-27
-27
 
+64
+65
+66
+67
+68
+69
+70
+71
 72
 73
 74
@@ -669,15 +628,38 @@ Médecin adjoint responsable d'unité
 106
 107
 108
-109
-110
-111
-112
-113
-114
-115
-116
-117
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de pédiatrie générale
+
+Médecin adjoint agrégé responsable d'unité
+
+EA – Service de pédiatrie générale
+
+Médecin chef de service
+
+EA – Service de psychiatrie de l'enfant et de l'adolescent
+
+Médecin adjoint responsable d'unité
+
+EA – Service de psychiatrie de l'enfant et de l'adolescent
+
+Médecin adjoint responsable d'unité
 
 EA – Service de psychiatrie de l'enfant et de l'adolescent
 
@@ -827,42 +809,14 @@ IM – Service de médecine nucléaire
 
 Médecin chef de service
 
-IM – Service de radiologie
-
-Médecin adjoint agrégé
-
-IM – Service de radiologie
-
-Médecin adjoint agrégé responsable d'unité
-
-IM – Service de radiologie
-
-Médecin adjoint responsable d'unité
-
-IM – Service de radiologie
-
-Médecin adjoint agrégé responsable d'unité
-
-IM – Service de radiologie
-
-Médecin adjoint agrégé responsable d'unité
-
-IM – Service de radiologie
-
-Médecin adjoint agrégé responsable d'unité
-
-IM – Service de radiologie
-
-Médecin adjoint responsable d'unité
-
-IM – Service de radiologie
-
-Médecin adjoint agrégé responsable d'unité
-
-IM – Service de radiologie
-
-Médecin chef de service
-
+27
+28
+28
+28
+28
+30
+27
+27
 27
 27
 28
@@ -900,16 +854,16 @@ Médecin chef de service
 30
 30
 30
-27
-28
-27
-28
-28
-28
-27
-28
-30
 
+109
+110
+111
+112
+113
+114
+115
+116
+117
 118
 119
 120
@@ -945,17 +899,42 @@ Médecin chef de service
 150
 151
 152
-153
-154
-155
-156
-157
-158
-159
-160
-161
-162
-163
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint responsable d'unité
+
+IM – Service de radiologie
+
+Médecin adjoint agrégé responsable d'unité
+
+IM – Service de radiologie
+
+Médecin chef de service
 
 IM – Service de radio‑oncologie
 
@@ -1097,6 +1076,97 @@ MIRG – Service de médecine interne et réhabilitation
 
 Médecin chef de service
 
+27
+28
+27
+28
+28
+28
+27
+28
+30
+30
+30
+28
+28
+30
+27
+27
+28
+27
+27
+30
+27
+28
+27
+28
+28
+28
+30
+27
+30
+30
+27
+27
+28
+30
+27
+27
+27
+27
+28
+30
+28
+27
+30
+30
+
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+168
+169
+170
+171
+172
+173
+174
+175
+176
+177
+178
+
+179
+180
+181
+182
+183
+184
+185
+186
+187
+188
+189
+190
+191
+192
+193
+194
+195
+196
+
 MIRG – Service de médecine interne générale
 
 Médecin adjoint agrégé
@@ -1140,100 +1210,6 @@ Médecin adjoint agrégé responsable d'unité
 NS – Service de neurologie
 
 Médecin adjoint agrégé responsable d'unité
-
-30
-30
-28
-28
-30
-27
-27
-28
-27
-27
-30
-27
-28
-27
-28
-28
-28
-30
-27
-30
-30
-27
-27
-28
-30
-27
-27
-27
-27
-28
-30
-28
-27
-30
-30
-27
-27
-27
-30
-27
-27
-27
-27
-28
-28
-28
-
-164
-165
-166
-167
-168
-169
-170
-171
-172
-173
-174
-175
-176
-177
-178
-179
-180
-181
-182
-183
-184
-185
-186
-187
-188
-189
-190
-191
-192
-193
-194
-195
-196
-197
-198
-199
-200
-201
-202
-203
-204
-205
-206
-207
-208
-209
 
 NS – Service de neurologie
 
@@ -1367,6 +1343,58 @@ PS – Service des spécialités psychiatriques
 
 Médecin adjoint agrégé responsable d'unité
 
+27
+27
+27
+30
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+30
+27
+30
+27
+30
+27
+28
+28
+27
+28
+30
+27
+
+30
+27
+27
+30
+30
+27
+27
+27
+28
+28
+28
+27
+27
+30
+27
+27
+28
+28
+
+197
+198
+199
+200
+201
+
 RMP – Service de médecine palliative
 
 Médecin chef de service
@@ -1419,97 +1447,6 @@ SM – Service de dermatologie et vénérologie
 
 Médecin adjoint agrégé
 
-28
-28
-28
-30
-27
-30
-27
-30
-27
-28
-28
-27
-28
-30
-27
-30
-27
-27
-30
-30
-27
-27
-27
-28
-28
-28
-27
-27
-30
-27
-27
-28
-28
-30
-27
-27
-28
-28
-27
-27
-27
-27
-28
-28
-30
-27
-
-210
-211
-212
-213
-214
-215
-216
-217
-218
-219
-220
-221
-222
-223
-224
-225
-226
-227
-228
-229
-230
-231
-232
-233
-234
-235
-236
-237
-238
-239
-240
-241
-242
-243
-244
-245
-246
-247
-248
-249
-250
-251
-252
-
 SM – Service de dermatologie et vénérologie
 
 Médecin adjoint agrégé responsable d'unité
@@ -1633,6 +1570,108 @@ Médecin adjoint agrégé
 SM – Service d'hématologie
 
 Médecin adjoint agrégé responsable d'unité
+
+202
+
+203
+204
+205
+206
+207
+208
+209
+210
+211
+212
+213
+214
+215
+216
+217
+218
+219
+220
+221
+222
+223
+224
+225
+226
+227
+
+228
+229
+230
+231
+232
+233
+234
+235
+236
+237
+238
+239
+240
+
+30
+27
+27
+28
+28
+27
+
+27
+27
+27
+28
+28
+30
+27
+28
+30
+27
+27
+27
+28
+30
+27
+27
+28
+28
+30
+28
+28
+30
+27
+27
+30
+
+28
+28
+30
+27
+27
+27
+28
+30
+27
+27
+30
+27
+28
+
+241
+242
+243
+244
+245
+246
+247
+248
+249
+250
+251
+252
 
 SM – Service d'hématologie
 
@@ -1682,37 +1721,6 @@ DSI – Informatique médicale
 
 Médecin informaticien
 
-28
-30
-27
-27
-27
-28
-30
-27
-27
-28
-28
-30
-28
-28
-30
-27
-27
-30
-28
-28
-30
-27
-27
-27
-28
-30
-27
-27
-30
-27
-28
 27
 27
 30
@@ -1746,141 +1754,46 @@ vigueur
 01.01.1980
 
 1. n. : 13A-13F, 14/2;
-03.02.1982
 n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
 a. : 6/1c
 2. n.t. : 13D
-15.05.1984
-3. n.t. : 2/2, 3-4
-20.11.1985
-4. n.t. : 13D-13E
-27.03.1991
-5. n.t. : 5/5, 8/4b
-23.12.1992
-6. n.t. : 3/2
-03.11.1993
-7. n. : 5A; n.t. : 5/1, 6/1 phr. 1, 6/1b
-26.01.1994
-8. n.t. : 3/2
-21.12.1994
-9. n.t. : 5A/1c
-13.03.1995
-10. n. : 11A-11B; n.t. : 11/3, 11/3 (sous-note)
-30.07.1997
-a. ad 12 : les modifications du 30.07.1997 touchant l’art.12, dont l’entrée en vigueur a été différée par règlement du 22.12.1997, ont été abrogées le 01.07.1998
-—
-11. n.t. : 12
-01.07.1998
-12. n.t. : 5A
-24.02.1999
-13. n.t. : 3, 10
-07.03.2001
-14. n. : 11C
-14.11.2001
-15. n. : 16;
-05.06.2002
-n.t. : 3, 4, 5/5, 13;
-a. : 2/2, 5/3, 5A/2, 6, tableaux
-16. n. : 16/2
-20.11.2002
-17. n.t. : 16/2
-29.10.2003
-18. n.t. : 16/2
-27.09.2004
-19. n. : (d. : 9/2-4 >> 9/3-5) 9/2; n.t. : 9 (note)
-26.04.2006
-20. a. : 16
-09.05.2007
-21. n.t. : 5/1 phr. 1, 5A phr. 1, 5A/a, 5A/d
-09.05.2007
-22. n.t. : 11C
-23.07.2008
-23. n. : 8/5, 9/6, 16; n.t. : 3/2, 13A, 13C, 13F
-18.12.2008
-24. n. : 13G, annexe; n.t. : 16/1b
-14.01.2009
-25. n.t. : 13E/2
-01.04.2009
-26. n. : annexe (6.20, 7.16, 7.17, 7.18, 7.19, 10.14);
-13.05.2009
-n.t. : annexe (5.16, 6.9, 6.16, 8.15, 9.3, 9.5)
-27. n. : annexe (4.21, 11.3, 11.4, 11.5, 17.205, 17.206, 17.207, 17.208, 17.209);
-14.10.2009
-n.t. : annexe (12.5)
-28. n. : annexe (3.6, 4.22, 4.23, 6.13, 6.19, 6.20, 6.21, 6.22, 7.19, 7.20, 7.21, 7.22, 7.23, 7.24, 8.13, 10.15, 10.16, 21.2);
-03.02.2010
-n.t. : annexe (5, 6, 8, 10, 11.1);
-a. : annexe (6.4 (d. : 6.5-6.13 >> 6.4-6.12), 6.14-6.15 ( d. : 6.16-6.20 >> 6.14-6.18), 7.15 ( d. : 7.16-7.19 >> 7.15-7.18), 8.2, 8.7, 8.11, 8.13, 8.15, 8.16 ( d. : 8.3-8.18 >>
-8.2-8.12))
-29. n. : annexe (3.7, 3.8, 5.19, 11.6, 12.8, 16.4);
-28.07.2010
-n.t. : annexe (16.1, 16.2, 16.3)
-30. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons., 1, 5/5, 9/2)
-31.08.2010
-31. n. : annexe (4.22, 7,25, 9.11, 11.7,
-02.03.2011
-22, 22.1);
-n.t. : annexe (3.1, 3.4, 4.16, 5.3, 5.6, 5.10, 6.6, 6.19, 6.20, 6.21, 6.22, 8.13);
-a. : annexe (3.8, 4.5 ( d. : 4.6-4.13 >>
-4.5-4.12), 4.14 (d. : 4.15-4.23 >>
-4.13-4.21), 10.5-10.6 (d. : 10.7-10.16 >> 10.5-10.14), 14.2)
-32. n. : 11D
-16.03.2011
-33. n. : annexe (1.2, 2.4, 2.5, 2.6, 7.26, 10.15, 17.210, 17.211, 17.212);
-05.10.2011
-n.t. : annexe (barre de titre)
-34. n. : annexe (3.7, 7.27, 8.14, 8.15, 9.12, 18.2, 19.2);
-29.02.2012
-a. : annexe (3.5 (d. : 3.6-3.7 >> 3.5-3.6), 16.3 ( d. : 16.4 >> 16.3))
-35. n. : annexe (4.23, 6.21, 6.22, 6.23, 6.24, 6.25, 6.26, 6.27, 6.28, 6.29, 6.30, 6.31, 8.15, 8.16, 8.17, 8.18, 8.19, 8.20, 8.21, 8.22, 20.7, 20.8, 20.9);
-26.09.2012
-n.t. : annexe (6, 6.20, 7, 7.2, 7.4, 7.5, 7.7, 7.9, 7.10, 7.12, 8, 8.3, 8.4, 8.8, 8.13, 9.4, 10.6);
-a. : annexe (6.19-6.20 (d. : 6.21-6.22 >> 6.19-6.20), 7.2, 7.4, 7.6, 7.7, 7.9, 7.10, 7.15, 7.16, 7.17, 7.18, 7.21, 7.22, 7.23, 7.24, 7.25 ( d. : 7.3-7.27 >> 7.2-7.12), 8.13 (d. :
-8.14-8.15 >> 8.13-8.14))
-36. n.t. : annexe (6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 6.11, 6.12, 6.13, 6.14, 6.15, 6.16, 6.17, 6.18, 6.19, 6.20, 6.21, 6.22, 6.23, 6.24, 6.25, 6.26, 6.27, 6.28);
-19.12.2012
-a. : annexe (6.29, 6.30, 6.31)
-37. n.t. : rectification selon 7C/1, B 2 05 (annexe (20, 20.1, 20.2, 20.3, 20.4, 20.5, 20.6, 20.7, 20.8, 20.9))
-01.01.2013
-38. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de
-24.04.2013
-l'enfance et de la jeunesse » : annexe (5.2, 5.7)
-39. n. : annexe (3.8, 6.29);
-08.05.2013
-n.t. : annexe (4.23, 11.1, 18.1, 19.1)
-40. n.t. : annexe (7.8)
-29.05.2013
-41. n. : annexe (2.7, 2.8, 2.9, 2.10, 2.11, 6.30, 6.31, 7.13, 13.7, 16.4);
-09.10.2013
-n.t. : annexe (2.2)
-42. n.t. : 13E/1
-11.12.2013
-43. n. : annexe (3.8, 3.9, 3.10, 4.23, 4.24, 4.25, 6.27, 6.28, 6.29, 6.30, 6.31, 6.32, 7.12, 7.13, 8.20, 9.12, 9.13, 9.14, 9.15, 9.16, 9.17, 9.18);
-07.05.2014
-n.t. : annexe (2.4, 3, 5.12, 5.15, 6, 6.6, 6.16, 7, 7.7, 7.10, 7.11, 8, 9);
-a. : annexe (3.8, 4.9 ( d. : 4.10-4.23 >>
-4.9-4.22), 5.15 (d. : 5.16-5.19 >>
-5.15-5.18), 6.9, 6.18, 6.22, 6.25, 6.26
-(d. : 6.10-6.31 >> 6.9-6.26), 7.6, 7.7
-(d. : 7.8-7.13 >> 7.6-7.11), 8.5, 8.9, 8.12 ( d. : 8.6-8.22 >> 8.5-8.19), 9.10
-(d. : 9.11-9.12 >> 9.10-9.11), 10
-(d. : 11-22 >> 10-21), 19.3 (d. : 19.4-19.9 >> 19.3-19.8))
-44. n.t. : annexe (4.12, 4.23)
-28.05.2014
-45. n.t. : annexe (3.7, 6.26, 7.6, 7.12, 11, 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8);
-15.10.2014
-a. : annexe (3.7 (d. : 3.8-3.10 >> 3.7-3.9), 6.28 (d. : 6.29-6.32 >> 6.28-6.31) 7.10
-(d. : 7.11-7.13 >> 7.10-7.12))
-46. n.t. : 13G (note), annexe
-18.11.2015
-47. n.t. : 11D
-17.07.2019
+
+03.02.1982
 
 01.02.1982
 
-Modifications et commentaire :
+15.05.1984
 
 24.05.1984
+
+3. n.t. : 2/2, 3-4
+4. n.t. : 13D-13E
+5. n.t. : 5/5, 8/4b
+6. n.t. : 3/2
+7. n. : 5A; n.t. : 5/1, 6/1 phr. 1, 6/1b
+8. n.t. : 3/2
+9. n.t. : 5A/1c
+10. n. : 11A-11B; n.t. : 11/3, 11/3 (sous-note)
+a. ad 12 : les modifications du 30.07.1997 touchant l’art.12, dont l’entrée en vigueur a été différée par règlement du 22.12.1997, ont été abrogées le 01.07.1998
+11. n.t. : 12
+12. n.t. : 5A
+13. n.t. : 3, 10
+14. n. : 11C
+
+20.11.1985
+27.03.1991
+23.12.1992
+03.11.1993
+26.01.1994
+21.12.1994
+13.03.1995
+30.07.1997
+—
+01.07.1998
+24.02.1999
+07.03.2001
+14.11.2001
+
 01.01.1986
 06.04.1991
 07.01.1993
@@ -1894,42 +1807,197 @@ Modifications et commentaire :
 01.07.1999
 01.07.2001
 22.11.2001
+
+15. n. : 16;
+n.t. : 3, 4, 5/5, 13;
+a. : 2/2, 5/3, 5A/2, 6, tableaux
+16. n. : 16/2
+17. n.t. : 16/2
+
+05.06.2002
+
 01.07.2002
+
+20.11.2002
+29.10.2003
 
 28.11.2002
 06.11.2003
+
+18. n.t. : 16/2
+19. n. : (d. : 9/2-4 >> 9/3-5) 9/2; n.t. : 9 (note)
+
+27.09.2004
+26.04.2006
+
 07.10.2004
 04.05.2006
+
+20. a. : 16
+21. n.t. : 5/1 phr. 1, 5A phr. 1, 5A/a, 5A/d
+
+09.05.2007
+09.05.2007
+
 01.06.2007
 01.06.2007
+
+22. n.t. : 11C
+23. n. : 8/5, 9/6, 16; n.t. : 3/2, 13A, 13C, 13F
+
+23.07.2008
+18.12.2008
+
 01.10.2008
 01.01.2009
+
+24. n. : 13G, annexe; n.t. : 16/1b
+25. n.t. : 13E/2
+
+14.01.2009
+01.04.2009
+
 01.01.2009
 25.08.2009
+
+26. n. : annexe (6.20, 7.16, 7.17, 7.18, 7.19, 10.14);
+n.t. : annexe (5.16, 6.9, 6.16, 8.15, 9.3, 9.5)
+
+13.05.2009
+
 21.05.2009
+
+27. n. : annexe (4.21, 11.3, 11.4, 11.5, 17.205, 17.206, 17.207, 17.208, 17.209);
+n.t. : annexe (12.5)
+28. n. : annexe (3.6, 4.22, 4.23, 6.13, 6.19, 6.20, 6.21, 6.22, 7.19, 7.20, 7.21, 7.22, 7.23, 7.24, 8.13, 10.15, 10.16, 21.2);
+n.t. : annexe (5, 6, 8, 10, 11.1);
+a. : annexe (6.4 (d. : 6.5-6.13 >> 6.4-6.12), 6.14-6.15 ( d. : 6.16-6.20 >> 6.14-6.18), 7.15 ( d. : 7.16-7.19 >> 7.15-7.18), 8.2, 8.7, 8.11, 8.13, 8.15, 8.16 ( d. : 8.3-8.18 >>
+8.2-8.12))
+
+14.10.2009
+
 22.10.2009
+
+03.02.2010
+
 11.02.2010
 
+29. n. : annexe (3.7, 3.8, 5.19, 11.6, 12.8, 16.4);
+n.t. : annexe (16.1, 16.2, 16.3)
+
+28.07.2010
+
 05.08.2010
+
+30. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons., 1, 5/5, 9/2)
+31. n. : annexe (4.22, 7,25, 9.11, 11.7,
+22, 22.1);
+n.t. : annexe (3.1, 3.4, 4.16, 5.3, 5.6, 5.10, 6.6, 6.19, 6.20, 6.21, 6.22, 8.13);
+a. : annexe (3.8, 4.5 ( d. : 4.6-4.13 >>
+4.5-4.12), 4.14 (d. : 4.15-4.23 >>
+4.13-4.21), 10.5-10.6 (d. : 10.7-10.16 >> 10.5-10.14), 14.2)
+
+31.08.2010
+02.03.2011
+
 31.08.2010
 10.03.2011
 
+32. n. : 11D
+16.03.2011
+33. n. : annexe (1.2, 2.4, 2.5, 2.6, 7.26, 10.15, 17.210, 17.211, 17.212);
+05.10.2011
+n.t. : annexe (barre de titre)
+34. n. : annexe (3.7, 7.27, 8.14, 8.15, 9.12, 18.2, 19.2);
+29.02.2012
+a. : annexe (3.5 (d. : 3.6-3.7 >> 3.5-3.6), 16.3 ( d. : 16.4 >> 16.3))
+35. n. : annexe (4.23, 6.21, 6.22, 6.23, 6.24, 6.25, 6.26, 6.27, 6.28, 6.29, 6.30, 6.31, 8.15, 8.16, 8.17, 8.18, 8.19, 8.20, 8.21, 8.22, 20.7, 20.8, 20.9);
+26.09.2012
+n.t. : annexe (6, 6.20, 7, 7.2, 7.4, 7.5, 7.7, 7.9, 7.10, 7.12, 8, 8.3, 8.4, 8.8, 8.13, 9.4, 10.6);
+a. : annexe (6.19-6.20 (d. : 6.21-6.22 >> 6.19-6.20), 7.2, 7.4, 7.6, 7.7, 7.9, 7.10, 7.15, 7.16, 7.17, 7.18, 7.21, 7.22, 7.23, 7.24, 7.25 ( d. : 7.3-7.27 >> 7.2-7.12), 8.13 (d. :
+8.14-8.15 >> 8.13-8.14))
+
 24.03.2011
 13.10.2011
-07.03.2012
-03.10.2012
+
+36. n.t. : annexe (6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 6.11, 6.12, 6.13, 6.14, 6.15, 6.16, 6.17, 6.18, 6.19, 6.20, 6.21, 6.22, 6.23, 6.24, 6.25, 6.26, 6.27, 6.28);
+a. : annexe (6.29, 6.30, 6.31)
+37. n.t. : rectification selon 7C/1, B 2 05 (annexe (20, 20.1, 20.2, 20.3, 20.4, 20.5, 20.6, 20.7, 20.8, 20.9))
+
+19.12.2012
 
 01.01.2013
+
 01.01.2013
+
+01.01.2013
+
+38. n.t. : Remplacement de « office de la jeunesse » et « service de santé de la jeunesse » par « office de l’enfance et de la jeunesse » et « service de santé de
+l'enfance et de la jeunesse » : annexe (5.2, 5.7)
+39. n. : annexe (3.8, 6.29);
+n.t. : annexe (4.23, 11.1, 18.1, 19.1)
+40. n.t. : annexe (7.8)
+41. n. : annexe (2.7, 2.8, 2.9, 2.10, 2.11, 6.30, 6.31, 7.13, 13.7, 16.4);
+n.t. : annexe (2.2)
+42. n.t. : 13E/1
+43. n. : annexe (3.8, 3.9, 3.10, 4.23, 4.24, 4.25, 6.27, 6.28, 6.29, 6.30, 6.31, 6.32, 7.12, 7.13, 8.20, 9.12, 9.13, 9.14, 9.15, 9.16, 9.17, 9.18);
+n.t. : annexe (2.4, 3, 5.12, 5.15, 6, 6.6, 6.16, 7, 7.7, 7.10, 7.11, 8, 9);
+a. : annexe (3.8, 4.9 ( d. : 4.10-4.23 >>
+4.9-4.22), 5.15 (d. : 5.16-5.19 >>
+5.15-5.18), 6.9, 6.18, 6.22, 6.25, 6.26
+(d. : 6.10-6.31 >> 6.9-6.26), 7.6, 7.7
+(d. : 7.8-7.13 >> 7.6-7.11), 8.5, 8.9, 8.12 ( d. : 8.6-8.22 >> 8.5-8.19), 9.10
+(d. : 9.11-9.12 >> 9.10-9.11), 10
+(d. : 11-22 >> 10-21), 19.3 (d. : 19.4-19.9 >> 19.3-19.8))
+44. n.t. : annexe (4.12, 4.23)
+45. n.t. : annexe (3.7, 6.26, 7.6, 7.12, 11, 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8);
+a. : annexe (3.7 (d. : 3.8-3.10 >> 3.7-3.9), 6.28 (d. : 6.29-6.32 >> 6.28-6.31) 7.10
+(d. : 7.11-7.13 >> 7.10-7.12))
+46. n.t. : 13G (note), annexe
+
+24.04.2013
+
 01.05.2013
+
+08.05.2013
+
 15.05.2013
+
+29.05.2013
+09.10.2013
+
 05.06.2013
 16.10.2013
+
+11.12.2013
+07.05.2014
+
 18.12.2013
 14.05.2014
+
+28.05.2014
+15.10.2014
 
 01.06.2014
 22.10.2014
 
+18.11.2015
+
 25.11.2015
+
+47. n.t. : 11D
+
+17.07.2019
+
 24.07.2019
+
+Modifications et commentaire :
+
+07.03.2012
+03.10.2012
+
+48. n.t. : 13E/1
+
+19.08.2020
+
+26.08.2020
