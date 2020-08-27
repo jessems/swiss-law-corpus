@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "fr"
-version: "2020-08-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6558/show_as_json"
+version: "2020-08-28"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales destinées à lutter contre l'épidémie de COVID-19 en situation particulière
 
-du 17.08.2020 (version entrée en vigueur le 24.08.2020)
+du 17.08.2020 (version entrée en vigueur le 28.08.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -78,6 +78,15 @@ Arrête:
 
 <sup>3</sup> Les modalités de la mise en œuvre de la collecte des données peuvent être précisées par voie de directives conjointement émises par la «task force» et la cellule de coordination.
 
+###### Art. 5a Obligation de port du masque
+
+<sup>1</sup> Le port du masque est obligatoire:
+
+- a) pour les personnes dès 12 ans révolus dans les supermarchés et les commerces; cette obligation vaut également pour le personnel de ces surfaces de vente s'il n'est pas protégé par un dispositif vitré ou équivalent;
+- b) pour le personnel de service dans les lieux de consommation, notamment la restauration, les manifestations avec service, les bars et les discothèques.
+
+<sup>2</sup> Les personnes assises au restaurant ou au bar situé dans un commerce ne sont pas astreintes au port du masque.
+
 ###### Art. 6 Limitation du nombre de personnes lors de rassemblements, d'événements et de manifestations non politiques et non commerciaux
 
 <sup>1</sup> Le nombre de personnes participant à des rassemblements, à des événements ou à des manifestations non politiques et non commerciaux est limité à 300 au maximum.
@@ -131,9 +140,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 17.08.2020 | Acte | acte de base | 24.08.2020 | 2020_090 |
+| 25.08.2020 | Art. 5a | introduit | 28.08.2020 | 2020_102 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 17.08.2020 | 24.08.2020 | 2020_090 |
+| Art. 5a | introduit | 25.08.2020 | 28.08.2020 | 2020_102 |
