@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "fr"
-version: "2020-08-24"
-source: "https://www.lexfind.ch/tolv/189936/fr"
+version: "2020-08-28"
+source: "https://www.lexfind.ch/tolv/190846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures cantonales destinées à
 lutter contre l'épidémie de COVID-19 en situation
 particulière
-du 17.08.2020 (version entrée en vigueur le 24.08.2020)
+du 17.08.2020 (version entrée en vigueur le 28.08.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -107,6 +107,15 @@ de les détruire.
 Les modalités de la mise en œuvre de la collecte des données peuvent être
 précisées par voie de directives conjointement émises par la «task force» et la
 cellule de coordination.
+Art. 5a
+Obligation de port du masque
+1
+Le port du masque est obligatoire:
+a) pour les personnes dès 12 ans révolus dans les supermarchés et les commerces; cette obligation vaut également pour le personnel de ces surfaces de vente s'il n'est pas protégé par un dispositif vitré ou équivalent;
+b) pour le personnel de service dans les lieux de consommation, notamment la restauration, les manifestations avec service, les bars et les discothèques.
+2
+Les personnes assises au restaurant ou au bar situé dans un commerce ne
+sont pas astreintes au port du masque.
 Art. 6
 
 Limitation du nombre de personnes lors de rassemblements,
@@ -119,6 +128,13 @@ Une exception peut être demandée à la préfecture. La demande nécessite un
 plan de protection renforcé.
 3
 Les célébrations religieuses et, plus spécialement, les enterrements font l'objet d'un plan de protection particulier.
+
+3
+
+COVID-19, mesures cantonales en situation particulière – O
+
+821.40.73
+
 Art. 7
 Mesures dans le domaine de l'enseignement
 1
@@ -130,13 +146,7 @@ Les dispositions légales et réglementaires en vigueur relatives aux évaluatio
 cas de dérogation commandée par une mesure sanitaire particulière prise à
 l'école obligatoire, au secondaire supérieur ou au degré tertiaire professionnel, envisagée à l'alinéa 1, la Direction compétente décide, le cas échéant, des
 modalités spécifiques des évaluations et des examens. Les hautes écoles décident pour ce qui les concerne.
-
 3
-
-COVID-19, mesures cantonales en situation particulière – O
-
-821.40.73
-
 Les mesures de protection spécifiques de chaque filière d'enseignement sont
 fixées par des concepts de protection élaborés et adoptés par la Direction
 compétente, après consultation du Service du médecin cantonal. Les procédures à suivre en cas de suspicion ou de constatation de cas de maladie figurent également dans ces concepts. Les mesures de protection applicables à
@@ -155,7 +165,16 @@ c) les étudiants et étudiantes du degré tertiaire de la formation professionn
 périmètre scolaire;
 d) les étudiants et étudiantes du degré tertiaire des hautes écoles (tertiaire
 A: HES-SO//FR, HEP-PH FR, UNI-FR) dans les salles de cours, les laboratoires et les salles de séminaires ainsi que dans le périmètre immédiat de ces locaux;
-e) tout le personnel enseignant, y compris le personnel pédago-thérapeutique, le personnel administratif et technique, toute personne intervenant ponctuellement dans le cadre de l'enseignement ou de la formation
+
+4
+
+COVID-19, mesures cantonales en situation particulière – O
+
+821.40.73
+
+e)
+
+tout le personnel enseignant, y compris le personnel pédago-thérapeutique, le personnel administratif et technique, toute personne intervenant ponctuellement dans le cadre de l'enseignement ou de la formation
 ainsi que les parents devant se rendre à un entretien individuel sur le périmètre scolaire; dans certaines situations d'enseignement spécifiques, le
 masque peut être remplacé par un matériel autre.
 5
@@ -164,14 +183,6 @@ académiques (enseignement et/ou recherche) seront autorisés de cas en cas
 par les instances compétentes des hautes écoles, en observant les restrictions
 éventuelles imposées par la Confédération ou le canton, ou celles des pays en
 question.
-3
-
-4
-
-COVID-19, mesures cantonales en situation particulière – O
-
-821.40.73
-
 Art. 8
 Transports scolaires
 1
@@ -199,6 +210,13 @@ les masques à leurs propres frais.
 Les directions d'école ou le service de la formation professionnelle sont responsables de la commande des masques et, le cas échéant, de tout autre matériel pour le personnel enseignant, administratif et technique ainsi que pour les
 situations d'enseignement spécifiques prévues par l'alinéa 1 auprès du fournisseur désigné pour elles. En cas de montant insuffisant à leur budget, elles
 transmettent à leur Direction une demande de crédit complémentaire, conformément à la législation sur les finances de l'Etat.
+
+5
+
+COVID-19, mesures cantonales en situation particulière – O
+
+821.40.73
+
 Art. 10
 Durée de validité
 1
@@ -207,7 +225,7 @@ situation particulière ou jusqu'à son abrogation par le Conseil d'Etat.
 2
 Les alinéas 1 et 2 de l'article 6 portent effet jusqu'au 30 septembre 2020.
 
-5
+6
 
 821.40.73
 
@@ -218,38 +236,48 @@ Adoption
 Elément touché
 
 17.08.2020
+25.08.2020
 
 Acte
+Art. 5a
 
 Type de
 modification
 acte de base
+introduit
 
 Entrée en
 vigueur
 24.08.2020
+28.08.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 24.08.2020
+28.08.2020
 
 Source (ROF depuis 2002)
 
 2020_090
+2020_102
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5a
 
 Type de
 modification
 acte de base
+introduit
 
 Adoption
 17.08.2020
+25.08.2020
 
-6
+7
 
 2020_090
+2020_102

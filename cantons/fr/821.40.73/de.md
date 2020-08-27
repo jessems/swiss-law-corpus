@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-08-24"
-source: "https://www.lexfind.ch/tolv/189936/de"
+version: "2020-08-28"
+source: "https://www.lexfind.ch/tolv/190846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen in der besonderen
 Lage zur Bekämpfung der COVID-19-Epidemie
-vom 17.08.2020 (Fassung in Kraft getreten am 24.08.2020)
+vom 17.08.2020 (Fassung in Kraft getreten am 28.08.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Epidemiengesetz des Bundes vom 28. September 2012
@@ -100,6 +100,17 @@ Vernichtung.
 3
 Die Einzelheiten für die Umsetzung der Datenerhebung können in Richtlinien ausgeführt werden, welche die Taskforce und die Koordinationsstelle
 gemeinsam herausgeben.
+Art. 5a
+Maskenpflicht
+1
+Das Tragen einer Maske ist obligatorisch:
+a) für Personen ab 12 Jahren in Supermärkten und Geschäften; dies gilt
+auch für das Verkaufspersonal, sofern es nicht durch eine Scheibe oder
+ähnliche Vorrichtung geschützt ist;
+b) für das Servicepersonal in den Verpflegungseinrichtungen, namentlich
+im Gastgewerbe, bei Anlässen mit Bedienung, in Bars und Diskotheken.
+2
+Für Personen, die in einem Restaurant oder einer Bar innerhalb eines Geschäfts sitzen, ist das Tragen einer Maske nicht obligatorisch.
 Art. 6
 
 Begrenzung der Teilnehmendenzahl bei nicht-politischen und
@@ -113,6 +124,13 @@ ein verstärktes Schutzkonzept erforderlich.
 3
 Für religiöse Feiern und insbesondere Beerdigungen besteht ein besonderes
 Schutzkonzept.
+
+3
+
+COVID-19, kantonale Massnahmen in der besonderen Lage – V
+
+821.40.73
+
 Art. 7
 Massnahmen im Bildungsbereich
 1
@@ -128,11 +146,6 @@ die zuständige Direktion gegebenenfalls über besondere Regelungen für die
 Beurteilungen und Prüfungen. Die Hochschulen entscheiden für den sie
 betreffenden Bereich.
 3
-
-COVID-19, kantonale Massnahmen in der besonderen Lage – V
-
-821.40.73
-
 Die spezifischen Schutzmassnahmen für jeden Bildungsgang werden in
 Schutzkonzepten festgelegt, die von der zuständigen Direktion nach Rücksprache mit dem Kantonsarztamt erarbeitet und verabschiedet werden. In diesen Konzepten sind auch die Verfahren beschrieben, die bei Verdacht auf
 eine Ansteckung oder bei Diagnose einer Erkrankung durchzuführen sind.
@@ -149,7 +162,16 @@ c) Studierende in der Höheren Berufsbildung (Tertiärstufe B: Ausbildungsangebo
 Fachprüfungen (HFP) sowie höhere Fachschulen FS und Angebote der
 beruflichen Weiterbildung) auf dem gesamten Schulgelände;
 d) Studierende an einer Hochschule (Tertiärstufe A: HES-SO//FR, HEPPH FR, UNI-FR), in den Vorlesungssälen, den Labors und den Seminarräumen sowie in der unmittelbaren Umgebung dieser Räumlichkeiten;
-e) das gesamte Lehrpersonal, einschliesslich das pädagogisch-therapeutische Fachpersonal, das administrative und technische Personal, jede
+
+4
+
+COVID-19, kantonale Massnahmen in der besonderen Lage – V
+
+821.40.73
+
+e)
+
+das gesamte Lehrpersonal, einschliesslich das pädagogisch-therapeutische Fachpersonal, das administrative und technische Personal, jede
 Person, die gelegentlich am Unterricht oder an der Ausbildung beteiligt
 ist, sowie Eltern, die sich für ein persönliches Gespräch auf das Schulgelände begeben müssen. In bestimmten besonderen Unterrichtssituationen kann die Maske durch anderes Material ersetzt werden.
 5
@@ -158,14 +180,6 @@ und nachobligatorischen Bildungsstufen verboten. Reisen von Studierenden
 oder Professorinnen und Professoren für eine akademische Tätigkeit (in der
 Lehre und/oder Forschung) werden von den zuständigen Instanzen der Hochschulen von Fall zu Fall genehmigt, unter Beachtung der Beschränkungen,
 die vom Bund oder vom Kanton respektive den betreffenden Ländern auferlegt werden.
-3
-
-4
-
-COVID-19, kantonale Massnahmen in der besonderen Lage – V
-
-821.40.73
-
 Art. 8
 Schülertransporte
 1
@@ -182,12 +196,20 @@ Artikel 7 Abs. 4 obligatorisch ist, die Masken auf eigene Kosten. Ausgenommen da
 2
 Schülerinnen und Schüler, die im öffentlichen Verkehr eine Maske tragen
 müssen, beschaffen sich die Masken auf eigene Kosten.
-3
+
+5
+
+COVID-19, kantonale Massnahmen in der besonderen Lage – V
+
+821.40.73
+
 Die Schuldirektionen oder das Amt für Berufsbildung sind verantwortlich
 für die Bestellung von Masken und gegebenenfalls allem anderen Material
 für das Lehrpersonal sowie für das administrative und das technische Personal sowie für die besonderen Unterrichtssituationen nach Absatz 1 bei den für
 sie bezeichneten Lieferfirmen. Reicht der Budgetbetrag nicht aus, so beantragen sie ihrer Direktion einen Zusatzkredit gemäss der Gesetzgebung über den
 Finanzhaushalt des Staates.
+3
+
 Art. 10
 Geltungsdauer
 1
@@ -196,7 +218,7 @@ Diese Verordnung bleibt bis zur Aufhebung der Verordnung des Bundes
 2
 Die Absätze 1 und 2 des Artikels 6 gelten bis 30. September 2020.
 
-5
+6
 
 COVID-19, kantonale Massnahmen in der besonderen Lage – V
 
@@ -205,29 +227,39 @@ COVID-19, kantonale Massnahmen in der besonderen Lage – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 17.08.2020
+25.08.2020
 
 Berührtes Element
 Erlass
+Art. 5a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 24.08.2020
 2020_090
+28.08.2020
+2020_102
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 17.08.2020
+25.08.2020
 
-6
+7
 
 Inkrafttreten Quelle (ASF seit 2002)
 24.08.2020
 2020_090
+28.08.2020
+2020_102
