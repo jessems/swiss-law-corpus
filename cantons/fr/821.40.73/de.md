@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-08-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6558/show_as_json"
+version: "2020-08-28"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie
 
-vom 17.08.2020 (Fassung in Kraft getreten am 24.08.2020)
+vom 17.08.2020 (Fassung in Kraft getreten am 28.08.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -76,6 +76,15 @@ beschliesst:
 
 <sup>3</sup> Die Einzelheiten für die Umsetzung der Datenerhebung können in Richtlinien ausgeführt werden, welche die Taskforce und die Koordinationsstelle gemeinsam herausgeben.
 
+###### Art. 5a Maskenpflicht
+
+<sup>1</sup> Das Tragen einer Maske ist obligatorisch:
+
+- a) für Personen ab 12 Jahren in Supermärkten und Geschäften; dies gilt auch für das Verkaufspersonal, sofern es nicht durch eine Scheibe oder ähnliche Vorrichtung geschützt ist;
+- b) für das Servicepersonal in den Verpflegungseinrichtungen, namentlich im Gastgewerbe, bei Anlässen mit Bedienung, in Bars und Diskotheken.
+
+<sup>2</sup> Für Personen, die in einem Restaurant oder einer Bar innerhalb eines Geschäfts sitzen, ist das Tragen einer Maske nicht obligatorisch.
+
 ###### Art. 6 Begrenzung der Teilnehmendenzahl bei nicht-politischen und nicht-kommerziellen Versammlungen, Anlässen und Veranstaltungen
 
 <sup>1</sup> Die Zahl der Teilnehmenden bei nicht-politischen und nicht-kommerziellen Versammlungen, Anlässen oder Veranstaltungen ist auf maximal 300 begrenzt.
@@ -129,9 +138,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 17.08.2020 | Erlass | Grunderlass | 24.08.2020 | 2020_090 |
+| 25.08.2020 | Art. 5a | eingefügt | 28.08.2020 | 2020_102 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.08.2020 | 24.08.2020 | 2020_090 |
+| Art. 5a | eingefügt | 25.08.2020 | 28.08.2020 | 2020_102 |
