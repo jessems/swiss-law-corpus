@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.81"
 title: "Verordnung betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt»"
 lang: "de"
-version: "2019-09-14"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.81/versions/2009/show_as_json"
+version: "2020-08-29"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.81/versions/2132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21675"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt»
 
-Vom 10. September 2019 (Stand 14. September 2019)
+Vom 10. September 2019 (Stand 29. August 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -43,6 +43,8 @@ beschliesst:
 
 <sup>3</sup> Im Einführungsgesetz zum Bundesgesetz über die Familienzulagen (FamZG) vom 30. April 2009[^4] ist anstelle der Volkswirtschaftsdirektion neu die Gesundheitsdirektion die «zuständige Direktion».
 
+<sup>4</sup> Im Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG) vom 8. Mai 2008[^5] ist anstelle der Volkswirtschaftsdirektion neu die Gesundheitsdirektion die «zuständige Direktion». \*
+
 ###### § 8 Finanzdirektion (FD)
 
 GS 2019/053
@@ -52,14 +54,17 @@ GS 2019/053
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 10.09.2019 | 14.09.2019 | Erlass | Erstfassung | GS 2019/053 |
+| 18.08.2020 | 29.08.2020 | § 7 Abs. 4 | eingefügt | GS 2020/049 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.09.2019 | 14.09.2019 | Erstfassung | GS 2019/053 |
+| § 7 Abs. 4 | 18.08.2020 | 29.08.2020 | eingefügt | GS 2020/049 |
 
 [^1]: BGS 153.8
 [^2]: BGS 841.1
 [^3]: BGS 841.11
 [^4]: BGS 844.4
+[^5]: BGS 841.7
