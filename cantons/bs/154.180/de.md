@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.180"
 title: "Organisationsreglement des Strafgerichts"
 lang: "de"
-version: "2018-10-18"
-source: "https://www.lexfind.ch/tolv/186818/de"
+version: "2020-08-31"
+source: "https://www.lexfind.ch/tolv/241063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5254"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Strafgericht: Organisationsreglement
 154.180
 
 Organisationsreglement des Strafgerichts
-Vom 16. Dezember 2016 (Stand 18. Oktober 2018)
+Vom 16. Dezember 2016 (Stand 31. August 2020)
 Das Gesamtgericht des Strafgerichts Basel-Stadt,
 gestützt auf §§ 10 ff. des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwalt schaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1),
 beschliesst:
@@ -25,9 +25,9 @@ A. Organisation
 
 Das Gesamtgericht
 a)
-erlässt die ihm gesetzlich zugewiesenen Reglemente und legt diese dem Appellationsgericht
-zur Genehmigung vor;
-b) trifft die ihm durch das Gesetz übertragenen Wahlen.
+erlässt die ihm gesetzlich zugewiesenen Reglemente und legt diese dem Appellationsgericht zur Genehmigung vor;
+b)
+trifft die ihm durch das Gesetz übertragenen Wahlen.
 
 § 2
 1
@@ -35,21 +35,22 @@ b) trifft die ihm durch das Gesetz übertragenen Wahlen.
 Die Präsidienkonferenz
 a)
 erlässt die ihr gesetzlich zugewiesenen Reglemente;
-b) trifft die ihr durch das Gesetz übertragenen Wahlen;
+b)
+trifft die ihr durch das Gesetz übertragenen Wahlen;
 c)
 sorgt für einen reibungslosen Geschäftsgang des Gerichts;
-d) sorgt für die Sicherstellung einer einheitlichen Praxis des Gerichts;
+d)
+sorgt für die Sicherstellung einer einheitlichen Praxis des Gerichts;
 e)
-wählt die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef, die Leitende Gerichtsschreiberin oder den Leitenden Gerichtsschreiber sowie die
-Gerichtsschreiberinnen und Gerichtsschreiber;
+wählt die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef, die Leitende Gerichtsschreiberin oder den Leitenden Gerichtsschreiber sowie die Gerichtsschreiberinnen und Gerichtsschreiber;
 f)
 beaufsichtigt die Tätigkeit der 1. Gerichtsschreiberin/Verwaltungschefin oder des 1. Gerichtsschreibers/Verwaltungschefs;
-g) beruft das Gesamtgericht ein;
-h) kann die Vorbereitung von einzelnen Geschäften an einen Ausschuss der Präsidienkonferenz
-delegieren;
+g)
+beruft das Gesamtgericht ein;
+h)
+kann die Vorbereitung von einzelnen Geschäften an einen Ausschuss der Präsidienkonferenz delegieren;
 i)
-ist für die Weiterbildung der Mitarbeiterinnen und Mitarbeiter im Rahmen der betrieblichen
-Möglichkeiten besorgt.
+ist für die Weiterbildung der Mitarbeiterinnen und Mitarbeiter im Rahmen der betriebli chen Möglichkeiten besorgt.
 
 Jedes Präsidiumsmitglied verfügt unabhängig vom Anstellungsgrad über eine Stimme. Bei Stimmengleichheit hat die Vorsitzende Präsidentin oder der Vorsitzende Präsident den Stichentscheid.
 2
@@ -62,11 +63,12 @@ Jedes Präsidiumsmitglied verfügt unabhängig vom Anstellungsgrad über eine St
 Die Vorsitzende Präsidentin oder der Vorsitzende Präsident
 a)
 führt den Vorsitz von Sitzungen des Gesamtgerichts und der Präsidienkonferenz;
-b) vertritt das Gericht gegen aussen;
+b)
+vertritt das Gericht gegen aussen;
 c)
-vertritt das Gericht im Gerichtsrat und ist besorgt für die Zusammenarbeit mit den anderen
-Gerichten des Kantons;
-d) kann Aufgaben im Einzelnen an die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1.
+vertritt das Gericht im Gerichtsrat und ist besorgt für die Zusammenarbeit mit den anderen Gerichten des Kantons;
+d)
+kann Aufgaben im Einzelnen an die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1.
 Gerichtsschreiber/Verwaltungschef übertragen.
 
 SG 154.100.
@@ -87,21 +89,26 @@ Die Stellvertreterin oder der Stellvertreter der Vorsitzenden Präsidentin oder 
 Die 1. Gerichtsschreiberin/Verwaltungschefin oder der 1. Gerichtsschreiber/Verwaltungschef
 a)
 leitet die Gerichtsverwaltung;
-b) ist mit Ausnahme der Leitenden Gerichtsschreiberin oder des Leitenden Gerichtsschreibers,
-der Gerichtsschreiberinnen und der Gerichtsschreiber Anstellungsbehörde für die Mitarbeitenden sowie das Aushilfspersonal des Gerichts;
+b)
+ist mit Ausnahme der Leitenden Gerichtsschreiberin oder des Leitenden Gerichtsschreibers, der Gerichtsschreiberinnen und der Gerichtsschreiber Anstellungsbehörde für die
+Mitarbeitenden sowie das Aushilfspersonal des Gerichts;
 c)
-ist direkte Vorgesetzte oder direkter Vorgesetzter der Leitenden Gerichtsschreiberin oder des
-Leitenden Gerichtsschreibers, der Leiterinnen oder Leiter der Kanzleien und der Chefweibelin oder des Chefweibels;
-d) besorgt die personellen Belange aller Mitarbeitenden;
+ist direkte Vorgesetzte oder direkter Vorgesetzter der Leitenden Gerichtsschreiberin oder
+des Leitenden Gerichtsschreibers, der Leiterinnen oder Leiter der Kanzleien und der
+Chefweibelin oder des Chefweibels;
+d)
+besorgt die personellen Belange aller Mitarbeitenden;
 e)
-bereitet die Geschäfte der Präsidienkonferenz vor und führt an den Sitzungen das Protokoll;
+bereitet die Geschäfte der Präsidienkonferenz vor und führt an den Sitzungen das Proto koll;
 f)
 unterstützt die Vorsitzende Präsidentin oder den Vorsitzenden Präsidenten;
-g) erstellt das Budget, ist für die Koordinierung der finanziellen Belange mit den anderen Gerichten besorgt und berichtet der Präsidienkonferenz;
-h) informiert die Präsidienkonferenz bei Anstellung von Leiterinnen oder Leitern der Kanzleien
-und des Weibeldienstes und hört die Präsidienkonferenz hierzu vorgängig an.
+g)
+erstellt das Budget, ist für die Koordinierung der finanziellen Belange mit den anderen
+Gerichten besorgt und berichtet der Präsidienkonferenz;
+h)
+informiert die Präsidienkonferenz bei Anstellung von Leiterinnen oder Leitern der Kanzleien und des Weibeldienstes und hört die Präsidienkonferenz hierzu vorgängig an.
 
-Sie oder er hat beratende Stimme an der Präsidienkonferenz und an den Sitzungen des Gesamtgerichts.
+Sie oder er hat beratende Stimme an der Präsidienkonferenz und an den Sitzungen des Gesamtge richts.
 3
 Ihre oder seine konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
 2
@@ -111,13 +118,16 @@ Ihre oder seine konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
 
 Die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber
 a)
-vertritt die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef in allen ihren beziehungsweise seinen Funktionen bei Abwesenheit oder zu deren
-beziehungsweise dessen Entlastung;
-b) führt an den Gerichtssitzungen das Protokoll; sie oder er hat bei der Beratung beratende Stimme;
+vertritt die 1. Gerichtsschreiberin/Verwaltungschefin oder den 1. Gerichtsschreiber/Verwaltungschef in allen ihren beziehungsweise seinen Funktionen bei Abwesenheit oder zu
+deren beziehungsweise dessen Entlastung;
+b)
+führt an den Gerichtssitzungen das Protokoll; sie oder er hat bei der Beratung beratende
+Stimme;
 c)
 bereitet Entscheide vor, motiviert die an den Gerichtssitzungen getroffenen Urteile und
 schreibt Vernehmlassungen zu Handen des Appellationsgerichts als Berufungs- oder Beschwerdegericht;
-d) kann an der Instruktion der Verfahren beteiligt werden;
+d)
+kann an der Instruktion der Verfahren beteiligt werden;
 e)
 erteilt Rechtsauskünfte.
 
@@ -130,33 +140,39 @@ Ihre oder seine konkreten Aufgaben sind in einem Stellenbeschrieb enthalten.
 
 Die Gerichtsschreiberinnen und Gerichtsschreiber
 a)
-führen an den Gerichtssitzungen das Protokoll; sie haben bei der Beratung beratende Stimme;
-b) bereiten Entscheide vor, motivieren die an den Gerichtssitzungen getroffenen Urteile und
-schreiben Vernehmlassungen zu Handen des Appellationsgerichts als Berufungs- oder Beschwerdegericht;
+führen an den Gerichtssitzungen das Protokoll; sie haben bei der Beratung beratende
+Stimme;
+b)
+bereiten Entscheide vor, motivieren die an den Gerichtssitzungen getroffenen Urteile und
+schreiben Vernehmlassungen zu Handen des Appellationsgerichts als Berufungs- oder
+Beschwerdegericht;
 c)
 können an der Instruktion der Verfahren beteiligt werden;
-d) erteilen Rechtsauskünfte;
-e)
-erledigen weitere, ihnen zugewiesene Aufgaben.
-
-2
-
-Deren konkrete Aufgaben sind in einem Stellenbeschrieb enthalten.
+d)
+erteilen Rechtsauskünfte;
 2
 
 Strafgericht: Organisationsreglement
 
+e)
+2
+
 154.180
+
+erledigen weitere, ihnen zugewiesene Aufgaben.
+
+Deren konkrete Aufgaben sind in einem Stellenbeschrieb enthalten.
 
 § 8
 1
 
-Das Strafgericht verfügt über folgende drei Gerichtskanzleien
-a)
-Kanzlei A / Zwangsmassnahmengericht
-b) Kanzlei B
-c)
+Das Strafgericht verfügt über folgende Gerichtskanzleien *
+a) *
+Kanzlei Straf- und Zwangsmassnahmengericht
+b) *
 Kanzlei Einsprachen
+c) *
+…
 
 Die Kanzleien nehmen die Eingaben der Parteien schriftlich oder mündlich am Schalter entgegen, bereiten die Verhandlungen vor, erledigen die administrativen Belange in den einzelnen Verfahren und
 setzen die Instruktionsverfügungen um. Jede Kanzlei besteht aus einer Kanzleileiterin oder einem
@@ -187,7 +203,8 @@ B. Geschäftsverteilung
 Die Geschäfte des Strafgerichts gliedern sich in neun Abteilungen:
 a)
 Abteilungen Strafgericht A - E
-b) Abteilungen Zwangsmassnahmengericht F und G
+b)
+Abteilungen Zwangsmassnahmengericht F und G
 c)
 Abteilungen Einsprachen H und J
 
@@ -205,21 +222,13 @@ Strafgericht A - E und der Abteilungen Einsprachen H und J zugewiesen werden.
 2
 
 § 12
-Die Spruchkörper werden mit Verfügung des Präsidiums der Abteilung A zusammengestellt. 2)
-2
+Die Spruchkörper werden mit Verfügung des Präsidiums der Abteilung A zusammengestellt. *
 Soweit die Spruchkörper für Verfahren des Präsidiums der Abteilung A zusammengestellt werden
-müssen, erfolgt der Erlass der Verfügung durch die Stellvertretung. 3)
+müssen, erfolgt der Erlass der Verfügung durch die Stellvertretung. *
 3
-Die Verfügung wird den Parteien zugestellt. 4)
+Die Verfügung wird den Parteien zugestellt. *
 1
-
-2)
-3)
-4)
-
-Fassung vom 30. Juni 2018, in Kraft seit 18. Oktober 2018 (KB 13.10.2018)
-Eingefügt am 30. Juni 2018, in Kraft seit 18. Oktober 2018 (KB 13.10.2018)
-Eingefügt am 30. Juni 2018, in Kraft seit 18. Oktober 2018 (KB 13.10.2018)
+2
 
 3
 
@@ -227,13 +236,16 @@ Strafgericht: Organisationsreglement
 
 154.180
 
-Bei der Zusammenstellung der Spruchkörper werden neben den zwingenden gesetzlichen Bestim mungen namentlich folgende Kriterien und Umstände berücksichtigt: 5)
+Bei der Zusammenstellung der Spruchkörper werden neben den zwingenden gesetzlichen Bestimmungen namentlich folgende Kriterien und Umstände berücksichtigt: *
 a)
 Verfügbarkeit der Richterinnen und Richter;
-b) Ausgewogenheit der Belastung der Richterinnen und Richter;
+b)
+Ausgewogenheit der Belastung der Richterinnen und Richter;
 c)
-Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die Natur der Streitsache als angezeigt erscheinen lässt;
-d) spezifische Fachkenntnisse in einem bestimmten Bereich.
+Mitwirkung von Mitgliedern beiderlei Geschlechts in Fällen, in denen es die Natur der
+Streitsache als angezeigt erscheinen lässt;
+d)
+spezifische Fachkenntnisse in einem bestimmten Bereich.
 4
 
 C. Personal
@@ -247,7 +259,7 @@ Gerichtsschreiber/Verwaltungschef Anstellungsbehörde. Das Rechtsmittelverfahren
 den §§ 40 ff. Personalgesetz vom 17. November 1999.
 3
 Über die Stelleneinreihung des Gerichtspersonals entscheidet nach Massgabe des Gesetzes betreffend
-Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohnge setz) vom 18. Januar 1995 der Gerichtsrat.
+Einreihung und Entlöhnung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Lohngesetz) vom 18. Januar 1995 der Gerichtsrat.
 1
 
 § 14
@@ -268,16 +280,226 @@ dem Appellationsgericht zu melden.
 Schlussbestimmung
 Dieses Reglement ist zu publizieren, es bedarf der Genehmigung des Appellationsgerichts und tritt am
 fünften Tag nach der Publikation in Kraft.
-5)
-
-Eingefügt am 30. Juni 2018, in Kraft seit 18. Oktober 2018 (KB 13.10.2018)
-
 4
 
 Strafgericht: Organisationsreglement
 
 154.180
 
-Vom Appellationsgericht genehmigt am 14. März 2017.
+Vom Appellationsgericht genehmigt am 31. Juli 2020.
 
 5
+
+154.180
+
+Strafgericht: Organisationsreglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.12.2016
+
+05.06.2017
+
+Erlass
+
+Erstfassung
+
+KB 31.05.2017
+
+30.06.2018
+
+18.10.2018
+
+§ 12 Abs. 1
+
+geändert
+
+KB 13.10.2018
+
+30.06.2018
+
+18.10.2018
+
+§ 12 Abs. 2
+
+eingefügt
+
+KB 13.10.2018
+
+30.06.2018
+
+18.10.2018
+
+§ 12 Abs. 3
+
+eingefügt
+
+KB 13.10.2018
+
+30.06.2018
+
+18.10.2018
+
+§ 12 Abs. 4
+
+eingefügt
+
+KB 13.10.2018
+
+26.06.2020
+
+31.08.2020
+
+§ 8 Abs. 1
+
+geändert
+
+KB 26.08.2020
+
+26.06.2020
+
+31.08.2020
+
+§ 8 Abs. 1, lit. a)
+
+geändert
+
+KB 26.08.2020
+
+26.06.2020
+
+31.08.2020
+
+§ 8 Abs. 1, lit. b)
+
+geändert
+
+KB 26.08.2020
+
+26.06.2020
+
+31.08.2020
+
+§ 8 Abs. 1, lit. c)
+
+aufgehoben
+
+KB 26.08.2020
+
+6
+
+154.180
+
+Strafgericht: Organisationsreglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+16.12.2016
+
+05.06.2017
+
+Erstfassung
+
+KB 31.05.2017
+
+§ 8 Abs. 1
+
+26.06.2020
+
+31.08.2020
+
+geändert
+
+KB 26.08.2020
+
+§ 8 Abs. 1, lit. a)
+
+26.06.2020
+
+31.08.2020
+
+geändert
+
+KB 26.08.2020
+
+§ 8 Abs. 1, lit. b)
+
+26.06.2020
+
+31.08.2020
+
+geändert
+
+KB 26.08.2020
+
+§ 8 Abs. 1, lit. c)
+
+26.06.2020
+
+31.08.2020
+
+aufgehoben
+
+KB 26.08.2020
+
+§ 12 Abs. 1
+
+30.06.2018
+
+18.10.2018
+
+geändert
+
+KB 13.10.2018
+
+§ 12 Abs. 2
+
+30.06.2018
+
+18.10.2018
+
+eingefügt
+
+KB 13.10.2018
+
+§ 12 Abs. 3
+
+30.06.2018
+
+18.10.2018
+
+eingefügt
+
+KB 13.10.2018
+
+§ 12 Abs. 4
+
+30.06.2018
+
+18.10.2018
+
+eingefügt
+
+KB 13.10.2018
+
+7
