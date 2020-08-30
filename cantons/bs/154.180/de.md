@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.180"
 title: "Organisationsreglement des Strafgerichts"
 lang: "de"
-version: "2018-10-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/4522/show_as_json"
+version: "2020-08-31"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.180/versions/4999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5254"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Organisationsreglement des Strafgerichts
 
-Vom 16. Dezember 2016 (Stand 18. Oktober 2018)
+Vom 16. Dezember 2016 (Stand 31. August 2020)
 
 Das Gesamtgericht des Strafgerichts Basel-Stadt,
 
@@ -102,11 +102,11 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Das Strafgericht verfügt über folgende drei Gerichtskanzleien
+<sup>1</sup> Das Strafgericht verfügt über folgende Gerichtskanzleien \*
 
-- a) Kanzlei A / Zwangsmassnahmengericht
-- b) Kanzlei B
-- c) Kanzlei Einsprachen
+- a) \* Kanzlei Straf- und Zwangsmassnahmengericht
+- b) \* Kanzlei Einsprachen
+- c) \* …
 
 <sup>2</sup> Die Kanzleien nehmen die Eingaben der Parteien schriftlich oder mündlich am Schalter entgegen, bereiten die Verhandlungen vor, erledigen die administrativen Belange in den einzelnen Verfahren und setzen die Instruktionsverfügungen um. Jede Kanzlei besteht aus einer Kanzleileiterin oder einem Kanzleileiter und einer oder einem oder mehreren Kanzleimitarbeitenden.
 
@@ -181,7 +181,7 @@ beschliesst:
 
 Dieses Reglement ist zu publizieren, es bedarf der Genehmigung des Appellationsgerichts und tritt am fünften Tag nach der Publikation in Kraft.
 
-Vom Appellationsgericht genehmigt am 14. März 2017.
+Vom Appellationsgericht genehmigt am 31. Juli 2020.
 
 KB 31.05.2017
 
@@ -194,12 +194,20 @@ KB 31.05.2017
 | 30.06.2018 | 18.10.2018 | § 12 Abs. 2 | eingefügt | KB 13.10.2018 |
 | 30.06.2018 | 18.10.2018 | § 12 Abs. 3 | eingefügt | KB 13.10.2018 |
 | 30.06.2018 | 18.10.2018 | § 12 Abs. 4 | eingefügt | KB 13.10.2018 |
+| 26.06.2020 | 31.08.2020 | § 8 Abs. 1 | geändert | KB 26.08.2020 |
+| 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. a) | geändert | KB 26.08.2020 |
+| 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. b) | geändert | KB 26.08.2020 |
+| 26.06.2020 | 31.08.2020 | § 8 Abs. 1, lit. c) | aufgehoben | KB 26.08.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2016 | 05.06.2017 | Erstfassung | KB 31.05.2017 |
+| § 8 Abs. 1 | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
+| § 8 Abs. 1, lit. a) | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
+| § 8 Abs. 1, lit. b) | 26.06.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
+| § 8 Abs. 1, lit. c) | 26.06.2020 | 31.08.2020 | aufgehoben | KB 26.08.2020 |
 | § 12 Abs. 1 | 30.06.2018 | 18.10.2018 | geändert | KB 13.10.2018 |
 | § 12 Abs. 2 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
 | § 12 Abs. 3 | 30.06.2018 | 18.10.2018 | eingefügt | KB 13.10.2018 |
