@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2020-05-05"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/4887/show_as_json"
+version: "2020-08-31"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/5000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 5. Mai 2020)
+Vom 29. März 2018 (Stand 31. August 2020)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
@@ -106,7 +106,8 @@ beschliesst:
 - i) Sonnenstoren in Schon- und Schutzzonen;
 - j) \* unbeleuchtete Firmenaufschriften und Eigenreklamen bis zu einer Fläche von 0,50 m² je Betrieb in Schon- und Schutzzonen;
 - k) \* Solaranlagen in der Industrie- und Gewerbezone (Zone 7);
-- l) \* aussen aufgestellte Wärmepumpen, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 100x160x70 cm nicht überschreiten.
+- l) \* aussen aufgestellte Wärmepumpen, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 100x160x70 cm nicht überschreiten;
+- m) \* kompakte Solaranlagen an Fassaden in den Zonen 4, 5, 5a und 6, von einer minimalen Grösse von 100 m² und einer minimalen Leistung von 12 kW Peak, die sich gut in die Fassadengestaltung integrieren.
 
 <sup>2</sup> Bei Vorhaben, die der Meldepflicht unterstehen, prüft das Bau- und Gastgewerbeinspektorat, ob die Voraussetzungen für ein Meldeverfahren vorliegen. Das Meldeverfahren wird abgeschlossen insbesondere mit der schriftlichen Mitteilung:
 
@@ -663,6 +664,8 @@ KB 25.04.2018
 | 03.04.2020 | 05.05.2020 | § 24 | Titel geändert | KB 25.04.2020 |
 | 03.04.2020 | 05.05.2020 | § 24 Abs. 1 | geändert | KB 25.04.2020 |
 | 03.04.2020 | 05.05.2020 | § 24 Abs. 3 | geändert | KB 25.04.2020 |
+| 14.08.2020 | 31.08.2020 | § 7 Abs. 1, lit. l) | geändert | KB 26.08.2020 |
+| 14.08.2020 | 31.08.2020 | § 7 Abs. 1, lit. m) | eingefügt | KB 26.08.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -673,6 +676,8 @@ KB 25.04.2018
 | § 7 Abs. 1, lit. j) | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 7 Abs. 1, lit. k) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
 | § 7 Abs. 1, lit. l) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
+| § 7 Abs. 1, lit. l) | 14.08.2020 | 31.08.2020 | geändert | KB 26.08.2020 |
+| § 7 Abs. 1, lit. m) | 14.08.2020 | 31.08.2020 | eingefügt | KB 26.08.2020 |
 | § 7 Abs. 4 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 7 Abs. 5 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
 | § 7 Abs. 6 | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
