@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.21"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "fr"
-version: "2012-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.21/versions/5587/show_as_json"
+version: "2020-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/841.3.21/versions/6578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6421"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative au remboursement des frais de maladie et d'invalidité en ma
 
 (OMPCF)
 
-du 06.09.2010 (version entrée en vigueur le 01.07.2012)
+du 06.09.2010 (version entrée en vigueur le 01.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -195,6 +195,14 @@ Arrête:
 
 <sup>2</sup> Si les conditions requises par l'OMAV pour la remise par l'AVS de chaussures orthopédiques sur mesure ne sont pas remplies, les frais relatifs à des retouches orthopédiques, semelles plantaires et autres éléments incorporés aux chaussures de série peuvent être remboursés.
 
+# 3a Remboursement extraordinaire
+
+###### Art. 20a Masques de protection
+
+<sup>1</sup> Sur demande, les bénéficiaires de prestations complémentaires peuvent obtenir un montant de 30 francs à titre de participation aux coûts des masques de protection contre le coronavirus pour l'année 2020.
+
+<sup>2</sup> La demande doit être faite par écrit auprès de la Caisse cantonale de compensation.
+
 # 4 Dispositions finales
 
 ###### Art. 21 Abrogations
@@ -217,6 +225,8 @@ Arrête:
 | 06.09.2010 | Acte | acte de base | 01.01.2011 | 2010_087 |
 | 02.07.2012 | Art. 5 | modifié | 01.07.2012 | 2012_059 |
 | 02.07.2012 | Art. 13 | modifié | 01.07.2012 | 2012_059 |
+| 01.09.2020 | Section 3a | introduit | 01.09.2020 | 2020_104 |
+| 01.09.2020 | Art. 20a | introduit | 01.09.2020 | 2020_104 |
 
 # Tableau des modifications – Par article
 
@@ -225,3 +235,5 @@ Arrête:
 | Acte | acte de base | 06.09.2010 | 01.01.2011 | 2010_087 |
 | Art. 5 | modifié | 02.07.2012 | 01.07.2012 | 2012_059 |
 | Art. 13 | modifié | 02.07.2012 | 01.07.2012 | 2012_059 |
+| Section 3a | introduit | 01.09.2020 | 01.09.2020 | 2020_104 |
+| Art. 20a | introduit | 01.09.2020 | 01.09.2020 | 2020_104 |
