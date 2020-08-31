@@ -3,17 +3,18 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/68343/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/236858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "pdf"
 ---
 
 710.1
 Baugesetz
-vom 12. Juni 1994 (Stand 1. Mai 2019)
+(BauG)
+vom 12. Juni 1994 (Stand 1. September 2020)
 Das Volk des Kantons Obwalden erlässt,
-gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 1) sowie Artikel 31 und Artikel 35 Absatz 4 der
+gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes über die Raumplanung vom 22. Juni 19791) sowie Artikel 31 und Artikel 35 Absatz 4 der
 Kantonsverfassung vom 19. Mai 19682),
 als Gesetz:
 1. Allgemeine Bestimmungen
@@ -94,7 +95,7 @@ Erden;
 g.
 die Genehmigung von Ausnahmebewilligungen im Rahmen von Beschwerdeverfahren;
 h. * den Erlass von Ausführungsbestimmungen zum Vollzug von Art. 49
-dieses Gesetzes und von Art. 45 Abs. 2, 3 und 5 des Energiegesetzes vom 30. September 2016 3) sowie zur kantonalen Energieplanung;
+dieses Gesetzes und von Art. 45 Abs. 2, 3 und 5 des Energiegesetzes vom 30. September 20163) sowie zur kantonalen Energieplanung;
 h1. * die Erstellung einer kantonalen Energieplanung unter Einbezug der
 Gemeinden, der Energieversorgungsunternehmen und der Energieproduzenten; diese sowie die Grossverbraucher haben dem Kanton
 sämtliche Auskünfte zu erteilen und Daten zu liefern, welche er für
@@ -417,7 +418,7 @@ mehr als vier Vollgeschosse vorgesehen sind;
 d.
 die Gebäudelänge von 36.0 m bei zwei- und mehrgeschossigen
 Bauten überschritten wird;
-e. * Baulinien gemäss Art. 23 Abs. 1 dieses Gesetzes begründet oder
+e. * Baulinien gemäss Art. 23 Abs. 16) dieses Gesetzes begründet oder
 geändert werden.
 
 5)
@@ -484,13 +485,19 @@ Etappierung.
 
 Der Gemeinderat kann vorschreiben, dass wichtige Fuss- und Radwegverbindungen innerhalb des Quartierplanareals öffentlich benützbar sein
 müssen.
-5
+6)
 
-Über Form und Inhalt kann die Gemeinde im Baureglement weitere Vorschriften erlassen.
-
+Gemäss Botschaft des Regierungsrats zum Einführungsgesetz zum Bundesgestz
+über den Wald vom 3. November 2015, S. 18, wird darauf hingewiesen, dass Art.
+23 Abs. 1 BauG Baulinien gegenüber Verkehrsanlagen, Leitungen, anderen Grundstücken, Gewässern, Wäldern, geschützten Hecken und Ufergehölzen, Natur- und
+Kulturobjekten sowie Aussichtspunkten betreffe; diese Baulinien werden aber in Art.
+23 Abs. 2 BauG erwähnt
 9
 
 710.1
+5
+
+Über Form und Inhalt kann die Gemeinde im Baureglement weitere Vorschriften erlassen.
 Art. 20
 
 Quartierplan mit Teilinhalt
@@ -535,27 +542,29 @@ Der Gemeinderat kann eine Anpassung bestehender, nicht befristeter
 Quartierpläne verlangen oder selber durchführen, wenn sich die planerischen Voraussetzungen wesentlich geändert haben.
 2.3.3. Weitere Planungsinstrumente
 Art. 23
-1
 
 Baulinien
 
-Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehender und geplanter Anlagen und Flächen sowie der baulichen Gestaltung. *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * …
-10
+1
 
-710.1
+Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehender und geplanter Anlagen und Flächen sowie der baulichen Gestaltung. *
 2
 
 Baulinien begrenzen die Bebaubarkeit der Grundstücke gegenüber: *
 a. * vorhandenen oder projektierten Verkehrsanlagen und Leitungen;
-b. * anderen Grundstücken;
-c. * Gewässern;
-d. * Wäldern, geschützten Hecken und Ufergehölzen;
-e. * Natur- und Kulturobjekten sowie Aussichtspunkten.
+10
+
+710.1
+b. *
+c. *
+d. *
+e. *
+
+anderen Grundstücken;
+Gewässern;
+Wäldern, geschützten Hecken und Ufergehölzen;
+Natur- und Kulturobjekten sowie Aussichtspunkten.
+
 3
 
 Baulinien können im Rahmen von Zonenplänen oder Quartierplänen
@@ -600,6 +609,7 @@ Grundstücken;
 b.
 zur sinnvollen Überbauung und Erschliessung eines Gebietes im
 Rahmen einer Quartierplanung;
+
 11
 
 710.1
@@ -634,10 +644,6 @@ so kann für genau bezeichnete Gebiete eine Planungszone als vorsorgliche Massna
 
 Innerhalb der Planungszone darf nichts unternommen werden, was dem
 voraussichtlichen Nutzungs- oder Schutzziel widerspricht.
-
-12
-
-710.1
 2.5. Auswirkungen und Kosten der Planungen
 Art. 26
 
@@ -646,11 +652,19 @@ Entschädigungspflichtige Eingriffe und Heimschlagsrecht
 1
 
 Führen Planungen zu Eigentumsbeschränkungen, die einer Enteignung
-gleichkommen, so wird nach Massgabe des Enteignungsrechts 6) voll entschädigt.
+gleichkommen, so wird nach Massgabe des Enteignungsrechts 7) voll entschädigt.
 2
 
 Kommt die auf einem Grundstück lastende Grünzone oder Zone für öffentliche Bauten und Anlagen in ihrer Wirkung einer Enteignung gleich, so
 kann der Eigentümer gegen volle Entschädigung die Übernahme des Bodens durch das Gemeinwesen verlangen.
+
+7)
+
+12
+
+GDB 760.1
+
+710.1
 Art. 27
 
 Nachteilsausgleich
@@ -666,7 +680,7 @@ Der Nachteilsausgleich wird vom Gemeinwesen geleistet, welches die
 Planänderung auslöst.
 3
 
-Das Verfahren richtet sich nach dem Enteignungsrecht. 7)
+Das Verfahren richtet sich nach dem Enteignungsrecht.8)
 
 Art. 28
 
@@ -678,7 +692,7 @@ Die Groberschliessung des Baugebietes obliegt den Gemeinden. Diese
 Aufgabe kann an öffentlich-rechtliche oder privatrechtliche Versorgungswerke abgetreten werden. In diesem Fall obliegt die Pflicht zur Groberschliessung dem Versorgungswerk.
 2
 
-Der Gemeinderat kann gestützt auf das Erschliessungsprogramm 8) den
+Der Gemeinderat kann gestützt auf das Erschliessungsprogramm9) den
 interessierten Grundeigentümern vertraglich die Planung und Erstellung
 von Erschliessungsanlagen nach den von der Gemeinde festgelegten
 Plänen übertragen. Für den entsprechenden Vertrag gelten folgende Mindestinhalte: *
@@ -687,20 +701,8 @@ Zeit und Höhe der Leistungen der Gemeinde an die Kosten der
 betreffenden Anlagen sowie der Grundeigentümeranteil;
 b.
 Aufsicht über Bau und Ausführung der Anlagen;
-6)
-7)
-8)
-
-GDB 760.1
-GDB 760.1
-Art. 19 Abs. 2 RPG (SR 700)
-13
-
-710.1
 c.
-
 Regelung der Eigentumsverhältnisse an den Anlagen.
-
 3
 
 Die Feinerschliessung obliegt den Grundeigentümern. Anlagen der Feinerschliessung haben den Vorschriften der Gemeinde, der Versorgungswerke oder dem massgebenden Quartierplan zu entsprechen.
@@ -709,16 +711,25 @@ Die Feinerschliessung obliegt den Grundeigentümern. Anlagen der Feinerschliessu
 Erfordert die Feinerschliessung die gemeinsame Mitwirkung mehrerer
 Grundeigentümer und können sich diese nicht einigen, so kann die
 Gemeinde die Erschliessung anstelle der Grundeigentümer selber ausführen, wenn ein ausgewiesener Bedarf an erschlossenem Bauland besteht.
+
+8)
+9)
+
+GDB 760.1
+Art. 19 Abs. 2 RPG (SR 700)
+13
+
+710.1
 5
 
 Der Gemeinderat kann Eigentümer privater Erschliessungsanlagen verpflichten, deren Mitbenützung durch Dritte gegen volle Entschädigung zu
 dulden, sofern dies zumutbar und für eine landsparende oder technisch
 zweckmässige Lösung notwendig ist. Können sich die beteiligten Grundeigentümer nach dem Entscheid des Gemeinderates nicht einigen, so
-wird die Entschädigung nach Massgabe des Enteignungsrechts 9) festgelegt.
+wird die Entschädigung nach Massgabe des Enteignungsrechts10) festgelegt.
 6
 
 Die Bestimmungen über die Bodenverbesserungen nach Art. 114 ff. des
-Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches10) finden auch auf die Grob- und Feinerschliessung von Baugebiet
+Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches11) finden auch auf die Grob- und Feinerschliessung von Baugebiet
 Anwendung. *
 Art. 28a *
 
@@ -733,16 +744,6 @@ festgelegt sind.
 
 Grundeigentümer, denen durch Planungsmassnahmen zusätzliche Vorteile zur Ein- oder Aufzonung verschafft werden, können vertraglich verpflichtet werden, einen angemessenen Anteil des Planungsmehrwertes
 zur Sicherstellung oder Steigerung der Baulandverfügbarkeit zur Verfügung zu stellen.
-
-9)
-10)
-
-14
-
-GDB 760.1
-GDB 210.1
-
-710.1
 Art. 28b *
 
 Mehrwertabgabe bei Neueinzonungen
@@ -764,6 +765,15 @@ zwischen dem Landwert unmittelbar vor und jenem nach der rechtskräftigen Zuweis
 4
 
 Mit der Genehmigung der Planänderung stellt der Regierungsrat die Abgabepflicht fest und lässt diese im Grundbuch anmerken.
+10)
+11)
+
+14
+
+GDB 760.1
+GDB 210.1
+
+710.1
 Art. 28c *
 
 Festsetzung
@@ -775,7 +785,7 @@ Die Steuerverwaltung schätzt den Landwert und legt die Mehrwertabgabe oder eine
 
 Der Rechtsmittelweg gegen die Verfügung der Mehrwertabgabe richtet
 sich sinngemäss nach den Vorschriften des Gesetzes über die amtliche
-Schätzung der Grundstücke und das Grundpfandrecht.11)
+Schätzung der Grundstücke und das Grundpfandrecht.12)
 Art. 28d *
 
 Fälligkeit
@@ -792,13 +802,6 @@ Ratenzahlungen gewährt und Abgaben gestundet werden. Die Stundungsdauer darf in
 
 Eine spätere Änderung des Nutzungsplans begründet keinen Anspruch
 auf Rückerstattung der geleisteten Zahlung.
-
-11)
-
-GDB 213.7
-15
-
-710.1
 Art. 28e *
 
 Abgabepflichtige
@@ -823,6 +826,13 @@ von Baubewilligungen die Bewilligungsbehörde die Fälligkeit der Mehrwertabgabe
 
 Die Bestimmungen über die Erhebung der kantonalen Steuern gelten für
 die Erhebung der Mehrwertabgabe sinngemäss; anderslautende Bestimmungen dieses Gesetzes bleiben vorbehalten.
+
+12)
+
+GDB 213.7
+15
+
+710.1
 Art. 28g *
 
 Gesetzliches Grundpfandrecht
@@ -843,18 +853,15 @@ Grundbuchamt zur Eintragung an, sobald die Festsetzungsverfügung
 rechtskräftig geworden ist. Wird der Mehrwert vertraglich abgeschöpft, ist
 das Grundpfandrecht sogleich nach Eintritt der Rechtskraft der Planänderung durch den Kanton bzw. die Gemeinde zur Eintragung anzumelden.
 Art. 28h *
-1
 
 Kürzung und Befreiung
+
+1
 
 Der planungsbedingte Bodenmehrwert wird um den Betrag gekürzt, der
 innerhalb von zwei Jahren ab Rechtskraft der Zuweisung des Bodens zu
 Bauzonen zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur
 Selbstbewirtschaftung verwendet wird. Die Dauer des Baubewilligungsund eines allfälligen Rechtsmittelverfahrens ist nicht mitzurechnen.
-
-16
-
-710.1
 2
 
 Keine Mehrwertabgabe ist geschuldet:
@@ -878,9 +885,15 @@ zu.
 2
 
 Die Mehrwertabgabe ist vorab für die Finanzierung von Entschädigungen bei planungsbedingten Eigentumsbeschränkungen, die einer Enteignung gleichkommen, zu verwenden.
+
+16
+
+710.1
 3
 
-Die nicht gemäss Absatz 2 verwendeten Mittel können für raumplanerische Massnahmen im Sinne von Art. 3 RPG verwendet werden. Der Regierungsrat entscheidet über die Verwendung und die Verteilung der überschüssigen Mittel. Er erlässt hierzu Ausführungsbestimmungen. Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen.
+Die nicht gemäss Absatz 2 verwendeten Mittel können für raumplanerische Massnahmen im Sinne von Art. 3 RPG verwendet werden. Der Regierungsrat entscheidet über die Verwendung und die Verteilung der
+überschüssigen Mittel. Er erlässt hierzu Ausführungsbestimmungen. Es
+besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen.
 Art. 29
 
 Kostentragung bei Erschliessungen
@@ -903,10 +916,6 @@ nicht nutzen kann.
 
 Bei leitungsgebundenen Erschliessungsanlagen können neben
 Erschliessungsbeiträgen auch Anschluss- und Benützungsgebühren erhoben werden.
-
-17
-
-710.1
 5
 
 Die Gemeinden und die Versorgungswerke gemäss Art. 28 Abs. 1 dieses Gesetzes haben für ihre Forderungen aus Erschliessungs- und Anschlussbeiträgen Anspruch auf Errichtung eines gesetzlichen Grundpfandes. *
@@ -916,7 +925,7 @@ Erschliessungsprogramm und -reglement
 
 1
 
-Der Gemeinderat beschliesst das Erschliessungsprogramm 12). Darin
+Der Gemeinderat beschliesst das Erschliessungsprogramm 13). Darin
 wird gestützt auf die erwünschte räumliche Ordnung der Gemeinde aufgezeigt, wie, wann und mit welchen Gesamtkosten die Erschliessung, ihr
 Ausbau oder Ersatz erfolgen.
 2
@@ -924,6 +933,13 @@ Ausbau oder Ersatz erfolgen.
 Die Gemeinden regeln die Einzelheiten der Kostentragung der
 Erschliessungsaufwendungen sowie die weiteren Folgen, die sich aus der
 Erschliessungspflicht ergeben, in einem Erschliessungsreglement.
+
+13)
+
+Art. 19 Abs. 2 RPG (SR 700)
+17
+
+710.1
 Art. 31
 
 Ergänzendes Recht
@@ -932,7 +948,7 @@ Ergänzendes Recht
 
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten die
 Grundsätze und Bestimmungen des Erschliessungsrechts gemäss der
-Wohnbau- und Eigentumsförderungsgesetzgebung13).
+Wohnbau- und Eigentumsförderungsgesetzgebung14).
 2
 
 Der Kantonsrat kann durch Verordnung Bestimmungen über Erschliessungskosten erlassen, die für jene Gemeinden verbindlich sind, die über
@@ -943,7 +959,7 @@ Kosten der kantonalen Planungen sowie der Ortsplanungen
 
 1
 
-Der Kanton trägt die Kosten der kantonalen Richtplanung und der kanto nalen Nutzungsplanung.
+Der Kanton trägt die Kosten der kantonalen Richtplanung und der kantonalen Nutzungsplanung.
 2
 
 Die Gemeinden tragen die Kosten der Ortsplanung.
@@ -961,15 +977,6 @@ Quartierplan zur öffentlichen Aufgabenerfüllung bei, so kann die Gemeinde Beit
 Erstellt der Gemeinderat einen Quartierplan, so kann er vor Beginn der
 Arbeiten von den betroffenen Grundeigentümern eine entsprechende
 Kostengutsprache verlangen.
-12)
-13)
-
-18
-
-Art. 19 Abs. 2 RPG (SR 700)
-SR 843 und 843.1
-
-710.1
 3
 
 Können sich die Grundeigentümer über die Kostenverteilung bei privaten Quartierplänen nicht einigen, so entscheidet hierüber der Gemeinderat nach Massgabe der Flächen und der den Grundeigentümern erwachsenden Vor- und Nachteile.
@@ -982,6 +989,14 @@ Baubewilligungspflicht
 1
 
 Bauten und Anlagen sind nach Massgabe dieses Gesetzes und der dazugehörenden Verordnung bewilligungspflichtig. *
+
+14)
+
+18
+
+SR 843 und 843.1
+
+710.1
 2
 
 Keiner Baubewilligung bedürfen Bauten, die nach Bundesrecht nicht der
@@ -1015,9 +1030,6 @@ Arten von Bauten
 
 Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren
 oder Sachen eine feste Überdachung und in der Regel weitere Abschlüsse aufweisen. *
-19
-
-710.1
 2
 
 Als Mehrfamilienhäuser und Wohnüberbauungen gelten Gebäude mit
@@ -1035,6 +1047,9 @@ nicht und enthalten nur Nebennutzflächen. *
 Kleinstbauten sind bau- und planungsrechtlich unbedeutende Bauten
 und Anlagen bis zu einer Gebäudefläche von 8.0 m² und einer Gesamthöhe von 2.4 m, die unbewohnt, nicht am Wasser- und Kanalisationsnetz
 angeschlossen sind und nicht der Lagerung leicht brennbarer oder umweltgefährdender Materialien dienen, wie Fahrradunterstände, Holzschöpfe, Ställe und Gehege für Kleintiere. *
+19
+
+710.1
 6
 
 Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen, vollständig unter dem massgebenden bzw. unter dem tiefer gelegten Terrain liegen. *
@@ -1066,9 +1081,6 @@ Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem Terra
 
 Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die
 Ebene der amtlichen Vermessung.
-20
-
-710.1
 4
 
 Vorspringende Gebäudeteile wie Dachvorsprünge, Vordächer, Balkone,
@@ -1086,6 +1098,10 @@ m in der Breite nicht überschreiten.
 
 Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks,
 welches die projizierte Fassadenlinie umfasst.
+
+20
+
+710.1
 7
 
 Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks,
@@ -1119,10 +1135,6 @@ Fassadenlinien zweier Gebäude. *
 Der ordentliche Grenzabstand ist in Abhängigkeit von der Geschosszahl
 oder der Fassadenhöhe festzulegen, wobei ein Mindestabstand von 4.0
 m, in Kernzonen von 3.0 m, zu beachten ist. *
-
-21
-
-710.1
 Art. 39
 
 b. bei Klein-, An- und Kleinstbauten *
@@ -1148,9 +1160,13 @@ c. gegenüber Strassen, Gewässern und Wäldern
 Es sind folgende Mindestabstände einzuhalten:
 a.
 8.0 m bei Hauptstrassen ausserhalb des Baugebiets;
+21
+
+710.1
 b.
-4.0 m bei allen übrigen öffentlichen Strassen;
 c.
+
+4.0 m bei allen übrigen öffentlichen Strassen;
 gegenüber Nationalstrassen gelten die bundesrechtlichen Bestimmungen;
 d.
 4.0 m bei Fliessgewässern;
@@ -1177,13 +1193,11 @@ längs Strassen höchstens bis zu 1.0 m überragen, sofern bei bestehenden oder 
 Unterirdische Bauten sowie Unterniveaubauten haben einen Grenzabstand von mindestens 1.0 m einzuhalten. Mit schriftlichem Einverständnis
 des Nachbarn darf dieser Abstand unterschritten oder an die Grenze gebaut werden. Gegenüber Strassen können für unterirdische Bauten ohne
 Geländer und Brüstungen mit dem schriftlichen Einverständnis des Strasseneigentümers verminderte Abstände bewilligt werden. *
-22
-
-710.1
 3
 
-Gegenüber einem bestehenden, nach dem vorliegenden Gesetz zu
-nahe an der Grenze liegenden Altbau ist nur der ordentliche Grenzabstand einzuhalten, sofern dadurch keine hygienisch schlechten Verhältnisse entstehen; andernfalls kann der Gemeinderat eine Vergrösserung des
+Gegenüber einem bestehenden, nach dem vorliegenden Gesetz zu nahe an der Grenze liegenden Altbau ist nur der ordentliche Grenzabstand
+einzuhalten, sofern dadurch keine hygienisch schlechten Verhältnisse
+entstehen; andernfalls kann der Gemeinderat eine Vergrösserung des
 Grenzabstandes verlangen.
 4
 
@@ -1198,9 +1212,13 @@ Grundstücke ungleich verteilt werden.
 6
 
 Die durch Baulinien festgelegten Abstände gehen allen anderen öffentlich-rechtlichen Abstandsbestimmungen vor.
+
+22
+
+710.1
 7
 
-Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts 14).
+Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst sich nach den Bestimmungen des Bundesrechts15).
 Art. 42
 
 e. Berechnung einzelner Abstände *
@@ -1229,13 +1247,6 @@ Grenzabstand. *
 6
 
 Der Zuschlag beträgt einen Drittel der Mehrlänge des Gebäudes, höchstens jedoch das Ausmass des ordentlichen Grenzabstandes. Die Mehrlänge bezeichnet dabei das Mass über 18.0 m Gebäudelänge. *
-
-14)
-
-SR 742.141.1, SR 734
-23
-
-710.1
 7
 
 Die massgebende Gebäudelänge für die Berechnung des Mehrlängenzuschlags ergibt sich aus der senkrechten Projektion des Gebäudekörpers auf die Grundstückgrenze. Bei gestaffelten oder nicht parallel zur
@@ -1246,6 +1257,13 @@ Der Mehrhöhenzuschlag bezeichnet bei Gebäuden, welche eine traufseitige Fassad
 9
 
 Der Zuschlag beträgt das Ausmass der Mehrhöhe über 14.0 m traufseitiger Fassadenhöhe. *
+
+15)
+
+SR 742.141.1, SR 734
+23
+
+710.1
 10
 
 Innerhalb reiner Gewerbe- oder Industriezonen kann der Gemeinderat
@@ -1283,10 +1301,6 @@ entsprechender zusätzlicher Abstand einzuhalten.
 Ohne schriftliches Einverständnis des Nachbarn sind Böschungen und
 Abgrabungen nur zulässig, wenn von der Nachbargrenze ein Abstand von
 0.5 m eingehalten und eine Neigung von 1:1 nicht überschritten wird.
-
-24
-
-710.1
 Art. 44
 
 Gebäudemasse
@@ -1300,6 +1314,10 @@ und die zulässige Geschosszahl fest.
 
 Gebäude mit einer Wohnnutzung und mehr als vier Vollgeschossen sind
 nur aufgrund eines Quartierplans zulässig. *
+
+24
+
+710.1
 Art. 45
 
 b. Berechnung
@@ -1338,10 +1356,6 @@ Vollgeschosse sind alle Geschosse von Gebäuden ausser Unter-, Dachund Attikages
 Bei zusammengebauten Gebäuden und bei Gebäuden, die in der Höhe
 oder in der Situation gestaffelt sind, werden die Fassadenhöhe, die Gesamthöhe und die Vollgeschosszahl für jeden Gebäudeteil bzw. für jedes
 Gebäude separat ermittelt. *
-
-25
-
-710.1
 7
 
 Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen
@@ -1353,10 +1367,13 @@ Dachgeschosse sind Geschosse, deren Kniestockhöhen 1.8 m nicht
 überschreiten; Dachaufbauten oder -einschnitte dürfen höchstens 40 Prozent der darunterliegenden Fassadenbreite erreichen. Die Gemeinden
 können für bestimmte Dachformen im Baureglement zusätzlich eine
 grosse Kniestockhöhe festlegen. *
+
+25
+
+710.1
 9
 
-Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade
-gegenüber dem darunterliegenden Geschoss um 125 Prozent der Geschosshöhe des Attikageschosses zurückversetzt sein. *
+Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunterliegenden Geschoss um 125 Prozent der Geschosshöhe des Attikageschosses zurückversetzt sein. *
 Art. 46
 
 Abstellflächen für Fahrzeuge
@@ -1387,15 +1404,12 @@ c.
 Abstellplätze für bestimmte Gebiete als Gemeinschaftsanlagen zu
 erstellen sind.
 Art. 47
-1
 
 Spielplätze und Gemeinschaftsbereiche
 
+1
+
 Bei Mehrfamilienhäusern sind ausreichend geschützte, sonnige und kindergerechte Spielplätze herzurichten.
-
-26
-
-710.1
 2
 
 Beim Bau von Mehrfamilienhaussiedlungen ist ein angemessener Teil
@@ -1404,15 +1418,17 @@ der Spiel-, Freizeit- und Gemeinschaftsbereiche wetterunabhängig zu gestalten.
 
 Die Gemeinden stellen die Bemessungsgrundsätze auf.
 
+26
+
+710.1
 Art. 48
 
 Sicherheit und Gesundheit
 
 1
 
-Bauten und Anlagen sind so zu gestalten, dass sie den Regeln der Bau kunde und den Erfordernissen der Sicherheit und Gesundheit entsprechen. Erstellung und Abbruch haben den anerkannten Regeln der Technik
-zu genügen. Werden infolge mangelhaften Gebäudeunterhalts Personen
-oder Tiere gefährdet, so veranlasst die Gemeinde nach erfolgloser Mahnung die Ersatzvornahme auf Kosten des Eigentümers.
+Bauten und Anlagen sind so zu gestalten, dass sie den Regeln der Baukunde und den Erfordernissen der Sicherheit und Gesundheit entsprechen. Erstellung und Abbruch haben den anerkannten Regeln der Technik zu genügen. Werden infolge mangelhaften Gebäudeunterhalts Personen oder Tiere gefährdet, so veranlasst die Gemeinde nach erfolgloser
+Mahnung die Ersatzvornahme auf Kosten des Eigentümers.
 2
 
 Die Gemeinden erlassen im Baureglement die entsprechenden Vorschriften.
@@ -1443,16 +1459,17 @@ Behindertengerechtes Bauen
 
 1
 
-Bei Bauten und Anlagen ist auf die Bedürfnisse der Behinderten ange messen Rücksicht zu nehmen. Bauten und Anlagen mit erheblichem Publikumsverkehr sind so zu gestalten, dass sie für Behinderte zugänglich
+Bei Bauten und Anlagen ist auf die Bedürfnisse der Behinderten angemessen Rücksicht zu nehmen. Bauten und Anlagen mit erheblichem Publikumsverkehr sind so zu gestalten, dass sie für Behinderte zugänglich
 und benützbar sind. Dies gilt auch bei wesentlichen Erweiterungen und
 neubauähnlichen Umbauten.
-27
-
-710.1
 2
 
 Auf Vorkehren für Behinderte kann ganz oder teilweise verzichtet werden, wenn andernfalls unverhältnismässige Mehrkosten entstehen oder
 andere Interessen überwiegen.
+
+27
+
+710.1
 Art. 51
 
 Beanspruchung öffentlichen Grundes, Duldung öffentlicher
@@ -1478,15 +1495,16 @@ Ausfahrten, noch durch Mauern, Pflanzen, Einfriedungen oder andere Anlagen entla
 2
 
 Bei Garagen mit direkter Ausfahrt ist gegenüber dem Trottoir und, wo
-kein Trottoir besteht, gegenüber Strassen ein Abstand von 6.0 m einzu halten.
+kein Trottoir besteht, gegenüber Strassen ein Abstand von 6.0 m einzuhalten.
 3
 
 Ein- und Ausfahrten von Garagen dürfen höchstens 18 Prozent Neigung
 aufweisen. Angrenzend an die Strasse bzw. an das Trottoir darf die Ausfahrt auf eine Tiefe von mindestens 2.0 m nicht mehr als drei Prozent Gefälle aufweisen.
 Art. 53
-1
 
 Ausnahmebewilligungen
+
+1
 
 Der Gemeinderat kann bei schützenswerten Interessen des Eigentümers von den Planungs- oder Bauvorschriften abweichende Bewilligungen erteilen:
 a.
@@ -1495,14 +1513,8 @@ offensichtlichen Härte führt;
 b.
 wenn eine den öffentlichen Interessen, namentlich dem Sinn dieses
 Gesetzes besser entsprechende Überbauung erzielt werden kann;
-
-28
-
-710.1
 c.
-
 beim Umbau von Altbauten.
-
 In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere
 wichtige öffentliche Interessen noch solche der Nachbarn wesentlich beeinträchtigt werden.
 2
@@ -1510,6 +1522,9 @@ wichtige öffentliche Interessen noch solche der Nachbarn wesentlich beeinträch
 Von der Geschosszahl und von Dichteziffern sind nur dort Ausnahmen
 möglich, wo dies gesetzlich, reglementarisch oder in Quartierplänen als
 zulässig erklärt wird.
+28
+
+710.1
 3
 
 Soweit eine Ausnahmebewilligung eine Abweichung von den kantonalen
@@ -1548,17 +1563,18 @@ Bauten und Anlagen ausserhalb der Bauzone
 1
 
 Für die Errichtung neuer und die vollständige Zweckänderung bestehender Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der
-Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften15).
-15)
+Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften16).
+2
+
+Bestehende Bauten und Anlagen ausserhalb der Bauzone dürfen erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn
+dies mit den wichtigen Anliegen der Raumplanung vereinbar ist.
+
+16)
 
 SR 700 und 700.1
 29
 
 710.1
-2
-
-Bestehende Bauten und Anlagen ausserhalb der Bauzone dürfen erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn
-dies mit den wichtigen Anliegen der Raumplanung vereinbar ist.
 3.2. Baubewilligungsverfahren, Baukontrolle und Gebühren
 Art. 57
 
@@ -1602,18 +1618,16 @@ verpflichten, die mutmasslichen Kosten der Ersatzvornahme sicherzustellen.
 
 Für die Kosten der Ersatzvornahme besteht ein gesetzliches Grundpfandrecht. Das Pfandrecht muss innert vier Monaten seit Fälligkeit der
 Forderung, spätestens aber zwei Jahre seit der Entstehung der Forderung im Grundbuch eingetragen werden. *
-
-30
-
-710.1
 Art. 59
+1
 
 Gebühren
 
-1
-
 Kanton und Gemeinden erheben für die Behandlung von Gesuchen und
 für amtliche Verrichtungen beim Vollzug dieses Gesetzes Gebühren.
+30
+
+710.1
 4. Rechtsschutz
 Art. 60
 
@@ -1626,8 +1640,7 @@ Zur Erhebung von Einsprachen und Beschwerden ist befugt, wer vom
 Entscheid berührt ist und ein schutzwürdiges Interesse hat.
 2
 
-Die Einsprache- und Beschwerdebefugnis der kantonalen Vereinigungen
-und Sektionen schweizerischer Vereinigungen regelt der Kantonsrat
+Die Einsprache- und Beschwerdebefugnis der kantonalen Vereinigungen und Sektionen schweizerischer Vereinigungen regelt der Kantonsrat
 durch Verordnung.
 3
 
@@ -1654,9 +1667,9 @@ Dem Regierungsrat kommt die volle Überprüfungsbefugnis zu.
 5
 
 Auf dem Gebiet des Bau- und Planungsrechts ist die Beschwerde an
-das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz 16). *
+das kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen nach dem Gerichtsorganisationsgesetz17). *
 
-16)
+17)
 
 GDB 134.1
 31
@@ -1679,14 +1692,14 @@ In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann mit
 der Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden. *
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung17).
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung18).
 4
 
 Anstiftung und Gehilfenschaft sind strafbar.
 
 5
 
-Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Wi derhandlung. Die absolute Verjährung tritt sechs Jahre nach Begehung
+Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Widerhandlung. Die absolute Verjährung tritt sechs Jahre nach Begehung
 der Tat ein.
 6. Übergangs- und Schlussbestimmungen
 Art. 63
@@ -1714,7 +1727,7 @@ Bestehende Quartierpläne sind auf die Bestimmungen dieses Gesetzes
 hin zu überprüfen und soweit nötig anzupassen. Der Gemeinderat kann
 im Einzelfall Fristen ansetzen.
 
-17)
+18)
 
 32
 
@@ -1727,7 +1740,7 @@ Hängige Verfahren
 
 1
 
-Dieses Gesetz findet auf alle Baugesuche Anwendung, die nach dem In krafttreten eingereicht werden. Die bei Inkrafttreten dieses Gesetzes noch
+Dieses Gesetz findet auf alle Baugesuche Anwendung, die nach dem Inkrafttreten eingereicht werden. Die bei Inkrafttreten dieses Gesetzes noch
 nicht entschiedenen Gesuche und die beim Regierungsrat hängigen Beschwerden werden nach neuem Recht entschieden, wenn dieses für die
 Bauherrschaft günstiger ist.
 2
@@ -1740,7 +1753,7 @@ hat.
 3
 
 Behörden, die nach neuem Recht nicht mehr zuständig sind, erledigen
-die bei ihnen hängigen Verfahren. Die Rechtsmittel richten sich nach neu em Recht.
+die bei ihnen hängigen Verfahren. Die Rechtsmittel richten sich nach neuem Recht.
 Art. 64a *
 
 …
@@ -1751,8 +1764,8 @@ Art. 64b *
 
 1
 
-Die Gemeinden haben ihre Ortsplanung innert acht Jahren dem neuen
-Recht anzupassen.
+Die Gemeinden haben ihre Ortsplanung innert fünf Jahren seit Genehmigung des kantonalen Richtplans durch den Bundesrat19) dem neuen
+Recht anzupassen. *
 2
 
 Bis zum Inkrafttreten der angepassten Ortsplanungen bleiben für die
@@ -1760,23 +1773,28 @@ betreffenden Gemeinden die bisherigen kantonalen und kommunalen Bestimmungen in 
 3
 
 Die Regelung von Art. 64 Abs. 1 dieses Gesetzes ist auf den Nachtrag
-vom 29. Januar 2015 anwendbar.18)
+vom 29. Januar 2015 anwendbar.20)
 3a
 
 Bis zum Inkrafttreten der angepassten Ortsplanung ist die Konstruktionsstärke der Aussenwand und des Dachs für die Berechnung der Ausnützungsziffer, der Geschossflächenziffer und der Überbauungsziffer bis
 höchstens 35 cm zu berücksichtigen. *
-4
 
-Passt eine Gemeinde ihre Ortsplanung nicht innert der Frist gemäss Absatz 1 an, so kann der Regierungsrat in Ausführungsbestimmungen festlegen, welche Bestimmungen dieses Gesetzes unmittelbar anwendbar
-sind und abweichenden kommunalen Vorschriften vorgehen.
+19)
 
-18)
+20)
 
+Die fünfjährige Frist der Gemeinden für die Anpassung ihrer Ortsplanungen begann
+mit dem bundesrätlichen Genehmigungsbeschluss vom 24. Juni 2020 zu laufen
+(BBl 2020, 5989)
 Die Übergangsregelung von Art. 64 Abs. 1 gelangt zur Anwendung, sobald in der
 betreffenden Gemeinde der Nachtrag vom 29. Januar 2015 anwendbar ist
 33
 
 710.1
+4
+
+Passt eine Gemeinde ihre Ortsplanung nicht innert der Frist gemäss Absatz 1 an, so kann der Regierungsrat in Ausführungsbestimmungen festlegen, welche Bestimmungen dieses Gesetzes unmittelbar anwendbar
+sind und abweichenden kommunalen Vorschriften vorgehen.
 Art. 64c *
 
 Übergangsrecht zum Nachtrag vom 15. März 2018
@@ -1790,7 +1808,7 @@ Art. 65
 
 Änderung bisherigen Rechts
 
-...19)
+...21)
 
 Art. 66
 
@@ -1814,24 +1832,18 @@ Aufhebung bisherigen Rechts
 1
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Baugesetz vom 4. Juni
-197220) aufgehoben.
+197222) aufgehoben.
 Art. 68
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 21)
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.23)
 
-2
-
-Art. 15 Abs. 7, Art. 22 Abs. 1 und Art. 40 Abs. 1 Bst. g dieses Gesetzes
-bedürfen der Genehmigung des Bundes.22)
-
-19)
-
-20)
 21)
+
 22)
+23)
 
 34
 
@@ -1839,8 +1851,18 @@ Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
 können unter OGS 1995, 22 konsultiert werden
 OGS 1973, 14
 Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
+
+710.1
+2
+
+Art. 15 Abs. 7, Art. 22 Abs. 1 und Art. 40 Abs. 1 Bst. g dieses Gesetzes
+bedürfen der Genehmigung des Bundes.24)
+
+24)
+
 Art. 15 Abs. 7 und Art. 22 Abs. 1 vom Eidgenössischen Justiz- und Polizeideparte ment genehmigt am 20. Oktober 1994; Art. 40 Abs. 1 Bst. g vom Eidgenössischen
 Departement des Innern genehmigt am 28. Juli 1994
+35
 
 710.1
 Informationen zum Erlass
@@ -1878,7 +1900,7 @@ des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom
 - das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
 vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
 und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
-35
+36
 
 710.1
 und 44),
@@ -1889,16 +1911,19 @@ Kraft seit 1. Juni 2017 (OGS 2017, 26)
 - Nachtrag vom 15. März 2018 (OGS 2018, 3), Botschaft und Vorlage des
 Regierungsrats vom 21. November 2017, Kantonsratssitzungen vom 25.
 Januar und 15. März 2018 (22.17.07), in Kraft seit 1. Mai 2019 (OGS
-2018, 8)
+2018, 8),
 - Nachtrag vom 24. Januar 2019 (OGS 2019, 12), Botschaft und Vorlage
 des Regierungsrats vom 16. Oktober 2018, Kantonsratssitzungen vom 5.
 Dezember 2018 und 24. Januar 2019 (22.18.07), in Kraft seit 1. Mai 2019
-(OGS 2019, 16)
+(OGS 2019, 16),
+- Nachtrag vom 24. Oktober 2019 (OGS 2019, 48), Bericht des Regierungsrats zur Gesamtrevision der kantonalen Richtplanung vom 12. August 2019, Kantonratssitzungen vom 12. September und 24. Oktober
+2019 (26.19.01/22.19.07), in Kraft seit 1. September 2020 (OGS 2019, 53
+und OGS 2020, 35)
 Der Nachtrag zum Baugesetz (Dringliche Umsetzung der Richtplanung im
 Bereich von Zonen mit hoher Wohnqualität von kantonalem Interesse sowie von Arbeitsgebieten von kantonalem Interesse) vom 30. April 2009
 (OGS 2009, 21) wurde vom Volk abgelehnt (OGS 2009, 51)
 
-36
+37
 
 710.1
 
@@ -2099,7 +2124,7 @@ aufgehoben
 
 OGS 2015, 7
 
-37
+38
 
 710.1
 
@@ -2327,8 +2352,7 @@ OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
-
-38
+39
 
 710.1
 
@@ -2551,7 +2575,8 @@ OGS 2018, 3
 OGS 2018, 3
 OGS 2018, 3
 OGS 2018, 3
-39
+
+40
 
 710.1
 
@@ -2603,6 +2628,20 @@ OGS 2019, 12
 01.05.2019
 01.05.2019
 
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+
+OGS 2019, 12
+OGS 2019, 12
+OGS 2019, 12
+OGS 2019, 12
+
+24.10.2019
+
+01.09.2020
+
 Art. 28g
 Art. 28h
 Art. 28i
@@ -2615,18 +2654,13 @@ Art. 49 Abs. 4
 Art. 64a
 Art. 64b Abs.
 3a
+Art. 64b Abs. 1
 
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
+geändert
 
-OGS 2019, 12
-OGS 2019, 12
-OGS 2019, 12
-OGS 2019, 12
+OGS 2019, 48
 
-40
+41
 
 710.1
 
@@ -2827,7 +2861,7 @@ aufgehoben
 
 OGS 2015, 7
 
-41
+42
 
 710.1
 
@@ -3055,8 +3089,7 @@ OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
 OGS 2015, 7
-
-42
+43
 
 710.1
 
@@ -3279,7 +3312,8 @@ OGS 2015, 7
 OGS 2011, 25
 OGS 2019, 12
 OGS 2019, 12
-43
+
+44
 
 710.1
 
@@ -3301,6 +3335,7 @@ Art. 62 Abs. 2
 Art. 64a
 Art. 64a
 Art. 64b
+Art. 64b Abs. 1
 Art. 64b Abs.
 3a
 Art. 64c
@@ -3314,6 +3349,7 @@ Art. 66a
 14.04.2011
 24.01.2019
 29.01.2015
+24.10.2019
 24.01.2019
 
 01.06.2017
@@ -3324,6 +3360,7 @@ Art. 66a
 01.06.2011
 01.05.2019
 01.01.2016
+01.09.2020
 01.05.2019
 
 geändert
@@ -3334,6 +3371,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 eingefügt
 
 OGS 2016, 79
@@ -3344,6 +3382,7 @@ OGS 2005, 61
 OGS 2011, 25
 OGS 2019, 12
 OGS 2015, 7
+OGS 2019, 48
 OGS 2019, 12
 
 15.03.2018
@@ -3358,4 +3397,4 @@ eingefügt
 OGS 2018, 3
 OGS 2015, 7
 
-44
+45
