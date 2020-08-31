@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.433.1"
 title: "Verordnung über die Promotion zur Doktorin oder zum Doktor der Medizin, der Zahnmedizin und der Chiropraktischen Medizin an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2015-08-01"
-source: "https://zh.odat.ch/cc/415.433.1-089.html"
+version: "2020-09-01"
+source: "https://zh.odat.ch/cc/415.433.1-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22433"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,9 +60,9 @@ Die Promotion dient dem Nachweis der Fähigkeit der Kandidatin bzw. des Kandidat
 
 <sup>1</sup> Die Dissertation stellt eine selbstständig abgefasste wissenschaftliche Arbeit dar. Sie ist eine Abhandlung, aus der die Befähigung der oder des Doktorierenden erkennbar wird, ein wissenschaftliches Problem aus den human- oder naturwissenschaftlichen Bereichen zu erfassen, selbstständig zu bearbeiten, neue Erkenntnisse zu gewinnen und unter Berücksichtigung der aktuellen Literatur verständlich darzustellen.
 
-<sup>2</sup> Die Dissertation kann aus einer zur Veröffentlichung akzeptierten oder bereits veröffentlichten Originalarbeit bestehen, deren wissenschaftlicher Wert die Anerkennung als Dissertation rechtfertigt.
+<sup>2</sup> Die Dissertation besteht aus einer Monografie oder einer veröffentlichten Originalarbeit, deren wissenschaftlicher Wert die Anerkennung als Dissertation rechtfertigt.[^3]
 
-<sup>3</sup> Bei Mehrautorenwerken hat die Bewerberin oder der Bewerber als Erst- oder Letztautorin bzw. -autor zu erscheinen. Gleichwertige Co-Erstautorenschaften oder Co-Letztautorenschaften werden nur dann akzeptiert, wenn diese in der Publikation explizit deklariert sind. Zudem muss die Bewerberin oder der Bewerber eine strukturierte Zusammenfassung der eigenen wissenschaftlichen Leistung vorlegen. Das Gutachten der Dissertationsleitung muss ebenfalls zur Eigenleistung Stellung beziehen.
+<sup>3</sup> Mehrautorenschaft ist zulässig, wenn die Dissertation aus einer veröffentlichten Originalarbeit gemäss Abs. 2 besteht. Die Bewerberin oder der Bewerber hat als Erst- oder Letztautorin bzw. -autor zu erscheinen. Gleichwertige Co-Erstautorenschaften oder Co-Letztautorenschaften werden nur dann akzeptiert, wenn diese in der Publikation explizit deklariert sind. Zudem muss die Bewerberin oder der Bewerber eine strukturierte Zusammenfassung der eigenen wissenschaftlichen Leistung vorlegen. Das Gutachten der Dissertationsleitung muss ebenfalls zur Eigenleistung Stellung beziehen.[^3]
 
 <sup>4</sup> Die Dissertation ist in deutscher oder englischer Sprache abzufassen. Die Dekanin oder der Dekan kann die Abfassung in einer anderen Sprache bewilligen.
 
@@ -111,9 +111,11 @@ Zwischen der oder dem Doktorierenden, der Dissertationsleitung und gegebenenfall
 
 # 6. Teil: Begutachtung der Dissertation
 
-###### § 13 Dissertationskommission
+###### § 13[^3] Dissertationskommission
 
-Die Fakultät setzt eine ständige Dissertationskommission ein. Diese besteht aus zwei den Vorsitz führenden Fakultätsmitgliedern sowie mindestens einer oder einem Fachbereichsdelegierten.
+<sup>1</sup> Die Fakultät setzt eine ständige Dissertationskommission ein. Diese besteht aus je zwei Delegierten pro Fachbereich. Den Vorsitz führen zwei Fakultätsmitglieder.
+
+<sup>2</sup> Es gelten für die Organisation der Dissertationskommission die für Kommissionen der Fakultät massgebenden Bestimmungen des Organisationsreglements der Medizinischen Fakultät vom 4. Dezember 2018[^4].
 
 ###### § 14 Fachgutachten
 
@@ -123,7 +125,7 @@ Nach Fertigstellung der Dissertation erstellt die Dissertationsleitung das Fachg
 
 <sup>1</sup> Die Dissertation und das Fachgutachten werden bei der Dissertationskommission eingereicht. Die Dissertationskommission prüft die Dissertation und legt, gegebenenfalls auf Vorschlag der Dissertationsleitung, die Zweitgutachterin oder den Zweitgutachter fest.
 
-<sup>2</sup> Die Zweitgutachterin oder der Zweitgutachter ist Mitglied der Fakultät, einer anderen Fakultät der UZH oder einer Fakultät einer anderen Universität und stammt nicht aus der gleichen Klinik bzw. dem gleichen Institut wie die Dissertationsleitung.
+<sup>2</sup> Die Zweitgutachterin bzw. der Zweitgutachter ist Fakultätsmitglied oder Titularprofessorin bzw. Titularprofessor oder Privatdozentin bzw. Privatdozent der Medizinischen Fakultät der Universität Zürich oder Fakultätsmitglied einer anderen Fakultät der Universität Zürich oder einer anderen Universität. Sie bzw. er stammt nicht aus der gleichen Klinik oder dem gleichen Institut wie die Dissertationsleitung.[^3]
 
 <sup>3</sup> Bei der Publikation der Dissertation in einem Journal mit Peer Review kann diese Begutachtung, die der Dissertationskommission in Kopie vorliegen muss, nach Zustimmung der Dissertationskommission als Zweitgutachten anerkannt werden.
 
@@ -175,7 +177,7 @@ Nach Fertigstellung der Dissertation erstellt die Dissertationsleitung das Fachg
 
 ###### § 21 Ehrenpromotion
 
-<sup>1</sup> Die Fakultät kann als Anerkennung für hervorragende Verdienste um ideelle oder praktische Ziele der Medizin, der Zahnmedizin oder der Chiropraktik die Würde einer Doktorin oder eines Doktors der Medizin, einer Doktorin oder eines Doktors der Zahnmedizin oder einer Doktorin oder eines Doktors der Chiropraktischen Medizin ehrenhalber (Doctor medicinae honoris causa, Dr. med. h.c.; Doctor medicinae dentium honoris causa, Dr. med. dent. h. c. oder Doctor medicinae chiropracticae honoris causa, Dr. med. chiro. h.c.) verleihen.
+<sup>1</sup> Die Fakultät kann als Anerkennung für hervorragende Verdienste um ideelle oder praktische Ziele der Medizin, der Zahnmedizin oder der Chiropraktik die Würde einer Doktorin oder eines Doktors der Medizin, einer Doktorin oder eines Doktors der Zahnmedizin oder einer Doktorin oder eines Doktors der Chiropraktischen Medizin ehrenhalber (Doctor medicinae honoris causa, Dr. med. h. c.; Doctor medicinae dentium honoris causa, Dr. med. dent. h. c. oder Doctor medicinae chiropracticae honoris causa, Dr. med. chiro. h. c.) verleihen.
 
 <sup>2</sup> Eine Ehrenpromotion muss von einem Fakultätsmitglied schriftlich bei der Dekanin oder beim Dekan begründet und beantragt werden. Diese oder dieser unterrichtet die Fakultät darüber schriftlich unter möglichster Wahrung der Diskretion.
 
@@ -183,9 +185,15 @@ Nach Fertigstellung der Dissertation erstellt die Dissertationsleitung das Fachg
 
 # 10. Teil: Übergangsbestimmungen
 
-###### § 22 Übergangsbestimmungen
+###### § 22[^3] Übergangsbestimmungen
 
-Diese Promotionsverordnung gilt für alle Doktorierenden, die bereits ein Doktorat in Medizin, Zahnmedizin oder Chiropraktischer Medizin absolvieren oder neu aufnehmen. Die Bestimmungen zur Dissertationsvereinbarung (§ 8 Abs. 3 Ziff. 4 und § 12) gelten für Doktorierende, die das Doktorat in Medizin, Zahnmedizin oder Chiropraktischer Medizin ab Herbstsemester 2015 beginnen.
+<sup>1</sup> Diese Promotionsverordnung gilt für alle Doktorierenden, die bereits ein Doktorat in Medizin, Zahnmedizin oder Chiropraktischer Medizin absolvieren oder neu aufnehmen.
+
+<sup>2</sup> Die Bestimmungen zum Inhalt der Dissertation gemäss § 7 Abs. 2 gelten für Doktorierende, die das Doktorat nach Inkrafttreten dieser Bestimmung neu aufnehmen.
+
+<sup>3</sup> Für Doktorierende, die ihr Doktorat bereits vor Inkrafttreten von § 7 Abs. 2 aufgenommen haben, gilt in Abweichung zu § 7 Abs. 2, dass die Dissertation zusätzlich aus einer zur Veröffentlichung akzeptierten Originalarbeit bestehen kann, deren wissenschaftlicher Wert die Anerkennung als Dissertation rechtfertigt.
 
 [^1]: OS 70, 189; Begründung siehe ABl 2015-04-24.
 [^2]: Inkrafttreten: 1. August 2015.
+[^3]: Fassung gemäss URB vom 25. Mai 2020 (OS 75, 400; ABl 2020-06-12). In Kraft seit 1. September 2020.
+[^4]: LS 415.431.
