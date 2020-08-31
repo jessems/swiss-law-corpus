@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "413.323.1"
-title: "Règlement concernant l’organisation et la formation à l'Ecole supérieure d'informatique de gestion (ESIG)"
+title: "Règlement concernant l’organisation et la formation à l’Ecole supérieure d'informatique de gestion (ESIG)"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/189284/fr"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/213796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8609"
 format: "pdf"
 ---
@@ -12,19 +12,19 @@ format: "pdf"
 413.323.1
 
 Règlement
-concernant l’organisation et la formation à l'Ecole supérieure
+concernant l’organisation et la formation à l’Ecole supérieure
 d'informatique de gestion (ESIG)
-du 13 mars 2013
+du 7 septembre 2020
 
-Le Département de la Formation, de la Culture et des Sports,
-vu l'ordonnance fédérale du 11 mars 2005 concernant les conditions
+Le Département de la formation, de la culture et des sports,
+vu l'ordonnance du DEFR du 11 septembre 2017 concernant les conditions
 minimales de reconnaissance des filières de formation et des études
-postdiplômes des écoles supérieures1),
-vu l'article premier, alinéa 4, de l'arrêté du Parlement du 23 janvier 2002
-portant création de l'Ecole supérieure jurassienne d'informatique de
-gestion2),
-vu l'article 90, alinéa 4, de la loi du 1er octobre 2008 sur l'enseignement et la
-formation des niveaux secondaire II et tertiaire et sur la formation continue3),
+postdiplômes des écoles supérieures (OCM ES)1),
+vu l'article premier, alinéa 4, de l'arrêté du Parlement du 23 janvier 2002 portant
+création de l'Ecole supérieure jurassienne d'informatique de gestion2),
+vu les articles 40, alinéa 2, et 90, alinéa 4, de la loi du 1 er octobre 2008 sur
+l'enseignement et la formation des niveaux secondaire II et tertiaire et sur la
+formation continue3),
 arrête :
 
 SECTION 1 : Dispositions générales
@@ -33,8 +33,8 @@ Buts
 Article premier 1 L’Ecole supérieure d'informatique de gestion (dénommée
 ci-après : "l'Ecole") a pour but de dispenser l’enseignement théorique et
 pratique nécessaire à l’exercice des professions de l’informatique de gestion
-de niveau supérieur. Elle entretient des relations étroites avec
-l'environnement économique concerné.
+de niveau supérieur. Elle entretient des relations étroites avec l'environnement
+économique concerné.
 2 L’Ecole favorise la formation continue et le perfectionnement.
 3
 
@@ -50,78 +50,70 @@ Organes
 Art. 3 Les organes de l'Ecole sont :
 a) la direction de la division commerciale;
 b) la conférence des maîtres;
-
+c) la délégation des classes;
 1
 
 413.323.1
-c) la délégation des classes;
 d) la commission d'experts;
 e) la commission de la division commerciale.
 Réglementation
 interne
 
 Art. 4 1 Les tâches des organes de l’Ecole sont précisées dans le règlement
-interne de l’Ecole validé par le Centre jurassien d'enseignement et de
-formation (CEJEF).
-2 La direction de la division peut, dans le cadre fixé par le présent règlement
+interne de l’Ecole validé par le Service de la formation postobligatoire.
+2 La direction de la division peut, dans le cadre fixé par le présent règlement,
 
-et le règlement interne de l'Ecole, adopter des directives concernant
-l'organisation et le fonctionnement de l'Ecole ou précisant le déroulement
-des différentes étapes de la formation.
-SECTION 2 : Etudes à l’Ecole supérieure d'informatique de gestion
+adopter des directives, validées par le Service de la formation postobligatoire,
+précisant le déroulement des différentes étapes de la formation et les
+modalités de celle-ci.
+SECTION 2 : Études
 Formations
 
 Art. 5 1 L’Ecole comprend une voie de formation à plein temps sur deux ans
 ou à temps partiel sur quatre ans.
-2 Elle peut, avec l’accord du Département de la Formation, de la Culture et
+2 Elle peut, avec l’accord du Département de la formation, de la culture et des
 
-des Sports, exploiter en parallèle une filière en emploi, ouvrir des cours à
-option et postgrades ou des formations en rapport avec les nouvelles
-technologies de l’information et de la communication.
+sports, exploiter en parallèle une filière en emploi, ouvrir des cours à option et
+postgrades ou des formations en rapport avec les nouvelles technologies de
+l’information et de la communication.
 3 La formation est organisée en modules qui contiennent plusieurs branches.
 4 Les modules sont validés par l'octroi de crédits.
 5 La direction de la division est compétente pour définir les aménagements
 
 organisationnels et les équivalences liés à la formation à temps partiel ou en
 emploi.
-Accès aux
-études
+Destinataires
 
-Article 6 Les cours s'adressent aux personnes disposant d'une bonne
-formation de base, désireuses d'acquérir des compétences en informatique
-de gestion en vue d'assumer des tâches à responsabilités dans l'économie
-et l'administration.
+Art. 6 Les cours s'adressent aux personnes disposant d’une formation de
+base correspondant à la filière visée et mentionnée dans le plan d’étude cadre
+fédéral, désireuses d'acquérir des compétences en informatique de gestion en
+vue d'assumer des tâches à responsabilités dans l'économie et
+l'administration.
 
-Etapes et plan
+Étapes et plan
 de la formation
 
 Art. 7 1 La formation d'informaticien de gestion diplômé ES comprend les
 étapes suivantes :
-a) les cours de la 1ère année;
-b) les ateliers de pratique de la 1ère année;
-c) les cours de la 2ème année;
-d) les ateliers de pratique de la 2ème année;
-e) le stage en entreprise;
-f) le travail de diplôme.
+a) les cours de modules théoriques;
+b) les cours de pratique associée et les modules de pratique;
+c) le stage en entreprise;
+d) le travail de diplôme.
+
 2
 
 413.323.1
+2 Le
 
-2
-
-Le plan de formation, la grille horaire et l'organisation des stages en
-entreprise sont définis par la direction de la division sur la base du plan
-d'étude cadre fédéral.
-Evaluation des
-travaux des
-étudiants
+plan de formation, la grille horaire et l'organisation des stages en
+entreprise sont définis par la direction de la division sur la base du plan d'étude
+cadre fédéral.
+Évaluations
 
 Art. 8 1 Les travaux personnels des étudiants, les travaux écrits et oraux des
-branches ainsi que les moyennes sont évalués et exprimés au moyen de
-notes chiffrées s'échelonnant de 1 à 6, 6 étant la meilleure note et 1 la plus
-mauvaise.
+branches ainsi que les moyennes sont évalués et exprimés au moyen de notes
+chiffrées s'échelonnant de 1 à 6, 6 étant la meilleure note et 1 la plus mauvaise.
 2 Les notes sont arrondies au dixième et à une décimale.
-3 Les critères définis pour l'acquisition des crédits sont fixés à l’article 11.
 
 Branches sans
 note
@@ -129,397 +121,274 @@ note
 Art. 9 Pour les branches sans note, l'étudiant doit obtenir l'attestation qu'il a
 répondu aux exigences définies dans un cahier des charges initial.
 
-Modules
-a) Mode de
-calcul
+Notes de
+branche
 
-Art. 10 1 Les notes de branche sont la moyenne arithmétique simple des
-notes obtenues aux travaux et évaluations des connaissances effectués
-dans les branches du module.
-2 Les notes de branche pondérées résultent de la multiplication de la note
+Art. 10 1 Les notes de branche sont la moyenne arithmétique des notes
+obtenues aux travaux et évaluations des connaissances effectués dans les
+branches du module.
+2 Les notes de branche pondérées résultent de la multiplication de la note de
 
-de branche avec le facteur de pondération de la branche.
-3 L'acquisition d'un module, respectivement des crédits correspondants, est
+branche avec le facteur de pondération de la branche.
+Épreuve de
+module
 
-déterminée sur la base de deux éléments, à savoir la moyenne des notes de
-branche pondérées et le taux de fréquentation des cours.
-b) Détermination
-des crédits
+Art. 11 1 Une épreuve de module évalue l’ensemble des compétences d’un
+module.
+2 L’étudiant accède à l’épreuve de module lorsque :
 
-Art. 11 L'acquisition des crédits est établie selon le mode de calcul et les
-conditions ci-dessous :
-a) la moyenne des notes de branche du module doit être égale ou
-supérieure à 4;
-b) toutes les attestations des branches sans note du module ont été
-acquises;
-c) aucune note de branche du module n'est inférieure à 3;
-d) le taux de fréquentation pour chaque branche est de 80 % au minimum.
+a) la moyenne minimale requise des notes de branche est obtenue; celle-ci
+ne peut pas être inférieure à 3;
+b) le taux minimal requis de fréquentation d’un module est atteint; celui-ci ne
+peut pas être inférieur à 80 %.
+3 Dans les limites fixées aux lettres a et b, la moyenne minimale des notes de
+
+branche d’un module et le taux minimal de fréquentation sont définis dans les
+directives de l’Ecole.
+Note de module
+
+Art. 12 1 La note de module est obtenue par la moyenne pondérée de la note
+de l’épreuve de module et de la moyenne des notes de branche.
+2 La pondération mentionnée à l’alinéa 1 est d’au moins 50 % pour la note de
+
+l’épreuve de module.
+3 Dans les limites fixées aux alinéas 1 et 2, la pondération est définie dans les
+
+directives de l’Ecole.
 
 3
 
 413.323.1
 
+Acquisition des
+crédits
+
+Art. 13 L'acquisition des crédits est établie selon le mode de calcul et les
+conditions ci-dessous :
+a) la note de module doit être égale ou supérieure à 4;
+b) toutes les attestations des branches sans note du module ont été acquises.
 SECTION 3 : Conditions d’admission
+
 Admission
 définitive
 
-Art. 12 Les titulaires d'une maturité professionnelle commerciale ou
-technique, d'une maturité gymnasiale avec option spécifique ou
-complémentaire "économie et droit" font l'objet d'une admission définitive.
+Art. 14 1 Les titulaires d’un certificat fédéral de capacité des domaines de
+l’informatique ou de l’économie, d’un certificat de maturité ou d’un diplôme de
+commerce reconnu par la Confédération sont admis définitivement à l’Ecole,
+dans la limite des places disponibles, lorsque les formalités d’inscription
+suivantes sont réalisées :
+a) la finance d’inscription est payée;
+b) le délai d’inscription est respectée;
+c) un dossier de postulation détaillé est produit.
 
 Admission
 provisoire
 
-Art. 13 Les titulaires d'un certificat fédéral de capacité obtenu après un
-apprentissage de trois ans au moins, d'un certificat d'une école de
-commerce, d'une maturité différente de celles citées à l'article 12 ou d'un
-autre titre jugé équivalent par la direction de la division sont admis
-provisoirement à l'Ecole.
+Art. 15 1 Les titulaires d'un certificat fédéral de capacité hors des domaines de
+l’informatique ou de l’économie, obtenu après une formation certifiante de trois
+ans au moins, sont admis provisoirement à l'Ecole.
+2 Les titulaires d'un autre titre jugé équivalent par la direction de la division sont
 
-Titulaires de
-diplômes dans
-une langue
-étrangère
+admis provisoirement à l'Ecole.
+3 L’admission provisoire n’intervient qu’après un entretien avec la direction de
 
-Art. 14 Lorsque le candidat est titulaire d'un titre donnant accès à l'Ecole,
-avec admission définitive ou provisoire, obtenu dans une langue étrangère,
-il passe dans tous les cas un examen de français.
+l’Ecole.
+4 Sont admis définitivement les étudiants qui, à l’issue du premier semestre,
 
-Conditions
-d'admission
-définitive
+obtiennent aux branches probatoires :
+ une moyenne générale d’au moins 4;
+ pas plus d’une note inférieure à 4;
+ aucune note inférieure à 3.
+Les branches probatoires sont définies dans les directives de l’Ecole.
+Si les conditions de l’alinéa 4 ne sont pas réunies au terme du premier
+semestre, la formation ne peut être poursuivie.
+5
 
-Art. 15 1 Pour les étudiants admis provisoirement, l'admission définitive est
-déterminée sur la base des résultats au terme du 1 er semestre sur les
-branches suivantes :
-a) comptabilité;
-b) mathématiques;
-c) français et communication;
-d) anglais et communication.
-2
+6 Les lettres a à c de l’article 14 sont applicables pour le surplus.
 
-L'admission définitive est acquise lorsque le candidat a obtenu une
-moyenne générale aux quatre branches précitées d'au moins 4, pas plus
-d'une note inférieure à 4 et aucune note inférieure à 3.
-3 L'admission définitive est la condition pour la poursuite de la formation.
+Titre étranger
 
-SECTION 4 : Promotion en 2ème année
-Branches et
-modules de
-promotion
-
-Art. 16 Le suivi des branches, les résultats obtenus aux travaux écrits ou
-oraux ainsi que lors des travaux pratiques déterminent l'acquisition des
-crédits. Les modules regroupant les branches enseignées durant la 1 ère
-année qui entrent en considération pour la promotion sont les suivants :
-
-
-
-
-
-architectures matérielle et logicielle;
-gestion de données;
-bases de la programmation;
-projets informatiques;
-
+Art. 16 1 Les titulaires d’un titre étranger reconnu par la Confédération comme
+équivalent aux titres mentionnés aux articles 12 et 13 peuvent déposer un
+dossier de candidature sur lequel la direction de l’Ecole se prononcera.
 4
 
 413.323.1
-
-
-
-
 
-comptabilité financière;
-mathématiques;
-communication;
-branches instrumentales.
+2 Les lettres a à c de l’article 14 sont applicables pour le surplus.
 
-Organisation et
-déroulement
+Cours de mise à
+niveau
 
-Art. 17 Au terme de la 1ère année de formation, la récapitulation des crédits
-est établie sur la base des conditions décrites à l'article 11. La promotion ou
-les mesures de remédiation sont décidées par la direction de la division sur
-proposition du collège des maîtres.
+Art. 17 1 Des cours de mise à niveau peuvent être proposés chaque année
+aux étudiants.
+2 L’organisation des cours de mise à niveau est décrite dans les directives de
 
-Validité des
-crédits
-
-Art. 18 La durée de validité des crédits pour la promotion en 2ème année est
-de deux ans.
-
+l’Ecole.
+SECTION 4 : Promotion
 Promotion
-a) Conditions
+annuelle
 
-Art. 19 Pour la promotion en 2ème année, l'étudiant doit obtenir 10 crédits au
-minimum.
+Art. 18 Un étudiant doit obtenir 10 crédits au minimum sur les 12 crédits
+disponibles pour être promu en fin d’année scolaire.
 
-b) Crédits non
-acquis
+Remédiation
 
-Art. 20 1 L'étudiant qui n'obtient pas le nombre de crédits nécessaires pour
-la promotion peut passer une remédiation dans les branches dont la
-moyenne se situe entre 3,0 et 3,9.
-2 Pour les branches dont la moyenne est inférieure à 3,0, l'étudiant doit
+Art. 19 1 L’étudiant qui n’obtient pas le nombre de crédits nécessaires peut
+passer une remédiation dans les modules pour lesquels il obtient la note
+minimale requise. Celle-ci est définie dans les directives de l’Ecole. Elle ne peut
+toutefois pas être inférieure à 3.5.
+2 La remédiation consiste en une nouvelle épreuve de module organisée avant
 
-répéter la branche, suivre à nouveau la totalité de l'enseignement de celleci et effectuer les évaluations concernées.
-3 Les notes nouvellement acquises remplacent les anciennes.
+le début de l’année scolaire suivante. Elle concerne un nombre restreint de
+crédits, défini dans les directives de l’Ecole. Elle permet d’obtenir la note de 4
+au module.
+3 La remédiation ne peut être passée qu'une seule fois par module. La répétition
 
-c) Remédiation
+du module au sens de l’article 20 ne donne plus droit à la remédiation.
+Répétition d’un
+module
 
-Art. 21 1 La remédiation consiste en un examen écrit ou oral.
-2 Elle peut avoir lieu pour trois branches au plus et concerner deux modules
+Art. 20 1 Pour les modules dont la note de module ne permet pas la
+remédiation, l’étudiant doit répéter le module.
+2 La répétition du module consiste à suivre à nouveau les branches du module
 
-au maximum.
-3 La remédiation ne peut être passée qu'une seule fois par branche. La
+concerné. L’étudiant est dispensé de répéter celles dont la note semestrielle
+est supérieure ou égale à 5.0.
+3 À la suite de la répétition d’un module, l'épreuve du module doit être passée
 
-répétition de la branche ne donne plus droit à la remédiation.
+à nouveau. Les notes nouvellement acquises remplacent les anciennes.
+Promotion au
+stage et au
+travail de
+diplôme
+
+Art. 21 1 L’étudiant doit être promu à l’issue de la deuxième année pour pouvoir
+accéder au stage et au travail de diplôme.
+2 L’étudiant qui pourra obtenir les crédits minimaux après la remédiation au sens
+
+de l’article 19 peut accéder au stage et au travail de diplôme.
 
 5
 
 413.323.1
+3 Les crédits des modules transversaux doivent être acquis.
 
-SECTION 5 : Validation des modules de la 2ème année en vue du stage
-en entreprise
-Branches et
-modules de
-diplôme
+Durée de validité
+des crédits
 
-Art. 22 Le suivi des branches, les résultats obtenus aux travaux écrits ou
-oraux ainsi que lors des travaux pratiques déterminent l'acquisition des
-crédits. Les modules regroupant les branches enseignées durant la 2ème
-année qui entrent en considération pour la validation de la formation sont les
-suivants :
-
-
-
-
-
-
-
-
-
-
-
-systèmes et réseaux;
-systèmes de gestion de bases de données;
-approche objet;
-génie logiciel;
-développements web;
-organisation de l'entreprise;
-gestion d'entreprise;
-économie d'entreprise;
-gestion opérationnelle;
-spécialisations.
-
-Organisation et
-déroulement
-
-Art. 23 Au terme de la 2ème année de formation, la récapitulation des crédits
-est établie sur la base des conditions décrites à l'article 11. La direction de
-la division, sur proposition du collège des maîtres, décide si l'étudiant est
-autorisé à commencer le stage ou s'il doit suivre des mesures de
-remédiation.
-
-Validité des
-crédits
-
-Art. 24 La durée de validité des crédits en vue du départ en stage est de
-deux ans.
-
-Départ en stage
-et travail de
-diplôme
-a) Conditions
-
-Art. 25 Pour pouvoir réaliser le stage en entreprise et débuter son travail de
-diplôme, l'étudiant doit obtenir 10 crédits au minimum.
-
-b) Crédits non
-acquis
-
-Art. 26 Les articles 20 et 21 s'appliquent par analogie lorsque l'étudiant
-n'obtient pas le nombre de crédits nécessaires.
-SECTION 6 : Stage, travail de diplôme et obtention du diplôme
+Art. 22 La durée de validité des crédits est de deux ans à partir de la date de
+leur obtention.
+SECTION 5 : Stage, travail de diplôme et obtention du diplôme
 
 Obtention du
 diplôme
 
-Art. 27 1 Les conditions pour l'obtention du diplôme sont :
+Art. 23 1 Les conditions pour l'obtention du diplôme sont :
 a) obtenir la validation du stage en entreprise;
-
-6
-
-413.323.1
 b) obtenir au minimum la note 4 au travail de diplôme.
-2 La vérification de ces conditions est effectuée au cours de l'examen final.
+2 La vérification de ces conditions est effectuée au terme de la procédure de
 
+qualification.
 Stage en
 entreprise
 
-Art. 28 1 Le stage en entreprise, d'une durée minimale de neuf semaines, a
-pour but de mettre en pratique les connaissances et compétences acquises
-par l'étudiant.
-2 L'organisation et le suivi du stage sont du ressort de l'Ecole, qui collabore
+Art. 24 1 Le stage en entreprise, d'une durée minimale de neuf semaines, a
+pour but de mettre en pratique les connaissances et compétences acquises par
+l'étudiant.
+2 L'organisation et le suivi du stage sont du ressort de l'Ecole, qui collabore à
 
-à cette fin avec un répondant désigné par l'entreprise.
-3 La
+cette fin avec un répondant désigné par l'entreprise.
+3
 
-validation du stage s'appuie sur le rapport de suivi de stage établi
+La validation du stage s'appuie sur le rapport de suivi de stage établi
 conjointement par les répondants de l'Ecole et de l'entreprise, sur le bilan de
 stage rédigé par l'étudiant, ainsi que sur la présentation de ce bilan par
-l'étudiant au cours de l'examen final.
+l'étudiant au cours de la soutenance du travail de diplôme.
 4 L'étudiant qui n'obtient pas la validation du stage doit refaire un stage dans
 
 les deux ans.
 Travail de
 diplôme
 
-Art. 29 1 Le travail de diplôme permet de contrôler si, dans un cadre défini
-et dans un laps de temps limité, l'étudiant est capable de mener à chef un
-projet ou une étude d'une manière claire, rationnelle et conforme aux
-besoins de la pratique.
-2 Il est en principe réalisé durant le stage en entreprise. Le sujet du travail,
+Art. 25 1 Le travail de diplôme permet de contrôler si, dans un cadre défini et
+dans un laps de temps limité, l'étudiant est capable de mener à chef un projet
+ou une étude d'une manière claire, rationnelle et conforme aux besoins de la
+pratique.
+2 Il est en principe réalisé durant le stage en entreprise. Le sujet du travail doit
 
-proposé par l'étudiant, doit être validé par l'Ecole. La réalisation d’un travail
-de diplôme qui n'est pas en relation directe avec l’entreprise peut être
+être validé par l'Ecole après discussion avec l’entreprise. La réalisation d’un
+travail de diplôme qui n'est pas en relation directe avec l’entreprise peut être
 autorisée.
-3 Le travail de diplôme est examiné par deux experts, dont l'un externe à
+3 Le travail de diplôme est examiné par deux experts, dont l’un externe à l’Ecole.
 
-l'Ecole. Ceux-ci sont désignés par la direction de la division.
-4 La note finale du travail de diplôme est calculée sur la base de l'évaluation
+Ceux-ci sont désignés par la direction de la division.
 
-du dossier remis par l'étudiant et de l'évaluation de la défense orale du
-travail.
-Examen final
+6
 
-Art. 30 1 L'examen final permet de contrôler si l'étudiant a acquis les
-connaissances nécessaires à la pratique de la profession, ainsi que les
-compétences pour conduire un projet concret dans le domaine de
-l'informatique de gestion.
-2 Au cours de l'examen final, l'étudiant présente le bilan de son stage et
+413.323.1
+4 La soutenance du travail de diplôme est organisée par l'Ecole. Elle est menée
 
-procède à la défense orale de son travail de diplôme.
+par les deux experts ayant examiné le travail de diplôme.
+5 La note finale du travail de diplôme est calculée sur la base de l'évaluation du
+
+dossier remis par l'étudiant et de l'évaluation de la soutenance orale du travail.
+6 Les modalités du travail de diplôme et le déroulement de la soutenance sont
+
+définies dans les directives de l’Ecole.
+7 A moins qu'elle ne soit dûment justifiée, en particulier par un certificat médical
+
+en cas de maladie ou d'accident, l'absence à la soutenance est assimilée à un
+échec.
+Fraude
+
+Art. 26 Toute fraude ou tentative de fraude lors de la procédure de qualification
+entraîne l'exclusion immédiate du candidat. Ce dernier est réputé avoir échoué.
+
+Échec au travail
+de diplôme
+
+Art. 27 1 Si la note obtenue au travail de diplôme est inférieure à 4, les experts
+décident si le travail peut faire l'objet d'une remédiation ou si un nouveau travail
+doit être réalisé.
+2 Les modalités de remédiation ou de répétition sont définies dans les directives
+
+de l’Ecole.
+3 Le travail de diplôme ne peut être répété qu'une seule fois.
+
+SECTION 6 : Voies de droit, dispositions transitoires et finales
+Voies de droit
+
+Art. 28 Les décisions prises en vertu du présent règlement sont sujettes à
+opposition et à recours conformément aux dispositions du Code de procédure
+administrative4).
+
+Abrogation
+
+Art. 29 Le règlement du 13 mars 2013 concernant l'organisation et la formation
+à l'Ecole supérieure jurassienne d'informatique de gestion (ESIG) est abrogé.
 
 7
 
 413.323.1
 
-3 L'examen final est organisé par l'Ecole. Il est mené par deux experts au
-
-moins, dont l'un externe à l'Ecole.
-Participation à
-l'examen final
-
-Art. 31 1 L'examen final doit avoir lieu dans un délai de 12 mois à compter
-de l'obtention des crédits autorisant le départ en stage.
-2 A
-
-moins qu'elle ne soit dûment justifiée, en particulier par un certificat
-médical en cas de maladie ou d'accident, l'absence à l'examen est assimilée
-à un échec.
-Fraude
-
-Art. 32 Toute fraude ou tentative de fraude lors de la procédure de
-qualification entraîne l'exclusion immédiate du candidat. Ce dernier est
-réputé avoir échoué.
-
-Echec au travail
-de diplôme
-
-Art. 33 1 Si la note obtenue au travail de diplôme est inférieure à 4, les
-experts décident si le travail peut faire l'objet d'une remédiation ou si un
-nouveau travail doit être réalisé.
-2 En cas de réalisation d'un nouveau travail, une nouvelle période est fixée
-
-d'un commun accord entre la direction de la division et l'étudiant. La
-présentation du nouveau travail doit intervenir dans un délai de deux ans à
-partir de l'examen final.
-3 Le travail de diplôme ne peut être répété qu'une seule fois.
-
-SECTION 6BIS5) : Dispositions particulières relatives aux ateliers de
-pratique, aux évaluations et à l’acquisition des crédits
-pour l’année scolaire 2019-2020
-Ateliers de
-pratique
-
-Art. 33a5) Les ateliers de pratique partiellement organisés, reportés ou
-annulés peuvent faire l’objet d’une autre forme d’enseignement.
-
-Evaluation
-durant
-l’enseignement à
-distance
-
-Art. 33b5) Les évaluations réalisées durant la période de l’enseignement à
-distance ne sont prises en compte que si elles améliorent la moyenne des
-notes de branche des étudiants.
-
-Crédits non
-acquis
-
-Art. 33c5) En dérogation à l’article 20, alinéas 1 et 2, l’étudiant qui n’obtient
-pas le nombre de crédits nécessaires pour la promotion peut passer une
-remédiation dans les branches dont la moyenne est insuffisante.
-
-8
-
-413.323.1
-
-SECTION 7 : Voies de droit, dispositions transitoires et finales
-
-Voies de droit
-
-Art. 34 Les décisions prises en vertu du présent règlement sont sujettes à
-opposition et à recours conformément aux dispositions du Code de
-procédure administrative4).
-
-Dispositions
-transitoires
-
-Art. 35 1 Les évaluations et acquis obtenus par les étudiants avant l'entrée
-en vigueur du présent règlement font l'objet d'une reconnaissance
-d'équivalence par la direction de la division. Pour la suite de leur formation,
-le nouveau règlement est appliqué.
-2
-
-Des décisions portant sur les équivalences sont prises en cas de
-changement du plan de formation.
-3 L'ancien droit est applicable aux étudiants qui passeront l'examen final en
-
-automne 2013 et, le cas échéant, également en cas de répétition de
-l'examen.
-Abrogation
-
-Art. 36 Le règlement du 23 février 2004 concernant l'organisation et la
-formation à l'Ecole supérieure jurassienne d'informatique de gestion (ESIG)
-est abrogé.
-
 Entrée en
 vigueur
 
-Art. 37 Le présent règlement prend effet le 1er septembre 2012.
-Delémont, le 13 mars 2013
+Art. 30 Le présent règlement prend effet le 1er septembre 2020.
+
+Delémont, le 7 septembre 2020
 
 DEPARTEMENT DE LA FORMATION,
 DE LA CULTURE ET DES SPORTS
-La Ministre : Elisabeth Baume-Schneider
-
-9
-
-413.323.1
+Le ministre : Martial Courtet
 
 1)
-2)
-3)
-4)
-5)
 
 RS 412.101.61
 RSJU 413.323
-RSJU 412.11
-RSJU 175.1
-Introduit(e) par le ch. I du règlement du 28 mai 2020, en vigueur depuis le 1 er avril 2020
+3) RSJU 412.11
+4) RSJU 175.1
+2)
 
-10
+8
