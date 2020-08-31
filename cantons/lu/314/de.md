@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/314/versions/3452/show_as_json"
+version: "2020-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/314/versions/3906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Ordnungsbussenverordnung
 
 (KOBV)
 
-vom 26.11.2019 (Stand 01.01.2020)
+vom 26.11.2019 (Stand 01.09.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -45,7 +45,16 @@ beschliesst:
 
 <sup>1</sup> Bei den Quittungs- und Bedenkfristformularen, die für die Erhebung der Ordnungsbussen verwendet werden, sind die bundesrechtlichen Vorgaben einzuhalten.
 
-<sup>2</sup> Eine Kopie des Quittungs- oder des Bedenkfristformulares dient als Beleg für die Ordnungsbussenabrechnung.
+<sup>2</sup> Die Quittungs- und Bedenkfristformulare dienen auch als Belege für die Ordnungsbussenabwicklung. \*
+
+<sup>3</sup> Im elektronischen Verfahren wird ein Formular mit einem QR-Code und der Internetadresse ausgehändigt oder hinterlegt, mit dem die betroffene Person Zugang zur Internetplattform der Luzerner Polizei erhält. \*
+
+<sup>4</sup> Auf der Internetplattform kann die betroffene Person insbesondere \*
+
+- a. das Bedenkfristformular einsehen,
+- b. die Bezahlung der Ordnungsbusse abwickeln,
+- c. das Ordnungsbussenverfahren ablehnen,
+- d. andere Einwendungen vorbringen, insbesondere zum Namen und zur Adresse der Person, welche die Widerhandlung als Fahrzeugführer oder -führerin begangen hat (Art. 7 Abs. 4 Ordnungsbussengesetz vom 18. März 2016[^3]).
 
 ###### § 5 Kontrolle
 
@@ -86,8 +95,8 @@ beschliesst:
 
 | Ziffer | Übertretung | Busse in Fr. |
 |---|---|---|
-| 20 | Wauwilermoos: Missachtung des Verbots, die Naturschutzreservatszone vom 1. März bis 31. Oktober ausserhalb des markierten Fusswegs zwischen den Teichen und der Ron zu betreten (§ 6 Abs. 1 Verordnung zum Schutze des Wauwilermooses vom 10. Juli 1970[^3]) | 150 |
-| 21 | Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten, Verkaufen, Kaufen oder Vernichten von nicht mehr als fünf Stück wildwachsenden, in ihrem Bestande bedrohten Pflanzen (§ 1 Verordnung über den Pflanzenschutz vom 26. November 2019[^4]) | 100 |
+| 20 | Wauwilermoos: Missachtung des Verbots, die Naturschutzreservatszone vom 1. März bis 31. Oktober ausserhalb des markierten Fusswegs zwischen den Teichen und der Ron zu betreten (§ 6 Abs. 1 Verordnung zum Schutze des Wauwilermooses vom 10. Juli 1970[^4]) | 150 |
+| 21 | Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten, Verkaufen, Kaufen oder Vernichten von nicht mehr als fünf Stück wildwachsenden, in ihrem Bestande bedrohten Pflanzen (§ 1 Verordnung über den Pflanzenschutz vom 26. November 2019[^5]) | 100 |
 
 # Anhang 3 Ordnungsbussenliste für Widerhandlungen gegen Fischereirecht
 
@@ -97,7 +106,7 @@ beschliesst:
 
 | Ziffer | Übertretung | Busse in Fr. |
 |---|---|---|
-| 30 | Nichtmitführen des erforderlichen Ausweises beim Fischen (§ 20 Abs. 2 Fischereigesetz vom 30. Juni 1997[^5]) | 50 |
+| 30 | Nichtmitführen des erforderlichen Ausweises beim Fischen (§ 20 Abs. 2 Fischereigesetz vom 30. Juni 1997[^6]) | 50 |
 
 # Anhang 4 Ordnungsbussenliste für Widerhandlungen gegen Jagdrecht
 
@@ -107,10 +116,10 @@ beschliesst:
 
 | Ziffer | Übertretung | Busse in Fr. |
 |---|---|---|
-| 40a | Missachtung der Jagdbetriebsvorschriften (§ 10 Abs. 3a Kantonales Jagdgesetz [KJSG] vom 4. Dezember 2017[^6]): führende Hirschkuh wurde fälschlicherweise als Galt- oder Schmaltier angesprochen | 300 |
+| 40a | Missachtung der Jagdbetriebsvorschriften (§ 10 Abs. 3a Kantonales Jagdgesetz [KJSG] vom 4. Dezember 2017[^7]): führende Hirschkuh wurde fälschlicherweise als Galt- oder Schmaltier angesprochen | 300 |
 | 40b | Missachtung der Jagdbetriebsvorschriften (§ 19 Abs. 3a KJSG): Kolbenhirsch wurde fälschlicherweise als gefegt angesprochen und erlegt | 150 |
 | 40c | Missachtung der Jagdbetriebsvorschriften (§ 19 Abs. 3a KJSG): Gämse wurde fälschlicherweise als nicht milchtragend angesprochen und erlegt | 150 |
-| 41 | Rehgeiss wurde fälschlicherweise als Schmalreh angesprochen und erlegt (§ 15 Abs. 1b Kantonale Jagdverordnung [KJSV] vom 23. Januar 2018[^7]) | 150 |
+| 41 | Rehgeiss wurde fälschlicherweise als Schmalreh angesprochen und erlegt (§ 15 Abs. 1b Kantonale Jagdverordnung [KJSV] vom 23. Januar 2018[^8]) | 150 |
 | 42 | Missachtung der Kennzeichnung von Fallen (§ 18 Abs. 4 KJSV) | 200 |
 | 43 | Missachtung der Hundeleinenpflicht vom 1. April bis 31. Juli im Wald und näher als 50 m zum Waldrand (§ 27 Abs. 1 KJSV) | 100 |
 
@@ -122,7 +131,7 @@ beschliesst:
 
 | Ziffer | Übertretung | Busse in Fr. |
 |---|---|---|
-| 50 | Missachtung des Verbotes des Mitführens oder Laufenlassens von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern (§ 2 Verordnung über das Halten von Hunden vom 10. Dezember 1973[^8]) | 100 |
+| 50 | Missachtung des Verbotes des Mitführens oder Laufenlassens von Hunden in Friedhöfen, Badeanstalten, Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen von Schulhausanlagen und Spiel- und Sportfeldern (§ 2 Verordnung über das Halten von Hunden vom 10. Dezember 1973[^9]) | 100 |
 | 51a | Missachtung des Leinenzwangs in öffentlich zugänglichen Lokalen, wie namentlich in Wirtschaften und Verkaufsläden, in Parkanlagen, in öffentlichen Verkehrsmitteln und auf verkehrsreichen Strassen (§ 3 Verordnung über das Halten von Hunden) | 100 |
 | 51b | Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Verordnung über das Halten von Hunden) | 150 |
 
@@ -133,18 +142,25 @@ G 2019-061
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.11.2019 | 01.01.2020 | Erstfassung | G 2019-061 |
+| § 4 Abs. 2 | 17.08.2020 | 01.09.2020 | geändert | G 2020-068 |
+| § 4 Abs. 3 | 17.08.2020 | 01.09.2020 | eingefügt | G 2020-068 |
+| § 4 Abs. 4 | 17.08.2020 | 01.09.2020 | eingefügt | G 2020-068 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.11.2019 | 01.01.2020 | Erlass | Erstfassung | G 2019-061 |
+| 17.08.2020 | 01.09.2020 | § 4 Abs. 2 | geändert | G 2020-068 |
+| 17.08.2020 | 01.09.2020 | § 4 Abs. 3 | eingefügt | G 2020-068 |
+| 17.08.2020 | 01.09.2020 | § 4 Abs. 4 | eingefügt | G 2020-068 |
 
 [^1]: SRL Nr. 300
 [^2]: SR 314.11
-[^3]: SRL Nr. 714b
-[^4]: SRL Nr. 715
-[^5]: SRL Nr. 720
-[^6]: SRL Nr. 725
-[^7]: SRL Nr. 725a
-[^8]: SRL Nr. 849
+[^3]: SR 314.1
+[^4]: SRL Nr. 714b
+[^5]: SRL Nr. 715
+[^6]: SRL Nr. 720
+[^7]: SRL Nr. 725
+[^8]: SRL Nr. 725a
+[^9]: SRL Nr. 849
