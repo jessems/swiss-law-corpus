@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2019-12-31"
-source: "https://www.lexfind.ch/tolv/183052/it"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/245028/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinanza sulla gestione finanziaria cantonale (OGFC)
-del 25 settembre 2012 (stato 31 dicembre 2019)
+del 25 settembre 2012 (stato 1 settembre 2020)
 
 emanata dal Governo il 25 settembre 2012
 visto l'art. 45 cpv. 1 della Costituzione cantonale1),
@@ -44,7 +44,11 @@ a)
 rapporto esplicativo con le proposte del Governo, nonché del Tribunale cantonale e del Tribunale amministrativo a destinazione del Gran Consiglio;
 b)
 prova del rispetto dei valori indicativi finanziari del Gran Consiglio.
-
+3
+Qualora esista un forte riferimento al preventivo o alla presentazione dei conti, con
+il messaggio relativo al preventivo o al conto annuale possono venire riprese anche
+proposte per la creazione o la revisione di atti normativi del Gran Consiglio. Tale
+procedura deve essere approvata in precedenza dal Governo. *
 1)
 
 CSC 110.100
@@ -54,12 +58,6 @@ CSC 110.100
 1
 
 710.110
-3
-
-Qualora esista un forte riferimento al preventivo o alla presentazione dei conti, con
-il messaggio relativo al preventivo o al conto annuale possono venire riprese anche
-proposte per la creazione o la revisione di atti normativi del Gran Consiglio. Tale
-procedura deve essere approvata in precedenza dal Governo. *
 Art. 2a *
 Equilibrio di bilancio a medio termine
 1
@@ -85,8 +83,8 @@ a)
 dei beni amministrativi senza i mutui finanziati dalla Confederazione, ossia
 mutui conformemente alla nuova politica regionale, mutui alla Cooperativa
 grigionese di credito agrario nonché mutui da crediti di investimento forestali;
-b)
-delle azioni nei beni patrimoniali detenute per ragioni di interesse politico.
+b) * delle azioni e delle quote di partecipazione nei beni patrimoniali detenute per
+ragioni di interesse politico.
 Art. 3
 Nuova gestione pubblica
 1
@@ -96,7 +94,7 @@ Il preventivo dei servizi viene allestito secondo le prescrizioni seguenti:
 a)
 le prestazioni vengono strutturate secondo prodotti e gruppi di prodotti e completate con i relativi obiettivi e indicatori;
 b)
-gli obiettivi e gli indicatori concretizzano gli effetti dei gruppi di prodotti sta biliti dal Gran Consiglio e coincidono con le relative prescrizioni essenziali.
+gli obiettivi e gli indicatori concretizzano gli effetti dei gruppi di prodotti stabiliti dal Gran Consiglio e coincidono con le relative prescrizioni essenziali.
 3
 I dipartimenti stipulano periodicamente con i propri servizi degli accordi di prestazioni.
 4
@@ -109,7 +107,7 @@ finanze integrato (PCFI).
 Art. 4
 Crediti individuali
 1
-Quale complemento ai crediti individuali conformemente all'articolo 36 capoverso 2 della legge sulla gestione finanziaria1) vanno tenuti in particolare i seguenti conti quali crediti individuali: *
+Quale complemento ai crediti individuali conformemente all'articolo 36 capoverso 2 della legge sulla gestione finanziaria2) vanno tenuti in particolare i seguenti conti quali crediti individuali: *
 a)
 conti nel quadro di accordi di programma con la Confederazione;
 b)
@@ -118,7 +116,7 @@ tribunali cantonali da un lato e altre rubriche dei conti dall'altro;
 c)
 conti con importi non influenzabili dai servizi;
 d) * conti con importi senza relazione diretta con il mandato di prestazioni dei servizi;
-e) * conti con importi senza base giuridica per l'adempimento di un compito costi tuzionale conformemente all'articolo 33 capoverso 1 della legge sulla gestione
+e) * conti con importi senza base giuridica per l'adempimento di un compito costituzionale conformemente all'articolo 33 capoverso 1 della legge sulla gestione
 finanziaria.
 Art. 5
 Finanziamento per causalità e compenso dei vantaggi
@@ -153,7 +151,7 @@ esse devono essere indicate.
 4
 …*
 
-1)
+2)
 
 CSC 710.100
 
@@ -199,7 +197,7 @@ Art. 10
 Un credito d'impegno deve essere conteggiato immediatamente non appena il progetto è stato realizzato e sono stati definitivamente stabiliti eventuali sussidi di terzi.
 2
 Per lavori conclusivi che possono essere eseguiti o ultimati soltanto in un secondo
-momento, dopo la conclusione dei lavori ordinari può essere costituito un accantonamento adeguato. Eventuali differenze fra le uscite o le entrate successive e l'accanto namento devono essere compensate tramite il conto economico o il conto degli investimenti. Gli accantonamenti non sfruttati devono essere sciolti al più tardi cinque
+momento, dopo la conclusione dei lavori ordinari può essere costituito un accantonamento adeguato. Eventuali differenze fra le uscite o le entrate successive e l'accantonamento devono essere compensate tramite il conto economico o il conto degli investimenti. Gli accantonamenti non sfruttati devono essere sciolti al più tardi cinque
 anni dopo la loro costituzione. *
 
 4
@@ -207,7 +205,7 @@ anni dopo la loro costituzione. *
 710.110
 3
 
-Per il conteggio è responsabile il servizio che si è occupato del progetto. Il diparti mento competente approva il conteggio d'intesa con il Dipartimento delle finanze e
+Per il conteggio è responsabile il servizio che si è occupato del progetto. Il dipartimento competente approva il conteggio d'intesa con il Dipartimento delle finanze e
 dei comuni.
 Art. 11
 Crediti suppletivi
@@ -359,7 +357,7 @@ beni amministrativi devono essere registrati nel conto degli investimenti indipe
 
 La manutenzione edilizia delle strade fino a cinque milioni di franchi per unità se condo il preventivo viene addebitata al conto economico. *
 4
-Se contributi forfetari comprendono una quota d'esercizio e una quota per investi menti ciascuna superiore a un milione di franchi, queste vengono attribuite forfetariamente al conto economico e al conto degli investimenti. Fanno eccezione i contributi forfetari erogati nel quadro di accordi di finanziamento e di accordi di programma con la Confederazione. *
+Se contributi forfetari comprendono una quota d'esercizio e una quota per investimenti ciascuna superiore a un milione di franchi, queste vengono attribuite forfetariamente al conto economico e al conto degli investimenti. Fanno eccezione i contributi forfetari erogati nel quadro di accordi di finanziamento e di accordi di programma con la Confederazione. *
 Art. 22
 Conto dei flussi monetari
 1
@@ -375,8 +373,7 @@ Accantonamenti
 1
 Va costituito un accantonamento se i seguenti presupposti sono soddisfatti cumulativamente:
 a)
-si tratta di un impegno attuale che trova origine in un evento precedente la
-data di chiusura del bilancio;
+si tratta di un impegno attuale che trova origine in un evento precedente la da ta di chiusura del bilancio;
 b)
 il deflusso di mezzi per l'adempimento dell'impegno è probabile;
 c)
@@ -398,7 +395,7 @@ Prefinanziamenti *
 1
 La costituzione di prefinanziamenti (riserve) necessita di una decisione separata del
 Gran Consiglio. Essa va limitata a progetti di grande portata. In caso di progetti già
-approvati, la decisione può essere chiesta con il messaggio sul preventivo o sul con to annuale. In assenza di un progetto approvato, la decisione deve essere chiesta con
+approvati, la decisione può essere chiesta con il messaggio sul preventivo o sul conto annuale. In assenza di un progetto approvato, la decisione deve essere chiesta con
 un messaggio separato. *
 
 8
@@ -421,7 +418,7 @@ la base giuridica si fonda su un diritto superiore che lascia però al Cantone u
 considerevole margine di manovra.
 2
 A impegni e anticipi dei finanziamenti speciali deve essere applicato un tasso
-d'interesse conforme al mercato. Fanno eccezione gli impegni a favore di finanzia menti speciali che vengono finanziati anche con mezzi statali generali. *
+d'interesse conforme al mercato. Fanno eccezione gli impegni a favore di finanziamenti speciali che vengono finanziati anche con mezzi statali generali. *
 3
 Il Governo annulla i finanziamenti speciali, il cui scopo di utilizzo è venuto meno o
 non può più essere perseguito in modo adeguato.
@@ -508,14 +505,12 @@ all'importanza della prestazione per le persone soggette alla tassa e al loro in
 3
 Esse vanno verificate periodicamente sulla base di un calcolo dei costi e adeguate
 allo sviluppo dei costi.
-
+4
+Di regola vengono riscosse tasse forfetarie in base ad aliquote del costo di produzione che si orientano a classi di stipendio. Prestazioni e spese particolari possono
+essere fatturate in aggiunta. Per prestazioni di poco valore non vengono riscosse tasse.
 10
 
 710.110
-4
-
-Di regola vengono riscosse tasse forfetarie in base ad aliquote del costo di produzione che si orientano a classi di stipendio. Prestazioni e spese particolari possono
-essere fatturate in aggiunta. Per prestazioni di poco valore non vengono riscosse tasse.
 Art. 31
 Contabilità analitica
 1
@@ -532,7 +527,7 @@ Compensazioni interne
 1
 Le compensazioni interne sono accrediti e addebiti tra servizi per prestazioni fornite.
 2
-Esse vanno effettuate solo se necessarie per la determinazione causale del preventi vo globale, per la fatturazione nei confronti di terzi, nonché per il conteggio con finanziamenti speciali, con conti speciali e con i tribunali cantonali.
+Esse vanno effettuate solo se necessarie per la determinazione causale del preventivo globale, per la fatturazione nei confronti di terzi, nonché per il conteggio con finanziamenti speciali, con conti speciali e con i tribunali cantonali.
 3
 Esse vanno indicate per quanto possibile tramite forfetarie e orientate ai costi effettivi.
 Art. 33
@@ -551,15 +546,17 @@ assicurazione, la liquidazione di sinistri nonché per la costituzione di accant
 Istituti cantonali, persone giuridiche con partecipazione di maggioranza del Cantone, nonché istituti cofinanziati dal Cantone possono essere assicurati nei contratti
 quadro cantonali.
 
-11
-
-710.110
 5. Sussidi cantonali
 Art. 34
 Garanzie di sussidio e impegni contributivi in sospeso *
 1
 La garanzia di sussidi deve essere subordinata alla concessione del credito. I sussidi garantiti vengono versati solamente nel quadro dei crediti di preventivo approvati. *
+
+11
+
+710.110
 2
+
 Dopo la fine di ogni anno civile i servizi comunicano all'Amministrazione delle finanze lo stato dei sussidi garantiti, versati e ancora in sospeso per singoli progetti di
 terzi. Sono esclusi dall'obbligo di comunicazione: *
 a) * garanzie di sussidio per spese d'esercizio annuali ricorrenti di terzi;
@@ -591,12 +588,9 @@ queste competenze. *
 a) * …
 b) * …
 3
-I servizi sono competenti per il versamento di sussidi garantiti o di sussidi da river sare, nonché di sussidi certi per legge o per contratto quanto a scopo, ammontare,
+I servizi sono competenti per il versamento di sussidi garantiti o di sussidi da riversare, nonché di sussidi certi per legge o per contratto quanto a scopo, ammontare,
 anno in cui vengono versati e beneficiari. *
 
-12
-
-710.110
 6. Competenze
 Art. 37
 Dipartimento delle finanze e dei comuni
@@ -607,8 +601,13 @@ organizzare le finanze e la contabilità ed emanare le necessarie istruzioni;
 b)
 coordinare l'allestimento del preventivo, del piano finanziario continuo e del
 conto annuale.
+
+12
+
+710.110
 2
-Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le tasse di diffida e di incasso, nonché le tasse determi nanti per i rimborsi. Gli interessi di mora ammontano al massimo al sei per cento, le
+
+Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le tasse di diffida e di incasso, nonché le tasse determinanti per i rimborsi. Gli interessi di mora ammontano al massimo al sei per cento, le
 tasse di diffida al massimo a 30 franchi, per domande d'esecuzione al massimo a
 100 franchi e per domande di rigetto dell'opposizione al massimo a 200 franchi. *
 3
@@ -616,10 +615,10 @@ Esso conferisce procure ad avvocati per rappresentare il Cantone in cause di cre
 Art. 38
 Procedura di corapporto
 1
-Nuovi affari, risposte a interventi parlamentari, nonché documentazione di consultazione con notevoli ripercussioni sulla gestione finanziaria del Cantone o dei comu ni, nonché questioni di fondo in merito all'applicazione del diritto cantonale sulla gestione finanziaria vanno trasmessi per esame preliminare al Dipartimento delle finanze e dei comuni prima della decisione. Sono fatti salvi affari nell'ambito dell'esecuzione del preventivo.
+Nuovi affari, risposte a interventi parlamentari, nonché documentazione di consultazione con notevoli ripercussioni sulla gestione finanziaria del Cantone o dei comuni, nonché questioni di fondo in merito all'applicazione del diritto cantonale sulla gestione finanziaria vanno trasmessi per esame preliminare al Dipartimento delle finanze e dei comuni prima della decisione. Sono fatti salvi affari nell'ambito dell'ese cuzione del preventivo.
 2
 Per la procedura di corapporto devono essere di regola concesse al Dipartimento
-delle finanze e dei comuni due settimane, in combinazione con messaggi quattro set timane.
+delle finanze e dei comuni due settimane, in combinazione con messaggi quattro settimane.
 Art. 39
 Dipartimenti
 1
@@ -637,9 +636,6 @@ Accordi di programma con la Confederazione
 1
 Nel loro settore di competenza, i dipartimenti possono approvare modifiche ad accordi di programma in corso con la Confederazione, se queste modifiche sono prevalentemente di natura tecnica e se possono venire attuate nei limiti del preventivo e
 del piano finanziario.
-13
-
-710.110
 Art. 41
 Servizi
 1
@@ -649,17 +645,23 @@ controllano costantemente l'impiego dei crediti, inclusi gli impegni non ancora
 pagati, e sono competenti per il loro rispetto;
 b)
 garantiscono che le loro uscite ed entrate si fondino su una base giuridica sufficiente;
+
+13
+
+710.110
 c)
+d)
+e)
+f)
+g)
+
 garantiscono il rispetto dei principi della gestione finanziaria nell'impiego dei
 propri crediti e dei valori patrimoniali loro affidati;
-d)
 effettuano controlli sugli accantonamenti e sugli impegni eventuali;
-e)
 fanno valere i diritti finanziari nei confronti di terzi;
-f)
 tengono un inventario dei valori patrimoniali importanti;
-g)
 allestiscono e controllano i giustificativi delle fatture per quanto riguarda esattezza materiale e aritmetica.
+
 Art. 42
 Amministrazione di investimenti finanziari e debiti
 1
@@ -678,8 +680,7 @@ può venire decisa in via definitiva dal Gran Consiglio o dal Governo;
 b)
 è prescritta in linea di massima e a seconda dell'entità da atto normativo o sentenza giudiziaria;
 c)
-è indispensabile per l'adempimento efficace di compiti amministrativi prescritti dalla legge e se serve segnatamente all'impiego e all'acquisizione di risorse
-di personale e di materiale necessarie per l'attività amministrativa;
+è indispensabile per l'adempimento efficace di compiti amministrativi prescritti dalla legge e se serve segnatamente all'impiego e all'acquisizione di risorse di personale e di materiale necessarie per l'attività amministrativa;
 d)
 in caso di misure edilizie è necessaria per la manutenzione e senza essenziale
 modifica di destinazione per lo sfruttamento adeguato della sostanza edificata
@@ -692,17 +693,18 @@ un progetto.
 2
 Se nel caso singolo in relazione a un'uscita conformemente al capoverso 1 lettera b
 – lettera e vi è una libertà d'azione relativamente grande ai sensi dell'articolo 4 capoverso 1 della legge sulla gestione finanziaria, l'uscita è considerata liberamente determinabile. *
-
-14
-
-710.110
 Art. 44
 Delega di competenze in materia di uscite
 1
 La competenza in materia di uscite è il diritto di contrarre impegni finanziari nel
 quadro di crediti di preventivo approvati. Essa spetta al Governo nella misura in cui
 per un impegno concreto non venga delegata dai capoversi seguenti, da un atto normativo o, nel caso singolo, da un decreto governativo. *
+
+14
+
+710.110
 2
+
 I dipartimenti decidono impegni una tantum fino a 300 000 franchi per unità e impegni annuali ricorrenti per un periodo di tre anni e oltre fino a 100 000 franchi per
 unità e anno. I dipartimenti possono decidere impegni indispensabili per la protezione contro i danni senza limiti di importo. *
 3
@@ -728,7 +730,7 @@ b)
 l'acquisto di beni, merci e servizi; l'acquisto e la permuta di immobili nei beni
 amministrativi, nonché di servitù;
 c)
-la stipulazione di contratti d'affitto, di locazione, di leasing e di contratti di as sicurazione con effetti sui costi per il Cantone;
+la stipulazione di contratti d'affitto, di locazione, di leasing e di contratti di assicurazione con effetti sui costi per il Cantone;
 d)
 la conduzione di processi e la conclusione di transazioni;
 e)
@@ -745,13 +747,12 @@ Art. 46
 Vendita di beni materiali e locazioni
 1
 Le competenze per la vendita di beni mobili, macchinari e veicoli dei beni amministrativi e la locazione di immobili si conformano all'articolo 44 capoversi 3 e 4.
+2
+La vendita o la locazione deve avvenire a condizioni di mercato.
+
 15
 
 710.110
-2
-
-La vendita o la locazione deve avvenire a condizioni di mercato.
-
 Art. 47
 Rinunce a entrate
 1
@@ -765,7 +766,7 @@ I dipartimenti possono concedere rinunce a entrate fino a 20 000 franchi per uni
 Art. 48
 Ammortamento di crediti
 1
-In caso di riscossione senza successo di un debito, se possibile va ottenuto un atte stato di carenza di beni. Se, sulla base della documentazione disponibile, la riscossione di un debito sembra impossibile, l'importo scoperto può venire ammortizzato
+In caso di riscossione senza successo di un debito, se possibile va ottenuto un attestato di carenza di beni. Se, sulla base della documentazione disponibile, la riscossione di un debito sembra impossibile, l'importo scoperto può venire ammortizzato
 dal punto di vista amministrativo.
 2
 In merito agli ammortamenti dal punto di vista amministrativo decide nel singolo
@@ -783,9 +784,7 @@ I responsabili dei servizi e i loro supplenti hanno diritto di autorizzare delle
 per il loro settore. I dipartimenti possono concedere del tutto o in parte questo diritto
 anche ad altri collaboratori. *
 2
-I direttori dei dipartimenti, i segretari di concetto e il Cancelliere hanno il diritto di
-autorizzare delle uscite per il dipartimento rispettivamente per la Cancelleria dello
-Stato, nonché per tutti i servizi e i settori loro subordinati. *
+I direttori dei dipartimenti, i segretari generali e il Cancelliere hanno il diritto di autorizzare delle uscite per il dipartimento rispettivamente per la Cancelleria dello Sta to, nonché per tutti i servizi e i settori loro subordinati. *
 3
 Chi viene favorito da un'uscita, non ha in questo caso il diritto di autorizzare l'uscita e di impartire istruzioni. Chi approva un'uscita o chi da solo ha ordinato una prestazione, non ha in questo caso il diritto di impartire istruzioni. *
 4
@@ -799,6 +798,7 @@ da una persona avente diritto di autorizzare delle uscite.
 A eccezione dell'articolo 49 capoverso 3, le persone aventi diritto di autorizzare
 delle uscite hanno anche il diritto di impartire istruzioni per il loro settore. D'accordo
 con l'Amministrazione delle finanze, i servizi determinano le altre persone aventi diritto di impartire istruzioni.
+
 16
 
 710.110
@@ -822,7 +822,7 @@ Anticipi e pagamenti parziali
 Non sono ammessi anticipi. Sono fatti salvi anticipi stabiliti contrattualmente e
 usuali per il settore. Il Governo decide in merito a ulteriori eccezioni.
 2
-Pagamenti parziali possono essere effettuati nella misura in cui le prestazioni ven gono fornite e dimostrate. Essi non possono superare gli impegni complessivi prevedibili del Cantone.
+Pagamenti parziali possono essere effettuati nella misura in cui le prestazioni vengono fornite e dimostrate. Essi non possono superare gli impegni complessivi prevedibili del Cantone.
 Art. 52
 Obbligo di conservazione
 1
@@ -1215,6 +1215,7 @@ Decisione
 19.12.2019
 25.02.2020
 25.02.2020
+11.08.2020
 
 20
 
@@ -1254,6 +1255,7 @@ Entrata in vigore
 31.12.2019
 31.12.2019
 31.12.2019
+01.09.2020
 
 Elemento
 Art. 14 cpv. 3
@@ -1291,6 +1293,7 @@ Art. 47 cpv. 1
 Allegato 1
 Art. 2a cpv. 1
 Art. 27 cpv. 1, c)
+Art. 2b cpv. 3, b)
 
 Cambiamento
 modifica
@@ -1326,6 +1329,7 @@ modifica
 modifica
 modifica
 contenuto modificato
+modifica
 modifica
 modifica
 
@@ -1365,6 +1369,7 @@ Rimando AGS
 2019-035
 2020-003
 2020-003
+2020-038
 
 710.110
 
@@ -1376,6 +1381,7 @@ Art. 2 cpv. 3
 Art. 2a
 Art. 2a cpv. 1
 Art. 2b
+Art. 2b cpv. 3, b)
 Art. 4 cpv. 1
 Art. 4 cpv. 1, d)
 Art. 4 cpv. 1, e)
@@ -1430,7 +1436,6 @@ Art. 34 cpv. 2, a)
 Art. 34 cpv. 2, b)
 Art. 34 cpv. 2, b)
 Art. 34 cpv. 2, c)
-Art. 34 cpv. 2, d)
 
 Decisione
 25.09.2012
@@ -1439,6 +1444,7 @@ Decisione
 19.12.2019
 25.02.2020
 19.12.2019
+11.08.2020
 19.12.2019
 19.12.2019
 19.12.2019
@@ -1492,7 +1498,6 @@ Decisione
 15.12.2015
 15.12.2015
 19.12.2019
-15.12.2015
 15.12.2015
 
 Entrata in vigore
@@ -1502,6 +1507,7 @@ Entrata in vigore
 31.12.2019
 31.12.2019
 31.12.2019
+01.09.2020
 31.12.2019
 31.12.2019
 31.12.2019
@@ -1556,7 +1562,6 @@ Entrata in vigore
 01.01.2016
 31.12.2019
 01.01.2016
-01.01.2016
 
 Cambiamento
 prima versione
@@ -1567,6 +1572,7 @@ modifica
 introduzione
 modifica
 modifica
+modifica
 introduzione
 abrogazione
 modifica
@@ -1618,7 +1624,6 @@ modifica
 introduzione
 introduzione
 modifica
-introduzione
 introduzione
 
 Rimando AGS
@@ -1627,6 +1632,7 @@ Rimando AGS
 2019-035
 2020-003
 2019-035
+2020-038
 2019-035
 2019-035
 2019-035
@@ -1681,12 +1687,12 @@ Rimando AGS
 2015-050
 2019-035
 2015-050
-2015-050
 
 21
 
 710.110
 Elemento
+Art. 34 cpv. 2, d)
 Art. 34 cpv. 3
 Art. 34 cpv. 4
 Art. 34 cpv. 4
@@ -1727,6 +1733,7 @@ Allegato 1
 
 Decisione
 15.12.2015
+15.12.2015
 16.12.2014
 15.12.2015
 15.12.2015
@@ -1764,6 +1771,7 @@ Decisione
 
 Entrata in vigore
 01.01.2016
+01.01.2016
 01.01.2015
 01.01.2016
 01.01.2016
@@ -1800,6 +1808,7 @@ Entrata in vigore
 31.12.2019
 
 Cambiamento
+introduzione
 abrogazione
 modifica
 abrogazione
@@ -1837,6 +1846,7 @@ contenuto modificato
 contenuto modificato
 
 Rimando AGS
+2015-050
 2015-050
 2014-039
 2015-050
