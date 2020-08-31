@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200801-it-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° agosto 2020)
+del 26 ottobre 2011 (Stato 1° settembre 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8127,43 +8127,43 @@ lordi
 
 4.70
 3.70
-7.00 *
-0.70 *
-8.00 *
-8.00 *
-0.70 *
-8.00 *
-8.00 *
-0.80 *
-7.00 *
+7.00
+0.70
+8.00
+8.00
+0.70
+8.00
+8.00
+0.80
+7.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.20 *
-1.20 *
+1.20
+1.20
 1.00
-3.20
+3.00 *
 42.00
-0.00
-10.00 *
-14.00
-14.00
+0.25 *
+11.00 *
+13.00 *
+13.00 *
 0.20
-14.00
+13.00 *
 3.00
 0.35
 57.00
-14.00
-23.00 *
+13.00 *
+23.00
 16.00
-22.00 *
+22.00
 19.00
+20.00
 20.00 *
-18.00
-24.55
+24.30 *
 
 Voce di Aliquota di
 tariffa dazio per
@@ -8213,16 +8213,16 @@ lordi
 1104.1993
 
 4.70
-8.00 *
-0.70 *
-7.00 *
-8.00 *
-0.80 *
-7.00 *
-8.00 *
-0.80 *
-8.00 *
-8.00 *
+8.00
+0.70
+7.00
+8.00
+0.80
+7.00
+8.00
+0.80
+8.00
+8.00
 0.00
 0.00
 0.00
@@ -8232,25 +8232,25 @@ lordi
 40.00
 55.00
 51.50
-14.00
-0.00
+13.00 *
+0.20 *
 43.00
-1.00 *
+1.10 *
 0.00
 0.00
-14.00
+13.00 *
 0.00
 0.10
+13.00 *
+13.00 *
+12.00
+23.95 *
 14.00
-14.00
-12.00 *
-23.55 *
-14.00
-20.00 *
-17.00
-19.00 *
 20.00
-20.00 *
+19.00 *
+19.00
+20.35 *
+20.00
 
 Voce di Aliquota di
 tariffa dazio per
@@ -8300,44 +8300,44 @@ lordi
 1104.2220
 
 0.00
-10.00 *
-7.00 *
-8.00 *
-0.80 *
-8.00 *
-8.00 *
-0.80 *
-8.00 *
-7.00 *
-0.80 *
-0.00
-0.00
-0.00
-0.00
-0.00
-14.00
-14.00
-14.00
+11.00 *
 7.00
-14.00
-14.00
-2.50 *
-14.00
-14.00
-14.00
+8.00
+0.80
+8.00
+8.00
+0.80
+8.00
+7.00
+0.80
+0.00
+0.00
+0.00
+0.00
+0.00
+13.00 *
+13.00 *
+13.00 *
+6.50 *
+13.00 *
+13.00 *
+2.75 *
+13.00 *
+13.00 *
+13.00 *
 3.00
 0.00
-14.00
-12.00 *
+13.00 *
+12.00
 11.00
 0.35
-16.00 *
-1.70
 17.00 *
-20.00
+1.70
+18.00 *
+20.30 *
 16.00
-20.00 *
 20.00
+20.30 *
 
 Voce di Aliquota di
 tariffa dazio per
@@ -8387,47 +8387,47 @@ lordi
 1104.2230
 
 3.70
-10.00 *
-7.00 *
-0.80 *
-8.00 *
-7.00 *
-0.80 *
-8.00 *
-8.00 *
-0.70 *
-8.00 *
+11.00 *
+7.00
+0.80
+8.00
+7.00
+0.80
+8.00
+8.00
+0.70
+8.00
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
+12.00
+12.00
 10.00
 0.40
-2.10
-0.00
-14.00
+1.95 *
+1.00 *
+13.00 *
 0.00
 0.00
 7.00
 0.10
-14.00
-12.00 *
+13.00 *
+12.00
 0.35
 1.10
-19.00 *
+19.00
 22.00
-23.00 *
-25.00 *
-0.00
-19.00 *
 23.00
-17.00
+25.50 *
+0.00
+19.00
+22.00 *
+19.00 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 20 lug. 2020, in vigore dal 1° ago. 2020
-(RU 2020 3445).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 17 ago. 2020, in vigore dal 1° set. 2020
+(RU 2020 3595).
 
 61
 
@@ -8499,9 +8499,9 @@ lordi
 62
 
 5.00
-24.55
+24.30 *
 2.70
-10.00 *
+10.00
 1.70
 0.00
 3.70
@@ -8613,8 +8613,8 @@ lordi
 1512.1110
 1512.2910
 
-26.95 *
-22.00
+27.65 *
+21.00 *
 0.00
 0.00
 1.70
@@ -8728,8 +8728,8 @@ lordi
 1512.1911
 1513.1110
 
-20.00 *
-18.00 *
+20.00
+18.00
 8.70
 19.70
 1.70
@@ -8943,7 +8943,7 @@ lordi
 15.00
 0.00
 0.00
-2.00 *
+2.00
 11.70
 8.70
 0.00
@@ -8992,9 +8992,9 @@ lordi
 0.00
 6.00
 0.00
-2.00 *
+2.00
 0.00
-5.00
+6.00 *
 161.40
 11.70
 0.00
@@ -9043,7 +9043,7 @@ lordi
 0.00
 2.70
 0.00
-8.05 *
+8.05
 17.70
 
 Voce di Aliquota di
@@ -9089,8 +9089,8 @@ lordi
 0.00
 0.00
 0.00
-8.05 *
-8.05 *
+8.05
+8.05
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9182,8 +9182,9 @@ dell’O del 18 ott. 2017 (RU 2017 6113), dal n. II dell’O del 31 ott. 2018 (R
 dai n. I delle O dell’UFAG del 13 gen. 2020 (RU 2020 175), del 3 feb. 2020 (RU 2020
 483), del 23 mar. 2020 (RU 2020 1119), dal n. I 1 dell’O COVID-19 agricoltura del
 1° apr. 2020, in vigore dal 2 apr. al 31 dic. 2020 (RU 2020 1141) e dai n. I delle O
-dell’UFAG del 14 apr. 2020, in vigore dal 1° mag. 2020 (RU 2020 1319) e del 15 mag.
-2020, in vigore dal 1° giu. 2020 (RU 2020 1779).
+dell’UFAG del 14 apr. 2020, in vigore dal 1° mag. 2020 (RU 2020 1319), del
+15 mag. 2020 (RU 2020 1779) e del 6 ago. 2020, in vigore dal 1° set. 2020
+(RU 2020 3573).
 
 O sulle importazioni agricole
 
@@ -9362,18 +9363,14 @@ Latte proveniente dalle zone franche
 07.3
 07.4
 07.4.1
-07.5
 
 Latte in polvere
 Latticini diversi
 Burro e altre materie grasse del latte
 Aumento temporaneo del contingente doganale parziale
 per il 2020: dal 1° giugno fino al 31 dicembre
-«Contingente Fontal»
-
-07.6
-
-Altri latticini
+Aumento temporaneo del contingente doganale parziale
+per il 2020: dal 1° settembre fino al 31 dicembre
 
 Volume del contingente doganale
 (tonnellate)
@@ -9386,15 +9383,15 @@ Volume del contingente doganale
 [3]
 (tonnellate)
 
+07.4.2
+
 66
 
 300
 210
 100
 1000
-2624
-[4]
-[5]
+1800
 
 O sulle importazioni agricole
 
@@ -9407,8 +9404,14 @@ Prodotto
 
 [1]
 
+07.5
+
+«Contingente Fontal»
+
+07.6
 08
 
+Altri latticini
 Caseina
 
 916.01
@@ -9417,6 +9420,9 @@ Volume del contingente doganale
 (tonnellate)
 [1]
 
+2624
+[4]
+[5]
 697
 [5]
 

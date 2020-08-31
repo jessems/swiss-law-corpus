@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200801-fr-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er août 2020)
+du 26 octobre 2011 (Etat le 1er septembre 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7873,42 +7873,42 @@ tarifaire douane par
 
 4.70
 3.70
-7.00 *
-0.70 *
-8.00 *
-8.00 *
-0.70 *
-8.00 *
-8.00 *
-0.80 *
-7.00 *
+7.00
+0.70
+8.00
+8.00
+0.70
+8.00
+8.00
+0.80
+7.00
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.20 *
-1.20 *
+1.20
+1.20
 1.00
-3.20
+3.00 *
 42.00
-0.00
-10.00 *
-14.00
-14.00
+0.25 *
+11.00 *
+13.00 *
+13.00 *
 0.20
-14.00
+13.00 *
 3.00
 0.35
 57.00
-14.00
-23.00 *
+13.00 *
+23.00
 16.00
-22.00 *
+22.00
 19.00
+20.00
 20.00 *
-18.00
 
 Numéro Droit de
 tarifaire douane par
@@ -7956,16 +7956,16 @@ tarifaire douane par
 1104.1290
 
 4.70
-8.00 *
-0.70 *
-7.00 *
-8.00 *
-0.80 *
-7.00 *
-8.00 *
-0.80 *
-8.00 *
-8.00 *
+8.00
+0.70
+7.00
+8.00
+0.80
+7.00
+8.00
+0.80
+8.00
+8.00
 0.00
 0.00
 0.00
@@ -7975,24 +7975,24 @@ tarifaire douane par
 40.00
 55.00
 51.50
-14.00
-0.00
+13.00 *
+0.20 *
 43.00
-1.00 *
+1.10 *
 0.00
 0.00
-14.00
+13.00 *
 0.00
 0.10
+13.00 *
+13.00 *
+12.00
+23.95 *
 14.00
-14.00
-12.00 *
-23.55 *
-14.00
-20.00 *
-17.00
-19.00 *
 20.00
+19.00 *
+19.00
+20.35 *
 
 Numéro Droit de
 tarifaire douane par
@@ -8040,43 +8040,43 @@ tarifaire douane par
 1104.1912
 
 0.00
-10.00 *
-7.00 *
-8.00 *
-0.80 *
-8.00 *
-8.00 *
-0.80 *
-8.00 *
-7.00 *
-0.80 *
-0.00
-0.00
-0.00
-0.00
-0.00
-14.00
-14.00
-14.00
+11.00 *
 7.00
-14.00
-14.00
-2.50 *
-14.00
-14.00
-14.00
+8.00
+0.80
+8.00
+8.00
+0.80
+8.00
+7.00
+0.80
+0.00
+0.00
+0.00
+0.00
+0.00
+13.00 *
+13.00 *
+13.00 *
+6.50 *
+13.00 *
+13.00 *
+2.75 *
+13.00 *
+13.00 *
+13.00 *
 3.00
 0.00
-14.00
-12.00 *
+13.00 *
+12.00
 11.00
 0.35
-16.00 *
-1.70
 17.00 *
-20.00
+1.70
+18.00 *
+20.30 *
 16.00
-20.00 *
+20.00
 
 Numéro Droit de
 tarifaire douane par
@@ -8124,46 +8124,46 @@ tarifaire douane par
 1104.1922
 
 3.70
-10.00 *
-7.00 *
-0.80 *
-8.00 *
-7.00 *
-0.80 *
-8.00 *
-8.00 *
-0.70 *
-8.00 *
+11.00 *
+7.00
+0.80
+8.00
+7.00
+0.80
+8.00
+8.00
+0.70
+8.00
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
+12.00
+12.00
 10.00
 0.40
-2.10
-0.00
-14.00
+1.95 *
+1.00 *
+13.00 *
 0.00
 0.00
 7.00
 0.10
-14.00
-12.00 *
+13.00 *
+12.00
 0.35
 1.10
-19.00 *
+19.00
 22.00
-23.00 *
-25.00 *
-0.00
-19.00 *
 23.00
+25.50 *
+0.00
+19.00
+22.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 20 juil. 2020, en vigueur depuis le
-1er août 2020 (RO 2020 3445).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 août 2020, en vigueur depuis le
+1er sept. 2020 (RO 2020 3595).
 
 61
 
@@ -8234,11 +8234,11 @@ tarifaire douane par
 
 62
 
-24.55
+24.30 *
 5.00
-24.55
+24.30 *
 2.70
-10.00 *
+10.00
 1.70
 0.00
 3.70
@@ -8350,9 +8350,9 @@ tarifaire douane par
 1512.1110
 1512.2910
 
-20.00 *
-26.95 *
-22.00
+20.00
+27.65 *
+21.00 *
 0.00
 0.00
 1.70
@@ -8466,9 +8466,9 @@ tarifaire douane par
 1512.1911
 1513.1110
 
+20.30 *
 20.00
-20.00 *
-18.00 *
+18.00
 8.70
 19.70
 1.70
@@ -8582,7 +8582,7 @@ tarifaire douane par
 1512.1991
 1513.1911
 
-17.00
+19.00 *
 0.70
 2.70
 10.70
@@ -8682,7 +8682,7 @@ tarifaire douane par
 15.00
 0.00
 0.00
-2.00 *
+2.00
 11.70
 8.70
 0.00
@@ -8730,9 +8730,9 @@ tarifaire douane par
 0.00
 6.00
 0.00
-2.00 *
+2.00
 0.00
-5.00
+6.00 *
 161.40
 11.70
 0.00
@@ -8780,7 +8780,7 @@ tarifaire douane par
 0.00
 2.70
 0.00
-8.05 *
+8.05
 17.70
 
 Numéro Droit de
@@ -8825,8 +8825,8 @@ tarifaire douane par
 0.00
 0.00
 0.00
-8.05 *
-8.05 *
+8.05
+8.05
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -8918,8 +8918,8 @@ Mise à jour par le ch. I de l’O du 20 mai 2015 (RO 2015 1759), le ch. I al. 1
 l’O du 18 oct. 2017 (RO 2017 6113), le ch. II de l’O du 31 oct. 2018 (RO 2018 4191) et
 le ch. I des O de l’OFAG du 13 janv. 2020 (RO 2020 175), du 3 fév. 2020
 (RO 2020 483), du 23 mars 2020 (RO 2020 1119), le ch. I 1 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 31 déc. 2020 (RO 2020 1141), le ch. I des O
-de l’OFAG du 14 avr. 2020 (RO 2020 1319) et du 15 mai 2020, en vigueur depuis le
-1er juin 2020 (RO 2020 1779).
+de l’OFAG du 14 avr. 2020 (RO 2020 1319), du 15 mai 2020 (RO 2020 1779) et du
+6 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3573).
 
 O sur les importations agricoles
 
@@ -9098,6 +9098,7 @@ Lait provenant des zones franches
 07.3
 07.4
 07.4.1
+
 07.5
 
 Poudre de lait
@@ -9105,6 +9106,9 @@ Divers produits laitiers
 Beurre et autres matières grasses du lait
 Augmentation temporaire du contingent tarifaire
 partiel pour 2020: dès le 1 juin et jusqu’au 31 décembre
+Augmentation temporaire du contingent tarifaire
+partiel pour 2020: dès le 1er septembre et jusqu’au
+31 décembre
 «Contingent de fontal»
 
 07.6
@@ -9113,10 +9117,13 @@ partiel pour 2020: dès le 1 juin et jusqu’au 31 décembre
 Autres produits laitiers
 Caséine
 
+07.4.2
+
 300
 210
 100
 1000
+1800
 2624
 [4]
 [5]
@@ -9130,13 +9137,24 @@ l’importation et l’exportation de produits agricoles transformés; RS 632.11
 0405.2091, 0405.2099, 0405.9090
 [3] En équivalents de lait: 23 360 tonnes par an
 [4] En équivalents de lait: 26 240 tonnes
-[5] Le contingent tarifaire peut être dépassé.
 
 66
 
 O sur les importations agricoles
 
+Numéro du contingent tarifaire
+[1]
+
+Désignation de la marchandise
+[1]
+
 916.01
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+[5] Le contingent tarifaire peut être dépassé.
 
 5. Marché des œufs et des produits à base d’œufs
 Numéro du contingent tarifaire
@@ -9210,8 +9228,6 @@ Numéro du contingent tarifaire
 14
 14.1
 14.1.1
-14.2
-14.2.1
 
 Désignation de la marchandise
 [1]
@@ -9220,11 +9236,6 @@ Pommes de terre et produits à base de pommes de terre,
 dont
 Pommes de terre de semence
 Augmentation temporaire du contingent tarifaire
-partiel pour 2020:
-dès le 1er mars et jusqu’au 31 décembre
-Pommes de terre destinées à la transformation
-Augmentation temporaire du contingent tarifaire
-partiel pour 2020: dès le 1er février et jusqu’au 30 juin
 
 Contingent tarifaire
 (en tonnes)
@@ -9232,9 +9243,6 @@ Contingent tarifaire
 
 23 750
 4 000
-2 500
-9 250
-18 000
 
 67
 
@@ -9243,6 +9251,8 @@ Contingent tarifaire
 Numéro du contingent tarifaire
 [1]
 
+14.2
+14.2.1
 14.3
 14.3.1
 14.3.2
@@ -9253,6 +9263,11 @@ Production agricole
 Désignation de la marchandise
 [1]
 
+partiel pour 2020:
+dès le 1er mars et jusqu’au 31 décembre
+Pommes de terre destinées à la transformation
+Augmentation temporaire du contingent tarifaire
+partiel pour 2020: dès le 1er février et jusqu’au 30 juin
 Pommes de terre de table
 Augmentation temporaire du contingent tarifaire
 partiel pour 2020: dès le 1er avril et jusqu’au 15 juin
@@ -9264,6 +9279,9 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
+2 500
+9 250
+18 000
 6 500
 8000
 9500
@@ -9319,11 +9337,6 @@ Désignation de la marchandise
 
 Pommes, poires et coings, frais
 
-18
-
-Abricots, cerises, prunes et prunelles (y compris quetsches),
-frais
-
 68
 
 Contingent tarifaire
@@ -9332,14 +9345,17 @@ Contingent tarifaire
 
 15 800
 [2]
-16 340
-[2]
 
 O sur les importations agricoles
 
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
+
+18
+
+Abricots, cerises, prunes et prunelles (y compris quetsches),
+frais
 
 19
 
@@ -9351,6 +9367,8 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
+16 340
+[2]
 13 360
 [2] [3]
 
@@ -9366,6 +9384,11 @@ Numéro du contingent tarifaire
 [1]
 
 Désignation de la marchandise
+[1]
+
+Contingent tarifaire
+(en tonnes)
+[1]
 
 20
 
@@ -9386,12 +9409,6 @@ Produits à base de fruits à pépins
 (en équivalents de fruits à pépins) contingent tarifaire autonome
 
 3100
-
-[1]
-
-Contingent tarifaire
-(en tonnes)
-[1]
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 
@@ -9431,17 +9448,25 @@ Contingent tarifaire
 70 000
 [2]
 
+69
+
+916.01
+
+Numéro du contingent tarifaire
+
+Production agricole
+
+Désignation de la marchandise
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
-
-69
-
-916.01
-
-Production agricole
 
 13. Marché du vin, du jus de raisin et du moût de raisin
 Numéro du contingent tarifaire
