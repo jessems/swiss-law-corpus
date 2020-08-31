@@ -4,130 +4,85 @@ sr: "814.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/404"
 title: "Verordnung vom 5. Juni 2020 über Erleichterungen im Umweltrecht im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Umweltrecht)"
 lang: "de"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-404-20200801-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200901/de/xml/fedlex-data-admin-ch-eli-cc-2020-404-20200901-de-xml-1.xml"
+format: "akn"
 ---
 
 814.203
-Verordnung
-über Erleichterungen im Umweltrecht
-im Zusammenhang mit dem Coronavirus (Covid-19)
+
+Verordnung <br>über Erleichterungen im Umweltrecht <br>im Zusammenhang mit dem Coronavirus (Covid-19)
+
 (Covid-19-Verordnung Umweltrecht)
-vom 5. Juni 2020 (Stand am 1. August 2020)
+
+vom 5. Juni 2020 (Stand am 1. September 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 19 Absatz 2 Buchstabe a und 38 des Chemikaliengesetzes
-vom 15. Dezember 20001,
-auf die Artikel 35c Absatz 3 und 39 Absatz 1 des Umweltschutzgesetzes
-vom 7. Oktober 19832
-und auf Artikel 5 des Gewässerschutzgesetzes vom 24. Januar 19913 (GSchG)
+
+gestützt auf die Artikel 19 Absatz 2 Buchstabe a und 38 des Chemikaliengesetzes vom 15. Dezember 2000[^1], <br>auf die Artikel 35*c* Absatz 3 und 39 Absatz 1 des Umweltschutzgesetzes <br>vom 7. Oktober 1983[^2] <br>und auf Artikel 5 des Gewässerschutzgesetzes vom 24. Januar 1991[^3] (GSchG)
+
 verordnet:
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+Diese Verordnung sieht angesichts der Krise wegen des Coronavirus befristete Abweichungen von umweltrechtlichen Bestimmungen vor.
 
-Diese Verordnung sieht angesichts der Krise wegen des Coronavirus befristete
-Abweichungen von umweltrechtlichen Bestimmungen vor.
-Art. 2
+###### Art. 2 Verlängerung der Frist zur Einreichung der Schlussabrechnung für die Befreiung von der Abwasserabgabe des Bundes
 
-Verlängerung der Frist zur Einreichung der Schlussabrechnung für
-die Befreiung von der Abwasserabgabe des Bundes
+<sup>1</sup> Für Inhaber von zentralen Abwasserreinigungsanlagen, bei denen sich aufgrund der Massnahmen des Bundesrates zur Bekämpfung des Coronavirus die Umsetzung der Massnahmen nach Artikel 61*a* GSchG verzögert, wird die Frist zur Einreichung der Schlussabrechnung gemäss Artikel 60*b* Absatz 2 GSchG bis zum 15. November 2020 verlängert.
 
-1 Für Inhaber von zentralen Abwasserreinigungsanlagen, bei denen sich aufgrund
-der Massnahmen des Bundesrates zur Bekämpfung des Coronavirus die Umsetzung
-der Massnahmen nach Artikel 61a GSchG verzögert, wird die Frist zur Einreichung
-der Schlussabrechnung gemäss Artikel 60b Absatz 2 GSchG bis zum 15. November
-2020 verlängert.
-2 Die Frist zur Einreichung der Stellungnahmen der Kantone beim BAFU gemäss
+<sup>2</sup> Die Frist zur Einreichung der Stellungnahmen der Kantone beim BAFU gemäss Artikel 51*b* Buchstabe b der Gewässerschutzverordnung vom 28. Oktober 1998[^4] wird bis zum 15. Dezember 2020 verlängert.
 
-Artikel 51b Buchstabe b der Gewässerschutzverordnung vom 28. Oktober 19984
-wird bis zum 15. Dezember 2020 verlängert.
-Art. 3
+###### Art. 3 Befreiung von der VOC-Lenkungsabgabe auf Desinfektionsmitteln
 
-Befreiung von der VOC-Lenkungsabgabe auf Desinfektionsmitteln
+<sup>1</sup> Desinfektionsmittel der Zolltarifnummern 3808.9410 und 3808.9480 werden von der Produkte-Positivliste in Anhang 2 der Verordnung vom 12. November 1997[^5] über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) gestrichen.
 
-1 Desinfektionsmittel der Zolltarifnummern 3808.9410 und 3808.9480 werden von
+<sup>2</sup> Lenkungsabgaben, die bei der Einfuhr von den Desinfektionsmitteln nach Absatz 1 erhoben worden sind, werden auf Antrag rückerstattet.
 
-der Produkte-Positivliste in Anhang 2 der Verordnung vom 12. November 19975
-über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV) gestrichen.
-AS 2020 2067
-1
-SR 813.1
-2
-SR 814.01
-3
-SR 814.20
-4
-SR 814.201
-5
-SR 814.018
+<sup>3</sup> Werden die Desinfektionsmittel nach Absatz 1 im Inland hergestellt, so werden die darin enthaltenen VOC-haltigen Stoffe auf Antrag der Hersteller und Herstellerinnen von der Abgabe nach Artikel 2 Buchstabe a VOCV befreit; bereits bezahlte Abgaben werden auf Antrag zurückerstattet.
 
-1
+###### Art. 4 Rückerstattung der VOC-Lenkungsabgabe
 
-814.203
+<sup>1</sup> Die Anträge auf Rückerstattung nach Artikel 3 sind bei der Eidgenössischen Zollverwaltung in der von ihr zugelassenen Form einzureichen.
 
-Schutz des ökologischen Gleichgewichts
+<sup>2</sup> Rückerstattungsanträge nach Artikel 3 Absatz 2 müssen bis zum 31. August 2020 eingereicht werden.
 
-2 Lenkungsabgaben, die bei der Einfuhr von den Desinfektionsmitteln nach Absatz 1
+<sup>3</sup> Rückerstattungsanträge nach Artikel 3 Absatz 3 können monatlich, spätestens jedoch bis zum 31. März 2022 eingereicht werden.[^6]
 
-erhoben worden sind, werden auf Antrag rückerstattet.
-3 Werden die Desinfektionsmittel nach Absatz 1 im Inland hergestellt, so werden die
+<sup>4</sup> Beträgt der Rückerstattungsanspruch weniger als 300 Franken, so wird der Betrag nicht ausbezahlt.
 
-darin enthaltenen VOC-haltigen Stoffe auf Antrag der Hersteller und Herstellerinnen
-von der Abgabe nach Artikel 2 Buchstabe a VOCV befreit; bereits bezahlte Abgaben werden auf Antrag zurückerstattet.
-Art. 4
+<sup>5</sup> Die Absätze 1, 3 und 4 gelten auch für die Rückerstattung der Lenkungsabgabe auf VOC-haltigen Stoffen, die in Desinfektionsmitteln der Zolltarifnummern 3003.9000 und 3004.9000 enthalten sind.
 
-Rückerstattung der VOC-Lenkungsabgabe
+###### Art. 5[^7]
 
-1 Die Anträge auf Rückerstattung nach Artikel 3 sind bei der Eidgenössischen Zoll-
+###### Art. 6 Fristverlängerung für die Verwendung von Thermopapier mit Bisphenolen
 
-verwaltung in der von ihr zugelassenen Form einzureichen.
-2 Rückerstattungsanträge nach Artikel 3 Absatz 2 müssen bis zum 31. August 2020
+Das Verbot der Verwendung von Thermopapier mit Bisphenol A (CAS-Nr. 80-05-7) oder Bisphenol S (CAS-Nr. 80-09-1) mit einem Massengehalt von 0,02 Prozent oder mehr gemäss Anhang 1.10 Ziffer 1 Absatz 3 Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^8] wird bis zum 15. Dezember 2020 nicht angewendet.
 
-eingereicht werden.
-3 Rückerstattungsanträge
+###### Art. 7 Inkrafttreten und Geltungsdauer
 
-nach Artikel 3 Absatz 3 können monatlich, spätestens
-jedoch bis zum 15. Dezember 2020 eingereicht werden.
-4 Beträgt der Rückerstattungsanspruch weniger als 300 Franken, so wird der Betrag
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Absätze 2, 3 und 4 am 15. Juni 2020 in Kraft und gilt bis zum 15. Dezember 2020.
 
-nicht ausbezahlt.
-5 Die Absätze 1, 3 und 4 gelten auch für die Rückerstattung der Lenkungsabgabe auf
+<sup>1bis</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 1<sup>ter</sup> verlängert bis zum 31. März 2022.[^9]
 
-VOC-haltigen Stoffen, die in Desinfektionsmitteln der Zolltarifnummern 3003.9000
-und 3004.9000 enthalten sind.
-Art. 56
-Art. 6
+<sup>1ter</sup> Die Artikel 2 und 6 gelten bis zum 15. Dezember 2020.[^10]
 
-Fristverlängerung für die Verwendung von Thermopapier mit
-Bisphenolen
+<sup>2</sup> Artikel 3 tritt rückwirkend auf den 28. Februar 2020 in Kraft und gilt bis zum 31. August 2020.
 
-Das Verbot der Verwendung von Thermopapier mit Bisphenol A (CAS-Nr. 80-05-7)
-oder Bisphenol S (CAS-Nr. 80-09-1) mit einem Massengehalt von 0,02 Prozent oder
-mehr gemäss Anhang 1.10 Ziffer 1 Absatz 3 Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 20057 wird bis zum 15. Dezember 2020 nicht angewendet.
-Art. 7
+<sup>2bis</sup> Die Geltungsdauer von Artikel 3 wird verlängert bis zum 31. Dezember 2021.[^11]
 
-Inkrafttreten und Geltungsdauer
+<sup>3</sup> Artikel 5 tritt rückwirkend auf den 1. Mai 2020 in Kraft und gilt bis zum 31. Juli 2020.
 
-1 Diese Verordnung tritt unter Vorbehalt der Absätze 2, 3 und 4 am 15. Juni 2020 in
+<sup>4</sup> Artikel 6 tritt rückwirkend auf den 1. Juni 2020 in Kraft.
 
-Kraft und gilt bis zum 15. Dezember 2020.
-2 Artikel 3 tritt rückwirkend auf den 28. Februar 2020 in Kraft und gilt bis zum
-
-31. August 2020.
-3 Artikel
-
-5 tritt rückwirkend auf den 1. Mai 2020 in Kraft und gilt bis zum
-31. Juli 2020.
-
-4 Artikel 6 tritt rückwirkend auf den 1. Juni 2020 in Kraft.
-
-6
-7
-
-2
-
-Siehe Art. 7 Abs. 3.
-SR 814.81
+[^1]: SR 813.1
+[^2]: SR 814.01
+[^3]: SR 814.20
+[^4]: SR 814.201
+[^5]: SR 814.018
+[^6]: Fassung gemäss Ziff. I der V vom 19. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3593).
+[^7]: Siehe Art. 7 Abs. 3.
+[^8]: SR 814.81
+[^9]: Eingefügt durch Ziff. I der V vom 19. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3593).
+[^10]: Eingefügt durch Ziff. I der V vom 19. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3593).
+[^11]: Eingefügt durch Ziff. I der V vom 19. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3593).
