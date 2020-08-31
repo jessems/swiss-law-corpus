@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181993/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/194799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Reglement
 über die Arbeitszeit in der kantonalen
 Verwaltung
-vom 29.11.2011 (Stand 01.01.2020)
+vom 29.11.2011 (Stand 01.09.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über das Personal des Staates Wallis vom 19. November 2010;
@@ -708,7 +708,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2012
-01.01.2020
+01.09.2020
 01.01.2020
 
 Element
@@ -741,7 +741,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2012
-01.01.2020
+01.09.2020
 01.01.2020
 
 Änderung

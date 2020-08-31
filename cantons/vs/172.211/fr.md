@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181993/fr"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/194799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Règlement
 sur le temps de travail dans l'administration
 cantonale
-du 29.11.2011 (état 01.01.2020)
+du 29.11.2011 (état 01.09.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi sur le personnel de l'Etat du Valais du 19 novembre 2010;
@@ -724,7 +724,7 @@ vigueur
 18.12.2019
 18.12.2019
 
-01.01.2020
+01.09.2020
 01.01.2020
 
 Art. 6 al. 2
@@ -769,7 +769,7 @@ Art. 6 al. 3
 18.12.2019
 18.12.2019
 
-01.01.2020
+01.09.2020
 01.01.2020
 
 bis
