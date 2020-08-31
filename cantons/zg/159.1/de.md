@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "159.1"
 title: "Gesetz über die Videoüberwachung im öffentlichen und im öffentlich zugänglichen Raum"
 lang: "de"
-version: "2014-09-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/159.1/versions/1368/show_as_json"
+version: "2020-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/159.1/versions/2128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21570"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Videoüberwachung im öffentlichen und im öffentlich zugän
 
 (Videoüberwachungsgesetz; VideoG)
 
-Vom 26. Juni 2014 (Stand 6. September 2014)
+Vom 26. Juni 2014 (Stand 1. September 2020)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -90,7 +90,7 @@ beschliesst:
 - d) wie und wo die Videoüberwachung erkennbar gemacht wird;
 - e) ob neben der Aufzeichnung auch Echtzeitüberwachungen durchgeführt werden können;
 - f) ob eine Vorrichtung angebracht wird, mit welcher die Polizei alarmiert werden kann;
-- g) mit welchen Massnahmen für die Datensicherheit bei der Aufzeichnung, Bearbeitung, Auswertung sowie Vernichtung der Daten gesorgt wird;
+- g) \* mit welchen Massnahmen für die Informationssicherheit bei der Aufzeichnung, Bearbeitung, Auswertung sowie Vernichtung der Daten gesorgt wird;
 - h) allfällige Auflagen;
 - i) Rechtsmittel, das gegen den Bewilligungsentscheid ergriffen werden kann.
 
@@ -167,12 +167,14 @@ GS 2014/048
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.06.2014 | 06.09.2014 | Erlass | Erstfassung | GS 2014/048 |
+| 30.04.2020 | 01.09.2020 | § 6 Abs. 2, g) | geändert | GS 2020/046 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2014 | 06.09.2014 | Erstfassung | GS 2014/048 |
+| § 6 Abs. 2, g) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 
 [^1]: BGS 111.1
 [^2]: BGS 512.1
