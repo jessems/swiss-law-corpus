@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "326.111"
 title: "Kantonale Opferhilfeverordnung"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/119449/fr"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21649"
 format: "pdf"
 ---
@@ -15,12 +15,10 @@ format: "pdf"
 
 Ordonnance
 cantonale sur l’aide aux victimes d’infractions (OCAVI)
-du 28.04.2010 (état au 01.05.2016)
+du 28.04.2010 (état au 01.09.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 7, alinéa 3 et l’article 8, alinéa 3 de la loi du 2 septembre 2009
-portant introduction de la loi fédérale sur l’aide aux victimes d’infractions
-(LiLAVI)1),
+vu l’article 7, alinéa 3 et l’article 8, alinéa 3 de la loi du 2 septembre 2009 por tant introduction de la loi fédérale sur l’aide aux victimes d’infractions (LiLAVI) 1),
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
 
@@ -28,9 +26,7 @@ arrête:
 Art. 1
 Formulaires
 1
-Les demandes de prestations doivent être déposées au moyen des
-formulaires préparés à cet effet par la Direction de la santé publique et de la
-prévoyance sociale.
+Les demandes de prestations doivent être déposées au moyen des formulaires préparés à cet effet par la Direction de la santé publique et de la prévoyance sociale.
 Art. 2
 Garanties de participation aux frais
 1
@@ -42,20 +38,20 @@ l’aide à plus long terme fournie par un tiers.
 Art. 3
 1
 L’aide immédiate comprend en règle générale au plus
-a
+a*
 b
 c
 d
 e
 
-1)
-
-21 jours d’hébergement d’urgence,
+35 nuits d’hébergement d’urgence,
 21 jours de dépannage financier,
 4 heures d’assistance juridique,
 10 heures d’assistance psychologique,
-1 200 francs pour chacune des assistances médicale, sociale et
-matérielle.
+1 200 francs pour chacune des assistances médicale, sociale et matérielle.
+2
+L’étendue de l’aide immédiate est régie par les dispositions sur les contributions aux frais pour l’aide à plus long terme fournie par un tiers.
+1)
 
 RSB 326.1
 * Tableaux des modifications à la fin du document
@@ -65,10 +61,6 @@ RSB 326.1
 
 2
 
-2
-
-L’étendue de l’aide immédiate est régie par les dispositions sur les
-contributions aux frais pour l’aide à plus long terme fournie par un tiers.
 3
 
 Les centres de consultation rendent compte séparément des montants qui
@@ -79,9 +71,8 @@ un tiers
 Art. 4
 Assistance juridique
 1
-La garantie de participation aux frais d’assistance juridique est en règle
-générale octroyée à raison de 15 heures au maximum par domaine juridique
-pour des clarifications ou par instance pour des procédures.
+La garantie de participation aux frais d’assistance juridique est en règle générale octroyée à raison de 15 heures au maximum par domaine juridique pour
+des clarifications ou par instance pour des procédures.
 2
 
 D’autres garanties de participation aux frais peuvent être octroyées.
@@ -94,33 +85,27 @@ avocates. *
 4
 
 Le forfait octroyé pour les dépens dans les procédures d’indemnisation et de
-réparation morale s’élève de 500 à 800 francs. Si les dépenses sont
-supérieures, elles peuvent être prises en charge au tarif prévu à l’alinéa 3,
-avec imputation des revenus déterminants de l’ayant droit.
+réparation morale s’élève de 500 à 800 francs. Si les dépenses sont supérieures, elles peuvent être prises en charge au tarif prévu à l’alinéa 3, avec im putation des revenus déterminants de l’ayant droit.
 Art. 5
 
 Assistance psychologique
 1 Fournisseur et étendue
 1
-Des contributions peuvent être octroyées pour l’assistance psychologique
-dispensée
+Des contributions peuvent être octroyées pour l’assistance psychologique dispensée
 a
 b
 
 par un ou une médecin spécialiste en psychiatrie et psychothérapie,
-par un ou une médecin spécialiste en psychiatrie et psychothérapie
-d’enfants et d’adolescents, ou
+par un ou une médecin spécialiste en psychiatrie et psychothérapie d’enfants et d’adolescents, ou
 c
 par un ou une psychothérapeute au bénéfice d’une autorisation d’exercer
 relevant du droit fédéral ou cantonal.
 2
-En dérogation à l’alinéa 1, des contributions peuvent être octroyées, après
-recours à une expertise, pour une assistance psychologique dispensée par
+En dérogation à l’alinéa 1, des contributions peuvent être octroyées, après recours à une expertise, pour une assistance psychologique dispensée par
 d’autres thérapeutes.
 3
 
-Un rapport de thérapie actualisé doit être joint à toute demande de
-contribution.
+Un rapport de thérapie actualisé doit être joint à toute demande de contribution.
 4
 
 Le tarif horaire d’une thérapie selon l’alinéa 1, lettre c et l’alinéa 2 s’élève au
@@ -153,13 +138,11 @@ L’étendue du dépannage financier est régie par l’article 8 de l’ordonna
 Art. 8
 Disposition transitoire
 1
-Les demandes de contributions déposées avant l’entrée en vigueur de la
-présente ordonnance sont traitées selon l’ancien droit.
+Les demandes de contributions déposées avant l’entrée en vigueur de la présente ordonnance sont traitées selon l’ancien droit.
 Art. 9
 Abrogation d’un acte législatif
 1
-L’ordonnance du 13 janvier 1993 portant exécution de la loi fédérale du 4
-octobre 1991 sur l’aide aux victimes d'infractions (RSB 326.111) est abrogée.
+L’ordonnance du 13 janvier 1993 portant exécution de la loi fédérale du 4 octobre 1991 sur l’aide aux victimes d'infractions (RSB 326.111) est abrogée.
 Art. 10
 Entrée en vigueur
 1
@@ -192,14 +175,15 @@ Décision
 20.10.2010
 20.10.2010
 27.04.2016
+01.07.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 28.04.2010
 01.01.2011
 01.01.2011
 01.01.2011
 01.05.2016
+01.09.2020
 
 Elément
 
@@ -212,11 +196,13 @@ Art. 4 al. 3
 Titre T1
 Art. T1-1
 Art. 7 al. 1
+Art. 3 al. 1, a
 
 première version
 modifié
 introduit
 introduit
+modifié
 modifié
 
 10-39
@@ -224,6 +210,7 @@ modifié
 10-81
 10-81
 16-036
+20-071
 
 5
 
@@ -235,20 +222,22 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1, a
 Art. 4 al. 3
 Art. 7 al. 1
 Titre T1
 Art. T1-1
 
 28.04.2010
+01.07.2020
 20.10.2010
 27.04.2016
 20.10.2010
 20.10.2010
 
-Entrée en
-vigueur
+Entrée en vigueur
 28.04.2010
+01.09.2020
 01.01.2011
 01.05.2016
 01.01.2011
@@ -261,10 +250,12 @@ Référence ROB
 première version
 modifié
 modifié
+modifié
 introduit
 introduit
 
 10-39
+20-071
 10-81
 16-036
 10-81
