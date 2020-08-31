@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.515"
 title: "Verordnung über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/5242/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1409"
 format: "pdf"
 ---
@@ -14,32 +14,32 @@ format: "pdf"
 Verordnung
 über die Integration der ausländischen Bevölkerung
 (IntegrationsV)
-Vom 14. Januar 2009 (Stand 1. August 2011)
+Vom 14. Januar 2009 (Stand 1. September 2020)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 6a Abs. 3 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom
-14. Januar 1997 1),
+gestützt auf § 29 Abs. 3 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom
+25. November 2008 1) und § 47 Abs. 1 des Gesetzes über die wirkungsorientierte
+Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Gegenstand
-1
-Diese Verordnung regelt die Voraussetzungen und das Verfahren der Finanzierung
+1 Diese Verordnung regelt die Voraussetzungen und das Verfahren der Finanzierung
 von Integrationsmassnahmen für Ausländerinnen und Ausländer sowie die Organisation und Aufgaben der Migrationskommission.
 
 2. Finanzierung von Integrationsmassnahmen
 § 2
 Beitragsgewährung
-1
-Das Amt für Migration und Integration Kanton Aargau (MIKA) richtet nach Massgabe des Bundesrechts und des kantonalen Rechts finanzielle Beiträge an Integrationsmassnahmen aus. *
-2
-Als Integrationsmassnahmen gelten Kurse und andere Veranstaltungen, welche
+1 Das Amt für Migration und Integration Kanton Aargau (MIKA) richtet nach Massgabe des Bundesrechts und des kantonalen Rechts finanzielle Beiträge an Integrationsmassnahmen aus. *
+2 Als Integrationsmassnahmen gelten Kurse und andere Veranstaltungen, welche
 öffentlich zugänglich sowie politisch und konfessionell neutral sind.
 
 1)
+2)
 
-SAR 122.500
+SAR 122.600
+SAR 612.300
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2009 S. 40
@@ -49,71 +49,88 @@ AGS 2009 S. 40
 122.515
 § 3
 Beitragsempfängerinnen
-1
-Adressatinnen der finanziellen Beiträge können Vereine, Gruppen oder Institutionen des privaten oder öffentlichen Rechts sein, die sich um die Förderung der Integration von Ausländerinnen und Ausländern bemühen.
+1 Adressatinnen der finanziellen Beiträge können Vereine, Gruppen oder Institutionen des privaten oder öffentlichen Rechts sein, die sich um die Förderung der Integration von Ausländerinnen und Ausländern bemühen.
 § 4
 Förderungsbereiche
-Gesuche um Finanzierung haben den Zielen der Förderungsbereiche gemäss den
-Vorgaben des Bundesamts für Migration (BFM) möglichst zu entsprechen. Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfügbaren Mittel, haben die Gesuche Vorrang, welche den Zielen dieser Förderungsbereiche am
-besten entsprechen.
-
-1
-
+1 Gesuche um Finanzierung haben den Zielen der Förderungsbereiche gemäss den
+Vorgaben des Staatssekretariats für Migration (SEM) möglichst zu entsprechen.
+Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfügbaren
+Mittel, haben die Gesuche Vorrang, welche den Zielen dieser Förderungsbereiche
+am besten entsprechen. *
 § 5
-Leistungsvereinbarungen
-Mit den Beitragsempfängerinnen werden Leistungsvereinbarungen abgeschlossen.
-Diese beinhalten namentlich Angaben zur Zweckbindung der Gelder, zur Ausrichtung und Zielsetzung der Massnahmen sowie zur Berichterstattung und Messung der
-Zielerreichung.
-
-1
-
+Leistungsverträge *
+1 Mit den Beitragsempfängerinnen werden Leistungsverträge abgeschlossen. Diese
+beinhalten namentlich Angaben zur Zweckbindung der Gelder, zur Ausrichtung und
+Zielsetzung der Massnahmen sowie zur Berichterstattung und Messung der Zielerreichung. *
 § 6
 Verfahren
-Das MIKA entscheidet über die Gewährung von finanziellen Beiträgen. Es erlässt
+1 Das MIKA entscheidet über die Gewährung von finanziellen Beiträgen. Es erlässt
 Weisungen über die Modalitäten des Gesuchsverfahrens und der Auszahlung. *
-1
 
-3. Migrationskommission
-§ 7
-Zweck
-1
-Die Kantonale Migrationskommission berät und unterstützt den Regierungsrat bei
-der Integration der ausländischen Bevölkerung.
-§ 8
-Zusammensetzung und Wahl
-Die Migrationskommission besteht aus 10–12 Mitgliedern.
-2
-Die Mitglieder sollen die wichtigsten gesellschaftlichen Bereiche vertreten, namentlich die Wirtschaft, Bildung, Religion, Kultur, Gesundheit, Stadt- und Quartierplanung sowie Freizeit. Rund die Hälfte der Mitglieder soll nach Möglichkeit über
-einen Migrationshintergrund verfügen.
-3
-Der Regierungsrat wählt die Mitglieder auf Vorschlag des Departements Volkswirtschaft und Inneres. Er sorgt nach Möglichkeit für eine angemessene Vertretung
-der verschiedenen Herkunftsregionen, Religionen sowie beider Geschlechter.
-4
-Die Amtsdauer beträgt 4 Jahre. Eine Wiederwahl ist möglich.
-1
+2a. Finanzierung von Pilotprojekten der Deutschförderung vor
+dem Kindergarten *
+§ 6a * Beiträge an Gemeinden
+1 Das Departement Bildung, Kultur und Sport (BKS) kann Gemeinden Beiträge an
+die Kosten von Pilotprojekten der Deutschförderung vor dem Kindergarten für Kinder mit unzureichenden Deutschkenntnissen an zwei Halbtagen pro Woche in den
+Schuljahren 2021/22 bis 2023/24 ausrichten.
+2 Beitragsberechtigt sind Pilotprojekte, die alltagsintegriert in einer Kindertagesstätte, Spielgruppe oder Tagesfamilie an mindestens zwei Halbtagen pro Woche im
+Schuljahr vor dem Kindergarteneintritt stattfinden.
+3 Die Gemeinden können Dritte durch Leistungsverträge beauftragen.
+§ 6b * Leistungsverträge
+1 Das BKS schliesst mit den Gemeinden Leistungsverträge ab. § 5 Abs. 1 gilt sinngemäss.
 
 2
 
 122.515
-5
+§ 6c * Datenbearbeitungen
+1 Die zuständigen Stellen der Gemeinden oder beauftragte Dritte erhalten auf Anfrage von der Einwohnerkontrolle folgende Daten von Kindern, die im übernächsten
+Schuljahr in den Kindergarten eintreten:
+a)
+Vor- und Nachnamen, Geburtsdatum und Wohnadresse des Kinds,
+b)
+Vor- und Nachnamen der Mutter und des Vaters sowie deren Wohnadressen,
+soweit diese Daten bei der Einwohnerkontrolle vorhanden sind.
+2 Das BKS, die zuständigen Stellen der Gemeinden oder beauftragte Dritte bearbeiten und geben einander die Personendaten der Kinder bekannt, die für die Vorbereitung, Durchführung und Evaluation der Pilotprojekte notwendig sind.
+3 Die Personendaten werden vor der Weitergabe anonymisiert, soweit es der Bearbeitungszweck erlaubt.
+§ 6d * Leistungen des BKS
+1 Das BKS erbringt übergeordnete Leistungen für die Pilotprojekte, insbesondere
+a)
+Auswertung der Erhebungen der Deutschkenntnisse der Kinder,
+b)
+Evaluation der Pilotprojekte,
+c)
+Bereitstellung von Kommunikationsmitteln für die Gemeinden.
+2 Es kann Dritte durch einen Leistungsvertrag beauftragen.
 
-Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
+3. Migrationskommission
+§ 7
+Zweck
+1 Die Kantonale Migrationskommission berät und unterstützt den Regierungsrat bei
+der Integration der ausländischen Bevölkerung.
+§ 8
+Zusammensetzung und Wahl
+1 Die Migrationskommission besteht aus 10–12 Mitgliedern.
+2 Die Mitglieder sollen die wichtigsten gesellschaftlichen Bereiche vertreten, namentlich die Wirtschaft, Bildung, Religion, Kultur, Gesundheit, Stadt- und Quartierplanung sowie Freizeit. Rund die Hälfte der Mitglieder soll nach Möglichkeit über
+einen Migrationshintergrund verfügen.
+3 Der Regierungsrat wählt die Mitglieder auf Vorschlag des Departements Volkswirtschaft und Inneres. Er sorgt nach Möglichkeit für eine angemessene Vertretung
+der verschiedenen Herkunftsregionen, Religionen sowie beider Geschlechter.
+4 Die Amtsdauer beträgt 4 Jahre. Eine Wiederwahl ist möglich.
+5 Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
 und die Leitung des MIKA sind von Amtes wegen Mitglieder der Migrationskommission. *
 
+3
+
+122.515
 § 9
 Organisation
-Die Migrationskommission ist administrativ dem Departement Volkswirtschaft
+1 Die Migrationskommission ist administrativ dem Departement Volkswirtschaft
 und Inneres angegliedert.
-2
-Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
+2 Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
 präsidiert die Migrationskommission. Die Leitung des MIKA bekleidet das Vizepräsidium. *
-3
-Die Kommissionssprache ist Deutsch.
-1
-
+3 Die Kommissionssprache ist Deutsch.
 § 10
 Aufgaben
-Die Migrationskommission
+1 Die Migrationskommission
 a)
 beobachtet die Entwicklung im Ausländerbereich,
 b)
@@ -122,41 +139,32 @@ schweizerischen Bevölkerung ab und entwickelt Lösungsvorschläge,
 c)
 erfüllt im Einzelfall besondere Aufträge des Regierungsrats, insbesondere das
 Verfassen von Stellungnahmen und Berichten zu Integrationsfragen.
-
-1
-
 § 11
 Kompetenzen
-Die Migrationskommission kann
+1 Die Migrationskommission kann
 a)
 im Rahmen ihres Aufgabenbereichs von Behörden und Privaten Auskünfte
 einholen,
 b)
 Vertreterinnen oder Vertreter von Departementen sowie weitere geeignete
 Fachleute zu ihren Sitzungen einladen.
-
-1
-
 § 12
 Entschädigung
-Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über
+1 Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über
 Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 1).
-
-1
 
 1)
 
-SAR 165.170
+4
 
-3
+SAR 165.170
 
 122.515
 
 4. Schlussbestimmung
 § 13
 Publikation und Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März
+1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März
 2009 in Kraft.
 
 Aarau, 14. Januar 2009
@@ -167,7 +175,7 @@ BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-4
+5
 
 122.515
 
@@ -177,53 +185,123 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+
+6
 
 Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Element
 § 2 Abs. 1
 § 6 Abs. 1
 § 8 Abs. 5
 § 9 Abs. 2
+Ingress
+§ 4 Abs. 1
+§5
+§ 5 Abs. 1
+Titel 2a.
+§ 6a
+§ 6b
+§ 6c
+§ 6d
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2011/3-28
 AGS 2011/3-28
 AGS 2011/3-28
 AGS 2011/3-28
-
-5
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
 
 122.515
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
 § 2 Abs. 1
+§ 4 Abs. 1
+§5
+§ 5 Abs. 1
 § 6 Abs. 1
+Titel 2a.
+§ 6a
+§ 6b
+§ 6c
+§ 6d
 § 8 Abs. 5
 § 9 Abs. 2
 
-6
-
 Beschluss
+03.06.2020
 11.05.2011
+03.06.2020
+03.06.2020
+03.06.2020
 11.05.2011
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
+03.06.2020
 11.05.2011
 11.05.2011
 
 Inkrafttreten
+01.09.2020
 01.08.2011
+01.09.2020
+01.09.2020
+01.09.2020
 01.08.2011
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 01.08.2011
 01.08.2011
 
@@ -231,10 +309,30 @@ Inkrafttreten
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 
 AGS Fundstelle
+AGS 2020/9-11
+AGS 2011/3-28
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2011/3-28
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
+AGS 2020/9-11
 AGS 2011/3-28
 AGS 2011/3-28
-AGS 2011/3-28
-AGS 2011/3-28
+
+7
