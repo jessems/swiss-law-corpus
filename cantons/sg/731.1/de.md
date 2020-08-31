@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/2629/show_as_json"
+version: "2020-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/2999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 05.07.2016 (Stand 01.06.2019)
+vom 05.07.2016 (Stand 01.09.2020)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -1557,6 +1557,14 @@ als Gesetz:[^2]
 
 <sup>3</sup> Formale Anpassungen an das neue Recht kann der Rat der politischen Gemeinde ohne öffentliche Auflage und fakultatives Referendum beschliessen. Der Beschluss ist öffentlich bekannt zu machen.
 
+###### Art. 175a\* c<sup>bis</sup>) sachgemässe Anwendung von Bestimmungen des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972
+
+<sup>1</sup> Die Bestimmungen des Baugesetzes vom 6. Juni 1972 in der Fassung vor Vollzugsbeginn dieses Erlasses bleiben sachgemäss anwendbar, soweit sie als Rechtsgrundlage dienen für:
+
+- a) kommunale Rahmennutzungspläne, die noch nicht an diesen Erlass angepasst worden sind;
+- b) Änderungen der Rahmennutzungsplanung jener politischen Gemeinden, deren Rahmennutzungsplan noch nicht an diesen Erlass angepasst worden ist;
+- c) Sondernutzungspläne wie Überbauungs-, Gestaltungs-, Deponie- und Abbaupläne, die unter Geltung des Baugesetzes vom 6. Juni 1972 erlassen und nicht an diesen Erlass angepasst worden sind.
+
 ###### Art. 176 d) Schutzinventare
 
 <sup>1</sup> Schutzinventare werden innert 15 Jahren seit Vollzugsbeginn dieses Erlasses erlassen oder an das neue Recht angepasst.
@@ -1581,6 +1589,7 @@ nGS 2017-049
 | Art. 127, Abs. 2 | eingefügt | 2017-059 | 15.08.2017 | 01.01.2018 |
 | Art. 139, Abs. 1, a) | geändert | 2019-028 | 14.08.2018 | 01.06.2019 |
 | Art. 162, Abs. 1, d) | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
+| Art. 175a | eingefügt | 2020-065 | 21.07.2020 | 01.09.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -1591,6 +1600,7 @@ nGS 2017-049
 | 15.08.2017 | 01.01.2018 | Art. 127, Abs. 2 | eingefügt | 2017-059 |
 | 15.08.2017 | 01.01.2018 | Art. 162, Abs. 1, d) | geändert | 2017-059 |
 | 14.08.2018 | 01.06.2019 | Art. 139, Abs. 1, a) | geändert | 2019-028 |
+| 21.07.2020 | 01.09.2020 | Art. 175a | eingefügt | 2020-065 |
 
 [^1]: ABl 2015, 2399 ff.
 [^2]: Abgekürzt PBG. Vom Kantonsrat erlassen am 27. April 2016; nach unbenützter Referendumsfrist rechtsgültig geworden am 5.Juli 2016; in Vollzug ab 1. Oktober 2017.
