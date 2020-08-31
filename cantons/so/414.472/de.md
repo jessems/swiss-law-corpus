@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.472"
 title: "Reglement über die gymnasialen Maturitätsprüfungen"
 lang: "de"
-version: "2020-05-18"
-source: "https://www.lexfind.ch/tolv/188308/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16459"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.472
 Reglement über die gymnasialen
 Maturitätsprüfungen
-Vom 1. Juli 2013 (Stand 18. Mai 2020)
+Vom 1. Juli 2013 (Stand 1. September 2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 gestützt auf § 10 des Mittelschulgesetzes vom 29. Juni 20051)
@@ -21,17 +21,14 @@ erlässt:
 1. Organisatorisches
 § 1
 Organisation
+1
 Die Schulleitung ist für die Gesamtorganisation der Maturitätsprüfungen
 zuständig.
-
-1
-
 § 2
 Zeitpunkt
 Die Maturitätsprüfungen finden vor den Sommerferien des letzten Schuljahres statt.
 2
 …*
-
 1
 
 § 3
@@ -40,7 +37,6 @@ Zur Maturitätsprüfung wird zugelassen, wer die Schule mindestens während des 
 2
 Wer zweimal eine Maturitätsprüfung nicht bestanden hat, wird zu keiner
 weiteren Maturitätsprüfung zugelassen.
-
 1
 
 § 4
@@ -72,6 +68,7 @@ GS 2013, 24
 2. Maturitätsprüfungen
 § 6
 Massgebende Leistungen für die Maturität
+1
 Für das Bestehen der Maturität entscheiden die Leistungen in
 a)
 den zehn Grundlagenfächern;
@@ -81,9 +78,6 @@ c)
 dem gewählten Ergänzungsfach;
 d)
 der Maturaarbeit.
-
-1
-
 § 7
 Prüfungsfächer und Prüfungsart
 Die Grundlagenfächer werden wie folgt geprüft:
@@ -110,12 +104,10 @@ mündlich-praktisch geprüft.
 …*
 4
 …*
-
 1
 
 § 8
 Prüfungsaufgaben
-1
 Die Fachlehrpersonen erarbeiten die schriftlichen Prüfungsaufgaben und
 unterbreiten sie der zuständigen Ressortleitung der Maturitätskommission
 rechtzeitig zur Genehmigung.
@@ -123,6 +115,8 @@ rechtzeitig zur Genehmigung.
 Die mündlichen und mündlich-praktischen Prüfungsaufgaben werden in
 der Regel von den unterrichtenden Fachlehrpersonen erarbeitet und unter
 Beizug von Fachexperten und Fachexpertinnen durchgeführt.
+1
+
 § 9
 Schriftliche Prüfungen
 Die schriftlichen Prüfungen dauern im Grundlagenfach Deutsch vier
@@ -133,7 +127,6 @@ Fächern dauern die schriftlichen Prüfungen drei Stunden.
 2
 Die erlaubten Hilfsmittel werden von der Mittelschulkonferenz in den
 kantonalen fachlichen Rahmenvorgaben festgelegt.
-
 1
 
 § 10
@@ -165,12 +158,11 @@ Prüfung sowie des Instrumentalvortrags oder Sologesangs beziehungsweise der Pr�
 3. Bewerten und Berechnen der Leistungen
 § 12
 Maturitätsnoten
+1
 Für die Maturitätsnoten zählen die Erfahrungsnoten und die Prüfungsnoten.
 2
 Die Maturaarbeit wird aufgrund des Arbeitsprozesses, der schriftlichen
 Arbeit und deren Präsentation bewertet.
-1
-
 § 13
 Erfahrungsnoten
 1
@@ -232,6 +224,7 @@ In Fächern, in denen keine Prüfung abgelegt wird, entsprechen die Maturitätsn
 4. Bestehen oder Nichtbestehen
 § 18
 Bestehen der Maturitätsprüfung
+1
 Die Maturitätsprüfung ist bestanden, wenn in den zwölf Maturitätsfächern und der Maturaarbeit
 a)
 nicht mehr als vier Noten unter 4 erteilt wurden; und
@@ -239,9 +232,6 @@ b)
 die doppelte Summe aller Notenabweichungen von 4 nach unten
 nicht grösser ist als die Summe aller Notenabweichungen von 4 nach
 oben.
-
-1
-
 § 19
 Unregelmässigkeiten und Verweigern der Leistung
 Wer unerlaubte Hilfsmittel verwendet, sich anderweitig unerlaubte Vorteile verschafft oder sich weigert, eine verlangte bewertbare Prüfungsleistung zu erbringen, hat die Maturitätsprüfung nicht bestanden.
@@ -271,10 +261,11 @@ Zusätzlich im Maturitätsausweis aufgeführt wird das Thema der Maturaarbeit.
 Auf Antrag der Schülerin oder des Schülers werden vollständig absolvierte fakultative Kurse im Maturitätsausweis eingetragen.
 § 22
 Wiederholung
-1
 Wer die Maturitätsprüfung nicht bestanden hat oder von ihr ausgeschlossen worden ist, kann sie erst im folgenden Jahr wiederholen.
 2
 In diesem Fall ist das letzte Schuljahr zu wiederholen.
+1
+
 § 23
 
 Maturitätsnoten und Nachprüfungen bei Repetition des letzten
@@ -296,74 +287,27 @@ Eine weitere Maturitätsarbeit kann verfasst werden, sofern die erste ungenügen
 5
 Die Schulleitung bestimmt die Prüfungsmodalitäten der Nachprüfungen.
 
-4bis. Spezialbestimmungen für die
-Maturitätsprüfungen im Schuljahr 2019/2020*
-§ 23bis* Leistungsnachweise im letzten Ausbildungsjahr
-In Abweichung von § 24 Absatz 2 des Reglements über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons
-Solothurn (Promotionsreglement Maturitätsschulen) vom 30. März 19982)
-gilt für die Mindestanzahl an Bewertungen für die Beurteilung der Leistungen im letzten Ausbildungsjahr Folgendes:
-a)
-In Fächern, in denen die Mindestanzahl an Bewertungen bis zum
-13. März 2020 erreicht worden ist, wird keine weitere Leistungsbeurteilung durchgeführt;
+4bis. …*
+§ 23bis* …
+§ 23ter* …
+
+5. Übergangsbestimmungen*
+§ 24* Übergangsbestimmung
 1
+Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr
+2018/2019 noch für die vierten Klassen des Gymnasiums.
 
 1)
-2)
 
 SR 413.11.
-BGS 414.441.5.
 
 5
 
 414.472
-b)
-
-Für Schüler und Schülerinnen, welche eine Leistungsbeurteilung vor
-dem 13. März 2020 verpasst haben und infolge der Schulschliessung
-keine Nachprüfung absolvieren konnten, wird die Möglichkeit einer
-Nachprüfung angeboten. Die Nachprüfung erfolgt vor der Notenabgabe vom 12. Juni 2020;
-c)
-In Fächern, in denen die Mindestanzahl an Bewertungen bis zum
-13. März 2020 nicht erreicht worden ist, wird eine einzige Leistungsbeurteilung im Fernunterricht durchgeführt.
 2
-Für die Zeugnisnoten am Ende des Schuljahres 2019/2020 werden berücksichtigt:
-a)
-die bis zum 13. März 2020 erbrachten und beurteilten Leistungen;
-b)
-die während des Fernunterrichts bewertete Leistung, sofern diese
-die bisherigen Leistungen bestätigt oder verbessert.
-§ 23ter* Maturitätsprüfungen im Schuljahr 2019/2020
-In Abweichung zu den Bestimmungen dieses Reglements gilt für die Maturitätsprüfungen im Schuljahr 2019/2020 Folgendes:
-a)
-Es finden keine mündlichen und keine schriftlichen Maturitätsprüfungen statt.
-b)
-Die Maturitätsnoten werden in allen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet wird,
-gesetzt. Die Maturitätsnote entspricht:
-1.
-in Fächern, die vorzeitig abgeschlossen wurden, der Zeugnisnote am Ende des entsprechenden Jahres;
-2.
-in Fächern, die bis zum Ende des Abschlussjahres unterrichtet
-werden, der Zeugnisnote im Abschlusszeugnis.
-c)
-Wer die Voraussetzungen für die Erteilung des Maturitätszeugnisses
-basierend auf den Maturitätsnoten gemäss Buchstabe b nicht erfüllt,
-erhält die Möglichkeit, die Maturitätsprüfung gemäss den Bestimmungen dieses Reglements zu absolvieren. Dabei gilt als Fehlversuch, wenn ein Kandidat oder eine Kandidatin
-1.
-die Prüfung nicht besteht;
-2.
-die Prüfung nicht absolviert.
 
-1
-
-5. Übergangsbestimmungen*
-§ 24* Übergangsbestimmung
-Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr
-2018/2019 noch für die vierten Klassen des Gymnasiums.
-2
 Die §§ 2, 7, 9 und 11 in der Fassung vom 1. Juli 2013 gelten im Schuljahr
 2019/2020 noch für Schüler und Schülerinnen, die das letzte Schuljahr wiederholen müssen (§ 22), und für Schüler und Schülerinnen, die eine Nachprüfung absolvieren (§ 23).
-1
-
 Beschlossen vom Departement für Bildung und Kultur am 1. Juli 2013.
 Inkrafttreten am 1. August 2013.
 Publiziert im Amtblatt vom 5. Juli 2013.
@@ -388,6 +332,9 @@ Beschluss
 18.05.2020
 18.05.2020
 18.05.2020
+18.05.2020
+18.05.2020
+18.05.2020
 
 Inkrafttreten
 01.08.2018
@@ -402,8 +349,11 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.09.2020
 18.05.2020
+01.09.2020
 18.05.2020
+01.09.2020
 18.05.2020
 
 Element
@@ -420,7 +370,10 @@ Element
 Titel 5.
 § 24
 Titel 4bis.
+Titel 4bis.
 § 23bis
+§ 23bis
+§ 23ter
 § 23ter
 
 Änderung
@@ -436,8 +389,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 
 GS Fundstelle
@@ -453,6 +409,9 @@ GS 2018, 6
 GS 2018, 6
 GS 2018, 6
 GS 2018, 6
+GS 2020, 24
+GS 2020, 24
+GS 2020, 24
 GS 2020, 24
 GS 2020, 24
 GS 2020, 24
@@ -473,7 +432,10 @@ Element
 § 9 Abs. 1
 § 11 Abs. 2
 Titel 4bis.
+Titel 4bis.
 § 23bis
+§ 23bis
+§ 23ter
 § 23ter
 Titel 5.
 § 24
@@ -494,6 +456,9 @@ Beschluss
 18.05.2020
 18.05.2020
 18.05.2020
+18.05.2020
+18.05.2020
+18.05.2020
 27.03.2018
 27.03.2018
 
@@ -509,7 +474,10 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 18.05.2020
+01.09.2020
+01.09.2020
 18.05.2020
+01.09.2020
 18.05.2020
 01.08.2018
 01.08.2018
@@ -526,7 +494,10 @@ aufgehoben
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -542,6 +513,9 @@ GS 2018, 6
 GS 2018, 6
 GS 2018, 6
 GS 2018, 6
+GS 2020, 24
+GS 2020, 24
+GS 2020, 24
 GS 2020, 24
 GS 2020, 24
 GS 2020, 24
