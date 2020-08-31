@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2020-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200810-it-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 10 agosto 2020)
+del 4 aprile 2007 (Stato 1° settembre 2020)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -775,8 +775,8 @@ dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
 6665), delle O della DGD del 4 dic. 2018 (RU 2018 4947), del 19 nov. 2019 (RU 2019
 3745), dal n. 1 dell’O del DFF del 9 ago. 2019 (RU 2019 2569), dai n. 1 delle O della
-DGD del 19 mag. 2020 (RU 2020 1763) e del 30 lug. 2020, in vigore dal 10 ago. 2020
-(RU 2020 3449).
+DGD del 19 mag. 2020 (RU 2020 1763), del 30 lug. 2020 (RU 2020 3449) e del
+19 ago. 2020, in vigore dal 1° set. 2020 (RU 2020 3591).
 
 11
 
@@ -1407,9 +1407,10 @@ Altri cereali lavorati di avena
 umana, senza residui per il
 foraggiamento
 per la fabbricazione
-Altri cereali lavorati di avena
+Altri cereali lavorati, di avena
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 Avena per farina, mondata, contenen- per la fabbricazione di
 te ancora circa 10 per cento di grani prodotti finiti di avena per
 l’alimentazione umana
@@ -1434,7 +1435,7 @@ peso lordo
 10.—
 10.—
 10.—
-10.20
+11.40
 
 —.60
 10.—
@@ -1522,7 +1523,8 @@ foraggiamento
 Altri cereali lavorati, di orzo
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 Altri cereali lavorati di orzo
 
 per l’alimentazione
@@ -1568,7 +1570,7 @@ peso lordo
 —.35
 
 10.—
-13.20
+12.60
 
 10.—
 10.—
