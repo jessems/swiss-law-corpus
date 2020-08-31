@@ -4,141 +4,83 @@ sr: "814.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/404"
 title: "Ordinanza del 5 giugno 2020 concernente agevolazioni in materia di diritto ambientale in relazione al coronavirus (COVID-19) (Ordinanza COVID-19 diritto ambientale)"
 lang: "it"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-404-20200801-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/404/20200901/it/xml/fedlex-data-admin-ch-eli-cc-2020-404-20200901-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente agevolazioni in materia
-di diritto ambientale in relazione al coronavirus
-(COVID-19)
-
 814.203
 
-(Ordinanza COVID-19 diritto ambientale)
-del 5 giugno 2020 (Stato 1° agosto 2020)
+Ordinanza <br>concernente agevolazioni in materia <br>di diritto ambientale in relazione al coronavirus <br>(COVID-19)<br>(Ordinanza COVID-19 diritto ambientale)
+
+del 5 giugno 2020 (Stato 1° settembre 2020)
 
 Il Consiglio federale svizzero,
-visti gli articoli 19 capoverso 2 lettera a e 38 della legge federale
-del 15 dicembre 20001 sui prodotti chimici;
-visti gli articoli 35c capoverso 3 e 39 capoverso 1 della legge federale
-del 7 ottobre 19832 sulla protezione dell’ambiente;
-e visto l’articolo 5 della legge federale del 24 gennaio 19913 sulla protezione
-delle acque (LPAc),
+
+visti gli articoli 19 capoverso 2 lettera a e 38 della legge federale <br>del 15 dicembre 2000[^1] sui prodotti chimici; <br>visti gli articoli 35*c* capoverso 3 e 39 capoverso 1 della legge federale <br>del 7 ottobre 1983[^2] sulla protezione dell’ambiente; <br>e visto l’articolo 5 della legge federale del 24 gennaio 1991[^3] sulla protezione <br>delle acque (LPAc),
+
 ordina:
 
-Art. 1
-
-Oggetto
+###### Art. 1 Oggetto
 
 La presente ordinanza prevede, in considerazione dell’emergenza legata al coronavirus, deroghe temporanee a disposizioni in materia di diritto ambientale.
-Art. 2
 
-Proroga del termine per la presentazione del conteggio finale per
-l’esenzione dal pagamento della tassa federale sulle acque di scarico
+###### Art. 2 Proroga del termine per la presentazione del conteggio finale per l’esenzione dal pagamento della tassa federale sulle acque di scarico
 
-1 Per i detentori di stazioni centrali di depurazione delle acque di scarico per i quali,
+<sup>1</sup> Per i detentori di stazioni centrali di depurazione delle acque di scarico per i quali, a causa dei provvedimenti del Consiglio federale per la lotta al coronavirus, l’attuazione delle misure di cui all’articolo 61*a* LPAc subisce ritardi, il termine per la presentazione del conteggio finale di cui all’articolo 60*b* capoverso 2 LPAc è prorogato sino al 15 novembre 2020.
 
-a causa dei provvedimenti del Consiglio federale per la lotta al coronavirus, l’attuazione delle misure di cui all’articolo 61a LPAc subisce ritardi, il termine per la
-presentazione del conteggio finale di cui all’articolo 60b capoverso 2 LPAc è prorogato sino al 15 novembre 2020.
-2 Il termine per la presentazione all’UFAM, da parte dei Cantoni, dei pareri secondo
-l’articolo 51b lettera b dell’ordinanza del 28 ottobre 19984 sulla protezione delle
-acque è prorogato sino al 15 dicembre 2020.
+<sup>2</sup> Il termine per la presentazione all’UFAM, da parte dei Cantoni, dei pareri secondo l’articolo 51*b* lettera b dell’ordinanza del 28 ottobre 1998[^4] sulla protezione delle acque è prorogato sino al 15 dicembre 2020.
 
-RU 2020 2067
-1
-RS 813.1
-2
-RS 814.01
-3
-RS 814.20
-4
-RS 814.201
+###### Art. 3 Esenzione dei disinfettanti dalla tassa d’incentivazione sui COV
 
-1
+<sup>1</sup> I disinfettanti di cui ai numeri di tariffa 3808.9410 e 3808.9480 sono cancellati dall’elenco delle sostanze dell’allegato 2 dell’ordinanza del 12 novembre 1997[^5] concernente la tassa d’incentivazione sui composti organici volatili (OCOV).
 
-814.203
-Art. 3
+<sup>2</sup> Le tasse d’incentivazione riscosse all’importazione di disinfettanti di cui al capoverso 1 sono rimborsate su richiesta.
 
-Protezione dell’equilibrio ecologico
+<sup>3</sup> Se i disinfettanti di cui al capoverso 1 sono prodotti in Svizzera, le sostanze contenenti composti organici volatili in essi contenute sono esentate dalla tassa secondo l’articolo 2 lettera a OCOV su richiesta dei produttori; le tasse già pagate sono rimborsate su richiesta.
 
-Esenzione dei disinfettanti dalla tassa d’incentivazione sui COV
+###### Art. 4 Rimborso della tassa d’incentivazione sui COV
 
-1 I disinfettanti di cui ai numeri di tariffa 3808.9410 e 3808.9480 sono cancellati
+<sup>1</sup> Le domande di rimborso di cui all’articolo 3 devono essere presentate all’Amministrazione federale delle dogane nella forma da essa ammessa.
 
-dall’elenco delle sostanze dell’allegato 2 dell’ordinanza del 12 novembre 19975
-concernente la tassa d’incentivazione sui composti organici volatili (OCOV).
-2 Le tasse d’incentivazione riscosse all’importazione di disinfettanti di cui al capo-
+<sup>2</sup> Le domande di rimborso di cui all’articolo 3 capoverso 2 devono essere presentate entro il 31 agosto 2020.
 
-verso 1 sono rimborsate su richiesta.
-3 Se i disinfettanti di cui al capoverso 1 sono prodotti in Svizzera, le sostanze conte-
+<sup>3</sup> Le domande di rimborso di cui all’articolo 3 capoverso 3 possono essere presentate mensilmente, ma al più tardi entro il 31 marzo 2022.[^6]
 
-nenti composti organici volatili in essi contenute sono esentate dalla tassa secondo
-l’articolo 2 lettera a OCOV su richiesta dei produttori; le tasse già pagate sono
-rimborsate su richiesta.
-Art. 4
+<sup>4</sup> Non si ha diritto al rimborso di somme inferiori a 300 franchi.
 
-Rimborso della tassa d’incentivazione sui COV
+<sup>5</sup> I capoversi 1, 3 e 4 si applicano anche al rimborso della tassa d’incentivazione sulle sostanze contenenti COV contenute in disinfettanti di cui ai numeri di tariffa 3003.9000 e 3004.9000.
 
-1 Le domande di rimborso di cui all’articolo 3 devono essere presentate all’Am-
+###### Art. 5[^7]
 
-ministrazione federale delle dogane nella forma da essa ammessa.
-2 Le domande di rimborso di cui all’articolo 3 capoverso 2 devono essere presentate
+###### Art. 6 Proroga del termine per l’utilizzo di carta termica con bisfenoli
 
-entro il 31 agosto 2020.
-3 Le domande di rimborso di cui all’articolo 3 capoverso 3 possono essere presentate
+Il divieto di utilizzo di carta termica con bisfenolo A (n. CAS 80-05-7) o bisfenolo S (n. CAS-NE 80-09-1) con un contenuto in massa dello 0,02 per cento o superiore di cui all’allegato 1.10 numero 1 capoverso 3 dell’ordinanza del 18 maggio 2005[^8] sulla riduzione dei rischi inerenti ai prodotti chimici non si applica sino al 15 dicembre 2020.
 
-mensilmente, ma al più tardi entro il 15 dicembre 2020.
-4 Non si ha diritto al rimborso di somme inferiori a 300 franchi.
-5 I capoversi 1, 3 e 4 si applicano anche al rimborso della tassa d’incentivazione
-sulle sostanze contenenti COV contenute in disinfettanti di cui ai numeri di tariffa
-3003.9000 e 3004.9000.
+###### Art. 7 Entrata in vigore e durata di validità
 
-Art. 56
-Art. 6
+<sup>1</sup> La presente ordinanza entra in vigore il 15 giugno 2020, fatti salvi i capoversi 2, 3 e 4, con effetto sino al 15 dicembre 2020.
 
-Proroga del termine per l’utilizzo di carta termica con bisfenoli
+<sup>1bis</sup> Fatto salvo il capoverso 1<sup>ter</sup>, la durata di validità della presente ordinanza è prorogata sino al 31 marzo 2022.[^9]
 
-Il divieto di utilizzo di carta termica con bisfenolo A (n. CAS 80-05-7) o bisfenolo S
-(n. CAS-NE 80-09-1) con un contenuto in massa dello 0,02 per cento o superiore di
-cui all’allegato 1.10 numero 1 capoverso 3 dell’ordinanza del 18 maggio 20057 sulla
-riduzione dei rischi inerenti ai prodotti chimici non si applica sino al 15 dicembre
-2020.
-Art. 7
+<sup>1ter</sup> Gli articoli 2 e 6 rimangono validi sino al 15 dicembre 2020.[^10]
 
-Entrata in vigore e durata di validità
+<sup>2</sup> L’articolo 3 entra retroattivamente in vigore il 28 febbraio 2020 con effetto sino al 31 agosto 2020.
 
-1 La presente ordinanza entra in vigore il 15 giugno 2020, fatti salvi i capoversi 2, 3
+<sup>2bis</sup> La durata di validità dell’articolo 3 è prorogata sino al 31 dicembre 2021.[^11]
 
-e 4, con effetto sino al 15 dicembre 2020.
-2 L’articolo 3 entra retroattivamente in vigore il 28 febbraio 2020 con effetto sino al
+<sup>3</sup> L’articolo 5 entra retroattivamente in vigore il 1° maggio 2020 con effetto sino al 31 luglio 2020.
 
-31 agosto 2020.
+<sup>4</sup> L’articolo 6 entra retroattivamente in vigore il 1° giugno 2020.
 
-5
-6
-7
-
-2
-
-RS 814.018
-Vedi l’art. 7 cpv. 3.
-RS 814.81
-
-Ordinanza COVID-19 diritto ambientale
-
-814.203
-
-3 L’articolo 5 entra retroattivamente in vigore il 1° maggio 2020 con effetto sino al
-
-31 luglio 2020.
-4 L’articolo 6 entra retroattivamente in vigore il 1° giugno 2020.
-
-3
-
-814.203
-
-4
-
-Protezione dell’equilibrio ecologico
+[^1]: RS 813.1
+[^2]: RS 814.01
+[^3]: RS 814.20
+[^4]: RS 814.201
+[^5]: RS 814.018
+[^6]: Nuovo testo giusta il n. I dell’O del 19 ago. 2020, in vigore dal 1° set. 2020 (RU 2020 3593).
+[^7]: Vedi l’art. 7 cpv. 3.
+[^8]: RS 814.81
+[^9]: Introdotto dal n. I dell’O del 19 ago. 2020, in vigore dal 1° set. 2020 (RU 2020 3593).
+[^10]: Introdotto dal n. I dell’O del 19 ago. 2020, in vigore dal 1° set. 2020 (RU 2020 3593).
+[^11]: Introdotto dal n. I dell’O del 19 ago. 2020, in vigore dal 1° set. 2020 (RU 2020 3593).
