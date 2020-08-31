@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/2823/show_as_json"
+version: "2020-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/2830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>sur le temps de travail dans l'administration cantonale
 
-du 29.11.2011 (état 01.01.2020)
+du 29.11.2011 (état 01.09.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -82,6 +82,8 @@ ordonne:[^1]
 <sup>1</sup> La durée hebdomadaire du travail est effectuée en principe du lundi au vendredi, voire au samedi, avec l’autorisation du chef de service.
 
 <sup>2</sup> La durée de travail ordinaire est de 8h24 par jour (heures industrielles 8h40), respectivement 42 heures par semaine.
+
+<sup>2<sup>bis</sup></sup> La durée hebdomadaire du travail est réduite pro rata temporis d’une heure pour les collaborateurs qui ont atteint l’âge flexible de la retraite. \*
 
 <sup>3</sup> Le SRH est l’instance de référence en matière de temps de travail. \*
 
@@ -337,6 +339,7 @@ RCV BO/Abl. 50/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 29.11.2011 | 01.01.2012 | Acte législatif | première version | BO/Abl. 50/2011 |
+| 18.12.2019 | 01.09.2020 | Art. 6 al. 2<sup>bis</sup> | introduit | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 6 al. 3 | modifié | RO/AGS 2020-011 |
 
 # Tableau des modifications par disposition
@@ -344,6 +347,7 @@ RCV BO/Abl. 50/2011
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 29.11.2011 | 01.01.2012 | première version | BO/Abl. 50/2011 |
+| Art. 6 al. 2<sup>bis</sup> | 18.12.2019 | 01.09.2020 | introduit | RO/AGS 2020-011 |
 | Art. 6 al. 3 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 
 [^1]: Dans le présent règlement, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
