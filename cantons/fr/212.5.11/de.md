@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.11"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.11/versions/5126/show_as_json"
+version: "2020-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.11/versions/6594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Kindes- und Erwachsenenschutz
 
 (KESV)
 
-vom 18.12.2012 (Fassung in Kraft getreten am 01.07.2015)
+vom 18.12.2012 (Fassung in Kraft getreten am 01.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 2 Meldepflicht (Art. 1 Abs. 3 KESG)
 
-<sup>1</sup> Gemäss Artikel 443 Abs. 2 des Zivilgesetzbuchs (ZGB) sind Personen, die in amtlicher Tätigkeit von einer Person erfahren, die hilfsbedürftig erscheint, dazu verpflichtet, der Schutzbehörde darüber Meldung zu erstatten.
+<sup>1</sup> Gemäss den Artikeln 314d und 443 Abs. 2 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB) sind Personen, die in amtlicher Tätigkeit von einer Person erfahren, die hilfsbedürftig erscheint, dazu verpflichtet, der Schutzbehörde darüber Meldung zu erstatten.
 
 ###### Art. 3 Nachgewiesene Kompetenzen der Beisitzerinnen und Beisitzer (Art. 2 Abs. 2 KESG)
 
@@ -327,12 +327,14 @@ beschliesst:
 | 26.03.2013 | Art. 10 | geändert | 01.01.2013 | 2013_019 |
 | 22.06.2015 | Art. 9 | geändert | 01.07.2015 | 2015_057 |
 | 22.06.2015 | Art. 10 | geändert | 01.07.2015 | 2015_057 |
+| 25.08.2020 | Art. 2 Abs. 1 | geändert | 01.09.2020 | 2020_099 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.12.2012 | 01.01.2013 | 2012_129 |
+| Art. 2 Abs. 1 | geändert | 25.08.2020 | 01.09.2020 | 2020_099 |
 | Art. 9 | geändert | 26.03.2013 | 01.01.2013 | 2013_019 |
 | Art. 9 | geändert | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 10 | geändert | 26.03.2013 | 01.01.2013 | 2013_019 |

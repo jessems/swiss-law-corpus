@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.11"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.11/versions/5126/show_as_json"
+version: "2020-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.11/versions/6594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la protection de l'enfant et de l'adulte
 
 (OPEA)
 
-du 18.12.2012 (version entrée en vigueur le 01.07.2015)
+du 18.12.2012 (version entrée en vigueur le 01.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 2 Obligation d'aviser (art. 1 al. 3 LPEA)
 
-<sup>1</sup> Conformément à l'article 443 al. 2 du code civil (CC), toute personne qui, dans l'exercice d'une fonction officielle, a connaissance du cas d'une personne semblant avoir besoin d'aide est tenue d'en informer l'autorité de protection.
+<sup>1</sup> En vertu des articles 314d et 443 al. 2 du code civil suisse du 10 décembre 1907 (CC), toute personne qui, dans l'exercice d'une fonction officielle, a connaissance du cas d'une personne semblant avoir besoin d'aide est tenue d'en informer l'autorité de protection.
 
 ###### Art. 3 Compétences attestées des assesseur-e-s (art. 2 al. 2 LPEA)
 
@@ -327,12 +327,14 @@ Arrête:
 | 26.03.2013 | Art. 10 | modifié | 01.01.2013 | 2013_019 |
 | 22.06.2015 | Art. 9 | modifié | 01.07.2015 | 2015_057 |
 | 22.06.2015 | Art. 10 | modifié | 01.07.2015 | 2015_057 |
+| 25.08.2020 | Art. 2 al. 1 | modifié | 01.09.2020 | 2020_099 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2012 | 01.01.2013 | 2012_129 |
+| Art. 2 al. 1 | modifié | 25.08.2020 | 01.09.2020 | 2020_099 |
 | Art. 9 | modifié | 26.03.2013 | 01.01.2013 | 2013_019 |
 | Art. 9 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 10 | modifié | 26.03.2013 | 01.01.2013 | 2013_019 |
