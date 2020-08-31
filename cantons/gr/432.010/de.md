@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/188816/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/251083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über Ausbildungsstätten im
 Gesundheits- und Sozialwesen (VOzAGSG)
-Vom 14. Dezember 2004 (Stand 1. Januar 2014)
+Vom 14. Dezember 2004 (Stand 1. September 2020)
 
 Gestützt auf Art. 19 des Gesetzes über Ausbildungsstätten im Gesundheits- und
 Sozialwesen1)
@@ -34,9 +34,7 @@ die finanziellen Verhältnisse sind nach anerkannten kaufmännischen Grundsätze
 e)
 dem Kanton wird ein angemessenes Mitspracherecht im strategischen Leitungsorgan der Ausbildungsstätte gewährt.
 2
-Die Anerkennung einer Ausbildungsstätte, welche vor In-Kraft-Treten des Gesetzes
-über Ausbildungsstätten im Gesundheits- und Sozialwesen ausgesprochen wurde,
-behält ihre Gültigkeit.
+Die Anerkennung einer Ausbildungsstätte, welche vor In-Kraft-Treten des Gesetzes über Ausbildungsstätten im Gesundheits- und Sozialwesen ausgesprochen wurde, behält ihre Gültigkeit.
 Art. 2
 
 Anerkennung von Ausbildungsgängen
@@ -74,8 +72,7 @@ des Ausbildungsgangs widerrufen und Beitragsleistungen einstellen.
 Art. 5
 Leistungsvereinbarungen
 1
-Ausbildungsstätten, die vom Kanton Beiträge erhalten, haben mit der Regierung
-eine Leistungsvereinbarung abzuschliessen.
+Ausbildungsstätten, die vom Kanton Beiträge erhalten, haben mit der Regierung eine Leistungsvereinbarung abzuschliessen.
 2
 Die Leistungsvereinbarung hat insbesondere zu enthalten:
 a)
@@ -90,8 +87,8 @@ Budgetverfahren, die Rechnungslegung und die Verwendung des Kantonsbeitrags;
 e)
 die Anforderungen an die Berichterstattung.
 3
-Für die Beitragsbemessung sind soweit verfügbar Vergleichszahlen für gleiche oder
-ähnliche Ausbildungen zu berücksichtigen.
+Für die Beitragsbemessung sind soweit verfügbar Vergleichszahlen für gleiche
+oder ähnliche Ausbildungen zu berücksichtigen.
 
 2. Bildungszentrum Gesundheit und Soziales (BGS)
 2.1. SCHULRAT UND REVISIONSSTELLE
@@ -112,8 +109,8 @@ Die Revisionsstelle kann auf bestimmte oder unbestimmte Zeit gewählt und beauft
 Art. 7
 Vorbereitung personalrechtlicher Entscheide
 1
-Verfügungen und Beschlüsse personalrechtlicher Natur im Sinne von Artikel 63 der
-Verordnung über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden1) werden durch das Bildungszentrum vorbereitet.
+Verfügungen und Beschlüsse personalrechtlicher Natur im Sinne von Artikel 63
+der Verordnung über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden2) werden durch das Bildungszentrum vorbereitet.
 Art. 8
 Rechnungsführung
 1
@@ -133,24 +130,36 @@ Die Abschreibung der Sachanlagen richtet sich nach den Bestimmungen der kantonal
 Aktivierungen sind nur für Investitionsausgaben und nur im Rahmen des bewilligten Budgets zulässig. Investitionsausgaben für Sachanlagen unter 200 000 Franken
 pro Einheit müssen nicht aktiviert werden. *
 Art. 10
-Rückstellungen und zweckgebundene Reserven *
+Rückstellungen und Reserven *
 1
-Um drohende Verluste zu decken, sind Rückstellungen zu bilden.
+Eine Rückstellung ist zu bilden, wenn folgende Voraussetzungen kumulativ erfüllt
+sind: *
+a) * es handelt sich um eine gegenwärtige Verpflichtung, deren Ursprung in einem
+Ereignis vor dem Bilanzstichtag liegt;
+b) * der Mittelabfluss ist zur Erfüllung der Verpflichtung wahrscheinlich;
+c) * die Höhe der Verpflichtung kann zuverlässig geschätzt werden;
+d) * der Betrag ist wesentlich.
 2
-Werden für Beschaffungen oder Vorhaben genehmigte Budgetmittel innerhalb der
-Rechnungsperiode nicht beansprucht, können zweckgebundene Reserven gebildet
-werden. *
-3
-Rückstellungen und zweckgebundene Reserven sind offen auszuweisen, bestimmungsgemäss zu verwenden und aufzulösen, sobald die Voraussetzungen hinfällig
-sind. *
+Werden bei einer Finanzierung mittels Defizitbeitrag für Beschaffungen oder Vorhaben genehmigte Budgetmittel innerhalb der Rechnungsperiode nicht beansprucht,
+können zweckgebundene Reserven gebildet werden. *
 
-1)
+2)
 
 Nunmehr Art. 65 und 59 des Personalgesetzes, BR 170.400
 
 3
 
 432.010
+3
+
+Rückstellungen und Reserven sind offen auszuweisen, bestimmungsgemäss zu verwenden und aufzulösen, sobald die Voraussetzungen hinfällig sind. *
+4
+Bei einer Finanzierung mittels Globalbeitrag sind Jahresgewinne zur Abdeckung
+künftiger Verluste den allgemeinen Reserven zuzuweisen. *
+5
+Die allgemeinen Reserven dürfen insgesamt zwölf Prozent des Bruttoaufwands
+nicht übersteigen. Wenn die allgemeinen Reserven den Maximalwert erreichen, ist
+der darüber hinaus ausbezahlte Kantonsbeitrag zurückzuzahlen. *
 Art. 11
 Bewertung
 1
@@ -158,8 +167,7 @@ Das Umlaufvermögen wird nach kaufmännischen Grundsätzen bewertet. Die flüssi
 Nominalwert, die Wertschriften zum Kurswert am Bilanzstichtag, die Wertschriften
 ohne Kurswert zu Anschaffungskosten bewertet. *
 2
-Das Anlagevermögen ist höchstens zu seinem Beschaffungs- oder Herstellungswert
-unter Abzug der notwendigen Abschreibungen zu bilanzieren.
+Das Anlagevermögen ist höchstens zu seinem Beschaffungs- oder Herstellungswert unter Abzug der notwendigen Abschreibungen zu bilanzieren.
 3
 Das Fremdkapital wird zum Nominalwert bewertet.
 Art. 12
@@ -187,7 +195,12 @@ Budgetvorgaben
 1
 Das Budget ist nach den formellen und materiellen Vorgaben des Departements zu
 erstellen.
+
+4
+
+432.010
 2
+
 In Bezug auf den Einsatz von Personal und Sachmitteln gelten Vorgaben für die
 kantonale Verwaltung ausschliesslich sinngemäss und pauschal.
 Art. 15
@@ -198,9 +211,7 @@ des erforderlichen Kantonsbeitrags durch den Grossen Rat.
 2
 Das genehmigte Budget ist verbindlich. Für erhebliche, defizitrelevante Abweichungen gegenüber dem Budget ist vorgängig die Genehmigung des Departements
 einzuholen.
-4
 
-432.010
 2.4. KANTONSBEITRAG UND JAHRESRECHNUNG
 Art. 16
 Beitragsbemessung
@@ -235,6 +246,10 @@ Beitragsfestsetzung
 1
 Mit der Genehmigung der Jahresrechnung legt die Regierung den Kantonsbeitrag
 an das Bildungszentrum fest.
+
+5
+
+432.010
 Art. 20
 Jahresbericht und -rechnung
 1
@@ -243,9 +258,6 @@ Jahres der Regierung zur Genehmigung zu unterbreiten.
 2
 Sie werden dem Grossen Rat in der Junisession des Folgejahres zur Kenntnis gebracht.
 
-5
-
-432.010
 2.5. RAUMBESCHAFFUNG
 Art. 21
 Einmietung in Räumlichkeiten
@@ -269,14 +281,14 @@ Ausbildungsstätten, die vor In-Kraft-Treten dieser Verordnung Kantonsbeiträge 
 4. Schlussbestimmungen
 Art. 23
 
-Änderungen bisherigen Rechts1)
+Änderungen bisherigen Rechts3)
 
 Art. 24
 In-Kraft-Treten
 1
 Diese Verordnung tritt rückwirkend am 1. Dezember 2004 in Kraft.
 
-1)
+3)
 
 6
 
@@ -298,6 +310,16 @@ Beschluss
 25.09.2012
 25.09.2012
 10.12.2013
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
 
 Inkrafttreten
 01.12.2004
@@ -312,6 +334,16 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.01.2014
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Element
 Erlass
@@ -326,6 +358,16 @@ Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 17 Abs. 2
 Art. 6 Abs. 1
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a)
+Art. 10 Abs. 1, b)
+Art. 10 Abs. 1, c)
+Art. 10 Abs. 1, d)
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10 Abs. 5
 
 Änderung
 Erstfassung
@@ -340,10 +382,29 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 5027
--
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
 
 7
 
@@ -357,8 +418,18 @@ Art. 6 Abs. 1
 Art. 9 Abs. 2
 Art. 9 Abs. 3
 Art. 10
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a)
+Art. 10 Abs. 1, b)
+Art. 10 Abs. 1, c)
+Art. 10 Abs. 1, d)
+Art. 10 Abs. 2
 Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10 Abs. 5
 Art. 11 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 2
@@ -373,8 +444,18 @@ Beschluss
 25.09.2012
 25.09.2012
 25.09.2012
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
 25.09.2012
+18.08.2020
 25.09.2012
+18.08.2020
+18.08.2020
+18.08.2020
 25.09.2012
 25.09.2012
 25.09.2012
@@ -387,8 +468,18 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.12.2012
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 01.12.2012
+01.09.2020
 01.12.2012
+01.09.2020
+01.09.2020
+01.09.2020
 01.12.2012
 01.12.2012
 01.12.2012
@@ -401,8 +492,18 @@ geändert
 aufgehoben
 geändert
 Titel geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -410,4 +511,14 @@ geändert
 
 AGS Fundstelle
 2006, 5027
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
 -
