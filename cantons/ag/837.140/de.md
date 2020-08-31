@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.140"
 title: "Dekret zur Prämienverbilligung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/6569/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/193760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1771"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 zur Prämienverbilligung (DPV)
-Vom 13. Dezember 2016 (Stand 1. August 2019)
+Vom 13. Dezember 2016 (Stand 1. September 2020)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 4 des Gesetzes zum Bundesgesetz über die Krankenversicherung
@@ -22,7 +22,8 @@ beschliesst:
 § 1
 Kantonsbeitrag
 1
-Der Kantonsbeitrag gemäss § 4 Abs. 3 KVGG für das Jahr 2019 beträgt 106,2 Millionen Franken und für das Jahr 2020 116 Millionen Franken. *
+Der Kantonsbeitrag gemäss § 4 Abs. 3 KVGG für das Jahr 2021 beträgt
+Fr. 133,5 Mio. *
 § 2
 Inkrafttreten
 1
@@ -40,7 +41,7 @@ OMMERLI
 SAR 837.200
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2016/7-51
+2016/7-51
 
 1
 
@@ -50,24 +51,29 @@ AGS 2016/7-51
 Beschluss
 12.12.2017
 25.06.2019
+23.06.2020
 
 2
 
 Inkrafttreten
 01.01.2018
 01.08.2019
+01.09.2020
 
 Element
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 1
 
 Änderung
 geändert
 geändert
+geändert
 
 AGS Fundstelle
-AGS 2017/9-29
-AGS 2019/4-02
+2017/9-29
+2019/4-02
+2020/12-03
 
 837.140
 
@@ -75,21 +81,26 @@ AGS 2019/4-02
 Element
 § 1 Abs. 1
 § 1 Abs. 1
+§ 1 Abs. 1
 
 Beschluss
 12.12.2017
 25.06.2019
+23.06.2020
 
 Inkrafttreten
 01.01.2018
 01.08.2019
+01.09.2020
 
 Änderung
 geändert
 geändert
+geändert
 
 AGS Fundstelle
-AGS 2017/9-29
-AGS 2019/4-02
+2017/9-29
+2019/4-02
+2020/12-03
 
 3
