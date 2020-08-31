@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200409/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200409-de-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 9. April 2020)
+vom 31. August 1983 (Stand am 1. September 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
@@ -106,8 +106,7 @@ Leistungsbezug durch Heimarbeit erzielt hat.
 Art. 3a9
 
 Rahmenfristen nach Aufnahme einer selbstständigen
-Erwerbstätigkeit ohne Förderung durch
-die Arbeitslosenversicherung
+Erwerbstätigkeit ohne Förderung durch die Arbeitslosenversicherung
 (Art. 9a Abs. 1 und 2 AVIG)
 
 1 Die Rahmenfristen für die Beitragszeit und für den Leistungsbezug werden nicht
@@ -677,8 +676,8 @@ Art. 14
 
 837.02
 
-Vermittlungsfähigkeit von Heimarbeitnehmern
-und Temporärarbeitnehmern44
+Vermittlungsfähigkeit von Heimarbeitnehmern und
+Temporärarbeitnehmern44
 (Art. 15 Abs. 1 AVIG)
 
 1 ...45
@@ -1969,8 +1968,8 @@ Art. 46a165
 
 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 174).
-164 Aufgehoben durch Ziff. I 2 der V vom 20. März 2020 über Massnahmen im Zusammenhang mit dem Coronavirus (COVID-19) zur Kurzarbeitsentschädigung und zur Abrechnung der Sozialversicherungsbeiträge, mit Wirkung vom 21. März bis zum 20. Sept. 2020
-(AS 2020 875).
+164 Aufgehoben durch Ziff. I der V vom 26. Aug. 2020, mit Wirkung vom 1. Sept. 2020 bis
+zum 31. Dez. 2020 (AS 2020 3611).
 165 Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch
 Ziff. I der V vom 24. Nov. 1999, mit Wirkung seit 1. Jan. 2000 (AS 2000 174).
 
@@ -2093,7 +2092,9 @@ Karenzzeit
 1 Die Karenzzeit wird bestimmt, indem die Abrechnungsperioden zusammengezählt
 
 werden, für die eine Kurzarbeits- oder Schlechtwetterentschädigung bezogen wurde.
-2 ...170
+2 Vom anrechenbaren Arbeitsausfall wird für jede Abrechnungsperiode eine Karenz-
+
+zeit von einem Tag abgezogen.170
 3 ...171
 
 168
@@ -2102,8 +2103,8 @@ Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 169 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-170 Aufgehoben durch Ziff. I 2 der V vom 20. März 2020 über Massnahmen im Zusammenhang mit dem Coronavirus (COVID-19) zur Kurzarbeitsentschädigung und zur Abrechnung der Sozialversicherungsbeiträge, mit Wirkung vom 21. März bis zum 20. Sept. 2020
-(AS 2020 875).
+170 Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 1. Sept. 2020
+(AS 2020 2875).
 171 Eingefügt durch Ziff. I der V vom 19. Sept. 2003 (AS 2003 3491). Fassung gemäss Ziff. I
 der V vom 13. Jan. 2016, in Kraft vom 1. Febr. 2016 bis zum 31. Juli 2017
 (AS 2016 351).
@@ -2296,6 +2297,11 @@ Begrenzung des anrechenbaren Arbeitsausfalles
 
 Art. 57b178
 
+Höchstdauer der Kurzarbeitsentschädigung
+(Art. 35 Abs. 2 AVIG)
+
+Die Höchstdauer der Kurzarbeitsentschädigung wird um sechs Abrechnungsperioden verlängert.
+
 174
 175
 
@@ -2315,8 +2321,7 @@ Eingefügt durch Ziff. I der V vom 11. Dez. 1995, in Kraft seit 1. Jan. 1996
 Aufgehoben durch Ziff. I 2 der V vom 8. April 2020 über ergänzende Massnahmen im
 Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, mit Wirkung vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
 Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I
-der V vom 13. Jan. 2016, in Kraft vom 1. Febr. 2016 bis zum 31. Juli 2017
-(AS 2016 351).
+der V vom 1. Juli 2020, in Kraft vom 1. Sept. 2020 zum 31. Dez. 2021 (AS 2020 2875).
 
 Arbeitslosenversicherungsverordnung
 
@@ -2448,9 +2453,8 @@ Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2132).
 181 Aufgehoben durch Ziff. I der V vom 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 295).
-182 Fassung gemäss Ziff. I 2 der V vom 8. April 2020 über ergänzende Massnahmen im
-Zusammenhang mit dem Coronavirus im Bereich der Arbeitslosenversicherung, in Kraft
-vom 9. April 2020 bis zum 31. Aug. 2020 (AS 2020 1201).
+182 Fassung gemäss Ziff. I der V vom 26. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum
+31. Dez. 2020 (AS 2020 3611).
 
 36
 
@@ -2966,8 +2970,8 @@ mindestens vier Wochen vor Beginn der betreffenden Massnahme bei der kantonalen 
 
 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-208 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Aufgehoben durch Ziff.
-I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
+208 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Aufgehoben durch
+Ziff. I der V vom 11. März 2011, mit Wirkung seit 1. April 2011 (AS 2011 1179).
 209 Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828). Fassung gemäss Ziff. I
 der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
 210 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
@@ -3405,8 +3409,6 @@ Gesuch um Taggelder243
 
 1 Das Gesuch muss mindestens enthalten:
 
-a.
-
 239
 240
 241
@@ -3414,7 +3416,14 @@ a.
 243
 244
 
+a.
+
 Angaben über die beruflichen Kenntnisse;
+
+b.
+
+den Nachweis angemessener Kenntnisse in der Geschäftsführung oder eine
+Bescheinigung, dass solche Kenntnisse in einem entsprechenden Kurs erworben worden sind; und
 
 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
@@ -3432,15 +3441,9 @@ Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 51
 
 837.02
+c.
 
 Arbeitslosenversicherung
-
-b.
-
-den Nachweis angemessener Kenntnisse in der Geschäftsführung oder eine
-Bescheinigung, dass solche Kenntnisse in einem entsprechenden Kurs erworben worden sind; und
-
-c.
 
 Angaben zum Grobprojekt, insbesondere:
 1. ein Konzept zur selbständigen Geschäftstätigkeit mit Angaben zum
