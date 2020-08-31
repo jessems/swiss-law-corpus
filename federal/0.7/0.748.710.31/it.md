@@ -4,1161 +4,295 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protocollo del 24 febbraio 1988 per la repressione degli atti illeciti di violenza negli aeroporti adibiti all'aviazione civile internazionale, complementare alla Convenzione per la repressione di atti illeciti contro la sicurezza dell'aviazione civile, fatta a Montreal il 23 settembre 1971"
 lang: "it"
-version: "2016-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20160308/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20160308-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20200901/it/xml/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20200901-it-xml-2.xml"
+format: "akn"
 ---
 
-Traduzione1
-
 0.748.710.31
 
-Protocollo
-per la repressione degli atti illeciti di violenza
-negli aeroporti adibiti all’aviazione civile internazionale,
-complementare alla Convenzione per la repressione di atti illeciti
-contro la sicurezza dell’aviazione civile,
-fatta a Montreal il 23 settembre 1971
+[^1]ru Traduzione
+
+Protocollo<br>per la repressione degli atti illeciti di violenza<br>negli aeroporti adibiti all’aviazione civile internazionale,<br>complementare alla Convenzione per la repressione di atti illeciti<br>contro la sicurezza dell’aviazione civile,<br>fatta a Montreal il 23 settembre 1971
+
 Concluso a Montreal il 24 febbraio 1988
-Approvato dall’Assemblea federale il 18 giugno 19902
+
+Approvato dall’Assemblea federale il 18 giugno 1990[^2]
+
 Ratificato dalla Svizzera con strumento depositato il 9 ottobre 1990
+
 Entrato in vigore per la Svizzera l’8 novembre 1990
 
-(Stato 8 marzo 2016)
+(Stato 1° settembre 2020)
 
 Gli Stati parti al presente protocollo,
-considerando che gli atti illeciti di violenza che pongono a repentaglio o sono di
-natura tale da porre a repentaglio la sicurezza delle persone negli aeroporti adibiti
-all’aviazione civile internazionale o che pregiudicano la sicurezza della gestione di
-tali aeroporti, minano la fiducia dei popoli di tutto il mondo nella sicurezza di tali
-aeroporti, e turbano la sicurezza e l’andamento ordinato dell’aviazione civile in tutti
-gli Stati;
-considerando che tali atti sono motivo di grave preoccupazione per la Comunità
-internazionale e che, al fine di prevenirli, è urgente prevedere misure appropriate per
-la punizione degli autori di tali atti;
-considerando che è necessario adottare disposizioni complementari a quelle della
-Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione
-civile, fatta a Montreal il 23 settembre 19713, per far fronte a tali atti illeciti di
-violenza negli aeroporti adibiti all’aviazione civile internazionale,
+
+considerando che gli atti illeciti di violenza che pongono a repentaglio o sono di natura tale da porre a repentaglio la sicurezza delle persone negli aeroporti adibiti all’aviazione civile internazionale o che pregiudicano la sicurezza della gestione di tali aeroporti, minano la fiducia dei popoli di tutto il mondo nella sicurezza di tali aeroporti, e turbano la sicurezza e l’andamento ordinato dell’aviazione civile in tutti gli Stati;
+
+considerando che tali atti sono motivo di grave preoccupazione per la Comunità internazionale e che, al fine di prevenirli, è urgente prevedere misure appropriate per la punizione degli autori di tali atti;
+
+considerando che è necessario adottare disposizioni complementari a quelle della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, fatta a Montreal il 23 settembre 1971[^3], per far fronte a tali atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale,
+
 hanno convenuto le seguenti disposizioni:
 
-Art. I
-Il presente Protocollo integra la Convenzione per la repressione di atti illeciti contro
-la sicurezza dell’aviazione civile fatta a Montreal il 23 settembre 19714 (in appresso
-denominata «la Convenzione»). La Convenzione ed il Protocollo saranno considerati
-ed interpretati tra le Parti al presente Protocollo come un solo ed unico strumento.
-
-RU 1990 1935; FF 1989 III 375
-1
-Dal testo originale francese.
-2
-RU 1990 1934
-3
-RS 0.748.710.3
-4
-RS 0.748.710.3
-
-1
-
-0.748.710.31
-
-Aviazione
-
-Art. II e III
-…5
-Art. IV
-Il presente Protocollo è aperto il 24 febbraio 1988 a Montreal alla firma degli Stati
-partecipanti alla Conferenza internazionale di diritto aereo, svoltasi a Montreal dal 9
-al 24 febbraio 1988. Dopo il 1° marzo 1988, esso sarà aperto alla firma di tutti gli
-Stati a Londra, Mosca, Washington e Montreal, fino alla sua entrata in vigore ai
-sensi dell’articolo VI.
-Art. V
-1. Il presente Protocollo sarà sottoposto alla ratifica degli Stati firmatari.
-2. Ogni Stato che non è uno Stato contraente della Convenzione può ratificare il
-presente Protocollo se contestualmente ratifica la Convenzione, o vi aderisce, in
-conformità con l’articolo 15 di quest’ultima.
-3. Gli strumenti di ratifica saranno depositati presso i governi degli Stati Uniti
-d’America, del Regno Unito di Gran Bretagna e d’Irlanda del Nord e dell’Unione
-delle Repubbliche socialiste sovietiche, o presso l’Organizzazione dell’aviazione civile internazionale, designate da detti strumenti come depositari.
-Art. VI
-1. Non appena dieci degli Stati firmatari avranno depositato i loro strumenti di
-ratifica del presente Protocollo, esso entrerà in vigore tra gli stessi il trentesimo
-giorno dopo la data di deposito del decimo strumento di ratifica. Nei confronti di
-ciascuno Stato che depone il proprio strumento di ratifica successivamente a tale
-data, esso entrerà in vigore il trentesimo giorno dopo il deposito del suo strumento di
-ratifica.
-2. A partire dalla sua entrata in vigore, il presente Protocollo sarà registrato dai
-depositari, ai sensi dell’articolo 102 della Carta delle Nazioni Unite6 e dell’articolo
-83 della Convenzione sull’Aviazione Civile internazionale (Chicago, 1944)7.
-Art. VII
-1. Dopo la sua entrata in vigore, il presente Protocollo sarà aperto all’adesione di
-ogni Stato non firmatario.
-2. Ogni Stato che non è Stato contraente della Convenzione può aderire al presente
-Protocollo se contestualmente ratifica la Convenzione, o vi aderisce in conformità
-con l’articolo 15 di quest’ultima.
-
-5
-6
-7
-
-2
-
-Le mod. possono essere consultate alla RU 1990 1935.
-RS 0.120
-RS 0.748.0
-
-Repressione di atti illeciti di violenza negli aeroporti adibiti
-all’aviazione civile internazionale. Prot.
-
-0.748.710.31
-
-3. Gli strumenti di adesione saranno depositati presso i depositari e l’adesione produrrà i suoi effetti il trentesimo giorno dopo tale deposito.
-Art. VIII
-1. Ogni Parte al presente Protocollo può denunciarlo per mezzo di notifica scritta
-indirizzata ai depositari.
-2. La denuncia produrrà i suoi effetti sei mesi dopo la data alla quale la notifica è
-stata ricevuta dai depositari.
-3. La denuncia del presente Protocollo non ha di per sé effetto di una denuncia della
-Convenzione.
-4. La denuncia della Convenzione da parte di uno Stato contraente della Convenzione, completata dal presente Protocollo, ha anche effetto di denuncia del presente
-Protocollo.
-Art. IX
-1. I depositari informeranno sollecitamente tutti gli Stati che hanno firmato il presente Protocollo o vi hanno aderito, nonché tutti gli Stati che hanno firmato la Convenzione o vi hanno aderito:
-a)
-
-della data di ciascuna firma e della data del deposito di ciascun strumento di
-ratifica del presente Protocollo o di adesione a quest’ultimo;
-
-b)
-
-della ricezione di ogni notifica di denuncia del presente Protocollo, e della
-data di tale ricezione.
-
-2. I depositari notificheranno altresì agli Stati di cui al paragrafo 1 la data alla quale
-il presente Protocollo è entrato in vigore in conformità con l’articolo VI.
-In fede di che i sottoscritti Plenipotenziari, a tal fine debitamente autorizzati, hanno
-firmato il presente Protocollo.
-Fatto a Montreal, il 24 febbraio 1988, in quattro originali, ciascuno in quattro testi
-autentici redatti in lingua francese, inglese, spagnola e russa.
-(Seguono le firme)
-
-3
-
-0.748.710.31
-
-Aviazione
-
-Campo d’applicazione l’8 marzo 20168
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Albania
-Algeria
-Andorra*
-Angola
-Antigua e Barbuda
-Arabia Saudita
-Argentina
-Armenia
-Australia
-Austria
-Azerbaigian
-Bahamas
-Bahrein
-Bangladesh
-Barbados
-Belarus
-Belgio
-Belize
-Benin
-Bhutan
-Bolivia
-Bosnia e Erzegovina
-Botswana
-Brasile
-Brunei
-Bulgaria
-Burkina Faso
-Cambogia
-Camerun
-Canada
-Capo Verde
-Ceca, Repubblica
-Cile
-Cina*
-Hong Kong
-Macao
-Cipro
-
-29 aprile
-6 ottobre
-22 maggio
-16 gennaio
-12 luglio
-21 febbraio
-12 febbraio
-10 settembre
-23 ottobre
-28 dicembre
-23 marzo
-2 maggio
-12 febbraio
-27 giugno
-12 settembre
-1° maggio
-20 aprile
-10 giugno
-19 aprile
-26 agosto
-1° febbraio
-15 agosto
-30 ottobre
-9 maggio
-20 dicembre
-26 marzo
-8 dicembre
-8 novembre
-13 marzo
-2 agosto
-12 settembre
-25 marzo
-15 agosto
-5 marzo
-18 giugno
-19 settembre
-23 aprile
-
-8
-
-4
-
-Entrata in vigore
-
-2002 A
-1995 A
-2006 A
-2008 A
-2010 A
-1989
-1992
-2002 A
-1990 A
-1989
-2000 A
-2008
-1996 A
-2005 A
-2002 A
-1989
-1999
-1998 A
-2004
-2005 A
-2002
-1994 S
-2000 A
-1997
-2000 A
-1991
-1998 A
-1996 A
-2003
-1993
-2002 A
-1993 S
-1989
-1999
-1997
-2002
-2002 A
-
-29 maggio
-5 novembre
-21 giugno
-15 febbraio
-11 agosto
-6 agosto
-13 marzo
-10 ottobre
-22 novembre
-27 gennaio
-22 aprile
-1° giugno
-13 marzo
-27 luglio
-12 ottobre
-6 agosto
-20 maggio
-10 luglio
-19 maggio
-25 settembre
-3 marzo
-6 marzo
-29 novembre
-8 giugno
-19 gennaio
-25 aprile
-7 gennaio
-8 dicembre
-8 dicembre
-1° settembre
-12 ottobre
-1° gennaio
-14 settembre
-4 aprile
-1° luglio
-19 settembre
-23 maggio
-
-2002
-1995
-2006
-2008
-2010
-1989
-1992
-2002
-1990
-1990
-2000
-2008
-1996
-2005
-2002
-1989
-1999
-1998
-2004
-2005
-2002
-1992
-2000
-1997
-2001
-1991
-1999
-1996
-2003
-1993
-2002
-1993
-1989
-1999
-1997
-2002
-2002
-
-RU 1990 1935, 1991 2337, 2004 1627, 2005 1613 5003, 2006 2971, 2008 3979, 2010
-3381, 2013 2727 e 2016 989.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-Repressione di atti illeciti di violenza negli aeroporti adibiti
-all’aviazione civile internazionale. Prot.
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Colombia
-Comore
-Congo (Brazzaville)
-Corea (Nord)
-Corea (Sud)
-Costa Rica
-Côte d’Ivoire
-Croazia
-Cuba
-Danimarca
-Isole Faeröer
-Dominica
-Ecuador
-Egitto
-El Salvador
-Emirati Arabi Uniti
-Estonia
-Etiopia
-Figi
-Filippine
-Finlandia
-Francia*
-Gabon
-Gambia
-Georgia
-Germania
-Ghana
-Giamaica
-Giappone
-Gibuti
-Giordania
-Grecia
-Grenada
-Guatemala
-Guinea
-Guinea equatoriale
-Guinea-Bissau
-Guyana
-Honduras
-India
-Iran
-Iraq
-Irlanda
-
-14 gennaio
-10 marzo
-27 settembre
-19 luglio
-27 giugno
-22 aprile
-13 aprile
-12 giugno
-31 ottobre
-23 novembre
-27 settembre
-26 luglio
-4 marzo
-25 luglio
-8 aprile
-9 marzo
-22 dicembre
-15 dicembre
-21 settembre
-17 dicembre
-3 aprile
-6 settembre
-13 agosto
-16 giugno
-15 febbraio
-25 aprile
-15 luglio
-18 agosto
-24 aprile
-11 giugno
-18 settembre
-25 aprile
-15 gennaio
-11 ottobre
-1° ottobre
-14 gennaio
-17 ottobre
-19 giugno
-20 gennaio
-22 marzo
-14 febbraio
-31 gennaio
-26 luglio
-
-0.748.710.31
-
-Entrata in vigore
-
-2004 A
-2008 A
-2013
-1995
-1990
-2003
-2012
-1993 S
-2001 A
-1989
-1994
-2005 A
-2004 A
-2000
-1998
-1989
-1993 A
-1999
-1992 A
-2003
-1998
-1989
-2003
-2000 A
-1999 A
-1994
-1997
-2005
-1998 A
-2004 A
-1992
-1991
-2002 A
-1994 A
-1998 A
-2004 A
-2008 A
-2004 A
-2004 A
-1995 A
-2002 A
-1990 A
-1991
-
-13 febbraio
-9 aprile
-27 ottobre
-18 agosto
-27 luglio
-22 maggio
-13 maggio
-8 ottobre
-30 novembre
-23 dicembre
-1° ottobre
-25 agosto
-3 aprile
-24 agosto
-8 maggio
-6 agosto
-21 gennaio
-14 gennaio
-21 ottobre
-16 gennaio
-3 maggio
-6 ottobre
-12 settembre
-16 luglio
-17 marzo
-25 maggio
-14 agosto
-17 settembre
-24 maggio
-11 luglio
-18 ottobre
-25 maggio
-14 febbraio
-10 novembre
-31 ottobre
-13 febbraio
-16 novembre
-19 luglio
-19 febbraio
-21 aprile
-16 marzo
-2 marzo
-25 agosto
-
-2004
-2008
-2013
-1995
-1990
-2003
-2012
-1991
-2001
-1989
-1994
-2005
-2004
-2000
-1998
-1989
-1994
-2000
-1992
-2004
-1998
-1989
-2003
-2000
-1999
-1994
-1997
-2005
-1998
-2004
-1992
-1991
-2002
-1994
-1998
-2004
-2008
-2002
-2004
-1995
-2002
-1990
-1991
-5
-
-0.748.710.31
-
-Aviazione
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Islanda
-Isole Cook
-Isole Marshall
-Israele
-Italia
-Kazakstan
-Kenya
-Kirghizistan
-Kuwait
-Laos
-Lesotho
-Lettonia
-Libano
-Liberia
-Libia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Malaysia
-Maldive
-Mali
-Malta
-Marocco
-Mauritania
-Maurizio
-Messico
-Micronesia
-Moldova
-Monaco
-Mongolia
-Montenegro
-Mozambico
-Myanmar
-Namibia
-Nauru
-Nicaragua
-Niger
-Nigeria
-Niue
-Norvegia
-Nuova Zelanda
-Oman
-
-9 maggio
-14 aprile
-30 maggio
-2 aprile
-13 marzo
-18 maggio
-5 ottobre
-28 febbraio
-8 marzo
-7 ottobre
-8 giugno
-13 aprile
-27 maggio
-10 marzo
-26 luglio
-26 febbraio
-4 dicembre
-14 novembre
-4 gennaio
-30 marzo
-8 settembre
-22 marzo
-31 ottobre
-14 giugno
-15 febbraio
-8 luglio
-17 agosto
-11 ottobre
-19 marzo
-20 giugno
-22 dicembre
-22 settembre
-9 gennaio
-16 gennaio
-20 maggio
-4 novembre
-19 agosto
-23 aprile
-23 dicembre
-25 marzo
-30 settembre
-29 maggio
-2 agosto
-27 novembre
-
-6
-
-Entrata in vigore
-
-1990
-2005 A
-1989
-1993
-1990
-1995 A
-1995
-2000 A
-1989
-2002 A
-2010 A
-1997 A
-1996
-2003
-1996 A
-2001 A
-1996 A
-2003
-1995 S
-1998
-2006
-1999 A
-1990 A
-1991 A
-2002
-2003 A
-1989
-1990
-2003 A
-1997 A
-1993 A
-1999 A
-2007 S
-2003 A
-1996 A
-2005 A
-2005 A
-2002 A
-2008
-2003 A
-2009 A
-1990
-1999
-1992 A
-
-8 giugno
-14 maggio
-6 agosto
-2 maggio
-12 aprile
-17 giugno
-4 novembre
-29 marzo
-6 agosto
-6 novembre
-8 luglio
-13 maggio
-26 giugno
-9 aprile
-25 agosto
-28 marzo
-3 gennaio
-14 dicembre
-17 settembre
-29 aprile
-8 ottobre
-21 aprile
-30 novembre
-14 luglio
-17 marzo
-7 agosto
-16 settembre
-10 novembre
-18 aprile
-20 luglio
-21 gennaio
-22 ottobre
-3 giugno
-15 febbraio
-21 giugno
-4 dicembre
-18 settembre
-23 maggio
-22 gennaio
-24 aprile
-30 ottobre
-28 giugno
-1° settembre
-27 dicembre
-
-1990
-2005
-1989
-1993
-1990
-1995
-1995
-2000
-1989
-2002
-2010
-1997
-1996
-2003
-1996
-2001
-1997
-2003
-1991
-1998
-2006
-1999
-1990
-1991
-2002
-2003
-1989
-1990
-2003
-1997
-1994
-1999
-2006
-2003
-1996
-2005
-2005
-2002
-2009
-2003
-2009
-1990
-1999
-1992
-
-Repressione di atti illeciti di violenza negli aeroporti adibiti
-all’aviazione civile internazionale. Prot.
-
-0.748.710.31
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Entrata in vigore
-
-Paesi Bassi*
-Aruba*
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)*
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito*
-Isola di Man
-Repubblica Centroafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-San Marino
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Tagikistan
-Tanzania
-Thailandia
-
-11 novembre
-12 dicembre
-
-1111
-2005
-
-11 novembre
-12 dicembre
-
-1111
-2005
-
-10 ottobre
-26 settembre
-12 ottobre
-10 aprile
-11 luglio
-23 luglio
-7 giugno
-12 agosto
-18 dicembre
-17 giugno
-15 novembre
-14 febbraio
-1° luglio
-3 settembre
-16 maggio
-31 marzo
-3 settembre
-11 giugno
-29 novembre
-9 luglio
-20 gennaio
-8 maggio
-21 maggio
-24 marzo
-6 settembre
-22 novembre
-18 luglio
-20 marzo
-27 maggio
-8 maggio
-11 febbraio
-19 ottobre
-21 settembre
-15 maggio
-27 marzo
-26 luglio
-9 ottobre
-29 febbraio
-9 marzo
-14 maggio
-
-2010
-2000
-1995 A
-1996 A
-2002 A
-2002 A
-1989
-2004
-2001
-2003 A
-1990
-1997
-1991 A
-1998
-2002
-1989
-2008 A
-1990 A
-1991
-1998 A
-2015 A
-2006 A
-2004 A
-2003
-2001 S
-1996 A
-2002 A
-1995 S
-1992 S
-1991
-1997
-1994
-1998 A
-2000
-2003 A
-1990
-1990
-1996 A
-2004
-1996 A
-
-10 ottobre
-26 ottobre
-11 novembre
-10 maggio
-10 agosto
-22 agosto
-6 agosto
-11 settembre
-17 gennaio
-17 luglio
-15 dicembre
-14 febbraio
-31 luglio
-3 ottobre
-15 giugno
-6 agosto
-10 ottobre
-11 luglio
-29 dicembre
-8 agosto
-20 febbraio
-7 giugno
-20 giugno
-24 marzo
-27 aprile
-22 dicembre
-17 agosto
-1° gennaio
-25 giugno
-7 giugno
-13 marzo
-18 novembre
-21 ottobre
-14 giugno
-26 aprile
-25 agosto
-8 novembre
-30 giugno
-8 aprile
-13 giugno
-
-2010
-2000
-1995
-1996
-2002
-2002
-1989
-2004
-2002
-2003
-1990
-1997
-1991
-1998
-2002
-1989
-2008
-1990
-1991
-1998
-2015
-2006
-2004
-2003
-1992
-1996
-2002
-1993
-1991
-1991
-1997
-1994
-1998
-2000
-2003
-1990
-1990
-1996
-2004
-1996
-7
-
-0.748.710.31
-
-Aviazione
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Vietnam
-Yemen
-
-9 febbraio
-10 dicembre
-3 aprile
-7 giugno
-7 luglio
-25 maggio
-3 gennaio
-17 marzo
-7 settembre
-3 dicembre
-7 febbraio
-9 novembre
-25 agosto
-5 gennaio
-
-Entrata in vigore
-
-1990
-2002 A
-2001 A
-1994 A
-1989
-1999 A
-1990
-1994 A
-1988
-1998 A
-1994 A
-2005 A
-1999 A
-2007 A
-
-11 marzo
-9 gennaio
-3 maggio
-7 luglio
-6 agosto
-24 giugno
-2 febbraio
-16 aprile
-6 agosto
-2 gennaio
-9 marzo
-9 dicembre
-24 settembre
-4 febbraio
-
-1990
-2003
-2001
-1994
-1989
-1999
-1990
-1994
-1989
-1999
-1994
-2005
-1999
-2007
-
-* Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
-consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
-www.icao.int oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-
-8
+###### Art. I
+
+Il presente Protocollo integra la Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile fatta a Montreal il 23 settembre 1971[^4] (in appresso denominata «la Convenzione»). La Convenzione ed il Protocollo saranno considerati ed interpretati tra le Parti al presente Protocollo come un solo ed unico strumento.
+
+###### Art. II e III
+
+...[^5]
+
+###### Art. IV
+
+Il presente Protocollo è aperto il 24 febbraio 1988 a Montreal alla firma degli Stati partecipanti alla Conferenza internazionale di diritto aereo, svoltasi a Montreal dal 9 al 24 febbraio 1988. Dopo il 1° marzo 1988, esso sarà aperto alla firma di tutti gli Stati a Londra, Mosca, Washington e Montreal, fino alla sua entrata in vigore ai sensi dell’articolo VI.
+
+###### Art. V
+
+<sup>1.</sup> Il presente Protocollo sarà sottoposto alla ratifica degli Stati firmatari.
+
+<sup>2.</sup> Ogni Stato che non è uno Stato contraente della Convenzione può ratificare il presente Protocollo se contestualmente ratifica la Convenzione, o vi aderisce, in conformità con l’articolo 15 di quest’ultima.
+
+<sup>3.</sup> Gli strumenti di ratifica saranno depositati presso i governi degli Stati Uniti d’America, del Regno Unito di Gran Bretagna e d’Irlanda del Nord e dell’Unione delle Repubbliche socialiste sovietiche, o presso l’Organizzazione dell’aviazione civile internazionale, designate da detti strumenti come depositari.
+
+###### Art. VI
+
+<sup>1.</sup> Non appena dieci degli Stati firmatari avranno depositato i loro strumenti di ratifica del presente Protocollo, esso entrerà in vigore tra gli stessi il trentesimo giorno dopo la data di deposito del decimo strumento di ratifica. Nei confronti di ciascuno Stato che depone il proprio strumento di ratifica successivamente a tale data, esso entrerà in vigore il trentesimo giorno dopo il deposito del suo strumento di ratifica.
+
+<sup>2.</sup> A partire dalla sua entrata in vigore, il presente Protocollo sarà registrato dai depositari, ai sensi dell’articolo 102 della Carta delle Nazioni Unite[^6] e dell’articolo 83 della Convenzione sull’Aviazione Civile internazionale (Chicago, 1944)[^7].
+
+###### Art. VII
+
+<sup>1.</sup> Dopo la sua entrata in vigore, il presente Protocollo sarà aperto all’adesione di ogni Stato non firmatario.
+
+<sup>2.</sup> Ogni Stato che non è Stato contraente della Convenzione può aderire al presente Protocollo se contestualmente ratifica la Convenzione, o vi aderisce in conformità con l’articolo 15 di quest’ultima.
+
+<sup>3.</sup> Gli strumenti di adesione saranno depositati presso i depositari e l’adesione produrrà i suoi effetti il trentesimo giorno dopo tale deposito.
+
+###### Art. VIII
+
+<sup>1.</sup> Ogni Parte al presente Protocollo può denunciarlo per mezzo di notifica scritta indirizzata ai depositari.
+
+<sup>2.</sup> La denuncia produrrà i suoi effetti sei mesi dopo la data alla quale la notifica è stata ricevuta dai depositari.
+
+<sup>3.</sup> La denuncia del presente Protocollo non ha di per sé effetto di una denuncia della Convenzione.
+
+<sup>4.</sup> La denuncia della Convenzione da parte di uno Stato contraente della Convenzione, completata dal presente Protocollo, ha anche effetto di denuncia del presente Protocollo.
+
+###### Art. IX
+
+<sup>1.</sup>
+
+I depositari informeranno sollecitamente tutti gli Stati che hanno firmato il presente Protocollo o vi hanno aderito, nonché tutti gli Stati che hanno firmato la Convenzione o vi hanno aderito:
+
+- a) della data di ciascuna firma e della data del deposito di ciascun strumento di ratifica del presente Protocollo o di adesione a quest’ultimo;
+- b) della ricezione di ogni notifica di denuncia del presente Protocollo, e della data di tale ricezione.
+
+<sup>2.</sup> I depositari notificheranno altresì agli Stati di cui al paragrafo 1 la data alla quale il presente Protocollo è entrato in vigore in conformità con l’articolo VI.
+
+*In fede di che*i sottoscritti Plenipotenziari, a tal fine debitamente autorizzati, hanno firmato il presente Protocollo.
+
+Fatto a Montreal, il 24 febbraio 1988, in quattro originali, ciascuno in quattro testi autentici redatti in lingua francese, inglese, spagnola e russa.
+
+(
+
+Seguono le firme
+
+)
+
+Campo d’applicazione il 1° settembre 2020
+
+| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Albania | 29 aprile | 2002 A | 29 maggio | 2002 |
+| Algeria | 6 ottobre | 1995 A | 5 novembre | 1995 |
+| Andorra<sup>*</sup> | 22 maggio | 2006 A | 21 giugno | 2006 |
+| Angola | 16 gennaio | 2008 A | 15 febbraio | 2008 |
+| Antigua e Barbuda | 12 luglio | 2010 A | 11 agosto | 2010 |
+| Arabia Saudita | 21 febbraio | 1989 | 6 agosto | 1989 |
+| Argentina | 12 febbraio | 1992 | 13 marzo | 1992 |
+| Armenia | 10 settembre | 2002 A | 10 ottobre | 2002 |
+| Australia | 23 ottobre | 1990 A | 22 novembre | 1990 |
+| Austria | 28 dicembre | 1989 | 27 gennaio | 1990 |
+| Azerbaigian | 23 marzo | 2000 A | 22 aprile | 2000 |
+| Bahamas | 2 maggio | 2008 | 1° giugno | 2008 |
+| Bahrein | 12 febbraio | 1996 A | 13 marzo | 1996 |
+| Bangladesh | 27 giugno | 2005 A | 27 luglio | 2005 |
+| Barbados | 12 settembre | 2002 A | 12 ottobre | 2002 |
+| Belarus | 1° maggio | 1989 | 6 agosto | 1989 |
+| Belgio | 20 aprile | 1999 | 20 maggio | 1999 |
+| Belize | 10 giugno | 1998 A | 10 luglio | 1998 |
+| Benin | 19 aprile | 2004 | 19 maggio | 2004 |
+| Bhutan | 26 agosto | 2005 A | 25 settembre | 2005 |
+| Bolivia | 1° febbraio | 2002 | 3 marzo | 2002 |
+| Bosnia e Erzegovina | 15 agosto | 1994 S | 6 marzo | 1992 |
+| Botswana | 30 ottobre | 2000 A | 29 novembre | 2000 |
+| Brasile | 9 maggio | 1997 | 8 giugno | 1997 |
+| Brunei | 20 dicembre | 2000 A | 19 gennaio | 2001 |
+| Bulgaria | 26 marzo | 1991 | 25 aprile | 1991 |
+| Burkina Faso | 8 dicembre | 1998 A | 7 gennaio | 1999 |
+| Cambogia | 8 novembre | 1996 A | 8 dicembre | 1996 |
+| Camerun | 13 marzo | 2003 | 8 dicembre | 2003 |
+| Canada | 2 agosto | 1993 | 1° settembre | 1993 |
+| Capo Verde | 12 settembre | 2002 A | 12 ottobre | 2002 |
+| Ceca, Repubblica | 25 marzo | 1993 S | 1° gennaio | 1993 |
+| Ciad | 12 luglio | 2017 A | 11 agosto | 2017 |
+| Cile | 15 agosto | 1989 | 14 settembre | 1989 |
+| Cina<sup>*</sup> | 5 marzo | 1999 | 4 aprile | 1999 |
+| Hong Kong | 18 giugno | 1997 | 1° luglio | 1997 |
+| Macao | 19 settembre | 2002 | 19 settembre | 2002 |
+| Cipro | 23 aprile | 2002 A | 23 maggio | 2002 |
+| Colombia | 14 gennaio | 2004 A | 13 febbraio | 2004 |
+| Comore | 10 marzo | 2008 A | 9 aprile | 2008 |
+| Congo (Brazzaville) | 27 settembre | 2013 | 27 ottobre | 2013 |
+| Corea (Nord) | 19 luglio | 1995 | 18 agosto | 1995 |
+| Corea (Sud) | 27 giugno | 1990 | 27 luglio | 1990 |
+| Costa Rica | 22 aprile | 2003 | 22 maggio | 2003 |
+| Côte d’Ivoire | 13 aprile | 2012 | 13 maggio | 2012 |
+| Croazia | 12 giugno | 1993 S | 8 ottobre | 1991 |
+| Cuba | 31 ottobre | 2001 A | 30 novembre | 2001 |
+| Danimarca | 23 novembre | 1989 | 23 dicembre | 1989 |
+| Isole Faeröer | 27 settembre | 1994 | 1° ottobre | 1994 |
+| Dominica | 26 luglio | 2005 A | 25 agosto | 2005 |
+| Dominicana, Repubblica | 21 giugno | 2016 A | 21 luglio | 2016 |
+| Ecuador | 4 marzo | 2004 A | 3 aprile | 2004 |
+| Egitto | 25 luglio | 2000 | 24 agosto | 2000 |
+| El Salvador | 8 aprile | 1998 | 8 maggio | 1998 |
+| Emirati Arabi Uniti | 9 marzo | 1989 | 6 agosto | 1989 |
+| Estonia | 22 dicembre | 1993 A | 21 gennaio | 1994 |
+| Etiopia | 15 dicembre | 1999 | 14 gennaio | 2000 |
+| Figi | 21 settembre | 1992 A | 21 ottobre | 1992 |
+| Filippine | 17 dicembre | 2003 | 16 gennaio | 2004 |
+| Finlandia | 3 aprile | 1998 | 3 maggio | 1998 |
+| Francia<sup>*</sup> | 6 settembre | 1989 | 6 ottobre | 1989 |
+| Gabon | 13 agosto | 2003 | 12 settembre | 2003 |
+| Gambia | 16 giugno | 2000 A | 16 luglio | 2000 |
+| Georgia | 15 febbraio | 1999 A | 17 marzo | 1999 |
+| Germania | 25 aprile | 1994 | 25 maggio | 1994 |
+| Ghana | 15 luglio | 1997 | 14 agosto | 1997 |
+| Giamaica | 18 agosto | 2005 | 17 settembre | 2005 |
+| Giappone | 24 aprile | 1998 A | 24 maggio | 1998 |
+| Gibuti | 11 giugno | 2004 A | 11 luglio | 2004 |
+| Giordania | 18 settembre | 1992 | 18 ottobre | 1992 |
+| Grecia | 25 aprile | 1991 | 25 maggio | 1991 |
+| Grenada | 15 gennaio | 2002 A | 14 febbraio | 2002 |
+| Guatemala | 11 ottobre | 1994 A | 10 novembre | 1994 |
+| Guinea | 1° ottobre | 1998 A | 31 ottobre | 1998 |
+| Guinea equatoriale | 14 gennaio | 2004 A | 13 febbraio | 2004 |
+| Guinea-Bissau | 17 ottobre | 2008 A | 16 novembre | 2008 |
+| Guyana | 19 giugno | 2004 A | 19 luglio | 2002 |
+| Honduras | 20 gennaio | 2004 A | 19 febbraio | 2004 |
+| India | 22 marzo | 1995 A | 21 aprile | 1995 |
+| Iran | 14 febbraio | 2002 A | 16 marzo | 2002 |
+| Iraq | 31 gennaio | 1990 A | 2 marzo | 1990 |
+| Irlanda | 26 luglio | 1991 | 25 agosto | 1991 |
+| Islanda | 9 maggio | 1990 | 8 giugno | 1990 |
+| Isole Cook | 14 aprile | 2005 A | 14 maggio | 2005 |
+| Isole Marshall | 30 maggio | 1989 | 6 agosto | 1989 |
+| Israele | 2 aprile | 1993 | 2 maggio | 1993 |
+| Italia | 13 marzo | 1990 | 12 aprile | 1990 |
+| Kazakstan | 18 maggio | 1995 A | 17 giugno | 1995 |
+| Kenya | 5 ottobre | 1995 | 4 novembre | 1995 |
+| Kirghizistan | 28 febbraio | 2000 A | 29 marzo | 2000 |
+| Kuwait | 8 marzo | 1989 | 6 agosto | 1989 |
+| Laos | 7 ottobre | 2002 A | 6 novembre | 2002 |
+| Lesotho | 8 giugno | 2010 A | 8 luglio | 2010 |
+| Lettonia | 13 aprile | 1997 A | 13 maggio | 1997 |
+| Libano | 27 maggio | 1996 | 26 giugno | 1996 |
+| Liberia | 10 marzo | 2003 | 9 aprile | 2003 |
+| Libia | 26 luglio | 1996 A | 25 agosto | 1996 |
+| Liechtenstein | 26 febbraio | 2001 A | 28 marzo | 2001 |
+| Lituania | 4 dicembre | 1996 A | 3 gennaio | 1997 |
+| Lussemburgo | 14 novembre | 2003 | 14 dicembre | 2003 |
+| Macedonia del Nord | 4 gennaio | 1995 S | 17 settembre | 1991 |
+| Madagascar | 30 marzo | 1998 | 29 aprile | 1998 |
+| Malaysia | 8 settembre | 2006 | 8 ottobre | 2006 |
+| Maldive | 22 marzo | 1999 A | 21 aprile | 1999 |
+| Mali | 31 ottobre | 1990 A | 30 novembre | 1990 |
+| Malta | 14 giugno | 1991 A | 14 luglio | 1991 |
+| Marocco | 15 febbraio | 2002 | 17 marzo | 2002 |
+| Mauritania | 8 luglio | 2003 A | 7 agosto | 2003 |
+| Maurizio | 17 agosto | 1989 | 16 settembre | 1989 |
+| Messico | 11 ottobre | 1990 | 10 novembre | 1990 |
+| Micronesia | 19 marzo | 2003 A | 18 aprile | 2003 |
+| Moldova | 20 giugno | 1997 A | 20 luglio | 1997 |
+| Monaco | 22 dicembre | 1993 A | 21 gennaio | 1994 |
+| Mongolia | 22 settembre | 1999 A | 22 ottobre | 1999 |
+| Montenegro | 9 gennaio | 2007 S | 3 giugno | 2006 |
+| Mozambico | 16 gennaio | 2003 A | 15 febbraio | 2003 |
+| Myanmar | 20 maggio | 1996 A | 21 giugno | 1996 |
+| Namibia | 4 novembre | 2005 A | 4 dicembre | 2005 |
+| Nauru | 19 agosto | 2005 A | 18 settembre | 2005 |
+| Nicaragua | 23 aprile | 2002 A | 23 maggio | 2002 |
+| Niger | 23 dicembre | 2008 | 22 gennaio | 2009 |
+| Nigeria | 25 marzo | 2003 A | 24 aprile | 2003 |
+| Niue | 30 settembre | 2009 A | 30 ottobre | 2009 |
+| Norvegia | 29 maggio | 1990 | 28 giugno | 1990 |
+| Nuova Zelanda | 2 agosto | 1999 | 1° settembre | 1999 |
+| Oman | 27 novembre | 1992 A | 27 dicembre | 1992 |
+| Paesi Bassi<sup>*</sup> | 11 novembre | 1111 | 11 novembre | 1111 |
+| Aruba<sup>*</sup> | 12 dicembre | 2005 | 12 dicembre | 2005 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba)<sup>*</sup> | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Pakistan | 26 settembre | 2000 | 26 ottobre | 2000 |
+| Palau | 12 ottobre | 1995 A | 11 novembre | 1995 |
+| Panama | 10 aprile | 1996 A | 10 maggio | 1996 |
+| Papua Nuova Guinea | 11 luglio | 2002 A | 10 agosto | 2002 |
+| Paraguay | 23 luglio | 2002 A | 22 agosto | 2002 |
+| Perù | 7 giugno | 1989 | 6 agosto | 1989 |
+| Polonia | 12 agosto | 2004 | 11 settembre | 2004 |
+| Portogallo | 18 dicembre | 2001 | 17 gennaio | 2002 |
+| Qatar | 17 giugno | 2003 A | 17 luglio | 2003 |
+| Regno Unito<sup>*</sup> | 15 novembre | 1990 | 15 dicembre | 1990 |
+| Isola di Man | 14 febbraio | 1997 | 14 febbraio | 1997 |
+| Repubblica Centroafricana | 1° luglio | 1991 A | 31 luglio | 1991 |
+| Romania | 3 settembre | 1998 | 3 ottobre | 1998 |
+| Ruanda | 16 maggio | 2002 | 15 giugno | 2002 |
+| Russia | 31 marzo | 1989 | 6 agosto | 1989 |
+| Saint Kitts e Nevis | 3 settembre | 2008 A | 10 ottobre | 2008 |
+| Saint Lucia | 11 giugno | 1990 A | 11 luglio | 1990 |
+| Saint Vincent e Grenadine | 29 novembre | 1991 | 29 dicembre | 1991 |
+| Samoa | 9 luglio | 1998 A | 8 agosto | 1998 |
+| San Marino | 20 gennaio | 2015 A | 20 febbraio | 2015 |
+| São Tomé e Príncipe | 8 maggio | 2006 A | 7 giugno | 2006 |
+| Seicelle | 21 maggio | 2004 A | 20 giugno | 2004 |
+| Senegal | 24 marzo | 2003 | 24 marzo | 2003 |
+| Serbia | 6 settembre | 2001 S | 27 aprile | 1992 |
+| Sierra Leone | 4 ottobre | 2019 A | 3 novembre | 2019 |
+| Singapore | 22 novembre | 1996 A | 22 dicembre | 1996 |
+| Siria | 18 luglio | 2002 A | 17 agosto | 2002 |
+| Slovacchia | 20 marzo | 1995 S | 1° gennaio | 1993 |
+| Slovenia | 27 maggio | 1992 S | 25 giugno | 1991 |
+| Spagna | 8 maggio | 1991 | 7 giugno | 1991 |
+| Sri Lanka | 11 febbraio | 1997 | 13 marzo | 1997 |
+| Stati Uniti | 19 ottobre | 1994 | 18 novembre | 1994 |
+| Sudafrica | 21 settembre | 1998 A | 21 ottobre | 1998 |
+| Sudan | 15 maggio | 2000 | 14 giugno | 2000 |
+| Suriname | 27 marzo | 2003 A | 26 aprile | 2003 |
+| Svezia | 26 luglio | 1990 | 25 agosto | 1990 |
+| Svizzera | 9 ottobre | 1990 | 8 novembre | 1990 |
+| Tagikistan | 29 febbraio | 1996 A | 30 giugno | 1996 |
+| Tanzania | 9 marzo | 2004 | 8 aprile | 2004 |
+| Thailandia | 14 maggio | 1996 A | 13 giugno | 1996 |
+| Togo | 9 febbraio | 1990 | 11 marzo | 1990 |
+| Tonga | 10 dicembre | 2002 A | 9 gennaio | 2003 |
+| Trinidad e Tobago | 3 aprile | 2001 A | 3 maggio | 2001 |
+| Tunisia | 7 giugno | 1994 A | 7 luglio | 1994 |
+| Turchia | 7 luglio | 1989 | 6 agosto | 1989 |
+| Turkmenistan | 25 maggio | 1999 A | 24 giugno | 1999 |
+| Ucraina | 3 gennaio | 1990 | 2 febbraio | 1990 |
+| Uganda | 17 marzo | 1994 A | 16 aprile | 1994 |
+| Ungheria | 7 settembre | 1988 | 6 agosto | 1989 |
+| Uruguay | 3 dicembre | 1998 A | 2 gennaio | 1999 |
+| Uzbekistan | 7 febbraio | 1994 A | 9 marzo | 1994 |
+| Vanuatu | 9 novembre | 2005 A | 9 dicembre | 2005 |
+| Vietnam | 25 agosto | 1999 A | 24 settembre | 1999 |
+| Yemen | 5 gennaio | 2007 A | 4 febbraio | 2007 |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+
+[^1]: RU 1990 1935; FF 1989 III 375
+[^2]: RU 1990 1934
+[^3]: RS 0.748.710.3
+[^4]: RS 0.748.710.3
+[^5]: Le mod. possono essere consultate alla RU 1990 1935.
+[^6]: RS 0.120
+[^7]: RS 0.748.0
