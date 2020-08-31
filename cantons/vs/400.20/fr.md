@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.20"
 title: "Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182076/fr"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/194801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32196"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ sur le personnel de la scolarité obligatoire et
 de l'enseignement secondaire du deuxième
 degré général et professionnel
 (OPSO)
-du 20.06.2012 (état 01.01.2020)
+du 20.06.2012 (état 01.09.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu l’article 57 de la Constitution du canton du Valais;
@@ -820,7 +820,7 @@ BO/Abl. 27/2012
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1043,7 +1043,7 @@ Art. 26a
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 01.01.2020
 01.01.2020
 01.01.2020

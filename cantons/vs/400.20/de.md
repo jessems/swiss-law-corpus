@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.20"
 title: "Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182076/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/194801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32196"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 Schulzeit und der allgemeinen Mittelschule
 und Berufsfachschule
 (VPOS)
-vom 20.06.2012 (Stand 01.01.2020)
+vom 20.06.2012 (Stand 01.09.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -806,7 +806,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1025,7 +1025,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 01.01.2020
 01.01.2020
 01.01.2020
