@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.11"
 title: "Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2015-11-30"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.11/versions/5118/show_as_json"
+version: "2020-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.11/versions/6593/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6519"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance d'application du code civil suisse
 
 (OACC)
 
-du 11.12.2012 (version entrée en vigueur le 30.11.2015)
+du 11.12.2012 (version entrée en vigueur le 01.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -62,6 +62,12 @@ Arrête:
 <sup>4</sup> Si le ou la bénéficiaire revient à meilleure fortune ou s'il est démontré que son état d'indigence n'existait pas, l'Etat peut exiger de lui le remboursement de ses prestations. La prétention doit être invoquée dans les dix ans dès l'octroi de la participation financière.
 
 <sup>5</sup> Le service chargé des relations avec le Pouvoir judiciaire est compétent pour demander le remboursement des prestations accordées.
+
+###### Art. 3a Procédure en cas d'expulsion immédiate du logement commun (art. 6 al. 6 LACC)
+
+<sup>1</sup> La Police cantonale notifie à l'auteur‑e de violence expulsé‑e qu'il ou elle a l'obligation de participer à trois entretiens auprès d'un organisme reconnu de prise en charge des auteur‑e‑s de violence domestique et lui transmet les coordonnées de l'organisme actif dans le canton de Fribourg. La Police cantonale transmet les données personnelles utiles de l'auteur‑e à l'organisme.
+
+<sup>2</sup> Si, pendant une période d'une année, plusieurs expulsions de domicile sont prononcées contre une même personne, celle-ci est astreinte à suivre une seule fois les trois entretiens obligatoires.
 
 ## 1.2 Choses trouvées (art. 69 LACC)
 
@@ -316,11 +322,13 @@ Arrête:
 | 11.12.2012 | Acte | acte de base | 01.01.2013 | 2012_122 |
 | 30.11.2015 | Art. 8 | modifié | 30.11.2015 | 2015_121 |
 | 30.11.2015 | Art. 8a | introduit | 30.11.2015 | 2015_121 |
+| 25.08.2020 | Art. 3a | introduit | 01.09.2020 | 2020_099 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.12.2012 | 01.01.2013 | 2012_122 |
+| Art. 3a | introduit | 25.08.2020 | 01.09.2020 | 2020_099 |
 | Art. 8 | modifié | 30.11.2015 | 30.11.2015 | 2015_121 |
 | Art. 8a | introduit | 30.11.2015 | 30.11.2015 | 2015_121 |
