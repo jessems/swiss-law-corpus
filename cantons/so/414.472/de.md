@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.472"
 title: "Reglement über die gymnasialen Maturitätsprüfungen"
 lang: "de"
-version: "2020-05-18"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.472/versions/4933/show_as_json"
+version: "2020-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.472/versions/4947/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16459"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die gymnasialen Maturitätsprüfungen
 
-Vom 01.07.2013 (Stand 18.05.2020)
+Vom 01.07.2013 (Stand 01.09.2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -193,32 +193,11 @@ erlässt:
 
 <sup>5</sup> Die Schulleitung bestimmt die Prüfungsmodalitäten der Nachprüfungen.
 
-# 4<sup>bis</sup>. Spezialbestimmungen für die Maturitätsprüfungen im Schuljahr 2019/2020\*
+# 4<sup>bis</sup>. …\*
 
-###### § 23<sup>bis</sup>\* Leistungsnachweise im letzten Ausbildungsjahr
+###### § 23<sup>bis</sup>\* …
 
-<sup>1</sup> In Abweichung von § 24 Absatz 2 des Reglements über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn (Promotionsreglement Maturitätsschulen) vom 30. März 1998[^3] gilt für die Mindestanzahl an Bewertungen für die Beurteilung der Leistungen im letzten Ausbildungsjahr Folgendes:
-
-- a) In Fächern, in denen die Mindestanzahl an Bewertungen bis zum 13. März 2020 erreicht worden ist, wird keine weitere Leistungsbeurteilung durchgeführt;
-- b) Für Schüler und Schülerinnen, welche eine Leistungsbeurteilung vor dem 13. März 2020 verpasst haben und infolge der Schulschliessung keine Nachprüfung absolvieren konnten, wird die Möglichkeit einer Nachprüfung angeboten. Die Nachprüfung erfolgt vor der Notenabgabe vom 12. Juni 2020;
-- c) In Fächern, in denen die Mindestanzahl an Bewertungen bis zum 13. März 2020 nicht erreicht worden ist, wird eine einzige Leistungsbeurteilung im Fernunterricht durchgeführt.
-
-<sup>2</sup> Für die Zeugnisnoten am Ende des Schuljahres 2019/2020 werden berücksichtigt:
-
-- a) die bis zum 13. März 2020 erbrachten und beurteilten Leistungen;
-- b) die während des Fernunterrichts bewertete Leistung, sofern diese die bisherigen Leistungen bestätigt oder verbessert.
-
-###### § 23<sup>ter</sup>\* Maturitätsprüfungen im Schuljahr 2019/2020
-
-<sup>1</sup> In Abweichung zu den Bestimmungen dieses Reglements gilt für die Maturitätsprüfungen im Schuljahr 2019/2020 Folgendes:
-
-- a) Es finden keine mündlichen und keine schriftlichen Maturitätsprüfungen statt.
-- b) Die Maturitätsnoten werden in allen Fächern aufgrund der Leistungen im letzten Ausbildungsjahr, in dem das Fach unterrichtet wird, gesetzt. Die Maturitätsnote entspricht:
-  -  in Fächern, die vorzeitig abgeschlossen wurden, der Zeugnisnote am Ende des entsprechenden Jahres;
-  -  in Fächern, die bis zum Ende des Abschlussjahres unterrichtet werden, der Zeugnisnote im Abschlusszeugnis.
-- c) Wer die Voraussetzungen für die Erteilung des Maturitätszeugnisses basierend auf den Maturitätsnoten gemäss Buchstabe b nicht erfüllt, erhält die Möglichkeit, die Maturitätsprüfung gemäss den Bestimmungen dieses Reglements zu absolvieren. Dabei gilt als Fehlversuch, wenn ein Kandidat oder eine Kandidatin
-  -  die Prüfung nicht besteht;
-  -  die Prüfung nicht absolviert.
+###### § 23<sup>ter</sup>\* …
 
 # 5. Übergangsbestimmungen\*
 
@@ -254,8 +233,11 @@ GS 2013, 24
 | 27.03.2018 | 01.08.2018 | Titel 5. | eingefügt | GS 2018, 6 |
 | 27.03.2018 | 01.08.2018 | § 24 | eingefügt | GS 2018, 6 |
 | 18.05.2020 | 18.05.2020 | Titel 4<sup>bis</sup>. | eingefügt | GS 2020, 24 |
+| 18.05.2020 | 01.09.2020 | Titel 4<sup>bis</sup>. | aufgehoben | GS 2020, 24 |
 | 18.05.2020 | 18.05.2020 | § 23<sup>bis</sup> | eingefügt | GS 2020, 24 |
+| 18.05.2020 | 01.09.2020 | § 23<sup>bis</sup> | aufgehoben | GS 2020, 24 |
 | 18.05.2020 | 18.05.2020 | § 23<sup>ter</sup> | eingefügt | GS 2020, 24 |
+| 18.05.2020 | 01.09.2020 | § 23<sup>ter</sup> | aufgehoben | GS 2020, 24 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -273,11 +255,13 @@ GS 2013, 24
 | § 9 Abs. 1 | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
 | § 11 Abs. 2 | 27.03.2018 | 01.08.2018 | geändert | GS 2018, 6 |
 | Titel 4<sup>bis</sup>. | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 24 |
+| Titel 4<sup>bis</sup>. | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 24 |
 | § 23<sup>bis</sup> | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 24 |
+| § 23<sup>bis</sup> | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 24 |
 | § 23<sup>ter</sup> | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 24 |
+| § 23<sup>ter</sup> | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 24 |
 | Titel 5. | 27.03.2018 | 01.08.2018 | eingefügt | GS 2018, 6 |
 | § 24 | 27.03.2018 | 01.08.2018 | eingefügt | GS 2018, 6 |
 
 [^1]: BGS 414.11.
 [^2]: SR 413.11.
-[^3]: BGS 414.441.5.
