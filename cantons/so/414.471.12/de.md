@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.471.12"
 title: "Reglement über die Fachmaturitäten"
 lang: "de"
-version: "2020-05-18"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/4935/show_as_json"
+version: "2020-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/5086/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16388"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Fachmaturitäten
 
-Vom 26.06.2007 (Stand 18.05.2020)
+Vom 26.06.2007 (Stand 01.09.2020)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -35,7 +35,7 @@ verfügt:
 
 ###### § 3 Interkantonale Regelungen
 
-<sup>1</sup> Der Unterricht, die Ausgestaltung der geforderten Zusatzleistungen und die Durchführung der Prüfungen richten sich nach den Vorgaben des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 und dessen Ausführungsrichtlinien, insbesondere den Richtlinien für die Umsetzung der Fachmaturität im Berufsfeld Pädagogik.
+<sup>1</sup> Der Unterricht, die Ausgestaltung der geforderten Zusatzleistungen und die Durchführung der Prüfungen richten sich nach den Vorgaben des Reglements der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung der Abschlüsse von Fachmittelschulen vom 25. Oktober 2018 [^2].
 
 ###### § 4 Zuständigkeit der Mittelschulkonferenz
 
@@ -122,7 +122,7 @@ verfügt:
 
 <sup>1</sup> Wer in Französisch oder in Englisch ein international anerkanntes Sprachenzertifikat auf mindestens Niveau B2 des Gemeinsamen Europäischen Referenzrahmens (GER) erworben hat, kann vom Unterricht und von der Prüfung befreit werden. Die im Zertifikat nachgewiesenen Leistungen werden in die Prüfungsnote umgerechnet.
 
-<sup>2</sup> Das Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission EBMK (Stand 19. November 2009) Empfehlung an die Schulen betreffend den Einbezug externer Sprachdiplome in den Berufsmaturitätsabschluss findet Anwendung[^2].
+<sup>2</sup> Die Liste der anerkannten Fremdsprachendiplome im Rahmen der Qualifikationsverfahren für die Berufsmaturität und für die kaufmännische Grundbildung findet Anwendung [^3].
 
 ###### § 14 Fachmaturitätsarbeit
 
@@ -199,14 +199,9 @@ verfügt:
 
 <sup>3</sup> …\*
 
-# 5<sup>bis</sup>. Spezialbestimmung zur Fachmaturität 2020\*
+# 5<sup>bis</sup>. …\*
 
-###### § 22<sup>bis</sup>\* Fachmaturitätsarbeit im Schuljahr 2019/2020 in den Berufsfeldern Gesundheit und Soziale Arbeit
-
-<sup>1</sup> In Abweichung zu den § 11 Absatz 2 und § 12 Absatz 4 gilt:
-
-- a) Auf die mündliche Präsentation der Fachmaturitätsarbeit wird verzichtet;
-- b) Die Gesamtnote der Fachmaturitätsarbeit entspricht der Bewertung der schriftlichen Arbeit.
+###### § 22<sup>bis</sup>\* …
 
 # 6. Schlussbestimmung
 
@@ -248,7 +243,9 @@ GS 102, 166
 | 19.11.2012 | 01.08.2013 | § 19 Abs. 1 | geändert | GS 2012, 77 |
 | 19.11.2012 | 01.08.2013 | § 19 Abs. 2 | geändert | GS 2012, 77 |
 | 18.05.2020 | 18.05.2020 | Titel 5<sup>bis</sup>. | eingefügt | GS 2020, 25 |
+| 18.05.2020 | 01.09.2020 | Titel 5<sup>bis</sup>. | aufgehoben | GS 2020, 25 |
 | 18.05.2020 | 18.05.2020 | § 22<sup>bis</sup> | eingefügt | GS 2020, 25 |
+| 18.05.2020 | 01.09.2020 | § 22<sup>bis</sup> | aufgehoben | GS 2020, 25 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -280,7 +277,10 @@ GS 102, 166
 | § 19 Abs. 2 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
 | § 22 Abs. 3 | 11.03.2009 | 01.01.2009 | aufgehoben | - |
 | Titel 5<sup>bis</sup>. | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 25 |
+| Titel 5<sup>bis</sup>. | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 25 |
 | § 22<sup>bis</sup> | 18.05.2020 | 18.05.2020 | eingefügt | GS 2020, 25 |
+| § 22<sup>bis</sup> | 18.05.2020 | 01.09.2020 | aufgehoben | GS 2020, 25 |
 
 [^1]: BGS 414.11.
-[^2]: Die Empfehlung kann unter folgender Adresse eingesehen werden: www.bbt.admin.ch.
+[^2]: Rechtssammlung EDK 4.2.1.2 (www.edk.ch).
+[^3]: Berufsmaturität (www.sbfi.admin.ch).
