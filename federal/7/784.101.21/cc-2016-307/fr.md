@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200501-fr-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 1er mai 2020)
+du 26 mai 2016 (Etat le 1er septembre 2020)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -218,13 +218,13 @@ L’ordonnance de l’Office fédéral de la communication du 14 juin 2002 sur l
 installations de télécommunication8 est abrogée.
 Art. 10a9
 
-Disposition transitoire relative à la modification
-du 12 novembre 2019
+Disposition transitoire relative à la modification du 12 novembre
+2019
 
 Les téléphones portables possédant des capacités informatiques avancées et ne
 respectant pas l’exigence essentielle additionnelle de l’art. 7, al. 3, let. g, OIT en
-relation avec l’annexe 1, ch. 6, peuvent être mis à disposition sur le marché jusqu’au
-16 mars 2022.
+relation avec l’annexe 1, ch. 6, peuvent être mis sur le marché jusqu’au 16 mars
+2022.
 Art. 11
 
 Entrée en vigueur
@@ -240,8 +240,9 @@ La présente ordonnance entre en vigueur le 13 juin 2016.
 [RO 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
-Introduit par le ch. I de l’O de l’OFCOM du 12 nov. 2019, en vigueur depuis le
-1er janv. 2020 (RO 2019 4241).
+Introduit par le ch. I de l’O de l’OFCOM du 12 nov. 2019 (RO 2019 4241). Nouvelle
+teneur selon le ch. I de l’O de l’OFCOM du 27 juil. 2020, en vigueur depuis le
+1er sept. 2020 (RO 2020 3563).
 
 784.101.21
 
@@ -442,7 +443,6 @@ Stations terriennes fixes de communication par satellite (FSS)
 Stations terriennes mobiles de communication par satellite (MSS)
 Systèmes de radionavigation par satellite (RNSS)
 Systèmes d’alarme
-Applications ferroviaires
 
 RIR0301
 RIR0302
@@ -462,7 +462,6 @@ RIR0806
 RIR0808
 RIR0809
 RIR1001
-RIR1002
 12
 
 13
@@ -475,7 +474,7 @@ RIR1002
 7
 3
 2
-14
+15
 20
 10
 25
@@ -495,13 +494,12 @@ RIR1002
 15
 3
 11
-10
 
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OFCOM du 3 juil. 2018 (RO 2018 2685).
 Mise à jour selon le ch. I al. 1 de l’O de l’OFCOM du 12 mars 2019 (RO 2019 985), le
 ch. I de l’O de l’OFCOM du 6 août 2019 (RO 2019 2571), le ch. II al. 2 de l’O de
-l’OFCOM du 12 nov. 2019 (RO 2019 4241) et le ch. I de l’O de l’OFCOM du
-16 mars 2020, en vigueur depuis le 1er mai 2020 (RO 2020 1221).
+l’OFCOM du 12 nov. 2019 (RO 2019 4241), le ch. I de l’O de l’OFCOM du
+16 mars 2020 (RO 2020 1221) et le ch. II de l’O de l’OFCOM du 27 juil. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3563).
 Les prescriptions applicables aux interfaces peuvent être obtenues gratuitement auprès de
 l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou
 consultées gratuitement sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM >
@@ -517,6 +515,7 @@ No
 
 Titre du document
 
+RIR1002
 RIR1003
 RIR1004
 RIR1005
@@ -534,6 +533,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Applications ferroviaires
 Recherche, suivi et acquisition de données
 Radiorepérage
 Applications inductives
@@ -555,15 +555,16 @@ Radiolocalisation (civil)
 
 Édition
 
+10
 16
 15
 12
 17
 8
-19
+20
 24
 16
-10
+11
 13
 15
 11

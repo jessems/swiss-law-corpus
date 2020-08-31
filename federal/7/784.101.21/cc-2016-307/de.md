@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200501-de-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM
 784.101.21
 
 (VFAV)
-vom 26. Mai 2016 (Stand am 1. Mai 2020)
+vom 26. Mai 2016 (Stand am 1. September 2020)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absatz 5 des Fernmeldegesetzes vom 30. April 19971 (FMG)
@@ -221,9 +221,8 @@ Art. 10a9
 Übergangsbestimmung zur Änderung vom 12. November 2019
 
 Handmobiltelefone mit fortgeschrittenen Rechenfähigkeiten, die der zusätzlichen
-grundlegenden Anforderung gemäss Artikel 7 Absatz 3 FAV in Verbindung mit
-Anhang 1 Ziffer 6 nicht entsprechen, dürfen bis zum 16. März 2022 auf dem Markt
-bereitgestellt werden.
+grundlegenden Anforderung gemäss Artikel 7 Absatz 3 Buchstabe g FAV in Verbindung mit Anhang 1 Ziffer 6 nicht entsprechen, dürfen bis zum 16. März 2022 in
+Verkehr gebracht werden.
 Art. 11
 
 Inkrafttreten
@@ -239,8 +238,9 @@ Diese Verordnung tritt am 13. Juni 2016 in Kraft.
 [AS 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
-Eingefügt durch Ziff. I der V des BAKOM vom 12. Nov. 2019, in Kraft seit 1. Jan. 2020
-(AS 2019 4241).
+Eingefügt durch Ziff. I der V des BAKOM vom 12. Nov. 2019 (AS 2019 4241).
+Fassung gemäss Ziff. I der V des BAKOM vom 27. Juli 2020, in Kraft seit 1. Sept. 2020
+(AS 2020 3563).
 
 784.101.21
 
@@ -442,7 +442,6 @@ Terrestrische bewegliche Satellitenfunkanlagen (MSS)
 Satellitennavigationssysteme (RNSS)
 Alarmanlagen
 Eisenbahnanwendungen
-Suchen, Verfolgen und Erfassen von Daten
 
 RIR0301
 RIR0302
@@ -463,7 +462,6 @@ RIR0808
 RIR0809
 RIR1001
 RIR1002
-RIR1003
 12
 
 13
@@ -476,7 +474,7 @@ Ausgabe
 7
 3
 2
-14
+15
 20
 10
 25
@@ -497,13 +495,13 @@ Ausgabe
 3
 11
 10
-16
 
 Fassung gemäss Ziff. I Abs. 1 der V des BAKOM vom 3. Juli 2018 (AS 2018 2685).
 Bereinigt gemäss Ziff. I Abs. 1 der V des BAKOM vom 12. März 2019 (AS 2019 985),
 Ziff. I der V des BAKOM vom 6. Aug. 2019 (AS 2019 2571), Ziff. II Abs. 2 der V des
-BAKOM vom 12. Nov. 2019 (AS 2019 4241) und Ziff. I der V des BAKOM vom 16.
-März 2020, in Kraft seit 1. Mai 2020 (AS 2020 1221).
+BAKOM vom 12. Nov. 2019 (AS 2019 4241), Ziff. I der V des BAKOM vom
+16. März 2020 (AS 2020 1221) und Ziff. II der V des BAKOM vom 27. Juli 2020, in
+Kraft seit 1. Sept. 2020 (AS 2020 3563).
 Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter
 folgender Andresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
 Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
@@ -518,6 +516,7 @@ Nr.
 
 Titel der technischen Anforderung
 
+RIR1003
 RIR1004
 RIR1005
 RIR1006
@@ -534,6 +533,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Suchen, Verfolgen und Erfassen von Daten
 Funkortung
 Induktive Anwendungen
 Drahtlose Anwendungen im Gesundheitswesen
@@ -554,14 +554,15 @@ Funkortung (zivil)
 
 Ausgabe
 
+16
 15
 12
 17
 8
-19
+20
 24
 16
-10
+11
 13
 15
 11
