@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200409-fr-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20200901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20200901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 9 avril 2020)
+du 31 août 1983 (Etat le 1er septembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -1981,9 +1981,8 @@ de travail ou l’indemnité en cas d’intempéries est versée.
 
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
-163 Abrogés par le ch. I 2 de l’O du 20 mars 2020 sur les mesures en lien avec le coronavirus
-(COVID-19) concernant l’indemnité en cas de réduction de l’horaire de travail et le décompte des cotisations aux assurances sociales, en vigueur du 21 mars au 20 sept. 2020
-(RO 2020 875).
+163 Abrogés par le ch. I de l’O du 26 août 2020, avec effet du 1er sept. au 31 déc. 2020
+(RO 2020 3611).
 
 28
 
@@ -2121,7 +2120,9 @@ O sur l’assurance-chômage
 
 837.02
 
-2 ...169
+2 Pour chaque période de décompte, un délai d’attente d’un jour est déduit de la
+
+perte de travail à prendre en considération.169
 3 ...170
 
 Art. 51
@@ -2165,21 +2166,6 @@ tés sont consécutives à des circonstances dont l’employeur est responsable.
 qu’elle est couverte par une assurance privée. Si l’employeur ne s’est pas assuré contre une telle perte de travail, bien que cela eût été possible, la perte de travail n’est
 prise en considération qu’à l’expiration du délai de résiliation applicable au contrat
 de travail individuel.
-
-169
-
-Abrogé par le ch. I 2 de l’O du 20 mars 2020 sur les mesures en lien avec le coronavirus
-(COVID-19) concernant l’indemnité en cas de réduction de l’horaire de travail et le décompte des cotisations aux assurances sociales, en vigueur du 21 mars au 20 sept. 2020
-(RO 2020 875).
-170 Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le
-ch. I de l’O du 13 janv. 2016, en vigueur du 1er fév. 2016 au 31 juil. 2017 (RO 2016 351).
-
-31
-
-837.02
-
-Assurance-chômage
-
 Art. 51a171
 
 Perte de travail due à une baisse de la clientèle imputable aux
@@ -2189,6 +2175,22 @@ conditions météorologiques
 1 Une perte de travail est prise en considération lorsqu’elle est imputable à des con-
 
 ditions météorologiques exceptionnelles qui immobilisent l’entreprise ou restreignent considérablement son activité.
+169
+
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2020, en vigueur depuis le 1er sept. 2020
+(RO 2020 2875).
+170 Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le
+ch. I de l’O du 13 janv. 2016, en vigueur du 1er fév. 2016 au 31 juil. 2017 (RO 2016 351).
+171 Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
+(RO 1991 2132). Selon le ch. II de ladite mod., le délai d’attente de deux semaines selon
+l’al. 4 peut commencer à courir avant l’entrée en vigueur de la présente mod., dans la mesure où la réduction de l’horaire a été annoncée
+
+31
+
+837.02
+
+Assurance-chômage
+
 2 Est notamment considéré comme condition météorologique exceptionnelle pour
 une entreprise, le manque de neige dans les régions de sports d’hiver, si tant est qu’il
 survienne dans une période durant laquelle ladite entreprise peut prouver qu’elle a
@@ -2229,19 +2231,7 @@ par des entreprises indépendantes.
 secteur d’exploitation, l’employeur doit remettre l’organigramme de l’ensemble de
 son entreprise.
 
-171
-
-32
-
-Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
-(RO 1991 2132). Selon le ch. II de ladite mod., le délai d’attente de deux semaines selon
-l’al. 4 peut commencer à courir avant l’entrée en vigueur de la présente mod., dans la mesure où la réduction de l’horaire a été annoncée
-
-O sur l’assurance-chômage
-
 Art. 53
-
-837.02
 
 Période de décompte
 (art. 32, al. 5, LACI)
@@ -2252,7 +2242,13 @@ treprise verse les salaires à une, deux ou quatre semaines d’intervalle. Dans
 autres cas, la période de décompte est d’un mois.
 2 Lorsqu’une entreprise connaît différentes périodes de salaire, la période de décompte correspondante, d’un mois ou de quatre semaines, est applicable à l’indemnité en cas de réduction de l’horaire de travail.
 
+32
+
+O sur l’assurance-chômage
+
 Art. 54
+
+837.02
 
 Perte de travail à prendre en considération en cas de réduction de
 l’horaire de travail avant ou après des jours fériés ou des vacances
@@ -2299,6 +2295,11 @@ bénéficiaires d’allocations d’initiation au travail
 1 Pour les assurés qui sont au bénéfice d’allocations d’initiation au travail (art. 65
 
 LACI), l’indemnité en cas de réduction de l’horaire de travail se calcule d’après le
+salaire convenu contractuellement pour la période de mise au courant, sans tenir
+compte des allocations d’initiation au travail.
+2 Lorsque la réduction de l’horaire de travail atteint cent pour cent, l’indemnité en
+cas de réduction de cet horaire se calcule d’après le salaire convenu contractuellement pour la période qui suit la mise au courant.
+
 172
 
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er janv. 1997
@@ -2312,11 +2313,6 @@ Nouvelle teneur selon le ch. I de l’O du 6 nov. 1996, en vigueur depuis le 1er
 
 Assurance-chômage
 
-salaire convenu contractuellement pour la période de mise au courant, sans tenir
-compte des allocations d’initiation au travail.
-2 Lorsque la réduction de l’horaire de travail atteint cent pour cent, l’indemnité en
-cas de réduction de cet horaire se calcule d’après le salaire convenu contractuellement pour la période qui suit la mise au courant.
-
 Art. 57174
 Art. 57a175
 
@@ -2327,6 +2323,12 @@ Perte de travail maximale
 2 L’horaire normal de travail de l’entreprise est déterminé conformément à l’art. 46.
 
 Art. 57b177
+
+Durée maximum de l’indemnisation
+(art. 35, al. 2, LACI)
+
+La durée maximum de l’indemnisation en cas de réduction de l’horaire de travail est
+prolongée de six périodes de décompte.
 Art. 58178
 
 Délai de préavis
@@ -2351,6 +2353,7 @@ dans le délai imparti sans excuse valable, la perte de travail n’est prise en
 5 L’art. 69, al. 1 et 2, sont applicables lorsque la perte de travail est due à des pertes
 
 de clientèle imputables aux conditions météorologiques.
+
 174
 
 175
@@ -2369,8 +2372,8 @@ Introduit par le ch. I de l’O du 11 déc. 1995, en vigueur depuis le 1er janv.
 Abrogé par le ch. I 2 de l’O du 8 avr. 2020 sur des mesures complémentaires dans le
 domaine de l’assurance-chômage en lien avec le coronavirus, avec effet du 9 avr. au
 31 août 2020 (RO 2020 1201).
-Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le
-ch. I de l’O du 13 janv. 2016, en vigueur du 1er fév. 2016 au 31 juil. 2017 (RO 2016 351).
+Introduit par le ch. I de l’O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le ch.
+I de l’O du 1er juil. 2020, en vigueur du 1er sept. 2020 au 31 déc. 2021 (RO 2020 2875).
 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1179).
 
@@ -2507,14 +2510,14 @@ Branches d’activité avec droit à l’indemnité en cas d’intempéries
 (art. 42, al. 1 et 2, LACI)
 
 1 L’indemnité en cas d’intempéries peut être versée dans les branches suivantes:
+
 179
 
 Introduit par le ch. I de l’O du 28 août 1991, en vigueur depuis le 1er janv. 1992
 (RO 1991 2132).
 180 Abrogé par le ch. I de l’O du 11 déc. 1995, avec effet au 1er janv. 1996 (RO 1996 295).
-181 Nouvelle teneur selon le ch. I 2 de l’O du 8 avr. 2020 sur des mesures complémentaires
-dans le domaine de l’assurance-chômage en lien avec le coronavirus, en vigueur du 9 avr.
-au 31 août 2020 (RO 2020 1201).
+181 Nouvelle teneur selon le ch. I de l’O du 26 août 2020, en vigueur du 1er sept. au
+31 déc. 2020 (RO 2020 3611).
 
 36
 
