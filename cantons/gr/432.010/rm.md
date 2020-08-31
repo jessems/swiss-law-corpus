@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/188816/rm"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/251083/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart lieus da scolaziun en ils
 fatgs da la sanadad e socials (OtLLSS)
-dals 14-12-2004 (versiun dals 01-01-2014)
+dals 14-12-2004 (versiun dals 01-09-2020)
 
 sa basond sin l'art. 19 da la lescha davart lieus da scolaziun en ils fatgs da la sanadad
 e socials1)
@@ -102,7 +102,7 @@ las pretensiuns al rapport.
 Per fixar la contribuziun ston vegnir resguardadas cifras da cumparegliaziun –
 uschenavant che talas èn disponiblas – per medems studis u per studis sumegliants.
 
-2. Center da furmaziun per la sanadad ed ils fatgs socials (CSS)
+2. Center da furmaziun per la sanadad ed ils fatgs socials (CFSS)
 2.1. CUSSEGL DA SCOLA E POST DA REVISIUN
 Art. 6
 Elecziun dal cussegl da scola e dal post da revisiun
@@ -121,7 +121,7 @@ Preparaziun da decisiuns davart il dretg dal persunal
 1
 Disposiziuns e decisiuns da natira dal dretg dal persunal en il senn da l'artitgel 63
 da l'ordinaziun davart la relaziun da lavur da las collavuraturas e dals collavuraturs
-dal chantun Grischun1) vegnan preparadas dal center da furmaziun.
+dal chantun Grischun2) vegnan preparadas dal center da furmaziun.
 Art. 8
 Contabilitad
 1
@@ -145,17 +145,38 @@ Activaziuns èn admissiblas mo per las expensas d'investiziun e mo en il rom dal
 budget approvà. Expensas d'investiziun per bains d'investiziun materials sut 200 000
 francs per unitad na ston betg vegnir activadas. *
 Art. 10
-Retenziuns e reservas liadas ad in intent *
+Retenziuns e reservas *
 1
-Per cuvrir perditas smanatschantas, ston vegnir furmadas retenziuns.
+Ina retenziun sto vegnir furmada, sche las suandantas premissas èn ademplidas en
+moda cumulativa: *
+a) * i sa tracta d'ina obligaziun actuala che deriva d'in eveniment ch'è capità avant
+il di da referenza da la bilantscha;
+b) * per ademplir l'obligaziun resulta probablamain ina deflussiun da meds
+finanzials;
+c) * l'autezza da l'obligaziun po vegnir stimada en moda fidada;
+d) * l'import è essenzial.
 2
-Sche meds budgetads ch'èn approvads na vegnan betg duvrads per acquisiziuns u
-per projects entaifer la perioda da quint, pon vegnir fatgas reservas liadas ad in
-intent. *
+Sche meds budgetads ch'èn approvads per acquisiziuns u per projects na vegnan
+betg duvrads entaifer la perioda da quint en cas d'ina finanziaziun cun agid d'ina
+contribuziun da deficit, pon vegnir fatgas reservas liadas ad in intent. *
 3
-Las retenziuns e las reservas liadas ad in intent ston vegnir cumprovadas
-avertamain, impundidas confurm a lur destinaziun e schliadas uschespert che las
-premissas èn scadidas. *
+Las retenziuns e las reservas ston vegnir cumprovadas avertamain, impundidas
+confurm a lur destinaziun e schliadas, uschespert che las premissas èn scadidas. *
+4
+En cas d'ina finanziaziun cun agid d'ina contribuziun globala ston ils gudogns
+annuals vegnir attribuids a las reservas generalas per cuvrir perditas futuras. *
+2)
+
+ussa art. 65 e 59 da la lescha dal persunal, DG 170.400
+
+3
+
+432.010
+5
+
+Tut en tut na dastgan las reservas generalas betg surpassar 12 pertschient dals custs
+bruts. Sche las reservas generalas cuntanschan la valur maximala, sto vegnir pajada
+enavos la contribuziun chantunala ch'è vegnida pajada sur quai ora. *
 Art. 11
 Valitaziun
 1
@@ -163,16 +184,7 @@ Il chapital en circulaziun vegn valità tenor princips commerzials. Ils meds
 finanzials liquids, las pretensiuns e las posiziuns transitoricas activas vegnan
 valitadas per la valur nominala, las vaglias per la valur da bursa il di da referenza da
 la bilantscha, las vaglias senza valur da bursa per ils custs d'acquisiziun. *
-
-1)
-
-ussa art. 65 e 59 da la lescha dal persunal, DG 170.400
-
-3
-
-432.010
 2
-
 La facultad investida dastga vegnir bilantschada maximalmain per sia valur
 d'acquisiziun u da producziun e cun deducir las amortisaziuns necessarias.
 3
@@ -210,6 +222,10 @@ departament.
 2
 Areguard l'utilisaziun da persunal e da meds materials valan las directivas per
 l'administraziun chantunala exclusivamain confurm al senn ed en moda pauschala.
+
+4
+
+432.010
 Art. 15
 Approvaziun dal preventiv
 1
@@ -220,9 +236,6 @@ Il preventiv approvà è liant. En cas da divergenzas considerablas areguard il
 preventiv ch'èn relevantas per in deficit sto l'emprim vegnir dumandada
 l'approvaziun dal departament.
 
-4
-
-432.010
 2.4. CONTRIBUZIUN CHANTUNALA E QUINT ANNUAL
 Art. 16
 Calculaziun da la contribuziun
@@ -266,13 +279,14 @@ Rapport e quint annual
 1
 Il rapport annual ed il quint annual revedì ston vegnir suttamess a la regenza per
 l'approvaziun fin mez matg da l'onn suandant.
-2
-Els vegnan rendids enconuschents al cussegl grond en la sessiun da zercladur da
-l'onn suandant.
-
 5
 
 432.010
+2
+
+Els vegnan rendids enconuschents al cussegl grond en la sessiun da zercladur da
+l'onn suandant.
+
 2.5. ACQUISIZIUN DA SPAZI
 Art. 21
 Affittaziun da localitads
@@ -301,14 +315,14 @@ vigur da questa ordinaziun ston far ina cunvegna da prestaziun fin la fin da l'o
 4. Disposiziuns finalas
 Art. 23
 
-Midadas dal dretg vertent1)
+Midadas dal dretg vertent3)
 
 Art. 24
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur retroactivamain per il 1. da december 2004.
 
-1)
+3)
 
 6
 
@@ -330,6 +344,16 @@ Conclus
 25-09-2012
 25-09-2012
 10-12-2013
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
 
 Entrada en vigur
 01-12-2004
@@ -344,6 +368,16 @@ Entrada en vigur
 01-12-2012
 01-12-2012
 01-01-2014
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
 
 Element
 relasch
@@ -358,6 +392,16 @@ Art. 13 al. 1
 Art. 13 al. 2
 Art. 17 al. 2
 Art. 6 al. 1
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 1, a)
+Art. 10 al. 1, b)
+Art. 10 al. 1, c)
+Art. 10 al. 1, d)
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10 al. 4
+Art. 10 al. 5
 
 Modificaziun
 emprima versiun
@@ -372,10 +416,29 @@ midada
 midada
 midada
 midada
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 5027
--
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
 
 7
 
@@ -389,8 +452,18 @@ Art. 6 al. 1
 Art. 9 al. 2
 Art. 9 al. 3
 Art. 10
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 1, a)
+Art. 10 al. 1, b)
+Art. 10 al. 1, c)
+Art. 10 al. 1, d)
+Art. 10 al. 2
 Art. 10 al. 2
 Art. 10 al. 3
+Art. 10 al. 3
+Art. 10 al. 4
+Art. 10 al. 5
 Art. 11 al. 1
 Art. 13 al. 1
 Art. 13 al. 2
@@ -405,8 +478,18 @@ Conclus
 25-09-2012
 25-09-2012
 25-09-2012
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
+18-08-2020
 25-09-2012
+18-08-2020
 25-09-2012
+18-08-2020
+18-08-2020
+18-08-2020
 25-09-2012
 25-09-2012
 25-09-2012
@@ -419,8 +502,18 @@ Entrada en vigur
 01-12-2012
 01-12-2012
 01-12-2012
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
+01-09-2020
 01-12-2012
+01-09-2020
 01-12-2012
+01-09-2020
+01-09-2020
+01-09-2020
 01-12-2012
 01-12-2012
 01-12-2012
@@ -433,8 +526,18 @@ midada
 aboliziun
 midada
 midada dal titel
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+integraziun
 midada
 midada
+midada
+midada
+integraziun
+integraziun
 midada
 midada
 midada
@@ -442,4 +545,14 @@ midada
 
 Publicaziun en la CUL
 2006, 5027
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
 -
