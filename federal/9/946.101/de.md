@@ -5,675 +5,335 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Verordnung vom 25. Oktober 2006 über die Schweizerische Exportrisikoversicherung (SERV-V)"
 short: "SERV-V"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20200901/de/xml/fedlex-data-admin-ch-eli-cc-2006-669-20200901-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Schweizerische Exportrisikoversicherung
-
 946.101
+
+Verordnung <br>über die Schweizerische Exportrisikoversicherung
 
 (SERV-V)
-vom 25. Oktober 2006 (Stand am 1. Januar 2016)
+
+vom 25. Oktober 2006 (Stand am 1. September 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 11 Absatz 2, 17 Absatz 2, 29 Absatz 5 und 31 Absatz 5
-des Exportrisikoversicherungsgesetzes vom 16. Dezember 20051 (SERVG),
+
+gestützt auf die Artikel 11 Absatz 2, 17 Absatz 2, 29 Absatz 5 und 31 Absatz 5 <br>des Exportrisikoversicherungsgesetzes vom 16. Dezember 2005[^1] (SERVG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-An Exportgeschäfte gebundene Finanzierungsgeschäfte
+###### Art. 1 An Exportgeschäfte gebundene Finanzierungsgeschäfte
 
-Die Schweizerische Exportrisikoversicherung (SERV) kann auf der Grundlage von
-Artikel 11 Absatz 1 SERVG auch versichern:
-a.
+Die Schweizerische Exportrisikoversicherung (SERV) kann auf der Grundlage von Artikel 11 Absatz 1 SERVG auch versichern:
 
-Finanzierungsgeschäfte, die an Exportgeschäfte gebunden sind;
+- a. Finanzierungsgeschäfte, die an Exportgeschäfte gebunden sind;
+- b. die Lieferung von Waren und Geräten, die im Zusammenhang mit Exportgeschäften ausgeführt werden.
 
-b.
+###### Art. 2[^2]
 
-die Lieferung von Waren und Geräten, die im Zusammenhang mit Exportgeschäften ausgeführt werden.
+###### Art. 3[^3] Schweizerischer Ursprung oder schweizerischer <br>Wertschöpfungsanteil
 
-Art. 22
-Art. 33
+<sup>1</sup> Eine Ware ist schweizerischen Ursprungs, wenn sie nach den Artikeln 9–16 der Verordnung vom 9. April 2008[^4] über die Beglaubigung des nichtpräferenziellen Ursprungs von Waren im Inland vollständig gewonnen oder hergestellt oder ausreichend be‑ oder verarbeitet worden ist.
 
-Schweizerischer Ursprung oder schweizerischer
-Wertschöpfungsanteil
+<sup>2</sup> Ist die Ware nicht schweizerischen Ursprungs, so muss der Anteil der schweizerischen Wertschöpfung am Auftragswert mindestens 20 Prozent betragen. Als schweizerische Wertschöpfung gilt die Differenz zwischen dem Auftragswert des Exportvertrags und dem Wert der ausländischen Zu- und Unterlieferungen oder Leistungen.[^5]
 
-1 Eine Ware ist schweizerischen Ursprungs, wenn sie nach den Artikeln 9–16 der
+<sup>3</sup>
 
-Verordnung vom 9. April 2008 4 über die Beglaubigung des nichtpräferenziellen
-Ursprungs von Waren im Inland vollständig gewonnen oder hergestellt oder ausreichend be- oder verarbeitet worden ist.
-2 Ist die Ware nicht schweizerischen Ursprungs, so muss der Anteil der schweizeri-
+Die SERV kann die Versicherung auch gewähren, wenn der schweizerische Wertschöpfungsanteil unter 20 Prozent liegt, sofern dies ihren Zielen nach Artikel 5 SERVG und geschäftspolitischen Grundsätzen nach Artikel 6 SERVG entspricht. Dabei berücksichtigt sie insbesondere folgende Gesichtspunkte:[^6]
 
-schen Wertschöpfung am von der SERV gedeckten Teil des Auftragswerts mindestens 50 Prozent betragen. Dabei gilt:
-a.
+- a. Die schweizerische Wertschöpfung, die im Zusammenhang mit erfolgsrelevanten Leistungen des Exportgeschäfts wie mit der Herstellung von Schlüsselkomponenten, mit Forschung und Entwicklung oder mit Engineering-, Planungs- und Serviceleistungen erzielt wird, ist von ausreichender Bedeutung.
+- b. Der Anteil der schweizerischen Wertschöpfung am Gesamtumsatz der Exporteurin aus Exportgeschäften innerhalb eines bestimmten Zeitraums ist angemessen.
+- c. Der durchschnittliche schweizerische Wertschöpfungsanteil aller von der SERV versicherten Exportgeschäfte einer Exporteurin, die innerhalb eines bestimmten Zeitraums getätigt werden, ist angemessen.
+- d. Es werden neuentwickelte Produkte exportiert oder neue Märkte erschlossen.
 
-als schweizerische Wertschöpfung: die Differenz zwischen dem Auftragswert
-des Exportvertrags und dem Wert der ausländischen Zu- und Unterlieferungen oder Leistungen;
+###### Art. 4[^7] Maximaler Deckungssatz
 
-AS 2006 4403
-1
-SR 946.10
-2
-Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016
-(AS 2015 2221).
-3
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2221).
-4
-SR 946.31
+<sup>1</sup> Der maximale Deckungssatz liegt bei 95 Prozent des versicherten Betrags.
 
-1
+<sup>2</sup> ...[^8]
 
-946.101
-b.
+<sup>3</sup> Für die Bondgarantie beträgt der Deckungssatz maximal 100 Prozent des garantierten Betrags.[^9]
 
-Aussenhandel
+<sup>4</sup> Die Versicherungsnehmerin kann keine Deckungsprozente zukaufen.[^10]
 
-als von der SERV gedeckter Teil des Auftragswerts: die Differenz zwischen
-dem Auftragswert und den Beträgen, welche die SERV nicht versichert oder
-rückversichern lässt; versichert die SERV das Exportgeschäft nur gegen
-Risiken vor der Lieferung, so gelten die zur Versicherung beantragten
-Selbstkosten als von der SERV gedeckter Teil des Auftragswerts.
+###### Art. 5 Subsidiarität
 
-3 Die SERV kann die Versicherung auch gewähren, wenn der schweizerische Wert-
+<sup>1</sup> Die SERV versichert keine marktfähigen Risiken.
 
-schöpfungsanteil unter 50 Prozent liegt, sofern dies ihren Zielen nach Artikel 5
-SERVG und geschäftspolitischen Grundsätzen nach Artikel 6 SERVG entspricht.
-Dabei berücksichtigt sie insbesondere folgende Gesichtspunkte:
-a.
+<sup>2</sup> Sie kann marktfähige Risiken versichern, wenn der Versicherungsnehmerin keine hinreichenden Versicherungsangebote zur Verfügung stehen.
 
-Die schweizerische Wertschöpfung, die im Zusammenhang mit erfolgsrelevanten Leistungen des Exportgeschäfts wie mit der Herstellung von
-Schlüsselkomponenten, mit Forschung und Entwicklung oder mit Engineering-, Planungs- und Serviceleistungen erzielt wird, ist von ausreichender
-Bedeutung.
+<sup>3</sup> Die Unterscheidung von marktfähigen und nicht marktfähigen Risiken orientiert sich an der Praxis in der Europäischen Union.
 
-b.
+<sup>4</sup> Die SERV veröffentlicht Abgrenzungskriterien.
 
-Der Anteil der schweizerischen Wertschöpfung am Gesamtumsatz der
-Exporteurin aus Exportgeschäften innerhalb eines bestimmten Zeitraums ist
-angemessen.
+# 2. Abschnitt: Antrags- und Prüfungsverfahren
 
-c.
+###### Art. 6 Versicherungsantrag
 
-Der durchschnittliche schweizerische Wertschöpfungsanteil aller von der
-SERV versicherten Exportgeschäfte einer Exporteurin, die innerhalb eines
-bestimmten Zeitraums getätigt werden, ist angemessen.
+<sup>1</sup> Der Versicherungsantrag kann auf einzelne Versicherungsangebote der SERV beschränkt werden.
 
-d.
+<sup>2</sup> Die SERV legt fest, inwiefern eine Risikoauswahl innerhalb von Versicherungsangeboten möglich ist.
 
-Es werden neuentwickelte Produkte exportiert oder neue Märkte erschlossen.
+###### Art. 7 Grundsätzliche Versicherungszusage
 
-Art. 45
+<sup>1</sup> Die Antragstellerin kann vor Abschluss des Exportgeschäfts bei der SERV eine grundsätzliche Versicherungszusage beantragen.
 
-Maximaler Deckungssatz
+<sup>2</sup> Mit der grundsätzlichen Versicherungszusage sichert die SERV zu, dass sie bei nicht wesentlich veränderter Sach- und Rechtslage die beantragte Versicherung abschliessen wird.
 
-1 Der maximale Deckungssatz liegt bei 95 Prozent des versicherten Betrags.
-2 Für die Fabrikationskreditversicherung beträgt der Deckungssatz maximal 80 Prozent. In Ausnahmefällen kann die SERV den Deckungssatz auf begründeten Antrag
-hin auf bis zu 95 Prozent erhöhen.
-3 Für die Bondgarantie beträgt der Deckungssatz maximal 90 Prozent. In Ausnah-
+<sup>3</sup> Die grundsätzliche Versicherungszusage wird befristet. Die SERV kann sie auf Antrag verlängern.
 
-mefällen kann die SERV den Deckungssatz auf begründeten Antrag hin bis zum
-vollen Garantiebetrag erhöhen.
-4 Im Übrigen kann die Versicherungsnehmerin keine Deckungsprozente zukaufen.
-
-Art. 5
-
-Subsidiarität
-
-1 Die SERV versichert keine marktfähigen Risiken.
-2 Sie kann marktfähige Risiken versichern, wenn der Versicherungsnehmerin keine
-
-hinreichenden Versicherungsangebote zur Verfügung stehen.
-3 Die Unterscheidung von marktfähigen und nicht marktfähigen Risiken orientiert
-
-sich an der Praxis in der Europäischen Union.
-4 Die SERV veröffentlicht Abgrenzungskriterien.
-5
-
-2
-
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2221).
-
-Schweizerische Exportrisikoversicherung. V
-
-946.101
-
-2. Abschnitt: Antrags- und Prüfungsverfahren
-Art. 6
-
-Versicherungsantrag
-
-1 Der
-
-Versicherungsantrag kann auf einzelne Versicherungsangebote der SERV
-beschränkt werden.
-
-2 Die SERV legt fest, inwiefern eine Risikoauswahl innerhalb von Versicherungs-
-
-angeboten möglich ist.
-Art. 7
-
-Grundsätzliche Versicherungszusage
-
-1 Die Antragstellerin kann vor Abschluss des Exportgeschäfts bei der SERV eine
-
-grundsätzliche Versicherungszusage beantragen.
-2 Mit der grundsätzlichen Versicherungszusage sichert die SERV zu, dass sie bei
-
-nicht wesentlich veränderter Sach- und Rechtslage die beantragte Versicherung
-abschliessen wird.
-3 Die grundsätzliche Versicherungszusage wird befristet. Die SERV kann sie auf
-
-Antrag verlängern.
-Art. 8
-
-Informations- und Sorgfaltspflicht
+###### Art. 8 Informations- und Sorgfaltspflicht
 
 Die Antragstellerin ist verpflichtet:
-a.6 der SERV alle Informationen zu liefern, die für das Versicherungsgeschäft
-von Bedeutung sind, insbesondere Angaben zu Korruptions-, Umwelt- und
-Menschenrechtsaspekten;
-b.
 
-Art. 9
+- a.[^11] der SERV alle Informationen zu liefern, die für das Versicherungsgeschäft von Bedeutung sind, insbesondere Angaben zu Korruptions-, Umwelt- und Menschenrechtsaspekten;
+- b. den Sachverhalt vollständig und richtig darzustellen und Sachverhaltsänderungen der SERV unverzüglich mitzuteilen.
 
-den Sachverhalt vollständig und richtig darzustellen und Sachverhaltsänderungen der SERV unverzüglich mitzuteilen.
-Entscheidgrundlagen
+###### Art. 9 Entscheidgrundlagen
 
-1 Die SERV prüft den Antrag auf Grund der schriftlichen Angaben der Antragstelle-
+<sup>1</sup> Die SERV prüft den Antrag auf Grund der schriftlichen Angaben der Antragstellerin.
 
-rin.
-2 Sie kann verlangen, dass die Antragstellerin auf eigene Kosten Auskünfte oder
+<sup>2</sup> Sie kann verlangen, dass die Antragstellerin auf eigene Kosten Auskünfte oder Gutachten beibringt, wenn die SERV dies für die Risikobeurteilung oder für die Prüfung der Unbedenklichkeit als erforderlich erachtet.
 
-Gutachten beibringt, wenn die SERV dies für die Risikobeurteilung oder für die
-Prüfung der Unbedenklichkeit als erforderlich erachtet.
-3 Sie kann Kosten für Entscheidgrundlagen, die sie selbst beschaffen muss, der
+<sup>3</sup> Sie kann Kosten für Entscheidgrundlagen, die sie selbst beschaffen muss, der Antragstellerin ganz oder teilweise auferlegen.
 
-Antragstellerin ganz oder teilweise auferlegen.
+# 3. Abschnitt: Abschluss der Versicherung
 
-6
+###### Art. 10[^12] Zustandekommen der Versicherung
 
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2221).
+<sup>1</sup> Die SERV entscheidet über den Abschluss der Versicherung, sobald das Antrags- und Prüfungsverfahren abgeschlossen ist und die Versicherungsnehmerin den Abschluss des Export- oder des gebundenen Finanzierungsgeschäfts (Grundgeschäft) schriftlich mitgeteilt hat. In begründeten Ausnahmefällen kann die SERV vor Abschluss des Grundgeschäfts über den Abschluss der Versicherung entscheiden.
 
-3
+<sup>2</sup> Die SERV kann beim Entscheid Risiken von der Versicherung ausschliessen, den Umfang der Versicherung beschränken oder die Versicherung mit Auflagen oder Bedingungen versehen.
 
-946.101
+<sup>3</sup>
 
-Aussenhandel
+Schliesst die SERV die Versicherung durch öffentlich-rechtlichen Vertrag ab, so gilt Folgendes:
 
-3. Abschnitt: Abschluss der Versicherung
-Art. 107
+- a. Die Versicherung gilt mit der Zusendung des unterzeichneten Versicherungsvertrags an die Versicherungsnehmerin als zustandegekommen.
+- b. Weicht die SERV vom Antrag ab oder versieht sie die Versicherung mit Auflagen oder Bedingungen, so gilt die Versicherung als zustandegekommen, wenn sich die Versicherungsnehmerin mit der von der SERV zugestellten Versicherung einverstanden erklärt; die SERV setzt ihr dafür eine Frist.
 
-Zustandekommen der Versicherung
+###### Art. 11 Prüfung der Verträge
 
-1 Die SERV entscheidet über den Abschluss der Versicherung, sobald das Antrags-
+<sup>1</sup> Die SERV prüft die Verträge betreffend das versicherte Grundgeschäft nur in begründeten Ausnahmefällen ausserhalb eines Versicherungsfalles.
 
-und Prüfungsverfahren abgeschlossen ist und die Versicherungsnehmerin den Abschluss des Export- oder des gebundenen Finanzierungsgeschäfts (Grundgeschäft)
-schriftlich mitgeteilt hat. In begründeten Ausnahmefällen kann die SERV vor Abschluss des Grundgeschäfts über den Abschluss der Versicherung entscheiden.
-2 Die SERV kann beim Entscheid Risiken von der Versicherung ausschliessen, den
+<sup>2</sup> Die Versicherungsnehmerin trägt die Risiken für allfällige Mängel im Vertrag des Grundgeschäfts (Dokumentenrisiko) sowie des anwendbaren Rechts und des vereinbarten Gerichtsstands.
 
-Umfang der Versicherung beschränken oder die Versicherung mit Auflagen oder
-Bedingungen versehen.
-3 Schliesst die SERV die Versicherung durch öffentlich-rechtlichen Vertrag ab, so gilt
+###### Art. 12[^13] Währung
 
-Folgendes:
-a.
+<sup>1</sup> Die Versicherung wird in Schweizer Franken abgeschlossen.
 
-Die Versicherung gilt mit der Zusendung des unterzeichneten Versicherungsvertrags an die Versicherungsnehmerin als zustandegekommen.
+<sup>2</sup> Sie kann auf Antrag in einer Fremdwährung abgeschlossen werden. Die SERV bestimmt die zugelassenen Fremdwährungen und die Voraussetzungen.
 
-b.
+###### Art. 13[^14] Inhalt der Versicherung
 
-Weicht die SERV vom Antrag ab oder versieht sie die Versicherung mit
-Auflagen oder Bedingungen, so gilt die Versicherung als zustandegekommen,
-wenn sich die Versicherungsnehmerin mit der von der SERV zugestellten
-Versicherung einverstanden erklärt; die SERV setzt ihr dafür eine Frist.
+<sup>1</sup> Die Versicherung beruht auf den schriftlichen Angaben, welche die Versicherungsnehmerin im Antragsverfahren macht. Sie sind Bestandteile der Versicherung.
 
-Art. 11
+<sup>2</sup>
 
-Prüfung der Verträge
+Die Verfügung oder der öffentlich-rechtliche Vertrag enthält insbesondere folgende Angaben:
 
-1 Die SERV prüft die Verträge betreffend das versicherte Grundgeschäft nur in
+- a. Dokumentation des massgeblichen Sachverhalts;
+- b. Gegenstand der Deckung;
+- c. gedeckte Risiken;
+- d. Haftungszeitraum;
+- e. Höchstbetrag;
+- f. Deckungseingriffs- und Weisungsrechte der SERV;
+- g. Entschädigungsvoraussetzungen;
+- h. Deckungssätze;
+- i. Pflichten der Versicherungsnehmerin und die Folgen von Pflichtverletzungen.
 
-begründeten Ausnahmefällen ausserhalb eines Versicherungsfalles.
-2 Die Versicherungsnehmerin trägt die Risiken für allfällige Mängel im Vertrag des
+<sup>3</sup> Die SERV legt für ihre Versicherungen allgemeine Geschäftsbedingungen fest. Sie sind Bestandteil der Verfügung oder des öffentlich-rechtlichen Vertrags.
 
-Grundgeschäfts (Dokumentenrisiko) sowie des anwendbaren Rechts und des vereinbarten Gerichtsstands.
-Art. 128
+<sup>4</sup> Die SERV kann die Versicherungsnehmerin verpflichten, das versicherte Geschäft mit besonderen Massnahmen zu überwachen und über die Geschäftsabwicklung zu informieren.
 
-Währung
+###### Art. 14[^15] Änderungen der Verhältnisse
 
-1 Die Versicherung wird in Schweizer Franken abgeschlossen.
-2 Sie kann auf Antrag in einer Fremdwährung abgeschlossen werden. Die SERV
+<sup>1</sup> Die Versicherungsnehmerin muss der SERV wesentliche Änderungen der Grundlagen, auf denen die Versicherung beruht, unverzüglich melden.
 
-bestimmt die zugelassenen Fremdwährungen und die Voraussetzungen.
-Art. 139
+<sup>2</sup> Muss eine Versicherung, die durch öffentlich-rechtlichen Vertrag abgeschlossen wurde, geändert werden, so gilt Artikel 10 Absatz 3 sinngemäss.
 
-Inhalt der Versicherung
+# 4. Abschnitt: Prämien
 
-1 Die Versicherung beruht auf den schriftlichen Angaben, welche die Versiche-
+###### Art. 15 Aufwands- und Versicherungsprämien
 
-rungsnehmerin im Antragsverfahren macht. Sie sind Bestandteile der Versicherung.
+<sup>1</sup>
 
-7
-8
-9
+Die SERV erhebt:
 
-4
+- a. Aufwandsprämien zur Abgeltung des Prüfungsaufwandes im Zusammenhang mit Versicherungsanträgen;
+- b. Versicherungsprämien als Gegenleistung für das versicherte Risiko.
 
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2221).
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2221).
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2221).
+<sup>2</sup> Sie kann Vorschüsse verlangen.
 
-Schweizerische Exportrisikoversicherung. V
+###### Art. 16 Prämientarif
 
-946.101
+<sup>1</sup> Der Prämientarif berücksichtigt das OECD-Länderrisikomodell und den Grundsatz der Eigenwirtschaftlichkeit.
 
-2 Die Verfügung oder der öffentlich-rechtliche Vertrag enthält insbesondere folgende
+<sup>2</sup> Er regelt insbesondere Grundsätze, Arten, Höhe, Zuschläge, Rabatte, Erhebung sowie Rückerstattung der Prämien.
 
-Angaben:
-a.
+<sup>3</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^16] genehmigt den Prämientarif der SERV nach Anhörung des Eidgenössischen Finanzdepartements (EFD).
 
-Dokumentation des massgeblichen Sachverhalts;
+# 5. Abschnitt: Versicherungsfall
 
-b.
+###### Art. 17
 
-Gegenstand der Deckung;
+<sup>1</sup> Die Versicherungsnehmerin muss der SERV Versicherungsfälle unverzüglich, spätestens jedoch zwei Jahre nach Eintritt des Versicherungsfalles, anmelden. Bei Forderungen löst die zuletzt gemeldete und dokumentierte Fälligkeit die Frist aus.
 
-c.
+<sup>2</sup> Nach Ablauf der Frist gemäss Absatz 1 sind die Ansprüche gegen die SERV verwirkt.
 
-gedeckte Risiken;
+<sup>3</sup> Besteht die Möglichkeit schadenabwendender oder –mindernder Restrukturierungen, so kann die SERV zusätzliche Risiken, insbesondere zusätzliche Zinsen, nachträglich versichern.
 
-d.
+<sup>4</sup>
 
-Haftungszeitraum;
+Im Übrigen werden die Rechte und Pflichten der SERV und der Versicherungsnehmerin im Versicherungsfall soweit möglich in den allgemeinen Geschäftsbedingungen und ergänzend in den individuellen Versicherungsbedingungen festgelegt; dies gilt namentlich für:[^17]
 
-e.
+- a. die Voraussetzungen für den Eintritt des Versicherungsfalls;
+- b. das Entschädigungsverfahren;
+- c. die Nachweispflichten;
+- d. die Kostenbeteiligungsgrundsätze vor und nach Entschädigung;
+- e. die Rechtsverfolgungszuständigkeiten und -pflichten;
+- f. die Rechte der SERV betreffend den Einbezug von versicherten Forderungen in Umschuldungen und Restrukturierungen.
 
-Höchstbetrag;
+# 6. Abschnitt: Organisation der SERV
 
-f.
+###### Art. 18 Wahl und Zusammensetzung des Verwaltungsrats
 
-Deckungseingriffs- und Weisungsrechte der SERV;
+<sup>1</sup> Das WBF erstellt ein Anforderungsprofil, das die für den Verwaltungsrat erforderlichen fachlichen Kompetenzen festlegt.
 
-g.
+<sup>2</sup> Bei der Wahl des Verwaltungsrates berücksichtigt der Bundesrat das Anforderungsprofil und sorgt für eine angemessene Vertretung der Bundesinteressen.
 
-Entschädigungsvoraussetzungen;
+<sup>3</sup> ...[^18]
 
-h.
+###### Art. 19 Revisionsstelle
 
-Deckungssätze;
+<sup>1</sup> Soweit das Gesetz keine Bestimmungen enthält, richten sich die Wahlvoraussetzungen, die Amtsdauer und die Berichterstattung der Revisionsstelle sinngemäss nach den Bestimmungen des Aktienrechts über die Revisionsstelle.
 
-i.
+<sup>2</sup> Der Verwaltungsrat kann dem Bundesrat Antrag auf Abberufung der Revisionsstelle stellen.
 
-Pflichten der Versicherungsnehmerin und die Folgen von Pflichtverletzungen.
+<sup>3</sup> Die Revisionsstelle wird nach Aufwand entschädigt.
 
-3 Die SERV legt für ihre Versicherungen allgemeine Geschäftsbedingungen fest. Sie
-
-sind Bestandteil der Verfügung oder des öffentlich-rechtlichen Vertrags.
-4 Die SERV kann die Versicherungsnehmerin verpflichten, das versicherte Geschäft
-
-mit besonderen Massnahmen zu überwachen und über die Geschäftsabwicklung zu
-informieren.
-Art. 1410
-
-Änderungen der Verhältnisse
-
-1 Die Versicherungsnehmerin muss der SERV wesentliche Änderungen der Grund-
-
-lagen, auf denen die Versicherung beruht, unverzüglich melden.
-2 Muss eine Versicherung, die durch öffentlich-rechtlichen Vertrag abgeschlossen
-
-wurde, geändert werden, so gilt Artikel 10 Absatz 3 sinngemäss.
-
-4. Abschnitt: Prämien
-Art. 15
-
-Aufwands- und Versicherungsprämien
-
-1 Die SERV erhebt:
-
-a.
-
-Aufwandsprämien zur Abgeltung des Prüfungsaufwandes im Zusammenhang
-mit Versicherungsanträgen;
-
-b.
-
-Versicherungsprämien als Gegenleistung für das versicherte Risiko.
-
-2 Sie kann Vorschüsse verlangen.
-
-10
-
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2221).
-
-5
-
-946.101
-Art. 16
-
-Aussenhandel
-
-Prämientarif
-
-1 Der Prämientarif berücksichtigt das OECD-Länderrisikomodell und den Grundsatz
-
-der Eigenwirtschaftlichkeit.
-2 Er regelt insbesondere Grundsätze, Arten, Höhe, Zuschläge, Rabatte, Erhebung
-
-sowie Rückerstattung der Prämien.
-3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)11
-
-genehmigt den Prämientarif der SERV nach Anhörung des Eidgenössischen Finanzdepartements (EFD).
-
-5. Abschnitt: Versicherungsfall
-Art. 17
-1 Die
-
-Versicherungsnehmerin muss der SERV Versicherungsfälle unverzüglich,
-spätestens jedoch zwei Jahre nach Eintritt des Versicherungsfalles, anmelden. Bei
-Forderungen löst die zuletzt gemeldete und dokumentierte Fälligkeit die Frist aus.
-
-2 Nach Ablauf der Frist gemäss Absatz 1 sind die Ansprüche gegen die SERV ver-
-
-wirkt.
-3 Besteht die Möglichkeit schadenabwendender oder –mindernder Restrukturierun-
-
-gen, so kann die SERV zusätzliche Risiken, insbesondere zusätzliche Zinsen, nachträglich versichern.
-4 Im Übrigen werden die Rechte und Pflichten der SERV und der Versicherungs-
-
-nehmerin im Versicherungsfall soweit möglich in den allgemeinen Geschäftsbedingungen und ergänzend in den individuellen Versicherungsbedingungen festgelegt;
-dies gilt namentlich für:12
-
-11
-
-12
-
-6
-
-a.
-
-die Voraussetzungen für den Eintritt des Versicherungsfalls;
-
-b.
-
-das Entschädigungsverfahren;
-
-c.
-
-die Nachweispflichten;
-
-d.
-
-die Kostenbeteiligungsgrundsätze vor und nach Entschädigung;
-
-e.
-
-die Rechtsverfolgungszuständigkeiten und -pflichten;
-
-f.
-
-die Rechte der SERV betreffend den Einbezug von versicherten Forderungen
-in Umschuldungen und Restrukturierungen.
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-Die Anpassung wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 2221).
-
-Schweizerische Exportrisikoversicherung. V
-
-946.101
-
-6. Abschnitt: Organisation der SERV
-Art. 18
-
-Wahl und Zusammensetzung des Verwaltungsrats
-
-1 Das WBF erstellt ein Anforderungsprofil, das die für den Verwaltungsrat erforder-
-
-lichen fachlichen Kompetenzen festlegt.
-2 Bei der Wahl des Verwaltungsrates berücksichtigt der Bundesrat das Anforde-
-
-rungsprofil und sorgt für eine angemessene Vertretung der Bundesinteressen.
-3 …13
-
-Art. 19
-
-Revisionsstelle
-
-1 Soweit das Gesetz keine Bestimmungen enthält, richten sich die Wahlvorausset-
-
-zungen, die Amtsdauer und die Berichterstattung der Revisionsstelle sinngemäss nach
-den Bestimmungen des Aktienrechts über die Revisionsstelle.
-2 Der Verwaltungsrat kann dem Bundesrat Antrag auf Abberufung der Revisionsstelle
-
-stellen.
-3 Die Revisionsstelle wird nach Aufwand entschädigt.
-
-Art. 20
-
-Ausführungsbestimmungen zum Personalreglement
+###### Art. 20 Ausführungsbestimmungen zum Personalreglement
 
 Der Verwaltungsrat kann Ausführungsbestimmungen zum Personalreglement erlassen.
 
-7. Abschnitt: Finanzen
-Art. 21
+# 7. Abschnitt: Finanzen
 
-Rechnungslegung
+###### Art. 21 Rechnungslegung
 
-1 Der Verwaltungsrat legt die Bilanzierungs- und Bewertungsgrundsätze der SERV
+<sup>1</sup> Der Verwaltungsrat legt die Bilanzierungs- und Bewertungsgrundsätze der SERV fest. Die entsprechenden Finanzhaushaltsbestimmungen des Bundes gelten als Mindestanforderung.
 
-fest. Die entsprechenden Finanzhaushaltsbestimmungen des Bundes gelten als
-Mindestanforderung.
-2 Die einzelnen Rechnungslegungsgrundsätze, ihre Änderungen und deren Auswir-
+<sup>2</sup> Die einzelnen Rechnungslegungsgrundsätze, ihre Änderungen und deren Auswirkungen sowie der Bezug zu anerkannten Rechnungslegungsstandards und die Referenzgrössen für Bewertungen sind im Anhang der Jahresrechnung offen zu legen.
 
-kungen sowie der Bezug zu anerkannten Rechnungslegungsstandards und die Referenzgrössen für Bewertungen sind im Anhang der Jahresrechnung offen zu legen.
-3 Rückstellungen werden nur für bestehende Verpflichtungen, die auf einem Ereignis
+<sup>3</sup> Rückstellungen werden nur für bestehende Verpflichtungen, die auf einem Ereignis in der Vergangenheit beruhen, gebildet.
 
-in der Vergangenheit beruhen, gebildet.
-4 Die latenten Risiken der Geschäftstätigkeit der SERV, die in Zukunft zu Ver-
+<sup>4</sup> Die latenten Risiken der Geschäftstätigkeit der SERV, die in Zukunft zu Verpflichtungen führen können, werden durch das Eigenkapital abgedeckt. Die Grundsätze zur Ermittlung des für die Gewährleistung einer nachhaltigen Risikofähigkeit der SERV notwendigen Eigenkapitals und die entsprechende Berechnung werden im Anhang der Jahresrechnung offen gelegt.
 
-pflichtungen führen können, werden durch das Eigenkapital abgedeckt. Die Grundsätze zur Ermittlung des für die Gewährleistung einer nachhaltigen Risikofähigkeit der
-SERV notwendigen Eigenkapitals und die entsprechende Berechnung werden im
-Anhang der Jahresrechnung offen gelegt.
-
-13
-
-Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016
-(AS 2015 2221).
-
-7
-
-946.101
-Art. 22
-
-Aussenhandel
-
-Versicherungsgeschäfte mit Delkredererisiko
+###### Art. 22 Versicherungsgeschäfte mit Delkredererisiko
 
 Die SERV erbringt den Nachweis gemäss Artikel 29 Absatz 2 SERVG durch Darstellung einer Spartenrechnung innerhalb der Jahresrechnung.
 
-8. Abschnitt: Umschuldungen und Restrukturierungen
-Art. 23
+# 8. Abschnitt: Umschuldungen und Restrukturierungen
 
-Umschuldungs- und Restrukturierungsabkommen
+###### Art. 23 Umschuldungs- und Restrukturierungsabkommen
 
-1 Bei Einbezug versicherter Forderungen in Umschuldungen und Restrukturierungen
+<sup>1</sup> Bei Einbezug versicherter Forderungen in Umschuldungen und Restrukturierungen nach Artikel 31 SERVG bestimmt die SERV die Weiterbehandlung der Gesamtforderung. Die Zuständigkeiten des Bundes bleiben vorbehalten.
 
-nach Artikel 31 SERVG bestimmt die SERV die Weiterbehandlung der Gesamtforderung. Die Zuständigkeiten des Bundes bleiben vorbehalten.
-2 In Umschuldungsabkommen nach Artikel 7 Absatz 1 SERVG oder bei Restruktu-
+<sup>2</sup> In Umschuldungsabkommen nach Artikel 7 Absatz 1 SERVG oder bei Restrukturierungen können Entschuldungen bis 100 Prozent vereinbart werden.
 
-rierungen können Entschuldungen bis 100 Prozent vereinbart werden.
-Art. 24
+###### Art. 24 Abgeltung bei Umschuldungen
 
-Abgeltung bei Umschuldungen
+<sup>1</sup> Abgeltungen nach Artikel 31 Absatz 4 SERVG werden in der Regel bei autonomen Schuldenbehandlungen ausgerichtet. Der Bund richtet keine Abgeltung aus bei der Umsetzung von Schuldenbehandlungen, die vom Paris Club oder anderen vergleichbaren internationalen Vereinbarungen für Umschuldungen mit Schweizer Beteiligung empfohlen werden.
 
-1 Abgeltungen nach Artikel 31 Absatz 4 SERVG werden in der Regel bei autonomen
+<sup>2</sup> Die Abgeltung bemisst sich nach dem Ausmass, in dem das Schuldnerland stärker von Schulden befreit wird, als es seine realistische Zahlungsfähigkeit rechtfertigt. Die SERV wird vor dem Schuldenbehandlungsentscheid angehört.
 
-Schuldenbehandlungen ausgerichtet. Der Bund richtet keine Abgeltung aus bei der
-Umsetzung von Schuldenbehandlungen, die vom Paris Club oder anderen vergleichbaren internationalen Vereinbarungen für Umschuldungen mit Schweizer
-Beteiligung empfohlen werden.
-2 Die Abgeltung bemisst sich nach dem Ausmass, in dem das Schuldnerland stärker
+<sup>3</sup> Die Abgeltung wird auf die SERV und die Versicherungsnehmerinnen im Verhältnis ihrer Anteile an den in die Schuldenbehandlung einbezogenen Forderungen aufgeteilt.
 
-von Schulden befreit wird, als es seine realistische Zahlungsfähigkeit rechtfertigt. Die
-SERV wird vor dem Schuldenbehandlungsentscheid angehört.
-3 Die Abgeltung wird auf die SERV und die Versicherungsnehmerinnen im Verhält-
+<sup>4</sup> Entgehende Zinseinnahmen und allfällige Kosten, die bei einer vorzeitigen Rückzahlung von Umschuldungsguthaben entstehen, werden nicht abgegolten.
 
-nis ihrer Anteile an den in die Schuldenbehandlung einbezogenen Forderungen
-aufgeteilt.
-4 Entgehende Zinseinnahmen und allfällige Kosten, die bei einer vorzeitigen Rückzahlung von Umschuldungsguthaben entstehen, werden nicht abgegolten.
-
-Art. 25
-
-Änderungen von Abkommen
+###### Art. 25 Änderungen von Abkommen
 
 Das WBF kann Änderungen von Umschuldungsabkommen gemäss Artikel 7 Absatz 1 SERVG, die von beschränkter Tragweite sind, selbständig abschliessen.
 
-9. Abschnitt: Aufsicht
-Art. 26
+# 9. Abschnitt: Aufsicht
 
-Verpflichtungsrahmen
+###### Art. 26 Verpflichtungsrahmen
 
-1 Der Verpflichtungsrahmen der SERV nach Artikel 33 Absatz 2 SERVG wird
+<sup>1</sup> Der Verpflichtungsrahmen der SERV nach Artikel 33 Absatz 2 SERVG wird periodisch überprüft und bei Bedarf angepasst.
 
-periodisch überprüft und bei Bedarf angepasst.
-2 Der Verwaltungsrat orientiert rechtzeitig über die Notwendigkeit einer Anpassung
+<sup>2</sup> Der Verwaltungsrat orientiert rechtzeitig über die Notwendigkeit einer Anpassung des Verpflichtungsrahmens.
 
-des Verpflichtungsrahmens.
-8
+###### Art. 27 Berichterstattung
 
-Schweizerische Exportrisikoversicherung. V
+Der Verwaltungsrat erstattet dem WBF zuhanden des Bundesrates jährlich Bericht über die Erfüllung der strategischen Ziele.
 
-Art. 27
+###### Art. 28 Versicherungen von besonderer Tragweite
 
-946.101
+<sup>1</sup> Der Verwaltungsrat stellt durch frühzeitige Information des WBF sicher, dass der Bundesrat bei Versicherungen von besonderer Tragweite Anweisungen erteilen kann.
 
-Berichterstattung
+<sup>2</sup> Von besonderer Tragweite sind Exportgeschäfte mit wesentlichen ökonomischen, sozialen, ökologischen, entwicklungspolitischen oder anderen aussenpolitischen Auswirkungen.
 
-Der Verwaltungsrat erstattet dem WBF zuhanden des Bundesrates jährlich Bericht
-über die Erfüllung der strategischen Ziele.
-Art. 28
+# 10. Abschnitt: Schlussbestimmungen
 
-Versicherungen von besonderer Tragweite
-
-1 Der Verwaltungsrat stellt durch frühzeitige Information des WBF sicher, dass der
-
-Bundesrat bei Versicherungen von besonderer Tragweite Anweisungen erteilen kann.
-2 Von besonderer Tragweite sind Exportgeschäfte mit wesentlichen ökonomischen,
-
-sozialen, ökologischen, entwicklungspolitischen oder anderen aussenpolitischen
-Auswirkungen.
-
-10. Abschnitt: Schlussbestimmungen
-Art. 29
-
-Aufhebung bisherigen Rechts
+###### Art. 29 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-1.
 
-Verordnung vom 15. Juni 199814 über die Exportrisikogarantie;
+- 1. Verordnung vom 15. Juni 1998[^19] über die Exportrisikogarantie;
+- 2. Verordnung des EVD vom 18. November 2002[^20] über den Mindestanteil der schweizerischen Wertschöpfung für Exportrisikogarantien;
+- 3. Verordnung des EVD vom 1. Dezember 1998[^21] über die Bezeichnung von Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
+- 4. Verordnung des EVD vom 19. August 2002[^22] über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
+- 5. Verordnung des EVD vom 8. März 1999[^23] über die Erhebung von Gebühren für Exportrisikogarantien durch Organisationen der Wirtschaft;
+- 6. Verordnung des EVD vom 8. März 1999[^24] über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
 
-2.
-
-Verordnung des EVD vom 18. November 200215 über den Mindestanteil der
-schweizerischen Wertschöpfung für Exportrisikogarantien;
-
-3.
-
-Verordnung des EVD vom 1. Dezember 199816 über die Bezeichnung von
-Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
-
-4.
-
-Verordnung des EVD vom 19. August 200217 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
-
-5.
-
-Verordnung des EVD vom 8. März 199918 über die Erhebung von Gebühren
-für Exportrisikogarantien durch Organisationen der Wirtschaft;
-
-6.
-
-Verordnung des EVD vom 8. März 199919 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
-
-Art. 30
-
-Änderung bisherigen Rechts
+###### Art. 30 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…20
 
-14
-15
-16
-17
-18
-19
-20
+...[^25]
 
-[AS 1998 1624, 2000 187 Art. 21 Ziff. 10]
-[AS 2002 4347]
-[AS 1999 617]
-[AS 2002 2782, 2004 1269]
-[AS 1999 1542]
-[AS 1999 1543]
-Die Änderungen können unter AS 2006 4403 konsultiert werden.
+###### Art. 31 Übergangsbestimmungen
 
-9
+<sup>1</sup> Die Rechte und Pflichten aus vor dem Inkrafttreten des SERVG verfügten Garantien und Zusicherungen gemäss Artikel 38 SERVG gehen von Gesetzes wegen an die SERV über. Die SERV kann Auftragswerterhöhungen und weitere Änderungen zu bestehenden Garantien nach altem Recht gewähren.
 
-946.101
-Art. 31
+<sup>2</sup> Die SERV schliesst gestützt auf Zusagen, die unter dem bisherigen Recht vorbehaltlos abgegeben worden sind und deren Befristung im Zeitpunkt des Inkrafttretens des Gesetzes noch nicht abgelaufen ist, auf Antrag einen Versicherungsvertrag im Umfang der Zusicherungen ab, sofern die Verhältnisse sich nicht wesentlich geändert haben. Sie behandelt diese Verträge gemäss dem Bundesgesetz vom 26. September 1958[^26] über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den Abschluss des Vertrags nach neuem Recht beantragt.
 
-Aussenhandel
+###### Art. 32 Errichtung der SERV
 
-Übergangsbestimmungen
+<sup>1</sup> Die Aktiven und Passiven sowie die Rechte und Pflichten nach Artikel 39 Absatz 3 Buchstabe a SERVG werden auf den 1. Januar 2007 übertragen.
 
-1 Die Rechte und Pflichten aus vor dem Inkrafttreten des SERVG verfügten Garantien
+<sup>2</sup> Die SERV legt dem Bundesrat bis zum 30. September 2007 die Eröffnungsbilanz per 1. Januar 2007 zur Genehmigung vor.
 
-und Zusicherungen gemäss Artikel 38 SERVG gehen von Gesetzes wegen an die
-SERV über. Die SERV kann Auftragswerterhöhungen und weitere Änderungen zu
-bestehenden Garantien nach altem Recht gewähren.
-2 Die SERV schliesst gestützt auf Zusagen, die unter dem bisherigen Recht vorbe-
-
-haltlos abgegeben worden sind und deren Befristung im Zeitpunkt des Inkrafttretens
-des Gesetzes noch nicht abgelaufen ist, auf Antrag einen Versicherungsvertrag im
-Umfang der Zusicherungen ab, sofern die Verhältnisse sich nicht wesentlich geändert
-haben. Sie behandelt diese Verträge gemäss dem Bundesgesetz vom 26. September
-195821 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
-Abschluss des Vertrags nach neuem Recht beantragt.
-Art. 32
-
-Errichtung der SERV
-
-1 Die Aktiven und Passiven sowie die Rechte und Pflichten nach Artikel 39 Absatz 3
-
-Buchstabe a SERVG werden auf den 1. Januar 2007 übertragen.
-2 Die SERV legt dem Bundesrat bis zum 30. September 2007 die Eröffnungsbilanz
-
-per 1. Januar 2007 zur Genehmigung vor.
-Art. 33
-
-Inkrafttreten
+###### Art. 33 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-21
-
-10
-
-[AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444.
-AS 2006 1801 Art. 37 Abs. 1]
+[^1]: 1 SR 946.10
+[^2]: Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2221).
+[^3]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^4]: SR 946.31
+[^5]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
+[^6]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
+[^7]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^8]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020, mit Wirkung vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
+[^9]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
+[^10]: Fassung gemäss Ziff. I der V vom 12. Aug. 2020, in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2022 (AS 2020 3599).
+[^11]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^12]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^13]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^14]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^15]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^17]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2221).
+[^18]: Aufgehoben durch Ziff. I der V vom 12. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2221).
+[^19]: [AS 1998 1624, 2000 187 Art. 21 Ziff. 10]
+[^20]: [AS 2002 4347]
+[^21]: [AS 1999 617]
+[^22]: [AS 2002 2782, 2004 1269]
+[^23]: [AS 1999 1542]
+[^24]: [AS 1999 1543]
+[^25]: Die Änderungen können unter AS 2006 4403 konsultiert werden.
+[^26]: [AS 1959 391, 1973 1024,1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444. AS 2006 1801 Art. 37 Abs. 1]
