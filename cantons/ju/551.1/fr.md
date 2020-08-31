@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "551.1"
 title: "Loi sur la police cantonale"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/50508/fr"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9547"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 551.1
 
 Loi
-sur la police cantonale
+sur la police cantonale (LPol)17)
 du 28 janvier 2015
 
 Le Parlement de la République et Canton du Jura,
@@ -38,9 +38,9 @@ force publique
 Art. 3 1 La police cantonale et les polices communales sont, sous réserve
 d'une base légale contraire, seules habilitées à accomplir des actes de police
 et à recourir à la force.
-2 Seuls les
+2
 
-corps de police remplissant les exigences minimales suivantes
+Seuls les corps de police remplissant les exigences minimales suivantes
 peuvent être constitués au niveau communal :
 a) disposer d'un effectif de cinq policiers au moins;
 b) tenir un guichet en collaboration avec la police cantonale;
@@ -586,7 +586,7 @@ extracantonale en matière de police.
 Entraide
 
 Art. 46 1 Pour les cas non couverts par le concordat du 10 octobre 1988
-réglant la coopération en matière de police en Suisse romande 7), le
+réglant la coopération en matière de police en Suisse romande7), le
 Gouvernement peut solliciter de la Confédération ou des autres cantons
 l’intervention de forces de police dans le canton.
 2 Il peut autoriser l’engagement de la police cantonale hors du canton.
@@ -938,8 +938,9 @@ demandée. Si elle est refusée, un mandat est nécessaire.
 
 En cas d'urgence, le mandat peut être délivré par oral. Il doit alors ensuite être
 confirmé par écrit.
-4 La perquisition a lieu en présence de la personne qui a la maîtrise de la
+4 La perquisition a lieu en présence de la personne qui a la
 
+maîtrise de la
 chose. En son absence, une autre personne est appelée à y assister.
 5 Un procès-verbal de la perquisition est dressé et remis à l'ayant droit.
 6 Les dispositions du Code de procédure pénale suisse2) sont réservées.
@@ -1098,7 +1099,7 @@ identité d'emprunt.
 
 contrainte. La demande doit être déposée au plus tard dans les 24 heures
 après que la mesure a été ordonnée.
-6 Les dispositions du Code de procédure pénale suisse 2) sont pour le reste
+6 Les dispositions du Code de procédure pénale suisse2) sont pour le reste
 
 applicables par analogie, en particulier en ce qui concerne la communication
 à la personne ayant fait l'objet de la mesure.
@@ -1135,21 +1136,24 @@ publics la photographie et la description de la personne en cause. Pour les
 personnes qui ne sont pas suspectées d'avoir commis un crime ou un délit ou
 d'être sur le point d'en commettre un, l'accord de la famille est en principe
 requis.
-Surveillance de
-la correspondance par
-télécommunication
+Surveillance
+de la
+correspondance
+par poste et
+télécommunication18)
 
-Art. 77 1 Une surveillance de la correspondance par télécommunication,
-limitée à l'identification des usagers et aux données relatives au trafic, peut
-être ordonnée en dehors de la poursuite d'actes punissables pour retrouver
-une personne disparue.
+1 Une surveillance de la correspondance par poste et
+Art. 77
+télécommunication peut être ordonnée, en dehors d'une procédure pénale,
+pour retrouver une personne disparue, aux conditions de l'article 35 de la loi
+fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste
+et télécommunication20).18)
 2 Est réputée disparue toute personne pour laquelle la police a constaté qu'il
 
-était impossible de la localiser, lorsque des indices sérieux donnent lieu de
-penser que la santé ou la vie de cette personne sont menacées.
-3 La mesure est ordonnée
-
-par le Ministère public, pour une durée de trois
+était impossible ou excessivement difficile de la localiser, lorsque des indices
+sérieux donnent lieu de penser que la santé ou la vie de cette personne est
+gravement menacée.18)
+3 La mesure est ordonnée par le Ministère public, pour une durée de trois
 
 mois au maximum.
 4 Elle est soumise pour approbation dans les vingt-quatre heures au juge des
@@ -1169,6 +1173,21 @@ peut être prolongée que pour des périodes n'excédant pas trois mois.
 
 au service fédéral chargé de la surveillance de la correspondance par poste
 et télécommunication.
+8 La décision du juge des mesures de contrainte est susceptible de recours
+
+auprès de la Chambre pénale des recours.19)
+9 Au surplus, la procédure est régie par la loi fédérale sur la surveillance de la
+
+correspondance par poste et télécommunication20).19)
+
+21
+
+551.1
+10 En dérogation à
+
+l'article 279 du Code de procédure pénale suisse 2), les
+personnes surveillées sont informées dans les meilleurs délais lors d'une
+recherche pour retrouver une personne disparue.19)
 Frais
 
 Art. 78 1 Les frais de recherche et de surveillance sont mis à la charge des
@@ -1177,11 +1196,6 @@ personnes qui ont provoqué la mesure.
 
 demande, renoncer, totalement ou partiellement, à la perception de ces frais,
 en particulier lorsque cela donnerait lieu à une rigueur excessive.
-
-21
-
-551.1
-
 SECTION 8 : Informations
 Rapports
 d´information
@@ -1205,7 +1219,7 @@ général.
 2 Dans un but éducatif et préventif, elle collabore avec d'autres organismes
 
 tant publics que privés.
-3 Les dispositions du Code de procédure pénale suisse 2) et de la convention
+3 Les dispositions du Code de procédure pénale suisse2) et de la convention
 
 intercantonale des 8 et 9 mai 2012 relative à la protection des données et à la
 transparence dans les cantons du Jura et de Neuchâtel11) sont réservées.
@@ -1217,6 +1231,11 @@ Art. 81 1 Lorsque cela est indispensable à l'accomplissement de ses tâches,
 la police cantonale peut, dans une mesure proportionnée aux circonstances,
 recourir à la contrainte physique, voire à la force, contre les personnes ou les
 choses et se servir des moyens de contrainte appropriés.
+
+22
+
+551.1
+
 2
 
 Lorsque les circonstances permettent de recourir à la persuasion, aux
@@ -1234,9 +1253,6 @@ b) pour garantir sa sécurité ou celle d'intervenants et de tiers;
 c) pour préserver des preuves;
 d) lors de son transport;
 e) si plusieurs personnes sont transportées ensemble.
-22
-
-551.1
 2 L'entrave intervient en principe au niveau des poignets et/ou des chevilles.
 
 Le choix relève de la compétence des agents de la police cantonale.
@@ -1270,6 +1286,11 @@ d) pour libérer un otage;
 e) pour empêcher une atteinte criminelle grave et imminente à des
 installations servant à la collectivité et dont la destruction causerait un
 important préjudice.
+
+23
+
+551.1
+
 4 L'usage d'une arme à feu est précédé d'une sommation si la mission et les
 
 circonstances le permettent.
@@ -1287,12 +1308,8 @@ blessés
 Art. 84 Pour autant que les circonstances le permettent, il est porté
 assistance et secours médical dans une mesure appropriée aux personnes
 qui ont été blessées par suite de recours à la contrainte.
-
-23
-
-551.1
-
 SECTION 10 : Assistance de tiers
+
 Réparation du
 dommage
 
@@ -1323,6 +1340,10 @@ pénal fédéral, cantonal ou communal;
 b) utiles à la prévention, à la répression des infractions, à la recherche de
 leur auteur ainsi qu'à la protection de l'Etat.
 
+24
+
+551.1
+
 Traitement des
 données
 a) Principes
@@ -1344,10 +1365,6 @@ Art. 90 Les données sensibles, telles que celles portant sur les convictions
 politiques, syndicales, morales, religieuses ou sur la santé, ne peuvent être
 traitées que si elles sont en relation étroite avec la commission d'un crime ou
 d´un délit.
-
-24
-
-551.1
 
 c) Systèmes
 d´information
@@ -1379,6 +1396,10 @@ de gestion administrative.
 3 Les fichiers constitués aux fins d'enquête de police judiciaire ne peuvent être
 
 divulgués qu'avec l'accord de l'autorité judiciaire en charge du dossier.
+
+25
+
+551.1
 4
 
 Les polices communales et intercommunales utilisent les systèmes
@@ -1396,11 +1417,6 @@ communication soit nécessaire à l'accomplissement des tâches de police.
 3 Les rapports de police concernant des infractions relevant de législations
 
 particulières sont transmis pour information aux autorités concernées.
-
-25
-
-551.1
-
 4
 
 Les données concernant des infractions présentant un caractère sériel
@@ -1444,6 +1460,10 @@ Art. 94 1 La police cantonale peut échanger avec des autorités ou des tiers
 justifiant d'un intérêt légitime toutes les données, y compris les données
 fiscales, nécessaires à prévenir la commission d'infractions graves ou à
 détecter celles qui pourraient être commises.
+
+26
+
+551.1
 2 Le destinataire des données transmises dans ce contexte s'engage par écrit
 
 à respecter les prescriptions cantonales en matière de protection des
@@ -1461,10 +1481,6 @@ intercantonale des 8 et 9 mai 2012 relative à la protection des données et à 
 transparence dans les cantons du Jura et de Neuchâtel 11), l'accès aux
 données de police est refusé ou restreint à l'égard du particulier qui en fait la
 demande lorsque cela est nécessaire pour :
-
-26
-
-551.1
 a) éviter de nuire au déroulement d'enquêtes, de recherches ou de
 procédures judiciaires en cours;
 b) éviter de nuire à la prévention, à la détection, à la recherche et à la
@@ -1497,6 +1513,10 @@ j) Effacement
 
 Art. 98 1 Les données qui ne sont plus nécessaires à l'accomplissement des
 tâches de la police cantonale sont effacées.
+
+27
+
+551.1
 2 La police cantonale règle les modalités ainsi que la procédure d'effacement
 
 de ses données.
@@ -1515,10 +1535,6 @@ k) Destruction
 
 Art. 99 1 A l'échéance du délai de conservation, les données de police sont
 traitées conformément à la législation relative aux archives.
-
-27
-
-551.1
 2 Le commandant peut, sur la base d'une analyse des circonstances d'un cas
 
 d'espèce, décider de prolonger la conservation des données échues pour une
@@ -1545,8 +1561,12 @@ l´Etat
 
 Art. 101 La législation fédérale relative aux activités de renseignement dans
 le domaine de la sécurité intérieure et extérieure est réservée.
-SECTION 2 : Vidéosurveillance
 
+28
+
+551.1
+
+SECTION 2 : Vidéosurveillance
 Principe
 
 Art. 102 1 La police cantonale peut, à des fins sécuritaires, utiliser des
@@ -1562,11 +1582,6 @@ d´avoir commis des infractions.
 2 Les données recueillies peuvent être ou non enregistrées et visionnées en
 
 direct sur un écran ou ultérieurement.
-
-28
-
-551.1
-
 3 Les données recueillies dans le cadre de la surveillance des axes routiers et
 
 tunnels du canton sont enregistrées en boucle par périodes de 96 heures. Il
@@ -1600,6 +1615,10 @@ l'encontre de personnes ou d'objets.
 seront pas utilisées pour la poursuite d'infractions commises à l'occasion de la
 manifestation, mais au plus tard après trois mois si aucune enquête n'a été
 ouverte.
+29
+
+551.1
+
 Bâtiments
 publics
 
@@ -1616,11 +1635,6 @@ autorités judiciaires.
 
 seront pas utilisées pour la poursuite d'infractions, mais au plus tard après
 trois mois si aucune enquête n'a été ouverte.
-
-29
-
-551.1
-
 Analyse
 
 Art. 105 1 Les données enregistrées ne sont analysées qu'en cas de
@@ -1649,6 +1663,11 @@ d) les mesures techniques et organisationnelles à prendre pour assurer la
 protection des données;
 e) la gestion d'un cadastre accessible au public des caméras de surveillance
 installées sur le territoire du canton.
+
+30
+
+551.1
+
 CHAPITRE IX : Obligations et interdictions spéciales faites aux tiers
 Manifestations
 
@@ -1662,10 +1681,6 @@ d'ordre ou de protection est soumise à la perception d'un émolument destiné
 police cantonale et le montant de l'émolument font
 l'objet d'une convention à conclure au préalable avec l'organisateur.
 5 Le Gouvernement arrête les modalités d'exécution.
-
-30
-
-551.1
 
 Interdiction de se
 masquer et de
@@ -1702,6 +1717,11 @@ et intercommunales.
 2 Les vêtements portés en violation de l'interdiction peuvent être séquestrés
 
 par la police cantonale.
+
+31
+
+551.1
+
 Frais
 d'intervention
 
@@ -1716,10 +1736,6 @@ Droit applicable
 Art. 112 Le personnel de la police cantonale est, sous réserve des
 dispositions du présent chapitre, soumis à la législation relative au personnel
 de l'Etat.
-
-31
-
-551.1
 
 Protection de la
 personnalité
@@ -1752,6 +1768,11 @@ sa condition sociale et ses convictions politiques.
 Ils sont tenus de dénoncer dans les plus brefs délais les infractions se
 poursuivant d'office dont ils ont eu connaissance ou qu'ils ont constatées dans
 l'exercice de leurs fonctions.
+
+32
+
+551.1
+
 6 Ils sont soumis aussi bien à la législation nationale, aux règles découlant de
 
 la convention de sauvegarde des droits de l'homme et des libertés
@@ -1770,11 +1791,6 @@ police concernant l'activité de la police et à délivrer des informations
 engageant celle-ci, ou à autoriser le personnel de la police à le faire. Restent
 réservées la communication de nature syndicale et les dispositions du Code
 de procédure pénale suisse2).
-
-32
-
-551.1
-
 Secret de
 fonction
 
@@ -1806,6 +1822,9 @@ d) sont au bénéfice d'un certificat fédéral de capacité ou d'une formation
 2 Les policiers doivent être au bénéfice du brevet fédéral de policier ou d'une
 
 formation équivalente.
+33
+
+551.1
 3 Les assistants de sécurité publique doivent être au bénéfice d’une formation
 
 reconnue ou équivalente.
@@ -1827,12 +1846,8 @@ collaborateurs administratifs de la police cantonale font, devant le chef du
 Département, la promesse solennelle suivante : "Je promets de défendre les
 libertés et les droits du peuple et des citoyens, de respecter la Constitution et
 les lois et de remplir consciencieusement les devoirs de ma charge".
-
-33
-
-551.1
-
 SECTION 3 : Formation et perfectionnement
+
 Formation et
 perfectionnement
 
@@ -1859,8 +1874,15 @@ en service, l'Etat veille à ce que l'agent conserve son droit à la retraite, a
 que ses indemnités.
 2
 
-3 L'Etat dispose le cas échéant d'une action récursoire contre la personne
+3 L'Etat
+
+dispose le cas échéant d'une action récursoire contre la personne
 ayant une responsabilité dans les causes de l'incapacité.
+
+34
+
+551.1
+
 SECTION 5 : Droits et obligations
 Domiciliation
 
@@ -1875,14 +1897,6 @@ progression
 salariale
 
 Art. 122 1 La législation relative au personnel de l'Etat s'applique en principe.
-2
-
-Le Gouvernement règle les particularités par voie d'ordonnance pour le
-surplus.
-
-34
-
-551.1
 
 Obligations en
 dehors de
@@ -1892,6 +1906,12 @@ de travail
 Art. 123 1 Les agents de la police cantonale sont astreints, en dehors de
 l'horaire normal de travail, à des services de piquet durant lesquels ils peuvent
 être requis en tout temps.
+
+2
+
+Le Gouvernement règle les particularités par voie d'ordonnance pour le
+surplus.
+
 2
 
 Le Gouvernement détermine les conditions qui peuvent être imposées
@@ -1925,6 +1945,10 @@ Art. 126 Les agents de la police cantonale sont dotés de l'équipement
 nécessaire à l'accomplissement de leurs missions. Ils en prennent le soin
 commandé par les circonstances.
 
+35
+
+551.1
+
 Uniforme
 
 Art. 127 1 Les agents de la gendarmerie portent l'uniforme, sauf exceptions
@@ -1943,11 +1967,6 @@ concernant l'interdiction d'accepter des dons sont applicables.
 2 Les cadeaux ou dons reçus sont annoncés sans délai au commandant par la
 
 voie hiérarchique. Leur affectation est décidée par le chef du Département.
-
-35
-
-551.1
-
 Réparation du
 dommage
 
@@ -1982,8 +2001,12 @@ pénale
 
 Art. 132 Les infractions aux articles 108, 109 et 110 sont passibles de
 l'amende.
-CHAPITRE XIII : Dispositions finales
 
+36
+
+551.1
+
+CHAPITRE XIII : Dispositions finales
 Dispositions
 d´application
 
@@ -1999,10 +2022,6 @@ e) les données de police;
 f) la vidéosurveillance;
 g) le domicile des agents de la police cantonale;
 h) les attributions, les devoirs et les droits des agents de la police cantonale;
-
-36
-
-551.1
 i) l'armement, l'habillement et l'équipement du corps de police;
 j) les grades, promotions et mutations;
 k) le recrutement et la formation professionnelle;
@@ -2031,6 +2050,10 @@ Référendum
 
 Art. 136 La présente loi est soumise au référendum facultatif.
 
+37
+
+551.1
+
 Entrée en
 vigueur
 
@@ -2042,9 +2065,6 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Jean-Yves Gentil
 Le secrétaire : Jean-Baptiste Maître
 
-37
-
-551.1
 1)
 
 RSJU 101
@@ -2063,6 +2083,12 @@ RS 312.0
 14) Cet alinéa a été annulé par arrêt du 16 avril 2015 de la Cour constitutionnelle
 15) Texte inséré dans ledit décret
 16) 1er janvier 2016
+17) Nouvelle teneur du titre selon le ch. I de la loi du 28 mai 2020, en vigueur depuis le
+1er septembre 2020
+18) Nouvelle teneur selon le ch. I de la loi du 28 mai 2020, en vigueur depuis le 1er septembre
+2020
+19) Introduit par le ch. I de la loi du 28 mai 2020, en vigueur depuis le 1 er septembre 2020
+20) RS 780.1
 2)
 
 38
