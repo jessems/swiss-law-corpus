@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/185445/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/191050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 731.1
 
 Planungs- und Baugesetz
-vom 5. Juli 2016 (Stand 1. Juni 2019)
+vom 5. Juli 2016 (Stand 1. September 2020)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 30. Juni 20151 Kenntnis genommen und
@@ -2970,6 +2970,19 @@ ohne öffentliche Auflage und fakultatives Referendum beschliessen. Der Beschlus
 ist öffentlich bekannt zu machen.
 3
 
+Art. 175a* cbis) sachgemässe Anwendung von Bestimmungen des Gesetzes über die
+Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni
+1972
+Die Bestimmungen des Baugesetzes vom 6. Juni 1972 in der Fassung vor
+Vollzugsbeginn dieses Erlasses bleiben sachgemäss anwendbar, soweit sie als
+Rechtsgrundlage dienen für:
+a) kommunale Rahmennutzungspläne, die noch nicht an diesen Erlass angepasst
+worden sind;
+b) Änderungen der Rahmennutzungsplanung jener politischen Gemeinden, deren Rahmennutzungsplan noch nicht an diesen Erlass angepasst worden ist;
+c) Sondernutzungspläne wie Überbauungs-, Gestaltungs-, Deponie- und Abbaupläne, die unter Geltung des Baugesetzes vom 6. Juni 1972 erlassen und nicht
+an diesen Erlass angepasst worden sind.
+1
+
 Art. 176
 
 d) Schutzinventare
@@ -3006,6 +3019,7 @@ Art. 117, Abs. 2
 Art. 127, Abs. 2
 Art. 139, Abs. 1, a)
 Art. 162, Abs. 1, d)
+Art. 175a
 
 Änderungstyp
 Grunderlass
@@ -3013,6 +3027,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 2017-049
@@ -3020,6 +3035,7 @@ nGS-Fundstelle
 2017-059
 2019-028
 2017-059
+2020-065
 
 Erlassdatum
 05.07.2016
@@ -3027,6 +3043,7 @@ Erlassdatum
 15.08.2017
 14.08.2018
 15.08.2017
+21.07.2020
 
 Vollzugsbeginn
 01.10.2017
@@ -3034,6 +3051,7 @@ Vollzugsbeginn
 01.01.2018
 01.06.2019
 01.01.2018
+01.09.2020
 
 Änderungstyp
 Grunderlass
@@ -3041,6 +3059,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 2017-049
@@ -3048,6 +3067,7 @@ nGS-Fundstelle
 2017-059
 2017-059
 2019-028
+2020-065
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -3056,6 +3076,7 @@ Erlassdatum
 15.08.2017
 15.08.2017
 14.08.2018
+21.07.2020
 
 52
 
@@ -3065,6 +3086,7 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.06.2019
+01.09.2020
 
 Bestimmung
 Erlass
@@ -3072,3 +3094,4 @@ Art. 117, Abs. 2
 Art. 127, Abs. 2
 Art. 162, Abs. 1, d)
 Art. 139, Abs. 1, a)
+Art. 175a
