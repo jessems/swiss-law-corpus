@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2019-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6047/show_as_json"
+version: "2020-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdverordnung
 
 (JaV)
 
-vom 06.06.2016 (Fassung in Kraft getreten am 01.06.2019)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -172,7 +172,10 @@ beschliesst:
 - f) das interkantonale Patent F, das die Inhaberin oder den Inhaber berechtigt, gemäss dem entsprechenden Konkordat auf dem Neuenburgersee von einem Boot aus zu jagen;
 - g) das interkantonale Patent G, das die Inhaberin oder den Inhaber berechtigt, gemäss dem entsprechenden Konkordat auf dem Murtensee von einem Boot aus zu jagen;
 - h) das Patent für die Spezialjagd auf die Gämse, das die Inhaberin oder den Inhaber berechtigt, an Spezialjagden oder zusätzlichen Jagden auf die Gämse teilzunehmen;
-- i) das Patent für die Spezialjagd auf das Steinwild, das die Inhaberin oder den Inhaber berechtigt, an den entsprechenden Regulierungsabschüssen teilzunehmen.
+- i) das Patent für die Spezialjagd auf das Steinwild, das die Inhaberin oder den Inhaber berechtigt, an den entsprechenden Regulierungsabschüssen teilzunehmen;
+- j) das Patent H, das Berufsfischerinnen und Berufsfischer, die noch berufstätig sind, berechtigt, den Kormoran gemäss dem entsprechenden Konkordat zu jagen.
+
+<sup>3</sup> Eine Person die ein Patent F, G oder H beziehen will, ist von der Pflicht gemäss Artikel 18 Abs. 2 JaG befreit, Inhaberin oder Inhaber eines für die künftige Jagdsaison gültigen allgemeinen Jagdpatentes zu sein.
 
 ###### Art. 14 Patent ohne Berechtigung zum Tragen einer Waffe
 
@@ -233,6 +236,7 @@ beschliesst:
 - f) Patent E (Federwild): Fr. 100
 - g) Patent F (Neuenburgersee): Fr. 150
 - h) Patent G (Murtensee): Fr. 150
+- i) Patent H: unentgeltlich
 
 ###### Art. 20 Taxe und Depotgeld
 
@@ -297,7 +301,7 @@ beschliesst:
 <sup>2</sup> Wo Personen oder Haustiere gefährdet werden können oder Schäden an Gütern Dritter möglich sind, ist jegliches Schiessen verboten, insbesondere:
 
 - a) im Abstand von weniger als 100 m von Häusern, es sei denn, die Person, die dort wohnt, habe ihre Zustimmung erteilt;
-- b) in den öffentlichen Häfen und auf den Seen in einer Entfernung von weniger als 200 m von Häfen und Schiffslandestegen, die eine öffentliche Verbindung gewährleisten.
+- b) in den öffentlichen Häfen und auf den Seen in einer Entfernung von weniger als 200 m von Häfen, Molen und Schiffslandestegen, die eine öffentliche Verbindung gewährleisten.
 
 <sup>3</sup> Die Jagd auf Wasservögel vom Ufer aus und auf gefrorenen Seen und Weihern ist verboten, sobald mehr als die Hälfte der Fläche gefroren ist.
 
@@ -344,7 +348,7 @@ beschliesst:
 
 ###### Art. 29 Wasserfahrzeuge
 
-<sup>1</sup> Nur die Inhaber der Patente E, F und G dürfen ein Wasserfahrzeug (Boot, Floss oder anderes schwimmendes Gerät) verwenden, um zu jagen und zu schiessen.
+<sup>1</sup> Nur die Inhaberinnen und Inhaber der Patente E, F, G und H dürfen ein Wasserfahrzeug (Boot, Floss oder anderes schwimmendes Gerät) verwenden, um zu jagen und zu schiessen.
 
 <sup>2</sup> Es darf nur ein Wasserfahrzeug ohne Motor oder mit einem Motor, dessen Leistung 6 kW oder 8 PS (8 PS DIN) nicht überschreitet, verwendet werden.
 
@@ -452,7 +456,7 @@ beschliesst:
 
 <sup>1</sup> Jagdwaffen dürfen nur auf den von der eidgenössischen Schiessoffizierin oder vom eidgenössischen Schiessoffizier anerkannten Schiessplätzen und unter Vorbehalt der Zustimmung der Verantwortlichen dieser Plätze und der Grundeigentümerinnen und -eigentümer erprobt werden.
 
-<sup>2</sup> Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des betreffenden Oberamts; dieses holt die Stellungnahme des Amts ein.
+<sup>2</sup> Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für Bevölkerungsschutz und Militär; dieses holt die Stellungnahme der eidgenössischen Schiessoffizierin oder des eidgenössischen Schiessoffiziers ein.
 
 ## 4.6 Jagdhunde und Schweisshunde
 
@@ -771,9 +775,13 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 
 <sup>1</sup> Das Patent F berechtigt die Inhaberin oder den Inhaber, vom 1. Oktober bis 31. Januar auf dem Neuenburgersee Wasserwild vom Schiff aus in den Grenzen, die vom Konkordat über die Jagd auf dem Neuenburgersee festgesetzt wurden, zu erlegen.
 
+<sup>2</sup> Das Patent H berechtigt Berufsfischerinnen und Berufsfischer, die noch berufstätig sind, den Kormoran ausserhalb der Schonzeit gemäss dem entsprechenden Konkordat zu jagen.
+
 ###### Art. 69 Jagd auf dem Murtensee
 
 <sup>1</sup> Das Patent G berechtigt die Inhaberin oder den Inhaber, vom 1. Oktober bis 31. Januar auf dem Murtensee Wasserwild vom Schiff aus in den Grenzen, die vom Konkordat über die Jagd auf dem Murtensee festgesetzt wurden, zu erlegen.
+
+<sup>2</sup> Das Patent H berechtigt Berufsfischerinnen und Berufsfischer, die noch berufstätig sind, den Kormoran ausserhalb der Schonzeit gemäss dem entsprechenden Konkordat zu jagen.
 
 ## 4.8 Weitere Pflichten
 
@@ -998,6 +1006,14 @@ Jeder unter Missachtung der jährlichen Verordnung über die Planung der Jagd (A
 | 02.04.2019 | Art. 3 | Titel geändert | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 3 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 | 14.05.2019 | Art. 66 Abs. 1 | geändert | 01.06.2019 | 2019_032 |
+| 17.08.2020 | Art. 13 Abs. 2, j) | eingefügt | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 13 Abs. 3 | eingefügt | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 19 Abs. 1, i) | eingefügt | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 24 Abs. 2, b) | geändert | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 29 Abs. 1 | geändert | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 40 Abs. 2 | geändert | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 68 Abs. 2 | eingefügt | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 69 Abs. 2 | eingefügt | 01.09.2020 | 2020_092 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1007,14 +1023,22 @@ Jeder unter Missachtung der jährlichen Verordnung über die Planung der Jagd (A
 | Art. 2 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | Titel geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 13 Abs. 2, j) | eingefügt | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 13 Abs. 3 | eingefügt | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Abschnitt 3.6 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 15 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 16 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 17 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 18 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
+| Art. 19 Abs. 1, i) | eingefügt | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 24 Abs. 2, b) | geändert | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 29 Abs. 1 | geändert | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 33 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
+| Art. 40 Abs. 2 | geändert | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 55 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 57 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 59 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 66 Abs. 1 | geändert | 14.05.2019 | 01.06.2019 | 2019_032 |
+| Art. 68 Abs. 2 | eingefügt | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 69 Abs. 2 | eingefügt | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 70 | geändert | 19.06.2017 | 01.07.2017 | 2017_051 |
