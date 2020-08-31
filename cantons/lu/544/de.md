@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2020-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3616/show_as_json"
+version: "2020-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2020)
+vom 03.03.2015 (Stand 01.09.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -206,6 +206,8 @@ beschliesst:
 
 <sup>1</sup> Weiterbildungszentrum Kanton Luzern: Die Gebühren für die Weiterbildung und die übrigen Angebote der höheren Berufsbildung werden je nach Dauer und Umfang von der Schulleitung im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende Kostendeckung zu erreichen ist.
 
+<sup>2</sup> Bei Angeboten zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener kann die Schulleitung zugunsten der Lernenden von der Mindestgebühr gemäss Absatz 1 abweichen. \*
+
 ###### § 9 Brückenangebote
 
 <sup>1</sup> Das Schulgeld für Lernende in Brückenangeboten beträgt pro Schuljahr:
@@ -383,6 +385,7 @@ G 2015 94
 | § 6 Abs. 4 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 5 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 6 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 8 Abs. 2 | 25.08.2020 | 01.09.2020 | eingefügt | G 2020-069 |
 | § 10 Abs. 1, a., 3.<sup>bis</sup> | 07.04.2020 | 01.08.2020 | eingefügt | G 2020-030 |
 | § 10 Abs. 1, c.<sup>bis</sup> | 13.03.2018 | 01.08.2018 | eingefügt | G 2018-021 |
 | § 11 Abs. 1, b. | 13.03.2018 | 01.08.2018 | geändert | G 2018-021 |
@@ -471,6 +474,7 @@ G 2015 94
 | 10.03.2020 | 01.08.2020 | § 19 Abs. 1 | geändert | G 2020-017 |
 | 10.03.2020 | 01.08.2020 | § 20 Abs. 1 | geändert | G 2020-017 |
 | 07.04.2020 | 01.08.2020 | § 10 Abs. 1, a., 3.<sup>bis</sup> | eingefügt | G 2020-030 |
+| 25.08.2020 | 01.09.2020 | § 8 Abs. 2 | eingefügt | G 2020-069 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
