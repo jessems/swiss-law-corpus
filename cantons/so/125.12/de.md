@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2020-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4895/show_as_json"
+version: "2020-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.03.2020)
+Vom 13.03.1977 (Stand 01.09.2020)
 
 Der Kantonsrat von Solothurn
 
@@ -493,7 +493,7 @@ beschliesst:
 
 <sup>3</sup> Ausgenommen sind die Gebühren- und Kostenentscheide des Kantonsrates, des Regierungsrates und der Gerichte sowie Entscheide über Konzessionsgebühren.
 
-<sup>3<sup>bis</sup></sup> Das Kantonale Steuergericht beurteilt zudem Anträge auf Schriftensperre der Verwaltung für die Wehrpflichtersatzabgabe.\*
+<sup>3<sup>bis</sup></sup> …\*
 
 <sup>4</sup> Soweit bisher der Regierungsrat entscheidende Behörde war, hat das zuständige Departement den beschwerdefähigen Entscheid zu erlassen.
 
@@ -1404,6 +1404,7 @@ GS 87, 195
 | 05.07.2017 | 01.01.2018 | § 56 Abs. 3<sup>bis</sup> | eingefügt | GS 2017, 36 |
 | 05.11.2019 | 01.03.2020 | § 5 Abs. 2, a) | aufgehoben | GS 2019, 45 |
 | 05.11.2019 | 01.03.2020 | § 5 Abs. 2, f) | eingefügt | GS 2019, 45 |
+| 28.01.2020 | 01.09.2020 | § 56 Abs. 3<sup>bis</sup> | aufgehoben | GS 2020, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1547,6 +1548,7 @@ GS 87, 195
 | § 56 Abs. 1, d) | 01.12.1985 | 01.01.1986 | aufgehoben | - |
 | § 56 Abs. 2 | 05.04.1981 | 01.01.1982 | aufgehoben | - |
 | § 56 Abs. 3<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 36 |
+| § 56 Abs. 3<sup>bis</sup> | 28.01.2020 | 01.09.2020 | aufgehoben | GS 2020, 3 |
 | § 57 | 24.09.1989 | 01.01.1990 | totalrevidiert | - |
 | § 58 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 58 Abs. 3 | 12.12.2012 | 01.08.2013 | eingefügt | GS 2012, 84 |
