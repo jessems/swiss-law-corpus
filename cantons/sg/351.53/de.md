@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.53"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/185319/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16763"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Vergütung von Krankheits- und Behinderungskosten bei
 den Ergänzungsleistungen
-vom 11. Dezember 2007 (Stand 1. Januar 2016)
+vom 11. Dezember 2007 (Stand 1. September 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -365,10 +365,10 @@ SR 831.30.
 SR 831.30.
 
 351.53
-5.
-
-Nachtstühle.
-
+5. Nachtstühle.
+c)* der Anschaffungskosten für Hygienemasken, sofern im Kalenderjahr durchgehend oder teilweise infolge behördlicher Anordnungen eine Maskenpflicht
+besteht. Die Vergütung beträgt je betroffenes Kalenderjahr pauschal Fr. 30.–
+und wird auf besonderes Gesuch hin ausgerichtet.
 Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung
 in Höhe eines Drittels des Kostenbeitrags der AHV bei Hilfsmitteln:
 a) die im Anhang zur eidgenössischen Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 18 aufgeführt sind
@@ -423,6 +423,7 @@ Art. 11
 Art. 12
 Art. 13
 Art. 15
+Art. 15, Abs. 1, c)
 
 Änderungstyp
 Grunderlass
@@ -436,6 +437,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 nGS-Fundstelle
 43–14
@@ -449,6 +451,7 @@ nGS-Fundstelle
 47–15
 48–38
 47–15
+2020-063
 
 Erlassdatum
 11.12.2007
@@ -462,6 +465,7 @@ Erlassdatum
 20.12.2011
 11.12.2012
 20.12.2011
+25.08.2020
 
 Vollzugsbeginn
 01.01.2008
@@ -475,6 +479,7 @@ keine Angabe
 keine Angabe
 01.01.2013
 keine Angabe
+01.09.2020
 
 Änderungstyp
 Grunderlass
@@ -487,6 +492,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -501,6 +507,7 @@ nGS-Fundstelle
 47–15
 48–38
 2016-009
+2020-063
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -515,6 +522,7 @@ Erlassdatum
 20.12.2011
 11.12.2012
 08.12.2015
+25.08.2020
 
 8
 
@@ -530,6 +538,7 @@ keine Angabe
 keine Angabe
 01.01.2013
 01.01.2016
+01.09.2020
 
 Bestimmung
 Erlass
@@ -543,3 +552,4 @@ Art. 12
 Art. 15
 Art. 13
 Art. 3b
+Art. 15, Abs. 1, c)
