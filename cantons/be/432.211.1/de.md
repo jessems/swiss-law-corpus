@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/115934/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
@@ -14,16 +14,16 @@ format: "pdf"
 432.211.1
 
 Volksschulverordnung (VSV)
-vom 10.01.2013 (Stand 01.08.2013)
+vom 10.01.2013 (Stand 01.09.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 12 Absätze 1 und 2, Artikel 12a Absatz 2, 25 Absatz 3,
-26 Absätze 3 und 4, 27 Absatz 6, 46 Absatz 4, 46a Absatz 3, 47 Absätze 3 und
-4, 48 Absatz 3, 49a Absatz 6, 49e Absatz 2, 49f Absatz 1, 58 Absatz 7, 61 Absatz 7 Buchstaben a und c und 74 des Volksschulgesetzes vom 19. März 1992
-(VSG)1), Artikel 8 des Gesetzes vom 29. Januar 2008 betreffend den Beitritt zur
-Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte2) und Artikel 78 Absatz 1 des Gesetzes vom 26. März
-2002 über die Steuerung von Finanzen und Leistungen (FLG) 3),
-auf Antrag der Erziehungsdirektion,
+gestützt auf die Artikel 12 Absätze 1 und 2, 12a Absatz 2, 25 Absatz 3, 26 Absätze 3 und 4, 27 Absatz 6, 46 Absatz 4, 46a Absatz 3, 47 Absätze 3 und 4, 48
+Absatz 3, 49a Absatz 6, 49a1 Absatz 4, 49a2 Absatz 2 Buchstabe b, 49e Ab satz 2, 49f Absatz 1, 58 Absatz 7, 61 Absatz 7 Buchstaben a und c und 74 des
+Volksschulgesetzes vom 19. März 1992 (VSG) 1), Artikel 8 des Gesetzes vom
+29. Januar 2008 betreffend den Beitritt zur Interkantonalen Vereinbarung für
+Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte 2) und Artikel
+78 Absatz 1 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)3),
+auf Antrag der Erziehungsdirektion, *
 beschliesst:
 
 1 Gegenstand
@@ -36,13 +36,12 @@ c
 d
 e
 f
-g
+g*
 h
 i
 k
 l
 m
-n
 1)
 
 den Eintritt in den Kindergarten,
@@ -51,13 +50,12 @@ den Schulwechsel von Schülerinnen und Schülern,
 die Patientenschule im Inselspital,
 die Organisation und die Führung der Volksschule,
 die Schulanlagen,
-die Beiträge für Schülertransport- und Schulsozialarbeitskosten,
+die Beiträge für Schülertransport, Schulsozialarbeit und Betreuung während der Ferienzeit,
 die kantonale Schule französischer Sprache,
 die Steuerung, Zuständigkeiten und Information,
 den interkantonalen Volksschulbesuch,
 den Besuch eines privaten Ausbildungsgangs für Hochbegabte,
 die Erziehungsberatung und
-die Privatschulen.
 
 BSG 432.210
 BSG 439.38
@@ -68,8 +66,11 @@ BSG 620.0
 2)
 
 432.211.1
+n
 
 2
+
+die Privatschulen.
 
 2 Eintritt in den Kindergarten
 Art. 2
@@ -194,8 +195,9 @@ für eine Sporthalle: 288 m2.
 Das Amt für Kindergarten, Volksschule und Beratung kann in begründeten
 Fällen Abweichungen von diesen Minimalvorschriften bewilligen.
 
-8 Beiträge für Schülertransport- und Schulsozialarbeitskosten
-8.1 Beiträge für Schülertransportkosten
+8 Beiträge für Schülertransport, Schulsozialarbeit und Betreuung
+während der Ferienzeit *
+8.1 Schülertransport *
 Art. 11
 Beitragsberechtigung
 1
@@ -269,7 +271,7 @@ BSG 631.111
 
 6
 
-8.2 Beiträge für Schulsozialarbeitskosten
+8.2 Schulsozialarbeit *
 Art. 16
 Beitragsberechtigung
 1
@@ -333,6 +335,87 @@ Verspätet eingereichte Gesuche können nicht mehr berücksichtigt werden.
 Die Beiträge für Schulsozialarbeitskosten werden in der Regel bis Ende des
 Kalenderjahres ausbezahlt, in dem das Schuljahr zu Ende gegangen ist.
 
+8.3 Betreuung während der Ferienzeit *
+Art. 20a * Beitragsberechtigung
+1
+Der Kanton kann den Gemeinden Beiträge an die Kosten der Betreuung von
+volksschulpflichtigen Kindern während der Ferienzeit ausrichten, sofern die
+Gemeinden nachweisen, dass die Voraussetzungen von Artikel 49a1 VSG sowie die Vorgaben zur Qualität und zum Umfang erfüllt sind.
+Art. 20b * Qualität
+1
+Die Gemeinden gewährleisten die Qualität der Betreuung.
+2
+
+Die Leitung der Betreuung ist durch eine Person mit abgeschlossener
+pädagogischer oder sozialpädagogischer Ausbildung wahrzunehmen.
+3
+
+Die Betreuung der Kinder hat durch Personen zu erfolgen, die über die notwendige Eignung und Erfahrung im Umgang mit Kindern verfügen.
+4
+
+Die Anzahl der Kinder pro Betreuungsperson ist so zu wählen, dass eine
+angemessene Betreuung sichergestellt werden kann. Zu berücksichtigen sind
+insbesondere
+a
+b
+c
+d
+e
+
+das Alter der Kinder,
+die besonderen Betreuungsbedürfnisse einzelner Kinder,
+der Inhalt des Angebots,
+die Zusammensetzung der Gruppe,
+die Qualifikation der Betreuungspersonen.
+
+Art. 20c * Umfang
+1
+Die Betreuung wird für mindestens neun und höchstens zwölf Stunden pro
+Tag an Werktagen angeboten.
+Art. 20d * Beitragsperiode
+1
+Die Beitragsperiode für die Beteiligung des Kantons an den Kosten beginnt
+am 1. September und endet am 31. August.
+
+432.211.1
+
+8
+
+Art. 20e * Beitragsansatz
+1
+Der Pauschalbeitrag beträgt pro Kind
+a
+b
+
+30 Franken für einen ganzen Betreuungstag,
+15 Franken für einen halben Betreuungstag.
+2
+Der Pauschalbeitrag für die Betreuung von Sonderschülerinnen und Sonderschülern beträgt pro Kind
+a
+b
+
+60 Franken für einen ganzen Betreuungstag,
+30 Franken für einen halben Betreuungstag.
+3
+Ein ganzer Betreuungstag entspricht einer Betreuung von acht bis zwölf Stunden.
+4
+
+Ein halber Betreuungstag entspricht einer Betreuung von vier bis unter acht
+Stunden.
+Art. 20f * Zuständigkeit
+1
+Die Erziehungsdirektion bewilligt die Ausgaben für die Beiträge abschliessend.
+Art. 20g * Gesuch, Auszahlung der Beiträge
+1
+Die Gemeinden haben das Gesuch für die abgeschlossene Beitragsperiode
+bis zum 30. September beim Amt für Kindergarten, Volksschule und Beratung
+einzureichen.
+2
+
+Die Beiträge für die Betreuung während der Ferienzeit werden in der Regel
+bis Ende des Kalenderjahres ausbezahlt, in dem die Beitragsperiode zu Ende
+gegangen ist.
+
 9 Kantonale Schule französischer Sprache
 Art. 21
 Aufnahmekriterien
@@ -343,7 +426,6 @@ vergeben:
 a
 b
 c
-d
 
 an Kinder französisch-, italienisch- oder romanischsprachiger Angestellten
 der Kantonsverwaltung und der Bundesverwaltung,
@@ -351,6 +433,11 @@ an Kinder französisch-, italienisch- oder romanischsprachiger Angestellten
 von Organisationen im Interesse des Bundes,
 an Kinder, die ihre Schulpflicht in französischer Sprache begonnen haben,
 und
+
+9
+d
+
+432.211.1
 an Kinder französisch-, italienisch- oder romanischsprachiger Eltern.
 
 Art. 22
@@ -373,6 +460,13 @@ d
 e
 f
 g
+h
+i
+k
+l
+m
+n
+o
 
 die Organisationsstruktur,
 die ergänzenden Schulangebote, insbesondere die Tagesschulangebote,
@@ -382,18 +476,6 @@ Aufgaben, Kompetenzen und Zusammensetzung der Schulleitung,
 Aufgaben und Kompetenzen der Lehrkräfte und des administrativen und
 technischen Personals,
 die Lehrerkonferenzen,
-
-432.211.1
-h
-i
-k
-l
-m
-n
-o
-
-8
-
 die Mitwirkung und die Information der Lehrkräfte,
 die Grundzüge der Hausordnung,
 die Mitsprache der Lehrkräfte und der Schülerinnen und Schüler,
@@ -417,6 +499,10 @@ das Vizepräsidium.
 Die Schulleitung nimmt mit beratender Stimme und mit Antragsrecht an den
 Sitzungen der Schulkommission teil.
 
+432.211.1
+
+10
+
 10 Steuerung, Zuständigkeiten und Information
 10.1 Steuerung
 Art. 25
@@ -438,10 +524,6 @@ Aus- und Weiterbildung der Gemeindeorgane
 1
 Das Amt für Kindergarten, Volksschule und Beratung sorgt für die Aus- und
 Weiterbildung der Schulkommissionsmitglieder.
-
-9
-
-432.211.1
 
 10.2 Erziehungsdirektion
 Art. 27
@@ -475,40 +557,41 @@ Finanzierung des Publikationsorgans
 1
 Die Erziehungsdirektion bewilligt die notwendigen Ausgaben zur Finanzierung
 des Publikationsorgans abschliessend.
+
+11
+
+432.211.1
+
 Art. 29
 Verfügungsbefugnisse, zuständige Stelle
 1
 Das Amt für Kindergarten, Volksschule und Beratung ist die zuständige Stelle
 der Erziehungsdirektion für
 a
-b
-c
-d
-e
-f
-g
 
 die Zuweisung zum Sekundarschulunterricht oder die Einführung eines
 entsprechenden Unterrichtsangebots (Art. 7 Abs. 3 VSG),
+b
 die Entscheide über eine andere Ordnung des kirchlichen Unterrichts und
 über das Zurverfügungstellen von Schulräumen für kirchlichen Unterricht
 (Art. 16 Abs. 2 und 3 VSG),
+c
 die Verfügung des einzelnen Beitrags an die Kosten der Gemeinden für
 die Schulsozialarbeit im Rahmen der bewilligten Mittel (Art. 20a Abs. 4
 VSG),
+d
 die Genehmigung der Basisstufe und des cycle élémentaire (Art. 46a Abs.
 2 VSG),
+e
 die Genehmigung der Beschlüsse gemäss Artikel 47 Absatz 1 VSG (Art.
 47 Abs. 3 VSG),
+f
 die Einführung und Aufhebung von Niveauunterricht (Art. 47 Abs. 6 VSG),
+g
 den Erlass von Verfügungen über die Erhöhung der Beiträge und die Ausweitung des Kreises der berechtigten Gemeinden (Art. 49a Abs. 3 VSG),
-
-432.211.1
-
-10
-
+g1 * die Verfügung der Beiträge an die einzelnen Gemeinden für die Kosten
+der Betreuung während der Ferienzeit (Art. 49a2 Abs. 3 VSG),
 h
-
 die Erhebung und Analyse des Bedarfs an Ausbildungsplätzen (Art. 49i
 Abs. 1 VSG),
 i
@@ -526,7 +609,13 @@ den Abschluss der Leistungsverträge mit den beitragsberechtigten Privatschulen 
 p
 unter Vorbehalt von Absatz 4 die Bewilligung des Besuchs eines privaten
 Ausbildungsgangs für Hochbegabte im Kanton durch bernische Schülerinnen und Schüler.
+
+432.211.1
+
+12
+
 2
+
 Die französischsprachige Abteilung des Amtes für Kindergarten, Volksschule
 und Beratung nimmt die Zuständigkeiten gemäss Absatz 1 für den französischsprachigen Kantonsteil wahr.
 3
@@ -548,10 +637,6 @@ Die begründeten Gesuche für den Besuch eines ausserkantonalen Volksschulangebo
 eines bernischen Volksschulangebots durch Schülerinnen und Schüler mit zivilrechtlichem Wohnsitz ausserhalb des Kantons sind 60 Tage vor Beginn des
 Schulbesuchs der zuständigen Stelle nach Artikel 29 einzureichen.
 
-11
-
-432.211.1
-
 12 Besuch eines öffentlichen oder eines privaten
 Ausbildungsgangs für Hochbegabte
 Art. 31
@@ -567,12 +652,16 @@ Aufgaben
 Die Erziehungsberatung stellt die kinder- und jugendpsychologische sowie die
 schulpsychologische Versorgung der Kinder und Jugendlichen bis zum ersten
 Abschluss auf der Sekundarstufe II sicher.
+
+13
 2
 
 a
 
 b
 c
+
+432.211.1
 
 Die Aufgaben umfassen insbesondere
 Abklärungen, Beurteilungen, Beratungen, Begleitungen und psychotherapeutische Behandlungen von Kindern und Jugendlichen unter Einbezug
@@ -596,11 +685,6 @@ Dienstleistungen gemäss Artikel 32 Absatz 2 Buchstabe a sind unentgeltlich.
 
 Abklärungen, Beurteilungen und Behandlungen von Kindern und Jugendlichen durch den KJPD sind entsprechend den Tarifverträgen mit den Krankenkassen grundsätzlich kostenpflichtig. Für Abklärungen bis zu vier Konsultationen oder bis zu acht abrechenbaren Stunden trägt der Kanton einen allfälligen
 Selbstbehalt.
-
-432.211.1
-
-12
-
 Art. 35
 
 Voraussetzungen für die Anstellung als Erziehungsberaterinnen
@@ -619,6 +703,11 @@ Schülerverzeichnis
 Die nach VSG zuständige Schulkommission hat die Pflicht, ein Verzeichnis
 der die Privatschulen besuchenden Schülerinnen und Schüler zu führen und
 die Erfüllung der Schulpflicht zu überwachen.
+
+432.211.1
+
+14
+
 Art. 37
 Gewährung von Beiträgen
 1
@@ -636,12 +725,7 @@ Folgende Erlasse werden geändert:
 3.
 4.
 5.
-
-1)
-2)
-3)
-4)
-5)
+6.
 
 Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
 ERZ1)):
@@ -650,19 +734,6 @@ Verordnung vom 19. September 2007 über die besonderen Massnahmen
 im Kindergarten und in der Volksschule (BMV3)):
 Mittelschulverordnung vom 7. November 2007 (MiSV4)):
 Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV5)):
-
-BSG 152.221.181
-BSG 430.251.0
-BSG 432.271.1
-BSG 433.121
-BSG 435.111
-
-13
-
-432.211.1
-
-6.
-
 Verordnung vom 13. April 2005 über die deutschsprachige Pädagogische
 Hochschule (PHV6)):
 
@@ -686,52 +757,204 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2013 in Kraft.
 
-Bern, 10. Januar 2013
-
+1)
+2)
+3)
+4)
+5)
 6)
 
+BSG 152.221.181
+BSG 430.251.0
+BSG 432.271.1
+BSG 433.121
+BSG 435.111
 BSG 436.911
 
+15
+Bern, 10. Januar 2013
+
+432.211.1
 Im Namen des Regierungsrates
 Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
 
 432.211.1
 
-14
+16
 
 Änderungstabelle - nach Beschluss
 Beschluss
 10.01.2013
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
 Inkrafttreten
 01.08.2013
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1, g
+Titel 8
+Titel 8.1
+Titel 8.2
+Titel 8.3
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 20d
+Art. 20e
+Art. 20f
+Art. 20g
+Art. 29 Abs. 1, g1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 13-9
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
 
-15
+17
 
 432.211.1
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1, g
+Titel 8
+Titel 8.1
+Titel 8.2
+Titel 8.3
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 20d
+Art. 20e
+Art. 20f
+Art. 20g
+Art. 29 Abs. 1, g1
 
 Beschluss
 10.01.2013
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
+18.12.2019
 
 Inkrafttreten
 01.08.2013
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 13-9
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
+20-004
