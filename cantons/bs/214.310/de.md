@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.310"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2013-12-08"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.310/versions/2965/show_as_json"
+version: "2020-09-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.310/versions/5001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4427"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Grundbuch \*
 
 (VOGB)
 
-Vom 16. Dezember 2003 (Stand 8. Dezember 2013)
+Vom 16. Dezember 2003 (Stand 1. September 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -49,9 +49,9 @@ beschliesst:
 
 ###### § 4 Strassen- und Allmendparzellen
 
-<sup>1</sup> Dem Gemeingebrauch dienende Strassen, Plätze und dergleichen sowie die öffentlichen Gewässer, die nicht als Allmendparzellen im Grundbuch aufgenommen sind, werden als Strassenparzellen bezeichnet. Sie werden in einem EDV-Register geführt, welchem keine Grundbuchwirkung zukommt. Die Nummerierung erfolgt sektionsweise, beginnend mit 9000.
+<sup>1</sup> Allmend wird in Form von Allmendparzellen im Grundbuch als Grundstücke geführt. Die zuständige Behörde veranlasst die dazu erforderliche Anmerkung. \*
 
-<sup>2</sup> Dem öffentlichen Gebrauch dienende Grundstücke, die nicht im Privateigentum stehen, können gestützt auf eine Aufnahmeerklärung der zuständigen Behörde als Allmendparzellen in das Grundbuch aufgenommen werden. Die Aufnahme hat in jedem Fall zu erfolgen, wenn Rechte und Lasten an derartigen Grundstücken zur Eintragung gebracht werden sollen.
+<sup>2</sup> Die Nummerierung erfolgt sektionsweise, beginnend mit 9000. \*
 
 ###### § 4a \*
 
@@ -99,17 +99,17 @@ beschliesst:
 
 <sup>5</sup> Das Grundbuch- und Vermessungsamt nimmt die Bereinigung vor, wenn innert 30 Tagen seit der Veröffentlichung keine Einsprache erhoben wurde.
 
-###### § 7 \* Veröffentlichungen
+###### § 7 Veröffentlichungen
 
-<sup>1</sup> Der Erwerb des Eigentums an Grundstücken wird im Kantonsblatt veröffentlicht. Der Erwerb durch Erbgang und durch Fusion wird nicht veröffentlicht.
+<sup>1</sup> Der Erwerb des Eigentums an Grundstücken, für den der Grundbucheintrag konstitutiv wirkt, wird im Kantonsblatt publiziert. \*
 
-<sup>2</sup> Die Veröffentlichung umfasst:
+<sup>2</sup> Die Publikation umfasst insbesondere: \*
 
-- a) Die Nummer, die Fläche, die Art und die Ortsbezeichnung des Grundstücks sowie die Gebäude;
-- b) Bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote;
-- c) Die Namen und den Wohnort oder den Sitz der Personen, die das Eigentum veräussern, und derjenigen, die es erwerben.
+- a) \* die Nummer, die Art und die Ortsbezeichnung des Grundstücks;
+- b) \* bei Miteigentum ohne eigenes Grundbuchblatt den Anteil;
+- c) \* die Namen und den Wohnort oder den Sitz der veräussernden und der erwerbenden Personen.
 
-<sup>3</sup> Auf die Veröffentlichung des Erwerbs kleiner Flächen sowie geringfügiger Anteile und Wertquoten kann verzichtet werden.
+<sup>3</sup> Auf die Publikation des Erwerbs kleiner Flächen sowie geringfügiger Anteile und Wertquoten kann verzichtet werden. \*
 
 ###### § 7a \* Eigentumsangaben im Basler Adressbuch
 
@@ -137,19 +137,28 @@ Das Grundbuch- und Vermessungsamt stellt die notwendigen Eigentumsangaben für d
 
 <sup>1</sup> Dienstbarkeiten und Grundlasten werden mit einem Stichwort im Hauptbuch eingetragen. Ebenfalls als Hauptbucheintrag gilt die sogenannte «wörtliche Fassung». Diese umfasst den von den Parteien festgesetzten, dinglichen Teil der Eintragung.
 
-<sup>2</sup> Beschränkt sich die Ausübung einer Dienstbarkeit auf einen Teil des Grundstücks und ist die örtliche Lage im Rechtsgrundausweis nicht genügend bestimmbar umschrieben, ist sie in einem Plan darzustellen (Art. 732 Abs. 2 ZGB). \*
+<sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Wird für die Darstellung der Lage kein amtlicher Servitutplan eingereicht, muss der Plan mindestens folgende Voraussetzungen erfüllen: \*
-
-- a) DIN-Format A4 oder A3
-- b) aktuelle Parzellengrenzen und Grundstücksnummern
-- c) kleinster Massstab 1:1'000
-- d) Plandatum
-- e) Unterschrift der Parteien.
+<sup>2<sup>bis</sup></sup> … \*
 
 <sup>3</sup> … \*
 
 <sup>4</sup> Einschränkungen von Dienstbarkeitsrechten können im Rahmen einer Flächenmutation bereinigt werden, wenn die Einschränkung durch eine redaktionelle Ergänzung der wörtlichen Fassung der Dienstbarkeit umschrieben oder durch einen ergänzenden Plan dargestellt werden kann. \*
+
+###### § 10a \* Dienstbarkeitspläne
+
+<sup>1</sup> Dienstbarkeitspläne stellen die örtliche Lage der Dienstbarkeit dar. Sie sind grundsätzlich als amtlicher Servitutplan oder in geeigneter Weise auf Basis eines Auszugs aus dem kantonalen Geoportal zu erstellen.
+
+<sup>2</sup> Für Dienstbarkeiten unter Beteiligung von Gemeinwesen ist ein amtlicher Servitutplan einzureichen.
+
+<sup>3</sup> Sind ein Auszug aus dem Geoportal oder ein amtlicher Servitutplan für die Darstellung der Dienstbarkeit nicht geeignet, kann eine andere angemessene Darstellung gewählt werden.
+
+<sup>4</sup> Dienstbarkeitspläne enthalten mindestens:
+
+- a) die Grundstücksnummern;
+- b) das Plandatum;
+- c) die Unterschriften der Parteien, sofern der Plan nicht in der öffentlichen Urkunde eingenäht ist;
+- d) eine eindeutige Vermassung der Dienstbarkeitsgeometrie sowie die aktuellen Parzellengrenzen für Auszüge aus dem Geoportal.
 
 ###### § 11 Rangverhältnisse
 
@@ -203,9 +212,9 @@ Die Liste der[^2]
 
 <sup>1</sup> Im Rahmen der Datenschutzgesetzgebung kann das Grundbuch- und Vermessungsamt auf dem Weg der elektronischen Übermittlung Daten von andern Informationssystemen beziehen.
 
-###### § 18 \* Datenzugriff durch Dritte
+###### § 18 Erweiterter Zugang \*
 
-<sup>1</sup> Personen und Behörden, welche nicht mit der Grundbuchführung betraut sind, kann nach Genehmigung der kantonalen Datenschutzaufsichtsstelle durch das Grundbuch- und Vermessungsamt ein direkter Zugriff gewährt werden. Die Zugriffsberechtigung sowie die Einzelheiten des Verfahrens richten sich nach den Vorschriften der Art. 28 bis 30 GBV[^3].
+<sup>1</sup> Der erweiterte Zugang auf Grundbuchdaten wird Personen und Behörden aufgrund besonderer Vereinbarung mit der zuständigen Behörde durch einen elektronischen Zugang gewährt (Art. 28 GBV). \*
 
 - a) …
 - b) …
@@ -214,6 +223,14 @@ Die Liste der[^2]
 <sup>2</sup> …
 
 <sup>3</sup> …
+
+<sup>4</sup> Die Zugriffsberechtigung erfolgt gestützt auf die Rollendefinition der zuständigen Behörde für jede Benutzerin respektive jeden Benutzer individuell. Benutzerin oder Benutzer können nur natürliche Personen sein. \*
+
+<sup>5</sup> Werden die bezogenen Daten missbräuchlich bearbeitet, so entzieht die zuständige Behörde die Zugriffsberechtigung unverzüglich (Art. 30 Abs. 3 GBV). Bei begründetem Verdacht auf Missbrauch kann die Zugriffsberechtigung entzogen werden. \*
+
+<sup>6</sup> Der Zugriff auf Daten des Grundbuchs, das elektronische Generieren eines Grundbuchauszuges sowie das Ausstellen von Zugriffsprotokollauszügen sind gebührenpflichtig. \*
+
+<sup>7</sup> Die zuständige Behörde kann private Aufgabenträger einsetzen, um den Datenzugriff über eine elektronische Plattform sowie den elektronischen Geschäftsverkehr zu gewährleisten (Art. 949d ZGB). Der private Aufgabenträger kann ermächtigt werden, mit den Benutzerinnen und Benutzern Vereinbarungen abzuschliessen. \*
 
 ###### § 19 Datensicherheit und Datenschutz
 
@@ -259,7 +276,7 @@ Die Liste der[^2]
 
 <sup>1</sup> Diese Verordnung ist zu publizieren; sie bedarf der Genehmigung des Bundes.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit.[^4]
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit.[^3]
 
 KB 20.12.2003
 
@@ -271,7 +288,6 @@ KB 20.12.2003
 | 16.03.2004 | *keine Angabe* | Erlasstitel | geändert | - |
 | 07.04.2006 | 15.04.2004 | § 23 Abs. 2 | eingefügt | KtBl 2006 I 560 |
 | 08.08.2006 | 21.10.2006 | § 4a | eingefügt | - |
-| 08.08.2006 | 21.10.2006 | § 7 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 2a | eingefügt | - |
 | 18.12.2012 | 23.02.2013 | Ingress | geändert | - |
 | 18.12.2012 | 23.02.2013 | § 1 Abs. 2 | geändert | - |
@@ -286,12 +302,26 @@ KB 20.12.2003
 | 18.12.2012 | 23.02.2013 | § 8 | totalrevidiert | - |
 | 18.12.2012 | 23.02.2013 | § 9 | totalrevidiert | - |
 | 18.12.2012 | 23.02.2013 | § 9a | eingefügt | - |
-| 18.12.2012 | 23.02.2013 | § 10 Abs. 2 | geändert | - |
-| 18.12.2012 | 23.02.2013 | § 10 Abs. 2<sup>bis</sup> | eingefügt | - |
 | 18.12.2012 | 23.02.2013 | § 10 Abs. 3 | aufgehoben | - |
 | 18.12.2012 | 23.02.2013 | § 10 Abs. 4 | eingefügt | - |
-| 18.12.2012 | 23.02.2013 | § 18 | totalrevidiert | - |
 | 03.12.2013 | 08.12.2013 | § 7a | eingefügt | - |
+| 25.08.2020 | 01.09.2020 | § 4 Abs. 1 | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 4 Abs. 2 | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 7 Abs. 1 | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 7 Abs. 2 | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 7 Abs. 2, lit. a) | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 7 Abs. 2, lit. b) | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 7 Abs. 2, lit. c) | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 7 Abs. 3 | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 10 Abs. 2 | aufgehoben | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 10 Abs. 2<sup>bis</sup> | aufgehoben | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 10a | eingefügt | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 18 | Titel geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 18 Abs. 1 | geändert | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 18 Abs. 4 | eingefügt | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 18 Abs. 5 | eingefügt | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 18 Abs. 6 | eingefügt | KB 29.08.2020 |
+| 25.08.2020 | 01.09.2020 | § 18 Abs. 7 | eingefügt | KB 29.08.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -303,6 +333,8 @@ KB 20.12.2003
 | § 1 Abs. 2 | 18.12.2012 | 23.02.2013 | geändert | - |
 | § 1 Abs. 3 | 18.12.2012 | 23.02.2013 | geändert | - |
 | § 2a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 4 Abs. 1 | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
+| § 4 Abs. 2 | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
 | § 4a | 08.08.2006 | 21.10.2006 | eingefügt | - |
 | § 4a Abs. 1 | 18.12.2012 | 23.02.2013 | geändert | - |
 | § 4a Abs. 3 | 18.12.2012 | 23.02.2013 | geändert | - |
@@ -311,19 +343,29 @@ KB 20.12.2003
 | § 6a | 18.12.2012 | 23.02.2013 | eingefügt | - |
 | § 6b | 18.12.2012 | 23.02.2013 | eingefügt | - |
 | § 6c | 18.12.2012 | 23.02.2013 | eingefügt | - |
-| § 7 | 08.08.2006 | 21.10.2006 | totalrevidiert | - |
+| § 7 Abs. 1 | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
+| § 7 Abs. 2 | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
+| § 7 Abs. 2, lit. a) | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
+| § 7 Abs. 2, lit. b) | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
+| § 7 Abs. 2, lit. c) | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
+| § 7 Abs. 3 | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
 | § 7a | 03.12.2013 | 08.12.2013 | eingefügt | - |
 | § 8 | 18.12.2012 | 23.02.2013 | totalrevidiert | - |
 | § 9 | 18.12.2012 | 23.02.2013 | totalrevidiert | - |
 | § 9a | 18.12.2012 | 23.02.2013 | eingefügt | - |
-| § 10 Abs. 2 | 18.12.2012 | 23.02.2013 | geändert | - |
-| § 10 Abs. 2<sup>bis</sup> | 18.12.2012 | 23.02.2013 | eingefügt | - |
+| § 10 Abs. 2 | 25.08.2020 | 01.09.2020 | aufgehoben | KB 29.08.2020 |
+| § 10 Abs. 2<sup>bis</sup> | 25.08.2020 | 01.09.2020 | aufgehoben | KB 29.08.2020 |
 | § 10 Abs. 3 | 18.12.2012 | 23.02.2013 | aufgehoben | - |
 | § 10 Abs. 4 | 18.12.2012 | 23.02.2013 | eingefügt | - |
-| § 18 | 18.12.2012 | 23.02.2013 | totalrevidiert | - |
+| § 10a | 25.08.2020 | 01.09.2020 | eingefügt | KB 29.08.2020 |
+| § 18 | 25.08.2020 | 01.09.2020 | Titel geändert | KB 29.08.2020 |
+| § 18 Abs. 1 | 25.08.2020 | 01.09.2020 | geändert | KB 29.08.2020 |
+| § 18 Abs. 4 | 25.08.2020 | 01.09.2020 | eingefügt | KB 29.08.2020 |
+| § 18 Abs. 5 | 25.08.2020 | 01.09.2020 | eingefügt | KB 29.08.2020 |
+| § 18 Abs. 6 | 25.08.2020 | 01.09.2020 | eingefügt | KB 29.08.2020 |
+| § 18 Abs. 7 | 25.08.2020 | 01.09.2020 | eingefügt | KB 29.08.2020 |
 | § 23 Abs. 2 | 07.04.2006 | 15.04.2004 | eingefügt | KtBl 2006 I 560 |
 
 [^1]: SG 211.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
-[^3]: § 18: Abkürzung redaktionell berichtigt.
-[^4]: Wirksam seit 15. 4. 2004.
+[^3]: Wirksam seit 15. 4. 2004.
