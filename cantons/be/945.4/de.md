@@ -1,97 +1,65 @@
 ---
 jurisdiction: "BE"
 number: "945.4"
-title: "Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten"
+title: "Grossratsbeschluss betreffend den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99383/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/242601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19445"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Grossratsbeschluss betreffend den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK)
 
-945.4
-
-Grossratsbeschluss
-betreffend den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht
-sowie die Bewilligung und Ertragsverwendung von interkantonal oder
-gesamtschweizerisch durchgeführten Lotterien und Wetten
-vom 15.06.2005 (Stand 01.01.2006)
+vom 10.03.2020 (Stand 01.09.2020)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 74 Absatz 2 der Kantonsverfassung 1),
+
+gestützt auf Artikel 74 Absatz 2 der Kantonsverfassung (KV)[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-1
-Der Kanton Bern tritt der unter der BSG-Nummer 945.4-1 veröffentlichten Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten
-Lotterien und Wetten vom 7. Januar 2005 bei.
-Art. 2
-1
-Der Regierungsrat wird ermächtigt, Änderungen der Vereinbarung zuzustimmen, soweit es sich um geringfügige Änderungen des Verfahrens oder der Organisation handelt.
-Art. 3
-1
-Der Regierungsrat wird ermächtigt, die Vereinbarung gemäss Artikel 30 zu
-kündigen.
-Art. 4
-1
-Dieser Beschluss tritt am 1. Januar 2006 in Kraft.
-Art. 5
-1
-Dieser Beschluss unterliegt der fakultativen Volksabstimmung. Er ist in die
-Bernische Amtliche Gesetzessammlung aufzunehmen.
 
-1)
+###### Art. 1
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-05-140
+<sup>1</sup> Der Kanton Bern tritt dem Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 (GSK)[^2] bei.
 
-945.4
-Bern, 15. Juni 2005
+###### Art. 2
 
-2
-Im Namen des Regierungsrates
-Der Präsident: Koch
-Der Vizestaatsschreiber: Krähenbühl
+<sup>1</sup> Der Regierungsrat wird ermächtigt, Änderungen des Konkordats zuzustimmen, soweit es sich um geringfügige Änderungen des Verfahrens oder der Organisation handelt.
 
-3
+###### Art. 3
 
-945.4
+<sup>1</sup> Der Regierungsrat wird ermächtigt, das Konkordat gemäss Artikel 70 Absatz 2 zu kündigen.
+
+###### Art. 4
+
+<sup>1</sup> Der Grossratsbeschluss vom 15. Juni 2005 betreffend den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten (BSG 945.4) wird aufgehoben.
+
+###### Art. 5
+
+<sup>1</sup> Dieser Beschluss tritt am 1. September 2020 in Kraft.
+
+###### Art. 6
+
+<sup>1</sup> Dieser Beschluss unterliegt der fakultativen Volksabstimmung.
+
+Bern, 10. März 2020 Im Namen des Grossen Rates Der Präsident: Zaugg-Graf Der Generalsekretär: Trees
+
+Auszug aus dem Protokoll des Regierungsrates vom 12. August 2020 Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Grossratsbeschluss betreffend den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist. Der Grossratsbeschluss ist in die Bernische Amtliche Gesetzessammlung aufzunehmen. Für getreuen Protokollauszug Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-15.06.2005
 
-Inkrafttreten
-01.01.2006
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-05-140
-
-945.4
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 10.03.2020 | 01.09.2020 | Erlass | Erstfassung | 20-079 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-15.06.2005
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.03.2020 | 01.09.2020 | Erstfassung | 20-079 |
 
-Inkrafttreten
-01.01.2006
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-05-140
+[^1]: BSG 101.1
+[^2]: BSG 945.4-1
