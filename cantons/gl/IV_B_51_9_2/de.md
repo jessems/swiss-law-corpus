@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/9/2"
 title: "Promotionsordnung für die Ausbildung zur dipl. Pflegefachfrau HF oder zum dipl. Pflegefachmann HF an der Pflegeschule Glarus"
 lang: "de"
-version: "2015-08-31"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/9/2/versions/1772/show_as_json"
+version: "2020-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/9/2/versions/2156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7530"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/51/9/2
 
 Promotionsordnung für die Ausbildung zur dipl. Pflegefachfrau HF oder zum dipl. Pflegefachmann HF an der Pflegeschule Glarus
 
-Vom 16.02.2015 (Stand 31.08.2015)
+Vom 16.02.2015 (Stand 01.09.2020)
 
 Die Aufsichtskommission der Pflegeschule Glarus,
 
@@ -33,29 +33,19 @@ erlässt:
 
 <sup>1</sup> Mit einer Eignungsprüfung wird geprüft, ob die schulischen und praktischen Voraussetzungen für das Absolvieren des verkürzten Bildungsgangs erfüllt sind.
 
-###### Art. 4 Probezeit
-
-<sup>1</sup> Die Probezeit umfasst den ersten Schulblock der Ausbildung.
-
-###### Art. 5 Leistungsnachweis
-
-<sup>1</sup> Die Leistungen der Studierenden werden in den Bereichen Schule und Praxis periodisch geprüft. Der Bereich Schule teilt sich in fach- und situationsorientierte Module auf.
-
-<sup>2</sup> Als genügend gilt eine Beurteilung, wenn 65 Prozent des maximal möglichen Werts erreicht sind.
-
-<sup>3</sup> In der Probezeit können ungenügende Arbeiten einmalig wiederholt werden.
+###### Art. 4–5 \* …
 
 ###### Art. 6 Promotion
 
-<sup>1</sup> Promoviert wird, wer in den Bereichen Schule und Praxis genügende Leistungen erbringt.
+<sup>1</sup> Promoviert wird, wer in den Lernbereichen Schule und Praxis genügende Leistungen erbringt. \*
 
-<sup>2</sup> Der schulische Bereich gilt als genügend, wenn die beiden Teilbereiche fach- und situationsorientierte Module genügend sind. Ein Bereich oder ein Teilbereich gilt als genügend erfüllt, wenn der Durchschnitt aller beurteilten Leistungsnachweise mindestens 65 Prozent des Maximalwerts erreicht und mindestens zwei Drittel der einzelnen Leistungsnachweise genügend sind.
+<sup>2</sup> Ein Bereich gilt als genügend, wenn der Durchschnitt aller beurteilten Leistungsnachweise genügend ist. Die Nachweise richten sich nach dem Beurteilungskonzept. \*
 
 ###### Art. 7 Promotionszeitpunkt
 
 <sup>1</sup> Die Promotion findet statt:
 
-- a. am Ende der Probezeit;
+- a. \* …
 - b. am Ende des zweiten Ausbildungsjahres;
 - c. am Ende des letzten Schulblocks im dritten Ausbildungsjahr für den Bereich Schule.
 
@@ -95,6 +85,10 @@ erlässt:
 
 <sup>1</sup> Der Rechtsschutz richtet sich nach Artikel 8 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^2].
 
+###### Art. 12 \* Übergangsbestimmung zur Änderung vom 2. März 2020
+
+<sup>1</sup> Für Studierende, die ihre Ausbildung vor dem 1. September 2020 begonnen haben, bleibt bis am 31. August 2021 die Fassung dieses Erlasses vom 31. August 2015 anwendbar.
+
 SBE 2015 15
 
 # Änderungstabelle - Nach Beschluss
@@ -102,12 +96,24 @@ SBE 2015 15
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 16.02.2015 | 31.08.2015 | Erlass | Erstfassung | SBE 2015 15 |
+| 02.03.2020 | 01.09.2020 | Art. 4 | aufgehoben | SBE 2020 11 |
+| 02.03.2020 | 01.09.2020 | Art. 5 | aufgehoben | SBE 2020 11 |
+| 02.03.2020 | 01.09.2020 | Art. 6 Abs. 1 | geändert | SBE 2020 11 |
+| 02.03.2020 | 01.09.2020 | Art. 6 Abs. 2 | geändert | SBE 2020 11 |
+| 02.03.2020 | 01.09.2020 | Art. 7 Abs. 1, a. | aufgehoben | SBE 2020 11 |
+| 02.03.2020 | 01.09.2020 | Art. 12 | eingefügt | SBE 2020 11 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.02.2015 | 31.08.2015 | Erstfassung | SBE 2015 15 |
+| Art. 4 | 02.03.2020 | 01.09.2020 | aufgehoben | SBE 2020 11 |
+| Art. 5 | 02.03.2020 | 01.09.2020 | aufgehoben | SBE 2020 11 |
+| Art. 6 Abs. 1 | 02.03.2020 | 01.09.2020 | geändert | SBE 2020 11 |
+| Art. 6 Abs. 2 | 02.03.2020 | 01.09.2020 | geändert | SBE 2020 11 |
+| Art. 7 Abs. 1, a. | 02.03.2020 | 01.09.2020 | aufgehoben | SBE 2020 11 |
+| Art. 12 | 02.03.2020 | 01.09.2020 | eingefügt | SBE 2020 11 |
 
 [^1]: GS IV B/51/3
 [^2]: GS IV B/51/1
