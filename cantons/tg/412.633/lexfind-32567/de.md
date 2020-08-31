@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.633"
 title: "Vereinbarung über die Ost – Ostschweizer Fachhochschule"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188141/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/237289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32567"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 412.633
 
 Vereinbarung über die Ost – Ostschweizer Fachhochschule
-vom 15. Februar 2019 (Stand 1. Januar 2020)
+vom 15. Februar 2019 (Stand 1. September 2020)
 
 Vereinbart von den Kantonen St. Gallen, Schwyz, Glarus, Appenzell Ausserrhoden,
-Appenzell Innerrhoden und Thurgau sowie dem Fürstentum Liechtenstein. 1)2)
+Appenzell Innerrhoden und Thurgau sowie dem Fürstentum Liechtenstein.1)
 
 I. Allgemeine Bestimmungen
 Art. 1
@@ -34,32 +34,25 @@ Ausserrhoden, Appenzell Innerrhoden und Thurgau sowie das Fürstentum Liechtenst
 3 Träger, die der Vereinbarung später beitreten, sind bezüglich Rechte und Pflichten
 den Kantonen Schwyz, Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden
 und Thurgau sowie dem Fürstentum Liechtenstein gleichgestellt.
+Art. 3
+Zweck
+1 Die Hochschule bietet im Sinn des einschlägigen Bundesrechts sowie der massgebenden interkantonalen Vereinbarungen Lehre, Forschung und Dienstleistungen in
+mehreren Disziplinen oder Fachbereichen an. Sie fördert dabei den Austausch von
+Wissen, Können und Technologie zum Nutzen von Wirtschaft und Gesellschaft.
 
 1)
-2)
 
 Beitritt des Kantons Thurgau mit RRB Nr. 278/2019 vom 26. März 2019.
-Die Art. 9, Art. 13 Abs. 1, Art. 13 Abs. 2 lit. a und d, Art. 13 Abs. 3, Art. 14 Abs. 2 lit. f, i
-und j, Art. 16, Art. 18 Abs. 1 bis 3, Art. 19 Abs. 1, Art. 19 Abs. 2 lit. c, d, g, i, j, k und m,
-Art. 23, Art. 46, Art. 47, Art. 50, Art. 61, Art. 62, Art. 63 Abs. 1, Art. 64 sowie Art. 65 der
-Vereinbarung über die Ost- Ostschweizer Fachhochschule treten am 1. Januar 2020 in
-Kraft. Die übrigen Bestimmungen treten auf den 1. September 2020 in Kraft.
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 412.633
-Art. 3
 
 Ost – Ostschweizer Fachhochschule
 
-Zweck
-
-Die Hochschule bietet im Sinn des einschlägigen Bundesrechts sowie der massgebenden interkantonalen Vereinbarungen Lehre, Forschung und Dienstleistungen in
-mehreren Disziplinen oder Fachbereichen an. Sie fördert dabei den Austausch von
-Wissen, Können und Technologie zum Nutzen von Wirtschaft und Gesellschaft.
-2 Sie erfüllt insbesondere folgende Aufgaben:
+Sie erfüllt insbesondere folgende Aufgaben:
 a)
 Vorbereitung durch praxisorientierte Studiengänge auf berufliche Tätigkeiten,
 welche die Anwendung wissenschaftlicher Erkenntnisse und Methoden erfordern (Leistungsbereich «Lehre»);
@@ -70,7 +63,7 @@ Durchführung anwendungsorientierter Forschungs- und Entwicklungsarbeiten
 (Leistungsbereich «Forschung»);
 d)
 Dienstleistungen für Dritte (Leistungsbereich «Dienstleistung»).
-1
+2
 
 Art. 4
 Zusammenarbeit
@@ -98,17 +91,15 @@ c)
 das Verfahren für die Wahl der Dozierenden;
 d)
 die Rechte und Pflichten der Angehörigen der Hochschule.
+2 Es wird vom Hochschulrat erlassen und von der Regierung des Kantons St.Gallen
+genehmigt.
+3 Das Hochschulstatut geht anderen Erlassen der Hochschule vor.
 
 2
 
 Ost – Ostschweizer Fachhochschule
 
 412.633
-
-Es wird vom Hochschulrat erlassen und von der Regierung des Kantons St.Gallen
-genehmigt.
-3 Das Hochschulstatut geht anderen Erlassen der Hochschule vor.
-2
 
 Art. 8
 Steuerbefreiung
@@ -142,6 +133,11 @@ Art. 12 Regierungen aller Träger
 1 Die Regierungen aller Träger:
 a)
 wählen ihre Vertretung im Hochschulrat;
+b)
+entscheiden unter Vorbehalt der Genehmigung durch das jeweils zuständige
+Organ des einzelnen Trägers über die Anpassung des Zuschlags zu den FHVBeiträgen nach Art. 36 dieses Erlasses;
+c)
+entscheiden über die Erweiterung der Trägerschaft.
 
 1)
 
@@ -153,14 +149,10 @@ RB 412.618
 
 Ost – Ostschweizer Fachhochschule
 
-b)
-
-entscheiden unter Vorbehalt der Genehmigung durch das jeweils zuständige
-Organ des einzelnen Trägers über die Anpassung des Zuschlags zu den FHVBeiträgen nach Art. 36 dieses Erlasses;
-c)
-entscheiden über die Erweiterung der Trägerschaft.
-2 Beschlüsse nach Abs. 1 lit. b und c dieser Bestimmung kommen nur zustande,
+Beschlüsse nach Abs. 1 lit. b und lit. c dieser Bestimmung kommen nur zustande,
 wenn ihnen alle Regierungen zustimmen.
+2
+
 Art. 13 Trägerkonferenz
 1 Die Trägerkonferenz setzt sich aus je dem zuständigen Regierungsmitglied der Träger zusammen. Das Regierungsmitglied des Kantons St.Gallen übernimmt den Vorsitz.
 2 Die Trägerkonferenz:
@@ -185,8 +177,8 @@ Verwendung des Trägerbeitrags des Kantons St.Gallen;
 i)
 erarbeitet ein Anforderungsprofil für die Mitglieder des Hochschulrates und
 für das Gremium als Ganzes.
-3 Beschlüsse nach Abs. 2 lit. a, b, e und f dieser Bestimmung kommen nur zustande,
-wenn ihnen alle Mitglieder der Trägerkonferenz zustimmen.
+3 Beschlüsse nach Abs. 2 lit. a, lit. b, lit. e und lit. f dieser Bestimmung kommen nur
+zustande, wenn ihnen alle Mitglieder der Trägerkonferenz zustimmen.
 Art. 14 Regierung des Kantons St.Gallen
 1 Die Regierung des Kantons St.Gallen übt die Aufsicht über die Hochschule aus.
 2 Sie:
@@ -201,20 +193,7 @@ d)
 nimmt Kenntnis vom jährlichen Geschäftsbericht der Hochschule;
 e)
 genehmigt den Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Trägerbeitrags des Kantons St.Gallen;
-
-4
-
-Ost – Ostschweizer Fachhochschule
-
 f)
-
-g)
-h)
-i)
-k)
-
-412.633
-
 erlässt Vorschriften über
 1.
 Rechnungslegung;
@@ -222,8 +201,20 @@ Rechnungslegung;
 Bildung und Verwendung von Eigenkapital;
 3.
 Berichterstattung;
+g)
 genehmigt Hochschulstatut und Personalreglement;
+h)
 genehmigt die Studiengebühren im Leistungsbereich «Lehre»;
+
+4
+
+Ost – Ostschweizer Fachhochschule
+
+i)
+k)
+
+412.633
+
 schliesst auf Antrag des Hochschulrates Vereinbarungen nach Art. 4 Abs. 3
 dieser Vereinbarung ab;
 wählt die Revisionsstelle.
@@ -259,6 +250,9 @@ b)
 die Regierung des Kantons Thurgau zwei Mitglieder;
 c)
 die Regierungen der weiteren Träger je ein Mitglied.
+3 Die Regierung des Kantons St.Gallen bestimmt aus den Mitgliedern des Hochschulrates eine Präsidentin oder einen Präsidenten. Im Übrigen konstituiert sich der
+Hochschulrat selbst.
+4 Je eine Vertretung des Personals und der Studierendenschaft nehmen als Beisitzerinnen oder Beisitzer an den Sitzungen des Hochschulrates teil.
 
 5
 
@@ -266,12 +260,9 @@ die Regierungen der weiteren Träger je ein Mitglied.
 
 Ost – Ostschweizer Fachhochschule
 
-Die Regierung des Kantons St.Gallen bestimmt aus den Mitgliedern des Hochschulrates eine Präsidentin oder einen Präsidenten. Im Übrigen konstituiert sich der
-Hochschulrat selbst.
-4 Je eine Vertretung des Personals und der Studierendenschaft nehmen als Beisitzerinnen oder Beisitzer an den Sitzungen des Hochschulrates teil.
-5 Bei Änderungen in der Zusammensetzung der Trägerschaft passen die Regierungen
+Bei Änderungen in der Zusammensetzung der Trägerschaft passen die Regierungen
 die Zusammensetzung des Hochschulrates an.
-3
+5
 
 Art. 19 b) Stellung und Aufgaben
 1 Der Hochschulrat ist oberstes Organ der Hochschule.
@@ -307,6 +298,13 @@ m) stellt der Regierung des Kantons St.Gallen Antrag betreffend den Abschluss
 von Vereinbarungen nach Art. 4 Abs. 3 dieser Vereinbarung;
 n)
 wählt im Einverständnis mit dem Personal oder der allfälligen Personalvertretung die Vorsorgeeinrichtung nach Art. 11 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge1).
+Art. 20 Standortbeiräte a) Zusammensetzung
+1 Der Hochschulrat wählt für die Standorte in Buchs, Rapperswil und St.Gallen je
+einen Standortbeirat von fünf bis sieben Mitgliedern, davon wenigstens ein Mitglied
+des Hochschulrates.
+2 Der Standortbeirat konstituiert sich selbst.
+3 Die Rektorin oder der Rektor und ein weiteres Mitglied der Hochschulleitung sind
+Beisitzerinnen oder Beisitzer ohne Stimmrecht.
 
 1)
 
@@ -316,19 +314,7 @@ SR 831.40
 
 Ost – Ostschweizer Fachhochschule
 
-Art. 20
-
 412.633
-
-Standortbeiräte a) Zusammensetzung
-
-Der Hochschulrat wählt für die Standorte in Buchs, Rapperswil und St.Gallen je
-einen Standortbeirat von fünf bis sieben Mitgliedern, davon wenigstens ein Mitglied
-des Hochschulrates.
-2 Der Standortbeirat konstituiert sich selbst.
-3 Die Rektorin oder der Rektor und ein weiteres Mitglied der Hochschulleitung sind
-Beisitzerinnen oder Beisitzer ohne Stimmrecht.
-1
 
 Art. 21 b) Stellung und Aufgaben
 1 Die Standortbeiräte sind dem Hochschulrat zugeordnet.
@@ -358,26 +344,22 @@ Art. 23 Hochschulleitung
 2 Die Rektorin oder der Rektor der Hochschule leitet die Hochschule und vertritt sie
 nach aussen.
 3 Organisation und Aufgaben der Hochschulleitung werden im Hochschulstatut geregelt.
-
-1)
-
-Art. 1 Abs. 2 lit. c des Gesetzes über die Amtsdauer, sGS 117.1.
-
-7
-
-412.633
-Art. 24
-
-Ost – Ostschweizer Fachhochschule
-
-Revisionsstelle
-
-Die Revisionsstelle prüft das Rechnungswesen und die Jahresrechnung der Hochschule, erstattet dem Hochschulrat Bericht und stellt Antrag auf Genehmigung oder
+Art. 24 Revisionsstelle
+1 Die Revisionsstelle prüft das Rechnungswesen und die Jahresrechnung der Hochschule, erstattet dem Hochschulrat Bericht und stellt Antrag auf Genehmigung oder
 Rückweisung der Jahresrechnung.
 2 Ist die Finanzkontrolle des Kantons St.Gallen Revisionsstelle, erfüllt sie besondere
 Aufträge in sachgemässer Anwendung der Vorschriften zur Finanzkontrolle im
 Kanton St.Gallen.
-1
+
+1)
+
+Art. 1 Abs. 2 lit. c des Gesetzes über die Amtsdauer (ADG; sGS 117.1)
+
+7
+
+412.633
+
+Ost – Ostschweizer Fachhochschule
 
 III. Studium und Studierendenschaft
 Art. 25 Zulassung a) Grundsatz
@@ -411,18 +393,8 @@ c)
 die erforderlichen Studienleistungen;
 d)
 die Diplome und Titel.
-
-8
-
-Ost – Ostschweizer Fachhochschule
-
-Art. 28
-
-412.633
-
-Gebühren a) Grundsatz
-
-Die Hochschule kann Gebühren erheben für:
+Art. 28 Gebühren a) Grundsatz
+1 Die Hochschule kann Gebühren erheben für:
 a)
 die Immatrikulation;
 b)
@@ -432,9 +404,16 @@ Prüfungen;
 d)
 besondere Leistungen der Hochschule.
 2 Der Hochschulrat erlässt eine Gebührenordnung.
-3 Die Gebühren für immatrikulierte Studierende im Leistungsbereich «Lehre» bedürfen der Genehmigung der Regierung des Kantons St.Gallen.
+
+8
+
+Ost – Ostschweizer Fachhochschule
+
+412.633
+
+Die Gebühren für immatrikulierte Studierende im Leistungsbereich «Lehre» bedürfen der Genehmigung der Regierung des Kantons St.Gallen.
 4 Die Hochschule kann in besonderen Fällen die Gebühren ganz oder teilweise erlassen.
-1
+3
 
 Art. 29 b) Höchstbeträge
 1 Die Studiengebühren nach Art. 28 Abs. 3 dieses Erlasses betragen höchstens:
@@ -454,6 +433,13 @@ ist.
 Art. 31 Studierendenschaft
 1 Die immatrikulierten Studierenden bilden die Studierendenschaft.
 2 Sie hat Anspruch auf angemessene Information und Mitwirkung.
+3 Der Hochschulrat legt Rechte und Pflichten, Ausgestaltung der Mitwirkung sowie
+Rahmenbedingungen für die Organisation im Hochschulstatut fest.
+Art. 32
+
+Disziplinarordnung für Teilnehmende an Lehrveranstaltungen sowie für
+Bewerberinnen und Bewerber für die Zulassung zur Hochschule
+1 Der Hochschulrat regelt die Disziplinarordnung für Teilnehmende an Lehrveranstaltungen sowie für Bewerberinnen und Bewerber für die Zulassung zur Hochschule.
 
 9
 
@@ -461,16 +447,8 @@ Art. 31 Studierendenschaft
 
 Ost – Ostschweizer Fachhochschule
 
-Der Hochschulrat legt Rechte und Pflichten, Ausgestaltung der Mitwirkung sowie
-Rahmenbedingungen für die Organisation im Hochschulstatut fest.
-3
-
-Art. 32
-
-Disziplinarordnung für Teilnehmende an Lehrveranstaltungen sowie für
-Bewerberinnen und Bewerber für die Zulassung zur Hochschule
-1 Der Hochschulrat regelt die Disziplinarordnung für Teilnehmende an Lehrveranstaltungen sowie für Bewerberinnen und Bewerber für die Zulassung zur Hochschule.
-2 Er kann als schwerste Disziplinarmassnahme den endgültigen Ausschluss vom Studium an der Hochschule vorsehen.
+Er kann als schwerste Disziplinarmassnahme den endgültigen Ausschluss vom Studium an der Hochschule vorsehen.
+2
 
 IV. Betrieb
 1. Leistungsauftrag und Finanzierung
@@ -494,13 +472,6 @@ b)
 Trägerbeiträge;
 c)
 weitere Einnahmen.
-
-10
-
-Ost – Ostschweizer Fachhochschule
-
-412.633
-
 Art. 35
 
 b) Trägerbeiträge der Kantone Schwyz, Glarus, Appenzell Ausserrhoden, Appenzell Innerrhoden und Thurgau sowie des Fürstentums Liechtenstein
@@ -516,6 +487,13 @@ Basisfinanzierung im Leistungsbereich «Forschung»;
 c)
 Investitionen in Ausstattung und bauliche Infrastruktur.
 3 Der Zuschlag zu den FHV-Beiträgen nach Abs. 1 dieser Bestimmung wird je Fachbereich im Anhang zu diesem Erlass festgelegt.
+
+10
+
+Ost – Ostschweizer Fachhochschule
+
+412.633
+
 Art. 36 c) Anpassung des Zuschlags nach Art. 35 dieses Erlasses
 1 Der Zuschlag zu den FHV-Beiträgen nach Art. 35 dieses Erlasses kann angepasst
 werden, wenn:
@@ -539,17 +517,8 @@ nach Beginn der Amtsdauer für die Behörden des Kantons St.Gallen erneuert.
 2 Im Finanzhaushalt des Kantons St.Gallen ist der Beitrag an die Hochschule ein
 Sonderkredit der Erfolgsrechnung. Er wird bei einer allgemeinen Änderung der Löhne für das Staatspersonal des Kantons St.Gallen so angepasst, dass er die zulasten
 des Sonderkredits gehende Lohnsumme der Mitarbeitenden der Hochschule vollständig abbildet.
-
-11
-
-412.633
-
-Ost – Ostschweizer Fachhochschule
-
-Wird der Leistungsauftrag nicht rechtzeitig erneuert, entrichtet der Kanton
+3 Wird der Leistungsauftrag nicht rechtzeitig erneuert, entrichtet der Kanton
 St.Gallen für ein weiteres Jahr eine Akontozahlung in der Höhe der letzten Jahrestranche.
-3
-
 Art. 38 Umsetzungsautonomie der Hochschule a) Grundsatz
 1 Die Hochschule erfüllt den Leistungsauftrag und verwendet den Trägerbeitrag sowie die weiteren Mittel autonom.
 2 Sie führt die Jahresrechnung nach Massgabe von Vorschriften der Regierung des
@@ -559,8 +528,16 @@ Art. 39 b) unternehmerisches Handeln
 und trägt Risiken.
 2 Zur Wahrung der Entwicklungs- und Risikofähigkeit bildet und verwendet sie nach
 Massgabe von Vorschriften der Regierung des Kantons St.Gallen Eigenkapital.
-3 Stellen unvorhersehbare Entwicklungen oder ausserordentliche Umstände die Erfüllung des Leistungsauftrags in Frage, beantragt die Hochschule eine Anpassung
+
+11
+
+412.633
+
+Ost – Ostschweizer Fachhochschule
+
+Stellen unvorhersehbare Entwicklungen oder ausserordentliche Umstände die Erfüllung des Leistungsauftrags in Frage, beantragt die Hochschule eine Anpassung
 des Leistungsauftrags oder des Trägerbeitrags des Kantons St.Gallen.
+3
 
 2. Personal
 Art. 40 Personalrecht und Personalreglement
@@ -572,20 +549,9 @@ getragen wird, und regelt insbesondere das Schlichtungsverfahren in personalrech
 Genehmigung der Regierung des Kantons St.Gallen.
 Art. 41 Mitwirkung
 1 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf angemessene Information und Mitwirkung. Die Ausgestaltung erfolgt im Hochschulstatut.
-
-12
-
-Ost – Ostschweizer Fachhochschule
-
-Art. 42
-
-412.633
-
-Haftung und Verantwortlichkeit der Organe und des Personals
-
-Die Verantwortlichkeit der Organe sowie des Personals richtet sich nach dem Gesetz über die Haftung der öffentlich-rechtlichen Körperschaften und Anstalten und
+Art. 42 Haftung und Verantwortlichkeit der Organe und des Personals
+1 Die Verantwortlichkeit der Organe sowie des Personals richtet sich nach dem Gesetz über die Haftung der öffentlich-rechtlichen Körperschaften und Anstalten und
 die Verantwortlichkeit der Behörden und öffentlichen Angestellten (Verantwortlichkeitsgesetz) des Kantons St.Gallen1).
-1
 
 3. Infrastruktur und Immobilien
 Art. 43 Immobilien a) Grundsatz
@@ -594,6 +560,17 @@ zur Erfüllung des Leistungsauftrags benötigt.
 2 Die Hochschule entrichtet eine Abgeltung für die Nutzung auf der Grundlage einer
 betriebswirtschaftlichen Vollkostenrechnung.
 3 Sie sorgt für die Instandhaltung.
+
+1)
+
+12
+
+sGS 161.1
+
+Ost – Ostschweizer Fachhochschule
+
+412.633
+
 Art. 44 b) Mietobjekte
 1 Soweit die vom Kanton St.Gallen zur Verfügung gestellten Immobilien den Bedarf
 an Immobilien nach dem Leistungsauftrag nicht abdecken, kann die Hochschule
@@ -612,15 +589,6 @@ alle vier Jahre einen Bericht über die Erfüllung des Leistungsauftrags und die
 Verwendung des Trägerbeitrags des Kantons St.Gallen.
 Art. 46 Informationsrecht der Träger
 1 Die Regierungen der Träger und die zuständigen Departemente sowie die Trägerkonferenz erhalten vom Hochschulrat alle massgeblichen Informationen und Unterlagen.
-1)
-
-sGs 161.1
-
-13
-
-412.633
-
-Ost – Ostschweizer Fachhochschule
 
 VI. Rechtspflege
 Art. 47 Anwendbares Recht
@@ -637,8 +605,19 @@ b)
 drei hauptamtliche Dozierende;
 c)
 eine Vertretung der Studierendenschaft;
+1)
+
+sGS 951.1
+
+13
+
+412.633
 d)
+
+Ost – Ostschweizer Fachhochschule
+
 mit beratender Stimme eine juristische Sekretärin oder ein juristischer Sekretär.
+
 Art. 49 b) Aufgaben
 1 Die Rekurskommission entscheidet über Rekurse gegen Verfügungen der Hochschulleitung oder der Hochschulleitung nachgeordneter Stellen, die sich auf Zulassungs-, Studien- und Prüfungsvorschriften sowie auf Disziplinarvorschriften nach
 Art. 32 dieses Erlasses stützen.
@@ -654,24 +633,9 @@ VII. Schlussbestimmungen
 Art. 51 Kündigungsfrist
 1 Die Regierungen der Träger können die Mitgliedschaft unter Beachtung einer Kündigungsfrist von drei Jahren auf das Ende einer Leistungsauftragsperiode durch
 schriftliche Mitteilung an die Regierungen der übrigen Träger kündigen.
-1)
-
-14
-
-sGS 951.1
-
-Ost – Ostschweizer Fachhochschule
-
-Art. 52
-
-412.633
-
-Anschlusskündigung
-
-Die übrigen Träger können innert drei Monaten ab Erhalt der Kündigungserklärung
+Art. 52 Anschlusskündigung
+1 Die übrigen Träger können innert drei Monaten ab Erhalt der Kündigungserklärung
 die Mitgliedschaft auf den gleichen Kündigungstermin kündigen.
-1
-
 Art. 53 Wirkung
 1 Verbleiben der Kanton St.Gallen und wenigstens zwei weitere Träger, gilt die Vereinbarung unter diesen weiter. Die austretenden Träger haben keinen Anspruch auf
 einen Anteil am Vermögen der Hochschule.
@@ -680,12 +644,21 @@ St.Gallen die Hochschule:
 a)
 mit dem verbleibenden Träger und allenfalls neuen Trägern unter Weitergeltung dieser Vereinbarung weiterführen. Die austretenden Träger haben keinen
 Anspruch auf einen Anteil am Vermögen der Hochschule;
+
+14
+
+Ost – Ostschweizer Fachhochschule
+
 b)
+
+c)
+
+412.633
+
 mit dem verbleibenden Träger und allenfalls neuen Trägern unter Abschluss
 einer neuen Vereinbarung weiterführen. Sämtliche Aktiven und Passiven der
 Hochschule sowie die Rechte an deren Namen werden entschädigungslos auf
 die neue Trägerschaft übertragen;
-c)
 allein weiterführen. Sämtliche Aktiven und Passiven der Hochschule sowie
 die Rechte an deren Namen werden entschädigungslos auf die neue Trägerschaft übertragen.
 
@@ -693,13 +666,25 @@ die Rechte an deren Namen werden entschädigungslos auf die neue Trägerschaft �
 Art. 54 Bisherige Trägervereinbarungen
 1 Die folgenden Vereinbarungen werden aufgehoben:
 a)
-Vereinbarung über die Interkantonale Fachhochschule St.Gallen 1);
+Vereinbarung über die Interkantonale Fachhochschule St.Gallen1);
 b)
-Vereinbarung über die Hochschule Rapperswil2) .
+Vereinbarung über die Hochschule Rapperswil2).
 2 Die Aufhebung der Vereinbarung über die Hochschule für Technik Buchs 3) ist Gegenstand einer separaten Vereinbarung.
 3 Die in Ausführung der Vereinbarungen nach Abs. 1 und Abs. 2 dieser Bestimmung
 erlassenen Vorschriften behalten bis zu ihrer Aufhebung durch den Hochschulrat
 Gültigkeit, soweit dieser Erlass nichts anderes bestimmt.
+
+3. Übergangsbestimmungen
+Art. 55 Rechtsnachfolge
+1 Die Hochschule ist Rechtsnachfolgerin der Interkantonalen Fachhochschule
+St.Gallen, der Hochschule Rapperswil und der Hochschule für Technik Buchs.
+Art. 56 Übergang von Eigentum an Immobilien
+1 Die bei Vollzugsbeginn dieser Vereinbarung im Eigentum der Interkantonalen
+Fachhochschule St.Gallen und der Hochschule Rapperswil stehenden Immobilien
+gehen in das Eigentum des Kantons St.Gallen über.
+2 Der Umgang mit den bei Vollzugsbeginn dieser Vereinbarung im Eigentum der
+Hochschule für Technik Buchs stehenden Immobilien ist Gegenstand einer separaten
+Vereinbarung.
 
 1)
 2)
@@ -715,17 +700,6 @@ sGS 234.111
 
 Ost – Ostschweizer Fachhochschule
 
-3. Übergangsbestimmungen
-Art. 55 Rechtsnachfolge
-1 Die Hochschule ist Rechtsnachfolgerin der Interkantonalen Fachhochschule
-St.Gallen, der Hochschule Rapperswil und der Hochschule für Technik Buchs.
-Art. 56 Übergang von Eigentum an Immobilien
-1 Die bei Vollzugsbeginn dieser Vereinbarung im Eigentum der Interkantonalen
-Fachhochschule St.Gallen und der Hochschule Rapperswil stehenden Immobilien
-gehen in das Eigentum des Kantons St.Gallen über.
-2 Der Umgang mit den bei Vollzugsbeginn dieser Vereinbarung im Eigentum der
-Hochschule für Technik Buchs stehenden Immobilien ist Gegenstand einer separaten
-Vereinbarung.
 Art. 57 Übergang der Arbeitsverhältnisse
 1 Die neue Hochschule übernimmt auf Vollzugsbeginn dieses Erlasses das Personal
 der Interkantonalen Fachhochschule St.Gallen, der Hochschule Rapperswil und der
@@ -744,18 +718,8 @@ von der Hochschule Rapperswil übernommene Personal, soweit nicht die Hochschule
 «BVK Personalvorsorge des Kantons Zürich» versicherte Personal der Hochschule
 an der Finanzierung beteiligen.
 3 Die Regierung des Kantons St.Gallen regelt Bemessung und Erstattung der Versichertenbeteiligung.
-
-16
-
-Ost – Ostschweizer Fachhochschule
-
-Art. 59
-
-412.633
-
-Finanzierung durch die Träger und Rechnungsabschluss
-
-Tritt diese Vereinbarung nicht zu Beginn eines Kalenderjahres in Vollzug, wird das
+Art. 59 Finanzierung durch die Träger und Rechnungsabschluss
+1 Tritt diese Vereinbarung nicht zu Beginn eines Kalenderjahres in Vollzug, wird das
 Jahr des Vollzugsbeginns als Übergangsjahr bezeichnet.
 2 Die Vereinbarungspartner leisten im Übergangsjahr ihren Anteil an die nicht gedeckten Kosten der Interkantonalen Fachhochschule St.Gallen, der Hochschule
 Rapperswil und der Hochschule für Technik Buchs nach Massgabe der bisherigen
@@ -769,7 +733,12 @@ Regierungen für das Übergangsjahr erfolgt gemeinsam durch das je zuständige R
 5 Tritt diese Vereinbarung zu Beginn eines Kalenderjahres in Vollzug, werden
 Abs. 3 und 4 dieser Bestimmung für die Jahresrechnung und den Tätigkeitsbericht
 des vorangehenden Jahres sachgemäss angewendet.
-1
+
+16
+
+Ost – Ostschweizer Fachhochschule
+
+412.633
 
 Art. 60 Leistungsauftrag und Trägerbeitrag des Kantons St.Gallen
 1 Der erste Leistungsauftrag und der erste Trägerbeitrag des Kantons St.Gallen nach
@@ -790,13 +759,6 @@ Art. 62 Amtsantritt und erste Amtsdauer des Hochschulrates
 den 1. Januar 2020.
 2 Die erstmalige Wahl erfolgt für eine verlängerte erste Amtsdauer vom 1. Januar
 2020 bis 31. Mai 2024.
-
-17
-
-412.633
-
-Ost – Ostschweizer Fachhochschule
-
 Art. 63
 
 Amtsdauer der Mitglieder der Organe der Rechtspflege der bisherigen
@@ -811,10 +773,16 @@ bisherigen Hochschulen. Sie führt die Verfahren in den Strukturen der neuen Hoc
 Hochschulen. Es führt die Verfahren in den Strukturen der neuen Hochschule weiter
 und beurteilt die Streitsachen nach bisherigem Recht.
 
+17
+
+412.633
+
+Ost – Ostschweizer Fachhochschule
+
 4. Rechtsgültigkeit und Vollzugsbeginn
 Art. 64 Rechtsgültigkeit
 1 Diese Vereinbarung wird rechtsgültig, wenn wenigstens der Kanton St.Gallen und
-zwei weitere Träger beigetreten sind. 1)
+zwei weitere Träger beigetreten sind.1)
 Art. 65
 
 1)
