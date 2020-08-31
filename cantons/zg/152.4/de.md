@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "152.4"
 title: "Archivgesetz"
 lang: "de"
-version: "2014-05-10"
-source: "https://bgs.zg.ch/api/de/texts_of_law/152.4/versions/1329/show_as_json"
+version: "2020-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/152.4/versions/2125/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Archivgesetz
 
-Vom 29. Januar 2004 (Stand 10. Mai 2014)
+Vom 29. Januar 2004 (Stand 1. September 2020)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 <sup>4</sup> Archive sind Stellen, die sich mit der Überlieferungs- und der historischen Bewusstseinsbildung befassen, indem sie Unterlagen der Organe übernehmen, dieses Archivgut als Kulturgut dauernd aufbewahren und es für die Öffentlichkeit benutzbar machen. Die Vorarchive der Organe sind keine Archive im Sinne dieses Gesetzes.
 
-<sup>5</sup> Folgende Begriffe des kantonalen Datenschutzgesetzes gelten auch für dieses Gesetz: «Personendaten», «besonders schützenswerte Personendaten», «betroffene Personen», «Kanton», «Gemeinden», «Organe» und «Dritte».
+<sup>5</sup> Folgende Begriffe des kantonalen Datenschutzgesetzes gelten auch für dieses Gesetz: «Personendaten», «Besonders schützenswerte Personendaten», «Profiling», «Betroffene Personen», «Kanton», «Gemeinden» und «Organe». \*
 
 ###### § 3 Geltungsbereich
 
@@ -114,7 +114,7 @@ beschliesst:
 
 ###### § 12 Verlängerte Schutzfrist
 
-<sup>1</sup> Archivgut, das besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, unterliegt einer verlängerten Schutzfrist von 100 Jahren. Diese entfällt, sofern die betroffene Person einer Einsichtnahme zustimmt.
+<sup>1</sup> Archivgut, das besonders schützenswerte Personendaten oder Profilings und deren Ergebnisse enthält, unterliegt einer verlängerten Schutzfrist von 100 Jahren. Diese entfällt, sofern die betroffene Person einer Einsichtnahme zustimmt. \*
 
 <sup>2</sup> Die verlängerte Schutzfrist endet vorzeitig, wenn seit dem Tod der betroffenen Person 50 Jahre vergangen sind. Der Todesnachweis ist durch diejenige Person zu erbringen, welche in das Archivgut Einsicht nehmen will.
 
@@ -209,12 +209,16 @@ GS 28, 55
 | 29.01.2004 | 09.04.2004 | Erlass | Erstfassung | GS 28, 55 |
 | 22.12.2005 | 01.01.2007 | § 21 | totalrevidiert | GS 28, 635 |
 | 20.02.2014 | 10.05.2014 | § 14a | eingefügt | GS 2014/023 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 5 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 12 Abs. 1 | geändert | GS 2020/046 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.01.2004 | 09.04.2004 | Erstfassung | GS 28, 55 |
+| § 2 Abs. 5 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 12 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 14a | 20.02.2014 | 10.05.2014 | eingefügt | GS 2014/023 |
 | § 21 | 22.12.2005 | 01.01.2007 | totalrevidiert | GS 28, 635 |
 
