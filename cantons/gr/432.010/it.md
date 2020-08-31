@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/188816/it"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/251083/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinanza relativa alla legge sugli istituti di formazione in
 ambito sanitario e sociale (OLISS)
-del 14 dicembre 2004 (stato 1 gennaio 2014)
+del 14 dicembre 2004 (stato 1 settembre 2020)
 
 emanata dal Governo il 14 dicembre 2004
-visto l'art. 19 della legge sugli istituti di formazione in ambito sanitario e sociale 1)
+visto l'art. 19 della legge sugli istituti di formazione in ambito sanitario e sociale1)
 
 1. Disposizioni generali
 Art. 1
@@ -89,7 +89,7 @@ i requisiti per il resoconto.
 3
 Per quanto disponibili, nella determinazione del sussidio si devono tenere in considerazione dati comparativi per formazioni uguali o simili.
 
-2. Centro di formazione in campo sanitario e sociale (CSS)
+2. Centro di formazione in campo sanitario e sociale (CFSS)
 2.1. CONSIGLIO SCOLASTICO E UFFICIO DI REVISIONE
 Art. 6
 Nomina del consiglio scolastico e dell'ufficio di revisione
@@ -107,7 +107,7 @@ Art. 7
 Preparazione di decisioni inerenti il diritto sul personale
 1
 Le disposizioni e le decisioni relative al diritto sul personale ai sensi dell'articolo
-63 dell'ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni 1)
+63 dell'ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni 2)
 vengono preparate dal Centro di formazione.
 Art. 8
 Contabilità
@@ -128,14 +128,34 @@ Iscrizioni all'attivo sono ammesse solo per spese d'investimento e solo nei limi
 preventivo autorizzato. Uscite per investimenti per investimenti materiali inferiori ai
 200 000 franchi per unità non devono essere iscritte all'attivo. *
 Art. 10
-Accantonamenti e riserve vincolate *
+Accantonamenti e riserve *
 1
-Per coprire perdite incombenti devono essere creati accantonamenti.
+Va costituito un accantonamento se i seguenti presupposti sono soddisfatti cumulativamente: *
+a) * si tratta di un impegno attuale che trova origine in un evento precedente la da ta di chiusura del bilancio;
+b) * il deflusso di mezzi per l'adempimento dell'impegno è probabile;
+c) * l'ammontare dell'impegno può essere stimato in modo affidabile;
+d) * l'importo è considerevole.
 2
-Se mezzi preventivati e approvati per acquisti o progetti non vengono utilizzati en tro il periodo contabile, possono essere costituite riserve vincolate. *
+Se in caso di finanziamento mediante contributo di disavanzo mezzi preventivati e
+approvati per acquisti o progetti non vengono utilizzati entro il periodo contabile,
+possono essere costituite riserve vincolate. *
 3
-Gli accantonamenti e le riserve vincolate devono essere dichiarati in modo chiaro,
-essere utilizzati conformemente alla loro destinazione e sciolti non appena sono venuti meno i presupposti. *
+Gli accantonamenti e le riserve devono essere dichiarati in modo chiaro, essere utilizzati conformemente alla loro destinazione e sciolti non appena sono venuti meno i
+presupposti. *
+4
+In caso di finanziamento mediante sussidio globale gli utili annuali devono essere
+attribuiti alle riserve generali a copertura di perdite future. *
+2)
+
+Ora art. 59 e 65 della legge sul personale, CSC 170.400
+
+3
+
+432.010
+5
+
+Nell'insieme, le riserve generali non possono superare il dodici per cento della spesa lorda. Se le riserve generali raggiungono il valore massimo, deve essere restituito
+il contributo cantonale eccedente versato. *
 Art. 11
 Valutazione
 1
@@ -146,17 +166,8 @@ valore d'acquisto. *
 2
 La sostanza fissa deve essere iscritta a bilancio al massimo al suo valore d'acquisto
 o al costo di produzione, deducendo gli ammortamenti necessari.
-1)
-
-Ora art. 59 e 65 della legge sul personale, CSC 170.400
-
 3
-
-432.010
-3
-
 Il capitale di terzi viene valutato al valore nominale.
-
 Art. 12
 Eccedenze di spesa ed attive
 1
@@ -173,9 +184,7 @@ e orientati ai rischi. *
 Per l'investimento di fondi e per l'assunzione di fondi di terzi, il Centro di formazione deve rispettare le prescrizioni del Governo per la gestione della tesoreria del
 Cantone. *
 3
-Il Cantone può concedere al Centro di formazione mutui per il finanziamento di
-beni materiali. I mutui devono essere soggetti a interessi secondo le condizioni di
-mercato ed essere rimborsati tenendo conto degli ammortamenti dei beni materiali.
+Il Cantone può concedere al Centro di formazione mutui per il finanziamento di beni materiali. I mutui devono essere soggetti a interessi secondo le condizioni di mercato ed essere rimborsati tenendo conto degli ammortamenti dei beni materiali.
 
 2.3. PROCEDURA DI ALLESTIMENTO DEL PREVENTIVO
 Art. 14
@@ -185,19 +194,19 @@ Il preventivo deve essere allestito secondo le direttive formali e sostanziali d
 2
 In riferimento all'impiego di personale e di mezzi materiali, le direttive per
 l'Amministrazione cantonale fanno stato esclusivamente per analogia e forfettariamente.
+
+4
+
+432.010
 Art. 15
 Approvazione del preventivo
 1
 Il Governo approva il preventivo del Centro di formazione dopo l'approvazione da
 parte del Gran Consiglio del necessario sussidio cantonale.
 2
-Il preventivo approvato è vincolante. Per notevoli divergenze rispetto al preventivo,
-rilevanti per il disavanzo, deve essere preventivamente richiesta l'approvazione del
-Dipartimento.
+Il preventivo approvato è vincolante. Per notevoli divergenze rispetto al preventivo, rilevanti per il disavanzo, deve essere preventivamente richiesta l'approvazione
+del Dipartimento.
 
-4
-
-432.010
 2.4. SUSSIDIO CANTONALE E CONTO ANNUALE
 Art. 16
 Calcolo del sussidio
@@ -235,14 +244,15 @@ Il Governo fissa il sussidio cantonale per il Centro di formazione con l'approva
 Art. 20
 Resoconto e conto annuali
 1
-Il resoconto annuale e il conto annuale riveduto devono essere presentati al Gover no entro metà maggio dell'anno seguente.
-2
-Essi vengono portati a conoscenza del Gran Consiglio nella sessione di giugno
-dell'anno seguente.
-
+Il resoconto annuale e il conto annuale riveduto devono essere presentati al Governo entro metà maggio dell'anno seguente.
 5
 
 432.010
+2
+
+Essi vengono portati a conoscenza del Gran Consiglio nella sessione di giugno
+dell'anno seguente.
+
 2.5. ACQUISIZIONE DEGLI SPAZI
 Art. 21
 Affitto di locali
@@ -264,14 +274,14 @@ fine del 2006.
 4. Disposizioni finali
 Art. 23
 
-Modifiche al diritto previgente1)
+Modifiche al diritto previgente3)
 
 Art. 24
 Entrata in vigore
 1
 La presente ordinanza entra in vigore retroattivamente il 1° dicembre 2004.
 
-1)
+3)
 
 6
 
@@ -293,6 +303,16 @@ Decisione
 25.09.2012
 25.09.2012
 10.12.2013
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
 
 Entrata in vigore
 01.12.2004
@@ -307,6 +327,16 @@ Entrata in vigore
 01.12.2012
 01.12.2012
 01.01.2014
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Elemento
 atto normativo
@@ -321,6 +351,16 @@ Art. 13 cpv. 1
 Art. 13 cpv. 2
 Art. 17 cpv. 2
 Art. 6 cpv. 1
+Art. 10
+Art. 10 cpv. 1
+Art. 10 cpv. 1, a)
+Art. 10 cpv. 1, b)
+Art. 10 cpv. 1, c)
+Art. 10 cpv. 1, d)
+Art. 10 cpv. 2
+Art. 10 cpv. 3
+Art. 10 cpv. 4
+Art. 10 cpv. 5
 
 Cambiamento
 prima versione
@@ -335,10 +375,29 @@ modifica
 modifica
 modifica
 modifica
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2006, 5027
--
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
 
 7
 
@@ -352,8 +411,18 @@ Art. 6 cpv. 1
 Art. 9 cpv. 2
 Art. 9 cpv. 3
 Art. 10
+Art. 10
+Art. 10 cpv. 1
+Art. 10 cpv. 1, a)
+Art. 10 cpv. 1, b)
+Art. 10 cpv. 1, c)
+Art. 10 cpv. 1, d)
+Art. 10 cpv. 2
 Art. 10 cpv. 2
 Art. 10 cpv. 3
+Art. 10 cpv. 3
+Art. 10 cpv. 4
+Art. 10 cpv. 5
 Art. 11 cpv. 1
 Art. 13 cpv. 1
 Art. 13 cpv. 2
@@ -368,8 +437,18 @@ Decisione
 25.09.2012
 25.09.2012
 25.09.2012
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
+18.08.2020
 25.09.2012
+18.08.2020
 25.09.2012
+18.08.2020
+18.08.2020
+18.08.2020
 25.09.2012
 25.09.2012
 25.09.2012
@@ -382,8 +461,18 @@ Entrata in vigore
 01.12.2012
 01.12.2012
 01.12.2012
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 01.12.2012
+01.09.2020
 01.12.2012
+01.09.2020
+01.09.2020
+01.09.2020
 01.12.2012
 01.12.2012
 01.12.2012
@@ -396,8 +485,18 @@ modifica
 abrogazione
 modifica
 modifica titolo
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
 modifica
 modifica
+modifica
+modifica
+introduzione
+introduzione
 modifica
 modifica
 modifica
@@ -405,4 +504,14 @@ modifica
 
 Rimando AGS
 2006, 5027
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
+2020-039
 -
