@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.515"
 title: "Verordnung über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/1282/show_as_json"
+version: "2020-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/2866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1409"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Integration der ausländischen Bevölkerung
 
 (IntegrationsV)
 
-Vom 14.01.2009 (Stand 01.08.2011)
+Vom 14.01.2009 (Stand 01.09.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 6a Abs. 3 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom 14. Januar 1997[^1],
+gestützt auf § 29 Abs. 3 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom 25. November 2008[^1] und § 47 Abs. 1 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^2], \*
 
 beschliesst:
 
@@ -43,15 +43,50 @@ beschliesst:
 
 ###### § 4 Förderungsbereiche
 
-<sup>1</sup> Gesuche um Finanzierung haben den Zielen der Förderungsbereiche gemäss den Vorgaben des Bundesamts für Migration (BFM) möglichst zu entsprechen. Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfügbaren Mittel, haben die Gesuche Vorrang, welche den Zielen dieser Förderungsbereiche am besten entsprechen.
+<sup>1</sup> Gesuche um Finanzierung haben den Zielen der Förderungsbereiche gemäss den Vorgaben des Staatssekretariats für Migration (SEM) möglichst zu entsprechen. Übersteigt die Zahl der eingereichten oder zu erwartenden Gesuche die verfügbaren Mittel, haben die Gesuche Vorrang, welche den Zielen dieser Förderungsbereiche am besten entsprechen. \*
 
-###### § 5 Leistungsvereinbarungen
+###### § 5 Leistungsverträge \*
 
-<sup>1</sup> Mit den Beitragsempfängerinnen werden Leistungsvereinbarungen abgeschlossen. Diese beinhalten namentlich Angaben zur Zweckbindung der Gelder, zur Ausrichtung und Zielsetzung der Massnahmen sowie zur Berichterstattung und Messung der Zielerreichung.
+<sup>1</sup> Mit den Beitragsempfängerinnen werden Leistungsverträge abgeschlossen. Diese beinhalten namentlich Angaben zur Zweckbindung der Gelder, zur Ausrichtung und Zielsetzung der Massnahmen sowie zur Berichterstattung und Messung der Zielerreichung. \*
 
 ###### § 6 Verfahren
 
 <sup>1</sup> Das MIKA entscheidet über die Gewährung von finanziellen Beiträgen. Es erlässt Weisungen über die Modalitäten des Gesuchsverfahrens und der Auszahlung. \*
+
+# 2a. Finanzierung von Pilotprojekten der Deutschförderung vor dem Kindergarten \*
+
+###### § 6a \* Beiträge an Gemeinden
+
+<sup>1</sup> Das Departement Bildung, Kultur und Sport (BKS) kann Gemeinden Beiträge an die Kosten von Pilotprojekten der Deutschförderung vor dem Kindergarten für Kinder mit unzureichenden Deutschkenntnissen an zwei Halbtagen pro Woche in den Schuljahren 2021/22 bis 2023/24 ausrichten.
+
+<sup>2</sup> Beitragsberechtigt sind Pilotprojekte, die alltagsintegriert in einer Kindertagesstätte, Spielgruppe oder Tagesfamilie an mindestens zwei Halbtagen pro Woche im Schuljahr vor dem Kindergarteneintritt stattfinden.
+
+<sup>3</sup> Die Gemeinden können Dritte durch Leistungsverträge beauftragen.
+
+###### § 6b \* Leistungsverträge
+
+<sup>1</sup> Das BKS schliesst mit den Gemeinden Leistungsverträge ab. § 5 Abs. 1 gilt sinngemäss.
+
+###### § 6c \* Datenbearbeitungen
+
+<sup>1</sup> Die zuständigen Stellen der Gemeinden oder beauftragte Dritte erhalten auf Anfrage von der Einwohnerkontrolle folgende Daten von Kindern, die im übernächsten Schuljahr in den Kindergarten eintreten:
+
+- a) Vor- und Nachnamen, Geburtsdatum und Wohnadresse des Kinds,
+- b) Vor- und Nachnamen der Mutter und des Vaters sowie deren Wohnadressen, soweit diese Daten bei der Einwohnerkontrolle vorhanden sind.
+
+<sup>2</sup> Das BKS, die zuständigen Stellen der Gemeinden oder beauftragte Dritte bearbeiten und geben einander die Personendaten der Kinder bekannt, die für die Vorbereitung, Durchführung und Evaluation der Pilotprojekte notwendig sind.
+
+<sup>3</sup> Die Personendaten werden vor der Weitergabe anonymisiert, soweit es der Bearbeitungszweck erlaubt.
+
+###### § 6d \* Leistungen des BKS
+
+<sup>1</sup> Das BKS erbringt übergeordnete Leistungen für die Pilotprojekte, insbesondere
+
+- a) Auswertung der Erhebungen der Deutschkenntnisse der Kinder,
+- b) Evaluation der Pilotprojekte,
+- c) Bereitstellung von Kommunikationsmitteln für die Gemeinden.
+
+<sup>2</sup> Es kann Dritte durch einen Leistungsvertrag beauftragen.
 
 # 3. Migrationskommission
 
@@ -96,7 +131,7 @@ beschliesst:
 
 ###### § 12 Entschädigung
 
-<sup>1</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^2].
+<sup>1</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000[^3].
 
 # 4. Schlussbestimmung
 
@@ -127,16 +162,35 @@ Dr. Grünenfelder
 | 11.05.2011 | 01.08.2011 | § 6 Abs. 1 | geändert | 2011/3-28 |
 | 11.05.2011 | 01.08.2011 | § 8 Abs. 5 | geändert | 2011/3-28 |
 | 11.05.2011 | 01.08.2011 | § 9 Abs. 2 | geändert | 2011/3-28 |
+| 03.06.2020 | 01.09.2020 | Ingress | geändert | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 4 Abs. 1 | geändert | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 5 | Titel geändert | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 5 Abs. 1 | geändert | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | Titel 2a. | eingefügt | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 6a | eingefügt | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 6b | eingefügt | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 6c | eingefügt | 2020/9-11 |
+| 03.06.2020 | 01.09.2020 | § 6d | eingefügt | 2020/9-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.01.2009 | 01.03.2009 | Erstfassung | 2009 S. 40 |
+| Ingress | 03.06.2020 | 01.09.2020 | geändert | 2020/9-11 |
 | § 2 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 4 Abs. 1 | 03.06.2020 | 01.09.2020 | geändert | 2020/9-11 |
+| § 5 | 03.06.2020 | 01.09.2020 | Titel geändert | 2020/9-11 |
+| § 5 Abs. 1 | 03.06.2020 | 01.09.2020 | geändert | 2020/9-11 |
 | § 6 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| Titel 2a. | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6a | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6b | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6c | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
+| § 6d | 03.06.2020 | 01.09.2020 | eingefügt | 2020/9-11 |
 | § 8 Abs. 5 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 | § 9 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 
-[^1]: SAR 122.500
-[^2]: SAR 165.170
+[^1]: SAR 122.600
+[^2]: SAR 612.300
+[^3]: SAR 165.170
