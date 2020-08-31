@@ -1,110 +1,65 @@
 ---
 jurisdiction: "BE"
 number: "945.4"
-title: "Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten"
+title: "Grossratsbeschluss betreffend den Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/99383/fr"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/242601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19445"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Arrêté du Grand Conseil concernant l'adhésion au concordat sur les jeux d'argent au niveau suisse (CJA)
 
-945.4
-
-Arrêté du Grand Conseil
-concernant l’adhésion à la Convention intercantonale sur la surveillance,
-l’autorisation et la répartition du bénéfice de loteries et paris exploités
-sur le plan intercantonal ou sur l’ensemble de la Suisse
-du 15.06.2005 (état au 01.01.2006)
+du 10.03.2020 (état au 01.09.2020)
 
 Le Grand Conseil du canton de Berne,
-vu l’article 74, alinéa 2 de la Constitution cantonale 1),
+
+vu l'article 74, alinéa 2 de la Constitution cantonale[^1],
+
 sur proposition du Conseil-exécutif,
+
 arrête:
-Art. 1
-1
-Le canton de Berne adhère à la Convention intercantonale du 7 janvier 2005
-sur la surveillance, l’autorisation et la répartition du bénéfice de loteries et paris
-exploités sur le plan intercantonal ou sur l’ensemble de la Suisse, qui est publié
-sous le numéro RSB 945.4-1.
-Art. 2
-1
-Le Conseil-exécutif est habilité à approuver les modifications de la convention
-pour autant qu’elles portent sur des changements mineurs de la procédure ou
-de l’organisation.
-Art. 3
-1
-Le Conseil-exécutif est habilité à résilier l’adhésion à la convention,
-conformément à l’article 30 de celle-ci.
-Art. 4
-1
-Le présent arrêté entre en vigueur le 1er janvier 2006.
-Art. 5
-1
-Le présent arrêté est soumis à la votation populaire facultative. Il sera inséré
-dans le Recueil officiel des lois bernoises.
 
-1)
+###### Art. 1
 
-RSB 101.1
-* Tableaux des modifications à la fin du document
-05-140
+<sup>1</sup> Le canton de Berne adhère au concordat du 20 mai 2019 sur les jeux d'argent au niveau suisse (CJA)[^2].
 
-945.4
-Berne, le 15 juin 2005
+###### Art. 2
 
-2
-Au nom du Grand Conseil,
-le président: Koch
-le vicechancelier: Krähenbühl
+<sup>1</sup> Le Conseil-exécutif est habilité à approuver les modifications du concordat pour autant qu'elles portent sur des changements mineurs de la procédure ou de l'organisation.
 
-3
+###### Art. 3
 
-945.4
+<sup>1</sup> Le Conseil-exécutif est habilité à résilier le concordat conformément à l'article 70, alinéa 2.
+
+###### Art. 4
+
+<sup>1</sup> L'arrêté du Grand Conseil du 15 juin 2005 concernant l'adhésion à la Convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse (RSB 945.4) est abrogé.
+
+###### Art. 5
+
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> septembre 2020.
+
+###### Art. 6
+
+<sup>1</sup> Le présent arrêté est soumis à la votation facultative.
+
+Berne, le 10 mars 2020 Au nom du Grand Conseil, le président: Zaugg-Graf le secrétaire général: Trees
+
+Extrait du procès-verbal du Conseil-exécutif du 12 août 2020 Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait usage du droit de demander le vote populaire contre l'arrêté du Grand Conseil concernant l'adhésion au concordat sur les jeux d'argent au niveau suisse (CJA). L'arrêté doit être inséré dans le Recueil officiel des lois bernoises. Certifié exact Le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-15.06.2005
 
-Entrée en
-vigueur
-01.01.2006
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-05-140
-
-945.4
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 10.03.2020 | 01.09.2020 | Texte législatif | première version | 20-079 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 10.03.2020 | 01.09.2020 | première version | 20-079 |
 
-Texte législatif
-
-15.06.2005
-
-Entrée en
-vigueur
-01.01.2006
-
-Modification
-
-Référence ROB
-
-première version
-
-05-140
+[^1]: RSB 101.1
+[^2]: RSB 945.4-1
