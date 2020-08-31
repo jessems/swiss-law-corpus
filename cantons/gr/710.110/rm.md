@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "rm"
-version: "2019-12-31"
-source: "https://www.lexfind.ch/tolv/183052/rm"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/245028/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinaziun da finanzas dal chantun Grischun (OFC)
-dals 25-09-2012 (versiun dals 31-12-2019)
+dals 25-09-2012 (versiun dals 01-09-2020)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 25 da settember 2012
@@ -99,8 +99,8 @@ la facultad administrativa senza ils emprests finanziads da la confederaziun,
 numnadamain ils emprests tenor la nova politica regiunala, ils emprests a
 l'associaziun grischuna per credits a l'agricultura sco er ils emprests or dals
 credits d'investiziun da l'economia forestala;
-b)
-las aczias en la facultad finanziala, che vegnan segnadas per interess politic.
+b) * las aczias ed ils certificats da participaziun en la facultad finanziala, che
+vegnan segnads per interess politic.
 Art. 3
 Nova gestiun publica
 1
@@ -115,21 +115,22 @@ b)
 las finamiras ed ils indicaturs concretiseschan ils effects prescrits dal cussegl
 grond per las gruppas da products ed adempleschan las presc-ripziuns
 essenzialas da quellas.
-3
-Ils departaments fan periodicamain cunvegnas da prestaziun cun lur posts da
-servetsch.
+
 2
 
 710.110
-4
+3
 
+Ils departaments fan periodicamain cunvegnas da prestaziun cun lur posts da
+servetsch.
+4
 La cumbinaziun da plirs onns tranter las finanzas e las prestaziuns vegn fatga en il
 plan d'incumbensas e da finanzas integrà (PIFI).
 Art. 4
 Credits singuls
 1
 Cumplementarmain als credits singuls tenor l'artitgel 36 alinea 2 da la lescha da
-finanzas1) ston cunzunt ils suandants contos vegnir manads sco credits singuls: *
+finanzas2) ston cunzunt ils suandants contos vegnir manads sco credits singuls: *
 a)
 ils contos en il rom da cunvegnas da program cun la confederaziun;
 b)
@@ -171,18 +172,18 @@ Il credit d'impegn cumpiglia tut ils custs e tut ils retgavs ubain tut las expen
 las entradas che tutgan ensemen tenor il princip da l'unitad da la materia, che ston
 vegnir registrads en la contabilitad da las finanzas e ch'èn necessaris per realisar il
 project suenter ch'el è vegnì approvà.
-2
-El po cuntegnair ina reserva da maximalmain 10 pertschient per custs imprevis u
-per expensas imprevisas.
-1)
+2)
 
 DG 710.100
 
 3
 
 710.110
-3
+2
 
+El po cuntegnair ina reserva da maximalmain 10 pertschient per custs imprevis u
+per expensas imprevisas.
+3
 Sch'in project cuntegna tant expensas libramain disponiblas sco er liadas, ston
 quellas vegnir cumprovadas.
 4
@@ -232,7 +233,6 @@ Art. 10
 Cun in credit d'impegn stoi vegnir fatg giu quint directamain, uschespert ch'il
 project è terminà e ch'eventualas contribuziuns da terzas persunas èn vegnidas
 fixadas definitivamain.
-
 4
 
 710.110
@@ -687,16 +687,16 @@ retschavidra u per retschavider, per sectur e per onn.
 2
 Resalvadas restan contribuziuns cun obligaziun legala sco er contribuziuns da
 commembras e da commembers.
-
-12
-
-710.110
 Art. 36
 Cumpetenzas per conceder contribuziuns
 1
 Da princip sa drizza la cumpetenza per conceder contribuziuns tenor la legislaziun
 speziala. *
+12
+
+710.110
 2
+
 Sche la legislaziun speziala n'excluda betg ina delegaziun, vegn la cumpetenza per
 conceder contribuziuns surdada – tenor l'artitgel 44 – als departaments ed als posts
 da servetsch. En cas da contribuziuns libramain fixablas pon ils departaments limitar
@@ -931,9 +931,9 @@ substituts han il dretg da far expensas en lur sectur. Ils departaments pon conc
 questa autorisaziun dal tuttafatg u per part er ad autras collavuraturas ed ad auters
 collavuraturs. *
 2
-Las scheffas ed ils schefs dals departaments, las secretarias ed ils secretaris dals
-departaments sco er la direcziun da la chanzlia han il dretg da far expensas per il
-departament respectivamain per la chanzlia chantunala sco er per tut ils posts da
+Las scheffas ed ils schefs dals departaments, las secretarias generalas ed ils
+secretaris generals sco er la direcziun da la chanzlia han il dretg da far expensas per
+il departament respectivamain per la chanzlia chantunala sco er per tut ils posts da
 servetsch e per tut ils secturs ch'èn suttamess ad ellas ed ad els. *
 3
 Tgi che vegn favurisà tras in'expensa, n'ha betg il dretg da far l'expensa e da dar
@@ -948,9 +948,9 @@ Pajaments dastgan vegnir fatgs mo, sche l'obligaziun correspundenta è vegnida
 approvada d'ina persuna che ha il dretg da far expensas.
 2
 Las persunas che han il dretg da far expensas han – cun excepziun da l'artitgel 49
-alinea 3 – er il dretg da dar instrucziuns en lur sectur. Ils posts da servetsch fixeschan
-– en enclegientscha cun l'administraziun da finanzas – las ulteriuras persunas che
-han il dretg da dar instrucziuns.
+alinea 3 – er il dretg da dar instrucziuns en lur sectur. Ils posts da servetsch
+fixeschan – en enclegientscha cun l'administraziun da finanzas – las ulteriuras
+persunas che han il dretg da dar instrucziuns.
 
 8. Cudeschaziuns e pajaments
 Art. 50
@@ -1373,6 +1373,7 @@ Conclus
 19-12-2019
 25-02-2020
 25-02-2020
+11-08-2020
 
 20
 
@@ -1412,6 +1413,7 @@ Entrada en vigur
 31-12-2019
 31-12-2019
 31-12-2019
+01-09-2020
 
 Element
 Art. 14 al. 3
@@ -1449,6 +1451,7 @@ Art. 47 al. 1
 Agiunta 1
 Art. 2a al. 1
 Art. 27 al. 1, c)
+Art. 2b al. 3, b)
 
 Modificaziun
 midada
@@ -1484,6 +1487,7 @@ midada
 midada
 midada
 midada dal cuntegn
+midada
 midada
 midada
 
@@ -1523,6 +1527,7 @@ Publicaziun en la CUL
 2019-035
 2020-003
 2020-003
+2020-038
 
 710.110
 
@@ -1534,6 +1539,7 @@ Art. 2 al. 3
 Art. 2a
 Art. 2a al. 1
 Art. 2b
+Art. 2b al. 3, b)
 Art. 4 al. 1
 Art. 4 al. 1, d)
 Art. 4 al. 1, e)
@@ -1588,7 +1594,6 @@ Art. 34 al. 2, a)
 Art. 34 al. 2, b)
 Art. 34 al. 2, b)
 Art. 34 al. 2, c)
-Art. 34 al. 2, d)
 
 Conclus
 25-09-2012
@@ -1597,6 +1602,7 @@ Conclus
 19-12-2019
 25-02-2020
 19-12-2019
+11-08-2020
 19-12-2019
 19-12-2019
 19-12-2019
@@ -1650,7 +1656,6 @@ Conclus
 15-12-2015
 15-12-2015
 19-12-2019
-15-12-2015
 15-12-2015
 
 Entrada en vigur
@@ -1660,6 +1665,7 @@ Entrada en vigur
 31-12-2019
 31-12-2019
 31-12-2019
+01-09-2020
 31-12-2019
 31-12-2019
 31-12-2019
@@ -1714,7 +1720,6 @@ Entrada en vigur
 01-01-2016
 31-12-2019
 01-01-2016
-01-01-2016
 
 Modificaziun
 emprima versiun
@@ -1725,6 +1730,7 @@ midada
 integraziun
 midada
 midada
+midada
 integraziun
 aboliziun
 midada
@@ -1776,7 +1782,6 @@ midada
 integraziun
 integraziun
 midada
-integraziun
 integraziun
 
 Publicaziun en la CUL
@@ -1785,6 +1790,7 @@ Publicaziun en la CUL
 2019-035
 2020-003
 2019-035
+2020-038
 2019-035
 2019-035
 2019-035
@@ -1839,12 +1845,12 @@ Publicaziun en la CUL
 2015-050
 2019-035
 2015-050
-2015-050
 
 21
 
 710.110
 Element
+Art. 34 al. 2, d)
 Art. 34 al. 3
 Art. 34 al. 4
 Art. 34 al. 4
@@ -1885,6 +1891,7 @@ Agiunta 1
 
 Conclus
 15-12-2015
+15-12-2015
 16-12-2014
 15-12-2015
 15-12-2015
@@ -1922,6 +1929,7 @@ Conclus
 
 Entrada en vigur
 01-01-2016
+01-01-2016
 01-01-2015
 01-01-2016
 01-01-2016
@@ -1958,6 +1966,7 @@ Entrada en vigur
 31-12-2019
 
 Modificaziun
+integraziun
 aboliziun
 midada
 aboliziun
@@ -1995,6 +2004,7 @@ midada dal cuntegn
 midada dal cuntegn
 
 Publicaziun en la CUL
+2015-050
 2015-050
 2014-039
 2015-050
