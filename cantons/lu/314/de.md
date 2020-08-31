@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/54678/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/215140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 314
 Kantonale Ordnungsbussenverordnung
 (KOBV)
-vom 26. November 2019 (Stand 1. Januar 2020)
+vom 26. November 2019 (Stand 1. September 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 5 des Übertretungsstrafgesetzes vom 14. September 1976 1,
@@ -70,12 +70,29 @@ Bei den Quittungs- und Bedenkfristformularen, die für die Erhebung der Ordnungs
 
 2
 
-Eine Kopie des Quittungs- oder des Bedenkfristformulares dient als Beleg für die Ordnungsbussenabrechnung.
+Die Quittungs- und Bedenkfristformulare dienen auch als Belege für die Ordnungsbussenabwicklung. *
+3
+
+Im elektronischen Verfahren wird ein Formular mit einem QR-Code und der Internetadresse ausgehändigt oder hinterlegt, mit dem die betroffene Person Zugang zur Internetplattform der Luzerner Polizei erhält. *
+4
+
+Auf der Internetplattform kann die betroffene Person insbesondere *
+a.
+das Bedenkfristformular einsehen,
+b.
+die Bezahlung der Ordnungsbusse abwickeln,
+c.
+das Ordnungsbussenverfahren ablehnen,
+d.
+andere Einwendungen vorbringen, insbesondere zum Namen und zur Adresse der
+Person, welche die Widerhandlung als Fahrzeugführer oder -führerin begangen
+hat (Art. 7 Abs. 4 Ordnungsbussengesetz vom 18. März 20163).
 
 § 5
 
 Kontrolle
-Die Luzerner Polizei führt die Kontrolle über die von den Angehörigen der anderen Vewaltungsorgane eingereichten Belege.
+Die Luzerner Polizei führt die Kontrolle über die von den Angehörigen der anderen
+Vewaltungsorgane eingereichten Belege.
 1
 
 2
@@ -95,6 +112,14 @@ Statistik
 Die Luzerner Polizei führt eine Statistik, aus der die Anzahl sämtlicher nach eidgenössischem und nach kantonalem Recht erhobenen Ordnungsbussen für die einzelnen Übertretungstatbestände festgestellt werden kann.
 1
 
+3
+
+SR 314.1
+
+Nr. 314
+
+3
+
 Anhang 1 Ordnungsbussenliste für
 Widerhandlungen gegen § 8
 Übertretungsstrafgesetz
@@ -113,51 +138,26 @@ Zurücklassen von Abfällen
 ausserhalb von Abfallanlagen oder Sammelstellen:
 einzelne Kleinabfälle (wie
 Dosen, Flaschen, Verpackungen, Zigarettenstummel, Kaugummi, Essensreste)
-
-Busse in Fr.
-
-Nr. 314
-
-3
-
-Ziffer
-
-Übertretung
-
-Busse in Fr.
-
-10b
-
-Wegwerfen, Ablagern oder
+Wegwerfen, Ablagern oder 80
 Zurücklassen von Abfällen
 ausserhalb von Abfallanlagen oder Sammelstellen:
 Hundekot, Inhalt eines
 Aschenbechers
-Wegwerfen, Ablagern oder
+Wegwerfen, Ablagern oder 80
 Zurücklassen von Abfällen
 ausserhalb von Abfallanlagen oder Sammelstellen:
 Kleinabfälle unter einer
 Menge von 5 Litern
-Wegwerfen, Ablagern oder
+Wegwerfen, Ablagern oder 100
 Zurücklassen von Abfällen
 ausserhalb von Abfallanlagen oder Sammelstellen:
 Abfälle ab 5 Liter
-Wegwerfen, Ablagern oder
+Wegwerfen, Ablagern oder 150
 Zurücklassen von Abfällen
 ausserhalb von Abfallanlagen oder Sammelstellen:
 Abfälle ab 17 Liter
-Wegwerfen, Ablagern oder
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-Abfälle ab 35 Liter
-Wegwerfen, Ablagern oder
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-Abfälle ab 60 bis 110 Liter
-Verrichten der Notdurft innerhalb von bewohntem
-Gebiet
 
-80
+10b
 
 10c
 
@@ -165,32 +165,42 @@ Gebiet
 
 10e
 
-10f
-
-10g
-
-11
-
-80
-
-100
-
-150
-
-220
-
-300
-
-80
+Busse in Fr.
 
 4
 
 Nr. 314
 
+Ziffer
+
+Übertretung
+
+10f
+
+Wegwerfen, Ablagern oder 220
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
+Abfälle ab 35 Liter
+Wegwerfen, Ablagern oder 300
+Zurücklassen von Abfällen
+ausserhalb von Abfallanlagen oder Sammelstellen:
+Abfälle ab 60 bis 110 Liter
+Verrichten der Notdurft in- 80
+nerhalb von bewohntem
+Gebiet
+
+10g
+
+11
+
+Busse in Fr.
+
 Anhang 2 Ordnungsbussenliste für
 Widerhandlungen gegen Naturschutzrecht
 § A2-1
 1
+
+4
 
 Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
 Ziffer
@@ -207,16 +217,29 @@ Fusswegs zwischen den
 Teichen und der Ron zu
 betreten (§ 6 Abs. 1 Verordnung zum Schutze des
 Wauwilermooses vom
-10. Juli 19703)
+10. Juli 19704)
+
+SRL Nr. 714b
+
+Busse in Fr.
+
+Nr. 314
+
+5
+
+Ziffer
+
+Übertretung
+
+21
+
 Pflücken, Ausgraben, Aus- 100
 reissen, Wegführen, Anbieten, Verkaufen, Kaufen
 oder Vernichten von nicht
 mehr als fünf Stück wildwachsenden, in ihrem Bestande bedrohten Pflanzen
 (§ 1 Verordnung über den
 Pflanzenschutz vom
-26. November 20194)
-
-21
+26. November 20195)
 
 Busse in Fr.
 
@@ -225,18 +248,7 @@ Widerhandlungen gegen Fischereirecht
 § A3-1
 1
 
-3
-4
-
 Es besteht folgender Übertretungstatbestand mit Ordnungsbusse:
-
-SRL Nr. 714b
-SRL Nr. 715
-
-Nr. 314
-
-5
-
 Ziffer
 
 Übertretung
@@ -247,7 +259,7 @@ Busse in Fr.
 
 Nichtmitführen des erforderlichen Ausweises beim
 Fischen (§ 20 Abs. 2 Fischereigesetz vom 30. Juni
-19975)
+19976)
 
 50
 
@@ -256,38 +268,13 @@ Widerhandlungen gegen Jagdrecht
 § A4-1
 1
 
-Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
-Ziffer
-
-Übertretung
-
-40a
-
-Missachtung der Jagdbe300
-triebsvorschriften (§ 10
-Abs. 3a Kantonales Jagdgesetz [KJSG] vom 4. Dezember 20176): führende
-Hirschkuh wurde fälschlicherweise als Galt- oder
-Schmaltier angesprochen
-Missachtung der Jagdbe150
-triebsvorschriften (§ 19
-Abs. 3a KJSG): Kolbenhirsch wurde fälschlicherweise als gefegt angesprochen und erlegt
-Missachtung der Jagdbe150
-triebsvorschriften (§ 19
-Abs. 3a KJSG): Gämse
-wurde fälschlicherweise als
-nicht milchtragend angesprochen und erlegt
-
-40b
-
-40c
-
 5
 6
 
-SRL Nr. 720
-SRL Nr. 725
+Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
 
-Busse in Fr.
+SRL Nr. 715
+SRL Nr. 720
 
 6
 
@@ -297,35 +284,66 @@ Ziffer
 
 Übertretung
 
-41
+Busse in Fr.
 
-Rehgeiss wurde fälschli150
-cherweise als Schmalreh
+40a
+
+Missachtung der Jagdbetriebsvorschriften (§ 10
+Abs. 3a Kantonales Jagdgesetz [KJSG] vom 4. Dezember 20177): führende
+Hirschkuh wurde fälschlicherweise als Galt- oder
+Schmaltier angesprochen
+Missachtung der Jagdbetriebsvorschriften (§ 19
+Abs. 3a KJSG): Kolbenhirsch wurde fälschlicherweise als gefegt angesprochen und erlegt
+Missachtung der Jagdbetriebsvorschriften (§ 19
+Abs. 3a KJSG): Gämse
+wurde fälschlicherweise als
+nicht milchtragend angesprochen und erlegt
+Rehgeiss wurde fälschlicherweise als Schmalreh
 angesprochen und erlegt
 (§ 15 Abs. 1b Kantonale
 Jagdverordnung [KJSV]
-vom 23. Januar 20187)
-Missachtung der Kenn200
-zeichnung von Fallen (§ 18
+vom 23. Januar 20188)
+Missachtung der Kennzeichnung von Fallen (§ 18
 Abs. 4 KJSV)
-Missachtung der Hundelei- 100
-nenpflicht vom 1. April bis
+Missachtung der Hundeleinenpflicht vom 1. April bis
 31. Juli im Wald und näher
 als 50 m zum Waldrand
 (§ 27 Abs. 1 KJSV)
 
+300
+
+40b
+
+40c
+
+41
+
 42
 43
 
-Busse in Fr.
+7
+8
+
+SRL Nr. 725
+SRL Nr. 725a
+
+150
+
+150
+
+150
+
+200
+100
+
+Nr. 314
+
+7
 
 Anhang 5 Ordnungsbussenliste für
 Widerhandlungen gegen Hundehaltungsrecht
 § A5-1
 1
-
-7
-8
 
 Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
 Ziffer
@@ -340,37 +358,27 @@ Friedhöfen, Badeanstalten,
 Spitalanlagen, auf Kinderspielplätzen, Pausenplätzen
 von Schulhausanlagen und
 Spiel- und Sportfeldern (§ 2
-Verordnung über das Halten
-von Hunden vom 10. Dezember 19738)
-
-SRL Nr. 725a
-SRL Nr. 849
-
-Busse in Fr.
-
-Nr. 314
-
-7
-
-Ziffer
-
-Übertretung
-
-51a
-
+Verordnung über das Halten von Hunden vom 10.
+Dezember 19739)
 Missachtung des Leinen100
 zwangs in öffentlich zugänglichen Lokalen, wie
 namentlich in Wirtschaften
-und Verkaufsläden, in Parkanlagen, in öffentlichen
-Verkehrsmitteln und auf
-verkehrsreichen Strassen
-(§ 3 Verordnung über das
-Halten von Hunden)
+und Verkaufsläden, in
+Parkanlagen, in öffentlichen Verkehrsmitteln und
+auf verkehrsreichen
+Strassen (§ 3 Verordnung
+über das Halten von Hunden)
 Missachtung des Leinen150
 zwangs in Naturschutzgebieten (§ 3 Verordnung
 über das Halten von Hunden)
 
+51a
+
 51b
+
+9
+
+SRL Nr. 849
 
 Busse in Fr.
 
@@ -381,18 +389,33 @@ Nr. 314
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 4 Abs. 4
 
 Beschlussdatum
 26.11.2019
+17.08.2020
+17.08.2020
+17.08.2020
 
 Inkrafttreten
 01.01.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2019-061
+G 2020-068
+G 2020-068
+G 2020-068
 
 Nr. 314
 
@@ -401,15 +424,30 @@ Nr. 314
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 26.11.2019
+17.08.2020
+17.08.2020
+17.08.2020
 
 Inkrafttreten
 01.01.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Element
 Erlass
+§ 4 Abs. 2
+§ 4 Abs. 3
+§ 4 Abs. 4
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2019-061
+G 2020-068
+G 2020-068
+G 2020-068
