@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.422"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/70340/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13893"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Personalverordnung der Hochschule Luzern, FH
 Zentralschweiz
 (PVo-HSLU)
-vom 6. Juli 2016 (Stand 1. September 2016)
+vom 6. Juli 2016 (Stand 1. September 2020)
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 13 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111),
 beschliesst:
@@ -29,8 +29,7 @@ Assistierenden und wissenschaftlichen Mitarbeitenden der Hochschule
 Luzern.
 2
 
-Die Artikel 2-7, 12 Absatz 2, 13-14, 17-19, 21 und 23 gelten zusätzlich
-für die technischen und administrativen Mitarbeitenden.
+Die Artikel 2–7, 12–14, 17–19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden. *
 Art. 2
 
 Verhältnis zum kantonalen Personalrecht
@@ -83,8 +82,7 @@ Zuständigkeit für die übrigen personalrechtlichen Entscheide
 Die gemäss Artikel 4 zuständige Instanz ist auch für die übrigen personalrechtlichen Entscheide zuständig.
 2
 
-Für die Direktorinnen und Direktoren ist die Rektorin oder der Rektor
-zuständig.
+Für die Direktorinnen und Direktoren ist die Rektorin oder der Rektor zuständig.
 3
 
 Die zuständige Instanz kann die Zeichnungsbefugnis für die übrigen personalrechtlichen Entscheide intern regeln oder übertragen.
@@ -186,23 +184,22 @@ Beendigung aus Altersgründen
 
 1
 
-Das Arbeitsverhältnis der Dozierenden endet mit dem Semester, in dem
-sie das 65. Altersjahr erfüllen.
+Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 65. Altersjahres. Für Dozierende endet es mit dem Semester, in
+dem sie das 65. Altersjahr erfüllen. *
 2
 
-Die Direktorin oder der Direktor eines Departementes der Hochschule
-Luzern kann unter Vorbehalt der Genehmigung der Rektorin oder des
-Rektors Mitarbeitende nach dem 65. Altersjahr mit einem Arbeitspensum
-von höchstens 50 Prozent anstellen.
-4. ARBEITSZEIT
-4.1. Assistierende sowie wissenschaftliche, technische und
-administrative Mitarbeitende
-Art. 13
-1
+Aus wichtigen betrieblichen Gründen können Mitarbeitende nach dem
+Zeitpunkt der ordentlichen Beendigung des Arbeitsverhältnisses aus Altersgründen befristet in einem beiderseits auflösbaren Arbeitsverhältnis
+von bis zu fünf Jahren angestellt werden. Dieses Arbeitsverhältnis endet
+spätestens am Monatsende beziehungsweise Semesterende nach der Erfüllung des 70. Altersjahres. *
+3
 
-Arbeitszeitsaldo
+In Ausnahmefällen können Mitarbeitende auch nach der Erfüllung des
+70. Altersjahres beschäftigt werden. In diesem Fall ist eine erneute befris tete Anstellung möglich. *
+4
 
-Ein positiver oder negativer Arbeitszeitsaldo, das heisst geleistete Mehroder Minderstunden, errechnet sich aus der Differenz zwischen der geleisteten Arbeitszeit und der Soll-Arbeitszeit.
+Die Anstellungen gemäss Absätze 2 und 3 müssen von der Rektorin
+oder vom Rektor bewilligt werden. *
 
 4)
 
@@ -211,6 +208,16 @@ Ein positiver oder negativer Arbeitszeitsaldo, das heisst geleistete Mehroder Mi
 SRL Nr. 74
 
 415.422
+4. ARBEITSZEIT
+4.1. Assistierende sowie wissenschaftliche, technische und
+administrative Mitarbeitende
+Art. 13
+
+Arbeitszeitsaldo
+
+1
+
+Ein positiver oder negativer Arbeitszeitsaldo, das heisst geleistete Mehroder Minderstunden, errechnet sich aus der Differenz zwischen der geleisteten Arbeitszeit und der Soll-Arbeitszeit.
 2
 
 Mitarbeitende bis und mit Lohnklasse 13 können von einem Kalenderjahr auf das nächste einen positiven Arbeitszeitsaldo von maximal 75
@@ -242,11 +249,15 @@ bewilligt werden.
 
 Die Vergütung eines positiven Arbeitszeitsaldos für Mitarbeitende bis
 und mit Lohnklasse 13 ist ausnahmsweise in begründeten Fällen möglich.
+
+5
+
+415.422
 4
 
 Mitarbeitenden ab Lohnklasse 14 kann vom maximal übertragbaren positiven Arbeitszeitsaldo gemäss Artikel 13 Absatz 3 bei einem Vollzeitpensum pro Kalenderjahr eine Auszahlung von maximal 150 Stunden bewilligt werden, wenn eine zeitliche Kompensation nicht möglich ist. Bei der
 Beendigung des Arbeitsverhältnisses kann von dieser Regelung abgewichen werden. Die Auszahlung muss von der zuständigen Direktorin oder
-dem zuständigen Direktor bzw. von der Rektorin oder dem Rektor bewil ligt werden.
+dem zuständigen Direktor bzw. von der Rektorin oder dem Rektor bewilligt werden.
 5
 
 Die Mitglieder der Fachhochschulleitung haben keinen Anspruch auf
@@ -254,10 +265,6 @@ Vergütung des positiven Arbeitszeitsaldos.
 6
 
 Ein negativer Arbeitszeitsaldo führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung. In begründeten Fällen können Ausnahmen bewilligt werden.
-
-5
-
-415.422
 4.2 Dozierende
 Art. 15
 
@@ -276,14 +283,17 @@ Vollzeitpensum einen positiven Arbeitszeitsaldo von maximal 350 Stunden
 Der negative Arbeitszeitsaldo darf bei einem Vollzeitpensum Ende Studienjahr 200 Stunden nicht überschreiten.
 Art. 16
 1
+2
 
 Ausgleich des Arbeitszeitsaldos
 
 Ein positiver Arbeitszeitsaldo ist grundsätzlich zeitlich zu kompensieren.
 
-2
-
 Ein negativer Arbeitszeitsaldo ist innerhalb eines Jahres zu kompensieren, soweit er bei einem Vollzeitpensum 200 Stunden übersteigt. In begründeten Fällen können Ausnahmen oder eine entsprechende Lohnkürzung bewilligt werden.
+
+6
+
+415.422
 3
 
 Vom maximal übertragbaren positiven Arbeitszeitsaldo gemäss Artikel
@@ -298,10 +308,6 @@ Vergütung des positiven Arbeitszeitsaldos.
 5
 
 Ein negativer Arbeitszeitsaldo führt spätestens im Zeitpunkt der Beendigung des Arbeitsverhältnisses zu einer Besoldungsrückforderung. In begründeten Fällen können Ausnahmen bewilligt werden.
-
-6
-
-415.422
 5. VERSCHIEDENE BESTIMMUNGEN
 Art. 17
 
@@ -317,11 +323,11 @@ Hochschule Luzern und den Mitarbeitenden je zur Hälfte getragen.
 Die Fachhochschulleitung entscheidet über die Verwendung der Sozialversicherungsprämien, die zufolge Leistungen der Krankentaggeldversicherung den Sozialversicherungen nicht geschuldet sind.
 Art. 18
 
-Angestellte nach Erfüllung des 65. Altersjahres
+Mitarbeitende nach Erfüllung des 65. Altersjahres *
 
 1
 
-Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Angestellte nach Erfüllung des 65. Altersjahres während einer allfälligen Probezeit einen Monat und danach maximal 120 Kalendertage.
+Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Mitarbeitende nach Erfüllung des 65. Altersjahres während einer allfälligen Probezeit einen Monat und danach maximal 120 Kalendertage. *
 Art. 19
 
 Vaterschaftsurlaub
@@ -340,6 +346,9 @@ Professoren-Titel
 Der Fachhochschulrat kann Dozierenden auf Antrag der Rektorin oder
 des Rektors den Titel einer Professorin oder eines Professors verleihen.
 Ein Anspruch auf die Titelverleihung besteht nicht.
+7
+
+415.422
 2
 
 Der Fachhochschulrat legt die Voraussetzungen für die Verleihung, den
@@ -353,19 +362,11 @@ Geistiges Eigentum
 Erfindungen, welche die Mitarbeitenden im Zusammenhang mit der Ausübung ihrer dienstlichen Tätigkeit machen, gehören der Hochschule Luzern. Handelt es sich um Gelegenheits- oder Zufallserfindungen oder wurden diese nur teilweise im Rahmen der dienstlichen Tätigkeit geschaffen,
 spricht die Hochschule Luzern den Mitarbeitenden eine angemessene
 Vergütung zu oder überträgt ihnen die Erfindung zum Eigentum.
-
-7
-
-415.422
 2
 
-Für urheberrechtlich geschützte Werke, welche die Mitarbeitenden
-während der Ausübung der dienstlichen Tätigkeit schaffen, steht ihnen
-das Urheberrecht zu. Der Hochschule Luzern steht daran ein zeitlich unbeschränktes, unentgeltliches und umfassendes Verwendungsrecht zu.
-Dasselbe gilt für Werke, welche die Mitarbeitenden nur teilweise im Zusammenhang mit der Ausübung ihrer dienstlichen Tätigkeit geschaffen
-haben. Die Verwendungsaktivitäten sind im Sinne der Interessen der
-Hochschule Luzern und der Treuepflichten mit der oder dem Vorgesetzten
-zu vereinbaren.
+Für urheberrechtlich geschützte Werke, welche die Mitarbeitenden während der Ausübung der dienstlichen Tätigkeit schaffen, steht ihnen das Urheberrecht zu. Der Hochschule Luzern steht daran ein zeitlich unbeschränktes, unentgeltliches und umfassendes Verwendungsrecht zu. Dasselbe gilt für Werke, welche die Mitarbeitenden nur teilweise im Zusammenhang mit der Ausübung ihrer dienstlichen Tätigkeit geschaffen haben.
+Die Verwendungsaktivitäten sind im Sinne der Interessen der Hochschule
+Luzern und der Treuepflichten mit der oder dem Vorgesetzten zu vereinbaren.
 3
 
 Die Mitarbeitenden sind verpflichtet, auf geistiges Eigentum Dritter, welches sie im Rahmen ihrer Tätigkeit verwenden, hinzuweisen
@@ -380,14 +381,17 @@ Anstellungsverhältnisse aus der Zeit vor Inkrafttreten dieser Verordnung
 sind an die gemäss Artikel 8 und 9 geltende Höchstdauer von befristeten
 Arbeitsverhältnissen anrechenbar.
 Art. 23
+1
 
 Übergangsbestimmung zur Arbeitszeit
-
-1
 
 Ist im Zeitpunkt des Inkrafttretens der Artikel 13 und 15 die Höchstgrenze des übertragbaren positiven Arbeitszeitsaldos überschritten, muss der
 Abbau oder Ausgleich auf das zulässige Maximum für Assistierende, wissenschaftliche, technische und administrative Mitarbeitende bis spätestens 31. Dezember 2017 und für Dozierende bis spätestens 31. August
 2018 erfolgen.
+
+8
+
+415.422
 Art. 24
 
 Aufhebung bisheriges Recht
@@ -404,20 +408,19 @@ Inkrafttreten
 
 Die Verordnung tritt am 1. September 2016 in Kraft. Sie ist zu veröffentli chen.
 
-5)
-
-8
-
-OGS 2012, 85
-
-415.422
-Informationen zum Erlass
+,Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2016, 47
 Ursprüngliches Inkrafttreten: 1. September 2016
 Aufgehobener Erlass: Personalverordnung der Hochschule Luzern, FH
 Zentralschweiz (PVo-HSLU) vom 14. Dezember 2012 (OGS 2012, 85)
 Die Zwischentitel wurden aus technischen Gründen umnummeriert.
+geändert durch:
+- Nachtrag vom 8. Mai 2020, in Kraft seit 1. September 2020 (OGS 2020,
+21)
 
+5)
+
+OGS 2012, 85
 9
 
 415.422
@@ -434,14 +437,49 @@ Element
 Fundstelle
 
 06.07.2016
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
 
 01.09.2016
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Erlass
+Art. 1 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 18
+Art. 18 Abs. 1
 
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
 
 OGS 2016, 47
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
 
 10
 
@@ -459,13 +497,48 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 18
+Art. 18 Abs. 1
 
 06.07.2016
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
+08.05.2020
 
 01.09.2016
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
 
 OGS 2016, 47
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
+OGS 2020, 21
 
 11
