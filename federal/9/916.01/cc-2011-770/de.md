@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200801-de-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. August 2020)
+vom 26. Oktober 2011 (Stand am 1. September 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -7864,6 +7864,18 @@ brutto
 (CHF)
 [1]
 
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
+
+Tarifnummer Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
+
 0505.9011
 0511.9919
 0713.1011
@@ -7946,144 +7958,46 @@ brutto
 1104.1993
 1104.2390
 
-62
-
-60
-
-4.70
-3.70
-7.00 *
-0.70 *
-8.00 *
-8.00 *
-0.70 *
-8.00 *
-8.00 *
-0.80 *
-7.00 *
-0.00
-0.00
-0.70
-0.70
-3.70
-0.00
-1.20 *
-1.20 *
-1.00
-3.20
-42.00
-0.00
-10.00 *
-14.00
-14.00
-0.20
-14.00
-3.00
-0.35
-57.00
-14.00
-23.00 *
-16.00
-22.00 *
-19.00
-20.00 *
-18.00
-24.55
-5.00
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-4.70 0511.9110
-8.00 * 0709.9991
-0.70 * 0713.1091
-7.00 * 0713.3111
-8.00 * 0713.3212
-0.80 * 0713.3391
-7.00 * 0713.3511
-8.00 * 0713.3912
-0.80 * 0713.4091
-8.00 * 0713.6011
-8.00 * 0713.9022
-0.00 0714.3010
-0.00 0802.2110
-0.00 0802.3110
-0.00 0813.4081
-3.70 0813.5081
-11.90 1001.1931
-40.00 1001.9931
-55.00 1002.9031
-51.50 1003.9020
-14.00 1003.9059
-0.00 1004.9031
-43.00 1005.9021
-1.00 * 1006.1021
-0.00 1006.3021
-0.00 1007.9031
-14.00 1008.1039
-0.00 1008.2940
-0.10 1008.4031
-14.00 1008.5039
-14.00 1008.6049
-12.00 * 1008.9040
-23.55 * 1102.2020
-14.00 1102.9052
-20.00 * 1103.1320
-17.00 1103.1929
-19.00 * 1103.2022
-20.00 1104.1912
-20.00 * 1104.2220
-26.95 * 1104.2912
-
-0.00
-10.00 *
-7.00 *
-8.00 *
-0.80 *
-8.00 *
-8.00 *
-0.80 *
-8.00 *
-7.00 *
-0.80 *
-0.00
-0.00
-0.00
-0.00
-0.00
-14.00
-14.00
-14.00
-7.00
-14.00
-14.00
-2.50 *
-14.00
-14.00
-14.00
-3.00
-0.00
-14.00
-12.00 *
-11.00
-0.35
-16.00 *
-1.70
-17.00 *
-20.00
-16.00
-20.00 *
-20.00
-20.00 *
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
+0511.9110
+0709.9991
+0713.1091
+0713.3111
+0713.3212
+0713.3391
+0713.3511
+0713.3912
+0713.4091
+0713.6011
+0713.9022
+0714.3010
+0802.2110
+0802.3110
+0813.4081
+0813.5081
+1001.1931
+1001.9931
+1002.9031
+1003.9020
+1003.9059
+1004.9031
+1005.9021
+1006.1021
+1006.3021
+1007.9031
+1008.1039
+1008.2940
+1008.4031
+1008.5039
+1008.6049
+1008.9040
+1102.2020
+1102.9052
+1103.1320
+1103.1929
+1103.2022
+1104.1912
+1104.2220
+1104.2912
 
 0511.9911
 0712.9070
@@ -8126,49 +8040,176 @@ brutto
 1104.2230
 1104.2923
 
+62
+
+60
+
+4.70
 3.70
-10.00 *
-7.00 *
-0.80 *
-8.00 *
-7.00 *
-0.80 *
-8.00 *
-8.00 *
-0.70 *
-8.00 *
+7.00
+0.70
+8.00
+8.00
+0.70
+8.00
+8.00
+0.80
+7.00
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+1.20
+1.20
+1.00
+3.00 *
+42.00
+0.25 *
+11.00 *
+13.00 *
+13.00 *
+0.20
+13.00 *
+3.00
+0.35
+57.00
+13.00 *
+23.00
+16.00
+22.00
+19.00
+20.00
+20.00 *
+24.30 *
+5.00
+
+4.70
+8.00
+0.70
+7.00
+8.00
+0.80
+7.00
+8.00
+0.80
+8.00
+8.00
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
+11.90
+40.00
+55.00
+51.50
+13.00 *
+0.20 *
+43.00
+1.10 *
+0.00
+0.00
+13.00 *
+0.00
+0.10
+13.00 *
+13.00 *
+12.00
+23.95 *
+14.00
+20.00
+19.00 *
+19.00
+20.35 *
+20.00
+27.65 *
+
+0.00
+11.00 *
+7.00
+8.00
+0.80
+8.00
+8.00
+0.80
+8.00
+7.00
+0.80
+0.00
+0.00
+0.00
+0.00
+0.00
+13.00 *
+13.00 *
+13.00 *
+6.50 *
+13.00 *
+13.00 *
+2.75 *
+13.00 *
+13.00 *
+13.00 *
+3.00
+0.00
+13.00 *
+12.00
+11.00
+0.35
+17.00 *
+1.70
+18.00 *
+20.30 *
+16.00
+20.00
+20.30 *
+20.00
+
+3.70
+11.00 *
+7.00
+0.80
+8.00
+7.00
+0.80
+8.00
+8.00
+0.70
+8.00
+0.00
+0.00
+0.00
+0.00
+3.70
+12.00
+12.00
 10.00
 0.40
-2.10
-0.00
-14.00
+1.95 *
+1.00 *
+13.00 *
 0.00
 0.00
 7.00
 0.10
-14.00
-12.00 *
+13.00 *
+12.00
 0.35
 1.10
-19.00 *
+19.00
 22.00
-23.00 *
-25.00 *
-0.00
-19.00 *
 23.00
-17.00
+25.50 *
+0.00
+19.00
+22.00 *
+19.00 *
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 20. Juli 2020, in Kraft seit 1. Aug. 2020
-(AS 2020 3445).
+Fassung gemäss Ziff. I der V des BLW vom 17. Aug. 2020, in Kraft seit 1. Sept. 2020
+(AS 2020 3595).
 
 916.01
 
@@ -8418,9 +8459,9 @@ brutto
 1513.2991
 1514.9910
 
-24.55
+24.30 *
 2.70
-10.00 *
+10.00
 1.70
 0.00
 3.70
@@ -8473,7 +8514,7 @@ brutto
 0.00
 0.00
 
-22.00
+21.00 *
 0.00
 0.00
 1.70
@@ -8528,7 +8569,7 @@ brutto
 0.00
 0.00
 
-18.00 *
+18.00
 8.70
 19.70
 1.70
@@ -8754,7 +8795,7 @@ brutto
 15.00
 0.00
 0.00
-2.00 *
+2.00
 11.70
 8.70
 0.00
@@ -8773,9 +8814,9 @@ brutto
 0.00
 6.00
 0.00
-2.00 *
+2.00
 0.00
-5.00
+6.00 *
 161.40
 11.70
 0.00
@@ -8795,7 +8836,7 @@ brutto
 0.00
 2.70
 0.00
-8.05 *
+8.05
 17.70
 
 0.00
@@ -8812,8 +8853,8 @@ brutto
 0.00
 0.00
 0.00
-8.05 *
-8.05 *
+8.05
+8.05
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -8896,27 +8937,7 @@ Samen von Stieren (Dosen/Anwendungseinheiten)
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
 
-3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
-Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
-Nummer des
-Zollkontingents
-[1]
-
-05
-
 63
-
-Erzeugnis
-[1]
-
-Tiere zum Schlachten,
-Fleisch vorwiegend auf der Basis von Raufutter produziert,
-von Rind, Pferd, Schaf und Ziege:
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-22 500
 
 Bereinigt gemäss Ziff. I der V vom 20. Mai 2015 (AS 2015 1759), Ziff. I Abs. 1 der V
 vom 9. Dez. 2016 (AS 2016 4947), Ziff. II der V vom 18. Okt. 2017 (AS 2017 6107),
@@ -8924,17 +8945,22 @@ Ziff. I der V vom 18. Okt. 2017 (AS 2017 6113), Ziff. II der V vom 31. Okt. 2018
 (AS 2018 4191), Ziff. I der V des BLW vom 13. Jan. 2020 (AS 2020 175), vom
 3. Febr. 2020 (AS 2020 483), vom 23. März 2020 (AS 2020 1119), Ziff. I 1 der COVID19-Verordnung Landwirtschaft vom 1. April 2020, in Kraft vom 2. April 2020 bis zum
 31. Dez. 2020 (AS 2020 1141), Ziff. I der V des BLW vom 14. April 2020, in Kraft seit
-1. Mai 2020 (AS 2020 1319) und vom 15. Mai 2020, in Kraft seit 1. Juni 2020
-(AS 2020 1779).
+1. Mai 2020 (AS 2020 1319), vom 15. Mai 2020 (AS 2020 1779) und vom 6. Aug. 2020,
+in Kraft seit 1. Sept. 2020 (AS 2020 3573).
 
 63
 
 916.01
 
+Landwirtschaftliche Produktion
+
+3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
+Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
 Nummer des
 Zollkontingents
 [1]
 
+05
 05.1
 
 05.2
@@ -8958,15 +8984,14 @@ Zollkontingents
 06.2
 06.3
 
-06.4
-
 64
-
-Landwirtschaftliche Produktion
 
 Erzeugnis
 [1]
 
+Tiere zum Schlachten,
+Fleisch vorwiegend auf der Basis von Raufutter produziert,
+von Rind, Pferd, Schaf und Ziege:
 Luftgetrocknetes Trockenfleisch
 Inbegriffen im präferenziellen Zollkontingent Nr. 102 von
 200 t netto gemäss Freihandelsverordnung 1 vom
@@ -9005,14 +9030,11 @@ Blasen- und Lachsschinken
 Inbegriffen im präferenziellen Zollkontingent 301 von
 3715 t netto gemäss Freihandelsverordnung 1 vom 18. Juni
 2008
-Übriges Fleisch vorwiegend auf der Basis
-von Kraftfutter produziert:
-von Geflügel, inklusive Geflügelkonserven und
-Schlachtnebenprodukte von Geflügel
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+22 500
 187
 
 770
@@ -9038,10 +9060,6 @@ Umfang des Zollkontingents (Tonnen)
 71
 3148
 
-50 698
-42 200
-[2]
-
 916.01
 
 Agrareinfuhrverordnung
@@ -9050,11 +9068,22 @@ Nummer des
 Zollkontingents
 [1]
 
+06.4
+
 Erzeugnis
 [1]
 
 Umfang des Zollkontingents (Tonnen)
 [1]
+
+Übriges Fleisch vorwiegend auf der Basis
+von Kraftfutter produziert:
+von Geflügel, inklusive Geflügelkonserven und
+Schlachtnebenprodukte von Geflügel
+
+50 698
+42 200
+[2]
 
 vom Schwein, inklusive Pâté und Fleischgranulat
 zur Suppenherstellung sowie Schlachtschweine
@@ -9074,23 +9103,34 @@ Nummer des
 Zollkontingents
 [1]
 
+07
+
 Erzeugnis
 [1]
-
-07
 
 Milch und Milchprodukte der Unterkapitel 0401 bis 0406
 des Generaltarifs [2], in Milchäquivalenten
 davon:
 
+Umfang des Zollkontingents (Tonnen)
+[1]
+
+527 000
+(Liter je Tag)
+
 07.1
 
 Milch aus den Freizonen
+
+62 128
+[3]
+(Tonnen)
 
 07.2
 07.3
 07.4
 07.4.1
+
 07.5
 
 Milchpulver
@@ -9098,6 +9138,8 @@ Verschiedene Milchprodukte
 Butter und andere Fettstoffe aus der Milch
 Vorübergehende Erhöhung des Teilzollkontingents
 für 2020: ab 1 Juni bis 31. Dezember 2020
+Vorübergehende Erhöhung des Teilzollkontingents
+für 2020: ab 1. September bis 31. Dezember 2020
 «Fontalkontingent»
 
 07.6
@@ -9106,25 +9148,34 @@ für 2020: ab 1 Juni bis 31. Dezember 2020
 Übrige Milchprodukte
 Kasein
 
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-527 000
-(Liter je Tag)
-
-62 128
-[3]
-(Tonnen)
+07.4.2
 
 300
 210
 100
 1000
+1800
 2624
 [4]
 [5]
 697
 [5]
+
+65
+
+916.01
+
+Nummer des
+Zollkontingents
+[1]
+
+Landwirtschaftliche Produktion
+
+Erzeugnis
+[1]
+
+Umfang des Zollkontingents (Tonnen)
+[1]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
 [2] ohne 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.1010
@@ -9134,12 +9185,6 @@ Landwirtschaftsprodukten; SR 632.111.72), 0403.1099, 0403.9049, 0403.9059,
 [3] in Milchäquivalenten: 23 360 Tonnen pro Jahr
 [4] in Milchäquivalenten: 26 240 Tonnen
 [5] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-65
-
-916.01
-
-Landwirtschaftliche Produktion
 
 5. Marktordnung Eier und Eiprodukte
 Nummer des
@@ -9204,9 +9249,15 @@ Schnittblumen
 
 4590
 
+[1] Die Überschreitung der Zollkontingentsmenge ist möglich
+
+66
+
 [1]
 
-[1] Die Überschreitung der Zollkontingentsmenge ist möglich
+916.01
+
+Agrareinfuhrverordnung
 
 7. Marktordnung Kartoffeln und Kartoffelprodukte
 Nummer des
@@ -9221,10 +9272,12 @@ Zollkontingents
 14.3
 14.3.1
 14.3.2
-
-66
+14.4
 
 Erzeugnis
+[1]
+
+Umfang des Zollkontingents (Tonnen)
 [1]
 
 Kartoffeln und Kartoffelprodukte, davon:
@@ -9239,9 +9292,7 @@ Vorübergehende Erhöhung des Teilzollkontingents
 für 2020: ab 1. April bis 15. Juni 2020
 Vorübergehende Erhöhung des Teilzollkontingents
 für 2020: ab 1. Mai bis 15. Juli 2020
-
-Umfang des Zollkontingents (Tonnen)
-[1]
+Kartoffelprodukte
 
 23 750
 4 000
@@ -9251,25 +9302,6 @@ Umfang des Zollkontingents (Tonnen)
 6 500
 8 000
 9500
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingents
-[1]
-
-Erzeugnis
-[1]
-
-14.4
-
-Kartoffelprodukte
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
@@ -9312,6 +9344,12 @@ Umfang des Zollkontingents (Tonnen)
 
 4500
 
+67
+
+916.01
+
+Landwirtschaftliche Produktion
+
 10. Marktordnung Frisches Obst
 Nummer des
 Zollkontingents
@@ -9348,39 +9386,30 @@ an die zu verteilende Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 [3] Ohne Produkte zur industriellen Weiterverarbeitung
 
-67
-
-916.01
-
-Landwirtschaftliche Produktion
-
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
 Zollkontingents
 [1]
 
-Erzeugnis
-[1]
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
 20
 21
+31
+
+Erzeugnis
+[1]
 
 Obst zu Most- und Brennzwecken
 Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)
-
-172
-244
-
-31
-
 Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)
 autonomes Zollkontingent
 
+Umfang des Zollkontingents (Tonnen)
+[1]
+
+172
+244
 3100
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
@@ -9408,6 +9437,8 @@ für 2017
 
 Grobgetreide zur menschlichen Ernährung
 
+68
+
 Umfang des Zollkontingents (Tonnen)
 [1]
 
@@ -9419,17 +9450,23 @@ Umfang des Zollkontingents (Tonnen)
 70 000
 [2]
 
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingents
+
+Erzeugnis
+
+916.01
+
+Umfang des Zollkontingents (Tonnen)
+[1]
+
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
 nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
 Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-68
-
-Agrareinfuhrverordnung
-
-916.01
 
 13. Marktordnung Wein, Traubensaft und -most
 Nummer des
