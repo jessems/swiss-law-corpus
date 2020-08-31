@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2019-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6047/show_as_json"
+version: "2020-09-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la chasse
 
 (OCha)
 
-du 06.06.2016 (version entrée en vigueur le 01.06.2019)
+du 06.06.2016 (version entrée en vigueur le 01.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -172,7 +172,10 @@ Arrête:
 - f) le permis intercantonal F, qui confère à son ou sa titulaire le droit de chasser, depuis un bateau, sur le lac de Neuchâtel, conformément au concordat y relatif;
 - g) le permis intercantonal G, qui confère à son ou sa titulaire le droit de chasser, depuis un bateau, sur le lac de Morat, conformément au concordat y relatif;
 - h) le permis pour la chasse spéciale du chamois, qui confère à son ou sa titulaire le droit de participer à des chasses spéciales ou supplémentaires du chamois;
-- i) le permis pour la chasse spéciale du bouquetin, qui confère à son ou sa titulaire le droit de participer aux tirs de régulation de cette espèce.
+- i) le permis pour la chasse spéciale du bouquetin, qui confère à son ou sa titulaire le droit de participer aux tirs de régulation de cette espèce;
+- j) le permis H, qui confère aux pêcheurs professionnels en activité le droit de chasser le cormoran conformément au concordat y relatif.
+
+<sup>3</sup> La personne souhaitant obtenir un permis F, G ou H est exemptée de l'obligation d'être titulaire d'un permis de chasse général pour la saison en cours prévue à l'article 18 al. 2 LCha.
 
 ###### Art. 14 Permis sans port d'arme
 
@@ -233,6 +236,7 @@ Arrête:
 - f) Permis E (gibier à plumes): Fr. 100
 - g) Permis F (lac de Neuchâtel): Fr. 150
 - h) Permis G (lac de Morat): Fr. 150
+- i) Permis H: gratuit
 
 ###### Art. 20 Taxe et dépôt
 
@@ -297,7 +301,7 @@ Arrête:
 <sup>2</sup> Tout tir est interdit là où il peut mettre en danger des personnes ou des animaux domestiques ou causer des dommages aux biens d'autrui, notamment:
 
 - a) à moins de 100 mètres des habitations, sauf autorisation de la personne qui y habite;
-- b) dans les ports publics et, sur les lacs, à moins de 200 mètres des ports et débarcadères assurant un service public.
+- b) dans les ports publics et, sur les lacs, à moins de 200 mètres des ports, môles et débarcadères assurant un service public.
 
 <sup>3</sup> La chasse aux oiseaux d'eau depuis les bords et sur les lacs et étangs gelés est interdite dès que plus de la moitié de leur surface est gelée.
 
@@ -344,7 +348,7 @@ Arrête:
 
 ###### Art. 29 Embarcations
 
-<sup>1</sup> Seuls les titulaires d'un permis E, F et G peuvent utiliser une embarcation (bateau, radeau ou autre engin flottant) pour chasser et tirer.
+<sup>1</sup> Seuls les titulaires d'un permis E, F, G et H peuvent utiliser une embarcation (bateau, radeau ou autre engin flottant) pour chasser et tirer.
 
 <sup>2</sup> Est seul autorisé l'emploi d'une embarcation sans moteur ou dont le moteur a une puissance ne dépassant pas 6 kilowatts ou 8 chevaux-vapeur (8 CV Din).
 
@@ -452,7 +456,7 @@ Arrête:
 
 <sup>1</sup> Les essais d'armes de chasse ne sont autorisés que sur les places de tir reconnues par l'officier ou l'officière fédéral-e de tir et sous réserve de l'accord des responsables desdites places et des propriétaires des terrains.
 
-<sup>2</sup> L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation de la préfecture concernée; celle-ci requiert l'avis du Service.
+<sup>2</sup> L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la protection de la population et des affaires militaires; celui-ci requiert l'avis de l'officier ou de l'officière fédéral‑e de tir.
 
 ## 4.6 Chiens de chasse et chiens de rouge
 
@@ -771,9 +775,13 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 
 <sup>1</sup> Le permis F confère à son ou sa titulaire le droit de tirer le gibier d'eau, en bateau, sur le lac de Neuchâtel, dans les limites fixées par le concordat concernant la chasse sur le lac de Neuchâtel, du 1<sup>er</sup> octobre au 31 janvier.
 
+<sup>2</sup> Le permis H confère aux pêcheurs professionnels en activité le droit de chasser le cormoran conformément au concordat y relatif, hors période de protection.
+
 ###### Art. 69 Chasse sur le lac de Morat
 
 <sup>1</sup> Le permis G confère à son ou sa titulaire le droit de tirer le gibier d'eau, en bateau, sur le lac de Morat, dans les limites fixées par le concordat concernant la chasse sur le lac de Morat, du 1<sup>er</sup> octobre au 31 janvier.
+
+<sup>2</sup> Le permis H confère aux pêcheurs professionnels en activité le droit de chasser le cormoran conformément au concordat y relatif, hors période de protection.
 
 ## 4.8 Autres obligations
 
@@ -998,6 +1006,14 @@ Tout cerf tiré au mépris de l'ordonnance annuelle concernant la planification 
 | 02.04.2019 | Art. 3 | titre modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 3 al. 1 | modifié | 01.04.2019 | 2019_023 |
 | 14.05.2019 | Art. 66 al. 1 | modifié | 01.06.2019 | 2019_032 |
+| 17.08.2020 | Art. 13 al. 2, j) | introduit | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 13 al. 3 | introduit | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 19 al. 1, i) | introduit | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 24 al. 2, b) | modifié | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 29 al. 1 | modifié | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 40 al. 2 | modifié | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 68 al. 2 | introduit | 01.09.2020 | 2020_092 |
+| 17.08.2020 | Art. 69 al. 2 | introduit | 01.09.2020 | 2020_092 |
 
 # Tableau des modifications – Par article
 
@@ -1007,14 +1023,22 @@ Tout cerf tiré au mépris de l'ordonnance annuelle concernant la planification 
 | Art. 2 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | titre modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 13 al. 2, j) | introduit | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 13 al. 3 | introduit | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Section 3.6 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 15 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 16 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 17 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 18 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
+| Art. 19 al. 1, i) | introduit | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 24 al. 2, b) | modifié | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 29 al. 1 | modifié | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 33 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
+| Art. 40 al. 2 | modifié | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 55 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 57 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 59 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
 | Art. 66 al. 1 | modifié | 14.05.2019 | 01.06.2019 | 2019_032 |
+| Art. 68 al. 2 | introduit | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 69 al. 2 | introduit | 17.08.2020 | 01.09.2020 | 2020_092 |
 | Art. 70 | modifié | 19.06.2017 | 01.07.2017 | 2017_051 |
