@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182059/fr"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/194798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur le personnel de l'Etat du Valais
 (OcPers)
-du 22.06.2011 (état 01.01.2020)
+du 22.06.2011 (état 01.09.2020)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -1191,7 +1191,7 @@ BO/Abl. 26/2011
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 
 Art. 33 al. 1
 Art. 33 al. 2bis
@@ -1438,7 +1438,7 @@ Art. 45a
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 
 22
 

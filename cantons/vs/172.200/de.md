@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182059/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/194798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Personal des Staates Wallis
 (kVPers)
-vom 22.06.2011 (Stand 01.01.2020)
+vom 22.06.2011 (Stand 01.09.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -1175,7 +1175,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 
 Element
 Erlass
@@ -1418,7 +1418,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 
 Änderung
 Erstfassung
