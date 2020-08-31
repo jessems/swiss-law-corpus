@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.432"
 title: "Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt"
 lang: "de"
-version: "2017-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.432/versions/2323/show_as_json"
+version: "2020-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.432/versions/2787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18879"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt \*
 
-vom 17.12.1997 (Stand 01.07.2017)
+vom 17.12.1997 (Stand 01.09.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ###### Art. 7 Bekleidung
 
-<sup>1</sup> Der Staat liefert den Arbeitern und den Strassenwärtern unentgeltlich die nötige Arbeitsbekleidung zur Ausübung ihrer Aufgaben. Der Arbeiter oder Strassenwärter erhält eine jährliche Pauschalentschädigung von 100 Franken für vorschriftsgemässe Sicherheitsschuhe. Dieser Betrag wird alljährlich im Oktober vom Begünstigten auf seiner Spesenabrechnung erfasst. \*
+<sup>1</sup> Der Staat liefert den Arbeitern und den Strassenwärtern unentgeltlich die nötige Arbeitsbekleidung zur Ausübung ihrer Aufgaben. Der Arbeiter oder Strassenwärter erhält eine jährliche Pauschalentschädigung von 200 Franken für vorschriftsgemässe Sicherheitsschuhe. Dieser Betrag wird alljährlich im Oktober vom Begünstigten auf seiner Spesenabrechnung erfasst. Besonderheiten und Ausnahmen werden von der Direktion der Dienststelle für Mobilität behandelt. \*
 
 <sup>2</sup> Der Unterhalt der Arbeitsbekleidung geht zu Lasten der Arbeiter und Strassenwärter.
 
@@ -162,6 +162,7 @@ CSW RO/AGS 1998 f 277 | d 305
 | 22.12.2017 | 01.01.2011 | Art. 4 Abs. 2 | geändert | BO/Abl. 52/2010 |
 | 22.12.2017 | 01.01.2011 | Art. 4 Abs. 3 | eingefügt | BO/Abl. 52/2010 |
 | 22.12.2017 | 01.01.2011 | Art. 4 Abs. 4 | eingefügt | BO/Abl. 52/2010 |
+| 23.12.2020 | 01.09.2020 | Art. 7 Abs. 1 | geändert | RO/AGS 2020-131 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -205,4 +206,5 @@ CSW RO/AGS 1998 f 277 | d 305
 | Art. 5 Abs. 6 | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
 | Art. 7 Abs. 1 | 23.04.2008 | 01.07.2008 | geändert | BO/Abl. 26/2008 |
 | Art. 7 Abs. 1 | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
+| Art. 7 Abs. 1 | 23.12.2020 | 01.09.2020 | geändert | RO/AGS 2020-131 |
 | Art. 9 Abs. 1 | 22.12.2010 | 01.01.2011 | geändert | BO/Abl. 52/2010 |
