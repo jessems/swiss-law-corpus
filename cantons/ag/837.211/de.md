@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.211"
 title: "Verordnung zum Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2019-09-02"
-source: "https://www.lexfind.ch/tolv/6466/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1733"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz zum Bundesgesetz über die
 Krankenversicherung (V KVGG)
-Vom 16. März 2016 (Stand 2. September 2019)
+Vom 16. März 2016 (Stand 1. September 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 5 Abs. 1, 6 Abs. 5, 9 Abs. 3 lit. a, 10 Abs. 5, 13 Abs. 3, 17
@@ -189,7 +189,8 @@ d)
 nachweisen kann, dass die Betreibung ungerechtfertigt war.
 § 13
 Verlustscheine: Finanzierung und Zahlungsverkehr
-1 Die SVA Aargau verrechnet die Kosten für Verlustscheine aus ausstehenden Prämien und Kostenbeteiligungen sowie die Verzugszinsen und Betreibungskosten den zuständigen Gemeinden innert zwei Monaten nach Bezahlung der entsprechenden Forderungen an die Krankenversicherer. Die zuständigen Gemeinden begleichen diese Rechnung innert 30 Tagen. 2) *
+1 Die SVA Aargau verrechnet die Kosten für Verlustscheine aus ausstehenden Prämien und Kostenbeteiligungen sowie die Verzugszinsen und Betreibungskosten den zuständigen Gemeinden schnellstmöglich nach Bezahlung der entsprechenden Forderungen an die Krankenversicherer. Die zuständigen Gemeinden begleichen
+diese Rechnung innert 30 Tagen. 2) *
 § 14
 Datenaustausch zwischen der SVA Aargau und den Gemeinden
 1 Die Daten gemäss § 31 Abs. 1 KVGG sind der SVA Aargau von den Gemeinden
@@ -263,6 +264,8 @@ Beschluss
 07.03.2018
 17.10.2018
 21.08.2019
+12.08.2020
+12.08.2020
 
 Inkrafttreten
 01.01.2018
@@ -280,6 +283,8 @@ Inkrafttreten
 01.04.2018
 12.11.2018
 02.09.2019
+01.09.2020
+01.09.2020
 
 Element
 § 13 Abs. 1
@@ -296,6 +301,8 @@ Element
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
+§ 13 Abs. 1
 Anhang 01
 
 Änderung
@@ -314,6 +321,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2016/3-21
@@ -331,6 +340,8 @@ AGS 2017/2-1
 AGS 2018/2-2
 AGS 2018/7-11
 AGS 2019/6-05
+AGS 2020/12-04
+AGS 2020/12-04
 
 7
 
@@ -348,7 +359,9 @@ Element
 § 11a
 § 11a Abs. 1
 § 13 Abs. 1
+§ 13 Abs. 1
 § 14a
+Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
@@ -367,11 +380,13 @@ Beschluss
 15.02.2017
 15.02.2017
 16.03.2016
+12.08.2020
 15.02.2017
 15.02.2017
 07.03.2018
 17.10.2018
 21.08.2019
+12.08.2020
 
 Inkrafttreten
 15.03.2017
@@ -384,11 +399,13 @@ Inkrafttreten
 15.03.2017
 15.03.2017
 01.01.2018
+01.09.2020
 15.03.2017
 15.03.2017
 01.04.2018
 12.11.2018
 02.09.2019
+01.09.2020
 
 Änderung
 geändert
@@ -401,7 +418,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -418,54 +437,34 @@ AGS 2017/2-1
 AGS 2017/2-1
 AGS 2017/4-13
 AGS 2016/3-21
+AGS 2020/12-04
 AGS 2017/2-1
 AGS 2017/2-1
 AGS 2018/2-2
 AGS 2018/7-11
 AGS 2019/6-05
+AGS 2020/12-04
 
 837.211
-Anhang 1 (Stand 2. September 2019)
+Anhang 1 (Stand 1. September 2020)
 
 Berechnungselemente für die Verteilung der
-Prämienverbilligung 2019
+Prämienverbilligung 2021
 
 Richtprämien
 Die Richtprämien gemäss § 5 KVGG und § 3 Abs. 1 der Verordnung zum Gesetz
 zum Bundesgesetz über die Krankenversicherung (V KVGG) betragen:
-a)
-
-für Erwachsene: Fr. 4'540.–,
-
-b)
-
-für junge Erwachsene: Fr. 4'210.–,
-
-c)
-
-für Kinder: Fr. 980.–.
+a) für Erwachsene: Fr. 4'830.–,
+b) für junge Erwachsene: Fr. 3'680.–,
+c) für Kinder: Fr. 1’110.–.
 
 Einkommensabzüge
 Die Einkommensabzüge gemäss § 5 KVGG betragen:
-a)
-
-für Alleinstehende: Fr. 5'500.–,
-
-b)
-
-für Alleinstehende mit Kind(ern): Fr. 12'000.–,
-
-c)
-
-für Ehepaare: Fr. 5'500.–,
-
-d)
-
-für Ehepaare mit Kind(ern): Fr. 9'000.–,
-
-e)
-
-pro Kind/gemeinsam eingestuften jungen Erwachsenen in Ausbildung:
+a) für Alleinstehende: Fr. 8'300.–,
+b) für Alleinstehende mit Kind(ern): Fr. 12'000.–,
+c) für Ehepaare: Fr. 1'000.–,
+d) für Ehepaare mit Kind(ern): Fr. 9'000.–,
+e) pro Kind/gemeinsam eingestuften jungen Erwachsenen in Ausbildung:
 Fr. 2’000.–.
 
 Einkommenssatz
@@ -477,51 +476,3 @@ Anhang zur Verordnung zum Gesetz zum Bundesgesetz über die Krankenversicherung
 (V KVGG) vom 16. März 2016 (SAR 837.211)
 
 1
-
-AGS 2019/6-05
-
-Berechnungselemente für die Verteilung der
-Prämienverbilligung 2020
-
-Richtprämien
-Die Richtprämien gemäss § 5 KVGG und § 3 Abs. 1 der Verordnung zum Gesetz
-zum Bundesgesetz über die Krankenversicherung (V KVGG) betragen:
-a)
-
-für Erwachsene: Fr. 4'700.–,
-
-b)
-
-für junge Erwachsene: Fr. 3'560.–,
-
-c)
-
-für Kinder: Fr. 1’070.–.
-
-Einkommensabzüge
-Die Einkommensabzüge gemäss § 5 KVGG betragen:
-a)
-
-für Alleinstehende: Fr. 7'000.–,
-
-b)
-
-für Alleinstehende mit Kind(ern): Fr. 12'000.–,
-
-c)
-
-für Ehepaare: Fr. 3'000.–,
-
-d)
-
-für Ehepaare mit Kind(ern): Fr. 9'000.–,
-
-e)
-
-pro Kind/gemeinsam eingestuften jungen Erwachsenen in Ausbildung:
-Fr. 2’000.–.
-
-Einkommenssatz
-Der Einkommenssatz gemäss § 5 KVGG beträgt 17 %.
-
-2
