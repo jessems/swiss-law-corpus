@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189619/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. August 2020)
+vom 3. März 2015 (Stand 1. September 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -395,6 +395,15 @@ der Schulleitung im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehe
 Kostendeckung zu erreichen ist.
 1
 
+2
+
+Bei Angeboten zum Erwerb und zum Erhalt von Grundkompetenzen Erwachsener kann
+die Schulleitung zugunsten der Lernenden von der Mindestgebühr gemäss Absatz 1 abweichen. *
+
+Nr. 544
+
+7
+
 § 9
 
 Brückenangebote
@@ -410,10 +419,6 @@ bei einem Unterrichtsanteil von weniger als 50 Prozent
 Fr. 465.–
 Fr. 350.–
 Fr. 175.–
-
-Nr. 544
-
-7
 
 2 Prüfungs-, Diplom-, Zeugnis-, Zertifikats- und
 Bescheinigungsgebühren
@@ -488,6 +493,10 @@ Im Fall eines Rückzugs der Anmeldung nach Ablauf der Anmeldefrist wird die Geb�
 nicht zurückbezahlt.
 1
 
+8
+
+Nr. 544
+
 § 11
 
 Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
@@ -501,14 +510,7 @@ Fr. 220.–
 c.
 Bescheinigung über abgelegte Prüfungen
 Fr. 100.–
-1
-
-8
-
-Nr. 544
-
 d.
-
 Nachträgliche Ausstellung von Duplikaten:
 1.
 Semesterzeugnisse pro Stück
@@ -516,6 +518,7 @@ Fr. 50.–
 2.
 alle übrigen Diplomzeugnisse, Zertifikate, Fachmittelschulausweise, Maturitäts-, Berufsmaturitäts- und Fachmaturitätszeugnisse
 Fr. 125.–
+1
 
 3 Allgemeine Bestimmungen
 § 12
@@ -545,15 +548,6 @@ höchstens 270 Franken erheben. *
 1
 
 § 14a *
-§ 15
-
-…
-
-Benützungsgebühren und Beiträge zur Schadendeckung
-Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden
-einen Beitrag von höchstens 50 Franken pro Jahr zur Deckung von Schäden aus Diebstählen und Entwendungen in den Schulgebäuden, aus Beschädigungen von Brillen im
-Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben. *
-1
 
 8
 9
@@ -561,9 +555,19 @@ Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige
 SRL Nr. 502
 SRL Nr. 432
 
+…
+
 Nr. 544
 
 9
+
+§ 15
+
+Benützungsgebühren und Beiträge zur Schadendeckung
+Die Schulleitungen sind ermächtigt, von Lernenden, Studierenden und Auszubildenden
+einen Beitrag von höchstens 50 Franken pro Jahr zur Deckung von Schäden aus Diebstählen und Entwendungen in den Schulgebäuden, aus Beschädigungen von Brillen im
+Turn- und Sportbetrieb, aus Verlusten der Schulbibliothek sowie für allfällige Benützungsgebühren zu erheben. *
+1
 
 § 16
 
@@ -610,16 +614,16 @@ ausserkantonalen Zahlungspflichtigen beim Bildungs- und Kulturdepartement. Werde
 Sozialhilfe, Stipendien oder Studiendarlehen bezogen, ist ein Erlass ausgeschlossen. Gebühren für Aufnahmeverfahren können nicht erlassen werden. *
 1
 
+10
+
+Nr. 544
+
 § 21
 
 Gaststudierende
 Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme
 gelten die Studiengeldregelungen der entsprechenden Abkommen.
 1
-
-10
-
-Nr. 544
 
 § 22
 
@@ -717,7 +721,7 @@ Erlass
 § 6 Abs. 4
 § 6 Abs. 5
 § 6 Abs. 6
-§ 10 Abs. 1, a., 3.bis
+§ 8 Abs. 2
 
 Beschlussdatum
 03.03.2015
@@ -779,7 +783,7 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
-07.04.2020
+25.08.2020
 
 Inkrafttreten
 01.07.2015
@@ -841,7 +845,7 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2020
+01.09.2020
 
 Änderung
 Erstfassung
@@ -965,10 +969,11 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
-G 2020-030
+G 2020-069
 
 12
 Element
+§ 10 Abs. 1, a., 3.bis
 § 10 Abs. 1, c.bis
 § 11 Abs. 1, b.
 § 14 Abs. 1
@@ -983,6 +988,7 @@ Element
 
 Nr. 544
 Beschlussdatum
+07.04.2020
 13.03.2018
 13.03.2018
 16.06.2017
@@ -996,6 +1002,7 @@ Beschlussdatum
 19.09.2017
 
 Inkrafttreten
+01.08.2020
 01.08.2018
 01.08.2018
 01.08.2017
@@ -1010,6 +1017,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1022,6 +1030,7 @@ geändert
 eingefügt
 
 Fundstelle G
+G 2020-030
 G 2018-021
 G 2018-021
 G 2017-067
@@ -1362,6 +1371,7 @@ Beschlussdatum
 10.03.2020
 10.03.2020
 07.04.2020
+25.08.2020
 
 Nr. 544
 Inkrafttreten
@@ -1376,6 +1386,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.09.2020
 
 Element
 § 3 Abs. 1, b., 4.
@@ -1389,6 +1400,7 @@ Element
 § 19 Abs. 1
 § 20 Abs. 1
 § 10 Abs. 1, a., 3.bis
+§ 8 Abs. 2
 
 Änderung
 aufgehoben
@@ -1401,6 +1413,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -1415,3 +1428,4 @@ G 2020-017
 G 2020-017
 G 2020-017
 G 2020-030
+G 2020-069
