@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200501-it-pdf-a.pdf"
+version: "2020-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20200901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20200901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016 (Stato 1° maggio 2020)
+del 26 maggio 2016 (Stato 1° settembre 2020)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
@@ -223,9 +223,9 @@ Art. 10a9
 
 Disposizione transitoria della modifica del 12 novembre 2019
 
-I telefoni cellulari con funzionalità informatiche avanzate che non soddisfano i
-requisiti essenziali supplementari di cui all’articolo 7 capoverso 3 OIT in combinato
-disposto con l’allegato 1 numero 6 possono essere messi a disposizione sul mercato
+I telefoni cellulari con funzionalità informatiche avanzate che non soddisfano il
+requisito essenziale supplementare di cui all’articolo 7 capoverso 3 lettera g OIT in
+combinato disposto con l’allegato 1 numero 6 possono essere immessi in commercio
 fino al 16 marzo 2022.
 Art. 11
 
@@ -242,8 +242,9 @@ La presente ordinanza entra in vigore il 13 giugno 2016.
 [RU 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839
 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649
 4129, 2014 919 4357, 2015 2771 4977]
-Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 4241).
+Introdotto dal n. I dell’O dell’UFCOM del 12 nov. 2019 (RU 2019 4241). Nuovo testo
+giusta il n. I dell’O dell’UFCOM del 27 lug. 2020, in vigore dal 1° set. 2020
+(RU 2020 3563).
 
 784.101.21
 
@@ -485,7 +486,7 @@ Edizione
 7
 3
 2
-14
+15
 20
 10
 25
@@ -511,8 +512,9 @@ Edizione
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 3 lug. 2018 (RU 2018 2685).
 Aggiornato dal n. I cpv. 1 dell’O dell’UFCOM del 12 mar. 2019 (RU 2019 985), dal n. I
 dell’O dell’UFCOM del 6 ago. 2019 (RU 2019 2575), dal n. II cpv. 1 dell’O
-dell’UFCOM del 12 nov. 2019 (RU 2019 4241) e dal n. I dell’O dell’UFCOM del 16 mar.
-2020, in vigore dal 1° mag. 2020 (RU 2020 1221).
+dell’UFCOM del 12 nov. 2019 (RU 2019 4241), dal n. I dell’O dell’UFCOM del 16 mar.
+2020 (RU 2020 1221) e dal n. II dell’O dell’UFCOM del 27 lug. 2020, in vigore dal
+1° set. 2020 (RU 2020 3563).
 Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
 in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
@@ -568,10 +570,10 @@ Edizione
 12
 17
 8
-19
+20
 24
 16
-10
+11
 13
 15
 11
