@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.211"
 title: "Reglement über die Arbeitszeit in der kantonalen Verwaltung"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/2823/show_as_json"
+version: "2020-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.211/versions/2830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32189"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Arbeitszeit in der kantonalen Verwaltung
 
-vom 29.11.2011 (Stand 01.01.2020)
+vom 29.11.2011 (Stand 01.09.2020)
 
 Der Staatsrat des Kantons Wallis
 
@@ -82,6 +82,8 @@ beschliesst:[^1]
 <sup>1</sup> Die wöchentliche Arbeitszeit wird grundsätzlich von Montag bis Freitag geleistet, mit Genehmigung des Dienstchefs auch am Samstag.
 
 <sup>2</sup> Die normale Arbeitszeit beträgt 8 Std. 24 pro Tag (indsutrielle Zeit 8.4 Std.) beziehungsweise 42 Stunden pro Woche.
+
+<sup>2<sup>bis</sup></sup> Für Angestellte, die das flexible Rentenalter erreicht haben, wird die Wochenarbeitszeit pro rata temporis um eine Stunde herabgesetzt. \*
 
 <sup>3</sup> Die Dienststelle für Personalmanagement ist die Bezugsinstanz für die Arbeitszeit. \*
 
@@ -337,6 +339,7 @@ CSW BO/Abl. 50/2011
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 29.11.2011 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 50/2011 |
+| 18.12.2019 | 01.09.2020 | Art. 6 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 6 Abs. 3 | geändert | RO/AGS 2020-011 |
 
 # Änderungstabelle - Nach Artikel
@@ -344,6 +347,7 @@ CSW BO/Abl. 50/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 29.11.2011 | 01.01.2012 | Erstfassung | BO/Abl. 50/2011 |
+| Art. 6 Abs. 2<sup>bis</sup> | 18.12.2019 | 01.09.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 6 Abs. 3 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 
 [^1]: Die im vorliegenden Reglement zur Bezeichnung von Personen, Status oder Funktion verwendeten Begriffe zielen gleichermassen auf Männer und Frauen ab.
