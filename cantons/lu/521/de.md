@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/52908/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 521
 Studienordnung
 für die Ausbildung an der Hochschule Luzern,
 FH Zentralschweiz
-vom 13. Juni 2014* (Stand 1. September 2019)
+vom 13. Juni 2014* (Stand 1. September 2020)
 
 Der Fachhochschulrat der Hochschule Luzern,
 gestützt auf die Artikel 14 Absatz 1 und 22 Unterabsatz k der Zentralschweizer Fachhochschul-Vereinbarung (FHZ-Vereinbarung) vom 15. September 2011 1,
@@ -240,9 +240,11 @@ oder
 d. mit der Qualifikation «bestanden» oder «nicht bestanden».
 
 2 Die Departemente können die statistische Verteilung der vergebenen Bewertungen in
+
 Form eines «Grading Tables» pro Bewertungssystem vornehmen. Grundlage für die Berechnung der Verteilung bilden alle Bewertungen, die im betreffenden Studiengang
 während mindestens der letzten drei Jahre vergeben wurden. «Grading Tables» sind ein
 notwendiger und integraler Bestandteil der Datenabschrift.
+
 3 Bei Kooperations-Master-Studiengängen kann in begründeten Fällen von den Bewer-
 
 tungen gemäss den Absätzen 1 und 2 abgewichen werden.
@@ -348,7 +350,10 @@ c. Diplomzusatz.
 dium und wird vom Fachhochschulrat ausgestellt sowie von der Direktorin oder dem Direktor des zuständigen Departementes der Hochschule Luzern mitunterzeichnet. Der mit
 der Diplomurkunde verliehene Titel richtet sich nach den Vorschriften des Bundes. Vorbehalten bleibt Artikel 29.
 
-3 Bei Kooperations-Master-Studiengängen werden gemeinsame Diplomurkunden ausgestellt.
+3 Bei Kooperations-Master-Studiengängen werden gemeinsame Diplomurkunden ausge-
+
+stellt.
+
 4 Das Diplomzeugnis enthält die Ergebnisse sämtlicher für das Bachelor- oder das Master-Diplom anrechenbarer Module. Ferner werden mit entsprechender Kennzeichnung
 alle an der Hochschule Luzern bestandenen, aber nicht für das Bachelor- oder MasterDiplom angerechneten Module ausgewiesen.
 5 Der Diplomzusatz gibt in standardisierter Form Auskunft über Studieninhalte und über
@@ -365,10 +370,10 @@ Umfang
 entspricht einer Studiendauer von drei Jahren bei einem Vollzeitstudium.
 
 2 Berufsbegleitend Studierenden können einschlägige Berufstätigkeiten während des
+
 Studiums mit bis maximal 36 Credits angerechnet werden. Die Departemente können
 festlegen, welche Leistungsnachweise im Rahmen der Berufstätigkeit zu erbringen sind.
 Praktika, Berufstätigkeiten mit besonderer Begleitung oder Berufstätigkeiten, in deren
-
 13
 
 Fassung gemäss Änderung vom 30. August 2018, in Kraft seit dem 1. September 2018 (G 2018-049).
@@ -492,11 +497,8 @@ Titel und Lehrdiplom
 
 1 Die Diplomurkunde sowie der mit dem Lehrdiplom verliehene Titel richten sich nach
 
-dem Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom
-4. Juni 1998 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
-
+dem Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren. 15
 2 Die Modalitäten für die Erteilung des Lehrdiploms werden in den Studienreglementen
-
 geregelt.
 
 V. Rechte und Pflichten der Studierenden
@@ -513,9 +515,11 @@ c. die Bibliotheken, die Computeranlagen und die übrigen Einrichtungen sowie di
 d. die speziellen Einrichtungen für die Hochschulangehörigen (z.B. Hochschulsport),
 die Beratungsmöglichkeiten und die Vergünstigungen der Hochschule Luzern in
 Anspruch zu nehmen.
-2 Der Beginn und das Ende des Unterrichtsbetriebs werden von den Departementen fest-
+2 Der Beginn und das Ende des Unterrichtsbetriebs werden von den Departementen festgelegt und kommuniziert.
 
-gelegt und kommuniziert.
+15
+
+Fassung gemäss Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
 
 12
 
@@ -523,7 +527,7 @@ Nr. 521
 
 Art. 31 Informationen im Zusammenhang mit dem Studium
 Die Studierenden haben das Recht auf Mitwirkung gemäss Statut der Fachhochschule
-Zentralschweiz - Hochschule Luzern (FHZ-Statut) vom 7. Juni 2013 15. Sie haben insbesondere das Recht, sich in persönlichen wie studentischen Angelegenheiten im Zusammenhang mit dem Studium an die Organe und die Dozierenden der Hochschule Luzern
+Zentralschweiz - Hochschule Luzern (FHZ-Statut) vom 7. Juni 2013 16. Sie haben insbesondere das Recht, sich in persönlichen wie studentischen Angelegenheiten im Zusammenhang mit dem Studium an die Organe und die Dozierenden der Hochschule Luzern
 zu wenden. Studienrelevante Informationen wie Studienreglemente, Modulbeschriebe,
 Richtlinien und Weisungen werden den Studierenden in geeigneter Form mitgeteilt.
 Art. 32
@@ -541,21 +545,21 @@ Pflichten
 Die Studierenden sind insbesondere verpflichtet,
 a. die Studienordnung, die Studienreglemente, Modulbeschriebe, Richtlinien und Weisungen einzuhalten und sich regelmässig über Änderungen zu informieren,
 b. sich regelmässig über den Studienbetrieb zu informieren, ihre Erreichbarkeit sicherzustellen sowie Informationen auf ihrem HSLU-E-Mail-Konto und auf dem
-Webportal «MyCampus» regelmässig abzurufen, 16
-c. die Gebühren gemäss der Gebührenverordnung HSLU vom 14. Dezember 2012 17
+Webportal «MyCampus» regelmässig abzurufen, 17
+c. die Gebühren gemäss der Gebührenverordnung HSLU vom 14. Dezember 2012 18
 sowie den Gebührenweisungen der Hochschule Luzern zu entrichten,
 d. die vorgeschriebenen Module zu belegen, um die entsprechenden Credits zu erwerben,
 e. die ihnen zur Verfügung gestellte Infrastruktur (z.B. Software, Werkstätten) ausschliesslich zu Studienzwecken und mit der gebotenen Sorgfalt zu nutzen,
-f. sich einverstanden zu erklären, dass ihnen Entscheide auf elektronischem Weg zugestellt werden dürfen 18.
+f. sich einverstanden zu erklären, dass ihnen Entscheide auf elektronischem Weg zugestellt werden dürfen 19.
 
 SRL Nr. 520b
 Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
 SRL Nr. 520e
-18
+19
 Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
-15
 16
 17
+18
 
 Nr. 521
 
@@ -637,20 +641,20 @@ Unredlichkeiten
 Hilfsmittel werden im Voraus bekannt gegeben.
 
 2 Werden im Rahmen des Zulassungsverfahrens oder anlässlich der Erbringung eines
-
 Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden
 sonstige Unredlichkeiten begangen, wie namentlich unerlaubte Kommunikation mit
-Dritten während eines Leistungsnachweises, nicht selbständige Erarbeitung des Portfolios, der Bachelor-Arbeit oder der Master-Thesis, Plagiarismus oder Erschleichung der
-Zulassung gestützt auf unrichtige oder unvollständige Angaben, wird die Zulassung zum
-Studium verwehrt beziehungsweise der betroffene Leistungsnachweis als «nicht bestanden» erklärt.
-3 Wird ein derartiges unlauteres Verhalten nachträglich aufgedeckt, können Departe-
+Dritten während eines Leistungsnachweises, nicht selbständige Erarbeitung des Portfolios, der Bachelor- oder der Master-Thesis, Plagiarismus oder Erschleichung der Zulassung gestützt auf unrichtige oder unvollständige Angaben, wird die Zulassung zum Studium verwehrt beziehungsweise der betroffene Leistungsnachweis als «nicht bestanden»
+erklärt. 20
 
-mente einen bereits verliehenen Titel entziehen oder die Zulassung rückwirkend widerrufen.
+20
+
+Fassung gemäss Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
 
 Nr. 521
 
 15
 
+3 Wird ein derartiges unlauteres Verhalten nachträglich aufgedeckt, können Departemente einen bereits verliehenen Titel entziehen oder die Zulassung rückwirkend widerrufen.
 4 Die Verfügung weiterer Disziplinarmassnahmen bleibt vorbehalten.
 
 Art. 40
@@ -689,9 +693,7 @@ Disziplinarkompetenzen, Ausschluss aus dem Studium
 
 tung Master-Ausbildung zuständig.
 
-2 Die Direktorin oder der Direktor eines Departementes kann Studierende aus dem Ba-
-
-chelor- oder dem Master-Studium ausschliessen, bei denen sich im Rahmen des Studiums oder in der Praxisausbildung herausstellt, dass sie
+2 Die Direktorin oder der Direktor eines Departementes kann Studierende aus dem Bachelor- oder dem Master-Studium ausschliessen, bei denen sich im Rahmen des Studiums oder in der Praxisausbildung herausstellt, dass sie
 a. für das Studium oder für die Berufsausübung offensichtlich nicht geeignet sind,
 b. sich wissenschaftlich unkorrekt gemäss Artikel 39 verhalten haben,
 c. ihren Zahlungspflichten trotz Mahnung nicht nachgekommen sind,
@@ -713,7 +715,7 @@ genügende Bewertung richtet oder damit ein nicht wiedergutzumachender Nachteil 
 2 Die Einsprache im Sinn dieser Studienordnung verpflichtet die zuständige Instanz, den
 angefochtenen Entscheid zu überprüfen und nochmals über die Sache zu entscheiden.
 
-Art. 43a 19Zustellung Notenentscheid
+Art. 43a 21Zustellung Notenentscheid
 1 Notenentscheide werden in elektronischer Form auf dem Webportal «MyCampus» im
 persönlichen elektronischen Studierendendossier zugestellt. Die Studierenden werden
 zudem per E-Mail auf die Bekanntgabe der Notenentscheide im persönlichen elektronischen Studierendendossier hingewiesen.
@@ -745,7 +747,7 @@ Wirkung der Einsprache
 
 1 Der Einsprache kommt keine aufschiebende Wirkung zu.
 
-19
+21
 
 Fassung gemäss Änderung vom 14. Juni 2018, in Kraft seit dem 1. August 2018 (G 2018-042).
 
@@ -754,6 +756,7 @@ Nr. 521
 17
 
 2 Die Einspracheinstanz entscheidet über die Fortsetzung der Ausbildung nach freiem
+
 Ermessen und kann vorsorgliche Massnahmen anordnen.
 
 Art. 48 Vernehmlassungen
@@ -791,9 +794,9 @@ erhoben werden.
 
 2 Eine Parteientschädigung wird im Einspracheverfahren nicht zugesprochen.
 3 Die Einspracheinstanz kann von der oder dem Studierenden einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen. Wenn die oder der Studierende den Kostenvorschuss trotz Androhung der Folgen innert eingeräumter Frist nicht
-leistet, braucht die Einspracheinstanz auf die Rechtsvorkehr nicht einzutreten. Im Übrigen findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 20 Anwendung.
+leistet, braucht die Einspracheinstanz auf die Rechtsvorkehr nicht einzutreten. Im Übrigen findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 22 Anwendung.
 
-20
+22
 
 SRL Nr. 40
 
@@ -802,7 +805,7 @@ SRL Nr. 40
 Nr. 521
 
 4 Die Kostenansätze richten sich nach § 2 Gebührentarif und Kostenverordnung für die
-Staatsverwaltung vom 28. Mai 1982 21. Die Höhe der Amtskosten bemisst sich nach dem
+Staatsverwaltung vom 28. Mai 1982 23. Die Höhe der Amtskosten bemisst sich nach dem
 Zeit- und Arbeitsaufwand. Die Einspracheinstanz kann im Härtefall die Amtskosten
 ganz oder teilweise erlassen.
 
@@ -812,7 +815,7 @@ Art. 53
 Aufhebung bisherigen Rechts
 
 Die Studienordnung für die Ausbildung an der Hochschule Luzern, FH-Zentralschweiz
-vom 4. September 2013 22 wird aufgehoben.
+vom 4. September 2013 24 wird aufgehoben.
 
 Art. 54
 
@@ -825,8 +828,8 @@ Im Namen des Fachhochschulrates
 Der Präsident: Anton Lauber
 Die Leiterin Rechtsdienst: Marija Bucher-Djordjevic
 
-21
-22
+23
+24
 
 SRL Nr. 681
 G 2013 395 (SRL Nr. 521)
@@ -854,20 +857,28 @@ Dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schw
 20
 
 Nr. 521
-Anhang 2 23
+Anhang 2 25
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Wirtschaft
 
-Als Zulassungsvoraussetzungen zum Studiengang Bachelor of Science in Business Administration gelten:
-a. eine eidgenössisch anerkannte Berufsmaturität in Verbindung mit einer abgeschlossenen kaufmännischen Grundausbildung,
-b. eine eidgenössisch anerkannte Berufsmaturität ohne abgeschlossene kaufmännische
-Grundausbildung und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
+Als Zulassungsvoraussetzungen zu den Bachelor-Studiengängen gelten:
+a. aa. für den Bachelor of Science in Business Administration:
+eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Wirtschaft und
+Dienstleistungen in Verbindung mit einer kaufmännischen Grundbildung,
+bb. für den Bachelor of Science in Business Psychology:
+eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Wirtschaft und
+Dienstleistungen oder Gesundheit und Soziales in Verbindung mit einer kaufmännischen oder gesundheitlich-sozialen Grundbildung,
+cc. für den Bachelor of Science in Mobility, Data Science and Economics:
+eine eidgenössisch anerkannte Berufsmaturität mit Ausrichtung Technik, Architektur und Life Sciences oder Wirtschaft und Dienstleistungen in Verbindung
+mit einer technischen oder kaufmännischen Grundbildung,
+b. eine eidgenössisch anerkannte Berufsmaturität ohne Grundbildung im jeweiligen
+Fachbereich und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung
+verwandten Beruf,
 c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Arbeitserfahrung in
 einem der Studienrichtung verwandten Beruf,
-d. eine anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem
-der Studienrichtung verwandten Beruf,
+d. eine eidgenössisch anerkannte Fachmaturität und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 e. ein bereichsspezifisches Diplom einer anerkannten höheren Fachschule und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
 f. eine andere gleichwertige Ausbildung auf Sekundarstufe II und mindestens ein Jahr
 Arbeitserfahrung in einem der Studienrichtung verwandten Beruf,
@@ -876,27 +887,34 @@ der Studienrichtung verwandten Beruf,
 h. ein eidgenössisches Diplom oder ein eidgenössischer Fachausweis und mindestens
 ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie
 eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft oder
-i. ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft
+
+25
+
+Fassung gemäss Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
+
+Nr. 521
+i.
+
+ein ausländisches Reifezeugnis, dessen Gleichwertigkeit mit einem der unter a–e erwähnten Abschlüsse nicht zweifelsfrei feststeht, und mindestens ein Jahr Arbeitserfahrung in einem der Studienrichtung verwandten Beruf sowie eine bestandene Aufnahmeprüfung der Hochschule Luzern – Wirtschaft
+
 sowie in jedem Fall
 j.
+
+21
 
 dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
 Das Departement regelt das Nähere zu den Aufnahmeprüfungen.
 
-23
-
-Fassung gemäss Änderung vom 25. Januar 2017, in Kraft seit dem 25. Januar 2017 (G 2017 80).
+22
 
 Nr. 521
-
-21
-Anhang 2a 24
+Anhang 2a 26
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Informatik
-I. Bachelor Informatik 25
+I. Bachelor Artificial Learning, Bachelor Informatik 27
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a. eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter Berufsmaturität,
 b. eine abgeschlossene Berufsausbildung (EFZ) mit anerkannter Berufsmaturität und
@@ -914,22 +932,19 @@ dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 Dem Zulassungsstudium gemäss Unterabsatz e ist eine bestandene Aufnahmeprüfung
 für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
 In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung
-gemäss den Unterabsätzen a–e abgesehen und eine Zulassung «sur dossier» erteilt werden.
+gemäss den Unterabsätzen a−e abgesehen und eine Zulassung «sur dossier» erteilt werden.
 
 Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
-Fassung gemäss Änderung vom 30. August 2019, in Kraft seit dem 1. September 2019
-(G 2019-037).
-
-24
-
-25
-
-22
+27
+Fassung gemäss Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
+26
 
 Nr. 521
 
-II. Bachelor Wirtschaftsinformatik 26
+23
+
+II. Bachelor Wirtschaftsinformatik 28
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a. eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter Berufsmaturität,
 b. eine abgeschlossene Berufsausbildung (EFZ) mit anerkannter Berufsmaturität und
@@ -962,18 +977,18 @@ das Bestehen einer gestalterischen Eignungsabklärung an der Hochschule Luzern �
 Fassung gemäss Änderung vom 30. August 2019, in Kraft seit dem 1. September 2019
 (G 2019-037).
 
-26
+28
+
+24
 
 Nr. 521
-
-23
 
 4 Die Aufnahme in die Bachelor-Ausbildung Digital Ideation wird bei Erfüllung der
 
 formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden
 Studienplätze beschränkt.
 
-IV. Bachelor Information and Cyber Security 27
+IV. Bachelor Information and Cyber Security 29
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a. eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter Berufsmaturität,
 b. eine abgeschlossene Berufsausbildung (EFZ) mit anerkannter Berufsmaturität und
@@ -991,15 +1006,15 @@ für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt
 In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung
 gemäss den Unterabsätzen a–f abgesehen und eine Zulassung «sur dossier» erteilt werden.
 
-27
+29
 
 Eingefügt durch Änderung vom 30. August 2019, in Kraft seit dem 1. September 2019 (G 2019-037).
 
-24
-
 Nr. 521
 
-V. Bachelor International IT Management 28
+25
+
+V. Bachelor International IT Management 30
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a. eine abgeschlossene einschlägige Berufsausbildung (EFZ) mit anerkannter Berufsmaturität,
 b. eine abgeschlossene Berufsausbildung (EFZ) mit anerkannter Berufsmaturität und
@@ -1018,23 +1033,23 @@ Bei ausländischen Studierenden kann zusätzlich ein persönliches Interview zur
 In begründeten Ausnahmefällen kann von der Erfüllung einer Zulassungsvoraussetzung
 gemäss den Unterabsätzen a–g abgesehen und eine Zulassung «sur dossier» erteilt werden.
 
-28
+30
 
 Eingefügt durch Änderung vom 30. August 2019, in Kraft seit dem 1. September 2019 (G 2019-037).
 
-Nr. 521
+26
 
-25
+Nr. 521
 Anhang 3
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Soziale Arbeit
-I. Zulassungsvoraussetzungen 29
+I. Zulassungsvoraussetzungen 31
 Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 a. eine anerkannte Berufsmaturität,
 b. eine anerkannte gymnasiale Maturität,
-c. ein anerkannter Fachmaturitätsabschluss für das Berufsfeld soziale Arbeit,
+c. ein anerkannter Fachmaturitätsabschluss für das Berufsfeld Soziale Arbeit,
 d. ein Ausbildungsabschluss, der mit der Berufsmaturität oder mit der gymnasialen
 Maturität vergleichbar ist, oder
 e. das Bestehen eines Äquivalenzverfahrens, wodurch die Bewerberinnen und Bewerber nachweisen, dass sie fehlende formale Aufnahmequalifikationen durch materielle Leistungen kompensieren,
@@ -1043,37 +1058,35 @@ f.
 
 das Bestehen einer schulinternen Eignungsabklärung.
 
-In Ergänzung zu den Voraussetzungen gemäss a bis e wird von Bewerberinnen und
-Bewerbern nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des
+In Ergänzung zu den Voraussetzungen gemäss a bis e wird von Bewerberinnen und Bewerbern nicht deutscher Muttersprache, welche die Grundausbildung ausserhalb des
 deutschsprachigen Raums abgeschlossen haben, ein anerkanntes Sprachdiplom in
-Deutsch auf Niveau C2 vorausgesetzt.
+Deutsch auf Niveau C1 (Goethe-Zertifikat) vorausgesetzt.
 
 II. Arbeitspraxis
 Mit Ausnahme der bereichsspezifischen Vorbildungen (Berufsmaturität Gesundheit/Soziales, anerkannte Fachmaturität für das Berufsfeld soziale Arbeit oder Diplom einer höheren Fachschule im Bereich soziale Arbeit) muss in jedem Fall der Nachweis einer
 mindestens einjährigen qualifizierten Arbeitspraxis erbracht werden.
 
-29
+31
 
-Fassung gemäss Änderung vom 31. August 2017, in Kraft seit dem 1. Oktober 2017 (G 2017 353).
-
-26
-
-Nr. 521
-
-III. Eignungsprüfung
-Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppenelement und einer schriftlichen Einzelarbeit.
+Fassung gemäss Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
 
 Nr. 521
 
 27
+
+III. Eignungsprüfung
+Die zu bestehende Eignungsabklärung besteht aus einem Einzelgespräch, einem Gruppenelement und einer schriftlichen Einzelarbeit.
+
+28
+
+Nr. 521
 Anhang 4
 
 Voraussetzungen für die Zulassung zur
 Bachelor-Ausbildung an der Hochschule Luzern –
 Design und Kunst
-I. Bachelor Bildende Kunst, Bachelor Film 30
-Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Bildende
-Kunst sowie den Studiengang Film gelten: 31
+I. Bachelor Bildende Kunst, Bachelor Vermittlung von Kunst und Design, Bachelor Film 32
+Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für die Studiengänge Bildende Kunst, Vermittlung von Kunst und Design sowie Film gelten:
 a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
 b. eine eidgenössisch anerkannte oder gleichwertige berufliche Grundausbildung mit
 Berufsmaturität,
@@ -1081,29 +1094,22 @@ c. ein Abschluss einer Fachmittelschule mit Fachmaturität für das Berufsfeld G
 d. der Nachweis einer anderen anerkannten gleichwertigen allgemeinbildenden Ausbildung auf Sekundarstufe II
 sowie in jedem Fall
 e. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+Für die Lehrdiplom-Ausbildung für Bildnerisches Gestalten an Maturitätsschulen im
+Rahmen des Master-Studiengangs Fine Arts, Vertiefungsrichtung Art Teaching, ist als
+Zulassungsvoraussetzung zusätzlich zur abgeschlossenen Bachelor-Ausbildung eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität, ein Primarlehrerdiplom
+oder ein gleichwertiger Abschluss (Berufsmaturität und bestandene Passerelle) erforderlich.
 
-Ia. Bachelor Vermittlung von Kunst und Design 32
-Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für den Studiengang Vermittlung von Kunst und Design gelten:
-a. eine eidgenössisch anerkannte oder gleichwertige gymnasiale Maturität,
-b. ein Primarlehrdiplom oder
-c. ein gleichwertiger Abschluss (Berufsmaturität und bestandene Passerelle)
-sowie in jedem Fall
-d. dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
+Ia. ... 33
 
-Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
-(G 2016 239).
-Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
-(G 2016 239).
 32
-Eingefügt durch Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
-(G 2016 239).
-30
+33
 
-31
-
-28
+Fassung gemäss Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
+Aufgehoben durch Änderung vom 18. Juni 2020, in Kraft seit dem 1. September 2020 (G 2020-048).
 
 Nr. 521
+
+29
 
 II. Bachelor Design
 1 Als Zulassungsvoraussetzungen zur Bachelor-Ausbildung für die Studiengänge im Be-
@@ -1142,23 +1148,23 @@ nungsabklärung das Verständnis für Kunst und Design geprüft.
 
 Erfüllung der formalen Voraussetzungen insbesondere durch die Anzahl der zur Verfügung stehenden Studienplätze beschränkt.
 
-Nr. 521
+30
 
-29
+Nr. 521
 
 V. Bachelor «sur dossier»
 Insbesondere in den Studiengängen Bildende Kunst sowie Film kann in Ausnahmefällen von der Erfüllung einer Zulassungsvoraussetzung abgesehen werden, wenn eine
 ausserordentliche künstlerische Begabung nachgewiesen werden kann, der Bewerber
-oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat. 33
+oder die Bewerberin über ein geeignetes Bildungsniveau verfügt und das 18. Lebensjahr erreicht hat. 34
 
 Fassung gemäss Änderung vom 1. September 2016, in Kraft seit dem 1. September 2016
 (G 2016 239).
 
-33
-
-30
+34
 
 Nr. 521
+
+31
 Anhang 5
 
 Voraussetzungen für die Zulassung zur
