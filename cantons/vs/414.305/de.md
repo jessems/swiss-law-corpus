@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "414.305"
-title: "Studienreglement betreffend den deutschsprachigen Bildungsgang Pflege HF (höhere Fachschule)"
+title: "Studienreglement betreffend den Bildungsgang Pflege HF (höhere Fachschule)"
 lang: "de"
-version: "2018-09-01"
-source: "https://www.lexfind.ch/tolv/101143/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/206534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19725"
 format: "pdf"
 ---
@@ -12,23 +12,35 @@ format: "pdf"
 414.305
 
 Studienreglement betreffend den
-deutschsprachigen Bildungsgang Pflege HF
-(höhere Fachschule)
-vom 13.03.2019 (Stand 01.09.2018)
+Bildungsgang Pflege HF (höhere Fachschule)
+vom 12.05.2021 (Stand 01.09.2020)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Berufsbildung vom 13. Dezember
 2002 (BBG);
-eingesehen die Verordnung des WBF über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen vom 11. September 2017 (MiVo-HF);
-eingesehen das Gesetz über die Fachhochschule Westschweiz Valais/Wallis (HES-SO Valais/Wallis) vom 16. November 2012;
-eingesehen die Verordnung über die Geschäftsführung und die Finanzkontrolle sowie die Leistungen der HES-SO Valais/Wallis vom 16. Dezember
-2014;
-eingesehen die Vereinbarung zwischen der Hochschule für Gesundheit der
-HES-SO Valais/Wallis und dem Berner Bildungszentrum Pflege vom 27.Januar 2017;
-eingesehen den Rahmenlehrplan für den Bildungsgang Pflege HF des gesamtschweizerischen Branchenverbands für die Bildung im Gesundheitswesen vom 9. November 2016 (OdA Santé);
-eingesehen das Betriebsmodell Bildungsgang Pflege HF Visp vom 23. November 2016,
+eingesehen das Gesetz über die Bereitstellung von Praktikums- und Ausbildungsplätzen für nichtuniversitäre Gesundheitsberufe vom 17. Juni 2020;
+eingesehen die Verordnung des eidgenössischen Departementes für
+Wirtschaft, Bildung und Forschung (WBF) über Mindestvorschriften für die
+Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren
+Fachschulen vom 11. September 2017 (MiVo-HF);
+eingesehen die Statuten der Stiftung HF Gesundheit Valais-Wallis vom 21.
+Dezember 2020;
+eingesehen den Rahmenlehrplan vom 9. November 2016 für den Bildungsgang Pflege HF, erarbeitet durch die nationale Dachorganisation der
+Arbeitswelt Gesundheit (OdASanté) und genehmigt durch das Staatssekretariat für Bildung, Forschung und Innovation (SBFI);
+eingesehen das Betriebsmodell Bildungsgang Pflege HF, Stand per 16. Juli
+2020;
 auf Antrag des für die Bildung zuständigen Departements,
 verordnet: 1)
+
+1 Allgemeine Bestimmungen
+Art. 1
+
+Geltungsbereich
+
+Das vorliegende Reglement beinhaltet die Bestimmungen über den Bildungsgang zur "diplomierten Pflegefachfrau HF" bzw. zum "diplomierten
+Pflegefachmann HF", der unter der Leitung der Stiftung HF Gesundheit
+Valais-Wallis steht (nachstehend: Stiftung HF Gesundheit).
+1
 
 1)
 
@@ -39,90 +51,92 @@ Funktion in gleicher Weise für Mann und Frau.
 1
 
 414.305
-1 Allgemeine Bestimmungen
-Art. 1
-
-Geltungsbereich
-
-Das vorliegende Studienreglement regelt insbesondere die Zulassungsvoraussetzungen, den Inhalt und die Struktur, die Promotionsregeln sowie
-das abschliessende Qualifikationsverfahren des Bildungsgangs zur diplomierten Pflegefachfrau HF bzw. zum diplomierten Pflegefachmann HF geführt durch die Hochschule für Gesundheit der HES-SO Valais/Wallis.
-1
-
+Das vorliegende Reglement gilt sowohl für den deutschsprachigen als
+auch für den französischsprachigen Bildungsgang.
 2
 
-Es legt zudem die Verfügungskompetenzen fest.
+3
+
+Es definiert ausserdem die Verfügungskompetenzen.
 
 Art. 2
 
 Ziel
 
-Der Bildungsgang führt zum eidgenössisch anerkannten Abschluss als diplomierte Pflegefachfrau HF bzw. diplomierter Pflegefachmann HF.
+Der Bildungsgang führt zum eidgenössisch anerkannten Abschluss als "diplomierte Pflegefachfrau HF" bzw. "diplomierter Pflegefachmann HF".
 1
 
 Art. 3
 
-Schulanstellung - Betriebsanstellung
+Anstellung durch die Stiftung HF Gesundheit - Anstellung durch
+die Ausbildungsbetriebe
 
-Als Schulanstellungs-Studierende gelten Studierende, die einen Ausbildungsvertrag mit der Hochschule für Gesundheit der HES-SO Valais/Wallis
-abschliessen (Art. 14 Abs. 1 und 2). Die Hochschule für Gesundheit der
-HES-SO Valais/Wallis organisiert die Praktika.
+Studierende, die mit der Stiftung HF Gesundheit einen Ausbildungsvertrag
+nach Artikel 14 Absätze 1 und 2 des vorliegenden Reglements abgeschlossen haben, gelten als von ihr angestellt. Die Praktika werden von der Stiftung HF Gesundheit organisiert.
 1
 
-Als Betriebsanstellungs-Studierende gelten Studierende (Art. 14 Abs. 1
-und 3), die über einen Arbeitsvertrag mit einem von der Schule anerkannten Ausbildungsbetrieb (Gesundheitsinstitution) verfügen und einen Ausbildungsvertrag mit der Hochschule für Gesundheit der HES-SO Valais/Wallis
-abgeschlossen haben
+Studierende, die mit der Stiftung HF Gesundheit einen Ausbildungsvertrag
+abgeschlossen haben (Artikel 14 Absätze 1 und 3) und über einen Arbeitsvertrag mit einem von der Schule anerkannten Ausbildungsbetrieb (Gesundheitseinrichtung) verfügen, gelten als vom Ausbildungsbetrieb angestellt.
 2
 
 2 Zulassung
 Art. 4
 
-Voraussetzungen
+Zulassungsvoraussetzungen
 
-Für eine Zulassung in den regulären Bildungsgang Vollzeit (3 Jahre) müssen vom Kandidaten folgende Voraussetzungen kumulativ erfüllt sein:
+Für eine Zulassung zur regulären Vollzeitausbildung (3 Jahre) müssen folgende Voraussetzungen kumulativ durch den Kandidaten erfüllt werden:
 1
 
 a)
 
 b)
+c)
 
 2
 
-Abschluss einer dreijährigen Berufsausbildung mit eidgenössischem
-Fähigkeitszeugnis, einem Diplom einer Fachmittelschule oder einer
-Handelsschule oder ein Maturitätszeugnis;
-Grundlagenkenntnisse in Physik, Chemie, Biologie;
+Abschluss einer 3-jährigen Berufsausbildung mit eidgenössischem
+Fähigkeitszeugnis, Zeugnis einer Fachmittelschule oder einer Handelsschule oder ein Maturitätszeugnis;
+Grundlagenkenntnisse in Physik, Chemie, Biologie oder Naturwissenschaften;
+bestandene Eignungsabklärung, deren entsprechende Teile vom Stiftungsrat der Stiftung HF Gesundheit vorgängig definiert und deren
+Bestimmungen den Studierenden vor Beginn des Anmeldeverfahrens
+mitgeteilt werden;
 
 414.305
-c)
-
 d)
 
-bestandene Eignungsabklärung, welche in vier Schritten erfolgt (Kompetenzen-Portfolio, schriftlicher Eignungstest, Eignungspraktikum,
-Eignungsgespräch), und
-Arztzeugnis (höchstens 6 Monate alt), das die körperliche und psychische Eignung zur Ausübung des Berufs attestiert.
+e)
 
-Für eine Zulassung in den verkürzten Bildungsgang Vollzeit (2 Jahre)
-müssen vom Kandidaten folgende Voraussetzungen kumulativ erfüllt sein:
+ärztliches Zeugnis, das zum Zeitpunkt der Einreichung des Aufnahmegesuchs weniger als 6 Monate alt ist und das die für die Ausübung
+des Berufs erforderliche körperliche und geistige Eignung bescheinigt;
+ein Auszug aus dem schweizerischen Strafregister, der zum Zeitpunkt
+der Einreichung des Aufnahmegesuchs weniger als 6 Monate alt ist.
+
+Für eine Zulassung zur verkürzten Vollzeitausbildung (2 Jahre) ab Beginn
+des 3. Semesters müssen folgende Voraussetzungen kumulativ durch den
+Kandidaten erfüllt werden:
 2
 
 a)
+
 b)
 
 c)
 
-Abschluss einer dreijährigen Berufsausbildung mit eidgenössischem
-Fähigkeitszeugnis Fachfrau-mann Gesundheit FaGe;
-bestandene Eignungsabklärung, welche in vier Schritten erfolgt (Kompetenzen-Portfolio, schriftlicher Eignungstest, Eignungspraktikum,
-Eignungsgespräch), und
-Arztzeugnis (höchstens 6 Monate alt), das die körperliche und psychische Eignung zur Ausübung des Berufs attestiert.
-
-Für die Zulassung von Betriebsanstellungs-Studierenden muss zusätzlich
-ein Arbeitsvertrag für die gesamte Ausbildungsdauer vorliegen.
+d)
 3
 
-4
+Abschluss einer 3-jährigen Berufsausbildung mit eidgenössischem
+Fähigkeitszeugnis Fachfrau Gesundheit bzw. Fachmann Gesundheit
+(FaGe);
+bestandene Eignungsabklärung, deren entsprechende Teile vom Stiftungsrat der Stiftung HF Gesundheit vorgängig definiert und deren
+Bestimmungen den Studierenden vor Beginn des Anmeldeverfahrens
+mitgeteilt werden;
+ärztliches Zeugnis, das zum Zeitpunkt der Einreichung des Aufnahmegesuchs weniger als 6 Monate alt ist und das die für die Ausübung
+des Berufs erforderliche körperliche und geistige Eignung bescheinigt;
+ein Auszug aus dem schweizerischen Strafregister, der zum Zeitpunkt
+der Einreichung des Aufnahmegesuchs weniger als 6 Monate alt ist.
 
-Die kumulativen Anforderungen zur Ausübung des Berufs sind:
+Die kumulativen Anforderungen für die Ausübung des Berufs sind:
 
 a)
 b)
@@ -131,113 +145,88 @@ d)
 
 körperliche und psychische Belastbarkeit;
 manuelles Geschick;
-Einfühlungsvermögen, Kommunikations- und Teamfähigkeit, und
-Selbstständigkeit, Verantwortungsbewusstsein, Zuverlässigkeit.
+Einfühlungsvermögen, Kommunikations- und Teamfähigkeit;
+Selbstständigkeit, Zuverlässigkeit und Verantwortungsbewusstsein.
 
-Vorbehalten bleibt die Zulassung aufgrund einer gleichwertigen Qualifikation (Art. 13 Abs. 2 MiVo-HF).
-5
-
-Art. 5
-1
-
-Ablauf Eignungsabklärung
-
-Die Eignungsabklärung enthält folgende Elemente:
-
-a)
-b)
-
-c)
-
-das Kompetenzen-Portfolio muss vollständig eingereicht werden und
-den Qualitäts-anforderungen genügen;
-im schriftlichen Eignungstest werden Selbst- und Fachkompetenz geprüft, insbesondere die flexible und analytische Denkfähigkeit und die
-Schnelligkeit im Auffassen und Verarbeiten einer Situation;
-im zwei Tage dauernden Eignungspraktikum werden die Handlungsund Sozialkompetenz sowie die Fach- und Methodenkompetenz des
-Kandidaten beurteilt;
-
-3
-
-414.305
-d)
-
-im Eignungsgespräch wird die Selbst-, die Sozial- und die Fachkompetenz sowie die Arbeitsmotivation abgeklärt. Bei einer Wiederholung
-wird das Gespräch von zwei Experten geführt.
-
-Gemäss den internen Weisungen betreffend die Eignungsabklärung und
-die Zulassung zum deutschsprachigen Bildungsgang Pflege HF muss für
-die Fortsetzung des Verfahrens der vorhergehende Schritt bestanden sein.
-2
-
-Aus wichtigen Gründen, insbesondere bei gleichwertiger Vorbildung, können den Kandidaten auf Entscheid der Direktion der Hochschule für Gesundheit der HES-SO Valais/Wallis mit Vormeinung der Aufnahmekommission des deutschsprachigen Bildungsgangs Pflege HF einzelne Teile der
-Eignungsabklärung erlassen werden.
-3
-
-Die Voraussetzungen für eine erfolgreiche Eignungsabklärung werden in
-internen Weisungen betreffend die Eignungsabklärung und die Zulassung
-zum deutschsprachigen Bildungsgang Pflege HF geregelt. Diese Weisungen werden von den Direktionen der Hochschule für Gesundheit Wallis und
-des Berner Bildungszentrums Pflege gemeinsam verabschiedet.
+Kandidaten, die älter als 22 Jahre sind, können einen Antrag stellen, von
+der Zulassungsbedingung eines EFZ oder eines Diploms der Sekundarstufe II für die Gleichwertigkeitsabklärung befreit zu werden. In diesem Fall
+sind die Bestimmungen von Artikel 21 anwendbar.
 4
 
 Art. 6
 
 Übertritte aus anderen Studiengängen der Pflege auf Stufe HF
-oder FH
+oder FH und Wiederzulassungen
 
 Übertritte von Kandidaten aus anderen Bildungs- oder Studiengängen der
-Pflege auf Stufe HF oder FH können erfolgen, sofern freie Studienplätze
-verfügbar sind. Sie finden auf Beginn eines Semesters statt.
+Pflege auf Stufe HF oder FH sind möglich, sofern genügend freie Studienplätze verfügbar sind. Sie finden jeweils auf Beginn eines Semesters statt.
 1
 
-Kandidaten aus anderen Bildungs- oder Studiengängen der Pflege reichen anstelle eines Kompetenzen-Portfolios ein begründetes ÜbertrittsGesuch und sämtliche Qualifikationsunterlagen bezüglich Schule und Praxis aus dem bisherigen Studiengang ein.
-2
-
-Die weiteren Schritte des Verfahrens (schriftlicher Eignungstest, Eignungspraktikum und Eignungsgespräch) werden nur durchgeführt, sofern
-an der persönlichen und beruflichen Eignung des Kandidaten Zweifel bestehen.
 3
 
-Kandidaten, welche die Promotionsbedingungen im deutschsprachigen
-Bildungsgang Pflege HF (höhere Fachschule) gemäss Artikel 25 des vorliegenden Reglements definitiv nicht erfüllt haben oder aus disziplinarischen
-Gründen ausgeschlossen worden sind, können nach einer Frist von 5
-Jahren wieder zugelassen werden, sofern sie die Zulassungsvoraussetzungen gemäss Artikel 4 des vorliegenden Reglements erneut erfüllen.
+414.305
+Kandidaten aus anderen Bildungs- oder Studiengängen der Pflege haben
+ein auf ihr Kompetenzprofil basiertes Übertrittsgesuch sowie sämtliche Unterlagen, die ihre bisher erworbenen theoretischen und praktischen Qualifikationen bescheinigen, einzureichen.
+2
+
+Die weiteren Schritte der Eignungsabklärung werden lediglich dann durchgeführt, wenn noch Zweifel an der persönlichen und beruflichen Qualifikation des Kandidaten bestehen.
+3
+
+Studierende, welche gemäss Artikel 24 des vorliegenden Reglements die
+Bedingungen für die definitive Promotion im Bildungsgang Pflege HF nicht
+erfüllt haben, können nach einer Frist von 3 Jahren erneut zum Bildungsgang zugelassen werden, sofern sie die Voraussetzungen gemäss Artikel 4
+des vorliegenden Reglements erfüllen.
 4
 
-Im Zulassungsentscheid wird gleichzeitig verfügt, ob und wie die im bisherigen Bildungsgang erbrachten Studienleistungen angerechnet werden.
+Studierende, welche gemäss den Bestimmungen von Artikeln 19 Absatz 3
+und 34 Absatz 2 Buchstabe a des vorliegenden Reglements aufgrund von
+Disziplinarmassnahmen von einem Bildungsgang Pflege HF ausgeschlossen worden sind, können unter Einhaltung einer Frist von 5 Jahren wieder
+zum Bildungsgang zugelassen werden, sofern sie die Voraussetzungen gemäss Artikel 4 des vorliegenden Reglements erfüllen.
 5
 
-4
+Kandidaten, welche aufgrund von endgültigem Nichtbestehen von einem
+Bachelor-Studiengang Pflege FH ausgeschlossen worden sind, können unter Einhaltung einer Frist von 3 Jahren zum Bildungsgang Pflege HF zugelassen werden, insofern sie die Voraussetzungen gemäss Artikel 4 des vorliegenden Reglements erfüllen.
+6
 
-414.305
+Im Zulassungsentscheid wird gleichzeitig erwähnt, ob und in welchem
+Umfang die bisherigen Studienleistungen angerechnet werden.
+7
+
 Art. 7
 
 Wiederholungen und Gültigkeit des Zulassungsentscheids
 
-Kompetenzen-Portfolio, Eignungstest, Eignungspraktikum und Eignungsgespräch können bei ungenügender Beurteilung je einmal wiederholt werden.
+Die einzelnen Teile der Eignungsabklärung können je einmal wiederholt
+werden, sollte eine ungenügende Qualifikation attestiert werden.
 1
 
-Wird ein wiederholter Teil erneut als ungenügend beurteilt, ist die Eignungsabklärung als Ganzes definitiv nicht bestanden.
+Wird ein wiederholter Teil erneut als ungenügend beurteilt, so gilt die gesamte Eignungsabklärung als definitiv nicht bestanden.
 2
 
 Kandidaten, welche die Eignungsabklärung nicht bestanden haben, können diese wiederholen, jedoch frühestens nach Ablauf eines Jahres. Dabei
 werden ihnen die im ersten Verfahren bestandenen Teile erlassen, sofern
-diese nicht mehr als zwei Jahre zurückliegen. Im Übrigen gelten auch in der
-zweiten Eignungsabklärung die Absätze 1 und 2 dieses Artikels.
+die entsprechende Erstbeurteilung nicht mehr als 2 Jahre zurückliegt. Im
+Übrigen gelten auch in der zweiten Eignungsabklärung die Absätze 1 und 2
+dieses Artikels.
 3
 
-Bei wiederholtem Nichtbestehen kann die Eignungsabklärung frühestens
-nach fünf Jahren wieder absolviert werden.
 4
 
-Ein positiver Zulassungsentscheid ist in der Regel zwei Jahre gültig. Die
-Direktion entscheidet in Sonderfällen, namentlich bei Krankheit, Unfall, Mutterschaft, Militär-, Zivilschutz und Feuerwehrdienst.
+414.305
+Bei Nichtbestehen des zweiten Eignungsverfahrens kann dieses frühestens nach 3 Jahren wieder absolviert werden.
+4
+
 5
+
+Ein positiver Zulassungsentscheid ist in der Regel 2 Jahre gültig.
 
 Art. 8
 
 Entscheide
 
-Die Direktion der Hochschule für Gesundheit der HES-SO Valais/Wallis
-verfügt auf Antrag des Verantwortlichen der Eignungsabklärung über:
+Auf Vorschlag des Verantwortlichen der Eignungsabklärung verfügen die
+Verantwortlichen des Bildungsgangs im Namen der Stiftung HF Gesundheit
+über:
 1
 
 a)
@@ -246,39 +235,41 @@ c)
 d)
 e)
 
-die Befreiung von einzelnen Elementen der Eignungsabklärung;
-die Zulassung aufgrund einer gleichwertigen Qualifikation;
-den Umfang der Eignungsabklärung gemäss Artikel 6 Absatz 3 des
+die Befreiung von einzelnen Teilen der Eignungsabklärung;
+die Zulassung zum Bildungsgang aufgrund einer als gleichwertig
+angesehen Qualifikation;
+den Umfang der Eignungsabklärung gemäss Artikel 7 Absatz 3 des
 vorliegenden Reglements;
-die Zulassung zum Bildungsgang, und
+die Zulassung zum Bildungsgang;
 die Anrechnung bereits erbrachter Studienleistungen.
 
-Die Direktion der Hochschule für Gesundheit der HES-SO Valais/Wallis eröffnet dem Studierenden den Entscheid per Einschreiben mit Rechtsmittelbelehrung.
+Die Verantwortlichen des Bildungsgangs eröffnen dem Kandidaten den
+Zulassungsentscheid formell samt Rechtsmittelbelehrung im Namen der
+Stiftung HF Gesundheit.
 2
 
-Die Direktion der Hochschule für Gesundheit der HES-SO Valais/Wallis
-kann gegebenenfalls beschliessen, die Anzahl von Anmeldungen aufgrund
-von vor- und bekanntgegebenen Kriterien einzuschränken, namentlich Anzahl der zugesicherten Betriebsanstellungsplätze in anerkannten Betrieben,
-Datum der Einreichung des Dossiers oder Alter des Kandidaten.
+Die Stiftung HF Gesundheit kann, sofern erforderlich, die Anzahl Zulassungen zum Bildungsgang begrenzen, und zwar im Rahmen von vorgängig
+definierten und kommunizierten Kriterien wie bspw. die Frist für die Dossiereinreichung, das Alter des Kandidaten oder die Anzahl verfügbarer Ausbildungsplätze in Gesundheitseinrichtungen, usw.
 3
 
-5
-
-414.305
 3 Ausbildung
 Art. 9
 
 Allgemeines
 
-Die Ausbildung ist ein praxisorientierter Bildungsgang der Tertiärstufe. Sie
-richtet sich nach dem Rahmenlehrplan für den Bildungsgang Pflege HF
-vom 9. November 2016.
+Beim Bildungsgang Pflege HF handelt es sich um eine praxisorientierte
+Berufsbildung auf Tertiärstufe B. Die Ausbildung richtet sich nach dem von
+OdASanté erarbeiteten und vom SBFI genehmigten Rahmenlehrplan für
+den Bildungsgang Pflege HF.
 1
 
-Der Bildungsgang Pflege HF fördert insbesondere die Fähigkeit zur Ausführung von berufsbezogenen praktischen Aufgaben, zur Umsetzung der
-erworbenen Kenntnisse und zu methodischem und vernetztem Denken.
+Der Bildungsgang Pflege HF fördert insbesondere die berufliche Handlungskompetenz als solche, die Fähigkeit, die erworbenen Kenntnisse auch
+umzusetzen, sowie das vernetzte und methodische Denken.
 2
 
+5
+
+414.305
 Art. 10
 
 Dauer der Ausbildung
@@ -287,225 +278,190 @@ Der Bildungsgang Pflege HF umfasst als reguläre Vollzeitausbildung 5'400
 Lernstunden verteilt auf 3 Jahre.
 1
 
-Inhaber eines eidgenössischen Fähigkeitszeugnisses Fachfrau/-mann Gesundheit FaGe können einen verkürzten Bildungsgang von 2 Jahren Vollzeit (3'600 Lernstunden) absolvieren.
+Inhaber eines eidgenössischen Fähigkeitszeugnisses Fachfrau/Fachmann
+Gesundheit (FaGe) haben die Möglichkeit, die verkürzte Vollzeitausbildung
+von 2 Jahren (3'600 Lernstunden) zu absolvieren (Art. 4 Abs. 2).
 2
 
 Art. 11
 
-Unterbruch der Ausbildung
+Beurlaubung
 
-Die Ausbildung kann aus wichtigen Gründen (insbesondere Schwangerschaft, Krankheit, Unfall) und basierend auf einem Arztzeugnis maximal 6
-Monate unterbrochen werden.
+Die Verantwortlichen des Bildungsgangs können durch einen formellen
+Entscheid eine Beurlaubung von maximal 6 Monaten gewähren, insofern
+wichtige Gründe (insbesondere Schwangerschaft, Krankheit oder Unfall)
+sowie ein Arztzeugnis vorliegen. Sonderfälle bleiben vorbehalten.
 1
 
-Wird die Ausbildung nach 6 Monaten nicht wieder aufgenommen, wird der
-Ausbildungsvertrag von der Direktion der Hochschule für Gesundheit der
-HES-SO Valais/Wallis aufgelöst.
+Wird die Ausbildung nicht innert einer Frist von 6 Monaten wieder aufgenommen, so löst die operative Leitung im Namen der Stiftung HF Gesundheit den Ausbildungsvertrag auf.
 2
 
 Art. 12
 
-Ablauf der Ausbildung
+Aufbau der Ausbildung
 
-Die Ausbildung ist in die Lernbereiche Schule und Praxis aufgeteilt. Der
-Lernbereich Schule und der Lernbereich Praxis beanspruchen jeweils
-50 Prozent der Ausbildungszeit. Der Lernbereich Training und Transfer ist
-jeweils mit 10 Prozent in den Lernbereichen Schule und Praxis integriert.
+Die Ausbildung ist in die Lernbereiche "Schule" und "Praxis" aufgeteilt. Auf
+den Lernbereich "Schule" und den Lernbereich "Praxis" entfallen jeweils
+50 Prozent der Ausbildungszeit. Der Bereich "Training und Transfer" macht
+jeweils 10 Prozent der Lernbereiche "Schule" und "Praxis" aus.
 1
 
-Der Lernbereich Schule umfasst 70 Wochen (2'700 Lernstunden). Die
-Theoriewochen sind verteilt auf 3 Semester.
+Der Lernbereich "Schule" umfasst 70 Wochen (2'700 Lernstunden) verteilt
+auf 3 Semester.
 2
 
-Der Lernbereich Praxis umfasst 70 Wochen (2'700 Lernstunden) verteilt
-auf 3 Semester. Dieser Bereich ist in Praktika in Gesundheitsinstitutionen
-gegliedert.
+Der Lernbereich "Praxis" umfasst 70 Wochen (2'700 Lernstunden) verteilt
+auf 3 Semester. Dieser Bereich ist in Praktika gegliedert, die in den Gesundheitseinrichtungen stattfinden.
 3
 
-6
-
-414.305
-Die verkürzte zweijährige Ausbildung verläuft gleich wie die reguläre dreijährige Ausbildung. Die Studierenden werden ins zweite Bildungsjahr integriert und besuchen den gleichen Unterricht wie die Studierenden der regulären dreijährigen Vollzeitausbildung.
+Die verkürzte zweijährige Vollzeitausbildung ist gleich aufgebaut wie die
+reguläre 3-jährige Ausbildung. Die Studierenden werden ins zweite Bildungsjahr integriert und besuchen den gleichen Unterricht wie die Studierenden der regulären 3-jährigen Vollzeitausbildung.
 4
 
 Art. 13
 
-Verantwortung für die Ausbildung
+Ausbildungsverantwortung
 
-Die Gesamtverantwortung für die Ausbildung liegt während der ganzen
-Ausbildungsdauer bei der Hochschule für Gesundheit der HES-SO
-Valais/Wallis.
+Die Gesamtverantwortung für die Ausbildung liegt während deren gesamten Dauer bei der Stiftung HF Gesundheit.
 1
 
-In den Praktika übernimmt der Lernbereich Praxis Mitverantwortung für
-die Ausbildung. Den Verantwortlichen der Praktikumsbetriebe steht die
-fachliche und organisatorische Weisungsbefugnis zu.
+6
+
+414.305
+Im Lernbereich "Praxis" übernehmen die Gesundheitseinrichtungen, in denen die Praktika stattfinden, eine Mitverantwortung. Den Verantwortlichen
+der Praktikumsbetriebe steht die fachliche und organisatorische Weisungsbefugnis zu.
 2
 
 Art. 14
 
-Ausbildungsvertrag
+Ausbildungsverträge und Verträge mit den Ausbildungsbetrieben
 
-Zwischen dem Studierenden und der Hochschule für Gesundheit der
-HES-SO Valais/Wallis, vertreten durch den Verantwortlichen des Bildungsgangs, wird ein Ausbildungsvertrag abgeschlossen.
+Für die gesamte Ausbildungsdauer wird ein Ausbildungsvertrag erstellt.
+Der Vertrag regelt namentlich die Dauer der Ausbildung, die Rechte und
+Pflichten des Studierenden, die Sorgfaltspflicht und die Gesundheitsvorsorge, die Höhe der Entschädigungen, die Ausbildungskosten und die Modalitäten für die Auflösung des Ausbildungsvertrags.
 1
 
-Bei Anstellung des Studierenden durch die Schule regelt der Ausbildungsvertrag die Dauer der Ausbildung, die Rechte und Pflichten des Studierenden, die Sorgfaltspflicht und Gesundheitsvorsorge, die Höhe des Lohns und
-die Sozialversicherungen, die Ausbildungskosten und die Modalitäten für
-die Auflösung des Ausbildungsvertrags.
+Bei Anstellung des Studierenden durch die Schule wird der Ausbildungsvertrag zwischen dem Studierenden und der Stiftung HF Gesundheit, vertreten durch ihre operative Leitung, abgeschlossen.
 2
 
-Bei Anstellung des Studierenden durch die Gesundheitsinstitution regelt
-der Ausbildungsvertrag die Dauer der Ausbildung, die Rechte und Pflichten
-des Studierenden, die Ausbildungskosten und die Modalitäten für die Auflösung des Ausbildungsvertrags.
+Bei Anstellung des Studierenden durch die Gesundheitseinrichtung wird
+der Ausbildungsvertrag zwischen dem Studierenden und der Stiftung HF
+Gesundheit, vertreten durch ihre operative Leitung, sowie mit der den Stu dierenden anstellenden Gesundheitseinrichtung abgeschlossen.
 3
 
 Art. 15
 
-Vereinbarungen mit Praktikumsbetrieben
+Vereinbarungen mit den Praktikumsbetrieben
 
-Das Berner Bildungszentrum Pflege, die Hochschule für Gesundheit der
-HES-SO Valais/Wallis und der Praktikumsbetrieb schliessen eine Rahmenvereinbarung ab.
+Die Stiftung HF Gesundheit, vertreten durch ihre operative Leitung,
+schliesst mit jedem Praktikumsbetrieb eine Rahmenvereinbarung ab.
 1
 
 Die Rahmenvereinbarung regelt die Rechte aber auch die gegenseitigen
-Pflichten der Zusammenarbeit. Sie hält zudem die Modalitäten im Streitfall
-fest.
+Pflichten, die aus dieser Zusammenarbeit hervorgehen. Darin sind zudem
+die Modalitäten im Streitfall festgelegt.
 2
 
-7
-
-414.305
 Art. 16
 
 Anwesenheitspflicht
 
-Der Besuch des Unterrichts ist obligatorisch und die Unterrichtszeiten sind
-verbindlich.
+Die Anwesenheit bei Unterricht und Praktikum ist zwingend. Die Unterrichts- und Arbeitszeiten sind verbindlich.
 1
 
 Art. 17
 
 Absenzen
 
-Die Absenzen dürfen insgesamt höchstens zwölf Arbeitstage pro Semester (Schule und Praxis) betragen d.h. 10 Prozent der jährlichen Ausbildungszeit. Acht Lektionen im Lernbereich Schule entsprechen einem
-Arbeitstag.
+Die genauen Modalitäten betreffend Kurzabsenzen bilden Gegenstand einer Weisung der Stiftung HF Gesundheit und werden vor Beginn jedes Bildungsjahres publiziert.
 1
 
-Das Fernbleiben, Zuspätkommen und vorzeitige Verlassen des Unterrichts oder des Praktikumseinsatzes gelten als Absenz. Auch entschuldigte
-oder bewilligte Absenzen gelten als Absenzen und werden dementsprechend verbucht.
-2
+7
 
-3
-
-Es gibt drei unterschiedliche Arten von entschuldigter Absenz:
-
-a)
-
-b)
-
-c)
-
-vorhersehbare Absenzen: Mindestens 14 Tage vor Beginn der Absenz
-muss bei der Leiterin des Bildungsgangs ein ordnungsgemäss begründetes Gesuch eingereicht werden;
-unvorhersehbare Absenzen: Die Absenz muss telefonisch oder per EMail der Leiterin des Bildungsgangs, dem administrativen Verantwortlichen der Studierenden und dem Verantwortlichen des Praktikumsbetriebs gemeldet werden;
-andere entschuldigte Absenzen: Bei Militär-, Zivil- oder Feuerwehrdienst werden die Absenzen nicht als solche verbucht, ausser die
-Absenz dauert mehrt als drei Wochen; im 6. Semester ist es nicht erlaubt, die erwähnten Funktionen wahrzunehmen; eine Absenz wegen
-Mutterschaft führt in der Regel zu einer Verlängerung der Ausbildung.
-
-Bei Überschreitung der zulässigen Anzahl Absenzen muss das laufende
-Semester (Schule oder Praxis) wiederholt werden. Aus wichtigen Gründen
-kann aufgrund eines schriftlichen Gesuchs des Studierenden davon abgewichen werden.
-4
-
+414.305
 Art. 18
 
 Unentschuldigte oder nicht bewilligte Absenzen
 
 Eine ordnungsgemäss begründete Beurlaubung von kurzer Dauer kann
-im Ausnahmefall vom Verantwortlichen des Bildungsgangs bewilligt werden.
-Bei einer Absenz von mehr als zwei Tagen wegen gesundheitlichen Problemen muss der Studierende ein Arztzeugnis vorweisen.
+im Ausnahmefall vom Bildungsgangleiter bewilligt werden. Bei einer Absenz
+von mehr als 3 Tagen aufgrund gesundheitlicher Probleme muss der Studierende ein Arztzeugnis vorweisen.
 1
 
-8
-
-414.305
-Unentschuldigte oder von der Direktion der Hochschule für Gesundheit
-der HES-SO Valais/Wallis nicht bewilligte Absenzen können Disziplinarmassnahmen gemäss Artikel 19 Absatz 3 des vorliegenden Reglements
-nach sich ziehen.
+Unentschuldigte oder nicht bewilligte Absenzen können Disziplinarmassnahmen gemäss Artikel 19 Absatz 3 des vorliegenden Reglements nach
+sich ziehen.
 2
 
-Die Hochschule für Gesundheit der HES-SO Valais/Wallis bzw. der Praktikumsbetrieb regeln in Weisungen das Verfahren sowie die Bewilligungsund Entschuldigungsgründe.
+Die Stiftung HF Gesundheit regelt in Weisungen die maximale Anzahl der
+erlaubten Absenzen im 6. Semester im Sinne von Artikel 17.
 3
 
 Art. 19
 
-Disziplin - Massnahmen
+Disziplin und Massnahmen
 
-Die Kandidaten haben die Regeln der Hochschule für Gesundheit der
-HES-SO Valais/Wallis einzuhalten und Anordnungen der Direktion, der
-Lehrpersonen und des Verantwortlichen des Bildungsgangs zu befolgen.
+Die Studierenden haben die Regeln der Stiftung HF Gesundheit und gegebenenfalls jene der Partnerschulen und der Praktikumsbetriebe einzuhalten.
 1
 
 Bei leichten Disziplinarverstössen oder Störungen des Schulbetriebs kann
-die Bildungsgangsleitung auf Antrag der zuständigen Lehrperson nach vorgängigem Gespräch mit dem Studierenden eine schriftliche Verwarnung erteilen.
+die operative Leitung der Stiftung HF Gesundheit auf Antrag des Leiters Bildungsgang und nach vorgängigem Gespräch mit dem Studierenden eine
+schriftliche Verwarnung erteilen.
 2
 
-Die Direktion der Hochschule für Gesundheit der HES-SO Valais/Wallis
-kann Studierenden, auf Antrag des Verantwortlichen des Bildungsgangs,
-eine schriftliche Verwarnung erteilen, den Ausschluss aus dem Bildungsgang androhen oder sie vom Bildungsgang ausschliessen und den Ausbildungsvertrag auflösen, bei:
+In folgenden Fällen kann die operative Leitung der Stiftung HF Gesundheit
+auf Antrag des Leiters Bildungsgang eine schriftliche Verwarnung erteilen,
+den Ausschluss vom Bildungsgang androhen oder verfügen oder den Ausbildungsvertrag auflösen:
 3
 
 a)
 b)
 
-wiederholten oder schweren Disziplinarverstössen oder Störungen
+bei schweren oder wiederholten Disziplinarverstössen bzw. Störungen
 des Schulbetriebs, oder
-schwerwiegenden und mit der Ausübung des angestrebten Berufs unvereinbaren Verfehlungen.
+bei mit der Ausübung des angestrebten Berufs unvereinbaren schwerwiegenden Verfehlungen.
 
 Die Massnahmen gemäss Absatz 3 des vorliegenden Artikels sind den
-Betroffenen schriftlich mit Rechtsmittelbelehrung zu eröffnen. Vorgängig ist
-ihnen das rechtliche Gehör zu gewähren.
+betroffenen Personen schriftlich samt Rechtsmittelbelehrung mitzuteilen.
+Vorgängig ist ihnen das rechtliche Gehör zu gewähren.
 4
 
-Die Hochschule für Gesundheit der HES-SO Valais/Wallis informiert den
-Praktikumsbetrieb über ergriffene Disziplinarmassnahmen.
+Die operative Leitung der Stiftung HF Gesundheit informiert den Praktikumsbetrieb über die verfügten Disziplinarmassnahmen.
 5
 
-9
+8
 
 414.305
 4 Finanzierungsbestimmungen
 Art. 20
 
-Anmeldegebühr
+Einschreibegebühr
 
-Für jede Neueröffnung eines Bewerbungsdossiers für den deutschsprachigen Bildungsgang Pflege HF am Standort Visp muss eine Anmeldegebühr
-bezahlt werden.
+Die Einschreibegebühr ist bei jeder Neuanmeldung zum Bildungsgang
+Pflege HF fällig.
 1
 
 2
 
-Diese Gebühr beträgt 150 Franken pro Zulassungsverfahren.
+Die Einschreibegebühr beträgt 150 Franken pro Anmeldeverfahren.
 
 3
 
 Dieser Betrag wird nicht zurückerstattet.
 
-Das Nichtbezahlen der Anmeldegebühr innerhalb der eingeräumten Frist
-führt zur Ungültigkeit der Anmeldung des Kandidaten.
+Wird die Einschreibegebühr nicht fristgerecht bezahlt, so gilt die Anmeldung des Kandidaten als ungültig.
 4
 
 Art. 21
 
-Gebühr für eine Abweichung der Zulassungsvoraussetzungen
+Gebühr für die Befreiung von bestimmten Zulassungsbedingungen
 
-Von Kandidaten über 22 Jahre, die hinsichtlich einer Abklärung der Gleichwertigkeit um eine Abweichung der Anforderung eines EFZ oder eines Diploms der Sekundarstufe II ersuchen, kann eine zusätzliche Gebühr verlangt werden.
+Von Kandidaten, die älter als 22 Jahre sind und eine Befreiung vom Erfordernis eines EFZ oder eines Diploms der Sekundarstufe II im Sinne von Artikel 4 Absatz 4 zwecks Gleichwertigkeitsabklärung beantragen, kann eine
+zusätzliche Gebühr erhoben werden.
 1
 
 2
 
-Diese Gebührt beträgt 300 Franken.
+Die Gebühr beträgt 300 Franken.
 
 3
 
@@ -513,7 +469,7 @@ Dieser Betrag wird nicht zurückerstattet.
 
 Art. 22
 
-Studiengebühr
+Reguläre Studiengebühr
 
 Die Studiengebühr beträgt 1’500 Franken pro Jahr, zahlbar in zwei Tranchen von 750 Franken pro Semester.
 1
@@ -522,38 +478,39 @@ Die Studiengebühr beträgt 1’500 Franken pro Jahr, zahlbar in zwei Tranchen v
 
 Die Studiengebühr wird nicht zurückerstattet.
 
-Das Nichtbezahlen der Studiengebühr innert 45 Tagen nach Beginn des
-Studienjahres führt zur definitiven Unterbrechung der Ausbildung.
+Wird die Studiengebühr nicht innert 45 Tagen nach Semesterbeginn bezahlt, so führt dies zur definitiven Unterbrechung der Ausbildung.
 3
 
-Studierende, die wegen Nichtbezahlens definitiv ausgeschlossen wurden,
-müssen bei einem neuen Zulassungsgesuch zuerst ihre Schuld begleichen.
+Studierende, die wegen Nichtbezahlens der Studiengebühr definitiv ausgeschlossen wurden, müssen bei einem neuen Zulassungsgesuch zuerst den ausstehenden Betrag begleichen.
 4
 
+Studierende, welche von einem Bildungsgang HF aus disziplinarischen
+Gründen gemäss den Bestimmungen von Artikel 19 Absatz 3 und Artikel
+34 Absatz 1 sowie Artikel 22 Absatz 4 des vorliegenden Reglementes ausgeschlossen worden sind, können innert einer Frist von 5 Jahren wieder zugelassen werden, wenn sie die in Artikel 4 des vorliegenden Reglementes
+festgelegten Bedingungen erneut erfüllen.
+5
+
+9
+
+414.305
 Art. 23
 
-Beiträge an den Studienkosten
+Zusätzliche Studienkosten
 
-Der Beitrag zur Deckung gewisser Studienkosten beläuft sich auf 550
-Franken pro Jahr. Dieser Beitrag setzt sich wie folgt zusammen:
+Der zusätzliche Betrag zur Deckung bestimmter Studienkosten beläuft
+sich auf 550 Franken pro Jahr. Er umfasst die folgenden Ausgaben:
 1
 
 a)
-
-10
-
-Schulgeld von 400 Franken: schulische Dokumentation (namentlich
-Fotokopien), und
-
-414.305
 b)
 
-übrige Leistungen von 150 Franken: Studienreisen, berufliche Visiten,
-kulturelle Tätigkeiten, finanzielle Beteiligung an die Organisation und
-Überwachung der Praktika, finanzielle Beteiligung am IT-Support, Beiträge an die Studierendenverbände, diverse finanzielle Beteiligungen
-insbesondere an die mit der Gesundheit der Studierenden im Zusammenhang stehenden Ausgaben.
+Kurskosten in der Höhe von 400 Franken für Vorlesungsunterlagen
+(insbesondere Fotokopien), und
+übrige Leistungen von 150 Franken, darunter unter anderem Beiträge
+für die Organisation und Betreuung der Praktika sowie für Studienreisen, Fachbesuche und kulturelle Aktivitäten.
 
-Die Beiträge für die vom Bildungsgang erbrachten Leistungen müssen innert 45 Tagen nach Beginn des Studienjahres bezahlt werden.
+Der einmalig zu entrichtende Jahresbeitrag zur Deckung der zusätzlichen
+Studienkosten ist innert 45 Tagen nach Beginn des Bildungsjahres zu entrichten.
 2
 
 5 Promotions- und Qualifikationsverfahren
@@ -564,99 +521,108 @@ Grundsatz
 
 Die Beurteilung der Qualifikation des Studierenden erstreckt sich über die
 gesamte Ausbildungsdauer. Sie orientiert sich an den Anforderungen des
-Rahmenlehrplans HF Pflege und des Lehrplans HF Pflege. Die Bildungsgangleitung informiert die Studierenden rechtzeitig über die Modalitäten.
+Rahmenlehrplans HF Pflege und jenen des Bildungsprogramms HF Pflege.
+Die Studierenden werden vor Beginn des Bildungsjahres formell über die
+Anwendungsmodalitäten informiert.
 1
-
-2
-
-Die Kompetenzen-Nachweise sind kumulativ und promotionswirksam.
 
 Art. 25
 
-Bewertung - Beurteilungsinstrumente
+Evaluation und Bewertungsinstrumente
 
-Die Kompetenzen-Nachweise werden als erreicht beurteilt, wenn 60 Prozent der möglichen Kriterien oder Punkte erreicht sind.
+Die Kompetenznachweise sind promotionswirksam und kumulativ zu erbringen.
 1
 
+Ein Kompetenznachweis gilt als erfüllt, wenn 60 Prozent aller Kriterien
+bzw. der Gesamtpunktzahl erreicht worden sind.
 2
 
-Als Raster für die Beurteilung gilt folgende Bewertung in Prozent:
+Gemäss dem Rahmenlehrplan ist folgendes Beurteilungsschema anwendbar:
+3
 
-A hervorragend 92 - 100 Prozent
-B sehr gut 84 - 91 Prozent
-C gut 76 - 83 Prozent
-D befriedigend 68 - 75 Prozent
-E ausreichend 60 - 67 Prozent
-F nicht bestanden unter 60 Prozent
+A
+B
+C
+D
+10
 
-11
+hervorragend
+sehr gut
+gut
+befriedigend
+
+92 - 100 Prozent
+84 - 91 Prozent
+76 - 83 Prozent
+68 - 75 Prozent
 
 414.305
+E
+F
+
+genügend
+nicht bestanden
+
 Art. 26
 
-Auflösung Ausbildungsvertrag
+60 - 67 Prozent
+unter 60 Prozent
 
-Der Ausbildungsvertrag wird aufgelöst, wenn zweimal in Folge ein Praktikum mangels Berufseignung vorzeitig abgebrochen wird.
+Auflösung des Ausbildungsvertrags
+
+Der Ausbildungsvertrag wird aufgelöst, wenn ein Praktikum zweimal hintereinander wegen Nichteignung für den betreffenden Beruf abgebrochen
+wird.
 1
 
-Der Abbruch des Praktikums muss von den Berufsbildungsverantwortlichen im Lernbereich Praxis schriftlich begründet werden.
+Die Verantwortlichen im Lernbereich "Praxis" begründen den Praktikumsabbruch schriftlich.
 2
+
+Wenn der Studierende im Sinne von Artikel 34 des vorliegenden Reglements vom Bildungsgang ausgeschlossen wird, wird der Ausbildungsvertrag automatisch aufgelöst.
+3
 
 5.2 Promotionen im Verlauf der Ausbildung
 Art. 27
 
 Voraussetzungen
 
-Grundlage der Promotionen der Studierenden bilden die KompetenzenNachweise im Lernbereich Schule und im Lernbereich Praxis. Diese Nachweise richten sich nach Anhang 1, der ein vollständiger Teil dieses Reglements ist.
+Die Promotion der Studierenden erfolgt auf der Grundlage der Kompetenznachweise in den Lernbereichen "Schule" und "Praxis". Die Nachweise
+richten sich nach Anhang 1, der integraler Bestandteil des vorliegenden Reglements ist.
 1
 
-Der Kompetenzen-Nachweis Praxis wird von den Berufsbildungsverantwortlichen im Lernbereich Praxis durchgeführt und muss mindestens mit
-ausreichend (E) beurteilt sein. Der Kompetenzen-Nachweis Praxis kann
-frühestens 4 Wochen vor Semesterende bei der Schule eingereicht werden.
+Der Kompetenznachweis "Praxis" wird von den Verantwortlichen des Bildungsgangs durchgeführt und muss mindestens die Note E (genügend)
+aufweisen. Der Kompetenznachweis "Praxis" kann frühestens vier Wochen
+vor Semesterende bei der Schule eingereicht werden.
 2
-
-Im Übrigen setzt jede Promotion ins nächste Semester die Einhaltung von
-Artikel 17 dieses Reglements voraus.
-3
 
 Art. 28
 
 Wiederholungsmöglichkeiten
 
-Erfüllt der Studierende die Bedingungen im Lernbereich "Schule" nicht,
-muss das Semester im Lernbereich "Schule" wiederholt werden.
+Erfüllt der Studierende die Voraussetzungen im Lernbereich "Schule"
+nicht, so muss das Semester im Lernbereich "Schule" wiederholt werden.
 1
 
-Während des Bildungsgangs kann nur einmal ein Semester im Lernbereich "Schule" wiederholt werden.
+Während des gesamten Bildungsgangs darf ein Semester im Lernbereich
+"Schule" nur einmal wiederholt werden.
 2
 
-Erfüllt der Studierende die Bedingungen im Lernbereich Praxis nicht,
-muss das Semester im Lernbereich Praxis wiederholt werden.
+Erfüllt der Studierende die Voraussetzungen im Lernbereich "Praxis" nicht,
+so muss das Semester in diesem Lernbereich wiederholt werden.
 3
 
-Während des Bildungsgangs kann nur einmal ein Semester im Lernbereich "Praxis" wiederholt werden. Vorbehalten bleibt das abschliessende
-Qualifikationsverfahren gemäss den Artikeln 29 bis 33.
+Während des gesamten Bildungsgangs darf ein Semester im Lernbereich
+"Praxis" nur einmal wiederholt werden. Vorbehalten bleibt das abschliessende Qualifikationsverfahren gemäss den Artikeln 29 bis 33.
 4
 
-Der Arbeitsvertrag der Betriebsanstellungs-Studierenden verlängert sich
-entsprechend der Verlängerung des Ausbildungsvertrags mit der Hochschule für Gesundheit der HES-SO Valais/Wallis.
-5
-
-12
+11
 
 414.305
-Erfüllt der Studierende die Bedingungen für einen erfolgreichen Abschluss
-definitiv nicht, wird der Arbeitsvertrag auf das Ende des laufenden Monats
-aufgelöst.
-6
-
 5.3 Abschliessendes Qualifikationsverfahren
 Art. 29
 
-Teile des abschliessenden Qualifikationsverfahrens
+Bestandteile des abschliessenden Qualifikationsverfahrens
 
-Das Qualifikationsverfahren wird im 6. Semester durchgeführt und besteht
-aus drei Teilen:
+Das abschliessende Qualifikationsverfahren wird im 6. Semester durchgeführt und besteht aus drei Teilen:
 1
 
 a)
@@ -664,165 +630,195 @@ a)
 b)
 c)
 
-einer praxisorientierten Diplomarbeit, die eine vertiefte Auseinandersetzung mit einer Thematik aus dem Arbeitsfeld zeigt. Die Anforderungen an die Diplomarbeit sind in einem Leitfaden beschrieben, welcher
-den Studierenden vor der Erarbeitung abgegeben wird;
-einem Prüfungsgespräch, das die Reflexion einer komplexen beruflichen Situation beinhaltet;
-der Praktikumsqualifikation des 6. Semesters, die dem Nachweis der
-Kompetenzen, welche für das fachkundige berufliche Handeln in realen Situationen wichtig sind, dient.
+eine praxisorientierte Diplomarbeit, die eine Thematik aus dem
+Arbeitsfeld vertieft behandelt und deren Anforderungen in Weisungen
+definiert sind, welche den Studierenden vorgängig abgegeben werden;
+ein Prüfungsgespräch, bei dem eine bestimmte komplexe berufliche
+Situation reflektiert wird;
+die Praktikumsqualifikation des 6. Semesters, welche die korrekte Anwendung der Fähigkeiten in Bezug auf reale praktische Situationen
+zeigt.
 
-Das Qualifikationsverfahren gilt als bestanden, wenn jeder der drei Teile
-mittels des Rasters aus Artikel 25 des vorliegenden Reglements positiv bewertet wurde.
+Das Qualifikationsverfahren gilt als bestanden, wenn jeder der drei vorgenannten Teile gemäss des in Artikel 25 aufgeführten Bewertungsschemas
+mit mindestens "genügend" bewertet worden ist.
 2
 
 Art. 30
 
 Wiederholungsmöglichkeiten
 
-Nicht erreichte Teile des Qualifikationsverfahrens können nach folgenden
-Modalitäten wiederholt werden:
+Nicht bestandene Teile des Qualifikationsverfahrens können gemäss folgenden Modalitäten wiederholt werden:
 1
 
 a)
 b)
 c)
 
-die Diplomarbeit kann einmal verbessert werden ohne Verlängerung
-der Ausbildungszeit;
-das Prüfungsgespräch kann einmal wiederholt werden ohne Verlängerung der Ausbildungszeit;
+die Diplomarbeit kann einmal wiederholt werden, ohne dass dadurch
+die Ausbildungszeit verlängert wird;
+das Prüfungsgespräch kann einmal wiederholt werden, ohne dass dadurch die Ausbildungszeit verlängert wird;
 die Praktikumsqualifikation kann gemäss Rahmenlehrplan frühestens
-6 Monate und spätestens 2 Jahre nach der ersten Durchführung einmal wiederholt werden.
+6 Monate und spätestens 2 Jahre nach der ersten Durchführung wiederholt werden.
 
-Der Verantwortliche des Bildungsgangs legt nach Rücksprache mit den
-Beteiligten den Zeitpunkt der Wiederholung fest. Bei Uneinigkeit entscheidet die Direktion der Hochschule für Gesundheit der HES-SO Valais/Wallis.
+Die Bildungsgangleiter der Stiftung HF Gesundheit legen nach Absprache
+mit den Beteiligten und in Koordination mit der operativen Leitung den Zeitpunkt der Wiederholung fest.
 2
 
-13
-
-414.305
-Der Arbeitsvertrag der Betriebsanstellungs-Studierenden verlängert sich
-entsprechend der Verlängerung des Ausbildungsvertrags mit der Hochschule für Gesundheit der HES-SO Valais/Wallis.
+Der Arbeitsvertrag der von den Gesundheitseinrichtungen angestellten
+Studierenden wird analog zum Ausbildungsvertrag mit der Stiftung HF Gesundheit verlängert.
 3
 
-Wird der zu wiederholende Teil des Qualifikationsverfahrens erneut als
-nicht bestanden bewertet, ist das Qualifikationsverfahren definitiv nicht bestanden. Der Vertrag wird folglich auf das Ende des Monats aufgelöst.
+Wird der zu wiederholende Teil erneut als ungenügend eingestuft, so gilt
+das Qualifikationsverfahren als definitiv nicht bestanden. Der Ausbildungsvertrag im Sinne von Artikel 14 wird folglich auf Monatsende aufgelöst.
 4
 
+12
+
+414.305
 Art. 31
 
 Prüfungsexperten
 
 Die Beurteilungen der drei Teile des Qualifikationsverfahrens werden von
-je zwei Fachpersonen durchgeführt. Die Bewertungen erfolgen im Einvernehmen und die Entscheide werden protokolliert.
+je zwei Prüfungsexperten durchgeführt. Die Bewertungen erfolgen im Einvernehmen und die Entscheide werden entsprechend protokolliert.
 1
 
-Das Prüfungsgespräch wird gemeinsam von den Prüfungsexperten der
-Schule und des Praktikumsbetriebs durchgeführt.
+Das Prüfungsgespräch wird gemeinsam von einem Experten aus der
+Schule und einem aus dem Praktikumsbetrieb geführt.
 2
 
-Die Bewertung der Diplomarbeit wird von Lehrpersonen des Lernbereichs
-Schule durchgeführt.
+Die Diplomarbeit wird von Lehrpersonen des Lernbereichs "Schule" bewertet.
 3
 
-Die Beurteilung der Praktikumsqualifikation wird von zwei Experten der
-Gesundheitsinstitution vorgenommen, die das Praktikum angeboten hat.
+Die Beurteilung der Praktikumsqualifikation erfolgt durch zwei Experten
+der Gesundheitseinrichtung, bei der das Praktikum absolviert wurde.
 4
 
-Die Experten werden gemäss den geltenden Regeln der HES-SO
-Valais/Wallis entlöhnt.
+Die Prüfungsexperten werden gemäss den von der Stiftung Gesundheit
+HF aufgestellten Regeln entschädigt.
 5
 
 Art. 32
+1
 
 Voraussetzungen zur Diplomerteilung
 
-Das Diplom wird erteilt, wenn die nachfolgenden Bedingungen kumulativ
-erfüllt sind:
-1
+Das Diplom erhält, wer die nachfolgenden Bedingungen kumulativ erfüllt:
 
 a)
 b)
 
-Jeder der drei Teile des Qualifikationsverfahrens muss mit mindestens "ausreichend“ beurteilt sein, und
-die Anzahl Absenzen im 6. Semester wurde gemäss Artikel 17 des
-vorliegenden Reglements nicht überschritten.
+jeder der drei Teile des Qualifikationsverfahrens muss mit mindestens
+"genügend“ bewertet worden sein, und
+die Anzahl der Absenzen im 6. Semester gemäss der in Artikel 18 Absatz 3 des vorliegenden Reglements genannten Weisung wurde nicht
+überschritten.
 
 Art. 33
 
 Diplomtitel
 
-Das Diplom trägt den eidgenössisch anerkannten Titel "dipl. Pflegefachfrau HF" bzw. "dipl. Pflegefachmann HF".
+Das bestandene Diplom berechtigt zum Tragen des eidgenössisch anerkannten Titels "diplomierte Pflegefachfrau HF / diplomierter Pflegefachmann HF".
 1
 
-14
-
-414.305
-Das Diplom wird gemeinsam von der Direktion der Hochschule für Ge sundheit der HES-SO Valais/Wallis, der Direktion des Berner Bildungszentrums Pflege und dem für die Bildung zuständigen Departement unterschrieben. Es wird bei den zuständigen Instanzen, d.h. dem schweizerischen Roten Kreuz, das im Auftrag des Staatssekretariats für Bildung, Forschung und Innovation wirkt, registriert.
+Das Diplom wird gemeinsam vom Chef des für die Bildung zuständigen
+Departements sowie dem Präsidenten der Stiftung HF Gesundheit unterzeichnet. Es wird bei den zuständigen Instanzen registriert, namentlich dem
+Schweizerischen Roten Kreuz (SRK), das im Auftrag des SBFI agiert.
 2
 
-5.4 Ausschlüsse
+13
+
+414.305
+5.4 Ausschluss
 Art. 34
 
-Ausschlüsse
+Ausschluss
 
-Aus dem Bildungsgang ausgeschlossen wird ein Studierender, der ohne
+Aus dem Bildungsgang ausgeschlossen werden Studierende, die ohne
 wichtigen Grund:
 1
 
 a)
 b)
 c)
-d)
 
-e)
+nicht zu den Kompetenzevaluationen oder zum Prüfungsgespräch
+des Qualifikationsverfahrens erscheinen;
+den Kompetenznachweis nicht oder unvollständig erbringen;
+die Diplomarbeit zu spät einreichen.
 
-nicht zur Beurteilung der Kompetenzen oder zum Prüfungsgespräch
-im Qualifikationsverfahren erscheint;
-den Kompetenzen-Nachweis nicht oder unvollständig abgibt;
-die Diplomarbeit zu spät einreicht;
-ein unangemessenes Verhalten an den Tag legt, insbesondere unerlaubte Hilfsmittel verwendet, bereitstellt oder vermittelt oder fremde
-Werke oder Teile von Handbüchern ohne geeignete Quellenangabe
-verwendet;
-den Kompetenzen-Nachweis nicht erbracht bzw. die Semesterpromotion nicht mehr als einmal wiederholt hat.
+Aus dem Bildungsgang ausgeschlossen werden ebenfalls Studierende,
+die:
+2
+
+a)
+b)
+c)
+
+ein unangemessenes Verhalten gemäss Artikel 19 Absatz 3 an den
+Tag legen;
+Betrug oder Plagiat im Sinne von Artikel 35 begehen;
+definitiv nicht bestanden haben.
+
+Art. 35
+
+Betrug und Plagiat
+
+Jegliche Form von Betrug bei Arbeiten oder Prüfungen, einschliesslich
+Plagiat sowie Plagiats- bzw. Betrugsversuche, hat das Nichtbestehen der
+entsprechenden Examen oder Module oder sogar den Ausschluss vom Bildungsgang zur Folge.
+1
+
+Die Verwendung falscher Titel oder Zeugnisse führt zur Aufhebung früherer Entscheide und zum endgültigen Ausschluss vom Bildungsgang.
+2
 
 6 Rechtsmittel
-Art. 35
+Art. 36
 
 Entscheide
 
-Promotionsentscheide, Entscheide zur Auflösung des Ausbildungsvertrags
-und Entscheide des abschliessenden Qualifikationsverfahrens werden von
-der Direktion auf Antrag der Bildungsgangleitung verfügt und dem Studierenden per Einschreiben mit Rechtsmittelbelehrung eröffnet.
+Promotionsentscheide, Entscheide bezüglich Ausschluss und Auflösung
+des Ausbildungsvertrags sowie Entscheide, die das abschliessende Qualifikationsverfahren betreffen, werden von der operativen Leitung der Stiftung
+HF Gesundheit auf Antrag des Bildungsgangleiters verfügt und den Studierenden formell samt Rechtsmittelbelehrung eröffnet.
 1
 
-Art. 36
+14
+
+414.305
+Art. 37
 
 Verfahren
 
 Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
 1
 
-15
-
-414.305
-Die Studierenden können innerhalb von 30 Tagen nach Zustellung bei der
-Direktion der Hochschule für Gesundheit der HES-SO Valais/Wallis Einsprache erheben.
+Die Studierenden können innerhalb von 30 Tagen nach Kenntnisnahme
+des Entscheids bei der operativen Leitung der Stiftung HF Gesundheit Einsprache erheben.
 2
 
-Gegen die Entscheide der Hochschule für Gesundheit der HES-SO
-Valais/Wallis kann innert 30 Tagen nach deren Bekanntgabe beim Staatsrat
-Beschwerde erhoben werden.
+Gegen den Einspracheentscheid der operativen Leitung der Stiftung HF
+Gesundheit kann innert 30 Tagen nach Kenntnisnahme beim Staatsrat Beschwerde erhoben werden.
 3
 
-16
+7 Übergangsbestimmungen
+Art. 38
+
+Übergangsbestimmungen
+
+Studierende, die 2019/2020 oder früher den deutschsprachigen Bildungsgang HF Pflege in Visp begonnen haben, unterstehen weiterhin dem Studienreglement betreffend den deutschsprachigen Bildungsgang Pflege HF
+(höhere Fachschule) vom 13. März 2019.
+1
+
+15
 
 414.305
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-13.03.2019
+12.05.2021
+
+16
 
 Inkrafttreten
-01.09.2018
+01.09.2020
 
 Element
 Erlass
@@ -831,9 +827,7 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-025
-
-17
+RO/AGS 2021-067
 
 414.305
 
@@ -841,30 +835,47 @@ RO/AGS 2019-025
 Element
 Erlass
 
-18
-
 Beschluss
-13.03.2019
+12.05.2021
 
 Inkrafttreten
-01.09.2018
+01.09.2020
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2019-025
+RO/AGS 2021-067
+
+17
 
 414.305-A1
 
-Anhang 1 zu Artikel 27
-(Stand 13.03.2019)
+Anhang 1 zu Artikel 27 Absatz 1 des
+Studienreglements betreffend den
+Bildungsgang Pflege HF (höhere Fachschule)
+(Stand 01.09.2020)
 
-Kompetenzen-Nachweise und Promotionen HF Pflege
-Regulärer Bildungsgang (Vollzeit)
+Art. A1-1 Kompetenzen-Nachweise und Promotionen HF Pflege
+- Regulärer Bildungsgang (Vollzeit)
 1. Bildungsjahr
 Schriftlicher
 KompetenzenNachweis
+
+Mündlicher
+Kompetenzen-Nachweis
+
+OSCE (Objective
+structured
+clinical examination)
+Kompetenzen-Nachweis
+
+2
+
+1
+
+1
+
 1. Semester
 Lernbereich
 Schule
@@ -872,24 +883,12 @@ Schule
 Lernbereich
 Praxis
 
-2
-
-Mündlicher
-OSCE (Objective
-Kompetenzen- structured
-Nachweis
-clinical examination)
-KompetenzenNachweis
-1
-1
-
 Praktikumsqualifikation
 
 1
 
 2. Bildungsjahr
-Schriftlicher
-KompetenzenNachweis
+
 3. Semester
 Lernbereich
 Schule
@@ -897,15 +896,20 @@ Schule
 Lernbereich
 Praxis
 
-2
+Schriftlicher
+KompetenzenNachweis
 
 Mündlicher
-OSCE (Objective
-Kompetenzen- structured
-Nachweis
-clinical examination)
-KompetenzenNachweis
+Kompetenzen-Nachweis
+
+2
+
 1
+
+OSCE (Objective
+structured
+clinical examination)
+Kompetenzen-Nachweis
 
 Praktikumsqualifikation
 
@@ -924,92 +928,96 @@ Lernbereich
 Praxis
 
 Schriftlicher
-Mündlicher
-OSCE (ObjecKompetenzen- Kompetenzen- tive structured
-Nachweis
-Nachweis
-clinical examination)
 KompetenzenNachweis
+
+Mündlicher
+Kompetenzen-Nachweis
+
+OSCE (Objective
+structured
+clinical examination)
+Kompetenzen-Nachweis
+
 2
-1
+
 1
 
-Kompetenznachweis PraktikumsInternational
-qualifikation
-Sozial-kulturelle
-Kompetenz /
+1
+
+Kompetenznachweis International
+Sozialkulturelle
+Kompetenz
+/
 Portfolio
 1
 
+Praktikumsqualifikation
+
 1
 
-Um von einem Semester in das nächste promoviert zu werden, muss der
-Studierende die folgenden Bedingungen erfüllen:
+Um von einem Semester in das nächste promoviert zu werden, muss der Studierende die folgenden Bedingungen erfüllen:
+Promotionen
 1. Semester
+
+2. Semester
+
+3. Semester
+
+4. Semester
+
+5. Semester
+
+6. Semester
+
 Der Durchschnitt der
 vier KNW
-muss mit E
+muss mit "E"
 beurteilt sein
 (mind. 60%)
+
+Die Praktikumsqualifikation /
+Kompetenzen-Nachweis muss
+mit "E" beurteilt sein
+(mind.
+60%)
+
+Der Durchschnitt der
+drei KNW
+muss mit
+"E" beurteilt
+sein (mind.
+60%)
+
+Die Praktikumsqualifikation /
+Kompetenzen-Nachweis muss
+mit "E" beurteilt sein
+(mind. 60%)
+
+Der Durchschnitt der
+fünf KNW
+muss mit
+"E" beurteilt
+sein (mind.
+60%)
+
+Die Praktikumsqualifikation / Kompetenzen-Nachweis muss mit
+"E" beurteilt
+sein (mind.
+60%)
 
 Es dürfen
 nicht mehr
 als 2 KNW
-als nicht
-bestanden
-beurteilt sein
+als nicht bestanden beurteilt sein
 
 2
 
-2. Semester
-Die Praktikumsqualifikation /
-KompetenzenNachweis
-muss mit E
-beurteilt
-sein (mind.
-60%)
-
-Promotionen
-3. Semester
-4. Semester
-Der DurchDie Praktischnitt der
-kumsqualifidrei KNW
-kation /
-muss mit E
-Kompetenbeurteilt
-zensein (mind.
-Nachweis
-60%)
-muss mit E
-beurteilt
-sein (mind.
-60%)
 Es dürfen
 nicht mehr
 als 1 KNW
-als nicht
-bestanden
-beurteilt
-sein
-
-5. Semester
-Der Durchschnitt der
-fünf KNW
-muss mit E
-beurteilt
-sein (mind.
-60%)
+als nicht bestanden beurteilt sein
 
 Es dürfen
 nicht mehr
 als 2 KNW
-als nicht
-bestanden
-beurteilt
-sein
-
-6. Semester
-Die Praktikumsqualifikation / KompetenzenNachweis
-muss mit E
-beurteilt sein
-(mind. 60%)
+als nicht bestanden beurteilt sein
