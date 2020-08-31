@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.53"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.53/versions/2008/show_as_json"
+version: "2020-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.53/versions/2994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Vergütung von Krankheits- und Behinderungskosten bei de
 
 (VKB)
 
-vom 11.12.2007 (Stand 01.01.2016)
+vom 11.12.2007 (Stand 01.09.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -164,6 +164,7 @@ als Verordnung:[^2]
   -  Aufzugständer (Bettgalgen);
   -  automatische Zusätze zu Sanitäreinrichtungen, wenn eine Person ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist;
   -  Nachtstühle.
+- c)\* der Anschaffungskosten für Hygienemasken, sofern im Kalenderjahr durchgehend oder teilweise infolge behördlicher Anordnungen eine Maskenpflicht besteht. Die Vergütung beträgt je betroffenes Kalenderjahr pauschal Fr. 30.– und wird auf besonderes Gesuch hin ausgerichtet.
 
 <sup>2</sup> Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrags der AHV bei Hilfsmitteln:
 
@@ -201,6 +202,7 @@ nGS 43–14
 | Art. 12 | geändert | 47–15 | 20.12.2011 | *keine Angabe* |
 | Art. 13 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
 | Art. 15 | geändert | 47–15 | 20.12.2011 | *keine Angabe* |
+| Art. 15, Abs. 1, c) | eingefügt | 2020-063 | 25.08.2020 | 01.09.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -217,6 +219,7 @@ nGS 43–14
 | 20.12.2011 | *keine Angabe* | Art. 15 | geändert | 47–15 |
 | 11.12.2012 | 01.01.2013 | Art. 13 | geändert | 48–38 |
 | 08.12.2015 | 01.01.2016 | Art. 3b | eingefügt | 2016-009 |
+| 25.08.2020 | 01.09.2020 | Art. 15, Abs. 1, c) | eingefügt | 2020-063 |
 
 [^1]: sGS 351.5; Abstimmungsvorlage siehe ABl 2007, 2404 f.
 [^2]: Abgekürzt VKB. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3604 ff.; in Vollzug ab 1. Januar 2008.
