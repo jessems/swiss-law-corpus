@@ -3,21 +3,23 @@ jurisdiction: "ZG"
 number: "157.1"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2014-05-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/157.1/versions/1374/show_as_json"
+version: "2020-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/157.1/versions/2126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20055"
 format: "lexwork"
 ---
 
 157.1
 
-Datenschutzgesetz
+Datenschutzgesetz \*
 
-Vom 28. September 2000 (Stand 3. Mai 2014)
+(DSG)
+
+Vom 28. September 2000 (Stand 1. September 2020)
 
 Der Kantonsrat des Kantons Zug,
 
-in Vollziehung des Art. 37 des Bundesgesetzes über den Datenschutz vom 19. Juni 1992[^1] und gestützt auf § 41 Bst. b der Kantonsverfassung[^2],
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -25,114 +27,208 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Dieses Gesetz bezweckt, Grundrechte von Personen zu schützen, über die Organe Daten bearbeiten.
+<sup>1</sup> Dieses Gesetz bezweckt, Grundrechte von natürlichen Personen zu schützen, über die Organe Daten bearbeiten. \*
 
 ###### § 2 Begriffe
 
 <sup>1</sup>
 
-- a) Personendaten (im Folgenden «Daten») sind alle Angaben, die sich auf eine bestimmte oder bestimmbare natürliche oder juristische Person oder auf eine Personengesellschaft des Handelsrechts beziehen.
-- b) Besonders schützenswerte Daten sind alle Angaben über die religiösen, weltanschaulichen, politischen, berufspolitischen Ansichten oder Tätigkeiten, die Intimsphäre, die Gesundheit, die ethnische Zugehörigkeit, Massnahmen der sozialen Hilfe, administrative und strafrechtliche Verfolgungen und Sanktionen. Dasselbe gilt für eine Zusammenstellung von Daten, die eine Beurteilung wesentlicher Aspekte der natürlichen Person (Persönlichkeitsprofil) erlaubt.
-- c) Das Bearbeiten von Daten ist jeder Umgang mit Daten, namentlich solche zu erheben, zu beschaffen, aufzuzeichnen, zu sammeln, aufzubewahren, zu verwenden, umzuarbeiten, bekanntzugeben, auszutauschen, zusammenzuführen, zu archivieren und zu vernichten.
-- d) Mit der Bekanntgabe werden Daten zugänglich gemacht, namentlich wird in solche Einsicht gewährt, werden solche weitergegeben und veröffentlicht.
-- e) Eine Datensammlung ist ein Bestand von Daten, der so aufgebaut ist, dass die Daten nach den betroffenen Personen erschliessbar sind. Eine Hilfsdatensammlung liegt vor, sofern die Daten offensichtliche Hilfsfunktionen haben, selber aber keine Aussagen über Personen enthalten.
-- f) Betroffene Personen sind natürliche oder juristische Personen oder Personengesellschaften des Handelsrechts, über die Daten bearbeitet werden.
+- a) \* Personendaten sind alle Angaben, die sich auf eine bestimmte oder bestimmbare natürliche Person beziehen.
+- b) \* Besonders schützenswerte Personendaten sind alle Angaben über die religiösen, weltanschaulichen, politischen und berufspolitischen Ansichten oder Tätigkeiten, die Intimsphäre, die Gesundheit, die ethnische Zugehörigkeit, Massnahmen der sozialen Hilfe sowie administrative und strafrechtliche Verfolgungen und Sanktionen. Ebenso fallen darunter biometrische Daten, die mittels technischer Verfahren die eindeutige Identifizierung einer natürlichen Person erlauben, sowie genetische Daten.
+- b1) \* Profiling ist jede, insbesondere automatisierte, Auswertung von Daten oder Personendaten, um wesentliche persönliche Merkmale zu analysieren oder Entwicklungen vorherzusagen, namentlich bezüglich Arbeitsleistung, politischer Meinungsbildung, wirtschaftlicher Lage, Gesundheit, Intimsphäre oder Mobilität.
+- c) \* Bearbeiten ist jeder Umgang mit Personendaten, unabhängig von den angewandten Mitteln und Verfahren, insbesondere das Erheben, Beschaffen, Aufzeichnen, Sammeln, Aufbewahren, Verwenden, Umarbeiten, Bekanntgeben, Austauschen, Zusammenführen, Archivieren, Löschen oder Vernichten sowie Durchführen logischer bzw. rechnerischer Operationen mit Personendaten.
+- d) \* Bekanntgeben ist das Übermitteln oder Zugänglichmachen von Personendaten.
+- e) \* …
+- f) \* Betroffene Personen sind natürliche Personen, über die Personendaten bearbeitet werden.
 - g) Der Begriff «Kanton» wird als Sammelbegriff für die Staatsverwaltung, die kantonalen Körperschaften und Anstalten, die Gerichte sowie die kantonalen Schulen verwendet.
 - h) Gemeinden sind die Einwohner-, Bürger-, römisch-katholischen und evangelisch- reformierte Kirchgemeinden sowie Korporationsgemeinden.
 - i) Organe sind Behörden und Dienststellen, die für den Kanton oder die Gemeinden handeln, und natürliche oder juristische Personen oder Personengesellschaften des Handelsrechts, soweit ihnen öffentliche Aufgaben übertragen sind.
-- k) Dritte sind alle diejenigen, die weder betroffene Personen noch Organe sind.
+- k) \* …
 - l) Als gesetzliche Grundlagen gelten die Verfassung, ein Konkordat, ein Gesetz, ein Kantonsratsbeschluss, eine Verordnung, ein publizierter Regierungsratsbeschluss oder ein publizierter gemeindlicher Erlass.
 
 ###### § 3 Geltungsbereich
 
-<sup>1</sup> Das Gesetz gilt für das Bearbeiten von Daten durch Organe.
+<sup>1</sup> Das Gesetz gilt für das Bearbeiten von Personendaten durch Organe. \*
 
 <sup>2</sup> Es wird nicht angewendet auf
 
-- a) \* hängige Verfahren der Zivil- und der Strafrechtspflege (inklusive Verfahren der internationalen Rechtshilfe) sowie der Verwaltungsrechtspflege mit Ausnahme der erstinstanzlichen nicht strittigen Verwaltungsverfahren;
+- a) \* …
 - b) Geschäfte, über welche die Stimmberechtigten, der Kantonsrat oder Gemeindeparlamente beschliessen;
-- c) öffentliche Register des Privatrechtsverkehrs;
+- c) \* …
 - d) Daten, die eine natürliche Person als Arbeitsinstrument ausschliesslich zum persönlichen Gebrauch bearbeitet und nicht an Dritte oder Organe weitergibt.
 
 <sup>3</sup> Abweichende Regelungen in formellen Gesetzen bleiben vorbehalten.
 
-# 2. Grundsätze beim Bearbeiten von Daten
+<sup>4</sup> Die Rechte und Ansprüche der betroffenen Personen in Verfahren der Zivil- und Strafrechtspflege (inklusive Verfahren der internationalen Rechtshilfe) sowie der Verwaltungsrechtspflege richten sich nach dem anwendbaren Verfahrensrecht. \*
 
-###### § 4 Richtigkeit, Datenbeschaffung, Zweckbestimmung, Verhältnismässigkeit, Anonymisierung \*
+# 2. Grundsätze beim Bearbeiten von Personendaten \*
 
-<sup>1</sup> Daten
+###### § 4 Richtigkeit, Datenbeschaffung, Zweckbestimmung, Verhältnismässigkeit \*
+
+<sup>1</sup> Personendaten: \*
 
 - a) müssen aktuell, richtig und vollständig sein, soweit es der Bearbeitungszweck verlangt;
 - b) sind in der Regel bei der betroffenen Person zu beschaffen;
 - c) dürfen nur für Zwecke bearbeitet werden, die bei der Beschaffung angegeben worden, aus den Umständen ersichtlich oder gesetzlich vorgesehen sind;
 - d) \* dürfen nur unter Beachtung des Prinzips der Verhältnismässigkeit und des Grundsatzes von Treu und Glauben bearbeitet werden;
-- e) \* dürfen für Forschung, Planung und Statistik bearbeitet werden, wenn sie anonymisiert werden, sobald es der Zweck des Bearbeitens erlaubt, wenn sie nicht weitergegeben werden und wenn die Ergebnisse so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind.
+- e) \* …
 
-###### § 5 Voraussetzungen für das Bearbeiten von Daten
+###### § 5 Voraussetzungen für das Bearbeiten von Personendaten \*
 
-<sup>1</sup> Die Organe dürfen Daten bearbeiten, sofern
+<sup>1</sup> Die Organe dürfen Personendaten bearbeiten, sofern \*
 
 - a) eine gesetzliche Grundlage dafür besteht oder
 - b) es für eine in einer gesetzlichen Grundlage umschriebene Aufgabe unentbehrlich ist oder
-- c) die betroffene Person im Einzelfall ausdrücklich eingewilligt hat oder ihre Einwilligung nach den Umständen offensichtlich vorausgesetzt werden kann.
+- c) \* die betroffene Person im Einzelfall ausdrücklich eingewilligt oder ihre Personendaten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich untersagt hat.
 
-<sup>2</sup> Die Organe dürfen besonders schützenswerte Daten bearbeiten, sofern
+<sup>2</sup> Die Organe dürfen besonders schützenswerte Personendaten bearbeiten oder ein Profiling vornehmen, sofern \*
 
 - a) ein formelles Gesetz es ausdrücklich vorsieht oder
 - b) es für eine in einem formellen Gesetz umschriebene Aufgabe offensichtlich unentbehrlich ist oder
-- c) die betroffene Person im Einzelfall ausdrücklich eingewilligt oder ihre Daten allgemein zugänglich gemacht hat.
+- c) \* die betroffene Person im Einzelfall ausdrücklich eingewilligt oder ihre Personendaten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich untersagt hat.
 
-###### § 6 Ausgelagertes Bearbeiten von Daten
+###### § 5a \* Voraussetzungen für das Bearbeiten von Personendaten zu einem nicht personenbezogenen Zweck
 
-<sup>1</sup> Das Bearbeiten von Daten kann ausgelagert werden, wenn
+<sup>1</sup> Die Organe dürfen Personendaten für einen nicht personenbezogenen Zweck, namentlich für Statistik, Forschung oder Planung, bearbeiten, sofern
 
-- a) die Auftraggeberin oder der Auftraggeber dafür sorgt, dass die Daten nur so bearbeitet werden, wie sie oder er es selbst tun dürfte und
+- a) die Personendaten anonymisiert oder pseudonymisiert werden, sobald es der Bearbeitungszweck zulässt;
+- b) die Personendaten nicht weitergegeben werden; und
+- c) Auswertungen so bekanntgegeben werden, dass keine Rückschlüsse auf die betroffenen Personen möglich sind.
+
+###### § 5b \* Voraussetzungen für das Bekanntgeben von Personendaten
+
+<sup>1</sup> Die Organe dürfen Personendaten und besonders schützenswerte Personendaten oder Ergebnisse eines Profilings bekanntgeben, sofern:
+
+- a) für die Bekanntgabe die Voraussetzungen gemäss § 5 Abs. 1 und 2 erfüllt sind; oder
+- b) die betroffene Person nicht in der Lage ist, in die Bekanntgabe einzuwilligen, diese aber in ihrem Interesse liegt und ihre Zustimmung in guten Treuen vorausgesetzt werden darf.
+
+###### § 5c \* Voraussetzungen für das Bekanntgeben von Personendaten zu einem nicht personenbezogenen Zweck
+
+<sup>1</sup> Sofern dies nicht durch eine besondere Geheimhaltungspflicht ausgeschlossen ist, kann ein Organ Personendaten bekanntgeben an
+
+- a) andere kantonale oder gemeindliche Organe, Organe anderer Kantone oder des Bundes zur Bearbeitung für nicht personenbezogene Zwecke, namentlich für Statistik, Planung oder Forschung; und
+- b) Private zur Bearbeitung für Zwecke der Forschung.
+
+<sup>2</sup> Die Empfängerin oder der Empfänger hat sich schriftlich zu verpflichten, die Personendaten zu anonymisieren oder pseudonymisieren, sobald es der Bearbeitungszweck zulässt, und Auswertungen nur so bekanntzugeben, dass keine Rückschlüsse auf betroffene Personen möglich sind.
+
+<sup>3</sup> Die private Empfängerin oder der private Empfänger hat sich zudem schriftlich zu verpflichten, die Personendaten nicht für andere Zwecke zu bearbeiten, sie nicht weiterzugeben und für die Informationssicherheit zu sorgen.
+
+###### § 5d \* Verantwortung des Organs
+
+<sup>1</sup> Die Verantwortung für das Bearbeiten von Personendaten trägt das Organ, das über den Zweck, die Mittel und den Umfang der Bearbeitung entscheidet.
+
+<sup>2</sup> Bearbeiten mehrere Organe einen gemeinsamen Datenbestand, regeln sie die Verantwortung.
+
+<sup>3</sup> Das Organ muss den Nachweis erbringen können, dass es die Datenschutzbestimmungen einhält.
+
+###### § 6 Auftragsdatenbearbeitung \*
+
+<sup>1</sup> Ein Organ kann das Bearbeiten von Personendaten Dritten übertragen, wenn \*
+
+- a) \* die Personendaten nur so bearbeitet werden, wie es das Organ selbst tun dürfte; und
 - b) keine gesetzliche oder vertragliche Geheimhaltungspflicht es verbietet.
 
-<sup>2</sup> Die Einhaltung des Datenschutzes wird durch Auflagen, Vereinbarungen oder in anderer Weise sichergestellt.
+<sup>2</sup> Das Organ stellt mittels Auflagen, Vereinbarungen oder in anderer Weise sicher, dass die Auftragsdatenbearbeiterin oder der -bearbeiter die Informationssicherheit gewährleistet und die Rechte der betroffenen Person wahrt. \*
 
-###### § 7 Datensicherung
+<sup>3</sup> Das Organ bleibt für den gesetzmässigen Umgang mit den Personendaten verantwortlich. \*
 
-<sup>1</sup> Die Organe sorgen durch angemessene technische und organisatorische Massnahmen für die Sicherung der Daten. Daten sind insbesondere vor Verlust, Fälschung, Entwendung, Kenntnisnahme, Kopieren und Bearbeiten durch Unbefugte zu sichern. \*
+<sup>4</sup> Die Auftragsdatenbearbeiterin oder der -bearbeiter darf die Bearbeitung nur mit vorgängiger schriftlicher Zustimmung des Organs einer anderen Auftragsdatenbearbeiterin oder einem anderen -bearbeiter übertragen. \*
 
-<sup>2</sup> Der Regierungsrat erlässt innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes diesbezüglich Vorschriften, insbesondere über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches.
+###### § 6a \* Informationspflicht
 
-###### § 8 \* Bekanntgabe von Daten durch die Einwohnerkontrolle
+<sup>1</sup> Das Organ informiert die betroffene Person über die Beschaffung von Personendaten. Die Informationspflicht gilt auch, wenn Personendaten bei Dritten beschafft werden.
 
-<sup>1</sup> Die Einwohnerkontrolle erteilt Organen unter den Voraussetzungen gemäss § 5 dieses Gesetzes Einzel- oder Sammelauskünfte betreffend Name, Vorname, Geschlecht, Geburtsdatum, Zivilstand, aktuelle Adresse, Ort und Datum des Zu- und Wegzugs, Heimatort, Staatsangehörigkeit und Todestag. Gesuch und Auskunft können schriftlich oder mündlich erfolgen.
+<sup>2</sup> Das Organ orientiert spätestens bei der Beschaffung insbesondere über
 
-<sup>2</sup> Die Einwohnerkontrolle erteilt Dritten folgende Auskünfte:
+- a) die Identität und die Kontaktdaten des Organs;
+- b) die bearbeiteten Personendaten oder die Kategorien der bearbeiteten Personendaten;
+- c) den Zweck der Bearbeitung;
+- d) gegebenenfalls die Empfängerinnen und Empfänger, denen Personendaten bekanntgegeben werden; und
+- e) die Rechte der Betroffenen.
 
-- a) Einzelauskünfte betreffend Name, Vorname, Geschlecht, aktuelle Adresse (bei Wegzug mit Wegzugsdatum und Wegzugsort) und Todestag werden voraussetzungslos erteilt. Gesuch und Auskunft können schriftlich oder mündlich erfolgen.
-- b) Einzelauskünfte betreffend Geburtsdatum, Zivilstand, Heimatort, Staatsangehörigkeit und Zuzugsort werden erteilt, wenn ein Interesse glaubhaft gemacht wird. Gesuch und Auskunft erfolgen schriftlich.
-- c) Sammelauskünfte betreffend Name, Vorname, Geschlecht, Geburtsdatum, aktuelle Adresse und die in einem bestimmten Zeitraum Zugezogenen werden an natürliche oder juristische Personen mit Wohnsitz beziehungsweise Sitz im Kanton erteilt, wenn ein Interesse glaubhaft gemacht wird und die Daten für einen schützenswerten ideellen Zweck verwendet werden. Die Daten können nach einem oder mehreren der vorgenannten Merkmale sortiert bekannt gegeben werden. Gesuch und Auskunft erfolgen schriftlich. Dritte haben sich unterschriftlich zu verpflichten, die Daten ausschliesslich zum angegebenen Zweck zu verwenden und sie nicht weiterzugeben.
-- d) Die Einwohnerkontrolle kann die Bekanntgabe von Daten verweigern, sofern dadurch schützenswerte Interessen der Betroffenen beeinträchtigt werden.
+<sup>3</sup> Werden die Personendaten nicht bei der betroffenen Person beschafft, muss diese spätestens einen Monat nach Beschaffung der Daten informiert werden. Werden die Personendaten vor Ablauf dieser Frist bekanntgegeben, muss die betroffene Person zum Zeitpunkt der Bekanntgabe informiert werden.
 
-<sup>3</sup> Für das Amt für Migration sowie die Bürger- und Korporationsgemeinden gelten die Abs. 1 und 2 sinngemäss. \*
+###### § 6b \* Ausnahmen von der Informationspflicht und Einschränkungen
+
+<sup>1</sup> Die Informationspflicht entfällt, wenn
+
+- a) die betroffene Person bereits über die Informationen nach § 6a Abs. 2 verfügt;
+- b) das Bearbeiten der Personendaten gesetzlich ausdrücklich vorgesehen ist; oder
+- c) die Information nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
+
+<sup>2</sup> Die Information kann unter den Voraussetzungen von § 14 Abs. 1 eingeschränkt werden.
+
+###### § 7 Informationssicherheit \*
+
+<sup>1</sup> Die Organe sorgen durch angemessene technische und organisatorische Massnahmen für die Sicherheit aller Personendaten. Personendaten sind insbesondere vor Verlust, Fälschung, Entwendung, Kenntnisnahme, Kopieren und Bearbeiten durch Unbefugte zu sichern. \*
+
+<sup>2</sup> Der Regierungsrat erlässt innerhalb eines Jahres nach Inkrafttreten dieses Gesetzes entsprechende Vorschriften, insbesondere über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches. \*
+
+###### § 7a \* Datenschutz durch Technik und datenschutzfreundliche Voreinstellungen
+
+<sup>1</sup> Organe sind verpflichtet, die Datenbearbeitung technisch und organisatorisch so auszugestalten, dass die Datenschutzvorschriften eingehalten werden.
+
+<sup>2</sup> Die technischen und organisatorischen Massnahmen müssen insbesondere dem Stand der Technik, der Art und dem Umfang der Datenbearbeitung sowie den Risiken, welche die Bearbeitung für die Grundrechte der betroffenen Personen mit sich bringt, angemessen sein.
+
+<sup>3</sup> Organe sind zudem verpflichtet, mittels geeigneter Voreinstellungen sicherzustellen, dass die Bearbeitung der Personendaten auf das für den Verwendungszweck nötige Mindestmass beschränkt ist, soweit die betroffene Person nicht etwas anderes bestimmt.
+
+###### § 7b \* Datenschutz-Folgenabschätzung
+
+<sup>1</sup> Beabsichtigt ein Organ, Daten einer grösseren Anzahl von betroffenen Personen mit elektronischen Mitteln zu bearbeiten oder eine solche Datenbearbeitung wesentlich zu ändern, führt es eine Datenschutz-Folgenabschätzung durch.
+
+<sup>2</sup> Die Datenschutz-Folgenabschätzung enthält mindestens
+
+- a) eine Beschreibung der geplanten Bearbeitungsvorgänge;
+- b) eine Bewertung der Risiken für die Grundrechte der betroffenen Personen; und
+- c) eine Darstellung und Bewertung der geplanten Massnahmen, durch die der Schutz der Grundrechte der betroffenen Personen sichergestellt werden soll.
+
+<sup>3</sup> Das Organ legt der Datenschutzstelle Vorhaben zur Bearbeitung von Personendaten, die aufgrund der Art der Bearbeitung oder der zu bearbeitenden Personendaten zu einem hohen Risiko einer Verletzung der Grundrechte der betroffenen Personen führen, zur Stellungnahme vor.
+
+###### § 7c \* Meldung von Datenschutzverletzungen
+
+<sup>1</sup> Das Organ meldet der Datenschutzstelle unverzüglich eine Datenschutzverletzung, es sei denn, diese führt voraussichtlich nicht zu einem Risiko einer Verletzung der Grundrechte der betroffenen Personen.
+
+<sup>2</sup> Eine Datenschutzverletzung liegt vor, wenn Personendaten unabsichtlich oder unrechtmässig
+
+- a) vernichtet werden oder verloren gehen;
+- b) verändert werden; oder
+- c) Unbefugten zugänglich sind bzw. offenbart werden.
+
+<sup>3</sup> Die Auftragsdatenbearbeiterin oder der -bearbeiter informiert das auftraggebende Organ unverzüglich über eine Datenschutzverletzung.
+
+<sup>4</sup> Das Organ informiert die betroffenen Personen, wenn die Umstände dies erfordern oder die Datenschutzstelle dies verlangt. Die Information kann unter denselben Voraussetzungen eingeschränkt werden wie die Auskunft über die eigenen Personendaten.
+
+###### § 7d \* Weitere Pflichten
+
+<sup>1</sup> Das Organ teilt Empfängerinnen und Empfängern von Personendaten jede Berichtigung, Löschung oder Vernichtung, Datenschutzverletzungen sowie Bestreitungsvermerke mit, es sei denn, die Mitteilung ist nicht oder nur mit unverhältnismässigem Aufwand möglich.
+
+###### § 8 \* …
 
 ###### § 9 Sperrung der Bekanntgabe
 
-<sup>1</sup> Eine betroffene Person kann voraussetzungslos vom Organ verlangen, dass Daten nur an Organe bekanntgegeben werden dürfen.
+<sup>1</sup> Eine betroffene Person kann bei einem Organ voraussetzungslos die Bekanntgabe ihrer Personendaten an Private sperren lassen. \*
 
-<sup>2</sup> Die Sperrung wird nach Eintreffen des Gesuches sofort wirksam. Das Gesuch muss schriftlich erfolgen und sich auf bestimmte zu sperrende Datensammlungen beziehen. Die Sperrung ist schriftlich zu bestätigen.
+<sup>1a</sup> Die Organe machen in geeigneter Weise auf das Sperrrecht aufmerksam. \*
+
+<sup>2</sup> Die Sperrung wird nach Eintreffen des Gesuchs sofort wirksam. Das Gesuch muss schriftlich erfolgen und sich auf bestimmte Datenbestände eines Organs beziehen. Die Sperrung ist schriftlich zu bestätigen. \*
 
 <sup>3</sup> Das Organ verweigert die Sperrung oder hebt sie auf, wenn
 
 - a) eine Rechtspflicht zur Bekanntgabe besteht oder
-- b) die oder der Dritte glaubhaft macht, dass sie oder er dadurch behindert wird, schutzwürdige Ansprüche gegenüber der betroffenen Person geltend zu machen. Der betroffenen Person ist vorher wenn möglich Gelegenheit zur Stellungnahme zu geben.
+- b) \* die oder der um Bekanntgabe ersuchende Private glaubhaft macht, dass die Personendaten zur Durchsetzung ihrer oder seiner Rechtsansprüche erforderlich sind. Der betroffenen Person ist vorher wenn möglich Gelegenheit zur Stellungnahme zu geben.
 
 ###### § 10 Einschränkung der Bekanntgabe an Organe
 
-<sup>1</sup> Das Organ lehnt die Bekanntgabe von Daten an ein anderes Organ ab, schränkt sie ein oder verbindet sie mit Auflagen, wenn dem nicht
+<sup>1</sup> Das Organ lehnt die Bekanntgabe von Personendaten an ein anderes Organ ab, schränkt sie ein oder verbindet sie mit Auflagen, wenn dem \*
 
 - a) wesentliche öffentliche Interessen oder offensichtlich schutzwürdige Interessen einer betroffenen Person entgegenstehen oder
 - b) gesetzliche Geheimhaltungspflichten oder besondere Datenschutzvorschriften entgegenstehen.
 
 ###### § 10a \* Grenzüberschreitende Datenbekanntgabe
 
-<sup>1</sup> Daten dürfen nicht ins Ausland bekanntgegeben werden, wenn dadurch die Persönlichkeit der betroffenen Person gefährdet wird. Eine Gefährdung liegt insbesondere bei Fehlen einer Gesetzgebung vor, die einen angemessenen Schutz gewährleistet.
+<sup>1</sup> Personendaten dürfen nicht ins Ausland bekanntgegeben werden, wenn dadurch die Persönlichkeit der betroffenen Person gefährdet wird. Eine Gefährdung liegt insbesondere bei Fehlen einer Gesetzgebung vor, die einen angemessenen Schutz gewährleistet. \*
 
-<sup>2</sup> Fehlt eine Gesetzgebung gemäss Absatz 1, dürfen Daten ins Ausland nur bekannt gegeben werden, wenn eine der folgenden Voraussetzungen erfüllt ist:
+<sup>2</sup> Fehlt eine Gesetzgebung gemäss Abs. 1, dürfen Personendaten ins Ausland nur bekanntgegeben werden, wenn eine der folgenden Voraussetzungen erfüllt ist: \*
 
 - a) hinreichende Garantien, insbesondere durch Vertrag, gewährleisten einen angemessenen Schutz im Ausland; über diese Garantien muss die Datenschutzstelle vor der Bekanntgabe der Daten ins Ausland informiert werden;
 - b) die betroffene Person hat im Einzelfall ausdrücklich eingewilligt;
@@ -141,46 +237,49 @@ beschliesst:
 
 <sup>3</sup> Eine Datenbekanntgabe ins Ausland darf nicht erfolgen, wenn dadurch in schwerwiegender Weise gegen die öffentliche Ordnung verstossen würde.
 
-###### § 11 Anonymisieren und Vernichten von Daten
+###### § 11 Anonymisieren und Vernichten von Personendaten \*
 
-<sup>1</sup> Organe müssen Daten, die sie nicht mehr benötigen, anonymisieren oder vernichten, soweit die Daten nicht unmittelbaren Beweiszwecken dienen oder dem zuständigen Archiv abzuliefern sind.
+<sup>1</sup> Organe müssen Personendaten, die sie nicht mehr benötigen, anonymisieren oder vernichten, soweit die Daten nicht unmittelbaren Beweiszwecken dienen oder dem zuständigen Archiv abzuliefern sind. \*
 
-# 3. Kontrollrechte der betroffenen Personen
+# 3. Rechte der betroffenen Personen \*
 
-###### § 12 Anmeldung und Register
+###### § 12 Verzeichnis der Bearbeitungstätigkeiten \*
 
-<sup>1</sup> Der Kanton und die Gemeinden führen über ihre Datensammlungen je öffentliche Register. Sie veröffentlichen diese alle zwei Jahre in geeigneter Form.
+<sup>1</sup> Die Justiz- und Strafverfolgungsbehörden führen ein Verzeichnis ihrer Bearbeitungstätigkeiten und veröffentlichen dieses. \*
 
-<sup>2</sup> Nicht in das Register aufgenommen werden Datensammlungen, die
+<sup>2</sup> … \*
 
-- a) nur bis maximal sechs Monate geführt werden;
-- b) Hilfsdatensammlungen darstellen.
+<sup>3</sup> Das Verzeichnis enthält für jede Bearbeitungstätigkeit deren Bezeichnung, das verantwortliche Organ, die Rechtsgrundlagen, den Zweck und, wenn möglich, die Aufbewahrungsdauer. \*
 
-<sup>3</sup> Das Register enthält für jede Datensammlung deren Bezeichnung, Angaben über die Rechtsgrundlage, den Zweck, die Mittel und Verfahren des Bearbeitens, die Art und Herkunft der Daten, deren regelmässige Empfängerinnen oder Empfänger, das Organ, das die Datensammlung führt, andere an der Datensammlung beteiligte Organe und den allfälligen Aufbewahrungsort von Kopien.
+<sup>4</sup> … \*
 
-<sup>4</sup> Neue Datensammlungen und Änderungen bestehender Datensammlungen sind sofort der Datenschutzstelle zu melden.
+<sup>5</sup> … \*
 
-<sup>5</sup> Die kantonale Datenschutzstelle führt für den Kanton das Register. Die Gemeinden beauftragen ihrerseits eine Person mit der Registerführung.
+###### § 13 Auskunftsrecht \*
 
-###### § 13 Auskunft und Einsicht
+<sup>1</sup> Jede Person kann vom Organ Auskunft darüber verlangen, ob Personendaten über sie bearbeitet werden. Die betroffene Person erhält diejenigen Informationen, die erforderlich sind, damit sie ihre Rechte nach diesem Gesetz geltend machen kann, insbesondere \*
 
-<sup>1</sup> Jede betroffene Person kann mündlich oder schriftlich Auskunft verlangen
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* die Identität und die Kontaktdaten des verantwortlichen Organs;
+- e) \* die bearbeiteten Personendaten;
+- f) \* den Zweck der Bearbeitung;
+- g) \* die Aufbewahrungsdauer der Personendaten oder, falls dies nicht möglich ist, die Kriterien für die Festlegung dieser Dauer;
+- h) \* die verfügbaren Angaben über die Herkunft der Personendaten; und
+- i) \* die Empfängerinnen und Empfänger, sofern das Organ Personendaten bekanntgegeben hat.
 
-- a) bei der Registerführerin oder beim Registerführer über den Inhalt des Registers;
-- b) beim Organ, ob über sie Daten bearbeitet werden und gegebenenfalls über ihre Daten.
-- c) beim Organ über diejenigen Dritten, die Daten gemäss § 8 Abs. 2 Bst. b über sie erhalten haben.
+<sup>2</sup> … \*
 
-<sup>2</sup> Soweit Mittel und Verfahren des Bearbeitens es zulassen, wird Einsicht in die Daten beim Organ, das die Datensammlung führt, gewährt.
+<sup>3</sup> Gesundheitsdaten können der betroffenen Person durch eine von ihr bezeichnete Ärztin oder einen von ihr bezeichneten Arzt mitgeteilt werden. \*
 
-<sup>3</sup> Daten über die Gesundheit kann die Inhaberin oder der Inhaber der Datensammlung aus wichtigen Gründen der betroffenen Person durch eine von ihr bezeichnete Ärztin oder einen von ihr bezeichneten Arzt mitteilen lassen.
+###### § 14 Einschränkung des Auskunftsrechts \*
 
-###### § 14 Einschränkung der Bekanntgabe an die betroffenen Personen
+<sup>1</sup> Ein Organ darf die Auskunft über Personendaten aus überwiegenden Interessen der Öffentlichkeit oder Dritter begründet einschränken, mit Auflagen versehen, aufschieben oder verweigern. \*
 
-<sup>1</sup> Ein Organ darf die Auskunft und Einsicht über Daten aus überwiegenden Interessen der Öffentlichkeit oder Dritter begründet einschränken, mit Auflagen versehen, aufschieben oder verweigern.
+<sup>2</sup> Bei einer Auftragsdatenbearbeitung ist das Organ zuständig, das die Datenbearbeitung übertragen hat. \*
 
-<sup>2</sup> Bei ausgelagerter Datenbearbeitung ist das Organ zuständig, das die Datenbearbeitung ausgelagert hat.
-
-###### § 15 Ansprüche bei widerrechtlichem Bearbeiten von Daten
+###### § 15 Ansprüche bei widerrechtlichem Bearbeiten von Personendaten \*
 
 <sup>1</sup> Wer ein schützenswertes Interesse hat, kann vom Organ verlangen, dass es
 
@@ -190,16 +289,20 @@ beschliesst:
 
 <sup>2</sup> Die betroffene Person kann insbesondere vom Organ verlangen, dass es
 
-- a) Daten berichtigt oder vernichtet;
+- a) \* Personendaten berichtigt oder vernichtet;
 - b) den Entscheid oder die Berichtigung Dritten mitteilt oder veröffentlicht.
 
-<sup>3</sup> Bestreitet das Organ die Unrichtigkeit von Daten, obliegt ihm der Beweis für die Richtigkeit. Die betroffene Person hat bei der Abklärung mitzuwirken.
+<sup>3</sup> Bestreitet das Organ die Unrichtigkeit von Personendaten, obliegt ihm der Beweis für die Richtigkeit. Die betroffene Person hat bei der Abklärung mitzuwirken. \*
 
-<sup>4</sup> Kann aufgrund der Natur der Daten weder deren Richtigkeit noch deren Unrichtigkeit festgestellt werden, insbesondere bei Werturteilen, kann die betroffene Person die Aufnahme eines Bestreitungsvermerks verlangen. Der Bestreitungsvermerk ist den bestrittenen Daten beizufügen. \*
+<sup>4</sup> Kann aufgrund der Natur der Personendaten weder deren Richtigkeit noch deren Unrichtigkeit festgestellt werden, insbesondere bei Werturteilen, kann die betroffene Person die Aufnahme eines Bestreitungsvermerks verlangen. Der Bestreitungsvermerk ist den bestrittenen Daten beizufügen. \*
 
 ###### § 16 Ablehnung von Gesuchen
 
 <sup>1</sup> Entspricht ein Organ einem Gesuch aufgrund dieses Gesetzes nicht, erlässt es einen begründeten, mit einer Rechtsmittelbelehrung versehenen Entscheid.
+
+###### § 16a \* Formloser Rechtsbehelf
+
+<sup>1</sup> Die oder der Datenschutzbeauftragte behandelt Eingaben von betroffenen Personen betreffend die Missachtung von Vorschriften dieses Gesetzes und informiert innerhalb von höchstens drei Monaten über das Ergebnis oder den Stand der Abklärungen.
 
 ###### § 17 Kosten
 
@@ -207,7 +310,7 @@ beschliesst:
 
 <sup>2</sup> Jede Person kann von den sie betreffenden Daten Kopien verlangen. In der Regel werden dafür keine Kosten erhoben.
 
-<sup>3</sup> Für schriftlich erteilte Auskünfte an Dritte gemäss § 8 Abs. 2 Bst. c kann eine Gebühr gemäss Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen vom 11. März 1974[^3] erhoben werden.
+<sup>3</sup> … \*
 
 # 4. Wahl, Rechtsstellung, Aufgaben \*
 
@@ -215,7 +318,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton schafft eine Datenschutzstelle.
 
-<sup>2</sup> Der Kantonsrat wählt die Datenschutzbeauftragte oder den Datenschutzbeauftragten auf eine Amtsdauer von vier Jahren. Die Wahl erfolgt mindestens sechs Monate vor Beginn der Amtsperiode. \*
+<sup>2</sup> Der Kantonsrat wählt eine in Datenschutzfragen ausgewiesene Fachperson als Datenschutzbeauftragte oder Datenschutzbeauftragten auf eine Amtsdauer von vier Jahren. Die Wahl erfolgt mindestens sechs Monate vor Beginn der Amtsperiode. \*
 
 <sup>3</sup> Die Datenschutzstelle erfüllt die Aufgaben nach diesem Gesetz unabhängig. Administrativ ist sie der Staatskanzlei zugeordnet.
 
@@ -263,31 +366,34 @@ beschliesst:
 
 <sup>1</sup> Die oder der Datenschutzbeauftragte \*
 
-- a) überwacht die Anwendung der Vorschriften über den Datenschutz;
+- a) \* überwacht die Anwendung der Vorschriften über den Datenschutz, ausgenommen in Verfahren der Zivil- und Strafrechtspflege (inklusive Verfahren der internationalen Rechtshilfe) sowie der Verfassungs- und Verwaltungsgerichtsbarkeit;
 - b) berät die Organe in Fragen des Datenschutzes;
 - c) erteilt den betroffenen Personen Auskunft über ihre Rechte;
 - d) vermittelt zwischen den Organen und betroffenen Personen bei allen Streitigkeiten über den Datenschutz;
 - e) nimmt zu rechtsetzenden Erlassen aus datenschutzrechtlicher Sicht Stellung;
-- f) orientiert die Organe und die Öffentlichkeit über wesentliche Anliegen des Datenschutzes;
-- g) beaufsichtigt die Datenschutzstellen der Gemeinden und kann Weisungen erteilen;
+- f) \* sensibilisiert die Organe für ihre datenschutzrechtlichen Pflichten und die Öffentlichkeit für die Anliegen des Datenschutzes;
+- g) \* beaufsichtigt die Datenschutzstellen der Gemeinden und kann diesen Weisungen erteilen;
 - h) \* erstattet dem Kantonsrat jährlich Bericht über ihre oder seine Tätigkeit und vertritt diesen im Kantonsrat persönlich. Dieser Bericht wird veröffentlicht.
-- i) führt für den Kanton das Register;
+- i) \* …
 - k) \* arbeitet mit dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten, den Datenschutzbehörden anderer Kantone und des Auslandes zusammen.
 
 <sup>2</sup> Die Datenschutzstellen der Gemeinden üben sinngemäss dieselben Aufgaben aus.
 
-###### § 19a \* Vorabkontrolle
+###### § 19a \* Vorabkonsultation \*
 
-<sup>1</sup> Beabsichtigt ein Organ, Daten einer grösseren Anzahl von betroffenen Personen mit elektronischen Mitteln zu bearbeiten oder eine solche Datenbearbeitung wesentlich zu ändern, unterbreitet es die beabsichtigte Datenbearbeitung vor deren Beginn der Datenschutzstelle zur Stellungnahme, wenn eine der folgenden Voraussetzungen erfüllt ist:
+<sup>1</sup> … \*
 
-- a) es werden besonders schützenswerte Daten bearbeitet;
-- b) es werden technische Mittel mit besonderen Risiken für die Rechte und Freiheiten der betroffenen Personen eingesetzt.
+<sup>2</sup> Die Datenschutzstelle nimmt Stellung zu Vorhaben der Organe zu Datenbearbeitungen, die aufgrund der Art der Bearbeitung oder der zu bearbeitenden Personendaten zu einem hohen Risiko für die Grundrechte der betroffenen Personen führen. \*
+
+<sup>3</sup> Die Datenschutzstelle erstellt eine Liste derjenigen Bearbeitungsvorgänge, die vorab zur Konsultation zu unterbreiten sind. \*
 
 ###### § 20 \* Befugnisse
 
-<sup>1</sup> Die Datenschutzstelle kann ungeachtet allfälliger Geheimhaltungsvorschriften bei den Organen Auskünfte über das Bearbeiten von Daten einholen und Einsicht in die Datensammlungen nehmen.
+<sup>1</sup> Die Datenschutzstelle kann ungeachtet allfälliger Geheimhaltungsvorschriften bei den Organen Auskünfte über das Bearbeiten von Personendaten einholen, Einsicht in die Unterlagen nehmen und sich Datenbearbeitungen vorführen lassen. \*
 
 <sup>2</sup> Ergibt die Abklärung, dass Datenschutzvorschriften verletzt werden, fordert sie das Organ mittels Empfehlung auf, die erforderlichen Massnahmen zu ergreifen. Die zuständige vorgesetzte Behörde ist zu orientieren.
+
+<sup>2a</sup> Das Organ teilt der Datenschutzstelle mit, ob es der Empfehlung folgt oder nicht. \*
 
 <sup>3</sup> Wird die Aufforderung nicht befolgt oder abgelehnt, unterbreitet sie die Angelegenheit dem zuständigen Gemeinderat (gemeindliche Angelegenheit) bzw. dem Regierungsrat (kantonale Angelegenheit) zum Entscheid. Der Entscheid wird der betroffenen Person und der Datenschutzstelle in Form einer Verfügung mitgeteilt.
 
@@ -311,7 +417,7 @@ beschliesst:
 
 ###### § 22 Grundsatz
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April 1976[^4].
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 1. April 1976[^2].
 
 ###### § 23 Einsprache
 
@@ -321,24 +427,26 @@ beschliesst:
 
 <sup>1</sup> Wer vorsätzlich gegen Datenschutzbestimmungen dieses Gesetzes oder anderer Erlasse verstösst, wird mit Busse bestraft. \*
 
+<sup>2</sup> Mit Busse wird auch bestraft, wer vorsätzlich gegen Verpflichtungen in Vereinbarungen verstösst, die auf § 5c Abs. 2 oder 3, § 6 Abs. 2 dieses Gesetzes oder auf § 57f<sup>bis</sup> Abs. 2 Bst. c Gemeindegesetz[^3] beruhen. \*
+
 ###### § 25 Verfahren bei Haftungsansprüchen
 
-<sup>1</sup> Wird die betroffene Person durch eine natürliche oder juristische Person geschädigt, die Datenbearbeitung im Auftrag eines Organs ausführt, so haftet das auftragserteilende Organ aufgrund des Verantwortlichkeitsgesetzes[^5].
+<sup>1</sup> Wird die betroffene Person durch eine natürliche oder juristische Person geschädigt, die Datenbearbeitung im Auftrag eines Organs ausführt, so haftet das auftragserteilende Organ aufgrund des Verantwortlichkeitsgesetzes[^4].
 
 <sup>2</sup> Im Verfahren um Feststellung der Widerrechtlichkeit des Bearbeitens von Daten ist gleichzeitig über die geltend gemachten Schadenersatz- und Genugtuungsansprüche zu entscheiden.
 
-<sup>3</sup> Im Übrigen kommt das Verantwortlichkeitsgesetz[^6] zur Anwendung.
+<sup>3</sup> Im Übrigen kommt das Verantwortlichkeitsgesetz[^5] zur Anwendung.
 
 # 6. Übergangs- und Schlussbestimmungen
 
 ###### § 26 Anpassung an das neue Recht
 
-<sup>1</sup> Die Organe passen ihre Datensammlungen innert zwei Jahren nach Inkrafttreten dieses Gesetzes dem neuen Recht an. Kanton und Gemeinden erstellen in derselben Frist das Register.
+<sup>1</sup> … \*
 
 <sup>2</sup> Folgende Gesetze werden wie folgt geändert:
 
 - a) \* …
-- b) Gesetz über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug vom 29. Januar 1981[^7].
+- b) Gesetz über die Veröffentlichung der Gesetze und das Amtsblatt des Kantons Zug vom 29. Januar 1981[^6].
 
 ###### § 26a \* Übergangsbestimmung
 
@@ -350,7 +458,7 @@ beschliesst:
 
 ###### § 27 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^8].
+<sup>1</sup> Dieses Gesetz tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^7].
 
 GS 26, 867
 
@@ -398,24 +506,202 @@ GS 26, 867
 | 30.01.2014 | 03.05.2014 | § 20a Abs. 4 | eingefügt | GS 2014/015 |
 | 30.01.2014 | 03.05.2014 | § 24 Abs. 1 | geändert | GS 2014/015 |
 | 30.01.2014 | 03.05.2014 | § 26a | eingefügt | GS 2014/015 |
+| 30.04.2020 | 01.09.2020 | Erlasstitel | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | Ingress | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 1 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 1, a) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 1, b) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 1, b1) | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 1, c) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 1, d) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 1, e) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 1, f) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 2 Abs. 1, k) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 3 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 3 Abs. 2, a) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 3 Abs. 2, c) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 3 Abs. 4 | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | Titel 2. | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 4 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 4 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 4 Abs. 1, e) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5 Abs. 1, c) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5 Abs. 2 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5 Abs. 2, c) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5a | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5b | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5c | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 5d | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 6 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 6 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 6 Abs. 1, a) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 6 Abs. 2 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 6 Abs. 3 | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 6 Abs. 4 | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 6a | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 6b | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 7 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 7 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 7 Abs. 2 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 7a | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 7b | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 7c | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 7d | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 8 | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 9 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 9 Abs. 1a | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 9 Abs. 2 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 9 Abs. 3, b) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 10 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 10a Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 10a Abs. 2 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 11 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 11 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | Titel 3. | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 12 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 12 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 12 Abs. 2 | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 12 Abs. 3 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 12 Abs. 4 | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 12 Abs. 5 | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, a) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, b) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, c) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, d) | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, e) | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, f) | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, g) | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, h) | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 1, i) | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 2 | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 13 Abs. 3 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 14 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 14 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 14 Abs. 2 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 15 | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 15 Abs. 2, a) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 15 Abs. 3 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 15 Abs. 4 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 16a | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 17 Abs. 3 | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 18 Abs. 2 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 19 Abs. 1, a) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 19 Abs. 1, f) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 19 Abs. 1, g) | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 19 Abs. 1, i) | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 19a | Titel geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 19a Abs. 1 | aufgehoben | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 19a Abs. 2 | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 19a Abs. 3 | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 20 Abs. 1 | geändert | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 20 Abs. 2a | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 24 Abs. 2 | eingefügt | GS 2020/046 |
+| 30.04.2020 | 01.09.2020 | § 26 Abs. 1 | aufgehoben | GS 2020/046 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.09.2000 | 09.12.2000 | Erstfassung | GS 26, 867 |
+| Erlasstitel | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| Ingress | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 1 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 2 Abs. 1, a) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 2 Abs. 1, b) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 2 Abs. 1, b1) | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 2 Abs. 1, c) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 2 Abs. 1, d) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 2 Abs. 1, e) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 2 Abs. 1, f) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 2 Abs. 1, k) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 3 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 3 Abs. 2, a) | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
+| § 3 Abs. 2, a) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 3 Abs. 2, c) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 3 Abs. 4 | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| Titel 2. | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 4 | 28.08.2008 | 08.11.2008 | Titel geändert | GS 29, 919 |
+| § 4 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 4 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 4 Abs. 1, d) | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
 | § 4 Abs. 1, e) | 28.08.2008 | 08.11.2008 | eingefügt | GS 29, 919 |
+| § 4 Abs. 1, e) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 5 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 5 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 5 Abs. 1, c) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 5 Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 5 Abs. 2, c) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 5a | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 5b | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 5c | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 5d | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 6 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 6 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 6 Abs. 1, a) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 6 Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 6 Abs. 3 | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 6 Abs. 4 | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 6a | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 6b | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 7 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
 | § 7 Abs. 1 | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
+| § 7 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 7 Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 7a | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 7b | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 7c | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 7d | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
 | § 8 | 26.01.2006 | 08.04.2006 | totalrevidiert | GS 28, 675 |
+| § 8 | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
 | § 8 Abs. 3 | 30.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
+| § 9 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 9 Abs. 1a | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 9 Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 9 Abs. 3, b) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 10 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 10a | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
+| § 10a Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 10a Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 11 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 11 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| Titel 3. | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 12 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 12 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 12 Abs. 2 | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 12 Abs. 3 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 12 Abs. 4 | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 12 Abs. 5 | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 13 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 13 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 13 Abs. 1, a) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 13 Abs. 1, b) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 13 Abs. 1, c) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 13 Abs. 1, d) | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 13 Abs. 1, e) | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 13 Abs. 1, f) | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 13 Abs. 1, g) | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 13 Abs. 1, h) | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 13 Abs. 1, i) | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 13 Abs. 2 | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 13 Abs. 3 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 14 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 14 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 14 Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 15 | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 15 Abs. 2, a) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 15 Abs. 3 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 15 Abs. 4 | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
+| § 15 Abs. 4 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 16a | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 17 Abs. 3 | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
 | Titel 4. | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 18 | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
 | § 18 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 18 Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 18 Abs. 4 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 18 Abs. 5 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 18a | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
@@ -428,11 +714,21 @@ GS 26, 867
 | § 18d | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 18e | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 19 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 19 Abs. 1, a) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 19 Abs. 1, f) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 19 Abs. 1, g) | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 19 Abs. 1, h) | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
 | § 19 Abs. 1, h) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 19 Abs. 1, i) | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
 | § 19 Abs. 1, k) | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
 | § 19a | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
+| § 19a | 30.04.2020 | 01.09.2020 | Titel geändert | GS 2020/046 |
+| § 19a Abs. 1 | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
+| § 19a Abs. 2 | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 19a Abs. 3 | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
 | § 20 | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
+| § 20 Abs. 1 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| § 20 Abs. 2a | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
 | § 20a | 28.08.2008 | 08.11.2008 | totalrevidiert | GS 29, 919 |
 | § 20a | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/015 |
 | § 20a Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
@@ -441,14 +737,15 @@ GS 26, 867
 | § 20a Abs. 4 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 24 Abs. 1 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
 | § 24 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 24 Abs. 2 | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
+| § 26 Abs. 1 | 30.04.2020 | 01.09.2020 | aufgehoben | GS 2020/046 |
 | § 26 Abs. 2, a) | 30.11.2006 | 01.01.2008 | aufgehoben | GS 29, 11 |
 | § 26a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 
-[^1]: SR 235.1
-[^2]: BGS 111.1
-[^3]: BGS 641.1
-[^4]: BGS 162.1
+[^1]: BGS 111.1
+[^2]: BGS 162.1
+[^3]: BGS 171.1
+[^4]: BGS 154.11
 [^5]: BGS 154.11
-[^6]: BGS 154.11
-[^7]: GS 22, 19 (BGS 152.3)
-[^8]: Inkrafttreten am 9. Dezember 2000
+[^6]: GS 22, 19 (BGS 152.3)
+[^7]: Inkrafttreten am 9. Dezember 2000
