@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.432"
 title: "Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt"
 lang: "fr"
-version: "2017-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.432/versions/2323/show_as_json"
+version: "2020-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.432/versions/2787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18879"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>fixant les indemnités diverses et de déplacement à verser au personnel ouvrier et aux cantonniers du Service de la mobilité \*
 
-du 17.12.1997 (état 01.07.2017)
+du 17.12.1997 (état 01.09.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -99,7 +99,7 @@ arrête:
 
 ###### Art. 7 Habillement
 
-<sup>1</sup> L'Etat fournit gratuitement à l'ouvrier et au cantonnier les habits de travail nécessaires à l'accomplissement de sa fonction. L'ouvrier ou le cantonnier touche une indemnité forfaitaire annuelle de 100 francs pour s'équiper de chaussures de sécurité conformes à la norme en vigueur. Ce montant sera porté par le bénéficiaire, sur sa note de frais du mois d'octobre de chaque année. Les particularités et les exceptions seront traitées par la direction du Service de la mobilité. \*
+<sup>1</sup> L'Etat fournit gratuitement à l'ouvrier et au cantonnier les habits de travail nécessaires à l'accomplissement de sa fonction. L'ouvrier ou le cantonnier touche une indemnité forfaitaire annuelle de 200 francs pour s'équiper de chaussures de sécurité conformes à la norme en vigueur. Ce montant sera porté par le bénéficiaire, sur sa note de frais du mois d'octobre de chaque année. Les particularités et les exceptions seront traitées par la direction du Service de la mobilité. \*
 
 <sup>2</sup> L'entretien des habits de travail est à la charge des ouvriers et des cantonniers.
 
@@ -162,6 +162,7 @@ RCV RO/AGS 1998 f 277 | d 305
 | 22.12.2017 | 01.01.2011 | Art. 4 al. 2 | modifié | BO/Abl. 52/2010 |
 | 22.12.2017 | 01.01.2011 | Art. 4 al. 3 | introduit | BO/Abl. 52/2010 |
 | 22.12.2017 | 01.01.2011 | Art. 4 al. 4 | introduit | BO/Abl. 52/2010 |
+| 23.12.2020 | 01.09.2020 | Art. 7 al. 1 | modifié | RO/AGS 2020-131 |
 
 # Tableau des modifications par disposition
 
@@ -205,4 +206,5 @@ RCV RO/AGS 1998 f 277 | d 305
 | Art. 5 al. 6 | 16.08.2017 | 01.07.2017 | modifié | BO/Abl. 34/2017 |
 | Art. 7 al. 1 | 23.04.2008 | 01.07.2008 | modifié | BO/Abl. 26/2008 |
 | Art. 7 al. 1 | 16.08.2017 | 01.07.2017 | modifié | BO/Abl. 34/2017 |
+| Art. 7 al. 1 | 23.12.2020 | 01.09.2020 | modifié | RO/AGS 2020-131 |
 | Art. 9 al. 1 | 22.12.2010 | 01.01.2011 | modifié | BO/Abl. 52/2010 |
