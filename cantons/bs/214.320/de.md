@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.320"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188872/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/222916/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3736"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Amtliche Vermessung: Verordnung
 
 Verordnung über die amtliche Vermessung
 (VOAV)
-Vom 7. August 2012 (Stand 1. Juli 2020)
+Vom 7. August 2012 (Stand 1. September 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über Geoinformation (GeoIG) vom 5. Oktober 2007 1), die Verordnung über Geoinformation (GeoIV) vom 21. Mai 2008 2), die Verordnung über die geografischen Namen (GeoNV) vom 21. Mai 2008 3), die Verordnung über die amtliche Vermessung (VAV) vom 18.
 November 1992 4), die Technische Verordnung des VBS über die amtliche Vermessung (TVAV) vom
@@ -146,23 +146,33 @@ Kantonale Ergänzungen der amtlichen Vermessung
 Der kantonale Objektkatalog ergänzt jenen des Bundes wie folgt: 14)
 a)
 Informationsebene Servitute (Dienstbarkeitsgrenzen),
-b) 15) …
-c) 16) …
-d) Informationsebene Strassenparzellen,
-e) 17) …
+b) 15)
+…
+16)
+c)
+…
+d) 17)
+…
+18)
+e)
+…
 f)
 Leitungskataster,
-g) 3D-Stadtmodell,
-h) weitere Themen und Objekte können aufgenommen werden.
+g)
+3D-Stadtmodell,
+h)
+weitere Themen und Objekte können aufgenommen werden.
 
 14)
 15)
 16)
 17)
+18)
 
 Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
 Aufgehoben am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
 Aufgehoben am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
+Aufgehoben am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
 Aufgehoben am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
 
 2
@@ -172,20 +182,27 @@ Amtliche Vermessung: Verordnung
 214.320
 
 Zusätzlich zu den Informationsebenen nach Bundesrecht werden im Plan für das Grundbuch folgende
-Themen dargestellt: 18)
-a) 19) Servitute (Dienstbarkeitsgrenzen),
-b) 20) statische Waldgrenzen,
-c) 21) Strassen- und Weglinien,
-d) 22) Baulinien,
-e) 23) Bäume im öffentlichen Raum.
+Themen dargestellt: 19)
+a) 20)
+Servitute (Dienstbarkeitsgrenzen),
+21)
+b)
+statische Waldgrenzen,
+c) 22)
+Strassen- und Weglinien,
+23)
+d)
+Baulinien,
+e) 24)
+Bäume im öffentlichen Raum.
 2
 
 Das Grundbuch- und Vermessungsamt legt im Rahmen der Vorschriften die Datenbeschreibung und
-die Objektdefinitionen sowie den Detaillierungsgrad fest und sorgt für die Kompatibilität mit kantonalen Informationssystemen. 24)
+die Objektdefinitionen sowie den Detaillierungsgrad fest und sorgt für die Kompatibilität mit kantonalen Informationssystemen. 25)
 4
 Das Grundbuch- und Vermessungsamt kann Strassen- und Luftaufnahmen zur Dokumentation und
 Vermessung von Objekten im öffentlichen Interesse erfassen. Das Grundbuch- und Vermessungsamt
-kann die Luftaufnahmen der Öffentlichkeit zur Verfügung stellen sowie die Strassenaufnahmen anderen öffentlichen Organen für die Erfüllung ihrer gesetzlichen Aufgabe in anonymisierter Form bereitstellen. 25)
+kann die Luftaufnahmen der Öffentlichkeit zur Verfügung stellen sowie die Strassenaufnahmen anderen öffentlichen Organen für die Erfüllung ihrer gesetzlichen Aufgabe in anonymisierter Form bereitstellen. 26)
 3
 
 § 9
@@ -239,7 +256,6 @@ zu beantragen, wenn damit die Durchschneidung von Grundstücken beseitigt oder v
 gleichzeitig ein unveränderlicher und einfacher Grenzverlauf gesichert wird.
 1
 
-18)
 19)
 20)
 21)
@@ -247,6 +263,7 @@ gleichzeitig ein unveränderlicher und einfacher Grenzverlauf gesichert wird.
 23)
 24)
 25)
+26)
 
 Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
 Eingefügt am 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
@@ -273,10 +290,12 @@ IV. Anbringen von Grenzzeichen
 Zu vermarken sind:
 a)
 die Grenzen der im Grundbuch eingetragenen Liegenschaften und der flächenmässig ausgeschiedenen, selbständigen und dauernden Rechte;
-b) die Grenzen der öffentlichen Strassen, Plätze und Wege (Allmendgrenzen);
+b)
+die Grenzen der öffentlichen Strassen, Plätze und Wege (Allmendgrenzen);
 c)
 die Kantons- und Gemeindegrenzen;
-d) die Dienstbarkeitsgrenzen, sofern die Vermarkung vereinbart ist oder von den Beteiligten
+d)
+die Dienstbarkeitsgrenzen, sofern die Vermarkung vereinbart ist oder von den Beteiligten
 verlangt wird.
 
 § 16
@@ -296,8 +315,10 @@ Verzicht auf Grenzzeichen (Art. 17 Abs. 2 VAV)
 
 Auf das Anbringen von Grenzzeichen kann verzichtet werden:
 a)
-bei Grundstücken, auf denen die Grenzzeichen durch landwirtschaftliche Nutzung oder andere Einwirkungen wie Rutschungen dauernd gefährdet sind,
-b) bei Feld- und Waldwegen, ausgenommen die aufstossenden Grundstücksgrenzen.
+bei Grundstücken, auf denen die Grenzzeichen durch landwirtschaftliche Nutzung oder
+andere Einwirkungen wie Rutschungen dauernd gefährdet sind,
+b)
+bei Feld- und Waldwegen, ausgenommen die aufstossenden Grundstücksgrenzen.
 
 2
 
@@ -311,7 +332,8 @@ Vorübergehender Verzicht auf Grenzzeichen (Art. 16 Abs. 2 VAV)
 Das Anbringen von Grenzzeichen kann zeitlich zurückgestellt werden:
 a)
 wenn es durch Hindernisse, deren sofortige Beseitigung nicht zumutbar ist, verunmöglicht ist,
-b) solange die Grenzzeichen durch laufende oder bevorstehende Baumassnahmen gefährdet
+b)
+solange die Grenzzeichen durch laufende oder bevorstehende Baumassnahmen gefährdet
 sind,
 c)
 wenn Grenzänderungen vorgesehen sind.
@@ -366,9 +388,9 @@ vom 20. Mai 1999 anzuwenden.
 1
 
 VII. Flächenmasse
-§ 23 26)
+§ 23 27)
 
-Flächenmass bei der Erneuerung (Art. 5 TVAV)
+…
 
 VIII. Öffentliche Auflage
 § 24
@@ -399,12 +421,14 @@ Der Regierungsrat genehmigt die Vermessungswerke.
 Dem Genehmigungsantrag über Erneuerungen sind beizulegen:
 a)
 der technische Bericht über den Gang der Arbeiten,
-b) die Aufstellung über die Erstellungskosten und deren Aufteilung,
+b)
+die Aufstellung über die Erstellungskosten und deren Aufteilung,
 c)
 der Verifikationsbericht,
-d) das Verzeichnis der erledigten Einsprachen und der hängigen Beschwerden.
+d)
+das Verzeichnis der erledigten Einsprachen und der hängigen Beschwerden.
 
-26)
+27)
 
 § 23 aufgehoben durch Ziff. II des RRB vom 13. 8. 2013 (wirksam seit 1. 11. 2013).
 
@@ -452,21 +476,26 @@ Vermessungsamt von allen Änderungen Kenntnis zu geben, die eine örtliche Aufna
 z.B. die Erstellung von Neu- und Umbauten oder der Abbruch von Gebäuden.
 4
 Meldepflichtig bei Veränderungen sind:
-a)
+a) 28)
 die Gemeinden und kantonalen Behörden gemäss ihren Zuständigkeiten über Bau- und
-Strassenlinien, Zonenpläne und Gewässerschutzzonen, Bauten und Einrichtungen in der Allmend, Hausnummern und statistische Einteilungen,
-b) die Bahnunternehmungen über Bauten in Bahnarealen,
+Strassenlinien, Hausnummern sowie den öffentlichen Raum betreffend Bauten, Einrichtungen und Bäume,
+b)
+die Bahnunternehmungen über Bauten in Bahnarealen,
 c)
 die für das Forstwesen zuständige Behörde über Waldgrenzen, Abgrenzungen der Nutzungszonen, Waldwege sowie Rodungen und Aufforstungen,
-d) das zuständige Departement über Rebgebiete,
+d)
+das zuständige Departement über Rebgebiete,
 e)
 die für Baubewilligungen zuständige Behörde über Baubewilligungen,
 f)
 die Gebäudeversicherung über Gebäudeversicherungswerte,
-g) die Nomenklaturkommission und die Gemeindebehörden über Strassennamen und andere Benennungen,
-h) die als Beteiligte dem Leitungskataster angeschlossenen Gemeinden, Behörden und Betriebe
-sowie Private, welche Leitungen im öffentlichen Raum bauen oder betreiben, über Leitungen
-mit ihren ober- und unterirdischen baulichen Anlagen.
+g)
+die Nomenklaturkommission und die Gemeindebehörden über Strassennamen und andere
+Benennungen,
+h)
+die als Beteiligte dem Leitungskataster angeschlossenen Gemeinden, Behörden und
+Betriebe sowie Private, welche Leitungen im öffentlichen Raum bauen oder betreiben,
+über Leitungen mit ihren ober- und unterirdischen baulichen Anlagen.
 1
 
 § 29
@@ -478,12 +507,15 @@ Für die laufende Nachführung gelten grundsätzlich folgende Fristen:
 a)
 Informationsebenen «Liegenschaften» und «Servitute»: innert Wochenfrist seit der Eintragungsmeldung durch das Grundbuch,
 
+28)
+
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+
 6
 
 Amtliche Vermessung: Verordnung
 
 b)
-
 c)
 d)
 e)
@@ -492,13 +524,12 @@ e)
 
 214.320
 
-bewilligungspflichtige bauliche Veränderungen sowie weitere bauliche Veränderungen, die
-eine Nachführung des Datenbestandes der amtlichen Vermessung erfordern: innert eines
-Jahres seit der Meldung der Fertigstellung,
+bewilligungspflichtige bauliche Veränderungen sowie weitere bauliche Veränderungen,
+die eine Nachführung des Datenbestandes der amtlichen Vermessung erfordern: innert eines Jahres seit der Meldung der Fertigstellung,
 Leitungen: innert Wochenfrist nach der Feldvermessung,
 alle übrigen Datenebenen: innert Monatsfrist seit der Meldung durch die zuständigen Behörden.
-Projektierte Mutationen der Informationsebene «Liegenschaften» und «Servitute»: Grundbuchanmeldung innert drei Jahren nach Ablieferung der Mutationsakten. Unterbleibt die fristgerechte Anmeldung beim Grundbuch, erfolgt die Löschung der projektierten Mutation von
-Amtes wegen.
+Projektierte Mutationen der Informationsebene «Liegenschaften» und «Servitute»:
+Grundbuchanmeldung innert drei Jahren nach Ablieferung der Mutationsakten. Unterbleibt die fristgerechte Anmeldung beim Grundbuch, erfolgt die Löschung der projektierten Mutation von Amtes wegen.
 
 Die periodische Nachführung erfolgt mindestens alle 12 Jahre.
 
@@ -510,6 +541,9 @@ Das Grundbuch- und Vermessungsamt legt Inhalt und Darstellung der Grenzmutations
 2
 Es stellt die Übereinstimmung zwischen der amtlichen Vermessung, den kantonalen Ergänzungen
 und dem Grundbuch sicher.
+3
+Die Allmendparzellen können vom Grundbuch- und Vermessungsamt von Amtes wegen auf einen
+einfachen Grenzverlauf angepasst werden. 29)
 1
 
 E. Unterhalt (Art. 31 Abs. 1 VAV)
@@ -519,7 +553,7 @@ Bestand der Vermessung und Strafbestimmungen
 
 Die Grundeigentümerinnen und Grundeigentümer haben die Grenzzeichen und Vermessungsfixpunkte vor Schaden zu bewahren und dem Grundbuch- und Vermessungsamt von allfälligen Beschädigungen Mitteilung zu machen.
 2
-Grenzverrückung sowie Beseitigung von Vermessungszeichen und staatlichen Grenzzeichen sind gemäss Art. 256 und Art. 257 des Strafgesetzbuches vom 21. Dezember 1937 strafbar. 27)
+Grenzverrückung sowie Beseitigung von Vermessungszeichen und staatlichen Grenzzeichen sind gemäss Art. 256 und Art. 257 des Strafgesetzbuches vom 21. Dezember 1937 strafbar. 30)
 1
 
 § 32
@@ -549,27 +583,28 @@ Durch Bauarbeiten beschädigte oder zerstörte Vermessungszeichen und Grenzzeich
 das Grundbuch- und Vermessungsamt zu Lasten der Bauherrschaft rekonstruiert.
 1
 
-§ 35
+29)
+30)
 
-Daten, Akten und Verzeichnisse (Art. 85 und 87 TVAV)
-
-Das Grundbuch- und Vermessungsamt ist für den Unterhalt der Daten, Akten und Verzeichnisse der
-amtlichen Vermessung verantwortlich und führt Datenverwaltungs- und Datensicherungsdokumente
-über die Daten der amtlichen Vermessung.
-1
-
-27)
-
+Eingefügt am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
 Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 
 7
 
 Amtliche Vermessung: Verordnung
 
+§ 35
+
 214.320
 
-Es trifft die notwendigen weiteren Massnahmen zur Verwaltung, Aufbewahrung, Sicherung und Archivierung der Daten, Akten und Verzeichnisse.
+Daten, Akten und Verzeichnisse (Art. 85 und 87 TVAV)
+
+Das Grundbuch- und Vermessungsamt ist für den Unterhalt der Daten, Akten und Verzeichnisse der
+amtlichen Vermessung verantwortlich und führt Datenverwaltungs- und Datensicherungsdokumente
+über die Daten der amtlichen Vermessung.
 2
+Es trifft die notwendigen weiteren Massnahmen zur Verwaltung, Aufbewahrung, Sicherung und Archivierung der Daten, Akten und Verzeichnisse.
+1
 
 § 36
 1
@@ -579,7 +614,8 @@ Archivierung (Art. 88 TVAV)
 Das Grundbuch- und Vermessungsamt übernimmt die Aufbewahrung und Archivierung
 a)
 sämtlicher technischer Dokumente, die nicht der Nachführung unterliegen,
-b) der abgelösten Bestandteile der amtlichen Vermessung in Absprache mit dem Staatsarchiv.
+b)
+der abgelösten Bestandteile der amtlichen Vermessung in Absprache mit dem Staatsarchiv.
 
 F. Kantonale Nomenklaturkommission
 § 37
@@ -591,10 +627,12 @@ aus mindestens fünf Mitgliedern und wird vom Regierungsrat für eine Amtsdauer 
 gewählt. Ihr gehören an:
 a)
 Kantonsgeometerin oder Kantonsgeometer, Präsidentin oder Präsident
-b) Staatsarchivarin oder Staatsarchivar
+b)
+Staatsarchivarin oder Staatsarchivar
 c)
 Vertreterin oder Vertreter der Gemeinde Riehen
-d) Vertreterin oder Vertreter der Gemeinde Bettingen.
+d)
+Vertreterin oder Vertreter der Gemeinde Bettingen.
 1
 
 § 38
@@ -611,9 +649,12 @@ Aufgaben
 
 Die Aufgaben der Nomenklaturkommission sind:
 a)
-Überprüfung der geografischen Namen der amtlichen Vermessung und Abgabe einer Empfehlung an die für die amtliche Vermessung zuständige Stelle.
-b) Erarbeitung von Benennungsvorschlägen für die Namen von Kantonsstrassen und von
-Strassen der Stadt Basel zu Handen der Vorsteherin oder des Vorstehers des Justiz- und Si cherheitsdepartements.
+Überprüfung der geografischen Namen der amtlichen Vermessung und Abgabe einer
+Empfehlung an die für die amtliche Vermessung zuständige Stelle.
+b)
+Erarbeitung von Benennungsvorschlägen für die Namen von Kantonsstrassen und von
+Strassen der Stadt Basel zu Handen der Vorsteherin oder des Vorstehers des Justiz- und
+Sicherheitsdepartements.
 c)
 Überprüfung der vom zuständigen Gemeinderat zur Festlegung vorgesehenen Namen von
 Strassen auf Gemeindegebiet und Abgabe einer Empfehlung.
