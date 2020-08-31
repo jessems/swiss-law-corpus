@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.310"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2013-12-08"
-source: "https://www.lexfind.ch/tolv/187214/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4427"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung über das Grundbuch
 
 1)
 
-Vom 16. Dezember 2003 (Stand 8. Dezember 2013)
+Vom 16. Dezember 2003 (Stand 1. September 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Ausführung von § 204, § 206 und § 228 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911 2), 3)
 beschliesst:
@@ -65,12 +65,21 @@ kombinierten System der Fortnummerierung (neue Parzellen) sowie der Indexerhöhu
 Flächenänderung bestehender Parzellen).
 1
 
+§ 4
+
+Strassen- und Allmendparzellen
+
+Allmend wird in Form von Allmendparzellen im Grundbuch als Grundstücke geführt. Die zuständige
+Behörde veranlasst die dazu erforderliche Anmerkung. 7)
+1
+
 1)
 2)
 3)
 4)
 5)
 6)
+7)
 
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. 3. 2004.
 SG 211.100.
@@ -79,35 +88,27 @@ Ingress in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
 § 1 Abs. 3 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
 § 2a eingefügt durch § 3 Ziff. 22 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
 153.110).
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
 
 1
 
 Grundbuchverordnung
-
-§ 4
+2
 
 214.310
 
-Strassen- und Allmendparzellen
+Die Nummerierung erfolgt sektionsweise, beginnend mit 9000. 8)
 
-Dem Gemeingebrauch dienende Strassen, Plätze und dergleichen sowie die öffentlichen Gewässer,
-die nicht als Allmendparzellen im Grundbuch aufgenommen sind, werden als Strassenparzellen bezeichnet. Sie werden in einem EDV-Register geführt, welchem keine Grundbuchwirkung zukommt.
-Die Nummerierung erfolgt sektionsweise, beginnend mit 9000.
-2
-Dem öffentlichen Gebrauch dienende Grundstücke, die nicht im Privateigentum stehen, können gestützt auf eine Aufnahmeerklärung der zuständigen Behörde als Allmendparzellen in das Grundbuch
-aufgenommen werden. Die Aufnahme hat in jedem Fall zu erfolgen, wenn Rechte und Lasten an der artigen Grundstücken zur Eintragung gebracht werden sollen.
-1
-
-§ 4a 7)
-Die Zuordnung des Eigentums öffentlich-rechtlicher Grundeigentümer zum Finanz- oder zum Verwaltungsvermögen sowie eine Ansprechstelle werden der Eigentumsbezeichnung im Sinne einer Be merkung gemäss Art. 130 GBV beigefügt. 8)
+§ 4a 9)
+Die Zuordnung des Eigentums öffentlich-rechtlicher Grundeigentümer zum Finanz- oder zum Verwaltungsvermögen sowie eine Ansprechstelle werden der Eigentumsbezeichnung im Sinne einer Be merkung gemäss Art. 130 GBV beigefügt. 10)
 2
 Änderungen einer Zuordnung sind dem Grundbuch- und Vermessungsamt durch die zuständige Stelle unverzüglich mitzuteilen.
 3
 Präzisierende Bemerkungen zum Eigentum und deren Änderungen bezüglich Rechte des Kantons
-oder der Einwohnergemeinde der Stadt Basel bedürfen jeweils der Zustimmung der Immobilien BaselStadt (IBS). 9)
+oder der Einwohnergemeinde der Stadt Basel bedürfen jeweils der Zustimmung der Immobilien BaselStadt (IBS). 11)
 1
 
-§ 5 10)
+§ 5 12)
 
 Anmerkungsgrundstücke
 
@@ -130,30 +131,12 @@ können auch gesondert auf dem Hauptgrundstück wie auch auf dem Anmerkungsgrund
 Grundbuchanmeldung
 
 Grundbucheintragungen werden nur auf Anmeldung hin vorgenommen. Vorbehalten bleiben die in
-Gesetz und Verordnung vorgesehenen Ausnahmen, in denen das Verfahren von Amtes wegen eingeleitet wird, insbesondere Berichtigungen und Löschungen gemäss Art. 976, 976c und 977 ZGB. 11)
+Gesetz und Verordnung vorgesehenen Ausnahmen, in denen das Verfahren von Amtes wegen eingeleitet wird, insbesondere Berichtigungen und Löschungen gemäss Art. 976, 976c und 977 ZGB. 13)
 2
 Bei einer Änderung des Eigentums infolge Universalsukzession (z.B. Erbgang, Fusion, Gütergemeinschaft) können die erforderlichen Eintragungen auf sämtlichen betroffenen Grundstücken vorgenommen werden, selbst wenn sie in der Grundbuchanmeldung nicht aufgeführt sind.
 1
 
-7)
-8)
-9)
-10)
-11)
-
-§ 4a eingefügt durch RRB vom 8. 8. 2006 (wirksam seit 21. 10. 2006).
-§ 4a Abs. 1 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-§ 4a Abs. 3 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-§ 5 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-§ 6 Abs. 1 geändert durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-
-2
-
-Grundbuchverordnung
-
-§ 6a 12)
-
-214.310
+§ 6a 14)
 
 Mangelhafte Anträge
 
@@ -164,7 +147,7 @@ Handelt es sich um nachreichbare fehlende oder fehlerhafte Belege (Art. 2 lit. g
 anmeldenden Person zur Behebung des Mangels eine Frist von 14 Tagen erteilt (Art. 87 Abs. 2 GBV).
 1
 
-§ 6b 13)
+§ 6b 15)
 
 Bereinigungsverfahren
 
@@ -172,7 +155,31 @@ Das Verfahren für die Löschung bedeutungsloser Einträge richtet sich nach den
 976, 976a und 976b ZGB.
 1
 
-§ 6c 14)
+8)
+9)
+10)
+11)
+12)
+13)
+14)
+15)
+
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+§ 4a eingefügt durch RRB vom 8. 8. 2006 (wirksam seit 21. 10. 2006).
+§ 4a Abs. 1 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+§ 4a Abs. 3 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+§ 5 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+§ 6 Abs. 1 geändert durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+§ 6a eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+§ 6b eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+
+2
+
+Grundbuchverordnung
+
+214.310
+
+§ 6c 16)
 Lasten in einem Gebiet auf einer Mehrzahl von Grundstücken materiell bedeutungslose Dienstbarkeiten, Vor- oder Anmerkungen, kann vom Grundbuch- und Vermessungsamt von Amtes wegen deren
 Bereinigung angeordnet werden (Art. 976c Abs. 1 ZGB).
 2
@@ -191,27 +198,28 @@ Das Grundbuch- und Vermessungsamt nimmt die Bereinigung vor, wenn innert 30 Tage
 Veröffentlichung keine Einsprache erhoben wurde.
 1
 
-§ 7 15)
+§ 7
 
 Veröffentlichungen
 
-Der Erwerb des Eigentums an Grundstücken wird im Kantonsblatt veröffentlicht. Der Erwerb durch
-Erbgang und durch Fusion wird nicht veröffentlicht.
+Der Erwerb des Eigentums an Grundstücken, für den der Grundbucheintrag konstitutiv wirkt, wird
+im Kantonsblatt publiziert. 17)
 2
-Die Veröffentlichung umfasst:
-a)
-Die Nummer, die Fläche, die Art und die Ortsbezeichnung des Grundstücks sowie die Gebäude;
-b) Bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote;
+Die Publikation umfasst insbesondere: 18)
+a) 19)
+die Nummer, die Art und die Ortsbezeichnung des Grundstücks;
+b) 20)
+bei Miteigentum ohne eigenes Grundbuchblatt den Anteil;
+21)
 c)
-Die Namen und den Wohnort oder den Sitz der Personen, die das Eigentum veräussern, und
-derjenigen, die es erwerben.
+die Namen und den Wohnort oder den Sitz der veräussernden und der erwerbenden Personen.
 1
 
-Auf die Veröffentlichung des Erwerbs kleiner Flächen sowie geringfügiger Anteile und Wertquoten
-kann verzichtet werden.
+Auf die Publikation des Erwerbs kleiner Flächen sowie geringfügiger Anteile und Wertquoten kann
+verzichtet werden. 22)
 3
 
-§ 7a 16)
+§ 7a 23)
 
 Eigentumsangaben im Basler Adressbuch
 
@@ -219,26 +227,7 @@ Eigentumsangaben im Basler Adressbuch
 
 Das Grundbuch- und Vermessungsamt stellt die notwendigen Eigentumsangaben für das gedruckte
 Basler Adressbuch zur Verfügung.
-
-12)
-13)
-14)
-15)
-16)
-
-§ 6a eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-§ 6b eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-§ 6c eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-§ 7 in der Fassung des RRB vom 8. 8. 2006 (wirksam seit 21. 10. 2006).
-§ 7a eingefügt durch RRB vom 3. 12. 2013 (wirksam seit 8. 12. 2013).
-
-3
-
-Grundbuchverordnung
-
-§ 8 17)
-
-214.310
+§ 8 24)
 
 Ausstellen von Schuldbriefen
 
@@ -247,12 +236,39 @@ Inhalt gemäss Art. 144 Abs. 6 GBV. Für allfällige andere vorgehende Belastung
 2
 Die Zins-, Abzahlungs- und Kündigungsbestimmungen können in einer separaten Vereinbarung zwischen Gläubigerschaft und Schuldnerschaft festgehalten werden. Im Schuldbrief wird auf diese Vereinbarung verwiesen. Sofern die Vereinbarung nichts anderes vorsieht, ist die Schuld vom Entstehungstag an vierteljährlich auf den 31. März, 30. Juni, 30. September und 31. Dezember gemäss Art.
 73 OR zu verzinsen und unter Einhaltung einer dreimonatigen Kündigungsfrist jederzeit kündbar.
-3
-Bei Register-Schuldbriefen wird auf das Bestehen einer solchen separaten Nebenvereinbarung im
-Grundbuch hingewiesen (Art. 846 Abs. 2 ZGB i.V.m. Art. 106 Abs. 1 GBV).
 1
 
-§ 9 18)
+16)
+17)
+18)
+19)
+20)
+21)
+22)
+23)
+24)
+
+§ 6c eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+§ 7a eingefügt durch RRB vom 3. 12. 2013 (wirksam seit 8. 12. 2013).
+§ 8 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+
+3
+
+Grundbuchverordnung
+
+214.310
+
+Bei Register-Schuldbriefen wird auf das Bestehen einer solchen separaten Nebenvereinbarung im
+Grundbuch hingewiesen (Art. 846 Abs. 2 ZGB i.V.m. Art. 106 Abs. 1 GBV).
+3
+
+§ 9 25)
 
 Begründung von Stockwerkeigentum vor Gebäudeerstellung oder Umbau
 
@@ -260,7 +276,7 @@ Für die Ausstellung der in den Art. 68 und 69 GBV vorgesehenen amtlichen Bestä
 Anzeige der mit den Aufteilungsplänen übereinstimmenden Fertigstellung oder des Umbaus des Gebäudes ist das Bau- und Gastgewerbeinspektorat zuständig.
 1
 
-§ 9a 19)
+§ 9a 26)
 1
 
 Aufteilungspläne
@@ -275,26 +291,38 @@ Dienstbarkeiten und Grundlasten werden mit einem Stichwort im Hauptbuch eingetra
 als Hauptbucheintrag gilt die sogenannte «wörtliche Fassung». Diese umfasst den von den Parteien
 festgesetzten, dinglichen Teil der Eintragung.
 2
-Beschränkt sich die Ausübung einer Dienstbarkeit auf einen Teil des Grundstücks und ist die örtliche
-Lage im Rechtsgrundausweis nicht genügend bestimmbar umschrieben, ist sie in einem Plan darzustellen (Art. 732 Abs. 2 ZGB). 20)
+… 27)
 2bis
-Wird für die Darstellung der Lage kein amtlicher Servitutplan eingereicht, muss der Plan mindestens folgende Voraussetzungen erfüllen: 21)
-a)
-DIN-Format A4 oder A3
-b) aktuelle Parzellengrenzen und Grundstücksnummern
-c)
-kleinster Massstab 1:1'000
-d) Plandatum
-e)
-Unterschrift der Parteien.
-1
-
-… 22)
+… 28)
+3
+… 29)
 4
 Einschränkungen von Dienstbarkeitsrechten können im Rahmen einer Flächenmutation bereinigt
 werden, wenn die Einschränkung durch eine redaktionelle Ergänzung der wörtlichen Fassung der
-Dienstbarkeit umschrieben oder durch einen ergänzenden Plan dargestellt werden kann. 23)
+Dienstbarkeit umschrieben oder durch einen ergänzenden Plan dargestellt werden kann. 30)
+1
+
+§ 10a 31)
+
+Dienstbarkeitspläne
+
+Dienstbarkeitspläne stellen die örtliche Lage der Dienstbarkeit dar. Sie sind grundsätzlich als amtlicher Servitutplan oder in geeigneter Weise auf Basis eines Auszugs aus dem kantonalen Geoportal zu
+erstellen.
+2
+Für Dienstbarkeiten unter Beteiligung von Gemeinwesen ist ein amtlicher Servitutplan einzureichen.
 3
+Sind ein Auszug aus dem Geoportal oder ein amtlicher Servitutplan für die Darstellung der Dienst barkeit nicht geeignet, kann eine andere angemessene Darstellung gewählt werden.
+4
+Dienstbarkeitspläne enthalten mindestens:
+a)
+die Grundstücksnummern;
+b)
+das Plandatum;
+c)
+die Unterschriften der Parteien, sofern der Plan nicht in der öffentlichen Urkunde eingenäht ist;
+d)
+eine eindeutige Vermassung der Dienstbarkeitsgeometrie sowie die aktuellen Parzellengrenzen für Auszüge aus dem Geoportal.
+1
 
 § 11
 
@@ -302,23 +330,26 @@ Rangverhältnisse
 
 Innerhalb der beschränkten dinglichen Rechte und der Vormerkungen sind die Rangverhältnisse
 übersichtlich zu gestalten.
+2
+Ein Pfandrecht darf auf demselben Grundstück nicht in verschiedenen Pfandstellen stehen. Entsteht
+ein solches Rangverhältnis durch Löschung eines vorgehenden Pfandrechtes, muss von den betroffenen Parteien eine entsprechende Bereinigung vorgenommen werden.
 1
 
-17)
-18)
-19)
-20)
-21)
-22)
-23)
+25)
+26)
+27)
+28)
+29)
+30)
+31)
 
-§ 8 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
 § 9 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
 § 9a eingefügt durch RRB vom 18. 12 2012 (wirksam seit 23. 2. 2013).
-§ 10 Abs. 2 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-§ 10 Abs. 2bis eingefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+Aufgehoben am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Aufgehoben am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
 § 10 Abs. 3 aufgehoben durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
 § 10 Abs. 4 beigefügt durch RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
+Eingefügt am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
 
 4
 
@@ -326,9 +357,6 @@ Grundbuchverordnung
 
 214.310
 
-Ein Pfandrecht darf auf demselben Grundstück nicht in verschiedenen Pfandstellen stehen. Entsteht
-ein solches Rangverhältnis durch Löschung eines vorgehenden Pfandrechtes, muss von den betroffenen Parteien eine entsprechende Bereinigung vorgenommen werden.
-3
 Die Änderung eines beschränkten dinglichen Rechtes oder einer Vormerkung (Ausdehnung in Bezug
 auf Belastung, Berechtigung, Dauer oder auf den weiteren Inhalt) darf nur eingetragen werden, wenn
 die im Nachgang stehenden Berechtigten ihre Zustimmung (Rangrücktritt) dazu erteilen.
@@ -340,7 +368,7 @@ Können die erforderlichen Rangrücktrittserklärungen nicht beigebracht werden,
 zu begründen.
 6
 Eine Grundbuchanmeldung wird abgewiesen, wenn durch sie unklare Rangverhältnisse entstehen.
-2
+3
 
 § 12
 1
@@ -371,18 +399,21 @@ Grundbuchs auf Papier. Den Eintragungen im EDV-Grundbuch kommt volle Grundbuchwi
 Auswertungen aus dem Datenbestand
 
 Folgende Auswertungen aus dem Datenbestand können einzeln oder als Listen erstellt werden:
-Die Liste der 24)
+Die Liste der 32)
 a)
 Grundstücke;
-b) Eigentümer und Eigentümerinnen;
+b)
+Eigentümer und Eigentümerinnen;
 c)
 provisorischen Eigentümer und Eigentümerinnen;
-d) Gläubiger und Gläubigerinnen;
+d)
+Gläubiger und Gläubigerinnen;
 e)
 Schuldner und Schuldnerinnen;
 f)
 übrigen Berechtigten;
-g) Gebäude und Strassen.
+g)
+Gebäude und Strassen.
 1
 
 2
@@ -404,34 +435,51 @@ Im Rahmen der Datenschutzgesetzgebung kann das Grundbuch- und Vermessungsamt auf
 der elektronischen Übermittlung Daten von andern Informationssystemen beziehen.
 1
 
-24)
+§ 18
+
+Erweiterter Zugang 33)
+
+Der erweiterte Zugang auf Grundbuchdaten wird Personen und Behörden aufgrund besonderer Vereinbarung mit der zuständigen Behörde durch einen elektronischen Zugang gewährt (Art. 28 GBV). 34)
+a)
+…
+1
+
+32)
+33)
+34)
 
 Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Fassung vom 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
 
 5
 
 Grundbuchverordnung
 
-§ 18 25)
+b)
+c)
 
 214.310
 
-Datenzugriff durch Dritte
-
-Personen und Behörden, welche nicht mit der Grundbuchführung betraut sind, kann nach Genehmi gung der kantonalen Datenschutzaufsichtsstelle durch das Grundbuch- und Vermessungsamt ein direkter Zugriff gewährt werden. Die Zugriffsberechtigung sowie die Einzelheiten des Verfahrens richten
-sich nach den Vorschriften der Art. 28 bis 30 GBV 26).
-a)
 …
-b) …
-c)
 …
-1
 
+…
+…
+4
+Die Zugriffsberechtigung erfolgt gestützt auf die Rollendefinition der zuständigen Behörde für jede
+Benutzerin respektive jeden Benutzer individuell. Benutzerin oder Benutzer können nur natürliche
+Personen sein. 35)
+5
+Werden die bezogenen Daten missbräuchlich bearbeitet, so entzieht die zuständige Behörde die Zugriffsberechtigung unverzüglich (Art. 30 Abs. 3 GBV). Bei begründetem Verdacht auf Missbrauch
+kann die Zugriffsberechtigung entzogen werden. 36)
+6
+Der Zugriff auf Daten des Grundbuchs, das elektronische Generieren eines Grundbuchauszuges sowie das Ausstellen von Zugriffsprotokollauszügen sind gebührenpflichtig. 37)
+7
+Die zuständige Behörde kann private Aufgabenträger einsetzen, um den Datenzugriff über eine elektronische Plattform sowie den elektronischen Geschäftsverkehr zu gewährleisten (Art. 949d ZGB).
+Der private Aufgabenträger kann ermächtigt werden, mit den Benutzerinnen und Benutzern Vereinbarungen abzuschliessen. 38)
 2
 3
-
-…
-…
 
 § 19
 
@@ -471,7 +519,23 @@ einem Stichwortregister vereinheitlicht.
 Dienstbarkeiten, welche eigene Teilstücke als künftig berechtigte oder belastete Grundstücke bezeichnen, werden von Amtes wegen bereinigt, indem diese Teile als Berechtigte oder Belastete gestrichen werden.
 1
 
+35)
+36)
+37)
+38)
+
+Eingefügt am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Eingefügt am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Eingefügt am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+Eingefügt am 25. August 2020, in Kraft seit 1. September 2020 (KB 29.08.2020)
+
+6
+
+Grundbuchverordnung
+
 § 22
+
+214.310
 
 Altrechtliche Einträge
 
@@ -485,23 +549,10 @@ Einführung des eidgenössischen Grundbuchs
 
 Die Überführung der Grundstücke in das EDV-Grundbuch bildet die Grundlage für die Einführung
 des eidgenössischen Grundbuchs.
-1
-
-25)
-26)
-
-§ 18 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 23. 2. 2013).
-§ 18: Abkürzung redaktionell berichtigt.
-
-6
-
-Grundbuchverordnung
-
-214.310
-
-Sind in einer Sektion alle Grundstücke in das EDV-Grundbuch überführt worden, so beschliesst das
-Justizdepartement die Inkraftsetzung des eidgenössischen Grundbuchs und veröffentlicht den Beschluss im Kantonsblatt 27)
 2
+Sind in einer Sektion alle Grundstücke in das EDV-Grundbuch überführt worden, so beschliesst das
+Justizdepartement die Inkraftsetzung des eidgenössischen Grundbuchs und veröffentlicht den Beschluss im Kantonsblatt 39)
+1
 
 § 24
 
@@ -521,10 +572,10 @@ Die Verordnung betreffend Anzeigen des Grundbuchamtes vom 7. April 1917 wird auf
 Wirksamkeit
 
 Diese Verordnung ist zu publizieren; sie bedarf der Genehmigung des Bundes.
-Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit. 28)
+Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit. 40)
 
-27)
-28)
+39)
+40)
 
 § 23 Abs. 2: Einführung des eidgenössischen Grundbuchs per 15. 4. 2004 gemäss Beschluss des Justizdepartements vom 7. 4. 2006 (KtBl 2006 I
 560).
