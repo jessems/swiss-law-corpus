@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.422"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2016-09-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/415.422/versions/1106/show_as_json"
+version: "2020-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/415.422/versions/1433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung der Hochschule Luzern, FH Zentralschweiz
 
 (PVo-HSLU)
 
-vom 06.07.2016 (Stand 01.09.2016)
+vom 06.07.2016 (Stand 01.09.2020)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Dieser Personalverordnung unterstehen die Dozierenden sowie die Assistierenden und wissenschaftlichen Mitarbeitenden der Hochschule Luzern.
 
-<sup>2</sup> Die Artikel 2-7, 12 Absatz 2, 13-14, 17-19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden.
+<sup>2</sup> Die Artikel 2–7, 12–14, 17–19, 21 und 23 gelten zusätzlich für die technischen und administrativen Mitarbeitenden. \*
 
 ###### Art. 2 Verhältnis zum kantonalen Personalrecht
 
@@ -106,9 +106,13 @@ beschliesst:
 
 ###### Art. 12 Beendigung aus Altersgründen
 
-<sup>1</sup> Das Arbeitsverhältnis der Dozierenden endet mit dem Semester, in dem sie das 65. Altersjahr erfüllen.
+<sup>1</sup> Das Arbeitsverhältnis endet spätestens am Monatsende nach der Erfüllung des 65. Altersjahres. Für Dozierende endet es mit dem Semester, in dem sie das 65. Altersjahr erfüllen. \*
 
-<sup>2</sup> Die Direktorin oder der Direktor eines Departementes der Hochschule Luzern kann unter Vorbehalt der Genehmigung der Rektorin oder des Rektors Mitarbeitende nach dem 65. Altersjahr mit einem Arbeitspensum von höchstens 50 Prozent anstellen.
+<sup>2</sup> Aus wichtigen betrieblichen Gründen können Mitarbeitende nach dem Zeitpunkt der ordentlichen Beendigung des Arbeitsverhältnisses aus Altersgründen befristet in einem beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Dieses Arbeitsverhältnis endet spätestens am Monatsende beziehungsweise Semesterende nach der Erfüllung des 70. Altersjahres. \*
+
+<sup>3</sup> In Ausnahmefällen können Mitarbeitende auch nach der Erfüllung des 70. Altersjahres beschäftigt werden. In diesem Fall ist eine erneute befristete Anstellung möglich. \*
+
+<sup>4</sup> Die Anstellungen gemäss Absätze 2 und 3 müssen von der Rektorin oder vom Rektor bewilligt werden. \*
 
 # 4. ARBEITSZEIT
 
@@ -168,9 +172,9 @@ beschliesst:
 
 <sup>2</sup> Die Fachhochschulleitung entscheidet über die Verwendung der Sozialversicherungsprämien, die zufolge Leistungen der Krankentaggeldversicherung den Sozialversicherungen nicht geschuldet sind.
 
-###### Art. 18 Angestellte nach Erfüllung des 65. Altersjahres
+###### Art. 18 Mitarbeitende nach Erfüllung des 65. Altersjahres \*
 
-<sup>1</sup> Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Angestellte nach Erfüllung des 65. Altersjahres während einer allfälligen Probezeit einen Monat und danach maximal 120 Kalendertage.
+<sup>1</sup> Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Mitarbeitende nach Erfüllung des 65. Altersjahres während einer allfälligen Probezeit einen Monat und danach maximal 120 Kalendertage. \*
 
 ###### Art. 19 Vaterschaftsurlaub
 
@@ -208,7 +212,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung tritt am 1. September 2016 in Kraft. Sie ist zu veröffentlichen.
 
-**Informationen zum Erlass**
+**,Informationen zum Erlass**
 
 Ursprüngliche Fundstelle: OGS 2016, 47
 
@@ -218,6 +222,10 @@ Aufgehobener Erlass: Personalverordnung der Hochschule Luzern, FH Zentralschweiz
 
 Die Zwischentitel wurden aus technischen Gründen umnummeriert.
 
+geändert durch:
+
+- Nachtrag vom 8. Mai 2020, in Kraft seit 1. September 2020 (OGS 2020, 21)
+
 OGS 2016, 47
 
 # Änderungstabelle - Nach Beschluss
@@ -225,12 +233,26 @@ OGS 2016, 47
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.07.2016 | 01.09.2016 | Erlass | Erstfassung | OGS 2016, 47 |
+| 08.05.2020 | 01.09.2020 | Art. 1 Abs. 2 | geändert | OGS 2020, 21 |
+| 08.05.2020 | 01.09.2020 | Art. 12 Abs. 1 | geändert | OGS 2020, 21 |
+| 08.05.2020 | 01.09.2020 | Art. 12 Abs. 2 | geändert | OGS 2020, 21 |
+| 08.05.2020 | 01.09.2020 | Art. 12 Abs. 3 | eingefügt | OGS 2020, 21 |
+| 08.05.2020 | 01.09.2020 | Art. 12 Abs. 4 | eingefügt | OGS 2020, 21 |
+| 08.05.2020 | 01.09.2020 | Art. 18 | Titel geändert | OGS 2020, 21 |
+| 08.05.2020 | 01.09.2020 | Art. 18 Abs. 1 | geändert | OGS 2020, 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.07.2016 | 01.09.2016 | Erstfassung | OGS 2016, 47 |
+| Art. 1 Abs. 2 | 08.05.2020 | 01.09.2020 | geändert | OGS 2020, 21 |
+| Art. 12 Abs. 1 | 08.05.2020 | 01.09.2020 | geändert | OGS 2020, 21 |
+| Art. 12 Abs. 2 | 08.05.2020 | 01.09.2020 | geändert | OGS 2020, 21 |
+| Art. 12 Abs. 3 | 08.05.2020 | 01.09.2020 | eingefügt | OGS 2020, 21 |
+| Art. 12 Abs. 4 | 08.05.2020 | 01.09.2020 | eingefügt | OGS 2020, 21 |
+| Art. 18 | 08.05.2020 | 01.09.2020 | Titel geändert | OGS 2020, 21 |
+| Art. 18 Abs. 1 | 08.05.2020 | 01.09.2020 | geändert | OGS 2020, 21 |
 
 [^1]: GDB 415.42
 [^2]: SRL Nr. 51
