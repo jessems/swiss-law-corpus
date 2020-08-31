@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "326.111"
 title: "Kantonale Opferhilfeverordnung"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/119449/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21649"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 326.111
 
 Kantonale Opferhilfeverordnung (KOHV)
-vom 28.04.2010 (Stand 01.05.2016)
+vom 28.04.2010 (Stand 01.09.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 3 und Artikel 8 Absatz 3 des Einführungsgesetzes
-vom 2. September 2009 zum Bundesgesetz über die Hilfe an Opfer von Straf taten (EG OHG1)),
+vom 2. September 2009 zum Bundesgesetz über die Hilfe an Opfer von Straftaten (EG OHG1)),
 auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
 
@@ -37,13 +37,13 @@ Dritter können auf Gesuch hin Kostengutsprachen erteilt werden.
 Art. 3
 1
 Die Soforthilfe umfasst in der Regel höchstens die Kosten für
-a
+a*
 b
 c
 d
 e
 
-21 Tage Notunterkunft,
+35 Nächte Notunterkunft,
 21 Tage Überbrückungsgeld,
 4 Stunden juristische Hilfe,
 10 Stunden psychologische Hilfe,
@@ -172,6 +172,7 @@ Beschluss
 20.10.2010
 20.10.2010
 27.04.2016
+01.07.2020
 
 Inkrafttreten
 28.04.2010
@@ -179,6 +180,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.05.2016
+01.09.2020
 
 Element
 Erlass
@@ -186,12 +188,14 @@ Art. 4 Abs. 3
 Titel T1
 Art. T1-1
 Art. 7 Abs. 1
+Art. 3 Abs. 1, a
 
 Änderung
 Erstfassung
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -200,6 +204,7 @@ BAG-Fundstelle
 10-81
 10-81
 16-036
+20-071
 
 5
 
@@ -208,6 +213,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1, a
 Art. 4 Abs. 3
 Art. 7 Abs. 1
 Titel T1
@@ -215,6 +221,7 @@ Art. T1-1
 
 Beschluss
 28.04.2010
+01.07.2020
 20.10.2010
 27.04.2016
 20.10.2010
@@ -222,6 +229,7 @@ Beschluss
 
 Inkrafttreten
 28.04.2010
+01.09.2020
 01.01.2011
 01.05.2016
 01.01.2011
@@ -231,11 +239,13 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
 10-39
+20-071
 10-81
 16-036
 10-81
