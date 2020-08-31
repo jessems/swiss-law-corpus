@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/9/2"
 title: "Promotionsordnung für die Ausbildung zur dipl. Pflegefachfrau HF oder zum dipl. Pflegefachmann HF an der Pflegeschule Glarus"
 lang: "de"
-version: "2015-08-31"
-source: "https://www.lexfind.ch/tolv/38330/de"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/194257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7530"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ IV B/51/9/2
 Promotionsordnung für die Ausbildung zur dipl.
 Pflegefachfrau HF oder zum dipl. Pflegefachmann HF an
 der Pflegeschule Glarus
-Vom 16. Februar 2015 (Stand 31. August 2015)
+Vom 16. Februar 2015 (Stand 1. September 2020)
 
 Die Aufsichtskommission der Pflegeschule Glarus,
 gestützt auf Artikel 8 der Verordnung des Eidgenössischen Departements
@@ -42,22 +42,26 @@ Mit einer Eignungsprüfung wird geprüft, ob die schulischen und praktischen Vor
 erfüllt sind.
 1
 
-Art. 4
+Art. 4–5 * ……
+Art. 6
+
+Promotion
+
+Promoviert wird, wer in den Lernbereichen Schule und Praxis genügende
+Leistungen erbringt. *
+2
+Ein Bereich gilt als genügend, wenn der Durchschnitt aller beurteilten Leistungsnachweise genügend ist. Die Nachweise richten sich nach dem Beurteilungskonzept. *
 1
 
-Probezeit
+Art. 7
 
-Die Probezeit umfasst den ersten Schulblock der Ausbildung.
+Promotionszeitpunkt
 
-Art. 5
-
-Leistungsnachweis
-
-Die Leistungen der Studierenden werden in den Bereichen Schule und Praxis periodisch geprüft. Der Bereich Schule teilt sich in fach- und situationsorientierte Module auf.
-2
-Als genügend gilt eine Beurteilung, wenn 65 Prozent des maximal möglichen Werts erreicht sind.
-3
-In der Probezeit können ungenügende Arbeiten einmalig wiederholt werden.
+Die Promotion findet statt:
+a. *
+……
+b.
+am Ende des zweiten Ausbildungsjahres;
 1
 
 1)
@@ -69,33 +73,10 @@ SBE 2015 15
 1
 
 IV B/51/9/2
-Art. 6
+am Ende des letzten Schulblocks im dritten Ausbildungsjahr für
+den Bereich Schule.
 
-Promotion
-
-Promoviert wird, wer in den Bereichen Schule und Praxis genügende Leistungen erbringt.
-2
-Der schulische Bereich gilt als genügend, wenn die beiden Teilbereiche
-fach- und situationsorientierte Module genügend sind. Ein Bereich oder ein
-Teilbereich gilt als genügend erfüllt, wenn der Durchschnitt aller beurteilten
-Leistungsnachweise mindestens 65 Prozent des Maximalwerts erreicht und
-mindestens zwei Drittel der einzelnen Leistungsnachweise genügend sind.
-1
-
-Art. 7
-
-Promotionszeitpunkt
-
-Die Promotion findet statt:
-a.
-am Ende der Probezeit;
-b.
-am Ende des zweiten Ausbildungsjahres;
 c.
-am Ende des letzten Schulblocks im dritten Ausbildungsjahr für den
-Bereich Schule.
-1
-
 Art. 8
 
 Promotionsentscheid
@@ -134,30 +115,188 @@ Wiederholung
 
 Sind die Voraussetzungen für eine Diplomierung nicht erfüllt, bestehen folgende Wiederholungsmöglichkeiten:
 a.
-einmalige Wiederholung ohne Verlängerung der Ausbildungszeit, wenn
-die Diplomarbeit oder das Prüfungsgespräch nicht bestanden sind;
-1
-
-2
-
-IV B/51/9/2
+einmalige Wiederholung ohne Verlängerung der Ausbildungszeit,
+wenn die Diplomarbeit oder das Prüfungsgespräch nicht bestanden sind;
+b.
 einmalige Wiederholung des ganzen nicht bestandenen Abschlusspraktikums;
 c.
-einmalige Wiederholung mehrerer Prüfungsteile nach zusätzlicher Ausbildungszeit.
+einmalige Wiederholung mehrerer Prüfungsteile nach zusätzlicher
+Ausbildungszeit.
 2
-Ist das Resultat der Wiederholung erneut ungenügend, gilt die abschliessende Qualifikation definitiv als nicht bestanden.
-b.
+Ist das Resultat der Wiederholung erneut ungenügend, gilt die abschlies sende Qualifikation definitiv als nicht bestanden.
+1
 
 Art. 11
 
 Rechtsschutz
 
 Der Rechtsschutz richtet sich nach Artikel 8 des Einführungsgesetzes zum
-Bundesgesetz über die Berufsbildung1).
+Bundesgesetz über die Berufsbildung 1).
 1
 
 1)
 
+2
+
 GS IV B/51/1
 
+IV B/51/9/2
+Art. 12 *
+
+Übergangsbestimmung zur Änderung vom 2. März 2020
+
+Für Studierende, die ihre Ausbildung vor dem 1. September 2020 begonnen haben, bleibt bis am 31. August 2021 die Fassung dieses Erlasses vom
+31. August 2015 anwendbar.
+1
+
 3
+
+IV B/51/9/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+02.03.2020
+
+01.09.2020
+
+Art. 4
+
+aufgehoben
+
+SBE 2020 11
+
+02.03.2020
+
+01.09.2020
+
+Art. 5
+
+aufgehoben
+
+SBE 2020 11
+
+02.03.2020
+
+01.09.2020
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2020 11
+
+02.03.2020
+
+01.09.2020
+
+Art. 6 Abs. 2
+
+geändert
+
+SBE 2020 11
+
+02.03.2020
+
+01.09.2020
+
+Art. 7 Abs. 1, a.
+
+aufgehoben
+
+SBE 2020 11
+
+02.03.2020
+
+01.09.2020
+
+Art. 12
+
+eingefügt
+
+SBE 2020 11
+
+4
+
+IV B/51/9/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 4
+
+02.03.2020
+
+01.09.2020
+
+aufgehoben
+
+SBE 2020 11
+
+Art. 5
+
+02.03.2020
+
+01.09.2020
+
+aufgehoben
+
+SBE 2020 11
+
+Art. 6 Abs. 1
+
+02.03.2020
+
+01.09.2020
+
+geändert
+
+SBE 2020 11
+
+Art. 6 Abs. 2
+
+02.03.2020
+
+01.09.2020
+
+geändert
+
+SBE 2020 11
+
+Art. 7 Abs. 1, a.
+
+02.03.2020
+
+01.09.2020
+
+aufgehoben
+
+SBE 2020 11
+
+Art. 12
+
+02.03.2020
+
+01.09.2020
+
+eingefügt
+
+SBE 2020 11
+
+5
