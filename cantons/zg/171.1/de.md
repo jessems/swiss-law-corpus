@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/2051/show_as_json"
+version: "2020-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/2127/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden \*
 
 (Gemeindegesetz, GG)
 
-Vom 4. September 1980 (Stand 1. Januar 2020)
+Vom 4. September 1980 (Stand 1. September 2020)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -547,6 +547,20 @@ beschliesst:
 <sup>3</sup> Verlangt jemand eine Leumundsauskunft über sich selbst, bestätigt die Einwohnerkontrolle lediglich die Niederlassung. Angaben über ihren Ruf hat die interessierte Person selber beizubringen.
 
 <sup>4</sup> … \*
+
+###### § 57f<sup>bis</sup> \* Bekanntgabe von Daten durch die Einwohnerkontrolle
+
+<sup>1</sup> Die Einwohnerkontrolle erteilt Behörden oder Verwaltungsstellen unter den Voraussetzungen gemäss §§ 5 ff. des Datenschutzgesetzes Einzel- oder Sammelauskünfte betreffend Name, Vorname, Geschlecht, Geburtsdatum, Zivilstand, aktuelle Adresse, Ort und Datum des Zu- und Wegzugs, Heimatort, Staatsangehörigkeit und Todestag. Gesuch und Auskunft können mündlich oder schriftlich erfolgen.
+
+<sup>2</sup> Die Einwohnerkontrolle erteilt Privaten wie folgt Auskünfte, sofern dadurch nicht schützenswerte Interessen der Betroffenen beeinträchtigt werden:
+
+- a) Einzelauskünfte betreffend Name, Vorname, Geschlecht, aktuelle Adresse (bei Wegzug mit Wegzugsdatum und Wegzugsort) und Todestag werden voraussetzungslos erteilt. Gesuch und Auskunft können mündlich oder schriftlich erfolgen.
+- b) Einzelauskünfte betreffend Geburtsdatum, Zivilstand, Heimatort, Staatsangehörigkeit und Zuzugsort werden erteilt, wenn ein Interesse glaubhaft gemacht wird. Gesuch und Auskunft erfolgen schriftlich.
+- c) Sammelauskünfte betreffend Name, Vorname, Geschlecht, Geburtsdatum, aktuelle Adresse und die in einem bestimmten Zeitraum Zugezogenen werden an natürliche oder juristische Personen mit Wohnsitz bzw. Sitz im Kanton erteilt, wenn ein Interesse glaubhaft gemacht wird und die Daten für einen schützenswerten ideellen Zweck verwendet werden. Die Daten können nach einem oder mehreren der vorgenannten Merkmale sortiert bekanntgegeben werden. Gesuch und Auskunft erfolgen schriftlich. Dritte haben sich unterschriftlich zu verpflichten, die Daten ausschliesslich zum angegebenen Zweck zu verwenden und sie nicht weiterzugeben.
+
+<sup>3</sup> Jede betroffene Person kann von der Einwohnerkontrolle mündlich oder schriftlich Auskunft über diejenigen verlangen, die Daten gemäss Abs. 1 und 2 über sie erhalten haben.
+
+<sup>4</sup> Für das Amt für Migration sowie die Bürger- und Korporationsgemeinden gelten Abs. 1 bis 3 sinngemäss.
 
 ### 2.1.2. Aufgaben
 
@@ -1435,6 +1449,7 @@ GS 22, 95
 | 28.11.2017 | 01.01.2018 | § 45 Abs. 2 | geändert | GS 2017/075 |
 | 12.03.2019 | 23.03.2019 | § 46 Abs. 2 | geändert | GS 2019/020 |
 | 26.09.2019 | 01.01.2020 | § 86 Abs. 1 | geändert | GS 2019/088 |
+| 30.04.2020 | 01.09.2020 | § 57f<sup>bis</sup> | eingefügt | GS 2020/046 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1532,6 +1547,7 @@ GS 22, 95
 | § 57f | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
 | § 57f Abs. 1 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
 | § 57f Abs. 4 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 57f<sup>bis</sup> | 30.04.2020 | 01.09.2020 | eingefügt | GS 2020/046 |
 | § 59 Abs. 1, 3. | 30.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
 | § 59 Abs. 1, 3. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 59 Abs. 1, 5. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
