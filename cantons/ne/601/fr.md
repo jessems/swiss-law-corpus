@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 lang: "fr"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/61555/fr"
+version: "2020-09-01"
+source: "https://www.lexfind.ch/tolv/190929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11630"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur les finances de l'Etat et des communes (LFinEC)
 
 Etat au
-1er septembre 2019
+1er septembre 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat du 28 août 2013,
@@ -167,7 +167,7 @@ du patrimoine financier.
 
 2
 
-Teneur selon L du 7 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019
+Teneur selon L du 7 novembre 2018 (FO 2018 N° 47) avec effet au 1 er janvier 2019
 
 601
 Dépenses
@@ -944,8 +944,8 @@ budgétaires;
 
 12
 
-Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
 601
 c) des diminutions de dépenses dans le compte des investissements.
@@ -1257,7 +1257,7 @@ immobilisations est obligatoire. Le Conseil d’Etat en règle les modalités.
 
 16
 
-Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1 er janvier 2019
+Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019
 
 601
 3
@@ -1793,7 +1793,7 @@ comptes
 consolidés
 
 Art. 8121) 1Les comptes des entités correspondant aux critères de l'article 57
-font l’objet d’une consolidation au plus tard avec les comptes 2021.
+font l’objet d’une consolidation au plus tard avec les comptes 2022.
 2
 
 Dès l'entrée en vigueur de la présente loi et jusqu'à leur consolidation, les
@@ -1821,8 +1821,9 @@ Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 201
 s’applique pas aux comptes de l’exercice 2019)
 19) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne
 s’applique pas aux comptes de l’exercice 2019)
-20) Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
-21) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
+20) Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1 er janvier 2019
+21) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du
+23 juin 2020 (FO 2020 N° 28) avec effet au 1er septembre 2020
 22) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
 23) Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1 er septembre 2019 (ne
 s’applique pas aux comptes de l’exercice 2019)
@@ -1893,6 +1894,14 @@ Le Conseil d’Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécu
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
+Modification temporaire du 26 mai 202028)
+En vue de mettre en œuvre au niveau cantonal les mesures prises par la
+Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est
+dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État
+soumet les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30
+et le 10 août 2020 à l’accord du Grand Conseil, au cours de la session des 29
+et 30 septembre 2020.
+
 24)
 
 Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne
@@ -1900,6 +1909,8 @@ s’applique pas aux comptes de l’exercice 2019)
 25) RLN VII 843
 26) FO 2010 N° 50
 27) RLN IV 567
+28) Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30
+septembre 2020
 
 25
 
@@ -1909,27 +1920,26 @@ ANNEXE
 Les actes législatifs suivants sont modifiés comme suit:
 1. Loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012 (RSN
 151.10)
-Art. 105, let. d28)
-Art. 112, al. 1 et 329)
-Art. 113, al. 1 à 330)
-Art. 114, al. 1 et 231)
-Art. 11532)
+Art. 105, let. d29)
+Art. 112, al. 1 et 330)
+Art. 113, al. 1 à 331)
+Art. 114, al. 1 et 232)
+Art. 11533)
 2. Loi instituant une Caisse de pensions unique pour la fonction
 publique du canton de Neuchâtel (LCPFPub), du 24 juin 2008 (RSN
 152.550)
-Art. 9, al. 333)
+Art. 9, al. 334)
 3. Loi sur les communes (LCo), du 21 décembre 1964 (RSN 171.1)
-Art. 13, al. 134)
-Art. 25, ch. 5, let. g35)
-Art. 3536)
-Art. 42 à 4837)
-Chapitre 4 (art. 57 et 58) 38)
-Chapitre 5 (art. 59 et 60) 39)
-28)
+Art. 13, al. 135)
+Art. 25, ch. 5, let. g36)
+Art. 3537)
+Art. 42 à 4838)
+Chapitre 4 (art. 57 et 58) 39)
+Chapitre 5 (art. 59 et 60) 40)
+29)
 
 Texte inséré dans ladite loi
 Texte inséré dans ladite loi
-30) Texte inséré dans ladite loi
 31) Texte inséré dans ladite loi
 32) Texte inséré dans ladite loi
 33) Texte inséré dans ladite loi
@@ -1938,35 +1948,36 @@ Texte inséré dans ladite loi
 36) Texte inséré dans ladite loi
 37) Texte inséré dans ladite loi
 38) Texte inséré dans ladite loi
-29)
+39) Texte inséré dans ladite loi
+30)
 
 26
 
 601
-Art. 8240)
+Art. 8241)
 4. Loi sur le contrôle des finances (LCCF), du 3 octobre 2006 (RSN 601.3)
-Art. 13, al. 1, let. a41)
+Art. 13, al. 1, let. a42)
 Rapports de
 contrôle d'audit
 interne
 
-Art. 21, note marginale42)
+Art. 21, note marginale43)
 
 Rapport d'audit sur
 les comptes
 annuels de l'Etat
 
-Art. 21a (nouveau) 43)
-Art. 24, al. 144)
+Art. 21a (nouveau) 44)
+Art. 24, al. 145)
 
-39)
+40)
 
 Texte inséré dans ladite loi
 Texte inséré dans ladite loi
-41) Texte inséré dans ladite loi
 42) Texte inséré dans ladite loi
 43) Texte inséré dans ladite loi
 44) Texte inséré dans ladite loi
-40)
+45) Texte inséré dans ladite loi
+41)
 
 27
