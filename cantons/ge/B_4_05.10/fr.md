@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2019-10-02"
-source: "https://www.lexfind.ch/tolv/169827/fr"
+version: "2020-09-02"
+source: "https://www.lexfind.ch/tolv/190231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ B 4 05.10
 
 Tableau historique
 du 1 er juin 2018
-(Entrée en vigueur : 1 er juin 2018)
+(Entrée en vigueur : 1er juin 2018)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 105 et 106 de la constitution de la République et canton de Genève, du 14 octobre 2012;
@@ -98,13 +98,13 @@ b) les magistrats et le personnel du pouvoir judiciaire sur délégation de la c
 c) les magistrats et le personnel de la Cour des comptes sur délégation de la Cour des comptes.
 Art. 4 Instruction publique, formation et jeunesse (DIP) (1)
 1 Le département de l’instruction publique, de la formation et de la jeunesse comprend : (1)
+
 a) le secrétariat général, qui comprend :
 1° l'unité des Hautes écoles,
 2° la direction des finances,
 3° la direction des ressources humaines,
 4° la direction de la gestion des risques et de la qualité, (10)
 5° la direction de la logistique,
-
 6° la direction de l'organisation et de la sécurité de l'information,
 7° la direction des affaires juridiques;
 b) le service de médiation scolaire;
@@ -138,7 +138,7 @@ j) la direction générale de l'enseignement secondaire II, qui comprend :
 1° les 11 établissements du collège de Genève y compris le collège pour adultes,
 2° les 3 établissements de l'école de culture générale y compris l'école de culture générale pour adultes,
 3° le service de l'accueil de l’enseignement secondaire II,
-4° le centre de la transition professionnelle,
+4° le centre de formation pré-professionnelle, (12)
 5° les 7 centres de formation professionnelle;
 k) la direction générale de l'office pour l'orientation, la formation professionnelle et continue, qui comprend :
 1° le service d'information scolaire et professionnelle,
@@ -195,6 +195,7 @@ d) l'office cantonal de la population et des migrations, qui comprend :
 e) l'office cantonal de la protection de la population et des affaires militaires, qui comprend :
 1° le service de la protection civile et des affaires militaires,
 2° le centre d’instruction feu et protection civile,
+
 3° le service de la sécurité incendie et technique,
 4° le centre de la logistique civile et militaire,
 5° l'état-major cantonal de conduite,
@@ -210,7 +211,6 @@ g) l’office cantonal de l’inspection et des relations du travail, qui compre
 3° le service de police du commerce et de lutte contre le travail au noir,
 4° le registre du commerce;
 h) la direction générale de la santé, qui comprend :
-
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
 3° le service du médecin cantonal,
@@ -288,6 +288,7 @@ a) le secrétariat général, qui comprend :
 3° la gestion des risques et de la qualité, (10)
 4° la logistique,
 5° l’organisation et la sécurité de l’information;
+
 b) l’office cantonal des transports, qui comprend :
 1° la direction des transports collectifs,
 2° la direction régionale Lac-Rhône,
@@ -309,7 +310,6 @@ e) l’office cantonal des bâtiments, qui comprend : (3)
 5° la direction pilotage et finance,
 6° la direction transversale et support;
 f) l’office cantonal des systèmes d’information et du numérique, qui comprend : (3)
-
 1° la direction des services aux clients,
 2° la direction des services d’infrastructure,
 3° la direction des services à l'utilisateur,
@@ -380,6 +380,7 @@ e) la direction du support et des opérations de vote, qui comprend :
 3° le dépouillement centralisé,
 4° le centre de compétences des droits politiques;
 f) la direction des affaires juridiques, qui comprend :
+
 1° le service de la législation,
 2° la section des recours au Conseil d’Etat,
 3° le greffe de la Cour d’appel du pouvoir judiciaire;
@@ -432,6 +433,7 @@ Entrée en vigueur
 21.08.2019
 28.08.2019
 25.09.2019
+26.08.2020
 
 01.02.2019
 06.03.2019
@@ -440,6 +442,7 @@ Entrée en vigueur
 28.08.2019
 04.09.2019
 02.10.2019
+02.09.2020
 
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
@@ -458,3 +461,4 @@ a. : 9/1d
 9. n.t. : 3/1f
 10. n.t. : 2/2c, 3/1a 3°, 3/1c 6°, 3/1g 4°, 4/1a 4°, 5/1a 4°, 6/1a 3°, 7/1a 3°, 8/1a 3°, 9/1a 3°, 10/c
 11. n.t. : 5/1f 3°, 5/1f 4°
+12. n.t. : 4/1j 4°
