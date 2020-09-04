@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.12"
 title: "Verordnung zur Bewilligung des Kredits für die kantonale Verwaltung und die Gerichte zur Bewältigung der Auswirkungen des Coronavirus"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/185786/de"
+version: "2020-09-05"
+source: "https://www.lexfind.ch/tolv/190842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32417"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zur Bewilligung des Kredits für die kantonale Verwaltung
 und die Gerichte zur Bewältigung der Auswirkungen des
 Coronavirus
 (COVID-19-Kreditverordnung)
-Vom 7. April 2020 (Stand 1. März 2020)
+Vom 7. April 2020 (Stand 5. September 2020)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 29 Abs. 1 des Gesetzes über den Finanzhaushalt des Kantons
@@ -67,6 +67,10 @@ Die Finanzdirektion
 a) erlässt die erforderlichen Regelungen, insbesondere Instruktionen zur
 Verbuchung der «Corona»-bedingten Ausgaben und
 b) erstattet dem Regierungsrat regelmässig in geeigneter Form Bericht.
+§ 5*
+Geltungsdauer
+1
+Diese Verordnung gilt bis am 31. Dezember 2020.
 
 2
 
@@ -75,18 +79,23 @@ b) erstattet dem Regierungsrat regelmässig in geeigneter Form Bericht.
 Änderungstabelle - Nach Beschluss
 Beschluss
 07.04.2020
+01.09.2020
 
 Inkrafttreten
 01.03.2020
+05.09.2020
 
 Element
 Erlass
+§5
 
 Änderung
 Erstfassung
+eingefügt
 
 GS Fundstelle
 GS 2020/013
+GS 2020/050
 
 3
 
@@ -95,17 +104,22 @@ GS 2020/013
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§5
 
 4
 
 Beschluss
 07.04.2020
+01.09.2020
 
 Inkrafttreten
 01.03.2020
+05.09.2020
 
 Änderung
 Erstfassung
+eingefügt
 
 GS Fundstelle
 GS 2020/013
+GS 2020/050
