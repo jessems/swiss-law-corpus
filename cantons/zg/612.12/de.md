@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.12"
 title: "Verordnung zur Bewilligung des Kredits für die kantonale Verwaltung und die Gerichte zur Bewältigung der Auswirkungen des Coronavirus"
 lang: "de"
-version: "2020-03-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.12/versions/2088/show_as_json"
+version: "2020-09-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.12/versions/2135/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32417"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Bewilligung des Kredits für die kantonale Verwaltung und die 
 
 (COVID-19-Kreditverordnung)
 
-Vom 7. April 2020 (Stand 1. März 2020)
+Vom 7. April 2020 (Stand 5. September 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -46,6 +46,10 @@ beschliesst:
 - a) erlässt die erforderlichen Regelungen, insbesondere Instruktionen zur Verbuchung der «Corona»-bedingten Ausgaben und
 - b) erstattet dem Regierungsrat regelmässig in geeigneter Form Bericht.
 
+###### § 5 \* Geltungsdauer
+
+<sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2020.
+
 GS 2020/013
 
 # Änderungstabelle - Nach Beschluss
@@ -53,12 +57,14 @@ GS 2020/013
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 07.04.2020 | 01.03.2020 | Erlass | Erstfassung | GS 2020/013 |
+| 01.09.2020 | 05.09.2020 | § 5 | eingefügt | GS 2020/050 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.04.2020 | 01.03.2020 | Erstfassung | GS 2020/013 |
+| § 5 | 01.09.2020 | 05.09.2020 | eingefügt | GS 2020/050 |
 
 [^1]: BGS 611.1
 [^2]: BGS 153.1
