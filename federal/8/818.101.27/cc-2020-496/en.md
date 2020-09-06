@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200820/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200820-en-pdf-a.pdf"
+version: "2020-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200907/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200907-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 20 August 2020)
+of 2 July 2020 (Status as of 7 September 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -183,7 +183,6 @@ Armenia
 Aruba
 Bahamas
 Bahrain
-Belgium
 Belize
 Bolivia
 Bosnia and Herzegovina
@@ -192,14 +191,15 @@ Cape Verde
 Chile
 Colombia
 Costa Rica
+Croatia
 Dominican Republic
 Ecuador
-El Salvador
-Eswatini (Swaziland)
 Faroe Islands
+French Polynesia
 Gibraltar
 Guam
 Guatemala
+Guyana
 Honduras
 India
 Iraq
@@ -208,37 +208,39 @@ Israel
 
 4
 
-Amended by No I of the FDHA O of 18 Aug. 2020, in force since 20 Aug. 2020
-(AS 2020 3587).
+Amended by No I of the FDHA O of 4 Sept. 2020, in force since 7 Sept. 2020
+(AS 2020 3645).
 
 COVID-19 Ordinance on International Passenger Transport Measures
 
 818.101.27
 
-Kazakhstan
 Kosovo
 Kuwait
-Kyrgyzstan
-Luxembourg
+Lebanon
+Libya
 Maldives
 Malta
-Mexico
 Moldova
 Monaco
 Montenegro
 Namibia
 North Macedonia
 Occupied Palestinian Territory
-Oman
 Panama
+Paraguay
 Peru
 Qatar
 Romania
+San Marino
 Sint Maarten
 South Africa
 Spain (with the exception of the Canary Islands)
 Suriname
+Trinidad and Tobago
 Turks and Caicos Islands
+Ukraine
+United Arab Emirates
 United States of America
 (including Puerto Rico and the United States Virgin Islands)
 
