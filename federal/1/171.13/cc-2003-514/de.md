@@ -5,1839 +5,891 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Geschäftsreglement des Nationalrates vom 3. Oktober 2003 (GRN)"
 short: "GRN"
 lang: "de"
-version: "2020-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20200504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20200504-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20200907/de/xml/fedlex-data-admin-ch-eli-cc-2003-514-20200907-de-xml-1.xml"
+format: "akn"
 ---
 
-Geschäftsreglement des Nationalrates
-
 171.13
+
+Geschäftsreglement des Nationalrates
 
 (GRN)
-vom 3. Oktober 2003 (Stand am 4. Mai 2020)
+
+vom 3. Oktober 2003 (Stand am 7. September 2020)
 
 Der Nationalrat (N),
-gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
-nach Einsicht in den Bericht der Staatspolitischen Kommission des Nationalrates
-vom 10. April 20032,
+
+gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 2002[^1] (ParlG), <br>nach Einsicht in den Bericht der Staatspolitischen Kommission des Nationalrates vom 10. April 2003[^2],
+
 beschliesst:
 
-1. Kapitel: Konstituierung
-Art. 1
+# 1. Kapitel: Konstituierung
 
-Konstituierende Sitzung
+###### Art. 1 Konstituierende Sitzung
 
-1 Nach den Gesamterneuerungswahlen versammelt sich der neu gewählte Rat an
+<sup>1</sup> Nach den Gesamterneuerungswahlen versammelt sich der neu gewählte Rat an dem vom Gesetz festgelegten Tag zu seiner konstituierenden Sitzung.
 
-dem vom Gesetz festgelegten Tag zu seiner konstituierenden Sitzung.
-2 Die Traktanden dieser Sitzung sind in der nachstehenden Reihenfolge:
+<sup>2</sup>
 
-a.
+Die Traktanden dieser Sitzung sind in der nachstehenden Reihenfolge:
 
-Rede der Alterspräsidentin oder des Alterspräsidenten und des jüngsten der
-erstmals gewählten designierten Mitglieder des Nationalrates;
+- a. Rede der Alterspräsidentin oder des Alterspräsidenten und des jüngsten der erstmals gewählten designierten Mitglieder des Nationalrates;
+- b. Feststellung der Konstituierung des Rates;
+- c. Vereidigung der anwesenden Ratsmitglieder, deren Wahl unangefochten geblieben oder für gültig erklärt worden ist;
+- d. Feststellung von allfälligen Unvereinbarkeiten;
+- e. Wahl der Präsidentin oder des Präsidenten;
+- f. Wahl der Ersten Vizepräsidentin oder des Ersten Vizepräsidenten;
+- g. Wahl der Zweiten Vizepräsidentin oder des Zweiten Vizepräsidenten;
+- h. gesamthafte Wahl der Stimmenzählerinnen und Stimmenzähler;
+- i. gesamthafte Wahl der Ersatzstimmenzählerinnen und Ersatzstimmenzähler.
 
-b.
+###### Art. 2 Alterspräsidentin oder Alterspräsident
 
-Feststellung der Konstituierung des Rates;
+<sup>1</sup> Alterspräsidentin oder Alterspräsident im sich konstituierenden Rat ist dasjenige Mitglied des Rates, das die längste ununterbrochene Amtsdauer aufweist. Bei gleicher Amtsdauer hat das ältere Mitglied Vorrang.
 
-c.
+<sup>2</sup> Das Büro der ablaufenden Amtsperiode bezeichnet die Alterspräsidentin oder den Alterspräsidenten auf der Grundlage des Berichtes des Bundesrates über die Ergebnisse der Nationalratswahlen.
 
-Vereidigung der anwesenden Ratsmitglieder, deren Wahl unangefochten geblieben oder für gültig erklärt worden ist;
+<sup>3</sup> Ist die Alterspräsidentin oder der Alterspräsident verhindert, so übernimmt dasjenige Ratsmitglied das Alterspräsidium, das nach den Regeln von Absatz 1 nachfolgt.
 
-d.
+###### Art. 3 Aufgaben der Alterspräsidentin oder des Alterspräsidenten
 
-Feststellung von allfälligen Unvereinbarkeiten;
+<sup>1</sup>
 
-e.
+Die Alterspräsidentin oder der Alterspräsident:
 
-Wahl der Präsidentin oder des Präsidenten;
+- a. ernennt unter Berücksichtigung von Artikel 43 Absatz 3 ParlG acht Mitglieder des provisorischen Büros;
+- b. präsidiert das provisorische Büro;
+- c. führt den Vorsitz im Rat, bis die neue Präsidentin oder der neue Präsident gewählt ist.
 
-f.
+<sup>2</sup> Die übrigen Präsidialaufgaben werden, bis die neue Präsidentin oder der neue Präsident gewählt ist, durch die Präsidentin oder den Präsidenten der ablaufenden Amtsperiode wahrgenommen.
 
-Wahl der Ersten Vizepräsidentin oder des Ersten Vizepräsidenten;
+###### Art. 4 Aufgaben des provisorischen Büros
 
-g.
+<sup>1</sup>
 
-Wahl der Zweiten Vizepräsidentin oder des Zweiten Vizepräsidenten;
+Das provisorische Büro:
 
-h.
+- a. prüft, ob die Wahlen der Mehrheit der Mitglieder des Rates unangefochten geblieben oder für gültig erklärt worden sind, und stellt, wenn diese Voraussetzung erfüllt ist, dem Rat Antrag auf Feststellung seiner Konstituierung;
+- b. prüft, ob bei den neu gewählten Mitgliedern des Rates Unvereinbarkeiten nach Artikel 14 Buchstaben b–f ParlG vorliegen, und stellt dem Rat gegebenenfalls Antrag auf Feststellung der Unvereinbarkeit;
+- c. ermittelt, bis das neue Büro gewählt ist, das Ergebnis von Wahlen und Abstimmungen im Rat.
 
-gesamthafte Wahl der Stimmenzählerinnen und Stimmenzähler;
+<sup>2</sup> Die übrigen Aufgaben des Büros werden bis zur Wahl des neuen Büros durch das Büro der ablaufenden Amtsperiode wahrgenommen.
 
-i.
+###### Art. 5 Vereidigung
 
-gesamthafte Wahl der Ersatzstimmenzählerinnen und Ersatzstimmenzähler.
+<sup>1</sup> Zur Vereidigung erheben sich alle Personen im Ratssaal.
 
-Art. 2
+<sup>2</sup> Die Präsidentin oder der Präsident lässt die Eides- oder Gelübdeformel durch die Generalsekretärin oder den Generalsekretär vorlesen.
 
-Alterspräsidentin oder Alterspräsident
+<sup>3</sup> Wer den Eid ablegt, spricht mit erhobenen Schwurfingern die Worte «Ich schwöre es»; wer das Gelübde ablegt, spricht die Worte «Ich gelobe es».
 
-1 Alterspräsidentin oder Alterspräsident im sich konstituierenden Rat ist dasjenige
+# 2. Kapitel: Organe
 
-Mitglied des Rates, das die längste ununterbrochene Amtsdauer aufweist. Bei gleicher Amtsdauer hat das ältere Mitglied Vorrang.
+## 1. Abschnitt: Präsidentin oder Präsident und Präsidium
 
-AS 2003 3623
-1
-SR 171.10
-2
-BBl 2003 3468
+###### Art. 6 Wahl
 
-1
+<sup>1</sup> Der Rat wählt die Mitglieder des Präsidiums sofort nach seiner Konstituierung, in den folgenden Amtsjahren zu Beginn der ersten Sitzung.
 
-171.13
+<sup>2</sup> Er trägt der Stärke der Fraktionen und den Amtssprachen angemessen Rechnung.
 
-Bundesversammlung
+<sup>3</sup> Wird das Amt eines Mitglieds des Präsidiums während der Amtsdauer frei, so nimmt der Rat für den Rest der Amtsdauer eine Ersatzwahl vor; im Falle der Präsidentin oder des Präsidenten nimmt er eine Ersatzwahl vor, wenn sie oder er vor Beginn der Sommersession aus dem Amt ausscheidet.
 
-2 Das Büro der ablaufenden Amtsperiode bezeichnet die Alterspräsidentin oder den
-Alterspräsidenten auf der Grundlage des Berichtes des Bundesrates über die Ergebnisse der Nationalratswahlen.
-3 Ist die Alterspräsidentin oder der Alterspräsident verhindert, so übernimmt das-
+###### Art. 7 Aufgaben
 
-jenige Ratsmitglied das Alterspräsidium, das nach den Regeln von Absatz 1 nachfolgt.
-Art. 3
+<sup>1</sup>
 
-Aufgaben der Alterspräsidentin oder des Alterspräsidenten
+Die Präsidentin oder der Präsident erfüllt die Aufgaben, die das Gesetz bezeichnet, und:
 
-1 Die Alterspräsidentin oder der Alterspräsident:
+- a. leitet die Verhandlungen des Rates;
+- b. legt, unter Vorbehalt anders lautender Ratsbeschlüsse, die Tagesordnung des Rates im Rahmen der Sessionsplanung des Büros fest;
+- c. leitet das Präsidium und das Ratsbüro;
+- d. vertritt den Rat nach aussen.
 
-a.
+<sup>2</sup> Ist die Präsidentin oder der Präsident verhindert oder spricht sie oder er ausnahmsweise zur Sache, so übernimmt die Erste Vizepräsidentin oder der Erste Vizepräsident, allenfalls die Zweite Vizepräsidentin oder der Zweite Vizepräsident die Stellvertretung.
 
-ernennt unter Berücksichtigung von Artikel 43 Absatz 3 ParlG acht Mitglieder des provisorischen Büros;
+<sup>3</sup>
 
-b.
+<sup>3</sup>Sind beide Vizepräsidentinnen oder Vizepräsidenten verhindert, so wird die Präsidentin oder der Präsident in nachstehender Reihenfolge im Rat vertreten durch:
 
-präsidiert das provisorische Büro;
+- a. eine Vorgängerin oder einen Vorgänger; sind mehrere im Rat, so hat dasjenige Mitglied Vorrang, das das Präsidialamt später angetreten hat;
+- b. das amtsälteste Ratsmitglied; bei gleicher Amtsdauer hat das ältere Ratsmitglied Vorrang.
 
-c.
+<sup>4</sup>
 
-führt den Vorsitz im Rat, bis die neue Präsidentin oder der neue Präsident
-gewählt ist.
+Die beiden Vizepräsidentinnen oder Vizepräsidenten:
 
-2 Die übrigen Präsidialaufgaben werden, bis die neue Präsidentin oder der neue
+- a. unterstützen die Präsidentin oder den Präsidenten;
+- b. nehmen zusammen mit der Präsidentin oder dem Präsidenten die vom Gesetz dem Präsidium zugewiesenen Aufgaben wahr.
 
-Präsident gewählt ist, durch die Präsidentin oder den Präsidenten der ablaufenden
-Amtsperiode wahrgenommen.
-Art. 4
+<sup>5</sup> Beschlüsse des Präsidiums bedürfen der Zustimmung von mindestens zwei Mitgliedern.
 
-Aufgaben des provisorischen Büros
+## 2. Abschnitt: Büro
 
-1 Das provisorische Büro:
+###### Art. 8 Zusammensetzung und Verfahren
 
-a.
+<sup>1</sup>
 
-prüft, ob die Wahlen der Mehrheit der Mitglieder des Rates unangefochten
-geblieben oder für gültig erklärt worden sind, und stellt, wenn diese Voraussetzung erfüllt ist, dem Rat Antrag auf Feststellung seiner Konstituierung;
+Das Büro besteht aus:
 
-b.
+- a. den drei Mitgliedern des Präsidiums;
+- b. den vier Stimmenzählerinnen oder Stimmenzählern;
+- c. den Präsidentinnen und Präsidenten der Fraktionen.
 
-prüft, ob bei den neu gewählten Mitgliedern des Rates Unvereinbarkeiten
-nach Artikel 14 Buchstaben b–f ParlG vorliegen, und stellt dem Rat gegebenenfalls Antrag auf Feststellung der Unvereinbarkeit;
+<sup>2</sup> Eine Stimmenzählerin oder ein Stimmenzähler kann sich bei Verhinderung durch eine Ersatzstimmenzählerin oder einen Ersatzstimmenzähler, die Präsidentin oder der Präsident einer Fraktion durch ein Fraktionsmitglied vertreten lassen.
 
-c.
+<sup>3</sup> Für die Verteilung der Sitze der Stimmenzählerinnen und Stimmenzähler sowie der Ersatzstimmenzählerinnen und Ersatzstimmenzähler auf die Fraktionen gelten die Artikel 40 und 41 des Bundesgesetzes vom 17. Dezember 1976[^3] über die politischen Rechte sinngemäss; für ihre Amtsdauer gilt Artikel 17 Absätze 1 und 4 sinngemäss.
 
-ermittelt, bis das neue Büro gewählt ist, das Ergebnis von Wahlen und Abstimmungen im Rat.
+<sup>4</sup> Die Präsidentin oder der Präsident stimmt im Büro mit. Bei Stimmengleichheit fällt sie oder er den Stichentscheid.
 
-2 Die übrigen Aufgaben des Büros werden bis zur Wahl des neuen Büros durch das
+###### Art. 9 Aufgaben
 
-Büro der ablaufenden Amtsperiode wahrgenommen.
-Art. 5
+<sup>1</sup>
 
-Vereidigung
+Das Büro hat folgende Aufgaben:
 
-1 Zur Vereidigung erheben sich alle Personen im Ratssaal.
-2 Die Präsidentin oder der Präsident lässt die Eides- oder Gelübdeformel durch die
+- a. Es plant die Tätigkeiten des Rates und legt das Sessionsprogramm fest, unter Vorbehalt anders lautender Ratsbeschlüsse über die Beifügung oder Streichung einzelner Beratungsgegenstände.
+- b. Es bestimmt die Sachbereiche der ständigen Kommissionen und setzt Spezialkommissionen ein.
+- c. Es teilt den Kommissionen die Beratungsgegenstände mit einer Behandlungsfrist zur Vorberatung, zum Mitbericht oder zur abschliessenden Behandlung zu; es kann diese Aufgabe an die Präsidentin oder den Präsidenten übertragen.
+- d. Es sorgt für die Koordination der Tätigkeiten der Kommissionen und entscheidet bei Kompetenzstreitigkeiten zwischen den Kommissionen.
+- e. Es legt den Jahressitzungsplan der Kommissionen fest*.*
+- f. Es bestimmt die Mitgliederzahl der Kommissionen.
+- g. Es wählt auf Vorschlag der Fraktionen die Präsidentinnen und Präsidenten, die Vizepräsidentinnen und Vizepräsidenten sowie die Mitglieder der Kommissionen.
+- h. Es ermittelt das Ergebnis der Wahlen und Abstimmungen; sind Stimmenzählerinnen oder Stimmenzähler und ihre Vertretungen verhindert, so kann die Präsidentin oder der Präsident andere Ratsmitglieder beiziehen.
+- i. Es prüft, ob Unvereinbarkeiten gemäss Artikel 14 ParlG vorliegen oder neu entstehen, und stellt dem Rat gegebenenfalls Antrag auf Feststellung der Unvereinbarkeit.
+- j. Es behandelt weitere Fragen der Organisation und des Verfahrens des Rates.
 
-Generalsekretärin oder den Generalsekretär vorlesen.
-3 Wer den Eid ablegt, spricht mit erhobenen Schwurfingern die Worte «Ich schwöre
+<sup>2</sup> Das Büro hört die Präsidentinnen und Präsidenten der Kommissionen vor Beschlüssen nach Absatz 1 Buchstaben b, c und e an.
 
-es»; wer das Gelübde ablegt, spricht die Worte «Ich gelobe es».
+## 3. Abschnitt: Kommissionen und Delegationen
 
-2
-
-Geschäftsreglement des Nationalrates
-
-171.13
-
-2. Kapitel: Organe
-1. Abschnitt: Präsidentin oder Präsident und Präsidium
-Art. 6
-
-Wahl
-
-1 Der Rat wählt die Mitglieder des Präsidiums sofort nach seiner Konstituierung, in
-
-den folgenden Amtsjahren zu Beginn der ersten Sitzung.
-2 Er trägt der Stärke der Fraktionen und den Amtssprachen angemessen Rechnung.
-3 Wird das Amt eines Mitglieds des Präsidiums während der Amtsdauer frei, so
-
-nimmt der Rat für den Rest der Amtsdauer eine Ersatzwahl vor; im Falle der Präsidentin oder des Präsidenten nimmt er eine Ersatzwahl vor, wenn sie oder er vor
-Beginn der Sommersession aus dem Amt ausscheidet.
-Art. 7
-
-Aufgaben
-
-1 Die Präsidentin oder der Präsident erfüllt die Aufgaben, die das Gesetz bezeichnet,
-
-und:
-a.
-
-leitet die Verhandlungen des Rates;
-
-b.
-
-legt, unter Vorbehalt anders lautender Ratsbeschlüsse, die Tagesordnung des
-Rates im Rahmen der Sessionsplanung des Büros fest;
-
-c.
-
-leitet das Präsidium und das Ratsbüro;
-
-d.
-
-vertritt den Rat nach aussen.
-
-2 Ist die Präsidentin oder der Präsident verhindert oder spricht sie oder er aus-
-
-nahmsweise zur Sache, so übernimmt die Erste Vizepräsidentin oder der Erste
-Vizepräsident, allenfalls die Zweite Vizepräsidentin oder der Zweite Vizepräsident
-die Stellvertretung.
-3 Sind beide Vizepräsidentinnen oder Vizepräsidenten verhindert, so wird die Präsi-
-
-dentin oder der Präsident in nachstehender Reihenfolge im Rat vertreten durch:
-a.
-
-eine Vorgängerin oder einen Vorgänger; sind mehrere im Rat, so hat dasjenige Mitglied Vorrang, das das Präsidialamt später angetreten hat;
-
-b.
-
-das amtsälteste Ratsmitglied; bei gleicher Amtsdauer hat das ältere Ratsmitglied Vorrang.
-
-4 Die beiden Vizepräsidentinnen oder Vizepräsidenten:
-
-a.
-
-unterstützen die Präsidentin oder den Präsidenten;
-
-b.
-
-nehmen zusammen mit der Präsidentin oder dem Präsidenten die vom Gesetz dem Präsidium zugewiesenen Aufgaben wahr.
-
-5 Beschlüsse des Präsidiums bedürfen der Zustimmung von mindestens zwei Mitgliedern.
-
-3
-
-171.13
-
-Bundesversammlung
-
-2. Abschnitt: Büro
-Art. 8
-
-Zusammensetzung und Verfahren
-
-1 Das Büro besteht aus:
-
-a.
-
-den drei Mitgliedern des Präsidiums;
-
-b.
-
-den vier Stimmenzählerinnen oder Stimmenzählern;
-
-c.
-
-den Präsidentinnen und Präsidenten der Fraktionen.
-
-2 Eine Stimmenzählerin oder ein Stimmenzähler kann sich bei Verhinderung durch
-
-eine Ersatzstimmenzählerin oder einen Ersatzstimmenzähler, die Präsidentin oder
-der Präsident einer Fraktion durch ein Fraktionsmitglied vertreten lassen.
-3 Für die Verteilung der Sitze der Stimmenzählerinnen und Stimmenzähler sowie der
-
-Ersatzstimmenzählerinnen und Ersatzstimmenzähler auf die Fraktionen gelten die
-Artikel 40 und 41 des Bundesgesetzes vom 17. Dezember 19763 über die politischen
-Rechte sinngemäss; für ihre Amtsdauer gilt Artikel 17 Absätze 1 und 4 sinngemäss.
-4 Die Präsidentin oder der Präsident stimmt im Büro mit. Bei Stimmengleichheit
-
-fällt sie oder er den Stichentscheid.
-Art. 9
-
-Aufgaben
-
-1 Das Büro hat folgende Aufgaben:
-
-3
-
-4
-
-a.
-
-Es plant die Tätigkeiten des Rates und legt das Sessionsprogramm fest, unter
-Vorbehalt anders lautender Ratsbeschlüsse über die Beifügung oder Streichung einzelner Beratungsgegenstände.
-
-b.
-
-Es bestimmt die Sachbereiche der ständigen Kommissionen und setzt Spezialkommissionen ein.
-
-c.
-
-Es teilt den Kommissionen die Beratungsgegenstände mit einer Behandlungsfrist zur Vorberatung, zum Mitbericht oder zur abschliessenden Behandlung zu; es kann diese Aufgabe an die Präsidentin oder den Präsidenten
-übertragen.
-
-d.
-
-Es sorgt für die Koordination der Tätigkeiten der Kommissionen und entscheidet bei Kompetenzstreitigkeiten zwischen den Kommissionen.
-
-e.
-
-Es legt den Jahressitzungsplan der Kommissionen fest.
-
-f.
-
-Es bestimmt die Mitgliederzahl der Kommissionen.
-
-g.
-
-Es wählt auf Vorschlag der Fraktionen die Präsidentinnen und Präsidenten,
-die Vizepräsidentinnen und Vizepräsidenten sowie die Mitglieder der Kommissionen.
-
-SR 161.1
-
-Geschäftsreglement des Nationalrates
-
-171.13
-
-h.
-
-Es ermittelt das Ergebnis der Wahlen und Abstimmungen; sind Stimmenzählerinnen oder Stimmenzähler und ihre Vertretungen verhindert, so kann die
-Präsidentin oder der Präsident andere Ratsmitglieder beiziehen.
-
-i.
-
-Es prüft, ob Unvereinbarkeiten gemäss Artikel 14 ParlG vorliegen oder neu
-entstehen, und stellt dem Rat gegebenenfalls Antrag auf Feststellung der
-Unvereinbarkeit.
-
-j.
-
-Es behandelt weitere Fragen der Organisation und des Verfahrens des Rates.
-
-2 Das Büro hört die Präsidentinnen und Präsidenten der Kommissionen vor Be-
-
-schlüssen nach Absatz 1 Buchstaben b, c und e an.
-
-3. Abschnitt: Kommissionen und Delegationen
-Art. 10
-
-Ständige Kommissionen
+###### Art. 10 Ständige Kommissionen
 
 Es bestehen folgende ständige Kommissionen:
-1. Finanzkommission (FK);
-2. Geschäftsprüfungskommission (GPK);
-3. Aussenpolitische Kommission (APK);
-4. Kommission für Wissenschaft, Bildung und Kultur (WBK);
-5. Kommission für soziale Sicherheit und Gesundheit (SGK);
-6. Kommission für Umwelt, Raumplanung und Energie (UREK);
-7. Sicherheitspolitische Kommission (SiK);
-8. Kommission für Verkehr und Fernmeldewesen (KVF);
-9. Kommission für Wirtschaft und Abgaben (WAK);
-10. Staatspolitische Kommission (SPK);
-11. Kommission für Rechtsfragen (RK);
-12.4 Immunitätskommission (IK).
-Art. 11
 
-Spezialkommissionen
+- 1. Finanzkommission (FK);
+- 2. Geschäftsprüfungskommission (GPK);
+- 3. Aussenpolitische Kommission (APK);
+- 4. Kommission für Wissenschaft, Bildung und Kultur (WBK);
+- 5. Kommission für soziale Sicherheit und Gesundheit (SGK);
+- 6. Kommission für Umwelt, Raumplanung und Energie (UREK);
+- 7. Sicherheitspolitische Kommission (SiK);
+- 8. Kommission für Verkehr und Fernmeldewesen (KVF);
+- 9. Kommission für Wirtschaft und Abgaben (WAK);
+- 10. Staatspolitische Kommission (SPK);
+- 11. Kommission für Rechtsfragen (RK);
+- 12.[^4] Immunitätskommission (IK).
 
-In Ausnahmefällen kann das Büro eine Spezialkommission bestellen. Es hört vorgängig die Präsidentinnen oder Präsidenten derjenigen ständigen Kommissionen an,
-in deren sachlichen Zuständigkeitsbereich das Geschäft fällt.
+###### Art. 11 Spezialkommissionen
 
-4
+In Ausnahmefällen kann das Büro eine Spezialkommission bestellen. Es hört vorgängig die Präsidentinnen oder Präsidenten derjenigen ständigen Kommissionen an, in deren sachlichen Zuständigkeitsbereich das Geschäft fällt.
 
-Fassung gemäss Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+###### Art. 12 Delegationen
 
-5
+Für die ständigen und die nicht ständigen Delegationen gelten die Bestimmungen über die Kommissionen des Parlamentsgesetzes und dieses Reglementes sinngemäss, sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts anderes bestimmt.
 
-171.13
-Art. 12
+###### Art. 13[^5] Legislaturplanungskommission
 
-Bundesversammlung
+Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperiode als Spezialkommission zur Vorberatung der Botschaft des Bundesrates über die Legislaturplanung bestellt.
 
-Delegationen
+###### Art. 13a[^6] Immunitätskommission
 
-Für die ständigen und die nicht ständigen Delegationen gelten die Bestimmungen
-über die Kommissionen des Parlamentsgesetzes und dieses Reglementes sinngemäss, sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts
-anderes bestimmt.
-Art. 135
+<sup>1</sup> Die Immunitätskommission setzt sich aus neun Mitgliedern zusammen.
 
-Legislaturplanungskommission
+<sup>2</sup> Für jedes Kommissionsmitglied wird eine ständige Stellvertreterin oder ein ständiger Stellvertreter gewählt.
 
-Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperiode als Spezialkommission zur Vorberatung der Botschaft des Bundesrates über
-die Legislaturplanung bestellt.
-Art. 13a6
+###### Art. 14 Subkommissionen
 
-Immunitätskommission
+<sup>1</sup> Jede Kommission kann mit Zustimmung des Büros aus ihrer Mitte Subkommissionen einsetzen.
 
-1 Die Immunitätskommission setzt sich aus neun Mitgliedern zusammen.
-2 Für jedes Kommissionsmitglied wird eine ständige Stellvertreterin oder ein stän-
+<sup>2</sup> Die Kommission erteilt ihrer Subkommission einen Auftrag, der ihre Aufgabe umschreibt und ihr eine Frist für die Berichterstattung an die Kommission setzt.
 
-diger Stellvertreter gewählt.
-Art. 14
+<sup>3</sup> Die Finanzkommission und die Geschäftsprüfungskommission können ständige Subkommissionen einsetzen, welche im Auftrag der Kommission einzelne Aufgabenbereiche betreuen.
 
-Subkommissionen
+###### Art. 15 Verteilung der Sitze
 
-1 Jede Kommission kann mit Zustimmung des Büros aus ihrer Mitte Subkommissio-
+<sup>1</sup>
 
-nen einsetzen.
-2 Die Kommission erteilt ihrer Subkommission einen Auftrag, der ihre Aufgabe
+Folgende Sitze werden in sinngemässer Anwendung der Artikel 40 und 41 des Bundesgesetzes vom 17. Dezember 1976[^7] über die politischen Rechte auf die Fraktionen verteilt:
 
-umschreibt und ihr eine Frist für die Berichterstattung an die Kommission setzt.
-3 Die Finanzkommission und die Geschäftsprüfungskommission können ständige
+- a.[^8] die Gesamtzahl der Sitze in den ständigen Kommissionen nach Artikel 10 Ziffern 1–11;
+- a<sup>bis</sup>.[^9] die Sitze in einzelnen weiteren Kommissionen;
+- b. die dem Nationalrat zustehenden Sitze in einer Kommission der Vereinigten Bundesversammlung oder in einer gemeinsamen Kommission beider Räte;
+- c. die Präsidentensitze der ständigen Kommissionen.
 
-Subkommissionen einsetzen, welche im Auftrag der Kommission einzelne Aufgabenbereiche betreuen.
-Art. 15
+<sup>2</sup> ...[^10]
 
-Verteilung der Sitze
+<sup>3</sup> Ein Ratsmitglied darf in der Regel gleichzeitig nicht mehr als zwei Kommissionen nach Artikel 10 angehören.[^11]
 
-1 Folgende Sitze werden in sinngemässer Anwendung der Artikel 40 und 41 des
+###### Art. 16 Leitung
 
-Bundesgesetzes vom 17. Dezember 19767 über die politischen Rechte auf die Fraktionen verteilt:
-a.8 die Gesamtzahl der Sitze in den ständigen Kommissionen nach Artikel 10
-Ziffern 1–11;
-abis.9 die Sitze in einzelnen weiteren Kommissionen;
+<sup>1</sup>
 
-5
-6
-7
-8
-9
+Die Präsidentin oder der Präsident der Kommission:
 
-6
+- a. plant die Kommissionsarbeiten;
+- b. legt die Tagesordnung der Kommissionssitzungen fest, unter Vorbehalt anders lautender Kommissionsbeschlüsse;
+- c. leitet die Verhandlungen der Kommission;
+- d. vertritt die Kommission nach aussen.
 
-Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
-SR 161.1
-Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit
-2. Dez. 2019 (AS 2018 3473; BBl 2017 6797 6865).
-Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+<sup>2</sup> Die Stellvertretung der Präsidentin oder des Präsidenten richtet sich sinngemäss nach Artikel 7 Absätze 2 und 3.
 
-Geschäftsreglement des Nationalrates
+<sup>3</sup> Die Präsidentin oder der Präsident stimmt in der Kommission mit. Bei Stimmengleichheit fällt sie oder er den Stichentscheid.
 
-171.13
+###### Art. 17 Amtsdauer
 
-b.
+<sup>1</sup> Die Amtsdauer der Mitglieder der ständigen Kommissionen beträgt vier Jahre, sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts anderes bestimmt. Sie endet spätestens mit der Gesamterneuerung der Kommissionen in der ersten Session einer neuen Legislaturperiode. Wiederwahl ist möglich.
 
-die dem Nationalrat zustehenden Sitze in einer Kommission der Vereinigten
-Bundesversammlung oder in einer gemeinsamen Kommission beider Räte;
+<sup>2</sup> Die Amtsdauer der Präsidentinnen und Präsidenten und der Vizepräsidentinnen und Vizepräsidenten der ständigen Kommissionen beträgt zwei Jahre. Sie endet spätestens mit der Gesamterneuerung der Kommissionen in der ersten Session einer neuen Legislaturperiode. Eine direkte Wiederwahl in dasselbe Amt ist nicht möglich.
 
-c.
+<sup>3</sup> Die Amtsdauer der Mitglieder einer Spezialkommission entspricht der Dauer der Tätigkeit der Kommission.
 
-die Präsidentensitze der ständigen Kommissionen.
+<sup>4</sup> Wird das Amt eines Kommissionsmitglieds frei, so wird es für den Rest der Amtsdauer neu besetzt.
 
-2 …10
-3 Ein Ratsmitglied darf in der Regel gleichzeitig nicht mehr als zwei Kommissionen
+<sup>5</sup>
 
-nach Artikel 10 angehören.11
-Art. 16
+Eine ausserordentliche Gesamterneuerung der Kommissionen für den Rest der Amtsdauer findet statt, wenn:
 
-Leitung
+- a. eine Änderung der Mitgliederzahl einer Fraktion dazu führt, dass eine Fraktion in einer ständigen Kommission gemäss Artikel 10 mit mehr als einem Mitglied über- oder untervertreten ist;
+- b. eine neue Fraktion gebildet wird.[^12]
 
-1 Die Präsidentin oder der Präsident der Kommission:
+###### Art. 18 Stellvertretung
 
-a.
-b.
-c.
-d.
+<sup>1</sup> Ein Kommissionsmitglied kann sich für eine einzelne Sitzung in der Kommission oder in einer Subkommission vertreten lassen. Seine Fraktion bestimmt, wer es an der Sitzung vertritt.
 
-plant die Kommissionsarbeiten;
-legt die Tagesordnung der Kommissionssitzungen fest, unter Vorbehalt anders lautender Kommissionsbeschlüsse;
-leitet die Verhandlungen der Kommission;
-vertritt die Kommission nach aussen.
+<sup>2</sup> Scheidet ein Kommissionsmitglied aus dem Rat aus, so kann seine Fraktion eine Vertretung bestimmen, solange das Büro den Kommissionssitz nicht neu besetzt hat.
 
-2 Die Stellvertretung der Präsidentin oder des Präsidenten richtet sich sinngemäss
+<sup>3</sup> Die Fraktion meldet in den Fällen nach den Absätzen 1 und 2 die Vertretung ohne Verzug dem Kommissionssekretariat.
 
-nach Artikel 7 Absätze 2 und 3.
-3 Die Präsidentin oder der Präsident stimmt in der Kommission mit. Bei Stimmen-
+<sup>3bis</sup> Ein Mitglied einer Subkommission kann sich, ausser in der Finanzkommission, nur durch ein anderes Mitglied der Gesamtkommission vertreten lassen.[^13]
 
-gleichheit fällt sie oder er den Stichentscheid.
-Art. 17
+<sup>4</sup> Die Mitglieder der Geschäftsprüfungskommission und einer parlamentarischen Untersuchungskommission sowie von deren Subkommissionen können sich nicht vertreten lassen.
 
-Amtsdauer
+###### Art. 19 Berichterstattung
 
-1 Die Amtsdauer der Mitglieder der ständigen Kommissionen beträgt vier Jahre,
+<sup>1</sup> Die Kommission bestimmt zu jedem Beratungsgegenstand ein Mitglied, das im Rat Bericht erstattet und die Anträge der Kommission vertritt. Sie kann weitere, anderssprachige Berichterstatterinnen oder Berichterstatter bestimmen. In der Regel berichtet die Kommissionspräsidentin oder der Kommissionspräsident nicht selber.
 
-sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts anderes
-bestimmt. Sie endet spätestens mit der Gesamterneuerung der Kommissionen in der
-ersten Session einer neuen Legislaturperiode. Wiederwahl ist möglich.
-2 Die Amtsdauer der Präsidentinnen und Präsidenten und der Vizepräsidentinnen
+<sup>2</sup> Die Berichterstatterinnen oder Berichterstatter teilen ihre Erläuterungen nach Themen untereinander auf. Ausser bei besonders wichtigen oder komplexen Fragen verzichten sie auf Wiederholungen in einer anderen Amtssprache. Das Eintretensreferat beschränkt sich auf Grundsatzfragen.
 
-und Vizepräsidenten der ständigen Kommissionen beträgt zwei Jahre. Sie endet
-spätestens mit der Gesamterneuerung der Kommissionen in der ersten Session einer
-neuen Legislaturperiode. Eine direkte Wiederwahl in dasselbe Amt ist nicht möglich.
-3 Die Amtsdauer der Mitglieder einer Spezialkommission entspricht der Dauer der
+<sup>3</sup> Die Kommission kann dem Rat einen schriftlichen Bericht unterbreiten. Ein schriftlicher Bericht ist notwendig, wenn kein anderes erläuterndes amtliches Dokument vorliegt sowie wenn für den Beratungsgegenstand die Beratungsform des schriftlichen Verfahrens (Art. 49) vorgesehen ist.
 
-Tätigkeit der Kommission.
-4 Wird das Amt eines Kommissionsmitglieds frei, so wird es für den Rest der Amts-
+###### Art. 20 Information der Öffentlichkeit
 
-dauer neu besetzt.
-5 Eine ausserordentliche Gesamterneuerung der Kommissionen für den Rest
+<sup>1</sup> Die Präsidentin oder der Präsident oder von der Kommission beauftragte Mitglieder unterrichten die Medien schriftlich oder mündlich über die wesentlichen Ergebnisse der Kommissionsberatungen.
 
-der
+<sup>2</sup> Informiert wird in der Regel über die wesentlichen Beschlüsse mit dem Stimmenverhältnis sowie über die hauptsächlichen, in den Beratungen vertretenen Argumente.
 
-Amtsdauer findet statt, wenn:
+<sup>3</sup> Die Sitzungsteilnehmerinnen und Sitzungsteilnehmer greifen der Kommissionsmitteilung nicht vor.
 
-10
-11
+<sup>4</sup> Vertraulich bleibt, wie die einzelnen Sitzungsteilnehmerinnen und Sitzungsteilnehmer Stellung genommen und abgestimmt haben, soweit diese nicht ihrem Rat einen Minderheitsantrag unterbreiten.
 
-Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010, in Kraft seit
-5. Dez. 2011 (AS 2010 4543; BBl 2010 5977 5983).
+# 3. Kapitel: Verfahren
 
-7
+## 1. Abschnitt: Vorberatung, Zuweisung und Überprüfung von Beratungsgegenständen
 
-171.13
+###### Art. 21 Vorberatung
 
-Bundesversammlung
+<sup>1</sup>
 
-a.
+Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen Kommissionen vorberaten; ausgenommen sind:
 
-eine Änderung der Mitgliederzahl einer Fraktion dazu führt, dass eine Fraktion in einer ständigen Kommission gemäss Artikel 10 mit mehr als einem
-Mitglied über- oder untervertreten ist;
+- a. Vorstösse der Ratsmitglieder und Fraktionen;
+- b. Wahlvorschläge;
+- c. Ordnungsanträge;
+- d. Erklärungen des Bundesrates;
+- e. weitere vom Gesetz oder von diesem Reglement bestimmte Beratungsgegenstände.
 
-b.
+<sup>2</sup> Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der Rat dies beschliesst.
 
-eine neue Fraktion gebildet wird.12
+<sup>3</sup> ...[^14]
 
-Art. 18
+###### Art. 22 Zuweisung
 
-Stellvertretung
+<sup>1</sup> Neue Beratungsgegenstände werden in der Regel zu Beginn jeder Session einer Kommission zur Vorberatung zugewiesen.
 
-1 Ein Kommissionsmitglied kann sich für eine einzelne Sitzung in der Kommission
+<sup>2</sup> Hat der Beschluss eines Rates zur Folge, dass ein Beratungsgegenstand einer Kommission zugewiesen werden muss, so erfolgt die Zuweisung am Ende der Session.
 
-oder in einer Subkommission vertreten lassen. Seine Fraktion bestimmt, wer es an
-der Sitzung vertritt.
-2 Scheidet ein Kommissionsmitglied aus dem Rat aus, so kann seine Fraktion eine
-Vertretung bestimmen, solange das Büro den Kommissionssitz nicht neu besetzt hat.
-3 Die Fraktion meldet in den Fällen nach den Absätzen 1 und 2 die Vertretung ohne
-Verzug dem Kommissionssekretariat.
-3bis Ein Mitglied einer Subkommission kann sich, ausser in der Finanzkommission,
+<sup>3</sup> Ein Bericht des Bundesrates kann der zuständigen Kommission zur direkten Erledigung zugewiesen werden. Die Kommission kann dem Büro beantragen, die Behandlung des Berichtes in das Sessionsprogramm aufzunehmen.
 
-nur durch ein anderes Mitglied der Gesamtkommission vertreten lassen.13
-4 Die Mitglieder der Geschäftsprüfungskommission und einer parlamentarischen
-Untersuchungskommission sowie von deren Subkommissionen können sich nicht
-vertreten lassen.
+###### Art. 23 Überprüfung auf formale Rechtmässigkeit
 
-Art. 19
+<sup>1</sup> Eine parlamentarische Initiative oder ein Vorstoss eines Ratsmitglieds oder einer Fraktion wird bei der Einreichung von der Präsidentin oder dem Präsidenten auf die formale Rechtmässigkeit hin überprüft.
 
-Berichterstattung
+<sup>2</sup> Bei der Einreichung der übrigen Beratungsgegenstände nach Artikel 71 ParlG überprüft die Präsidentin oder der Präsident die formale Rechtmässigkeit auf Antrag. Wird der Beratungsgegenstand in der Bundesversammlung anhängig gemacht, so wird die Präsidentin oder der Präsident des Ständerates angehört.
 
-1 Die Kommission bestimmt zu jedem Beratungsgegenstand ein Mitglied, das im
+<sup>3</sup> Erklärt die Präsidentin oder der Präsident einen Beratungsgegenstand als unzulässig, so kann die Urheberin oder der Urheber das Büro anrufen. Dieses entscheidet endgültig.
 
-Rat Bericht erstattet und die Anträge der Kommission vertritt. Sie kann weitere,
-anderssprachige Berichterstatterinnen oder Berichterstatter bestimmen. In der Regel
-berichtet die Kommissionspräsidentin oder der Kommissionspräsident nicht selber.
-2 Die
+###### Art. 24 Versand der Ergebnisse der Vorberatung an den Rat
 
-Berichterstatterinnen oder Berichterstatter teilen ihre Erläuterungen nach
-Themen untereinander auf. Ausser bei besonders wichtigen oder komplexen Fragen
-verzichten sie auf Wiederholungen in einer anderen Amtssprache. Das Eintretensreferat beschränkt sich auf Grundsatzfragen.
+<sup>1</sup> Der Erlassentwurf einer Kommission sowie die Anträge der vorberatenden Kommission zu einem Erlassentwurf des Bundesrates müssen für die erste Beratung im Rat spätestens vierzehn Tage vor der Behandlung an die Ratsmitglieder zugestellt werden; ausgenommen sind Erlassentwürfe, die von beiden Räten in der gleichen Session behandelt werden (Art. 85 ParlG).
 
-3 Die Kommission kann dem Rat einen schriftlichen Bericht unterbreiten. Ein
-schriftlicher Bericht ist notwendig, wenn kein anderes erläuterndes amtliches Dokument vorliegt sowie wenn für den Beratungsgegenstand die Beratungsform des
-schriftlichen Verfahrens (Art. 49) vorgesehen ist.
+<sup>2</sup> Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
 
-Art. 20
+###### Art. 24a[^15]
 
-Information der Öffentlichkeit
+## 2. Abschnitt: Beratungsgegenstände und ihre Behandlung
 
-1 Die Präsidentin oder der Präsident oder von der Kommission beauftragte Mitglie-
+### a. Parlamentarische Initiativen und Vorstösse
 
-der unterrichten die Medien schriftlich oder mündlich über die wesentlichen Ergebnisse der Kommissionsberatungen.
+###### Art. 25 Einreichung
 
-12
-13
+Ein Ratsmitglied oder eine Fraktion kann eine parlamentarische Initiative oder einen Vorstoss während der Ratssitzung schriftlich einreichen.
 
-8
+###### Art. 26 Begründung
 
-Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft ab Beginn der
-Wintersession 2011 (AS 2009 733; BBl 2008 1869 3177).
-Eingefügt durch Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit
-26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+<sup>1</sup> Der Wortlaut einer parlamentarischen Initiative und eines Vorstosses darf keine Begründung enthalten.
 
-Geschäftsreglement des Nationalrates
+<sup>2</sup> Einer parlamentarischen Initiative muss, einer Motion, einem Postulat und einer Interpellation kann eine Begründung beigefügt werden.
 
-171.13
+###### Art. 27[^16] Beantwortung von Vorstössen
 
-2 Informiert wird in der Regel über die wesentlichen Beschlüsse mit dem Stimmen-
+Kann der Adressat eines Vorstosses die Frist zur Beantwortung ausnahmsweise nicht einhalten, so informiert er das Büro und die Urheberin oder den Urheber des Vorstosses und begründet die Verzögerung.
 
-verhältnis sowie über die hauptsächlichen, in den Beratungen vertretenen Argumente.
-3 Die Sitzungsteilnehmerinnen und Sitzungsteilnehmer greifen der Kommissionsmit-
+###### Art. 28 Behandlung im Rat, allgemeine Bestimmungen[^17]
 
-teilung nicht vor.
-4 Vertraulich bleibt, wie die einzelnen Sitzungsteilnehmerinnen und Sitzungsteil-
+<sup>1</sup> In jeder ordentlichen Session werden während mindestens acht Stunden parlamentarische Initiativen vorgeprüft und Vorstösse (ohne dringlich erklärte Interpellationen) behandelt. Kann die Beratungszeit von acht Stunden ausnahmsweise nicht erreicht werden, so wird sie in der nächsten Session entsprechend verlängert.[^18]
 
-nehmer Stellung genommen und abgestimmt haben, soweit diese nicht ihrem Rat
-einen Minderheitsantrag unterbreiten.
+<sup>2</sup> Vorstösse von einzelnen Ratsmitgliedern und Fraktionen, die den gleichen oder einen ähnlichen Gegenstand betreffen, werden in der Reihenfolge ihrer Einreichung behandelt. Vorstösse, die der Bundesrat zur Annahme beantragt und die aus der Mitte des Rates bekämpft werden, werden vor den Vorstössen behandelt, die der Bundesrat zur Ablehnung beantragt.[^19]
 
-3. Kapitel: Verfahren
-1. Abschnitt:
-Vorberatung, Zuweisung und Überprüfung von
-Beratungsgegenständen
-Art. 21
+<sup>3</sup> Eine parlamentarische Initiative, die in der Kommission von weniger als einem Fünftel der Mitglieder unterstützt worden ist, wird im Rat im schriftlichen Verfahren behandelt (Art. 49).
 
-Vorberatung
+<sup>4</sup> Eine Interpellantin oder ein Interpellant kann erklären, ob sie oder er von der Antwort des Bundesrates befriedigt ist, auch wenn der Rat die Diskussion über die Interpellation ablehnt.
 
-1 Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen
+###### Art. 28a[^20] Behandlung von Motionen und Postulaten im Rat
 
-Kommissionen vorberaten; ausgenommen sind:
-a.
+<sup>1</sup> Eine im anderen Rat angenommene Motion, eine Kommissionsmotion oder ein Kommissionspostulat muss spätestens in der zweiten ordentlichen Session nach der Annahme im anderen Rat beziehungsweise nach der Stellungnahme des Bundesrates abschliessend behandelt werden.
 
-Vorstösse der Ratsmitglieder und Fraktionen;
+<sup>2</sup> ...[^21]
 
-b.
+###### Art. 28b[^22] Vorprüfung von parlamentarischen Initiativen im Rat
 
-Wahlvorschläge;
+<sup>1</sup> Die Kommission, welcher eine parlamentarische Initiative eines Ratsmitglieds oder einer Fraktion zur Vorprüfung zugewiesen wurde, beschliesst spätestens ein Jahr nach der Zuweisung, ob sie der Initiative Folge gibt oder ob sie dem Rat beantragt, der Initiative keine Folge zu geben.
 
-c.
+<sup>2</sup> Eine parlamentarische Initiative, zu welcher die Kommission dem Rat Folge zu geben beantragt, wird spätestens in der zweiten ordentlichen Session nach der Einreichung des Antrags der Kommission vom Rat behandelt.
 
-Ordnungsanträge;
+<sup>3</sup> Eine parlamentarische Initiative, welcher der Ständerat Folge gegeben hat, wird spätestens in der zweiten ordentlichen Session nach dem Beschluss des Ständerates vom Rat behandelt.
 
-d.
+<sup>4</sup> ...[^23]
 
-Erklärungen des Bundesrates;
+###### Art. 29 Mitunterzeichnerinnen und Mitunterzeichner
 
-e.
+<sup>1</sup> Eine parlamentarische Initiative oder ein Vorstoss kann von mehreren Ratsmitgliedern unterzeichnet werden. Als Urheberin oder Urheber gilt das erstunterzeichnende Ratsmitglied.
 
-weitere vom Gesetz oder von diesem Reglement bestimmte Beratungsgegenstände.
+<sup>1bis</sup> ...[^24]
 
-2 Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der
+<sup>2</sup> Die Urheberin oder der Urheber kann die Initiative oder den Vorstoss ohne Zustimmung der Mitunterzeichnerinnen und Mitunterzeichner zurückziehen.
 
-Rat dies beschliesst.
-3 …14
+###### Art. 30 Dringliche Behandlung
 
-Art. 22
+<sup>1</sup> Eine Interpellation oder eine Anfrage kann dringlich erklärt werden.
 
-Zuweisung
+<sup>2</sup>
 
-1 Neue Beratungsgegenstände werden in der Regel zu Beginn jeder Session einer
+Zuständig für die Dringlicherklärung ist:
 
-Kommission zur Vorberatung zugewiesen.
-2 Hat
+- a. bei der Interpellation das Büro, unter Vorbehalt eines anders lautenden Ratsbeschlusses;
+- b. bei der Anfrage die Präsidentin oder der Präsident; lehnt die Präsidentin oder der Präsident die Dringlichkeit ab, so entscheidet das Büro endgültig.[^25]
 
-der Beschluss eines Rates zur Folge, dass ein Beratungsgegenstand einer
-Kommission zugewiesen werden muss, so erfolgt die Zuweisung am Ende der
-Session.
+<sup>3</sup> Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird vom Bundesrat in der gleichen Session beantwortet.[^26]
 
-3 Ein Bericht des Bundesrates kann der zuständigen Kommission zur direkten Erle-
+<sup>4</sup> Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urheberin oder Urheber in eine dringliche Anfrage umwandeln.[^27]
 
-digung zugewiesen werden. Die Kommission kann dem Büro beantragen, die Behandlung des Berichtes in das Sessionsprogramm aufzunehmen.
+### a<sup>bis</sup>.[^28] Aktuelle Debatte
 
-14
+###### Art. 30a
 
-Aufgehoben durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), mit Wirkung seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+<sup>1</sup> In einer dreiwöchigen Session wird eine aktuelle Debatte durchgeführt, wenn 75 Ratsmitglieder dies bis zu Beginn der dritten Sitzung der Session verlangen.
 
-9
+<sup>2</sup> Das Begehren für die Durchführung einer aktuellen Debatte gibt die dringlichen Interpellationen an, die behandelt werden müssen.
 
-171.13
-Art. 23
+### b. Fragestunde
 
-Bundesversammlung
+###### Art. 31
 
-Überprüfung auf formale Rechtmässigkeit
+<sup>1</sup> Für die Behandlung aktueller Fragen wird die zweite und die dritte Sessionswoche mit einer Fragestunde eröffnet; sie dauert höchstens 90 Minuten.
 
-1 Eine parlamentarische Initiative oder ein Vorstoss eines Ratsmitglieds oder einer
+<sup>2</sup> Die Fragen sind knapp gefasst und ohne Begründung bis zum Mittag des der Fragestunde vorangehenden Mittwochs vor Schluss der Ratssitzung schriftlich einzureichen.[^29]
 
-Fraktion wird bei der Einreichung von der Präsidentin oder dem Präsidenten auf die
-formale Rechtmässigkeit hin überprüft.
-2 Bei der Einreichung der übrigen Beratungsgegenstände nach Artikel 71 ParlG
-überprüft die Präsidentin oder der Präsident die formale Rechtmässigkeit auf Antrag.
-Wird der Beratungsgegenstand in der Bundesversammlung anhängig gemacht, so
-wird die Präsidentin oder der Präsident des Ständerates angehört.
-3 Erklärt die Präsidentin oder der Präsident einen Beratungsgegenstand als unzuläs-
+<sup>3</sup> Die Fragen werden vor Sitzungsbeginn den Ratsmitgliedern schriftlich ausgeteilt; sie werden nicht mündlich vorgetragen.
 
-sig, so kann die Urheberin oder der Urheber das Büro anrufen. Dieses entscheidet
-endgültig.
-Art. 24
+<sup>4</sup> Wenn die Fragestellerin oder der Fragesteller anwesend ist, gibt die Vertreterin oder der Vertreter des Bundesrates eine kurze Antwort. Die Fragestellerin oder der Fragesteller kann eine sachbezogene Zusatzfrage stellen.
 
-Versand der Ergebnisse der Vorberatung an den Rat
+<sup>4bis</sup> ...[^30]
 
-1 Der Erlassentwurf einer Kommission sowie die Anträge der vorberatenden Kom-
+<sup>5</sup> Gleich lautende oder thematisch zusammengehörende Fragen werden gemeinsam beantwortet.
 
-mission zu einem Erlassentwurf des Bundesrates müssen für die erste Beratung im
-Rat spätestens vierzehn Tage vor der Behandlung an die Ratsmitglieder zugestellt
-werden; ausgenommen sind Erlassentwürfe, die von beiden Räten in der gleichen
-Session behandelt werden (Art. 85 ParlG).
-2 Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der
+<sup>6</sup> Auf Fragen, für deren Behandlung die Zeit nicht reicht, und auf Fragen oder Zusatzfragen, die weiterer Klärung bedürfen, antwortet der Bundesrat schriftlich nach der Regel für dringliche Anfragen.
 
-Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
-Art. 24a15
+### c. Erklärungen
 
-Ratsunterlagen
+###### Art. 32 Erklärung des Nationalrates
 
-1 Die Ratsunterlagen werden in der Regel elektronisch zur Verfügung gestellt.
-2 Während der Ratssitzung werden ausser Wahlzetteln keine Unterlagen ausgeteilt.
+<sup>1</sup> Der Rat kann auf Antrag der Mehrheit einer Kommission zu wichtigen Ereignissen oder Problemen der Aussen- oder Innenpolitik eine Erklärung abgeben.
 
-2. Abschnitt: Beratungsgegenstände und ihre Behandlung
-a. Parlamentarische Initiativen und Vorstösse
-Art. 2516
+<sup>2</sup> Der Rat kann beschliessen, über den Entwurf zu einer Erklärung eine Diskussion zu führen. Er kann den Entwurf annehmen, ablehnen oder an die Kommission zurückweisen.
 
-Einreichung
+<sup>3</sup> Der Entwurf zu einer Erklärung wird abgeschrieben, wenn er nicht in der laufenden oder nächsten Session behandelt wird.
 
-Ein Ratsmitglied oder eine Fraktion kann eine parlamentarische Initiative oder einen
-Vorstoss während der Session per E-Mail beim Zentralen Sekretariat einreichen.
+###### Art. 33 Erklärung des Bundesrates
 
-15
+<sup>1</sup> Der Bundesrat kann dem Rat eine Erklärung zu wichtigen Ereignissen oder Problemen der Aussen- oder Innenpolitik abgeben.
 
-16
+<sup>2</sup> Der Rat kann auf Antrag eines Mitglieds eine Diskussion über die Erklärung beschliessen.
 
-10
+### d.[^31] Legislaturplanung
 
-Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
+###### Art. 33a[^32]
 
-Geschäftsreglement des Nationalrates
+###### Art. 33b Anträge
 
-Art. 26
+<sup>1</sup> Der Rat beschliesst bei der Behandlung der Legislaturplanung nur über die Anträge und Minderheitsanträge der vorberatenden Kommission.
 
-171.13
+<sup>2</sup> Andere Antragsberechtigte unterbreiten ihre Anträge der Kommission spätestens 24 Stunden, bevor diese die Detailberatung des Bundesbeschlusses beginnt.
 
-Begründung
+<sup>3</sup> Die Frist zur Einreichung von Anträgen wird den Fraktionen und den Ratsmitgliedern spätestens drei Wochen vor Ablauf mitgeteilt.
 
-1 Der Wortlaut einer parlamentarischen Initiative und eines Vorstosses darf keine
+<sup>4</sup> ...[^33]
 
-Begründung enthalten.
-2 Einer parlamentarischen Initiative muss, einer Motion, einem Postulat und einer
+###### Art. 33c Organisierte Debatte
 
-Interpellation kann eine Begründung beigefügt werden.
-Art. 2717
+<sup>1</sup> Für die Beratung der Legislaturplanung (allgemeine einleitende Stellungnahmen der Vertretung des Bundesrates und der Fraktionen und Detailberatung der Anträge aus der Kommission) wird eine organisierte Debatte gemäss Artikel 47 durchgeführt.[^34]
 
-Beantwortung von Vorstössen
+<sup>2</sup> Die Gesamtredezeit und ihre Aufteilung werden festgelegt, bevor die vorberatende Kommission die Beratung des Bundesbeschlusses beginnt.
 
-Kann der Adressat eines Vorstosses die Frist zur Beantwortung ausnahmsweise
-nicht einhalten, so informiert er das Büro und die Urheberin oder den Urheber des
-Vorstosses und begründet die Verzögerung.
-Art. 28
+<sup>3</sup> Jede Fraktion hat mindestens zehn Minuten Redezeit.
 
-Behandlung im Rat, allgemeine Bestimmungen18
+### e. ...
 
-1 In jeder ordentlichen Session werden während mindestens acht Stunden parlamen-
+###### Art. 33c<sup>bis</sup>[^35]
 
-tarische Initiativen vorgeprüft und Vorstösse (ohne dringlich erklärte Interpellationen) behandelt. Kann die Beratungszeit von acht Stunden ausnahmsweise nicht
-erreicht werden, so wird sie in der nächsten Session entsprechend verlängert.19
-2 Vorstösse von einzelnen Ratsmitgliedern und Fraktionen, die den gleichen oder
-einen ähnlichen Gegenstand betreffen, werden in der Reihenfolge ihrer Einreichung
-behandelt. Vorstösse, die der Bundesrat zur Annahme beantragt und die aus der
-Mitte des Rates bekämpft werden, werden vor den Vorstössen behandelt, die der
-Bundesrat zur Ablehnung beantragt.20
-3 Eine parlamentarische Initiative, die in der Kommission von weniger als einem
+### f.[^36] Relative Immunität
 
-Fünftel der Mitglieder unterstützt worden ist, wird im Rat im schriftlichen Verfahren
-behandelt (Art. 49).
-4 Eine Interpellantin oder ein Interpellant kann erklären, ob sie oder er von der
+###### Art. 33c<sup>ter</sup>
 
-Antwort des Bundesrates befriedigt ist, auch wenn der Rat die Diskussion über die
-Interpellation ablehnt.
-Art. 28a21
+Die Immunitätskommission ist zuständig für die Behandlung von Gesuchen um Aufhebung der Immunität eines Ratsmitgliedes oder einer Magistratsperson und von ähnlichen Gesuchen.
 
-Behandlung von Motionen und Postulaten im Rat
+## 3. Abschnitt: Organisation der Ratssitzungen
 
-1 Eine im anderen Rat angenommene Motion, eine Kommissionsmotion oder ein
+###### Art. 33d[^37] Sessionen
 
-Kommissionspostulat muss spätestens in der zweiten ordentlichen Session nach der
+<sup>1</sup>
 
-17
-18
-19
-20
+Der Rat versammelt sich in der Regel wie folgt:
 
-21
+- a. an denselben Tagen wie der Ständerat zu den vier ordentlichen dreiwöchigen Sessionen der Bundesversammlung;
+- b. jedes Jahr mindestens einmal zu einer höchstens eine Woche dauernden Sondersession, sofern genügend Beratungsgegenstände behandlungsreif sind.
 
-Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Zweiter Satz eingefügt durch Ziff. I des Beschlusses des N vom 12. Dez. 2014 (Prioritäre
-Behandlung von bekämpften Vorstössen), in Kraft seit 2. März 2015 (AS 2015 649;
-BBl 2014 9413). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177). Siehe auch die UeB dieser Änd. am
-Schluss des Textes.
+<sup>2</sup> Ausserordentliche Sessionen (Art. 2 ParlG) bleiben vorbehalten.
 
-11
+###### Art. 34 Sitzungszeiten
 
-171.13
+<sup>1</sup>
 
-Bundesversammlung
+Der Rat tagt in der Regel wie folgt:
 
-Annahme im anderen Rat beziehungsweise nach der Stellungnahme des Bundesrates
-abschliessend behandelt werden.
-2 …22
+- a. Montag: von 14.30 bis 19.00 Uhr;
+- b. Dienstag: von 8.00 bis 13.00 Uhr; der Dienstagnachmittag bleibt für Fraktionssitzungen frei;
+- c. Mittwoch: von 8.00 bis 13.00 Uhr und von 15.00 bis 19.00 Uhr;
+- d. Donnerstag: von 8.00 bis 13.00 Uhr und in der letzten Sessionswoche von 15.00 bis 19.00 Uhr;
+- e. Freitag der letzten Sessionswoche: von 8.00 bis 11.00 Uhr.
 
-Art. 28b23
+<sup>2</sup> Nachtsitzungen (von 19.00 Uhr bis 22.00 Uhr) werden angesetzt, wenn es die Geschäftslast und die Dringlichkeit der Geschäfte erfordert.
 
-Vorprüfung von parlamentarischen Initiativen im Rat
+###### Art. 35 Tagesordnung
 
-1 Die Kommission, welcher eine parlamentarische Initiative eines Ratsmitglieds oder
+<sup>1</sup>
 
-einer Fraktion zur Vorprüfung zugewiesen wurde, beschliesst spätestens ein Jahr
-nach der Zuweisung, ob sie der Initiative Folge gibt oder ob sie dem Rat beantragt,
-der Initiative keine Folge zu geben.
-2 Eine parlamentarische Initiative, zu welcher die Kommission dem Rat Folge zu
-geben beantragt, wird spätestens in der zweiten ordentlichen Session nach der Einreichung des Antrags der Kommission vom Rat behandelt.
-3 Eine parlamentarische Initiative, welcher der Ständerat Folge gegeben hat, wird
+Die Tagesordnung wird bekannt gegeben:
 
-spätestens in der zweiten ordentlichen Session nach dem Beschluss des Ständerates
-vom Rat behandelt.
-4 …24
+- a. für die erste Sitzung einer Session: zusammen mit dem Versand des Sessionsprogramms;
+- b. für die weiteren Sitzungen: am Ende der vorangehenden Sitzung.
 
-Art. 29
+<sup>2</sup> Die Tagesordnung listet alle Beratungsgegenstände auf. Petitionen und Vorstösse von Ratsmitgliedern und Fraktionen können unter einem Sammeltitel erwähnt werden.
 
-Mitunterzeichnerinnen und Mitunterzeichner
+<sup>3</sup> Die Präsidentin oder der Präsident kann den Zeitpunkt für Wahlen und Abstimmungen im Voraus bekannt geben.
 
-1 Eine parlamentarische Initiative oder ein Vorstoss kann von mehreren Ratsmitglie-
+<sup>4</sup> Sie oder er kann während der Sitzung die Tagesordnung ergänzen, namentlich um Differenzen, zurückgestellte Beratungsgegenstände und Vorstösse zu behandeln.
 
-dern unterzeichnet werden. Als Urheberin oder Urheber gilt das erstunterzeichnende
-Ratsmitglied.
-1bis Wer eine parlamentarische Initiative oder einen Vorstoss mitunterzeichnet, teilt
+###### Art. 36 Protokoll
 
-dies per E-Mail dem Zentralen Sekretariat mit. Dies ist bis zum Ende des nächsten
-Sitzungstages nach der Einreichung möglich.25
-2 Die Urheberin oder der Urheber kann die Initiative oder den Vorstoss ohne Zu-
+<sup>1</sup>
 
-stimmung der Mitunterzeichnerinnen und Mitunterzeichner zurückziehen.
-Art. 30
+Die Ratssekretärin oder der Ratssekretär erstellt für jede Sitzung ein Protokoll in der Sprache der Präsidentin oder des Präsidenten. Das Protokoll nennt:
 
-Dringliche Behandlung
+- a. die behandelten und zurückgezogenen Beratungsgegenstände;
+- b.[^38] ...
+- c. die Anträge;
+- d. das Ergebnis der Abstimmungen und Wahlen;
+- e.[^39] die abwesenden Ratsmitglieder; ist ein Ratsmitglied gemäss Artikel 57 Absatz 4 Buchstabe e entschuldigt, so ist dies zu kennzeichnen;
+- f. die Mitteilungen der Präsidentin oder des Präsidenten.
 
-1 Eine Interpellation oder eine Anfrage kann dringlich erklärt werden.
-2 Zuständig für die Dringlicherklärung ist:
+<sup>2</sup> Die Präsidentin oder der Präsident genehmigt das Protokoll.
 
-22
+###### Art. 37 Übersetzungen
 
-23
+<sup>1</sup> Mitteilungen und Vorschläge der Präsidentin oder des Präsidenten sowie mündliche Ordnungsanträge werden von der Übersetzerin oder dem Übersetzer in eine zweite Amtssprache übersetzt.
 
-24
+<sup>2</sup> Die Ratsverhandlungen werden simultan in alle drei Amtssprachen übersetzt.
 
-25
-
-12
-
-Eingefügt durch Ziff. I des Beschlusses des N vom 17. Dez. 2010 (AS 2011 637;
-BBl 2010 8075 8083). Aufgehoben durch Ziff. I des Beschlusses des N vom
-21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit
-Wirkung seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
-Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177). Siehe auch die UeB dieser Änd. am
-Schluss des Textes.
-Aufgehoben durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der
-Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013
-(AS 2013 3693; BBl 2011 6793 6829).
-Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-
-Geschäftsreglement des Nationalrates
-
-171.13
-
-a.
-
-bei der Interpellation das Büro, unter Vorbehalt eines anders lautenden Ratsbeschlusses;
-
-b.
-
-bei der Anfrage die Präsidentin oder der Präsident; lehnt die Präsidentin oder
-der Präsident die Dringlichkeit ab, so entscheidet das Büro endgültig.26
-
-3 Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu
-Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird
-vom Bundesrat in der gleichen Session beantwortet.27
-4 Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urheberin oder Urheber in eine dringliche Anfrage umwandeln.28
-
-abis.29 Aktuelle Debatte
-Art. 30a
-1 In
-
-einer dreiwöchigen Session wird eine aktuelle Debatte durchgeführt, wenn
-75 Ratsmitglieder dies bis zu Beginn der dritten Sitzung der Session verlangen.
-
-2 Das Begehren für die Durchführung einer aktuellen Debatte gibt die dringlichen
-
-Interpellationen an, die behandelt werden müssen.
-
-b. Fragestunde
-Art. 31
-1 Für die Behandlung aktueller Fragen wird die zweite und die dritte Sessionswoche
-
-mit einer Fragestunde eröffnet; sie dauert höchstens 90 Minuten.
-2 Die Fragen sind knapp gefasst und ohne Begründung bis zum Mittag des der
-
-Fragestunde vorangehenden Mittwochs vor Schluss der Ratssitzung per E-Mail beim
-Zentralen Sekretariat einzureichen.30
-
-26
-27
-
-28
-
-29
-
-30
-
-Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der
-Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013
-(AS 2013 3693; BBl 2011 6793 6829).
-Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der
-Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013
-(AS 2013 3693; BBl 2011 6793 6829).
-Eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der
-Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013
-(AS 2013 3693; BBl 2011 6793 6829).
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-
-13
-
-171.13
-
-Bundesversammlung
-
-3 Die Ratsmitglieder erhalten vor Sitzungsbeginn alle Fragen elektronisch; diese
-
-werden nicht vorgetragen.31
-4 Wenn die Fragestellerin oder der Fragesteller anwesend ist, gibt die Vertreterin
-
-oder der Vertreter des Bundesrates eine kurze Antwort. Die Fragestellerin oder der
-Fragesteller kann eine sachbezogene Zusatzfrage stellen.
-4bis Ist die Fragestellerin oder der Fragesteller gemäss Artikel 57 Absatz 4 Buchstabe e entschuldigt, so antwortet der Bundesrat schriftlich.32
-5 Gleich lautende oder thematisch zusammengehörende Fragen werden gemeinsam
-
-beantwortet.
-6 Auf Fragen, für deren Behandlung die Zeit nicht reicht, und auf Fragen oder Zu-
-
-satzfragen, die weiterer Klärung bedürfen, antwortet der Bundesrat schriftlich nach
-der Regel für dringliche Anfragen.
-
-c. Erklärungen
-Art. 32
-
-Erklärung des Nationalrates
-
-1 Der Rat kann auf Antrag der Mehrheit einer Kommission zu wichtigen Ereignissen
-
-oder Problemen der Aussen- oder Innenpolitik eine Erklärung abgeben.
-2 Der Rat kann beschliessen, über den Entwurf zu einer Erklärung eine Diskussion
-
-zu führen. Er kann den Entwurf annehmen, ablehnen oder an die Kommission zurückweisen.
-3 Der Entwurf zu einer Erklärung wird abgeschrieben, wenn er nicht in der laufen-
-
-den oder nächsten Session behandelt wird.
-Art. 33
-
-Erklärung des Bundesrates
-
-1 Der Bundesrat kann dem Rat eine Erklärung zu wichtigen Ereignissen oder Prob-
-
-lemen der Aussen- oder Innenpolitik abgeben.
-2 Der Rat kann auf Antrag eines Mitglieds eine Diskussion über die Erklärung
-
-beschliessen.
-
-31
-
-32
-
-14
-
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-
-Geschäftsreglement des Nationalrates
-
-171.13
-
-d.33 Legislaturplanung
-Art. 33a34
-Art. 33b
-
-Anträge
-
-1 Der Rat beschliesst bei der Behandlung der Legislaturplanung nur über die Anträge
-
-und Minderheitsanträge der vorberatenden Kommission.
-2 Andere Antragsberechtigte unterbreiten ihre Anträge der Kommission spätestens
-
-24 Stunden, bevor diese die Detailberatung des Bundesbeschlusses beginnt.
-3 Die Frist zur Einreichung von Anträgen wird den Fraktionen und den Ratsmitgliedern spätestens drei Wochen vor Ablauf mitgeteilt.
-4 …35
-
-Art. 33c
-
-Organisierte Debatte
-
-1 Für die Beratung der Legislaturplanung (allgemeine einleitende Stellungnahmen
-
-der Vertretung des Bundesrates und der Fraktionen und Detailberatung der Anträge
-aus der Kommission) wird eine organisierte Debatte gemäss Artikel 47 durchgeführt.36
-2 Die Gesamtredezeit und ihre Aufteilung werden festgelegt, bevor die vorberatende
-
-Kommission die Beratung des Bundesbeschlusses beginnt.
-3 Jede Fraktion hat mindestens zehn Minuten Redezeit.
-
-e. …
-Art. 33cbis 37
-
-33
-34
-35
-36
-37
-
-Eingefügt durch Ziff. I des Beschlusses des N vom 22. Juni 2007, in Kraft seit
-1. Dez. 2007 (AS 2007 3773 5231; BBl 2006 1837 1857).
-Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der
-Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der
-Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Eingefügt durch Ziff. I des Beschlusses des N vom 19. Dez. 2008 (Geschäftsbericht des
-Bundesrates) (AS 2009 699; BBl 2008 1095 1105). Aufgehoben durch Ziff. I des Beschlusses vom 29. Sept. 2017 (Geschäftsbericht des Bundesrates), mit Wirkung seit
-1. Jan. 2018 (AS 2017 5141; BBl 2017 3419 3425).
-
-15
-
-171.13
-
-Bundesversammlung
-
-f.38 Relative Immunität
-Art. 33cter
-Die Immunitätskommission ist zuständig für die Behandlung von Gesuchen um
-Aufhebung der Immunität eines Ratsmitgliedes oder einer Magistratsperson und von
-ähnlichen Gesuchen.
-
-3. Abschnitt: Organisation der Ratssitzungen
-Art. 33d39
-
-Sessionen
-
-1 Der Rat versammelt sich in der Regel wie folgt:
-
-a.
-
-an denselben Tagen wie der Ständerat zu den vier ordentlichen dreiwöchigen
-Sessionen der Bundesversammlung;
-
-b.
-
-jedes Jahr mindestens einmal zu einer höchstens eine Woche dauernden
-Sondersession, sofern genügend Beratungsgegenstände behandlungsreif
-sind.
-
-2 Ausserordentliche Sessionen (Art. 2 ParlG) bleiben vorbehalten.
-
-Art. 34
-
-Sitzungszeiten
-
-1 Der Rat tagt in der Regel wie folgt:
-
-a.
-
-Montag: von 14.30 bis 19.00 Uhr;
-
-b.
-
-Dienstag: von 8.00 bis 13.00 Uhr; der Dienstagnachmittag bleibt für Fraktionssitzungen frei;
-
-c.
-
-Mittwoch: von 8.00 bis 13.00 Uhr und von 15.00 bis 19.00 Uhr;
-
-d.
-
-Donnerstag: von 8.00 bis 13.00 Uhr und in der letzten Sessionswoche von
-15.00 bis 19.00 Uhr;
-
-e.
-
-Freitag der letzten Sessionswoche: von 8.00 bis 11.00 Uhr.
-
-2 Nachtsitzungen (von 19.00 Uhr bis 22.00 Uhr) werden angesetzt, wenn es die
-
-Geschäftslast und die Dringlichkeit der Geschäfte erfordert.
-Art. 35
-
-Tagesordnung
-
-1 Die Tagesordnung wird bekannt gegeben:
-
-a.
-
-38
-39
-
-16
-
-für die erste Sitzung einer Session: zusammen mit dem Versand des Sessionsprogramms;
-
-Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
-Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-
-Geschäftsreglement des Nationalrates
-
-b.
-
-171.13
-
-für die weiteren Sitzungen: am Ende der vorangehenden Sitzung.
-
-2 Die Tagesordnung listet alle Beratungsgegenstände auf. Petitionen und Vorstösse
-
-von Ratsmitgliedern und Fraktionen können unter einem Sammeltitel erwähnt werden.
-3 Die Präsidentin oder der Präsident kann den Zeitpunkt für Wahlen und Abstim-
-
-mungen im Voraus bekannt geben.
-4 Sie oder er kann während der Sitzung die Tagesordnung ergänzen, namentlich um
-
-Differenzen, zurückgestellte Beratungsgegenstände und Vorstösse zu behandeln.
-Art. 36
-
-Protokoll
-
-1 Die Ratssekretärin oder der Ratssekretär erstellt für jede Sitzung ein Protokoll in
-
-der Sprache der Präsidentin oder des Präsidenten. Das Protokoll nennt:
-a.
-
-die behandelten und zurückgezogenen Beratungsgegenstände;
-
-b.40 …
-c.
-
-die Anträge;
-
-d.
-
-das Ergebnis der Abstimmungen und Wahlen;
-
-e.41 die abwesenden Ratsmitglieder; ist ein Ratsmitglied gemäss Artikel 57 Absatz 4 Buchstabe e entschuldigt, so ist dies zu kennzeichnen;
-f.
-
-die Mitteilungen der Präsidentin oder des Präsidenten.
-
-2 Die Präsidentin oder der Präsident genehmigt das Protokoll.
-
-Art. 37
-
-Übersetzungen
-
-1 Mitteilungen und Vorschläge der Präsidentin oder des Präsidenten sowie münd-
-
-liche Ordnungsanträge werden von der Übersetzerin oder dem Übersetzer in eine
-zweite Amtssprache übersetzt.
-2 Die Ratsverhandlungen werden simultan in alle drei Amtssprachen übersetzt.
-
-Art. 38
-
-Verhandlungsfähigkeit
+###### Art. 38 Verhandlungsfähigkeit
 
 Die Präsidentin oder der Präsident prüft, ob der Rat verhandlungsfähig ist:
 
-40
+- a. vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen über Bestimmungen, für deren Annahme die Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^40] erforderlich ist;
+- b. auf Antrag eines Ratsmitglieds.
 
-41
+###### Art. 39 Ordnungsruf
 
-42
+<sup>1</sup>
 
-a.
+Die Präsidentin oder der Präsident ruft Sitzungsteilnehmerinnen und ‑teilnehmer zur Ordnung, die:
 
-vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen über
-Bestimmungen, für deren Annahme die Mehrheit der Ratsmitglieder gemäss
-Artikel 159 Absatz 3 der Bundesverfassung42 erforderlich ist;
+- a. sich beleidigend äussern, nicht zur Sache sprechen, die Redezeit überschreiten oder andere Verfahrensvorschriften verletzen;
+- b. durch ihr Verhalten die Ratsverhandlungen stören.
 
-b.
+<sup>2</sup> Wird der Ordnungsruf missachtet, so kann die Präsidentin oder der Präsident eine Disziplinarmassnahme nach Artikel 13 Absatz 1 ParlG ergreifen.
 
-auf Antrag eines Ratsmitglieds.
+<sup>3</sup> Über Einsprachen der betroffenen Person entscheidet der Rat ohne Diskussion.
 
-Aufgehoben durch Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen
-Familienkreis als Entschuldigungsgrund), mit Wirkung seit 24. Nov. 2014
-(AS 2014 3621; BBl 2014 7209).
-Fassung gemäss Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen
-Familienkreis als Entschuldigungsgrund), in Kraft seit 24. Nov. 2014 (AS 2014 3621;
-BBl 2014 7209).
-SR 101
+###### Art. 40 Absenzen
 
-17
+<sup>1</sup> Die Ratsmitglieder tragen sich an jedem Sessionstag in die Präsenzliste ein.
 
-171.13
+<sup>2</sup> Sie teilen der Generalsekretärin oder dem Generalsekretär der Bundesversammlung möglichst vor der Sitzung mit, wenn sie an der Teilnahme verhindert sind.
 
-Bundesversammlung
+## 4. Abschnitt: Beratungen im Rat
 
-Art. 39
+###### Art. 41 Wortmeldung und Worterteilung
 
-Ordnungsruf
+<sup>1</sup> Im Rat kann nur sprechen, wer von der Präsidentin oder dem Präsidenten das Wort erhält.
 
-1 Die Präsidentin oder der Präsident ruft Sitzungsteilnehmerinnen und -teilnehmer
+<sup>2</sup> Wer sprechen will, meldet sich schriftlich bei der Präsidentin oder beim Präsidenten.
 
-zur Ordnung, die:
-a.
+<sup>3</sup> Die Präsidentin oder der Präsident erteilt das Wort in der Regel in der Reihenfolge der Anmeldungen. Sie oder er kann jedoch die Rednerinnen und Redner thematisch gruppieren oder für einen angemessenen Wechsel der Sprachen und der Standpunkte sorgen.
 
-sich beleidigend äussern, nicht zur Sache sprechen, die Redezeit überschreiten oder andere Verfahrensvorschriften verletzen;
+<sup>4</sup> Die Sprecherinnen und Sprecher der Fraktionen sowie die Antragstellenden sprechen vor den übrigen Mitgliedern.
 
-b.
+<sup>5</sup> Mehr als zwei Mal spricht niemand zur gleichen Sache.
 
-durch ihr Verhalten die Ratsverhandlungen stören.
+<sup>6</sup> Die Berichterstatterinnen und Berichterstatter der Kommissionen sowie die Vertreterin oder der Vertreter des Bundesrates erhalten das Wort, sobald sie es verlangen.
 
-2 Wird der Ordnungsruf missachtet, so kann die Präsidentin oder der Präsident eine
+###### Art. 42 Zwischenfrage
 
-Disziplinarmassnahme nach Artikel 13 Absatz 1 ParlG ergreifen.
-3 Über Einsprachen der betroffenen Person entscheidet der Rat ohne Diskussion.
+<sup>1</sup> Jedes Ratsmitglied und die Vertreterin oder der Vertreter des Bundesrates können am Schluss eines Votums der Rednerin oder dem Redner zu einem bestimmten Punkt der Ausführungen eine kurze und präzise Zwischenfrage stellen; inhaltliche Ausführungen und eine Begründung sind nicht zulässig.
 
-Art. 4043
+<sup>2</sup> Die Zwischenfrage darf erst gestellt werden, wenn die Rednerin oder der Redner diese auf eine entsprechende Frage der Präsidentin oder des Präsidenten zulässt.
 
-Absenzen
+<sup>3</sup> Die Rednerin oder der Redner beantwortet die Zwischenfrage sofort und knapp.
 
-1 Die Generalsekretärin oder der Generalsekretär der Bundesversammlung führt an
+###### Art. 43 Persönliche Erklärung und Fraktionserklärung
 
-jedem Sessionstag eine Präsenzliste.
-2 Die
+<sup>1</sup> Jedes Ratsmitglied kann eine kurze persönliche Erklärung abgeben, mit dieser kann es auf eine Äusserung antworten, die sich auf seine Person bezogen hat, oder seine eigenen Ausführungen richtig stellen.
 
-Ratsmitglieder teilen der Generalsekretärin oder dem Generalsekretär per
-E-Mail möglichst vor der Sitzung mit, wenn sie an der Teilnahme verhindert sind.
+<sup>2</sup> Eine persönliche Erklärung kommt sofort an die Reihe.
 
-4. Abschnitt: Beratungen im Rat
-Art. 41
+<sup>3</sup> Die Fraktionen können vor der Schlussabstimmung in einer kurzen Erklärung ihr Abstimmungsverhalten begründen.
 
-Wortmeldung und Worterteilung
+###### Art. 44 Redezeit
 
-1 Im Rat kann nur sprechen, wer von der Präsidentin oder dem Präsidenten das Wort
+<sup>1</sup>
 
-erhält.
-2 ...44
-3 Die Präsidentin oder der Präsident erteilt das Wort in der Regel in der Reihenfolge
+In der Eintretensdebatte beträgt die Redezeit:
 
-der Anmeldungen. Sie oder er kann jedoch die Rednerinnen und Redner thematisch
-gruppieren oder für einen angemessenen Wechsel der Sprachen und der Standpunkte
-sorgen.
-4 Die Sprecherinnen und Sprecher der Fraktionen sowie die Antragstellenden spre-
+- a. für die Berichterstatterinnen und Berichterstatter der Kommissionen: insgesamt 20 Minuten;
+- b. für die Vertreterin oder den Vertreter des Bundesrates: 20 Minuten;
+- c. für die Sprecherinnen und Sprecher der Fraktionen: je 10 Minuten;
+- d. für die übrigen Rednerinnen und Redner: 5 Minuten.
 
-chen vor den übrigen Mitgliedern.
-5 Mehr als zwei Mal spricht niemand zur gleichen Sache.
-6 Die Berichterstatterinnen und Berichterstatter der Kommissionen sowie die Vertreterin oder der Vertreter des Bundesrates erhalten das Wort, sobald sie es verlangen.
+<sup>2</sup> In den andern Debatten beträgt die Redezeit 5 Minuten für Fraktionssprecherinnen und ‑sprecher, Antragsstellerinnen und ‑steller, Urheberinnen und Urheber von parlamentarischen Initiativen und Vorstössen sowie Einzelrednerinnen und ‑redner; für die Berichterstatterinnen und Berichterstatter der Kommissionen sowie die Vertreterin oder den Vertreter des Bundesrates gibt es keine Redezeitbeschränkung.
 
-43
+<sup>3</sup> Die Präsidentin oder der Präsident kann die in Absatz 1 festgelegte Redezeit ausnahmsweise verlängern. Der Rat kann die in Absatz 2 festgelegte Redezeit auf Antrag verlängern.
 
-44
+###### Art. 45 Eintreten und Detailberatung
 
-18
+<sup>1</sup> Der Rat kann auf die Eintretensdebatte verzichten, sofern keine Anträge auf Nichteintreten gestellt sind.
 
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-Aufgehoben durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
+<sup>2</sup> Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder in seiner Gesamtheit zu beraten.
 
-Geschäftsreglement des Nationalrates
+###### Art. 46 Beratungsformen
 
-Art. 42
+<sup>1</sup>
 
-171.13
+Die Beratungsgegenstände werden in einer der folgenden Formen beraten:
 
-Zwischenfrage
+- I: Freie Debatte
+- II: Organisierte Debatte
+- IIIa:[^41] Fraktionsdebatte
+- IIIb:[^42] Verkürzte Fraktionsdebatte
+- IV: Kurzdebatte
+- V: Schriftliches Verfahren
 
-1 Jedes Ratsmitglied und die Vertreterin oder der Vertreter des Bundesrates können
+<sup>2</sup> Das Büro beschliesst gleichzeitig mit dem Sessionsprogramm, in welcher Form die Beratungsgegenstände beraten werden sollen.
 
-am Schluss eines Votums der Rednerin oder dem Redner zu einem bestimmten
-Punkt der Ausführungen eine kurze und präzise Zwischenfrage stellen; inhaltliche
-Ausführungen und eine Begründung sind nicht zulässig.
-2 Die Zwischenfrage darf erst gestellt werden, wenn die Rednerin oder der Redner
+<sup>3</sup> Unabhängig von der Beratungsform können sich die Berichterstatterin oder der Berichterstatter der Kommission und die Vertreterin oder der Vertreter des Bundesrates zu jedem Beratungsgegenstand zu Wort melden.
 
-diese auf eine entsprechende Frage der Präsidentin oder des Präsidenten zulässt.
-3 Die Rednerin oder der Redner beantwortet die Zwischenfrage sofort und knapp.
+<sup>4</sup> Unabhängig von der Beratungsform kann die Urheberin oder der Urheber eine parlamentarische Initiative, eine Motion oder ein Postulat mündlich begründen. Ebenfalls erhält das Wort, wer zuerst die Ablehnung beantragt hat. Eine Interpellantin oder ein Interpellant erhält das Wort, wenn Diskussion beschlossen wird.[^43]
 
-Art. 43
+<sup>5</sup> Unabhängig von der Beratungsform kann bei der Vorprüfung einer Standesinitiative ein Ratsmitglied aus dem Kanton, welcher Urheber der Initiative ist, die Initiative mündlich begründen, sofern die Mehrheit der Abgeordneten des Kantons ein solches Ratsmitglied bezeichnet.[^44]
 
-Persönliche Erklärung und Fraktionserklärung
+###### Art. 47 Organisierte Debatte
 
-1 Jedes Ratsmitglied kann eine kurze persönliche Erklärung abgeben, mit dieser
+<sup>1</sup>
 
-kann es auf eine Äusserung antworten, die sich auf seine Person bezogen hat, oder
-seine eigenen Ausführungen richtig stellen.
-2 Eine persönliche Erklärung kommt sofort an die Reihe.
-3 Die Fraktionen können vor der Schlussabstimmung in einer kurzen Erklärung ihr
+Die organisierte Debatte kann insbesondere durchgeführt werden:
 
-Abstimmungsverhalten begründen.
-Art. 44
+- a. bei der Eintretensdebatte;
+- b. bei der Beratung einer Interpellation oder eines Berichtes.
 
-Redezeit
+<sup>2</sup> Das Büro legt eine Gesamtredezeit für die Fraktionen fest und weist diesen gemäss ihrer Stärke im Rat ihren Anteil zu.[^45]
 
-1 In der Eintretensdebatte beträgt die Redezeit:
+<sup>3</sup> ...[^46]
 
-a.
+<sup>4</sup> Die Fraktionen teilen rechtzeitig mit, wie die ihnen zustehende Redezeit unter den Fraktionsmitgliedern aufgeteilt wird.
 
-für die Berichterstatterinnen und Berichterstatter der Kommissionen: insgesamt 20 Minuten;
+<sup>5</sup> Den Ratsmitgliedern, die keiner Fraktion angehören, wird ein angemessener Teil der Gesamtredezeit zur Verfügung gestellt.
 
-b.
+###### Art. 48 Fraktionsdebatte und Kurzdebatte[^47]
 
-für die Vertreterin oder den Vertreter des Bundesrates: 20 Minuten;
+<sup>1</sup> Bei der normalen Fraktionsdebatte wird das Rederecht auf die Sprecherinnen und Sprecher der Fraktionen sowie die Antragstellenden beschränkt. Bei der verkürzten Fraktionsdebatte werden die Redezeiten in der Eintretensdebatte gemäss Artikel 44 halbiert, mit Ausnahme der Redezeit für die übrigen Rednerinnen und Redner gemäss Artikel 44 Absatz 1 Buchstabe d.[^48]
 
-c.
+<sup>2</sup> Bei der Kurzdebatte wird das Rederecht auf die Sprecherinnen und Sprecher der Kommissionsminderheiten beschränkt.
 
-für die Sprecherinnen und Sprecher der Fraktionen: je 10 Minuten;
+<sup>2bis</sup> Bei einer Kurzdebatte zu Motionen und Postulaten von Ratsmitgliedern oder Fraktionen erhält das Wort, wer zuerst die Ablehnung des Vorstosses beantragt hat.[^49]
 
-d.
+<sup>3</sup> Artikel 46 Absätze 3 und 4 bleibt in jedem Fall vorbehalten.
 
-für die übrigen Rednerinnen und Redner: 5 Minuten.
+###### Art. 49 Schriftliches Verfahren
 
-2 In den andern Debatten beträgt die Redezeit 5 Minuten für Fraktionssprecherinnen
+<sup>1</sup> Im schriftlichen Verfahren besteht kein Recht auf Wortmeldung.
 
-und -sprecher, Antragsstellerinnen und -steller, Urheberinnen und Urheber von
-parlamentarischen Initiativen und Vorstössen sowie Einzelrednerinnen und -redner;
-für die Berichterstatterinnen und Berichterstatter der Kommissionen sowie die
-Vertreterin oder den Vertreter des Bundesrates gibt es keine Redezeitbeschränkung.
-3 Die Präsidentin oder der Präsident kann die in Absatz 1 festgelegte Redezeit aus-
+<sup>2</sup> Artikel 46 Absätze 3 und 4 bleibt in jedem Fall vorbehalten.
 
-nahmsweise verlängern. Der Rat kann die in Absatz 2 festgelegte Redezeit auf
-Antrag verlängern.
-Art. 45
+###### Art. 50 Anträge
 
-Eintreten und Detailberatung
+<sup>1</sup> Ein Antrag ist der Präsidentin oder dem Präsidenten schriftlich und in der Regel vor der Beratung des betreffenden Beratungsgegenstandes einzureichen.
 
-1 Der Rat kann auf die Eintretensdebatte verzichten, sofern keine Anträge auf Nicht-
+<sup>2</sup> Bei umfangreichen und schwierigen Beratungen kann die Präsidentin oder der Präsident eine Frist für die Einreichung der Anträge setzen.
 
-eintreten gestellt sind.
-2 Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder
+<sup>3</sup> Sie oder er prüft die Anträge bei der Einreichung auf ihre formale Rechtmässigkeit.
 
-in seiner Gesamtheit zu beraten.
+<sup>4</sup> Ein Antrag wird von der zuständigen Kommission vorberaten, wenn es die Kommission verlangt oder der Rat beschliesst.
 
-19
+<sup>5</sup> Anträge zu Beratungsgegenständen, die in den Beratungsformen I–III beraten werden, können mündlich begründet werden. Anträge zu Beratungsgegenständen, die in den Beratungsformen IV und V beraten werden, können nur schriftlich begründet werden. Vorbehalten bleibt Artikel 46 Absätze 3 und 4.[^50]
 
-171.13
-Art. 46
+<sup>6</sup> Werden mehrere gleich lautende Anträge zu Beratungsgegenständen eingereicht, die in den Beratungsformen I–III beraten werden, so erhält das Wort, wer den ersten Antrag stellt. Wer später einen Antrag eingereicht hat, kann eine kurze Zusatzerklärung abgeben.
 
-Bundesversammlung
+###### Art. 51 Ordnungsanträge
 
-Beratungsformen
+<sup>1</sup> Der Rat behandelt einen Ordnungsantrag sofort.
 
-1 Die Beratungsgegenstände werden in einer der folgenden Formen beraten:
+<sup>2</sup> Er beschliesst ohne Diskussion über einen Rückkommensantrag, nachdem er eine kurze Begründung des Antrages und eines allfälligen Gegenantrages gehört hat.
 
-I:
+<sup>3</sup> Stimmt der Rat dem Rückkommensantrag zu, so wird der betreffende Artikel oder Abschnitt nochmals beraten.
 
-Freie Debatte
+###### Art. 52 Schluss der Beratung
 
-II:
+<sup>1</sup> Die Präsidentin oder der Präsident schliesst die Beratung, wenn das Wort nicht mehr verlangt wird oder die Gesamtredezeit (Art. 47) abgelaufen ist.
 
-Organisierte Debatte
+<sup>2</sup> Sie oder er kann die Schliessung der Rednerliste beantragen, nachdem die Vertreterinnen und Vertreter der Fraktionen gesprochen haben und alle Anträge begründet sind.
 
-IIIa:45 Fraktionsdebatte
-IIIb:46 Verkürzte Fraktionsdebatte
-IV: Kurzdebatte
-V: Schriftliches Verfahren
-2 Das Büro beschliesst gleichzeitig mit dem Sessionsprogramm, in welcher Form die
+<sup>3</sup> Nachdem die Rednerliste erschöpft ist, können die Vertreterin oder der Vertreter des Bundesrates und anschliessend die Berichterstatterinnen und ‑erstatter der Kommissionen auf die gefallenen Voten kurz antworten.
 
-Beratungsgegenstände beraten werden sollen.
-3 Unabhängig von der Beratungsform können sich die Berichterstatterin oder der
+###### Art. 53 Zweite Lesung
 
-Berichterstatter der Kommission und die Vertreterin oder der Vertreter des Bundesrates zu jedem Beratungsgegenstand zu Wort melden.
-4 Unabhängig von der Beratungsform kann die Urheberin oder der Urheber eine
+Über den Entwurf einer Änderung dieses Reglementes findet eine zweite Beratung statt, sofern es sich nicht um eine geringfügige Änderung handelt. Nach der Überprüfung durch die Redaktionskommission findet eine Schlussabstimmung statt.
 
-parlamentarische Initiative, eine Motion oder ein Postulat mündlich begründen.
-Ebenfalls erhält das Wort, wer zuerst die Ablehnung beantragt hat. Eine Interpellantin oder ein Interpellant erhält das Wort, wenn Diskussion beschlossen wird.47
-5 Unabhängig von der Beratungsform kann bei der Vorprüfung einer Standesinitia-
+###### Art. 54 Textbereinigung
 
-tive ein Ratsmitglied aus dem Kanton, welcher Urheber der Initiative ist, die Initiative mündlich begründen, sofern die Mehrheit der Abgeordneten des Kantons ein
-solches Ratsmitglied bezeichnet.48
-Art. 47
+<sup>1</sup> Ein Beratungsgegenstand, der durch die Anträge aus der Mitte des Rates stark verändert wurde, geht zur redaktionellen Bereinigung an die vorberatende Kommission, wenn sie es verlangt oder der Rat es beschliesst.
 
-Organisierte Debatte
+<sup>2</sup> Der bereinigte Text ist dem Rat zur gesamthaften Genehmigung vorzulegen.
 
-1 Die organisierte Debatte kann insbesondere durchgeführt werden:
+## 5. Abschnitt: Abstimmungen
 
-a.
+###### Art. 55 Fragestellung
 
-bei der Eintretensdebatte;
+Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersicht über die vorhandenen Anträge und unterbreitet dem Rat Vorschläge über die Fragestellung und die Reihenfolge der Abstimmungen nach den Artikeln 78 und 79 ParlG.
 
-b.
+###### Art. 56 Stimmabgabe
 
-bei der Beratung einer Interpellation oder eines Berichtes.
+<sup>1</sup> Die Stimmabgabe erfolgt in der Regel mit dem elektronischen Abstimmungssystem.
 
-2 Das Büro legt eine Gesamtredezeit für die Fraktionen fest und weist diesen gemäss
+<sup>2</sup> Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
 
-ihrer Stärke im Rat ihren Anteil zu.49
-3 …50
+<sup>3</sup> Die Stimmabgabe durch Stellvertretung ist ausgeschlossen.
 
-45
-46
-47
+<sup>4</sup> Die Berichterstatterinnen und -erstatter stimmen von ihrem Pult aus, die übrigen Ratsmitglieder an ihrem Platz.
 
-48
+###### Art. 57 Veröffentlichung der Abstimmungsdaten
 
-49
+<sup>1</sup> Das elektronische Abstimmungssystem zählt und speichert die abgegebenen Stimmen bei jeder Abstimmung. Das Stimmverhalten der Ratsmitglieder und das Resultat werden auf Anzeigetafeln angezeigt.
 
-20
+<sup>2</sup> Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
 
-Ursprünglich Ziff. III. Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in
-Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der
-Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013
-(AS 2013 3693; BBl 2011 6793 6829).
-Eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der
-Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013
-(AS 2013 3693; BBl 2011 6793 6829).
-Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+<sup>3</sup> Das Abstimmungsergebnis wird in Form einer Namensliste veröffentlicht.[^51]
 
-Geschäftsreglement des Nationalrates
+<sup>4</sup>
 
-171.13
+Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
 
-4 Die Fraktionen teilen rechtzeitig mit, wie die ihnen zustehende Redezeit unter den
-Fraktionsmitgliedern aufgeteilt wird.
-5 Den Ratsmitgliedern, die keiner Fraktion angehören, wird ein angemessener Teil
+- a. Ja stimmt;
+- b. Nein stimmt;
+- c. sich der Stimme enthält;
+- d. an der Abstimmung nicht teilnimmt; oder
+- e.[^52] entschuldigt ist; als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall oder Krankheit für die ganze Sitzung abgemeldet hat.[^53]
 
-der Gesamtredezeit zur Verfügung gestellt.
-Art. 48
+<sup>5</sup> ...[^54]
 
-Fraktionsdebatte und Kurzdebatte51
+###### Art. 58[^55] Ausnahmen von der elektronischen Stimmabgabe
 
-1 Bei der normalen Fraktionsdebatte wird das Rederecht auf die Sprecherinnen und
+Bei Ausfall der elektronischen Abstimmungsanlage erfolgt die Stimmabgabe unter Namensaufruf.
 
-Sprecher der Fraktionen sowie die Antragstellenden beschränkt. Bei der verkürzten
-Fraktionsdebatte werden die Redezeiten in der Eintretensdebatte gemäss Artikel 44
-halbiert, mit Ausnahme der Redezeit für die übrigen Rednerinnen und Redner gemäss Artikel 44 Absatz 1 Buchstabe d.52
-2 Bei der Kurzdebatte wird das Rederecht auf die Sprecherinnen und Sprecher der
-Kommissionsminderheiten beschränkt.
-2bis Bei einer Kurzdebatte zu Motionen und Postulaten von Ratsmitgliedern oder
-Fraktionen erhält das Wort, wer zuerst die Ablehnung des Vorstosses beantragt
-hat.53
-3 Artikel 46 Absätze 3 und 4 bleibt in jedem Fall vorbehalten.
+###### Art. 58a[^56]
 
-Art. 49
+###### Art. 59[^57]
 
-Schriftliches Verfahren
+###### Art. 60 Namensaufruf
 
-1 Im schriftlichen Verfahren besteht kein Recht auf Wortmeldung.
-2 Artikel 46 Absätze 3 und 4 bleibt in jedem Fall vorbehalten.
+<sup>1</sup> ...[^58]
 
-Art. 50
+<sup>2</sup> Bei der Abstimmung unter Namensaufruf antworten die Ratsmitglieder in der alphabetischen Reihenfolge ihrer Namen auf die von der Präsidentin oder vom Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein» oder «Enthaltung».
 
-Anträge
+<sup>3</sup> Nach jeder Antwort teilt die Generalsekretärin oder der Generalsekretär der Bundesversammlung das Zwischenergebnis mit.
 
-1 Ein Antrag ist per E-Mail beim Ratssekretariat vor der Beratung des betreffenden
+<sup>4</sup> Es zählt nur die Stimme, die unmittelbar nach der Verlesung des einzelnen Namens abgegeben wird.
 
-Beratungsgegenstandes einzureichen.54
-2 Die Präsidentin oder der Präsident kann für die Einreichung der Anträge eine Frist
+# 4. Kapitel: Hausrecht
 
-setzen.55
-3 Sie oder er prüft die Anträge bei der Einreichung auf ihre formale Rechtmässigkeit.
+###### Art. 61 Zutritt zum Ratssaal und zu seinen Vorräumen
 
-50
-51
-52
-53
-54
+<sup>1</sup>
 
-55
+Zum Ratssaal und zu seinen Vorräumen (Wandelhalle und Vorzimmer) haben während der Sessionen Zutritt:
 
-Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der
-Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
-Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
+- a. die Mitglieder der eidgenössischen Räte;
+- b. die Mitglieder des Bundesrates und die Bundeskanzlerin oder der Bundeskanzler;
+- c. das Mitglied des Bundesgerichts, das bei Beratungsgegenständen nach Artikel 162 Absatz 2 ParlG die eidgenössischen Gerichte vertritt;
+- d. die Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste, soweit es ihre Funktion erfordert;
+- e. die Mitarbeiterinnen und Mitarbeiter, die das Mitglied des Bundesrates, die Bundeskanzlerin oder den Bundeskanzler oder das Mitglied des Bundesgerichts begleiten, soweit es ihre Funktion erfordert;
+- f. die Fotografinnen und Fotografen sowie Kameraleute, die einen Ausweis der Parlamentsdienste tragen.
 
-21
+<sup>2</sup> Zu den Vorräumen haben während der Session ausserdem Zutritt die akkreditierten Medienschaffenden und die Personen, die über eine Zutrittskarte gemäss Artikel 69 ParlG verfügen.
 
-171.13
+<sup>3</sup> Dem Publikum steht die Tribüne offen, den akkreditierten Medienschaffenden die Pressetribüne.
 
-Bundesversammlung
+<sup>4</sup> Bei geheimen Beratungen (Art. 4 Abs. 2 und 3 ParlG) haben nur die Personen nach Absatz 1 Buchstaben a–d Zutritt zum Ratssaal und zu seinen Vorräumen. Die Tribünen werden geräumt.
 
-4 Ein Antrag wird von der zuständigen Kommission vorberaten, wenn es die Kommission verlangt oder der Rat beschliesst.
-5 Anträge
+<sup>5</sup> Die Präsidentin oder der Präsident kann weitere Vorschriften über den Zutritt zum Ratssaal und seinen Vorzimmern sowie zu den Tribünen erlassen; insbesondere kann sie oder er das Recht auf den Besuch der Tribüne bei grossem Andrang zeitlich beschränken.
 
-zu Beratungsgegenständen, die in den Beratungsformen I–III beraten
-werden, können mündlich begründet werden. Anträge zu Beratungsgegenständen,
-die in den Beratungsformen IV und V beraten werden, können nur schriftlich begründet werden. Vorbehalten bleibt Artikel 46 Absätze 3 und 4.56
+<sup>6</sup> Sie oder er kann die Benützung der Räume ausserhalb der Sessionen regeln.
 
-6 Werden mehrere gleich lautende Anträge zu Beratungsgegenständen eingereicht,
+###### Art. 62 Verhalten von Dritten im Ratssaal
 
-die in den Beratungsformen I–III beraten werden, so erhält das Wort, wer den ersten
-Antrag stellt. Wer später einen Antrag eingereicht hat, kann eine kurze Zusatzerklärung abgeben.
-Art. 51
+<sup>1</sup> Die Besucherinnen und Besucher auf den Tribünen wahren Ruhe. Sie unterlassen insbesondere jede Äusserung des Beifalls oder der Missbilligung. Bild- und Tonaufnahmen sind nur mit Bewilligung der Parlamentsdienste gestattet.
 
-Ordnungsanträge
+<sup>2</sup> Die Präsidentin oder der Präsident weist nicht zutrittsberechtigte Personen aus dem Ratssaal.
 
-1 Der Rat behandelt einen Ordnungsantrag sofort.
-2 Er beschliesst ohne Diskussion über einen Rückkommensantrag, nachdem er eine
-kurze Begründung des Antrages und eines allfälligen Gegenantrages gehört hat.
-3 Stimmt der Rat dem Rückkommensantrag zu, so wird der betreffende Artikel oder
-Abschnitt nochmals beraten.
+<sup>3</sup> Sie oder er verweist zutrittsberechtigte, nicht dem Rat angehörende Personen aus dem Ratssaal oder Besucherinnen und Besucher von der Tribüne, wenn sie sich trotz Mahnung weiterhin ungebührlich benehmen oder die Ruhe stören.
 
-Art. 52
+<sup>4</sup> Die Präsidentin oder der Präsident unterbricht die Sitzung, wenn die Ordnung im Ratssaal oder auf den Tribünen nicht unverzüglich wiederhergestellt werden kann.
 
-Schluss der Beratung
+# 5. Kapitel: Schlussbestimmungen
 
-1 Die Präsidentin oder der Präsident schliesst die Beratung, wenn das Wort nicht
+###### Art. 63 Aufhebung bisherigen Rechts
 
-mehr verlangt wird oder die Gesamtredezeit (Art. 47) abgelaufen ist.
-2 Sie oder er kann die Schliessung der Rednerliste beantragen, nachdem die Vertre-
+Das Geschäftsreglement des Nationalrates vom 22. Juni 1990[^59] wird aufgehoben.
 
-terinnen und Vertreter der Fraktionen gesprochen haben und alle Anträge begründet
-sind.
-3 Nachdem die Rednerliste erschöpft ist, können die Vertreterin oder der Vertreter
-des Bundesrates und anschliessend die Berichterstatterinnen und -erstatter der
-Kommissionen auf die gefallenen Voten kurz antworten.
+###### Art. 64 Übergangsbestimmungen über die Wahlprüfung
 
-Art. 53
+<sup>1</sup> Bis zum Inkrafttreten von Artikel 189 Absatz 1 Buchstabe f der Bundesverfassung in der Fassung vom 12. März 2000[^60] beschliesst der Rat auf Antrag des provisorischen Büros über Wahlbeschwerden gegen Entscheide einer Kantonsregierung über die Gültigkeit einer Wahl in den Nationalrat.
 
-Zweite Lesung
+<sup>2</sup>
 
-Über den Entwurf einer Änderung dieses Reglementes findet eine zweite Beratung
-statt, sofern es sich nicht um eine geringfügige Änderung handelt. Nach der Überprüfung durch die Redaktionskommission findet eine Schlussabstimmung statt.
-Art. 54
+Der Rat beschliesst:
 
-Textbereinigung
+- a. über Beschwerden gegen die Gesamterneuerungswahlen auf Antrag des provisorischen Büros vor der Feststellung seiner Konstituierung;
+- b. über Beschwerden gegen eine Ergänzungswahl auf Antrag des Büros vor der Vereidigung des neuen Ratsmitglieds.
 
-1 Ein Beratungsgegenstand, der durch die Anträge aus der Mitte des Rates stark
+<sup>3</sup> Ein Ratsmitglied, dessen Wahl angefochten ist, tritt sowohl im provisorischen Büro als auch im Rat während der Behandlung der gegen seine Wahl erhobenen Beschwerde in den Ausstand.
 
-verändert wurde, geht zur redaktionellen Bereinigung an die vorberatende Kommission, wenn sie es verlangt oder der Rat es beschliesst.
-2 Der bereinigte Text ist dem Rat zur gesamthaften Genehmigung vorzulegen.
-56
+###### Art. 65 Inkrafttreten
 
-22
+Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember 2003 in Kraft.
 
-Dritter Satz eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013
-(AS 2013 3693; BBl 2011 6793 6829).
+# Übergangsbestimmungen zur Änderung vom 3. Oktober 2008<sup>[^61]</sup>
 
-Geschäftsreglement des Nationalrates
-
-171.13
-
-5. Abschnitt: Abstimmungen
-Art. 55
-
-Fragestellung
-
-Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersicht
-über die vorhandenen Anträge und unterbreitet dem Rat Vorschläge über die Fragestellung und die Reihenfolge der Abstimmungen nach den Artikeln 78 und 79 ParlG.
-Art. 56
-
-Stimmabgabe
-
-1 Die
-
-Stimmabgabe erfolgt in der Regel mit dem elektronischen Abstimmungssystem.
-
-2 Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
-3 Die Stimmabgabe durch Stellvertretung ist ausgeschlossen.
-4 Jedes Ratsmitglied stimmt in der Regel an seinem Platz im Ratssaal mit dem
-elektronischen Abstimmungssystem ab.57
-
-Art. 57
-
-Veröffentlichung der Abstimmungsdaten
-
-1 Das
-
-elektronische Abstimmungssystem zählt und speichert die abgegebenen
-Stimmen bei jeder Abstimmung. ...58
-2 Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
-3 Das Abstimmungsergebnis wird in Form einer Namensliste veröffentlicht.59
-4 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
-
-a.
-
-Ja stimmt;
-
-b.
-
-Nein stimmt;
-
-c.
-
-sich der Stimme enthält;
-
-d.
-
-an der Abstimmung nicht teilnimmt; oder
-
-e.60 entschuldigt ist; als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60
-
-57
-
-58
-
-59
-60
-
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-Aufgehoben durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), mit Wirkung seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen
-Familienkreis als Entschuldigungsgrund), in Kraft seit 24. Nov. 2014 (AS 2014 3621;
-BBl 2014 7209).
-
-23
-
-171.13
-
-Bundesversammlung
-
-ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall
-oder Krankheit für die ganze Sitzung abgemeldet hat.61
-5 …62
-
-Art. 5863
-
-Ausnahmen von der elektronischen Stimmabgabe
-
-1 Bei Ausfall der elektronischen Abstimmungsanlage erfolgt die Stimmabgabe durch
-
-Aufstehen.
-2 Wer eine Stimmabgabe unter Namensaufruf verlangt, meldet dies per E-Mail dem
-
-Ratssekretariat. Wird das Anliegen von 75 Ratsmitgliedern unterstützt, so erfolgt die
-Abstimmung unter Namensaufruf.
-Art. 58a64
-
-Stimmabgabe durch Aufstehen
-
-1 Bei der Stimmabgabe durch Aufstehen kann auf das Zählen der Stimmen verzich-
-
-tet werden, wenn das Ergebnis einer Abstimmung offensichtlich ist.
-2 Die Stimmenzahlen und die Enthaltungen sind in jedem Fall zu ermitteln bei:
-
-a.
-
-Gesamtabstimmungen;
-
-b.
-
-Abstimmungen über einen Einigungsantrag;
-
-c.
-
-Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder
-gemäss Artikel 159 Absatz 3 der Bundesverfassung65 erforderlich ist;
-
-d.
-
-Schlussabstimmungen.
-
-Art. 5966
-Art. 60
-
-Namensaufruf
-
-1 …67
-2 Bei der Abstimmung unter Namensaufruf antworten die Ratsmitglieder in der
-alphabetischen Reihenfolge ihrer Namen auf die von der Präsidentin oder vom
-
-61
-
-62
-63
-
-64
-
-65
-66
-67
-
-24
-
-Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010 (Entschuldigungen auf
-Namenslisten bei Abstimmungen), in Kraft seit 29. Nov. 2010 (AS 2011 1;
-BBl 2010 5997 6007).
-Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit
-2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
-Fassung gemäss Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (AS 2020 1601; BBl 2020 4305).
-SR 101
-Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit
-26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
-Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit
-26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
-
-Geschäftsreglement des Nationalrates
-
-171.13
-
-Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein»
-oder «Enthaltung».
-3 Nach jeder Antwort teilt die Generalsekretärin oder der Generalsekretär der Bundesversammlung das Zwischenergebnis mit.
-4 Es zählt nur die Stimme, die unmittelbar nach der Verlesung des einzelnen Namens
-abgegeben wird.
-
-4. Kapitel: Hausrecht
-Art. 61
-
-Zutritt zum Ratssaal und zu seinen Vorräumen
-
-1 Zum Ratssaal und zu seinen Vorräumen (Wandelhalle und Vorzimmer) haben
-
-während der Sessionen Zutritt:
-a.
-
-die Mitglieder der eidgenössischen Räte;
-
-b.
-
-die Mitglieder des Bundesrates und die Bundeskanzlerin oder der Bundeskanzler;
-
-c.
-
-das Mitglied des Bundesgerichts, das bei Beratungsgegenständen nach Artikel 162 Absatz 2 ParlG die eidgenössischen Gerichte vertritt;
-
-d.
-
-die Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste, soweit es ihre
-Funktion erfordert;
-
-e.
-
-die Mitarbeiterinnen und Mitarbeiter, die das Mitglied des Bundesrates, die
-Bundeskanzlerin oder den Bundeskanzler oder das Mitglied des Bundesgerichts begleiten, soweit es ihre Funktion erfordert;
-
-f.
-
-die Fotografinnen und Fotografen sowie Kameraleute, die einen Ausweis der
-Parlamentsdienste tragen.
-
-2 Zu den Vorräumen haben während der Session ausserdem Zutritt die akkreditierten
-
-Medienschaffenden und die Personen, die über eine Zutrittskarte gemäss Artikel 69
-ParlG verfügen.
-3 Dem Publikum steht die Tribüne offen, den akkreditierten Medienschaffenden die
-Pressetribüne.
-4 Bei geheimen Beratungen (Art. 4 Abs. 2 und 3 ParlG) haben nur die Personen nach
-
-Absatz 1 Buchstaben a–d Zutritt zum Ratssaal und zu seinen Vorräumen. Die Tribünen werden geräumt.
-5 Die Präsidentin oder der Präsident kann weitere Vorschriften über den Zutritt zum
-
-Ratssaal und seinen Vorzimmern sowie zu den Tribünen erlassen; insbesondere
-kann sie oder er das Recht auf den Besuch der Tribüne bei grossem Andrang zeitlich
-beschränken.
-6 Sie oder er kann die Benützung der Räume ausserhalb der Sessionen regeln.
-
-25
-
-171.13
-
-Bundesversammlung
-
-Art. 62
-
-Verhalten von Dritten im Ratssaal
-
-1 Die Besucherinnen und Besucher auf den Tribünen wahren Ruhe. Sie unterlassen
-
-insbesondere jede Äusserung des Beifalls oder der Missbilligung. Bild- und Tonaufnahmen sind nur mit Bewilligung der Parlamentsdienste gestattet.
-2 Die Präsidentin oder der Präsident weist nicht zutrittsberechtigte Personen aus dem
-
-Ratssaal.
-3 Sie oder er verweist zutrittsberechtigte, nicht dem Rat angehörende Personen aus
-
-dem Ratssaal oder Besucherinnen und Besucher von der Tribüne, wenn sie sich trotz
-Mahnung weiterhin ungebührlich benehmen oder die Ruhe stören.
-4 Die Präsidentin oder der Präsident unterbricht die Sitzung, wenn die Ordnung im
-Ratssaal oder auf den Tribünen nicht unverzüglich wiederhergestellt werden kann.
-
-5. Kapitel: Schlussbestimmungen
-Art. 63
-
-Aufhebung bisherigen Rechts
-
-Das Geschäftsreglement des Nationalrates vom 22. Juni 199068 wird aufgehoben.
-Art. 64
-
-Übergangsbestimmungen über die Wahlprüfung
-
-1 Bis zum Inkrafttreten von Artikel 189 Absatz 1 Buchstabe f der Bundesverfassung
-
-in der Fassung vom 12. März 200069 beschliesst der Rat auf Antrag des provisorischen Büros über Wahlbeschwerden gegen Entscheide einer Kantonsregierung über
-die Gültigkeit einer Wahl in den Nationalrat.
-2 Der Rat beschliesst:
-
-a.
-
-über Beschwerden gegen die Gesamterneuerungswahlen auf Antrag des provisorischen Büros vor der Feststellung seiner Konstituierung;
-
-b.
-
-über Beschwerden gegen eine Ergänzungswahl auf Antrag des Büros vor der
-Vereidigung des neuen Ratsmitglieds.
-
-3 Ein Ratsmitglied, dessen Wahl angefochten ist, tritt sowohl im provisorischen
-Büro als auch im Rat während der Behandlung der gegen seine Wahl erhobenen
-Beschwerde in den Ausstand.
-
-Art. 65
-
-Inkrafttreten
-
-Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember
-2003 in Kraft.
-
-68
-69
-
-26
-
-[AS 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
-1999 161 2612]
-SR 101. Dieser Art. ist am 1. Jan. 2007 in Kraft getreten.
-
-Geschäftsreglement des Nationalrates
-
-171.13
-
-Übergangsbestimmungen zur Änderung vom 3. Oktober 200870
 1. Übergangsbestimmung zu Art. 15
-Einer Fraktion, welche nach Artikel 15 Absatz 1 Buchstabe a Anspruch auf zusätzliche Kommissionssitze erhält, wird zum Zeitpunkt des Inkrafttretens der Änderung
-vom 3. Oktober 2008 für den Rest der Amtsdauer eine entsprechende Anzahl von
-Kommissionssitzen zugewiesen.
-2. Übergangsbestimmung zu Art. 28a und 28b
-Die Artikel 28a und 28b gelten für parlamentarische Initiativen, Motionen und
-Postulate, welche zum Zeitpunkt des Inkrafttretens der Änderung vom 3. Oktober
-2008 noch nicht eingereicht worden sind.
 
-Übergangsbestimmung zur Änderung vom 12. Dezember 201471
+Einer Fraktion, welche nach Artikel 15 Absatz 1 Buchstabe a Anspruch auf zusätzliche Kommissionssitze erhält, wird zum Zeitpunkt des Inkrafttretens der Änderung vom 3. Oktober 2008 für den Rest der Amtsdauer eine entsprechende Anzahl von Kommissionssitzen zugewiesen.
+
+2. Übergangsbestimmung zu Art. 28a und 28b
+
+Die Artikel 28*a* und 28*b* gelten für parlamentarische Initiativen, Motionen und Postulate, welche zum Zeitpunkt des Inkrafttretens der Änderung vom 3. Oktober 2008 noch nicht eingereicht worden sind.
+
+# Übergangsbestimmung zur Änderung vom 12. Dezember 2014[^62]
+
 Artikel 28 Absatz 2 zweiter Satz gilt für Vorstösse, die ab dem Zeitpunkt des Inkrafttretens der Änderung vom 12. Dezember 2014 aus der Mitte des Rates bekämpft werden.
 
-70
-71
-
-AS 2009 733
-AS 2015 649
-
-27
-
-171.13
-
-28
-
-Bundesversammlung
+[^1]: SR 171.10
+[^2]: BBl 2003 3468
+[^3]: SR 161.1
+[^4]: Fassung gemäss Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+[^5]: Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^6]: Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+[^7]: SR 161.1
+[^8]: Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 2. Dez. 2019 (AS 2018 3473; BBl 2017 6797 6865).
+[^9]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^10]: Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^11]: Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010, in Kraft seit 5. Dez. 2011 (AS 2010 4543; BBl 2010 5977 5983).
+[^12]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft ab Beginn der Wintersession 2011 (AS 2009 733; BBl 2008 1869 3177).
+[^13]: Eingefügt durch Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^14]: Aufgehoben durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), mit Wirkung seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+[^15]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
+[^16]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^17]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^18]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^19]: Zweiter Satz eingefügt durch Ziff. I des Beschlusses des N vom 12. Dez. 2014 (Prioritäre Behandlung von bekämpften Vorstössen), in Kraft seit 2. März 2015 (AS 2015 649; BBl 2014 9413). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^20]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^21]: Eingefügt durch Ziff. I des Beschlusses des N vom 17. Dez. 2010 (AS 2011 637; BBl 2010 8075 8083). Aufgehoben durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^22]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^23]: Aufgehoben durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), mit Wirkung seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^24]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
+[^25]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^26]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^27]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^28]: Eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^29]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^30]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
+[^31]: Eingefügt durch Ziff. I des Beschlusses des N vom 22. Juni 2007, in Kraft seit 1. Dez. 2007 (AS 2007 3773 5231; BBl 2006 1837 1857).
+[^32]: Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^33]: Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^34]: Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^35]: Eingefügt durch Ziff. I des Beschlusses des N vom 19. Dez. 2008 (Geschäftsbericht des Bundesrates) (AS 2009 699; BBl 2008 1095 1105). Aufgehoben durch Ziff. I des Beschlusses vom 29. Sept. 2017 (Geschäftsbericht des Bundesrates), mit Wirkung seit 1. Jan. 2018 (AS 2017 5141; BBl 2017 3419 3425).
+[^36]: Eingefügt durch Ziff. I des Beschlusses des N vom 30. Sept. 2011 (Immunitätskommission), in Kraft seit 5. Dez. 2011 (AS 2011 4633; BBl 2010 7345 7385).
+[^37]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^38]: Aufgehoben durch Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen Familienkreis als Entschuldigungsgrund), mit Wirkung seit 24. Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+[^39]: Fassung gemäss Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen Familienkreis als Entschuldigungsgrund), in Kraft seit 24. Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+[^40]: SR 101
+[^41]: Ursprünglich Ziff. III. Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^42]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^43]: Fassung gemäss Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^44]: Eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^45]: Fassung gemäss Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), in Kraft seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^46]: Aufgehoben durch Ziff. I des Beschlusses des N vom 25. Sept. 2015 (Verfahren der Legislaturplanung), mit Wirkung seit 30. Nov. 2015 (AS 2015 4485; BBl 2015 7009).
+[^47]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^48]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^49]: Eingefügt durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^50]: Dritter Satz eingefügt durch Ziff. I des Beschlusses des N vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3693; BBl 2011 6793 6829).
+[^51]: Fassung gemäss Ziff. I des Beschlusses des N vom 3. Okt. 2008, in Kraft seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^52]: Fassung gemäss Ziff. I des Beschlusses des N vom 26. Sept. 2014 (Todesfall im engen Familienkreis als Entschuldigungsgrund), in Kraft seit 24. Nov. 2014 (AS 2014 3621; BBl 2014 7209).
+[^53]: Fassung gemäss Ziff. I des Beschlusses des N vom 1. Okt. 2010 (Entschuldigungen auf Namenslisten bei Abstimmungen), in Kraft seit 29. Nov. 2010 (AS 2011 1; BBl 2010 5997 6007).
+[^54]: Aufgehoben durch Ziff. I des Beschlusses des N vom 3. Okt. 2008, mit Wirkung seit 2. März 2009 (AS 2009 733; BBl 2008 1869 3177).
+[^55]: Fassung gemäss Ziff. I des Beschlusses des N vom 15. Juni 2018, in Kraft seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^56]: Eingefügt durch Ziff. I des Beschlusses des N vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der N wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1601; BBl 2020 4305).
+[^57]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^58]: Aufgehoben durch Ziff. I des Beschlusses des N vom 15. Juni 2018, mit Wirkung seit 26. Nov. 2018 (AS 2018 3473; BBl 2017 6797 6865).
+[^59]: [AS 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782, 1999 161 2612]
+[^60]: SR 101. Dieser Art. ist am 1. Jan. 2007 in Kraft getreten.
+[^61]: AS 2009 733
+[^62]: AS 2015 649
