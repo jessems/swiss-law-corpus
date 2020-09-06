@@ -5,1150 +5,584 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2020-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200602/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200602-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200907/it/xml/fedlex-data-admin-ch-eli-cc-2003-515-20200907-it-xml-1.xml"
+format: "akn"
 ---
+
+171.14
 
 Regolamento del Consiglio degli Stati
 
-171.14
-
 (RCS)
-del 20 giugno 2003 (Stato 2 giugno 2020)
+
+del 20 giugno 2003 (Stato 7 settembre 2020) (Stato 7 settembre 2020)
 
 Il Consiglio degli Stati,
-visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
-visto il rapporto della Commissione delle istituzioni politiche del Consiglio degli
-Stati del 31 marzo 20032,
+
+visto l’articolo 36 della legge del 13 dicembre 2002[^1] sul Parlamento (LParl);<br>visto il rapporto della Commissione delle istituzioni politiche del Consiglio degli <br>Stati del 31 marzo 2003[^2],
+
 decreta:
 
-Capitolo 1: Entrata nel Consiglio degli Stati
-Art. 1
+# Capitolo 1: Entrata nel Consiglio degli Stati
 
-Comunicazioni dei Cantoni
+###### Art. 1 Comunicazioni dei Cantoni
 
-La Camera del Consiglio degli Stati (Camera) prende atto delle comunicazioni dei
-Cantoni relative all’elezione dei suoi membri.
-Art. 2
+La Camera del Consiglio degli Stati (Camera) prende atto delle comunicazioni dei Cantoni relative all’elezione dei suoi membri.
 
-Giuramento o promessa solenne
+###### Art. 2 Giuramento o promessa solenne
 
-1 Dopo
+<sup>1</sup> Dopo che la Camera ha preso atto delle comunicazioni dei Cantoni relative all’elezione dei suoi membri, i neoeletti prestano giuramento o promessa solenne. I deputati rieletti senza interruzione del mandato sono dispensati dal giuramento o dalla promessa.
 
-che la Camera ha preso atto delle comunicazioni dei Cantoni relative
-all’elezione dei suoi membri, i neoeletti prestano giuramento o promessa solenne. I
-deputati rieletti senza interruzione del mandato sono dispensati dal giuramento o
-dalla promessa.
-2 All’atto del giuramento tutti i presenti in aula e sulle tribune si alzano.
-3 Il presidente invita il segretario della Camera a dar lettura della formula di giura-
+<sup>2</sup> All’atto del giuramento tutti i presenti in aula e sulle tribune si alzano.
 
-mento o promessa solenne.
-4 Chi presta giuramento pronuncia, levando tre dita della mano destra, le parole «lo
+<sup>3</sup> Il presidente invita il segretario della Camera a dar lettura della formula di giuramento o promessa solenne.
 
-giuro»; chi presta promessa solenne pronuncia le parole «lo prometto».
+<sup>4</sup> Chi presta giuramento pronuncia, levando tre dita della mano destra, le parole «lo giuro»; chi presta promessa solenne pronuncia le parole «lo prometto».
 
-Capitolo 2: Organi
-Sezione 1: Elezione del Consiglio di presidenza e dell’Ufficio
-Art. 3
-1 I membri del Consiglio di presidenza e dell’Ufficio sono eletti singolarmente dalla
+# Capitolo 2: Organi
 
-Camera all’inizio di ogni sessione invernale.
-2 La rielezione immediata alla stessa carica è esclusa, tranne per la funzione di cui
+## Sezione 1: Elezione del Consiglio di presidenza e dell’Ufficio
 
-all’articolo 5 capoverso 1 lettera d.
-RU 2003 3645
-1
-RS 171.10
-2
-FF 2003 2999
+###### Art. 3
 
-1
+<sup>1</sup> I membri del Consiglio di presidenza e dell’Ufficio sono eletti singolarmente dalla Camera all’inizio di ogni sessione invernale.
 
-171.14
+<sup>2</sup> La rielezione immediata alla stessa carica è esclusa, tranne per la funzione di cui all’articolo 5 capoverso 1 lettera d.
 
-Assemblea federale
+<sup>3</sup> Se un seggio in seno all’Ufficio diventa vacante in corso di mandato, la Camera procede a un’elezione suppletiva per il periodo restante; per il seggio del presidente, l’elezione suppletiva ha luogo se il seggio è divenuto vacante prima dell’inizio della sessione estiva.
 
-3 Se un seggio in seno all’Ufficio diventa vacante in corso di mandato, la Camera
+## Sezione 2: Presidente e Consiglio di presidenza
 
-procede a un’elezione suppletiva per il periodo restante; per il seggio del presidente,
-l’elezione suppletiva ha luogo se il seggio è divenuto vacante prima dell’inizio della
-sessione estiva.
+###### Art. 4
 
-Sezione 2: Presidente e Consiglio di presidenza
-Art. 4
-1 Oltre ai compiti stabiliti dalla legge, il presidente:
+<sup>1</sup>
 
-a.
+Oltre ai compiti stabiliti dalla legge, il presidente:
 
-dirige i dibattiti della Camera;
+- a. dirige i dibattiti della Camera;
+- b. salvo decisione contraria della Camera, stabilisce l’ordine del giorno nell’ambito della programma della sessione elaborato dall’Ufficio;
+- c. dirige il Consiglio di presidenza e l’Ufficio della Camera;
+- d. rappresenta la Camera verso l’esterno.
 
-b.
+<sup>2</sup> Se il presidente è impedito o, eccezionalmente, interviene nel merito, la presidenza è assunta dal primo o, in subordine, dal secondo vicepresidente.
 
-salvo decisione contraria della Camera, stabilisce l’ordine del giorno nell’ambito della programma della sessione elaborato dall’Ufficio;
+<sup>3</sup>
 
-c.
+Se entrambi i vicepresidenti sono anch’essi impediti, la presidenza nella Camera è assunta, nell’ordine, da:
 
-dirige il Consiglio di presidenza e l’Ufficio della Camera;
+- a. un deputato ex presidente; se i deputati ex presidenti sono più d’uno, da quello che è stato presidente da ultimo;
+- b. il deputato decano; in subordine, il deputato più anziano.
 
-d.
+<sup>4</sup>
 
-rappresenta la Camera verso l’esterno.
+I due vicepresidenti:
 
-2 Se il presidente è impedito o, eccezionalmente, interviene nel merito, la presidenza
+- a. assistono il presidente;
+- b. svolgono assieme al presidente i compiti che la legge assegna al Consiglio di presidenza.
 
-è assunta dal primo o, in subordine, dal secondo vicepresidente.
-3 Se entrambi i vicepresidenti sono anch’essi impediti, la presidenza nella Camera è
+<sup>5</sup> Le decisioni del Consiglio di presidenza richiedono il consenso di almeno due membri.
 
-assunta, nell’ordine, da:
-a.
+## Sezione 3: Ufficio
 
-un deputato ex presidente; se i deputati ex presidenti sono più d’uno, da
-quello che è stato presidente da ultimo;
+###### Art. 5 Composizione e procedura
 
-b.
+<sup>1</sup>
 
-il deputato decano; in subordine, il deputato più anziano.
+L’Ufficio consta:
 
-4 I due vicepresidenti:
+- a. dei tre membri del Consiglio di presidenza;
+- b. di uno scrutatore;
+- c. di uno scrutatore supplente;
+- d. di un altro membro di ciascuno dei gruppi parlamentari dell’Assemblea federale che, nel Consiglio degli Stati, annoverano almeno cinque membri e non sono rappresentati nell’Ufficio secondo le lettere a–c.
 
-a.
+<sup>2</sup> In seno all’Ufficio si applicano le norme procedurali previste per le commissioni.
 
-assistono il presidente;
+###### Art. 6 Compiti
 
-b.
+<sup>1</sup>
 
-svolgono assieme al presidente i compiti che la legge assegna al Consiglio di
-presidenza.
+L’Ufficio ha i compiti seguenti:
 
-5 Le decisioni del Consiglio di presidenza richiedono il consenso di almeno due
+- a. pianifica le attività della Camera e stabilisce il programma delle sessioni, fermo restando che la Camera può decidere di aggiungere o stralciare singoli oggetti in deliberazione;
+- b. determina i settori di attività delle commissioni permanenti e istituisce commissioni speciali;
+- c. assegna alle commissioni gli oggetti in deliberazione impartendo loro un termine per l’esame preliminare, per la presentazione di un rapporto o per il disbrigo definitivo; può delegare questo compito al presidente;
+- d. provvede a coordinare le attività delle commissioni;
+- e. su proposta della Commissione delle finanze esamina se occorra incaricare una commissione di merito di procurarsi il preavviso della Commissione delle finanze secondo l’articolo 49 capoverso 5 LParl;
+- f. stabilisce il piano annuale delle sedute delle commissioni;
+- g. elegge i presidenti, i vicepresidenti e i membri delle commissioni, salvo diversa disposizione della legge;
+- h. accerta il risultato di elezioni e votazioni; in caso di impedimento dello scrutatore e del suo supplente, il presidente può avvalersi della collaborazione di altri deputati;
+- i. esamina se vi siano o se siano sorte incompatibilità secondo l’articolo 14 lettere b–f LParl e se del caso propone alla Camera di accertarle;
+- j. tratta le altre questioni concernenti l’organizzazione e la procedura della Camera.
 
-membri.
+<sup>2</sup> Prima di prendere decisioni a tenore del capoverso 1 lettere b, c ed f, l’Ufficio sente i presidenti delle commissioni.
 
-Sezione 3: Ufficio
-Art. 5
+<sup>3</sup> Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lettera g e propone di eleggere un altro deputato, la questione è sottoposta per decisione alla Camera.
 
-Composizione e procedura
+## Sezione 4: Commissioni e delegazioni
 
-1 L’Ufficio consta:
+###### Art. 7 Commissioni permanenti
 
-2
+<sup>1</sup>
 
-a.
+La Camera dispone delle seguenti commissioni permanenti:
 
-dei tre membri del Consiglio di presidenza;
+- 1. Commissione delle finanze (CdF);
+- 2. Commissione della gestione (CdG);
+- 3. Commissione della politica estera (CPE);
+- 4. Commissione della scienza, dell’educazione e della cultura (CSEC);
+- 5. Commissione della sicurezza sociale e della sanità (CSSS);
+- 6. Commissione dell’ambiente, della pianificazione del territorio e dell’energia (CAPTE);
+- 7. Commissione della politica di sicurezza (CPS);
+- 8. Commissione dei trasporti e delle telecomunicazioni (CTT);
+- 9. Commissione dell’economia e dei tributi (CET);
+- 10. Commissione delle istituzioni politiche (CIP);
+- 11. Commissione degli affari giuridici (CAG);
+- 12[^3]. ...
 
-b.
+<sup>2</sup> Le commissioni permanenti constano di 13 membri.[^4]
 
-di uno scrutatore;
+###### Art. 8 Commissioni speciali
 
-c.
+In casi eccezionali l’Ufficio può istituire commissioni speciali. Sente previamente i presidenti delle commissioni permanenti competenti per materia.
 
-di uno scrutatore supplente;
+###### Art. 9 Delegazioni
 
-Consiglio degli Stati. R
+Salvo diversa disposizione di una legge o di un’ordinanza dell’Assemblea federale, alle delegazioni, permanenti e no, si applicano per analogia le disposizioni sulle commissioni della legge sul Parlamento e del presente regolamento.
 
-d.
+###### Art. 10 Commissione del programma di legislatura
 
-171.14
+Nella prima sessione di ogni legislatura è istituita una commissione speciale incaricata dell’esame preliminare del rapporto del Consiglio federale sul programma di legislatura.
 
-di un altro membro di ciascuno dei gruppi parlamentari dell’Assemblea
-federale che, nel Consiglio degli Stati, annoverano almeno cinque membri e
-non sono rappresentati nell’Ufficio secondo le lettere a–c.
+###### Art. 11 Sottocommissioni
 
-2 In seno all’Ufficio si applicano le norme procedurali previste per le commissioni.
+<sup>1</sup> Con il consenso dell’Ufficio, ogni commissione può istituire sottocommissioni al proprio interno.
 
-Art. 6
+<sup>2</sup> La commissione definisce il mandato delle sue sottocommissioni precisandone i compiti e i termini entro cui riferire al plenum.
 
-Compiti
+###### Art. 12 Direzione dei lavori
 
-1 L’Ufficio ha i compiti seguenti:
+<sup>1</sup>
 
-a.
+Il presidente della commissione:
 
-pianifica le attività della Camera e stabilisce il programma delle sessioni,
-fermo restando che la Camera può decidere di aggiungere o stralciare singoli
-oggetti in deliberazione;
+- a. pianifica i lavori della commissione;
+- b. stabilisce l’ordine del giorno delle sedute, salva restando una diversa disposizione della commissione;
+- c. dirige le deliberazioni della commissione;
+- d. rappresenta la commissione verso l’esterno.
 
-b.
+<sup>2</sup> La supplenza in caso d’impedimento del presidente è retta per analogia dall’articolo 4 capoversi 2 e 3.
 
-determina i settori di attività delle commissioni permanenti e istituisce
-commissioni speciali;
+<sup>3</sup> Il presidente partecipa alle votazioni nella commissione. In caso di parità, il suo voto decide.
 
-c.
+###### Art. 13 Durata del mandato
 
-assegna alle commissioni gli oggetti in deliberazione impartendo loro un
-termine per l’esame preliminare, per la presentazione di un rapporto o per il
-disbrigo definitivo; può delegare questo compito al presidente;
+<sup>1</sup> La durata del mandato nelle commissioni permanenti è di quattro anni salvo diversa disposizione di una legge o di un’ordinanza dell’Assemblea federale. La rielezione è possibile.
 
-d.
+<sup>2</sup> La durata del mandato del presidente e dei vicepresidenti delle commissioni permanenti è di due anni. L’immediata rielezione alla stessa funzione è esclusa.
 
-provvede a coordinare le attività delle commissioni;
+<sup>3</sup> La durata del mandato dei membri di una commissione speciale corrisponde a quella dell’attività della commissione medesima.
 
-e.
+<sup>4</sup> In tutte le commissioni, i membri uscenti in corso di mandato sono immediatamente sostituiti.
 
-su proposta della Commissione delle finanze esamina se occorra incaricare
-una commissione di merito di procurarsi il preavviso della Commissione
-delle finanze secondo l’articolo 49 capoverso 5 LParl;
+###### Art. 14 Supplenza
 
-f.
+<sup>1</sup> Un membro di una commissione può farsi sostituire a una seduta o a singoli giorni di seduta.
 
-stabilisce il piano annuale delle sedute delle commissioni;
+<sup>2</sup> Se un membro di una commissione lascia il Consiglio degli Stati, il suo gruppo parlamentare può designare un subentrante fino all’attribuzione definitiva del seggio da parte dell’Ufficio.
 
-g.
+<sup>3</sup> Nei casi di cui ai capoversi 1 e 2, i sostituti e i subentranti vanno annunciati senza indugio alla segreteria della commissione.
 
-elegge i presidenti, i vicepresidenti e i membri delle commissioni, salvo
-diversa disposizione della legge;
+<sup>4</sup> I membri della Commissione della gestione e delle commissioni parlamentari d’inchiesta e delle loro sottocommissioni non possono farsi sostituire.
 
-h.
+<sup>5</sup> Un membro di una sottocommissione può farsi sostituire solo da un membro della commissione plenaria.
 
-accerta il risultato di elezioni e votazioni; in caso di impedimento dello scrutatore e del suo supplente, il presidente può avvalersi della collaborazione di
-altri deputati;
+###### Art. 15 Informazione del pubblico
 
-i.
+<sup>1</sup> Il presidente o il membro incaricato dalla commissione informa la stampa per scritto o oralmente sui risultati sostanziali dei lavori della commissione.
 
-esamina se vi siano o se siano sorte incompatibilità secondo l’articolo 14 lettere b–f LParl e se del caso propone alla Camera di accertarle;
+<sup>2</sup> L’informazione verte di norma sulle decisioni più importanti, con indicazione dei rapporti di voto e degli argomenti principali sostenuti nelle deliberazioni.
 
-j.
+<sup>3</sup> I partecipanti alla seduta devono astenersi dal rilasciare dichiarazioni prima dell’informazione ufficiale da parte della commissione.
 
-tratta le altre questioni concernenti l’organizzazione e la procedura della
-Camera.
+<sup>4</sup> Rimangono confidenziali le informazioni sulla posizione assunta dai singoli partecipanti e su come essi hanno votato, eccetto ch’essi sottopongano alla Camera una proposta di minoranza.
 
-2 Prima di prendere decisioni a tenore del capoverso 1 lettere b, c ed f, l’Ufficio
-sente i presidenti delle commissioni.
-3 Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lettera g e propone di eleggere un altro deputato, la questione è sottoposta per decisione
-alla Camera.
+###### Art. 16 Relazione alla Camera
 
-3
+<sup>1</sup> Per ogni oggetto in deliberazione la commissione designa un relatore che riferirà alla Camera sulle sue deliberazioni e proposte.
 
-171.14
+<sup>2</sup> La commissione può presentare alla Camera un rapporto scritto. Un rapporto scritto va in ogni caso presentato quando un altro documento esplicativo ufficiale non sia disponibile.
 
-Assemblea federale
+# Capitolo 3: Procedura
 
-Sezione 4: Commissioni e delegazioni
-Art. 7
+## Sezione 1: Esame preliminare, assegnazione e verifica degli oggetti in deliberazione
 
-Commissioni permanenti
+###### Art. 17 Esame preliminare
 
-1 La Camera dispone delle seguenti commissioni permanenti:
+<sup>1</sup>
 
-1.
+Gli oggetti in deliberazione ai sensi dell’articolo 71 LParl sono esaminati preliminarmente dalle commissioni di merito; sono eccettuati:
 
-Commissione delle finanze (CdF);
+- a. gli interventi parlamentari dei deputati;
+- b. le candidature;
+- c. le mozioni d’ordine;
+- d. le dichiarazioni del Consiglio federale;
+- e. gli altri oggetti in deliberazione designati dalla legge o dal presente regolamento.
 
-2.
+<sup>2</sup> Le commissioni sentono i Cantoni, a loro richiesta, in merito all’applicabilità degli atti legislativi dell’Assemblea federale.
 
-Commissione della gestione (CdG);
+<sup>3</sup> Un intervento parlamentare è sottoposto ad esame preliminare soltanto se la commissione di merito o la Camera lo decide.
 
-3.
+<sup>4</sup> ...[^5]
 
-Commissione della politica estera (CPE);
+###### Art. 18 Assegnazione
 
-4.
+<sup>1</sup> I nuovi oggetti in deliberazione sono assegnati appena possibile per esame preliminare a una commissione.
 
-Commissione della scienza, dell’educazione e della cultura (CSEC);
+<sup>2</sup> I rapporti del Consiglio federale possono essere assegnati per disbrigo diretto alla commissione di merito. La commissione può nondimeno proporre all’Ufficio di far iscrivere la trattazione del rapporto nel programma della sessione.
 
-5.
+###### Art. 19 Verifica della legalità formale
 
-Commissione della sicurezza sociale e della sanità (CSSS);
+<sup>1</sup> Appena depositate, le iniziative parlamentari e gli interventi dei deputati sono verificati dal presidente della Camera sotto il profilo della legalità formale.
 
-6.
+<sup>2</sup> Per gli altri oggetti in deliberazione ai sensi dell’articolo 71 LParl tale verifica avviene soltanto a richiesta. Se la deliberazione concerne le due Camere, il presidente consulta il presidente del Consiglio nazionale.
 
-Commissione dell’ambiente, della pianificazione del territorio e dell’energia
-(CAPTE);
+<sup>3</sup> Se il presidente dichiara inammissibile un oggetto in deliberazione, l’autore può appellarsi all’Ufficio. La decisione dell’Ufficio è definitiva.
 
-7.
+###### Art. 20 Trasmissione alla Camera dei risultati dell’esame preliminare
 
-Commissione della politica di sicurezza (CPS);
+<sup>1</sup> I progetti di atti legislativi di una commissione e le proposte della commissione incaricata di esaminare preliminarmente un disegno di atto legislativo del Consiglio federale devono essere trasmessi ai deputati il più tardi quattordici giorni prima della trattazione in prima lettura nella Camera, ma in ogni caso almeno una settimana prima dell’inizio della sessione; sono eccettuati i progetti e disegni trattati dalle due Camere nella stessa sessione (art. 85<sup></sup>LParl).
 
-8.
+<sup>2</sup> Se i documenti di cui al capoverso 1 non pervengono per tempo ai deputati, l’Ufficio esamina se l’oggetto in deliberazione non debba essere tolto dal programma della sessione.
 
-Commissione dei trasporti e delle telecomunicazioni (CTT);
+###### Art. 20a[^6]
 
-9.
+## Sezione 2: Oggetti in deliberazione e loro trattazione
 
-Commissione dell’economia e dei tributi (CET);
+### a. Iniziative parlamentari e interventi
 
-10. Commissione delle istituzioni politiche (CIP);
-11. Commissione degli affari giuridici (CAG);
-123. ...
-2 Le commissioni permanenti constano di 13 membri.4
+###### Art. 21 Presentazione
 
-Art. 8
+Un deputato può presentare per scritto un’iniziativa o un intervento durante una seduta della Camera.
 
-Commissioni speciali
+###### Art. 22 Motivazione
 
-In casi eccezionali l’Ufficio può istituire commissioni speciali. Sente previamente i
-presidenti delle commissioni permanenti competenti per materia.
-Art. 9
+<sup>1</sup> Il testo stesso dell’iniziativa, della mozione o del postulato non deve contenere una motivazione.
 
-Delegazioni
+<sup>2</sup> Il deputato che presenta un’iniziativa, una mozione o un postulato deve allegare una motivazione.[^7]
 
-Salvo diversa disposizione di una legge o di un’ordinanza dell’Assemblea federale,
-alle delegazioni, permanenti e no, si applicano per analogia le disposizioni sulle
-commissioni della legge sul Parlamento e del presente regolamento.
-Art. 10
+###### Art. 23 Risposta agli interventi
 
-Commissione del programma di legislatura
+Il destinatario di un intervento parlamentare vi risponde per scritto per la sessione ordinaria successiva. Se, eccezionalmente, non è in grado di rispettare questo termine, ne informa l’Ufficio e l’autore, indicandone il motivo.
 
-Nella prima sessione di ogni legislatura è istituita una commissione speciale incaricata dell’esame preliminare del rapporto del Consiglio federale sul programma di
-legislatura.
+###### Art. 24 Trattazione nella Camera
 
-3
-4
+<sup>1</sup> Le mozioni, i postulati e le interpellanze sono di norma trattati nella sessione ordinaria successiva a quella in cui sono stati presentati.
 
-4
+<sup>2</sup> L’intervento parlamentare materialmente connesso a un oggetto pendente dinanzi alla Camera può essere trattato con esso.
 
-Abrogato dal n. I del D del CS del 20 mar. 2008, con effetto dal 1° apr. 2008
-(RU 2008 1215; FF 2008 1585 1587).
-Nuovo testo giusta il n. I del D del CS del 20 mar. 2008, in vigore dal 1° apr. 2008
-(RU 2008 1215; FF 2008 1585 1587).
+<sup>3</sup> L’interpellante può dichiarare di essere o no soddisfatto della risposta data dal Consiglio federale.
 
-Consiglio degli Stati. R
+###### Art. 25 Cofirmatari
 
-Art. 11
+<sup>1</sup> Le iniziative parlamentari e gli interventi possono essere firmati da più deputati. Ne è considerato autore il primo firmatario.
 
-171.14
+<sup>1bis</sup> ...[^8]
 
-Sottocommissioni
+<sup>2</sup> L’autore può ritirare l’iniziativa o l’intervento anche senza il consenso dei cofirmatari.
 
-1 Con il consenso dell’Ufficio, ogni commissione può istituire sottocommissioni al
+###### Art. 26 Trattazione urgente
 
-proprio interno.
-2 La commissione definisce il mandato delle sue sottocommissioni precisandone i
+<sup>1</sup> Le interpellanze e le interrogazioni possono essere dichiarate urgenti.
 
-compiti e i termini entro cui riferire al plenum.
-Art. 12
+<sup>2</sup> La dichiarazione d’urgenza compete all’Ufficio.
 
-Direzione dei lavori
+<sup>3</sup> Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.[^9]
 
-1 Il presidente della commissione:
+<sup>4</sup> L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in un’interrogazione urgente.[^10]
 
-a.
+### b. Dichiarazioni
 
-pianifica i lavori della commissione;
+###### Art. 27 Dichiarazioni del Consiglio degli Stati
 
-b.
+<sup>1</sup> Su proposta scritta di un deputato o di una commissione, la Camera può fare dichiarazioni su importanti avvenimenti o problemi concernenti la politica estera o la politica interna.
 
-stabilisce l’ordine del giorno delle sedute, salva restando una diversa disposizione della commissione;
+<sup>2</sup> La Camera può decidere di aprire una discussione su un progetto di dichiarazione. Può accettare il progetto, respingerlo o rinviarlo alla commissione.
 
-c.
+<sup>3</sup> Il progetto di dichiarazione è tolto dal ruolo se non viene trattato nella sessione in corso o in quella successiva.
 
-dirige le deliberazioni della commissione;
+###### Art. 28 Dichiarazioni del Consiglio federale
 
-d.
+<sup>1</sup> Il Consiglio federale può fare dichiarazioni alla Camera su importanti avvenimenti o problemi concernenti la politica estera o la politica interna.
 
-rappresenta la commissione verso l’esterno.
+<sup>2</sup> Su proposta di un deputato, la Camera può decidere d’aprire la discussione su una tale dichiarazione.
 
-2 La supplenza in caso d’impedimento del presidente è retta per analogia dall’arti-
+### c.[^11] Soppressione dell’immunità
 
-colo 4 capoversi 2 e 3.
-3 Il presidente partecipa alle votazioni nella commissione. In caso di parità, il suo
+###### Art. 28a
 
-voto decide.
-Art. 13
-
-Durata del mandato
-
-1 La durata del mandato nelle commissioni permanenti è di quattro anni salvo diver-
-
-sa disposizione di una legge o di un’ordinanza dell’Assemblea federale. La rielezione è possibile.
-2 La durata del mandato del presidente e dei vicepresidenti delle commissioni per-
-
-manenti è di due anni. L’immediata rielezione alla stessa funzione è esclusa.
-3 La durata del mandato dei membri di una commissione speciale corrisponde a
-
-quella dell’attività della commissione medesima.
-4 In tutte le commissioni, i membri uscenti in corso di mandato sono immediatamen-
-
-te sostituiti.
-Art. 14
-
-Supplenza
-
-1 Un membro di una commissione può farsi sostituire a una seduta o a singoli giorni
-
-di seduta.
-2 Se un membro di una commissione lascia il Consiglio degli Stati, il suo gruppo
-
-parlamentare può designare un subentrante fino all’attribuzione definitiva del seggio
-da parte dell’Ufficio.
-3 Nei casi di cui ai capoversi 1 e 2, i sostituti e i subentranti vanno annunciati senza
-
-indugio alla segreteria della commissione.
-4I
-
-membri della Commissione della gestione e delle commissioni parlamentari
-d’inchiesta e delle loro sottocommissioni non possono farsi sostituire.
-5
-
-171.14
-
-Assemblea federale
-
-5 Un membro di una sottocommissione può farsi sostituire solo da un membro della
-commissione plenaria.
-
-Art. 15
-
-Informazione del pubblico
-
-1 Il presidente o il membro incaricato dalla commissione informa la stampa per
-
-scritto o oralmente sui risultati sostanziali dei lavori della commissione.
-2 L’informazione verte di norma sulle decisioni più importanti, con indicazione dei
-
-rapporti di voto e degli argomenti principali sostenuti nelle deliberazioni.
-3 I partecipanti alla seduta devono astenersi dal rilasciare dichiarazioni prima del-
-
-l’informazione ufficiale da parte della commissione.
-4 Rimangono confidenziali le informazioni sulla posizione assunta dai singoli parte-
-
-cipanti e su come essi hanno votato, eccetto ch’essi sottopongano alla Camera una
-proposta di minoranza.
-Art. 16
-
-Relazione alla Camera
-
-1 Per ogni oggetto in deliberazione la commissione designa un relatore che riferirà
-
-alla Camera sulle sue deliberazioni e proposte.
-2 La
-
-commissione può presentare alla Camera un rapporto scritto. Un rapporto
-scritto va in ogni caso presentato quando un altro documento esplicativo ufficiale
-non sia disponibile.
-
-Capitolo 3: Procedura
-Sezione 1:
-Esame preliminare, assegnazione e verifica degli oggetti in
-deliberazione
-Art. 17
-
-Esame preliminare
-
-1 Gli oggetti in deliberazione ai sensi dell’articolo 71 LParl sono esaminati prelimi-
-
-narmente dalle commissioni di merito; sono eccettuati:
-a.
-
-gli interventi parlamentari dei deputati;
-
-b.
-
-le candidature;
-
-c.
-
-le mozioni d’ordine;
-
-d.
-
-le dichiarazioni del Consiglio federale;
-
-e.
-
-gli altri oggetti in deliberazione designati dalla legge o dal presente regolamento.
-
-2 Le commissioni sentono i Cantoni, a loro richiesta, in merito all’applicabilità degli
-atti legislativi dell’Assemblea federale.
-
-6
-
-Consiglio degli Stati. R
-
-171.14
-
-3 Un intervento parlamentare è sottoposto ad esame preliminare soltanto se la com-
-
-missione di merito o la Camera lo decide.
-4 ...5
-
-Art. 18
-
-Assegnazione
-
-1 I nuovi oggetti in deliberazione sono assegnati appena possibile per esame prelimi-
-
-nare a una commissione.
-2 I rapporti del Consiglio federale possono essere assegnati per disbrigo diretto alla
-commissione di merito. La commissione può nondimeno proporre all’Ufficio di far
-iscrivere la trattazione del rapporto nel programma della sessione.
-
-Art. 19
-
-Verifica della legalità formale
-
-1 Appena depositate, le iniziative parlamentari e gli interventi dei deputati sono
-
-verificati dal presidente della Camera sotto il profilo della legalità formale.
-2 Per gli altri oggetti in deliberazione ai sensi dell’articolo 71 LParl tale verifica
-avviene soltanto a richiesta. Se la deliberazione concerne le due Camere, il presidente consulta il presidente del Consiglio nazionale.
-3 Se il presidente dichiara inammissibile un oggetto in deliberazione, l’autore può
-
-appellarsi all’Ufficio. La decisione dell’Ufficio è definitiva.
-Art. 20
-
-Trasmissione alla Camera dei risultati dell’esame preliminare
-
-1 I progetti di atti legislativi di una commissione e le proposte della commissione
-
-incaricata di esaminare preliminarmente un disegno di atto legislativo del Consiglio
-federale devono essere trasmessi ai deputati il più tardi quattordici giorni prima della
-trattazione in prima lettura nella Camera, ma in ogni caso almeno una settimana
-prima dell’inizio della sessione; sono eccettuati i progetti e disegni trattati dalle due
-Camere nella stessa sessione (art. 85 LParl).
-2 Se i documenti di cui al capoverso 1 non pervengono per tempo ai deputati,
-
-l’Ufficio esamina se l’oggetto in deliberazione non debba essere tolto dal programma della sessione.
-Art. 20a6
-
-Documentazione per i deputati
-
-1 La documentazione è di norma messa a disposizione in forma elettronica.
-2 Durante la seduta della Camera non viene distribuita alcuna documentazione, ad
-eccezione delle schede elettorali.
-
-5
-
-6
-
-Abrogato dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
-la trattazione delle richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011
-(RU 2011 4635; FF 2010 6497 6537).
-Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal
-Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi
-nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-
-7
-
-171.14
-
-Assemblea federale
-
-Sezione 2: Oggetti in deliberazione e loro trattazione
-a. Iniziative parlamentari e interventi
-Art. 217
-
-Presentazione
-
-Durante la sessione un deputato può presentare, per posta elettronica indirizzata alla
-Segreteria centrale, un’iniziativa o un intervento.
-Art. 22
-
-Motivazione
-
-1 Il testo stesso dell’iniziativa, della mozione o del postulato non deve contenere una
-
-motivazione.
-2 Il deputato che presenta un’iniziativa, una mozione o un postulato deve allegare
-
-una motivazione.8
-Art. 23
-
-Risposta agli interventi
-
-Il destinatario di un intervento parlamentare vi risponde per scritto per la sessione
-ordinaria successiva. Se, eccezionalmente, non è in grado di rispettare questo termine, ne informa l’Ufficio e l’autore, indicandone il motivo.
-Art. 24
-
-Trattazione nella Camera
-
-1 Le mozioni, i postulati e le interpellanze sono di norma trattati nella sessione
-
-ordinaria successiva a quella in cui sono stati presentati.
-2 L’intervento parlamentare materialmente connesso a un oggetto pendente dinanzi
-
-alla Camera può essere trattato con esso.
-3 L’interpellante può dichiarare di essere o no soddisfatto della risposta data dal
-
-Consiglio federale.
-Art. 25
-
-Cofirmatari
-
-1 Le iniziative parlamentari e gli interventi possono essere firmati da più deputati.
-
-Ne è considerato autore il primo firmatario.
-1bis Chi firma un’iniziativa o un intervento parlamentari lo comunica alla Segreteria
-
-centrale per posta elettronica. La comunicazione deve essere effettuata entro la fine
-del giorno di seduta successivo alla presentazione dell’iniziativa o dell’intervento.9
-7
-
-8
-
-9
-
-8
-
-Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
-diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
-dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
-(213; FF 2011 6049 6085).
-Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal
-Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi
-nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-
-Consiglio degli Stati. R
-
-171.14
-
-2 L’autore può ritirare l’iniziativa o l’intervento anche senza il consenso dei cofirma-
-
-tari.
-Art. 26
-
-Trattazione urgente
-
-1 Le interpellanze e le interrogazioni possono essere dichiarate urgenti.
-2 La dichiarazione d’urgenza compete all’Ufficio.
-3 Le interpellanze urgenti e le interrogazioni urgenti devono essere presentate il più
-tardi all’inizio della terza seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso della stessa sessione.10
-4 L’Ufficio può, d’intesa con il suo autore, trasformare un’interpellanza urgente in
-
-un’interrogazione urgente.11
-
-b. Dichiarazioni
-Art. 27
-
-Dichiarazioni del Consiglio degli Stati
-
-1 Su proposta scritta di un deputato o di una commissione, la Camera può fare dichi-
-
-arazioni su importanti avvenimenti o problemi concernenti la politica estera o la
-politica interna.
-2 La Camera può decidere di aprire una discussione su un progetto di dichiarazione.
-Può accettare il progetto, respingerlo o rinviarlo alla commissione.
-3 Il progetto di dichiarazione è tolto dal ruolo se non viene trattato nella sessione in
-
-corso o in quella successiva.
-Art. 28
-
-Dichiarazioni del Consiglio federale
-
-1 Il Consiglio federale può fare dichiarazioni alla Camera su importanti avvenimenti
-
-o problemi concernenti la politica estera o la politica interna.
-2 Su proposta di un deputato, la Camera può decidere d’aprire la discussione su una
-
-tale dichiarazione.
-
-10
-
-11
-
-Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
-dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
-(RU 2013 3695; FF 2011 6049 6085).
-Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
-dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
-(RU 2013 3695; FF 2011 6049 6085).
-
-9
-
-171.14
-
-Assemblea federale
-
-c.12 Soppressione dell’immunità
-Art. 28a
 La Commissione degli affari giuridici è competente per trattare le richieste di soppressione dell’immunità di un deputato o di un magistrato e le altre richieste analoghe.
 
-Sezione 3: Organizzazione delle sedute della Camera
-Art. 29
+## Sezione 3: Organizzazione delle sedute della Camera
 
-Ordine del giorno
+###### Art. 29 Ordine del giorno
 
-1 L’ordine del giorno è comunicato:
+<sup>1</sup>
 
-a.
+L’ordine del giorno è comunicato:
 
-per la prima seduta della sessione: assieme all’invio del programma della
-sessione;
+- a. per la prima seduta della sessione: assieme all’invio del programma della sessione;
+- b. per le altre sedute: alla fine della seduta immediatamente precedente.
 
-b.
+<sup>2</sup> L’ordine del giorno elenca tutti gli oggetti in deliberazione.
 
-per le altre sedute: alla fine della seduta immediatamente precedente.
+<sup>3</sup> Durante la seduta, il presidente può eccezionalmente completare l’ordine del giorno, in particolare per trattare divergenze ovvero oggetti la cui deliberazione è stata differita.
 
-2 L’ordine del giorno elenca tutti gli oggetti in deliberazione.
-3 Durante la seduta, il presidente può eccezionalmente completare l’ordine del
-giorno, in particolare per trattare divergenze ovvero oggetti la cui deliberazione è
-stata differita.
+###### Art. 30 Processo verbale
 
-Art. 30
+<sup>1</sup>
 
-Processo verbale
+Nei casi di cui all’articolo 44 capoverso 2, il segretario della Camera redige un verbale nella lingua del presidente. Il verbale menziona:
 
-1 Nei casi di cui all’articolo 44 capoverso 2, il segretario della Camera redige un
+- a. gli oggetti in deliberazione trattati;
+- b. le proposte;
+- c. il risultato di votazioni ed elezioni;
+- d. i nomi dei deputati scusati.[^12]
 
-verbale nella lingua del presidente. Il verbale menziona:
-a.
+<sup>2</sup> Il verbale va sottoposto per approvazione al presidente.
 
-gli oggetti in deliberazione trattati;
-
-b.
-
-le proposte;
-
-c.
-
-il risultato di votazioni ed elezioni;
-
-d.
-
-i nomi dei deputati scusati.13
-
-2 Il verbale va sottoposto per approvazione al presidente.
-
-Art. 31
-
-Numero legale
+###### Art. 31 Numero legale
 
 Il presidente accerta se la Camera è in numero legale:
-a.
 
-12
+- a. prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^13];
+- b. a richiesta di un deputato.
 
-13
+###### Art. 32 Presenza
 
-10
+<sup>1</sup> Il presidente apre la seduta. Dopo di che, si procede all’appello nominale.
 
-prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali
-nonché a votazioni per cui è richiesto il consenso della maggioranza dei de-
+<sup>2</sup> I deputati impediti di partecipare alla seduta ne informano possibilmente in anticipo il segretario della Camera.
 
-Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
-la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011
-(RU 2011 4635; FF 2010 6497 6537).
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-
-Consiglio degli Stati. R
-
-171.14
-
-putati conformemente all’articolo 159 capoverso 3 della Costituzione federale14;
-b.
-
-a richiesta di un deputato.
-
-Art. 32
-
-Presenza
-
-1 Il presidente apre la seduta. Dopo di che, si procede all’appello nominale.
-2 I deputati impediti di partecipare alla seduta ne informano possibilmente in anticipo il segretario della Camera.
-
-Art. 33
-
-Abito decoroso
+###### Art. 33 Abito decoroso
 
 Le persone presenti in aula vestono in modo decoroso.
-Art. 34
 
-Richiamo all’ordine
+###### Art. 34 Richiamo all’ordine
 
-1 Il presidente richiama all’ordine i partecipanti alla seduta che:
+<sup>1</sup>
 
-a.
+Il presidente richiama all’ordine i partecipanti alla seduta che:
 
-si esprimono in modo offensivo o fuori tema o violano altre norme procedurali;
+- a. si esprimono in modo offensivo o fuori tema o violano altre norme procedurali;
+- b. con il loro comportamento turbano i dibattiti parlamentari.
 
-b.
+<sup>2</sup> Se il richiamo è disatteso, il presidente può infliggere una misura disciplinare secondo l’articolo 13 capoverso 1 LParl.
 
-con il loro comportamento turbano i dibattiti parlamentari.
+<sup>3</sup> Se l’interessato fa opposizione, la Camera decide senza discussione.
 
-2 Se il richiamo è disatteso, il presidente può infliggere una misura disciplinare
+## Sezione 4: Deliberazioni nella Camera
 
-secondo l’articolo 13 capoverso 1 LParl.
-3 Se l’interessato fa opposizione, la Camera decide senza discussione.
+###### Art. 35 Domanda e concessione della parola
 
-Sezione 4: Deliberazioni nella Camera
-Art. 35
+<sup>1</sup> Nella Camera può parlare soltanto chi ha ricevuto la parola dal presidente.
 
-Domanda e concessione della parola
+<sup>2</sup> Chi intende prendere la parola si annuncia al presidente.
 
-1 Nella Camera può parlare soltanto chi ha ricevuto la parola dal presidente.
-2 Chi intende prendere la parola si annuncia al presidente con un cenno della ma-
+<sup>3</sup>
 
-no.15
-3 Il presidente dà la parola nell’ordine seguente:
+Il presidente dà la parola nell’ordine seguente:
 
-a.
+- a. al relatore della commissione;
+- b. ai membri della commissione;
+- c. ai deputati.
 
-al relatore della commissione;
+<sup>4</sup> Ai deputati la parola è data di norma nell’ordine in cui è stata chiesta.
 
-b.
+<sup>5</sup> I relatori delle commissioni e il rappresentante del Consiglio federale ricevono la parola appena la chiedono.
 
-ai membri della commissione;
+<sup>6</sup> I deputati ricevono la parola indipendentemente dall’ordine in cui è stata chiesta allorché intendono presentare una mozione d’ordine o fare una dichiarazione personale.
 
-c.
+###### Art. 36 Dichiarazioni personali
 
-ai deputati.
+Ogni deputato può fare una breve dichiarazione personale. Può farlo per rispondere a un’affermazione concernente la sua persona o per puntualizzare quanto da lui stesso affermato.
 
-4 Ai deputati la parola è data di norma nell’ordine in cui è stata chiesta.
+###### Art. 37 Entrata in materia e deliberazione di dettaglio
 
-14
-15
+<sup>1</sup> La Camera può rinunciare al dibattito di entrata in materia qualora non sia stata presentata alcuna proposta di non entrata in materia.
 
-RS 101
-Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
-diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+<sup>2</sup> Essa può decidere di discutere articolo per articolo, capitolo per capitolo o sull’insieme dell’oggetto in deliberazione.
 
-11
+###### Art. 38 Proposte
 
-171.14
+<sup>1</sup> Le proposte vanno presentate per scritto al presidente, di norma prima della discussione dell’oggetto in deliberazione cui si riferiscono.
 
-Assemblea federale
+<sup>1bis</sup> ...[^14]
 
-5 I relatori delle commissioni e il rappresentante del Consiglio federale ricevono la
-parola appena la chiedono.
-6 I deputati ricevono la parola indipendentemente dall’ordine in cui è stata chiesta
+<sup>2</sup> Il presidente verifica la legalità formale delle proposte pervenutegli.
 
-allorché intendono presentare una mozione d’ordine o fare una dichiarazione personale.
-Art. 36
+<sup>3</sup> Le proposte sono sottoposte all’esame preliminare della commissione di merito se la Camera lo decide.
 
-Dichiarazioni personali
+###### Art. 39 Mozioni d’ordine
 
-Ogni deputato può fare una breve dichiarazione personale. Può farlo per rispondere a
-un’affermazione concernente la sua persona o per puntualizzare quanto da lui stesso
-affermato.
-Art. 37
+<sup>1</sup> Di norma, le mozioni d’ordine sono trattate immediatamente dalla Camera.
 
-Entrata in materia e deliberazione di dettaglio
+<sup>2</sup> Sulle proposte di rivenire su una deliberazione la Camera decide senza discussione dopo aver ascoltato una breve motivazione della proposta stessa e di un’eventuale controproposta.
 
-1 La Camera può rinunciare al dibattito di entrata in materia qualora non sia stata
+<sup>3</sup> Se la Camera accoglie la proposta, l’articolo o il capitolo di cui si tratta è sottoposto a una nuova deliberazione.
 
-presentata alcuna proposta di non entrata in materia.
-2 Essa può decidere di discutere articolo per articolo, capitolo per capitolo o sul-
-
-l’insieme dell’oggetto in deliberazione.
-Art. 38
-
-Proposte
-
-1 Le proposte vanno presentate al presidente, per posta elettronica indirizzata alla
-
-Segreteria della Camera, prima della discussione dell’oggetto in deliberazione cui si
-riferiscono.16
-1bis Il presidente può fissare un termine per la presentazione delle proposte.17
-2 Il presidente verifica la legalità formale delle proposte pervenutegli.
-3 Le proposte sono sottoposte all’esame preliminare della commissione di merito se
-
-la Camera lo decide.
-Art. 39
-
-Mozioni d’ordine
-
-1 Di norma, le mozioni d’ordine sono trattate immediatamente dalla Camera.
-2 Sulle proposte di rivenire su una deliberazione la Camera decide senza discussione
-
-dopo aver ascoltato una breve motivazione della proposta stessa e di un’eventuale
-controproposta.
-3 Se la Camera accoglie la proposta, l’articolo o il capitolo di cui si tratta è sotto-
-
-posto a una nuova deliberazione.
-
-16
-
-17
-
-12
-
-Nuovo testo giusta il n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede
-diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal
-Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi
-nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
-
-Consiglio degli Stati. R
-
-Art. 40
-
-171.14
-
-Chiusura della discussione
+###### Art. 40 Chiusura della discussione
 
 Il presidente dichiara chiusa la discussione quando non è più chiesta la parola.
-Art. 41
 
-Messa a punto del testo
+###### Art. 41 Messa a punto del testo
 
-1 Se la Camera lo decide, gli oggetti in deliberazione che risultano fortemente modi-
+<sup>1</sup> Se la Camera lo decide, gli oggetti in deliberazione che risultano fortemente modificati in seguito a proposte presentate in seno alla Camera sono rinviati alla commissione per controllo redazionale.
 
-ficati in seguito a proposte presentate in seno alla Camera sono rinviati alla commissione per controllo redazionale.
-2 Il testo messo a punto è nuovamente sottoposto alla Camera per approvazione in
+<sup>2</sup> Il testo messo a punto è nuovamente sottoposto alla Camera per approvazione in blocco.
 
-blocco.
+## Sezione 5: Votazioni
 
-Sezione 5: Votazioni
-Art. 42
+###### Art. 42 Formulazione dei quesiti
 
-Formulazione dei quesiti
+Prima della votazione, il presidente riepiloga brevemente le proposte e propone alla Camera i quesiti e l’ordine delle votazioni secondo gli articoli 78 e 79 LParl.
 
-Prima della votazione, il presidente riepiloga brevemente le proposte e propone alla
-Camera i quesiti e l’ordine delle votazioni secondo gli articoli 78 e 79 LParl.
-Art. 43
+###### Art. 43 Astensione dal voto e motivazione del voto
 
-Astensione dal voto e motivazione del voto
+<sup>1</sup> Nessun deputato è obbligato a votare.
 
-1 Nessun deputato è obbligato a votare.
-2 Prima di una votazione sul complesso o di una votazione finale su un progetto o
+<sup>2</sup> Prima di una votazione sul complesso o di una votazione finale su un progetto o disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^15], ogni deputato può motivare brevemente il suo voto o la sua astensione.
 
-disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale18, ogni deputato può motivare brevemente il suo voto o
-la sua astensione.
-Art. 4419
+###### Art. 44[^16] Espressione del voto
 
-Espressione del voto
+<sup>1</sup> Ogni deputato vota dal proprio banco mediante il sistema di voto elettronico.
 
-1 Ogni deputato vota di norma dal proprio posto nell’aula della Camera mediante il
+<sup>2</sup> In caso di deliberazione segreta o di difetto del sistema di voto elettronico, la votazione avviene per alzata di mano o per appello nominale.
 
-sistema di voto elettronico.20
-2 In caso di deliberazione segreta o di difetto del sistema di voto elettronico, la
-votazione avviene per alzata di mano o per appello nominale.
+###### Art. 44a[^17] Rilevamento e pubblicazione dei dati relativi alle votazioni
 
-Art. 44a21
+<sup>1</sup> Il sistema di voto elettronico conta e registra i voti emessi durante ogni votazione.
 
-Rilevamento e pubblicazione dei dati relativi alle votazioni
+<sup>2</sup> I voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
 
-1 Il sistema di voto elettronico conta e registra i voti emessi durante ogni votazione.
-2 I voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
-18
-19
-20
+<sup>3</sup> Il presidente comunica il risultato della votazione.
 
-21
+<sup>4</sup>
 
-RS 101
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-Nuovo testo giusta il n. I del D del CS del 2 giu. 2020 (Deliberazioni in una sede diversa
-dal Palazzo del Parlamento [II]), in vigore dal 2 giu. 2020 sino a che il CS non tornerà a
-riunirsi nel Palazzo del Parlamento (RU 2020 2119; FF 2020 4279).
-Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore
-dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+Il risultato è pubblicato sotto forma di elenco nominativo:
 
-13
+- a. nelle votazioni sul complesso;
+- b. nelle votazioni finali;
+- c. nelle votazioni su disposizioni per la cui accettazione è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^18];
+- d. a richiesta di almeno dieci deputati.
 
-171.14
+<sup>5</sup>
 
-Assemblea federale
+Sull’elenco nominativo si menziona per ogni deputato se:
 
-3 Il presidente comunica il risultato della votazione.
-4 Il risultato è pubblicato sotto forma di elenco nominativo:
+- a. ha votato «sì»;
+- b. ha votato «no»;
+- c. si è astenuto;
+- d. non ha partecipato al voto; o
+- e. è scusato.
 
-a.
+<sup>6</sup> È considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per l’intera giornata a causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl, a causa di un decesso avvenuto nella stretta cerchia familiare o a causa di maternità, infortunio o malattia.[^19]
 
-nelle votazioni sul complesso;
+<sup>6bis</sup> Il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per una parte della giornata a causa di un mandato conferitogli da un organo parlamentare è considerato scusato per quella parte della giornata.[^20]
 
-b.
+<sup>7</sup> L’Ufficio può autorizzare, su richiesta, un’analisi scientifica dei risultati della votazione non pubblicati.
 
-nelle votazioni finali;
+###### Art. 45 Votazione per alzata di mano[^21]
 
-c.
+<sup>1</sup> Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinunciare al conteggio dei voti qualora il risultato della votazione sia manifesto.[^22]
 
-nelle votazioni su disposizioni per la cui accettazione è richiesto il consenso
-della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale22;
+<sup>2</sup>
 
-d.
+I voti e le astensioni sono conteggiati in ogni caso:
 
-a richiesta di almeno dieci deputati.
+- a. nelle votazioni sul complesso;
+- b. nelle votazioni finali;
+- c. nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^23].
 
-5 Sull’elenco nominativo si menziona per ogni deputato se:
+###### Art. 46[^24] Votazione per appello nominale
 
-a.
+<sup>1</sup> Nei casi di cui all’articolo 44 capoverso 2 la votazione si svolge per appello nominale se la mozione d’ordine presentata a tal fine è accolta da almeno dieci deputati.
 
-ha votato «sì»;
+<sup>2</sup> Nelle votazioni per appello nominale il segretario della Camera chiama i deputati in ordine alfabetico. Questi rispondono dal loro banco con «sì» o «no» oppure con «astensione» al quesito posto dal presidente.
 
-b.
+<sup>3</sup> Contano soltanto i voti dei deputati che hanno risposto immediatamente dopo la loro chiamata.
 
-ha votato «no»;
+<sup>4</sup> Dopo ogni risposta, il segretario della Camera comunica il risultato intermedio.
 
-c.
+<sup>5</sup> Il risultato è pubblicato sotto forma di elenco nominativo; sono eccettuate le deliberazioni segrete.
 
-si è astenuto;
+# Capitolo 4: Polizia della Camera
 
-d.
+###### Art. 47 Accesso all’aula della Camera e alle sale laterali
 
-non ha partecipato al voto; o
+<sup>1</sup>
 
-e.
+Durante le sessioni hanno accesso all’aula della Camera e alle sale laterali:
 
-è scusato.
+- a. i membri delle Camere federali;
+- b. i consiglieri federali e il cancelliere della Confederazione;
+- c. il membro del Tribunale federale che rappresenta i tribunali della Confederazione per gli oggetti in deliberazione secondo l’articolo 162 capoverso 2 LParl;
+- d. i collaboratori dei Servizi del Parlamento, per quanto lo richieda la loro funzione;
+- e. i collaboratori che accompagnano il consigliere federale, il cancelliere della Confederazione o il membro del Tribunale federale, per quanto lo richieda la loro funzione;
+- f. i fotografi e i cameraman provvisti di una tessera di legittimazione rilasciata dai Servizi del Parlamento.
 
-6 È considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha
+<sup>2</sup> Durante la sessione hanno inoltre diritto di accedere alle sale laterali i giornalisti accreditati e le persone provviste di una tessera di libero accesso ai sensi dell’articolo 69 capoverso 2 LParl.
 
-annunciato la sua assenza per l’intera giornata a causa di un mandato conferitogli da
-una delegazione permanente conformemente all’articolo 60 LParl, a causa di un
-decesso avvenuto nella stretta cerchia familiare o a causa di maternità, infortunio o
-malattia.23
-6bis Il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua
-assenza per una parte della giornata a causa di un mandato conferitogli da un organo
-parlamentare è considerato scusato per quella parte della giornata.24
-7 L’Ufficio
+<sup>3</sup> Per il pubblico è a disposizione un’apposita tribuna; per i giornalisti accreditati, la tribuna per la stampa.
 
-può autorizzare, su richiesta, un’analisi scientifica dei risultati della
-votazione non pubblicati.
-Art. 45
+<sup>4</sup> In caso di deliberazione segreta (art. 4 cpv. 2 e 3 LParl) hanno accesso all’aula e alle sale laterali soltanto le persone di cui al capoverso 1 lettere a–d. Le tribune vengono fatte sgombrare.
 
-Votazione per alzata di mano25
+<sup>5</sup> Il presidente può prendere ulteriori disposizioni per regolare l’accesso all’aula, alle sale laterali e alle tribune; in particolare, può limitare temporaneamente il diritto di accedere alle tribune in caso di forte affollamento.
 
-1 Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinun-
+<sup>6</sup> Il presidente può altresì disciplinare l’uso dei locali nei giorni fuori sessione.
 
-ciare al conteggio dei voti qualora il risultato della votazione sia manifesto.26
-2 I voti e le astensioni sono conteggiati in ogni caso:
+###### Art. 48 Comportamento di terzi nell’aula della Camera
 
-22
-23
-24
-25
-26
+<sup>1</sup> Il pubblico sulla tribuna assiste ai lavori in silenzio. Si astiene in particolare da ogni segno di approvazione o disapprovazione. Riprese e registrazioni visive o sonore sono permesse soltanto con l’autorizzazione dei Servizi del Parlamento.
 
-14
+<sup>2</sup> Il presidente fa allontanare dall’aula le persone non autorizzate ad accedervi.
 
-a.
+<sup>3</sup> Il presidente fa allontanare dall’aula o dalla tribuna del pubblico anche le persone che, pur autorizzate ad accedervi benché non siano deputati, persistono, nonostante richiamo, a comportarsi in modo indecoroso o a turbare l’ordine.
 
-nelle votazioni sul complesso;
+<sup>4</sup> Se l’ordine in aula o sulle tribune non può essere ripristinato immediatamente, il presidente sospende la seduta.
 
-b.
+# Capitolo 5: Disposizioni finali
 
-nelle votazioni finali;
+###### Art. 49 Diritto previgente: abrogazione
 
-RS 101
-Nuovo testo giusta il n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi
-di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
-Introdotto dal n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di
-impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+Il regolamento del Consiglio degli Stati del 24 settembre 1986[^25] è abrogato.
 
-Consiglio degli Stati. R
+###### Art. 50 Entrata in vigore
 
-c.
+Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla legge sul Parlamento.
 
-171.14
-
-nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale27.
-
-Art. 4628
-
-Votazione per appello nominale
-
-1 Nei casi di cui all’articolo 44 capoverso 2 la votazione si svolge per appello nomi-
-
-nale se la mozione d’ordine presentata a tal fine è accolta da almeno dieci deputati.
-2 Nelle votazioni per appello nominale il segretario della Camera chiama i deputati
-in ordine alfabetico. Questi rispondono dal loro banco con «sì» o «no» oppure con
-«astensione» al quesito posto dal presidente.
-3 Contano soltanto i voti dei deputati che hanno risposto immediatamente dopo la
-
-loro chiamata.
-4 Dopo ogni risposta, il segretario della Camera comunica il risultato intermedio.
-5 Il risultato è pubblicato sotto forma di elenco nominativo; sono eccettuate le de-
-
-liberazioni segrete.
-
-Capitolo 4: Polizia della Camera
-Art. 47
-
-Accesso all’aula della Camera e alle sale laterali
-
-1 Durante le sessioni hanno accesso all’aula della Camera e alle sale laterali:
-
-a.
-
-i membri delle Camere federali;
-
-b.
-
-i consiglieri federali e il cancelliere della Confederazione;
-
-c.
-
-il membro del Tribunale federale che rappresenta i tribunali della Confederazione per gli oggetti in deliberazione secondo l’articolo 162 capoverso 2
-LParl;
-
-d.
-
-i collaboratori dei Servizi del Parlamento, per quanto lo richieda la loro funzione;
-
-e.
-
-i collaboratori che accompagnano il consigliere federale, il cancelliere della
-Confederazione o il membro del Tribunale federale, per quanto lo richieda la
-loro funzione;
-
-f.
-
-i fotografi e i cameraman provvisti di una tessera di legittimazione rilasciata
-dai Servizi del Parlamento.
-
-2 Durante la sessione hanno inoltre diritto di accedere alle sale laterali i giornalisti
-
-accreditati e le persone provviste di una tessera di libero accesso ai sensi dell’articolo 69 capoverso 2 LParl.
-3 Per il pubblico è a disposizione un’apposita tribuna; per i giornalisti accreditati, la
-
-tribuna per la stampa.
-27
-28
-
-RS 101
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-
-15
-
-171.14
-
-Assemblea federale
-
-4 In caso di deliberazione segreta (art. 4 cpv. 2 e 3 LParl) hanno accesso all’aula e
-alle sale laterali soltanto le persone di cui al capoverso 1 lettere a–d. Le tribune
-vengono fatte sgombrare.
-5 Il presidente può prendere ulteriori disposizioni per regolare l’accesso all’aula, alle
-
-sale laterali e alle tribune; in particolare, può limitare temporaneamente il diritto di
-accedere alle tribune in caso di forte affollamento.
-6 Il presidente può altresì disciplinare l’uso dei locali nei giorni fuori sessione.
-
-Art. 48
-
-Comportamento di terzi nell’aula della Camera
-
-1 Il pubblico sulla tribuna assiste ai lavori in silenzio. Si astiene in particolare da
-
-ogni segno di approvazione o disapprovazione. Riprese e registrazioni visive o
-sonore sono permesse soltanto con l’autorizzazione dei Servizi del Parlamento.
-2 Il presidente fa allontanare dall’aula le persone non autorizzate ad accedervi.
-3 Il presidente fa allontanare dall’aula o dalla tribuna del pubblico anche le persone
-che, pur autorizzate ad accedervi benché non siano deputati, persistono, nonostante
-richiamo, a comportarsi in modo indecoroso o a turbare l’ordine.
-4 Se l’ordine in aula o sulle tribune non può essere ripristinato immediatamente, il
-
-presidente sospende la seduta.
-
-Capitolo 5: Disposizioni finali
-Art. 49
-
-Diritto previgente: abrogazione
-
-Il regolamento del Consiglio degli Stati del 24 settembre 198629 è abrogato.
-Art. 50
-
-Entrata in vigore
-
-Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
-legge sul Parlamento.
-
-29
-
-16
-
-[RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
-2000 1 e 241]
+[^1]: RS 171.10
+[^2]: FF 2003 2999
+[^3]: Abrogato dal n. I del D del CS del 20 mar. 2008, con effetto dal 1° apr. 2008 (RU 2008 1215; FF 2008 1585 1587).
+[^4]: Nuovo testo giusta il n. I del D del CS del 20 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1215; FF 2008 1585 1587).
+[^5]: Abrogato dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per la trattazione delle richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4635; FF 2010 6497 6537).
+[^6]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1605; FF 2020 3911).
+[^7]: Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (213; FF 2011 6049 6085).
+[^8]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (7 set. 2020) (RU 2020 1605; FF 2020 3911).
+[^9]: Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3695; FF 2011 6049 6085).
+[^10]: Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013 (RU 2013 3695; FF 2011 6049 6085).
+[^11]: Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4635; FF 2010 6497 6537).
+[^12]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^13]: RS 101
+[^14]: Introdotto dal n. I della D del CS del 4 mag. 2020 (Deliberazioni in una sede diversa dal Palazzo del Parlamento), in vigore dal 4 mag. 2020 sino a che il CS non tornerà a riunirsi nel Palazzo del Parlamento (RU 2020 1605; FF 2020 3911).
+[^15]: RS 101
+[^16]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^17]: Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^18]: RS 101
+[^19]: Nuovo testo giusta il n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
+[^20]: Introdotto dal n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
+[^21]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^22]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^23]: RS 101
+[^24]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^25]: [RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 e 241]

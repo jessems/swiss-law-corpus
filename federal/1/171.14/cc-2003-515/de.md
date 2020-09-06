@@ -5,1123 +5,584 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 short: "GRS"
 lang: "de"
-version: "2020-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20200602-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200907/de/xml/fedlex-data-admin-ch-eli-cc-2003-515-20200907-de-xml-1.xml"
+format: "akn"
 ---
 
-Geschäftsreglement des Ständerates
-
 171.14
+
+Geschäftsreglement des Ständerates
 
 (GRS)
-vom 20. Juni 2003 (Stand am 2. Juni 2020)
+
+vom 20. Juni 2003 (Stand am 7. September 2020)
 
 Der Ständerat,
-gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
-nach Einsicht in den Bericht der Staatspolitischen Kommission des Ständerates
-vom 31. März 20032,
+
+gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 2002[^1] (ParlG), <br>nach Einsicht in den Bericht der Staatspolitischen Kommission des Ständerates <br>vom 31. März 2003[^2],
+
 beschliesst:
 
-1. Kapitel: Eintritt in den Rat
-Art. 1
+# 1. Kapitel: Eintritt in den Rat
 
-Mitteilungen der Kantone
+###### Art. 1 Mitteilungen der Kantone
 
-Der Rat nimmt die Mitteilungen der Kantone über die Ergebnisse der Wahlen in den
-Ständerat zur Kenntnis.
-Art. 2
+Der Rat nimmt die Mitteilungen der Kantone über die Ergebnisse der Wahlen in den Ständerat zur Kenntnis.
 
-Vereidigung
+###### Art. 2 Vereidigung
 
-1 Nachdem der Rat von den Mitteilungen der Kantone über die Wahlen in den Stän-
+<sup>1</sup> Nachdem der Rat von den Mitteilungen der Kantone über die Wahlen in den Ständerat Kenntnis genommen hat, legen die neu gewählten Ratsmitglieder den Eid oder das Gelübde ab. Ratsmitglieder, die ohne Unterbrechung des Mandates wieder gewählt worden sind, werden nicht erneut vereidigt.
 
-derat Kenntnis genommen hat, legen die neu gewählten Ratsmitglieder den Eid oder
-das Gelübde ab. Ratsmitglieder, die ohne Unterbrechung des Mandates wieder
-gewählt worden sind, werden nicht erneut vereidigt.
-2 Zur Vereidigung erheben sich alle Personen im Ratssaal und auf den Tribünen.
-3 Die Präsidentin oder der Präsident lässt die Eides- oder Gelübdeformel durch die
+<sup>2</sup> Zur Vereidigung erheben sich alle Personen im Ratssaal und auf den Tribünen.
 
-Ratssekretärin oder den Ratssekretär vorlesen.
-4 Wer den Eid ablegt, spricht mit erhobenen Schwurfingern die Worte «Ich schwöre
+<sup>3</sup> Die Präsidentin oder der Präsident lässt die Eides- oder Gelübdeformel durch die Ratssekretärin oder den Ratssekretär vorlesen.
 
-es»; wer das Gelübde ablegt, spricht die Worte «Ich gelobe es».
+<sup>4</sup> Wer den Eid ablegt, spricht mit erhobenen Schwurfingern die Worte «Ich schwöre es»; wer das Gelübde ablegt, spricht die Worte «Ich gelobe es».
 
-2. Kapitel: Organe
-1. Abschnitt: Wahl des Präsidiums und des Büros
-Art. 3
-1 Der Rat wählt die Mitglieder des Präsidiums und des Büros einzeln zu Beginn
+# 2. Kapitel: Organe
 
-jeder Wintersession.
-2 Eine unmittelbare Wiederwahl in dasselbe Amt ist ausgeschlossen, ausser in das
+## 1. Abschnitt: Wahl des Präsidiums und des Büros
 
-Amt gemäss Artikel 5 Absatz 1 Buchstabe d.
-AS 2003 3645
-1
-SR 171.10
-2
-BBl 2003 3508
+###### Art. 3
 
-1
+<sup>1</sup> Der Rat wählt die Mitglieder des Präsidiums und des Büros einzeln zu Beginn jeder Wintersession.
 
-171.14
+<sup>2</sup> Eine unmittelbare Wiederwahl in dasselbe Amt ist ausgeschlossen, ausser in das Amt gemäss Artikel 5 Absatz 1 Buchstabe d.
 
-Bundesversammlung
+<sup>3</sup> Wird das Amt eines Mitglieds des Büros während der Amtsdauer frei, so nimmt der Rat für den Rest der Amtsdauer eine Ersatzwahl vor; im Falle der Präsidentin oder des Präsidenten nimmt er eine Ersatzwahl vor, wenn sie oder er vor Beginn der Sommersession aus dem Amt ausscheidet.
 
-3 Wird das Amt eines Mitglieds des Büros während der Amtsdauer frei, so nimmt
-der Rat für den Rest der Amtsdauer eine Ersatzwahl vor; im Falle der Präsidentin
-oder des Präsidenten nimmt er eine Ersatzwahl vor, wenn sie oder er vor Beginn der
-Sommersession aus dem Amt ausscheidet.
+## 2. Abschnitt: Präsidentin oder Präsident und Präsidium
 
-2. Abschnitt: Präsidentin oder Präsident und Präsidium
-Art. 4
-1 Die Präsidentin oder der Präsident erfüllt die Aufgaben, die das Gesetz bezeichnet,
+###### Art. 4
 
-und:
-a.
+<sup>1</sup>
 
-leitet die Verhandlungen des Rates;
+Die Präsidentin oder der Präsident erfüllt die Aufgaben, die das Gesetz bezeichnet, und:
 
-b.
+- a. leitet die Verhandlungen des Rates;
+- b. legt, unter Vorbehalt anders lautender Ratsbeschlüsse, die Tagesordnung des Rates im Rahmen der Sessionsplanung des Büros fest;
+- c. leitet das Präsidium und das Ratsbüro;
+- d. vertritt den Rat nach aussen.
 
-legt, unter Vorbehalt anders lautender Ratsbeschlüsse, die Tagesordnung des
-Rates im Rahmen der Sessionsplanung des Büros fest;
+<sup>2</sup> Ist die Präsidentin oder der Präsident verhindert oder spricht sie oder er ausnahmsweise zur Sache, so übernimmt die Erste Vizepräsidentin oder der Erste Vizepräsident, allenfalls die Zweite Vizepräsidentin oder der Zweite Vizepräsident die Stellvertretung.
 
-c.
+<sup>3</sup>
 
-leitet das Präsidium und das Ratsbüro;
+Sind beide Vizepräsidentinnen oder Vizepräsidenten verhindert, so wird die Präsidentin oder der Präsident in nachstehender Reihenfolge im Rat vertreten durch:
 
-d.
+- a. eine Vorgängerin oder einen Vorgänger; sind mehrere im Rat, so hat dasjenige Mitglied Vorrang, das das Präsidialamt später angetreten hat;
+- b. das amtsälteste Ratsmitglied; bei gleicher Amtsdauer hat das ältere Ratsmitglied Vorrang.
 
-vertritt den Rat nach aussen.
+<sup>4</sup>
 
-2 Ist die Präsidentin oder der Präsident verhindert oder spricht sie oder er aus-
+Die beiden Vizepräsidentinnen oder Vizepräsidenten:
 
-nahmsweise zur Sache, so übernimmt die Erste Vizepräsidentin oder der Erste
-Vizepräsident, allenfalls die Zweite Vizepräsidentin oder der Zweite Vizepräsident
-die Stellvertretung.
-3 Sind beide Vizepräsidentinnen oder Vizepräsidenten verhindert, so wird die Präsi-
+- a. unterstützen die Präsidentin oder den Präsidenten;
+- b. nehmen zusammen mit der Präsidentin oder dem Präsidenten die vom Gesetz dem Präsidium zugewiesenen Aufgaben wahr.
 
-dentin oder der Präsident in nachstehender Reihenfolge im Rat vertreten durch:
-a.
+<sup>5</sup> Beschlüsse des Präsidiums bedürfen der Zustimmung von mindestens zwei Mitgliedern.
 
-eine Vorgängerin oder einen Vorgänger; sind mehrere im Rat, so hat dasjenige Mitglied Vorrang, das das Präsidialamt später angetreten hat;
+## 3. Abschnitt: Büro
 
-b.
+###### Art. 5 Zusammensetzung und Verfahren
 
-das amtsälteste Ratsmitglied; bei gleicher Amtsdauer hat das ältere Ratsmitglied Vorrang.
+<sup>1</sup>
 
-4 Die beiden Vizepräsidentinnen oder Vizepräsidenten:
+Das Büro besteht aus:
 
-a.
+- a. den drei Mitgliedern des Präsidiums;
+- b. einer Stimmenzählerin oder einem Stimmenzähler;
+- c. einer Ersatzstimmenzählerin oder einem Ersatzstimmenzähler;
+- d. je einem weiteren Mitglied aus denjenigen Fraktionen der Bundesversammlung, welche im Ständerat mindestens fünf Mitglieder umfassen und unter den Mitgliedern des Büros nach den Buchstaben a–c nicht vertreten sind.
 
-unterstützen die Präsidentin oder den Präsidenten;
+<sup>2</sup> Für das Büro gelten die Verfahrensregeln für die Kommissionen.
 
-b.
+###### Art. 6 Aufgaben
 
-nehmen zusammen mit der Präsidentin oder dem Präsidenten die vom Gesetz dem Präsidium zugewiesenen Aufgaben wahr.
+<sup>1</sup>
 
-5 Beschlüsse des Präsidiums bedürfen der Zustimmung von mindestens zwei Mitgliedern.
+Das Büro hat folgende Aufgaben:
 
-3. Abschnitt: Büro
-Art. 5
+- a. Es plant die Tätigkeiten des Rates und legt das Sessionsprogramm fest, unter Vorbehalt anders lautender Ratsbeschlüsse über die Beifügung oder Streichung einzelner Beratungsgegenstände.
+- b. Es bestimmt die Sachbereiche der ständigen Kommissionen und setzt Spezialkommissionen ein.
+- c. Es teilt den Kommissionen die Beratungsgegenstände mit einer Behandlungsfrist zur Vorberatung, zum Mitbericht oder zur abschliessenden Behandlung zu; es kann diese Aufgabe an die Präsidentin oder den Präsidenten übertragen.
+- d. Es sorgt für die Koordination der Tätigkeiten der Kommissionen.
+- e. Es prüft auf Antrag der Finanzkommission, ob eine vorberatende Kommission beauftragt werden soll, eine Stellungnahme der Finanzkommission nach Artikel 49 Absatz 5 ParlG einzuholen.
+- f. Es legt den Jahressitzungsplan der Kommissionen fest.
+- g. Es wählt die Präsidentinnen und Präsidenten, die Vizepräsidentinnen und Vizepräsidenten sowie die Mitglieder der Kommissionen, soweit das Gesetz nichts anderes bestimmt.
+- h. Es ermittelt das Ergebnis der Wahlen und Abstimmungen; sind die Stimmenzählerin oder der Stimmenzähler und die Ersatzstimmenzählerin oder der Ersatzstimmenzähler verhindert, so kann die Präsidentin oder der Präsident andere Ratsmitglieder beiziehen.
+- i. Es prüft, ob Unvereinbarkeiten gemäss Artikel 14 Buchstaben b–f ParlG vorliegen oder neu entstehen, und stellt dem Rat gegebenenfalls Antrag auf Feststellung der Unvereinbarkeit.
+- j. Es behandelt weitere Fragen der Organisation und des Verfahrens des Rates.
 
-Zusammensetzung und Verfahren
+<sup>2</sup> Das Büro hört die Präsidentinnen und Präsidenten der Kommissionen vor Beschlüssen nach Absatz 1 Buchstaben b, c und f an.
 
-1 Das Büro besteht aus:
+<sup>3</sup> Bestreitet ein Ratsmitglied innert drei Tagen eine Wahl nach Absatz 1 Buchstabe g und schlägt es ein anderes Ratsmitglied zur Wahl vor, so entscheidet der Rat.
 
-2
+## 4. Abschnitt: Kommissionen und Delegationen
 
-a.
+###### Art. 7 Ständige Kommissionen
 
-den drei Mitgliedern des Präsidiums;
+<sup>1</sup>
 
-b.
+Es bestehen folgende ständige Kommissionen:
 
-einer Stimmenzählerin oder einem Stimmenzähler;
+- 1. Finanzkommission (FK);
+- 2. Geschäftsprüfungskommission (GPK);
+- 3. Aussenpolitische Kommission (APK);
+- 4. Kommission für Wissenschaft, Bildung und Kultur (WBK);
+- 5. Kommission für soziale Sicherheit und Gesundheit (SGK);
+- 6. Kommission für Umwelt, Raumplanung und Energie (UREK);
+- 7. Sicherheitspolitische Kommission (SiK);
+- 8. Kommission für Verkehr und Fernmeldewesen (KVF);
+- 9. Kommission für Wirtschaft und Abgaben (WAK);
+- 10. Staatspolitische Kommission (SPK);
+- 11. Kommission für Rechtsfragen (RK);
+- 12. ...[^3]
 
-Geschäftsreglement des Ständerates
+<sup>2</sup> Die ständigen Kommissionen haben 13 Mitglieder.[^4]
 
-171.14
+###### Art. 8 Spezialkommissionen
 
-c.
+In Ausnahmefällen kann das Büro eine Spezialkommission bestellen. Es hört vorgängig die Präsidentinnen oder Präsidenten derjenigen ständigen Kommissionen an, in deren sachlichen Zuständigkeitsbereich das Geschäft fällt.
 
-einer Ersatzstimmenzählerin oder einem Ersatzstimmenzähler;
+###### Art. 9 Delegationen
 
-d.
+Für die ständigen und die nicht ständigen Delegationen gelten die Bestimmungen über die Kommissionen des Parlamentsgesetzes und dieses Reglementes sinngemäss, sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts anderes bestimmt.
 
-je einem weiteren Mitglied aus denjenigen Fraktionen der Bundesversammlung, welche im Ständerat mindestens fünf Mitglieder umfassen und unter
-den Mitgliedern des Büros nach den Buchstaben a–c nicht vertreten sind.
+###### Art. 10 Legislaturplanungskommission
 
-2 Für das Büro gelten die Verfahrensregeln für die Kommissionen.
+Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperiode des Nationalrates als Spezialkommission zur Vorberatung des Berichtes des Bundesrates über die Legislaturplanung bestellt.
 
-Art. 6
+###### Art. 11 Subkommissionen
 
-Aufgaben
+<sup>1</sup> Jede Kommission kann mit Zustimmung des Büros aus ihrer Mitte Subkommissionen einsetzen.
 
-1 Das Büro hat folgende Aufgaben:
+<sup>2</sup> Die Kommission erteilt ihrer Subkommission einen Auftrag, der ihre Aufgabe umschreibt und ihr eine Frist für die Berichterstattung an die Kommission setzt.
 
-a.
+###### Art. 12 Leitung
 
-Es plant die Tätigkeiten des Rates und legt das Sessionsprogramm fest, unter
-Vorbehalt anders lautender Ratsbeschlüsse über die Beifügung oder Streichung einzelner Beratungsgegenstände.
+<sup>1</sup>
 
-b.
+Die Präsidentin oder der Präsident der Kommission:
 
-Es bestimmt die Sachbereiche der ständigen Kommissionen und setzt Spezialkommissionen ein.
+- a. plant die Kommissionsarbeiten;
+- b. legt die Tagesordnung der Kommissionssitzungen fest, unter Vorbehalt anders lautender Kommissionsbeschlüsse;
+- c. leitet die Verhandlungen der Kommission;
+- d. vertritt die Kommission nach aussen.
 
-c.
+<sup>2</sup> Die Stellvertretung der Präsidentin oder des Präsidenten richtet sich sinngemäss nach Artikel 4 Absätze 2 und 3.
 
-Es teilt den Kommissionen die Beratungsgegenstände mit einer Behandlungsfrist zur Vorberatung, zum Mitbericht oder zur abschliessenden Behandlung zu; es kann diese Aufgabe an die Präsidentin oder den Präsidenten
-übertragen.
+<sup>3</sup> Die Präsidentin oder der Präsident stimmt in der Kommission mit. Bei Stimmengleichheit fällt sie oder er den Stichentscheid.
 
-d.
+###### Art. 13 Amtsdauer
 
-Es sorgt für die Koordination der Tätigkeiten der Kommissionen.
+<sup>1</sup> Die Amtsdauer der Mitglieder der ständigen Kommissionen beträgt vier Jahre, sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts anderes bestimmt. Wiederwahl ist möglich.
 
-e.
+<sup>2</sup> Die Amtsdauer der Präsidentinnen und Präsidenten und der Vizepräsidentinnen und Vizepräsidenten der ständigen Kommissionen beträgt zwei Jahre. Eine unmittelbare Wiederwahl in dasselbe Amt ist nicht möglich.
 
-Es prüft auf Antrag der Finanzkommission, ob eine vorberatende Kommission beauftragt werden soll, eine Stellungnahme der Finanzkommission nach
-Artikel 49 Absatz 5 ParlG einzuholen.
+<sup>3</sup> Die Amtsdauer der Mitglieder einer Spezialkommission entspricht der Dauer der Tätigkeit der Kommission.
 
-f.
+<sup>4</sup> Wird das Amt eines Kommissionsmitglieds frei, so wird es für den Rest der Amtsdauer neu besetzt.
 
-Es legt den Jahressitzungsplan der Kommissionen fest.
+###### Art. 14 Stellvertretung
 
-g.
+<sup>1</sup> Ein Kommissionsmitglied kann sich für eine Sitzung oder einzelne Sitzungstage vertreten lassen.
 
-Es wählt die Präsidentinnen und Präsidenten, die Vizepräsidentinnen und
-Vizepräsidenten sowie die Mitglieder der Kommissionen, soweit das Gesetz
-nichts anderes bestimmt.
+<sup>2</sup> Scheidet ein Kommissionsmitglied aus dem Rat aus, so kann seine Fraktion eine Vertretung bestimmen, solange das Büro den Kommissionssitz nicht neu besetzt hat.
 
-h.
+<sup>3</sup> Die Vertretungen nach den Absätzen 1 und 2 werden ohne Verzug dem Kommissionssekretariat gemeldet.
 
-Es ermittelt das Ergebnis der Wahlen und Abstimmungen; sind die Stimmenzählerin oder der Stimmenzähler und die Ersatzstimmenzählerin oder
-der Ersatzstimmenzähler verhindert, so kann die Präsidentin oder der Präsident andere Ratsmitglieder beiziehen.
+<sup>4</sup> Die Mitglieder der Geschäftsprüfungskommission und einer parlamentarischen Untersuchungskommission sowie von deren Subkommissionen können sich nicht vertreten lassen.
 
-i.
+<sup>5</sup> Ein Mitglied einer Subkommission kann sich nur durch ein anderes Mitglied der Gesamtkommission vertreten lassen.
 
-Es prüft, ob Unvereinbarkeiten gemäss Artikel 14 Buchstaben b–f ParlG
-vorliegen oder neu entstehen, und stellt dem Rat gegebenenfalls Antrag auf
-Feststellung der Unvereinbarkeit.
+###### Art. 15 Information der Öffentlichkeit
 
-j.
+<sup>1</sup> Die Präsidentin oder der Präsident oder von der Kommission beauftragte Mitglieder unterrichten die Medien schriftlich oder mündlich über die wesentlichen Ergebnisse der Kommissionsberatungen.
 
-Es behandelt weitere Fragen der Organisation und des Verfahrens des Rates.
+<sup>2</sup> Informiert wird in der Regel über die wesentlichen Beschlüsse mit dem Stimmenverhältnis sowie über die hauptsächlichen in den Beratungen vertretenen Argumente.
 
-2 Das Büro hört die Präsidentinnen und Präsidenten der Kommissionen vor Be-
+<sup>3</sup> Die Sitzungsteilnehmerinnen und Sitzungsteilnehmer greifen der Kommissionsmitteilung nicht vor.
 
-schlüssen nach Absatz 1 Buchstaben b, c und f an.
-3 Bestreitet ein Ratsmitglied innert drei Tagen eine Wahl nach Absatz 1 Buchstabe g
+<sup>4</sup> Vertraulich bleibt, wie die einzelnen Sitzungsteilnehmerinnen und Sitzungsteilnehmer Stellung genommen und abgestimmt haben, soweit diese nicht ihrem Rat einen Minderheitsantrag unterbreiten.
 
-und schlägt es ein anderes Ratsmitglied zur Wahl vor, so entscheidet der Rat.
+###### Art. 16 Berichterstattung
 
-3
+<sup>1</sup> Die Kommission bestimmt zu jedem Beratungsgegenstand ein Mitglied, das im Rat Bericht erstattet und die Anträge der Kommission vertritt.
 
-171.14
+<sup>2</sup> Die Kommission kann dem Rat einen schriftlichen Bericht unterbreiten. Ein schriftlicher Bericht ist notwendig, wenn kein anderes erläuterndes amtliches Dokument vorliegt.
 
-Bundesversammlung
+# 3. Kapitel: Verfahren
 
-4. Abschnitt: Kommissionen und Delegationen
-Art. 7
+## 1. Abschnitt: Vorberatung, Zuweisung und Überprüfung <br>von Beratungsgegenständen
 
-Ständige Kommissionen
+###### Art. 17 Vorberatung
 
-1 Es bestehen folgende ständige Kommissionen:
+<sup>1</sup>
 
-1. Finanzkommission (FK);
-2. Geschäftsprüfungskommission (GPK);
-3. Aussenpolitische Kommission (APK);
-4. Kommission für Wissenschaft, Bildung und Kultur (WBK);
-5. Kommission für soziale Sicherheit und Gesundheit (SGK);
-6. Kommission für Umwelt, Raumplanung und Energie (UREK);
-7. Sicherheitspolitische Kommission (SiK);
-8. Kommission für Verkehr und Fernmeldewesen (KVF);
-9. Kommission für Wirtschaft und Abgaben (WAK);
-10. Staatspolitische Kommission (SPK);
-11. Kommission für Rechtsfragen (RK);
-12. ...3
-2 Die ständigen Kommissionen haben 13 Mitglieder.4
+Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen Kommissionen vorberaten; ausgenommen sind:
 
-Art. 8
+- a. Vorstösse der Ratsmitglieder;
+- b. Wahlvorschläge;
+- c. Ordnungsanträge;
+- d. Erklärungen des Bundesrates;
+- e. weitere vom Gesetz oder von diesem Reglement bestimmte Beratungsgegenstände.
 
-Spezialkommissionen
+<sup>2</sup> Auf Ersuchen der Kantone hören die Kommissionen die Kantone zur Vollzugstauglichkeit der Erlasse der Bundesversammlung an.
 
-In Ausnahmefällen kann das Büro eine Spezialkommission bestellen. Es hört vorgängig die Präsidentinnen oder Präsidenten derjenigen ständigen Kommissionen an,
-in deren sachlichen Zuständigkeitsbereich das Geschäft fällt.
-Art. 9
+<sup>3</sup> Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der Rat dies beschliesst.
 
-Delegationen
+<sup>4</sup> ...[^5]
 
-Für die ständigen und die nicht ständigen Delegationen gelten die Bestimmungen
-über die Kommissionen des Parlamentsgesetzes und dieses Reglementes sinngemäss, sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts
-anderes bestimmt.
-Art. 10
+###### Art. 18 Zuweisung
 
-Legislaturplanungskommission
+<sup>1</sup> Neue Beratungsgegenstände werden sobald als möglich einer Kommission zur Vorberatung zugewiesen.
 
-Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperiode des Nationalrates als Spezialkommission zur Vorberatung des Berichtes des
-Bundesrates über die Legislaturplanung bestellt.
+<sup>2</sup> Ein Bericht des Bundesrates kann der zuständigen Kommission zur direkten Erledigung zugewiesen werden. Die Kommission kann dem Büro beantragen, die Behandlung des Berichtes in das Sessionsprogramm aufzunehmen.
 
-3
-4
+###### Art. 19 Überprüfung auf formale Rechtmässigkeit
 
-4
+<sup>1</sup> Eine parlamentarische Initiative oder ein Vorstoss eines Ratsmitgliedes wird bei der Einreichung von der Präsidentin oder dem Präsidenten auf die formale Rechtmässigkeit hin überprüft.
 
-Aufgehoben durch Ziff. I des Beschlusses vom 20. März 2008, mit Wirkung seit
-1. April 2008 (AS 2008 1215; BBl 2008 1861 1863).
-Fassung gemäss Ziff. I des Beschlusses vom 20. März 2008, in Kraft seit 1. April 2008
-(AS 2008 1215; BBl 2008 1861 1863).
+<sup>2</sup> Bei der Einreichung der übrigen Beratungsgegenstände nach Artikel 71 ParlG überprüft die Präsidentin oder der Präsident die formale Rechtmässigkeit auf Antrag. Wird der Beratungsgegenstand in der Bundesversammlung anhängig gemacht, so wird die Präsidentin oder der Präsident des Nationalrates angehört.
 
-Geschäftsreglement des Ständerates
+<sup>3</sup> Erklärt die Präsidentin oder der Präsident einen Beratungsgegenstand als unzulässig, so kann die Urheberin oder der Urheber das Büro anrufen. Dieses entscheidet endgültig.
 
-Art. 11
+###### Art. 20 Versand der Ergebnisse der Vorberatung an den Rat
 
-171.14
+<sup>1</sup> Der Erlassentwurf einer Kommission sowie die Anträge der vorberatenden Kommission zu einem Erlassentwurf des Bundesrates müssen für die erste Beratung im Rat spätestens 14 Tage vor der Behandlung, mindestens jedoch eine Woche vor Sessionsbeginn an die Ratsmitglieder zugestellt werden; ausgenommen sind Erlassentwürfe, die von beiden Räten in der gleichen Session behandelt werden (Art. 85 ParlG).
 
-Subkommissionen
+<sup>2</sup> Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
 
-1 Jede Kommission kann mit Zustimmung des Büros aus ihrer Mitte Subkommissio-
+###### Art. 20a[^6]
 
-nen einsetzen.
-2 Die Kommission erteilt ihrer Subkommission einen Auftrag, der ihre Aufgabe
+## 2. Abschnitt: Beratungsgegenstände und ihre Behandlung
 
-umschreibt und ihr eine Frist für die Berichterstattung an die Kommission setzt.
-Art. 12
+### a. Parlamentarische Initiativen und Vorstösse
 
-Leitung
+###### Art. 21 Einreichung
 
-1 Die Präsidentin oder der Präsident der Kommission:
+Ein Ratsmitglied kann eine parlamentarische Initiative oder einen Vorstoss während der Ratssitzung schriftlicheinreichen.
 
-a.
+###### Art. 22 Begründung
 
-plant die Kommissionsarbeiten;
+<sup>1</sup> Das Begehren einer parlamentarischen Initiative, einer Motion oder eines Postulats darf keine Begründung enthalten.
 
-b.
+<sup>2</sup> Das Ratsmitglied muss einer parlamentarischen Initiative, einer Motion oder einem Postulat eine Begründung beifügen.[^7]
 
-legt die Tagesordnung der Kommissionssitzungen fest, unter Vorbehalt anders lautender Kommissionsbeschlüsse;
+###### Art. 23 Beantwortung von Vorstössen
 
-c.
+Der Adressat eines Vorstosses beantwortet diesen schriftlich auf die nächste ordentliche Session nach der Einreichung des Vorstosses. Kann er diese Frist ausnahmsweise nicht einhalten, so informiert er das Büro und die Urheberin oder den Urheber des Vorstosses und begründet die Verzögerung.
 
-leitet die Verhandlungen der Kommission;
+###### Art. 24 Behandlung im Rat
 
-d.
+<sup>1</sup> Eine Motion, ein Postulat oder eine Interpellation wird in der Regel in der auf die Einreichung folgenden ordentlichen Session behandelt.
 
-vertritt die Kommission nach aussen.
+<sup>2</sup> Besteht ein sachlicher Zusammenhang zwischen einem Vorstoss und einem im Rat hängigen Geschäft, so können sie gemeinsam erledigt werden.
 
-2 Die Stellvertretung der Präsidentin oder des Präsidenten richtet sich sinngemäss
+<sup>3</sup> Eine Interpellantin oder ein Interpellant kann erklären, ob sie oder er von der Antwort des Bundesrates befriedigt ist.
 
-nach Artikel 4 Absätze 2 und 3.
-3 Die Präsidentin oder der Präsident stimmt in der Kommission mit. Bei Stimmen-
+###### Art. 25 Mitunterzeichnerinnen und Mitunterzeichner
 
-gleichheit fällt sie oder er den Stichentscheid.
-Art. 13
+<sup>1</sup> Eine parlamentarische Initiative oder ein Vorstoss kann von mehreren Ratsmitgliedern unterzeichnet werden. Als Urheberin oder Urheber gilt das erstunterzeichnende Ratsmitglied.
 
-Amtsdauer
+<sup>1bis</sup> ...[^8]
 
-1 Die Amtsdauer der Mitglieder der ständigen Kommissionen beträgt vier Jahre,
+<sup>2</sup> Die Urheberin oder der Urheber kann die Initiative oder den Vorstoss ohne Zustimmung der Mitunterzeichnerinnen und Mitunterzeichner zurückziehen.
 
-sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts anderes
-bestimmt. Wiederwahl ist möglich.
-2 Die Amtsdauer der Präsidentinnen und Präsidenten und der Vizepräsidentinnen
+###### Art. 26 Dringliche Behandlung
 
-und Vizepräsidenten der ständigen Kommissionen beträgt zwei Jahre. Eine unmittelbare Wiederwahl in dasselbe Amt ist nicht möglich.
-3 Die Amtsdauer der Mitglieder einer Spezialkommission entspricht der Dauer der
+<sup>1</sup> Eine Interpellation oder eine Anfrage kann dringlich erklärt werden.
 
-Tätigkeit der Kommission.
-4 Wird das Amt eines Kommissionsmitglieds frei, so wird es für den Rest der Amts-
+<sup>2</sup> Zuständig für die Dringlicherklärung ist das Büro.
 
-dauer neu besetzt.
-Art. 14
+<sup>3</sup> Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird vom Bundesrat in der gleichen Session beantwortet.[^9]
 
-Stellvertretung
+<sup>4</sup> Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urheberin oder Urheber in eine dringliche Anfrage umwandeln.[^10]
 
-1 Ein Kommissionsmitglied kann sich für eine Sitzung oder einzelne Sitzungstage
+### b. Erklärungen
 
-vertreten lassen.
-2 Scheidet ein Kommissionsmitglied aus dem Rat aus, so kann seine Fraktion eine
-Vertretung bestimmen, solange das Büro den Kommissionssitz nicht neu besetzt hat.
-3 Die Vertretungen nach den Absätzen 1 und 2 werden ohne Verzug dem Kommis-
+###### Art. 27 Erklärung des Ständerates
 
-sionssekretariat gemeldet.
+<sup>1</sup> Der Rat kann auf schriftlichen Antrag eines Ratsmitgliedes oder einer Kommission zu wichtigen Ereignissen oder Problemen der Aussen- oder Innenpolitik eine Erklärung abgeben.
 
-5
+<sup>2</sup> Der Rat kann beschliessen, über den Entwurf zu einer Erklärung eine Diskussion zu führen. Er kann den Entwurf annehmen, ablehnen oder an die Kommission zurückweisen.
 
-171.14
+<sup>3</sup> Der Entwurf zu einer Erklärung wird abgeschrieben, wenn er nicht in der laufenden oder nächsten Session behandelt wird.
 
-Bundesversammlung
+###### Art. 28 Erklärung des Bundesrates
 
-4 Die Mitglieder der Geschäftsprüfungskommission und einer parlamentarischen
-Untersuchungskommission sowie von deren Subkommissionen können sich nicht
-vertreten lassen.
-5 Ein Mitglied einer Subkommission kann sich nur durch ein anderes Mitglied der
-Gesamtkommission vertreten lassen.
+<sup>1</sup> Der Bundesrat kann dem Rat eine Erklärung zu wichtigen Ereignissen oder Problemen der Aussen- oder Innenpolitik abgeben.
 
-Art. 15
+<sup>2</sup> Der Rat kann auf Antrag eines Mitgliedes eine Diskussion über die Erklärung beschliessen.
 
-Information der Öffentlichkeit
+### c. Aufhebung der Immunität
 
-1 Die Präsidentin oder der Präsident oder von der Kommission beauftragte Mitglie-
+###### Art. 28a[^11]
 
-der unterrichten die Medien schriftlich oder mündlich über die wesentlichen Ergebnisse der Kommissionsberatungen.
-2 Informiert wird in der Regel über die wesentlichen Beschlüsse mit dem Stimmenverhältnis sowie über die hauptsächlichen in den Beratungen vertretenen Argumente.
-3 Die Sitzungsteilnehmerinnen und Sitzungsteilnehmer greifen der Kommissionsmit-
+Die Kommission für Rechtsfragen ist zuständig für die Behandlung von Gesuchen um Aufhebung der Immunität eines Ratsmitgliedes oder einer Magistratsperson und von ähnlichen Gesuchen.
 
-teilung nicht vor.
-4 Vertraulich bleibt, wie die einzelnen Sitzungsteilnehmerinnen und Sitzungsteil-
+## 3. Abschnitt: Organisation der Ratssitzungen
 
-nehmer Stellung genommen und abgestimmt haben, soweit diese nicht ihrem Rat
-einen Minderheitsantrag unterbreiten.
-Art. 16
+###### Art. 29 Tagesordnung
 
-Berichterstattung
+<sup>1</sup>
 
-1 Die Kommission bestimmt zu jedem Beratungsgegenstand ein Mitglied, das im
+Die Tagesordnung wird bekannt gegeben:
 
-Rat Bericht erstattet und die Anträge der Kommission vertritt.
-2 Die Kommission kann dem Rat einen schriftlichen Bericht unterbreiten. Ein
-schriftlicher Bericht ist notwendig, wenn kein anderes erläuterndes amtliches Dokument vorliegt.
+- a. für die erste Sitzung einer Session: zusammen mit dem Versand des Sessionsprogramms;
+- b. für die weiteren Sitzungen: am Ende der vorangehenden Sitzung.
 
-3. Kapitel: Verfahren
-1. Abschnitt:
-Vorberatung, Zuweisung und Überprüfung
-von Beratungsgegenständen
-Art. 17
+<sup>2</sup> Die Tagesordnung listet alle Beratungsgegenstände auf.
 
-Vorberatung
+<sup>3</sup> Die Präsidentin oder der Präsident kann ausnahmsweise während der Sitzung die Tagesordnung ergänzen, namentlich um Differenzen und zurückgestellte Beratungsgegenstände zu behandeln.
 
-1 Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen
+###### Art. 30 Protokoll
 
-Kommissionen vorberaten; ausgenommen sind:
+<sup>1</sup>
 
-6
+In den Fällen nach Artikel 44 Absatz 2 erstellt die Ratssekretärin oder der Ratssekretär ein Protokoll in der Sprache der Präsidentin oder des Präsidenten. Das Protokoll nennt:
 
-a.
+- a. die behandelten Beratungsgegenstände;
+- b. die Anträge;
+- c. das Ergebnis der Abstimmungen und Wahlen;
+- d. die entschuldigten Ratsmitglieder.[^12]
 
-Vorstösse der Ratsmitglieder;
+<sup>2</sup> Die Präsidentin oder der Präsident genehmigt das Protokoll.
 
-b.
-
-Wahlvorschläge;
-
-c.
-
-Ordnungsanträge;
-
-d.
-
-Erklärungen des Bundesrates;
-
-Geschäftsreglement des Ständerates
-
-e.
-
-171.14
-
-weitere vom Gesetz oder von diesem Reglement bestimmte Beratungsgegenstände.
-
-2 Auf Ersuchen der Kantone hören die Kommissionen die Kantone zur Vollzug-
-
-stauglichkeit der Erlasse der Bundesversammlung an.
-3 Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der
-
-Rat dies beschliesst.
-4 ...5
-
-Art. 18
-
-Zuweisung
-
-1 Neue Beratungsgegenstände werden sobald als möglich einer Kommission zur
-
-Vorberatung zugewiesen.
-2 Ein Bericht des Bundesrates kann der zuständigen Kommission zur direkten Erle-
-
-digung zugewiesen werden. Die Kommission kann dem Büro beantragen, die Behandlung des Berichtes in das Sessionsprogramm aufzunehmen.
-Art. 19
-
-Überprüfung auf formale Rechtmässigkeit
-
-1 Eine parlamentarische Initiative oder ein Vorstoss eines Ratsmitgliedes wird bei
-
-der Einreichung von der Präsidentin oder dem Präsidenten auf die formale Rechtmässigkeit hin überprüft.
-2 Bei der Einreichung der übrigen Beratungsgegenstände nach Artikel 71 ParlG
-überprüft die Präsidentin oder der Präsident die formale Rechtmässigkeit auf Antrag.
-Wird der Beratungsgegenstand in der Bundesversammlung anhängig gemacht, so
-wird die Präsidentin oder der Präsident des Nationalrates angehört.
-3 Erklärt die Präsidentin oder der Präsident einen Beratungsgegenstand als unzuläs-
-
-sig, so kann die Urheberin oder der Urheber das Büro anrufen. Dieses entscheidet
-endgültig.
-Art. 20
-
-Versand der Ergebnisse der Vorberatung an den Rat
-
-1 Der Erlassentwurf einer Kommission sowie die Anträge der vorberatenden Kom-
-
-mission zu einem Erlassentwurf des Bundesrates müssen für die erste Beratung im
-Rat spätestens 14 Tage vor der Behandlung, mindestens jedoch eine Woche vor
-Sessionsbeginn an die Ratsmitglieder zugestellt werden; ausgenommen sind Erlassentwürfe, die von beiden Räten in der gleichen Session behandelt werden (Art. 85
-ParlG).
-2 Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der
-
-Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
-
-5
-
-Aufgehoben durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von
-Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), mit Wirkung seit
-5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-
-7
-
-171.14
-Art. 20a6
-
-Bundesversammlung
-
-Ratsunterlagen
-
-1 Die Ratsunterlagen werden in der Regel elektronisch zur Verfügung gestellt.
-2 Während der Ratssitzung werden ausser Wahlzetteln keine Unterlagen ausgeteilt.
-
-2. Abschnitt: Beratungsgegenstände und ihre Behandlung
-a. Parlamentarische Initiativen und Vorstösse
-Art. 217
-
-Einreichung
-
-Ein Ratsmitglied kann eine parlamentarische Initiative oder einen Vorstoss während
-der Session per E-Mail beim Zentralen Sekretariat einreichen.
-Art. 22
-
-Begründung
-
-1 Das Begehren einer parlamentarischen Initiative, einer Motion oder eines Postulats
-
-darf keine Begründung enthalten.
-2 Das Ratsmitglied muss einer parlamentarischen Initiative, einer Motion oder einem
-Postulat eine Begründung beifügen.8
-
-Art. 23
-
-Beantwortung von Vorstössen
-
-Der Adressat eines Vorstosses beantwortet diesen schriftlich auf die nächste ordentliche Session nach der Einreichung des Vorstosses. Kann er diese Frist ausnahmsweise nicht einhalten, so informiert er das Büro und die Urheberin oder den Urheber
-des Vorstosses und begründet die Verzögerung.
-Art. 24
-
-Behandlung im Rat
-
-1 Eine Motion, ein Postulat oder eine Interpellation wird in der Regel in der auf die
-
-Einreichung folgenden ordentlichen Session behandelt.
-2 Besteht ein sachlicher Zusammenhang zwischen einem Vorstoss und einem im Rat
-
-hängigen Geschäft, so können sie gemeinsam erledigt werden.
-3 Eine Interpellantin oder ein Interpellant kann erklären, ob sie oder er von der
-
-Antwort des Bundesrates befriedigt ist.
-
-6
-
-7
-
-8
-
-8
-
-Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695;
-BBl 2011 6793 6829).
-
-Geschäftsreglement des Ständerates
-
-Art. 25
-
-171.14
-
-Mitunterzeichnerinnen und Mitunterzeichner
-
-1 Eine parlamentarische Initiative oder ein Vorstoss kann von mehreren Ratsmitglie-
-
-dern unterzeichnet werden. Als Urheberin oder Urheber gilt das erstunterzeichnende
-Ratsmitglied.
-1bis Wer eine parlamentarische Initiative oder einen Vorstoss mitunterzeichnet, teilt
-
-dies per E-Mail dem Zentralen Sekretariat mit. Dies ist bis zum Ende des nächsten
-Sitzungstages nach der Einreichung möglich.9
-2 Die Urheberin oder der Urheber kann die Initiative oder den Vorstoss ohne Zu-
-
-stimmung der Mitunterzeichnerinnen und Mitunterzeichner zurückziehen.
-Art. 26
-
-Dringliche Behandlung
-
-1 Eine Interpellation oder eine Anfrage kann dringlich erklärt werden.
-2 Zuständig für die Dringlicherklärung ist das Büro.
-3 Eine dringliche Interpellation oder eine dringliche Anfrage muss spätestens bis zu
-Beginn der dritten Sitzung einer dreiwöchigen Session eingereicht werden. Sie wird
-vom Bundesrat in der gleichen Session beantwortet.10
-4 Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urheberin oder Urheber in eine dringliche Anfrage umwandeln.11
-
-b. Erklärungen
-Art. 27
-
-Erklärung des Ständerates
-
-1 Der Rat kann auf schriftlichen Antrag eines Ratsmitgliedes oder einer Kommission
-
-zu wichtigen Ereignissen oder Problemen der Aussen- oder Innenpolitik eine Erklärung abgeben.
-2 Der Rat kann beschliessen, über den Entwurf zu einer Erklärung eine Diskussion
-zu führen. Er kann den Entwurf annehmen, ablehnen oder an die Kommission zurückweisen.
-3 Der Entwurf zu einer Erklärung wird abgeschrieben, wenn er nicht in der laufen-
-
-den oder nächsten Session behandelt wird.
-
-9
-
-10
-
-11
-
-Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695;
-BBl 2011 6793 6829).
-Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695;
-BBl 2011 6793 6829).
-
-9
-
-171.14
-
-Bundesversammlung
-
-Art. 28
-
-Erklärung des Bundesrates
-
-1 Der Bundesrat kann dem Rat eine Erklärung zu wichtigen Ereignissen oder Prob-
-
-lemen der Aussen- oder Innenpolitik abgeben.
-2 Der Rat kann auf Antrag eines Mitgliedes eine Diskussion über die Erklärung
-beschliessen.
-
-c. Aufhebung der Immunität
-Art. 28a12
-Die Kommission für Rechtsfragen ist zuständig für die Behandlung von Gesuchen
-um Aufhebung der Immunität eines Ratsmitgliedes oder einer Magistratsperson und
-von ähnlichen Gesuchen.
-
-3. Abschnitt: Organisation der Ratssitzungen
-Art. 29
-
-Tagesordnung
-
-1 Die Tagesordnung wird bekannt gegeben:
-
-a.
-
-für die erste Sitzung einer Session: zusammen mit dem Versand des Sessionsprogramms;
-
-b.
-
-für die weiteren Sitzungen: am Ende der vorangehenden Sitzung.
-
-2 Die Tagesordnung listet alle Beratungsgegenstände auf.
-3 Die Präsidentin oder der Präsident kann ausnahmsweise während der Sitzung die
-
-Tagesordnung ergänzen, namentlich um Differenzen und zurückgestellte Beratungsgegenstände zu behandeln.
-Art. 30
-
-Protokoll
-
-1 In den Fällen nach Artikel 44 Absatz 2 erstellt die Ratssekretärin oder der Rats-
-
-sekretär ein Protokoll in der Sprache der Präsidentin oder des Präsidenten. Das
-Protokoll nennt:
-a.
-
-die behandelten Beratungsgegenstände;
-
-b.
-
-die Anträge;
-
-c.
-
-das Ergebnis der Abstimmungen und Wahlen;
-
-d.
-
-die entschuldigten Ratsmitglieder.13
-
-2 Die Präsidentin oder der Präsident genehmigt das Protokoll.
-12
-
-13
-
-10
-
-Eingefügt durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von
-Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), in Kraft seit
-5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
-Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-
-Geschäftsreglement des Ständerates
-
-Art. 31
-
-171.14
-
-Verhandlungsfähigkeit
+###### Art. 31 Verhandlungsfähigkeit
 
 Die Präsidentin oder der Präsident prüft, ob der Rat verhandlungsfähig ist:
-a.
 
-vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen, bei
-denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159
-Absatz 3 der Bundesverfassung14 erforderlich ist;
+- a. vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^13] erforderlich ist;
+- b. auf Antrag eines Ratsmitglieds.
 
-b.
+###### Art. 32 Anwesenheit
 
-auf Antrag eines Ratsmitglieds.
+<sup>1</sup> Die Präsidentin oder der Präsident eröffnet die Sitzung. Anschliessend findet der Namensaufruf statt.
 
-Art. 32
+<sup>2</sup> Die Ratsmitglieder teilen der Ratssekretärin oder dem Ratssekretär möglichst vor der Sitzung mit, wenn sie an der Teilnahme verhindert sind.
 
-Anwesenheit
-
-1 Die Präsidentin oder der Präsident eröffnet die Sitzung. Anschliessend findet der
-
-Namensaufruf statt.
-2 Die Ratsmitglieder teilen der Ratssekretärin oder dem Ratssekretär möglichst vor
-
-der Sitzung mit, wenn sie an der Teilnahme verhindert sind.
-Art. 33
-
-Schickliche Kleidung
+###### Art. 33 Schickliche Kleidung
 
 Die im Rat anwesenden Personen tragen eine schickliche Kleidung.
-Art. 34
 
-Ordnungsruf
+###### Art. 34 Ordnungsruf
 
-1 Die Präsidentin oder der Präsident ruft Sitzungsteilnehmerinnen und -teilnehmer
+<sup>1</sup>
 
-zur Ordnung, die:
-a.
+Die Präsidentin oder der Präsident ruft Sitzungsteilnehmerinnen und ‑teilnehmer zur Ordnung, die:
 
-sich beleidigend äussern, nicht zur Sache sprechen oder andere Verfahrensvorschriften verletzen;
+- a. sich beleidigend äussern, nicht zur Sache sprechen oder andere Verfahrensvorschriften verletzen;
+- b. durch ihr Verhalten die Ratsverhandlungen stören.
 
-b.
+<sup>2</sup> Wird der Ordnungsruf missachtet, so kann die Präsidentin oder der Präsident eine Disziplinarmassnahme nach Artikel 13 Absatz 1 ParlG ergreifen.
 
-durch ihr Verhalten die Ratsverhandlungen stören.
+<sup>3</sup> Über Einsprachen der betroffenen Person entscheidet der Rat ohne Diskussion.
 
-2 Wird der Ordnungsruf missachtet, so kann die Präsidentin oder der Präsident eine
+## 4. Abschnitt: Beratungen im Rat
 
-Disziplinarmassnahme nach Artikel 13 Absatz 1 ParlG ergreifen.
-3 Über Einsprachen der betroffenen Person entscheidet der Rat ohne Diskussion.
+###### Art. 35 Wortmeldung und -erteilung
 
-4. Abschnitt: Beratungen im Rat
-Art. 35
+<sup>1</sup> Im Rat kann nur sprechen, wer von der Präsidentin oder dem Präsidenten das Wort erhält.
 
-Wortmeldung und -erteilung
+<sup>2</sup> Wer sprechen will, meldet sich bei der Präsidentin oder beim Präsidenten.
 
-1 Im Rat kann nur sprechen, wer von der Präsidentin oder dem Präsidenten das Wort
+<sup>3</sup>
 
-erhält.
-2 Wer sprechen will, meldet sich per Handzeichen bei der Präsidentin oder beim
-Präsidenten.15
+Die Präsidentin oder der Präsident erteilt das Wort in nachstehender Reihenfolge:
 
-14
-15
+- a. der Berichterstatterin oder dem Berichterstatter der Kommission;
+- b. den Kommissionsmitgliedern;
+- c. den Ratsmitgliedern.
 
-SR 101
-Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
+<sup>4</sup> Die Ratsmitglieder erhalten in der Regel das Wort in der Reihenfolge ihrer Anmeldung.
 
-11
+<sup>5</sup> Die Berichterstatterinnen und Berichterstatter der Kommissionen sowie die Vertreterin oder der Vertreter des Bundesrates erhalten das Wort, sobald sie es verlangen.
 
-171.14
+<sup>6</sup> Die Ratsmitglieder erhalten ausserhalb der Reihenfolge das Wort, wenn sie einen Ordnungsantrag stellen oder eine persönliche Erklärung abgeben wollen.
 
-Bundesversammlung
+###### Art. 36 Persönliche Erklärung
 
-3 Die Präsidentin oder der Präsident erteilt das Wort in nachstehender Reihenfolge:
+Jedes Ratsmitglied kann eine kurze persönliche Erklärung abgeben; mit dieser darf es auf eine Äusserung antworten, die sich auf seine Person bezogen hat, oder seine eigenen Ausführungen richtig stellen.
 
-a.
+###### Art. 37 Eintreten und Detailberatung
 
-der Berichterstatterin oder dem Berichterstatter der Kommission;
+<sup>1</sup> Der Rat kann auf die Eintretensdebatte verzichten, sofern keine Anträge auf Nichteintreten gestellt sind.
 
-b.
+<sup>2</sup> Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder in seiner Gesamtheit zu beraten.
 
-den Kommissionsmitgliedern;
+###### Art. 38 Anträge
 
-c.
+<sup>1</sup> Ein Antrag ist der Präsidentin oder dem Präsidenten schriftlich und in der Regel vor der Beratung des betreffenden Beratungsgegenstandes einzureichen.
 
-den Ratsmitgliedern.
+<sup>1bis</sup> ...[^14]
 
-4 Die Ratsmitglieder erhalten in der Regel das Wort in der Reihenfolge ihrer Anmel-
+<sup>2</sup> Sie oder er prüft die Anträge bei der Einreichung auf ihre formale Rechtmässigkeit.
 
-dung.
-5 Die Berichterstatterinnen und Berichterstatter der Kommissionen sowie die Vertreterin oder der Vertreter des Bundesrates erhalten das Wort, sobald sie es verlangen.
-6 Die Ratsmitglieder erhalten ausserhalb der Reihenfolge das Wort, wenn sie einen
+<sup>3</sup> Ein Antrag wird von der zuständigen Kommission vorberaten, wenn der Rat es beschliesst.
 
-Ordnungsantrag stellen oder eine persönliche Erklärung abgeben wollen.
-Art. 36
+###### Art. 39 Ordnungsanträge
 
-Persönliche Erklärung
+<sup>1</sup> Der Rat behandelt einen Ordnungsantrag in der Regel sofort.
 
-Jedes Ratsmitglied kann eine kurze persönliche Erklärung abgeben; mit dieser darf
-es auf eine Äusserung antworten, die sich auf seine Person bezogen hat, oder seine
-eigenen Ausführungen richtig stellen.
-Art. 37
+<sup>2</sup> Er beschliesst ohne Diskussion über einen Rückkommensantrag, nachdem er eine kurze Begründung des Antrages und eines allfälligen Gegenantrages gehört hat.
 
-Eintreten und Detailberatung
+<sup>3</sup> Stimmt der Rat dem Rückkommensantrag zu, so wird der betreffende Artikel oder Abschnitt nochmals beraten.
 
-1 Der Rat kann auf die Eintretensdebatte verzichten, sofern keine Anträge auf Nicht-
+###### Art. 40 Schluss der Beratung
 
-eintreten gestellt sind.
-2 Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder
+Die Präsidentin oder der Präsident schliesst die Beratung, wenn das Wort nicht mehr verlangt wird.
 
-in seiner Gesamtheit zu beraten.
-Art. 38
+###### Art. 41 Textbereinigung
 
-Anträge
+<sup>1</sup> Ein Beratungsgegenstand, der durch die Anträge aus der Mitte des Rates stark verändert wurde, geht zur redaktionellen Bereinigung an die vorberatende Kommission, wenn der Rat es beschliesst.
 
-1 Ein Antrag ist der Präsidentin oder dem Präsidenten per E-Mail an das Ratssekreta-
+<sup>2</sup> Der bereinigte Text ist dem Rat zur gesamthaften Genehmigung vorzulegen.
 
-riat vor der Beratung des betreffenden Beratungsgegenstandes einzureichen.16
-1bis Die Präsidentin oder der Präsident kann für die Einreichung der Anträge eine
+## 5. Abschnitt: Abstimmungen
 
-Frist setzen.17
-2 Sie oder er prüft die Anträge bei der Einreichung auf ihre formale Rechtmässigkeit.
-3 Ein Antrag wird von der zuständigen Kommission vorberaten, wenn der Rat es
+###### Art. 42 Fragestellung
 
-beschliesst.
-Art. 39
+Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersicht über die vorhandenen Anträge und beantragt dem Rat die Fragestellung und die Reihenfolge der Abstimmungen nach den Artikeln 78 und 79 ParlG.
 
-Ordnungsanträge
+###### Art. 43 Stimmenthaltung und Begründung der Stimmabgabe
 
-1 Der Rat behandelt einen Ordnungsantrag in der Regel sofort.
+<sup>1</sup> Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
 
-16
+<sup>2</sup> Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung[^15] erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
 
-17
+###### Art. 44[^16] Stimmabgabe
 
-12
+<sup>1</sup> Jedes Ratsmitglied stimmt von seinem Pult aus mit dem elektronischen Abstimmungssystem.
 
-Fassung gemäss Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
-Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 1605; BBl 2020 4315).
+<sup>2</sup> Bei geheimer Beratung oder falls die elektronische Abstimmungsanlage defekt ist, erfolgt die Stimmabgabe durch Handerheben oder unter Namensaufruf.
 
-Geschäftsreglement des Ständerates
+###### Art. 44a[^17] Erfassung und Veröffentlichung der Abstimmungsdaten
 
-171.14
+<sup>1</sup> Das elektronische Abstimmungssystem zählt und speichert die abgegebenen Stimmen bei jeder Abstimmung.
 
-2 Er beschliesst ohne Diskussion über einen Rückkommensantrag, nachdem er eine
-kurze Begründung des Antrages und eines allfälligen Gegenantrages gehört hat.
-3 Stimmt der Rat dem Rückkommensantrag zu, so wird der betreffende Artikel oder
-Abschnitt nochmals beraten.
+<sup>2</sup> Das Stimmverhalten der Ratsmitglieder und das Ergebnis werden auf elektronischen Anzeigetafeln angezeigt.
 
-Art. 40
+<sup>3</sup> Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
 
-Schluss der Beratung
+<sup>4</sup>
 
-Die Präsidentin oder der Präsident schliesst die Beratung, wenn das Wort nicht mehr
-verlangt wird.
-Art. 41
+Das Ergebnis wird in Form einer Namensliste veröffentlicht:
 
-Textbereinigung
+- a. bei Gesamtabstimmungen;
+- b. bei Schlussabstimmungen;
+- c. bei Abstimmungen über Bestimmungen, für deren Annahme die Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^18] erforderlich ist;
+- d. wenn mindestens zehn Ratsmitglieder dies verlangen.
 
-1 Ein Beratungsgegenstand, der durch die Anträge aus der Mitte des Rates stark
+<sup>5</sup>
 
-verändert wurde, geht zur redaktionellen Bereinigung an die vorberatende Kommission, wenn der Rat es beschliesst.
-2 Der bereinigte Text ist dem Rat zur gesamthaften Genehmigung vorzulegen.
+Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
 
-5. Abschnitt: Abstimmungen
-Art. 42
+- a. Ja stimmt;
+- b. Nein stimmt;
+- c. sich der Stimme enthält;
+- d. an der Abstimmung nicht teilnimmt; oder
+- e. entschuldigt ist.
 
-Fragestellung
+<sup>6</sup> Als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für einen ganzen Sitzungstag aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60 ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall oder Krankheit abgemeldet hat.[^19]
 
-Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersicht
-über die vorhandenen Anträge und beantragt dem Rat die Fragestellung und die
-Reihenfolge der Abstimmungen nach den Artikeln 78 und 79 ParlG.
-Art. 43
+<sup>6bis</sup> Als teilweise entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für Teile des Sitzungstages aufgrund eines Auftrages eines parlamentarischen Organes abgemeldet hat.[^20]
 
-Stimmenthaltung und Begründung der Stimmabgabe
+<sup>7</sup> Das Büro kann auf Gesuch hin eine wissenschaftliche Auswertung der nicht veröffentlichten Abstimmungsergebnisse bewilligen.
 
-1 Kein Ratsmitglied ist zur Stimmabgabe verpflichtet.
-2 Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über
+###### Art. 45 Stimmabgabe durch Handerheben[^21]
 
-einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der
-Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung18
-erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
-Art. 4419
+<sup>1</sup> Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung offensichtlich ist.[^22]
 
-Stimmabgabe
+<sup>2</sup>
 
-1 Jedes Ratsmitglied stimmt in der Regel an seinem Platz im Ratssaal mit dem
+Die Stimmenzahlen und die Enthaltungen sind in jedem Fall zu ermitteln bei:
 
-elektronischen Abstimmungssystem ab.20
-2 Bei geheimer Beratung oder falls die elektronische Abstimmungsanlage defekt ist,
-erfolgt die Stimmabgabe durch Handerheben oder unter Namensaufruf.
+- a. Gesamtabstimmungen;
+- b. Schlussabstimmungen;
+- c. Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^23] erforderlich ist.
 
-18
-19
-20
+###### Art. 46[^24] Namensaufruf
 
-SR 101
-Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-Fassung gemäss Ziff. II des Beschlusses des S vom 2. Juni 2020 (Beratungen ausserhalb
-des Parlamentsgebäudes II), in Kraft seit 2. Juni 2020, bis der S wieder im Parlamentsgebäude tagt (AS 2020 2119; BBl 2020 4769).
+<sup>1</sup> Die Stimmabgabe findet in den Fällen nach Artikel 44 Absatz 2 unter Namensaufruf statt, wenn einem entsprechenden Ordnungsantrag mindestens zehn Ratsmitglieder zustimmen.
 
-13
+<sup>2</sup> Bei der Stimmabgabe unter Namensaufruf ruft die Ratssekretärin oder der Ratssekretär die Ratsmitglieder in der alphabetischen Reihenfolge ihrer Namen auf. Diese antworten auf die von der Präsidentin oder vom Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein» oder «Enthaltung».
 
-171.14
+<sup>3</sup> Es zählt nur die Stimme, die unmittelbar nach der Verlesung des einzelnen Namens abgegeben wird.
 
-Bundesversammlung
+<sup>4</sup> Nach jeder Antwort teilt die Ratssekretärin oder der Ratssekretär das Zwischenergebnis mit.
 
-Art. 44a21
+<sup>5</sup> Das Ergebnis wird in Form einer Namensliste veröffentlicht; ausgenommen sind geheime Beratungen.
 
-Erfassung und Veröffentlichung der Abstimmungsdaten
+# 4. Kapitel: Hausrecht
 
-1 Das
+###### Art. 47 Zutritt zum Ratssaal und zu seinen Vorzimmern
 
-elektronische Abstimmungssystem zählt und speichert die abgegebenen
-Stimmen bei jeder Abstimmung.
-2 Das Stimmverhalten der Ratsmitglieder und das Ergebnis werden auf elektroni-
+<sup>1</sup>
 
-schen Anzeigetafeln angezeigt.
-3 Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
-4 Das Ergebnis wird in Form einer Namensliste veröffentlicht:
+Zum Ratssaal und zu seinen Vorzimmern haben während der Sessionen Zutritt:
 
-a.
+- a. die Mitglieder der eidgenössischen Räte;
+- b. die Mitglieder des Bundesrates und die Bundeskanzlerin oder der Bundeskanzler;
+- c. das Mitglied des Bundesgerichts, das bei Beratungsgegenständen nach Artikel 162 Absatz 2 ParlG die eidgenössischen Gerichte vertritt;
+- d. die Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste, soweit es ihre Funktion erfordert;
+- e. die Mitarbeiterinnen und Mitarbeiter, die das Mitglied des Bundesrates, die Bundeskanzlerin oder den Bundeskanzler oder das Mitglied des Bundesgerichts begleiten, soweit es ihre Funktion erfordert;
+- f. die Fotografinnen und Fotografen sowie Kameraleute, die einen Ausweis der Parlamentsdienste tragen.
 
-bei Gesamtabstimmungen;
+<sup>2</sup> Zu den Vorzimmern haben während der Session zudem Zutritt die akkreditierten Medienschaffenden und Personen, die über eine Zutrittskarte gemäss Artikel 69 Absatz 2 ParlG verfügen.
 
-b.
+<sup>3</sup> Dem Publikum steht die Tribüne offen, den akkreditierten Medienschaffenden die Pressetribüne.
 
-bei Schlussabstimmungen;
+<sup>4</sup> Bei geheimen Beratungen (Art. 4 Abs. 2 und 3 ParlG) haben nur die Personen nach Absatz 1 Buchstaben a–d Zutritt zum Ratssaal und zu seinen Vorzimmern. Die Tribünen werden geräumt.
 
-c.
+<sup>5</sup> Die Präsidentin oder der Präsident kann weitere Vorschriften über den Zutritt zum Ratssaal und seinen Vorzimmern sowie zu den Tribünen erlassen; insbesondere kann sie oder er das Recht auf den Besuch der Tribüne bei grossem Andrang zeitlich beschränken.
 
-bei Abstimmungen über Bestimmungen, für deren Annahme die Mehrheit
-der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung22 erforderlich ist;
+<sup>6</sup> Sie oder er kann die Benützung der Räume ausserhalb der Sessionen regeln.
 
-d.
+###### Art. 48 Verhalten von Dritten im Ratssaal
 
-wenn mindestens zehn Ratsmitglieder dies verlangen.
+<sup>1</sup> Die Besucherinnen und Besucher auf den Tribünen wahren die Ruhe. Sie unterlassen insbesondere jede Äusserung des Beifalls oder der Missbilligung. Bild- und Tonaufnahmen sind nur mit Bewilligung der Parlamentsdienste gestattet.
 
-5 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
+<sup>2</sup> Die Präsidentin oder der Präsident weist nicht zutrittsberechtigte Personen aus dem Ratssaal.
 
-a.
+<sup>3</sup> Sie oder er verweist zutrittsberechtigte, nicht dem Rat angehörende Personen aus dem Ratssaal oder Besucherinnen und Besucher von der Tribüne, wenn sie sich trotz Mahnung weiterhin ungebührlich benehmen oder die Ruhe stören.
 
-Ja stimmt;
+<sup>4</sup> Die Präsidentin oder der Präsident unterbricht die Sitzung, wenn die Ordnung im Ratssaal oder auf den Tribünen nicht unverzüglich wiederhergestellt werden kann.
 
-b.
+# 5. Kapitel: Schlussbestimmungen
 
-Nein stimmt;
+###### Art. 49 Aufhebung bisherigen Rechts
 
-c.
+Das Geschäftsreglement des Ständerates vom 24. September 1986[^25] wird aufgehoben.
 
-sich der Stimme enthält;
+###### Art. 50 Inkrafttreten
 
-d.
+Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember 2003 in Kraft.
 
-an der Abstimmung nicht teilnimmt; oder
-
-e.
-
-entschuldigt ist.
-
-6 Als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für einen ganzen
-
-Sitzungstag aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60
-ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall oder
-Krankheit abgemeldet hat.23
-6bis Als teilweise entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für
-Teile des Sitzungstages aufgrund eines Auftrages eines parlamentarischen Organes
-abgemeldet hat.24
-7 Das Büro kann auf Gesuch hin eine wissenschaftliche Auswertung der nicht veröf-
-
-fentlichten Abstimmungsergebnisse bewilligen.
-
-21
-22
-23
-24
-
-14
-
-Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-SR 101
-Fassung gemäss Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
-Eingefügt durch Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
-
-Geschäftsreglement des Ständerates
-
-Art. 45
-
-171.14
-
-Stimmabgabe durch Handerheben25
-
-1 Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das
-
-Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung
-offensichtlich ist.26
-2 Die Stimmenzahlen und die Enthaltungen sind in jedem Fall zu ermitteln bei:
-
-a.
-
-Gesamtabstimmungen;
-
-b.
-
-Schlussabstimmungen;
-
-c.
-
-Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder
-gemäss Artikel 159 Absatz 3 der Bundesverfassung27 erforderlich ist.
-
-Art. 4628
-
-Namensaufruf
-
-1 Die Stimmabgabe findet in den Fällen nach Artikel 44 Absatz 2 unter Namens-
-
-aufruf statt, wenn einem entsprechenden Ordnungsantrag mindestens zehn Ratsmitglieder zustimmen.
-2 Bei der Stimmabgabe unter Namensaufruf ruft die Ratssekretärin oder der Rats-
-
-sekretär die Ratsmitglieder in der alphabetischen Reihenfolge ihrer Namen auf.
-Diese antworten auf die von der Präsidentin oder vom Präsidenten vorgelegte Abstimmungsfrage von ihrem Platz aus mit «Ja», «Nein» oder «Enthaltung».
-3 Es zählt nur die Stimme, die unmittelbar nach der Verlesung des einzelnen Namens
-abgegeben wird.
-4 Nach jeder Antwort teilt die Ratssekretärin oder der Ratssekretär das Zwischen-
-
-ergebnis mit.
-5 Das Ergebnis wird in Form einer Namensliste veröffentlicht; ausgenommen sind
-
-geheime Beratungen.
-
-4. Kapitel: Hausrecht
-Art. 47
-
-Zutritt zum Ratssaal und zu seinen Vorzimmern
-
-1 Zum Ratssaal und zu seinen Vorzimmern haben während der Sessionen Zutritt:
-
-25
-26
-27
-28
-
-a.
-
-die Mitglieder der eidgenössischen Räte;
-
-b.
-
-die Mitglieder des Bundesrates und die Bundeskanzlerin oder der Bundeskanzler;
-
-Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-SR 101
-Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-
-15
-
-171.14
-
-Bundesversammlung
-
-c.
-
-das Mitglied des Bundesgerichts, das bei Beratungsgegenständen nach Artikel 162 Absatz 2 ParlG die eidgenössischen Gerichte vertritt;
-
-d.
-
-die Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste, soweit es ihre
-Funktion erfordert;
-
-e.
-
-die Mitarbeiterinnen und Mitarbeiter, die das Mitglied des Bundesrates, die
-Bundeskanzlerin oder den Bundeskanzler oder das Mitglied des Bundesgerichts begleiten, soweit es ihre Funktion erfordert;
-
-f.
-
-die Fotografinnen und Fotografen sowie Kameraleute, die einen Ausweis der
-Parlamentsdienste tragen.
-
-2 Zu den Vorzimmern haben während der Session zudem Zutritt die akkreditierten
-Medienschaffenden und Personen, die über eine Zutrittskarte gemäss Artikel 69
-Absatz 2 ParlG verfügen.
-3 Dem Publikum steht die Tribüne offen, den akkreditierten Medienschaffenden die
-Pressetribüne.
-4 Bei geheimen Beratungen (Art. 4 Abs. 2 und 3 ParlG) haben nur die Personen nach
-
-Absatz 1 Buchstaben a–d Zutritt zum Ratssaal und zu seinen Vorzimmern. Die
-Tribünen werden geräumt.
-5 Die Präsidentin oder der Präsident kann weitere Vorschriften über den Zutritt zum
-
-Ratssaal und seinen Vorzimmern sowie zu den Tribünen erlassen; insbesondere
-kann sie oder er das Recht auf den Besuch der Tribüne bei grossem Andrang zeitlich
-beschränken.
-6 Sie oder er kann die Benützung der Räume ausserhalb der Sessionen regeln.
-
-Art. 48
-
-Verhalten von Dritten im Ratssaal
-
-1 Die Besucherinnen und Besucher auf den Tribünen wahren die Ruhe. Sie unterlas-
-
-sen insbesondere jede Äusserung des Beifalls oder der Missbilligung. Bild- und
-Tonaufnahmen sind nur mit Bewilligung der Parlamentsdienste gestattet.
-2 Die Präsidentin oder der Präsident weist nicht zutrittsberechtigte Personen aus dem
-
-Ratssaal.
-3 Sie oder er verweist zutrittsberechtigte, nicht dem Rat angehörende Personen aus
-
-dem Ratssaal oder Besucherinnen und Besucher von der Tribüne, wenn sie sich trotz
-Mahnung weiterhin ungebührlich benehmen oder die Ruhe stören.
-4 Die Präsidentin oder der Präsident unterbricht die Sitzung, wenn die Ordnung im
-Ratssaal oder auf den Tribünen nicht unverzüglich wiederhergestellt werden kann.
-
-16
-
-Geschäftsreglement des Ständerates
-
-171.14
-
-5. Kapitel: Schlussbestimmungen
-Art. 49
-
-Aufhebung bisherigen Rechts
-
-Das Geschäftsreglement des Ständerates vom 24. September 198629 wird aufgehoben.
-Art. 50
-
-Inkrafttreten
-
-Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember
-2003 in Kraft.
-
-29
-
-[AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
-2000 1 und 241]
-
-17
-
-171.14
-
-18
-
-Bundesversammlung
+[^1]: SR 171.10
+[^2]: BBl 2003 3508
+[^3]: Aufgehoben durch Ziff. I des Beschlusses vom 20. März 2008, mit Wirkung seit 1. April 2008 (AS 2008 1215; BBl 2008 1861 1863).
+[^4]: Fassung gemäss Ziff. I des Beschlusses vom 20. März 2008, in Kraft seit 1. April 2008 (AS 2008 1215; BBl 2008 1861 1863).
+[^5]: Aufgehoben durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), mit Wirkung seit 5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+[^6]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^7]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^8]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^9]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^10]: Fassung gemäss Ziff. I des Beschlusses vom 21. Juni 2013 (Verbesserungen der Organisation und der Verfahren des Parlamentes), in Kraft seit 25. Nov. 2013 (AS 2013 3695; BBl 2011 6793 6829).
+[^11]: Eingefügt durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), in Kraft seit 5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+[^12]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^13]: SR 101
+[^14]: Eingefügt durch Ziff. I des Beschlusses des S vom 4. Mai 2020 (Beratungen ausserhalb des Parlamentsgebäudes), in Kraft seit 4. Mai 2020, bis der S wieder im Parlamentsgebäude tagt (7. Sept. 2020) (AS 2020 1605; BBl 2020 4315).
+[^15]: SR 101
+[^16]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^17]: Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^18]: SR 101
+[^19]: Fassung gemäss Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
+[^20]: Eingefügt durch Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
+[^21]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^22]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^23]: SR 101
+[^24]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^25]: [AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 und 241]
