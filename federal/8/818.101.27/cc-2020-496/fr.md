@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2020-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200820-fr-pdf-a.pdf"
+version: "2020-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200907/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200907-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures destinées à lutter contre le coronavirus
 de voyageurs
 (Ordonnance COVID-19 mesures dans le domaine
 du transport international de voyageurs)
-du 2 juillet 2020 (Etat le 20 août 2020)
+du 2 juillet 2020 (Etat le 7 septembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 3, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -179,23 +179,23 @@ Arménie
 Aruba
 Bahamas
 Bahreïn
-Belgique
 Belize
 Bolivie
 Bosnie et Herzégovine
 Brésil
-Cap-Vert
+Cabo Verde
 Chili
 Colombie
 Costa Rica
-El Salvador
+Croatie
+Émirats arabes unis
 Équateur
 Espagne (à l’exception des Îles Canaries)
-Eswatini (Swaziland)
 États-Unis (y compris Porto Rico et les Îles Vierges des États-Unis)
 Gibraltar
 Guam
 Guatemala
+Guyane
 Inde
 Honduras
 Îles Féroé
@@ -203,8 +203,8 @@ Honduras
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 18 août 2020, en vigueur depuis le
-20 août 2020 (RO 2020 3587).
+Nouvelle teneur selon le ch. I de l’O du DFI du 4 sept. 2020, en vigueur depuis le
+7 sept. 2020 (RO 2020 3645).
 
 O COVID-19 mesures dans le domaine
 du transport international de voyageurs
@@ -214,28 +214,30 @@ du transport international de voyageurs
 Îles Turques-et-Caïques
 Irak
 Israël
-Kazakhstan
-Kirghizistan
 Kosovo
 Koweït
-Luxembourg
+Liban
+Libye
 Macédoine du Nord
 Maldives
 Malte
-Mexique
-Moldova
+Moldavie
 Monaco
 Monténégro
 Namibie
-Oman
 Panama
+Paraguay
 Pérou
+Polynésie française
 Qatar
 République dominicaine
 Roumanie
+Saint-Marin
 Sint Maarten
 Suriname
 Territoire palestinien occupé
+Trinité-et-Tobago
+Ukraine
 
 5
 

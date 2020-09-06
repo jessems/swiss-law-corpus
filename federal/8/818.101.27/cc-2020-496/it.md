@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200820/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200820-it-pdf-a.pdf"
+version: "2020-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200907/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200907-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 2020 (Stato 20 agosto 2020)
+del 2 luglio 2020 (Stato 7 settembre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -176,7 +176,6 @@ Armenia
 Aruba
 Bahamas
 Bahrein
-Belgio
 Belize
 Bolivia
 Bosnia e Erzegovina
@@ -185,12 +184,13 @@ Capo Verde
 Cile
 Colombia
 Costa Rica
+Croazia
 Ecuador
-El Salvador
-Eswatini (Swasiland)
+Emirati arabi uniti
 Guatemala
 Gibilterra
 Guam
+Guyana
 Honduras
 India
 Iraq
@@ -201,39 +201,41 @@ Israele
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFI del 18 ago. 2020, in vigore dal 20 ago. 2020
-(RU 2020 3587).
+Nuovo testo giusta il n. I dell’O del DFI del 4 set. 2020, in vigore dal 7 set. 2020
+(RU 2020 3645).
 
 Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori
 
 818.101.27
 
-Kazakstan
-Kirghizistan
 Kosovo
 Kuwait
-Lussemburgo
+Libano
+Libia
 Macedonia del Nord
 Maldive
 Malta
-Messico
 Moldova
 Monaco
 Montenegro
 Namibia
-Oman
 Panama
+Paraguay
 Perù
+Polinesia Francese
 Qatar
 Repubblica Dominicana
 Romania
+San Marino
 Sint Maarten
 Spagna (ad eccezione delle Isole Canarie)
-Stati Uniti (incluso Puerto Rico e Isole Vergini americane)
+Stati Uniti (incluso Portorico e Isole Vergini americane)
 Sudafrica
 Suriname
 Territorio palestinese occupato
+Trinidad e Tobago
+Ucraina
 
 5
 
