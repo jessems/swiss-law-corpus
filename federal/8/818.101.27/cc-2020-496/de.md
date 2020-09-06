@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200820/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200820-de-pdf-a.pdf"
+version: "2020-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200907/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200907-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen
 Personenverkehrs)
-vom 2. Juli 2020 (Stand am 20. August 2020)
+vom 2. Juli 2020 (Stand am 7. September 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 3 des Epidemiengesetzes vom 28. September 20121
@@ -187,7 +187,6 @@ Armenien
 Aruba
 Bahamas
 Bahrain
-Belgien
 Belize
 Besetztes Palästinensisches Gebiet
 Bolivien
@@ -197,54 +196,56 @@ Chile
 Costa Rica
 Dominikanische Republik
 Ecuador
-El Salvador
-Eswatini (Swasiland)
 Färöer
+Französisch Polynesien
 Gibraltar
 Guam
 Guatemala
+Guyana
 Honduras
 Indien
 Irak
 Israel
-
+Kap Verde
+Katar
 5
 
 4
 
-Fassung gemäss Ziff. I der V des EDI vom 18. Aug. 2020, in Kraft seit 20. Aug. 2020
-(AS 2020 3587).
+Fassung gemäss Ziff. I der V des EDI vom 4. Sept. 2020, in Kraft seit 7. Sept. 2020
+(AS 2020 3645).
 
 Covid-19-Verordnung
 Massnahmen im Bereich des internationalen Personenverkehrs
 
 818.101.27
 
-Kap Verde
-Kasachstan
-Katar
-Kirgisistan
 Kolumbien
 Kosovo
+Kroatien
 Kuwait
-Luxemburg
+Libanon
+Libyen
 Malediven
 Malta
-Mexiko
 Moldau
 Monaco
 Montenegro
 Namibia
 Nordmazedonien
-Oman
 Panama
+Paraguay
 Peru
 Rumänien
+San Marino
 Sint Maarten
 Spanien (mit Ausnahme der Kanarischen Inseln)
 Südafrika
 Suriname
+Trinidad und Tobago
 Turks- und Caicos-Inseln
+Ukraine
+Vereinigte Arabische Emirate
 Vereinigte Staaten von Amerika
 (inklusive Puerto Rico und Amerikanische Jungferninseln)
 
