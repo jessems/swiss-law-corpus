@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Verordnung des BLW vom 29. November 2019 über phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden Gartenbau (VpM-BLW)"
 short: "VpM-BLW"
 lang: "de"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200815-de-pdf-a.pdf"
+version: "2020-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200908/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200908-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW
 über phytosanitäre Massnahmen für die Landwirtschaft
 und den produzierenden Gartenbau
 (VpM-BLW)
-vom 29. November 2019 (Stand am 15. August 2020)
+vom 29. November 2019 (Stand am 8. September 2020)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 3 Buchstabe b, 22, 23, 31 Absatz 1, 32 und 36 der
@@ -110,15 +110,25 @@ Soweit die Anhänge 2–4 nichts anderes bestimmen, entsprechen sich die nachste
 Verordnung wie folgt:
 Europäische Union
 
+Schweiz
+
 a. Deutsche Ausdrücke
-Europäische Gemeinschaft / Gemeinschaft
+Europäische Gemeinschaft / Gemein- Schweiz
+schaft
 Europäische Union / Union
-Europäische Kommission / Kommission
+Schweiz
+Europäische Kommission / Kommis- Eidgenössischer Pflanzenschutzdienst
+sion
+(EPSD)
 Mitgliedstaaten
-Einfuhr in das Gebiet der Union /
-Gemeinschaft
+Kantone
+Einfuhr in das Gebiet der Union / Ge- Einfuhr aus einem Drittstaat in die
+meinschaft
+Schweiz
 Befallszone
+Befallsherd
 Ausrottung
+Tilgung
 b. Französische Ausdrücke
 Union européenne / Union
 Commission européenne / Commission
@@ -126,17 +136,6 @@ Commission européenne / Commission
 Importation dans l’Union / la Communauté
 Zone contaminée
 
-Schweiz
-
-Schweiz
-Schweiz
-Eidgenössischer Pflanzenschutzdienst
-(EPSD)
-Kantone
-Einfuhr aus einem Drittstaat in die
-Schweiz
-Befallsherd
-Tilgung
 Suisse
 Service phytosanitaire fédéral (SPF)
 Cantons
@@ -261,18 +260,17 @@ Art. 104 Abs. 2 Bst. a PGesV
 Art. 23 PGesV
 Art. 7 Abs. 1 PGesV
 
-Durchführungsverordnung (EU)
 PGesV-WBF-UVEK
+Durchführungsverordnung (EU)
 2019/2072 der Kommission vom
-28. November 2019 zur Festlegung
-einheitlicher Bedingungen für die
-Durchführung der Verordnung (EU)
-2016/2031 des Europäischen Parlaments
-und des Rates in Bezug auf Maßnahmen
-zum Schutz vor Pflanzenschädlingen und
-zur Aufhebung der Verordnung (EG)
-Nr. 690/2008 der Kommission sowie zur
-Änderung der Durchführungs8
+28. November 2019 zur Festlegung einheitlicher Bedingungen für die Durchführung der Verordnung (EU) 2016/2031 des
+Europäischen Parlaments und des Rates in
+Bezug auf Maßnahmen zum Schutz vor
+Pflanzenschädlingen und zur Aufhebung
+der Verordnung (EG) Nr. 690/2008 der
+Kommission sowie zur Änderung der
+Durchführungsverordnung (EU)
+8
 
 SR 0.916.20
 
@@ -286,9 +284,8 @@ Europäische Union
 
 Schweiz
 
-verordnung (EU) 2018/2019 der
-Kommission, ABl. L 319 vom
-10.12.2019, S. 1.
+2018/2019 der Kommission, ABl. L 319
+vom 10.12.2019, S. 1.
 Anh. II
 Anh. IV
 Anh. V
@@ -489,8 +486,7 @@ Bereinigt gemäss Ziff. I der V des BLW vom 26. Mai 2020 (AS 2020 1831) und Ziff
 Abs. 1 der V des BLW vom 10. Juli 2020, in Kraft seit 15. Aug. 2020 (AS 2020 3371).
 SR 916.201
 Entscheidung der Kommission 2004/200/EG vom 27. Februar 2004 mit Massnahmen
-zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung des Pepino
-Mosaic Virus, Fassung gemäss ABl. L 64 vom 2.3.2004, S. 43.
+zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung des Pepino Mosaic Virus, Fassung gemäss ABl. L 64 vom 2.3.2004, S. 43.
 Durchführungsbeschluss 2012/270/EU der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung
 von Epitrix cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.)
 und Epitrix tuberis (Gentner), ABl. L 132 vom 23.5.2012, S. 18; zuletzt geändert durch
@@ -671,17 +667,17 @@ gelten die Artikel 1–7 und 9 des Durchführungsbeschlusses (EU) 2019/173921.
 Durchführungsbeschluss (EU) 2019/1739 der Kommission vom 16. Oktober 2019 zur
 Festlegung von Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Rose-rosette-virus, Fassung gemäss ABl. L 265 vom 18.10.2019, S. 12.
 
+916.202.1
+
 Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
-916.202.1
-
-Anhang 4
+Anhang 422
 (Art. 4)
 
 Besondere Massnahmen gegen die Einschleppung
 und Ausbreitung von Schadorganismen nach Anhang 1
-PGesV-WBF-UVEK22 bei erhöhtem phytosanitärem Risiko
+PGesV-WBF-UVEK23 bei erhöhtem phytosanitärem Risiko
 1
 1.1
 
@@ -689,7 +685,7 @@ Thrips palmi Karny mit Ursprung in Thailand
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Thrips palmi Karny gilt
-für die Einfuhr von Schnittblumen von Orchidaceae mit Ursprung in Thailand Artikel 1 der Entscheidung 98/109/EG23 und der darin genannte Anhang.
+für die Einfuhr von Schnittblumen von Orchidaceae mit Ursprung in Thailand Artikel 1 der Entscheidung 98/109/EG24 und der darin genannte Anhang.
 
 1.2
 
@@ -707,7 +703,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 Zum Schutz gegen die Einschleppung und Ausbreitung von Xylella fastidiosa (Wells
 et al.) gelten die Artikel 1, 2, 3 Absätze 1 und 2, 3a Absätze 1–3, 4 Absätze 1–3
 und 5–7, die Artikel 5–7, 9 Absätze 1–8 und Absatz 9 Unterabsatz 2 und die Artikel
-9a–18 des Durchführungsbeschlusses (EU) 2015/78924 sowie die Anhänge I–III.
+9a–18 des Durchführungsbeschlusses (EU) 2015/78925 sowie die Anhänge I–III.
 
 2.2
 
@@ -720,9 +716,12 @@ EPSD zu beachten.
 
 22
 23
-
 24
 
+25
+
+Bereinigt gemäss Ziff. I der V des BLW vom 2. Sept. 2020, in Kraft seit 8. Sept. 2020
+(AS 2020 3643).
 SR 916.201
 Entscheidung der Kommission 98/109/EG vom 2. Februar 1998 zur Ermächtigung der
 Mitgliedstaaten, vorübergehend Sofortmassnahmen gegen die Verbreitung von Thrips
@@ -913,7 +912,7 @@ Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Phyllosticta citricarpa
 (McAlpine) Van der Aa gelten die Artikel 1–10, 11 Absatz 1, 12–13 und 15–17 des
-Durchführungsbeschlusses (EU) 2016/71525.
+Durchführungsbeschlusses (EU) 2016/71526.
 
 3.2
 
@@ -940,6 +939,11 @@ wenn eine solche Verbringung vom EPSD bewilligt wird.
 In der Schweiz ist die in den Artikeln 13–15 des Durchführungsbeschlusses
 (EU) 2016/715 genannte zuständige amtliche Stelle der EPSD.
 
+3.2.5
+
+Die Einfuhr von frischen Früchten von Citrus limon (L.) N. Burm.f. (Zolltarifnummer27 ex 0805.5000) und Citrus sinensis (L.) Osbeck (Zolltarifnummer ex 0805.1000) mit Ursprung Argentinien ist bis zum 30. April 2021
+verboten.
+
 4
 4.1
 
@@ -947,24 +951,16 @@ Spodoptera frugiperda (Smith)
 Massnahmen gegen die Einschleppung und Ausbreitung
 
 Zum Schutz gegen die Einschleppung und Ausbreitung von Spodoptera frugiperda
-(Smith) gelten die Artikel 1–5, 6 Absätze 1 und 2 sowie Artikel 8 des Durchführungsbeschlusses (EU) 2018/63826.
-
-4.2
-
-Besondere Bestimmungen
-
-4.2.1
-
-In der Schweiz ist die in den Artikeln 2 Absätze 1–3 und 6 Absatz 2 des
-Durchführungsbeschlusses (EU) 2018/638 genannte zuständige amtliche
-Stelle der jeweils zuständige kantonale Pflanzenschutzdienst. Ausgenommen
-
-25
+(Smith) gelten die Artikel 1–5, 6 Absätze 1 und 2 sowie Artikel 8 des Durchführungsbeschlusses (EU) 2018/63828.
 
 26
 
+27
+28
+
 Durchführungsbeschluss (EU) 2016/715 der Kommission vom 11. Mai 2016 über Massnahmen hinsichtlich bestimmter Früchte mit Ursprung in bestimmten Drittländern zum
 Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Phyllosticta citricarpa (McAlpine) Van der Aa, ABl. L 125 vom 13.5.2016, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/449, ABl. L 77 vom 20.3.2019, S. 76.
+SR 632.10 Anhang
 Durchführungsbeschluss (EU) 2018/638 der Kommission vom 23. April 2018 über
 Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung des Schadorganismus Spodoptera frugiperda (Smith), ABl. L 105 vom 25.4.2018,
 S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1598, ABl. L 248 vom
@@ -976,8 +972,18 @@ S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2019/1598, ABl. L 24
 
 Landwirtschaftliche Produktion
 
+4.2
+
+Besondere Bestimmungen
+
+4.2.1
+
+In der Schweiz ist die in den Artikeln 2 Absätze 1–3 und 6 Absatz 2 des
+Durchführungsbeschlusses (EU) 2018/638 genannte zuständige amtliche
+Stelle der jeweils zuständige kantonale Pflanzenschutzdienst. Ausgenommen
 sind die Erhebungen auf zugelassenen Betrieben im Sinne von Artikel 76
 PGesV; diese werden vom EPSD sichergestellt.
+
 4.2.2
 
 In den Artikeln 3 und 5 des Durchführungsbeschlusses (EU) 2018/638 ist
@@ -1000,7 +1006,7 @@ im vorangegangenen Kalenderjahr durchgeführten Erhebungen mit.
 Aromia bungii (Faldermann)
 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von Aromia bungii (Faldermann) gelten die Artikel 1–13 des Durchführungsbeschlusses (EU) 2018/150327.
+Zum Schutz gegen die Einschleppung und Ausbreitung von Aromia bungii (Faldermann) gelten die Artikel 1–13 des Durchführungsbeschlusses (EU) 2018/150329.
 
 5.2
 
@@ -1024,9 +1030,9 @@ innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2018/1503 erfüllen, d
 5.2.4
 
 Spezifiziertes Holz und spezifiziertes Verpackungsholz, das in der EU die
-Anforderungen an die Verbringung innerhalb der EU gemäss dem Durchführungsbeschluss (EU) 2018/1503 erfüllen, dürfen auch in die Schweiz eingeführt werden.
+Anforderungen an die Verbringung innerhalb der EU gemäss dem Durchfüh-
 
-27
+29
 
 18
 
@@ -1037,9 +1043,10 @@ S. 9.
 Phytosanitäre Massnahmen für die Landwirtschaft und den produzierenden
 Gartenbau. V des BLW
 
-5.2.5
-
 916.202.1
+
+rungsbeschluss (EU) 2018/1503 erfüllen, dürfen auch in die Schweiz eingeführt werden.
+5.2.5
 
 Anstelle der Frist nach Artikel 10 Absatz 1 des Durchführungsbeschlusses
 (EU) 2018/1503 gilt die vom EPSD festgelegte Frist. Dieser gibt die Frist
@@ -1051,7 +1058,7 @@ den Kantonen in geeigneter Form bekannt.
 
 Landwirtschaftliche Produktion
 
-Anhang 528
+Anhang 530
 (Art. 5)
 
 Waren aus bestimmten Drittländern,
@@ -1067,7 +1074,7 @@ Zum Anpflanzen bestimmte Pflanzen mit Ausnahme von Samen, In-vitroMaterial und a
 zum Anpflanzen bestimmten Gehölzen, die zu folgenden Gattungen oder
 Arten gehören:
 
-Zolltarifnummer29
+Zolltarifnummer31
 
 Bezeichnung der Gattung oder Art
 
@@ -1123,8 +1130,8 @@ ex 0602
 ex 0602
 ex 0602
 ex 0602
-28
-29
+30
+31
 
 20
 

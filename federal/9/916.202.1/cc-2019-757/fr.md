@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Ordonnance de l'OFAG du 29 novembre 2019 sur les mesures phytosanitaires pour l'agriculture et l'horticulture productrice (OMP-OFAG)"
 short: "OMP-OFAG"
 lang: "fr"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200815-fr-pdf-a.pdf"
+version: "2020-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200908/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200908-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG
 sur les mesures phytosanitaires pour l’agriculture et
 l’horticulture productrice
 (OMP-OFAG)
-du 29 novembre 2019 (Etat le 15 août 2020)
+du 29 novembre 2019 (Etat le 8 septembre 2020)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 3, let. b, 22, 23, 31, al. 1, 32 et 36 de l’ordonnance du 31 octobre 2018
@@ -710,18 +710,18 @@ O de l’OFAG
 
 916.202.1
 
-Annexe 4
+Annexe 422
 (art. 4)
 
 Mesures particulières contre l’introduction et la propagation
-d’organismes nuisibles visés à l’annexe 1 OSaVé-DEFRDETEC22 en cas de risque phytosanitaire accru
+d’organismes nuisibles visés à l’annexe 1 OSaVé-DEFRDETEC23 en cas de risque phytosanitaire accru
 1
 1.1
 
 Thrips palmi Karny originaire de Thaïlande
 Mesures contre l’introduction et la propagation
 
-L’art. 1 de la décision 98/109/CE23 et l’annexe qui y est mentionnée s’appliquent à
+L’art. 1 de la décision 98/109/CE24 et l’annexe qui y est mentionnée s’appliquent à
 l’importation de fleurs coupées d’Orchidaceae en provenance de Thaïlande, afin de
 prévenir l’introduction et la propagation de Thrips palmi Karny.
 
@@ -739,7 +739,7 @@ Xylella fastidiosa (Wells et al.)
 Mesures contre l’introduction et la propagation
 
 Les art. 1, 2, 3, al. 1 et 2, 3bis, al. 1 à 3, 4, al. 1 à 3 et 5 à 7, art. 5 à 7, 9, al. 1 à 8 et 9,
-2e sous-al., et 9bis à 18 de la décision d’exécution (UE) 2015/78924 et les annexes I à
+2e sous-al., et 9bis à 18 de la décision d’exécution (UE) 2015/78925 et les annexes I à
 III qui y sont mentionnées s’appliquent afin de prévenir l’introduction et la propagation de Xylella fastidiosa (Wells et al.).
 
 2.2
@@ -750,17 +750,14 @@ Au lieu des lignes directrices techniques visées aux art. 3, al. 1, et 6, al. 7
 de la décision d’exécution (UE) 2015/789, les cantons tiennent compte de la
 directive correspondante du SPF pour la réalisation des enquêtes.
 
-2.2.2
-
 22
 23
-
 24
 
-Les tests supplémentaires visés à l’art. 3, al. 2, de la décision d’exécution
-(UE) 2015/789 en cas de résultats positifs sont réalisés sous la supervision
-du SPF.
+25
 
+Mise à jour par le ch. I de l’O de l’OFAG du 2 sept. 2020, en vigueur depuis le
+8 sept. 2020 (RO 2020 3643).
 RS 916.201
 Décision 98/109/CE de la Commission du 2 février 1998 autorisant les États membres à
 prendre provisoirement des mesures d’urgence contre la propagation de Thrips palmi
@@ -775,6 +772,12 @@ d’exécution (UE) 2018/1511, JO L 255 du 11.10.18, p. 16.
 916.202.1
 
 Production agricole
+
+2.2.2
+
+Les tests supplémentaires visés à l’art. 3, al. 2, de la décision d’exécution
+(UE) 2015/789 en cas de résultats positifs sont réalisés sous la supervision
+du SPF.
 
 2.2.3
 
@@ -832,18 +835,20 @@ Sont considérés comme plantes hôtes des sous-espèces de Xylella fastidiosa
 a. Plantes hôtes de Xylella fastidiosa subsp. fastidiosa:
 Cistus mospeliensis L.
 Erysimum
-Juglans regia L.
-Streptocarpus
-Vitis vinifera L.
-b. Plantes hôtes de Xylella fastidiosa subsp. multiplex:
 
 14
 
 Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
 O de l’OFAG
 
+b.
+
 916.202.1
 
+Juglans regia L.
+Streptocarpus
+Vitis vinifera L.
+Plantes hôtes de Xylella fastidiosa subsp. multiplex:
 Acacia dealbata Link
 Acacia saligna (Labill.) Wendl
 Acer pseudoplatanus L.
@@ -886,22 +891,21 @@ Pelargonium graveolens L’Hér
 Phagnalon saxatile (L.) Cass.
 Prunus armeniaca L.
 Prunus cerasifera Ehrh.
-Prunus domestica L.
-Prunus cerasus L.
-Quercus suber L.
-Rhamnus alaternus L.
-Rosa canina L.
 15
 
 916.202.1
 
 c.
 
-3
-3.1
+16
 
 Production agricole
 
+Prunus domestica L.
+Prunus cerasus L.
+Quercus suber L.
+Rhamnus alaternus L.
+Rosa canina L.
 Spartium junceum L.
 Ulex europaeus L.
 Veronica elliptica L.
@@ -936,26 +940,19 @@ Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
+
+3
+3.1
+
+916.202.1
+
 Phyllosticta citricarpa (McAlpine) Van der Aa
 Mesures contre l’introduction et la propagation
 
 Les art. 1 à 10, 11, al. 1, 12, 13 et 15 à 17 de la décision d’exécution (UE)
-2016/71525 s’appliquent afin de prévenir l’introduction et la propagation de Phyllosticta citricarpa (McAlpine) Van der Aa.
-
-25
-
-16
-
-Décision d’exécution (UE) 2016/715 de la Commission du 11 mai 2016 établissant des
-mesures à l’égard de certains fruits originaires de certains pays tiers visant à éviter
-l’introduction et la propagation dans l’Union de l’organisme nuisible Phyllosticta
-citricarpa (McAlpine) Van der Aa, JO L 125 du 13.5.2016, p. 16; modifiée en dernier
-lieu par la décision d’exécution (UE) 2019/449, JO L 77 du 20.3.2019, p. 76.
-
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
-
-916.202.1
+2016/71526 s’appliquent afin de prévenir l’introduction et la propagation de Phyllosticta citricarpa (McAlpine) Van der Aa.
 
 3.2
 
@@ -981,14 +978,43 @@ Les fruits spécifiés ne peuvent être réexportés dans l’UE qu’avec l’a
 En Suisse, le service officiel compétent visé aux art. 13 à 15 de la décision
 d’exécution (UE) 2016/715 est le SPF.
 
+3.2.5
+
+L’importation des fruits frais appartenant à l’espèce Citrus limon (L.)
+N. Burm.f. (numéro du tarif douanier27 ex 0805.5000) ou à l’espèce Citrus
+sinensis (L.) Osbeck (numéro du tarif douanier ex 0805.1000), en provenance d’Argentine, est interdite jusqu’au 30 avril 2021.
+
 4
 4.1
 
 Spodoptera frugiperda (Smith)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63826
+Les art. 1 à 5, 6, al. 1 et 2, et 8 de la décision d’exécution (UE) 2018/63828
 s’appliquent afin de prévenir l’introduction et la propagation de Spodoptera frugiperda (Smith).
+
+26
+
+27
+28
+
+Décision d’exécution (UE) 2016/715 de la Commission du 11 mai 2016 établissant des
+mesures à l’égard de certains fruits originaires de certains pays tiers visant à éviter
+l’introduction et la propagation dans l’Union de l’organisme nuisible Phyllosticta
+citricarpa (McAlpine) Van der Aa, JO L 125 du 13.5.2016, p. 16; modifiée en dernier
+lieu par la décision d’exécution (UE) 2019/449, JO L 77 du 20.3.2019, p. 76.
+RS 632.10 Annexe
+Décision d’exécution (UE) 2018/638 de la Commission du 23 avril 2018 établissant des
+mesures d’urgence destinées à éviter l’introduction et la propagation de l’organisme
+nuisible Spodoptera frugiperda (Smith) dans l’Union, JO L 105 du 25.4.2018, p. 31;
+modifiée en dernier lieu par la décision d’exécution (UE) 2019/1598, JO L 248 du
+26.9.2019, p. 86.
+
+17
+
+916.202.1
+
+Production agricole
 
 4.2
 
@@ -1018,27 +1044,13 @@ OSaVé, l’organisme officiel responsable est le SPF.
 Les cantons communiquent au SPF, au plus tard le 31 mars de chaque année,
 les résultats des enquêtes effectuées au cours de l’année civile précédente.
 
-26
-
-Décision d’exécution (UE) 2018/638 de la Commission du 23 avril 2018 établissant des
-mesures d’urgence destinées à éviter l’introduction et la propagation de l’organisme
-nuisible Spodoptera frugiperda (Smith) dans l’Union, JO L 105 du 25.4.2018, p. 31;
-modifiée en dernier lieu par la décision d’exécution (UE) 2019/1598, JO L 248 du
-26.9.2019, p. 86.
-
-17
-
-916.202.1
-
 5
 5.1
-
-Production agricole
 
 Aromia bungii (Faldermann)
 Mesures contre l’introduction et la propagation
 
-Les art. 1 à 13 de la décision d’exécution (UE) 2018/150327 s’appliquent afin de
+Les art. 1 à 13 de la décision d’exécution (UE) 2018/150329 s’appliquent afin de
 prévenir l’introduction et la propagation d’Aromia bungii (Faldermann).
 
 5.2
@@ -1069,12 +1081,7 @@ Le bois spécifié et le bois d’emballage spécifié qui remplissent les exige
 concernant le transport à l’intérieur de l’UE conformément à la décision
 d’exécution (UE) 2018/1503 peuvent également être importés en Suisse.
 
-5.2.5
-
-Le délai fixé par le SPF s’applique en lieu et place du délai figurant à
-l’art. 10, par. 1, de la décision d’exécution (UE) 2018/1503. Le SPF communique ce délai aux cantons sous une forme appropriée.
-
-27
+29
 
 18
 
@@ -1083,12 +1090,23 @@ des mesures destinées à prévenir l’introduction dans l’Union et la propag
 l’intérieur de celle-ci d’Aromia bungii (Faltermann), version du JO L 254 du 10.10.2018,
 p. 9.
 
-916.202.1
-
 Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
 O de l’OFAG
 
-Annexe 528
+5.2.5
+
+916.202.1
+
+Le délai fixé par le SPF s’applique en lieu et place du délai figurant à
+l’art. 10, par. 1, de la décision d’exécution (UE) 2018/1503. Le SPF communique ce délai aux cantons sous une forme appropriée.
+
+19
+
+916.202.1
+
+Production agricole
+
+Annexe 530
 (art. 5)
 
 Marchandises en provenance de certains pays tiers pour
@@ -1105,7 +1123,7 @@ Végétaux destinés à la plantation, autres que les semences, matériel in vit
 et plantes ligneuses destinées à la plantation dont la croissance est inhibée
 naturellement ou artificiellement, appartenant aux genres ou espèces suivants:
 
-N° du tarif des douanes29 Désignation du genre ou de l’espèce
+N° du tarif des douanes31 Désignation du genre ou de l’espèce
 
 Pays
 d’origine
@@ -1160,22 +1178,27 @@ ex 0602
 ex 0602
 ex 0602
 ex 0602
-28
-29
+
+30
+31
+
+20
 
 Introduite par le ch. II al. 2 de l’O de l’OFAG du 10 juil. 2020, en vigueur depuis le
 15 août 2020 (RO 2020 3371).
 RS 632.10 Annexe
 
-19
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
 
 916.202.1
-
-Production agricole
 
 N° du tarif des douanes
 
 Désignation du genre ou de l’espèce
+
+Pays
+d’origine
 
 ex 0602
 ex 0602
@@ -1244,15 +1267,12 @@ ex 0709.9999
 
 Momordica L.
 
-20
+21
 
-Pays
-d’origine
-
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
-
+916.202.1
 1.4
+
+Production agricole
 
 Bois d’Ulmus L. appartenant au genre ou à l’espèce ci-dessous et originaire
 de pays tiers ou de zones de pays tiers où la présence de Saperda tridentata
@@ -1280,7 +1300,7 @@ Désignation de la marchandise
 
 1.
 
-916.202.1
+22
 
 N° du tarif des
 douanes
@@ -1322,25 +1342,23 @@ que les traitements ont été
 effectués aux moments appropriés;
 d. des contrôles officiels des
 sites de production ont été
-effectués à intervalles ap-
+effectués à intervalles appropriés, à la suite desquels
+les sites de production sont
 
-21
-
-916.202.1
+Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
+O de l’OFAG
 
 Désignation de la marchandise
-
-Production agricole
 
 N° du tarif des
 douanes
 
 Pays d’origine
 
+916.202.1
+
 Exigences
 
-propriés, à la suite desquels
-les sites de production sont
 considérés comme étant
 exempts d’Aonidiella
 orientalis, Euwallacea fornicatus et Fusarium euwallacea;
@@ -1372,8 +1390,6 @@ plantation, racines nues et
 greffées, avec un diamètre
 maximal de 2,5 cm
 
-22
-
 Israël
 
 Constatation officielle que:
@@ -1392,22 +1408,23 @@ protection suffisante contre
 Aonidiella orientalis,
 Euwallacea fornicatus et
 Fusarium euwallacea;
+c. les plantes sont issues de
 
-Mesures phytosanitaires pour l’agriculture et l’horticulture productrice.
-O de l’OFAG
+23
+
+916.202.1
 
 Désignation de la marchandise
+
+Production agricole
 
 N° du tarif des
 douanes
 
 Pays d’origine
 
-916.202.1
-
 Exigences
 
-c. les plantes sont issues de
 sites de production qui ont
 été soumis à des traitements efficaces contre Aonidiella orientalis, Euwallacea fornicatus et
 Fusarium euwallacea et
@@ -1441,10 +1458,4 @@ par l’organisation de protection des plantes du pays
 d’origine et qui assurent la
 traçabilité des plantes.
 
-23
-
-916.202.1
-
 24
-
-Production agricole
