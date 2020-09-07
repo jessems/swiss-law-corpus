@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/757"
 title: "Ordinanza dell'UFAG del 29 novembre 2019 concernente le misure fitosanitarie per l'agricoltura e l'ortoflorovivaismo esercitato a titolo professionale (OMF-UFAG)"
 short: "OMF-UFAG"
 lang: "it"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200815-it-pdf-a.pdf"
+version: "2020-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/757/20200908/it/pdf-a/fedlex-data-admin-ch-eli-cc-2019-757-20200908-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG
 concernente le misure fitosanitarie per l’agricoltura
 e l’ortoflorovivaismo esercitato a titolo professionale
 (OMF-UFAG)
-del 29 novembre 2019 (Stato 15 agosto 2020)
+del 29 novembre 2019 (Stato 8 settembre 2020)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visti gli articoli 3 lettera b, 22, 23, 31 capoverso 1, 32 e 36 dell’ordinanza
@@ -695,12 +695,12 @@ esercitato a titolo professionale. O dell’UFAG
 
 916.202.1
 
-Allegato 4
+Allegato 422
 (art. 4)
 
 Misure speciali adottate in caso di rischio fitosanitario elevato
 per impedire l’introduzione e la diffusione di organismi nocivi
-di cui all’allegato 1 OSalV-DEFR-DATEC22
+di cui all’allegato 1 OSalV-DEFR-DATEC23
 1
 1.1
 
@@ -709,7 +709,7 @@ Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Thrips palmi Karny nell’importazione
 di fiori recisi di Orchidaceae originari della Thailandia si applica l’articolo 1 della
-decisione 98/109/CE23 e l’allegato ivi menzionato.
+decisione 98/109/CE24 e l’allegato ivi menzionato.
 
 1.2
 
@@ -727,7 +727,7 @@ Misure volte a impedire l’introduzione e la diffusione
 Per prevenire l’introduzione e la diffusione di Xylella fastidiosa (Wells et al.) si
 applicano gli articoli 1, 2, 3 paragrafi 1 e 2, 3bis paragrafi 1–3, 4 paragrafi 1–3 e
 5–7, gli articoli 5–7, 9 paragrafi 1–8 e 9 secondo comma e gli articoli 9bis–18 della
-decisione di esecuzione (UE) 2015/78924 nonché gli allegati I–III.
+decisione di esecuzione (UE) 2015/78925 nonché gli allegati I–III.
 
 2.2
 
@@ -737,16 +737,14 @@ Disposizioni speciali
 
 Invece delle direttive tecniche di cui agli articoli 3 paragrafo 1 e 6 paragrafo 7 della decisione di esecuzione (UE) 2015/789, nell’esercizio dei rilevamenti i Cantoni devono osservare la corrispondente direttiva del SFF.
 
-2.2.2
-
-In caso di risultati positivi i test di conferma di cui all’articolo 3 paragrafo 2
-della decisione di esecuzione (UE) 2015/789 vanno effettuati sotto l’alta vigilanza del SFF.
-
 22
 23
-
 24
 
+25
+
+Aggiornato dal n. I dell’O dell’UFAG del 2 set. 2020, in vigore dall’8 set. 2020
+(RU 2020 3643).
 RS 916.201
 Decisione 98/109/CE della Commissione, del 2 febbraio 1998, che autorizza gli Stati
 membri ad adottare, per quanto concerne la Thailandia, misure di emergenza contro la
@@ -761,6 +759,11 @@ esecuzione (UE) 2018/1511, GU L 255 del 11.10.2018, pag. 16.
 916.202.1
 
 Produzione agricola
+
+2.2.2
+
+In caso di risultati positivi i test di conferma di cui all’articolo 3 paragrafo 2
+della decisione di esecuzione (UE) 2015/789 vanno effettuati sotto l’alta vigilanza del SFF.
 
 2.2.3
 
@@ -820,9 +823,6 @@ eccezione delle sementi:
 a. piante ospiti di Xylella fastidiosa subsp. fastidiosa:
 Cistus mospeliensis L.
 Erysimum
-Juglans regia L.
-Streptocarpus
-Vitis vinifera L.
 
 14
 
@@ -833,6 +833,9 @@ b.
 
 916.202.1
 
+Juglans regia L.
+Streptocarpus
+Vitis vinifera L.
 piante ospiti di Xylella fastidiosa subsp. multiplex:
 Acacia dealbata Link
 Acacia saligna (Labill.) Wendl
@@ -876,21 +879,20 @@ Pelargonium graveolens L’Hér
 Phagnalon saxatile (L.) Cass.
 Prunus armeniaca L.
 Prunus cerasifera Ehrh.
-Prunus domestica L.
-Prunus cerasus L.
-Quercus suber L.
-Rhamnus alaternus L.
 15
 
 916.202.1
 
 c.
 
-3
-3.1
+16
 
 Produzione agricola
 
+Prunus domestica L.
+Prunus cerasus L.
+Quercus suber L.
+Rhamnus alaternus L.
 Rosa canina L.
 Spartium junceum L.
 Ulex europaeus L.
@@ -926,24 +928,20 @@ Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
+esercitato a titolo professionale. O dell’UFAG
+
+3
+3.1
+
+916.202.1
+
 Phyllosticta citricarpa (McAlpine) Van der Aa
 Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Phyllosticta citricarpa (McAlpine)
 Van der Aa si applicano gli articoli 1–10, 11 paragrafo 1, 12–13 e 15–17 della
-decisione di esecuzione (UE) 2016/71525.
-25
-
-16
-
-Decisione di esecuzione (UE) 2016/715 della Commissione, dell’11 maggio 2016, che
-stabilisce misure per quanto concerne taluni frutti originari di taluni Paesi terzi per impedire l’introduzione e la diffusione nell’Unione dell’organismo nocivo Phyllosticta citricarpa (McAlpine) Van der Aa, GU L 125, del 13.5.2016, pag. 16, modificata da ultimo
-dalla decisione di esecuzione (UE) 2019/449, GU L 77 del 20.3.2019, pag. 76.
-
-Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
-esercitato a titolo professionale. O dell’UFAG
-
-916.202.1
+decisione di esecuzione (UE) 2016/71526.
 
 3.2
 
@@ -969,6 +967,13 @@ SFF autorizza tale trasferimento.
 In Svizzera l’organismo ufficiale responsabile menzionato negli articoli
 13–15 della decisione di esecuzione (UE) 2016/715 è il SFF.
 
+3.2.5
+
+L’importazione di frutti freschi di Citrus limon (L.) N. Burm.f. (voce della
+tariffa doganale27 ex 0805.5000) e Citrus sinensis (L.) Osbeck (voce della
+tariffa doganale ex 0805.1000) originari dell’Argentina è vietata fino al
+30 aprile 2021.
+
 4
 4.1
 
@@ -977,7 +982,28 @@ Misure volte a impedire l’introduzione e la diffusione
 
 Per prevenire l’introduzione e la diffusione di Spodoptera frugiperda (Smith) si
 applicano gli articoli 1–5, 6 paragrafi 1 e 2, nonché 8 della decisione di esecuzione
-(UE) 2018/63826.
+(UE) 2018/63828.
+
+26
+
+27
+28
+
+Decisione di esecuzione (UE) 2016/715 della Commissione, dell’11 maggio 2016, che
+stabilisce misure per quanto concerne taluni frutti originari di taluni Paesi terzi per impedire l’introduzione e la diffusione nell’Unione dell’organismo nocivo Phyllosticta citricarpa (McAlpine) Van der Aa, GU L 125, del 13.5.2016, pag. 16, modificata da ultimo
+dalla decisione di esecuzione (UE) 2019/449, GU L 77 del 20.3.2019, pag. 76.
+RS 632.10 Allegato
+Decisione di esecuzione (UE) 2018/638 della Commissione, del 23 aprile 2018, che
+istituisce misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione
+dell’organismo nocivo Spodoptera frugiperda (Smith), GU L 105 del 25.4.2018, pag. 31,
+modificata da ultimo dalla decisione di esecuzione (UE) 2019/1598, GU L 248 del
+26.9.2019, pag. 86.
+
+17
+
+916.202.1
+
+Produzione agricola
 
 4.2
 
@@ -1003,20 +1029,6 @@ paragrafo 2 della decisione di esecuzione (UE) 2018/638 è l’organizzazione
 fitosanitaria nazionale dello Stato membro dell’UE in cui si trova il punto di
 entrata nell’UE del vegetale specificato. Nei casi di cui all’articolo 46 capoverso 2 OSalV l’organismo ufficiale responsabile è il SFF.
 
-26
-
-Decisione di esecuzione (UE) 2018/638 della Commissione, del 23 aprile 2018, che
-istituisce misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione
-dell’organismo nocivo Spodoptera frugiperda (Smith), GU L 105 del 25.4.2018, pag. 31,
-modificata da ultimo dalla decisione di esecuzione (UE) 2019/1598, GU L 248 del
-26.9.2019, pag. 86.
-
-17
-
-916.202.1
-
-Produzione agricola
-
 4.2.4
 
 I Cantoni comunicano al SFF entro il 31 marzo i risultati dei rilevamenti
@@ -1028,7 +1040,7 @@ effettuati nell’anno civile precedente.
 Aromia bungii (Faldermann)
 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di Aromia bungii (Faldermann) si applicano gli articoli 1–13 della decisione di esecuzione (UE) 2018/150327.
+Per prevenire l’introduzione e la diffusione di Aromia bungii (Faldermann) si applicano gli articoli 1–13 della decisione di esecuzione (UE) 2018/150329.
 
 5.2
 
@@ -1058,13 +1070,7 @@ Il legno specificato e il materiale da imballaggio a base di legno specificato
 che nell’UE adempiono le condizioni per poter essere spostati all’interno
 dell’UE conformemente alla decisione di esecuzione (UE) 2018/1503 possono essere importati anche in Svizzera.
 
-5.2.5
-
-Invece del termine menzionato nell’articolo 10 paragrafo 1 della decisione di
-esecuzione (UE) 2015/1503 si applica quello stabilito dal SFF. Quest’ultimo
-comunica il termine ai Cantoni in forma adeguata.
-
-27
+29
 
 18
 
@@ -1072,12 +1078,24 @@ Decisione di esecuzione (UE) 2018/1503 della Commissione, dell’8 ottobre 2018,
 stabilisce misure per evitare l’introduzione e la diffusione nell’Unione dell’Aromia bungii
 (Faldermann), GU L 254 del 10.10.2018, pag. 9.
 
-916.202.1
-
 Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
 esercitato a titolo professionale. O dell’UFAG
 
-Allegato 528
+5.2.5
+
+916.202.1
+
+Invece del termine menzionato nell’articolo 10 paragrafo 1 della decisione di
+esecuzione (UE) 2015/1503 si applica quello stabilito dal SFF. Quest’ultimo
+comunica il termine ai Cantoni in forma adeguata.
+
+19
+
+916.202.1
+
+Produzione agricola
+
+Allegato 530
 (art. 5)
 
 Merci per le quali si applica un divieto d’importazione
@@ -1093,7 +1111,7 @@ preventivo
 Vegetali destinati alla coltivazione, ad eccezione delle sementi, materiale in
 vitro e arbusti destinati alla piantagione nanizzati naturalmente o artificialmente, appartenenti ai seguenti generi o specie:
 
-Voce di tariffa29
+Voce di tariffa31
 
 Designazione genere o specie
 
@@ -1146,18 +1164,19 @@ ex 0602
 ex 0602
 ex 0602
 
-28
-29
+30
+31
+
+20
 
 Introdotto dal n. II cpv. 2 dell’O dell’UFAG del 10 lug. 2020, in vigore dal
 15 agosto 2020 (RU 2020 3371).
 RS 632.10, Allegato
 
-19
-
 916.202.1
 
-Produzione agricola
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
+esercitato a titolo professionale. O dell’UFAG
 
 Voce di tariffa
 
@@ -1223,6 +1242,8 @@ Ullucus tuberosus Loz
 
 1.3
 
+Paese di origine
+
 Frutti di Momordica L., appartenenti ai seguenti generi o alle seguenti specie
 e provenienti da Stati terzi o zone di Stati terzi in cui è notoriamente presente Thrips palmi Karnye in cui non sono state prese misure efficaci per il contenimento del parassita:
 
@@ -1234,16 +1255,12 @@ ex 0709.9999
 
 Momordica L.
 
-20
-
-Paese di origine
+21
 
 916.202.1
-
-Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
-esercitato a titolo professionale. O dell’UFAG
-
 1.4
+
+Produzione agricola
 
 Legno di Ulmus L., appartenente ai seguenti generi o alle seguenti specie e
 proveniente da Stati terzi o zone di Stati terzi in cui è notoriamente presente
@@ -1313,6 +1330,10 @@ ispezioni ufficiali a
 intervalli adeguati sulle
 superfici di coltivazione e
 sulla base di tali ispezioni
+le superfici di coltivazione
+sono risultate indenni da
+
+22
 
 Vegetali innestati
 durante il riposo
@@ -1322,13 +1343,12 @@ di 2,5 cm con
 Albizia julibrissin
 Durazzini
 
-21
-
 916.202.1
 
-Designazione merce
+Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
+esercitato a titolo professionale. O dell’UFAG
 
-Produzione agricola
+Designazione merce
 
 Voce di tariffa
 
@@ -1336,8 +1356,6 @@ Paese di origine
 
 Requisiti
 
-le superfici di coltivazione
-sono risultate indenni da
 Aonidiella orientalis, Euwallacea fornicatus e
 Fusarium euwallacea;
 e. i vegetali sono risultati
@@ -1365,8 +1383,6 @@ fitosanitaria nazionale
 che ne garantiscono la
 tracciabilità.
 2.
-
-22
 
 Vegetali innestati
 ex 0602.90
@@ -1401,13 +1417,15 @@ euwallacea;
 c. i vegetali provengono da
 superfici di coltivazione
 sottoposte a trattamenti
+efficaci contro Aonidiella
+
+23
 
 916.202.1
 
-Misure fitosanitarie per l’agricoltura e l’ortoflorovivaismo
-esercitato a titolo professionale. O dell’UFAG
-
 Designazione merce
+
+Produzione agricola
 
 Voce di tariffa
 
@@ -1415,7 +1433,6 @@ Paese di origine
 
 Requisiti
 
-efficaci contro Aonidiella
 orientalis, Euwallacea
 fornicatus e Fusarium
 euwallacea e i trattamenti
@@ -1457,10 +1474,4 @@ fitosanitaria nazionale
 che ne garantiscono
 la tracciabilità.
 
-23
-
-916.202.1
-
 24
-
-Produzione agricola
