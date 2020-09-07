@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2018"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2019"
 lang: "de"
-version: "2019-09-09"
-source: "https://www.lexfind.ch/tolv/21538/de"
+version: "2020-09-08"
+source: "https://www.lexfind.ch/tolv/191048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 111.13
 Verordnung über den Bestand der zivilrechtlichen
 Bevölkerung der Gemeinden im Kanton Freiburg
-am 31. Dezember 2018
-vom 09.09.2019 (Fassung in Kraft getreten am 09.09.2019)
+am 31. Dezember 2019
+vom 08.09.2020 (Fassung in Kraft getreten am 08.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 Abs. 1 des Gesetzes vom 7. Februar 2006 über die
@@ -26,10 +26,10 @@ beschliesst:
 Art. 1
 1
 Der Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton
-Freiburg am 31. Dezember 2018 wird im Anhang 1 veröffentlicht.
+Freiburg am 31. Dezember 2019 wird im Anhang 1 veröffentlicht.
 A1
 
-ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2018
+ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2019
 (Art. 1)
 
 Art. A1-1 SAANEBEZIRK – 30 Gemeinden
@@ -41,7 +41,7 @@ Zivilrechtliche Bevölkerung
 
 Arconciel
 
-949
+1'038
 
 Autigny
 
@@ -49,126 +49,126 @@ Autigny
 
 Avry
 
-1'921
+1'925
 
 Belfaux
 
-3'283
+3'280
 
 La Brillaz
 
-2'046
+2'052
 
 Chénens
 
-856
+842
 
 Corminbœuf
 
-2'696
+2'717
 
 Corserey
 
-419
+413
 
 1
 
-Bestand der Bevölkerung am 31. Dezember 2018 – V
+Bestand der Bevölkerung am 31. Dezember 2019 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Cottens
 
-1'509
+1'504
 
 Ependes
 
-1'089
+1'085
 
 Ferpicloz
 
-273
+266
 
 Fribourg/Freiburg
 
-38'263
+38'098
 
 Gibloux
 
-7'448
+7'606
 
 Givisiez
 
-3'166
+3'177
 
 Granges-Paccot
 
-3'750
+3'773
 
 Grolley
 
-1'892
+1'939
 
 Hauterive
 
-2'498
+2'531
 
 Marly
 
-8'193
+8'138
 
 Matran
 
-1'506
+1'493
 
 Le Mouret
 
-3'154
+3'135
 
 Neyruz
 
-2'567
+2'664
 
 Noréaz
 
-717
+707
 
 Pierrafortscha
 
-156
+160
 
 Ponthaux
 
-745
+750
 
 Prez-vers-Noréaz
 
-1'100
+1'126
 
 Senèdes
 
-160
+150
 
 La Sonnaz
 
-1'190
+1'173
 
 Treyvaux
 
-1'470
+1'483
 
 Villars-sur-Glâne
 
-12'094
+12'228
 
 Villarsel-sur-Marly
 
-84
+72
 
 TOTAL
 
-105'990
+106'321
 
 111.13
 
@@ -181,53 +181,53 @@ Zivilrechtliche Bevölkerung
 
 Alterswil
 
-2'028
+2'050
 
 Bösingen
 
-3'408
+3'409
 
 Brünisried
 
-645
+653
 
 Düdingen
 
-7'964
+8'181
 
 Giffers
 
-1'634
+1'638
 
 Heitenried
 
-1'403
+1'402
 2
 
-Bestand der Bevölkerung am 31. Dezember 2018 – V
+Bestand der Bevölkerung am 31. Dezember 2019 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Plaffeien
 
-3'594
+3'621
 
 Plasselb
 
-1'048
+1'013
 
 Rechthalten
 
-1'103
+1'108
 
 St. Antoni
 
-2'076
+2'079
 
 St. Silvester
 
-958
+971
 
 St. Ursen
 
@@ -235,27 +235,27 @@ St. Ursen
 
 Schmitten
 
-4'035
+4'037
 
 Tafers
 
-3'450
+3'510
 
 Tentlingen
 
-1'345
+1'338
 
 Ueberstorf
 
-2'375
+2'379
 
 Wünnewil-Flamatt
 
-5'579
+5'569
 
 TOTAL
 
-43'990
+44'303
 
 111.13
 
@@ -268,113 +268,113 @@ Zivilrechtliche Bevölkerung
 
 Bas-Intyamon
 
-1'454
+1'549
 
 Botterens
 
-577
+616
 
 Broc
 
-2'643
+2'627
 
 Bulle
 
-23'439
+23'871
 
 Châtel-sur-Montsalvens
 
-286
+295
 
 Corbières
 
-898
+908
 
 Crésuz
 
-382
+398
 
 Echarlens
 
-840
+829
 
 Grandvillard
 
-844
+847
 
 Gruyères
 
-2'200
+2'212
 
 Hauteville
 
-672
+681
 
 Haut-Intyamon
 
-1'542
+1'559
 
 Jaun
 
-644
+643
 
 Marsens
 
-1'909
+1'959
 
 Morlon
 
-615
+638
 
 Le Pâquier
 
-1'344
+1'336
 
 Pont-en-Ogoz
 
-1'824
+1'920
 3
 
-Bestand der Bevölkerung am 31. Dezember 2018 – V
+Bestand der Bevölkerung am 31. Dezember 2019 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Pont-la-Ville
 
-601
+595
 
 Riaz
 
-2'781
+2'791
 
 La Roche
 
-1'711
+1'744
 
 Sâles
 
-1'463
+1'441
 
 Sorens
 
-1'098
+1'119
 
 Val-de-Charmey
 
-2'483
+2'538
 
 Vaulruz
 
-1'063
+1'071
 
 Vuadens
 
-2'405
+2'435
 
 TOTAL
 
-55'718
+56'622
 
 111.13
 
@@ -387,79 +387,79 @@ Zivilrechtliche Bevölkerung
 
 Courgevaux
 
-1'420
+1'428
 
 Courtepin
 
-5'454
+5'468
 
 Cressier
 
-1'002
+1'003
 
 Fräschels
 
-464
+454
 
 Galmiz
 
-679
+727
 
 Gempenach
 
-289
+313
 
 Greng
 
-174
+173
 
 Gurmels
 
-4'352
+4'404
 
 Kerzers
 
-4'970
+5'029
 
 Kleinbösingen
 
-693
+702
 
 Meyriez
 
-565
+573
 
 Misery-Courtion
 
-2'044
+2'116
 
 Mont-Vully
 
-3'819
+4'015
 
 Muntelier
 
-972
+954
 
 Murten/Morat
 
-8'279
+8'259
 
 Ried bei Kerzers
 
-1'183
+1'160
 
 Ulmiz
 
-441
+449
 
 TOTAL
 
-36'800
+37'227
 
 4
 
-Bestand der Bevölkerung am 31. Dezember 2018 – V
+Bestand der Bevölkerung am 31. Dezember 2019 – V
 
 111.13
 
@@ -472,83 +472,83 @@ Zivilrechtliche Bevölkerung
 
 Auboranges
 
-289
+282
 
 Billens-Hennens
 
-772
+786
 
 Chapelle
 
-291
+302
 
 Le Châtelard
 
-372
+364
 
 Châtonnaye
 
-846
+830
 
 Ecublens
 
-339
+335
 
 La Folliaz
 
-982
+988
 
 Grangettes
 
-212
+222
 
 Massonnens
 
-527
+533
 
 Mézières
 
-1'045
+1'044
 
 Montet
 
-385
+394
 
 Romont
 
-5'280
+5'366
 
 Rue
 
-1'526
+1'524
 
 Siviriez
 
-2'239
+2'281
 
 Torny
 
-964
+973
 
 Ursy
 
-3'198
+3'271
 
 Villaz-Saint-Pierre
 
-1'305
+1'315
 
 Villorsonnens
 
-1'441
+1'498
 
 Vuisternens-devant-Romont
 
-2'324
+2'330
 
 TOTAL
 
-24'337
+24'638
 
 Art. A1-6 BROYEBEZIRK – 19 Gemeinden
 1
@@ -559,89 +559,89 @@ Zivilrechtliche Bevölkerung
 
 Belmont-Broye
 
-5'521
+5'559
 
 Châtillon
 
-466
+484
 
 Cheiry
 
-416
+390
 
 Cheyres-Châbles
 
-2'320
+2'317
 
 Cugy
 
-1'752
+1'767
 
 Delley-Portalban
 
-1'148
+1'173
 
 Estavayer
 
-9'670
+9'696
 5
 
-Bestand der Bevölkerung am 31. Dezember 2018 – V
+Bestand der Bevölkerung am 31. Dezember 2019 – V
 Gemeinden
 
 Zivilrechtliche Bevölkerung
 
 Fétigny
 
-1'060
+1'068
 
 Gletterens
 
-1'071
+1'097
 
 Lully
 
-1'141
+1'178
 
 Ménières
 
-439
+437
 
 Montagny
 
-2'634
+2'677
 
 Les Montets
 
-1'474
+1'520
 
 Nuvilly
 
-426
+446
 
 Prévondavaux
 
-65
+72
 
 Saint-Aubin
 
-1'801
+1'835
 
 Sévaz
 
-289
+304
 
 Surpierre
 
-708
+725
 
 Vallon
 
-447
+455
 
 TOTAL
 
-32'848
+33'200
 
 111.13
 
@@ -654,43 +654,43 @@ Zivilrechtliche Bevölkerung
 
 Attalens
 
-3'521
+3'562
 
 Bossonnens
 
-1'505
+1'512
 
 Châtel-Saint-Denis
 
-6'971
+7'216
 
 Le Flon
 
-1'208
+1'201
 
 Granges
 
-880
+864
 
 Remaufens
 
-1'140
+1'152
 
 Saint-Martin
 
-1'005
+1'028
 
 Semsales
 
-1'413
+1'435
 
 La Verrerie
 
-1'188
+1'254
 
 TOTAL
 
-18'831
+19'224
 
 Art. A1-8 ZUSAMMENSTELLUNG – 136 Gemeinden
 1
@@ -701,54 +701,54 @@ Zivilrechtliche Bevölkerung
 
 Saanebezirk
 
-105'990
+106'321
 
 6
 
-Bestand der Bevölkerung am 31. Dezember 2018 – V
+Bestand der Bevölkerung am 31. Dezember 2019 – V
 Bezirke
 
 Zivilrechtliche Bevölkerung
 
 Sensebezirk
 
-43'990
+44'303
 
 Greyerzbezirk
 
-55'718
+56'622
 
 Seebezirk
 
-36'800
+37'227
 
 Glanebezirk
 
-24'337
+24'638
 
 Broyebezirk
 
-32'848
+33'200
 
 Vivisbachbezirk
 
-18'831
+19'224
 
-KANTON DE FREIBURG
+KANTON FREIBURG
 
-318'514
+321'535
 
 7
 
 111.13
 
-Bestand der Bevölkerung am 31. Dezember 2018 – V
+Bestand der Bevölkerung am 31. Dezember 2019 – V
 
 111.13
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-09.09.2019
+08.09.2020
 
 Berührtes Element
 Erlass
@@ -757,8 +757,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-09.09.2019
-2019_071
+08.09.2020
+2020_109
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -768,10 +768,10 @@ Erlass
 Grunderlass
 
 Beschluss
-09.09.2019
+08.09.2020
 
 8
 
 Inkrafttreten Quelle (ASF seit 2002)
-09.09.2019
-2019_071
+08.09.2020
+2020_109
