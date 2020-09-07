@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2020-07-04"
-source: "https://www.lexfind.ch/tolv/190782/fr"
+version: "2020-09-08"
+source: "https://www.lexfind.ch/tolv/191434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -34,8 +34,7 @@ d) modifier la configuration du terrain;
 e) aménager des voies de circulation, des places de parcage ou une issue sur la voie publique;
 f) ouvrir un nouveau puits;
 g) abattre un arbre d’une essence protégée;
-h) élever, adapter ou modifier, en tout ou partie, sur le plan physique ou logiciel, des stations émettrices soumises à l’ordonnance fédérale sur la protection contre le
-rayonnement non ionisant, du 23 décembre 1999.(73)
+h) [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif ACST/27/2020]
 2 Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du
 bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine. (31)
 3 Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les installations solaires situées en zone à bâtir sur des toits plats et
@@ -101,9 +100,9 @@ de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, l
 Procédure par annonce de travaux
 
 11 Lorsque des travaux décrits à l’alinéa 7 (72) ne nécessitent pas le préavis d’autres départements ou organismes intéressés, le département peut se borner à en publier l’annonce
-
 dans la Feuille d’avis officielle et ce dans un délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été déposé dans un délai de 30
 jours compté à partir de la date de la publication, le requérant peut entreprendre les travaux. Son bénéficiaire est tenu, avant d’entreprendre les travaux, d’en informer par écrit, le cas
+
 échéant, les occupants de l’immeuble concerné. Une copie de l’annonce est envoyée par le département à la commune intéressée.
 Lorsque le requérant est au bénéfice d’une autorisation par annonce, il s’engage implicitement à respecter la législation en vigueur. (57)
 Art. 3A (29) Coordination et procédure directrice
@@ -194,9 +193,9 @@ sécurité ou de salubrité ou si des travaux y sont ou y ont été exécutés.
 ou du maire de la commune pour faire ouvrir les locaux.
 4 Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses
 règlements et de répondre dans un délai convenable à toute demande de renseignements qui leur est adressée.
-
 Art. 9 (7) Etats étrangers et organisations intergouvernementales
 1 Les requêtes déposées par des Etats étrangers ou des organisations intergouvernementales, au bénéfice d’un accord de siège, font l’objet d’une publication spéciale dans la Feuille
+
 d’avis officielle. L’avis mentionne que chacun peut consulter la partie non confidentielle du dossier au département pendant un délai de 30 jours à compter de la publication et lui
 transmettre ses observations par une déclaration écrite. L’autorisation est également publiée sous la forme d’un avis spécial.
 2 L’autorisation délivrée à une organisation intergouvernementale au bénéfice d’un accord de siège n’est pas sujette à recours.
@@ -278,9 +277,9 @@ l’intérêt d’un quartier, d’une rue ou d’un chemin, d’un site naturel
 monuments, de la nature et des sites. Elle tient compte également, le cas échéant, de ceux émis par la commune ou les services compétents du département.(3)
 3 Le département peut subordonner la délivrance d’une autorisation de démolir à la présentation préalable par le requérant d’un projet de nouvelle construction dont l’exécution soit
 assurée dans un délai maximum de 10 ans. La loi sur les démolitions, transformations et rénovations de maisons d’habitation est réservée.
-
 4 Il est interdit d’entreposer sur des terrains des objets nuisibles au bon aspect d’une rue, d’un chemin ou d’un site.
 Art. 16 Aménagement, équipement
+
 1 L’autorisation de construire peut être subordonnée à :
 a) l’adoption préalable d’un projet de division parcellaire et d’un plan localisé de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des
 quartiers ou localités, du 9 mars 1929;
@@ -347,9 +346,9 @@ pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit d
 4 Après consultation de la commune et de la commission des monuments, de la nature et des sites, le département établit des cartes indicatives, par quartier, des immeubles
 susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble
 concerné.(41)
-
 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m la distance fixée entre alignements (H ≤ D + 6). La hauteur du
 gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 6).(41)
+
 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la
 hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 30 m (H ≤ 30).(41)
 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des
@@ -408,7 +407,6 @@ b) soit de part et d’autre de l’axe des implantations fixé par les plans d�
 3 Le département peut subordonner l’autorisation d’édifier des constructions avec mur en attente à la présentation préalable par le demandeur d’un plan d’ensemble dont l’exécution
 soit assurée dans un délai maximum de 10 ans.
 Art. 29 Distances aux limites de propriétés
-
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur
 du gabarit diminuée de 3 m
 
@@ -479,7 +477,6 @@ Le règlement d’application fixe les dimensions et la nature des saillies dont
 Art. 40 Distances sur rue
 1 Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les dispositions applicables dans chaque zone au gabarit de hauteur des
 constructions ainsi qu’aux dispositions de la présente section.
-
 2 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier adoptés conformément à la loi sur l’extension des voies de communication et
 l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.
 
@@ -557,9 +554,9 @@ Art. 54 Ventilation
 Les WC, les cuisines, les laboratoires, les buanderies, les salles d’eau et, en général, tous les locaux dans lesquels se dégagent des vapeurs doivent être munis d’un moyen de
 ventilation autre que la fenêtre.
 Art. 55 Fumée et suie
-
 1 Toutes les mesures nécessaires doivent être prises pour que la fumée, la suie et les produits de combustion ne puissent nuire ni aux habitants d’un immeuble, ni aux voisins.
 2 Les installations de chauffage doivent répondre aux conditions d’hygiène fixées par le règlement d’application.
+
 Art. 56 Cheminées
 1 Les canaux de fumée collectifs, desservant plusieurs appareils situés à des étages différents ou plusieurs appartements, sont interdits.
 2 Toutefois, il peut être dérogé aux dispositions de l’alinéa précédent pour les cuisines et les buanderies, dans les conditions fixées par le règlement d’application.
@@ -637,10 +634,10 @@ Le règlement d’application fixe les dimensions et la nature des saillies dont
 Art. 66 Distances sur rue
 1 Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les dispositions applicables dans chaque zone au gabarit de hauteur des
 constructions ainsi qu’aux dispositions de la présente section.
-
 2 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier.
 
 Section 3 Rapport des constructions avec les limites de propriétés
+
 Art. 67 Construction à la limite de propriétés
 1 Les constructions ne peuvent être édifiées en dessus du sol, à la limite de 2 propriétés privées.
 2 Le département peut cependant autoriser des constructions en dessus du sol, à la limite de 2 propriétés privées :
@@ -716,12 +713,12 @@ territoire, du 4 juin 1987, sont soumises aux dispositions applicables à la 2e 
 ladite loi.(55)
 2 Des logements ne peuvent être établis dans les zones industrielles ou artisanales que lorsqu’ils sont nécessaires pour assurer la garde ou la surveillance des installations.
 Art. 81 Dérogations
-
 1 Le règlement d’application détermine la mesure dans laquelle il peut être dérogé aux distances entre constructions; ces dérogations ne doivent toutefois pas porter atteinte aux jours
 des locaux de travail.
 Constructions basses ou de peu d’importance
 
 2 Des constructions basses ou de peu d’importance peuvent être édifiées à la limite de propriété ou à une distance inférieure à celle prévue à l’article 29, dans les conditions fixées par
+
 le règlement d’application.
 
 Chapitre VIII Zone agricole
@@ -797,7 +794,6 @@ Art. 93(67) Préavis
 1 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, concernant des immeubles visés à l’article 89 sont soumises, pour préavis, à la commission
 des monuments, de la nature et des sites.
 2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures sont soumis, pour préavis, à l’office du patrimoine et des
-
 sites.
 3 La commission des monuments, de la nature et des sites, respectivement l’office du patrimoine et des sites, formulent leurs préavis après s’être renseignés sur les servitudes et les
 dispositions qui ont régi l’aménagement initial du quartier, de la rue et des constructions au XIXe siècle et au début du XXe siècle.
@@ -870,10 +866,10 @@ b) d'assainir un îlot;
 c) d'améliorer l'aménagement de cours et de jardins,
 le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la délivrance d'une autorisation de construire ou de transformer à certaines
 mesures, telles que le remaniement parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments, l'exécution de terrassements ou la
-
 suppression de murs de clôture, de dépôts ou de parcs à voitures.(45)
 2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils ne nuisent pas à l’esthétique et à la salubrité.
 3 Des constructions basses peuvent être autorisées, dans les cours, lors d’une réalisation d’ensemble, prévoyant la reconstruction au niveau supérieur de nouvelles cours ou de jardins.
+
 Art. 104 Subventions
 L’Etat de Genève et la commune de Carouge peuvent, dans des cas et à des conditions dont les autorités restent seules juges, participer financièrement aux frais résultant de
 l’application de la présente section.
@@ -954,6 +950,7 @@ Isolation thermique
 d’application. Des exigences peuvent également être imposées pour les bâtiments existants, telles notamment l’isolation des embrasures et fenêtres.(40)
 Art. 114 Transformation et rénovation d’immeubles existants
 En cas de transformation ou de rénovation importante d’un immeuble existant, des mesures visant à économiser l’énergie doivent être prises, lorsque leur coût n’est pas disproportionné
+
 par rapport au résultat obtenu.
 Art. 114A(44)Isolation périphérique de constructions existantes
 1 En cas d'isolation périphérique de constructions existantes, celle-ci n'est pas prise en compte dans le calcul des rapports de surface.
@@ -1026,11 +1023,11 @@ a) la suspension des travaux;
 b) l’évacuation;
 c) le retrait du permis d’occupation;
 d) l’interdiction d’utiliser ou d’exploiter;
-
 e) la remise en état, la réparation, la modification, la suppression ou la démolition.
 Art. 130 Cas d’application
 Ces mesures peuvent être ordonnées par le département lorsque l’état d’une construction, d’une installation ou d’une autre chose n’est pas conforme aux prescriptions de la présente
 loi, des règlements qu’elle prévoit ou des autorisations délivrées en application de ces dispositions légales ou réglementaires.
+
 Art. 131 Obligation
 Les propriétaires ou leurs mandataires, les entrepreneurs et les usagers sont tenus de se conformer aux mesures ordonnées par le département en application des articles 129 et 130
 de la présente loi.
@@ -1107,11 +1104,11 @@ public et prime tout autre gage immobilier.
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
 4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part le concernant.
 5 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département, accompagnée de la décision ou du bordereau dûment visé par le conseiller
-
 d’Etat chargé de ce département.
 
 Chapitre III Voies de recours
 Section 1(26) Composition du Tribunal administratif de première instance (48)
+
 Art. 143 (47) Composition
 Lorsqu’il est compétent pour statuer en matière de constructions, le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de deux juges
 assesseurs spécialisés en matière de construction, d’urbanisme et d’hygiène publique.
@@ -1190,16 +1187,14 @@ Art. 156 (49) Dispositions transitoires
 Modification du 28 janvier 2011
 
 1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur.
-
 Modifications du 24 janvier 2014
 
 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation
 déposées après son entrée en vigueur.(57)
 Modification du 1 er novembre 2018
 3 L'article 109 dans sa teneur du 1 er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en vigueur.(70)
-Modification du 27 février 2020
 
-4 L’article 1, alinéa 1, lettre h, de la présente loi s’applique dès le 24 avril 2019 pour une durée de 3 ans.(73)
+4 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif ACST/27/2020]
 
 RSG
 
@@ -1522,6 +1517,7 @@ n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2, 123)
 72. n.t. : rectification selon 7C/1, B 2 05 (3/11)
 73. n. : 1/1h, 156/4
+[Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020]
 
 15.04.2017
 12.05.2017
@@ -1546,3 +1542,304 @@ n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
 18.02.2019
 19.11.2019
 04.07.2020
+
+RÉPUBLIQUE ET
+
+CANTON DE GENÈVE
+
+POUVOIR JUDICIAIRE
+A/2232/2020-ABST
+
+ACST/27/2020
+
+COUR DE JUSTICE
+Chambre constitutionnelle
+Décision du 8 septembre 2020
+sur effet suspensif
+
+dans la cause
+
+A______ SA
+et
+B______ AG
+et
+C______ SA
+représentées par Me Stephan Kronbichler, avocat
+contre
+
+GRAND CONSEIL
+
+Attendu, en fait, que :
+1)
+
+Le 4 février 2020, treize députés au Grand Conseil ont déposé conjointement
+un projet de loi (ci-après : PL). Celui-ci, enregistré sous le numéro 12'644, modifiait
+la loi sur les constructions et les installations diverses du 14 avril 1988 (LCI - L 5 05)
+et était intitulé « Pour la mise en application immédiate du moratoire sur la 5G ».
+
+2)
+
+Le PL 12'644 a été examiné lors de la séance plénière du 27 février 2020. Il n'a
+pas fait l'objet d'un renvoi en commission mais a été adopté avec amendements.
+La loi 12'644 a ainsi la teneur suivante :
+Art. 1
+
+Modifications
+
+La LCI est modifiée comme suit :
+Art. 1, al. 1, lettre h (nouvelle)
+h) élever, adapter ou modifier, en tout ou partie, sur le plan
+physique ou logiciel, des stations émettrices soumises à l’ordonnance
+fédérale sur la protection contre le rayonnement non ionisant, du
+23 décembre 1999.
+Art. 156, al. 4 (nouveau)
+Modification du 27 février 2020
+4
+
+L’article 1, alinéa 1, lettre h, de la présente loi s’applique dès le
+24 avril 2019 pour une durée de 3 ans.
+Art. 2
+
+Entrée en vigueur
+
+La présente loi entre en vigueur le lendemain de sa promulgation
+dans la Feuille d’avis officielle.
+
+3)
+
+La loi 12'644 a été publiée dans la Feuille d'avis officielle de la République et
+canton de Genève (ci-après : FAO) le 6 mars 2020.
+
+4)
+
+Le délai référendaire est venu à échéance le 15 avril 2020 sans avoir été utilisé.
+
+5)
+
+Par arrêté du 1er juillet 2020, publié dans la FAO du 3 juillet 2020, le Conseil
+d'État a promulgué la loi 12'644.
+
+6)
+
+Par acte posté le 23 juillet 2020, A______ SA, B______ AG et C______SA,
+soit les trois opérateurs de téléphonie mobile autorisés en Suisse, ont conjointement
+interjeté recours auprès de la chambre constitutionnelle de la Cour de justice (ciaprès : la chambre constitutionnelle), concluant préalablement à l'octroi de l'effet
+suspensif au recours, et principalement à l'annulation des deux dispositions
+introduites par la loi 12'644, le tout « sous suite de frais et dépens ».
+La novelle était contraire au droit fédéral, la protection contre les rayonnements
+non ionisants étant assurée par la législation fédérale. Il n'y avait donc aucun intérêt
+
+- 3/7 -
+
+public ou privé prépondérant qui exigeât une application immédiate de la loi
+attaquée.
+De plus, cette loi introduisait un principe de rétroactivité qui les obligerait à
+déposer un nombre extrêmement élevé de demandes d'autorisation déjà au cours de
+la procédure afin de régulariser les modifications mineures effectuées depuis le
+24 avril 2019, y compris les modifications logicielles qui pouvaient être apportées
+plusieurs fois par jour, ce qui représentait un travail et un coût très importants. Elles
+pourraient également être obligées de procéder dans l'intervalle à des opérations très
+complexes voire techniquement impossibles sur leurs antennes pour rétablir l'état
+existant au 24 avril 2019, car il faudrait réinstaller des logiciels présentant des erreurs
+entretemps corrigées, voire de l'équipement obsolète qui n'était plus disponible.
+L'application immédiate et rétroactive de la loi pourrait mettre en péril la stabilité et
+le bon fonctionnement du réseau mobile à Genève.
+La construction de nouvelles antennes ainsi que les modifications majeures
+apportées aux antennes existantes nécessitaient déjà le dépôt d'une demande
+d'autorisation de construire. La loi 12'644 étendait cette procédure assez lourde aux
+modifications mineures voire « bagatelle » ainsi qu'aux modifications purement
+logicielles, soit sans modification physique de l'antenne. Il se justifiait dès lors
+d'accorder l'effet suspensif au recours.
+7)
+
+Le 13 août 2020, le Grand Conseil a conclu au rejet de la demande de
+restitution (recte : d'octroi) de l'effet suspensif au recours.
+La loi attaquée avait pour but d'assurer le respect des prescriptions en vigueur –
+que les auteurs du PL 12'644 aimeraient voir renforcer au niveau fédéral en raison
+des craintes pour la santé publique que soulevait légitimement la mise en œuvre de la
+5G – par un contrôle systématique des élévations, adaptations ou modifications,
+même mineures, des stations émettrices. La publication des demandes d'autorisations
+et des autorisations délivrées permettait également aux personnes ayant qualité pour
+ce faire de déposer des observations et de recourir contre les autorisations qu'ils
+estimaient contraires à la législation applicable. Si le déploiement du réseau 5G
+portait sur des modifications, notamment logicielles, ne nécessitant aucune
+modification physique de l'antenne, l'autorisation délivrée ne pourrait pas être
+attaquée. En fait, la seule modification générée par la loi attaquée était que les cas
+« bagatelle » n'étaient plus traités par le seul service de l'air, du bruit et des
+rayonnements non ionisants (ci-après : SABRA), mais devaient faire l'objet d'une
+requête en autorisation de construire en bonne et due forme, qui ne pourrait toutefois
+faire l'objet d'un recours que si le rayonnement de l'antenne augmentait.
+L'intérêt pratique et financier des opérateurs de téléphonie mobile se heurtait à
+l'intérêt public à ce que les modifications introduites ne se trouvent pas vidées de tout
+effet de par l'octroi de l'effet suspensif. Si celui-ci était accordé, les opérateurs ne
+manqueraient pas de profiter du répit octroyé pour étendre et moderniser leurs
+A/2232/2020
+
+- 4/7 -
+
+réseaux, portant gravement et de manière irréversible atteinte aux intérêts publics que
+la loi voulait justement protéger. À l'inverse, si les articles de loi contestés devaient
+être annulés, les opérateurs n'auraient eu à subir que quelques mois de retard dans le
+déploiement de leur nouvelle technologie.
+Le droit des constructions garantissait un traitement rapide des demandes
+d'autorisations de construire. L'obligation de demander une telle autorisation
+introduite par la loi 12'644 ne pouvait pas porter atteinte au droit supérieur et en
+particulier à l'ordonnance sur la protection contre le rayonnement non ionisant du
+23 décembre 1999 (ORNI - RS 814.710), puisqu'elle ne modifiait pas les conditions
+matérielles d'obtention de l'autorisation. La liberté économique et la garantie de la
+propriété des opérateurs n'étaient pas non plus affectées car ils restaient en mesure de
+fournir des services de téléphonie mobile, y compris dans le domaine de la 5G, pour
+autant qu'ils fassent la démonstration du respect des dispositions légales en vigueur.
+Par ailleurs, les opérateurs n'avaient apporté le moindre début de preuve quant au
+nombre prétendument très élevé de demandes devant être déposées pour régulariser
+la situation.
+8)
+
+Le 18 août 2020, A______, B______ et C______ ont déposé une réplique
+spontanée, persistant dans leurs conclusions.
+Le contrôle des cas « bagatelle » était déjà assuré par le SABRA avant l'entrée
+en vigueur de la loi. Par ailleurs, l'argumentation du Grand Conseil était
+contradictoire, ce dernier soutenant que la soumission des cas « bagatelle » à une
+demande d'autorisation était indispensable pour que les administrés puissent recourir,
+et en même temps que si ces modifications étaient réellement de faible ampleur la
+qualité pour recourir ne serait pas donnée, ce qui revenait à admettre que cette
+exigence ne servait en réalité à rien.
+L'affirmation selon laquelle l'autorisation serait délivrée lorsque les conditions
+matérielles en seraient remplies était en soi conforme au droit, mais en contradiction
+tant avec les attentes du Grand Conseil, qui avait voté une loi destinée à instaurer un
+moratoire, qu'avec les engagements du conseil d'État quant à l'application qui en
+serait faite par l'administration.
+Ce qui était le plus intolérable était l'effet rétroactif de la réglementation, qui
+les obligerait à déposer dès à présent des demandes d'autorisations pour toutes les
+modifications effectuées depuis le 24 avril 2019. L'attente clairement exprimée par le
+Grand Conseil était le rétablissement de l'état antérieur au 24 avril 2019, et non une
+simple régularisation formelle des modifications effectuées ; là encore,
+l'argumentation donnée était contraire aux débats parlementaires. Le fait que le
+Grand Conseil évoque enfin comme intérêts publics la protection de la santé
+publique et l'environnement confirmait que le but poursuivi était de renforcer la
+protection contre les rayons ionisants, domaine exclusivement réglé par le droit
+fédéral.
+A/2232/2020
+
+- 5/7 -
+
+9)
+
+Sur ce, la cause a été gardée à juger sur effet suspensif.
+Considérant, en droit, que :
+
+1)
+
+La recevabilité du recours sera examinée dans l’arrêt au fond.
+
+2)
+
+Les mesures provisionnelles, y compris celles sur effet suspensif, sont prises
+par le président ou le vice-président ou, en cas d’urgence, par un autre juge de la
+chambre constitutionnelle (art. 21 al. 2 et 76 de la loi sur la procédure administrative
+du 12 septembre 1985 - LPA - E 5 10).
+
+3)
+
+a.
+Selon l’art. 66 LPA, en cas de recours contre une loi constitutionnelle, une loi
+ou un règlement du Conseil d’État, le recours n’a pas d’effet suspensif (al. 2) ;
+toutefois, lorsqu’aucun intérêt public ou privé prépondérant ne s’y oppose, la
+juridiction de recours peut, sur la demande de la partie dont les intérêts sont
+gravement menacés, restituer l’effet suspensif (al. 3). D’après l’exposé des motifs du
+projet de loi portant sur la mise en œuvre de la chambre constitutionnelle, en matière
+de recours abstrait, l’absence d’effet suspensif automatique se justifie afin d’éviter
+que le dépôt d’un recours bloque le processus législatif ou réglementaire, la chambre
+constitutionnelle conservant toute latitude pour restituer, totalement ou partiellement,
+l’effet suspensif lorsque les conditions légales de cette restitution sont données
+(PL 11311, p. 15).
+b.
+Lorsque l’effet suspensif a été retiré ou n’est pas prévu par la loi, l’autorité de
+recours doit examiner si les raisons pour exécuter immédiatement la décision
+entreprise sont plus importantes que celles justifiant le report de son exécution. Elle
+dispose d’un large pouvoir d’appréciation, qui varie selon la nature de l’affaire. La
+restitution de l’effet suspensif est subordonnée à l’existence de justes motifs, qui
+résident dans un intérêt public ou privé prépondérant à l’absence d’exécution
+immédiate de la décision ou de la norme (arrêt du Tribunal fédéral 2C_1161/2013 du
+27 février 2014 consid. 5.5.1). Pour effectuer la pesée des intérêts en présence
+(arrêt du Tribunal fédéral 8C_239/2014 du 14 mai 2014 consid. 4.1), l’autorité de
+recours n’est pas tenue de procéder à des investigations supplémentaires, mais peut
+statuer sur la base des pièces en sa possession (ATF 117 V 185 consid. 2b ; arrêt du
+Tribunal fédéral 1C_435/2008 du 6 février 2009 consid. 2.3 et les arrêts cités).
+L’octroi de mesures provisionnelles – au nombre desquelles figure l’effet
+suspensif (Philippe WEISSENBERGER / Astrid HIRZEL, Der Suspensiveffekt und
+andere vorsorgliche Massnahmen, in Isabelle HÄNER / Bernhard WALDMANN
+[éd.], Brennpunkte im Verwaltungsprozess, 2013, 61-85, p. 63) – présuppose
+l’urgence, à savoir que le refus de les ordonner crée pour l’intéressé la menace d’un
+dommage difficile à réparer (ATF 130 II 149 consid. 2.2 ; 127 II 132 consid. 3 =
+RDAF 2002 I 405). En matière de contrôle abstrait des normes, l’octroi de l’effet
+suspensif suppose en outre généralement que les chances de succès du recours
+apparaissent manifestes (Stéphane GRODECKI / Romain JORDAN, Code annoté de
+
+A/2232/2020
+
+- 6/7 -
+
+procédure administrative genevoise, 2017, n. 835 ss ; Claude-Emmanuel DUBEY,
+La procédure de recours devant le Tribunal fédéral, in François BELLANGER /
+Thierry TANQUEREL [éd.], Le contentieux administratif, 2013, 137-178, p. 167).
+4)
+
+En l’espèce, la question principale qui se pose a trait aux buts réels poursuivis
+par la loi et à l'application qui en sera faite par l'administration. L'exposé des motifs
+et les travaux préparatoires – y compris les déclarations du Conseiller d'État lors de
+la séance plénière ayant vu l'adoption de la loi sans renvoi en commission – tendent à
+première vue à montrer que les modifications adoptées ont en fait un but dilatoire qui
+diffère de celui avancé par l'intimé dans ses écritures. Ces éléments, qui devront bien
+entendu être examinés à la lumière des explications au fond de l'intimé ainsi que des
+explications que pourra donner le Conseil d'État sur ses intentions d'application voire
+sa pratique initiale, mais tendent, selon un examen prima facie qui prévaut à ce stade,
+à suggérer que le recours pourrait avoir de bonnes chances de succès.
+À cet égard, il n'apparaît à première vue pas que les conditions posées par la
+jurisprudence pour justifier l'application rétroactive proprement dite d'un acte
+législatif soient remplies, étant précisé que même sans étaiement particulier des
+allégations des recourantes quant aux difficultés que leur poserait l'obligation de
+déposer rétroactivement sur une année et demie environ des demandes d'autorisation
+de construire relatives aux modifications mineures de leurs antennes, de telles
+difficultés apparaissent vraisemblables et conformes à l'expérience générale.
+De plus, la chambre constitutionnelle devrait pouvoir rendre un arrêt à
+relativement brève échéance, l'intimé devant répondre au recours avant le
+11 septembre 2020 et le contrôle abstrait des deux normes mises en cause ne devant
+en principe pas générer d'acte d'instruction autre que l'interpellation du Conseil d'État
+sur le point de l'application prévue ou déjà en cours desdites normes.
+Dès lors, l'effet suspensif sera octroyé au recours.
+
+5)
+
+Le sort des frais de la procédure sera réservé jusqu’à droit jugé au fond.
+
+LA CHAMBRE CONSTITUTIONNELLE
+
+octroie l’effet suspensif au recours ;
+réserve le sort des frais de la procédure jusqu’à droit jugé au fond ;
+dit que conformément aux art. 82 ss de la loi fédérale sur le Tribunal fédéral du
+17 juin 2005 (LTF - RS 173.110), la présente décision peut être portée dans les trente jours
+qui suivent sa notification par-devant le Tribunal fédéral, par la voie du recours en matière
+
+A/2232/2020
+
+- 7/7 -
+
+de droit public ; le mémoire de recours doit indiquer les conclusions, motifs et moyens de
+preuve et porter la signature du recourant ou de son mandataire ; il doit être adressé au
+Tribunal fédéral, 1000 Lausanne 14, par voie postale ou par voie électronique aux
+conditions de l’art. 42 LTF. La présente décision et les pièces en possession du recourant,
+invoquées comme moyens de preuve, doivent être joints à l’envoi ;
+communique la présente décision, en copie, à Me Stephan Kronbichler, avocat des
+recourantes, au Grand Conseil ainsi qu'au Conseil d'État, pour information.
+
+Le président :
+
+Jean-Marc Verniory
+
+Copie conforme de cette décision a été communiquée aux parties.
+Genève, le
+
+la greffière :
+
+A/2232/2020
