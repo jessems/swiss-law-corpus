@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "fr"
-version: "2020-05-08"
-source: "https://www.lexfind.ch/tolv/188242/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus dans le domaine des médias
 (MEM COVID-19)
-du 05.05.2020 (version entrée en vigueur le 08.05.2020)
+du 05.05.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -233,6 +233,20 @@ suites pénales.
 
 5
 
+COVID-19, mesures économiques dans le domaine des médias - O
+
+821.40.65
+
+Art. 6
+Durée de validité
+1
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+2
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst.
+
+6
+
 821.40.65
 
 COVID-19, mesures économiques dans le domaine des médias - O
@@ -242,38 +256,48 @@ Adoption
 Elément touché
 
 05.05.2020
+01.09.2020
 
 Acte
+Art. 6
 
 Type de
 modification
 acte de base
+introduit
 
 Entrée en
 vigueur
 08.05.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 08.05.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 2020_051
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 6
 
 Type de
 modification
 acte de base
+introduit
 
 Adoption
 05.05.2020
+01.09.2020
 
-6
+7
 
 2020_051
+2020_106

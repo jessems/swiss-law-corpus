@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "de"
-version: "2020-05-08"
-source: "https://www.lexfind.ch/tolv/188242/de"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die wirtschaftlichen Massnahmen
 zur Abfederung der Auswirkungen des Coronavirus
 im Bereich der Medien (WMME-COVID-19)
-vom 05.05.2020 (Fassung in Kraft getreten am 08.05.2020)
+vom 05.05.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -223,32 +223,57 @@ COVID-19, wirtschaftliche Massnahmen im Bereich der Medien - V
 
 821.40.65
 
+Art. 6
+Geltungsdauer
+1
+Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
+bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist
+2
+Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
+von einem Jahr nach Artikel 117 KV aus.
+
+6
+
+COVID-19, wirtschaftliche Massnahmen im Bereich der Medien - V
+
+821.40.65
+
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 05.05.2020
+01.09.2020
 
 Berührtes Element
 Erlass
+Art. 6
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 08.05.2020
 2020_051
+11.09.2020
+2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 6
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 05.05.2020
+01.09.2020
 
-6
+7
 
 Inkrafttreten Quelle (ASF seit 2002)
 08.05.2020
 2020_051
+11.09.2020
+2020_106
