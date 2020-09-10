@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "de"
-version: "2020-05-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6518/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMV-Unternehmen-COVID-19)
 
-vom 21.04.2020 (Fassung in Kraft getreten am 08.05.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -107,6 +107,12 @@ beschliesst:
 
 <sup>3</sup> Im Übrigen gelten Artikel 26 ff. WFG insbesondere für die Auskunftspflicht, die Rückforderung zu Unrecht ausgezahlter Beträge und eine allfällige strafrechtliche Verfolgung.
 
+###### Art. 7 Geltungsdauer
+
+<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist
+
+<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus.
+
 2020_042
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -123,6 +129,7 @@ beschliesst:
 | 05.05.2020 | Art. 3 Abs. 1, f) | eingefügt | 08.05.2020 | 2020_050 |
 | 05.05.2020 | Art. 3 Abs. 2, a) | geändert | 08.05.2020 | 2020_050 |
 | 05.05.2020 | Art. 3 Abs. 2, b) | geändert | 08.05.2020 | 2020_050 |
+| 01.09.2020 | Art. 7 | eingefügt | 11.09.2020 | 2020_106 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -138,3 +145,4 @@ beschliesst:
 | Art. 3 Abs. 1, f) | eingefügt | 05.05.2020 | 08.05.2020 | 2020_050 |
 | Art. 3 Abs. 2, a) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
 | Art. 3 Abs. 2, b) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 7 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
