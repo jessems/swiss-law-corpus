@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.62"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/188245/de"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32455"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die wirtschaftlichen Massnahmen
 zur Abfederung der Auswirkungen des Coronavirus
 im Tourismusbereich (WMT-COVID-19)
-vom 14.04.2020 (Fassung in Kraft getreten am 01.04.2020)
+vom 14.04.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -135,15 +135,13 @@ Der FTV darf über das Darlehen zu seinem eigenen Nutzen und/oder zum
 Nutzen der in Artikel 6 Abs. 1 Bst. b TG erwähnten Tourismusträger verfügen. Falls der FTV diese Tourismusträger unterstützt, muss er die Bedingungen nach Absatz 1 Bst. b und d auf diese anwenden und Verträge mit ihnen
 abschliessen.
 Art. 5
-Genehmigung durch den Grossen Rat
+Geltungsdauer
 1
-Diese Verordnung wird innert einem Jahr nach dem Inkrafttreten dem
-Grossen Rat zur Genehmigung unterbreitet, es sei denn, dass ihre Gültigkeit
-vor dieser Frist endet.
+Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
+bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
 2
-Sie bleibt so lange gültig, als die Bundesverordnung 2 vom 13. März 2020
-über Massnahmen zur Bekämpfung des Coronavirus in Kraft ist; Absatz 1
-bleibt vorbehalten.
+Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
+von einem Jahr nach Artikel 117 KV aus.
 
 4
 
@@ -154,29 +152,63 @@ COVID-19, wirtschaftliche Massnahmen im Tourismusberei - V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.04.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Berührtes Element
 Erlass
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+Titel geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.04.2020
+11.09.2020
+11.09.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
 2020_040
+2020_106
+2020_106
+2020_106
+
+Inkrafttreten
+01.04.2020
+11.09.2020
+11.09.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
+2020_040
+2020_106
+2020_106
+2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+Titel geändert
+geändert
+geändert
 
 Beschluss
 14.04.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 5
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.04.2020
-2020_040
