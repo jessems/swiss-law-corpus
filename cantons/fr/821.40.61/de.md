@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "de"
-version: "2020-06-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6539/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus
 
 (WMV-COVID-19)
 
-vom 06.04.2020 (Fassung in Kraft getreten am 03.06.2020)
+vom 06.04.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -76,11 +76,11 @@ beschliesst:
 
 <sup>1</sup> Allfällige finanzielle Unterstützungen für weitere spezifischen Zweige wirtschaftlicher Tätigkeiten werden in besonderen Verordnungen geregelt.
 
-###### Art. 7 Genehmigung des Grossen Rates
+###### Art. 7 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung wird innert einem Jahr nach dem Inkrafttreten dem Grossen Rat zur Genehmigung unterbreitet, es sei denn, dass ihre Gültigkeit vor dieser Frist endet.
+<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
 
-<sup>2</sup> Sie bleibt so lange gültig, als die Bundesverordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus in Kraft ist; Absatz 1 bleibt vorbehalten.
+<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus.
 
 2020_037
 
@@ -90,6 +90,9 @@ beschliesst:
 |---|---|---|---|---|
 | 06.04.2020 | Erlass | Grunderlass | 13.03.2020 | 2020_037 |
 | 03.06.2020 | Art. 2 Abs. 1 | geändert | 03.06.2020 | 2020_071 |
+| 01.09.2020 | Art. 7 | Titel geändert | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 7 Abs. 1 | geändert | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 7 Abs. 2 | geändert | 11.09.2020 | 2020_106 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -97,3 +100,6 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.04.2020 | 13.03.2020 | 2020_037 |
 | Art. 2 Abs. 1 | geändert | 03.06.2020 | 03.06.2020 | 2020_071 |
+| Art. 7 | Titel geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 7 Abs. 1 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 7 Abs. 2 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |

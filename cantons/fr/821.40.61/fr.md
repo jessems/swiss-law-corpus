@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "fr"
-version: "2020-06-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6539/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques à la suite du coronavirus
 
 (OME COVID-19)
 
-du 06.04.2020 (version entrée en vigueur le 03.06.2020)
+du 06.04.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -76,11 +76,11 @@ Arrête:
 
 <sup>1</sup> D'éventuels soutiens financiers en faveur d'autres secteurs d'activités économiques spécifiques font l'objet d'ordonnances séparées.
 
-###### Art. 7 Approbation du Grand Conseil
+###### Art. 7 Durée de validité
 
-<sup>1</sup> La présente ordonnance est soumise à l'approbation du Grand Conseil dans un délai d'une année à compter de son entrée en vigueur, à moins qu'elle ne cesse de produire ses effets avant cette échéance.
+<sup>1</sup> Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
 
-<sup>2</sup> Elle porte effet aussi longtemps que l'ordonnance fédérale 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus est en vigueur, sous réserve de l'alinéa 1.
+<sup>2</sup> A défaut d'approbation par le Grand Conseil, elle expire au terme du délai d'une année prévu par l'article 117 Cst.
 
 2020_037
 
@@ -90,6 +90,9 @@ Arrête:
 |---|---|---|---|---|
 | 06.04.2020 | Acte | acte de base | 13.03.2020 | 2020_037 |
 | 03.06.2020 | Art. 2 al. 1 | modifié | 03.06.2020 | 2020_071 |
+| 01.09.2020 | Art. 7 | titre modifié | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 7 al. 1 | modifié | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 7 al. 2 | modifié | 11.09.2020 | 2020_106 |
 
 # Tableau des modifications – Par article
 
@@ -97,3 +100,6 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 06.04.2020 | 13.03.2020 | 2020_037 |
 | Art. 2 al. 1 | modifié | 03.06.2020 | 03.06.2020 | 2020_071 |
+| Art. 7 | titre modifié | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 7 al. 1 | modifié | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 7 al. 2 | modifié | 01.09.2020 | 11.09.2020 | 2020_106 |
