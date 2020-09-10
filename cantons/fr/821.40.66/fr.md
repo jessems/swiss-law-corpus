@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.66"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung"
 lang: "fr"
-version: "2020-06-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.66/versions/6540/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.66/versions/6588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32658"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OMEF COVID-19)
 
-du 03.06.2020 (version entrée en vigueur le 03.06.2020)
+du 03.06.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -107,6 +107,12 @@ Arrête:
 
 <sup>3</sup> Elle est menée par le SOPFA. Elle requiert des moyens de communication et l'engagement de personnel auxiliaire spécialisé en conseil de carrière aux adultes, à hauteur de deux équivalents plein-temps (EPT). Un montant de 100'000 francs, extrait de celui qui est prévu à l'article 2 al. 1 let. a de la présente ordonnance, est alloué à cet effet.
 
+###### Art. 7 Durée de validité
+
+<sup>1</sup> Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+
+<sup>2</sup> A défaut d'approbation par le Grand Conseil, elle expire au terme du délai d'une année prévu par l'article 117 Cst.
+
 2020_072
 
 # Tableau des modifications – Par date d'adoption
@@ -114,9 +120,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 03.06.2020 | Acte | acte de base | 03.06.2020 | 2020_072 |
+| 01.09.2020 | Art. 7 | introduit | 11.09.2020 | 2020_106 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 03.06.2020 | 03.06.2020 | 2020_072 |
+| Art. 7 | introduit | 01.09.2020 | 11.09.2020 | 2020_106 |
