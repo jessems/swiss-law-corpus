@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.72"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind"
 lang: "de"
-version: "2020-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.72/versions/6543/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.72/versions/6589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32660"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMPA-COVID-19)
 
-vom 03.06.2020 (Fassung in Kraft getreten am 01.06.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -78,6 +78,12 @@ beschliesst:
 
 <sup>1</sup> Es wird eine Zusammenarbeit zwischen dem KSA und der Hochschule für Soziale Arbeit Freiburg (HSA-FR) eingeführt, um die Auswirkungen der Corona-Krise in den nächsten Monaten zu bestimmen und einer Verschlechterung der armutsgefährdeten Situationen vorzubeugen, namentlich durch eine Erhebung, die eine Einschätzung der Profile und der besonderen Bedürfnisse erlaubt, die mit der Krise aufgetaucht sind.
 
+###### Art. 7 Geltungsdauer
+
+<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
+
+<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus.
+
 2020_074
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -85,9 +91,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 03.06.2020 | Erlass | Grunderlass | 01.06.2020 | 2020_074 |
+| 01.09.2020 | Art. 7 | eingefügt | 11.09.2020 | 2020_106 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.06.2020 | 01.06.2020 | 2020_074 |
+| Art. 7 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
