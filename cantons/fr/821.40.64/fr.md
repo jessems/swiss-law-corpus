@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "fr"
-version: "2020-05-08"
-source: "https://www.lexfind.ch/tolv/188247/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien et du conseil
 aux entreprises (OME-entreprises COVID-19)
-du 21.04.2020 (version entrée en vigueur le 08.05.2020)
+du 21.04.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -176,6 +176,20 @@ en matière d'obligation de renseigner, de restitution de l'indu ou encore
 d'éventuelles poursuites pénales.
 4
 
+COVID-19, soutien et conseil aux entreprises - O
+
+821.40.64
+
+Art. 7
+Durée de validité
+1
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+2
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst.
+
+5
+
 821.40.64
 
 COVID-19, soutien et conseil aux entreprises - O
@@ -194,6 +208,7 @@ Elément touché
 05.05.2020
 05.05.2020
 05.05.2020
+01.09.2020
 
 Acte
 Art. 3 al. 1
@@ -205,6 +220,7 @@ Art. 3 al. 1, e)
 Art. 3 al. 1, f)
 Art. 3 al. 2, a)
 Art. 3 al. 2, b)
+Art. 7
 
 Type de
 modification
@@ -218,6 +234,7 @@ introduit
 introduit
 modifié
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -231,6 +248,7 @@ vigueur
 08.05.2020
 08.05.2020
 08.05.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
@@ -246,6 +264,7 @@ vigueur
 08.05.2020
 08.05.2020
 08.05.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
@@ -259,6 +278,7 @@ Source (ROF depuis 2002)
 2020_050
 2020_050
 2020_050
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
@@ -272,6 +292,7 @@ Art. 3 al. 1, e)
 Art. 3 al. 1, f)
 Art. 3 al. 2, a)
 Art. 3 al. 2, b)
+Art. 7
 
 Type de
 modification
@@ -285,6 +306,7 @@ introduit
 introduit
 modifié
 modifié
+introduit
 
 Adoption
 21.04.2020
@@ -297,8 +319,9 @@ Adoption
 05.05.2020
 05.05.2020
 05.05.2020
+01.09.2020
 
-5
+6
 
 2020_042
 2020_050
@@ -310,3 +333,4 @@ Adoption
 2020_050
 2020_050
 2020_050
+2020_106
