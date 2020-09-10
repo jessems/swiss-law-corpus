@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.32"
 title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "de"
-version: "2020-06-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.32/versions/6544/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.32/versions/6580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor
 
-vom 14.04.2020 (Fassung in Kraft getreten am 03.06.2020)
+vom 14.04.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -93,7 +93,9 @@ beschliesst:
 
 ###### Art. 10 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung gilt bis 20. September 2020.
+<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
+
+<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus.
 
 2020_039
 
@@ -111,6 +113,8 @@ beschliesst:
 | 09.06.2020 | Art. 8 Abs. 1, a) | aufgehoben | 03.06.2020 | 2020_075 |
 | 09.06.2020 | Art. 8 Abs. 1, b) | aufgehoben | 03.06.2020 | 2020_075 |
 | 09.06.2020 | Art. 10 | eingefügt | 03.06.2020 | 2020_075 |
+| 01.09.2020 | Art. 10 Abs. 1 | geändert | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 10 Abs. 2 | eingefügt | 11.09.2020 | 2020_106 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -126,3 +130,5 @@ beschliesst:
 | Art. 8 Abs. 1, a) | aufgehoben | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 8 Abs. 1, b) | aufgehoben | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 10 | eingefügt | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 10 Abs. 1 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 10 Abs. 2 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
