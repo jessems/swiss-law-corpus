@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "de"
-version: "2020-05-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.65/versions/6519/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.65/versions/6587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMME-COVID-19)
 
-vom 05.05.2020 (Fassung in Kraft getreten am 08.05.2020)
+vom 05.05.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -120,6 +120,12 @@ beschliesst:
 
 <sup>2</sup> Im Übrigen gelten Artikel 26–28 des Gesetzes vom 3. Oktober 1996 über die Wirtschaftsförderung (WFG) und Artikel 28 und 29 WFR über die Pflichten des Empfängers, die Rückerstattung zu Unrecht geleisteter Zahlungen und die strafrechtliche Verfolgung.
 
+###### Art. 6 Geltungsdauer
+
+<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist
+
+<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus.
+
 2020_051
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -127,9 +133,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 05.05.2020 | Erlass | Grunderlass | 08.05.2020 | 2020_051 |
+| 01.09.2020 | Art. 6 | eingefügt | 11.09.2020 | 2020_106 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.05.2020 | 08.05.2020 | 2020_051 |
+| Art. 6 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
