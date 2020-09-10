@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.32"
 title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "fr"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188762/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance d'application de l'ordonnance fédérale
 sur l'atténuation des conséquences économiques
 du coronavirus (COVID-19) dans le secteur de la culture
-du 14.04.2020 (version entrée en vigueur le 03.06.2020)
+du 14.04.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 79 al. 1 et 117 de la Constitution du canton de Fribourg du
@@ -144,7 +144,10 @@ Les dispositions pénales sont réservées.
 Art. 10
 Durée de validité
 1
-Cette ordonnance porte effet jusqu'au 20 septembre 2020.
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+2
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst.
 
 4
 
@@ -167,6 +170,8 @@ Elément touché
 09.06.2020
 09.06.2020
 09.06.2020
+01.09.2020
+01.09.2020
 
 Acte
 Art. 1 al. 1
@@ -178,6 +183,8 @@ Art. 8 al. 1
 Art. 8 al. 1, a)
 Art. 8 al. 1, b)
 Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
 
 Type de
 modification
@@ -190,6 +197,8 @@ modifié
 modifié
 abrogé
 abrogé
+introduit
+modifié
 introduit
 
 Entrée en
@@ -204,6 +213,8 @@ vigueur
 03.06.2020
 03.06.2020
 03.06.2020
+11.09.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
@@ -219,6 +230,8 @@ vigueur
 03.06.2020
 03.06.2020
 03.06.2020
+11.09.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
@@ -232,6 +245,8 @@ Source (ROF depuis 2002)
 2020_075
 2020_075
 2020_075
+2020_106
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
@@ -245,6 +260,8 @@ Art. 8 al. 1
 Art. 8 al. 1, a)
 Art. 8 al. 1, b)
 Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
 
 Type de
 modification
@@ -258,6 +275,8 @@ modifié
 abrogé
 abrogé
 introduit
+modifié
+introduit
 
 Adoption
 14.04.2020
@@ -270,6 +289,8 @@ Adoption
 09.06.2020
 09.06.2020
 09.06.2020
+01.09.2020
+01.09.2020
 
 5
 
@@ -283,3 +304,5 @@ Adoption
 2020_075
 2020_075
 2020_075
+2020_106
+2020_106
