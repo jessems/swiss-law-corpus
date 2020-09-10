@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "fr"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188669/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.61
 Ordonnance sur les mesures économiques à la suite
 du coronavirus (OME COVID-19)
-du 06.04.2020 (version entrée en vigueur le 03.06.2020)
+du 06.04.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'ordonnance fédérale 2 du 13 mars 2020 sur les mesures destinées à lutter
@@ -104,15 +104,12 @@ Soutien sectoriel spécifique – Autres secteurs économiques
 1
 D'éventuels soutiens financiers en faveur d'autres secteurs d'activités économiques spécifiques font l'objet d'ordonnances séparées.
 Art. 7
-Approbation du Grand Conseil
+Durée de validité
 1
-La présente ordonnance est soumise à l'approbation du Grand Conseil dans
-un délai d'une année à compter de son entrée en vigueur, à moins qu'elle ne
-cesse de produire ses effets avant cette échéance.
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
 2
-Elle porte effet aussi longtemps que l'ordonnance fédérale 2 du 13 mars
-2020 sur les mesures destinées à lutter contre le coronavirus est en vigueur,
-sous réserve de l'alinéa 1.
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst.
 
 3
 
@@ -126,19 +123,31 @@ Elément touché
 
 06.04.2020
 03.06.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Acte
 Art. 2 al. 1
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
 
 Type de
 modification
 acte de base
+modifié
+titre modifié
+modifié
 modifié
 
 Entrée en
 vigueur
 13.03.2020
 03.06.2020
+11.09.2020
+11.09.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
@@ -146,27 +155,45 @@ Entrée en
 vigueur
 13.03.2020
 03.06.2020
+11.09.2020
+11.09.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 2020_037
 2020_071
+2020_106
+2020_106
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2 al. 1
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 2
 
 Type de
 modification
 acte de base
 modifié
+titre modifié
+modifié
+modifié
 
 Adoption
 06.04.2020
 03.06.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 4
 
 2020_037
 2020_071
+2020_106
+2020_106
+2020_106

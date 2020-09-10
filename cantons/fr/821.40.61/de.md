@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "de"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188669/de"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.61
 Verordnung über die wirtschaftlichen Massnahmen infolge
 des Coronavirus (WMV-COVID-19)
-vom 06.04.2020 (Fassung in Kraft getreten am 03.06.2020)
+vom 06.04.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Bundesverordnung 2 vom 13. März 2020 über Massnahmen
@@ -113,15 +113,13 @@ Spezifische Unterstützung für gewisse Wirtschaftszweige – Weitere Wirtschaft
 Allfällige finanzielle Unterstützungen für weitere spezifischen Zweige
 wirtschaftlicher Tätigkeiten werden in besonderen Verordnungen geregelt.
 Art. 7
-Genehmigung des Grossen Rates
+Geltungsdauer
 1
-Diese Verordnung wird innert einem Jahr nach dem Inkrafttreten dem
-Grossen Rat zur Genehmigung unterbreitet, es sei denn, dass ihre Gültigkeit
-vor dieser Frist endet.
+Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
+bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
 2
-Sie bleibt so lange gültig, als die Bundesverordnung 2 vom 13. März 2020
-über Massnahmen zur Bekämpfung des Coronavirus in Kraft ist; Absatz 1
-bleibt vorbehalten.
+Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
+von einem Jahr nach Artikel 117 KV aus.
 
 3
 
@@ -132,38 +130,72 @@ COVID-19, wirtschaftliche Massnahmen – V
 Beschluss
 06.04.2020
 03.06.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 Berührtes Element
 Erlass
 Art. 2 Abs. 1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
+Titel geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 13.03.2020
-2020_037
 03.06.2020
+11.09.2020
+11.09.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
+2020_037
 2020_071
+2020_106
+2020_106
+2020_106
+
+Inkrafttreten
+13.03.2020
+03.06.2020
+11.09.2020
+11.09.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
+2020_037
+2020_071
+2020_106
+2020_106
+2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 2 Abs. 1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+Titel geändert
+geändert
 geändert
 
 Beschluss
 06.04.2020
 03.06.2020
+01.09.2020
+01.09.2020
+01.09.2020
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-13.03.2020
-2020_037
-03.06.2020
-2020_071
