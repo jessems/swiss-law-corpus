@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.62"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich"
 lang: "fr"
-version: "2020-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.62/versions/6515/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.62/versions/6584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32455"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (MET COVID-19)
 
-du 14.04.2020 (version entrée en vigueur le 01.04.2020)
+du 14.04.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -83,11 +83,11 @@ Arrête:
 
 <sup>2</sup> L'UFT est libre de disposer dudit prêt pour son usage propre et/ou pour celui des organismes touristiques prévus à l'article 6 al. 1 let. b LT. En cas de soutien auxdits organismes, l'UFT est tenue d'appliquer les conditions de l'alinéa 1 let. b et d et de conclure des contrats avec ceux-là.
 
-###### Art. 5 Approbation du Grand Conseil
+###### Art. 5 Durée de validité
 
-<sup>1</sup> La présente ordonnance est soumise à l'approbation du Grand Conseil dans un délai d'une année à compter de son entrée en vigueur, à moins qu'elle ne cesse de produire ses effets avant cette échéance.
+<sup>1</sup> Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
 
-<sup>2</sup> Elle porte effet aussi longtemps que l'ordonnance fédérale 2 du 13 mars 2020 sur les mesures destinées à lutter contre le coronavirus est en vigueur, sous réserve de l'alinéa 1.
+<sup>2</sup> A défaut d'approbation par le Grand Conseil, elle expire au terme du délai d'une année prévu par l'article 117 Cst.
 
 2020_040
 
@@ -96,9 +96,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.04.2020 | Acte | acte de base | 01.04.2020 | 2020_040 |
+| 01.09.2020 | Art. 5 | titre modifié | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 5 al. 1 | modifié | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 5 al. 2 | modifié | 11.09.2020 | 2020_106 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.04.2020 | 01.04.2020 | 2020_040 |
+| Art. 5 | titre modifié | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 5 al. 1 | modifié | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 5 al. 2 | modifié | 01.09.2020 | 11.09.2020 | 2020_106 |
