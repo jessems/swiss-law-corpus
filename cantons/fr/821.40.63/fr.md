@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "fr"
-version: "2020-06-09"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6545/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OMEB COVID-19)
 
-du 21.04.2020 (version entrée en vigueur le 09.06.2020)
+du 21.04.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -110,6 +110,12 @@ Arrête:
 
 <sup>4</sup> Les dispositions pénales de l'article 41 LSub sont applicables au demeurant.
 
+###### Art. 6 Durée de validité
+
+<sup>1</sup> Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+
+<sup>2</sup> A défaut d'approbation par le Grand Conseil, elle expire au terme du délai d'une année prévu par l'article 117 Cst.
+
 2020_041
 
 # Tableau des modifications – Par date d'adoption
@@ -137,6 +143,7 @@ Arrête:
 | 09.06.2020 | Art. 3 al. 1a, b) | modifié | 09.06.2020 | 2020_076 |
 | 09.06.2020 | Art. 3 al. 1a, c) | modifié | 09.06.2020 | 2020_076 |
 | 09.06.2020 | Art. 3 al. 1a, d) | modifié | 09.06.2020 | 2020_076 |
+| 01.09.2020 | Art. 6 | introduit | 11.09.2020 | 2020_106 |
 
 # Tableau des modifications – Par article
 
@@ -163,3 +170,4 @@ Arrête:
 | Art. 4 al. 1, d) | introduit | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 4 al. 2a | introduit | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 4 al. 4 | introduit | 05.05.2020 | 08.05.2020 | 2020_049 |
+| Art. 6 | introduit | 01.09.2020 | 11.09.2020 | 2020_106 |
