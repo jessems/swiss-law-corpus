@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.66"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung"
 lang: "de"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188670/de"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32658"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch die
 Unterstützung der Berufsberatung und der Berufsbildung
 (WMV-Bildung-COVID-19)
-vom 03.06.2020 (Fassung in Kraft getreten am 03.06.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -210,9 +210,9 @@ Arbeitslosigkeit oder die Sozialhilfe erspart wird;
 
 COVID-19, Unterstützung der Berufsberatung und der Berufsbildung – V
 
-b)
-
 821.40.66
+
+b)
 
 den betroffenen Personen geholfen wird, so rasch wie möglich eine geeignete Lösung zu finden, dank der sie sich auf dem Arbeitsmarkt neu
 ausrichten können;
@@ -227,6 +227,14 @@ Das BEA ist für sie zuständig. Die Massnahme erfordert Kommunikationsmittel un
 das auf die Laufbahnberatung für Erwachsene spezialisiert ist. Zu diesem
 Zweck werden dem Betrag gemäss Artikel 2 Abs. 1 Bst. a 100'000 Franken
 entnommen
+Art. 7
+Geltungsdauer
+1
+Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
+bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
+2
+Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
+von einem Jahr nach Artikel 117 KV aus.
 
 6
 
@@ -237,29 +245,39 @@ COVID-19, Unterstützung der Berufsberatung und der Berufsbildung – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 03.06.2020
+01.09.2020
 
 Berührtes Element
 Erlass
+Art. 7
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 03.06.2020
 2020_072
+11.09.2020
+2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 7
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 03.06.2020
+01.09.2020
 
 7
 
 Inkrafttreten Quelle (ASF seit 2002)
 03.06.2020
 2020_072
+11.09.2020
+2020_106

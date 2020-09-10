@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.66"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der Berufsberatung und der Berufsbildung"
 lang: "fr"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188670/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32658"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien à
 l'orientation et à la formation professionnelle (OMEF
 COVID-19)
-du 03.06.2020 (version entrée en vigueur le 03.06.2020)
+du 03.06.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -234,6 +234,14 @@ adultes, à hauteur de deux équivalents plein-temps (EPT). Un montant de
 100'000 francs, extrait de celui qui est prévu à l'article 2 al. 1 let. a de la présente ordonnance, est alloué à cet effet.
 2
 
+Art. 7
+Durée de validité
+1
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+2
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst.
+
 6
 
 821.40.66
@@ -245,38 +253,48 @@ Adoption
 Elément touché
 
 03.06.2020
+01.09.2020
 
 Acte
+Art. 7
 
 Type de
 modification
 acte de base
+introduit
 
 Entrée en
 vigueur
 03.06.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 03.06.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 2020_072
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 7
 
 Type de
 modification
 acte de base
+introduit
 
 Adoption
 03.06.2020
+01.09.2020
 
 7
 
 2020_072
+2020_106
