@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der lokalen Wirtschaft"
 lang: "de"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188668/de"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190974/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die wirtschaftlichen Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch die
 Unterstützung der lokalen Wirtschaft (ULWV-COVID-19)
-vom 03.06.2020 (Fassung in Kraft getreten am 03.06.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -129,40 +129,67 @@ ein, dass ihre oder seine Personendaten im Rahmen des Zwecks dieser Verordnung b
 Art. 9
 Geltungsdauer
 1
-Diese Verordnung gilt bis 31. Dezember 2021.
+Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
+bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
+2
+Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
+von einem Jahr nach Artikel 117 KV aus.
 
 3
 
-COVID-19, Unterstützung der lokalen Wirtschaft – V
-
 821.40.53
 
+COVID-19, Unterstützung der lokalen Wirtschaft – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 03.06.2020
+01.09.2020
+01.09.2020
 
 Berührtes Element
 Erlass
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 03.06.2020
+11.09.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
 2020_070
+2020_106
+2020_106
+
+Inkrafttreten
+03.06.2020
+11.09.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
+2020_070
+2020_106
+2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 
 Beschluss
 03.06.2020
+01.09.2020
+01.09.2020
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-03.06.2020
-2020_070

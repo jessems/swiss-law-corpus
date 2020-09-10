@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der lokalen Wirtschaft"
 lang: "fr"
-version: "2020-06-03"
-source: "https://www.lexfind.ch/tolv/188668/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien à l'économie
 locale et de proximité (OMEL COVID-19)
-du 03.06.2020 (version entrée en vigueur le 03.06.2020)
+du 03.06.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -129,7 +129,10 @@ données personnelles soient traitées dans le cadre du but poursuivi par la pr�
 Art. 9
 Durée de validité
 1
-La présente ordonnance porte effet jusqu'au 31 décembre 2021.
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+2
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst.
 
 3
 
@@ -142,38 +145,58 @@ Adoption
 Elément touché
 
 03.06.2020
+01.09.2020
+01.09.2020
 
 Acte
+Art. 9 al. 1
+Art. 9 al. 2
 
 Type de
 modification
 acte de base
+modifié
+introduit
 
 Entrée en
 vigueur
 03.06.2020
+11.09.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 03.06.2020
+11.09.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 2020_070
+2020_106
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 9 al. 1
+Art. 9 al. 2
 
 Type de
 modification
 acte de base
+modifié
+introduit
 
 Adoption
 03.06.2020
+01.09.2020
+01.09.2020
 
 4
 
 2020_070
+2020_106
+2020_106
