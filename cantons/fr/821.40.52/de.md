@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.52"
 title: "Verordnung über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden"
 lang: "de"
-version: "2020-05-29"
-source: "https://www.lexfind.ch/tolv/188667/de"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32656"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.52
 Verordnung über eine zeitlich begrenzte Änderung
 bestimmter Fristen der Gesetzgebung über die Gemeinden
-vom 03.06.2020 (Fassung in Kraft getreten am 29.05.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -101,10 +101,12 @@ Beschlüsse, die während der Dauer der Gültigkeit dieser Verordnung getroffen 
 Art. 7
 Gültigkeit
 1
-Diese Verordnung läuft am 31. Dezember 2020 aus.
+Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
+bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
 2
-Sie behält ihre Wirkung auch über ihr Ablaufdatum hinaus für Beschlüsse
-der Gemeinden, die in Anwendung ihrer Bestimmungen während ihrer Geltungsdauer gefasst werden.
+Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
+von einem Jahr nach Artikel 117 KV aus. Für kommunale Beschlüsse, die in
+Anwendung ihrer Bestimmungen während ihrer Geltungsdauer gefasst wurden, ist sie auch nach ihrem Ablauf gültig.
 3
 Die Vollzugsorgane für die amtlichen Publikationen sorgen dafür, dass die
 zeitlich begrenzten Änderungen dieser Verordnung in den betroffenen Erlassen klar angezeigt werden.
@@ -118,29 +120,53 @@ COVID-19, Fristen der Gesetzgebung über die Gemeinden – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 03.06.2020
+01.09.2020
+01.09.2020
 
 Berührtes Element
 Erlass
+Art. 7 Abs. 1
+Art. 7 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 29.05.2020
+11.09.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
 2020_069
+2020_106
+2020_106
+
+Inkrafttreten
+29.05.2020
+11.09.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
+2020_069
+2020_106
+2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 7 Abs. 1
+Art. 7 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 03.06.2020
+01.09.2020
+01.09.2020
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-29.05.2020
-2020_069

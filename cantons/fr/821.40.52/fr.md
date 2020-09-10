@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.52"
 title: "Verordnung über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden"
 lang: "fr"
-version: "2020-05-29"
-source: "https://www.lexfind.ch/tolv/188667/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32656"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.52
 Ordonnance modifiant temporairement certains délais
 relevant de la législation sur les communes
-du 03.06.2020 (version entrée en vigueur le 29.05.2020)
+du 03.06.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -104,10 +104,12 @@ prises durant la durée de validité de la présente ordonnance, à vingt jours.
 Art. 7
 Durée de validité
 1
-La présente ordonnance expire le 31 décembre 2020.
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
 2
-Elle déploie ses effets même au-delà de son expiration pour les décisions
-communales prises en application de ses dispositions durant sa durée de validité.
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst. Elle déploie ses effets même au-delà
+de son expiration pour les décisions communales prises en application de ses
+dispositions durant sa durée de validité.
 3
 Les organes chargés des publications officielles veillent à ce que les modifications temporaires prévues par la présente ordonnance soient signalées clairement dans les actes concernés.
 
@@ -122,38 +124,58 @@ Adoption
 Elément touché
 
 03.06.2020
+01.09.2020
+01.09.2020
 
 Acte
+Art. 7 al. 1
+Art. 7 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Entrée en
 vigueur
 29.05.2020
+11.09.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 29.05.2020
+11.09.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 2020_069
+2020_106
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 7 al. 1
+Art. 7 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Adoption
 03.06.2020
+01.09.2020
+01.09.2020
 
 4
 
 2020_069
+2020_106
+2020_106
