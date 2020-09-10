@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.72"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188671/de"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32660"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch
 Unterstützung von Personen, die erstmals von Prekarität
 betroffen und armutsgefährdet sind (WMPA-COVID-19)
-vom 03.06.2020 (Fassung in Kraft getreten am 01.06.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -106,7 +106,14 @@ Es wird eine Zusammenarbeit zwischen dem KSA und der Hochschule für
 Soziale Arbeit Freiburg (HSA-FR) eingeführt, um die Auswirkungen der Corona-Krise in den nächsten Monaten zu bestimmen und einer Verschlechterung der armutsgefährdeten Situationen vorzubeugen, namentlich durch eine
 Erhebung, die eine Einschätzung der Profile und der besonderen Bedürfnisse
 erlaubt, die mit der Krise aufgetaucht sind.
-
+Art. 7
+Geltungsdauer
+1
+Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
+bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
+2
+Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
+von einem Jahr nach Artikel 117 KV aus.
 3
 
 COVID-19, Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind – V
@@ -116,29 +123,39 @@ COVID-19, Personen, die erstmals von Prekarität betroffen und armutsgefährdet 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 03.06.2020
+01.09.2020
 
 Berührtes Element
 Erlass
+Art. 7
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.06.2020
 2020_074
+11.09.2020
+2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 7
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 03.06.2020
+01.09.2020
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.06.2020
 2020_074
+11.09.2020
+2020_106

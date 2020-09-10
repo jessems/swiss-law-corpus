@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.72"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind"
 lang: "fr"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188671/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32660"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien aux
 personnes nouvellement précarisées et à risque de pauvreté
 (OMEP COVID-19)
-du 03.06.2020 (version entrée en vigueur le 01.06.2020)
+du 03.06.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -111,6 +111,13 @@ Collaboration avec la HETS-FR – Veille et enquête
 Une collaboration entre le SASoc et la Haute Ecole de travail social Fribourg (HETS-FR) est instaurée afin d'établir les conséquences dans les mois
 à venir de la crise COVID et les moyens pour prévenir la détérioration des situations à risque de pauvreté, notamment par le biais d'une enquête permettant de prendre la mesure des profils et besoins spécifiques qui ont émergé
 avec la crise.
+Art. 7
+Durée de validité
+1
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+2
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst.
 
 3
 
@@ -124,38 +131,48 @@ Adoption
 Elément touché
 
 03.06.2020
+01.09.2020
 
 Acte
+Art. 7
 
 Type de
 modification
 acte de base
+introduit
 
 Entrée en
 vigueur
 01.06.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.06.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
 2020_074
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 7
 
 Type de
 modification
 acte de base
+introduit
 
 Adoption
 03.06.2020
+01.09.2020
 
 4
 
 2020_074
+2020_106
