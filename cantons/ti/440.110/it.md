@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "440.110"
 title: "Regolamento della legge sul sostegno alla cultura"
 lang: "it"
-version: "2017-04-28"
-source: "https://www.lexfind.ch/tolv/131544/it"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190984/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23404"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ Generalità
 Dipartimento competente
 Art. 1
 Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento) è
-competente per l’applicazione della legge sul sostegno alla cultura del 16 dicembre 2013 (di
-seguito legge) e del presente regolamento.
+competente per l’applicazione della legge sul sostegno alla cultura del 16 dicembre 2013 (di seguito
+legge) e del presente regolamento.
 Capitolo secondo
 Istituti e programmi culturali
 Elenchi e modalità di gestione
@@ -60,25 +60,23 @@ c) l’istituzione di premi e borse per la creazione e la produzione artistica.
 considera tutti gli elementi di cui all’art. 9 cpv. 2 della legge.
 3Il sostegno alle pubblicazioni avviene conformemente alle norme del Capitolo quarto.
 4L’istituzione di premi e borse avviene conformemente all’art. 7.
-
-1
-
-440.110
 Tutela del patrimonio
 1Il sostegno a progetti pubblici o privati atti a garantire la tutela del patrimonio materiale
 Art. 4
-e immateriale della cultura e lingua italiane di cui all’art. 9 cpv. 2 lett. a) della legge avviene
-mediante l’acquisto di opere, il finanziamento della loro catalogazione, conservazione o restauro e
-di tutti gli interventi atti a mettere in luce tale patrimonio secondo quanto disposto dal programma
-di cui all’art. 3 cpv. 2.
+e immateriale della cultura e lingua italiane di cui all’art. 9 cpv. 2 lett. a) della legge avviene mediante
+l’acquisto di opere, il finanziamento della loro catalogazione, conservazione o restauro e di tutti gli
+1
+
+440.110
+interventi atti a mettere in luce tale patrimonio secondo quanto disposto dal programma di cui all’art.
+3 cpv. 2.
 2I relativi contributi sono autorizzati in base alle competenze decisionali di cui all’art. 23.
 Misure puntuali e programmi a termine
-1La promozione di misure puntuali, programmi a termine di ricerca o di
+1La promozione di misure puntuali, programmi a termine di ricerca o di documentazione
 Art. 5
-documentazione che valorizzino l’identità linguistica, storica, sociale e culturale del Cantone di cui
-all’art. 9 cpv. 2 lett. b) della legge avviene mediante la stipulazione di apposite convenzioni o
-l’approvazione di appositi regolamenti interni da parte del Dipartimento nell’ambito del programma
-di cui all’art. 3 cpv. 2.
+che valorizzino l’identità linguistica, storica, sociale e culturale del Cantone di cui all’art. 9 cpv. 2 lett.
+b) della legge avviene mediante la stipulazione di apposite convenzioni o l’approvazione di appositi
+regolamenti interni da parte del Dipartimento nell’ambito del programma di cui all’art. 3 cpv. 2.
 2Ogni programma a termine è sottoposto alla responsabilità di una commissione scientifica
 indipendente.
 Attività, associazioni, scambi ed eventi culturali
@@ -89,25 +87,24 @@ la stipulazione di apposite convenzioni, di regola pluriennali, o mediante decis
 nell’ambito del programma di cui all’art. 3 cpv. 2. I relativi contributi sono autorizzati in base alle
 competenze decisionali di cui all’art. 23.
 2Una parte degli eventi di cui al cpv. 1, nei quali la rappresentanza dell’italianità e della cultura
-ticinese è particolarmente significativa, può essere sostenuta anche qualora si svolga al di fuori
-dei confini cantonali.
+ticinese è particolarmente significativa, può essere sostenuta anche qualora si svolga al di fuori dei
+confini cantonali.
 Premi e borse per la creazione e produzione artistica
 1Il Dipartimento può bandire concorsi dotati di premi e borse concernenti la creazione
 Art. 7
 artistica legati alla cultura e lingua italiane.
-2La valutazione delle opere e la graduatoria sono delegate di volta in volta a una giuria
-indipendente designata dal Dipartimento.
-Gestione e ripartizione dell’Aiuto federale
-per la salvaguardia e la promozione della cultura
-e lingua italiane
+2La valutazione delle opere e la graduatoria sono delegate di volta in volta a una giuria indipendente
+designata dal Dipartimento.
+Gestione e ripartizione dell’Aiuto federale per la salvaguardia e la promozione della cultura e lingua
+italiane
 1L’Aiuto federale viene iscritto in uno speciale centro costo attribuito al Dipartimento.
 Art. 8
 2Esso viene annualmente ripartito in sede di preventivo e di consuntivo ed è volto a sostenere
 prioritariamente i progetti previsti dal programma di cui all’art. 3 cpv. 2. Esso è pure utilizzato per
-sostenere l’edizione e l’acquisto di pubblicazioni di cui all’art. 3 cpv. 3, nonché i premi e le borse
-per la creazione e la produzione artistica di cui all’art. 7.
-3Il Dipartimento allestisce per il Consiglio di Stato e pubblica regolarmente i preventivi ed i
-resoconti annuali da presentare alle competenti istanze federali.
+sostenere l’edizione e l’acquisto di pubblicazioni di cui all’art. 3 cpv. 3, nonché i premi e le borse per
+la creazione e la produzione artistica di cui all’art. 7.
+3Il Dipartimento allestisce per il Consiglio di Stato e pubblica regolarmente i preventivi ed i resoconti
+annuali da presentare alle competenti istanze federali.
 Capitolo quarto
 Accreditamento, contributi e patrocinio ad attività e creazioni culturali
 Criteri di accreditamento
@@ -125,18 +122,18 @@ campo cinematografico sono applicabili la legge sul cinema del 9 novembre 2005 e
 regolamento.
 3L’accreditamento è necessario per accedere alle diverse fonti di sostegno diretto o indiretto
 cantonali ed è a tempo determinato.
-2
-
-440.110
 4Di regola non vengono accreditate attività e progetti a scopo prevalentemente commerciale.
-
 Beneficiari dei contributi
 1Di regola il beneficiario del contributo per le attività e per i progetti culturali è
 Art. 10
 l’organizzatore, quello del contributo per le creazioni è l’autore, quello per le produzioni culturali è il
 produttore e quello per le pubblicazioni è l’editore.
-2I beneficiari dei contributi sono, di regola, associazioni, gruppi, persone o enti residenti o con
-sede in Ticino da almeno tre anni.
+2
+
+440.110
+2I beneficiari dei contributi sono, di regola, associazioni, gruppi, persone o enti residenti o con sede
+
+in Ticino da almeno tre anni.
 Entità del contributo
 1Il contributo è calcolato in base al fabbisogno riconosciuto ed è complessivo,
 Art. 11
@@ -161,8 +158,8 @@ del Cantone.
 scopo di lucro. Eventuali interessi privati concomitanti non devono essere prevalenti rispetto
 all’interesse pubblico.
 3Il patrocinio è concesso per una singola attività o creazione culturale. Nel caso in cui esse si
-ripetano periodicamente, la decisione va riesaminata e rinnovata di volta in volta, mentre per
-attività continuate il patrocinio può essere revocato in ogni momento.
+ripetano periodicamente, la decisione va riesaminata e rinnovata di volta in volta, mentre per attività
+continuate il patrocinio può essere revocato in ogni momento.
 4Sulla comunicazione che accompagna o promuove le attività, i progetti o le creazioni patrocinate
 come pure sul luogo in cui esse si svolgono, il patrocinio va convenientemente menzionato con
 l’indicazione «con il patrocinio del Consiglio di Stato della Repubblica e Cantone Ticino» e con il
@@ -170,13 +167,13 @@ logo ufficiale del Cantone.
 Capitolo quinto
 Sostegno alla partecipazione a manifestazioni al di fuori dei confini cantonali
 Contributo
-1Ad artisti ticinesi o residenti in Ticino da almeno 3 anni particolarmente meritevoli
+1Ad artisti ticinesi o residenti in Ticino da almeno 3 anni particolarmente meritevoli invitati
 Art. 13
-invitati a partecipare a manifestazioni di rilievo al di fuori dei confini cantonali può venir concesso
-un contributo alle spese di trasferta fino a un massimo di fr. 5’000.–.
+a partecipare a manifestazioni di rilievo al di fuori dei confini cantonali può venir concesso un
+contributo alle spese di trasferta fino a un massimo di fr. 5’000.–.
 2Ad artisti ticinesi o residenti in Ticino da almeno 3 anni prescelti quali ospiti in atelier d’artisti al di
-fuori del Cantone, può venir concesso per tali attività un sostegno forfetario fino a un massimo di
-fr. 3’000.–.
+fuori del Cantone, può venir concesso per tali attività un sostegno forfetario fino a un massimo di fr.
+3’000.–.
 Capitolo sesto
 Opere d’arte
 Acquisto e commissione di opere d’arte
@@ -186,27 +183,24 @@ cantonale». Il Dipartimento ne cura la catalogazione e la gestione.
 2L’acquisto o la commissione di opere d’arte destinate alla collezione cantonale avviene:
 a) da parte del Museo cantonale d’arte e da parte della Pinacoteca cantonale Giovanni Züst, nei
 limiti del preventivo annuale;
-
-3
-
-440.110
-b)
-
-da parte della Divisione della cultura e degli studi universitari (di seguito DCSU), su preavviso
+b) da parte della Divisione della cultura e degli studi universitari (di seguito DCSU), su preavviso
 della Sottocommissione arti visive di cui all’art. 20 cpv. 1 lett. a), nei limiti del preventivo
 annuale.
 3L’acquisto o la commissione di opere d’arte da parte della DCSU si indirizzerà in particolare verso
 creazioni di artisti ticinesi o residenti nel Ticino che siano testimonianza di una grande personalità
 individuale o siano idonee a documentare organicamente le varie correnti artistiche attive. Sono
-prese in considerazione di regola le opere d’arte contemporanea eseguite negli ultimi
-cinquant’anni.
+prese in considerazione di regola le opere d’arte contemporanea eseguite negli ultimi cinquant’anni.
+
+3
+
+440.110
 Edifici e luoghi pubblici
 1Gli edifici e luoghi pubblici del Cantone prevedono un arredo di opere d’arte definito
 Art. 15
 caso per caso.
 2Le opere d’arte ivi collocate:
-a) sono create sulla base di un concorso destinato ad artisti ticinesi o residenti in Ticino da
-almeno tre anni;
+a) sono create sulla base di un concorso destinato ad artisti ticinesi o residenti in Ticino da almeno
+tre anni;
 b) sono acquistate facendo capo ad un’apposita posta di preventivo dell’investimento;
 c) sono attinte dalla collezione cantonale.
 Capitolo settimo
@@ -214,22 +208,22 @@ Conferenza cantonale della cultura
 Organizzazione
 1La Conferenza cantonale della cultura (di seguito Conferenza) è composta, oltre che
 Art. 16
-dal presidente, di 4 rappresentanti del Cantone, di 8 rappresentanti dei Comuni e di 2
-rappresentanti di enti privati attivi nel sostegno alla cultura.
+dal presidente, di 4 rappresentanti del Cantone, di 8 rappresentanti dei Comuni e di 2 rappresentanti
+di enti privati attivi nel sostegno alla cultura.
 2I membri sono nominati ogni 4 anni dal Consiglio di Stato; per il resto è applicabile il regolamento
 concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del
 Consiglio di Stato del 6 maggio 2008.
 3La conferenza è presieduta dal direttore del Dipartimento e si riunisce almeno due volte l’anno.
 4L’attività della Conferenza è retta da un regolamento interno approvato dal Dipartimento. La sua
 segreteria è assicurata dalla DCSU.
-5Qualora la Conferenza decida di nominare un Comitato esecutivo, esso sarà rappresentativo
-delle tre componenti di cui al cpv. 1.
+5Qualora la Conferenza decida di nominare un Comitato esecutivo, esso sarà rappresentativo delle
+tre componenti di cui al cpv. 1.
 Compiti
 1La Conferenza segnatamente:
 Art. 17
-a) discute e propone gli indirizzi della politica culturale ticinese mettendo in rete tra loro la
-politica culturale cantonale, quella delle città del Cantone, quelle degli altri Comuni e quella
-dei privati attivi in questo settore;
+a) discute e propone gli indirizzi della politica culturale ticinese mettendo in rete tra loro la politica
+culturale cantonale, quella delle città del Cantone, quelle degli altri Comuni e quella dei privati
+attivi in questo settore;
 b) promuove misure per favorire un’offerta culturale diversificata e di qualità;
 c) promuove in particolare la cooperazione e il coordinamento tra attori dello stesso settore
 culturale;
@@ -249,29 +243,36 @@ Organizzazione
 1La Commissione culturale consultiva (di seguito Commissione) è composta da 7 a 11
 Art. 18
 membri nominati dal Consiglio di Stato tra persone di cultura e operatori culturali dei diversi settori.
-2Per l’adempimento di compiti specifici alla Commissione possono essere associati esperti
-ausiliari.
-4
-
-440.110
+2Per l’adempimento di compiti specifici alla Commissione possono essere associati esperti ausiliari.
 3L’attività della Commissione è retta da un regolamento interno approvato dal Dipartimento, valido
-
-anche per le sottocommissioni di cui all’art. 20 cpv. 1, e per gli esperti. La sua segreteria è
-assicurata dalla DCSU.
+anche per le sottocommissioni di cui all’art. 20 cpv. 1, e per gli esperti. La sua segreteria è assicurata
+dalla DCSU.
 4Per la durata delle cariche, le indennità e le altre disposizioni organizzative è applicabile il
 regolamento concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di
 nomina del Consiglio di Stato del 6 maggio 2008.
 Compiti
 Art. 19
+
+4
+
 La Commissione ha i seguenti compiti:
-a) preavvisare la validità delle attività, dei progetti, delle creazioni e delle produzioni culturali
+
+440.110
+a)
+b)
+c)
+d)
+e)
+
+preavvisare la validità delle attività, dei progetti, delle creazioni e delle produzioni culturali
 nonché delle pubblicazioni ed esprimere un giudizio motivato ai fini del loro accreditamento
 all’indirizzo del Dipartimento;
-b) proporre nuove iniziative in materia di promozione culturale;
-c) partecipare alle consultazioni su questioni inerenti alla vita culturale del Cantone;
-d) fungere da giuria, se richiesto, segnatamente nei casi di cui all’art. 7 cpv. 2;
-e) segnalare al Dipartimento o alla Conferenza cantonale problematiche settoriali emergenti che
+proporre nuove iniziative in materia di promozione culturale;
+partecipare alle consultazioni su questioni inerenti alla vita culturale del Cantone;
+fungere da giuria, se richiesto, segnatamente nei casi di cui all’art. 7 cpv. 2;
+segnalare al Dipartimento o alla Conferenza cantonale problematiche settoriali emergenti che
 meritano approfondimenti.
+
 Sottocommissioni ed esperti
 1Per i preavvisi di cui all’art. 19 che richiedono competenze specifiche, la Commissione
 Art. 20
@@ -310,13 +311,6 @@ sull’accreditamento e trasmette la richiesta all’autorità competente a deci
 sue incombenze. Quest’ultima comunica la decisione complessiva al richiedente motivandola.
 Sezione 3
 Competenza decisionale e obblighi
-
-1
-
-Lett. introdotta dal R 26.4.2017; in vigore dal 28.4.2017 - BU 2017, 124.
-5
-
-440.110
 Autorità competenti in materia di contributi
 1Le competenze decisionali in materia di contributi sono attribuite come segue:
 Art. 23
@@ -328,17 +322,24 @@ c) al direttore del Dipartimento e al capoufficio per importi superiori a fr. 30
 d) al Consiglio di Stato per importi superiori a fr. 100’000.–.
 2La decisione non è impugnabile. Su istanza motivata ed in presenza di elementi nuovi può venire
 fatta richiesta di riesame all’autorità che l’ha emanata.
+1
+
+Lett. introdotta dal R 26.4.2017; in vigore dal 28.4.2017 - BU 2017, 124.
+5
+
+440.110
+
 Obbligo di informare e di collaborare
 1I beneficiari di decisioni di accreditamento e di contributo sono tenuti ad esplicitare
 Art. 24
-convenientemente in tutte le loro forme di comunicazione il sostegno da parte del Cantone
-secondo le modalità decise dal Dipartimento.
+convenientemente in tutte le loro forme di comunicazione il sostegno da parte del Cantone secondo
+le modalità decise dal Dipartimento.
 2Essi sono pure tenuti ad informare la DCSU su eventuali mutamenti delle condizioni presenti al
 momento della richiesta.
-3Essi devono collaborare con le istanze cantonali preposte affinché l’attività o il progetto culturale
-si inserisca al meglio nella politica culturale ticinese.
-4Essi presentano un rapporto di rendiconto al termine dell’attività o del progetto e forniscono
-senza ritardo i dati statistici richiesti alla DCSU.
+3Essi devono collaborare con le istanze cantonali preposte affinché l’attività o il progetto culturale si
+inserisca al meglio nella politica culturale ticinese.
+4Essi presentano un rapporto di rendiconto al termine dell’attività o del progetto e forniscono senza
+ritardo i dati statistici richiesti alla DCSU.
 Capitolo nono
 Promozione dell’insegnamento musicale
 Riconoscimento delle scuole di musica
@@ -350,17 +351,17 @@ a) hanno una personalità giuridica propria e una sede idonea alle loro attivit�
 b) hanno da almeno due anni un minimo di 100 allievi residenti in Ticino di età inferiore a 20 anni
 (di seguito allievi computabili);
 c) offrono l’insegnamento impartito da docenti qualificati;
-d) offrono un volume di attività annuale per allievo della durata di almeno 17 ore effettive di
-lezioni individuali, oltre ad attività di musica d’insieme e lezioni collettive di teoria; per le
-scuole corali, il volume minimo di attività annuale deve corrispondere almeno a 51 ore
-effettive di lezioni corali;
+d) offrono un volume di attività annuale per allievo della durata di almeno 17 ore effettive di lezioni
+individuali, oltre ad attività di musica d’insieme e lezioni collettive di teoria; per le scuole corali,
+il volume minimo di attività annuale deve corrispondere almeno a 51 ore effettive di lezioni
+corali;
 e) erogano salari per i docenti non inferiori alla retribuzione oraria prevista per i docenti supplenti
-di scuola media;
+di scuola elementare, tenuto conto di un impegno settimanale pari a 28 ore-lezione;2
 f) prevedono per un’ora di lezione (60 minuti) una tariffa a carico degli utenti non superiore al
 150% della retribuzione lorda oraria dei docenti;
 g) hanno un dispositivo di conduzione didattica e amministrativa professionale.
-3Nella richiesta di riconoscimento le scuole di musica devono presentare al Dipartimento il
-percorso standard previsto annualmente per i propri allievi, che deve essere allestito, applicato e
+3Nella richiesta di riconoscimento le scuole di musica devono presentare al Dipartimento il percorso
+standard previsto annualmente per i propri allievi, che deve essere allestito, applicato e
 costantemente aggiornato con la supervisione del responsabile didattico designato dalla scuola.
 4Il Dipartimento decide sul riconoscimento della scuola di musica e verifica periodicamente le
 condizioni per il suo mantenimento.
@@ -372,27 +373,33 @@ inerente agli allievi computabili moltiplicati per un coefficiente di 2,0 ed è 
 forma di anticipi e conguagli annuali.
 3Alle scuole possono essere concessi aiuti supplementari per giustificati motivi, ad esempio a
 seguito di oneri supplementari dovuti a situazione geografica particolare.
-4Per scuole di musica riconosciute con oltre 500 allievi il contributo può essere calcolato in
-maniera forfetaria.
+4Per scuole di musica riconosciute con oltre 500 allievi il contributo può essere calcolato in maniera
+forfetaria.
 5Le scuole forniscono annualmente alla DCSU tutti i dati richiesti per le statistiche e per il calcolo
 dei contributi.
-
-6
-
-440.110
 Contributo per gli allievi delle scuole riconosciute
 1Il contributo per gli allievi delle scuole riconosciute è erogato dal Fondo Swisslos.
 Art. 27
 2Esso è erogato a favore dei Comuni ed è pari a un terzo del contributo comunale agli allievi di età
-inferiore a 20 anni.2
+inferiore a 20 anni.3
 3I Comuni forniscono annualmente alla DCSU tutti i dati richiesti necessari al calcolo dei contributi.
-Sostegno all’insegnamento impartito dalle
-bande musicali
+Sostegno all’insegnamento impartito dalle bande musicali
+
+2
+3
+
+6
+
+Lett. modificata dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 279.
+Cpv. modificato dal R 9.11.2016; in vigore dal 1.12.2016 - BU 2016, 468.
+
+440.110
 1Il Fondo Swisslos eroga a favore della Federazione bandistica ticinese un contributo
 Art. 28
 forfetario annuale per la promozione dell’insegnamento musicale.
 2Il contributo deve essere utilizzato a favore dell’insegnamento musicale presso tutte le bande
 affiliate alla federazione secondo un regolamento interno approvato dal Dipartimento.
+
 Obbligo di informare e di collaborare
 Art. 29
 Le scuole di musica, i Comuni e la Federazione bandistica ticinese sono tenuti a
@@ -404,12 +411,7 @@ Disposizioni finali
 Entrata in vigore
 Art. 30
 Il presente regolamento, unitamente al suo allegato di abrogazione di regolamenti, è
-pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio
-2015.
-
+pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 2015.
 Pubblicato nel BU 2014, 537.
 
-2
-
-Cpv. modificato dal R 9.11.2016; in vigore dal 1.12.2016 - BU 2016, 468.
 7
