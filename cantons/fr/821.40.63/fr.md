@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "fr"
-version: "2020-06-09"
-source: "https://www.lexfind.ch/tolv/188761/fr"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien aux loyers
 ou fermages de locaux commerciaux (OMEB COVID-19)
-du 21.04.2020 (version entrée en vigueur le 09.06.2020)
+du 21.04.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -244,6 +244,20 @@ COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
 
 821.40.63
 
+Art. 6
+Durée de validité
+1
+Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+2
+A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
+d'une année prévu par l'article 117 Cst.
+
+6
+
+COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
+
+821.40.63
+
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -270,6 +284,7 @@ Elément touché
 09.06.2020
 09.06.2020
 09.06.2020
+01.09.2020
 
 Acte
 Art. 1 al. 1
@@ -292,6 +307,7 @@ Art. 3 al. 1, n)
 Art. 3 al. 1a, b)
 Art. 3 al. 1a, c)
 Art. 3 al. 1a, d)
+Art. 6
 
 Type de
 modification
@@ -316,6 +332,7 @@ introduit
 modifié
 modifié
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -340,6 +357,7 @@ vigueur
 09.06.2020
 09.06.2020
 09.06.2020
+11.09.2020
 
 Source (ROF depuis 2002)
 
@@ -360,7 +378,6 @@ vigueur
 09.06.2020
 09.06.2020
 09.06.2020
-08.05.2020
 08.05.2020
 08.05.2020
 08.05.2020
@@ -389,6 +406,7 @@ Source (ROF depuis 2002)
 2020_076
 2020_076
 2020_076
+2020_106
 
 Tableau des modifications – Par article
 Elément touché
@@ -411,7 +429,6 @@ Art. 3 al. 2a
 Art. 4 al. 1
 Art. 4 al. 1, c)
 Art. 4 al. 1, d)
-Art. 4 al. 2a
 
 Type de
 modification
@@ -434,7 +451,6 @@ introduit
 modifié
 modifié
 introduit
-introduit
 
 Adoption
 21.04.2020
@@ -456,9 +472,8 @@ Adoption
 05.05.2020
 05.05.2020
 05.05.2020
-05.05.2020
 
-6
+7
 
 2020_041
 2020_049
@@ -479,26 +494,35 @@ Adoption
 2020_049
 2020_049
 2020_049
-2020_049
 
 COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
 Elément touché
+Art. 4 al. 2a
 Art. 4 al. 4
+Art. 6
 
 Type de
 modification
 introduit
+introduit
+introduit
 
 Adoption
 05.05.2020
+05.05.2020
+01.09.2020
 
-7
+8
 
 Entrée en
 vigueur
 08.05.2020
+08.05.2020
+11.09.2020
 
 821.40.63
 
 Source (ROF depuis 2002)
 2020_049
+2020_049
+2020_106

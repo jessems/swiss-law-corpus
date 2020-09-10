@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "de"
-version: "2020-06-09"
-source: "https://www.lexfind.ch/tolv/188761/de"
+version: "2020-09-11"
+source: "https://www.lexfind.ch/tolv/190976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch
 Beiträge an Miet- und Pachtzinsen von Gewerbeflächen
 (WMMV-COVID-19)
-vom 21.04.2020 (Fassung in Kraft getreten am 09.06.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -230,6 +230,14 @@ Ist die Auszahlung eines Betrags zu Unrecht erfolgt, so fordert der Staat den
 Betrag gestützt auf Artikel 37 SubG ganz oder teilweise zurück.
 4
 Im Übrigen gelten die Strafbestimmungen gemäss Artikel 41 SubG.
+Art. 6
+Geltungsdauer
+1
+Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
+bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
+2
+Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
+von einem Jahr nach Artikel 117 KV aus.
 
 6
 
@@ -260,6 +268,7 @@ Beschluss
 09.06.2020
 09.06.2020
 09.06.2020
+01.09.2020
 
 Berührtes Element
 Erlass
@@ -283,6 +292,7 @@ Art. 3 Abs. 1, n)
 Art. 3 Abs. 1a, b)
 Art. 3 Abs. 1a, c)
 Art. 3 Abs. 1a, d)
+Art. 6
 
 Änderungstyp
 Grunderlass
@@ -306,6 +316,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 
 Inkrafttreten
 24.04.2020
@@ -329,6 +340,7 @@ Inkrafttreten
 09.06.2020
 09.06.2020
 09.06.2020
+11.09.2020
 
 Quelle (ASF seit 2002)
 2020_041
@@ -352,6 +364,7 @@ Quelle (ASF seit 2002)
 2020_076
 2020_076
 2020_076
+2020_106
 
 Inkrafttreten
 24.04.2020
@@ -472,7 +485,19 @@ Beschluss
 7
 
 COVID-19, Beiträge an Miet- und Pachtzinsen von Gewerbeflächen - V
+Berührtes Element
+Art. 6
+
+Änderungstyp
+eingefügt
+
+Beschluss
+01.09.2020
 
 8
 
 821.40.63
+
+Inkrafttreten Quelle (ASF seit 2002)
+11.09.2020
+2020_106
