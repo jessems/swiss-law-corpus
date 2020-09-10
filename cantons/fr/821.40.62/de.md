@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.62"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Tourismusbereich"
 lang: "de"
-version: "2020-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.62/versions/6515/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.62/versions/6584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32455"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMT-COVID-19)
 
-vom 14.04.2020 (Fassung in Kraft getreten am 01.04.2020)
+vom 14.04.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -85,11 +85,11 @@ beschliesst:
 
 <sup>2</sup> Der FTV darf über das Darlehen zu seinem eigenen Nutzen und/oder zum Nutzen der in Artikel 6 Abs. 1 Bst. b TG erwähnten Tourismusträger verfügen. Falls der FTV diese Tourismusträger unterstützt, muss er die Bedingungen nach Absatz 1 Bst. b und d auf diese anwenden und Verträge mit ihnen abschliessen.
 
-###### Art. 5 Genehmigung durch den Grossen Rat
+###### Art. 5 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung wird innert einem Jahr nach dem Inkrafttreten dem Grossen Rat zur Genehmigung unterbreitet, es sei denn, dass ihre Gültigkeit vor dieser Frist endet.
+<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
 
-<sup>2</sup> Sie bleibt so lange gültig, als die Bundesverordnung 2 vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus in Kraft ist; Absatz 1 bleibt vorbehalten.
+<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus.
 
 2020_040
 
@@ -98,9 +98,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.04.2020 | Erlass | Grunderlass | 01.04.2020 | 2020_040 |
+| 01.09.2020 | Art. 5 | Titel geändert | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 5 Abs. 1 | geändert | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 5 Abs. 2 | geändert | 11.09.2020 | 2020_106 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.04.2020 | 01.04.2020 | 2020_040 |
+| Art. 5 | Titel geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 5 Abs. 1 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 5 Abs. 2 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
