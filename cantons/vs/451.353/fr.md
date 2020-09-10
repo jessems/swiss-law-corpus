@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.353"
 title: "Entscheid betreffend den Schutz des Auengebietes von nationaler Bedeutung \"Feegletscher Nord\", Gemeinde Saas-Fee"
 lang: "fr"
-version: "2018-08-31"
-source: "https://lex.vs.ch/api/fr/texts_of_law/451.353/versions/2465/show_as_json"
+version: "2020-09-11"
+source: "https://lex.vs.ch/api/fr/texts_of_law/451.353/versions/2697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19712"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Décision concernant la protection de la zone alluviale d'importance nationale "Feegletscher Nord", commune de Saas-Fee
 
-du 19.09.2018 (état 31.08.2018)
+du 19.09.2018 (état 11.09.2020)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -91,7 +91,7 @@ décide:
 - i) le camping;
 - j) la baignade;
 - k) le dépôt de matériel ou de déchets;
-- l) le parcours hivernal avec des skis, des raquettes à neige ou avec des véhicules de toutes sortes, en dehors des parcours hivernaux officiels;
+- l) \* le parcours hivernal avec des skis, des raquettes à neige ou avec des véhicules de toutes sortes est réglé à l'article 6;
 - m) la pénétration avec des véhicules motorisés de tous genres;
 - n) l’apport de revêtement en dur sur les routes, chemin et sentiers;
 - o) le prélèvement de gravier, de pierres ou de sable sous réserve de l’article 5;
@@ -115,9 +115,10 @@ décide:
 - a) l’entretien, la réparation et le renouvellement du téléphérique de Spielboden;
 - b) le remplacement du téléphérique de Spielboden moyennant l’installation de nouveaux câbles;
 - c) le maintien et l‘exploitation du restaurant "Gletschergrotte" y compris l’accès;
-- d) la descente à ski sur la route d‘accès au restaurant "Gletschergrotte";
-- e) l’utilisation des itinéraires hivernaux officiels en raquettes à neige ou à ski de randonnée;
-- f) l’utilisation des sentiers pédestres officiels.
+- d) \* la descente à ski sur les routes d‘accès au restaurant "Gletschergrotte" et sur l'itinéraire de descente indiqué sur la carte ci-jointe;
+- e) \* l’utilisation des itinéraires de chemins de randonnée hivernale à pied et à raquette homologués, en raquettes à neige ou à ski de randonnée;
+- f) \* l’utilisation des sentiers pédestres homologués;
+- g) \* l’accès et utilisation des voies d'escalade existantes.
 
 <sup>2</sup> L’agrandissement de l’infrastructure touristique, sous réserve de la conformité avec les buts de protection, requiert une consultation du service compétent.
 
@@ -147,16 +148,28 @@ RCV RO/AGS 2018-056
 
 # Annexes
 
-- [Annexe 1: Plan](https://lex.vs.ch/api/annex_document_dictionaries/84)
+- [Annexe 1: Plan](https://lex.vs.ch/api/annex_document_dictionaries/474)
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 19.09.2018 | 31.08.2018 | Acte législatif | première version | RO/AGS 2018-056 |
+| 02.09.2020 | 11.09.2020 | Art. 4 al. 1, l) | modifié | RO/AGS 2020-064 |
+| 02.09.2020 | 11.09.2020 | Art. 6 al. 1, d) | modifié | RO/AGS 2020-064 |
+| 02.09.2020 | 11.09.2020 | Art. 6 al. 1, e) | modifié | RO/AGS 2020-064 |
+| 02.09.2020 | 11.09.2020 | Art. 6 al. 1, f) | modifié | RO/AGS 2020-064 |
+| 02.09.2020 | 11.09.2020 | Art. 6 al. 1, g) | introduit | RO/AGS 2020-064 |
+| 02.09.2020 | 11.09.2020 | Annexe 1 | Contenu modifié | RO/AGS 2020-064 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 19.09.2018 | 31.08.2018 | première version | RO/AGS 2018-056 |
+| Art. 4 al. 1, l) | 02.09.2020 | 11.09.2020 | modifié | RO/AGS 2020-064 |
+| Art. 6 al. 1, d) | 02.09.2020 | 11.09.2020 | modifié | RO/AGS 2020-064 |
+| Art. 6 al. 1, e) | 02.09.2020 | 11.09.2020 | modifié | RO/AGS 2020-064 |
+| Art. 6 al. 1, f) | 02.09.2020 | 11.09.2020 | modifié | RO/AGS 2020-064 |
+| Art. 6 al. 1, g) | 02.09.2020 | 11.09.2020 | introduit | RO/AGS 2020-064 |
+| Annexe 1 | 02.09.2020 | 11.09.2020 | Contenu modifié | RO/AGS 2020-064 |
