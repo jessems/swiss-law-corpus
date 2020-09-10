@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "fr"
-version: "2020-05-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6518/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OME-entreprises COVID-19)
 
-du 21.04.2020 (version entrée en vigueur le 08.05.2020)
+du 21.04.2020 (version entrée en vigueur le 11.09.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -107,6 +107,12 @@ Arrête:
 
 <sup>3</sup> Au demeurant, les articles 26 et suivants LPEc sont applicables, notamment en matière d'obligation de renseigner, de restitution de l'indu ou encore d'éventuelles poursuites pénales.
 
+###### Art. 7 Durée de validité
+
+<sup>1</sup> Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+
+<sup>2</sup> A défaut d'approbation par le Grand Conseil, elle expire au terme du délai d'une année prévu par l'article 117 Cst.
+
 2020_042
 
 # Tableau des modifications – Par date d'adoption
@@ -123,6 +129,7 @@ Arrête:
 | 05.05.2020 | Art. 3 al. 1, f) | introduit | 08.05.2020 | 2020_050 |
 | 05.05.2020 | Art. 3 al. 2, a) | modifié | 08.05.2020 | 2020_050 |
 | 05.05.2020 | Art. 3 al. 2, b) | modifié | 08.05.2020 | 2020_050 |
+| 01.09.2020 | Art. 7 | introduit | 11.09.2020 | 2020_106 |
 
 # Tableau des modifications – Par article
 
@@ -138,3 +145,4 @@ Arrête:
 | Art. 3 al. 1, f) | introduit | 05.05.2020 | 08.05.2020 | 2020_050 |
 | Art. 3 al. 2, a) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
 | Art. 3 al. 2, b) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 7 | introduit | 01.09.2020 | 11.09.2020 | 2020_106 |
