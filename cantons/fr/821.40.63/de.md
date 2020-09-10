@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
 lang: "de"
-version: "2020-06-09"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6545/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMMV-COVID-19)
 
-vom 21.04.2020 (Fassung in Kraft getreten am 09.06.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -110,6 +110,12 @@ beschliesst:
 
 <sup>4</sup> Im Übrigen gelten die Strafbestimmungen gemäss Artikel 41 SubG.
 
+###### Art. 6 Geltungsdauer
+
+<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
+
+<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus.
+
 2020_041
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -137,6 +143,7 @@ beschliesst:
 | 09.06.2020 | Art. 3 Abs. 1a, b) | geändert | 09.06.2020 | 2020_076 |
 | 09.06.2020 | Art. 3 Abs. 1a, c) | geändert | 09.06.2020 | 2020_076 |
 | 09.06.2020 | Art. 3 Abs. 1a, d) | geändert | 09.06.2020 | 2020_076 |
+| 01.09.2020 | Art. 6 | eingefügt | 11.09.2020 | 2020_106 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -163,3 +170,4 @@ beschliesst:
 | Art. 4 Abs. 1, d) | eingefügt | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 4 Abs. 2a | eingefügt | 05.05.2020 | 08.05.2020 | 2020_049 |
 | Art. 4 Abs. 4 | eingefügt | 05.05.2020 | 08.05.2020 | 2020_049 |
+| Art. 6 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
