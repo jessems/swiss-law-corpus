@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.52"
 title: "Verordnung über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden"
 lang: "de"
-version: "2020-05-29"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.52/versions/6535/show_as_json"
+version: "2020-09-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.52/versions/6581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32656"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über eine zeitlich begrenzte Änderung bestimmter Fristen der Gesetzgebung über die Gemeinden
 
-vom 03.06.2020 (Fassung in Kraft getreten am 29.05.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -65,9 +65,9 @@ beschliesst:
 
 ###### Art. 7 Gültigkeit
 
-<sup>1</sup> Diese Verordnung läuft am 31. Dezember 2020 aus.
+<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
 
-<sup>2</sup> Sie behält ihre Wirkung auch über ihr Ablaufdatum hinaus für Beschlüsse der Gemeinden, die in Anwendung ihrer Bestimmungen während ihrer Geltungsdauer gefasst werden.
+<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus. Für kommunale Beschlüsse, die in Anwendung ihrer Bestimmungen während ihrer Geltungsdauer gefasst wurden, ist sie auch nach ihrem Ablauf gültig.
 
 <sup>3</sup> Die Vollzugsorgane für die amtlichen Publikationen sorgen dafür, dass die zeitlich begrenzten Änderungen dieser Verordnung in den betroffenen Erlassen klar angezeigt werden.
 
@@ -78,9 +78,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 03.06.2020 | Erlass | Grunderlass | 29.05.2020 | 2020_069 |
+| 01.09.2020 | Art. 7 Abs. 1 | geändert | 11.09.2020 | 2020_106 |
+| 01.09.2020 | Art. 7 Abs. 2 | geändert | 11.09.2020 | 2020_106 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.06.2020 | 29.05.2020 | 2020_069 |
+| Art. 7 Abs. 1 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Art. 7 Abs. 2 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
