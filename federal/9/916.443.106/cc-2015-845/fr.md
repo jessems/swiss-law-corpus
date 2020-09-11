@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200815-fr-pdf-a.pdf"
+version: "2020-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200912-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 15 août 2020)
+du 18 novembre 2015 (Etat le 12 septembre 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -254,10 +254,10 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2019 2271), du 22 août 2019 (RO 2019 2631), du 31 oct. 2019 (RO 2019 3301), du
 12 nov. 2019 (RO 2019 3535), du 18 nov. 2019 (RO 2019 3689), du 19 déc. 2019
 (RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020 (RO 2020 35), du
-5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205), du 14 mai 2020
-(RO 2020 1599), le ch. I al. 1 de l’O de l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I
-des O de l’OSAV du 15 juil. 2020 (RO 2020 2921), du 4 août 2020 (RO 2020 3505) et du
-13 août 2020, en vigueur depuis le 15 août 2020 (RO 2020 3555).
+5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205), le ch. I al. 1 de l’O de
+l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I des O de l’OSAV du 15 juil. 2020 (RO
+2020 2921), du 4 août 2020 (RO 2020 3505) et du 13 août 2020 (RO 2020 3555) et du
+10 sept. 2020, en vigueur depuis le 12 sept. 2020 (RO 2020 3709).
 
 4
 
@@ -955,7 +955,7 @@ Règlement d’exécution (UE) 2018/659 de la Commission du
 12 avril 2018 relatif aux conditions d’entrée dans l’Union d’équidés
 vivants et de sperme, d’ovules et d’embryons d’équidés, JO L 110 du
 30.4.2018, p. 1 ; modifié en dernier lieu par le règlement d’exécution
-(UE) 2020/581, JO L 133 du 28.4.2020, p. 52
+(UE) 2020/1256, JO L 293 du 8.9.2020, p. 5
 
 Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
