@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200815/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200815-de-pdf-a.pdf"
+version: "2020-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200912-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 15. August 2020)
+vom 18. November 2015 (Stand am 12. September 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -246,10 +246,10 @@ vom 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom
 vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom
 18. Nov. 2019 (AS 2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019
 (AS 2019 5019), vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635), vom
-8. April 2020 (AS 2020 1205), vom 14. Mai 2020 (AS 2020 1599), Ziff. I Abs. 1 der V
-des BLV vom 13. Juli 2020 (AS 2020 2911), Ziff. I der V des BLV vom 15. Juli 2020
-(AS 2020 2921), vom 4. Aug. 2020 (AS 2020 3505) und vom 13. Aug. 2020, in Kraft seit
-15. Aug. 2020 (AS 2020 3555).
+8. April 2020 (AS 2020 1205), Ziff. I Abs. 1 der V des BLV vom 13. Juli 2020
+(AS 2020 2911), Ziff. I der V des BLV vom 15. Juli 2020 (AS 2020 2921), vom
+4. Aug. 2020 (AS 2020 3505), vom 13. Aug. 2020 (AS 2020 3555) und vom
+10. Sept. 2020, in Kraft seit 12. Sept. 2020 (AS 2020 3709).
 
 4
 
@@ -941,8 +941,8 @@ Durchführungsverordnung (EU) 2018/659 der Kommission
 vom 12. April 2018 über die Bestimmungen für den Eingang lebender
 Equiden sowie von Sperma, Eizellen und Embryonen von Equiden
 in die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert
-durch Durchführungsverordnung (EU) 2020/581, ABl. L 133 vom
-28.4.2020, S. 52.
+durch Durchführungsverordnung (EU) 2020/1256, ABl. L 293 vom
+8.9.2020, S. 5.
 
 89. Durchführungsbeschluss (EU)
 2019/294
