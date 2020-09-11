@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200815-it-pdf-a.pdf"
+version: "2020-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200912/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200912-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 15 agosto 2020)
+del 18 novembre 2015 (Stato 12 settembre 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -248,11 +248,10 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 25 lug. 2019 (RU 2019 2271), del 22 ago. 2019 (RU 2019 2631), del 31 ott. 2019
 (RU 2019 3301), del 12 nov. 2019 (RU 2019 3535), del 18 nov. 2019 (RU 2019 3689),
 del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 2020
-(RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205), del
-14 mag. 2020 (RU 2020 1599), dal n. I cpv. 1 dell’O dell’USAV del 13 lug. 2020
-(RU 2020 2911), dal n. I dell’O dell’USAV del 15 lug. 2020 (RU 2020 2921), del 4
-ago. 2020 (RU 2020 3505) e del 13 ago. 2020, in vigore dal 15 ago. 2020
-(RU 2020 3555).
+(RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205), dal n. I
+cpv. 1 dell’O dell’USAV del 13 lug. 2020 (RU 2020 2911), dal n. I dell’O dell’USAV del
+15 lug. 2020 (RU 2020 2921), del 4 ago. 2020 (RU 2020 3505), del 13 ago. 2020
+(RU 2020 3555) e del 10 set. in vigore dal 12 set. 2020 (RU 2020 3709).
 
 4
 
@@ -916,7 +915,7 @@ di esecuzione (UE) 12 aprile 2018, relativo alle condizioni per l’introduzione
 2018/659
 di equidi vivi e di sperma, ovuli ed embrioni di equidi, GU L 110 del
 30.4.2018, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2020/581, GU L 133 del 28.4.2020, pag. 52.
+(UE) 2020/1256, GU L 293 dell’8.9.2020, pag. 5.
 89. Decisione di
 esecuzione (UE)
 2019/294
