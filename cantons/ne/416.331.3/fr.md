@@ -1,122 +1,134 @@
 ---
 jurisdiction: "NE"
 number: "416.331.3"
-title: "Règlement d'études et d'examens du Master of Arts en journalisme et communication (Master of Arts in Journalism and Communication)"
+title: "Règlement d’études et d’examens du Master of Arts en journalisme et communication (Master of Arts in Journalism and Communication)"
 lang: "fr"
-version: "2015-09-14"
-source: "https://www.lexfind.ch/tolv/63480/fr"
+version: "2020-09-14"
+source: "https://www.lexfind.ch/tolv/191997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12097"
 format: "pdf"
 ---
 
 416.331.3
-25
-septembre
-2007
+22
+juin
+2020
 
 Règlement
-d'études et d'examens du Master of Arts en journalisme et
+d’études et d’examens du Master of Arts en journalisme et
 communication (Master of Arts in Journalism and
-Communication)1)
+Communication)
 
-Etat au
-14 septembre 2015
+État au
+14 septembre 2020
 
-Le Conseil de la faculté des sciences économiques,
-vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
-5 novembre 20022);
+Le Conseil de faculté de la Faculté des sciences économiques,
+vu les articles 67 et 71 de la loi sur l’Université (LUNE), du 2 novembre 20161) ;
 arrête:
 
 CHAPITRE PREMIER
 Dispositions générales
 Champ
-d'application
+d’application
 
-Article premier3) Le présent règlement s'applique aux étudiants qui
-s'inscrivent au Master of Arts en journalisme et communication (Master of Arts
-in Journalism and communication, ci-après: MAJ) de l'Académie de
-journalisme et des médias (ci-après: AJM) de la Faculté des sciences
+Article premier Le présent règlement s'applique aux étudiantes et aux
+étudiants qui s'inscrivent au Master of Arts en journalisme et communication
+(Master of Arts in Journalism and communication) de l'Académie de
+journalisme et des médias (ci-après : AJM) de la Faculté des sciences
 économiques de l'Université de Neuchâtel.
 
 Objet
 
-Art. 2 Le présent règlement fixe les conditions et la procédure d'acquisition
-du MAJ.
+Art. 2 Le présent règlement fixe les conditions et les modalités d'acquisition
+des trois orientations du Master of Arts en journalisme et communication
+proposées par l’AJM, à savoir :
+a) l’orientation Journalisme (MAJ), 120 ECTS, professionnalisante ;
+b) l’orientation Journalisme innovant (MAJI), 120 ECTS, bi-diplôme avec
+l’Université catholique de Louvain (B) ;
+c) l’orientation Création de contenus et communication d’intérêt général
+(MAJ3CIG), 90 ECTS.
 
 Conditions
-d'admission
+d’admission
 
-Art. 34) 1Le MAJ est un Master spécialisé (non consécutif), auquel aucun
-Bachelor universitaire ne donne automatiquement l'accès.
+Art. 3 1Le Master of Arts en journalisme et communication est un Master
+spécialisé (non consécutif), auquel aucun Bachelor universitaire ne donne
+automatiquement l'accès.
 2
 
-L'admission se fait sur dossier. Elle est possible pour les candidats qui
-remplissent les conditions d'immatriculation de l'UniNE et qui possèdent un
-Bachelor délivré par une université suisse ou un autre titre universitaire jugé
-équivalent. L’admission fait l’objet d’une directive qui en précise la procédure
-et les conditions. Cette directive est ratifiée par le rectorat.
-2bis
-
-Des conditions supplémentaires pour l’obtention du MAJ peuvent être fixées
-par la Faculté dans un contrat pédagogique, notamment pour les titulaires d’un
-Bachelor d’un autre type de haute école.
+L'admission se fait sur dossier. Les personnes candidates doivent remplir les
+conditions générales d’immatriculation requises par l’Université de Neuchâtel
+pour le niveau du Master et posséder au moins un Bachelor délivré par une
+Université suisse ou un autre titre universitaire jugé équivalent. Les conditions
+et la procédure d’admission font l’objet de deux directives spécifiques
+approuvées par le rectorat, l’une pour les orientations en journalisme (MAJ et
+MAJI) et l’autre pour l’orientation Création de contenus et communication
+d’intérêt général (MAJ3CIG).
+Les personnes candidates qui ne disposent pas d’une formation jugée
+suffisante, notamment si elles ne sont pas titulaires d’un titre universitaire
+peuvent être admises au MAJ ou au MAJI à condition de compléter les bases
 3
 
-Le candidat doit établir qu’il dispose de connaissances linguistiques
-suffisantes en français et en anglais.
-4
-
-En outre, le dossier transmis par le candidat contient:
-
-a) une lettre de motivation (maximum 2 pages format A4);
-1)
-
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) et A du 26 mars 2015 (FO 2015 N°
-40) avec effet au 14 septembre 2015
-o
-FO 2008 N 8
-2)
-RSN 416.10
-3)
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) et A du 26 mars 2015 (FO 2015 N°
-40) avec effet au 14 septembre 2015
-4)
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 7 septembre 2012 (FO 2012 N° 51)
-avec effet au 18 septembre 2012
+FO 2020 No 38
+1) RSN 416.100
 
 1
 
 416.331.3
-b) un curriculum vitae;
-c) la rédaction d’un article sur un sujet imposé (voir directive);
-d) le cas échéant une demande d'équivalence, accompagnée des pièces
-justificatives;
-e) tout autre document que le candidat juge utile à sa demande d'admission.
+théoriques manquantes par une formation complémentaire qui fera l’objet d’un
+contrat pédagogique. La doyenne ou le doyen décide de cette formation
+complémentaire sur proposition de la direction de l’AJM, en appliquant le cas
+échéant les directives de swissuniversities.
+Les personnes candidates à l’admission dans le MAJ et dans le MAJI doivent
+justifier de connaissances linguistiques suffisantes en français et en anglais.
+4
+
 5
 
-La commission d'admission et des stages de l'AJM préavise, à l'intention du
-décanat, les dossiers d'inscription qui sont transmis à l'institut.
+En outre, le dossier transmis par la personne candidate contient :
+
+a) une lettre de motivation (maximum 2 pages format A4) ;
+b) un curriculum vitae ;
+c) pour les orientations en Journalisme (MAJ et MAJI, un article rédigé sur un
+sujet imposé (voir directive spécifique) et pour l’orientation en Création de
+contenus et communication d’intérêt général (MAJ3CIG), un projet
+scientifique conforme à la directive spécifique à l’orientation ;
+d) le cas échéant une demande d'équivalence, accompagnée des pièces
+justificatives ;
+e) tout autre document que la personne candidate juge utile à sa demande
+d'admission.
 6
 
-Le cas échéant, la commission convoque le candidat à un entretien.
+Pour les orientations en Journalisme (MAJ et MAJI), la Commission
+d'admission et des stages de l'AJM (art. 10, let. II du Règlement de l’AJM)
+préavise, à l'intention du décanat, les dossiers d'inscription qui sont transmis à
+l'institut.
+7
 
-Art. 3bis5) 1Le MAJ est une formation professionnalisante au sens du décret
-du Grand Conseil concernant l’admission des candidats à des formations
-professionnalisantes à l’Université de Neuchâtel, du 27 mai 20086).
-2
+LPour les orientations en Journalisme (MAJ et MAJI), le cas échéant, la
+Commission convoque la personne candidate à un entretien.
+Pour l’orientation en Création de contenus et communication d’intérêt général
+(MAJ3CIG), la direction de l’AJM statue sur les dossiers en fonction de la
+directive spécifique.
+8
 
-Le nombre de candidats admis chaque année est déterminé par le rectorat
-sur proposition de la Faculté et consultation préalable par l’AJM des
+Nombre
+admissible
+
+Art. 4 Conformément à l’article 67 LUNE, le Rectorat détermine chaque
+année le nombre d’étudiantes et d’étudiants admissible à ces formations sur
+proposition de la FSE et après consultation préalable par l’AJM des
 partenaires professionnels qui mettent à disposition les places de stages
 nécessaires.
+
 Validation des
 prestations
-d'études et calcul
+d’études et calcul
 des crédits ECTS
 
-Art. 47) 1Toutes les prestations d'études sont exprimées en crédits ECTS
+Art. 5 1Toutes les prestations d'études sont exprimées en crédits ECTS
 (European Credit Transfer System) et doivent être validées par l'un des modes
-d'évaluation prévus à l'article 10.
+d'évaluation prévus à l'article 11.
 2
 
 Le nombre de crédits ECTS attribué à chaque prestation est déterminé dans
@@ -124,123 +136,125 @@ le plan d’études adopté par la Faculté et ratifié par le rectorat.
 3
 
 Les crédits ECTS ne sont acquis qu'une fois remplies les conditions de
-réussite définies par l'article 18.
-4
-
+réussite définies par l'article 19.
 Les prestations d’études acquises et les crédits ECTS y relatifs ne peuvent
 être comptabilisés qu'une seule fois dans le cadre des différentes filières
 d'études.
+4
+
 Conditions
 générales
-d'obtention du
+d’obtention du
 Master
-
-Art. 5 Le MAJ est attribué à l'étudiant qui remplit les conditions suivantes:
-a) être immatriculé à l'Université de Neuchâtel et inscrit à la faculté des
-sciences économiques auprès de l'AJM pour le MAJ;
-b) avoir passé au moins 2 semestres à l'Université de Neuchâtel;
-c) avoir acquis les 120 crédits ECTS prévus par le plan d'études;
-d) avoir présenté un mémoire jugé suffisant.
-
-CHAPITRE 2
-Plan d'études et organisation
-Programme et
-durée d'études
-
-Art. 68) 1Le MAJ comporte 120 crédits ECTS répartis entre des cours,
-séminaires et ateliers rédactionnels, deux périodes de stages de huit semaines
-et un mémoire obligatoire.
-
-5)
-6)
-7)
-8)
 
 2
 
-Introduit selon A du 28 avril 2009 (FO 2009 N° 33)
-RSN 416.101.6
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
-Teneur selon A du 24 mars 2011 (FO 2011 N° 28) avec effet au 20 septembre 2011
+Art. 6 Le MAJ Master of Arts en journalisme et communication est attribué à
+l'étudiante ou à l’étudiant qui remplit les conditions suivantes :
 
 416.331.3
+a) être immatriculé-e à l'Université de Neuchâtel et inscrit-e à la faculté des
+sciences économiques auprès de l'AJM pour le MAJ ;
+b) avoir passé au moins 2 semestres à l'Université de Neuchâtel ;
+c) avoir acquis les 90 ou les 120 crédits ECTS prévus par le plan d'études
+respectif de l’orientation ;
+d) pour les orientations en Journalisme (MAJ et MAJI), avoir présenté un
+mémoire jugé suffisant.
+
+CHAPITRE 2
+Plans d’études et organisation
+Programme et
+durée d’études
+
+Art. 7 1Le Master of Arts en journalisme et communication comporte 90 ou
+120 crédits ECTS selon l’orientation, répartis entre des cours, séminaires et
+(pour les orientations en Journalisme MAJ et MAJI) ateliers rédactionnels,
+deux périodes de stages de huit semaines et un mémoire.
 2
 
 Il se déroule en principe sur quatre semestres. Lorsqu'il existe de justes
-motifs, le doyen peut, sur demande motivée et sur préavis de la commission
-d'admission et des stages, autoriser des études à temps partiel. Les modalités
-sont réglées dans un contrat pédagogique entre le décanat et l’étudiant
-concerné.
+motifs, la doyenne ou le doyen peut, sur demande motivée et sur préavis de la
+commission d'admission et des stages, autoriser des études à temps partiel.
+Les modalités sont réglées dans un contrat pédagogique entre le décanat et
+l’étudiante ou l’étudiant concerné-e.
 3
 
 Sauf cas de force majeure, la durée maximale des études, y compris pour les
-étudiants à temps partiel, est de 8 semestres.
-Plan d'études
+étudiantes et étudiants à temps partiel, est de 8 semestres.
+Plans d’études
 
-Art. 7 1Sur proposition du Conseil d'institut, le Conseil de faculté adopte un
-plan d'études et le soumet à l'approbation du rectorat.
+Art. 8 1Sur proposition du Conseil d'institut, le Conseil de faculté adopte les
+plans d'études de chaque orientation et les soumet à l'approbation du rectorat.
 2
 
-Le plan d'études précise les conditions générales d'obtention du MAJ,
-notamment en déterminant:
+Les plans d'études précisent les conditions générales d'obtention du Master of
+Arts en journalisme et communication, notamment en déterminant :
 a) les enseignements pour chacun des semestres, avec leur dotation en
-heures et en crédits ECTS;
-b) les enseignements obligatoires de chaque orientation;
+heures et en crédits ECTS ;
+b) les enseignements obligatoires de chaque orientation ;
 c) la forme et les modalités des examens ou des modes alternatifs
 d'évaluation des connaissances, ainsi que les conditions de validation des
 crédits ECTS.
-Equivalences au
+Équivalences au
 moment de
-l'admission
+l’admission
 
-Art. 8 1Au plus tard au moment de sa demande d'admission, un étudiant qui
-peut se prévaloir d'études universitaires antérieures de niveau Master ou d’une
-formation spécifique professionnalisante, peut présenter, jointe à sa demande
-d'admission, une requête en vue d’obtenir des équivalences, accompagnée de
-pièces justificatives. En cas d'acceptation de la requête, l'étudiant acquiert les
-crédits correspondants.
+Art. 9 1Une étudiante ou un étudiant ayant préalablement suivi des études
+universitaires
+de
+niveau
+master
+ou une formation
+spécifique
+professionnalisante peut déposer simultanément à sa demande d’admission
+une requête, accompagnée des pièces justificatives, en vue d’obtenir des
+équivalences. En cas d’acceptation de la requête, les crédits ECTS
+correspondant sont acquis.
 2
 
 Sous réserve d'accord contraire, le nombre de crédits obtenus dans le cadre
-de ce type de demande ne peut en aucun cas dépasser 30.
+de ce type de demande ne peut dépasser 30 (18 pour l’orientation MAJ3CIG).
 3
 
-Le doyen, sur préavis de la commission d'admission et des stages, décide de
-l'équivalence en appliquant les directives de la CRUS.
-Equivalences en
+La doyenne ou le doyen décide de l'équivalence en appliquant les directives
+de swissuniversities.
+Équivalences en
 cas de mobilité
 
-Art. 9 1L'étudiant qui effectue un séjour de mobilité dans une autre université
-- suisse ou étrangère - et qui souhaite obtenir une équivalence pour des
-crédits ECTS dans le cadre du MAJ en fait la demande écrite au décanat.
-2
-
-La demande doit contenir les éléments suivants:
-
-a) l’indication des prestations d'études (cours, séminaires et travaux écrits)
-effectuées dans l'université d'accueil pour lesquelles une équivalence est
-demandée avec, s'il y a lieu, un descriptif des prestations;
-b) l’indication des crédits ECTS obtenus et, s'il y a lieu, de la note obtenue;
-c) l'indication de l'échelle de notes et de la limite de la suffisance dans
-l'université d'accueil;
-d) l’indication des prestations d'études (cours, séminaires, travaux écrits) à la
-faculté des sciences économiques de l’Université de Neuchâtel pour
-lesquelles une équivalence est demandée;
-e) une attestation officielle de l'université d'accueil certifiant les cours suivis,
-les modes d'évaluation appliqués ainsi que les notes et les crédits ECTS
-obtenus.
-
+Art. 10 1L'étudiante ou l’étudiant qui effectue un séjour de mobilité dans une
+autre université - suisse ou étrangère - et qui souhaite obtenir une équivalence
+pour des crédits ECTS dans le cadre du Master of Arts en journalisme et
 3
 
 416.331.3
+communication en fait la demande écrite au décanat. Les étudiantes et
+étudiants de l’orientation MAJI suivent en la matière les règles de la
+convention.
+2
+
+La demande doit contenir les éléments suivants :
+
+a) l’indication des prestations d'études (cours, séminaires et travaux écrits)
+effectuées dans l'université d'accueil pour lesquelles une équivalence est
+demandée avec, s'il y a lieu, un descriptif des prestations ;
+b) l’indication des crédits ECTS obtenus et, s'il y a lieu, de la note obtenue ;
+c) l'indication de l'échelle de notes et de la limite de la suffisance dans
+l'université d'accueil ;
+d) l’indication des prestations d'études (cours, séminaires, travaux écrits) à la
+faculté des sciences économiques de l’Université de Neuchâtel pour
+lesquelles une équivalence est demandée ;
+e) une attestation officielle de l'université d'accueil certifiant les cours suivis,
+les modes d'évaluation appliqués ainsi que les notes et les crédits ECTS
+obtenus.
 3
 
 Le nombre de crédits ECTS obtenus dans le cadre de programmes de
-mobilité ne peut pas dépasser 30.
+mobilité ne peut pas dépasser 30, sauf pour l’orientation en Journalisme
+innovant (MAJI), dont le plan d’études prévoit 60 ECTS de crédits de mobilité.
 4
 
-Le décanat décide, sur préavis de la commission d'admission et des stages,
-des équivalences conformément aux conventions de mobilité existantes.
+Le décanat décide des équivalences conformément aux conventions de
+mobilité existantes.
 
 CHAPITRE 3
 Contrôle des connaissances
@@ -248,38 +262,35 @@ Contrôle des
 connaissances:
 Généralités
 
-Art. 10 1Chaque enseignement fait l'objet d'une évaluation, dont les modalités
+Art. 11 1Chaque enseignement fait l'objet d'une évaluation, dont les modalités
 sont précisées dans le plan d'études.
-2
-
 Les prestations faisant l’objet d’une évaluation notée reçoivent une note allant
 de 1 à 6, la note minimale de réussite étant 4, la meilleure note étant 6. Seule
 la fraction 0,5 est admise.
+2
+
+En cas de fraude à un examen, l'étudiante ou l’étudiant est en principe réputée avoir échoué (note 0) à tous les examens de la session auxquels il/elle est
+inscrit-e, y compris les examens auxquels il/elle s’est déjà présenté-e, quel que
+soit leur résultat. En cas de fraude à un mode alternatif d’évaluation, l’étudiante est en principe réputé-e avoir échoué à celui-ci.
 3
 
-En cas de fraude à un examen, l'étudiant est réputé avoir échoué (note 0) à
-tous les examens de la session auxquels il est inscrit, y compris les examens
-auxquels il s’est déjà présenté, quel que soit leur résultat. Ces cas sont
-dénoncés au rectorat.
+Il est renvoyé aux dispositions de la LUNE et des statuts de l’Université
+relatives au droit disciplinaire applicables aux étudiant-e-s pour le surplus.
 4
 
-Le plagiat est considéré comme un cas de fraude. Des sanctions
-supplémentaires allant jusqu’à l’exclusion du candidat du programme peuvent
-être proposées par la faculté et décidées par le rectorat (cf. art. 12 du
-règlement général de l'Université (RGU), du 10 septembre 19979)).
 Sessions
-d'examens et
+d’examens et
 inscription aux
 sessions
 
-Art. 1110) 1Des sessions ordinaires d'examens sont organisées à la fin de
+Art. 12 1Des sessions ordinaires d'examens sont organisées à la fin de
 chacun des semestres d'automne et de printemps.
 2
 
 Une session de rattrapage est organisée, selon les modalités précisées dans
 les descriptifs de cours, avant le début du semestre d'automne pour les
-étudiants ayant échoué, ayant été absents pour de justes motifs ou s'étant
-retirés conformément à l'article 14.
+étudiantes et étudiants ayant échoué, ayant été absent-e-s pour de justes
+motifs ou s'étant retiré-e-s conformément à l'article 15.
 3
 
 Le décanat peut organiser des sessions extraordinaires.
@@ -287,58 +298,52 @@ Le décanat peut organiser des sessions extraordinaires.
 Inscription aux
 enseignements
 
-Art. 1211) 1En début de semestre, les étudiants ont l'obligation de s’inscrire à
-chaque enseignement qu’ils veulent suivre dans les délais prescrits par le
-calendrier académique.
+4
+
+416.331.3
+Art. 13 1En début de semestre, les étudiantes et étudiants ont l'obligation de
+s’inscrire à chaque enseignement qu’elles ou ils veulent suivre dans les délais
+prescrits par le calendrier académique.
 2
 
-Pour de justes motifs et sur demande écrite motivée, le doyen peut accorder
-une prolongation du délai.
-3L'inscription à un enseignement vaut inscription à l'évaluation correspondante
+Pour de justes motifs et sur demande écrite motivée, la doyenne ou le doyen
+peut accorder une prolongation du délai.
+3
 
+L'inscription à un enseignement vaut inscription à l'évaluation correspondante
 lors de la session suivant immédiatement la fin de l'enseignement concerné.
 4
 
 La première inscription aux évaluations est automatique, conformément à
-l'alinéa 3 ci-dessus. Pour la deuxième inscription et les suivantes, l’étudiant
-doit s’inscrire lui-même soit à l’évaluation de la session de rattrapage suivante,
-soit à l’évaluation correspondant au semestre durant lequel le cours est à
-nouveau dispensé.
+l'alinéa 3 ci-dessus. Pour la deuxième inscription et les suivantes, l’étudiante
+ou l’étudiant doit s’inscrire elle-même ou lui-même soit à l’évaluation de la
+session de rattrapage suivante, soit à l’évaluation correspondant au semestre
+durant lequel le cours est à nouveau dispensé.
 Retrait de la
 session
-d'examens
+d’examens
 
-Art. 13 1Une fois inscrite, la personne candidate peut se retirer d'un examen
+Art. 14 1Une fois inscrite, la personne candidate peut se retirer d'un examen
 non obligatoire de la session d’examens, moyennant un avis écrit qui doit
-9)
-
-RSN 416.101
-Teneur selon A du 4 juillet 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
-11)
-Teneur selon A du 4 juillet 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
-10)
-
-4
-
-416.331.3
 parvenir au secrétariat de la faculté au plus tard quatorze jours avant le
 premier jour de la session.
-2
-
 L’inscription est alors caduque pour tous les examens non obligatoires de la
 session.
+2
+
 Retrait avant le
 premier examen
 
-Art. 14 1Passé le délai d'inscription, ou lorsque l'inscription est obligatoire ou
+Art. 15 1Passé le délai d'inscription, ou lorsque l'inscription est obligatoire ou
 implicite à l'inscription à l'enseignement, la personne candidate ne peut se
 retirer que pour de justes motifs, moyennant une requête écrite. Celle-ci doit
-être adressée au doyen au plus tard dans les trois jours qui suivent l’apparition
-du cas de justes motifs, accompagnée des justificatifs nécessaires.
+être adressée à la doyenne ou au doyen au plus tard dans les trois jours qui
+suivent l’apparition du cas de justes motifs, accompagnée des justificatifs
+nécessaires.
 2
 
-Le doyen décide dans les 3 jours, mais au plus tard la veille du premier
-examen de la personne concernée, si le retrait est admis ou non.
+La doyenne ou le doyen décide dans les 3 jours, mais au plus tard la veille du
+premier examen de la personne concernée, si le retrait est admis ou non.
 3
 
 Lorsque le retrait est admis, l'inscription à tous les examens de la session est
@@ -346,17 +351,14 @@ caduque.
 4
 
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
-personne concernée doit se présenter aux examens. A défaut, elle est réputée
+personne concernée doit se présenter aux examens. À défaut, elle est réputée
 avoir échoué.
-Retrait en cours de Art. 15
+Retrait en cours de Art. 16 1Lorsque la personne candidate se retire après avoir déjà passé un ou
 session
-
-1
-
-Lorsque la personne candidate se retire après avoir déjà passé un ou
 plusieurs examens, les notes obtenues pour chaque examen passé sont
+
 maintenues, que le retrait soit admis ou non. Les modalités de poursuite des
-études sont déterminées par le directeur d'institut.
+études sont déterminées par la direction de programme.
 2
 
 Lorsque le retrait n'est pas admis ou que la personne concernée ne se
@@ -371,93 +373,101 @@ présentée. Celle-ci peut toutefois se présenter aux examens ultérieurs de la
 session.
 Examens oraux
 
-Art. 16 1Les examens oraux sont publics et durent en principe quinze
+Art. 17 1Les examens oraux sont publics et durent en principe quinze
 minutes.
+5
+
+416.331.3
+L’examen se passe en français ou, si l’étudiante ou l’étudiant le demande et
+avec l’accord de l’enseignante ou de l’enseignant, dans la langue dans laquelle
+l’enseignement a été dispensé ou dans une des langues officielles ou en
+anglais.
 2
 
-L’examen se passe en français ou, si l’étudiant le demande, dans la langue
-dans laquelle l’enseignement a été dispensé.
 3
 
 Les examens se déroulent devant un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d’empêchement de
-cette dernière, le doyen désigne un remplaçant et peut faire appel à un
-membre du corps professoral d’une autre université.
+cette dernière, la doyenne ou le doyen désigne un remplaçant et peut faire
+appel à un membre du corps professoral d’une autre université.
 4
 
-Les autres membres du jury sont désignés par le doyen.
+Les autres membres du jury sont désignés par la doyenne ou le doyen.
 
 Examens écrits
 
-Art. 17
+Art. 18
 
 1
 
 Les examens écrits durent de deux à quatre heures.
 
+L’examen se passe en français ou, si l’étudiante ou l’étudiant le demande et
+avec l’accord de l’enseignante ou de l’enseignant, dans la langue dans laquelle
+l’enseignement a été dispensé ou dans une des langues officielles ou en
+anglais.
 2
 
-L’examen se passe en français ou, si l’étudiant le demande, dans la langue
-dans laquelle l’enseignement a été dispensé.
 3
 
 Les examens se déroulent sous la surveillance d'un membre du corps
 professoral ainsi que de collaborateurs de l'enseignement et de la recherche.
-
-5
-
-416.331.3
-4
-
 L’examen est évalué par un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d'empêchement de
-cette dernière, le doyen désigne un remplaçant et peut faire appel à un
-membre du corps professoral d'une autre université.
+cette dernière, la doyenne ou le doyen désigne un remplaçant et peut faire
+appel à un membre du corps professoral d'une autre université.
+4
+
 Conditions de
 réussite
 
-Art. 1812) 1Une épreuve est considérée comme réussie si le candidat obtient
+Art. 19 1Une épreuve est considérée comme réussie si le candidat obtient
 une note égale ou supérieure à 4. Dans ce cas, la note et le nombre de crédits
 correspondant sont acquis.
 2
 
-Abrogé
-
+Pour chaque épreuve dont les crédits ne sont pas acquis, la candidate ou le
+candidat a droit à une seconde et dernière tentative.
+Dans le cas d’une note inférieure à 4 mais égale ou supérieure à 3, l’étudiante
+ou l’étudiant peut conserver sa note.
 3
-
-Pour chaque épreuve dont les crédits ne sont pas acquis, le candidat a droit à
-une seconde et dernière tentative.
-4
-
-Dans le cas d’une note inférieure à 4 mais égale ou supérieure à 3, l’étudiant
-peut conserver sa note.
-4bis
 
 Lorsqu’une évaluation est répétée, la dernière note obtenue est prise en
 compte.
+4
+
 5
 
 Le nombre total de crédits obtenus avec des examens dont le résultat est
 inférieur à 4 mais supérieur ou égal à 3 ne doit pas excéder 12 crédits ECTS
-pour l’ensemble du programme MAJ..
-6
-
+pour l’ensemble de l’orientation suivie du Master of Arts en journalisme et
+communication, respectivement 9 ECTS pour le MA3CIG.
 La moyenne de l’ensemble des notes du Master, calculée au centième, et
 pondérée par les crédits ECTS, doit être égale ou supérieure à 4. Les
 éventuelles équivalences accordées, si elles sont notées, entrent dans le
 calcul de la moyenne.
-7
+6
 
 Les crédits supplémentaires acquis, non requis pour l’obtention du titre, ne
-comptent pas pour le calcul de la moyenne
+comptent pas pour le calcul de la moyenne.
+7
+
 Stages
 
-Art. 1913) 1Les étudiants doivent accomplir deux stages dans des entreprises
-de médias. Chacun des stages fait l’objet d’un contrat entre les partenaires.
+6
+
+Art. 20 1Les étudiantes et étudiants doivent accomplir un (MAJ3CIG) ou deux
+(MAJ) stages. Chacun des stages fait l’objet d’un contrat tripartite entre les
+partenaires. Pour les étudiant-e-s du MAJI, le stage de 12 ECTS en fin de 1ère
+année est optionnel et permet d’obtenir la reconnaissance professionnelle du
+CFJM.
+
+416.331.3
 2
 
-La commission d'admission et des stages coordonne l’attribution des places
-de stages en entreprise aux étudiants.
+Pour les orientations en Journalisme (MAJ et MAJI), la commission
+d'admission et des stages coordonne l’attribution des places de stages
+(obligatoires ou optionnels) en entreprise aux étudiantes et étudiants.
 3
 
 Le plan d'études détermine le nombre de crédits ECTS à obtenir avant
@@ -466,155 +476,133 @@ effectué, ses objectifs, les conditions de validation des crédits ECTS et les
 conséquences en cas d'échec.
 4
 
-Les périodes de stages peuvent être acquises par équivalence si l'étudiant
-peut justifier d'une expérience professionnelle dans le domaine correspondant.
+Les périodes de stages peuvent être acquises par équivalence si l'étudiante
+ou l’étudiant peut justifier d'une expérience professionnelle préalable jugée
+suffisante dans le domaine correspondant, par la direction du programme.
 Mémoire de
 recherche
 
-Art. 2014) 1Le mémoire de recherche, dont le sujet aura préalablement été
-approuvé par un professeur enseignant dans le programme concerné, est un
-travail personnel qui doit être déposé au plus tard 6 semaines avant le début
-de la dernière session d’examens.
+Art. 21 1Le mémoire de recherche, dont le sujet aura préalablement été
+approuvé par une professeure ou un professeur enseignant dans le
+programme concerné, est un travail personnel qui doit être déposé au plus tard
+6 semaines avant le début de la dernière session d’examens.
+Le mémoire de recherche est évalué d’un commun accord par la professeure
+ou le professeur responsable et la direction du programme. La professeure ou
+le professeur responsable peut alors demander à l’étudiante ou à l’étudiant
+une nouvelle version qui doit être rendue au plus tard 6 semaines avant la
+session d’examens suivant celle de la première présentation du mémoire. En
+cas d'échec de la nouvelle version du mémoire de recherche, l'étudiante ou
+l’étudiant est définitivement éliminé-e. En cas de fraude ou de plagiat,
+l'étudiante ou l’étudiant est réputé-e avoir échoué définitivement.
 2
-
-Le mémoire de recherche est évalué d’un commun accord par le professeur
-responsable et la direction de l’AJM. Le professeur responsable peut alors
-demander à l’étudiant une nouvelle version qui doit être rendue au plus tard 6
-12)
-
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 7 septembre 2012 (FO 2012 N° 51)
-avec effet au 18 septembre 2012
-13)
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) et A du 26 mars 2015 (FO 2015 N°
-40) avec effet au 14 septembre 2015
-14)
-Teneur selon A du 26 mars 2015 (FO 2015 N° 40) avec effet au 14 septembre 2015
-
-6
-
-416.331.3
-semaines avant la session d’examens suivant celle de la première
-présentation du mémoire. En cas d'échec de la nouvelle version du mémoire
-de recherche, l'étudiant est définitivement éliminé. En cas de fraude ou de
-plagiat, l'étudiant est réputé avoir échoué définitivement.
-3
-
-Abrogé.
 
 Procédure
 d’évaluation
 spéciale
 
-Art. 2115) 1A la fin de chaque session d'examens, le doyen organise une
-consultation afin d'apprécier, sur la base de l'ensemble des notes, les cas
-limites pour les personnes qui se trouvent en situation éliminatoire.
+Art. 22 1À la fin de chaque session d'examens, la doyenne ou le doyen
+organise une consultation afin d'apprécier, sur la base de l'ensemble des
+notes, les cas limites pour les personnes qui se trouvent en situation
+éliminatoire.
 2
 
-Le doyen convoque au besoin les membres du corps professoral concernés
-qui doivent se tenir à disposition.
+La doyenne ou le doyen convoque au besoin les membres du corps
+professoral concernés qui doivent se tenir à disposition.
 3
 
 Après consultation du jury de l'examen concerné, le décanat peut corriger le
-résultat en faveur de l’étudiant.
+résultat en faveur de l’étudiante ou de l’étudiant.
 4
 
 Les membres du corps professoral n'ont aucune compétence pour modifier de
 leur propre chef les notes décernées.
 Communication
 des résultats,
-procès-verbal
-d’examens
 
-Art. 2216) 1Les résultats des examens ne sont pas communiqués avant la fin
-de la session.
+Art. 23 1Les résultats des examens ne sont pas communiqués avant la fin de
+la session.
 2
 
-Chaque étudiant reçoit communication de ses résultats par voie électronique.
-
+Chaque étudiante ou étudiant reçoit communication de ses résultats par voie
+électronique.
 3
 
 Les décisions d'échec définitif sont communiquées par courrier postal
-recommandé sous forme de procès-verbal d'examens, au sens de l'article 26,
-alinéa 2. Sur demande de l'étudiant, les autres résultats peuvent aussi faire
-l'objet d'un procès-verbal d'examens au sens de l'article 26, alinéa 2.
+recommandé accompagné du relevé de notes. Sur demande de l'étudiante ou
+de l’étudiant, les autres résultats peuvent aussi être communiqués par courrier
+postal accompagné du relevé de notes.
 Mention
 
-Art. 23 Tout titre délivré de maîtrise universitaire en journalisme porte la
+Art. 24 Tout titre délivré de maîtrise universitaire en journalisme porte la
 mention "excellent (summa cum laude)" si la moyenne générale est d'au moins
 5.75, la mention "très bien (magna cum laude)" si la moyenne générale est
 d'au moins 5.5 et la mention "bien (cum laude)" si la moyenne générale est
 d'au moins 5.
 
-Echec simple
-
-Art. 24 Subit un échec simple le candidat:
-a) qui, sans dispense, ne s'est pas inscrit aux examens;
-b) qui, inscrit, ne s'est pas présenté aux examens et n'a pas fourni une
-justification reconnue valable;
-c) qui a obtenu, à une évaluation, une note inférieure à 3.
-
-Echec définitif
-
-Art. 2517) Subit un échec définitif le candidat:
-a) Abrogée
-b) qui a échoué deux fois à un enseignement obligatoire selon le plan
-d'études;
-c) qui a échoué définitivement à la présentation de son mémoire (art. 20);
-d) qui n’a pas obtenu les 120 crédits ECTS du programme dans la durée
-d’études maximale (art. 6);
-15)
-
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
-Teneur selon A du 26 mars 2015 (FO 2015 N° 40) avec effet au 14 septembre 2015
-17)
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
-16)
-
 7
 
 416.331.3
-e) dont la moyenne pondérée par les crédits ECTS et calculée au centième
+Échec simple
+
+Art. 25 Subit un échec simple la candidate ou le candidat :
+a) qui, sans dispense, ne s'est pas inscrit-e aux examens ;
+b) qui, inscrit-e, ne s'est pas présenté-e aux examens et n'a pas fourni une
+justification reconnue valable ;
+c) qui a obtenu, à une évaluation, une note inférieure à 3.
+
+Échec définitif
+
+Art. 26 Subit un échec définitif la candidate ou le candidat :
+a) qui a échoué deux fois à un enseignement obligatoire selon le plan d'études
+;
+b) qui a échoué définitivement à la présentation de son mémoire (art. 21) ;
+c) qui n’a pas obtenu les 90, respectivement 120 crédits ECTS du programme
+de son orientation dans la durée d’études maximale (art. 7) ;
+d) dont la moyenne pondérée par les crédits ECTS et calculée au centième
 sur l’ensemble de la formation est inférieure à 4.
 
 CHAPITRE 4
 Procédure et voies de recours
 Procédure
-applicable
+applicable et voies
+de recours
 
-Art. 26 1Les mesures prises en application du présent règlement font l’objet
-d’une décision du doyen ou du décanat.
+Art. 27 1La notification des résultats se fait par voie électronique à la fin de
+chaque session et vaut décision.
+Les autres mesures prises en application du présent règlement font l’objet
+d’une décision du décanat, lesquelles et sont considérées comme des
+décisions de faculté au sens des articles 98 et 99 de la LUNE.
 2
-
-Les procès-verbaux d’examens valent décision dans tous les cas.
 
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197918).
-Voies de recours
-
-Art. 27 Les décisions prises en application du présent règlement peuvent
-faire l’objet d’un recours auprès du rectorat conformément à l’article 80 de la loi
-sur l’Université (LU), du 5 novembre 2002.
+et la juridiction administratives (LPJA), du 27 juin 19792).
+Les décisions d’élimination de pilier ou de cursus sont communiquées par
+courrier postal recommandé, accompagné du relevé de notes.
+4
 
 CHAPITRE 5
 Dispositions finales
 Entrée en vigueur
 
-Art. 28 Le présent règlement entre en vigueur dès sa ratification par le
-rectorat.
+Art. 28 1Le présent règlement entre en vigueur au début de l’année
+académique 2020-2021, soit le 14 septembre 2020.
+Il abroge et remplace le règlement d’études et d’examens du Master of Arts
+en journalisme et communication, du 25 septembre 20073).
+2
 
-Règlement ratifié par le rectorat, le 16 janvier 2008.
+3
 
-Disposition transitoire à la modification du 26 mars 201519)
-Les candidats immatriculés au Master of Arts en journalisme avant la rentrée
-académique 2014-2015 peuvent choisir le nouveau titre conformément à
-l’article 1.
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise
 
-18)
-19)
+Ratifié par le rectorat le 6 juillet 2020
+
+2)
+3)
 
 8
 
 RSN 152.130
-FO 2015 N° 40
+FO 2008 N° 8
