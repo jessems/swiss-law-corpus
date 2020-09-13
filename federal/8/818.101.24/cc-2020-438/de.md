@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200817/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200817-de-pdf-a.pdf"
+version: "2020-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200914/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200914-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 17. August 2020)
+vom 19. Juni 2020 (Stand am 14. September 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
@@ -676,22 +676,25 @@ b.
 
 durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
 
-2 Der Veranstalter entscheidet während der Frist gemäss Artikel 29 Absatz 3. Die
+2 Der Veranstalter entscheidet während der Frist gemäss Artikel 29 Absatz 4. Die
 
 Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt
-oder elektronisch veröffentlicht werden.
+oder elektronisch veröffentlicht werden.24
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung eines anderen Erlasses
 
-Die COVID-19-Verordnung 2 vom 13. März 202024 wird aufgehoben.
+Die COVID-19-Verordnung 2 vom 13. März 202025 wird aufgehoben.
 
 23
 24
+25
 
 SR 832.10
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
+seit 14. Sept. 2020 (AS 2020 3695).
 [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
 
@@ -705,11 +708,15 @@ Krankheitsbekämpfung
 Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 22. Juni 2020 um 00.00 Uhr in Kraft.
-2 Sie gilt bis zum 13. September 2020.25
-3 ...26
+2 Sie gilt bis zum 13. September 2020.26
+3 ...27
+4 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlän-
 
-25
+gert.28
+
 26
+27
+28
 
 12
 
@@ -717,18 +724,20 @@ Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeuge
 Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
 Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
 Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
+seit 14. Sept. 2020 (AS 2020 3695).
 
 Covid-19-Verordnung 3
 
 818.101.24
-Anhang 127
+Anhang 129
 (Art. 3 Abs. 2)
 
 Liste der Risikoländer und -regionen
 Alle Staaten ausserhalb des Schengen-Raums, mit Ausnahme von:
 –
 
-27
+29
 
 Andorra
 
@@ -813,9 +822,9 @@ Fassung gemäss Ziff. I der V des EJPD vom 13. Aug. 2020, in Kraft seit 16. Aug.
 
 Krankheitsbekämpfung
 
-Anhang 228
+Anhang 230
 
-28
+30
 
 14
 
@@ -836,7 +845,7 @@ Einschränkungen des grenzüberschreitenden Personenverkehrs
 
 Krankheitsbekämpfung
 
-Anhang 429
+Anhang 431
 (Art. 11 Abs. 1, 19 Abs. 1, 21 Abs. 2 sowie 24 Abs. 1 und 3)
 
 Liste der wichtigen Arzneimittel, Medizinprodukte
@@ -868,7 +877,7 @@ und Schutzausrüstungen (wichtige medizinische Güter)
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-29
+31
 
 16
 

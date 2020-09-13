@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "en"
-version: "2020-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200817/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200817-en-pdf-a.pdf"
+version: "2020-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200914/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200914-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 3)
-of 19 June 2020 (Status as of 17 August 2020)
+of 19 June 2020 (Status as of 14 September 2020)
 
 The Swiss Federal Council,
 on the basis of Article 185 paragraph 3 of the Federal Constitution1,
@@ -718,10 +718,10 @@ b.
 
 through an independent proxy appointed by the organiser.
 
-2 The organiser shall decide within the period specified in Article 29 paragraph 3.
+2 The organiser shall decide within the period specified in Article 29 paragraph 4.
 
 Notification of the order must be given in writing or published online no later than
-four days before the event.
+four days before the event.24
 
 Chapter 5
 
@@ -731,25 +731,33 @@ Art. 28
 
 Repeal of another enactment
 
-The COVID-19 Ordinance 2 of 13 March 202024 is repealed.
+The COVID-19 Ordinance 2 of 13 March 202025 is repealed.
 Art. 29
 
 Commencement and term
 
 1 This Ordinance comes into force on 22 June 2020 at 00.00.
-2 It applies until 13 September 2020.25
-3 ...26
+2 It applies until 13 September 2020.26
+3 ...27
+4 The term of application of this Ordinance shall be extended to 31 December
+2021.28
 
 24
 25
 26
+27
+28
 
+Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
+14 Sept. 2020 (AS 2020 3695).
 [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213]
 Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
 Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
 Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
 Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
+14 Sept. 2020 (AS 2020 3695).
 
 11
 
@@ -757,13 +765,13 @@ Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
 
 Disease Control
 
-Annex 127
+Annex 129
 (Art. 3 para. 2)
 
 List of high-risk countries and regions
 All states outside the Schengen area, with the exception of:
 
-27
+29
 
 12
 
@@ -843,15 +851,15 @@ Tunisia
 
 Uruguay
 
-Amended by No I of the FDJP O of 5 August 2020, in force since 8 August 2020
-(AS 2020 3507).
+Amended by No I of the FDJP O of 13 August 2020, in force since 16 August 2020
+(AS 2020 3553).
 
 COVID-19 Ordinance 3
 
 818.101.24
-Annex 228
+Annex 230
 
-28
+30
 
 Rendered obsolete by the repeal of Art. 8 (see Art. 6 No 1 of the Covid-19 Ordinance on
 International Passenger Transport Measures of 2 July 2020; AS 2020 2737).
@@ -873,7 +881,7 @@ Restrictions on cross-border passenger transport
 
 COVID-19 Ordinance 3
 
-Annex 429
+Annex 431
 (Art. 11 para. 1, 19 para. 1, 21 para. 2 and 24 paras 1 and 3)
 
 List of important medicinal products, medical devices and
@@ -906,7 +914,7 @@ substances
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-29
+31
 
 Amended by No I of the FOPH O of 5 Aug. 2020, in force since 17 Aug. 2020
 (AS 2020 3515)
@@ -932,7 +940,7 @@ Disease Control
 39. Amiodarone
 40. Furosemide
 41. Vaccines against COVID-19
-42. Vaccined against influenza
+42. Vaccines against influenza
 43. Vaccines against bacterial pneumonia (Prevnar 13)
 44. Covid-19 immunotherapeutics
 45. Medical gases
