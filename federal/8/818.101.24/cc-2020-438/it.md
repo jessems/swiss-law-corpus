@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200817/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200817-it-pdf-a.pdf"
+version: "2020-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200914/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200914-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 17 agosto 2020)
+del 19 giugno 2020 (Stato 14 settembre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 185 capoverso 3 della Costituzione federale1,
@@ -695,22 +695,25 @@ b.
 
 mediante un rappresentante indipendente designato dall’organizzatore.
 
-2 L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 3. La
+2 L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 4. La
 
 disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al
-più tardi quattro giorni prima della manifestazione.
+più tardi quattro giorni prima della manifestazione.24
 
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 202024 è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 202025 è abrogata.
 
 23
 24
+25
 
 RS 832.10
+Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
+14 set. 2020 (RU 2020 3695).
 [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
 
@@ -724,11 +727,15 @@ Lotta contro le malattie
 Entrata in vigore e durata di validità
 
 1 La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
-2 Si applica fino al 13 settembre 2020.25
-3 ...26
+2 Si applica fino al 13 settembre 2020.26
+3 ...27
+4 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 
-25
+2021.28
+
 26
+27
+28
 
 12
 
@@ -736,17 +743,19 @@ Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina 
 aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
 Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
 grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
+14 set. 2020 (RU 2020 3695).
 
 Ordinanza 3 COVID-19
 
 818.101.24
-Allegato 127
+Allegato 129
 (art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
 Tutti gli Stati al di fuori dello spazio Schengen, tranne:
 
-27
+29
 
 –
 
@@ -833,9 +842,9 @@ Nuovo testo giusta il n. I dell’O del DFGP del 13 ago. 2020, in vigore dal 16 
 
 Lotta contro le malattie
 
-Allegato 228
+Allegato 230
 
-28
+30
 
 14
 
@@ -857,7 +866,7 @@ Restrizioni del traffico transfrontaliero delle persone
 
 Lotta contro le malattie
 
-Allegato 429
+Allegato 431
 (art. 11 cpv. 1, 19 cpv. 1, 21 cpv. 2, 24 cpv. 1 e 3)
 
 Elenco dei medicamenti, dei dispositivi medici e dei dispositivi
@@ -890,7 +899,7 @@ elencati
 24. Amoxicillina-acido clavulanico
 25. Piperacillina/Tazobactam
 26. Meropenem
-29
+31
 
 16
 
