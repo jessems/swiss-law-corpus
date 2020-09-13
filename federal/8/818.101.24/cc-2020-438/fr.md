@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-08-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200817/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200817-fr-pdf-a.pdf"
+version: "2020-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200914-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 17 août 2020)
+du 19 juin 2020 (Etat le 14 septembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 185, al. 3, de la Constitution1,
@@ -721,10 +721,10 @@ b.
 
 par l’intermédiaire d’un représentant indépendant désigné par l’organisateur.
 
-2 Il est habilité à prendre cette décision durant toute la période visée à l’art. 29, al. 3.
+2 Il est habilité à prendre cette décision durant toute la période visée à l’art. 29, al. 4.
 
 Il doit la notifier par écrit ou la publier sous forme électronique au plus tard 4 jours
-avant l’assemblée.
+avant l’assemblée.24
 
 Chapitre 5
 
@@ -734,14 +734,17 @@ Art. 28
 
 Abrogation d’un autre acte
 
-L’ordonnance 2 COVID-19 du 13 mars 202024 est abrogée.
+L’ordonnance 2 COVID-19 du 13 mars 202025 est abrogée.
 
 22
 23
 24
+25
 
 RS 832.112.31
 RS 832.10
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en
+vigueur depuis le 14 sept. 2020 (RO 2020 3695).
 [RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
 
@@ -755,11 +758,15 @@ Lutte contre les maladies
 Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur le 22 juin 2020 à 0 h 00.
-2 Elle a effet jusqu’au 13 septembre 2020.25
-3 ...26
+2 Elle a effet jusqu’au 13 septembre 2020.26
+3 ...27
+4 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
-25
+2021.28
+
 26
+27
+28
 
 12
 
@@ -767,18 +774,20 @@ Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obliga
 les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
 Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs;
 grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
+Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur
+depuis le 14 sept. 2020 (RO 2020 3695).
 
 O 3 COVID-19
 
 818.101.24
-Annexe 127
+Annexe 129
 (art. 3, al. 2)
 
 Liste des pays et régions à risque
 Tous les États en dehors de l’espace Schengen, sauf les suivants:
 –
 
-27
+29
 
 Andorre
 
@@ -863,9 +872,9 @@ Nouvelle teneur selon le ch. I de l’O du DFJP du 13 août 2020, en vigueur dep
 
 Lutte contre les maladies
 
-Annexe 228
+Annexe 230
 
-28
+30
 
 14
 
@@ -887,7 +896,7 @@ Limitation du trafic transfrontalier des personnes
 
 Lutte contre les maladies
 
-Annexe 429
+Annexe 431
 (art. 11, al. 1, 19, al. 1, 21, al. 2, et 24, al. 1 et 3)
 
 Liste des médicaments, dispositifs médicaux et équipements
@@ -920,7 +929,7 @@ mentionnées
 24. Co-Amoxicilline
 25. Pipéracilline/Tazobactam
 26. Méropénem
-29
+31
 
 16
 
