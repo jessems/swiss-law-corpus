@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.324"
 title: "Règlement des études et des examens concernant le Cursus de Bachelor et de Master en Sciences et Pratiques du Sport (SePS)"
 lang: "fr"
-version: "2019-09-16"
-source: "https://www.lexfind.ch/tolv/58819/fr"
+version: "2020-09-14"
+source: "https://www.lexfind.ch/tolv/191994/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11119"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Bachelor et de Master en Sciences et Pratiques du Sport
 (SePS)
 
 État au
-16 septembre 2019
+14 septembre 2020
 
 Le rectorat,
 vu la loi sur l’Université, du 2 novembre 20161) ;
@@ -94,9 +94,9 @@ Conditions
 supplémentaires
 d’admission
 
-Art. 2 1Le passage d’un test de performances motrices organisé la deuxième
-semaine du semestre 1 d’études de Bachelor (semestre d’automne) est
-obligatoire.
+Art. 25) 1Le passage d’un test de performances motrices organisé la
+deuxième semaine du semestre 1 d’études de Bachelor (semestre d’automne)
+est obligatoire.
 2
 
 Le test a une valeur indicative. Il évalue cinq domaines : athlétisme,
@@ -106,30 +106,48 @@ l’examen de Performances motrices. La directive d’application est approuvée
 par le rectorat.
 3
 
+Si les critères de réussite prévus dans la directive d’application (al. 3) sont
+remplis lors du test, celui-ci valide l’examen décrit à l’article 3.
+4
+
 Examen de
 performances
 motrices
 
-Art. 3 1Au terme du semestre 1 d’études de Bachelor, l’étudiante ou l’étudiant
-doit se présenter à l’examen de Performances motrices, conformément aux
-dispositions de la directive. Chacun des cinq domaines prévus à l’article 2,
-alinéa 2 fait l’objet d’une évaluation.
+Art. 36) 1Au terme du semestre 1 d’études de Bachelor, l’étudiante ou
+l’étudiant doit se présenter à l’examen de Performances motrices,
+conformément aux dispositions de la directive. Chacun des cinq domaines
+prévus à l’article 2, alinéa 2 fait l’objet d’une évaluation.
+Font exception à l’obligation prévue à l’alinéa précédent les étudiantes et
+étudiants ayant rempli les conditions lors du test décrit à l’article 2, alinéa 4.
+1bis
+
 En cas d’échec à cet examen, l’étudiante ou l’étudiant n’est plus autorisé-e à
 poursuivre le programme SePS, les conditions d’admission à celui-ci n’étant
-pas remplies. L’étudiante ou l’étudiant est automatiquement désincrit-e du
-programme ou du cursus le comprenant selon l’article 1, alinéa 3.
+pas remplies. L’étudiante ou l’étudiant est automatiquement désinscrit-e du
+programme ou du cursus le comprenant selon l’article 1, alinéa 3, et n’est pas
+autorisé-e à se réinscrire dans le programme SePS de l’UniNE.
 2
 
-En principe, il n’est pas possible de suivre des cours pratiques dans des
-disciplines autres que celles qui sont énumérées à l’article 2, alinéa 2 tant que
-l’examen de Performances motrices n’a pas été réussi.
+Il n’est pas possible de suivre des cours pratiques tant que l’examen de
+Performances motrices n’est pas réussi.
 3
 
 Art. 4 En cas de blessure ou de maladie survenue durant le semestre 1
 d’études de Bachelor, empêchant la personne candidate de se présenter à
-l’examen de performances motrices, un examen de rattrapage peut, sur
+l’examen de Performances motrices, un examen de rattrapage peut, sur
 présentation d’un certificat médical, être organisé lors du test de Performances
 motrices.
+
+5)
+6)
+
+2
+
+Teneur selon A du 31 août 2020 (FO 2020 N° 38) avec effet au 14 septembre 2020
+Teneur selon A du 31 août 2020 (FO 2020 N° 38) avec effet au 14 septembre 2020
+
+416.324
 Inscription aux
 examens
 
@@ -143,14 +161,10 @@ En principe, l’étudiante ou l’étudiant ne peut anticiper des évaluations 
 s’en tenir aux plans d’études approuvés.
 3
 
-2
-
-416.324
 4
 
 Sur demande motivée et justifiée, la direction du programme SePS peut
 accorder des dérogations aux dispositions des alinéas 1 à 3.
-
 Type d’évaluation
 
 Art. 6 Les évaluations permettant l’obtention des crédits ECTS sont :
@@ -211,10 +225,12 @@ Droit supplétif
 
 Art. 11 Le règlement d’études et d’examens de la faculté d’inscription est
 applicable pour le surplus. Lorsque l’étudiante ou l’étudiant suit le programme
-SePS en tant que programme superposé au sens de l’article premier alinéas 5
+SePS en tant que programme superposé au sens de l’article premier, alinéas 5
+3
+
+416.324
 et 6, le règlement d’études et d’examens de la Faculté des lettres et sciences
 humaines s’applique pour ce programme.
-
 Dispositions
 finales
 
@@ -224,20 +240,17 @@ Art. 12
 
 Le présent règlement entre en vigueur le 16 septembre 2019.
 
-3
-
-416.324
 2
 
 Le présent règlement abroge le « Règlement / Dispositions spéciales Cursus
 de Bachelor et de Master en Sciences et Pratiques du Sport (SePS) », du 22
-mai 20175).
+mai 20177).
 3
 
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-5)
+7)
 
 4
 
