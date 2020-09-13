@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.4"
 title: "Règlement d'études et d'examens des Masters of Science en sciences économiques"
 lang: "fr"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/182377/fr"
+version: "2020-09-14"
+source: "https://www.lexfind.ch/tolv/191998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12172"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’études et d’examens des Masters of Science en
 sciences économiques
 
 État au
-1er septembre 2019
+14 septembre 2020
 
 Le Conseil de faculté de la Faculté des sciences économiques,
 vu les articles 32, alinéa 2, et 71, alinéa 2, de la loi sur l'Université (LUNE), du
@@ -79,7 +79,7 @@ cursus.
 Immatriculation et
 admission
 
-Art. 4 1Les personnes candidates doivent remplir les conditions générales
+Art. 42) 1Les personnes candidates doivent remplir les conditions générales
 d’immatriculation requises par l’Université de Neuchâtel pour le niveau du
 Master.
 L’admission au MScF, MScIBD et MScAPEC est ouverte aux titulaires d’un
@@ -97,6 +97,12 @@ les deux cas, l’admission est décidée pour autant que la personne candidate
 puisse attester d’un niveau de formation adapté aux exigences du programme.
 3
 
+3bis
+
+Si la personne candidate a obtenu pendant ses études de bachelor des
+crédits pour des cours en sciences économiques, l’admission peut être
+conditionnée à la signature d’un contrat pédagogique, lequel précisera quels
+cours devront être suivis et/ou remplacés.
 La doyenne ou le doyen décide de l’équivalence en appliquant le cas échéant
 les directives de swissuniversities.
 4
@@ -138,6 +144,14 @@ crédits ECTS
 
 Art. 6 1Le programme d’études comporte 90 crédits ECTS pour le MScIBD, le
 MScGeM ainsi que le MScAPEC et 90 ou 120 crédits ECTS pour le MScF.
+
+2)
+
+2
+
+Teneur selon A du 27 avril 2020 (FO 2020 N° 44) avec effet au 14 septembre 2020
+
+416.331.4
 2
 
 La durée des études du MScAPEC, du MScGeM et du MScIBD est en
@@ -146,10 +160,6 @@ compris la validation du mémoire, à compter du début des études dans le
 cursus, sous peine d’élimination. La durée des études du MScF est en principe
 de 3 semestres mais ne peut en aucun cas dépasser 6 semestres, y compris
 la validation du mémoire ou de l’orientation Data Science dans un 4e semestre
-
-2
-
-416.331.4
 supplémentaire, sous peine d’élimination. Sur requête motivée et pour de
 justes motifs, le décanat peut prolonger ce délai.
 3
@@ -206,6 +216,9 @@ mobilité existantes.
 Le nombre de crédits ECTS admis dans le cadre de programmes de mobilité
 ou au titre d’équivalences au moment de l’admission (article 9) ne peut pas
 dépasser 30 ECTS au total.
+3
+
+416.331.4
 Équivalences au
 moment de
 l'admission
@@ -214,10 +227,6 @@ Art. 9 1Avec sa demande d’admission, un-e étudiant-e qui peut se prévaloir
 d’études universitaires antérieures de niveau Master dans une autre faculté ou
 université et qui souhaite être dispensé-e de certains cours, doit présenter au
 décanat une demande d'équivalence.
-
-3
-
-416.331.4
 2
 
 La demande d'équivalence doit contenir tous les éléments mentionnés à
@@ -287,15 +296,15 @@ semestres d’automne et de printemps.
 
 Une session de rattrapage est organisée selon les modalités précisées dans
 les descriptifs de cours avant le semestre d’automne pour les étudiant-e-s
+4
+
+416.331.4
 ayant échoué, ayant été absent-e-s pour de justes motifs ou s'étant retiré-e-s
 conformément à l'article 13.
 7
 
 Le décanat peut organiser des sessions extraordinaires.
 
-4
-
-416.331.4
 Retrait de la
 session
 d’examens
@@ -332,13 +341,10 @@ caduque.
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. À défaut, elle est réputée
 avoir échoué.
-Retrait en cours de Art. 15
+Retrait en cours de Art. 15 1Lorsque la personne candidate se retire après avoir déjà passé un ou
 session
-
-1
-
-Lorsque la personne candidate se retire après avoir déjà passé un ou
 plusieurs examens, les notes obtenues pour chaque examen passé sont
+
 maintenues, que le retrait soit admis ou non.
 2
 
@@ -371,6 +377,10 @@ En cas de fraude, une procédure disciplinaire est réservée. Des sanctions
 allant jusqu’à l’exclusion peuvent être proposées par la Faculté et décidées par
 le rectorat. Le plagiat est considéré comme un cas de fraude et doit être
 signalé au rectorat.
+
+5
+
+416.331.4
 Examens oraux
 
 Art. 17 1Les examens oraux sont publics. La durée est fixée dans les plans
@@ -379,9 +389,6 @@ L’examen se passe dans la langue dans laquelle l’enseignement a été
 dispensé. Si l’étudiant-e le demande, il peut s’exprimer en français.
 2
 
-5
-
-416.331.4
 3
 
 Les examens se déroulent devant un jury de deux membres au moins, dont la
@@ -452,26 +459,28 @@ pondérée par les crédits ECTS, doit être égale ou supérieure à 4. Les
 calcul de la moyenne.
 2
 
+6
+
+416.331.4
 Les crédits supplémentaires acquis, non requis pour l’obtention du titre, ne
 comptent pas pour le calcul de la moyenne.
 3
 
 Mémoire
 
-6
-
-416.331.4
-Art. 21 1Lorsqu’il est prévu dans le plan d’études, le mémoire, dont le sujet
+Art. 213) 1Lorsqu’il est prévu dans le plan d’études, le mémoire, dont le sujet
 aura préalablement été approuvé par un-e professeur-e enseignant dans le
 Master, doit être déposé au plus tard six semaines avant le début de la
 dernière session d’examens.
 Le mémoire qui obtient une note inférieure à 4 n’est pas validé. La
-professeure ou le professeur responsable peut alors demander à l’étudiant-e
-une nouvelle version qu'elle ou il doit rendre au plus tard six semaines avant la
-session d’examens immédiatement consécutive. En cas d'échec de la nouvelle
-version du mémoire, l'étudiant-e est définitivement éliminé-e du cursus du
-MScAPEC, de celui du MScIBD ou de celui du MScGeM. En cas d’échec au
-mémoire du MScF, l’étudiant-e obtient le titre de MScF à 90 ECTS.
+professeure ou le professeur responsable peut alors demander à l’étudiante ou
+à l’étudiant une nouvelle version qu’elle ou il doit rendre au plus tard deux
+semaines avant la session d’examens immédiatement consécutive. En cas
+d’échec de la nouvelle version du mémoire, l’étudiante ou l’étudiant est
+définitivement éliminé-e du cursus du MScAPEC ou de celui du MScIBD. En
+cas d’échec au mémoire du MScF, l’étudiante-ou l’étudiant obtient le titre de
+MScF à 90 ECTS. En cas d’échec au mémoire du MscGeM, l’étudiante ou
+l’étudiant subit un échec simple.
 2
 
 3
@@ -481,12 +490,19 @@ préalablement acquis 30 crédits ECTS dans le cadre du Master.
 Stage et mémoire
 de stage
 
-Art. 22 1Avant d’effectuer un stage prévu dans le plan d’études du Master,
+Art. 224) 1Avant d’effectuer un stage prévu dans le plan d’études du Master,
 l’étudiant-e doit demander l'agrément de son projet de stage auprès du comité
 de programme et annoncer le thème de son mémoire de stage. Le stage est
 supervisé par un-e professeur-e enseignant dans le Master et donne lieu à la
 rédaction d'un mémoire. En cas de refus de la demande, l’étudiant-e peut
 représenter un ultime projet dans un délai d’un mois maximum.
+En dérogation à l’alinéa 1 et en lieu et place de la supervision du stage par
+une professeure ou un professeur enseignant dans le master, le stage prévu
+dans le programme d’études du MScGeM et du MScIBD peut être supervisé
+par une professeure ou un professeur enseignant dans la Faculté des sciences
+économiques.
+1bis
+
 2
 
 Ne sont autorisés à effectuer un stage que les étudiant-e-s ayant
@@ -501,8 +517,8 @@ convention individuelle avec signature tripartite: comité de programme,
 
 L'étudiant-e doit faire agréer le sujet et le plan de son mémoire de stage par la
 professeure ou le professeur responsable. Le mémoire de stage est remis pour
-évaluation à la professeure ou au professeur responsable au plus tard 6
-semaines après la fin du stage.
+évaluation à la professeure ou au professeur responsable au plus tard deux
+semaines avant la session d’examens pour laquelle le stage est inscrit.
 Un mémoire de stage qui obtient une note inférieure à 4 n’est pas validé. La
 professeure ou le professeur responsable peut alors demander un complément
 sous forme écrite. Le mémoire de stage, le cas échéant avec son complément,
@@ -510,6 +526,20 @@ doit être remis à la professeure ou au professeur responsable au plus tard six
 semaines avant la fin des études. Si le complément n’est pas accepté,
 l’étudiant-e est définitivement éliminé-e.
 5
+
+3)
+4)
+
+Teneur selon A du 27 avril 2020 (FO 2020 N° 44) avec effet au 14 septembre 2020
+Teneur selon A du 27 avril 2020 (FO 2020 N° 44) avec effet au 14 septembre 2020
+
+7
+
+416.331.4
+En cas d’échec au mémoire de stage rédigé dans le cadre d’une option, le
+cas échéant avec son complément, l’étudiante ou l’étudiant subit alors un
+échec simple.
+5bis
 
 Procédure
 d’évaluation
@@ -535,10 +565,6 @@ résultats
 
 Art. 24 1Les résultats des examens ne sont pas communiqués avant la fin de
 la session.
-
-7
-
-416.331.4
 2
 
 Chaque étudiant-e reçoit la communication de ses résultats par voie
@@ -570,7 +596,7 @@ l’article 19, alinéa 4.
 
 Échec définitif
 
-Art. 27
+Art. 275)
 
 1
 
@@ -584,9 +610,17 @@ d’études ;
 c) qui n’a pas obtenu les 90 crédits ECTS du MScIBD, du MScGeM, du MScF
 ou du MScAPEC dans le délai d’études maximum visé à l’article 6, alinéa
 2;
+5)
+
+8
+
+Teneur selon A du 27 avril 2020 (FO 2020 N° 44) avec effet au 14 septembre 2020
+
+416.331.4
 d) qui n’a pas obtenu les 120 crédits ECTS du MScF dans le délai d’études
 maximum visé à l’article 6, alinéa 2 ;
-e) qui n'est pas parvenue à faire valider son mémoire selon l'article 21 ;
+e) qui n’est pas parvenue à faire valider son mémoire, s’il est obligatoire, selon
+l’article 21 ;
 f) qui n'est pas parvenue à faire valider son stage et mémoire de stage selon
 l'article 22 ;
 g) dont la moyenne de l’ensemble des notes du Master, pondérée par les
@@ -601,16 +635,12 @@ Dispositions finales
 Procédure
 applicable
 
-8
-
 Art. 28 1Les mesures prises en application du présent règlement font l’objet
 d’une décision de la doyenne, du doyen ou du décanat.
-
-416.331.4
 2
 
 Au surplus, les règles de procédure de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19792), sont applicables.
+administratives (LPJA), du 27 juin 19796), sont applicables.
 Voies de recours
 
 Art. 29 Les décisions prises en application du présent règlement sont
@@ -629,7 +659,7 @@ Le présent règlement entre en vigueur le 1er septembre 2019.
 2
 
 Le présent règlement abroge le règlement d'études et d'examens des Masters
-of Science en sciences économiques, du 27 mai 20083).
+of Science en sciences économiques, du 27 mai 20087).
 3
 
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
@@ -637,8 +667,8 @@ de la législation neuchâteloise.
 
 Approuvé par le rectorat, le 5 août 2019.
 
-2)
-3)
+6)
+7)
 
 RSN 152.130
 FO 2008 N° 42
