@@ -4,526 +4,219 @@ sr: "0.353.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/724_724_724"
 title: "Zweites Zusatzprotokoll vom 17. März 1978 zum Europäischen Auslieferungsübereinkommen"
 lang: "de"
-version: "2012-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20120808/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20120808-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/724_724_724/20200915/de/xml/fedlex-data-admin-ch-eli-cc-1985-724_724_724-20200915-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.353.12
 
-Zweites Zusatzprotokoll
-zum Europäischen Auslieferungsübereinkommen
-Abgeschlossen in Strassburg am 17. März 1978
-Von der Bundesversammlung genehmigt am 13. Dezember 19842
-Schweizerische Ratifikationsurkunde hinterlegt am 11. März 1985
-In Kraft getreten für die Schweiz am 9. Juni 1985
+AS **1985** 724; BBl **1983** IV 129
 
-(Stand am 8. August 2012)
+Übersetzung
+
+Zweites Zusatzprotokoll<br>zum Europäischen Auslieferungsübereinkommen
+
+Abgeschlossen in Strassburg am 17. März 1978 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1984[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. März 1985 <br>In Kraft getreten für die Schweiz am 9. Juni 1985
+
+(Stand am 15. September 2020)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
-von dem Wunsch geleitet, die Anwendung des am 13. Dezember 19573 in Paris zur
-Unterzeichnung aufgelegten Europäischen Auslieferungsübereinkommens (im
-folgenden als «Übereinkommen» bezeichnet) auf dem Gebiet der fiskalischen strafbaren Handlungen zu erleichtern;
-in der Erwägung, dass es auch zweckmässig ist, das Übereinkommen in bestimmten
-anderen Punkten zu ergänzen,
+
+von dem Wunsch geleitet, die Anwendung des am 13. Dezember 1957[^2] in Paris zur Unterzeichnung aufgelegten Europäischen Auslieferungsübereinkommens (im folgenden als «Übereinkommen» bezeichnet) auf dem Gebiet der fiskalischen strafbaren Handlungen zu erleichtern;
+
+in der Erwägung, dass es auch zweckmässig ist, das Übereinkommen in bestimmten anderen Punkten zu ergänzen,
+
 sind wie folgt übereingekommen:
 
-Kapitel I
-Art. 1
+# Kapitel I
+
+###### Art. 1
+
 Artikel 2 Absatz 2 des Übereinkommens wird durch folgende Bestimmung ergänzt:
+
 «Dieses Recht gilt auch bei Handlungen, die nur mit Geldsanktionen bedroht sind.»
 
-Kapitel II
-Art. 2
+# Kapitel II
+
+###### Art. 2
+
 Artikel 5 des Übereinkommens wird durch folgende Bestimmungen ersetzt:
+
 «Fiskalische strafbare Handlungen
-1. In Abgaben-, Steuer-, Zoll- und Devisenstrafsachen wird die Auslieferung zwischen den Vertragsparteien nach Massgabe des Übereinkommens wegen Handlungen bewilligt, die nach dem Recht der ersuchten Vertragspartei einer strafbaren
-Handlung derselben Art entsprechen.
 
-AS 1985 724; BBl 1983 IV 129
-1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
-2
-Art. 1 Abs. 1 Bst. b des BB vom 13. Dez. 1984 (AS 1985 712)
-3
-SR 0.353.1
+<sup>1.</sup> In Abgaben-, Steuer-, Zoll- und Devisenstrafsachen wird die Auslieferung zwischen den Vertragsparteien nach Massgabe des Übereinkommens wegen Handlungen bewilligt, die nach dem Recht der ersuchten Vertragspartei einer strafbaren Handlung derselben Art entsprechen.
 
-1
+<sup>2.</sup> Die Auslieferung darf nicht mit der Begründung abgelehnt werden, dass das Recht der ersuchten Vertragspartei nicht dieselbe Art von Abgaben oder Steuern oder keine Abgaben-, Steuer-, Zoll- oder Devisenbestimmungen derselben Art wie das Recht der ersuchenden Vertragspartei vorsieht.»
 
-0.353.12
+# Kapitel III
 
-Auslieferung
+###### Art. 3
 
-2. Die Auslieferung darf nicht mit der Begründung abgelehnt werden, dass das Recht
-der ersuchten Vertragspartei nicht dieselbe Art von Abgaben oder Steuern oder
-keine Abgaben-, Steuer-, Zoll- oder Devisenbestimmungen derselben Art wie das
-Recht der ersuchenden Vertragspartei vorsieht.»
-
-Kapitel III
-Art. 3
 Das Übereinkommen wird durch folgende Bestimmungen ergänzt:
+
 «Abwesenheitsurteile
-1. Ersucht eine Vertragspartei eine andere Vertragspartei um Auslieferung einer
-Person zur Vollstreckung einer Strafe oder einer sichernden Massnahme, die gegen
-sie in einem Abwesenheitsurteil verhängt worden ist, so kann die ersuchte Vertragspartei die Auslieferung zu diesem Zweck ablehnen, wenn nach ihrer Auffassung in
-dem diesem Urteil vorangegangenen Verfahren nicht die Mindestrechte der Verteidigung gewahrt worden sind, die anerkanntermassen jedem einer strafbaren Handlung Beschuldigten zustehen. Die Auslieferung wird jedoch bewilligt, wenn die
-ersuchende Vertragspartei eine als ausreichend erachtete Zusicherung gibt, der
-Person, um deren Auslieferung ersucht wird, das Recht auf ein neues Gerichtsverfahren zu gewährleisten, in dem die Rechte der Verteidigung gewahrt werden. Diese
-Entscheidung ermächtigt die ersuchende Vertragspartei, entweder das betreffende
-Urteil zu vollstrecken, wenn der Verurteilte keinen Einspruch erhebt, oder andernfalls gegen den Ausgelieferten die Strafverfolgung durchzuführen.
-2. Unterrichtet die ersuchte Vertragspartei die Person, um deren Auslieferung ersucht wird, von dem gegen sie ergangenen Abwesenheitsurteil, so betrachtet die
-ersuchende Vertragspartei diese Mitteilung nicht als förmliche Zustellung mit Wirkung für das Strafverfahren in diesem Staat.»
 
-Kapitel IV
-Art. 4
+<sup>1.</sup> Ersucht eine Vertragspartei eine andere Vertragspartei um Auslieferung einer Person zur Vollstreckung einer Strafe oder einer sichernden Massnahme, die gegen sie in einem Abwesenheitsurteil verhängt worden ist, so kann die ersuchte Vertragspartei die Auslieferung zu diesem Zweck ablehnen, wenn nach ihrer Auffassung in dem diesem Urteil vorangegangenen Verfahren nicht die Mindestrechte der Verteidigung gewahrt worden sind, die anerkanntermassen jedem einer strafbaren Handlung Beschuldigten zustehen. Die Auslieferung wird jedoch bewilligt, wenn die ersuchende Vertragspartei eine als ausreichend erachtete Zusicherung gibt, der Person, um deren Auslieferung ersucht wird, das Recht auf ein neues Gerichtsverfahren zu gewährleisten, in dem die Rechte der Verteidigung gewahrt werden. Diese Entscheidung ermächtigt die ersuchende Vertragspartei, entweder das betreffende Urteil zu vollstrecken, wenn der Verurteilte keinen Einspruch erhebt, oder andernfalls gegen den Ausgelieferten die Strafverfolgung durchzuführen.
+
+<sup>2.</sup> Unterrichtet die ersuchte Vertragspartei die Person, um deren Auslieferung ersucht wird, von dem gegen sie ergangenen Abwesenheitsurteil, so betrachtet die ersuchende Vertragspartei diese Mitteilung nicht als förmliche Zustellung mit Wirkung für das Strafverfahren in diesem Staat.»
+
+# Kapitel IV
+
+###### Art. 4
+
 Das Übereinkommen wird durch folgende Bestimmungen ergänzt:
+
 «Amnestie
-Die Auslieferung wird nicht bewilligt wegen einer strafbaren Handlung, die im
-ersuchten Staat unter eine Amnestie fällt und für deren Verfolgung dieser Staat nach
-seinem eigenen Strafrecht zuständig war.»
 
-2
+Die Auslieferung wird nicht bewilligt wegen einer strafbaren Handlung, die im ersuchten Staat unter eine Amnestie fällt und für deren Verfolgung dieser Staat nach seinem eigenen Strafrecht zuständig war.»
 
-Europäisches Auslieferungsübereinkommen. Zweites Zusatzprotokoll
+# Kapitel V
 
-0.353.12
+###### Art. 5
 
-Kapitel V
-Art. 5
-Artikel 12 Absatz 1 des Übereinkommens wird durch folgende Bestimmungen
-ersetzt:
-«Das Ersuchen wird schriftlich abgefasst und vom Justizministerium der ersuchenden Vertragspartei an das Justizministerium der ersuchten Vertragspartei gerichtet;
-der diplomatische Weg ist jedoch nicht ausgeschlossen. Ein anderer Weg kann
-unmittelbar zwischen zwei oder mehr Vertragsparteien vereinbart werden.»
+Artikel 12 Absatz 1 des Übereinkommens wird durch folgende Bestimmungen ersetzt:
 
-Kapitel VI
-Art. 6
-1. Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, die das Übereinkommen unterzeichnet haben, zur Unterzeichnung auf. Es bedarf der Ratifikation,
-Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
-2. Das Protokoll tritt 90 Tage nach Hinterlegung der dritten Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
-3. Für jeden Unterzeichnerstaat, der das Protokoll später ratifiziert, annimmt oder
-genehmigt, tritt es 90 Tage nach Hinterlegung seiner Ratifikations-, Annahme- oder
-Genehmigungsurkunde in Kraft.
-4. Ein Mitgliedstaat des Europarats kann dieses Protokoll nicht ratifizieren, annehmen oder genehmigen, ohne gleichzeitig oder vorher das Übereinkommen ratifiziert
-zu haben.
-Art. 7
-1. Jeder Staat, der dem Übereinkommen beigetreten ist, kann diesem Protokoll
-beitreten, nachdem es in Kraft getreten ist.
-2. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär des Europarats; die Urkunde wird 90 Tage nach ihrer Hinterlegung wirksam.
-Art. 8
-1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere
-Hoheitsgebiete bezeichnen, auf die dieses Protokoll Anwendung findet.
-2. Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung dieses Protokoll auf jedes weitere in der
-Erklärung bezeichnete Hoheitsgebiet erstrecken, dessen internationale Beziehungen
-er wahrnimmt oder für das er Vereinbarungen treffen kann.
-3
+«Das Ersuchen wird schriftlich abgefasst und vom Justizministerium der ersuchenden Vertragspartei an das Justizministerium der ersuchten Vertragspartei gerichtet; der diplomatische Weg ist jedoch nicht ausgeschlossen. Ein anderer Weg kann unmittelbar zwischen zwei oder mehr Vertragsparteien vereinbart werden.»
 
-0.353.12
+# Kapitel VI
 
-Auslieferung
+###### Art. 6
 
-3. Jede nach Absatz 2 abgegebene Erklärung kann in bezug auf jedes darin genannte
-Hoheitsgebiet durch eine an den Generalsekretär des Europarats gerichtete Notifikation zurückgenommen werden. Die Zurücknahme wird sechs Monate nach Eingang
-der Notifikation beim Generalsekretär des Europarats wirksam.
-Art. 9
-1. Die von einem Staat zu einer Bestimmung des Übereinkommens angebrachten
-Vorbehalte finden auch auf dieses Protokoll Anwendung, sofern dieser Staat bei der
-Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde keine anderslautende Absicht zum Ausdruck bringt.
-2. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er sich das
-Recht vorbehält,
-a.
+<sup>1.</sup> Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, die das Übereinkommen unterzeichnet haben, zur Unterzeichnung auf. Es bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 
-Kapitel I nicht anzunehmen;
+<sup>2.</sup> Das Protokoll tritt 90 Tage nach Hinterlegung der dritten Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
 
-b.
+<sup>3.</sup> Für jeden Unterzeichnerstaat, der das Protokoll später ratifiziert, annimmt oder genehmigt, tritt es 90 Tage nach Hinterlegung seiner Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
 
-Kapitel II nicht oder nur hinsichtlich bestimmter in Artikel 2 bezeichneter
-strafbarer Handlungen oder Kategorien von strafbaren Handlungen anzunehmen;
+<sup>4.</sup> Ein Mitgliedstaat des Europarats kann dieses Protokoll nicht ratifizieren, annehmen oder genehmigen, ohne gleichzeitig oder vorher das Übereinkommen ratifiziert zu haben.
 
-c.
+###### Art. 7
 
-Kapitel III nicht anzunehmen oder nur Artikel 3 Absatz 1 anzunehmen;
+<sup>1.</sup> Jeder Staat, der dem Übereinkommen beigetreten ist, kann diesem Protokoll beitreten, nachdem es in Kraft getreten ist.
 
-d.
+<sup>2.</sup> Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär des Europarats; die Urkunde wird 90 Tage nach ihrer Hinterlegung wirksam.
 
-Kapitel IV nicht anzunehmen;
+###### Art. 8
 
-e.
+<sup>1.</sup> Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einzelne oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Protokoll Anwendung findet.
 
-Kapitel V nicht anzunehmen.
+<sup>2.</sup> Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung dieses Protokoll auf jedes weitere in der Erklärung bezeichnete Hoheitsgebiet erstrecken, dessen internationale Beziehungen er wahrnimmt oder für das er Vereinbarungen treffen kann.
 
-3. Jede Vertragspartei kann einen von ihr nach Absatz 2 angebrachten Vorbehalt
-durch eine an den Generalsekretär des Europarats gerichtete Erklärung zurückziehen; die Erklärung wird mit ihrem Eingang wirksam.
-4. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung des Übereinkommens auf dieses Protokoll angewendet oder einen Vorbehalt zu einer Bestimmung
-des Protokolls angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei
-diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
-oder einen bedingten Vorbehalt handelt, die Anwendung der betreffenden Bestimmung insoweit verlangen, als sie selbst sie angenommen hat.
-5. Andere Vorbehalte zu diesem Protokoll sind nicht zulässig.
-Art. 10
-Das Europäische Komitee für Strafrechtsfragen des Europarats wird die Durchführung dieses Protokolls verfolgen; soweit erforderlich, erleichtert er die gütliche
-Behebung aller Schwierigkeiten, die sich aus der Durchführung des Protokolls
-ergeben könnten.
-Art. 11
-1. Jede Vertragspartei kann dieses Protokoll durch eine an den Generalsekretär des
-Europarats gerichtete Notifikation für sich kündigen.
+<sup>3.</sup> Jede nach Absatz 2 abgegebene Erklärung kann in bezug auf jedes darin genannte Hoheitsgebiet durch eine an den Generalsekretär des Europarats gerichtete Notifikation zurückgenommen werden. Die Zurücknahme wird sechs Monate nach Eingang der Notifikation beim Generalsekretär des Europarats wirksam.
 
-4
+###### Art. 9
 
-Europäisches Auslieferungsübereinkommen. Zweites Zusatzprotokoll
+<sup>1.</sup> Die von einem Staat zu einer Bestimmung des Übereinkommens angebrachten Vorbehalte finden auch auf dieses Protokoll Anwendung, sofern dieser Staat bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde keine anderslautende Absicht zum Ausdruck bringt.
 
-0.353.12
+<sup>2.</sup> Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde erklären, dass er sich das Recht vorbehält,
 
-2. Die Kündigung wird sechs Monate nach Eingang der Notifikation beim Generalsekretär wirksam.
-3. Die Kündigung des Übereinkommens hat ohne weiteres auch die Kündigung
-dieses Protokolls zur Folge.
-Art. 12
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und
-jedem Staat, der dem Übereinkommen beigetreten ist,
-a.
+- a. Kapitel I nicht anzunehmen;
+- b. Kapitel II nicht oder nur hinsichtlich bestimmter in Artikel 2 bezeichneter strafbarer Handlungen oder Kategorien von strafbaren Handlungen anzunehmen;
+- c. Kapitel III nicht anzunehmen oder nur Artikel 3 Absatz 1 anzunehmen;
+- d. Kapitel IV nicht anzunehmen;
+- e. Kapitel V nicht anzunehmen.
 
-jede Unterzeichnung dieses Protokolls;
+<sup>3.</sup> Jede Vertragspartei kann einen von ihr nach Absatz 2 angebrachten Vorbehalt durch eine an den Generalsekretär des Europarats gerichtete Erklärung zurückziehen; die Erklärung wird mit ihrem Eingang wirksam.
 
-b.
+<sup>4.</sup> Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung des Übereinkommens auf dieses Protokoll angewendet oder einen Vorbehalt zu einer Bestimmung des Protokolls angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt oder einen bedingten Vorbehalt handelt, die Anwendung der betreffenden Bestimmung insoweit verlangen, als sie selbst sie angenommen hat.
 
-jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
+<sup>5.</sup> Andere Vorbehalte zu diesem Protokoll sind nicht zulässig.
 
-c.
+###### Art. 10
 
-jeden Zeitpunkt des Inkrafttretens dieses Protokolls nach seinen Artikeln 6
-und 7;
+Das Europäische Komitee für Strafrechtsfragen des Europarats wird die Durchführung dieses Protokolls verfolgen; soweit erforderlich, erleichtert er die gütliche Behebung aller Schwierigkeiten, die sich aus der Durchführung des Protokolls ergeben könnten.
 
-d.
+###### Art. 11
 
-jede nach Artikel 8 Absätze 2 und 3 eingegangene Erklärung;
+<sup>1.</sup> Jede Vertragspartei kann dieses Protokoll durch eine an den Generalsekretär des Europarats gerichtete Notifikation für sich kündigen.
 
-e.
+<sup>2.</sup> Die Kündigung wird sechs Monate nach Eingang der Notifikation beim Generalsekretär wirksam.
 
-jede nach Artikel 9 Absatz 1 eingegangene Erklärung;
+<sup>3.</sup> Die Kündigung des Übereinkommens hat ohne weiteres auch die Kündigung dieses Protokolls zur Folge.
 
-f.
+###### Art. 12
 
-jeden nach Artikel 9 Absatz 2 angebrachten Vorbehalt;
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und jedem Staat, der dem Übereinkommen beigetreten ist,
 
-g.
+- a. jede Unterzeichnung dieses Protokolls;
+- b. jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
+- c. jeden Zeitpunkt des Inkrafttretens dieses Protokolls nach seinen Artikeln 6 und 7;
+- d. jede nach Artikel 8 Absätze 2 und 3 eingegangene Erklärung;
+- e. jede nach Artikel 9 Absatz 1 eingegangene Erklärung;
+- f. jeden nach Artikel 9 Absatz 2 angebrachten Vorbehalt;
+- g. jeder Rückzug eines Vorbehalts nach Artikel 9 Absatz 3;
+- h. jede nach Artikel 11 eingegangene Notifikation und den Zeitpunkt, zu dem die Kündigung wirksam wird.
 
-jeder Rückzug eines Vorbehalts nach Artikel 9 Absatz 3;
+*Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 
-h.
+Geschehen zu Strassburg am 17. März 1978 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Unterzeichnerstaaten und allen beitretenden Staaten beglaubigte Abschriften.
 
-jede nach Artikel 11 eingegangene Notifikation und den Zeitpunkt, zu dem
-die Kündigung wirksam wird.
-
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
-Geschehen zu Strassburg am 17. März 1978 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
-Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Unterzeichnerstaaten und allen beitretenden Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-5
+Geltungsbereich am 15. September 2020
 
-0.353.12
-
-Auslieferung
-
-Geltungsbereich am 8. August 20124
-Vertragsstaaten
-
-Albanien
-19. Mai
-Armenien
-18. Dezember
-Aserbaidschan*
-28. Juni
-Belgien*
-18. November
-Bosnien und Herzegowina
-25. April
-Bulgarien*
-17. Juni
-Dänemark
-7. März
-Deutschland
-8. März
-Estland
-28. April
-Finnland
-30. Januar
-Georgien*
-15. Juni
-Island
-20. Juni
-Italien
-23. Januar
-Korea (Süd-)*
-29. September
-Kroatien
-25. Januar
-Lettland*
-2. Mai
-Litauen
-20. Juni
-Malta*
-20. November
-Mazedonien
-28. Juli
-Moldau
-27. Juni
-Monaco*
-30. Januar
-Montenegro
-6. Juni
-Niederlande*
-12. Januar
-Aruba
-12. Januar
-Curaçao
-12. Januar
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-12. Januar
-Sint Maarten
-12. Januar
-Norwegen*
-11. Dezember
-Österreich*
-2. Mai
-Polen
-15. Juni
-Portugal
-25. Januar
-Rumänien
-10. September
-Russland*
-10. Dezember
-Schweden
-13. Juni
-Schweiz*
-11. März
-Serbien
-23. Juni
-Slowakei
-23. September
-Slowenien
-16. Februar
-4
-
-6
-
-Inkrafttreten
-
-Ratifikation
-Beitritt (B)
-
-1998
-2003
-2002
-1997
-2005
-1994
-1983
-1991
-1997
-1985 B
-2001
-1984
-1985
-2011 B
-1995 B
-1997
-1995
-2000
-1999
-2001
-2009
-2006 N
-1982
-1982
-1982
-
-17. August
-17. März
-26. September
-16. Februar
-24. Juli
-14. September
-5. Juni
-6. Juni
-27. Juli
-30. April
-13. September
-18. September
-23. April
-29. Dezember
-25. April
-31. Juli
-18. September
-18. Februar
-26. Oktober
-25. September
-1. Mai
-6. Juni
-5. Juni
-5. Juni
-5. Juni
-
-1998
-2004
-2002
-1998
-2005
-1994
-1983
-1991
-1997
-1985
-2001
-1984
-1985
-2011
-1995
-1997
-1995
-2001
-1999
-2001
-2009
-2006
-1983
-1983
-1983
-
-1982
-1982
-1986
-1983
-1993
-1990
-1997
-1999
-1979
-1985
-2003 B
-1996
-1995
-
-5. Juni
-5. Juni
-11. März
-31. Juli
-13. September
-25. April
-9. Dezember
-9. März
-5. Juni
-9. Juni
-21. September
-22. Dezember
-17. Mai
-
-1983
-1983
-1987
-1983
-1993
-1990
-1997
-2000
-1983
-1985
-2003
-1996
-1995
-
-AS 1985 724, 1987 774, 1990 1174, 1995 1123, 2004 4985, 2007 1387 und 2012 4499.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
-
-0.353.12
-
-Europäisches Auslieferungsübereinkommen. Zweites Zusatzprotokoll
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Spanien
-Südafrika
-Tschechische Republik
-Türkei*
-Ukraine*
-Ungarn
-Vereinigtes Königreich*
-Guernsey*
-Insel Man*
-Zypern
-
-11. März
-12. Februar
-19. November
-10. Juli
-11. März
-13. Juli
-8. März
-25. April
-25. April
-13. April
-
-Inkrafttreten
-
-1985
-2003 B
-1996
-1992
-1998
-1993
-1994
-2003
-2003
-1984
-
-9. Juni
-13. Mai
-17. Februar
-8. Oktober
-9. Juni
-11. Oktober
-6. Juni
-25. April
-25. April
-12. Juli
-
-1985
-2003
-1997
-1992
-1998
-1993
-1994
-2003
-2003
-1984
-
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
-Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+| Vertragsstaaten | Ratifikation <br>Beitritt (B)<br>Nachfolge- erklärung (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Albanien | 19. Mai | 1998 | 17. August | 1998 |
+| Armenien | 18. Dezember | 2003 | 17. März | 2004 |
+| Aserbaidschan* | 28. Juni | 2002 | 26. September | 2002 |
+| Belgien* | 18. November | 1997 | 16. Februar | 1998 |
+| Bosnien und Herzegowina | 25. April | 2005 | 24. Juli | 2005 |
+| Bulgarien* | 17. Juni | 1994 | 14. September | 1994 |
+| Dänemark | 7. März | 1983 | 5. Juni | 1983 |
+| Deutschland | 8. März | 1991 | 6. Juni | 1991 |
+| Estland | 28. April | 1997 | 27. Juli | 1997 |
+| Finnland | 30. Januar | 1985 B | 30. April | 1985 |
+| Georgien* | 15. Juni | 2001 | 13. September | 2001 |
+| Irland<sup>*</sup> | 22. März | 2019 | 21. Juni | 2019 |
+| Island | 20. Juni | 1984 | 18. September | 1984 |
+| Italien | 23. Januar | 1985 | 23. April | 1985 |
+| Korea (Süd-)* | 29. September | 2011 B | 29. Dezember | 2011 |
+| Kroatien | 25. Januar | 1995 B | 25. April | 1995 |
+| Lettland* | 2. Mai | 1997 | 31. Juli | 1997 |
+| Litauen | 20. Juni | 1995 | 18. September | 1995 |
+| Malta* | 20. November | 2000 | 18. Februar | 2001 |
+| Nordmazedonien | 28. Juli | 1999 | 26. Oktober | 1999 |
+| Moldau | 27. Juni | 2001 | 25. September | 2001 |
+| Monaco* | 30. Januar | 2009 | 1. Mai | 2009 |
+| Montenegro | 6. Juni | 2006 N | 6. Juni | 2006 |
+| Niederlande* | 12. Januar | 1982 | 5. Juni | 1983 |
+| Aruba | 12. Januar | 1982 | 5. Juni | 1983 |
+| Curaçao | 12. Januar | 1982 | 5. Juni | 1983 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 12. Januar | 1982 | 5. Juni | 1983 |
+| Sint Maarten | 12. Januar | 1982 | 5. Juni | 1983 |
+| Norwegen* | 11. Dezember | 1986 | 11. März | 1987 |
+| Österreich* | 2. Mai | 1983 | 31. Juli | 1983 |
+| Polen | 15. Juni | 1993 | 13. September | 1993 |
+| Portugal | 25. Januar | 1990 | 25. April | 1990 |
+| Rumänien | 10. September | 1997 | 9. Dezember | 1997 |
+| Russland* | 10. Dezember | 1999 | 9. März | 2000 |
+| Schweden | 13. Juni | 1979 | 5. Juni | 1983 |
+| Schweiz* | 11. März | 1985 | 9. Juni | 1985 |
+| Serbien | 23. Juni | 2003 B | 21. September | 2003 |
+| Slowakei | 23. September | 1996 | 22. Dezember | 1996 |
+| Slowenien | 16. Februar | 1995 | 17. Mai | 1995 |
+| Spanien* | 11. März | 1985 | 9. Juni | 1985 |
+| Südafrika | 12. Februar | 2003 B | 13. Mai | 2003 |
+| Tschechische Republik | 19. November | 1996 | 17. Februar | 1997 |
+| Türkei* | 10. Juli | 1992 | 8. Oktober | 1992 |
+| Ukraine* | 11. März | 1998 | 9. Juni | 1998 |
+| Ungarn | 13. Juli | 1993 | 11. Oktober | 1993 |
+| Vereinigtes Königreich* | 8. März | 1994 | 6. Juni | 1994 |
+| Gibraltar | 29. Juli | 2019 | 27. Oktober | 2019 |
+| Guernsey* | 25. April | 2003 | 25. April | 2003 |
+| Insel Man* | 25. April | 2003 | 25. April | 2003 |
+| Zypern | 13. April | 1984 | 12. Juli | 1984 |
+| * Vorbehalte und Erklärungen. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
-Schweiz5
+
+Schweiz**[^3]**
+
 Die Schweiz erklärt, Kapitel II nicht anzunehmen.
 
-5
-
-Art. 1 Abs. 1 Bst. b des BB vom 13. Dez. 1984 (AS 1985 712)
-
-7
-
-0.353.12
-
-8
-
-Auslieferung
+[^1]: Art. 1 Abs. 1 Bst. b des BB vom 13. Dez. 1984 (AS 1985 712)
+[^2]: SR 0.353.1
+[^3]: Art. 1 Abs. 1 Bst. b des BB vom 13. Dez. 1984 (AS 1985 712)
