@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/190674/fr"
+version: "2020-09-16"
+source: "https://www.lexfind.ch/tolv/199841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -91,8 +91,8 @@ Art. 9 Standards de construction
 établie en collaboration avec le département auquel est rattaché l’office cantonal des bâtiments(8). Les standards de construction portent notamment sur l'organisation spatiale de
 l'établissement, les chambres des résidants ainsi que la délimitation et la circulation entre les espaces dévolus aux différentes activités.(3)
 Art. 10 Autorisation d'exploitation
-
 1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé. (4)
+
 2 La demande est accompagnée des informations ou des documents suivants :
 a) la raison sociale et les statuts de l'exploitant de l'établissement ainsi que la composition de ses organes;
 b) l'extrait du registre du commerce;
@@ -162,8 +162,8 @@ Art. 20 Autorisation d'exploiter une pharmacie d'assistance pharmaceutique
 a) la justification de la nécessité, sur le plan économique et pratique, d'exploiter une pharmacie d'assistance pharmaceutique dans l'établissement;
 b) le nom du pharmacien responsable, son taux d'activité et son cahier des charges;
 c) les plans des locaux et les aménagements envisagés.
-2 L'autorisation d'exploiter une pharmacie d'assistance pharmaceutique est en outre subordonnée aux conditions de l'article 81 du règlement sur les institutions de santé, du 22 août
-2006.
+2 L'autorisation d'exploiter une pharmacie d'assistance pharmaceutique est en outre subordonnée aux conditions de l'article 77 du règlement sur les institutions de santé, du 9
+septembre 2020. En dérogation à l'alinéa 1, lettre a, de l'article précité, un titre de postgrade en pharmacie d'officine suffit pour le pharmacien responsable.(12)
 3 Le département délivre l'autorisation d'exploitation sur préavis de la direction générale de la santé concernant les éléments financiers qui justifieraient la mise en place d'une
 assistance pharmaceutique.(4)
 4 Le changement de pharmacien responsable et/ou de tout autre élément relatif à l'autorisation d'assistance pharmaceutique doit être annoncé au pharmacien cantonal. Le cas échéant,
@@ -172,8 +172,8 @@ l'autorisation est modifiée ou retirée par le département.
 constructions, ainsi qu'à la lutte contre l'incendie, sont réservées.
 Art. 21 Acquisition des médicaments par les établissements ne disposant pas de l'assistance pharmaceutique
 1 Les établissements ne disposant pas d'une pharmacie d'assistance pharmaceutique doivent acquérir les médicaments nécessaires aux résidants auprès d'une pharmacie reconnue
-
 comme fournisseur.
+
 2 L'acquisition des médicaments des listes A et B se fait au moyen d'ordonnances médicales nominatives.
 3 Il appartient à l'établissement de mettre en place, le cas échéant avec le pharmacien fournisseur, les procédures relatives à l'acquisition, au stockage, à la distribution, à la remise et à
 l'élimination des médicaments.
@@ -254,6 +254,7 @@ l'article 28, alinéa 1, de la loi.
 2 L'établissement doit transmettre l'attestation d'agrément de l'organe de contrôle prévue par la législation fédérale.
 
 Section 6 Surveillance de la qualité de l'encadrement
+
 Art. 35 Surveillance de l'encadrement médico-social
 1 Les visites de surveillance sont effectuées par la direction générale de la santé, en application des articles 105 et suivants de la loi sur la santé, du 7 avril 2006, et de son règlement
 d'application.(3)
@@ -329,6 +330,7 @@ Entrée en vigueur
 18.02.2019
 27.02.2019
 14.05.2019
+09.09.2020
 
 07.03.2018
 28.03.2018
@@ -337,6 +339,7 @@ Entrée en vigueur
 18.02.2019
 27.02.2019
 14.05.2019
+16.09.2020
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9/2)
@@ -351,3 +354,4 @@ a. : 32/3
 9. n.t. : rectification selon 7C/1, B 2 05 (4/3)
 10. a. : 33/2b (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/5/2019)
 11. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+12. n.t. : 20/2
