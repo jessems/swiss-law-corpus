@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06.01"
 title: "Règlement d'application de la loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2016-08-03"
-source: "https://www.lexfind.ch/tolv/190681/fr"
+version: "2020-09-16"
+source: "https://www.lexfind.ch/tolv/199848/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31846"
 format: "pdf"
 ---
@@ -92,8 +92,8 @@ Mission
 
 1 Conformément à l'article 10, alinéa 3, lettre f, de la loi, la commission de coordination désigne un groupe d'experts composé de représentants des différents partenaires du réseau de
 soins.
-
 2 Ce groupe d'experts, saisi par le département, a pour tâche de concilier les partenaires et les bénéficiaires d'une orientation en cas de désaccords relatifs à celle-ci.
+
 3 Pour faciliter la rapidité des interventions, le groupe d'experts constitue en son sein des délégations formées de 3 membres.
 Procédure
 
@@ -171,9 +171,9 @@ Chapitre I Dispositions générales
 Art. 17 Acteurs
 Les médecins traitants, les organisations d'aide et de soins à domicile, les structures intermédiaires, les proches aidants, les communes et les milieux associatifs agissent en
 complémentarité pour assurer le maintien à domicile.
-
 Art. 18 Reconnaissance d'utilité publique des partenaires
 1 Le Conseil Etat reconnaît d'utilité publique les partenaires répondant aux conditions de l'article 22 de la loi.
+
 2 Une requête écrite doit être adressée au département accompagnée des documents nécessaires à cette fin.
 Art. 18A(5) Conditions d’obtention du financement résiduel pour les organisations d'aide et de soins à domicile
 1 Le financement résiduel, au sens de l'article 25a de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, est accordé aux organisations d'aide et de soins à domicile qui
@@ -258,7 +258,6 @@ l'exclusion, aux violences domestiques ou aux troubles du comportement.
 Art. 25 Admission des bénéficiaires
 1 Les organisations d'aide et de soins à domicile se coordonnent avec le programme d'accès aux soins pour assurer la prise en charge du bénéficiaire dans le délai prescrit par sa
 situation.
-
 2 Les bénéficiaires sont admis sur la base d'un contrat de prestations d'aide ou de soins signé entre le bénéficiaire ou son représentant légal et l'organisation d'aide et de soins à
 domicile, qui définit notamment les prestations, leur fréquence et leur durée.
 
@@ -344,10 +343,10 @@ avéré, pour autant qu'elle ait résidé dans le canton au minimum pendant 2 an
 3 L'outil d'évaluation standardisée est celui qui sert à déterminer les besoins en aide et soins à domicile.
 4 L'outil d'évaluation standardisée doit être approuvé par le département.
 5 D'entente avec l'exploitant, le propriétaire de l’immeuble avec encadrement pour personnes âgées peut déroger aux critères d'attribution des logements.
-
 6 Au surplus, pour les logements qui sont soumis à la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, les conditions d'accès au logement prévues par
 cette loi doivent être respectées, sous réserve de dérogationsaccordées par le service chargé de l'application de la loi générale sur le logement et la protection des locataires, du 4
 décembre 1977.
+
 Art. 32A(3) Cadre de référence pour le propriétaire
 1 Tout immeuble avec encadrement pour personnes âgées doit correspondre aux besoins de la planification sanitaire cantonale et respecter un cadre de référence qui comporte 3
 volets : architectural, technique et opérationnel (prestations).
@@ -384,8 +383,6 @@ cadre de référence, permettant de délivrer les prestations IEPA.
 2 Le département peut verser à l'institution de santé au bénéfice d'une autorisation d'exploiter un immeuble avec encadrement pour personnes âgées une subvention à l'exploitation,
 régie par la loi sur les indemnités et les aides financières, du 15 décembre 2005, et/ou une subvention à l'investissement (équipements seulement), régie par la loi sur la gestion
 administrative et financière de l'Etat, du 4 octobre 2013.
-3 La surveillance de l'exploitant, et de la qualité de ses prestations, est assurée par le département, conformément aux articles 7 et suivants du règlement sur les institutions de santé,
-du 22 août 2006.
 Art. 32E (3) Relations contractuelles entre le locataire, le propriétaire, l'exploitant et le fournisseur
 Relations entre le propriétaire et l'exploitant
 
@@ -423,16 +420,14 @@ Art. 33 But
 2 A ce titre le réseau de soins assure des mesures de conseil, d'assistance, d'accompagnement et de répit aux proches aidants.
 3 Les partenaires du réseau de soins ainsi que les communes et les milieux associatifs informent le public des mesures d'aide aux proches qu'ils proposent.
 Art. 34 Définitions
-1 Sont réputées proches les personnes qui sont définies à l'article 11 du règlement sur les institutions de santé, du 22 août 2006.
-2 Sont réputées proches aidants les personnes qui viennent en aide à un proche malade et/ou en âge AVS, à titre non professionnel.
-3 L'aide concerne les activités essentielles de la vie quotidienne et/ou les activités instrumentales de la vie quotidienne; elle est fournie de manière régulière (plusieurs heures par
-semaine) ou permanente (24 h/24).
+1 Sont réputées proches aidants les personnes qui viennent en aide à un proche malade et/ou en âge AVS, à titre non professionnel. (6)
+2 L'aide concerne les activités essentielles de la vie quotidienne et/ou les activités instrumentales de la vie quotidienne; elle est fournie de manière régulière (plusieurs heures par
+semaine) ou permanente (24 h/24).(6)
 Art. 35 Identification du besoin de soutien des proches aidants
 1 Afin d'assister les proches aidants dans leur activité, un éventuel besoin d'aide à leur égard doit être identifié systématiquement par :
 a) les professionnels du programme d'accès aux soins;
 b) les professionnels de l'aide à domicile;
 c) les professionnels de l'aide sociale;
-
 d) les milieux associatifs concernés.
 2 Une fois ce besoin d'aide avéré, il est communiqué au professionnel référent de la personne aidée et, cas échéant, aux professionnels du programme d'accès aux soins pour la mise
 en place des mesures nécessaires.
@@ -441,6 +436,7 @@ Information et accompagnement
 
 1 Un guide d'information à l'attention du public est élaboré par le département en collaboration avec les institutions du réseau de soins, les communes et les milieux associatifs. Il
 renseigne notamment sur les mesures existantes au bénéfice des proches aidants.
+
 2 Les professionnels de la santé, en collaboration avec les milieux associatifs et/ou les communes, organisent également des groupes de parole qui offrent un espace privilégié
 d'information, d'écoute, de partage et d'accompagnement relationnel et émotionnel.
 Formation
@@ -497,8 +493,10 @@ Entrée en vigueur
 01.07.2016
 
 27.07.2016
+09.09.2020
 
 03.08.2016
+16.09.2020
 
 Modifications :
 1. n.t. : 13, 31/2b 3°
@@ -507,3 +505,4 @@ Modifications :
 4. n.t. : 1/2d, 9/4 phr. 1;
 a. : 1/2e (d. : 1/2f-i >> 1/2e-h)
 5. n. : 18A, 18B, 40
+6. a. : 32D/3, 34/1 (d. : 34/2-3 >> 34/1-2)
