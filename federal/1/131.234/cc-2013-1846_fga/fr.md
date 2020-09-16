@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Constitution de la République et canton de Genève, du 14 octobre 2012 (Cst.-GE)"
 short: "Cst-GE"
 lang: "fr"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20200311/fr/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20200311-fr-xml-1.xml"
+version: "2020-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20200917/fr/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20200917-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Constitution<br>de la République et canton de Genève
 
 (Cst-GE)
 
-du 14 octobre 2012 (Etat le 11 mars 2020)[^1]
+du 14 octobre 2012 (Etat le 17 septembre 2020)[^1]
 
 **Préambule**
 
@@ -1416,9 +1416,11 @@ L’État assure la sécurité et l’ordre public.
 
 <sup>1</sup> L’État encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité.
 
-<sup>2</sup> Il promeut les produits agricoles du canton.
+<sup>2</sup> L’État prend des mesures afin de réduire les risques liés à l’utilisation de produits phytosanitaires. Il encourage le développement de méthodes alternatives permettant d’en limiter l’usage, notamment par un soutien économique ou technique.[^8]
 
-<sup>3</sup> Il soutient la formation et l’emploi dans l’agriculture.
+<sup>3</sup> Il promeut les produits agricoles du canton.[^9]
+
+<sup>4</sup> Il soutient la formation et l’emploi dans l’agriculture.[^10]
 
 ###### Art. 188 Consommation
 
@@ -1452,6 +1454,16 @@ L’État veille à l’information et à la protection des consommatrices et co
 
 <sup>4</sup> Un établissement autonome de droit public gère les transports publics.
 
+###### Art. 191A[^11] Trafic aérien
+
+<sup>1</sup> L’Aéroport international de Genève est un établissement de droit public.
+
+<sup>2</sup> Dans le cadre défini par la Confédération et les limites de ses compétences, l’État tient compte du caractère urbain de l’aéroport et recherche un équilibre entre son importance pour la vie économique, sociale et culturelle et la limitation des nuisances pour la population et l’environnement.
+
+<sup>3</sup> L’État prend en particulier toutes les mesures adéquates pour limiter les nuisances dues au trafic aérien, notamment le bruit, les pollutions atmosphériques et les émissions de gaz à effet de serre et pour mettre en œuvre les principes d’accomplissement des tâches publiques, définies dans la présente constitution, de protection de l’environnement, d’aménagement du territoire et de promotion de la santé.
+
+<sup>4</sup> L’Aéroport international de Genève rend compte aux autorités cantonales et communales de la façon dont les objectifs précités sont planifiés puis mis en œuvre au regard du cadre et des limites définis par la Confédération. Il soumet en particulier régulièrement au Grand Conseil pour approbation un rapport relatif aux actions entreprises et principaux objectifs à moyen et long terme.
+
 ###### Art. 192 Infrastructures
 
 <sup>1</sup> Le canton planifie à long terme et réalise les infrastructures nécessaires au développement de l’agglomération.
@@ -1460,7 +1472,7 @@ L’État veille à l’information et à la protection des consommatrices et co
 
 <sup>3</sup> L’État peut conclure des partenariats avec le secteur privé.
 
-###### Art. 192A[^8] Traversée du Lac
+###### Art. 192A[^12] Traversée du Lac
 
 <sup>1</sup> Pour lutter contre l’engorgement des voies de communication, renforcer la prospérité de la région et améliorer la qualité de vie, le canton réalise une Traversée du Lac permettant l’achèvement du contournement de Genève.
 
@@ -1626,7 +1638,7 @@ L’État prend en compte les exigences de la solidarité intergénérationnelle
 
 ### Section 13 Culture, patrimoine et loisirs
 
-###### Art. 216[^9] Art et culture
+###### Art. 216[^13] Art et culture
 
 <sup>1</sup> L’État promeut la création artistique et l’activité culturelle. Il garantit leur diversité, leur accessibilité et leur enseignement. Il encourage les échanges culturels.
 
@@ -1674,7 +1686,7 @@ L’État prend en compte les exigences de la solidarité intergénérationnelle
 
 <sup>1</sup> Le contrôle externe de l’État est assuré par la Cour des comptes.
 
-<sup>2</sup> La révision des comptes de l’État est assurée par la Cour des comptes.[^10]
+<sup>2</sup> La révision des comptes de l’État est assurée par la Cour des comptes.[^14]
 
 ###### Art. 223 Secret de fonction
 
@@ -1776,6 +1788,8 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 # Index des matières
 
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
+
+**Aéroport international de Genève**v. Trafic aérien
 
 **Accueil**
 
@@ -2104,7 +2118,7 @@ Eau 159, 168<sup>1</sup>
 
 Éligibilité 48
 
-Emploi 155<sup>3</sup>, 185, 186, 187<sup>3</sup>, 192<sup>2</sup>, 207<sup>1</sup>
+Emploi 155<sup>3</sup>, 185, 186, 187<sup>4</sup>, 192<sup>2</sup>, 207<sup>1</sup>
 
 Emprunt 97, 154<sup>2</sup>
 
@@ -2298,6 +2312,8 @@ Médiation
 - – généralités 36, 120
 - – instance de 115
 
+Méthodes alternatives 187<sup>2</sup>
+
 Militaire 112
 
 Ministère public 116
@@ -2380,6 +2396,8 @@ Procédure
 - – garantie de 23, 40
 - – législative 91
 - – parlementaire 91, 109
+
+Produits phytosanitaires 187<sup>2</sup>
 
 Profession (libre choix de la) 35<sup>2</sup>
 
@@ -2515,6 +2533,10 @@ Territoire
 
 **Torture** (interdiction de la) 18<sup>2</sup>
 
+**Trafic aérien**191A
+
+- – nuisances 191A<sup>3</sup>
+
 **Traités**v. Conventions intercantonales
 
 Transparence 51, 133, 148
@@ -2555,7 +2577,6 @@ Votation 45, 46, 63, 75
 - – élections v. Élections
 - – référendum v. Référendum
 - [tab]
-- [tab]
 
 [^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
 [^2]: Accepté en votation populaire du 25 sept. 2016, en vigueur depuis le 22 oct. 2016. Garantie de l’Ass. féd. du 5 déc. 2017 (FF 2018 33 art. 4, 2017 5481).
@@ -2564,6 +2585,10 @@ Votation 45, 46, 63, 75
 [^5]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 21 oct. 2017. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 6 3849).
 [^6]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 21 oct. 2017. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 6 3849).
 [^7]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 21 oct. 2017. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 6 3849).
-[^8]: Accepté en votation populaire du 5 juin 2016, en vigueur depuis le 2 juil. 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. b, 1383).
-[^9]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 15 juin 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 5 139).
-[^10]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 30 mars 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. a, 1383).
+[^8]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3, 2020 4969).
+[^9]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3, 2020 4969).
+[^10]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3, 2020 4969).
+[^11]: Accepté en votation populaire du 24 nov. 2019, en vigueur depuis le 21 déc. 2019. Garantie de l’Ass. féd. du 17 sept. 2020 (FF 2021 48 art. 3, 2020 4969).
+[^12]: Accepté en votation populaire du 5 juin 2016, en vigueur depuis le 2 juil. 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. b, 1383).
+[^13]: Accepté en votation populaire du 19 mai 2019, en vigueur depuis le 15 juin 2019. Garantie de l’Ass. féd. du 11 mars 2020 (FF 2020 4557 art. 5 139).
+[^14]: Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le 30 mars 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 4, let. a, 1383).

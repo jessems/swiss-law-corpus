@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE)"
 short: "Cost.-GE"
 lang: "it"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20200311/it/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20200311-it-xml-1.xml"
+version: "2020-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20200917/it/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20200917-it-xml-1.xml"
 format: "akn"
 ---
 
-*Traduzione*[^1]
-
 131.234
+
+Traduzione*[^1]*
 
 Costituzione <br>della Repubblica e Cantone di Ginevra
 
 (Cost.-GE)
 
-del 14 ottobre 2012 (Stato 11 marzo 2020) (Stato 11 marzo 2020)
+del 14 ottobre 2012 (Stato 17 settembre 2020)
 
 **Preambolo**
 
@@ -1418,9 +1418,11 @@ Lo Stato garantisce la sicurezza e l’ordine pubblico.
 
 <sup>1</sup> Lo Stato promuove un’agricoltura diversificata e di qualità, rispettosa dell’ambiente e di prossimità.
 
-<sup>2</sup> Promuove i prodotti agricoli del Cantone.
+<sup>2</sup> Prende misure al fine di ridurre i rischi connessi all’uso di prodotti fitosanitari. Promuove lo sviluppo di metodi alternativi con cui limitarne l’uso, segnatamente per mezzo di un sostegno economico o tecnico.[^8]
 
-<sup>3</sup> Sostiene la formazione e l’impiego nell’agricoltura.
+<sup>3</sup> Promuove i prodotti agricoli del Cantone.[^9]
+
+<sup>4</sup> Sostiene la formazione e l’impiego nell’agricoltura.[^10]
 
 ###### Art. 188 Consumo
 
@@ -1454,6 +1456,16 @@ Lo Stato assicura l’informazione e la tutela dei consumatori.
 
 <sup>4</sup> Un ente autonomo di diritto pubblico gestisce i trasporti pubblici.
 
+###### Art. 191A[^11] Traffico aereo
+
+<sup>1</sup> L’aeroporto internazionale di Ginevra è un ente di diritto pubblico.
+
+<sup>2</sup> Nel quadro stabilito dalla Confederazione e nei limiti delle sue competenze, lo Stato tiene in considerazione il carattere urbano dell’aeroporto e cerca un equilibrio tra la sua importanza economica, sociale e culturale e la limitazione delle immissioni nocive per la popolazione e l’ambiente.
+
+<sup>3</sup> Lo Stato prende in particolare tutte le misure adeguate al fine di limitare le immissioni nocive causate dal traffico aereo, in particolare l’inquinamento acustico e atmosferico e le emissioni di gas serra, nonché attuare i principi concernenti l’adempimento dei compiti pubblici di protezione dell’ambiente, pianificazione del territorio e promozione della salute stabiliti nella presente Costituzione.
+
+<sup>4</sup> L’aeroporto internazionale di Ginevra sottopone alle autorità cantonali e comunali un resoconto in merito alle modalità di pianificazione degli obiettivi succitati e alla loro attuazione nel quadro determinato dalla Confederazione. In particolare sottopone periodicamente al Gran Consiglio per approvazione un rapporto che illustra le misure avviate e gli obiettivi principali a medio e lungo termine.
+
 ###### Art. 192 Insfrastrutture
 
 <sup>1</sup> Il Cantone pianifica a lungo termine e realizza le infrastrutture necessarie allo sviluppo dell’agglomerato.
@@ -1462,7 +1474,7 @@ Lo Stato assicura l’informazione e la tutela dei consumatori.
 
 <sup>3</sup> Lo Stato può concludere accordi di partenariato con il settore privato.
 
-###### Art. 192A[^8] Trasversale lacustre
+###### Art. 192A[^12] Trasversale lacustre
 
 <sup>1</sup> Per ovviare ai problemi di capacità delle vie di comunicazione, accrescere la prosperità della regione e migliorare la qualità di vita, il Cantone realizza una Trasversale lacustre che permetta di completare la circonvallazione di Ginevra.
 
@@ -1628,7 +1640,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 ### Sezione 13: Cultura, patrimonio e tempo libero
 
-###### Art. 216[^9] Arte e cultura
+###### Art. 216[^13] Arte e cultura
 
 <sup>1</sup> Lo Stato promuove la creazione artistica e le attività culturali. Ne garantisce la varietà, l’accessibilità e l’insegnamento. Incoraggia gli scambi culturali.
 
@@ -1676,7 +1688,7 @@ Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella 
 
 <sup>1</sup> Il controllo esterno dello Stato è assicurato dalla Corte dei Conti.
 
-<sup>2</sup> La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.[^10]
+<sup>2</sup> La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.[^14]
 
 ###### Art. 223 Segreto d’ufficio
 
@@ -1778,6 +1790,8 @@ I verbali delle Commissioni dell’Assemblea costituente sono pubblici.
 # Indice delle materie
 
 I numeri indicano gli art. e parti di art. della Costituzione
+
+Aeroporto 191A
 
 Amministrazione
 
@@ -2315,6 +2329,8 @@ Gran Consiglio 80ss
 - – Stato di necessità 113
 - – supplenza 81
 
+Immissioni nocive 191A, 192A
+
 Imposta(e)
 
 - – bilancio di previsione 69, 78
@@ -2756,6 +2772,8 @@ Territorio 4
   - – quartieri sostenibili 165
 - – sostegno ai Comuni 181
 
+Traffico aereo 191A
+
 Trasporti
 
 - – agevolazione dei mezzi di 190
@@ -2812,6 +2830,10 @@ Voto
 [^5]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
 [^6]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
 [^7]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 21 ott. 2017. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 6 3161).
-[^8]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
-[^9]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 15 giu. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 5 137).
-[^10]: Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
+[^8]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^9]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^10]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^11]: Accettato nella votazione del 24 ott. 2019, in vigore dal 21 dic. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 3, 2020 4567).
+[^12]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
+[^13]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 15 giu. 2019. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 5 137).
+[^14]: Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
