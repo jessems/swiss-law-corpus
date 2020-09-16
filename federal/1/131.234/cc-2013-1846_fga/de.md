@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 14. Oktober 2012 (KV-GE)"
 short: "KV-GE"
 lang: "de"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20200311/de/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20200311-de-xml-1.xml"
+version: "2020-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20200917/de/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20200917-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Verfassung <br>der Republik und des Kantons Genf
 
 (KV-GE)
 
-vom 14. Oktober 2012 (Stand am 11. März 2020)[^2]
+vom 14. Oktober 2012 (Stand am 17. September 2020)[^2]
 
 **Präambel**
 
@@ -1418,9 +1418,11 @@ Der Staat gewährleistet die Sicherheit und die öffentliche Ordnung.
 
 <sup>1</sup> Der Staat fördert eine qualitativ hochstehende, vielfältige, umweltverträgliche Landwirtschaft in nächster Nähe.
 
-<sup>2</sup> Er fördert landwirtschaftliche Produkte aus dem Kanton.
+<sup>2</sup> Er ergreift Massnahmen, um die Risiken, die mit der Verwendung von Pflanzenschutzmitteln verbunden sind, zu reduzieren. Er fördert die Entwicklung alternativer Methoden, mit denen die Verwendung dieser Mittel begrenzt werden kann, insbesondere durch eine wirtschaftliche oder technische Unterstützung.[^9]
 
-<sup>3</sup> Er unterstützt die Ausbildung und Beschäftigung in der Landwirtschaft.
+<sup>3</sup> Er fördert landwirtschaftliche Produkte aus dem Kanton.[^10]
+
+<sup>4</sup> Er unterstützt die Ausbildung und Beschäftigung in der Landwirtschaft.[^11]
 
 ###### Art. 188 Konsumentenschutz
 
@@ -1454,6 +1456,16 @@ Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsu
 
 <sup>4</sup> Eine selbstständige öffentlich-rechtliche Anstalt führt die öffentlichen Verkehrsbetriebe.
 
+###### Art. 191A[^12] Luftverkehr
+
+<sup>1</sup> Der internationale Flughafen Genf ist eine öffentlich-rechtliche Anstalt.
+
+<sup>2</sup> Der Staat trägt in dem vom Bund bestimmten Rahmen und in den Grenzen seiner Kompetenzen dem städtischen Charakter des Flughafens Rechnung und sucht nach einem Gleichgewicht zwischen dessen wirtschaftlicher, sozialer und kultureller Bedeutung und der Begrenzung der Belästigungen für die Bevölkerung und die Umwelt.
+
+<sup>3</sup> Der Staat ergreift insbesondere alle angemessenen Massnahmen, um die vom Luftverkehr ausgehenden schädlichen Einwirkungen zu begrenzen, insbesondere den Lärm, die Luftverschmutzung und die Treibhausgasemissionen, und um die Grundsätze der Erfüllung der in dieser Verfassung festgelegten öffentlichen Aufgaben des Umweltschutzes, der Raumplanung und der Gesundheitsförderung umzusetzen.
+
+<sup>4</sup> Der internationale Flughafen Genf legt den kantonalen und kommunalen Behörden gegenüber Rechenschaft ab, wie die vorstehenden Ziele geplant und innerhalb des vom Bund bestimmten Rahmens umgesetzt werden. Er unterbreitet insbesondere dem Grossen Rat regelmässig einen Bericht zur Genehmigung, worin die in Angriff genommenen Massnahmen und die hautsächlichen mittel- und langfristigen Ziele aufgeführt sind.
+
 ###### Art. 192 Infrastruktur
 
 <sup>1</sup> Der Kanton plant die für die Entwicklung der Agglomeration erforderliche Infrastruktur auf lange Sicht und verwirklicht sie.
@@ -1462,7 +1474,7 @@ Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsu
 
 <sup>3</sup> Der Staat kann Partnerschaften mit der Privatwirtschaft abschliessen.
 
-###### Art. 192A[^9] Seequerung
+###### Art. 192A[^13] Seequerung
 
 <sup>1</sup> Zur Bekämpfung der Verkehrsüberlastung, zur Förderung des Wohlstands der Region und zur Verbesserung der Lebensqualität verwirklicht der Kanton eine Seequerung, welche die Umfahrung von Genf vollendet.
 
@@ -1628,7 +1640,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 ### 13. Abschnitt: Kultur, kulturelles Erbe und Freizeit
 
-###### Art. 216[^10] Kunst und Kultur
+###### Art. 216[^14] Kunst und Kultur
 
 <sup>1</sup> Der Staat fördert das künstlerische und das kulturelle Schaffen. Er gewährleistet deren Vielfalt, Zugänglichkeit und Unterrichtung. Er fördert den kulturellen Austausch.
 
@@ -1676,7 +1688,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 <sup>1</sup> Die externe Kontrolle des Staates wird vom Rechnungshof wahrgenommen.
 
-<sup>2</sup> Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.[^11]
+<sup>2</sup> Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.[^15]
 
 ###### Art. 223 Amtsgeheimnis
 
@@ -1880,6 +1892,8 @@ Behörden
 - – Verantwortlichkeit 12
 - – Verwaltung s. Verwaltung
 
+Berichte 107, 109, 121, 128, 130, 221
+
 Berufswahlfreiheit 35
 
 Beschäftigung 155, 185, 186, 187, 192, 207
@@ -1891,7 +1905,7 @@ Betreuung
 - – schulergänzende Betreuung 204
 - – vorschulische Betreuung 200–203
 
-Bildung 24, 193–199
+Bildung 24, 187<sup>4</sup>, 193–199
 
 Budget
 
@@ -2148,6 +2162,8 @@ Legislatur
 
 Liegenschaften, Veräusserung 98
 
+Luftverkehr 191A
+
 Magistratspersonen der richterlichen Gewalt 52, 117, 122, 123, 125
 
 Majorzwahlverfahren 52, 55, 102, 122, 129, 141
@@ -2203,6 +2219,8 @@ Passivrauchen 176
 
 Petition 33
 
+Pflanzenschutzmittel 187<sup>2</sup>
+
 Planung 134, 135, 152, 171
 
 Polizei 112
@@ -2221,8 +2239,6 @@ Proporzwahlverfahren 54, 81, 140
 Quorum 54
 
 Raumplanung 163–166
-
-Berichte 107, 109, 121, 128, 130, 221
 
 Rechnung s. Budget
 
@@ -2526,6 +2542,10 @@ Zusammenarbeit
 [^6]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
 [^7]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
 [^8]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 21. Okt. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 6 3725).
-[^9]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
-[^10]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 15. Juni 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 5 147).
-[^11]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
+[^9]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
+[^10]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
+[^11]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
+[^12]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
+[^13]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
+[^14]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 15. Juni 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 5 147).
+[^15]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
