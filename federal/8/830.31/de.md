@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Verordnung vom 20. März 2020 über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Erwerbsausfall)"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20200706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-167-20200706-de-pdf-a.pdf"
+version: "2020-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20200917/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-167-20200917-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ Verordnung
 über Massnahmen bei Erwerbsausfall im Zusammenhang
 mit dem Coronavirus (COVID-19)
 (COVID-19-Verordnung Erwerbsausfall)
-vom 20. März 2020 (Stand am 6. Juli 2020)
+vom 20. März 2020 (Stand am 17. September 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,2
 verordnet:
 
 1. Abschnitt: Anwendbarkeit des ATSG
 Art. 1
-Die Bestimmungen des Bundesgesetzes vom 6. Oktober 20002 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind auf die Entschädigungen gemäss dieser Verordnung anwendbar, soweit die nachstehenden Bestimmungen nicht
+Die Bestimmungen des Bundesgesetzes vom 6. Oktober 20003 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind auf die Entschädigungen gemäss dieser Verordnung anwendbar, soweit die nachstehenden Bestimmungen nicht
 ausdrücklich eine Abweichung vom ATSG vorsehen.
 
 2. Abschnitt:
@@ -42,7 +42,7 @@ Eltern mit Kindern bis zum vollendeten 12. Altersjahr;
 b.
 
 Eltern mit Minderjährigen, die Anspruch auf einen Intensivpflegezuschlag
-nach Artikel 42ter Absatz 3 des Bundesgesetzes vom 19. Juni 19593 über die
+nach Artikel 42ter Absatz 3 des Bundesgesetzes vom 19. Juni 19594 über die
 Invalidenversicherung (IVG) haben;
 
 c.
@@ -51,16 +51,19 @@ Eltern mit Kindern bis zum vollendeten 20. Altersjahr, wenn diese eine Sondersch
 
 d.
 
-weitere Personen.4
+weitere Personen.5
 
 AS 2020 871
 1
 SR 101
 2
-SR 830.1
+Seit dem 26. Sept. 2020: auf Art. 15 des Covid-19-Gesetzes vom 25. Sept. 2020
+(SR 818.102).
 3
-SR 831.20
+SR 830.1
 4
+SR 831.20
+5
 Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
 (AS 2020 1257).
 
@@ -73,42 +76,36 @@ Allgemeiner Teil des Sozialversicherungsrechts
 1bis Die Personen nach Absatz 1 sind anspruchsberechtigt, sofern sie die folgenden
 Voraussetzungen erfüllen:
 
-a.
-
-Sie müssen aufgrund von behördlichen Massnahmen gemäss den Artikeln 35
-und 40 des Epidemiengesetzes vom 28. September 20125 (EpG) im Zusammenhang mit der Coronaepidemie (COVID-19) die Erwerbstätigkeit unterbrechen:
-1. infolge Ausfalls der Fremdbetreuung ihrer Kinder; oder
-2. infolge Quarantäne.
-
+a.6 Sie müssen aufgrund von behördlichen Massnahmen gemäss Artikel 6 Absatz 2 Buchstabe a oder b, 35 oder 40 des Epidemiengesetzes vom
+28. September 20127 (EpG) im Zusammenhang mit dem Coronavirus die
+Erwerbstätigkeit unterbrechen und erleiden einen Erwerbsausfall:
+1. infolge Ausfalls der Fremdbetreuung ihres Kindes:
+– aufgrund einer angeordneten vorübergehenden Schliessung der
+Einrichtung, namentlich des Kindergartens, der Kindertagesstätte,
+der Schule oder der Anstalt oder Werkstätte nach Artikel 27 Absatz 1 IVG, oder
+– aufgrund einer angeordneten Quarantäne der für die Fremdbetreuung vorgesehenen Person; oder
+2. infolge einer für sie oder das Kind angeordneten Quarantäne.
 b.
 
 Im Zeitpunkt der Unterbrechung der Erwerbstätigkeit sind sie:
 1. Arbeitnehmerinnen oder Arbeitnehmer im Sinne von Artikel 10
-ATSG6; oder
+ATSG8; oder
 2. Selbstständigerwerbende im Sinne von Artikel 12 ATSG.
 
 c.
 
-Sie sind im Sinne des Bundesgesetzes vom 20. Dezember 19467 über die Alters- und Hinterlassenenversicherung obligatorisch versichert.8
+Sie sind im Sinne des Bundesgesetzes vom 20. Dezember 19469 über die Alters- und Hinterlassenenversicherung obligatorisch versichert.10
 
-2 Für Eltern, die ihre Erwerbstätigkeit unterbrechen müssen, um sich um ihr Kind
-zu kümmern, besteht während der Schulferien kein Anspruch, es sei denn, das
-Kind hätte durch eine besonders gefährdete Person im Sinne der COVID-19Verordnung 2 vom 13. März 20209 oder im Rahmen eines von der Schule organisierten Angebots betreut werden sollen.10
-2bis Bei einer Quarantäne im Sinne von Artikel 2 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 202011 besteht
-kein Anspruch auf Entschädigung.12
-3 Anspruchsberechtigt
+2 Eltern, die ihre Erwerbstätigkeit unterbrechen müssen, um ihr Kind während der
 
-sind Selbstständigerwerbende im Sinne von Artikel 12
-ATSG, die aufgrund einer Massnahme nach Artikel 6 Absätze 1 und 2 der COVID19-Verordnung 2 einen Erwerbsausfall erleiden. Die Voraussetzung von Absatz 1bis
-Buchstabe c gilt auch für diese Selbstständigerwerbenden.13
+Schulferien zu betreuen, sind nur anspruchsberechtigt, wenn die für die Betreuung
+vorgesehene Einrichtung geschlossen wurde oder die dafür vorgesehene Person
+unter Quarantäne gestellt wurde.11
+2bis Bei einer Quarantäne im Sinne von Artikel 2 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 202012 besteht
+kein Anspruch auf Entschädigung.13
+3 Selbstständigerwerbende im Sinne von Artikel 12 ATSG sind unter der Voraussetzung von Absatz 1bis Buchstabe c anspruchsberechtigt, wenn sie aufgrund von
+gestützt auf Artikel 6 Absatz 2 Buchstabe a oder b oder auf Artikel 40 EpG ange-
 
-3bis Selbstständigerwerbende im Sinne von Artikel 12 ATSG, die nicht unter Ab-
-
-satz 3 fallen, sind anspruchsberechtigt, wenn sie aufgrund der bundesrätlichen
-Massnahmen zur Bekämpfung des Coronavirus einen Erwerbsausfall erleiden und
-ihr für die Bemessung der Beiträge der AHV massgebendes Einkommen für das
-Jahr 2019 zwischen 10 000 und 90 000 Franken liegt; dabei gilt für die Berechnung
-5
 6
 7
 8
@@ -116,46 +113,37 @@ Jahr 2019 zwischen 10 000 und 90 000 Franken liegt; dabei gilt für die Berechnu
 10
 11
 12
-
 13
 
 2
 
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
 SR 818.101
 SR 830.1
 SR 831.10
 Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
 (AS 2020 1257).
-AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
-1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213
-Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 17. März 2020
-(AS 2020 2729).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
 SR 818.101.27
 Eingefügt durch Art. 6 Ziff. 2 der Covid-19-Verordnung Massnahmen im Bereich des
 internationalen Personenverkehrs vom 2. Juli 2020, in Kraft seit 6. Juli 2020
 (AS 2020 2737).
-Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
-(AS 2020 1257).
 
 COVID-19-Verordnung Erwerbsausfall
 
 830.31
 
-des massgebenden Einkommens für das Jahr 2019 Artikel 5 Absatz 2 zweiter Satz
-sinngemäss. Die Voraussetzung von Absatz 1bis Buchstabe c gilt auch für diese
-Selbstständigerwerbenden.14
-3ter Anspruchsberechtigt sind Personen nach Artikel 31 Absatz 3 Buchstaben b und c
-
-des Arbeitslosenversicherungsgesetzes vom 25. Juni 198215, die im Veranstaltungsbereich tätig sind, sofern sie die Einkommensvoraussetzungen gemäss Absatz 3bis
-erfüllen und in der AHV obligatorisch versichert sind.16
+ordneten Betriebsschliessungen oder Veranstaltungsverboten ihre Erwerbstätigkeit
+unterbrechen müssen.14
+3bis ...15
+3ter ...16
 4 Die Entschädigung ist subsidiär zu sämtlichen Leistungen von Sozialversicherun-
 
 gen und Versicherungen nach dem Versicherungsvertragsgesetz vom 2. April 190817
 sowie zu Lohnfortzahlungen von Arbeitgebern.
-5 Bei der Fremdbetreuung nach Absatz 1bis Buchstabe a Ziffer 1 kann es sich um
-Kindergärten, Kindertagesstätten, Schulen, Institutionen nach Artikel 27 IVG sowie
-betreuende Einzelpersonen handeln, wenn diese von der Coronaepidemie im Sinne
-der COVID-19-Verordnung 2 besonders gefährdet sind.18
+5 ...18
 6 Es können beide Elternteile aufgrund des Ausfalls der Fremdbetreuung anspruchs-
 
 berechtigt sein. Pro Erwerbstag kann jedoch nur ein Taggeld beansprucht werden.
@@ -167,20 +155,30 @@ unentgeltlich zu dauernder Pflege und Erziehung aufgenommen haben.
 
 die anspruchsberechtigte Person aufgrund verschiedener Massnahmen des
 EpG Anspruch auf die Entschädigung, so wird nur ein Taggeld ausgerichtet.
-Art. 3
+Art. 319
 
 Beginn und Ende des Anspruchs, Höchstmenge an Taggeldern
 
-1 Der Anspruch entsteht für Personen mit Betreuungsaufgaben am 4. Tag, nachdem
+1 Für
 
-die Voraussetzungen nach Artikel 2 erfüllt sind.
-2 Der Anspruch entsteht für Personen in Quarantäne und Anspruchsberechtigte nach
-Artikel 2 Absätze 3 und 3bis, wenn sämtliche Voraussetzungen nach Artikel 2 erfüllt
-sind.19
-3 Er endet, wenn die Massnahmen gemäss den Artikeln 7, 35 und 40 EpG20 aufge-
+eine anspruchsberechtigte Person nach Artikel 2 Absatz 1bis Buchstabe a
+Ziffer 1 entsteht der Anspruch am vierten Tag nach der angeordneten Schliessung
+der Einrichtung oder der angeordneten Quarantäne der für die Betreuung vorgesehenen Drittperson.
 
-hoben werden. Für Anspruchsberechtigte nach Artikel 2 Absätze 3 und 3bis endet er
-am 16. September 2020.21
+2 Für
+
+eine anspruchsberechtigte Person nach Artikel 2 Absatz 1bis Buchstabe a
+Ziffer 2 entsteht der Anspruch mit dem Beginn der angeordneten Quarantäne der
+erwerbstätigen Person oder ihres Kindes. Pro Quarantänefall werden höchstens zehn
+Taggelder ausgerichtet.
+3 Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 3 entsteht der An-
+
+spruch mit dem Beginn der behördlich angeordneten Massnahme oder dem Beginn
+des Veranstaltungsverbots.
+4 Für
+
+eine anspruchsberechtigte Person nach Artikel 2 Absatz 1bis Buchstabe a
+Ziffer 1 oder Absatz 3 endet der Anspruch mit dem Ende der angeordneten Massnahme.
 
 14
 15
@@ -188,40 +186,25 @@ am 16. September 2020.21
 17
 18
 19
-20
-21
 
-Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Fassung gemäss Ziff. I
-der V vom 19. Juni 2020, in Kraft seit 17. März 2020 (AS 2020 2223).
-SR 837.0
-Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 17. März 2020
-(AS 2020 2729).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
+Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Aufgehoben durch
+Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
+Eingefügt durch Ziff. I der V vom 1. Juli 2020 (AS 2020 2729). Aufgehoben durch Ziff. I
+der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
 SR 221.229.1
-Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
-(AS 2020 1257).
-Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
-(AS 2020 1257).
-SR 818.101
-Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 17. März 2020
-(AS 2020 2729).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020
+(AS 2020 3705).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
 
 3
 
 830.31
+Art. 4
 
 Allgemeiner Teil des Sozialversicherungsrechts
-
-3bis Für Personen nach Artikel 2 Absatz 3ter entsteht der Anspruch auf Entschädigung
-
-am 1. Juni 2020 und endet am 16. September 2020.22
-4 Selbstständigerwerbenden im Sinne von Artikel 12 ATSG23, die aufgrund von
-
-Artikel 2 Absatz 1bis Buchstabe a einen Anspruch auf Entschädigung haben, werden
-höchstens 30 Taggelder ausgerichtet.24
-5 Für Personen in Quarantäne werden pro Quarantänefall höchstens 10 Taggelder
-ausgerichtet.25
-
-Art. 4
 
 Form und Anzahl der Taggelder
 
@@ -237,54 +220,24 @@ Höhe und Bemessung der Entschädigung
 vor Beginn des Anspruchs auf die Entschädigung erzielt wurde.
 2 Für die Ermittlung des Einkommens ist Artikel 11 Absatz 1 des Erwerbsersatzge-
 
-setzes vom 25. September 195226 sinngemäss anwendbar. Nach der Festlegung der
-Entschädigung kann eine Neuberechnung der Entschädigung nur vorgenommen
-werden, wenn eine aktuellere Steuerveranlagung bis zum 16. September 2020 der
-anspruchsberechtigten Person zugestellt wird und diese den Antrag zur Neuberechnung bis zu diesem Datum einreicht.27
+setzes vom 25. September 195220 sinngemäss anwendbar.21
+2bis Für Anspruchsberechtigte nach Artikel 2 Absatz 1bis Buchstabe b Ziffer 2 oder
+Absatz 3, die bereits eine Entschädigung gemäss dieser Verordnung in der bis zum
+16. September 2020 geltenden Fassung bezogen haben, bleibt die Berechnungsgrundlage die gleiche.22
+2ter Für die Bemessung der Entschädigung anspruchsberechtigter Selbstständiger-
+
+werbender nach Artikel 2 Absatz 1bis Buchstabe b Ziffer 2 oder Absatz 3 ist das
+AHV-pflichtige Erwerbseinkommen des Jahres 2019 massgebend. Sobald die Höhe
+der Entschädigung festgesetzt wurde, kann sie nicht auf der Grundlage einer aktuelleren Berechnungsgrundlage neu berechnet werden.23
 3 Die Entschädigung beträgt höchstens 196 Franken pro Tag.
-4 Das Taggeld für Personen nach Artikel 2 Absatz 3ter entspricht 80 Prozent des im
+4 ...24
 
-Jahr 2019 erzielten AHV-pflichtigen Einkommens.28
-Art. 629
+Art. 625
 
-Verjährung
+Erlöschen des Anspruchs
 
-In Abweichung von Artikel 24 ATSG30 erlischt der Anspruch auf Leistungen am
-16. September 2020.
-
-22
-23
-24
-25
-26
-27
-28
-29
-30
-
-4
-
-Eingefügt durch Ziff. I der V vom 1. Juli 2020, in Kraft seit 17. März 2020
-(AS 2020 2729).
-SR 830.1
-Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
-(AS 2020 1257).
-Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
-(AS 2020 1257).
-SR 834.1
-Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 17. März 2020
-(AS 2020 2223).
-Fassung gemäss Ziff. I der V vom 1. Juli 2020, in Kraft seit 17. März 2020
-(AS 2020 2729).
-Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 17. März 2020
-(AS 2020 2223).
-SR 830.1
-
-COVID-19-Verordnung Erwerbsausfall
-
-Art. 731
-
-830.31
+In Abweichung von Artikel 24 Absatz 1 ATSG26 erlischt der Anspruch auf Entschädigung am 31. Dezember 2021.
+Art. 727
 
 Geltendmachung
 
@@ -293,7 +246,38 @@ Geltendmachung
 
 Lohnfortzahlung des Arbeitgebers kann dieser die Entschädigung geltend
 machen.
+
+20
+21
+22
+23
+24
+25
+26
+27
+
+4
+
+SR 834.1
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020
+(AS 2020 3705).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
+SR 830.1
+Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
+(AS 2020 1257).
+
+COVID-19-Verordnung Erwerbsausfall
+
 Art. 8
+
+830.31
 
 Festsetzung und Auszahlung
 
@@ -305,10 +289,15 @@ dem Entschädigungsanspruch für den Bezug der AHV-Beiträge zuständig war.
 4 Beziehen beide Elternteile eine Entschädigung, so ist für beide Eltern nur eine
 
 Ausgleichskasse zuständig.
-5 Die Entschädigung wird im formlosen Verfahren nach Artikel 51 ATSG32 festge-
+5 Die Entschädigung wird im formlosen Verfahren nach Artikel 51 ATSG28 festge-
 
 setzt. Dies gilt in Abweichung von Artikel 49 Absatz 1 ATSG auch für erhebliche
 Entschädigungen.
+Art. 8a29
+
+Periodische Überprüfung
+
+Die Anspruchsvoraussetzungen werden in regelmässigen Zeitabständen überprüft.
 Art. 9
 
 Beiträge an Sozialversicherungen
@@ -341,21 +330,23 @@ Durchführung und Finanzierung
 1 Die Durchführung der Entschädigung erfolgt durch die AHV-Ausgleichskassen.
 2 Die Entschädigung und die bei den Ausgleichskassen anfallenden Durchführungskosten werden durch den Bund finanziert.
 
-Art. 10a33
+Art. 10a30
 
 Aufsicht und Kontrolle
 
 1 Das Bundesamt für Sozialversicherungen (BSV) überwacht die Durchführung der
 
 vorliegenden Verordnung. Die AHV-Ausgleichskassen sowie deren Beauftragte
+haben dem BSV und weiteren Aufsichtsbehörden die Auskünfte zu erteilen, die
+diese zur Erfüllung ihrer Aufgabe benötigen.
 
-31
-32
-33
+28
+29
+30
 
-Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
-(AS 2020 1257).
 SR 830.1
+Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
 Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
 (AS 2020 1257).
 
@@ -365,26 +356,49 @@ Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020
 
 Allgemeiner Teil des Sozialversicherungsrechts
 
-haben dem BSV und weiteren Aufsichtsbehörden die Auskünfte zu erteilen, die
-diese zur Erfüllung ihrer Aufgabe benötigen.
 2 Die Eidgenössische Finanzkontrolle arbeitet mit dem BSV zusammen, um Risiken
 
 zu ermitteln und unrechtmässige Leistungsbezüge zu vermeiden. Sie kann die AHVAusgleichskassen gezielt kontrollieren und hat zu diesem Zweck Zugang zu den
 notwendigen Daten über den COVID-19-Erwerbsersatz.
+Art. 10b31
+
+Übergangsbestimmung zur Änderung vom 11. September 2020
+
+1 In Abweichung von Artikel 24 Absatz 1 ATSG32 erlischt der Anspruch auf Ent-
+
+schädigungen, die nach Artikel 2 Absatz 1bis Buchstabe a Ziffer 2 dieser Verordnung
+in der bis zum 16. September 2020 geltenden Fassung geschuldet waren, am
+31. Dezember 2021.
+2 In Abweichung von Artikel 24 Absatz 1 ATSG ist der Anspruch auf andere Ent-
+
+schädigungen erloschen, die nach dieser Verordnung in der bis zum 16. September
+2020 geltenden Fassung geschuldet waren. Personen, die beim Inkrafttreten der
+Änderung vom 11. September 2020 Anspruch auf solche Entschädigungen hatten
+und die nach dieser Verordnung in der ab dem 17. September 2020 geltenden Fassung einen Anspruch auf Entschädigung geltend machen, müssen ein neues Gesuch
+einreichen.
 Art. 11
 
 Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt rückwirkend auf den 17. März 2020 in Kraft.
-2 Sie gilt bis zum 16. September 2020.34
-3 ...35
+2 Sie gilt bis zum 16. September 2020.33
+3 ...34
+4 Die Geltungsdauer wird bis zum 31. Dezember 2021 verlängert.35
 
+31
+32
+33
 34
 35
 
 6
 
+Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
+SR 830.1
 Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 23. April 2020
 (AS 2020 1335).
 Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Aufgehoben durch
 Ziff. I der vom 22. April 2020, mit Wirkung seit 23. April 2020 (AS 2020 1335).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020
+(AS 2020 3705).
