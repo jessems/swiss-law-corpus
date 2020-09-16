@@ -4,18 +4,18 @@ sr: "131.228"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga"
 title: "Costituzione del Cantone di Turgovia, del 16 marzo 1987"
 lang: "it"
-version: "2017-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20171205/it/xml/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20171205-it-xml-1.xml"
+version: "2020-09-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20200917/it/xml/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20200917-it-xml-4.xml"
 format: "akn"
 ---
 
 131.228
 
-Traduzione*[^1]*
+Traduzione[^1]
 
 Costituzione <br>del Cantone di Turgovia
 
-del 16 marzo 1987 (Stato 5 dicembre 2017)[^2]
+del 16 marzo 1987 (Stato 17 settembre 2020)[^2]
 
 # I. Statuto del Cantone
 
@@ -92,6 +92,10 @@ L’organizzazione dello Stato e l’esercizio del potere statale poggiano sul p
 
 <sup>2</sup> Le autorità informano sulla loro attività.
 
+<sup>3</sup> Il Cantone, i Comuni politici e i Comuni scolastici consentono di prendere visione degli atti ufficiali, sempre che interessi pubblici o privati preponderanti non vi si oppongano.[^3]
+
+<sup>4</sup> La legge ne disciplina le modalità, in particolare la procedura applicabile.[^4]
+
 ###### § 12 Diritto di petizione
 
 Ognuno può rivolgere richieste o reclami alle autorità. Le autorità sono tenute a rispondere.
@@ -122,7 +126,7 @@ Qualsivoglia potere dello Stato emana dal Popolo.
 
 ###### § 18 Diritto di voto e eleggibilità
 
-<sup>1</sup> Ogni cittadino svizzero residente nel Cantone ha diritto di voto se ha compiuto i 18 anni e non è interdetto per infermità o debolezza mentali.[^3] La legge disciplina l’esercizio del diritto di voto.
+<sup>1</sup> Ogni cittadino svizzero residente nel Cantone ha diritto di voto se ha compiuto i 18 anni e non è interdetto per infermità o debolezza mentali.[^5] La legge disciplina l’esercizio del diritto di voto.
 
 <sup>2</sup> Chi ha diritto di voto è eleggibile a membro di un’autorità. La legge può prevedere condizioni tecniche di eleggibilità.
 
@@ -140,8 +144,8 @@ Il Popolo elegge:
 - 2. i membri del Consiglio di Stato;
 - 3. i deputati al Consiglio degli Stati;
 - 4. i presidenti, i membri e i membri supplenti dei tribunali distrettuali;
-- 5.[^4] …
-- 6.[^5] i giudici di pace.
+- 5.[^6] …
+- 6.[^7] i giudici di pace.
 
 <sup>2</sup> La legge può prevedere altre elezioni popolari.
 
@@ -203,9 +207,9 @@ Le leggi nonché i decreti del Gran Consiglio sui trattati internazionali e inte
 
 <sup>3</sup> Il Gran Consiglio decide altresì se intende dare seguito all’iniziativa. Se la respinge, l’iniziativa dev’essere sottoposta al voto del Popolo.
 
-<sup>4</sup> Se il Gran Consiglio contrappone un controprogetto all’iniziativa, gli aventi diritto di voto possono approvarli entrambi. Nella domanda risolutiva possono indicare a quale dei due danno la preferenza nel caso in cui entrambi risultino accettati.[^6]
+<sup>4</sup> Se il Gran Consiglio contrappone un controprogetto all’iniziativa, gli aventi diritto di voto possono approvarli entrambi. Nella domanda risolutiva possono indicare a quale dei due danno la preferenza nel caso in cui entrambi risultino accettati.[^8]
 
-<sup>5</sup> …[^7]
+<sup>5</sup> …[^9]
 
 ###### § 28 Diritto di proposta nei confronti della Confederazione
 
@@ -219,13 +223,13 @@ Il diritto di proposta del Cantone nei confronti dell’Assemblea federale può 
 
 <sup>1</sup> Nessuno può far parte dell’autorità di vigilanza cui è direttamente subordinato.
 
-<sup>2</sup> I membri del Consiglio di Stato, il cancelliere dello Stato, i membri e i membri supplenti del Tribunale d’appello, del Tribunale amministrativo, del Tribunale dei provvedimenti coercitivi e delle commissioni di ricorso, nonché i collaboratori dei tribunali distrettuali, dei tribunali e delle amministrazioni del Cantone e dei suoi istituti di diritto pubblico che non sono eletti dal Popolo non possono far parte del Gran Consiglio.[^8]
+<sup>2</sup> I membri del Consiglio di Stato, il cancelliere dello Stato, i membri e i membri supplenti del Tribunale d’appello, del Tribunale amministrativo, del Tribunale dei provvedimenti coercitivi e delle commissioni di ricorso, nonché i collaboratori dei tribunali distrettuali, dei tribunali e delle amministrazioni del Cantone e dei suoi istituti di diritto pubblico che non sono eletti dal Popolo non possono far parte del Gran Consiglio.[^10]
 
 <sup>3</sup> I membri e i membri supplenti di un tribunale o di un’autorità comunale non possono far parte del Consiglio di Stato.
 
 <sup>4</sup> Ulteriori incompatibilità sono disciplinate dalla legge.
 
-###### § 30[^9] Esclusione per parentela o affinità
+###### § 30[^11] Esclusione per parentela o affinità
 
 <sup>1</sup>
 
@@ -245,7 +249,7 @@ Non possono far parte simultaneamente della stessa autorità:
 
 I membri delle autorità sono tenuti ad astenersi nelle questioni in cui hanno un interesse diretto o un interesse indiretto considerevole.
 
-###### § 32[^10] Periodo amministrativo
+###### § 32[^12] Periodo amministrativo
 
 Il periodo amministrativo per persone e membri delle autorità eletti dal Popolo o dal Gran Consiglio o per i quali la legge prevede un’elezione limitata a un periodo siffatto è di quattro anni.
 
@@ -291,7 +295,7 @@ I dibattiti del Gran Consiglio sono pubblici.
 
 <sup>1</sup> Il Gran Consiglio elegge il presidente e il vicepresidente del Consiglio di Stato per un anno. Il presidente uscente non è immediatamente rieleggibile.
 
-<sup>2</sup> Il Gran Consiglio elegge altresì il cancelliere dello Stato, i presidenti, i membri e i membri supplenti dei tribunali cantonali e il procuratore generale.[^11]
+<sup>2</sup> Il Gran Consiglio elegge altresì il cancelliere dello Stato, i presidenti, i membri e i membri supplenti dei tribunali cantonali e il procuratore generale.[^13]
 
 ###### § 39 Attribuzioni finanziarie
 
@@ -303,7 +307,7 @@ I dibattiti del Gran Consiglio sono pubblici.
 
 ###### § 40 Altre attribuzioni
 
-<sup>1</sup> Fermi restando i diritti del Popolo, il Gran Consiglio esercita i diritti di partecipazione che la Costituzione federale[^12] conferisce ai Cantoni.
+<sup>1</sup> Fermi restando i diritti del Popolo, il Gran Consiglio esercita i diritti di partecipazione che la Costituzione federale[^14] conferisce ai Cantoni.
 
 <sup>2</sup> Esso esprime il proprio parere sulle pianificazioni fondamentali del Cantone, sempre che la legge non ne preveda l’approvazione. In tal ambito, può conferire mandati al Consiglio di Stato.
 
@@ -383,7 +387,7 @@ I dibattiti del Gran Consiglio sono pubblici.
 
 <sup>2</sup> La subdelega non è ammessa.
 
-###### § 49[^13] Personale
+###### § 49[^15] Personale
 
 Il Consiglio di Stato disciplina i rapporti di servizio del personale dello Stato e del corpo docente, per quanto la presente Costituzione non preveda altrimenti.
 
@@ -393,7 +397,7 @@ Il Consiglio di Stato disciplina i rapporti di servizio del personale dello Stat
 
 <sup>2</sup> Tali commissioni non hanno competenze decisionali.
 
-<sup>3</sup> I loro membri possono essere designati per un periodo amministrativo o per un tempo limitato o illimitato.[^14]
+<sup>3</sup> I loro membri possono essere designati per un periodo amministrativo o per un tempo limitato o illimitato.[^16]
 
 ## D. Autorità giudiziarie
 
@@ -401,7 +405,7 @@ Il Consiglio di Stato disciplina i rapporti di servizio del personale dello Stat
 
 <sup>1</sup> Le autorità giudiziarie sottostanno al solo diritto e sono indipendenti nei loro giudizi.
 
-<sup>2</sup> La legge disciplina l’organizzazione e la procedura. Determina le attribuzioni dei tribunali in materia di nomine e assunzioni nonché in materia normativa.[^15]
+<sup>2</sup> La legge disciplina l’organizzazione e la procedura. Determina le attribuzioni dei tribunali in materia di nomine e assunzioni nonché in materia normativa.[^17]
 
 ###### § 52 Giurisdizione civile
 
@@ -409,13 +413,13 @@ Il Consiglio di Stato disciplina i rapporti di servizio del personale dello Stat
 
 La giustizia civile è amministrata da:
 
-- 1.[^16] il Tribunale d’appello;
-- 2.[^17] i tribunali distrettuali;
+- 1.[^18] il Tribunale d’appello;
+- 2.[^19] i tribunali distrettuali;
 - 3. i giudici di pace.
 
-<sup>2</sup> La legge può prevedere tribunali speciali.[^18]
+<sup>2</sup> La legge può prevedere tribunali speciali.[^20]
 
-###### § 53[^19] Giurisdizione penale
+###### § 53[^21] Giurisdizione penale
 
 <sup>1</sup>
 
@@ -443,13 +447,13 @@ Il Tribunale amministrativo amministra la giustizia amministrativa in ultima ist
 
 <sup>1</sup> Il Tribunale d’appello esercita la vigilanza sulla giurisdizione civile e su quella penale; il Tribunale amministrativo, sulla giurisdizione amministrativa fuori dell’amministrazione.
 
-<sup>2</sup> …[^20]
+<sup>2</sup> …[^22]
 
 # V. Territorio cantonale
 
-## A.[^21] Distretti
+## A.[^23] Distretti
 
-###### § 56[^22] Suddivisione del Cantone
+###### § 56[^24] Suddivisione del Cantone
 
 Il territorio cantonale è suddiviso in cinque Distretti. La legge determina l’estensione dei Distretti e i compiti delle autorità.
 
@@ -481,7 +485,7 @@ Il territorio cantonale è suddiviso in cinque Distretti. La legge determina l�
 
 <sup>2</sup> Il regolamento comunale sottostà al voto del Popolo e richiede l’approvazione del Consiglio di Stato.
 
-<sup>3</sup> I Comuni designano le proprie autorità, disciplinano i rapporti di servizio del proprio personale, amministrano le proprie finanze e, nel proprio settore di competenza, adempiono i compiti in modo indipendente.[^23]
+<sup>3</sup> I Comuni designano le proprie autorità, disciplinano i rapporti di servizio del proprio personale, amministrano le proprie finanze e, nel proprio settore di competenza, adempiono i compiti in modo indipendente.[^25]
 
 ###### § 60 Collaborazione
 
@@ -572,7 +576,7 @@ Il Cantone e i Comuni scolastici gestiscono:
 
 <sup>3</sup> Il Cantone può sostenere scuole private o case di educazione. Il principio e l’esistenza della scuola pubblica devono essere salvaguardati.
 
-###### § 72[^24] Scuole universitarie, scuole specializzate
+###### § 72[^26] Scuole universitarie, scuole specializzate
 
 <sup>1</sup> Il Cantone provvede a garantire l’accesso alle università, alle scuole universitarie professionali, alle altre scuole accademiche, alle scuole specializzate superiori e alle scuole specializzate.
 
@@ -602,7 +606,7 @@ Il Cantone e i Comuni promuovono l’educazione degli adulti.
 
 <sup>3</sup> Contrastano le misure che pregiudicano le condizioni e l’equilibrio naturali del paesaggio lacustre e fluviale del Lago di Costanza, del Lago Inferiore e del Reno.
 
-###### § 77[^25] Assetto territoriale, costruzioni
+###### § 77[^27] Assetto territoriale, costruzioni
 
 <sup>1</sup> Il Cantone e i Comuni disciplinano un’utilizzazione e un’edificazione appropriata e parsimoniosa del suolo.
 
@@ -636,13 +640,13 @@ Il Cantone e i Comuni disciplinano l’utilizzazione e lo sfruttamento delle cos
 
 <sup>2</sup> Esso può gestire aziende proprie.
 
-###### § 82 Acqua, energia, promozione dell’efficienza energetica[^26]
+###### § 82 Acqua, energia, promozione dell’efficienza energetica[^28]
 
 <sup>1</sup> Il Cantone e i Comuni provvedono all’approvvigionamento idrico ed energetico. Incentivano le misure volte a un’utilizzazione parsimoniosa dell’acqua e dell’energia.
 
 <sup>2</sup> Essi possono gestire centrali di erogazione o di produzione.
 
-<sup>3</sup> Essi [il Cantone e i Comuni] promuovono misure volte all’utilizzazione di energie rinnovabili rispettose dell’ambiente e creano incentivi per l’utilizzazione parsimoniosa ed efficiente dell’energia nel Cantone.[^27]
+<sup>3</sup> Essi [il Cantone e i Comuni] promuovono misure volte all’utilizzazione di energie rinnovabili rispettose dell’ambiente e creano incentivi per l’utilizzazione parsimoniosa ed efficiente dell’energia nel Cantone.[^29]
 
 ###### § 83 Banca cantonale, assicurazione degli edifici
 
@@ -754,9 +758,15 @@ I testi normativi già adottati dal Gran Consiglio al momento dell’entrata in 
 
 <sup>3</sup> Le nuove regolamentazioni previste dai capoversi 1 e 2 devono essere attuate entro 15 anni dall’entrata in vigore della presente Costituzione.
 
-###### § 99[^28]
+###### § 99[^30]
 
 Il mandato dei giudici di pace, dei funzionari degli uffici di esecuzione, dei prefetti distrettuali, dei viceprefetti, dei giudici istruttori, del procuratore dei minorenni, dei procuratori pubblici e dei membri e membri supplenti dei tribunali distrettuali, della Camera d’accusa e del Tribunale d’appello in funzione al momento dell’entrata in vigore della presente legge termina con l’entrata in vigore del Codice di diritto processuale civile svizzero, del Codice di diritto processuale penale svizzero e della legge federale di diritto processuale minorile.
+
+###### § 99a[^31] Disposizioni transitorie al § 11 capoversi 3 e 4
+
+<sup>1</sup> Il § 11 capoverso 3 si applica agli atti ufficiali redatti o ricevuti da un’autorità dopo l’approvazione della presente disposizione costituzionale da parte del Popolo.
+
+<sup>2</sup> Se dopo l’approvazione del § 11 capoversi 3 e 4 la pertinente legislazione non entra in vigore entro tre anni, il Consiglio di Stato emana le disposizioni esecutive necessarie per mezzo di ordinanza.
 
 ###### § 100 Entrata in vigore
 
@@ -874,6 +884,7 @@ Cantone
   - [tab] – ambiente naturale 76
   - [tab] – essere umano 76
 - [tab] – pubblica educazione 70
+- [tab] – pubblicità 11, 99*a*
 - [tab] – rappresentazione del 46
 - [tab] – regalìe
   - [tab] – caccia 84
@@ -1000,18 +1011,19 @@ Comune(i) 57ss
 - [tab] – ospedali 69
 - [tab] – partecipazione degli stranieri agli affari del 19
 - [tab] – perequazione finanziaria 90
-- [tab] – politici 57
+- [tab] – politici 11, 57 - 59, 85, 98
 - [tab] – polizia economica 80
 - [tab] – promozione economica 80
 - [tab] – protezione
   - [tab] – della natura 76
   - [tab] – del paesaggio 76
 - [tab] – pubblica educazione 70
+- [tab] – pubblicità 11, 99*a*
 - [tab] – responsabilità 63
 - [tab] – riabilitazione 69
 - [tab] – riscossione di ulteriori tributi 88
 - [tab] – sanità 68
-- [tab] – scolastici 57
+- [tab] – scolastici 11, 57, 70, 85
 - [tab] – scuole
   - [tab] – di base 71
   - [tab] – materne 71
@@ -1511,6 +1523,7 @@ Pubblicità
 - [tab] – dei conti 89
 - [tab] – dei dibattiti del Gran Consiglio 35
 - [tab] – del bilancio di previsione 89
+- [tab] – disposizioni transitorie 99*a*
 
 Referendum
 
@@ -1662,29 +1675,32 @@ Voto
 
 [^1]: Accettata nella votazione popolare del 4 dic. 1988, in vigore dal 1° gen. 1990. Garantita dall’AF il 4 dic. 1989 (FF 1989 III 1518 733). Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
 [^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
-[^3]: Accettato nella votazione popolare del 2 giu. 1991, in vigore dal 1° ago. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 142 art. 1 n. 5, III 645).
-[^4]: Abrogato nella votazione popolare del 29 nov. 2009, con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-[^5]: Accettato nella votazione popolare del 23 ott. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
-[^6]: Accettato nella votazione popolare del 13 feb. 2011, in vigore dal 1° mar. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 5, 2011 7145).
-[^7]: Abrogato nella votazione popolare del 13 feb. 2011, in vigore dal 1° mar. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 5, 2011 7145).
-[^8]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-[^9]: Accettato nella votazione popolare dell’8 feb. 2009, in vigore dal 1° giu. 2009. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 2 5165).
-[^10]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
-[^11]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-[^12]: RS 101
-[^13]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
-[^14]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^3]: Accettato nella votazione del 19 mag. 2019, in vigore dal 20 mag. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 2, 2020 4567).
+[^4]: Accettato nella votazione del 19 mag. 2019, in vigore dal 20 mag. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 2, 2020 4567).
+[^5]: Accettato nella votazione popolare del 2 giu. 1991, in vigore dal 1° ago. 1991. Garanzia dell’AF del 9 ott. 1992 (FF 1992 VI 142 art. 1 n. 5, III 645).
+[^6]: Abrogato nella votazione popolare del 29 nov. 2009, con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^7]: Accettato nella votazione popolare del 23 ott. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
+[^8]: Accettato nella votazione popolare del 13 feb. 2011, in vigore dal 1° mar. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 5, 2011 7145).
+[^9]: Abrogato nella votazione popolare del 13 feb. 2011, in vigore dal 1° mar. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 5, 2011 7145).
+[^10]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^11]: Accettato nella votazione popolare dell’8 feb. 2009, in vigore dal 1° giu. 2009. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 2 5165).
+[^12]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^13]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^14]: RS 101
 [^15]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
-[^16]: Accettato nella votazione popolare del 28 nov. 1999, in vigore dal 1° nov. 2000. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 3 3123).
-[^17]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-[^18]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^16]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^17]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^18]: Accettato nella votazione popolare del 28 nov. 1999, in vigore dal 1° nov. 2000. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 3 3123).
 [^19]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-[^20]: Abrogato nella votazione popolare del 29 nov. 2009, con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^20]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
 [^21]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-[^22]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
-[^23]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
-[^24]: Accettato nella votazione popolare del 13 giu. 1999, in vigore dal 1° ott. 2001.Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 6 990).
-[^25]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° apr. 2017. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 1, 2017 4997).
-[^26]: Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
-[^27]: Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
-[^28]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^22]: Abrogato nella votazione popolare del 29 nov. 2009, con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^23]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^24]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^25]: Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° giu. 2004. Garanzia dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 7 3177).
+[^26]: Accettato nella votazione popolare del 13 giu. 1999, in vigore dal 1° ott. 2001.Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 6 990).
+[^27]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° apr. 2017. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 1, 2017 4997).
+[^28]: Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
+[^29]: Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 4 2012 7005).
+[^30]: Accettato nella votazione popolare del 29 nov. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 2, 2010 4295).
+[^31]: Accettato nella votazione del 19 mag. 2019, in vigore dal 20 mag. 2019. Garanzia dell’AF del 17 set. 2020 (FF 2021 48 art. 2, 2020 4567).
