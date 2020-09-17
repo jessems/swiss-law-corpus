@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200914/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200914-de-pdf-a.pdf"
+version: "2020-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 14. September 2020)
+vom 19. Juni 2020 (Stand am 18. September 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,2
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -47,20 +47,24 @@ Aufrechterhaltung der Kapazitäten in der Gesundheitsversorgung
 Art. 3
 1 Um die Kapazitäten der Schweiz zur Bewältigung der Covid-19-Epidemie aufrechtzuerhalten und um insbesondere eine ausreichende Versorgung der Bevölkerung mit Pflege und wichtigen medizinischen Gütern zu gewährleisten, müssen insbesondere folgende Massnahmen getroffen werden:
 
-a.
-
-Massnahmen zur Einschränkung der Einreise von Personen aus Risikoländern oder -regionen sowie der Ein- und Ausfuhr von Waren;
-
 AS 2020 2195
 1
 SR 101
+2
+Seit dem 26. Sept. 2020: auf die Art. 3 und 8 des Covid-19-Gesetzes vom 25. Sept. 2020
+(SR 818.102).
 
 1
 
 818.101.24
-b.
 
 Krankheitsbekämpfung
+
+a.
+
+Massnahmen zur Einschränkung der Einreise von Personen aus Risikoländern oder -regionen sowie der Ein- und Ausfuhr von Waren;
+
+b.
 
 Massnahmen zur Sicherstellung der Versorgung mit wichtigen medizinischen Gütern.
 
@@ -75,17 +79,17 @@ Eidgenössischen Departement des Inneren (EDI) und dem Eidgenössischen Departem
 2. Abschnitt:
 Einschränkungen beim Grenzübertritt sowie bei der Zulassung
 von Ausländerinnen und Ausländern
-Art. 42
+Art. 43
 
 Grenzübertritt und Kontrolle
 
 1 Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risiko-
 
 region kommend in die Schweiz einreisen wollen und nicht vom Geltungsbereich
-des Abkommens vom 21. Juni 19993 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
+des Abkommens vom 21. Juni 19994 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
 andererseits über die Freizügigkeit (FZA) oder des Übereinkommens vom 4. Januar
-19604 zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) erfasst werden, wird die Einreise für einen bewilligungsfreien Aufenthalt ohne
-Erwerbstätigkeit bis zu drei Monaten verweigert (Art. 10 des Ausländer- und Integrationsgesetzes vom 16. Dez. 20055, AIG).
+19605 zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) erfasst werden, wird die Einreise für einen bewilligungsfreien Aufenthalt ohne
+Erwerbstätigkeit bis zu drei Monaten verweigert (Art. 10 des Ausländer- und Integrationsgesetzes vom 16. Dez. 20056, AIG).
 2 Von diesem Einreiseverbot ausgenommen sind Personen, die glaubhaft machen,
 dass sie sich in einer Situation der äussersten Notwendigkeit befinden. Das Staatssekretariat für Migration (SEM) erlässt die notwendigen Weisungen.
 3 Entscheide der zuständigen Behörden können sofort vollstreckt werden. Artikel 65
@@ -96,10 +100,8 @@ keine aufschiebende Wirkung.
 4 Die Strafbestimmungen von Artikel 115 AIG gelten sinngemäss. Bei Verletzung
 der Einreisebestimmungen kann zudem ein Einreiseverbot ausgesprochen werden.
 
-Art. 5–76
-2
-
 3
+
 4
 5
 6
@@ -112,15 +114,13 @@ Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 20
 SR 0.142.112.681
 SR 0.632.31
 SR 142.20
-Aufgehoben durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen
-Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), mit Wirkung seit
-6. Juli 2020 (AS 2020 2611).
 
 Covid-19-Verordnung 3
 
 818.101.24
 
-Art. 87
+Art. 5–77
+Art. 88
 Art. 9
 
 Bestimmungen zum grenzüberschreitenden Personenund Warenverkehr
@@ -138,40 +138,39 @@ ganz untersagen.
 3 Einschränkung des grenzüberschreitenden Personenverkehrs werden in Anhang 3
 aufgeführt.
 
-Art. 108
+Art. 109
 
 Erteilung von Visa
 
-Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risikoregion kommend in die Schweiz einreisen wollen und die nicht vom FZA9 oder vom
-EFTA-Übereinkommen10 erfasst werden, wird die Erteilung von Schengen-Visa für
+Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risikoregion kommend in die Schweiz einreisen wollen und die nicht vom FZA10 oder vom
+EFTA-Übereinkommen11 erfasst werden, wird die Erteilung von Schengen-Visa für
 bewilligungsfreie Aufenthalte ohne Erwerbstätigkeit bis zu drei Monaten verweigert.
 Ausgenommen davon sind Gesuche von Personen gemäss Artikel 4 Absatz 2.
-Art. 10a11
+Art. 10a12
 
 Erstreckung der Fristen
 
 1 Ausländerinnen und Ausländer, die wegen Massnahmen im Zusammenhang mit
 
 dem Coronavirus abgehalten worden sind, fristgerecht nach Artikel 47 oder 61
-AIG12 zu handeln, können bis zum Ende der Geltungsdauer dieser Verordnung die
+AIG13 zu handeln, können bis zum Ende der Geltungsdauer dieser Verordnung die
 versäumte Handlung nachholen.
-2 Mit der Nachholung der versäumten Handlung wird der Zustand hergestellt, der
 
-bei rechtzeitiger Handlung eingetreten wäre.
-3 Konnten wegen des Coronavirus die Fristen zur Erneuerung der biometrischen
-
-Daten nach Artikel 59b oder 102a AIG für die Erteilung oder Verlängerung einer
-Bewilligung nicht eingehalten werden, so können dennoch bis zum Ende der Geltungsdauer dieser Verordnung Bewilligungen erteilt oder erneuert werden.
 7
 
 8
 
 9
+
 10
 11
-
 12
 
+13
+
+Aufgehoben durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen
+Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), mit Wirkung seit
+6. Juli 2020 (AS 2020 2611).
 Aufgehoben durch Art. 6 Ziff. 1 der Covid-19-Verordnung Massnahmen im Bereich des
 internationalen Personenverkehrs vom 2. Juli 2020, mit Wirkung seit 6. Juli 2020
 (AS 2020 2737).
@@ -190,6 +189,14 @@ SR 142.20
 818.101.24
 
 Krankheitsbekämpfung
+
+2 Mit der Nachholung der versäumten Handlung wird der Zustand hergestellt, der
+
+bei rechtzeitiger Handlung eingetreten wäre.
+3 Konnten wegen des Coronavirus die Fristen zur Erneuerung der biometrischen
+
+Daten nach Artikel 59b oder 102a AIG für die Erteilung oder Verlängerung einer
+Bewilligung nicht eingehalten werden, so können dennoch bis zum Ende der Geltungsdauer dieser Verordnung Bewilligungen erteilt oder erneuert werden.
 
 3. Abschnitt: Versorgung mit wichtigen medizinischen Gütern
 Art. 11
@@ -256,7 +263,13 @@ Koordinierter Sanitätsdienst (KSD).
 
 2 Der Delegierte des Bundesrates für den KSD leitet die Arbeitsgruppe.
 
+4
+
+Covid-19-Verordnung 3
+
 Art. 13
+
+818.101.24
 
 Meldepflicht
 
@@ -268,13 +281,7 @@ regelmässig zu melden.
 3 Der KSD kann bei Unternehmen, die wichtige medizinische Güter lagern, Angaben
 zu den Beständen einfordern.
 
-4
-
-Covid-19-Verordnung 3
-
 Art. 14
-
-818.101.24
 
 Beschaffung von wichtigen medizinischen Gütern
 
@@ -296,7 +303,7 @@ medizinischen Gütern beauftragen.
 5 Bei der Beschaffung von wichtigen medizinischen Gütern kann die Armeeapothe-
 
 ke kalkulierbare Risiken eingehen und von den bestehenden Weisungen und dem
-Finanzhaushaltgesetz vom 7. Oktober 200513 in Bezug auf Risiken, wie zum Beispiel Anzahlungen ohne Sicherheiten oder Währungsabsicherungen, abweichen.
+Finanzhaushaltgesetz vom 7. Oktober 200514 in Bezug auf Risiken, wie zum Beispiel Anzahlungen ohne Sicherheiten oder Währungsabsicherungen, abweichen.
 6 Die Armeeapotheke bewirtschaftet die beschafften wichtigen medizinischen Güter
 
 im Auftrag der interdepartementalen Arbeitsgruppe medizinische Güter.
@@ -315,7 +322,17 @@ sche Güter wichtige medizinische Güter an die Kantone, an gemeinnützige Organ
 
 im Einvernehmen mit dem BAG zuständig. Die Zuteilung erfolgt bei Bedarf für alle
 in der Schweiz vorhandenen Tests.
+
+14
+
+SR 611.0
+
+5
+
+818.101.24
 Art. 16
+
+Krankheitsbekämpfung
 
 Lieferung und Verteilung von wichtigen medizinischen Gütern
 
@@ -330,16 +347,7 @@ den, kantonale Anlieferstellen und melden diese den zuständigen Bundesbehörden
 3 Sie sorgen bei Bedarf für die rechtzeitige Weiterverteilung der angelieferten wich-
 
 tigen medizinischen Güter in ihrem Gebiet.
-13
-
-SR 611.0
-
-5
-
-818.101.24
 Art. 17
-
-Krankheitsbekämpfung
 
 Direktvermarktung durch den Bund
 
@@ -375,7 +383,14 @@ verrechnet.
 
 mentalen Arbeitsgruppe medizinische Güter in Unternehmen vorhandene wichtige
 medizinische Güter einziehen lassen. Der Bund richtet eine Entschädigung zum Einkaufspreis aus.
+
+6
+
+Covid-19-Verordnung 3
+
 Art. 20
+
+818.101.24
 
 Herstellung
 
@@ -387,14 +402,7 @@ Güter herzustellen, die Produktion solcher Güter zu priorisieren oder die Prod
 2 Der Bund kann Beiträge an Produktionen nach Absatz 1 leisten, sofern die Herstel-
 
 ler infolge der Produktionsumstellung oder der Stornierung privater Aufträge finanzielle Nachteile erleiden.
-
-6
-
-Covid-19-Verordnung 3
-
 Art. 21
-
-818.101.24
 
 Ausnahmen von der Zulassungspflicht für Arzneimittel
 
@@ -429,19 +437,6 @@ nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten einf�
 2 Die Einfuhr ist der Swissmedic innerhalb von 10 Tagen nach Wareneingang zu
 
 melden.
-3 Zur Verhütung und Bekämpfung des Coronavirus in der Schweiz kann die Swiss-
-
-medic das zeitlich begrenzte Inverkehrbringen eines Arzneimittels als Überbrückung
-einer temporären Nichtverfügbarkeit eines identischen, in der Schweiz zugelassenen
-Arzneimittels bewilligen, sofern in der Schweiz kein im Wesentlichen gleiches
-Arzneimittel zugelassen und verfügbar ist.
-Art. 23
-
-Ausnahmen für Medizinprodukte
-
-1 Die Swissmedic kann auf Gesuch hin das Inverkehrbringen und die Inbetriebnah-
-
-me von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach
 
 7
 
@@ -449,7 +444,19 @@ me von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach
 
 Krankheitsbekämpfung
 
-Artikel 10 der Medizinprodukteverordnung vom 17. Oktober 200114 (MepV) durchgeführt wurde, bewilligen, wenn deren Verwendung zur Verhütung und Bekämpfung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder
+3 Zur Verhütung und Bekämpfung des Coronavirus in der Schweiz kann die Swissmedic das zeitlich begrenzte Inverkehrbringen eines Arzneimittels als Überbrückung
+einer temporären Nichtverfügbarkeit eines identischen, in der Schweiz zugelassenen
+Arzneimittels bewilligen, sofern in der Schweiz kein im Wesentlichen gleiches
+Arzneimittel zugelassen und verfügbar ist.
+
+Art. 23
+
+Ausnahmen für Medizinprodukte
+
+1 Die Swissmedic kann auf Gesuch hin das Inverkehrbringen und die Inbetriebnah-
+
+me von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach
+Artikel 10 der Medizinprodukteverordnung vom 17. Oktober 200115 (MepV) durchgeführt wurde, bewilligen, wenn deren Verwendung zur Verhütung und Bekämpfung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder
 der Patientensicherheit oder -gesundheit liegt und unter Berücksichtigung ihrer
 Zweckbestimmung die Erfüllung der grundlegenden Anforderungen sowie die
 Wirksamkeit und Leistung ausreichend nachgewiesen werden.
@@ -481,48 +488,20 @@ angewendet werden.
 6 Die Pflichten zur Produktebeobachtung nach der MepV, insbesondere die Sammel-
 
 und Meldepflichten betreffend schwerwiegende Vorkommnisse, gelten weiterhin.
-Art. 24
+Art. 2416
 
-Ausnahmen für persönliche Schutzausrüstungen
-
-1 Für die Schutzausrüstungen nach Anhang 4 Ziffer 3, die in der Schweiz hergestellt
-
-und in Verkehr gebracht werden oder in die Schweiz eingeführt und hier in Verkehr
-gebracht werden, kann von den Grundsätzen und Verfahren für die Konformitätsbewertung nach Artikel 3 Absatz 2 der PSA-Verordnung vom 25. Oktober 201715
-(PSAV) abgewichen werden, wenn ihre Verwendung zur Verhütung und Bekämpfung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder
-der Patientensicherheit oder -gesundheit liegt.
-2 Abweichungen nach Absatz 1 sind zulässig, sofern ein angemessenes Sicherheits-
-
-niveau im Hinblick auf die geltenden rechtlichen Anforderungen gemäss PSAV
-gewährleistet ist und die Herstellung erfolgt nach:
-
-14
 15
+16
 
 8
 
-a.
-
-einer harmonisierten europäischen Norm mit ausstehendem Konformitätsbewertungsverfahren;
-
-b.
-
-einer in den WHO-Richtlinien genannten Norm; oder
-
 SR 812.213
-SR 930.115
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), mit
+Wirkung seit 18. Sept. 2020 (AS 2020 3695).
 
 Covid-19-Verordnung 3
 
-c.
-
 818.101.24
-
-einer anderen, nichteuropäischen Norm oder einer anderen technischen Lösung.
-
-3 Die Kontrollorgane, die gemäss Artikel 3 der Verordnung des WBF vom 18. Juni
-201016 über den Vollzug der Marktüberwachung nach dem 5. Abschnitt der Verordnung über die Produktesicherheit für die PSA nach Anhang 4 Ziffer 3 zuständig
-sind, überprüfen und genehmigen spezifische technische Lösungen gemäss Absatz 2.
 
 3. Kapitel: Gesundheitsversorgung
 Art. 25
@@ -555,77 +534,81 @@ Art. 2617
 Übernahme der Kosten für molekularbiologische und serologische
 Analysen
 
-1 Der Bund übernimmt die Kosten von ambulant durchgeführten molekularbiologischen und serologischen Analysen auf Sars-CoV-2 bei Personen, die die Verdachts-,
-Beprobungs- und Meldekriterien des BAG vom 24. Juni 202018 erfüllen.
-2 Für molekularbiologische Analysen übernimmt er höchstens 169 Franken. Darin
-sind folgende Kostenanteile enthalten:
+1 Der Bund übernimmt die Kosten von ärztlich verordneten ambulant durchgeführten molekularbiologischen und serologischen Analysen auf Sars-CoV-2 bei Personen, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 24. Juni
+202018 erfüllen.
+2 Für molekularbiologische Analysen auf Sars-CoV-2 übernimmt er höchstens 156
 
-a.
+Franken. Darin sind folgende Kostenanteile enthalten:
 
-16
 17
 18
 
-für die Probenentnahme, umfassend das Arzt-Patienten-Gespräch, den Abstrich, Schutzmaterial und die Übermittlung des Testergebnisses an die getestete Person: höchstens 50 Franken;
+a.
 
-SR 930.111.5
-Fassung gemäss Ziff. I der V vom 24. Juni 2020, in Kraft seit 25. Juni 2020
-(AS 2020 2549).
+für die Probenentnahme, umfassend das Arzt-Patienten-Gespräch, den Abstrich und das Schutzmaterial, sowie die Übermittlung des Testergebnisses
+an die getestete Person und an das BAG: höchstens 50 Franken;
+
+b.
+
+für die molekularbiologische Analyse:
+1. höchstens 106 Franken, wenn die Analysen durch Laboratorien im Auftrag eines anderen zugelassenen Leistungserbringers durchgeführt werden, und zwar für die Analyse 82 Franken und für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial 24 Franken,
+2. höchstens 87 Franken, wenn die Analysen durch Spitallaboratorien für
+den Eigenbedarf des Spitals durchgeführt werden, und zwar für die
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
+seit 18. Sept. 2020 (AS 2020 3695).
 Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
 Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
 
 9
 
 818.101.24
-b.
 
 Krankheitsbekämpfung
 
-für die laborchemische Analyse: höchstens 119 Franken, und zwar 95 Franken für die Analyse und 24 Franken für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial.
+Analyse 82 Franken und für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial 5 Franken.
+3 Für serologische Analysen auf Sars-CoV-2 übernimmt er höchstens 99 Franken.
 
-3 Für serologische Analysen übernimmt er höchstens 113 Franken. Darin sind folgende Kostenanteile enthalten:
-
+Darin sind folgende Kostenanteile enthalten:
 a.
 
-für die Probenentnahme, umfassend das Arzt-Patienten-Gespräch, die Blutentnahme, Schutzmaterial und die Übermittlung des Testergebnisses an die
-getestete Person: höchstens 50 Franken;
+für die Probenentnahme, umfassend das Arzt-Patienten-Gespräch, die Blutentnahme und das Schutzmaterial, sowie die Übermittlung des Testergebnisses an die getestete Person und an das BAG: höchstens 50 Franken;
 
 b.
 
-für die laborchemische Analyse: höchstens 63 Franken, und zwar 39 Franken für die Analyse und 24 Franken für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial.
+für die serologische Analyse:
+1. höchstens 49 Franken, wenn die Analysen durch Laboratorien im Auftrag eines anderen zugelassenen Leistungserbringers durchgeführt werden, und zwar für die Analyse 25 Franken und für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial 24 Franken,
+2. höchstens 30 Franken, wenn die Analysen durch Spitallaboratorien für
+den Eigenbedarf des Spitals durchgeführt werden, und zwar für die
+Analyse 25 Franken und für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial 5 Franken.
 
-4 Er übernimmt die Kosten nur, wenn die Leistungen nach den Absätzen 1–3 durch
+4 Werden am gleichen Tag bei der gleichen Person sowohl eine molekularbiologi-
+
+sche als auch eine serologische Analyse auf Sars-CoV-2 durchgeführt, so übernimmt
+der Bund den Kostenanteil nach den Absätzen 2 Buchstabe a und 3 Buchstabe a
+sowie denjenigen für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial nach den Absätzen 2 Buchstabe b und 3 Buchstabe b nur einmal.
+5 Er übernimmt die Kosten nur, wenn die Leistungen nach den Absätzen 1–4 durch
 
 folgende Leistungserbringer erbracht werden:
 a.
 
-Leistungserbringer, welche die Zulassungsvoraussetzungen des Bundesgesetzes vom 18. März 199419 über die Krankenversicherung (KVG) erfüllen;
-oder
+folgende Leistungserbringer nach dem Bundesgesetz vom 18. März 199419
+über die Krankenversicherung (KVG):
+1. Ärztinnen und Ärzte,
+2. Spitäler,
+3. Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni
+199520 über die Krankenversicherung (KVV) und Spitallaboratorien
+nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 des Epidemiengesetzes vom 28. September 201221 verfügen;
 
 b.
 
 Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
 
-5 Die
+6 Die
 
 Krankenkassen nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes
-vom 26. September 201420 und die Militärversicherung schulden den Leistungserbringern nach Absatz 4 die Vergütung der Leistungen nach dem System des Tiers
+vom 26. September 201422 und die Militärversicherung schulden den Leistungserbringern nach Absatz 5 die Vergütung der Leistungen nach dem System des Tiers
 payant im Sinne von Artikel 42 Absatz 2 KVG.
-6 Für die Leistungen nach den Absätzen 1–3 wird keine Kostenbeteiligung nach
-Artikel 64 KVG erhoben.
-7 Die Leistungserbringer nach Absatz 4 dürfen den getesteten Personen im Rahmen
-der Leistungen nach den Absätzen 1–3 keine weiteren Kosten verrechnen. Sie müssen dem Schuldner der Vergütung zudem die direkten oder indirekten Vergünstigungen im Sinne von Artikel 56 Absätze 3–4 KVG weitergeben.
-
-Art. 26a21
-
-Verfahren zur Übernahme der Analysenkosten
-
-1 Die Leistungserbringer nach Artikel 26 Absatz 4 senden die Rechnung über Leis-
-
-tungen nach Artikel 26 Absätze 1–3 dem Versicherer. Die Rechnung darf nur diese
-Leistungen beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
-2 Die Leistungserbringer nach Artikel 26 Absatz 4 dürfen Leistungen nach Artikel
-26 Absätze 1–3 nicht nach der Position 3186.00 von Anhang 3 der KrankenpflegeLeistungsverordnung vom 29. September 199522 verrechnen.
 
 19
 20
@@ -635,25 +618,39 @@ Leistungen beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
 10
 
 SR 832.10
+SR 832.102
+SR 818.101
 SR 832.12
-Eingefügt durch Ziff. I der V vom 24. Juni 2020, in Kraft seit 25. Juni 2020
-(AS 2020 2549).
-SR 832.112.31
 
 Covid-19-Verordnung 3
 
 818.101.24
 
-3 Zuständig ist der Versicherer nach Artikel 26 Absatz 5, bei dem die getestete
+7 Für die Leistungen nach den Absätzen 1–4 wird keine Kostenbeteiligung nach
+Artikel 64 KVG erhoben.
+8 Die Leistungserbringer nach Absatz 5 dürfen den getesteten Personen im Rahmen
+der Leistungen nach den Absätzen 1–4 keine weiteren Kosten verrechnen. Sie müssen dem Schuldner der Vergütung zudem direkte oder indirekte Vergünstigungen
+auf den Kostenanteilen nach den Absätzen 2 und 3 weitergeben.
 
-Person gegen Krankheit versichert ist. Bei Personen, die nicht in der Schweiz versichert sind, ist die gemeinsame Einrichtung nach Artikel 18 KVG23 zuständig.
+Art. 26a23
+
+Verfahren zur Übernahme der Analysenkosten
+
+1 Die Leistungserbringer nach Artikel 26 Absatz 5 senden die Rechnung über Leis-
+
+tungen nach Artikel 26 Absätze 1–4 dem Versicherer. Die Rechnung darf nur diese
+Leistungen beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
+2 Die Leistungserbringer nach Artikel 26 Absatz 5 dürfen Leistungen nach Artikel 26 Absätze 1–4 nicht nach der Position 3186.00 von Anhang 3 der Krankenpflege-Leistungsverordnung vom 29. September 199524 verrechnen.
+3 Zuständig ist der Versicherer nach Artikel 26 Absatz 6, bei dem die getestete
+
+Person gegen Krankheit versichert ist. Bei Personen, die nicht in der Schweiz versichert sind, ist die gemeinsame Einrichtung nach Artikel 18 KVG25 zuständig.
 4 Die Versicherer kontrollieren die Rechnungen und prüfen, ob die Leistungen im
 
-Sinne von Artikel 26 Absätze 2–4 korrekt abgerechnet worden sind. Sie beachten bei
+Sinne von Artikel 26 Absätze 2–5 korrekt abgerechnet worden sind. Sie beachten bei
 der Bearbeitung der Daten die Artikel 84–84b KVG.
 5 Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern nach
 
-Artikel 26 Absatz 4 vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang
+Artikel 26 Absatz 5 vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang
 Januar, April, Juli und Oktober, erstmals auf Anfang Oktober 2020. Die externen
 Revisionsstellen der Versicherer und der gemeinsamen Einrichtung prüfen jährlich
 und erstatten dem BAG Bericht.
@@ -669,57 +666,71 @@ Einladungsfrist anordnen, dass die Teilnehmerinnen und Teilnehmer ihre Rechte
 ausschliesslich ausüben können:
 
 a.
+23
+
+24
+25
 
 auf schriftlichem Weg oder in elektronischer Form; oder
 
+Eingefügt durch Ziff. I der V vom 24. Juni 2020 (AS 2020 2549). Fassung gemäss Ziff. I
+der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 18. Sept. 2020
+(AS 2020 3695).
+SR 832.112.31
+SR 832.10
+
+11
+
+818.101.24
 b.
+
+Krankheitsbekämpfung
 
 durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
 
 2 Der Veranstalter entscheidet während der Frist gemäss Artikel 29 Absatz 4. Die
 
 Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt
-oder elektronisch veröffentlicht werden.24
+oder elektronisch veröffentlicht werden.26
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung eines anderen Erlasses
 
-Die COVID-19-Verordnung 2 vom 13. März 202025 wird aufgehoben.
+Die COVID-19-Verordnung 2 vom 13. März 202027 wird aufgehoben.
+Art. 28a28
 
-23
-24
-25
+Übergangsbestimmung zur Änderung vom 11. September 2020
 
-SR 832.10
-Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
-seit 14. Sept. 2020 (AS 2020 3695).
-[AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
-1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
-
-11
-
-818.101.24
+Persönliche Schutzausrüstungen, die gestützt auf Artikel 24 des bisherigen Rechts
+zugelassen wurden, dürfen noch bis zum 30. Juni 2021 in Verkehr gebracht werden.
 Art. 29
-
-Krankheitsbekämpfung
 
 Inkrafttreten und Geltungsdauer
 
 1 Diese Verordnung tritt am 22. Juni 2020 um 00.00 Uhr in Kraft.
-2 Sie gilt bis zum 13. September 2020.26
-3 ...27
+2 Sie gilt bis zum 13. September 2020.29
+3 ...30
 4 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlän-
 
-gert.28
+gert.31
 
 26
 27
 28
+29
+30
+31
 
 12
 
+Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
+seit 14. Sept. 2020 (AS 2020 3695).
+[AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
+1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
+Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
+seit 18. Sept. 2020 (AS 2020 3695).
 Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
 Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
 Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
@@ -730,14 +741,14 @@ seit 14. Sept. 2020 (AS 2020 3695).
 Covid-19-Verordnung 3
 
 818.101.24
-Anhang 129
+Anhang 132
 (Art. 3 Abs. 2)
 
 Liste der Risikoländer und -regionen
 Alle Staaten ausserhalb des Schengen-Raums, mit Ausnahme von:
 –
 
-29
+32
 
 Andorra
 
@@ -822,9 +833,9 @@ Fassung gemäss Ziff. I der V des EJPD vom 13. Aug. 2020, in Kraft seit 16. Aug.
 
 Krankheitsbekämpfung
 
-Anhang 230
+Anhang 233
 
-30
+33
 
 14
 
@@ -845,8 +856,8 @@ Einschränkungen des grenzüberschreitenden Personenverkehrs
 
 Krankheitsbekämpfung
 
-Anhang 431
-(Art. 11 Abs. 1, 19 Abs. 1, 21 Abs. 2 sowie 24 Abs. 1 und 3)
+Anhang 434
+(Art. 11 Abs. 1, 19 Abs. 1 und 21 Abs. 2)
 
 Liste der wichtigen Arzneimittel, Medizinprodukte
 und Schutzausrüstungen (wichtige medizinische Güter)
@@ -877,12 +888,13 @@ und Schutzausrüstungen (wichtige medizinische Güter)
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-31
+34
 
 16
 
-Fassung gemäss Ziff. I der V des BAG vom 5. Aug. 2020, in Kraft seit 17. Aug. 2020
-(AS 2020 3515).
+Fassung gemäss Ziff. I der V des BAG vom 5. Aug. 2020 (AS 2020 3515). Bereinigt
+gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit
+18. Sept. 2020 (AS 2020 3695).
 
 Covid-19-Verordnung 3
 

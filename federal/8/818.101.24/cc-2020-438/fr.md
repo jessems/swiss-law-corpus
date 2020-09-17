@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200914-fr-pdf-a.pdf"
+version: "2020-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 14 septembre 2020)
+du 19 juin 2020 (Etat le 18 septembre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,
+vu l’art. 185, al. 3, de la Constitution1,2
 arrête:
 
 Chapitre 1
@@ -57,19 +57,21 @@ a.
 des mesures visant à restreindre l’entrée en Suisse de personnes en provenance de pays ou de régions à risque ainsi que l’importation et l’exportation
 de marchandises;
 
-b.
-
-des mesures visant à garantir l’approvisionnement en biens médicaux importants.
-
 RO 2020 2195
 1
 RS 101
+2
+Depuis le 26 sept. 2020: vu les art. 3 et 8 de la Loi COVID-19 du 25 sept. 2020 (RS
+818.102).
 
 1
 
 818.101.24
+b.
 
 Lutte contre les maladies
+
+des mesures visant à garantir l’approvisionnement en biens médicaux importants.
 
 2 Par pays ou région à risque, on entend notamment tout pays ou toute région dont
 
@@ -84,7 +86,7 @@ Section 2
 Restrictions du franchissement de la frontière
 et de l’admission d’étrangers
 
-Art. 42
+Art. 43
 
 Franchissement de la frontière et contrôles
 
@@ -94,10 +96,10 @@ haitent entrer en Suisse pour un séjour non soumis à autorisation d’une dur�
 trois mois au plus sans avoir pour but d’exercer une activité lucrative et qui ne
 peuvent se prévaloir de l’Accord du 21 juin 1999 entre la Confédération suisse,
 d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la
-libre circulation des personnes (ALCP)3 ou de la Convention du 4 janvier 1960
-instituant l’Association européenne de libre-échange (convention AELE)4 se voient
+libre circulation des personnes (ALCP)4 ou de la Convention du 4 janvier 1960
+instituant l’Association européenne de libre-échange (convention AELE)5 se voient
 refuser l’entrée (art. 10 de la loi fédérale du 16 décembre 2005 sur les étrangers et
-l’intégration, LEI5).
+l’intégration, LEI6).
 2 Ne sont pas soumises à la présente interdiction d’entrée les personnes qui démontrent de manière vraisemblable qu’elles sont dans une situation d’absolue nécessité.
 Le Secrétariat d’État aux migrations (SEM) publie les directives nécessaires.
 3 Les
@@ -112,11 +114,11 @@ décision. Le recours n’a pas d’effet suspensif.
 violation des dispositions concernant l’entrée, une interdiction d’entrée peut être
 prononcée.
 
-2
-
 3
+
 4
 5
+6
 
 2
 
@@ -131,8 +133,8 @@ RS 142.20
 
 O 3 COVID-19
 
-Art. 5 à 76
-Art. 87
+Art. 5 à 77
+Art. 88
 Art. 9
 
 Dispositions concernant le trafic transfrontalier des personnes
@@ -153,35 +155,35 @@ provenance de pays ou régions à risque.
 
 limitations du trafic transfrontalier des personnes sont spécifiées dans
 l’annexe 3.
-Art. 108
+Art. 109
 
 Octroi de visas
 
 Les étrangers en provenance d’un pays à risque ou d’une région à risque qui souhaitent entrer en Suisse pour un séjour non soumis à autorisation d’une durée de trois
 mois au plus sans avoir pour but d’exercer une activité lucrative, s’ils ne peuvent se
-prévaloir ni de l’ALCP9 ni de la convention AELE10, se voient refuser l’octroi d’un
+prévaloir ni de l’ALCP10 ni de la convention AELE11, se voient refuser l’octroi d’un
 visa Schengen. Font exception les demandes présentées par des personnes visées à
 l’art. 4, al. 2.
-Art. 10a11
+Art. 10a12
 
 Prolongation des délais
 
 1 Les étrangers qui, en raison des mesures liées au coronavirus, ont été empêchés
 
-d’agir dans les délais prévus à l’art. 47 ou 61 LEI12 peuvent réparer cette omission
+d’agir dans les délais prévus à l’art. 47 ou 61 LEI13 peuvent réparer cette omission
 avant l’échéance de la durée de validité de la présente ordonnance.
-
-6
 
 7
 
 8
 
 9
+
 10
 11
-
 12
+
+13
 
 Abrogés par le ch. I de l’O du 24 juin 2020 (Assouplissements en matière de frontière,
 d’entrée, de séjour et d’admission sur le marché du travail), avec effet au 6 juil. 2020
@@ -320,7 +322,7 @@ importants.
 5 Lors de l’acquisition de biens médicaux importants, la Pharmacie de l’armée peut
 
 prendre des risques calculés et s’écarter des directives en vigueur et de la loi du
-7 octobre 2005 sur les finances13 en ce qui concerne les risques, par exemple en
+7 octobre 2005 sur les finances14 en ce qui concerne les risques, par exemple en
 versant des acomptes sans garanties ou sans couverture du risque de change.
 6 Sur mandat du groupe de travail interdépartemental concernant les biens médicaux,
 
@@ -342,7 +344,7 @@ organisations d’utilité publique et à des tiers.
 de Spiez, en accord avec l’OFSP. L’attribution concerne tous les tests disponibles en
 Suisse si nécessaire.
 
-13
+14
 
 RS 611.0
 
@@ -481,7 +483,7 @@ Exceptions pour les dispositifs médicaux
 1 Swissmedic peut, sur demande, autoriser la mise sur le marché et la mise en ser-
 
 vice de dispositifs médicaux pour lesquels aucune procédure d’évaluation de la
-conformité au sens de l’art. 10 de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim)14 n’a été réalisée, si leur utilisation en vue de prévenir et de
+conformité au sens de l’art. 10 de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim)15 n’a été réalisée, si leur utilisation en vue de prévenir et de
 combattre le coronavirus en Suisse relève de l’intérêt de la santé publique ou de la
 sécurité ou de la santé des patients et si, compte tenu de leur destination, il est démontré de façon suffisante qu’ils remplissent les exigences fondamentales et qu’ils
 sont efficaces et performants.
@@ -512,49 +514,20 @@ patients.
 
 culier l’obligation de collecter et de déclarer les incidents graves, continuent de
 s’appliquer.
-Art. 24
+Art. 2416
 
-Exceptions concernant les équipements de protection individuelle
-
-1 Pour les équipements de protection individuelle visés à l’annexe 4, ch. 3, fabriqués
-
-et mis sur le marché en Suisse, ou importés et mis sur le marché en Suisse, il est
-possible de déroger aux principes et aux procédures indiqués à l’art. 3, al. 2, de
-l’ordonnance du 25 octobre 2017 sur les EPI (OEPI)15, si leur utilisation est destinée
-à prévenir et à combattre le coronavirus en Suisse dans l’intérêt de la santé publique
-ou de la sécurité ou de la santé des patients.
-14
 15
+16
 
 8
 
 RS 812.213
-RS 930.115
+Abrogé par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), avec effet au
+18 sept. 2020 (RO 2020 3695).
 
 818.101.24
 
 O 3 COVID-19
-
-2 Des dérogations au sens de l’al. 1 sont autorisées si le niveau de sécurité est adé-
-
-quat en regard des exigences applicables conformément à l’OEPI et que la fabrication se fait selon:
-a.
-
-une norme européenne harmonisée avec une procédure d’évaluation de la
-conformité en suspens;
-
-b.
-
-une norme citée dans les directives de l’OMS, ou
-
-c.
-
-une autre norme non européenne ou une autre solution technique.
-
-3 Les organes de contrôle qui sont visés à l’art. 3 de l’ordonnance du DEFR du
-
-18 juin 2010 sur l’exécution de la surveillance du marché conformément à la section
-5 de l’ordonnance sur la sécurité des produits (OComp-OSPro)16 et qui sont compétents pour les EPI visés à l’annexe 4, ch. 3, vérifient et autorisent les solutions techniques spécifiques visées à l’al. 2.
 
 Chapitre 3
 
@@ -590,17 +563,34 @@ et sérologiques
 
 1 La Confédération prend en charge les coûts d’analyses diagnostiques de biologie
 
-moléculaire et sérologiques au SARS-CoV-2 effectuées en ambulatoire chez les
-personnes qui remplissent les critères de suspicion, de prélèvement d’échantillons et
-de déclaration de l’OFSP dans leur version du 24 juin 202018.
+moléculaire et sérologiques pour le SARS-CoV-2 effectuées en ambulatoire sur
+prescription médicale chez les personnes qui remplissent les critères de suspicion, de
+prélèvement d’échantillons et de déclaration de l’OFSP dans leur version du 24 juin
+202018.
+2 Elle prend en charge au maximum 156 francs pour les analyses de biologie molé-
 
-16
+culaire pour le SARS-CoV-2. Ce montant est réparti comme suit:
+
 17
 18
 
-RS 930.111.5
-Nouvelle teneur selon le ch. I de l’O du 24 juin 2020, en vigueur depuis le 25 juin 2020
-(RO 2020 2549).
+a.
+
+au maximum 50 francs pour le prélèvement de l’échantillon y compris
+l’entretien médecin-patient, le frottis et le matériel de protection ainsi que la
+transmission des résultats du test à la personne testée et à l’OFSP;
+
+b.
+
+pour l’analyse de biologie moléculaire:
+1. au maximum 106 francs si les analyses sont effectuées par des laboratoires mandatés par un autre fournisseur de prestations admis, soit
+82 francs pour l’analyse et 24 francs pour le traitement du mandat, les
+frais généraux et le matériel de prélèvement,
+2. au maximum 87 francs si les analyses sont effectuées par des laboratoires d’hôpitaux pour les besoins propres de l’hôpital, soit 82 francs
+pour l’analyse et 5 francs pour le traitement du mandat, les frais généraux et le matériel de prélèvement.
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en
+vigueur depuis le 18 sept. 2020 (RO 2020 3695).
 Consultables sous www.ofsp.admin.ch > Maladies > Lutter contre les maladies infectieuses > Systèmes de déclaration pour maladies infectieuses > Maladies infectieuses à
 déclaration obligatoire > Formulaires de déclaration
 
@@ -610,97 +600,96 @@ déclaration obligatoire > Formulaires de déclaration
 
 Lutte contre les maladies
 
-2 Elle prend en charge au maximum 169 francs pour les analyses de biologie molé-
+3 Elle prend en charge au maximum 99 francs pour les analyses sérologiques pour le
+SARS-CoV-2. Ce montant est réparti comme suit:
 
-culaire. Ce montant est réparti comme suit:
-a.
-
-au maximum 50 francs pour le prélèvement de l’échantillon y compris
-l’entretien médecin-patient, le frottis, le matériel de protection et la transmission des résultats du test à la personne testée;
-
-b.
-
-au maximum 119 francs pour l’analyse chimique en laboratoire, soit
-95 francs pour l’analyse et 24 francs pour le traitement du mandat, les frais
-généraux et le matériel de prélèvement.
-
-3 Elle prend en charge au maximum 113 francs pour les analyses sérologiques. Ce
-
-montant est réparti comme suit:
 a.
 
 au maximum 50 francs pour le prélèvement de l’échantillon, y compris
-l’entretien médecin-patient, la prise de sang, le matériel de protection et la
-transmission des résultats du test à la personne testée;
+l’entretien médecin-patient, la prise de sang et le matériel de protection ainsi
+que la transmission des résultats du test à la personne testée et à l’OFSP;
 
 b.
 
-au maximum 63 francs pour l’analyse chimique en laboratoire, soit 39 francs
-pour l’analyse et 24 francs pour le traitement du mandat, les frais généraux
-et le matériel de prélèvement.
+pour l’analyse sérologique:
+1. au maximum 49 francs si les analyses sont effectuées par des laboratoires mandatés par un autre fournisseur de prestations admis, soit
+25 francs pour l’analyse et 24 francs pour le traitement du mandat, les
+frais généraux et le matériel de prélèvement,
+2. au maximum 30 francs si les analyses sont effectuées par des laboratoires d’hôpitaux pour les besoins propres de l’hôpital, soit 25 francs
+pour l’analyse et 5 francs pour le traitement du mandat, les frais généraux et le matériel de prélèvement.
 
-4 Elle ne prend en charge les coûts que si les prestations visées aux al. 1 à 3 sont
+4 Si une analyse de biologie moléculaire et une analyse sérologique pour le SARSCoV-2 sont réalisées le même jour sur la même personne, la Confédération ne prend
+en charge qu’une seule fois le montant visé aux al. 2, let. a, et 3, let. a, ainsi qu’un
+des montants visés aux al. 2, let. b, et 3, let. b, comprenant le traitement du mandat,
+les frais généraux et le matériel de prélèvement.
+5 Elle ne prend en charge les coûts que si les prestations visées aux al. 1 à 4 sont
 fournies par les fournisseurs de prestations suivants:
 
 a.
 
-les fournisseurs de prestations qui remplissent les conditions d’admission
-prévues par la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)19, ou
+les fournisseurs de prestations visés par la loi fédérale du 18 mars 1994 sur
+l’assurance-maladie (LAMal)19 suivants:
+1. médecins,
+2. hôpitaux,
+3. laboratoires au sens de l’art. 54, al. 3, de l’ordonnance du 27 juin 1995
+sur l’assurance-maladie (OAMal)20 et laboratoires d’hôpitaux au sens
+de l’art. 54, al. 2, OAMal titulaires d’une autorisation conformément à
+l’art. 16, al. 1, de la loi du 28 septembre 2012 sur les épidémies21;
 
 b.
 
 les centres de tests exploités par le canton ou sur son mandat.
 
-5 Les caisses-maladie visées à l’art. 2 de la loi du 26 septembre 2014 sur la surveil-
+6 Les caisses-maladie visées à l’art. 2 de la loi du 26 septembre 2014 sur la surveil-
 
-lance de l’assurance-maladie20 et l’assurance militaire sont les débiteurs de la rémunération des prestations envers les fournisseurs de prestations visés à l’al. 4 selon le
+lance de l’assurance-maladie22 et l’assurance militaire sont les débiteurs de la rémunération des prestations envers les fournisseurs de prestations visés à l’al. 5 selon le
 système du tiers payant au sens de l’art. 42, al. 2, LAMal.
-6 Aucune participation aux coûts au sens de l’art. 64 LAMal n’est prélevée pour les
-prestations visées aux al. 1 à 3.
-7 Dans le cadre des prestations visées aux al. 1 à 3, les fournisseurs de prestations
+7 Aucune participation aux coûts au sens de l’art. 64 LAMal n’est prélevée pour les
+prestations visées aux al. 1 à 4.
+8 Dans le cadre des prestations visées aux al. 1 à 4, les fournisseurs de prestations
 
-visés à l’al. 4, ne peuvent facturer aucuns coûts supplémentaires aux personnes
-testées. En outre, ils doivent répercuter sur le débiteur de la rémunération les avantages directs ou indirects au sens de l’art. 56, al. 3 à 4, LAMal.
-Art. 26a21
-
-Procédure pour la prise en charge des coûts d’analyses
-
-1 Les fournisseurs de prestations visés à l’art. 26, al. 4, envoient les factures relatives
-
-aux prestations visées à l’art. 26, al. 1 à 3, à l’assureur. La facture ne contient que
-ces prestations. Dans l’idéal, la transmission se fait par voie électronique.
-
+visés à l’al. 5 ne peuvent facturer aucun coût supplémentaire aux personnes testées.
 19
 20
 21
+22
 
 10
 
 RS 832.10
+RS 832.102
+RS 818.101
 RS 832.12
-Introduit par le ch. I de l’O du 24 juin 2020, en vigueur depuis le 25 juin 2020
-(RO 2020 2549).
 
 818.101.24
 
 O 3 COVID-19
 
-2 Les fournisseurs de prestations visés à l’art. 26, al. 4, ne peuvent pas facturer les
+En outre, ils doivent répercuter sur le débiteur de la rémunération les avantages
+directs ou indirects perçus sur la base des montants des al. 2 et 3.
+Art. 26a23
 
-prestations visées à l’art. 26, al. 1 à 3, selon la position 3186.00 de l’annexe 3 de
-l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins22.
-3 L’assureur compétent est celui visé à l’art. 26, al. 5, auprès duquel la personne
+Procédure pour la prise en charge des coûts d’analyses
+
+1 Les fournisseurs de prestations visés à l’art. 26, al. 5, envoient les factures relatives
+
+aux prestations visées à l’art. 26, al. 1 à 4, à l’assureur. La facture ne contient que
+ces prestations. Dans l’idéal, la transmission se fait par voie électronique.
+2 Les fournisseurs de prestations visés à l’art. 26, al. 5, ne peuvent pas facturer les
+
+prestations visées à l’art. 26, al. 1 à 4, selon la position 3186.00 de l’annexe 3 de
+l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins24.
+3 L’assureur compétent est celui visé à l’art. 26, al. 6, auprès duquel la personne
 testée a contracté une assurance-maladie. L’institution commune au sens de l’art. 18
-LAMal23 est responsable pour les personnes qui ne sont pas assurées en Suisse.
-4 Les assureurs contrôlent les factures et vérifient si les prestations au sens de l’art.
-26, al. 2 à 4, sont correctement facturées. Lors du traitement des données, ils se
-conforment aux art. 84 à 84b LAMal.
-5 À partir d’octobre 2020, ils communiquent à l’OFSP le nombre d’analyses qu’ils
+LAMal25 est responsable pour les personnes qui ne sont pas assurées en Suisse.
+4 Les assureurs contrôlent les factures et vérifient si les prestations au sens de
+l’art. 26, al. 2 à 5, sont correctement facturées. Ils traitent les données conformément
+aux art. 84 à 84b LAMal.
+5 À partir du début octobre 2020, ils communiquent à l’OFSP le nombre d’analyses
 
-ont remboursées aux fournisseurs de prestations visés à l’art. 26, al. 4, ainsi que le
-montant remboursé au début des mois de janvier, d’avril, de juillet et d’octobre. Les
-services externes de révision des assureurs et de l’institution commune procèdent à
-un contrôle annuel et font rapport à l’OFSP.
+qu’ils ont remboursées aux fournisseurs de prestations visés à l’art. 26, al. 5, ainsi
+que le montant remboursé au début des mois de janvier, d’avril, de juillet et
+d’octobre. Les services externes de révision des assureurs et de l’institution commune procèdent à un contrôle annuel et font rapport à l’OFSP.
 6 Tous les trois mois, la Confédération paie aux assureurs les prestations qu’ils ont
 remboursées.
 
@@ -722,9 +711,27 @@ b.
 par l’intermédiaire d’un représentant indépendant désigné par l’organisateur.
 
 2 Il est habilité à prendre cette décision durant toute la période visée à l’art. 29, al. 4.
-
 Il doit la notifier par écrit ou la publier sous forme électronique au plus tard 4 jours
-avant l’assemblée.24
+avant l’assemblée.26
+23
+
+24
+25
+26
+
+Introduit par le ch. I de l’O du 24 juin 2020 (RO 2020 2549). Nouvelle teneur selon le
+ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le
+18 sept. 2020 (RO 2020 3695).
+RS 832.112.31
+RS 832.10
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en
+vigueur depuis le 14 sept. 2020 (RO 2020 3695).
+
+11
+
+818.101.24
+
+Lutte contre les maladies
 
 Chapitre 5
 
@@ -734,42 +741,36 @@ Art. 28
 
 Abrogation d’un autre acte
 
-L’ordonnance 2 COVID-19 du 13 mars 202025 est abrogée.
+L’ordonnance 2 COVID-19 du 13 mars 202027 est abrogée.
+Art. 28a28
 
-22
-23
-24
-25
+Disposition transitoire de la modification du 11 septembre 2020
 
-RS 832.112.31
-RS 832.10
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en
-vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
-1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
-
-11
-
-818.101.24
+Les équipements de protection individuelle autorisés en vertu de l’art. 24 de l’ancien
+droit peuvent continuer à être mis sur le marché jusqu’au 30 juin 2021.
 Art. 29
-
-Lutte contre les maladies
 
 Entrée en vigueur et durée de validité
 
 1 La présente ordonnance entre en vigueur le 22 juin 2020 à 0 h 00.
-2 Elle a effet jusqu’au 13 septembre 2020.26
-3 ...27
+2 Elle a effet jusqu’au 13 septembre 2020.29
+3 ...30
 4 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
 
-2021.28
+2021.31
 
-26
 27
 28
+29
+30
+31
 
 12
 
+[RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
+1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
+Introduit par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur
+depuis le 18 sept. 2020 (RO 2020 3695).
 Nouvelle teneur selon le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans
 les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
 Abrogé par le ch. II de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs;
@@ -780,14 +781,14 @@ depuis le 14 sept. 2020 (RO 2020 3695).
 O 3 COVID-19
 
 818.101.24
-Annexe 129
+Annexe 132
 (art. 3, al. 2)
 
 Liste des pays et régions à risque
 Tous les États en dehors de l’espace Schengen, sauf les suivants:
 –
 
-29
+32
 
 Andorre
 
@@ -872,9 +873,9 @@ Nouvelle teneur selon le ch. I de l’O du DFJP du 13 août 2020, en vigueur dep
 
 Lutte contre les maladies
 
-Annexe 230
+Annexe 233
 
-30
+33
 
 14
 
@@ -896,8 +897,8 @@ Limitation du trafic transfrontalier des personnes
 
 Lutte contre les maladies
 
-Annexe 431
-(art. 11, al. 1, 19, al. 1, 21, al. 2, et 24, al. 1 et 3)
+Annexe 434
+(art. 11, al. 1, 19, al. 1, et 21, al. 2)
 
 Liste des médicaments, dispositifs médicaux et équipements
 de protection importants (biens médicaux importants)
@@ -928,18 +929,19 @@ mentionnées
 23. Dexaméthasone
 24. Co-Amoxicilline
 25. Pipéracilline/Tazobactam
-26. Méropénem
-31
+34
 
 16
 
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 août 2020, en vigueur depuis le
-17 août 2020 (RO 2020 3515).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 août 2020 (RO 2020 3515). Mise à
+jour par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis
+le 18 sept. 2020 (RO 2020 3695).
 
 O 3 COVID-19
 
 818.101.24
 
+26. Méropénem
 27. Imipénem/Cilastatine
 28. Céfuroxime
 29. Ceftriaxone
@@ -973,13 +975,13 @@ pré-analytiques et les instruments)
 
 3. Équipements de protection individuelle et autres équipements
 1. Masques de protection respiratoire
-2. Masques de protection
 17
 
 818.101.24
 
 Lutte contre les maladies
 
+2. Masques de protection
 3. Gants à usage unique
 4. Surblouses
 5. Vêtements de protection
