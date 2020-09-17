@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "en"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200914/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200914-en-pdf-a.pdf"
+version: "2020-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200918/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200918-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 3)
-of 19 June 2020 (Status as of 14 September 2020)
+of 19 June 2020 (Status as of 18 September 2020)
 
 The Swiss Federal Council,
 on the basis of Article 185 paragraph 3 of the Federal Constitution1,
@@ -505,50 +505,7 @@ used in hospitals or medical practices by persons in direct contact with patient
 6 The obligations in relation to product surveillance under the MedDO, in particular
 
 to collecting reports of incidents, continue to apply.
-Art. 24
-
-Exceptions for personal protective equipment
-
-1 In the case of protective equipment in accordance with Annex 4 number 3 that is
-
-manufactured and placed on the market in Switzerland or imported into Switzerland
-and placed on the market here, a derogation may made from the rules and procedures for the conformity assessment under Article 3 paragraph 2 of the PPE Ordinance of 25 October 201715 (PPEO) if the use of the equipment for preventing and
-combating the coronavirus in Switzerland is in the interests the public health or
-patient safety or health.
-2 Derogations under paragraph 1 are permitted provided an appropriate level of
-
-safety in view of the relevant legal requirements under the PPEO is guaranteed and
-the equipment is manufactured in accordance with:
-
-14
-15
-
-8
-
-a.
-
-a harmonised European standard with a pending conformity assessment procedure;
-
-b.
-
-a standard mentioned in the WHO guidelines; or
-
-c.
-
-another, non-European standard or another technical solution.
-
-SR 812.213
-SR 930.115
-
-COVID-19 Ordinance 3
-
-818.101.24
-
-3 The inspection bodies that are responsible for PPE under Annex 4 number 3 in
-
-accordance with Article 3 the EAER Ordinance of 18 June 201016 on Conducting
-Market Surveillance pursuant to Section 5 of the Ordinance on Product Safety shall
-examine and approve specific technical solutions in accordance with paragraph 2.
+Art. 2415
 
 Chapter 3
 
@@ -575,44 +532,79 @@ to restrict or suspend non-urgent medical procedures and treatments.
 3 The hospitals and clinics must ensure that supplies of medicinal products for
 
 COVID-19 patients and for other urgently required medical examinations and treatments is guaranteed in their outpatient and inpatient departments.
-Art. 2617
+14
+15
+
+8
+
+SR 812.213
+Repealed by No I of the O of 11 Sept. 2020 (Extension; Test Costs), with effect from
+18 Sept. 2020 (AS 2020 3695).
+
+COVID-19 Ordinance 3
+
+Art. 2616
+
+818.101.24
 
 Payment of costs for molecular-biological and serological analyses
 
 1 The
 
 Confederation shall pay the costs of outpatient molecular-biological and
-serological analyses for Sars-CoV-2 for persons who fulfil the FOPH clinical criteria
-for suspicion, sampling and reporting of 22 April 202018.
+serological analyses for Sars-CoV-2 that have been ordered by doctors for persons
+who fulfil the FOPH clinical criteria for suspicion, sampling and reporting of 24
+June 202017.
 
-2 For molecular-biological analyses, it shall pay a maximum of 169 francs. This
+2 For molecular-biological analyses for Sars-CoV-2, it shall pay a maximum of 156
+francs. This covers the following cost components:
+
+a.
+
+for taking a sample, including the doctor-patient consultation, the swab, protective materials and sending the test result to the person tested and to the
+FOPH: a maximum of 50 francs;
+
+b.
+
+for the molecular-biological analysis:
+1. a maximum of 106 francs if the analyses are carried out by laboratories
+on behalf of another authorised service provider, comprising 82 francs
+for the analysis and 24 francs for the test processing, overheads and
+sampling materials,
+2. a maximum of 87 francs if the analyses are carried out by hospital laboratories for the hospital’s own needs, comprising 82 francs for the
+analysis and 5 francs for the test processing, overheads and sampling
+materials 5 francs.
+
+3 For serological analyses for Sars-CoV-2, it shall pay a maximum of 99 francs. This
 
 covers the following cost components:
 a.
 
-for taking a sample, including the doctor-patient consultation, the swab, protective materials and sending the test result to the person tested: a maximum
-of 50 francs;
+for taking a sample, including the doctor-patient consultation, taking a blood
+sample, protective materials and sending the test result to the person tested
+and to the FOPH: a maximum of 50 francs;
 
 b.
 
-for the chemical laboratory analysis: a maximum of 119 francs, comprising
-95 francs for the analysis and 24 francs for test processing, overheads and
-sampling materials.
+for the serological analysis:
+1. a maximum of 49 francs if the analyses are carried out by laboratories
+on behalf of another authorised service provider, comprising 25 francs
+for the analysis and 24 francs for the test processing, overheads and
+sampling materials,
+2. a maximum of 30 francs if the analyses are carried out by hospital laboratories for the hospital’s own needs, comprising 25 francs for the
+analysis and 5 francs for the test processing, overheads and sampling
+materials.
 
-3 For serological analyses, it shall pay a maximum of 113 francs. This covers the
+4 If both a molecular biological test and a serological test for Sars-CoV-2are carried
 
-following cost components:
-a.
-
+out on the same person on the same day, the Confederation shall only pay its share
+of the costs under paragraphs 2 letter a und 3 letter a and its share for the test processing, overheads and sampling materials under paragraphs 2 letter b und 3 letter b
+once.
 16
 17
-18
 
-for taking a sample, including the doctor-patient consultation, taking a blood
-sample, protective materials and sending the test result to the person tested: a
-maximum of 50 francs;
-SR 930.111.5
-Amended by No I of the O of 24 June 2020, in force since 25 June 2020 (AS 2020 2549).
+Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
+18 Sept. 2020 (AS 2020 3695).
 Available at www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
 Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten >
 Meldeformulare.
@@ -620,77 +612,75 @@ Meldeformulare.
 9
 
 818.101.24
-b.
 
 Disease Control
 
-for the chemical laboratory analysis: a maximum of 63 francs, comprising
-39 francs for the analysis and 24 francs for the test processing, overheads
-and sampling materials.
-
-4 It shall pay the costs only if the services specified in paragraphs 1–3 are provided
+5 It shall pay the costs only if the services specified in paragraphs 1–3 are provided
 
 by the following service providers:
 a.
 
-service providers that meet the requirements of the Federal Act of 18 March
-199419 on Health Insurance (Health Insurance Act); or
+the following service providers in accordance with the Federal Act of 18
+March 199418 on Health Insurance (Health Insurance Act):
+1. doctors,
+2. hospitals,
+3. laboratories in accordance with Article 54 paragraph 3 of the Ordinance
+of 27 June 199519 on Health Insurance (HIO) and hospital laboratories
+in accordance with Article 54 paragraph 2 HIO that hold a licence under Article 16 paragraph 1 of the Epidemics Act of 28 September
+201220;
 
 b.
 
 test centres that are operated by or on behalf of the canton.
 
-5 Health insurance companies under Article 2 of the Health Insurance Oversight Act
+6 Health insurance companies under Article 2 of the Health Insurance Oversight Act
 
-of 26 September 201420 and the military insurance are liable to pay the service
-providers under paragraph 4 for the services in accordance with the system of tiers
+of 26 September 201421 and the military insurance are liable to pay the service
+providers under paragraph 5 for the services in accordance with the system of tiers
 payant as defined in Article 42 paragraph 2 of the Health Insurance Act.
-6 Persons tested as specified in paragraphs 1–3 shall not be required to pay a share of
+7 Persons tested as specified in paragraphs 1–4 shall not be required to pay a share of
 
 the costs in accordance with Article 64 of the Health Insurance Act.
 
-7 Service providers under paragraph 4 shall not charge persons tested as specified in
+8 Service providers under paragraph 4 shall not charge persons tested as specified in
 
-paragraphs 1–3 any additional costs. They must pass on any direct or indirect receipts as defined in Article 56 paragraphs 3–4 Health Insurance Act to the reimbursement debtor.
-Art. 26a21
+paragraphs 1–3 any additional costs. They must pass on any sums that directly or
+indirectly cover any part of the cost shares in accordance with paragraphs 2 and 3 to
+the reimbursement debtor.
+Art. 26a22
 
 Procedure for paying the analysis costs
 
-1 Service providers under Article 26 paragraph 4 shall send their invoice for services
+1 Service providers under Article 26 paragraph 5 shall send their invoice for services
 
-under Article 26 paragraphs 1–3 to the insurer. The invoice may cover only these
+under Article 26 paragraphs 1–4 to the insurer. The invoice may cover only these
 services. It shall preferably be sent electronically.
-2 Service providers under Article 26 paragraph 4 shall not charge for services under
+2 Service providers under Article 26 paragraph 5 shall not charge for services under
 
-Article 26 paragraphs 1–3 as Position 3186.00 of Annex 3 to the Health Insurance
-Benefits Ordinance of 29 September 199522.
+Article 26 paragraphs 1–4 as Position 3186.00 of Annex 3 to the Health Insurance
+Benefits Ordinance of 29 September 199523.
 
 3 The insurer with which the person tested is insured against illness is liable under
 
-Article 26 paragraph 5. In the case of persons who are not insured in Switzerland
-insured the joint institution under Article 18 of the Health Insurance Act23 is liable.
-4 The insurers shall check the invoices and ascertain whether the services specified
+Article 26 paragraph 6. In the case of persons who are not insured in Switzerland
+insured the joint institution under Article 18 of the Health Insurance Act24 is liable.
 
-in Article 26 paragraphs 2–4 have been charged for correctly. They shall comply
-with Articles 84–84b of the Health Insurance Act in processing the data.
-5 At the start of January, April, July and October, beginning in October 2020, they
-
-shall notify the FOPH of the number of analyses for which they have paid service
-providers under Article 26 paragraph 4, and of the amount paid in each case. The
-external auditors for the insurers and for the joint institution shall review the figures
-each year and submit a report to the FOPH.
-
+18
 19
 20
 21
 22
 23
+24
 
 10
 
 SR 832.10
+SR 832.102
+SR 818.101
 SR 832.12
-Inserted by No I of the O of 24 June 2020, in force since 25 June 2020 (AS 2020 2549).
+Inserted by No I of the O of 24 June 2020 (AS 2020 2549). Amended by No I of the O of
+11 Sept. 2020 (Extension; Test Costs), in force since18 Sept. 2020 (AS 2020 3695).
 SR 832.112.31
 SR 832.10
 
@@ -698,6 +688,16 @@ COVID-19 Ordinance 3
 
 818.101.24
 
+4 The insurers shall check the invoices and ascertain whether the services specified
+
+in Article 26 paragraphs 2–5 have been charged for correctly. They shall comply
+with Articles 84–84b of the Health Insurance Act in processing the data.
+5 At the start of January, April, July and October, beginning in October 2020, they
+
+shall notify the FOPH of the number of analyses for which they have paid service
+providers under Article 26 paragraph 5, and of the amount paid in each case. The
+external auditors for the insurers and for the joint institution shall review the figures
+each year and submit a report to the FOPH.
 6 The Confederation shall reimburse the insurers every quarter for the services that
 
 they have paid for.
@@ -721,7 +721,7 @@ through an independent proxy appointed by the organiser.
 2 The organiser shall decide within the period specified in Article 29 paragraph 4.
 
 Notification of the order must be given in writing or published online no later than
-four days before the event.24
+four days before the event.25
 
 Chapter 5
 
@@ -731,33 +731,28 @@ Art. 28
 
 Repeal of another enactment
 
-The COVID-19 Ordinance 2 of 13 March 202025 is repealed.
+The COVID-19 Ordinance 2 of 13 March 202026 is repealed.
+Art. 28a27
+
+Transitional provision to the Amendment of 11 September 2020
+
+Personal protective equipment that was permitted under Article 24 of the previous
+law may continue to be placed on the market until 30 June 2021.
 Art. 29
 
 Commencement and term
 
 1 This Ordinance comes into force on 22 June 2020 at 00.00.
-2 It applies until 13 September 2020.26
-3 ...27
-4 The term of application of this Ordinance shall be extended to 31 December
-2021.28
-
-24
 25
 26
 27
-28
 
 Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
 14 Sept. 2020 (AS 2020 3695).
 [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213]
-Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
-Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
-Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
-Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
 Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
-14 Sept. 2020 (AS 2020 3695).
+18 Sept. 2020 (AS 2020 3695).
 
 11
 
@@ -765,15 +760,34 @@ Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force sin
 
 Disease Control
 
-Annex 129
+2 It applies until 13 September 2020.28
+3 ...29
+4 The term of application of this Ordinance shall be extended to 31 December
+2021.30
+
+28
+29
+30
+
+12
+
+Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
+Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
+Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
+14 Sept. 2020 (AS 2020 3695).
+
+COVID-19 Ordinance 3
+
+818.101.24
+Annex 131
 (Art. 3 para. 2)
 
 List of high-risk countries and regions
 All states outside the Schengen area, with the exception of:
 
-29
-
-12
+31
 
 –
 
@@ -851,18 +865,8 @@ Tunisia
 
 Uruguay
 
-Amended by No I of the FDJP O of 13 August 2020, in force since 16 August 2020
+Amended by No I of the FDJP O of 13 Aug. 2020, in force since 16 Aug. 2020
 (AS 2020 3553).
-
-COVID-19 Ordinance 3
-
-818.101.24
-Annex 230
-
-30
-
-Rendered obsolete by the repeal of Art. 8 (see Art. 6 No 1 of the Covid-19 Ordinance on
-International Passenger Transport Measures of 2 July 2020; AS 2020 2737).
 
 13
 
@@ -870,19 +874,31 @@ International Passenger Transport Measures of 2 July 2020; AS 2020 2737).
 
 Disease Control
 
+Annex 232
+
+32
+
+14
+
+Rendered obsolete by the repeal of Art. 8 (see Art. 6 No 1 of the Covid-19 Ordinance on
+International Passenger Transport Measures of 2 July 2020; AS 2020 2737).
+
+COVID-19 Ordinance 3
+
+818.101.24
 Annex 3
 (Art. 9 para. 3)
 
 Restrictions on cross-border passenger transport
 
-14
+15
 
 818.101.24
 
-COVID-19 Ordinance 3
+Disease Control
 
-Annex 431
-(Art. 11 para. 1, 19 para. 1, 21 para. 2 and 24 paras 1 and 3)
+Annex 433
+(Art. 11 para. 1, 19 para. 1 and 21 para. 2)
 
 List of important medicinal products, medical devices and
 protective equipment (Essential Medical Goods)
@@ -914,16 +930,16 @@ substances
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-31
+33
 
-Amended by No I of the FOPH O of 5 Aug. 2020, in force since 17 Aug. 2020
-(AS 2020 3515)
+16
 
-15
+Amended by No I of the FOPH O of 5 Aug. 2020 (AS 2020 3515). Revised by No I of the
+O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
+
+COVID-19 Ordinance 3
 
 818.101.24
-
-Disease Control
 
 27. Imipenem/Cilastatin
 28. Cefuroxime
@@ -959,11 +975,11 @@ instruments
 3. Personal protective equipment and other equipment
 1. Respirators
 2. Protective masks
-16
-
-COVID-19 Ordinance 3
+17
 
 818.101.24
+
+Disease Control
 
 3. Disposable gloves
 4. Aprons
@@ -976,11 +992,11 @@ COVID-19 Ordinance 3
 collectors, oral hygiene items)
 10. Ethanol
 
-17
+18
 
 818.101.24
 
-Disease Control
+COVID-19 Ordinance 3
 
 Annex 5
 (Art. 21 para.s 1 and 3 and 22 para. 1)
@@ -991,4 +1007,10 @@ List of active substances for the treatment of COVID-19
 3. Remdesivir
 4. Tocilizumab i.v.in mg
 
-18
+19
+
+818.101.24
+
+20
+
+Disease Control

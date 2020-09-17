@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200914/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200914-it-pdf-a.pdf"
+version: "2020-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 14 settembre 2020)
+del 19 giugno 2020 (Stato 18 settembre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1,
+visto l’articolo 185 capoverso 3 della Costituzione federale1,2
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -54,19 +54,21 @@ a.
 provvedimenti che limitino l’entrata in Svizzera di persone provenienti da
 Paesi o regioni a rischio, nonché l’importazione e l’esportazione di merci;
 
-b.
-
-provvedimenti per garantire l’approvvigionamento di materiale medico importante.
-
 RU 2020 2195
 1
 RS 101
+2
+A partire dal 26 settembre 2020: visti gli articoli 3 e 8 della legge COVID 19 del
+25 settembre 2020 (RS 818.102).
 
 1
 
 818.101.24
+b.
 
 Lotta contro le malattie
+
+provvedimenti per garantire l’approvvigionamento di materiale medico importante.
 
 2 Per Paesi o regioni a rischio si intendono segnatamente Paesi o regioni le cui
 
@@ -78,18 +80,18 @@ Dipartimento federale dell’interno (DFI) e il Dipartimento federale degli affa
 
 Sezione 2:
 Limitazioni del traffico di confine e dell’ammissione di stranieri
-Art. 42
+Art. 43
 
 Passaggio della frontiera e controlli
 
 1 Agli stranieri provenienti da un Paese o da una regione a rischio, che intendono
 
 entrare in Svizzera e non rientrano nel campo d’applicazione dell’Accordo del
-21 giugno 19993 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC) o
-della Convenzione del 4 gennaio 19604 istitutiva dell’Associazione europea di libero
+21 giugno 19994 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC) o
+della Convenzione del 4 gennaio 19605 istitutiva dell’Associazione europea di libero
 scambio (Accordo AELS), è rifiutata l’entrata per un soggiorno esente da permesso
 di tre mesi al massimo senza attività lucrativa (art. 10 della legge del 16 dicembre
-20055 sugli stranieri e la loro integrazione; LStrI).
+20056 sugli stranieri e la loro integrazione; LStrI).
 2 Sono escluse dal presente divieto d’entrata le persone che rendono verosimile di
 
 trovarsi in una situazione di assoluta necessità. La Segreteria di Stato della migrazione (SEM) emana le necessarie istruzioni.
@@ -102,11 +104,11 @@ essere impugnata entro 30 giorni dalla notificazione. Il ricorso non ha effetto 
 violazione delle disposizioni in materia d’entrata può inoltre essere pronunciato un
 divieto d’entrata.
 
-2
-
 3
+
 4
 5
+6
 
 2
 
@@ -121,8 +123,8 @@ Ordinanza 3 COVID-19
 
 818.101.24
 
-Art. 5 a 76
-Art. 87
+Art. 5 a 77
+Art. 88
 Art. 9
 
 Disposizioni sul traffico transfrontaliero delle persone e delle merci
@@ -139,36 +141,36 @@ regioni a rischio o vietare del tutto il traffico in Svizzera di persone in prov
 da Paesi o regioni a rischio.
 3 Le restrizioni del traffico transfrontaliero delle persone sono elencate nell’allegato 3.
 
-Art. 108
+Art. 109
 
 Rilascio di visti
 
 Agli stranieri provenienti da un Paese o da una regione a rischio che intendono
-entrare in Svizzera e non rientrano nel campo d’applicazione dell’ALC9 o
-dell’accordo AELS10 è rifiutata la concessione di un visto Schengen per un soggiorno esente da permesso di tre mesi al massimo senza attività lucrativa. Sono fatte
+entrare in Svizzera e non rientrano nel campo d’applicazione dell’ALC10 o
+dell’accordo AELS11 è rifiutata la concessione di un visto Schengen per un soggiorno esente da permesso di tre mesi al massimo senza attività lucrativa. Sono fatte
 salve le domande delle persone di cui all’articolo 4 capoverso 2.
-Art. 10a11
+Art. 10a12
 
 Estensione dei termini
 
 1 Gli stranieri che a causa di provvedimenti legati al coronavirus sono stati impossi-
 
-bilitati ad agire tempestivamente secondo gli articoli 47 o 61 LStrI12 possono compiere l’atto omesso fino alla scadenza della durata di validità della presente ordinanza.
+bilitati ad agire tempestivamente secondo gli articoli 47 o 61 LStrI13 possono compiere l’atto omesso fino alla scadenza della durata di validità della presente ordinanza.
 2 Il compimento dell’atto omesso reintegra la situazione che sarebbe risultata dal
 
 compimento tempestivo dell’atto.
-
-6
 
 7
 
 8
 
 9
+
 10
 11
-
 12
+
+13
 
 Abrogati dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
 dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), con effetto dal
@@ -177,8 +179,8 @@ Abrogato dall’art. 6 n. 1 dell’O del 2 lug. 2020 sui provvedimenti per comba
 coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, con effetto dal
 6 lug. 2020 (RU 2020 2737).
 Nuovo testo giusta il n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
-dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal
-6 lug. 2020 (RU 2020 2611).
+dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal 6 lug.
+2020 (RU 2020 2611).
 RS 0.142.112.681
 RS 0.632.31
 Introdotto dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
@@ -303,7 +305,7 @@ importante.
 5 Nell’acquisto di materiale medico importante, la Farmacia dell’esercito può assu-
 
 mere rischi calcolabili e derogare alle istruzioni vigenti e alla legge federale del 7
-ottobre 200513 sulle finanze della Confederazione per quanto riguarda i rischi,
+ottobre 200514 sulle finanze della Confederazione per quanto riguarda i rischi,
 concedendo per esempio acconti senza garanzie o copertura dei rischi valutari.
 6 La Farmacia dell’esercito gestisce, su incarico del Gruppo di lavoro interdipartimentale materiale medico, il materiale medico importante acquistato.
 
@@ -331,7 +333,7 @@ Fornitura e distribuzione di materiale medico importante
 
 consegna centrali dei Cantoni il materiale medico importante acquistato secondo
 
-13
+14
 
 RS 611.0
 
@@ -467,7 +469,7 @@ Deroghe per i dispositivi medici
 1 Swissmedic può, su richiesta, autorizzare l’immissione in commercio e la messa in
 
 esercizio di dispositivi medici non sottoposti a una procedura di valutazione della
-conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 200114 relativa ai
+conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 200115 relativa ai
 dispositivi medici (ODmed) se il loro impiego per prevenire e combattere il coronavirus in Svizzera è nell’interesse della salute pubblica oppure della sicurezza o della
 salute dei pazienti e se, tenendo conto dello scopo a cui sono destinati, ne sono
 dimostrati in misura sufficiente l’adempimento delle esigenze fondamentali, nonché
@@ -496,49 +498,7 @@ essere usate negli ospedali o negli studi medici per il contatto diretto con i p
 6 Restano in vigore gli obblighi di sorveglianza sui dispositivi secondo l’ODmed, in
 
 particolare gli obblighi di raccolta e di notifica degli eventi gravi.
-Art. 24
-
-Deroghe per i dispositivi di protezione individuale
-
-1 Per i dispositivi di protezione individuale di cui all’allegato 4 numero 3, fabbricati
-
-e immessi in commercio in Svizzera oppure importati e messi in commercio in
-Svizzera, è possibile derogare ai principi e alle procedure per la valutazione della
-conformità secondo l’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 201715 sui
-DPI (ODPI) se il loro impiego per prevenire e combattere il coronavirus in Svizzera
-è nell’interesse della salute pubblica oppure della sicurezza o della salute dei pazienti.
-2 Sono ammesse deroghe secondo il capoverso 1 se è garantito un livello di sicurezza adeguato conformemente ai requisiti legali previsti dall’ODPI e se la fabbricazione avviene secondo:
-
-a.
-
-14
-15
-
-8
-
-una norma europea armonizzata con procedura di valutazione della conformità in corso;
-
-RS 812.213
-RS 930.115
-
-Ordinanza 3 COVID-19
-
-b.
-
-una norma menzionata nelle direttive dell’OMS; o
-
-c.
-
-un’altra norma non europea o un’altra soluzione tecnica.
-
-818.101.24
-
-3 Gli organi di controllo che, secondo l’articolo 3 dell’ordinanza del DEFR del
-
-18 giugno 201016 concernente l’esecuzione della sorveglianza del mercato secondo
-la sezione 5 dell’ordinanza sulla sicurezza dei prodotti, sono responsabili dei DPI di
-cui all’allegato 4 numero 3 controllano e autorizzano soluzioni tecniche specifiche
-secondo il capoverso 2.
+Art. 2416
 
 Capitolo 3: Assistenza sanitaria
 Art. 25
@@ -554,10 +514,22 @@ vista medico, in particolare nei reparti di cure intense e di medicina interna g
 
 a.
 
+15
+16
+
+8
+
 mettere a disposizione o tenere a disposizione su richiesta le loro capacità
 nel settore stazionario; e
+RS 812.213
+Abrogato dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), con effetto dal
+18 set. 2020 (RU 2020 3695).
+
+Ordinanza 3 COVID-19
 
 b.
+
+818.101.24
 
 limitare o sospendere gli esami e i trattamenti medici non urgenti.
 
@@ -572,111 +544,137 @@ sierologiche
 
 1 La Confederazione assume le spese per le analisi di biologia molecolare e sierolo-
 
-giche per il SARS-CoV-2 effettuate in regime ambulatoriale su persone che soddisfano i criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del
-24 giugno 202018.
-2 Per le analisi di biologia molecolare assume al massimo 169 franchi. Questo importo è ripartito come segue:
+giche per il SARS-CoV-2 effettuate in regime ambulatoriale dietro prescrizione
+medica su persone che soddisfano i criteri di sospetto, di prelievo di campioni e di
+dichiarazione dell’UFSP del 24 giugno 202018.
+2 Per
 
+le analisi di biologia molecolare per il SARS-CoV-2 assume al massimo
+156 franchi. Questo importo è ripartito come segue:
 a.
 
-16
+per il prelievo del campione compresi il colloquio medico-paziente, lo striscio nasofaringeo e il materiale di protezione nonché l’invio del risultato del
+test alla persona testata e all’UFSP, al massimo 50 franchi;
+
+b.
+
+per le analisi di biologia molecolare:
+1. se effettuate da laboratori su incarico di un altro fornitore di prestazioni
+autorizzato, al massimo 106 franchi, ossia 82 franchi per l’analisi e
+24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione,
+2. se effettuate da laboratori d’ospedale per i bisogni dell’ospedale, al
+massimo 87 franchi, ossia 82 franchi per l’analisi e 5 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
+
+3 Per le analisi sierologiche per il SARS-CoV-2 assume al massimo 99 franchi.
+
+Questo importo è ripartito come segue:
+
 17
 18
 
-per il prelievo del campione compresi il colloquio medico-paziente, lo striscio nasofaringeo, il materiale di protezione e l’invio del risultato del test alla persona testata, al massimo 50 franchi;
+a.
 
-RS 930.111.5
-Nuovo testo giusta il n. I dell’O del 24 giu. 2020, in vigore dal 25 giu. 2020
-(RU 2020 2549).
+per il prelievo del campione compresi il colloquio medico-paziente, il prelievo di sangue e il materiale di protezione nonché l’invio del risultato del
+test alla persona testata e all’UFSP, al massimo 50 franchi;
+
+b.
+
+per le analisi sierologiche:
+1. se effettuate da laboratori su incarico di un altro fornitore di prestazioni
+autorizzato, al massimo 49 franchi, ossia 25 franchi per l’analisi e
+24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione,
+2. se effettuate da laboratori d’ospedale per i bisogni dell’ospedale, al
+massimo 30 franchi, ossia 25 franchi per l’analisi e 5 franchi per il di-
+
+Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
+18 set. 2020 (RU 2020 3695).
 Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
-Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione
+obbligatoria > Formulari per la dichiarazione
 
 9
 
 818.101.24
-b.
 
 Lotta contro le malattie
 
-per l’analisi chimica di laboratorio al massimo 119 franchi ossia 95 franchi
-per l’analisi e 24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
-
-3 Per le analisi sierologiche assume al massimo 113 franchi. Questo importo è ripar-
-
-tito come segue:
-a.
-
-per il prelievo del campione compresi il colloquio medico-paziente, il prelievo di sangue, il materiale di protezione e l’invio del risultato del test alla
-persona testata, al massimo 50 franchi;
-
-b.
-
-per l’analisi chimica di laboratorio al massimo 63 franchi ossia 39 franchi
-per l’analisi e 24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
-
-4 Assume le spese soltanto se le prestazioni di cui ai capoversi 1–3 sono fornite dai
+sbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
+4 Se lo stesso giorno sulla stessa persona sono effettuate un’analisi sierologica e una
+di biologia molecolare per il SARS-CoV-2, la Confederazione assume una tantum
+l’importo secondo i capoversi 2 lettera a e 3 lettera a nonché quello per il disbrigo
+dell’incarico, i costi generali e il materiale necessario per il prelievo del campione
+secondo i capoversi 2 lettera b e 3 lettera b.
+5 Assume le spese soltanto se le prestazioni di cui ai capoversi 1–4 sono fornite dai
 
 seguenti fornitori di prestazioni:
 a.
 
-fornitori di prestazioni che soddisfano le condizioni d’autorizzazione secondo la legge federale del 18 marzo 199419 sull’assicurazione malattie
-(LAMal); o
+i seguenti fornitori di prestazioni secondo la legge federale del 18 marzo
+199419 sull’assicurazione malattie (LAMal):
+1. medici,
+2. ospedali,
+3. laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 199520 sull’assicurazione malattie (OAMal) e laboratori d’ospedale
+di cui all’articolo 54 capoverso 2 OAMal, che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 della legge del 28 settembre 201221 sulle epidemie;
 
 b.
 
 centri di test gestiti dal Cantone o su suo incarico.
 
-5 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201420 sulla
+6 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201422 sulla
 
 vigilanza sull’assicurazione malattie (LVAMal) e l’assicurazione militare sono
-debitrici nei confronti dei fornitori di prestazioni secondo il capoverso 4 della rimunerazione della prestazione secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal.
-6 Per le prestazioni di cui i capoversi 1–3 non è dovuta nessuna partecipazione ai
+debitrici nei confronti dei fornitori di prestazioni secondo il capoverso 5 della rimunerazione della prestazione secondo il sistema del terzo pagante ai sensi dell’articolo
+42 capoverso 2 LAMal.
+7 Per le prestazioni di cui ai capoversi 1–4 non è dovuta nessuna partecipazione ai
 
 costi secondo l’articolo 64 LAMal.
-7 I fornitori di prestazioni secondo il capoverso 4 non possono fatturare ulteriori
+8 I fornitori di prestazioni secondo il capoverso 5 non possono fatturare ulteriori
 
-spese alle persone sottoposte al test nel quadro delle prestazioni di cui i capoversi 1–
-3. Devono inoltre far usufruire il debitore della rimunerazione degli sconti diretti o
-indiretti ai sensi dell’articolo 56 capoversi 3–4 LAMal.
-Art. 26a21
+spese alle persone sottoposte al test nel quadro delle prestazioni di cui ai capoversi
+1–4. Devono inoltre far usufruire il debitore della rimunerazione di sconti diretti o
+indiretti sugli importi secondo i capoversi 2 e 3.
+Art. 26a23
 
-Procedura per la assunzione delle spese per le analisi
+Procedura per l’assunzione delle spese per le analisi
 
-1 I fornitori di prestazioni secondo l’articolo 26 capoverso 4 inviano all’assicuratore
+1 I fornitori di prestazioni secondo l’articolo 26 capoverso 5 inviano all’assicuratore
 
-la fattura per le prestazioni di cui all’articolo 26 capoversi 1–3. La fattura può comprendere soltanto queste prestazioni. L’invio avviene di preferenza per via elettronica.
-2 I fornitori di prestazioni secondo l’articolo 26 capoverso 4 non possono fatturare le
-
-prestazioni di cui all’articolo 26 capoversi 1–3 applicando la posizione 3186.00
-dell’allegato 3 dell’ordinanza del 29 settembre 199522 sulle prestazioni.
-
+la fattura per le prestazioni di cui all’articolo 26 capoversi 1–4. La fattura può comprendere soltanto queste prestazioni. L’invio avviene di preferenza per via elettronica.
 19
 20
 21
 22
+23
 
 10
 
 RS 832.10
+RS 832.102
+RS 818.101
 RS 832.12
-Introdotto dal n. I dell’O del 24 giu. 2020, in vigore dal 25 giu. 2020 (RU 2020 2549).
-RS 832.112.31
+Introdotto dal n. I dell’O del 24 giu. 2020 (RU 2020 2549). Nuovo testo giusta il n. I
+dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020
+3695).
 
 Ordinanza 3 COVID-19
 
 818.101.24
 
-3 È responsabile l’assicuratore di cui all’articolo 26 capoverso 5 presso il quale la
+2 I fornitori di prestazioni secondo l’articolo 26 capoverso 5 non possono fatturare le
 
-persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal23.
+prestazioni di cui all’articolo 26 capoversi 1–4 applicando la posizione 3186.00
+dell’allegato 3 dell’ordinanza del 29 settembre 199524 sulle prestazioni.
+3 È responsabile l’assicuratore di cui all’articolo 26 capoverso 6 presso il quale la
+persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal25.
 4 Gli assicuratori controllano le fatture e verificano se le prestazioni di cui all’arti-
 
-colo 26 capoversi 2–4 sono state conteggiate correttamente. Nell’elaborazione dei
+colo 26 capoversi 2–5 sono state conteggiate correttamente. Nell’elaborazione dei
 dati osservano gli articoli 84–84b LAMal.
 5 Comunicano all’UFSP il numero di analisi che hanno rimunerato ai fornitori di
-prestazioni secondo l’articolo 26 capoverso 4 e l’importo rimunerato all’inizio di
+prestazioni secondo l’articolo 26 capoverso 5 e l’importo rimunerato all’inizio di
 gennaio, aprile, luglio e ottobre, la prima volta all’inizio di ottobre del 2020. Gli
-uffici di revisione degli assicuratori e dell’istituzione comune effettuano controlli
-ogni anno e fanno rapporto all’UFSP.
+uffici esterni di revisione degli assicuratori e dell’istituzione comune effettuano
+controlli ogni anno e fanno rapporto all’UFSP.
 6 La Confederazione rimborsa agli assicuratori le prestazioni da loro rimunerate a
 
 cadenza trimestrale.
@@ -698,19 +696,21 @@ mediante un rappresentante indipendente designato dall’organizzatore.
 2 L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 4. La
 
 disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al
-più tardi quattro giorni prima della manifestazione.24
+più tardi quattro giorni prima della manifestazione.26
 
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 202025 è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 202027 è abrogata.
 
-23
 24
 25
+26
+27
 
+RS 832.112.31
 RS 832.10
 Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
 14 set. 2020 (RU 2020 3695).
@@ -720,25 +720,34 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i te
 11
 
 818.101.24
-Art. 29
+Art. 28a28
 
 Lotta contro le malattie
+
+Disposizione transitoria della modifica dell’11 settembre 2020
+
+I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24 del diritto
+anteriore possono continuare a essere immessi in commercio fino al 30 giugno 2021.
+Art. 29
 
 Entrata in vigore e durata di validità
 
 1 La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
-2 Si applica fino al 13 settembre 2020.26
-3 ...27
+2 Si applica fino al 13 settembre 2020.29
+3 ...30
 4 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 
-2021.28
+2021.31
 
-26
-27
 28
+29
+30
+31
 
 12
 
+Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
+18 set. 2020 (RU 2020 3695).
 Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli
 aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
 Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
@@ -749,13 +758,13 @@ Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in
 Ordinanza 3 COVID-19
 
 818.101.24
-Allegato 129
+Allegato 132
 (art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
 Tutti gli Stati al di fuori dello spazio Schengen, tranne:
 
-29
+32
 
 –
 
@@ -842,9 +851,9 @@ Nuovo testo giusta il n. I dell’O del DFGP del 13 ago. 2020, in vigore dal 16 
 
 Lotta contro le malattie
 
-Allegato 230
+Allegato 233
 
-30
+33
 
 14
 
@@ -866,8 +875,8 @@ Restrizioni del traffico transfrontaliero delle persone
 
 Lotta contro le malattie
 
-Allegato 431
-(art. 11 cpv. 1, 19 cpv. 1, 21 cpv. 2, 24 cpv. 1 e 3)
+Allegato 434
+(art. 11 cpv. 1, 19 cpv. 1 e 21 cpv. 2)
 
 Elenco dei medicamenti, dei dispositivi medici e dei dispositivi
 di protezione importanti (materiale medico importante)
@@ -898,18 +907,19 @@ elencati
 23. Desametasone
 24. Amoxicillina-acido clavulanico
 25. Piperacillina/Tazobactam
-26. Meropenem
-31
+34
 
 16
 
-Nuovo testo giusta il n. I dell’O dell’UFSP del 5 ago. 2020, in vigore dal 17 ago. 2020
-(RU 2020 3515).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 5 ago. 2020 (RU 2020 3515). Aggiornato
+dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020
+(RU 2020 3695).
 
 Ordinanza 3 COVID-19
 
 818.101.24
 
+26. Meropenem
 27. Imipenem/Cilastatina
 28. Cefuroxima
 29. Ceftriaxone
@@ -943,13 +953,13 @@ preanalitici e gli strumenti)
 
 3. Dispositivi di protezione individuale e altri dispositivi
 1. Mascherine di protezione delle vie respiratorie
-2. Mascherine di protezione
 17
 
 818.101.24
 
 Lotta contro le malattie
 
+2. Mascherine di protezione
 3. Guanti monouso
 4. Camici protettivi
 5. Indumenti protettivi
