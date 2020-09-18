@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2020-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200912-fr-pdf-a.pdf"
+version: "2020-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200919-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
