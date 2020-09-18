@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2020-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200912-de-pdf-a.pdf"
+version: "2020-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20200919/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20200919-de-pdf-a.pdf"
 format: "pdf"
 ---
 
