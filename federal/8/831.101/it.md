@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS)"
 short: "OAVS"
 lang: "it"
-version: "2020-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20200616/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20200616-it-pdf-a.pdf"
+version: "2020-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20200921/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20200921-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione per la vecchiaia e per i superstiti
 831.101
 
 (OAVS)1
-del 31 ottobre 1947 (Stato 16 giugno 2020)
+del 31 ottobre 1947 (Stato 21 settembre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -1377,7 +1377,8 @@ Imputazione, dei contributi versati, al reddito di un’attività lucrativa
 
 1 Gli assicurati, considerati per un anno civile come persone senza attività lucrativa,
 
-possono chiedere che i contributi pagati per l’anno in questione sul reddito di un'attività lucrativa vengano imputati a quelli che pagano in qualità di persone senza
+possono chiedere che i contributi pagati per l’anno in questione sul reddito di
+un’attività lucrativa vengano imputati a quelli che pagano in qualità di persone senza
 attività lucrativa.128
 2 Gli assicurati, senza attività lucrativa, che chiedono l’imputazione, devono com-
 
@@ -1852,9 +1853,7 @@ obbligati a pagare i contributi, sui contributi da compensare, qualora i contrib
 dell’anno civile seguente l’anno di contribuzione, a partire dal 1° gennaio
 dopo tale termine.
 
-1bis Se è accordata una dilazione di pagamento ai sensi dell’articolo 34b in relazione
-diretta con la diffusione del coronavirus (COVID-19), non sono dovuti interessi di
-mora dalla data della dilazione.175
+1bis ...175
 1ter Per il periodo compreso tra il 21 marzo 2020 e il 30 giugno 2020 non sono dovuti
 
 interessi di mora.176
@@ -1878,6 +1877,14 @@ zione del conteggio completo e regolare da parte della cassa di compensazione, s
 accordati interessi compensativi se la restituzione non ha luogo entro 30 giorni.
 4 Gli interessi decorrono fino alla restituzione completa.
 
+Art. 42178
+
+Varie
+
+1 I contributi sono considerati pagati con la ricezione del pagamento da parte della
+
+cassa di compensazione.
+
 175
 
 Introdotto dal n. I 1 dell’O del 20 mar. 2020 sui provvedimenti riguardo al coronavirus
@@ -1887,20 +1894,15 @@ sociali, in vigore dal 21 mar. al 20 set. 2020 (RU 2020 875).
 177 Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O
 del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di
 detta mod. alla fine del presente testo.
+178 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
+(RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 
 28
 
 Assicurazione per la vecchiaia e per i superstiti. O
 
-Art. 42178
-
 831.101
 
-Varie
-
-1 I contributi sono considerati pagati con la ricezione del pagamento da parte della
-
-cassa di compensazione.
 2 Il tasso per gli interessi di mora e per gli interessi compensativi è del 5 per cento
 
 all’anno.
@@ -1935,23 +1937,19 @@ per orfani secondo l’articolo 49.
 
 della vedova o del vedovo, rinasce il primo giorno del mese successivo allo scioglimento del matrimonio, se quest’ultimo è dichiarato sciolto o nullo entro dieci anni
 dalla sua conclusione.
-178
+
 179
 180
 181
 182
-183
-184
 
-Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
-(RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
 Abrogato dal n. I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
 RS 210
 Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969
 (RU 1969 135).
-Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
+183 Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+184 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
 (RU 1996 668).
 
 29

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS)"
 short: "RAVS"
 lang: "fr"
-version: "2020-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20200616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20200616-fr-pdf-a.pdf"
+version: "2020-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20200921/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20200921-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.101
 
 (RAVS)1
-du 31 octobre 1947 (Etat le 16 juin 2020)
+du 31 octobre 1947 (Etat le 21 septembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -1892,8 +1892,7 @@ les acomptes versés étaient inférieurs d’au moins 25 % aux cotisations effe
 après la fin de l’année civile qui suit l’année de cotisation, dès le 1er janvier
 après la fin de l’année civile qui suit l’année de cotisation.
 
-1bis Si un sursis au paiement est accordé, en lien direct avec la propagation du coronavirus (COVID-19) et conformément à l’art. 34b, aucun intérêt moratoire ne sera
-dû, à compter de la date de l’octroi du sursis.176
+1bis ...176
 1ter Aucun
 
 intérêt moratoire ne sera dû pour la période du 21 mars 2020 au
@@ -1920,6 +1919,7 @@ les intérêts rémunératoires sont accordés dès réception par la caisse de 
 du décompte établi en bonne et due forme si les cotisations ne sont pas restituées
 dans les 30 jours.
 4 Les intérêts rémunératoires courent jusqu’à la restitution intégrale des cotisations.
+
 176
 
 Introduit par le ch. I 1 de l’O du 20 mars 2020 sur les mesures en lien avec le coronavirus
@@ -6493,18 +6493,6 @@ Entrée en vigueur et exécution
 
 ou confier à l’OFAS le soin de le faire.
 
-555
-
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
-(RO 1974 1594). Anciennement chap. IX.
-556 Anciennement art. 222.
-
-98
-
-Assurance-vieillesse et survivants. R
-
-831.101
-
 Disposition finale de la modification du 17 juin 1985557
 Dispositions finales de la modification du 13 septembre 1995558
 Dispositions finales de la modification du 29 novembre 1995559
@@ -6530,6 +6518,30 @@ minimum de la rente de vieillesse multiplié par 72, la nouvelle valeur correspo
 dixième révision de l’AVS, du revenu annuel moyen déterminant de personnes
 divorcées n’entraîne pas un revenu plus élevé, l’ancienne valeur sera maintenue.
 
+555
+556
+557
+558
+559
+560
+
+98
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 1974, en vigueur depuis le 1er janv. 1975
+(RO 1974 1594). Anciennement chap. IX.
+Anciennement art. 222.
+RO 1985 913. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 1995 4376. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+RO 1996 668
+Abrogée par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
 c. Age flexible de la retraite
 1 La nouvelle réglementation relative au supplément d’ajournement s’applique également à toutes les rentes ajournées qui n’ont pas encore été révoquées au moment
 de l’entrée en vigueur de la dixième révision de l’AVS.
@@ -6542,23 +6554,6 @@ décès de l’un des conjoints, l’augmentation est augmentée d’un tiers.
 
 tion lors de l’anticipation de la rente selon l’art. 56, al. 2, RAVS, s’élève à 3,4 % de
 la rente anticipée par année d’anticipation.
-
-557
-
-RO 1985 913. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-558 RO 1995 4376. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-559 RO 1996 668
-560 Abrogée par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-
-99
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 d. Versement de la rente par l’employeur
 1 La caisse de compensation communique à l’employeur les données nécessaires, si
 
@@ -6582,6 +6577,20 @@ rapport avec leur entreprise.
 suellement à leur disposition, sous forme d’une avance sans intérêt, les fonds nécessaires au versement des rentes et allocations pour impotents.
 
 Disposition finale de la modification du 16 septembre 1996562
+
+561
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3710).
+562 RO 1996 2758. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+99
+
+831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Dispositions finales de la modification du 27 avril 1998563
 1 Envers les organisations déjà subventionnées lors de l’entrée en vigueur des présentes modifications, les contrats de prestations au sens de l’art. 224, al. 1, doivent
 être conclus jusqu’à fin 1999 au plus tard.
@@ -6591,23 +6600,6 @@ Dispositions finales de la modification du 27 avril 1998563
 selon le droit jusqu’ici en vigueur.
 
 Disposition dérogatoire pour les années de cotisation 2000 et 2001564
-
-561
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3710).
-562 RO 1996 2758. Abrogées par le ch. IV 42 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-563 RO 1998 1499
-564 RO 1999 3044. Abrogée par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le
-temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
-
-100
-
-Assurance-vieillesse et survivants. R
-
-831.101
-
 Dispositions finales de la modification du 1er mars 2000565
 Dispositions finales de la modification du 17 octobre 2007566
 1 Les art. 8bis et 8ter s’appliquent aux prestations versées dès l’entrée en vigueur de la
@@ -6636,6 +6628,28 @@ le régime des prestations complémentaires au sens de la loi fédérale du
 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse,
 survivants et invalidité569;
 
+563
+564
+565
+566
+567
+568
+
+100
+
+RO 1998 1499
+RO 1999 3044. Abrogée par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le
+temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
+RO 2000 1441. Abrogées par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le
+temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
+RO 2007 5125
+RO 2007 5271
+RS 831.20
+
+Assurance-vieillesse et survivants. R
+
+831.101
+
 d.
 
 le régime des allocations pour perte de gain au sens de la loi du
@@ -6652,36 +6666,6 @@ utiliser le numéro d’assuré prévu par l’ancien droit jusqu’au 31 décem
 3 Jusqu’au 31 décembre 2008, la CdC attribue le numéro d’assuré prévu par l’ancien
 droit en plus du nouveau numéro d’assuré.
 
-565
-566
-567
-568
-569
-
-570
-571
-572
-
-RO 2000 1441. Abrogées par l’annexe ch. II 5 de l’O du 14 août 2013 sur le calcul dans le
-temps de l’impôt fédéral direct, avec effet au 1er janv. 2014 (RO 2013 2773).
-RO 2007 5125
-RO 2007 5271
-RS 831.20
-[RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699,
-
-1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9
-3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007 6055 art. 35]
-
-RS 834.1
-RS 836.1
-RS 837.0
-
-101
-
-831.101
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 Disposition finale de la modification du 7 novembre 2007573
 Les art. 222 à 225 ne s’appliquent qu’aux cours de formation et de formation continue ayant débuté après l’entrée en vigueur de la modification du 7 novembre 2007
 de la présente ordonnance.
@@ -6696,6 +6680,15 @@ au sens de l’art. 27 qui ne sont pas transmises via la plate-forme centrale in
 que la cotisation minimale de même que pour chaque assuré dont l’employeur n’est
 pas tenu de payer des cotisations, les indemnités suivantes prélevées sur le fonds de
 compensation de l’assurance-vieillesse et survivants:
+
+569
+
+570
+571
+572
+573
+574
+
 a.
 
 pour les communications transmises en 2011: 7 francs;
@@ -6712,20 +6705,32 @@ d.
 
 pour les communications transmises à partir de 2014: 3 francs.
 
+[RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699,
+1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9
+3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007 6055 art. 35]
+
+RS 834.1
+RS 836.1
+RS 837.0
+RO 2007 5823
+RO 2010 4573
+
+101
+
+831.101
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Disposition finale de la modification du 21 septembre 2012575
 Pour les obligations des employeurs en matière d’attestations de participation selon
 l’art. 143, al. 3, l’art. 18 (disposition transitoire) de l’ordonnance du 27 juin 2012 sur
 les participations de collaborateur576 est applicable par analogie.
 
-573
-574
 575
 576
 
 102
 
-RO 2007 5823
-RO 2010 4573
 RO 2012 6329
 RS 642.115.325.1
 
