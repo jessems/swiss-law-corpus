@@ -1,25 +1,25 @@
 ---
 jurisdiction: "FR"
 number: "420.81"
-title: "Statuten der Vereinigung des Kantonalen Berufsbildungszentrums"
+title: "Statuten der Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ)"
 lang: "fr"
-version: "2010-08-17"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.81/versions/5196/show_as_json"
+version: "2020-09-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.81/versions/6605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6580"
 format: "lexwork"
 ---
 
 420.81
 
-Statuts de l'Association du Centre professionnel cantonal
+Statuts de l'Association du Centre professionnel cantonal (ACPC)
 
-du 05.07.2010 (version entrée en vigueur le 17.08.2010)
+du 05.07.2010 (version entrée en vigueur le 22.09.2020)
 
 # 1 Nom et siège
 
 ###### Art. 1
 
-<sup>1</sup> Sous le nom d'«Association du Centre professionnel cantonal» (ci-après: l'Association), il est constitué une association au sens des articles 60 et suivants du code civil suisse.
+<sup>1</sup> Sous le nom d'«Association du Centre professionnel cantonal (ACPC)» (ci-après: l'Association), il est constitué une association au sens des articles 60 et suivants du code civil suisse.
 
 <sup>2</sup> L'Association a son siège à Fribourg.
 
@@ -37,60 +37,64 @@ du 05.07.2010 (version entrée en vigueur le 17.08.2010)
 
 <sup>1</sup> Les organes de l'Association sont:
 
-- a) l'assemblée générale;
+- a) l'assemblée des délégué‑e‑s;
 - b) le comité;
-- c) l'organe de contrôle.
+- c) l'organe de révision.
 
-# 4 L'assemblée générale
+# 4 L'assemblée des délégué‑e‑s
 
 ###### Art. 4
 
-<sup>1</sup> L'assemblée générale se compose des membres de l'Association, à savoir:
+<sup>1</sup> …
 
-- a) 4 personnes représentant l'Etat;
-- b) 3 personnes représentant la commune de Fribourg;
-- c) 2 personnes représentant la commune de Bulle;
-- d) 5 personnes représentant les autres communes, désignées par le comité de l'Association des communes fribourgeoises;
-- e) 3 personnes représentant les associations patronales;
-- f) 2 personnes représentant les associations de travailleurs.
+<sup>1a</sup> L'assemblée des délégué‑e‑s (ci-après: l'assemblée) se compose de vingt-six personnes élues par les représentants et représentantes de l'Etat ainsi que par les membres de l'Association des communes fribourgeoises, des associations patronales et des associations de travailleurs et travailleuses.
+
+<sup>1b</sup> Les délégué‑e‑s exercent le droit de vote au nom de leurs associations respectives. Les voix sont réparties de la manière suivante:
+
+- a) 6 voix pour l'Etat;
+- b) 12 voix pour l'Association des communes fribourgeoises;
+- c) 6 voix pour les associations patronales;
+- d) 2 voix pour les associations de travailleurs et travailleuses.
 
 <sup>2</sup> Elle est présidée d'office par le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice dont dépend la formation professionnelle ou, à défaut, par une personne représentant l'Etat.
 
-<sup>3</sup> Le secrétariat est assuré par le ou la chef-fe du Service de la formation professionnelle.
+<sup>3</sup> Le secrétariat est assuré par le ou la chef‑fe du Service de la formation professionnelle (ci-après: le Service).
 
 ###### Art. 5
 
-<sup>1</sup> L'assemblée générale a les attributions suivantes:
+<sup>1</sup> L'assemblée a les attributions suivantes:
 
 - a) déterminer les dépenses relatives à la construction, l'équipement, l'entretien et l'exploitation des locaux et installations destinés à la formation professionnelle;
 - b) approuver les comptes et le budget de l'Association;
 - c) décider la construction d'un bâtiment;
 - d) proposer au comité des améliorations aux bâtiments et aux installations destinés à la formation professionnelle.
 
-<sup>2</sup> Les décisions de l'assemblée générale sont prises à la majorité des membres présents. En cas d'égalité, la voix du président ou de la présidente est prépondérante.
+<sup>2</sup> Les décisions de l'assemblée sont prises à la majorité des voix représentées. En cas d'égalité, la voix du président ou de la présidente est prépondérante.
+
+<sup>3</sup> Le droit de vote par procuration donné par écrit à un ou une délégué‑e présent‑e est autorisé.
 
 ###### Art. 6
 
-<sup>1</sup> L'assemblée générale est convoquée, en principe, une fois par année.
+<sup>1</sup> L'assemblée est convoquée deux fois par année au moins.
 
-<sup>2</sup> Le comité ou cinq membres au moins de l'assemblée générale peuvent demander la convocation d'une assemblée extraordinaire.
+<sup>2</sup> Elle peut, en outre, se réunir en session extraordinaire chaque fois que nécessaire à la demande du comité ou d'un cinquième des voix.
 
 # 5 Le comité
 
 ###### Art. 7
 
-<sup>1</sup> Le comité se compose de:
+<sup>1</sup> Le comité se compose de onze membres répartis comme il suit:
 
-- a) 3 personnes représentant l'Etat, dont le président de l'assemblée générale;
-- b) 2 personnes représentant la commune de Fribourg;
-- c) 1 personne représentant la commune de Bulle;
-- d) 2 personnes représentant les autres communes;
+- a) 2 personnes représentant l'Etat, dont le président ou la présidente de l'assemblée;
+- b) …
+- c) …
+- d) 6 personnes représentant les communes;
 - e) 2 personnes représentant les associations professionnelles patronales;
-- f) 1 personne représentant les associations professionnelles de travailleurs.
+- f) 1 personne représentant les associations professionnelles de travailleurs et travailleuses.
 
-<sup>2</sup> Le secrétariat est assuré par le ou la chef-fe du Service de la formation professionnelle.
+<sup>2</sup> Le secrétariat est assuré par le ou la chef‑fe du Service.
 
-<sup>3</sup> Les membres du comité sont proposés par les collectivités ou les associations qu'ils représentent. Les personnes représentant les autres communes sont proposées par le comité de l'Association des communes fribourgeoises. L'assemblée générale ratifie ces propositions.
+<sup>3</sup> Les membres du comité sont proposés par les collectivités ou les associations qu'ils représentent. Les personnes représentant les communes sont proposées par le comité de l'Association des communes fribourgeoises. L'assemblée ratifie ces propositions.
 
 <sup>4</sup> La durée du mandat des membres du comité correspond à une période administrative.
 
@@ -100,9 +104,10 @@ du 05.07.2010 (version entrée en vigueur le 17.08.2010)
 
 - a) traiter les affaires courantes de l'Association;
 - b) décider les dépenses relatives à l'entretien courant des locaux et des installations destinés à la formation professionnelle;
-- c) prendre toutes les décisions qui ne sont pas placées dans la compétence de l'assemblée générale.
+- c) prendre toutes les décisions qui ne sont pas placées dans la compétence de l'assemblée;
+- d) créer les commissions ou groupes de travail nécessaires au bon fonctionnement de l'Association.
 
-<sup>2</sup> Le comité ne peut valablement délibérer que lorsque six membres au moins sont présents.
+<sup>2</sup> Le comité ne peut valablement délibérer que lorsque la majorité des membres au moins est présente.
 
 <sup>3</sup> Les décisions sont prises à la majorité des membres présents. En cas d'égalité, la voix du président ou de la présidente est prépondérante.
 
@@ -121,7 +126,11 @@ du 05.07.2010 (version entrée en vigueur le 17.08.2010)
 
 ###### Art. 10
 
-<sup>1</sup> Le contrôle est assumé par l'Inspection des finances de l'Etat, le Service des inspections financières et de la sécurité de la commune de Fribourg et une personne représentant l'Union interprofessionnelle patronale. L'Association des communes fribourgeoises désigne trois personnes qui fonctionnent pour assurer la suppléance.
+<sup>1</sup> Le contrôle est assumé par un organe de révision externe nommé par l'assemblée sur la proposition du comité.
+
+###### Art. 10a
+
+<sup>1</sup> La gestion des activités courantes de l'Association telles que le secrétariat, la comptabilité et la conciergerie est confiée au personnel de l'Association engagé par le Service.
 
 # 8 Dissolution
 
@@ -141,6 +150,8 @@ du 05.07.2010 (version entrée en vigueur le 17.08.2010)
 
 Les présents statuts ont été approuvés par le Conseil d'Etat le 17.08.2010.
 
+Les modifications du 17.06.2020 ont été approuvées par le Conseil d'Etat le 22.09.2020.
+
 2010_084
 
 # Tableau des modifications – Par date d'adoption
@@ -148,11 +159,67 @@ Les présents statuts ont été approuvés par le Conseil d'Etat le 17.08.2010.
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 05.07.2010 | Acte | acte de base | 17.08.2010 | 2010_084 |
+| 17.06.2020 | Titre de l'acte | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 1 al. 1 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 3 al. 1, a) | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 3 al. 1, c) | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Section 4 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 4 al. 1 | abrogé | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 4 al. 1a | introduit | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 4 al. 1b | introduit | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 4 al. 3 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 5 al. 1 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 5 al. 2 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 5 al. 3 | introduit | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 6 al. 1 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 6 al. 2 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 1 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 1, a) | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 1, b) | abrogé | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 1, c) | abrogé | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 1, d) | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 1, e) | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 1, f) | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 2 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 al. 3 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 8 al. 1, c) | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 8 al. 1, d) | introduit | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 8 al. 2 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 10 al. 1 | modifié | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 10a | introduit | 22.09.2020 | 2020_117 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.07.2010 | 17.08.2010 | 2010_084 |
+| Titre de l'acte | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 1 al. 1 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 3 al. 1, a) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 3 al. 1, c) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Section 4 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 al. 1 | abrogé | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 al. 1a | introduit | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 al. 1b | introduit | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 al. 3 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 5 al. 1 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 5 al. 2 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 5 al. 3 | introduit | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 6 al. 1 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 6 al. 2 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 1 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 1, a) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 1, b) | abrogé | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 1, c) | abrogé | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 1, d) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 1, e) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 1, f) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 2 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 al. 3 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 8 al. 1, c) | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 8 al. 1, d) | introduit | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 8 al. 2 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 10 al. 1 | modifié | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 10a | introduit | 17.06.2020 | 22.09.2020 | 2020_117 |
 
 [^1]: Acte classé sous 423.21 jusqu'au 31.12.2015.

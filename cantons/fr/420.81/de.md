@@ -1,25 +1,25 @@
 ---
 jurisdiction: "FR"
 number: "420.81"
-title: "Statuten der Vereinigung des Kantonalen Berufsbildungszentrums"
+title: "Statuten der Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ)"
 lang: "de"
-version: "2010-08-17"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.81/versions/5196/show_as_json"
+version: "2020-09-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.81/versions/6605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6580"
 format: "lexwork"
 ---
 
 420.81
 
-Statuten der Vereinigung des Kantonalen Berufsbildungszentrums
+Statuten der Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ)
 
-vom 05.07.2010 (Fassung in Kraft getreten am 17.08.2010)
+vom 05.07.2010 (Fassung in Kraft getreten am 22.09.2020)
 
 # 1 Name und Sitz
 
 ###### Art. 1
 
-<sup>1</sup> Unter dem Namen «Vereinigung des Kantonalen Berufsbildungszentrums» (die Vereinigung) ist ein Verein im Sinne der Artikel 60 und folgende des Schweizerischen Zivilgesetzbuchs gegründet worden.
+<sup>1</sup> Unter dem Namen «Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ)» (die Vereinigung) besteht ein Verein im Sinne der Artikel 60 und folgende des Schweizerischen Zivilgesetzbuchs.
 
 <sup>2</sup> Die Vereinigung hat ihren Sitz in Freiburg.
 
@@ -37,60 +37,64 @@ vom 05.07.2010 (Fassung in Kraft getreten am 17.08.2010)
 
 <sup>1</sup> Die Organe der Vereinigung sind:
 
-- a) die Generalversammlung;
+- a) die Delegiertenversammlung;
 - b) der Vorstand;
-- c) das Kontrollorgan.
+- c) die Revisionsstelle.
 
-# 4 Die Generalversammlung
+# 4 Die Delegiertenversammlung
 
 ###### Art. 4
 
-<sup>1</sup> Die Generalversammlung wird von den Mitgliedern der Vereinigung gebildet, das heisst von:
+<sup>1</sup> …
 
-- a) 4 Personen, die den Staat vertreten;
-- b) 3 Personen, die die Gemeinde Freiburg vertreten;
-- c) 2 Personen, die die Gemeinde Bulle vertreten;
-- d) 5 Personen, die die übrigen Gemeinden vertreten; sie werden vom Vorstand des Freiburger Gemeindeverbands bestimmt;
-- e) 3 Personen, die die Arbeitgeberverbände vertreten;
-- f) 2 Personen, die die Arbeitnehmerverbände vertreten.
+<sup>1a</sup> Die Delegiertenversammlung (die Versammlung) setzt sich aus 26 Delegierten zusammen, die von den Vertreterinnen und Vertretern des Staats sowie von den Mitgliedern des Freiburger Gemeindeverbands, der Arbeitgeberverbände und der Arbeitnehmerverbände gewählt werden.
+
+<sup>1b</sup> Die Delegierten üben ihr Stimmrecht im Namen ihrer jeweiligen Organisation aus. Die Stimmen werden wie folgt verteilt:
+
+- a) 6 Stimmen für den Staat;
+- b) 12 Stimmen für den Freiburger Gemeindeverband;
+- c) 6 Stimmen für die Arbeitgeberverbände;
+- d) 2 Stimmen für die Arbeitnehmerverbände.
 
 <sup>2</sup> Sie wird von Amtes wegen von der Staatsrätin oder vom Staatsrat geleitet, deren oder dessen Direktion für die Berufsbildung zuständig ist, oder gegebenenfalls von einer Person, die den Staat vertritt.
 
-<sup>3</sup> Das Sekretariat wird von der Vorsteherin oder vom Vorsteher des Amts für Berufsbildung geführt.
+<sup>3</sup> Das Sekretariat wird von der Vorsteherin oder vom Vorsteher des Amts für Berufsbildung (das Amt) geführt.
 
 ###### Art. 5
 
-<sup>1</sup> Die Generalversammlung hat folgende Aufgaben:
+<sup>1</sup> Die Versammlung hat folgende Aufgaben:
 
 - a) Festlegung der Ausgaben für den Bau, die Einrichtung, den Unterhalt und den Betrieb der für die Berufsbildung bestimmten Räumlichkeiten und Installationen;
 - b) Genehmigung der Rechnung und des Budgets der Vereinigung;
 - c) Entscheid über die Erstellung eines Gebäudes;
 - d) Vorschläge zuhanden des Vorstandes in Bezug auf Verbesserungen an Gebäuden und Einrichtungen, die für die Berufsbildung bestimmt sind.
 
-<sup>2</sup> Die Beschlüsse der Generalversammlung werden mit der Mehrheit der Stimmen der anwesenden Mitglieder gefasst. Bei Stimmengleichheit ist die Stimme der Präsidentin oder des Präsidenten ausschlaggebend.
+<sup>2</sup> Die Beschlüsse der Versammlung werden mit der Mehrheit der vertretenen Stimmen gefasst. Bei Stimmengleichheit fällt die Präsidentin oder der Präsident den Stichentscheid.
+
+<sup>3</sup> Das Stimmrecht kann mit schriftlicher Vollmacht einem anderen Mitglied der Versammlung übertragen werden.
 
 ###### Art. 6
 
-<sup>1</sup> Die Generalversammlung wird in der Regel einmal jährlich zu einer Sitzung einberufen.
+<sup>1</sup> Die Versammlung wird mindestens zweimal jährlich zu einer Sitzung einberufen.
 
-<sup>2</sup> Der Vorstand oder mindestens 5 Mitglieder der Generalversammlung können die Einberufung zu einer ausserordentlichen Sitzung verlangen.
+<sup>2</sup> Sie kann ausserdem so oft wie nötig auf Antrag des Vorstands oder eines Fünftels der Stimmen zu einer ausserordentlichen Sitzung einberufen werden.
 
 # 5 Der Vorstand
 
 ###### Art. 7
 
-<sup>1</sup> Der Vorstand setzt sich wie folgt zusammen:
+<sup>1</sup> Der Vorstand setzt sich wie folgt aus 11 Mitgliedern zusammen:
 
-- a) 3 Personen, die den Staat vertreten, darunter die Präsidentin oder der Präsident der Generalversammlung;
-- b) 2 Personen, die die Gemeinde Freiburg vertreten;
-- c) 1 Person, die die Gemeinde Bulle vertritt;
-- d) 2 Personen, die die übrigen Gemeinden vertreten;
-- e) 2 Personen, die die Arbeitgeberverbände vertreten;
-- f) 1 Person, die die Arbeitnehmerverbände vertritt.
+- a) 2 Personen, die den Staat vertreten, darunter die Präsidentin oder der Präsident der Versammlung;
+- b) …
+- c) …
+- d) 6 Personen, welche die Gemeinden vertreten;
+- e) 2 Personen, welche die Arbeitgeberverbände vertreten;
+- f) 1 Person, welche die Arbeitnehmerverbände vertritt.
 
-<sup>2</sup> Das Sekretariat wird von der Vorsteherin oder vom Vorsteher des Amts für Berufsbildung geführt.
+<sup>2</sup> Das Sekretariat wird von der Vorsteherin oder vom Vorsteher des Amts geführt.
 
-<sup>3</sup> Die Mitglieder des Vorstands werden von den Gemeinschaften oder den Verbänden, die sie vertreten, vorgeschlagen. Die Personen, die die übrigen Gemeinden vertreten, werden vom Vorstand des Freiburger Gemeindeverbands vorgeschlagen. Die Generalversammlung genehmigt diese Vorschläge.
+<sup>3</sup> Die Mitglieder des Vorstands werden von den Gemeinschaften oder den Verbänden, die sie vertreten, vorgeschlagen. Die Personen, welche die Gemeinden vertreten, werden vom Vorstand des Freiburger Gemeindeverbands vorgeschlagen. Die Versammlung bestätigt diese Vorschläge.
 
 <sup>4</sup> Die Mandatsdauer der Vorstandsmitglieder entspricht einer Verwaltungsperiode.
 
@@ -100,9 +104,10 @@ vom 05.07.2010 (Fassung in Kraft getreten am 17.08.2010)
 
 - a) Behandlung der laufenden Geschäfte der Vereinigung;
 - b) Entscheide über Ausgaben in Bezug auf den ordentlichen Unterhalt der für die Berufsbildung bestimmten Gebäude und Einrichtungen;
-- c) Fassung sämtlicher Beschlüsse, die nicht der Generalversammlung vorbehalten sind.
+- c) Fassung sämtlicher Beschlüsse, die nicht der Versammlung vorbehalten sind;
+- d) Einsetzen der Kommissionen oder Arbeitsgruppen, die für den einwandfreien Betrieb der Vereinigung erforderlich sind.
 
-<sup>2</sup> Zur gültigen Beschlussfassung bedarf es der Anwesenheit von mindestens 6 Mitgliedern des Vorstands.
+<sup>2</sup> Zur gültigen Beschlussfassung bedarf es der Anwesenheit der Mehrheit der Vorstandsmitglieder.
 
 <sup>3</sup> Die Beschlüsse werden mit der Mehrheit der anwesenden Mitglieder gefasst. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
 
@@ -121,7 +126,11 @@ vom 05.07.2010 (Fassung in Kraft getreten am 17.08.2010)
 
 ###### Art. 10
 
-<sup>1</sup> Die Kontrolle wird vom Finanzinspektorat des Kantons, vom Finanzdienst der Gemeinde Freiburg und von einer Person, die den Zwischenberuflichen Arbeitgeberverband vertritt, durchgeführt. Der Freiburger Gemeindeverband stellt 3 Personen, die als Ersatzleute amten.
+<sup>1</sup> Die Kontrolle wird von einer externen Revisionsstelle sichergestellt, die von der Versammlung auf Antrag des Vorstands ernannt wird.
+
+###### Art. 10a
+
+<sup>1</sup> Die laufenden Geschäfte der Vereinigung wie das Sekretariat, die Buchführung und die Hauswartung werden dem Personal der Vereinigung anvertraut, das vom Amt angestellt wird.
 
 # 8 Auflösung
 
@@ -141,6 +150,8 @@ vom 05.07.2010 (Fassung in Kraft getreten am 17.08.2010)
 
 Diese Statuten sind vom Staatsrat am 17.08.2010 genehmigt worden.
 
+Die Änderungen vom 17.06.2020 sind vom Staatsrat am 22.09.2020 genehmigt worden.
+
 2010_084
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -148,11 +159,67 @@ Diese Statuten sind vom Staatsrat am 17.08.2010 genehmigt worden.
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 05.07.2010 | Erlass | Grunderlass | 17.08.2010 | 2010_084 |
+| 17.06.2020 | Erlasstitel | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 1 Abs. 1 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 3 Abs. 1, a) | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 3 Abs. 1, c) | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Abschnitt 4 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 4 Abs. 1 | aufgehoben | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 4 Abs. 1a | eingefügt | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 4 Abs. 1b | eingefügt | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 4 Abs. 3 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 5 Abs. 1 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 5 Abs. 2 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 5 Abs. 3 | eingefügt | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 6 Abs. 1 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 6 Abs. 2 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 1 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 1, a) | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 1, b) | aufgehoben | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 1, c) | aufgehoben | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 1, d) | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 1, e) | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 1, f) | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 2 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 7 Abs. 3 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 8 Abs. 1, c) | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 8 Abs. 1, d) | eingefügt | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 8 Abs. 2 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 10 Abs. 1 | geändert | 22.09.2020 | 2020_117 |
+| 17.06.2020 | Art. 10a | eingefügt | 22.09.2020 | 2020_117 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.07.2010 | 17.08.2010 | 2010_084 |
+| Erlasstitel | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 1 Abs. 1 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 3 Abs. 1, a) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 3 Abs. 1, c) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Abschnitt 4 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 Abs. 1 | aufgehoben | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 Abs. 1a | eingefügt | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 Abs. 1b | eingefügt | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 4 Abs. 3 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 5 Abs. 1 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 5 Abs. 2 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 5 Abs. 3 | eingefügt | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 6 Abs. 1 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 6 Abs. 2 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 1 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 1, a) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 1, b) | aufgehoben | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 1, c) | aufgehoben | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 1, d) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 1, e) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 1, f) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 2 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 7 Abs. 3 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 8 Abs. 1, c) | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 8 Abs. 1, d) | eingefügt | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 8 Abs. 2 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 10 Abs. 1 | geändert | 17.06.2020 | 22.09.2020 | 2020_117 |
+| Art. 10a | eingefügt | 17.06.2020 | 22.09.2020 | 2020_117 |
 
 [^1]: Erlass bis 31.12.2015 unter 423.21 eingeordnet.
