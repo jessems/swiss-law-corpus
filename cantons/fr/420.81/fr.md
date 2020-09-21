@@ -1,17 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "420.81"
-title: "Statuten der Vereinigung des Kantonalen Berufsbildungszentrums"
+title: "Statuten der Vereinigung des Kantonalen Berufsbildungszentrums (VKBZ)"
 lang: "fr"
-version: "2010-08-17"
-source: "https://www.lexfind.ch/tolv/32043/fr"
+version: "2020-09-22"
+source: "https://www.lexfind.ch/tolv/191323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6580"
 format: "pdf"
 ---
 
 420.81
 Statuts de l'Association du Centre professionnel cantonal
-du 05.07.2010 (version entrée en vigueur le 17.08.2010)
+(ACPC)
+du 05.07.2010 (version entrée en vigueur le 22.09.2020)
 
 1
 
@@ -19,20 +20,17 @@ Nom et siège
 
 Art. 1
 1
-Sous le nom d'«Association du Centre professionnel cantonal» (ci-après:
-l'Association), il est constitué une association au sens des articles 60 et suivants du code civil suisse.
+Sous le nom d'«Association du Centre professionnel cantonal (ACPC)» (ciaprès: l'Association), il est constitué une association au sens des articles 60 et
+suivants du code civil suisse.
 2
 L'Association a son siège à Fribourg.
-2
-
-But
-
+2 But
 Art. 2
 1
-L'Association a pour but d'aider au développement de la formation professionnelle dans le canton de Fribourg, par la construction, l'entretien et l'ex ploitation des locaux et installations destinés à la formation professionnelle.
+L'Association a pour but d'aider au développement de la formation professionnelle dans le canton de Fribourg, par la construction, l'entretien et l'exploitation des locaux et installations destinés à la formation professionnelle.
 2
-Elle détermine en particulier les dépenses visées à l'article 66 al. 1 de la
-loi du 13 décembre 2007 sur la formation professionnelle (ci-après: LFP).
+Elle détermine en particulier les dépenses visées à l'article 66 al. 1 de la loi
+du 13 décembre 2007 sur la formation professionnelle (ci-après: LFP).
 3
 
 Organes de l'Association
@@ -40,141 +38,134 @@ Organes de l'Association
 Art. 3
 1
 Les organes de l'Association sont:
-a) l'assemblée générale;
+a) l'assemblée des délégué-e-s;
 b) le comité;
-c) l'organe de contrôle.
-4
-
-L'assemblée générale
-
+c) l'organe de révision.
+4 L'assemblée des délégué-e-s
 Art. 4
 1
-L'assemblée générale se compose des membres de l'Association, à savoir:
-a) 4 personnes représentant l'Etat;
-b) 3 personnes représentant la commune de Fribourg;
-c) 2 personnes représentant la commune de Bulle;
+…
+
 1
 
 Association du Centre professionnel cantonal – Statuts
 
 420.81
 
-d)
-
-5 personnes représentant les autres communes, désignées par le comité
-de l'Association des communes fribourgeoises;
-e) 3 personnes représentant les associations patronales;
-f)
-2 personnes représentant les associations de travailleurs.
+L'assemblée des délégué-e-s (ci-après: l'assemblée) se compose de vingtsix personnes élues par les représentants et représentantes de l'Etat ainsi que
+par les membres de l'Association des communes fribourgeoises, des associations patronales et des associations de travailleurs et travailleuses.
+1b
+Les délégué-e-s exercent le droit de vote au nom de leurs associations respectives. Les voix sont réparties de la manière suivante:
+a) 6 voix pour l'Etat;
+b) 12 voix pour l'Association des communes fribourgeoises;
+c) 6 voix pour les associations patronales;
+d) 2 voix pour les associations de travailleurs et travailleuses.
 2
 Elle est présidée d'office par le conseiller d'Etat-Directeur ou la conseillère
 d'Etat-Directrice dont dépend la formation professionnelle ou, à défaut, par
 une personne représentant l'Etat.
 3
-Le secrétariat est assuré par le ou la chef-fe du Service de la formation
-professionnelle.
+Le secrétariat est assuré par le ou la chef-fe du Service de la formation professionnelle (ci-après: le Service).
+1a
+
 Art. 5
 1
-L'assemblée générale a les attributions suivantes:
-a) déterminer les dépenses relatives à la construction, l'équipement, l'entretien et l'exploitation des locaux et installations destinés à la forma tion professionnelle;
+L'assemblée a les attributions suivantes:
+a) déterminer les dépenses relatives à la construction, l'équipement, l'entretien et l'exploitation des locaux et installations destinés à la formation
+professionnelle;
 b) approuver les comptes et le budget de l'Association;
 c) décider la construction d'un bâtiment;
-d) proposer au comité des améliorations aux bâtiments et aux installa tions destinés à la formation professionnelle.
+d) proposer au comité des améliorations aux bâtiments et aux installations
+destinés à la formation professionnelle.
 2
-Les décisions de l'assemblée générale sont prises à la majorité des
-membres présents. En cas d'égalité, la voix du président ou de la présidente
-est prépondérante.
+Les décisions de l'assemblée sont prises à la majorité des voix représentées.
+En cas d'égalité, la voix du président ou de la présidente est prépondérante.
+3
+Le droit de vote par procuration donné par écrit à un ou une délégué-e présent-e est autorisé.
 Art. 6
 1
-L'assemblée générale est convoquée, en principe, une fois par année.
+L'assemblée est convoquée deux fois par année au moins.
 2
-Le comité ou cinq membres au moins de l'assemblée générale peuvent demander la convocation d'une assemblée extraordinaire.
-5
+Elle peut, en outre, se réunir en session extraordinaire chaque fois que nécessaire à la demande du comité ou d'un cinquième des voix.
 
-Le comité
-
-Art. 7
-1
-Le comité se compose de:
-a) 3 personnes représentant l'Etat, dont le président de l'assemblée générale;
-b) 2 personnes représentant la commune de Fribourg;
-c) 1 personne représentant la commune de Bulle;
-d) 2 personnes représentant les autres communes;
 2
 
 Association du Centre professionnel cantonal – Statuts
 
 420.81
 
-e)
+5 Le comité
+Art. 7
+1
+Le comité se compose de onze membres répartis comme il suit:
+a) 2 personnes représentant l'Etat, dont le président ou la présidente de
+l'assemblée;
+b) …
+c) …
+d) 6 personnes représentant les communes;
+e) 2 personnes représentant les associations professionnelles patronales;
 f)
-
-2 personnes représentant les associations professionnelles patronales;
-1 personne représentant les associations professionnelles de travailleurs.
+1 personne représentant les associations professionnelles de travailleurs
+et travailleuses.
 2
-Le secrétariat est assuré par le ou la chef-fe du Service de la formation
-professionnelle.
+Le secrétariat est assuré par le ou la chef-fe du Service.
 3
-Les membres du comité sont proposés par les collectivités ou les associations qu'ils représentent. Les personnes représentant les autres communes
-sont proposées par le comité de l'Association des communes fribourgeoises.
-L'assemblée générale ratifie ces propositions.
+Les membres du comité sont proposés par les collectivités ou les associations qu'ils représentent. Les personnes représentant les communes sont proposées par le comité de l'Association des communes fribourgeoises. L'assemblée ratifie ces propositions.
 4
 La durée du mandat des membres du comité correspond à une période administrative.
 Art. 8
 1
 Le comité a les attributions suivantes:
 a) traiter les affaires courantes de l'Association;
-b) décider les dépenses relatives à l'entretien courant des locaux et des
-installations destinés à la formation professionnelle;
-c) prendre toutes les décisions qui ne sont pas placées dans la compétence de l'assemblée générale.
+b) décider les dépenses relatives à l'entretien courant des locaux et des installations destinés à la formation professionnelle;
+c) prendre toutes les décisions qui ne sont pas placées dans la compétence
+de l'assemblée;
+d) créer les commissions ou groupes de travail nécessaires au bon fonctionnement de l'Association.
 2
-Le comité ne peut valablement délibérer que lorsque six membres au
-moins sont présents.
+Le comité ne peut valablement délibérer que lorsque la majorité des
+membres au moins est présente.
 3
 Les décisions sont prises à la majorité des membres présents. En cas d'égalité, la voix du président ou de la présidente est prépondérante.
+
+3
+
+Association du Centre professionnel cantonal – Statuts
+
 6
+
+420.81
 
 Ressources de l'Association
 
 Art. 9
 1
-Pour réaliser son but, selon l'article 2 des présents statuts, l'Association
-peut, outre la répartition fixée par l'article 66 LFP:
+Pour réaliser son but, selon l'article 2 des présents statuts, l'Association peut,
+outre la répartition fixée par l'article 66 LFP:
 a) procéder à des emprunts;
 b) demander des garanties à l'Etat et aux communes de domicile des
 écoles professionnelles;
 c) demander des contributions à fonds perdu à la Fondation constituée en
 vue de promouvoir la formation professionnelle (art. 69 al. 1 LFP);
 d) solliciter d'autres contributions.
-
-3
-
-Association du Centre professionnel cantonal – Statuts
-
 7
-
-420.81
 
 Contrôle
 
 Art. 10
 1
-Le contrôle est assumé par l'Inspection des finances de l'Etat, le Service
-des inspections financières et de la sécurité de la commune de Fribourg et
-une personne représentant l'Union interprofessionnelle patronale. L'Association des communes fribourgeoises désigne trois personnes qui fonctionnent
-pour assurer la suppléance.
+Le contrôle est assumé par un organe de révision externe nommé par l'assemblée sur la proposition du comité.
+Art. 10a
+1
+La gestion des activités courantes de l'Association telles que le secrétariat,
+la comptabilité et la conciergerie est confiée au personnel de l'Association engagé par le Service.
 8
 
 Dissolution
 
 Art. 11
 1
-L'Association ne peut être dissoute, à moins que la loi sur la formation
-professionnelle n'en dispose autrement.
-9
-
-Entrée en vigueur
-
+L'Association ne peut être dissoute, à moins que la loi sur la formation professionnelle n'en dispose autrement.
+9 Entrée en vigueur
 Art. 12
 1
 Les présents statuts entrent en vigueur dès leur adoption par l'assemblée
@@ -183,57 +174,361 @@ Conseil d'Etat.
 2
 Ils remplacent et abrogent les statuts du 5 juillet 2004 (RSF 423.21).
 
+4
+
+Association du Centre professionnel cantonal – Statuts
+
+420.81
+
 Approbation 1)
 Les présents statuts ont été approuvés par le Conseil d'Etat le 17.08.2010.
+Les modifications du 17.06.2020 ont été approuvées par le Conseil d'Etat le
+22.09.2020.
 
 1)
 
 Acte classé sous 423.21 jusqu'au 31.12.2015.
 
-4
+5
 
 420.81
 
 Association du Centre professionnel cantonal – Statuts
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 05.07.2010
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
 
 Acte
+Titre de l'acte
+Art. 1 al. 1
+Art. 3 al. 1, a)
+Art. 3 al. 1, c)
+Section 4
+Art. 4 al. 1
+Art. 4 al. 1a
+Art. 4 al. 1b
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 7 al. 1, a)
+Art. 7 al. 1, b)
+Art. 7 al. 1, c)
+Art. 7 al. 1, d)
+Art. 7 al. 1, e)
+Art. 7 al. 1, f)
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 8 al. 1, c)
+Art. 8 al. 1, d)
+Art. 8 al. 2
+Art. 10 al. 1
+Art. 10a
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
 17.08.2010
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 17.08.2010
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 
 Source (ROF depuis 2002)
 
 2010_084
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Titre de l'acte
+Art. 1 al. 1
+Art. 3 al. 1, a)
+Art. 3 al. 1, c)
+Section 4
+Art. 4 al. 1
+Art. 4 al. 1a
+Art. 4 al. 1b
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
 
 Adoption
 05.07.2010
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
 
-5
+6
 
 2010_084
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+
+420.81
+
+Association du Centre professionnel cantonal – Statuts
+Elément touché
+Art. 5 al. 3
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7 al. 1
+Art. 7 al. 1, a)
+Art. 7 al. 1, b)
+Art. 7 al. 1, c)
+Art. 7 al. 1, d)
+Art. 7 al. 1, e)
+Art. 7 al. 1, f)
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 8 al. 1, c)
+Art. 8 al. 1, d)
+Art. 8 al. 2
+Art. 10 al. 1
+Art. 10a
+
+Type de
+modification
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+
+Adoption
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+
+7
+
+Entrée en
+vigueur
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+Source (ROF depuis 2002)
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
+2020_117
