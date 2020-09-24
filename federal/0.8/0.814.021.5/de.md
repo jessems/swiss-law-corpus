@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2020-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200723-de-pdf-a.pdf"
+version: "2020-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20200925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2018-820-20200925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Angenommen in Kigali am 15. Oktober 2016 an der 28. Tagung der Vertragsparteien
 Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 23. Juli 2020)
+(Stand am 25. September 2020)
 
 Übersetzung
 Art. 1
@@ -188,6 +188,7 @@ der Anlage F, die von Anlagen erzeugt werden, die Stoffe der Gruppe I der Anlage
 C oder Stoffe der Anlage F herstellen, ausschliesslich durch von den Vertragsparteien genehmigte Technologien vernichtet werden.»
 Art. 3
 Der Einleitungssatz des Artikels 3 des Protokolls erhält folgenden Wortlaut:
+
 3
 
 0.814.021.5
@@ -224,7 +225,10 @@ und E» jeweils durch die Wörter «Anlagen A, B, C, E und F» ersetzt.
 Art. 4 Abs. 8
 In Artikel 4 Absatz 8 des Protokolls werden die Wörter «Artikel 2A bis 2I» durch
 die Wörter «Artikel 2A bis 2J» ersetzt.
-
+Art. 4B
+Nach Artikel 4B Absatz 2 des Protokolls wird folgender Absatz eingefügt:
+«2bis. Jede Vertragspartei richtet bis zum 1. Januar 2019 oder innerhalb von drei
+Monaten ab dem Zeitpunkt, zu dem dieser Absatz für sie in Kraft tritt, je nachdem,
 4
 
 Stoffe, die zu einem Abbau der Ozonschicht führen.
@@ -232,10 +236,6 @@ Stoffe, die zu einem Abbau der Ozonschicht führen.
 
 0.814.021.5
 
-Art. 4B
-Nach Artikel 4B Absatz 2 des Protokolls wird folgender Absatz eingefügt:
-«2bis. Jede Vertragspartei richtet bis zum 1. Januar 2019 oder innerhalb von drei
-Monaten ab dem Zeitpunkt, zu dem dieser Absatz für sie in Kraft tritt, je nachdem,
 welcher Zeitpunkt der spätere ist, ein System zur Lizenzerteilung für die Einfuhr und
 Ausfuhr von neuen, gebrauchten, wiederverwerteten und zurückgewonnenen geregelten Stoffen in Anlage F ein und setzt es um. Jede der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien, die sich nicht in der Lage sieht, ein solches System bis
 zum 1. Januar 2019 einzurichten und umzusetzen, kann solche Massnahmen bis zum
@@ -271,18 +271,17 @@ iii) 2037 bis 2041: 80 Prozent,
 iv) 2042 bis 2046: 70 Prozent,
 iv) 2047 und danach: 15 Prozent;
 
-5
-
-0.814.021.5
-
-Schutz des ökologischen Gleichgewichts
-
 c)
 
 Zur Berechnung ihres Basisverbrauchs nach Artikel 2J ist jede in Absatz 1
 bezeichnete Vertragspartei berechtigt, den Durchschnittswert des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe der Anlage F für die
 Jahre 2020, 2021 und 2022 zuzüglich 65 Prozent ihres Basisverbrauchs der
 geregelten Stoffe der Gruppe I der Anlage C gemäss Absatz 8ter zu verwenden;
+5
+
+0.814.021.5
+
+Schutz des ökologischen Gleichgewichts
 
 d)
 
@@ -320,7 +319,11 @@ In Artikel 7 Absatz 2 des Protokolls wird nach der Zeile «– in Anlage E für 
 1991» ein Komma und danach die folgende Zeile eingefügt:
 «– in Anlage F für die Jahre 2011 bis 2013, wobei die in Artikel 5 Absatz 1 bezeichneten Vertragsparteien diese Daten für die Jahre 2020 bis 2022 übermitteln, die in Artikel 5 Absatz 1 bezeichneten Vertragsparteien, für die Artikel 5 Absatz 8quater Buchstaben d und f gelten, jedoch für die Jahre 2024
 bis 2026,»
-
+In Artikel 7 Absatz 2 des Protokolls werden die Wörter «C beziehungsweise E»
+durch die Wörter «C, E beziehungsweise F» ersetzt.
+In Artikel 7 Absatz 3 des Protokolls werden die Wörter «C und E» durch die Wörter
+«C, E und F» und die Wörter «C beziehungsweise E» durch die Wörter «C, E beziehungsweise F» ersetzt.
+Nach Artikel 7 Absatz 3bis des Protokolls wird folgender Absatz eingefügt:
 6
 
 0.814.021.5
@@ -328,11 +331,6 @@ bis 2026,»
 Stoffe, die zu einem Abbau der Ozonschicht führen.
 Änd. des Montrealer Prot.
 
-In Artikel 7 Absatz 2 des Protokolls werden die Wörter «C beziehungsweise E»
-durch die Wörter «C, E beziehungsweise F» ersetzt.
-In Artikel 7 Absatz 3 des Protokolls werden die Wörter «C und E» durch die Wörter
-«C, E und F» und die Wörter «C beziehungsweise E» durch die Wörter «C, E beziehungsweise F» ersetzt.
-Nach Artikel 7 Absatz 3bis des Protokolls wird folgender Absatz eingefügt:
 «3ter. Jede Vertragspartei übermittelt dem Sekretariat statistische Daten über ihre
 jährlichen Emissionen der geregelten Stoffe der Gruppe II der Anlage F pro Anlage
 nach Artikel 3 Absatz 1 Buchstabe d.»
@@ -391,18 +389,114 @@ Zeitraum von
 10000
 7370
 
-7
-
-0.814.021.5
-
-Schutz des ökologischen Gleichgewichts
-
 Anlage C und Anlage F
 Die Tabelle für Gruppe I der Anlage C des Protokolls wird durch folgende Tabelle
 ersetzt:
 Gruppe
 
 Stoff
+
+Anzahl der Ozonabbaupotential*
+Isomere
+
+globales Treibhauspotential über einen
+Zeitraum von 100
+Jahren***
+
+Gruppe I
+
+7
+
+0.814.021.5
+
+Gruppe
+
+Schutz des ökologischen Gleichgewichts
+
+Stoff
+
+CHFCl2
+(HFCKW-21)**
+CHF2Cl
+(HFCKW-22)**
+CH2FCl
+(HFCKW-31)
+C2HFCl4
+(HFCKW-121)
+C2HF2Cl3
+(HFCKW-122)
+C2HF3Cl2
+(HFCKW-123)
+CHCl2CF3
+(HFCKW-123)**
+C2HF4Cl
+(HFCKW-124)
+CHFClCF3
+(HFCKW-124)**
+C2H2FCl3
+(HFCKW-131)
+C2H2F2Cl2
+(HFCKW-132)
+C2H2F3Cl
+(HFCKW-133)
+C2H3FCl2
+(HFCKW-141)
+CH3CFCl2
+(HFCKW-141b)**
+C2H3F2Cl
+(HFCKW-142)
+CH3CF2Cl
+(HFCKW-142b)**
+(HCFC-151)
+C2H4FCl
+C3HFCl6
+(HFCKW-221)
+C3HF2Cl5
+(HFCKW-222)
+(HFCKW-223)
+C3HF3Cl4
+C3HF4Cl3
+(HFCKW-224)
+C3HF5Cl2
+(HFCKW-225)
+CF3CF2CHCl2
+(HFCKW-225ca)**
+CF2ClCF2CHClF (HFCKW-225cb)**
+C3HF6Cl
+(HFCKW-226)
+C3H2FCl5
+(HFCKW-231)
+C3H2F2Cl4
+(HFCKW-232)
+C3H2F3Cl3
+(HFCKW-233)
+C3H2F4Cl2
+(HFCKW-234)
+C3H2F5Cl
+(HFCKW-235)
+C3H3FCl4
+(HFCKW-241)
+C3H3F2Cl3
+(HFCKW-242)
+C3H3F3Cl2
+(HFCKW-243)
+C3H3F4Cl
+(HFCKW-244)
+C3H4FCl3
+(HFCKW-251)
+C3H4F2Cl2
+(HFCKW-252)
+C3H4F3Cl
+(HFCKW-253)
+C3H5FCl2
+(HFCKW-261)
+(HFCKW-262)
+C3H5F2Cl
+C3H6FCl
+(HFCKW-271)
+*
+
+8
 
 Anzahl der Ozonabbaupotential*
 Isomere
@@ -449,87 +543,11 @@ Jahren***
 16
 12
 9
+9
+5
 
 151
 1810
-
-Gruppe I
-(HFCKW-21)**
-CHFCl2
-CHF2Cl
-(HFCKW-22)**
-CH2FCl
-(HFCKW-31)
-C2HFCl4
-(HFCKW-121)
-C2HF2Cl3
-(HFCKW-122)
-C2HF3Cl2
-(HFCKW-123)
-CHCl2CF3
-(HFCKW-123)**
-C2HF4Cl
-(HFCKW-124)
-(HFCKW-124)**
-CHFClCF3
-C2H2FCl3
-(HFCKW-131)
-C2H2F2Cl2
-(HFCKW-132)
-(HFCKW-133)
-C2H2F3Cl
-C2H3FCl2
-(HFCKW-141)
-CH3CFCl2
-(HFCKW-141b)**
-(HFCKW-142)
-C2H3F2Cl
-CH3CF2Cl
-(HFCKW-142b)**
-C2H4FCl
-(HCFC-151)
-C3HFCl6
-(HFCKW-221)
-C3HF2Cl5
-(HFCKW-222)
-C3HF3Cl4
-(HFCKW-223)
-C3HF4Cl3
-(HFCKW-224)
-C3HF5Cl2
-(HFCKW-225)
-CF3CF2CHCl2
-(HFCKW-225ca)**
-CF2ClCF2CHClF (HFCKW-225cb)**
-C3HF6Cl
-(HFCKW-226)
-C3H2FCl5
-(HFCKW-231)
-C3H2F2Cl4
-(HFCKW-232)
-C3H2F3Cl3
-(HFCKW-233)
-C3H2F4Cl2
-(HFCKW-234)
-C3H2F5Cl
-(HFCKW-235)
-C3H3FCl4
-(HFCKW-241)
-C3H3F2Cl3
-(HFCKW-242)
-C3H3F3Cl2
-(HFCKW-243)
-(HFCKW-244)
-C3H3F4Cl
-C3H4FCl3
-(HFCKW-251)
-C3H4F2Cl2
-(HFCKW-252)
-C3H4F3Cl
-(HFCKW-253)
-C3H5FCl2
-(HFCKW-261)
-8
 
 0,04
 0,055
@@ -569,6 +587,8 @@ C3H5FCl2
 0,005–0,04
 0,003–0,03
 0,002–0,02
+0,002–0,02
+0,001–0,03
 
 77
 609
@@ -579,6 +599,10 @@ C3H5FCl2
 122
 595
 
+Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
+Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
+Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von Labormessun-
+
 0.814.021.5
 
 Stoffe, die zu einem Abbau der Ozonschicht führen.
@@ -586,32 +610,16 @@ Stoffe, die zu einem Abbau der Ozonschicht führen.
 
 Gruppe
 
-Stoff
-
 Anzahl der Ozonabbaupotential*
 Isomere
 
-C3H5F2Cl
-C3H6FCl
-
-(HFCKW-262)
-(HFCKW-271)
-
-9
-5
+Stoff
 
 globales Treibhauspotential über einen
 Zeitraum von 100
 Jahren***
 
-0,002–0,02
-0,001–0,03
-
-*
-
-Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
-Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
-Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von Labormessungen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von Isomeren. Der
+gen ermittelt. Die als Bereich angegebenen Ozonabbaupotentiale beruhen auf Schätzungen und sind weniger genau. Der Bereich bezieht sich auf eine Gruppe von Isomeren. Der
 obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers mit dem höchsten
 Ozonabbaupotential, und der untere Wert ist eine Schätzung des Ozonabbaupotentials des
 Isomers mit dem geringsten Ozonabbaupotential.
@@ -686,19 +694,6 @@ HFKW-152a
 53
 124
 
-9
-
-0.814.021.5
-
-Schutz des ökologischen Gleichgewichts
-
-Gruppe
-
-Stoff
-
-globales Treibhauspotential über
-einen Zeitraum von 100 Jahren***
-
 HFKW-23
 
 14800
@@ -706,7 +701,13 @@ HFKW-23
 Gruppe II
 CHF3
 »
+
+9
+
+0.814.021.5
 Art. 2
+
+Schutz des ökologischen Gleichgewichts
 
 Verhältnis zur Änderung von 1999
 
@@ -737,6 +738,11 @@ Protokolls – Regelung des Handels mit Nichtvertragsparteien – treten am 1. J
 Wirtschaftsintegration hinterlegt worden sind, die Vertragsparteien des Montrealer
 Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, sind. Ist diese
 Bedingung bis zu dem genannten Tag nicht erfüllt, so tritt die Änderung am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem sie erfüllt worden ist.
+3. Für die Zwecke der Absätze 1 und 2 zählt eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu
+den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
+4. Nach Inkrafttreten dieser Änderung nach den Absätzen 1 und 2 tritt sie für jede
+andere Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der
+Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
 
 2
 3
@@ -751,14 +757,9 @@ SR 0.814.011
 Stoffe, die zu einem Abbau der Ozonschicht führen.
 Änd. des Montrealer Prot.
 
-0.814.021.5
-
-3. Für die Zwecke der Absätze 1 und 2 zählt eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu
-den von den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
-4. Nach Inkrafttreten dieser Änderung nach den Absätzen 1 und 2 tritt sie für jede
-andere Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der
-Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
 Art. 5
+
+0.814.021.5
 
 Vorläufige Anwendung
 
@@ -773,10 +774,11 @@ entsprechenden Berichtspflichten nach Artikel 7 vorläufig anwenden wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 23. Juli 20205
+Geltungsbereich am 25. September 20205
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
@@ -791,6 +793,7 @@ Barbados
 Belgien
 Benin
 Bhutan
+Botsuana
 Bulgarien
 Burkina Faso
 Chile
@@ -816,10 +819,8 @@ Irland
 Japan
 Jordanien
 Kanada
+Kirgisistan
 Kiribati
-Komoren
-Korea (Nord-)
-Kroatien
 
 18. Januar
 2019
@@ -841,6 +842,7 @@ Kroatien
 19. März
 2018
 27. September 2019
+19. September 2020
 1. Mai
 2018
 26. Juli
@@ -882,11 +884,9 @@ Kroatien
 16. Oktober
 2019
 3. November 2017
+8. September 2020
 26. Oktober
 2018
-16. November 2017
-21. September 2017
-6. Dezember 2018
 
 18. April
 2019
@@ -908,6 +908,7 @@ Kroatien
 1. Januar
 2019
 26. Dezember 2019
+18. Dezember 2020
 1. Januar
 2019
 1. Januar
@@ -955,12 +956,7 @@ Kroatien
 2020
 1. Januar
 2019
-1. Januar
-2019
-1. Januar
-2019
-1. Januar
-2019
+7. Dezember 2020
 1. Januar
 2019
 
@@ -968,7 +964,7 @@ Kroatien
 
 12
 
-AS 2018 5421, 2019 601 2255 2663, 2020 251 563 3491.
+AS 2018 5421, 2019 601 2255 2663, 2020 251 563 3491 3959.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -980,15 +976,20 @@ Stoffe, die zu einem Abbau der Ozonschicht führen.
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
+Komoren
+Korea (Nord-)
+Kroatien
 Kuba
 Laos
 Lesotho
 Lettland
 Libanon
 Liberia
+Liechtenstein
 Litauen
 Luxemburg
 Malawi
@@ -1023,12 +1024,10 @@ Schweden
 Schweiz
 Senegal
 Seychellen
-Sierra Leone
-Slowakei
-Slowenien
-Sri Lanka
-Südafrika
 
+16. November 2017
+21. September 2017
+6. Dezember 2018
 20. Juni
 2019
 16. November 2017
@@ -1040,6 +1039,7 @@ Südafrika
 2020
 12. Juli
 2020
+16. September 2020
 24. Juli
 2018
 16. November 2017
@@ -1097,14 +1097,13 @@ Südafrika
 2018
 20. August
 2019
-15. Juni
-2020
-16. November 2017
-7. Dezember 2018
-28. September 2018
-1. August
-2019
 
+1. Januar
+2019
+1. Januar
+2019
+1. Januar
+2019
 18. September 2019
 1. Januar
 2019
@@ -1116,6 +1115,7 @@ Südafrika
 2020
 10. Oktober
 2020
+15. Dezember 2020
 1. Januar
 2019
 1. Januar
@@ -1180,15 +1180,6 @@ Südafrika
 1. Januar
 2019
 18. November 2019
-13. September 2020
-1. Januar
-2019
-1. Januar
-2019
-1. Januar
-2019
-30. Oktober
-2019
 13
 
 0.814.021.5
@@ -1198,14 +1189,21 @@ Schutz des ökologischen Gleichgewichts
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
+Sierra Leone
+Slowakei
+Slowenien
+Sri Lanka
+Südafrika
 Togo
 Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
+Turkmenistan
 Tuvalu
 Uganda
 Ungarn
@@ -1216,6 +1214,13 @@ Gibraltar
 Vietnam
 Zypern
 
+15. Juni
+2020
+16. November 2017
+7. Dezember 2018
+28. September 2018
+1. August
+2019
 8. März
 2018
 17. September 2018
@@ -1223,6 +1228,8 @@ Zypern
 26. März
 2019
 27. September 2018
+31. August
+2020
 21. September 2017
 21. Juni
 2018
@@ -1237,6 +1244,15 @@ Zypern
 22. Juli
 2019
 
+13. September 2020
+1. Januar
+2019
+1. Januar
+2019
+1. Januar
+2019
+30. Oktober
+2019
 1. Januar
 2019
 1. Januar
@@ -1247,6 +1263,7 @@ Zypern
 2019
 1. Januar
 2019
+29. November 2020
 1. Januar
 2019
 1. Januar
