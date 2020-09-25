@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.19"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-08-22"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.19/versions/2134/show_as_json"
+version: "2020-09-26"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.19/versions/2138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32720"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über Massnahmen zur Bekämpfung der COVID-19-Epidemie
 
 (COVID-19-Verordnung Bekämpfungsmassnahmen)
 
-Vom 10. Juli 2020 (Stand 22. August 2020)
+Vom 10. Juli 2020 (Stand 26. September 2020)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG)[^1], Art. 8 der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung besondere Lage)[^2] und § 56 Abs. 1 des Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober 2008 (Gesundheitsgesetz, GesG)[^3],
+gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG)[^1], Art. 8 der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung besondere Lage)[^2], § 56 Abs. 1 des Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober 2008 (Gesundheitsgesetz, GesG)[^3] und § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)[^4], \*
 
 beschliesst:
 
@@ -65,6 +65,10 @@ beschliesst:
 
 <sup>2</sup> … \*
 
+<sup>3</sup> Über die Erteilung von Bewilligungen für Grossveranstaltungen im Sinne von Art. 6a Covid-19-Verordnung besondere Lage[^5] entscheidet die Sicherheitsdirektion. Sie kann die Bewilligungen bedingt oder mit Auflagen erteilen und in Wiedererwägung ziehen. Der Widerruf von Bewilligungen bleibt dem Regierungsrat vorbehalten. \*
+
+<sup>4</sup> Der Kantonsarzt veröffentlicht mindestens zweimal wöchentlich eine Einschätzung zur epidemiologischen Lage im Kanton sowie zu dessen Kapazitäten zur Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Art. 33 EpG. \*
+
 GS 2020/042
 
 # Änderungstabelle - Nach Beschluss
@@ -82,12 +86,16 @@ GS 2020/042
 | 18.08.2020 | 22.08.2020 | § 3a | eingefügt | GS 2020/048 |
 | 18.08.2020 | 22.08.2020 | § 4 Abs. 1 | geändert | GS 2020/048 |
 | 18.08.2020 | 22.08.2020 | § 4 Abs. 2 | aufgehoben | GS 2020/048 |
+| 22.09.2020 | 26.09.2020 | Ingress | geändert | GS 2020/053 |
+| 22.09.2020 | 26.09.2020 | § 4 Abs. 3 | eingefügt | GS 2020/053 |
+| 22.09.2020 | 26.09.2020 | § 4 Abs. 4 | eingefügt | GS 2020/053 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.07.2020 | 13.07.2020 | Erstfassung | GS 2020/042 |
+| Ingress | 22.09.2020 | 26.09.2020 | geändert | GS 2020/053 |
 | § 2 Abs. 1 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
 | § 2 Abs. 2 | 18.08.2020 | 22.08.2020 | aufgehoben | GS 2020/048 |
 | § 2 Abs. 3 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
@@ -98,7 +106,11 @@ GS 2020/042
 | § 3a | 18.08.2020 | 22.08.2020 | eingefügt | GS 2020/048 |
 | § 4 Abs. 1 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
 | § 4 Abs. 2 | 18.08.2020 | 22.08.2020 | aufgehoben | GS 2020/048 |
+| § 4 Abs. 3 | 22.09.2020 | 26.09.2020 | eingefügt | GS 2020/053 |
+| § 4 Abs. 4 | 22.09.2020 | 26.09.2020 | eingefügt | GS 2020/053 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: BGS 821.1
+[^4]: BGS 153.1
+[^5]: SR 818.101.26
