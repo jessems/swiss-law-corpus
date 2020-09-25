@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20200701-fr-pdf-a.pdf"
+version: "2020-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20200926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20200926-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transport de voyageurs
 745.1
 
 (LTV)
-du 20 mars 20091 (Etat le 1er juillet 2020)
+du 20 mars 20091 (Etat le 26 septembre 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87, 92, 95, al. 1, et 122 de la Constitution2,
@@ -196,6 +196,7 @@ d’autorisations
 1 L’entreprise requérante doit disposer des autorisations nécessaires pour emprunter
 les voies de communications et les stations. En ce qui concerne l’exploitation de
 trolleybus, l’entreprise doit notamment disposer d’une autorisation cantonale d’utiliser la voie publique pour des installations électriques.
+2 L’entreprise doit prouver:
 
 7
 8
@@ -210,8 +211,6 @@ FF 2011 857).
 745.1
 
 Transport de voyageurs
-
-2 L’entreprise doit prouver:
 
 a.
 
@@ -268,6 +267,7 @@ Art. 10
 Allègements pour raisons importantes
 
 Pour des raisons importantes, notamment en situation d’urgence, l’autorité compétente pour l’octroi de la concession ou de l’autorisation peut autoriser des allègements en dérogation aux dispositions de la loi, de la concession ou de l’autorisation.
+
 9
 
 10
@@ -888,27 +888,27 @@ commandées21
 
 1 Pour la prestation du transport régional de voyageurs qu’ils commandent conjointement, la Confédération et les cantons (commanditaires) indemnisent les entreprises
 pour les coûts non couverts selon les comptes planifiés.22
+1bis Pour l’année 2020, ils indemnisent en outre, dans la proportion des parts fixées
+conformément à l’art. 30, les entreprises pour les pertes qui subsistent après dissolution de la réserve spéciale visée à l’art. 36, al. 2. Les autres réserves des entreprises
+ne sont pas prises en considération. L’indemnisation a lieu sur la base des comptes
+de résultats par ligne des entreprises.23
 2 Le trafic local et les lignes sans fonction de desserte sont exclus des prestations
 
 fédérales.
+2bis Pour l’année 2020, en dérogation à l’al. 2, la Confédération verse des indemnités
+
+au titre du trafic local à hauteur du tiers des pertes financières dues au COVID-19.
+L’indemnisation a lieu sur la base des comptes de résultats par ligne des entreprises.24
 3 La Confédération prend intégralement en charge les coûts non couverts planifiés
 
 des prestations d’importance nationale qu’elle commande. Elle peut indemniser les
 coûts de prestations relatives à l’offre de transport lorsque celles-ci servent à toutes
-les entreprises ou sont à leur disposition.23
+les entreprises ou sont à leur disposition.25
 4 La
 
 Confédération, les cantons et les communes peuvent commander d’autres
 offres, des améliorations de l’offre ou des réductions de tarif. Ils supportent les coûts
 non couverts de ces offres, tels qu’ils résultent du compte planifié.
-
-5 ...24
-
-Art. 29
-
-Conditions
-
-1 La Confédération indemnise les entreprises répondant aux conditions suivantes:
 
 20
 
@@ -919,6 +919,82 @@ Conditions
 23
 
 24
+
+25
+
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
+des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
+FF 2011 857).
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
+des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
+FF 2011 857).
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
+des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
+FF 2011 857).
+Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
+durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
+(RO 2020 3825; FF 2020 6493).
+Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
+durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
+(RO 2020 3825;
+FF 2020 6493).
+Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation
+de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
+FF 2016 8399).
+
+13
+
+745.1
+
+Transport de voyageurs
+
+5 ...26
+
+Art. 28a27
+
+Offres touristiques
+
+1 Si un canton soutient des offres touristiques soumises à concession de transport de
+
+voyageurs ou à autorisation cantonale permettant d’exploiter des installations de
+transport à câbles, la Confédération peut participer au financement.
+2 Les aides financières de la Confédération présupposent que:
+
+a.
+
+les pertes financières dues au COVID-19 subies entre le 1er mars et le
+30 septembre 2020 dépassent le bénéfice net généré par l’entreprise au cours
+des exercices 2017 à 2019, déduction faite de toutes les réserves;
+
+b.
+
+l’entreprise ne verse pas de dividendes pour les exercices 2020 et 2021.
+
+3 L’aide financière fédérale s’élève à 80 % du soutien cantonal.
+
+Art. 28b28
+
+Chargement d’automobiles
+
+1 Afin de compenser les pertes financières dues au COVID-19 dans le domaine du
+
+chargement d’automobiles, la Confédération peut participer au financement de celuici pour les années 2020 et 2021.
+2 Les aides financières de la Confédération sont octroyées à fonds perdus.
+3 Elles sont octroyées à condition que l’entreprise ne verse aucun dividende pour les
+exercices 2020 et 2021.
+
+Art. 29
+
+Conditions
+
+1 La Confédération indemnise les entreprises répondant aux conditions suivantes:
+
+26
+27
+
+28
+
+14
 
 a.
 
@@ -941,31 +1017,24 @@ e.
 
 le conseil d’administration ou l’organe comparable ne comprend aucune personne qui participe directement au processus de commande ou est employée
 dans une unité administrative participant à ce processus.
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
-Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation
-de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
-FF 2016 8399).
+
 Abrogé par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
+durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
+(RO 2020 3825; FF 2020 6493).
+Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
+durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
+(RO 2020 3825; FF 2020 6493).
 
-13
+Transport de voyageurs. L
 
 745.1
-
-Transport de voyageurs
 
 2 La Confédération peut accorder des allègements aux entreprises à faible trafic et
 aux entreprises étrangères qui exploitent peu de lignes en Suisse.
 
-Art. 3025
+Art. 3029
 
 Répartition financière
 
@@ -986,13 +1055,13 @@ de la ligne exploitée sur leur territoire.
 5 Les cantons déterminent si les communes ou d’autres collectivités participent à
 
 l’indemnité.
-Art. 30a26
+Art. 30a30
 
 Crédit d’engagement
 
 L’Assemblée fédérale vote tous les quatre ans un crédit d’engagement destiné à
 indemniser les coûts non couverts des prestations de transport commandées.
-Art. 3127
+Art. 3131
 
 Aides financières
 
@@ -1009,13 +1078,11 @@ l’aménagement d’installations et d’équipements et octroyer des prêts sa
 matériel dans le domaine des transports, elle peut convertir les prêts remboursables
 en prêts conditionnellement remboursables ou suspendre leur remboursement.
 
-25
+29
 
-26
+30
 
-27
-
-14
+31
 
 Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
 des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
@@ -1027,15 +1094,17 @@ Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la
 des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
 FF 2011 857).
 
-Transport de voyageurs. L
+15
 
 745.1
+
+Transport de voyageurs
 
 4 Les prêts conditionnellement remboursables de la Confédération peuvent, sous
 
 réserve des décisions requises par le droit de la société anonyme, être convertis en
-capital propre, notamment afin de participer à un redressement nécessaire du bilan.28
-Art. 31a29
+capital propre, notamment afin de participer à un redressement nécessaire du bilan.32
+Art. 31a33
 
 Prestations de transport et procédure de commande
 
@@ -1050,7 +1119,7 @@ d’adjudication passée entre les commanditaires et l’entreprise.
 prestations de transport et de l’indemnisation, d’entente avec les cantons. En présence d’une convention d’adjudication, il peut définir une procédure de commande
 simplifiée. Il respecte l’autonomie des entreprises en matière de gestion.
 3 L’offre de transport et l’indemnité sont d’abord déterminées par la demande et par
-l’infrastructure disponible.30 Sont également pris en considération:
+l’infrastructure disponible.34 Sont également pris en considération:
 
 a.
 
@@ -1096,9 +1165,11 @@ un droit subjectif à l’indemnité envers chaque commanditaire.
 6 En cas de divergences entre les commanditaires et les entreprises lors de la négociation ou de l’exécution d’une convention de prestations, l’OFT fixe les prestations
 de transport et l’indemnité, compte tenu des principes figurant à l’al. 3.
 
-28
-29
-30
+32
+33
+34
+
+16
 
 Introduit par le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure
 ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
@@ -1108,18 +1179,16 @@ Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation 
 l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
 FF 2016 8399).
 
-15
+Transport de voyageurs. L
+
+Art. 31b35
 
 745.1
-
-Transport de voyageurs
-
-Art. 31b31
 
 Périodicité de la procédure de commande
 
 La procédure de commande a lieu tous les deux ans. L’OFT synchronise la procédure de commande avec la période horaire.
-Art. 31c32
+Art. 31c36
 
 Planification de la mise au concours
 
@@ -1139,8 +1208,8 @@ concours et à la coordination entre les cantons.
 n’est pas susceptible de recours.
 
 Section 6a
-Prestations de transport commandées: procédure de mise au concours33
-Art. 3234
+Prestations de transport commandées: procédure de mise au concours37
+Art. 3238
 
 Mise au concours
 
@@ -1150,12 +1219,10 @@ commanditaires mettent au concours les prestations relevant du transport
 régional de voyageurs par route commandées en commun.
 2 Une mise au concours n’a pas lieu dans les cas suivants:
 
-31
-32
-33
-34
-
-16
+35
+36
+37
+38
 
 a.
 
@@ -1188,9 +1255,11 @@ Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la
 des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
 FF 2011 857).
 
-Transport de voyageurs. L
+17
 
 745.1
+
+Transport de voyageurs
 
 f.
 
@@ -1211,7 +1280,7 @@ elles ont été intégrées à l’avance dans la planification de la mise au co
 commanditaires peuvent mettre au concours ensemble des prestations de
 transport même si elles ne sont commandées que par les cantons sans participation
 fédérale.
-Art. 32a35
+Art. 32a39
 
 Mise au concours de prestations de transport avec sections de ligne
 dans des pays voisins
@@ -1227,7 +1296,7 @@ passant des conventions avec les pays voisins.
 
 commander la prestations à l’entreprise qui a obtenu l’adjudication pour la section
 de ligne située dans le pays voisin lors de la procédure de mise au concours.
-Art. 32b36
+Art. 32b40
 
 Coordination avec la concession
 
@@ -1239,7 +1308,7 @@ font partie de la même décision.
 2 La durée de la concession correspond à la durée de validité de la prestation de
 
 transport prévue dans la mise au concours.
-Art. 32c37
+Art. 32c41
 
 Dispositions particulières applicables à la mise au concours de
 prestations de transport par route
@@ -1248,9 +1317,11 @@ prestations de transport par route
 
 commandée en commun est mise au concours lors de tout nouvel octroi d’une concession.
 
-35
-36
-37
+39
+40
+41
+
+18
 
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
@@ -1259,11 +1330,9 @@ de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 
-17
+Transport de voyageurs. L
 
 745.1
-
-Transport de voyageurs
 
 2 Pendant la durée de la concession, les commanditaires mettent au concours la
 
@@ -1288,7 +1357,7 @@ que la convention prévoit une mise au concours comme sanction.
 3 À l’occasion du renouvellement de la concession, les commanditaires mettent au
 concours la prestation de transport commandée, lorsque leur planification le prévoit.
 
-Art. 32d38
+Art. 32d42
 
 Principes de procédure
 
@@ -1326,7 +1395,7 @@ b.
 la mise en service se fait à la date prévue; si celle-ci est retardée en raison
 d’un recours, l’entreprise est libérée de son engagement.
 
-Art. 32e39
+Art. 32e43
 
 Qualification
 
@@ -1336,23 +1405,23 @@ commanditaires peuvent demander aux entreprises d’attester leur capacité
 financière, économique, technique et d’exploitation. Ils déterminent les critères
 pertinents.
 
-38
-39
-
-18
+42
+43
 
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 
-Transport de voyageurs. L
+19
 
 745.1
 
+Transport de voyageurs
+
 2 Ils indiquent lors de la mise au concours les critères de qualification et les documents qui doivent être fournis.
 
-Art. 32f40
+Art. 32f44
 
 Exclusion de la procédure de mise au concours
 
@@ -1383,7 +1452,7 @@ f.
 
 elle fait l’objet d’une procédure de faillite.
 
-Art. 32g41
+Art. 32g45
 
 Décision d’adjudication
 
@@ -1399,23 +1468,25 @@ et l’impact environnemental.
 3 La prestation de transport est adjugée pour la durée prévue dans la mise au con-
 
 cours.
-Art. 32h42
+Art. 32h46
 
 Révocation de la décision d’adjudication
 
 Les commanditaires peuvent révoquer la décision d’adjudication pour les mêmes
 motifs que ceux pour lesquels ils peuvent exclure une entreprise de la procédure de
 mise au concours.
-Art. 32i43
+Art. 32i47
 
 Décisions
 
 1 L’OFT arrête les décisions suivantes:
 
-40
-41
-42
-43
+44
+45
+46
+47
+
+20
 
 a.
 
@@ -1434,11 +1505,9 @@ de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 
-19
+Transport de voyageurs. L
 
 745.1
-
-Transport de voyageurs
 
 c.
 
@@ -1456,14 +1525,14 @@ l’art. 32, al. 2.
 2 Il peut notifier la décision visée à l’al. 1, let. b, avec la décision visée à l’al. 1, let. c
 
 ou d.
-Art. 32j44
+Art. 32j48
 
 Publication
 
 1 L’OFT publie les décisions visées à l’art. 32i, al. 1, let. a, c, d et e.
 2 Le Conseil fédéral règle les exceptions et désigne l’organe de publication.
 
-Art. 32k45
+Art. 32k49
 
 Convention d’adjudication
 
@@ -1475,7 +1544,7 @@ l’entreprise concluent une convention d’adjudication.
 2 La convention d’adjudication fixe essentiellement, sur la base de l’offre, la durée
 de validité, la prestation de transport, la qualité, les coûts, les recettes, les mécanismes d’adaptation et le contrôle.
 
-Art. 32l46
+Art. 32l50
 
 Changement d’entreprise adjudicataire
 
@@ -1491,11 +1560,9 @@ l’exigent.
 
 saires à la prestation de transport concernée aux employés de l’entreprise précédemment mandatée aux conditions en usage dans la branche.
 
-44
-45
-46
-
-20
+48
+49
+50
 
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
@@ -1504,14 +1571,16 @@ de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 
-Transport de voyageurs. L
+21
 
 745.1
 
+Transport de voyageurs
+
 Section 6b
 Prestations de transport commandées: dispositions spécifiques aux
-prestations qui ne sont pas mises au concours47
-Art. 3348
+prestations qui ne sont pas mises au concours51
+Art. 3352
 
 Convention d’objectifs
 
@@ -1529,7 +1598,7 @@ sont pas atteints.
 indices financiers.
 4 Elle est conclue pour une durée minimale de deux périodes horaire.
 
-Art. 33a49
+Art. 33a53
 
 Mesures de réalisation des objectifs et réduction de l’indemnité
 
@@ -1551,15 +1620,17 @@ d.
 
 ne pratique pas une gestion économique.
 
-Art. 3450
+Art. 3454
 
-47
+51
 
-48
+52
 
-49
+53
 
-50
+54
+
+22
 
 Introduite par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
 FF 2011 857).
@@ -1573,11 +1644,7 @@ de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I 9 de la LF 
 Abrogé par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 
-21
-
-745.1
-
-Transport de voyageurs
+Transport de voyageurs. L
 
 Section 7
 
@@ -1587,14 +1654,16 @@ Art. 35
 
 Principes
 
+745.1
+
 1 Après consultation du Département fédéral des finances et des cantons, le DETEC
 
 règle, par voie d’ordonnance, la présentation des comptes des entreprises concessionnaires au sens de l’art. 6 de la présente loi ou de l’art. 5 de la loi fédérale du
-20 décembre 1957 sur les chemins de fer51.
+20 décembre 1957 sur les chemins de fer55.
 2 Le DETEC peut édicter d’autres dispositions, notamment sur la comptabilisation,
 l’inscription au bilan et les amortissements, ainsi que sur les réserves, le compte de
 construction, la subdivision en secteurs, le compte de résultats par ligne et l’obligation de renseigner la Confédération et les cantons.
-3 Les dispositions du code des obligations52 sur la comptabilité commerciale sont en
+3 Les dispositions du code des obligations56 sur la comptabilité commerciale sont en
 outre applicables.
 
 Art. 36
@@ -1612,6 +1681,8 @@ les cantons dépassent les dépenses globales d’un secteur de transport béné
 d’indemnités, l’entreprise affecte au moins deux tiers de cet excédent à une réserve
 spéciale destinée à couvrir les futurs déficits des secteurs indemnisés. Si cette réserve spéciale atteint 25 % du chiffre d’affaires annuel des secteurs bénéficiant
 d’indemnités ou si elle atteint 12 millions de francs, le bénéfice est à la libre disposition de l’entreprise.
+2bis En dérogation à l’al. 2, l’excédent est attribué dans sa totalité à la réserve spéciale en 2020 et en 2021. Les entreprises qui reçoivent une indemnité supplémentaire pour l’année 2020 au titre de l’art. 28, al. 1bis et 2bis, ne peuvent pas distribuer
+de dividendes au titre des exercices 2020 et 2021.57
 3 Si
 
 l’entreprise cesse son activité dans les secteurs de transport bénéficiant
@@ -1622,39 +1693,42 @@ d’indemnités, elle doit dissoudre la réserve spéciale.
 nités dépasse les dépenses globales de ce secteur, l’entreprise peut disposer librement de l’excédent. Elle peut le provisionner en tout ou en partie pour couvrir de
 futurs déficits du même secteur. Si elle cesse son activité dans le secteur relevant de
 la concession, elle doit libérer la provision.
+
+55
+56
+57
+
+RS 742.101
+RS 220
+Introduit par le ch. I 4 de la LF du 25 sept. 2020 sur le soutient des transports publics
+durant la crise du COVID-19, en vigueur du 26 sept. 2020 au 31 déc. 2021
+(RO 2020 3825; FF 2020 6493).
+
+23
+
+745.1
 Art. 37
+
+Transport de voyageurs
 
 Vérification par l’autorité de surveillance
 
 1 Les comptes et bilans doivent être bouclés à la fin de l’exercice. Les entreprises qui
 
 sont au bénéfice de contributions ou de prêts des pouvoirs publics soumettent leurs
-
-51
-52
-
-22
-
-RS 742.101
-RS 220
-
-Transport de voyageurs. L
-
-745.1
-
-comptes annuels à l’OFT avec les justificatifs correspondants.53 L’OFT peut exiger
+comptes annuels à l’OFT avec les justificatifs correspondants.58 L’OFT peut exiger
 des documents supplémentaires.
 2 L’OFT vérifie périodiquement ou en fonction des besoins si les comptes sont
 
 conformes aux dispositions légales et aux conventions sur les contributions et les
-prêts des pouvoirs publics qui en découlent.54 Il précise l'étendue de ce contrôle.
+prêts des pouvoirs publics qui en découlent.59 Il précise l'étendue de ce contrôle.
 L’examen des comptes par l’autorité de surveillance sous l’angle du droit des subventions complète le contrôle du service de révision de l’entreprise.
 3 L’entreprise publie dans son rapport de gestion le résultat de l’examen des comptes
 sous l’angle du droit des subventions.
 4 L’OFT peut effectuer auprès de l’entreprise des contrôles plus approfondis que
 
 celui des comptes sous l’angle du droit des subventions. Si nécessaire, l’OFT est
-autorisé à examiner toute la gestion de l’entreprise.55
+autorisé à examiner toute la gestion de l’entreprise.60
 Art. 38
 
 Litiges
@@ -1669,7 +1743,7 @@ Art. 39
 
 Organe de révision
 
-Quelle que soit sa forme juridique, l’entreprise désigne un organe de révision conformément aux dispositions du code des obligations56 sur la révision dans les sociétés anonymes.
+Quelle que soit sa forme juridique, l’entreprise désigne un organe de révision conformément aux dispositions du code des obligations61 sur la révision dans les sociétés anonymes.
 
 Section 8
 Prestations particulières en faveur des administrations publiques
@@ -1680,13 +1754,13 @@ Principe
 Sauf dispositions contraires de la présente loi et sauf conventions contraires entre les
 intéressés, les prestations particulières des entreprises en faveur de la Confédération,
 des cantons, des communes et des autres collectivités de droit public, ainsi que de
-leurs établissements et services doivent être indemnisées selon les principes généralement admis dans le commerce.
+58
 
-53
+59
+60
+61
 
-54
-55
-56
+24
 
 Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 17 mars 2017 sur le programme
 de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205;
@@ -1696,12 +1770,11 @@ Erratum de la CdR de l’Ass. féd. du 31 août 2016, publié le 13 sept. 2016, 
 que le texte allemand (RO 2016 3169).
 RS 220
 
-23
+Transport de voyageurs. L
 
 745.1
 
-Transport de voyageurs
-
+leurs établissements et services doivent être indemnisées selon les principes généralement admis dans le commerce.
 Art. 41
 
 Transports effectués dans le cadre de la coopération nationale en
@@ -1764,6 +1837,11 @@ l’entreprise expéditrice;
 b.
 
 l’entreprise destinataire;
+25
+
+745.1
+
+Transport de voyageurs
 
 c.
 
@@ -1772,12 +1850,6 @@ l’entreprise qui exploite la ligne sur laquelle s’est produit le fait déter
 2 Dès que l’action a été intentée contre l’une de ces entreprises, elle ne peut plus
 
 l’être contre les autres.
-24
-
-Transport de voyageurs. L
-
-745.1
-
 3 Si une autre entreprise agit contre l’ayant droit, celui-ci peut, par voie de demande
 
 reconventionnelle ou d’exception, exercer également ses droits à l’égard de cette
@@ -1842,24 +1914,24 @@ Droit de gage
 
 L’entreprise a sur le bagage les droits d’un créancier gagiste pour la totalité des
 créances résultant du contrat de transport. Ces droits subsistent aussi longtemps que
-le bagage se trouve en la possession de l’entreprise ou d’un tiers auquel elle peut le
-réclamer.
+26
 
-25
+Transport de voyageurs. L
 
 745.1
 
-Section 10
+le bagage se trouve en la possession de l’entreprise ou d’un tiers auquel elle peut le
+réclamer.
 
-Transport de voyageurs
+Section 10
 
 Responsabilité extracontractuelle
 
 Art. 51
-1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer57
+1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer62
 
 s’appliquent à la responsabilité extracontractuelle des entreprises concessionnaires.
-2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière58 rela-
+2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière63 rela-
 
 tives à la responsabilité civile s’appliquent aux véhicules à moteur.
 
@@ -1873,12 +1945,12 @@ Autorité de surveillance
 
 Les transports publics sont soumis à la surveillance de l’OFT. Si les décisions et les
 instructions des organes ou des services des entreprises lèsent des intérêts fondamentaux du pays ou violent la présente loi, la concession, l’autorisation ou des conventions internationales, l’OFT peut les abroger ou en empêcher l’application.
-Art. 52a59
+Art. 52a64
 
 Information relative à la surveillance
 
 1 L’OFT informe le public de son activité de surveillance.
-2 La loi du 17 décembre 2004 sur la transparence60 ne s’applique pas aux rapports
+2 La loi du 17 décembre 2004 sur la transparence65 ne s’applique pas aux rapports
 concernant les audits, les contrôles d’exploitation et les inspections de l’OFT ni aux
 autres documents officiels qui contiennent des données personnelles concernant la
 sécurité technique ou d’exploitation.
@@ -1890,21 +1962,13 @@ Traitement des données par l’OFT
 1 Dans le cadre de ses activités de surveillance, l’OFT est habilité à collecter les
 
 données nécessaires auprès des entreprises et à les traiter. Les entreprises fournissent
-les données nécessaires à la statistique officielle des transports.61
-2 L’OFT peut collecter auprès des personnes concernées les données servant à
-l’établissement d’un permis et les traiter.62
-3 À des fins de planification des transports, l’OFT peut aussi exiger des entreprises
-
-qu’elles collectent et présentent des données relatives aux tronçons. Il peut publier
-57
-58
-59
-60
-61
+les données nécessaires à la statistique officielle des transports.66
 
 62
-
-26
+63
+64
+65
+66
 
 RS 742.101
 RS 741.01
@@ -1914,14 +1978,18 @@ RS 152.3
 Phrase introduite par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des
 chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
 FF 2011 857).
-Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
-des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
-FF 2011 857).
 
-Transport de voyageurs. L
+27
 
 745.1
 
+Transport de voyageurs
+
+2 L’OFT peut collecter auprès des personnes concernées les données servant à
+l’établissement d’un permis et les traiter.67
+3 À des fins de planification des transports, l’OFT peut aussi exiger des entreprises
+
+qu’elles collectent et présentent des données relatives aux tronçons. Il peut publier
 ces données, dans la mesure où cette publication est nécessaire pour atteindre les
 objectifs fixés et répond à un intérêt public majeur.
 4 Après avoir procédé à un examen fondé sur le principe de la proportionnalité,
@@ -1946,7 +2014,7 @@ Traitement des données par les concessionnaires
 
 1 Pour leurs activités relevant de la concession et de l’autorisation, les entreprises
 
-sont soumises aux art. 16 à 25bis LPD63.64 Si elles agissent selon le droit privé, elles
+sont soumises aux art. 16 à 25bis LPD68.69 Si elles agissent selon le droit privé, elles
 sont assujetties aux art. 12 à 15 LPD.
 2 Les entreprises peuvent traiter des données sensibles et des profils de la personna-
 
@@ -1969,6 +2037,26 @@ service de sécurité. Les entreprises répondent du respect de la législation 
 protection des données.
 3 Les signaux vidéo peuvent être enregistrés. En règle générale, ils doivent être
 analysés le jour ouvrable qui suit l’enregistrement.
+
+67
+
+68
+69
+
+28
+
+Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
+des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603;
+FF 2011 857).
+RS 235.1
+Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de
+l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
+FF 2016 8399).
+
+Transport de voyageurs. L
+
+745.1
+
 4 Après analyse, les signaux vidéo doivent être conservés dans un lieu protégé contre
 
 le vol. Ils doivent être protégés des abus et détruits au plus tard après 100 jours.
@@ -1976,21 +2064,6 @@ le vol. Ils doivent être protégés des abus et détruits au plus tard après 1
 
 pénale ou aux autorités devant lesquelles les entreprises portent plainte ou font
 valoir des droits.
-
-63
-64
-
-RS 235.1
-Nouvelle teneur selon le ch. I 9 de la LF du 28 sept. 2018 sur l’organisation de
-l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889;
-FF 2016 8399).
-
-27
-
-745.1
-
-Transport de voyageurs
-
 6 Le Conseil fédéral règle les modalités, notamment la manière dont les signaux
 vidéo doivent être conservés et protégés des abus.
 
@@ -2006,11 +2079,11 @@ Voies de droit
 juridiction civile.
 2 Les autres litiges sont soumis aux dispositions générales sur la procédure adminis-
 
-trative fédérale.65
+trative fédérale.70
 3 Lors de la procédure de recours contre une décision prise en vertu de l’art. 32i, le
 
-grief de l’inopportunité n’est pas recevable.66
-Art. 5767
+grief de l’inopportunité n’est pas recevable.71
+Art. 5772
 
 Contraventions
 
@@ -2035,11 +2108,9 @@ de la sanction visée au présent article.
 être autrement autorisé.
 4 Est puni, sur plainte, d’une amende quiconque, intentionnellement:
 
-65
-66
-67
-
-28
+70
+71
+72
 
 a.
 
@@ -2048,6 +2119,18 @@ pénètre dans un véhicule, en descend ou en ouvre une porte, alors que le véh
 b.
 
 jette un objet au-dehors d’un véhicule;
+
+RO 2010 3621
+Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
+de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
+1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+
+29
+
+745.1
+
+Transport de voyageurs
 
 c.
 
@@ -2061,13 +2144,6 @@ obstrue des chemins de sauvetage ou des voies de fuite;
 e.
 
 bloque une porte afin de retarder le départ;
-RO 2010 3621
-Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
-de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
-1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-
-Transport de voyageurs. L
 
 f.
 
@@ -2081,13 +2157,11 @@ h.
 
 mendie alors que les prescriptions d’utilisation l’interdisent.
 
-745.1
-
 5 Le
 
 Conseil fédéral peut déclarer punissables les infractions aux dispositions
 d’exécution ou aux prescriptions d’utilisation.
-Art. 5868
+Art. 5873
 
 Délits
 
@@ -2102,7 +2176,7 @@ Art. 59
 
 Poursuite d’office
 
-Les infractions prévues par le code pénal69 sont poursuivies d’office lorsqu’elles
+Les infractions prévues par le code pénal74 sont poursuivies d’office lorsqu’elles
 sont commises contre les personnes suivantes dans l’exercice de leurs fonctions:
 a.
 
@@ -2112,32 +2186,26 @@ b.
 
 les personnes qui exécutent une tâche à la place d’un employé visé à la let. a.
 
-Art. 6070
+Art. 6075
 
 Compétence
 
 1 La poursuite et le jugement des contraventions visées à l’art. 57, al. 1 et 2, relèvent
 
-de la compétence de l’OFT.71
+de la compétence de l’OFT.76
 2 La poursuite et le jugement des contraventions visées aux art. 57, al. 3 à 5, et des
-délits visés à l’art. 58 relèvent de la compétence des cantons.72
+délits visés à l’art. 58 relèvent de la compétence des cantons.77
 3 La procédure devant l’OFT est régie par la loi fédérale du 22 mars 1974 sur le droit
-pénal administratif73.
+pénal administratif78.
 
-Art. 61
-
-Mesures administratives
-
-1 L’OFT et l’autorité concédante peuvent retirer temporairement ou définitivement
-
-les autorisations, les permis et les certificats ou limiter l’étendue de leur validité
-lorsque:
-68
-69
-70
-71
-72
 73
+74
+75
+76
+77
+78
+
+30
 
 Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme
 des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
@@ -2150,12 +2218,18 @@ Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 RS 313.0
 
-29
+Transport de voyageurs. L
+
+Art. 61
 
 745.1
 
-Transport de voyageurs
+Mesures administratives
 
+1 L’OFT et l’autorité concédante peuvent retirer temporairement ou définitivement
+
+les autorisations, les permis et les certificats ou limiter l’étendue de leur validité
+lorsque:
 a.
 
 la présente loi ou ses dispositions d’exécution sont enfreintes;
@@ -2171,8 +2245,8 @@ légales de leur octroi ne sont plus remplies.
 bénéfice d’une concession ou d’une autorisation selon les art. 6 à 8 qui, dans
 l’exercice de leurs fonctions, ont donné lieu à plusieurs reprises à des plaintes fondées doivent être relevés de ces fonctions lorsque l’OFT le requiert.
 4 S’il y a lieu de suspecter une contravention visée à l’art. 57, al. 1 et 2, la course des
-véhicules concernés peut être subordonnée au dépôt du montant de l’amende présumée.74
-5 Les mesures prévues aux al. 1 à 4 peuvent être prises indépendamment de l’ouverture et de l’issue d’une procédure pénale.75
+véhicules concernés peut être subordonnée au dépôt du montant de l’amende présumée.79
+5 Les mesures prévues aux al. 1 à 4 peuvent être prises indépendamment de l’ouverture et de l’issue d’une procédure pénale.80
 
 Art. 62
 
@@ -2202,38 +2276,33 @@ des objets trouvés dans le périmètre de l’entreprise.
 entreprises à déroger temporairement aux dispositions relatives à l’exécution des
 transports.
 
-Art. 64
-
-Abrogation du droit en vigueur
-
-La loi du 18 juin 1993 sur le transport de voyageurs76 est abrogée.
-
-74
-75
-76
-
-30
+79
+80
 
 Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016
 (RO 2015 3205; FF 2013 6441).
-[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
-annexe ch. 2]
 
-Transport de voyageurs. L
-
-Art. 65
+31
 
 745.1
+Art. 64
+
+Transport de voyageurs
+
+Abrogation du droit en vigueur
+
+La loi du 18 juin 1993 sur le transport de voyageurs81 est abrogée.
+Art. 65
 
 Disposition transitoire
 
 Les membres de conseils d’administration ou d’organes comparables qui ne remplissent pas les conditions prévues à l’art. 29, al. 1, let. e, peuvent rester en fonction
 jusqu’à trois ans après l’entrée en vigueur de la présente loi, sans que l’entreprise
 perde son droit à l’indemnisation.
-Art. 6677
-Art. 6778
+Art. 6682
+Art. 6783
 
 Disposition transitoire relative à la modification du 17 mars 2017
 
@@ -2241,24 +2310,21 @@ Les concessions pour les installations à câbles qui ont été octroyées ou re
 avant la modification du 17 mars 2017 pour la durée maximale prévue selon l’ancien
 droit sont considérées comme octroyées ou renouvelées pour une durée de 40 ans.
 Date de l’entrée en vigueur: 1er janvier 2010
-Art. 29, al. 1, let. d: 1er janvier 201279
+Art. 29, al. 1, let. d: 1er janvier 201284
 
-77
+81
+82
 
-78
-79
+83
+84
 
+32
+
+[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
+annexe ch. 2]
 Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins
 de fer 2 (RO 2012 5619; FF 2011 857). Abrogé par le ch. I de la LF du 16 juin 2017, avec
 effet au 1er mars 2018 (RO 2018 869; FF 2016 8553).
 Introduit par le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation
 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
 ACF du 4 nov. 2009 (RO 2009 5597).
-
-31
-
-745.1
-
-32
-
-Transport de voyageurs
