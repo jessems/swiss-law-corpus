@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.19"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-08-22"
-source: "https://www.lexfind.ch/tolv/189934/de"
+version: "2020-09-26"
+source: "https://www.lexfind.ch/tolv/191223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32720"
 format: "pdf"
 ---
@@ -16,13 +16,15 @@ Kanton Zug
 Verordnung
 über Massnahmen zur Bekämpfung der COVID-19Epidemie
 (COVID-19-Verordnung Bekämpfungsmassnahmen)
-Vom 10. Juli 2020 (Stand 22. August 2020)
+Vom 10. Juli 2020 (Stand 26. September 2020)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer
 Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz,
 EpG)1), Art. 8 der Verordnung über Massnahmen in der besonderen Lage zur
-Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung besondere Lage)2) und § 56 Abs. 1 des Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober 2008 (Gesundheitsgesetz, GesG) 3),
+Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung besondere Lage)2), § 56 Abs. 1 des Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober 2008 (Gesundheitsgesetz, GesG) 3) und
+§ 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung vom
+29. Oktober 1998 (Organisationsgesetz, OG)4), *
 beschliesst:
 § 1
 Gegenstand
@@ -30,6 +32,21 @@ Gegenstand
 Diese Verordnung ordnet ergänzend zu den bundesrechtlichen Erlassen
 Massnahmen zur Bekämpfung der COVID-19-Epidemie an.
 
+1)
+2)
+3)
+4)
+
+SR 818.101
+SR 818.101.26
+BGS 821.1
+BGS 153.1
+
+GS 2020/042
+
+1
+
+821.19
 § 2
 
 Massnahmen betreffend öffentlich zugängliche Einrichtungen
@@ -40,21 +57,7 @@ die Konsumation nicht ausschliesslich sitzend an Tischen erfolgt, sowie in
 Diskotheken und Tanzlokalen dürfen gleichzeitig höchstens 100 Gäste anwesend sein. *
 2
 …*
-1)
-2)
-3)
-
-SR 818.101
-SR 818.101.26
-BGS 821.1
-
-GS 2020/042
-
-1
-
-821.19
 3
-
 Es sind die Kontaktdaten zu erfassen. Bei der Erhebung muss der Name
 anhand eines amtlichen Ausweises überprüft und die Telefonnummer auf
 geeignete Weise verifiziert werden. *
@@ -85,7 +88,11 @@ Davon ausgenommen sind:
 a) Kinder vor ihrem 12. Geburtstag;
 b) Personen, die aus besonderen Gründen, insbesondere medizinischen,
 keine Maske tragen können.
+2
+
+821.19
 3
+
 Masken müssen aus geeignetem Vlies- oder Textilmaterial bestehen und
 sowohl den Mund als auch die Nase bedecken.
 § 4
@@ -95,7 +102,20 @@ Der Regierungsrat legt die Zuständigkeiten der Kontrollorgane in einem
 Beschluss fest. *
 2
 …*
-2
+3
+Über die Erteilung von Bewilligungen für Grossveranstaltungen im Sinne
+von Art. 6a Covid-19-Verordnung besondere Lage 1) entscheidet die Sicherheitsdirektion. Sie kann die Bewilligungen bedingt oder mit Auflagen erteilen und in Wiedererwägung ziehen. Der Widerruf von Bewilligungen bleibt
+dem Regierungsrat vorbehalten. *
+4
+Der Kantonsarzt veröffentlicht mindestens zweimal wöchentlich eine
+Einschätzung zur epidemiologischen Lage im Kanton sowie zu dessen Kapazitäten zur Identifizierung und Benachrichtigung ansteckungsverdächtiger
+Personen nach Art. 33 EpG. *
+
+1)
+
+SR 818.101.26
+
+3
 
 821.19
 
@@ -112,6 +132,11 @@ Beschluss
 18.08.2020
 18.08.2020
 18.08.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+4
 
 Inkrafttreten
 13.07.2020
@@ -125,6 +150,9 @@ Inkrafttreten
 22.08.2020
 22.08.2020
 22.08.2020
+26.09.2020
+26.09.2020
+26.09.2020
 
 Element
 Erlass
@@ -138,6 +166,9 @@ Erlass
 § 3a
 § 4 Abs. 1
 § 4 Abs. 2
+Ingress
+§ 4 Abs. 3
+§ 4 Abs. 4
 
 Änderung
 Erstfassung
@@ -151,6 +182,9 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2020/042
@@ -164,14 +198,16 @@ GS 2020/048
 GS 2020/048
 GS 2020/048
 GS 2020/048
-
-3
+GS 2020/053
+GS 2020/053
+GS 2020/053
 
 821.19
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 § 2 Abs. 1
 § 2 Abs. 2
 § 2 Abs. 3
@@ -182,11 +218,12 @@ Erlass
 § 3a
 § 4 Abs. 1
 § 4 Abs. 2
-
-4
+§ 4 Abs. 3
+§ 4 Abs. 4
 
 Beschluss
 10.07.2020
+22.09.2020
 18.08.2020
 18.08.2020
 18.08.2020
@@ -197,9 +234,12 @@ Beschluss
 18.08.2020
 18.08.2020
 18.08.2020
+22.09.2020
+22.09.2020
 
 Inkrafttreten
 13.07.2020
+26.09.2020
 22.08.2020
 22.08.2020
 22.08.2020
@@ -210,9 +250,12 @@ Inkrafttreten
 22.08.2020
 22.08.2020
 22.08.2020
+26.09.2020
+26.09.2020
 
 Änderung
 Erstfassung
+geändert
 geändert
 aufgehoben
 geändert
@@ -223,9 +266,12 @@ geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2020/042
+GS 2020/053
 GS 2020/048
 GS 2020/048
 GS 2020/048
@@ -236,3 +282,7 @@ GS 2020/048
 GS 2020/048
 GS 2020/048
 GS 2020/048
+GS 2020/053
+GS 2020/053
+
+5
