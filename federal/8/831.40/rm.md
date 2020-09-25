@@ -4,8 +4,8 @@ sr: "831.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
 lang: "rm"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20200101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20200101-rm-pdf-a.pdf"
+version: "2020-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20200926/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20200926-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
