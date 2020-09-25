@@ -4,8 +4,8 @@ sr: "272.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/234"
 title: "Ordonnance du 16 avril 2020 instaurant des mesures en lien avec le coronavirus dans le domaine de la justice et du droit procédural (Ordonnance COVID-19 justice et droit procédural)"
 lang: "fr"
-version: "2020-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/234/20200420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-234-20200420-fr-pdf-a.pdf"
+version: "2020-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/234/20200926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-234-20200926-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ dans le domaine de la justice et du droit procédural
 272.81
 
 (Ordonnance COVID-19 justice et droit procédural)
-du 16 avril 2020 (Etat le 20 avril 2020)
+du 16 avril 2020 (Etat le 26 septembre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,
+vu l’art. 185, al. 3, de la Constitution1,2
 arrête:
 
 Section 1
@@ -38,38 +38,82 @@ Art. 2
 
 Recours à la vidéoconférence
 
-1 En dérogation à l’art. 54 du code de procédure civile (CPC)2, les audiences peu-
+1 En dérogation à l’art. 54 du code de procédure civile (CPC)3, les audiences peu-
 
-vent être tenues par vidéoconférence lorsque les parties y consentent ou que de
-justes motifs le commandent, notamment en cas d’urgence.
-2 En dérogation aux art. 171, 174, 176 et 187 CPC, l’audition de témoins et la pré-
+vent être tenues par vidéoconférence si l’une des conditions suivantes est remplie:
+a.
 
-sentation de rapports d’experts peuvent se faire par vidéoconférence.
-3 En dérogation à l’art. 54 CPC, le public peut être exclu des vidéoconférences à
+les parties y consentent;
 
-l’exception des journalistes accrédités. L’autorisation est accordée aux ayants droit
-sur demande.
-Art. 3
+b.
 
-Recours à la téléconférence ou à la vidéoconférence dans les
-procédures relevant du droit matrimonial
+une partie ou son représentant le demande et rend vraisemblable qu’il ou elle
+appartient à l’une des catégories de personnes vulnérables au coronavirus, à
+moins que de justes motifs ne s’opposent à la tenue de l’audience par vidéoconférence;
 
-En dérogation aux art. 273, 287, 297 et 298 CPC3, les auditions lors de procédures
-relevant du droit matrimonial peuvent être menées par téléconférence ou par vidéoRO 2020 1229
+c.
+
+un membre du tribunal appartient à l’une des catégories de personnes vulnérables au coronavirus, à moins que de justes motifs ne s’opposent à la tenue
+de l’audience par vidéoconférence;
+
+RO 2020 1229
 1
 RS 101
 2
+Depuis le 26 sept. 2020: vu l’art. 7 de la L COVID-19 du 25 sept. 2020 (RS 818.102).
+3
 RS 272
 
 1
 
 272.81
+d.
 
 Procédure civile
 
-conférence lorsque les parties y consentent, à moins que de justes motifs ne s’y
-opposent. En cas d’urgence, elles peuvent exceptionnellement être menées de la
-sorte sans le consentement des parties.
+il y a une urgence particulière.4
+
+2 En dérogation aux art. 171, 174, 176 et 187 CPC, l’audition de témoins et la présentation de rapports d’experts peuvent se faire par vidéoconférence si l’une des
+conditions suivantes est remplie:
+
+a.
+
+les parties y consentent;
+
+b.
+
+une partie, son représentant, le témoin ou l’expert le demande et rend vraisemblable qu’il ou elle appartient à l’une des catégories de personnes vulnérables au coronavirus, à moins que de justes motifs ne s’opposent à la tenue
+d’une vidéoconférence;
+
+c.
+
+un membre du tribunal appartient à l’une des catégories de personnes vulnérables au coronavirus, à moins que de justes motifs ne s’opposent à la tenue
+d’une vidéoconférence.5
+
+3 En dérogation à l’art. 54 CPC, le public peut être exclu des vidéoconférences à
+
+l’exception des journalistes accrédités. L’autorisation est accordée aux ayants droit
+sur demande.
+Art. 36
+
+Recours à la téléconférence ou à la vidéoconférence
+dans les procédures relevant du droit matrimonial
+
+En dérogation aux art. 273, 287 297 et 298 CPC7, les auditions lors de procédures
+relevant du droit matrimonial peuvent être menées par téléconférence ou par vidéoconférence si l’une des conditions suivantes est remplie et qu’aucun juste motif ne
+s’y oppose:
+a.
+
+les parties y consentent;
+
+b.
+
+une partie, son représentant, le témoin ou l’expert le demande et rend vraisemblable qu’il ou elle appartient à l’une des catégories de personnes vulnérables au coronavirus;
+
+c.
+
+un membre du tribunal appartient à l’une des catégories de personnes vulnérables au coronavirus.
+
 Art. 4
 
 Principes régissant le recours à la téléconférence ou à la
@@ -78,8 +122,27 @@ vidéoconférence
 En cas de recours à la téléconférence ou à la vidéoconférence, il faut veiller:
 a.
 
+4
+5
+6
+7
+
+2
+
 à ce que le son et le cas échéant l’image parviennent simultanément à tous
 les participants;
+
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur depuis le 26 sept. 2020
+(RO 2020 3821).
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur depuis le 26 sept. 2020
+(RO 2020 3821).
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur depuis le 26 sept. 2020
+(RO 2020 3821).
+RS 272
+
+O COVID-19 justice et droit procédural
+
+272.81
 
 b.
 
@@ -90,19 +153,13 @@ c.
 
 à ce que la protection et la sécurité des données soient garanties.
 
-Art. 5
-
-Renonciation aux débats
-
-En dérogation aux art. 228, 232, 233, 245 et 273 CPC4, le tribunal peut renoncer à
-tenir une audience et mener la procédure par écrit lorsque le recours à la téléconférence ou à la vidéoconférence n’est pas possible ou ne peut pas être exigé et qu’il y a
-urgence, à moins que de justes motifs ne s’y opposent.
+Art. 58
 Art. 6
 
 Mesures particulières applicables aux procédures visant
 la protection de l’enfant et de l’adulte
 
-En dérogation aux art. 314a, al. 1, 447 et 450e du code civil5, les auditions peuvent
+En dérogation aux art. 314a, al. 1, 447 et 450e du code civil9, les auditions peuvent
 être menées par un seul membre ou par une délégation de l’autorité de protection de
 l’enfant ou de l’adulte ou de l’instance judiciaire de recours et par téléconférence ou
 vidéoconférence conformément à l’art. 4. En cas d’audience, celle-ci peut également
@@ -110,7 +167,7 @@ vidéoconférence conformément à l’art. 4. En cas d’audience, celle-ci peu
 
 Section 3
 
-Procédure de poursuite
+Procédure de poursuite et de faillite10
 
 Art. 7
 
@@ -118,38 +175,19 @@ Notification sans reçu
 
 1 En dérogation aux art. 34, 64, al. 2, et 72, al. 2, de la loi fédérale du 11 avril 1889
 
-sur la poursuite pour dettes et la faillite (LP)6, les communications, les mesures et les
-décisions des autorités des poursuites et des faillites ainsi que les actes de poursuite
-peuvent être notifiés contre une preuve de notification qui n’implique pas la remise
-d’un reçu:
-
-3
-4
-5
-6
-
-2
-
-RS 272
-RS 272
-RS 210
-RS 281.1
-
-O COVID-19 justice et droit procédural
-
-272.81
-
+sur la poursuite pour dettes et la faillite (LP)11, les communications, les mesures et
+les décisions des autorités des poursuites et des faillites ainsi que les actes de poursuite peuvent être notifiés contre une preuve de notification qui n’implique pas la
+remise d’un reçu:
 a.
 
-lorsqu’une première tentative de notification par la voie ordinaire a échoué
-ou que dans un cas d’espèce elle serait d’emblée vouée à l’échec en raison
-de circonstances particulières, et
+lorsqu’une première tentative de notification par la voie ordinaire a échoué,
+et
 
 b.
 
 lorsque le destinataire a été informé de la notification par communication
-téléphonique au plus tard le jour précédant la notification ou qu’on peut supposer qu’il a été informé par écrit ou par courrier électronique au plus tard le
-jour précédant la notification.
+téléphonique, par courrier électronique ou par une communication sous une
+autre forme au plus tard le jour précédant la notification.12
 
 2 La
 
@@ -159,14 +197,35 @@ Art. 8
 
 Restitution
 
-En dérogation à l’art. 33, al. 4, LP7, l’office des poursuites ou l’office des faillites
+En dérogation à l’art. 33, al. 4, LP13, l’office des poursuites ou l’office des faillites
 compétent décide de la restitution d’un délai qui court depuis la notification visée à
 l’art. 7.
+8
+9
+10
+11
+12
+13
+
+Abrogé par le ch. I de l’O du 25 sept. 2020, avec effet au 26 sept. 2020 (RO 2020 3821).
+RS 210
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur depuis le 26 sept. 2020
+(RO 2020 3821).
+RS 281.1
+Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur depuis le 26 sept. 2020
+(RO 2020 3821).
+RS 281.1
+
+3
+
+272.81
 Art. 9
+
+Procédure civile
 
 Enchères sur des plateformes en ligne
 
-1 En dérogation aux art. 125 à 129 et 257 à 259 LP8, la réalisation de biens meubles
+1 En dérogation aux art. 125 à 129 et 257 à 259 LP14, la réalisation de biens meubles
 
 peut non seulement être faite aux enchères publiques ou par vente de gré à gré, mais
 également sur une plateforme de vente aux enchères en ligne accessible au public.
@@ -183,17 +242,15 @@ Entrée en vigueur et durée de validité
 Art. 10
 1 La présente ordonnance entre en vigueur le 20 avril 2020 à 0 h 00.
 2 Elle a effet jusqu’au 30 septembre 2020.
+3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décem-
 
-7
-8
+bre 2021.15
 
-RS 281.1
-RS 281.1
-
-3
-
-272.81
+14
+15
 
 4
 
-Procédure civile
+RS 281.1
+Introduit par le ch. I de l’O du 25 sept. 2020, en vigueur depuis le 26 sept. 2020
+(RO 2020 3821).
