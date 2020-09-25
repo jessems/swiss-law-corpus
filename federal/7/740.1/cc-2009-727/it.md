@@ -5,195 +5,112 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/727"
 title: "Legge federale del 19 dicembre 2008 concernente il trasferimento dalla strada alla ferrovia del traffico merci pesante attraverso le Alpi (Legge sul trasferimento del traffico merci, LTrasf)"
 short: "LTrasf"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-727-20100101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/727/20200926/it/xml/fedlex-data-admin-ch-eli-cc-2009-727-20200926-it-xml-1.xml"
+format: "akn"
 ---
 
 740.1
-Legge federale
-concernente il trasferimento dalla strada
-alla ferrovia del traffico merci pesante attraverso le Alpi
+
+Legge federale<br>concernente il trasferimento dalla strada <br>alla ferrovia del traffico merci pesante attraverso le Alpi
+
 (Legge sul trasferimento del traffico merci, LTrasf)
-del 19 dicembre 2008 (Stato 1° gennaio 2010)
+
+del 19 dicembre 2008 (Stato 26 settembre 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 84 della Costituzione federale1;
-in esecuzione dell’accordo del 21 giugno 19992 fra la Confederazione Svizzera e
-la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia;
-visto il messaggio del Consiglio federale dell’8 giugno 20073,
+
+visto l’articolo 84 della Costituzione federale[^1];<br>in esecuzione dell’accordo del 21 giugno 1999[^2] fra la Confederazione Svizzera e <br>la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia; <br>visto il messaggio del Consiglio federale dell’8 giugno 2007[^3],
+
 decreta:
-Art. 1
 
-Scopo
+###### Art. 1 Scopo
 
-1 Per proteggere la regione alpina, il traffico merci pesante attraverso le Alpi è
+<sup>1</sup> Per proteggere la regione alpina, il traffico merci pesante attraverso le Alpi è trasferito in modo sostenibile dalla strada alla ferrovia.
 
-trasferito in modo sostenibile dalla strada alla ferrovia.
-2 Il rapporto tra i diversi mezzi di trasporto del traffico merci pesante attraverso le
+<sup>2</sup> Il rapporto tra i diversi mezzi di trasporto del traffico merci pesante attraverso le Alpi deve essere equilibrato dal punto di vista ecologico e corrispondere alle esigenze dell’economia.
 
-Alpi deve essere equilibrato dal punto di vista ecologico e corrispondere alle esigenze dell’economia.
-Art. 2
+###### Art. 2 Campo di applicazione
 
-Campo di applicazione
+La presente legge si applica a tutti i mezzi di trasporto per quanto influiscano sul traffico merci pesante attraverso le Alpi.
 
-La presente legge si applica a tutti i mezzi di trasporto per quanto influiscano sul
-traffico merci pesante attraverso le Alpi.
-Art. 3
+###### Art. 3 Obiettivo del trasferimento
 
-Obiettivo del trasferimento
+<sup>1</sup> Per il traffico merci pesante attraverso le Alpi sulle strade di transito nella regione alpina (art. 2 della legge federale del 17 giugno 1994[^4] concernente il transito stradale nella regione alpina) l’obiettivo da raggiungere è di al massimo 650 000 viaggi annui.
 
-1 Per il traffico merci pesante attraverso le Alpi sulle strade di transito nella regione
+<sup>2</sup> L’obiettivo deve essere conseguito al più tardi due anni dopo l’avvio dell’esercizio della galleria di base del San Gottardo.
 
-alpina (art. 2 della LF del 17 giu. 19944 concernente il transito stradale nella regione
-alpina) l’obiettivo da raggiungere è di al massimo 650 000 viaggi annui.
-2 L’obiettivo deve essere conseguito al più tardi due anni dopo l’avvio dell’esercizio
+<sup>3</sup> L’obiettivo deve essere rispettato in maniera duratura e può essere superato soltanto in singoli anni caratterizzati da uno sviluppo dell’economia e del traffico particolarmente forte.
 
-della galleria di base del San Gottardo.
-3 L’obiettivo deve essere rispettato in maniera duratura e può essere superato sol-
+<sup>4</sup> A partire dal 2011 si applica l’obiettivo intermedio di al massimo 1 000 000 di viaggi annui.
 
-tanto in singoli anni caratterizzati da uno sviluppo dell’economia e del traffico
-particolarmente forte.
-4 A partire dal 2011 si applica l’obiettivo intermedio di al massimo 1 000 000 di
+###### Art. 4 Valutazione e gestione del processo di trasferimento
 
-viaggi annui.
-RU 2009 5949
-1
-RS 101
-2
-RS 0.740.72
-3
-FF 2007 3997
-4
-RS 725.14
+<sup>1</sup> Il Consiglio federale verifica periodicamente l’efficacia della legge e adotta tempestivamente tutte le misure di sua competenza necessarie all’adempimento dello scopo e al conseguimento dell’obiettivo del trasferimento.
 
-1
+<sup>2</sup> Presenta ogni due anni un rapporto all’Assemblea federale. Nel rapporto formula proposte in relazione a obiettivi intermedi e misure.
 
-740.1
-Art. 4
+<sup>3</sup> Le misure devono essere proporzionate, conformi al mercato sul lungo periodo e non discriminatorie.
 
-Trasporto combinato
+###### Art. 5 Aumento temporaneo della tassa complessiva di transito <br>per un viaggio attraverso le Alpi
 
-Valutazione e gestione del processo di trasferimento
+<sup>1</sup> Il Consiglio federale può, per un periodo di sei mesi, aumentare di al massimo il 12,5 per cento l’aliquota massima della tassa complessiva di transito dovuta dagli autoveicoli pesanti adibiti al trasporto di merci per un viaggio attraverso le Alpi qualora, malgrado i prezzi ferroviari competitivi praticati dalle imprese ferroviarie, il tasso medio di uso delle capacità relative all’offerta ferroviaria nel trasporto di merci attraverso le Alpi sia inferiore al 66 per cento per un periodo di dieci settimane.
 
-1 Il Consiglio federale verifica periodicamente l’efficacia della legge e adotta tempe-
+<sup>2</sup> Il Consiglio federale può prolungare una volta di sei mesi la durata di validità dell’aliquota massima.
 
-stivamente tutte le misure di sua competenza necessarie all’adempimento dello
-scopo e al conseguimento dell’obiettivo del trasferimento.
-2 Presenta ogni due anni un rapporto all’Assemblea federale. Nel rapporto formula
+<sup>3</sup>
 
-proposte in relazione a obiettivi intermedi e misure.
-3 Le misure devono essere proporzionate, conformi al mercato sul lungo periodo e
+Nei cinque anni successivi a un aumento dell’aliquota massima, il Consiglio federale può aumentarla solo una volta, al più presto:
 
-non discriminatorie.
-Art. 5
+- a. dodici mesi dopo la scadenza di una durata di validità di sei mesi;
+- b. 18 mesi dopo la scadenza di una durata di validità di dodici mesi.
 
-Aumento temporaneo della tassa complessiva di transito
-per un viaggio attraverso le Alpi
+###### Art. 6 Borsa dei transiti alpini
 
-1 Il Consiglio federale può, per un periodo di sei mesi, aumentare di al massimo il
+<sup>1</sup> Il Consiglio federale può concludere trattati internazionali concernenti una borsa dei transiti alpini coordinata con l’estero. Ai fini dell’attuazione sottopone all’Assemblea federale un disegno di legge con il relativo messaggio.
 
-12,5 per cento l’aliquota massima della tassa complessiva di transito dovuta dagli
-autoveicoli pesanti adibiti al trasporto di merci per un viaggio attraverso le Alpi
-qualora, malgrado i prezzi ferroviari competitivi praticati dalle imprese ferroviarie, il
-tasso medio di uso delle capacità relative all’offerta ferroviaria nel trasporto di merci
-attraverso le Alpi sia inferiore al 66 per cento per un periodo di dieci settimane.
-2 Il Consiglio federale può prolungare una volta di sei mesi la durata di validità
+<sup>2</sup> Tali trattati ed eventuali altri accordi devono essere idonei a conseguire lo scopo e l’obiettivo del trasferimento. Sono esclusi in particolare gli allentamenti del divieto di circolare la domenica e la notte e gli aumenti del peso massimo autorizzato dei veicoli a motore.
 
-dell’aliquota massima.
-3 Nei cinque anni successivi a un aumento dell’aliquota massima, il Consiglio fede-
+<sup>3</sup> Nella borsa dei transiti alpini sono venduti all’asta, in modo non discriminatorio e secondo i principi dell’economia di mercato, singoli diritti di transito attraverso le Alpi per autoveicoli pesanti adibiti al trasporto di merci (diritti di transito).
 
-rale può aumentarla solo una volta, al più presto:
-a.
+<sup>4</sup> Dopo l’istituzione della borsa dei transiti alpini possono attraversare le Alpi sulle strade di transito soltanto gli autoveicoli pesanti adibiti al trasporto di merci, immatricolati in Svizzera o all’estero, che dispongono del relativo diritto di transito.
 
-dodici mesi dopo la scadenza di una durata di validità di sei mesi;
+<sup>5</sup> Il Consiglio federale stabilisce il numero di diritti di transito per ogni singolo anno. A tale scopo si basa sull’obiettivo del trasferimento.
 
-b.
+<sup>6</sup> Il Consiglio federale stabilisce eccezioni in particolare nell’interesse del traffico merci pesante regionale attraverso le Alpi.
 
-18 mesi dopo la scadenza di una durata di validità di dodici mesi.
+###### Art. 7 Utilizzazione dei proventi netti della borsa dei transiti alpini
 
-Art. 6
+I proventi netti della borsa dei transiti alpini sono utilizzati in particolare per le misure destinate a conseguire l’obiettivo del trasferimento.
 
-Borsa dei transiti alpini
+###### Art. 8 Promovimento del trasporto di merci per ferrovia
 
-1 Il Consiglio federale può concludere trattati internazionali concernenti una borsa
+<sup>1</sup> Per il raggiungimento dell’obiettivo di trasferimento, la Confederazione può adottare misure di promovimento. In tale ambito è promosso in primo luogo il traffico combinato non accompagnato su lunghe distanze. Tali misure non possono avere effetti discriminatori nei confronti delle imprese di trasporto svizzere o estere nel traffico merci.
 
-dei transiti alpini coordinata con l’estero. Ai fini dell’attuazione sottopone
-all’Assemblea federale un disegno di legge con il relativo messaggio.
-2 Tali trattati ed eventuali altri accordi devono essere idonei a conseguire lo scopo e
+<sup>2</sup> L’importo dell’indennità media per invio trasportato deve ridursi di anno in anno. Questa disposizione non si applica agli anni 2020 e 2021.[^5]
 
-l’obiettivo del trasferimento. Sono esclusi in particolare gli allentamenti del divieto
-di circolare la domenica e la notte e gli aumenti del peso massimo autorizzato dei
-veicoli a motore.
-3 Nella borsa dei transiti alpini sono venduti all’asta, in modo non discriminatorio e
+<sup>3</sup> Il traffico combinato accompagnato (strada viaggiante) può essere promosso solo a titolo complementare rispetto al traffico combinato non accompagnato.
 
-secondo i principi dell’economia di mercato, singoli diritti di transito attraverso le
-Alpi per autoveicoli pesanti adibiti al trasporto di merci (diritti di transito).
-4 Dopo l’istituzione della borsa dei transiti alpini possono attraversare le Alpi sulle
-strade di transito soltanto gli autoveicoli pesanti adibiti al trasporto di merci, immatricolati in Svizzera o all’estero, che dispongono del relativo diritto di transito.
-5 Il Consiglio federale stabilisce il numero di diritti di transito per ogni singolo anno.
+###### Art. 9 Esecuzione
 
-A tale scopo si basa sull’obiettivo del trasferimento.
+Il Consiglio federale disciplina l’esecuzione della presente legge. Può delegare interamente o in parte l’esercizio della borsa dei transiti alpini ai Cantoni o a organizzazioni private.
 
-2
+###### Art. 10 Diritto previgente: abrogazione
 
-Legge sul trasferimento del traffico merci
+La legge dell’8 ottobre 1999[^6] sul trasferimento del traffico è abrogata.
 
-740.1
+###### Art. 11 Referendum ed entrata in vigore
 
-6 Il Consiglio federale stabilisce eccezioni in particolare nell’interesse del traffico
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-merci pesante regionale attraverso le Alpi.
-Art. 7
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Utilizzazione dei proventi netti della borsa dei transiti alpini
+Data dell’entrata in vigore: 1° gennaio 2010[^7]
 
-I proventi netti della borsa dei transiti alpini sono utilizzati in particolare per le
-misure destinate a conseguire l’obiettivo del trasferimento.
-Art. 8
-
-Promovimento del trasporto di merci per ferrovia
-
-1 Per il raggiungimento dell’obiettivo di trasferimento, la Confederazione può adot-
-
-tare misure di promovimento. In tale ambito è promosso in primo luogo il traffico
-combinato non accompagnato su lunghe distanze. Tali misure non possono avere
-effetti discriminatori nei confronti delle imprese di trasporto svizzere o estere nel
-traffico merci.
-2 L’importo dell’indennità media per invio trasportato deve ridursi di anno in anno.
-3 Il traffico combinato accompagnato (strada viaggiante) può essere promosso solo a
-
-titolo complementare rispetto al traffico combinato non accompagnato.
-Art. 9
-
-Esecuzione
-
-Il Consiglio federale disciplina l’esecuzione della presente legge. Può delegare
-interamente o in parte l’esercizio della borsa dei transiti alpini ai Cantoni o a organizzazioni private.
-Art. 10
-
-Diritto previgente: abrogazione
-
-La legge dell’8 ottobre 19995 sul trasferimento del traffico è abrogata.
-Art. 11
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 20106
-
-5
-6
-
-[RU 2000 2864]
-DCF del 4 nov. 2009 (RU 2009 5952).
-
-3
-
-740.1
-
-4
-
-Trasporto combinato
+[^1]: RS 101
+[^2]: RS 0.740.72
+[^3]: FF 2007 3997
+[^4]: RS 725.14
+[^5]: Per. introdotto dal n. I 1 della LF del 25 set. 2020 sul sostegno ai trasporti pubblici nella crisi della COVID-19, in vigore dal 26 set. 2020 al 31 dic. 2021 (RU 2020 3825; FF 2020 5907).
+[^6]: [RU 2000 2864]
+[^7]: DCF del 4 nov. 2009 (RU 2009 5952).
