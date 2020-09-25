@@ -4,8 +4,8 @@ sr: "951.261"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/194"
 title: "Ordinanza del 25 marzo 2020 concernente la concessione di crediti e fideiussioni solidali in seguito al coronavirus (Ordinanza sulle fideiussioni solidali COVID-19, OFis-COVID-19)"
 lang: "it"
-version: "2020-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200420-it-pdf-a.pdf"
+version: "2020-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/194/20200926/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-194-20200926-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Ordinanza
 concernente la concessione di crediti e fideiussioni solidali
 in seguito al coronavirus
-(Ordinanza sulle fideiussioni solidali COVID-19)
-del 25 marzo 2020 (Stato 20 aprile 2020)
+(Ordinanza sulle fideiussioni solidali COVID-19, OFis-COVID-19)1
+del 25 marzo 2020 (Stato 26 settembre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1,
+visto l’articolo 185 capoverso 3 della Costituzione federale2,
 ordina:
 
 Sezione 1: Scopo, delimitazione e volume totale delle fideiussioni
@@ -30,7 +30,7 @@ Scopo
 a.
 
 la concessione di fideiussioni solidali a complemento delle misure secondo
-la legge federale del 6 ottobre 20062 sugli aiuti finanziari alle organizzazioni
+la legge federale del 6 ottobre 20063 sugli aiuti finanziari alle organizzazioni
 che concedono fideiussioni alle piccole e medie imprese;
 
 b.
@@ -44,7 +44,7 @@ il rifinanziamento di determinati crediti da parte della Banca nazionale svizzer
 
 2 Le organizzazioni già riconosciute in virtù della legge federale sugli aiuti finanziari
 alle organizzazioni che concedono fideiussioni alle piccole e medie imprese e della
-relativa ordinanza del 12 giugno 20153 (organizzazioni che concedono fideiussioni)
+relativa ordinanza del 12 giugno 20154 (organizzazioni che concedono fideiussioni)
 possono concedere fideiussioni solidali per attenuare gli effetti economici della lotta
 contro la pandemia di COVID-19.
 
@@ -58,10 +58,13 @@ sui crediti stanziati dall’Assemblea federale.
 
 RU 2020 1077
 1
-RS 101
+Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 26 set. 2020
+(RU 2020 3799).
 2
-RS 951.25
+RS 101
 3
+RS 951.25
+4
 RS 951.251
 
 1
@@ -170,6 +173,12 @@ aggiunge un interesse annuo secondo l’articolo 13.
 
 in facsimile o mediante timbro.
 
+3
+
+951.261
+
+Istituti di credito
+
 Sezione 4: Disposizioni comuni
 Art. 5
 
@@ -177,12 +186,7 @@ Durata della fideiussione solidale
 
 La durata di una fideiussione solidale secondo la presente ordinanza è di cinque anni
 al massimo. È fatto salvo l’articolo 13 capoverso 2.
-3
-
-951.261
 Art. 6
-
-Istituti di credito
 
 Scopo della fideiussione solidale
 
@@ -241,15 +245,18 @@ anche di questa, la cifra d’affari del 2018.
 come cifra d’affari il triplo della massa salariale netta per un esercizio; ma almeno
 100 000 franchi e al massimo 500 000 franchi.
 
+4
+
+Ordinanza sulle fideiussioni solidali COVID-19
+
 Art. 8
+
+951.261
 
 Sostegno delle organizzazioni che concedono fideiussioni da parte
 della Confederazione
 
 Per permettere alle organizzazioni che concedono fideiussioni di concedere fideiussioni solidali secondo la presente ordinanza, la Confederazione si assume:
-
-4
-
 a.
 
 la copertura pari al 100 per cento delle perdite da fideiussioni in caso di fideiussioni solidali secondo gli articoli 3 e 4; e
@@ -258,11 +265,7 @@ b.
 
 la copertura delle spese d’amministrazione secondo l’articolo 9.
 
-Ordinanza sulle fideiussioni solidali COVID-19
-
 Art. 9
-
-951.261
 
 Copertura delle spese amministrative delle organizzazioni che
 concedono fideiussioni da parte della Confederazione
@@ -305,6 +308,13 @@ veritiere.
 3 Le organizzazioni che concedono fideiussioni esaminano le richieste di fideiussioni
 
 solidali in quanto a completezza e correttezza formale.
+
+5
+
+951.261
+
+Istituti di credito
+
 4 La SECO disciplina e pubblica i dettagli relativi alla presentazione della richiesta.
 
 Art. 12
@@ -317,13 +327,6 @@ del segreto
 così come della fideiussione, il richiedente deve esonerare l’organizzazione che
 concede fideiussioni, la banca creditrice e i servizi competenti della Confederazione
 e dei Cantoni così come la BNS dall’osservanza delle disposizioni sul mantenimento
-
-5
-
-951.261
-
-Istituti di credito
-
 del segreto, in particolare del segreto bancario, del segreto fiscale e del segreto
 d’ufficio.
 2 Per adempiere i compiti previsti dalla presente ordinanza le organizzazioni che
@@ -334,8 +337,8 @@ Il richiedente deve acconsentire a tale scambio.
 
 di base di tutte le unità IDI. L’approvazione, da parte di determinate unità IDI, della
 pubblicazione dei dati relativi alle loro caratteristiche di base, prevista
-dall’articolo 11 capoverso 3 della legge federale del 18 giugno 20104 sul numero
-d’identificazione delle imprese, non è necessaria.5
+dall’articolo 11 capoverso 3 della legge federale del 18 giugno 20105 sul numero
+d’identificazione delle imprese, non è necessaria.6
 Art. 13
 
 Ammortamento e tasso d’interesse massimo
@@ -370,27 +373,26 @@ lettere a e b agli sviluppi di mercato, la prima volta il 31 marzo 2021. Il tass
 d’interesse secondo il capoverso 3 lettera a ammonta ad almeno lo 0,0 per cento e il
 tasso d’interesse secondo il capoverso 3 lettera b ad almeno lo 0,5 per cento. Il DFF
 consulta al riguardo le banche partecipanti.
+5
+6
+
+6
+
+RS 431.03
+Introdotto dall’art. 21 dell'Ordinanza COVID-19 insolvenza del 16 apr. 2020, in vigore
+dal 20 apr. 2020 con effetto fino al 25 set. 2028 al più tardi (RU 2020 1233 3799).
+
+Ordinanza sulle fideiussioni solidali COVID-19
+
 Art. 14
+
+951.261
 
 Obblighi d’informazione delle banche
 
 Le banche partecipanti informano le organizzazioni che concedono fideiussioni
 almeno a cadenza semestrale sugli arretrati relativi agli ammortamenti e ai pagamenti di interessi dei crediti garantiti secondo gli articoli 3 e 4.
-
-4
-5
-
-6
-
-RS 431.03
-Introdotto dall'art. 21 dell'Ordinanza COVID-19 insolvenza del 16 apr. 2020, in vigore
-dal 20 apr. 2020 con effetto fino al 25 set. 2020 al più tardi (RU 2020 1233).
-
-Ordinanza sulle fideiussioni solidali COVID-19
-
 Art. 15
-
-951.261
 
 Recuperi
 
@@ -462,8 +464,12 @@ il credito garantito secondo gli articoli 3 e 4, una volta dedotti gli ammortame
 b.
 
 gli interessi garantiti, nel caso di fideiussioni secondo gli articoli 3 e 4.
+7
 
+951.261
 Art. 18
+
+Istituti di credito
 
 Conteggi e rapporti al Consiglio federale
 
@@ -471,21 +477,15 @@ Conteggi e rapporti al Consiglio federale
 
 i loro conteggi e i documenti necessari per determinare il contributo per la copertura
 delle perdite e alle spese d’amministrazione
-7
-
-951.261
-
-Istituti di credito
-
 2 La SECO fissa l’importo del contributo per la copertura delle perdite e alle spese
 
 d’amministrazione.
 3 Il DEFR informa ogni anno il Consiglio federale in merito ai risultati dell’attività
 
 di sorveglianza e di controllo secondo gli articoli 17 e 18 dell’ordinanza del
-12 giugno 20156 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni
+12 giugno 20157 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni
 alle piccole e medie imprese.
-Art. 18a7
+Art. 18a8
 
 Responsabilità
 
@@ -503,7 +503,7 @@ sioni per attenuare gli effetti del coronavirus.
 2 È autorizzata esclusivamente in virtù della presente ordinanza a concedere ai suoi
 
 clienti esistenti prima del 26 marzo 2020 crediti fino a 500 000 franchi, garantiti
-secondo l’articolo 3. Per il rimanente si applica il divieto di concedere crediti secondo l’articolo 3 capoverso 3 della legge del 17 dicembre 20108 sull’organizzazione
+secondo l’articolo 3. Per il rimanente si applica il divieto di concedere crediti secondo l’articolo 3 capoverso 3 della legge del 17 dicembre 20109 sull’organizzazione
 della Posta.
 
 Sezione 6: Rifinanziamento da parte della BNS
@@ -515,26 +515,26 @@ Requisiti formali
 
 di altri crediti nei confronti delle imprese, che una banca detiene in qualità di creditrice, e il loro ritrasferimento alla banca stessa non richiedono nessuna forma particolare per la loro validità. La BNS disciplina la modalità di trasmissione e i dati da
 trasmettere.
-2 Il credito è considerato validamente trasferito alla BNS nel momento in cui questa
-lo registra nei propri sistemi.
-3 Per il ritrasferimento del credito alla banca fa stato il momento in cui la BNS
-
-registra o elimina il ritrasferimento del credito nei propri sistemi.
-6
 7
 8
+9
 
 8
 
 RS 951.251
-Introdotto dall'art. 21 dell'Ordinanza COVID-19 insolvenza del 16 apr. 2020, in vigore
-dal 20 apr. 2020 con effetto fino al 25 set. 2020 al più tardi (RU 2020 1233).
+Introdotto dall’art. 21 dell'Ordinanza COVID-19 insolvenza del 16 apr. 2020, in vigore
+dal 20 apr. 2020 con effetto fino al 25 set. 2028 al più tardi (RU 2020 1233 3799).
 RS 783.1
 
 Ordinanza sulle fideiussioni solidali COVID-19
 
 951.261
 
+2 Il credito è considerato validamente trasferito alla BNS nel momento in cui questa
+lo registra nei propri sistemi.
+3 Per il ritrasferimento del credito alla banca fa stato il momento in cui la BNS
+
+registra o elimina il ritrasferimento del credito nei propri sistemi.
 4 La BNS conferma alla banca ogni giorno feriale bancario il totale dei crediti trasfe-
 
 riti. Queste conferme hanno valore puramente dichiarativo.
@@ -558,7 +558,7 @@ ammortamento dei crediti ceduti.
 
 Sezione 7: Disposizione penale
 Art. 23
-Sempre che non si tratti di un reato più grave secondo il Codice penale9, è punito
+Sempre che non si tratti di un reato più grave secondo il Codice penale10, è punito
 con la multa fino a 100 000 franchi chiunque ottenga un credito secondo la presente
 ordinanza fornendo intenzionalmente informazioni false oppure utilizzi il credito in
 deroga all’articolo 6 capoverso 3.
@@ -569,20 +569,12 @@ Art. 24
 Perdita di capitale ed eccedenza dei debiti
 
 Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725
-capoverso 1 del Codice delle obbligazioni (CO)10 e del calcolo dell’eccedenza dei
+capoverso 1 del Codice delle obbligazioni (CO)11 e del calcolo dell’eccedenza dei
 debiti secondo l’articolo 725 capoverso 2 CO i crediti garantiti secondo l’articolo 3
 non sono considerati capitale di terzi fino al 31 marzo 2022.
-Art. 25
 
-Entrata in vigore e durata di validità
-
-1 La presente ordinanza entra in vigore il 26 marzo 2020 alle ore 0.00.
-2 Si applica per un periodo di sei mesi al massimo a partire dalla data d’entrata in
-
-vigore.
-
-9
 10
+11
 
 RS 311.0
 RS 220
@@ -590,17 +582,31 @@ RS 220
 9
 
 951.261
+Art. 25
 
 Istituti di credito
 
-Allegato 1
-(art. 3 cpv. 2 e 5)
+Entrata in vigore e durata di validità
+
+1 La presente ordinanza entra in vigore il 26 marzo 2020 alle ore 0.00.
+2 Si applica per un periodo di sei mesi al massimo a partire dalla data d’entrata in
+
+vigore.
+3 La durata di validità di cui al capoverso 2 è prorogata sino all’entrata in vigore di
+
+una legge che sostituisce la presente ordinanza, ma non oltre il 25 settembre 2028.12
+
+12
 
 10
+
+Introdotto dal n. I dell’O del 18 set. 2020, in vigore dal 26 set. 2020 (RU 2020 3799).
 
 Ordinanza sulle fideiussioni solidali COVID-19
 
 951.261
+Allegato 1
+(art. 3 cpv. 2 e 5)
 
 11
 
@@ -613,13 +619,6 @@ Istituti di credito
 Ordinanza sulle fideiussioni solidali COVID-19
 
 951.261
-Allegato 211
-(art. 3 cpv. 3 e 5)
-
-11
-
-Nuovo testo giusta il n. I dell’O dell’DFI del 9 apr. 2020, in vigore dal 10 apr. 2020
-(RU 2020 1207).
 
 13
 
@@ -627,10 +626,10 @@ Nuovo testo giusta il n. I dell’O dell’DFI del 9 apr. 2020, in vigore dal 10
 
 Istituti di credito
 
-Allegato 312
-(art. 4 cpv. 3)
+Allegato 213
+(art. 3 cpv. 3 e 5)
 
-12
+13
 
 14
 
@@ -640,6 +639,13 @@ Nuovo testo giusta il n. I dell’O dell’DFI del 9 apr. 2020, in vigore dal 10
 Ordinanza sulle fideiussioni solidali COVID-19
 
 951.261
+Allegato 314
+(art. 4 cpv. 3)
+
+14
+
+Nuovo testo giusta il n. I dell’O dell’DFI del 9 apr. 2020, in vigore dal 10 apr. 2020
+(RU 2020 1207).
 
 15
 
@@ -681,9 +687,20 @@ Ordinanza sulle fideiussioni solidali COVID-19
 
 951.261
 
+22
+
 Istituti di credito
 
+Ordinanza sulle fideiussioni solidali COVID-19
+
+951.261
 Allegato 4
 (art. 4 cpv. 4)
 
-22
+23
+
+951.261
+
+24
+
+Istituti di credito
