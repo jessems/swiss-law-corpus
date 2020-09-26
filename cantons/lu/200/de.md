@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/200/versions/3398/show_as_json"
+version: "2020-09-27"
+source: "https://srl.lu.ch/api/de/texts_of_law/200/versions/3634/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Schweizerischen Zivilgesetzbuch
 
 (EGZGB)
 
-vom 20.11.2000 (Stand 01.01.2019)
+vom 20.11.2000 (Stand 27.09.2020)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -961,7 +961,11 @@ beschliesst:
 
 ###### § 94
 
-<sup>1</sup> Im Fall von Wohnungsmangel kann der Regierungsrat für den Abschluss neuer Mietverträge im ganzen Kantonsgebiet oder Teilen davon die Verwendung des Formulars gemäss Artikel 269d OR obligatorisch erklären.
+<sup>1</sup> Im Fall von Wohnungsmangel erklärt der Regierungsrat für den Abschluss neuer Mietverträge im ganzen Kantonsgebiet oder Teilen davon die Verwendung des Formulars gemäss Artikel 269d OR obligatorisch. \*
+
+<sup>2</sup> Beträgt der Leerwohnungsbestand im Kanton höchstens 1,5 Prozent, sind Vermieterinnen und Vermieter von Wohnräumen verpflichtet, beim Abschluss eines Mietvertrages das in Artikel 270 Absatz 2 OR vorgesehene Formular zu verwenden. \*
+
+<sup>3</sup> Die zentrale Statistikstelle ermittelt jeweils per 1. Juni den Leerwohnungsbestand im Kanton. Liegt der Leerwohnungsbestand gegenüber dem Vorjahr neu unter dem Wert von 1,5 Prozent, ordnet der Regierungsrat die Pflicht zur Verwendung des Formulars an. Liegt er neu über dem Wert von 1,5 Prozent, hebt der Regierungsrat diese Pflicht wieder auf. Eine entsprechende Änderung der Formularpflicht gilt ab 1. November des betreffenden Jahres. \*
 
 ## 8.2 Handelsregister
 
@@ -1253,6 +1257,9 @@ K 2000 2916 | G 2001 1
 | Titel 7.5.4 | 03.11.2014 | 01.06.2015 | eingefügt | G 2015 1 |
 | § 93k | 03.11.2014 | 01.06.2015 | eingefügt | G 2015 1 |
 | § 93k Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-063 |
+| § 94 Abs. 1 | 27.09.2020 | 27.09.2020 | geändert | G 2020-072 |
+| § 94 Abs. 2 | 27.09.2020 | 27.09.2020 | eingefügt | G 2020-072 |
+| § 94 Abs. 3 | 27.09.2020 | 27.09.2020 | eingefügt | G 2020-072 |
 | § 96 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
 | § 96 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 | § 97 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
@@ -1450,6 +1457,9 @@ K 2000 2916 | G 2001 1
 | 30.10.2017 | 01.02.2018 | § 25 Abs. 1 | geändert | G 2018-005 |
 | 10.09.2018 | 01.01.2019 | § 53 Abs. 2 | eingefügt | G 2018-063 |
 | 10.09.2018 | 01.01.2019 | § 93k Abs. 2 | geändert | G 2018-063 |
+| 27.09.2020 | 27.09.2020 | § 94 Abs. 1 | geändert | G 2020-072 |
+| 27.09.2020 | 27.09.2020 | § 94 Abs. 2 | eingefügt | G 2020-072 |
+| 27.09.2020 | 27.09.2020 | § 94 Abs. 3 | eingefügt | G 2020-072 |
 
 [^1]: GR 2000 1179
 [^2]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
