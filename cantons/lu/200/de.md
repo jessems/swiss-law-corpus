@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/184682/de"
+version: "2020-09-27"
+source: "https://www.lexfind.ch/tolv/191400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 200
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
 (EGZGB)
-vom 20. November 2000 (Stand 1. Januar 2019)
+vom 20. November 2000 (Stand 27. September 2020)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 1, *
@@ -1774,7 +1774,22 @@ Für das Verfahren vor Kantonsgericht gelten sinngemäss die Bestimmungen des VR
 § 94
 1
 
-Im Fall von Wohnungsmangel kann der Regierungsrat für den Abschluss neuer Mietverträge im ganzen Kantonsgebiet oder Teilen davon die Verwendung des Formulars gemäss Artikel 269d OR obligatorisch erklären.
+Im Fall von Wohnungsmangel erklärt der Regierungsrat für den Abschluss neuer Mietverträge im ganzen Kantonsgebiet oder Teilen davon die Verwendung des Formulars gemäss Artikel 269d OR obligatorisch. *
+2
+
+Beträgt der Leerwohnungsbestand im Kanton höchstens 1,5 Prozent, sind Vermieterinnen und Vermieter von Wohnräumen verpflichtet, beim Abschluss eines Mietvertrages
+das in Artikel 270 Absatz 2 OR vorgesehene Formular zu verwenden. *
+3
+
+Die zentrale Statistikstelle ermittelt jeweils per 1. Juni den Leerwohnungsbestand im
+Kanton. Liegt der Leerwohnungsbestand gegenüber dem Vorjahr neu unter dem Wert
+von 1,5 Prozent, ordnet der Regierungsrat die Pflicht zur Verwendung des Formulars an.
+Liegt er neu über dem Wert von 1,5 Prozent, hebt der Regierungsrat diese Pflicht wieder
+auf. Eine entsprechende Änderung der Formularpflicht gilt ab 1. November des betreffenden Jahres. *
+
+32
+
+Nr. 200
 
 8.2 Handelsregister
 § 95
@@ -1783,15 +1798,6 @@ Aufsicht
 
 Das Justiz- und Sicherheitsdepartement23 ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
 1
-
-23
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-
-32
-
-Nr. 200
 
 § 96 *
 
@@ -1830,16 +1836,14 @@ Pflegeverhältnisse,
 e. * …
 f. * das Kindes- und Erwachsenenschutzrecht, namentlich die Aufsicht, die Aufnahme
 des Inventars, die Rechnungsführung, die Rechnungsablage und die Berichterstattung,
-g. * …
-h.
-das Verfahren in Erbschaftsfällen,
-i.
-das Verfahren bei freiwilligen öffentlichen Versteigerungen.
+23
 
 24
 
 25
 
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
 Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
 «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
 Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
@@ -1848,8 +1852,15 @@ Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde d
 Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
 
 Nr. 200
+g. *
+h.
+i.
 
 33
+
+…
+das Verfahren in Erbschaftsfällen,
+das Verfahren bei freiwilligen öffentlichen Versteigerungen.
 
 10 Schlussbestimmungen
 § 99
@@ -1887,10 +1898,6 @@ f.
 Gesetz über die Zivilprozessordnung vom 27. Juni 199436,
 g.
 Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 37,
-h.
-Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 38,
-i.
-Gesetz betreffend das Berg-Regal vom 6. März 191839,
 1
 
 26
@@ -1906,8 +1913,6 @@ Gesetz betreffend das Berg-Regal vom 6. März 191839,
 35
 36
 37
-38
-39
 
 G IX 186 (SRL Nr. 200)
 G XII 216 (SRL Nr. 220)
@@ -1922,15 +1927,17 @@ SRL Nr. 240
 SRL Nr. 260
 SRL Nr. 260a
 SRL Nr. 595
-SRL Nr. 630
-SRL Nr. 670
 
 34
 
 Nr. 200
 
+h.
+i.
 k.
 
+Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 38,
+Gesetz betreffend das Berg-Regal vom 6. März 191839,
 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März
 199840,
 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 199741,
@@ -1970,17 +1977,8 @@ Naturschutzverordnungen
 Die in Anwendung von § 99 des EGZGB51 vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
 1
 
-§ 103
-
-Handänderungs- und Hypothekarwesen
-
-Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 186152 bleibt
-insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale
-Recht vorbehält.
-1
-
-2
-
+38
+39
 40
 41
 42
@@ -1993,9 +1991,9 @@ Recht vorbehält.
 49
 50
 51
-52
 
-…*
+SRL Nr. 630
+SRL Nr. 670
 SRL Nr. 700
 SRL Nr. 702
 SRL Nr. 735
@@ -2008,13 +2006,25 @@ SRL Nr. 770
 SRL Nr. 902
 SRL Nr. 945
 G IX 186 (SRL Nr. 200)
-SRL Nr. 215
 
 Nr. 200
 
-§ 104 *
+§ 103
 
 35
+Handänderungs- und Hypothekarwesen
+
+Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 186152 bleibt
+insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale
+Recht vorbehält.
+1
+
+2
+
+…*
+
+§ 104 *
+
 …
 
 § 105
@@ -2056,6 +2066,14 @@ Vollzug
 Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen nicht erlassen sind, gelten die bisherigen Vorschriften weiter, sofern sie diesem Gesetz nicht widersprechen.
 1
 
+52
+
+SRL Nr. 215
+
+36
+
+Nr. 200
+
 § 111
 
 Inkrafttreten
@@ -2070,9 +2088,9 @@ in Kraft. Es unterliegt dem fakultativen Referendum 54.
 Vom Bund genehmigt am 22. Januar 2001.
 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166).
 
-36
-
 Nr. 200
+
+37
 
 Änderungstabelle - nach Paragraf
 Element
@@ -2385,7 +2403,7 @@ G 2012 45
 G 2012 45
 G 2012 45
 
-Nr. 200
+38
 Element
 § 41
 § 42
@@ -2453,7 +2471,7 @@ Titel 5.2.9
 § 57
 § 57 Abs. 3
 
-37
+Nr. 200
 Beschlussdatum
 13.12.2011
 13.12.2011
@@ -2722,7 +2740,7 @@ G 2012 45
 G 2012 45
 G 2017-017
 
-38
+Nr. 200
 Element
 § 57a
 § 57b
@@ -2771,6 +2789,9 @@ Titel 7.5.3
 Titel 7.5.4
 § 93k
 § 93k Abs. 2
+§ 94 Abs. 1
+§ 94 Abs. 2
+§ 94 Abs. 3
 § 96
 § 96 Abs. 1
 § 97 Abs. 1
@@ -2782,7 +2803,7 @@ Titel 7.5.4
 § 106 Abs. 2
 § 107
 
-Nr. 200
+39
 Beschlussdatum
 12.12.2016
 12.12.2016
@@ -2831,6 +2852,9 @@ Beschlussdatum
 03.11.2014
 03.11.2014
 10.09.2018
+27.09.2020
+27.09.2020
+27.09.2020
 16.06.2008
 14.03.2017
 14.03.2017
@@ -2890,6 +2914,9 @@ Inkrafttreten
 01.06.2015
 01.06.2015
 01.01.2019
+27.09.2020
+27.09.2020
+27.09.2020
 01.01.2009
 01.04.2017
 01.04.2017
@@ -2950,6 +2977,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -3008,6 +3038,9 @@ G 2015 1
 G 2015 1
 G 2015 1
 G 2018-063
+G 2020-072
+G 2020-072
+G 2020-072
 G 2008 333
 G 2017-049
 G 2017-049
@@ -3019,9 +3052,9 @@ G 2015 192
 G 2015 192
 G 2015 192
 
-Nr. 200
+40
 
-39
+Nr. 200
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -3334,7 +3367,7 @@ G 2012 45
 G 2012 45
 G 2012 45
 
-40
+Nr. 200
 Beschlussdatum
 13.12.2011
 13.12.2011
@@ -3402,7 +3435,7 @@ Beschlussdatum
 19.05.2015
 19.05.2015
 
-Nr. 200
+41
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -3671,7 +3704,7 @@ G 2015 192
 G 2015 192
 G 2015 192
 
-Nr. 200
+42
 Beschlussdatum
 19.05.2015
 12.12.2016
@@ -3730,8 +3763,11 @@ Beschlussdatum
 30.10.2017
 10.09.2018
 10.09.2018
+27.09.2020
+27.09.2020
+27.09.2020
 
-41
+Nr. 200
 Inkrafttreten
 01.06.2015
 01.07.2017
@@ -3790,6 +3826,9 @@ Inkrafttreten
 01.02.2018
 01.01.2019
 01.01.2019
+27.09.2020
+27.09.2020
+27.09.2020
 
 Element
 § 107
@@ -3849,6 +3888,9 @@ Element
 § 25 Abs. 1
 § 53 Abs. 2
 § 93k Abs. 2
+§ 94 Abs. 1
+§ 94 Abs. 2
+§ 94 Abs. 3
 
 Änderung
 aufgehoben
@@ -3908,6 +3950,9 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2015 192
@@ -3967,3 +4012,6 @@ G 2018-005
 G 2018-005
 G 2018-063
 G 2018-063
+G 2020-072
+G 2020-072
+G 2020-072
