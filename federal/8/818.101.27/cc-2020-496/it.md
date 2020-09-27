@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200914/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200914-it-pdf-a.pdf"
+version: "2020-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200928/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200928-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 202 (Stato 14 settembre 2020)
+del 2 luglio 202 (Stato 28 settembre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -200,14 +200,15 @@ Lotta contro le malattie
 Allegato10
 (art. 3 cpv. 2)
 
-1. Elenco degli Stati e delle regioni con rischio elevato di contagio
+Elenco degli Stati e delle regioni con rischio elevato di contagio
+1. Stati e regioni
 Albania
 Andorra
 Argentina
 Armenia
-Aruba
 Bahamas
 Bahrein
+Belgio
 Belize
 Bolivia
 Bosnia e Erzegovina
@@ -217,59 +218,75 @@ Cile
 Colombia
 Costa Rica
 Croazia
+Danimarca
+Ecuador
 Emirati Arabi Uniti
-Gibilterra
+Giamaica
+Gran Bretagna
 Guyana
 Honduras
 India
 Iraq
-Isole Turks e Caicos
-Isole Vergini britanniche
-Israele
-Kosovo
-Kuwait
-Libano
-Libia
+Irlanda
+Islanda
 10
 
 4
 
-Nuovo testo giusta il n. II dell’O dell’11 set. 2020, in vigore dal 14 set. 2020
-(RU 2020 3699).
+Nuovo testo giusta il n. I dell’O del DFI del 25 set. 2020, in vigore dal 28 set. 2020
+(RU 2020 3831).
 
 Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori
 
 818.101.27
 
+Israele
+Kuwait
+Libano
+Libia
+Lussemburgo
 Macedonia del Nord
 Maldive
 Malta
+Marocco
 Moldova
 Monaco
 Montenegro
 Namibia
+Nepal
+Oman
+Paesi Bassi
 Panama
 Paraguay
 Perù
+Portogallo
 Qatar
-Repubblica Ceca
+Cechia
 Repubblica Dominicana
 Romania
-San Marino
-Sint Maarten
+Slovenia
 Spagna
-Stati Uniti (incluso Portorico, Isole Vergini americane e Guam)
+Stati Uniti
 Suriname
 Territorio palestinese occupato
 Trinidad e Tobago
 Ucraina
+Ungheria
 
-2. Elenco delle regioni degli Stati vicini con rischio elevato di contagio
+5
+
+818.101.27
+
+2. Regioni degli Stati limitrofi
 Regioni in Francia:
 –
 
 Regione Alta Francia
+
+–
+
+Regione Bretagna
 
 –
 
@@ -298,50 +315,61 @@ Regione Occitania
 –
 
 Regione Paesi della Loira
-5
 
-818.101.27
 –
 
 Regione Provenza-Alpi-Costa Azzurra
 
 –
 
-Regione d’oltremare: Guyana francese
+Regione d’oltremare Guyana
 
 –
 
-Regione d’oltremare: Guadalupa
+Regione d’oltremare Guadalupa
 
 –
 
-Regione d’oltremare: Martinica
+Regione d’oltremare Martinica
 
 –
 
-Regione d’oltremare: Mayotte
+Regione d’oltremare Mayotte
 
 –
 
-Regione d’oltremare: Polinesia Francese
+Regione d’oltremare Polinesia Francese
 
 –
 
-Regione d’oltremare: La Riunione
+Regione d’oltremare La Riunione
 
 –
 
-Regione d’oltremare: Saint-Barthélemy
+Regione d’oltremare Saint-Barthélemy
 
 –
 
-Regione d’oltremare: Saint-Martin
+Regione d’oltremare Saint-Martin
+
+Regioni in Italia:
+–
+
+Regione Liguria
 
 Regioni in Austria:
 –
 
 6
 
-Bundesland Vienna
+Land Alta Austria
+
+–
+
+Land Bassa Austria
+
+–
+
+Land Vienna
 
 Lotta contro le malattie

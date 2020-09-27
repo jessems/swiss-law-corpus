@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200914/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200914-de-pdf-a.pdf"
+version: "2020-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200928/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200928-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen
 Personenverkehrs)
-vom 2. Juli 2020 (Stand am 14. September 2020)
+vom 2. Juli 2020 (Stand am 28. September 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 3 des Epidemiengesetzes vom 28. September 20121
@@ -219,76 +219,91 @@ Massnahmen im Bereich des internationalen Personenverkehrs
 Anhang10
 (Art. 3 Abs. 2)
 
-1. Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
+Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
+1. Staaten und Gebiete
 Albanien
 Andorra
 Argentinien
 Armenien
-Aruba
 Bahamas
 Bahrain
+Belgien
 Belize
 Besetztes Palästinensisches Gebiet
 Bolivien
 Bosnien und Herzegowina
 Brasilien
-Britische Jungferninseln
+Cabo Verde
 Chile
 Costa Rica
+Dänemark
 Dominikanische Republik
-Gibraltar
+Ecuador
 Guyana
 Honduras
 Indien
 Irak
+Irland
+Island
 Israel
-Kap Verde
-Katar
-Kolumbien
-Kosovo
-Kroatien
-Kuwait
+Jamaika
+
 10
 
-Fassung gemäss Ziff. II der V vom 11. Sept. 2020, in Kraft seit 14. Sept. 2020
-(AS 2020 3699).
+Fassung gemäss Ziff. I der V des EDI vom 25. Sept. 2020, in Kraft seit 28. Sept. 2020
+(AS 2020 3831).
 
 5
 
 818.101.27
-
-Krankheitsbekämpfung
-
+Katar
+Kolumbien
+Kroatien
+Kuwait
 Libanon
 Libyen
+Luxemburg
 Malediven
 Malta
-Moldau
+Marokko
+Moldova
 Monaco
 Montenegro
 Namibia
+Nepal
+Niederlande
 Nordmazedonien
+Oman
 Panama
 Paraguay
 Peru
+Portugal
 Rumänien
-San Marino
-Sint Maarten
+Slowenien
 Spanien
 Suriname
 Trinidad und Tobago
-Tschechische Republik
-Turks- und Caicos-Inseln
+Tschechien
 Ukraine
+Ungarn
 Vereinigte Arabische Emirate
+Vereinigtes Königreich
 Vereinigte Staaten von Amerika
-(inklusive Puerto Rico, Amerikanische Jungferninseln und Guam)
-
-2. Liste der Gebiete der Nachbarstaaten mit erhöhtem
-Ansteckungsrisiko
-Gebiete in Frankreich:
 
 6
+
+Krankheitsbekämpfung
+
+Covid-19-Verordnung
+Massnahmen im Bereich des internationalen Personenverkehrs
+
+818.101.27
+
+2. Gebiete der Nachbarstaaten
+Gebiete in Frankreich:
+–
+
+Region Bretagne
 
 –
 
@@ -314,9 +329,6 @@ Region Normandie
 
 Region Nouvelle-Aquitaine
 
-Covid-19-Verordnung
-Massnahmen im Bereich des internationalen Personenverkehrs
-
 –
 
 Region Occitanie
@@ -331,7 +343,7 @@ Region Provence-Alpes-Côte d’Azur
 
 –
 
-Überseegebiet Französisch-Guyana
+Überseegebiet Guyane
 
 –
 
@@ -339,7 +351,7 @@ Region Provence-Alpes-Côte d’Azur
 
 –
 
-Überseegebiet Französisch-Polynesien
+Überseegebiet Polynésie française
 
 –
 
@@ -361,12 +373,23 @@ Region Provence-Alpes-Côte d’Azur
 
 Überseegebiet Saint-Martin
 
-818.101.27
+Gebiete in Italien:
+–
+
+Region Ligurien
 
 Gebiete in Österreich:
 –
 
-Bundesland Wien
+Land Oberösterreich
+
+–
+
+Land Niederösterreich
+
+–
+
+Land Wien
 
 7
 
