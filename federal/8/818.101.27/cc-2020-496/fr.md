@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200914-fr-pdf-a.pdf"
+version: "2020-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200928-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures destinées à lutter contre le coronavirus
 de voyageurs
 (Ordonnance COVID-19 mesures dans le domaine
 du transport international de voyageurs)
-du 2 juillet 2020 (Etat le 14 septembre 2020)
+du 2 juillet 2020 (Etat le 28 septembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 3, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -204,14 +204,15 @@ Lutte contre les maladies
 Annexe10
 (art. 3, al. 2)
 
-1. Liste des États et zones présentant un risque élevé d’infection
+Liste des États et zones présentant un risque élevé d’infection
+1. États et zones
 Albanie
 Andorre
 Argentine
 Arménie
-Aruba
 Bahamas
 Bahreïn
+Belgique
 Belize
 Bolivie
 Bosnie et Herzégovine
@@ -221,56 +222,72 @@ Chili
 Colombie
 Costa Rica
 Croatie
+Danemark
 Émirats arabes unis
+Équateur
 Espagne
-États-Unis (y compris Porto Rico, les Îles Vierges des États-Unis et Guam)
-Gibraltar
-Guyane
+États-Unis
+Grande-Bretagne
+Guyana
 Honduras
-Îles Turques-et-Caïques
-Îles Vierges britanniques
+Hongrie
 Inde
 Irak
-Israël
-Kosovo
-Koweït
 10
 
 4
 
-Nouvelle teneur selon le ch. II de l’O du 11 sept. 2020, en vigueur depuis le 14 sept. 2020
-(RO 2020 3699).
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 sept. 2020, en vigueur depuis le
+28 sept. 2020 (RO 2020 3831).
 
 O COVID-19 mesures dans le domaine
 du transport international de voyageurs
 
 818.101.27
 
+Irlande
+Islande
+Israël
+Jamaïque
+Koweït
 Liban
 Libye
+Luxembourg
+Macédoine du Nord
 Maldives
 Malte
-Moldavie
+Maroc
+Moldova
 Monaco
 Monténégro
 Namibie
-Macédoine du Nord
+Népal
+Oman
 Panama
 Paraguay
+Pays-Bas
 Pérou
+Portugal
 Qatar
 République dominicaine
 Roumanie
-Saint-Marin
-Sint Maarten
+Slovénie
 Suriname
 Territoire palestinien occupé
 Trinité-et-Tobago
 Tchéquie
 Ukraine
 
-2. Liste des zones des pays voisins présentant un risque élevé d’infection
+5
+
+818.101.27
+
+2. Zones des pays voisins
 Zones en France:
+–
+
+Région Bretagne
+
 –
 
 Région Centre-Val de Loire
@@ -302,16 +319,14 @@ Région Occitanie
 –
 
 Région Pays de la Loire
-5
 
-818.101.27
 –
 
 Région Provence-Alpes-Côte d’Azur
 
 –
 
-Territoire d’outre-mer Guyane française
+Territoire d’outre-mer Guyane
 
 –
 
@@ -341,11 +356,24 @@ Territoire d’outre-mer Saint-Barthélemy
 
 Territoire d’outre-mer Saint-Martin
 
+Zone en Italie:
+–
+
+Regione Liguria
+
 Zones en Autriche:
+
 –
 
 6
 
-État fédéré de Vienne
+–
+
+Land Oberösterreich
+
+–
+
+Land Niederösterreich
+Land Wien
 
 Lutte contre les maladies

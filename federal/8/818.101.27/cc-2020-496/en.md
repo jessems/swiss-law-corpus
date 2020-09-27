@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200914/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200914-en-pdf-a.pdf"
+version: "2020-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200928/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200928-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 14 September 2020)
+of 2 July 2020 (Status as of 28 September 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -209,69 +209,86 @@ Albania
 Andorra
 Argentina
 Armenia
-Aruba
 Bahamas
 Bahrain
+Belgium
 Belize
 Bolivia
 Bosnia and Herzegovina
 Brazil
-British Virgin Islands
 Cape Verde
 Chile
 Colombia
 Costa Rica
 Croatia
 Czech Republic
+Denmark
 Dominican Republic
-Gibraltar
+Ecuador
 Guyana
 Honduras
+Hungary
+Iceland
 India
 Iraq
+Ireland
 Israel
-Kosovo
-Kuwait
-Lebanon
 10
 
 4
 
-Amended by No II of the FDHA O of 11 Sept. 2020, in force since 14 Sept. 2020
-(AS 2020 3699).
+Amended by No I of the FDHA O of 25 Sept. 2020, in force since 28 Sept. 2020
+(AS 2020 3831).
 
 COVID-19 Ordinance on International Passenger Transport Measures
 
 818.101.27
 
+Jamaica
+Kuwait
+Lebanon
 Libya
+Luxembourg
 Maldives
 Malta
 Moldova
 Monaco
 Montenegro
+Morocco
 Namibia
+Nepal
+Netherlands
 North Macedonia
 Occupied Palestinian Territory
+Oman
 Panama
 Paraguay
 Peru
+Portugal
 Qatar
 Romania
-San Marino
-Sint Maarten
+Slovenia
 Spain
 Suriname
 Trinidad and Tobago
-Turks and Caicos Islands
 Ukraine
 United Arab Emirates
+United Kingdom
 United States of America
-(including Puerto Rico, the United States Virgin Islands and Guam)
+
+5
+
+818.101.27
+
+Disease Control
 
 2. List of areas in neighbouring countries with an increased risk of
 infection
 Areas in France:
+–
+
+Brittany Region
+
 –
 
 Centre-Val de Loire Region
@@ -296,9 +313,6 @@ Normandy Region
 
 Nouvelle-Aquitaine Region
 
-5
-
-818.101.27
 –
 
 Occitanie Region
@@ -343,11 +357,23 @@ Overseas territory of Saint-Barthélemy
 
 Overseas territory of Saint-Martin
 
-Areas in Austria:
+Areas in Italy:
 –
+
+Liguria Region
+
+Areas in Austria:
 
 6
 
-State of Vienna
+–
 
-Disease Control
+State of Oberösterreich
+
+–
+
+State of Niederösterreich
+
+–
+
+State of Vienna
