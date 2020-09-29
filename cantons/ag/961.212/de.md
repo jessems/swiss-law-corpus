@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2020-06-22"
-source: "https://www.lexfind.ch/tolv/188778/de"
+version: "2020-09-30"
+source: "https://www.lexfind.ch/tolv/191177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Sonderverordnung 2 zur Abfederung der wirtschaftlichen
 Auswirkungen der COVID-19-Pandemie (SonderV 20-2)
-Vom 15. April 2020 (Stand 22. Juni 2020)
+Vom 15. April 2020 (Stand 30. September 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung und Art. 9 Abs. 1 der Verordnung
@@ -143,7 +143,7 @@ um zwei Jahre verlängern.
 961.212
 4
 
-Die Kreditausfallgarantie des Kantons deckt längstens Kredite, die bis am 30. Sep tember 2020 vergeben werden. Als Vergabedatum gilt die Zustellung des Kreditantrags an die Abwicklungsgesellschaft gemäss § 9.
+Die Kreditausfallgarantie des Kantons deckt längstens Kredite, die bis am 31. Dezember 2020 vergeben werden. Als Vergabedatum gilt die Zustellung des Kreditantrags an die Abwicklungsgesellschaft gemäss § 9. *
 § 6
 Voraussetzungen und Bedingungen für Kredite mit Kreditausfallgarantie
 1
@@ -181,7 +181,7 @@ beim Unternehmen um eine Einzelfirma, eine Kollektiv- oder eine Kommanditgesells
 4
 Das gesuchstellende Unternehmen darf keine Leistungen gemäss den §§ 4–6 empfangen haben.
 5
-Gesuche um Leistungen für Härtefälle sind bis spätestens 30. September 2020 einzureichen und können formell auf dem zur Verfügung stehenden elektronischen Behördenportal abgewickelt werden.
+Gesuche um Leistungen für Härtefälle sind bis spätestens 31. Dezember 2020 einzureichen und können formell auf dem zur Verfügung stehenden elektronischen Behördenportal abgewickelt werden. *
 
 4
 
@@ -340,6 +340,8 @@ Beschluss
 17.06.2020
 17.06.2020
 17.06.2020
+23.09.2020
+23.09.2020
 
 8
 
@@ -362,6 +364,8 @@ Inkrafttreten
 22.06.2020
 22.06.2020
 22.06.2020
+30.09.2020
+30.09.2020
 
 Element
 § 1 Abs. 1, lit. d)
@@ -382,6 +386,8 @@ Anhang 01
 § 5 Abs. 2
 Titel 3ter.
 § 13b
+§ 5 Abs. 4
+§ 7 Abs. 5
 
 Änderung
 geändert
@@ -402,6 +408,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2020/7-01
@@ -422,6 +430,8 @@ AGS 2020/9-14
 AGS 2020/9-14
 AGS 2020/9-14
 AGS 2020/9-14
+AGS 2020/13-01
+AGS 2020/13-01
 
 961.212
 
@@ -438,8 +448,10 @@ Element
 § 3 Abs. 2
 § 4 Abs. 2, lit. b)
 § 5 Abs. 2
+§ 5 Abs. 4
 § 6 Abs. 1, lit. b)
 § 7 Abs. 3, lit. a)
+§ 7 Abs. 5
 Titel 3bis.
 § 13a
 Titel 3ter.
@@ -458,8 +470,10 @@ Beschluss
 17.06.2020
 06.05.2020
 17.06.2020
+23.09.2020
 06.05.2020
 06.05.2020
+23.09.2020
 06.05.2020
 06.05.2020
 17.06.2020
@@ -478,8 +492,10 @@ Inkrafttreten
 22.06.2020
 11.05.2020
 22.06.2020
+30.09.2020
 11.05.2020
 11.05.2020
+30.09.2020
 11.05.2020
 11.05.2020
 22.06.2020
@@ -498,8 +514,10 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
+geändert
 aufgehoben
 aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -518,8 +536,10 @@ AGS 2020/7-01
 AGS 2020/9-14
 AGS 2020/7-01
 AGS 2020/9-14
+AGS 2020/13-01
 AGS 2020/7-01
 AGS 2020/7-01
+AGS 2020/13-01
 AGS 2020/7-01
 AGS 2020/7-01
 AGS 2020/9-14
