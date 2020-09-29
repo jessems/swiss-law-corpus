@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "2.3121"
 title: "GESCHÄFTSORDNUNG DES LANDRATS"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/88611/de"
+version: "2020-09-30"
+source: "https://www.lexfind.ch/tolv/192031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17929"
 format: "pdf"
 ---
 
 2.3121
 GESCHÄFTSORDNUNG DES LANDRATS (GO)
-(vom 4. April 20121; Stand am 1. Oktober 2019)
+(vom 4. April 20121; Stand am 30. September 2020)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 89 Absatz 2 der Verfassung des Kantons Uri2,
@@ -1889,9 +1889,9 @@ Artikel 100
 
 Elektronische Abstimmung
 
-1 Bei Abstimmungen werden die Stimmen in der Regel elektronisch ausge-
+1 Bei Abstimmungen im Landratssaal werden die Stimmen in der Regel
 
-zählt.52
+elektronisch ausgezählt.52
 
 2 Bei offenen Abstimmungen wird das Abstimmungsverhalten der einzelnen
 
@@ -1918,8 +1918,7 @@ e) Anträge auf Unterbruch der Verhandlung, Verschiebung des Geschäftes,
 Abbruch der Sitzung oder Vertagung der Session;
 f) Anträge auf Schluss der Diskussion.
 
-Fassung gemäss LRB vom 4. September 2019, in Kraft gesetzt auf den 1. Oktober 2019
-(AB vom 13. September 2019).
+Fassung gemäss LRB vom 30. September 2020, in Kraft gesetzt auf den 30. September 2020 (AB vom 9. Oktober 2020).
 52
 
 35
@@ -1990,8 +1989,8 @@ a) Ort, Datum und Zeit der Sitzung;
 b) die Namen des oder der Vorsitzenden, des Protokollführers oder der
 Protokollführerin und der abwesenden Mitglieder;
 c) die Beratungsgegenstände;
-d) die zur Abstimmung gelangten Anträge und die Namen der Antragsteller
-und Antragstellerinnen;
+d) bei Abstimmungen unter Namensaufruf die Namen der Stimmenden und
+ihr Votum;
 e) die Beschlüsse, gegebenenfalls mit summarischer Wiedergabe der
 Motive;
 f) bei Auszählung die Abstimmungsergebnisse;
@@ -2012,11 +2011,12 @@ a) die Anträge des Regierungsrats und der Kommissionen sowie die
 Botschaften und Berichte zu jedem Geschäft;
 b) die schriftlich abgegebenen Anträge;
 c) die schriftliche Begründung parlamentarischer Vorstösse;
-d) die Namenslisten von allen offenen Abstimmungen;53
+d) die Namenslisten von allen offenen Abstimmungen, wenn sie über die im
+Landratssaal installierte elektronische Abstimmungsanlage erstellt
+werden können;53
 e) allfällige weitere Dokumente.54
 
-Fassung gemäss LRB vom 4. September 2019, in Kraft gesetzt auf den 1. Oktober 2019
-(AB vom 13. September 2019).
+Fassung gemäss LRB vom 30. September 2020, in Kraft gesetzt auf den 30. September 2020 (AB vom 9. Oktober 2020).
 54
 Eingefügt durch LRB vom 4. September 2019, in Kraft gesetzt auf den 1. Oktober 2019
 (AB vom 13. September 2019).
@@ -2047,9 +2047,11 @@ Landratsprotokoll.
 
 2 Die Standeskanzlei veröffentlicht die genehmigten Landratsprotokolle
 
-sowie die Namenslisten von allen offenen Abstimmungen im Internet. Diese
-Unterlagen können zudem von jedermann bei der Standeskanzlei eingesehen werden. Vorbehalten bleiben Landratsprotokolle über nicht öffentliche
-Landratsgeschäfte.55
+sowie die Namenslisten von allen offenen Abstimmungen im Internet, wenn
+sich die Namenslisten über die im Landratssaal installierte elektronische
+Abstimmungsanlage erstellen lassen. Diese Unterlagen können zudem von
+jedermann bei der Standeskanzlei eingesehen werden. Vorbehalten bleiben
+Landratsprotokolle über nicht öffentliche Landratsgeschäfte.55
 6. Kapitel:
 
 PARLAMENTARISCHE VORSTÖSSE
@@ -2084,8 +2086,7 @@ Mündliche Begründung
 
 der Sitzung dem Präsidium.
 
-Fassung gemäss LRB vom 4. September 2019, in Kraft gesetzt auf den 1. Oktober 2019
-(AB vom 13. September 2019).
+Fassung gemäss LRB vom 30. September 2020, in Kraft gesetzt auf den 30. September 2020 (AB vom 9. Oktober 2020).
 55
 
 38
