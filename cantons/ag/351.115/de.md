@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "351.115"
 title: "Heilmittel- und Betäubungsmittelverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/351.115/versions/2558/show_as_json"
+version: "2020-10-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/351.115/versions/2895/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1429"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Heilmittel- und Betäubungsmittelverordnung
 
 (HBV)
 
-Vom 11.11.2009 (Stand 01.01.2018)
+Vom 11.11.2009 (Stand 01.10.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -206,6 +206,34 @@ beschliesst:
 
 <sup>2</sup> Die Sicherstellung der Fachberatung wird durch die Inspektionsorgane anhand der betrieblichen Verhältnisse überprüft.
 
+###### § 22a \* Impfungen durch Apothekerinnen und Apotheker
+
+<sup>1</sup> Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen vornehmen:
+
+- a) Impfung gegen Grippe,
+- b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
+- c) Tetanus-Prophylaxe bei Verletzungen (Kombinationsimpfstoff).
+
+<sup>2</sup> Apothekerinnen und Apotheker dürfen keine Impfungen vornehmen bei
+
+- a) Personen unter 16 Jahren,
+- b) kranken Personen,
+- c) Schwangeren.
+
+<sup>3</sup> Apothekerinnen und Apotheker, die Impfungen durchführen:
+
+- a) verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme oder über eine gleichwertige Ausbildung und erfüllen die damit verbundenen Fortbildungspflichten,
+- b) melden sich vorgängig mit dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker.
+
+<sup>4</sup> Die Apotheke, in der Impfungen durchgeführt werden, verfügt über:
+
+- a) geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht einsehbaren Bereich mit der Möglichkeit, die zu impfende Person in liegender Position zu lagern,
+- b) eine Notfallausrüstung,
+- c) ein angemessenes Qualitätssicherungssystem und
+- d) eine Haftpflichtversicherung, die das spezifische Risiko der Impftätigkeit abdeckt.
+
+<sup>5</sup> Die Kantonsapothekerin oder der Kantonsapotheker kann Weisungen für den Vollzug erlassen.
+
 ###### § 23 Anwendung von Arzneimitteln
 
 <sup>1</sup> Personen gemäss Art. 27a Abs. 2 lit. a–d der Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM) vom 17. Oktober 2001[^5] sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
@@ -312,6 +340,7 @@ Dr. Grünenfelder
 | 25.05.2010 | 25.05.2010 | § 24 Abs. 3 | aufgehoben | 2010 S. 201 |
 | 08.11.2017 | 01.01.2018 | Ingress | geändert | 2017/9-25 |
 | 08.11.2017 | 01.01.2018 | § 23 Abs. 2 | eingefügt | 2017/9-25 |
+| 16.09.2020 | 01.10.2020 | § 22a | eingefügt | 2020/14-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -319,6 +348,7 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 454 |
 | Ingress | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 22a | 16.09.2020 | 01.10.2020 | eingefügt | 2020/14-06 |
 | § 23 Abs. 2 | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 24 Abs. 3 | 25.05.2010 | 25.05.2010 | aufgehoben | 2010 S. 201 |
 
