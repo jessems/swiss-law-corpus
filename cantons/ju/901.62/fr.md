@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "901.62"
-title: "Directives concernant l’octroi de contributions financières visant à favoriser la création, l’extension, l’implantation d’entreprises industrielles ou de services ainsi qu’à promouvoir la commercialisation des produits et services de l’économie jurassienne"
+title: "Directives concernant l’octroi de contributions financières visant à favoriser la création, l’extension, l’implantation d’entreprises industrielles ou de services ainsi qu’à promouvoir l'innovation et la commercialisation des produits et services de l’économie jurassienne"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/51167/fr"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9693"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Directives
 concernant l’octroi de contributions financières visant à
 favoriser la création, l’extension, l’implantation d’entreprises
-industrielles ou de services ainsi qu’à promouvoir la
-commercialisation des produits et services de l’économie
-jurassienne
+industrielles ou de services ainsi qu’à promouvoir
+l'innovation et la commercialisation des produits et services
+de l’économie jurassienne6)
 du 9 juin 2015
 
 Le Gouvernement de la République et Canton du Jura,
@@ -31,20 +31,23 @@ conditions d'octroi des aides financières en matière de développement
 économique4),
 arrête :
 
-Article premier 1 Des contributions financières peuvent être octroyées
+Article premier7) 1 Des contributions financières peuvent être octroyées
 pour favoriser la création, l'extension, l'implantation d'entreprises
 industrielles ou de services ainsi que pour promouvoir l'innovation et la
 commercialisation des produits et services de l'économie jurassienne.
-2 Elles sont réservées aux entreprises inscrites au registre du commerce du
+2
 
-canton du Jura ainsi qu’aux établissements stables situés sur le territoire
-jurassien.
+Elles peuvent être octroyées aux entreprises inscrites au registre du
+commerce du canton du Jura ainsi qu’aux établissements stables situés sur
+le territoire jurassien.
 Art. 2 1 Peuvent bénéficier de ces contributions, les projets qui s'inscrivent
 dans la réalisation de l'article 3 de l'arrêté relatif au programme de
 développement économique3).
-2 Tout projet soutenu doit bénéficier d’une participation en fonds propres
+2
 
-(liquidités).
+Elles peuvent être octroyées aux entreprises inscrites au registre du
+commerce du canton du Jura ainsi qu'aux établissements stables situés sur
+le territoire jurassien.
 
 1
 
@@ -94,25 +97,33 @@ suivants :
 réalisés dans la région;
  collaboration avec des institutions de recherche et de formation présentant
 un lien direct avec le projet;
- synergies avec le tissu économique régional.
-Art. 4
-Les activités pouvant bénéficier du soutien de l'Etat sont
-mentionnées dans l'annexe "mesures incitatives en faveur des PME
-jurassiennes". Cette annexe5) fait partie intégrante des présentes directives.
+ synergies avec le tissu économique régional;
+ type d'entreprise soutenue (start-up, PME, grande PME)8).
+
 2
 
 901.62
 
-Art. 5 1 L'aide financière revêt les formes suivantes :
-a) prise en charge de loyers;
-b) contribution pour la création de postes d'encadrement;
-c) contribution pour la création de postes de travail affectés à la réalisation
-de nouveaux projets;
-d) soutien à l'exportation;
-e) soutien à l'innovation de niveau supérieur;
-f) contribution pour la création de start-up et spin-off.
-2 Les différentes aides financières peuvent être cumulées.
+Art. 4
+Les activités pouvant bénéficier du soutien de l'Etat sont
+mentionnées dans l'annexe "mesures incitatives en faveur des PME
+jurassiennes". Cette annexe5) fait partie intégrante des présentes directives.
+Art. 57) 1 Les coûts déterminants pris en considération sont :
+a) frais de personnel qualifié;
+b) frais de loyers;
+c) frais de constitution de la société;
+d) frais de propriété intellectuelle;
+e) charges d'intérêts bancaires;
+f) charges d'exportation (p. ex. salons et expositions);
+g) autres charges d'exploitation telles que les frais relatifs aux processus
+internes ou externalisés de recherche et développement.
+2
 
+La contribution financière est calculée sur un pourcentage des coûts
+déterminants figurant à l'alinéa 1.
+3 Les frais d'amortissement et de dépréciation ne peuvent pas être pris en
+
+considération dans les coûts déterminants.
 Art. 6 Le Service de l’économie et de l’emploi est chargé d'appliquer les
 présentes directives.
 Art. 7 1 Les requêtes sont adressées, par écrit, au délégué à la promotion
@@ -127,6 +138,11 @@ rendues et veille à ce que les conditions fixées soient respectées.
 Art. 10 La contribution définitive est déterminée par le délégué à la
 promotion économique, sur présentation du décompte et/ou du rapport
 finals.
+
+3
+
+901.62
+
 Art. 11 1 En cas de non-respect des conditions fixées et conformément à
 l'ordonnance relative au contrôle du respect des conditions d'octroi des
 aides financières en matière de développement économique 4), le Service de
@@ -137,11 +153,6 @@ la situation. Le versement de l'aide est suspendu durant ce délai.
 Si la situation n'est pas corrigée dans le délai imparti, le Service de
 l'économie et de l’emploi supprime l'aide et, lorsqu'elle a déjà été versée en
 tout ou partie, en ordonne la restitution.
-
-3
-
-901.62
-
 Art. 12 Les présentes directives entrent en vigueur le 1er juillet 2015.
 Delémont, le 9 juin 2015
 
@@ -156,11 +167,23 @@ Le chancelier : Jean-Christophe Kübler
 4)
 5)
 
+6)
+
+7)
+
+8)
+
 RSJU 901.1
 RSJU 901.6
 RSJU 901.111
 RSJU 901.61
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais
-elle se trouve dans le Journal officiel 201,5 n° 24, p. 519-522
+elle se trouve dans le Journal officiel 2020, n° 38, p. 792-794.
+Nouvelle teneur du titre selon le ch. I des directives du 22 septembre 2020, en vigueur
+depuis le 1er octobre 2020
+Nouvelle teneur selon le ch. I des directives du 22 septembre 2020, en vigueur depuis le
+1er octobre 2020
+Introduit par le ch. I des directives du 22 septembre 2020, en vigueur depuis le
+1er octobre 2020
 
 4
