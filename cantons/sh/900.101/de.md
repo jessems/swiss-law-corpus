@@ -3,237 +3,166 @@ jurisdiction: "SH"
 number: "900.101"
 title: "Verordnung zum Wirtschaftsförderungsgesetz"
 lang: "de"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/73932/de"
+version: "2020-10-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/900.101/versions/1493/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14631"
-format: "pdf"
+format: "lexwork"
 ---
 
 900.101
 
-Verordnung
-zum Wirtschaftsförderungsgesetz
-vom 16. Februar 1999
+Verordnung zum Wirtschaftsförderungsgesetz
+
+Vom 16.02.1999 (Stand 01.10.2020)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 12 des Wirtschaftsförderungsgesetzes vom
-23. November 1998,
-verordnet:
 
-I.
+gestützt auf Art. 12 des Wirtschaftsförderungsgesetzes vom 23. November 1998,
 
-Allgemeine Bestimmungen
+beschliesst:
 
-§ 1
-Die Wirtschaftsförderung untersteht dem Volkswirtschaftsdeparte- Zuständigkeit
-ment.
-§ 2
-Die Wirtschaftsförderungsstelle beantragt dem Volkswirtschaftsde- Verfahren
-partement die Mittel für die einzelbetrieblichen Förderungsbeiträge.
-Dieses prüft die Anträge und leitet sie bei Zustimmung zum Entscheid an die zuständigen Stellen auf Gemeinde-, Kantons- und
-Bundesebene weiter. … 7)
+# 1 Allgemeine Bestimmungen
 
-II.
+###### § 1 Zuständigkeit
 
-Wirtschaftsförderungsmassnahmen
+<sup>1</sup> Die Wirtschaftsförderung untersteht dem Volkswirtschaftsdepartement.
 
-1.
+###### § 2 Verfahren
 
-Wirtschaftsförderungsstelle
+<sup>1</sup> Die Wirtschaftsförderungsstelle beantragt dem Volkswirtschaftsdepartement die Mittel für die einzelbetrieblichen Förderungsbeiträge. Dieses prüft die Anträge und leitet sie bei Zustimmung zum Entscheid an die zuständigen Stellen auf Gemeinde-, Kantons- und Bundesebene weiter. \*
 
-§ 3
-1
-Der Regierungsrat überträgt die Führung der Wirtschaftsförde- Leistungsauftrag
-rungsstelle mit einem Leistungsauftrag Dritten.
-2
-Der Leistungsauftrag umfasst insbesondere Angaben über:
+# 2 Wirtschaftsförderungsmassnahmen
 
-Amtsblatt 1999, S. 281.
-Schaffhauser Rechtsbuch 1997
+## 2.1 Wirtschaftsförderungsstelle
 
-1/2009
+###### § 3 Leistungsauftrag
 
-1
+<sup>1</sup> Der Regierungsrat überträgt die Führung der Wirtschaftsförderungsstelle mit einem Leistungsauftrag Dritten.
 
-900.101
+<sup>2</sup> Der Leistungsauftrag umfasst insbesondere Angaben über:
 
-V zum Wirtschaftsförderungsgesetz
-a) allgemeine Grundsätze der Zusammenarbeit;
-b) Zielsetzungen und Leistungen in den Bereichen StandortMarketing, Betreuung ansässiger Unternehmen, Ansiedlung
-neuer Unternehmen, Technologietransfer, Jungunternehmerförderung und Wohnort-Marketing; 3)
-c) Form und Höhe der Vergütungen; 3)
-d) Budget und Mittelverwendung;
-e) Controlling/Berichterstattung;
-f) Dauer und Kündigung der Mandatsvereinbarung;
-g) Schweigepflicht.
-3
-Jede Änderung des Leistungsauftrags bedarf der Schriftform.
+- a) allgemeine Grundsätze der Zusammenarbeit
+- b) \* Zielsetzungen und Leistungen in den Bereichen Standort-Marketing, Betreuung ansässiger Unternehmen, Ansiedlung neuer Unternehmen, Technologietransfer, Jungunternehmerförderung und Wohnort-Marketing
+- c) \* Form und Höhe der Vergütungen
+- d) Budget und Mittelverwendung
+- e) Controlling / Berichterstattung
+- f) Dauer und Kündigung der Mandatsvereinbarung
+- g) Schweigepflicht
 
-Kostenbeteiligung
+<sup>3</sup> Jede Änderung des Leistungsauftrags bedarf der Schriftform.
 
-Finanzierung
+###### § 4 Kostenbeteiligung
 
-§ 4
-Betrauen Gemeinden oder Dritte die Wirtschaftsförderungsstelle
-mit über den Leistungsauftrag hinausgehenden Aufgaben, haben
-sie die entsprechenden Kosten zu übernehmen.
-§ 5
-Die Kosten für die Führung der Wirtschaftsförderungsstelle werden
-durch den Staatsbeitrag gemäss Art. 9 des Wirtschaftsförderungsgesetzes sowie die Beteiligungen von Gemeinden und Dritten gedeckt.
+<sup>1</sup> Betrauen Gemeinden oder Dritte die Wirtschaftsförderungsstelle mit über den Leistungsauftrag hinausgehenden Aufgaben, haben sie die entsprechenden Kosten zu übernehmen.
 
-2.
+###### § 5 Finanzierung
 
-Innovation
+<sup>1</sup> Die Kosten für die Führung der Wirtschaftsförderungsstelle werden durch den Staatsbeitrag gemäss Art. 9 des Wirtschaftsförderungsgesetzes sowie die Beteiligungen von Gemeinden und Dritten gedeckt.
 
-Forschung und
-Entwicklung
+## 2.2 Förderung einzelner Unternehmen
 
-2
+###### § 6 Innovation
 
-Förderung einzelner Unternehmen
+<sup>1</sup> Als innovativ gelten insbesondere Vorhaben, welche es den Unternehmen ermöglichen:
 
-§ 6
-Als innovativ gelten insbesondere Vorhaben, welche es den Unternehmen ermöglichen,
-a) ihre Produkte oder Dienstleistungen weiterzuentwickeln, neue
-Produkte herzustellen oder neue Verfahren oder Dienstleistungen einzuführen, um damit ihre Angebote den Entwicklungen
-und Möglichkeiten des Marktes entsprechend zu gestalten, oder
-b) Betriebe für Produktions- oder Dienstleistungszweige zu errichten, die in der Region nicht oder nur schwach vertreten sind.
-§ 7
-Die Unterstützung von Forschungs- und Entwicklungsvorhaben
-durch den Kanton setzt voraus, dass die Vorhaben von anerkannten Fachinstanzen positiv beurteilt werden.
-2
-... 2)
-1
+- a) ihre Produkte oder Dienstleistungen weiterzuentwickeln, neue Produkte herzustellen oder neue Verfahren oder Dienstleistungen einzuführen, um damit ihre Angebote den Entwicklungen und Möglichkeiten des Marktes entsprechend zu gestalten oder
+- b) Betriebe für Produktions- oder Dienstleistungszweige zu errichten, die in der Region nicht oder nur schwach vertreten sind
 
-Schaffhauser Rechtsbuch 1997
+###### § 7 Forschung und Entwicklung
 
-900.101
+<sup>1</sup> Die Unterstützung von Forschungs- und Entwicklungsvorhaben durch den Kanton setzt voraus, dass die Vorhaben von anerkannten Fachinstanzen positiv beurteilt werden.
 
-V zum Wirtschaftsförderungsgesetz
+<sup>2</sup> … \*
 
-§ 8
-Die einzelbetrieblichen Förderungsbeiträge können ausgerichtet Formen
-werden in Form von:
-a) Beiträgen zum verbilligten Erwerb von Grundstücken (Boden,
-Bauten, Baurechte usw.) zur Nutzung als Produktionsstätten;
-b) Arbeitsplatzbeiträgen;
-c) Bürgschaften für längstens acht Jahre;
-d) Zinskostenzuschüssen für höchstens fünf Jahre;
-e) Darlehen für höchstens fünf Jahre;
-f) Beiträgen zur Ermässigung von Gebühren und Tarifen;
-g) … 6)
-2
-Die Förderungsbeiträge werden pro Vorhaben beschränkt auf:
-a) Bürgschaften in der Höhe von höchstens 1/3 der Totalkosten
-des Vorhabens, jedoch maximal 500'000 Franken, und
-b) andere geldwerte Leistungen von zusammen höchstens
-500'000 Franken.
-3
-Bei Vorhaben von besonderer volkswirtschaftlicher Bedeutung für
-den Kanton können die Höchstgrenzen ausnahmsweise überschritten werden. 5)
-1
+###### § 8 Formen
 
-§ 9
-Die mit der Ausrichtung von einzelbetrieblichen Förderungsbeiträ- Leistungsgen verbundenen Auflagen werden in einer mit der Wirtschaftsför- vereinbarung
-derungsstelle abzuschliessenden Leistungsvereinbarung festgelegt.
-2
-Förderungsbeiträge können insbesondere von folgenden Auflagen
-abhängig gemacht werden:
-a) Tätigung von betragsmässig festgelegten Investitionen;
-b) Erhaltung oder Schaffung einer bestimmten Anzahl von Arbeitsplätzen;
-c) Besetzung von Arbeitsplätzen durch Personen mit Wohnsitz im
-Kanton Schaffhausen;
-d) Einräumung von Vorkaufs- und Rückkaufsrechten an mit öffentlichen Mitteln mitfinanzierten Grundstücken;
-e) Berücksichtigung von Unternehmen der Region bei Auftragsund Arbeitsvergebungen, sofern sie konkurrenzfähig offerieren;
-f) Verpflichtung zur Aufrechterhaltung eines definierten Grundangebots. 4)
-3
-Die orts- und branchenüblichen Arbeitsbedingungen sind einzuhalten.
-4
-Sind einzelbetriebliche Förderungsbeiträge aufgrund von irreführenden Angaben bezogen worden, fordert das Volkswirtschaftsdepartement auf Antrag der Wirtschaftsförderungsstelle die geleistete
-Hilfe ganz oder anteilmässig, inklusive Zinsen, zurück.
-1
+<sup>1</sup> Die einzelbetrieblichen Förderungsbeiträge können namentlich ausgerichtet werden in Form von: \*
 
-Schaffhauser Rechtsbuch 1997
+- a) Beiträgen zum verbilligten Erwerb von Grundstücken (Boden, Bauten, Baurechte usw.) zur Nutzung als Produktionsstätten
+- b) Arbeitsplatzbeiträgen
+- c) Bürgschaften für längstens acht Jahre
+- d) Zinskostenzuschüssen für höchstens fünf Jahre
+- e) Darlehen für höchstens fünf Jahre
+- f) Beiträgen zur Ermässigung von Gebühren und Tarifen
+- g) \* …
 
-1/2009
+<sup>2</sup> Die Förderungsbeiträge werden pro Vorhaben beschränkt auf:
 
-3
+- a) Bürgschaften in der Höhe von höchstens ⅓ der Totalkosten des Vorhabens, jedoch maximal Fr. 500'000.00 und
+- b) andere geldwerte Leistungen von zusammen höchstens Fr. 500'000.00
 
-900.101
+<sup>3</sup> Bei Vorhaben von besonderer volkswirtschaftlicher Bedeutung für den Kanton können die Höchstgrenzen ausnahmsweise überschritten werden. \*
 
-V zum Wirtschaftsförderungsgesetz
-5
-Werden die mit der Leistungsvereinbarung eingegangenen Verpflichtungen nicht oder nicht vollständig eingehalten, wird die Vereinbarung gekündigt. In diesem Fall sind die ausgerichteten Förderungsbeiträge vom Volkswirtschaftsdepartement auf Antrag der
-Wirtschaftsförderungsstelle ganz oder teilweise zurückzufordern.
+###### § 9 \* Leistungsvereinbarung
 
-Pflichten
+<sup>1</sup> Förderungsbeiträge können insbesondere von folgenden Auflagen abhängig gemacht werden:
 
-§ 10
-1
-Wer um Ausrichtung von einzelbetrieblichen Förderungsbeiträgen
-ersucht, hat der Wirtschaftsförderungsstelle für die Beurteilung des
-Vorhabens sämtliche notwendigen Auskünfte zu erteilen und Unterlagen einzureichen sowie Einblick in die Geschäftsbücher zu gewähren.
-2
-Insbesondere sind folgende Unterlagen beizubringen:
-a) ein Businessplan;
-b) der Nachweis, dass das Vorhaben die sachlichen Voraussetzungen von Art. 5 des Wirtschaftsförderungsgesetzes erfüllt
-und
-c) Verträge über eine allfällige Kreditgewährung. 3)
+- a) Tätigung von betragsmässig festgelegten Investitionen
+- b) Erhaltung oder Schaffung einer bestimmten Anzahl von Arbeitsplätzen
+- c) Besetzung von Arbeitsplätzen durch Personen mit Wohnsitz im Kanton Schaffhausen
+- d) Einräumung von Vorkaufs- und Rückkaufsrechten an mit öffentlichen Mitteln mitfinanzierten Grundstücken
+- e) Berücksichtigung von Unternehmen der Region bei Kooperationen sowie bei Auftrags- und Arbeitsvergaben
+- f) Verpflichtung zur Aufrechterhaltung eines definierten Grundangebots
 
-3.
+<sup>2</sup> Die orts- und branchenüblichen Arbeitsbedingungen sind einzuhalten.
 
-Kantonale
-Leistungen
+<sup>3</sup> Werden einzelbetriebliche Förderungsbeiträge zu Unrecht bezogen oder werden die mit der Leistungsvereinbarung eingegangenen Verpflichtungen nicht oder nicht vollständig eingehalten, werden die einzelbetrieblichen Förderungsbeiträge ganz oder teilweise widerrufen und die Vereinbarung wird gekündigt. In diesem Fall werden die zu viel ausgerichteten Förderungsbeiträge vom Volkswirtschaftsdepartement zurückgefordert.
 
-Wirtschaftsförderungsprogramme des Bundes
+###### § 10 Pflichten
 
-§ 11
-In Einzelfällen kann der Regierungsrat Massnahmen treffen, die
-über die vom Bund geforderten kantonalen Leistungen hinausgehen.
+<sup>1</sup> Wer um Ausrichtung von einzelbetrieblichen Förderungsbeiträgen ersucht, hat der Wirtschaftsförderungsstelle für die Beurteilung des Vorhabens sämtliche notwendigen Auskünfte zu erteilen und Unterlagen einzureichen sowie Einblick in die Geschäftsbücher zu gewähren.
 
-III. Schlussbestimmungen und Inkrafttreten
+<sup>2</sup> Insbesondere sind folgende Unterlagen beizubringen: \*
 
-Inkrafttreten
+- a) ein Businessplan
+- b) der Nachweis, dass das Vorhaben die sachlichen Voraussetzungen von Art. 5 des Wirtschaftsförderungsgesetzes erfüllt
+- c) Verträge über eine allfällige Kreditgewährung und
+- d) Verträge über allfällige Kooperationen
 
-§ 12
-1
-Diese Verordnung tritt am 1. März 1999 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+## 2.3 Wirtschaftsförderungsprogramme des Bundes
 
-Fussnoten:
-1) Amtsblatt 1999, S. 281.
-2) Aufgehoben durch V vom 11. Mai 1999, in Kraft getreten am 15. Mai
-1999 (Amtsblatt 1999, S. 705).
-3) Fassung gemäss RRB vom 18. Dezember 2001, in Kraft getreten am
-1. Januar 2002 (Amtsblatt 2001, S. 1930).
+###### § 11 Kantonale Leistungen
 
-4
+<sup>1</sup> In Einzelfällen kann der Regierungsrat Massnahmen treffen, die über die vom Bund geforderten kantonalen Leistungen hinausgehen.
 
-Schaffhauser Rechtsbuch 1997
+# 3 Schlussbestimmungen und Inkrafttreten
 
-900.101
+###### § 12 Inkrafttreten
 
-V zum Wirtschaftsförderungsgesetz
-4) Eingefügt durch RRB vom 18. Dezember 2001, in Kraft getreten am
-1. Januar 2002 (Amtsblatt 2001, S. 1930).
-5) Fassung gemäss RRB vom 9. Mai 2006, in Kraft getreten am 1. Mai
-2006 (Amtsblatt 2006, S. 679).
-6) Aufgehoben durch RRB vom 26. August 2008, in Kraft getreten am
-1. September 2008 (Amtsblatt 2008, S. 1211).
-7) Letzter Satz aufgehoben durch RRB vom 11. November 2008, in
-Kraft getreten am 11. November 2008 (Amtsblatt 2008, S. 1666).
+<sup>1</sup> Diese Verordnung tritt am 1. März 1999 in Kraft.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
 
-1/2009
+Abl. 1999, S. 281
 
-5
+# Änderungstabelle - Nach Beschluss
 
-900.101
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.02.1999 | 01.03.1999 | Erlass | Erstfassung | Abl. 1999, S. 281 |
+| 11.05.1999 | 15.05.1999 | § 7 Abs. 2 | aufgehoben | Abl. 1999, S. 705 |
+| 18.12.2001 | 01.01.2002 | § 3 Abs. 2, b) | geändert | Abl. 2001, S. 1930 |
+| 18.12.2001 | 01.01.2002 | § 3 Abs. 2, c) | geändert | Abl. 2001, S. 1930 |
+| 09.05.2006 | 01.05.2006 | § 8 Abs. 3 | geändert | Abl. 2006, S. 679 |
+| 26.08.2008 | 01.09.2008 | § 8 Abs. 1, g) | aufgehoben | Abl. 2008, S. 1211 |
+| 11.11.2008 | 11.11.2008 | § 2 Abs. 1 | geändert | Abl. 2008, S. 1666 |
+| 22.09.2020 | 01.10.2020 | § 8 Abs. 1 | geändert | Abl. 2020, S. 1629 |
+| 22.09.2020 | 01.10.2020 | § 9 | totalrevidiert | Abl. 2020, S. 1629 |
+| 22.09.2020 | 01.10.2020 | § 10 Abs. 2 | geändert | Abl. 2020, S. 1629 |
 
-6
+# Änderungstabelle - Nach Artikel
 
-V zum Wirtschaftsförderungsgesetz
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.02.1999 | 01.03.1999 | Erstfassung | Abl. 1999, S. 281 |
+| § 2 Abs. 1 | 11.11.2008 | 11.11.2008 | geändert | Abl. 2008, S. 1666 |
+| § 3 Abs. 2, b) | 18.12.2001 | 01.01.2002 | geändert | Abl. 2001, S. 1930 |
+| § 3 Abs. 2, c) | 18.12.2001 | 01.01.2002 | geändert | Abl. 2001, S. 1930 |
+| § 7 Abs. 2 | 11.05.1999 | 15.05.1999 | aufgehoben | Abl. 1999, S. 705 |
+| § 8 Abs. 1 | 22.09.2020 | 01.10.2020 | geändert | Abl. 2020, S. 1629 |
+| § 8 Abs. 1, g) | 26.08.2008 | 01.09.2008 | aufgehoben | Abl. 2008, S. 1211 |
+| § 8 Abs. 3 | 09.05.2006 | 01.05.2006 | geändert | Abl. 2006, S. 679 |
+| § 9 | 22.09.2020 | 01.10.2020 | totalrevidiert | Abl. 2020, S. 1629 |
+| § 10 Abs. 2 | 22.09.2020 | 01.10.2020 | geändert | Abl. 2020, S. 1629 |
 
-Schaffhauser Rechtsbuch 1997
+[^1]: Amtsblatt 1999, S. 281.
