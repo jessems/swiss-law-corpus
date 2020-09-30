@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "217"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/10664/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/252466/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2858"
 format: "pdf"
 ---
@@ -14,11 +14,10 @@ format: "pdf"
 1
 
 Notariatsgesetz
-Vom 22. März 2012 (Stand 1. November 2012)
-
+Vom 22. März 2012 (Stand 1. Oktober 2020)
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf Art. 55 Schlusstitel des Schweizerischen Zivilgesetzbuches vom
-10. Dezember 19071) und § 63 Abs. 1 der Verfassung des Kantons BaselLandschaft vom 17. Mai 19842),
+gestützt auf Art. 55 und 55a Schlusstitel des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071) und § 63 Abs. 1 der Verfassung des Kantons
+Basel-Landschaft vom 17. Mai 19842), *
 beschliesst:3)
 
 1 Geltungsbereich, Notariatsbewilligung
@@ -52,7 +51,7 @@ d.
 zur Berufsausübung notwendige körperliche und geistige Eigenschaften;
 
 1) SR 210
-2) GS 29.276, SGS 100
+2) SGS 100
 3) In der Volksabstimmung vom 17. Juni 2012 angenommen. Vom Regierungsrat erwahrt am 16. Oktober 2012.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -188,7 +187,7 @@ Die Beurkundung von Rechtsgeschäften, die offensichtlich einen unmöglichen ode
 § 14
 Ausstandspflicht
 1
-Die Notarin oder der Notar hat in den Ausstand zu treten, wenn das zu beur kundende Rechtsgeschäft:
+Die Notarin oder der Notar hat in den Ausstand zu treten, wenn das zu beurkundende Rechtsgeschäft:
 a.
 sie oder ihn selbst, die Ehegattin oder den Ehegatten, die Verlobte oder
 den Verlobten, die eingetragene Partnerin oder den eingetragenen Partner, die Lebenspartnerin oder den Lebenspartner, die Verwandten und
@@ -238,7 +237,7 @@ und, im Falle der Beurkundung von Willenserklärungen, deren Handlungsbzw. Urtei
 Hat die Notarin oder der Notar Zweifel an der Urteilsfähigkeit einer Partei, verweigert sie oder er die Beurkundung, sofern nicht die Partei das Gutachten einer sachverständigen Person über das Bestehen der Urteilsfähigkeit beibringt.
 3
 Im Falle der Beurkundung von Willenserklärungen ermittelt die Notarin oder
-der Notar den Parteiwillen. Dabei weist sie oder er auf Widersprüche zu ge setzlichen Vorschriften hin und nimmt allenfalls von den Parteien einen Revers
+der Notar den Parteiwillen. Dabei weist sie oder er auf Widersprüche zu gesetzlichen Vorschriften hin und nimmt allenfalls von den Parteien einen Revers
 entgegen.
 4
 Im Falle von Sachbeurkundungen hat sich die Notarin oder der Notar von den
@@ -313,7 +312,7 @@ Beurkundungsakt
 Die öffentliche Urkunde ist von den mitwirkenden Personen selbst zu lesen
 oder durch die Notarin oder den Notar vorzulesen und nach der Bestätigung,
 der Inhalt entspreche dem Parteiwillen, zu unterzeichnen. Anschliessend hat
-die Notarin oder der Notar festzustellen, dass dies so geschehen ist, unter Bei fügung der eigenen Unterschrift nebst Notariatsstempel oder Notariatssiegel.
+die Notarin oder der Notar festzustellen, dass dies so geschehen ist, unter Beifügung der eigenen Unterschrift nebst Notariatsstempel oder Notariatssiegel.
 2
 Die Beurkundung ist ohne Unterbrechung durchzuführen.
 3
@@ -328,13 +327,13 @@ GS 37.1057
 
 217
 
-4
-
 Haben mehrere Personen die Urkunde zu unterschreiben, so muss die Unterzeichnung in der Regel gleichzeitig geschehen. Die Notarin oder der Notar
 kann Ausnahmen bewilligen. In diesem Falle erfolgt die Beurkundung durch die
 gleiche Notarin oder den gleichen Notar erst, nachdem alle Personen unterzeichnet haben.
 5
 Bei Sachbeurkundungen entfällt die Mitwirkung allenfalls handelnder Personen am Beurkundungsakt. Die Notarin oder der Notar bestätigt in solchen Fällen, dass sie oder er die zu beurkundenden Tatsachen, Vorgänge oder Zustände aufgrund eigener Wahrnehmung festgestellt hat und unterzeichnet die Urkunde unter Beifügung des Notariatsstempels oder des Notariatssiegels alleine.
+4
+
 § 23
 
 Beurkundungsakt bei körperlicher Beeinträchtigung einer mitwirkenden Person
@@ -445,6 +444,8 @@ zu paraphieren.
 Ausfertigungen der Urkunde
 1
 Werden von einer Urkunde mehrere beurkundete Originalexemplare ausgefertigt, so ist in allen Exemplaren deren Anzahl anzugeben.
+2
+Die Notarin oder der Notar kann nach den Vorgaben des Bundesrechts elektronische öffentliche Urkunden erstellen. *
 
 6 Beglaubigungen
 § 31
@@ -468,9 +469,6 @@ Datums sowie der Unterschrift und des Stempels der Beglaubigungsperson.
 2
 Die Beglaubigung von Abschriften und Auszügen erfolgt durch die Feststellung der Übereinstimmung mit dem Originaldokument und der Beifügung des
 Ortes, des Datums sowie der Unterschrift und des Stempels der Beglaubigungsperson.
-3
-Die Beglaubigung kann in jeder Sprache abgefasst werden, derer die Notarin
-oder der Notar selber mächtig ist.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1057
@@ -479,12 +477,17 @@ GS 37.1057
 
 217
 
+Die Beglaubigung kann in jeder Sprache abgefasst werden, derer die Notarin
+oder der Notar selber mächtig ist.
 4
-
 Für Unterschrifts- und Dokumentenbeglaubigungen kann ein Stempel oder
 ein nicht ablösbarer Aufkleber mit dem Beglaubigungstext verwendet werden.
+4bis
+Die Notarin oder der Notar kann nach den Vorgaben des Bundesrechts
+elektronische Beglaubigungen erstellen. *
 5
 Im Übrigen gelten die Bestimmungen über die öffentliche Beurkundung sinngemäss für die Beglaubigung.
+3
 
 7 Amtsführung der Notarinnen und Notare
 § 34
@@ -516,12 +519,6 @@ Mehrere Notarinnen und Notare können ein gemeinsames Büro führen.
 2
 Jede Notarin und jeder Notar übt das Notariat auf eigene Verantwortlichkeit
 aus und hat die eigenen Akten anzulegen und Protokolle zu führen.
-§ 38
-Übernahme des Notariatsbüros
-1
-Wird das Büro einer Notarin oder eines Notars durch eine andere Notarin
-bzw. einen anderen Notar übernommen, können Belegsammlung, Urkundenprotokolle und die Klientendossiers durch die übernehmende Person archiviert
-werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -531,8 +528,13 @@ GS 37.1057
 
 217
 
+§ 38
+Übernahme des Notariatsbüros
+1
+Wird das Büro einer Notarin oder eines Notars durch eine andere Notarin
+bzw. einen anderen Notar übernommen, können Belegsammlung, Urkundenprotokolle und die Klientendossiers durch die übernehmende Person archiviert
+werden.
 2
-
 Der Notariatskommission ist ein Inventar über die übernommene Belegsammlung und die Urkundenprotokolle sowie Amtsstempel und gegebenenfalls
 Amtssiegel der zurückgetretenen Notarin oder des zurückgetretenen Notars
 auszuhändigen.
@@ -568,12 +570,6 @@ Bei Vermögensverwaltungen und anderen Aufträgen, deren Durchführung
 längere Zeit in Anspruch nimmt, sind der Kundschaft periodisch, mindestens
 einmal jährlich, Rechnungsauszüge zuzustellen und durch sie anerkennen zu
 lassen.
-§ 42
-Aktenführung
-1
-Die Notarinnen und Notare führen für die Notariatsgeschäfte eine von den
-anderen Geschäften separate Aktensammlung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1057
@@ -582,8 +578,12 @@ GS 37.1057
 
 217
 
+§ 42
+Aktenführung
+1
+Die Notarinnen und Notare führen für die Notariatsgeschäfte eine von den
+anderen Geschäften separate Aktensammlung.
 2
-
 Die Aktensammlung enthält:
 a.
 die Belegsammlung, umfassend die Urkunden und die dazugehörigen
@@ -627,14 +627,12 @@ Der Regierungsrat erlässt Bestimmungen über die Gestaltung der Statistik.
 Gebühren
 1
 Die Notarinnen und Notare beziehen für die Beurkundungen und die damit
-verbundenen Beratungen Gebühren, die sich nach dem Aufwand und nach ei nem angemessenen Stundenansatz richten. Der Regierungsrat erlässt den
+verbundenen Beratungen Gebühren, die sich nach dem Aufwand und nach einem angemessenen Stundenansatz richten. Der Regierungsrat erlässt den
 Gebührentarif.
 2
 Gegen Gebührenrechnungen kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. Die Gebührenrechnung ist mit einer Rechtsmittelbelehrung zu versehen.
 3
 Die Notariatsgebühren können auf Gesuch hin ermässigt oder vollständig erlassen werden, wenn ein finanzieller Härtefall vorliegt.
-4
-Die Notarinnen und Notare entscheiden über Gesuche um Gebührenermässigung. Gegen diesen Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1057
@@ -643,11 +641,13 @@ GS 37.1057
 
 217
 
+Die Notarinnen und Notare entscheiden über Gesuche um Gebührenermässigung. Gegen diesen Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
 5
-
 Der Regierungsrat entscheidet über Gesuche um vollständigen Gebührenerlass.
 6
 Für vollständig erlassene Gebühren haben die Notarinnen und Notare Anspruch auf Erstattung gegenüber dem Kanton. Eine blosse Gebührenermässigung begründet keinen derartigen Anspruch.
+4
+
 § 46
 Kostenvorschuss
 1
@@ -672,7 +672,7 @@ Streitigkeiten über Haftpflichtansprüche entscheiden die ordentlichen Gerichte
 Aufsicht
 1
 Die Notariatskommission übt die Aufsicht über die Notarinnen und Notare
-aus. Sie erlässt Weisungen über die Amtsführung und führt periodisch Inspek tionen durch.
+aus. Sie erlässt Weisungen über die Amtsführung und führt periodisch Inspektionen durch.
 2
 Der Regierungsrat entscheidet über Beschwerden im Beurkundungswesen.
 § 49
@@ -682,10 +682,6 @@ Die Notariatskommission kontrolliert periodisch die Amtsführung der Notarinnen 
 2
 Für die Revision der Buchhaltung können auf Kosten der Notarin oder des
 Notars externe Fachleute beigezogen werden.
-3
-Die Notarin oder der Notar kann eine Revisionsstelle mit der Revision der
-Buchhaltung beauftragen und deren Bericht der Notariatskommission vorlegen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1057
@@ -694,9 +690,12 @@ GS 37.1057
 
 217
 
+Die Notarin oder der Notar kann eine Revisionsstelle mit der Revision der
+Buchhaltung beauftragen und deren Bericht der Notariatskommission vorlegen.
 4
-
 Der Regierungsrat erlässt Bestimmungen über den Inhalt und die Durchführung der Inspektionen sowie über die Revision der Buchhaltung.
+3
+
 § 50
 Disziplinartatbestände, Disziplinarmassnahmen
 1
@@ -742,10 +741,6 @@ Die Notariatskommission kann weitere Erhebungen durchführen. Der Entscheid ist 
 Gegen Entscheide der Notariatskommission kann innert 10 Tagen beim
 Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde
 erhoben werden.
-§ 54
-Verjährung der Disziplinarverstösse
-1
-Pflichtverletzungen verjähren 5 Jahre nach ihrer Begehung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -755,8 +750,11 @@ GS 37.1057
 
 217
 
+§ 54
+Verjährung der Disziplinarverstösse
+1
+Pflichtverletzungen verjähren 5 Jahre nach ihrer Begehung.
 2
-
 Wenn in der gleichen Sache ein Strafverfahren eingeleitet wird, ruht die Verjährung bis zum Zeitpunkt der Rechtskraft des endgültigen Entscheides.
 
 9 Erlöschen, Entzug und Sistierung der Notariatsbewilligung
@@ -799,11 +797,7 @@ Gegen diesen Entscheid kann innert 10 Tagen beim Regierungsrat Beschwerde erhobe
 Bei Erlöschen oder Sistierung der Notariatsbewilligung trifft die Notariatskommission die notwendigen Massnahmen zum Abschluss der offenen Geschäfte.
 Sie errichtet ein Inventar und zieht Amtsstempel, gegebenenfalls Amtssiegel,
 Aktensammlung und Protokolle ein, archiviert sie und veranlasst die Veröffentlichung im Amtsblatt des Kantons Basel-Landschaft.
-§ 58
-Berufsaufgabe
-1
-Gibt eine Notarin oder ein Notar den Beruf auf, teilt sie oder er dies der Notariatskommission mit und übergibt dieser Belegsammlung, Urkundenprotokolle
-sowie Amtsstempel und gegebenenfalls den Amtssiegel.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1057
@@ -812,8 +806,12 @@ GS 37.1057
 
 217
 
+§ 58
+Berufsaufgabe
+1
+Gibt eine Notarin oder ein Notar den Beruf auf, teilt sie oder er dies der Notariatskommission mit und übergibt dieser Belegsammlung, Urkundenprotokolle
+sowie Amtsstempel und gegebenenfalls den Amtssiegel.
 2
-
 Die Klientendossiers werden bis zum Ablauf der ordentlichen Aufbewahrungsfrist durch die Notarin bzw. den Notaren aufbewahrt.
 
 10 Ergänzende Bestimmungen für Gemeindenotarinnen und
@@ -834,14 +832,25 @@ und Notaren der Gemeinden.
 Verantwortlichkeit
 1
 Die Verantwortlichkeit der Notarinnen und Notaren der Gemeinden richtet
-sich nach dem Haftungsgesetz vom 24. April 20081) .
+sich nach dem Haftungsgesetz vom 24. April 20084) .
 § 62
 Gebühren
 1
-Für die Gebührenerhebung findet die Verordnung vom 8. Januar 1991 2) über
+Für die Gebührenerhebung findet die Verordnung vom 8. Januar 1991 5) über
 die Gebühren zum Zivilrecht Anwendung.
 
+4) GS 36.732, SGS 105
+5) GS 30.491, SGS 211.71
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.1057
+
+217
+
+17
 11 Schlussbestimmungen
+
 § 63
 Übergangsbestimmung betr. Notariatsprüfung
 1
@@ -851,20 +860,9 @@ der Notariatsprüfung befreit.
 2
 Notariatspraktika von mindestens 6 Monaten Dauer, die bis längstens zum
 31. Dezember 2013 bei einer Bezirksschreiberei abgeschlossen wurden, werden für die Zulassung zur Notariatsprüfung anerkannt.
-1) GS 36.732, SGS 105
-2) GS 30.491, SGS 211.71
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.1057
-
-217
-
-17
 3
-
 Hat eine Kandidatin oder ein Kandidat die Notariatsprüfung erstmalig unter
-der Geltung des Notariatsgesetzes vom 28. September 1997 2) nicht bestanden,
+der Geltung des Notariatsgesetzes vom 28. September 1997 6) nicht bestanden,
 so wird sie bzw. er nach insgesamt dreimaligem Nichtbestehen der Prüfung
 nicht mehr zugelassen.
 § 64
@@ -875,18 +873,18 @@ Die für die laufende Amtsperiode gewählten Mitglieder der Notariatsprüfungsko
 § 65
 Aufhebung bisherigen Rechts
 1
-Das Notariatsgesetz vom 28. September 19973) wird aufgehoben.
+Das Notariatsgesetz vom 28. September 19977) wird aufgehoben.
 § 66
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes. 4)
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.8)
 2
-Das Gesetz bedarf der Genehmigung des Bundesrates. 5)
+Das Gesetz bedarf der Genehmigung des Bundesrates.9)
 
-2)
-3)
-4)
-5)
+6)
+7)
+8)
+9)
 
 GS 33.98
 GS 33.98
@@ -901,8 +899,8 @@ GS 37.1057
 
 18
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -921,6 +919,46 @@ Erlass
 Erstfassung
 
 GS 37.1057
+
+11.06.2020
+
+01.10.2020
+
+Ingress
+
+geändert
+
+GS 2020.067
+
+11.06.2020
+
+01.10.2020
+
+§ 30 Abs. 2
+
+eingefügt
+
+GS 2020.067
+
+11.06.2020
+
+01.10.2020
+
+§ 33 Abs. 4bis
+
+eingefügt
+
+GS 2020.067
+
+11.06.2020
+
+01.10.2020
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2020.067
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -930,10 +968,10 @@ GS 37.1057
 
 19
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -951,6 +989,46 @@ Erstfassung
 
 GS 37.1057
 
+Ingress
+
+11.06.2020
+
+01.10.2020
+
+geändert
+
+GS 2020.067
+
+§ 30 Abs. 2
+
+11.06.2020
+
+01.10.2020
+
+eingefügt
+
+GS 2020.067
+
+§ 33 Abs. 4bis
+
+11.06.2020
+
+01.10.2020
+
+eingefügt
+
+GS 2020.067
+
+Anhang 1
+
+11.06.2020
+
+01.10.2020
+
+Name und Inhalt geändert
+
+GS 2020.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1057
@@ -959,97 +1037,85 @@ Erlasstitel:
 
 Notariatsgesetz
 
-2
-
 SGS-Nr.
 
 217
-
-Mit diesem Gesetz aufgehoben wurde:
 
 GS-Nr.
 
 37.1057
 
-Erlassdatum 22. März 2012 (LRV 2011-296)
+Erlassdatum
 
+22.03.2012 (LRV 2011/296)
+
+In Kraft seit
+
+01.11.2012
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+www.bl.ch
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit Bemerkungen
+
+11.06.2020
+
+2020.067
+
+01.10.2020 2019/796, elektron. Beurkundung /
+Beglaubigung
+
+Mit diesem Gesetz aufgehoben wurde:
 Erlasstitel
 
 Notariatsgesetz
-
-In Kraft seit
 
 SGS-Nr.
 
 217
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-
 GS-Nr.
 
 33.98
 
-www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Erlassdatum
 
-Erlassdatum 28. September 1997 (LRV 1996-178)
+18.09.1997 (Fehler in gedruckter Fassung: 28.09.1997 (LRV 96/178)
 
+Dauer:
+
+01.07.1998–31.10.2012
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
-
-Bemerkungen
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+In Kraft seit Bemerkungen
 
 23.09.2010
 
 37.256
 
-01.01.2011
-
-mit EG ZPO
-
-Datum
+01.01.2011 2010/114, EG ZPO
 
 16.11.2006
 
 36.211
 
-01.08.2007
-
-LRV 2005-052
+01.08.2007 2005/052, Totalrevision EG ZGB
 
 22.02.2001
 
 34.188
 
-01.04.2002
+01.04.2002 2000/090, Gerichtsreform
 
-LRV 2000-090
-
-18.05.2000
-
-33.1331
-
-01.10.2000
-
-LRV 1999-241
-
-1. November 2012
-
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
-
-Dauer:
-
-1. Juli 1998 - 1. November 2012
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+18.05.2000 33.1331 01.10.2000 1999-241, Anpassung an BGE
