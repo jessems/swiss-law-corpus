@@ -5,1496 +5,645 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/459"
 title: "Ordonnance du 22 juin 2011 sur les fondations de placement (OFP)"
 short: "OFP"
 lang: "fr"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20190801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-459-20190801-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/459/20201001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-459-20201001-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les fondations de placement
-
 831.403.2
+
+Ordonnance<br>sur les fondations de placement
 
 (OFP)
-des 10 et 22 juin 2011 (Etat le 1er août 2019)
+
+des 10 et 22 juin 2011 (Etat le 1<sup>er</sup> octobre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 53k de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité (LPP)1,
+
+vu l’art. 53*k* de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Cercle des investisseurs et statut d’investisseur
 
-Cercle des investisseurs et statut d’investisseur
-
-Art. 1
-
-Cercle des investisseurs
-(art. 53k, let. a, LPP)
+###### Art. 1 Cercle des investisseurs (art. 53k, let. a, LPP)
 
 Peuvent constituer le cercle des investisseurs d’une fondation de placement:
-a.
 
-les institutions de prévoyance et d’autres institutions exonérées d’impôt
-ayant leur siège en Suisse qui servent à la prévoyance professionnelle, et
+- a. les institutions de prévoyance et d’autres institutions exonérées d’impôt ayant leur siège en Suisse qui servent à la prévoyance professionnelle, et
+- b. les personnes qui administrent les placements collectifs des institutions selon la let. a, sont soumises à la surveillance de l’Autorité fédérale de surveillance des marchés financiers (FINMA) et ne placent dans la fondation que des fonds destinés à ces institutions.
 
-b.
+###### Art. 2 Statut d’investisseur (art. 53k, let. a et e, LPP)
 
-les personnes qui administrent les placements collectifs des institutions selon
-la let. a, sont soumises à la surveillance de l’Autorité fédérale de surveillance des marchés financiers (FINMA) et ne placent dans la fondation que
-des fonds destinés à ces institutions.
+<sup>1</sup> Quiconque veut être admis comme investisseur dans une fondation de placement présente à celle-ci une demande écrite d’admission attestant qu’il remplit les conditions fixées à l’art. 1. La fondation statue sur l’admission. Elle peut la refuser sans indiquer de motif.
 
-Art. 2
+<sup>2</sup> Le statut d’investisseur est acquis aussi longtemps que l'investisseur a au moins un droit ou s'est engagé à verser un capital déterminé.
 
-Statut d’investisseur
-(art. 53k, let. a et e, LPP)
+<sup>3</sup> La fondation applique l’égalité de traitement à tous les investisseurs.
 
-1 Quiconque veut être admis comme investisseur dans une fondation de placement
+# Section 2 Assemblée des investisseurs
 
-présente à celle-ci une demande écrite d’admission attestant qu’il remplit les conditions fixées à l’art. 1. La fondation statue sur l’admission. Elle peut la refuser sans
-indiquer de motif.
-2 Le statut d’investisseur est acquis aussi longtemps que l'investisseur a au moins un
+###### Art. 3 Convocation et déroulement (art. 53k, let. c et e, LPP)
 
-droit ou s'est engagé à verser un capital déterminé.
-3 La fondation applique l’égalité de traitement à tous les investisseurs.
+<sup>1</sup> Les art. 699, 700, 702, 702*a* et 703 du code des obligations[^2] s’appliquent par analogie à la convocation et au déroulement de l’assemblée des investisseurs.
 
-RO 2011 3407
-1
-RS 831.40
+<sup>2</sup> Le droit de vote des investisseurs est déterminé par leurs parts respectives à la fortune de placement.
 
-1
+###### Art. 4 Compétences inaliénables (art. 53k, let. c et e, LPP)
 
-831.403.2
+<sup>1</sup>
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+L’assemblée des investisseurs a les compétences inaliénables suivantes:
 
-Section 2
+- a. elle prend des décisions sur les demandes de modification des statuts adressées à l’autorité de surveillance;
+- b. elle approuve la modification du règlement de la fondation et des règlements spéciaux, y compris les directives de placement, sous réserve d’une délégation de la compétence réglementaire au conseil de fondation (art. 13, al. 3);
+- c.[^3] elle élit les membres du conseil de fondation;
+- d. elle choisit l’organe de révision;
+- e. elle approuve les comptes annuels;
+- f. elle approuve les filiales dans la fortune de base (art. 24, al. 2, let. b);
+- g. elle approuve les participations à des sociétés anonymes suisses non cotées dans la fortune de base (art. 25, al. 2);
+- h. elle prend des décisions sur les demandes adressées à l’autorité de surveillance pour dissoudre ou fusionner la fondation.
 
-Assemblée des investisseurs
+<sup>2</sup> Elle vote, lors de sa première assemblée, sur les statuts édictés lors de la création de la fondation et sur le règlement de celle-ci.
 
-Art. 3
+# Section 3 Conseil de fondation
 
-Convocation et déroulement
-(art. 53k, let. c et e, LPP)
+###### Art. 5 Composition et désignation (art. 53k, let. c, LPP)
 
-1 Les art. 699, 700, 702, 702a et 703 du code des obligations2 s’appliquent par
+<sup>1</sup> Le conseil de fondation comprend au moins trois spécialistes de la matière.
 
-analogie à la convocation et au déroulement de l’assemblée des investisseurs.
-2 Le droit de vote des investisseurs est déterminé par leurs parts respectives à la
+<sup>2</sup> Les membres et le président du conseil de fondation sont élus par l’assemblée des investisseurs. Le fondateur, l’entité juridique qui lui succède et les personnes qui entretiennent des liens économiques avec le fondateur ne peuvent pas représenter plus d’un tiers du conseil de fondation. L’assemblée des investisseurs peut prévoir dans les statuts de déléguer au conseil de fondation son droit d’élire le président.[^4]
 
-fortune de placement.
-Art. 4
+<sup>3</sup> Le fondateur nomme le premier conseil de fondation. Les statuts peuvent reconnaître au fondateur ou à l’entité juridique qui lui succède le droit de nommer un remplaçant en cas de démission prématurée d’un membre du conseil de fondation. Le mandat de ce membre dure jusqu’à la séance suivante de l’assemblée des investisseurs.[^5]
 
-Compétences inaliénables
-(art. 53k, let. c et e, LPP)
+###### Art. 6 Tâches et compétences (art. 53k, let. c, LPP)
 
-1 L’assemblée des investisseurs a les compétences inaliénables suivantes:
+<sup>1</sup> Le conseil de fondation exerce toutes les tâches et les compétences que la loi et les statuts de la fondation n’attribuent pas à l’assemblée des investisseurs.
 
-a.
+<sup>2</sup> Il veille notamment à ce que l’organisation soit appropriée.
 
-elle prend des décisions sur les demandes de modification des statuts adressées à l’autorité de surveillance;
+<sup>3</sup> Il veille à ce que le contrôle interne soit adapté à la taille et à la complexité de la fondation de placement et à ce que le contrôle des personnes auxquelles des tâches ont été déléguées soit suffisant. Il s’assure de l’indépendance des organes de contrôle.[^6]
 
-b.
+###### Art. 7 Délégation de tâches (art. 53k, let. c, LPP)
 
-elle approuve la modification du règlement de la fondation et des règlements
-spéciaux, y compris les directives de placement, sous réserve d’une délégation de la compétence réglementaire au conseil de fondation (art. 13, al. 3);
+<sup>1</sup> Les art. 51*b*, al. 1, LPP et 48*f* à 48*l*, à l’exception des art. 48*h*, al. 1, et 48*i*, al. 1, de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)[^7] s’appliquent par analogie aux personnes chargées de la gestion et de l’administration de la fondation de placement.
 
-c.3 elle élit les membres du conseil de fondation;
-d.
+<sup>2</sup>
 
-elle choisit l’organe de révision;
+Le conseil de fondation peut déléguer des tâches à des tiers si, en plus de l’al. 1, les conditions suivantes sont remplies:
 
-e.
+- a. il s’agit de tâches dont la délégation est autorisée par la loi et les statuts;
+- b. la délégation de tâches est consignée dans un contrat écrit;
+- c. l’art. 12 est respecté;
+- d.[^8] ...
 
-elle approuve les comptes annuels;
+<sup>3</sup> Toute tâche déléguée à des tiers ne peut être subdéléguée qu’à condition que le conseil de fondation l’ait approuvé au préalable et que les dispositions sur la délégation de tâches soient respectées. La fondation ou l’organe de révision doivent pouvoir continuer à assurer le contrôle et la vérification des tâches qui ont été déléguées.[^9]
 
-f.
+###### Art. 8 Prévention des conflits d’intérêts, actes juridiques passés avec des personnes proches (art. 53k, let. c, LPP)
 
-elle approuve les filiales dans la fortune de base (art. 24, al. 2, let. b);
+<sup>1</sup> Les art. 51*b*, al. 2, et 51*c* LPP, ainsi que les art. 48*h*, al. 2, et 48*i*, al. 2, OPP 2[^10] s’appliquent par analogie.
 
-g.
+<sup>2</sup> Les personnes chargées de l’administration ou de la gestion de la fortune de la fondation de placement ne peuvent pas être élues au conseil de fondation. Si le conseil de fondation délègue la gestion à des tiers, ceux-ci ne peuvent être représentés audit conseil.[^11]
 
-elle approuve les participations à des sociétés anonymes suisses non cotées
-dans la fortune de base (art. 25, al. 2);
+<sup>3</sup> Dans le cadre de leurs activités, les membres du conseil de fondation ne reçoivent aucune directive du fondateur ou de l’entité juridique qui lui succède. Ils ne votent pas sur les affaires dans lesquelles ils sont impliqués.[^12]
 
-h.
+<sup>4</sup> L’assemblée des investisseurs approuve le règlement sur la prévention des conflits d’intérêts et les actes juridiques passés avec des personnes proches. Elle peut prévoir dans ses statuts de déléguer ce droit au conseil de fondation.[^13]
 
-elle prend des décisions sur les demandes adressées à l’autorité de surveillance pour dissoudre ou fusionner la fondation.
+# Section 4 Organe de révision
 
-2 Elle vote, lors de sa première assemblée, sur les statuts édictés lors de la création
+###### Art. 9 Conditions (art. 53k, let. d, LPP)
 
-de la fondation et sur le règlement de celle-ci.
+Seules les entreprises agréées par l’Autorité fédérale de surveillance en matière de révision en qualité d’entreprises de révision soumises à la surveillance de l’État selon la loi du 16 décembre 2005 sur la surveillance de la révision[^14] peuvent exercer la fonction d’organe de révision.
 
-Section 3
+###### Art. 10 Tâches (art. 52c, 53k, let. d, et 62a, al. 2, let. a et b, LPP)
 
-Conseil de fondation
+<sup>1</sup> L’art. 52*c* LPP s’applique par analogie aux tâches de l’organe de révision.
 
-Art. 5
+<sup>2</sup> Pour les apports en nature, l’organe de révision examine le rapport au sens de l’art. 20, al. 3, et, pour les apports en nature en biens immobiliers, il vérifie de plus que l’art. 41, al. 4, est respecté.
 
-Composition et désignation
-(art. 53k, let. c, LPP)
+<sup>3</sup> Il apprécie aussi les motifs des fondations résultant de l’application de l’art. 41, al. 3 et 4, en relation avec les art. 92 et 93 de l’ordonnance du 22 novembre 2006 sur les placements collectifs de capitaux (OPCC)[^15].
 
-1 Le conseil de fondation comprend au moins trois spécialistes de la matière.
-2 Les membres et le président du conseil de fondation sont élus par l’assemblée des
+<sup>4</sup> Après la dissolution d’un groupe de placements, il confirme au conseil de fondation que les règles ont été respectées.
 
-investisseurs. Le fondateur, l’entité juridique qui lui succède et les personnes qui
-entretiennent des liens économiques avec le fondateur ne peuvent pas représenter
-2
-3
+<sup>5</sup> Il se conforme aux instructions de l’autorité de surveillance au sens de l’art. 62*a*, al. 2, LPP. Celle-ci peut ordonner à l’organe de révision d’examiner l’organisation détaillée et de rédiger un rapport. Elle peut, sur la base de ce rapport, renoncer à faire elle-même un examen.
 
-2
+<sup>6</sup> L'organe de révision peut effectuer des examens intermédiaires non annoncés.
 
-RS 220
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
+# Section 5 Experts chargés des estimations (art. 53k, let. c et d, LPP)
 
-Fondations de placement. O
+###### Art. 11
 
-831.403.2
+<sup>1</sup> Avant de constituer un groupe de placements immobiliers (art. 27), la fondation mandate au moins deux personnes physiques ou une personne morale dont le siège est en Suisse à titre d’experts chargés des estimations.
 
-plus d’un tiers du conseil de fondation. L’assemblée des investisseurs peut prévoir
-dans les statuts de déléguer au conseil de fondation son droit d’élire le président.4
-3 Le fondateur nomme le premier conseil de fondation. Les statuts peuvent recon-
+<sup>2</sup> Une personne au sens de l’al. 1 vérifie que les experts étrangers ont correctement appliqué les principes d’évaluation prescrits par le règlement dans leur examen des placements immobiliers à l’étranger et que le résultat de leur expertise est plausible.
 
-naître au fondateur ou à l’entité juridique qui lui succède le droit de nommer un
-remplaçant en cas de démission prématurée d’un membre du conseil de fondation.
-Le mandat de ce membre dure jusqu’à la séance suivante de l’assemblée des investisseurs.5
-Art. 6
+<sup>3</sup> Les experts ont les qualifications requises et sont indépendants. L’autorité de surveillance peut, à l’intention des fondations de placement, édicter des prescriptions dans le cas d’espèce.[^16]
 
-Tâches et compétences
-(art. 53k, let. c, LPP)
+# Section 6 Banque dépositaire (art. 53k, let. c et d, LPP)
 
-1 Le conseil de fondation exerce toutes les tâches et les compétences que la loi et les
+###### Art. 12
 
-statuts de la fondation n’attribuent pas à l’assemblée des investisseurs.
-2 Il veille notamment à ce que l’organisation soit appropriée.
-3 Il veille à ce que le contrôle interne soit adapté à la taille et à la complexité de la
+<sup>1</sup> La banque dépositaire est une banque au sens de l’art. 1, al. 1, de la loi du 8 novembre 1934 sur les banques (LB)[^17] ou une succursale d’une banque étrangère en Suisse au sens de l’art. 2, al. 1, let. a, LB.[^18]
 
-fondation de placement et à ce que le contrôle des personnes auxquelles des tâches
-ont été déléguées soit suffisant. Il s’assure de l’indépendance des organes de contrôle.6
-Art. 7
+<sup>2</sup> La fondation peut autoriser la banque dépositaire à transférer des parts de la fortune de placement à des tiers dépositaires ou à des dépositaires centraux en Suisse et à l’étranger, à condition que le choix et l’instruction des dépositaires ainsi que leur contrôle s’opèrent avec la diligence due.
 
-Délégation de tâches
-(art. 53k, let. c, LPP)
+# Section 7 Statuts de la fondation et examen préalable
 
-1 Les art. 51b, al. 1, LPP et 48f à 48l, à l’exception des art. 48h, al. 1, et 48i, al. 1, de
+###### Art. 13 Domaines de réglementation (art. 53k, let. c à e, LPP)
 
-l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)7 s’appliquent par analogie aux personnes chargées de la
-gestion et de l’administration de la fondation de placement.
-2 Le conseil de fondation peut déléguer des tâches à des tiers si, en plus de l’al. 1, les
+<sup>1</sup> L’assemblée des investisseurs règle tous les domaines déterminants pour la fondation, notamment l’organisation de celle-ci, l’activité de placement et les droits des investisseurs.
 
-conditions suivantes sont remplies:
-a.
+<sup>2</sup> L’autorité de surveillance peut exiger que des domaines non pris en compte soient réglementés explicitement dans les statuts ou dans le règlement de la fondation. Elle peut obliger les fondations à modifier leur réglementation au nom de la sécurité du droit ou de la transparence.
 
-il s’agit de tâches dont la délégation est autorisée par la loi et les statuts;
+<sup>3</sup>
 
-b.
+Les statuts peuvent déléguer au conseil de fondation la tâche de réglementer les domaines suivants:
 
-la délégation de tâches est consignée dans un contrat écrit;
+- a.[^19] ...
+- b. les experts chargés des estimations (art. 11);
+- c. la banque dépositaire (art. 12);
+- d. le placement de la fortune de placement (art. 14);
+- e. la gestion et l’organisation détaillée (art. 15);
+- f. les émoluments et les frais (art. 16);
+- g. l’évaluation (art. 41);
+- h. la constitution et la suppression des groupes de placement (art. 43).
 
-c.
+<sup>4</sup> Le conseil de fondation consigne sa réglementation dans un règlement spécial. Il ne peut pas déléguer à des tiers la compétence réglementaire.
 
-l’art. 12 est respecté;
+###### Art. 14 Placement de la fortune de placement (art. 53k, let. c et d, LPP)
 
-d.8 …
-3 Toute tâche déléguée à des tiers ne peut être subdéléguée qu’à condition que le
+La fondation édicte, pour chaque groupe de placements, des directives de placement qui exposent de manière claire et complète l’axe de placement, les placements autorisés et les restrictions de placement applicables.
 
-conseil de fondation l’ait approuvé au préalable et que les dispositions sur la délégation de tâches soient respectées. La fondation ou l’organe de révision doivent pou-
+###### Art. 15 Gestion et organisation détaillée (art. 53k, let. c, LPP)
 
-4
-5
-6
-7
-8
+<sup>1</sup> Les statuts contiennent une réglementation de principe sur les tâches du conseil de fondation, y compris de la tâche de contrôle et de ses compétences de délégation. La réglementation de l’organisation détaillée précise la réglementation de principe et indique les tâches que le conseil de fondation ne peut déléguer.
 
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-RS 831.441.1
-Abrogée par le ch. I de l’O du 21 juin 2019, avec effet au 1er août 2019 (RO 2019 2221).
+<sup>2</sup> La réglementation de l’organisation détaillée fixe les droits et les devoirs des autres personnes chargées de la gestion et de son contrôle.
 
-3
+<sup>3</sup> Elle est adaptée aux particularités de la fondation.
 
-831.403.2
+###### Art. 16 Émoluments et frais (art. 53k, let. c à e, LPP)
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+<sup>1</sup> La fondation édicte des dispositions sur le prélèvement des émoluments et l’imputation d’autres frais à la charge des groupes de placements.
 
-voir continuer à assurer le contrôle et la vérification des tâches qui ont été déléguées.9
-Art. 8
+<sup>2</sup> Le type et le montant des émoluments, ainsi que les bases pour leur prélèvement et l’imputation des frais sont présentés de manière compréhensible.
 
-Prévention des conflits d’intérêts, actes juridiques passés
-avec des personnes proches
-(art. 53k, let. c, LPP)
+###### Art. 17 Examen préalable par l’autorité de surveillance (art. 53k, let. c et d, LPP)
 
-1 Les art. 51b, al. 2, et 51c LPP, ainsi que les art. 48h, al. 2, et 48i, al. 2, OPP 210
+<sup>1</sup>
 
-s’appliquent par analogie.
-2 Les personnes chargées de l’administration ou de la gestion de la fortune de la fon-
+Nécessitent un examen préalable par l’autorité de surveillance:
 
-dation de placement ne peuvent pas être élues au conseil de fondation. Si le conseil
-de fondation délègue la gestion à des tiers, ceux-ci ne peuvent être représentés audit
-conseil.11
-3 Dans le cadre de leurs activités, les membres du conseil de fondation ne reçoivent
+- a. les propositions de modification des statuts avant que l’assemblée des investisseurs ne se prononce sur celles-ci;
+- b. les modifications des dispositions réglementaires que le conseil de fondation soumet au vote de l’assemblée des investisseurs;
+- c.[^20] les directives de placement sur les groupes de placements dans le domaine des biens immobiliers à l’étranger, des infrastructures ou des placements alternatifs, et leurs modifications.
 
-aucune directive du fondateur ou de l’entité juridique qui lui succède. Ils ne votent
-pas sur les affaires dans lesquelles ils sont impliqués.12
-4 L’assemblée des investisseurs approuve le règlement sur la prévention des conflits
+<sup>2</sup> L’autorité de surveillance fait savoir à la fondation dans le mois et par écrit si elle renonce à un examen préalable.
 
-d’intérêts et les actes juridiques passés avec des personnes proches. Elle peut prévoir
-dans ses statuts de déléguer ce droit au conseil de fondation.13
+<sup>3</sup> Un certificat de contrôle est établi au terme de l’examen préalable.
 
-Section 4
+<sup>4</sup> Des groupes de placements visés à l’al. 1, let. c, ne peuvent être constitués que lorsque la procédure d’examen est terminée.
 
-Organe de révision
+# Section 8 Droits des investisseurs
 
-Art. 9
+###### Art. 18 Dispositions générales (art. 53k, let. e, LPP)
 
-Conditions
-(art. 53k, let. d, LPP)
+<sup>1</sup> Les statuts ou le règlement règlent le contenu, la valeur, l’émission, le rachat et la formation des prix des droits, ainsi que l’information des investisseurs sur ces points.
 
-Seules les entreprises agréées par l’Autorité fédérale de surveillance en matière de
-révision en qualité d’entreprises de révision soumises à la surveillance de l’Etat
-selon la loi du 16 décembre 2005 sur la surveillance de la révision14 peuvent exercer
-la fonction d’organe de révision.
-Art. 10
+<sup>2</sup> Le libre négoce des droits n’est pas autorisé. Les statuts ou le règlement peuvent autoriser la cession de droits entre les investisseurs dans des cas particuliers fondés ou pour des groupes de placements peu liquides à condition que l’organe de gestion ait donné préalablement son accord.
 
-Tâches
-(art. 52c, 53k, let. d, et 62a, al. 2, let. a et b, LPP)
+###### Art. 19 Engagements de capital (art. 53k, let. e, LPP)
 
-1 L’art. 52c LPP s’applique par analogie aux tâches de l’organe de révision.
+Pour les groupes de placements immobiliers, les groupes de placements dans le domaine des infrastructures et les groupes de placements dans le domaine des placements alternatifs, les statuts ou le règlement peuvent autoriser la fondation à accepter les engagements de capital fermes pour un montant fixe.[^21] Ils règlent dans ce cas les droits et les devoirs liés aux engagements de capital. L’autorité de surveillance peut subordonner ces opérations à des conditions.
 
-9
-10
-11
-12
-13
-14
+###### Art. 20 Apports en nature (art. 53k, let. e, LPP)
 
-4
+<sup>1</sup> La contre-valeur du prix d’émission des droits doit en principe être apportée en espèces.
 
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-RS 831.441.1
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-RS 221.302
+<sup>2</sup> Les statuts ou le règlement peuvent autoriser les apports en nature si ceux-ci sont compatibles avec la stratégie de placement et ne portent pas atteinte aux intérêts des autres investisseurs du groupe de placements.[^22]
 
-Fondations de placement. O
+<sup>2bis</sup>
 
-831.403.2
+La juste valeur des placements non négociés en bourse ou sur un autre marché réglementé est:
 
-2 Pour les apports en nature, l’organe de révision examine le rapport au sens de
+- a. déterminée en fonction du rendement ou du flux monétaire à attendre compte tenu d’un taux de capitalisation adapté aux risques;
+- b. estimée par comparaison avec des objets similaires, ou
+- c. calculée selon une autre méthode généralement admise.[^23]
 
-l’art. 20, al. 3, et, pour les apports en nature en biens immobiliers, il vérifie de plus
-que l’art. 41, al. 4, est respecté.
-3 Il apprécie aussi les motifs des fondations résultant de l’application de l’art. 41,
+<sup>2ter</sup> Cette valeur doit être évaluée par au moins un expert indépendant et qualifié.[^24]
 
-al. 3 et 4, en relation avec les art. 92 et 93 de l’ordonnance du 22 novembre 2006 sur
-les placements collectifs de capitaux (OPCC)15.
-4 Après la dissolution d’un groupe de placements, il confirme au conseil de fonda-
+<sup>2quarter</sup> Pour les parts de fonds non cotés ou les créances des groupes de placements, elle se base sur la valeur d’inventaire nette correspondante.[^25]
 
-tion que les règles ont été respectées.
-5 Il se conforme aux instructions de l’autorité de surveillance au sens de l’art. 62a,
+<sup>3</sup> L’organe de gestion établit un rapport indiquant chaque apport en nature des investisseurs, avec sa valeur de marché à la date de référence du transfert ainsi que les droits émis en retour.
 
-al. 2, LPP. Celle-ci peut ordonner à l’organe de révision d’examiner l’organisation
-détaillée et de rédiger un rapport. Elle peut, sur la base de ce rapport, renoncer à
-faire elle-même un examen.
-6 L'organe de révision peut effectuer des examens intermédiaires non annoncés.
+###### Art. 21 Limitation de l’émission et rachat de droits (art. 53k, let. e, LPP)
 
-Section 5
+<sup>1</sup> Les statuts ou le règlement peuvent autoriser le conseil de fondation ou des tiers chargés de la gestion à suspendre provisoirement l’émission de droits dans l’intérêt des investisseurs ayant investi dans un groupe de placements.
 
-Experts chargés des estimations
-(art. 53k, let. c et d, LPP)
+<sup>2</sup> Ils peuvent prévoir que des groupes de placements comprenant des placements peu liquides soient limités dans la durée et fermés au rachat par le conseil de fondation au moment de leur constitution. Ils doivent prescrire la fermeture au rachat des groupes de placements selon l’art. 28, al. 3.
 
-Art. 11
-1 Avant de constituer un groupe de placements immobiliers (art. 27), la fondation
+<sup>3</sup> Ils ne peuvent autoriser, pour les groupes de placements fermés selon l’al. 2, l’émission de droits après la constitution du groupe de placements que lors de l’appel d’engagements de capital existants.
 
-mandate au moins deux personnes physiques ou une personne morale dont le siège
-est en Suisse à titre d’experts chargés des estimations.
-2 Une personne au sens de l’al. 1 vérifie que les experts étrangers ont correctement
+<sup>4</sup> Ils peuvent autoriser le conseil de fondation, lorsque cela se justifie, à fixer un délai de garde de cinq ans au plus lors de la constitution d’un groupe de placements.
 
-appliqué les principes d’évaluation prescrits par le règlement dans leur examen des
-placements immobiliers à l’étranger et que le résultat de leur expertise est plausible.
-3 Les experts ont les qualifications requises et sont indépendants. L’autorité de
-surveillance peut, à l’intention des fondations de placement, édicter des prescriptions
-dans le cas d’espèce.16
+<sup>5</sup> Ils peuvent attribuer au conseil de fondation ou à des tiers chargés de la gestion la compétence de différer jusqu’à deux ans le rachat des droits de tous les groupes de placements ou de certains d’entre eux dans des circonstances exceptionnelles, en particulier lorsqu’il y a des problèmes de liquidités en raison de placements difficiles à réaliser.
 
-Section 6
+<sup>6</sup> Lorsque le rachat est reporté, l’organe de gestion en informe immédiatement les investisseurs concernés. La fortune nette des groupes de placements à la fin de la période de report fait référence pour la fixation du prix de rachat. L’autorité de surveillance peut autoriser des exceptions dans des cas fondés.
 
-Banque dépositaire
-(art. 53k, let. c et d, LPP)
+# Section 9 Fortune de base
 
-Art. 12
-1 La
+###### Art. 22 Utilisation (art. 53k, let. b, LPP)
 
-banque dépositaire est une banque au sens de l’art. 1, al. 1, de la loi du
-8 novembre 1934 sur les banques (LB)17 ou une succursale d’une banque étrangère
-en Suisse au sens de l’art. 2, al. 1, let. a, LB.18
+<sup>1</sup> La fondation peut utiliser sa fortune de base comme fonds de roulement pour le placement et pour le règlement des coûts de liquidation.
 
-15
-16
-17
-18
+<sup>2</sup> Au terme de la phase de constitution, mais au plus tard trois ans après la création de la fondation, l’utilisation de la fortune de base comme fonds de roulement est autorisée si elle ne fait pas passer la fortune de base au-dessous du capital de dotation requis lors de la fondation.
 
-RS 951.311
-Phrase introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-RS 952.0
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
+###### Art. 23 Placement de la fortune de base (art. 53k, let. b et d, LPP)
 
-5
+<sup>1</sup> Pour autant que les art. 24 et 25 n’en disposent pas autrement, les art. 49*a* et 53 à 56*a* OPP 2[^26] s’appliquent pour le placement de la fortune de base.
 
-831.403.2
+<sup>2</sup> Le dépôt illimité auprès d’une banque au sens de l’art. 1, al. 1, LB[^27] ou d’une succursale d’une banque étrangère en Suisse au sens de l’art. 2, al. 1, let. a, LB est aussi autorisé.[^28]
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+###### Art. 24 Filiales dans la fortune de base (art. 53k, let. b à d, LPP)
 
-2 La fondation peut autoriser la banque dépositaire à transférer des parts de la for-
+<sup>1</sup> Les filiales dans la fortune de base sont des entreprises que la fondation contrôle en tant qu’unique propriétaire.
 
-tune de placement à des tiers dépositaires ou à des dépositaires centraux en Suisse et
-à l’étranger, à condition que le choix et l’instruction des dépositaires ainsi que leur
-contrôle s’opèrent avec la diligence due.
+<sup>2</sup>
 
-Section 7
+Toute filiale dans la fortune de base répond aux conditions suivantes:
 
-Statuts de la fondation et examen préalable
+- a.[^29] elle est une société anonyme ou une société à responsabilité limitée qui a son siège en Suisse; elle ne peut avoir son siège à l’étranger que si cela répond à un intérêt de l’investisseur;
+- b. l’acquisition ou la fondation de la société nécessite l’approbation de l’assemblée des investisseurs de la fondation;
+- c. les deux tiers au moins du chiffre d’affaires de la filiale proviennent de la gestion et de l’administration de la fortune de la fondation;
+- d. un contrat écrit au sens de l’art. 7 est conclu entre la fondation et la filiale;
+- e. le conseil de fondation veille à ce que l’organe de gestion de la filiale soit soumis à un contrôle suffisant;
+- f. la filiale elle-même ne détient aucune participation;
+- g. la filiale limite son activité à l’administration d’avoirs de prévoyance.
 
-Art. 13
+<sup>3</sup> La fondation veille à ce que l’autorité de surveillance puisse exiger en tout temps de la filiale des informations ou la remise de documents pertinents.
 
-Domaines de réglementation
-(art. 53k, let. c à e, LPP)
+###### Art. 25 Participations dans la fortune de base (art. 53k, let. b à d, LPP)
 
-1 L’assemblée des investisseurs règle tous les domaines déterminants pour la fonda-
+<sup>1</sup> Plusieurs fondations peuvent participer ensemble à une société anonyme suisse non cotée à condition qu’elles détiennent ainsi la totalité du capital-actions.[^30]
 
-tion, notamment l’organisation de celle-ci, l’activité de placement et les droits des
-investisseurs.
-2 L’autorité de surveillance peut exiger que des domaines non pris en compte soient
+<sup>2</sup> Une représentation au conseil d’administration est accordée sur demande à une fondation dans laquelle il y a une participation.
 
-réglementés explicitement dans les statuts ou dans le règlement de la fondation. Elle
-peut obliger les fondations à modifier leur réglementation au nom de la sécurité du
-droit ou de la transparence.
-3 Les statuts peuvent déléguer au conseil de fondation la tâche de réglementer les
+<sup>3</sup> Pour le reste, l’art. 24, al. 2 et 3, s’applique par analogie.
 
-domaines suivants:
-a.19 …
-b.
+# Section 10 Fortune de placement
 
-les experts chargés des estimations (art. 11);
+###### Art. 26 Dispositions générales (art. 53k, let. d, LPP)
 
-c.
+<sup>1</sup> Les art. 49 à 56*a* OPP 2[^31], à l’exception de l’art. 50, al. 2 et 4, s’appliquent par analogie à la fortune de placement pour autant que la présente ordonnance n’en dispose autrement.[^32]
 
-la banque dépositaire (art. 12);
+<sup>2</sup> Le principe de la répartition appropriée des risques s’applique à tous les groupes de placements dans le cadre de leur focalisation.
 
-d.
+<sup>3</sup> Le risque de contrepartie pour les créances d’un groupe de placements est limité à 10 % de la fortune par débiteur. Des écarts sont possibles pour les créances envers la Confédération et les établissements suisses émettant des lettres de gage.[^33]
 
-le placement de la fortune de placement (art. 14);
+<sup>4</sup> Tout groupe de placements susceptible de créer une obligation d’effectuer des versements supplémentaires est interdit.[^34]
 
-e.
+<sup>5</sup> La fondation veille à ce que, dans chaque groupe de placements, la gestion des liquidités soit appropriée.
 
-la gestion et l’organisation détaillée (art. 15);
+<sup>6</sup> Seuls des emprunts à court terme, répondant à des impératifs techniques, sont autorisés dans le groupe de placements et dans les placements collectifs détenus par celui-ci.
 
-f.
+<sup>7</sup> Il n’est possible de déroger aux directives de placement que ponctuellement et provisoirement, lorsqu’une dérogation est requise de toute urgence dans l’intérêt des investisseurs et que le président l’approuve. Les dérogations sont indiquées et motivées dans l’annexe aux comptes annuels.
 
-les émoluments et les frais (art. 16);
+<sup>8</sup> Les dérogations aux recommandations spécialisées de l’autorité de surveillance sur les placements dans la fortune de placement sont indiquées dans le prospectus du groupe de placements ou, s’il n’y a pas de prospectus, dans l’annexe aux comptes annuels.
 
-g.
+<sup>9</sup> L’autorité de surveillance peut, dans des cas particuliers fondés, autoriser des dérogations aux prescriptions de cette section et imposer des conditions.
 
-l’évaluation (art. 41);
+###### Art. 26a[^35] Dépassement des limites par débiteur et des limites en matière de participation (art. 53k, let. d, LPP)
 
-h.
+<sup>1</sup>
 
-la constitution et la suppression des groupes de placement (art. 43).
+Les limites des créances par débiteur et les limites en matière de participation visées aux art. 54 et 54*a* OPP 2[^36] peuvent être dépassées par des groupes de placements lorsque ceux-ci:
 
-4 Le conseil de fondation consigne sa réglementation dans un règlement spécial. Il
+- a. reposent sur une stratégie axée sur un indice usuel; les directives de placements doivent mentionner l’indice et indiquer l’écart en pour-cent maximal par rapport à cet indice, ou
+- b. limitent, sur la base de leurs directives de placement, le risque de contrepartie à 20 % au plus de la fortune par contrepartie et répartissent la fortune entre douze contreparties au moins; le groupe de placements doit publier les parts de fortune par contrepartie au moins une fois par trimestre, dans le mois qui suit la fin du trimestre.
 
-ne peut pas déléguer à des tiers la compétence réglementaire.
-Art. 14
+<sup>2</sup> Au moins une fois par trimestre, la fondation publie tout dépassement par ces groupes de placements des limites visées aux art. 54 et 54*a* OPP 2.
 
-Placement de la fortune de placement
-(art. 53k, let. c et d, LPP)
+<sup>3</sup> Le Département fédéral de l’intérieur peut décrire plus précisément les exigences visées aux al. 1 et 2.
 
-La fondation édicte, pour chaque groupe de placements, des directives de placement
-qui exposent de manière claire et complète l’axe de placement, les placements
-autorisés et les restrictions de placement applicables.
+###### Art. 27 Groupes de placements immobiliers (art. 53k, let. d, LPP)
 
-19
+<sup>1</sup>
 
-6
+Les placements suivants des groupes de placements immobiliers ne sont autorisés qu’aux conditions indiquées:
 
-Abrogée par le ch. I de l’O du 21 juin 2019, avec effet au 1er août 2019 (RO 2019 2221).
+- a. les biens-fonds non construits, s’ils sont équipés et remplissent les conditions pour une construction immédiate;
+- b. les biens-fonds en copropriété sans majorité des parts de copropriété et des voix, si leur valeur marchande totale ne dépasse pas 30 % de la fortune du groupe de placements;
+- c. les placements collectifs, si leur seul but est l’acquisition, la vente, la construction, la location ou le bail à ferme de leurs propres biens-fonds;
+- d. les biens-fonds à l’étranger sous une forme semblable au droit de superficie, s’ils peuvent être transférés et enregistrés.
 
-Fondations de placement. O
+<sup>2</sup> Les placements sont répartis de manière appropriée selon les régions, les emplacements et les affectations, pour autant que l’axe de placement du groupe de placements le permet.
 
-Art. 15
+<sup>3</sup> Les parts de terrains à bâtir, les constructions en cours et les immeubles à rénover ne peuvent représenter ensemble plus de 30 % de la fortune du groupe de placements. Les groupes de placements qui investissent exclusivement dans les projets de construction sont exceptés; ceux-ci peuvent conserver des objets achevés.[^37]
 
-831.403.2
+<sup>4</sup> La valeur marchande d’un bien-fonds constitue au maximum 15 % de la fortune du groupe de placements. Les groupes d’habitations bâties selon les mêmes principes de construction ainsi que les parcelles contiguës constituent un même bien-fonds.
 
-Gestion et organisation détaillée
-(art. 53k, let. c, LPP)
+<sup>5</sup> L’avance de biens-fonds est autorisée. Sur la moyenne de tous les biens-fonds détenus par un groupe de placements, directement ou par l’intermédiaire de filiales au sens de l’art. 33 ou de placements collectifs, le taux d’avance ne peut pas dépasser le tiers de la valeur marchande des biens-fonds.[^38]
 
-1 Les statuts contiennent une réglementation de principe sur les tâches du conseil de
+<sup>6</sup>
 
-fondation, y compris de la tâche de contrôle et de ses compétences de délégation. La
-réglementation de l’organisation détaillée précise la réglementation de principe et
-indique les tâches que le conseil de fondation ne peut déléguer.
-2 La réglementation de l’organisation détaillée fixe les droits et les devoirs des autres
+Le taux d’avance peut temporairement et à titre exceptionnel être porté à 50 % de la valeur marchande, si:
 
-personnes chargées de la gestion et de son contrôle.
-3 Elle est adaptée aux particularités de la fondation.
+- a. le règlement ou des règlements spéciaux publiés le prévoient;
+- b. qu’il est nécessaire afin de garantir les liquidités, et
+- c. qu’il en va de l’intérêt des investisseurs.[^39]
 
-Art. 16
+<sup>7</sup> La valeur des placements collectifs dans lesquels le taux d’avance dépasse les 50 % ne peut pas dépasser 20 % de la fortune des groupes de placements.[^40]
 
-Emoluments et frais
-(art. 53k, let. c à e, LPP)
+###### Art. 28 Groupes de placements dans le domaine des placements alternatifs (art. 53k, let. d, LPP)
 
-1 La fondation édicte des dispositions sur le prélèvement des émoluments et l’impu-
+<sup>1</sup>
 
-tation d’autres frais à la charge des groupes de placements.
-2 Le type et le montant des émoluments, ainsi que les bases pour leur prélèvement et
+Les groupes de placements dans le domaine des placements alternatifs investissent au moyen de placements collectifs. Des exceptions sont autorisées pour les placements:
 
-l’imputation des frais sont présentés de manière compréhensible.
-Art. 17
+- a. en *private equity*,
+- b. en matières premières,
+- c. en titres-risques (*insurance linked securities*),
+- d. en liquidités;
+- e.[^41] en infrastructures;
+- f.[^42] en créances au sens de l’art. 53, al. 3, OPP 2[^43].
 
-Examen préalable par l’autorité de surveillance
-(art. 53k, let. c et d, LPP)
+<sup>2</sup> L’autorité de surveillance peut autoriser d’autres exceptions dans des cas fondés, notamment pour les *managed accounts*.
 
-1 Nécessitent un examen préalable par l’autorité de surveillance:
+<sup>3</sup> Les groupes de placements en *private equity* dont la diversification s’opère sur un certain laps de temps ne sont autorisés que s’ils ont une durée déterminée et sont fermés.
 
-a.
+<sup>4</sup> Les fonds cibles d’un groupe de placements des domaines des *hedge funds* ou des infrastructures peuvent recueillir des fonds de tiers, pour autant qu’il ne s’agit pas de fonds de fonds. Dans les groupes de placements du domaine des infrastructures, la part du capital constituée de fonds de tiers détenus au moyen de fonds cibles ne peut pas être supérieure à 40 % de la fortune du groupe de placements, et la part de fonds de tiers à 60 % par fonds cible.[^44]
 
-les propositions de modification des statuts avant que l’assemblée des investisseurs ne se prononce sur celles-ci;
+###### Art. 29 Groupes de placements mixtes (art. 53k, let. d, LPP)
 
-b.
+<sup>1</sup>
 
-les modifications des dispositions réglementaires que le conseil de fondation
-soumet au vote de l’assemblée des investisseurs;
+Les principes suivants s’appliquent pour les groupes de placements mixtes:[^45]
 
-c.
+- a. les obligations sont réparties de manière appropriée par branches, régions et durées;
+- b. les actions sont réparties de manière appropriée par branches et régions;
+- c. les placements immobiliers sont répartis de manière appropriée par régions et affectations; ils peuvent se limiter à la Suisse et à des immeubles d’habitation;
+- d.[^46]
+  en cas de dépassement des limites fixées pour les créances par débiteur et en matière de participation (art. 26*a*):
+  - 1. le dépassement doit ressortir clairement du nom ou du nom complémentaire du groupe de placements,
+  - 2. les directives de placement doivent définir dans quelle mesure les limites de placement peuvent être dépassées, et
+  - 3. les publications périodiques et le rapport annuel doivent indiquer quelles limites de placement sont dépassées et dans quelle mesure;
+- e.[^47] les limites fixées à l’art. 55 OPP 2 peuvent être dépassées lorsque les conditions visées à la let. d sont remplies et que la part des placements alternatifs ne dépasse pas 25 % de la fortune du groupe de placements.
 
-les directives de placement sur les groupes de placements dans le domaine
-des placements alternatifs ou des biens immobiliers à l’étranger, et leurs
-modifications.
+<sup>2</sup> L’art. 27 s’applique par analogie aux placements immobiliers.
 
-2 L’autorité de surveillance fait savoir à la fondation dans le mois et par écrit si elle
+<sup>3</sup>
 
-renonce à un examen préalable.
-3 Un certificat de contrôle est établi au terme de l’examen préalable.
-4 Des groupes de placements visés à l’al. 1, let. c, ne peuvent être constitués que
+Les placements alternatifs sont autorisés au moyen:
 
-lorsque la procédure d’examen est terminée.
+- a. de groupes de placements au sens de l’art. 28;
+- b. de placements collectifs soumis à la surveillance de la FINMA ou d’une autorité de surveillance étrangère comparable, ou autorisés à la vente en Suisse par la FINMA;
+- c. de certificats et de produits structurés, à condition qu’ils s’opèrent en fonction d’un large indice du domaine des placements alternatifs.
 
-Section 8
+###### Art. 30 Placements collectifs (art. 53k, let. d, LPP)
 
-Droits des investisseurs
+<sup>1</sup> La fortune de placement ne peut être placée que dans des placements collectifs selon l’art. 56, al. 2, OPP 2[^48] soumis à un devoir suffisamment étendu d’information et de renseignement. Dans des cas fondés, l’autorité de surveillance peut, en vertu de l’art. 26, al. 9, autoriser des dérogations pour les groupes de placements dans les domaines des placements alternatifs ou des biens-fonds à l’étranger.
 
-Art. 18
+<sup>2</sup> Les placements collectifs obligeant l’investisseur à effectuer des versements supplémentaires ou à donner des garanties ne sont pas autorisés.
 
-Dispositions générales
-(art. 53k, let. e, LPP)
+<sup>3</sup>
 
-1 Les statuts ou le règlement règlent le contenu, la valeur, l’émission, le rachat et la
+La part d’un placement collectif est limitée à 20 % au maximum de la fortune du groupe de placements, pour autant que le placement collectif:
 
-formation des prix des droits, ainsi que l’information des investisseurs sur ces
-points.
-7
+- a. n’est pas soumis à la surveillance de la FINMA ou autorisé par celle-ci à la vente en Suisse;
+- b. n’a pas été lancé par des fondations de placement suisses.
 
-831.403.2
+<sup>3bis</sup> La part d’un placement collectif étranger peut dépasser 20 % de la fortune du groupe de placements si ce placement est autorisé par une autorité de surveillance étrangère avec laquelle la FINMA a conclu une convention en vertu de l’art. 120, al. 2, let. e, de la loi du 23 juin 2006 sur les placements collectifs[^49].[^50]
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+<sup>4</sup> Le placement dans des placements collectifs ne peut pas porter atteinte au respect des directives de placement et de la responsabilité de direction.
 
-2 Le libre négoce des droits n’est pas autorisé. Les statuts ou le règlement peuvent
+###### Art. 31 Prêt de valeurs mobilières et opérations de prise ou de mise en pension (art. 53k, let. d, LPP)
 
-autoriser la cession de droits entre les investisseurs dans des cas particuliers fondés
-ou pour des groupes de placements peu liquides à condition que l’organe de gestion
-ait donné préalablement son accord.
-Art. 19
+<sup>1</sup> La loi fédérale du 23 juin 2006 sur les placements collectifs[^51] et ses dispositions d’exécution s’appliquent par analogie au prêt de valeurs mobilières et aux opérations de prise ou de mise en pension. La limite de l’art. 26, al. 4, ne s’applique pas.
 
-Engagements de capital
-(art. 53k, let. e, LPP)
+<sup>2</sup> Les opérations de mise en pension dans lesquelles une fondation de placement agit comme cédante ne sont pas autorisées.
 
-Pour les groupes de placements immobiliers et les groupes de placements dans le
-domaine des placements alternatifs, les statuts ou le règlement peuvent autoriser la
-fondation à accepter les engagements de capital fermes pour un montant fixe. Ils
-règlent dans ce cas les droits et les devoirs liés aux engagements de capital.
-L’autorité de surveillance peut subordonner ces opérations à des conditions.
-Art. 20
+###### Art. 32 Filiales dans la fortune de placement (art. 53k, let. c et d, LPP)
 
-Apports en nature
-(art. 53k, let. e, LPP)
+<sup>1</sup> Les filiales dans la fortune de placement sont des entreprises ayant un caractère de placement que la fondation contrôle en détenant la majorité du capital et des droits de vote ou en tant qu’unique propriétaire.
 
-1 La contre-valeur du prix d’émission des droits doit en principe être apportée en
+<sup>2</sup>
 
-espèces.
-2 Les statuts ou le règlement peuvent autoriser les apports en nature si ceux-ci sont
+Elles ne sont autorisées que dans:
 
-compatibles avec la stratégie de placement et ne portent pas atteinte aux intérêts des
-autres investisseurs du groupe de placements.20
-2bis La juste valeur des placements non négociés en bourse ou sur un autre marché
-réglementé est:
+- a. les groupes de placements immobiliers;
+- a<sup>bis</sup>.[^52] les groupes de placements dans les infrastructures;
+- b.[^53] les groupes de placements relevant du domaine des placements alternatifs, à condition que la nécessité d’une filiale à caractère d’investissement soit dûment établie dans le cadre de la procédure d’examen.
 
-a.
+<sup>3</sup> Les directives de placement règlent l’admissibilité et les limitations de telles participations.
 
-déterminée en fonction du rendement ou du flux monétaire à attendre
-compte tenu d’un taux de capitalisation adapté aux risques;
+<sup>4</sup> Dans les groupes de placements immobiliers contenant des biens-fonds à l’étranger, l’autorité de surveillance peut autoriser comme filiales, en plus des sociétés à objet immobilier, des sociétés holding, si c’est dans l’intérêt des investisseurs.
 
-b.
+###### Art. 33 Filiales de groupes de placements immobiliers (art. 53k, let. c et d, LPP)
 
-estimée par comparaison avec des objets similaires, ou
+<sup>1</sup> Les sociétés à objet immobilier peuvent seulement avoir pour but l’acquisition, la vente, la mise en location ou l’affermage de leurs propres biens-fonds.
 
-c.
+<sup>2</sup> La fondation doit être l’unique propriétaire des filiales de groupes de placements immobiliers, et la société holding l’unique propriétaire de ses filiales.
 
-calculée selon une autre méthode généralement admise.21
+<sup>3</sup> Des dérogations à l’al. 2 sont autorisées si la législation étrangère interdit d’être l’unique propriétaire d’une société à objet immobilier ou si le fait d’être l’unique propriétaire d’une société à objet immobilier est source de désavantages économiques considérables. La part des sociétés à objet immobilier qui ne sont pas détenues à titre d’unique propriétaire ne dépasse en principe pas 50 % de la fortune du groupe de placements.
 
-2ter Cette valeur doit être évaluée par au moins un expert indépendant et qualifié.22
-2quarter Pour les parts de fonds non cotés ou les créances des groupes de placements,
-elle se base sur la valeur d’inventaire nette correspondante.23
-3 L’organe de gestion établit un rapport indiquant chaque apport en nature des inves-
+<sup>4</sup> Le groupe de placements ou ses sociétés holding peuvent octroyer des prêts à leurs filiales.
 
-tisseurs, avec sa valeur de marché à la date de référence du transfert ainsi que les
-droits émis en retour.
+<sup>5</sup> Ils peuvent octroyer des garanties pour leurs filiales ou les cautionner. Les garanties et les cautions ne peuvent pas être supérieures, au total, aux liquidités du groupe de placements ou à 5 % de la fortune du groupe de placements et ne sont délivrées que comme des engagements de financement à court terme ou des financements de relais.
 
-20
-21
-22
-23
+<sup>6</sup> Les placements détenus dans les filiales sont pris en compte pour juger si les art. 26 et 27 ainsi que les directives de placement sont respectées.
 
-8
+###### Art. 34 Engagements de capital de la fondation (art. 53k, let. d, LPP)
 
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
+Les engagements de capital de la fondation doivent être couverts en tout temps par des engagements de capital d’investisseurs ou par des liquidités.
 
-Fondations de placement. O
+# Section 11 Information et renseignement
 
-Art. 21
+###### Art. 35 Information (art. 53k, let. e, et 62, al. 1, let. b, LPP)
 
-831.403.2
+<sup>1</sup> Tout investisseur reçoit les statuts déterminants de la fondation lors de son admission dans celle-ci. Les modifications des statuts lui sont communiquées de manière appropriée.
 
-Limitation de l’émission et rachat de droits
-(art. 53k, let. e, LPP)
+<sup>2</sup>
 
-1 Les statuts ou le règlement peuvent autoriser le conseil de fondation ou des tiers
+La fondation publie, dans les quatre mois qui suivent la clôture de l’exercice, un rapport annuel contenant au moins les informations suivantes:
 
-chargés de la gestion à suspendre provisoirement l’émission de droits dans l’intérêt
-des investisseurs ayant investi dans un groupe de placements.
-2 Ils peuvent prévoir que des groupes de placements comprenant des placements peu
-liquides soient limités dans la durée et fermés au rachat par le conseil de fondation
-au moment de leur constitution. Ils doivent prescrire la fermeture au rachat des
-groupes de placements selon l’art. 28, al. 3.
-3 Ils
+- a. les organes de la fondation;
+- b.[^54] les noms et les fonctions des experts, y compris des experts chargés des estimations (art. 11), des conseillers en placement et des gestionnaires de fortune;
+- c. les comptes annuels au sens des art. 38 à 41;
+- d. le rapport de l’organe de révision;
+- e. le nombre de droits émis pour chaque groupe de placements;
+- f. les principaux événements, affaires et décisions de la fondation et des filiales;
+- g. des renvois aux prospectus;
+- h.[^55] les dépassements des limites fixées pour les créances par débiteur et en matière de participation effectués dans les groupes de placements, conformément à l’art. 26*a*, al. 1;
+- i.[^56] les dépassements des limites de placement effectués dans les groupes de placements mixtes, conformément à l’art. 29, al. 1, let. e.
 
-ne peuvent autoriser, pour les groupes de placements fermés selon l’al. 2,
-l’émission de droits après la constitution du groupe de placements que lors de
-l’appel d’engagements de capital existants.
+<sup>3</sup> L’autorité de surveillance peut, dans l’intérêt des investisseurs, exiger des informations complémentaires.
 
-4 Ils peuvent autoriser le conseil de fondation, lorsque cela se justifie, à fixer un
+<sup>4</sup> Les chiffres-clés au sens de l’art. 38, al. 7, sont publiés au moins tous les trimestres, sauf pour les groupes de placements immobiliers.
 
-délai de garde de cinq ans au plus lors de la constitution d’un groupe de placements.
-5 Ils peuvent attribuer au conseil de fondation ou à des tiers chargés de la gestion la
+###### Art. 36 Renseignement (art. 53k, let. e, et 62, al. 1, let. b, LPP)
 
-compétence de différer jusqu’à deux ans le rachat des droits de tous les groupes de
-placements ou de certains d’entre eux dans des circonstances exceptionnelles, en
-particulier lorsqu’il y a des problèmes de liquidités en raison de placements difficiles
-à réaliser.
-6 Lorsque le rachat est reporté, l’organe de gestion en informe immédiatement les
+<sup>1</sup> Les investisseurs peuvent en tout temps demander à la fondation des renseignements sur la gestion et un accès aux comptes.
 
-investisseurs concernés. La fortune nette des groupes de placements à la fin de la
-période de report fait référence pour la fixation du prix de rachat. L’autorité de
-surveillance peut autoriser des exceptions dans des cas fondés.
+<sup>2</sup> L’information ou la consultation peuvent être refusées, avec l’approbation du président du conseil de fondation, s’ils menacent des intérêts dignes de protection ou des secrets d’affaires.
 
-Section 9
+###### Art. 37 Publications et prospectus (art.53k, let. e, LPP)
 
-Fortune de base
+<sup>1</sup> Les publications paraissent sous une forme appropriée. L’autorité de surveillance peut fixer des conditions à ce sujet.
 
-Art. 22
+<sup>2</sup> La fondation publie un prospectus pour les groupes de placements immobiliers, les groupes de placements dans le domaine des infrastructures, les groupes de placements dans le domaine des placements alternatifs ou les groupes de placements contenant des obligations à taux élevés et dans les cas visés à l’art. 21, al. 2. Pour les nouveaux groupes de placements, le prospectus doit être publié avant l’ouverture de la période de souscription. Les modifications du prospectus doivent également être publiées.[^57]
 
-Utilisation
-(art. 53k, let. b, LPP)
+<sup>3</sup> L’autorité de surveillance peut fixer des conditions pour l'établissement du prospectus et exiger la publication d’un prospectus pour d’autres groupes de placements présentant un concept de placement ou d’organisation complexe ou des risques plus élevés. La mise en conformité doit avoir lieu dans les trois mois.
 
-1 La fondation peut utiliser sa fortune de base comme fonds de roulement pour le
+<sup>4</sup> Les prospectus sont adressés à l’autorité de surveillance après la publication et après chaque modification, munis des directives de placement qu’elle doit approuver lorsqu’il s’agit de groupes de placements nécessitant un examen préalable. L’autorité de surveillance peut exiger en tout temps de la fondation de placement qu’elle remédie à des lacunes du prospectus.
 
-placement et pour le règlement des coûts de liquidation.
-2 Au terme de la phase de constitution, mais au plus tard trois ans après la création
+<sup>5</sup> Il n’est pas nécessaire de rédiger un prospectus lorsqu’un seul investisseur a des droits sur le groupe de placements.
 
-de la fondation, l’utilisation de la fortune de base comme fonds de roulement est
-autorisée si elle ne fait pas passer la fortune de base au-dessous du capital de dotation requis lors de la fondation.
-Art. 23
+# Section 12 Comptabilité et établissement des comptes
 
-Placement de la fortune de base
-(art. 53k, let. b et d, LPP)
+###### Art. 38 Dispositions générales (art. 65a, al. 5, 53k, let. d, et 71, al. 1, LPP)
 
-1 Pour autant que les art. 24 et 25 n’en disposent pas autrement, les art. 49a et 53 à
+<sup>1</sup> L’art. 47 OPP 2[^58] sur la tenue régulière de la comptabilité s’applique aux fondations de placement.
 
-56a OPP 224 s’appliquent pour le placement de la fortune de base.
+<sup>2</sup> Une comptabilité séparée est tenue pour la fortune de base et pour chaque groupe de placements.
 
-24
+<sup>3</sup> L’autorité de surveillance peut imposer des prescriptions supplémentaires concernant la structure des comptes annuels. Dans ceux-ci, le compte de fortune, le compte de résultat et l’annexe sont désignés comme tels.
 
-RS 831.441.1
+<sup>4</sup> S’agissant des groupes de placements, les variations de la fortune de placement nette au cours de l’exercice annuel et l’affectation du résultat sont présentées suffisamment clairement. Cet alinéa s’applique par analogie à la fortune de base.
 
-9
+<sup>5</sup> Les frais d’administration sont intégralement présentés dans les comptes annuels. Ils sont indiqués dans les comptes pour la fortune de base et pour les différents groupes de placements et ils sont commentés dans l’annexe.
 
-831.403.2
+<sup>6</sup> Les frais d’administration de tiers qui sont portés à la charge de la fondation et qui ne sont pas facturés directement par ceux-ci sont indiqués dans l’annexe. Si ces frais ne peuvent pas être calculés, la part de la fortune de base ou du groupe de placements gérée par les tiers doit être indiquée dans l’annexe.
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+<sup>7</sup> La fondation de placement présente dans le rapport annuel les chiffres-clés de chaque groupe de placements en ce qui concerne les frais, les rendements et les risques. L’autorité de surveillance prescrit les chiffres-clés déterminants. Elle peut exempter la fondation de l’obligation de publication dans des cas fondés.
 
-2 Le dépôt illimité auprès d’une banque au sens de l’art. 1, al. 1, LB25 ou d’une
-succursale d’une banque étrangère en Suisse au sens de l’art. 2, al. 1, let. a, LB est
-aussi autorisé.26
+<sup>8</sup> L’autorité de surveillance peut ordonner à la fondation de placement de publier des informations supplémentaires dans l’annexe, dans l’intérêt des investisseurs, indépendamment des prescriptions de l’art. 47 OPP 2.
 
-Art. 24
+###### Art. 39 Filiales et participations (art. 53k, let. d, 65a, al. 5, et 71, al. 1, LPP)
 
-Filiales dans la fortune de base
-(art. 53k, let. b à d, LPP)
+Les filiales dans la fortune de base, les participations dans la fortune de base au sens de l’art. 25 et les filiales de groupes de placements sont chaque fois consolidées dans cette fortune dans les comptes annuels. L’autorité de surveillance peut imposer des conditions à ce sujet et demander à la fondation de présenter les comptes annuels et le rapport de l’organe de révision concernant les filiales et les participations avec les documents du rapport ordinaire.
 
-1 Les filiales dans la fortune de base sont des entreprises que la fondation contrôle en
+###### Art. 40 Restitutions, indemnités de distribution et de prise en charge (art. 53k, let. d, 65a, al. 5, et 71, al. 1, LPP)
 
-tant qu’unique propriétaire.
-2 Toute filiale dans la fortune de base répond aux conditions suivantes:
+<sup>1</sup> Les restitutions ainsi que les indemnités de distribution et de prise en charge figurent autant que possible dans le compte de résultats des groupes de placements concernés, ou, si ce n’est pas le cas, dans l’annexe aux comptes annuels.
 
-a.27 elle est une société anonyme ou une société à responsabilité limitée qui a son
-siège en Suisse; elle ne peut avoir son siège à l’étranger que si cela répond à
-un intérêt de l’investisseur;
-b.
+<sup>2</sup> Elles font l’objet d’un commentaire dans l’annexe aux comptes annuels. S’il n’y a eu ni restitutions ni indemnités, cela doit être expressément indiqué.
 
-l’acquisition ou la fondation de la société nécessite l’approbation de
-l’assemblée des investisseurs de la fondation;
+<sup>3</sup> Les restitutions à la fondation doivent être entièrement portées au crédit du groupe de placements correspondant.
 
-c.
+###### Art. 41 Évaluation (art. 53k, let. d, 65a, al. 5, et 71, al. 1, LPP)
 
-les deux tiers au moins du chiffre d’affaires de la filiale proviennent de la
-gestion et de l’administration de la fortune de la fondation;
+<sup>1</sup> La fortune nette des groupes de placements est calculée en partant de la valeur des différents actifs augmentée des éventuels intérêts courus, et après soustraction des éventuels engagements. Dans le cas des placements immobiliers, les impôts qui devront probablement être payés lors de la cession des biens-fonds sont déduits.
 
-d.
+<sup>2</sup> L’art. 48, 1<sup>re</sup> phrase, OPP 2[^59] s’applique à l’évaluation des actifs et des passifs des fondations. S’agissant de l’évaluation des placements, l’autorité de surveillance peut imposer des critères et déclarer déterminants les art. 84 et 85 de l’ordonnance de la FINMA du 27 août 2014 sur les placements collectifs[^60].[^61]
 
-un contrat écrit au sens de l’art. 7 est conclu entre la fondation et la filiale;
+<sup>3</sup> S’il existe des placements directs dans l’immobilier, la méthode d’évaluation est prescrite dans les statuts de la fondation. L’évaluation des biens-fonds à l’étranger se conforme à des normes internationales reconnues. La fondation demande une fois par année aux experts au sens de l’art. 11 d’estimer la valeur marchande des biens-fonds. En l’absence de changement notoire, cette valeur peut être reprise pour les dates de références mentionnées à l’al. 6. L’art. 93, al. 2 et 4, OPCC[^62] s’applique par analogie.
 
-e.
+<sup>4</sup> En cas d’apports en nature, une des personnes mentionnées à l’art. 11, al. 1, estime le prix de l’objet selon la méthode prescrite dans les statuts. Une deuxième personne indépendante de la première et de la fondation (art. 11, al. 3), vérifie l’évaluation. Pour le reste, l’art. 92 OPCC s’applique par analogie à l’évaluation en cas d’acquisition ou de cession de biens-fonds.
 
-le conseil de fondation veille à ce que l’organe de gestion de la filiale soit
-soumis à un contrôle suffisant;
+<sup>5</sup> L’art. 94 OPCC s’applique par analogie à l’évaluation de projets de construction.
 
-f.
+<sup>6</sup> Les valeurs patrimoniales de la fortune de base et des différents groupes de placements sont évaluées aux dates de clôture de l’exercice prescrites dans les statuts, aux jours d’émission ou de rachat, et aux dates de publication.
 
-la filiale elle-même ne détient aucune participation;
+# Section 13 Dissolution
 
-g.
+###### Art. 42 Dissolution de la fondation (art. 53k, let. c, LPP)
 
-la filiale limite son activité à l’administration d’avoirs de prévoyance.
+<sup>1</sup> La dissolution de la fondation est régie par les art. 88 et 89 du code civil[^63]. Elle est prononcée par l’autorité de surveillance.
 
-3 La fondation veille à ce que l’autorité de surveillance puisse exiger en tout temps
+<sup>2</sup> Lors de la liquidation, la fortune de placement est répartie entre les investisseurs à concurrence de leurs droits.
 
-de la filiale des informations ou la remise de documents pertinents.
-Art. 25
+<sup>3</sup> Le solde de la liquidation de la fortune de base restant après déduction de tous les engagements est réparti entre les investisseurs existants lors de la dernière assemblée des investisseurs en fonction de la part de la fortune de placement détenue par chacun. L’autorité de surveillance peut autoriser une autre affectation si les montants sont minimes.
 
-Participations dans la fortune de base
-(art. 53k, let. b à d, LPP)
+###### Art. 43 Suppression de groupes de placements (art. 53k, let. c et d, LPP)
 
-1 Plusieurs fondations peuvent participer ensemble à une société anonyme suisse non
+<sup>1</sup> En cas de suppression d’un groupe de placements, les investisseurs en sont informés suffisamment tôt; ils bénéficient de l’égalité de traitement.
 
-cotée à condition qu’elles détiennent ainsi la totalité du capital-actions.28
-2 Une représentation au conseil d’administration est accordée sur demande à une
+<sup>2</sup> L’autorité de surveillance est informée en même temps que les investisseurs du projet de dissoudre le groupe de placements.
 
-fondation dans laquelle il y a une participation.
-3 Pour le reste, l’art. 24, al. 2 et 3, s’applique par analogie.
+# Section 14 Dispositions finales
 
-25
-26
-27
-28
-
-10
-
-RS 952.0
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-
-Fondations de placement. O
-
-Section 10
-
-Fortune de placement
-
-Art. 26
-
-Dispositions générales
-
-831.403.2
-
-(art. 53k, let. d, LPP)
-1 Les art. 49 à 56a OPP 229, à l’exception de l’art. 50, al. 2 et 4, s’appliquent par
-
-analogie à la fortune de placement pour autant que la présente ordonnance n’en
-dispose autrement.30
-2 Le principe de la répartition appropriée des risques s’applique à tous les groupes de
-
-placements dans le cadre de leur focalisation.
-3 Le risque de contrepartie pour les créances d’un groupe de placements est limité à
-
-10 % de la fortune par débiteur. Des écarts sont possibles pour les créances envers la
-Confédération et les établissements suisses émettant des lettres de gage.31
-4 Tout groupe de placements susceptible de créer une obligation d’effectuer des ver-
-
-sements supplémentaires est interdit.32
-5 La fondation veille à ce que, dans chaque groupe de placements, la gestion des
-
-liquidités soit appropriée.
-6 Seuls des emprunts à court terme, répondant à des impératifs techniques, sont
-
-autorisés dans le groupe de placements et dans les placements collectifs détenus par
-celui-ci.
-7 Il n’est possible de déroger aux directives de placement que ponctuellement et
-
-provisoirement, lorsqu’une dérogation est requise de toute urgence dans l’intérêt des
-investisseurs et que le président l’approuve. Les dérogations sont indiquées et motivées dans l’annexe aux comptes annuels.
-8 Les dérogations aux recommandations spécialisées de l’autorité de surveillance sur
-
-les placements dans la fortune de placement sont indiquées dans le prospectus du
-groupe de placements ou, s’il n’y a pas de prospectus, dans l’annexe aux comptes
-annuels.
-9 L’autorité de surveillance peut, dans des cas particuliers fondés, autoriser des
-
-dérogations aux prescriptions de cette section et imposer des conditions.
-
-29
-30
-31
-32
-
-RS 831.441.1
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-
-11
-
-831.403.2
-Art. 26a33
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Dépassement des limites par débiteur et des limites en matière
-de participation
-(art. 53k, let. d, LPP)
-
-1 Les limites des créances par débiteur et les limites en matière de participation
-
-visées aux art. 54 et 54a OPP 234 peuvent être dépassées par des groupes de placements lorsque ceux-ci:
-a.
-
-reposent sur une stratégie axée sur un indice usuel; les directives de placements doivent mentionner l’indice et indiquer l’écart en pour-cent maximal
-par rapport à cet indice, ou
-
-b.
-
-limitent, sur la base de leurs directives de placement, le risque de contrepartie à 20 % au plus de la fortune par contrepartie et répartissent la fortune
-entre douze contreparties au moins; le groupe de placements doit publier les
-parts de fortune par contrepartie au moins une fois par trimestre, dans le
-mois qui suit la fin du trimestre.
-
-2 Au moins une fois par trimestre, la fondation publie tout dépassement par ces
-
-groupes de placements des limites visées aux art. 54 et 54a OPP 2.
-3 Le Département fédéral de l’intérieur peut décrire plus précisément les exigences
-
-visées aux al. 1 et 2.
-Art. 27
-
-Groupes de placements immobiliers
-(art. 53k, let. d, LPP)
-
-1 Les placements suivants des groupes de placements immobiliers ne sont autorisés
-
-qu’aux conditions indiquées:
-a.
-
-les biens-fonds non construits, s’ils sont équipés et remplissent les conditions pour une construction immédiate;
-
-b.
-
-les biens-fonds en copropriété sans majorité des parts de copropriété et des
-voix, si leur valeur marchande totale ne dépasse pas 30 % de la fortune du
-groupe de placements;
-
-c.
-
-les placements collectifs, si leur seul but est l’acquisition, la vente, la construction, la location ou le bail à ferme de leurs propres biens-fonds;
-
-d.
-
-les biens-fonds à l’étranger sous une forme semblable au droit de superficie,
-s’ils peuvent être transférés et enregistrés.
-
-2 Les placements sont répartis de manière appropriée selon les régions, les empla-
-
-cements et les affectations, pour autant que l’axe de placement du groupe de placements le permet.
-3 Les parts de terrains à bâtir, les constructions en cours et les immeubles à rénover
-
-ne peuvent représenter ensemble plus de 30 % de la fortune du groupe de place-
-
-33
-34
-
-12
-
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-RS 831.441.1
-
-Fondations de placement. O
-
-831.403.2
-
-ments. Les groupes de placements qui investissent exclusivement dans les projets de
-construction sont exceptés; ceux-ci peuvent conserver des objets achevés.35
-4 La valeur marchande d’un bien-fonds constitue au maximum 15 % de la fortune du
-
-groupe de placements. Les groupes d’habitations bâties selon les mêmes principes
-de construction ainsi que les parcelles contiguës constituent un même bien-fonds.
-5 L’avance de biens-fonds est autorisée. Sur la moyenne de tous les biens-fonds
-
-détenus par un groupe de placements, directement ou par l’intermédiaire de filiales
-au sens de l’art. 33 ou de placements collectifs, le taux d’avance ne peut pas dépasser le tiers de la valeur marchande des biens-fonds.36
-6 Le taux d’avance peut temporairement et à titre exceptionnel être porté à 50 % de
-
-la valeur marchande, si:
-a.
-
-le règlement ou des règlements spéciaux publiés le prévoient;
-
-b.
-
-qu’il est nécessaire afin de garantir les liquidités; et
-
-c.
-
-qu’il en va de l’intérêt des investisseurs.37
-
-7 La valeur des placements collectifs dans lesquels le taux d’avance dépasse les
-
-50 % ne peut pas dépasser 20 % de la fortune des groupes de placements.38
-Art. 28
-
-Groupes de placements dans le domaine des placements alternatifs
-(art. 53k, let. d, LPP)
-
-1 Les groupes de placements dans le domaine des placements alternatifs investissent
-
-au moyen de placements collectifs. Des exceptions sont autorisées pour les placements:
-a.
-
-en private equity,
-
-b.
-
-en matières premières,
-
-c.
-
-en titres-risques (insurance linked securities),
-
-d.
-
-en liquidités;
-
-e.39 en infrastructures;
-f.40 en créances au sens de l’art. 53, al. 3, OPP 241.
-
-35
-36
-37
-38
-39
-40
-41
-
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Nouvelle teneur selon le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 1585).
-Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 1585).
-Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 1585).
-Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-RS 831.441.1
-
-13
-
-831.403.2
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-2 L’autorité de surveillance peut autoriser d’autres exceptions dans des cas fondés,
-
-notamment pour les managed accounts.
-3 Les groupes de placements en private equity dont la diversification s’opère sur un
-
-certain laps de temps ne sont autorisés que s’ils ont une durée déterminée et sont
-fermés.
-4 Les fonds cibles d’un groupe de placements des domaines des hedge funds ou des
-infrastructures peuvent recueillir des fonds de tiers, pour autant qu’il ne s’agit pas de
-fonds de fonds. Dans les groupes de placements du domaine des infrastructures, la
-part du capital constituée de fonds de tiers détenus au moyen de fonds cibles ne peut
-pas être supérieure à 40 % de la fortune du groupe de placements, et la part de fonds
-de tiers à 60 % par fonds cible.42
-
-Art. 29
-
-Groupes de placements mixtes
-(art. 53k, let. d, LPP)
-
-1 Les principes suivants s’appliquent pour les groupes de placements mixtes:43
-
-a.
-
-les obligations sont réparties de manière appropriée par branches, régions et
-durées;
-
-b.
-
-les actions sont réparties de manière appropriée par branches et régions;
-
-c.
-
-les placements immobiliers sont répartis de manière appropriée par régions
-et affectations; ils peuvent se limiter à la Suisse et à des immeubles
-d’habitation;
-
-d.44 en cas de dépassement des limites fixées pour les créances par débiteur et en
-matière de participation (art. 26a):
-1. le dépassement doit ressortir clairement du nom ou du nom complémentaire du groupe de placements,
-2. les directives de placement doivent définir dans quelle mesure les
-limites de placement peuvent être dépassées, et
-3. les publications périodiques et le rapport annuel doivent indiquer
-quelles limites de placement sont dépassées et dans quelle mesure;
-e.45 les limites fixées à l’art. 55 OPP 2 peuvent être dépassées lorsque les conditions visées à la let. d sont remplies et que la part des placements alternatifs
-ne dépasse pas 25 % de la fortune du groupe de placements.
-2 L’art. 27 s’applique par analogie aux placements immobiliers.
-3 Les placements alternatifs sont autorisés au moyen:
-
-42
-43
-44
-45
-
-14
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le
-1er août 2019 (RO 2019 2221).
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-
-Fondations de placement. O
-
-831.403.2
-
-a.
-
-de groupes de placements au sens de l’art. 28;
-
-b.
-
-de placements collectifs soumis à la surveillance de la FINMA ou d’une
-autorité de surveillance étrangère comparable, ou autorisés à la vente en
-Suisse par la FINMA;
-
-c.
-
-de certificats et de produits structurés, à condition qu’ils s’opèrent en fonction d’un large indice du domaine des placements alternatifs.
-
-Art. 30
-
-Placements collectifs
-(art. 53k, let. d, LPP)
-
-1 La fortune de placement ne peut être placée que dans des placements collectifs
-
-selon l’art. 56, al. 2, OPP 246 soumis à un devoir suffisamment étendu d’information
-et de renseignement. Dans des cas fondés, l’autorité de surveillance peut, en vertu de
-l’art. 26, al. 9, autoriser des dérogations pour les groupes de placements dans les
-domaines des placements alternatifs ou des biens-fonds à l’étranger.
-2 Les placements collectifs obligeant l’investisseur à effectuer des versements sup-
-
-plémentaires ou à donner des garanties ne sont pas autorisés.
-3 La part d’un placement collectif est limitée à 20 % au maximum de la fortune du
-
-groupe de placements, pour autant que le placement collectif:
-a.
-
-n’est pas soumis à la surveillance de la FINMA ou autorisé par celle-ci à la
-vente en Suisse;
-
-b.
-
-n’a pas été lancé par des fondations de placement suisses.
-
-3bis La part d’un placement collectif étranger peut dépasser 20 % de la fortune du
-
-groupe de placements si ce placement est autorisé par une autorité de surveillance
-étrangère avec laquelle la FINMA a conclu une convention en vertu de l’art. 120,
-al. 2, let. e, de la loi du 23 juin 2006 sur les placements collectifs47.48
-4 Le placement dans des placements collectifs ne peut pas porter atteinte au respect
-
-des directives de placement et de la responsabilité de direction.
-Art. 31
-
-Prêt de valeurs mobilières et opérations de prise ou
-de mise en pension
-(art. 53k, let. d, LPP)
-
-1 La loi fédérale du 23 juin 2006 sur les placements collectifs49 et ses dispositions
-
-d’exécution s’appliquent par analogie au prêt de valeurs mobilières et aux opérations
-de prise ou de mise en pension. La limite de l’art. 26, al. 4, ne s’applique pas.
-2 Les opérations de mise en pension dans lesquelles une fondation de placement agit
-
-comme cédante ne sont pas autorisées.
-
-46
-47
-48
-49
-
-RS 831.441.1
-RS 951.31
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-RS 951.31
-
-15
-
-831.403.2
-Art. 32
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Filiales dans la fortune de placement
-(art. 53k, let. c et d, LPP)
-
-1 Les filiales dans la fortune de placement sont des entreprises ayant un caractère de
-
-placement que la fondation contrôle en détenant la majorité du capital et des droits
-de vote ou en tant qu’unique propriétaire.
-2 Elles ne sont autorisées que dans:
-
-a.
-
-les groupes de placements immobiliers;
-
-b.50
-
-les groupes de placements relevant du domaine des placements alternatifs, à
-condition que la nécessité d’une filiale à caractère d’investissement soit
-dûment établie dans le cadre de la procédure d’examen.
-
-3 Les directives de placement règlent l’admissibilité et les limitations de telles parti-
-
-cipations.
-4 Dans
-
-les groupes de placements immobiliers contenant des biens-fonds à
-l’étranger, l’autorité de surveillance peut autoriser comme filiales, en plus des sociétés à objet immobilier, des sociétés holding, si c’est dans l’intérêt des investisseurs.
-Art. 33
-
-Filiales de groupes de placements immobiliers
-(art. 53k, let. c et d, LPP)
-
-1 Les sociétés à objet immobilier peuvent seulement avoir pour but l’acquisition, la
-
-vente, la mise en location ou l’affermage de leurs propres biens-fonds.
-2 La fondation doit être l’unique propriétaire des filiales de groupes de placements
-
-immobiliers, et la société holding l’unique propriétaire de ses filiales.
-3 Des dérogations à l’al. 2 sont autorisées si la législation étrangère interdit d’être
-
-l’unique propriétaire d’une société à objet immobilier ou si le fait d’être l’unique
-propriétaire d’une société à objet immobilier est source de désavantages économiques considérables. La part des sociétés à objet immobilier qui ne sont pas détenues à titre d’unique propriétaire ne dépasse en principe pas 50 % de la fortune du
-groupe de placements.
-4 Le groupe de placements ou ses sociétés holding peuvent octroyer des prêts à leurs
-
-filiales.
-5 Ils peuvent octroyer des garanties pour leurs filiales ou les cautionner. Les garan-
-
-ties et les cautions ne peuvent pas être supérieures, au total, aux liquidités du groupe
-de placements ou à 5 % de la fortune du groupe de placements et ne sont délivrées
-que comme des engagements de financement à court terme ou des financements de
-relais.
-6 Les placements détenus dans les filiales sont pris en compte pour juger si les
-
-art. 26 et 27 ainsi que les directives de placement sont respectées.
-
-50
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-
-Fondations de placement. O
-
-Art. 34
-
-831.403.2
-
-Engagements de capital de la fondation
-(art. 53k, let. d, LPP)
-
-Les engagements de capital de la fondation doivent être couverts en tout temps par
-des engagements de capital d’investisseurs ou par des liquidités.
-
-Section 11
-
-Information et renseignement
-
-Art. 35
-
-Information
-(art. 53k, let. e, et 62, al. 1, let. b, LPP)
-
-1 Tout investisseur reçoit les statuts déterminants de la fondation lors de son admis-
-
-sion dans celle-ci. Les modifications des statuts lui sont communiquées de manière
-appropriée.
-2 La fondation publie, dans les quatre mois qui suivent la clôture de l’exercice, un
-
-rapport annuel contenant au moins les informations suivantes:
-a.
-
-les organes de la fondation;
-
-b.51 les noms et les fonctions des experts, y compris des experts chargés des estimations (art. 11), des conseillers en placement et des gestionnaires de fortune;
-c.
-
-les comptes annuels au sens des art. 38 à 41;
-
-d.
-
-le rapport de l’organe de révision;
-
-e.
-
-le nombre de droits émis pour chaque groupe de placements;
-
-f.
-
-les principaux événements, affaires et décisions de la fondation et des filiales;
-
-g.
-
-des renvois aux prospectus;
-
-h.52 les dépassements des limites fixées pour les créances par débiteur et en
-matière de participation effectués dans les groupes de placements, conformément à l’art. 26a, al. 1;
-i.53 les dépassements des limites de placement effectués dans les groupes de placements mixtes, conformément à l’art. 29, al. 1, let. e.
-3 L’autorité de surveillance peut, dans l’intérêt des investisseurs, exiger des informa-
-
-tions complémentaires.
-4 Les chiffres-clés au sens de l’art. 38, al. 7, sont publiés au moins tous les tri-
-
-mestres, sauf pour les groupes de placements immobiliers.
-
-51
-52
-53
-
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-
-17
-
-831.403.2
-Art. 36
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Renseignement
-(art. 53k, let. e, et 62, al. 1, let. b, LPP)
-
-1 Les investisseurs peuvent en tout temps demander à la fondation des renseigne-
-
-ments sur la gestion et un accès aux comptes.
-2 L’information
-
-ou la consultation peuvent être refusées, avec l’approbation du
-président du conseil de fondation, s’ils menacent des intérêts dignes de protection ou
-des secrets d’affaires.
-Art. 37
-
-Publications et prospectus
-(art.53k, let. e, LPP)
-
-1 Les publications paraissent sous une forme appropriée. L’autorité de surveillance
-
-peut fixer des conditions à ce sujet.
-2 La fondation publie un prospectus pour les groupes de placements contenant des
-
-biens-fonds, des placements alternatifs ou des obligations à taux élevés, ainsi que
-dans les cas visés à l’art. 21, al. 2. Pour les nouveaux groupes de placements, le
-prospectus doit être publié avant l’ouverture de la période de souscription. Les
-modifications du prospectus doivent également être publiées.54
-3 L’autorité de surveillance peut fixer des conditions pour l'établissement du pros-
-
-pectus et exiger la publication d’un prospectus pour d’autres groupes de placements
-présentant un concept de placement ou d’organisation complexe ou des risques plus
-élevés. La mise en conformité doit avoir lieu dans les trois mois.
-4 Les prospectus sont adressés à l’autorité de surveillance après la publication et
-
-après chaque modification, munis des directives de placement qu’elle doit approuver
-lorsqu’il s’agit de groupes de placements nécessitant un examen préalable.
-L’autorité de surveillance peut exiger en tout temps de la fondation de placement
-qu’elle remédie à des lacunes du prospectus.
-5 Il n’est pas nécessaire de rédiger un prospectus lorsqu’un seul investisseur a des
-
-droits sur le groupe de placements.
-
-Section 12
-
-Comptabilité et établissement des comptes
-
-Art. 38
-
-Dispositions générales
-(art. 65a, al. 5, 53k, let. d, et 71, al. 1, LPP)
-
-1 L’art. 47 OPP 255 sur la tenue régulière de la comptabilité s’applique aux fonda-
-
-tions de placement.
-2 Une comptabilité séparée est tenue pour la fortune de base et pour chaque groupe
-
-de placements.
-
-54
-55
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-RS 831.441.1
-
-Fondations de placement. O
-
-831.403.2
-
-3 L’autorité de surveillance peut imposer des prescriptions supplémentaires concer-
-
-nant la structure des comptes annuels. Dans ceux-ci, le compte de fortune, le compte
-de résultat et l’annexe sont désignés comme tels.
-4 S’agissant des groupes de placements, les variations de la fortune de placement
-nette au cours de l’exercice annuel et l’affectation du résultat sont présentées suffisamment clairement. Cet alinéa s’applique par analogie à la fortune de base.
-5 Les frais d’administration sont intégralement présentés dans les comptes annuels.
-
-Ils sont indiqués dans les comptes pour la fortune de base et pour les différents
-groupes de placements et ils sont commentés dans l’annexe.
-6 Les frais d’administration de tiers qui sont portés à la charge de la fondation et qui
-
-ne sont pas facturés directement par ceux-ci sont indiqués dans l’annexe. Si ces frais
-ne peuvent pas être calculés, la part de la fortune de base ou du groupe de placements gérée par les tiers doit être indiquée dans l’annexe.
-7 La fondation de placement présente dans le rapport annuel les chiffres-clés de
-
-chaque groupe de placements en ce qui concerne les frais, les rendements et les
-risques. L’autorité de surveillance prescrit les chiffres-clés déterminants. Elle peut
-exempter la fondation de l’obligation de publication dans des cas fondés.
-8 L’autorité de surveillance peut ordonner à la fondation de placement de publier des
-
-informations supplémentaires dans l’annexe, dans l’intérêt des investisseurs, indépendamment des prescriptions de l’art. 47 OPP 2.
-Art. 39
-
-Filiales et participations
-(art. 53k, let. d, 65a, al. 5, et 71, al. 1, LPP)
-
-Les filiales dans la fortune de base, les participations dans la fortune de base au sens
-de l’art. 25 et les filiales de groupes de placements sont chaque fois consolidées dans
-cette fortune dans les comptes annuels. L’autorité de surveillance peut imposer des
-conditions à ce sujet et demander à la fondation de présenter les comptes annuels et
-le rapport de l’organe de révision concernant les filiales et les participations avec les
-documents du rapport ordinaire.
-Art. 40
-
-Restitutions, indemnités de distribution et de prise en charge
-(art. 53k, let. d, 65a, al. 5, et 71, al. 1, LPP)
-
-1 Les restitutions ainsi que les indemnités de distribution et de prise en charge figu-
-
-rent autant que possible dans le compte de résultats des groupes de placements
-concernés, ou, si ce n’est pas le cas, dans l’annexe aux comptes annuels.
-2 Elles font l’objet d’un commentaire dans l’annexe aux comptes annuels. S’il n’y a
-
-eu ni restitutions ni indemnités, cela doit être expressément indiqué.
-3 Les restitutions à la fondation doivent être entièrement portées au crédit du groupe
-
-de placements correspondant.
-
-19
-
-831.403.2
-Art. 41
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
-
-Evaluation
-(art. 53k, let. d, 65a, al. 5, et 71, al. 1, LPP)
-
-1 La fortune nette des groupes de placements est calculée en partant de la valeur des
-
-différents actifs augmentée des éventuels intérêts courus, et après soustraction des
-éventuels engagements. Dans le cas des placements immobiliers, les impôts qui
-devront probablement être payés lors de la cession des biens-fonds sont déduits.
-2 L’art. 48, 1re phrase, OPP 256 s’applique à l’évaluation des actifs et des passifs des
-
-fondations. S’agissant de l’évaluation des placements, l’autorité de surveillance peut
-imposer des critères et déclarer déterminants les art. 84 et 85 de l’ordonnance de la
-FINMA du 27 août 2014 sur les placements collectifs57.58
-3 S’il existe des placements directs dans l’immobilier, la méthode d’évaluation est
-
-prescrite dans les statuts de la fondation. L’évaluation des biens-fonds à l’étranger se
-conforme à des normes internationales reconnues. La fondation demande une fois
-par année aux experts au sens de l’art. 11 d’estimer la valeur marchande des biensfonds. En l’absence de changement notoire, cette valeur peut être reprise pour les
-dates de références mentionnées à l’al. 6. L’art. 93, al. 2 et 4, OPCC59 s’applique par
-analogie.
-4 En cas d’apports en nature, une des personnes mentionnées à l’art. 11, al. 1, estime
-
-le prix de l’objet selon la méthode prescrite dans les statuts. Une deuxième personne
-indépendante de la première et de la fondation (art. 11, al. 3), vérifie l’évaluation.
-Pour le reste, l’art. 92 OPCC s’applique par analogie à l’évaluation en cas d’acquisition ou de cession de biens-fonds.
-5 L’art. 94 OPCC s’applique par analogie à l’évaluation de projets de construction.
-6 Les valeurs patrimoniales de la fortune de base et des différents groupes de place-
-
-ments sont évaluées aux dates de clôture de l’exercice prescrites dans les statuts, aux
-jours d’émission ou de rachat, et aux dates de publication.
-
-Section 13
-
-Dissolution
-
-Art. 42
-
-Dissolution de la fondation
-(art. 53k, let. c, LPP)
-
-1 La dissolution de la fondation est régie par les art. 88 et 89 du code civil60. Elle est
-
-prononcée par l’autorité de surveillance.
-2 Lors de la liquidation, la fortune de placement est répartie entre les investisseurs à
-
-concurrence de leurs droits.
-
-56
-57
-58
-59
-60
-
-20
-
-RS 831.441.1
-RS 951.312
-Nouvelle teneur de la phrase selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le
-1er août 2019 (RO 2019 2221).
-RS 951.311
-RS 210
-
-Fondations de placement. O
-
-831.403.2
-
-3 Le solde de la liquidation de la fortune de base restant après déduction de tous les
-
-engagements est réparti entre les investisseurs existants lors de la dernière assemblée
-des investisseurs en fonction de la part de la fortune de placement détenue par chacun. L’autorité de surveillance peut autoriser une autre affectation si les montants
-sont minimes.
-Art. 43
-
-Suppression de groupes de placements
-(art. 53k, let. c et d, LPP)
-
-1 En cas de suppression d’un groupe de placements, les investisseurs en sont infor-
-
-més suffisamment tôt; ils bénéficient de l’égalité de traitement.
-2 L’autorité de surveillance est informée en même temps que les investisseurs du
-
-projet de dissoudre le groupe de placements.
-
-Section 14
-
-Dispositions finales
-
-Art. 44
-
-Disposition transitoire
+###### Art. 44 Disposition transitoire
 
 Les fondations de placement existantes adaptent leurs statuts à la présente ordonnance d’ici au 31 décembre 2013.
-Art. 44a61
 
-Dispositions transitoires de la modification du 6 juin 2014
+###### Art. 44a[^64] Dispositions transitoires de la modification du 6 juin 2014
 
-1 Les fondations de placement existantes adaptent le placement de leur fortune et
+<sup>1</sup> Les fondations de placement existantes adaptent le placement de leur fortune et leurs statuts à la modification du 6 juin 2014 de la présente ordonnance d’ici au 31 décembre 2014.
 
-leurs statuts à la modification du 6 juin 2014 de la présente ordonnance d’ici au
-31 décembre 2014.
-2 Le premier contrôle selon les nouvelles dispositions porte sur l’exercice comptable
+<sup>2</sup> Le premier contrôle selon les nouvelles dispositions porte sur l’exercice comptable 2015.
 
-2015.
-Art. 44b62
+###### Art. 44b[^65] Dispositions transitoires de la modification du 21 juin 2019
 
-Dispositions transitoires de la modification du 21 juin 2019
+<sup>1</sup> Les fondations de placement existantes adaptent leurs statuts aux nouvelles dispositions dans les deux années qui suivent l’entrée en vigueur de la modification du 21 juin 2019.
 
-1 Les fondations de placement existantes adaptent leurs statuts aux nouvelles dispo-
+<sup>2</sup> Un délai de transition de deux ans est accordé pour la composition et l’élection du conseil de fondation au sens de l’art. 5 et pour la prévention de tout conflit d’intérêts et de tout acte juridique avec des proches au sens de l’art. 8, al. 2 et 4.
 
-sitions dans les deux années qui suivent l’entrée en vigueur de la modification du
-21 juin 2019.
-2 Un délai de transition de deux ans est accordé pour la composition et l’élection du
+###### Art. 45 Entrée en vigueur
 
-conseil de fondation au sens de l’art. 5 et pour la prévention de tout conflit d’intérêts
-et de tout acte juridique avec des proches au sens de l’art. 8, al. 2 et 4.
-Art. 45
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2012.
-
-61
-62
-
-Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014
-(RO 2014 1585).
-Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019
-(RO 2019 2221).
-
-21
-
-831.403.2
-
-22
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
+[^1]: RS 831.40
+[^2]: RS 220
+[^3]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^5]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^6]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^7]: RS 831.441.1
+[^8]: Abrogée par le ch. I de l’O du 21 juin 2019, avec effet au 1er août 2019 (RO 2019 2221).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^10]: RS 831.441.1
+[^11]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^12]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^13]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^14]: RS 221.302
+[^15]: RS 951.311
+[^16]: Phrase introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^17]: RS 952.0
+[^18]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^19]: Abrogée par le ch. I de l’O du 21 juin 2019, avec effet au 1er août 2019 (RO 2019 2221).
+[^20]: Nouvelle teneur selon le ch. I 4 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
+[^21]: Nouvelle teneur selon le ch. I 4 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^23]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^24]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^25]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^26]: RS 831.441.1
+[^27]: RS 952.0
+[^28]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^31]: RS 831.441.1
+[^32]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^35]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^36]: RS 831.441.1
+[^37]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^38]: Nouvelle teneur selon le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1585).
+[^39]: Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1585).
+[^40]: Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1585).
+[^41]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^42]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^43]: RS 831.441.1
+[^44]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^46]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^47]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^48]: RS 831.441.1
+[^49]: RS 951.31
+[^50]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^51]: RS 951.31
+[^52]: Introduite par le ch. I 4 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^56]: Introduite par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^57]: Nouvelle teneur selon le ch. I 4 de l’O du 26 août 2020 portant modification de dispositions dans la prévoyance professionnelle, en vigueur depuis le 1er oct. 2020 (RO 2020 3755).
+[^58]: RS 831.441.1
+[^59]: RS 831.441.1
+[^60]: RS 951.312
+[^61]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
+[^62]: RS 951.311
+[^63]: RS 210
+[^64]: Introduit par le ch. II de l’O du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1585).
+[^65]: Introduit par le ch. I de l’O du 21 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2221).
