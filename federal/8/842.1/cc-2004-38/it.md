@@ -5,1115 +5,578 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Ordinanza del 26 novembre 2003 concernente la promozione di alloggi a pigioni e prezzi moderati (Ordinanza sulla promozione dell'alloggio, OPrA)"
 short: "OPrA"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20140101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20201001/it/xml/fedlex-data-admin-ch-eli-cc-2004-38-20201001-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente la promozione di alloggi a pigioni
-e prezzi moderati
-
 842.1
+
+Ordinanza<br>concernente la promozione di alloggi a pigioni e prezzi moderati
 
 (Ordinanza sulla promozione dell’alloggio, OPrA)
-del 26 novembre 2003 (Stato 1° gennaio 2014)
+
+del 26 novembre 2003 (Stato 1° ottobre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 46 capoverso 1 della legge federale del 21 marzo 20031 che
-promuove un’offerta di alloggi a pigioni e prezzi moderati (Legge sulla promozione
-dell’alloggio, LPrA),
+
+visto l’articolo 46 capoverso 1 della legge federale del 21 marzo 2003[^1] <br>che promuove un’offerta di alloggi a pigioni e prezzi moderati <br>(Legge sulla promozione dell’alloggio, LPrA),
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Principi della promozione
+###### Art. 1 Principi della promozione
 
-1 Nell’ambito della promozione, occorre badare alla qualità edilizia e al valore d’uso
+<sup>1</sup> Nell’ambito della promozione, occorre badare alla qualità edilizia e al valore d’uso dell’alloggio, nonché alla qualità dell’ubicazione. Occorre prendere in considerazione in particolare le dimensioni dell’alloggio, la dotazione, l’arredabilità, le infrastrutture e la funzionalità dei locali, nonché le infrastrutture comuni e gli spazi esterni.
 
-dell’alloggio, nonché alla qualità dell’ubicazione. Occorre prendere in considerazione in particolare le dimensioni dell’alloggio, la dotazione, l’arredabilità, le infrastrutture e la funzionalità dei locali, nonché le infrastrutture comuni e gli spazi esterni.
-2 In caso di rinnovo, le particolarità delle vecchie costruzioni devono essere adegua-
+<sup>2</sup> In caso di rinnovo, le particolarità delle vecchie costruzioni devono essere adeguatamente prese in considerazione.
 
-tamente prese in considerazione.
-3 Gli edifici di abitazione che garantiscono un consumo razionale ed economico di
+<sup>3</sup> Gli edifici di abitazione che garantiscono un consumo razionale ed economico di energia e che rispettano i principi di sviluppo sostenibile del quartiere beneficiano prioritariamente della promozione.
 
-energia e che rispettano i principi di sviluppo sostenibile del quartiere beneficiano
-prioritariamente della promozione.
-4 Per gli edifici di abitazione esposti a immissioni eccessive non è accordato alcun
+<sup>4</sup> Per gli edifici di abitazione esposti a immissioni eccessive non è accordato alcun aiuto federale.
 
-aiuto federale.
-Art. 2
+###### Art. 2 Definizioni
 
-Definizioni
+<sup>1</sup> *Costi di investimento*: il costo del terreno e il costo di edificazione o il costo di acquisizione.
 
-1 Costi di investimento: il costo del terreno e il costo di edificazione o il costo di
+<sup>2</sup> *Costo del terreno*: il prezzo e le spese accessorie dell’acquisizione del terreno, le spese per gli indennizzi, per i lavori di pianificazione e per il finanziamento prima dell’inizio dei lavori di costruzione, nonché le spese di urbanizzazione primaria, inclusi i contributi di urbanizzazione a Comuni e corporazioni.
 
-acquisizione.
-2 Costo del terreno: il prezzo e le spese accessorie dell’acquisizione del terreno, le
+<sup>3</sup> *Costo della costruzione*: il costo dei lavori di preparazione, degli edifici, dei lavori di sistemazione esterna, dei lavori di urbanizzazione, nonché le spese accessorie legate alla costruzione.
 
-spese per gli indennizzi, per i lavori di pianificazione e per il finanziamento prima
-dell’inizio dei lavori di costruzione, nonché le spese di urbanizzazione primaria,
-inclusi i contributi di urbanizzazione a Comuni e corporazioni.
-3 Costo della costruzione: il costo dei lavori di preparazione, degli edifici, dei lavori
-di sistemazione esterna, dei lavori di urbanizzazione, nonché le spese accessorie
-legate alla costruzione.
+<sup>4</sup> *Costo di acquisizione:* il prezzo di acquisto, più le spese di notariato, le spese di iscrizione nel registro fondiario e l’imposta sul trapasso di proprietà.
 
-RU 2004 551
-1
-RS 842
+###### Art. 3 Rinnovo di alloggi esistenti
 
-1
+<sup>1</sup> Gli investimenti devono produrre un plusvalore ragionevole.
 
-842.1
+<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^2] fissa un importo minimo d’investimento.
 
-Condizioni d'abitazione
-
-4 Costo di acquisizione: il prezzo di acquisto, più le spese di notariato, le spese di
-
-iscrizione nel registro fondiario e l’imposta sul trapasso di proprietà.
-Art. 3
-
-Rinnovo di alloggi esistenti
-
-1 Gli investimenti devono produrre un plusvalore ragionevole.
-2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)2
-
-fissa un importo minimo d’investimento.
-Art. 4
-
-Promozione nel caso di diritto di superficie
+###### Art. 4 Promozione nel caso di diritto di superficie
 
 In caso di diritto di superficie, l’aiuto federale è accordato soltanto se, a lungo termine, l’onere sostenuto non supera quello previsto in caso di acquisto del terreno.
 
-Sezione 2: Alloggi in locazione a pigioni moderate
-Art. 5
+# Sezione 2: Alloggi in locazione a pigioni moderate
 
-Dimensione degli edifici di abitazione che beneficiano
-della promozione
+###### Art. 5 Dimensione degli edifici di abitazione che beneficiano della promozione
 
-Di massima beneficiano della promozione soltanto gli edifici di abitazione che
-contano almeno tre alloggi.
-Art. 6
+Di massima beneficiano della promozione soltanto gli edifici di abitazione che contano almeno tre alloggi.
 
-Numero degli alloggi che beneficiano della promozione
+###### Art. 6 Numero degli alloggi che beneficiano della promozione
 
-1 L’Ufficio federale delle abitazioni (Ufficio federale) determina il numero degli
+<sup>1</sup> L’Ufficio federale delle abitazioni (Ufficio federale) determina il numero degli alloggi che beneficiano della promozione in un immobile.
 
-alloggi che beneficiano della promozione in un immobile.
-2 Nei grandi edifici di abitazione, i mutui sono accordati soltanto per una parte degli
+<sup>2</sup> Nei grandi edifici di abitazione, i mutui sono accordati soltanto per una parte degli alloggi.
 
-alloggi.
-3 Durante il periodo in cui viene accordato l’aiuto federale, la riduzione degli inte-
+<sup>3</sup> Durante il periodo in cui viene accordato l’aiuto federale, la riduzione degli interessi può essere trasferita da un alloggio all’altro.
 
-ressi può essere trasferita da un alloggio all’altro.
-Art. 7
+###### Art. 7 Capitale proprio richiesto
 
-Capitale proprio richiesto
+<sup>1</sup> Il proprietario o il titolare del diritto di superficie deve finanziare almeno il 10 per cento dei costi di investimento con capitale proprio.
 
-1 Il proprietario o il titolare del diritto di superficie deve finanziare almeno il 10 per
+<sup>2</sup> Nel caso di rinnovo, almeno il 10 per cento delle spese di rinnovo deve, di regola, essere finanziato con capitale proprio.
 
-cento dei costi di investimento con capitale proprio.
-2 Nel caso di rinnovo, almeno il 10 per cento delle spese di rinnovo deve, di regola,
+###### Art. 8 Costi immobiliari computabili
 
-essere finanziato con capitale proprio.
+<sup>1</sup>
 
-2
+I costi immobiliari computabili sono:
 
-2
+- a. gli interessi sul capitale investito proprio e mutuato;
+- b. il canone del diritto di superficie;
+- c. gli ammortamenti;
+- d. le spese di manutenzione e i contributi al fondo di rinnovamento;
+- e. le spese di gestione;
+- f. il supplemento rischio;
+- g. gli oneri e le imposte legati all’oggetto.
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+<sup>2</sup> Il tasso d’interesse sul capitale proprio investito non deve superare il tasso d’interesse usuale delle ipoteche di primo grado.
 
-O sulla promozione dell’alloggio
+<sup>3</sup> Per la parte del capitale mutuato che supera il 65 per cento dei costi di investimento può essere applicato un tasso di interesse più elevato; per la parte inferiore al 65 per cento, la differenza di tasso di interesse non deve tuttavia superare i <sup>3</sup>/<sub>4</sub> di punto percentuale.
 
-Art. 8
+<sup>4</sup> Il canone del diritto di superficie non deve, di massima, superare il tasso di interesse usuale delle ipoteche di primo grado.
 
-842.1
+<sup>5</sup> Il tasso di ammortamento deve essere fissato in modo che almeno i due terzi del mutuo della Confederazione e al massimo il 30 per cento dei costi di investimento possano essere rimborsati durante il periodo per il quale è accordato l’aiuto federale.
 
-Costi immobiliari computabili
+<sup>6</sup> Per i costi secondo il capoverso 1 lettere d–g può essere calcolato un importo forfettario. Il DEFR fissa questo importo forfettario.
 
-1 I costi immobiliari computabili sono:
+<sup>7</sup> Il proprietario o il titolare del diritto di superficie provvede affinché i mezzi destinati alla manutenzione e al rinnovo siano utilizzati conformemente a quanto previsto e ne informa l’Ufficio federale o i servizi competenti designati da quest’ultimo.
 
-a.
+###### Art. 9 Pigione iniziale in caso di rinnovo
 
-gli interessi sul capitale investito proprio e mutuato;
+In caso di rinnovo, il calcolo della pigione iniziale è basato sulla vecchia pigione aumentata della parte delle migliorie che è possibile ripercuotere sulla nuova pigione e che aumenta il valore dell’oggetto locato. È possibile procedere a un’armonizzazione delle pigioni tra gli alloggi di un immobile.
 
-b.
+###### Art. 10 Determinazione delle pigioni
 
-il canone del diritto di superficie;
+<sup>1</sup> L’Ufficio federale fissa le pigioni massime autorizzate
 
-c.
+<sup>2</sup> Su autorizzazione dell’Ufficio federale, il locatore può fissare supplementi e riduzioni giustificati dalle qualità particolari degli alloggi. L’importo totale delle pigioni di un immobile non deve superare il totale delle pigioni massime autorizzate.
 
-gli ammortamenti;
+<sup>3</sup> La determinazione e il controllo delle pigioni si applicano a tutti gli alloggi e locali annessi dell’immobile. Sono eccettuati gli alloggi di tipo particolare e i locali commerciali o altri locali che non sono oggetto dell’aiuto federale.
 
-d.
+###### Art. 11 Adeguamenti della pigione
 
-le spese di manutenzione e i contributi al fondo di rinnovamento;
+<sup>1</sup>
 
-e.
+Il locatore può adeguare la pigione:
 
-le spese di gestione;
+- a. in funzione delle variazioni del tasso ipotecario o del canone del diritto di superficie;
+- b. in seguito a investimenti che aumentano il valore dell’oggetto locato;
+- c. in caso di aumento delle spese di manutenzione, delle spese di gestione o degli oneri e delle imposte legati all’oggetto;
+- d. in caso di alloggi la cui pigione è ribassata in funzione della riduzione dell’interesse conformemente all’articolo 15 capoverso 2.
 
-f.
+<sup>2</sup> Le riduzioni della pigione basate sul capoverso 1 lettera a devono essere effettive al più tardi a partire dal prossimo termine di disdetta possibile.
 
-il supplemento rischio;
+<sup>3</sup> Il DEFR fissa in modo forfettario gli aumenti di cui al capoverso 1 lettera c.
 
-g.
+###### Art. 12 Comunicazione degli aumenti della pigione
 
-gli oneri e le imposte legati all’oggetto.
+Il locatore può far valere aumenti della pigione basati sull’articolo 11 capoverso 1 a partire dal prossimo termine di disdetta possibile. Gli aumenti della pigione devono essere comunicati per scritto al locatario almeno dieci giorni prima dell’inizio del termine di disdetta e devono essere motivati e completati con un’informazione sui rimedi di diritto.
 
-2 Il tasso d’interesse sul capitale proprio investito non deve superare il tasso d’inte-
+###### Art. 13 Spese accessorie
 
-resse usuale delle ipoteche di primo grado.
-3 Per la parte del capitale mutuato che supera il 65 per cento dei costi di investimen-
+Per le spese accessorie, si applicano gli articoli 257*a* e 257*b* del Codice delle obbligazioni (CO)[^3].
 
-to può essere applicato un tasso di interesse più elevato; per la parte inferiore al
-65 per cento, la differenza di tasso di interesse non deve tuttavia superare i 3/4 di
-punto percentuale.
-4 Il canone del diritto di superficie non deve, di massima, superare il tasso di interes-
+###### Art. 14 Interessi sui mutui
 
-se usuale delle ipoteche di primo grado.
-5 Il tasso di ammortamento deve essere fissato in modo che almeno i due terzi del
+Se non vi è diritto alla riduzione dell’interesse sul mutuo, detto tasso deve corrispondere a quello medio per le nuove ipoteche di primo grado, stabilito dalla Banca nazionale svizzera per il mese di ottobre. Questo tasso è arrotondato al quarto di punto percentuale e vale per l’anno civile seguente.
 
-mutuo della Confederazione e al massimo il 30 per cento dei costi di investimento
-possano essere rimborsati durante il periodo per il quale è accordato l’aiuto federale.
-6 Per i costi secondo il capoverso 1 lettere d–g può essere calcolato un importo
+###### Art. 15 Riduzione dell’interesse
 
-forfettario. Il DEFR fissa questo importo forfettario.
-7 Il proprietario o il titolare del diritto di superficie provvede affinché i mezzi desti-
+<sup>1</sup> I mutui sono accordati di regola senza interesse.
 
-nati alla manutenzione e al rinnovo siano utilizzati conformemente a quanto previsto
-e ne informa l’Ufficio federale o i servizi competenti designati da quest’ultimo.
-Art. 9
+<sup>2</sup> La riduzione dell’interesse è calcolata in funzione dell’importo del mutuo che deve essere ancora rimborsato.
 
-Pigione iniziale in caso di rinnovo
+###### Art. 16 Inizio della riduzione della pigione
 
-In caso di rinnovo, il calcolo della pigione iniziale è basato sulla vecchia pigione
-aumentata della parte delle migliorie che è possibile ripercuotere sulla nuova pigione
-e che aumenta il valore dell’oggetto locato. È possibile procedere a un’armonizzazione delle pigioni tra gli alloggi di un immobile.
-Art. 10
+Il locatario ha diritto alla riduzione della pigione a decorrere dal primo giorno del mese durante il quale comincia il rapporto di locazione. In caso di rinnovo, se il rapporto di locazione continua, è determinante l’entrata in vigore del nuovo contratto di locazione.
 
-Determinazione delle pigioni
+###### Art. 17 Limiti di reddito
 
-1 L’Ufficio federale fissa le pigioni massime autorizzate
-2 Su autorizzazione dell’Ufficio federale, il locatore può fissare supplementi e ridu-
+<sup>1</sup> La riduzione dell’interesse sul mutuo è accordata se l’alloggio è occupato da una o due persone maggiorenni, il cui reddito imponibile conformemente alla legge federale del 14 dicembre 1990[^4] sull’imposta federale diretta non supera 50 000 franchi.
 
-zioni giustificati dalle qualità particolari degli alloggi. L’importo totale delle pigioni
-di un immobile non deve superare il totale delle pigioni massime autorizzate.
+<sup>2</sup> Per le economie domestiche con più di due persone maggiorenni, il limite di reddito è aumentato di 20 000 franchi per persona supplementare.
 
-3
+<sup>3</sup> Il limite di reddito è aumentato di 2500 franchi per ogni figlio minorenne.
 
-842.1
+<sup>4</sup> Il reddito delle persone minorenni non è preso in considerazione.
 
-Condizioni d'abitazione
+<sup>5</sup> Per i locatari il cui rapporto di locazione è in corso, il limite di reddito è aumentato del 10 per cento.
 
-3 La determinazione e il controllo delle pigioni si applicano a tutti gli alloggi e locali
-annessi dell’immobile. Sono eccettuati gli alloggi di tipo particolare e i locali commerciali o altri locali che non sono oggetto dell’aiuto federale.
+<sup>6</sup> Il DEFR può adeguare il limite di reddito alla situazione economica e all’evoluzione generale dei redditi.
 
-Art. 11
+###### Art. 18 Limiti di sostanza
 
-Adeguamenti della pigione
+<sup>1</sup> La riduzione dell’interesse sul mutuo è accordata se l’alloggio è occupato da una o due persone maggiorenni, la cui sostanza totale, previa deduzione dei debiti comprovati, non supera 144 000 franchi.
 
-1 Il locatore può adeguare la pigione:
+<sup>2</sup> Per le economie domestiche con più di due persone maggiorenni, il limite di sostanza è aumentato di 40 000 franchi per persona supplementare.
 
-a.
+<sup>3</sup> Il limite di sostanza è aumentato di 16 900 franchi per ogni figlio minorenne.
 
-in funzione delle variazioni del tasso ipotecario o del canone del diritto di
-superficie;
+<sup>4</sup> Per i locatari il cui rapporto di locazione è in corso, il limite di sostanza è aumentato del 10 per cento.
 
-b.
+<sup>5</sup>
 
-in seguito a investimenti che aumentano il valore dell’oggetto locato;
+I limiti fissati nei capoversi 1–3 sono aumentati del 25 per cento:
 
-c.
+- a. per le persone che hanno diritto a una rendita AVS;
+- b. per le persone che hanno diritto almeno a una mezza rendita AI;
+- c. per le persone accudite durevolmente da una terza persona.
 
-in caso di aumento delle spese di manutenzione, delle spese di gestione o
-degli oneri e delle imposte legati all’oggetto;
+<sup>6</sup> Il DEFR può adeguare i limiti di sostanza alla situazione economica e all’evoluzione generale dei redditi.
 
-d.
+###### Art. 19 Prescrizione relativa all’occupazione
 
-in caso di alloggi la cui pigione è ribassata in funzione della riduzione
-dell’interesse conformemente all’articolo 15 capoverso 2.
+La riduzione dell’interesse sul mutuo è accordata soltanto per gli alloggi che contano al massimo due locali in più del numero di occupanti.
 
-2 Le riduzioni della pigione basate sul capoverso 1 lettera a devono essere effettive
+###### Art. 20 Controllo delle condizioni di riduzione di interessi
 
-al più tardi a partire dal prossimo termine di disdetta possibile.
-3 Il DEFR fissa in modo forfettario gli aumenti di cui al capoverso 1 lettera c.
+I servizi competenti verificano ogni anno il rispetto delle prescrizioni in materia di reddito, di sostanza e di occupazione.
 
-Art. 12
+###### Art. 21 Soppressione della riduzione di interessi
 
-Comunicazione degli aumenti della pigione
+<sup>1</sup>
 
-Il locatore può far valere aumenti della pigione basati sull’articolo 11 capoverso 1 a
-partire dal prossimo termine di disdetta possibile. Gli aumenti della pigione devono
-essere comunicati per scritto al locatario almeno dieci giorni prima dell’inizio del
-termine di disdetta e devono essere motivati e completati con un’informazione sui
-rimedi di diritto.
-Art. 13
+La riduzione dell’interesse sul mutuo è soppressa se:
 
-Spese accessorie
+- a. gli occupanti non adempiono più i loro obblighi di fornire le informazioni necessarie secondo l’articolo 15 capoverso 2 LPrA;
+- b. gli occupanti non soddisfano più le prescrizioni in materia di reddito e di sostanza;
+- c. il numero dei locali supera di più di due il numero di occupanti dell’alloggio.
 
-Per le spese accessorie, si applicano gli articoli 257a e 257b del Codice delle obbligazioni (CO)3.
-Art. 14
+<sup>2</sup> Se la riduzione è soppressa, il proprietario o il titolare del diritto di superficie deve pagare interessi sul mutuo a decorrere dall’inizio dell’anno seguente. Egli può adeguare in modo corrispondente la pigione.
 
-Interessi sui mutui
+<sup>3</sup> La riduzione è soppressa per gli alloggi che restano vacanti più di tre mesi. Sono eccettuati i casi di rigore.
 
-Se non vi è diritto alla riduzione dell’interesse sul mutuo, detto tasso deve corrispondere a quello medio per le nuove ipoteche di primo grado, stabilito dalla Banca
-nazionale svizzera per il mese di ottobre. Questo tasso è arrotondato al quarto di
-punto percentuale e vale per l’anno civile seguente.
-Art. 15
+<sup>4</sup> Il proprietario o il titolare del diritto di superficie è tenuto a presentare all’Ufficio federale un conteggio annuo delle riduzioni di interessi chieste.
 
-Riduzione dell’interesse
+###### Art. 22 Fideiussione
 
-1 I mutui sono accordati di regola senza interesse.
-2 La riduzione dell’interesse è calcolata in funzione dell’importo del mutuo che deve
+<sup>1</sup> L’Ufficio federale può garantire mediante fideiussione mutui ipotecari di grado posteriore accordati dalle banche o da altri adeguati istituti di credito a concorrenza del 65–90 per cento dei costi di investimento.
 
-essere ancora rimborsato.
-3
+<sup>2</sup> La fideiussione dell’Ufficio federale è accordata sottoforma di fideiussione semplice secondo l’articolo 495 capoverso 3 CO[^5].
 
-4
+<sup>3</sup> La responsabilità è retta dall’articolo 499 CO.
 
-RS 220
+###### Art. 23 Fine anticipata dell’aiuto federale
 
-O sulla promozione dell’alloggio
+Quando decide se porre anticipatamente fine all’aiuto federale conformemente all’articolo 19 capoverso 3 LPrA, l’Ufficio tiene debitamente conto dei bisogni degli occupanti.
 
-Art. 16
+###### Art. 24 Trapasso di proprietà
 
-842.1
+<sup>1</sup> Il trapasso di proprietà di un immobile oggetto dell’aiuto federale deve essere autorizzato dall’Ufficio federale.
 
-Inizio della riduzione della pigione
+<sup>2</sup>
 
-Il locatario ha diritto alla riduzione della pigione a decorrere dal primo giorno del
-mese durante il quale comincia il rapporto di locazione. In caso di rinnovo, se il
-rapporto di locazione continua, è determinante l’entrata in vigore del nuovo contratto di locazione.
-Art. 17
+L’Ufficio federale dà l’autorizzazione se l’acquirente si impegna:
 
-Limiti di reddito
+- a. a concludere un contratto di diritto pubblico con la Confederazione;
+- b. a mantenere le pigioni fissate in base ai costi immobiliari; e
+- c. a prendere a carico l’obbligo di rimborsare il mutuo.
 
-1 La riduzione dell’interesse sul mutuo è accordata se l’alloggio è occupato da una o
+<sup>3</sup> Per trapasso di proprietà si intende qualsiasi forma di cambiamento di proprietario, vale a dire la vendita, la permuta, la donazione, la divisione ereditaria e l’attribuzione giudiziaria.
 
-due persone maggiorenni, il cui reddito imponibile conformemente alla legge federale del 14 dicembre 19904 sull’imposta federale diretta non supera 50 000 franchi.
-2 Per le economie domestiche con più di due persone maggiorenni, il limite di reddi-
+<sup>4</sup> In caso di attribuzione giudiziaria, il capoverso 1 si applica per analogia.
 
-to è aumentato di 20 000 franchi per persona supplementare.
-3 Il limite di reddito è aumentato di 2500 franchi per ogni figlio minorenne.
-4 Il reddito delle persone minorenni non è preso in considerazione.
-5 Per i locatari il cui rapporto di locazione è in corso, il limite di reddito è aumentato
-del 10 per cento.
-6 Il
+###### Art. 25 Realizzazione forzata
 
-DEFR può adeguare il limite di reddito alla situazione economica e
-all’evoluzione generale dei redditi.
-Art. 18
+<sup>1</sup> La realizzazione forzata di un immobile oggetto di un aiuto federale è retta dalla legge federale dell’11 aprile 1889[^6] sull’esecuzione e sul fallimento (LEF).
 
-Limiti di sostanza
+<sup>2</sup> Dopo la chiusura della procedura di realizzazione forzata, l’aiuto federale termina e la menzione di restrizione della proprietà iscritta nel registro fondiario è cancellata.
 
-1 La riduzione dell’interesse sul mutuo è accordata se l’alloggio è occupato da una o
+###### Art. 26 Trasformazione di appartamenti in locazione in appartamenti in proprietà
 
-due persone maggiorenni, la cui sostanza totale, previa deduzione dei debiti comprovati, non supera 144 000 franchi.
-2 Per le economie domestiche con più di due persone maggiorenni, il limite di
+L’Ufficio federale può, su domanda, autorizzare la trasformazione di appartamenti in locazione in appartamenti in proprietà se:
 
-sostanza è aumentato di 40 000 franchi per persona supplementare.
-3 Il limite di sostanza è aumentato di 16 900 franchi per ogni figlio minorenne.
-4 Per i locatari il cui rapporto di locazione è in corso, il limite di sostanza è aumenta-
+- a. il bisogno locale di appartamenti in locazione è coperto;
+- b. i locatari stessi acquisiscono in proprietà gli alloggi o hanno disdetto il contratto di locazione; e
+- c. il mutuo è stato rimborsato o la Confederazione è stata liberata dalla fideiussione.
 
-to del 10 per cento.
-5 I limiti fissati nei capoversi 1–3 sono aumentati del 25 per cento:
+# Sezione 3: Abitazioni in proprietà a prezzi moderati
 
-a.
+###### Art. 27 Capitale proprio necessario
 
-per le persone che hanno diritto a una rendita AVS;
+<sup>1</sup> Il proprietario o il titolare del diritto di superficie deve finanziare almeno il 10 per cento dei costi di investimento con capitale proprio.
 
-b.
+<sup>2</sup> Nel caso di rinnovo, il 10 per cento delle spese di rinnovo deve, di regola, essere finanziato con capitale proprio.
 
-per le persone che hanno diritto almeno a una mezza rendita AI;
+###### Art. 28 Inizio della riduzione di interessi
 
-c.
+Il proprietario di un alloggio acquisito per uso proprio ha diritto alla riduzione dell’interesse a decorrere dal versamento del mutuo.
 
-per le persone accudite durevolmente da una terza persona.
+###### Art. 29 Limiti di reddito e di sostanza
 
-6 Il
+<sup>1</sup> Per la concessione di un mutuo a interesse ridotto si applicano per analogia i limiti di reddito e di sostanza secondo gli articoli 17 e 18.
 
-DEFR può adeguare i limiti di sostanza alla situazione economica e
-all’evoluzione generale dei redditi.
+<sup>2</sup> Una fideiussione al regresso è accordata se la sostanza del proprietario non supera, previa deduzione dei costi comprovati, il 50 per cento dei costi di investimento.
 
-4
+###### Art. 30 Interesse sul mutuo, controllo del diritto all’aiuto federale e fine della riduzione di interessi
 
-RS 642.11
+Per l’interesse sul mutuo, il controllo del diritto all’aiuto federale e la soppressione della riduzione di interessi si applicano per analogia gli articoli 14, 15, 20 e 21 capoverso 1 lettere a e b nonché il capoverso 2.
 
-5
+###### Art. 31 Fideiussione al regresso
 
-842.1
+<sup>1</sup> La fideiussione al regresso dell’Ufficio federale è accordata sottoforma di fideiussione solidale conformemente all’articolo 496 CO[^7].
 
-Condizioni d'abitazione
+<sup>2</sup> La fideiussione al regresso garantisce almeno il 70 per cento del diritto di regresso degli istituti di fideiussione ipotecaria nei confronti del debitore principale.
 
-Art. 19
+###### Art. 32 Locazione
 
-Prescrizione relativa all’occupazione
+<sup>1</sup>
 
-La riduzione dell’interesse sul mutuo è accordata soltanto per gli alloggi che contano
-al massimo due locali in più del numero di occupanti.
-Art. 20
+Un alloggio in proprietà sussidiato da un mutuo può essere provvisoriamente locato a terzi quando l’alloggio:
 
-Controllo delle condizioni di riduzione di interessi
+- a. non può più essere abitato dal proprietario per ragioni finanziarie, professionali o personali, e un’alienazione non è possibile o è possibile soltanto in perdita;
+- b. momentaneamente non è abitato;
+- c. è locato ad ascendenti, a discendenti o a fratelli o sorelle.
 
-I servizi competenti verificano ogni anno il rispetto delle prescrizioni in materia di
-reddito, di sostanza e di occupazione.
-Art. 21
+<sup>2</sup> Durante il periodo della locazione, il proprietario deve pagare gli interessi sul mutuo.
 
-Soppressione della riduzione di interessi
+<sup>3</sup> Le pigioni sono sottoposte al controllo delle pigioni secondo l’articolo 54 LPrA.
 
-1 La riduzione dell’interesse sul mutuo è soppressa se:
-
-a.
-
-gli occupanti non adempiono più i loro obblighi di fornire le informazioni
-necessarie secondo l’articolo 15 capoverso 2 LPrA;
-
-b.
-
-gli occupanti non soddisfano più le prescrizioni in materia di reddito e di
-sostanza;
-
-c.
-
-il numero dei locali supera di più di due il numero di occupanti dell’alloggio.
-
-2 Se la riduzione è soppressa, il proprietario o il titolare del diritto di superficie deve
-
-pagare interessi sul mutuo a decorrere dall’inizio dell’anno seguente. Egli può
-adeguare in modo corrispondente la pigione.
-3 La riduzione è soppressa per gli alloggi che restano vacanti più di tre mesi. Sono
-eccettuati i casi di rigore.
-4 Il proprietario o il titolare del diritto di superficie è tenuto a presentare all’Ufficio
-
-federale un conteggio annuo delle riduzioni di interessi chieste.
-Art. 22
-
-Fideiussione
-
-1 L’Ufficio federale può garantire mediante fideiussione mutui ipotecari di grado
-
-posteriore accordati dalle banche o da altri adeguati istituti di credito a concorrenza
-del 65–90 per cento dei costi di investimento.
-2 La fideiussione dell’Ufficio federale è accordata sottoforma di fideiussione sempli-
-
-ce secondo l’articolo 495 capoverso 3 CO5.
-3 La responsabilità è retta dall’articolo 499 CO.
-
-Art. 23
-
-Fine anticipata dell’aiuto federale
-
-Quando decide se porre anticipatamente fine all’aiuto federale conformemente
-all’articolo 19 capoverso 3 LPrA, l’Ufficio tiene debitamente conto dei bisogni degli
-occupanti.
-
-5
-
-6
-
-RS 220
-
-O sulla promozione dell’alloggio
-
-Art. 24
-
-842.1
-
-Trapasso di proprietà
-
-1 Il trapasso di proprietà di un immobile oggetto dell’aiuto federale deve essere
-
-autorizzato dall’Ufficio federale.
-2 L’Ufficio federale dà l’autorizzazione se l’acquirente si impegna:
-
-a.
-
-a concludere un contratto di diritto pubblico con la Confederazione;
-
-b.
-
-a mantenere le pigioni fissate in base ai costi immobiliari; e
-
-c.
-
-a prendere a carico l’obbligo di rimborsare il mutuo.
-
-3 Per trapasso di proprietà si intende qualsiasi forma di cambiamento di proprietario,
-
-vale a dire la vendita, la permuta, la donazione, la divisione ereditaria e
-l’attribuzione giudiziaria.
-4 In caso di attribuzione giudiziaria, il capoverso 1 si applica per analogia.
-
-Art. 25
-
-Realizzazione forzata
-
-1 La realizzazione forzata di un immobile oggetto di un aiuto federale è retta dalla
-
-legge federale dell’11 aprile 18896 sull’esecuzione e sul fallimento (LEF).
-2 Dopo la chiusura della procedura di realizzazione forzata, l’aiuto federale termina
-
-e la menzione di restrizione della proprietà iscritta nel registro fondiario è cancellata.
-Art. 26
-
-Trasformazione di appartamenti in locazione in appartamenti
-in proprietà
-
-L’Ufficio federale può, su domanda, autorizzare la trasformazione di appartamenti
-in locazione in appartamenti in proprietà se:
-a.
-
-il bisogno locale di appartamenti in locazione è coperto;
-
-b.
-
-i locatari stessi acquisiscono in proprietà gli alloggi o hanno disdetto il contratto di locazione; e
-
-c.
-
-il mutuo è stato rimborsato o la Confederazione è stata liberata dalla fideiussione.
-
-Sezione 3: Abitazioni in proprietà a prezzi moderati
-Art. 27
-
-Capitale proprio necessario
-
-1 Il proprietario o il titolare del diritto di superficie deve finanziare almeno il 10 per
-
-cento dei costi di investimento con capitale proprio.
-2 Nel caso di rinnovo, il 10 per cento delle spese di rinnovo deve, di regola, essere
-
-finanziato con capitale proprio.
-
-6
-
-RS 281.1
-
-7
-
-842.1
-
-Condizioni d'abitazione
-
-Art. 28
-
-Inizio della riduzione di interessi
-
-Il proprietario di un alloggio acquisito per uso proprio ha diritto alla riduzione
-dell’interesse a decorrere dal versamento del mutuo.
-Art. 29
-
-Limiti di reddito e di sostanza
-
-1 Per la concessione di un mutuo a interesse ridotto si applicano per analogia i limiti
-
-di reddito e di sostanza secondo gli articoli 17 e 18.
-2 Una fideiussione al regresso è accordata se la sostanza del proprietario non supera,
-
-previa deduzione dei costi comprovati, il 50 per cento dei costi di investimento.
-Art. 30
-
-Interesse sul mutuo, controllo del diritto all’aiuto federale
-e fine della riduzione di interessi
-
-Per l’interesse sul mutuo, il controllo del diritto all’aiuto federale e la soppressione
-della riduzione di interessi si applicano per analogia gli articoli 14, 15, 20 e 21 capoverso 1 lettere a e b nonché il capoverso 2.
-Art. 31
-
-Fideiussione al regresso
-
-1 La fideiussione al regresso dell’Ufficio federale è accordata sottoforma di fideius-
-
-sione solidale conformemente all’articolo 496 CO7.
-2 La fideiussione al regresso garantisce almeno il 70 per cento del diritto di regresso
-
-degli istituti di fideiussione ipotecaria nei confronti del debitore principale.
-Art. 32
-
-Locazione
-
-1 Un
-
-alloggio in proprietà sussidiato da un mutuo può essere provvisoriamente
-locato a terzi quando l’alloggio:
-a.
-
-non può più essere abitato dal proprietario per ragioni finanziarie, professionali o personali, e un’alienazione non è possibile o è possibile soltanto in
-perdita;
-
-b.
-
-momentaneamente non è abitato;
-
-c.
-
-è locato ad ascendenti, a discendenti o a fratelli o sorelle.
-
-2 Durante il periodo della locazione, il proprietario deve pagare gli interessi sul
-
-mutuo.
-3 Le pigioni sono sottoposte al controllo delle pigioni secondo l’articolo 54 LPrA.
-
-7
-
-8
-
-RS 220
-
-O sulla promozione dell’alloggio
-
-Art. 33
-
-842.1
-
-Condizioni soggettive
+###### Art. 33 Condizioni soggettive
 
 L’aiuto federale è accordato soltanto a persone maggiorenni, legalmente ed effettivamente domiciliate in Svizzera e che utilizzano l’alloggio oggetto dell’aiuto federale come abitazione principale.
-Art. 34
 
-Trapasso di proprietà
+###### Art. 34 Trapasso di proprietà
 
-1 Il trapasso di proprietà di un alloggio oggetto dell’aiuto federale deve essere auto-
+<sup>1</sup> Il trapasso di proprietà di un alloggio oggetto dell’aiuto federale deve essere autorizzato dall’Ufficio federale.
 
-rizzato dall’Ufficio federale.
-2 L’Ufficio federale dà l’autorizzazione se il mutuo è stato rimborsato o la Confede-
+<sup>2</sup> L’Ufficio federale dà l’autorizzazione se il mutuo è stato rimborsato o la Confederazione è stata liberata dalla fideiussione al regresso.
 
-razione è stata liberata dalla fideiussione al regresso.
-Art. 35
+###### Art. 35 Realizzazione forzata
 
-Realizzazione forzata
+<sup>1</sup> La realizzazione forzata di un immobile oggetto di un aiuto federale è retta dalla LEF[^8].
 
-1 La realizzazione forzata di un immobile oggetto di un aiuto federale è retta dalla
+<sup>2</sup> Dopo la chiusura della procedura di realizzazione forzata, l’aiuto federale termina e la menzione di restrizione della proprietà iscritta nel registro fondiario è cancellata.
 
-LEF8.
-2 Dopo la chiusura della procedura di realizzazione forzata, l’aiuto federale termina
+# Sezione 4: Organizzazioni di utilità pubblica attive nella costruzione di abitazioni
 
-e la menzione di restrizione della proprietà iscritta nel registro fondiario è cancellata.
+###### Art. 36 Formazione e collaborazione
 
-Sezione 4:
-Organizzazioni di utilità pubblica attive nella costruzione di abitazioni
-Art. 36
+L’Ufficio federale promuove la formazione e il perfezionamento, lo scambio di esperienze e la collaborazione tra le organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
 
-Formazione e collaborazione
+###### Art. 37 Organizzazioni di utilità pubblica attive nella costruzione di abitazioni
 
-L’Ufficio federale promuove la formazione e il perfezionamento, lo scambio di
-esperienze e la collaborazione tra le organizzazioni di utilità pubblica attive nella
-costruzione di abitazioni.
-Art. 37
+<sup>1</sup>
 
-Organizzazioni di utilità pubblica attive nella costruzione
-di abitazioni
+È considerata di utilità pubblica qualsiasi organizzazione che, secondo i suoi statuti:
 
-1 È considerata di utilità pubblica qualsiasi organizzazione che, secondo i suoi
-statuti:
+- a. persegue lo scopo di coprire in modo duraturo il fabbisogno di alloggi a condizioni finanziarie sopportabili;
+- b. limita i dividendi conformemente all’articolo 6 capoverso 1 della legge federale del 27 giugno 1973[^9] sulle tasse di bollo;
+- c. vieta il versamento di tantièmes;
+- d. in caso di liquidazione della società, della cooperativa o della fondazione, assegna allo scopo menzionato nella lettera a la parte restante del patrimonio; il capitale della società, della cooperativa o della fondazione deve essere rimborsato al massimo a concorrenza del valore nominale.
 
-8
-9
+<sup>2</sup> Gli statuti e le modifiche di statuti devono essere sottoposti al servizio competente per controllo.
 
-a.
+###### Art. 38 Organizzazioni mantello
 
-persegue lo scopo di coprire in modo duraturo il fabbisogno di alloggi a
-condizioni finanziarie sopportabili;
+Sono considerate organizzazioni mantello di utilità pubblica attive nella costruzione di abitazioni le organizzazioni operanti a livello sovraregionale e che riuniscono come membri un numero considerevole di committenti della costruzione di utilità pubblica.
 
-b.
+###### Art. 39 Rapporto di attività e presentazione dei conti
 
-limita i dividendi conformemente all’articolo 6 capoverso 1 della legge federale del 27 giugno 19739 sulle tasse di bollo;
+<sup>1</sup> Le organizzazioni di utilità pubblica attive nella costruzione di abitazioni presentano un rapporto di attività annuale conformemente ai principi previsti negli articoli 957–960*e* CO[^10].[^11]
 
-c.
+<sup>2</sup> L’Ufficio federale può imporre altre esigenze per quanto concerne la presentazione dei conti.
 
-vieta il versamento di tantièmes;
+###### Art. 40[^12] Obbligo di revisione
 
-RS 281.1
-RS 641.10
+<sup>1</sup> L’obbligo di revisione è disciplinato dal CO[^13].
 
-9
+<sup>2</sup> Le organizzazioni mantello e le centrali di emissione sono tenute a far eseguire in ogni caso una revisione ordinaria ai sensi dell’articolo 727 CO.
 
-842.1
+<sup>3</sup> L’Ufficio federale esige una revisione limitata di organizzazioni di utilità pubblica attive nella costruzione di abitazioni, che nell’ambito dell’articolo 727*a* CO hanno rinunciato a una revisione. La revisione deve essere effettuata da una persona indipendente munita di un’omologazione dell’Autorità federale di sorveglianza dei revisori.
 
-Condizioni d'abitazione
+<sup>4</sup> Se un’organizzazione ai sensi del capoverso 3 dispone al massimo di 30 alloggi che beneficiano dell’aiuto federale, l’Ufficio federale può autorizzare un controllo sommario del conto annuale conformemente alle disposizioni dell’Ufficio stesso, se la persona esaminante dispone delle conoscenze necessarie.
 
-d.
+###### Art. 40a[^14] Controllo
 
-in caso di liquidazione della società, della cooperativa o della fondazione,
-assegna allo scopo menzionato nella lettera a la parte restante del patrimonio; il capitale della società, della cooperativa o della fondazione deve essere
-rimborsato al massimo a concorrenza del valore nominale.
+<sup>1</sup>
 
-2 Gli statuti e le modifiche di statuti devono essere sottoposti al servizio competente
+Le organizzazioni mantello, gli istituti di fideiussione ipotecaria e le centrali di emissione sono tenuti a:
 
-per controllo.
-Art. 38
+- a. sottoporre all’Ufficio federale, per approvazione, i regolamenti che disciplinano le questioni relative all’esecuzione della LPrA;
+- b. prevedere in seno ai loro organi una rappresentanza appropriata dell’Ufficio federale, nella misura in cui detti organi prendano decisioni in rapporto con la LPrA;
+- c. presentare ogni anno all’Ufficio federale il loro rapporto di attività e il loro rapporto di revisione;
+- d. permettere all’Ufficio federale, in ogni momento, di esaminare in modo più approfondito le loro attività.
 
-Organizzazioni mantello
+<sup>2</sup> Nell’ambito di mandati di prestazioni, l’Ufficio federale può segnatamente obbligare le organizzazioni mantello, gli istituti di fideiussione ipotecaria e le centrali di emissione a osservare i piani contabili imposti.
 
-Sono considerate organizzazioni mantello di utilità pubblica attive nella costruzione
-di abitazioni le organizzazioni operanti a livello sovraregionale e che riuniscono
-come membri un numero considerevole di committenti della costruzione di utilità
-pubblica.
-Art. 39
+###### Art. 41 Fideiussione per le obbligazioni emesse dalle centrali di emissione
 
-Rapporto di attività e presentazione dei conti
+La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideiussione solidale conformemente all’articolo 496 CO[^15].
 
-1 Le organizzazioni di utilità pubblica attive nella costruzione di abitazioni presen-
+###### Art. 41a[^16] Gestione dei rischi
 
-tano un rapporto di attività annuale conformemente ai principi previsti negli articoli 662–670 CO10.
-2 L’Ufficio federale può imporre altre esigenze per quanto concerne la presentazione
+<sup>1</sup> Le centrali di emissione predispongono ogni anno un controllo della solvibilità per verificare la capacità di pagamento degli interessi e di rimborso di tutti i committenti della costruzione di utilità pubblica che hanno ottenuto un mutuo finanziato mediante prestiti in obbligazioni garantiti da fideiussioni. La verifica è effettuata da una persona indipendente abilitata dall’Autorità federale di sorveglianza dei revisori.
 
-dei conti.
-Art. 4011
+<sup>2</sup>
 
-Obbligo di revisione
+I committenti della costruzione di utilità pubblica presentano alle centrali di emissione almeno una volta ogni quadriennio un rapporto per ogni oggetto di pegno per il quale è stato concesso un mutuo finanziato mediante prestiti in obbligazioni garantiti da fideiussioni. Il rapporto comprende in particolare:
 
-1 L’obbligo di revisione è disciplinato dal CO12.
-2 Le organizzazioni mantello e le centrali di emissione sono tenute a far eseguire in
+- a. il conto economico dell’immobile;
+- b. lo stato del finanziamento di grado anteriore o uguale;
+- c. la tabella delle pigioni;
+- d. la descrizione dello stato dell’edificio, delle cose locate e dei relativi impianti d’esercizio.
 
-ogni caso una revisione ordinaria ai sensi dell’articolo 727 CO.
-3 L’Ufficio federale esige una revisione limitata di organizzazioni di utilità pubblica
+<sup>3</sup> Le centrali di emissione redigono un resoconto annuale degli eventuali rischi.
 
-attive nella costruzione di abitazioni, che nell’ambito dell’articolo 727a CO hanno
-rinunciato a una revisione. La revisione deve essere effettuata da una persona indipendente munita di un’omologazione dell’Autorità federale di sorveglianza dei
-revisori.
-4 Se un’organizzazione ai sensi del capoverso 3 dispone al massimo di 30 alloggi
+<sup>4</sup> In presenza di dubbi sulla capacità di pagamento degli interessi o di rimborso di un committente della costruzione di utilità pubblica le centrali di emissione informano senza indugio l’Ufficio federale.
 
-che beneficiano dell’aiuto federale, l’Ufficio federale può autorizzare un controllo
-sommario del conto annuale conformemente alle disposizioni dell’Ufficio stesso, se
-la persona esaminante dispone delle conoscenze necessarie.
-Art. 40a13
+<sup>5</sup> L’Ufficio federale adotta le misure necessarie per proteggere gli interessi finanziari della Confederazione.
 
-Controllo
+###### Art. 42 Fideiussione al regresso
 
-1 Le organizzazioni mantello, gli istituti di fideiussione ipotecaria e le centrali di
+<sup>1</sup> La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideiussione solidale conformemente all’articolo 496 CO[^17].
 
-emissione sono tenuti a:
-10
-11
-12
-13
+<sup>2</sup> La fideiussione al regresso garantisce almeno il 70 per cento del diritto di regresso degli istituti di fideiussione ipotecaria nei confronti del debitore principale.
 
-10
+<sup>3</sup> Una fideiussione al regresso è concessa se il proprietario finanzia con capitale proprio almeno il 10 per cento dei costi di investimento o delle spese di rinnovo.
 
-RS 220
-Nuovo testo giusto il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 7125).
-RS 220
-Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7125).
+###### Art. 43 Prestiti senza interesse o a tasso favorevole alle organizzazioni mantello
 
-O sulla promozione dell’alloggio
+<sup>1</sup> L’Ufficio federale può, a titolo fiduciario e con uno scopo preciso, mettere a disposizione delle organizzazioni mantello mezzi finanziari per alimentare un fondo.
 
-842.1
+<sup>2</sup> Grazie a questo fondo, le organizzazioni mantello accordano ai committenti della costruzione di utilità pubblica mutui a titolo di aiuti al finanziamento residuo legati all’oggetto o a titolo di aiuti al finanziamento per l’acquisizione dei terreni in vista della costruzione di alloggi a pigioni e prezzi moderati. I rimborsi dei mutui rifluiscono nel fondo e possono essere utilizzati per accordare altri mutui.[^18]
 
-a.
+<sup>3</sup> Le organizzazioni mantello devono gestire questo fondo separatamente. I mezzi finanziari devono essere investiti tramite un istituto bancario e fruttare interessi o essere investiti in obbligazioni a debole rischio. Eccezionalmente, investimenti a breve termine garantiti da un pegno immobiliare sono permessi presso committenti della costruzione di utilità pubblica.
 
-sottoporre all’Ufficio federale, per approvazione, i regolamenti che disciplinano le questioni relative all’esecuzione della LPrA;
+<sup>4</sup> L’Ufficio federale e le organizzazioni mantello disciplinano nell’ambito di contratti di diritto pubblico la durata del contratto, la risoluzione, il risarcimento delle organizzazioni mantello, nonché le modalità da rispettare per i mutui da versare.
 
-b.
+<sup>5</sup> Il fondo della Fondazione svizzera per la promozione della proprietà d’abitazioni è mantenuto conformemente alle disposizioni della legge federale del 4 ottobre 1974[^19] che promuove la costruzione di abitazioni e l’accesso alla loro proprietà (LCAP).
 
-prevedere in seno ai loro organi una rappresentanza appropriata dell’Ufficio
-federale, nella misura in cui detti organi prendano decisioni in rapporto con
-la LPrA;
+###### Art. 44 Partecipazioni al capitale
 
-c.
+La partecipazione della Confederazione al capitale delle organizzazioni di utilità pubblica non deve, di massima, superare il 50 per cento del capitale della società, della cooperativa o della fondazione.
 
-presentare ogni anno all’Ufficio federale il loro rapporto di attività e il loro
-rapporto di revisione;
-
-d.
-
-permettere all’Ufficio federale, in ogni momento, di esaminare in modo più
-approfondito le loro attività.
-
-2 Nell’ambito di mandati di prestazioni, l’Ufficio federale può segnatamente obbli-
-
-gare le organizzazioni mantello, gli istituti di fideiussione ipotecaria e le centrali di
-emissione a osservare i piani contabili imposti.
-Art. 41
-
-Fideiussione per le obbligazioni emesse dalle centrali di emissione
-
-La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideiussione solidale conformemente all’articolo 496 CO14.
-Art. 42
-
-Fideiussione al regresso
-
-1 La fideiussione al regresso dell’Ufficio federale è accordata sotto forma di fideius-
-
-sione solidale conformemente all’articolo 496 CO15.
-2 La fideiussione al regresso garantisce almeno il 70 per cento del diritto di regresso
-
-degli istituti di fideiussione ipotecaria nei confronti del debitore principale.
-3 Una fideiussione al regresso è concessa se il proprietario finanzia con capitale
-
-proprio almeno il 10 per cento dei costi di investimento o delle spese di rinnovo.
-Art. 43
-
-Prestiti senza interesse o a tasso favorevole alle organizzazioni
-mantello
-
-1 L’Ufficio federale può, a titolo fiduciario e con uno scopo preciso, mettere a dispo-
-
-sizione delle organizzazioni mantello mezzi finanziari per alimentare un fondo.
-2 Grazie a questo fondo, le organizzazioni mantello accordano ai committenti della
-
-costruzione di utilità pubblica mutui a titolo di aiuti al finanziamento residuo legati
-all’oggetto o a titolo di aiuti al finanziamento per l’acquisizione dei terreni in vista
-della costruzione di alloggi a pigioni e prezzi moderati. I rimborsi dei mutui rifluiscono nel fondo e possono essere utilizzati per accordare altri mutui.16
-3 Le organizzazioni mantello devono gestire questo fondo separatamente. I mezzi
-finanziari devono essere investiti tramite un istituto bancario e fruttare interessi o
-essere investiti in obbligazioni a debole rischio. Eccezionalmente, investimenti a
-
-14
-15
-16
-
-RS 220
-RS 220
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3557).
-
-11
-
-842.1
-
-Condizioni d'abitazione
-
-breve termine garantiti da un pegno immobiliare sono permessi presso committenti
-della costruzione di utilità pubblica.
-4 L’Ufficio
-
-federale e le organizzazioni mantello disciplinano nell’ambito di
-contratti di diritto pubblico la durata del contratto, la risoluzione, il risarcimento
-delle organizzazioni mantello, nonché le modalità da rispettare per i mutui da versare.
-
-5 Il fondo della Fondazione svizzera per la promozione della proprietà d’abitazioni è
-
-mantenuto conformemente alle disposizioni della legge federale del 4 ottobre 197417
-che promuove la costruzione di abitazioni e l’accesso alla loro proprietà (LCAP).
-Art. 44
-
-Partecipazioni al capitale
-
-La partecipazione della Confederazione al capitale delle organizzazioni di utilità
-pubblica non deve, di massima, superare il 50 per cento del capitale della società,
-della cooperativa o della fondazione.
-Art. 45
-
-Fine straordinaria della promozione
+###### Art. 45 Fine straordinaria della promozione
 
 È posta anticipatamente fine alla collaborazione con organizzazioni di utilità pubblica:
-a.
 
-in caso di mancato rispetto del contratto;
+- a. in caso di mancato rispetto del contratto;
+- b. in caso di infrazione alle prescrizioni relative alla presentazione dei conti;
+- c. in caso di violazione delle prescrizioni statutarie.
 
-b.
+# Sezione 5: Ricerca
 
-in caso di infrazione alle prescrizioni relative alla presentazione dei conti;
+###### Art. 46 Progetti esemplari
 
-c.
+Per la promozione di progetti esemplari, è possibile scostarsi dalle esigenze concernenti la qualità della costruzione e dell’ubicazione, i limiti dei costi e le particolari condizioni imposte per il rinnovo di alloggi esistenti.
 
-in caso di violazione delle prescrizioni statutarie.
+###### Art. 47 Programmi di ricerca
 
-Sezione 5: Ricerca
-Art. 46
+<sup>1</sup> L’Ufficio federale elabora programmi di ricerca quadriennali.
 
-Progetti esemplari
+<sup>2</sup> Questi programmi devono essere approvati dal DEFR su proposta della Commissione federale dell’abitazione.
 
-Per la promozione di progetti esemplari, è possibile scostarsi dalle esigenze concernenti la qualità della costruzione e dell’ubicazione, i limiti dei costi e le particolari
-condizioni imposte per il rinnovo di alloggi esistenti.
-Art. 47
+###### Art. 48 Messa a disposizione e pubblicazione dei risultati della ricerca
 
-Programmi di ricerca
+<sup>1</sup> L’Ufficio federale provvede affinché i risultati della ricerca siano accessibili a tutti.
 
-1 L’Ufficio federale elabora programmi di ricerca quadriennali.
-2 Questi programmi devono essere approvati dal DEFR su proposta della Commis-
+<sup>2</sup> Esso decide circa la pubblicazione dei risultati della ricerca.
 
-sione federale dell’abitazione.
-Art. 48
+# Sezione 6:Protezione dei dati
 
-Messa a disposizione e pubblicazione dei risultati della ricerca
+###### Art. 49
 
-1 L’Ufficio federale provvede affinché i risultati della ricerca siano accessibili a tutti.
-2 Esso decide circa la pubblicazione dei risultati della ricerca.
+<sup>1</sup> L’Ufficio può raccogliere presso i richiedenti e i beneficiari ed elaborare tutti i dati necessari per verificare se vi è un diritto all’aiuto federale, per fare una valutazione scientifica delle misure prese in virtù della legge e per promuovere la ricerca.
 
-17
+<sup>2</sup>
 
-12
+Può segnatamente raccogliere e trattare dati concernenti:
 
-RS 843
+- a. il reddito e la sostanza;
+- b. l’età e la situazione familiare;
+- c. i provvedimenti di aiuto sociale;
+- d. l’occupazione degli alloggi.
 
-O sulla promozione dell’alloggio
+<sup>3</sup> L’Ufficio federale prende tutte le misure tecniche e organizzative necessarie per proteggere contro gli abusi i dati raccolti.
 
-842.1
+<sup>4</sup>
 
-Sezione 6:Protezione dei dati
-Art. 49
-1 L’Ufficio può raccogliere presso i richiedenti e i beneficiari ed elaborare tutti i dati
-necessari per verificare se vi è un diritto all’aiuto federale, per fare una valutazione
-scientifica delle misure prese in virtù della legge e per promuovere la ricerca.
-2 Può segnatamente raccogliere e trattare dati concernenti:
+Senza l’accordo scritto delle persone interessate, l’Ufficio federale può comunicare i dati personali a terzi (art. 50 cpv. 2 LPrA) soltanto se:
 
-a.
+- a. i destinatari si impegnano a renderli anonimi nella misura in cui lo scopo dell’elaborazione lo permetta;
+- b. i destinatari si impegnano a non comunicare questi dati a terzi o a rinviarli all’Ufficio o a distruggerli dopo averli utilizzati;
+- c. i destinatari si impegnano a pubblicare i risultati in modo che non sia possibile identificare le persone interessate;
+- d. si può supporre che i destinatari rispettino il segreto professionale e la legislazione sulla protezione dei dati;
+- e. nessun interesse privato o pubblico preponderante si oppone alla trasmissione di detti dati.
 
-il reddito e la sostanza;
+<sup>5</sup> I dati concernenti il reddito e la sostanza possono essere resi accessibili mediante una procedura di richiamo.
 
-b.
+<sup>6</sup> L’Ufficio federale può trasmettere a terzi i dati personali degni di particolare protezione soltanto con l’accordo delle persone interessate.
 
-l’età e la situazione familiare;
+<sup>7</sup> I dati personali raccolti sono distrutti al più tardi alla scadenza dell’aiuto federale purché non vi sia un obbligo legale di archiviazione.
 
-c.
+# Sezione 7: Procedura
 
-i provvedimenti di aiuto sociale;
+###### Art. 50 Iscrizione a registro fondiario
 
-d.
+Se è domandato l’aiuto federale per l’acquisto di alloggi, l’iscrizione a registro fondiario può essere effettuata soltanto quando l’ufficio competente lo ha accordato. Eccezionalmente, l’iscrizione può essere anticipata quando il servizio competente l’autorizza per scritto.
 
-l’occupazione degli alloggi.
+###### Art. 51 Calcolo dei costi
 
-3 L’Ufficio federale prende tutte le misure tecniche e organizzative necessarie per
+Di massima, il preventivo dei costi che deve essere allestito da specialisti è basato sui prezzi praticati al momento della presentazione della domanda.
 
-proteggere contro gli abusi i dati raccolti.
-4 Senza l’accordo scritto delle persone interessate, l’Ufficio federale può comunicare
+###### Art. 52 Modifiche dei progetti e lavori già effettuati
 
-i dati personali a terzi (art. 50 cpv. 2 LPrA) soltanto se:
-a.
+Il beneficiario dell’aiuto federale può intraprendere modifiche importanti o tali da occasionare spese supplementari nei progetti e nelle costruzioni realizzate soltanto con l’autorizzazione del servizio competente.
 
-i destinatari si impegnano a renderli anonimi nella misura in cui lo scopo
-dell’elaborazione lo permetta;
+###### Art. 53 Spese supplementari
 
-b.
+<sup>1</sup> I beneficiari dell’aiuto federale sono tenuti ad annunciare immediatamente al servizio competente le spese supplementari.
 
-i destinatari si impegnano a non comunicare questi dati a terzi o a rinviarli
-all’Ufficio o a distruggerli dopo averli utilizzati;
+<sup>2</sup> Le spese supplementari possono essere prese in considerazione soltanto se sono imputabili a modifiche autorizzate del progetto, a un rincaro comprovato o ad altre cause a cui non può essere posto rimedio.
 
-c.
+###### Art. 54 Conteggio
 
-i destinatari si impegnano a pubblicare i risultati in modo che non sia possibile identificare le persone interessate;
+<sup>1</sup> Conclusi i lavori, deve essere presentato al servizio competente un conteggio allestito secondo le direttive dell’Ufficio federale, firmato dal richiedente e corredato dei documenti originali. L’Ufficio federale emana direttive per l’allestimento del conteggio.
 
-d.
+<sup>2</sup> Se un progetto è realizzato in più tappe, il servizio competente può esigere una parcellizzazione e la presentazione di conteggi separati.
 
-si può supporre che i destinatari rispettino il segreto professionale e la legislazione sulla protezione dei dati;
+###### Art. 55 Versamento del mutuo
 
-e.
+<sup>1</sup> Prima del versamento del mutuo, la menzione di restrizione di diritto pubblico della proprietà deve essere iscritta nel registro fondiario e il mutuo deve essere garantito con pegno immobiliare.
 
-nessun interesse privato o pubblico preponderante si oppone alla trasmissione di detti dati.
+<sup>2</sup> Nella costruzione di alloggi in locazione, su domanda del mutuatario, può essere versato il 70 per cento al massimo del mutuo assegnato, appena la costruzione grezza è terminata, presa in consegna dall’autorità edilizia e assicurata contro gli incendi e il committente della costruzione ha pagato le fatture dei lavori effettuati o garantito il loro ammontare. Il 30 per cento restante è versato quando il conteggio è stato approvato. Il credito di costruzione deve in seguito essere immediatamente consolidato.
 
-5 I dati concernenti il reddito e la sostanza possono essere resi accessibili mediante
+<sup>3</sup> Per il rinnovo di alloggi in locazione, su domanda del mutuatario, può essere versato il 70 per cento al massimo del mutuo assegnato, appena i lavori sono terminati o il committente della costruzione ha pagato le fatture dei lavori effettuati o garantito il loro ammontare. Il 30 per cento restante è versato quando il conteggio è stato approvato. Il credito di costruzione deve in seguito essere immediatamente consolidato.
 
-una procedura di richiamo.
-6 L’Ufficio federale può trasmettere a terzi i dati personali degni di particolare
+<sup>4</sup> Per la costruzione, l’acquisizione o il rinnovo di alloggi in proprietà per uso proprio, il mutuo è versato quando il conteggio è approvato.
 
-protezione soltanto con l’accordo delle persone interessate.
-7 I dati personali raccolti sono distrutti al più tardi alla scadenza dell’aiuto federale
+###### Art. 56 Domanda di riduzione di interessi
 
-purché non vi sia un obbligo legale di archiviazione.
+<sup>1</sup> Per ottenere una riduzione di interessi, i locatari o i proprietari devono presentare una domanda. Questa domanda deve essere accompagnata da un certificato dell’autorità fiscale attestante che le prescrizioni determinanti in materia di reddito e di sostanza sono rispettate.
 
-Sezione 7: Procedura
-Art. 50
+<sup>2</sup> I locatari devono fornire informazioni sull’occupazione dell’alloggio.
 
-Iscrizione a registro fondiario
+<sup>3</sup> I locatari devono presentare la domanda entro due mesi dall’inizio del contratto di locazione o dall’entrata in vigore del nuovo contratto di locazione in caso di rinnovo. Se la domanda è presentata più tardi, la riduzione è accordata a partire dal primo giorno del mese durante il quale la domanda è stata presentata.
 
-Se è domandato l’aiuto federale per l’acquisto di alloggi, l’iscrizione a registro
-fondiario può essere effettuata soltanto quando l’ufficio competente lo ha accordato.
-Eccezionalmente, l’iscrizione può essere anticipata quando il servizio competente
-l’autorizza per scritto.
-13
+<sup>4</sup> I proprietari di abitazioni in proprietà per uso proprio devono presentare la domanda prima dell’assegnazione dell’aiuto federale.
 
-842.1
-Art. 51
+###### Art. 57 Informazione dei locatari
 
-Condizioni d'abitazione
+Il locatore è tenuto a informare il locatario sulla concessione dell’aiuto federale, sull’importo della riduzione della pigione, sull’applicazione della LPrA e sulle condizioni di quest’ultima.
 
-Calcolo dei costi
+###### Art. 58 Pigioni provvisorie
 
-Di massima, il preventivo dei costi che deve essere allestito da specialisti è basato
-sui prezzi praticati al momento della presentazione della domanda.
-Art. 52
+All’atto dell’assegnazione dell’aiuto federale, la pigione è fissata provvisoriamente. La pigione è stabilita definitivamente dopo l’approvazione del conteggio. Se la pigione provvisoria è troppo bassa, il locatore può in seguito esigere la differenza dal locatario. Se la pigione è troppo alta, il locatore deve restituire al locatario quanto ha riscosso in più.
 
-Modifiche dei progetti e lavori già effettuati
+###### Art. 59 Superamento della pigione autorizzata
 
-Il beneficiario dell’aiuto federale può intraprendere modifiche importanti o tali da
-occasionare spese supplementari nei progetti e nelle costruzioni realizzate soltanto
-con l’autorizzazione del servizio competente.
-Art. 53
+In caso di superamento della pigione autorizzata o di uso per scopo diverso da quello di destinazione, l’Ufficio federale esige il rimborso a favore del locatario degli importi riscossi in più, aumentati degli interessi. Il tasso determinante di interesse è quello previsto nell’articolo 8 capoverso 3. Al proprietario è impartito un termine di tre mesi per rimborsare gli importi riscossi in più.
 
-Spese supplementari
+# Sezione 8: Mutui accordati nell’ambito del diritto anteriore
 
-1I
+###### Art. 60
 
-beneficiari dell’aiuto federale sono tenuti ad annunciare immediatamente al
-servizio competente le spese supplementari.
-2 Le spese supplementari possono essere prese in considerazione soltanto se sono
+<sup>1</sup> Il DEFR emana disposizioni per quanto concerne le cooperative di costruzione di alloggi che hanno beneficiato di mutui conformemente al decreto federale del 7 ottobre 1947[^20] inteso a promuovere la costruzione di alloggi per il personale della Confederazione. Disciplina segnatamente la determinazione e il controllo delle pigioni.
 
-imputabili a modifiche autorizzate del progetto, a un rincaro comprovato o ad altre
-cause a cui non può essere posto rimedio.
-Art. 54
+<sup>2</sup> Per mantenere la destinazione dei terreni oggetto dell’aiuto federale, il divieto di cambiamento della destinazione e la restrizione del diritto di alienazione sono menzionati a registro fondiario quali restrizioni di diritto pubblico della proprietà.
 
-Conteggio
+<sup>3</sup> In caso di liquidazione della cooperativa di costruzione di alloggi o di vendita di un immobile oggetto dell’aiuto federale, il provento della liquidazione o il guadagno risultante deve essere destinato alla Confederazione.
 
-1 Conclusi
+<sup>4</sup> L’Ufficio federale disciplina in un contratto con la Cassa pensioni della Confederazione (PUBLICA) la gestione dei mutui ipotecari accordati alle cooperative di costruzione di alloggi della Confederazione con fondi della cassa federale d’assicurazione (CFA), attualmente denominata PUBLICA.
 
-i lavori, deve essere presentato al servizio competente un conteggio
-allestito secondo le direttive dell’Ufficio federale, firmato dal richiedente e corredato
-dei documenti originali. L’Ufficio federale emana direttive per l’allestimento del
-conteggio.
-2 Se un progetto è realizzato in più tappe, il servizio competente può esigere una
+# Sezione 9: Disposizioni finali
 
-parcellizzazione e la presentazione di conteggi separati.
-Art. 55
-
-Versamento del mutuo
-
-1 Prima del versamento del mutuo, la menzione di restrizione di diritto pubblico
-
-della proprietà deve essere iscritta nel registro fondiario e il mutuo deve essere
-garantito con pegno immobiliare.
-2 Nella costruzione di alloggi in locazione, su domanda del mutuatario, può essere
-
-versato il 70 per cento al massimo del mutuo assegnato, appena la costruzione
-grezza è terminata, presa in consegna dall’autorità edilizia e assicurata contro gli
-incendi e il committente della costruzione ha pagato le fatture dei lavori effettuati o
-garantito il loro ammontare. Il 30 per cento restante è versato quando il conteggio è
-stato approvato. Il credito di costruzione deve in seguito essere immediatamente
-consolidato.
-3 Per il rinnovo di alloggi in locazione, su domanda del mutuatario, può essere
-versato il 70 per cento al massimo del mutuo assegnato, appena i lavori sono terminati o il committente della costruzione ha pagato le fatture dei lavori effettuati o
-garantito il loro ammontare. Il 30 per cento restante è versato quando il conteggio è
-stato approvato. Il credito di costruzione deve in seguito essere immediatamente
-consolidato.
-
-14
-
-O sulla promozione dell’alloggio
-
-842.1
-
-4 Per la costruzione, l’acquisizione o il rinnovo di alloggi in proprietà per uso pro-
-
-prio, il mutuo è versato quando il conteggio è approvato.
-Art. 56
-
-Domanda di riduzione di interessi
-
-1 Per ottenere una riduzione di interessi, i locatari o i proprietari devono presentare
-
-una domanda. Questa domanda deve essere accompagnata da un certificato
-dell’autorità fiscale attestante che le prescrizioni determinanti in materia di reddito e
-di sostanza sono rispettate.
-2 I locatari devono fornire informazioni sull’occupazione dell’alloggio.
-3 I locatari devono presentare la domanda entro due mesi dall’inizio del contratto di
-
-locazione o dall’entrata in vigore del nuovo contratto di locazione in caso di rinnovo. Se la domanda è presentata più tardi, la riduzione è accordata a partire dal primo
-giorno del mese durante il quale la domanda è stata presentata.
-4 I proprietari di abitazioni in proprietà per uso proprio devono presentare la doman-
-
-da prima dell’assegnazione dell’aiuto federale.
-Art. 57
-
-Informazione dei locatari
-
-Il locatore è tenuto a informare il locatario sulla concessione dell’aiuto federale,
-sull’importo della riduzione della pigione, sull’applicazione della LPrA e sulle
-condizioni di quest’ultima.
-Art. 58
-
-Pigioni provvisorie
-
-All’atto dell’assegnazione dell’aiuto federale, la pigione è fissata provvisoriamente.
-La pigione è stabilita definitivamente dopo l’approvazione del conteggio. Se la
-pigione provvisoria è troppo bassa, il locatore può in seguito esigere la differenza
-dal locatario. Se la pigione è troppo alta, il locatore deve restituire al locatario quanto ha riscosso in più.
-Art. 59
-
-Superamento della pigione autorizzata
-
-In caso di superamento della pigione autorizzata o di uso per scopo diverso da quello
-di destinazione, l’Ufficio federale esige il rimborso a favore del locatario degli
-importi riscossi in più, aumentati degli interessi. Il tasso determinante di interesse è
-quello previsto nell’articolo 8 capoverso 3. Al proprietario è impartito un termine di
-tre mesi per rimborsare gli importi riscossi in più.
-
-Sezione 8: Mutui accordati nell’ambito del diritto anteriore
-Art. 60
-1 Il DEFR emana disposizioni per quanto concerne le cooperative di costruzione di
-
-alloggi che hanno beneficiato di mutui conformemente al decreto federale del 7
-
-15
-
-842.1
-
-Condizioni d'abitazione
-
-ottobre 194718 inteso a promuovere la costruzione di alloggi per il personale della
-Confederazione. Disciplina segnatamente la determinazione e il controllo delle
-pigioni.
-2 Per mantenere la destinazione dei terreni oggetto dell’aiuto federale, il divieto di
-
-cambiamento della destinazione e la restrizione del diritto di alienazione sono menzionati a registro fondiario quali restrizioni di diritto pubblico della proprietà.
-3 In caso di liquidazione della cooperativa di costruzione di alloggi o di vendita di un
-
-immobile oggetto dell’aiuto federale, il provento della liquidazione o il guadagno
-risultante deve essere destinato alla Confederazione.
-4 L’Ufficio federale disciplina in un contratto con la Cassa pensioni della Confede-
-
-razione (PUBLICA) la gestione dei mutui ipotecari accordati alle cooperative di
-costruzione di alloggi della Confederazione con fondi della cassa federale d’assicurazione (CFA), attualmente denominata PUBLICA.
-
-Sezione 9: Disposizioni finali
-Art. 61
-
-Diritto previgente: abrogazione
+###### Art. 61 Diritto previgente: abrogazione
 
 I seguenti atti legislativi sono abrogati:
-1.
 
-Ordinanza (1) del 22 febbraio 196619 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
+- 1. Ordinanza (1) del 22 febbraio 1966[^21] concernente l’aiuto federale per promuovere la costruzione di abitazioni;
+- 2. Ordinanza (2) del 22 febbraio 1966[^22] concernente l’aiuto federale per promuovere la costruzione di abitazioni;
+- 3. Ordinanza del 24 gennaio 1992[^23] concernente i limiti di reddito e di sostanza per abitazioni a pigioni ridotte;
+- 4. Ordinanza del 18 febbraio 1976[^24] concernente i limiti del costo lordo per la riduzione delle pigioni;
+- 5. Ordinanza del 20 novembre 1991[^25] concernente la determinazione della pigione di abitazioni oggetto dell’aiuto federale;
+- 6. Ordinanza d’esecuzione III del 16 settembre 1970[^26] della legge federale per promuovere la costruzione di abitazioni (Aiuto per l’urbanizzazione).
 
-2.
-
-Ordinanza (2) del 22 febbraio 196620 concernente l’aiuto federale per promuovere la costruzione di abitazioni;
-
-3.
-
-Ordinanza del 24 gennaio 199221 concernente i limiti di reddito e di sostanza
-per abitazioni a pigioni ridotte;
-
-4.
-
-Ordinanza del 18 febbraio 197622 concernente i limiti del costo lordo per la
-riduzione delle pigioni;
-
-5.
-
-Ordinanza del 20 novembre 199123 concernente la determinazione della
-pigione di abitazioni oggetto dell’aiuto federale;
-
-6.
-
-Ordinanza d’esecuzione III del 16 settembre 197024 della legge federale per
-promuovere la costruzione di abitazioni (Aiuto per l’urbanizzazione).
-
-Art. 62
-
-Entrata in vigore
+###### Art. 62 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2004.
-18
-19
-20
-21
-22
-23
-24
 
-16
-
-[RS 10 964; RU 1958 113. FF 1994 III 884 n. I 1].
-[RU 1966 460, 1968 795, 1973 1118]
-[RU 1966 473, 1967 1285, 1970 895, 1972 2697, 1975 1929 1996, 1977 2273 n. I 11.2,
-1979 790]
-[RU 1993 2983]
-[RU 1976 474]
-[RU 1991 2610]
-[RU 1970 1125]
+[^1]: RS 842
+[^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^3]: RS 220
+[^4]: RS 642.11
+[^5]: RS 220
+[^6]: RS 281.1
+[^7]: RS 220
+[^8]: RS 281.1
+[^9]: RS 641.10
+[^10]: RS 220
+[^11]: Nuovo testo giusta il n. I dell’O del 2 sett. 2020, in vigore dal 1° ott. 2020 (RU 2020 3797).
+[^12]: Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7125).
+[^13]: RS 220
+[^14]: Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7125).
+[^15]: RS 220
+[^16]: Introdotto dal n. I dell’O del 2 sett. 2020, in vigore dal 1° ott. 2020 (RU 2020 3797).
+[^17]: RS 220
+[^18]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3557).
+[^19]: RS 843
+[^20]: [RS 10 964; RU 1958 113. FF 1994 III 884 n. I 1].
+[^21]: [RU 1966 460, 1968 795, 1973 1118]
+[^22]: [RU 1966 473, 1967 1285, 1970 895, 1972 2697, 1975 1929 1996, 1977 2273 n. I 11.2, 1979 790]
+[^23]: [RU 1993 2983]
+[^24]: [RU 1976 474]
+[^25]: [RU 1991 2610]
+[^26]: [RU 1970 1125]
