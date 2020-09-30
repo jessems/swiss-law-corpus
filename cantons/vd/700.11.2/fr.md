@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "700.11.2"
 title: "RÈGLEMENT sur l'aménagement du territoire"
 lang: "fr"
-version: "2019-02-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/eda11e15-a336-4bab-9c0a-b347f3f1df7f/html"
+version: "2020-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/700.11.2?id=0bf86a27-9f04-44c6-95cd-7b0c291c5356"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24371"
 format: "portal-html"
 ---
@@ -311,7 +311,7 @@ arrête
 
 <sup>1</sup> La délivrance d'un permis de construire pour des rénovations ou constructions de peu d'importance ne provoque pas la perception de la taxe.
 
-<sup>2</sup> Sont considérées comme constructions ou rénovations de peu d'importance notamment les rénovations usuelles sans utilisation de droits à bâtir supplémentaires ou la construction de dépendances.
+<sup>2</sup> Sont considérées comme constructions ou rénovations de peu d'importance notamment les rénovations usuelles sans utilisation de droits à bâtir supplémentaires.
 
 ###### Art. 43 Cas de déduction postérieurs à la perception
 
@@ -319,9 +319,23 @@ arrête
 
 <sup>2</sup> Le service procède alors à un réexamen de la décision de perception et, cas échéant, restitue le trop perçu au débiteur.
 
-###### Art. 44 Indemnité due au titre d'expropriation matérielle[^8]
+## Chapitre IIIbis Décision d'indemnisation[^8]
 
-<sup>1</sup> Celui à qui une indemnité pour expropriation matérielle est due adresse au service une copie du jugement accompagnée de l'attestation d'entrée en force.
+###### Art. 43a Compétence[^9]
+
+<sup>1</sup> Le service est compétent pour rendre les décisions relatives aux demandes en indemnisations prévues par l'article 72 de la loi.
+
+<sup>2</sup> Avant de statuer, le service soumet au demandeur un projet de décision pour détermination.
+
+###### Art. 43b Estimation de l'indemnisation[^10]
+
+<sup>1</sup> Lorsque l'instruction établit un cas d'expropriation matérielle, le service procède à l'estimation de la parcelle sur la base d'une expertise effectuée par un mandataire externe, financée par le Fonds pour l'aménagement du territoire.
+
+<sup>2</sup> Le mandataire externe est désigné par le service. Le demandeur peut demander une contre-expertise à ses frais.
+
+###### Art. 44 Indemnité due au titre d'expropriation matérielle[^11]
+
+<sup>1</sup> ...
 
 <sup>2</sup> Le service s'acquitte du montant de l'indemnisation dans les 3 mois.
 
@@ -341,7 +355,7 @@ arrête
 
 ###### Art. 48 Mesures de protection ou de valorisation de la forêt en cas de défrichement
 
-<sup>1</sup> Les montants versés au Fonds à la suite d'une mesure d'aménagement nécessitant une autorisation de défrichement sont dévolus et versés au Fonds cantonal de conservation des forêts visé à l'article 22 de la loi forestière du 8 mai 2012 (LVLFO ; RSV 921.01)[^9], jusqu'à concurrence du montant qui aurait été perçu au titre de l'article 9 de la loi du 4 octobre 1991 sur les forêts (LFO ; RS 921.0)[^10] et 21 LVLFO.
+<sup>1</sup> Les montants versés au Fonds à la suite d'une mesure d'aménagement nécessitant une autorisation de défrichement sont dévolus et versés au Fonds cantonal de conservation des forêts visé à l'article 22 de la loi forestière du 8 mai 2012 (LVLFO ; RSV 921.01)[^12], jusqu'à concurrence du montant qui aurait été perçu au titre de l'article 9 de la loi du 4 octobre 1991 sur les forêts (LFO ; RS 921.0)[^13] et 21 LVLFO.
 
 <sup>2</sup> Le service en charge de l'application de la législation forestière indique au service les cas visés par l'alinéa précédent.
 
@@ -367,7 +381,10 @@ arrête
 [^4]: Loi du 10.12.1991 sur les routes (BLV 725.01)
 [^5]: Ordonnance du 28.06.2000 sur l'aménagement du territoire (RS 700.1)
 [^6]: Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
-[^7]: Historique: Modif. 2 du 23.09.2020 (Modification tArt; entrée en vigueur au 01.10.2020; Modification Al. 2; entrée en vigueur au 01.10.2020; Introduction Art. 43a; entrée en vigueur au 01.10.2020; Introduction Art. 43b; entrée en vigueur au 01.10.2020)
-[^8]: Historique: Modif. 2 du 23.09.2020 (Introduction Art. 43a; entrée en vigueur au 01.10.2020; Introduction Art. 43b; entrée en vigueur au 01.10.2020; Abrogation Al. 1; entrée en vigueur au 01.10.2020)
-[^9]: Loi forestière du 08.05.2012 (BLV 921.01)
-[^10]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
+[^7]: Historique: Modif. 2 du 23.09.2020 (Modification tArt; entrée en vigueur au 01.10.2020; Modification Al. 2; entrée en vigueur au 01.10.2020)
+[^8]: Historique: Modif. 2 du 23.09.2020 (Introduction ; entrée en vigueur au 01.10.2020)
+[^9]: Historique: Modif. 2 du 23.09.2020 (Introduction tArt; entrée en vigueur au 01.10.2020; Introduction Al. 1-2; entrée en vigueur au 01.10.2020; Introduction Art. 43a; entrée en vigueur au 01.10.2020)
+[^10]: Historique: Modif. 2 du 23.09.2020 (Introduction Art. 43b; entrée en vigueur au 01.10.2020)
+[^11]: Historique: Modif. 2 du 23.09.2020 (Abrogation Al. 1; entrée en vigueur au 01.10.2020)
+[^12]: Loi forestière du 08.05.2012 (BLV 921.01)
+[^13]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
