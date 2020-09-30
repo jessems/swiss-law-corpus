@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-08-28"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6576/show_as_json"
+version: "2020-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie
 
-vom 17.08.2020 (Fassung in Kraft getreten am 28.08.2020)
+vom 17.08.2020 (Fassung in Kraft getreten am 01.10.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -53,6 +53,8 @@ beschliesst:
 
 <sup>2</sup> Die Taskforce besteht aus Personen, welche die Direktion für Gesundheit und Soziales, die Spitalnetze, die Oberamtmännerkonferenz und die Kantonale Sozialversicherungsanstalt vertreten.
 
+<sup>3</sup> Die Taskforce verfügt über eine Stelle für Gesundheitsinformationen, die Daten zur Verfolgung der epidemiologischen Lage sammelt und analysiert. Je nach Entwicklung werden die verschiedenen Beschluss- oder Exekutivorgane über Sachlagen informiert, die Verkündung, Änderung oder Widerruf eines Beschlusses beeinflussen könnten.
+
 ###### Art. 4 Organisation der sanitätsdienstlichen Führung – Koordinationsstelle
 
 <sup>1</sup> Es wird eine Koordinationsstelle zur Unterstützung der Taskforce gebildet.
@@ -85,13 +87,15 @@ beschliesst:
 
 <sup>2</sup> Für Personen, die in einem Restaurant oder einer Bar innerhalb eines Geschäfts sitzen, ist das Tragen einer Maske nicht obligatorisch.
 
-###### Art. 6 Begrenzung der Teilnehmendenzahl bei nicht-politischen und nicht-kommerziellen Versammlungen, Anlässen und Veranstaltungen
+###### Art. 6 Bewilligungen für nicht-politische und nicht-kommerzielle Versammlungen, Anlässe und Veranstaltungen
 
-<sup>1</sup> Die Zahl der Teilnehmenden bei nicht-politischen und nicht-kommerziellen Versammlungen, Anlässen oder Veranstaltungen ist auf maximal 300 begrenzt.
+<sup>1</sup> Nicht-politische und nicht-kommerzielle Versammlungen, Anlässe und Veranstaltungen mit über 300 Personen bedürfen einer Bewilligung der Oberamtsperson.
 
-<sup>2</sup> Ausnahmen können beim Oberamt beantragt werden; für solche Anträge ist ein verstärktes Schutzkonzept erforderlich.
+<sup>2</sup> Anträge für nicht-politische und nicht-kommerzielle Versammlungen, Anlässe und Veranstaltungen erfordern ein verstärktes Schutzkonzept.
 
 <sup>3</sup> Für religiöse Feiern und insbesondere Beerdigungen besteht ein besonderes Schutzkonzept.
+
+<sup>4</sup> Bewilligungen für Grossveranstaltungen (über 1000 Personen) im Sinne von Artikel 6a der COVID-19-Verordnung des Bundes besondere Lage vom 19. Juni 2020 werden von der Oberamtsperson des betroffenen Bezirks auf Stellungnahme der Kantonspolizei und in Abstimmung mit dem Kantonsarztamt erteilt.
 
 ###### Art. 7 Massnahmen im Bildungsbereich
 
@@ -139,10 +143,20 @@ beschliesst:
 |---|---|---|---|---|
 | 17.08.2020 | Erlass | Grunderlass | 24.08.2020 | 2020_090 |
 | 25.08.2020 | Art. 5a | eingefügt | 28.08.2020 | 2020_102 |
+| 10.09.2020 | Art. 3 Abs. 3 | eingefügt | 01.10.2020 | 2020_113 |
+| 10.09.2020 | Art. 6 | Titel geändert | 01.10.2020 | 2020_113 |
+| 10.09.2020 | Art. 6 Abs. 1 | geändert | 01.10.2020 | 2020_113 |
+| 10.09.2020 | Art. 6 Abs. 2 | geändert | 01.10.2020 | 2020_113 |
+| 10.09.2020 | Art. 6 Abs. 4 | eingefügt | 01.10.2020 | 2020_113 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.08.2020 | 24.08.2020 | 2020_090 |
+| Art. 3 Abs. 3 | eingefügt | 10.09.2020 | 01.10.2020 | 2020_113 |
 | Art. 5a | eingefügt | 25.08.2020 | 28.08.2020 | 2020_102 |
+| Art. 6 | Titel geändert | 10.09.2020 | 01.10.2020 | 2020_113 |
+| Art. 6 Abs. 1 | geändert | 10.09.2020 | 01.10.2020 | 2020_113 |
+| Art. 6 Abs. 2 | geändert | 10.09.2020 | 01.10.2020 | 2020_113 |
+| Art. 6 Abs. 4 | eingefügt | 10.09.2020 | 01.10.2020 | 2020_113 |

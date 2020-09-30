@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "fr"
-version: "2020-08-28"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6576/show_as_json"
+version: "2020-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales destinées à lutter contre l'épidémie de COVID-19 en situation particulière
 
-du 17.08.2020 (version entrée en vigueur le 28.08.2020)
+du 17.08.2020 (version entrée en vigueur le 01.10.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -55,6 +55,8 @@ Arrête:
 
 <sup>2</sup> La «task force» comprend des personnes représentant la Direction de la santé et des affaires sociales, les réseaux hospitaliers, la Conférence des préfets et l'Etablissement cantonal des assurances sociales.
 
+<sup>3</sup> La «task force» dispose d'une cellule de renseignements sanitaires qui récolte et analyse les données pour suivre la situation épidémiologique. En fonction de l'évolution, les différentes autorités décisionnelles ou exécutives sont informées notamment des faits pouvant influencer le prononcé, la modification ou la révocation d'une décision.
+
 ###### Art. 4 Organisation de la gestion sanitaire – Cellule de coordination
 
 <sup>1</sup> Une cellule de coordination est constituée et appuie la «task force».
@@ -87,13 +89,15 @@ Arrête:
 
 <sup>2</sup> Les personnes assises au restaurant ou au bar situé dans un commerce ne sont pas astreintes au port du masque.
 
-###### Art. 6 Limitation du nombre de personnes lors de rassemblements, d'événements et de manifestations non politiques et non commerciaux
+###### Art. 6 Autorisations pour les rassemblements, les événements et les manifestations non politiques et non commerciaux
 
-<sup>1</sup> Le nombre de personnes participant à des rassemblements, à des événements ou à des manifestations non politiques et non commerciaux est limité à 300 au maximum.
+<sup>1</sup> Les rassemblements, les événements ou les manifestations non politiques et non commerciaux réunissant plus de 300 personnes sont soumis à autorisation du préfet.
 
-<sup>2</sup> Une exception peut être demandée à la préfecture. La demande nécessite un plan de protection renforcé.
+<sup>2</sup> La demande de rassemblements, d'événements et de manifestations non politiques et non commerciaux comprend un plan de protection renforcé.
 
 <sup>3</sup> Les célébrations religieuses et, plus spécialement, les enterrements font l'objet d'un plan de protection particulier.
+
+<sup>4</sup> L'autorisation pour les grandes manifestations (plus de 1000 personnes), au sens de l'article 6a de l'ordonnance fédérale COVID-19 situation particulière du 19 juin 2020, est délivrée par le préfet du district concerné, sur le préavis de la Police cantonale et en coordination avec le Service du médecin cantonal.
 
 ###### Art. 7 Mesures dans le domaine de l'enseignement
 
@@ -141,10 +145,20 @@ Arrête:
 |---|---|---|---|---|
 | 17.08.2020 | Acte | acte de base | 24.08.2020 | 2020_090 |
 | 25.08.2020 | Art. 5a | introduit | 28.08.2020 | 2020_102 |
+| 10.09.2020 | Art. 3 al. 3 | introduit | 01.10.2020 | 2020_113 |
+| 10.09.2020 | Art. 6 | titre modifié | 01.10.2020 | 2020_113 |
+| 10.09.2020 | Art. 6 al. 1 | modifié | 01.10.2020 | 2020_113 |
+| 10.09.2020 | Art. 6 al. 2 | modifié | 01.10.2020 | 2020_113 |
+| 10.09.2020 | Art. 6 al. 4 | introduit | 01.10.2020 | 2020_113 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 17.08.2020 | 24.08.2020 | 2020_090 |
+| Art. 3 al. 3 | introduit | 10.09.2020 | 01.10.2020 | 2020_113 |
 | Art. 5a | introduit | 25.08.2020 | 28.08.2020 | 2020_102 |
+| Art. 6 | titre modifié | 10.09.2020 | 01.10.2020 | 2020_113 |
+| Art. 6 al. 1 | modifié | 10.09.2020 | 01.10.2020 | 2020_113 |
+| Art. 6 al. 2 | modifié | 10.09.2020 | 01.10.2020 | 2020_113 |
+| Art. 6 al. 4 | introduit | 10.09.2020 | 01.10.2020 | 2020_113 |
