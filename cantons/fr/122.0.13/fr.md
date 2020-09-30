@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/29524/fr"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/208888/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Ordonnance désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.04.2019)
+du 09.07.2002 (version entrée en vigueur le 01.10.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
@@ -135,7 +135,8 @@ h) le Service du logement (SLog).
 Lui sont rattachées administrativement les unités suivantes:
 a) la Caisse publique de chômage (CPCh);
 b) la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//
-FR).
+FR);
+c) l'Etablissement cantonal de promotion foncière (ECPF).
 Art. 5
 Direction de la santé et des affaires sociales (DSAS)
 1
@@ -143,13 +144,13 @@ La Direction de la santé et des affaires sociales comprend les unités administ
 a) le Secrétariat général (SG-DSAS);
 b) le Service de la santé publique (SSP);
 c) le Service du médecin cantonal (SMC);
-d) le Service dentaire scolaire (SDS);
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+d) le Service dentaire scolaire (SDS);
 e) …
 f)
 …
@@ -324,10 +325,7 @@ Elément touché
 28.02.2012
 
 Acte
-Titre de l'acte
 Art. 1
-Art. 1
-Art. 2
 Art. 2
 Art. 3
 Art. 4
@@ -335,6 +333,9 @@ Art. 5
 Art. 6
 Art. 7
 Art. 8
+Titre de l'acte
+Art. 1
+Art. 2
 Art. 2
 Art. 5
 Art. 8
@@ -361,10 +362,10 @@ Art. 2
 Annexe 1
 Art. 2
 Art. 2
-Art. 2
-Art. 8
 Art. 8
 Annexe 1
+Art. 2
+Art. 8
 Annexe 1
 Art. 4
 Art. 7
@@ -414,9 +415,9 @@ contenu modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 contenu modifié
+modifié
+modifié
 contenu modifié
 modifié
 modifié
@@ -481,17 +482,17 @@ vigueur
 
 Source (ROF depuis 2002)
 2002_078
+2002_131
+2002_131
+2002_131
+2002_131
+2002_131
+2002_131
+2002_131
+2002_131
+2002_132
 2002_132
 2002_132
-2002_131
-2002_132
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
 2004_166
 2004_166
 2005_049
@@ -517,11 +518,11 @@ Source (ROF depuis 2002)
 2010_075
 2010_075
 2010_153
-2010_144
+2010_138
+2010_138
 2010_138
 2010_144
-2010_138
-2010_138
+2010_144
 2010_144
 2011_135
 2011_135
@@ -585,6 +586,12 @@ Art. 3 al. 1, g)
 Art. 7 al. 1, e)
 Annexe 1
 
+31.08.2021
+31.08.2021
+
+Art. 4 al. 2, c)
+Annexe 1
+
 Type de
 modification
 modifié
@@ -610,6 +617,8 @@ contenu modifié
 modifié
 abrogé
 titre et contenu modifiés
+introduit
+contenu modifié
 
 Entrée en
 vigueur
@@ -639,6 +648,12 @@ vigueur
 
 Source (ROF depuis 2002)
 
+01.10.2020
+01.10.2020
+
+2021_103
+2021_103
+
 Entrée en
 vigueur
 01.01.2003
@@ -658,8 +673,6 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2012
-01.01.2018
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -706,14 +719,10 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
-Art. 2
-Art. 3
 
 Type de
 modification
 acte de base
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -749,15 +758,13 @@ Adoption
 14.12.2010
 14.12.2010
 20.12.2011
-05.12.2017
-03.12.2002
 
 8
 
 2002_078
 2002_132
-2002_132
 2002_131
+2002_132
 2007_082
 2015_137
 2002_131
@@ -768,16 +775,16 @@ Adoption
 2007_072
 2010_075
 2010_153
-2010_144
 2010_138
+2010_144
 2011_148
-2017_107
-2002_131
 
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 Elément touché
+Art. 2
+Art. 3
 Art. 3
 Art. 3
 Art. 3
@@ -787,6 +794,7 @@ Art. 3 al. 1, g)
 Art. 4
 Art. 4
 Art. 4
+Art. 4 al. 2, c)
 Art. 5
 Art. 5
 Art. 5
@@ -826,9 +834,6 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
 
 Type de
 modification
@@ -841,6 +846,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -880,11 +888,10 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
 
 Adoption
+05.12.2017
+03.12.2002
 27.03.2007
 10.12.2007
 15.09.2009
@@ -894,6 +901,7 @@ Adoption
 03.12.2002
 06.12.2011
 14.12.2015
+31.08.2021
 03.12.2002
 21.12.2004
 10.12.2007
@@ -933,14 +941,13 @@ Adoption
 27.05.2014
 16.03.2015
 16.06.2015
-07.12.2015
-14.12.2015
-08.11.2016
 
 9
 
 Entrée en
 vigueur
+01.01.2018
+01.01.2003
 01.03.2007
 01.01.2008
 01.01.2010
@@ -950,6 +957,7 @@ vigueur
 01.01.2003
 01.01.2012
 01.01.2015
+01.10.2020
 01.01.2003
 01.01.2005
 01.01.2008
@@ -989,11 +997,10 @@ vigueur
 01.07.2014
 01.04.2015
 01.01.2016
-01.01.2016
-01.01.2015
-01.01.2017
 
 Source (ROF depuis 2002)
+2017_107
+2002_131
 2007_044
 2007_126
 2009_102
@@ -1003,6 +1010,7 @@ Source (ROF depuis 2002)
 2002_131
 2011_135
 2015_137
+2021_103
 2002_131
 2004_166
 2007_126
@@ -1034,17 +1042,14 @@ Source (ROF depuis 2002)
 2009_057
 2009_102
 2010_075
-2010_144
 2010_138
+2010_144
 2011_135
 2012_017
 2012_023
 2014_052
 2015_025
 2015_054
-2015_134
-2015_137
-2016_149
 
 122.0.13
 
@@ -1052,24 +1057,49 @@ Unités administratives des Directions et de la Chancellerie – O
 Elément touché
 Annexe 1
 Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
 
 Type de
 modification
 contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
 titre et contenu modifiés
+contenu modifié
 
 Adoption
+
+Source (ROF depuis 2002)
+
+07.12.2015
+14.12.2015
+08.11.2016
 05.12.2017
 02.04.2019
 
-10
-
 Entrée en
 vigueur
+01.01.2016
+01.01.2015
+01.01.2017
 01.01.2018
 01.04.2019
 
-Source (ROF depuis 2002)
+31.08.2021
+
+01.10.2020
+
+2021_103
+
+10
+
+2015_134
+2015_137
+2016_149
 2017_107
 2019_023
 
