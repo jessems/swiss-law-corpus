@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/6316/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Reglement über Spesen und weitere
 Vergütungen
-vom 21. November 2017 (Stand 1. Januar 2018)
+vom 21. November 2017 (Stand 1. Oktober 2020)
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 gestützt auf Art. 64 Abs. 2 des Standeskommissionsbeschlusses zur Personalverordnung vom 13. April 1999,
 beschliesst:
@@ -206,7 +206,35 @@ Das Ausrichten von Beiträgen an Aus- und Weiterbildungskosten richtet
 sich nach dem Reglement über die Aus- und Weiterbildung.
 1
 
+Art. 15a * Entschädigung bei angeordnetem Home-Office
+Bei angeordnetem Home-Office leistet der Arbeitgeber folgende pauschalen Entschädigungen:
+1
+
+a)
+b)
+2
+
+Fr. 2.50 pro Halbtag für die Nutzung des erforderlichen privaten
+Raums;
+Fr. 1.50 pro Halbtag für Strom, Internetabonnement, Drucker etc.
+
+Die Entschädigungen sind mit der Spesenrechnung geltend zu machen.
+
+Der Kanton stellt einen Laptop oder einen Computer mit Bildschirm zur
+Verfügung. Ist dies nicht möglich, kann pro Halbtag im Home-Office Fr. 1.-pauschal geltend gemacht werden. Für private Geräte leistet das Amt für Informatik weder eine Wartung noch einen Support.
+3
+
+Art. 15b * Entschädigung bei freiwilligem Home-Office
+Es werden keine Entschädigungen bezahlt, und es wird kein Laptop oder
+Computer zur Verfügung gestellt.
+1
+
+4
+
+Kanton Appenzell Innerrhoden
 Art. 16
+
+172.316
 
 Besitzstand
 
@@ -218,11 +246,11 @@ nötig anzupassen.
 Art. 17
 1
 
-4
-
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2018 in Kraft.
+
+5
 
 172.316
 
@@ -249,7 +277,27 @@ Erstfassung
 
 -
 
-5
+01.09.2020
+
+01.10.2020
+
+Art. 15a
+
+eingefügt
+
+2020-33
+
+01.09.2020
+
+01.10.2020
+
+Art. 15b
+
+eingefügt
+
+2020-33
+
+6
 
 172.316
 
@@ -276,4 +324,24 @@ Erstfassung
 
 -
 
-6
+Art. 15a
+
+01.09.2020
+
+01.10.2020
+
+eingefügt
+
+2020-33
+
+Art. 15b
+
+01.09.2020
+
+01.10.2020
+
+eingefügt
+
+2020-33
+
+7
