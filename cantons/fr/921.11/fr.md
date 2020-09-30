@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/18483/fr"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.11
 Règlement sur les forêts et la protection contre les
 catastrophes naturelles (RFCN)
-du 11.12.2001 (version entrée en vigueur le 01.04.2019)
+du 11.12.2001 (version entrée en vigueur le 01.10.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 mars 1999 sur les forêts et la protection contre les catastrophes
@@ -25,155 +25,219 @@ Arrête:
 Dispositions générales
 
 1.1
+
+…
+
 1.1.1
+
+…
+
+Art. 1
+1.1a
+
+…
+Autorités
+
+1.1a.1 Commission consultative pour la forêt (art. 6a LFCN)
+Art. 1a
+Composition
+1
+La Commission consultative pour la forêt (ci-après: la Commission) est
+composée d'un président ou d'une présidente ainsi que de quinze membres représentant l'Association des propriétaires forestiers (ForêtFribourg), l'Association du personnel forestier fribourgeois (APFF), les unités de gestion forestières, l'Association romande des entrepreneurs forestiers (AREF), le Club
+du bois et de la forêt du Grand Conseil, Lignum Fribourg, l'Association des
+communes fribourgeoises (ACF), la Société fribourgeoise d'économie alpestre (SFEA), l'Union des paysans fribourgeois (UPF), la Fédération fribourgeoise des sociétés de chasse (FFSC), les producteurs d'énergie, Pro Natura, World Wide Found for Nature (WWF Fribourg), l'Association fribourgeoise des sports (AFS) et l'Union fribourgeoise du tourisme (UFT).
+1
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
+Art. 1b
+Fonctionnement
+1
+La Commission se réunit au moins une fois par an, aussi souvent que son
+président ou sa présidente l'estime nécessaire ou à la demande de quatre
+membres au moins.
+2
+La Commission peut, pour traiter des problèmes particuliers, avoir recours à
+la collaboration de tiers ou désigner un groupe de travail parmi ses membres.
+3
+Le Service des forêts et de la nature (ci-après: le Service) assure le secrétariat.
+1.1b
+1.1b.1
 
 Organisation forestière
 Arrondissements forestiers
 
-Art. 1
+Art. 1c
 Délimitation des arrondissements forestiers (art. 9 LFCN)
 1
 Le canton est divisé en quatre arrondissements forestiers. La circonscription
 des arrondissements forestiers est fixée par la Direction des institutions, de
 l'agriculture et des forêts (ci-après: la Direction).
-1.1.2 Corporations de triage (art. 10 et 11 LFCN)
+1.1.2
+
+Unité de gestion (art. 11 LFCN)
+
 Art. 2
-Dispositions communes – Unités de gestion
+Définition
 1
 Une unité de gestion rationnelle compte au minimum 800 hectares de forêt
 et dispose d'une équipe de base. La Direction peut autoriser des exceptions.
 Art. 3
-Dispositions communes – Forme juridique de la corporation
+Forme juridique
 1
-La corporation de triage prend la forme d'une corporation de droit public
-dotée de la personnalité juridique.
+L'unité de gestion prend la forme d'une corporation de droit public dotée de
+la personnalité juridique. Sa constitution et son fonctionnement sont réglés
+par les articles 5 à 13. Elle peut, pour de justes motifs et moyennant l'accord
+de la Direction, prendre la forme d'une association de droit privé.
 2
 Lorsque l'unité de gestion ne comprend que deux propriétaires de forêts publiques ou dans d'autres cas exceptionnels, la Direction peut autoriser lesdits
 propriétaires à conclure une convention de gestion.
+3
+Lorsque l'unité de gestion ne compte qu'une commune, elle n'a pas besoin
+d'être constituée en la forme d'une corporation de droit public.
+Art. 4
+Elaboration et approbation de l'avant-projet
 1
+Lors de la création d'une unité de gestion ou pour le cas où des unités de
+gestion existantes envisagent de fusionner, les propriétaires établissent un
+avant-projet en accord avec le Service.
+2
 
 Forêts et protection contre les catastrophes naturelles – R
 
 921.11
 
-Lorsque l'unité de gestion ne compte qu'une commune, elle n'a pas besoin
-d'être constituée en la forme d'une corporation de droit public.
-3
-
-Art. 4
-
-Dispositions communes – Elaboration et approbation de l'avantprojet
-1
-Les propriétaires font établir un avant-projet en accord avec le Service des
-forêts et de la nature (ci-après: le Service).
-2
 L'avant-projet comprend le périmètre proposé et, le cas échéant, un projet de
-statuts ou un projet de convention; il règle également le fonctionnement de la
-corporation de triage, la question de l'engagement et le statut du forestier ou
-de la forestière de triage et de l'équipe forestière, la répartition des revenus et
-des charges ainsi que le mode de participation des propriétaires de forêts privées.
+statuts ou un projet de convention; il règle également le fonctionnement de
+l'unité de gestion, la question de l'engagement et le statut du forestier ou de la
+forestière de triage et de l'équipe forestière, la répartition des revenus et des
+charges ainsi que les droits et obligations spécifiques des propriétaires de forêts privées et des syndicats.
 3
-L'avant-projet est soumis à l'approbation du Service. En cas de désaccord, la
-Direction tranche.
+L'avant-projet est soumis à l'approbation du Service. En cas de désaccord,
+notamment sur la délimitation du périmètre de l'unité de gestion, la Direction
+tranche.
+4
+La fusion d'unités de gestion peut être décidée par l'organe compétent de
+chaque unité de gestion si elle n'entraîne pas d'engagement financier supplémentaire pour les membres. Dans le cas contraire et si le membre concerné
+est une commune, la fusion nécessite l'accord de son organe législatif.
+2
+
 Art. 5
-Corporation de droit public – Constitution de la corporation
+Constitution
 1
 Une fois l'avant-projet approuvé, les propriétaires ayant choisi la forme de
 la corporation de droit public convoquent une assemblée constitutive.
 2
 L'assemblée:
-a) décide de la constitution de la corporation;
-b) adopte les statuts de la corporation;
-c) nomme le président ou la présidente, les autres membres du comité, les
-vérificateurs ou vérificatrices des comptes et leurs suppléants ou suppléantes.
+a) décide de la constitution de l'unité de gestion;
+b) adopte les statuts de l'unité de gestion;
+c) nomme le président ou la présidente, les autres membres du comité et
+l'organe de révision.
 3
 Les décisions sur les objets mentionnés sous l'alinéa 2 let. a et b ci-dessus
 sont prises à la majorité des propriétaires et des surfaces de terrain exploitées.
 Art. 6
-Corporation de droit public – Statuts de la corporation
+Statuts
 1
 Les statuts doivent contenir des dispositions sur les points suivants:
-a) le but et le siège de la corporation;
+a) le but et le siège de l'unité de gestion;
 b) la durée des mandats des membres du comité;
 c) les cas d'incompatibilité;
-d) le mode de représentation de la corporation;
+d) le mode de représentation de l'unité de gestion;
 e) les conditions à remplir pour la révision des statuts et la dissolution de
-la corporation;
+l'unité de gestion;
 f)
-le mode de participation des propriétaires de forêts privées;
+les droits et obligations spécifiques des propriétaires de forêts privées et
+des syndicats;
+g) la convocation de l'assemblée générale et le droit de vote des membres
+de l'unité de gestion.
 
-2
+3
 
 Forêts et protection contre les catastrophes naturelles – R
 
-g)
-
 921.11
 
-la convocation de l'assemblée générale et le droit de vote des membres
-de la corporation.
-
 Art. 7
-Corporation de droit public – Approbation des statuts
+Approbation des statuts
 1
 Les statuts et leurs modifications sont soumis à l'approbation du Conseil
 d'Etat.
 2
-Cette approbation confère à la corporation la personnalité de droit public.
+Cette approbation confère à l'unité de gestion la personnalité de droit public.
 Art. 8
-Corporation de droit public – Organes de la corporation
+Organes
 1
-Les organes de la corporation sont:
+Les organes de l'unité de gestion sont:
 a) l'assemblée générale;
 b) le comité;
 c) l'organe de révision.
 Art. 9
-Corporation de droit public – Assemblée générale
+Assemblée générale
 1
-L'assemblée générale est composée des représentants et représentantes de
-tous les propriétaires de forêts membres de la corporation. Elle est le pouvoir
-suprême de la corporation de triage.
+L'assemblée générale est composée des personnes représentant tous les propriétaires de forêts membres de l'unité de gestion. Elle est le pouvoir suprême
+de l'unité de gestion.
 2
 Elle a les attributions suivantes:
 a) elle adopte les modifications des statuts;
 b) elle élit le président ou la présidente, les autres membres du comité ainsi que l'organe de révision;
-c) elle décide de la dissolution de la corporation, sous réserve de l'approbation prévue à l'article 12.
+b1) elle décide de l'achat de biens-fonds, si aucune commune membre de
+l'unité de gestion n'est intéressée à cet achat;
+b2) elle approuve le budget et les comptes de l'unité de gestion;
+c) elle décide de la dissolution de l'unité de gestion, sous réserve de l'approbation prévue à l'article 12.
+2a
+Elle est convoquée conformément aux statuts ou, en cas de besoin, par le
+ou la chef-fe d'arrondissement forestier.
 3
 Si la loi ou les statuts n'en disposent pas autrement, l'assemblée générale
 prend ses décisions et procède aux élections à la majorité absolue des
-membres de la corporation. La modification des statuts et la dissolution de la
-corporation requièrent cependant l'assentiment de la majorité des propriétaires et des surfaces de terrain exploitées.
+membres de l'unité de gestion. La modification des statuts et la dissolution de
+l'unité de gestion requièrent cependant l'assentiment de la majorité des propriétaires et des surfaces de terrain exploitées.
 Art. 10
-Corporation de droit public – Comité
+Comité
 1
 Le comité se compose de trois membres au moins et de neuf membres au
-plus, selon l'importance de la corporation.
-2
-Il assume les tâches qui ne sont pas placées dans la compétence d'un autre
-organe.
+plus, selon l'importance de l'unité de gestion. S'il ou si elle n'est pas membre
+du comité, le ou la chef-fe de l'arrondissement forestier est invité-e à participer aux séances du comité, avec voix consultative.
 
-3
+4
 
 Forêts et protection contre les catastrophes naturelles – R
 
 921.11
 
+Il assume les tâches qui ne sont pas placées dans la compétence d'un autre
+organe.
+2
+
 Art. 11
-Corporation de droit public – Organe de révision
+Organe de révision
 1
-Les articles 98 al. 2 et 3, 98a à 98d, 98e al. 1 à 3 et 98f al. 1 de la loi du 25
-septembre 1980 sur les communes et les articles 60a, 60b et 60c al. 1, 2 et 4
-du règlement du 28 décembre 1981 d'exécution de la loi sur les communes
-sont applicables par analogie à l'organe de révision. Toutefois, le Service des
-communes n'exerce aucune des attributions qui lui sont dévolues par ces dispositions.
+L'unité de gestion doit soumettre ses comptes annuels à un organe de révision.
+2
+Seul-e un ou une réviseur-e agréé-e au sens de la loi fédérale sur l'agrément
+et la surveillance des réviseurs peut être désigné-e comme organe de révision.
+3
+En cas de carence de la part d'une unité de gestion, le Service prend les mesures nécessaires pour que les comptes annuels soient révisés aux frais de
+celle-ci par un ou une réviseur-e agréé-e.
+Art. 11a Finances
+1
+L'unité de gestion doit tenir une comptabilité et présenter des comptes
+conformément aux articles 957 à 960e du code des obligations.
+2
+Le Service peut émettre une directive sur la tenue et la présentation des
+comptes.
 Art. 12
-Corporation de droit public – Dissolution de la corporation
+Dissolution
 1
-La dissolution de la corporation ne devient effective qu'après avoir été approuvée par le Conseil d'Etat.
+La dissolution de l'unité de gestion ne devient effective qu'après avoir été
+approuvée par le Conseil d'Etat.
 2
 La Direction arrête les mesures à prendre; elle décide notamment du paiement des frais et de l'attribution des actifs éventuels.
 Art. 13
-Corporation de droit public – Droit supplétif
+Droit supplétif
 1
 A défaut de prescription légale ou statutaire, les dispositions du code civil
 suisse sur les associations sont applicables par analogie.
@@ -185,28 +249,32 @@ passée en la forme écrite.
 Art. 15
 Répartition des coûts
 1
-La répartition des coûts liés à l'engagement du forestier ou de la forestière
-de triage fait l'objet d'une convention entre la Direction et la corporation de
-triage.
+La répartition des coûts liés aux tâches d'autorité confiées au forestier ou à
+la forestière de triage fait l'objet d'une convention entre la Direction et l'unité
+de gestion.
 2
 Les tâches relevant de l'Etat et le système forfaitaire applicable sont fixés
-dans l'annexe 2.
-Art. 16
-Forestier ou forestière de triage
-1
-La nomination du forestier ou de la forestière de triage est soumise au préavis du Service.
-2
-En cas de manquements graves dans l'accomplissement des tâches relevant
-de l'Etat, la Direction peut relever le forestier ou la forestière de sa fonction
-de forestier ou forestière de triage.
+dans l'Annexe 1.
 
-4
+5
 
 Forêts et protection contre les catastrophes naturelles – R
 
-1.2
-
 921.11
+
+Art. 16
+Forestier ou forestière de triage
+1
+Le forestier ou la forestière de triage doit être au bénéfice d'un diplôme ES
+ou d'une formation équivalente ou supérieure.
+2
+L'engagement, par une unité de gestion, d'un forestier ou d'une forestière
+chargé-e de tâches relevant de l'Etat est soumis au préavis du Service.
+3
+En cas de manquements graves dans l'accomplissement des tâches relevant
+de l'Etat, la Direction peut relever le forestier ou la forestière de ses tâches
+d'autorité.
+1.2
 
 Dispositions diverses
 
@@ -214,7 +282,8 @@ Art. 17
 Améliorations et travaux forestiers (art. 13 LFCN)
 1
 Sont notamment considérés comme des ouvrages d'améliorations forestières:
-a) les infrastructures forestières;
+a) les infrastructures forestières, à l'exception des bâtiments;
+a1) les objets de moindre importance associés aux fonctions forestières;
 b) les drainages et les mesures d'amélioration de l'écoulement des eaux
 pour l'assainissement des terrains instables;
 c) les ouvrages contre les glissements;
@@ -229,6 +298,21 @@ Art. 18
 Délégation de tâches (art. 14 LFCN)
 1
 Les tâches confiées à des tiers en rapport avec les buts visés par la législation forestière sont en principe définies dans un mandat de prestations.
+Art. 18a Garantie financière (art. 15a LFCN)
+1
+Les garanties sont destinées au financement des mesures prises à titre d'exécution par substitution, des mesures prises à titre de compensation au défrichement ainsi que de toutes les autres mesures justifiées par la législation forestière.
+2
+Elles ne peuvent être utilisées que pour l'exécution des obligations exigées
+par l'autorité compétente.
+6
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
+Le Service fixe, par voie de décision, le montant et les modalités de perception de la garantie.
+3
+
 2
 
 Protection des forêts contre les atteintes de l'homme
@@ -238,35 +322,67 @@ Protection des forêts contre les atteintes de l'homme
 Défrichement et constatation de la nature forestière
 
 Art. 19
-Défrichement – Procédure (art. 18 al. 2 et 6 LFCN)
+
+Défrichement – Procédure (art. 18 LFCN)
+a) Dispositions communes
 1
+Avant la mise à l'enquête publique, la demande de défrichement doit être
+soumise au ou à la chef-fe de l'arrondissement forestier pour avis préalable.
+1a
 La durée de l'enquête publique est de trente jours.
 2
 …
-Art. 20
-Défrichement – Taxe de compensation (art. 19 LFCN)
-1
-L'autorité compétente soumet, le cas échéant, l'autorisation de défrichement
-au paiement d'une taxe de compensation. Cette condition doit figurer dans
-l'autorisation.
-2
-Le montant de la taxe représente la différence entre le coût de la compensation en nature effective et le coût théorique d'une compensation en nature totale.
+Art. 19a
 
-5
+Défrichement – Procédure (art. 18 LFCN)
+b) En lien avec une procédure de planification ou d'autorisation
+de construire
+1
+Lorsqu'une autorisation de défrichement est liée à une procédure de planification ou d'autorisation de construire, la coordination est assurée par l'autorité
+compétente dans la procédure décisive.
+2
+La mise à l'enquête publique doit être simultanée. Elle est publiée dans la
+Feuille officielle par l'autorité ou l'organe chargé de la publication dans le
+cadre de la procédure décisive.
+L'autorité de décision se prononce sur la demande de défrichement et statue
+sur les oppositions déposées à l'encontre de celle-ci. Elle communique sa décision, pour notification, à l'autorité chargée de la coordination.
+4
+L'autorité chargée de la procédure décisive pourvoit à la notification simultanée des autorisations.
+3
+
+Art. 19b
+
+Défrichement – Procédure (art. 18 LFCN)
+c) En l'absence de procédure décisive
+1
+Le Service publie la demande dans la Feuille officielle.
+2
+Il requiert également l'avis des services intéressés et de la commune concernée.
+3
+L'autorité de décision se prononce sur la demande de défrichement et statue
+sur les oppositions.
+Art. 20
+
+…
+
+7
 
 Forêts et protection contre les catastrophes naturelles – R
 
 921.11
 
-La taxe de compensation est affectée au fonds de réserve des forêts domaniales. Elle doit être utilisée exclusivement dans un but de conservation de
-l'ensemble des forêts du canton. La gestion des taxes de compensation perçues fait l'objet d'une comptabilité distincte.
-4
-La taxe de compensation doit être payée dans le délai fixé par l'autorité
-compétente. A défaut, celle-ci peut suspendre ou révoquer la décision de défrichement.
-5
-…
+Art. 20a Défrichement – Mention au registre foncier (art. 19 LFCN)
+1
+En cas d'octroi d'un permis de défrichement destiné à récupérer des terres
+agricoles au sens de l'article 7 al. 3 let. a de la loi fédérale du 4 octobre 1991
+sur les forêts, l'inscription de l'obligation de fournir une compensation lors du
+changement d'affectation est effectuée une fois que la décision de défrichement est entrée en force.
+2
+Le ou la bénéficiaire du défrichement avise le Service de l'exécution de la
+mesure de compensation.
 3
-
+Après reconnaissance des travaux, le Service fait radier la mention. Il avise
+l'office fédéral en charge des forêts de l'exécution de la mesure.
 Art. 21
 Défrichement – Contribution de plus-value (art. 20 LFCN)
 1
@@ -278,38 +394,48 @@ La Direction arrête le montant de la contribution après avoir pris le préavis
 de la Commission d'acquisition d'immeubles. En cas de défrichement lié à
 l'exploitation d'une gravière, la contribution de plus-value s'élève à 50 centimes par mètre cube de matériaux exploitables.
 3
-La contribution de plus-value est affectée au fonds de réserve des forêts domaniales. Elle doit être utilisée exclusivement dans un but de conservation de
-l'ensemble des forêts du canton. La gestion des contributions perçues fait
-l'objet d'une comptabilité distincte.
+La contribution de plus-value est affectée au fonds de réserve des forêts domaniales.
 4
 La contribution de plus-value doit être payée dans le délai fixé par l'autorité
 compétente. Des paiements échelonnés en fonction de l'extraction des matériaux sont possibles. A défaut de paiement dans le délai fixé, l'autorité compétente peut suspendre ou révoquer la décision de défrichement.
 5
 …
 Art. 22
-Constatation de la nature forestière (art. 22 LFCN) – Procédure
+
+Constatation de la nature forestière (art. 21 à 22b LFCN) – Procédure
 1
-Lorsqu'il y a lieu de constater la nature forestière d'un bien-fonds, le Service
-fixe les limites de la forêt sur le terrain et les fait reporter sur un plan de situation comprenant le fonds cadastral.
+Dans le cadre de la constatation de la nature forestière, le Service fixe les limites de la forêt et les fait reporter sur un plan. S'il s'agit d'une délimitation
+par rapport à la zone à bâtir, les limites de la forêt sont jalonnées sur le terrain, durant la mise à l'enquête.
 2
-Le projet de plan est mis à l'enquête pendant trente jours.
+Le plan est mis à l'enquête pendant trente jours. Pendant la durée de l'enquête, les limites de la forêt sont consultables sous forme numérique.
 3
-S'il s'agit d'une délimitation par rapport à la zone à bâtir, le Service la communique à un géomètre breveté qui procède à la mise à jour des documents
-cadastraux. La mention prévue à l'article 22 al. 2 de la loi doit être libellée
-ainsi: «limite de nature forestière légalisée selon décision du …». Les frais de
-constatation de la nature forestière sont supportés par le requérant ou la requérante.
-4
-La commune veille à ce que le plan d'aménagement local soit modifié en
-conséquence au plus tard lors de la révision suivante.
-6
+Après que la décision sur les limites de la forêt soit entrée en force, les géodonnées qui ont servi à l'élaboration du plan sont publiées sur le cadastre des
+restrictions de droit public à la propriété foncière.
+
+8
 
 Forêts et protection contre les catastrophes naturelles – R
 
 921.11
 
+Le requérant ou la requérante supporte les frais de la constatation de la nature forestière lorsque celle-ci est faite sur sa demande ou qu'elle a trait à la
+délimitation par rapport à la zone à bâtir, dans les autres cas, ces frais sont
+supportés par l'Etat.
+5
+Une fois que la décision sur les limites de la forêt est entrée en force, la
+commune veille à ce que le plan d'aménagement local soit modifié en conséquence au plus tard lors de la révision suivante.
+4
+
+Art. 22a
+
+Constatation de la nature forestière (art. 21 à 22b LFCN) – Décision
+1
+La Direction constate la nature forestière d'un bien-fonds sous forme de décision au sens des articles 4 et 66 du code du 23 mai 1991 de procédure et de
+juridiction administrative. Cette décision fixe les limites de la forêt dans un
+plan.
 Art. 23
 
-Constatation de la nature forestière (art. 22 LFCN) – Abornement (art. 23 LFCN)
+Constatation de la nature forestière (art. 21 à 22b LFCN) – Abornement (art. 23 LFCN)
 1
 Lorsqu'une zone à bâtir est parcellisée, la forêt est détachée en un immeuble
 distinct. La limite doit être matérialisée.
@@ -321,11 +447,14 @@ frais, l'abornement de la forêt. L'article 669 du code civil suisse est réserv
 Constructions et installations
 
 Art. 24
-Distance par rapport à la forêt (art. 26 LFCN)
+
+Distance par rapport à la forêt (art. 26 LFCN) – Principes en matière de dérogation
 1
 La dérogation à l'interdiction de construire à moins de 20 mètres de la forêt
-est en principe subordonnée à l'octroi d'une servitude foncière de passage en
-faveur des fonds forestiers concernés à charge du fonds du ou de la bénéficiaire de la dérogation.
+est, si nécessaire, subordonnée à l'octroi d'une servitude foncière de passage
+en faveur des fonds forestiers concernés à charge du fonds du ou de la bénéficiaire de la dérogation.
+1a
+Le Service peut conditionner l'octroi de la dérogation au dépôt de la demande d'inscription de la servitude au registre foncier.
 2
 Le ou la bénéficiaire communique au Service un extrait du registre foncier
 confirmant l'inscription d'une telle servitude.
@@ -333,33 +462,43 @@ confirmant l'inscription d'une telle servitude.
 Lors de la révision d'un plan d'aménagement local ou d'un plan d'aménagement de détail, la distance de construction par rapport à la forêt, en particulier
 les dérogations à l'interdiction de construire à moins de 20 mètres de la forêt,
 doit être indiquée sur le plan.
-2.3
-
-Coordination des procédures (art. 18 al. 6 LFCN)
-
-Art. 25
-1
-Lorsqu'une autorisation de défrichement ou une dérogation à l'interdiction
-de construire à moins de 20 mètres de la forêt est liée à une procédure de planification ou de construction, la coordination est assurée par l'autorité compétente dans la procédure décisive.
-2
-La demande de défrichement ou la requête de dérogation doivent être présentées en même temps que l'acte qui lance la procédure décisive. La mise à
-l'enquête publique doit être simultanée. Elle est publiée dans la Feuille officielle par l'autorité ou l'organe chargé de la publication dans le cadre de la
-procédure décisive.
-3
-Les oppositions sont déposées devant l'autorité ou l'organe chargé de la publication, qui les communique au Service.
 4
-L'autorité de décision se prononce sur la demande de défrichement ou la requête de dérogation et statue sur les oppositions. Elle communique sa décision, pour notification, à l'autorité chargée de la coordination.
-
-7
+La prise en charge de l'entretien de la lisière de la forêt se fait en principe
+sous la forme d'une convention.
+9
 
 Forêts et protection contre les catastrophes naturelles – R
 
 921.11
 
-L'autorité chargée de la coordination s'assure que les décisions ne comprennent aucune contradiction et pourvoit à la notification simultanée des autorisations.
-5
+Art. 24a
 
+Distance par rapport à la forêt (art. 26 LFCN) – Coordination des
+procédures en matière de dérogation
+1
+Lorsqu'une requête de dérogation à l'interdiction de construire à moins de
+20 mètres de la forêt est liée à une procédure de planification ou de construction, la coordination est assurée par l'autorité compétente dans la procédure
+décisive.
+2
+La requête de dérogation doit être présentée en même temps que l'acte qui
+lance la procédure décisive. La mise à l'enquête publique doit être simultanée. Elle est publiée dans la Feuille officielle par l'autorité ou l'organe chargé
+de la publication dans le cadre de la procédure décisive.
+3
+Les oppositions sont déposées devant l'autorité ou l'organe chargé de la publication, qui les communique au Service.
+4
+L'autorité de décision se prononce sur la requête de dérogation et statue sur
+les oppositions. Elle communique sa décision, pour notification, à l'autorité
+chargée de la coordination.
+5
+L'autorité chargée de la coordination s'assure que les décisions ne comprennent aucune contradiction et pourvoit à la notification simultanée des autorisations
+2.3
+
+…
+
+Art. 25
 2.4
+
+…
 
 Accès et circulation en forêt
 
@@ -380,6 +519,13 @@ leurs biotopes.
 3
 Le Service tient compte de l'emplacement, du tracé, de la fréquence ainsi
 que de l'époque de la manifestation.
+
+10
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 28
 Circulation (art. 29 LFCN) – Véhicules à moteur
 1
@@ -398,13 +544,6 @@ Les autorisations sont de durée limitée et concernent en principe des itinéra
 d'immatriculation du véhicule utilisé. Une copie de chaque autorisation est
 adressée à l'arrondissement forestier, à la Police cantonale et au Service des
 ponts et chaussées.
-
-8
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 Art. 29
 Circulation (art. 29 LFCN) – Fermeture et signalisation
 1
@@ -413,7 +552,8 @@ procédure prévue par la loi d'application de la législation fédérale sur la
 Art. 30
 Circulation (art. 29 LFCN) – Parcage
 1
-Les communes prennent les mesures en vue de permettre le parcage de véhicules à l'entrée des forêts.
+Les communes prennent les mesures en vue de permettre l'aménagement de
+places de parc à l'entrée des forêts.
 Art. 31
 
 Circulation (art. 29 LFCN) – Cycles, autres véhicules, cavaliers
@@ -426,7 +566,14 @@ Afin d'éviter des conflits entre utilisateurs ou utilisatrices ou pour empêche
 les dégâts aux forêts, le Service peut faire limiter l'accès sur certains tronçons
 de routes et de chemins carrossables, selon la procédure prévue par la loi
 d'application de la législation fédérale sur la circulation routière.
+
+11
+
+Forêts et protection contre les catastrophes naturelles – R
+
 2.5
+
+921.11
 
 Protection des forêts contre d'autres atteintes
 
@@ -444,20 +591,21 @@ La constitution de servitudes nuisibles est soumise à l'autorisation du Service
 Art. 33
 Feux en forêt (art. 32 LFCN)
 1
-Les feux ne peuvent être allumés qu'à distance raisonnable des arbres de façon à éviter tout dégât.
+Le Service est chargé d'évaluer le degré de danger d'incendie de forêt. Il élabore la stratégie cantonale de prévention contre les incendies de forêts. Il collabore avec l'Etablissement cantonal d'assurance des bâtiments ainsi qu'avec
+le Service de la protection de la population et des affaires militaires.
 2
+Les feux ne peuvent être allumés qu'à distance raisonnable des arbres de façon à éviter tout dégât.
+3
+En cas d'interdiction de feux en forêt au sens de l'article 32 al. 1 de la loi, les
+indications transmises par voie de presse, par la radio et la télévision sur les
+instructions du Service sont contraignantes.
+4
 L'interdiction de faire des feux en forêt au sens de l'article 32 al. 2 de la loi
 doit être signalée de façon visible.
 Art. 33a Incinération en plein air
 1
 Il est interdit de brûler les rémanents de coupe.
-
-9
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
+2
 Le Service peut autoriser l'incinération hors installation de rémanents de
 coupe, lorsque les immissions ne sont pas excessives et que
 a) les rémanents sont atteints de parasites ou de maladies qui menacent la
@@ -467,9 +615,14 @@ dans des lits de ruisseaux (risques d'embâcle) ou sur des surfaces agricoles à
 c) la sécurité au travail l'exige dans des régions en forte déclivité.
 3
 L'incinération n'est autorisée que si la surveillance du foyer est assurée.
-2
+
+12
+
+Forêts et protection contre les catastrophes naturelles – R
 
 3
+
+921.11
 
 Protection contre les catastrophes naturelles
 
@@ -478,16 +631,15 @@ Art. 34
 Catastrophes naturelles et secours de première urgence (art. 36
 LFCN)
 1
-Les catastrophes naturelles visées par la loi fédérale sur les forêts sont les
-avalanches, les phénomènes liés aux cours d'eau et torrents (en particulier les
-inondations, les crues de torrents et les laves torrentielles) et les mouvements
-de terrain (glissements, coulées de boues, érosion, chutes de pierres, chutes
-de blocs, éboulements rocheux) qui causent des dégâts importants.
+Les catastrophes naturelles visées par la loi fédérale sur les forêts font référence aux avalanches et aux mouvements de terrain (glissements, coulées de
+boues, érosion, chutes de pierres, chutes de blocs, éboulements rocheux, effondrements de falaise).
 2
+Les endiguements forestiers sont des mesures de prévention des catastrophes naturelles visées par la loi fédérale sur les forêts.
+3
 Les secours de première urgence comprennent les mesures nécessaires à la
 mise en place d'un service d'alerte et d'intervention, dans le but d'éviter la survenance d'une catastrophe ou de dégâts plus importants.
 Art. 35
-Principes (art. 36 LFCN)
+Principes (art. 36 al. 2 LFCN)
 1
 Sont compétents pour autoriser, en cas d'absolue nécessité, une avance financière nécessaire aux secours de première urgence:
 a) jusqu'à 100'000 francs: le Service;
@@ -499,20 +651,10 @@ trois ans au plus.
 Art. 36
 Tâches des communes (art. 38 LFCN)
 1
-Les mesures actives nécessaires à la protection de la population et des biens
-d'une valeur notable situés dans les secteurs bâtis sont exécutées et financées
-en principe par les communes et, le cas échéant, par les tiers.
-
-10
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
+…
+2
 Les communes peuvent déléguer la réalisation de certaines mesures à des
 tiers.
-2
-
 4 Entretien et exploitation des forêts
 4.1
 
@@ -524,6 +666,13 @@ Forêts privées (art. 39 LFCN)
 Le Service conseille les propriétaires, y compris dans les nouvelles formes
 de gestion des forêts, par exemple la gestion en commun ou la conclusion de
 baux à ferme portant sur les biens-fonds forestiers.
+
+13
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 38
 Forêts publiques (art. 40 LFCN)
 1
@@ -554,15 +703,8 @@ b) le but de la réserve;
 c) les méthodes de gestion qui doivent être utilisées;
 d) la responsabilité de l'entretien;
 e) le financement de la réserve.
-En cas de nécessité, les réserves font l'objet d'une mention au registre foncier.
 3
-
-11
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
+En cas de nécessité, les réserves font l'objet d'une mention au registre foncier.
 Art. 41
 
 Abattage d'arbres en forêt (art. 43 LFCN) – Propres besoins ordinaires
@@ -576,6 +718,13 @@ chacun d'eux ou chacune d'elles individuellement.
 Le ou la propriétaire qui est au bénéfice d'une autorisation d'abattage n'a
 plus droit, au cours de la même période d'exploitation, à la coupe des dix
 plantes prévue à l'alinéa 1.
+
+14
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 42
 
 Abattage d'arbres en forêt (art. 43 LFCN) – Procédure pour les
@@ -591,8 +740,8 @@ Art. 43
 Abattage d'arbres en forêt (art. 43 LFCN) – Procédure pour les
 forêts publiques
 1
-L'unité de gestion à qui la compétence pour accorder les autorisations
-d'abattage a été déléguée doit arrêter le programme annuel de coupe en accord avec l'ingénieur forestier ou l'ingénieure forestière d'arrondissement.
+L'unité de gestion à qui a été déléguée la compétence pour accorder les autorisations d'abattage doit arrêter le programme annuel de coupe en accord
+avec le ou la chef-fe de l'arrondissement forestier.
 Art. 44
 
 Cadastre des peuplements semenciers et des réserves génétiques
@@ -605,14 +754,7 @@ Aliénation et partage de forêts (art. 45 LFCN)
 1
 En cas d'aliénation ou de partage, les biens-fonds forestiers adjacents appartenant à un ou une même propriétaire sont considérés comme un seul et
 même immeuble.
-
-12
-
-Forêts et protection contre les catastrophes naturelles – R
-
 4.2
-
-921.11
 
 Planification forestière
 
@@ -622,66 +764,83 @@ Enquêtes et relevés sur le terrain (art. 46 LFCN)
 Les associations intéressées à la fonction sociale de la forêt (p. ex. les asso ciations mycologiques ou sportives), les associations représentatives des pêcheurs, des chasseurs, des propriétaires et des exploitants forestiers ainsi que
 les associations de protection de la nature sont tenues de fournir des renseignements et de répondre à des enquêtes.
 Art. 47
-Plan forestier régional – Contenu (art. 48 LFCN)
+Planification directrice des forêts – Contenu (art. 48 LFCN)
 1
-Le plan forestier régional contient notamment les documents suivants:
+La planification directrice des forêts contient notamment les documents suivants:
 a) les documents de base ou leurs références pour la région concernée;
 b) les fiches de mesures;
-c) les fiches de coordination.
-2
-Le Conseil d'Etat indique, dans le plan forestier régional, les documents
-liant les autorités.
-Art. 48
-Plan forestier régional – Elaboration (art. 49 LFCN)
-1
-Le Service organise une séance publique destinée à informer les personnes
-intéressées sur le but, le contenu et la portée du plan forestier régional.
-2
-Il met sur pied un groupe de travail chargé d'accompagner l'élaboration du
-plan forestier régional. Ce groupe de travail est composé de manière à être représentatif de tous les milieux intéressés (propriétaires forestiers, exploitants
-ou exploitantes, milieux agricoles, communes, associations).
-3
-Le Service établit une liste des associations d'importance cantonale qui
-doivent être associées à l'élaboration du plan forestier régional.
-Art. 49
-Plan forestier régional – Procédure d'approbation (art. 50 LFCN)
-1
-Le Service détermine les communes dans lesquelles le plan peut être consulté.
-Art. 50
-Plan de gestion forestière – Contenu (art. 53 LFCN)
-1
-Le plan de gestion forestière contient les thèmes et documents fixés dans
-une directive du Service.
 
-13
+15
 
 Forêts et protection contre les catastrophes naturelles – R
 
 921.11
 
+c) les fiches de coordination.
+2
+Le Conseil d'Etat indique, dans la planification directrice des forêts, les documents liant les autorités.
+Art. 48
+Planification directrice des forêts – Elaboration (art. 49 LFCN)
+1
+Le Service organise une séance publique destinée à informer les personnes
+intéressées sur le but, le contenu et la portée de la planification directrice des
+forêts.
+2
+Il met sur pied un groupe de travail chargé d'accompagner l'élaboration de la
+planification directrice des forêts. Ce groupe de travail est composé de manière à être représentatif de tous les milieux intéressés (propriétaires forestiers, exploitants ou exploitantes, milieux agricoles, communes, associations).
+3
+Le Service établit une liste des associations d'importance cantonale qui
+doivent être associées à l'élaboration de la planification directrice des forêts.
+Art. 49
+
+Planification directrice des forêts – Procédure d'approbation (art.
+50 LFCN)
+1
+Le Service détermine les lieux dans lesquels les documents de la planification directrice des forêts peuvent être consultés.
+Art. 50
+Plan de gestion – Contenu (art. 53 LFCN)
+1
+Le plan de gestion contient les thèmes et documents fixés dans une directive
+du Service.
 Art. 51
 
-Plan de gestion forestière – Prise en charge des frais d'élaboration (art. 55 LFCN)
+Plan de gestion – Prise en charge des frais d'élaboration (art. 55
+LFCN)
 1
-Le Service fournit la carte des peuplements; le solde des frais d'élaboration
-du plan de gestion forestière et sa mise à jour sont à la charge des proprié taires forestiers.
+Le Service fournit la carte des peuplements; les frais d'élaboration du plan
+de gestion et sa mise à jour sont à la charge des propriétaires forestiers.
 2
-Lorsque la forêt présente un intérêt public prépondérant selon le plan forestier régional, le Service peut participer financièrement à l'élaboration du plan
-de gestion forestière, au maximum à la moitié de la hauteur des dépenses subventionnables.
+Lorsque la forêt présente un intérêt public prépondérant selon la planification directrice des forêts, le Service participe financièrement à l'élaboration
+du plan de gestion, au maximum à la moitié de la somme des dépenses subventionnables.
 Art. 52
-Plan de gestion forestière – Concept d'information et de pilotage
+Plan de gestion – Concept d'information et de pilotage
 1
 Le Service met en place un concept d'information et de pilotage permettant
 de mesurer le degré de réalisation des objectifs formulés par la législation sur
 les forêts ou des autres missions qui lui sont confiées.
+
+16
+
+Forêts et protection contre les catastrophes naturelles – R
+
 4.3
+
+921.11
 
 Prévention et réparation des dégâts aux forêts
 
 Art. 53
 Lutte contre les maladies et les parasites (art. 58 LFCN)
 1
-La lutte contre les maladies et les parasites est régie par la législation spéciale ainsi que par les directives du Service.
+La lutte contre les maladies et les parasites est régie par la législation spéciale ainsi que par les directives du Service. Celui-ci peut notamment ordonner aux propriétaires de prendre les mesures nécessaires à très bref délai,
+faute de quoi l'exécution peut être ordonnée d'office à leurs frais.
+2
+Les menaces biotiques visées par la loi fédérale sur les forêts font l'objet de
+mesures de prévention consistant notamment dans la régénération des forêts
+et dans l'entretien des jeunes peuplements de manière à augmenter leur résilience.
+Art. 53a Changements climatiques (art. 58a LFCN)
+1
+Le Service élabore une stratégie concernant l'adaptation des forêts aux changements climatiques. Il conseille les propriétaires et les gestionnaires forestiers sur les mesures sylvicoles permettant d'augmenter la résilience des forêts.
 Art. 54
 
 Prévention des dégâts causés par la faune sauvage (art. 60
@@ -695,39 +854,37 @@ plan pratique.
 3
 La Commission consultative de la chasse et de la faune peut être appelée à
 émettre des propositions.
-
-14
-
-Forêts et protection contre les catastrophes naturelles – R
-
 5
-
-921.11
 
 Formation professionnelle, vulgarisation et information
 
 Art. 55
-
-Cours pour main-d'œuvre sans formation forestière (art. 61
-LFCN)
+Formation professionnelle (art. 61 LFCN)
 1
-Le Service, en collaboration avec l'Institut agricole de l'Etat de Fribourg (ciaprès: l'Institut) et les associations et organisations professionnelles, organise
-des cours de base et de perfectionnement pour la main-d'œuvre sans formation forestière, les agriculteurs et agricultrices ainsi que pour les propriétaires
-forestiers intéressés. Il utilise, autant que possible, les infrastructures de l'Institut.
+Pour assurer les cours, le Service collabore avec l'Institut agricole de l'Etat
+de Fribourg et les associations et organisations professionnelles. Il utilise, autant que possible, les infrastructures de l'Institut.
 2
-Les cours de base sont obligatoires pour les personnes qui exécutent des travaux de récolte de bois ou des travaux à la tronçonneuse pour le compte de
-tiers ou des collectivités publiques. Le Service en règle l'application avec la
-Commission d'apprentissage des forestiers-bûcherons et forestières-bûcheronnes.
-3
-Les participants et participantes prennent en charge la moitié des frais de
-cours.
+Les cours de sensibilisation aux dangers des travaux forestiers sont obligatoires pour les personnes qui exécutent des travaux de récolte de bois ou des
+travaux à la tronçonneuse pour le compte de tiers ou des collectivités publiques. Le Service en règle l'application avec la Commission d'apprentissage
+des métiers de la forêt.
+
+17
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
+Les participants et participantes prennent en principe en charge la moitié des
+frais de cours.
 4
-Une attestation émise par le Service sanctionne la fréquentation de ces
-cours.
+…
+3
+
 Art. 56
 Commission d'apprentissage (art. 61 LFCN)
 1
-Outre les tâches qui lui sont dévolues par la législation sur la formation professionnelle, la Commission d'apprentissage des forestiers-bûcherons et forestières-bûcheronnes traite des questions liées à la formation forestière.
+Outre les tâches qui lui sont dévolues par la législation sur la formation professionnelle, la Commission d'apprentissage des métiers de la forêt traite des
+questions liées à la formation forestière.
 Art. 57
 Vulgarisation et information (art. 62 LFCN)
 1
@@ -747,13 +904,6 @@ lorsque ses structures ne sont plus adaptées à sa mission.
 2
 Le Service conseille les propriétaires forestiers lors de la phase préparatoire
 d'adhésion à des formes de gestion en commun des forêts.
-
-15
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 Art. 59
 Utilisation du bois (art. 63 LFCN)
 1
@@ -773,16 +923,23 @@ de service, notamment par la collaboration et la mise à disposition de ses ress
 Peuvent bénéficier des prestations définies à l'alinéa 1 les groupements ou
 associations dont les buts statutaires correspondent aux objectifs visés par
 l'article 63 al. 4 de la loi.
-3
+18
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Les requérants ou requérantes adressent une demande à la Direction. La demande est accompagnée d'un dossier justifiant les prestations requises et
 comprenant un programme d'activité.
 4
 La Direction décide de l'octroi de la prestation dans les limites du budget et
 en fixe les conditions selon un arrêté spécial.
+3
+
 Art. 61
 Interprofession du bois (art. 63 al. 4 LFCN)
 1
-Le Service encourage, par ses conseils, la création d'une association interprofessionnelle de la filière bois.
+Le Service soutient et encourage, par ses conseils, la création d'une association interprofessionnelle de la filière du bois.
 6.2
 
 Mesures d'encouragement et financement
@@ -801,30 +958,30 @@ Subventions – Compétence et procédure (art. 66 LFCN)
 1
 La Direction est l'autorité compétente pour accorder les subventions. Elle
 peut déléguer au Service la compétence d'accorder des subventions jusqu'à un
-montant de 20'000 francs.
-
-16
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
-En cas d'urgence, le Service peut avancer un montant maximal de 100'000
-francs correspondant au volume des travaux par cas ou par mesure si le montant net prévisible à la charge du canton ne dépasse pas 20'000 francs.
+montant inférieur à 100'000 francs.
+2
+En cas d'urgence, le Service peut avancer un montant maximal de
+200'000 francs correspondant au volume des travaux par cas ou par mesure si
+le montant net prévisible à la charge du canton est inférieur à 100'000 francs.
 3
 Le Service émet des directives relatives à la procédure de subventionnement, aux montants forfaitaires pour les différentes mesures ainsi qu'au processus de controlling. Les directives sont soumises pour préavis avant décision à la Direction des finances et sont approuvées ensuite par la Direction.
 4
 Dans la mesure du possible, les versements de subventions sont groupés
 entre les différents propriétaires.
-2
-
 Art. 65
 Subventions – Modes et critères (art. 66 al. 1 LFCN)
 1
 Les modes, le calcul et les critères de subventionnement sont définis dans
-un arrêté spécial.
+une ordonnance spéciale.
 2
 Les crédits d'investissements sont réglés par un arrêté spécial.
+
+19
+
+921.11
+
+Forêts et protection contre les catastrophes naturelles – R
+
 7
 
 Forêts domaniales
@@ -851,31 +1008,85 @@ Dispositions pénales
 Art. 68
 Contraventions (art. 77 LFCN)
 1
-Les infractions aux dispositions des articles 32 et 33 al. 1 du présent règlement constituent des contraventions au sens de l'article 77 al. 1 let. b de la loi.
+Les infractions à l'article 32 du présent règlement constituent des contraventions au sens de l'article 77 al. 1 let. b de la loi.
+Art. 68a Amendes d'ordre (art. 77a LFCN)
+1
+Les infractions aux dispositions des articles 30, 32 al. 1, 33 al. 1 et 44 al. 2
+de la loi ainsi que de l'article 33 al. 2 du présent règlement sont passibles
+d'une amende d'ordre au sens de l'article 77a de la loi.
+Art. 68b Montant forfaitaire des amendes d'ordre
+1
+Le montant forfaitaire des amendes d'ordre est le suivant:
+No
 
-17
+Infraction
+
+Montant forfaitaire
+
+FR 601 Circulation – Cycles, autres véhicules, cavaliers hors
+chemins carrossables et parcours réservés (art. 30
+LFCN / art. 77a LFCN)
+
+Fr. 100
+
+FR 602 Feux en forêt – Violation de l'interdiction (art. 32 al. 1
+LFCN / art. 77a LFCN)
+
+Fr. 300
+
+FR 603 Feux en forêt – Distance raisonnable (art. 33 al. 2
+RFCN / art. 77a LFCN)
+
+Fr. 100
+
+FR 604 Propreté des forêts (art. 33 al. 1 LFCN / art. 77a
+LFCN)
+
+Fr. 300
+
+FR 605 Récolte illégale de matériel forestier (art. 44 al. 2
+LFCN / art. 77a LFCN)
+
+Fr. 300
+
+20
 
 Forêts et protection contre les catastrophes naturelles – R
 
 921.11
 
+Art. 68c Amendes d'ordre prévues par le droit fédéral
+1
+Les dispositions contenues dans la législation fédérale sur les amendes
+d'ordre sont réservées.
 Art. 69
 Dénonciation (art. 79 LFCN)
 1
-Outre les agents et agentes de la Police cantonale, les ingénieurs forestiers et
-ingénieures forestières d'arrondissement, les forestiers et forestières de triage
-ainsi que les gardes-faune doivent dénoncer les infractions à la législation forestière.
+Outre les personnes désignées à l'article 79 de la loi, le personnel assermenté du Service a l'obligation de rechercher les infractions commises en matière
+forestière et de les dénoncer.
+Art. 69a Prestation de serment (art. 79a LFCN)
+1
+Outre les chef-fe-s d'arrondissement forestier, les ingénieurs forestiers adjoints et ingénieures forestières adjointes d'arrondissement, les forestiers adjoints et forestières adjointes, les forestiers et forestières de triage, les collaborateurs et collaboratrices scientifiques désignés par le ou la chef-fe de service prêtent serment ou font la promesse solennelle devant le préfet du lieu
+de leur activité principale.
 9
 
 Dispositions finales
 
 Art. 70
-Dispositions transitoires concernant les fonds (art. 82 LFCN)
+
+…
+
+Art. 70a Droit transitoire relatif à la modification du 22 septembre 2020
 1
-Les actifs des anciens fonds cantonaux de reboisement de compensation et
-de réserve des forêts domaniales sont affectés au fonds de réserve des forêts
-domaniales prévu par l'article 74 de la loi. Toutefois, une comptabilité distincte est tenue pour ce qui concerne les sommes versées en application des
-articles 19 et 20 de la loi.
+Les unités de gestion disposent d'un délai de trois ans à compter de l'entrée
+en vigueur de la modification du 22 septembre 2020 du présent règlement
+pour adapter leurs statuts sur les points suivants:
+a) remplacer, le cas échéant, le terme «corporation de triage» par «unité de
+gestion»;
+b) supprimer le lien entre les fonctions de chef-fe de l'unité de gestion et
+de forestier ou forestière de triage.
+2
+L'article 11a est applicable à compter de l'exercice comptable 2022 y compris.
 Art. 71
 Abrogations
 1
@@ -884,12 +1095,25 @@ a) l'arrêté du 2 novembre 1954 d'exécution du code forestier du canton de
 Fribourg (RSF 921.11);
 b) l'arrêté du 26 octobre 1962 concernant la lutte contre les bostryches
 (RSF 921.12);
-c) l'arrêté du 21 décembre 1962 relatif à la restauration des forêts endommagées par les éléments naturels (RSF 921.14);
-d) l'arrêté du 8 janvier 1963 relatif à l'octroi de subventions par le Fonds
+
+21
+
+Forêts et protection contre les catastrophes naturelles – R
+
+c)
+d)
+
+e)
+
+921.11
+
+l'arrêté du 21 décembre 1962 relatif à la restauration des forêts endommagées par les éléments naturels (RSF 921.14);
+l'arrêté du 8 janvier 1963 relatif à l'octroi de subventions par le Fonds
 cantonal de reboisement pour les reboisements de compensation et les
 travaux qui s'y rattachent (RSF 921.15);
-e) l'arrêté du 4 février 1991 relatif au subventionnement des traitements et
+l'arrêté du 4 février 1991 relatif au subventionnement des traitements et
 des allocations sociales des forestiers permanents employés par des propriétaires de forêts publiques (RSF 921.26).
+
 Art. 72
 Modifications – Commission d'acquisition des immeubles
 1
@@ -902,12 +1126,6 @@ Modifications – Aménagement du territoire et constructions
 Le règlement du 18 décembre 1984 d'exécution de la loi du 9 mai 1983 sur
 l'aménagement du territoire et les constructions (RSF 710.11) est modifié
 comme il suit:
-18
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 ...
 Art. 74
 Modifications – Protection de la nature
@@ -926,6 +1144,13 @@ Modifications – Réserve naturelle du lac de Pérolles
 1
 Le règlement du 31 mai 1983 concernant la réserve naturelle du lac de Pérolles (RSF 721.2.31) est modifié comme il suit:
 ...
+
+22
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 77
 
 Modifications – Surveillants volontaires de la réserve naturelle
@@ -951,13 +1176,6 @@ Fayère
 L'arrêté du 19 avril 1995 concernant la réserve forestière des Vanils du Paradis et de la Fayère, sur le territoire de la commune d'Estavannens (RSF
 721.2.92), est modifié comme il suit:
 ...
-
-19
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 Art. 80
 
 Modifications – Utilisation du domaine public ou privé de l'Etat
@@ -982,6 +1200,13 @@ Modifications – Emploi de véhicules à moteur hors des routes
 L'arrêté du 16 août 1988 sur l'emploi de véhicules à moteur hors des routes
 (RSF 781.31) est modifié comme il suit:
 ...
+
+23
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 83
 Modifications – Substances dangereuses pour l'environnement
 1
@@ -1001,13 +1226,6 @@ Modifications – Améliorations foncières
 Le règlement du 11 août 1992 d'exécution de la loi sur les améliorations
 foncières (RSF 917.11) est modifié comme il suit:
 ...
-
-20
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 Art. 86
 
 Modifications – Honoraires pour travaux d'améliorations foncières
@@ -1031,6 +1249,13 @@ Modifications – Fonds d'investissement forestier
 L'arrêté du 20 novembre 1995 portant création d'un fonds d'investissement
 forestier (RSF 921.17) est modifié comme il suit:
 ...
+
+24
+
+Forêts et protection contre les catastrophes naturelles – R
+
+921.11
+
 Art. 89
 
 Modifications – Indemnités spéciales versées au personnel du
@@ -1055,24 +1280,168 @@ faune et gardes-pêche
 1
 L'arrêté du 17 août 1999 relatif à l'indemnité de loyer versée aux surveillants de la faune et gardes-pêche (RSF 922.22) est modifié comme il suit:
 ...
-
-21
-
-Forêts et protection contre les catastrophes naturelles – R
-
-921.11
-
 Art. 92
 Entrée en vigueur
 1
 Le présent règlement entre en vigueur le 1er janvier 2002.
+A1
+A1.1
+
+ANNEXE 1 Système forfaitaire (art. 15 al. 2)
+Procédure
+
+Art. A1-1
+1
+Les prestations de l'Etat, dont la description détaillée figure dans le cahier
+des charges du forestier ou de la forestière de triage, sont indemnisées selon
+différents éléments de calcul. Le cumul de ces éléments détermine le quota
+annuel d'heures à indemniser.
+2
+Le tarif horaire (fr./h) est fixé dans la convention établie entre la Direction
+des institutions, de l'agriculture et des forêts et l'employeur du forestier ou de
+la forestière. Il s'oriente sur l'échelle des traitements appliqués à l'Etat de Fribourg pour la fonction de forestier ou forestière de triage.
+
+25
+
+Forêts et protection contre les catastrophes naturelles – R
+
+A1.2
+
+921.11
+
+Conservation et protection des forêts
+
+Art. A1-2 Conservation des forêts – Eléments de calcul
+1
+La surface forestière est modulée en fonction d'un facteur démographique.
+2
+Le temps de base annuel est de 0,02 heure par hectare.
+3
+Le facteur de pondération appliqué par commune dépend du nombre d'habitants par hectare de forêt sise sur le territoire communal:
+a) dès 30 habitants (population résidante)
+×2
+b) dès 17 habitants (population résidante)
+× 1,5
+c) avec moins de 17 habitants (population résidante)
+×1
+Art. A1-3 Protection des forêts – Eléments de calcul
+1
+La surface forestière est modulée en fonction des conditions de propriété.
+Les réserves forestières totales ne sont pas prises en considération dans le calcul de la surface.
+2
+Le temps de base annuel est de 0,04 heure par hectare.
+3
+Le facteur de pondération appliqué dépend du pourcentage de forêt privée:
+a) moins de 20 % de forêt privée
+×1
+b) de 20 à 35 % de forêt privée
+× 1,5
+c) de 36 à 45 % de forêt privée
+×2
+d) de 46 à 50 % de forêt privée
+× 2,5
+e) plus de 50 % de forêt privée
+×3
+A1.3
+
+Appui à la gestion de la forêt
+
+Art. A1-4 Forêts publiques – Eléments de calcul
+1
+Il est tenu compte de la possibilité des forêts publiques (sylves/an).
+2
+Le temps de base annuel est de 0,06 heure par sylve.
+Art. A1-5 Forêts privées – Eléments de calcul
+1
+Il est tenu compte de la possibilité des forêts privées exploitables (sylves/
+an), pondérée par la surface moyenne de forêt exploitable par propriétaire.
+2
+Le temps de base annuel est de 0,06 heure par sylve.
+3
+Le facteur de pondération appliqué dépend du nombre de propriétaires par
+hectare de forêt:
+a) moyenne inférieure ou égale à 1 ha/propriétaire
+×2
+26
+
+Forêts et protection contre les catastrophes naturelles – R
+
+b)
+c)
+
+moyenne supérieure à 1 ha/propriétaire et inférieure
+ou égale à 3 ha/propriétaire
+moyenne supérieure à 3 ha/propriétaire
+
+921.11
+× 1,5
+×1
+
+Art. A1-6 Supplément – Eléments de calcul
+1
+Un supplément est prévu pour la protection de la nature et du paysage.
+2
+Le temps de base annuel est de 0,1 heure par hectare.
+3
+Il ne doit être tenu compte que de la surface des forêts ayant un rôle reconnu
+de protection de la nature et du paysage.
+A1.4
+
+Promotion de la forêt et du bois
+
+Art. A1-7 Eléments de calcul
+1
+La surface forestière sert de base de calcul.
+2
+Le temps de base annuel est de 0,04 heure par hectare.
+A1.5
+
+Protection contre les dangers naturels
+
+Art. A1-8 Eléments de calcul
+1
+La surface forestière sert de base de calcul.
+2
+Le temps de base annuel est de 0,02 heure par hectare.
+Art. A1-9 Supplément – Eléments de calcul
+1
+Un supplément est prévu pour la surface de forêt protectrice.
+2
+Le temps de base annuel est de 0,06 heure par hectare.
+A1.6
+
+Vulgarisation
+
+Art. A1-10 Eléments de calcul
+1
+La surface forestière sert de base de calcul.
+2
+Le temps de base annuel est de 0,02 heure par hectare.
+
+27
+
+Forêts et protection contre les catastrophes naturelles – R
+
+A1.7
+
+921.11
+
+Suppléments divers pour tâches nominatives
+
+Art. A1-11 Eléments de calcul
+1
+Un supplément, fixé de cas en cas, est prévu pour des tâches nominatives,
+notamment les suivantes:
+a) participation particulière à la mise en œuvre de la planification directrice des forêts;
+b) lors de dégâts d'ouragan;
+c) activité de conseiller ou conseillère local-e en matière de dangers naturels.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 Annexe 2:
 
 …
-Système forfaitaire de l’article 15 al. 2
+…
 
 Approbation
 Les articles 24, 32, 37, 38, 39 al. 1 et 3 et 47 à 52 ont été approuvés par le
@@ -1082,7 +1451,7 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 Département fédéral de l'environnement, des transports, de l'énergie et de la
 communication le 20.02.2009.
 
-22
+28
 
 921.11
 
@@ -1129,6 +1498,18 @@ Elément touché
 02.04.2019
 02.04.2019
 02.04.2019
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 
 Acte
 Art. 2
@@ -1167,6 +1548,18 @@ Annexe 1
 Art. 4 al. 1
 Art. 89
 Art. 89 al. 1
+Section 1.1
+Section 1.1.1
+Art. 1
+Section 1.1a
+Section 1.1a.1
+Art. 1a
+Art. 1b
+Section 1.1b
+Section 1.1b.1
+Art. 1c
+Section 1.1.2
+Art. 2
 
 Type de
 modification
@@ -1207,6 +1600,20 @@ abrogé
 modifié
 titre modifié
 modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+
+29
 
 Entrée en
 vigueur
@@ -1247,18 +1654,20 @@ vigueur
 01.04.2019
 01.04.2019
 01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.2002
-01.06.2005
-01.03.2016
-01.01.2003
-
-Source (ROF depuis 2002)
-
 2002_008
 2002_120
 2002_120
@@ -1296,82 +1705,1453 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2019_023
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Forêts et protection contre les catastrophes naturelles – R
+Adoption
+
+Elément touché
+
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+Art. 3
+Art. 3 al. 1
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4 al. 4
+Art. 5
+Art. 5 al. 2, a)
+Art. 5 al. 2, b)
+Art. 5 al. 2, c)
+Art. 6
+Art. 6 al. 1, a)
+Art. 6 al. 1, d)
+Art. 6 al. 1, e)
+Art. 6 al. 1, f)
+Art. 6 al. 1, g)
+Art. 7
+Art. 7 al. 2
+Art. 8
+Art. 8 al. 1
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2, b1)
+Art. 9 al. 2, b2)
+Art. 9 al. 2, c)
+Art. 9 al. 2a
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 11a
+Art. 12
+Art. 12 al. 1
+Art. 13
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 3
+Art. 17 al. 1, a)
+Art. 17 al. 1, a1)
+Art. 18a
+Art. 19
+Art. 19 al. 1
+Art. 19 al. 1a
+Art. 19a
+Art. 19b
+
+Type de
+modification
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+
+30
+
+Entrée en
+vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Source (ROF depuis 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Forêts et protection contre les catastrophes naturelles – R
+Adoption
+
+Elément touché
+
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+Art. 20
+Art. 20a
+Art. 21 al. 3
+Art. 22
+Art. 22 al. 1
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 22 al. 4
+Art. 22 al. 5
+Art. 22a
+Art. 23
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1a
+Art. 24 al. 4
+Art. 24a
+Section 2.3
+Art. 25
+Art. 30 al. 1
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 33 al. 2
+Art. 33 al. 3
+Art. 33 al. 4
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35
+Art. 36 al. 1
+Art. 40 al. 3
+Art. 43 al. 1
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 48
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 49
+Art. 49 al. 1
+Art. 50
+Art. 50 al. 1
+Art. 51
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 52
+Art. 53 al. 1
+Art. 53 al. 2
+Art. 53a
+Art. 55
+Art. 55 al. 1
+
+Type de
+modification
+abrogé
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+titre modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+
+31
+
+Entrée en
+vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Source (ROF depuis 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Forêts et protection contre les catastrophes naturelles – R
+Adoption
+
+Elément touché
+
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+Art. 55 al. 2
+Art. 55 al. 3
+Art. 55 al. 4
+Art. 56 al. 1
+Art. 61 al. 1
+Art. 64 al. 1
+Art. 64 al. 2
+Art. 65 al. 1
+Art. 68 al. 1
+Art. 68a
+Art. 68b
+Art. 68c
+Art. 69 al. 1
+Art. 69a
+Art. 70
+Art. 70a
+Section A1
+Section A1.1
+Art. A1-1
+Section A1.2
+Art. A1-2
+Art. A1-3
+Section A1.3
+Art. A1-4
+Art. A1-5
+Art. A1-6
+Section A1.4
+Art. A1-7
+Section A1.5
+Art. A1-8
+Art. A1-9
+Section A1.6
+Art. A1-10
+Section A1.7
+Art. A1-11
+Annexe 2
+
+Type de
+modification
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+
+Entrée en
+vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2002
+01.10.2020
+01.10.2020
+01.06.2005
+01.03.2016
+01.10.2020
+01.10.2020
+
+Source (ROF depuis 2002)
+
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Section 1.1
+Section 1.1.1
 Art. 1
 Art. 1
-Art. 2
+Art. 1
+Section 1.1a
 
 Type de
 modification
 acte de base
+abrogé
+abrogé
 modifié
 modifié
-modifié
+abrogé
+introduit
 
 Adoption
 11.12.2001
+22.09.2020
+22.09.2020
 30.11.2004
 22.09.2015
-14.11.2002
+22.09.2020
+22.09.2020
 
-23
+32
 
 2002_008
+2020_114
+2020_114
 2004_144
 2015_092
-2002_120
+2020_114
+2020_114
 
 921.11
 
 Forêts et protection contre les catastrophes naturelles – R
 Elément touché
+Section 1.1a.1
+Art. 1a
+Art. 1b
+Section 1.1b
+Section 1.1b.1
+Art. 1c
+Section 1.1.2
+Art. 2
+Art. 2
 Art. 2
 Art. 3
+Art. 3
+Art. 3 al. 1
+Art. 4
 Art. 4
 Art. 4 al. 1
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4 al. 4
+Art. 5
+Art. 5 al. 2, a)
+Art. 5 al. 2, b)
+Art. 5 al. 2, c)
 Art. 6
+Art. 6
+Art. 6 al. 1, a)
+Art. 6 al. 1, d)
+Art. 6 al. 1, e)
+Art. 6 al. 1, f)
+Art. 6 al. 1, g)
+Art. 7
+Art. 7 al. 2
 Art. 8
+Art. 8
+Art. 8 al. 1
 Art. 9
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 2, b1)
+Art. 9 al. 2, b2)
+Art. 9 al. 2, c)
+Art. 9 al. 2a
+Art. 9 al. 3
+Art. 10
+Art. 10 al. 1
 Art. 11
-Art. 17
-Art. 19
-Art. 19
-Art. 20
-Art. 21
-Art. 22
-Art. 24
-Art. 25
-Art. 28
-Art. 28
-Art. 33a
-Art. 35
-Art. 51
-Art. 55
-Art. 55
-Art. 62
-Art. 64
-Art. 66
-Art. 67
-Art. 69
-Art. 89
-Art. 89 al. 1
-Annexe 1
-Annexe 1
-Annexe 1
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
 
 Type de
 modification
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+
+Adoption
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+14.11.2002
+22.09.2015
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+14.11.2002
+22.09.2020
+02.04.2019
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+33
+
+Entrée en
+vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2003
+01.03.2016
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.01.2003
+01.10.2020
+01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Source (ROF depuis 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2002_120
+2015_092
+2020_114
+2008_136
+2020_114
+2020_114
+2002_120
+2020_114
+2019_023
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Forêts et protection contre les catastrophes naturelles – R
+Elément touché
+Art. 11a
+Art. 12
+Art. 12 al. 1
+Art. 13
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 3
+Art. 17
+Art. 17 al. 1, a)
+Art. 17 al. 1, a1)
+Art. 18a
+Art. 19
+Art. 19
+Art. 19
+Art. 19 al. 1
+Art. 19 al. 1a
+Art. 19a
+Art. 19b
+Art. 20
+Art. 20
+Art. 20a
+Art. 21
+Art. 21 al. 3
+Art. 22
+Art. 22
+Art. 22 al. 1
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 22 al. 4
+Art. 22 al. 5
+Art. 22a
+Art. 23
+Art. 24
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 1a
+Art. 24 al. 4
+Art. 24a
+Section 2.3
+Art. 25
+Art. 25
+Art. 28
+Art. 28
+Art. 30 al. 1
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 33 al. 2
+Art. 33 al. 3
+Art. 33 al. 4
+
+Type de
+modification
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+abrogé
+modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 modifié
 modifié
+introduit
+introduit
+
+Adoption
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+01.12.2009
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+30.11.2010
+22.09.2020
+22.09.2020
+30.11.2010
+22.09.2020
+22.03.2005
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+14.11.2002
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+34
+
+Entrée en
+vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.01.2010
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2011
+01.10.2020
+01.10.2020
+01.01.2011
+01.10.2020
+01.04.2005
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.01.2003
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Source (ROF depuis 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2008_136
+2009_133
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2010_153
+2020_114
+2020_114
+2010_153
+2020_114
+2005_036
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2002_120
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Forêts et protection contre les catastrophes naturelles – R
+Elément touché
+Art. 33a
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35
+Art. 35
+Art. 36 al. 1
+Art. 40 al. 3
+Art. 43 al. 1
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 2
+Art. 48
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 49
+Art. 49 al. 1
+Art. 50
+Art. 50 al. 1
+Art. 51
+Art. 51
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 52
+Art. 53 al. 1
+Art. 53 al. 2
+Art. 53a
+Art. 55
+Art. 55
+Art. 55
+Art. 55 al. 1
+Art. 55 al. 2
+Art. 55 al. 3
+Art. 55 al. 4
+Art. 56 al. 1
+Art. 61 al. 1
+Art. 62
+Art. 64
+Art. 64 al. 1
+Art. 64 al. 2
+Art. 65 al. 1
+Art. 66
+Art. 67
+Art. 68 al. 1
+Art. 68a
+Art. 68b
+Art. 68c
+Art. 69
+Art. 69 al. 1
+Art. 69a
+
+Type de
+modification
+introduit
 modifié
 modifié
+introduit
+modifié
+titre modifié
+abrogé
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1383,317 +3163,322 @@ modifié
 modifié
 modifié
 introduit
+introduit
+introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-contenu modifié
-contenu modifié
-abrogé
+introduit
 
 Adoption
-22.09.2015
-25.11.2008
-14.11.2002
-02.04.2019
-25.11.2008
-25.11.2008
-25.11.2008
-25.11.2008
-25.11.2008
-25.11.2008
-01.12.2009
-30.11.2010
-30.11.2010
-22.03.2005
-25.11.2008
-25.11.2008
-14.11.2002
-25.11.2008
 30.09.2008
+22.09.2020
+22.09.2020
+22.09.2020
 25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 14.11.2002
 29.06.2010
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 25.11.2008
 25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
 14.11.2002
 14.11.2002
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 16.12.2003
-02.04.2019
-02.04.2019
-25.02.2003
-30.11.2004
-22.09.2015
+22.09.2020
+22.09.2020
 
-24
+35
 
 Entrée en
 vigueur
-01.03.2016
 01.01.2009
-01.01.2003
-01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2011
-01.01.2011
-01.04.2005
-01.01.2009
-01.01.2009
-01.01.2003
-01.01.2009
-01.01.2009
-01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2008
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2003
 01.09.2010
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2008
 01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2003
 01.01.2003
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2004
+01.10.2020
+01.10.2020
+
+Source (ROF depuis 2002)
+2008_104
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2002_120
+2010_077
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2008_136
+2020_114
+2020_114
+2020_114
+2002_120
+2002_120
+2020_114
+2020_114
+2020_114
+2020_114
+2003_188
+2020_114
+2020_114
+
+921.11
+
+Forêts et protection contre les catastrophes naturelles – R
+Elément touché
+Art. 70
+Art. 70a
+Art. 89
+Art. 89 al. 1
+Section A1
+Section A1.1
+Art. A1-1
+Section A1.2
+Art. A1-2
+Art. A1-3
+Section A1.3
+Art. A1-4
+Art. A1-5
+Art. A1-6
+Section A1.4
+Art. A1-7
+Section A1.5
+Art. A1-8
+Art. A1-9
+Section A1.6
+Art. A1-10
+Section A1.7
+Art. A1-11
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 2
+
+Type de
+modification
+abrogé
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+contenu modifié
+contenu modifié
+abrogé
+abrogé
+
+Adoption
+22.09.2020
+22.09.2020
+02.04.2019
+02.04.2019
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.02.2003
+30.11.2004
+22.09.2015
+22.09.2020
+
+36
+
+Entrée en
+vigueur
+01.10.2020
+01.10.2020
 01.04.2019
 01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2003
 01.06.2005
 01.03.2016
+01.10.2020
 
 Source (ROF depuis 2002)
-2015_092
-2008_136
-2002_120
-2019_023
-2008_136
-2008_136
-2008_136
-2008_136
-2008_136
-2008_136
-2009_133
-2010_153
-2010_153
-2005_036
-2008_136
-2008_136
-2002_120
-2008_136
-2008_104
-2008_136
-2008_136
-2002_120
-2010_077
-2008_136
-2008_136
-2002_120
-2002_120
-2003_188
+2020_114
+2020_114
 2019_023
 2019_023
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
 2003_043
 2004_144
 2015_092
-
-921.11
-
-Forêts et protection contre les catastrophes naturelles – R
-
-ANNEXE 2
-Système forfaitaire de l’article 15 al. 2
-Prestations *
-Eléments de calcul
-
-Conservation et protection des forêts
-Conservation
-Surface forestière, modulée par
-un facteur démographique
-
-Protection
-Surface forestière, modulée par
-les conditions de propriété.
-Exclure les réserves forestières
-totales
-
-Temps
-de base
-annuel
-
-Facteurs de pondération
-
-0,02 h/ha
-
-Les communes selon habitants par hectare de
-forêt sise sur le territoire communal:
-– dès 30 habitants (population résidante)
-– dès 17 habitants (population résidante)
-– avec moins de 17 habitants (population
-résidante)
-
-0,04 h/ha
-
-< 20% de forêt privée
-20 à 35% de forêt privée
-36 à 45% de forêt privée
-46 à 50% de forêt privée
-> 50% de forêt privée
-
-__________
-* La description détaillée des prestations figure dans le cahier des charges du forestier ou de la forestière de triage.
-
-1
-
-×2
-× 1,5
-×1
-×1
-× 1,5
-×2
-× 2,5
-×3
-
-921.11
-
-Forêts et protection contre les catastrophes naturelles – R
-Prestations *
-Eléments de calcul
-
-Appui à la gestion de la forêt
-Possibilité des forêts publiques
-(sylves/an), après déduction des
-forêts incluses dans un projet de
-sylviculture B/C (ou restauration
-sylvicole)
-
-Temps
-de base
-annuel
-
-Facteurs de pondération
-
-0,06
-h/sylves
-
-Possibilité des forêts privées
-exploitables (sylves/an), après
-déduction des forêts incluses
-dans un projet de sylviculture
-B/C (ou restauration sylvicole),
-pondérée par la surface moyenne
-de forêt exploitable par
-propriétaire
-
-0,06
-h/sylves
-
-Moyenne < = 1 ha/propriétaire
-1 ha/propriétaire < Moyenne <= 3
-ha/propriétaire
-Moyenne > 3 ha/propriétaire
-
-Supplément pour la protection de
-la nature et du paysage
-
-0,1 h/ha
-
-Ne compter que la surface des forêts ayant un
-rôle reconnu de protection de la nature et du
-paysage
-
-__________
-* La description détaillée des prestations figure dans le cahier des charges du forestier ou de la forestière de triage.
-
-2
-
-×2
-× 1,5
-×1
-
-921.11
-
-Forêts et protection contre les catastrophes naturelles – R
-
-Prestations *
-Eléments de calcul
-
-Temps
-de base
-annuel
-
-Promotion de la forêt et du bois
-Surface forestière
-
-0,04 h/ha
-
-Protection contre les dangers naturels
-Surface forestière
-
-0,02 h/ha
-
-Supplément pour la surface de
-forêt protectrice
-Vulgarisation
-Surface forestière
-
-Facteurs de pondération
-
-0,06 h/ha
-
-0,02 h/ha
-
-__________
-* La description détaillée des prestations figure dans le cahier des charges du forestier ou de la forestière de triage.
-
-3
-
-921.11
-
-Forêts et protection contre les catastrophes naturelles – R
-
-Prestations *
-Eléments de calcul
-
-Suppléments
-Supplément pour l'élaboration
-d'un plan forestier régional (PFR)
-Supplément en cas de dégâts
-d'ouragan
-Supplément pour tâches
-nominatives
-
-Temps
-de base
-annuel
-
-Facteurs de pondération
-
-0,04 h/ha
-
-Durant deux ans, pour la surface forestière
-incluse dans le PFR
-
-Fixé de
-cas en cas
-Fixé de
-cas en cas
-
-Remarque
-Le tarif horaire (fr./h) sera fixé dans la convention établie entre la Direction de l'intérieur et de l'agriculture et
-l'employeur du forestier ou de la forestière. Il s'orientera sur l'échelle des traitements appliquée à l'Etat de Fribourg
-pour la fonction de forestier ou forestière de triage.
-
-__________
-* La description détaillée des prestations figure dans le cahier des charges du forestier ou de la forestière de triage.
-
-4
+2020_114

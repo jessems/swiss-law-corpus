@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/18483/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.11
 Reglement über den Wald und den Schutz vor
 Naturereignissen (WSR)
-vom 11.12.2001 (Fassung in Kraft getreten am 01.04.2019)
+vom 11.12.2001 (Fassung in Kraft getreten am 01.10.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor
@@ -25,12 +25,49 @@ beschliesst:
 Allgemeine Bestimmungen
 
 1.1
+
+…
+
 1.1.1
+
+…
+
+Art. 1
+
+…
+
+1.1a Behörden
+1.1a.1 Konsultativkommission für den Wald (Art. 6a WSG)
+Art. 1a
+Zusammensetzung
+1
+Die Konsultativkommission für den Wald (die Kommission) besteht aus einer Präsidentin oder einem Präsidenten sowie 15 Mitgliedern, die folgende
+Kreise vertreten: den Verband der Waldeigentümer (WaldFreiburg), das Freiburger Forstpersonal (FFP), die Forstbetriebe, die Westschweizer Vereinigung der Forstunternehmer (AREF), den Klub für Holz- und Waldwirtschaft
+des Grossen Rates, Lignum Fribourg, den Freiburger Gemeindeverband
+(FGV), den Freiburgischen Alpwirtschaftlichen Verein (FAV), den Freiburgischen Bauernverband (FBV), den Freiburger Jagdverband (FJV), die
+Stromproduzenten, Pro Natura, World Wide Found for Nature (WWF Freiburg), den Freiburgischen Verband für Sport (FVS) und den Freiburger Tourismusverband (FTV).
+1
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
+Art. 1b
+Arbeitsweise
+1
+Die Kommission tagt mindestens einmal pro Jahr oder sooft es die Präsidentin oder der Präsident für notwendig erachtet. Ferner können mindestens vier
+Mitglieder die Einberufung verlangen.
+2
+Um besondere Probleme zu behandeln, kann die Kommission Dritte beiziehen oder unter ihren Mitgliedern eine Arbeitsgruppe einsetzen.
+3
+Das Amt für Wald und Natur (das Amt) führt das Sekretariat.
+1.1b
+1.1b.1
 
 Forstorganisation
 Forstkreise
 
-Art. 1
+Art. 1c
 Festlegung der Forstkreise (Art. 9 WSG)
 1
 Der Kanton wird in vier Forstkreise eingeteilt. Der Umfang der Forstkreise
@@ -38,147 +75,175 @@ wird von der Direktion der Institutionen und der Land- und Forstwirtschaft
 (die Direktion) festgelegt.
 1.1.2
 
-Revierkörperschaften (Art. 10 und 11 WSG)
+Betriebseinheit (Art. 11 WSG)
 
 Art. 2
-Gemeinsame Bestimmungen – Betriebseinheiten
+Definition
 1
 Eine rationelle Betriebseinheit umfasst mindestens 800 Hektaren Wald und
 verfügt über eine zweckmässige Forstequipe. Die Direktion kann Ausnahmen
 bewilligen.
 Art. 3
-Gemeinsame Bestimmungen – Rechtsform der Körperschaft
+Rechtsform
 1
-Die Revierkörperschaft wird als öffentlich-rechtliche Körperschaft errichtet,
-die über die Rechtspersönlichkeit verfügt.
-
-1
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
+Die Betriebseinheit wird als öffentlich-rechtliche Körperschaft errichtet, die
+über die Rechtspersönlichkeit verfügt. Ihre Gründung und ihre Arbeitsweise
+werden in den Artikeln 5–13 geregelt. Wenn wichtige Gründe dies rechtfertigen und im Einverständnis mit der Direktion kann sie die Form eines privatrechtlichen Vereins annehmen.
+2
 Umfasst die Betriebseinheit nur zwei Eigentümerinnen oder Eigentümer öffentlicher Wälder, so kann die Direktion ihnen gestatten, eine Vereinbarung
 zu schliessen. Dies ist auch in anderen Ausnahmefällen möglich.
 3
 Umfasst die Betriebseinheit nur eine Gemeinde, so bedarf sie nicht der
 Rechtsform einer öffentlich-rechtlichen Körperschaft.
+
 2
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
 
 Art. 4
-
-Gemeinsame Bestimmungen – Ausarbeitung und Genehmigung
-des Vorentwurfs
+Ausarbeitung und Genehmigung des Vorentwurfs
 1
-Die Eigentümerinnen und Eigentümer lassen mit der Zustimmung des
-Amtes für Wald und Natur (das Amt) einen Vorentwurf ausarbeiten.
+Bei der Errichtung einer Betriebseinheit oder für den Fall, dass sich bestehende Betriebseinheiten zusammenschliessen wollen, arbeiten die Eigentümerinnen und Eigentümer mit der Zustimmung des Amts einen Vorentwurf
+aus.
 2
 Der Vorentwurf enthält einen Vorschlag zum Umfang und gegebenenfalls
-einen Statutenentwurf oder einen Vereinbarungsentwurf; darin wird ausserdem die Funktionsweise der Revierkörperschaft, die Frage der Einstellung
-und des Dienstverhältnisses eines Revierförsters und der Forstequipe, die
-Aufteilung von Ertrag und Aufwand sowie die Art der Mitwirkung der
-Eigentümerinnen und Eigentümer von Privatwäldern geregelt.
+einen Statutenentwurf oder einen Vereinbarungsentwurf; darin werden ausserdem die Funktionsweise der Betriebseinheit, die Frage der Anstellung und
+des Dienstverhältnisses einer Revierförsterin oder eines Revierförsters und
+der Forstequipe, die Aufteilung von Ertrag und Aufwand sowie die spezifischen Rechte und Pflichten der Eigentümerinnen und Eigentümer von Privatwäldern und der Genossenschaften geregelt.
 3
-Der Vorentwurf wird dem Amt zur Genehmigung vorgelegt. Bei Unstimmigkeiten entscheidet die Direktion.
+Der Vorentwurf muss dem Amt zur Genehmigung vorgelegt werden. Bei
+Unstimmigkeiten, insbesondere zur Festlegung des Umfangs der Betriebseinheit, entscheidet die Direktion.
+4
+Der Zusammenschluss von Betriebseinheiten kann vom zuständigen Organ
+jeder Betriebseinheit beschlossen werden, wenn er keinen zusätzlichen finanziellen Aufwand für die Mitglieder nach sich zieht. Im gegenteiligen Fall und
+wenn das betroffene Mitglied eine Gemeinde ist, muss der Zusammenschluss
+von seiner Legislative genehmigt werden.
 Art. 5
-Öffentlich-rechtliche Körperschaft – Gründung der Körperschaft
+Gründung
 1
 Sobald der Vorentwurf genehmigt wurde, berufen die Eigentümerinnen und
 Eigentümer, die sich für eine öffentlich-rechtliche Körperschaft entschieden
 haben, eine konstituierende Versammlung ein.
 2
 Die Versammlung:
-a) beschliesst die Gründung der Körperschaft;
-b) verabschiedet die Statuten der Körperschaft;
-c) ernennt eine Präsidentin oder einen Präsidenten, die übrigen Vorstandsmitglieder, die Rechnungsprüferinnen oder -prüfer und deren Stellvertreterinnen oder Stellvertreter.
+a) beschliesst die Gründung der Betriebseinheit;
+b) verabschiedet die Statuten der Betriebseinheit;
+c) ernennt eine Präsidentin oder einen Präsidenten, die übrigen Vorstandsmitglieder und die Revisionsstelle.
 3
 Über die Punkte nach Absatz 2 Bst. a und b wird mit der Mehrheit der
 Eigentümerinnen und Eigentümer und der genutzten Fläche entschieden.
 Art. 6
-Öffentlich-rechtliche Körperschaft – Statuten der Körperschaft
+Statuten
 1
 Die Statuten müssen regeln:
-a) Zweck und Sitz der Körperschaft;
+a) Zweck und Sitz der Betriebseinheit;
 b) die Amtsdauer der Vorstandsmitglieder;
 c) die Unvereinbarkeiten;
-d) die Art der Vertretung der Körperschaft;
-2
+3
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
+d)
 e)
 f)
 g)
 
+die Art der Vertretung der Betriebseinheit;
 die Voraussetzungen für eine Statutenrevision und die Auflösung der
-Körperschaft;
-die Art der Mitwirkung der Eigentümerinnen und Eigentümer von Privatwäldern;
-die Einberufung der Generalversammlung und das Stimmrecht der Mitglieder der Körperschaft.
+Betriebseinheit;
+die spezifischen Rechte und Pflichten der Eigentümerinnen und Eigentümer von Privatwäldern und Genossenschaften;
+die Einberufung der Generalversammlung und das Stimmrecht der Mitglieder der Betriebseinheit.
 
 Art. 7
-Öffentlich-rechtliche Körperschaft – Genehmigung der Statuten
+Genehmigung der Statuten
 1
 Die Statuten und Statutenänderungen sind dem Staatsrat zur Genehmigung
 vorzulegen.
 2
-Mit der Genehmigung erhält die Körperschaft die öffentlich-rechtliche Persönlichkeit.
+Mit der Genehmigung erhält die Betriebseinheit die öffentlich-rechtliche
+Persönlichkeit.
 Art. 8
-Öffentlich-rechtliche Körperschaft – Organe der Körperschaft
+Organe
 1
-Die Körperschaft umfasst folgende Organe:
+Die Betriebseinheit umfasst folgende Organe:
 a) die Generalversammlung;
 b) den Vorstand;
 c) die Revisionsstelle.
 Art. 9
-Öffentlich-rechtliche Körperschaft – Generalversammlung
+Generalversammlung
 1
-Die Generalversammlung besteht aus den Vertreterinnen und Vertretern aller Eigentümerinnen und Eigentümer von Wald, der zur Körperschaft gehört.
-Sie ist die oberste Gewalt der Revierkörperschaft.
+Die Generalversammlung besteht aus den Vertreterinnen und Vertretern aller Eigentümerinnen und Eigentümer von Wald, der zur Betriebseinheit gehört. Sie ist die oberste Gewalt der Betriebseinheit.
 2
 Sie hat folgende Aufgaben:
 a) Verabschieden von Statutenänderungen;
 b) Wahl der Präsidentin oder des Präsidenten, der übrigen Vorstandsmitglieder und der Revisionsstelle;
-c) Beschluss über die Auflösung der Körperschaft unter Vorbehalt der Genehmigung gemäss Artikel 12.
-3
-Sofern das Gesetz oder die Statuten nichts anderes bestimmen, entscheidet
-und wählt die Generalversammlung mit dem absoluten Mehr der Mitglieder
-der Körperschaft. Statutenänderungen und die Auflösung der Körperschaft
-setzen jedoch die Zustimmung der Mehrheit der Eigentümerinnen und Eigentümer und der genutzten Flächen voraus.
-Art. 10
-Öffentlich-rechtliche Körperschaft – Vorstand
-1
-Der Vorstand besteht je nach Grösse der Körperschaft aus mindestens drei,
-höchstens aber neun Mitgliedern.
-3
+b1) Beschluss über den Kauf von Grundstücken, wenn keine Mitgliedgemeinde der Betriebseinheit an diesem Kauf interessiert ist;
+b2) Genehmigung des Voranschlags und der Rechnung der Betriebseinheit;
+c) Beschluss über die Auflösung der Betriebseinheit unter Vorbehalt der
+Genehmigung gemäss Artikel 12.
+2a
+Sie wird gemäss den Statuten oder, falls nötig, von der Forstkreisleiterin
+oder dem Forstkreisleiter einberufen.
+
+4
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
-Er übernimmt die Aufgaben, die keinem anderen Organ zugewiesen werden.
-2
+Sofern das Gesetz oder die Statuten nichts anderes bestimmen, entscheidet
+und wählt die Generalversammlung mit dem absoluten Mehr der Mitglieder
+der Betriebseinheit. Statutenänderungen und die Auflösung der Betriebseinheit setzen jedoch die Zustimmung der Mehrheit der Eigentümerinnen und
+Eigentümer und der genutzten Flächen voraus.
+3
 
+Art. 10
+Vorstand
+1
+Der Vorstand besteht je nach Grösse der Betriebseinheit aus mindestens
+drei, höchstens aber neun Mitgliedern. Ist die Forstkreisleiterin oder der
+Forstkreisleiter nicht Mitglied des Vorstands, so wird sie oder er eingeladen,
+mit beratender Stimme an den Vorstandssitzungen teilzunehmen.
+2
+Er übernimmt die Aufgaben, die keinem anderen Organ zugewiesen werden.
 Art. 11
-Öffentlich-rechtliche Körperschaft – Revisionsstelle
+Revisionsstelle
 1
-Die Artikel 98 Abs. 2 und 3, 98a–98d, 98e Abs. 1–3 und 98f Abs. 1 des Ge setzes vom 25. September 1980 über die Gemeinden sowie die Artikel 60a,
-60b und 60c Abs. 1, 2 und 4 des Ausführungsreglements vom 28. Dezember
-1981 zum Gesetz über die Gemeinden sind sinngemäss auf die Revisionsstelle anwendbar. Das Amt für Gemeinden übt jedoch keine der Befugnisse aus,
-die ihm durch diese Bestimmungen übertragen werden.
+Die Betriebseinheit muss ihre Jahresrechnung einer Revisionsstelle unterbreiten.
+2
+Als Revisionsstelle kann nur eine zugelassene Revisorin oder ein zugelassener Revisor im Sinne des Bundesgesetzes über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren bezeichnet werden.
+3
+Kommt eine Betriebseinheit ihren Pflichten nicht nach, so ergreift das Amt
+die notwendigen Massnahmen, damit die Jahresrechnung auf deren Kosten
+von einer zugelassenen Revisorin oder einem zugelassenen Revisor revidiert
+wird.
+Art. 11a Finanzen
+1
+Die Betriebseinheit untersteht der Pflicht zur Buchführung und Rechnungslegung nach den Artikeln 957–960e des Obligationenrechts.
+2
+Das Amt kann eine Weisung zur Buchführung und Rechnungslegung erlassen.
 Art. 12
-Öffentlich-rechtliche Körperschaft – Auflösung der Körperschaft
+Auflösung
 1
-Die Körperschaft kann erst mit der Genehmigung des Staatsrates aufgelöst
+Die Betriebseinheit kann erst mit der Genehmigung des Staatsrats aufgelöst
 werden.
 2
 Die Direktion beschliesst über die zu ergreifenden Massnahmen, namentlich
 über die Bezahlung der Spesen und die Verwendung möglicher Aktiven.
 Art. 13
-Öffentlich-rechtliche Körperschaft – Subsidiäres Recht
+Subsidiäres Recht
 1
 Mangels einer Gesetzes- oder statutarischen Vorschrift gelten die Bestimmungen des Zivilgesetzbuchs über die Vereine sinngemäss.
+5
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Art. 14
 Vereinbarung
 1
@@ -187,26 +252,23 @@ diese der Schriftform.
 Art. 15
 Aufteilung der Kosten
 1
-Zur Aufteilung der Kosten, die durch die Anstellung einer Revierförsterin
-oder eines Revierförsters anfallen, wird eine Vereinbarung zwischen der Direktion und der Revierkörperschaft geschlossen.
+Zur Aufteilung der Kosten aufgrund der hoheitlichen Aufgaben, die der Revierförsterin oder dem Revierförster übertragen werden, wird eine Vereinbarung zwischen der Direktion und der Betriebseinheit geschlossen.
 2
 Aufgaben, für die der Staat zuständig ist, sowie die einschlägige Pauschale
-werden in Anhang 2 geregelt.
+werden in Anhang 1 geregelt.
 Art. 16
 Revierförsterin oder -förster
 1
-Zur Ernennung der Revierförsterin oder des Revierförsters gibt das Amt seine Stellungnahme ab.
+Die Revierförsterin oder der Revierförster muss über ein HF-Diplom oder
+eine gleichwertige oder höhere Ausbildung verfügen.
 2
-Bei schwer wiegendem Verschulden bei der Wahrnehmung der Aufgaben
-des Staates kann die Direktion die Försterin oder den Förster vom Amt der
-Revierförsterin oder des Revierförsters entheben.
-
-4
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
+Zur Anstellung einer Revierförsterin oder eines Revierförsters, die oder der
+für die Aufgaben des Staates zuständig ist, durch eine Betriebseinheit, gibt
+das Amt seine Stellungnahme ab.
+3
+Bei schwerwiegendem Verschulden bei der Wahrnehmung der Aufgaben
+des Staates kann die Direktion der Försterin oder dem Förster ihre oder seine
+hoheitlichen Aufgaben entziehen.
 1.2
 
 Verschiedene Bestimmungen
@@ -216,7 +278,8 @@ Art. 17
 Forstliche Bodenverbesserungen und forstwirtschaftliche Arbeiten (Art. 13 WSG)
 1
 Als Bauwerke zur forstlichen Bodenverbesserung gelten insbesondere:
-a) forstliche Infrastrukturanlagen;
+a) forstliche Infrastrukturanlagen, mit Ausnahme von Gebäuden;
+a1) Objekte geringerer Grösse in Zusammenhang mit den Waldfunktionen;
 b) Entwässerungen und Massnahmen zur Verbesserung der Entwässerung
 zur Sanierung unstabilen Geländes;
 c) Erdrutschverbauungen;
@@ -227,46 +290,90 @@ f)
 Wildbachverbauungen gegen Geröllmaterial oder Muren, wenn sie Teil
 eines integrierten Projekts sind;
 g) Waldzusammenlegungen.
+
+6
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Art. 18
 Übertragung von Aufgaben (Art. 14 WSG)
 1
 Aufgaben, die im Zusammenhang mit den Zielsetzungen der Forstgesetzgebung Dritten übertragen werden, sind grundsätzlich in einem Leistungsauftrag zu umschreiben.
+Art. 18a Finanzielle Sicherheiten (Art. 15a WSG)
+1
+Mit den Sicherheiten werden die Massnahmen zur Ersatzvornahme, die
+Massnahmen zum Rodungsersatz sowie alle weiteren durch die Waldgesetzgebung gerechtfertigten Massnahmen finanziert.
+2
+Sie können ausschliesslich zur Wahrnehmung der von der zuständigen Behörde geforderten Pflichten verwendet werden.
+3
+Das Amt legt mit einer Verfügung den Betrag und die Bezugsmodalitäten
+der Sicherheit fest.
 2 Schutz des Waldes vor Eingriffen des Menschen
 2.1
 
 Rodung und Waldfeststellung
 
 Art. 19
-Rodung – Verfahren (Art. 18 Abs. 2 und 6 WSG)
-1
-Das Gesuch wird dreissig Tage lang öffentlich aufgelegt.
-2
-…
-Art. 20
-Rodung – Ersatzabgabe (Art. 19 WSG)
-1
-Die zuständige Behörde macht die Rodungsbewilligung gegebenenfalls von
-einer Ersatzabgabe abhängig. Diese Bedingung ist in der Bewilligung aufzuführen.
-2
-Die Ersatzabgabe ist gleich dem Unterschied zwischen den effektiven
-Kosten für den Realersatz und den theoretischen Gesamtkosten eines Realersatzes.
 
-5
+Rodung – Verfahren (Art. 18 WSG)
+a) Gemeinsame Bestimmungen
+1
+Bevor es öffentlich aufgelegt wird, muss das Rodungsgesuch der Forstkreisleiterin oder dem Forstkreisleiter für eine vorgängige Stellungnahme unterbreitet werden.
+Das Gesuch wird während dreissig Tagen öffentlich aufgelegt.
+…
+
+1a
+2
+
+Art. 19a
+
+Rodung – Verfahren (Art. 18 WSG)
+b) In Zusammenhang mit einem Plan- oder Baubewilligungsverfahren
+1
+Hängt eine Rodungsbewilligung mit einem Plan- oder Baubewilligungsverfahren zusammen, so sorgt die für das massgebliche Verfahren zuständige
+Behörde für die Koordination.
+2
+Sie müssen gleichzeitig öffentlich aufgelegt werden. Die Auflage wird von
+der Behörde oder dem Organ, die oder das für die Bekanntmachung im Rahmen des massgeblichen Verfahrens zuständig ist, im Amtsblatt bekannt gegeben.
+Die verfügende Behörde nimmt zum Rodungsgesuch Stellung und entscheidet über die Einsprachen, die dagegen eingereicht wurden. Sie teilt ihren Entscheid zu dessen Eröffnung der koordinierenden Behörde mit.
+3
+
+7
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
-Die Ersatzabgabe fliesst in den Reservefonds für den Staatswald. Sie darf
-einzig für die Erhaltung des gesamten Waldes im Kanton eingesetzt werden.
-Über die Ersatzabgaben wird getrennt Buch geführt.
+Die für das massgebliche Verfahren zuständige Behörde sorgt dafür, dass
+die Bewilligungen gleichzeitig eröffnet werden.
 4
-Die Ersatzabgabe ist innerhalb der von der zuständigen Behörde festgesetzten Frist zu bezahlen. Andernfalls kann der Rodungsentscheid ausgesetzt
-oder rückgängig gemacht werden.
-5
-…
-3
 
+Art. 19b
+
+Rodung – Verfahren (Art. 18 WSG)
+c) In Ermangelung eines massgeblichen Verfahrens
+1
+Das Amt veröffentlicht das Gesuch im Amtsblatt.
+2
+Es holt zudem die Stellungnahme der betroffenen Dienststellen und der
+betroffenen Gemeinde ein.
+3
+Die verfügende Behörde entscheidet über das Rodungsgesuch und die Einsprachen.
+Art. 20
+
+…
+
+Art. 20a Rodung – Anmerkung im Grundbuch (Art. 19 WSG)
+1
+Wird eine Rodungsbewilligung für die Rückgewinnung von landwirtschaftlichem Kulturland im Sinne von Artikel 7 Abs. 3 Bst. a des Bundesgesetzes
+vom 4. Oktober 1991 über den Wald erteilt, so wird die Ersatzpflicht bei Umnutzung im Grundbuch angemerkt, sobald der Rodungsentscheid rechtskräftig ist.
+2
+Die durch die Rodung begünstigte Person informiert das Amt über die Ausführung der Ersatzmassnahme.
+3
+Nachdem die Arbeiten anerkannt wurden, lässt das Amt die Anmerkung
+löschen. Es informiert das für den Wald zuständige Bundesamt über die Ausführung der Massnahme.
 Art. 21
 Rodung – Mehrwertabgabe (Art. 20 WSG)
 1
@@ -279,35 +386,47 @@ Stellungnahme der Kommission für Grundstückerwerb eingeholt hat. Bei einer Rod
 Mehrwertabgabe 50 Rappen pro Kubikmeter nutzbaren Materials.
 3
 Die Mehrwertabgabe wird dem Reservefonds der Staatswälder zugewiesen.
-Sie darf einzig für die Erhaltung des gesamten Waldes im Kanton eingesetzt
-werden. Über die Mehrwertabgaben wird getrennt Buch geführt.
 4
 Die Mehrwertabgabe ist innerhalb der von der zuständigen Behörde festgesetzten Frist zu bezahlen. Gestaffelte Zahlungen im Verhältnis zum Fortschritt des Materialabbaues sind möglich. Erfolgen die Zahlungen nicht fristgerecht, kann der Rodungsentscheid ausgesetzt oder rückgängig gemacht
 werden.
-5
-…
-Art. 22
-Waldfeststellung (Art. 22 WSG) – Verfahren
-1
-Muss festgestellt werden, ob es sich bei einem Grundstück um Wald handelt, so zieht das Amt die Grenzen des Waldes vor Ort und lässt sie auf einem
-Lageplan mit dem Katastergrundstück nachführen.
-2
-Der Waldfeststellungsplan wird 30 Tage lang öffentlich aufgelegt.
-3
-Bei Abgrenzungen von Wald und Bauzone macht das Amt einem patentierten Geometer Mitteilung; dieser führt die Katasterpläne nach. Die Anmerkung nach Artikel 22 Abs. 2 des Gesetzes lautet: «gesetzlich festgestellter
-Waldrand gemäss Entscheid vom...». Für die Kosten der Waldfeststellung
-kommt die Gesuchstellerin oder der Gesuchsteller auf.
-4
-Die Gemeinde sorgt dafür, dass der Ortsplan spätestens bei der nachfolgenden Revision entsprechend angepasst wird.
 
-6
+8
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
+5
 
+…
+
+Art. 22
+Waldfeststellung (Art. 21–22b WSG) – Verfahren
+1
+Im Rahmen der Waldfeststellung zieht das Amt die Grenzen des Waldes
+und lässt sie auf einem Lageplan nachführen. Bei Abgrenzungen von Wald
+und Bauzone werden die Grenzen des Waldes während der öffentlichen Auflage vor Ort markiert.
+2
+Der Plan wird während dreissig Tagen öffentlich aufgelegt. Während der öffentlichen Auflage können die Waldgrenzen digital eingesehen werden.
+3
+Nachdem der Entscheid über die Waldgrenzen in Kraft getreten ist, werden
+die Geodaten, die zur Erstellung des Plans dienten, im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen veröffentlicht.
+4
+Die Gesuchstellerin oder der Gesuchsteller trägt die Kosten der Waldfeststellung, wenn diese auf ihr oder sein Gesuch vorgenommen wird oder die
+Abgrenzung von Wald und Bauzone betrifft. In den anderen Fällen kommt
+der Staat für die Kosten auf.
+5
+Wenn der Entscheid über die Waldgrenzen rechtskräftig ist, sorgt die
+Gemeinde dafür, dass der Ortsplan spätestens bei der nachfolgenden Revision
+entsprechend angepasst wird.
+Art. 22a Waldfeststellung (Art. 21–22b WSG) – Entscheid
+1
+Die Direktion stellt in Form eines Entscheids im Sinne von Artikel 4 und 66
+des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege fest, ob
+ein Grundstück Wald ist. In diesem Entscheid werden die Waldgrenzen in einem Plan festgelegt.
 Art. 23
-Waldfeststellung (Art. 22 WSG) – Vermarkung (Art. 23 WSG)
+
+Waldfeststellung (Art. 21–22b WSG) – Vermarkung (Art. 23
+WSG)
 1
 Wird eine Bauzone parzellisiert, muss der Wald als selbstständiges Grundstück abgegrenzt werden. Die Grenze ist zu versichern.
 2
@@ -315,45 +434,55 @@ Jede Waldeigentümerin und jeder Waldeigentümer kann auf eigene Kosten
 die Vermarkung des Waldes fordern. Artikel 669 ZGB bleibt vorbehalten.
 2.2 Bauten und Anlagen
 Art. 24
-Waldabstand (Art. 26 WSG)
+Waldabstand (Art. 26 WSG) – Grundsätze bei Ausnahmen
 1
 Ausnahmen vom Verbot, im Abstand von weniger als 20 m vom Waldrand
-zu bauen, sind grundsätzlich nur zulässig, wenn ein Wegrecht als Grunddienstbarkeit zu Gunsten der betroffenen Waldgrundstücke und zu Lasten des
-vom Verbot ausgenommenen Grundstücks errichtet wird.
+zu bauen, sind wenn nötig nur zulässig, wenn ein Wegrecht als Grunddienstbarkeit zu Gunsten der betroffenen Waldgrundstücke und zu Lasten des vom
+Verbot ausgenommenen Grundstücks errichtet wird.
+9
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
+Das Amt kann die Ausnahmebewilligung an die Einreichung eines Antrags
+auf Eintragung der Dienstbarkeit im Grundbuch knüpfen.
 2
 Der Begünstigte stellt dem Amt einen Grundbuchauszug zu, in dem die Eintragung dieser Dienstbarkeit bestätigt wird.
 3
 Wird der Orts- oder Detailplan revidiert, so muss der Abstand einer Baute
 vom Wald und insbesondere eine Ausnahme vom Verbot, innerhalb von 20
 Metern vom Waldrand zu bauen, im Plan eingetragen werden.
-2.3
+4
+Die Übernahme der Kosten für den Unterhalt des Waldrands erfolgt grundsätzlich in Form einer Vereinbarung.
+1a
 
-Koordination der Verfahren (Art. 18 Abs. 6 WSG)
+Art. 24a
 
-Art. 25
-Hängt eine Rodungsbewilligung oder die Ausnahme vom Bauverbot innerhalb von 20 Metern vom Waldrand mit einem Plan- oder Bauverfahren zusammen, so sorgt die für das massgebliche Verfahren zuständige Behörde für
-die Koordination.
+Waldabstand (Art. 26 WSG) – Verfahrenskoordination bei Ausnahmen
+1
+Hängt ein Gesuch um Ausnahme vom Bauverbot innerhalb von 20 Metern
+vom Waldrand mit einem Plan- oder Bauverfahren zusammen, so sorgt die
+für das massgebliche Verfahren zuständige Behörde für die Koordination.
 2
-Das Rodungsgesuch oder das Gesuch um eine Ausnahme muss mit dem
-Dossier eingereicht werden, das das massgebliche Verfahren einleitet. Sie
-müssen gleichzeitig öffentlich aufgelegt werden. Die Auflage wird von der
-für die Bekanntmachung im Rahmen des massgeblichen Verfahrens zuständigen Behörde oder Körperschaft im Amtsblatt bekannt gegeben.
+Das Gesuch um eine Ausnahme muss mit dem Dossier eingereicht werden,
+welches das massgebliche Verfahren einleitet. Sie müssen gleichzeitig öffentlich aufgelegt werden. Die Auflage wird von der Behörde oder vom Organ,
+die oder das für die Bekanntmachung im Rahmen des massgeblichen Verfahrens zuständig ist, im Amtsblatt bekannt gegeben.
 3
 Einsprachen sind bei der für die Bekanntmachung zuständigen Behörde
-oder Körperschaft einzureichen, die sie dem Amt mitteilt.
+oder dem zuständigen Organ einzureichen, die oder das sie dem Amt mitteilt.
 4
-Die verfügende Behörde nimmt zum Rodungsgesuch oder zum Gesuch um
-eine Ausnahme Stellung und entscheidet über die Einsprachen. Sie teilt ihren
-Entscheid zu dessen Eröffnung der koordinierenden Behörde mit.
+Die verfügende Behörde nimmt zum Gesuch um eine Ausnahme Stellung
+und entscheidet über die Einsprachen. Sie teilt ihren Entscheid zu dessen Eröffnung der koordinierenden Behörde mit.
 5
 Die koordinierende Behörde stellt sicher, dass die Entscheide keine Widersprüche enthalten, und sorgt dafür, dass die Bewilligungen gleichzeitig eröffnet werden.
-1
+2.3
 
-7
+…
 
-921.11
+Art. 25
 
-Wald und Schutz vor Naturereignissen – R
+…
 
 2.4 Betreten und Befahren des Waldes
 Art. 26
@@ -361,6 +490,13 @@ Zugänglichkeit – Grundsatz (Art. 27 WSG)
 1
 Das Amt ist befugt, Hindernisse zu entfernen, welche die Zugänglichkeit
 des Waldes einschränken.
+
+10
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Art. 27
 Zugänglichkeit – Ausnahmen (Art. 28 WSG)
 1
@@ -395,18 +531,18 @@ Verkehr (Art. 29 WSG) – Sperrung und Signalisation
 1
 Für den Vollzug eines Fahrverbotes sowie die entsprechende Signalisation
 gilt das Verfahren gemäss dem Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr.
+Art. 30
+Verkehr (Art. 29 WSG) – Parkieren
+1
+Die Gemeinden ergreifen Massnahmen, um die Errichtung von Parkplätzen
+am Waldeingang zu ermöglichen.
 
-8
+11
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
-Art. 30
-Verkehr (Art. 29 WSG) – Parkieren
-1
-Die Gemeinden ergreifen Massnahmen, um das Parkieren von Fahrzeugen
-am Waldeingang zu ermöglichen.
 Art. 31
 
 Verkehr (Art. 29 WSG) – Fahrräder, andere Fahrzeuge, Reiter
@@ -422,7 +558,7 @@ Art. 32
 Nachteilige Nutzungen und Anlagen (Art. 31 WSG)
 1
 Der Weidegang von Vieh im Wald ist verboten. Die Bestimmungen über
-bewaldete Weiden bleiben vorbehalten.
+bestockte Weiden bleiben vorbehalten.
 2
 Die an den Wald angrenzenden Weiden sind von der Landwirtin oder vom
 Landwirt einzuzäunen, um den Weidegang im Wald zu verhindern. Es ist
@@ -433,8 +569,16 @@ Amtes voraus. Dieser Vorschrift entgegenstehende Urkunden sind nichtig.
 Art. 33
 Feuer im Wald (Art. 32 WSG)
 1
-Feuer darf nur in einem vernünftigen Abstand zu den Bäumen entfacht werden, um jegliche Schäden zu vermeiden.
+Das Amt ist zuständig für die Einschätzung der Waldbrandgefahr. Es erarbeitet die kantonale Strategie zur Waldbrandverhütung. Es arbeitet mit der
+Kantonalen Gebäudeversicherung und mit dem Amt für Bevölkerungsschutz
+und Militär zusammen.
 2
+Feuer darf nur in einem vernünftigen Abstand zu den Bäumen entfacht werden, um jegliche Schäden zu vermeiden.
+3
+Im Falle eines Feuerverbots im Wald nach Artikel 32 Abs. 1 des Gesetzes
+sind die durch die Presse, das Radio und das Fernsehen auf Anweisung des
+Amts verbreiteten Angaben verbindlich.
+4
 Das in Artikel 32 Abs. 2 des Gesetzes vorgesehene Verbot, im Wald Feuer
 zu entfachen, muss gut sichtbar angezeigt werden.
 Art. 33a Abfallverbrennung im Freien
@@ -445,8 +589,7 @@ Das Amt kann das Verbrennen von Schlagabraum ausserhalb von Anlagen
 bewilligen, sofern keine übermässigen Immissionen zu erwarten sind und
 a) der Schlagabraum von Parasiten oder Krankheiten befallen ist, die den
 Wald bedrohen, oder
-
-9
+12
 
 921.11
 
@@ -464,13 +607,16 @@ gewährleistet ist.
 Art. 34
 Naturereignisse und erste Sofortmassnahmen (Art. 36 WSG)
 1
-Als Naturereignisse im Sinne des Bundesgesetzes über den Wald gelten Lawinen, Ereignisse im Zusammenhang mit Wasserläufen und Wildbächen
-(insbesondere Überschwemmungen, Hochwasser und Muren) und Erdbewegungen (Erdrutsche, Schlammlawinen, Erosion, Steinschlag, Felssturz, Steinlawinen), die grosse Schäden anrichten.
+Naturereignisse im Sinne des Bundesgesetzes über den Wald beziehen sich
+auf Lawinen und Erdbewegungen (Erdrutsche, Schlammlawinen, Erosion,
+Steinschläge, Blockschläge, Felsstürze, Felseinstürze).
 2
-Die ersten Sofortmassnahmen umfassen die Massnahmen zur Errichtung eines Warn- und Einsatzdienstes, um ein Ereignis oder noch grössere Schäden
-zu vermeiden.
+Der forstliche Bachverbau ist eine Massnahme zur Verhütung von Naturereignissen gemäss dem Bundesgesetz über den Wald.
+3
+Die ersten Sofortmassnahmen umfassen die Massnahmen zur Errichtung eines Warn- und Einsatzdienstes, um ein Naturereignis oder noch grössere
+Schäden zu vermeiden.
 Art. 35
-Grundsätze (Art. 36 WSG)
+Grundsätze (Art. 36 Abs. 2 WSG)
 1
 In absoluten Notfällen sind zur Erteilung eines finanziellen Vorschusses für
 die ersten Sofortmassnahmen befugt:
@@ -483,13 +629,12 @@ wieder ein.
 Art. 36
 Aufgaben der Gemeinden (Art. 38 WSG)
 1
-Aktive Massnahmen, um Menschen und erhebliche Sachwerte in bebauten
-Gebieten zu schützen, werden grundsätzlich von den Gemeinden, gegebenenfalls von Dritten, ergriffen und finanziert.
+…
 2
 Die Gemeinden können Dritte mit der Ausführung bestimmter Massnahmen
 beauftragen.
 
-10
+13
 
 921.11
 
@@ -531,9 +676,9 @@ c) Anzuwendende Bewirtschaftungsmethoden;
 d) Verantwortung für die Pflege;
 e) Finanzierung des Reservats.
 3
-Falls nötig werden Reservate in das Grundbuch eingetragen.
+Falls nötig werden Reservate als Anmerkung in das Grundbuch eingetragen.
 
-11
+14
 
 921.11
 
@@ -565,7 +710,7 @@ Art. 43
 
 Fällen von Bäumen im Wald (Art. 43 WSG) – Verfahren für öffentliche Wälder
 1
-Die Bewirtschaftungseinheit, der die Befugnis zum Erteilen von Schlagbewilligungen übertragen worden ist, muss in Übereinstimmung mit der Kreisforstingenieurin oder dem Kreisforstingenieur einen Jahresschlagplan aufstellen.
+Die Betriebseinheit, der die Befugnis zum Erteilen von Schlagbewilligungen übertragen worden ist, muss in Übereinstimmung mit der Forstkreisleiterin oder dem Forstkreisleiter einen Jahresschlagplan aufstellen.
 Art. 44
 
 Kataster für Saatgutbestände und genetische Reserven (Art. 44
@@ -580,7 +725,7 @@ Bei einer Veräusserung oder Teilung gelten die aneinander angrenzenden
 Waldgrundstücke, die derselben Eigentümerin oder demselben Eigentümer
 gehören, als ein einziges Grundstück.
 
-12
+15
 
 921.11
 
@@ -598,55 +743,52 @@ Vereinigungen, die von der Wohlfahrtsfunktion des Waldes betroffen sind
 Waldeigentümer und Forstunternehmer sowie Naturschutzverbände vertreten,
 sind gehalten, Auskunft zu erteilen und bei Untersuchungen zu antworten.
 Art. 47
-Regionaler Waldentwicklungsplan – Inhalt (Art. 48 WSG)
+Waldrichtplanung – Inhalt (Art. 48 WSG)
 1
-Der regionale Waldentwicklungsplan enthält namentlich folgende Themen
-und Unterlagen:
+Die Waldrichtplanung enthält namentlich folgende Themen und Unterlagen:
 a) Planungsgrundlagen für die betreffende Region oder ihre Fundstellen;
 b) Massnahmenblätter;
 c) Koordinationsblätter.
 2
-Der Staatsrat gibt im regionalen Waldentwicklungsplan an, welche Unterlagen für die Behörden verbindlich sind.
+Der Staatsrat gibt in der Waldrichtplanung an, welche Unterlagen für die
+Behörden verbindlich sind.
 Art. 48
-Regionaler Waldentwicklungsplan – Erstellung (Art. 49 WSG)
+Waldrichtplanung – Erstellung (Art. 49 WSG)
 1
 Das Amt führt eine öffentliche Informationsveranstaltung durch, um die
-Betroffenen über das Ziel, den Inhalt und die Tragweite des regionalen Waldentwicklungsplans in Kenntnis zu setzen.
+Betroffenen über das Ziel, den Inhalt und die Tragweite der Waldrichtplanung in Kenntnis zu setzen.
 2
-Es setzt eine Arbeitsgruppe ein, welche die Ausarbeitung des regionalen
-Waldentwicklungsplans betreut. Die betroffenen Kreise (Waldeigentümer,
-Bewirtschafter, Landwirtschaftskreise, Gemeinden, Vereinigungen) müssen
-in der Arbeitsgruppe angemessen vertreten sein.
+Es setzt eine Arbeitsgruppe ein, welche die Ausarbeitung der Waldrichtplanung betreut. Die betroffenen Kreise (Waldeigentümer, Bewirtschafter,
+Landwirtschaftskreise, Gemeinden, Vereinigungen) müssen in der Arbeitsgruppe angemessen vertreten sein.
 3
 Das Amt erstellt eine Liste der Vereinigungen von kantonaler Wichtigkeit,
-die bei der Ausarbeitung des regionalen Waldentwicklungsplans mit einzubeziehen sind.
+die bei der Ausarbeitung der Waldrichtplanung mit einzubeziehen sind.
 Art. 49
-
-Regionaler Waldentwicklungsplan – Genehmigungsverfahren
-(Art. 50 WSG)
+Waldrichtplanung – Genehmigungsverfahren (Art. 50 WSG)
 1
-Das Amt bestimmt die Gemeinden, bei denen der Plan eingesehen werden
-kann.
+Das Amt bestimmt die Orte, an denen die Dokumente der Waldrichtplanung
+eingesehen werden können.
 Art. 50
 Betriebsplan – Inhalt (Art. 53 WSG)
 1
 Der Betriebsplan enthält die Themen und Unterlagen, die in einer Weisung
-des Amtes bestimmt werden.
-
-13
+des Amts bestimmt werden.
+Art. 51
+Betriebsplan – Übernahme der Erstellungskosten (Art. 55 WSG)
+1
+Das Amt stellt die Bestandeskarte zur Verfügung; die Erstellungskosten des
+Betriebsplans und dessen Nachführung gehen zu Lasten der Waldeigentümerinnen und -eigentümer.
+16
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
-Art. 51
-Betriebsplan – Übernahme der Erstellungskosten (Art. 55 WSG)
-1
-Das Amt stellt die Bestandeskarte zur Verfügung; die übrigen Erstellungskosten des Betriebsplans und dessen Nachführung gehen zu Lasten der Waldeigentümerinnen und –eigentümer.
+Ist der Wald gemäss Waldrichtplanung von überwiegendem öffentlichem
+Interesse, so leistet das Amt einen finanziellen Beitrag an die Erstellung des
+Betriebsplans. Dieser Beitrag kann im Maximum die Hälfte der anrechenbaren Ausgaben betragen.
 2
-Ist der Wald gemäss regionalem Waldentwicklungsplan von überwiegendem öffentlichem Interesse, so kann das Amt einen finanziellen Beitrag an
-die Erstellung des Betriebsplans leisten. Dieser Beitrag kann im Maximum
-die Hälfte der anrechenbaren Ausgaben betragen.
+
 Art. 52
 Betriebsplan – Informations- und Lenkungskonzept
 1
@@ -659,7 +801,16 @@ Verhütung und Behebung von Waldschäden
 Art. 53
 Krankheits- und Schädlingsbekämpfung (Art. 58 WSG)
 1
-Für die Schädlings- und Krankheitsbekämpfung gelten die einschlägige Gesetzgebung und die Weisungen des Amtes.
+Für die Schädlings- und Krankheitsbekämpfung gelten die einschlägige Gesetzgebung und die Weisungen des Amts. Dieses kann namentlich den Eigentümerinnen und Eigentümern anordnen, sehr kurzfristig die notwendigen
+Massnahmen zu ergreifen, andernfalls kann die Ausführung von Amtes wegen auf ihre Kosten angeordnet werden.
+2
+Den biotischen Gefahren im Sinne des Bundesgesetzes über den Wald soll
+namentlich durch die Verjüngung des Waldes und den Unterhalt der Jungbestände zur Stärkung der Resilienz des Waldes vorgebeugt werden.
+Art. 53a Klimawandel (Art. 58a WSG)
+1
+Das Amt erarbeitet eine Strategie zur Anpassung des Waldes an den Klimawandel. Es berät Eigentümerinnen und Eigentümer und Bewirtschafterinnen
+und Bewirtschafter zu den waldwirtschaftlichen Massnahmen, mit denen die
+Resilienz des Waldes gestärkt werden kann.
 Art. 54
 Verhütung von Wildschäden (Art. 60 WSG)
 1
@@ -671,34 +822,32 @@ anzusehen ist und welche Massnahmen konkret zu ergreifen sind.
 3
 Die Konsultativkommission für die Jagd und das Wild kann für Vorschläge
 beigezogen werden.
-5 Berufsbildung, Beratung und Information
-Art. 55
-Kurse für ungelernte Waldarbeiter (Art. 61 WSG)
-1
-Das Amt organisiert in Zusammenarbeit mit dem Landwirtschaftlichen Institut des Kantons Freiburg (das Institut) und den Berufsverbänden und -organisationen Grund- und Weiterbildungskurse für ungelernte Waldarbeiterinnen
-und Waldarbeiter, Landwirtinnen und Landwirte und interessierte Waldeigentümerinnen und -eigentümer. Es nutzt dabei soweit wie möglich die Infrastrukturen des Instituts.
 
-14
+17
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
-Für Personen, die in der Holzgewinnung oder mit der Motorsäge für Dritte
-oder öffentliche Körperschaften arbeiten, sind die Grundkurse obligatorisch.
-Das Amt regelt die Durchführung mit der Lehraufsichtskommission für
-Forstwartinnen und -warte.
-3
-Die Teilnehmerinnen und Teilnehmer kommen zur Hälfte für die Kurskosten auf.
-4
-Zum Nachweis, dass der Kurs absolviert wurde, stellt das Amt ein Attest
-aus.
+5 Berufsbildung, Beratung und Information
+Art. 55
+Berufsbildung (Art. 61 WSG)
+1
+Für die Durchführung der Kurse arbeitet das Amt mit dem Landwirtschaftlichen Institut des Kantons Freiburg und den Berufsverbänden und -organisationen zusammen. Es nutzt dabei soweit wie möglich die Infrastrukturen des
+Instituts.
 2
-
+Die Kurse zur Sensibilisierung über die Gefahren von forstlichen Arbeiten
+sind obligatorisch für Personen, die in der Holzgewinnung oder mit der
+Motorsäge für Dritte oder öffentliche Körperschaften arbeiten. Das Amt regelt die Durchführung mit der Lehraufsichtskommission der Forstberufe.
+3
+Die Teilnehmerinnen und Teilnehmer kommen grundsätzlich zur Hälfte für
+die Kurskosten auf.
+4
+…
 Art. 56
 Lehraufsichtskommission (Art. 61 WSG)
 1
-Zusätzlich zu den Aufgaben, die ihr in der Gesetzgebung über die Berufsbildung zugewiesen werden, behandelt die Lehraufsichtskommission für Forstwartinnen und -warte Fragen der Forstausbildung.
+Zusätzlich zu den Aufgaben, die ihr in der Gesetzgebung über die Berufsbildung zugewiesen werden, behandelt die Lehraufsichtskommission der Forstberufe Fragen der Forstausbildung.
 Art. 57
 Beratung und Information (Art. 62 WSG)
 1
@@ -710,29 +859,26 @@ Förderungsmassnahmen
 Förderung der Wald- und Holzwirtschaft
 
 Art. 58
-
 Waldwirtschaft (Art. 63 WSG)
-
+1
 Die Existenz eines Forstbetriebs gilt als bedroht, wenn seine Strukturen seinem Auftrag nicht mehr gewachsen sind.
 2
 Das Amt berät Waldeigentümerinnen und -eigentümer in der Vorbereitungsphase zum Übergang zu einer Form der gemeinsamen Waldbewirtschaftung.
-1
-
 Art. 59
 Verwendung von Holz (Art. 63 WSG)
 1
 Bei Bauvorhaben, bei denen der Staat Bauherr oder finanziell beteiligt ist,
 muss jeweils eine zweckmässige Verwendung von Holz als Baustoff oder
 Energiequelle berücksichtigt werden.
-2
-Der Staat sorgt für die Einführung von speziellen Holzkursen in Lehrgängen
-der entsprechenden Berufsbildung, für die er verantwortlich ist.
-
-15
+18
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
+
+Der Staat sorgt für die Einführung von speziellen Holzkursen in Lehrgängen
+der entsprechenden Berufsbildung, für die er verantwortlich ist.
+2
 
 Art. 60
 Holzförderung (Art. 63 Abs. 4 WSG)
@@ -752,8 +898,8 @@ Beschluss fest.
 Art. 61
 Berufsübergreifende Vereinigung (Art. 63 Abs. 4 WSG)
 1
-Der Staat fördert die Schaffung einer berufsübergreifenden Vereinigung im
-Wald- und Holzbereich durch beratende Massnahmen.
+Das Amt unterstützt und fördert die Schaffung einer berufsübergreifenden
+Vereinigung im Wald- und Holzbereich durch beratende Massnahmen.
 6.2
 
 Förderungsmassnahmen und Finanzierung
@@ -769,29 +915,30 @@ Die Arbeiten und Massnahmen müssen die Vorschriften zur Arbeitssicherheit erfü
 Art. 64
 Beiträge – Befugnis und Verfahren (Art. 66 WSG)
 1
-Die Direktion ist für die Erteilung der Beiträge zuständig. Sie kann dem
-Amt die Befugnis übertragen, Beiträge bis zu 20'000 Franken zu sprechen.
+Die Direktion ist für die Gewährung der Beiträge zuständig. Sie kann dem
+Amt die Befugnis übertragen, Beiträge von weniger als 100'000 Franken zu
+sprechen.
 2
-In Notfällen kann das Amt einen Betrag von maximal 100'000 Franken für
+In Notfällen kann das Amt einen Betrag von maximal 200'000 Franken für
 den Umfang der Arbeiten pro Fall oder Massnahme vorschiessen, wenn der
-vorhersehbare Nettobetrag zu Lasten des Kantons 20'000 Franken nicht übersteigt.
-3
-Das Amt erlässt Weisungen zum Beitragsverfahren, zu den Pauschalbeträgen für die verschiedenen Massnahmen sowie zum Controllingverfahren. Die
-Weisungen sind vor ihrer Genehmigung der Finanzdirektion zur Stellungnahme zu unterbreiten; anschliessend werden sie durch die Direktion genehmigt.
+vorhersehbare Nettobetrag zu Lasten des Kantons weniger als 100'000 Franken beträgt.
 
-16
+19
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
-Die Auszahlung von Beiträgen an verschiedene Eigentümer ist wenn möglich zu gruppieren.
+Das Amt erlässt Weisungen zum Beitragsverfahren, zu den Pauschalbeträgen für die verschiedenen Massnahmen sowie zum Controllingverfahren. Die
+Weisungen sind vor ihrer Genehmigung der Finanzdirektion zur Stellungnahme zu unterbreiten; anschliessend werden sie durch die Direktion genehmigt.
 4
+Die Auszahlung von Beiträgen an verschiedene Eigentümer ist wenn möglich zu gruppieren.
+3
 
 Art. 65
 Beiträge – Arten und Kriterien (Art. 66 Abs. 1 WSG)
 1
-Die Beitragsarten sowie die Berechnung und die Kriterien der Beiträge werden in einem besonderen Beschluss festgelegt.
+Die Beitragsarten sowie die Berechnung und die Kriterien der Beiträge werden in einer Spezialverordnung festgelegt.
 2
 Die Investitionskredite werden in einem besonderen Beschluss geregelt.
 7 Staatswald
@@ -812,27 +959,89 @@ Gesetz festgelegten Zwecken bewilligen. Die Finanzverwaltung bewirtschaftet den 
 Art. 68
 Übertretungen (Art. 77 WSG)
 1
-Die strafbaren Handlungen nach den Artikeln 32 und 33 Abs. 1 dieses Reglements sind Übertretungen im Sinne von Artikel 77 Abs. 1 Bst. b des Gesetzes.
+Zuwiderhandlungen gegen Artikel 32 dieses Reglements sind Übertretungen
+im Sinne von Artikel 77 Abs. 1 Bst. b des Gesetzes.
+Art. 68a Ordnungsbussen (Art. 77a WSG)
+1
+Zuwiderhandlungen gegen die Artikel 30, 32 Abs. 1, 33 Abs. 1 und 44 Abs.
+2 des Gesetzes sowie Artikel 33 Abs. 2 dieses Reglements werden mit einer
+Ordnungsbusse im Sinne von Artikel 77a des Gesetzes bestraft.
+Art. 68b Pauschalbetrag der Ordnungsbussen
+1
+Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
+20
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+Nr.
+
+Zuwiderhandlung
+
+Pauschalbetrag
+
+FR 601 Verkehr – Fahrräder, andere Fahrzeuge, Reiter abseits der
+Fahrwege und gekennzeichneten Strecken (Art. 30 WSG /
+Art. 77a WSG)
+
+Fr. 100
+
+FR 602 Feuer im Wald – Verletzung des Verbots (Art. 32 Abs. 1
+WSG / Art. 77a WSG)
+
+Fr. 300
+
+FR 603 Feuer im Wald – Vernünftiger Abstand (Art. 33 Abs. 2
+WSR / Art. 77a WSG)
+
+Fr. 100
+
+FR 604 Sauberkeit des Waldes (Art. 33 Abs. 1 WSG / Art. 77a
+WSG)
+
+Fr. 300
+
+FR 605 Illegale Gewinnung von forstlichem Gut (Art. 44 Abs. 2
+WSG / Art. 77a WSG)
+
+Fr. 300
+
+Art. 68c Vom Bundesrecht vorgesehene Ordnungsbussen
+1
+Die Bestimmungen der Bundesgesetzgebung über die Ordnungsbussen bleiben vorbehalten.
 Art. 69
 Anzeigen (Art. 79 WSG)
 1
-Neben den Beamtinnen und Beamten der Kantonspolizei müssen auch die
-Forstkreisingenieurinnen und ingenieure, die Revierförsterinnen und -förster
-sowie die Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher Personen anzeigen, die gegen die Waldgesetzgebung verstossen.
+Neben den in Artikel 79 des Gesetzes bezeichneten Personen ist das vereidigte Personal des Amts verpflichtet, die Widerhandlungen im Waldbereich
+zu ermitteln und anzuzeigen.
+Art. 69a Vereidigung (Art. 79a WSG)
+1
+Neben den Forstkreisleiterinnen und Forstkreisleitern, den Forstingenieurinnen Adjunktinnen und Forstingenieuren Adjunkten eines Forstkreises, den
+Försterinnen Adjunktinnen und Förstern Adjunkten, den Revierförsterinnen
+und Revierförstern, leisten die von der Amtsvorsteherin oder vom Amtsvorsteher bezeichneten wissenschaftlichen Mitarbeiterinnen und Mitarbeiter den
+Eid oder das feierliche Versprechen vor der Oberamtsperson des Orts ihrer
+Haupttätigkeit.
+9 Schlussbestimmungen
+Art. 70
 
-17
+…
+
+21
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 
-9 Schlussbestimmungen
-Art. 70
-Übergangsbestimmungen zum Fonds (Art. 82 WSG)
+Art. 70a Übergangsrecht zur Änderung vom 22. September 2020
 1
-Die Aktiven des ehemaligen kantonalen Aufforstungsfonds für Ausgleichsaufforstungen und des ehemaligen Reservefonds der Staatswälder werden
-dem Reservefonds der Staatswälder gemäss Artikel 74 des Gesetzes zugewiesen. Für die nach den Artikeln 19 und 20 des Gesetzes einbezahlten Beträge
-wird jedoch getrennt Buch geführt.
+Die Betriebseinheiten verfügen über eine Frist von drei Jahren ab dem Inkrafttreten der Änderung vom 22. September 2020 dieses Reglements, um
+ihre Statuten zu folgenden Punkten zu ändern:
+a) den Begriff «Revierkörperschaft» gegebenenfalls durch «Betriebseinheit» ersetzen;
+b) die Verbindung zwischen der Funktion der Leiterin oder des Leiters der
+Betriebseinheit und jener der Revierförsterin oder des Revierförsters
+aufheben.
+2
+Artikel 11a gilt ab dem Rechnungsjahr 2022.
 Art. 71
 Aufhebung bisherigen Rechts
 1
@@ -857,18 +1066,19 @@ Art. 73
 1
 Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird wie folgt geändert:
 ...
+
+22
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Art. 74
 Änderung bisherigen Rechts – Naturschutz
 1
 Der Ausführungsbeschluss vom 28. Juni 1994 zur Bundesgesetzgebung
 über den Natur- und Heimatschutz (SGF 721.0.11) wird wie folgt geändert:
 ...
-18
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Art. 75
 Änderung bisherigen Rechts – Pilzreservat La Chanéaz
 1
@@ -906,6 +1116,13 @@ Der Beschluss vom 19. April 1995 über das Waldreservat Vanil du Paradis
 und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens (SGF
 721.2.92) wird wie folgt geändert:
 ...
+
+23
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Art. 80
 
 Änderung bisherigen Rechts – Benützung von öffentlichen oder
@@ -913,13 +1130,6 @@ privaten Grundstücken des Staates zwecks Erstellung von Ferienhäusern
 1
 Der Beschluss vom 31. Dezember 1963 betreffend die Benützung von öffentlichen oder privaten Grundstücken des Staates zwecks Erstellung von Ferienhäusern (SGF 750.21) wird wie folgt geändert:
 ...
-
-19
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Art. 81
 
 Änderung bisherigen Rechts – Massnahmen betreffend die Ferienhäuser auf den öffentlichen und privaten Grundstücken des
@@ -952,19 +1162,19 @@ Art. 85
 1
 Das Ausführungsreglement vom 11. August 1992 zum Gesetz über die Bodenverbesserungen (SGF 917.11) wird wie folgt geändert:
 ...
+
+24
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
 Art. 86
 
 Änderung bisherigen Rechts – Ingenieurhonorare für Bodenverbesserungsarbeiten
 1
 Die Verordnung vom 14. Mai 1993 über die Ingenieurhonorare für Bodenverbesserungsarbeiten (SGF 917.116) wird wie folgt geändert:
 ...
-
-20
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
 Art. 87
 
 Änderung bisherigen Rechts – Beiträge für Massnahmen zur
@@ -1003,23 +1213,177 @@ und Fischereiaufseher
 1
 Der Beschluss vom 17. August 1999 über die Mietentschädigung der Wildhüter und Fischereiaufseher (SGF 922.22) wird wie folgt geändert:
 ...
-Art. 92
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. Januar 2002 in Kraft.
-
-21
+25
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
+
+Art. 92
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. Januar 2002 in Kraft.
+A1
+A1.1
+
+ANHANG 1 Einschlägige Pauschale (Art. 15 Abs. 2)
+Verfahren
+
+Art. A1-1
+1
+Die Leistungen des Staates, die im Pflichtenheft der Revierförsterin oder
+des Revierförsters detailliert beschrieben sind, werden nach verschiedenen
+Berechnungselementen vergütet. Die jährliche Anzahl der zu entschädigen
+Stunden wird durch die Kumulierung dieser Elemente bestimmt.
+2
+Der Stundenansatz (Fr./h) wird in einer Vereinbarung zwischen der Direktion der Institutionen und der Land- und Forstwirtschaft und dem Arbeitgeber
+der Försterin oder des Försters festgelegt. Er richtet sich nach der Gehaltsskala des Kantons Freiburg für Revierförsterinnen und -förster.
+A1.2
+
+Erhaltung und Schutz des Waldes
+
+Art. A1-2 Walderhaltung – Bemessungsgrundlagen
+1
+Die Waldfläche wird im Verhältnis zur Einwohnerzahl betrachtet.
+2
+Der jährliche Basiszeitaufwand beträgt 0,02 Stunden pro Hektare.
+3
+Der nach Gemeinde angewandte Gewichtungsfaktor hängt von der
+Einwohnerzahl pro Hektare Wald auf dem Gemeindegebiet ab:
+a) ab 30 Einwohner (Wohnbevölkerung)
+×2
+b) ab 17 Einwohner (Wohnbevölkerung)
+× 1,5
+c) bis 17 Einwohner (Wohnbevölkerung)
+×1
+Art. A1-3 Schutz des Waldes – Bemessungsgrundlagen
+1
+Die Waldfläche wird im Verhältnis zu den Eigentumsverhältnissen betrachtet. Die Totalreservate werden in der Berechnung der Fläche nicht berücksichtigt.
+2
+Der jährliche Basiszeitaufwand beträgt 0,04 Stunden pro Hektare.
+3
+Der angewandte Gewichtungsfaktor hängt vom Prozentsatz an Privatwald
+ab:
+a) weniger als 20 % Privatwald
+×1
+b) 20–35 % Privatwald
+× 1,5
+26
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
+c)
+d)
+e)
+
+36–45 % Privatwald
+46–50 % Privatwald
+mehr als 50 % Privatwald
+
+×2
+× 2,5
+×3
+
+A1.3
+
+Unterstützung bei der Waldbewirtschaftung
+
+Art. A1-4 Öffentlicher Wald – Bemessungsgrundlagen
+1
+Berücksichtigt wird das Nutzungspotenzial des öffentlichen Waldes (Silven/
+Jahr).
+2
+Der jährliche Basiszeitaufwand beträgt 0,06 Stunden pro Silve.
+Art. A1-5 Privatwald – Bemessungsgrundlagen
+1
+Berücksichtigt wird das Nutzungspotenzial des nutzbaren Privatwaldes (Silven/Jahr), gewichtet mit der durchschnittlich nutzbaren Waldfläche pro
+Eigentümerin oder Eigentümer.
+2
+Der jährliche Basiszeitaufwand beträgt 0,06 Stunden pro Silve.
+3
+Der angewandte Gewichtungsfaktor hängt von der Zahl der Eigentümerinnen und Eigentümer pro Hektare Wald ab:
+a) Durchschnitt kleiner oder gleich 1 ha/Eigentümer oder
+Eigentümer
+×2
+b) Durchschnitt grösser als 1 ha/Eigentümerin oder
+Eigentümer und kleiner oder gleich 3 ha/Eigentümerin
+oder Eigentümer
+× 1,5
+c) Durchschnitt grösser als 3 ha/Eigentümerin oder
+Eigentümer
+×1
+Art. A1-6 Zulage – Bemessungsgrundlagen
+1
+Eine Zulage ist für Natur- und Landschaftsschutz vorgesehen.
+2
+Der jährliche Basiszeitaufwand beträgt 0,1 Stunden pro Hektare.
+3
+Es ist nur jene Waldfläche zu berücksichtigen, die wichtige Natur- und
+Landschaftsschutzfunktionen hat.
+A1.4
+
+Förderung von Wald und Holz
+
+Art. A1-7 Bemessungsgrundlagen
+1
+2
+
+Als Grundlage für die Berechnung dient die Waldfläche.
+Der jährliche Basiszeitaufwand beträgt 0,04 Stunden pro Hektare.
+27
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+
+A1.5
+
+Schutz vor Naturgefahren
+
+Art. A1-8 Bemessungsgrundlagen
+1
+Als Grundlage für die Berechnung dient die Waldfläche.
+2
+Der jährliche Basiszeitaufwand beträgt 0,02 Stunden pro Hektare.
+Art. A1-9 Zulage – Bemessungsgrundlagen
+1
+Es ist eine Zulage für die Schutzwaldfläche vorgesehen.
+2
+Der jährliche Basiszeitaufwand beträgt 0,06 Stunden pro Hektare.
+A1.6
+
+Beratung
+
+Art. A1-10 Bemessungsgrundlagen
+1
+Als Grundlage für die Berechnung dient die Waldfläche.
+2
+Der jährliche Basiszeitaufwand beträgt 0,02 Stunden pro Hektare.
+A1.7
+
+Verschiedene Zulagen für namentlich übertragene Aufgaben
+
+Art. A1-11 Bemessungsgrundlagen
+1
+Eine von Fall zu Fall bestimmte Zulage ist für namentlich übertragene Aufgaben vorgesehen, insbesondere für die folgenden:
+a) besondere Beteiligung an der Umsetzung der Waldrichtplanung;
+b) bei Sturmschäden;
+c) Tätigkeit als lokale Naturgefahrenberaterin oder lokaler Naturgefahrenberater.
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 Anhang 2:
 
 …
-Einschlägige Pauschale gemäss Artikel 15 Abs. 2
+…
+
+28
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
 
 Genehmigung
 Die Artikel 24, 32, 37, 38, 39 Abs. 1 und 3 und 47–52 sind vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am
@@ -1027,7 +1391,7 @@ Die Artikel 24, 32, 37, 38, 39 Abs. 1 und 3 und 47–52 sind vom Eidgenössische
 Die Änderung vom 30.09.2008 betreffend den Artikel 33a ist am 20.02.2009
 vom eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt worden.
 
-22
+29
 
 921.11
 
@@ -1071,6 +1435,19 @@ Beschluss
 02.04.2019
 02.04.2019
 02.04.2019
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 
 Berührtes Element
 Erlass
@@ -1110,6 +1487,19 @@ Anhang 1
 Art. 4 Abs. 1
 Art. 89
 Art. 89 Abs. 1
+Abschnitt 1.1
+Abschnitt 1.1.1
+Art. 1
+Abschnitt 1.1a
+Abschnitt 1.1a.1
+Art. 1a
+Art. 1b
+Abschnitt 1.1b
+Abschnitt 1.1b.1
+Art. 1c
+Abschnitt 1.1.2
+Art. 2
+Art. 3
 
 Änderungstyp
 Grunderlass
@@ -1149,6 +1539,21 @@ aufgehoben
 geändert
 Titel geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+
+30
 
 Inkrafttreten
 01.01.2002
@@ -1188,6 +1593,19 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Quelle (ASF seit 2002)
 2002_008
@@ -1227,93 +1645,1457 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2019_023
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+Beschluss
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+Berührtes Element
+Art. 3 Abs. 1
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 5
+Art. 5 Abs. 2, a)
+Art. 5 Abs. 2, b)
+Art. 5 Abs. 2, c)
+Art. 6
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, d)
+Art. 6 Abs. 1, e)
+Art. 6 Abs. 1, f)
+Art. 6 Abs. 1, g)
+Art. 7
+Art. 7 Abs. 2
+Art. 8
+Art. 8 Abs. 1
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2, b1)
+Art. 9 Abs. 2, b2)
+Art. 9 Abs. 2, c)
+Art. 9 Abs. 2a
+Art. 9 Abs. 3
+Art. 10
+Art. 10 Abs. 1
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11a
+Art. 12
+Art. 12 Abs. 1
+Art. 13
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 17 Abs. 1, a)
+Art. 17 Abs. 1, a1)
+Art. 18a
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 1a
+Art. 19a
+Art. 19b
+Art. 20
+Art. 20a
+
+Änderungstyp
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+
+31
+
+Inkrafttreten
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+Beschluss
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+Berührtes Element
+Art. 21 Abs. 3
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 5
+Art. 22a
+Art. 23
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1a
+Art. 24 Abs. 4
+Art. 24a
+Abschnitt 2.3
+Art. 25
+Art. 30 Abs. 1
+Art. 32 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 4
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 35
+Art. 36 Abs. 1
+Art. 40 Abs. 3
+Art. 43 Abs. 1
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 50
+Art. 50 Abs. 1
+Art. 51
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 52
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 53a
+Art. 55
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 55 Abs. 3
+Art. 55 Abs. 4
+
+Änderungstyp
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+32
+
+Inkrafttreten
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+Beschluss
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+Berührtes Element
+Art. 56 Abs. 1
+Art. 61 Abs. 1
+Art. 64 Abs. 1
+Art. 64 Abs. 2
+Art. 65 Abs. 1
+Art. 68 Abs. 1
+Art. 68a
+Art. 68b
+Art. 68c
+Art. 69 Abs. 1
+Art. 69a
+Art. 70
+Art. 70a
+Abschnitt A1
+Abschnitt A1.1
+Art. A1-1
+Abschnitt A1.2
+Art. A1-2
+Art. A1-3
+Abschnitt A1.3
+Art. A1-4
+Art. A1-5
+Art. A1-6
+Abschnitt A1.4
+Art. A1-7
+Abschnitt A1.5
+Art. A1-8
+Art. A1-9
+Abschnitt A1.6
+Art. A1-10
+Abschnitt A1.7
+Art. A1-11
+Anhang 2
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+Inkrafttreten
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
 
 Inkrafttreten
 01.01.2002
+01.10.2020
+01.10.2020
 01.06.2005
 01.03.2016
-01.01.2003
-01.03.2016
-01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Quelle (ASF seit 2002)
 2002_008
+2020_114
+2020_114
 2004_144
 2015_092
-2002_120
-2015_092
-2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Abschnitt 1.1
+Abschnitt 1.1.1
 Art. 1
 Art. 1
-Art. 2
-Art. 2
-Art. 3
+Art. 1
+Abschnitt 1.1a
+Abschnitt 1.1a.1
+Art. 1a
+Art. 1b
+Abschnitt 1.1b
+Abschnitt 1.1b.1
 
 Änderungstyp
 Grunderlass
+aufgehoben
+aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 11.12.2001
+22.09.2020
+22.09.2020
 30.11.2004
 22.09.2015
-14.11.2002
-22.09.2015
-25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 
-23
+33
 
 921.11
 
 Wald und Schutz vor Naturereignissen – R
 Berührtes Element
+Art. 1c
+Abschnitt 1.1.2
+Art. 2
+Art. 2
+Art. 2
+Art. 3
+Art. 3
+Art. 3 Abs. 1
+Art. 4
 Art. 4
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 5
+Art. 5 Abs. 2, a)
+Art. 5 Abs. 2, b)
+Art. 5 Abs. 2, c)
 Art. 6
+Art. 6
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, d)
+Art. 6 Abs. 1, e)
+Art. 6 Abs. 1, f)
+Art. 6 Abs. 1, g)
+Art. 7
+Art. 7 Abs. 2
 Art. 8
+Art. 8
+Art. 8 Abs. 1
 Art. 9
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 2, b1)
+Art. 9 Abs. 2, b2)
+Art. 9 Abs. 2, c)
+Art. 9 Abs. 2a
+Art. 9 Abs. 3
+Art. 10
+Art. 10 Abs. 1
 Art. 11
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11a
+Art. 12
+Art. 12 Abs. 1
+Art. 13
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+Beschluss
+22.09.2020
+22.09.2020
+14.11.2002
+22.09.2015
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+14.11.2002
+22.09.2020
+02.04.2019
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+34
+
+Inkrafttreten
+01.10.2020
+01.10.2020
+01.01.2003
+01.03.2016
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.01.2003
+01.10.2020
+01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_114
+2020_114
+2002_120
+2015_092
+2020_114
+2008_136
+2020_114
+2020_114
+2002_120
+2020_114
+2019_023
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+Berührtes Element
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
 Art. 17
+Art. 17 Abs. 1, a)
+Art. 17 Abs. 1, a1)
+Art. 18a
 Art. 19
 Art. 19
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 1a
+Art. 19a
+Art. 19b
 Art. 20
+Art. 20
+Art. 20a
 Art. 21
+Art. 21 Abs. 3
 Art. 22
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 5
+Art. 22a
+Art. 23
 Art. 24
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 1a
+Art. 24 Abs. 4
+Art. 24a
+Abschnitt 2.3
+Art. 25
 Art. 25
 Art. 28
 Art. 28
+Art. 30 Abs. 1
+Art. 32 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 4
 Art. 33a
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
 Art. 35
-Art. 51
-Art. 55
-Art. 55
-Art. 62
-Art. 64
-Art. 66
-Art. 67
-Art. 69
-Art. 89
-Art. 89 Abs. 1
-Anhang 1
-Anhang 1
-Anhang 1
+Art. 35
+Art. 36 Abs. 1
 
 Änderungstyp
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+aufgehoben
+
+Beschluss
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+01.12.2009
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+30.11.2010
+22.09.2020
+22.09.2020
+30.11.2010
+22.09.2020
+22.03.2005
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+14.11.2002
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+30.09.2008
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+
+35
+
+Inkrafttreten
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.01.2010
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2011
+01.10.2020
+01.10.2020
+01.01.2011
+01.10.2020
+01.04.2005
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.01.2003
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2009
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2008_136
+2009_133
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2010_153
+2020_114
+2020_114
+2010_153
+2020_114
+2005_036
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2002_120
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_104
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+Berührtes Element
+Art. 40 Abs. 3
+Art. 43 Abs. 1
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 50
+Art. 50 Abs. 1
+Art. 51
+Art. 51
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 52
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 53a
+Art. 55
+Art. 55
+Art. 55
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 55 Abs. 3
+Art. 55 Abs. 4
+Art. 56 Abs. 1
+Art. 61 Abs. 1
+Art. 62
+Art. 64
+Art. 64 Abs. 1
+Art. 64 Abs. 2
+Art. 65 Abs. 1
+Art. 66
+Art. 67
+Art. 68 Abs. 1
+Art. 68a
+Art. 68b
+Art. 68c
+Art. 69
+Art. 69 Abs. 1
+Art. 69a
+Art. 70
+Art. 70a
+Art. 89
+Art. 89 Abs. 1
+Abschnitt A1
+Abschnitt A1.1
+Art. A1-1
+Abschnitt A1.2
+
+Änderungstyp
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1325,306 +3107,290 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+aufgehoben
+eingefügt
 Titel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Beschluss
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+14.11.2002
+29.06.2010
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+25.11.2008
+25.11.2008
+22.09.2020
+22.09.2020
+22.09.2020
+14.11.2002
+14.11.2002
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+16.12.2003
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+02.04.2019
+02.04.2019
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+
+36
+
+Inkrafttreten
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2008
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2003
+01.09.2010
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2008
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2003
+01.01.2003
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2004
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.04.2019
+01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2002_120
+2010_077
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2008_136
+2008_136
+2020_114
+2020_114
+2020_114
+2002_120
+2002_120
+2020_114
+2020_114
+2020_114
+2020_114
+2003_188
+2020_114
+2020_114
+2020_114
+2020_114
+2019_023
+2019_023
+2020_114
+2020_114
+2020_114
+2020_114
+
+921.11
+
+Wald und Schutz vor Naturereignissen – R
+Berührtes Element
+Art. A1-2
+Art. A1-3
+Abschnitt A1.3
+Art. A1-4
+Art. A1-5
+Art. A1-6
+Abschnitt A1.4
+Art. A1-7
+Abschnitt A1.5
+Art. A1-8
+Art. A1-9
+Abschnitt A1.6
+Art. A1-10
+Abschnitt A1.7
+Art. A1-11
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 2
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Inhalt geändert
 Inhalt geändert
 aufgehoben
+aufgehoben
 
 Beschluss
-14.11.2002
-02.04.2019
-25.11.2008
-25.11.2008
-25.11.2008
-25.11.2008
-25.11.2008
-25.11.2008
-01.12.2009
-30.11.2010
-30.11.2010
-22.03.2005
-25.11.2008
-25.11.2008
-14.11.2002
-25.11.2008
-30.09.2008
-25.11.2008
-25.11.2008
-14.11.2002
-29.06.2010
-25.11.2008
-25.11.2008
-14.11.2002
-14.11.2002
-16.12.2003
-02.04.2019
-02.04.2019
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 25.02.2003
 30.11.2004
 22.09.2015
+22.09.2020
 
-24
+37
 
 Inkrafttreten
-01.01.2003
-01.04.2019
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2010
-01.01.2011
-01.01.2011
-01.04.2005
-01.01.2009
-01.01.2009
-01.01.2003
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2008
-01.01.2003
-01.09.2010
-01.01.2008
-01.01.2009
-01.01.2003
-01.01.2003
-01.01.2004
-01.04.2019
-01.04.2019
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2003
 01.06.2005
 01.03.2016
+01.10.2020
 
 Quelle (ASF seit 2002)
-2002_120
-2019_023
-2008_136
-2008_136
-2008_136
-2008_136
-2008_136
-2008_136
-2009_133
-2010_153
-2010_153
-2005_036
-2008_136
-2008_136
-2002_120
-2008_136
-2008_104
-2008_136
-2008_136
-2002_120
-2010_077
-2008_136
-2008_136
-2002_120
-2002_120
-2003_188
-2019_023
-2019_023
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
+2020_114
 2003_043
 2004_144
 2015_092
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
-ANHANG 2
-Einschlägige Pauschale gemäss Artikel 15 Abs. 2
-Leistung *
-Element für die Berechnung
-
-Erhaltung und Schutz des Waldes
-Erhaltung
-Waldfläche im Verhältnis zur
-Einwohnerzahl
-
-Schutz
-
-Waldfläche im Verhältnis zu den
-Eigentumsverhältnissen. Unter
-Ausschluss der Waldreservate
-ohne Eingriff
-
-Basiszeitaufwand/Jahr
-
-Gewichtungsfaktoren
-
-0,02 h/ha
-
-Die Gemeinden je nach Einwohnerzahl pro ha
-Wald auf Gemeindegebiet:
-– ab 30 Einwohner (Wohnbevölkerung)
-– ab 17 Einwohner (Wohnbevölkerung)
-– bis 17 Einwohner (Wohnbevölkerung)
-
-×2
-× 1,5
-×1
-
-< 20% Privatwald
-20–35% Privatwald
-36–45% Privatwald
-46–50% Privatwald
-> 50% Privatwald
-
-×1
-× 1,5
-×2
-× 2,5
-×3
-
-0,04 h/ha
-
-__________
-* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des Revierförsters beschrieben.
-
-1
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-Leistung *
-Element für die Berechnung
-
-Unterstützung bei der
-Waldbewirtschaftung
-Nutzungspotenzial des
-öffentlichen Waldes
-(Silven/Jahr) nach Abzug des
-Waldes, der zu einem
-Schutzwaldpflegeprojekt (B/Coder Wiederherstellungsprojekt)
-gehört
-Nutzungpotenzial des nutzbaren
-Privatwaldes (Silven/Jahr) nach
-Abzug des Waldes, der zu einem
-Schutzwaldpflegeprojekt (B/Coder Wiederherstellungsprojekt)
-gehört, Gewichtung mit der
-durchschnittlich nutzbaren
-Waldfläche pro Eigentümer
-Zulage für Natur- und
-Landschaftsschutz
-
-Basiszeitauf
-wand/Jahr
-
-Gewichtungsfaktoren
-
-0,06
-h/Silven
-
-0,06
-h/Silven
-
-Durchschnitt <= 1 ha/Eigentümer
-1 ha/ Eigentümer < Durchschnitt <= 3 ha/
-Eigentümer Durchschnitt > 3 ha/ Eigentümer
-
-0,1 h/ha
-
-Nur jene Waldfläche berücksichtigen, die
-wichtige Natur- und
-Landschaftsschutzfunktionen hat
-
-__________
-* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des Revierförsters beschrieben.
-
-2
-
-×2
-× 1,5
-×1
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
-Leistung *
-Element für die Berechnung
-
-Basiszeitauf
-wand/Jahr
-
-Förderung von Wald und Holz
-Waldfläche
-
-0,04 h/ha
-
-Schutz vor Naturgefahren
-Waldfläche
-
-0,02 h/ha
-
-Zulage für die Schutzwaldfläche
-Beratung
-Waldfläche
-
-Gewichtungsfaktoren
-
-0,06 h/ha
-0,02 h/ha
-
-__________
-* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des Revierförsters beschrieben.
-
-3
-
-921.11
-
-Wald und Schutz vor Naturereignissen – R
-
-Leistung *
-Element für die Berechnung
-
-Zulagen
-Zulage für die Ausarbeitung
-eines regionalen
-Waldentwicklungsplans (WEP)
-
-Basiszeitauf
-wand/Jahr
-
-Gewichtungsfaktoren
-
-0,04 h/ha
-
-Während 2 Jahren für die vom WEP betroffene
-Waldfläche.
-
-Zulage für Sturmschäden
-
-Wird von
-Fall zu Fall
-bestimmt
-
-Zulage für namentlich
-übertragene Aufgaben
-
-Wird von
-Fall zu Fall
-bestimmt
-
-Anmerkung
-Der Stundenansatz (Fr./h) wird in einem Abkommen zwischen der Direktion des Innern und der Landwirtschaft und
-dem Arbeitgeber der Försterin oder des Försters festgelegt. Er richtet sich nach der Gehaltskala des Kantons Freiburg
-für Revierförsterinnen und -förster.
-__________
-* Die Leistungen werden ausführlich im Pflichtenheft der Revierförsterin oder des Revierförsters beschrieben.
-
-4
+2020_114
