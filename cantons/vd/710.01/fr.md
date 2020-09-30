@@ -3,2177 +3,1097 @@ jurisdiction: "VD"
 number: "710.01"
 title: "LOI sur l'expropriation"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/191218/fr"
+version: "2020-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/710.01?id=225fca58-33c6-460b-b444-a4fffce598e2"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22481"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2011 jusqu'au 30.09.2020 (Actuelle)
-Document généré le : 25.09.2020
-
 LOI
+
 sur l'expropriation
+
 (LE)
 
-710.01
-
 du 25 novembre 1974
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Titre I
-Art. 1
+# Titre I Généralités
 
-Généralités
-Définition
+###### Art. 1 Définition
 
-1 L'expropriation est la procédure par laquelle une personne est contrainte de céder sa propriété ou tout
+<sup>1</sup> L'expropriation est la procédure par laquelle une personne est contrainte de céder sa propriété ou tout autre droit sur un immeuble ou sur un meuble totalement ou partiellement.
 
-autre droit sur un immeuble ou sur un meuble totalement ou partiellement.
+<sup>2</sup> L'expropriation ne peut avoir lieu que moyennant pleine indemnité, en cas d'intérêt public préalablement et légalement constaté.
 
-2 L'expropriation ne peut avoir lieu que moyennant pleine indemnité, en cas d'intérêt public
+<sup>3</sup> Les restrictions apportées à la propriété par des dispositions légales, des règlements ou des plans donnent droit à une indemnité lorsqu'elles équivalent dans leurs effets à une expropriation.
 
-préalablement et légalement constaté.
+###### Art. 2 Champ d'application
 
-3 Les restrictions apportées à la propriété par des dispositions légales, des règlements ou des plans
+<sup>1</sup> La présente loi s'applique aux expropriations prévues par la législation cantonale. Elle s'applique aux expropriations prévues par la législation fédérale[^1] dans la mesure où le droit cantonal est déclaré applicable.
 
-donnent droit à une indemnité lorsqu'elles équivalent dans leurs effets à une expropriation.
+###### Art. 3 Légalité
 
-Art. 2
+<sup>1</sup> Une expropriation ne peut être ordonnée qu'en application d'une loi prévoyant expressément ce mode d'acquisition.
 
-Champ d'application
+###### Art. 4 Intérêt public[^2]
 
-1 La présente loi s'applique aux expropriations prévues par la législation cantonale. Elle s'applique aux
+<sup>1</sup> L'intérêt public d'une acquisition, d'une entreprise ou d'un ouvrage déterminé est établi selon la procédure prévue au titre II.
 
-expropriations prévues par la législation fédérale [A] dans la mesure où le droit cantonal est déclaré
-applicable.
-[A] Loi fédérale du 20.06.1930 sur l'expropriation (RS 711)
+###### Art. 5 Proportionnalité
 
-Art. 3
+<sup>1</sup> L'expropriation est contenue dans les limites de ce qu'exige l'intérêt public et de ce qui est nécessaire à la réalisation du projet.
 
-Légalité
+###### Art. 6 Expropriant
 
-1 Une expropriation ne peut être ordonnée qu'en application d'une loi prévoyant expressément ce mode
+<sup>1</sup> L'expropriant est la personne de droit public ou privé à l'instance et en faveur de qui la procédure d'expropriation est engagée.
 
-d'acquisition.
+###### Art. 7 Objet
 
-Art. 4
+<sup>1</sup> L'expropriation peut avoir pour objet la propriété d'un immeuble ou d'un meuble, une propriété immatérielle, tout autre droit réel portant sur un immeuble ou un meuble, les droits de voisinage, ainsi que les droits personnels des locataires ou fermiers de l'immeuble à exproprier.
 
-Intérêt public 1
+<sup>2</sup> Ces droits peuvent être supprimés ou restreints, définitivement ou temporairement.
 
-1 L'intérêt public d'une acquisition, d'une entreprise ou d'un ouvrage déterminé est établi selon la
+<sup>3</sup> La compétence des tribunaux civils est réservée pour la protection de droits de voisinage[^3] dont la lésion apparaît en dehors d'une procédure d'expropriation.
 
-procédure prévue au titre II.
+###### Art. 8 Expropriés
 
-1
+<sup>1</sup> L'exproprié est la personne mise en cause par l'expropriant ou qui intervient auprès de l'expropriant ou devant le tribunal d'expropriation pour réclamer une indemnité.
 
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
+<sup>2</sup> Les titulaires de charges foncières, les créanciers au bénéfice d'un gage ou d'une saisie et les usufruitiers exercent leur droit sur l'indemnité allouée au propriétaire et remplaçant la chose expropriée. Ils peuvent toutefois réclamer une indemnité distincte s'ils subissent un préjudice du fait de la transformation de l'objet de leur droit.
 
-1
+###### Art. 9 Indemnités
 
-Art. 5
+<sup>1</sup> L'expropriant doit à l'exproprié réparation intégrale du préjudice résultant pour lui de la suppression, de la restriction ou de la modification de son droit.
 
-Proportionnalité
+<sup>2</sup> Sauf accord entre expropriant et exproprié, et sauf disposition légale contraire, l'indemnité s'acquitte en argent et comporte l'allocation d'un capital.
 
-1 L'expropriation est contenue dans les limites de ce qu'exige l'intérêt et de ce qui est nécessaire à la
+###### Art. 10 Prise de possession
 
-réalisation du projet.
+<sup>1</sup> Sauf convention contraire avec l'exproprié et sous réserve des articles 92 à 95, l'expropriant n'est en droit de prendre possession des biens ou des droits expropriés qu'après la perfection de l'expropriation au sens de l'article 88.
 
-Art. 6
+###### Art. 11 Disposition pénale
 
-Expropriant
+<sup>1</sup> Celui qui enlève, endommage ou déplace les signaux, jalons ou autres signes employés pour une mensuration, un piquetage ou un profilement établis en vue de l'expropriation est passible d'une amende de 500 francs au plus, prononcée en application de la loi sur les contraventions[^4] .
 
-1 L'expropriant est la personne de droit public ou privé à l'instance et en faveur de qui la procédure
+# Titre II Déclaration d'intérêt public
 
-d'expropriation est engagée.
+## Chapitre I Enquête
 
-Art. 7
+###### Art. 12 Dépôt du projet
 
-Objet
+<sup>1</sup> Tout projet d'expropriation doit être déposé pour enquête au greffe municipal de la commune dans laquelle se trouvent les immeubles touchés par l'expropriation.
 
-1 L'expropriation peut avoir pour objet la propriété d'un immeuble ou d'un meuble, une propriété
+<sup>2</sup> Si les immeubles sont situés dans plusieurs communes, le projet doit être déposé simultanément au greffe de chacune d'elles.
 
-immatérielle, tout autre droit réel portant sur un immeuble ou un meuble, les droits de voisinage, ainsi
-que les droits personnels des locataires ou fermiers de l'immeuble à exproprier.
-2 Ces droits peuvent être supprimés ou restreints, définitivement ou temporairement.
-3 La compétence des tribunaux civils est réservée pour la protection de droits de voisinage [B] dont la
+###### Art. 13 Autorisation préalable[^5]
 
-lésion apparaît en dehors d'une procédure d'expropriation.
+<sup>1</sup> Si le projet n'émane pas de l'Etat, d'une commune, d'une association de communes ou d'une fraction de commune, il ne peut être mis à l'enquête sans une autorisation préalable du Département des finances qui ne préjuge pas la décision sur le caractère d'intérêt public de l'expropriation.
 
-[B] Voir art. 684 ss Code civil suisse du 10.12.1907 (RS 210)
+<sup>2</sup> L'instant à l'expropriation doit faire l'avance des frais d'enquête et fournir des sûretés dont le montant et la nature sont fixés par le Département des finances, pour garantir les dommages et les frais frustraires des intéressés en cas d'abandon de la procédure.
 
-Art. 8
+<sup>3</sup> Le Département des finances prend l'avis des autorités communales intéressées.
 
-Expropriés
+###### Art. 14 Forme du projet
 
-1 L'exproprié est la personne mise en cause par l'expropriant ou qui intervient auprès de l'expropriant ou
+<sup>1</sup> Le projet désigne:
 
-devant le tribunal d'expropriation pour réclamer une indemnité.
+- 1. l'expropriant;
+- 2. le but et l'objet de l'expropriation, au moyen d'un plan parcellaire dressé à l'échelle du plan cadastral et précisant les emprises, et le cas échéant d'un plan des travaux avec les profils en long et en travers nécessaires;
+- 3. les immeubles atteints par l'expropriation, selon la désignation du registre foncier, avec l'indication aussi précise que possible des surfaces expropriées en cas d'expropriation partielle;
+- 4. les droits dont l'inscription ou l'annotation au registre foncier doit être radiée ou modifiée, y compris les mentions de précarité et les autres mentions, mais à l'exception des usufruits, des charges foncières, des droits de gage, des saisies et autres restrictions au droit d'aliéner;
+- 5. au moyen d'un tableau récapitulatif, les nom et domicile des personnes intéressées à l'expropriation au moment du dépôt du projet en qualité:
+  - a. de propriétaires d'immeubles expropriés en tout ou en partie,
+  - b. de titulaires de droits mentionnés sous chiffre 4 ci-dessus.
 
-2 Les titulaires de charges foncières, les créanciers au bénéfice d'un gage ou d'une saisie et les
+###### Art. 15 Effets
 
-usufruitiers exercent leur droit sur l'indemnité allouée au propriétaire et remplaçant la chose
-expropriée. Ils peuvent toutefois réclamer une indemnité distincte s'ils subissent un préjudice du fait de
-la transformation de l'objet de leur droit.
+<sup>1</sup> A partir de l'ouverture de l'enquête et tant que la procédure d'expropriation est pendante, l'exproprié ne peut plus, sans le consentement de l'expropriant, faire des actes de disposition de fait ou de droit de nature à rendre l'expropriation plus onéreuse.
 
-Art. 9
+<sup>2</sup> Moyennant une attestation de la municipalité constatant que les plans ont été déposés, l'expropriant peut faire inscrire en tout temps au registre foncier, sous forme d'une mention «Expropriation», la restriction de la propriété découlant de l'alinéa précédent.
 
-Indemnités
+###### Art. 16 Enquête
 
-1 L'expropriant doit à l'exproprié réparation intégrale du préjudice résultant pour lui de la suppression,
+<sup>1</sup> Le projet est rendu public par les soins de l'expropriant, par avis affiché au pilier public et inséré dans la «Feuille des Avis officiels» ainsi que dans les journaux locaux désignés par la municipalité.
 
-de la restriction ou de la modification de son droit.
+<sup>2</sup> L'expropriant porte en outre préalablement le projet à la connaissance des personnes figurant au tableau des intéressés par envoi du texte de la publication sous pli recommandé.
 
-2 Sauf accord entre expropriant et exproprié, et sauf disposition légale contraire, l'indemnité s'acquitte
+<sup>3</sup> Le projet reste déposé au greffe municipal où les intéressés peuvent en prendre connaissance dans un délai de trente jours dès la publication dans la «Feuille des Avis officiels».
 
-en argent et comporte l'allocation d'un capital.
+###### Art. 17 Contenu de la publication
 
-Art. 10
+<sup>1</sup> La publication porte que:
 
-Prise de possession
+- 1. une enquête est ouverte sur le projet déposé;
+- 2. les pièces peuvent être examinées au greffe municipal pendant le délai d'enquête;
+- 3. les bailleurs sont tenus de faire part de l'enquête sans délai à leurs locataires ou fermiers dont les baux sont atteints par l'expropriation et ne sont pas annotés au registre foncier, et d'informer l'expropriant de l'existence de tels baux;
+- 4. tout intéressé peut faire une déclaration écrite d'opposition s'il estime que l'expropriation n'est pas justifiée par un intérêt public suffisant;
+- 5. tout intéressé peut faire une observation écrite tendant à la modification du projet;
+- 6. l'exproprié ne peut faire sans le consentement de l'expropriant des actes de disposition de fait ou de droit, de nature à rendre l'expropriation plus onéreuse;
+- 7. il ne sera pas tenu compte des oppositions ou observations déposées après l'expiration du délai d'enquête.
 
-1 Sauf convention contraire avec l'exproprié et sous réserve des articles 92 à 95, l'expropriant n'est en
+###### Art. 18 Oppositions et observations
 
-droit de prendre possession des biens ou des droits expropriés qu'après la perfection de l'expropriation
-au sens de l'article 88.
+<sup>1</sup> Les oppositions et observations doivent être inscrites sur la feuille d'enquête ou remises au greffe municipal qui en prend note au procès-verbal et atteste sur les déclarations la date de leur dépôt.
 
-Art. 11
+<sup>2</sup> Il n'est pas tenu compte des oppositions ou observations tardives.
 
-Disposition pénale
+<sup>3</sup> Est tenue pour régulièrement déposée l'opposition ou l'observation remise ou adressée dans le délai à une autorité compétente. Celle-ci transmet l'acte, d'office et sans délai, au greffe municipal qui dirige l'enquête.
 
-1 Celui qui enlève, endommage ou déplace les signaux, jalons ou autres signes employés pour une
+## Chapitre II Procédure devant le Département des finances
 
-mensuration, un piquetage ou un profilement établis en vue de l'expropriation est passible d'une
-amende de 500 francs au plus, prononcée en application de la loi sur les contraventions [C] .
+###### Art. 19 Transmission du dossier au Département des finances[^6] – a) A l'instance de l'Etat
 
-2
+<sup>1</sup> Si l'expropriation est demandée par l'Etat, le greffe municipal transmet les pièces déposées et les oppositions au Département des finances dans les dix jours dès la clôture de l'enquête.
 
-[C] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+###### Art. 20 b) A l'instance d'une commune[^7]
 
-Titre II
+<sup>1</sup> Si l'expropriation est demandée par une commune, une association de communes ou une fraction de commune, l'autorité exécutive transmet le dossier au Département des finances en y joignant son préavis sur les oppositions et en le requérant de déclarer l'intérêt public du projet.
 
-Déclaration d'intérêt public
+<sup>2</sup> Si cette transmission n'a pas lieu dans les trois mois dès la clôture de l'enquête, le projet d'expropriation est réputé abandonné.
 
-Chapitre I
+<sup>3</sup> Sur requête de l'expropriant, le Département des finances peut prolonger ce délai de trois mois pour des motifs importants.
 
-Enquête
+###### Art. 21 c) A l'instance d'une autre personne[^8]
 
-Art. 12
+<sup>1</sup> Si l'expropriation est demandée par une autre personne de droit public ou de droit privé, le greffe municipal lui transmet le dossier dans les dix jours dès la clôture de l'enquête.
 
-Dépôt du projet
+<sup>2</sup> L'expropriant requiert le Département des finances de déclarer l'intérêt public de son projet, par mémoire donnant son préavis sur les oppositions et observations intervenues; il y joint le dossier.
 
-1 Tout projet d'expropriation doit être déposé pour enquête au greffe municipal de la commune dans
+<sup>3</sup> Si cette requête n'est pas déposée dans un délai de trois mois dès la réception du dossier, le projet d'expropriation est réputé abandonné.
 
-laquelle se trouvent les immeubles touchés par l'expropriation.
+<sup>4</sup> Sur requête de l'expropriant, le Département des finances peut prolonger ce délai de trois mois pour des motifs importants.
 
-2 Si les immeubles sont situés dans plusieurs communes, le projet doit être déposé simultanément au
+###### Art. 22 Instruction devant le Département des finances[^9]
 
-greffe de chacune d'elles.
+<sup>1</sup> Le Département des finances communique aux opposants le mémoire de l'expropriant et leur fixe un délai de vingt jours pour motiver leur opposition.
 
-Art. 13
+<sup>2</sup> Il procède à l'inspection locale et à l'audition des opposants qui le requièrent.
 
-Autorisation préalable 1
+<sup>3</sup> Il peut renoncer à ces opérations si elles sont superflues pour statuer sur l'intérêt public du projet et l'emprise, seul le montant des indemnités étant litigieux.
 
-1 Si le projet n'émane pas de l'Etat, d'une commune, d'une association de communes ou d'une fraction
+###### Art. 23 Décision du Département des finances[^10]
 
-de commune, il ne peut être mis à l'enquête sans une autorisation préalable du Département des
-finances qui ne préjuge pas la décision sur le caractère d'intérêt public de l'expropriation.
+<sup>1</sup> Le Département des finances statue dans un délai de quatre mois dès la réception du dossier, délai qui peut être prolongé de deux mois au plus, d'entente entre le Département des finances et l'expropriant.
 
-2 L'instant à l'expropriation doit faire l'avance des frais d'enquête et fournir des sûretés dont le montant
+<sup>2</sup> Si le Département des finances n'admet pas l'intérêt public, l'instant à l'expropriation est chargé des frais d'enquête. La mention «Expropriation» est radiée au registre foncier. Des dépens ne sont alloués qu'à titre exceptionnel.
 
-et la nature sont fixés par le Département des finances, pour garantir les dommages et les frais
-frustraires des intéressés en cas d'abandon de la procédure.
-3 Le Département des finances prend l'avis des autorités communales intéressées.
+<sup>3</sup> Si le Département des finances admet l'intérêt public, il détermine les emprises en veillant à ce que l'expropriation soit contenue dans les limites de ce qu'exige l'exécution du projet. Il peut imposer des conditions et des restrictions ou des modifications peu importantes qui ne portent pas atteinte à des intérêts dignes de protection. Toute autre modification exige une nouvelle procédure dès et y compris la mise à l'enquête.
 
-Art. 14
+###### Art. 24 Extension[^11]
 
-Forme du projet
+<sup>1</sup> Le Département des finances peut étendre l'expropriation à l'entier d'un immeuble si un intérêt public conjoint tel que l'aménagement d'une rue, d'une place ou d'un quartier le justifie ou si la parcelle restante est trop petite pour être utilisée économiquement, notamment pour recevoir une construction convenable et harmonisée aux immeubles voisins.
 
-1 Le projet désigne:
+###### Art. 25 Communication de la décision[^12]
 
-1.
+<sup>1</sup> La décision du Département des finances est communiquée, par lettre recommandée portant l'indication de la voie et du délai de recours,
 
-l'expropriant;
+- à l'expropriant, ainsi qu'aux autres personnes ayant qualité pour recourir;
+- aux personnes ayant formulé une opposition ou une observation.
 
-2.
+###### Art. 26 …[^13]
 
-le but et l'objet de l'expropriation, au moyen d'un plan parcellaire dressé à l'échelle du plan cadastral
-et précisant les emprises, et le cas échéant d'un plan des travaux avec les profils en long et en
-travers nécessaires;
+###### Art. 27 Transmission à l'autorité d'estimation[^14]
 
-3.
+<sup>1</sup> Lorsque la décision du Département des finances est devenue définitive et que toutes les indemnités n'ont pu être fixées à l'amiable, il la transmet avec le dossier au président du tribunal compétent pour former le tribunal d'expropriation.
 
-les immeubles atteints par l'expropriation, selon la désignation du registre foncier, avec l'indication
-aussi précise que possible des surfaces expropriées en cas d'expropriation partielle;
+###### Art. 28 …[^15]
 
-4.
+# Titre III Procédure d'estimation
 
-les droits dont l'inscription ou l'annotation au registre foncier doit être radiée ou modifiée, y compris
-les mentions de précarité et les autres mentions, mais à l'exception des usufruits, des charges
-foncières, des droits de gage, des saisies et autres restrictions au droit d'aliéner;
+## Chapitre I Autorités compétentes
 
-5.
+###### Art. 29 Première instance[^16] – a) Tribunal d'expropriation
 
-au moyen d'un tableau récapitulatif, les nom et domicile des personnes intéressées à l'expropriation
-au moment du dépôt du projet en qualité:
-a.
+<sup>1</sup> La fixation des indemnités d'expropriation est de la compétence d'un tribunal composé du président du tribunal d'arrondissement et de deux assesseurs.
 
-1
+<sup>2</sup> Les personnes qui peuvent être désignées comme assesseurs sont nommées pour tout le canton par le Tribunal cantonal. Elles sont magistrats judiciaires dans l'exercice de leur charge.
 
-de propriétaires d'immeubles expropriés en tout ou en partie,
+<sup>3</sup> Le président peut exceptionnellement désigner un assesseur ad hoc, avec l'accord du Tribunal cantonal.
 
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
+###### Art. 30 b) Compétences locales[^17]
 
-3
+<sup>1</sup> Le président du tribunal compétent pour former et présider le tribunal d'expropriation est celui de l'arrondissement où sont situés les immeubles à estimer ou la majeure partie de ces immeubles d'après l'estimation fiscale.
 
-b.
+<sup>1bis</sup> Aucune prorogation de for n'est autorisée.
 
-Art. 15
+<sup>2</sup> Le tribunal se constitue et a son siège au tribunal d'arrondissement ainsi déterminé.
 
-de titulaires de droits mentionnés sous chiffre 4 ci-dessus.
+<sup>3</sup> Il dispose du greffe du tribunal d'arrondissement.
 
-Effets
+###### Art. 31 c) Constitution du tribunal d'expropriation[^18]
 
-1 A partir de l'ouverture de l'enquête et tant que la procédure d'expropriation est pendante, l'exproprié ne
+<sup>1</sup> Au moment où il reçoit le dossier du Conseil d'Etat, le président désigne deux assesseurs et deux suppléants parmi les personnes nommées par le Tribunal cantonal en application de l'article 29, alinéa 2.
 
-peut plus, sans le consentement de l'expropriant, faire des actes de disposition de fait ou de droit de
-nature à rendre l'expropriation plus onéreuse.
+<sup>2</sup> Pour les affaires dont la valeur litigieuse ne dépasse pas 30 000 francs, le président siège seul.
 
-2 Moyennant une attestation de la municipalité constatant que les plans ont été déposés, l'expropriant
+<sup>3</sup> Il désigne un secrétaire.
 
-peut faire inscrire en tout temps au registre foncier, sous forme d'une mention «Expropriation», la
-restriction de la propriété découlant de l'alinéa précédent.
+###### Art. 32 Seconde instance
 
-Art. 16
+<sup>1</sup> Le Tribunal cantonal connaît des recours contre les jugements du tribunal d'expropriation ou du président statuant seul (art. 31, al. 2).
 
-Enquête
+## Chapitre II Procédure devant le tribunal
 
-1 Le projet est rendu public par les soins de l'expropriant, par avis affiché au pilier public et inséré dans
+###### Art. 33 Offres de l'expropriant
 
-la «Feuille des Avis officiels» ainsi que dans les journaux locaux désignés par la municipalité.
+<sup>1</sup> En même temps qu'il désigne les assesseurs, le président fixe à l'expropriant un délai de trente jours pour indiquer la valeur vénale de base qu'il offre de payer pour les immeubles.
 
-2 L'expropriant porte en outre préalablement le projet à la connaissance des personnes figurant au
+<sup>2</sup> L'expropriant peut articuler des offres plus détaillées ou plus étendues.
 
-tableau des intéressés par envoi du texte de la publication sous pli recommandé.
+###### Art. 34 Ordonnance d'ouverture de la procédure – a) Publication
 
-3 Le projet reste déposé au greffe municipal où les intéressés peuvent en prendre connaissance dans
+<sup>1</sup> Le dossier ainsi complété, le président rend une ordonnance à l'effet:
 
-un délai de trente jours dès la publication dans la «Feuille des Avis officiels».
+- 1. de porter l'ouverture de la procédure d'estimation à la connaissance des intéressés;
+- 2. de publier la composition du tribunal d'expropriation;
+- 3. de faire savoir à tous les intéressés qu'ils peuvent déposer des mémoires dans les trente jours pour prendre des conclusions, se déterminer sur les offres qui leur sont faites et réclamer des indemnités, même s'ils n'ont pas été mis en cause par l'expropriant.
 
-Art. 17
+<sup>2</sup> Cette ordonnance est publiée dans la «Feuille des Avis officiels». Le président peut ordonner une publicité plus étendue.
 
-Contenu de la publication
+###### Art. 35 b) Notification aux personnes mises en cause
 
-1 La publication porte que:
+<sup>1</sup> L'ordonnance est en outre notifiée sous pli recommandé à l'expropriant et aux personnes mises en cause par lui, avec l'indication pour ces dernières des offres faites à chacune d'elles par l'expropriant.
 
-1.
+###### Art. 36 Récusation[^19]
 
-une enquête est ouverte sur le projet déposé;
+<sup>1</sup> La récusation du président ou des membres du tribunal peut être demandée pour les motifs prévus à l'article 47 du Code de procédure civile suisse (CPC)[^20] .
 
-2.
+<sup>2</sup> La demande de récusation doit ête présentée dans les dix jours dès la connaissance du motif de récusation.
 
-les pièces peuvent être examinées au greffe municipal pendant le délai d'enquête;
+<sup>3</sup> Elle est adressée au Tribunal cantonal si elle vise le président et au président si elle vise un assesseur.
 
-3.
+<sup>4</sup> …
 
-les bailleurs sont tenus de faire part de l'enquête sans délai à leurs locataires ou fermiers dont les
-baux sont atteints par l'expropriation et ne sont pas annotés au registre foncier, et d'informer
-l'expropriant de l'existence de tels baux;
+###### Art. 37 Communication des mémoires
 
-4.
+<sup>1</sup> Le président fait communiquer à l'expropriant les mémoires et interventions des expropriés.
 
-tout intéressé peut faire une déclaration écrite d'opposition s'il estime que l'expropriation n'est pas
-justifiée par un intérêt public suffisant;
+###### Art. 38 Instruction obligatoire
 
-5.
+<sup>1</sup> Le tribunal est tenu:
 
-tout intéressé peut faire une observation écrite tendant à la modification du projet;
+- 1. de procéder à l'inspection des immeubles qu'il est appelé à évaluer ou qui font l'objet de droits à estimer;
+- 2. de convoquer les parties à ces inspections et de les entendre sur place, elles ou leurs conseils;
+- 3. de verbaliser les conclusions que les parties formulent au moment de leur audition.
 
-6.
+###### Art. 39 Procédure d'office
 
-l'exproprié ne peut faire sans le consentement de l'expropriant des actes de disposition de fait ou de
-droit, de nature à rendre l'expropriation plus onéreuse;
+<sup>1</sup> Pour le reste, le tribunal décide librement de l'instruction qu'il convient de faire. Il n'est pas limité par les allégations des parties et ordonne la preuve des faits pertinents.
 
-7.
+<sup>2</sup> Il procède même en l'absence des parties, pourvu qu'elles aient été régulièrement convoquées.
 
-il ne sera pas tenu compte des oppositions ou observations déposées après l'expiration du délai
-d'enquête.
+<sup>3</sup> Lorsqu'un délai expire entre le 10 juillet et le 31 août compris, il est de plein droit reporté au 10 septembre. Des audiences peuvent être tenues durant cette période.
 
-Art. 18
+###### Art. 40 Production de pièces[^21]
 
-Oppositions et observations
+<sup>1</sup> Le tribunal prend connaissance des pièces que lui remettent les parties. Il peut ordonner la production de pièces par les parties ou par des tiers, aux conditions du CPC[^20] .
 
-1 Les oppositions et observations doivent être inscrites sur la feuille d'enquête ou remises au greffe
+###### Art. 41 Expertises[^22]
 
-municipal qui en prend note au procès-verbal et atteste sur les déclarations la date de leur dépôt.
-2 Il n'est pas tenu compte des oppositions ou observations tardives.
+<sup>1</sup> Dans la mesure où il s'agit de trancher des questions techniques qui échappent à ses connaissances, le tribunal peut mettre en œuvre un expert. Les articles 183 à 188 du CPC[^20] sont applicables par analogie.
 
-4
+<sup>2</sup> Le tribunal formule les questions à soumettre à l'expert et décide si celui-ci déposera un rapport écrit ou répondra verbalement en audience.
 
-3 Est tenue pour régulièrement déposée l'opposition ou l'observation remise ou adressée dans le délai à
+<sup>3</sup> Dans les affaires de minime importance, le rapport est toujours oral.
 
-une autorité compétente. Celle-ci transmet l'acte, d'office et sans délai, au greffe municipal qui dirige
-l'enquête.
+<sup>4</sup> Les conclusions d'un rapport oral sont ténorisées au procès-verbal.
 
-Chapitre II
-Art. 19
+###### Art. 42 Témoins[^23]
 
-Procédure devant le Département des finances
+<sup>1</sup> Le tribunal peut entendre des témoins. Les articles 160 à 167, 169 à 176 CPC[^20] sont applicables.
 
-Transmission du dossier au Département des finances 1
+###### Art. 43 Autres mesures d'instruction[^24]
 
-a) A l'instance de l'Etat
+<sup>1</sup> Le tribunal peut ordonner à l'expropriant le piquetage, l'établissement de profils, balises, cotes et autres travaux propres à l'éclairer sur les modifications que l'entreprise apportera à l'état des lieux.
 
-1 Si l'expropriation est demandée par l'Etat, le greffe municipal transmet les pièces déposées et les
+<sup>2</sup> Si le tribunal doit pénétrer dans une propriété ou dans des locaux dont l'entrée lui est refusée, il procède conformément aux articles 181 et 182 CPC[^20] , et dispose en cas de besoin de la force publique.
 
-oppositions au Département des finances dans les dix jours dès la clôture de l'enquête.
+###### Art. 44 Rôle du président
 
-Art. 20
+<sup>1</sup> Le président dirige les opérations du tribunal et pourvoit à l'exécution des mesures d'instruction.
 
-b) A l'instance d'une commune 1
+<sup>2</sup> Il assigne par mandat tous ceux qui doivent comparaître aux audiences.
 
-1 Si l'expropriation est demandée par une commune, une association de communes ou une fraction de
+###### Art. 45 Plaidoiries
 
-commune, l'autorité exécutive transmet le dossier au Département des finances en y joignant son
-préavis sur les oppositions et en le requérant de déclarer l'intérêt public du projet.
-2 Si cette transmission n'a pas lieu dans les trois mois dès la clôture de l'enquête, le projet
+<sup>1</sup> Les preuves étant administrées, les parties peuvent faire valoir leurs moyens avant la clôture des débats.
 
-d'expropriation est réputé abandonné.
+<sup>2</sup> Jusqu'à la clôture des débats, les conclusions peuvent être réduites, modifiées ou augmentées.
 
-3 Sur requête de l'expropriant, le Département des finances peut prolonger ce délai de trois mois pour
+###### Art. 46 Délibération et jugement
 
-des motifs importants.
+<sup>1</sup> Le tribunal délibère à huis clos. Il prend ses décisions à la majorité.
 
-Art. 21
+<sup>2</sup> Il statue librement sans être lié par les moyens ni par les conclusions des parties.
 
-c) A l'instance d'une autre personne 1
+<sup>3</sup> Le jugement est signé par le président et le secrétaire.
 
-1 Si l'expropriation est demandée par une autre personne de droit public ou de droit privé, le greffe
+###### Art. 47 Contenu du jugement
 
-municipal lui transmet le dossier dans les dix jours dès la clôture de l'enquête.
+<sup>1</sup> Le tribunal doit statuer sur les réclamations de tout intervenant qui s'est annoncé avant la clôture des débats.
 
-2 L'expropriant requiert le Département des finances de déclarer l'intérêt public de son projet, par
+<sup>2</sup> Il précise les éléments de ses évaluations et appréciations.
 
-mémoire donnant son préavis sur les oppositions et observations intervenues; il y joint le dossier.
-3 Si cette requête n'est pas déposée dans un délai de trois mois dès la réception du dossier, le projet
+<sup>3</sup> Les terrains expropriés sont taxés au mètre carré spécialement pour chaque immeuble.
 
-d'expropriation est réputé abandonné.
+###### Art. 48 Constatations des engagements de l'expropriant
 
-4 Sur requête de l'expropriant, le Département des finances peut prolonger ce délai de trois mois pour
+<sup>1</sup> Le jugement constate de manière précise les engagements que l'expropriant a pris, notamment au sujet de l'exécution de l'entreprise et de l'établissement ou du rétablissement des voies d'accès, canalisations et clôtures, ainsi que de l'enlèvement des matériaux. A défaut d'engagement, il ordonne ces mesures.
 
-des motifs importants.
+###### Art. 49 Dépens
 
-Art. 22
+<sup>1</sup> Le tribunal peut allouer aux expropriés des dépens dont il fixe le montant.
 
-Instruction devant le Département des finances 1
+###### Art. 50 Frais
 
-1 Le Département des finances communique aux opposants le mémoire de l'expropriant et leur fixe un
+<sup>1</sup> Les frais et débours de la procédure font l'objet d'une liste arrêtée par le président.
 
-délai de vingt jours pour motiver leur opposition.
+<sup>2</sup> Ils sont supportées par l'expropriant.
 
-2 Il procède à l'inspection locale et à l'audition des opposants qui le requièrent.
-3 Il peut renoncer à ces opérations si elles sont superflues pour statuer sur l'intérêt public du projet et
+###### Art. 51 Communication du jugement
 
-l'emprise, seul le montant des indemnités étant litigieux.
+<sup>1</sup> Le président fait notifier à chaque partie, sous pli recommandé, une copie complète du jugement dans la mesure où il la concerne, en lui indiquant la forme et le délai de recours.
 
-1
+<sup>2</sup> La liste prévue par l'article 50, alinéa 1, est adressée dans les mêmes formes à l'expropriant.
 
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
+<sup>3</sup> Sur requête des parties, le tribunal peut leur communiquer le dispositif de son jugement avant la rédaction des motifs.
 
-5
+## Chapitre III Recours au Tribunal cantonal
 
-Art. 23
+###### Art. 52 Droit de recours
 
-Décision du Département des finances 1
+<sup>1</sup> Le droit de recours appartient à l'expropriant et aux expropriés, que les parties aient procédé ou non devant le tribunal d'expropriation.
 
-1 Le Département des finances statue dans un délai de quatre mois dès la réception du dossier, délai
+<sup>2</sup> Les parties peuvent interjeter appel au Tribunal cantonal du jugement rendu par le tribunal ou par le président statuant en application de l'article 31, alinéa 2, pour le faire réformer.
 
-qui peut être prolongé de deux mois au plus, d'entente entre le Département des finances et
-l'expropriant.
+<sup>3</sup> Elles peuvent en faire prononcer la nullité pour cause d'incompétence, ou pour violation des règles essentielles de la procédure, lorsque l'informalité est de nature à influer sur le jugement et ne peut être réparée dans la procédure d'appel.
 
-2 Si le Département des finances n'admet pas l'intérêt public, l'instant à l'expropriation est chargé des
+<sup>4</sup> Il y a recours incident au Tribunal cantonal contre la décision du président de statuer seul (art. 31, al. 2) et du tribunal ordonnant ou refusant la suspension de la procédure.
 
-frais d'enquête. La mention «Expropriation» est radiée au registre foncier. Des dépens ne sont alloués
-qu'à titre exceptionnel.
-3 Si le Département des finances admet l'intérêt public, il détermine les emprises en veillant à ce que
+###### Art. 53 Forme[^25]
 
-l'expropriation soit contenue dans les limites de ce qu'exige l'exécution du projet. Il peut imposer des
-conditions et des restrictions ou des modifications peu importantes qui ne portent pas atteinte à des
-intérêts dignes de protection. Toute autre modification exige une nouvelle procédure dès et y compris
-la mise à l'enquête.
+<sup>1</sup> Le recours s'exerce par acte écrit, motivé et signé par la partie ou son mandataire.
 
-Art. 24
+<sup>2</sup> Il est déposé au greffe du tribunal d'arrondissement, siège du tribunal d'expropriation, en autant d'exemplaires qu'il y a d'intimés, plus un exemplaire pour l'office.
 
-Extension 1
+<sup>3</sup> L'acte de recours doit préciser les modifications que le recourant entend voir apporter au jugement de première instance, ou les motifs de nullité invoqués.
 
-1 Le Département des finances peut étendre l'expropriation à l'entier d'un immeuble si un intérêt public
+###### Art. 54 Délais[^26]
 
-conjoint tel que l'aménagement d'une rue, d'une place ou d'un quartier le justifie ou si la parcelle
-restante est trop petite pour être utilisée économiquement, notamment pour recevoir une construction
-convenable et harmonisée aux immeubles voisins.
+<sup>1</sup> Le délai de recours est de trente jours dès la réception du jugement rédigé.
 
-Art. 25
+<sup>2</sup> Dans les cas prévus par l'article 52, alinéa 4, le délai est de dix jours dès la réception de la décision critiquée.
 
-Communication de la décision 1
+<sup>3</sup> Si le recours est envoyé en temps utile au Tribunal cantonal, le délai est sauvegardé.
 
-1 La décision du Département des finances est communiquée, par lettre recommandée portant
+<sup>4</sup> Si le mandataire du recourant ne produit pas sa procuration avec l'acte de recours, le greffier du tribunal d'arrondissement lui fixe un délai pour la produire. Si ce délai est respecté, le recours est recevable.
 
-l'indication de la voie et du délai de recours,
--
+###### Art. 55 Communication à la partie adverse[^27]
 
-à l'expropriant, ainsi qu'aux autres personnes ayant qualité pour recourir;
+<sup>1</sup> Le greffier du tribunal d'arrondissement communique un exemplaire du recours à la partie intimée en lui indiquant les droits qui découlent pour elle de l'article suivant. Il transmet le dossier complet au Tribunal cantonal.
 
--
+###### Art. 56 Contre-mémoire et recours joint
 
-aux personnes ayant formulé une opposition ou une observation.
+<sup>1</sup> L'intimé peut, dans les trente jours dès la communication du recours, déposer au Tribunal cantonal un mémoire comportant ses déterminations.
 
-Art. 26
+<sup>2</sup> Il peut en outre exercer un recours joint en prenant des conclusions motivées pour demander de son côté la réforme du jugement.
 
-…1
+<sup>3</sup> Les conclusions prises par voie de jonction tombent si le recours principal est retiré ou écarté préjudiciellement.
 
-Art. 27
+###### Art. 57 Requête de complément d'instruction
 
-Transmission à l'autorité d'estimation 1
+<sup>1</sup> Les parties ont le droit de produire des pièces et de requérir de nouveaux procédés d'instruction.
 
-1 Lorsque la décision du Département des finances est devenue définitive et que toutes les indemnités
+###### Art. 58 Mesures d'instruction
 
-n'ont pu être fixées à l'amiable, il la transmet avec le dossier au président du tribunal compétent pour
-former le tribunal d'expropriation.
+<sup>1</sup> Sur le vu des mémoires, le Tribunal cantonal décide à huis clos des procédés d'instruction à entreprendre et fixe le déroulement de la procédure.
 
-1
+<sup>2</sup> Si les parties le requièrent, il doit les entendre et les autoriser à plaider sur le fond.
 
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
+###### Art. 59 Arrêt
 
-6
+<sup>1</sup> Le Tribunal cantonal délibère et statue à huis clos. Il est tenu par les conclusions des parties.
 
-Art. 28
+###### Art. 60 Frais et dépens
 
-…1
+<sup>1</sup> Les frais et dépens de seconde instance suivent le sort du recours.
 
-Titre III
+###### Art. 61 Notification[^28]
 
-Procédure d'estimation
+<sup>1</sup> Une copie de l'arrêt est notifiée aux parties.
 
-Chapitre I
+<sup>2</sup> Une copie est jointe au dossier qui est retourné au greffe du tribunal d'arrondissement pour qu'il le conserve dans ses archives.
 
-Autorités compétentes
+###### Art. 62 Recours sur frais
 
-Art. 29
+<sup>1</sup> L'expropriant peut recourir au président du Tribunal cantonal contre la liste de frais prévue à l'article 50 dans les dix jours dès la notification de cette liste.
 
-Première instance 3
+<sup>2</sup> Le recours s'exerce par mémoire. Le président du Tribunal cantonal statue à huis clos.
 
-a) Tribunal d'expropriation
+# Titre IV Fixation des indemnités
 
-1 La fixation des indemnités d'expropriation est de la compétence d'un tribunal composé du président
+###### Art. 63 Evaluation en général
 
-du tribunal d'arrondissement et de deux assesseurs.
+<sup>1</sup> Le préjudice subi par l'exproprié doit être évalué dans tous ses éléments, de manière que l'indemnité soit adaptée à l'intérêt de l'exproprié à être maintenu dans ses droits.
 
-2 Les personnes qui peuvent être désignées comme assesseurs sont nommées pour tout le canton par
+<sup>2</sup> Il est tenu compte notamment:
 
-le Tribunal cantonal. Elles sont magistrats judiciaires dans l'exercice de leur charge.
+- 1. de la valeur vénale de la chose ou du droit exproprié;
+- 2. de la dépréciation que peut subir la portion d'immeuble dont l'exproprié demeure propriétaire, ou des immeubles dont il reste propriétaire lorsque l'emprise ne porte que sur une partie de plusieurs immeubles formant un tout économique;
+- 3. de tout autre préjudice qui d'après le cours normal des choses est une conséquence de l'expropriation (frais de déménagement, de déplacement d'un commerce ou d'une industrie, chômage, dépréciation de marchandises ou d'objets mobiliers, manque à gagner, perte de clientèle, etc.).
 
-3 Le président peut exceptionnellement désigner un assesseur ad hoc, avec l'accord du Tribunal
+<sup>3</sup> Les indemnités allouées de ces divers chefs de dommages doivent autant que possible être estimées et fixées séparément.
 
-cantonal.
+<sup>4</sup> Elles sont arrêtées à leur valeur au jour du jugement de première instance ou au jour de la prise de possession, si celle-ci a été anticipée.
 
-Art. 30
+###### Art. 64 Valeur vénale
 
-b) Compétences locales 3, 4
+<sup>1</sup> L'estimation des immeubles se fait avec tous leurs avantages et toutes leurs charges au jour du jugement.
 
-1 Le président du tribunal compétent pour former et présider le tribunal d'expropriation est celui de
+<sup>2</sup> La possibilité d'une utilisation plus lucrative doit être prise en considération dans la mesure où elle est de nature à influer sur la valeur vénale comme un élément de plus-value actuelle.
 
-l'arrondissement où sont situés les immeubles à estimer ou la majeure partie de ces immeubles
-d'après l'estimation fiscale.
-1bis Aucune prorogation de for n'est autorisée.
-2 Le tribunal se constitue et a son siège au tribunal d'arrondissement ainsi déterminé.
-3 Il dispose du greffe du tribunal d'arrondissement.
+<sup>3</sup> Les restrictions de droit public à la propriété sont également prises en considération dans la mesure où elles diminuent la valeur de l'immeuble.
 
-Art. 31
+<sup>4</sup> Si ces restrictions équivalent dans leurs effets à une expropriation, elles entraînent toutefois une indemnité en application des articles 116 et suivants.
 
-c) Constitution du tribunal d'expropriation 3
+<sup>5</sup> Si une telle indemnité a déjà été allouée pour l'immeuble en cause, l'exproprié ne peut l'obtenir à nouveau.
 
-1 Au moment où il reçoit le dossier du Conseil d'Etat, le président désigne deux assesseurs et deux
+###### Art. 65 Allocations inadmissibles
 
-suppléants parmi les personnes nommées par le Tribunal cantonal en application de l'article 29, alinéa
-2.
-2 Pour les affaires dont la valeur litigieuse ne dépasse pas 30 000 francs, le président siège seul.
-3 Il désigne un secrétaire.
+<sup>1</sup> La valeur d'affection n'entre pas en ligne de compte.
 
-Art. 32
+<sup>2</sup> Il en va de même d'ouvrages, aménagements, plantations et autres dont il apparaît qu'ils ont été faits en vue de l'expropriation et à l'effet d'en aggraver les conditions, ou de ceux qui ont été autorisés à titre précaire.
 
-Seconde instance
+<sup>3</sup> Il n'est tenu compte ni de l'augmentation de valeur due à la perspective de l'exécution de l'ouvrage donnant lieu à l'expropriation, ni de la diminution de valeur que cette perspective pourrait avoir causée.
 
-1 Le Tribunal cantonal connaît des recours contre les jugements du tribunal d'expropriation ou du
+<sup>4</sup> Les servitudes ayant perdu toute utilité (art. 736 CC[^29] ) et les inscriptions au registre foncier ayant perdu toute valeur juridique (art. 976 CC) ne donnent lieu à aucune indemnité.
 
-président statuant seul (art. 31, al. 2).
+###### Art. 66 Dépréciation des parcelles restantes
 
-1
-3
-4
+<sup>1</sup> L'indemnité de dépréciation due en cas d'expropriation partielle est fixée en proportion de la moins-value des parcelles restantes, si cette moins-value est une conséquence de l'expropriation ou de l'exécution de l'ouvrage qui y donnent lieu.
 
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+<sup>2</sup> Si par suite des travaux l'exproprié se trouve libéré de servitudes qui n'avaient pas perdu toute utilité, il en est tenu compte pour diminuer l'indemnité.
 
-7
+###### Art. 67 Travaux nécessités par l'expropriation
 
-Chapitre II
-Art. 33
+<sup>1</sup> L'expropriant doit en outre réparation du dommage temporaire que peuvent causer les travaux nécessaires à l'établissement des projets à mettre à l'enquête, et de ceux qui sont ordonnés par l'autorité compétente pendant la procédure.
 
-Procédure devant le tribunal
+<sup>2</sup> Il en va de même du dommage temporaire causé par l'exécution des travaux (dépôt de matériel, occupation du terrain, troubles graves à l'utilisation de la propriété, etc.).
 
-Offres de l'expropriant
+###### Art. 68 Réparation en nature – a) Aménagements
 
-1 En même temps qu'il désigne les assesseurs, le président fixe à l'expropriant un délai de trente jours
+<sup>1</sup> L'expropriant doit remettre les lieux en état, en particulier remplacer de façon complète les ouvrages, aménagements, constructions, tels que clôtures, voies d'accès, canalisations, et établir ceux que le nouvel état rend nécessaires. L'article 45 de la loi sur les routes[^30] est réservé.
 
-pour indiquer la valeur vénale de base qu'il offre de payer pour les immeubles.
-2 L'expropriant peut articuler des offres plus détaillées ou plus étendues.
+<sup>2</sup> A défaut de convention ou de décision contraire, la charge de l'entretien de ces ouvrages incombe au propriétaire du sol sur lequel ils sont établis.
 
-Art. 34
+###### Art. 69 b) Parties intégrantes et accessoires
 
-Ordonnance d'ouverture de la procédure
+<sup>1</sup> Les parties intégrantes et les accessoires d'un immeuble exproprié susceptibles d'en être séparés sans frais excessifs sont remis à l'exproprié lorsqu'ils ne sont pas nécessaires à l'entreprise de l'expropriant et lorsqu'ils peuvent être employés utilement par l'exproprié, indépendamment de la chose principale.
 
-a) Publication
+###### Art. 70 Droit d'extension – a) De l'exproprié
 
-1 Le dossier ainsi complété, le président rend une ordonnance à l'effet:
+<sup>1</sup> L'exproprié propriétaire d'immeubles atteints par une expropriation partielle a le droit de requérir l'expropriation du tout si l'emprise est de nature à empêcher l'utilisation du solde selon sa destination ou à la gêner dans une trop large mesure.
 
-1.
+<sup>2</sup> Dans les mêmes conditions, il peut demander l'expropriation du fonds alors que l'expropriant ne réclame que la constitution d'une servitude.
 
-de porter l'ouverture de la procédure d'estimation à la connaissance des intéressés;
+###### Art. 71 b) De l'expropriant
 
-2.
+<sup>1</sup> L'expropriant a le droit de requérir, suivant le résultat des estimations, que l'expropriation soit étendue:
 
-de publier la composition du tribunal d'expropriation;
+- 1. à la totalité d'un immeuble ou d'un ensemble d'immeubles formant un tout, lorsque l'indemnité à payer pour la dépréciation des parties restantes atteint un chiffre excessif au regard de la valeur de celles-ci;
+- 2. à la propriété d'un immeuble lorsque l'indemnité à payer pour la constitution d'une servitude passive ou pour la suppression d'une servitude active atteint un chiffre excessif au regard de la valeur de l'immeuble.
 
-3.
+<sup>2</sup> Il est tenu compte équitablement de l'intérêt de l'exproprié.
 
-de faire savoir à tous les intéressés qu'ils peuvent déposer des mémoires dans les trente jours pour
-prendre des conclusions, se déterminer sur les offres qui leur sont faites et réclamer des indemnités,
-même s'ils n'ont pas été mis en cause par l'expropriant.
+###### Art. 72 c) Mode de procéder
 
-2 Cette ordonnance est publiée dans la «Feuille des Avis officiels». Le président peut ordonner une
+<sup>1</sup> L'expropriant ou l'exproprié qui entend bénéficier du droit d'extension doit demander au tribunal de déclarer si et dans quelle mesure l'exercice de ce droit est justifié, et de fixer les indemnités dues dans cette éventualité.
 
-publicité plus étendue.
+<sup>2</sup> L'expropriant peut encore formuler cette demande au tribunal ou y renoncer dans le délai de recours. La procédure de recours est alors suspendue jusqu'à la nouvelle décision du tribunal.
 
-Art. 35
+###### Art. 73 Accords amiables
 
-b) Notification aux personnes mises en cause
+<sup>1</sup> Les indemnités d'expropriation peuvent être fixées par convention entre les parties. La convention n'a d'effets qu'à l'égard de ceux qui y ont concouru.
 
-1 L'ordonnance est en outre notifiée sous pli recommandé à l'expropriant et aux personnes mises en
+<sup>2</sup> Si la convention est conclue dans les trois mois qui précèdent l'ouverture de l'enquête, pendant la procédure et avant le jugement définitif, la forme écrite suffit à lui donner les effets d'un prononcé d'estimation lorsqu'elle ne formule pas des réserves ou conditions contraires.
 
-cause par lui, avec l'indication pour ces dernières des offres faites à chacune d'elles par l'expropriant.
+<sup>3</sup> Les conventions ayant pour objet des immeubles doivent revêtir la forme authentique si elles sont conclues en dehors de la période définie à l'alinéa précédent.
 
-Art. 36
+###### Art. 74 Renvoi de la fixation de l'indemnité
 
-Récusation 4
+<sup>1</sup> Si le dommage subi par l'exproprié ne peut être évalué avec certitude, le tribunal peut décider que la fixation de l'indemnité sera renvoyée après l'achèvement des travaux.
 
-1 La récusation du président ou des membres du tribunal peut être demandée pour les motifs prévus à
+<sup>2</sup> Il est alors procédé comme en matière de prise de possession anticipée (art. 94).
 
-l'article 47 du Code de procédure civile suisse (CPC)[D] .
+# Titre V Exécution de l'expropriation
 
-2 La demande de récusation doit ête présentée dans les dix jours dès la connaissance du motif de
+## Chapitre I Paiements
 
-récusation.
+###### Art. 75 Indemnités à payer directement
 
-3 Elle est adressée au Tribunal cantonal si elle vise le président et au président si elle vise un
+<sup>1</sup> L'expropriant verse directement aux expropriés:
 
-assesseur.
-4…
+- les indemnités fixées en application de l'article 63, chiffre 3;
+- les indemnités aux locataires et fermiers;
+- les dépens.
 
-[D] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+<sup>2</sup> L'exécution forcée est régie par la loi fédérale sur la poursuite pour dettes et la faillite[^31] .
 
-Art. 37
+###### Art. 76 Exécution des obligations de faire
 
-Communication des mémoires
+<sup>1</sup> Lorsque l'expropriant tarde à s'acquitter des prestations prévues à l'article 48, le président du tribunal d'expropriation lui fixe, à la requête de l'ayant droit, un délai convenable pour s'exécuter en lui notifiant que, à ce défaut, les travaux pourront être exécutés par l'ayant droit aux frais de l'expropriant. Dans ce cas, l'ayant droit peut exiger de l'expropriant une avance convenable que fixe le président du tribunal d'expropriation en cas de contestation.
 
-1 Le président fait communiquer à l'expropriant les mémoires et interventions des expropriés.
+###### Art. 77 Indemnités concernant les immeubles
 
-4
+<sup>1</sup> L'expropriant verse au Département des finances pour le compte des ayants droit les indemnités d'expropriation pour un immeuble ou un droit réel sur un immeuble, ainsi que les indemnités de dépréciation pour la partie restante d'un immeuble.
 
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+<sup>2</sup> Le Département des finances dépose les sommes reçues de ce chef sur un compte à vue.
 
-8
+###### Art. 78 Délai[^32]
 
-Art. 38
+<sup>1</sup> Ces versements doivent intervenir dans les six mois dès la fixation définitive de toutes les indemnités dues à l'ensemble des intéressés. Ce délai peut être prolongé par le Conseil d'Etat.
 
-Instruction obligatoire
+<sup>2</sup> Les sommes dues aux expropriés portent intérêt au taux usuel dès leur fixation définitive.
 
-1 Le tribunal est tenu:
+<sup>3</sup> Le taux usuel est celui pratiqué par la Banque cantonale vaudoise pour les emprunts hypothécaires en premier rang à la date du jugement définitif et exécutoire.
 
-1.
+###### Art. 79 Vérification administrative
 
-de procéder à l'inspection des immeubles qu'il est appelé à évaluer ou qui font l'objet de droits à
-estimer;
+<sup>1</sup> En versant les indemnités prévues à l'article 77, alinéa 1, l'expropriant remet au Département des finances:
 
-2.
+- 1. les jugements définitifs ou les conventions amiables fixant les indemnités;
+- 2. une réquisition pour le registre foncier tendant au transfert des immeubles ou droits immobiliers objets de l'expropriation, à la radiation ou modification des servitudes, charges foncières, mentions, annotations et inscriptions de gages immobiliers grevant les immeubles expropriés.
 
-de convoquer les parties à ces inspections et de les entendre sur place, elles ou leurs conseils;
+<sup>2</sup> Le Département des finances vérifie l'exactitude du montant des indemnités versées puis transmet le dossier au conservateur du registre foncier.
 
-3.
+###### Art. 80 Communication aux expropriés
 
-de verbaliser les conclusions que les parties formulent au moment de leur audition.
+<sup>1</sup> Le conservateur du registre foncier informe l'exproprié du paiement en lui notifiant que la procédure de répartition est ouverte et qu'il a un délai de vingt jours pour contester l'exactitude du montant versé pour lui.
 
-Art. 39
+<sup>2</sup> L'intérêt prévu par l'article 78, alinéa 2, cesse de courir.
 
-Procédure d'office
+###### Art. 81 Contestation[^33]
 
-1 Pour le reste, le tribunal décide librement de l'instruction qu'il convient de faire. Il n'est pas limité par
+<sup>1</sup> L'exproprié qui conteste le montant du versement le concernant ouvre action contre l'expropriant dans les formes de la procédure simplifiée du droit fédéral, applicable à titre supplétif, devant le juge civil du for de l'expropriation. Aucune prorogation de for n'est admise.
 
-les allégations des parties et ordonne la preuve des faits pertinents.
+<sup>2</sup> En cas d'ouverture d'action, la procédure de répartition est suspendue en ce qui concerne l'indemnité litigieuse jusqu'à droit connu. Le juge avise le conservateur du registre foncier tant de l'ouverture que de l'issue du procès.
 
-2 Il procède même en l'absence des parties, pourvu qu'elles aient été régulièrement convoquées.
-3 Lorsqu'un délai expire entre le 10 juillet et le 31 août compris, il est de plein droit reporté au 10
+###### Art. 82 Sommation de produire
 
-septembre. Des audiences peuvent être tenues durant cette période.
+<sup>1</sup> Simultanément à la notification prévue par l'article 80, le conservateur du registre foncier somme tous les tiers qui ont des droits sur les immeubles expropriés de faire connaître leurs prétentions sur les indemnités dans un délai de vingt jours, à défaut de quoi il ne sera tenu compte de leurs droits que dans la mesure où ils sont révélés par le registre foncier.
 
-Art. 40
+###### Art. 83 Répartition amiable
 
-Production de pièces 4
+<sup>1</sup> Simultanément à la notification prévue par l'article 80, le conservateur du registre foncier informe l'exproprié qu'il peut lui annoncer dans les vingt jours son intention de produire une convention écrite signée par tous les titulaires de droits réels sur l'immeuble exproprié, fixant la répartition de l'indemnité entre eux.
 
-1 Le tribunal prend connaissance des pièces que lui remettent les parties. Il peut ordonner la production
+<sup>2</sup> Si l'exproprié fait usage de cette faculté, le conservateur du registre foncier lui fixe un délai convenable, de trois mois au moins, pour lui produire cette convention.
 
-de pièces par les parties ou par des tiers, aux conditions du CPC[D] .
+<sup>3</sup> Il verse alors l'indemnité conformément à la convention.
 
-[D] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+###### Art. 84 Tableau de collocation
 
-Art. 41
+<sup>1</sup> A défaut d'accord entre les intéressés, le conservateur du registre foncier dresse un tableau de répartition de l'indemnité entre les titulaires de droits sur l'immeuble exproprié; il se conforme à la loi civile.
 
-Expertises 4
+<sup>2</sup> Il informe l'exproprié et les autres intéressés du dépôt de ce tableau par lettre recommandée avec avis que sa décision deviendra définitive si elle n'est pas attaquée dans un délai de vingt jours.
 
-1 Dans la mesure où il s'agit de trancher des questions techniques qui échappent à ses connaissances,
+###### Art. 85 Action en modification du tableau de collocation[^34]
 
-le tribunal peut mettre en œuvre un expert. Les articles 183 à 188 du CPC[D] sont applicables par
-analogie.
+<sup>1</sup> Tout intéressé peut attaquer le tableau de collocation devant le juge civil du for de l'expropriation, dans les formes de la procédure simplifiée du droit fédéral applicable à titre supplétif. Aucune prorogation de for n'est admise.
 
-2 Le tribunal formule les questions à soumettre à l'expert et décide si celui-ci déposera un rapport écrit
+<sup>2</sup> L'action est ouverte dans le délai prévu à l'article 84 contre tous ceux dont la collocation serait modifiée en cas d'admission des conclusions du demandeur.
 
-ou répondra verbalement en audience.
+<sup>3</sup> L'article 81, alinéa 2, est applicable par analogie.
 
-3 Dans les affaires de minime importance, le rapport est toujours oral.
-4 Les conclusions d'un rapport oral sont ténorisées au procès-verbal.
+###### Art. 86 Paiement
 
-[D] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+<sup>1</sup> Le conservateur du registre foncier paie aux titulaires de droits de gage, de charges foncières et d'usufruits les montants qui leur sont attribués aussitôt que leur collocation est devenue définitive et qu'ils ont produit leurs titres.
 
-Art. 42
+<sup>2</sup> Les montants afférents aux titres de gage non produits sont consignés.
 
-Témoins 4
+<sup>3</sup> Le solde est versé à l'exproprié.
 
-1 Le tribunal peut entendre des témoins. Les articles 160 à 167, 169 à 176 CPC[D] sont applicables.
+###### Art. 87 Règlement d'application
 
-[D] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+<sup>1</sup> Le Conseil d'Etat peut préciser par voie de règlement[^35] les modalités de la procédure de paiement; il peut déléguer cette compétence, en tout ou en partie, au Département des finances.
 
-4
+## Chapitre II Effets de l'exécution
 
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+###### Art. 88 Perfection de l'expropriation
 
-9
+<sup>1</sup> L'expropriation est parfaite du jour où le conservateur du registre foncier a envoyé l'avis prévu par l'article 80.
 
-Art. 43
+<sup>2</sup> La propriété des immeubles et les droits expropriés sont alors acquis à l'expropriant, indépendamment des mutations et radiations à faire au registre foncier ou du transfert de la possession.
 
-Autres mesures d'instruction 4
+###### Art. 89 Mise à jour du registre foncier et des titres
 
-1 Le tribunal peut ordonner à l'expropriant le piquetage, l'établissement de profils, balises, cotes et
+<sup>1</sup> Après avoir procédé aux répartitions ou aux consignations dont il est chargé, le conservateur du registre foncier pourvoit aux modifications et radiations nécessaires, à la rectification ou à la cancellation des titres de gage, à la radiation de la mention «Expropriation».
 
-autres travaux propres à l'éclairer sur les modifications que l'entreprise apportera à l'état des lieux.
-2 Si le tribunal doit pénétrer dans une propriété ou dans des locaux dont l'entrée lui est refusée, il
+<sup>2</sup> Le Conseil d'Etat peut préciser par voie de règlement les modalités de ces opérations; il peut déléguer cette compétence, en tout ou en partie, au Département des finances.
 
-procède conformément aux articles 181 et 182 CPC[D] , et dispose en cas de besoin de la force
-publique.
+## Chapitre III Prise de possession
 
-[D] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+###### Art. 90 Prise de possession ordinaire – a) Règle générale
 
-Art. 44
+<sup>1</sup> Sauf convention contraire avec les intéressés, l'expropriant n'est autorisé à prendre possession des immeubles expropriés ou à exercer les droits que l'expropriation tend à lui procurer qu'à partir de la perfection de l'expropriation.
 
-Rôle du président
+###### Art. 91 b) Exception
 
-1 Le président dirige les opérations du tribunal et pourvoit à l'exécution des mesures d'instruction.
-2 Il assigne par mandat tous ceux qui doivent comparaître aux audiences.
+<sup>1</sup> Si le paiement de l'indemnité ne peut se faire que sur la base d'un plan d'abornement qui ne peut être établi avant l'exécution des travaux, l'expropriant verse au Département des finances un acompte substantiel, fixé par le tribunal, sous réserve de verser le solde après l'abornement, avec intérêt au taux usuel dès la date du versement de l'acompte.
 
-Art. 45
+<sup>2</sup> Il peut alors prendre possession des immeubles dès que le versement de l'acompte a été contrôlé par le Département des finances.
 
-Plaidoiries
+<sup>3</sup> Les articles 80 et suivants sont applicables.
 
-1 Les preuves étant administrées, les parties peuvent faire valoir leurs moyens avant la clôture des
+###### Art. 92 Prise de possession anticipée[^36] – a) Décision du Département des finances
 
-débats.
+<sup>1</sup> Lorsqu'il est urgent, pour sauvegarder un intérêt public, d'exécuter un projet qui donne lieu à l'expropriation, le Département des finances peut autoriser l'expropriant à prendre possession de tout ou partie des immeubles avant le transfert de propriété et à exercer par anticipation les droits que l'expropriation a pour but de lui transférer.
 
-2 Jusqu'à la clôture des débats, les conclusions peuvent être réduites, modifiées ou augmentées.
+<sup>2</sup> La prise de possession ne peut être autorisée qu'une fois définitive la décision du Département des finances sur l'intérêt public (art. 23 et 24).
 
-Art. 46
+###### Art. 93 b) Procédure devant le tribunal d'expropriation[^37]
 
-Délibération et jugement
+<sup>1</sup> Lorsqu'il autorise la prise de possession anticipée, le Département des finances saisit le président du tribunal désigné à l'article 30.
 
-1 Le tribunal délibère à huis clos. Il prend ses décisions à la majorité.
-2 Il statue librement sans être lié par les moyens ni par les conclusions des parties.
-3 Le jugement est signé par le président et le secrétaire.
+<sup>2</sup> Le cas échéant, le président constitue le tribunal d'expropriation.
 
-Art. 47
+<sup>3</sup> Le tribunal procède à l'inspection locale et entend les expropriés.
 
-Contenu du jugement
+<sup>4</sup> Il fait exécuter les mesures nécessaires (photographies, croquis, etc.) pour lui permettre de fixer ensuite les indemnités.
 
-1 Le tribunal doit statuer sur les réclamations de tout intervenant qui s'est annoncé avant la clôture des
+###### Art. 94 c) Ordonnance du tribunal[^38]
 
-débats.
+<sup>1</sup> Dans les trois mois dès la réception de la décision du Département des finances, le tribunal rend une ordonnance non motivée qui détermine:
 
-2 Il précise les éléments de ses évaluations et appréciations.
-3 Les terrains expropriés sont taxés au mètre carré spécialement pour chaque immeuble.
+- 1. les sûretés que l'expropriant doit déposer au Département des finances s'il n'est ni une commune ni l'Etat;
+- 2. le montant qu'il doit verser directement aux expropriés, sous réserve d'imputation, pour couvrir leurs frais de déménagement, de déplacement et autres que la dépossession entraîne;
+- 3. le montant des acomptes substantiels qu'il doit verser au Département des finances sur la valeur des immeubles.
 
-Art. 48
+###### Art. 95 d) Effets
 
-Constatations des engagements de l'expropriant
+<sup>1</sup> L'expropriant ne peut prendre possession des biens à exproprier qu'après avoir exécuté l'ordonnance du tribunal.
 
-1 Le jugement constate de manière précise les engagements que l'expropriant a pris, notamment au
+<sup>2</sup> Les articles 79 à 86 sont applicables à la répartition des acomptes.
 
-sujet de l'exécution de l'entreprise et de l'établissement ou du rétablissement des voies d'accès,
-canalisations et clôtures, ainsi que de l'enlèvement des matériaux. A défaut d'engagement, il ordonne
-ces mesures.
+<sup>3</sup> L'expropriant doit l'intérêt au taux usuel dès la prise de possession anticipée sur toutes plus amples indemnités qui seront fixées par le jugement.
 
-4
+# Titre VI Abandon de l'expropriation et rétrocession
 
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+## Chapitre I Abandon de l'expropriation
 
-10
+###### Art. 96 Abandon exprès
 
-Art. 49
+<sup>1</sup> L'expropriant peut renoncer à l'expropriation jusqu'à sa perfection (art. 88).
 
-Dépens
+<sup>2</sup> En cas de prise de possession anticipée, il ne peut plus y renoncer après le versement des acomptes substantiels.
 
-1 Le tribunal peut allouer aux expropriés des dépens dont il fixe le montant.
+<sup>3</sup> Il notifie son abandon au Département des finances, ou au président du tribunal d'expropriation pendant la procédure d'estimation.
 
-Art. 50
+###### Art. 97 Abandon tacite[^39]
 
-Frais
+<sup>1</sup> L'expropriant est censé renoncer à l'expropriation si, malgré un rappel de l'autorité prévue par l'article 98, mentionnant la sanction ici prévue:
 
-1 Les frais et débours de la procédure font l'objet d'une liste arrêtée par le président.
-2 Ils sont supportées par l'expropriant.
+- 1. il n'utilise pas les délais pour transmettre le dossier d'enquête au Département des finances ou pour requérir sa décision (art. 20 et 21) ou, s'agissant d'une enquête ouverte à l'instance de l'Etat, si le Département des finances ne statue pas dans le délai de l'article 23, alinéa premier;
+- 2. il n'utilise pas le délai fixé par le président du tribunal d'expropriation pour formuler ses offres (art. 33);
+- 3. il ne verse pas les indemnités dues aux intéressés au Département des finances dans le délai prescrit par l'article 78.
 
-Art. 51
+###### Art. 98 Communication de la renonciation
 
-Communication du jugement
+<sup>1</sup> La notification de l'abandon de l'expropriation est faite aux expropriés par le Département des finances ou, pendant la procédure d'estimation, par le président du tribunal d'expropriation.
 
-1 Le président fait notifier à chaque partie, sous pli recommandé, une copie complète du jugement dans
+###### Art. 99 Conséquences
 
-la mesure où il la concerne, en lui indiquant la forme et le délai de recours.
+<sup>1</sup> L'expropriant qui renonce à l'expropriation supporte, outre les frais des autorités qui ont instruit sa cause:
 
-2 La liste prévue par l'article 50, alinéa 1, est adressée dans les mêmes formes à l'expropriant.
-3 Sur requête des parties, le tribunal peut leur communiquer le dispositif de son jugement avant la
+- 1. les dépens des expropriés tant pour la procédure d'enquête que pour la procédure d'estimation;
+- 2. la réparation du dommage subi par les intéressés à raison notamment des dépenses qu'ils ont faites de bonne foi en prévision de l'expropriation (déménagement, etc.);
+- 3. la réparation du dommage causé par les restrictions au droit de propriété résultant de la mise à l'enquête.
 
-rédaction des motifs.
+<sup>2</sup> La mention «Expropriation» est radiée au registre foncier.
 
-Chapitre III
-Art. 52
+###### Art. 100 Compétence[^40]
 
-Recours au Tribunal cantonal
+<sup>1</sup> Sauf les décisions judiciaires définitives, les indemnités découlant de l'article 99 sont fixées par le président du tribunal d'arrondissement déterminé par l'article 30.
 
-Droit de recours
+<sup>2</sup> La procédure simplifiée du Code de procédure civile suisse[^20] est applicable à titre supplétif. Le président a la faculté de s'adjoindre des experts faisant office d'arbitres pour le jugement.
 
-1 Le droit de recours appartient à l'expropriant et aux expropriés, que les parties aient procédé ou non
+<sup>3</sup> Si la valeur litigieuse dépasse la compétence ordinaire du président, celui-ci est tenu de s'adjoindre deux experts faisant office d'arbitres; la valeur litigieuse se calcule par exproprié.
 
-devant le tribunal d'expropriation.
+###### Art. 101 Prescription
 
-2 Les parties peuvent interjeter appel au Tribunal cantonal du jugement rendu par le tribunal ou par le
+<sup>1</sup> L'action de l'exproprié lésé par l'abandon de l'expropriation se prescrit par un an dès la notification de cet abandon.
 
-président statuant en application de l'article 31, alinéa 2, pour le faire réformer.
+## Chapitre II Droit de réacquisition
 
-3 Elles peuvent en faire prononcer la nullité pour cause d'incompétence, ou pour violation des règles
+###### Art. 102 Conditions[^41]
 
-essentielles de la procédure, lorsque l'informalité est de nature à influer sur le jugement et ne peut être
-réparée dans la procédure d'appel.
-4 Il y a recours incident au Tribunal cantonal contre la décision du président de statuer seul (art. 31, al.
+<sup>1</sup> L'exproprié ou ses héritiers peuvent demander, contre remboursement des indemnités reçues, la rétrocession par l'expropriant des immeubles ou des droits immobiliers cédés:
 
-2) et du tribunal ordonnant ou refusant la suspension de la procédure.
+- 1. si les travaux ayant nécessité l'expropriation n'ont pas été commencés dans le délai fixé par le Département des finances à la requête d'un exproprié;
+- 2. si tout ou partie des immeubles ou droits immobiliers cédés n'ont pas été affectés à un but d'intérêt public justifiant une expropriation;
+- 3. si, après avoir été affectés à une telle destination, les immeubles sont désaffectés et utilisés dans un but qui n'eût pas justifié d'expropriation.
 
-Art. 53
+<sup>2</sup> Si l'expropriant a fait subir aux immeubles cédés des transformations qui en ont augmenté ou diminué la valeur, il en est tenu compte pour fixer la prestation du requérant.
 
-Forme 3
+###### Art. 103 Etendue
 
-1 Le recours s'exerce par acte écrit, motivé et signé par la partie ou son mandataire.
-2 Il est déposé au greffe du tribunal d'arrondissement, siège du tribunal d'expropriation, en autant
+<sup>1</sup> Le droit de réacquisition peut s'exercer sur des immeubles qui ont été compris dans l'expropriation à la demande de l'exproprié, ainsi que sur ceux qui ont fait l'objet d'une cession amiable destinée à prévenir une procédure d'expropriation ou à y mettre fin.
 
-d'exemplaires qu'il y a d'intimés, plus un exemplaire pour l'office.
+###### Art. 104 Péremption
 
-3 L'acte de recours doit préciser les modifications que le recourant entend voir apporter au jugement de
+<sup>1</sup> Le droit de réacquisition est périmé dans le cas de l'article 102, chiffre 1, lorsque l'expropriant a commencé les travaux avant que l'exproprié lui notifie son intention de réacquérir en consignant l'indemnité allouée.
 
-première instance, ou les motifs de nullité invoqués.
+<sup>2</sup> Dans les cas de l'article 102, chiffres 2 et 3, il se périme par un an dès le moment où l'exproprié a dû savoir que les conditions du droit de réacquisition sont remplies.
 
-3
+<sup>3</sup> Dans tous les cas, le droit de réacquisition se périme par dix ans dès la perfection de l'expropriation, et par le transfert de l'immeuble à un tiers acquéreur. Dans ce dernier cas, le droit à des dommages-intérêts est réservé lorsque l'expropriant a agi contrairement aux règles de la bonne foi.
 
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
+###### Art. 105 Juridiction compétente[^42]
 
-11
+<sup>1</sup> Les contestations relatives à l'exercice du droit de réacquisition sont jugées par le président du tribunal du for impératif de l'expropriation, appliquant à la procédure simplifiée du Code de procédure civile suisse[^20] à titre supplétif.
 
-Art. 54
+<sup>2</sup> Le président doit s'adjoindre deux experts faisant office d'arbitres pour le jugement si la valeur litigieuse dépasse sa compétence ordinaire. Il n'en a que la faculté en deçà.
 
-Délais 3
+# Titre VII Règles spéciales à certaines expropriation
 
-1 Le délai de recours est de trente jours dès la réception du jugement rédigé.
-2 Dans les cas prévus par l'article 52, alinéa 4, le délai est de dix jours dès la réception de la décision
+## Chapitre I Expropriation de matériaux et expropriation temporaire
 
-critiquée.
+###### Art. 106 Définition
 
-3 Si le recours est envoyé en temps utile au Tribunal cantonal, le délai est sauvegardé.
-4 Si le mandataire du recourant ne produit pas sa procuration avec l'acte de recours, le greffier du
+<sup>1</sup> L'expropriation peut avoir pour objet l'extraction de parties intégrantes du sol ou son utilisation temporaire, sans acquisition du fonds et sans constitution de servitude.
 
-tribunal d'arrondissement lui fixe un délai pour la produire. Si ce délai est respecté, le recours est
-recevable.
+###### Art. 107 Jugement provisoire
 
-Art. 55
+<sup>1</sup> D'entrée de cause et les parties entendues, le tribunal fixe la durée de l'exploitation.
 
-Communication à la partie adverse 3
+<sup>2</sup> D'office ou sur réquisition, il peut surseoir à l'estimation de l'indemnité jusqu'à la fin de l'exploitation moyennant paiement d'acomptes.
 
-1 Le greffier du tribunal d'arrondissement communique un exemplaire du recours à la partie intimée en
+###### Art. 108 Fixation des acomptes
 
-lui indiquant les droits qui découlent pour elle de l'article suivant. Il transmet le dossier complet au
-Tribunal cantonal.
+<sup>1</sup> Le tribunal fixe le montant et la périodicité des acomptes.
 
-Art. 56
+<sup>2</sup> Leur montant doit égaler au moins ce que l'exploitation normale des matériaux, respectivement l'utilisation normale du terrain, pourrait rapporter à l'exproprié.
 
-Contre-mémoire et recours joint
+<sup>3</sup> Le tribunal peut modifier en tout temps le montant des acomptes à verser.
 
-1 L'intimé peut, dans les trente jours dès la communication du recours, déposer au Tribunal cantonal un
+<sup>4</sup> Pour le surplus, les articles 94 et 95 sont applicables par analogie.
 
-mémoire comportant ses déterminations.
+## Chapitre II Expropriation mobilière
 
-2 Il peut en outre exercer un recours joint en prenant des conclusions motivées pour demander de son
+###### Art. 109 Règles générales
 
-côté la réforme du jugement.
+<sup>1</sup> L'expropriation mobilière ne peut avoir lieu qu'en faveur de l'Etat ou d'une commune.
 
-3 Les conclusions prises par voie de jonction tombent si le recours principal est retiré ou écarté
+<sup>2</sup> Les dispositions sur l'enquête publique sont inapplicables.
 
-préjudiciellement.
+###### Art. 110 Déclaration d'intérêt public[^43]
 
-Art. 57
+<sup>1</sup> L'expropriant requiert la déclaration d'intérêt public du Département des finances. Les articles 22 à 27 et 135 à 141 sont applicables.
 
-Requête de complément d'instruction
+<sup>2</sup> Le Département des finances peut prendre préalablement les mesures nécessaires pour garantir l'exercice du droit d'expropriation.
 
-1 Les parties ont le droit de produire des pièces et de requérir de nouveaux procédés d'instruction.
+###### Art. 111 For[^44]
 
-Art. 58
+<sup>1</sup> Le président de tribunal compétent pour former et présider le tribunal d'expropriation est celui du domicile de l'exproprié.
 
-Mesures d'instruction
+<sup>2</sup> Si l'exproprié n'a pas de domicile dans le canton, le for est déterminé par la situation de l'objet à la date de la demande au Département des finances.
 
-1 Sur le vu des mémoires, le Tribunal cantonal décide à huis clos des procédés d'instruction à
+<sup>3</sup> S'il s'agit d'une propriété immatérielle dont le titulaire n'est pas domicilié dans le canton, le Département des finances fixe le for.
 
-entreprendre et fixe le déroulement de la procédure.
+<sup>4</sup> Les fors du présent article son impératifs.
 
-2 Si les parties le requièrent, il doit les entendre et les autoriser à plaider sur le fond.
+###### Art. 112 Paiement de l'indemnité
 
-Art. 59
+<sup>1</sup> Le paiement a lieu sans formalité, en mains du propriétaire.
 
-Arrêt
+<sup>2</sup> En cas de gage, d'usufruit ou de saisie, les droits des tiers sont sauvegardés, à défaut d'entente entre eux, par la consignation de l'indemnité.
 
-1 Le Tribunal cantonal délibère et statue à huis clos. Il est tenu par les conclusions des parties.
+## Chapitre III Améliorations foncières
 
-Art. 60
+###### Art. 113 Compétence du syndicat
 
-Frais et dépens
+<sup>1</sup> Lorsqu'il y a lieu de recourir à l'expropriation en matière d'améliorations foncières ou de remaniements parcellaires, le syndicat a le rôle d'expropriant.
 
-1 Les frais et dépens de seconde instance suivent le sort du recours.
+<sup>2</sup> L'indemnité d'expropriation est versée par le syndicat, par l'entreprise de grands travaux, par la commune ou par l'Etat, selon les normes de la loi sur les améliorations foncières[^45] .
 
-3
+###### Art. 114 Expropriation mettant en cause les membres du syndicat[^46]
 
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
+<sup>1</sup> Si l'expropriation ne met en cause que les membres du syndicat, le Département des finances statue sur l'intérêt public de l'expropriation en cas de contestation seulement.
 
-12
+<sup>2</sup> La commission de classification fixe les indemnités en appliquant les règles du titre IV ci-dessus.
 
-Art. 61
+###### Art. 115 Expropriation mettant en cause des tiers
 
-Notification 3
+<sup>1</sup> Si l'expropriation met en cause des propriétaires qui ne font pas partie du syndicat, la décision sur l'intérêt public est prise selon les règles du titre II ci-dessus.
 
-1 Une copie de l'arrêt est notifiée aux parties.
-2 Une copie est jointe au dossier qui est retourné au greffe du tribunal d'arrondissement pour qu'il le
+<sup>2</sup> Les indemnités sont fixées selon les règles des titres III et IV ci-dessus.
 
-conserve dans ses archives.
+# Titre VIII Expropriation matérielle
 
-Art. 62
+###### Art. 116 Action[^47]
 
-Recours sur frais
+<sup>1</sup> Celui qui estime qu'une restriction de son droit de propriété fondée sur une loi, un règlement ou un plan constitue une expropriation matérielle (art, 1 al. 3) ouvre action en paiement d'une indemnité devant le président du tribunal du lieu de situation de l'immeuble frappé de la restriction. Le for est impératif ; en cas de pluralité d'immeubles touchés à l'intérieur du canton, le for est au lieu de situation de l'immeuble touché par la restriction de la façon la plus conséquente.
 
-1 L'expropriant peut recourir au président du Tribunal cantonal contre la liste de frais prévue à l'article
+<sup>2</sup> Si la valeur litigieuse dépasse la compétence ordinaire du président, celui-ci est tenu de s'adjoindre deux experts faisant office d'arbitres.
 
-50 dans les dix jours dès la notification de cette liste.
+###### Art. 117 Qualité pour défendre
 
-2 Le recours s'exerce par mémoire. Le président du Tribunal cantonal statue à huis clos.
+<sup>1</sup> L'action est dirigée contre l'Etat lorsque la restriction découle directement d'une loi, d'un règlement ou d'un plan cantonal.
 
-Titre IV
-Art. 63
+<sup>2</sup> Elle est dirigée contre la commune lorsque la restriction découle d'un règlement ou d'un plan communal.
 
-Fixation des indemnités
-Evaluation en général
+<sup>3</sup> Elle est dirigée contre la commune également lorsque la restriction découle d'une réglementation cantonale qui s'applique à titre supplétif, à défaut de réglementation communale.
 
-1 Le préjudice subi par l'exproprié doit être évalué dans tous ses éléments, de manière que l'indemnité
+<sup>4</sup> Un exemplaire de toute demande dirigée contre la commune est notifié à l'Etat par le juge.
 
-soit adaptée à l'intérêt de l'exproprié à être maintenu dans ses droits.
-2 Il est tenu compte notamment:
+<sup>5</sup> L'autorité judiciaire est compétente pour statuer sur les recours entre la commune et l'Etat ou entre plusieurs communes.
 
-1.
+###### Art. 118 Extension
 
-de la valeur vénale de la chose ou du droit exproprié;
+<sup>1</sup> Si l'indemnité atteint un chiffre excessif au regard de la valeur de l'immeuble, l'une ou l'autre des parties peut conclure au transfert de l'immeuble au défendeur contre paiement de sa valeur au sens des articles 64 et 65.
 
-2.
+<sup>2</sup> Les parties peuvent encore prendre cette conclusion ou y renoncer dans les 30 jours dès le jugement définitif.
 
-de la dépréciation que peut subir la portion d'immeuble dont l'exproprié demeure propriétaire, ou des
-immeubles dont il reste propriétaire lorsque l'emprise ne porte que sur une partie de plusieurs
-immeubles formant un tout économique;
+<sup>3</sup> Quel que soit le moment où la demande d'extension est formulée, elle est soumise à l'autorité judiciaire de première instance.
 
-3.
+<sup>4</sup> Nonobstant la demande d'extension, le jugement sur l'indemnité devient définitif, sauf recours.
 
-de tout autre préjudice qui d'après le cours normal des choses est une conséquence de
-l'expropriation (frais de déménagement, de déplacement d'un commerce ou d'une industrie,
-chômage, dépréciation de marchandises ou d'objets mobiliers, manque à gagner, perte de clientèle,
-etc.).
+<sup>5</sup> Si la requête est présentée pendant la procédure de recours, celle-ci est suspendue jusqu'à ce que l'autorité de première instance se soit prononcée sur la demande d'extension.
 
-3 Les indemnités allouées de ces divers chefs de dommages doivent autant que possible être estimées
+<sup>6</sup> Le jugement sur la demande d'extension est toujours susceptible de recours au Tribunal cantonal.
 
-et fixées séparément.
+###### Art. 119 Prescription
 
-4 Elles sont arrêtées à leur valeur au jour du jugement de première instance ou au jour de la prise de
+<sup>1</sup> Le droit de demander une indemnité se prescrit par un an dès la décision appliquant concrètement au demandeur une restriction de droit public à la propriété.
 
-possession, si celle-ci a été anticipée.
+<sup>2</sup> Celui qui a acheté un immeuble déjà grevé d'une restriction de droit public ne peut réclamer en son nom une indemnité de ce chef.
 
-Art. 64
+###### Art. 120 Jugement
 
-Valeur vénale
+<sup>1</sup> Le dommage se détermine d'après la situation existant au jour où la restriction de droit public à la propriété est entrée en vigueur. L'indemnité fixée porte intérêt au taux usuel dès la décision appliquant concrètement au demandeur cette restriction.
 
-1 L'estimation des immeubles se fait avec tous leurs avantages et toutes leurs charges au jour du
+<sup>2</sup> Lorsque l'une des parties demande l'extension au sens de l'article 118, le tribunal statue sur le droit au transfert de la propriété et sur la valeur de l'immeuble à transférer; s'il refuse le transfert, il fixe l'indemnité due en vertu de l'alinéa premier.
 
-jugement.
+###### Art. 121 Exécution
 
-2 La possibilité d'une utilisation plus lucrative doit être prise en considération dans la mesure où elle
+<sup>1</sup> Le défendeur dépose la somme dont le jugement le déclare débiteur au Département des finances et il est procédé conformément aux articles 77 à 89, le défendeur agissant comme expropriant et le demandeur comme exproprié.
 
-est de nature à influer sur la valeur vénale comme un élément de plus-value actuelle.
+<sup>2</sup> Si le demandeur reste propriétaire de l'immeuble, le conservateur du registre foncier mentionne le versement de l'indemnité allouée pour l'immeuble.
 
-3 Les restrictions de droit public à la propriété sont également prises en considération dans la mesure
+###### Art. 122 Restitution de l'indemnité[^48]
 
-où elles diminuent la valeur de l'immeuble.
-3
+<sup>1</sup> Lorsque la restriction de droit public ayant donné lieu à indemnité est supprimée ou atténuée avant l'expiration d'un délai de dix ans dès le paiement de l'indemnité, la corporation publique qui a payé l'indemnité peut en demander le remboursement total ou partiel au propriétaire de l'immeuble en cause si celui-ci bénéficie concrètement de cette suppression ou de cette atténuation.
 
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
+<sup>2</sup> L'action est portée devant le président du tribunal d'arrondissement du for déterminé impérativement par l'article 116, la procédure simplifiée du Code de procédure civile suisse[^20] étant supplétivement applicable. Si la valeur litigieuse dépasse la compétence ordinaire du président, il est tenu de s'adjoindre deux experts faisant office d'arbitres pour le jugement ; il est libre de se les adjoindre en deçà.
 
-13
+<sup>3</sup> L'action se prescrit par un an dès la réalisation de ses conditions.
 
-4 Si ces restrictions équivalent dans leurs effets à une expropriation, elles entraînent toutefois une
+###### Art. 123 Garantie[^49]
 
-indemnité en application des articles 116 et suivants.
+<sup>1</sup> La corporation publique est au bénéfice d'une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois[^50] pour garantir l'exécution du paiement. L'hypothèque est inscrite au registre foncier sur réquisition du département en charge des questions d'expropriation ou de la municipalité indiquant le nom du débiteur et l'immeuble grevé. Sa durée est de dix ans.
 
-5 Si une telle indemnité a déjà été allouée pour l'immeuble en cause, l'exproprié ne peut l'obtenir à
+<sup>2</sup> La réquisition est accompagnée d'une expédition du jugement exécutoire.
 
-nouveau.
+###### Art. 124 Concours avec une expropriation formelle
 
-Art. 65
+<sup>1</sup> Lorsqu'un intéressé demande une indemnité pour expropriation matérielle au cours d'une expropriation formelle, les autorités d'estimation prévues par le titre III ci-dessus sont compétentes pour statuer.
 
-Allocations inadmissibles
+###### Art. 124a Exclusion de l'application du titre VIII[^51]
 
-1 La valeur d'affection n'entre pas en ligne de compte.
-2 Il en va de même d'ouvrages, aménagements, plantations et autres dont il apparaît qu'ils ont été faits
+<sup>1</sup> Les dispositions du titre VIII ne sont pas applicables aux demandes en indemnisation pour expropriation matérielle prévues par le titre VII, chapitre II de la loi sur l'aménagement du territoire et les constructions.
 
-en vue de l'expropriation et à l'effet d'en aggraver les conditions, ou de ceux qui ont été autorisés à titre
-précaire.
-3 Il n'est tenu compte ni de l'augmentation de valeur due à la perspective de l'exécution de l'ouvrage
+# Titre IX Contributions de plus-value
 
-donnant lieu à l'expropriation, ni de la diminution de valeur que cette perspective pourrait avoir causée.
-4 Les servitudes ayant perdu toute utilité (art. 736 CC [E] ) et les inscriptions au registre foncier ayant
+###### Art. 125 Définition
 
-perdu toute valeur juridique (art. 976 CC) ne donnent lieu à aucune indemnité.
-[E] Code civil suisse du 10.12.1907 (RS 210)
+<sup>1</sup> Lorsque l'Etat, une commune, une association de communes ou une fraction de commune entreprend des travaux d'intérêt public ou institue un aménagement d'intérêt public en y affectant des immeubles, il peut demander que les propriétaires des immeubles auxquels l'exécution des travaux ou l'aménagement donnera une plus-value notable et certaine, soient contraints de contribuer au coût de l'entreprise.
 
-Art. 66
+###### Art. 126 En cas d'expropriation
 
-Dépréciation des parcelles restantes
+<sup>1</sup> Si l'exécution de l'entreprise entraîne une expropriation, il y a lieu d'estimer séparément les inconvénients et les avantages que l'entreprise comporte pour les immeubles voisins, qu'ils soient partiellement expropriés ou non.
 
-1 L'indemnité de dépréciation due en cas d'expropriation partielle est fixée en proportion de la moins-
+###### Art. 127 Périmètre des propriétés à estimer[^52]
 
-value des parcelles restantes, si cette moins-value est une conséquence de l'expropriation ou de
-l'exécution de l'ouvrage qui y donnent lieu.
+<sup>1</sup> Les projets d'entreprise comportant des contributions de plus-value sont mis à l'enquête avec un plan déterminant le périmètre des propriétés dont l'estimation est requise.
 
-2 Si par suite des travaux l'exproprié se trouve libéré de servitudes qui n'avaient pas perdu toute utilité,
+<sup>2</sup> La procédure du titre II ci-dessus est applicable.
 
-il en est tenu compte pour diminuer l'indemnité.
+<sup>3</sup> Si l'entreprise prévue comporte une expropriation, les deux enquêtes sont jointes.
 
-Art. 67
+<sup>4</sup> Le Département des finances autorise le prélèvement de contributions de plus-value si l'intérêt public le justifie. Il fixe le périmètre des propriétés à estimer.
 
-Travaux nécessités par l'expropriation
+<sup>5</sup> Ce périmètre peut être réduit, mais non étendu, sans nouvelle enquête.
 
-1 L'expropriant doit en outre réparation du dommage temporaire que peuvent causer les travaux
+###### Art. 128 Estimation des plus-values
 
-nécessaires à l'établissement des projets à mettre à l'enquête, et de ceux qui sont ordonnés par
-l'autorité compétente pendant la procédure.
+<sup>1</sup> Sauf accords amiables, les autorités prévues au titre III, chapitre I ci-dessus, fixent les plus-values affectant les immeubles compris dans le périmètre.
 
-2 Il en va de même du dommage temporaire causé par l'exécution des travaux (dépôt de matériel,
+<sup>2</sup> Elles instruisent selon la procédure fixée au titre III, chapitres II et III. Elles peuvent statuer après l'achèvement des travaux.
 
-occupation du terrain, troubles graves à l'utilisation de la propriété, etc.).
+<sup>3</sup> La plus-value s'établit par la comparaison de la valeur vénale de l'immeuble avant l'exécution de l'entreprise, avec celle qu'il prendra après l'achèvement des travaux par l'effet de ceux-ci. Les articles 63 à 65 sont applicables par analogie.
 
-Art. 68
+###### Art. 129 Maximum des contributions
 
-Réparation en nature
+<sup>1</sup> La contribution est de la moitié de la plus-value acquise par l'immeuble.
 
-a) Aménagements
+<sup>2</sup> En outre, l'ensemble des contributions ne peut être supérieur à la moitié du montant des dépenses et investissements faits pour l'exécution des travaux ou des aménagements.
 
-1 L'expropriant doit remettre les lieux en état, en particulier remplacer de façon complète les ouvrages,
+###### Art. 130 Détermination du montant définitif des contributions[^53]
 
-aménagements, constructions, tels que clôtures, voies d'accès, canalisations, et établir ceux que le
-nouvel état rend nécessaires. L'article 45 de la loi sur les routes [F] est réservé.
+<sup>1</sup> Le montant définitif des contributions est déterminé par le Département des travaux publics[^54] pour les entreprises relevant de l'Etat et par la municipalité pour celles relevant de la commune.
 
-2 A défaut de convention ou de décision contraire, la charge de l'entretien de ces ouvrages incombe au
+<sup>2</sup> …
 
-propriétaire du sol sur lequel ils sont établis.
+<sup>3</sup> Le Conseil d'Etat peut édicter un règlement pour l'établissement des calculs et les modalités de paiement[^55] .
 
-[F] Voir actuellement art. 32 de la loi du 10.12.1991 sur les routes (BLV 725.01)
+###### Art. 131 Exigibilité
 
-14
+<sup>1</sup> Le paiement de la contribution de plus-value est exigible six mois après sa fixation définitive. La contribution porte dès lors intérêt au taux usuel.
 
-Art. 69
+<sup>2</sup> Le débiteur peut exiger de s'acquitter en cinq annuités productives d'intérêt.
 
-b) Parties intégrantes et accessoires
+<sup>3</sup> Par convention, les parties peuvent prévoir un paiement en dix ans au plus.
 
-1 Les parties intégrantes et les accessoires d'un immeuble exproprié susceptibles d'en être séparés
+<sup>4</sup> Pour les immeubles affectés durablement à l'agriculture et nécessaires à l'exploitation d'un domaine agricole, la contribution de plus-value ne devient exigible qu'au moment et dans la mesure où le terrain est soustrait à sa destination agricole, soit par aliénation, soit de toute autre manière.
 
-sans frais excessifs sont remis à l'exproprié lorsqu'ils ne sont pas nécessaires à l'entreprise de
-l'expropriant et lorsqu'ils peuvent être employés utilement par l'exproprié, indépendamment de la chose
-principale.
+###### Art. 132 Garantie[^56]
 
-Art. 70
+<sup>1</sup> La corporation publique est au bénéfice d'une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois[^50] pour garantir l'exécution du jugement.
 
-Droit d'extension
+<sup>2</sup> L'hypothèque a une durée de 15 ans. Si son montant excède 1000 francs, elle est inscrite au registre foncier sur réquisition du Département des travaux publics[^54] pour l'Etat ou de la municipalité pour la commune, indiquant le nom du débiteur, l'immeuble grevé et la durée de la garantie. La réquisition est accompagnée d'une expédition du jugement définitif et exécutoire.
 
-a) De l'exproprié
+<sup>3</sup> S'agissant d'immeubles agricoles, au sens de l'article 131, alinéa 4, la durée de l'hypothèque légale peut excéder quinze ans. Cette hypothèque reste valable encore un an dès l'exigibilité de la contribution de plus-value.
 
-1 L'exproprié propriétaire d'immeubles atteints par une expropriation partielle a le droit de requérir
+###### Art. 133 Restitution de la contribution
 
-l'expropriation du tout si l'emprise est de nature à empêcher l'utilisation du solde selon sa destination
-ou à la gêner dans une trop large mesure.
-2 Dans les mêmes conditions, il peut demander l'expropriation du fonds alors que l'expropriant ne
+<sup>1</sup> Lorsque l'aménagement ou les travaux ayant donné lieu à plus-value sont supprimés avant l'expiration d'un délai de vingt ans, le propriétaire dont l'immeuble a été frappé d'une contribution de plus-value peut en demander le remboursement total ou partiel.
 
-réclame que la constitution d'une servitude.
+<sup>2</sup> L'article 122 est applicable par analogie.
 
-Art. 71
+###### Art. 134 Réserve d'autres lois
 
-b) De l'expropriant
+<sup>1</sup> Les autres lois prévoyant des contributions de plus-value sont réservées.
 
-1 L'expropriant a le droit de requérir, suivant le résultat des estimations, que l'expropriation soit
+# Titre X Dispositions transitoires et finales
 
-étendue:
-1.
+###### Art. 135 Protection juridique[^57]
 
-à la totalité d'un immeuble ou d'un ensemble d'immeubles formant un tout, lorsque l'indemnité à
-payer pour la dépréciation des parties restantes atteint un chiffre excessif au regard de la valeur de
-celles-ci;
+<sup>1</sup> Jusqu'à l'entrée en vigueur d'une loi sur la juridiction administrative[^58] , les décisions du Département des finances relatives à l'intérêt public et aux emprises (art. 23, 24, 110 et 114) peuvent faire l'objet dans les dix jours suivant leur communication d'un recours au tribunal d'expropriation.
 
-2.
+###### Art. 136 Qualité pour recourir[^59]
 
-à la propriété d'un immeuble lorsque l'indemnité à payer pour la constitution d'une servitude passive
-ou pour la suppression d'une servitude active atteint un chiffre excessif au regard de la valeur de
-l'immeuble.
+<sup>1</sup> Ont qualité pour recourir l'expropriant, ainsi que les personnes touchées dans leurs droits et obligations de caractère civil.
 
-2 Il est tenu compte équitablement de l'intérêt de l'exproprié.
+###### Art. 137 Motifs du recours[^60]
 
-Art. 72
+<sup>1</sup> Le recours ne peut être formé que pour illégalité de la décision attaquée.
 
-c) Mode de procéder
+###### Art. 138 Forme et délai[^61]
 
-1 L'expropriant ou l'exproprié qui entend bénéficier du droit d'extension doit demander au tribunal de
+<sup>1</sup> Le recours s'exerce dans les dix jours à compter de la communication de la décision attaquée, par acte écrit, non motivé, adressé au Département des finances, daté et signé par le recourant ou son mandataire.
 
-déclarer si et dans quelle mesure l'exercice de ce droit est justifié, et de fixer les indemnités dues dans
-cette éventualité.
-2 L'expropriant peut encore formuler cette demande au tribunal ou y renoncer dans le délai de recours.
+<sup>2</sup> Il doit être validé par le dépôt dans les vingt jours à compter de la communication de la décision attaquée d'un mémoire remplissant les mêmes conditions de forme et contenant:
 
-La procédure de recours est alors suspendue jusqu'à la nouvelle décision du tribunal.
+- a. un exposé sommaire des faits;
+- b. les motifs du recours;
+- c. les conclusions.
 
-Art. 73
+<sup>3</sup> Ce mémoire est accompagné des pièces utiles, en particulier de la décision attaquée et de la procuration du mandataire. Les avocats et les agents d'affaires brevetés pratiquant dans le Canton de Vaud peuvent signer le recours sans procuration. Ils justifient de leurs pouvoirs s'ils en sont requis.
 
-Accords amiables
+###### Art. 139 Procédure[^62]
 
-1 Les indemnités d'expropriation peuvent être fixées par convention entre les parties. La convention n'a
+<sup>1</sup> Le Département des finances avise l'expropriant du dépôt du recours.
 
-d'effets qu'à l'égard de ceux qui y ont concouru.
+<sup>2</sup> Il transmet le dossier complet au président du tribunal qui constitue le tribunal d'expropriation selon l'article 31.
 
-2 Si la convention est conclue dans les trois mois qui précèdent l'ouverture de l'enquête, pendant la
+<sup>3</sup> La composition du tribunal est communiquée aux parties, l'article 36 étant applicable.
 
-procédure et avant le jugement définitif, la forme écrite suffit à lui donner les effets d'un prononcé
-d'estimation lorsqu'elle ne formule pas des réserves ou conditions contraires.
+<sup>4</sup> A l'échéance du délai de l'article 138, alinéa 2, le président notifie le recours et le mémoire à la partie intimée en lui impartissant un délai de vingt jours pour le dépôt de son mémoire sur les conclusions et les moyens invoqués. Ce délai ne peut être prolongé.
 
-3 Les conventions ayant pour objet des immeubles doivent revêtir la forme authentique si elles sont
+###### Art. 140 Instruction[^63]
 
-conclues en dehors de la période définie à l'alinéa précédent.
+<sup>1</sup> Le tribunal ordonne les mesures d'instruction qu'il juge utiles. S'il en est requis il procède à une inspection locale.
 
-15
+<sup>2</sup> Les preuves sont administrées à l'audience publique lors de laquelle les parties sont entendues. Le tribunal statue même en l'absence des parties, dont le défaut de comparution ne porte aucun préjudice à leurs droits.
 
-Art. 74
+###### Art. 141 Décision[^64]
 
-Renvoi de la fixation de l'indemnité
+<sup>1</sup> Le tribunal revoit librement la cause en fait et en droit.
 
-1 Si le dommage subi par l'exproprié ne peut être évalué avec certitude, le tribunal peut décider que la
+<sup>2</sup> Sa décision, qui doit être rendue dans les quatre mois dès réception du recours, est définitive sous réserve de dispositions contraires de la législation fédérale.
 
-fixation de l'indemnité sera renvoyée après l'achèvement des travaux.
+<sup>3</sup> L'article 60 est applicable.
 
-2 Il est alors procédé comme en matière de prise de possession anticipée (art. 94).
+###### Art. 142 Entrée en vigueur
 
-Titre V
+<sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-Exécution de l'expropriation
-
-Chapitre I
-
-Paiements
-
-Art. 75
-
-Indemnités à payer directement
-
-1 L'expropriant verse directement aux expropriés:
-
--
-
-les indemnités fixées en application de l'article 63, chiffre 3;
-
--
-
-les indemnités aux locataires et fermiers;
-
--
-
-les dépens.
-
-2 L'exécution forcée est régie par la loi fédérale sur la poursuite pour dettes et la faillite [G] .
-
-[G] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-
-Art. 76
-
-Exécution des obligations de faire
-
-1 Lorsque l'expropriant tarde à s'acquitter des prestations prévues à l'article 48, le président du tribunal
-
-d'expropriation lui fixe, à la requête de l'ayant droit, un délai convenable pour s'exécuter en lui notifiant
-que, à ce défaut, les travaux pourront être exécutés par l'ayant droit aux frais de l'expropriant. Dans ce
-cas, l'ayant droit peut exiger de l'expropriant une avance convenable que fixe le président du tribunal
-d'expropriation en cas de contestation.
-
-Art. 77
-
-Indemnités concernant les immeubles
-
-1 L'expropriant verse au Département des finances pour le compte des ayants droit les indemnités
-
-d'expropriation pour un immeuble ou un droit réel sur un immeuble, ainsi que les indemnités de
-dépréciation pour la partie restante d'un immeuble.
-2 Le Département des finances dépose les sommes reçues de ce chef sur un compte à vue.
-
-Art. 78
-
-Délai 4
-
-1 Ces versements doivent intervenir dans les six mois dès la fixation définitive de toutes les indemnités
-
-dues à l'ensemble des intéressés. Ce délai peut être prolongé par le Conseil d'Etat.
-
-2 Les sommes dues aux expropriés portent intérêt au taux usuel dès leur fixation définitive.
-
-4
-
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-16
-
-3 Le taux usuel est celui pratiqué par la Banque cantonale vaudoise pour les emprunts hypothécaires
-
-en premier rang à la date du jugement définitif et exécutoire.
-
-Art. 79
-
-Vérification administrative
-
-1 En versant les indemnités prévues à l'article 77, alinéa 1, l'expropriant remet au Département des
-
-finances:
-1.
-
-les jugements définitifs ou les conventions amiables fixant les indemnités;
-
-2.
-
-une réquisition pour le registre foncier tendant au transfert des immeubles ou droits immobiliers
-objets de l'expropriation, à la radiation ou modification des servitudes, charges foncières, mentions,
-annotations et inscriptions de gages immobiliers grevant les immeubles expropriés.
-
-2 Le Département des finances vérifie l'exactitude du montant des indemnités versées puis transmet le
-
-dossier au conservateur du registre foncier.
-
-Art. 80
-
-Communication aux expropriés
-
-1 Le conservateur du registre foncier informe l'exproprié du paiement en lui notifiant que la procédure
-
-de répartition est ouverte et qu'il a un délai de vingt jours pour contester l'exactitude du montant versé
-pour lui.
-2 L'intérêt prévu par l'article 78, alinéa 2, cesse de courir.
-
-Art. 81
-
-Contestation 4
-
-1 L'exproprié qui conteste le montant du versement le concernant ouvre action contre l'expropriant
-
-dans les formes de la procédure simplifiée du droit fédéral, applicable à titre supplétif, devant le juge
-civil du for de l'expropriation. Aucune prorogation de for n'est admise.
-2 En cas d'ouverture d'action, la procédure de répartition est suspendue en ce qui concerne l'indemnité
-
-litigieuse jusqu'à droit connu. Le juge avise le conservateur du registre foncier tant de l'ouverture que
-de l'issue du procès.
-
-Art. 82
-
-Sommation de produire
-
-1 Simultanément à la notification prévue par l'article 80, le conservateur du registre foncier somme tous
-
-les tiers qui ont des droits sur les immeubles expropriés de faire connaître leurs prétentions sur les
-indemnités dans un délai de vingt jours, à défaut de quoi il ne sera tenu compte de leurs droits que
-dans la mesure où ils sont révélés par le registre foncier.
-
-Art. 83
-
-Répartition amiable
-
-1 Simultanément à la notification prévue par l'article 80, le conservateur du registre foncier informe
-
-l'exproprié qu'il peut lui annoncer dans les vingt jours son intention de produire une convention écrite
-signée par tous les titulaires de droits réels sur l'immeuble exproprié, fixant la répartition de l'indemnité
-entre eux.
-
-4
-
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-17
-
-2 Si l'exproprié fait usage de cette faculté, le conservateur du registre foncier lui fixe un délai
-
-convenable, de trois mois au moins, pour lui produire cette convention.
-3 Il verse alors l'indemnité conformément à la convention.
-
-Art. 84
-
-Tableau de collocation
-
-1 A défaut d'accord entre les intéressés, le conservateur du registre foncier dresse un tableau de
-
-répartition de l'indemnité entre les titulaires de droits sur l'immeuble exproprié; il se conforme à la loi
-civile.
-2 Il informe l'exproprié et les autres intéressés du dépôt de ce tableau par lettre recommandée avec avis
-
-que sa décision deviendra définitive si elle n'est pas attaquée dans un délai de vingt jours.
-
-Art. 85
-
-Action en modification du tableau de collocation 4
-
-1 Tout intéressé peut attaquer le tableau de collocation devant le juge civil du for de l'expropriation,
-
-dans les formes de la procédure simplifiée du droit fédéral applicable à titre supplétif. Aucune
-prorogation de for n'est admise.
-
-2 L'action est ouverte dans le délai prévu à l'article 84 contre tous ceux dont la collocation serait
-
-modifiée en cas d'admission des conclusions du demandeur.
-3 L'article 81, alinéa 2, est applicable par analogie.
-
-Art. 86
-
-Paiement
-
-1 Le conservateur du registre foncier paie aux titulaires de droits de gage, de charges foncières et
-
-d'usufruits les montants qui leur sont attribués aussitôt que leur collocation est devenue définitive et
-qu'ils ont produit leurs titres.
-2 Les montants afférents aux titres de gage non produits sont consignés.
-3 Le solde est versé à l'exproprié.
-
-Art. 87
-
-Règlement d'application
-
-1 Le Conseil d'Etat peut préciser par voie de règlement [H] les modalités de la procédure de paiement; il
-
-peut déléguer cette compétence, en tout ou en partie, au Département des finances.
-[H] Aucun règlement n'a été édicté à ce jour, faute de nécessité
-
-Chapitre II
-Art. 88
-
-Effets de l'exécution
-
-Perfection de l'expropriation
-
-1 L'expropriation est parfaite du jour où le conservateur du registre foncier a envoyé l'avis prévu par
-
-l'article 80.
-
-4
-
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-18
-
-2 La propriété des immeubles et les droits expropriés sont alors acquis à l'expropriant,
-
-indépendamment des mutations et radiations à faire au registre foncier ou du transfert de la
-possession.
-
-Art. 89
-
-Mise à jour du registre foncier et des titres
-
-1 Après avoir procédé aux répartitions ou aux consignations dont il est chargé, le conservateur du
-
-registre foncier pourvoit aux modifications et radiations nécessaires, à la rectification ou à la
-cancellation des titres de gage, à la radiation de la mention «Expropriation».
-
-2 Le Conseil d'Etat peut préciser par voie de règlement les modalités de ces opérations; il peut déléguer
-
-cette compétence, en tout ou en partie, au Département des finances.
-
-Chapitre III
-Art. 90
-
-Prise de possession
-
-Prise de possession ordinaire
-
-a) Règle générale
-
-1 Sauf convention contraire avec les intéressés, l'expropriant n'est autorisé à prendre possession des
-
-immeubles expropriés ou à exercer les droits que l'expropriation tend à lui procurer qu'à partir de la
-perfection de l'expropriation.
-
-Art. 91
-
-b) Exception
-
-1 Si le paiement de l'indemnité ne peut se faire que sur la base d'un plan d'abornement qui ne peut être
-
-établi avant l'exécution des travaux, l'expropriant verse au Département des finances un acompte
-substantiel, fixé par le tribunal, sous réserve de verser le solde après l'abornement, avec intérêt au taux
-usuel dès la date du versement de l'acompte.
-2 Il peut alors prendre possession des immeubles dès que le versement de l'acompte a été contrôlé par
-
-le Département des finances.
-
-3 Les articles 80 et suivants sont applicables.
-
-Art. 92
-
-Prise de possession anticipée 1
-
-a) Décision du Département des finances
-
-1 Lorsqu'il est urgent, pour sauvegarder un intérêt public, d'exécuter un projet qui donne lieu à
-
-l'expropriation, le Département des finances peut autoriser l'expropriant à prendre possession de tout
-ou partie des immeubles avant le transfert de propriété et à exercer par anticipation les droits que
-l'expropriation a pour but de lui transférer.
-2 La prise de possession ne peut être autorisée qu'une fois définitive la décision du Département des
-
-finances sur l'intérêt public (art. 23 et 24).
-
-1
-
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-
-19
-
-Art. 93
-
-b) Procédure devant le tribunal d'expropriation 1
-
-1 Lorsqu'il autorise la prise de possession anticipée, le Département des finances saisit le président du
-
-tribunal désigné à l'article 30.
-
-2 Le cas échéant, le président constitue le tribunal d'expropriation.
-3 Le tribunal procède à l'inspection locale et entend les expropriés.
-4 Il fait exécuter les mesures nécessaires (photographies, croquis, etc.) pour lui permettre de fixer
-
-ensuite les indemnités.
-
-Art. 94
-
-c) Ordonnance du tribunal 1
-
-1 Dans les trois mois dès la réception de la décision du Département des finances, le tribunal rend une
-
-ordonnance non motivée qui détermine:
-1.
-
-les sûretés que l'expropriant doit déposer au Département des finances s'il n'est ni une commune ni
-l'Etat;
-
-2.
-
-le montant qu'il doit verser directement aux expropriés, sous réserve d'imputation, pour couvrir leurs
-frais de déménagement, de déplacement et autres que la dépossession entraîne;
-
-3.
-
-le montant des acomptes substantiels qu'il doit verser au Département des finances sur la valeur
-des immeubles.
-
-Art. 95
-
-d) Effets
-
-1 L'expropriant ne peut prendre possession des biens à exproprier qu'après avoir exécuté l'ordonnance
-
-du tribunal.
-
-2 Les articles 79 à 86 sont applicables à la répartition des acomptes.
-3 L'expropriant doit l'intérêt au taux usuel dès la prise de possession anticipée sur toutes plus amples
-
-indemnités qui seront fixées par le jugement.
-
-Titre VI
-
-Abandon de l'expropriation et rétrocession
-
-Chapitre I
-
-Abandon de l'expropriation
-
-Art. 96
-
-Abandon exprès
-
-1 L'expropriant peut renoncer à l'expropriation jusqu'à sa perfection (art. 88).
-2 En cas de prise de possession anticipée, il ne peut plus y renoncer après le versement des acomptes
-
-substantiels.
-
-3 Il notifie son abandon au Département des finances, ou au président du tribunal d'expropriation
-
-pendant la procédure d'estimation.
-1
-
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-
-20
-
-Art. 97
-
-Abandon tacite 1
-
-1 L'expropriant est censé renoncer à l'expropriation si, malgré un rappel de l'autorité prévue par l'article
-
-98, mentionnant la sanction ici prévue:
-1.
-
-il n'utilise pas les délais pour transmettre le dossier d'enquête au Département des finances ou pour
-requérir sa décision (art. 20 et 21) ou, s'agissant d'une enquête ouverte à l'instance de l'Etat, si le
-Département des finances ne statue pas dans le délai de l'article 23, alinéa premier;
-
-2.
-
-il n'utilise pas le délai fixé par le président du tribunal d'expropriation pour formuler ses offres (art.
-33);
-
-3.
-
-il ne verse pas les indemnités dues aux intéressés au Département des finances dans le délai
-prescrit par l'article 78.
-
-Art. 98
-
-Communication de la renonciation
-
-1 La notification de l'abandon de l'expropriation est faite aux expropriés par le Département des
-
-finances ou, pendant la procédure d'estimation, par le président du tribunal d'expropriation.
-
-Art. 99
-
-Conséquences
-
-1 L'expropriant qui renonce à l'expropriation supporte, outre les frais des autorités qui ont instruit sa
-
-cause:
-1.
-
-les dépens des expropriés tant pour la procédure d'enquête que pour la procédure d'estimation;
-
-2.
-
-la réparation du dommage subi par les intéressés à raison notamment des dépenses qu'ils ont faites
-de bonne foi en prévision de l'expropriation (déménagement, etc.);
-
-3.
-
-la réparation du dommage causé par les restrictions au droit de propriété résultant de la mise à
-l'enquête.
-
-2 La mention «Expropriation» est radiée au registre foncier.
-
-Art. 100
-
-Compétence 3, 4
-
-1 Sauf les décisions judiciaires définitives, les indemnités découlant de l'article 99 sont fixées par le
-
-président du tribunal d'arrondissement déterminé par l'article 30.
-
-2 La procédure simplifiée du Code de procédure civile suisse[D] est applicable à titre supplétif. Le
-
-président a la faculté de s'adjoindre des experts faisant office d'arbitres pour le jugement.
-
-3 Si la valeur litigieuse dépasse la compétence ordinaire du président, celui-ci est tenu de s'adjoindre
-
-deux experts faisant office d'arbitres; la valeur litigieuse se calcule par exproprié.
-
-[D] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-1
-3
-4
-
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-21
-
-Art. 101
-
-Prescription
-
-1 L'action de l'exproprié lésé par l'abandon de l'expropriation se prescrit par un an dès la notification de
-
-cet abandon.
-
-Chapitre II
-Art. 102
-
-Droit de réacquisition
-
-Conditions 1
-
-1 L'exproprié ou ses héritiers peuvent demander, contre remboursement des indemnités reçues, la
-
-rétrocession par l'expropriant des immeubles ou des droits immobiliers cédés:
-1.
-
-si les travaux ayant nécessité l'expropriation n'ont pas été commencés dans le délai fixé par le
-Département des finances à la requête d'un exproprié;
-
-2.
-
-si tout ou partie des immeubles ou droits immobiliers cédés n'ont pas été affectés à un but d'intérêt
-public justifiant une expropriation;
-
-3.
-
-si, après avoir été affectés à une telle destination, les immeubles sont désaffectés et utilisés dans un
-but qui n'eût pas justifié d'expropriation.
-
-2 Si l'expropriant a fait subir aux immeubles cédés des transformations qui en ont augmenté ou
-
-diminué la valeur, il en est tenu compte pour fixer la prestation du requérant.
-
-Art. 103
-
-Etendue
-
-1 Le droit de réacquisition peut s'exercer sur des immeubles qui ont été compris dans l'expropriation à
-
-la demande de l'exproprié, ainsi que sur ceux qui ont fait l'objet d'une cession amiable destinée à
-prévenir une procédure d'expropriation ou à y mettre fin.
-
-Art. 104
-
-Péremption
-
-1 Le droit de réacquisition est périmé dans le cas de l'article 102, chiffre 1, lorsque l'expropriant a
-
-commencé les travaux avant que l'exproprié lui notifie son intention de réacquérir en consignant
-l'indemnité allouée.
-
-2 Dans les cas de l'article 102, chiffres 2 et 3, il se périme par un an dès le moment où l'exproprié a dû
-
-savoir que les conditions du droit de réacquisition sont remplies.
-
-3 Dans tous les cas, le droit de réacquisition se périme par dix ans dès la perfection de l'expropriation,
-
-et par le transfert de l'immeuble à un tiers acquéreur. Dans ce dernier cas, le droit à des dommagesintérêts est réservé lorsque l'expropriant a agi contrairement aux règles de la bonne foi.
-
-Art. 105
-
-Juridiction compétente 4
-
-1 Les contestations relatives à l'exercice du droit de réacquisition sont jugées par le président du
-
-tribunal du for impératif de l'expropriation, appliquant à la procédure simplifiée du Code de procédure
-civile suisse[D] à titre supplétif.
-
-1
-4
-
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-22
-
-2 Le président doit s'adjoindre deux experts faisant office d'arbitres pour le jugement si la valeur
-
-litigieuse dépasse sa compétence ordinaire. Il n'en a que la faculté en deçà.
-
-[D] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-Titre VII
-
-Règles spéciales à certaines expropriation
-
-Chapitre I
-
-Expropriation de matériaux et expropriation temporaire
-
-Art. 106
-
-Définition
-
-1 L'expropriation peut avoir pour objet l'extraction de parties intégrantes du sol ou son utilisation
-
-temporaire, sans acquisition du fonds et sans constitution de servitude.
-
-Art. 107
-
-Jugement provisoire
-
-1 D'entrée de cause et les parties entendues, le tribunal fixe la durée de l'exploitation.
-2 D'office ou sur réquisition, il peut surseoir à l'estimation de l'indemnité jusqu'à la fin de l'exploitation
-
-moyennant paiement d'acomptes.
-
-Art. 108
-
-Fixation des acomptes
-
-1 Le tribunal fixe le montant et la périodicité des acomptes.
-2 Leur montant doit égaler au moins ce que l'exploitation normale des matériaux, respectivement
-
-l'utilisation normale du terrain, pourrait rapporter à l'exproprié.
-
-3 Le tribunal peut modifier en tout temps le montant des acomptes à verser.
-4 Pour le surplus, les articles 94 et 95 sont applicables par analogie.
-
-Chapitre II
-Art. 109
-
-Expropriation mobilière
-
-Règles générales
-
-1 L'expropriation mobilière ne peut avoir lieu qu'en faveur de l'Etat ou d'une commune.
-2 Les dispositions sur l'enquête publique sont inapplicables.
-
-Art. 110
-
-Déclaration d'intérêt public 1
-
-1 L'expropriant requiert la déclaration d'intérêt public du Département des finances. Les articles 22 à 27
-
-et 135 à 141 sont applicables.
-
-2 Le Département des finances peut prendre préalablement les mesures nécessaires pour garantir
-
-l'exercice du droit d'expropriation.
-
-1
-
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-
-23
-
-Art. 111
-
-For 1, 4
-
-1 Le président de tribunal compétent pour former et présider le tribunal d'expropriation est celui du
-
-domicile de l'exproprié.
-
-2 Si l'exproprié n'a pas de domicile dans le canton, le for est déterminé par la situation de l'objet à la
-
-date de la demande au Département des finances.
-
-3 S'il s'agit d'une propriété immatérielle dont le titulaire n'est pas domicilié dans le canton, le
-
-Département des finances fixe le for.
-
-4 Les fors du présent article son impératifs.
-
-Art. 112
-
-Paiement de l'indemnité
-
-1 Le paiement a lieu sans formalité, en mains du propriétaire.
-2 En cas de gage, d'usufruit ou de saisie, les droits des tiers sont sauvegardés, à défaut d'entente entre
-
-eux, par la consignation de l'indemnité.
-
-Chapitre III
-Art. 113
-
-Améliorations foncières
-
-Compétence du syndicat
-
-1 Lorsqu'il y a lieu de recourir à l'expropriation en matière d'améliorations foncières ou de remaniements
-
-parcellaires, le syndicat a le rôle d'expropriant.
-
-2 L'indemnité d'expropriation est versée par le syndicat, par l'entreprise de grands travaux, par la
-
-commune ou par l'Etat, selon les normes de la loi sur les améliorations foncières [I] .
-[I] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-
-Art. 114
-
-Expropriation mettant en cause les membres du syndicat 1
-
-1 Si l'expropriation ne met en cause que les membres du syndicat, le Département des finances statue
-
-sur l'intérêt public de l'expropriation en cas de contestation seulement.
-
-2 La commission de classification fixe les indemnités en appliquant les règles du titre IV ci-dessus.
-
-Art. 115
-
-Expropriation mettant en cause des tiers
-
-1 Si l'expropriation met en cause des propriétaires qui ne font pas partie du syndicat, la décision sur
-
-l'intérêt public est prise selon les règles du titre II ci-dessus.
-
-2 Les indemnités sont fixées selon les règles des titres III et IV ci-dessus.
-
-1
-4
-
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-24
-
-Titre VIII
-Art. 116
-
-Expropriation matérielle
-Action 4
-
-1 Celui qui estime qu'une restriction de son droit de propriété fondée sur une loi, un règlement ou un
-
-plan constitue une expropriation matérielle (art, 1 al. 3) ouvre action en paiement d'une indemnité
-devant le président du tribunal du lieu de situation de l'immeuble frappé de la restriction. Le for est
-impératif ; en cas de pluralité d'immeubles touchés à l'intérieur du canton, le for est au lieu de situation
-de l'immeuble touché par la restriction de la façon la plus conséquente.
-2 Si la valeur litigieuse dépasse la compétence ordinaire du président, celui-ci est tenu de s'adjoindre
-
-deux experts faisant office d'arbitres.
-
-Art. 117
-
-Qualité pour défendre
-
-1 L'action est dirigée contre l'Etat lorsque la restriction découle directement d'une loi, d'un règlement ou
-
-d'un plan cantonal.
-
-2 Elle est dirigée contre la commune lorsque la restriction découle d'un règlement ou d'un plan
-
-communal.
-
-3 Elle est dirigée contre la commune également lorsque la restriction découle d'une réglementation
-
-cantonale qui s'applique à titre supplétif, à défaut de réglementation communale.
-
-4 Un exemplaire de toute demande dirigée contre la commune est notifié à l'Etat par le juge.
-5 L'autorité judiciaire est compétente pour statuer sur les recours entre la commune et l'Etat ou entre
-
-plusieurs communes.
-
-Art. 118
-
-Extension
-
-1 Si l'indemnité atteint un chiffre excessif au regard de la valeur de l'immeuble, l'une ou l'autre des
-
-parties peut conclure au transfert de l'immeuble au défendeur contre paiement de sa valeur au sens
-des articles 64 et 65.
-2 Les parties peuvent encore prendre cette conclusion ou y renoncer dans les 30 jours dès le jugement
-
-définitif.
-
-3 Quel que soit le moment où la demande d'extension est formulée, elle est soumise à l'autorité
-
-judiciaire de première instance.
-
-4 Nonobstant la demande d'extension, le jugement sur l'indemnité devient définitif, sauf recours.
-5 Si la requête est présentée pendant la procédure de recours, celle-ci est suspendue jusqu'à ce que
-
-l'autorité de première instance se soit prononcée sur la demande d'extension.
-
-6 Le jugement sur la demande d'extension est toujours susceptible de recours au Tribunal cantonal.
-
-4
-
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-25
-
-Art. 119
-
-Prescription
-
-1 Le droit de demander une indemnité se prescrit par un an dès la décision appliquant concrètement au
-
-demandeur une restriction de droit public à la propriété.
-
-2 Celui qui a acheté un immeuble déjà grevé d'une restriction de droit public ne peut réclamer en son
-
-nom une indemnité de ce chef.
-
-Art. 120
-
-Jugement
-
-1 Le dommage se détermine d'après la situation existant au jour où la restriction de droit public à la
-
-propriété est entrée en vigueur. L'indemnité fixée porte intérêt au taux usuel dès la décision appliquant
-concrètement au demandeur cette restriction.
-2 Lorsque l'une des parties demande l'extension au sens de l'article 118, le tribunal statue sur le droit au
-
-transfert de la propriété et sur la valeur de l'immeuble à transférer; s'il refuse le transfert, il fixe
-l'indemnité due en vertu de l'alinéa premier.
-
-Art. 121
-
-Exécution
-
-1 Le défendeur dépose la somme dont le jugement le déclare débiteur au Département des finances et il
-
-est procédé conformément aux articles 77 à 89, le défendeur agissant comme expropriant et le
-demandeur comme exproprié.
-
-2 Si le demandeur reste propriétaire de l'immeuble, le conservateur du registre foncier mentionne le
-
-versement de l'indemnité allouée pour l'immeuble.
-
-Art. 122
-
-Restitution de l'indemnité 3, 4
-
-1 Lorsque la restriction de droit public ayant donné lieu à indemnité est supprimée ou atténuée avant
-
-l'expiration d'un délai de dix ans dès le paiement de l'indemnité, la corporation publique qui a payé
-l'indemnité peut en demander le remboursement total ou partiel au propriétaire de l'immeuble en cause
-si celui-ci bénéficie concrètement de cette suppression ou de cette atténuation.
-2 L'action est portée devant le président du tribunal d'arrondissement du for déterminé impérativement
-
-par l'article 116, la procédure simplifiée du Code de procédure civile suisse[D] étant supplétivement
-applicable. Si la valeur litigieuse dépasse la compétence ordinaire du président, il est tenu de
-s'adjoindre deux experts faisant office d'arbitres pour le jugement ; il est libre de se les adjoindre en
-deçà.
-3 L'action se prescrit par un an dès la réalisation de ses conditions.
-
-[D] Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-3
-4
-
-Modifié par la loi du 17.05.1999 entrée en vigueur le 01.10.2000
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-26
-
-Art. 123
-
-Garantie 4
-
-1 La corporation publique est au bénéfice d'une hypothèque légale privilégiée conformément au code
-
-de droit privé judiciaire vaudois [J] pour garantir l'exécution du paiement. L'hypothèque est inscrite au
-registre foncier sur réquisition du département en charge des questions d'expropriation ou de la
-municipalité indiquant le nom du débiteur et l'immeuble grevé. Sa durée est de dix ans.
-2 La réquisition est accompagnée d'une expédition du jugement exécutoire.
-
-[J] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-Art. 124
-
-Concours avec une expropriation formelle
-
-1 Lorsqu'un intéressé demande une indemnité pour expropriation matérielle au cours d'une
-
-expropriation formelle, les autorités d'estimation prévues par le titre III ci-dessus sont compétentes
-pour statuer.
-
-Titre IX
-Art. 125
-
-Contributions de plus-value
-Définition
-
-1 Lorsque l'Etat, une commune, une association de communes ou une fraction de commune entreprend
-
-des travaux d'intérêt public ou institue un aménagement d'intérêt public en y affectant des immeubles,
-il peut demander que les propriétaires des immeubles auxquels l'exécution des travaux ou
-l'aménagement donnera une plus-value notable et certaine, soient contraints de contribuer au coût de
-l'entreprise.
-
-Art. 126
-
-En cas d'expropriation
-
-1 Si l'exécution de l'entreprise entraîne une expropriation, il y a lieu d'estimer séparément les
-
-inconvénients et les avantages que l'entreprise comporte pour les immeubles voisins, qu'ils soient
-partiellement expropriés ou non.
-
-Art. 127
-
-Périmètre des propriétés à estimer 1
-
-1 Les projets d'entreprise comportant des contributions de plus-value sont mis à l'enquête avec un plan
-
-déterminant le périmètre des propriétés dont l'estimation est requise.
-2 La procédure du titre II ci-dessus est applicable.
-
-3 Si l'entreprise prévue comporte une expropriation, les deux enquêtes sont jointes.
-4 Le Département des finances autorise le prélèvement de contributions de plus-value si l'intérêt public
-
-le justifie. Il fixe le périmètre des propriétés à estimer.
-
-5 Ce périmètre peut être réduit, mais non étendu, sans nouvelle enquête.
-
-4
-1
-
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-
-27
-
-Art. 128
-
-Estimation des plus-values
-
-1 Sauf accords amiables, les autorités prévues au titre III, chapitre I ci-dessus, fixent les plus-values
-
-affectant les immeubles compris dans le périmètre.
-
-2 Elles instruisent selon la procédure fixée au titre III, chapitres II et III. Elles peuvent statuer après
-
-l'achèvement des travaux.
-
-3 La plus-value s'établit par la comparaison de la valeur vénale de l'immeuble avant l'exécution de
-
-l'entreprise, avec celle qu'il prendra après l'achèvement des travaux par l'effet de ceux-ci. Les articles
-63 à 65 sont applicables par analogie.
-
-Art. 129
-
-Maximum des contributions
-
-1 La contribution est de la moitié de la plus-value acquise par l'immeuble.
-2 En outre, l'ensemble des contributions ne peut être supérieur à la moitié du montant des dépenses et
-
-investissements faits pour l'exécution des travaux ou des aménagements.
-
-Art. 130
-
-Détermination du montant définitif des contributions 2
-
-1 Le montant définitif des contributions est déterminé par le Département des travaux publics [K] pour
-
-les entreprises relevant de l'Etat et par la municipalité pour celles relevant de la commune.
-2…
-
-3 Le Conseil d'Etat peut édicter un règlement pour l'établissement des calculs et les modalités de
-
-paiement [L] .
-
-[K] Actuellement Département des infrastructures et des ressources humaines
-[L] A ce jour, ce règlement n'a pas encore été édicté
-
-Art. 131
-
-Exigibilité
-
-1 Le paiement de la contribution de plus-value est exigible six mois après sa fixation définitive. La
-
-contribution porte dès lors intérêt au taux usuel.
-
-2 Le débiteur peut exiger de s'acquitter en cinq annuités productives d'intérêt.
-3 Par convention, les parties peuvent prévoir un paiement en dix ans au plus.
-4 Pour les immeubles affectés durablement à l'agriculture et nécessaires à l'exploitation d'un domaine
-
-agricole, la contribution de plus-value ne devient exigible qu'au moment et dans la mesure où le terrain
-est soustrait à sa destination agricole, soit par aliénation, soit de toute autre manière.
-
-Art. 132
-
-Garantie 4
-
-1 La corporation publique est au bénéfice d'une hypothèque légale privilégiée conformément au code
-
-de droit privé judiciaire vaudois [J] pour garantir l'exécution du jugement.
-
-2
-4
-
-Modifié par la loi du 27.02.1991 entrée en vigueur le 01.07.1991
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-28
-
-2 L'hypothèque a une durée de 15 ans. Si son montant excède 1000 francs, elle est inscrite au registre
-
-foncier sur réquisition du Département des travaux publics [K] pour l'Etat ou de la municipalité pour la
-commune, indiquant le nom du débiteur, l'immeuble grevé et la durée de la garantie. La réquisition est
-accompagnée d'une expédition du jugement définitif et exécutoire.
-3 S'agissant d'immeubles agricoles, au sens de l'article 131, alinéa 4, la durée de l'hypothèque légale
-
-peut excéder quinze ans. Cette hypothèque reste valable encore un an dès l'exigibilité de la
-contribution de plus-value.
-[J] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[K] Actuellement Département des infrastructures et des ressources humaines
-
-Art. 133
-
-Restitution de la contribution
-
-1 Lorsque l'aménagement ou les travaux ayant donné lieu à plus-value sont supprimés avant
-
-l'expiration d'un délai de vingt ans, le propriétaire dont l'immeuble a été frappé d'une contribution de
-plus-value peut en demander le remboursement total ou partiel.
-2 L'article 122 est applicable par analogie.
-
-Art. 134
-
-Réserve d'autres lois
-
-1 Les autres lois prévoyant des contributions de plus-value sont réservées.
-
-Titre X
-Art. 135
-
-Dispositions transitoires et finales
-Protection juridique 1
-
-1 Jusqu'à l'entrée en vigueur d'une loi sur la juridiction administrative [M] , les décisions du Département
-
-des finances relatives à l'intérêt public et aux emprises (art. 23, 24, 110 et 114) peuvent faire l'objet
-dans les dix jours suivant leur communication d'un recours au tribunal d'expropriation.
-[M] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 136
-
-Qualité pour recourir 1
-
-1 Ont qualité pour recourir l'expropriant, ainsi que les personnes touchées dans leurs droits et
-
-obligations de caractère civil.
-
-Art. 137
-
-Motifs du recours 1
-
-1 Le recours ne peut être formé que pour illégalité de la décision attaquée.
-
-1
-
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-
-29
-
-Art. 138
-
-Forme et délai 1
-
-1 Le recours s'exerce dans les dix jours à compter de la communication de la décision attaquée, par
-
-acte écrit, non motivé, adressé au Département des finances, daté et signé par le recourant ou son
-mandataire.
-2 Il doit être validé par le dépôt dans les vingt jours à compter de la communication de la décision
-
-attaquée d'un mémoire remplissant les mêmes conditions de forme et contenant:
-a.
-
-un exposé sommaire des faits;
-
-b.
-
-les motifs du recours;
-
-c.
-
-les conclusions.
-
-3 Ce mémoire est accompagné des pièces utiles, en particulier de la décision attaquée et de la
-
-procuration du mandataire. Les avocats et les agents d'affaires brevetés pratiquant dans le Canton de
-Vaud peuvent signer le recours sans procuration. Ils justifient de leurs pouvoirs s'ils en sont requis.
-
-Art. 139
-
-Procédure 1
-
-1 Le Département des finances avise l'expropriant du dépôt du recours.
-2 Il transmet le dossier complet au président du tribunal qui constitue le tribunal d'expropriation selon
-
-l'article 31.
-
-3 La composition du tribunal est communiquée aux parties, l'article 36 étant applicable.
-4 A l'échéance du délai de l'article 138, alinéa 2, le président notifie le recours et le mémoire à la partie
-
-intimée en lui impartissant un délai de vingt jours pour le dépôt de son mémoire sur les conclusions et
-les moyens invoqués. Ce délai ne peut être prolongé.
-
-Art. 140
-
-Instruction 1
-
-1 Le tribunal ordonne les mesures d'instruction qu'il juge utiles. S'il en est requis il procède à une
-
-inspection locale.
-
-2 Les preuves sont administrées à l'audience publique lors de laquelle les parties sont entendues. Le
-
-tribunal statue même en l'absence des parties, dont le défaut de comparution ne porte aucun préjudice
-à leurs droits.
-
-Art. 141
-
-Décision 1
-
-1 Le tribunal revoit librement la cause en fait et en droit.
-2 Sa décision, qui doit être rendue dans les quatre mois dès réception du recours, est définitive sous
-
-réserve de dispositions contraires de la législation fédérale.
-3 L'article 60 est applicable.
-
-1
-
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.12.1989
-
-30
-
-Art. 142
-
-Entrée en vigueur
-
-1 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
-
-31
+[^1]: Loi fédérale du 20.06.1930 sur l'expropriation (RS 711)
+[^2]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 4; entrée en vigueur au 01.12.1989)
+[^3]: Voir art. 684 ss Code civil suisse du 10.12.1907 (RS 210)
+[^4]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^5]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 13; entrée en vigueur au 01.12.1989)
+[^6]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 19; entrée en vigueur au 01.12.1989)
+[^7]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1,3; entrée en vigueur au 01.12.1989)
+[^8]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 2,4; entrée en vigueur au 01.12.1989)
+[^9]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 22; entrée en vigueur au 01.12.1989)
+[^10]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 23; entrée en vigueur au 01.12.1989)
+[^11]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1; entrée en vigueur au 01.12.1989; Abrogation Al. 2-4; entrée en vigueur au 01.12.1989)
+[^12]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 25; entrée en vigueur au 01.12.1989)
+[^13]: Historique: Modif. 1 du 26.09.1989 (Abrogation Art. 26; entrée en vigueur au 01.12.1989)
+[^14]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1; entrée en vigueur au 01.12.1989; Abrogation Al. 2; entrée en vigueur au 01.12.1989)
+[^15]: Historique: Modif. 1 du 26.09.1989 (Abrogation Art. 28; entrée en vigueur au 01.12.1989)
+[^16]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000)
+[^17]: Historique: Modif. 3 du 17.05.1999 (Modification Art. 30; entrée en vigueur au 01.10.2000) / Modif. 4 du 16.12.2009 (Introduction Al. 1bis; entrée en vigueur au 01.01.2011)
+[^18]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 2; entrée en vigueur au 01.10.2000)
+[^19]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 4; entrée en vigueur au 01.01.2011)
+[^20]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^21]: Historique: Modif. 4 du 16.12.2009 (Modification Art. 40; entrée en vigueur au 01.01.2011)
+[^22]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^23]: Historique: Modif. 4 du 16.12.2009 (Modification Art. 42; entrée en vigueur au 01.01.2011)
+[^24]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^25]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 2; entrée en vigueur au 01.10.2000)
+[^26]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 4; entrée en vigueur au 01.10.2000)
+[^27]: Historique: Modif. 3 du 17.05.1999 (Modification Art. 55; entrée en vigueur au 01.10.2000)
+[^28]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 2; entrée en vigueur au 01.10.2000)
+[^29]: Code civil suisse du 10 décembre 1907, RS 210
+[^30]: Loi du 10.12.1991 sur les routes (BLV 725.01)
+[^31]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^32]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^33]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^34]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^35]: Aucun règlement n'a été édicté à ce jour, faute de nécessité
+[^36]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 92; entrée en vigueur au 01.12.1989)
+[^37]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1; entrée en vigueur au 01.12.1989)
+[^38]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 94; entrée en vigueur au 01.12.1989)
+[^39]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1 ch.1; entrée en vigueur au 01.12.1989)
+[^40]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000) / Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^41]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1 ch.1; entrée en vigueur au 01.12.1989)
+[^42]: Historique: Modif. 4 du 16.12.2009 (Modification Art. 105; entrée en vigueur au 01.01.2011)
+[^43]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 110; entrée en vigueur au 01.12.1989)
+[^44]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 2,3; entrée en vigueur au 01.12.1989) / Modif. 4 du 16.12.2009 (Introduction Al. 4; entrée en vigueur au 01.01.2011)
+[^45]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^46]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1; entrée en vigueur au 01.12.1989)
+[^47]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^48]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 2; entrée en vigueur au 01.10.2000) / Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^49]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^50]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^51]: Historique: Modif. 5 du 23.06.2020 (Introduction Art. 124a; entrée en vigueur au 01.10.2020)
+[^52]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 4; entrée en vigueur au 01.12.1989)
+[^53]: Historique: Modif. 2 du 27.02.1991 (Abrogation Al. 2; entrée en vigueur au 01.07.1991; Modification Al. 3; entrée en vigueur au 01.07.1991)
+[^54]: Voir l'organigramme de l'Etat de Vaud
+[^55]: A ce jour, ce règlement n'a pas encore été édicté
+[^56]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^57]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 135; entrée en vigueur au 01.12.1989)
+[^58]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^59]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 136; entrée en vigueur au 01.12.1989)
+[^60]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 137; entrée en vigueur au 01.12.1989)
+[^61]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 138; entrée en vigueur au 01.12.1989)
+[^62]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 139; entrée en vigueur au 01.12.1989)
+[^63]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 140; entrée en vigueur au 01.12.1989)
+[^64]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 141; entrée en vigueur au 01.12.1989)
+[^65]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
