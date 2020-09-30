@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-07-06"
-source: "https://www.lexfind.ch/tolv/189161/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) und dessen Auswirkungen im
 Kanton Glarus
 (COVID-19-Verordnung GL)
-Vom 31. März 2020 (Stand 6. Juli 2020)
+Vom 31. März 2020 (Stand 1. Oktober 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons
@@ -124,6 +124,24 @@ GS II E/2
 GS VI E/211/2
 
 VIII A/61/3
+Art. 5b *
+
+Bewilligung von Grossveranstaltungen
+
+Zuständige kantonale Behörde für die Bewilligung von Veranstaltungen mit
+mehr als 1000 Besucherinnen und Besucher beziehungsweise mehr als 1000
+Mitwirkenden (Grossveranstaltungen) gemäss Artikel 6a COVID-19-Verordnung besondere Lage ist:
+a.
+der Regierungsrat für politische Veranstaltungen;
+b.
+das Departement Volkswirtschaft und Inneres für alle übrigen Veranstaltungen.
+2
+Gesuche für die Bewilligung einer Grossveranstaltung sind mindestens 30
+Tage vor Durchführung der Veranstaltung schriftlich und unter Beilage der
+notwendigen Unterlagen im Sinne von Artikel 6a COVID-19-Verordnung besondere Lage und deren Anhang bei der zuständigen kantonalen Behörde
+einzureichen.
+1
+
 Art. 6
 
 Erleichterungen *
@@ -164,11 +182,16 @@ Die Frist für die Einreichung der Steuererklärungen 2019 wird bis 30. Juni
 Auf Antrag hin können:
 a.
 Steuerguthaben ausbezahlt werden;
-b.
-die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt werden;
-c.
-die provisorischen Steuerrechnungen angepasst werden.
 1
+
+3
+
+VIII A/61/3
+b.
+c.
+
+die Zahlungsfristen für die provisorischen Steuerrechnungen 2020 erstreckt werden;
+die provisorischen Steuerrechnungen angepasst werden.
 
 Art. 11
 
@@ -178,17 +201,9 @@ Kanton, Gemeinden und die dem Finanzhaushaltgesetz 1) unterstellten juristischen
 2
 Die Zahlungsfrist für Rechnungen von Kanton, Gemeinden und dem Finanzhaushaltgesetz unterstellten juristischen Personen des öffentlichen
 Rechts (Debitoren) beträgt 120 Tage. Vorbehalten bleiben die Zahlungsfristen für Bussen.
-1
-
-1)
-
-GS VI A/1/2
-
 3
-
-VIII A/61/3
 Bei Ratenzahlungen oder der Stundung von Forderungen gemäss Artikel 10 Finanzhaushaltgesetz wird bis am 31. Dezember 2020 kein Zins erho ben.
-3
+1
 
 Art. 11a * Ausfallentschädigungen für Institutionen der familienergänzenden Kinderbetreuung
 Über Gesuche um Ausfallentschädigungen gestützt auf die Verordnung
@@ -215,6 +230,15 @@ Die Allgemeinverfügung bezüglich Massnahmen zur Bekämpfung des Coronavirus (C
 17. März 2020 wird aufgehoben.
 1
 
+1)
+2)
+
+4
+
+GS VI A/1/2
+SR 862.1
+
+VIII A/61/3
 Art. 15
 1
 2
@@ -224,11 +248,7 @@ Geltungsdauer
 Diese Verordnung gilt bis am 31. Dezember 2020. *
 …… *
 
-2)
-
-4
-
-SR 862.1
+5
 
 VIII A/61/3
 
@@ -613,7 +633,7 @@ geändert
 
 SBE 2020 21
 
-5
+6
 
 VIII A/61/3
 Beschluss
@@ -776,7 +796,17 @@ aufgehoben
 
 SBE 2020 22
 
-6
+15.09.2020
+
+01.10.2020
+
+Art. 5b
+
+eingefügt
+
+SBE 2020 29
+
+7
 
 VIII A/61/3
 
@@ -930,6 +960,16 @@ Art. 5a Abs. 2
 aufgehoben
 
 SBE 2020 22
+
+Art. 5b
+
+15.09.2020
+
+01.10.2020
+
+eingefügt
+
+SBE 2020 29
 
 Art. 6
 
@@ -1151,17 +1191,7 @@ aufgehoben
 
 SBE 2020 22
 
-Art. 8 Abs. 1
-
-19.05.2020
-
-20.05.2020
-
-geändert
-
-SBE 2020 17
-
-7
+8
 
 VIII A/61/3
 Element
@@ -1173,6 +1203,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 8 Abs. 1
+
+19.05.2020
+
+20.05.2020
+
+geändert
+
+SBE 2020 17
 
 Art. 9
 
@@ -1324,4 +1364,4 @@ aufgehoben
 
 SBE 2020 22
 
-8
+9
