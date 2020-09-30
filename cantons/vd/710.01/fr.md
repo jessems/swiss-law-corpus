@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "710.01"
 title: "LOI sur l'expropriation"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/98ab56e6-8ebc-4c75-b0e1-306cc5d94b68/html"
+version: "2020-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/710.01?id=225fca58-33c6-460b-b444-a4fffce598e2"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22481"
 format: "portal-html"
 ---
@@ -472,7 +472,7 @@ décrète
 
 <sup>3</sup> Il n'est tenu compte ni de l'augmentation de valeur due à la perspective de l'exécution de l'ouvrage donnant lieu à l'expropriation, ni de la diminution de valeur que cette perspective pourrait avoir causée.
 
-<sup>4</sup> Les servitudes ayant perdu toute utilité (art. 736 CC ) et les inscriptions au registre foncier ayant perdu toute valeur juridique (art. 976 CC) ne donnent lieu à aucune indemnité.
+<sup>4</sup> Les servitudes ayant perdu toute utilité (art. 736 CC[^29] ) et les inscriptions au registre foncier ayant perdu toute valeur juridique (art. 976 CC) ne donnent lieu à aucune indemnité.
 
 ###### Art. 66 Dépréciation des parcelles restantes
 
@@ -488,7 +488,7 @@ décrète
 
 ###### Art. 68 Réparation en nature – a) Aménagements
 
-<sup>1</sup> L'expropriant doit remettre les lieux en état, en particulier remplacer de façon complète les ouvrages, aménagements, constructions, tels que clôtures, voies d'accès, canalisations, et établir ceux que le nouvel état rend nécessaires. L'article 45 de la loi sur les routes est réservé.
+<sup>1</sup> L'expropriant doit remettre les lieux en état, en particulier remplacer de façon complète les ouvrages, aménagements, constructions, tels que clôtures, voies d'accès, canalisations, et établir ceux que le nouvel état rend nécessaires. L'article 45 de la loi sur les routes[^30] est réservé.
 
 <sup>2</sup> A défaut de convention ou de décision contraire, la charge de l'entretien de ces ouvrages incombe au propriétaire du sol sur lequel ils sont établis.
 
@@ -543,7 +543,7 @@ décrète
 - les indemnités aux locataires et fermiers;
 - les dépens.
 
-<sup>2</sup> L'exécution forcée est régie par la loi fédérale sur la poursuite pour dettes et la faillite[^29] .
+<sup>2</sup> L'exécution forcée est régie par la loi fédérale sur la poursuite pour dettes et la faillite[^31] .
 
 ###### Art. 76 Exécution des obligations de faire
 
@@ -555,7 +555,7 @@ décrète
 
 <sup>2</sup> Le Département des finances dépose les sommes reçues de ce chef sur un compte à vue.
 
-###### Art. 78 Délai[^30]
+###### Art. 78 Délai[^32]
 
 <sup>1</sup> Ces versements doivent intervenir dans les six mois dès la fixation définitive de toutes les indemnités dues à l'ensemble des intéressés. Ce délai peut être prolongé par le Conseil d'Etat.
 
@@ -578,7 +578,7 @@ décrète
 
 <sup>2</sup> L'intérêt prévu par l'article 78, alinéa 2, cesse de courir.
 
-###### Art. 81 Contestation[^31]
+###### Art. 81 Contestation[^33]
 
 <sup>1</sup> L'exproprié qui conteste le montant du versement le concernant ouvre action contre l'expropriant dans les formes de la procédure simplifiée du droit fédéral, applicable à titre supplétif, devant le juge civil du for de l'expropriation. Aucune prorogation de for n'est admise.
 
@@ -602,7 +602,7 @@ décrète
 
 <sup>2</sup> Il informe l'exproprié et les autres intéressés du dépôt de ce tableau par lettre recommandée avec avis que sa décision deviendra définitive si elle n'est pas attaquée dans un délai de vingt jours.
 
-###### Art. 85 Action en modification du tableau de collocation[^32]
+###### Art. 85 Action en modification du tableau de collocation[^34]
 
 <sup>1</sup> Tout intéressé peut attaquer le tableau de collocation devant le juge civil du for de l'expropriation, dans les formes de la procédure simplifiée du droit fédéral applicable à titre supplétif. Aucune prorogation de for n'est admise.
 
@@ -620,7 +620,7 @@ décrète
 
 ###### Art. 87 Règlement d'application
 
-<sup>1</sup> Le Conseil d'Etat peut préciser par voie de règlement[^33] les modalités de la procédure de paiement; il peut déléguer cette compétence, en tout ou en partie, au Département des finances.
+<sup>1</sup> Le Conseil d'Etat peut préciser par voie de règlement[^35] les modalités de la procédure de paiement; il peut déléguer cette compétence, en tout ou en partie, au Département des finances.
 
 ## Chapitre II Effets de l'exécution
 
@@ -650,13 +650,13 @@ décrète
 
 <sup>3</sup> Les articles 80 et suivants sont applicables.
 
-###### Art. 92 Prise de possession anticipée[^34] – a) Décision du Département des finances
+###### Art. 92 Prise de possession anticipée[^36] – a) Décision du Département des finances
 
 <sup>1</sup> Lorsqu'il est urgent, pour sauvegarder un intérêt public, d'exécuter un projet qui donne lieu à l'expropriation, le Département des finances peut autoriser l'expropriant à prendre possession de tout ou partie des immeubles avant le transfert de propriété et à exercer par anticipation les droits que l'expropriation a pour but de lui transférer.
 
 <sup>2</sup> La prise de possession ne peut être autorisée qu'une fois définitive la décision du Département des finances sur l'intérêt public (art. 23 et 24).
 
-###### Art. 93 b) Procédure devant le tribunal d'expropriation[^35]
+###### Art. 93 b) Procédure devant le tribunal d'expropriation[^37]
 
 <sup>1</sup> Lorsqu'il autorise la prise de possession anticipée, le Département des finances saisit le président du tribunal désigné à l'article 30.
 
@@ -666,7 +666,7 @@ décrète
 
 <sup>4</sup> Il fait exécuter les mesures nécessaires (photographies, croquis, etc.) pour lui permettre de fixer ensuite les indemnités.
 
-###### Art. 94 c) Ordonnance du tribunal[^36]
+###### Art. 94 c) Ordonnance du tribunal[^38]
 
 <sup>1</sup> Dans les trois mois dès la réception de la décision du Département des finances, le tribunal rend une ordonnance non motivée qui détermine:
 
@@ -694,7 +694,7 @@ décrète
 
 <sup>3</sup> Il notifie son abandon au Département des finances, ou au président du tribunal d'expropriation pendant la procédure d'estimation.
 
-###### Art. 97 Abandon tacite[^37]
+###### Art. 97 Abandon tacite[^39]
 
 <sup>1</sup> L'expropriant est censé renoncer à l'expropriation si, malgré un rappel de l'autorité prévue par l'article 98, mentionnant la sanction ici prévue:
 
@@ -716,7 +716,7 @@ décrète
 
 <sup>2</sup> La mention «Expropriation» est radiée au registre foncier.
 
-###### Art. 100 Compétence[^38]
+###### Art. 100 Compétence[^40]
 
 <sup>1</sup> Sauf les décisions judiciaires définitives, les indemnités découlant de l'article 99 sont fixées par le président du tribunal d'arrondissement déterminé par l'article 30.
 
@@ -730,7 +730,7 @@ décrète
 
 ## Chapitre II Droit de réacquisition
 
-###### Art. 102 Conditions[^39]
+###### Art. 102 Conditions[^41]
 
 <sup>1</sup> L'exproprié ou ses héritiers peuvent demander, contre remboursement des indemnités reçues, la rétrocession par l'expropriant des immeubles ou des droits immobiliers cédés:
 
@@ -752,7 +752,7 @@ décrète
 
 <sup>3</sup> Dans tous les cas, le droit de réacquisition se périme par dix ans dès la perfection de l'expropriation, et par le transfert de l'immeuble à un tiers acquéreur. Dans ce dernier cas, le droit à des dommages-intérêts est réservé lorsque l'expropriant a agi contrairement aux règles de la bonne foi.
 
-###### Art. 105 Juridiction compétente[^40]
+###### Art. 105 Juridiction compétente[^42]
 
 <sup>1</sup> Les contestations relatives à l'exercice du droit de réacquisition sont jugées par le président du tribunal du for impératif de l'expropriation, appliquant à la procédure simplifiée du Code de procédure civile suisse[^20] à titre supplétif.
 
@@ -790,13 +790,13 @@ décrète
 
 <sup>2</sup> Les dispositions sur l'enquête publique sont inapplicables.
 
-###### Art. 110 Déclaration d'intérêt public[^41]
+###### Art. 110 Déclaration d'intérêt public[^43]
 
 <sup>1</sup> L'expropriant requiert la déclaration d'intérêt public du Département des finances. Les articles 22 à 27 et 135 à 141 sont applicables.
 
 <sup>2</sup> Le Département des finances peut prendre préalablement les mesures nécessaires pour garantir l'exercice du droit d'expropriation.
 
-###### Art. 111 For[^42]
+###### Art. 111 For[^44]
 
 <sup>1</sup> Le président de tribunal compétent pour former et présider le tribunal d'expropriation est celui du domicile de l'exproprié.
 
@@ -818,9 +818,9 @@ décrète
 
 <sup>1</sup> Lorsqu'il y a lieu de recourir à l'expropriation en matière d'améliorations foncières ou de remaniements parcellaires, le syndicat a le rôle d'expropriant.
 
-<sup>2</sup> L'indemnité d'expropriation est versée par le syndicat, par l'entreprise de grands travaux, par la commune ou par l'Etat, selon les normes de la loi sur les améliorations foncières[^43] .
+<sup>2</sup> L'indemnité d'expropriation est versée par le syndicat, par l'entreprise de grands travaux, par la commune ou par l'Etat, selon les normes de la loi sur les améliorations foncières[^45] .
 
-###### Art. 114 Expropriation mettant en cause les membres du syndicat[^44]
+###### Art. 114 Expropriation mettant en cause les membres du syndicat[^46]
 
 <sup>1</sup> Si l'expropriation ne met en cause que les membres du syndicat, le Département des finances statue sur l'intérêt public de l'expropriation en cas de contestation seulement.
 
@@ -834,7 +834,7 @@ décrète
 
 # Titre VIII Expropriation matérielle
 
-###### Art. 116 Action[^45]
+###### Art. 116 Action[^47]
 
 <sup>1</sup> Celui qui estime qu'une restriction de son droit de propriété fondée sur une loi, un règlement ou un plan constitue une expropriation matérielle (art, 1 al. 3) ouvre action en paiement d'une indemnité devant le président du tribunal du lieu de situation de l'immeuble frappé de la restriction. Le for est impératif ; en cas de pluralité d'immeubles touchés à l'intérieur du canton, le for est au lieu de situation de l'immeuble touché par la restriction de la façon la plus conséquente.
 
@@ -884,7 +884,7 @@ décrète
 
 <sup>2</sup> Si le demandeur reste propriétaire de l'immeuble, le conservateur du registre foncier mentionne le versement de l'indemnité allouée pour l'immeuble.
 
-###### Art. 122 Restitution de l'indemnité[^46]
+###### Art. 122 Restitution de l'indemnité[^48]
 
 <sup>1</sup> Lorsque la restriction de droit public ayant donné lieu à indemnité est supprimée ou atténuée avant l'expiration d'un délai de dix ans dès le paiement de l'indemnité, la corporation publique qui a payé l'indemnité peut en demander le remboursement total ou partiel au propriétaire de l'immeuble en cause si celui-ci bénéficie concrètement de cette suppression ou de cette atténuation.
 
@@ -892,15 +892,19 @@ décrète
 
 <sup>3</sup> L'action se prescrit par un an dès la réalisation de ses conditions.
 
-###### Art. 123 Garantie[^47]
+###### Art. 123 Garantie[^49]
 
-<sup>1</sup> La corporation publique est au bénéfice d'une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois[^48] pour garantir l'exécution du paiement. L'hypothèque est inscrite au registre foncier sur réquisition du département en charge des questions d'expropriation ou de la municipalité indiquant le nom du débiteur et l'immeuble grevé. Sa durée est de dix ans.
+<sup>1</sup> La corporation publique est au bénéfice d'une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois[^50] pour garantir l'exécution du paiement. L'hypothèque est inscrite au registre foncier sur réquisition du département en charge des questions d'expropriation ou de la municipalité indiquant le nom du débiteur et l'immeuble grevé. Sa durée est de dix ans.
 
 <sup>2</sup> La réquisition est accompagnée d'une expédition du jugement exécutoire.
 
 ###### Art. 124 Concours avec une expropriation formelle
 
 <sup>1</sup> Lorsqu'un intéressé demande une indemnité pour expropriation matérielle au cours d'une expropriation formelle, les autorités d'estimation prévues par le titre III ci-dessus sont compétentes pour statuer.
+
+###### Art. 124a Exclusion de l'application du titre VIII[^51]
+
+<sup>1</sup> Les dispositions du titre VIII ne sont pas applicables aux demandes en indemnisation pour expropriation matérielle prévues par le titre VII, chapitre II de la loi sur l'aménagement du territoire et les constructions.
 
 # Titre IX Contributions de plus-value
 
@@ -912,7 +916,7 @@ décrète
 
 <sup>1</sup> Si l'exécution de l'entreprise entraîne une expropriation, il y a lieu d'estimer séparément les inconvénients et les avantages que l'entreprise comporte pour les immeubles voisins, qu'ils soient partiellement expropriés ou non.
 
-###### Art. 127 Périmètre des propriétés à estimer[^49]
+###### Art. 127 Périmètre des propriétés à estimer[^52]
 
 <sup>1</sup> Les projets d'entreprise comportant des contributions de plus-value sont mis à l'enquête avec un plan déterminant le périmètre des propriétés dont l'estimation est requise.
 
@@ -938,13 +942,13 @@ décrète
 
 <sup>2</sup> En outre, l'ensemble des contributions ne peut être supérieur à la moitié du montant des dépenses et investissements faits pour l'exécution des travaux ou des aménagements.
 
-###### Art. 130 Détermination du montant définitif des contributions[^50]
+###### Art. 130 Détermination du montant définitif des contributions[^53]
 
-<sup>1</sup> Le montant définitif des contributions est déterminé par le Département des travaux publics pour les entreprises relevant de l'Etat et par la municipalité pour celles relevant de la commune.
+<sup>1</sup> Le montant définitif des contributions est déterminé par le Département des travaux publics[^54] pour les entreprises relevant de l'Etat et par la municipalité pour celles relevant de la commune.
 
 <sup>2</sup> …
 
-<sup>3</sup> Le Conseil d'Etat peut édicter un règlement pour l'établissement des calculs et les modalités de paiement[^51] .
+<sup>3</sup> Le Conseil d'Etat peut édicter un règlement pour l'établissement des calculs et les modalités de paiement[^55] .
 
 ###### Art. 131 Exigibilité
 
@@ -956,11 +960,11 @@ décrète
 
 <sup>4</sup> Pour les immeubles affectés durablement à l'agriculture et nécessaires à l'exploitation d'un domaine agricole, la contribution de plus-value ne devient exigible qu'au moment et dans la mesure où le terrain est soustrait à sa destination agricole, soit par aliénation, soit de toute autre manière.
 
-###### Art. 132 Garantie[^52]
+###### Art. 132 Garantie[^56]
 
-<sup>1</sup> La corporation publique est au bénéfice d'une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois[^48] pour garantir l'exécution du jugement.
+<sup>1</sup> La corporation publique est au bénéfice d'une hypothèque légale privilégiée conformément au code de droit privé judiciaire vaudois[^50] pour garantir l'exécution du jugement.
 
-<sup>2</sup> L'hypothèque a une durée de 15 ans. Si son montant excède 1000 francs, elle est inscrite au registre foncier sur réquisition du Département des travaux publics pour l'Etat ou de la municipalité pour la commune, indiquant le nom du débiteur, l'immeuble grevé et la durée de la garantie. La réquisition est accompagnée d'une expédition du jugement définitif et exécutoire.
+<sup>2</sup> L'hypothèque a une durée de 15 ans. Si son montant excède 1000 francs, elle est inscrite au registre foncier sur réquisition du Département des travaux publics[^54] pour l'Etat ou de la municipalité pour la commune, indiquant le nom du débiteur, l'immeuble grevé et la durée de la garantie. La réquisition est accompagnée d'une expédition du jugement définitif et exécutoire.
 
 <sup>3</sup> S'agissant d'immeubles agricoles, au sens de l'article 131, alinéa 4, la durée de l'hypothèque légale peut excéder quinze ans. Cette hypothèque reste valable encore un an dès l'exigibilité de la contribution de plus-value.
 
@@ -976,19 +980,19 @@ décrète
 
 # Titre X Dispositions transitoires et finales
 
-###### Art. 135 Protection juridique[^53]
+###### Art. 135 Protection juridique[^57]
 
-<sup>1</sup> Jusqu'à l'entrée en vigueur d'une loi sur la juridiction administrative[^54] , les décisions du Département des finances relatives à l'intérêt public et aux emprises (art. 23, 24, 110 et 114) peuvent faire l'objet dans les dix jours suivant leur communication d'un recours au tribunal d'expropriation.
+<sup>1</sup> Jusqu'à l'entrée en vigueur d'une loi sur la juridiction administrative[^58] , les décisions du Département des finances relatives à l'intérêt public et aux emprises (art. 23, 24, 110 et 114) peuvent faire l'objet dans les dix jours suivant leur communication d'un recours au tribunal d'expropriation.
 
-###### Art. 136 Qualité pour recourir[^55]
+###### Art. 136 Qualité pour recourir[^59]
 
 <sup>1</sup> Ont qualité pour recourir l'expropriant, ainsi que les personnes touchées dans leurs droits et obligations de caractère civil.
 
-###### Art. 137 Motifs du recours[^56]
+###### Art. 137 Motifs du recours[^60]
 
 <sup>1</sup> Le recours ne peut être formé que pour illégalité de la décision attaquée.
 
-###### Art. 138 Forme et délai[^57]
+###### Art. 138 Forme et délai[^61]
 
 <sup>1</sup> Le recours s'exerce dans les dix jours à compter de la communication de la décision attaquée, par acte écrit, non motivé, adressé au Département des finances, daté et signé par le recourant ou son mandataire.
 
@@ -1000,7 +1004,7 @@ décrète
 
 <sup>3</sup> Ce mémoire est accompagné des pièces utiles, en particulier de la décision attaquée et de la procuration du mandataire. Les avocats et les agents d'affaires brevetés pratiquant dans le Canton de Vaud peuvent signer le recours sans procuration. Ils justifient de leurs pouvoirs s'ils en sont requis.
 
-###### Art. 139 Procédure[^58]
+###### Art. 139 Procédure[^62]
 
 <sup>1</sup> Le Département des finances avise l'expropriant du dépôt du recours.
 
@@ -1010,13 +1014,13 @@ décrète
 
 <sup>4</sup> A l'échéance du délai de l'article 138, alinéa 2, le président notifie le recours et le mémoire à la partie intimée en lui impartissant un délai de vingt jours pour le dépôt de son mémoire sur les conclusions et les moyens invoqués. Ce délai ne peut être prolongé.
 
-###### Art. 140 Instruction[^59]
+###### Art. 140 Instruction[^63]
 
 <sup>1</sup> Le tribunal ordonne les mesures d'instruction qu'il juge utiles. S'il en est requis il procède à une inspection locale.
 
 <sup>2</sup> Les preuves sont administrées à l'audience publique lors de laquelle les parties sont entendues. Le tribunal statue même en l'absence des parties, dont le défaut de comparution ne porte aucun préjudice à leurs droits.
 
-###### Art. 141 Décision[^60]
+###### Art. 141 Décision[^64]
 
 <sup>1</sup> Le tribunal revoit librement la cause en fait et en droit.
 
@@ -1056,39 +1060,40 @@ décrète
 [^26]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 4; entrée en vigueur au 01.10.2000)
 [^27]: Historique: Modif. 3 du 17.05.1999 (Modification Art. 55; entrée en vigueur au 01.10.2000)
 [^28]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 2; entrée en vigueur au 01.10.2000)
-[^29]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^30]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^31]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^32]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^33]: Aucun règlement n'a été édicté à ce jour, faute de nécessité
-[^34]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 92; entrée en vigueur au 01.12.1989)
-[^35]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1; entrée en vigueur au 01.12.1989)
-[^36]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 94; entrée en vigueur au 01.12.1989)
-[^37]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1 ch.1; entrée en vigueur au 01.12.1989)
-[^38]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000) / Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^29]: Code civil suisse du 10 décembre 1907, RS 210
+[^30]: Loi du 10.12.1991 sur les routes (BLV 725.01)
+[^31]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^32]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^33]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^34]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^35]: Aucun règlement n'a été édicté à ce jour, faute de nécessité
+[^36]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 92; entrée en vigueur au 01.12.1989)
+[^37]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1; entrée en vigueur au 01.12.1989)
+[^38]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 94; entrée en vigueur au 01.12.1989)
 [^39]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1 ch.1; entrée en vigueur au 01.12.1989)
-[^40]: Historique: Modif. 4 du 16.12.2009 (Modification Art. 105; entrée en vigueur au 01.01.2011)
-[^41]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 110; entrée en vigueur au 01.12.1989)
-[^42]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 2,3; entrée en vigueur au 01.12.1989) / Modif. 4 du 16.12.2009 (Introduction Al. 4; entrée en vigueur au 01.01.2011)
-[^43]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^44]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1; entrée en vigueur au 01.12.1989)
-[^45]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^46]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 2; entrée en vigueur au 01.10.2000) / Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^40]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 1; entrée en vigueur au 01.10.2000) / Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^41]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1 ch.1; entrée en vigueur au 01.12.1989)
+[^42]: Historique: Modif. 4 du 16.12.2009 (Modification Art. 105; entrée en vigueur au 01.01.2011)
+[^43]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 110; entrée en vigueur au 01.12.1989)
+[^44]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 2,3; entrée en vigueur au 01.12.1989) / Modif. 4 du 16.12.2009 (Introduction Al. 4; entrée en vigueur au 01.01.2011)
+[^45]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^46]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 1; entrée en vigueur au 01.12.1989)
 [^47]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^48]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^49]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 4; entrée en vigueur au 01.12.1989)
-[^50]: Historique: Modif. 2 du 27.02.1991 (Abrogation Al. 2; entrée en vigueur au 01.07.1991; Modification Al. 3; entrée en vigueur au 01.07.1991)
-[^51]: A ce jour, ce règlement n'a pas encore été édicté
-[^52]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^53]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 135; entrée en vigueur au 01.12.1989)
-[^54]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^55]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 136; entrée en vigueur au 01.12.1989)
-[^56]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 137; entrée en vigueur au 01.12.1989)
-[^57]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 138; entrée en vigueur au 01.12.1989)
-[^58]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 139; entrée en vigueur au 01.12.1989)
-[^59]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 140; entrée en vigueur au 01.12.1989)
-[^60]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 141; entrée en vigueur au 01.12.1989)
-[^61]: Code civil suisse du 10 décembre 1907, RS 210
-[^62]: Voir l'organigramme de l'Etat de Vaud
-[^63]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^64]: Loi du 10.12.1991 sur les routes (BLV 725.01)
+[^48]: Historique: Modif. 3 du 17.05.1999 (Modification Al. 2; entrée en vigueur au 01.10.2000) / Modif. 4 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^49]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^50]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^51]: Historique: Modif. 5 du 23.06.2020 (Introduction Art. 124a; entrée en vigueur au 01.10.2020)
+[^52]: Historique: Modif. 1 du 26.09.1989 (Modification Al. 4; entrée en vigueur au 01.12.1989)
+[^53]: Historique: Modif. 2 du 27.02.1991 (Abrogation Al. 2; entrée en vigueur au 01.07.1991; Modification Al. 3; entrée en vigueur au 01.07.1991)
+[^54]: Voir l'organigramme de l'Etat de Vaud
+[^55]: A ce jour, ce règlement n'a pas encore été édicté
+[^56]: Historique: Modif. 4 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^57]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 135; entrée en vigueur au 01.12.1989)
+[^58]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^59]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 136; entrée en vigueur au 01.12.1989)
+[^60]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 137; entrée en vigueur au 01.12.1989)
+[^61]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 138; entrée en vigueur au 01.12.1989)
+[^62]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 139; entrée en vigueur au 01.12.1989)
+[^63]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 140; entrée en vigueur au 01.12.1989)
+[^64]: Historique: Modif. 1 du 26.09.1989 (Modification Art. 141; entrée en vigueur au 01.12.1989)
+[^65]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
