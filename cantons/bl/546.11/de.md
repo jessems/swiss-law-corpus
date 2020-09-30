@@ -1,39 +1,59 @@
 ---
 jurisdiction: "BL"
 number: "546.11"
-title: "Verordnung zum Taxigesetz"
+title: "Verordnung zum Gesetz über den Betrieb von Taxis und anderen gewerbsmässigen Personentransporten"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/546.11/versions/2641/show_as_json"
+version: "2020-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/546.11/versions/2684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3882"
 format: "lexwork"
 ---
 
 546.11
 
-Verordnung<br>zum Taxigesetz
+Verordnung<br>zum Gesetz über den Betrieb von Taxis und anderen gewerbsmässigen Personentransporten \*
 
-Vom 04.12.2012 (Stand 01.01.2013)
+(VGTaP)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Kantonsverfassung[^1], beschliesst:
+Vom 04.12.2012 (Stand 01.10.2020)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], \*
+
+beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug des Taxigesetzes[^2].
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Gesetzes über den Betrieb von Taxis und anderen gewerbsmässigen Personentransporten (GTaP)[^2]. \*
 
 ###### § 2 Zuständigkeit, Verfahren
 
-<sup>1</sup> Wo das Taxigesetz die Zuständigkeit dem Kanton zuweist, ist das Generalsekretariat der Sicherheitsdirektion zuständig.
+<sup>1</sup> Wo das GTaP die Zuständigkeit dem Kanton zuweist, ist das Generalsekretariat der Sicherheitsdirektion (SID) zuständig. \*
 
-<sup>2</sup> Die vollständigen Gesuchsunterlagen für Bewilligungen gemäss § 2 des Taxigesetzes sind beim Pass- und Patentbüro einzureichen.
+<sup>2</sup> Die vollständigen Gesuchsunterlagen für Bewilligungen gemäss § 2 GTaP sind beim Fachbereich Bewilligungen Generalsekretariat SID einzureichen. \*
 
 <sup>3</sup> Vor der Bewilligungserteilung durch die zuständige Behörde darf der Betrieb nicht aufgenommen werden.
+
+###### § 2<sup>bis</sup> \* Ausnahme von der Bewilligungspflicht
+
+<sup>1</sup> Ein Personentransport gilt als bestellt, wenn der Fahrgast via Telefon, Internet oder andere technische Kommunikationsmittel zur Bestellung der Fahrt Kontakt zur Unternehmung aufnimmt und das Fahrzeug den Fahrgast am vereinbarten Standort abholt. Eine persönliche Bestellung direkt am Standort des Fahrzeugs ist unzulässig.
+
+<sup>2</sup> Eine ausreichende Information über die Unternehmung, die Fahrerin oder den Fahrer und das Fahrzeug ist dann gegeben, wenn der Fahrgast den Namen der Unternehmung, respektive den Namen der Fahrerin oder des Fahrers und die Marke, das Modell und die Kennzeichennummer des Fahrzeugs auf einfach zugängliche Art und Weise vor Antritt der Fahrt erfährt oder erfahren kann und aufgrund dieser Informationen die Möglichkeit besteht, die Fahrt vor Fahrtantritt zu stornieren.
+
+<sup>3</sup> Eine ausreichende Information über die Konditionen der Fahrt ist dann gegeben, wenn der Fahrgast vor Bestellung der Fahrt den verbindlichen Gesamtpreis oder eine Preisspanne für die Beförderung auf der gewünschten Strecke erfährt. Der Gesamtpreis respektive die Obergrenze der Preisspanne dürfen nur überschritten werden:
+
+- a. bei erheblich längerer Fahrdauer wegen unvorhersehbarer äusserer Umstände wie Strassensperrungen, Staus, Unfällen oder schweren Unwettern;
+- b. bei erheblicher Verlängerung der ursprünglich vorgesehenen Fahrstrecke wegen unvorhersehbarer äusserer Umstände wie Strassensperrungen, Staus, Unfällen oder schweren Unwettern, oder
+- c. wenn Fahrdauer oder Fahrstrecke auf Wunsch des Fahrgastes verlängert werden.
+
+Treten unvorhersehbare äussere Umstände gemäss den Bst. a und b ein, ist der Fahrgast umgehend über die allfällige Preisüberschreitung zu informieren
 
 ###### § 3 Handhabung der Taxameteruhr
 
 <sup>1</sup> Taxifahrten dürfen nur mit eingeschalteter Taxameteruhr ausgeführt werden.
 
-<sup>2</sup> Wurde das Taxi auf eine bestimmte Zeit bestellt, so ist der Taxameter auf diesen Zeitpunkt in Betrieb zu nehmen. Dem Besteller ist, nach Möglichkeit, die Ankunft des Taxis zu melden, und er ist über das Einschalten der Taxameteruhr zu unterrichten.
+<sup>2</sup> Wurde das Taxi auf eine bestimmte Zeit bestellt, so ist der Taxameter auf diesen Zeitpunkt in Betrieb zu nehmen. Dem Fahrgast ist, nach Möglichkeit, die Ankunft des Taxis zu melden, und er ist über das Einschalten der Taxameteruhr zu unterrichten. \*
 
 <sup>3</sup> Ändert die Zahl der Fahrgäste während der Fahrt und kommt daher ein anderer Tarif zur Anwendung, so ist die Taxameteruhr entsprechend umzuschalten.
 
@@ -47,7 +67,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 ###### § 4 Kennzeichnung der Taxis
 
-<sup>1</sup> Die Anschriften gemäss § 6 des Taxigesetzes müssen wie folgt ausgeführt sein:
+<sup>1</sup> Die Anschriften gemäss § 6 GTaP müssen wie folgt ausgeführt sein: \*
 
 - a. Firmenname und die Telefonnummer sowie die Beschriftung «TAXI» aussen am Taxi oder auf der Taxilampe: mindestens 6 cm Schriftgrösse;
 - b. Kantonsinitialen «BL» oder Kantonswappen BL und Konzessionsnummer auf dem Fahrzeug oder der Taxilampe: mindestens 3,5 cm Schriftgrösse;
@@ -61,16 +81,16 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 ###### § 5 Fahrtenkontrolle
 
-<sup>1</sup> Die Chauffeurin oder der Chauffeur hat gewissenhaft eine Kontrolle über sämtliche Taxifahrten zu führen. Diese hat folgende Angaben zu enthalten:
+<sup>1</sup> Die Chauffeurin oder der Chauffeur hat gewissenhaft eine Kontrolle über sämtliche Fahrten zu führen. Diese hat folgende Angaben zu enthalten: \*
 
 - a. Kontrollschilder;
 - b. Name der Chauffeurin oder des Chauffeurs;
 - c. Datum: Tag - Monat - Jahr;
 - d. Daten zu den einzelnen Fahrten: Abfahrtszeit und -ort, Zielort;
-- e. Fahrpreis: nach Taxameteruhr, Zuschläge, oder pauschal;
+- e. \* Fahrpreis: nach Taxameteruhr, Zuschläge, pauschal oder bei Bestellung vereinbart;
 - f. Anfang und Endstand (Totalisator).
 
-<sup>2</sup> Die Fahrtenkontrollen des laufenden Tages sind im Taxi mitzuführen und am nachfolgenden Tag dem Taxihalter zu übergeben.
+<sup>2</sup> Die Fahrtenkontrollen des laufenden Tages sind im Fahrzeug mitzuführen und in der Folge von der Unternehmung nach Massgabe der gesetzlichen Fristen aufzubewahren. \*
 
 <sup>3</sup> Besondere Weisungen der zuständigen Behörden bleiben vorbehalten.
 
@@ -78,11 +98,11 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 <sup>1</sup> Es werden folgende Gebühren erhoben:
 
-- a. einmalige Gebühr für die Taxihalterbewilligung bei Bewilligungserteilung: CHF 300.–;
-- b. jährliche Grundgebühr pro Betrieb: CHF 200.–;
-- c. jährliche Gebühr pro bewilligtes Taxi: CHF 50.–;
+- a. \* einmalige Gebühr für die Taxihalterinnen- oder Taxihalterbewilligung bei Bewilligungserteilung: CHF 300.–;
+- b. \* jährliche Grundgebühr pro Betrieb: CHF 285.–;
+- c. \* …
 - d. Bewilligungsänderungen: nach Aufwand, CHF 100–500.–;
-- e. Entscheide und Dienstleistungen im Zusammenhang mit dem Vollzug des Taxigesetzes und dessen Verordnung: nach Aufwand, CHF 100–1'000.–.
+- e. \* Entscheide und Dienstleistungen im Zusammenhang mit dem Vollzug des GTaP und dessen Verordnung: nach Aufwand CHF 100–1'000.–.
 
 <sup>2</sup> Die jährlichen Gebühren werden für 1 Kalenderjahr jeweils im Voraus erhoben. Wird ein Taxibetrieb nach dem 1. Juli aufgenommen, ist nur die Hälfte der jährlichen Gebühren zu bezahlen.
 
@@ -99,12 +119,42 @@ GS 37.1162
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | GS 37.1162 |
+| 16.06.2020 | 01.10.2020 | Erlasstitel | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | Ingress | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 1 Abs. 1 | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 2 Abs. 1 | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 2 Abs. 2 | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 2<sup>bis</sup> | eingefügt | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 3 Abs. 2 | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 4 Abs. 1 | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 5 Abs. 1 | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 5 Abs. 1, Bst. e. | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 5 Abs. 2 | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 6 Abs. 1, Bst. a. | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 6 Abs. 1, Bst. b. | geändert | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 6 Abs. 1, Bst. c. | aufgehoben | GS 2020.058 |
+| 16.06.2020 | 01.10.2020 | § 6 Abs. 1, Bst. e. | geändert | GS 2020.058 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | GS 37.1162 |
+| Erlasstitel | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| Ingress | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 1 Abs. 1 | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 2 Abs. 1 | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 2 Abs. 2 | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 2<sup>bis</sup> | 16.06.2020 | 01.10.2020 | eingefügt | GS 2020.058 |
+| § 3 Abs. 2 | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 4 Abs. 1 | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 5 Abs. 1 | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 5 Abs. 1, Bst. e. | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 5 Abs. 2 | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 6 Abs. 1, Bst. a. | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 6 Abs. 1, Bst. b. | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
+| § 6 Abs. 1, Bst. c. | 16.06.2020 | 01.10.2020 | aufgehoben | GS 2020.058 |
+| § 6 Abs. 1, Bst. e. | 16.06.2020 | 01.10.2020 | geändert | GS 2020.058 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: SGS 546
