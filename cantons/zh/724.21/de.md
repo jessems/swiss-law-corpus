@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.21"
 title: "Gebührenverordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2011-11-01"
-source: "https://zh.odat.ch/cc/724.21-075.html"
+version: "2020-10-01"
+source: "https://zh.odat.ch/cc/724.21-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21879"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -66,20 +66,27 @@ Nutzungsgebühren können von Amtes wegen oder auf Verlangen des Gebührenpflich
 
 ## 3. Verleihungsgebühren
 
-###### § 11 Bemessung
+###### § 11[^7] Bemessung
 
-Für die Nutzung des Wassers aus Grund- und Oberflächengewässern, mit Ausnahme der Grundwasserabsenkung, der Inanspruchnahme von Oberflächengewässern und der Materialentnahme, ist eine Verleihungsgebühr in der Höhe der voraussichtlichen Jahresgebühr, mindestens jedoch Fr. 150, zu entrichten. Vorbehalten bleiben die Festsetzungen gemäss §§ 12 und 13. Bei Konzessionserneuerungen wird die Verleihungsgebühr auf zwei Drittel ermässigt. Bei einem Umbau oder einer Erweiterung von Anlagen während der Konzessionsdauer wird sie nur für die Nutzungssteigerung erhoben.
+<sup>1</sup> Für die Nutzung des Grundwassers und des Wassers aus Oberflächengewässern wird eine Verleihungsgebühr erhoben. Für Grundwasserabsenkungen, Inanspruchnahmen von Oberflächengewässern und Materialentnahmen wird keine Verleihungsgebühr erhoben.
 
-# II. Gebühren für die Nutzung von Grund- und Oberflächenwasser zu Trink-, Brauch- und Bewässerungszwecken und für Wärme- und Kälteanlagen sowie für Grundwasserabsenkungen[^7]
+<sup>2</sup> Die Verleihungsgebühr bemisst sich in der Regel nach der voraussichtlichen Nutzungsgebühr für ein Jahr. Sie beträgt jedoch mindestens Fr. 150. Vertragliche Vereinbarungen und die Festsetzungen gemäss §§ 12 und 13 bleiben vorbehalten.
 
-###### § 12[^8] Nutzung zu Trink- und Brauchzwecken
+<sup>3</sup> Bei Konzessionserneuerungen kann die Verleihungsgebühr ermässigt werden. Dabei ist der Bedeutung der Wassernutzung Rechnung zu tragen.
+
+<sup>4</sup> Bei einem Umbau oder einer Erweiterung von Anlagen während der Konzessionsdauer wird die Verleihungsgebühr nur für die Nutzungssteigerung erhoben.
+
+# II. Gebühren für die Nutzung von Grund- und Oberflächenwasser zu Trink-, Brauch- und Bewässerungszwecken und für Wärme- und Kälteanlagen sowie für Grundwasserabsenkungen[^8]
+
+###### § 12[^9] Nutzung zu Trink- und Brauchzwecken
 
 Für die Nutzung des Grund- und Oberflächenwassers sind folgende Verleihungs- und Nutzungsgebühren zu entrichten:
 
-| a. Entnahmen bis 1000 l/min: | Einmalige Verleihungsgebühr: | Jährliche Nutzungsgebühr: |
+- a. Entnahmen bis 1000 l/min:
+
+|  | Einmalige Verleihungsgebühr: | Jährliche Nutzungsgebühr: |
 |---|---|---|
-| Nutzung des Grundwassers | Fr. 4.20 | Fr. 4.20 |
-| (gemäss Höchstleistungsfähigkeit der Entnahmevorrichtung) | pro l/min | pro l/min |
+| Nutzung des Grundwassers (gemäss Höchstleistungsfähigkeit der Entnahmevorrichtung) | Fr. 4.20 pro l/min | Fr. 4.20 pro l/min |
 | Nutzung des Oberflächenwassers | Fr. 2.30 pro l/min | Fr. 2.30 pro l/min |
 
 Die Gebühren für landwirtschaftliche Bewässerungen werden aufgrund der zugelassenen Nutzungsdauer und gesamthaft ohne Berücksichtigung allfälliger Kehrordnungen berechnet.
@@ -88,8 +95,7 @@ Die Gebühren für landwirtschaftliche Bewässerungen werden aufgrund der zugela
 
 |  | Einmalige Verleihungsgebühr: | Jährliche Nutzungsgebühr: Leistungspreis: | Arbeitspreis: |
 |---|---|---|---|
-| Nutzung des Grundwassers – gemäss Höchstleistungs | Fr. 4.20 | Fr. 2.10 |  |
-| fähigkeit der Entnahmevorrichtung | pro l/min | pro l/min |  |
+| Nutzung des Grundwassers – gemäss Höchstleistungsfähigkeit der Entnahmevorrichtung | Fr. 4.20 pro l/min | Fr. 2.10 pro l/min |  |
 | – gemäss gemessenem |  |  | Fr. 17.60 |
 | Wasserbezug des Vorjahres |  |  | pro 1000 m<sup>3</sup> |
 | Nutzung des Oberflächenwassers |  |  |  |
@@ -101,9 +107,9 @@ Bestehende Wiesenbewässerungsanlagen sind von der Entrichtung von Gebühren bef
 
 ###### § 13 Nutzung für Wärme- und Kälteanlagen
 
-<sup>1</sup> Für Wärmeentnahmen aus dem Gewässer und für Kühlwassereinleitungen bis 800 kW in das Gewässer sind eine Verleihungsgebühr und eine jährliche Nutzungsgebühr von Fr. 5.80 pro kW maximal zulässiger Wärmeentnahme bzw. zulässigem Wärmeeintrag zu entrichten.[^8]
+<sup>1</sup> Für Wärmeentnahmen aus dem Gewässer und für Kühlwassereinleitungen bis 800 kW in das Gewässer sind eine Verleihungsgebühr und eine jährliche Nutzungsgebühr von Fr. 5.80 pro kW maximal zulässiger Wärmeentnahme bzw. zulässigem Wärmeeintrag zu entrichten.[^9]
 
-<sup>2</sup> Für Kühlwassereinleitungen über 800 kW in das Gewässer wird eine Verleihungsgebühr von Fr. 5.80 pro kW maximal zulässigem Wärmeeintrag und eine jährliche Nutzungsgebühr, die sich aus einem Leistungspreis und einem Arbeitspreis zusammensetzt, erhoben. Der Leistungspreis beträgt Fr. 2.90 pro kW maximal zulässigem Wärmeeintrag. Der Arbeitspreis beträgt Fr. 1175 pro GWh Wärme, die in den Monaten Januar bis März und Oktober bis Dezember des Vorjahres eingetragen wurde, bzw. Fr. 290 pro GWh, die in den Monaten April bis September des Vorjahres eingetragen wurde.[^8]
+<sup>2</sup> Für Kühlwassereinleitungen über 800 kW in das Gewässer wird eine Verleihungsgebühr von Fr. 5.80 pro kW maximal zulässigem Wärmeeintrag und eine jährliche Nutzungsgebühr, die sich aus einem Leistungspreis und einem Arbeitspreis zusammensetzt, erhoben. Der Leistungspreis beträgt Fr. 2.90 pro kW maximal zulässigem Wärmeeintrag. Der Arbeitspreis beträgt Fr. 1175 pro GWh Wärme, die in den Monaten Januar bis März und Oktober bis Dezember des Vorjahres eingetragen wurde, bzw. Fr. 290 pro GWh, die in den Monaten April bis September des Vorjahres eingetragen wurde.[^9]
 
 <sup>3</sup> Das AWEL[^3] kann in Sonderfällen die Gebühren pauschal festsetzen, wobei die vorstehenden Bemessungsregeln Richtwerte sind.
 
@@ -111,7 +117,7 @@ Bestehende Wiesenbewässerungsanlagen sind von der Entrichtung von Gebühren bef
 
 ###### § 14 Grundwasserabsenkungen
 
-<sup>1</sup> Für Grundwasserabsenkungen zur Erstellung von Bauten und Anlagen sind folgende Gebühren pro Jahr zu entrichten:[^8]
+<sup>1</sup> Für Grundwasserabsenkungen zur Erstellung von Bauten und Anlagen sind folgende Gebühren pro Jahr zu entrichten:[^9]
 
 - a. Bei Pumpenleistungen bis 1000 l/min: Fr. 4.20 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen;
 - b. Bei Pumpenleistungen von mehr als 1000 l/min: Fr. 2.10 pro l/min der Höchstleistungsfähigkeit der installierten Pumpen zuzüglich Fr. 17.60 pro 1000 m <sup>3</sup> geförderten Wassers. Fehlen Messeinrichtungen, wird ein Dauerbetrieb mit der vollen Höchstleistungsfähigkeit der Pumpen verrechnet.
@@ -148,34 +154,34 @@ Für die Gebührenberechnung ist diejenige Fläche massgebend, welche faktisch o
 
 <sup>1</sup> Für bewilligungspflichtige lang dauernde und intensive Inanspruchnahmen, insbesondere zu baulichen Zwecken, ist eine jährlich festzusetzende Nutzungsgebühr zu entrichten. Diese berechnet sich aus dem Landwert multipliziert mit dem Zinssatz.
 
-<sup>2</sup> Der Landwert bestimmt sich nach der Weisung des Regierungsrates an die Steuerbehörden über die Bewertung der Liegenschaften und die Festsetzung der Eigenmietwerte[^9]. Massgebend für die Gebührenberechnung ist
+<sup>2</sup> Der Landwert bestimmt sich nach der Weisung des Regierungsrates an die Steuerbehörden über die Bewertung der Liegenschaften und die Festsetzung der Eigenmietwerte[^10]. Massgebend für die Gebührenberechnung ist
 
 - a. im Allgemeinen der Landwert der entsprechenden Gemeinde für die Lageklasse 1, Wohnbauland, unbebaute Grundstücke, Mehrfamilienhäuser und Stockwerkeigentum,
 - b. in der Stadt Zürich bei kommerzieller Nutzung der Landwert für die Lageklasse 1, Bauland für Geschäftshäuser sowie für industrielle und gewerbliche Bauten, unbebaute Grundstücke, Geschäftshäuser.
 
-<sup>3</sup> Der Zinssatz bestimmt sich nach dem am 1. Januar geltenden Referenzzinssatz für Hypotheken gemäss Art. 12 a der Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen vom 9. Mai 1990[^10].
+<sup>3</sup> Der Zinssatz bestimmt sich nach dem am 1. Januar geltenden Referenzzinssatz für Hypotheken gemäss Art. 12 a der Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen vom 9. Mai 1990[^11].
 
 ###### § 18 Gewerbliche Nutzung
 
 Hängt die Intensität der erlaubten Nutzung vom Geschäftsgang des vom Konzessionär betriebenen Gewerbes ab, können neben der Grundgebühr für die übliche Nutzung variable Abgaben festgesetzt werden, die in ihrer Höhe von dem die Nutzung beeinflussenden wirtschaftlichen Sachverhalt abhängig sind.
 
-###### § 19[^8] Anlagen zu privater Nutzung
+###### § 19[^9] Anlagen zu privater Nutzung
 
 Für Bootsunterstände, Bootssteganlagen, Pontons, Bootsliegeplätze und ähnliche Anlagen zu privater Nutzung wird eine jährliche Nutzungsgebühr von Fr. 17.60 je beanspruchten Quadratmeter erhoben.
 
-###### § 20[^8] Anlagen im öffentlichen Interesse
+###### § 20[^9] Anlagen im öffentlichen Interesse
 
 <sup>1</sup> Für im öffentlichen Interesse liegende Bootsstationierungsanlagen wird eine jährliche Nutzungsgebühr von Fr. 7.00 je beanspruchten Quadratmeter erhoben.
 
 <sup>2</sup> Bei Bootsvermietungsanlagen sowie bei Stationierungsanlagen von Sportvereinen kann die jährliche Nutzungsgebühr bis auf Fr. 3.50 je beanspruchten Quadratmeter reduziert werden.
 
-###### § 21[^8] Stationierungsbojen
+###### § 21[^9] Stationierungsbojen
 
 Für Stationierungsbojen wird eine jährliche Nutzungsgebühr von Fr. 175 erhoben.
 
 ###### § 22 Leitungen
 
-<sup>1</sup> Für im Gewässergebiet verlegte Leitungen sind folgende einmalige Nutzungsgebühren geschuldet:[^8]
+<sup>1</sup> Für im Gewässergebiet verlegte Leitungen sind folgende einmalige Nutzungsgebühren geschuldet:[^9]
 
 - a. bis zu Lichtweiten von 200 mm Fr. 14 je Laufmeter
 - b. bei Lichtweiten von 201 bis 500 mm Fr. 18 je Laufmeter
@@ -185,13 +191,13 @@ Für Stationierungsbojen wird eine jährliche Nutzungsgebühr von Fr. 175 erhobe
 
 <sup>2</sup> Für Leitungen, die innerhalb dreier Monate wieder entfernt werden, werden keine Nutzungsgebühren erhoben.
 
-###### § 23[^8] Vorübergehende Inanspruchnahmen
+###### § 23[^9] Vorübergehende Inanspruchnahmen
 
 Bei vorübergehender Inanspruchnahme von Gewässergebiet zu Sonderzwecken gewerblicher Art wie Errichtung und Betrieb von Verkaufsständen, Schaustellungen, Baustelleninstallationen und dergleichen ist eine Benützungsgebühr von Fr. 1.75 je Quadratmeter und Monat zu entrichten.
 
 # V. Entnahme von Material aus öffentlichen Oberflächengewässern
 
-###### § 24[^8] Ausbeutung von Kies, Sand und Steinen
+###### § 24[^9] Ausbeutung von Kies, Sand und Steinen
 
 Für die Ausbeutung von Kies, Sand und Steinen aus öffentlichen Gewässern wird je nach lokalen Verhältnissen eine Nutzungsgebühr von Fr. 1 bis Fr. 23 pro m³
 
@@ -207,7 +213,7 @@ erhoben.
 
 ###### § 26 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den gleichen Zeitpunkt werden aufgehoben: . . .[^11]
+Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den gleichen Zeitpunkt werden aufgehoben: . . .[^12]
 
 [^1]: Fassung gemäss RRB vom 14. April 2010 (OS 65, 235; ABl 2010, 785). In Kraft seit 1. Juni 2010.
 [^2]: OS 52, 269.
@@ -215,10 +221,11 @@ Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den gleichen Zeitpunkt we
 [^4]: Eingefügt durch RRB vom 8. Mai 1996 (OS 53, 351). In Kraft seit 1. Juni 1996.
 [^5]: Fassung gemäss RRB vom 15. August 2007 (OS 62, 347; ABl 2007, 1483). In Kraft seit 1. Oktober 2007.
 [^6]: LS 724.11.
-[^7]: Fassung gemäss RRB vom 8. Mai 1996 (OS 53, 351). In Kraft seit 1. Juni 1996.
-[^8]: Fassung gemäss Vfg. vom 3. Juli 2008 (OS 63, 574). In Kraft seit 1. Januar 2009.
-[^9]: LS 631.32.
-[^10]: SR 221.213.11.
-[^11]: Text siehe OS 52, 269.
-[^12]: Fassung gemäss Verfügung vom 20. April 1994 (OS 52, 654). In Kraft seit 1. Januar 1995.
-[^13]: Fassung gemäss Verfügung vom 9. Mai 2001 (OS 56, 616). In Kraft seit 1. Januar 2002.
+[^7]: Fassung gemäss RRB vom 3. Juni 2020 (OS 75, 451; ABl 2020-06-12). In Kraft seit 1. Oktober 2020.
+[^8]: Fassung gemäss RRB vom 8. Mai 1996 (OS 53, 351). In Kraft seit 1. Juni 1996.
+[^9]: Fassung gemäss Vfg. vom 3. Juli 2008 (OS 63, 574). In Kraft seit 1. Januar 2009.
+[^10]: LS 631.32.
+[^11]: SR 221.213.11.
+[^12]: Text siehe OS 52, 269.
+[^13]: Fassung gemäss Verfügung vom 20. April 1994 (OS 52, 654). In Kraft seit 1. Januar 1995.
+[^14]: Fassung gemäss Verfügung vom 9. Mai 2001 (OS 56, 616). In Kraft seit 1. Januar 2002.
