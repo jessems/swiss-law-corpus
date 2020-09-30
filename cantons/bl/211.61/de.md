@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Grundbuchverordnung Basel-Landschaft"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/189265/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/208608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Grundbuchverordnung Basel-Landschaft (GBV BL)
-Vom 6. November 2018 (Stand 1. Mai 2019)
+Vom 6. November 2018 (Stand 1. Oktober 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -92,6 +92,30 @@ Datenschutz- und Informationssicherheitskonzept
 Die Sicherheitsdirektion erlässt für das informatisierte Grundbuch ein Datenschutz- und Informationssicherheitskonzept.
 
 2 Öffentlichkeit des Grundbuchs
+§ 8a *
+Elektronischer Zugang und Sperrecht
+1
+Die nach Art. 26 Abs. 1 Bst. a GBV ohne Interessennachweis einsehbaren
+rechtswirksamen Daten des Hauptbuchs können elektronisch öffentlich zugänglich gemacht werden.
+2
+Der Abruf dieser Daten ist nur grundstücksbezogen möglich.
+3
+Serienabfragen sind unzulässig.
+4
+Der elektronische Zugang zu Personendaten im Sinne von Art. 26 Abs. 1
+Bst. a GBV ist auf Antrag der betroffenen Person zu sperren.
+
+1) SGS 211.58
+2) SR 211.432.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2019.004
+
+3
+
+211.61
+
 § 9
 Erweiterter Zugang
 1
@@ -107,21 +131,7 @@ a.
 Ämtern und Dienststellen der kantonalen Verwaltung;
 b.
 kantonalen Gerichten;
-
-1) SGS 211.58
-2) SR 211.432.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2019.004
-
-3
-
-211.61
-
-c. *
-
-Dienstzweigen der Gemeinden und den Gemeindekooperationen gemäss
+c. * Dienstzweigen der Gemeinden und den Gemeindekooperationen gemäss
 § 34 des Gesetzes vom 28. Mai 19701) über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz).
 4
 Der private Aufgabenträger schliesst direkt mit den übrigen Benutzerinnen
@@ -152,18 +162,6 @@ Daten nicht unbefugten Dritten zugänglich gemacht werden.
 b.
 Sie bringen dem Personal die mit der Bewilligung verbundenen Auflagen
 zur Kenntnis und sorgen für deren Einhaltung.
-c.
-Sie führen eine Liste der Benutzerkonten und stellen diese der Sicherheitsdirektion einmal jährlich zu.
-d.
-Sie melden der Sicherheitsdirektion umgehend Mutationen, insbesondere
-Austritte und Funktionsänderungen ihrer Mitarbeitenden.
-e.
-Sie erteilen der Sicherheitsdirektion die erforderlichen Auskünfte und
-gewähren ihr Einsicht in die erforderlichen Unterlagen.
-§ 11
-Wirkung der Datenbezüge
-1
-Die im Abrufverfahren bezogenen Daten des Grundbuchs stellen nur ein Informationsmittel gemäss Art. 33 GBV dar.
 
 1) SGS 180
 
@@ -171,11 +169,26 @@ Die im Abrufverfahren bezogenen Daten des Grundbuchs stellen nur ein Information
 
 GS 2019.004
 
+4
+
 211.61
 
-4
-2
+c.
 
+Sie führen eine Liste der Benutzerkonten und stellen diese der Sicherheitsdirektion einmal jährlich zu.
+Sie melden der Sicherheitsdirektion umgehend Mutationen, insbesondere
+Austritte und Funktionsänderungen ihrer Mitarbeitenden.
+Sie erteilen der Sicherheitsdirektion die erforderlichen Auskünfte und
+gewähren ihr Einsicht in die erforderlichen Unterlagen.
+
+d.
+e.
+
+§ 11
+Wirkung der Datenbezüge
+1
+Die im Abrufverfahren bezogenen Daten des Grundbuchs stellen nur ein Informationsmittel gemäss Art. 33 GBV dar.
+2
 Für die Richtigkeit der im Abrufverfahren bezogenen Daten wird jede Gewährleistung ausgeschlossen.
 3
 Rechtswirkung haben nur die vom Grundbuchamt ausgestellten beglaubigten
@@ -210,17 +223,6 @@ Grundbuchamts an die beteiligten Parteien gemäss Art. 38 GBV.
 3
 Der Geschäftsverkehr mit dem Grundbuchamt erfolgt entweder vollständig in
 Papierform oder vollständig in elektronischer Form.
-4
-Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind unter Angabe der elektronischen Referenznummer innert 10 Tagen nachzureichen.
-§ 15
-Übermittlung
-1
-Der elektronische Geschäftsverkehr mit dem Grundbuchamt wird mit den Personen und Behörden mit erweitertem Zugang gemäss Art. 28 ff. GBV über eine
-Zustellplattform gemäss Art. 2 und 4 der Verordnung vom 18. Juni 20101) über
-die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
-von Schuldbetreibungs- und Konkursverfahren abgewickelt. *
-1) SR 272.1
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.004
@@ -229,8 +231,18 @@ GS 2019.004
 
 211.61
 
-2
+4
 
+Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind unter Angabe der elektronischen Referenznummer innert 10 Tagen nachzureichen.
+§ 15
+Übermittlung
+1
+Der elektronische Geschäftsverkehr mit dem Grundbuchamt wird mit den Personen und Behörden mit erweitertem Zugang gemäss Art. 28 ff. GBV über eine
+Zustellplattform gemäss Art. 2 und 4 der Verordnung vom 18. Juni 20101) über
+die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie
+von Schuldbetreibungs- und Konkursverfahren bzw. gemäss Art. 40 Abs. 2
+GBV über eine anerkannte alternative Übermittlungsplattform abgewickelt. *
+2
 Mit den übrigen Personen und Behörden kann der elektronische Geschäftsverkehr mit dem Grundbuchamt über Internetseiten des Bundes oder der
 Kantone erfolgen, sofern diese die bundesrechtlichen Vorgaben in
 Art. 40 Abs. 1 Bst. a und b GBV erfüllen.
@@ -254,6 +266,11 @@ GBV
 CHF 3.00.
 3
 Die kantonale Verwaltung und die kantonalen Gerichte sowie die Dienstzweige der Gemeinden und die Gemeindekooperationen gemäss § 34 Gemeindegesetz sind von der Gebührenpflicht befreit.
+4
+Der Zugriff auf die rechtswirksamen Daten des Hauptbuches nach § 8a ist
+kostenlos. *
+
+1) SR 272.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -344,6 +361,56 @@ Inhalt geändert
 
 GS 2019.018
 
+08.09.2020
+
+01.10.2020
+
+§ 8a
+
+eingefügt
+
+GS 2020.068
+
+08.09.2020
+
+01.10.2020
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2020.068
+
+08.09.2020
+
+01.10.2020
+
+§ 16 Abs. 4
+
+eingefügt
+
+GS 2020.068
+
+08.09.2020
+
+01.10.2020
+
+Anhang I
+
+Inhalt geändert
+
+GS 2020.068
+
+08.09.2020
+
+01.10.2020
+
+Anhang I
+
+Inhalt geändert
+
+GS 2021.074
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.004
@@ -403,6 +470,16 @@ geändert
 
 2019.018
 
+§ 8a
+
+08.09.2020
+
+01.10.2020
+
+eingefügt
+
+GS 2020.068
+
 § 9 Abs. 3, lit. c.
 
 26.03.2019
@@ -423,6 +500,26 @@ geändert
 
 2019.018
 
+§ 15 Abs. 1
+
+08.09.2020
+
+01.10.2020
+
+geändert
+
+GS 2020.068
+
+§ 16 Abs. 4
+
+08.09.2020
+
+01.10.2020
+
+eingefügt
+
+GS 2020.068
+
 Anhang I
 
 26.03.2019
@@ -433,17 +530,36 @@ Inhalt geändert
 
 GS 2019.018
 
+Anhang I
+
+08.09.2020
+
+01.10.2020
+
+Inhalt geändert
+
+GS 2020.068
+
+Anhang I
+
+08.09.2020
+
+01.10.2020
+
+Inhalt geändert
+
+GS 2021.074
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2019.004
 
 Anhang I:
 1. Benutzerrollen
-Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den
-Dienstzweigen der Gemeinden und Gemeindeverbänden wird jeweils zur Erfüllung ihrer gesetzlichen
-Aufgaben eine der nachstehenden Benutzerrollen zugeteilt:
+Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der
+Gemeinden und Gemeindeverbänden wird jeweils zur Erfüllung ihrer gesetzlichen Aufgaben eine der
+nachstehenden Benutzerrollen zugeteilt:
 Abfragerechte auf Daten des Grundbuchs:
-
 Anzeigen von Daten aus dem Grundbuch
 Eigentum
 Dominierte Grundstücke
@@ -477,6 +593,7 @@ x
 x
 x
 x
+
 x
 
 6
@@ -549,19 +666,24 @@ Grundstückbezogene Suche
 Personenbezogene Suche
 
 2. Zugriffsberechtigungen
-Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den
-Dienstzweigen der Gemeinden und Gemeindeverbänden werden die nachstehenden Zugriffsrechte
-gewährt:
+Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der
+Gemeinden und Gemeindeverbänden werden die nachstehenden Zugriffsrechte gewährt:
 Benutzerrollen
 1 2 3 4 5 6
 Kantonale Verwaltung
 Volkswirtschafts- und Gesundheitsdirektion
 Generalsekretariat
 Amt für Geoinformation
-Kantonales Amt für Industrie, Gewerbe und Arbeit
-(KIGA)
+Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
+
+x
+x
+x
+x
+x
+
 Amt für Wald beider Basel
-Landwirtschaftliches Zentrum Ebenrain
+Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung
 Landwirtschaftliche Kreditkasse
 Standortförderung
 Schlichtungsstelle für Mietangelegenheiten
@@ -569,14 +691,9 @@ Schlichtungsstelle für Mietangelegenheiten
 x
 x
 x
-x
-x
-x
 
-x
-
-x
-
+Benutzerrollen
+1 2 3 4 5 6
 Sicherheitsdirektion
 Generalsekretariat
 Rechtsdienst von Regierungsrat und Landrat
@@ -586,22 +703,17 @@ Polizei Basel-Landschaft
 Amt für Militär und Bevölkerungsschutz
 Staatsanwaltschaft
 
-Benutzerrollen
-1 2 3 4 5 6
 x
 x
-
+x
+x
+x
+x
 x
 
 Bildungs-, Kultur- und Sportdirektion
 Generalsekretariat
-Amt für Kultur: Augusta Raurica
-
-x
-x
-
-x
-x
+Amt für Kultur
 
 x
 x
@@ -614,6 +726,8 @@ Statistisches Amt
 
 x
 x
+x
+x
 
 Bau- und Umweltschutzdirektion
 Generalsekretariat
@@ -622,57 +736,54 @@ Amt für Industrielle Betriebe
 Amt für Raumplanung
 Bauinspektorat
 Baurekurskommission
+Hochbauamt
 Hochbauamt, Fachbereich Immobilienverkehr
 Tiefbauamt
 Lufthygieneamt beider Basel
 Amt für Umweltschutz und Energie
 
 x
-
-x
-
 x
 x
 x
 x
 x
 x
-
 x
-
 x
 x
 x
 
 Kantonale Anstalten / Institutionen / Besondere Behörden
 Landeskanzlei
-x
 Basellandschaftliche Gebäudeversicherung
-x
 Schweizerische Rheinhäfen
-x
 Staatsarchiv
-x
 Finanzkontrolle
 Ombudsmann
+
 x
+x
+x
+x
+x
+x
+
 Gerichte / weitere Behörden
 Kantonsgericht
 Zivilkreisgerichte
 Steuer- und Enteignungsgericht
 Zwangsmassnahmengericht
-
-x
-
 Dienstzweige der Gemeinden und Gemeindeverbände
+Notariat der Gemeinde Muttenz
 Sonderfälle
 Stiftung Kirchengut BL
 
 x
 x
-
+x
+x
+x
 x
 
-x
-x
 x
