@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.18"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-08-27"
-source: "https://www.lexfind.ch/tolv/190890/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32851"
 format: "pdf"
 ---
@@ -35,25 +35,25 @@ von Art. 5 der Covid-19-Verordnung besondere Lage.
 § 2. 1 In Innenräumen von Gastronomiebetrieben einschliesslich Beschränkung
 Bars, in denen die Konsumation nicht ausschliesslich sitzend erfolgt, der Personenin Gastrosowie von Diskotheken, Clubs und Tanzlokalen dürfen pro Innenbereich zahl
 nomiebetrieben
-gleichzeitig höchstens 100 Personen anwesend sein.
+gleichzeitig höchstens 100 Personen anwesend sein. Sofern Gesichtsmasken getragen werden, sind gleichzeitig höchstens 300 Personen zulässig.6
 2 Im gesamten Innen- und Aussenbereich eines solchen Betriebs dürfen gleichzeitig höchstens 300 Personen anwesend sein. Die Aussenbereiche müssen klar erkennbar und abgegrenzt sein.
 § 3. 1 Veranstaltungen in Innenräumen mit mehr als 100 Personen Veranstaltungen
 und Veranstaltungen in Innen- und Aussenräumen mit insgesamt mehr
-als 300 Personen dürfen nur durchgeführt werden, wenn ein Schutzkonzept vorliegt, der erforderliche Abstand gemäss Covid-19-Verordnung
-besondere Lage eingehalten werden kann oder Gesichtsmasken getragen werden.
+als 300 Personen dürfen nur durchgeführt werden, wenn der erforderliche Abstand gemäss Covid-19-Verordnung besondere Lage eingehalten werden kann oder Gesichtsmasken getragen werden.6
 2 Die Zulässigkeit von politischen oder zivilgesellschaftlichen Kundgebungen richtet sich nach Art. 6 Abs. 4 der Covid-19-Verordnung besondere Lage.
 
-1. 10. 20 - 110
+1. 1. 21 - 111
 
 1
 
 818.18
+
+V Covid-19
+
 Maskentragpflicht in
 Einkaufsläden,
 Einkaufszentren und
 Märkten
-
-V Covid-19
 
 § 4. 1 In den Innenräumen von Einkaufsläden, Einkaufszentren
 und Märkten muss eine Gesichtsmaske getragen werden.
@@ -62,12 +62,30 @@ a. Kinder bis zum Alter von 12 Jahren,
 b. Personen, die nachweisen können, dass sie aus besonderen, insbesondere medizinischen Gründen keine Gesichtsmasken tragen können,
 c. das Personal, sofern es durch eine physische Abtrennung (z.B. Plexiglasscheiben) geschützt ist.
 
+Erhebung und
+Überprüfung
+von Kontaktdaten im Prostitutionsgewerbe
+
+§ 5.5 1 Anbietende der Prostitution erheben die Kontaktdaten ihrer Freier. Erhoben werden Name, Vorname, Postleitzahl, Mobiltelefonnummer, E-Mail-Adresse, Datum und die Zeit des Beginns und des
+Endes der Dienstleistung.
+2 Anbietende der Prostitution sind verpflichtet, die Freier zweifelsfrei anhand eines amtlichen Ausweises zu identifizieren. Zudem sind
+sie verpflichtet, die Mobiltelefonnummer zu verifizieren.
+3 Die Angaben der Freier sind in einer nach Tagen geführten Liste
+abzulegen.
+4 Für die Verwendung der Kontaktdaten gelten die Bestimmungen
+von Art. 5 der Covid-19-Verordnung besondere Lage4.
+
 1
 
 OS 75, 403; Begründung siehe ABl 2020-08-26.
-Inkrafttreten: 27. August 2020.
+Inkrafttreten: 27. August 2020. Die Verordnung gilt bis zum 31. Oktober 2020
+(OS 75, 453).
 3 SR 818.101.
 4 SR 818.101.26.
+5 Eingefügt durch RRB vom 23. September 2020 (OS 75, 453; ABl 2020-09-25).
+In Kraft seit 1. Oktober 2020.
+6 Fassung gemäss RRB vom 23. September 2020 (OS 75, 453; ABl 2020-09-25).
+In Kraft seit 1. Oktober 2020.
 2
 
 2
