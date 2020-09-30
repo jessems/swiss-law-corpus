@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "en"
-version: "2020-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20200815/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20200815-en-pdf-a.pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201001/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201001-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Ordinance
 on Measures during the Special Situation
 to combat the COVID-19 Epidemic
 (COVID-19 Ordinance Special Situation)
-of 19 June 2020 (Status as of 15 August 2020)
+of 19 June 2020 (Status as of 1 October 2020)
 
 The Swiss Federal Council,
 on the basis of Article 6 paragraph 2 letters a and b of the Epidemics Act
@@ -138,8 +138,8 @@ Federal Department of Home Affairs (FDHA) shall update these requirements in
 2
 
 Inserted by No I of the O of 2 July 2020 (AS 2020 2735). Amended by No I of the O of
-12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since
-15 Aug. 2020 (AS 2020 3547).
+12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-Scale Events), in force
+since 15 Aug. 2020 (AS 2020 3547).
 SR 745.1
 SR 748.0
 
@@ -162,44 +162,224 @@ concerned must be informed about the recording and its purpose. If the contact
 details are already known, as in the case of education and training institutions or
 private events, the persons concerned must be informed that their details may be
 used for this purpose.
-2 The contact details must on request be passed on to the competent authority or
+2 The contact details must on request be passed on without delay to the competent
 
-organisation in the canton in accordance with Article 33 EpidA for the purpose of
-identifying and notifying persons who may have been infected.
+authority or organisation in the canton in accordance with Article 33 EpidA for the
+purpose of identifying and notifying persons who may have been infected.7
 3 The contact details recorded may not be used for any other purposes, must be
 
 retained for 14 days after the persons concerned participated in the event or visited
 the establishment or business, and must be destroyed immediately thereafter.
 Art. 6
 
-Special provisions for events
+Special provisions for events with a maximum of 1000 persons8
 
-1 Large-scale events with over 1000 persons in attendance or over 1000 participants
-
-are prohibited.
-
+1 ...9
 2 If contact details are recorded in accordance with Article 4 paragraph 2 letter b at
 
-events with over 300 persons in attendance, the venue must be divided into standing
-or seated sectors that accommodate a maximum of 300 persons.
+events with over 300 and up to 1000 persons in attendance or up to 1000 participants, the venue must be divided into sectors that each accommodate a maximum of
+300 persons.10
+3 Only Article 3 and the requirement to designate a person responsible for compli-
 
-3 For private events, in particular family events, that are not held in publicly accessi-
+ance with the FOPH recommendations on hygiene and social distancing applies at
+private events with up to 300 persons in attendance, in particular family events, that
+are not held in publicly accessible establishments or businesses and whose participants are known to the organisers. If the required distancing cannot be maintained
+and precautionary measures cannot be taken, the organisers shall be subject to the
+obligation to pass on the contact details of the persons present in accordance with
+Article 5 paragraph 2.11
 
-ble establishments or businesses and whose participants are known to the organisers,
-only Article 3 applies. If the required distance cannot be kept and protective
-measures cannot be taken, the organisers shall be subject to the obligation to pass on
-the contact details of the persons present in accordance with Article 5 paragraph 2.
-4 For political and civil society demonstrations only the following applies:
+7
+8
+9
+10
+11
+
+Amended by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since
+1 Oct. 2020 (AS 2020 3679).
+Amended by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since
+1 Oct. 2020 (AS 2020 3679).
+Applied until 30 Sept. 2020. See Art. 15 para. 4 below.
+Amended by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since
+1 Oct. 2020 (AS 2020 3679).
+Amended by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since
+1 Oct. 2020 (AS 2020 3679).
+
+3
+
+818.101.26
+
+Disease Control
+
+4 …12
+5 For events with up to 30 persons, only Article 3 applies.
+
+Art. 6a13
+
+Special provisions for large-scale events
+
+1 Any person who plans to hold an event with more than 1000 persons in attendance
+
+or more than 1000 participants (large-scale event) requires a licence from the responsible cantonal authority.
+2 Spectators at large-scale events must be seated. The seats must be allocated to the
+
+individual persons in attendance. At open-air events, the cantons may by way of
+exception permit spectators to stand in certain areas, in particular on open ground,
+provided these areas are divided into sectors and additional precautionary measures
+are planned.
+
+3 The licence shall be granted if:
 
 a.
 
-They may involve more than 1000 persons.
+the epidemiological situation in the canton or in the region concerned is such
+that the event may be held;
 
 b.
 
-The participants must wear face masks.
+the canton has the capacities required to identify and notify persons who
+may have been infected in accordance with Article 33 EpidA;
 
-5 For events with up to 30 persons only Article 3 applies.
+c.
+
+the organiser submits a precautionary measures plan in accordance with Article 4 that is based on a risk analysis of the large-scale event concerned and
+that provides for the required measures.
+
+4 Any person who plans to hold similar events repeatedly in an establishment may
+
+request to do so in a single application.
+
+5 The cantons shall revoke a licence that has been granted or order additional re-
+
+strictions if:
+a.
+
+the epidemiological situation deteriorates such that holding the event is no
+longer possible, in particular because the required capacities under paragraph 3 letter b can no longer be guaranteed; or
+
+b.
+
+an organiser of several similar events has failed to comply with the measures
+envisaged in the precautionary measures plan at any event that has already
+been held and is unable to guarantee that the measures will be complied with
+in future.
+
+6 National
+
+sector associations may submit their general precautionary measures
+plans to the responsible federal office for consultation.
+
+12
+13
+
+4
+
+Repealed by No I of the O of 2 Sept. 2020 (Large-Scale Events), with effect from
+1 Oct. 2020 (AS 2020 3679).
+Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since 1 Oct. 2020
+(AS 2020 3679).
+
+COVID-19 Ordinance Special Situation
+
+Art. 6b14
+
+818.101.26
+
+Additional requirements for competitive matches in professional
+leagues
+
+For competitive matches between teams in a predominantly professional league at
+which there are more than 1000 spectators, the precautionary measures plan under
+Article 6a paragraph 3 letter c must provide for the following:
+
+14
+
+a.
+
+The movement of persons, in particular in the access, catering and sanitary
+facility areas, must be organised in terms of space and time so that the required social distancing is maintained wherever possible; in the access area
+outside the stadium the movement of persons must be organised in consultation with the local security services and transport companies.
+
+b.
+
+The spectator area must be completely separate from the area on which the
+match is played.
+
+c.
+
+Spectators and the staff who are in contact with the spectators must wear a
+face mask in the stadium and in the access area outside the stadium, other
+than during the time required for consuming food or drinks; also exempt
+from this requirement are:
+1. children under the age of 12;
+2. spectators who can prove that they are unable to wear a face mask for
+special reasons, in particular medical reasons.
+
+d.
+
+The following apples in relation to spectator areas:
+1. The responsible licensing authority shall stipulate, based on the circumstances on site, the precautionary measures plan that applies in the particular case and the epidemiological situation, the maximum number of
+seats that may be occupied. This number may not exceed two thirds of
+the entire seating capacity.
+2. Spectators must be seated; each seat must be allocated to an individual
+spectator.
+
+e.
+
+The following applies in relation to catering services:
+1. Spectators may only consume food and drinks in the seated areas of the
+catering establishments or at their own seat.
+2. The sale and the consumption of alcoholic drinks must be restricted by
+the responsible licensing authority to the extent required to ensure that
+there is no risk of spectators failing to comply with the precautionary
+measures plan.
+
+f.
+
+No allocation of seats may be sold or given to supporters of the visiting
+team.
+
+g.
+
+Staff who are in contact with the spectators must receive training on how to
+implement the measures.
+
+Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since
+1 Oct. 2020 (AS 2020 3679).
+
+5
+
+818.101.26
+
+Disease Control
+
+h.
+
+The spectators must be given regular information about the applicable
+measures, in particular by means of posters, video projections and repeated
+announcements.
+
+i.
+
+The procedure for dealing with suspected and actual cases of infection
+among the spectators must be determined in consultation with the responsible cantonal authorities.
+
+j.
+
+Infringements by spectators of the planned precautionary measures must be
+dealt with in an appropriate manner.
+
+Art. 6c15
+
+Special provisions for political and civil society demonstrations
+
+Articles 4–6a do not apply to political and civil society demonstrations. The participants must only wear a face mask; exempted therefrom are:
+a.
+
+children under the age of 12;
+
+b.
+
+participants who can prove that they are unable to wear a face mask for special reasons, in particular medical reasons.
 
 Art. 7
 
@@ -215,12 +395,8 @@ b.
 
 the organiser or operator submits a precautionary measures plan under Article 4 that includes specific measures to prevent the spread of the coronavirus
 (COVID-19) and to break transmission chains.
-3
 
-818.101.26
 Art. 8
-
-Disease Control
 
 Additional measures by the cantons
 
@@ -230,7 +406,6 @@ EpidA increases to the extent that this measure is not practicable, the canton m
 a limited time introduce restrictions that exceed the requirements of this Ordinance
 on the number of guests, persons in attendance or participants in establishments and
 businesses and at events.
-
 2 If a high number of infections occur or are imminent in a localised area, the canton
 
 may introduce regionally applicable measures for a limited time under Article 40
@@ -241,6 +416,17 @@ Art. 9
 Inspections and obligations to cooperate
 
 1 The operator and organisers must:
+
+15
+
+6
+
+Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since 1 Oct. 2020
+(AS 2020 3679).
+
+COVID-19 Ordinance Special Situation
+
+818.101.26
 
 a.
 
@@ -275,21 +461,9 @@ Implementation, inspections and obligations to cooperate
 
 1 Pursuant to the health protection provisions in Article 6 of the Employment Act of
 
-13 March 19647, the authorities implementing the Employment Act and the Federal
-Act of 20 March 19818 on Accident Insurance are responsible for implementing
+13 March 196416, the authorities implementing the Employment Act and the Federal
+Act of 20 March 198117 on Accident Insurance are responsible for implementing
 Article 10.
-7
-8
-
-4
-
-SR 822.11
-SR 832.20
-
-COVID-19 Ordinance Special Situation
-
-818.101.26
-
 2 The responsible implementing authorities may conduct inspections of businesses
 
 and locations at any time without prior notice.
@@ -299,6 +473,18 @@ premises and locations.
 4 The instructions given by the responsible implementing authorities during their on-
 
 site inspections must be implemented immediately.
+
+16
+17
+
+SR 822.11
+SR 832.20
+
+7
+
+818.101.26
+
+Disease Control
 
 Section 5
 Reporting Obligation of the Cantons relating to Capacities in the
@@ -339,22 +525,28 @@ Section 6
 
 Criminal Provisions
 
-Art. 13
+Art. 1318
 Any person who commits any of the following acts shall be liable to a fine:
+
+18
+
+8
+
 a.
 
 wilfully failing as an operator or organiser to comply with the requirements
-laid down in Article 4 paragraphs 1 and 2 or Article 6 paragraphs 2 and 3;
+imposed on them in Article 4 paragraphs 1 and 2, Article 6 paragraphs 2 and
+3 or Article 6b;
 
 b.
 
-organising or holding an event prohibited under Article 6 paragraph 1.
+holding a large-scale event under Article 6a without the required licence or
+while failing to comply with the approved precautionary measures plan.
 
-5
+Amended by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since
+1 Oct. 2020 (AS 2020 3679).
 
-818.101.26
-
-Disease Control
+COVID-19 Ordinance Special Situation
 
 Section 7
 
@@ -364,8 +556,10 @@ Art. 14
 
 Amendment of other legislation
 
+818.101.26
+
 The following Ordinances are amended as follows:
-...9
+...19
 Art. 15
 
 Commencement and duration
@@ -376,26 +570,32 @@ Commencement and duration
 2 Article 6 paragraph 4 and Article 14 number 2 come into force on 20 June 2020 at
 
 00.00.
-3 ...10
-4 Article 6 paragraph 1 and 13 letter b apply until 30 September 2020.11
+3 ...20
+4 Article 6 paragraph 1 and 13 letter b apply until 30 September 2020.21
+5 In derogation from paragraph 4, Article 13 letter b applies for an unlimited peri-
 
-9
-10
-11
+od.22
 
-6
+19
+20
+21
+22
 
 The amendments may be consulted under AS 2020 2213.
 Repealed by No I of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
-Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+Large-Scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
 Inserted by No I of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
-Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+Large-Scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+Inserted by No I of the O of 2 Sept. 2020 (Large-Scale Events), in force since 1 Oct. 2020
+(AS 2020 3679).
+
+9
 
 818.101.26
 
-COVID-19 Ordinance Special Situation
+Disease Control
 
-Annex
+Annex23
 (Art. 4 para. 3 and 5 para. 1)
 
 Requirements for precautionary measures plans
@@ -423,7 +623,7 @@ to protect the employees under Article 10.
 3 In order to achieve effective protection in accordance with paragraphs 1
 
 and 2, the operator or organiser shall if necessary take different measures for
-individual areas of the establishment business or event, for example for seating or recreation areas, or for individual groups of persons, for example, by
+individual areas of the establishment business or event, for example for seating or catering areas, or for individual groups of persons, for example, by
 forming permanent teams.
 
 1.3
@@ -450,15 +650,20 @@ All persons must be able to wash their hands regularly. Hand sanitiser and,
 in the case of publicly accessible wash-hand basins, soap must be made
 available.
 
-2.2
+23
 
-All contact surfaces must be regularly cleaned.
+10
 
-7
+Revised by No II of the O of 2 Sept. 2020 (Large-Scale Events), in force since
+1 Oct. 2020 (AS 2020 3679).
+
+COVID-19 Ordinance Special Situation
 
 818.101.26
 
-Disease Control
+2.2
+
+All contact surfaces must be regularly cleaned.
 
 2.3
 
@@ -486,8 +691,8 @@ must be seated at the individual tables in such a way that the required distance
 
 3.4
 
-The flow of persons should be controlled so that the required distance can be
-maintained between all persons.
+The movement of persons should be controlled so that the required distance
+can be maintained between all persons.
 
 3.5
 
@@ -524,24 +729,31 @@ systems or by using a contact form.
 
 The following details must be recorded:
 a. surname, first name, address and telephone number;
-b. in the case of businesses, in particular restaurant-type establishments
-and cinemas, and in the case of events with seats: the relevant seat or
-table number;
 
-8
-
-COVID-19 Ordinance Special Situation
-
-c.
-d.
+11
 
 818.101.26
 
+Disease Control
+
+b.
+
+in the case of businesses, in particular restaurant-type establishments
+and cinemas, and in the case of events with seats: the relevant seat or
+table number;
 in guest areas of restaurant-type establishments, including bars and
 clubs, in which food and drink are consumed while standing, and in
 discotheques and dance halls: the time of arrival and of leaving;
 in the case of events without seating with more than 300 persons in attendance: the sector as defined in Article 6 paragraph 2 in which the
 person was standing.
+
+c.
+d.
+
+4.4bis
+
+The operator or organiser must take appropriate measures to ensure that the
+contact details recorded are accurate.
 
 4.5
 
@@ -558,17 +770,24 @@ the data.
 
 5
 
-Special measures in the case of events involving more than 300
-persons
+Special measures at events involving more than 300 persons
 
 5.1
 
-In the case of events with more than 300 persons in attendance, the required
-distance must be maintained between the sectors as defined in Article 6 paragraph 2. Persons in attendance must not move from one sector to another.
+At events with more than 300 persons in attendance, the required distance
+must be maintained between the sectors as defined in Article 6 paragraph 2.
+Persons in attendance must not move from one sector to another.
+
+5.1bis
+
+It is unlawful to allow persons suffering from Covid-19 or who have symptoms of Covid-19 to attend the event. Appropriate measures must be taken to
+ensure compliance, in particular requiring persons in attendance to declare
+whether they are ill or have symptoms, and refusing entry to persons with
+obvious symptoms.
 
 5.2
 
-If certain operational or event areas, such as entrance or recreation areas, are
+If certain operational or event areas, such as entrance or catering areas, are
 used by persons in attendance from all sectors, the social distancing rules
 must be complied with or protective measures must be taken and implemented.
 
@@ -583,13 +802,107 @@ more than 300 persons from mixing.
 
 In guest areas of restaurant-type establishments, including bars and clubs, in
 which food and drink are consumed while standing, and in discotheques and
-dance halls, a maximum of 300 guests may be present at any single time in
-the guest area, hall or a sector as defined in Article 6 paragraph 2.
 
-9
+12
+
+COVID-19 Ordinance Special Situation
 
 818.101.26
 
-10
+dance halls, a maximum of 300 guests may be present at any single time in
+the guest area, hall or a sector as defined in Article 6 paragraph 2.
+
+6
+
+Precautionary measures plans for large-scale events
+
+Precautionary measures plans for large-scale events must also include the following
+in particular:
+a.
+
+proof that the measures to be taken at the large-scale event effectively counter the risks indicated in the risk analysis, in particular in relation to:
+1. the type of the event,
+2. the attendance or participation of groups of persons at high risk,
+3. the typical modes of behaviour of the persons in attendance and the participants,
+4. the local and infrastructure-related aspects of the venue,
+5. areas where it is likely to difficult to comply with social distancing requirements or where gatherings of people may be expected,
+6. the arrival and departure of persons in attendance and participants (public transport, private means of transport, bars, restaurants and cafés
+normally visited before or after the event);
+
+b.
+
+the regulation of movements of persons in the access area outside the venue,
+in consultation with the local security services and transport companies;
+
+c.
+
+the regulation of movements of persons in all areas within the venue that are
+accessible to persons in attendance and participants, in particular on admission, during intervals and at the end of the event;
+
+d.
+
+measures to prevent the admission of persons suffering from Covid-19 or
+who have symptoms of Covid-19;
+
+e.
+
+a description of how the spectator areas are separated from the stage and
+playing areas;
+
+f.
+
+restrictions on seat occupancy, in particular the number of seats that may be
+occupied and the number left unoccupied;
+
+g.
+
+the procedure for recording the contact details of persons in attendance and
+participants, including seat numbers and sector designations, and the
+measures to guarantee the accuracy of the recorded data and compliance
+with data protection requirements;
+
+h.
+
+the requirements relating to compliance with and control of social distancing
+or the wearing of face masks in the access, catering and sanitary facility areas at the venue and in the spectator area;
+
+i.
+
+the procedure for dealing with suspected and actual cases of infection among
+the persons in attendance, participants or staff who are in contact with the
+persons in attendance;
+
+j.
+
+the measures in relation to catering and restaurant services, including regulations on the sale of alcoholic drinks;
+13
+
+818.101.26
 
 Disease Control
+
+k.
+
+the hygiene measures, in particular the provision of disinfectant, regular
+cleaning, ventilation;
+
+l.
+
+instructions to participants on what to do;
+
+m.
+
+the measures to inform persons in attendance and participants about the
+hygiene and social distancing measures that apply, in particular on the procedure in the event of a case of infection arising after the event;
+
+n.
+
+the measures to train the staff with regard to the applicable measures, recognising Covid-19 symptoms and the procedure in the event of a suspected
+case of infection among those in attendance or the participants;
+
+o.
+
+the procedure for dealing with persons in attendance or participants who
+infringe the requirements of the precautionary measures plan.
+
+14
