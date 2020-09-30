@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 750.110"
 title: "Reglement betreffend die Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser in Bettingen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20750.110/versions/3503/show_as_json"
+version: "2020-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20750.110/versions/5016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement betreffend die Strassen- und Kanalisationsbeiträge sowie Gebühren f�
 
 (Strassen- und Kanalisationsreglement)
 
-Vom 15. Juni 2015 (Stand 1. Januar 2015)
+Vom 15. Juni 2015 (Stand 1. Oktober 2020)
 
 Der Gemeinderat Bettingen,
 
@@ -88,7 +88,7 @@ erlässt folgendes Reglement:
 - a. für Neubauten jeder Art nach der Durchführung der Endschätzung des Bauwerks durch die Gebäudeversicherung des Kantons Basel-Stadt.
 - b. für Um-, Auf- oder Ausbauten nach Durchführung der Schätzungsänderung durch die Gebäudeversicherung des Kantons Basel-Stadt.
 
-<sup>2</sup> Wird ein an die Kanalisation angeschlossenes Gebäude durch einen Neubau ersetzt, richtet sich die Berechnung des Kanalisationsbeitrags nach § 9 Abs. 2 lit. b der Strassen- und Kanalisationsordnung.
+<sup>2</sup> Wird ein an die Kanalisation angeschlossenes Gebäude durch einen Neubau ersetzt, so wird bei der Berechnung des Kanalisationsbeitrags der Gebäudeversicherungswert des ersetzten Gebäudes vom Gebäudeversicherungswert des Neubaus in Abzug gebracht. \*
 
 # IV. Abwasserableitungsgebühren
 
@@ -215,12 +215,14 @@ KB 24.06.2015
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 15.06.2015 | 01.01.2015 | Erlass | Erstfassung | KB 24.06.2015 |
+| 21.09.2020 | 01.10.2020 | § 10 Abs. 2 | geändert | KB 26.09.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.06.2015 | 01.01.2015 | Erstfassung | KB 24.06.2015 |
+| § 10 Abs. 2 | 21.09.2020 | 01.10.2020 | geändert | KB 26.09.2020 |
 
 [^1]: BeE 750.100
 [^2]: Publiziert am 24. 6. 2015.
