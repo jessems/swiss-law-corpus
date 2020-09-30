@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "430"
 title: "Strassengesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/430/versions/1717/show_as_json"
+version: "2020-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/430/versions/2817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2444"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Strassengesetz
 
-Vom 24.03.1986 (Stand 01.02.2017)
+Vom 24.03.1986 (Stand 01.10.2020)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -499,6 +499,18 @@ Damit sollen namentlich Schadstoff- und Lärmemissionen, Umweltschäden und Zeit
 
 <sup>6</sup> Mit Inkrafttreten dieser Bestimmungen werden sämtliche damit in Widerspruch stehenden kantonalen Nutzungsplanungen und damit zusammenhängende Beschlüsse, insbesondere das am 12. August 2002 rechtskräftig erklärte Teilprojekt Rheinstrasse, aufgehoben.
 
+###### § 43e \* Entwicklungsprogramm zum Ausbau des Hochleistungsstrassennetzes
+
+<sup>1</sup> Unter der Federführung des Regierungsrats leiten die kantonalen Behörden unverzüglich alle rechtlich und sachlich notwendigen Schritte ein, um im Kanton das bestehende Hochleistungsstrassennetz gemäss § 5 Abs. 1 Bst. a betreffend Kapazität und Funktionalität so zu entwickeln, dass eine möglichst rückstaufreie Aufnahme des Verkehrs aus dem mit dem Hochleistungsstrassennetz verbundenen öffentlichen Strassennetz gewährleistet wird und so bestehende Engpässe beseitigt werden können.
+
+<sup>2</sup> Zur Erreichung der in Abs. 1 beschriebenen Zielsetzungen sind mit den an das Hochleistungsstrassennetz angrenzenden Kantonen, insbesondere mit dem von den bestehenden Verkehrsengpässen am meisten betroffenen Kanton Basel-Stadt, Verhandlungen über eine Zusammenarbeit aufzunehmen, um gegebenenfalls gemeinsam die im gegenseitigen Interesse liegenden Massnahmen in die Wege zu leiten.
+
+<sup>3</sup> Soweit zur Erreichung der in Abs. 1 beschriebenen Zielsetzungen die unter der Hoheit und im Eigentum des Bundes stehenden Nationalstrassen betroffen sind, leiten die kantonalen Behörden – wenn immer möglich zusammen mit ebenfalls betroffenen Nachbarkantonen – alle notwendigen Schritte ein, um beim Bund die Unterstützung des Ausbaus des Hochleistungsstrassennetzes zu erwirken
+
+<sup>4</sup> Der Regierungsrat stellt die zweckdienliche Mitwirkung der Verkehrs- und Wirtschaftsverbände durch die Zusammenarbeit mit der gemäss § 43a Abs. 2 eingesetzten Task Force sicher.
+
+<sup>5</sup> Der Regierungsrat erstattet während der Zeit der Realisierung der beschriebenen Massnahmen der Öffentlichkeit über die getroffenen Massnahmen und über den Sachstand mindestens halbjährlich Bericht.
+
 ###### § 44 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Das Gesetz vom 30. November 1916[^14] über das Strassenwesen wird aufgehoben.
@@ -511,7 +523,7 @@ GS 29.252
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2401)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8756)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -561,6 +573,8 @@ GS 29.252
 | 02.10.2014 | 01.06.2016 | Anhang 1 | Inhalt geändert | GS 2016.014 |
 | 16.06.2016 | 01.02.2017 | § 43d | eingefügt | GS 2017.001 |
 | 16.06.2016 | 01.02.2017 | Anhang 1 | Inhalt geändert | GS 2017.001 |
+| 02.04.2020 | 01.10.2020 | § 43e | eingefügt | GS 2020.104 |
+| 02.04.2020 | 01.10.2020 | Anhang 1 | Inhalt geändert | GS 2020.104 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -607,9 +621,11 @@ GS 29.252
 | § 43b | 09.01.2003 | 19.05.2003 | eingefügt | GS 34.1267 |
 | § 43c | 02.10.2014 | 01.06.2016 | eingefügt | GS 2016.014 |
 | § 43d | 16.06.2016 | 01.02.2017 | eingefügt | GS 2017.001 |
+| § 43e | 02.04.2020 | 01.10.2020 | eingefügt | GS 2020.104 |
 | Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 | Anhang 1 | 02.10.2014 | 01.06.2016 | Inhalt geändert | GS 2016.014 |
 | Anhang 1 | 16.06.2016 | 01.02.2017 | Inhalt geändert | GS 2017.001 |
+| Anhang 1 | 02.04.2020 | 01.10.2020 | Inhalt geändert | GS 2020.104 |
 
 [^1]: In der Volksabstimmung vom 8. Juni 1986 angenommen.
 [^2]: SR 725.11
