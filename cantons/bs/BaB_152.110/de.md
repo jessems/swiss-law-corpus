@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.110"
 title: "Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/186581/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5104"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BaB 152.110
 
 Ausführungsbestimmungen zur Geschäftsordnung des
 Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. Januar 2018)
+Vom 9. September 1986 (Stand 1. Oktober 2020)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 42 seiner Geschäftsordnung vom 9. September 1986 1) folgende Ausführungsbestimmungen:
 
@@ -116,7 +116,8 @@ Die Mitglieder des Bürgergemeinderates und der von ihm gewählten Kommissionen 
 a)
 Präsidentin oder Präsident
 CHF 150
-b) Übrige Mitglieder
+b)
+Übrige Mitglieder
 CHF 100
 1
 
@@ -350,11 +351,19 @@ BaB 152.110
 
 Kleine Anfrage
 
-Eine Kleine Anfrage ist schriftlich einzureichen. Sie wird dem Bürgerrat durch den Präsidenten/die
-Präsidentin des Bürgergemeinderates direkt überwiesen. Eine mündliche Begründung oder eine Diskussion findet nicht statt. Eine Kleine Anfrage ist mit der schriftlichen Beantwortung durch den Bür gerrat erledigt.
+Eine Kleine Anfrage ist schriftlich und unterzeichnet der Kanzlei des Bürgergemeinderates einzureichen, die diese dem Bürgerrat überweist. 11)
+2
+Eine Kleine Anfrage wird dem Bürgergemeinderat zur Kenntnis gebracht; sie wird von diesem nicht
+behandelt. 12)
+3
+Die Kleine Anfrage wird vom Bürgerrat schriftlich beantwortet; sie ist damit erledigt. 13)
+4
+Die schriftliche Antwort geht an die Anfragende bzw. den Anfragenden und wird dem Bürgergemeinderat zur Kenntnis gebracht. 14)
+5
+Die Antwort wird im Bürgergemeinderat nicht behandelt. 15)
 1
 
-§ 26 11)
+§ 26 16)
 
 Antrag
 
@@ -371,7 +380,7 @@ Beschliesst der Bürgergemeinderat, auf den Antrag einzutreten, so entscheidet e
 die Resolution auf die Tagesordnung zu setzen ist.
 1
 
-§ 28 12)
+§ 28 17)
 
 Initiative
 
@@ -405,13 +414,36 @@ Beschlüsse können mit einfachem Mehr in Wiedererwägung gezogen werden.
 1
 2
 
+11)
+12)
+13)
+14)
+15)
+16)
+17)
+
+Fassung vom 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+Eingefügt am 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
+§ 26 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
+§ 28 aufgehoben durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13. 2.
+1993).
+
+5
+
+Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
+
 § 32
+
+BaB 152.110
 
 Teilnahme von Mitgliedern des Bürgerrates
 
 Zu den Beratungen der ständigen und der Spezialkommissionen können Mitglieder des Bürgerrates
 beigezogen werden. Dem Bürgerrat ist Gelegenheit zu geben, seine Ansicht vor der Kommission zu
-vertreten. 13)
+vertreten. 18)
 2
 Der Vertreter des Bürgerrates ist befugt, Beamte und Sachverständige zur Auskunfterteilung beizuziehen, sofern die Kommission zustimmt.
 3
@@ -419,22 +451,7 @@ Die Kommissionen sind berechtigt, vom Bürgerrat oder von einzelnen seiner Mitgl
 bürgerlichen Verwaltung tätige Personen zur Auskunfterteilung zu ihren Beratungen zuzuziehen.
 1
 
-11)
-12)
-13)
-
-§ 26 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 28 aufgehoben durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13. 2.
-1993).
-§ 32 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-
-5
-
-Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
-
 § 33
-
-BaB 152.110
 
 Zuziehung Aussenstehender
 
@@ -465,7 +482,7 @@ ohne Bewilligung Einsicht in die Protokolle und Akten einer Kommission zu nehmen
 für die Bewilligung liegt bei der betreffenden Kommission oder, sofern sich eine Kommission aufgelöst hat, beim Büro des Bürgergemeinderates.
 2
 Die Protokolle von ständigen und Spezialkommissionen sind auch den Zentralen Diensten der Bür gergemeinde zuzustellen, ausserdem den Mitgliedern des Bürgerrates für diejenigen Sitzungen, zu
-welchen sie eingeladen worden sind. 14)
+welchen sie eingeladen worden sind. 19)
 1
 
 § 36
@@ -483,33 +500,34 @@ Anträge an den Bürgergemeinderat; Berichterstattung
 
 Die Berichte von ständigen und Spezialkommissionen, welche die Anträge der Kommissionen und
 eventuelle Minderheitsanträge samt Abstimmungsergebnissen zu enthalten haben, sind dem Präsidenten/der Präsidentin des Bürgergemeinderates schriftlich einzureichen.
-2
-Wenn die Kommission keinen andern Referenten bestimmt, erstattet der Präsident/die Präsidentin
-dem Bürgergemeinderat Bericht. Eine Minderheit von mindestens zwei Kommissionsmitgliedern kann
-einen eigenen Bericht vorlegen und durch einen von ihr bestimmten Referenten vertreten lassen.
-3
-Nur mündliche Berichterstattung ist in dringenden Fällen, sonst mit Zustimmung des Präsidenten/der
-Präsidentin des Bürgergemeinderates, zulässig.
 1
 
-§ 38 15)
+18)
+19)
 
-Kommissionsakten
-
-Nach Erledigung eines Geschäftes oder nach Auflösung einer Spezialkommission sind alle Kommissionsakten den Zentralen Diensten der Bürgergemeinde abzuliefern.
-1
-
-14)
-15)
-
+§ 32 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
 § 35 Abs. 2 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
-§ 38 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
 
 6
 
 Bürgergemeinderat: Ausführungsbest. zur Geschäftsordnung
 
 BaB 152.110
+
+Wenn die Kommission keinen andern Referenten bestimmt, erstattet der Präsident/die Präsidentin
+dem Bürgergemeinderat Bericht. Eine Minderheit von mindestens zwei Kommissionsmitgliedern kann
+einen eigenen Bericht vorlegen und durch einen von ihr bestimmten Referenten vertreten lassen.
+3
+Nur mündliche Berichterstattung ist in dringenden Fällen, sonst mit Zustimmung des Präsidenten/der
+Präsidentin des Bürgergemeinderates, zulässig.
+2
+
+§ 38 20)
+
+Kommissionsakten
+
+Nach Erledigung eines Geschäftes oder nach Auflösung einer Spezialkommission sind alle Kommissionsakten den Zentralen Diensten der Bürgergemeinde abzuliefern.
+1
 
 V. Schlussbestimmungen
 § 39
@@ -529,13 +547,15 @@ Aufhebung bisherigen Rechts
 
 Durch diese Ausführungsbestimmungen werden diejenigen vom 13. Dezember 1977 aufgehoben.
 
-§ 40a 16)
+§ 40a 21)
 
-Diese Ausführungsbestimmungen sind zu publizieren; sie werden gleichzeitig mit der Geschäftsord nung des Bürgergemeinderates vom 9. September 1986 wirksam. 17)
+Diese Ausführungsbestimmungen sind zu publizieren; sie werden gleichzeitig mit der Geschäftsord nung des Bürgergemeinderates vom 9. September 1986 wirksam. 22)
 
-16)
-17)
+20)
+21)
+22)
 
+§ 38 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
 § 40a (eingefügt durch BGB vom 8. 11. 1994) aufgehoben durch BGB vom 27. 4. 1999 (wirksam seit 1. 1. 1999, publiziert am 12. 6. 1999).
 Wirksam seit 12. 11. 1986.
 
