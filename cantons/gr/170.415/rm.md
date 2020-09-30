@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.415"
 title: "Arbeitszeitverordnung"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/49857/rm"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/212396/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9415"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.415
 
 Ordinaziun davart il temp da lavur (OTL)
-dals 08-03-2011 (versiun dals 01-12-2012)
+dals 08-03-2011 (versiun dals 01-10-2020)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 49 da la lescha
 davart la relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun
@@ -79,17 +79,17 @@ betg planisablas – sco malsogna, accident e congedis curts – vegnan messas a
 al temp da lavur ensemen cun il temp da lavur regular tenor il plan da lavur. Sche
 talas absenzas duran pli ditg ch'il temp previs en il plan da lavur, vala l'alinea 1.
 Art. 5
-2. servetsch extern
+2. viadis da servetsch *
 1
-Sco servetsch extern valan activitads d'in mez u d'in entir di ordaifer il lieu da
-lavur. Registrà vegn il temp da lavur prestà effectivamain entaifer las uras da
-manaschi tenor l'artitgel 7. Quest temp vegn mess a quint cun maximalmain 11 uras
-per in entir di e cun maximalmain 5,5 uras per in mez di.
+Da princip vala il temp da viadi davent dal lieu da lavur fin al lieu d'acziun ed
+enavos sco temp da lavur. *
 2
-Il temp da viadi davent dal lieu da lavur al lieu d'acziun respectiv ed enavos vala
-sco temp da lavur. Sch'il lieu d'acziun sa chatta pli datiers dal lieu da domicil da la
-collavuratura u dal collavuratur, vegn mess a quint sco temp da lavur il temp da
-viadi davent dal lieu da domicil al lieu d'acziun.
+Il temp da viadi davent dal lieu da domicil u davent d'in auter lieu fin al lieu
+d'acziun ed enavos vala sco temp da lavur, sch'el è pli curt. *
+3
+En cunvegnientscha cun il departament e cun il UP pon vegnir fixadas regulaziuns
+divergentas, en spezial sch'i vegn lavurà principalmain ordaifer il lieu da lavur u en
+viadi. *
 Art. 6
 Visitas tar la media u tar il medi
 1
@@ -136,9 +136,9 @@ firads na pon betg vegnir retratgs per motivs dal manaschi, exista in dretg sin
 cumpensaziun cun temp liber. Firads che crodan en las vacanzas na vegnan betg
 mess a quint sco vacanzas.
 2
-Ils firads locals supplementars che vegnan designads da las vischnancas valan –
-cun resalva dals interess dal manaschi – per las collavuraturas e per ils collavuraturs
-che han là lur lieu da lavur.
+Ils firads locals supplementars che vegnan designads da las vischnancas
+respectivamain da las fracziuns valan – cun resalva dals interess dal manaschi – per
+las collavuraturas ed ils collavuraturs che han là lur lieu da lavur. *
 3
 Per motivs dal manaschi pon las collavuraturas ed ils collavuraturs vegnir
 engaschads en auters lieus durant ils firads locals.
@@ -234,7 +234,7 @@ collavuraturs cun salaris per ura, cun salaris per di u cun salaris pauschals. D
 excepziuns decida l'instanza cumpetenta.
 3
 Las manadras ed ils manaders dals posts da servetsch, lur substitutas e lur
-substituts sco er las secretarias ed ils secretaris dals departaments ston registrar mo
+substituts sco er las secretarias generalas ed ils secretaris generals ston registrar mo
 las absenzas da mezs u d'entirs dis. Ellas ed els disponan libramain da lur temp da
 lavur confurm a lur incumbensas. Eventuala lavur supplementara vala sco inclusa en
 il salari. Las prestaziuns pon vegnir registradas cun pauschalas.
@@ -262,9 +262,8 @@ da las 16.30 fin las 20.00
 Exceptà da quai è il venderdi suentermezdi. Lura duran las uras da bloc da las 14.00
 fin las 16.00 e las uras da lavur flexiblas da las 16.00 fin las 20.00.
 2
-Durant las uras da bloc ston esser preschents tut las collavuraturas e tut ils
-collavuraturs. L'instanza cumpetenta po permetter sortidas privatas motivadas durant
-las uras da bloc.
+Durant las uras da bloc ston tut las collavuraturas e tut ils collavuraturs da princip
+esser preschents u cuntanschibels al lieu da lavur. *
 Art. 16
 Saldo da las uras da lavur flexiblas
 1
@@ -278,15 +277,13 @@ cumpensà cun temp liber d'entirs u da mezs dis. Per mintga onn chalendar dastga
 vegnir retratgs maximalmain 5 entirs dis da lavur. Per motivs dal manaschi, en
 spezial en cas da grondas variaziuns dal quantum da lavur, po l'instanza cumpetenta
 ordinar u permetter fin 15 dis da cumpensaziun.
-
-5
-
-170.415
 3
-
 Per il persunal ch'è engaschà a temp cumplain u a temp parzial dastga il
 transferiment dal saldo sin il proxim mais importar maximalmain +/–50 uras. En cas
 excepziunals po l'instanza cumpetenta fixar questas valurs a +/–100 uras.
+5
+
+170.415
 Art. 17
 Finiziun da la relaziun da lavur
 1
@@ -328,10 +325,6 @@ Il saldo dal temp vegn transferì sin il proxim onn la fin da december. En cas d
 basegn po l'instanza cumpetenta fixar in'autra data per transferir il saldo dal temp.
 3
 Per la finiziun da la relaziun da lavur vala l'artitgel 17.
-
-6
-
-170.415
 Art. 21
 Disposiziuns restrenschentas
 1
@@ -340,6 +333,9 @@ las disposiziuns davart il temp da lavur per onn, sche interess dal manaschi
 surordinads pretendan quai. Ils posts da servetsch ed ils secretariats dals
 departaments dovran il consentiment dal departament per quest intent.
 
+6
+
+170.415
 3.3. TEMP DA LAVUR FIX
 Art. 22
 Temp da lavur fix
@@ -367,45 +363,103 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 08-03-2011
 25-09-2012
+22-09-2020
+22-09-2020
+22-09-2020
+22-09-2020
+22-09-2020
+22-09-2020
 
 8
 
 Entrada en vigur
 01-05-2011
 01-12-2012
+01-10-2020
+01-10-2020
+01-10-2020
+01-10-2020
+01-10-2020
+01-10-2020
 
 Element
 relasch
 Art. 14 al. 1
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 9 al. 2
+Art. 15 al. 2
 
 Modificaziun
 emprima versiun
 midada
+midada dal titel
+midada
+midada
+integraziun
+midada
+midada
 
 Publicaziun en la CUL
--
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 
 170.415
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 5
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 9 al. 2
 Art. 14 al. 1
+Art. 15 al. 2
 
 Conclus
 08-03-2011
+22-09-2020
+22-09-2020
+22-09-2020
+22-09-2020
+22-09-2020
 25-09-2012
+22-09-2020
 
 Entrada en vigur
 01-05-2011
+01-10-2020
+01-10-2020
+01-10-2020
+01-10-2020
+01-10-2020
 01-12-2012
+01-10-2020
 
 Modificaziun
 emprima versiun
+midada dal titel
+midada
+midada
+integraziun
+midada
+midada
 midada
 
 Publicaziun en la CUL
--
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 
 9
 

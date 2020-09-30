@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.415"
 title: "Arbeitszeitverordnung"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/49857/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/212396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9415"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.415
 
 Arbeitszeitverordnung (AzV)
-Vom 8. März 2011 (Stand 1. Dezember 2012)
+Vom 8. März 2011 (Stand 1. Oktober 2020)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 49 des Gesetzes über
 das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden (Personalgesetz,
@@ -72,14 +72,16 @@ Für die Arbeit nach Einsatzplan gilt die folgende Regelung: Nicht planbare beza
 gemäss Einsatzplan an die Arbeitszeit angerechnet. Dauern solche Absenzen über
 den Zeitraum des Einsatzplans hinaus, gilt Absatz 1.
 Art. 5
-2. Aussendienst
+2. Dienstreisen *
 1
-Als Aussendienst gelten halb- oder ganztägig dauernde Tätigkeiten ausserhalb des
-Dienstortes. Zu erfassen ist die innerhalb der Betriebszeit gemäss Artikel 7 effektiv
-geleistete Arbeitszeit. Sie wird mit höchstens elf Stunden pro ganzen Tag und mit
-höchstens fünfeinhalb Stunden pro halben Tag angerechnet.
+Grundsätzlich gilt die Reisezeit ab Arbeitsort zum Einsatzort und zurück als
+Arbeitszeit. *
 2
-Die Reisezeit ab Dienstort zum jeweiligen Einsatzort und zurück gilt als Arbeitszeit. Liegt der Einsatzort näher beim Wohnort der Mitarbeiterin oder des Mitarbei ters, wird die Reisezeit ab Wohnort zum Einsatzort als Arbeitszeit angerechnet.
+Die Reisezeit ab Wohnort oder einem anderen Ort zum Einsatzort und zurück gilt
+als Arbeitszeit, wenn sie kürzer ist. *
+3
+Nach Absprache mit dem Departement und dem PA können abweichende Regelungen vereinbart werden, insbesondere wenn hauptsächlich ausserhalb des Arbeitsortes
+oder unterwegs gearbeitet wird. *
 Art. 6
 Arztbesuche
 1
@@ -104,8 +106,7 @@ Arbeitszeitplan oder aus der fixen Arbeitszeit.
 Art. 8
 Öffnungszeiten und telefonische Erreichbarkeit
 1
-Öffnungszeiten sind von 08.00 bis 12.00 Uhr und von 13.30 bis 17.00 Uhr.
-Während dieser Zeiten ist die telefonische Erreichbarkeit sicherzustellen.
+Öffnungszeiten sind von 08.00 bis 12.00 Uhr und von 13.30 bis 17.00 Uhr. Während dieser Zeiten ist die telefonische Erreichbarkeit sicherzustellen.
 2
 Wenn es die Kundenbedürfnisse erfordern, sind die Öffnungszeiten zu erweitern.
 Im Einzelfall sind Kundinnen und Kunden auch ausserhalb der Öffnungszeiten zu
@@ -119,9 +120,7 @@ Feiertage
 Als Feiertage gelten der Neujahrstag, Karfreitag, Ostermontag, Auffahrtstag,
 Pfingstmontag, 1. August, Weihnachtstag und der Stefanstag. Können diese Feiertage aus betrieblichen Gründen nicht bezogen werden, besteht Anspruch auf Kompensation mit Freizeit. In die Ferien fallende Feiertage werden nicht als Ferien angerechnet.
 2
-Die von den Gemeinden bezeichneten zusätzlichen lokalen Feiertage gelten unter
-Vorbehalt der betrieblichen Interessen für die Mitarbeitenden, die dort ihren
-Dienstort haben.
+Die von den Gemeinden beziehungsweise Fraktionen bezeichneten zusätzlichen lokalen Feiertage gelten unter Vorbehalt der betrieblichen Interessen für die Mitarbeitenden, die dort ihren Arbeitsort haben. *
 3
 Die Mitarbeitenden können an den lokalen Feiertagen aus betrieblichen Gründen
 andernorts eingesetzt werden.
@@ -132,7 +131,8 @@ Art. 10
 Arbeitsfreie Tage,
 1. bezahlte
 1
-Arbeitsfreie Tage sind der 2. Januar, der Tag nach Auffahrt, der 24. und der 31. Dezember. Fallen sie in die Ferien, werden sie nicht als Ferien angerechnet.
+Arbeitsfreie Tage sind der 2. Januar, der Tag nach Auffahrt, der 24. und der
+31. Dezember. Fallen sie in die Ferien, werden sie nicht als Ferien angerechnet.
 2
 Der 2. Januar, der Vormittag des 24. Dezembers und der 31. Dezember werden an
 die fünf freien Tage gemäss Artikel 49 Absatz 1 PG1) angerechnet. Fallen diese auf
@@ -192,7 +192,7 @@ Art. 14
 Zeit- und Leistungserfassung
 1
 Mitarbeitende mit einer Anstellungsdauer von mehr als drei Monaten haben die
-Arbeitszeit und die Absenzen elektronisch zu erfassen. Die Leistungen sind in Ab stimmung mit der Kosten- und Leistungsrechnung zweckmässig zu erfassen. *
+Arbeitszeit und die Absenzen elektronisch zu erfassen. Die Leistungen sind in Abstimmung mit der Kosten- und Leistungsrechnung zweckmässig zu erfassen. *
 2
 Im System nicht erfasst werden Praktika sowie Mitarbeitende mit Stunden-, Tagoder Pauschallohn. Über Ausnahmen entscheidet die zuständige Instanz.
 
@@ -201,8 +201,9 @@ Im System nicht erfasst werden Praktika sowie Mitarbeitende mit Stunden-, Tagode
 170.415
 3
 
-Die Dienststellenleitenden, deren Stellvertretende sowie die Departementssekretärinnen und -sekretäre haben nur die halb- und ganztageweisen Absenzen zu erfassen.
-Sie teilen ihre Arbeitszeit entsprechend ihren Aufgaben selbstständig ein. Allfällige
+Die Dienststellenleitenden, deren Stellvertretende sowie die Generalsekretärinnen
+und -sekretäre haben nur die halb- und ganztageweisen Absenzen zu erfassen. Sie
+teilen ihre Arbeitszeit entsprechend ihren Aufgaben selbstständig ein. Allfällige
 Mehrarbeit gilt als im Lohn inbegriffen. Die Leistungen können mit Pauschalen erfasst werden.
 
 3. Arbeitszeitformen
@@ -227,7 +228,8 @@ Blockzeiten:
 Davon ausgenommen ist der Freitagnachmittag, an welchem die Blockzeit von
 14.00 bis 16.00 Uhr und die Gleitzeit von 16.00 bis 20.00 Uhr dauert.
 2
-Während der Blockzeiten haben alle Mitarbeitenden anwesend zu sein. Die zuständige Instanz kann begründete Privatausgänge während der Blockzeiten bewilligen.
+Während der Blockzeiten haben grundsätzlich alle Mitarbeitenden am Arbeitsort
+anwesend oder erreichbar zu sein. *
 Art. 16
 Gleitzeitsaldo
 1
@@ -313,45 +315,103 @@ AGS 2006, 4867
 Beschluss
 08.03.2011
 25.09.2012
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 
 8
 
 Inkrafttreten
 01.05.2011
 01.12.2012
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Element
 Erlass
 Art. 14 Abs. 1
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 9 Abs. 2
+Art. 15 Abs. 2
 
 Änderung
 Erstfassung
 geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 AGS Fundstelle
--
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 
 170.415
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 5
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 9 Abs. 2
 Art. 14 Abs. 1
+Art. 15 Abs. 2
 
 Beschluss
 08.03.2011
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 25.09.2012
+22.09.2020
 
 Inkrafttreten
 01.05.2011
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.12.2012
+01.10.2020
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 
 AGS Fundstelle
--
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 
 9
 
