@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.5"
 title: "Règlement relatif à l'interdiction de fumer dans les locaux de l'administration de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63189/fr"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191991/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12032"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif à l'interdiction de fumer dans les locaux de
 l'administration de la République et Canton de Neuchâtel
 
 Etat au
-er
-1 août 2013
+1er octobre 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (loi
@@ -59,31 +58,33 @@ Principe:
 Interdiction
 générale de fumer
 
-Art. 2 1Il est interdit de fumer dans tous les locaux de l'administration
-cantonale et des établissements cantonaux d'enseignement public.
+Art. 26) 1Il est interdit de fumer dans tous les locaux de l'administration
+cantonale, dans tous les locaux des établissements cantonaux d'enseignement
+public et dans les véhicules de l’administration cantonale.
+L’interdiction de fumer concerne:
+
 2
 
-Cette interdiction s'applique à toutes les personnes qui travaillent dans ces
-locaux, ainsi qu'à celles qui les fréquentent. Elle constitue un devoir de fonction
-au sens de l'article 15, alinéa 2, LSt.
-
-o
-
-FO 2007 N 47
-1)
-RS 822.11
-2)
-RS 822.113
-3)
-RSN 152.100
-4)
-RSN 152.510
-5)
-RSN 800.1
+FO 2007 No 47
+1) RS 822.11
+2) RS 822.113
+3) RSN 152.100
+4) RSN 152.510
+5) RSN 800.1
+6) Teneur selon A du 31 août 2020 (FO 2020 N° 36) avec effet au 1 er octobre 2020
 
 1
 
 152.511.5
+- les produits du tabac et produits contenant des succédanés de tabac
+destinés à être fumés, tels que définis par la législation fédérale sur le
+tabac;
+- les cigarettes électroniques (e-cigarettes) et les produits similaires.
+3
+
+Cette interdiction s'applique à toutes les personnes qui travaillent dans ces
+locaux, ainsi qu'à celles qui les fréquentent. Elle constitue un devoir de fonction
+au sens de l'article 15, alinéa 2, LSt.
 Exception
 
 Art. 3 L'interdiction visée à l'article 2 n'est pas applicable aux personnes qui
@@ -92,11 +93,14 @@ d'hébergement de longue durée, en ce qui concerne les espaces à caractère
 privatif (cellule ou chambre individuelle).
 
 Utilisation des
-Art. 4 Le personnel de l'Etat est autorisé à sortir des locaux mentionnés à
-pauses pour fumer l'article 2, alinéa 1, pour fumer durant les pauses. Les responsables des unités
+Art. 4
+pauses pour fumer
 
+Le personnel de l'Etat est autorisé à sortir des locaux mentionnés à
+l'article 2, alinéa 1, pour fumer durant les pauses. Les responsables des unités
 administratives et les directeurs des établissements cantonaux d'enseignement
 public peuvent décider des modalités.
+
 Mesures
 d'accompagnement
 
@@ -117,7 +121,7 @@ autres institutions de droit public ou reconnus d'utilité publique, et plus
 généralement toutes les entreprises qui occupent du personnel et accueillent
 du public, à le suivre dans la démarche prévue dans le cadre du présent
 règlement.
-Art. 86) Le Département des finances et de la santé ainsi que le Département
+Art. 87) Le Département des finances et de la santé ainsi que le Département
 de la justice, de la sécurité et de la culture sont chargés de l'exécution du
 présent arrêté et de veiller en particulier à son respect.
 
@@ -134,11 +138,10 @@ Le présent règlement entre en vigueur le 1er octobre 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
+7)
 
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013.
