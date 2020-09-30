@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "152.221.141.1"
-title: "Direktionsverordnung über die Delegation von Befugnissen der Polizei- und Militärdirektion"
+title: "Direktionsverordnung über die Delegation von Befugnissen der Sicherheitsdirektion"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/132974/fr"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23690"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 152.221.141.1
 
 Ordonnance de Direction
-sur la délégation de compétences de la Direction de la police et des
-affaires militaires du canton de Berne (ODDél POM)
-du 28.02.2011 (état au 01.01.2017)
+sur la délégation de compétences de la Direction de la sécurité * (ODDél
+DSE)
+du 28.02.2011 (état au 01.10.2020)
 
 La Direction de la police et des affaires militaires du canton de Berne,
 vu l’article 19, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
@@ -26,15 +26,14 @@ mai 2005 sur le personnel (OPers) 2), l’article 78, alinéa 2 de la loi du 26 
 1 de l’ordonnance du 3 septembre 2003 sur le pilotage des finances et des
 prestations (OFP)4), les articles 21, alinéa 2, 25, alinéa 4 et 43, alinéa 1 de la loi
 du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi
-d’organisation, LOCA)5) ainsi que l’article 5, alinéa 2 de l’ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la police et des af faires militaires (ordonnance d’organisation POM, OO POM) 6), *
+d’organisation, LOCA)5) ainsi que l’article 5, alinéa 2 de l’ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la sécurité (ordonnance d’organisation DSE, OO DSE)6), *
 arrête:
 
 1 Objet
 Art. 1
 1
 La présente ordonnance règle la délégation de compétences de la Direction
-de la police et des affaires militaires en matière de personnel et d’autorisation
-de dépenses aux unités administratives qui lui sont subordonnées.
+de la sécurité en matière de personnel et d’autorisation de dépenses aux unités administratives qui lui sont subordonnées. *
 2
 
 Elle règle en outre la délégation d’autres compétences décisionnelles, sous
@@ -74,7 +73,7 @@ et le commandant ou la commandante de la Police cantonale (POCA) engagent le per
 2
 
 En cas d’empêchement de ces personnes, leur compétence selon l’alinéa 1
-revient aux personnes qui les suppléent.
+revient aux personnes qui les suppléent. *
 Art. 4
 
 2. Cas particuliers
@@ -120,18 +119,24 @@ ou partie de cette compétence au chef ou à la cheffe du Service du personnel. 
 2
 
 En cas d’empêchement de ces personnes, leur compétence selon l’alinéa 1
-revient aux personnes qui les suppléent.
+revient aux personnes qui les suppléent. *
+Art. 6a *
+Gestion de l'état des postes
+1
+Le secrétaire général ou la secrétaire générale, les chefs ou les cheffes d'of fice et le commandant ou la commandante de la Police cantonale gèrent l'état
+des postes conformément à l'article 12, alinéa 1 OPers dans le cadre de l'effectif réglementaire autorisé annuellement pour chaque office par le directeur ou
+la directrice de la sécurité.
 Art. 7
 Autres autorisations et instructions en droit du personnel
 1
 La compétence d’accorder les autorisations et de donner les instructions suivantes relevant du droit du personnel revient à la personne compétente pour
-l’engagement, sous réserve des alinéas 2 à 4:
+l’engagement, sous réserve des alinéas 2 à 7: *
 a
-b
+b*
+c
 
 définition du lieu de travail (art. 8, al. 2 OPers);
-autorisation d’un congé payé pour une cure thermale ou de convalescence prescrite par un médecin (art. 59 OPers);
-c
+…
 autorisation de conversion de la prime de fidélité en rémunération (art. 99,
 al. 1 OPers);
 d
@@ -140,69 +145,76 @@ e
 autorisation d’utiliser des véhicules automobiles privés pour raisons de
 service (art. 113, al. 1 OPers);
 f * obligation d’effectuer un service de garde (art. 84a ss OPers);
-g
-dérogation au cadre ordinaire de l’horaire de travail (art. 125 OPers), à
-l’horaire de travail annualisé (art. 128, al. 1 et 2, et 129 OPers) et réglementations spéciales (art. 126, al. 3 OPers);
+g * dérogation au cadre ordinaire de l’horaire de travail (art. 125 OPers) et à
+l’horaire de travail annualisé (art. 136a, al. 1 et 2, et 136b OPers), et réglementations spéciales (art. 126, al. 3 OPers);
 h
 autorisation d’un congé payé de courte durée (art. 156, al. 1 et 4 OPers);
 i * autorisation d’un congé non payé (art. 157, al. 1 OPers);
-k
-autorisation d’un congé pour participation à un cours de perfectionnement
-externe (art. 175, al. 2, lit. a et b OPers);
-l
-octroi de primes de performance (art. 85, al. 1 OPers) et fixation du traite ment de départ (Art. 38, al. 1 OPers).
-2
-Cette compétence revient au directeur ou à la directrice de la police et des affaires militaires du canton de Berne pour les postes de cadre visés à l’article
-14, alinéa 1 OO POM et au commandant ou à la commandante de la POCA
-pour son suppléant ou sa suppléante. *
-3
-
-Au sein de l’OCRN, les autorisations relevant du droit du personnel visées par
-l’alinéa 1, lettres c, f, g, i et k sont accordées par les chefs ou cheffes de service, d’entente avec la personne responsable du Service du personnel de l’office. Les autorisations visées par l’alinéa 1, lettres b et h sont accordées par les
-responsables du personnel, celles visées par l’alinéa 1, lettres d et e le sont
-par les chefs ou cheffes de service.
+k * autorisation d’un congé pour participation à un cours de perfectionnement
+externe (art. 175, al. 2 OPers);
+l * octroi de primes de performance (art. 85, al. 1 OPers) et fixation du traite ment de départ (Art. 38, al. 1 OPers);
+m * vérification des décomptes de frais (art. 102, al. 1 OPers);
+n * approbation des dates de vacances (art. 143, al. 1 OPers);
+o * utilisation du solde disponible sur le compte épargne-temps (art. 160c,
+al.1 OPers).
 
 152.221.141.1
 
 4
 
+2
+
+Cette compétence revient au directeur ou à la directrice de la sécurité pour
+les postes de cadre visés à l’article 14, alinéa 1, lettres a, c et e OO DSE, au
+secrétaire général ou à la secrétaire générale pour ceux visés à l’article 14, alinéa 1, lettre b OO DSE et au commandant ou à la commandante de la POCA
+pour celui visé à l’article 14, alinéa 1, lettre d OO DSE. *
+3
+
+Au sein de l’OCRN, les autorisations relevant du droit du personnel visées à
+l’alinéa 1, lettres c, f, g, i, k et l sont accordées par les chefs ou cheffes de ser vice, d’entente avec la personne responsable du Service du personnel de l’office. Les autorisations visées à l’alinéa 1, lettre h sont accordées par les responsables du personnel, celles visées à l’alinéa 1, lettres d et e le sont par les
+chefs ou cheffes de service. *
 4
 
 Au sein de l’Office de la sécurité civile, du sport et des affaires militaires
 (OSSM), les autorisations relevant du droit du personnel visées à l’alinéa 1,
-lettres c, e et h sont accordées par les chefs ou cheffes de service et par le
-chef ou la cheffe de l'agence de La Neuveville, ainsi que celles visées par l’alinéa 1, lettre g, sauf pour les dérogations à l’horaire de travail annualisé, et
-celles visées à l’alinéa 1, lettre k, dans la mesure où le cours de perfectionnement n’est pas soumis aux obligations découlant de déclarations de garantie
-selon les articles 176 et suivants OPers. *
+lettres c, e, h, m, n et o sont accordées par les chefs ou cheffes de service et
+par le chef ou la cheffe de l'agence de La Neuveville, ainsi que celles visées à
+l’alinéa 1, lettre g, sauf pour les dérogations à l’horaire de travail annualisé, et
+celles visées à l’alinéa 1, lettre k, dans la mesure où le cours de perfectionnement n’est pas soumis à une obligation de rembourser selon les articles 176 et
+suivants OPers. *
 5
 
 Au sein de la POCA, les autorisations relevant du droit du personnel visées à
-l'alinéa 1, lettres b, c, i et k sont accordées par le chef ou la cheffe du Service
-du personnel. En cas d'empêchement, la compétence revient à son suppléant
-ou à sa suppléante. *
+l'alinéa 1, lettres c, g, h, i et k sont accordées par le chef ou la cheffe du Ser vice du personnel. En cas d'empêchement, la compétence revient à son suppléant ou à sa suppléante. *
 6
 
 Au sein de la POCA, les autorisations relevant du droit du personnel visées à
-l'alinéa 1, lettres d, e et g sont accordées par les chefs et cheffes de division
-(cadres de niveau 4), d'entente avec le Service du personnel. Celles visées à
-la lettre h le sont par le supérieur ou la supérieure hiérarchique. *
+l'alinéa 1, lettres d et e sont accordées par les chefs et cheffes de division
+(cadres de niveau 4), d'entente avec le Service du personnel. *
+7
+
+Au sein du Secrétariat général, les autorisations relevant du droit du personnel visées à l'alinéa 1, lettres m, n et o sont accordées par les supérieurs hiérarchiques, d'entente avec le Service du personnel. *
 
 3 Compétences en matière d’autorisation de dépenses
 Art. 8
-Directeur ou directrice
+Directeur ou directrice *
 1
-Le directeur ou la directrice de la police et des affaires militaires est compétente pour autoriser
+Le directeur ou la directrice de la sécurité a compétence pour autoriser *
 a
 b
 
 les dépenses nouvelles uniques de 200'001 à 500'000 francs,
 les dépenses liées uniques de 500'001 à 1'000'000 francs.
 
+5
+
+152.221.141.1
+
 Art. 9
 Secrétariat général, offices, POCA
 1
 Le secrétaire général ou la secrétaire générale, les chefs ou cheffes d’office
-et le commandant ou la commandante de la POCA sont compétents pour autoriser
+et le commandant ou la commandante de la POCA ont compétence pour autoriser *
 a
 b
 c
@@ -214,16 +226,11 @@ les dépenses liées uniques n’excédant pas 500'000 francs;
 les dépenses liées périodiques n’excédant pas 200'000 francs.
 2
 En cas d’empêchement de ces personnes, leurs compétences reviennent aux
-personnes qui les suppléent.
-
-5
-
-152.221.141.1
-
+personnes qui les suppléent. *
 Art. 10
 
 Unités subordonnées
-1. Domaine OEJ *
+1. OEJ *
 1
 Les compétences en matière d’autorisation de dépenses revenant au chef ou
 à la cheffe de l'OEJ sont déléguées aux personnes et services indiqués à l'annexe 1. *
@@ -233,16 +240,16 @@ L'autorité supérieure compétente de l'OEJ en matière financière et le Domai
 2
 
 En cas d’empêchement de ces personnes, leurs compétences reviennent aux
-personnes qui les suppléent.
+personnes qui les suppléent. *
 Art. 11
-2. Domaine OCRN *
+2. OCRN *
 1
 Les compétences en matière d’autorisation de dépenses du chef ou de la
 cheffe de l’OCRN sont déléguées aux responsables des services, conformément aux tâches qui leur sont confiées.
 2
 
 En cas d’empêchement de ces personnes, leurs compétences reviennent aux
-personnes qui les suppléent.
+personnes qui les suppléent. *
 3
 
 L’approbation préalable du chef ou de la cheffe d’office est réservée dans les
@@ -250,8 +257,13 @@ cas prévus par les consignes de politique financière du Grand Conseil ou du
 Conseil-exécutif ainsi que pour les dépenses excédant 20'000 francs et requérant un déplacement de crédit d’une catégorie de coût à une autre. Cette règle
 s’applique également aux décisions de principe et actions impliquant des coûts
 périodiques. *
+
+152.221.141.1
+
+6
+
 Art. 12
-3. Domaine OSSM
+3. OSSM *
 1
 Les compétences en matière d'autorisation de dépenses du chef ou de la
 cheffe de l'OSSM sont déléguées aux chefs ou cheffes de l'état-major et des
@@ -260,35 +272,30 @@ concernées. *
 2
 
 En cas d’empêchement de ces personnes, leurs compétences reviennent aux
-personnes qui les suppléent.
+personnes qui les suppléent. *
 Art. 13
-4. Domaine POCA
+4. POCA *
 1
 Les compétences en matière d'autorisation de dépenses du commandant ou
 de la commandante de la POCA sont déléguées conformément aux dispositions qui figurent à l'annexe 2. *
-
-152.221.141.1
-
-6
-
 2
 
-En cas d'empêchement des personnes concernés, leurs compétences reviennent aux personnes qui les suppléent.
-Art. 13a * 5. Domaine OPM
+En cas d'empêchement des personnes concernés, leurs compétences reviennent aux personnes qui les suppléent. *
+Art. 13a * 5. OPOP *
 1
 Les compétences en matière d’autorisation de dépenses du chef ou de la
-cheffe de l’Office de la population et des migrations (OPM) sont déléguées aux
-chefs ou cheffes de service et aux responsables des ressources pour les montants n’excédant pas 10'000 francs, dans la mesure où leurs unités sont
-concernées.
+cheffe de l’Office de la population (OPOP) sont déléguées aux chefs ou cheffes
+de service et aux responsables des ressources pour les montants n’excédant
+pas 10'000 francs, dans la mesure où leurs unités sont concernées. *
 2
 
 Pour les cas prévus à l’alinéa 1, l’approbation préalable du chef ou de la
 cheffe d’office est réservée lorsque le Grand Conseil ou le Conseil-exécutif ont
 émis des consignes de politique financière particulières. Cette règle s’applique
-également aux décisions de principe et actions impliquant des coûts périodiques.
+également aux décisions de principe et actions impliquant des coûts périodiques. *
 3
 
-En cas d’empêchement de ces personnes, les compétences prévues aux alinéas 1 à 2 reviennent au suppléant ou à la suppléante.
+En cas d’empêchement de ces personnes, les compétences prévues aux alinéas 1 à 2 reviennent au suppléant ou à la suppléante. *
 Art. 14
 
 Réserve concernant la législation sur
@@ -299,6 +306,10 @@ législation sur les loteries qui dérogent à la présente ordonnance sont rés
 Art. 15 *
 
 …
+
+7
+
+152.221.141.1
 
 4 Autres compétences
 Art. 16
@@ -312,17 +323,12 @@ droit de cité et du droit de l’exécution judiciaire. *
 Dans la mesure où ni la législation spéciale ni les dispositions ci-après ne
 contiennent de dispositions particulières, l’office concerné ou la POCA sont
 compétents.
-
-7
-
-152.221.141.1
-
 Art. 17
 Direction et Secrétariat général
 1
 Au niveau de la Direction, les compétences décisionnelles sont régies en premier lieu par la législation spéciale. Si aucune délégation de compétence n’est
-prévue, la compétence appartient au directeur ou à la directrice de la police et
-des affaires militaires, ou, en cas d’empêchement, à la personne qui assure ordinairement sa suppléance.
+prévue, la compétence appartient au directeur ou à la directrice de la sécurité,
+ou, en cas d’empêchement, à la personne qui assure ordinairement sa suppléance. *
 2
 
 En cas d’empêchement de ces personnes, le responsable ou la responsable
@@ -331,7 +337,7 @@ de la secrétaire générale suppléante pour les affaires juridiques. *
 3
 
 En matière de justice administrative et pour les demandes en responsabilité
-de l’Etat, le chef ou la cheffe du Service juridique est compétente pour les mémoires de réponse, les décisions de classement, les décisions et décisions incidentes susceptibles de recours ainsi que les décisions quant à l’assistance
+de l’Etat, le chef ou la cheffe du Service juridique est compétente pour les mé moires de réponse, les décisions de classement, les décisions et décisions incidentes susceptibles de recours ainsi que les décisions quant à l’assistance
 judiciaire gratuite, pour autant que cette question ne soit pas tranchée dans la
 décision au fond. En cas d’empêchement, les compétences reviennent au suppléant ou à la suppléante. Les collaborateurs et collaboratrices scientifiques du
 Service juridique sont compétents pour les ordonnances de conduite de la procédure. *
@@ -381,7 +387,7 @@ la saisie, la mise sous séquestre et la restitution d’armes en vertu des arti
 fédéral sur les armes (ordonnance cantonale sur les armes, OCArm) 2):
 compétence du personnel du Domaine spécialisé armes, explosifs et
 commerce de la Police judiciaire;
-l’octroi et le retrait d’un permis de port d’armes en vertu des articles 1 et 2
+l’octroi et le retrait d’un permis de port d’armes en vertu de l’article 1
 OCArm: compétence du personnel du Domaine spécialisé armes, explosifs et commerce de la Police judiciaire;
 l’octroi et le retrait d’un permis d’acquisition pour matières explosives en
 vertu des articles 1 et 3 de l’ordonnance du 15 décembre 2004 relative à
@@ -392,9 +398,9 @@ la saisie d’un véhicule en vertu de l’article 7 de l’ordonnance cantonale
 20 octobre 2004 sur la circulation routière (OCCR) 4): compétence de la
 personne responsable du Domaine circulation de la Division Circulation,
 Environnement et Prévention;
-la mise en sûreté d’autres objets en vertu de l’article 40 de la loi du 8 juin
-1997 sur la police (LPol)5): compétence du personnel des polices régionales, de la Police judiciaire et de la Division Circulation, Environnement
-et Prévention;
+la mise en sûreté d’autres objets en vertu de l’article 101 de la loi du 10
+février 2019 sur la police (LPol) 5): compétence du personnel des polices
+régionales, de la Police judiciaire et de la Division Circulation, Environnement et Prévention;
 les autorisations fondées sur l’article 67 de l’ordonnance fédérale du 5
 septembre 1979 sur la signalisation routière (OSR) 6): compétence de la
 personne responsable du Domaine circulation de la Division Circulation,
@@ -416,25 +422,22 @@ RS 741.21
 La compétence décisionnelle est déléguée à la division concernée de la
 POCA, et le droit de signature est attribué à une personne exerçant des fonctions de police au sein du service concerné et désignée par un ordre de service
 émanant du commandant ou de la commandante, pour *
-a
-b
+a*
 
-les décisions d’interdiction d’accès fondées sur l’article 29 LPol,
-les décisions d’interdiction de périmètre fondées sur l’article 2 de l’ordonnance du 14 octobre 2009 portant introduction du Concordat instituant
-des mesures contre la violence lors de manifestations sportives 1),
-c
-les décisions d’obligation de se présenter à la police fondées sur l’article 2
-de l’ordonnance portant introduction du Concordat instituant des mesures
+les décisions de renvoi et d’interdiction d'accès fondées sur l’article 83
+LPol,
+b * les décisions d’interdiction de périmètre fondées sur l’article 2, alinéa 1,
+lettre a de l’ordonnance du 14 octobre 2009 portant introduction du
+Concordat instituant des mesures contre la violence lors de manifestations sportives3),
+c * les décisions d’obligation de se présenter à la police fondées sur l’article
+2, alinéa 1, lettre b de l’ordonnance portant introduction du Concordat instituant des mesures contre la violence lors de manifestations sportives,
+d * les décisions de garde à vue fondées sur l’article 2, alinéa 1, lettre c de
+l’ordonnance portant introduction du Concordat instituant des mesures
 contre la violence lors de manifestations sportives,
-d
-les décisions de garde à vue fondées sur l’article 2 de l’ordonnance portant introduction du Concordat instituant des mesures contre la violence
-lors de manifestations sportives,
-e
-l’arrestation provisoire fondée sur l’article 217 CPP,
-f
-la garde au poste de police fondée sur l’article 32 LPol.
+e * l’arrestation provisoire fondée sur l’article 217 CPP,
+f * la garde au poste de police fondée sur l’article 91 LPol.
 3
-En cas d’empêchement des personnes concernées, leurs compétences prévues aux alinéas 1 et 2 reviennent aux personnes qui les suppléent.
+En cas d’empêchement des personnes concernées, leurs compétences prévues aux alinéas 1 et 2 reviennent aux personnes qui les suppléent. *
 Art. 20
 OSSM
 1
@@ -450,11 +453,8 @@ de recours, à l’exception de l’administration de la taxe d’exemption, où
 3
 
 L’OSSM est compétent pour les décisions concernant les procédures d’adjudication relatives à la construction de sirènes.
-Art. 20a * OPM
-1
-Lorsque la législation spéciale désigne l’OPM comme autorité de décision, la
-compétence est déléguée au service concerné.
-1)
+
+3)
 
 RSB 551.212
 
@@ -462,22 +462,26 @@ RSB 551.212
 
 10
 
+Art. 20a * OPOP *
+1
+Lorsque la législation spéciale désigne l’OPOP comme autorité de décision, la
+compétence est déléguée au service concerné. *
 2
 
 L’OPM est compétent pour les mémoires de réponse dans les procédures de
 recours. Le chef ou la cheffe d’office peut déléguer la compétence pour certains domaines aux chefs ou cheffes de service.
 3
 
-En cas d’empêchement de ces personnes, les compétences prévues aux alinéas 1 et 2 reviennent à leurs suppléants ou suppléantes.
+En cas d’empêchement de ces personnes, les compétences prévues aux alinéas 1 et 2 reviennent à leurs suppléants ou suppléantes. *
 Art. 21
 Droit de signature
 1
-Le droit de signature est exercé en principe par le chef ou la cheffe de l’autori té compétente et, en cas d’empêchement, par son suppléant ou sa suppléante.
+Le droit de signature est exercé en principe par le chef ou la cheffe de l’autori té compétente et, en cas d’empêchement, par son suppléant ou sa suppléante. *
 2
 
 Dans la mesure où une délégation du droit de signature s’impose pour des
 raisons relevant de la spécialité, de l’organisation (grand nombre de décisions
-ou de rapports officiels du même ordre) ou de la gestion, les personnes res ponsables des unités concernées peuvent fixer dans le règlement de l’office
+ou de rapports officiels du même ordre) ou de la gestion, les personnes responsables des unités concernées peuvent fixer dans le règlement de l’office
 quelles sont les personnes autorisées à signer à leur place.
 3
 
@@ -498,14 +502,16 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er mai 2011.
 
+11
 Berne, le 28 février 2011
 
+152.221.141.1
 Le directeur de la police et des
 affaires militaires: Käser
 
-11
-
 152.221.141.1
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -726,10 +732,10 @@ modifié
 16-085
 16-085
 
-152.221.141.1
+13
 Décision
 
-12
+152.221.141.1
 Elément
 
 Modification
@@ -790,10 +796,99 @@ Annexe 1
 16-085
 
 16.11.2016
+26.08.2020
 
 01.01.2017
+01.10.2020
+
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Annexe 2
+Titre de l'acte législatif
+Préambule
+Art. 1 al. 1
+Art. 3 al. 2
+Art. 6 al. 2
+Art. 6a
+Art. 7 al. 1
+Art. 7 al. 1, b
+Art. 7 al. 1, g
+Art. 7 al. 1, k
+Art. 7 al. 1, l
+Art. 7 al. 1, m
+Art. 7 al. 1, n
+Art. 7 al. 1, o
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 4
+Art. 7 al. 5
+Art. 7 al. 6
+Art. 7 al. 7
+Art. 8
+Art. 8 al. 1
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 10
+Art. 10 al. 2
+Art. 11
+Art. 11 al. 2
+Art. 12
 
 modifié
 abrogé
@@ -809,10 +904,219 @@ modifié
 Titre et contenu
 modifiés
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
 
 16-085
+20-085
 
-13
+152.221.141.1
+Décision
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+
+14
+Entrée en vigueur
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 13
+Art. 13 al. 2
+Art. 13a
+Art. 13a al. 1
+Art. 13a al. 2
+Art. 13a al. 3
+Art. 17 al. 1
+Art. 19 al. 1
+Art. 19 al. 1, a
+Art. 19 al. 1, b
+Art. 19 al. 1, c
+Art. 19 al. 1, d
+Art. 19 al. 1, e
+Art. 19 al. 1, f
+Art. 19 al. 2, a
+Art. 19 al. 2, b
+Art. 19 al. 2, c
+Art. 19 al. 2, d
+Art. 19 al. 2, e
+Art. 19 al. 2, f
+Art. 19 al. 3
+Art. 20a
+Art. 20a al. 1
+Art. 20a al. 3
+Art. 21 al. 1
+
+modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+
+15
 
 152.221.141.1
 
@@ -821,11 +1125,26 @@ Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+28.02.2011
+26.08.2020
+
+Entrée en vigueur
+01.05.2011
+01.10.2020
+
 Texte législatif
+Titre de l'acte législatif
 Préambule
+Préambule
+Art. 1 al. 1
 Art. 2
 Art. 3
 Art. 3 al. 1
+Art. 3 al. 2
 Art. 4
 Art. 4
 Art. 4 al. 1
@@ -837,250 +1156,511 @@ Art. 5
 Art. 6
 Art. 6 al. 1
 Art. 6 al. 1
+Art. 6 al. 2
+Art. 6a
+Art. 7 al. 1
+Art. 7 al. 1, b
 Art. 7 al. 1, f
+Art. 7 al. 1, g
 Art. 7 al. 1, i
+Art. 7 al. 1, k
+Art. 7 al. 1, l
+Art. 7 al. 1, m
+Art. 7 al. 1, n
+Art. 7 al. 1, o
 Art. 7 al. 2
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7 al. 4
 Art. 7 al. 4
 Art. 7 al. 4
 Art. 7 al. 5
+Art. 7 al. 5
+
+première version
+modifié
+
+11-25
+20-085
+
+08.06.2016
+26.08.2020
+26.08.2020
+06.12.2013
+06.12.2013
+06.12.2013
+26.08.2020
+06.12.2013
+08.06.2016
+08.06.2016
+16.11.2016
+16.11.2016
+16.11.2016
+16.11.2016
+06.12.2013
+06.12.2013
+06.12.2013
+16.11.2016
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+16.11.2016
+26.08.2020
+16.11.2016
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+06.12.2013
+26.08.2020
+26.08.2020
+06.12.2013
+16.11.2016
+26.08.2020
+16.11.2016
+26.08.2020
+
+01.08.2016
+01.10.2020
+01.10.2020
+01.02.2014
+01.02.2014
+01.02.2014
+01.10.2020
+01.02.2014
+01.08.2016
+01.08.2016
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.02.2014
+01.02.2014
+01.02.2014
+01.01.2017
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2017
+01.10.2020
+01.01.2017
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.02.2014
+01.10.2020
+01.10.2020
+01.02.2014
+01.01.2017
+01.10.2020
+01.01.2017
+01.10.2020
+
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+
+16-043
+20-085
+20-085
+14-12
+14-12
+14-12
+20-085
+14-12
+16-043
+16-043
+16-085
+16-085
+16-085
+16-085
+14-12
+14-12
+14-12
+16-085
+20-085
+20-085
+20-085
+20-085
+16-085
+20-085
+16-085
+20-085
+20-085
+20-085
+20-085
+20-085
+14-12
+20-085
+20-085
+14-12
+16-085
+20-085
+16-085
+20-085
+
+152.221.141.1
+
+16
+
+Elément
+
+Décision
+
 Art. 7 al. 6
+Art. 7 al. 6
+Art. 7 al. 7
+Art. 8
+Art. 8 al. 1
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 10
 Art. 10
 Art. 10 al. 1
 Art. 10 al. 1
 Art. 10 al. 1a
+Art. 10 al. 2
 Art. 11
+Art. 11
+Art. 11 al. 2
 Art. 11 al. 3
+Art. 12
 Art. 12 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 13
 Art. 13 al. 1
 Art. 13 al. 1
+Art. 13 al. 2
 Art. 13a
+Art. 13a
+Art. 13a al. 1
+Art. 13a al. 2
+Art. 13a al. 3
 Art. 15
 Art. 16 al. 1
+Art. 17 al. 1
 Art. 17 al. 2
 Art. 17 al. 3
 Art. 19 al. 1
 Art. 19 al. 1
+Art. 19 al. 1
 Art. 19 al. 1, a
 Art. 19 al. 1, a
+Art. 19 al. 1, a
+Art. 19 al. 1, b
+Art. 19 al. 1, b
+Art. 19 al. 1, c
 
-28.02.2011
+16.11.2016
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
 08.06.2016
-06.12.2013
-06.12.2013
-06.12.2013
-06.12.2013
-08.06.2016
-08.06.2016
-16.11.2016
-16.11.2016
-16.11.2016
-16.11.2016
-06.12.2013
-06.12.2013
-06.12.2013
-16.11.2016
-16.11.2016
-16.11.2016
-06.12.2013
-06.12.2013
-16.11.2016
-16.11.2016
-16.11.2016
-08.06.2016
+26.08.2020
 08.06.2016
 16.11.2016
 16.11.2016
+26.08.2020
+06.12.2013
+26.08.2020
+26.08.2020
+06.12.2013
+26.08.2020
+16.11.2016
+26.08.2020
+26.08.2020
+26.08.2020
+06.12.2013
+16.11.2016
+26.08.2020
+06.12.2013
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+16.11.2016
+16.11.2016
+26.08.2020
+06.12.2013
 06.12.2013
 06.12.2013
 16.11.2016
+26.08.2020
 06.12.2013
 16.11.2016
-06.12.2013
+26.08.2020
 16.11.2016
-16.11.2016
-06.12.2013
-06.12.2013
-06.12.2013
-16.11.2016
-06.12.2013
+26.08.2020
 16.11.2016
 
 Entrée en vigueur
-01.05.2011
+01.01.2017
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.08.2016
-01.02.2014
-01.02.2014
-01.02.2014
-01.02.2014
-01.08.2016
-01.08.2016
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.02.2014
-01.02.2014
-01.02.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.02.2014
-01.02.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.08.2016
+01.10.2020
 01.08.2016
 01.01.2017
 01.01.2017
+01.10.2020
+01.02.2014
+01.10.2020
+01.10.2020
+01.02.2014
+01.10.2020
+01.01.2017
+01.10.2020
+01.10.2020
+01.10.2020
+01.02.2014
+01.01.2017
+01.10.2020
+01.02.2014
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2017
+01.01.2017
+01.10.2020
+01.02.2014
 01.02.2014
 01.02.2014
 01.01.2017
+01.10.2020
 01.02.2014
 01.01.2017
-01.02.2014
+01.10.2020
 01.01.2017
-01.01.2017
-01.02.2014
-01.02.2014
-01.02.2014
-01.01.2017
-01.02.2014
+01.10.2020
 01.01.2017
 
 Modification
 
 Référence ROB
 
-première version
-modifié
-abrogé
-titre modifié
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
 introduit
-introduit
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
 modifié
 introduit
 titre modifié
 modifié
 modifié
 modifié
+titre modifié
+titre modifié
+modifié
 modifié
 introduit
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
+modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 modifié
 
-11-25
+16-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
 16-043
-14-12
-14-12
-14-12
-14-12
-16-043
-16-043
-16-085
-16-085
-16-085
-16-085
-14-12
-14-12
-14-12
-16-085
-16-085
-16-085
-14-12
-14-12
-16-085
-16-085
-16-085
-16-043
+20-085
 16-043
 16-085
 16-085
+20-085
+14-12
+20-085
+20-085
+14-12
+20-085
+16-085
+20-085
+20-085
+20-085
+14-12
+16-085
+20-085
+14-12
+20-085
+20-085
+20-085
+20-085
+16-085
+16-085
+20-085
+14-12
 14-12
 14-12
 16-085
+20-085
 14-12
 16-085
-14-12
+20-085
 16-085
+20-085
 16-085
-14-12
-14-12
-14-12
-16-085
-14-12
-16-085
+
+17
 
 152.221.141.1
-
-14
 
 Elément
 
 Décision
 
-Art. 19 al. 1, b
 Art. 19 al. 1, c
 Art. 19 al. 1, d
 Art. 19 al. 1, d
+Art. 19 al. 1, d
+Art. 19 al. 1, e
 Art. 19 al. 1, e
 Art. 19 al. 1, e
 Art. 19 al. 1, f
+Art. 19 al. 1, f
 Art. 19 al. 2
+Art. 19 al. 2, a
+Art. 19 al. 2, b
+Art. 19 al. 2, c
+Art. 19 al. 2, d
+Art. 19 al. 2, e
+Art. 19 al. 2, f
+Art. 19 al. 3
 Art. 20 al. 1
 Art. 20a
+Art. 20a
+Art. 20a al. 1
+Art. 20a al. 3
+Art. 21 al. 1
 Annexe 1
 Annexe 1
 
-16.11.2016
-16.11.2016
+26.08.2020
 06.12.2013
 16.11.2016
+26.08.2020
 06.12.2013
 16.11.2016
+26.08.2020
 06.12.2013
+26.08.2020
 16.11.2016
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
 16.11.2016
 06.12.2013
+26.08.2020
+26.08.2020
+26.08.2020
+26.08.2020
 06.12.2013
 16.11.2016
 
 Entrée en vigueur
-01.01.2017
-01.01.2017
+01.10.2020
 01.02.2014
 01.01.2017
+01.10.2020
 01.02.2014
 01.01.2017
+01.10.2020
 01.02.2014
+01.10.2020
 01.01.2017
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2017
 01.02.2014
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.02.2014
 01.01.2017
 
@@ -1103,22 +1683,48 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+titre modifié
+modifié
+modifié
+modifié
 Contenu modifié
 Titre et contenu
 modifiés
 introduit
 
-16-085
-16-085
+20-085
 14-12
 16-085
+20-085
 14-12
 16-085
+20-085
 14-12
+20-085
 16-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
+20-085
 16-085
 14-12
+20-085
+20-085
+20-085
+20-085
 14-12
 16-085
 16-085
