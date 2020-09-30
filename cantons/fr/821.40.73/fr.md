@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "fr"
-version: "2020-08-28"
-source: "https://www.lexfind.ch/tolv/190846/fr"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures cantonales destinées à
 lutter contre l'épidémie de COVID-19 en situation
 particulière
-du 17.08.2020 (version entrée en vigueur le 28.08.2020)
+du 17.08.2020 (version entrée en vigueur le 01.10.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -61,6 +61,10 @@ des affaires sociales.
 2
 La «task force» comprend des personnes représentant la Direction de la santé et des affaires sociales, les réseaux hospitaliers, la Conférence des préfets
 et l'Etablissement cantonal des assurances sociales.
+3
+La «task force» dispose d'une cellule de renseignements sanitaires qui récolte et analyse les données pour suivre la situation épidémiologique. En
+fonction de l'évolution, les différentes autorités décisionnelles ou exécutives
+sont informées notamment des faits pouvant influencer le prononcé, la modification ou la révocation d'une décision.
 Art. 4
 Organisation de la gestion sanitaire – Cellule de coordination
 1
@@ -82,7 +86,6 @@ c) de suivre la situation, de veiller à l'application coordonnée des mesures
 et d'en informer la Délégation;
 d) de proposer aux autorités compétentes les conditions cadre favorables à
 l'organisation sécurisée des rassemblements.
-
 2
 
 COVID-19, mesures cantonales en situation particulière – O
@@ -118,16 +121,19 @@ Les personnes assises au restaurant ou au bar situé dans un commerce ne
 sont pas astreintes au port du masque.
 Art. 6
 
-Limitation du nombre de personnes lors de rassemblements,
-d'événements et de manifestations non politiques et non commerciaux
+Autorisations pour les rassemblements, les événements et les manifestations non politiques et non commerciaux
 1
-Le nombre de personnes participant à des rassemblements, à des événements ou à des manifestations non politiques et non commerciaux est limité à
-300 au maximum.
+Les rassemblements, les événements ou les manifestations non politiques et
+non commerciaux réunissant plus de 300 personnes sont soumis à autorisation du préfet.
 2
-Une exception peut être demandée à la préfecture. La demande nécessite un
-plan de protection renforcé.
+La demande de rassemblements, d'événements et de manifestations non politiques et non commerciaux comprend un plan de protection renforcé.
 3
 Les célébrations religieuses et, plus spécialement, les enterrements font l'objet d'un plan de protection particulier.
+4
+L'autorisation pour les grandes manifestations (plus de 1000 personnes), au
+sens de l'article 6a de l'ordonnance fédérale COVID-19 situation particulière
+du 19 juin 2020, est délivrée par le préfet du district concerné, sur le préavis
+de la Police cantonale et en coordination avec le Service du médecin cantonal.
 
 3
 
@@ -237,47 +243,97 @@ Elément touché
 
 17.08.2020
 25.08.2020
+10.09.2020
+10.09.2020
+10.09.2020
+10.09.2020
+10.09.2020
 
 Acte
 Art. 5a
+Art. 3 al. 3
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 4
 
 Type de
 modification
 acte de base
+introduit
+introduit
+titre modifié
+modifié
+modifié
 introduit
 
 Entrée en
 vigueur
 24.08.2020
 28.08.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 24.08.2020
+01.10.2020
 28.08.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Source (ROF depuis 2002)
 
 2020_090
 2020_102
+2020_113
+2020_113
+2020_113
+2020_113
+2020_113
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3 al. 3
 Art. 5a
+Art. 6
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 4
 
 Type de
 modification
 acte de base
 introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
 
 Adoption
 17.08.2020
+10.09.2020
 25.08.2020
+10.09.2020
+10.09.2020
+10.09.2020
+10.09.2020
 
 7
 
 2020_090
+2020_113
 2020_102
+2020_113
+2020_113
+2020_113
+2020_113

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-08-28"
-source: "https://www.lexfind.ch/tolv/190846/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen in der besonderen
 Lage zur Bekämpfung der COVID-19-Epidemie
-vom 17.08.2020 (Fassung in Kraft getreten am 28.08.2020)
+vom 17.08.2020 (Fassung in Kraft getreten am 01.10.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Epidemiengesetz des Bundes vom 28. September 2012
@@ -59,6 +59,11 @@ Eine von der Direktion für Gesundheit und Soziales geleitete Taskforce
 2
 Die Taskforce besteht aus Personen, welche die Direktion für Gesundheit
 und Soziales, die Spitalnetze, die Oberamtmännerkonferenz und die Kantonale Sozialversicherungsanstalt vertreten.
+3
+Die Taskforce verfügt über eine Stelle für Gesundheitsinformationen, die
+Daten zur Verfolgung der epidemiologischen Lage sammelt und analysiert.
+Je nach Entwicklung werden die verschiedenen Beschluss- oder Exekutivorgane über Sachlagen informiert, die Verkündung, Änderung oder Widerruf
+eines Beschlusses beeinflussen könnten.
 Art. 4
 
 Organisation der sanitätsdienstlichen Führung – Koordinationsstelle
@@ -79,7 +84,6 @@ c) Sie verfolgt die Situation mit, achtet auf die koordinierte Umsetzung
 der Massnahmen und informiert die Delegation darüber.
 d) Sie schlägt den zuständigen Behörden Rahmenbedingungen vor, welche
 die sichere Organisation von Versammlungen begünstigen.
-
 2
 
 COVID-19, kantonale Massnahmen in der besonderen Lage – V
@@ -113,18 +117,19 @@ im Gastgewerbe, bei Anlässen mit Bedienung, in Bars und Diskotheken.
 Für Personen, die in einem Restaurant oder einer Bar innerhalb eines Geschäfts sitzen, ist das Tragen einer Maske nicht obligatorisch.
 Art. 6
 
-Begrenzung der Teilnehmendenzahl bei nicht-politischen und
-nicht-kommerziellen Versammlungen, Anlässen und Veranstaltungen
+Bewilligungen für nicht-politische und nicht-kommerzielle Versammlungen, Anlässe und Veranstaltungen
 1
-Die Zahl der Teilnehmenden bei nicht-politischen und nicht-kommerziellen
-Versammlungen, Anlässen oder Veranstaltungen ist auf maximal 300 begrenzt.
+Nicht-politische und nicht-kommerzielle Versammlungen, Anlässe und Veranstaltungen mit über 300 Personen bedürfen einer Bewilligung der Oberamtsperson.
 2
-Ausnahmen können beim Oberamt beantragt werden; für solche Anträge ist
-ein verstärktes Schutzkonzept erforderlich.
+Anträge für nicht-politische und nicht-kommerzielle Versammlungen, Anlässe und Veranstaltungen erfordern ein verstärktes Schutzkonzept.
 3
 Für religiöse Feiern und insbesondere Beerdigungen besteht ein besonderes
 Schutzkonzept.
-
+4
+Bewilligungen für Grossveranstaltungen (über 1000 Personen) im Sinne
+von Artikel 6a der COVID-19-Verordnung des Bundes besondere Lage vom
+19. Juni 2020 werden von der Oberamtsperson des betroffenen Bezirks auf
+Stellungnahme der Kantonspolizei und in Abstimmung mit dem Kantonsarztamt erteilt.
 3
 
 COVID-19, kantonale Massnahmen in der besonderen Lage – V
@@ -228,38 +233,92 @@ COVID-19, kantonale Massnahmen in der besonderen Lage – V
 Beschluss
 17.08.2020
 25.08.2020
+10.09.2020
+10.09.2020
+10.09.2020
+10.09.2020
+10.09.2020
 
 Berührtes Element
 Erlass
 Art. 5a
+Art. 3 Abs. 3
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 4
 
 Änderungstyp
 Grunderlass
 eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 24.08.2020
-2020_090
 28.08.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_090
 2020_102
+2020_113
+2020_113
+2020_113
+2020_113
+2020_113
+
+Inkrafttreten
+24.08.2020
+01.10.2020
+28.08.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+
+Quelle (ASF seit 2002)
+2020_090
+2020_113
+2020_102
+2020_113
+2020_113
+2020_113
+2020_113
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 3
 Art. 5a
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 4
 
 Änderungstyp
 Grunderlass
 eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
 
 Beschluss
 17.08.2020
+10.09.2020
 25.08.2020
+10.09.2020
+10.09.2020
+10.09.2020
+10.09.2020
 
 7
-
-Inkrafttreten Quelle (ASF seit 2002)
-24.08.2020
-2020_090
-28.08.2020
-2020_102
