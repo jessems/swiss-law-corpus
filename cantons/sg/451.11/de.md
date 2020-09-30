@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/2991/show_as_json"
+version: "2020-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.11/versions/3011/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeiverordnung
 
 (PV)
 
-vom 02.12.1980 (Stand 01.10.2019)
+vom 02.12.1980 (Stand 01.10.2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -109,31 +109,33 @@ als Verordnung:[^2]
 
 ###### Art. 11\* b) Dauer und Ausbildungsprogramm
 
-<sup>1</sup> Die Polizeischule dauert ein Jahr.\*
+<sup>1</sup> Die polizeiliche Ausbildung dauert zwei Jahre.\*
 
-<sup>2</sup> Im Anschluss an die Polizeischule ist die eidgenössische Berufsprüfung Polizist/Polizistin zu absolvieren.\*
+<sup>2</sup> Das erste Ausbildungsjahr wird an der Polizeischule absolviert, beinhaltet ein Praktikum und endet mit der Einsatzfähigkeitsprüfung.\*
 
-<sup>3</sup> Das Ausbildungsprogramm berücksichtigt die Vorgaben der eidgenössischen Berufsprüfung.\*
+<sup>3</sup> Das zweite Ausbildungsjahr ist ein Praxisjahr im Polizeikorps und wird mit der eidgenössischen Berufsprüfung abgeschlossen.\*
 
 <sup>4</sup> …\*
 
-###### Art. 12 c) Auflösung des Dienstverhältnisses\*
+<sup>4<sup>bis</sup></sup> Das Ausbildungsprogramm berücksichtigt die Vorgaben der eidgenössischen Berufsprüfung.[^5]\*
 
-<sup>1</sup> Das Dienstverhältnis kann gegenseitig unter Einhaltung einer einmonatigen Frist auf Ende eines Monats gekündigt werden.\*
+###### Art. 12 c) Arbeitsverhältnis\*
+
+<sup>1</sup> Für das erste und das zweite Ausbildungsjahr wird jeweils ein befristeter einjähriger Arbeitsvertrag abgeschlossen.\*
 
 <sup>2</sup> …\*
 
-<sup>2<sup>bis</sup></sup> Die sofortige Auflösung des Dienstverhältnisses aus wichtigen Gründen und abweichende Vereinbarungen über die Kündigungsfrist bleiben vorbehalten.\*
+<sup>2<sup>bis</sup></sup> …\*
 
 ###### Art. 13\* d) Eintritt in das Polizeikorps
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement beschliesst auf Antrag des Polizeikommandos über den Eintritt des Aspiranten in das Polizeikorps. Voraussetzung ist das Bestehen der eidgenössischen Berufsprüfung sowie die charakterliche und die praktische Eignung für den Polizeiberuf. Diese wird durch die Ausbildungsverantwortlichen der Kantonspolizei in Zusammenarbeit mit der Polizeischule beurteilt.\*
+<sup>1</sup> Das Sicherheits- und Justizdepartement beschliesst auf Antrag der Kommandantin oder des Kommandanten über den Eintritt der Aspirantinnen und Aspiranten in das Polizeikorps. Voraussetzung ist das Bestehen der Einsatzfähigkeitsprüfung sowie die charakterliche und die praktische Eignung für den Polizeiberuf. Diese wird durch die Ausbildungsverantwortlichen der Kantonspolizei in Zusammenarbeit mit der Polizeischule beurteilt.\*
 
-<sup>2</sup> Bei Nichtbestehen der eidgenössischen Berufsprüfung kann das Sicherheits- und Justizdepartement den Aspiranten in einem provisorischen Arbeitsverhältnis während längstens zwei Jahren weiterbeschäftigen. Besteht er in dieser Zeit die eidgenössische Berufsprüfung, so kann er auf Antrag des Polizeikommandos und Beschluss des Sicherheits- und Justizdepartementes in das Polizeikorps eintreten.\*
+<sup>2</sup> Polizistinnen und Polizisten in Ausbildung werden bei Bestehen der eidgenössischen Berufsausbildung als Polizistin oder Polizist unbefristet angestellt. Bei Nichtbestehen können die Polizistinnen und Polizisten in Ausbildung in einem provisorischen Arbeitsverhältnis während längstens zwei Jahren weiterbeschäftigt werden. Bestehen sie in dieser Zeit die eidgenössische Berufsprüfung, können sie auf Antrag des Polizeikommandos und Beschluss des Sicherheits- und Justizdepartementes einen unbefristeten Arbeitsvertrag als Polizistin oder Polizist erhalten.\*
 
 <sup>3</sup> …\*
 
-<sup>3<sup>bis</sup></sup> Der Polizeibeamte wird in der Regel im Anschluss an die Polizeischule während mehreren Jahren bei der Regionalpolizei eingesetzt.\*
+<sup>3<sup>bis</sup></sup> …\*
 
 ###### Art. 14\* …
 
@@ -222,7 +224,7 @@ als Verordnung:[^2]
 
 ###### Art. 30\* Kilometerentschädigung
 
-<sup>1</sup> Nach Art. 124 der Personalverordnung vom 13. Dezember 2011[^5] werden folgende Fahrten mit dem privaten Motorfahrzeug entschädigt:
+<sup>1</sup> Nach Art. 124 der Personalverordnung vom 13. Dezember 2011[^6] werden folgende Fahrten mit dem privaten Motorfahrzeug entschädigt:
 
 - a) Fahrten zum Regionalstützpunkt, wenn der Dienst dort beginnt und sich der ordentliche Arbeitsplatz an einem anderen Ort befindet.
 - b) Dienstfahrten, die nicht mit einem Dienstfahrzeug ausgeführt werden können.
@@ -250,7 +252,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Inkonvenienzentschädigungen werden Mitarbeiterinnen und Mitarbeitern der Polizei unabhängig ihrer Referenzfunktion ausgerichtet.\*
 
-<sup>3</sup> Im Übrigen werden die Bestimmungen der Personalverordnung vom 13. Dezember 2011[^6] sachgemäss angewendet.
+<sup>3</sup> Im Übrigen werden die Bestimmungen der Personalverordnung vom 13. Dezember 2011[^7] sachgemäss angewendet.
 
 ###### Art. 37 b) besondere Bestimmungen
 
@@ -284,7 +286,7 @@ als Verordnung:[^2]
 
 ###### Art. 46\* …
 
-### (1.2.4.) d) Disziplinarrechtspflege[^7]
+### (1.2.4.) d) Disziplinarrechtspflege[^8]
 
 ###### Art. 47\* …
 
@@ -298,11 +300,11 @@ als Verordnung:[^2]
 
 ###### Art. 52\* …
 
-## (1.3.) 3. Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben[^8]
+## (1.3.) 3. Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben[^9]
 
 ###### Art. 52<sup>bis</sup>\* Ruhender Verkehr
 
-<sup>1</sup> Die Kantonspolizei wird in der Überwachung des ruhenden Verkehrs ausserordentlich beansprucht,[^9] wenn Sonderregelungen, wie Parkzonen oder andere bewirtschaftete Parkflächen, regelmässig überwacht werden müssen.
+<sup>1</sup> Die Kantonspolizei wird in der Überwachung des ruhenden Verkehrs ausserordentlich beansprucht,[^10] wenn Sonderregelungen, wie Parkzonen oder andere bewirtschaftete Parkflächen, regelmässig überwacht werden müssen.
 
 ###### Art. 53\*
 
@@ -341,7 +343,7 @@ als Verordnung:[^2]
 
 ###### Art. 58<sup>bis</sup>\*
 
-## (2.2.) 2. Transporte[^10]
+## (2.2.) 2. Transporte[^11]
 
 ###### Art. 59\* Begriff
 
@@ -363,7 +365,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Der Transportierte wird in der Regel gefesselt.
 
-###### Art. 64 Durchsuchung[^11]
+###### Art. 64 Durchsuchung[^12]
 
 <sup>1</sup> Der Transportierte kann bei Übernahme und Übergabe durchsucht werden.
 
@@ -377,14 +379,14 @@ als Verordnung:[^2]
 
 ###### Art. 65\* …
 
-###### Art. 66 [^12]
+###### Art. 66 [^13]
 
 ###### Art. 67 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die Vollzugsverordnung zum Gesetz über die Kantonspolizei vom 7. Februar 1956;[^13]
-- b) die Verordnung über die Vergütungen der Gemeinden für die Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben vom 20. Dezember 1954.[^14]
+- a) die Vollzugsverordnung zum Gesetz über die Kantonspolizei vom 7. Februar 1956;[^14]
+- b) die Verordnung über die Vergütungen der Gemeinden für die Beanspruchung der Kantonspolizei für gemeindepolizeiliche Aufgaben vom 20. Dezember 1954.[^15]
 
 ###### Art. 68\* …
 
@@ -439,25 +441,35 @@ nGS 15-70
 | Art. 11 | geändert | 40-24 | 22.02.2005 | *keine Angabe* |
 | Art. 11, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 11, Abs. 1 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 11, Abs. 1 | geändert | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 11, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 11, Abs. 2 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 11, Abs. 2 | geändert | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 11, Abs. 3 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 11, Abs. 3 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 11, Abs. 3 | geändert | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 11, Abs. 4 | eingefügt | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 11, Abs. 4 | aufgehoben | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 11, Abs. 4<sup>bis</sup> | eingefügt | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 12 | Artikeltitel geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 12 | Artikeltitel geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 12 | Artikeltitel geändert | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 12, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 12, Abs. 1 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 12, Abs. 1 | geändert | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 12, Abs. 2 | aufgehoben | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 12, Abs. 2<sup>bis</sup> | eingefügt | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 12, Abs. 2<sup>bis</sup> | aufgehoben | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 13 | geändert | 47-32 | 13.12.2011 | *keine Angabe* |
 | Art. 13, Abs. 1 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 13, Abs. 1 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 13, Abs. 1 | geändert | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 13, Abs. 2 | geändert | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 13, Abs. 2 | geändert | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 13, Abs. 2 | geändert | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 13, Abs. 3 | aufgehoben | 2018-068 | 09.10.2018 | 01.10.2019 |
 | Art. 13, Abs. 3<sup>bis</sup> | eingefügt | 2020-060 | 30.06.2020 | 01.10.2019 |
+| Art. 13, Abs. 3<sup>bis</sup> | aufgehoben | 2020-060x | 22.09.2020 | 01.10.2020 |
 | Art. 14 | geändert | 42-101 | 30.10.2007 | *keine Angabe* |
 | Art. 14 | aufgehoben | 2018-068 | 09.10.2018 | 01.01.2019 |
 | Art. 14, Abs. 2 | geändert | 2014-072 | 09.09.2014 | 01.10.2014 |
@@ -685,18 +697,29 @@ nGS 15-70
 | 30.06.2020 | 01.10.2019 | Art. 13, Abs. 1 | geändert | 2020-060 |
 | 30.06.2020 | 01.10.2019 | Art. 13, Abs. 2 | geändert | 2020-060 |
 | 30.06.2020 | 01.10.2019 | Art. 13, Abs. 3<sup>bis</sup> | eingefügt | 2020-060 |
+| 22.09.2020 | 01.10.2020 | Art. 11, Abs. 1 | geändert | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 11, Abs. 2 | geändert | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 11, Abs. 3 | geändert | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 11, Abs. 4<sup>bis</sup> | eingefügt | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 12 | Artikeltitel geändert | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 12, Abs. 1 | geändert | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 12, Abs. 2<sup>bis</sup> | aufgehoben | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 13, Abs. 1 | geändert | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 13, Abs. 2 | geändert | 2020-060x |
+| 22.09.2020 | 01.10.2020 | Art. 13, Abs. 3<sup>bis</sup> | aufgehoben | 2020-060x |
 
 [^1]: sGS 451.1.
 [^2]: Abgekürzt PV. nGS 15–70; nGS 24–12; nGS 29–23; nGS 34–33; nGS 40–45. In Vollzug ab 1. Januar 1981.
 [^3]: Art. 15 ff. PG, sGS 451.1.
 [^4]: PersG, sGS 143.1; PersV, sGS 143.11.
-[^5]: sGS 143.11.
+[^5]: Bei dieser Bestimmung handelt es sich um den bisherigen Abs. 4 gemäss XII. Nachtrag vom 9. Oktober 2020, nGS 2018-068, die aus technischen Gründen mit der Ausservollzugsetzung des XIII. Nachtrags vom 30. Juni 2020, nGS 2020-060, auf den 30. September 2020 nicht wieder angezeigt werden konnte.
 [^6]: sGS 143.11.
-[^7]: Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
-[^8]: Art. 27 PG, sGS 451.1; Überschrift bezieht sich auf Art. 52bis und 53.
-[^9]: Art 26 Abs. 2 PG, sGS 451.1.
-[^10]: Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR 354.1.
-[^11]: Art. 31 PG, sGS 451.1.
-[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^13]: nGS 12–40 (sGS 451.11).
-[^14]: bGS 2, 368 (sGS 415.15).
+[^7]: sGS 143.11.
+[^8]: Art. 17 Abs. 2 PG, sGS 451.1; Art. 3 DG, sGS 161.3.
+[^9]: Art. 27 PG, sGS 451.1; Überschrift bezieht sich auf Art. 52bis und 53.
+[^10]: Art 26 Abs. 2 PG, sGS 451.1.
+[^11]: Übereinkunft betreffend die Polizeitransporte vom 23. Juni 1909, SR 354.1.
+[^12]: Art. 31 PG, sGS 451.1.
+[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: nGS 12–40 (sGS 451.11).
+[^15]: bGS 2, 368 (sGS 415.15).
