@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/49915/it"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191200/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 170.410
 
 Ordinanza sul personale (OCPers)
-del 12 dicembre 2006 (stato 1 gennaio 2017)
+del 12 dicembre 2006 (stato 1 ottobre 2020)
 
 emanata dal Governo il 12 dicembre 2006
-visti l'art. 45 cpv. 1 della Costituzione cantonale1) e la legge sul rapporto di lavoro
+visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e la legge sul rapporto di lavoro
 dei collaboratori del Cantone dei Grigioni (Legge sul personale, LCPers) 2)
 
 1. Disposizioni generali
@@ -23,9 +23,9 @@ Art. 1
 Politica del personale
 1
 Quale datore di lavoro il Cantone cura una cultura aziendale innovativa, orientata
-al team e agli obiettivi. Ai collaboratori impegnati e disposti a fornire buone presta zioni vengono offerti compiti impegnativi e condizioni di lavoro interessanti.
+al team e agli obiettivi. Ai collaboratori impegnati e disposti a fornire buone prestazioni vengono offerti compiti impegnativi e condizioni di lavoro interessanti.
 2
-I collaboratori contribuiscono a loro volta ad adempiere in modo economico, tempestivo e con la qualità necessaria il mandato di prestazioni del Cantone.
+I collaboratori contribuiscono a loro volta ad adempiere in modo economico, tem pestivo e con la qualità necessaria il mandato di prestazioni del Cantone.
 3
 Le aspettative con riferimento alla prestazione, al comportamento e agli obiettivi
 che devono essere raggiunti vengono comunicate chiaramente.
@@ -34,12 +34,10 @@ Il Cantone affronta le sfide in continua evoluzione. È consapevole delle elevat
 5
 Alla promozione mirata viene attribuita grande importanza. Il principio delle pari
 opportunità è la linea guida per l'agire quotidiano.
-
-2. Costituzione e cessazione dei rapporti di lavoro
-Art. 2
-Messa a pubblico concorso dei posti
-1
-I posti vacanti vengono messi a pubblico concorso in base alle direttive del Gover no.
+6
+Il Cantone promuove la parità dei sessi. Esso offre condizioni favorevoli alla parità
+salariale e alla conciliabilità tra lavoro e vita privata, come orari di lavoro flessibili o
+la possibilità di lavoro a tempo parziale, di lavoro da casa e di lavoro mobile. *
 
 1)
 2)
@@ -52,8 +50,12 @@ CSC 170.400
 1
 
 170.410
+2. Costituzione e cessazione dei rapporti di lavoro
+Art. 2
+Messa a pubblico concorso dei posti
+1
+I posti vacanti vengono messi a pubblico concorso in base alle direttive del Gover no.
 2
-
 Dopo aver sentito l'Ufficio del personale (UP), l'autorità di assunzione può rinunciare ad una messa a pubblico concorso dei posti nei seguenti casi eccezionali:
 a)
 per promozioni interne o candidature interne idonee;
@@ -109,14 +111,13 @@ e)
 le prestazioni e il comportamento della persona licenziata;
 f)
 un'eventuale colpa concorrente della persona licenziata.
-
 2
 
 170.410
 Art. 6
 Indennità di uscita in caso di contratto di annullamento
 1
-Se viene concordato uno scioglimento immediato del rapporto di lavoro senza mo tivo per una disdetta immediata, ai sensi di una transazione può essere stabilita
+Se viene concordato uno scioglimento immediato del rapporto di lavoro senza motivo per una disdetta immediata, ai sensi di una transazione può essere stabilita
 un'indennità di uscita. Quest'ultima non può di regola superare l'ammontare dello stipendio dovuto fino alla cessazione del rapporto di lavoro, se fossero rispettati i termini di disdetta ordinari.
 Art. 7
 Raggiungimento del limite d'età
@@ -249,7 +250,7 @@ le sollecitazioni psichiche;
 h)
 gli influssi ambientali.
 2
-Dalla valutazione delle singole funzioni secondo i criteri di cui al capoverso 1 ri sulta un valore determinato su base analitica e sistematica che determina l'attribuzio ne oggettiva dei posti alle classi di funzione.
+Dalla valutazione delle singole funzioni secondo i criteri di cui al capoverso 1 ri sulta un valore determinato su base analitica e sistematica che determina l'attribuzione oggettiva dei posti alle classi di funzione.
 3
 Per l'attribuzione alle classi di funzione è competente l'autorità di assunzione
 d'intesa con l'Ufficio del personale.
@@ -435,18 +436,18 @@ Spese
 1. Principi
 1
 In linea di massima vengono rimborsate soltanto le spese effettivamente sostenute
-nell'adempimento di compiti di servizio come:
+e necessarie nell'adempimento di compiti di servizio come *
 a)
 vitto e alloggio durante il servizio esterno;
 b)
 vitto durante ore supplementari ordinate o riconosciute;
 c)
 durante corsi di formazione e di perfezionamento professionali autorizzati;
-d)
-per pasti comuni durante convegni e sedute;
 8
 
 170.410
+d)
+per pasti comuni durante convegni e sedute;
 e)
 per trasferte di servizio.
 2
@@ -483,7 +484,7 @@ Il giorno del rientro fa stato la durata dell'assenza dopo le 07.00.
 Art. 28
 4. Spese di viaggio per mezzi di trasporto pubblico
 1
-Per trasferte di servizio e a chi si presenta per un posto a concorso vengono rimbor sate le spese ferroviarie di prima classe e le spese effettive di altri mezzi di trasporto
+Per trasferte di servizio e a chi si presenta per un posto a concorso vengono rimborsate le spese ferroviarie di prima classe e le spese effettive di altri mezzi di trasporto
 pubblico.
 2
 Gli abbonamenti ferroviari devono essere acquistati a carico del Cantone, se ciò risulta economico.
@@ -549,18 +550,17 @@ Comunicazione e informatica per scopi di servizio
 Il Dipartimento decide sui necessari impianti telefonici in locali di servizio privati
 e abitazioni private dei collaboratori.
 2
-Il Cantone si assume le spese per impianti telefonici disposti o autorizzati, l'abbo namento e le tasse per telefonate di servizio.
+Il Cantone si assume le spese per impianti telefonici disposti o autorizzati, l'abbonamento e le tasse per telefonate di servizio.
 3
-Le telefonate di servizio fatte da un telefono privato o da impianti telefonici pubblici danno diritto soltanto al rimborso delle tasse.
+…*
+4
+…*
 
 10
 
 170.410
-4
-
-Il conteggio delle spese telefoniche deve recare almeno il nome e il luogo
-dell'interlocutore, la data, l'ora e la tassa della telefonata. Se con un apparecchio vengono effettuate solo telefonate di servizio, quale giustificativo sono sufficienti le fat ture telefoniche.
 5
+
 Il Governo fissa le indennità forfettarie per l'utilizzo di servizio di mezzi di telecomunicazione privati e designa l'autorità di rilascio dell'autorizzazione.
 Art. 34
 
@@ -587,6 +587,13 @@ L'indennità per locali di proprietà del collaboratore usati a scopo di servizi
 L'UP fissa l'indennità su proposta del servizio.
 4
 Queste disposizioni non valgono per insegnanti di scuole cantonali.
+Art. 35a *
+Lavoro da casa e lavoro mobile
+1
+In linea di principio le spese per l'infrastruttura o per il materiale di lavoro privati
+per il lavoro da casa e per il lavoro mobile non vengono rimborsate.
+2
+In casi eccezionali motivati, d'intesa con il Dipartimento e l'UP possono essere concordati rimborsi spese forfettari per l'infrastruttura o il materiale di lavoro privati.
 
 3.4. RETRIBUZIONE IN CASO DI INABILITÀ AL LAVORO,
 PREVIDENZA PROFESSIONALE
@@ -604,7 +611,6 @@ dello stipendio intero compresi tutti gli assegni e le indennità.
 2
 Dopo aver sentito l'UP il servizio può autorizzare servizi militari volontari se non
 vi si oppongono motivi aziendali.
-
 11
 
 170.410
@@ -618,7 +624,7 @@ b)
 nel secondo anno il 25 per cento.
 4
 La quota di rimborso di cui al capoverso 3 decorre dalla conclusione dell'ultimo
-servizio militare d'avanzamento e comprende lo stipendio base, le indennità di funzione e le indennità sociali speciali, la tredicesima mensilità e i contributi alle istitu zioni sociali, al netto dell'indennità per perdita di guadagno.
+servizio militare d'avanzamento e comprende lo stipendio base, le indennità di funzione e le indennità sociali speciali, la tredicesima mensilità e i contributi alle istituzioni sociali, al netto dell'indennità per perdita di guadagno.
 Art. 37
 Indennità per perdita di guadagno
 1
@@ -635,7 +641,7 @@ Art. 38
 Obbligo di comunicare le assenze per malattia, certificato medico
 1
 Le assenze per malattia devono essere comunicate immediatamente al servizio. Ciò
-vale anche per i casi di malattia durante le vacanze, se il collaboratore vuole recuperare i giorni di vacanza interessati secondo l'articolo 47.
+vale anche per i casi di malattia durante le vacanze, se il collaboratore vuole recupe rare i giorni di vacanza interessati secondo l'articolo 47.
 2
 Le assenze per malattia che superano i cinque giorni lavorativi devono essere comprovate con un certificato medico. Quest'ultimo deve contenere il grado e la presumibile durata dell'inabilità al lavoro. In casi motivati il servizio può pretendere l'esibizione di un certificato medico prima che siano trascorsi cinque giorni lavorativi.
 3
@@ -667,7 +673,7 @@ Congedo per convalescenza
 1
 Su raccomandazione del medico, dopo aver sentito l'UP il Dipartimento può concedere congedi pagati per convalescenza di regola fino a due settimane.
 2
-Per congedi per convalescenza prescritti dal medico fanno stato le stesse disposizioni valide per il versamento dello stipendio in caso di malattia.
+Per congedi per convalescenza prescritti dal medico fanno stato le stesse disposi zioni valide per il versamento dello stipendio in caso di malattia.
 Art. 41
 
 Versamento dello stipendio durante l'infortunio a collaboratori con
@@ -800,7 +806,7 @@ Ampliamento del piano di risparmio
 1
 Per i capi servizio, i loro supplenti, i segretari di concetto e le persone il cui stipen dio assicurato secondo le disposizioni dell'articolo 5 della legge sulla Cassa pensioni
 supera i 124 609 franchi, il Cantone versa un contributo di risparmio supplementare
-pari al quattro per cento dello stipendio assicurato. Il 1° gennaio di ogni anno lo sti pendio assicurato viene aumentato della compensazione del rincaro decisa dal Governo e di eventuali miglioramenti dello stipendio reale.
+pari al quattro per cento dello stipendio assicurato. Il 1° gennaio di ogni anno lo sti pendio assicurato viene aumentato della compensazione del rincaro decisa dal Go verno e di eventuali miglioramenti dello stipendio reale.
 Art. 44b *
 Capitale in caso di decesso
 1
@@ -1265,7 +1271,7 @@ delle vacanze. *
 Il diritto deve essere fatto valere con un certificato medico attestante l'inabilità al
 lavoro dal primo giorno.
 3
-Se le vacanze vengono prese durante un'inabilità al lavoro parziale dovuta a malat tia, gravidanza o infortunio, esse sono considerate prese per intero. Fanno eccezione
+Se le vacanze vengono prese durante un'inabilità al lavoro parziale dovuta a malattia, gravidanza o infortunio, esse sono considerate prese per intero. Fanno eccezione
 i casi in cui vengono presi singoli giorni di vacanza. *
 4
 Queste disposizioni non valgono per insegnanti di scuole cantonali.
@@ -1325,13 +1331,13 @@ prestati presso il Cantone. Il periodo di formazione, come l'apprendistato profe
 2
 Il congedo può essere ripartito al massimo su cinque anni.
 3
-Agli insegnanti il congedo pagato può essere concesso anche sotto forma di riduzione del numero di ore obbligatorie.
+Agli insegnanti il congedo pagato può essere concesso anche sotto forma di ridu zione del numero di ore obbligatorie.
 Art. 52
 Conversione in indennità del congedo per anzianità di servizio
 1
 Per il calcolo dell'indennità ai sensi dell'articolo 42 capoverso 2 LCPers1) è di regola determinante lo stipendio del mese in cui viene effettuato il versamento.
 2
-L'indennità per i collaboratori con volume d'impiego variabile si basa di regola sullo stipendio mensile medio percepito nei due anni precedenti il mese in cui viene effettuato il versamento.
+L'indennità per i collaboratori con volume d'impiego variabile si basa di regola sul lo stipendio mensile medio percepito nei due anni precedenti il mese in cui viene effettuato il versamento.
 
 1)
 
@@ -1439,21 +1445,19 @@ per la durata del reclutamento e delle ispezioni militari;
 i)
 tre giorni al massimo per caso di malattia di propri figli o di persone bisogno se di cure, se l'aiuto non può essere prestato da un'altra persona;
 j) * complessivamente una mezza giornata per la ricerca di un posto dopo la disdetta del rapporto di lavoro;
-k) * il tempo necessario all'allattamento o al tiraggio del latte per i propri figli nel
-primo anno di vita, al massimo tuttavia il tempo concesso dall'articolo 60 capoverso 2 dell'ordinanza federale 1 concernente la legge sul lavoro 3).
+
 1)
 2)
-3)
 
 CSC 170.400
 CSC 170.400
-RS 822.111
 
 19
 
 170.410
+k) * il tempo necessario all'allattamento o al tiraggio del latte per i propri figli nel
+primo anno di vita, al massimo tuttavia il tempo concesso dall'articolo 60 capoverso 2 dell'ordinanza federale 1 concernente la legge sul lavoro 3).
 3
-
 Le disposizioni dei capoversi 1 e 2 fanno per analogia stato anche per i collaboratori in unione domestica registrata e per i collaboratori in convivenza di fatto.
 4
 …*
@@ -1473,7 +1477,7 @@ molestie sessuali, mobbing e discriminazione.
 Durante le prime otto settimane dopo il parto vige un divieto assoluto di occupa zione. Durante le seconde otto settimane dopo il parto alla collaboratrice possono essere affidati, con il suo consenso, lavori che richiedono un onere temporale, fisico o
 di altro tipo di scarsa entità, se esiste un bisogno urgente. Il relativo stipendio pro
 rata temporis non può superare l'importo indicato nell'articolo 34d capoverso 1
-dell'ordinanza sull'assicurazione per la vecchiaia e per i superstiti 1). La collaboratrice
+dell'ordinanza sull'assicurazione per la vecchiaia e per i superstiti 2). La collaboratrice
 può revocare in ogni momento il proprio consenso. *
 2
 Con la gestione della riabilitazione si mira al mantenimento della capacità lavorativa, nonché alla rapida e definitiva reintegrazione delle persone malate o infortunate.
@@ -1482,25 +1486,28 @@ Su incarico dell'autorità competente l'UP può disporre misure volte alla salva
 Art. 57a *
 Assunzione delle spese per l'assistenza giudiziaria
 1
-Il Dipartimento decide sull'assunzione delle spese per un'assistenza giudiziaria secondo l'articolo 47 LCPers2).
+Il Dipartimento decide sull'assunzione delle spese per un'assistenza giudiziaria secondo l'articolo 47 LCPers3).
 
 4. Obblighi dei collaboratori
 Art. 58
 Obblighi generali di servizio
 1
 I collaboratori adempiono personalmente, in modo mirato, coscienzioso e con iniziativa propria ai compiti loro assegnati.
-2
-Per adempiere ai compiti di servizio deve essere utilizzato il tempo di lavoro prescritto.
 
-1)
+3)
 2)
+3)
 
 20
 
+RS 822.111
 RS 831.101
 CSC 170.400
 
 170.410
+2
+
+Per adempiere ai compiti di servizio deve essere utilizzato il tempo di lavoro prescritto.
 Art. 59
 Utilizzo privato di attrezzature di servizio
 1
@@ -1517,10 +1524,10 @@ L'obbligo di segretezza non vale per gli atti o affari alla cui segretezza non v
 interessi pubblici o interessi tutelabili di terzi.
 2
 L'edizione di atti in procedure giudiziarie e amministrative si conforma alle disposizioni procedurali in materia della Confederazione e del Cantone. In procedure di
-diritto civile e amministrativo decide il Dipartimento e in caso di controversie il Go verno.
+diritto civile e amministrativo decide il Dipartimento e in caso di controversie il Governo.
 3
 La partecipazione quale parte, testimone o esperto in una procedura giudiziaria
-deve essere autorizzata dal Dipartimento, se è necessario uno scioglimento dal segreto d'ufficio. L'obbligo di autorizzazione sussiste anche dopo la cessazione del
+deve essere autorizzata dal Dipartimento, se è necessario uno scioglimento dal se greto d'ufficio. L'obbligo di autorizzazione sussiste anche dopo la cessazione del
 rapporto di lavoro.
 
 5. Ulteriori disposizioni
@@ -1551,7 +1558,12 @@ h)
 controversie, misure, procedimenti e decisioni in materia di diritto del personale e di vigilanza;
 i)
 partenze e trasferimenti.
+
+21
+
+170.410
 3
+
 Nei dossier del personale in forma cartacea vengono inoltre depositati i seguenti
 documenti originali:
 a)
@@ -1560,9 +1572,6 @@ b)
 accordi relativi al perfezionamento personale;
 c)
 contratti di mutuo;
-21
-
-170.410
 d)
 dimissioni di collaboratori;
 e)
@@ -1608,15 +1617,14 @@ personale e i dossier elettronici del personale da esso tenuti a giorno nonché 
 di accesso e di trattamento dei dati personali in essi contenuti vengano predisposti e
 gestiti a norma delle prescrizioni del diritto in materia di protezione dei dati, in parti colare della legge cantonale sulla protezione dei dati e dell'ordinanza sull'impiego
 dell'informatica nell'Amministrazione cantonale dei Grigioni.
-3
-Le autorità coinvolte sono responsabili insieme affinché le esigenze fondate sul diritto in materia di protezione dei dati vengano soddisfatte entro termini adeguati
-dopo che sono state fatte valere.
-
 22
 
 170.410
-4
+3
 
+Le autorità coinvolte sono responsabili insieme affinché le esigenze fondate sul diritto in materia di protezione dei dati vengano soddisfatte entro termini adeguati
+dopo che sono state fatte valere.
+4
 Chi elabora dati di collaboratori e candidati, deve osservare le prescrizioni generali
 del diritto in materia di protezione dei dati, in particolare della legge cantonale sulla
 protezione dei dati e dell'ordinanza sull'impiego dell'informatica nell'Amministrazione cantonale dei Grigioni.
@@ -1661,17 +1669,18 @@ attività che richiedono un congedo per poter essere svolte, segnatamente per
 collaboratori con un volume d'impiego a tempo pieno;
 e)
 attività nel quadro delle quali non sono esclusi conflitti con interessi importanti del Cantone.
+
+23
+
+170.410
 2
+
 In vista di una candidatura o di una nomina, è possibile chiedere al Dipartimento
 una decisione provvisoria relativa all'obbligo di autorizzazione e il rilascio dell'autorizzazione.
 3
 Se vengono ricoperte diverse cariche pubbliche accessorie o svolte diverse attività
 accessorie le quali singolarmente non sono soggette all'obbligo di autorizzazione oppure se sussistono dubbi su tale obbligo, l'UP deve esaminare tali cariche o attività.
-23
-
-170.410
 4
-
 Se esiste un obbligo di autorizzazione, d'intesa con il collaboratore il servizio trasmette al Dipartimento le notifiche del collaboratore secondo l'articolo 61 quale domanda di rilascio dell'autorizzazione. Il collaboratore e il servizio possono presentare richieste motivate.
 5
 Un'autorizzazione può essere limitata nel tempo o vincolata a degli oneri.
@@ -1709,24 +1718,20 @@ dei collaboratori e degli apprendisti.
 2
 I collaboratori si impegnano personalmente a perfezionarsi a livello professionale.
 Essi possono essere obbligati al perfezionamento professionale.
+
+24
+
+170.410
 3
+
 Per ogni giorno di congedo pagato secondo l'articolo 42 capoverso 1 LCPers1), che
 viene impiegato per la formazione e il perfezionamento professionale che sono
-nell'interesse del Cantone, viene accordato un giorno di formazione o perfeziona mento supplementare pagato, nella misura in cui ciò è possibile dal punto di vista
+nell'interesse del Cantone, viene accordato un giorno di formazione o perfezionamento supplementare pagato, nella misura in cui ciò è possibile dal punto di vista
 aziendale. Questi giorni di formazione o perfezionamento messi a disposizione dal
 Cantone in via aggiuntiva non possono superare i 30 giorni durante l'intero periodo
 di impiego presso il Cantone. Queste disposizioni non valgono per insegnanti di
 scuole cantonali.
-
-1)
-
-24
-
-CSC 170.400
-
-170.410
 4
-
 L'UP allestisce ogni anno un programma di corsi interni di formazione e perfezionamento professionale ed emana le necessarie direttive.
 Art. 63
 2. Decisione
@@ -1755,9 +1760,6 @@ c)
 Grado d'interesse 3: formazione e perfezionamento professionale prevalentemente o esclusivamente nell'interesse del collaboratore.
 4
 L'assunzione delle spese viene di regola calcolata secondo lo schema seguente:
-
-5
-
 Grado d'interesse
 
 Costi del corso e spese
@@ -1777,6 +1779,23 @@ fino al 50 per cento
 
 100 per cento
 
+1)
+
+CSC 170.400
+
+25
+
+170.410
+
+5
+
+Grado d'interesse
+
+Costi del corso e spese
+generali
+
+Spese salariali
+
 3
 
 -
@@ -1785,9 +1804,6 @@ fino al 50 per cento
 
 D'intesa con l'UP il servizio decide sull'ammontare della partecipazione alle spese.
 
-25
-
-170.410
 Art. 65
 4. Obbligo di rimborso
 1
@@ -1798,7 +1814,7 @@ L'obbligo di rimborso insorge se il collaboratore lascia il servizio entro due a
 dalla conclusione della formazione o del perfezionamento professionale. Per ogni
 mese intero di lavoro durante questo periodo di due anni, l'importo soggetto al rimborso si riduce di 1/24.
 3
-Il periodo di due anni ai sensi del capoverso 2 può essere prolungato in casi di for mazione o perfezionamento professionale che hanno provocato costi elevati oppure
+Il periodo di due anni ai sensi del capoverso 2 può essere prolungato in casi di formazione o perfezionamento professionale che hanno provocato costi elevati oppure
 ridotto in casi eccezionali.
 4
 Il Cantone può richiedere il rimborso di spese già pagate e non ancora risultate, se
@@ -1821,14 +1837,15 @@ Valutazione del collaboratore
 Le prestazioni, le qualità professionali, l'impegno e il comportamento del collaboratore devono essere valutati annualmente. In questo contesto devono essere eseguite
 analisi della situazione e fissati gli obiettivi futuri. In caso di superiori deve inoltre
 essere valutata la qualità dirigenziale.
+
+26
+
+170.410
 Art. 68
 Proposte relative all'esercizio
 1
 Le proposte dei collaboratori relative a miglioramenti dell'economicità, dell'organizzazione, della sicurezza o della collaborazione possono essere ricompensate.
 
-26
-
-170.410
 6. Disposizioni finali
 Art. 69
 Disposizioni transitorie
@@ -1973,11 +1990,11 @@ Art. 44 cpv. 1
 Art. 44 cpv. 1, tabella,
 "18–19"
 Art. 44 cpv. 1, tabella,
-"Contributo totale per
-cento"
-Art. 44 cpv. 1, tabella,
 "18–19" / "Contributo
 totale per cento"
+Art. 44 cpv. 1, tabella,
+"Contributo totale per
+cento"
 Art. 44 cpv. 1, tabella,
 "Collaboratore per cento"
 Art. 44 cpv. 1, tabella,
@@ -2039,11 +2056,11 @@ Rimando AGS
 2014-027
 2014-027
 
-rinominato
+modifica
 
 2014-027
 
-modifica
+rinominato
 
 2014-027
 
@@ -2430,6 +2447,11 @@ Decisione
 20.12.2016
 20.12.2016
 20.12.2016
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 
 30
 
@@ -2445,6 +2467,11 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Elemento
 Art. 61 cpv. 2, b)
@@ -2458,6 +2485,11 @@ Art. 61 cpv. 3
 Art. 61 cpv. 4
 Art. 61a
 Art. 61b
+Art. 1 cpv. 6
+Art. 25 cpv. 1
+Art. 33 cpv. 3
+Art. 33 cpv. 4
+Art. 35a
 
 Cambiamento
 abrogazione
@@ -2470,6 +2502,11 @@ abrogazione
 abrogazione
 abrogazione
 introduzione
+introduzione
+introduzione
+modifica
+abrogazione
+abrogazione
 introduzione
 
 Rimando AGS
@@ -2484,12 +2521,18 @@ Rimando AGS
 2016-032
 2016-032
 2016-032
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 
 170.410
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 6
 Art. 7 cpv. 3
 Art. 7 cpv. 4
 Art. 7 cpv. 5
@@ -2498,6 +2541,10 @@ Art. 12
 Art. 13 cpv. 6
 Art. 16 cpv. 2
 Art. 18 cpv. 2
+Art. 25 cpv. 1
+Art. 33 cpv. 3
+Art. 33 cpv. 4
+Art. 35a
 Art. 42 cpv. 1
 Art. 43
 Art. 43 cpv. 1
@@ -2546,15 +2593,10 @@ Art. 44 cpv. 1, tabella,
 Art. 44 cpv. 1, tabella,
 "30–34" / "Contributo
 totale per cento"
-Art. 44 cpv. 1, tabella,
-"30–34" / "Collaboratore
-per cento"
-Art. 44 cpv. 1, tabella,
-"30–34" / "Cantone per
-cento"
 
 Decisione
 12.12.2006
+22.09.2020
 28.10.2008
 28.10.2008
 28.10.2008
@@ -2563,6 +2605,10 @@ Decisione
 22.06.2010
 12.12.2006
 28.10.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 12.12.2006
 20.12.2016
 20.12.2016
@@ -2576,6 +2622,7 @@ Decisione
 
 Entrata in vigore
 01.01.2007
+01.10.2020
 01.01.2009
 01.01.2009
 01.01.2009
@@ -2584,6 +2631,10 @@ Entrata in vigore
 01.07.2010
 01.01.2008
 01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.01.2008
 01.01.2017
 01.01.2017
@@ -2597,6 +2648,7 @@ Entrata in vigore
 
 Cambiamento
 prima versione
+introduzione
 modifica
 introduzione
 introduzione
@@ -2605,6 +2657,10 @@ modifica titolo
 introduzione
 modifica
 modifica
+modifica
+abrogazione
+abrogazione
+introduzione
 modifica
 modifica titolo
 modifica
@@ -2617,6 +2673,11 @@ modifica
 rinominato
 
 Rimando AGS
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 2016-032
 2016-032
 2016-032
@@ -2728,22 +2789,6 @@ modifica
 01.01.2015
 
 rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
 
 2014-027
 
@@ -2759,6 +2804,12 @@ modifica
 
 170.410
 Elemento
+Art. 44 cpv. 1, tabella,
+"30–34" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Cantone per
+cento"
 Art. 44 cpv. 1, tabella,
 "35–39"
 Art. 44 cpv. 1, tabella,
@@ -2822,12 +2873,6 @@ Art. 57a
 Art. 60a
 Art. 60b
 Art. 60c
-Art. 61
-Art. 61 cpv. 1
-Art. 61 cpv. 2
-Art. 61 cpv. 2, a)
-Art. 61 cpv. 2, b)
-Art. 61 cpv. 2, c)
 
 32
 
@@ -2838,9 +2883,25 @@ Entrata in vigore
 01.01.2015
 
 Cambiamento
-rinominato
+modifica
 
 Rimando AGS
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
 2014-027
 
 11.11.2014
@@ -2988,12 +3049,6 @@ introduzione
 20.12.2016
 20.12.2016
 20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
 
 01.01.2011
 01.09.2009
@@ -3009,12 +3064,6 @@ introduzione
 01.01.2015
 01.01.2017
 01.01.2009
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -3036,12 +3085,6 @@ introduzione
 introduzione
 introduzione
 introduzione
-modifica titolo
-modifica
-modifica
-abrogazione
-abrogazione
-abrogazione
 
 2016-032
 2016-032
@@ -3053,12 +3096,6 @@ abrogazione
 2014-027
 2014-027
 2014-027
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
 2016-032
 2016-032
 2016-032
@@ -3066,6 +3103,12 @@ abrogazione
 
 170.410
 Elemento
+Art. 61
+Art. 61 cpv. 1
+Art. 61 cpv. 2
+Art. 61 cpv. 2, a)
+Art. 61 cpv. 2, b)
+Art. 61 cpv. 2, c)
 Art. 61 cpv. 2, d)
 Art. 61 cpv. 2, e)
 Art. 61 cpv. 2, f)
@@ -3086,6 +3129,12 @@ Decisione
 20.12.2016
 20.12.2016
 20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 
 Entrata in vigore
 01.01.2017
@@ -3097,8 +3146,20 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 
 Cambiamento
+modifica titolo
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
 abrogazione
 abrogazione
 abrogazione
@@ -3110,6 +3171,12 @@ introduzione
 introduzione
 
 Rimando AGS
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 2016-032
 2016-032
 2016-032
