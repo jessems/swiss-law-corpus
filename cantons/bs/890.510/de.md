@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.510"
 title: "Verordnung zum Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/187311/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/223154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3028"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Mietzinsbeitragsverordnung
 Verordnung zum Gesetz über die Ausrichtung von Mietzinsbeiträgen an
 Familien mit Kindern
 (Mietbeitragsverordnung, MIVO)
-Vom 25. November 2008 (Stand 1. Januar 2013)
+Vom 25. November 2008 (Stand 1. Oktober 2020)
 Der Regierungsrat,
 gestützt auf das Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern
 (Mietbeitragsgesetz, MBG) vom 21. November 1990 1) sowie das Gesetz über die Harmonisierung und
@@ -30,6 +30,17 @@ Familien mit Kindern
 
 Familien mit Kindern im Sinne des Mietbeitragsgesetzes umfassen mindestens einen Elternteil mit
 einem Kind.
+2
+Mindestens ein Kind muss sich überwiegend in der elterlichen Wohnung aufhalten. 3)
+3
+Ein Kind kann nur einer Haushaltseinheit gemäss § 5 SoHaG zugeordnet werden. 4)
+4
+Bei gemeinsamer Sorge mit alternierender Obhut gemäss Art. 298 Abs. 2 ter und Art. 298b Abs. 3ter des
+Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 teilen die Eltern dem Amt für
+Sozialbeiträge gemeinsam mit, welcher Haushaltseinheit gemäss § 5 SoHaG das Kind zugeordnet wer den soll. 5)
+5
+Bei einer Fremdplatzierung des einzigen Kindes oder aller Kinder besteht während zwölf Monaten ab
+Datum der erstmaligen Platzierung ein Anspruch auf den Mietzinsbeitrag, falls die übrigen Voraussetzungen erfüllt sind. 6)
 1
 
 § 2
@@ -54,27 +65,21 @@ Wohnungsbelegung
 
 In Wohnungen mit mehr als zwei Zimmern besteht ein Anspruch auf Mietzinsbeiträge, wenn die Zahl
 der Zimmer die Zahl der Mitglieder der Haushaltseinheit gemäss § 5 SoHaG nicht übersteigt.
-2
-Besteht die Haushaltseinheit gemäss § 5 SoHaG aus einem Elternteil mit einem Kind oder mehreren
-Kindern, wird der Mietzinsbeitrag auch gewährt, wenn die Zahl der Zimmer die Zahl der Mitglieder
-der Haushaltseinheit um ein Zimmer übersteigt.
-3
-Besteht bei einer Wohnung, für die Mietzinsbeiträge ausgerichtet werden, ein erhebliches Missverhältnis zwischen Quadratmeterzahl und Anzahl Zimmer, kann das Amt für Sozialbeiträge der Beitragsberechnung eine von der effektiven Zimmerzahl abweichende Anzahl Zimmer zugrunde legen.
-Das Amt für Sozialbeiträge regelt die Einzelheiten mittels Weisung.
-1
-
-§ 5
-
-Veränderung der Wohnungsbelegung während der Beitragsdauer
-
-Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der Mitglieder der Haushaltsein heit um ein Zimmer, besteht noch während einem halben Jahr Anspruch auf den Mietzinsbeitrag, sofern die aktuellen Einkommensverhältnisse weiterhin zu einem solchen berechtigen.
 1
 
 1)
 2)
+3)
+4)
+5)
+6)
 
 SG 890.500.
 SG 890.700.
+Eingefügt am 1. September 2020, in Kraft seit 1. Oktober 2020 (KB 05.09.2020)
+Eingefügt am 1. September 2020, in Kraft seit 1. Oktober 2020 (KB 05.09.2020)
+Eingefügt am 1. September 2020, in Kraft seit 1. Oktober 2020 (KB 05.09.2020)
+Eingefügt am 1. September 2020, in Kraft seit 1. Oktober 2020 (KB 05.09.2020)
 
 1
 
@@ -82,8 +87,22 @@ Mietzinsbeitragsverordnung
 
 890.510
 
-Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der Mitglieder der Haushaltsein heit um mehr als ein Zimmer, entfällt der Anspruch auf Mietzinsbeiträge auf den nächsten Wohnungskündigungstermin.
+Besteht die Haushaltseinheit gemäss § 5 SoHaG aus einem Elternteil mit einem Kind oder mehreren
+Kindern, wird der Mietzinsbeitrag auch gewährt, wenn die Zahl der Zimmer die Zahl der Mitglieder
+der Haushaltseinheit um ein Zimmer übersteigt.
+3
+Besteht bei einer Wohnung, für die Mietzinsbeiträge ausgerichtet werden, ein erhebliches Missverhältnis zwischen Quadratmeterzahl und Anzahl Zimmer, kann das Amt für Sozialbeiträge der Beitragsberechnung eine von der effektiven Zimmerzahl abweichende Anzahl Zimmer zugrunde legen.
+Das Amt für Sozialbeiträge regelt die Einzelheiten mittels Weisung.
 2
+
+§ 5
+
+Veränderung der Wohnungsbelegung während der Beitragsdauer
+
+Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der Mitglieder der Haushaltsein heit um ein Zimmer, besteht noch während einem halben Jahr Anspruch auf den Mietzinsbeitrag, sofern die aktuellen Einkommensverhältnisse weiterhin zu einem solchen berechtigen.
+2
+Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der Mitglieder der Haushaltsein heit um mehr als ein Zimmer, entfällt der Anspruch auf Mietzinsbeiträge auf den nächsten Wohnungskündigungstermin.
+1
 
 III. Anspruchsermittlung
 § 6
@@ -105,7 +124,7 @@ kann der Mietzinsbeitragstabelle im Anhang dieser Verordnung entnommen werden.
 Zwischenwerte werden linear interpoliert (ermittelt) und gerundet.
 1
 
-§ 8 3)
+§ 8 7)
 1
 
 Maximaler jährlicher Mietzinsbeitrag
@@ -127,6 +146,16 @@ höchstens in der Höhe der Differenz zwischen den massgeblichen Mietzinsgrenzen
 Abs. 1 lit. b ELG und dem massgeblichen Mietzins gemäss § 11 dieser Verordnung ausgerichtet.
 1
 
+7)
+
+§ 8 in der Fassung des RRB vom 17. 4. 2012 (wirksam seit 1. 1. 2013).
+
+2
+
+890.510
+
+Mietzinsbeitragsverordnung
+
 § 10
 
 Änderungen in den massgeblichen Verhältnissen
@@ -135,10 +164,12 @@ Zusätzlich zu den in § 38 Abs. 1 SoHaV genannten meldepflichtigen Veränderung
 Anspruch auf Mietzinsbeiträge massgeblichen Verhältnissen sind von den anspruchsberechtigten Personen im Rahmen dieser Verordnung folgende weiteren Veränderungen zu melden:
 a)
 Mietzinsänderungen,
-b) Wohnungskündigungen,
+b)
+Wohnungskündigungen,
 c)
 Wohnungswechsel,
-d) Wegzug,
+d)
+Wegzug,
 e)
 Unterstützung durch die öffentliche Sozialhilfe.
 1
@@ -155,16 +186,6 @@ Der für die Berechnung der Mietzinsbeiträge massgebende Mietzins ergibt sich a
 dieser Verordnung.
 1
 
-3)
-
-§ 8 in der Fassung des RRB vom 17. 4. 2012 (wirksam seit 1. 1. 2013).
-
-2
-
-890.510
-
-Mietzinsbeitragsverordnung
-
 § 12
 
 Mietzins
@@ -175,10 +196,12 @@ Wohnungsgrösse abhängigen Pauschale für die Nebenkosten.
 Für die Nebenkosten werden folgende Pauschalen berücksichtigt:
 a)
 Wohnungen mit einem Zimmer: CHF 1'080 pro Jahr bzw. CHF 90 pro Monat
-b) Wohnungen mit zwei Zimmern: CHF 1'440 pro Jahr bzw. CHF 120 pro Monat
+b)
+Wohnungen mit zwei Zimmern: CHF 1'440 pro Jahr bzw. CHF 120 pro Monat
 c)
 Wohnungen mit drei Zimmern: CHF 1'800 pro Jahr bzw. CHF 150 pro Monat
-d) Wohnungen mit vier Zimmern: CHF 2'160 pro Jahr bzw. CHF 180 pro Monat
+d)
+Wohnungen mit vier Zimmern: CHF 2'160 pro Jahr bzw. CHF 180 pro Monat
 e)
 Wohnungen mit fünf und mehr Zimmern: CHF 2'520 pro Jahr bzw. CHF 210 pro Monat.
 1
@@ -200,7 +223,7 @@ besteht kein Anspruch auf Mietzinsbeiträge.
 Liegt der vertraglich festgelegte Jahresmietzins gemäss § 12 dieser Verordnung (inkl. Nebenkostenpauschale) oberhalb dem je Wohnungseinheit festgelegten jährlichen Höchstmietzins gemäss Abs. 3,
 gilt letzterer als massgebender Mietzins gemäss § 11 dieser Verordnung.
 3
-Es gelten folgende Mindestmietzins- bzw. Höchstmietzinsgrenzen: 4)
+Es gelten folgende Mindestmietzins- bzw. Höchstmietzinsgrenzen: 8)
 1
 
 Anzahl Zimmer pro Wohnung
@@ -233,6 +256,21 @@ Höchstmietzins pro Jahr in CHF
 
 22'800
 
+8)
+
+§ 13 Abs. 3 in der Fassung des RRB vom 17. 4. 2012 (wirksam seit 1. 1. 2013).
+
+3
+
+890.510
+
+Mietzinsbeitragsverordnung
+Anzahl Zimmer pro Wohnung
+
+Mindestmietzins pro Jahr in CHF
+
+Höchstmietzins pro Jahr in CHF
+
 5 und mehr
 
 9'600
@@ -255,17 +293,7 @@ Fehlende Unterlagen werden nachgefordert und sind innerhalb von zwei Monaten ab 
 Nachforderungsschreibens einzureichen. Bleibt diese Frist ungenutzt, ist ein neuer Antrag zu stellen.
 1
 
-4)
-
-§ 13 Abs. 3 in der Fassung des RRB vom 17. 4. 2012 (wirksam seit 1. 1. 2013).
-
-3
-
-Mietzinsbeitragsverordnung
-
 § 15
-
-890.510
 
 Anspruchsbeginn
 
