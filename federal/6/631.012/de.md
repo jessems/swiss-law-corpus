@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200901-de-pdf-a.pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. September 2020)
+vom 4. April 2007 (Stand am 1. Oktober 2020)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -766,10 +766,9 @@ Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereini
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 2016
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016 (AS
 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017 (AS 2017
-6665), der OZD vom 4. Dez. 2018 (AS 2018 4947), vom 19. Nov. 2019 (AS 2019 3745),
-Ziff. I der V des EFD vom 9. Aug. 2019 (AS 2019 2569), Ziff. I der V der OZD vom
-19. Mai 2020 (AS 2020 1763), vom 30. Juli 2020 (AS 2020 3449) und vom
-19. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3591).
+6665), der OZD vom 4. Dez. 2018 (AS 2018 4947), des EFD vom 9. Aug. 2019 (AS 2019
+2569), der OZD vom 19. Aug. 2020 (AS 2020 3591) und vom 22. Sept. 2020, in Kraft
+seit 1. Okt. 2020 (AS 2020 3867).
 
 631.012
 
@@ -1139,9 +1138,9 @@ frei
 1.85
 —.10
 —.50
-3.50
+4.––
 —.60
-1.50
+2.––
 
 13
 
@@ -1186,23 +1185,27 @@ zu technischen Zwecken
 
 1008.
 1008.
-1008.
-1008.
 
 29 29
 30 20
 40 29
-50 29
-60 39
 
 Kanariensaat
 Fonio (Digitaria spp.)
 Quinoa (Chenopodium quinoa)
-Triticale
-Anderes Getreide
 
 1008.
+50 29
+
+Triticale
+
+1008.
+60 39
+1008.
+
+Anderes Getreide
 90 27
+
 1102.
 1102.
 1102.
@@ -1238,11 +1241,11 @@ Fr. je 100 kg
 brutto
 
 frei
-1.50
+2.––
+6.50
+6.50
 6.––
-6.––
-5.50
-6.––
+6.50
 20.—
 20.—
 20.—
@@ -1354,10 +1357,6 @@ geschält oder gerollt
 Anders bearbeitete Körner von Hirse zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
-Anders bearbeitete Körner von Hirse zur menschlichen Ernährung ohne Futtermittelanfall
-Anders bearbeitete Körner von Gerste zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
 
 40.—
 
@@ -1376,6 +1375,7 @@ Futtermittelanfall
 1104.
 1104.
 1104.
+
 1104.
 
 20 19
@@ -1391,6 +1391,7 @@ Futtermittelanfall
 29 13
 29 18
 29 22
+
 29 22
 
 1104.
@@ -1406,6 +1407,13 @@ Maisgrütze, d.h. grob gebrochene
 und geschält
 Maiskörner geschrotet
 
+Anders bearbeitete Körner von Hirse
+
+zur menschlichen Ernährung ohne Futtermittelanfall
+Anders bearbeitete Körner von Gerste zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+
 Zollansatz
 Fr. je 100 kg
 brutto
@@ -1414,14 +1422,15 @@ brutto
 10.—
 10.—
 10.—
-11.40
+12.––
 —.60
 
 10.—
 —.20
 
 40.—
-—.35
+––.85
+
 10.—
 12.60
 
