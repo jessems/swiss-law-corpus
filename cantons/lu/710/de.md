@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "710"
 title: "Natur- und Landschaftsschutzverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/710/versions/3456/show_as_json"
+version: "2020-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/710/versions/3633/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11534"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Natur- und Landschaftsschutzverordnung \*
 
 (NLV)
 
-vom 04.06.1991 (Stand 01.01.2020)
+vom 04.06.1991 (Stand 01.10.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -52,9 +52,9 @@ beschliesst:
 
 <sup>3</sup> Massgeblich sind die Kosten im Zeitpunkt der Erteilung der Ausnahmebewilligung.
 
-# 3 Beiträge
+# 3 Pflege und Beiträge \*
 
-## 3.1 Pflegebeiträge und Abgeltungen \*
+## 3.1 … \*
 
 ###### § 3 Ausrichtung der Beiträge
 
@@ -74,9 +74,9 @@ beschliesst:
 
 ###### § 7 \* Meldung und Auszahlung
 
-<sup>1</sup> Die beitragsberechtigten Vertragspartner haben der Dienststelle Landwirtschaft und Wald die Erfüllung der vertraglichen Bestimmungen zu melden. \*
+<sup>1</sup> Die beitragsberechtigten Vertragspartner bestätigen der Dienststelle Landwirtschaft und Wald im Rahmen der Strukturdatenerhebung die Einhaltung der vertraglichen Bestimmungen. \*
 
-<sup>2</sup> Wiederkehrende Pflegebeiträge und Abgeltungen werden am Jahresende ausbezahlt.
+<sup>2</sup> Wiederkehrende Pflegebeiträge und Abgeltungen werden jährlich ausbezahlt. \*
 
 ###### § 8 Bewirtschafter
 
@@ -88,25 +88,38 @@ beschliesst:
 
 ###### § 10 Begriff der Pflege
 
-<sup>1</sup> Als Pflege gilt die Bewirtschaftung einer schutzwürdigen Fläche, wenn der Aufwand den Ertrag erheblich übersteigt.
+<sup>1</sup> Als Pflege gilt die Bewirtschaftung von Naturschutzflächen, wenn der Aufwand den Ertrag erheblich übersteigt. \*
 
-###### § 11 \* Pflegebeiträge für geschützte oder schutzwürdige Wiesen und Streuflächen
+###### § 10a \* Mahdnutzung
 
-<sup>1</sup> Für Wiesen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Art der Nutzung. Der Pflegebeitrag beträgt pro Jahr und Are:
+<sup>1</sup> Bei der Mahdnutzung auf Naturschutzflächen ist das Mähgut auf der Mähfläche zu trocknen.
+
+<sup>2</sup> In begründeten Fällen, wie beispielsweise bei Schattenlage, kann von der Trocknung auf der Mähfläche abgesehen werden. Diese Ausnahme ist im Bewirtschaftungsvertrag ausdrücklich festzuhalten.
+
+###### § 10b \* Beweidung
+
+<sup>1</sup> Wo die Beweidung von Naturschutzflächen erlaubt ist, hat diese schonend und dem Standort und der Vegetation angepasst zu erfolgen. Insbesondere sind die Anzahl Tiere, die Wahl der Tierart und -rasse sowie der Beweidungszeitpunkt und die Beweidungsdauer der Tragfähigkeit und der naturschutzfachlichen Zielsetzung der Beweidungsfläche anzupassen.
+
+<sup>2</sup> Die genauen Anforderungen an die Beweidung können in den Bewirtschaftungsverträgen festgelegt werden.
+
+###### § 11 \* Pflegebeiträge für geschützte oder schutzwürdige Mahdflächen \*
+
+<sup>1</sup> Für Mahdflächen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Art der Nutzung. Der Pflegebeitrag beträgt pro Jahr und Are: \*
 
 - a. für extensiv genutzte Wiesen
 - b. für wenig intensiv genutzte Wiesen
+- c. \* für Streuflächen
 
-<sup>2</sup> Für Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche beträgt der Pflegebeitrag pro Jahr und Are Fr. 13.–.
+<sup>2</sup> Für Mahdflächen innerhalb der landwirtschaftlichen Nutzfläche, die von nicht direktzahlungsberechtigten Bewirtschaftern genutzt werden, wird ein Pflegebeitrag von Fr. 16.50 pro Jahr und Are ausbezahlt. \*
 
-<sup>3</sup> Für Zusatzleistungen auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen innerhalb der landwirtschaftlichen Nutzfläche, für welche keine Beiträge nach der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung) vom 23. Oktober 2013[^4] ausgerichtet werden, sowie auf extensiv oder wenig intensiv genutzten Wiesen und auf Streuflächen ausserhalb der landwirtschaftlichen Nutzfläche richtet sich der Pflegebeitrag nach der Erschwernisstufe. Der Pflegebeitrag beträgt pro Jahr und Are:
+<sup>3</sup> Für Zusatzleistungen bei der Pflege von Mahdflächen richtet sich der Pflegebeitrag zusätzlich nach der Erschwernisstufe. Der Erschwernis-Beitrag beträgt pro Jahr und Are: \*
 
 - a. Erschwernisstufe 1: Einsatz eines Einachs-Motormähers: Fr. 2.–
 - b. Erschwernisstufe 2: Schnittgut muss von Hand trocken zusammengenommen und ausserhalb der Teilfläche verladen werden: Fr. 3.–
 - c. Erschwernisstufe 3: Schnittgut muss von Hand nass zusammengenommen und ausserhalb der Teilfläche getrocknet und verladen werden: Fr. 6.–
 - d. Erschwernisstufe 4: alle Arbeitsschritte müssen von Hand vorgenommen werden (inkl. Mahd): Fr. 10.–
 
-<sup>4</sup> Für die zeitlich gestaffelte Mahd eines gleichartigen Pflanzenbestandes von über 50 Aren beträgt der Beitrag pro Jahr und Are Fr. 2.–.
+<sup>4</sup> Für die zeitlich gestaffelte Mahd eines gleichartigen Pflanzenbestandes beträgt der Beitrag pro Jahr und Are Fr. 2.–. \*
 
 <sup>5</sup> Für den zusätzlichen Schnitt einer einschürigen Wiese im Sinne einer vorübergehenden, naturschutzfachlich begründeten Pflegemassnahme beträgt der Pflegebeitrag pro Jahr und Are Fr. 6.–.
 
@@ -118,6 +131,8 @@ beschliesst:
 
 <sup>3</sup> An die zusätzlichen Aufwendungen für die Strukturpflege in extensiv genutzten Trockenweiden wird ein Pflegebeitrag von Fr. 5.– pro Jahr und Are ausgerichtet.
 
+<sup>4</sup> Für Weideflächen innerhalb der landwirtschaftlichen Nutzfläche, die von nicht direktzahlungsberechtigten Bewirtschaftern genutzt werden, wird ein Pflegebeitrag von Fr. 9.– pro Jahr und Are ausbezahlt. \*
+
 ###### § 12 \* Einzäunung
 
 <sup>1</sup> Wenn die zuständige Behörde die Einzäunung von Schutzgebieten anordnet, richtet sich die Entschädigung nach folgenden Ansätzen pro Laufmeter:
@@ -127,7 +142,7 @@ beschliesst:
 
 ## 3.3 … \*
 
-###### § 13 \* Abgeltungen für geschützte oder schutzwürdige Wiesen, Streuflächen und Weiden
+###### § 13 \* Abgeltungen für geschützte oder schutzwürdige Mahdflächen und Weiden \*
 
 <sup>1</sup> Ertragsausfälle als Folge der extensiven oder wenig intensiven Nutzung von Wiesen, der Nutzung von Streuflächen und der extensiven Nutzung von Weiden innerhalb der landwirtschaftlichen Nutzfläche, welche die Qualitätsstufe II gemäss Anhang 4 der Direktzahlungsverordnung nicht erreichen, werden abgegolten. Für die Höhe der Abgeltung gelten folgende Ansätze pro Jahr und Are:
 
@@ -148,15 +163,15 @@ beschliesst:
 
 <sup>1</sup> Düngebeschränkungen im Randbereich von Gewässern werden bis auf einen Abstand von drei Metern nicht entschädigt.
 
-## 3.4 Allgemeine Beiträge
+## 3.4 … \*
 
-###### § 16 Grundsatz
+###### § 16 Allgemeine Beiträge \*
 
-<sup>1</sup> Die Zusicherung von Beiträgen nach § 34 des Gesetzes über den Natur- und Landschaftsschutz erfolgt unter dem Vorbehalt, dass entsprechende Kredite vorhanden sind.
+<sup>1</sup> Die Zusicherung von allgemeinen Beiträgen nach § 34 des Gesetzes über den Natur- und Landschaftsschutz erfolgt unter dem Vorbehalt, dass entsprechende Kredite vorhanden sind. \*
 
-###### § 17 \* Gesuch
+<sup>2</sup> Beitragsgesuche sind der Dienststelle Landwirtschaft und Wald mit den erforderlichen Unterlagen einzureichen. \*
 
-<sup>1</sup> Beitragsgesuche sind mit den erforderlichen Unterlagen der Dienststelle Landwirtschaft und Wald einzureichen.
+###### § 17 \* …
 
 # 4 … \*
 
@@ -172,7 +187,7 @@ beschliesst:
 
 ###### § 22 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965[^5] wird aufgehoben.
+<sup>1</sup> Die Verordnung über den Natur- und Heimatschutz vom 6. Mai 1965[^4] wird aufgehoben.
 
 ###### § 23 Inkrafttreten
 
@@ -192,7 +207,9 @@ K 1991 1409 | G 1991 137
 | § 1 Abs. 3 | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-063 |
 | Titel 2 | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 176 |
 | § 1a | 23.03.2004 | 01.04.2004 | eingefügt | G 2004 176 |
+| Titel 3 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
 | Titel 3.1 | 30.11.2007 | 01.01.2008 | geändert | G 2007 412 |
+| Titel 3.1 | 15.09.2020 | 01.10.2020 | aufgehoben | G 2020-071 |
 | § 3 Abs. 1 | 30.11.2007 | 01.01.2008 | geändert | G 2007 412 |
 | § 3 Abs. 2 | 18.12.2009 | 01.01.2010 | geändert | G 2009 470 |
 | § 3 Abs. 3 | 18.12.2009 | 01.01.2010 | geändert | G 2009 470 |
@@ -200,17 +217,35 @@ K 1991 1409 | G 1991 137
 | § 6 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
 | § 7 | 16.12.1997 | 01.01.1998 | geändert | G 1997 453 |
 | § 7 Abs. 1 | 18.12.2009 | 01.01.2010 | geändert | G 2009 470 |
+| § 7 Abs. 1 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
+| § 7 Abs. 2 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
 | § 9 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
 | Titel 3.2 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
+| § 10 Abs. 1 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
+| § 10a | 15.09.2020 | 01.10.2020 | eingefügt | G 2020-071 |
+| § 10b | 15.09.2020 | 01.10.2020 | eingefügt | G 2020-071 |
 | § 11 | 06.12.2013 | 01.01.2014 | geändert | G 2013 643 |
+| § 11 | 15.09.2020 | 01.10.2020 | Titel geändert | G 2020-071 |
+| § 11 Abs. 1 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
+| § 11 Abs. 1, c. | 15.09.2020 | 01.10.2020 | eingefügt | G 2020-071 |
+| § 11 Abs. 2 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
+| § 11 Abs. 3 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
+| § 11 Abs. 4 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
 | § 11a | 06.12.2013 | 01.01.2014 | eingefügt | G 2013 643 |
+| § 11a Abs. 4 | 15.09.2020 | 01.10.2020 | eingefügt | G 2020-071 |
 | § 12 | 06.12.2013 | 01.01.2014 | geändert | G 2013 643 |
 | Titel 3.3 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
 | § 13 | 06.12.2013 | 01.01.2014 | geändert | G 2013 643 |
+| § 13 | 15.09.2020 | 01.10.2020 | Titel geändert | G 2020-071 |
 | § 13 Abs. 1, a., 1. | 06.12.2016 | 01.01.2017 | geändert | G 2016-61 |
 | § 13 Abs. 1, a., 2. | 06.12.2016 | 01.01.2017 | geändert | G 2016-61 |
 | § 14 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
+| Titel 3.4 | 15.09.2020 | 01.10.2020 | aufgehoben | G 2020-071 |
+| § 16 | 15.09.2020 | 01.10.2020 | Titel geändert | G 2020-071 |
+| § 16 Abs. 1 | 15.09.2020 | 01.10.2020 | geändert | G 2020-071 |
+| § 16 Abs. 2 | 15.09.2020 | 01.10.2020 | eingefügt | G 2020-071 |
 | § 17 | 18.12.2009 | 01.01.2010 | geändert | G 2009 470 |
+| § 17 | 15.09.2020 | 01.10.2020 | aufgehoben | G 2020-071 |
 | Titel 4 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
 | § 18 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
 | § 19 | 30.11.2007 | 01.01.2008 | aufgehoben | G 2007 412 |
@@ -253,9 +288,28 @@ K 1991 1409 | G 1991 137
 | 06.12.2016 | 01.01.2017 | § 13 Abs. 1, a., 1. | geändert | G 2016-61 |
 | 06.12.2016 | 01.01.2017 | § 13 Abs. 1, a., 2. | geändert | G 2016-61 |
 | 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | eingefügt | G 2019-063 |
+| 15.09.2020 | 01.10.2020 | Titel 3 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | Titel 3.1 | aufgehoben | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 7 Abs. 1 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 7 Abs. 2 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 10 Abs. 1 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 10a | eingefügt | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 10b | eingefügt | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 11 | Titel geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 11 Abs. 1 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 11 Abs. 1, c. | eingefügt | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 11 Abs. 2 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 11 Abs. 3 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 11 Abs. 4 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 11a Abs. 4 | eingefügt | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 13 | Titel geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | Titel 3.4 | aufgehoben | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 16 | Titel geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 16 Abs. 1 | geändert | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 16 Abs. 2 | eingefügt | G 2020-071 |
+| 15.09.2020 | 01.10.2020 | § 17 | aufgehoben | G 2020-071 |
 
 [^1]: SRL Nr. 709a
 [^2]: SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SRL Nr. 725
-[^4]: SR 910.13. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^5]: V XVI 1032 (SRL Nr. 710)
+[^4]: V XVI 1032 (SRL Nr. 710)
