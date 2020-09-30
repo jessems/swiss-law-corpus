@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20200701-it-pdf-a.pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° luglio 2020)
+del 29 settembre 1995 (Stato 1° ottobre 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -206,7 +206,7 @@ Introdotto dal n. I dellʼO del DFI del 7 giu. 2018, in vigore dal 1° gen. 2019
 Introdotto dal n. I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Nuovo testo giusta il
 n. I dellʼO del DFI del 7 giu. 2018, in vigore dal 1° gen. 2019 (RU 2018 2361 2837).
 www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe >
-Limitazione dellʼassunzione dei costi per determinanti interventi elettivi
+Prestazione mediche > Allegato 1a dell’OPre
 Introdotto dal n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020
 (RU 2020 529).
 Introdotto dal n. I dellʼO del DFI del 3 lug. 2006 (RU 2006 2957). Abrogato dal
@@ -4007,7 +4007,7 @@ Elenco dei mezzi e degli apparecchi
 Non pubblicato nella RU (RU 2009 2821 6083, 2010 2755 5837, 2011 2669 n. II cpv. 2
 6491 n. II cpv. 2, 2012 3553 6587, 2013 1925 5329, 2014 1251, 2015 2197 5125, 2016
 2537 4639, 2017 3487 7151, 2018 2361 2375 5085, 2019 439 1931 4387, 2020 519 e
-2539). Lʼelenco delle mod. può essere consultato all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
+2539). Lʼelenco delle mod. può essere consultato all’indirizzo: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazione mediche > Allegato 1a dell’OPre
 
 O sulle prestazioni
 

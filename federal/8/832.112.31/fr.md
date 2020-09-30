@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20200701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20200701-fr-pdf-a.pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er juillet 2020)
+du 29 septembre 1995 (Etat le 1er octobre 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 65b, al. 3, 65f, al. 5, 65g, al. 3,
@@ -213,7 +213,7 @@ Introduit par le ch. I de l’O du DFI du 3 juil. 2006 (RO 2006 2957). Nouvelle 
 selon le ch. I de l’O du DFI du 7 juin 2018, en vigueur depuis le 1er janv. 2019
 (RO 2018 2361 2837).
 www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs >
-Limitation de la prise en charge pour des interventions électives
+Prestations médicales > Annexe 1a OPAS.
 Introduit par le ch. I de l’O du DFI du 7 fév. 2020, en vigueur depuis le 1er juil. 2020
 (RO 2020 529).
 Introduit par le ch. I de l’O du DFI du 3 juil. 2006 (RO 2006 2957). Abrogé par le ch. I de
@@ -4148,7 +4148,7 @@ interventions électives
 
 Cette annexe n’est pas publiée au RO (RO 2018 2361, 2020 2539). L’annexe 1a peut être
 consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie >
-Prestations et tarifs > Limitation de la prise en charge pour des interventions électives.
+Prestations et tarifs > Prestations médicales > Annexe 1a OPAS.
 
 65
 
