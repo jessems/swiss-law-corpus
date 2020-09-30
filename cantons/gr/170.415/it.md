@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.415"
 title: "Arbeitszeitverordnung"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/49857/it"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/212396/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9415"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.415
 
 Ordinanza sull'orario di lavoro (OOL)
-del 8 marzo 2011 (stato 1 dicembre 2012)
+del 8 marzo 2011 (stato 1 ottobre 2020)
 
 emanata dal Governo l'8 marzo 2011
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 49 della legge sul rapporto
@@ -72,14 +72,16 @@ assenze pagate non pianificabili, quali malattia, infortunio e congedi brevi ven
 riconosciute quale tempo di lavoro in misura delle ore di lavoro dovute secondo il
 piano d'impiego. Se queste assenze durano più del tempo previsto dal piano d'impie go, fa stato il capoverso 1.
 Art. 5
-2. Servizio esterno
+2. Viaggi di servizio *
 1
-Sono considerate servizio esterno le attività di mezza giornata o di una giornata intera fuori della sede di servizio. Va rilevato l'orario di lavoro effettivamente prestato
-durante l'orario d'esercizio conformemente all'articolo 7. Esso viene riconosciuto
-con al massimo undici ore per giorno intero e con al massimo cinque ore e mezza
-per mezza giornata.
+In linea di principio il tempo di trasferta dal luogo di lavoro al luogo d'intervento e
+ritorno è considerato orario di lavoro. *
 2
-Il tempo di trasferta dal luogo di servizio al luogo d'intervento e ritorno è considerato orario di lavoro. Se il luogo d'intervento si trova più vicino al domicilio del collaboratore, viene riconosciuto quale orario di lavoro il tempo di trasferta dal domicilio al luogo d'intervento.
+Il tempo di trasferta dal domicilio o da un altro luogo al luogo d'intervento e ritorno
+è considerato orario di lavoro se tale tempo di trasferta è più breve. *
+3
+D'intesa con il Dipartimento e l'UP è possibile stabilire regolamentazioni divergenti, in particolare se il lavoro si svolge principalmente in un luogo diverso dal luogo
+di lavoro o in viaggio. *
 Art. 6
 Visite mediche
 1
@@ -114,10 +116,12 @@ Art. 9
 Giorni festivi
 1
 Sono giorni festivi Capodanno, Venerdì Santo, Lunedì di Pasqua, Ascensione, Lunedì di Pentecoste, 1° agosto, Natale e Santo Stefano. Se per ragioni aziendali non si
-può usufruire di questi giorni festivi, si ha diritto alla compensazione con tempo li bero. I giorni festivi che cadono durante le vacanze non vengono conteggiati come
+può usufruire di questi giorni festivi, si ha diritto alla compensazione con tempo libero. I giorni festivi che cadono durante le vacanze non vengono conteggiati come
 giorni di vacanza.
 2
-I giorni festivi locali supplementari designati dai comuni valgono per i collaboratori la cui sede di servizio si trova nel rispettivo comune, fatti salvi gli interessi aziendali.
+I giorni festivi locali supplementari designati dai comuni o dalle frazioni valgono
+per i collaboratori il cui luogo di lavoro si trova nel rispettivo comune, fatti salvi gli
+interessi aziendali. *
 3
 Nei giorni in cui cadono le festività locali i collaboratori possono essere impiegati
 altrove per ragioni aziendali.
@@ -131,7 +135,7 @@ Giorni non lavorativi,
 1
 Il 2 gennaio, il giorno dopo l'Ascensione, il 24 e il 31 dicembre sono giorni non lavorativi. Se cadono durante le vacanze, non vengono considerati come vacanze.
 2
-Il 2 gennaio, la mattina del 24 dicembre e il 31 dicembre vengono dedotti dai cin que giorni liberi conformemente all'articolo 49 capoverso 1 LCPers1). Se questi giorni cadono durante una giornata libera, l'Ufficio del personale stabilisce la compensazione dopo aver consultato il Dipartimento delle finanze e dei comuni.
+Il 2 gennaio, la mattina del 24 dicembre e il 31 dicembre vengono dedotti dai cinque giorni liberi conformemente all'articolo 49 capoverso 1 LCPers1). Se questi giorni cadono durante una giornata libera, l'Ufficio del personale stabilisce la compensazione dopo aver consultato il Dipartimento delle finanze e dei comuni.
 3
 I rimanenti due giorni e mezzo conformemente all'articolo 49 capoverso 1 LCPers2)
 vengono aggiunti alle vacanze.
@@ -156,7 +160,7 @@ CSC 170.400
 In caso di cinque giorni supplementari il salario viene ridotto dell'1,98 per cento, in
 caso di dieci giorni liberi supplementari non pagati del 3,96 per cento.
 3
-Una volta scelto, il modello vale almeno per un anno civile e non può essere modi ficato nel frattempo. In assenza di una richiesta di revoca, il modello scelto vale an che per l'anno seguente.
+Una volta scelto, il modello vale almeno per un anno civile e non può essere modificato nel frattempo. In assenza di una richiesta di revoca, il modello scelto vale an che per l'anno seguente.
 Art. 12
 Pausa pranzo, pause di lavoro
 1
@@ -194,15 +198,15 @@ I collaboratori la cui durata d'impiego supera i tre mesi devono rilevare in for
 elettronica il tempo di lavoro e le assenze. Le prestazioni devono essere rilevate in
 modo opportuno in accordo con il calcolo dei costi e delle prestazioni. *
 2
-Nel sistema non vengono rilevati i periodi di pratica, nonché i collaboratori con sa lario orario, giornaliero o forfetario. L'autorità competente decide in merito alle eccezioni.
+Nel sistema non vengono rilevati i periodi di pratica, nonché i collaboratori con sa lario orario, giornaliero o forfetario. L'autorità competente decide in merito alle ec cezioni.
 
 4
 
 170.415
 3
 
-I capi servizio, i loro supplenti, nonché i segretari di concetto devono rilevare solo
-le assenze di mezza giornata o di giornate intere. Essi suddividono autonomamente il
+I capi servizio, i loro supplenti, nonché i segretari generali devono rilevare solo le
+assenze di mezza giornata o di giornate intere. Essi suddividono autonomamente il
 proprio orario di lavoro in base ai loro compiti. Un eventuale lavoro supplementare è
 considerato incluso nel salario. Le prestazioni possono venire rilevate con indicazioni forfetarie.
 
@@ -228,7 +232,7 @@ dalle 16.30 alle 20.00
 Fa eccezione il venerdì pomeriggio, quando l'orario fisso va dalle 14.00 alle 16.00 e
 l'orario flessibile dalle 16.00 alle 20.00.
 2
-Durante gli orari fissi tutti i collaboratori devono essere presenti. L'autorità competente può autorizzare uscite private motivate durante gli orari fissi.
+Durante gli orari fissi in linea di principio tutti i collaboratori devono essere presenti sul luogo di lavoro o essere reperibili. *
 Art. 16
 Saldo dell'orario flessibile
 1
@@ -261,7 +265,7 @@ Un eventuale saldo negativo residuo di tre ore e più comporta una riduzione pro
 Art. 18
 Scopo
 1
-L'orario di lavoro annuale mira alla maggior flessibilità possibile nell'organizzazione dell'orario di lavoro. L'orario di lavoro deve essere adeguato a oscillazioni nel vo lume di lavoro durante l'anno e alle differenti esigenze dei collaboratori.
+L'orario di lavoro annuale mira alla maggior flessibilità possibile nell'organizzazione dell'orario di lavoro. L'orario di lavoro deve essere adeguato a oscillazioni nel volume di lavoro durante l'anno e alle differenti esigenze dei collaboratori.
 Art. 19
 Ore di lavoro annue dovute, retribuzione
 1
@@ -311,45 +315,103 @@ Tabella modifiche - Secondo decisione
 Decisione
 08.03.2011
 25.09.2012
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 
 8
 
 Entrata in vigore
 01.05.2011
 01.12.2012
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 
 Elemento
 atto normativo
 Art. 14 cpv. 1
+Art. 5
+Art. 5 cpv. 1
+Art. 5 cpv. 2
+Art. 5 cpv. 3
+Art. 9 cpv. 2
+Art. 15 cpv. 2
 
 Cambiamento
 prima versione
 modifica
+modifica titolo
+modifica
+modifica
+introduzione
+modifica
+modifica
 
 Rimando AGS
--
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 
 170.415
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 5
+Art. 5 cpv. 1
+Art. 5 cpv. 2
+Art. 5 cpv. 3
+Art. 9 cpv. 2
 Art. 14 cpv. 1
+Art. 15 cpv. 2
 
 Decisione
 08.03.2011
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
 25.09.2012
+22.09.2020
 
 Entrata in vigore
 01.05.2011
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
 01.12.2012
+01.10.2020
 
 Cambiamento
 prima versione
+modifica titolo
+modifica
+modifica
+introduzione
+modifica
+modifica
 modifica
 
 Rimando AGS
--
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
 
 9
 
