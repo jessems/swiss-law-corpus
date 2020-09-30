@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-07-06"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2167/show_as_json"
+version: "2020-10-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2182/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und desse
 
 (COVID-19-Verordnung GL)
 
-Vom 31.03.2020 (Stand 06.07.2020)
+Vom 31.03.2020 (Stand 01.10.2020)
 
 Der Regierungsrat,
 
@@ -70,6 +70,15 @@ erlässt:
 - d. \* das Departement Volkswirtschaft und Inneres für alle übrigen Einrichtungen, Betriebe und Veranstaltungen.
 
 <sup>2</sup> … \*
+
+###### Art. 5b \* Bewilligung von Grossveranstaltungen
+
+<sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Veranstaltungen mit mehr als 1000 Besucherinnen und Besucher beziehungsweise mehr als 1000 Mitwirkenden (Grossveranstaltungen) gemäss Artikel 6a COVID-19-Verordnung besondere Lage ist:
+
+- a. der Regierungsrat für politische Veranstaltungen;
+- b. das Departement Volkswirtschaft und Inneres für alle übrigen Veranstaltungen.
+
+<sup>2</sup> Gesuche für die Bewilligung einer Grossveranstaltung sind mindestens 30 Tage vor Durchführung der Veranstaltung schriftlich und unter Beilage der notwendigen Unterlagen im Sinne von Artikel 6a COVID-19-Verordnung besondere Lage und deren Anhang bei der zuständigen kantonalen Behörde einzureichen.
 
 ###### Art. 6 Erleichterungen \*
 
@@ -184,6 +193,7 @@ SBE 2020 06
 | 02.07.2020 | 06.07.2020 | Art. 13 | aufgehoben | SBE 2020 22 |
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 22 |
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 2 | aufgehoben | SBE 2020 22 |
+| 15.09.2020 | 01.10.2020 | Art. 5b | eingefügt | SBE 2020 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -204,6 +214,7 @@ SBE 2020 06
 | Art. 5a Abs. 2 | 05.05.2020 | 11.05.2020 | eingefügt | SBE 2020 15 |
 | Art. 5a Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 5a Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
+| Art. 5b | 15.09.2020 | 01.10.2020 | eingefügt | SBE 2020 29 |
 | Art. 6 | 02.07.2020 | 06.07.2020 | Sachüberschrift geänd. | SBE 2020 22 |
 | Art. 6 Abs. 1 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 6 Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
