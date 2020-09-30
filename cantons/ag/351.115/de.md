@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "351.115"
 title: "Heilmittel- und Betäubungsmittelverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/5354/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/193680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1429"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 351.115
 
 Heilmittel- und Betäubungsmittelverordnung (HBV)
-Vom 11. November 2009 (Stand 1. Januar 2018)
+Vom 11. November 2009 (Stand 1. Oktober 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 40 Abs. 3, 42 Abs. 3, 43 Abs. 2 sowie 57 des Gesundheitsgesetzes
@@ -48,7 +48,7 @@ Bewilligungen in Anwendungsbereich dieser Verordnung werden vom Departement Gesu
 SAR 301.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2009 S. 454
+2009 S. 454
 
 1
 
@@ -113,7 +113,7 @@ nach Formula magistralis, Formula officinalis und nach eigener Formel.
 Die gesamtverantwortliche Leitungsperson sorgt für eine lückenlose Dokumentation, welche die zur Beurteilung der Herstellung gemäss Absatz 1 erforderlichen Angaben und Unterlagen enthält. Sie muss im Zeitpunkt der Kontrolle in der Lage sein,
 diese Dokumentation den Inspektionsorganen zur Kontrolle vorzulegen.
 3
-Bei der Herstellung von Arzneimitteln nach Formula magistralis sind diese mit fol genden Angaben zu kennzeichnen:
+Bei der Herstellung von Arzneimitteln nach Formula magistralis sind diese mit folgenden Angaben zu kennzeichnen:
 a)
 Name und Praxisadresse der ausstellenden Person in Druckschrift,
 b)
@@ -176,7 +176,7 @@ deren Aufsicht auszuführen.
 Auf den auszuführenden Rezepten für rezeptpflichtige Heilmittel sind bei jeder Abgabe der Name der Apotheke und das Datum der Abgabe zu vermerken.
 3
 Die Ausführung des Rezepts richtet sich nach den Vorschriften der ausstellenden
-Person. Bei Unstimmigkeiten im Rezept nimmt die Apotheke Kontakt mit der aus stellenden Person auf.
+Person. Bei Unstimmigkeiten im Rezept nimmt die Apotheke Kontakt mit der ausstellenden Person auf.
 4
 Im Verdachtsfall klärt die Apotheke die Gültigkeit des Rezepts ab. Lässt sich der
 Verdacht nicht vollständig beseitigen, informiert die Apotheke umgehend die
@@ -187,7 +187,7 @@ Abgabe ohne Rezept
 In begründeten Fällen darf die Apotheke ein rezeptpflichtiges Heilmittel auch ohne
 Rezept abgeben.
 2
-Die Abgabe ist mit den erforderlichen Angaben zu dokumentieren und die behan delnde Ärztin oder der behandelnde Arzt ist so bald als möglich darüber zu informieren.
+Die Abgabe ist mit den erforderlichen Angaben zu dokumentieren und die behandelnde Ärztin oder der behandelnde Arzt ist so bald als möglich darüber zu informieren.
 § 12
 Apotheke und Drogerie
 1
@@ -231,8 +231,8 @@ Denjenigen Drogerien, welche Arzneimittel nach Formula officinalis und nach
 eigener Formel herstellen, wird auf Antrag hin die Berechtigung dazu mit der
 Betriebsbewilligung erteilt.
 2
-Die verantwortliche Leitungsperson sorgt für eine lückenlose Dokumentation, welche die zur Beurteilung der Herstellung erforderlichen Angaben und Unterlagen enthält. Sie muss im Zeitpunkt der Kontrolle in der Lage sein, diese Dokumentation
-den Inspektionsorganen zur Kontrolle vorzulegen.
+Die verantwortliche Leitungsperson sorgt für eine lückenlose Dokumentation, welche die zur Beurteilung der Herstellung erforderlichen Angaben und Unterlagen enthält. Sie muss im Zeitpunkt der Kontrolle in der Lage sein, diese Dokumentation den
+Inspektionsorganen zur Kontrolle vorzulegen.
 § 16
 Pflichten der gesamtveranwortlichen Leitungsperson
 1
@@ -268,7 +268,7 @@ kann erneuert werden.
 § 19
 Spitäler und Heime ohne Apotheke
 1
-Spitäler und Heime, welche keine eigene Apotheke betreiben, müssen die Verantwortung für die Abgabe von Heilmitteln mittels Vertrag einer Apothekerin oder einem Apotheker mit Berufsausübungsbewilligung übertragen.
+Spitäler und Heime, welche keine eigene Apotheke betreiben, müssen die Verantwortung für die Abgabe von Heilmitteln mittels Vertrag einer Apothekerin oder ei nem Apotheker mit Berufsausübungsbewilligung übertragen.
 2
 Dieser Vertrag muss insbesondere ein den konkreten Verhältnissen des Spitals oder
 Heims angemessenes Pensum vorsehen und ist dem Departement einzureichen.
@@ -287,7 +287,7 @@ Abgabe an Gewerbeausstellungen
 1
 Die Abgabe von Heilmitteln an Gewerbeausstellung durch Apotheken und Drogerien bedarf eine vorgängige Bewilligung des Departements.
 2
-Die Bewilligung wird erteilt, wenn infrastrukturell und personell eine ordnungsge mäss Abgabe der Heilmittel sichergestellt ist.
+Die Bewilligung wird erteilt, wenn infrastrukturell und personell eine ordnungsgemäss Abgabe der Heilmittel sichergestellt ist.
 
 6
 
@@ -299,12 +299,62 @@ Die Abgabe von Arzneimitteln der Abgabekategorie D durch Apotheken und Drogerien
 2
 Die Sicherstellung der Fachberatung wird durch die Inspektionsorgane anhand der
 betrieblichen Verhältnisse überprüft.
+§ 22a * Impfungen durch Apothekerinnen und Apotheker
+1
+Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende
+Impfungen an Personen vornehmen:
+a)
+Impfung gegen Grippe,
+b)
+Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
+c)
+Tetanus-Prophylaxe bei Verletzungen (Kombinationsimpfstoff).
+2
+Apothekerinnen und Apotheker dürfen keine Impfungen vornehmen bei
+a)
+Personen unter 16 Jahren,
+b)
+kranken Personen,
+c)
+Schwangeren.
+3
+Apothekerinnen und Apotheker, die Impfungen durchführen:
+a)
+verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme oder
+über eine gleichwertige Ausbildung und erfüllen die damit verbundenen Fortbildungspflichten,
+b)
+melden sich vorgängig mit dem dafür vorgesehenen Formular bei der
+Kantonsapothekerin oder dem Kantonsapotheker.
+4
+Die Apotheke, in der Impfungen durchgeführt werden, verfügt über:
+a)
+geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht
+einsehbaren Bereich mit der Möglichkeit, die zu impfende Person in liegender
+Position zu lagern,
+b)
+eine Notfallausrüstung,
+c)
+ein angemessenes Qualitätssicherungssystem und
+d)
+eine Haftpflichtversicherung, die das spezifische Risiko der Impftätigkeit abdeckt.
+5
+Die Kantonsapothekerin oder der Kantonsapotheker kann Weisungen für den
+Vollzug erlassen.
 § 23
 Anwendung von Arzneimitteln
 1
 Personen gemäss Art. 27a Abs. 2 lit. a–d der Verordnung über die Arzneimittel
 (Arzneimittelverordnung, VAM) vom 17. Oktober 2001 1) sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
+
+1)
+
+SR 812.212.21
+
+7
+
+351.115
 2
+
 Naturheilpraktikerinnen und Naturheilpraktiker unter eidgenössisch anerkanntem
 Diplom sind zur Anwendung von Arzneimitteln der Abgabekategorien C und D berechtigt. *
 § 24
@@ -336,14 +386,6 @@ b)
 Entzug oder Erlöschen der Berufsausübungsbewilligung.
 7
 Die Bewilligung kann entzogen werden, wenn sich die für die Bewilligungserteilung massgebenden Verhältnisse verändert haben.
-
-1)
-
-SR 812.212.21
-
-7
-
-351.115
 § 25
 Bewilligung zur Lagerung von Blut und Blutprodukten
 1
@@ -359,6 +401,9 @@ mit Blut und Blutprodukten sicherstellt.
 Die Bewilligung wird auf die verantwortliche Person ausgestellt und für längstens
 fünf Jahre erteilt. Sie ist nicht übertragbar.
 
+8
+
+351.115
 4. Aufsicht
 § 26
 Kantonsapothekerin oder Kantonsapotheker
@@ -392,17 +437,17 @@ Dem Departement obliegt die Aufsicht über das Betäubungsmittelwesen. Es ist un
 2
 Im Übrigen liegt die Zuständigkeit zum Vollzug der Betäubungsmittelgesetzgebung
 bei der Kantonsapothekerin oder dem Kantonsapotheker. Sie oder er sorgt insbesondere für die Durchführung der Kontrollen sowie die Entsorgung von beschlagnahmten Betäubungsmitteln.
-8
-
-351.115
 3
-
 Zuständig für die Bewilligung von Betäubungsmittel-Substitutions-programmen ist
 die Kantonsärztin oder der Kantonsarzt.
 § 29
 Betäubungsmittelrezepte
 1
 Rezepte für Betäubungsmittel sind auf den von der Kantonsärztin oder dem Kantonsarzt abgegebenen nummerierten Rezeptformularen auszustellen.
+
+9
+
+351.115
 § 30
 Lagerung von Betäubungsmitteln
 1
@@ -427,7 +472,7 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-9
+10
 
 351.115
 
@@ -436,55 +481,65 @@ Beschluss
 25.05.2010
 08.11.2017
 08.11.2017
-
-10
+16.09.2020
 
 Inkrafttreten
 25.05.2010
 01.01.2018
 01.01.2018
+01.10.2020
 
 Element
 § 24 Abs. 3
 Ingress
 § 23 Abs. 2
+§ 22a
 
 Änderung
 aufgehoben
 geändert
 eingefügt
+eingefügt
 
 AGS Fundstelle
-AGS 2010 S. 201
-AGS 2017/9-25
-AGS 2017/9-25
+2010 S. 201
+2017/9-25
+2017/9-25
+2020/14-06
+
+11
 
 351.115
 
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+§ 22a
 § 23 Abs. 2
 § 24 Abs. 3
 
+12
+
 Beschluss
 08.11.2017
+16.09.2020
 08.11.2017
 25.05.2010
 
 Inkrafttreten
 01.01.2018
+01.10.2020
 01.01.2018
 25.05.2010
 
 Änderung
 geändert
 eingefügt
+eingefügt
 aufgehoben
 
 AGS Fundstelle
-AGS 2017/9-25
-AGS 2017/9-25
-AGS 2010 S. 201
-
-11
+2017/9-25
+2020/14-06
+2017/9-25
+2010 S. 201
