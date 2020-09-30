@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.316"
 title: "Reglement über Spesen und weitere Vergütungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/1117/show_as_json"
+version: "2020-10-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.316/versions/1857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1666"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über Spesen und weitere Vergütungen
 
-vom 21.11.2017 (Stand 01.01.2018)
+vom 21.11.2017 (Stand 01.10.2020)
 
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 
@@ -109,6 +109,21 @@ beschliesst:
 
 <sup>1</sup> Das Ausrichten von Beiträgen an Aus- und Weiterbildungskosten richtet sich nach dem Reglement über die Aus- und Weiterbildung.
 
+###### Art. 15a \* Entschädigung bei angeordnetem Home-Office
+
+<sup>1</sup> Bei angeordnetem Home-Office leistet der Arbeitgeber folgende pauschalen Entschädigungen:
+
+- a) Fr. 2.50 pro Halbtag für die Nutzung des erforderlichen privaten Raums;
+- b) Fr. 1.50 pro Halbtag für Strom, Internetabonnement, Drucker etc.
+
+<sup>2</sup> Die Entschädigungen sind mit der Spesenrechnung geltend zu machen.
+
+<sup>3</sup> Der Kanton stellt einen Laptop oder einen Computer mit Bildschirm zur Verfügung. Ist dies nicht möglich, kann pro Halbtag im Home-Office Fr. 1.-- pauschal geltend gemacht werden. Für private Geräte leistet das Amt für Informatik weder eine Wartung noch einen Support.
+
+###### Art. 15b \* Entschädigung bei freiwilligem Home-Office
+
+<sup>1</sup> Es werden keine Entschädigungen bezahlt, und es wird kein Laptop oder Computer zur Verfügung gestellt.
+
 ###### Art. 16 Besitzstand
 
 <sup>1</sup> Zum Zeitpunkt des Inkrafttretens dieses Reglements bestehende Pauschalspesen sind innerhalb eines Jahrs zu prüfen; die Beträge sind wo nötig anzupassen.
@@ -124,9 +139,13 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 21.11.2017 | 01.01.2018 | Erlass | Erstfassung | - |
+| 01.09.2020 | 01.10.2020 | Art. 15a | eingefügt | 2020-33 |
+| 01.09.2020 | 01.10.2020 | Art. 15b | eingefügt | 2020-33 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | - |
+| Art. 15a | 01.09.2020 | 01.10.2020 | eingefügt | 2020-33 |
+| Art. 15b | 01.09.2020 | 01.10.2020 | eingefügt | 2020-33 |
