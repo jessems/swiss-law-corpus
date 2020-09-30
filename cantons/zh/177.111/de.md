@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://zh.odat.ch/cc/177.111-108.html"
+version: "2020-10-01"
+source: "https://zh.odat.ch/cc/177.111-110.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -2133,7 +2133,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 15[^32][^4][^33]
+# Klasse 15[^32][^4][^33][^34]
 
 Aktivierungsfachfrau/-mann HF
 
@@ -2211,8 +2211,6 @@ Personalfachverantwortliche/r
 
 Pflegefachfrau/-mann HF
 
-Programmierer/in mbA
-
 Rechnungssekretär/in
 
 Revisionsassistent/in
@@ -2227,7 +2225,7 @@ Verwaltungsassistent/in
 
 Verwaltungssekretär/in mbA
 
-# Klasse 16[^32][^34][^35][^33]
+# Klasse 16[^32][^35][^36][^33][^34]
 
 Adjunkt/in
 
@@ -2349,9 +2347,11 @@ Wachtmeister des Polizeikorps
 
 Werkstattchef/in
 
+Wissenschaftliche/r Bibliothekar/in
+
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 17[^32][^4][^35][^33]
+# Klasse 17[^32][^4][^36][^33]
 
 Adjunkt/in
 
@@ -2461,7 +2461,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^32][^4][^35][^33]
+# Klasse 18[^32][^4][^36][^33]
 
 Abteilungschef/in
 
@@ -2561,7 +2561,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^32][^4][^35][^33]
+# Klasse 19[^32][^4][^36][^33]
 
 Abteilungschef/in
 
@@ -2653,7 +2653,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^32][^4][^35][^33]
+# Klasse 20[^32][^4][^36][^33]
 
 Abteilungschef/in
 
@@ -2873,7 +2873,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 23[^32][^4][^35][^33]
+# Klasse 23[^32][^4][^36][^33][^34]
 
 Abteilungschef/in
 
@@ -2917,6 +2917,8 @@ Steuerkommissär/in mbA
 
 Wissenschaftliche/r Abteilungsleiter/in
 
+Wissenschaftliche/r Bibliothekar/in mbA
+
 Wissenschaftliche/r Mitarbeiter/in mbA
 
 # Klasse 24[^32][^4]
@@ -2957,7 +2959,7 @@ Statthalter/in
 
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 
-# Klasse 25[^32][^4][^35]
+# Klasse 25[^32][^4][^36][^34]
 
 Amtschef/in
 
@@ -2983,15 +2985,13 @@ Staatsanwalt/-anwältin
 
 Staatsarchivar/in
 
-Statthalter/in
-
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^36][^4][^35]
+# Klasse 26[^37][^4][^36]
 
 Abteilungspräsident/in des Steuerrekursgerichts
 
@@ -3019,7 +3019,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^36][^4][^35]
+# Klasse 27[^37][^4][^36]
 
 Amtschef/in
 
@@ -3063,7 +3063,7 @@ Leitende/r Oberstaatsanwalt/-anwältin
 
 Staatsschreiber/in
 
-# Anhang 2:[^37]
+# Anhang 2:[^38]
 
 # Beträge der Lohnklassen
 
@@ -3170,18 +3170,19 @@ Staatsschreiber/in
 [^31]: Text siehe OS 55, 296.
 [^32]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In Kraft seit 1. Juli 2010.
 [^33]: Fassung gemäss RRB vom 4. Oktober 2017 (OS 72, 574; ABl 2017-10-20). In Kraft seit 1. Januar 2018.
-[^34]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
-[^35]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
-[^36]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
-[^37]: Fassung gemäss RRB vom 30. Oktober 2019 (OS 75, 9; ABl 2019-11-08). In Kraft seit 1. Januar 2020.
-[^38]: Obsolet.
-[^39]: Aufgehoben; OS 48, 389.
-[^40]: LS 432.111; heute: LS 170.61.
-[^41]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^42]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^43]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
-[^44]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^45]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^46]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
-[^47]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^48]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 2; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
+[^34]: Fassung gemäss RRB vom 1. Juli 2020 (OS 75, 405; ABl 2020-07-10). In Kraft seit 1. Oktober 2020.
+[^35]: Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit 1. Juli 2010.
+[^36]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
+[^37]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
+[^38]: Fassung gemäss RRB vom 30. Oktober 2019 (OS 75, 9; ABl 2019-11-08). In Kraft seit 1. Januar 2020.
+[^39]: Obsolet.
+[^40]: Aufgehoben; OS 48, 389.
+[^41]: LS 432.111; heute: LS 170.61.
+[^42]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^43]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^44]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^45]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^46]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^47]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^48]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^49]: Fassung gemäss RRB vom 24. Oktober 2018 (OS 74, 2; ABl 2018-10-26). In Kraft seit 1. Januar 2019.
