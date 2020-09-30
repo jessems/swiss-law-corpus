@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20200901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20200901-de-pdf-a.pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. September 2020)
+vom 26. Oktober 2011 (Stand am 1. Oktober 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -1223,8 +1223,8 @@ Anhang 3 Ziff. 11 der V vom 10. Juni 2016 über die Änderung des Zolltarifs
 V vom 26. Okt. 2016 (AS 2016 4083), Ziff. I der V des BLW vom 19. Mai 2017
 (AS 2017 3235), Ziff. I der V des WBF vom 9. Juni 2017 (AS 2017 3499), Ziff. II der V
 vom 18. Okt. 2017 (AS 2017 6107), vom 31. Okt. 2018 (AS 2018 4191), vom
-30. Nov. 2018 (AS 2018 4693) und Ziff. II der V vom 23. Okt. 2019, in Kraft seit
-1. Jan. 2020 (AS 2019 3617).
+30. Nov. 2018 (AS 2018 4693), Ziff. II der V vom 23. Okt. 2019 (AS 2019 3617) und
+Ziff. I der V des BLW vom 18. Sept. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3869).
 
 916.01
 
@@ -6854,9 +6854,9 @@ Zollansatz je
 
 1.00
 30.00
-18.00
+19.00
 40.00
-18.00
+19.00
 40.00
 Anhang 2
 20.00
@@ -6864,14 +6864,14 @@ Anhang 2
 20.00
 Anhang 2
 20.00
-18.00
-18.00
-18.00
-18.00
-18.00
-18.00
+19.00
+19.00
+19.00
+19.00
+19.00
+19.00
 40.00
-18.00
+19.00
 63.80
 
 52
@@ -6884,24 +6884,24 @@ Zollkontingent
 
 [15-2]
 keine GEB-Pflicht
-[15-2]
+[15-4]
 keine GEB-Pflicht
-[15-2]
-keine GEB-Pflicht
-0
+[15-4]
 keine GEB-Pflicht
 0
 keine GEB-Pflicht
 0
 keine GEB-Pflicht
-[15-2]
-[15-2]
-[15-2]
-[15-2]
-[15-2]
-[15-2]
+0
 keine GEB-Pflicht
-[15-2]
+[15-4]
+[15-4]
+[15-4]
+[15-4]
+[15-4]
+[15-4]
+keine GEB-Pflicht
+[15-4]
 keine GEB-Pflicht
 
 26
@@ -7850,31 +7850,9 @@ Anhang 262
 
 Zollansätze der Marktordnungen Saatgetreide, Futtermittel,
 Ölsaaten, Zollansätze von Waren, bei deren Verarbeitung
-Futtermittel anfallen, sowie Zollansätze von Grobgetreide zur
-menschlichen Ernährung
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
+Futtermittel anfallen, sowie Zollansätze von Grobgetreide
+zur menschlichen Ernährung
+Tarifnummer
 
 0505.9011
 0511.9919
@@ -7916,6 +7894,58 @@ brutto
 1104.1220
 1104.1929
 1104.2320
+1104.2932
+62
+
+60
+
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+5.70 *
+4.70 *
+8.00 *
+0.80 *
+9.00 *
+9.00 *
+0.80 *
+9.00 *
+9.00 *
+0.90 *
+8.00 *
+0.00
+0.00
+1.70 *
+1.70 *
+4.70 *
+0.00
+1.30 *
+1.30 *
+1.10 *
+3.00
+42.00
+0.50 *
+12.00 *
+13.00
+13.00
+0.25 *
+13.00
+4.00 *
+0.40 *
+57.00
+13.00
+24.00 *
+17.00 *
+23.00 *
+20.00 *
+21.00 *
+21.00 *
+24.30
+10.00 *
+24.30
 
 0508.0091
 0708.9010
@@ -7957,47 +7987,103 @@ brutto
 1104.1290
 1104.1993
 1104.2390
+1104.2933
 
-0511.9110
-0709.9991
-0713.1091
-0713.3111
-0713.3212
-0713.3391
-0713.3511
-0713.3912
-0713.4091
-0713.6011
-0713.9022
-0714.3010
-0802.2110
-0802.3110
-0813.4081
-0813.5081
-1001.1931
-1001.9931
-1002.9031
-1003.9020
-1003.9059
-1004.9031
-1005.9021
-1006.1021
-1006.3021
-1007.9031
-1008.1039
-1008.2940
-1008.4031
-1008.5039
-1008.6049
-1008.9040
-1102.2020
-1102.9052
-1103.1320
-1103.1929
-1103.2022
-1104.1912
-1104.2220
-1104.2912
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+5.70 * 0511.9110
+9.00 * 0709.9991
+0.80 * 0713.1091
+8.00 * 0713.3111
+9.00 * 0713.3212
+0.90 * 0713.3391
+8.00 * 0713.3511
+9.00 * 0713.3912
+0.90 * 0713.4091
+9.00 * 0713.6011
+9.00 * 0713.9022
+0.00 0714.3010
+0.00 0802.2110
+0.00 0802.3110
+0.00 0813.4081
+4.70 * 0813.5081
+11.90 1001.1931
+40.00 1001.9931
+55.00 1002.9031
+51.50 1003.9020
+13.00 1003.9059
+0.35 * 1004.9031
+43.00 1005.9021
+1.20 * 1006.1021
+1.00 * 1006.3021
+1.00 * 1007.9031
+13.00 1008.1039
+0.00 1008.2940
+0.10 1008.4031
+13.00 1008.5039
+13.00 1008.6049
+13.00 * 1008.9040
+24.30 * 1102.2020
+15.00 * 1102.9052
+21.00 * 1103.1320
+20.00 * 1103.1929
+20.00 * 1103.2022
+20.60 * 1104.1912
+21.00 * 1104.2220
+28.35 * 1104.2912
+21.00 1104.2993
+
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+0.00
+12.00 *
+8.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
+8.00 *
+0.90 *
+0.00
+0.00
+0.00
+0.00
+0.00
+13.00
+13.00
+13.00
+6.50
+13.00
+13.00
+3.00 *
+13.00
+13.00
+13.00
+4.00 *
+0.00
+13.00
+13.00 *
+12.00 *
+0.40 *
+18.00 *
+2.70 *
+19.00 *
+20.55 *
+17.00 *
+21.00 *
+20.55 *
+21.00 *
+19.00 *
 
 0511.9911
 0712.9070
@@ -8039,207 +8125,65 @@ brutto
 1104.1922
 1104.2230
 1104.2923
+1104.3070
 
-62
+Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
 
-60
-
-4.70
-3.70
-7.00
-0.70
-8.00
-8.00
-0.70
-8.00
-8.00
-0.80
-7.00
+4.70 *
+12.00 *
+8.00 *
+0.90 *
+9.00 *
+8.00 *
+0.90 *
+9.00 *
+9.00 *
+0.80 *
+9.00 *
 0.00
 0.00
-0.70
-0.70
-3.70
 0.00
-1.20
-1.20
-1.00
-3.00 *
-42.00
-0.25 *
+0.00
+4.70 *
+13.00 *
+13.00 *
 11.00 *
-13.00 *
-13.00 *
-0.20
-13.00 *
-3.00
-0.35
-57.00
-13.00 *
-23.00
-16.00
-22.00
-19.00
-20.00
-20.00 *
-24.30 *
-5.00
-
-4.70
-8.00
-0.70
-7.00
-8.00
-0.80
-7.00
-8.00
-0.80
-8.00
-8.00
-0.00
-0.00
-0.00
-0.00
-3.70
-11.90
-40.00
-55.00
-51.50
-13.00 *
-0.20 *
-43.00
-1.10 *
-0.00
-0.00
-13.00 *
-0.00
-0.10
-13.00 *
-13.00 *
-12.00
-23.95 *
-14.00
-20.00
-19.00 *
-19.00
-20.35 *
-20.00
-27.65 *
-
-0.00
-11.00 *
-7.00
-8.00
-0.80
-8.00
-8.00
-0.80
-8.00
-7.00
-0.80
-0.00
-0.00
-0.00
-0.00
-0.00
-13.00 *
-13.00 *
-13.00 *
-6.50 *
-13.00 *
-13.00 *
-2.75 *
-13.00 *
-13.00 *
-13.00 *
-3.00
-0.00
-13.00 *
-12.00
-11.00
-0.35
-17.00 *
-1.70
-18.00 *
-20.30 *
-16.00
-20.00
-20.30 *
-20.00
-
-3.70
-11.00 *
-7.00
-0.80
-8.00
-7.00
-0.80
-8.00
-8.00
-0.70
-8.00
-0.00
-0.00
-0.00
-0.00
-3.70
-12.00
-12.00
-10.00
 0.40
-1.95 *
+1.95
+2.00 *
+13.00
 1.00 *
-13.00 *
-0.00
-0.00
-7.00
+1.00 *
+8.00 *
 0.10
+13.00
 13.00 *
-12.00
-0.35
-1.10
-19.00
+0.40 *
+1.20 *
+20.00 *
+23.00 *
+24.00 *
+26.00 *
+0.70 *
+20.00 *
 22.00
-23.00
-25.50 *
-0.00
-19.00
-22.00 *
-19.00 *
-0.70
+20.00 *
+1.70 *
+3.70 *
 
-Fassung gemäss Ziff. I der V des BLW vom 17. Aug. 2020, in Kraft seit 1. Sept. 2020
-(AS 2020 3595).
+Fassung gemäss Ziff. I der V des BLW vom 21. Sept. 2020, in Kraft seit 1. Okt. 2020
+(AS 2020 3871).
 
 916.01
 
 Agrareinfuhrverordnung
 
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
+Tarifnummer
 
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-1104.2932
 1104.3081
 1106.1010
 1107.1094
@@ -8293,8 +8237,69 @@ brutto
 1512.2110
 1513.1991
 1514.1110
+1515.1110
 
-1104.2933
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+3.70 *
+11.00 *
+2.70 *
+0.00
+4.70 *
+24.35
+0.00
+43.75
+0.10
+0.10
+77.15
+0.10
+0.10
+45.75
+0.10
+0.10
+45.75
+0.10
+0.10
+49.55
+0.10
+0.10
+53.20
+0.10
+0.10
+57.15
+0.10
+0.10
+21.50
+0.10
+0.10
+64.65
+0.10
+0.10
+42.90
+0.10
+0.10
+7.70 *
+15.70 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
 1104.3093
 1106.2010
 1107.2013
@@ -8348,8 +8353,69 @@ brutto
 1512.2910
 1513.2110
 1514.1910
+1515.1910
 
-1104.2993
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+0.00
+0.00
+2.70 *
+0.00
+5.70 *
+18.65
+6.70 *
+0.10
+61.80
+7.70 *
+0.10
+50.05
+5.00 *
+0.10
+60.00
+5.00 *
+0.10
+60.00
+0.00
+0.10
+65.60
+2.70 *
+0.10
+28.65
+9.70 *
+0.10
+71.40
+0.00
+0.10
+35.75
+11.70 *
+0.10
+57.15
+5.70 *
+0.10
+71.85
+0.00
+0.75 *
+3.70 *
+10.70 *
+1.00 *
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
 1105.1021
 1106.3010
 1107.2094
@@ -8403,8 +8469,69 @@ brutto
 1513.1110
 1513.2911
 1514.9110
+1515.2110
 
-1104.3070
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+9.70 *
+20.70 *
+2.70 *
+2.70 *
+0.00
+0.10
+0.10
+0.10
+56.80
+0.10
+0.10
+42.90
+0.10
+0.10
+52.90
+0.10
+0.10
+52.90
+0.10
+0.10
+58.30
+0.10
+0.10
+21.50
+0.10
+0.10
+64.30
+0.10
+0.10
+28.65
+0.10
+0.10
+50.05
+0.10
+0.10
+64.65
+0.00
+14.70 *
+6.70 *
+0.00
+2.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
 1105.2021
 1107.1013
 1108.1120
@@ -8458,213 +8585,55 @@ brutto
 1513.1911
 1513.2991
 1514.9910
+1515.2910
 
-24.30 *
-2.70
-10.00
-1.70
-0.00
-3.70
-24.35
-0.00
-43.75
-0.10
-0.10
-77.15
-0.10
-0.10
-45.75
-0.10
-0.10
-45.75
-0.10
-0.10
-49.55
-0.10
-0.10
-53.20
-0.10
-0.10
-57.15
-0.10
-0.10
-21.50
-0.10
-0.10
-64.65
-0.10
-0.10
-42.90
-0.10
-0.10
-6.70
-14.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
+Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
 
-21.00 *
-0.00
-0.00
-1.70
-0.00
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-4.00
-0.10
-60.00
-4.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
-0.00
-0.65
-2.70
-9.70
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-18.00
-8.70
-19.70
-1.70
-1.70
-0.00
-0.10
-0.10
-0.10
-56.80
-0.10
-0.10
-42.90
-0.10
-0.10
-52.90
-0.10
-0.10
-52.90
-0.10
-0.10
-58.30
-0.10
-0.10
-21.50
-0.10
-0.10
-64.30
-0.10
-0.10
-28.65
-0.10
-0.10
-50.05
-0.10
-0.10
-64.65
-0.00
-13.70
-5.70
-0.00
-2.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-2.70
-10.70
-1.70
-0.00
-3.70
+11.70 *
+2.70 *
+1.00 *
+4.70 *
 0.10
 0.10
 51.00
-6.70
+7.70 *
 0.10
 82.85
 0.00
 0.10
 52.90
-4.00
+5.00 *
 0.10
 52.90
-4.00
+5.00 *
 0.10
 58.30
-1.70
+2.70 *
 0.10
 60.35
-3.70
+4.70 *
 0.10
 64.30
-6.70
+7.70 *
 0.10
 28.65
-3.70
+4.70 *
 0.10
 71.85
-4.70
+5.70 *
 0.10
 50.05
-10.70
+11.70 *
 0.10
-2.70
-1.35
+3.70 *
+1.45 *
 0.00
 0.00
+1.00 *
 0.00
 0.00
 0.00
@@ -8683,33 +8652,8 @@ brutto
 
 916.01
 
-Landwirtschaftliche Produktion
+Tarifnummer
 
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-Tarifnummer Zollansatz
-je 100 kg
-brutto
-(CHF)
-[1]
-
-1515.1110
 1515.3010
 1515.9021
 1516.2010
@@ -8728,7 +8672,32 @@ brutto
 3505.1010
 3823.1210
 
-1515.1910
+Landwirtschaftliche Produktion
+
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+16.00 *
+0.00
+0.00
+2.00
+12.70 *
+9.70 *
+0.00
+0.00
+4.70 *
+
 1515.5011
 1515.9031
 1517.1010
@@ -8747,7 +8716,30 @@ brutto
 3505.2010
 3823.1910
 
-1515.2110
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+0.00
+0.00
+0.00
+0.00
+0.00
+1.00 *
+9.70 *
+16.00 *
+0.00
+7.00 *
+0.70 *
+2.00
+0.00
+9.00 *
+162.40 *
+12.70 *
+0.00
+
 1515.5020
 1515.9091
 1517.9010
@@ -8765,7 +8757,29 @@ brutto
 2309.9082
 3809.1010
 
-1515.2910
+Zollansatz Tarifnummer
+je 100 kg
+brutto
+(CHF)
+[1]
+
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+15.00 *
+0.00
+0.00
+0.00
+0.00
+3.70 *
+0.00
+8.80 *
+18.70 *
+
 1515.9011
 1516.1010
 1518.0011
@@ -8783,78 +8797,27 @@ brutto
 2309.9089
 3823.1110
 
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-15.00
-0.00
-0.00
-2.00
-11.70
-8.70
-0.00
-0.00
-3.70
+Zollansatz
+je 100 kg
+brutto
+(CHF)
+[1]
 
 0.00
 0.00
 0.00
 0.00
+10.00 *
 0.00
 0.00
-0.00
-8.70
-15.00
-0.00
-6.00
-0.00
-2.00
-0.00
-6.00 *
-161.40
-11.70
-0.00
-
+16.00 *
+4.00 *
 0.00
 0.00
 0.00
 0.00
-0.00
-0.00
-0.00
-0.00
-14.00
-0.00
-0.00
-0.00
-0.00
-2.70
-0.00
-8.05
-17.70
-
-0.00
-0.00
-0.00
-0.00
-0.00
-9.00
-0.00
-0.00
-15.00
-3.00
-0.00
-0.00
-0.00
-0.00
-8.05
-8.05
+8.80 *
+8.80 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -8937,7 +8900,27 @@ Samen von Stieren (Dosen/Anwendungseinheiten)
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
 
+3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
+Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
+Nummer des
+Zollkontingents
+[1]
+
+05
+
 63
+
+Erzeugnis
+[1]
+
+Tiere zum Schlachten,
+Fleisch vorwiegend auf der Basis von Raufutter produziert,
+von Rind, Pferd, Schaf und Ziege:
+
+Umfang des Zollkontingents (Tonnen)
+[1]
+
+22 500
 
 Bereinigt gemäss Ziff. I der V vom 20. Mai 2015 (AS 2015 1759), Ziff. I Abs. 1 der V
 vom 9. Dez. 2016 (AS 2016 4947), Ziff. II der V vom 18. Okt. 2017 (AS 2017 6107),
@@ -8952,15 +8935,10 @@ in Kraft seit 1. Sept. 2020 (AS 2020 3573).
 
 916.01
 
-Landwirtschaftliche Produktion
-
-3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
-Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
 Nummer des
 Zollkontingents
 [1]
 
-05
 05.1
 
 05.2
@@ -8984,14 +8962,15 @@ Zollkontingents
 06.2
 06.3
 
+06.4
+
 64
+
+Landwirtschaftliche Produktion
 
 Erzeugnis
 [1]
 
-Tiere zum Schlachten,
-Fleisch vorwiegend auf der Basis von Raufutter produziert,
-von Rind, Pferd, Schaf und Ziege:
 Luftgetrocknetes Trockenfleisch
 Inbegriffen im präferenziellen Zollkontingent Nr. 102 von
 200 t netto gemäss Freihandelsverordnung 1 vom
@@ -9030,11 +9009,14 @@ Blasen- und Lachsschinken
 Inbegriffen im präferenziellen Zollkontingent 301 von
 3715 t netto gemäss Freihandelsverordnung 1 vom 18. Juni
 2008
+Übriges Fleisch vorwiegend auf der Basis
+von Kraftfutter produziert:
+von Geflügel, inklusive Geflügelkonserven und
+Schlachtnebenprodukte von Geflügel
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
-22 500
 187
 
 770
@@ -9060,6 +9042,10 @@ Umfang des Zollkontingents (Tonnen)
 71
 3148
 
+50 698
+42 200
+[2]
+
 916.01
 
 Agrareinfuhrverordnung
@@ -9068,22 +9054,11 @@ Nummer des
 Zollkontingents
 [1]
 
-06.4
-
 Erzeugnis
 [1]
 
 Umfang des Zollkontingents (Tonnen)
 [1]
-
-Übriges Fleisch vorwiegend auf der Basis
-von Kraftfutter produziert:
-von Geflügel, inklusive Geflügelkonserven und
-Schlachtnebenprodukte von Geflügel
-
-50 698
-42 200
-[2]
 
 vom Schwein, inklusive Pâté und Fleischgranulat
 zur Suppenherstellung sowie Schlachtschweine
@@ -9103,28 +9078,18 @@ Nummer des
 Zollkontingents
 [1]
 
-07
-
 Erzeugnis
 [1]
+
+07
 
 Milch und Milchprodukte der Unterkapitel 0401 bis 0406
 des Generaltarifs [2], in Milchäquivalenten
 davon:
 
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-527 000
-(Liter je Tag)
-
 07.1
 
 Milch aus den Freizonen
-
-62 128
-[3]
-(Tonnen)
 
 07.2
 07.3
@@ -9148,6 +9113,16 @@ für 2020: ab 1. September bis 31. Dezember 2020
 Übrige Milchprodukte
 Kasein
 
+Umfang des Zollkontingents (Tonnen)
+[1]
+
+527 000
+(Liter je Tag)
+
+62 128
+[3]
+(Tonnen)
+
 07.4.2
 
 300
@@ -9161,22 +9136,6 @@ Kasein
 697
 [5]
 
-65
-
-916.01
-
-Nummer des
-Zollkontingents
-[1]
-
-Landwirtschaftliche Produktion
-
-Erzeugnis
-[1]
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
 [2] ohne 0401.1090, 0401.2090, 0402.2119, 0402.2919, 0403.1010
 (Bundesgesetz vom 13. Dezember 1974 über die Ein- und Ausfuhr von Erzeugnissen aus
@@ -9185,6 +9144,12 @@ Landwirtschaftsprodukten; SR 632.111.72), 0403.1099, 0403.9049, 0403.9059,
 [3] in Milchäquivalenten: 23 360 Tonnen pro Jahr
 [4] in Milchäquivalenten: 26 240 Tonnen
 [5] Die Überschreitung der Zollkontingentsmenge ist möglich
+
+65
+
+916.01
+
+Landwirtschaftliche Produktion
 
 5. Marktordnung Eier und Eiprodukte
 Nummer des
@@ -9249,15 +9214,9 @@ Schnittblumen
 
 4590
 
-[1] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-66
-
 [1]
 
-916.01
-
-Agrareinfuhrverordnung
+[1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
 7. Marktordnung Kartoffeln und Kartoffelprodukte
 Nummer des
@@ -9274,10 +9233,9 @@ Zollkontingents
 14.3.2
 14.4
 
-Erzeugnis
-[1]
+66
 
-Umfang des Zollkontingents (Tonnen)
+Erzeugnis
 [1]
 
 Kartoffeln und Kartoffelprodukte, davon:
@@ -9294,6 +9252,9 @@ Vorübergehende Erhöhung des Teilzollkontingents
 für 2020: ab 1. Mai bis 15. Juli 2020
 Kartoffelprodukte
 
+Umfang des Zollkontingents (Tonnen)
+[1]
+
 23 750
 4 000
 2 500
@@ -9303,6 +9264,20 @@ Kartoffelprodukte
 8 000
 9500
 4 000
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingents
+[1]
+
+Erzeugnis
+[1]
+
+Umfang des Zollkontingents (Tonnen)
+[1]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
@@ -9344,12 +9319,6 @@ Umfang des Zollkontingents (Tonnen)
 
 4500
 
-67
-
-916.01
-
-Landwirtschaftliche Produktion
-
 10. Marktordnung Frisches Obst
 Nummer des
 Zollkontingents
@@ -9385,6 +9354,12 @@ Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
 an die zu verteilende Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 [3] Ohne Produkte zur industriellen Weiterverarbeitung
+
+67
+
+916.01
+
+Landwirtschaftliche Produktion
 
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
@@ -9437,8 +9412,6 @@ für 2017
 
 Grobgetreide zur menschlichen Ernährung
 
-68
-
 Umfang des Zollkontingents (Tonnen)
 [1]
 
@@ -9449,18 +9422,6 @@ Umfang des Zollkontingents (Tonnen)
 30 000
 70 000
 [2]
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingents
-
-Erzeugnis
-
-916.01
-
-Umfang des Zollkontingents (Tonnen)
-[1]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
 nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der
@@ -9495,11 +9456,11 @@ Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilen
 Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-69
+68
 
 916.01
 
-Landwirtschaftliche Produktion
+Agrareinfuhrverordnung
 
 Anhang 464
 (Art. 31 Abs. 2)
@@ -9525,26 +9486,27 @@ Periode für die Einfuhr zum Kontingentszollansatz
 
 64
 
-70
-
 Fassung gemäss Ziff. I der V des BLW vom 6. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6417).
 
-Agrareinfuhrverordnung
-
-916.01
-Anhang 565
-
-65
-
-Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
-(AS 2014 979).
-
-71
+69
 
 916.01
 
 Landwirtschaftliche Produktion
+
+Anhang 565
+
+65
+
+70
+
+Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
+(AS 2014 979).
+
+916.01
+
+Agrareinfuhrverordnung
 
 Anhang 666
 (Art. 50)
@@ -9571,11 +9533,6 @@ h. Weiss- und Rotwein sowie Traubensaft
 
 66
 
-72
-
-Bereinigt gemäss Ziff. II der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
-(AS 2019 3617).
-
 5.–
 5.–
 5.–
@@ -9585,9 +9542,15 @@ Bereinigt gemäss Ziff. II der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
 5.–
 3.–
 
-Agrareinfuhrverordnung
+Bereinigt gemäss Ziff. II der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3617).
+
+71
 
 916.01
+
+Landwirtschaftliche Produktion
+
 Anhang 7
 (Art. 53)
 
@@ -9597,12 +9560,6 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 67
 
+72
+
 Die Änderungen können unter AS 2011 5325 konsultiert werden.
-
-73
-
-916.01
-
-74
-
-Landwirtschaftliche Produktion
