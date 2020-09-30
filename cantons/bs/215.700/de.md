@@ -1,418 +1,514 @@
 ---
 jurisdiction: "BS"
 number: "215.700"
-title: "Normalarbeitsvertrag für Hauspersonal im Kanton Basel-Stadt"
+title: "Normalarbeitsvertrag für Arbeitnehmende im Haushalt einschliesslich der 24-Stunden-Betreuung im Kanton Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.700/versions/2889/show_as_json"
+version: "2020-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/215.700/versions/6228/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4414"
 format: "lexwork"
 ---
 
 215.700
 
-Normalarbeitsvertrag für Hauspersonal im Kanton Basel-Stadt
+Normalarbeitsvertrag für Arbeitnehmende im Haushalt einschliesslich der 24-Stunden-Betreuung im Kanton Basel-Stadt
 
-Vom 20. November 1990 (Stand 1. Januar 2009)
+(NAV Haushalt BS)
+
+Vom 25. August 2020 (Stand 1. Oktober 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf Art. 359 Abs. 2 des Schweizerischen Obligationenrechts vom 30. März 1911[^1] und § 215 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuchvom 27. April 1911[^2],
+gestützt auf Art. 359 Abs. 2 des Schweizerischen Obligationenrechts (OR) vom 30. März 1911[^1] und § 215 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911[^2],
 
-erlässt folgenden Normalarbeitsvertrag für Hauspersonal im Kanton Basel-Stadt:
+beschliesst:
 
-# I. Geltungsbereich und Begriffsdefinitionen
+# I. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich
+###### § 1 Räumlicher Geltungsbereich
 
-<sup>1</sup> Die Bestimmungen dieses Normalarbeitsvertrages finden Anwendung auf die im Kanton bestehenden Arbeitsverhältnisse zwischen Personen, die ausschliesslich oder überwiegend hauswirtschaftliche Arbeiten in einem privaten Haushalt oder in einem Kollektivhaushalt (Pension, Apartmenthaus, Anstalt, Heim, Krankenhaus) verrichten (nachstehend Hauspersonal genannt), und ihren Arbeitgeberinnen und Arbeitgebern (nachstehend Arbeitgeberschaft genannt), sofern die Arbeitszeit bei der gleichen Arbeitgeberschaft mehr als vier Stunden pro Woche beträgt.
+<sup>1</sup> Die Bestimmungen dieses Normalarbeitsvertrages finden Anwendung im Kanton Basel-Stadt.
 
-<sup>2</sup> Hauswirtschaftliche Praktika sowie Au-pair-Verhältnisse sind eingeschlossen, soweit sich aus der besonderen Natur dieser Anstellungsverhältnisse keine Abweichungen zwingend ergeben, sofern kein schriftlicher Vertrag auf der Basis der Richtlinien einer anerkannten schweizerischen Vermittlungsstelle vorliegt.
+###### § 2 Persönlicher Geltungsbereich
 
-<sup>3</sup> Dieser Normalarbeitsvertrag ist nicht anwendbar auf vom Kanton vertraglich geregelte Lehrverhältnisse sowie auf Arbeitsverhältnisse des Bundes, des Kantons, der Gemeinden sowie der Landwirtschaft.
+<sup>1</sup> Dieser Normalarbeitsvertrag findet Anwendung auf Arbeitsverhältnisse zwischen Personen, die ausschliesslich oder überwiegend hauswirtschaftliche Tätigkeiten in einem privaten Haushalt verrichten (nachstehend Arbeitnehmende genannt), und ihren Arbeitgeberinnen und Arbeitgebern (nachstehend Arbeitgebende genannt).
 
-<sup>4</sup> Das Einigungsamt[^3] kann einen Betrieb, dessen Personal mehrheitlich nicht unter den Geltungsbereich dieses Normalarbeitsvertrages fällt, auf schriftlich begründeten Antrag hin von der Anwendbarkeit dieses Normalarbeitsvertrages für sein Hauspersonal befreien, wenn die Gleichstellung des Hauspersonals mit dem übrigen Personal im Durchschnitt nicht zu einer Verschlechterung der Anstellungsbedingungen des Hauspersonals führt.
+<sup>2</sup> Der Normalarbeitsvertrag gilt insbesondere auch für hauswirtschaftliche Praktika sowie für Au-Pair-Verhältnisse, soweit keine abweichenden Regelungen bestehen.
 
-###### § 2 Begriffsdefinitionen
+###### § 3 Persönlicher Geltungsbereich im Rahmen der 24-Stunden-Betreuung
 
-<sup>1</sup> Als Hauspersonal gelten alle Arbeitnehmerinnen und Arbeitnehmer im Sinne von § 1 Abs. 1 und 2, gleichgültig, ob sie bei der Arbeitgeberschaft wohnen oder nicht.
+<sup>1</sup> Dieser Normalarbeitsvertrag ist auch anwendbar auf Arbeitnehmende, die im Rahmen einer 24-Stunden-Betreuung Leistungen in einem privaten Haushalt erbringen und in der Regel im Haushalt der zu betreuenden Person wohnen.
 
-<sup>2</sup> Als hauswirtschaftliche Arbeiten im Sinne von § 1 Abs. 1 gelten insbesondere:
+<sup>2</sup> Jugendliche können nicht für diese Art der Betreuung angestellt werden.
 
-– Reinigung des Haushaltes;
+###### § 4 Ausnahmen vom persönlichen Geltungsbereich
 
-– Besorgung der Wäsche;
+<sup>1</sup> Von diesem Normalarbeitsvertrag ausgenommen sind Arbeitsverhältnisse zwischen Personen, die zueinander in folgender Beziehung stehen:
 
-– Allgemeine Pflege des Haushaltes;
+- a) Ehefrau und Ehemann;
+- b) eingetragene Partnerinnen oder eingetragene Partner;
+- c) Verwandte in gerader Linie und deren Ehegatten, deren eingetragene Partnerinnen oder eingetragene Partner;
+- d) Lebenspartnerinnen und Lebenspartner, die im selben Haushalt leben.
 
-– Kochen.
+<sup>2</sup> Dieser Normalarbeitsvertrag gilt ausserdem nicht für:
 
-# II. Allgemeine gegenseitige Pflichten
+- a) Arbeitnehmende, die ausschliesslich zur Beaufsichtigung von Kindern beschäftigt werden;
+- b) für landwirtschaftliche Arbeitsverhältnisse;
+- c) für hauswirtschaftliche Arbeitsverhältnisse, die dem öffentlichen Recht des Bundes, der Kantone, der Gemeinden, einem Gesamtarbeitsvertrag oder einem spezifischeren Normalarbeitsvertrag unterstehen;
+- d) Personen, die bei einer öffentlich-rechtlichen Organisation oder bei einer gemeinnützigen Organisation mit öffentlichem Auftrag angestellt sind;
+- e) Personen, die familienextern Kinder betreuen (Tagesfamilien, Mittagstisch).
 
-###### § 3 Pflichten der Arbeitgeberschaft
+###### § 5 Sachlicher Anwendungsbereich
 
-<sup>1</sup> Die Arbeitgeberschaft hat die Persönlichkeit des Hauspersonals, namentlich auch die körperliche und seelische Integrität, zu achten und zu schützen (Art. 328 OR). Dies gilt in besonderem Masse für jugendliches Hauspersonal. Bei der Festsetzung der Hausordnung hat die Arbeitgeberschaft auf die Interessen des Hauspersonals angemessen Rücksicht zu nehmen. Gegen Unfallgefahren trifft sie die nötigen und zumutbaren Schutzmassnahmen (Art. 328 Abs. 2 OR, Art. 82 UVG).
+<sup>1</sup> Als hauswirtschaftliche Tätigkeiten gelten Arbeiten, die der allgemeinen Pflege des Haushalts dienen, insbesondere:
 
-<sup>2</sup> Auf Schwangere ist besonders Rücksicht zu nehmen. Sie dürfen auf blosse Anzeige hin von der Arbeit wegbleiben oder diese verlassen. Die Notwendigkeit der Beibringung eines ärztlichen Zeugnisses richtet sich nach § 13 Abs. 3. In privaten Haushalten tätige Wöchnerinnen dürfen während sechs Wochen nach ihrer Niederkunft nicht beschäftigt werden. Für Kollektivhaushalte wird auf das Arbeitsgesetz und die zugehörigen Verordnungen verwiesen.
+- a) Reinigungsarbeiten;
+- b) Besorgung der Wäsche;
+- c) Einkaufen;
+- d) Kochen;
+- e) Mithilfe bei der Betreuung von Kindern, Betagten und Kranken;
+- f) Unterstützung von Betagten und Kranken in der Alltagsbewältigung;
+- g) Hausdienst und leichte Gartenarbeit.
 
-<sup>3</sup> Bei Hauspersonal, das über ein Unternehmen für temporäre Arbeit angestellt wird, trägt dieses Unternehmen die Pflichten der Arbeitgeberschaft. Zusätzlich ist der Einsatzhaushalt für die Einhaltung derjenigen Fürsorgepflichten verantwortlich, die sich aus der Arbeitsleistung am Arbeitsort ergeben. Es wird ebenfalls auf die Bestimmungen des Arbeitsgesetzes und der zugehörigen Verordnungen hingewiesen.
+<sup>2</sup> Ärztliche oder medizinische Pflege im Sinne der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 sind keine solchen hauswirtschaftlichen Leistungen.
 
-###### § 4 Pflichten des Hauspersonals
+###### § 6 Ergänzendes Recht
 
-<sup>1</sup> Das Hauspersonal ist verpflichtet, seine Tätigkeit sorgfältig auszuüben. Es hat sich an die Hausordnung zu halten und ist zur Verschwiegenheit verpflichtet (Art. 321a OR).
+<sup>1</sup> Soweit dieser Normalarbeitsvertrag keine Bestimmungen enthält und die Parteien keine zulässigen schriftlichen Abreden getroffen haben, finden die Bestimmungen des OR und weiterer Spezialgesetze Anwendung. Für ausländische Arbeitnehmende gelten zusätzlich die besonderen für sie anwendbaren Bestimmungen.
 
-###### § 5 Arbeitsort
+###### § 7 Aushändigung des Normalarbeitsvertrages
 
-<sup>1</sup> Für Arbeiten ausserhalb des üblichen Arbeitsortes ist die Zustimmung des Hauspersonals erforderlich.
+<sup>1</sup> Arbeitgebende haben den Arbeitnehmenden bei Beginn des Arbeitsverhältnisses je ein Exemplar dieses Normalarbeitsvertrages sowie der Verordnung über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft (NAV Hauswirtschaft Bund) vom 20. Oktober 2010 auszuhändigen.
 
-###### § 6 Teilzeitangestellte
+<sup>2</sup> Diese Pflicht besteht auch bei Änderungen dieses Normalarbeitsvertrages oder des NAV Hauswirtschaft Bund.
 
-<sup>1</sup> Das nur während eines Teiles der normalen Arbeitszeit regelmässig beschäftigte Hauspersonal hat im Verhältnis zur geleisteten Arbeitszeit dieselben Rechte und Pflichten wie das vollbeschäftigte Hauspersonal, sofern dieser Normalarbeitsvertrag hiefür keine besondere Regelung trifft oder sich Abweichungen aus der Natur des Teilzeitarbeitsverhältnisses zwingend ergeben.
+###### § 8 Geheimhaltungspflicht
 
-# III. Arbeits- und Ruhezeit, Freizeit, Ferien
+<sup>1</sup> Die Arbeitnehmenden sind verpflichtet, über alle Geschäftsverhältnisse und Personendaten, von denen sie durch ihre Tätigkeit Kenntnis erlangen, Stillschweigen zu bewahren.
 
-###### § 7 Arbeits- und Ruhezeit
+<sup>2</sup> Die Geheimhaltungspflicht gilt während der Dauer des Arbeitsverhältnisses. Sie gilt auch nach Beendigung des Arbeitsverhältnisses, soweit dies zur Wahrung der berechtigten Interessen der Arbeitgebenden erforderlich ist.
 
-<sup>1</sup> Sofern nichts anderes vereinbart ist, beträgt die wöchentliche Arbeitszeit 42 Stunden.
+<sup>3</sup> Es gelten überdies die Bestimmungen des Bundesgesetzes über den Datenschutz (DSG) vom 19. Juni 1992.
 
-<sup>2</sup> Wohnt das Hauspersonal bei der Arbeitgeberschaft, so dauert die tägliche Arbeitszeit, mit Einschluss der Essenszeit sowie der Zeit für das Besorgen des Zimmers und der persönlichen Wäsche, in der Regel höchstens neun Stunden und soll um 19.00 Uhr beendet sein. Zum Hüten der Kinder am Abend darf das Hauspersonal höchstens zweimal in der Woche angehalten werden. Die Hütezeit gilt als Arbeitszeit und ist zu kompensieren oder als Überzeit zu entschädigen.
+# II. Schutzbestimmungen
 
-<sup>3</sup> An ganzen Arbeitstagen ist dem Hauspersonal eine zusammenhängende Ruhepause von einer bis zweieinhalb Stunden zu gewähren.
+###### § 9 Arbeitssicherheit und Arbeitshygiene
 
-<sup>4</sup> Nachtarbeit ist mit einem Zuschlag von 25% auf den Bruttolohn zu entschädigen. Als Nachtarbeit gilt die Zeit zwischen 21.00 und 06.00 Uhr.
+<sup>1</sup> Arbeitgebende sind verpflichtet, ausreichende Massnahmen zur Gewährleistung der Arbeitshygiene und der Arbeitssicherheit zu ergreifen, um die Gesundheit und das Leben der Arbeitnehmenden zu schützen. Die Arbeitnehmenden sind verpflichtet, diese Massnahmen zu beachten und zu unterstützen.
 
-<sup>5</sup> Werden über die vereinbarte Arbeitszeit hinaus Überstunden angeordnet, so ist das Hauspersonal zu deren Leistung so weit verpflichtet, als es diese zu leisten vermag und sie ihm nach Treu und Glauben zugemutet werden können. Die Arbeitgeberschaft hat, sofern das Hauspersonal nicht mit der Ausgleichung der Überstunden durch Freizeit von mindestens gleicher Dauer einverstanden ist, für die Überstundenarbeit Lohn zu entrichten, der sich nach dem Bruttolohn bemisst. Für Überstunden, welche unter Einschluss der normalen Arbeitszeit 42 Wochenstunden übersteigen, ist ein Zuschlag von mindestens 25% zu entrichten (vgl. Art. 321c OR).
+###### § 10 Schwangere Frauen und stillende Mütter
 
-###### § 8 Arbeit an Sonntagen
+<sup>1</sup> Für schwangere Frauen und stillende Mütter gelten die Schutzbestimmungen des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG) vom 13. März 1964 und seiner Verordnungen analog.
 
-<sup>1</sup> Über die allfällige Arbeit an Sonntagen und an gesetzlichen Feiertagen ist eine besondere Absprache zu treffen. Solche Arbeit ist auf das dringend Notwendige zu beschränken. Der zu entrichtende Lohn bemisst sich nach dem Bruttolohn und einem Zuschlag von mindestens 50%.
+###### § 11 Jugendliche
 
-<sup>2</sup> Bei Arbeitsverhältnissen, die ausschliesslich für die Arbeitsleistung an Sonntagen und an gesetzlichen Feiertagen eingegangen werden oder solche Arbeit fest einbeziehen, kann der Lohnzuschlag direkt im entsprechend höheren Lohn enthalten sein.
+<sup>1</sup> Für Jugendliche gelten die Schutzbestimmungen des ArG und der Verordnung 5 zum Arbeitsgesetz (Jugendarbeitsschutzverordnung, ArGV 5) vom 28. September 2007 analog.
 
-<sup>3</sup> Hauspersonal, das an Sonn- und Feiertagen beschäftigt wird, ist die nötige freie Zeit zum Besuch des Gottesdienstes zu gewähren, wobei die Arbeitgeberschaft auf die einzelnen Konfessionen Rücksicht zu nehmen hat.
+# III. Probezeit und Beendigung des Arbeitsverhältnisses
 
-###### § 9 Freizeit
+###### § 12 Probezeit
 
-<sup>1</sup> Jede Woche sind dem Hauspersonal zwei freie Tage zu gewähren, in der Regel der Sonntag sowie ein freier Werktag oder zwei halbe freie Werktage, in der Regel nachmittags ab 14 Uhr, ohne Arbeitsverpflichtung am Abend.
+<sup>1</sup> Beim unbefristeten Arbeitsverhältnis gilt der erste Monat nach Antritt der Arbeit als Probezeit.
 
-<sup>2</sup> Wo die Verhältnisse die Freigabe des ganzen Sonntags nicht regelmässig erlauben, ist ein Werktag als entsprechender wöchentlicher Ruhetag einzuräumen.
+<sup>2</sup> Ist das Arbeitsverhältnis befristet, beträgt die Probezeit:
 
-<sup>3</sup> Mindestens einmal im Monat ist die wöchentliche Freizeit von zwei Tagen zusammenhängend zu gewähren.
+- a) eine Woche bei einer Vertragsdauer von bis zu drei Monaten;
+- b) zwei Wochen bei einer Vertragsdauer von bis zu sechs Monaten oder
+- c) bei Arbeitsverhältnissen, die für länger als sechs Monate eingegangen sind, einen Monat.
 
-<sup>4</sup> Das bei der Arbeitgeberschaft wohnende Hauspersonal hat auch an den freien Tagen und Halbtagen gemäss Abs. 1 hiervor Anspruch auf die übliche Verpflegung. Auf seinen Wunsch ist an deren Stelle eine Barvergütung für nicht bezogene Mahlzeiten zu gewähren, die sich nach den Ansätzen der AHV richtet.
+<sup>3</sup> Durch schriftliche Abrede darf die Probezeit bei unbefristeten Arbeitsverhältnissen und bei befristeten Arbeitsverhältnissen, die für länger als sechs Monate eingegangen sind, höchstens auf drei Monate verlängert werden.
 
-<sup>5</sup> Das Hauspersonal kann im Rahmen der Hausordnung über seine Freizeit einschliesslich des Feierabends nach seinem Ermessen verfügen.
+###### § 13 Kündigung
 
-<sup>6</sup> Die für Arzt- und Zahnarztbesuche sowie ärztlich verordnete Therapie während der üblichen Arbeitszeit erforderliche Zeit darf nicht an der Freizeit abgezogen werden.
+<sup>1</sup> Nach Ablauf der Probezeit kann das Arbeitsverhältnis jeweils auf das Ende eines Monats gekündigt werden. Die Kündigung hat schriftlich zu erfolgen und ist auf Verlangen der anderen Partei zu begründen.
 
-###### § 10 Weiterbildung
+<sup>2</sup> Während der Probezeit kann das Arbeitsverhältnis mit einer Kündigungsfrist von sieben Tagen aufgelöst werden.
 
-<sup>1</sup> Die Arbeitgeberschaft fördert die berufliche Weiterbildung des Hauspersonals. Berufsbezogene Weiterbildung, die auf Veranlassung der Arbeitgeberschaft erfolgt, gilt als Arbeitszeit.
+<sup>3</sup> Die Kündigungsfrist beträgt nach Ablauf der Probezeit:
 
-###### § 11 Ferien
+- a) im 1. Dienstjahr einen Monat;
+- b) im 2. bis 9. Dienstjahr zwei Monate;
+- c) ab dem 10. Dienstjahr drei Monate.
 
-<sup>1</sup> Das Hauspersonal hat Anspruch auf folgende bezahlte Ferien pro Jahr:
+<sup>4</sup> Soll das befristete Arbeitsverhältnis nach Ablauf der Probezeit kündbar sein, so bedarf dies zusätzlich der schriftlichen Vereinbarung zwischen den Vertragsparteien.
 
-- a) bis zum vollendeten 20. Altersjahr
-- b) nach dem vollendeten 50. Altersjahr
-- c) alles übrige Hauspersonal
+<sup>5</sup> Bei wiederkehrenden Anstellungen bei gleichen Arbeitgebenden wird auf die Gesamtdauer der Arbeitsbeziehungen abgestellt.
 
-<sup>2</sup> Gesetzliche Feiertage dürfen nicht auf die Ferien angerechnet werden.
+<sup>6</sup> Vorbehalten bleiben die zwingenden Bestimmungen über den Kündigungsschutz (missbräuchliche Kündigung, Kündigung zur Unzeit sowie die fristlose Auflösung des Arbeitsverhältnisses) gemäss den Art. 336 ff. OR.
 
-<sup>3</sup> Die Arbeitgeberschaft und das Hauspersonal bestimmen den Zeitpunkt der Ferien gemeinsam unter angemessener Berücksichtigung der beiderseitigen Interessen. Die Ferien sind im Verlauf des betreffenden Dienstjahres zu gewähren. Ausnahmen hiervon sind im gegenseitigen Einverständnis möglich und schriftlich festzuhalten. Wenigstens zwei Wochen der Ferien müssen zusammenhängen (Art. 329c OR).
+###### § 14 Tod oder Heimeintritt der zu betreuenden Person im Rahmen der 24-Stunden-Betreuung
 
-<sup>4</sup> Während der Ferien muss der Lohn sowie die Naturallohnentschädigung nach den Ansätzen der AHV gewährt werden (Art. 329d OR). Die Naturallohnentschädigung ist in jedem Fall vor Antritt der Ferien zu bezahlen, der Barlohn kann sowohl am üblichen Zahltag als auch zusammen mit der Naturallohnentschädigung im Voraus geleistet werden.
+<sup>1</sup> Bei 24-Stunden-Betreuungsverhältnissen erlischt das Arbeitsverhältnis mit dem Tod oder Heimeintritt der zu betreuenden Person.
 
-<sup>5</sup> Die Zeit, während welcher sich das Hauspersonal mit der Arbeitgeberschaft auf Reisen oder in den Ferien befindet, gilt nicht als Ferienzeit.
+<sup>2</sup> Arbeitnehmende haben Anspruch auf eine Entschädigung in der Höhe dessen, was sie während eines Monats an Lohn erhalten hätten. Beim Tod der zu betreuenden Person richtet sich der Anspruch gegen die Erbschaft.
 
-# IV. Entlöhnung, Schadenersatz
+<sup>3</sup> Übersteigt der infolge vorzeitiger Beendigung des Arbeitsverhältnisses erwachsene Schaden die Entschädigung gemäss Abs. 2, so kann angemessener Ersatz verlangt werden.
 
-###### § 12 Barlohn und Naturallohn
+###### § 15 Kündigung der Unterkunft
 
-<sup>1</sup> Es ist ein Bruttolohn zu vereinbaren, welcher die Gesamtentschädigung für die normalerweise zu leistenden Arbeitsstunden exkl. Nacht- und Sonntagszuschläge umfasst. Soweit Unterkunft und Verpflegung gewährt werden, erfolgen für die entsprechenden Naturalleistungen Abzüge vom Bruttolohn nach den Ansätzen der AHV.
+<sup>1</sup> Stellen die Arbeitgebenden den Arbeitnehmenden eine Unterkunft zur Verfügung, so sind für die Kündigung die Vorschriften zum Mietrecht (Art. 266 ff. OR) einzuhalten.
 
-<sup>2</sup> Der Bruttolohn ist bei Abschluss des Arbeitsverhältnisses schriftlich zu vereinbaren. Das Einigungsamt[^4] erlässt Richtlinien, in denen angemessene Mindestlöhne empfohlen werden. Er soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten des Hauspersonals entsprechen und ortsüblich sein. Er ist regelmässig zu überprüfen und unter Berücksichtigung der Leistungen und der Dienstjahre des Hauspersonals sowie einer allfälligen Teuerung neu festzusetzen.
+<sup>2</sup> Das Erlöschen des Rechtes auf Benützung der Unterkunft muss den betroffenen Arbeitnehmenden gemäss den Art. 266l bis 266n OR durch schriftliche Kündigung auf dem vom Kanton genehmigten Formular durch die Arbeitgebenden eröffnet werden.
 
-<sup>3</sup> Kann der Naturallohn (Unterkunft und Verpflegung) vorübergehend nicht vereinbarungsgemäss geleistet werden, so tritt an seine Stelle eine entsprechende Barvergütung nach den Ansätzen der AHV.
+###### § 16 Zeugnis
 
-<sup>4</sup> Wohnt das Hauspersonal bei der Arbeitgeberschaft, so hat es Anspruch auf ein eigenes Zimmer. Dieses muss den gesundheitlichen Anforderungen an Wohnräume entsprechen, ein Fenster ins Freie haben, verschliessbar und heizbar sein, ein Bett sowie einen verschliessbaren Schrank zur alleinigen Benützung und das übrige notwendige Mobiliar enthalten. Die Arbeitgeberschaft hat für die regelmässige Abgabe sauberer Bettwäsche besorgt zu sein (Art. 328a OR).
+<sup>1</sup> Die Arbeitnehmenden können von den Arbeitgebenden jederzeit ein Zeugnis verlangen, das sich über Art und Dauer des Arbeitsverhältnisses sowie über Leistungen und Verhalten ausspricht.
 
-<sup>5</sup> Fallen im Auftrage der Arbeitgeberschaft Reise- oder Transportkosten an, so sind diese dem Hauspersonal durch die Arbeitgeberschaft zu vergüten.
+<sup>2</sup> Auf besonderes Verlangen der Arbeitnehmenden hat sich das Zeugnis auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
 
-<sup>6</sup> Die Kost des Hauspersonals muss gesund und ausreichend sein (Art. 328a OR).
+<sup>3</sup> Spätestens am letzten Tag des Arbeitsverhältnisses hat der Arbeitgebende das Arbeitszeugnis unaufgefordert auszuhändigen.
 
-<sup>7</sup> Die Lohnzahlung erfolgt jeweils am Ende des Kalendermonats. Dem Hauspersonal ist bei der Ausrichtung des Lohnes eine schriftliche Lohnabrechnung abzugeben (Art. 323b OR).
+# IV. Arbeits- und Ruhezeit, Freie Tage und Ferien
 
-###### § 13 Lohn bei unverschuldeter Verhinderung des Hauspersonals
+###### § 17 Arbeitszeit
 
-<sup>1</sup> Wird das Hauspersonal aus Gründen, die in seiner Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne sein Verschulden an der Arbeitsleistung verhindert, so hat es in folgendem Umfang Anspruch auf Unterhalt, Pflege und Lohn (Art. 324a OR):
+<sup>1</sup> Arbeitszeit ist die Zeit, während der die Arbeitnehmenden aktive Arbeitseinsätze, namentlich hauswirtschaftliche Tätigkeiten, verrichten. Die Kinderbetreuung gilt ebenfalls als Arbeitszeit.
 
-- a) bis zu einer Arbeitsdauer von drei Monaten, vorbehältlich lit. b
-- b) bis zu einer Arbeitsdauer von drei Monaten, wenn ein Arbeitsverhältnis für mehr als drei Monate vereinbart ist
-- c) bei einer Arbeitsdauer von mehr als drei Monaten im 1. Dienstjahr
-- d) im 2. und 3. Dienstjahr
-- e) im 4. und 10. Dienstjahr
-- f) im 11. und 15. Dienstjahr
-- g) im 16. bis 20. Dienstjahr
-- h) nach mehr als 20 Dienstjahren
+<sup>2</sup> Sofern nichts anderes vereinbart ist, beträgt die wöchentliche Arbeitszeit 42 Stunden. Sie beträgt höchstens zehn Stunden pro Tag und endet in der Regel mit der Tagesarbeit um 20.00 Uhr. Die wöchentliche Höchstarbeitszeit beträgt 50 Stunden.
 
-<sup>2</sup> Bei Schwangerschaft und Niederkunft der Hausangestellten hat die Arbeitgeberschaft den Lohn im gleichen Umfang zu entrichten.
+<sup>3</sup> Die tägliche Arbeitszeit, Präsenzzeit und Ruhezeit sind entweder schriftlich zu vereinbaren oder in Einsatzplänen mindestens zwei Wochen im Voraus festzulegen.
 
-<sup>3</sup> Die Arbeitgeberschaft kann vom Hauspersonal ein ärztliches Zeugnis verlangen, wenn dieses aus gesundheitlichen Gründen (im Sinne von Abs. 1 und 2) während mehr als drei Tagen an der Arbeitsleistung verhindert ist.
+###### § 18 Präsenzzeit
 
-<sup>4</sup> Wohnt das Hauspersonal nicht bei der Arbeitgeberschaft, entfällt der Anspruch auf Pflege.
+<sup>1</sup> Die Zeit, während der sich die Arbeitnehmenden im Haushalt oder in den Räumen der zu betreuenden Person aufhalten, ohne dass ein aktiver Arbeitseinsatz erfolgt, während der sie sich aber der zu betreuenden Person zur Verfügung halten müssen, gilt als Präsenzzeit.
 
-###### § 14 Bezahlte Absenzen
+<sup>2</sup> Als Präsenzzeit gilt auch die Rufbereitschaft, während der die Arbeitnehmenden ausserhalb des Hauses sein dürfen, bei Bedarf jederzeit telefonisch erreichbar und längstens innert 30 Minuten am Einsatzort sein müssen.
 
-<sup>1</sup> Das Hauspersonal hat bei folgenden Ereignissen Anrecht auf Freizeit, ohne dass ihm diese Tage an die Ferien oder die freien Tage angerechnet werden:
+###### § 19 Pausen
 
-- a) Heirat des Hauspersonals.
-- b) Heirat von Söhnen, Töchtern, Geschwistern, Grosskindern
-- c) Niederkunft der Gattin oder Partnerin eines Hausangestellten
-- d) Erkrankung von Angehörigen, sofern es an der notwendigen Betreuung fehlt
-- e) Todesfall von Ehegatte, Kindern, Eltern, Schwiegereltern, Geschwistern oder von Personen, die im gleichen Haushalt gelebt haben: vom Todestag an bis und mit dem Tage der Bestattung
-- f) Bestattung von anderen Verwandten oder andern nahestehenden Personen:[^5]
-  -  während der hierzu erforderlichen Zeit für Bestattung in Basel und Umgebung
-  -  bei grösserer Entfernung
-- g) Wohnungswechsel
+<sup>1</sup> Als Pause gilt die Zeit, während der die Arbeitnehmenden den Arbeitgebenden beziehungsweise der zu betreuenden Person nicht zur Verfügung stehen und auch keine telefonische Rufbereitschaft leisten.
 
-###### § 15 Verzug der Arbeitgeberschaft und Wegbleiben des Hauspersonals von der Arbeit
+<sup>2</sup> Die Arbeitszeit ist durch Pausen von folgender Mindestdauer zu unterbrechen:
 
-<sup>1</sup> Verzichtet die Arbeitgeberschaft aus Gründen, die sie zu vertreten hat, während der Dauer des Arbeitsverhältnisses auf die Dienste des Hauspersonals, so hat sie für diese Zeit den Barlohn und eine Entschädigung für ausfallenden Naturallohn nach den Ansätzen der AHV zu entrichten, ohne dass das Hauspersonal zur Nachleistung verpflichtet ist (Art. 324 OR).
+- a) eine Viertelstunde bei einer täglichen Arbeitszeit von mehr als fünfeinhalb Stunden oder
+- b) eine halbe Stunde bei einer täglichen Arbeitszeit von mehr als sieben Stunden.
 
-<sup>2</sup> Bleibt das Hauspersonal ohne hinreichenden Grund der Arbeit fern, so hat es für diese Zeit keinen Lohnanspruch.
+Die Pausen sind um die Mitte der Arbeitszeit anzusetzen.
 
-###### § 16 Verweigerung des Stellenantritts und ungerechtfertigtes Verlassen der Arbeitsstelle
+###### § 20 Arbeits- und Präsenzzeit sowie Pausen im Rahmen der 24-Stunden-Betreuung
 
-<sup>1</sup> Verweigert die Arbeitgeberschaft dem Hauspersonal ohne hinreichenden Grund den Antritt des mündlich oder schriftlich vereinbarten Arbeitsverhältnisses, so hat das Hauspersonal das Recht, ohne Verpflichtung zur Nachleistung der Arbeit, ein Viertel des monatlichen Bruttolohnes zu fordern. Der Ersatz des weiteren Schadens bleibt vorbehalten.
+<sup>1</sup> Als Arbeitszeit zählt nur die aktive Arbeitszeit. Allfällige Einsätze während der Präsenzzeit gelten als Überstunden. Die tägliche Arbeitszeit beträgt 8,4 Stunden und die tägliche Präsenzzeit 11,6 Stunden. Die tägliche Gesamteinsatzzeit (aktive Arbeitszeit plus Präsenzzeit) darf somit nicht mehr als 20 Stunden betragen. Es müssen mindestens zwei Stunden Pause zusammenhängend bezogen werden.
 
-<sup>2</sup> Verlässt das Hauspersonal ohne wichtigen Grund oder ohne Einhaltung der Kündigungsfrist die Stelle, so hat die Arbeitgeberschaft Anspruch auf eine Entschädigung, die einem Viertel des Bruttolohnes für einen Monat entspricht. Der Ersatz des weiteren Schadens bleibt vorbehalten.
+<sup>2</sup> Es ist nicht zulässig, jemanden, der zur Erfüllung der Arbeitsleistung im Haushalt der zu betreuenden Person wohnt, nur für Präsenzzeit anzustellen.
 
-<sup>3</sup> Ist die Entschädigung gemäss dem vorstehenden Absatz höher als der Schaden, welcher der Arbeitgeberschaft entstanden ist, so kann sie der Richter nach seinem Ermessen herabsetzen (Art. 337d Abs. 2 OR).
+<sup>3</sup> Bei häufigen Einsätzen während der Präsenzzeit (ab durchschnittlich zweimal pro Nacht) sind die Arbeitnehmenden lediglich mit einem 50 %-Pensum anstellbar. Die tägliche Arbeitszeit beträgt 4,2 Stunden und die tägliche Präsenzzeit 13,8 Stunden. Es ist den Arbeitnehmenden jeweils der Vormittag von 08.00 bis 14.00 Uhr als frei zu gewähren.
 
-<sup>4</sup> Erlischt der Anspruch auf Entschädigung nicht durch Verrechnung, so ist er durch Klage oder Betreibung innert dreissig Tagen seit dem Nichtantritt oder dem Verlassen der Arbeitsstelle geltend zu machen; andernfalls ist der Anspruch verwirkt (Art. 337d Abs. 3 OR).
+<sup>4</sup> Bei intensiven Betreuungssituationen muss monatlich eine Überprüfung der Situation für die Arbeitnehmenden stattfinden und bei Bedarf eine Anpassung der Betreuungsorganisation erfolgen. Die Höchstarbeitszeiten sind zu beachten.
 
-###### § 17 Schadenersatz
+###### § 21 Ruhezeit
 
-<sup>1</sup> Das Hauspersonal haftet der Arbeitgeberschaft für absichtlich oder grobfahrlässig verursachten Schaden. Für leichte Fahrlässigkeit haftet es nur bei wiederholtem, blossen Bagatellschaden übersteigenden Schaden.
+<sup>1</sup> Die tägliche Ruhezeit dauert mindestens elf aufeinanderfolgende Stunden.
 
-<sup>2</sup> Das Mass der Sorgfalt, für welches das Hauspersonal einzustehen hat, bestimmt sich nach dem einzelnen Arbeitsverhältnis, unter Berücksichtigung des Berufsrisikos, des Bildungsgrades oder der Fachkenntnisse, die zu der Arbeit verlangt werden, sowie der Fähigkeiten und Eigenschaften des Hauspersonals, welche die Arbeitgeberschaft gekannt hat oder hätte kennen sollen (Art. 321e OR).
+<sup>2</sup> Sie kann einmal in der Woche bis auf acht Stunden herabgesetzt werden, sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten wird.
 
-<sup>3</sup> Die Arbeitgeberschaft darf Gegenforderungen mit der Lohnforderung nur so weit verrechnen, als diese pfändbar sind, jedoch dürfen Ersatzforderungen für absichtlich zugefügten Schaden unbeschränkt verrechnet werden (OR 323b Abs. 2 OR).
+<sup>3</sup> Präsenzzeiten gelten als Ruhezeit.
 
-# V. Versicherungen
+###### § 22 Überstunden
 
-###### § 18 Krankenversicherung (Krankenpflege und Krankentaggeld)
+<sup>1</sup> Werden über die vereinbarte Arbeitszeit hinaus Überstunden angeordnet, so sind die Arbeitnehmenden zu deren Leistung so weit verpflichtet, als sie diese zu leisten vermögen und sie ihnen nach Treu und Glauben zugemutet werden können.
 
-<sup>1</sup> Das im Kanton Basel-Stadt wohnhafte Hauspersonal hat sich gemäss dem Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 obligatorisch für Krankenpflege zu versichern.
+<sup>2</sup> Die Arbeitgebenden haben, sofern die Arbeitnehmenden nicht mit der Ausgleichung der Überstunden durch Freizeit von mindestens gleicher Dauer einverstanden sind, für die Überstundenarbeit Lohn zu entrichten, der sich nach dem Bruttolohn bemisst samt einem Zuschlag von 25%.
 
-<sup>2</sup> Die Arbeitgeberschaft hat den Lohn gemäss § 13 nicht zu entrichten, wenn sie mindestens zur Hälfte auf eigene Kosten zugunsten des Hauspersonals eine auch Schwangerschaft und Niederkunft einschliessende Krankentaggeldversicherung abgeschlossen hat, die während 720 von 900 aufeinander folgenden Tagen mindestens 80% des Bruttolohnes erbringt, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst worden ist.
+<sup>3</sup> Die in Abs. 2 erwähnte Überstundenentschädigung erfolgt nur, sofern diese Arbeitsstunden nicht bereits mit den in § 34 enthaltenen Pauschalen abgegolten sind.
 
-<sup>3</sup> Falls das Hauspersonal während der Krankheit Naturallohnleistungen der Arbeitgeberschaft erhält, so kann sie die entsprechenden Beträge nach den Ansätzen der AHV vom Krankentaggeld in Abzug bringen.
+###### § 23 Überzeit
 
-###### § 19 Unfallversicherung
+<sup>1</sup> Als Überzeit gelten diejenigen Stunden, welche die wöchentliche Höchstarbeitszeit von 50 Stunden übersteigen.
 
-<sup>1</sup> Jede einzelne Arbeitgeberschaft hat das Hauspersonal, auch wenn es bei mehreren beschäftigt ist, gegen Unfälle zu versichern.
+<sup>2</sup> Die wöchentliche Höchstarbeitszeit darf ausnahmsweise wegen Dringlichkeit der Arbeit oder ausserordentlichen Arbeitsanfalls überschritten werden.
 
-<sup>2</sup> Hauspersonal, dessen wöchentliche Arbeitszeit bei einer Arbeitgeberschaft nicht mindestens zwölf Stunden[^6] beträgt, muss von dieser nur für Berufsunfälle und Berufskrankheiten versichert werden.
+<sup>3</sup> Die Überzeit darf im Kalenderjahr nicht mehr als 140 Stunden betragen.
 
-<sup>3</sup> Die Unfallversicherung richtet sich nach dem Bundesgesetz über die Unfallversicherung (UVG) vom 20. März 1981 und den zugehörigen Verordnungen.
+<sup>4</sup> Die Arbeitgebenden haben die Überzeit schriftlich zu erfassen und in der Lohnabrechnung auszuweisen.
 
-<sup>4</sup> Die Prämie für die Berufsunfallversicherung unter Einschluss der Versicherung gegen Berufskrankheiten übernimmt die Arbeitgeberschaft, die Prämie für die Nichtberufsunfallversicherung das Hauspersonal.
+<sup>5</sup> Die Abgeltung erfolgt analog den Überstunden. Die Kompensation der Überzeit durch Freizeit ist innert 14 Wochen vorzunehmen, soweit die Parteien nicht eine längere Frist schriftlich vereinbart haben, die aber zwölf Monate nicht überschreiten darf.
 
-<sup>5</sup> Die Arbeitgeberschaft hat den Lohn nicht zu entrichten, soweit die Unfallversicherung mindestens 80% des Lohnausfalles vergütet. § 18 Abs. 3 gilt sinngemäss.
+###### § 24 Nachtarbeit
 
-###### § 20 AHV, IV, EO, ALV, FAK[^7] \*
+<sup>1</sup> Als Nachtarbeit gilt die Arbeit in der Zeit zwischen 23.00 und 06.00 Uhr. Sie ist nur in Ausnahmefällen und mit dem Einverständnis der Arbeitnehmenden zulässig. Aktive Arbeitsstunden in der Nacht sind mit einem Zuschlag von mindestens 25% auf den Bruttolohn zu entschädigen, sofern diese Arbeitsstunden nicht bereits mit den in § 34 enthaltenen Pauschalen abgegolten sind.
 
-<sup>1</sup> Die Arbeitgeberschaft hat vom Bruttolohn (Bar- und Naturallohn) des Hauspersonals die gesetzlichen Beiträge an ihre Ausgleichskasse zu überweisen.
+###### § 25 Arbeitszeiterfassung
 
-<sup>2</sup> Die Beitragspflicht richtet sich insbesondere nach den Vorschriften über die Alters-, Hinterlassenen- und Invalidenversicherung, die Erwerbsersatzordnung, die Arbeitslosenversicherung sowie über die Familienausgleichskassen.
+<sup>1</sup> Die Arbeitgebenden haben die Arbeitszeiten schriftlich zu erfassen. Im Unterlassungsfall werden Aufzeichnungen des Arbeitnehmenden im Streitfall als Beweismittel zugelassen.
 
-<sup>3</sup> Die Beiträge gehen – ausser für die Familienausgleichskasse – je zur Hälfte zu Lasten der Arbeitgeberschaft und des Hauspersonals. Die Beitragspflicht beginnt mit dem 1. Januar des Kalenderjahres, das der Vollendung des 17. Altersjahres des Hauspersonals folgt. \*
+<sup>2</sup> Die Arbeitszeiterfassung muss die geleisteten aktiven Arbeitsstunden, die Präsenzzeiten, die Pausen, die während der Präsenzzeiten geleisteten Arbeitseinsätze, die Arbeitsstunden in der Nacht, die Überstunden und die Überzeit aufführen.
 
-<sup>4</sup> Die Beiträge für die Kinderzulagen (Familienausgleichskasse) gehen zu Lasten der Arbeitgeberschaft. \*
+<sup>3</sup> Die Arbeitszeiterfassung ist wöchentlich in der Regel jeweils am Ende jeder Arbeitswoche durch alle Vertragsparteien zu visieren.
 
-###### § 21 Berufliche Vorsorge
+<sup>4</sup> Die Arbeitnehmenden haben jederzeit das Recht, die Unterlagen zur Arbeitszeiterfassung einzusehen.
 
-<sup>1</sup> Die Arbeitgeberschaft ist verpflichtet, das der obligatorischen Vorsorge unterstellte Hauspersonal nach den Vorschriften des Bundesgesetzesvom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) bei einer registrierten Vorsorgeeinrichtung zu versichern.
+###### § 26 Freie Tage
 
-<sup>2</sup> Die Arbeitgeberschaft hat mindestens gleich hohe Beiträge zu entrichten wie das Hauspersonal.
+<sup>1</sup> Den Arbeitnehmenden sind jede Woche zwei freie Tage ohne Pflicht zur Leistung von Präsenzzeit am Abend und in der Nacht zu gewähren, in der Regel der Sonntag sowie ein freier Werktag oder zwei halbe freie Werktage. Ein freier Tag umfasst 24 aufeinander folgende Stunden.
 
-# VI. Antritt und Beendigung des Arbeitsverhältnisses
+<sup>2</sup> Mindestens zweimal im Monat sind die zwei wöchentlichen freien Tage zusammenhängend zu gewähren. Die Arbeitgebenden dürfen im Einverständnis mit den Arbeitnehmenden die wöchentlichen freien Halbtage für höchstens vier Wochen zusammenlegen.
 
-###### § 22 Probezeit
+<sup>3</sup> Während der Freizeit und den freien Tagen steht es den Arbeitnehmenden frei, das Haus zu verlassen, und sie stehen der zu betreuenden Person nicht zur Verfügung. Die Überwachung der zu betreuenden Person oder die Hilfestellung bei Bedarf muss anderweitig sichergestellt werden (z.B. telefonische Rufbereitschaft durch andere Personen, Anwesenheit von Spitex oder Familienangehörigen). Dies gilt auch, wenn die Arbeitnehmenden im Haushalt der zu betreuenden Person wohnen und ihre Pausen und freien Tage im Haus verbringen.
 
-<sup>1</sup> Der erste Monat nach Antritt der Arbeit gilt als Probezeit, während der es jeder Partei freisteht, das Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von sieben Tagen aufzulösen (Art. 335b OR).
+<sup>4</sup> Die Arbeitgebenden bestimmen den Zeitpunkt der freien Tage und nehmen dabei auf die Wünsche der Arbeitnehmenden Rücksicht.
 
-###### § 23 Kündigung
+<sup>5</sup> Arzt- und Therapiebesuche sowie Vorsprachen bei Amtsstellen, die während der Freizeit nicht möglich oder zumutbar sind, sind den Arbeitnehmenden ohne entsprechenden Abzug bei der Freizeit während der Arbeitszeit zu ermöglichen.
 
-<sup>1</sup> Nach Ablauf der Probezeit kann das Arbeitsverhältnis im ersten Arbeitsjahr jeweils auf das Ende des nächsten Monats gekündigt werden (Art. 335c OR).
+###### § 27 Sonntage und gesetzliche Feiertage
 
-<sup>2</sup> Hat das Arbeitsverhältnis über ein Jahr gedauert, so kann es mit einer Frist von zwei Monaten auf das Ende eines Monats gekündigt werden. Vom 10. Dienstjahr an beträgt diese Kündigungsfrist drei Monate (Art. 335c OR).
+<sup>1</sup> An Sonn- und Feiertagen ist die Arbeit auf das dringend Notwendige zu beschränken. Der zu entrichtende Lohn bemisst sich nach dem Bruttolohn samt einem Zuschlag von mindestens 50%.
 
-<sup>3</sup> Die Kündigung hat schriftlich zu erfolgen und ist zu begründen, sofern dies die andere Partei verlangt (Art. 335 OR).
+<sup>2</sup> Bei Arbeitsverhältnissen, die ausschliesslich für die Arbeitsleistung an Sonntagen und an gesetzlichen Feiertagen eingegangen werden oder solche Arbeit fest einbeziehen, kann der Lohnzuschlag direkt im entsprechend höheren Lohn enthalten sein. Dies muss schriftlich im Arbeitsvertrag vereinbart werden.
 
-<sup>4</sup> Die Arbeitgeberschaft hat dem Hauspersonal nach erfolgter Kündigung für das Aufsuchen einer anderen Stelle ausserhalb der normalen Freizeit angemessen Zeit einzuräumen. Dabei hat das Hauspersonal auf die Interessen der Arbeitgeberschaft möglichst Rücksicht zu nehmen.
+<sup>3</sup> Der Nationalfeiertag am 1. August und die vom Kanton festgelegten gesetzlichen Feiertage gelten als zusätzliche bezahlte freie Tage.
 
-<sup>5</sup> Wohnt das Hauspersonal beim Arbeitgeber, so darf es die Stelle am letzten Tag der Kündigungsfrist spätestens um 14.00 Uhr verlassen. Fällt dieser Tag auf einen Sonntag oder Feiertag, so ist der Austritt ohne Lohnkürzung auf den vorhergehenden Werktag vorzuverlegen. Bei einer Entlassung während der Probezeit bleibt die Kündigungsfrist für das Zimmer gemäss Art. 266e und 266g OR vorbehalten. \*
+<sup>4</sup> Gesetzliche Feiertage, die in die Ferien fallen, gelten nicht als Ferientage.
 
-<sup>6</sup> Das Erlöschen des Rechtes auf Benützung der Wohngelegenheit muss dem betroffenen Hauspersonal gemäss den Art. 266l–n OR durch schriftliche Kündigung auf dem vom Kanton genehmigten Formular durch die Arbeitgeberschaft ausdrücklich eröffnet werden. \*
+<sup>5</sup> Feiertage, die während einer Krankheit, eines Unfalls, eines Mutterschaftsurlaubs oder eines Militär-, Zivilschutz- oder Zivildienstes anfallen, können nicht nachbezogen werden.
 
-###### § 24 Kündigung zur Unzeit
+###### § 28 Ferien
 
-<sup>1</sup> Nach Ablauf der Probezeit darf die Arbeitgeberschaft gemäss Art. 336c OR das Arbeitsverhältnis unter anderem nicht kündigen:
+<sup>1</sup> Es besteht folgender Anspruch auf bezahlte Ferien pro Dienstjahr:
 
-- a) im ersten Arbeitsjahr während 30 Tagen einer durch unverschuldete Krankheit oder Unfall verursachten Arbeitsunfähigkeit, vom zweiten bis fünften Arbeitsjahr während 90 Tagen und ab dem sechsten Arbeitsjahr während 180 Tagen;
-- b) während der Schwangerschaft und in den sechzehn Wochen nach der Niederkunft der Hausangestellten.
+- a) Jugendliche bis zum vollendeten 20. Altersjahr fünf Wochen,
+- b) Arbeitnehmende nach vollendetem 50. Altersjahr fünf Wochen,
+- c) alle übrigen Arbeitnehmenden vier Wochen.
 
-<sup>2</sup> Die Kündigung, die während dieser Sperrfristen erklärt wird, ist nichtig. Ist die Kündigung vor Beginn einer solchen Frist erfolgt, aber die Kündigungsfrist noch nicht abgelaufen, so wird deren Ablauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt.
+<sup>2</sup> Für ein angebrochenes Dienstjahr und bei Teilzeitarbeit sind Ferien anteilsmässig zu gewähren.
 
-###### § 25 Missbräuchliche Kündigung
+<sup>3</sup> Die Arbeitgebenden bestimmen den Zeitpunkt der Ferien und nehmen dabei auf die Wünsche der Arbeitnehmenden soweit möglich Rücksicht.
 
-<sup>1</sup> Für die Bestimmungen über missbräuchliche Kündigung wird auf Art. 336 ff. OR verwiesen.
+<sup>4</sup> Die Ferien sind im Verlauf des betreffenden Dienstjahres zu gewähren. Eine Verschiebung auf das folgende Jahr ist nur im gegenseitigen Einvernehmen möglich und schriftlich festzuhalten. Wenigstens zwei Wochen der Ferien müssen zusammenhängen.
 
-###### § 26 Sofortige Auflösung des Arbeitsverhältnisses aus wichtigen Gründen
+<sup>5</sup> Befinden sich die Arbeitnehmenden mit den Arbeitgebenden beziehungsweise der zu betreuenden Person auf Reisen oder in den Ferien, so erhalten sie für diese Zeit den üblichen Lohn.
 
-<sup>1</sup> Aus wichtigen Gründen kann sowohl das Hauspersonal als auch die Arbeitgeberschaft das Arbeitsverhältnis jederzeit fristlos auflösen. Auf Verlangen der andern Partei ist dies schriftlich zu begründen (Art. 337 OR).
+<sup>6</sup> Übersteigt die Ferienabwesenheit der Arbeitgebenden den Ferienanspruch der Arbeitnehmenden, so ist den Arbeitnehmenden für diese Dauer eine Arbeit zuzuweisen oder für diese zusätzlichen Tage gemäss § 38 der übliche Lohn zu entrichten.
 
-<sup>2</sup> Als wichtiger Grund ist namentlich jeder Umstand anzusehen, bei welchem aus Gründen der Sittlichkeit oder nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden kann (Art. 337 Abs. 2 OR).
+###### § 29 Ferienlohn
 
-<sup>3</sup> Liegen die wichtigen Gründe der Vertragsauflösung im vertragswidrigen Verhalten des einen Teils, so hat dieser vollen Schadenersatz zu leisten (Art. 337b OR).
+<sup>1</sup> Die Ferien sind grundsätzlich effektiv zu beziehen und der anteilsmässige Ferienlohn ist im Zeitpunkt der Ferien auszurichten. Der Anteil Ferienlohn muss im Vertrag und auf der Lohnabrechnung ersichtlich sein.
 
-<sup>4</sup> Die fristlose Entlassung von minderjährigem Hauspersonal ist dessen gesetzlichen Vertreter unverzüglich anzuzeigen.
+<sup>2</sup> Der Ferienlohn wird bei einem Ferienanspruch von vier Wochen mit 8.33% und bei fünf Wochen mit 10.64% vom üblichen Lohn berechnet.
 
-###### § 27 Sofortige Auflösung des Arbeitsverhältnisses aus andern Gründen
+###### § 30 Bezahlter Urlaub
 
-<sup>1</sup> Beim Tod von Hauspersonal hat die Arbeitgeberschaft den Lohn für einen weiteren Monat und nach fünfjähriger Dauer des Anstellungsverhältnisses für zwei weitere Monate, gerechnet vom Todestag an, zu entrichten, sofern das Hauspersonal den Ehegatten oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber es eine Unterstützungspflicht erfüllt hat (Art. 338 OR).
+<sup>1</sup> Die Arbeitnehmenden haben ohne Anrechnung an die Ferien oder freien Tage Anrecht auf bezahlten Urlaub bei folgenden Ereignissen:
 
-<sup>2</sup> Mit dem Tod der Arbeitgeberschaft geht das Arbeitsverhältnis auf die Erben über. Ist es aber wesentlich mit Rücksicht auf die Person der Arbeitgeberschaft eingegangen worden, so erlischt es mit deren Tod. Die Ansprüche gemäss § 28 bleiben gegenüber den Erben vorbehalten. Darüber hinaus kann das Hauspersonal angemessenen Ersatz für weiteren Schaden verlangen, der ihm infolge der vorzeitigen Beendigung des Arbeitsverhältnisses erwächst (Art. 338a OR).
+- a) drei Tage bei eigener Heirat oder Eintragung der eigenen Partnerschaft;
+- b) drei Tage bei Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, Tod der Lebenspartnerin oder des Lebenspartners, die im selben Haushalt gelebt haben;
+- c) drei Tage bei Tod eines Kindes oder eines Elternteils;
+- d) 14 Tage bei Niederkunft der Ehegattin, der eingetragenen Partnerin oder Lebenspartnerin, die im selben Haushalt lebt;
+- e) 14 Tage bei Adoption eines Kindes;
+- f) einen Tag bei Heirat oder Eintragung der Partnerschaft eines Eltern- oder Grosselternteils, Kindes oder Grosskindes oder Geschwisters;
+- g) einen Tag bei Tod von Geschwistern, Grosseltern, Grosskindern, Schwiegereltern, Schwägerin und Schwager;
+- h) einen Tag bei Wechsel der eigenen Wohnung.
 
-###### § 28 Abgangsentschädigung
+###### § 31 Mutterschaftsurlaub
 
-<sup>1</sup> Endigt das Arbeitsverhältnis von mindestens 50 Jahre altem Hauspersonal nach zwanzig oder mehr Dienstjahren bei derselben Arbeitgeberschaft, so hat dieses Hauspersonal Anrecht auf eine Abgangsentschädigung entsprechend dem Bruttolohn von zwei bis acht Monaten.
+<sup>1</sup> Die Arbeitnehmerin hat einen Anspruch auf mindestens 14 Wochen Mutterschaftsurlaub.
 
-<sup>2</sup> Die Abgangsentschädigung gemäss Abs. 1 beträgt in Monatslöhnen:
+###### § 32 Aus- und Weiterbildung
 
-nach nach zurückgelegtem Altersjahr
+<sup>1</sup> Die Arbeitgebenden fördern die berufliche Aus- und Weiterbildung der Arbeitnehmenden.
 
-Dienst-
+<sup>2</sup> Weiterbildungen, die auf Veranlassung der Arbeitgebenden erfolgen, gelten als Arbeitszeit. Die Kosten sind von den Arbeitgebenden vollumfänglich zu übernehmen.
 
-jahren **50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65**
+<sup>3</sup> Beim Festlegen der freien Tage und Pausen muss möglichst darauf Rücksicht genommen werden, dass von den Arbeitnehmenden gewünschte berufliche Weiterbildungen, insbesondere Sprachkurse, besucht werden können.
 
-**20** 2 2 2 2 2 2 2 2 2 2 3 3 3 3 3 3
+# V. Lohn
 
-**21** 2 2 2 2 2 2 2 2 3 3 3 3 3 3 3 3
+###### § 33 Höhe des Lohnes
 
-**22** 2 2 2 2 2 3 3 3 3 3 3 3 3 3 4 4
+<sup>1</sup> Der Bruttomonatslohn (Bar- und Naturallohn) ist bei Abschluss des Arbeitsverhältnisses schriftlich zu vereinbaren. Er soll dem Aufgabenbereich, dem Ausbildungsstand und den Fähigkeiten der Arbeitnehmenden entsprechen und ortsüblich sein. Er ist jährlich wenigstens einmal zu überprüfen. Dabei sind die Leistungen, Dienstjahre sowie eine Teuerung zu berücksichtigen.
 
-**23** 2 2 2 3 3 3 3 3 3 3 3 4 4 4 4 4
+<sup>2</sup> Es gelten die Mindestlöhne gemäss NAV Hauswirtschaft Bund.
 
-**24** 3 3 3 3 3 3 3 3 3 4 4 4 4 4 4 4
+<sup>3</sup> Allfällige Familienzulagen richten sich nach dem Bundesgesetz über die Familienzulagen (Familienzulagengesetz, FamZG) vom 24. März 2006. Diese dürfen bei der Festsetzung des Grundlohnes nicht berücksichtigt werden und sind den Arbeitnehmenden ohne Abzüge auszurichten.
 
-**25** 3 3 3 3 3 3 4 4 4 4 4 4 4 4 4 4
+###### § 34 Lohn für Präsenzzeit im Rahmen der 24-Stunden-Betreuung
 
-**26** 3 3 3 3 4 4 4 4 4 4 4 4 5 5 5 5
+<sup>1</sup> Die Präsenzzeit am Tag wie in der Nacht wird abhängig von der Berufsqualifikation und den Minimallöhnen gemäss Art. 5 NAV Hauswirtschaft Bund in Form von Pauschalen pro Monat wie folgt entlöhnt:
 
-**27** 3 3 4 4 4 4 4 4 4 4 5 5 5 5 5 5
+- a) ohne Einsatz, bei Einsätzen am Tag oder bei unregelmässigen Einsätzen bis durchschnittlich dreimal wöchentlich pro Nacht basierend auf 25% der Minimalstundenlöhne:
+  -  bei ungelernten Arbeitnehmenden mit 1‘300 Franken;
+  -  bei ungelernten Arbeitnehmenden mit mindestens vier Jahren Berufserfahrung sowie bei gelernten Arbeitnehmenden mit einem eidgenössischen Berufsattest (EBA) mit 1‘400 Franken;
+  -  bei gelernten Arbeitnehmenden mit einem eidgenössischen Fähigkeitszeugnis (EFZ) mit 1‘550 Franken.
+- b) bei regelmässigen Einsätzen im Durchschnitt einmal pro Nacht basierend auf 35% der Minimalstundenlöhne:
+  -  bei ungelernten Arbeitnehmenden mit 1‘800 Franken;
+  -  bei ungelernten Arbeitnehmenden mit mindestens vier Jahren Berufserfahrung sowie bei gelernten Arbeitnehmenden mit EBA mit 2‘000 Franken;
+  -  bei gelernten Arbeitnehmenden mit EFZ mit 2‘200 Franken.
+- c) bei häufigen Einsätzen im Durchschnitt ab zweimal pro Nacht basierend auf 50% der Minimalstundenlöhne:
+  -  bei ungelernten Arbeitnehmenden mit 3‘050 Franken;
+  -  bei ungelernten Arbeitnehmenden mit mindestens vier Jahren Berufserfahrung sowie bei gelernten Arbeitnehmenden mit EBA mit 3‘350 Franken;
+  -  bei gelernten Arbeitnehmenden mit EFZ mit 3‘700 Franken.
 
-**28** 4 4 4 4 4 4 4 4 5 5 5 5 5 5 5 6
+<sup>2</sup> Der anwendbare Ansatz wird zu Beginn des Arbeitsverhältnisses zwischen den Parteien vereinbart. Weicht die Anzahl der effektiv geleisteten Einsätze während mehr als einem Monat vom vereinbarten Ansatz ab, muss Letzterer angepasst werden.
 
-**29** 4 4 4 4 4 4 5 5 5 5 5 5 5 6 6 6
+<sup>3</sup> Mit der Pauschale ist die gesamte Präsenzzeit einschliesslich einer aktiven Arbeitszeit von 15 Minuten pro Einsatz abgegolten.
 
-**30** 4 4 4 4 5 5 5 5 5 5 6 6 6 6 6 6
+###### § 35 Weitere Lohnbestandteile und Ansprüche der Arbeitnehmenden
 
-**31** 4 4 5 5 5 5 5 5 5 6 6 6 6 6 6 7
+<sup>1</sup> Leben Arbeitnehmende in Hausgemeinschaft mit den Arbeitgebenden, so haben diese für ausreichende Verpflegung und einwandfreie Unterkunft zu sorgen. Diese Leistungen gelten als Naturallohn.
 
-**32** 5 5 5 5 5 5 5 6 6 6 6 6 6 7 7 7
+<sup>2</sup> Wohnen die Arbeitnehmenden bei den Arbeitgebenden, so haben sie Anspruch auf:
 
-**33** 5 5 5 5 5 6 6 6 6 6 6 7 7 7 7 7
+- a) ein abschliessbares Einzelzimmer. Dieses muss den hygienischen Anforderungen entsprechen, mit Tageslicht und künstlichem Licht gut beleuchtet, gut geheizt und belüftet sowie ausreichend möbliert (u.a. mit Bett, Tisch, Stuhl und Kleiderschrank oder Kommode) und geräumig sein, um auch die vereinbarte Präsenzzeit und die Freizeit darin verbringen zu können;
+- b) uneingeschränkten Zugang zu sanitären Einrichtungen, die gemeinsam oder privat genutzt werden, sowie auf Mitbenützung der Waschküche;
+- c) unlimitierten und kostenlosen Internetzugang, bei welchem die Privatsphäre der Arbeitnehmenden geschützt bleibt, sofern im Haushalt der zu betreuenden Person ein entsprechender Internetzugang vorhanden ist.
 
-**34** 5 5 5 6 6 6 6 6 6 7 7 7 7 7 7 8
+<sup>3</sup> Der Anspruch auf Naturallohn besteht auch während der Ferien, der freien Tage, des bezahlten Urlaubs, des Mutterschaftsurlaubs und bei unverschuldeter Arbeitsverhinderung.
 
-**35** 5 5 6 6 6 6 6 6 7 7 7 7 7 8 8 8
+<sup>4</sup> Beziehen Arbeitnehmende einen Teil des Lohnes in Form von Naturallohn, richtet sich der Wert dieser Leistungen nach der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947 oder nach dem im Einzelarbeitsvertrag vereinbarten Betrag, wobei dieser den Naturallohn gemäss AHV nicht übersteigen darf. Bei Ausfall einer Naturallohn-Leistung haben die Arbeitgebenden eine entsprechende Entschädigung zu bezahlen.
 
-**36** 5 6 6 6 6 6 7 7 7 7 7 7 8 8 8 8
+<sup>5</sup> Die Verpflegung der Arbeitnehmenden muss gesund und ausreichend sei. Die Arbeitnehmenden können verlangen, das eigene Essen selbst zubereiten zu dürfen. Sie haben dafür Anspruch auf Mitbenützung der Küche und der Küchenutensilien.
 
-**37** 6 6 6 6 7 7 7 7 7 8 8 8 8 8 8
+###### § 36 Auslagen
 
-**38** 6 7 7 7 7 7 8 8 8 8 8 8 8 8
+<sup>1</sup> Fallen im Auftrag der Arbeitgebenden Reise- oder Transportkosten oder andere Spesen an, so sind diese den Arbeitnehmenden durch die Arbeitgebenden zu vergüten.
 
-**39** 7 7 7 7 8 8 8 8 8 8 8 8 8
+###### § 37 Lohnauszahlung und Lohnabrechnung
 
-**40** 7 8 8 8 8 8 8 8 8 8 8 8
+<sup>1</sup> Lohn und Zulagen sind spätestens am Ende jeden Monats auszuzahlen.
 
-<sup>3</sup> Die sich aus Beiträgen der Arbeitgeberschaft ergebenden Leistungen einer Personalfürsorgeeinrichtung können auf die Abgangsentschädigung angerechnet werden.
+<sup>2</sup> Den Arbeitnehmenden ist mit der Lohnzahlung eine schriftliche Lohnabrechnung auszuhändigen, woraus alle Zulagen, Zuschläge und Abzüge ersichtlich sind.
 
-###### § 29 Zeugnis
+<sup>3</sup> Die Lohnabrechnung hat den Überstunden-, Überzeit- und Feriensaldo auszuweisen.
 
-<sup>1</sup> Das Hauspersonal kann jederzeit von der Arbeitgeberschaft ein Zeugnis verlangen, das sich über Art und Dauer des Arbeitsverhältnisses sowie über Leistungen und Verhalten ausspricht. Auf besonderes Verlangen des Hauspersonals hat sich das Zeugnis auf Angaben über Art und Dauer des Arbeitsverhältnisses zu beschränken (Art. 330a OR).
+###### § 38 Annahmeverzug der Arbeitgebenden
 
-# VII. Schlussbestimmungen
+<sup>1</sup> Kann die Arbeit infolge Verschuldens der Arbeitgebenden nicht geleistet werden oder kommen diese aus anderen Gründen mit der Annahme der Arbeitsleistung in Verzug, so bleiben sie zur Lohnzahlung verpflichtet, ohne dass die Arbeitnehmenden zur Nachleistung verpflichtet sind.
 
-###### § 30 Auskunft
+###### § 39 Lohn bei unverschuldeter Arbeitsverhinderung
 
-<sup>1</sup> Auskünfte über die Anwendung des Normalarbeitsvertrages können beim Einigungsamt[^8] eingeholt werden. Ebenso ist dort der Text des Normalarbeitsvertrages erhältlich.
+<sup>1</sup> Arbeitnehmende, die wegen Gründen, die in ihrer Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amts, ohne ihr Verschulden an der Arbeitsleistung verhindert sind, haben unter dem Vorbehalt von Regelungen über Versicherungsleistungen Anspruch auf Lohnfortzahlung in folgendem Umfang:
 
-###### § 31 Schriftenkontrolle, Migrationsamt und Steuerverwaltung \*
+- a) im 1. Dienstjahr ein Monat;
+- b) im 2. und 3. Dienstjahr zwei Monate;
+- c) im 4. bis 10. Dienstjahr drei Monate;
+- d) im 11. bis 15. Dienstjahr vier Monate;
+- e) im 16. bis 20. Dienstjahr fünf Monate;
+- f) ab dem 21. Dienstjahr sechs Monate.
 
-<sup>1</sup> Arbeitgeberschaft und Hauspersonal haben die Vorschriften über die Einwohnerkontrolle (Schriftenabgabe) zu beachten.
+<sup>2</sup> Die Lohnfortzahlung bei Arbeitsunfähigkeit ist unabhängig von der vereinbarten Dauer des Arbeitsvertrages ab Beginn des Arbeitsvertrages geschuldet.
 
-<sup>2</sup> Eine Arbeitgeberschaft, die ausländisches Hauspersonal anstellen will, hat sich vor Vertragsabschluss beim Migrationsamt, beim Arbeitsamt und bei der Steuerverwaltung über die erforderlichen Bewilligungen und Auflagen zu erkundigen. \*
+<sup>3</sup> Ist die Arbeitnehmende wegen einer Schwangerschaft an der Arbeitsleistung verhindert, besteht die Lohnfortzahlungspflicht in gleichem Umfang.
 
-###### § 32 Abweichungen vom Normalarbeitsvertrag
+<sup>4</sup> Die Arbeitnehmenden haben den Arbeitgebenden eine allfällige Arbeitsunfähigkeit unverzüglich zu melden. Dauert sie mehr als drei Arbeitstage, ist den Arbeitgebenden umgehend und unaufgefordert ein Arztzeugnis vorzulegen.
 
-<sup>1</sup> Die Arbeitgeberschaft übergibt dem Hauspersonal ein Exemplar dieses Normalarbeitsvertrages.
+###### § 40 Dienstaltersgeschenke
 
-<sup>2</sup> Vorschriften dieses Normalarbeitsvertrages können nur geändert oder wegbedungen werden, soweit sie nicht durch Gesetze (OR, UVG usw.) zwingend vorgeschrieben werden.
+<sup>1</sup> Arbeitnehmende haben Anspruch auf folgende Dienstaltersgeschenke:
 
-<sup>3</sup> Vereinbarungen, die von den §§ 7–13 dieses Normalarbeitsvertrages abweichen, bedürfen der schriftlichen Form.
+- a) nach 5 Dienstjahren einen Fünftel des Brutto-Monatslohns oder viereinhalb Ferientage;
+- b) nach 10 Dienstjahren einen Drittel des Brutto-Monatslohns oder sieben Ferientage;
+- c) nach 15 Dienstjahren die Hälfte des Brutto-Monatslohns oder elf Ferientage;
+- d) nach 20 Dienstjahren drei Viertel des Brutto-Monatslohns oder 16,5 Ferientage;
+- e) nach 25 Dienstjahren einen Brutto-Monatslohn oder 21,5 Ferientage.
 
-<sup>4</sup> Vorschriften dieses Normalarbeitsvertrages können zudem nur wegbedungen werden, soweit ausdrücklich eine andere Regelung der betreffenden Punkte vereinbart wird; das pauschale Wegbedingen der Vorschriften dieses Normalarbeitsvertrages ist unzulässig.
+<sup>2</sup> Der Ferienanspruch wird bei Teilzeitpensen anteilsmässig reduziert.
 
-###### § 33 Aufgehobene Normalarbeitsverträge
+<sup>3</sup> Die Bezugsart ist den Arbeitgebenden rechtzeitig zu Beginn des jeweiligen Dienstjahres mitzuteilen.
 
-<sup>1</sup> Durch diesen Normalarbeitsvertrag werden aufgehoben:
+###### § 41 Abgangsentschädigung
 
-- a) Normalarbeitsvertrag für Hausangestellte im Kanton Basel-Stadt vom 15. Januar 1974;
-- b) Normalarbeitsvertrag für Teilzeitarbeitnehmerinnen im Hausdienst im Kanton Basel-Stadt vom 15. Januar 1974.
+<sup>1</sup> Unterstehen Arbeitnehmende nicht der obligatorischen beruflichen Vorsorge oder erbringt die berufliche Alters-, Hinterbliebenen- und Invalidenvorsorge keine mindestens gleichwertigen Leistungen, hat der Arbeitgebende bei Auflösung des Dienstverhältnisses eines mindestens 50-jährigen Arbeitnehmenden mit 20 oder mehr Dienstjahren im gleichen Haushalt folgende Abgangsentschädigung auszurichten:
 
-###### § 34 Inkrafttreten
+- a) bei 20–25 Dienstjahren zwei Brutto-Monatslöhne;
+- b) bei 26–30 Dienstjahren drei Brutto-Monatslöhne;
+- c) bei 31–35 Dienstjahren vier Brutto-Monatslöhne;
+- d) bei 36–40 Dienstjahren fünf Brutto-Monatslöhne;
+- e) bei über 40 Dienstjahren sechs Brutto-Monatslöhne.
 
-<sup>1</sup> Dieser Normalarbeitsvertrag ist zu publizieren; er wird am 1. Januar 1991 wirksam.
+# VI. Versicherungen, Berufliche Vorsorge
 
-KB 20.06.1990
+###### § 42 Sozialabzüge
+
+<sup>1</sup> Die Arbeitnehmenden sind bei den staatlichen Sozialversicherungen (AHV, IV, EO, ALV) zu versichern. Die Arbeitgebenden sind verpflichtet, mindestens die halbe Prämie für die AHV, IV, EO und ALV zu übernehmen. Die Beiträge für die Familienzulagen gehen zu Lasten der Arbeitgebenden.
+
+<sup>2</sup> Die Arbeitnehmenden sind verpflichtet, den Arbeitgebenden über allfällige bestehende Arbeitsverhältnisse, insbesondere diejenigen im Ausland, zu informieren.
+
+###### § 43 Krankenversicherung im Rahmen der 24-Stunden-Betreuung
+
+<sup>1</sup> Die Arbeitgebenden kontrollieren, ob die Arbeitnehmenden auf eigene Kosten die obligatorische Krankenpflegeversicherung gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994 abgeschlossen haben.
+
+###### § 44 Krankentaggeldversicherung
+
+<sup>1</sup> Die Arbeitgebenden können zu Gunsten der Arbeitnehmenden eine Krankentaggeldversicherung abschliessen, die während 720 von 900 aufeinander folgenden Tagen mindestens 80% des Bruttolohnes erbringt.
+
+<sup>2</sup> Während einer allfälligen Wartefrist haben die Arbeitgebenden den vollständigen Brutto-Monatslohn maximal im Umfang von § 39 zu entrichten.
+
+<sup>3</sup> Die Prämien der Krankentaggeldversicherung werden mindestens hälftig von den Arbeitgebenden übernommen.
+
+<sup>4</sup> Falls die Arbeitgebenden während der Krankheit Naturallohnleistungen an die Arbeitnehmenden entrichten, so können sie die entsprechenden Beträge nach den Ansätzen der AHV vom Krankentaggeld in Abzug bringen.
+
+###### § 45 Unfallversicherung
+
+<sup>1</sup> Die Arbeitgebenden haben die Arbeitnehmenden gemäss den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) vom 20. März 1981 zu versichern.
+
+<sup>2</sup> Ist ein Arbeitnehmender bei mehreren Arbeitgebenden tätig, muss jeder Arbeitgebende eine Unfallversicherung abschliessen.
+
+<sup>3</sup> Die Prämien für die Versicherung gegen Berufsunfälle tragen die Arbeitgebenden. Die Prämien für die Versicherung gegen Nichtberufsunfälle dürfen den Arbeitnehmenden vom Lohn abgezogen werden.
+
+###### § 46 Mutterschaftsversicherung
+
+<sup>1</sup> Die Mutterschaftsentschädigung richtet sich nach dem Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (EOG) vom 25. September 1952. Bei Arbeitnehmerinnen, welche davon nicht erfasst werden, richtet sich die Lohnfortzahlung nach der Regelung über die unverschuldete Arbeitsverhinderung.
+
+###### § 47 Berufliche Vorsorge
+
+<sup>1</sup> Die Arbeitgebenden haben die der obligatorischen Vorsorge unterstehenden Arbeitnehmenden gemäss dem Bundesgesetz über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (BVG) vom 25. Juni 1982 bei einer Vorsorgeeinrichtung zu versichern.
+
+<sup>2</sup> Die Arbeitgebenden übernehmen mindestens die halbe Prämie.
+
+# VII. Weisungsbefugnis und Haftung
+
+###### § 48 Weisungsbefugnis
+
+<sup>1</sup> Die Arbeitgebenden können über die Ausführung der Arbeit und das Verhalten der Arbeitnehmenden im Haushalt allgemeine Anordnungen erlassen und ihnen besondere Weisungen erteilen.
+
+<sup>2</sup> Die Arbeitnehmenden haben die allgemeinen Anordnungen des Arbeitgebers und die ihnen erteilten Weisungen nach Treu und Glauben zu befolgen.
+
+<sup>3</sup> Bei Arbeitnehmenden, die im Rahmen eines Personalverleihs angestellt werden, übernimmt das Personalverleihunternehmen die Pflichten der Arbeitgebenden. Das Weisungsrecht im Sinne dieser Bestimmung wird zwischen dem Personalverleihunternehmen und dem Einsatzhaushalt aufgeteilt; letzterer erteilt insbesondere die Weisungen zur konkreten Arbeitsausführung.
+
+<sup>4</sup> Zusätzlich ist den Fällen gemäss Abs. 3 der Einsatzhaushalt für die Einhaltung derjenigen Fürsorgepflichten verantwortlich, die sich aus der Arbeitsleistung am Arbeitsort ergeben. Der Einsatzhaushalt und das Personalverleihunternehmen haften hierfür grundsätzlich solidarisch.
+
+###### § 49 Haftung der Arbeitnehmenden
+
+<sup>1</sup> Die Arbeitnehmenden sind für den Schaden verantwortlich, den sie vorsätzlich oder fahrlässig den Arbeitgebenden zufügen.
+
+<sup>2</sup> Das Mass der Sorgfalt, für die die Arbeitnehmenden einzustehen haben, bestimmt sich nach dem einzelnen Arbeitsverhältnis, unter Berücksichtigung des Berufsrisikos, des Bildungsgrades oder der Fachkenntnisse, die zu der Arbeit verlangt werden, sowie der Fähigkeiten und Eigenschaften des Arbeitnehmenden, die der Arbeitgebende gekannt hat oder hätte kennen sollen.
+
+<sup>3</sup> Der Arbeitgebende darf Gegenforderungen mit der Lohnforderung nur so weit verrechnen, als diese pfändbar ist. Ersatzforderungen für absichtlich zugefügten Schaden dürfen unbeschränkt verrechnet werden.
+
+# VIII. Abweichungen, Streitigkeiten und Übergangsbestimmung
+
+###### § 50 Abweichungen
+
+<sup>1</sup> Vom Normalarbeitsvertrag kann zuungunsten der Arbeitnehmenden nur in einem schriftlichen Einzelarbeitsvertrag abgewichen werden. Das pauschale Wegbedingen von Vorschriften ist unzulässig.
+
+<sup>2</sup> Vorschriften dieses Normalarbeitsvertrages können nur geändert werden, soweit sie nicht durch Gesetze des Bundes oder der Kantone zwingend vorgeschrieben werden.
+
+###### § 51 Streitigkeiten
+
+<sup>1</sup> Für arbeitsrechtliche Streitigkeiten ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Ort, an dem die Arbeitnehmenden gewöhnlich die Arbeit verrichten, zuständig.
+
+<sup>2</sup> Für Klagen einer stellensuchenden Person sowie von Arbeitnehmenden, die sich auf das Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom 6. Oktober 1989 stützen, ist zusätzlich das Gericht am Ort der Geschäftsniederlassung der vermittelnden oder verleihenden Person, mit welcher der Vertrag abgeschlossen wurde, zuständig.
+
+###### § 52 Übergangsbestimmung
+
+<sup>1</sup> Auf bereits bestehende Arbeitsverhältnisse ist dieser Normalarbeitsvertrag nach einer Übergangsfrist von sechs Monaten seit Inkrafttreten anwendbar. Während der Übergangsfrist gilt für Arbeitsverhältnisse, die dem bisherigen Normalarbeitsvertrag unterstanden, dieser weiter.
+
+*Schlussbestimmung*
+
+Dieser Normalarbeitsvertrag ist zu publizieren; er tritt am 1. Oktober 2020 in Kraft. Auf den gleichen Zeitpunkt wird der Normalarbeitsvertrag für Hauspersonal im Kanton Basel-Stadt vom 20. November 1990 aufgehoben.
+
+KB 29.08.2020
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 20.11.1990 | 01.01.1991 | Erlass | Erstfassung | KB 20.06.1990 |
-| 11.07.1995 | 16.07.1995 | § 20 | Titel geändert | - |
-| 11.07.1995 | 16.07.1995 | § 20 Abs. 3 | geändert | - |
-| 11.07.1995 | 16.07.1995 | § 20 Abs. 4 | geändert | - |
-| 11.07.1995 | 16.07.1995 | § 23 Abs. 5 | geändert | - |
-| 11.07.1995 | 16.07.1995 | § 23 Abs. 6 | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 31 | Titel geändert | - |
-| 09.12.2008 | 01.01.2009 | § 31 Abs. 2 | geändert | - |
+| 25.08.2020 | 01.10.2020 | Erlass | Erstfassung | KB 29.08.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 20.11.1990 | 01.01.1991 | Erstfassung | KB 20.06.1990 |
-| § 20 | 11.07.1995 | 16.07.1995 | Titel geändert | - |
-| § 20 Abs. 3 | 11.07.1995 | 16.07.1995 | geändert | - |
-| § 20 Abs. 4 | 11.07.1995 | 16.07.1995 | geändert | - |
-| § 23 Abs. 5 | 11.07.1995 | 16.07.1995 | geändert | - |
-| § 23 Abs. 6 | 11.07.1995 | 16.07.1995 | eingefügt | - |
-| § 31 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
-| § 31 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| Erlass | 25.08.2020 | 01.10.2020 | Erstfassung | KB 29.08.2020 |
 
-[^1]: SR 220.
-[^2]: SG 211.100.
-[^3]: § 1 Abs. 4: Ausdruck «Gewerbe-Inspektorat» geändert in «Einigungsamt» durch RRB vom 13. 1. 1998 (wirksam seit 1. 1. 1998, publiziert am 17. 1. 1998).
-[^4]: § 12 Abs. 2: Ausdruck «Gewerbe-Inspektorat» geändert in «Einigungsamt» durch RRB vom 13. 1. 1998 (wirksam seit 1. 1. 1998, publiziert am 17. 1. 1998).
-[^5]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
-[^6]: § 19 Abs. 2: Seit 1. 1. 2000 müssen Arbeitnehmende gemäss Art. 13 UVV ab acht Wochenstunden für Nichtberufsunfälle versichert werden.
-[^7]: Seit 1. 1. 2000 müssen Arbeitnehmende gemäss Art. 13 UVV ab acht Wochenstunden für Nichtberufsunfälle versichert werden.
-[^8]: § 30: Ausdruck «Amt für Gewerbe, Industrie und Berufsbildung» geändert in «Einigungsamt» durch RRB vom 13. 1. 1998 (wirksam seit 1. 1. 1998, publiziert am 17. 1. 1998).
+[^1]: SR 220
+[^2]: SG 211.100
