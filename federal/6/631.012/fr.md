@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2020-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20200901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20200901-fr-pdf-a.pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er septembre 2020)
+du 4 avril 2007 (Etat le 1er octobre 2020)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -801,10 +801,8 @@ Mise à jour par le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), du 28 oc
 (RO 2016 4031) et du 28 oct. 2016 (RO 2016 4033), de l’O de la DGD du 11 nov. 2016
 (RO 2016 4035), des O du DFF du 11 août 2017 (RO 2017 4889), du 1er nov. 2017
 (RO 2017 6665), le ch. I de l’O de la DGD du 4 déc. 2018 (RO 2018 4947), le ch. I de l’O
-du DFF du 9 août 2019 (RO 2019 2569), le ch. I de l’O du DFF du 19 nov. 2019
-(RO 2019 3745), le ch. I des O de la DGD du 19 mai 2020 (RO 2020 1763), du
-30 juil. 2020 (RO 2020 3449) et du 19 août 2020, en vigueur depuis le 1er sept. 2020
-(RO 2020 3591).
+du DFF du 9 août 2019 (RO 2019 2569), le ch. I des O de la DGD du 19 août 2020
+(RO 2020 3591) et du 22 sept. 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3867).
 
 11
 
@@ -1185,7 +1183,7 @@ exempt
 1.85
 —.10
 —.50
-3.50
+4.––
 
 631.012
 
@@ -1217,21 +1215,9 @@ pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
-pour la fabrication
-de denrées alimentaires
-avec résidus pour
-l’affouragement
-pour la fabrication
-de denrées alimentaires
-avec résidus pour
-l’affouragement
 pour la fabrication de
 denrées alimentaires avec
 résidus pour
-l’affouragement
-pour la fabrication
-de denrées alimentaires
-avec résidus pour
 l’affouragement
 
 1008.
@@ -1288,16 +1274,39 @@ Alpiste
 
 Fonio (Digitaria spp.)
 
+Taux du droit
+Fr. par 100 kg
+brut
+
+—.60
+
+2.––
+
+exempt
+
+2.––
+
+6.50
+
 Quinoa (Chenopodium quinoa)
+
+pour la fabrication de
+denrées alimentaires avec
+résidus pour
+l’affouragement
+
+6.50
 
 Triticale
 
-Autres céréales
-
-Farine de maïs
-Farine de riz
-Farines d’autres céréales
-
+pour la fabrication de
+denrées alimentaires avec
+résidus pour
+l’affouragement
+pour la fabrication de
+denrées alimentaires avec
+résidus pour
+l’affouragement
 pour l’alimentation
 humaine sans résidus pour
 l’affouragement
@@ -1311,6 +1320,14 @@ pour la fabrication de
 pâtes alimentaires
 pour usages techniques
 
+6.––
+
+Autres céréales
+
+Farine de maïs
+Farine de riz
+Farines d’autres céréales
+
 Semoule de blé dur, en récipients
 de plus de 5 kg
 Semoule de blé dur, en récipients
@@ -1322,25 +1339,7 @@ pour l’alimentation
 humaine sans résidus pour
 l’affouragement
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-—.60
-
-1.50
-
-exempt
-
-1.50
-
-6.––
-
-6.––
-
-5.50
-
-6.––
+6.50
 
 20.—
 20.—
@@ -1497,7 +1496,7 @@ brut
 10.—
 10.—
 10.—
-11.40
+12.––
 
 —.60
 
@@ -1530,6 +1529,9 @@ pour la fabrication de
 denrées alimentaires avec
 résidus pour
 l’affouragement
+
+––.85
+
 pour l’alimentation
 humaine sans résidus pour
 l’affouragement
@@ -1538,7 +1540,7 @@ denrées alimentaires avec
 résidus pour
 l’affouragement
 
-—.35
+10.—
 
 1104.
 
@@ -1638,7 +1640,6 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-10.—
 12.60
 
 10.—
