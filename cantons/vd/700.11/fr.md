@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "700.11"
 title: "LOI sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2018-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/eef34303-4880-4ccb-bb99-c07861049235/html"
+version: "2020-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/700.11?id=94980419-1c0b-4c3e-bf5d-6d37d57902ec"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19170"
 format: "portal-html"
 ---
@@ -29,13 +29,13 @@ décrète
 
 ###### Art. 1 Buts
 
-<sup>1</sup> La loi a pour but d'organiser l'aménagement du territoire cantonal ainsi que l'utilisation judicieuse et mesurée du sol, dans le respect du principe de subsidiarité, conformément aux buts et principes des articles 1 et 3 de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire (ci-après : LAT).
+<sup>1</sup> La loi a pour but d'organiser l'aménagement du territoire cantonal ainsi que l'utilisation judicieuse et mesurée du sol, dans le respect du principe de subsidiarité, conformément aux buts et principes des articles 1 et 3 de la loi fédérale du 22 juin 1979 sur l'aménagement du territoire (ci-après : LAT)[^1].
 
 <sup>2</sup> La loi fixe les règles destinées à assurer la sécurité, la salubrité et l'esthétique des constructions.
 
 ###### Art. 2 Information et participation de la population
 
-<sup>1</sup> Les autorités veillent à informer et à faire participer la population conformément à l'article 4 LAT.
+<sup>1</sup> Les autorités veillent à informer et à faire participer la population conformément à l'article 4 LAT[^1].
 
 <sup>2</sup> Les projets de plan ayant des incidences importantes sur le territoire font l'objet d'une démarche participative.
 
@@ -53,13 +53,13 @@ décrète
 
 ###### Art. 4 Autorités exécutives
 
-<sup>1</sup> Le Conseil d'Etat est l'autorité de surveillance en matière d'aménagement du territoire, de police des constructions et d'exécution de la législation fédérale sur les résidences secondaires. Il édicte les règlements d'application de la loi et tranche en cas de conflits de compétences entre les départements.
+<sup>1</sup> Le Conseil d'Etat est l'autorité de surveillance en matière d'aménagement du territoire, de police des constructions et d'exécution de la législation fédérale sur les résidences secondaires[^2]. Il édicte les règlements d'application de la loi et tranche en cas de conflits de compétences entre les départements.
 
-<sup>2</sup> Le département en charge de l'aménagement du territoire et de la police des constructions (ci-après : le département), sous réserve de tâches spéciales attribuées à d'autres départements ou autorités, assure l'exécution des lois, des règlements et des plans relatifs à l'aménagement du territoire, à la police des constructions ainsi qu'aux résidences secondaires.
+<sup>2</sup> Le département en charge de l'aménagement du territoire et de la police des constructions (ci-après : le département)[^3], sous réserve de tâches spéciales attribuées à d'autres départements ou autorités, assure l'exécution des lois, des règlements et des plans relatifs à l'aménagement du territoire, à la police des constructions ainsi qu'aux résidences secondaires.
 
 <sup>3</sup> Le service en charge de l'aménagement du territoire (ci-après : le service) :
 
-- a. est l'autorité compétente selon l'article 25, alinéa 2 LAT pour décider si les projets situés hors de la zone à bâtir sont conformes à l'affectation de la zone ou si une dérogation peut être accordée ;
+- a. est l'autorité compétente selon l'article 25, alinéa 2 LAT[^1] pour décider si les projets situés hors de la zone à bâtir sont conformes à l'affectation de la zone ou si une dérogation peut être accordée ;
 - b. assure la coordination entre les autorités concernant les plans d'aménagement selon l'article 25a LAT ; il propose si nécessaire une pesée des intérêts à l'intention de l'autorité d'approbation ;
 - c. est le service cantonal selon l'article 31 LAT ;
 - d. est l'autorité compétente au sens de l'article 15 de la loi fédérale du 20 mars 2015 sur les résidences secondaires.
@@ -230,7 +230,7 @@ décrète
 
 ###### Art. 26 Rapport à l'attention de l'autorité chargée de l'approbation des plans
 
-<sup>1</sup> Les plans d'affectation sont accompagnés d'un rapport selon l'article 47 de l'ordonnance fédérale du 28 juin 2000 sur l'aménagement du territoire.
+<sup>1</sup> Les plans d'affectation sont accompagnés d'un rapport selon l'article 47 de l'ordonnance fédérale du 28 juin 2000 sur l'aménagement du territoire[^4].
 
 <sup>2</sup> En plus des exigences découlant dudit article, le rapport démontre le respect des législations cantonales et du plan directeur cantonal.
 
@@ -250,13 +250,13 @@ décrète
 
 ###### Art. 29 Zones à bâtir
 
-<sup>1</sup> Les zones à bâtir sont définies conformément aux articles 1, 3 et 15 LAT.
+<sup>1</sup> Les zones à bâtir sont définies conformément aux articles 1, 3 et 15 LAT[^1].
 
 <sup>2</sup> Les zones à bâtir sont affectées notamment à l'habitation, à l'industrie, à l'artisanat, au commerce, aux constructions et installations publiques ainsi qu'aux équipements publics et privés destinés à la culture, au sport, au tourisme et au délassement ; ces types d'affectation peuvent être exclusifs, prioritaires, mixtes, superposés ou limités dans le temps.
 
 ###### Art. 30 Zones agricoles et viticoles
 
-<sup>1</sup> Les zones agricoles sont définies conformément à l'article 16 LAT.
+<sup>1</sup> Les zones agricoles sont définies conformément à l'article 16 LAT[^1].
 
 <sup>2</sup> Les zones viticoles sont des zones agricoles affectées à la viticulture.
 
@@ -264,17 +264,17 @@ décrète
 
 ###### Art. 31 Zones à protéger
 
-<sup>1</sup> Les zones à protéger sont définies conformément à l'article 17 LAT.
+<sup>1</sup> Les zones à protéger sont définies conformément à l'article 17 LAT[^1].
 
 ###### Art. 32 Autres zones
 
-<sup>1</sup> Les plans peuvent contenir d'autres zones, selon l'article 18, alinéa 1 LAT, notamment celles du domaine public destinées à la réalisation d'espaces publics pour les véhicules et les piétons.
+<sup>1</sup> Les plans peuvent contenir d'autres zones, selon l'article 18, alinéa 1 LAT[^1], notamment celles du domaine public destinées à la réalisation d'espaces publics pour les véhicules et les piétons.
 
 <sup>2</sup> Ils peuvent prévoir des zones spéciales destinées à des activités spécifiques prévues dans le cadre du plan directeur cantonal.
 
 ###### Art. 33 Aire forestière
 
-<sup>1</sup> L'aire forestière selon l'article 18, alinéa 3 LAT, est définie et protégée par la législation sur les forêts.
+<sup>1</sup> L'aire forestière selon l'article 18, alinéa 3 LAT[^1], est définie et protégée par la législation sur les forêts[^5].
 
 ### Section III Etablissement et approbation des plans d'affectation communaux
 
@@ -354,7 +354,7 @@ décrète
 
 ###### Art. 46 Zones réservées
 
-<sup>1</sup> Les communes ou le département peuvent établir des zones réservées selon l'article 27 LAT. Ces zones interdisent ou limitent la constructibilité de terrains pendant une période maximale de cinq ans, pouvant être prolongée de trois ans au maximum.
+<sup>1</sup> Les communes ou le département peuvent établir des zones réservées selon l'article 27 LAT[^1]. Ces zones interdisent ou limitent la constructibilité de terrains pendant une période maximale de cinq ans, pouvant être prolongée de trois ans au maximum.
 
 <sup>2</sup> La procédure d'approbation est celle des plans d'affectation.
 
@@ -384,13 +384,13 @@ décrète
 
 <sup>2</sup> L'approbation d'un plan d'affectation peut être subordonnée à un remaniement parcellaire.
 
-<sup>3</sup> Les dispositions de la loi sur les améliorations foncières sont applicables, sous réserve des dispositions de la présente loi.
+<sup>3</sup> Les dispositions de la loi sur les améliorations foncières[^6] sont applicables, sous réserve des dispositions de la présente loi.
 
 ###### Art. 51 Libération des servitudes
 
 <sup>1</sup> La municipalité peut décider la libération ou le transfert de servitudes qui se trouvent en contradiction avec des prescriptions impératives en matière de construction ou qui font obstacle à une utilisation rationnelle du sol dans l'intérêt public, sans qu'un intérêt suffisant du propriétaire du fonds dominant le justifie.
 
-<sup>2</sup> La loi sur l'expropriation est applicable.
+<sup>2</sup> La loi sur l'expropriation[^7] est applicable.
 
 <sup>3</sup> Le propriétaire du fonds servant verse une contribution correspondant à l'avantage qu'il retire.
 
@@ -414,7 +414,7 @@ décrète
 
 <sup>7</sup> La taxe est due par le propriétaire de l'immeuble ; en cas de transfert, elle est due par l'acquéreur et peut faire l'objet d'une charge foncière annotée au Registre foncier, ainsi que, en cas de non-paiement, d'une garantie sous forme d'hypothèque légale.
 
-<sup>8</sup> La taxe prévue au présent article peut être invoquée à titre d'impenses dans le cadre de l'impôt sur les gains immobiliers (art. 70 de la loi sur les impôts directs cantonaux).
+<sup>8</sup> La taxe prévue au présent article peut être invoquée à titre d'impenses dans le cadre de l'impôt sur les gains immobiliers (art. 70 de la loi sur les impôts directs cantonaux[^8]).
 
 <sup>9</sup> La taxe cesse d'être exigible dès le premier jour de l'enquête publique du projet.
 
@@ -439,7 +439,7 @@ décrète
 
 <sup>1</sup> Les collectivités concernées procèdent à l'équipement des terrains situés en zone à bâtir dans le délai prévu par leur programme d'équipement, au besoin de manière échelonnée, dans un délai maximum de 10 à 15 ans.
 
-<sup>2</sup> Elles peuvent faire passer sur les fonds d'autrui les réseaux souterrains, moyennant indemnisation des propriétaires. La loi sur l'expropriation est applicable.
+<sup>2</sup> Elles peuvent faire passer sur les fonds d'autrui les réseaux souterrains, moyennant indemnisation des propriétaires. La loi sur l'expropriation[^7] est applicable.
 
 ###### Art. 55 Financement de l'équipement général
 
@@ -585,7 +585,7 @@ décrète
 
 <sup>2</sup> Le droit de percevoir la taxe, selon l'article 69, se prescrit par cinq ans dès son exigibilité.
 
-<sup>3</sup> La législation sur les impôts directs cantonaux s'applique par analogie s'agissant de la prescription.
+<sup>3</sup> La législation sur les impôts directs cantonaux[^8] s'applique par analogie s'agissant de la prescription.
 
 ## Chapitre II Indemnisation
 
@@ -595,13 +595,25 @@ décrète
 
 <sup>2</sup> Est considéré comme inconvénient majeur toute restriction au droit de propriété résultant d'une mesure d'aménagement du territoire et équivalant à une expropriation matérielle.
 
-###### Art. 72 Ayant droit[^1]
+###### Art. 72 Demande en indemnisation[^9]
 
-<sup>1</sup> L'indemnité est versée par l'Etat au propriétaire du bien-fonds au moment où la décision arrêtant son montant entre en force. Les dispositions de la loi sur les impôts directs cantonaux sont applicables.
+<sup>1</sup> Celui qui estime qu'une restriction de son droit de propriété au sens de l'article 71 équivaut à une expropriation matérielle adresse une demande en indemnisation au département, qui rend une décision.
 
-###### Art. 73 Expropriation matérielle[^2]
+<sup>2</sup> Celle-ci est notifiée à l'administration cantonale des impôts (ACI).
 
-<sup>1</sup> En cas de jugement exécutoire condamnant une commune à verser à un propriétaire une indemnité au titre d'expropriation matérielle à la suite de l'approbation d'une zone agricole ou viticole, l'Etat verse au propriétaire l'indemnité et les frais.
+###### Art. 73 Ayant droit[^10]
+
+<sup>1</sup> L'indemnité est versée par l'Etat au propriétaire du bien-fonds au moment où la décision arrêtant son montant entre en force.
+
+<sup>2</sup> L'indemnité porte intérêt au taux de 3% dès la date à laquelle la restriction du droit de propriété a pris effet.
+
+###### Art. 73a Recours[^11]
+
+<sup>1</sup> La décision fixant le montant de l'indemnité ou rejetant la demande peut faire l'objet d'un recours auprès du Tribunal cantonal.
+
+###### Art. 73b Péremption[^12]
+
+<sup>1</sup> Le droit de demander le paiement d'une indemnité se périme par un an à partir de l'entrée en vigueur de la mesure entraînant la restriction au droit de propriété.
 
 ###### Art. 74 …
 
@@ -645,7 +657,7 @@ décrète
 
 <sup>2</sup> Sont jugées dignes d'être protégées :
 
-- a. les constructions ou installations inscrites à l'inventaire conformément à la loi sur la protection de la nature, des monuments et des sites ou
+- a. les constructions ou installations inscrites à l'inventaire conformément à la loi sur la protection de la nature, des monuments et des sites[^13] ou
 - b. celles qui présentent un intérêt local en raison de leur valeur architecturale, paysagère, historique ou culturelle qui est préservée.
 
 <sup>3</sup> La mise sous protection peut être assurée par :
@@ -1036,11 +1048,11 @@ Le règlement cantonal mentionne les objets non assujettis à autorisation.
 
 ###### Art. 130 Contraventions
 
-<sup>1</sup> Celui qui contrevient à la présente loi, aux règlements d'application tant cantonaux que communaux ou aux décisions fondées sur ces lois et ces règlements, est passible d'une amende de deux cents francs à deux cent mille francs. La poursuite a lieu conformément à la loi sur les contraventions.
+<sup>1</sup> Celui qui contrevient à la présente loi, aux règlements d'application tant cantonaux que communaux ou aux décisions fondées sur ces lois et ces règlements, est passible d'une amende de deux cents francs à deux cent mille francs. La poursuite a lieu conformément à la loi sur les contraventions[^14].
 
 <sup>2</sup> La poursuite a lieu sans préjudice du droit de l'autorité d'exiger, selon les circonstances, la suppression ou la modification des travaux non conformes aux prescriptions légales et réglementaires et, en cas d'inexécution, de faire exécuter les travaux aux frais des propriétaires. Le permis d'habiter ou d'utiliser peut en outre être retiré.
 
-<sup>3</sup> La municipalité ou l'autorité de recours peut signifier l'ordre de démolir ou de modifier les travaux sous la menace de la peine de l'amende prévue à l'article 292 du Code pénal suisse.
+<sup>3</sup> La municipalité ou l'autorité de recours peut signifier l'ordre de démolir ou de modifier les travaux sous la menace de la peine de l'amende prévue à l'article 292 du Code pénal suisse[^15].
 
 ###### Art. 131 Autres dispositions pénales réservées
 
@@ -1048,7 +1060,7 @@ Le règlement cantonal mentionne les objets non assujettis à autorisation.
 
 ###### Art. 132 Hypothèque légale
 
-<sup>1</sup> Les créances de l'autorité fondées sur la présente loi, notamment aux articles 52, 55, 56, 64, 87, alinéas 4 et 5, 92, alinéas 3 et 4, 105, alinéa 1, 118, alinéa 2 et 130, alinéa 2, sont garanties par une hypothèque légale conformément au code de droit privé judiciaire vaudois.
+<sup>1</sup> Les créances de l'autorité fondées sur la présente loi, notamment aux articles 52, 55, 56, 64, 87, alinéas 4 et 5, 92, alinéas 3 et 4, 105, alinéa 1, 118, alinéa 2 et 130, alinéa 2, sont garanties par une hypothèque légale conformément au code de droit privé judiciaire vaudois[^16].
 
 <sup>2</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de l'autorité compétente indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de l'avis du montant à percevoir certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 
@@ -1095,17 +1107,17 @@ Le règlement cantonal mentionne les objets non assujettis à autorisation.
 
 <sup>1</sup> La modification des articles 109, 114 et 120 de la loi s'applique à tous les projets mis à l'enquête publique après l'entrée en vigueur de cette modification.
 
-###### Art. 136b Dispositions transitoires de le loi du 04.03.2003[^3]
+###### Art. 136b Dispositions transitoires de le loi du 04.03.2003[^17]
 
 <sup>1</sup> Les modifications liées à la procédure d'adoption et d'approbation des plans d'affectation ne sont pas applicables aux plans qui ont déjà été adoptés par le conseil de la commune, s'agissant des plans d'affectation communaux, ou qui ont été approuvés par le département, s'agissant des plans d'affectation cantonaux.
 
-###### Art. 136c Dispositions transitoires de la loi du 28.09.2004[^4]
+###### Art. 136c Dispositions transitoires de la loi du 28.09.2004[^18]
 
 <sup>1</sup> Le département en charge de l'aménagement du territoire et de la police des constructions approuve les plans d'affectation communaux et cantonaux et statue sur les recours dirigés contre les décisions communales sur opposition conformément aux dispositions transitoires de l'article 3 de la loi du 4 mars 2003 modifiant la LATC.
 
 <sup>2</sup> Le département en charge des affaires intérieures statue sur les recours dirigés contre les plans d'affectation cantonaux conformément aux dispositions transitoires de l'article 3 de la loi du 4 mars 2003 modifiant la LATC.
 
-###### Art. 136d Dispositions transitoires de la loi du 17.04.2018[^5]
+###### Art. 136d Dispositions transitoires de la loi du 17.04.2018[^19]
 
 <sup>1</sup> Le délai de 24 mois après la fin de l'enquête publique pour l'adoption des plans d'affectation sous peine de caducité selon l'article 44 commence à courir à partir de la date d'entrée en vigueur de ladite disposition.
 
@@ -1115,6 +1127,12 @@ Le règlement cantonal mentionne les objets non assujettis à autorisation.
 
 <sup>4</sup> Les procédures et syndicats d'améliorations foncières déjà constitués et qui ont déjà procédé à la mise à l'enquête de leur nouvel état, ou dont les propriétaires ont admis formellement le nouvel état, lors de l'entrée en vigueur de la présente loi sont exclus du chapitre I du titre VII.
 
+###### Art. 136e Disposition transitoire aux articles 72, 73, 73a, 73b[^20]
+
+<sup>1</sup> Les dispositions relatives à l'indemnisation pour expropriation matérielle s'appliquent aux demandes en indemnisation adressées après la date d'entrée en vigueur desdites dispositions ainsi qu'aux demandes pendantes devant les tribunaux.
+
+<sup>2</sup> Les demandes en indemnisation au sens des articles 71 à 73 qui sont pendantes à l'entrée en vigueur de la présente loi sont transmises au département.
+
 ###### Art. 137 Abrogation
 
 <sup>1</sup> La loi du 5 février 1941 sur les constructions et l'aménagement du territoire est abrogée.
@@ -1123,20 +1141,23 @@ Le règlement cantonal mentionne les objets non assujettis à autorisation.
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 1 du 23.06.2020 (Modification tArt; entrée en vigueur au 01.10.2020; Modification Al. 1; entrée en vigueur au 01.10.2020; Introduction Al. 2; entrée en vigueur au 01.10.2020; Introduction Art. 73, Al. 2; entrée en vigueur au 01.10.2020; Introduction Art. 73a; entrée en vigueur au 01.10.2020; Introduction Art. 73b; entrée en vigueur au 01.10.2020; Introduction Art. 136e; entrée en vigueur au 01.10.2020)
-[^2]: Historique: Modif. 1 du 23.06.2020 (Introduction Art. 72, Al. 2; entrée en vigueur au 01.10.2020; Modification tArt; entrée en vigueur au 01.10.2020; Modification Al. 1; entrée en vigueur au 01.10.2020; Introduction Al. 2; entrée en vigueur au 01.10.2020; Introduction Art. 73a; entrée en vigueur au 01.10.2020; Introduction Art. 73b; entrée en vigueur au 01.10.2020; Introduction Art. 136e; entrée en vigueur au 01.10.2020)
-[^3]: Correspond à l'article 3 de la loi modifiante du 04.03.2003
-[^4]: Correspond à l'article 2 de la loi modifiante du 28.09.2004
-[^5]: Correspond à l'article 3 de la loi modifiante du 17.04.2018
+[^1]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+[^2]: Loi fédérale du 20.03.2015 sur les résidences secondaires (RS 702)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Ordonnance du 28.06.2000 sur l'aménagement du territoire (RS 700.1)
+[^5]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 [^6]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^7]: Code pénal suisse du 21.12.1937, RS 311.0
-[^8]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
-[^9]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^10]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
-[^11]: Ordonnance du 28.06.2000 sur l'aménagement du territoire (RS 700.1)
-[^12]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^13]: Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-[^14]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^15]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^16]: Voir l'organigramme de l'Etat de Vaud
-[^17]: Loi fédérale du 20.03.2015 sur les résidences secondaires (RS 702)
+[^7]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^8]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^9]: Historique: Modif. 1 du 23.06.2020 (Modification tArt; entrée en vigueur au 01.10.2020; Modification Al. 1; entrée en vigueur au 01.10.2020; Introduction Al. 2; entrée en vigueur au 01.10.2020)
+[^10]: Historique: Modif. 1 du 23.06.2020 (Modification tArt; entrée en vigueur au 01.10.2020; Modification Al. 1; entrée en vigueur au 01.10.2020; Introduction Al. 2; entrée en vigueur au 01.10.2020)
+[^11]: Historique: Modif. 1 du 23.06.2020 (Introduction tArt; entrée en vigueur au 01.10.2020; Introduction Al. 1; entrée en vigueur au 01.10.2020; Introduction Art. 73a; entrée en vigueur au 01.10.2020)
+[^12]: Historique: Modif. 1 du 23.06.2020 (Introduction tArt; entrée en vigueur au 01.10.2020; Introduction Al. 1; entrée en vigueur au 01.10.2020; Introduction Art. 73b; entrée en vigueur au 01.10.2020)
+[^13]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
+[^14]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^15]: Code pénal suisse du 21.12.1937, RS 311.0
+[^16]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^17]: Correspond à l'article 3 de la loi modifiante du 04.03.2003
+[^18]: Correspond à l'article 2 de la loi modifiante du 28.09.2004
+[^19]: Correspond à l'article 3 de la loi modifiante du 17.04.2018
+[^20]: Historique: Modif. 1 du 23.06.2020 (Introduction tArt; entrée en vigueur au 01.10.2020; Introduction Al. 1-2; entrée en vigueur au 01.10.2020; Introduction Art. 136e; entrée en vigueur au 01.10.2020)
