@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20200701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20200701-de-pdf-a.pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. Juli 2020)
+vom 29. September 1995 (Stand am 1. Oktober 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -210,7 +210,7 @@ Eingefügt durch Ziff. I der V des EDI vom 3. Juli 2006 (AS 2006 2957). Fassung 
 Ziff. I der V des EDI vom 7. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2361). Die
 Berichtigung vom 24. Juli 2018 betrifft nur den französischen Text (AS 2018 2837).
 www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
-Einschränkung der Kostenübernahme bei bestimmten elektiven Eingriffen
+Ärztliche Leistungen > Anhang 1a der KLV
 Eingefügt durch Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020
 (AS 2020 529).
 
@@ -3969,8 +3969,7 @@ elektiven Eingriffen
 
 Der Anhang wird nicht in der AS nicht veröffentlicht (AS 2018 2361, 2020 529). Er kann
 eingesehen werden unter www.bag.admin.ch > Versicherungen > Krankenversicherung >
-Leistungen und Tarife > Einschränkung der Kostenübernahme bei bestimmten elektiven
-Eingriffen.
+Leistungen und Tarife > Ärztliche Leistungen > Anhang 1a der KLV
 
 65
 
