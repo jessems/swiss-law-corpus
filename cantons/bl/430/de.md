@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "430"
 title: "Strassengesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/8857/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/192208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2444"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 430
 
 Strassengesetz
-Vom 24. März 1986 (Stand 1. Februar 2017)
+Vom 24. März 1986 (Stand 1. Oktober 2020)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Allgemeine Bestimmungen
@@ -39,7 +39,7 @@ Geltungsbereich
 Das Gesetz regelt die Planung, die Projektierung, den Bau, den Unterhalt und
 die Finanzierung der öffentlichen Strassen.
 2
-Diesem Gesetz nicht unterstellt sind die Strassen und Wege von Bürgergemeinden, landwirtschaftlichen Bodenverbesserungsgenossenschaften und Privaten.
+Diesem Gesetz nicht unterstellt sind die Strassen und Wege von Bürgerge meinden, landwirtschaftlichen Bodenverbesserungsgenossenschaften und Privaten.
 § 3
 Arten der öffentlichen Strassen
 1
@@ -90,7 +90,7 @@ Gemeindestrassen sind alle öffentlichen Strassen, die weder Nationalstrassen no
 einer Gemeinde, erschliessen die Baugebiete und stellen die Verbindung zu
 den Kantonsstrassen her.
 2
-Feld-, Flur-, Wald-, Reit-, Ufer-, Fuss- und Wanderwege sowie Radrouten er gänzen das Gemeindestrassennetz, soweit sie nicht Eigentum von Bürgergemeinden oder Privaten sind.
+Feld-, Flur-, Wald-, Reit-, Ufer-, Fuss- und Wanderwege sowie Radrouten ergänzen das Gemeindestrassennetz, soweit sie nicht Eigentum von Bürgergemeinden oder Privaten sind.
 § 7
 Anwendbares Recht
 1
@@ -107,20 +107,21 @@ GS 29.252
 
 430
 
+2
+
 Für die Kantonsstrassen sind die Bestimmungen des vorliegenden Strassengesetzes und des Raumplanungs- und Baugesetzes vom 8. Januar 19982)
 massgebend. *
 3
 Für die Gemeindestrassen erlassen die Gemeinden Vorschriften im Rahmen
 des vorliegenden Strassengesetzes sowie des Raumplanungs- und Baugesetzes vom 8. Januar 19983). *
-2
-
 § 8
 Hoheit und Eigentum
 1
 Die Kantonsstrassen stehen unter der Hoheit und im Eigentum des Kantons.
 Vorbehalten bleiben die Befugnisse des Bundes. *
 2
-Die Gemeindestrassen stehen unter der Hoheit und im Eigentum der Gemeinden. Vorbehalten bleiben die Befugnisse des Bundes und des Kantons.
+Die Gemeindestrassen stehen unter der Hoheit und im Eigentum der
+Gemeinden. Vorbehalten bleiben die Befugnisse des Bundes und des Kantons.
 § 9
 Brücken, Unter- und Überführungen
 1
@@ -204,17 +205,17 @@ GS 29.252
 
 430
 
+3
+
 Das Auflage- und Einspracheverfahren richtet sich nach den Bestimmungen
-des Raumplanungs- und Baugesetzes vom 8. Januar 1998 1). *
+des Raumplanungs- und Baugesetzes vom 8. Januar 1998 2). *
 4
 Zur vorsorglichen Freihaltung des Strassenraumes oder in anderen speziellen
 Fällen können auch lediglich Bau- und Strassenlinienpläne erlassen werden.
 Das Verfahren richtet sich nach den Bestimmungen des Raumplanungs- und
-Baugesetzes vom 8. Januar 19982) über die kantonale Nutzungsplanung. *
+Baugesetzes vom 8. Januar 19983) über die kantonale Nutzungsplanung. *
 5
 Der Landrat erteilt die notwendigen Baukredite und das Enteignungsrecht, soweit es nicht schon gemäss § 14 Absatz 5 dieses Gesetzes erteilt worden ist.
-3
-
 § 16
 Ausbaunormen
 1
@@ -241,14 +242,14 @@ Ausbau der Strasse, wobei der Kanton grundsätzlich die Mehrkosten übernimmt, d
 § 19
 Bauten und Anlagen mit starker Verkehrserzeugung
 1
-Wird die Kapazität des kantonalen Strassennetzes durch das Verkehrsaufkommen grosser Neubauten und Anlagen sowie neuer Nutzungsarten über das
-normale Mass beansprucht, erlässt der Regierungsrat Vorschriften über die
-zweckmässige Erschliessung. Er regelt aufgrund der übermässigen Beanspruchung des Strassennetzes die Kostentragung Dritter.
+Wird die Kapazität des kantonalen Strassennetzes durch das Verkehrsaufkommen grosser Neubauten und Anlagen sowie neuer Nutzungsarten über
+das normale Mass beansprucht, erlässt der Regierungsrat Vorschriften über
+die zweckmässige Erschliessung. Er regelt aufgrund der übermässigen Beanspruchung des Strassennetzes die Kostentragung Dritter.
 2
 Den Gemeinden steht das gleiche Recht für ihr Strassennetz zu.
 
-1) GS 33.0289, SGS 400
 2) GS 33.0289, SGS 400
+3) GS 33.0289, SGS 400
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -261,10 +262,10 @@ GS 29.252
 § 20
 Radrouten
 1
-Der Landrat beschliesst nach Anhören der Gemeinden ein zusammenhängendes Netz regionaler Radrouten. Eine regionale Radroute ist vorzusehen, wo
-Strassen regelmässig von einer grösseren Zahl von Velofahrern benutzt werden, wo es sich um besonders förderungswürdige Verbindungen handelt oder
-wo es die Sicherheit der Velo- und Mofafahrer sonst erfordert. Neu anzulegende regionale Radrouten werden vom Kanton erstellt. Nach der Fertigstellung
-sind sie Bestandteil des Gemeindestrassennetzes gemäss § 6 Absatz 2.
+Der Landrat beschliesst nach Anhören der Gemeinden ein zusammenhängendes Netz regionaler Radrouten. Eine regionale Radroute ist vorzusehen,
+wo Strassen regelmässig von einer grösseren Zahl von Velofahrern benutzt
+werden, wo es sich um besonders förderungswürdige Verbindungen handelt
+oder wo es die Sicherheit der Velo- und Mofafahrer sonst erfordert. Neu anzulegende regionale Radrouten werden vom Kanton erstellt. Nach der Fertigstellung sind sie Bestandteil des Gemeindestrassennetzes gemäss § 6 Absatz 2.
 § 21
 Fuss- und Wanderwege
 1
@@ -306,6 +307,8 @@ GS 29.252
 
 430
 
+3
+
 Bauprojekte für den Bau, den Ausbau oder die Korrektion der Einmündungen
 von Gemeinde- und Privatstrassen in Kantonsstrassen müssen sich auf einen
 rechtskräftigen kommunalen Strassennetzplan oder Quartierplan abstützen
@@ -316,8 +319,6 @@ Gemeinden.
 5
 Parkplätze von regionaler Bedeutung können im Einvernehmen mit der
 Gemeinde vom Kanton erstellt werden.
-3
-
 § 24
 Beleuchtung
 1
@@ -336,7 +337,7 @@ In Kantonsstrassen sind Leitungen wenn möglich ausserhalb der Fahrbahn
 zu verlegen.
 2
 Die Eigentümer der Werkleitungen sind verpflichtet, diese auf ihre Kosten den
-durch die Bauarbeiten von öffentlichen Strassen bedingten neuen Verhältnissen anzupassen und wenn nötig zu erneuern. Mehrkosten beim Bau öffentli cher Strassen, die infolge bestehender oder zu verlegender Werkleitungen entstehen, gehen zulasten der Werkeigentümer.
+durch die Bauarbeiten von öffentlichen Strassen bedingten neuen Verhältnissen anzupassen und wenn nötig zu erneuern. Mehrkosten beim Bau öffentlicher Strassen, die infolge bestehender oder zu verlegender Werkleitungen entstehen, gehen zulasten der Werkeigentümer.
 3
 Die Verlegung von Werkleitungen in öffentlichen Strassen ist gebühren- und
 bewilligungspflichtig. An die Bewilligung können besondere Auflagen und Bedingungen geknüpft werden. Vorbehalten bleiben die Bestimmungen über Erstellung und Betrieb von Leitungsnetzen für die Energieverteilung.
@@ -346,7 +347,7 @@ a. * vom Tiefbauamt für Kantonsstrassen,
 b.
 vom Gemeinderat für Gemeindestrassen.
 5
-Der Regierungsrat setzt die Gebühren für die durch das Tiefbauamt ausgestellten Bewilligungen fest. Der Gemeinderat legt die Gebühren für die von ihm
+Der Regierungsrat setzt die Gebühren für die durch das Tiefbauamt ausge stellten Bewilligungen fest. Der Gemeinderat legt die Gebühren für die von ihm
 erteilten Bewilligungen fest.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -357,13 +358,14 @@ GS 29.252
 
 430
 
+6
+
 Die Gemeinden haben einen Leitungskataster anzulegen und nachzuführen.
 Der Regierungsrat erlässt Vorschriften über die technische Ausgestaltung des
 Leitungskatasters sowie die Kostentragung und die Gebührenregelung. Der
 Kanton, die Gemeinden und die Leitungseigentümer haben sich an der Kostentragung angemessen zu beteiligen. Die Gemeinde kann für die Benutzung des
 Leitungskatasters Gebühren erheben. Eine vertragliche Regelung der Haftung
 ist möglich.
-6
 
 5 Unterhalt und Winterdienst der Strassen
 § 27
@@ -389,7 +391,7 @@ a. * dem Kanton für Kantonsstrassen,
 b.
 den Gemeinden für Gemeindestrassen.
 2
-Der bauliche und betriebliche Unterhalt von Über- und Unterführungen ist Sache des Eigentümers.
+Der bauliche und betriebliche Unterhalt von Über- und Unterführungen ist Sa che des Eigentümers.
 § 30
 Winterdienst
 1
@@ -440,7 +442,11 @@ können diese mit einem angemessenen Beitrag an die Erstellungskosten solcher An
 3
 Die Kosten für den Bau und Ausbau und die Korrektion von Gemeindestrassen gehen, besondere Regelungen vorbehalten, zulasten der Gemeinden und
 werden gemäss Gemeindereglement weiterverrechnet.
-
+§ 33
+Strassenkreuzungen, Über- und Unterführungen, Signalanlagen
+1
+Die Kosten für den Bau, den Ausbau und die Korrektion von Strassenkreuzungen und -anschlüssen, von Strassenüber- und -unterführungen, von Vorsortier- und Verzögerungsspuren sowie von Signalanlagen gehen zulasten des
+öffentlichen oder privaten Verursachers.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.252
@@ -449,13 +455,8 @@ GS 29.252
 
 430
 
-§ 33
-
-Strassenkreuzungen, Über- und Unterführungen, Signalanlagen
-1
-Die Kosten für den Bau, den Ausbau und die Korrektion von Strassenkreuzungen und -anschlüssen, von Strassenüber- und -unterführungen, von Vorsortier- und Verzögerungsspuren sowie von Signalanlagen gehen zulasten des
-öffentlichen oder privaten Verursachers.
 2
+
 An die Kosten von Personenüber- und -unterführungen sowie Fussgängersignalanlagen bei Kantonsstrassen innerhalb des Baugebietes hat die Gemeinde
 einen Beitrag nach Massgabe der Interessenlage zu leisten. Kanton und
 Gemeinden verständigen sich im Einzelfall über die Höhe dieses Beitrages.
@@ -473,23 +474,22 @@ einen Beitrag von in der Regel 50% zu leisten.
 
 Festsetzung, Eröffnung und Fälligkeit der dem Kanton geschuldeten Beiträge
 1
-Die dem Kanton geschuldeten Beiträge werden durch die Bau- und Umwelt schutzdirektion aufgrund der in diesem Gesetz enthaltenen Kriterien festgesetzt. *
+Die dem Kanton geschuldeten Beiträge werden durch die Bau- und Umweltschutzdirektion aufgrund der in diesem Gesetz enthaltenen Kriterien festgesetzt. *
 2
-Die Beiträge werden den betroffenen Gemeinden und Dritten mit der Projekt vorlage eröffnet. Der definitive Beitrag ergibt sich aufgrund der Gesamtabrechnung. Die Fälligkeit von Teilzahlungen der Beiträge von Gemeinden und Dritten
-wird entsprechend dem Baufortschritt durch die Bau- und Umweltschutzdirekion bestimmt. *
+Die Beiträge werden den betroffenen Gemeinden und Dritten mit der Projektvorlage eröffnet. Der definitive Beitrag ergibt sich aufgrund der Gesamtabrechnung. Die Fälligkeit von Teilzahlungen der Beiträge von Gemeinden und Dritten wird entsprechend dem Baufortschritt durch die Bau- und Umweltschutzdirekion bestimmt. *
 § 36
 Strassenunterhaltskosten
 1
-Die Kosten für den baulichen und betrieblichen Unterhalt der Kantonsstrassen
-werden vom Kanton getragen. Vorbehalten bleiben die §§ 30 und 37.
+Die Kosten für den baulichen und betrieblichen Unterhalt der Kantonsstrassen werden vom Kanton getragen. Vorbehalten bleiben die §§ 30 und 37.
 2
-Die Kosten für den baulichen und betrieblichen Unterhalt der Gemeindestras sen gehen zulasten der Gemeinden und – je nach Gemeindereglement – der
+Die Kosten für den baulichen und betrieblichen Unterhalt der Gemeindestrassen gehen zulasten der Gemeinden und – je nach Gemeindereglement – der
 betroffenen Grundeigentümer.
 § 37
 Unterhalt und Betrieb von Strassenbeleuchtungsanlagen
 1
 Die Kosten für Unterhalt und Betrieb von Beleuchtungsanlagen an Kantonsstrassen trägt der Kanton. Innerhalb des Baugebietes tragen die Gemeinden
 die Energiekosten.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.252
@@ -617,7 +617,8 @@ Summe der einzelnen Gewerbeparkkarten;
 c.
 der Gebührenanteil der Gemeinden von mindestens CHF 70 muss gewahrt bleiben;
 d.
-Einnahmenverteilung: Nach Abzug von CHF 30 zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Ein zel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2;
+Einnahmenverteilung: Nach Abzug von CHF 30 zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der
+Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2;
 e.
 der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
 § 37j *
@@ -648,10 +649,10 @@ GS 29.252
 
 430
 
-Die Strassenverwaltungen haben dafür zu sorgen, dass der Zustand der öffentlichen Strassen ihren bestimmungsgemässen Gebrauch erlaubt. Bau- und
-Unterhaltsarbeiten an öffentlichen Strassen sind zu koordinieren.
 2
 
+Die Strassenverwaltungen haben dafür zu sorgen, dass der Zustand der öffentlichen Strassen ihren bestimmungsgemässen Gebrauch erlaubt. Bau- und
+Unterhaltsarbeiten an öffentlichen Strassen sind zu koordinieren.
 § 39
 Gemeingebrauch
 1
@@ -672,7 +673,7 @@ a. * von der Bau- und Umweltschutzdirektion für Kantonsstrassen,
 b.
 vom Gemeinderat für Gemeindestrassen.
 3
-Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umwelt schutzdirektion ausgestellten Bewilligungen fest. Die Gebühren für Bewilligungen an Gemeindestrassen legt der Gemeinderat fest. *
+Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umweltschutzdirektion ausgestellten Bewilligungen fest. Die Gebühren für Bewilligungen an Gemeindestrassen legt der Gemeinderat fest. *
 § 41
 Bauten und Anlagen im, über und unter dem Strassenareal
 1
@@ -684,12 +685,12 @@ a. * von der Bau- und Umweltschutzdirektion Kantonsstrassen,
 b.
 vom Gemeinderat für Gemeindestrassen.
 3
-Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umwelt schutzdirektion ausgestellten Bewilligungen fest. Der Gemeinderat legt die Gebühren für die von ihm erteilten Bewilligungen fest. *
+Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umweltschutzdirektion ausgestellten Bewilligungen fest. Der Gemeinderat legt die Gebühren für die von ihm erteilten Bewilligungen fest. *
 4
 Die für die Ausführung einer bewilligungspflichtigen Nutzung erforderlichen
 Bauten und Anlagen verbleiben im Eigentum des Bewilligungsnehmers.
 5
-Der Bewilligungsnehmer hat auf seine Kosten alle zur Vermeidung von Unfällen zumutbaren Vorkehrungen wie Signalisationen, Absperrungen und Beleuchtungen zu treffen. Er haftet für Schäden, die bei Nichteinhaltung dieser
+Der Bewilligungsnehmer hat auf seine Kosten alle zur Vermeidung von Unfäl len zumutbaren Vorkehrungen wie Signalisationen, Absperrungen und Beleuchtungen zu treffen. Er haftet für Schäden, die bei Nichteinhaltung dieser
 Verpflichtungen entstehen.
 * Änderungstabellen am Schluss des Erlasses
 
@@ -699,6 +700,8 @@ GS 29.252
 
 430
 
+6
+
 Der Bewilligungsnehmer muss diese Bauten und Anlagen entsprechend den
 geltenden Vorschriften gestalten und unterhalten.
 7
@@ -706,8 +709,6 @@ Eine Anpassung an neue Verhältnisse, die sich aufgrund von baulichen und
 betrieblichen Veränderungen der Strasse ergeben, erfolgt auf Kosten des Bewilligungsnehmers.
 8
 Die dem Strasseneigentümer durch den Bau oder den Betrieb bewilligter Anlagen entstehenden Mehrkosten sind vom Bewilligungsnehmer zu tragen.
-6
-
 § 42
 Verschmutzung, Beschädigung, Ablagerungen
 1
@@ -722,8 +723,8 @@ Ablagerungen auf öffentlichem Strassenareal sind verboten, sofern sie nicht
 gemäss den §§ 26, 40 oder 41 bewilligt werden.
 4
 Wasser darf nicht von privaten Plätzen und Wegen, von Dachtraufen oder
-aus offenen Rinnen und Röhren über öffentliche Strassen und Plätze abgeleitet
-werden. Bestehende Ableitungen dürfen bis auf weiteres belassen werden, sofern der Gemeingebrauch der Strassen und Plätze nicht beeinträchtigt wird.
+aus offenen Rinnen und Röhren über öffentliche Strassen und Plätze abgeleitet werden. Bestehende Ableitungen dürfen bis auf weiteres belassen werden,
+sofern der Gemeingebrauch der Strassen und Plätze nicht beeinträchtigt wird.
 § 43
 Verkehrsunterbrechung
 1
@@ -754,9 +755,8 @@ Sicherstellung der Zusammenarbeit der zuständigen kantonalen Behörden sowie de
 d.
 die Bereitstellung und den Einsatz von ausreichendem Fachpersonal und
 technischen Mitteln.
-Damit sollen namentlich Schadstoff- und Lärmemissionen, Umweltschäden und
-Zeitverluste möglichst gering gehalten sowie die Gefahr von Unfällen minimiert
-werden.
+Damit sollen namentlich Schadstoff- und Lärmemissionen, Umweltschäden
+und Zeitverluste möglichst gering gehalten sowie die Gefahr von Unfällen minimiert werden.
 2
 Der Regierungsrat stellt die zweckdienliche Mitwirkung der Verkehrs- und
 Wirtschaftsverbände durch Einsetzung einer speziellen Task Force sicher.
@@ -767,8 +767,7 @@ Der Regierungsrat erstattet der Öffentlichkeit über die getroffenen Massnahmen
 § 43b * Tunnelbau1)
 1
 Zur langfristigen Sicherstellung der Leistungsfähigkeit der Nord-Süd-Autobahnverbindung (A2) durch den Jura leiten die kantonalen Behörden beim Belchentunnel unter der Federführung des Regierungsrates unverzüglich alle
-rechtlich und sachlich notwendigen Schritte zur Bewilligung und unverzüglichen
-Umsetzung folgender Massnahmen ein:
+rechtlich und sachlich notwendigen Schritte zur Bewilligung und unverzüglichen Umsetzung folgender Massnahmen ein:
 a.
 Für die periodisch notwendigen Unterhalts- und Sanierungsarbeiten an
 den beiden bestehenden Tunnelröhren ist eine vollwertige 3. Tunnelröhre
@@ -797,6 +796,8 @@ GS 29.252
 
 430
 
+3
+
 Bei der Anwendung von Gesetzen, die zusätzlich zum Strassengesetz zu beachten sind, ist die Vorgabe der Realisierung der Umfahrungsstrasse Allschwil
 zu beachten.
 4
@@ -808,20 +809,17 @@ die Hand zu nehmen. Sie sind beförderlich voranzutreiben.
 6
 Der Regierungsrat erstattet dem Landrat über die eingeleiteten Schritte und
 über den Sachstand mindestens halbjährlich Bericht.
-3
-
 § 43d *
 
 Bauprojekt Rückbau der Rheinstrasse zwischen Pratteln und
 Liestal
 1
 Das umweltverträglich auszuführende Bauprojekt «Rückbau der Rheinstrasse
-zwischen Pratteln und Liestal» ist vorsorglich so auszugestalten, dass für län ger dauernde Sperrungen der A22, insbesondere der Tunnelröhren, die Rheinstrasse mit 3 Fahrstreifen betrieben werden kann.
+zwischen Pratteln und Liestal» ist vorsorglich so auszugestalten, dass für länger dauernde Sperrungen der A22, insbesondere der Tunnelröhren, die Rheinstrasse mit 3 Fahrstreifen betrieben werden kann.
 2
 Ab dem Knoten Rheinstrasse/Wölferstrasse südwärts bis zum Kreisel Schauenburgstrasse hat die Fahrbahn eine Gesamtbreite von mindestens 9 Metern
 einzuhalten. Die 2-spurige Fahrbahn mit einem Mehrzweckstreifen in der Mitte
-und die Knoten sind so auszugestalten, dass bei voraussichtlich länger dauernden Sperrungen der A22, insbesondere der Sperrung einer oder beider Tunnelröhren wegen Schadenereignissen, eine temporäre 3-spurige Verkehrsführung
-innert weniger Tage eingerichtet werden kann.
+und die Knoten sind so auszugestalten, dass bei voraussichtlich länger dauernden Sperrungen der A22, insbesondere der Sperrung einer oder beider Tunnelröhren wegen Schadenereignissen, eine temporäre 3-spurige Verkehrsführung innert weniger Tage eingerichtet werden kann.
 3
 Die Haltestellen für den öffentlichen Verkehr sind so zu realisieren, dass sie
 mit dem 3-spurigen Verkehrsfluss verträglich sind.
@@ -832,12 +830,6 @@ Einfahrt in die A22 in Richtung Basel zu realisieren (als Ergänzung des Halbans
 Den Bedürfnissen des Langsamverkehrs ist Rechnung zu tragen.
 6
 Mit Inkrafttreten dieser Bestimmungen werden sämtliche damit in Widerspruch stehenden kantonalen Nutzungsplanungen und damit zusammenhängende Beschlüsse, insbesondere das am 12. August 2002 rechtskräftig erklärte Teilprojekt Rheinstrasse, aufgehoben.
-§ 44
-Aufhebung bisherigen Rechts
-1
-Das Gesetz vom 30. November 1916 1) über das Strassenwesen wird aufgehoben.
-
-1) GS 16.335
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -847,11 +839,46 @@ GS 29.252
 
 430
 
+§ 43e *
+
+Entwicklungsprogramm zum Ausbau des Hochleistungsstrassennetzes
+1
+Unter der Federführung des Regierungsrats leiten die kantonalen Behörden
+unverzüglich alle rechtlich und sachlich notwendigen Schritte ein, um im
+Kanton das bestehende Hochleistungsstrassennetz gemäss § 5 Abs. 1 Bst. a
+betreffend Kapazität und Funktionalität so zu entwickeln, dass eine möglichst
+rückstaufreie Aufnahme des Verkehrs aus dem mit dem Hochleistungsstrassennetz verbundenen öffentlichen Strassennetz gewährleistet wird und so bestehende Engpässe beseitigt werden können.
+2
+Zur Erreichung der in Abs. 1 beschriebenen Zielsetzungen sind mit den an
+das Hochleistungsstrassennetz angrenzenden Kantonen, insbesondere mit
+dem von den bestehenden Verkehrsengpässen am meisten betroffenen
+Kanton Basel-Stadt, Verhandlungen über eine Zusammenarbeit aufzunehmen,
+um gegebenenfalls gemeinsam die im gegenseitigen Interesse liegenden
+Massnahmen in die Wege zu leiten.
+3
+Soweit zur Erreichung der in Abs. 1 beschriebenen Zielsetzungen die unter
+der Hoheit und im Eigentum des Bundes stehenden Nationalstrassen betroffen
+sind, leiten die kantonalen Behörden – wenn immer möglich zusammen mit
+ebenfalls betroffenen Nachbarkantonen – alle notwendigen Schritte ein, um
+beim Bund die Unterstützung des Ausbaus des Hochleistungsstrassennetzes
+zu erwirken
+4
+Der Regierungsrat stellt die zweckdienliche Mitwirkung der Verkehrs- und
+Wirtschaftsverbände durch die Zusammenarbeit mit der gemäss § 43a Abs. 2
+eingesetzten Task Force sicher.
+5
+Der Regierungsrat erstattet während der Zeit der Realisierung der beschriebenen Massnahmen der Öffentlichkeit über die getroffenen Massnahmen und
+über den Sachstand mindestens halbjährlich Bericht.
+§ 44
+Aufhebung bisherigen Rechts
+1
+Das Gesetz vom 30. November 1916 1) über das Strassenwesen wird aufgehoben.
 § 45
 Inkrafttreten
 1
 Der Regierungsrat beschliesst das Inkrafttreten2) dieses Gesetzes.
 
+1) GS 16.335
 2) Mit RRB vom 24. Juni 1986 auf den 1. Januar 1987 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1330,6 +1357,26 @@ Inhalt geändert
 
 GS 2017.001
 
+02.04.2020
+
+01.10.2020
+
+§ 43e
+
+eingefügt
+
+GS 2020.104
+
+02.04.2020
+
+01.10.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.104
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.252
@@ -1776,6 +1823,16 @@ eingefügt
 
 GS 2017.001
 
+§ 43e
+
+02.04.2020
+
+01.10.2020
+
+eingefügt
+
+GS 2020.104
+
 Anhang 1
 
 13.02.2014
@@ -1806,6 +1863,16 @@ Inhalt geändert
 
 GS 2017.001
 
+Anhang 1
+
+02.04.2020
+
+01.10.2020
+
+Inhalt geändert
+
+GS 2020.104
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.252
@@ -1822,68 +1889,69 @@ GS-Nr.
 
 29.252
 
-Erlassdatum 24. März 1986 (LRV 1982-178)
+Erlassdatum
+
+24.03.1986 (LRV 82/178)
+
 In Kraft seit
 
-1. Januar 1987
+01.01.1987
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+02.04.2020
+
+2020.104
+
+01.10.2020 2019/395, form. Gesetzesinitiative «zum
+Ausbau des Hochleistungsstrassennetzes»
 
 16.06.2016
 
 2017.001
 
-01.02.2017
-
-LRV 2016/039
+01.02.2017 2016/039, form. Gesetzesinitiative «zur
+Verkehrs-Kapazitätssicherung der
+Rheinstrasse zwischen Pratteln und Liestal»,
+Ablehnung und Gegenvorschlag
 
 02.10.2014
 
 2016.014
 
-01.06.2016
-
-LRV 2014-119
+01.06.2016 2014-119, form. Gesetzesinitiative «Für eine
+Umfahrungsstrasse Allschwil», Zustimmung
 
 13.02.2014
 
 2014.067
 
-01.01.2015
-
-LRV 2013-198
+01.01.2015 2013/198, Einführung Gewerbeparkkarte
 
 21.06.2007
 
 36.265
 
-01.01.2008
-
-LRV 2007-021
+01.01.2008 2007/021, Gesetz Umsetzung NFA
 
 09.01.2003
 
 34.1063
 
-19.05.2003
-
-LRV 2002-242
+19.05.2003 2002/242, form. Gesetzesinitiative «3. Röhre
+am Belchen», Zustimmung
 
 08.01.1998
 
 33.336
 
-01.01.1999
-
-LRV 1993-308
+01.01.1999 1993/308, Raumplanungs- und Baugesetz
