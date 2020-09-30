@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/109396/fr"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/192382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ sur la perception des redevances et autres créances transmises à
 l'encaissement, sur les facilités de paiement, sur la remise, sur les
 éliminations de créances irrécouvrables ainsi que sur les intérêts que
 portent les créances à recouvrer * (Ordonnance sur la perception, OPER)
-du 18.10.2000 (état au 01.01.2018)
+du 18.10.2000 (état au 01.10.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 246 de la loi du 21 mai 2000 sur les impôts (LI) 1),
@@ -263,7 +263,7 @@ l'échéance.
 Art. 18
 4. Seuil
 1
-La Direction des finances fixe les seuils au-dessous desquels les intérêts moratoires ne sont pas réclamés et les intérêts rémunératoires ne sont pas ver sés.
+La Direction des finances fixe les seuils au-dessous desquels les intérêts moratoires ne sont pas réclamés et les intérêts rémunératoires ne sont pas versés.
 Art. 19
 5. Paiements tardifs
 1
@@ -436,7 +436,7 @@ RSB 661.11
 3
 
 En cas d'imposition à la source, seule la personne imposée à la source ou la
-personne qu'elle a désignée pour la représenter a qualité pour déposer une demande de remise d'impôt. Ce droit n'est pas accordé au débiteur ou à la débi trice de la prestation imposable.
+personne qu'elle a désignée pour la représenter a qualité pour déposer une demande de remise d'impôt. Ce droit n'est pas accordé au débiteur ou à la débitrice de la prestation imposable.
 Art. 36
 Fondement
 1
@@ -444,7 +444,7 @@ Pour apprécier la situation économique, la fortune est prise en compte à sa
 valeur vénale. *
 2
 
-L'autorité examine en outre si la personne contribuable peut ou aurait pu res treindre son train de vie dans des conditions acceptables.
+L'autorité examine en outre si la personne contribuable peut ou aurait pu restreindre son train de vie dans des conditions acceptables.
 3
 
 De telles restrictions sont en principe acceptables si les dépenses d'entretien
@@ -521,7 +521,7 @@ Art. 41
 Lieu de dépôt, forme et effet
 1
 La demande de remise, motivée par écrit et accompagnée des moyens de
-preuve nécessaires, tels que le budget du ménage, est adressée à la com mune compétente. Les personnes domiciliées à l'étranger qui déposent une
+preuve nécessaires, tels que le budget du ménage, est adressée à la commune compétente. Les personnes domiciliées à l'étranger qui déposent une
 demande de remise sont tenues d'indiquer un représentant ou une adresse de
 notification en Suisse. *
 2
@@ -645,7 +645,7 @@ Art. 48
 Concordat extrajudiciaire
 1
 L'adhésion à un concordat extrajudiciaire n'est possible qu'en cas d'adhésion
-de la majorité des autres créanciers et créancières de même rang et unique ment si la somme de leurs créances représente au moins la moitié des
+de la majorité des autres créanciers et créancières de même rang et uniquement si la somme de leurs créances représente au moins la moitié des
 créances des autres créanciers et créancières de même rang de la troisième
 classe (art. 219 LP3)). La part non couverte du montant d'impôt est considérée
 comme remise. *
@@ -785,17 +785,35 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-A1 Annexe 1: art. 12, al. 1
+A1 Annexe 1 à l'article 12, alinéa 1 *
 Art. A1-1 *
 1
 Les taux de l'intérêt moratoire, de l'intérêt rémunératoire et de l'intérêt que
-portent les paiements anticipés des années fiscales 1997 à 2018 sont indiqués
+portent les paiements anticipés des années fiscales 1997 à 2021 sont indiqués
 dans le tableau ci-dessous: *
 Année fiscale
 
 Intérêt moratoire et intérêt
 Intérêt que portent les paierémunératoire (en pour cent) ments anticipés (en pour
 cent)
+
+2021 *
+
+3,00 et 0,50
+
+0
+
+2020 *
+
+0,00 et 0,50
+
+0,50
+
+2019 *
+
+3,00 et 0,50
+
+0
 
 2018 *
 
@@ -863,31 +881,15 @@ cent)
 
 –
 
-20076)
-
-3,50
-
-–
-
-2006
-
-3,25
-
-–
-
 1)
 2)
 3)
 4)
-5)
-6)
 
 Modification du 28.11.2012 de l'annexe de l'ordonnance sur la perception
 Modification du 08.12.2010 de l'annexe de l'ordonnance sur la perception
 Modification du 02.12.2009 de l'annexe de l'ordonnance sur la perception
 Modification du 17.12.2008 de l'annexe de l'ordonnance sur la perception
-Modification du 12.12.2007 de l'annexe de l'ordonnance sur la perception
-Modification du 29.11.2006 de l'annexe de l'ordonnance sur la perception
 
 661.733
 
@@ -899,55 +901,67 @@ Intérêt moratoire et intérêt
 Intérêt que portent les paierémunératoire (en pour cent) ments anticipés (en pour
 cent)
 
+20071)
+
+3,50
+
+–
+
+2006
+
+3,25
+
+–
+
 2005
 
 3,25
 
 –
 
-20041)
+20042)
 
 3,25
 
 –
 
-20032)
+20033)
 
 3,50
 
 –
 
-20023)
+20024)
 
 3,75
 
 –
 
-20014)
+20015)
 
 4,25
 
 –
 
-20005)
+20006) *
 
 4,00
 
 –
 
-19996)
+19997)
 
 4,00
 
 –
 
-19987)
+19988)
 
 4,00
 
 –
 
-19978)
+19979)
 
 4,50
 
@@ -955,20 +969,24 @@ cent)
 
 Berne, le 18 octobre 2000
 
+5)
 1)
 2)
-
 3)
+
 4)
 5)
 6)
 7)
 8)
+9)
 
 Au nom du Conseil-exécutif,
 la présidente: Andres
 le chancelier: Nuspliger
 
+Modification du 12.12.2007 de l'annexe de l'ordonnance sur la perception
+Modification du 29.11.2006 de l'annexe de l'ordonnance sur la perception
 Modification du 29 octobre 2003 de l'ordonnance sur la perception
 Ordonnance du 27.11.2002 sur les intérêts moratoires et les intérêts rémunératoires en matière
 d'impôts directs (RSB 661.738.2), valable pour l'année fiscale 2003
@@ -1257,6 +1275,26 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 
+18.11.2020
+18.11.2020
+18.11.2020
+
+01.10.2020
+01.10.2020
+01.10.2020
+
+18.11.2020
+
+01.10.2020
+
+18.11.2020
+
+01.10.2020
+
+18.11.2020
+
+01.10.2020
+
 Elément
 
 Modification
@@ -1282,6 +1320,12 @@ Art. A1-1 al. 1, Tableau, "2014"
 Art. A1-1 al. 1, Tableau, "2013"
 Art. A1-1 al. 1
 Art. A1-1 al. 1, Tableau, "2018"
+Titre A1
+Art. A1-1 al. 1
+Art. A1-1 al. 1, Tableau, "2021"
+Art. A1-1 al. 1, Tableau, "2020"
+Art. A1-1 al. 1, Tableau, "2019"
+Art. A1-1 al. 1, Tableau, "2000"
 
 abrogé
 abrogé
@@ -1332,6 +1376,26 @@ introduit
 
 17-073
 17-073
+
+modifié
+modifié
+introduit
+
+20-119
+20-119
+20-119
+
+introduit
+
+20-119
+
+introduit
+
+20-119
+
+renommé
+
+20-119
 
 19
 
@@ -1578,10 +1642,12 @@ Référence ROB
 20.02.2008
 29.10.2008
 02.06.2010
+18.11.2020
 28.11.2012
 09.11.2016
 13.12.2017
-13.12.2017
+18.11.2020
+18.11.2020
 
 Entrée en vigueur
 01.01.2011
@@ -1594,10 +1660,12 @@ Entrée en vigueur
 01.01.2008
 01.01.2009
 01.01.2011
+01.10.2020
 01.01.2013
 01.01.2017
 01.01.2018
-01.01.2018
+01.10.2020
+01.10.2020
 
 Art. 45
 Art. 46
@@ -1609,15 +1677,21 @@ Art. 48 al. 4
 Art. 51
 Art. 51
 Art. 53
+Titre A1
 Art. A1-1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
+Art. A1-1 al. 1
+Art. A1-1 al. 1, Tableau, "2021"
+Art. A1-1 al. 1, Tableau, "2020"
+Art. A1-1 al. 1, Tableau, "2019"
 Art. A1-1 al. 1, Tableau, "2018"
 Art. A1-1 al. 1, Tableau, "2017"
 Art. A1-1 al. 1, Tableau, "2016"
 Art. A1-1 al. 1, Tableau, "2015"
 Art. A1-1 al. 1, Tableau, "2014"
 Art. A1-1 al. 1, Tableau, "2013"
+Art. A1-1 al. 1, Tableau, "2000"
 
 abrogé
 abrogé
@@ -1627,6 +1701,8 @@ modifié
 introduit
 introduit
 titre modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1644,9 +1720,35 @@ introduit
 08-30
 08-122
 10-49
+20-119
 12-109
 16-075
 17-073
+20-119
+20-119
+
+18.11.2020
+
+01.10.2020
+
+introduit
+
+20-119
+
+18.11.2020
+
+01.10.2020
+
+introduit
+
+20-119
+
+13.12.2017
+
+01.01.2018
+
+introduit
+
 17-073
 
 09.11.2016
@@ -1688,3 +1790,11 @@ introduit
 renommé
 
 16-075
+
+18.11.2020
+
+01.10.2020
+
+renommé
+
+20-119
