@@ -4,8 +4,8 @@ sr: "281.243"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/342"
 title: "Ordinanza sulla sospensione secondo l'articolo 62 della legge federale sulla esecuzione e sul fallimento per il settore dei viaggi"
 lang: "it"
-version: "2020-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/342/20200521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-342-20200521-it-pdf-a.pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/342/20201001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-342-20201001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sulla sospensione secondo l’articolo 62 della legge federale
 sulla esecuzione e sul fallimento per il settore dei viaggi
-del 20 maggio 2020 (Stato 21 maggio 2020)
+del 20 maggio 2020 (Stato 1° ottobre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 62 della legge federale dell’11 aprile 18891 sulla esecuzione
@@ -29,11 +29,17 @@ Art. 2
 1 La presente ordinanza entra in vigore il 21 maggio 2020 alle ore 00.00.
 2 Si applica fino al 30 settembre 2020.
 
+3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+
+2020.3
+
 RU 2020 1749
 1
 RS 281.1
 2
 RS 944.3
+3
+Introdotto dal n. I dell’O dell’11 sett. 2020, in vigore dal 1° ott. 2020 (RU 2020 3791).
 
 1
 
