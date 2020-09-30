@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "170.011"
 title: "Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern"
 lang: "de"
-version: "2016-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/170.011/versions/1515/show_as_json"
+version: "2020-10-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/170.011/versions/2133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1123"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern \*
 
-vom 01.12.1998 (Stand 01.01.2016)
+vom 01.12.1998 (Stand 01.10.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -78,6 +78,8 @@ beschliesst:
 
 <sup>1</sup> Steht jemand für seine behördliche Tätigkeit in einem Anstellungsverhältnis, richtet sich die Entschädigung samt dem Spesenersatz ausschliesslich nach dem Personalrecht.
 
+<sup>2</sup> Wird die behördliche Tätigkeit im Rahmen eines externen Mandats entschädigt, gehen die Mandatsentschädigungen den Entschädigungen gemäss Behördenverordnung und gemäss diesem Beschluss vor. \*
+
 ###### Art. 6 \*
 
 <sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
@@ -98,6 +100,7 @@ cGS -
 | 17.12.2013 | 01.01.2014 | Art. 1 Abs. 1, a) | geändert | - |
 | 16.09.2014 | 16.09.2014 | Ingress | geändert | - |
 | 01.12.2015 | 01.01.2016 | Art. 5a | eingefügt | - |
+| 29.09.2020 | 01.10.2020 | Art. 5a Abs. 2 | eingefügt | 2020-31 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -112,4 +115,5 @@ cGS -
 | Art. 1 Abs. 1, a) | 17.12.2013 | 01.01.2014 | geändert | - |
 | Art. 5 | 13.08.2012 | 01.01.2013 | geändert | - |
 | Art. 5a | 01.12.2015 | 01.01.2016 | eingefügt | - |
+| Art. 5a Abs. 2 | 29.09.2020 | 01.10.2020 | eingefügt | 2020-31 |
 | Art. 6 | 01.07.2003 | 01.07.2003 | geändert | - |
