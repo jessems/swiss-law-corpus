@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GL"
 number: "III B/6/4"
-title: "Verordnung über die Führung des Grundbuches mit elektronischer Datenverarbeitung"
+title: "Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/36085/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/242919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7217"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 III B/6/4
 Verordnung über die Führung des Grundbuchs mit
 elektronischer Datenverarbeitung
-Vom 31. Oktober 2000 (Stand 7. Mai 2006)
+Vom 31. Oktober 2000 (Stand 1. Oktober 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 250 Absatz 3 des Gesetzes vom 7. Mai 1911 über die
-Einführung des Schweizerischen Zivilgesetzbuches, 1)
+Einführung des Schweizerischen Zivilgesetzbuches,1)
 beschliesst:
 Art. 1
 
@@ -44,22 +44,27 @@ Die Ingenieur-Geometer erhalten einen mittelbaren Zugriff auf die Daten
 des Hauptbuchs. Das Departement Volkswirtschaft und Inneres (Departement) kann ihnen einen direkten Zugriff gewähren. Der Zugriff bezieht sich
 auf folgende Daten:
 a.
-Angaben betreffend Name, Vorname, Geburtsdatum und Adresse der
-Grundeigentümer;
+Angaben betreffend Name, Vorname, Geburtsdatum und Adresse
+der Grundeigentümer;
 b.
 Wertquoten bei Miteigentum und Stockwerkeigentum;
 c.
 Dienstbarkeiten mit Stichwort, ohne berechtigte Personen;
 d.
 Anmerkungen, ohne Wertangaben.
-2
-Die kantonalen Verwaltungsstellen, die Gemeinden sowie die Körperschaften und selbstständigen Anstalten des öffentlichen Rechts können auf Daten
-des Hauptbuchs, die sie zur Erfüllung ihrer Aufgaben benötigen, höchstens
-jedoch auf die Daten gemäss Absatz 1 Buchstaben a–d, einen mittelbaren
-oder direkten Zugriff erhalten, wobei ein entsprechender Bedürfnisnachweis
-zu erbringen ist. Über die Art der Zugriffsberechtigung entscheidet das De partement.
-3
-Bei Missbrauch der vom Grundbuchamt bezogenen Daten kann das Departement das Zugriffsrecht entziehen.
+1a
+Die kantonale Steuerverwaltung erhält zur Erhebung der Grundstückgewinnsteuer sowie zur steuerlichen Bewertung von Grundstücken einen direkten Zugriff auf folgende Daten in Bezug auf Eigentümer und sämtliche
+Voreigentümer: *
+a.
+Angaben gemäss Absatz 1;
+b.
+Grundbuchdatum, Beleg-, Grundstücks- und Versicherungsnummer sowie Flächenangaben;
+c.
+Erwerbsart, -preis und -datum;
+d.
+Abfrage nach allen Grundstücken einer Person;
+e.
+Bezeichnung der Wohn- und Nutzniessungsberechtigten.
 1
 
 1)
@@ -71,6 +76,22 @@ SBE VII/8 355
 1
 
 III B/6/4
+Die kantonalen Verwaltungsstellen, die Gemeinden sowie die Körperschaften und selbstständigen Anstalten des öffentlichen Rechts können auf Daten
+des Hauptbuchs, die sie zur Erfüllung ihrer Aufgaben benötigen, höchstens
+jedoch auf die Daten gemäss Absatz 1 Buchstaben a–d, einen mittelbaren
+oder direkten Zugriff erhalten, wobei ein entsprechender Bedürfnisnachweis
+zu erbringen ist. Über die Art der Zugriffsberechtigung entscheidet das Departement.
+2a
+Die Datenzugriffe nach diesem Artikel werden protokolliert. Die Abteilung
+Informatik kontrolliert stichprobenweise die erfolgten Zugriffe auf die Einhaltung dieser Verordnung. *
+3
+Das Departement regelt die Modalitäten des Zugriffs im Abrufverfahren
+nach Artikel 29 der Grundbuchverordnung (GBV)2), insbesondere den Schutz
+vor unbefugtem Zugriff auf die Daten sowie Einschränkungen hinsichtlich
+der Weitergabe von Daten an Dritte, im Einzelfall. Bei Missbrauch der vom
+Grundbuchamt bezogenen Daten oder missbräuchlicher Bearbeitung derselben kann es das Zugriffsrecht entziehen. *
+2
+
 Art. 4
 
 Personendaten
@@ -101,20 +122,27 @@ Art. 7
 Der Regierungsrat bewilligt dem Grundbuchamt die Führung des Grundbuchs mit elektronischer Datenverarbeitung, wenn das vom Kanton gewählte EDV-Programm Gewähr für fachgerechte Anwendung des EDV-Grundbuchs sowie Datensicherheit und Datenschutz bietet.
 1
 
+2)
+
+2
+
+SR 211.432.1
+
+III B/6/4
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt mit der Genehmigung durch das Eidgenössische
-Justiz- und Polizeidepartement in Kraft. 1)
+Justiz- und Polizeidepartement in Kraft.3)
 1
 
-1)
-
-2
+3)
 
 Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 20. Februar
 2001
+
+3
 
 III B/6/4
 
@@ -139,7 +167,37 @@ totalrevidiert
 
 SBE IX/7 342
 
-3
+08.09.2020
+
+01.10.2020
+
+Art. 3 Abs. 1a
+
+eingefügt
+
+SBE 2020 34
+
+08.09.2020
+
+01.10.2020
+
+Art. 3 Abs. 2a
+
+eingefügt
+
+SBE 2020 34
+
+08.09.2020
+
+01.10.2020
+
+Art. 3 Abs. 3
+
+geändert
+
+SBE 2020 34
+
+4
 
 III B/6/4
 
@@ -164,4 +222,34 @@ totalrevidiert
 
 SBE IX/7 342
 
-4
+Art. 3 Abs. 1a
+
+08.09.2020
+
+01.10.2020
+
+eingefügt
+
+SBE 2020 34
+
+Art. 3 Abs. 2a
+
+08.09.2020
+
+01.10.2020
+
+eingefügt
+
+SBE 2020 34
+
+Art. 3 Abs. 3
+
+08.09.2020
+
+01.10.2020
+
+geändert
+
+SBE 2020 34
+
+5
