@@ -4,323 +4,156 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordonnance du DFJP du 9 février 2011 concernant la communication électronique dans le domaine des poursuites"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20191201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20191201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20201001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-101-20201001-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance du DFJP
-concernant la communication électronique
-dans le domaine des poursuites1
-
 281.112.1
 
-du 9 février 2011 (Etat le 1er décembre 2019)
+Ordonnance du DFJP<br>concernant la communication électronique dans le domaine des poursuites**<sup>[^1]</sup>**
+
+du 9 février 2011 (Etat le 1<sup>er</sup> octobre 2020)
 
 Le Département fédéral de justice et police (DFJP),
-vu l’art. 14, al. 1 et 2, de l’ordonnance du 18 juin 2010 sur la communication
-électronique dans le cadre de procédures civiles et pénales et de procédures en
-matière de poursuite pour dettes et de faillite2,
+
+vu l’art. 14, al. 1 et 2, de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^2],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1[^3] Objet
 
-Art. 13
+La présente ordonnance règle les spécifications techniques, les modalités d’organisation et le format des données applicables à l’échange de documents en matière de poursuite entre les personnes physiques, les personnes morales de droit public ou de droit privé et les offices des poursuites, au sein d’un réseau d’utilisateurs défini (réseau e-LP).
 
-Objet
+###### Art. 2 Participants au réseau et répertoire des participants
 
-La présente ordonnance règle les spécifications techniques, les modalités d’organisation et le format des données applicables à l’échange de documents en matière
-de poursuite entre les personnes physiques, les personnes morales de droit public ou
-de droit privé et les offices des poursuites, au sein d’un réseau d’utilisateurs défini
-(réseau e-LP).
-Art. 2
+<sup>1</sup> Le terme «participants au réseau» désigne les personnes physiques et morales et les offices des poursuites et des faillites inscrits dans le répertoire des participants figurant sur la plateforme d’échange des données et dans les tableaux des participants au réseau e-LP.[^4]
 
-Participants au réseau et répertoire des participants
+<sup>2</sup> Le service chargé de la haute surveillance en matière de LP au sens de l’art. 1 de l’ordonnance du 22 novembre 2006 relative à la haute surveillance en matière de poursuite et de faillite[^5] (Service Haute surveillance LP), publie les tableaux des participants au réseau e-LP à l’adresse www.e-lp.ch.
 
-1 Le terme «participants au réseau» désigne les personnes physiques et morales et les
+# Section 2 Dispositions techniques
 
-offices des poursuites et des faillites inscrits dans le répertoire des participants
-figurant sur la plateforme d’échange des données et dans les tableaux des participants au réseau e-LP.4
-2 Le service chargé de la haute surveillance en matière de LP au sens de l’art. 1 de
+###### Art. 3 Plateforme d’échange de données
 
-l’ordonnance du 22 novembre 2006 relative à la haute surveillance en matière de
-poursuite et de faillite5 (Service Haute surveillance LP), publie les tableaux des
-participants au réseau e-LP à l’adresse www.e-lp.ch.
+<sup>1</sup> L’échange de données sur le réseau e-LP s’effectue de manière sécurisée au moyen de la plateforme sedex (secure data exchange) de l’Office fédéral de la statistique.
 
-RO 2011 643
-1
-Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le
-1er déc. 2019 (RO 2019 3455).
-2
-RS 272.1
-3
-Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le
-1er déc. 2019 (RO 2019 3455).
-4
-Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 7327).
-5
-RS 281.11
+<sup>2</sup> Le Service Haute surveillance LP propose sur le site www.e-lp.ch un adaptateur gratuit destiné à faciliter le raccordement des logiciels des participants au réseau à sedex. Les participants qui renoncent à l’utiliser s’engagent à mettre en place un système de connexion qui ne compromette ni l’exploitation, ni la sécurité du réseau e-LP.
 
-1
+<sup>3</sup> Si les échanges de données entre les autorités s’effectuent sur un réseau protégé (Intranet), les participants au réseau prennent des mesures appropriées pour empêcher les autres utilisateurs de l’Intranet d’accéder aux données personnelles; ils s’assurent qu’une quittance est délivrée et un fichier-journal établi lors de chaque échange.
 
-281.112.1
+<sup>4</sup> ...[^6]
 
-Procédure ordinaire dans la poursuite pour dettes et de faillite
+###### Art. 4 Signature électronique
 
-Section 2
+<sup>1</sup> La signature électronique à utiliser sur le réseau e-LP se fonde sur un certificat établi par l’exploitant de l’infrastructure des clés publiques de la Confédération.
 
-Dispositions techniques
+<sup>2</sup> Le certificat est un certificat d’organisation qui se présente sous une forme logicielle. Il indique sa durée de validité et son numéro de série, le nom du participant et son adresse, et livre des informations sur l’éditeur et d’autres informations d’ordre technique.
 
-Art. 3
+###### Art. 5 Norme e-LP
 
-Plateforme d’échange de données
+<sup>1</sup>
 
-1 L’échange de données sur le réseau e-LP s’effectue de manière sécurisée au moyen
+La norme de communication e-LP s’applique à l’échange électronique de données dans le domaine des poursuites pour dettes et des faillites aux trois niveaux suivants:
 
-de la plateforme sedex (secure data exchange) de l’Office fédéral de la statistique.
-2 Le Service Haute surveillance LP propose sur le site www.e-lp.ch un adaptateur
+- a. *format des données:* structure et sémantique des données;
+- b. *comportement:* actions, réactions et options des participants au réseau;
+- c. *communication des données:* bases techniques pour le raccordement au réseau e-LP.
 
-gratuit destiné à faciliter le raccordement des logiciels des participants au réseau à
-sedex. Les participants qui renoncent à l’utiliser s’engagent à mettre en place un
-système de connexion qui ne compromette ni l’exploitation, ni la sécurité du réseau
-e-LP.
-3 Si les échanges de données entre les autorités s’effectuent sur un réseau protégé
+<sup>2</sup>
 
-(Intranet), les participants au réseau prennent des mesures appropriées pour empêcher les autres utilisateurs de l’Intranet d’accéder aux données personnelles; ils
-s’assurent qu’une quittance est délivrée et un fichier-journal établi lors de chaque
-échange.
-4 …6
+La norme de communication e-LP comprend:
 
-Art. 4
+- a. le schéma XML e-LP, version 2.2.01 d’octobre 2019[^7];
+- b.[^8] les spécifications techniques et modalités d’organisation applicables à l’échange électronique de données dans le domaine des poursuites, version 2.2.01 de septembre 2020[^9].[^10]
 
-Signature électronique
+<sup>3</sup> ...[^11]
 
-1 La signature électronique à utiliser sur le réseau e-LP se fonde sur un certificat
+###### Art. 5a[^12] Demandes hors réseau e-LP
 
-établi par l’exploitant de l’infrastructure des clés publiques de la Confédération.
-2 Le certificat est un certificat d’organisation qui se présente sous une forme logi-
+<sup>1</sup> Les demandes faites par voie électronique à un office des poursuites par une personne physique ou une personne morale de droit public ou de droit privé qui n’assume aucun rôle au sein du réseau e-LP doivent lui être adressées via la plateforme EasyGov du Secrétariat d’État à l’économie (SECO)[^13] ou la plateforme d’un canton.
 
-cielle. Il indique sa durée de validité et son numéro de série, le nom du participant et
-son adresse, et livre des informations sur l’éditeur et d’autres informations d’ordre
-technique.
-Art. 5
+<sup>2</sup> La plateforme en question transmet les demandes à l’office des poursuites via e-LP.
 
-Norme e-LP
+# Section 3[^14] Livraison de données statistiques
 
-1 La norme de communication e-LP s’applique à l’échange électronique de données
+###### Art. 6 Données statistiques générales
 
-dans le domaine des poursuites pour dettes et des faillites aux trois niveaux suivants:
-a.
+<sup>1</sup>
 
-format des données: structure et sémantique des données;
+Les offices des poursuites communiquent, sur demande faite par voie électronique, à l’Office fédéral de la justice ou au service mandaté par ce dernier:
 
-b.
+- a. le nombre de réquisitions de poursuite établies selon la norme e-LP;
+- b. le nombre de demandes d’extraits du registre des poursuites établies selon la norme e-LP;
+- c. les données statistiques visées au chap. 9 du *Blue Book*.
 
-comportement: actions, réactions et options des participants au réseau;
+<sup>2</sup> La demande électronique précise la période à laquelle les données doivent se rapporter et les données à livrer.
 
-c.
+<sup>3</sup> Les données doivent être livrées dans les dix jours, par voie électronique.
 
-communication des données: bases techniques pour le raccordement au réseau e-LP.
+###### Art. 6a Perception des émoluments
 
-2 La norme de communication e-LP comprend:
+<sup>1</sup> Les offices des poursuites ont jusqu’au 5 décembre de l’année concernée pour préparer les données statistiques sur lesquelles se fonde la perception des émoluments liés à l’utilisation du réseau e-LP.
 
-a.
+<sup>2</sup> La demande électronique est transmise le premier jour ouvré suivant le 5 décembre.
 
-6
-7
+# Section 4 Participation au réseau e-LP
 
-2
+###### Art. 7 Adhésion
 
-le schéma XML e-LP, version 2.2.01 d’octobre 20197;
+<sup>1</sup> Tous les offices des poursuites sont tenus d’adhérer au réseau e-LP.[^15]
 
-Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019
-(RO 2019 3455).
-Le schéma XML peut être consulté gratuitement sur le site de l’Office fédéral de la justice
-à l’adresse www.e-lp.ch.
+<sup>2</sup> Les personnes physiques et morales peuvent demander à participer au réseau e-LP. Elles utilisent à cet effet le formulaire d’adhésion proposé à l’adresse www.e-lp.ch.[^16]
 
-Communication électronique dans le domaine
-des poursuites. O du DFJP
+###### Art. 8[^17] Exclusion
 
-b.
+L’Office fédéral de la justice peut exclure du réseau e-LP les personnes physiques et morales qui enfreignent les obligations définies dans la présente ordonnance ou qui n’acquittent pas dans les délais les émoluments et les frais liés à l’utilisation du réseau.
 
-281.112.1
+# Section 5 Dispositions finales
 
-les spécifications techniques et modalités d’organisation applicables à
-l’échange électronique de données dans le domaine des poursuites, version
-2.2.01 d’octobre 20198.9
+###### Art. 9[^18] Dispositions transitoires de la modification du 27 août 2020
 
-3 …10
+<sup>1</sup> Les offices des poursuites ont jusqu’au 31 mars 2021 pour adapter leur logiciel à la norme e-LP visée à l’art. 5, al. 2.
 
-Art. 5a11
+<sup>2</sup> Si un office des poursuites ne peut adapter son logiciel dans ce délai, il peut demander jusqu’au 15 mars 2021 au service chargé de la haute surveillance en matière de LP de l’Office fédéral de la justice que ce délai soit prolongé jusqu’au 31 juillet 2021.
 
-Demandes hors réseau e-LP
+<sup>3</sup> Il doit motiver sa demande et y joindre un plan de mise en œuvre contraignant approuvé par l’autorité cantonale de surveillance.
 
-1 Les demandes faites par voie électronique à un office des poursuites par une per-
+<sup>4</sup>
 
-sonne physique ou une personne morale de droit public ou de droit privé qui n’assume aucun rôle au sein du réseau e-LP doivent lui être adressées via la plateforme
-EasyGov du Secrétariat d’État à l’économie (SECO)12 ou la plateforme d’un canton.
-2 La plateforme en question transmet les demandes à l’office des poursuites via e-
-
-LP.
-
-Section 313
-
-Livraison de données statistiques
-
-Art. 6
-
-Données statistiques générales
-
-1 Les offices des poursuites communiquent, sur demande faite par voie électronique,
-
-à l’Office fédéral de la justice ou au service mandaté par ce dernier:
-a.
-
-le nombre de réquisitions de poursuite établies selon la norme e-LP;
-
-b.
-
-le nombre de demandes d’extraits du registre des poursuites établies selon la
-norme e-LP;
-
-c.
-
-les données statistiques visées au chap. 9 du Blue Book.
-
-2 La demande électronique précise la période à laquelle les données doivent se rap-
-
-porter et les données à livrer.
-3 Les données doivent être livrées dans les dix jours, par voie électronique.
-
-Art. 6a
-
-Perception des émoluments
-
-1 Les offices des poursuites ont jusqu’au 5 décembre de l’année concernée pour pré-
-
-parer les données statistiques sur lesquelles se fonde la perception des émoluments
-liés à l’utilisation du réseau e-LP.
-8
-9
-10
-11
-12
-13
-
-Les spécifications techniques et modalités d’organisation peuvent être consultées gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.e-lp.ch.
-Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le
-1er déc. 2019 (RO 2019 3455).
-Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I
-de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
-Introduit par le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019
-(RO 2019 3455).
-www.easygov.swiss
-Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 7327).
-
-3
-
-281.112.1
-
-Procédure ordinaire dans la poursuite pour dettes et de faillite
-
-2 La demande électronique est transmise le premier jour ouvré suivant le 5 décem-
-
-bre.
-
-Section 4
-
-Participation au réseau e-LP
-
-Art. 7
-
-Adhésion
-
-1 Tous les offices des poursuites et des faillites sont tenus d’adhérer au réseau e-LP.
-2 Les personnes physiques et morales peuvent demander à participer au réseau e-LP.
-
-Elles utilisent à cet effet le formulaire d’adhésion proposé à l’adresse www.elp.ch.14
-Art. 815
-
-Exclusion
-
-L’Office fédéral de la justice peut exclure du réseau e-LP les personnes physiques et
-morales qui enfreignent les obligations définies dans la présente ordonnance ou qui
-n’acquittent pas dans les délais les émoluments et les frais liés à l’utilisation du
-réseau.
-
-Section 5
-
-Dispositions finales
-
-Art. 916
-
-Dispositions transitoires de la modification du 23 octobre 2019
-
-1 Les offices des poursuites ont jusqu’au 30 septembre 2020 pour adapter leur logi-
-
-ciel à la norme e-LP visée à l’art. 5, al. 2.
-2 Ils sont tenus de traiter jusqu’au 31 décembre 2022 les actes et les demandes reçus
-
-par e-LP selon la norme e-LP 2.1.01 de personnes physiques et morales admises au
-sein du réseau e-LP avant le 30 septembre 2020. La norme e-LP 2.1.01 comprend:
-
-14
-15
-16
-17
-18
-
-4
-
-a.
-
-le modèle de données (schéma XML) e-LP, version 2.1.01 d’août 201517;
-
-b.
-
-le Blue Book (Technical Specification eSchKG 2.1.01) de septembre 2017, y
-compris l’appendice (XML Reference eSchKG 2.1.01 de septembre 2017)18.
-
-Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 7327).
-Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le
-1er janv. 2018 (RO 2017 7327).
-Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le
-1er déc. 2019 (RO 2019 3455).
-Le modèle de données peut être consulté gratuitement sur le site de l’Office fédéral
-de la justice à l’adresse à l’adresse www.e-lp.ch
-Le Blue book peut être consulté gratuitement sur le site de l’Office fédéral de la justice
-à l’adresse à l’adresse www.e-lp.ch
-
-Communication électronique dans le domaine
-des poursuites. O du DFJP
-
-281.112.1
-
-Art. 9a19
-Art. 9b20
-Art. 10
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mars 2011.
-
-19
-20
-
-Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I
-de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
-Introduit par le ch. I de l’O du DFJP du 6 nov. 2015 (RO 2015 4489). Abrogé par le ch. I
-de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
-
-5
-
-281.112.1
-
-6
-
-Procédure ordinaire dans la poursuite pour dettes et de faillite
+Les offices des poursuites sont tenus de traiter jusqu’au 30 juin 2023 les actes et les demandes reçus par e-LP selon la norme e-LP 2.1.01 de personnes physiques ou morales admises au sein du réseau e-LP avant le 31 mars 2021. La norme e-LP 2.1.01 comprend:
+
+- a. le modèle de données (schéma XML) e-LP, version 2.1.01 d’août 2015[^19];
+- b. le Blue Book (Technical Specification eSchKG 2.1.01) de septembre 2017, y compris l’appendice (XML Reference eSchKG 2.1.01) de septembre 2017[^20].
+
+###### Art. 9a[^21]
+
+###### Art. 9b[^22]
+
+###### Art. 10 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2011.
+
+[^1]: Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3455).
+[^2]: RS 272.1
+[^3]: Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3455).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
+[^5]: RS 281.11
+[^6]: Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
+[^7]: Le schéma XML peut être consulté gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.e-lp.ch.
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFJP du 27 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3789).
+[^9]: Les spécifications techniques et modalités d’organisation peuvent être consultées gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.e-lp.ch
+[^10]: Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3455).
+[^11]: Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
+[^12]: Introduit par le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3455).
+[^13]: www.easygov.swiss
+[^14]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFJP du 27 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3789).
+[^16]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
+[^18]: Nouvelle teneur selon le ch. I de l’O du DFJP du 27 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3789).
+[^19]: Le modèle de données peut être consulté gratuitement sur le site de l'Office fédéral de la justice à l’adresse www.e-lp.ch
+[^20]: Le Blue book peut être consulté gratuitement sur le site de l'Office fédéral de la justice à l’adresse www.e-lp.ch
+[^21]: Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
+[^22]: Introduit par le ch. I de l’O du DFJP du 6 nov. 2015 (RO 2015 4489). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
