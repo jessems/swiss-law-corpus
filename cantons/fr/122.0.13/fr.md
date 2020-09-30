@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/6206/show_as_json"
+version: "2020-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/6912/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.04.2019)
+du 09.07.2002 (version entrée en vigueur le 01.10.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -107,7 +107,8 @@ Arrête:
 <sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
 - a) la Caisse publique de chômage (CPCh);
-- b) la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR).
+- b) la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR);
+- c) l'Etablissement cantonal de promotion foncière (ECPF).
 
 ###### Art. 5 Direction de la santé et des affaires sociales (DSAS)
 
@@ -204,7 +205,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/1143)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/2835)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -282,6 +283,8 @@ Arrête:
 | 02.04.2019 | Art. 3 al. 1, g) | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 7 al. 1, e) | abrogé | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Annexe 1 | titre et contenu modifiés | 01.04.2019 | 2019_023 |
+| 31.08.2021 | Art. 4 al. 2, c) | introduit | 01.10.2020 | 2021_103 |
+| 31.08.2021 | Annexe 1 | contenu modifié | 01.10.2020 | 2021_103 |
 
 # Tableau des modifications – Par article
 
@@ -315,6 +318,7 @@ Arrête:
 | Art. 4 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 4 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 4 | modifié | 14.12.2015 | 01.01.2015 | 2015_137 |
+| Art. 4 al. 2, c) | introduit | 31.08.2021 | 01.10.2020 | 2021_103 |
 | Art. 5 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
 | Art. 5 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
 | Art. 5 | modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
@@ -359,3 +363,4 @@ Arrête:
 | Annexe 1 | contenu modifié | 08.11.2016 | 01.01.2017 | 2016_149 |
 | Annexe 1 | contenu modifié | 05.12.2017 | 01.01.2018 | 2017_107 |
 | Annexe 1 | titre et contenu modifiés | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Annexe 1 | contenu modifié | 31.08.2021 | 01.10.2020 | 2021_103 |
