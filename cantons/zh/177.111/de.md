@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182479/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/191291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Mitarbeiterbeurteilung.
 3 Das Obergericht und das Verwaltungsgericht erlassen für ihre
 Bereiche entsprechende Richtlinien.36
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 1
 
@@ -128,7 +128,7 @@ stellungsbehörde oder die von ihr bezeichnete Stelle.
 in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
 die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 3
 
@@ -215,7 +215,7 @@ b. die Stelle aus organisatorischen oder wirtschaftlichen Gründen durch den
 Kanton42
 aufgehoben wird und eine andere, zumutbare Stelle nicht angeboten werden kann oder abgelehnt wird,
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 5
 
@@ -353,7 +353,7 @@ ab 60
 insbesondere Unterstützungspflichten der Angestellten, ihre Arbeitsmarktchancen, ihre finanziellen Verhältnisse und die Umstände des
 Stellenverlusts.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 7
 
@@ -428,7 +428,7 @@ ist, bezahlt er angemessenen Ersatz der den Angestellten erwachsenden Kosten, we
 zur Rückerstattung der Kosten verpflichtet werden.
 4 Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 9
 
@@ -511,7 +511,7 @@ insbesondere folgende Personendaten bearbeitet werden:
 a. Name, Adresse, Telefonnummer, Geburtsdatum und Zivilstand,
 b. Staatsangehörigkeit, Bürgerort und Niederlassungsstatus ausländischer Staatsangehöriger,
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 11
 
@@ -602,7 +602,7 @@ Funktionen der Rechtspflege.
 2 Das Personalamt ordnet die Funktionen den Funktionsbereichen
 
 zu.
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 13
 
@@ -697,7 +697,7 @@ letzten Sonntag ausgerichtet.
 3 Bei Eintritt am ersten Arbeitstag eines Monats wird der Lohn vom
 ersten Kalendertag dieses Monats an, bei Austritt am letzten Arbeitstag eines Monats bis zum letzten Kalendertag dieses Monats ausgerichtet.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 15
 
@@ -793,7 +793,7 @@ Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 17
 
@@ -887,7 +887,7 @@ kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
 unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
 dem kantonalen Einführungsrecht fällt.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 19
 
@@ -982,7 +982,7 @@ an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 21
 
@@ -1088,7 +1088,7 @@ d. vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 32 Tage
 2 Der Anspruch nach Abs. 1 bestimmt sich nach dem jeweiligen Beschäftigungsgrad.
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 23
 
@@ -1191,7 +1191,7 @@ Hochzeit oder Eintragung der
 Partnerschaft eines eigenen Kindes,
 von Geschwistern, Vater oder Mutter
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 25
 
@@ -1342,7 +1342,7 @@ Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei
 kursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub Tätigkeiten
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 27
 
@@ -1439,7 +1439,7 @@ Mutterschaftsurlaub angerechnet.
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 29
 
@@ -1538,7 +1538,7 @@ b. der kumulierte Beschäftigungsgrad beim Kanton kleiner als 25%
 ist oder
 c. die gesundheitliche Beeinträchtigung oder die Diagnose eine Wiedereingliederung aus medizinischer Sicht nicht zulässt.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 31
 
@@ -1631,7 +1631,7 @@ wird die Höhe der Lohnfortzahlung in der Regel im gleichen Verhältnis wie das 
 sicherung während Dienstaussetzungen wegen Krankheit und Unfalls a. Taggelder
 werden grundsätzlich auf den Lohn angerechnet.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 33
 
@@ -1723,7 +1723,7 @@ dienstes den vollen Lohn.
 Zivildienst,
 Sonderfälle
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 35
 
@@ -1816,7 +1816,7 @@ entfallenden Stunden.
 Kalenderjahr sollen mindestens 20 arbeitsfreie Tage auf Sonn- und
 allgemeine Feiertage fallen.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 37
 
@@ -1909,7 +1909,7 @@ Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
 5 Für Überzeit von mehr als 20 Stunden im Kalendermonat ist jedenfalls die Zustimmung der Direktion oder des zuständigen obersten
 kantonalen Gerichtes einzuholen. Die Direktionen können diese Befugnis auf ihre Ämter, Abteilungen und Betriebe übertragen.
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 39
 
@@ -1999,7 +1999,7 @@ dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei bes
 3 Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro
 Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst
 vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.38
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 41
 
@@ -2081,7 +2081,7 @@ technischer Verbesserungen Prämien ausgerichtet werden. Der Regie- Vorschlagsru
 für die Einreichung, Prüfung und Prämierung solcher Vorschläge nach
 übereinstimmenden Grundsätzen.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 43
 
@@ -2160,7 +2160,7 @@ die Durchführung der vertrauensärztlichen Untersuchungen aus dienstrechtlichen
 Datenschutz, der Umgang mit sowie die Fristen für vertrauensärztliche
 Gutachten geregelt.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 45
 
@@ -2245,7 +2245,7 @@ Versetzungs- und Wiedereingliederungsfällen, plant und koordiniert die Personal
 k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
 a.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 47
 
@@ -2331,7 +2331,7 @@ betriebs der
 solchen mit besonders starker Hitzeeinwirkung beschäftigt sind.
 Strafanstalt
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 49
 
@@ -2421,7 +2421,7 @@ ren über Änderungen.
 neuen Ausgaben und Nachträgen der Verordnungen. Sie beziehen diese
 bei der für sie zuständigen Personaldienststelle.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 51
 
@@ -2526,7 +2526,7 @@ Kraft seit 1. April 2008.
 Kraft seit 1. April 2008.
 2
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 53
 
@@ -2591,8 +2591,10 @@ Fassung gemäss RRB vom 17. April 2019 (OS 74, 311; ABl 2019-04-26). In Kraft
 seit 1. Januar 2020.
 48 Fassung gemäss RRB vom 30. Oktober 2019 (OS 75, 9; ABl 2019-11-08). In
 Kraft seit 1. Januar 2020.
+49 Fassung gemäss RRB vom 1. Juli 2020 (OS 75, 405; ABl 2020-07-10). In Kraft
+seit 1. Oktober 2020.
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 55
 
@@ -2681,7 +2683,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 57
 
@@ -2781,7 +2783,7 @@ Portier mbA
 Strassenwärter/in mbA
 Technische/r Assistent/in
 Therapieassistent/in
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 59
 
@@ -2880,7 +2882,7 @@ Diplomierte/r Pflegefachfrau/-mann Diplomniveau I mbA
 Dokumentalist/in mbA
 Fachfrau/-mann für medizinisch-technische Radiologie HF
 Fachfrau/-mann Operationstechnik HF
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 61
 
@@ -2920,7 +2922,7 @@ Therapeut/in mbA
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
 Vorarbeiter/in
-Klasse 1533, 36, 44
+Klasse 1533, 36, 44, 49
 Aktivierungsfachfrau/-mann HF
 Arbeitsagoge/-agogin
 Aufseher/in mbA
@@ -2965,7 +2967,6 @@ Orthoptist/in HF
 Personalberater/in RAV
 Personalfachverantwortliche/r
 Pflegefachfrau/-mann HF
-Programmierer/in mbA
 Rechnungssekretär/in
 Revisionsassistent/in
 Sozialpädagoge/-pädagogin HF
@@ -2973,14 +2974,15 @@ Techniker/in
 Therapeut/in mbA
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
-Klasse 1633, 34, 39, 44
+Klasse 1633, 34, 39, 44, 49
 Adjunkt/in
 Aktivierungsfachfrau/-mann HF mbA
 Architekt/in
 Assistenzstaatsanwalt/-anwältin
 Ausbildner/in
 Berufsberater/in
-1. 4. 20 - 108
+Bewegungs- und Tanztherapeut/in HF mbA
+1. 10. 20 - 110
 
 63
 
@@ -2988,7 +2990,6 @@ Berufsberater/in
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
-Bewegungs- und Tanztherapeut/in HF mbA
 Biomedizinische/r Analytiker/in HF mbA
 Controller/in
 Ergotherapeut/in FH
@@ -3033,13 +3034,13 @@ Sektorleiter/in
 Sozialarbeiter/in
 Sozialpädagoge/-pädagogin FH
 Sozialpädagoge/-pädagogin HF mbA
+Steuerkommissär/in
 64
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-Steuerkommissär/in
 Stv. Jugendanwalt/-anwältin
 Stv. Staatsanwalt/-anwältin
 Techniker/in
@@ -3048,6 +3049,7 @@ Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
 Wachtmeister des Polizeikorps
 Werkstattchef/in
+Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
 Klasse 1733, 36, 39, 44
 Adjunkt/in
@@ -3082,7 +3084,7 @@ Leiter/in Operationstechnik
 Leiter/in Therapie
 Logopäde/-pädin
 Notariatsassistent/in
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 65
 
@@ -3182,7 +3184,7 @@ Controller/in
 Feldweibel mbA des Polizeikorps
 Gefängnisverwalter/in
 Gerichtsschreiber/in an einem Bezirksgericht
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 67
 
@@ -3282,7 +3284,7 @@ Controller/in mbA
 Gerichtsschreiber/in mbA an einem obersten kantonalen Gericht
 Gerichtsschreiber/in mbA an einem Rekursgericht
 Habilitierte/r Oberassistent/in
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 69
 
@@ -3352,7 +3354,7 @@ Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 2333, 36, 39, 44
+Klasse 2333, 36, 39, 44, 49
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
@@ -3374,14 +3376,14 @@ Revisor/in mbA
 Statthalter/in
 Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
+Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
 Klasse 2433, 36
 Amtschef/in
 Bezirksrichter/in
 Chef/in Fach- und Rechtsdienst
 Chefrevisor/in
-
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 71
 
@@ -3403,7 +3405,7 @@ Richter/in am Steuerrekursgericht
 Staatsanwalt/-anwältin
 Statthalter/in
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
-Klasse 2533, 36, 39
+Klasse 2533, 36, 39, 49
 Amtschef/in
 Bezirksrichter/in
 Chefrevisor/in
@@ -3416,7 +3418,6 @@ Oberarzt/-ärztin
 Richter/in am Steuerrekursgericht
 Staatsanwalt/-anwältin
 Staatsarchivar/in
-Statthalter/in
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 Verwaltungsdirektor/in
@@ -3464,7 +3465,7 @@ Kommandant/in (Oberst) des Polizeikorps
 Leitende/r Oberstaatsanwalt/-anwältin
 Staatsschreiber/in
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 73
 
@@ -4045,7 +4046,7 @@ Beträge der Lohnklassen
 
 Vollzugsverordnung zum Personalgesetz (VVO)
 
-1. 4. 20 - 108
+1. 10. 20 - 110
 
 177.111
 
