@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/109396/de"
+version: "2020-10-01"
+source: "https://www.lexfind.ch/tolv/192382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung
 Inkasso übertragenen Forderungen, über Zahlungserleichterungen,
 Erlass sowie Abschreibungen infolge Uneinbringlichkeit *
 (Bezugsverordnung, BEZV)
-vom 18.10.2000 (Stand 01.01.2018)
+vom 18.10.2000 (Stand 01.10.2020)
 
 Der Regierungsrat des Kantons Bern,
 Gestützt auf Artikel 246 des Steuergesetzes vom 21. Mai 2000 (StG) 1),
@@ -773,16 +773,34 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-A1 Anhang 1: Art 12 Abs. 1
+A1 Anhang 1 zu Artikel 12 Absatz 1 *
 Art. A1-1 *
 1
-In den Steuerjahren 1997 bis 2018 gelten für die Verzugs- und Vergütungszinsen und für den Vorauszahlungszins die Prozentsätze gemäss nachstehender
+In den Steuerjahren 1997 bis 2021 gelten für die Verzugs- und Vergütungszinsen und für den Vorauszahlungszins die Prozentsätze gemäss nachstehender
 Tabelle: *
 Steuerjahr
 
 Verzugs- und Vergütungszins (in Prozenten)
 
 Vorauszahlungszins (in Prozenten)
+
+2021 *
+
+3,00 bzw. 0,50
+
+0
+
+2020 *
+
+0,00 bzw. 0,50
+
+0,50
+
+2019 *
+
+3,00 bzw. 0,50
+
+0
 
 2018 *
 
@@ -850,31 +868,17 @@ Vorauszahlungszins (in Prozenten)
 
 –
 
-20076)
-
-3,50
-
-–
-
-2006
-
-3,25
-
-–
-
 1)
 2)
 3)
 4)
 5)
-6)
 
 Änderung des Anhangs der Bezugsverordnung vom 28.11.2012
 Änderung des Anhangs der Bezugsverordnung vom 08.12.2010
 Änderung des Anhangs der Bezugsverordnung vom 02.12.2009
 Änderung des Anhangs der Bezugsverordnung vom 17.12.2008
 Änderung des Anhangs der Bezugsverordnung vom 12.12.2007
-Änderung des Anhangs der Bezugsverordnung vom 29.11.2006
 
 661.733
 
@@ -886,76 +890,94 @@ Verzugs- und Vergütungszins (in Prozenten)
 
 Vorauszahlungszins (in Prozenten)
 
+20071)
+
+3,50
+
+–
+
+2006
+
+3,25
+
+–
+
 2005
 
 3,25
 
 –
 
-20041)
+20042)
 
 3,25
 
 –
 
-20032)
+20033)
 
 3,50
 
 –
 
-20023)
+4)
 
 3,75
 
 –
 
-20014)
+20015)
 
 4,25
 
 –
 
-20015)
+20006) *
 
 4,00
 
 –
 
-19996)
+19997)
 
 4,00
 
 –
 
-19987)
+8)
 
 4,00
 
 –
 
-19978)
+19979)
 
 4,50
 
 –
 
+2002
+
+1998
+
 Bern, 18. Oktober 2000
 
 1)
 2)
-
 3)
+
 4)
 5)
 6)
 7)
 8)
+9)
 
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
 Der Staatsschreiber: Nuspliger
 
+Änderung des Anhangs der Bezugsverordnung vom 29.11.2006
 Änderung der Bezugsverordnung vom 29.10.2003
 Verordnung vom 27.11.2002 über Verzugs- und Vergütungszins bei den direkten Steuern für das
 Steuerjahr 2003
@@ -1243,6 +1265,26 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 
+18.11.2020
+18.11.2020
+18.11.2020
+
+01.10.2020
+01.10.2020
+01.10.2020
+
+18.11.2020
+
+01.10.2020
+
+18.11.2020
+
+01.10.2020
+
+18.11.2020
+
+01.10.2020
+
 Element
 Art. 43
 Art. 45
@@ -1267,6 +1309,16 @@ Tabelle, "2013"
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1,
 Tabelle, "2018"
+Titel A1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+Tabelle, "2021"
+Art. A1-1 Abs. 1,
+Tabelle, "2020"
+Art. A1-1 Abs. 1,
+Tabelle, "2019"
+Art. A1-1 Abs. 1,
+Tabelle, "2000"
 
 Änderung
 geändert
@@ -1315,6 +1367,26 @@ eingefügt
 
 17-073
 17-073
+
+geändert
+geändert
+eingefügt
+
+20-119
+20-119
+20-119
+
+eingefügt
+
+20-119
+
+eingefügt
+
+20-119
+
+umbenannt
+
+20-119
 
 19
 
@@ -1551,9 +1623,17 @@ Art. 48 Abs. 4
 Art. 51
 Art. 51
 Art. 53
+Titel A1
 Art. A1-1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+Tabelle, "2021"
+Art. A1-1 Abs. 1,
+Tabelle, "2020"
+Art. A1-1 Abs. 1,
+Tabelle, "2019"
 Art. A1-1 Abs. 1,
 Tabelle, "2018"
 Art. A1-1 Abs. 1,
@@ -1566,6 +1646,8 @@ Art. A1-1 Abs. 1,
 Tabelle, "2014"
 Art. A1-1 Abs. 1,
 Tabelle, "2013"
+Art. A1-1 Abs. 1,
+Tabelle, "2000"
 
 20
 Beschluss
@@ -1577,10 +1659,12 @@ Beschluss
 20.02.2008
 29.10.2008
 02.06.2010
+18.11.2020
 28.11.2012
 09.11.2016
 13.12.2017
-13.12.2017
+18.11.2020
+18.11.2020
 
 Inkrafttreten
 01.01.2011
@@ -1591,10 +1675,12 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.01.2011
+01.10.2020
 01.01.2013
 01.01.2017
 01.01.2018
-01.01.2018
+01.10.2020
+01.10.2020
 
 Änderung
 aufgehoben
@@ -1603,6 +1689,8 @@ geändert
 eingefügt
 eingefügt
 Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1619,9 +1707,35 @@ BAG-Fundstelle
 08-30
 08-122
 10-49
+20-119
 12-109
 16-075
 17-073
+20-119
+20-119
+
+18.11.2020
+
+01.10.2020
+
+eingefügt
+
+20-119
+
+18.11.2020
+
+01.10.2020
+
+eingefügt
+
+20-119
+
+13.12.2017
+
+01.01.2018
+
+eingefügt
+
 17-073
 
 09.11.2016
@@ -1663,3 +1777,11 @@ eingefügt
 umbenannt
 
 16-075
+
+18.11.2020
+
+01.10.2020
+
+umbenannt
+
+20-119
