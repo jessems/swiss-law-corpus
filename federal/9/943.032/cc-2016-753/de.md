@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/753"
 title: "Verordnung vom 23. November 2016 über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Verordnung über die elektronische Signatur, VZertES)"
 short: "VZertES"
 lang: "de"
-version: "2020-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20200402/de/xml/fedlex-data-admin-ch-eli-cc-2016-753-20200402-de-xml-2.xml"
+version: "2020-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20201002/de/xml/fedlex-data-admin-ch-eli-cc-2016-753-20201002-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Zertifizierungsdienste im Bereich der <br>elektronischen Si
 
 (Verordnung über die elektronische Signatur, VZertES)
 
-vom 23. November 2016 (Stand 2. April 2020)
+vom 23. November 2016 (Stand am 2. Oktober 2020)
 
 Der Schweizerische Bundesrat,
 
@@ -89,27 +89,7 @@ Die anerkannten Anbieterinnen können einen mit einer qualifizierten elektronisc
 - a. an eine UID-Einheit, die keine natürliche Person ist, sofern die Vertretungsbefugnisse der antragstellenden Person in einem öffentlichen Register eingetragen sind;
 - b. an eine natürliche Person ohne spezifische Attribute und Vertretungsbefugnisse, sofern deren Identität bereits von der Anbieterin nach Artikel 5 oder nach den Absätzen 1 und 2 dieses Artikels festgestellt worden ist.
 
-###### Art. 7a[^8] Befreiung von der Pflicht des persönlichen Erscheinens <br>während der COVID-19-Pandemie
-
-<sup>1</sup>
-
-Die Identität einer Person, die ein geregeltes Zertifikat beantragt, kann mittels audiovisueller Kommunikation in Echtzeit festgestellt werden, sofern diese Teil eines Verfahrens ist, das den folgenden Anforderungen entspricht:
-
-- a. den Anforderungen der Geldwäschereigesetzgebung; oder
-- b. den Anforderungen von Artikel 24 Absatz 1 Unterabsatz 2 Buchstabe d der Verordnung (EU) Nr. 910/2014[^9] und des nationalen Rechts eines durch diese Verordnung gebundenen Staates.
-
-<sup>2</sup>
-
-Die anerkannten Anbieterinnen können das Verfahren nach Absatz 1 selbst durchführen oder diese Aufgabe einem Dritten übertragen. Das Verfahren muss von einer der folgenden Stellen, die gemäss dem nach Absatz 1 anwendbaren Recht zuständig ist, bewertet worden sein:
-
-- a. einer Prüfgesellschaft im Rahmen einer Prüfung in Zusammenhang mit den Fällen nach Absatz 1 Buchstabe a;
-- b. einer Konformitätsbewertungsstelle in den Fällen nach Absatz 1 Buchstabe b.
-
-<sup>3</sup> Die Gültigkeitsdauer von Zertifikaten, die in Anwendung von Absatz 1 ausgestellt werden, darf nicht über die Geltungsdauer dieses Artikels hinausgehen. Wird dieser Artikel vor dem vorgesehenen Datum aufgehoben, so widerrufen die Anbieterinnen die Zertifikate, die nach der Aufhebung noch gültig wären.
-
-<sup>4</sup> Eine qualifizierte elektronische Signatur, die auf einem in Anwendung von Absatz 1 ausgestellten Zertifikat beruht, darf nicht verwendet werden, um ein neues geregeltes Zertifikat zu beantragen, das über die Geltungsdauer dieses Artikels hinaus gültig ist.
-
-<sup>5</sup> Die anerkannten Anbieterinnen, die Zertifikate nach diesem Artikel ausstellen, melden dies unverzüglich der Anerkennungsstelle. Sie reichen ihr so bald wie möglich eine Bescheinigung ein, wonach das Identifikationsverfahren gemäss Absatz 2 bewertet worden ist.
+###### Art. 7a[^8]
 
 ###### Art. 8 Kopieren der Schlüssel und Aufbewahren von Doppeln
 
@@ -163,7 +143,7 @@ Gibt es keine andere anerkannte Anbieterin, der die SAS die Aufgaben nach Artike
 
 ###### Art. 14 Handelsregister
 
-<sup>1</sup> Was die Aufbewahrung der Belege betrifft, die zur Ausstellung eines geregelten Zertifikats für Personen mit im Handelsregister eingetragenen spezifischen Attributen oder Vertretungsbefugnissen vorgelegt werden müssen, so bleiben die Artikel 8 Absatz 5, 9 Absatz 4 und 166 der Handelsregisterverordnung vom 17. Oktober 2007[^10] vorbehalten.
+<sup>1</sup> Was die Aufbewahrung der Belege betrifft, die zur Ausstellung eines geregelten Zertifikats für Personen mit im Handelsregister eingetragenen spezifischen Attributen oder Vertretungsbefugnissen vorgelegt werden müssen, so bleiben die Artikel 8 Absatz 5, 9 Absatz 4 und 166 der Handelsregisterverordnung vom 17. Oktober 2007[^9] vorbehalten.
 
 <sup>2</sup> Der Handelsregistereintrag ist für den Beweis der spezifischen Attribute und Vertretungsbefugnisse der Inhaberinnen oder Inhaber geregelter Zertifikate allein massgebend.
 
@@ -193,13 +173,13 @@ Anhang
 
 I
 
-Die Verordnung vom 3. Dezember 2004[^11] über die elektronische Signatur wird aufgehoben.
+Die Verordnung vom 3. Dezember 2004[^10] über die elektronische Signatur wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^12]
+...[^11]
 
 [^1]: SR 943.03
 [^2]: SR 220
@@ -208,8 +188,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^5]: SR 431.03
 [^6]: SR 431.03
 [^7]: SR 955.0
-[^8]: Eingefügt durch Ziff. I der V vom 1. April 2020, in Kraft vom 2. April 2020 bis zum 1. Okt. 2020 (AS 2020 1149).
-[^9]: Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, Fassung gemäss ABl. L 257 vom 28.8.2014, S. 73.
-[^10]: SR 221.411
-[^11]: [AS 2004 5101, 2011 3457]
-[^12]: Die Änd. können unter AS 2016 4667 konsultiert werden.
+[^8]: Eingefügt durch Ziff. I der V vom 1. April 2020, in Kraft vom 2. April 2020 bis zum 1. Oktober 2020 (AS 2020 1149).
+[^9]: SR 221.411
+[^10]: [AS 2004 5101, 2011 3457]
+[^11]: Die Änd. können unter AS 2016 4667 konsultiert werden.
