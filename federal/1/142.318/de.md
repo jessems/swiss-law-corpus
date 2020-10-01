@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Verordnung vom 1. April 2020 über Massnahmen im Asylbereich im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung Asyl)"
 lang: "de"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200707-de-pdf-a.pdf"
+version: "2020-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20201002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20201002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Verordnung
 über Massnahmen im Asylbereich im Zusammenhang
 mit dem Coronavirus
 (COVID-19-Verordnung Asyl)
-vom 1. April 2020 (Stand am 7. Juli 2020)
+vom 1. April 2020 (Stand am 2. Oktober 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,2
 verordnet:
 
 1. Abschnitt: Gegenstand und Zweck
@@ -33,7 +33,8 @@ Vorübergehende Nutzung von militärischen Bauten und Anlagen des
 Bundes
 
 1 Eine erneute Nutzung der Bauten und Anlagen des Bundes gemäss Artikel 24c
-Absatz 1 des Asylgesetzes vom 26. Juni 19982 (AsylG) kann unterbruchslos erfolgen. Die Bedürfnisse des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) haben jedoch Priorität.
+
+Absatz 1 des Asylgesetzes vom 26. Juni 19983 (AsylG) kann unterbruchslos erfolgen. Die Bedürfnisse des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) haben jedoch Priorität.
 2 Die Anzeigefrist gemäss Artikel 24c Absatz 4 AsylG wird auf 5 Tage verkürzt.
 
 Art. 3
@@ -46,12 +47,14 @@ Asylverfahren
 
 temporären Vorhaben umsetzen, sofern diese zur Unterbringung Asylsuchender oder
 zur Durchführung von Asylverfahren notwendig sind und schutzwürdige Interessen
-der Raumordnung, der Umwelt oder Dritter dadurch nicht schwerwiegend eingeschränkt werden:
 
 AS 2020 1125
 1
 SR 101
 2
+Seit dem 26. Sept. 2020: auf Art. 5 des Covid-19-Gesetzes vom 25. Sept. 2020
+(SR 818.102).
+3
 SR 142.31
 
 1
@@ -60,6 +63,7 @@ SR 142.31
 
 Migration
 
+der Raumordnung, der Umwelt oder Dritter dadurch nicht schwerwiegend eingeschränkt werden:
 a.
 
 bauliche Änderungen oder Umnutzungen von zivilen Bauten oder Anlagen,
@@ -92,7 +96,7 @@ gleichen Raum anwesend. Ist es aus gesundheitlichen Gründen in Zusammenhang
 mit dem Coronavirus notwendig, so kann die Befragung ausnahmsweise auch so
 durchgeführt werden, dass die asylsuchende Person sowie die Befragerin oder der
 Befrager in separaten Räumen des SEM anwesend sind und die Befragung mittels
-technischer Hilfsmittel durchgeführt wird.3
+technischer Hilfsmittel durchgeführt wird.4
 3 Weitere an einer Befragung beteiligte Personen können sich in einem anderen
 
 Raum des SEM aufhalten und mittels technischer Hilfsmittel zur Befragung zugeschaltet werden.
@@ -100,7 +104,7 @@ Art. 5
 
 Teilnahme von weiteren Personen
 
-Weitere Personen nach Artikel 29 Absatz 2 AsylG4 können an einer Befragung im
+Weitere Personen nach Artikel 29 Absatz 2 AsylG5 können an einer Befragung im
 gleichen Raum teilnehmen, sofern die Vorgaben des BAG weiterhin eingehalten
 werden können. Artikel 4 Absatz 3 ist anwendbar.
 Art. 6
@@ -111,11 +115,9 @@ und der Hilfswerkvertretung
 1 Kann die zugewiesene Rechtsvertretung in den Zentren des Bundes und am Flug-
 
 hafen sowie die Rechtsvertretung im erweiterten Verfahren aufgrund der Umstände
-innerhalb einer bestimmten Region im Zusammenhang mit dem Coronavirus nicht
-an einer Befragung teilnehmen, so wird diese auch ohne deren Anwesenheit vom
-SEM durchgeführt und entfaltet ihre Rechtswirkung.
-3
+
 4
+5
 
 2
 
@@ -127,8 +129,12 @@ COVID-19-Verordnung Asyl
 
 142.318
 
+innerhalb einer bestimmten Region im Zusammenhang mit dem Coronavirus nicht
+an einer Befragung teilnehmen, so wird diese auch ohne deren Anwesenheit vom
+SEM durchgeführt und entfaltet ihre Rechtswirkung.
 2 Dasselbe gilt für die Teilnahme der Vertretungen von Hilfswerken gemäss Artikel
-30 AsylG in der Fassung vom 26. Juni 19985 sowie einer von der asylsuchenden
+
+30 AsylG in der Fassung vom 26. Juni 19986 sowie einer von der asylsuchenden
 Person selbst bevollmächtigten Person.
 
 4. Abschnitt:
@@ -138,14 +144,14 @@ Art. 7
 Eröffnung und Zustellung in den Zentren des Bundes
 
 Ist bei Asylsuchenden mit zugewiesener Rechtsvertretung eine Eröffnung von Verfügungen und die Zustellung von Mitteilungen an den mit der Rechtsvertretung
-beauftragten Leistungserbringer nach Artikel 12a Absatz 2 AsylG6 aufgrund der
+beauftragten Leistungserbringer nach Artikel 12a Absatz 2 AsylG7 aufgrund der
 Umstände im Zusammenhang mit dem Coronavirus nicht möglich, so erfolgt die
 Eröffnung und Zustellung an die asylsuchende Person. Das SEM gibt der zugewiesenen Rechtsvertretung die Eröffnung oder Zustellung am gleichen Tag bekannt.
 Art. 8
 
 Erstinstanzliche Verfahrensfristen
 
-Die erstinstanzlichen Verfahrensfristen nach Artikel 37 AsylG7 können angemessen
+Die erstinstanzlichen Verfahrensfristen nach Artikel 37 AsylG8 können angemessen
 überschritten werden, wenn dies aufgrund der Umstände im Zusammenhang mit
 dem Coronavirus notwendig ist.
 
@@ -157,18 +163,18 @@ Ausreisefristen
 1 Die Ausreisefrist im beschleunigten Verfahren beträgt zwischen 7 und 30 Tage.
 2 Die Vollstreckbarkeit der Wegweisung und die Dauer der Ausreisefrist von Per-
 
-sonen, die aufgrund der Dublin-Assoziierungsabkommen8 weggewiesen werden,
-richtet sich nach Artikel 45 Absatz 3 AsylG9. Die Ausreisefrist kann bis auf 30 Tage
-verlängert werden. Vorbehalten bleiben die Bestimmungen der Dublin-Assoziierungsabkommen.
-3 Zusätzlich zu den in Artikel 45 Absatz 2bis AsylG erwähnten besonderen Umständen ist eine längere Ausreisefrist anzusetzen oder wird die Ausreisefrist verlängert,
-wenn die ausserordentliche Lage aufgrund des Coronavirus dies erfordert. Diese
-Verlängerung gilt auch in den Fällen nach Absatz 2.
+sonen, die aufgrund der Dublin-Assoziierungsabkommen9 weggewiesen werden,
+richtet sich nach Artikel 45 Absatz 3 AsylG10. Die Ausreisefrist kann bis auf 30
+Tage verlängert werden. Vorbehalten bleiben die Bestimmungen der DublinAssoziierungsabkommen.
+3 Zusätzlich zu den in Artikel 45 Absatz 2bis AsylG erwähnten besonderen Umstän-
 
-5
+den ist eine längere Ausreisefrist anzusetzen oder wird die Ausreisefrist verlängert,
+
 6
 7
 8
 9
+10
 
 AS 1999 2262
 SR 142.31
@@ -182,9 +188,12 @@ SR 142.31
 
 Migration
 
+wenn die ausserordentliche Lage aufgrund des Coronavirus dies erfordert. Diese
+Verlängerung gilt auch in den Fällen nach Absatz 2.
+
 6. Abschnitt: Beschwerdefristen im beschleunigten Verfahren
 Art. 10
-Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artikel 31a Absatz 4 AsylG10 innerhalb von 30 Tagen, gegen Zwischenverfügungen
+Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artikel 31a Absatz 4 AsylG11 innerhalb von 30 Tagen, gegen Zwischenverfügungen
 innerhalb von 10 Tagen seit Eröffnung der Verfügung einzureichen.
 
 7. Abschnitt: Übergangsbestimmung
@@ -192,6 +201,7 @@ Art. 11
 1 Auf Verfahren, bei denen im Zeitpunkt des Inkrafttretens dieser Verordnung be-
 
 reits eine Befragung angesetzt wurde, finden die Artikel 4–6 keine Anwendung.
+
 2 Die temporären Vorhaben, die gestützt auf Artikel 3 genehmigungsfrei umgesetzt
 
 werden, müssen nach Ablauf der Gültigkeit dieser Verordnung dem Plangenehmigungsverfahren unterstellt werden. Bis zum rechtkräftigen Entscheid der Genehmigungsbehörde dürfen die betreffenden Objekte weiterhin genehmigungsfrei genutzt
@@ -208,13 +218,18 @@ Verordnung tritt unter Vorbehalt von Absatz 2 am 2. April 2020 um
 3 Diese Verordnung gilt unter Vorbehalt von Absatz 4 bis zum 6. Juli 2020.
 4 Die Artikel 2 und 3 gelten bis zum 6. August 2020.
 5 Die Geltungsdauer nach den Absätzen 3 und 4 wird bis zum 1. Oktober 2020
-verlängert.11
 
-10
+verlängert.12
+6 Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2021 verlängert.13
+
 11
+12
+13
 
 4
 
 SR 142.31
 Eingefügt durch Ziff. I der V vom 12. Juni 2020, in Kraft seit 7. Juli 2020
 (AS 2020 2575).
+Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 2. Okt. 2020
+(AS 2020 3715).
