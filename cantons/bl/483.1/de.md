@@ -1,225 +1,174 @@
 ---
 jurisdiction: "BL"
 number: "483.1"
-title: "Dekret über das Angebot im öffentlichen Personennahverkehr"
+title: "Dekret über das Angebot im regionalen Personenverkehr"
 lang: "de"
-version: "1998-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/483.1/versions/181/show_as_json"
+version: "2020-10-02"
+source: "https://bl.clex.ch/api/de/texts_of_law/483.1/versions/2735/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2370"
 format: "lexwork"
 ---
 
 483.1
 
-Dekret<br>über das Angebot im öffentlichen Personennahverkehr
+Dekret<br>über das Angebot im regionalen Personenverkehr
 
 (Angebotsdekret)
 
-Vom 17.05.1990 (Stand 01.01.1998)
+Vom 24.09.2020 (Stand 02.10.2020)
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 4 Absätze 1–3 des Gesetzes zur Förderung des öffentlichen Verkehrs vom 18. April 1985[^1], beschliesst:
+Der Landrat des Kantons Basel-Landschaft,
+
+gestützt auf § 4 Abs. 1–3 des Gesetzes zur Förderung des öffentlichen Verkehrs vom 18. April 1985[^1],
+
+beschliesst:
 
 # 1 Allgemeine Bestimmungen
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Dekret regelt die Grundsätze für den Leistungsauftrag und enthält Kriterien und Richtlinien für die Angebotsstruktur des öffentlichen Personennahverkehrs im Rahmen von § 4 Absätze 1–3 des Gesetzes zur Förderung des öffentlichen Verkehrs.
+<sup>1</sup> Dieses Dekret regelt die Grundsätze für den Generellen Leistungsauftrag und enthält Kriterien und Richtlinien für die Angebotsstruktur des regionalen Personenverkehrs im Rahmen von § 4 des Gesetzes zur Förderung des öffentlichen Verkehrs.[^2]
 
-<sup>2</sup> ... \*
+###### § 2 Genereller Leistungsauftrag
 
-<sup>3</sup> Neue Angebote und die Ausdehnung von bestehenden Angeboten über die Kantons- oder Landesgrenze hinaus sind durch Verträge möglich. Diese muss der Regierungsrat genehmigen.
+<sup>1</sup> Der Landrat beschliesst in der Regel alle 4 Jahre im Rahmen dieses Dekrets einen Generellen Leistungsauftrag für das Angebot im öffentlichen Verkehr.
 
-###### § 2 Genereller Leistungsauftrag (Angebotskonzept)
+###### § 3 Zuständigkeiten
 
-<sup>1</sup> Der Landrat beschliesst in der Regel alle 4 Jahre im Rahmen dieses Dekretes einen generellen Leistungsauftrag (Angebotskonzept) für das Angebot im Öffentlichen Verkehr und bestimmt die zu ergreifenden Massnahmen.
+<sup>1</sup> Die Ausarbeitung des Generellen Leistungsauftrags, die Ermittlung des Finanzbedarfs, die Vernehmlassung bei den Gemeinden (Verkehrskonferenzen) und die Erfolgskontrolle obliegen der Bau- und Umweltschutzdirektion.
 
-<sup>2</sup> Angebote, die über das Grundangebot (§ 5 Absatz 3) hinausgehen und nicht einen Kostendeckungsgrad von 25–30% erreichen, werden nicht in den generellen Leistungsauftrag aufgenommen.
-
-###### § 3 Neue Angebote
-
-<sup>1</sup> Neue Angebote von grösserem Ausmass sind als Probebetrieb während längstens sechs Jahren zu führen.
-
-<sup>2</sup> Der Regierungsrat beschliesst die Einführung, Dauer und Finanzierung von Probebetrieben.
-
-<sup>3</sup> Für Probebetriebe gelten die gleichen Regeln wie für die unbefristeten Angebote.
-
-<sup>4</sup> Der Landrat beschliesst im Angebotskonzept den Übergang vom Probebetrieb zum definitiven Angebot.
-
-###### § 4 Zuständigkeiten
-
-<sup>1</sup> Die Ausarbeitung des generellen Leistungsauftrages, die Ermittlung des Finanzbedarfs und die Vernehmlassung bei den Gemeinden (Verkehrskonferenzen) obliegen der Bau- und Umweltschutzdirektion.
-
-<sup>2</sup> Der Regierungsrat bestimmt aufgrund des generellen Leistungsauftrages die Leistungen und die finanziellen Mittel für je eine zweijährige Fahrplanperiode. Er entscheidet bei Angebotsanpassungen und bei neuen Angeboten über die Prioritäten.
+<sup>2</sup> Der Regierungsrat bestimmt aufgrund des Generellen Leistungsauftrags die Leistungen und die finanziellen Mittel für je eine 2-jährige Fahrplanperiode. Er entscheidet bei Angebotsanpassungen und bei neuen Angeboten über die Prioritäten.
 
 <sup>3</sup> Die genehmigten Leistungen bilden für die Bau- und Umweltschutzdirektion die Basis, um die detaillierten Leistungsaufträge auszuarbeiten.
 
-<sup>4</sup> Erschliessungen, die über das vom Landrat festgelegte Angebotskonzept hinausgehen, sind Sache der Gemeinden.
+###### § 4 Probebetriebe
 
-###### § 5 Gliederung des Angebotes
+<sup>1</sup> Gemeinden können ausserhalb des Generellen Leistungsauftrags neue Angebote als Probebetriebe einführen.
 
-<sup>1</sup> Das Angebot gliedert sich in zwei Angebotsbereiche (A) und (B), die sich überlagern können.
+<sup>2</sup> Der Probebetrieb kann auf eine Dauer von 2 bis 6 Jahren festgelegt werden. Der Ablauf ist auf die Laufzeit eines Generellen Leistungsauftrags abzustimmen.
 
-<sup>2</sup> Das Hauptangebot (A) hat einen zweckmässigen Aufbau der Transportkette zu ermöglichen. Angestrebt wird eine hohe Attraktivität des öffentlichen Verkehrs durch Zusammenfassen der Nachfrageströme auf wenige Linien mit dichtem Fahrplan.
+<sup>3</sup> Der Kanton beteiligt sich einmalig an Probebetrieben. Der Regierungsrat legt die Höhe der Beteiligung fest.
 
-<sup>3</sup> Mit dem Grundangebot (B) wird für jede Gemeinde eine Minimalerschliessung durch den öffentlichen Verkehr sichergestellt.
+<sup>4</sup> Nach Ablauf des Probebetriebs und bei Erreichen der Anforderungen nach § 11 wird das Angebot in den Generellen Leistungsauftrag aufgenommen.
 
-# 2 Netz- und Linienführung
+###### § 5 Bestellverfahren Ortsverkehr
 
-###### § 6 Räumliche Erschliessungskriterien
+<sup>1</sup> Die Bestellung von Leistungen des Ortsverkehrs richtet sich nach der Verordnung über die Abgeltung des regionalen Personenverkehrs vom 11. November 2009[^3]. Dies gilt auch für Bestellungen von Leistungen des Ortsverkehrs durch die Gemeinden.
 
-<sup>1</sup> Siedlungsgebiete gelten als erschlossen, wenn die Luftliniendistanz zum nächsten Haltepunkt folgende Werte nicht übersteigt:
+# 2 Gliederung des Angebots
 
-- a. 350 Meter bei Haltestellen von Buslinien, Tramlinien und schmalspurigen Vorortslinien;
-- b. 600 Meter bei Haltestellen, Stationen und Bahnhöfen der Schweizerischen Bundesbahnen (SBB);
-- c. 2000 Meter während der Nebenverkehrszeiten (§ 11 Absatz 3).
+###### § 6 Angebotsbereiche
 
-<sup>2</sup> Besondere topographische oder nutzungsbedingte Gegebenheiten sind zu berücksichtigen.
+<sup>1</sup> Das Angebot gliedert sich in 3 Angebotsbereiche, die sich überlagern können:
 
-<sup>3</sup> Eine Linie kann zum Hauptangebot (A) gezählt werden, wenn für mindestens 2000 Einwohner direkte Verbindungen zu regionalen, zentralörtlichen Einrichtungen (z. B. Schulen der Oberstufe, Spitäler, Bezirksverwaltungen) hergestellt werden, ohne die Systematik der Transportkette zu durchbrechen.
+- a. Das Hauptangebot stellt die Funktion der Transportkette sicher. Es verbindet mehrere Ortschaften miteinander und bindet diese direkt an Zielgebiete von regionaler Bedeutung oder an einen Anschlusspunkt des übergeordneten Netzes an. Angestrebt werden eine hohe Taktdichte und eine hohe zeitliche Verfügbarkeit durch Bündelung der Nachfrage.
+- b. Mit dem Ergänzungsangebot werden innerhalb von Siedlungsgebieten dicht besiedelte Quartiere, Arbeitsplatzgebiete und öffentliche Einrichtungen erschlossen.
+- c. Das Grundangebot stellt die flächige Erschliessung des Kantonsgebiets durch den öffentlichen Verkehr sicher. Das Angebot richtet sich nach den örtlichen Bedürfnissen. Bei geringer Nachfrage können alternative Betriebsformen eingesetzt werden, die den Linienbetrieb ergänzen oder ersetzen.
 
-###### § 7 Erschliessungsgebiet
+###### § 7 Betriebszeiten
 
-<sup>1</sup> Ausserhalb der Angebotsbereiche (A) und (B) liegende, zusammenhängende Baugebiete sind durch den öffentlichen Verkehr zu erschliessen, wenn sie mindestens 6 ha umfassen und durchschnittlich pro überbaute ha wenigstens 100 Einwohner/Einwohnerinnen und/oder Arbeitsplätze aufweisen.
+<sup>1</sup> Die Betriebszeiten gliedern sich in Hauptverkehrszeiten (HVZ), Nebenverkehrszeiten (NVZ), Randverkehrszeiten (RVZ) und Nachtverkehrszeiten.
 
-<sup>2</sup> Noch nicht überbaute Bauzonen sind in der Netz- und Linienplanung zu berücksichtigen.
+<sup>2</sup> Die HVZ umfassen folgende Zeiten:
 
-<sup>3</sup> Die Minimalanforderungen von Absatz 1 können unterschritten werden, wenn:
+- a Montag bis Freitag zwischen 6 und 9 Uhr sowie zwischen 16 und 19 Uhr.
 
-- a. das Hauptsiedlungsgebiet einer kleinen Gemeinde ausserhalb der Einzugsbereiche bestehender Linien liegt;
-- b. ein Siedlungsgebiet aus Gründen der Netzgestaltung erschlossen wird;
-- c. mehrere kleine Siedlungsgebiete zusammen mit wenig Aufwand erschlossen werden können.
+<sup>3</sup> Die NVZ umfassen folgende Zeiten:
 
-###### § 8 Nicht erschlossene Siedlungsgebiete
+- a. Montag bis Freitag zwischen 9 und 16 Uhr sowie zwischen 19 und 21 Uhr;
+- b. Samstag zwischen 8 und 21 Uhr;
+- c. Sonntag zwischen 10 und 21 Uhr.
 
-<sup>1</sup> In nicht erschlossenen Siedlungsgebieten können an geeigneten Haltepunkten des öffentlichen Verkehrs reservierte Park- und Veloabstellplätze bereitgestellt werden. Die Hilfe zur Selbsthilfe ist zu fördern.
+<sup>4</sup> Die RVZ umfassen folgende Zeiten:
 
-###### § 9 Netzgestaltungsrichtlinien (Transportkette)
+- a. Montag bis Freitag zwischen 5 und 6 Uhr sowie zwischen 21 und 1 Uhr;
+- b. Samstag zwischen 5 und 8 Uhr sowie zwischen 21 und 1 Uhr;
+- c. Sonntag zwischen 5 und 10 Uhr sowie zwischen 21 und 1 Uhr.
 
-<sup>1</sup> Als Grobverteiler sowie zur Abdeckung der grösseren Nachfrageströme und Reiselängen werden in erster Linie Schienenverkehrsmittel eingesetzt.
+<sup>5</sup> Die Nachtverkehrszeiten umfassen folgende Zeiten:
 
-<sup>2</sup> Die Buslinien sollen als Zubringerlinien vorwiegend zu Regional- und Subzentren führen und in Schnellzugsbahnhöfen und Stationen an den Schienenverkehr angeschlossen werden. Sie stellen im wesentlichen die Funktion der Transportkette sicher.
+- a. Nächte von Freitag auf Samstag und von Samstag auf Sonntag zwischen 1 und 5 Uhr.
 
-<sup>3</sup> Zubringerlinien sind in der Regel nur an einem Punkt an das übergeordnete Netz anzuschliessen und unter sich vor allem an den Anschlusspunkte Schienennetzes zu verknüpfen.
+<sup>6</sup> Ausserhalb der Betriebszeiten werden in der Regel keine Fahrten angeboten.
 
-<sup>4</sup> Hauptzielgebiete mit zentralörtlichen Einrichtungen sowie Arbeitsplatzkonzentrationen sollen mit einmaligem, höchstens zweimaligem Umsteigen erreichbar sein.
+###### § 8 Fahrplanangebot
 
-<sup>5</sup> Ringlinien und lange Endschleifen mit mehr als einer Haltestelle sind zu vermeiden.
+<sup>1</sup> Für alle Linien werden regelmässige und aufeinander abgestimmte Kursfolgezeiten angestrebt. Mögliche Grundtaktzeiten sind 60, 30, 15, 10 und 7,5 Minuten oder dichtere Grundtaktzeiten.
 
-<sup>6</sup> Bei Zubringerlinien soll der Umwegfaktor durch von der direkten Linienführung abweichende Streckenführungen nicht über 1,5 ansteigen.
+<sup>2</sup> Für das Hauptangebot wird in den HVZ und NVZ in der Regel mindestens der Halbstundentakt, in den RVZ und Nachtverkehrszeiten mindestens der Stundentakt angeboten. Bei ausreichender Nachfrage kann der Takt für die jeweilige Verkehrszeit verdichtet werden.
 
-<sup>7</sup> Das Liniennetz ist derart zu gestalten, dass ein wirtschaftlicher Betrieb, vor allem bezüglich der Umlaufzeiten, ermöglicht wird. Parallelführungen verschiedener öffentlicher Verkehrsmittel sind zu vermeiden.
+<sup>3</sup> Für das Ergänzungsangebot wird in den HVZ und NVZ in der Regel mindestens der Halbstundentakt angeboten. Bei ausreichender Nachfrage kann das Angebot auf die RVZ ausgedehnt oder der Takt für die jeweilige Verkehrszeit verdichtet werden.
 
-# 3 Betriebsangebot
+<sup>4</sup> Für das Grundangebot wird in den HVZ in der Regel mindestens jede Stunde, in den NVZ mindestens jede 2. Stunde eine Fahrt angeboten. Bei ausreichender Nachfrage kann das Angebot auf die RVZ und die Nachtverkehrszeiten ausgedehnt oder das Angebot für die jeweilige Verkehrszeit verdichtet werden.
 
-###### § 10 Betriebszeit
+###### § 9 Netzgestaltung
 
-<sup>1</sup> Die Betriebszeit umfasst in der Regel 18 Stunden zwischen ca. 06.00 und 24.00 Uhr.
+<sup>1</sup> Der Netzaufbau des öffentlichen Verkehrs verfolgt das Ziel, die Reisezeit der Fahrgäste in der Gesamtheit zu minimieren.
 
-<sup>2</sup> Sie kann auf einzelnen Linien angepasst werden:
+<sup>2</sup> Die Anzahl der Umsteigevorgänge ist zu minimieren.
 
-- a. aufgrund spezieller Nachfragesituationen,
-- b. zur Gewährleistung von Anschlüssen,
-- c. aus betrieblichen Gründen,
-- d. aus wirtschaftlichen Gründen.
+<sup>3</sup> Parallelführungen mehrerer Linien über längere Strecken sind zu vermeiden.
 
-###### § 11 Gliederung der Betriebszeit
+# 3 Erfolgskontrolle
 
-<sup>1</sup> Als Spitzenverkehrszeit gilt der Berufs- und Ausbildungspendlerverkehr morgens, mittags und abends vom Montag bis Freitag sowie am Samstagmorgen und -mittag.
+###### § 10 Erschliessung
 
-<sup>2</sup> Als Zwischenverkehrszeit gilt die Zeit zwischen den Spitzenverkehrszeiten und am Abend sowie am Samstagnachmittag.
+<sup>1</sup> Durch den öffentlichen Verkehr zu erschliessen sind:
 
-<sup>3</sup> Als Nebenverkehrszeit gilt das Früh- und Spätangebot von Montag bis Samstag sowie der Betrieb an Sonn- und allgemeinen Feiertagen.
+- a. Ortschaften;
+- b. zusammenhängende Gebiete, welche mindestens 6 Hektaren umfassen und durchschnittlich pro überbaute Hektare wenigstens 100 Einwohner und/oder Arbeitsplätze aufweisen.
 
-<sup>4</sup> Die Verkehrszeiten richten sich nach den örtlichen Verhältnissen.
+<sup>2</sup> Gebiete innerhalb folgender Luftliniendistanz zur nächsten Haltestelle gelten als erschlossen:
 
-###### § 12 Fahrplan/Grundtakt
+- a. 600 m bei S-Bahnhaltestellen;
+- b. 500 m bei Tram- und Bushaltestellen mit einer durchschnittlichen Kursfolgezeit von 7,5 Minuten oder weniger;
+- c. 400 m bei Tram- und Bushaltestellen mit einer durchschnittlichen Kursfolgezeit über 7,5 und unter 30 Minuten;
+- d. 300 m bei Tram- und Bushaltestellen mit einer durchschnittlichen Kursfolgezeit von 30 Minuten oder mehr.
 
-<sup>1</sup> Für alle Linien werden regelmässige Kursfolgezeiten angestrebt, die gegenseitig koordiniert sind. Als Grundtaktzeiten kommen 60, 30, 20, 15, 12, 10 und 6 Minuten in Frage sowie kürzere Kursfolgezeiten, sofern dies in dichteren Siedlungsgebieten aufgrund der grossen Nachfrage und Vielfalt der Verkehrsbeziehungen erforderlich ist.
+<sup>3</sup> Die durchschnittliche Kursfolgezeit bemisst sich am Kehrwert der Anzahl Abfahrten pro Stunde an einer Haltestelle in den NVZ. Bei Haltestellen auf der Linie werden Abfahrten nur in eine Richtung angerechnet. Abfahrten verschiedener Linien werden kumuliert.
 
-###### § 13 Fahrplan in den Angebotsbereichen (A) und (B)
+<sup>4</sup> Besondere topografische Gegebenheiten sind zu berücksichtigen.
 
-<sup>1</sup> Für das Hauptangebot (A) gilt grundsätzlich der Stundentakt (18 Kurspaare pro Tag). Bei schwacher Nachfrage kann das Angebot während der Nebenverkehrszeiten vermindert werden. Der Stundentakt kann verdichtet werden:
+###### § 11 Wirtschaftlichkeit
 
-- a. aus Kapazitätsgründen,
-- b. zur Gewährleistung schlanker Anschlüsse an das übergeordnete Verkehrsmittel,
-- c. zugunsten eines rationellen Kurseinsatzes unter Einhaltung der Anschlüsse.
+<sup>1</sup> Der öffentliche Verkehr ist nach wirtschaftlichen Grundsätzen zu planen und zu betreiben. Angestrebt wird ein möglichst hoher Kundennutzen bei möglichst geringen Kosten.
 
-<sup>2</sup> Mit dem Grundangebot (B) soll das Siedlungsgebiet je zweimal in den Spitzenverkehrszeiten und je einmal in den Zwischenverkehrszeiten bedient werden (9 Kurspaare pro Tag). Angebotsverdichtungen und der Betrieb in Nebenverkehrszeiten richten sich nach den örtlichen Bedürfnissen.
+<sup>2</sup> Die Transportunternehmen sind dazu verpflichtet, die Wirtschaftlichkeit ihres Angebots im Rahmen ihrer Möglichkeiten laufend zu verbessern oder zumindest beizubehalten.
 
-Bei kleiner Nachfrage sind Betriebsformen zu wählen, bei denen ein Angebot nur auf bestimmte Anschlüsse oder nur auf Bestellung erbracht wird.
+<sup>3</sup> Linien, die einen Kostendeckungsgrad von 30 % nicht erreichen, werden hinsichtlich Linienführung und Fahrplanangebot überprüft. Nötigenfalls werden Massnahmen zur Optimierung des Angebots vorgeschlagen.
 
-<sup>3</sup> Der meistbenützten Verkehrsbeziehung ist Anschlusspriorität zu gewähren.
+<sup>4</sup> Linien, die einen Kostendeckungsgrad von 20 % nicht erreichen, werden in der bestehenden Form nicht in den Generellen Leistungsauftrag aufgenommen.
 
-###### § 14 Betriebsgestaltungsrichtlinien
+###### § 12 Auslastung
 
-<sup>1</sup> Nachfragebedingte Verstärkungsleistungen werden angeboten:
+<sup>1</sup> Beim Haupt- und Ergänzungsangebot kann das Fahrplanangebot gemäss § 8 unterschritten werden, wenn die Nachfrage ungenügend ist oder für gewisse Verkehrszeiten eine ungenügende Nachfrage zu erwarten wäre.
 
-- a. als Mehrfachführungen (Beiwagen, Einsatzkurse) bei vorwiegendem Umsteigen auf einen Anschlusskurs;
-- b. als Intervallverdichtungen bei direkter Zielgebietserschliessung.
+<sup>2</sup> Eine ungenügende Nachfrage liegt vor, wenn am stärkst belasteten Teilstück einer funktionalen Teillinie durchschnittlich weniger als 10 % der Sitz- und Stehplätze belegt sind.
 
-<sup>2</sup> Differenzen zu den linieninternen Fahrplanzeiten sind in der Regel an den Linienendpunkten auszugleichen.
+# 4 Übergangs- und Schlussbestimmungen
 
-# 4 Ermittlung der Verkehrsbedienung \*
+###### § 13 Übergangsfrist für Angebotsanpassungen
 
-###### § 15 \* Verkehrsbedienung
+<sup>1</sup> Für die Anpassung des Angebots an die Bestimmungen dieses Dekrets wird eine Übergangsfrist bis zum Fahrplanwechsel am 14. Dezember 2025 eingeräumt.
 
-<sup>1</sup> Massgebend für die Ermittlung der Verkehrsbedienung einer Gemeinde sind die nach eingesetzten Verkehrsmitteln gewichteten, im Fahrplan aufgeführten Abfahrten je Werktag.
-
-###### § 16 \* Gewichtung der Verkehrsmittel
-
-<sup>1</sup> Die Gewichtung der eingesetzten Verkehrsmittel richtet sich nach der Abgeltung der ungedeckten Kosten je Abfahrt.
-
-<sup>2</sup> Den Verkehrsmitteln werden folgende Gewichtungsfaktoren zugeteilt:
-
-- a. Fernverkehrszüge (ohne Abgeltung): 10
-- b. SBB-Regionalzüge: 7
-- c. Waldenburgerbahn: 2
-- d. Tram, Bus: 1
-
-###### § 16a \* Anrechnung der Abfahrten
-
-<sup>1</sup> Bei Stationen, die mehrere Gemeinden erschliessen, wird die Anzahl der Abfahrten von Verkehrsmitteln entsprechend den Einwohneranteilen im erschlossenen Siedlungsgebiet gemäss § 6 auf die Gemeinden verteilt.
-
-# 5 Übergangs- und Schlussbestimmungen
-
-###### § 17 Übergangsfristen
-
-<sup>1</sup> Für die Anpassung des Angebotes an die Richtlinien dieses Dekretes wird eine Übergangsfrist bis zum offiziellen Fahrplanwechsel 1993 eingeräumt.
-
-###### § 18 Änderung des Zahlungsmodus
-
-<sup>1</sup> Mit Inkrafttreten dieses Dekretes werden die Zahlungen zur Finanzierung des öffentlichen Verkehrs im jeweiligen Betriebsjahr fällig.
-
-###### § 19 Inkrafttreten
-
-<sup>1</sup> Dieses Dekret tritt rückwirkend auf den 1. Januar 1990 in Kraft.
-
-GS 30.293
+GS 2020.076
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/134)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8025)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| 17.05.1990 | 01.01.1990 | Erlass | Erstfassung | GS 30.293 |
-| 26.06.1997 | 01.01.1998 | § 1 Abs. 2 | aufgehoben | GS 32.1006 |
-| 26.06.1997 | 01.01.1998 | Titel 4 | geändert | GS 32.1006 |
-| 26.06.1997 | 01.01.1998 | § 15 | totalrevidiert | GS 32.1006 |
-| 26.06.1997 | 01.01.1998 | § 16 | totalrevidiert | GS 32.1006 |
-| 26.06.1997 | 01.01.1998 | § 16a | eingefügt | GS 32.1006 |
+| 24.09.2020 | 02.10.2020 | Erlass | Erstfassung | GS 2020.076 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
-| Erlass | 17.05.1990 | 01.01.1990 | Erstfassung | GS 30.293 |
-| § 1 Abs. 2 | 26.06.1997 | 01.01.1998 | aufgehoben | GS 32.1006 |
-| Titel 4 | 26.06.1997 | 01.01.1998 | geändert | GS 32.1006 |
-| § 15 | 26.06.1997 | 01.01.1998 | totalrevidiert | GS 32.1006 |
-| § 16 | 26.06.1997 | 01.01.1998 | totalrevidiert | GS 32.1006 |
-| § 16a | 26.06.1997 | 01.01.1998 | eingefügt | GS 32.1006 |
+| Erlass | 24.09.2020 | 02.10.2020 | Erstfassung | GS 2020.076 |
 
-[^1]: GS 29.89, SGS 480
+[^1]: SGS 480
+[^2]: SGS 480
+[^3]: SR 745.16
