@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/753"
 title: "Ordonnance du 23 novembre 2016 sur les services de certification dans le domaine de la signature électronique et des autres applications des certificats numériques (Ordonnance sur la signature électronique, OSCSE)"
 short: "OSCSE"
 lang: "fr"
-version: "2020-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20200402/fr/xml/fedlex-data-admin-ch-eli-cc-2016-753-20200402-fr-xml-2.xml"
+version: "2020-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20201002/fr/xml/fedlex-data-admin-ch-eli-cc-2016-753-20201002-fr-xml-6.xml"
 format: "akn"
 ---
 
 943.032
 
-Ordonnance<br>sur les services de certification dans le domaine de la signature électronique et des autres applications des certificats numériques
+Ordonnance <br>sur les services de certification dans le domaine de la signature électronique et des autres applications des certificats numériques
 
 (Ordonnance sur la signature électronique, OSCSE)
 
-du 23 novembre 2016 (Etat 2 avril 2020)
+du 23 novembre 2016 (État le 2 octobre 2020)
 
 Le Conseil fédéral suisse,
 
-vu les art. 4, 6, al. 1, 7, al. 4, 9, al. 4, 10, al. 3, 12, al. 4, 14, al. 2, et 21 de la loi fédérale du 18 mars 2016 sur la signature électronique (SCSE)[^1],<br>vu l’art. 59*a*, al. 3, du code des obligations[^2],
+vu les art. 4, 6, al. 1, 7, al. 4, 9, al. 4, 10, al. 3, 12, al. 4, 14, al. 2, et 21 <br>de la loi fédérale du 18 mars 2016 sur la signature électronique (SCSE)[^1],<br>vu l’art. 59*a*, al. 3, du code des obligations[^2],
 
 arrête:
 
@@ -89,27 +89,7 @@ Les fournisseurs reconnus peuvent accepter une demande munie d’une signature �
 - a. à une entité IDE qui n’est pas une personne physique, pour autant que les pouvoirs de représentation du requérant soient inscrits dans un registre public;
 - b. à une personne physique sans qualités spécifiques ni pouvoirs de représentation, pour autant que cette personne ait déjà été identifiée par le fournisseur conformément à l’art. 5 ou aux al. 1 et 2 du présent article.
 
-###### Art. 7a[^8] Dispense de l’obligation de se présenter en personne pendant <br>la pandémie de COVID-19
-
-<sup>1</sup>
-
-L’identité d’une personne qui demande un certificat réglementé peut être établie par le biais d’une communication audiovisuelle en temps réel, pour autant qu’elle s’inscrive dans un processus répondant aux exigences:
-
-- a. de la législation sur le blanchiment d’argent, ou
-- b. de l’art. 24, par. 1, al. 2, let. d, du règlement (UE) n° 910/2014[^9] et du droit national d’un État lié par ce règlement.
-
-<sup>2</sup>
-
-Les fournisseurs reconnus peuvent mettre en œuvre eux-mêmes le processus au sens de l’al. 1 ou confier cette tâche à un tiers. Le processus doit avoir été évalué par l’un des organes suivants, compétent conformément au droit applicable en vertu de l’al. 1:
-
-- a. une société d’audit dans le cadre d’un audit en relation avec les cas visés à l’al. 1, let. a;
-- b. un organisme d’évaluation de la conformité dans les cas visés à l’al. 1, let. b.
-
-<sup>3</sup> La durée de validité des certificats délivrés en application de l’al. 1 ne peut aller au-delà de la durée de validité du présent article. Si le présent article est abrogé avant la date prévue, les fournisseurs révoquent les certificats qui seraient encore valables après l’abrogation.
-
-<sup>4</sup> Une signature électronique qualifiée fondée sur un certificat délivré en application de l’al. 1 ne peut pas servir à demander un nouveau certificat réglementé valable au-delà de la durée de validité du présent article.
-
-<sup>5</sup> Les fournisseurs reconnus qui délivrent des certificats conformément au présent article en informent immédiatement l’organisme de reconnaissance. Ils lui remettent dès que possible une attestation selon laquelle le processus d’identification a été évalué au sens de l’al. 2.
+###### Art. 7a[^8]
 
 ###### Art. 8 Copie et conservation de doubles des clés
 
@@ -163,7 +143,7 @@ Lorsqu’il n’existe aucun autre fournisseur reconnu auquel le SAS pourrait tr
 
 ###### Art. 14 Registre du commerce
 
-<sup>1</sup> Les art. 8, al. 5, 9, al. 4, et 166 de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^10] demeurent réservés en ce qui concerne la conservation des pièces justificatives relatives aux certificats réglementés délivrés à des personnes disposant de qualités spécifiques ou de pouvoirs de représentation inscrits au registre du commerce.
+<sup>1</sup> Les art. 8, al. 5, 9, al. 4, et 166 de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^9] demeurent réservés en ce qui concerne la conservation des pièces justificatives relatives aux certificats réglementés délivrés à des personnes disposant de qualités spécifiques ou de pouvoirs de représentation inscrits au registre du commerce.
 
 <sup>2</sup> Seules les inscriptions du registre du commerce font foi des qualités spécifiques et des pouvoirs de représentation des personnes titulaires de certificats réglementés.
 
@@ -193,13 +173,13 @@ Annexe
 
 I
 
-L’ordonnance du 3 décembre 2004 sur la signature électronique[^11] est abrogée.
+L’ordonnance du 3 décembre 2004 sur la signature électronique[^10] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^12]
+…[^11]
 
 [^1]: RS 943.03
 [^2]: RS 220
@@ -208,8 +188,7 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^5]: RS 431.03
 [^6]: RS 431.03
 [^7]: RS 955.0
-[^8]: Introduit par le ch. I de l’O du 1er avr. 2020, en vigueur du 2 avr. au 1er oct. 2020 (RO 2020 1149).
-[^9]: Règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l’identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE, version du JO L 257 du 28.8.2014, p. 73
-[^10]: RS 221.411
-[^11]: [RO 2004 5101, 2011 3457]
-[^12]: Les mod. peuvent être consultées au RO 2016 4667.
+[^8]: Introduit par le ch. I de l’O du 1er avril 2020, en vigueur du 2 avril au 1er octobre 2020 (RO 2020 1149).
+[^9]: RS 221.411
+[^10]: [RO 2004 5101, 2011 3457]
+[^11]: Les mod. peuvent être consultées au RO 2016 4667.

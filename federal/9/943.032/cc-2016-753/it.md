@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/753"
 title: "Ordinanza del 23 novembre 2016 sui servizi di certificazione nel campo della firma elettronica e di altre applicazioni di certificati digitali (Ordinanza sulla firma elettronica, OFiEle)"
 short: "OFiEle"
 lang: "it"
-version: "2020-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20200402/it/xml/fedlex-data-admin-ch-eli-cc-2016-753-20200402-it-xml-2.xml"
+version: "2020-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/753/20201002/it/xml/fedlex-data-admin-ch-eli-cc-2016-753-20201002-it-xml-6.xml"
 format: "akn"
 ---
 
 943.032
 
-Ordinanza<br>sui servizi di certificazione nel campo della <br>firma elettronica e di altre applicazioni di certificati digitali
+Ordinanza <br>sui servizi di certificazione nel campo della <br>firma elettronica e di altre applicazioni di certificati digitali
 
 (Ordinanza sulla firma elettronica, OFiEle)
 
-del 23 novembre 2016 (Stato 2 aprile 2020)
+del 23 novembre 2016 (Stato 2 ottobre 2020)
 
 Il Consiglio federale svizzero,
 
@@ -89,27 +89,7 @@ I prestatori di servizi di certificazione riconosciuti possono accettare una dom
 - a. a un’unità IDI che non è una persona fisica, a condizione che un registro pubblico attesti il potere di rappresentanza del richiedente;
 - b. a una persona fisica senza qualità specifiche né potere di rappresentanza, a condizione che questa persona sia già stata identificata dal prestatore di servizi di certificazione conformemente all’articolo 5 o ai capoversi 1 e 2 del presente articolo.
 
-###### Art. 7a[^8] Dispensa dall’obbligo di presentarsi personalmente durante la pandemia di COVID-19
-
-<sup>1</sup>
-
-L’identità di una persona che chiede un certificato regolamentato può essere stabilita tramite una comunicazione audiovisiva in tempo reale, a condizione che si iscriva in un processo che risponda ai requisiti:
-
-- a. della legislazione sul riciclaggio di denaro; o
-- b. dell’articolo 24 paragrafo 1 secondo comma lettera d del regolamento (UE) n. 910/2014[^9] e del diritto nazionale di uno Stato vincolato da tale regolamento.
-
-<sup>2</sup>
-
-I prestatori di servizi di certificazione riconosciuti possono mettere in atto loro stessi il processo ai sensi del capoverso 1 o affidare tale compito a un terzo. Il processo deve essere stato valutato da uno dei seguenti organi, competenti conformemente al diritto applicabile in virtù del capoverso 1:
-
-- a. una società di audit nel quadro di un audit relativo ai casi di cui al capoverso 1 lettera a;
-- b. un organismo di valutazione della conformità nei casi di cui al capoverso 1 lettera b.
-
-<sup>3</sup> La durata di validità dei certificati rilasciati in applicazione del capoverso 1 non può superare la durata di validità del presente articolo. Se il presente articolo è abrogato prima della data prevista, i prestatori di servizi revocano i certificati che sarebbero ancora validi dopo l’abrogazione.
-
-<sup>4</sup> Una firma elettronica qualificata fondata su un certificato rilasciato in applicazione del capoverso 1 non può essere usata per richiedere un nuovo certificato regolamentato valido oltre la durata di validità del presente articolo.
-
-<sup>5</sup> I prestatori di servizi di certificazione riconosciuti che rilasciano certificati conformemente al presente articolo ne informano immediatamente l’organismo di riconoscimento. Appena possibile gli consegnano un attestato a conferma che il processo di identificazione è stato valutato ai sensi del capoverso 2.
+###### Art. 7a[^8]
 
 ###### Art. 8 Copia e conservazione dei duplicati delle chiavi
 
@@ -163,7 +143,7 @@ Se non vi è alcun altro prestatore di servizi di certificazione riconosciuto cu
 
 ###### Art. 14 Registro di commercio
 
-<sup>1</sup> Per quanto concerne la conservazione dei documenti giustificativi da esibire per il rilascio di un certificato regolamentato a persone le cui qualità specifiche o il cui potere di rappresentanza siano iscritti nel registro di commercio, rimangono salvi gli articoli 8 capoverso 5, 9 capoverso 4 e 166 dell’ordinanza del 17 ottobre 2007[^10] sul registro di commercio.
+<sup>1</sup> Per quanto concerne la conservazione dei documenti giustificativi da esibire per il rilascio di un certificato regolamentato a persone le cui qualità specifiche o il cui potere di rappresentanza siano iscritti nel registro di commercio, rimangono salvi gli articoli 8 capoverso 5, 9 capoverso 4 e 166 dell’ordinanza del 17 ottobre 2007[^9] sul registro di commercio.
 
 <sup>2</sup> Solo l’iscrizione nel registro di commercio è determinante quale prova delle qualità specifiche e del potere di rappresentanza del titolare del certificato regolamentato.
 
@@ -193,13 +173,13 @@ Allegato
 
 I
 
-L’ordinanza del 3 dicembre 2004[^11] sulla firma elettronica è abrogata.
+L’ordinanza del 3 dicembre 2004[^10] sulla firma elettronica è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^12]
+...[^11]
 
 [^1]: RS 943.03
 [^2]: RS 220
@@ -208,8 +188,7 @@ Le ordinanze qui appresso sono modificate come segue:
 [^5]: RS 431.03
 [^6]: RS 431.03
 [^7]: RS 955.0
-[^8]: Introdotto dal n. I dell’O del 1° apr. 2020, in vigore dal 2 apr. al 1° ott. 2020 (RU 2020 1149).
-[^9]: Regolamento (UE) n. 910/2014 del Parlamento europeo e del Consiglio, del 23 luglio 2014, in materia di identificazione elettronica e servizi fiduciari per le transazioni elettroniche nel mercato interno e che abroga la direttiva 1999/93/CE, versione della GU L 257 del 28.8.2014, pag. 73.
-[^10]: RS 221.411
-[^11]: [RU 2004 5101, 2011 3457]
-[^12]: Le mod. possono essere consultate alla RU 2016 4667.
+[^8]: Introdotto dal n. I dell’O del 1° aprile 2020, in vigore dal 2 aprile al 1° ottobre 2020 (RU 2020 1149).
+[^9]: RS 221.411
+[^10]: [RU 2004 5101, 2011 3457]
+[^11]: Le mod. possono essere consultate alla RU 2016 4667.
