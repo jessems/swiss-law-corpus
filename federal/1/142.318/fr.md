@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Ordonnance du 1<sup>er</sup> avril 2020 sur les mesures prises dans le domaine de l'asile en raison du coronavirus (Ordonnance COVID-19 asile)"
 lang: "fr"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20200707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20200707-fr-pdf-a.pdf"
+version: "2020-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20201002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20201002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordonnance
 sur les mesures prises dans le domaine de l’asile en raison
 du coronavirus
 (Ordonnance COVID-19 asile)
-du 1er avril 2020 (Etat le 7 juillet 2020)
+du 1er avril 2020 (Etat le 2 octobre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,
+vu l’art. 185, al. 3, de la Constitution1,2
 arrête:
 
 Section 1
@@ -37,9 +37,12 @@ Art. 2
 Utilisation temporaire de constructions et d’installations militaires
 de la Confédération
 
-1 La réutilisation des constructions et des installations de la Confédération conformément à l’art. 24c, al. 1, de la loi du 26 juin 1998 sur l’asile (LAsi)2 est possible
+1 La réutilisation des constructions et des installations de la Confédération confor-
+
+mément à l’art. 24c, al. 1, de la loi du 26 juin 1998 sur l’asile (LAsi)3 est possible
 sans interruption. Les besoins du Département fédéral de la défense, de la protection
 de la population et des sports (DDPS) restent cependant prioritaires.
+
 2 Le délai d’annonce prévu à l’art. 24c, al. 4, LAsi est réduit à cinq jours.
 
 Art. 3
@@ -59,6 +62,8 @@ RO 2020 1125
 1
 RS 101
 2
+Depuis le 26 sept. 2020: vu l’art. 5 de la Loi COVID-19 du 25 sept. 2020 (RS 818.102).
+3
 RS 142.31
 
 1
@@ -97,9 +102,10 @@ Principe
 de la procédure d’asile est limité de sorte à respecter les instructions de l’Office
 fédéral de la santé publique (OFSP).
 2 Le requérant d’asile et le chargé d’audition du SEM se tiennent dans la même
+
 pièce. Si des raisons de santé liées au coronavirus l’exigent, il est également possible
 d’organiser l’audition, à titre exceptionnel, de telle manière que le requérant d’asile
-et le chargé d’audition se tiennent au SEM dans des pièces distinctes et que l’audition se déroule à l’aide de moyens techniques appropriés.3
+et le chargé d’audition se tiennent au SEM dans des pièces distinctes et que l’audition se déroule à l’aide de moyens techniques appropriés.4
 3 Les autres personnes qui participent à l’audition peuvent se tenir dans une autre
 
 pièce du SEM et interagir avec le requérant d’asile et le chargé d’audition du SEM à
@@ -108,7 +114,7 @@ Art. 5
 
 Participation d’autres personnes
 
-Les personnes visées à l’art. 29, al. 2, LAsi4 peuvent se tenir dans une même pièce
+Les personnes visées à l’art. 29, al. 2, LAsi5 peuvent se tenir dans une même pièce
 pour y participer à une audition, pour autant que leur présence soit compatible avec
 les instructions de l’OFSP. L’art. 4, al. 3, est applicable.
 Art. 6
@@ -122,8 +128,8 @@ la Confédération ou à l’aéroport ou le représentant juridique dans la pro
 étendue ne peuvent pas participer à une audition en raison des circonstances liées au
 coronavirus, le SEM mène l’audition et celle-ci produit ses effets juridiques même
 en leur absence.
-3
 4
+5
 
 2
 
@@ -131,13 +137,13 @@ Nouvelle teneur selon le ch. I de l’O du 12 juin 2020, en vigueur depuis le 7 
 (RO 2020 2575).
 RS 142.31
 
-Ordonnance COVID-19 asile
+O COVID-19 asile
 
 142.318
 
 2 La même règle s’applique à la participation des représentants des œuvres d’en-
 
-traide prévus à l’art. 30 LAsi dans sa version du 26 juin 19985 et de tout mandataire
+traide prévus à l’art. 30 LAsi dans sa version du 26 juin 19986 et de tout mandataire
 désigné par le requérant d’asile lui-même.
 
 Section 4
@@ -151,13 +157,13 @@ Notification et communication dans les centres de la Confédération
 
 Si les circonstances liées au coronavirus empêchent de notifier une décision ou de
 remettre une communication au prestataire chargé de fournir la représentation juridique en faveur d’un requérant d’asile pour lequel un représentant juridique a été
-désigné conformément à l’art. 12a, al. 2, LAsi6, la décision est notifiée ou la communication est remise au requérant d’asile. Le SEM fait part de la notification ou de
+désigné conformément à l’art. 12a, al. 2, LAsi7, la décision est notifiée ou la communication est remise au requérant d’asile. Le SEM fait part de la notification ou de
 la communication le jour même au représentant juridique désigné.
 Art. 8
 
 Délais concernant la procédure de première instance
 
-Les délais prévus à l’art. 37 LAsi7 concernant la procédure en première instance
+Les délais prévus à l’art. 37 LAsi8 concernant la procédure en première instance
 peuvent si nécessaire être dépassés, dans une mesure raisonnable, en raison des
 circonstances liées au coronavirus.
 
@@ -172,20 +178,22 @@ Délais de départ
 1 Le délai de départ est de 7 à 30 jours pour les décisions rendues lors d’une procé-
 
 dure accélérée.
+
 2 La force exécutoire du renvoi et la durée du délai de départ des personnes à ren-
 
-voyer en vertu des accords d’association à Dublin8 sont définies à l’art. 45, al. 3,
-LAsi9. Le délai de départ peut être porté à 30 jours au plus. Les dispositions des
+voyer en vertu des accords d’association à Dublin9 sont définies à l’art. 45, al. 3,
+LAsi10. Le délai de départ peut être porté à 30 jours au plus. Les dispositions des
 accords d’association à Dublin sont réservées.
+
 3 Outre les circonstances particulières mentionnées à l’art. 45, al. 2bis, LAsi, un délai
 de départ plus long est fixé, ou le délai de départ est prolongé, si la situation extraordinaire liée au coronavirus l’exige. La prolongation de délai est également de rigueur
 dans les cas visés à l’al. 2.
 
-5
 6
 7
 8
 9
+10
 
 RO 1999 2262
 RS 142.31
@@ -206,7 +214,7 @@ Délais de recours dans la procédure accélérée
 Art. 10
 Dans la procédure accélérée, le délai de recours, qui commence à courir dès la
 notification de la décision, est de 30 jours pour les décisions prises en vertu de
-l’art. 31a, al. 4, LAsi10, et de 10 jours pour les décisions incidentes.
+l’art. 31a, al. 4, LAsi11, et de 10 jours pour les décisions incidentes.
 
 Section 7
 
@@ -216,6 +224,7 @@ Art. 11
 1 Les art. 4 à 6 ne s’appliquent pas aux procédures pour lesquelles une date d’au-
 
 dition avait déjà été fixée avant l’entrée en vigueur de la présente ordonnance.
+
 2 Les projets temporaires mis en œuvre sans demande d’autorisation conformément
 
 à l’art. 3 sont soumis à la procédure d’approbation des plans lorsque la validité de la
@@ -237,13 +246,20 @@ l’al. 2.
 5 La
 
 durée de validité prévue aux al. 3 et 4 est prolongée jusqu’au 1er octobre
-2020.11
+2020.12
 
-10
+6 La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin
+
+2021.13
+
 11
+12
+13
 
 4
 
 RS 142.31
 Introduit par le ch. I de l’O du 12 juin 2020, en vigueur depuis le 7 juil. 2020
 (RO 2020 2575).
+Introduit par le ch. I de l’O du 26 août 2020, en vigueur depuis le 2 oct. 2020
+(RO 2020 3715).
