@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.13"
 title: "Verordnung über die elektronische Übermittlung im Verwaltungsverfahren"
 lang: "de"
-version: "2019-06-15"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.13/versions/1985/show_as_json"
+version: "2020-10-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.13/versions/2615/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21599"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die elektronische Übermittlung im Verwaltungsverfahren
 
-Vom 1. September 2015 (Stand 15. Juni 2019)
+Vom 1. September 2015 (Stand 3. Oktober 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -39,39 +39,41 @@ beschliesst:
 
 # 2. Benutzerkonto
 
-###### § 3 Merkblatt
+###### § 3 Arten der Antragstellung \*
 
-<sup>1</sup> Die kantonale Steuerverwaltung informiert die im Kanton Zug steuerpflichtigen Personen mit einem postalisch versandten Merkblatt über die Möglichkeiten zur Eröffnung eines Benutzerkontos.
+<sup>1</sup> Ein Benutzerkonto kann entweder elektronisch, schriftlich oder vor Ort beantragt werden. \*
 
-<sup>2</sup> Das Merkblatt kann auch von anderen kantonalen oder gemeindlichen Behörden an Interessierte abgegeben werden und wird auch auf der Website des Kantons Zug zur Verfügung gestellt.
+<sup>2</sup> … \*
 
-###### § 4 Schriftliche Antragstellung \*
+###### § 4 Elektronische Antragstellung \*
 
-<sup>1</sup> Im Kanton Zug steuerpflichtige Personen können ein Benutzerkonto über die Anmeldeseite der Identifikationslösung beantragen. Dazu sind in der Erfassungsmaske folgende Angaben einzutragen:
+<sup>1</sup> Natürliche Personen, die im Besitz einer elektronischen Identität sind, können ein Benutzerkonto online beantragen. Während dem Aktivierungsvorgang ist ein persönliches Passwort zu setzen. Die Kundennummer wird automatisch angezeigt. \*
 
-- a) eine eindeutige Identifikationsnummer gemäss Vorgaben des Amtes für Informatik und Organisation (z.B. Unternehmens-Identifikationsnummer, Sozialversicherungsnummer oder Personen-Nummer gemäss Steuererklärung),
-- b) bei natürlichen Personen das Geburtsdatum und
-- c) bei juristischen Personen eine bevollmächtigte Nutzerin bzw. ein bevollmächtigter Nutzer.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>2</sup> Anschliessend ist das Antragsformular mit dem integrierten Scancode auszudrucken, zu unterzeichnen und an die aufgedruckte Adresse zu retournieren.
+<sup>2</sup> … \*
 
-<sup>3</sup> Bei juristischen Personen sind dem Antragsformular Ausweiskopien der Vollmachtgeber und der bevollmächtigten Nutzerin bzw. des bevollmächtigten Nutzers beizulegen.
+<sup>3</sup> … \*
 
-###### § 5 Elektronische Antragstellung \*
+###### § 5 Schriftliche Antragstellung \*
 
-<sup>1</sup> Natürliche Personen können den Antrag auch mittels einer elektronischen Identität online einreichen. \*
+<sup>1</sup> Im Kanton Zug steuerpflichtige natürliche und juristische Personen können ein Benutzerkonto über die Anmeldeseite der Identifikationslösung beantragen. \*
 
-<sup>2</sup> Natürlichen Personen, welche im Kanton Zug nicht steuerpflichtig sind, steht nur diese Art der Antragstellung zur Verfügung.
+<sup>2</sup> Das ausgefüllte Antragsformular ist an die aufgedruckte Adresse zu retournieren. Bei juristischen Personen sind dem Antragsformular Ausweiskopien der Vollmachtgeber und der bevollmächtigten Nutzerin bzw. des bevollmächtigten Nutzers beizulegen. Das eingereichte Antragsformular wird samt Beilagen eingescannt und in Papierform abgelegt. \*
 
-###### § 6 Aktivierung des Benutzerkontos
+<sup>3</sup> Anschliessend werden den Antragstellenden, bei juristischen Personen der bevollmächtigten Nutzerin bzw. dem bevollmächtigten Nutzer, die Kundennummer sowie das Initialpasswort per Post zugestellt. Die Aktivierung des Benutzerkontos hat innert Monatsfrist seit Versand der Kundennummer und des Initialpassworts zu erfolgen. Dabei ist das Initialpasswort durch ein persönliches Passwort zu ersetzen. \*
 
-<sup>1</sup> Nach Scanning und Ablage des Antrags in Papierform werden den Nutzerinnen und Nutzern ihre Kundennummer sowie ein Initialpasswort zugestellt. Die Aktivierung des Benutzerkontos hat innert Monatsfrist seit Versand der Kundennummer und des Initialpassworts zu erfolgen.
+###### § 6 Vor-Ort-Antragstellung \*
 
-<sup>2</sup> Im Falle der Antragstellung mittels elektronischer Identität wird die Kundennummer im Menu persönliche Einstellungen angezeigt. \*
+<sup>1</sup> Natürliche Personen können ein Benutzerkonto am Schalter einer kantonalen oder gemeindlichen Behörde beantragen, sofern diese die entsprechende Dienstleistung anbietet. Die freigeschalteten Behörden sind auf der Anmeldeseite der Identifikationslösung aufgelistet. \*
 
-<sup>3</sup> Während dem Aktivierungsvorgang geben die Nutzerinnen und Nutzer ihre E-Mail-Adresse und ihre Mobiltelefonnummer ein, beantworten Sicherheitsfragen und setzen ein persönliches Passwort. \*
+<sup>2</sup> Das für die Vor-Ort-Antragstellung erforderliche Online-Formular kann über die Anmeldeseite der Identifikationslösung heruntergeladen oder direkt am Schalter bezogen werden. Nach erfolgter Identitätsprüfung wird das von der antragstellenden Person unterzeichnete Formular zusammen mit einer Ausweiskopie eingescannt und im Benutzerkonto hinterlegt. \*
 
-<sup>4</sup> Nach erfolgter Überprüfung der Eingaben wird das Benutzerkonto automatisch aktiviert. Bei juristischen Personen kann die bevollmächtigte Nutzerin bzw. der bevollmächtigte Nutzer anschliessend weitere Nutzende im Benutzerkonto eröffnen, mutieren und löschen.
+<sup>3</sup> Die Kundennummer wird der antragstellenden Person per E-Mail und das Initialpasswort per SMS zugestellt. Die Aktivierung des Benutzerkontos hat innert Monatsfrist seit Versand zu erfolgen. Während des Aktivierungsvorgangs ist das Initialpasswort durch ein persönliches Passwort zu ersetzen. \*
+
+<sup>4</sup> … \*
 
 ###### § 7 Sicherheitsvorkehrungen
 
@@ -156,7 +158,7 @@ beschliesst:
 
 ###### § 13 Modalitäten der Eingabe
 
-<sup>1</sup> Eingaben, für die die schriftliche Form gesetzlich vorgeschrieben ist, sind unter Verwendung eines einmaligen Transaktionscodes oder einer qualifizierten elektronischen Signatur einzureichen. Der Transaktionscode wird der einreichenden Person per SMS oder einem anderen vom Amt für Informatik und Organisation authorisierten Verfahren zugestellt.
+<sup>1</sup> Eingaben, für die die schriftliche Form gesetzlich vorgeschrieben ist, sind unter Verwendung eines einmaligen Transaktionscodes oder einer qualifizierten elektronischen Signatur einzureichen. Der Transaktionscode wird der einreichenden Person per SMS oder einem anderen vom Amt für Informatik und Organisation autorisierten Verfahren zugestellt.
 
 <sup>2</sup> Die in die Identifikationslösung integrierte anerkannte Zustellplattform ist für Rechtsmittelverfahren vorbehalten. Das Amt für Informatik und Organisation bezeichnet die verwendbaren Zustellplattformen.
 
@@ -186,7 +188,7 @@ beschliesst:
 
 <sup>2</sup> Die Eröffnung erfolgt über die elektronische Identifikationslösung des Kantons Zug oder eine anerkannte Zustellplattform.
 
-<sup>3</sup> Die Eröffnung kann auch mittels einer anderen durch das Amt für Informatik und Organisation authorisierten Übermittlungsart erfolgen, wenn diese in geeigneter Weise erlaubt:
+<sup>3</sup> Die Eröffnung kann auch mittels einer anderen durch das Amt für Informatik und Organisation autorisierten Übermittlungsart erfolgen, wenn diese in geeigneter Weise erlaubt:
 
 - a) die Adressatin oder den Adressaten eindeutig zu identifizieren;
 - b) den Zeitpunkt der Zustellung eindeutig festzustellen;
@@ -225,6 +227,25 @@ GS 2015/041
 | 11.06.2019 | 15.06.2019 | § 9 Abs. 3 | aufgehoben | GS 2019/035 |
 | 11.06.2019 | 15.06.2019 | § 10 Abs. 2, m) | geändert | GS 2019/035 |
 | 11.06.2019 | 15.06.2019 | § 11 Abs. 2 | geändert | GS 2019/035 |
+| 29.09.2020 | 03.10.2020 | § 3 | Titel geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 3 Abs. 1 | geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 3 Abs. 2 | aufgehoben | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 4 | Titel geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 4 Abs. 1 | geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 4 Abs. 1, a) | aufgehoben | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 4 Abs. 1, b) | aufgehoben | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 4 Abs. 1, c) | aufgehoben | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 4 Abs. 2 | aufgehoben | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 4 Abs. 3 | aufgehoben | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 5 | Titel geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 5 Abs. 1 | geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 5 Abs. 2 | geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 5 Abs. 3 | eingefügt | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 6 | Titel geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 6 Abs. 1 | geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 6 Abs. 2 | geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 6 Abs. 3 | geändert | GS 2020/055 |
+| 29.09.2020 | 03.10.2020 | § 6 Abs. 4 | aufgehoben | GS 2020/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -232,11 +253,30 @@ GS 2015/041
 |---|---|---|---|---|
 | Erlass | 01.09.2015 | 01.01.2016 | Erstfassung | GS 2015/041 |
 | § 2 Abs. 1, c) | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 3 | 29.09.2020 | 03.10.2020 | Titel geändert | GS 2020/055 |
+| § 3 Abs. 1 | 29.09.2020 | 03.10.2020 | geändert | GS 2020/055 |
+| § 3 Abs. 2 | 29.09.2020 | 03.10.2020 | aufgehoben | GS 2020/055 |
 | § 4 | 11.06.2019 | 15.06.2019 | Titel geändert | GS 2019/035 |
+| § 4 | 29.09.2020 | 03.10.2020 | Titel geändert | GS 2020/055 |
+| § 4 Abs. 1 | 29.09.2020 | 03.10.2020 | geändert | GS 2020/055 |
+| § 4 Abs. 1, a) | 29.09.2020 | 03.10.2020 | aufgehoben | GS 2020/055 |
+| § 4 Abs. 1, b) | 29.09.2020 | 03.10.2020 | aufgehoben | GS 2020/055 |
+| § 4 Abs. 1, c) | 29.09.2020 | 03.10.2020 | aufgehoben | GS 2020/055 |
+| § 4 Abs. 2 | 29.09.2020 | 03.10.2020 | aufgehoben | GS 2020/055 |
+| § 4 Abs. 3 | 29.09.2020 | 03.10.2020 | aufgehoben | GS 2020/055 |
 | § 5 | 11.06.2019 | 15.06.2019 | Titel geändert | GS 2019/035 |
+| § 5 | 29.09.2020 | 03.10.2020 | Titel geändert | GS 2020/055 |
 | § 5 Abs. 1 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 5 Abs. 1 | 29.09.2020 | 03.10.2020 | geändert | GS 2020/055 |
+| § 5 Abs. 2 | 29.09.2020 | 03.10.2020 | geändert | GS 2020/055 |
+| § 5 Abs. 3 | 29.09.2020 | 03.10.2020 | eingefügt | GS 2020/055 |
+| § 6 | 29.09.2020 | 03.10.2020 | Titel geändert | GS 2020/055 |
+| § 6 Abs. 1 | 29.09.2020 | 03.10.2020 | geändert | GS 2020/055 |
 | § 6 Abs. 2 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 6 Abs. 2 | 29.09.2020 | 03.10.2020 | geändert | GS 2020/055 |
 | § 6 Abs. 3 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
+| § 6 Abs. 3 | 29.09.2020 | 03.10.2020 | geändert | GS 2020/055 |
+| § 6 Abs. 4 | 29.09.2020 | 03.10.2020 | aufgehoben | GS 2020/055 |
 | § 7 Abs. 1, c) | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
 | § 7 Abs. 1, d) | 11.06.2019 | 15.06.2019 | eingefügt | GS 2019/035 |
 | § 9 Abs. 1 | 11.06.2019 | 15.06.2019 | geändert | GS 2019/035 |
