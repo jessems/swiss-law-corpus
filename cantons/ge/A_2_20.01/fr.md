@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2020-01-18"
-source: "https://www.lexfind.ch/tolv/190201/fr"
+version: "2020-10-06"
+source: "https://www.lexfind.ch/tolv/191389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -202,6 +202,10 @@ Art. 18 Dates des séances et convocation
 1 Les dates des séances sont en règle générale fixées avant la fin de l’année pour l’ensemble de l’année suivante.
 2 Sauf circonstances exceptionnelles, la convocation est envoyée au plus tard 10 jours avant la date qui a été fixée.
 3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des pièces nécessaires.
+Art. 18A(52) Recours à la vidéoconférence
+1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y consentent ou que de justes motifs le commandent, notamment en cas
+d’urgence ou d’épidémie.
+2 Le président apprécie l’existence de justes motifs.
 Art. 19 Suppléance
 1 En cas d’absence prévue d’un titulaire, lorsque la loi ou le règlement prévoit la désignation de membres suppléants, la présidence détermine quel membre suppléant doit être
 convoqué.
@@ -217,6 +221,11 @@ Art. 22 Délibérations et votes
 1 La présidence détermine l’ordre des interventions. Une fois l’examen d’un point terminé, elle fait la synthèse des débats.
 2 Sauf dispositions légales ou réglementaires contraires, la commission formule ses avis à la majorité des membres présents, en principe, à main levée. La présidence participe aux
 votes. Si nécessaire, la présidence peut décider de procéder à un vote à bulletin secret. Elle tranche en cas d’égalité.
+Art. 22A(52) Décisions par voie de circulation
+Exceptionnellement, les décisions peuvent être prises par voie de circulation, par lettre, courrier électronique ou autre moyen analogue, aux conditions cumulatives suivantes :
+a) les propositions de décisions ont été communiquées à tous les membres de la commission, ainsi qu’aux personnes y participant avec une voix consultative;
+b) à défaut de règles spécifiques, un tiers des membres de la commission ayant le droit de vote sur cet objet ne requiert pas une discussion dans le cadre d’une séance;
+c) un délai raisonnable est imparti aux membres de la commission pour se déterminer.
 Art. 23 Procès-verbaux
 1 Chaque séance fait l’objet d’un procès-verbal qui doit être approuvé lors de la séance suivante au plus tard.
 2 Le procès-verbal mentionne le lieu, la date et la durée de la séance, les membres présents et excusés et une synthèse des points abordés à l’ordre du jour ainsi que des décisions
@@ -253,6 +262,7 @@ est rattachée.(45)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
+
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
@@ -262,7 +272,6 @@ La correction d’examens écrits respectivement la participation comme juré à
 Art. 27 Calcul de la durée
 1 Les heures de séance et, cas échéant, les tâches extraordinaires, sont arrêtées à l’heure près suivant la règle d’arrondi à l’unité supérieure ou inférieure selon que l’heure
 commencée dépasse ou non 30 minutes.
-
 2 La première heure de séance entamée compte pour une heure entière.
 Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
@@ -526,9 +535,12 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 28.08.2019
 
 51. n. : 4/rr
+52. n. : 18A, 22A
 
 15.01.2020
+30.09.2020
 
 18.01.2020
+06.10.2020
 
 Modifications :
