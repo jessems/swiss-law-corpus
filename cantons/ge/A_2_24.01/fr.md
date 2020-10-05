@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2019-12-04"
-source: "https://www.lexfind.ch/tolv/190203/fr"
+version: "2020-10-06"
+source: "https://www.lexfind.ch/tolv/191390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -46,6 +46,16 @@ Art. 4 Composition des conseils (art. 15, al. 2, de la loi)
 3 Le Conseil d’Etat constate par arrêté la perte de la qualité de membre d’un conseil avec effet au jour de la disparition de l’une des conditions de nomination ou au jour de la
 survenance du cas d’incompatibilité. Cet arrêté est publié dans la Feuille d’avis officielle de la République et canton de Genève.
 4 L’arrêté de révocation définitif d’un membre d’un conseil est également publié dans la Feuille d’avis officielle de la République et canton de Genève.
+Art. 4A (6) Recours à la vidéoconférence
+1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres du conseil y consentent ou que de justes motifs le commandent, notamment en cas d’urgence
+ou d’épidémie.
+2 Le président apprécie l’existence de justes motifs.
+Art. 4B (6) Décisions par voie de circulation
+1 Les décisions du conseil peuvent être prises par voie de circulation, par lettre, courrier électronique ou autre moyen analogue, aux conditions cumulatives suivantes :
+a) les propositions de décisions ont été communiquées à tous les membres du conseil, ainsi qu’aux personnes y participant avec une voix consultative;
+b) un tiers des membres du conseil ayant le droit de vote sur cet objet ne requiert pas une discussion dans le cadre d’une séance;
+c) un délai raisonnable est imparti aux membres du conseil pour se déterminer.
+2 Les dispositions spécifiques des entités sont réservées.
 
 Chapitre II(1) Rémunération
 Art. 5 (1) Etablissements de droit public principaux (art. 3, al. 1, lettres a à f, et 22, al. 1, de la loi)
@@ -97,10 +107,13 @@ d) membre
 5 000 francs
 
 2 Les jetons de présence des membres du conseil des institutions visées à l’alinéa 1 sont les suivants :
+
 a) président
-b) vice-président
 
 aucun
+
+b) vice-président
+
 500 francs par séance
 
 c) président de commission 500 francs par séance
@@ -111,7 +124,6 @@ d) membre
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
 Art. 7 (1) Caisse publique de prêts sur gages (art. 3, al. 1, lettre h, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la caisse publique de prêts sur gages est fixée comme suit :
-
 a) président
 
 4 000 francs
@@ -211,6 +223,7 @@ a) président
 85 francs par heure
 
 b) vice-président 65 francs par heure
+
 c) membre
 
 65 francs par heure
@@ -219,11 +232,15 @@ c) membre
 Art. 11(1) Fondation Eclosion (art. 3, al. 1, lettre s, et 22, al. 1, de la loi)
 1 La rémunération annuelle des membres du conseil de la Fondation Eclosion est fixée comme suit :
 a) président
-b) vice-président
-c) président de commission
 
 15 000 francs
+
+b) vice-président
+
 10 000 francs(4)
+
+c) président de commission
+
 15 000 francs
 
 d) membre
@@ -292,11 +309,9 @@ d) membre
 
 2 Les jetons de présence des membres du conseil d’administration des Rentes genevoises sont les suivants :
 a) président
-
-aucun
-
 b) vice-président
 
+aucun
 500 francs par séance
 
 c) président de commission 500 francs par séance
@@ -315,6 +330,7 @@ b) membre aucune
 a) président 85 francs par heure
 b) membre 65 francs par heure
 3 Il n’y a pas d’indemnités forfaitaires pour frais.
+
 Art. 20(1) Autorité cantonale de surveillance des fondations et des institutions de prévoyance (art. 22, al. 1, de la loi ainsi qu’art. 3A de la loi sur la surveillance des
 fondations de droit civil et des institutions de prévoyance, du 14 octobre 2011)
 1 La rémunération annuelle des membres du conseil d’administration de l’autorité cantonale de surveillance des fondations et des institutions de prévoyance est fixée comme suit :
@@ -328,7 +344,6 @@ c) membre
 2 000 francs
 
 2 Les jetons de présence des membres du conseil d’administration de l’autorité cantonale de surveillance des fondations et des institutions de prévoyance sont les suivants :
-
 a) président
 
 500 francs par séance
@@ -400,6 +415,7 @@ a) selon le système majoritaire lorsqu’il n’y a qu’un siège à repourvoi
 b) selon le système proportionnel dès qu’il y a 2 sièges ou plus à repourvoir, de manière similaire au système proportionnel prévu par la loi sur l’exercice des droits politiques, du
 15 octobre 1982, à l’exception des dispositions concernant le quorum.
 Art. 30(1) Droit de vote et éligibilité (art. 39 et 47, al. 3, de la loi)
+
 1 Ont le droit de vote les employés au bénéfice d’un contrat de durée indéterminée ayant terminé leur période probatoire au 31 décembre de l’année précédant l’élection.
 2 Sont éligibles les employés au bénéfice d’un contrat de dure indéterminée ayant terminé leur période probatoire au 31 décembre de l’année précédant l’élection et avec un taux
 d’activité supérieur ou égal à 50%.
@@ -409,7 +425,6 @@ Art. 31(1) Organisation du scrutin (art. 39 et 47, al. 3 de la loi)
 date du dépouillement.
 3 Les candidats ne peuvent se présenter que s’ils sont appuyés par 10 signatures de membres du personnel ayant le droit de vote.
 4 Les listes de candidatures sont déposées auprès des institutions, sous réserve de l’alinéa 6.
-
 5 Les élections ont lieu par correspondance ou par voie électronique via le système genevois CHVote.
 6 Les institutions peuvent faire appel au service des votations et élections notamment pour le dépouillement ou le vote électronique. L’article 33 du règlement d’application de la loi sur
 l’exercice des droits politiques, du 12 décembre 1994, est applicable.
@@ -454,12 +469,14 @@ R sur l’organisation des institutions de droit public
 30.01.2019
 12.06.2019
 27.11.2019
+30.09.2020
 
 29.08.2018
 01.01.2019
 06.02.2019
 19.06.2019
 04.12.2019
+06.10.2020
 
 Modifications :
 1. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 34/c, 36
@@ -467,3 +484,4 @@ Modifications :
 3. a. : 15, 16, 17, 18, 24/6
 4. n.t. : 11/1b
 5. n.t. : 6 (note), 6/1 phr. 1
+6. n. : 4A, 4B
