@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20200825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20200825-fr-pdf-a.pdf"
+version: "2020-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20201006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20201006-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 25 août 2020)
+du 30 mars 2011 (Etat le 6 octobre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -558,8 +558,7 @@ Economie extérieure et Coopération économique > Contrôles à l’exportation
 > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 Cette annexe n’est pas publiée au RO (RO 2013 255 957 2073, 2014 541, 2015 985 2971,
-2016 477, 2017 2805, 2018 3023, 2019 2629, 2020 3551). Elle peut être commandée au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
+2016 477, 2017 2805, 2018 3023, 2019 2629, 2020 3551 3969). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
 
 9
@@ -607,5 +606,6 @@ Economie extérieure et Coopération économique > Contrôles à l’exportation
 > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 Cette annexe n’est pas publiée au RO (RO 2013 255 2073, 2015 985 2971, 2016 477,
-2017 2805, 2018 3023, 2019 2629, 2020 3551). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Sanctions / Embargos.
+2017 2805, 2018 3023, 2019 2629, 2020 3551 3969). Elle peut être commandée au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos.
