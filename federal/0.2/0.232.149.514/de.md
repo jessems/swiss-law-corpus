@@ -4,405 +4,210 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Vertrag vom 22. Dezember 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Schutz der Erfindungspatente (Patentschutzvertrag) (mit Anlagen)"
 lang: "de"
-version: "2020-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20200407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20200407-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20201006/de/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20201006-de-xml-1.xml"
+format: "akn"
 ---
+
+0.232.149.514
+
+AS **1980** 284; BBl **1979** II 257
 
 Originaltext
 
-0.232.149.514
+Vertrag zwischen der Schweizerischen <br>Eidgenossenschaft und dem Fürstentum Liechtenstein <br>über den Schutz der Erfindungspatente
 
-Vertrag zwischen der Schweizerischen
-Eidgenossenschaft und dem Fürstentum Liechtenstein
-über den Schutz der Erfindungspatente
 (Patentschutzvertrag)
-Abgeschlossen am 22. Dezember 1978
-Von der Bundesversammlung genehmigt am 4. Dezember 19791
-Ratifikationsurkunden ausgetauscht am 24. Januar 1980
-In Kraft getreten am 1. April 1980
 
-(Stand am 7. April 2020)
+Abgeschlossen am 22. Dezember 1978<br>Von der Bundesversammlung genehmigt am 4. Dezember 1979[^1]<br>Ratifikationsurkunden ausgetauscht am 24. Januar 1980<br>In Kraft getreten am 1. April 1980
 
-Der Schweizerische Bundesrat
-und
-Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
-vom Wunsche geleitet, einen einheitlichen Schutz für Erfindungspatente in ihren
-beiden Ländern zu gewährleisten,
-in Anbetracht der internationalen Zusammenarbeit auf dem Gebiete des Schutzes
-von Erfindungspatenten,
-Im Bestreben, die auf Grund des Vertrages vom 29. März 19232 über den Anschluss
-des Fürstentums Liechtenstein an das schweizerische Zollgebiet zwischen ihren beiden Ländern auf dem Gebiete des gewerblichen Eigentums bestehenden Beziehungen zum Schutz der Erfindungspatente im gegenseitigen Interesse zu verstärken,
+(Stand am 6. Oktober 2020)
+
+Der Schweizerische Bundesrat<br>und<br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
+
+vom Wunsche geleitet, einen einheitlichen Schutz für Erfindungspatente in ihren beiden Ländern zu gewährleisten,
+
+in Anbetracht der internationalen Zusammenarbeit auf dem Gebiete des Schutzes von Erfindungspatenten,
+
+Im Bestreben, die auf Grund des Vertrages vom 29. März 1923[^2] über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet zwischen ihren beiden Ländern auf dem Gebiete des gewerblichen Eigentums bestehenden Beziehungen zum Schutz der Erfindungspatente im gegenseitigen Interesse zu verstärken,
+
 sind übereingekommen,
-zu diesem Zweck einen Vertrag zu schliessen, der ein besonderes Übereinkommen
-im Sinne des Artikels 142 des Übereinkommens vom 5. Oktober 19733 über die
-Erteilung europäischer Patente (Europäisches Patentübereinkommen) und ein regionaler Patentvertrag im Sinne des Artikels 45 des Vertrages vom 19. Juni 19704 über
-die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Zusammenarbeitsvertrag) ist, und haben zu ihren Bevollmächtigten ernannt:
+
+zu diesem Zweck einen Vertrag zu schliessen, der ein besonderes Übereinkommen im Sinne des Artikels 142 des Übereinkommens vom 5. Oktober 1973[^3] über die Erteilung europäischer Patente (Europäisches Patentübereinkommen) und ein regionaler Patentvertrag im Sinne des Artikels 45 des Vertrages vom 19. Juni 1970[^4] über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (Zusammenarbeitsvertrag) ist, und haben zu ihren Bevollmächtigten ernannt:
+
 (Es folgen die Namen der Bevollmächtigten)
-die, nachdem sie ihre Vollmachten in guter und gehöriger Form befunden haben,
-über folgende Bestimmungen übereingekommen sind:
 
-AS 1980 284; BBl 1979 II 257
-1
-AS 1980 283
-2
-SR 0.631.112.514
-3
-SR 0.232.142.2
-4
-SR 0.232.141.1
+die, nachdem sie ihre Vollmachten in guter und gehöriger Form befunden haben,<br>über folgende Bestimmungen übereingekommen sind:
 
-1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-0.232.149.514
+###### Art. 1 Einheitliches Schutzgebiet
 
-Gewerblicher Rechtsschutz
+Die Schweiz und das Fürstentum Liechtenstein bilden ein einheitliches Schutzgebiet für Erfindungspatente.
 
-1. Kapitel:
-Allgemeine Bestimmungen
-Art. 1
+###### Art. 2 Europäische Patente
 
-Einheitliches Schutzgebiet
+Ein europäisches Patent kann für die Schweiz und das Fürstentum Liechtenstein nur durch gemeinsame Benennung nach Artikel 149 des Europäischen Patentübereinkommens erlangt werden. Die Benennung des einen gilt als Benennung beider Vertragsstaaten.
 
-Die Schweiz und das Fürstentum Liechtenstein bilden ein einheitliches Schutzgebiet
-für Erfindungspatente.
-Art. 2
+###### Art. 3 Internationale Patentanmeldungen
 
-Europäische Patente
+<sup>1</sup> In einer internationalen Anmeldung können die Schweiz und das Fürstentum Liechtenstein nur gemeinsam nach Artikel 4 des Zusammenarbeitsvertrages bestimmt werden. Die Bestimmung des einen gilt als Bestimmung beider Vertragsstaaten.
 
-Ein europäisches Patent kann für die Schweiz und das Fürstentum Liechtenstein nur
-durch gemeinsame Benennung nach Artikel 149 des Europäischen Patentübereinkommens erlangt werden. Die Benennung des einen gilt als Benennung beider Vertragsstaaten.
-Art. 3
+<sup>2</sup> Dasselbe gilt entsprechend für die Auswahl der Schweiz und des Fürstentums Liechtenstein nach Artikel 31 des Zusammenarbeitsvertrages, vorausgesetzt, dass das Kapitel II des genannten Vertrages für die beiden Vertragsstaaten anwendbar ist.
 
-Internationale Patentanmeldungen
+###### Art. 4 Rechtswirkungen der Erfindungspatente
 
-1 In
+<sup>1</sup> Die für das einheitliche Schutzgebiet wirksamen Erfindungspatente sind einheitlich. Sie haben in beiden Vertragsstaaten die gleiche Wirkung und können nur für das Schutzgebiet insgesamt erteilt, übertragen oder für nichtig erklärt werden oder erlöschen.
 
-einer internationalen Anmeldung können die Schweiz und das Fürstentum
-Liechtenstein nur gemeinsam nach Artikel 4 des Zusammenarbeitsvertrages bestimmt werden. Die Bestimmung des einen gilt als Bestimmung beider Vertragsstaaten.
+<sup>2</sup> Die Einheitlichkeit gilt auch, wenn das Patent auf Grund der Patentgesetzgebung enteignet wird; dabei steht dem Enteigneten eine unentgeltliche und ausschliessliche Lizenz für das Gebiet des Fürstentums Liechtenstein zu.
 
-2 Dasselbe gilt entsprechend für die Auswahl der Schweiz und des Fürstentums
-Liechtenstein nach Artikel 31 des Zusammenarbeitsvertrages, vorausgesetzt, dass
-das Kapitel II des genannten Vertrages für die beiden Vertragsstaaten anwendbar ist.
+###### Art. 5 Anwendbares Recht
 
-Art. 4
+<sup>1</sup> Im einheitlichen Schutzgebiet gelten
 
-Rechtswirkungen der Erfindungspatente
+- a) das jeweilige Bundesrecht betreffend Erfindungspatente (Patentgesetzgebung),
+- b) andere Bestimmungen des Bundesrechts, soweit die Handhabung der Patentgesetzgebung ihre Anwendung bedingt.
 
-1 Die für das einheitliche Schutzgebiet wirksamen Erfindungspatente sind einheit-
+<sup>2</sup> Als Inland im Sinne der Patentgesetzgebung gilt das einheitliche Schutzgebiet; vorbehalten bleibt Artikel 8 dieses Vertrages.
 
-lich. Sie haben in beiden Vertragsstaaten die gleiche Wirkung und können nur für
-das Schutzgebiet insgesamt erteilt, übertragen oder für nichtig erklärt werden oder
-erlöschen.
-2 Die Einheitlichkeit gilt auch, wenn das Patent auf Grund der Patentgesetzgebung
+<sup>3</sup> Das gemäss Absatz 1 anwendbare Recht ist in der Anlage zu diesem Vertrag angeführt. Ergänzungen und Änderungen der Anlage werden vom Schweizerischen Bundesrat der Regierung des Fürstentums Liechtenstein mitgeteilt, die ihrerseits für die Veröffentlichung sorgt. Erhebt die Regierung des Fürstentums Liechtenstein gegen die Aufnahme einer schweizerischen Rechtsvorschrift in die Anlage Einspruch, so ist Artikel 16 anzuwenden.
 
-enteignet wird; dabei steht dem Enteigneten eine unentgeltliche und ausschliessliche
-Lizenz für das Gebiet des Fürstentums Liechtenstein zu.
-Art. 5
+###### Art. 6 Verträge und Übereinkommen
 
-Anwendbares Recht
+<sup>1</sup> Das Fürstentum Liechtenstein wird während der Dauer dieses Vertrages der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums[^5], dem Europäischen Patentübereinkommen, dem Zusammenarbeitsvertrag und, soweit es die Vertragsanwendung verlangt, anderen Übereinkommen in gleicher Weise wie die Schweiz als Vertragsstaat angehören.
 
-1 Im einheitlichen Schutzgebiet gelten
+<sup>2</sup> Die Schweiz schliesst zweiseitige Verträge über Erfindungspatente, welche die Anwendung des vorliegenden Vertrages berühren, mit Drittstaaten nur mit Wirkung für das einheitliche Schutzgebiet ab. Sie setzt sich dafür ein, dass die Geltung solcher Verträge, die vor Inkrafttreten des vorliegenden Vertrages abgeschlossen worden sind, auf das Fürstentum Liechtenstein ausgedehnt wird.
 
-a)
+<sup>3</sup> Das Fürstentum Liechtenstein ermächtigt die Schweiz, es während der Vertragsdauer bei Verhandlungen mit Drittstaaten über den Abschluss oder die Änderung von zweiseitigen Verträgen über Erfindungspatente zu vertreten und diese Verträge mit Wirkung für das Fürstentum Liechtenstein abzuschliessen.
 
-das jeweilige Bundesrecht betreffend Erfindungspatente (Patentgesetzgebung),
+<sup>4</sup> Das Fürstentum Liechtenstein verzichtet während der Vertragsdauer, zweiseitige Verträge über Erfindungspatente mit Drittstaaten selbständig abzuschliessen.
 
-b)
+# 2. Kapitel: Verwaltungsaufgaben
 
-andere Bestimmungen des Bundesrechts, soweit die Handhabung der Patentgesetzgebung ihre Anwendung bedingt.
+###### Art. 7 Zuständiges Amt
 
-2 Als Inland im Sinne der Patentgesetzgebung gilt das einheitliche Schutzgebiet;
+<sup>1</sup> Der Vollzug der Verwaltungsaufgaben, die sich aus der Patentgesetzgebung ergeben, wird mit Wirkung für das einheitliche Schutzgebiet durch das Eidgenössische Institut für geistiges Eigentum[^6] besorgt.
 
-vorbehalten bleibt Artikel 8 dieses Vertrages.
+<sup>2</sup> Das Institut ist Anmeldeamt im Sinne des Artikels 2 und der Regel 19 des Zusammenarbeitsvertrages für internationale Anmeldungen von Personen, die liechtensteinische Staatsangehörige sind oder die im Fürstentum Liechtenstein ihren Sitz oder Wohnsitz haben.
 
-2
+###### Art. 8 Vertretung
 
-Schutz der Erfindungspatente. Vertrag mit Liechtenstein
+Natürliche und juristische Personen, die im Fürstentum Liechtenstein ihren Wohnsitz oder Sitz haben, können in den Verfahren vor dem Eidgenössischen Institut für geistiges Eigentum als Vertreter bestellt werden, sofern sie nach liechtensteinischem Recht zur geschäftsmässigen Vertretung in Patentsachen befugt sind.
 
-0.232.149.514
+###### Art. 9 Hinweis auf das Schutzgebiet
 
-3 Das gemäss Absatz 1 anwendbare Recht ist in der Anlage zu diesem Vertrag
+Das Eidgenössische Institut für geistiges Eigentum macht auf den nach Inkrafttreten des Vertrages herausgegebenen Veröffentlichungen die Wirkung der Erfindungspatente für das einheitliche Schutzgebiet auf geeignete Weise kenntlich.
 
-angeführt. Ergänzungen und Änderungen der Anlage werden vom Schweizerischen
-Bundesrat der Regierung des Fürstentums Liechtenstein mitgeteilt, die ihrerseits für
-die Veröffentlichung sorgt. Erhebt die Regierung des Fürstentums Liechtenstein
-gegen die Aufnahme einer schweizerischen Rechtsvorschrift in die Anlage Einspruch, so ist Artikel 16 anzuwenden.
-Art. 6
+# 3. Kapitel: Rechtsschutz
 
-Verträge und Übereinkommen
+###### Art. 10 Liechtensteinische Behörden
 
-1 Das Fürstentum Liechtenstein wird während der Dauer dieses Vertrages der Pariser
+<sup>1</sup> Das Fürstentum Liechtenstein bezeichnet die Gerichtsbehörden, die in Patentsachen
 
-Verbandsübereinkunft zum Schutz des gewerblichen Eigentums5, dem Europäischen
-Patentübereinkommen, dem Zusammenarbeitsvertrag und, soweit es die Vertragsanwendung verlangt, anderen Übereinkommen in gleicher Weise wie die Schweiz
-als Vertragsstaat angehören.
-2 Die Schweiz schliesst zweiseitige Verträge über Erfindungspatente, welche die
-Anwendung des vorliegenden Vertrages berühren, mit Drittstaaten nur mit Wirkung
-für das einheitliche Schutzgebiet ab. Sie setzt sich dafür ein, dass die Geltung solcher Verträge, die vor Inkrafttreten des vorliegenden Vertrages abgeschlossen worden sind, auf das Fürstentum Liechtenstein ausgedehnt wird.
-3 Das Fürstentum Liechtenstein ermächtigt die Schweiz, es während der Vertrags-
+- a) als einzige Instanz über Zivilklagen entscheiden,
+- b) vorsorgliche Massnahmen verfügen.
 
-dauer bei Verhandlungen mit Drittstaaten über den Abschluss oder die Änderung
-von zweiseitigen Verträgen über Erfindungspatente zu vertreten und diese Verträge
-mit Wirkung für das Fürstentum Liechtenstein abzuschliessen.
-4 Das Fürstentum Liechtenstein verzichtet während der Vertragsdauer, zweiseitige
+<sup>2</sup> Widerhandlungen gegen die Patentgesetzgebung werden in erster und zweiter Instanz durch die Gerichte des Fürstentums Liechtenstein verfolgt und beurteilt.
 
-Verträge über Erfindungspatente mit Drittstaaten selbständig abzuschliessen.
+<sup>3</sup> Die in Patentsachen für die Strafverfolgung, die zivil- und strafrechtliche Beurteilung sowie die Vollstreckung der Zivil- und Strafentscheide zuständigen liechtensteinischen Behörden haben die gleichen Rechte und Pflichten wie die entsprechenden schweizerischen Behörden.
 
-2. Kapitel:
-Verwaltungsaufgaben
-Art. 7
+###### Art. 11 Rechtsmittel
 
-Zuständiges Amt
+Die in Patentsachen gefällten Zivil- und Strafentscheide der Gerichte des Fürstentums Liechtenstein können gemäss den auf Grund dieses Vertrages anwendbaren Bestimmungen über die Rechtspflege beim Bundesgericht angefochten werden.
 
-1 Der Vollzug der Verwaltungsaufgaben, die sich aus der Patentgesetzgebung erge-
+###### Art. 12 Rechtshilfe
 
-ben, wird mit Wirkung für das einheitliche Schutzgebiet durch das Eidgenössische
-Institut für geistiges Eigentum6 besorgt.
-2 Das Institut ist Anmeldeamt im Sinne des Artikels 2 und der Regel 19 des Zusam-
+Die in Patentsachen für die Strafverfolgung, die zivil- und strafrechtliche Beurteilung sowie die Vollstreckung der Zivil- und Strafentscheide zuständigen schweizerischen und liechtensteinischen Behörden sind gegenseitig zur gleichen Rechtshilfe berechtigt und verpflichtet wie der Bund und die Kantone gegenseitig sowie die Kantone untereinander; vorbehalten bleibt die Gesetzgebung der Vertragsstaaten über die Auslieferung.
 
-menarbeitsvertrages für internationale Anmeldungen von Personen, die liechtensteinische Staatsangehörige sind oder die im Fürstentum Liechtenstein ihren Sitz oder
-Wohnsitz haben.
+###### Art. 13 Vollstreckung und Begnadigung
 
-5
-6
+<sup>1</sup> Die Zuständigkeit und das Verfahren für die Vollstreckung der gerichtlichen Entscheidungen, die im gesamten Schutzgebiet vollstreckbar sind, bestimmen sich nach dem Recht des Staates, wo die Vollstreckung beantragt wird.
 
-SR 0.232.01/.02/.03/.04
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
+<sup>2</sup> Das Recht der Begnadigung steht dem Urteilsstaat zu.
 
-3
-
-0.232.149.514
-Art. 8
-
-Gewerblicher Rechtsschutz
-
-Vertretung
-
-Natürliche und juristische Personen, die im Fürstentum Liechtenstein ihren Wohnsitz oder Sitz haben, können in den Verfahren vor dem Eidgenössischen Institut für
-geistiges Eigentum als Vertreter bestellt werden, sofern sie nach liechtensteinischem
-Recht zur geschäftsmässigen Vertretung in Patentsachen befugt sind.
-Art. 9
-
-Hinweis auf das Schutzgebiet
-
-Das Eidgenössische Institut für geistiges Eigentum macht auf den nach Inkrafttreten
-des Vertrages herausgegebenen Veröffentlichungen die Wirkung der Erfindungspatente für das einheitliche Schutzgebiet auf geeignete Weise kenntlich.
-
-3. Kapitel:
-Rechtsschutz
-Art. 10
-
-Liechtensteinische Behörden
-
-1 Das
-
-Fürstentum Liechtenstein bezeichnet die Gerichtsbehörden, die in Patentsachen
-a)
-
-als einzige Instanz über Zivilklagen entscheiden,
-
-b)
-
-vorsorgliche Massnahmen verfügen.
-
-2 Widerhandlungen
-
-gegen die Patentgesetzgebung werden in erster und zweiter
-Instanz durch die Gerichte des Fürstentums Liechtenstein verfolgt und beurteilt.
-
-3 Die in Patentsachen für die Strafverfolgung, die zivil- und strafrechtliche Beurtei-
-
-lung sowie die Vollstreckung der Zivil- und Strafentscheide zuständigen liechtensteinischen Behörden haben die gleichen Rechte und Pflichten wie die entsprechenden schweizerischen Behörden.
-Art. 11
-
-Rechtsmittel
-
-Die in Patentsachen gefällten Zivil- und Strafentscheide der Gerichte des Fürstentums Liechtenstein können gemäss den auf Grund dieses Vertrages anwendbaren
-Bestimmungen über die Rechtspflege beim Bundesgericht angefochten werden.
-Art. 12
-
-Rechtshilfe
-
-Die in Patentsachen für die Strafverfolgung, die zivil- und strafrechtliche Beurteilung sowie die Vollstreckung der Zivil- und Strafentscheide zuständigen schweizerischen und liechtensteinischen Behörden sind gegenseitig zur gleichen Rechtshilfe
-berechtigt und verpflichtet wie der Bund und die Kantone gegenseitig sowie die
-Kantone untereinander; vorbehalten bleibt die Gesetzgebung der Vertragsstaaten
-über die Auslieferung.
-
-4
-
-Schutz der Erfindungspatente. Vertrag mit Liechtenstein
-
-Art. 13
-
-0.232.149.514
-
-Vollstreckung und Begnadigung
-
-1 Die Zuständigkeit und das Verfahren für die Vollstreckung der gerichtlichen Ent-
-
-scheidungen, die im gesamten Schutzgebiet vollstreckbar sind, bestimmen sich nach
-dem Recht des Staates, wo die Vollstreckung beantragt wird.
-2 Das Recht der Begnadigung steht dem Urteilsstaat zu.
-
-Art. 14
-
-Verkehr zwischen den Behörden
+###### Art. 14 Verkehr zwischen den Behörden
 
 Die Gerichts- und Verwaltungsbehörden der Vertragsstaaten können direkt miteinander verkehren.
 
-4. Kapitel:
-Rechtsfragen und Streitigkeiten
-Art. 15
+# 4. Kapitel: Rechtsfragen und Streitigkeiten
 
-Gemischte Kommission
+###### Art. 15 Gemischte Kommission
 
-1 Zur Erleichterung der Durchführung dieses Vertrages wird aus Vertretern der Ver-
+<sup>1</sup> Zur Erleichterung der Durchführung dieses Vertrages wird aus Vertretern der Vertragsstaaten eine Gemischte Kommission gebildet.
 
-tragsstaaten eine Gemischte Kommission gebildet.
-2 Die Gemischte Kommission hat insbesondere folgende Aufgaben:
+<sup>2</sup>
 
-a)
+Die Gemischte Kommission hat insbesondere folgende Aufgaben:
 
-Informationsaustausch sowie Erörterung von Fragen des Patentwesens;
+- a) Informationsaustausch sowie Erörterung von Fragen des Patentwesens;
+- b) Behandlung von Fragen, die mit der Auslegung oder der Anwendung des Vertrages zusammenhängen.
 
-b)
+<sup>3</sup> Die Gemischte Kommission tritt auf Verlangen eines Vertragsstaates zusammen.
 
-Behandlung von Fragen, die mit der Auslegung oder der Anwendung des
-Vertrages zusammenhängen.
+###### Art. 16 Beilegung von Meinungsverschiedenheiten
 
-3 Die Gemischte Kommission tritt auf Verlangen eines Vertragsstaates zusammen.
+<sup>1</sup> Alle die Auslegung oder die Anwendung dieses Vertrages betreffenden Meinungsverschiedenheiten sind auf Verlangen eines Vertragsstaates der Gemischten Kommission zu unterbreiten, die beauftragt ist, eine Lösung des Streitfalles zu suchen.
 
-Art. 16
+<sup>2</sup> Konnte der Streit nicht geschlichtet werden, so ist jeder Vertragsstaat berechtigt, die Meinungsverschiedenheit einer Kommission zu unterbreiten, die sich aus je einem Vertreter der Vertragsstaaten zusammensetzt; diese Vertreter dürfen bei den Beratungen der Gemischten Kommission nicht mitgewirkt haben.
 
-Beilegung von Meinungsverschiedenheiten
+<sup>3</sup> Hat der eine Staat seinen Vertreter nicht bezeichnet und ist er der Einladung seitens des andern Staates, innerhalb von zwei Monaten diese Bezeichnung vorzunehmen, nicht nachgekommen, so wird der Vertreter auf Begehren dieses letzteren Staates vom Präsidenten des Europäischen Gerichtshofes für Menschenrechte ernannt.
 
-1 Alle die Auslegung oder die Anwendung dieses Vertrages betreffenden Meinungs-
+<sup>4</sup> Für den Fall, dass die beiden Vertreter nicht innerhalb dreier Monate, nachdem ihnen die Meinungsverschiedenheiten unterbreitet wurden, zu einer Regelung kommen können, haben sie im gemeinsamen Einvernehmen ein unter den Angehörigen eines dritten Staates auszuwählendes Mitglied zu bezeichnen. Mangels Einigung über die Auswahl dieses Mitgliedes innerhalb einer Frist von zwei Monaten kann jeder Vertragsstaat den Präsidenten des Europäischen Gerichtshofes für Menschenrechte ersuchen, das dritte Mitglied der Kommission zu ernennen; diese hat sodann die Aufgaben eines Schiedsgerichtes zu versehen.
 
-verschiedenheiten sind auf Verlangen eines Vertragsstaates der Gemischten Kommission zu unterbreiten, die beauftragt ist, eine Lösung des Streitfalles zu suchen.
-2 Konnte der Streit nicht geschlichtet werden, so ist jeder Vertragsstaat berechtigt,
+<sup>5</sup> Ist der Präsident des Europäischen Gerichtshofes für Menschenrechte in den in den Absätzen 3 und 4 genannten Fällen verhindert oder ist er Staatsangehöriger eines Vertragsstaates, so obliegt die Ernennung des Vertreters oder des dritten Mitgliedes dem Vizepräsidenten des Gerichtshofes oder dem dienstältesten Mitglied des Gerichtshofes, die nicht verhindert und nicht Staatsangehörige eines Vertragsstaates sind.
 
-die Meinungsverschiedenheit einer Kommission zu unterbreiten, die sich aus je
-einem Vertreter der Vertragsstaaten zusammensetzt; diese Vertreter dürfen bei den
-Beratungen der Gemischten Kommission nicht mitgewirkt haben.
-3 Hat der eine Staat seinen Vertreter nicht bezeichnet und ist er der Einladung seitens
-des andern Staates, innerhalb von zwei Monaten diese Bezeichnung vorzunehmen,
-nicht nachgekommen, so wird der Vertreter auf Begehren dieses letzteren Staates
-vom Präsidenten des Europäischen Gerichtshofes für Menschenrechte ernannt.
-4 Für den Fall, dass die beiden Vertreter nicht innerhalb dreier Monate, nachdem
+<sup>6</sup> Sofern die Vertragsstaaten es nicht anders bestimmen, setzt das Schiedsgericht sein Verfahren selbst fest. Das Schiedsgericht entscheidet mit Stimmenmehrheit seiner Mitglieder; seine Entscheidung ist endgültig und bindend.
 
-ihnen die Meinungsverschiedenheiten unterbreitet wurden, zu einer Regelung kommen können, haben sie im gemeinsamen Einvernehmen ein unter den Angehörigen
-eines dritten Staates auszuwählendes Mitglied zu bezeichnen. Mangels Einigung
-über die Auswahl dieses Mitgliedes innerhalb einer Frist von zwei Monaten kann
-jeder Vertragsstaat den Präsidenten des Europäischen Gerichtshofes für Menschen5
+<sup>7</sup> Jeder Staat übernimmt die durch die Tätigkeit des von ihm ernannten Schiedsrichters verursachten Kosten. Die Kosten des dritten Mitgliedes der Kommission werden durch die Vertragsstaaten zu gleichen Teilen getragen.
 
-0.232.149.514
+# 5. Kapitel: Übergangs- und Schlussbestimmungen
 
-Gewerblicher Rechtsschutz
+###### Art. 17 Bereits erteilte Patente
 
-rechte ersuchen, das dritte Mitglied der Kommission zu ernennen; diese hat sodann
-die Aufgaben eines Schiedsgerichtes zu versehen.
-5 Ist der Präsident des Europäischen Gerichtshofes für Menschenrechte in den in den
+Dieser Vertrag ist auch anwendbar auf die vor seinem Inkrafttreten mit Wirkung für die Schweiz erteilten Erfindungspatente.
 
-Absätzen 3 und 4 genannten Fällen verhindert oder ist er Staatsangehöriger eines
-Vertragsstaates, so obliegt die Ernennung des Vertreters oder des dritten Mitgliedes
-dem Vizepräsidenten des Gerichtshofes oder dem dienstältesten Mitglied des Gerichtshofes, die nicht verhindert und nicht Staatsangehörige eines Vertragsstaates
-sind.
-6 Sofern die Vertragsstaaten es nicht anders bestimmen, setzt das Schiedsgericht sein
+###### Art. 18 Ausführung des Vertrages
 
-Verfahren selbst fest. Das Schiedsgericht entscheidet mit Stimmenmehrheit seiner
-Mitglieder; seine Entscheidung ist endgültig und bindend.
-7 Jeder Staat übernimmt die durch die Tätigkeit des von ihm ernannten Schiedsrichters verursachten Kosten. Die Kosten des dritten Mitgliedes der Kommission werden
-durch die Vertragsstaaten zu gleichen Teilen getragen.
+<sup>1</sup> Die Regierung der Vertragsstaaten schliessen eine Ausführungsvereinbarung[^7] ab.
 
-5. Kapitel:
-Übergangs- und Schlussbestimmungen
-Art. 17
+<sup>2</sup> Soweit erforderlich erlassen die Vertragsstaaten Ausführungsbestimmungen.
 
-Bereits erteilte Patente
+###### Art. 19 Ratifikation und Inkrafttreten
 
-Dieser Vertrag ist auch anwendbar auf die vor seinem Inkrafttreten mit Wirkung für
-die Schweiz erteilten Erfindungspatente.
-Art. 18
+<sup>1</sup> Dieser Vertrag bedarf der Ratifizierung; die Ratifikationsurkunden sollen so bald als möglich in Bern ausgetauscht werden.
 
-Ausführung des Vertrages
+<sup>2</sup> Der Vertrag tritt am ersten Tag des dritten Monats nach dem Austausch der Ratifikationsurkunden in Kraft.
 
-1 Die Regierung der Vertragsstaaten schliessen eine Ausführungsvereinbarung7 ab.
-2 Soweit erforderlich erlassen die Vertragsstaaten Ausführungsbestimmungen.
+###### Art. 20 Geltungsdauer und Kündigung
 
-Art. 19
+<sup>1</sup> Dieser Vertrag wird auf unbegrenzte Zeit abgeschlossen.
 
-Ratifikation und Inkrafttreten
+<sup>2</sup> Er kann von jedem Vertragsstaat jederzeit gekündigt werden; er bleibt jedoch nach der Kündigung noch ein Jahr in Kraft.
 
-1 Dieser Vertrag bedarf der Ratifizierung; die Ratifikationsurkunden sollen so bald
+###### Art. 21 Wahrung wohlerworbener Rechte
 
-als möglich in Bern ausgetauscht werden.
-2 Der Vertrag tritt am ersten Tag des dritten Monats nach dem Austausch der Ratifi-
+<sup>1</sup> Der Ablauf dieses Vertrages berührt die Rechte nicht, die auf Grund dieses Vertrages erworben worden sind.
 
-kationsurkunden in Kraft.
-Art. 20
+<sup>2</sup> Die Regierungen der Vertragsstaaten treffen im gegenseitigen Einvernehmen die notwendigen Massnahmen, damit den Rechtsinhabern die gerichtliche Geltendmachung ihrer Rechte für die restliche Schutzdauer erhalten bleibt.
 
-Geltungsdauer und Kündigung
+*Zu Urkund dessen* haben die Bevollmächtigten diesen Vertrag mit ihren Unterschriften versehen.
 
-1 Dieser Vertrag wird auf unbegrenzte Zeit abgeschlossen.
-2 Er kann von jedem Vertragsstaat jederzeit gekündigt werden; er bleibt jedoch nach
-der Kündigung noch ein Jahr in Kraft.
-
-7
-
-6
-
-SR 0.232.149.514.1
-
-Schutz der Erfindungspatente. Vertrag mit Liechtenstein
-
-Art. 21
-
-0.232.149.514
-
-Wahrung wohlerworbener Rechte
-
-1 Der Ablauf dieses Vertrages berührt die Rechte nicht, die auf Grund dieses Vertra-
-
-ges erworben worden sind.
-2 Die Regierungen der Vertragsstaaten treffen im gegenseitigen Einvernehmen die
-
-notwendigen Massnahmen, damit den Rechtsinhabern die gerichtliche Geltendmachung ihrer Rechte für die restliche Schutzdauer erhalten bleibt.
-Zu Urkund dessen haben die Bevollmächtigten diesen Vertrag mit ihren Unterschriften versehen.
 Geschehen in Vaduz in doppelter Ausfertigung in deutscher Sprache am 22. Dezember 1978.
 
-Für die
-Schweizerische Eidgenossenschaft:
+| Für die<br>Schweizerische Eidgenossenschaft: Paul Braendli | Für das<br>Fürstentum Liechtenstein: Hans Brunhart |
+|---|---|
 
-Für das
-Fürstentum Liechtenstein:
+Anlagen
 
-Paul Braendli
+| **Anlage I** | – Liste der bundesrechtlichen Erlasse, |
+|---|---|
+| **Anlage II** | – Liste der Staatsverträge, |
+| [tab] | die im Fürstentum Liechtenstein anwendbar sind. |
 
-Hans Brunhart
-
-7
-
-0.232.149.514
-
-Gewerblicher Rechtsschutz
-
-Anlagen8
-Anlage I
-Anlage II
-
-8
-
-8
-
-– Liste der bundesrechtlichen Erlasse,
-– Liste der Staatsverträge,
-die im Fürstentum Liechtenstein anwendbar sind.
-
-Es wird mitgeteilt, dass die Anlagen I und II seit dem 27. Oktober 1998 (AS 1980 291,
-1998 2335) regelmässig und ab dem 21. Juni 2005 halbjährlich, letztmals auf den 7. April
-2020 (Stand: 31. Dezember 2019), bereinigt worden sind.
-Diese Anlagen werden in der AS nicht publiziert (AS 2020 1475). Separatdrucke der bereinigten Anlagen können bezogen werden beim Eidgenössischen Departement für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern oder auf der Internetseite
-www.gesetze.li > LR-Nr. 170.551.232 konsultiert werden.
+[^1]: AS 1980 283
+[^2]: SR 0.631.112.514
+[^3]: SR 0.232.142.2
+[^4]: SR 0.232.141.1
+[^5]: SR 0.232.01/.02/.03/.04
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^7]: SR 0.232.149.514.1
