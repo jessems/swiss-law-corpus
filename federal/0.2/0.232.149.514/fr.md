@@ -4,412 +4,209 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Traité du 22 décembre 1978 entre la Confédération suisse et la Principauté de Liechtenstein sur la protection conférée par les brevets d'invention (Traité sur les brevets) (avec annexes)"
 lang: "fr"
-version: "2020-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20200407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20200407-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20201006/fr/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20201006-fr-xml-1.xml"
+format: "akn"
 ---
+
+0.232.149.514
+
+RO **1980** 285; FF **1979** II 265
 
 Traduction
 
-0.232.149.514
+Traité entre la Confédération suisse <br>et la Principauté de Liechtenstein <br>sur la protection conférée par les brevets d’invention
 
-Traité entre la Confédération suisse
-et la Principauté de Liechtenstein
-sur la protection conférée par les brevets d’invention
 (Traité sur les brevets)
-Conclu le 22 décembre 1978
-Approuvé par l’Assemblée fédérale le 4 décembre 19791
-Instruments de ratification échangés le 24 janvier 1980
-Entré en vigueur le 1er avril 1980
 
-(Etat le 7 avril 2020)
+Conclu le 22 décembre 1978<br>Approuvé par l’Assemblée fédérale le 4 décembre 1979[^1]<br>Instruments de ratification échangés le 24 janvier 1980<br>Entré en vigueur le 1<sup>er</sup> avril 1980
 
-Le Conseil fédéral suisse
-et
-Son Altesse sérénissime le Prince régnant de Liechtenstein,
-Désirant garantir un effet unitaire aux brevets d’invention délivrés pour leurs deux
-pays,
-Considérant la coopération internationale dans le domaine de la protection des
-inventions,
-Souhaitant, dans l’intérêt réciproque, renforcer sur le plan de la protection des brevets d’invention les relations existant entre leurs deux pays dans le domaine de la
-propriété industrielle, en vertu du Traité du 29 mars 19232 concernant la réunion de
-la Principauté de Liechtenstein au territoire douanier suisse,
+(Etat le 6 octobre 2020)
+
+Le Conseil fédéral suisse<br>et<br>Son Altesse sérénissime le Prince régnant de Liechtenstein,
+
+Désirant garantir un effet unitaire aux brevets d’invention délivrés pour leurs deux pays,
+
+Considérant la coopération internationale dans le domaine de la protection des inventions,
+
+Souhaitant, dans l’intérêt réciproque, renforcer sur le plan de la protection des brevets d’invention les relations existant entre leurs deux pays dans le domaine de la propriété industrielle, en vertu du Traité du 29 mars 1923[^2] concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse,
+
 sont convenus
-de conclure à cette fin un traité, qui constitue un accord particulier au sens de
-l’art. 142 de la Convention du 5 octobre 19733 sur la délivrance de brevets européens (Convention sur le brevet européen) et un traité de brevet régional au sens de
-l’article 45 du Traité de coopération en matière de brevets, du 19 juin 19704 (Traité
-de coopération), et ont nommé leurs plénipotentiaires:
+
+de conclure à cette fin un traité, qui constitue un accord particulier au sens de l’art. 142 de la Convention du 5 octobre 1973[^3] sur la délivrance de brevets européens (Convention sur le brevet européen) et un traité de brevet régional au sens de l’article 45 du Traité de coopération en matière de brevets, du 19 juin 1970[^4] (Traité de coopération), et ont nommé leurs plénipotentiaires:
+
 (Suivent les noms des plénipotentiaires)
+
 qui, après avoir reconnu leurs pouvoirs en bonne et due forme,
+
 sont convenus des dispositions suivantes:
 
-RO 1980 285; FF 1979 II 265
-1
-RO 1980 284
-2
-RS 0.631.112.514
-3
-RS 0.232.142.2
-4
-RS 0.232.141.1
+# Chapitre 1: Dispositions générales
 
-1
-
-0.232.149.514
-
-Propriété industrielle
-
-Chapitre 1:
-Dispositions générales
-Art. 1
-
-Territoire unitaire de protection
+###### Art. 1 Territoire unitaire de protection
 
 La Suisse et la Principauté de Liechtenstein constituent un territoire unitaire de protection aux fins du droit des brevets.
-Art. 2
 
-Brevets européens
+###### Art. 2 Brevets européens
 
-Un brevet européen ne peut être obtenu que pour la Suisse et la Principauté de
-Liechtenstein désignées conjointement selon l’art. 149 de la Convention sur le brevet
-européen. La désignation de l’un vaut désignation des deux Etats contractants.
-Art. 3
+Un brevet européen ne peut être obtenu que pour la Suisse et la Principauté de Liechtenstein désignées conjointement selon l’art. 149 de la Convention sur le brevet européen. La désignation de l’un vaut désignation des deux États contractants.
 
-Demandes internationales de brevet
+###### Art. 3 Demandes internationales de brevet
 
-1 Dans une demande internationale, la Suisse et la Principauté de Liechtenstein ne
+<sup>1</sup> Dans une demande internationale, la Suisse et la Principauté de Liechtenstein ne peuvent être désignées que conjointement selon l’art. 4 du Traité de coopération. La désignation de l’un vaut désignation des deux États contractants.
 
-peuvent être désignées que conjointement selon l’art. 4 du Traité de coopération. La
-désignation de l’un vaut désignation des deux Etats contractants.
-2 Il en va de même pour l’élection de la Suisse et de la Principauté de Liechtenstein
-selon l’art. 31 du Traité de coopération, à condition que le chapitre II de ce traité soit
-applicable aux deux Etats contractants.
+<sup>2</sup> Il en va de même pour l’élection de la Suisse et de la Principauté de Liechtenstein selon l’art. 31 du Traité de coopération, à condition que le chapitre II de ce traité soit applicable aux deux États contractants.
 
-Art. 4
+###### Art. 4 Effets juridiques des brevets d’invention
 
-Effets juridiques des brevets d’invention
+<sup>1</sup> Les brevets d’invention valables pour le territoire unitaire de protection sont des brevets unitaires. Ils ont les mêmes effets dans les deux États contractants et ne peuvent être délivrés, transmis ou annulés, ni s’éteindre que pour l’ensemble du territoire de protection.
 
-1 Les brevets d’invention valables pour le territoire unitaire de protection sont des
+<sup>2</sup> Le caractère unitaire des brevets produit aussi ses effets lorsqu’un brevet est exproprié en vertu de la législation sur les brevets; toutefois, l’exproprié a droit à une licence gratuite et exclusive pour le territoire de la Principauté de Liechtenstein.
 
-brevets unitaires. Ils ont les mêmes effets dans les deux Etats contractants et ne peuvent être délivrés, transmis ou annulés, ni s’éteindre que pour l’ensemble du territoire de protection.
-2 Le caractère unitaire des brevets produit aussi ses effets lorsqu’un brevet est expro-
+###### Art. 5 Droit applicable
 
-prié en vertu de la législation sur les brevets; toutefois, l’exproprié a droit à une
-licence gratuite et exclusive pour le territoire de la Principauté de Liechtenstein.
-Art. 5
+<sup>1</sup> Sont applicables dans le territoire unitaire de protection
 
-Droit applicable
+- a) le droit fédéral en vigueur pour les brevets d’invention (législation sur les brevets),
+- b) d’autres dispositions du droit fédéral, en tant que l’application de la législation sur les brevets le requiert.
 
-1 Sont applicables dans le territoire unitaire de protection
+<sup>2</sup> Par territoire national au sens de la législation sur les brevets il faut entendre le territoire unitaire de protection; l’art. 8 du présent traité est réservé.
 
-a)
+<sup>3</sup> Le droit applicable selon l’al. 1 est indiqué dans l’annexe au présent traité. Les compléments à l’annexe et ses modifications sont communiqués par le Conseil fédéral suisse au gouvernement de la Principauté de Liechtenstein qui, pour sa part, se charge de les publier. L’art. 16 s’applique si le gouvernement de la Principauté de Liechtenstein s’oppose à l’introduction d’une prescription légale suisse dans l’annexe.
 
-le droit fédéral en vigueur pour les brevets d’invention (législation sur les
-brevets),
+###### Art. 6 Traités et conventions
 
-b)
+<sup>1</sup> Pour la durée du présent traité, la Principauté de Liechtenstein sera, comme la Suisse, partie à la Convention de Paris pour la protection de la propriété industrielle[^5], à la Convention sur le brevet européen, au Traité de coopération et, autant que l’application du présent traité le requiert, à d’autres conventions.
 
-d’autres dispositions du droit fédéral, en tant que l’application de la législation sur les brevets le requiert.
+<sup>2</sup> Avec des États tiers, la Suisse ne conclut, en matière de brevets d’invention, que des traités bilatéraux applicables au territoire unitaire de protection, si ceux-ci affectent l’application du présent traité. Elle fait en sorte que les effets de tels traités conclus avant l’entrée en vigueur du présent traité soient étendus à la Principauté de Liechtenstein.
 
-2 Par territoire national au sens de la législation sur les brevets il faut entendre le ter-
+<sup>3</sup> Pour la durée du présent traité, la Principauté de Liechtenstein autorise la Suisse à la représenter lors de négociations avec des États tiers en vue de la conclusion ou de la modification de traités bilatéraux en matière de brevets d’invention et à conclure ces traités en son nom.
 
-ritoire unitaire de protection; l’art. 8 du présent traité est réservé.
-3 Le droit applicable selon l’al. 1 est indiqué dans l’annexe au présent traité. Les
+<sup>4</sup> Pour la durée du présent traité, la Principauté de Liechtenstein renonce à conclure séparément avec des États tiers des traités bilatéraux en matière de brevets d’invention.
 
-compléments à l’annexe et ses modifications sont communiqués par le Conseil
-fédéral suisse au gouvernement de la Principauté de Liechtenstein qui, pour sa part,
-se charge de les publier. L’art. 16 s’applique si le gouvernement de la Principauté de
-2
+# Chapitre 2: Tâches administratives
 
-Traité sur les brevets avec le Liechtenstein
+###### Art. 7 Office compétent
 
-0.232.149.514
+<sup>1</sup> L’institut fédéral de la propriété intellectuelle[^6] est compétent pour accomplir valablement pour le territoire unitaire de protection les tâches administratives qui découlent de la législation sur les brevets.
 
-Liechtenstein s’oppose à l’introduction d’une prescription légale suisse dans l’annexe.
-Art. 6
+<sup>2</sup> L’institut est office récepteur, au sens de l’art. 2 et de la règle 19 du Traité de coopération, pour les demandes internationales émanant de personnes qui possèdent la nationalité du Liechtenstein ou qui ont leur siège ou leur domicile dans la Principauté de Liechtenstein.
 
-Traités et conventions
+###### Art. 8 Représentation
 
-1 Pour la durée du présent traité, la Principauté de Liechtenstein sera, comme la
+Dans les procédures devant l’institut fédéral de la propriété intellectuelle, peuvent être instituées mandataires les personnes physiques ou morales qui ont leur siège ou leur domicile dans la Principauté de Liechtenstein, en tant qu’elles sont habilitées en vertu du droit du Liechtenstein à assurer, à titre professionnel, la représentation en matière de brevets.
 
-Suisse, partie à la Convention de Paris pour la protection de la propriété industrielle5, à la Convention sur le brevet européen, au Traité de coopération et, autant
-que l’application du présent traité le requiert, à d’autres conventions.
-2 Avec des Etats tiers, la Suisse ne conclut, en matière de brevets d’invention, que
+###### Art. 9 Indication de la portée territoriale de la protection
 
-des traités bilatéraux applicables au territoire unitaire de protection, si ceux-ci affectent l’application du présent traité. Elle fait en sorte que les effets de tels traités
-conclus avant l’entrée en vigueur du présent traité soient étendus à la Principauté de
-Liechtenstein.
-3 Pour la durée du présent traité, la Principauté de Liechtenstein autorise la Suisse à
-la représenter lors de négociations avec des Etats tiers en vue de la conclusion ou de
-la modification de traités bilatéraux en matière de brevets d’invention et à conclure
-ces traités en son nom.
-4 Pour la durée du présent traité, la Principauté de Liechtenstein renonce à conclure
-séparément avec des Etats tiers des traités bilatéraux en matière de brevets d’invention.
+Sur les publications paraissant après l’entrée en vigueur du présent traité, l’institut fédéral de la propriété intellectuelle signale de manière appropriée que les brevets d’invention sont valables pour le territoire unitaire de protection.
 
-Chapitre 2:
-Tâches administratives
-Art. 7
+# Chapitre 3: Protection juridique
 
-Office compétent
+###### Art. 10 Autorités du Liechtenstein
 
-1 L’institut
+<sup>1</sup> La Principauté de Liechtenstein désigne les autorités judiciaires qui, en matière de brevets
 
-fédéral de la propriété intellectuelle6 est compétent pour accomplir
-valablement pour le territoire unitaire de protection les tâches administratives qui découlent de la législation sur les brevets.
+- a) jugent en instance unique des contestations civiles,
+- b) ordonnent les mesures provisionnelles.
 
-2 L’institut est office récepteur, au sens de l’art. 2 et de la règle 19 du Traité de
+<sup>2</sup> Les infractions à la législation sur les brevets sont poursuivies et jugées en première et deuxième instance par les tribunaux de la Principauté de Liechtenstein.
 
-coopération, pour les demandes internationales émanant de personnes qui possèdent
-la nationalité du Liechtenstein ou qui ont leur siège ou leur domicile dans la Principauté de Liechtenstein.
-Art. 8
+<sup>3</sup> Les autorités du Liechtenstein qui sont compétentes, dans les affaires de brevets, pour les poursuites pénales, pour juger en matière pénale et en matière civile et pour faire exécuter les jugements civils et pénaux, ont les mêmes droits et devoirs que les autorités suisses correspondantes.
 
-Représentation
+###### Art. 11 Moyens de droit
 
-Dans les procédures devant l’institut fédéral de la propriété intellectuelle, peuvent
-être instituées mandataires les personnes physiques ou morales qui ont leur siège ou
-leur domicile dans la Principauté de Liechtenstein, en tant qu’elles sont habilitées en
+Les jugements civils et pénaux prononcés en matière de brevets par les tribunaux de la Principauté de Liechtenstein peuvent, conformément aux dispositions de procédure applicables en vertu du présent traité, faire l’objet d’un recours au Tribunal fédéral.
 
-5
-6
+###### Art. 12 Entraide judiciaire
 
-RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
-de cette modification dans tout le présent texte.
+Les autorités de la Suisse et du Liechtenstein qui sont compétentes, dans les affaires de brevets, pour les poursuites pénales, pour juger en matière pénale et en matière civile et pour faire exécuter les jugements civils et pénaux ont droit et sont tenues à la même entraide que la Confédération et les cantons et que les cantons entre eux; est réservée la législation des États contractants en matière d’extradition.
 
-3
+###### Art. 13 Exécution et grâce
 
-0.232.149.514
+<sup>1</sup> La compétence et la procédure en matière d’exécution des décisions judiciaires exécutoires dans l’ensemble du territoire de protection se déterminent d’après le droit de l’État dans lequel l’exécution est requise.
 
-Propriété industrielle
+<sup>2</sup> Le droit de grâce appartient à l’État dans lequel le jugement a été prononcé.
 
-vertu du droit du Liechtenstein à assurer, à titre professionnel, la représentation en
-matière de brevets.
-Art. 9
+###### Art. 14 Relations des autorités entre elles
 
-Indication de la portée territoriale de la protection
+Les autorités judiciaires et administratives des États contractants peuvent traiter directement entre elles.
 
-Sur les publications paraissant après l’entrée en vigueur du présent traité, l’institut
-fédéral de la propriété intellectuelle signale de manière appropriée que les brevets
-d’invention sont valables pour le territoire unitaire de protection.
+# Chapitre 4: Questions juridiques et litiges
 
-Chapitre 3:
-Protection juridique
-Art. 10
+###### Art. 15 Commission mixte
 
-Autorités du Liechtenstein
+<sup>1</sup> Une commission mixte composée de représentants des États contractants sera créée en vue de faciliter l’exécution du présent traité.
 
-1 La Principauté de Liechtenstein désigne les autorités judiciaires qui, en matière de
+<sup>2</sup> La commission mixte a en particulier pour tâche
 
-brevets
-a)
+- a) d’échanger des informations et de discuter les questions en rapport avec les brevets,
+- b) de traiter les questions relatives à l’interprétation ou à l’application du traité.
 
-jugent en instance unique des contestations civiles,
+<sup>3</sup> La commission mixte se réunit à la demande d’un des États contractants.
 
-b)
+###### Art. 16 Règlement des différends
 
-ordonnent les mesures provisionnelles.
+<sup>1</sup> Tous les différends relatifs à l’interprétation ou à l’application du présent traité doivent, à la requête d’un des États contractants, être soumis à la commission mixte, à qui il incombe de trouver une solution au litige.
 
-2 Les infractions à la législation sur les brevets sont poursuivies et jugées en première et deuxième instance par les tribunaux de la Principauté de Liechtenstein.
-3 Les autorités du Liechtenstein qui sont compétentes, dans les affaires de brevets,
+<sup>2</sup> Si le litige n’a pas trouvé de solution, chaque État contractant est en droit de soumettre le différend à une commission composée d’un représentant de chaque État contractant; ces représentants ne peuvent avoir participé aux délibérations de la commission mixte.
 
-pour les poursuites pénales, pour juger en matière pénale et en matière civile et pour
-faire exécuter les jugements civils et pénaux, ont les mêmes droits et devoirs que les
-autorités suisses correspondantes.
-Art. 11
+<sup>3</sup> Si l’un des États n’a pas désigné son représentant ni donné suite à l’invitation de l’autre État de le désigner dans les deux mois, le représentant est nommé, à la requête de ce dernier État, par le président de la Cour européenne des droits de l’homme.
 
-Moyens de droit
+<sup>4</sup> Lorsque les deux représentants ne parviennent pas à régler le différend dans les trois mois après que celui-ci leur a été soumis, ils doivent, d’un commun accord, désigner un membre parmi les ressortissants d’un État tiers. À défaut d’un accord sur ce point dans un délai de deux mois, chaque État contractant peut demander au président de la Cour européenne des droits de l’homme de désigner le troisième membre de la commission; celle-ci fait ensuite fonction de tribunal arbitral.
 
-Les jugements civils et pénaux prononcés en matière de brevets par les tribunaux de
-la Principauté de Liechtenstein peuvent, conformément aux dispositions de procédure applicables en vertu du présent traité, faire l’objet d’un recours au Tribunal
-fédéral.
-Art. 12
+<sup>5</sup> Si, dans les cas mentionnés aux al. 3 et 4, le président de la Cour européenne des droits de l’homme est empêché ou s’il est ressortissant d’un des États contractants, la désignation du représentant ou du troisième membre incombe au vice-président ou au membre le plus ancien de la Cour, qui n’est ni empêché ni ressortissant d’un État contractant.
 
-Entraide judiciaire
+<sup>6</sup> Si les États contractants n’en disposent pas autrement, le tribunal arbitral arrête lui-même sa procédure. Le tribunal arbitral décide à la majorité des voix de ses membres; ses décisions sont définitives et obligatoires.
 
-Les autorités de la Suisse et du Liechtenstein qui sont compétentes, dans les affaires
-de brevets, pour les poursuites pénales, pour juger en matière pénale et en matière
-civile et pour faire exécuter les jugements civils et pénaux ont droit et sont tenues à
-la même entraide que la Confédération et les cantons et que les cantons entre eux;
-est réservée la législation des Etats contractants en matière d’extradition.
-Art. 13
+<sup>7</sup> Chaque État prend à sa charge les frais occasionnés par l’activité de l’arbitre qu’il a désigné. Les frais pour le troisième membre de la commission sont supportés à parts égales par les États contractants.
 
-Exécution et grâce
+# Chapitre 5: Dispositions transitoires et finales
 
-1 La compétence et la procédure en matière d’exécution des décisions judiciaires
+###### Art. 17 Brevets délivrés antérieurement
 
-exécutoires dans l’ensemble du territoire de protection se déterminent d’après le
-droit de l’Etat dans lequel l’exécution est requise.
+Le présent traité s’applique également aux brevets d’invention valablement délivrés pour la Suisse avant son entrée en vigueur.
 
-4
+###### Art. 18 Exécution du traité
 
-Traité sur les brevets avec le Liechtenstein
+<sup>1</sup> Les gouvernements des États contractants concluent un arrangement d’exécution[^7].
 
-0.232.149.514
+<sup>2</sup> Autant qu’il est nécessaire, les États contractants édictent des dispositions d’exécution.
 
-2 Le droit de grâce appartient à l’Etat dans lequel le jugement a été prononcé.
+###### Art. 19 Ratification et entrée en vigueur
 
-Art. 14
+<sup>1</sup> Le présent traité est soumis à ratification; les instruments de ratification seront échangés à Berne dès que possible.
 
-Relations des autorités entre elles
+<sup>2</sup> Le traité entre en vigueur le premier jour du troisième mois suivant l’échange des instruments de ratification.
 
-Les autorités judiciaires et administratives des Etats contractants peuvent traiter
-directement entre elles.
+###### Art. 20 Durée et dénonciation
 
-Chapitre 4:
-Questions juridiques et litiges
-Art. 15
+<sup>1</sup> Le présent traité est conclu pour une durée indéterminée.
 
-Commission mixte
+<sup>2</sup> Il peut être dénoncé en tout temps par chaque État contractant; toutefois, il demeure en vigueur une année encore après la dénonciation.
 
-1 Une commission mixte composée de représentants des Etats contractants sera créée
+###### Art. 21 Maintien des droits acquis
 
-en vue de faciliter l’exécution du présent traité.
-2 La commission mixte a en particulier pour tâche
+<sup>1</sup> Les droits acquis en vertu du présent traité subsistent après son expiration.
 
-a)
+<sup>2</sup> Les gouvernements des États contractants prennent, d’un commun accord, les mesures nécessaires pour permettre aux ayants droit de continuer à faire valoir leurs droits en justice durant le reste de la période de protection.
 
-d’échanger des informations et de discuter les questions en rapport avec les
-brevets,
-
-b)
-
-de traiter les questions relatives à l’interprétation ou à l’application du traité.
-
-3 La commission mixte se réunit à la demande d’un des Etats contractants.
-
-Art. 16
-
-Règlement des différends
-
-1 Tous les différends relatifs à l’interprétation ou à l’application du présent traité doi-
-
-vent, à la requête d’un des Etats contractants, être soumis à la commission mixte, à
-qui il incombe de trouver une solution au litige.
-2 Si le litige n’a pas trouvé de solution, chaque Etat contractant est en droit de sou-
-
-mettre le différend à une commission composée d’un représentant de chaque Etat
-contractant; ces représentants ne peuvent avoir participé aux délibérations de la
-commission mixte.
-3 Si l’un des Etats n’a pas désigné son représentant ni donné suite à l’invitation de
-l’autre Etat de le désigner dans les deux mois, le représentant est nommé, à la
-requête de ce dernier Etat, par le président de la Cour européenne des droits de
-l’homme.
-4 Lorsque les deux représentants ne parviennent pas à régler le différend dans les
-trois mois après que celui-ci leur a été soumis, ils doivent, d’un commun accord,
-désigner un membre parmi les ressortissants d’un Etat tiers. A défaut d’un accord sur
-ce point dans un délai de deux mois, chaque Etat contractant peut demander au
-président de la Cour européenne des droits de l’homme de désigner le troisième
-membre de la commission; celle-ci fait ensuite fonction de tribunal arbitral.
-5 Si, dans les cas mentionnés aux al. 3 et 4, le président de la Cour européenne des
-
-droits de l’homme est empêché ou s’il est ressortissant d’un des Etats contractants, la
-désignation du représentant ou du troisième membre incombe au vice-président ou
-au membre le plus ancien de la Cour, qui n’est ni empêché ni ressortissant d’un Etat
-contractant.
-5
-
-0.232.149.514
-
-Propriété industrielle
-
-6 Si les Etats contractants n’en disposent pas autrement, le tribunal arbitral arrête lui-
-
-même sa procédure. Le tribunal arbitral décide à la majorité des voix de ses membres; ses décisions sont définitives et obligatoires.
-7 Chaque Etat prend à sa charge les frais occasionnés par l’activité de l’arbitre qu’il a
-désigné. Les frais pour le troisième membre de la commission sont supportés à parts
-égales par les Etats contractants.
-
-Chapitre 5:
-Dispositions transitoires et finales
-Art. 17
-
-Brevets délivrés antérieurement
-
-Le présent traité s’applique également aux brevets d’invention valablement délivrés
-pour la Suisse avant son entrée en vigueur.
-Art. 18
-
-Exécution du traité
-
-1 Les gouvernements des Etats contractants concluent un arrangement d’exécution7.
-2 Autant qu’il est nécessaire, les Etats contractants édictent des dispositions d’exécu-
-
-tion.
-Art. 19
-
-Ratification et entrée en vigueur
-
-1 Le présent traité est soumis à ratification; les instruments de ratification seront
-
-échangés à Berne dès que possible.
-2 Le traité entre en vigueur le premier jour du troisième mois suivant l’échange des
-
-instruments de ratification.
-Art. 20
-
-Durée et dénonciation
-
-1 Le présent traité est conclu pour une durée indéterminée.
-2 Il
-
-peut être dénoncé en tout temps par chaque Etat contractant; toutefois, il
-demeure en vigueur une année encore après la dénonciation.
-Art. 21
-
-Maintien des droits acquis
-
-1 Les droits acquis en vertu du présent traité subsistent après son expiration.
-2 Les
-
-gouvernements des Etats contractants prennent, d’un commun accord, les
-mesures nécessaires pour permettre aux ayants droit de continuer à faire valoir leurs
-droits en justice durant le reste de la période de protection.
-En foi de quoi, les plénipotentiaires ont signé le présent traité.
-
-7
-
-6
-
-RS 0.232.149.514.1
-
-0.232.149.514
-
-Traité sur les brevets avec le Liechtenstein
+*En foi de quoi,* les plénipotentiaires ont signé le présent traité.
 
 Fait à Vaduz, en double exemplaire, en allemand, le 22 décembre 1978.
 
-Pour la
-Confédération suisse:
+| Pour la<br>Confédération suisse: Paul Braendli | Pour la<br>Principauté de Liechtenstein: Hans Brunhart |
+|---|---|
 
-Pour la
-Principauté de Liechtenstein:
+Annexes
 
-Paul Braendli
+| **Annexe I** | – Liste des lois et autres prescriptions fédérales applicables dans la Principauté de Liechtenstein |
+|---|---|
+| **Annexe II** | – Liste des traités internationaux applicables dans la Principauté de Liechtenstein |
 
-Hans Brunhart
-
-7
-
-0.232.149.514
-
-Propriété industrielle
-
-Annexes8
-Annexe I
-Annexe II
-
-8
-
-8
-
-– Liste des lois et autres prescriptions fédérales applicables dans
-la Principauté de Liechtenstein
-– Liste des traités internationaux applicables dans la Principauté
-de Liechtenstein
-
-Les annexes I et II ont été mises à jour régulièrement dès le 27 octobre 1998 (RO 1980
-291, 1998 2335), deux fois par an dès le 21 juin 2005 et pour la dernière fois le 7 avril
-2020 (état au 31 décembre 2019).
-Ces annexes ne sont plus publiées dans le RO (RO 2020 1475). Des tirés à part des annexes mises à jour peuvent être obtenus auprès du Département fédéral des affaires étrangères, Direction du droit international public, 3003 Berne ou consultés sur le site Internet
-www.gesetze.li > LR-Nr. 170.551.232.
+[^1]: RO 1980 284
+[^2]: RS 0.631.112.514
+[^3]: RS 0.232.142.2
+[^4]: RS 0.232.141.1
+[^5]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
+[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette modification dans tout le présent texte.
+[^7]: RS 0.232.149.514.1
