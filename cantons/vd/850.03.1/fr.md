@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.03.1"
 title: "RÈGLEMENT d'application de la loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/183892/fr"
+version: "2020-10-07"
+source: "https://www.lexfind.ch/tolv/211286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24296"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2019 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 07.10.2020 (Actuelle)
+Document généré le : 01.01.2022
 
 RÈGLEMENT
 850.03.1
@@ -23,7 +23,6 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations
 sociales et d'aide à la formation et au logement cantonales vaudoises (LHPS) [A] ,
 vu le préavis du Département de la santé et de l'action sociale
-
 arrête
 [A] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 
@@ -59,12 +58,12 @@ Procédure de demande de prestations catégorielles
 
 1 La procédure de demande de prestations catégorielles est la suivante :
 
+1
+
 1.
 
 L'autorité qui est saisie d'une demande de prestation catégorielle, recueille les informations
 nécessaires à la détermination du RDU du requérant.
-
-1
 
 2.
 
@@ -121,8 +120,15 @@ déterminant.
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 [B] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+
 prestations cantonales de la rente-pont (BLV 850.053)
 [C] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
+
+1
+
+Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
+
+2
 
 Art. 4
 
@@ -132,14 +138,6 @@ Fortune 1, 7
 
 des articles 58 et 60 de la loi sur les impôts directs cantonaux (ci-après : LI) [D] sont déduites de la
 fortune. Les dettes ne sont pas déduites de la fortune.
-
-1
-7
-
-Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
-Modifié par le règlement du 05.10.2016 entré en vigueur le 01.01.2017
-
-2
 
 2 Les franchises sont appliquées à la fortune des personnes seules et à celle additionnée des conjoints
 
@@ -185,6 +183,16 @@ fixé selon les directives du Département de la santé et de l'action sociale.
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
+1
+7
+9
+
+Modifié par le règlement du 12.12.2012 entré en vigueur le 01.01.2013
+Modifié par le règlement du 05.10.2016 entré en vigueur le 01.01.2017
+Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+
+3
+
 Art. 6
 
 Actualisation de la situation financière 9
@@ -202,26 +210,15 @@ de taxation fiscale.
 
 définitive ou d'une actualisation qui n'ont pas évolué, peuvent être reprises par l'autorité, pour autant
 qu'elles ne soient pas antérieures de plus de 3 ans à l'année pour laquelle la prestation est calculée.
-
-9
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-3
-
 [A] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
 Art. 7
 
-Frais d'acquisition du revenu
+... 11
 
-1 Des forfaits fixes s'appliquent aux frais d'acquisition du revenu (frais de transport et de repas, ainsi
-
-que d'autres frais professionnels), selon les directives du Département de la santé et de l'action sociale
-(ci-après : département), ceci en présence d'une situation particulière de taxation et en cas
-d'actualisation de la situation financière au sens des articles 5 et 6 du présent règlement.
+1 ...
 
 Art. 8
 
@@ -248,7 +245,15 @@ cette question dans un délai raisonnable, l'autorité décide de l'attribution 
 
 peuvent prévoir de prendre en considération l'enfant mineur du côté des deux parents, notamment pour
 l'octroi de la prestation.
-[E] Code civil suisse du 10.12.1907 (RS 210)
+[E] Code civil suisse du 10 décembre 1907, RS 210
+
+9
+11
+
+Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+Modifié par le règlement du 07.10.2020 entré en vigueur le 07.10.2020
+
+4
 
 Art. 9
 
@@ -267,8 +272,6 @@ qui, par convention ou décision de justice, doit entretenir financièrement l'e
 prépondérante. En absence d'un entretien prépondérant, l'enfant informe les autorités à quel parent il
 doit être attribué. Si l'enfant ne se prononce pas sur cette question dans un délai raisonnable, l'autorité
 décide de l'attribution de l'enfant.
-
-4
 
 Art. 10
 
@@ -320,6 +323,8 @@ a.
 le requérant a un ou plusieurs enfants communs avec son partenaire et s'il vit avec lui dans le
 même ménage ou
 
+5
+
 b.
 
 le requérant et son partenaire vivent dans le même ménage depuis au moins cinq ans.
@@ -346,8 +351,6 @@ est âgée de moins de 26 ans durant l'année civile où la prestation est deman
 b.
 
 est en 1 èreformation,
-
-5
 
 c.
 
@@ -412,6 +415,8 @@ j.
 
 éléments détaillés de la dernière décision de taxation des membres de l'UER ;
 
+6
+
 k.
 
 montant des prestations catégorielles actuellement octroyées, limité à l'entretien s'agissant des
@@ -452,8 +457,6 @@ o.
 
 montant du RDU ;
 
-6
-
 p.
 
 informations financières supplémentaires nécessaires au calcul du revenu déterminant pour la
@@ -486,7 +489,6 @@ déductions sur le revenu sont prévues par la législation spéciale.
 [A] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
 [F] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 15
@@ -502,6 +504,8 @@ et de modification des données sont fixées dans une annexe au présent règlem
 prestation ait été déposée. En cas de demande d'information sur l'existence d'un droit à des
 prestations, les utilisateurs peuvent accéder aux données nécessaires, avec l'accord de la personne
 concernée.
+7
+
 3 Lorsqu'une personne ne bénéficie plus d'aucune des prestations prévues par la loi [A] , l'accès à ses
 
 propres données et celles de son UER est limité à une durée de 5 ans depuis la date du dernier octroi
@@ -524,8 +528,6 @@ données dans le cadre du SI RDU.
 2 La même autorité informe les autres membres de l'UER que leurs données sont traitées dans le SI
 
 RDU.
-
-7
 
 Art. 17
 
@@ -573,6 +575,9 @@ avec une procédure de recours :
 
 exceptionnellement être conservées au-delà de la durée mentionnée au premier alinéa, notamment en
 matière de remboursement des prestations indûment perçues.
+
+8
+
 3 A l'échéance des durées de conservation, l'organe d'exploitation du SI RDU procède à la destruction
 
 des documents et données.
@@ -590,8 +595,6 @@ Sécurité des données
 "Politique générale de sécurité informatique, PGSSI", adopté le 15 juin 2011 par le Conseil d'Etat, sont
 applicables à la sécurité informatique du SI RDU.
 [H] Règlement du 21.01.2009 relatif à l'informatique cantonale (BLV 172.62.1)
-
-8
 
 Art. 20
 
@@ -646,6 +649,8 @@ d.
 
 valider les directives du département précisant le présent règlement ;
 
+9
+
 e.
 
 valider les autres informations nécessaires selon l'article 14, alinéa 1, dernier tiret du présent
@@ -672,8 +677,6 @@ présent règlement.
 [A] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-
-9
 
 Art. 23
 
@@ -713,18 +716,20 @@ professionnelle qui concernent l'année de formation en cours au moment de l'ent
 présent règlement pour ces prestations sont traitées conformément à la loi du 11 septembre 1973 sur
 l'aide aux études et à la formation professionnelle[K] et à son règlement d'application
 du 21 février 1975[L] .
-[A] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-
-d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[K] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-[L] Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la
-formation professionnelle (BLV 416.11.1)
 
 3
 
 Modifié par le règlement du 02.07.2014 entré en vigueur le 02.07.2014
 
 10
+
+[A] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[K] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[L] Règlement du 11.11.2015 d'application de la loi du 01.07.2014 sur l'aide aux études et à la
+
+formation professionnelle (BLV 416.11.1)
 
 Art. 26
 
@@ -739,258 +744,281 @@ des articles 14 à 24 du présent règlement avec effet au 1er août 2013, ainsi
 circonstancielles d'offre d'accueil de jour des enfants au sens de l'article 2, alinéa 1, lettre b) de la loi,
 pour lesquelles l'entrée en vigueur est fixée au 1er août 2025.
 
-Annexes
-1. Annexe accès RLHPS 17.1.12
-
-2
-3
-4
-5
-6
-8
-10
+Annexes 11
+1. Annexe accès RLHPS
 
 Modifié par le règlement du 26.06.2013 entré en vigueur le 01.07.2013
 Modifié par le règlement du 02.07.2014 entré en vigueur le 02.07.2014
+4
 Modifié par le règlement du 28.01.2015 entré en vigueur le 01.02.2015
+5
 Modifié par le règlement du 25.03.2015 entré en vigueur le 01.04.2015
+6
 Modifié par le règlement du 17.02.2016 entré en vigueur le 01.03.2016
+8
 Modifié par le règlement du 13.12.2017 entré en vigueur le 01.01.2018
-Modifié par le règlement du 05.06.2019 entré en vigueur le 01.07.2019
+10 Modifié par le règlement du 05.06.2019 entré en vigueur le 01.07.2019
+11 Modifié par le règlement du 07.10.2020 entré en vigueur le 07.10.2020
+2
+3
 
 11
 
 Annexe accès RLHPS
-17.1.12
 
-Accès des autorités et autres instances d'application aux données du SI RDU (art. 15, 1er al. du règlement RHPS)
-
-O = Oui
-
-N = Non
-
-AP
-A
-Un
-ité
-log
 em
-OC
 en
+Jb
 tS
-BE
-GDIN
-Ag
-T:
-en
-AIL
-ce
-sd
-'as
-Co
-su
-mm
-ra n
-un
-ce
-es
-ss
-SP
-A
-oc
-IL
-AS
-iale
--AP
-s
-HA
-Un
-GI
-ité
-log
-em
-SP
-en
-JB
-tS
-Gure
-DIN
-au
-As
-T:
-de
-sis
-Ai d
-sc
-tan
-on
-eà
-ce
-t
-r
-i
-la
-b
-Au
-jud
-u
-Pie
-t
-tor
-ion
-icia
-rre
-ité
-s;
-ire
-sd
-re s
-'
-ap
-CC
-p
-o
-plic
-ns
-AV
-ab
-ati
-S:
-le
-on
-Ge
-div
-Au
-de
-s
-isio
-t
-ion
-tor
-l
+ure
+GDI
 a
-nU
+ud
+As
+NT
+s is
+es
+:A
+ta n
+co
+id e
+ntr
+ce
+àl
+i
+Au
+bu
+j
+ap
+u
+d
+tio
+to r
+ic ia
+ie r
+ns
 ité
+re
+i
+r
+; re
+sd
+e
+sp
+'ap
+CR
+on
+p li
+D
+sa
+ca
+-G
+b le
+tio
+es
+nd
+d iv
+Au
+tio
+e
+n
+is io
+to r
 n
 l
-o
 a
+a
+ité
+nU
+l
 i
+o
+r
+es
 se
-ire
-s
+is
 LF
-u
-sP
+ur
+PC
 to
-r l'
 OA
-ac
+l'ac
 rga
-CF
+Fa
 IV
-t
-ion
-nis
+tio
+m
+n is
 D:
-a
-mi
+ns
+et
 me
-so
 AM
-lles
-cia
-CC
+ren
+oc
+Ge
 sa
 IN
-le
-pp
-AV
+ia l
+te s ti
 H
-va
-liqu
-S:
-ud
-G
-a
-ois
-nt
-es
-Co
-e(
-l'ai
-tio
-mm
-LA
-de
-nn
-un
-air
-SV
-et
-e
-e
-)
-le
-sd
-sA
-Ré
-ma
-élé
-llo
-se
-int
-ca
-gu
+p
+ev
+p li
+po
+on
+q
 au
-ien
+nt
+na
+u
+a
+do
+ir e
+nt
+Co
+is e
+l'ai
+A ll
+mm
+(LA
+o
+d
+ca
+ee
+un
+SV
 tio
-ée
-xd
+e
+t
+le
 ns
-sA
-àd
-'ac
+Ré
+dé
+)
+m
+lé g
+se
 ma
-om
-ide
+a
+au
+int
+ué
+te r
+ie n
+xd
+es
+n
+ité
+'ac
+A id
+àd
+CC
 cu
-ter
-eil
+eà
+om
+e il
+VD
 icil
-àl
-nit
+la
 de
 e(
-ap
-é
-LA
+pie
 jou
-ier
-PR
-rd
+LA
+r
 re
+rd
+PR
 es
 AM
 en
 S)
-fan
+fa n
 ts
 
-BR
+Prestations Circonstancielles & Vitales
+Intermédiaires
 
-OV
-AM
+es
 
-.
+ACV
+
+ss
+oc
+
+ia l
+ce
+
+log
+
+ité
+
+CS
+-A
+
+ph
+
+ag
+
+i
+
+ran
+su
+
+A IL
+es
+DG
+
+mm
+un
+
+'as
+Co
+
+ce
+sd
+en
+Ag
 
 Prestations catégorielles
 ACV
 Interm.
 
-Prestations Circonstancielles & Vitales
-ACV
-Intermédiaires
+SP
+
+A IL
+T:
+IN
+GD
+tS
+en
+log
+
+BE
+
+OC
+
+ité
+Un
+
+AP
+A
+
+em
+
+N = Non
+
+BR
+
+AM
+OV
+
+O = Oui
+
+Un
+
+Accès des autorités et autres instances d'application aux données du SI RDU (art. 15, al. 1er RLHPS)
 
 Données civiles
 Accès aux données en provenance de RCPers
@@ -1098,7 +1126,7 @@ O
 O
 
 O
-O
+N
 O
 O
 O
@@ -1204,16 +1232,12 @@ N
 O
 
 N
-N
 O
+N
 
 N
 N
 O
-
-N
-O
-N
 
 N
 O
@@ -1228,8 +1252,8 @@ O
 N
 
 N
-N
 O
+N
 
 N
 N
@@ -1247,4 +1271,8 @@ N
 N
 O
 
-(1) et (2) en référence à l'article 14, alinéa 2 du règlement d'application LHPS
+N
+N
+O
+
+(1) et (2) en référence à l'article 14, alinéa 2 RLHPS
