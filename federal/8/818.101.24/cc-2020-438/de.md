@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200918/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200918-de-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201008-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 18. September 2020)
+vom 19. Juni 2020 (Stand am 8. Oktober 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,2
+gestützt auf die Artikel 3 und 8 des Covid-19-Gesetzes vom 25. September 20201,2
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -49,10 +49,9 @@ Art. 3
 
 AS 2020 2195
 1
-SR 101
+SR 818.102
 2
-Seit dem 26. Sept. 2020: auf die Art. 3 und 8 des Covid-19-Gesetzes vom 25. Sept. 2020
-(SR 818.102).
+Fassung gemäss Ziff. I 6 der V vom 7. Okt. 2020 über die Abstützung der Covid-19Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
 
 1
 

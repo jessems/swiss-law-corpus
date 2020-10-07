@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "en"
-version: "2020-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200918/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200918-en-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201008/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201008-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ Ordinance 3
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 3)
-of 19 June 2020 (Status as of 18 September 2020)
+of 19 June 2020 (Status as of 8 October 2020)
 
 The Swiss Federal Council,
-on the basis of Article 185 paragraph 3 of the Federal Constitution1,
+based on Articles 3 and 8 of the Covid-19 Act of 25 September 20201,2
 ordains:
 
 Chapter 1
@@ -44,6 +44,19 @@ Responsibility of the cantons
 
 Unless this Ordinance provides otherwise, the cantons shall retain their responsibilities.
 
+AS 2020 1295
+1
+SR 818.102
+2
+Amended by No I 6 of the O of 7 Oct. 2020 on Basing the Covid-19 Ordinances on the
+Covid-19 Act, in force since 8 Oct. 2020 (AS 2020 3971).
+
+1
+
+818.101.24
+
+Disease Control
+
 Chapter 2
 Maintenance of Capacities to provide Healthcare
 Section 1
@@ -52,17 +65,6 @@ Art. 3
 1 In order to maintain Switzerland’s capacities to manage the COVID-19 epidemic
 
 and in particular to guarantee the provision of the population with adequate care and
-
-AS 2020 1295
-1
-SR 101
-
-1
-
-818.101.24
-
-Disease Control
-
 a sufficient supply of essential medical products, the following measures in particular must be taken:
 a.
 
@@ -83,37 +85,28 @@ the Federal Department of Foreign Affairs (FDFA).
 Section 2
 Restrictions on Border Crossings and the Admission of Foreign
 Nationals
-Art. 42
+Art. 43
 
 Border crossings and controls
 
 1 Foreign nationals who wish to enter Switzerland from a high-risk country or from a
 
 high-risk region and who do not fall within the scope of the Agreement of 21 June
-19993 between the European Community and its Member States, of the one part, and
+19994 between the European Community and its Member States, of the one part, and
 the Swiss Confederation, of the other part, on the Free Movement of Persons
-(AFMP) or the Convention of 4 January 19604 establishing the European Free Trade
+(AFMP) or the Convention of 4 January 19605 establishing the European Free Trade
 Association (EFTA Convention) shall be refused entry for a period of stay of up to
-three months that does not require a permit and does not involve gainful employment (Art. 10 of the Foreign Nationals and Integration Act of 16 December 20055
+three months that does not require a permit and does not involve gainful employment (Art. 10 of the Foreign Nationals and Integration Act of 16 December 20056
 (FNIA)).
 2 Persons who provide credible evidence that they are in a situation of special neces-
 
 sity are exempted from this ban on entry. The State Secretariat for Migration (SEM)
 shall issue the required directives.
-
-3 Decisions taken by the competent authorities may be enforced immediately. Arti-
-
-cle 65 of the FNIA applies mutatis mutandis. An appeal may be filed against the
-SEM decision within 30 days of notification. The appeal does not have suspensive
-effect.
-4 The criminal provisions of Article 115 FNIA apply mutatis mutandis. In the event
-of any violation of the provision on entry, a ban on entry may also be imposed.
-
-2
-
 3
+
 4
 5
+6
 
 2
 
@@ -128,8 +121,16 @@ COVID-19 Ordinance 3
 
 818.101.24
 
-Art. 5–76
-Art. 87
+3 Decisions taken by the competent authorities may be enforced immediately. Arti-
+
+cle 65 of the FNIA applies mutatis mutandis. An appeal may be filed against the
+SEM decision within 30 days of notification. The appeal does not have suspensive
+effect.
+4 The criminal provisions of Article 115 FNIA apply mutatis mutandis. In the event
+of any violation of the provision on entry, a ban on entry may also be imposed.
+
+Art. 5–77
+Art. 88
 Art. 9
 
 Provisions on cross-border passenger and goods transport
@@ -146,37 +147,23 @@ airfields with international borders to passenger transport from high-risk count
 regions or simply prohibit passenger transport to Switzerland from high-risk countries or regions.
 3 Restrictions on cross-border passenger transport are set out in Annex 2.
 
-Art. 108
+Art. 109
 
 Granting of visas
 
 Foreign nationals who wish to enter Switzerland from a high-risk country or from a
-high-risk region and who do not fall within the scope of the AFMP9 or the EFTA
-Convention10 shall not be granted a Schengen visa for periods of stay of up to three
+high-risk region and who do not fall within the scope of the AFMP10 or the EFTA
+Convention11 shall not be granted a Schengen visa for periods of stay of up to three
 months that do not require a permit and do not involve gainful employment. Exempted from the foregoing are applications from persons under Article 4 paragraph
 2.
-Art. 10a11
-
-Extension of deadlines
-
-1 Foreign nationals who have been prevented from acting within the deadlines laid
-
-down in Articles 47 or 61 FNIA12 because of measures in connection with the coronavirus may carry out the act required at any time while this Ordinance remains in
-force.
-2 By carrying out the required act, they shall achieve the position that would have
-
-been achieved had they acted within the prescribed deadline.
-
-6
 
 7
-8
 
+8
 9
+
 10
 11
-
-12
 
 Repealed by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders,
 Entry and Admission for Residence and Employment), with effect from 6 July 2020
@@ -188,17 +175,24 @@ Entry and Admission for Residence and Employment), in force since 6 July 2020
 (AS 2020 2611).
 SR 0.142.112.681
 SR 0.632.31
-Inserted by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders,
-Entry and Admission for Residence and Employment), in force since 6 July 2020
-(AS 2020 2611).
-SR 142.20
 
 3
 
 818.101.24
+Art. 10a12
 
 Disease Control
 
+Extension of deadlines
+
+1 Foreign nationals who have been prevented from acting within the deadlines laid
+
+down in Articles 47 or 61 FNIA13 because of measures in connection with the coronavirus may carry out the act required at any time while this Ordinance remains in
+force.
+
+2 By carrying out the required act, they shall achieve the position that would have
+
+been achieved had they acted within the prescribed deadline.
 3 If the deadlines under Articles 59b or 102a FNIA for updating biometric data in
 
 order to obtain or extend a permit cannot be met because of the coronavirus, the
@@ -216,11 +210,11 @@ Definition
 1 Medicinal products, medical devices and protective equipment (essential medical
 
 goods) that are important and urgently needed to prevent and combat the coronavirus (COVID-19) are the goods listed in Annex 4.
+
 2 The FOPH is responsible for the list, shall update the same regularly in consulta-
 
 tion with the Interdepartmental Working Group on Medical Goods in accordance
 with Article 12 and the Spiez Laboratory.
-
 3 It shall define the goods that need to be procured and how they should be used.
 
 Based on these terms of reference, the FOPH shall determine the quantities required
@@ -241,6 +235,13 @@ Interdepartmental Working Group on Medical Goods
 1 The Interdepartmental Working Group on Medical Goods shall comprise as a
 
 minimum representatives from the following federal agencies:
+
+12
+
+13
+
+4
+
 a.
 
 the FOPH;
@@ -252,6 +253,14 @@ the Therapeutic Products Division of the Federal Office for National Economic Su
 c.
 
 the Swiss Agency for Therapeutic Products (Swissmedic);
+Inserted by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders,
+Entry and Admission for Residence and Employment), in force since 6 July 2020
+(AS 2020 2611).
+SR 142.20
+
+COVID-19 Ordinance 3
+
+818.101.24
 
 d.
 
@@ -279,16 +288,12 @@ Duty to report
 1 The cantons are obliged to report on request to the CMS on the current stocks of
 
 essential medical goods in their healthcare facilities.
-4
-
-COVID-19 Ordinance 3
-
-818.101.24
 
 2 Laboratories and manufacturers and distributors of in vitro diagnostics (COVID-19
 
 tests) are obliged to report regularly to the Spiez Laboratory on their current stocks
 of such tests.
+
 3 The CMS may request details of stocks from companies that store essential medi-
 
 cal goods.
@@ -312,7 +317,7 @@ under paragraph 1 on behalf of the FOPH.
 goods to third parties.
 5 When procuring essential medical goods, the Armed Forces Pharmacy may take
 
-calculated risks and diverge from the provisions of existing directives and the Financial Budget Act of 7 October 200513 in relation to risks, such as prepayment without
+calculated risks and diverge from the provisions of existing directives and the Financial Budget Act of 7 October 200514 in relation to risks, such as prepayment without
 security or currency hedging.
 6 The Armed Forces Pharmacy manages the procured essential medical goods as
 
@@ -322,10 +327,20 @@ Art. 15
 Allocation of essential medical goods
 
 1 The cantons shall submit requests for allocation to the CMS as required.
+
+14
+
+SR 611.0
+
+5
+
+818.101.24
+
+Disease Control
+
 2 Allocation shall be made continuously based on the supply situation and the cur-
 
 rent number of cases in each canton.
-
 3 The
 
 CMS in consultation with Interdepartmental Working Group on Medical
@@ -342,18 +357,9 @@ Delivery and distribution of essential medical goods
 1 The Confederation or the third parties that it instructs shall ensure the delivery of
 
 the essential medical goods procured under Article 14 to a distribution centre for
-13
-
-SR 611.0
-
-5
-
-818.101.24
-
-Disease Control
-
 each canton. In exceptional cases, the Confederation in consultation with the cantons
 may supply eligible facilities and organisations directly.
+
 2 The cantons shall designate cantonal distribution centres for goods that are not
 
 supplied directly to the recipient, and shall give notice of these to the responsible
@@ -374,11 +380,13 @@ Costs
 1 The costs of procuring essential medical goods shall be funded in advance by the
 
 Confederation in the cases where it procures the goods.
+
 2 The cantons, charitable organisations and third parties shall notify the Confedera-
 
 tion as quickly as possible of the purchasing costs of the essential medical goods
 supplied to them where the Confederation has assumed responsibility for their
 procurement in accordance with Article 14 paragraph 1.
+
 3 The Confederation shall bear the costs of delivering the procured essential medical
 
 goods to the cantons.
@@ -393,6 +401,12 @@ Requisitioning
 
 request of the Interdepartmental Working Group on Medical Goods may require
 individual cantons or public healthcare facilities that have adequate stocks of medicinal products under Annex 4 number 1 to deliver part of their stocks to other cantons
+6
+
+COVID-19 Ordinance 3
+
+818.101.24
+
 or healthcare facilities. The cantons or healthcare facilities shall charge the recipient
 directly for the costs of the goods and their delivery at the sale price.
 2 Subject to the requirement of paragraph 1, the FDHA at the request of the Interde-
@@ -408,12 +422,6 @@ Manufacture
 Federal Council at the request of the Interdepartmental Working Group on Medical
 Goods may require manufacturers to produce essential medical goods, to prioritise
 the production of such goods or to increase production volumes.
-
-6
-
-COVID-19 Ordinance 3
-
-818.101.24
 
 2 The Confederation may contribute to the cost of production under paragraph 1
 
@@ -431,12 +439,12 @@ be placed on the market without authorisation pending Swissmedic’s decision on
 authorisation. When examining applications for authorisation, Swissmedic may
 permit a relaxation of the relevant requirements for such medicinal products under
 the law on therapeutic products on the basis of a risk-benefit analysis.
-
 2 Amendments to the authorisation for a medicinal product authorised in Switzerland
 
 containing an active substance under Annex 4 number 1 that is used to prevent and
 treat the coronavirus in Switzerland may be made immediately after filing a corresponding amendment application. Swissmedic may permit a relaxation of the relevant requirements for such amendments under the law on therapeutic products on
 the basis of a risk-benefit analysis.
+
 3 The FOPH shall regularly update the list in Annex 5 after consulting Swissmedic.
 4 Swissmedic may on the basis of a risk-benefit analysis permit changes to the manu-
 
@@ -452,9 +460,15 @@ Exceptions to the provisions on the import of medicinal products
 1 Pharmacists that have pharmaceutical responsibility in a hospital pharmacy may
 
 import non-authorised medicinal products with active substances under Annex 5 for
+
+7
+
+818.101.24
+
+Disease Control
+
 the treatment of COVID-19 patients. A company with a wholesale or import licence
 may be instructed to import such medicinal products.
-
 2 Notice of the import must be given to Swissmedic within 10 days of the arrival of
 
 goods.
@@ -470,20 +484,15 @@ Exceptions for medical devices
 
 1 In response to an application, Swissmedic may authorise the placing on the market
 
-and use of medical devices that have not undergone a conformity assessment proce7
-
-818.101.24
-
-Disease Control
-
-dure in accordance with Article 10 the Medical Devices Ordinance of 17 October
-200114 (MedDO), provided their use for preventing and combating the coronavirus
+and use of medical devices that have not undergone a conformity assessment procedure in accordance with Article 10 the Medical Devices Ordinance of 17 October
+200115 (MedDO), provided their use for preventing and combating the coronavirus
 in Switzerland is in the interests of public health or patient safety or health and
 provided, taking account of their intended purpose, their fulfilment of the essential
 requirements and their effectiveness and performance are adequately proven.
 2 When assessing the risks under paragraph 1, Swissmedic shall in particular take
 
 account of the procurement needs identified by the FOPH for preventing and combating the coronavirus in Switzerland.
+
 3 Authorisation shall be granted to the Swiss distributor or the applicant institution
 
 or healthcare facility. It may be made subject to a time limit and other conditions
@@ -505,7 +514,18 @@ used in hospitals or medical practices by persons in direct contact with patient
 6 The obligations in relation to product surveillance under the MedDO, in particular
 
 to collecting reports of incidents, continue to apply.
-Art. 2415
+Art. 2416
+
+15
+16
+
+8
+
+SR 812.213
+Repealed by No I of the O of 11 Sept. 2020 (Extension; Test Costs), with effect from
+18 Sept. 2020 (AS 2020 3695).
+
+COVID-19 Ordinance 3
 
 Chapter 3
 
@@ -515,10 +535,13 @@ Art. 25
 
 Hospitals and clinics
 
+818.101.24
+
 1 The cantons shall ensure that sufficient capacities (in particular beds and specialist
 
 staff) are available in the inpatient departments of hospitals and clinics for COVID19 patients and for other urgently required medical examinations and treatments, in
 particular in the intensive care units and the general internal medicine departments.
+
 2 For this purpose, they may require hospitals and clinics:
 
 a.
@@ -532,20 +555,7 @@ to restrict or suspend non-urgent medical procedures and treatments.
 3 The hospitals and clinics must ensure that supplies of medicinal products for
 
 COVID-19 patients and for other urgently required medical examinations and treatments is guaranteed in their outpatient and inpatient departments.
-14
-15
-
-8
-
-SR 812.213
-Repealed by No I of the O of 11 Sept. 2020 (Extension; Test Costs), with effect from
-18 Sept. 2020 (AS 2020 3695).
-
-COVID-19 Ordinance 3
-
-Art. 2616
-
-818.101.24
+Art. 2617
 
 Payment of costs for molecular-biological and serological analyses
 
@@ -554,7 +564,7 @@ Payment of costs for molecular-biological and serological analyses
 Confederation shall pay the costs of outpatient molecular-biological and
 serological analyses for Sars-CoV-2 that have been ordered by doctors for persons
 who fulfil the FOPH clinical criteria for suspicion, sampling and reporting of 24
-June 202017.
+June 202018.
 
 2 For molecular-biological analyses for Sars-CoV-2, it shall pay a maximum of 156
 francs. This covers the following cost components:
@@ -578,6 +588,22 @@ materials 5 francs.
 3 For serological analyses for Sars-CoV-2, it shall pay a maximum of 99 francs. This
 
 covers the following cost components:
+
+17
+18
+
+Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
+18 Sept. 2020 (AS 2020 3695).
+Available at www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
+Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten >
+Meldeformulare.
+
+9
+
+818.101.24
+
+Disease Control
+
 a.
 
 for taking a sample, including the doctor-patient consultation, taking a blood
@@ -600,34 +626,19 @@ materials.
 out on the same person on the same day, the Confederation shall only pay its share
 of the costs under paragraphs 2 letter a und 3 letter a and its share for the test processing, overheads and sampling materials under paragraphs 2 letter b und 3 letter b
 once.
-16
-17
-
-Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
-18 Sept. 2020 (AS 2020 3695).
-Available at www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
-Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten >
-Meldeformulare.
-
-9
-
-818.101.24
-
-Disease Control
-
 5 It shall pay the costs only if the services specified in paragraphs 1–3 are provided
 
 by the following service providers:
 a.
 
 the following service providers in accordance with the Federal Act of 18
-March 199418 on Health Insurance (Health Insurance Act):
+March 199419 on Health Insurance (Health Insurance Act):
 1. doctors,
 2. hospitals,
 3. laboratories in accordance with Article 54 paragraph 3 of the Ordinance
-of 27 June 199519 on Health Insurance (HIO) and hospital laboratories
+of 27 June 199520 on Health Insurance (HIO) and hospital laboratories
 in accordance with Article 54 paragraph 2 HIO that hold a licence under Article 16 paragraph 1 of the Epidemics Act of 28 September
-201220;
+201221;
 
 b.
 
@@ -635,7 +646,7 @@ test centres that are operated by or on behalf of the canton.
 
 6 Health insurance companies under Article 2 of the Health Insurance Oversight Act
 
-of 26 September 201421 and the military insurance are liable to pay the service
+of 26 September 201422 and the military insurance are liable to pay the service
 providers under paragraph 5 for the services in accordance with the system of tiers
 payant as defined in Article 42 paragraph 2 of the Health Insurance Act.
 7 Persons tested as specified in paragraphs 1–4 shall not be required to pay a share of
@@ -647,31 +658,11 @@ the costs in accordance with Article 64 of the Health Insurance Act.
 paragraphs 1–3 any additional costs. They must pass on any sums that directly or
 indirectly cover any part of the cost shares in accordance with paragraphs 2 and 3 to
 the reimbursement debtor.
-Art. 26a22
 
-Procedure for paying the analysis costs
-
-1 Service providers under Article 26 paragraph 5 shall send their invoice for services
-
-under Article 26 paragraphs 1–4 to the insurer. The invoice may cover only these
-services. It shall preferably be sent electronically.
-2 Service providers under Article 26 paragraph 5 shall not charge for services under
-
-Article 26 paragraphs 1–4 as Position 3186.00 of Annex 3 to the Health Insurance
-Benefits Ordinance of 29 September 199523.
-
-3 The insurer with which the person tested is insured against illness is liable under
-
-Article 26 paragraph 6. In the case of persons who are not insured in Switzerland
-insured the joint institution under Article 18 of the Health Insurance Act24 is liable.
-
-18
 19
 20
 21
 22
-23
-24
 
 10
 
@@ -679,19 +670,33 @@ SR 832.10
 SR 832.102
 SR 818.101
 SR 832.12
-Inserted by No I of the O of 24 June 2020 (AS 2020 2549). Amended by No I of the O of
-11 Sept. 2020 (Extension; Test Costs), in force since18 Sept. 2020 (AS 2020 3695).
-SR 832.112.31
-SR 832.10
 
 COVID-19 Ordinance 3
 
+Art. 26a23
+
 818.101.24
 
+Procedure for paying the analysis costs
+
+1 Service providers under Article 26 paragraph 5 shall send their invoice for services
+
+under Article 26 paragraphs 1–4 to the insurer. The invoice may cover only these
+services. It shall preferably be sent electronically.
+
+2 Service providers under Article 26 paragraph 5 shall not charge for services under
+
+Article 26 paragraphs 1–4 as Position 3186.00 of Annex 3 to the Health Insurance
+Benefits Ordinance of 29 September 199524.
+3 The insurer with which the person tested is insured against illness is liable under
+
+Article 26 paragraph 6. In the case of persons who are not insured in Switzerland
+insured the joint institution under Article 18 of the Health Insurance Act25 is liable.
 4 The insurers shall check the invoices and ascertain whether the services specified
 
 in Article 26 paragraphs 2–5 have been charged for correctly. They shall comply
 with Articles 84–84b of the Health Insurance Act in processing the data.
+
 5 At the start of January, April, July and October, beginning in October 2020, they
 
 shall notify the FOPH of the number of analyses for which they have paid service
@@ -721,7 +726,25 @@ through an independent proxy appointed by the organiser.
 2 The organiser shall decide within the period specified in Article 29 paragraph 4.
 
 Notification of the order must be given in writing or published online no later than
-four days before the event.25
+four days before the event.26
+
+23
+24
+25
+26
+
+Inserted by No I of the O of 24 June 2020 (AS 2020 2549). Amended by No I of the O of
+11 Sept. 2020 (Extension; Test Costs), in force since18 Sept. 2020 (AS 2020 3695).
+SR 832.112.31
+SR 832.10
+Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
+14 Sept. 2020 (AS 2020 3695).
+
+11
+
+818.101.24
+
+Disease Control
 
 Chapter 5
 
@@ -731,8 +754,8 @@ Art. 28
 
 Repeal of another enactment
 
-The COVID-19 Ordinance 2 of 13 March 202026 is repealed.
-Art. 28a27
+The COVID-19 Ordinance 2 of 13 March 202027 is repealed.
+Art. 28a28
 
 Transitional provision to the Amendment of 11 September 2020
 
@@ -743,34 +766,23 @@ Art. 29
 Commencement and term
 
 1 This Ordinance comes into force on 22 June 2020 at 00.00.
-25
-26
-27
+2 It applies until 13 September 2020.29
+3 ...30
+4 The term of application of this Ordinance shall be extended to 31 December
+2021.31
 
-Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
-14 Sept. 2020 (AS 2020 3695).
+27
+28
+29
+30
+31
+
+12
+
 [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213]
 Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
 18 Sept. 2020 (AS 2020 3695).
-
-11
-
-818.101.24
-
-Disease Control
-
-2 It applies until 13 September 2020.28
-3 ...29
-4 The term of application of this Ordinance shall be extended to 31 December
-2021.30
-
-28
-29
-30
-
-12
-
 Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
 Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
 Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft;
@@ -781,13 +793,13 @@ Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force sin
 COVID-19 Ordinance 3
 
 818.101.24
-Annex 131
+Annex 132
 (Art. 3 para. 2)
 
 List of high-risk countries and regions
 All states outside the Schengen area, with the exception of:
 
-31
+32
 
 –
 
@@ -874,9 +886,9 @@ Amended by No I of the FDJP O of 13 Aug. 2020, in force since 16 Aug. 2020
 
 Disease Control
 
-Annex 232
+Annex 233
 
-32
+33
 
 14
 
@@ -897,7 +909,7 @@ Restrictions on cross-border passenger transport
 
 Disease Control
 
-Annex 433
+Annex 434
 (Art. 11 para. 1, 19 para. 1 and 21 para. 2)
 
 List of important medicinal products, medical devices and
@@ -930,7 +942,7 @@ substances
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
 26. Meropenem
-33
+34
 
 16
 
