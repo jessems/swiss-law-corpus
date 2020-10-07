@@ -4,8 +4,8 @@ sr: "784.402"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/349"
 title: "Ordonnance du 20 mai 2020 sur des mesures transitoires en faveur des médias électroniques en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 médias électroniques)"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/349/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-349-20200601-fr-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/349/20201008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-349-20201008-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordonnance
 sur des mesures transitoires en faveur des médias
 électroniques en lien avec le coronavirus (COVID-19)
 (Ordonnance COVID-19 médias électroniques)
-du 20 mai 2020 (Etat le 1er juin 2020)
+du 20 mai 2020 (Etat le 8 octobre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,
+vu l’art. 14 de la loi COVID-19 du 25 septembre 20201,2
 arrête:
 
 Art. 1
@@ -40,7 +40,7 @@ le financement des services de base de l’agence nationale de presse Keystone-A
 
 mesures prévues dans la présente ordonnance complètent les mesures de
 soutien prévues par la loi fédérale du 24 mars 2006 sur la radio et la télévision
-(LRTV)2.
+(LRTV)3.
 
 Art. 2
 
@@ -54,12 +54,32 @@ a.
 diffuseurs de programmes de radio commerciaux titulaires d’une concession
 de radiocommunication OUC pour la diffusion de leur programme de radio
 dans une zone de desserte définie à l’annexe 1 de l’ordonnance du 9 mars
-2007 sur la radio et la télévision (ORTV)3;
+2007 sur la radio et la télévision (ORTV)4;
 
 b.
 
-diffuseurs de programmes de radio complémentaires à but non lucratif titulaires d’une concession au sens de l’art 38, al. 1, let. b, LRTV4 dans une
+diffuseurs de programmes de radio complémentaires à but non lucratif titulaires d’une concession au sens de l’art 38, al. 1, let. b, LRTV5 dans une
 zone de desserte définie à l’annexe 1 de l’ORTV;
+
+RO 2020 1769
+1
+RS 818.102
+2
+Nouvelle teneur selon le ch. I 5 de l’O du 7 oct. 2020 inscrivant les ordonnances
+COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020
+(RO 2020 3971).
+3
+RS 784.40
+4
+RS 784.401
+5
+RS 784.40
+
+1
+
+784.402
+
+Télécommunications
 
 c.
 
@@ -67,22 +87,7 @@ diffuseurs de programmes de télévision titulaires d’une concession au sens
 de l’art. 38, al. 1, let. a, LRTV dans une zone de desserte définie à
 l’annexe 2 de l’ORTV;
 
-RO 2020 1769
-1
-RS 101
-2
-RS 784.40
-3
-RS 784.401
-4
-RS 784.40
-
-1
-
-784.402
 d.
-
-Télécommunications
 
 diffuseurs de programmes de télévision régionaux annoncés à l’OFCOM en
 vertu de l’art. 3 LRTV, proposant une offre d’information actuelle avérée et
@@ -112,7 +117,7 @@ Financement et montant des contributions
 1 Pour le financement des mesures transitoires énoncées à l’art. 2, al. 1, le produit
 
 non utilisé de la redevance de radio-télévision conformément à l’art. 40, al. 3,
-ORTV5, jusqu’à concurrence d’un montant de 30 millions de francs, est mis à disposition.
+ORTV6, jusqu’à concurrence d’un montant de 30 millions de francs, est mis à disposition.
 2 Les fonds sont utilisés comme suit:
 
 a.
@@ -136,8 +141,7 @@ doivent être restitués.
 4 Pour le financement des mesures transitoires énoncées à l’art. 3, au maximum
 
 10 millions de francs provenant du produit non utilisé de la redevance de radiotélévision conformément à l’art. 40, al. 3, ORTV sont mis à disposition.
-
-5
+6
 
 2
 
