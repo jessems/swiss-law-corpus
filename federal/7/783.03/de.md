@@ -4,8 +4,8 @@ sr: "783.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/348"
 title: "Verordnung vom 20. Mai 2020 über Übergangsmassnahmen zugunsten der Printmedien im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung Printmedien)"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20200601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-348-20200601-de-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20201008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-348-20201008-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Verordnung
 über Übergangsmassnahmen zugunsten der Printmedien
 im Zusammenhang mit dem Coronavirus
 (Covid-19-Verordnung Printmedien)
-vom 20. Mai 2020 (Stand am 1. Juni 2020)
+vom 20. Mai 2020 (Stand am 8. Oktober 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 14 des Covid-19-Gesetzes vom 25. September 20201,2
 verordnet:
 
 Art. 1
@@ -35,8 +35,8 @@ Diese Verordnung gilt für folgende abonnierte Zeitungen:
 a.
 
 Zeitungen nach Artikel 16 Absatz 4 Buchstabe a des Postgesetzes vom
-17. Dezember 20102 (PG) in Verbindung mit Artikel 36 Absätze 1 und 2 der
-Postverordnung vom 29. August 20123 (VPG);
+17. Dezember 20103 (PG) in Verbindung mit Artikel 36 Absätze 1 und 2 der
+Postverordnung vom 29. August 20124 (VPG);
 
 b.
 
@@ -59,19 +59,15 @@ b.
 
 5 Millionen Franken für die Zeitungen nach Artikel 2 Buchstabe b.
 
-2 Die Beiträge werden zur Finanzierung von befristeten Übergangsmassnahmen und
-
-unabhängig von der Zustellermässigung nach Artikel 16 Absatz 4 Buchstabe a PG4
-geleistet.
 AS 2020 1765
 1
-SR 101
+SR 818.102
 2
-SR 783.0
+Fassung gemäss Ziff. I 4 der V vom 7. Okt. 2020 über die Abstützung der Covid-19Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
 3
-SR 783.01
-4
 SR 783.0
+4
+SR 783.01
 
 1
 
@@ -79,6 +75,10 @@ SR 783.0
 
 Post
 
+2 Die Beiträge werden zur Finanzierung von befristeten Übergangsmassnahmen und
+
+unabhängig von der Zustellermässigung nach Artikel 16 Absatz 4 Buchstabe a PG5
+geleistet.
 3 Sie werden nur geleistet, wenn sich die betreffende Herausgeberin oder der betreffende Herausgeber gegenüber dem Bundesamt für Kommunikation (BAKOM)
 schriftlich verpflichtet, für das Geschäftsjahr 2020 keine Dividende auszuschütten.
 
@@ -115,11 +115,23 @@ nach Artikel 2.
 4 Die Schweizerische Post meldet dem BAKOM die Zustellkosten nach Artikel 4 für
 
 die Tageszustellung der Zeitungen nach Artikel 2. Die allfällige Zustellermässigung
-nach Artikel 16 Absatz 4 Buchstabe a PG5 ist separat auszuweisen.
+nach Artikel 16 Absatz 4 Buchstabe a PG6 ist separat auszuweisen.
 5 Das BAKOM überweist der Schweizerischen Post die Beiträge nach dieser Verordnung. Die Schweizerische Post schreibt diese Beiträge den Herausgeberinnen
 und Herausgebern von Zeitungen nach Artikel 2 auf der nächsten Rechnung gut.
 
+5
+6
+
+2
+
+SR 783.0
+SR 783.0
+
+Covid-19-Verordnung Printmedien
+
 Art. 6
+
+783.03
 
 Vollzug
 
@@ -128,17 +140,8 @@ Vollzug
 Absatz 3 einhält. Hält sie oder er die Bedingung nicht ein, so verpflichtet das
 BAKOM die Herausgeberin oder den Herausgeber, die nach dieser Verordnung
 erhaltenen Beiträge zurückzuzahlen.
-5
-
-2
-
-SR 783.0
-
-Covid-19-Verordnung Printmedien
 
 Art. 7
-
-783.03
 
 Inkrafttreten und Geltungsdauer
 
