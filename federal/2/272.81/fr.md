@@ -4,8 +4,8 @@ sr: "272.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/234"
 title: "Ordonnance du 16 avril 2020 instaurant des mesures en lien avec le coronavirus dans le domaine de la justice et du droit procédural (Ordonnance COVID-19 justice et droit procédural)"
 lang: "fr"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/234/20200926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-234-20200926-fr-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/234/20201008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-234-20201008-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ dans le domaine de la justice et du droit procédural
 272.81
 
 (Ordonnance COVID-19 justice et droit procédural)
-du 16 avril 2020 (Etat le 26 septembre 2020)
+du 16 avril 2020 (Etat le 8 octobre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,2
+vu l’art. 7 de la loi COVID-19 du 25 septembre 20201,2
 arrête:
 
 Section 1
@@ -58,9 +58,11 @@ de l’audience par vidéoconférence;
 
 RO 2020 1229
 1
-RS 101
+RS 818.102
 2
-Depuis le 26 sept. 2020: vu l’art. 7 de la L COVID-19 du 25 sept. 2020 (RS 818.102).
+Nouvelle teneur selon le ch. I 2 de l’O du 7 oct. 2020 inscrivant les ordonnances
+COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020
+(RO 2020 3971).
 3
 RS 272
 
