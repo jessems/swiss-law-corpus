@@ -4,8 +4,8 @@ sr: "784.402"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/349"
 title: "Ordinanza del 20 maggio 2020 concernente misure transitorie a favore dei media elettronici legate al coronavirus (COVID-19) (Ordinanza COVID-19 media elettronici)"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/349/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-349-20200601-it-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/349/20201008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-349-20201008-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordinanza
 concernente misure transitorie a favore
 dei media elettronici legate al coronavirus (COVID-19)
 (Ordinanza COVID-19 media elettronici)
-del 20 maggio 2020 (Stato 1° giugno 2020)
+del 20 maggio 2020 (Stato 8 ottobre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1,
+visto l’articolo 14 della legge COVID-19 del 25 settembre 20201,2
 ordina:
 
 Art. 1
@@ -37,7 +37,7 @@ il finanziamento dei servizi base dell’agenzia di stampa nazionale KeystoneATS
 
 2 Le misure ai sensi della presente ordinanza completano le misure di sostegno
 
-secondo la legge federale del 24 marzo 20062 sulla radiotelevisione (LRTV).
+secondo la legge federale del 24 marzo 20063 sulla radiotelevisione (LRTV).
 Art. 2
 
 Pagamento unico alle emittenti radiotelevisive
@@ -48,12 +48,12 @@ mento unico alle seguenti emittenti radiotelevisive:
 a.
 
 emittenti radiofoniche commerciali titolari di una concessione di radiocomunicazione OUC per la diffusione del proprio programma radiofonico in
-una zona di copertura secondo l’allegato 1 dell’ordinanza del 9 marzo 20073
+una zona di copertura secondo l’allegato 1 dell’ordinanza del 9 marzo 20074
 sulla radiotelevisione (ORTV);
 
 b.
 
-emittenti di programmi radiofonici complementari senza scopo di lucro, titolari di una concessione secondo l’articolo 38 capoverso 1 lettera b LRTV4 in
+emittenti di programmi radiofonici complementari senza scopo di lucro, titolari di una concessione secondo l’articolo 38 capoverso 1 lettera b LRTV5 in
 una zona di copertura secondo l’allegato 1 ORTV;
 
 c.
@@ -62,12 +62,15 @@ emittenti televisive titolari di una concessione secondo l’articolo 38 capover
 
 RU 2020 1769
 1
-RS 101
+RS 818.102
 2
-RS 784.40
+Nuovo testo giusta il n. I 5 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19
+alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
 3
-RS 784.401
+RS 784.40
 4
+RS 784.401
+5
 RS 784.40
 
 1
@@ -106,7 +109,7 @@ Finanziamento e importo dei contributi
 1 Per il finanziamento delle misure transitorie di cui all’articolo 2 capoverso 1 sono a
 
 disposizione i proventi sinora non utilizzati del canone radiotelevisivo secondo
-l’articolo 40 capoverso 3 ORTV5 per un importo di 30 milioni di franchi.
+l’articolo 40 capoverso 3 ORTV6 per un importo di 30 milioni di franchi.
 2 I mezzi sono utilizzati per:
 
 a.
@@ -131,7 +134,7 @@ guadagno e gli importi corrispondenti devono essere restituiti.
 
 ne al massimo 10 milioni di franchi della quota dei proventi del canone radiotelevisivo non utilizzata finora secondo l’articolo 40 capoverso 3 ORTV.
 
-5
+6
 
 2
 
