@@ -4,20 +4,22 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordinanza del 20 marzo 2020 sui provvedimenti in caso di perdita di guadagno in relazione con il coronavirus (COVID-19) (Ordinanza COVID-19 perdita di guadagno)"
 lang: "it"
-version: "2020-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20200917/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-167-20200917-it-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20201008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-167-20201008-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-830.31
 Ordinanza
 sui provvedimenti in caso di perdita di guadagno in
 relazione con il coronavirus (COVID-19)
+
+830.31
+
 (Ordinanza COVID-19 perdita di guadagno)
-del 20 marzo 2020 (Stato 17 settembre 2020)
+del 20 marzo 2020 (Stato 8 ottobre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1,2
+visto l’articolo 15 della legge COVID-19 del 25 settembre 20201,2
 ordina:
 
 Sezione 1: Applicabilità della LPGA
@@ -55,10 +57,10 @@ altre persone.5
 
 RU 2020 871
 1
-RS 101
+RS 818.102
 2
-A partire dal 26 settembre 2020: visto l’articolo 15 della legge COVID 19 del
-25 settembre 2020 (RS 818.102).
+Nuovo testo giusta il n. I 7 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19
+alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
 3
 RS 830.1
 4
@@ -106,10 +108,11 @@ custodia è stata messa in quarantena.11
 
 dimenti nel settore del traffico internazionale viaggiatori del 2 luglio 202012 non
 sussiste alcun diritto all’indennità.13
-3 I lavoratori indipendenti ai sensi dell’articolo 12 LPGA hanno diritto all’indennità,
+3I
 
-alla condizione di cui al capoverso 1bis lettera c se devono interrompere la loro
-attività lucrativa a causa della chiusura di imprese o del divieto di svolgere manifestazioni ordinati secondo l’articolo 6 capoverso 2 lettera a o b oppure 40 LEp.14
+lavoratori indipendenti ai sensi dell’articolo 12 LPGA e le persone di cui
+all’articolo 31 capoverso 3 lettere b e c della legge del 25 giugno 198214 sull’assicurazione contro la disoccupazione (LADI) hanno diritto all’indennità, alla condizione
+di cui al capoverso 1bis lettera c, se:
 
 6
 7
@@ -136,30 +139,86 @@ RS 818.101.27
 Introdotto dall’art. 6 n. 2 dell’O del 2 lug. 2020 sui provvedimenti per combattere il
 coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal
 6 lug. 2020 (RU 2020 2737).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020
-(RU 2020 3705).
+RS 837.0
 
 Ordinanza COVID-19 perdita di guadagno
 
 830.31
 
-3bis ...15
-3ter ...16
+a.
+
+devono interrompere la loro attività lucrativa a causa di provvedimenti ordinati dalle autorità per combattere l’epidemia di COVID-19; e
+
+b.
+
+subiscono una perdita di guadagno o salariale.15
+
+3bis I
+
+lavoratori indipendenti ai sensi dell’articolo 12 LPGA e le persone di cui
+all’articolo 31 capoverso 3 lettere b e c LADI che non rientrano nel campo d’applicazione del capoverso 3 hanno diritto all’indennità, alla condizione di cui al capoverso 1bis lettera c, se:
+a.
+
+la loro attività lucrativa è limitata in modo considerevole a causa di provvedimenti ordinati dalle autorità per combattere l’epidemia di COVID-19;
+
+b.
+
+subiscono una perdita di guadagno o salariale; e
+
+c.
+
+nel 2019 hanno conseguito con questa attività un reddito soggetto all’AVS di
+almeno 10 000 franchi; questa condizione vale per analogia anche se hanno
+avviato l’attività dopo il 2019; se l'attività non è stata svolta per un anno intero, questa condizione va adempiuta in proporzione alla durata dell'attività.16
+
+3ter L’attività lucrativa è ritenuta limitata in modo considerevole, se si è registrata
+una diminuzione della cifra d’affari mensile pari almeno al 55 per cento rispetto alla
+cifra d’affari mensile media degli anni 2015–2019. Se l’attività è stata avviata dopo
+il 2015 e prima del 2020, è determinante la media del periodo di attività effettivo. Le
+persone che hanno avviato la loro attività lucrativa dopo il 2019 devono dimostrare
+di aver subito una diminuzione della cifra d’affari mensile pari almeno al
+55 per cento rispetto alla cifra d’affari mensile media di almeno tre mesi; fa stato la
+media dei tre mesi con le cifre d’affari più elevate.17
 4 L’indennità è sussidiaria rispetto a tutte le prestazioni di assicurazioni sociali e
 
-assicurazioni secondo la legge del 2 aprile 190817 sul contratto d’assicurazione
-nonché ai pagamenti effettuati dai datori di lavoro in virtù dell’obbligo di continuare
-a versare il salario.
-5 ...18
+assicurazioni secondo la legge del 2 aprile 190818 sul contratto d’assicurazione.
+Questo non vale per le prestazioni secondo l’articolo 12 della legge COVID-19 del
+25 settembre 2020.19
+5 ...20
 6 Entrambi i genitori possono avere diritto all’indennità a causa della cessazione
 della custodia dei figli da parte di terzi. Il diritto può tuttavia essere fatto valere
 soltanto per un’indennità giornaliera per giorno di lavoro.
 7 I genitori affilianti hanno diritto all’indennità, se si sono assunti gratuitamente e
 durevolmente le spese di mantenimento ed educazione dell’affiliato.
+
+15
+16
+17
+18
+19
+20
+
+Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020
+(RU 2020 4571).
+Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1257). Nuovo testo giusta il n. I
+dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+Introdotto dal n. I dell’O del 1° lug. 2020 (RU 2020 2729). Nuovo testo giusta il n. I
+dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+RS 221.229.1
+Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020
+(RU 2020 4571).
+Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
+
+3
+
+830.31
+
+Parte generale del diritto delle assicurazioni sociali
+
 8 Se una persona ha diritto all’indennità in virtù di più provvedimenti della LEp, è
 
 versata soltanto un’indennità giornaliera.
-Art. 319
+Art. 321
 
 Inizio e fine del diritto, numero massimo di indennità giornaliere
 
@@ -171,13 +230,11 @@ ordinata alla persona prevista per la custodia dei figli.
 
 nasce con l’inizio della quarantena ordinata alla persona esercitante l’attività lucrativa o a suo figlio. Sono versate al massimo dieci indennità giornaliere per caso di
 quarantena.
-3 Per gli aventi diritto di cui all’articolo 2 capoverso 3, il diritto nasce con l’inizio
+3 Per gli aventi diritto di cui all’articolo 2 capoverso 3 o 3bis, il diritto nasce con
+l’inizio del provvedimento ordinato dalle autorità.22
+4 Per gli aventi diritto di cui all’articolo 2 capoverso 1bis lettera a numero 1, capover-
 
-del provvedimento ordinato dalle autorità o con l’inizio del divieto di svolgere
-manifestazioni.
-4 Per gli aventi diritto di cui all’articolo 2 capoverso 1bis lettera a numero 1 o capo-
-
-verso 3, il diritto si estingue con la revoca del provvedimento ordinato.
+so 3 o 3bis, il diritto si estingue con la revoca del provvedimento ordinato.23
 Art. 4
 
 Forma dell’indennità e numero delle indennità giornaliere
@@ -185,27 +242,7 @@ Forma dell’indennità e numero delle indennità giornaliere
 1 L’indennità è versata sotto forma di indennità giornaliera.
 2 Ogni cinque indennità giornaliere sono versate due ulteriori indennità giornaliere.
 
-15
-16
-17
-18
-19
-
-Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1257). Abrogato dal n. I dell’O
-dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
-Introdotto dal n. I dell’O del 1° lug. 2020 (RU 2020 2729). Abrogato dal n. I dell’O
-dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
-RS 221.229.1
-Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020
-(RU 2020 3705).
-
-3
-
-830.31
 Art. 5
-
-Parte generale del diritto delle assicurazioni sociali
 
 Importo e calcolo dell’indennità
 
@@ -214,30 +251,75 @@ Importo e calcolo dell’indennità
 lucrativa conseguito prima dell’inizio del diritto all’indennità.
 2 All’accertamento del reddito è applicabile per analogia l’articolo 11 capoverso 1
 
-della legge del 25 settembre 195220 sulle indennità di perdita di guadagno.21
-2bis Agli aventi diritto di cui all’articolo 2 capoverso 1bis lettera b numero 2 o capo-
+della legge del 25 settembre 195224 sulle indennità di perdita di guadagno.25
+2bis Ai lavoratori indipendenti aventi diritto di cui all’articolo 2 capoverso 1bis lette-
 
-verso 3 che hanno già percepito un’indennità in virtù della presente ordinanza nella
-versione vigente fino al 16 settembre 2020, si applica la medesima base di calcolo.22
+ra b numero 2, capoverso 3 o 3bis che hanno già percepito un’indennità in virtù della
+presente ordinanza nella versione vigente fino al 16 settembre 2020 si applica la
+medesima base di calcolo.26
 2ter Per il calcolo dell’indennità dei lavoratori indipendenti aventi diritto di cui
-all’articolo 2 capoverso 1bis lettera b numero 2 o capoverso 3, è determinante il
-reddito soggetto all’AVS nel 2019. Dopo la fissazione dell’indennità non si può
-procedere a un nuovo calcolo della stessa fondandosi su una base di calcolo più
-recente.23
-3 L’indennità ammonta al massimo a 196 franchi al giorno.
-4 ...24
+all’articolo 2 capoverso 1bis lettera b numero 2, capoverso 3 o 3bis è determinante il
+reddito soggetto all’AVS conseguito nel 2019. Dopo la fissazione dell’indennità non
 
-Art. 625
+21
+22
+23
+24
+25
+26
+
+4
+
+Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020
+(RU 2020 3705).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020
+(RU 2020 4571).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020
+(RU 2020 4571).
+RS 834.1
+Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020
+(RU 2020 3705).
+Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I
+dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+
+Ordinanza COVID-19 perdita di guadagno
+
+830.31
+
+si può procedere a un nuovo calcolo della stessa fondandosi su una base di calcolo
+più recente.27
+2quater Per il calcolo dell’indennità dei salariati ai sensi dell’articolo 10 LPGA28, è
+determinante la perdita salariale derivante dai provvedimenti ordinati dalle autorità
+per combattere l’epidemia di COVID-19. L’indennità giornaliera ammonta
+all’80 per cento della perdita salariale.29
+3 L’indennità ammonta al massimo a 196 franchi al giorno.
+4 ...30
+
+Art. 631
 
 Estinzione del diritto all’indennità
 
-In deroga all’articolo 24 capoverso 1 LPGA26, il diritto alle indennità si estingue il
-31 dicembre 2021.
-Art. 727
+In deroga all’articolo 24 capoverso 1 LPGA32, il diritto all’indennità si estingue il
+30 giugno 2021.
+Art. 733
 
 Esercizio del diritto
 
 1 Il diritto all’indennità deve essere esercitato dall’avente diritto.
+1bis Le persone di cui all’articolo 2 capoverso 3bis esercitano il diritto all’indennità
+come segue:
+
+a.
+
+per ogni mese per cui richiedono l’indennità indicano la cifra d’affari nonché
+la cifra d’affari mensile media del periodo di riferimento secondo l’articolo 2
+capoverso 3ter;
+
+b.
+
+illustrano a causa di quale provvedimento ordinato dalle autorità per combattere l’epidemia di COVID-19 è dovuta la diminuzione della loro cifra
+d’affari.34
+
 2 In caso di continuazione del pagamento del salario da parte del datore di lavoro, il
 
 diritto può essere esercitato da quest’ultimo.
@@ -247,48 +329,52 @@ Fissazione e pagamento
 
 1 L’indennità è versata all’avente diritto.
 2 L’indennità è versata mensilmente e posticipatamente.
-3 L’indennità è fissata e pagata dalla cassa di compensazione AVS che era compe-
 
-tente per la riscossione dei contributi AVS prima della nascita del diritto all’indennità.
-20
-21
-22
-23
-24
-25
-26
 27
+28
+29
+30
+31
+32
+33
+34
 
-4
-
-RS 834.1
-Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020
-(RU 2020 3705).
-Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
-Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
+Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I
+dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+RS 830.1
+Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
-Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020
-(RU 2020 3705).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020
+(RU 2020 4571).
 RS 830.1
 Nuovo testo giusta il n. I dell’O del 16 apr. 2020, in vigore dal 17 mar. 2020
 (RU 2020 1257).
+Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 
-Ordinanza COVID-19 perdita di guadagno
+5
 
 830.31
 
+Parte generale del diritto delle assicurazioni sociali
+
+3 L’indennità è fissata e pagata dalla cassa di compensazione AVS che era compe-
+
+tente per la riscossione dei contributi AVS prima della nascita del diritto all’indennità.
 4 Se entrambi i genitori ricevono un’indennità, è competente un’unica cassa di
 compensazione.
 5 L’indennità
 
 è fissata mediante la procedura semplificata di cui all’articolo 51
-LPGA28. Questa disposizione è applicabile, in deroga all’articolo 49 capoverso 1
+LPGA35. Questa disposizione è applicabile, in deroga all’articolo 49 capoverso 1
 LPGA, anche alle indennità di notevole entità.
-Art. 8a29
+Art. 8a36
 
 Riesame periodico
 
-Le condizioni per il diritto all’indennità sono riesaminate a intervalli regolari.
+1 Le condizioni per il diritto all’indennità sono riesaminate a intervalli regolari.
+2 A tal fine, le casse di compensazione AVS possono effettuare controlli a campione,
+
+direttamente o facendo ricorso a periti esterni.37
 Art. 9
 
 Contributi alle assicurazioni sociali
@@ -319,10 +405,10 @@ Art. 10
 Esecuzione e finanziamento
 
 1 L’esecuzione dell’indennità compete alle casse di compensazione AVS.
-2 L’indennità e le spese di esecuzione sostenute dalle casse di compensazione sono
-finanziate dalla Confederazione.
+2 L’indennità, le spese di esecuzione sostenute dalle casse di compensazione e le
+spese per il riesame periodico e i controlli a campione sono finanziate dalla Confederazione.38
 
-Art. 10a30
+Art. 10a39
 
 Vigilanza e controllo
 
@@ -330,36 +416,51 @@ Vigilanza e controllo
 
 presente ordinanza. Le casse di compensazione AVS e i loro mandatari devono
 fornire all’UFAS e alle altre autorità di vigilanza le informazioni di cui essi necessitano per adempiere i loro compiti.
+35
+36
+37
+38
+39
+
+6
+
+RS 830.1
+Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
+Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020
+(RU 2020 4571).
+Introdotto dal n. I dell’O del 16 apr. 2020, in vigore dal 17 mar. 2020 (RU 2020 1257).
+
+Ordinanza COVID-19 perdita di guadagno
+
+830.31
+
 2 Il Controllo federale delle finanze collabora con l’UFAS per determinare i rischi ed
 evitare versamenti indebiti di prestazioni. Può procedere in modo mirato a controlli
 presso le casse di compensazione AVS e, a tal fine, ha accesso ai dati necessari
 concernenti l’indennità di perdita di guadagno per COVID-19.
 
-28
-29
-30
+Art. 10b40
 
-RS 830.1
-Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
-Introdotto dal n. I dell’O del 16 apr. 2020, in vigore dal 17 mar. 2020 (RU 2020 1257).
+Rilevazioni statistiche
 
-5
+1 A fini statistici le casse di compensazione AVS forniscono all’Ufficio centrale di
 
-830.31
-Art. 10b31
+compensazione (UCC) dati sull’indennità di perdita di guadagno per il COVID-19.
+2 L’UCC trasmette a tal fine i dati all’UFAS.
 
-Parte generale del diritto delle assicurazioni sociali
+Art. 10c41
 
-Disposizione transitoria della modifica dell’11 settembre 2020
+Disposizioni transitorie della modifica del 4 novembre 2020
 
-1 In deroga all’articolo 24 capoverso 1 LPGA32, il diritto alle indennità dovute in
+1 In deroga all’articolo 24 capoverso 1 LPGA42, il diritto alle indennità dovute in
 
-virtù dell’articolo 2 capoverso 1bis lettera a numero 2 della presente ordinanza nella
-versione vigente fino al 16 settembre 2020 si estingue il 31 dicembre 2021.
+virtù dell’articolo 2 capoverso 1bis lettera a numero 1 o 2 della presente ordinanza
+nella versione vigente fino al 16 settembre 2020 si estingue il 30 giugno 2021.
 2 In deroga all’articolo 24 capoverso 1 LPGA, il diritto ad altre indennità dovute in
 
 virtù della presente ordinanza nella versione vigente fino al 16 settembre 2020 è
-estinto. Le persone che, all’entrata in vigore della modifica dell’11 settembre 2020,
+estinto. Le persone che all’entrata in vigore della modifica del 4 novembre 2020
 avevano diritto a tali indennità e che intendono esercitare il diritto a indennità in
 virtù della presente ordinanza nella versione in vigore dal 17 settembre 2020 devono
 presentare una nuova richiesta.
@@ -368,22 +469,34 @@ Art. 11
 Entrata in vigore e durata di validità
 
 1 La presente ordinanza entra retroattivamente in vigore il 17 marzo 2020.
-2 Si applica fino al 16 settembre 2020.33
-3 ...34
-4 La durata di validità è prorogata sino al 31 dicembre 2021.35
+2 ...43
+3 ...44
+4 ...45
+5 Si applica fino al 30 giugno 2021.46
 
-31
-32
-33
-34
-35
+40
+41
+42
+43
+44
+45
+46
 
-6
-
-Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
+Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I
+dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 RS 830.1
-Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 23 apr. 2020
-(RU 2020 1335).
+Abrogato dal n. I dell’O del 4 nov. 2020, con effetto dal 17 set. 2020 (RU 2020 4571).
 Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1257). Abrogato dal n. I dell’O del
 22 apr. 2020, con effetto dal 23 apr. 2020 (RU 2020 1335).
-Introdotto dal n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
+Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Abrogato dal n. I dell’O del 4
+nov. 2020, con effetto dal 17 set. 2020 (RU 2020 4571).
+Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
+
+7
+
+830.31
+
+8
+
+Parte generale del diritto delle assicurazioni sociali
