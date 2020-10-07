@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200918/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200918-it-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201008-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 18 settembre 2020)
+del 19 giugno 2020 (Stato 8 ottobre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1,2
+visti gli articoli 3 e 8 della legge COVID-19 del 25 settembre 20201,2
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -56,10 +56,10 @@ Paesi o regioni a rischio, nonché l’importazione e l’esportazione di merci;
 
 RU 2020 2195
 1
-RS 101
+RS 818.102
 2
-A partire dal 26 settembre 2020: visti gli articoli 3 e 8 della legge COVID 19 del
-25 settembre 2020 (RS 818.102).
+Nuovo testo giusta il n. I 6 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19
+alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
 
 1
 
