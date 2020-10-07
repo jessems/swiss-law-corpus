@@ -4,8 +4,8 @@ sr: "783.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/348"
 title: "Ordinanza del 20 maggio 2020 concernente misure transitorie a favore dei media stampati legate al coronavirus (COVID-19) (Ordinanza COVID-19 media stampati)"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20200601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-348-20200601-it-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20201008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-348-20201008-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordinanza
 concernente misure transitorie a favore dei media stampati
 legate al coronavirus (COVID-19)
 (Ordinanza COVID-19 media stampati)
-del 20 maggio 2020 (Stato 1° giugno 2020)
+del 20 maggio 2020 (Stato 8 ottobre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1,
+visto l’articolo 14 della legge COVID-19 del 25 settembre 20201,2
 ordina:
 
 Art. 1
@@ -35,8 +35,8 @@ La presente ordinanza si applica ai seguenti giornali in abbonamento:
 a.
 
 i giornali secondo l’articolo 16 capoverso 4 lettera a della legge del
-17 dicembre 20102 sulle poste (LPO) in combinato disposto con l’articolo 36
-capoversi 1 e 2 dell’ordinanza del 29 agosto 20123 sulle poste (OPO);
+17 dicembre 20103 sulle poste (LPO) in combinato disposto con l’articolo 36
+capoversi 1 e 2 dell’ordinanza del 29 agosto 20124 sulle poste (OPO);
 
 b.
 
@@ -57,18 +57,16 @@ b.
 
 5 milioni di franchi per i giornali di cui all’articolo 2 lettera b.
 
-2 I contributi sono versati per il finanziamento di misure transitorie temporanee e
-
-sono indipendenti dalla riduzione per la distribuzione secondo l’articolo 16 capoverso 4 lettera a LPO4.
 RU 2020 1765
 1
-RS 101
+RS 818.102
 2
-RS 783.0
+Nuovo testo giusta il n. I 4 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19
+alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
 3
-RS 783.01
-4
 RS 783.0
+4
+RS 783.01
 
 1
 
@@ -76,6 +74,8 @@ RS 783.0
 
 Posta
 
+2 I contributi sono versati per il finanziamento di misure transitorie temporanee e
+sono indipendenti dalla riduzione per la distribuzione secondo l’articolo 16 capoverso 4 lettera a LPO5.
 3 Sono versati unicamente se gli editori in questione si impegnano per scritto nei
 
 confronti dell’Ufficio federale delle comunicazioni (UFCOM) a non versare dividendi per l’esercizio 2020.
@@ -111,13 +111,25 @@ al sostegno.
 4 La Posta Svizzera segnala all’UFCOM i costi di cui all’articolo 4 sostenuti per la
 
 distribuzione regolare dei giornali di cui all’articolo 2. Un’eventuale riduzione per la
-distribuzione secondo l’articolo 16 capoverso 4 lettera a LPO5 va documentata
+distribuzione secondo l’articolo 16 capoverso 4 lettera a LPO6 va documentata
 separatamente.
 5 L’UFCOM versa alla Posta Svizzera i contributi conformemente alla presente
 ordinanza. La Posta Svizzera accredita tali contributi agli editori dei giornali di cui
 all'articolo 2 sulla fattura successiva.
 
+5
+6
+
+2
+
+RS 783.0
+RS 783.0
+
+Ordinanza COVID-19 media stampati
+
 Art. 6
+
+783.03
 
 Esecuzione
 
@@ -125,18 +137,7 @@ Esecuzione
 2 Verifica se l’editore rispetta la condizione di cui all’articolo 3 capoverso 3. Se
 
 questa non viene rispettata, l’UFCOM obbliga l’editore a restituire gli importi ricevuti ai sensi della presente ordinanza.
-
-5
-
-2
-
-RS 783.0
-
-Ordinanza COVID-19 media stampati
-
 Art. 7
-
-783.03
 
 Entrata in vigore e durata di validità
 

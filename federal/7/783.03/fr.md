@@ -4,8 +4,8 @@ sr: "783.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/348"
 title: "Ordonnance du 20 mai 2020 sur des mesures transitoires en faveur de la presse écrite en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 la presse écrite)"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20200601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-348-20200601-fr-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20201008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-348-20201008-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordonnance
 sur des mesures transitoires en faveur de la presse écrite
 en lien avec le coronavirus (COVID-19)
 (Ordonnance COVID-19 presse écrite)
-du 20 mai 2020 (Etat le 1er juin 2020)
+du 20 mai 2020 (Etat le 8 octobre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,
+vu l’art. 14 de la loi COVID-19 du 25 septembre 20201,2
 arrête:
 
 Art. 1
@@ -35,8 +35,8 @@ La présente ordonnance s’applique aux journaux en abonnement suivants:
 a.
 
 les journaux visés à l’art. 16, al. 4, let. a, de la loi du 17 décembre 2010 sur
-la poste (LPO)2, en relation avec l’art. 36, al. 1 et 2, de l’ordonnance du
-29 août 2012 sur la poste (OPO)3;
+la poste (LPO)3, en relation avec l’art. 36, al. 1 et 2, de l’ordonnance du
+29 août 2012 sur la poste (OPO)4;
 
 b.
 
@@ -59,19 +59,17 @@ b.
 
 5 millions de francs en faveur des journaux visés à l’art. 2, let. b.
 
-2 Les contributions sont accordées en vue du financement de mesures transitoires
-
-temporaires et indépendamment du rabais pour la distribution visé à l’art. 16, al. 4,
-let. a, LPO4.
 RO 2020 1765
 1
-RS 101
+RS 818.102
 2
-RS 783.0
+Nouvelle teneur selon le ch. I 4 de l’O du 7 oct. 2020 inscrivant les ordonnances
+COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020
+(RO 2020 3971).
 3
-RS 783.01
-4
 RS 783.0
+4
+RS 783.01
 
 1
 
@@ -79,6 +77,10 @@ RS 783.0
 
 Poste
 
+2 Les contributions sont accordées en vue du financement de mesures transitoires
+
+temporaires et indépendamment du rabais pour la distribution visé à l’art. 16, al. 4,
+let. a, LPO5.
 3 Elles ne sont versées que si l’éditeur concerné s’engage par écrit vis-à-vis de
 
 l’Office fédéral de la communication (OFCOM) à ne pas verser de dividendes pour
@@ -119,7 +121,7 @@ l’art. 2.
 4 La Poste Suisse annonce à l’OFCOM les coûts selon l’art. 4 pour la distribution
 
 régulière des journaux visés à l’art. 2. L’éventuel rabais pour la distribution selon
-l’art. 16, al. 4, let. a, LPO5, doit être indiqué séparément.
+l’art. 16, al. 4, let. a, LPO6, doit être indiqué séparément.
 5 L’OFCOM verse à La Poste Suisse les contributions visées dans la présente ordon-
 
 nance. La Poste Suisse crédite ces contributions aux éditeurs des journaux visés à
@@ -129,21 +131,24 @@ Art. 6
 Exécution
 
 1 L’OFCOM exécute la présente ordonnance.
-2 Il examine si l’éditeur respecte la condition énoncée à l’art. 3, al. 3. S’il ne respecte
-pas la condition, l’éditeur doit restituer à l’OFCOM les contributions obtenues en
-vertu de la présente ordonnance.
 
 5
+6
 
 2
 
 RS 783.0
+RS 783.0
 
 O COVID-19 presse écrite
 
-Art. 7
-
 783.03
+
+2 Il examine si l’éditeur respecte la condition énoncée à l’art. 3, al. 3. S’il ne respecte
+pas la condition, l’éditeur doit restituer à l’OFCOM les contributions obtenues en
+vertu de la présente ordonnance.
+
+Art. 7
 
 Entrée en vigueur et durée de validité
 
