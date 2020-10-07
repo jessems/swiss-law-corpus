@@ -4,8 +4,8 @@ sr: "272.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/234"
 title: "Ordinanza del 16 aprile 2020 sulle misure nella giustizia e nel diritto procedurale in relazione al coronavirus (Ordinanza COVID-19 sulla giustizia e sul diritto procedurale)"
 lang: "it"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/234/20200926/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-234-20200926-it-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/234/20201008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-234-20201008-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ in relazione al coronavirus
 272.81
 
 (Ordinanza COVID-19 sulla giustizia e sul diritto procedurale)
-del 16 aprile 2020 (Stato 26 settembre 2020)
+del 16 aprile 2020 (Stato 8 ottobre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1,2
+visto l’articolo 7 della legge COVID-19 del 25 settembre 20201,2
 ordina:
 
 Sezione 1: Misure preventive per udienze ed esami testimoniali
@@ -58,10 +58,10 @@ sussiste una particolare urgenza.4
 
 RU 2020 1229
 1
-RS 101
+RS 818.102
 2
-A partire dal 26 settembre 2020: visto l’articolo 7 della legge COVID 19 del 25 settembre
-2020 (RS 818.102).
+Nuovo testo giusta il n. I 2 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19
+alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
 3
 RS 272
 4
