@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-09-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20200918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20200918-fr-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201008-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 18 septembre 2020)
+du 19 juin 2020 (Etat le 8 octobre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,2
+vu les art. 3 et 8 de la loi COVID-19 du 25 septembre 20201,2
 arrête:
 
 Chapitre 1
@@ -59,10 +59,11 @@ de marchandises;
 
 RO 2020 2195
 1
-RS 101
+RS 818.102
 2
-Depuis le 26 sept. 2020: vu les art. 3 et 8 de la Loi COVID-19 du 25 sept. 2020 (RS
-818.102).
+Nouvelle teneur selon le ch. I 6 de l’O du 7 oct. 2020 inscrivant les ordonnances
+COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020
+(RO 2020 3971).
 
 1
 
