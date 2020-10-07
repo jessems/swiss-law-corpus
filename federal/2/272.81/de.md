@@ -4,8 +4,8 @@ sr: "272.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/234"
 title: "Verordnung vom 16. April 2020 über Massnahmen in der Justiz und im Verfahrensrecht im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung Justiz und Verfahrensrecht)"
 lang: "de"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/234/20200926/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-234-20200926-de-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/234/20201008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-234-20201008-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Verordnung
 über Massnahmen in der Justiz und im Verfahrensrecht
 im Zusammenhang mit dem Coronavirus
-(COVID-19-Verordnung Justiz und Verfahrensrecht)
-vom 16. April 2020 (Stand am 26. September 2020)
+(Covid-19-Verordnung Justiz und Verfahrensrecht)1
+vom 16. April 2020 (Stand am 8. Oktober 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,2
+gestützt auf Artikel 7 des Covid-19-Gesetzes vom 25. September 20202,3
 verordnet:
 
 1. Abschnitt: Präventionsmassnahmen bei Verhandlungen
@@ -33,7 +33,7 @@ Art. 2
 
 Einsatz von Videokonferenzen
 
-1 In Abweichung von Artikel 54 der Zivilprozessordnung (ZPO)3 können Verhand-
+1 In Abweichung von Artikel 54 der Zivilprozessordnung (ZPO)4 können Verhand-
 
 lungen mittels Videokonferenz durchgeführt werden, wenn eine der folgenden Voraussetzungen erfüllt ist:
 a.
@@ -46,28 +46,31 @@ Eine Partei, ihre Vertreterin oder ihr Vertreter beantragt dies und macht
 glaubhaft, dass sie oder er zu einer Kategorie der durch das Coronavirus besonders gefährdeten Personen gehört, und es sprechen keine wichtigen
 Gründe gegen eine Durchführung mittels Videokonferenz.
 
-c.
-
-Ein Gerichtsmitglied gehört zu einer zu einer Kategorie der durch das
-Coronavirus besonders gefährdeten Personen, und es sprechen keine wichtigen Gründe gegen eine Durchführung mittels Videokonferenz.
-
 AS 2020 1229
 1
-SR 101
+Ausdruck gemäss Ziff. I 2 der V vom 7. Okt. 2020 über die Abstützung der Covid-19Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese
+Änd. wurde im ganzen Erlass berücksichtigt.
 2
-Seit dem 26. Sept. 2020: auf Art. 7 des Covid-19-Gesetzes vom 25. Sept. 2020
-(SR 818.102).
+SR 818.102
 3
+Fassung gemäss Ziff. I 2 der V vom 7. Okt. 2020 über die Abstützung der Covid-19Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
+4
 SR 272
 
 1
 
 272.81
-d.
 
 Zivilrechtspflege
 
-Es besteht eine besondere Dringlichkeit.4
+c.
+
+Ein Gerichtsmitglied gehört zu einer zu einer Kategorie der durch das
+Coronavirus besonders gefährdeten Personen, und es sprechen keine wichtigen Gründe gegen eine Durchführung mittels Videokonferenz.
+
+d.
+
+Es besteht eine besondere Dringlichkeit.5
 
 2 In Abweichung von den Artikeln 171, 174, 176 und 187 ZPO können Einvernah-
 
@@ -87,20 +90,28 @@ c.
 
 Ein Gerichtsmitglied gehört zu einer Kategorie der durch das Coronavirus
 besonders gefährdeten Personen, und es sprechen keine wichtigen Gründe
-gegen eine Durchführung mittels Videokonferenz.5
+gegen eine Durchführung mittels Videokonferenz.6
 
 3 In Abweichung von Artikel 54 ZPO kann bei Videokonferenzen die Öffentlichkeit
 
 ausgeschlossen werden, mit Ausnahme der akkreditierten Medienschaffenden.
 Berechtigten Personen wird der Zugang auf Gesuch hin gewährt.
-Art. 36
+Art. 37
 
 Einsatz von Video- und Telefonkonferenzen
 in eherechtlichen Verfahren
 
-In Abweichung von den Artikeln 273, 287, 297 und 298 ZPO7 können Verhandlungen und persönliche Anhörungen in eherechtlichen Verfahren mittels Video- oder
+In Abweichung von den Artikeln 273, 287, 297 und 298 ZPO8 können Verhandlungen und persönliche Anhörungen in eherechtlichen Verfahren mittels Video- oder
 Telefonkonferenz durchgeführt werden, wenn eine der folgenden Voraussetzungen
 erfüllt ist und keine wichtigen Gründe dagegen sprechen:
+
+5
+6
+7
+8
+
+2
+
 a.
 
 Die Parteien sind damit einverstanden.
@@ -115,21 +126,6 @@ c.
 Ein Gerichtsmitglied gehört zu einer Kategorie der durch das Coronavirus
 besonders gefährdeten Personen.
 
-Art. 4
-
-Grundsätze für den Einsatz von Video- und Telefonkonferenzen
-
-Beim Einsatz von Video- und Telefonkonferenzen ist sicherzustellen, dass:
-a.
-
-4
-5
-6
-7
-
-2
-
-die Übertragung von Ton und gegebenenfalls Bild zwischen sämtlichen beteiligten Personen zeitgleich erfolgt;
 Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft seit 26. Sept. 2020
 (AS 2020 3821).
 Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft seit 26. Sept. 2020
@@ -138,9 +134,18 @@ Fassung gemäss Ziff. I der V vom 25. Sept. 2020, in Kraft seit 26. Sept. 2020
 (AS 2020 3821).
 SR 272
 
-COVID-19-Verordnung Justiz und Verfahrensrecht
+Covid-19-Verordnung Justiz und Verfahrensrecht
+
+Art. 4
 
 272.81
+
+Grundsätze für den Einsatz von Video- und Telefonkonferenzen
+
+Beim Einsatz von Video- und Telefonkonferenzen ist sicherzustellen, dass:
+a.
+
+die Übertragung von Ton und gegebenenfalls Bild zwischen sämtlichen beteiligten Personen zeitgleich erfolgt;
 
 b.
 
@@ -151,22 +156,24 @@ c.
 
 der Datenschutz und die Datensicherheit gewährleistet sind.
 
-Art. 58
+Art. 59
 Art. 6
 
 Besondere Massnahmen in Verfahren des Kindesund Erwachsenenschutzes
 
-In Abweichung von den Artikeln 314a Absatz 1, 447 und 450e des Zivilgesetzbuches9 können persönliche Anhörungen durch ein einzelnes Mitglied oder eine Delegation der Kindes- oder Erwachsenenschutzbehörde oder der gerichtlichen Beschwerdeinstanz erfolgen und mittels Video- oder Telefonkonferenz gemäss Artikel 4 durchgeführt werden. Sofern eine Verhandlung stattfindet, kann diese ebenfalls
+In Abweichung von den Artikeln 314a Absatz 1, 447 und 450e des Zivilgesetzbuches10 können persönliche Anhörungen durch ein einzelnes Mitglied oder eine
+Delegation der Kindes- oder Erwachsenenschutzbehörde oder der gerichtlichen
+Beschwerdeinstanz erfolgen und mittels Video- oder Telefonkonferenz gemäss Artikel 4 durchgeführt werden. Sofern eine Verhandlung stattfindet, kann diese ebenfalls
 mittels Video- oder Telefonkonferenz durchgeführt werden.
 
-3. Abschnitt: Betreibungs- und Konkursverfahren10
+3. Abschnitt: Betreibungs- und Konkursverfahren11
 Art. 7
 
 Zustellung ohne Empfangsbestätigung
 
 1 In Abweichung von den Artikeln 34, 64 Absatz 2 und 72 Absatz 2 des Bundesge-
 
-setzes vom 11. April 188911 über Schuldbetreibung und Konkurs (SchKG) kann die
+setzes vom 11. April 188912 über Schuldbetreibung und Konkurs (SchKG) kann die
 Zustellung von Mitteilungen, Verfügungen und Entscheiden der Betreibungs- und
 Konkursbehörden sowie von Betreibungsurkunden gegen Zustellnachweis ohne
 Empfangsbestätigung erfolgen, wenn:
@@ -177,17 +184,16 @@ ein erster ordentlicher Zustellversuch gescheitert ist; und
 b.
 
 die Empfängerin oder der Empfänger spätestens am Vortag der Zustellung
-durch telefonische, elektronische oder sonstige Mitteilung über die Zustellung verständigt worden ist.12
+durch telefonische, elektronische oder sonstige Mitteilung über die Zustellung verständigt worden ist.13
 
 2 Der Zustellnachweis gemäss Absatz 1 tritt an die Stelle der Bescheinigung gemäss
 
 Artikel 72 Absatz 2 SchKG.
-
-8
 9
 10
 11
 12
+13
 
 Aufgehoben durch Ziff. I der V vom 25. Sept. 2020, mit Wirkung seit 26. Sept. 2020
 (AS 2020 3821).
@@ -207,13 +213,13 @@ Zivilrechtspflege
 
 Wiederherstellung
 
-In Abweichung von Artikel 33 Absatz 4 SchKG13 obliegt der Entscheid über die
+In Abweichung von Artikel 33 Absatz 4 SchKG14 obliegt der Entscheid über die
 Wiederherstellung einer versäumten Frist dem zuständigen Betreibungs- oder Konkursamt, wenn die Frist durch eine Zustellung gemäss Artikel 7 ausgelöst wurde.
 Art. 9
 
 Versteigerung über Online-Versteigerungsplattform
 
-1 In Abweichung von den Artikeln 125–129 und 257–259 SchKG14 kann die Ver-
+1 In Abweichung von den Artikeln 125–129 und 257–259 SchKG15 kann die Ver-
 
 wertung von beweglichen Vermögensstücken neben der öffentlichen Versteigerung
 und dem Freihandverkauf auch durch eine Versteigerung über eine öffentlich zugängliche Online-Plattform erfolgen.
@@ -229,11 +235,11 @@ Art. 10
 2 Sie gilt bis zum 30. September 2020.
 3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlän-
 
-gert.15
+gert.16
 
-13
 14
 15
+16
 
 4
 
