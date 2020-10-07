@@ -4,232 +4,131 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Verordnung vom 1. April 2020 über Massnahmen im Asylbereich im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung Asyl)"
 lang: "de"
-version: "2020-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20201002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-205-20201002-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20201008/de/xml/fedlex-data-admin-ch-eli-cc-2020-205-20201008-de-xml-1.xml"
+format: "akn"
 ---
 
 142.318
-Verordnung
-über Massnahmen im Asylbereich im Zusammenhang
-mit dem Coronavirus
-(COVID-19-Verordnung Asyl)
-vom 1. April 2020 (Stand am 2. Oktober 2020)
+
+Verordnung<br>über Massnahmen im Asylbereich im Zusammenhang <br>mit dem Coronavirus
+
+(Covid-19-Verordnung Asyl)**[^1]**
+
+vom 1. April 2020 (Stand am 8. Oktober 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,2
+
+gestützt auf Artikel 5 des Covid-19-Gesetzes vom 25. September 2020[^2],[^3]
+
 verordnet:
 
-1. Abschnitt: Gegenstand und Zweck
-Art. 1
-Diese Verordnung ordnet aufgrund der Verbreitung des Coronavirus (COVID-19)
-notwendige Massnahmen zur Sicherstellung der angemessenen Unterbringung von
-Asylsuchenden und der Durchführung von Asylverfahren an.
+# 1. Abschnitt: Gegenstand und Zweck
 
-2. Abschnitt: Zentren des Bundes
-Art. 2
+###### Art. 1
 
-Vorübergehende Nutzung von militärischen Bauten und Anlagen des
-Bundes
+Diese Verordnung ordnet aufgrund der Verbreitung des Coronavirus (Covid-19) notwendige Massnahmen zur Sicherstellung der angemessenen Unterbringung von Asylsuchenden und der Durchführung von Asylverfahren an.
 
-1 Eine erneute Nutzung der Bauten und Anlagen des Bundes gemäss Artikel 24c
+# 2. Abschnitt: Zentren des Bundes
 
-Absatz 1 des Asylgesetzes vom 26. Juni 19983 (AsylG) kann unterbruchslos erfolgen. Die Bedürfnisse des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) haben jedoch Priorität.
-2 Die Anzeigefrist gemäss Artikel 24c Absatz 4 AsylG wird auf 5 Tage verkürzt.
+###### Art. 2 Vorübergehende Nutzung von militärischen Bauten und Anlagen des Bundes
 
-Art. 3
+<sup>1</sup> Eine erneute Nutzung der Bauten und Anlagen des Bundes gemäss Artikel 24*c* Absatz 1 des Asylgesetzes vom 26. Juni 1998[^4] (AsylG) kann unterbruchslos erfolgen. Die Bedürfnisse des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) haben jedoch Priorität.
 
-Genehmigungsfreie Nutzung von zivilen Bauten und Anlagen zur
-Unterbringung Asylsuchender oder zur Durchführung von
-Asylverfahren
+<sup>2</sup> Die Anzeigefrist gemäss Artikel 24*c* Absatz 4 AsylG wird auf 5 Tage verkürzt.
 
-1 Das Staatssekretariat für Migration (SEM) kann genehmigungsfrei die folgenden
+###### Art. 3 Genehmigungsfreie Nutzung von zivilen Bauten und Anlagen zur Unterbringung Asylsuchender oder zur Durchführung von Asylverfahren
 
-temporären Vorhaben umsetzen, sofern diese zur Unterbringung Asylsuchender oder
-zur Durchführung von Asylverfahren notwendig sind und schutzwürdige Interessen
+<sup>1</sup>
 
-AS 2020 1125
-1
-SR 101
-2
-Seit dem 26. Sept. 2020: auf Art. 5 des Covid-19-Gesetzes vom 25. Sept. 2020
-(SR 818.102).
-3
-SR 142.31
+Das Staatssekretariat für Migration (SEM) kann genehmigungsfrei die folgenden temporären Vorhaben umsetzen, sofern diese zur Unterbringung Asylsuchender oder zur Durchführung von Asylverfahren notwendig sind und schutzwürdige Interessen der Raumordnung, der Umwelt oder Dritter dadurch nicht schwerwiegend eingeschränkt werden:
 
-1
+- a. bauliche Änderungen oder Umnutzungen von zivilen Bauten oder Anlagen, die im Eigentum des Bundes sind oder die vom Bund gemietet werden; die Bedürfnisse des VBS haben jedoch Priorität;
+- b. Errichtung von Fahrnisbauten am Standort der Zentren des Bundes oder, nach Konsultation der betroffenen Gemeinde, an einem anderen geeigneten Standort.
 
-142.318
+<sup>2</sup> Zweifelsfälle über die Anwendbarkeit von Absatz 1 sind dem Eidgenössischen Justiz- und Polizeidepartement mindestens 2 Tage vor Beginn der Arbeiten zum Entscheid vorzulegen.
 
-Migration
+# 3. Abschnitt: Befragungen im erstinstanzlichen Asyl- und Wegweisungsverfahren
 
-der Raumordnung, der Umwelt oder Dritter dadurch nicht schwerwiegend eingeschränkt werden:
-a.
+###### Art. 4 Grundsatz
 
-bauliche Änderungen oder Umnutzungen von zivilen Bauten oder Anlagen,
-die im Eigentum des Bundes sind oder die vom Bund gemietet werden; die
-Bedürfnisse des VBS haben jedoch Priorität;
+<sup>1</sup> Die Anzahl der anwesenden Personen an Befragungen im Asylverfahren im gleichen Raum ist so weit zu beschränken, dass die entsprechenden Vorgaben des Bundesamtes für Gesundheit (BAG) eingehalten werden können.
 
-b.
+<sup>2</sup> Die asylsuchende Person sowie die Befragerin oder der Befrager des SEM sind im gleichen Raum anwesend. Ist es aus gesundheitlichen Gründen in Zusammenhang mit dem Coronavirus notwendig, so kann die Befragung ausnahmsweise auch so durchgeführt werden, dass die asylsuchende Person sowie die Befragerin oder der Befrager in separaten Räumen des SEM anwesend sind und die Befragung mittels technischer Hilfsmittel durchgeführt wird.[^5]
 
-Errichtung von Fahrnisbauten am Standort der Zentren des Bundes oder,
-nach Konsultation der betroffenen Gemeinde, an einem anderen geeigneten
-Standort.
+<sup>3</sup> Weitere an einer Befragung beteiligte Personen können sich in einem anderen Raum des SEM aufhalten und mittels technischer Hilfsmittel zur Befragung zugeschaltet werden.
 
-2 Zweifelsfälle über die Anwendbarkeit von Absatz 1 sind dem Eidgenössischen
+###### Art. 5 Teilnahme von weiteren Personen
 
-Justiz- und Polizeidepartement mindestens 2 Tage vor Beginn der Arbeiten zum
-Entscheid vorzulegen.
+Weitere Personen nach Artikel 29 Absatz 2 AsylG[^6] können an einer Befragung im gleichen Raum teilnehmen, sofern die Vorgaben des BAG weiterhin eingehalten werden können. Artikel 4 Absatz 3 ist anwendbar.
 
-3. Abschnitt:
-Befragungen im erstinstanzlichen Asyl- und Wegweisungsverfahren
-Art. 4
+###### Art. 6 Teilnahme der Rechtsvertretung, bevollmächtigter Personen <br>und der Hilfswerkvertretung
 
-Grundsatz
+<sup>1</sup> Kann die zugewiesene Rechtsvertretung in den Zentren des Bundes und am Flughafen sowie die Rechtsvertretung im erweiterten Verfahren aufgrund der Umstände innerhalb einer bestimmten Region im Zusammenhang mit dem Coronavirus nicht an einer Befragung teilnehmen, so wird diese auch ohne deren Anwesenheit vom SEM durchgeführt und entfaltet ihre Rechtswirkung.
 
-1 Die Anzahl der anwesenden Personen an Befragungen im Asylverfahren im glei-
+<sup>2</sup> Dasselbe gilt für die Teilnahme der Vertretungen von Hilfswerken gemäss Artikel 30 AsylG in der Fassung vom 26. Juni 1998[^7] sowie einer von der asylsuchenden Person selbst bevollmächtigten Person.
 
-chen Raum ist so weit zu beschränken, dass die entsprechenden Vorgaben des Bundesamtes für Gesundheit (BAG) eingehalten werden können.
-2 Die asylsuchende Person sowie die Befragerin oder der Befrager des SEM sind im
+# 4. Abschnitt: Weitere Bestimmungen zum erstinstanzlichen Asyl- <br>und Wegweisungsverfahren
 
-gleichen Raum anwesend. Ist es aus gesundheitlichen Gründen in Zusammenhang
-mit dem Coronavirus notwendig, so kann die Befragung ausnahmsweise auch so
-durchgeführt werden, dass die asylsuchende Person sowie die Befragerin oder der
-Befrager in separaten Räumen des SEM anwesend sind und die Befragung mittels
-technischer Hilfsmittel durchgeführt wird.4
-3 Weitere an einer Befragung beteiligte Personen können sich in einem anderen
+###### Art. 7 Eröffnung und Zustellung in den Zentren des Bundes
 
-Raum des SEM aufhalten und mittels technischer Hilfsmittel zur Befragung zugeschaltet werden.
-Art. 5
+Ist bei Asylsuchenden mit zugewiesener Rechtsvertretung eine Eröffnung von Verfügungen und die Zustellung von Mitteilungen an den mit der Rechtsvertretung beauftragten Leistungserbringer nach Artikel 12*a* Absatz 2 AsylG[^8] aufgrund der Umstände im Zusammenhang mit dem Coronavirus nicht möglich, so erfolgt die Eröffnung und Zustellung an die asylsuchende Person. Das SEM gibt der zugewiesenen Rechtsvertretung die Eröffnung oder Zustellung am gleichen Tag bekannt.
 
-Teilnahme von weiteren Personen
+###### Art. 8 Erstinstanzliche Verfahrensfristen
 
-Weitere Personen nach Artikel 29 Absatz 2 AsylG5 können an einer Befragung im
-gleichen Raum teilnehmen, sofern die Vorgaben des BAG weiterhin eingehalten
-werden können. Artikel 4 Absatz 3 ist anwendbar.
-Art. 6
+Die erstinstanzlichen Verfahrensfristen nach Artikel 37 AsylG[^9] können angemessen überschritten werden, wenn dies aufgrund der Umstände im Zusammenhang mit dem Coronavirus notwendig ist.
 
-Teilnahme der Rechtsvertretung, bevollmächtigter Personen
-und der Hilfswerkvertretung
+# 5. Abschnitt: Vollzug der Wegweisung
 
-1 Kann die zugewiesene Rechtsvertretung in den Zentren des Bundes und am Flug-
+###### Art. 9 Ausreisefristen
 
-hafen sowie die Rechtsvertretung im erweiterten Verfahren aufgrund der Umstände
+<sup>1</sup> Die Ausreisefrist im beschleunigten Verfahren beträgt zwischen 7 und 30 Tage.
 
-4
-5
+<sup>2</sup> Die Vollstreckbarkeit der Wegweisung und die Dauer der Ausreisefrist von Personen, die aufgrund der Dublin-Assoziierungsabkommen[^10] weggewiesen werden, richtet sich nach Artikel 45 Absatz 3 AsylG[^11]. Die Ausreisefrist kann bis auf 30 Tage verlängert werden. Vorbehalten bleiben die Bestimmungen der Dublin-Assoziierungsabkommen.
 
-2
+<sup>3</sup> Zusätzlich zu den in Artikel 45 Absatz 2<sup>bis</sup> AsylG erwähnten besonderen Umständen ist eine längere Ausreisefrist anzusetzen oder wird die Ausreisefrist verlängert, wenn die ausserordentliche Lage aufgrund des Coronavirus dies erfordert. Diese Verlängerung gilt auch in den Fällen nach Absatz 2.
 
-Fassung gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 7. Juli 2020
-(AS 2020 2575).
-SR 142.31
+# 6. Abschnitt: Beschwerdefristen im beschleunigten Verfahren
 
-COVID-19-Verordnung Asyl
+###### Art. 10
 
-142.318
+Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artikel 31*a* Absatz 4 AsylG[^12] innerhalb von 30 Tagen, gegen Zwischenverfügungen innerhalb von 10 Tagen seit Eröffnung der Verfügung einzureichen.
 
-innerhalb einer bestimmten Region im Zusammenhang mit dem Coronavirus nicht
-an einer Befragung teilnehmen, so wird diese auch ohne deren Anwesenheit vom
-SEM durchgeführt und entfaltet ihre Rechtswirkung.
-2 Dasselbe gilt für die Teilnahme der Vertretungen von Hilfswerken gemäss Artikel
+# 7. Abschnitt: Übergangsbestimmung
 
-30 AsylG in der Fassung vom 26. Juni 19986 sowie einer von der asylsuchenden
-Person selbst bevollmächtigten Person.
+###### Art. 11
 
-4. Abschnitt:
-Weitere Bestimmungen zum erstinstanzlichen Asylund Wegweisungsverfahren
-Art. 7
+<sup>1</sup> Auf Verfahren, bei denen im Zeitpunkt des Inkrafttretens dieser Verordnung bereits eine Befragung angesetzt wurde, finden die Artikel 4–6 keine Anwendung.
 
-Eröffnung und Zustellung in den Zentren des Bundes
+<sup>2</sup> Die temporären Vorhaben, die gestützt auf Artikel 3 genehmigungsfrei umgesetzt werden, müssen nach Ablauf der Gültigkeit dieser Verordnung dem Plangenehmigungsverfahren unterstellt werden. Bis zum rechtkräftigen Entscheid der Genehmigungsbehörde dürfen die betreffenden Objekte weiterhin genehmigungsfrei genutzt werden.
 
-Ist bei Asylsuchenden mit zugewiesener Rechtsvertretung eine Eröffnung von Verfügungen und die Zustellung von Mitteilungen an den mit der Rechtsvertretung
-beauftragten Leistungserbringer nach Artikel 12a Absatz 2 AsylG7 aufgrund der
-Umstände im Zusammenhang mit dem Coronavirus nicht möglich, so erfolgt die
-Eröffnung und Zustellung an die asylsuchende Person. Das SEM gibt der zugewiesenen Rechtsvertretung die Eröffnung oder Zustellung am gleichen Tag bekannt.
-Art. 8
+# 8. Abschnitt: Inkrafttreten und Geltungsdauer
 
-Erstinstanzliche Verfahrensfristen
+###### Art. 12
 
-Die erstinstanzlichen Verfahrensfristen nach Artikel 37 AsylG8 können angemessen
-überschritten werden, wenn dies aufgrund der Umstände im Zusammenhang mit
-dem Coronavirus notwendig ist.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 2. April 2020 um 00.00 Uhr in Kraft.
 
-5. Abschnitt: Vollzug der Wegweisung
-Art. 9
+<sup>2</sup> Die Artikel 4–6 treten am 6. April 2020 um 00.00 Uhr in Kraft.
 
-Ausreisefristen
+<sup>3</sup> Diese Verordnung gilt unter Vorbehalt von Absatz 4 bis zum 6. Juli 2020.
 
-1 Die Ausreisefrist im beschleunigten Verfahren beträgt zwischen 7 und 30 Tage.
-2 Die Vollstreckbarkeit der Wegweisung und die Dauer der Ausreisefrist von Per-
+<sup>4</sup> Die Artikel 2 und 3 gelten bis zum 6. August 2020.
 
-sonen, die aufgrund der Dublin-Assoziierungsabkommen9 weggewiesen werden,
-richtet sich nach Artikel 45 Absatz 3 AsylG10. Die Ausreisefrist kann bis auf 30
-Tage verlängert werden. Vorbehalten bleiben die Bestimmungen der DublinAssoziierungsabkommen.
-3 Zusätzlich zu den in Artikel 45 Absatz 2bis AsylG erwähnten besonderen Umstän-
+<sup>5</sup> Die Geltungsdauer nach den Absätzen 3 und 4 wird bis zum 1. Oktober 2020 verlängert.[^13]
 
-den ist eine längere Ausreisefrist anzusetzen oder wird die Ausreisefrist verlängert,
+<sup>6</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2021 verlängert.[^14]
 
-6
-7
-8
-9
-10
-
-AS 1999 2262
-SR 142.31
-SR 142.31
-Diese Abkommen sind in Anhang 1 AsylG (SR 142.31) aufgeführt.
-SR 142.31
-
-3
-
-142.318
-
-Migration
-
-wenn die ausserordentliche Lage aufgrund des Coronavirus dies erfordert. Diese
-Verlängerung gilt auch in den Fällen nach Absatz 2.
-
-6. Abschnitt: Beschwerdefristen im beschleunigten Verfahren
-Art. 10
-Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artikel 31a Absatz 4 AsylG11 innerhalb von 30 Tagen, gegen Zwischenverfügungen
-innerhalb von 10 Tagen seit Eröffnung der Verfügung einzureichen.
-
-7. Abschnitt: Übergangsbestimmung
-Art. 11
-1 Auf Verfahren, bei denen im Zeitpunkt des Inkrafttretens dieser Verordnung be-
-
-reits eine Befragung angesetzt wurde, finden die Artikel 4–6 keine Anwendung.
-
-2 Die temporären Vorhaben, die gestützt auf Artikel 3 genehmigungsfrei umgesetzt
-
-werden, müssen nach Ablauf der Gültigkeit dieser Verordnung dem Plangenehmigungsverfahren unterstellt werden. Bis zum rechtkräftigen Entscheid der Genehmigungsbehörde dürfen die betreffenden Objekte weiterhin genehmigungsfrei genutzt
-werden.
-
-8. Abschnitt: Inkrafttreten und Geltungsdauer
-Art. 12
-1 Diese
-
-Verordnung tritt unter Vorbehalt von Absatz 2 am 2. April 2020 um
-00.00 Uhr in Kraft.
-
-2 Die Artikel 4–6 treten am 6. April 2020 um 00.00 Uhr in Kraft.
-3 Diese Verordnung gilt unter Vorbehalt von Absatz 4 bis zum 6. Juli 2020.
-4 Die Artikel 2 und 3 gelten bis zum 6. August 2020.
-5 Die Geltungsdauer nach den Absätzen 3 und 4 wird bis zum 1. Oktober 2020
-
-verlängert.12
-6 Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2021 verlängert.13
-
-11
-12
-13
-
-4
-
-SR 142.31
-Eingefügt durch Ziff. I der V vom 12. Juni 2020, in Kraft seit 7. Juli 2020
-(AS 2020 2575).
-Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 2. Okt. 2020
-(AS 2020 3715).
+[^1]: Ausdruck gemäss Ziff. I 1 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^2]: SR 818.102
+[^3]: Fassung gemäss Ziff. I 1 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
+[^4]: SR 142.31
+[^5]: Fassung gemäss Ziff. I der V vom 12. Juni 2020, in Kraft seit 7. Juli 2020 (AS 2020 2575).
+[^6]: SR 142.31
+[^7]: AS 1999 2262
+[^8]: SR 142.31
+[^9]: SR 142.31
+[^10]: Diese Abkommen sind in Anhang 1 AsylG (SR 142.31) aufgeführt.
+[^11]: SR 142.31
+[^12]: SR 142.31
+[^13]: Eingefügt durch Ziff. I der V vom 12. Juni 2020, in Kraft seit 7. Juli 2020 (AS 2020 2575).
+[^14]: Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 2. Okt. 2020 (AS 2020 3715).
