@@ -4,8 +4,8 @@ sr: "281.242"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/235"
 title: "Ordinanza del 16 aprile 2020 sui provvedimenti in materia di insolvenza per superare la crisi connessa al coronavirus (Ordinanza COVID-19 insolvenza)"
 lang: "it"
-version: "2020-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/235/20200420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-235-20200420-it-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/235/20201008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-235-20201008-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Ordinanza
 sui provvedimenti in materia di insolvenza per superare
 la crisi connessa al coronavirus
 (Ordinanza COVID-19 insolvenza)
-del 16 aprile 2020 (Stato 20 aprile 2020)
+del 16 aprile 2020 (Stato 8 ottobre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 185 capoverso 3 della Costituzione federale1,
+visto l’articolo 9 della legge COVID-19 del 25 settembre 20201,2
 ordina:
 
 Sezione 1: Adeguamento nell’avviso di eccedenza di debiti
@@ -27,7 +27,7 @@ Obblighi di avviso
 
 1 In
 
-deroga all’articolo 725 capoverso 2 del Codice delle obbligazioni (CO)2, il
+deroga all’articolo 725 capoverso 2 del Codice delle obbligazioni (CO)3, il
 consiglio d’amministrazione può rinunciare ad avvisare il giudice, se il 31 dicembre
 2019 la società non presentava un’eccedenza di debiti e vi sono prospettive che
 l’eccedenza possa essere eliminata entro il 31 dicembre 2020.
@@ -48,8 +48,11 @@ legale obbligatorio in caso di perdita di capitale e di eccedenza di debiti.
 
 RU 2020 1233
 1
-RS 101
+RS 818.102
 2
+Nuovo testo giusta il n. I 3 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19
+alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
+3
 RS 220
 
 1
@@ -64,7 +67,7 @@ Art. 3
 Piano di risanamento e dichiarazione di fallimento in caso di
 incapacità di risanamento
 
-1 In deroga all’articolo 293 lettera a della legge federale dell’11 aprile 18893 sulla
+1 In deroga all’articolo 293 lettera a della legge federale dell’11 aprile 18894 sulla
 esecuzione e sul fallimento (LEF), all’istanza del debitore di promuovere la procedura concordataria non deve essere allegato un piano di risanamento provvisorio.
 2 L’articolo 293a capoverso 3 LEF non è applicabile.
 
@@ -72,15 +75,15 @@ Art. 4
 
 Durata della moratoria concordataria provvisoria
 
-In deroga all’articolo 293a capoverso 2 LEF4, la durata complessiva della moratoria
+In deroga all’articolo 293a capoverso 2 LEF5, la durata complessiva della moratoria
 concordataria provvisoria è di al massimo sei mesi.
 Art. 5
 
 Dichiarazione di fallimento dopo un termine di attesa
 
-L’articolo 296b lettere a e b LEF5 non si applica fino al 31 maggio 2020, se il
+L’articolo 296b lettere a e b LEF6 non si applica fino al 31 maggio 2020, se il
 31 dicembre 2019 il debitore non presentava un’eccedenza di debiti o se sussistono
-relegazioni a un rango inferiore ai sensi dell’articolo 725 capoverso 2 CO6 per
+relegazioni a un rango inferiore ai sensi dell’articolo 725 capoverso 2 CO7 per
 l’intera eccedenza di debiti.
 
 Sezione 3: Moratoria COVID-19
@@ -93,7 +96,7 @@ Introduzione
 di persone o di una persona giuridica può chiedere al giudice del concordato una
 moratoria provvisoria di al massimo tre mesi (moratoria COVID-19), se il
 31 dicembre 2019 non presentava un’eccedenza di debiti o sussistono relegazioni a
-un rango inferiore ai sensi dell’articolo 725 capoverso 2 CO7 per l’intera eccedenza
+un rango inferiore ai sensi dell’articolo 725 capoverso 2 CO8 per l’intera eccedenza
 di debiti.
 2 Le seguenti persone giuridiche non beneficiano della moratoria COVID-19:
 
@@ -111,11 +114,11 @@ capoverso 1 numero 2 CO.
 
 situazione patrimoniale e documentarla nel miglior modo possibile.
 
-3
 4
 5
 6
 7
+8
 
 2
 
@@ -180,11 +183,11 @@ Crediti sottostanti alla moratoria
 1 Alla moratoria COVID-19 sottostanno tutti i crediti nei confronti del debitore sorti
 
 prima dell’autorizzazione della moratoria.
-2 Sono eccettuati i crediti della prima classe (art. 219 cpv. 4 LEF8).
+2 Sono eccettuati i crediti della prima classe (art. 219 cpv. 4 LEF9).
 3 Il debitore non può pagare i crediti sottostanti alla moratoria. Se ciononostante lo
 fa, il giudice del concordato può dichiarare d’ufficio il fallimento.
 
-8
+9
 
 RS 281.1
 
@@ -202,7 +205,7 @@ Effetti della moratoria sui diritti dei creditori
 proseguita un’esecuzione per i crediti contemplati dalla moratoria. È fatta salva
 l’esecuzione in via di realizzazione di crediti garantiti da pegno immobiliare; resta
 tuttavia esclusa la realizzazione del pegno immobiliare.
-2 Ai beni pignorati si applica per analogia l’articolo 199 capoverso 2 LEF9.
+2 Ai beni pignorati si applica per analogia l’articolo 199 capoverso 2 LEF10.
 3 I crediti sottostanti alla moratoria non danno luogo a sequestro né ad altre misure
 cautelari.
 4 La cessione di crediti futuri convenuta prima della concessione della moratoria non
@@ -238,7 +241,7 @@ autorizzare il commissario a proseguire l’attività aziendale in luogo del deb
 3 Salvo autorizzazione del giudice del concordato, durante la moratoria il debitore
 non può validamente alienare o ipotecare elementi degli attivi fissi o costituire
 pegni. Se il giudice del concordato ha concesso l’autorizzazione, gli atti del debitore
-non sono più revocabili secondo gli articoli 285-292 LEF10.
+non sono più revocabili secondo gli articoli 285-292 LEF11.
 4 Sono fatti salvi i diritti di terzi in buona fede.
 5 Se il debitore contravviene alla presente disposizione o alle istruzioni del commis-
 
@@ -246,8 +249,8 @@ sario, il giudice del concordato può togliergli la facoltà di disporre dei suo
 dichiarare d’ufficio il fallimento. Può altresì dichiarare d’ufficio il fallimento se è
 necessario per preservare i beni del debitore.
 
-9
 10
+11
 
 4
 
@@ -264,7 +267,7 @@ Rimedi giuridici
 
 1 Il debitore e i creditori possono impugnare la decisione del giudice del concordato
 
-mediante reclamo secondo il Codice di procedura civile11.
+mediante reclamo secondo il Codice di procedura civile12.
 2 Al reclamo contro la concessione o la proroga della moratoria non può essere
 attribuito l’effetto sospensivo.
 
@@ -288,27 +291,27 @@ Art. 17
 
 Effetto sui termini stabiliti per l’ordine dei creditori
 
-A complemento dell’articolo 219 capoverso 5 LEF12, nei termini stabiliti per la
+A complemento dell’articolo 219 capoverso 5 LEF13, nei termini stabiliti per la
 prima e seconda classe non si computa neppure la durata di una moratoria
 COVID-19 precedente.
 Art. 18
 
 Effetto sui termini dell’azione revocatoria
 
-A complemento dell’articolo 288a numero 1 LEF13, nei termini di cui agli articoli 286–288 LEF non si computa neppure la durata di una moratoria COVID-19
+A complemento dell’articolo 288a numero 1 LEF14, nei termini di cui agli articoli 286–288 LEF non si computa neppure la durata di una moratoria COVID-19
 precedente.
 Art. 19
 
 Effetto sull’indennità per insolvenza
 
-A complemento dell’articolo 58 della legge del 25 giugno 198214 sull’assicurazione
+A complemento dell’articolo 58 della legge del 25 giugno 198215 sull’assicurazione
 contro la disoccupazione, le disposizioni di quest’ultima sull’indennità per insolvenza (capitolo 5 del titolo terzo) si applicano per analogia anche alla moratoria
 COVID-19.
 
-11
 12
 13
 14
+15
 
 RS 272
 RS 281.1
@@ -323,7 +326,7 @@ Procedura ordinaria nell'esecuzione e fallimento
 
 Sezione 4: Emolumenti e onorari degli organi
 Art. 20
-Le disposizioni generali e gli articoli 54 e 55 dell’ordinanza del 23 settembre 199615
+Le disposizioni generali e gli articoli 54 e 55 dell’ordinanza del 23 settembre 199616
 sulle tasse riscosse in applicazione della legge federale sulla esecuzione e sul fallimento si applicano per analogia anche alla moratoria COVID-19.
 
 Sezione 5: Disposizioni finali
@@ -331,7 +334,7 @@ Art. 21
 
 Modifica di un altro atto normativo
 
-...16
+...17
 Art. 22
 
 Disposizione transitoria relativa agli articoli 35
@@ -344,11 +347,11 @@ Entrata in vigore e durata di validità
 1 La presente ordinanza entra in vigore il 20 aprile 2020 alle ore 00.00.
 2 Fatto salvo il capoverso 3, si applica per sei mesi dalla sua entrata in vigore.
 3 La durata di validità dell’articolo 21 è retta da quella dell’ordinanza del 25 marzo
-202017 sulle fideiussioni solidali COVID-19.
+202018 sulle fideiussioni solidali COVID-19.
 
-15
 16
 17
+18
 
 6
 

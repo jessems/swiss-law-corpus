@@ -4,8 +4,8 @@ sr: "281.242"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/235"
 title: "Ordonnance du 16 avril 2020 instaurant des mesures en cas d'insolvabilité pour surmonter la crise du coronavirus (Ordonnance COVID-19 insolvabilité)"
 lang: "fr"
-version: "2020-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/235/20200420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-235-20200420-fr-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/235/20201008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-235-20201008-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ pour surmonter la crise du coronavirus
 281.242
 
 (Ordonnance COVID-19 insolvabilité)
-du 16 avril 2020 (Etat le 20 avril 2020)
+du 16 avril 2020 (Etat le 8 octobre 2020)
 
 Le Conseil fédéral suisse,
-vu l’art. 185, al. 3, de la Constitution1,
+vu l’art. 9 de la loi COVID-19 du 25 septembre 20201,2
 arrête:
 
 Section 1
@@ -32,7 +32,7 @@ Avis obligatoires
 
 1 En
 
-dérogation à l’art. 725, al. 2, du code des obligations (CO)2, le conseil
+dérogation à l’art. 725, al. 2, du code des obligations (CO)3, le conseil
 d’administration peut renoncer à aviser le juge si la société n’était pas surendettée le
 31 décembre 2019 et qu’il existe une perspective de mettre fin au surendettement
 avant le 31 décembre 2020.
@@ -52,8 +52,12 @@ prévoit un avis obligatoire en cas de perte de capital et de surendettement.
 
 RO 2020 1233
 1
-RS 101
+RS 818.102
 2
+Nouvelle teneur selon le ch. I 3 de l’O du 7 oct. 2020 inscrivant les ordonnances
+COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020
+(RO 2020 3971).
+3
 RS 220
 
 1
@@ -72,7 +76,7 @@ Plan d’assainissement et ouverture de la faillite faute de perspective
 d’assainissement
 
 1 En dérogation à l’art. 293, let. a, de la loi fédérale du 11 avril 1889 sur la poursuite
-pour dettes et la faillite (LP)3, le débiteur n’est pas tenu de joindre à sa requête un
+pour dettes et la faillite (LP)4, le débiteur n’est pas tenu de joindre à sa requête un
 plan d’assainissement provisoire.
 2 L’art. 293a, al. 3, LP n’est pas applicable.
 
@@ -80,14 +84,14 @@ Art. 4
 
 Durée du sursis provisoire
 
-En dérogation à l’art. 293a, al. 2, LP4, la durée totale du sursis est de six mois au
+En dérogation à l’art. 293a, al. 2, LP5, la durée totale du sursis est de six mois au
 plus.
 Art. 5
 
 Délai de carence pour l’ouverture de la faillite
 
-Jusqu’au 31 mai 2020, l’art. 296b, let. a et b, LP5 ne s’applique pas si le débiteur
-n’était pas surendetté le 31 décembre 2019 ou que des créances à hauteur du surendettement ont été placées à un rang inférieur conformément à l’art. 725, al. 2, CO6.
+Jusqu’au 31 mai 2020, l’art. 296b, let. a et b, LP6 ne s’applique pas si le débiteur
+n’était pas surendetté le 31 décembre 2019 ou que des créances à hauteur du surendettement ont été placées à un rang inférieur conformément à l’art. 725, al. 2, CO7.
 
 Section 3
 
@@ -102,7 +106,7 @@ Octroi du sursis
 société de personnes ou la personne morale peut requérir du juge du concordat un
 sursis limité à trois mois au plus (sursis COVID-19) s’il n’était pas surendetté le
 31 décembre 2019 ou que des créances à hauteur du surendettement ont été placées à
-un rang inférieur conformément à l’art. 725, al. 2, CO7.
+un rang inférieur conformément à l’art. 725, al. 2, CO8.
 2 Ne peuvent requérir le sursis COVID-19 les personnes morales suivantes:
 
 a.
@@ -121,11 +125,11 @@ dible et joindre les pièces qui l’attestent dans la mesure du possible.
 
 mesures nécessaires.
 
-3
 4
 5
 6
 7
+8
 
 2
 
@@ -186,7 +190,7 @@ Créances faisant l’objet du sursis
 1 Le sursis COVID-19 a pour objet l’ensemble des créances contre le débiteur qui
 
 sont nées avant l’octroi du sursis.
-2 En sont exceptées les créances de première classe (art. 219, al. 4, LP8).
+2 En sont exceptées les créances de première classe (art. 219, al. 4, LP9).
 3 Le débiteur n’est pas autorisé à payer les créances qui font l’objet du sursis. S’il le
 
 fait, le juge du concordat peut ouvrir la faillite d’office.
@@ -198,7 +202,7 @@ Effets du sursis sur les droits des créanciers
 
 créances faisant l’objet du sursis- Fait exception la poursuite en réalisation de gage
 
-8
+9
 
 RS 281.1
 
@@ -210,7 +214,7 @@ Procédure ordinaire dans la poursuite pour dettes et de faillite
 
 en raison de créances garanties par gage immobilier; un tel gage ne peut toutefois en
 aucun cas être réalisé.
-2 L’art. 199, al. 2, LP9 s’applique par analogie aux biens saisis.
+2 L’art. 199, al. 2, LP10 s’applique par analogie aux biens saisis.
 3 Les créances qui font l’objet d’un sursis ne peuvent pas faire l’objet d’un séquestre
 
 ni d’autres mesures conservatoires.
@@ -252,7 +256,7 @@ débiteur.
 autorisation du juge du concordat, il est interdit, sous peine de nullité,
 d’aliéner ou de grever l’actif immobilisé, ou de constituer un gage. Lorsque le juge
 du concordat a donné son autorisation, l’acte du débiteur ne peut plus être révoqué
-selon les art. 285 à 292 LP10.
+selon les art. 285 à 292 LP11.
 
 4 Les droits des tiers de bonne foi sont réservés.
 5 Si le débiteur contrevient à cette disposition ou aux injonctions du commissaire, le
@@ -265,10 +269,10 @@ Voies de droit
 
 1 Le débiteur et les créanciers peuvent attaquer la décision du juge du concordat par
 
-la voie du recours au sens du code de procédure civile11.
-9
+la voie du recours au sens du code de procédure civile12.
 10
 11
+12
 
 4
 
@@ -302,21 +306,21 @@ Art. 17
 
 Effets du sursis sur les délais en matière d’ordre des créanciers
 
-En complément à l’art. 219, al. 5, LP12, la durée d’un sursis COVID-19 précédant
+En complément à l’art. 219, al. 5, LP13, la durée d’un sursis COVID-19 précédant
 l’ouverture de la faillite n’est pas compté dans les délais fixés pour les créances de
 première et de deuxième classes.
 Art. 18
 
 Effets du sursis sur les délais en matière d’action révocatoire
 
-En complément à l’art. 288a, ch. 1, LP13, la durée d’un sursis COVID-19 précédant
+En complément à l’art. 288a, ch. 1, LP14, la durée d’un sursis COVID-19 précédant
 l’ouverture de la faillite n’entre pas dans le calcul des délais prévus aux art. 286 à
 288 LP.
 Art. 19
 
 Effets du sursis sur les indemnités en cas d’insolvabilité
 
-En complément à l’art. 58 de la loi du 25 juin 1982 sur l’assurance-chômage14, les
+En complément à l’art. 58 de la loi du 25 juin 1982 sur l’assurance-chômage15, les
 dispositions de ladite loi concernant l’indemnité en cas d’insolvabilité (chap. 5 du
 titre 3) sont applicables par analogie en cas de sursis COVID-19.
 
@@ -327,11 +331,11 @@ Section 4
 Art. 20
 Les dispositions générales et les art. 54 et 55 de l’ordonnance du 23 septembre 1996
 sur les émoluments perçus en application de la loi fédérale sur la poursuite pour
-dettes et la faillite15 s’appliquent par analogie au sursis COVID-19.
-12
+dettes et la faillite16 s’appliquent par analogie au sursis COVID-19.
 13
 14
 15
+16
 
 RS 281.1
 RS 281.1
@@ -352,7 +356,7 @@ Art. 21
 
 Modification d’un autre acte
 
-...16
+...17
 Art. 22
 
 Disposition transitoire relative aux art. 3 à 5
@@ -368,10 +372,10 @@ Entrée en vigueur et durée de validité
 sous réserve de l’al. 3.
 3 La durée de validité de l’art. 21 est déterminée par la durée de validité de l’ordon-
 
-nance du 25 mars 2020 sur les cautionnements solidaires liés au COVID-1917.
+nance du 25 mars 2020 sur les cautionnements solidaires liés au COVID-1918.
 
-16
 17
+18
 
 6
 

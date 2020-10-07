@@ -4,8 +4,8 @@ sr: "281.242"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/235"
 title: "Verordnung vom 16. April 2020 über insolvenzrechtliche Massnahmen zur Bewältigung der Coronakrise (Covid-19-Verordnung Insolvenzrecht)"
 lang: "de"
-version: "2020-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/235/20200420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-235-20200420-de-pdf-a.pdf"
+version: "2020-10-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/235/20201008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-235-20201008-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Verordnung
 über insolvenzrechtliche Massnahmen zur Bewältigung
 der Coronakrise
-(COVID-19-Verordnung Insolvenzrecht)
-vom 16. April 2020 (Stand am 20. April 2020)
+(Covid-19-Verordnung Insolvenzrecht)1
+vom 16. April 2020 (Stand am 8. Oktober 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 185 Absatz 3 der Bundesverfassung1,
+gestützt auf Artikel 9 des Covid-19-Gesetzes vom 25. September 20202,3
 verordnet:
 
 1. Abschnitt: Anpassung bei der Überschuldungsanzeige
@@ -25,7 +25,7 @@ Art. 1
 
 Anzeigepflichten
 
-1 In Abweichung von Artikel 725 Absatz 2 des Obligationenrechts (OR)2 kann der
+1 In Abweichung von Artikel 725 Absatz 2 des Obligationenrechts (OR)4 kann der
 
 Verwaltungsrat auf die Benachrichtigung des Gerichts verzichten, wenn die Gesellschaft am 31. Dezember 2019 nicht überschuldet war und Aussicht besteht, dass die
 Überschuldung bis am 31. Dezember 2020 behoben werden kann.
@@ -46,8 +46,13 @@ Artikel 1 gilt sinngemäss für alle Rechtsformen, die einer gesetzlichen Anzeig
 
 AS 2020 1233
 1
-SR 101
+Ausdruck gemäss Ziff. I 3 der V vom 7. Okt. 2020 über die Abstützung der Covid-19Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese
+Änd. wurde im ganzen Erlass berücksichtigt.
 2
+SR 818.102
+3
+Fassung gemäss Ziff. I 3 der V vom 7. Okt. 2020 über die Abstützung der Covid-19Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
+4
 SR 220
 
 1
@@ -63,7 +68,7 @@ Sanierungsplan und Konkurseröffnung bei fehlender
 Sanierungsfähigkeit
 
 1 In Abweichung von Artikel 293 Buchstabe a des Bundesgesetzes vom 11. April
-18893 über Schuldbetreibung und Konkurs (SchKG) muss dem Gesuch der Schuldnerin oder des Schuldners um Einleitung des Nachlassverfahrens kein provisorischer
+18895 über Schuldbetreibung und Konkurs (SchKG) muss dem Gesuch der Schuldnerin oder des Schuldners um Einleitung des Nachlassverfahrens kein provisorischer
 Sanierungsplan beiliegen.
 2 Artikel 293a Absatz 3 SchKG ist nicht anwendbar.
 
@@ -71,15 +76,15 @@ Art. 4
 
 Dauer der provisorischen Nachlassstundung
 
-In Abweichung von Artikel 293a Absatz 2 SchKG4 darf die Gesamtdauer der provisorischen Nachlassstundung bis zu sechs Monate betragen.
+In Abweichung von Artikel 293a Absatz 2 SchKG6 darf die Gesamtdauer der provisorischen Nachlassstundung bis zu sechs Monate betragen.
 Art. 5
 
 Übergang zum Konkurs nach Ablauf einer Karenzfrist
 
-Artikel 296b Buchstaben a und b SchKG5 ist bis zum 31. Mai 2020 nicht anwendbar, wenn die Schuldnerin oder der Schuldner am 31. Dezember 2019 nicht überschuldet war oder Rangrücktritte im Sinne von Artikel 725 Absatz 2 OR6 im vollen
-Umfang der Überschuldung vorliegen
+Artikel 296b Buchstaben a und b SchKG7 ist bis zum 31. Mai 2020 nicht anwendbar, wenn die Schuldnerin oder der Schuldner am 31. Dezember 2019 nicht überschuldet war oder Rangrücktritte im Sinne von Artikel 725 Absatz 2 OR8 im vollen
+Umfang der Überschuldung vorliegen.
 
-3. Abschnitt: COVID-19-Stundung
+3. Abschnitt: Covid-19-Stundung
 Art. 6
 
 Einleitung
@@ -87,11 +92,10 @@ Einleitung
 1 Jede Schuldnerin und jeder Schuldner in der Rechtsform der Einzelunternehmung,
 
 der Personengesellschaft oder einer juristischen Person kann beim Nachlassgericht
-eine Stundung von höchstens drei Monaten beantragen (COVID-19-Stundung),
-wenn sie oder er am 31. Dezember 2019 nicht überschuldet war oder Rangrücktritte
-im Sinne von Artikel 725 Absatz 2 OR7 im vollen Umfang der Überschuldung
-vorliegen.
-2 Die COVID-19-Stundung steht folgenden juristischen Personen nicht offen:
+eine Stundung von höchstens drei Monaten beantragen (Covid-19-Stundung), wenn
+sie oder er am 31. Dezember 2019 nicht überschuldet war oder Rangrücktritte im
+Sinne von Artikel 725 Absatz 2 OR9 im vollen Umfang der Überschuldung vorliegen.
+2 Die Covid-19-Stundung steht folgenden juristischen Personen nicht offen:
 
 a.
 
@@ -105,11 +109,11 @@ Gesellschaften, die im Jahr 2019 zwei der Grössen nach Artikel 727 Absatz 1 Zif
 
 genslage glaubhaft darzutun und so gut wie möglich zu belegen.
 
-3
-4
 5
 6
 7
+8
+9
 
 2
 
@@ -132,7 +136,7 @@ Verlängerung und Widerruf der Stundung
 
 1 Das Nachlassgericht kann auf Gesuch der Schuldnerin oder des Schuldners die
 
-COVID-19-Stundung einmalig um höchstens weitere drei Monate verlängern.
+Covid-19-Stundung einmalig um höchstens weitere drei Monate verlängern.
 2 Hat die Schuldnerin oder der Schuldner gegenüber dem Nachlassgericht falsche
 
 Angaben gemacht, so kann dieses die Stundung jederzeit von Amtes wegen widerrufen.
@@ -140,8 +144,7 @@ Art. 8
 
 Pflichten der Organe bei Überschuldung einer juristischen Person
 
-Mit dem Gesuch einer juristischen Person um COVID-19-Stundung gelten die
-gesetzlichen Anzeigepflichten als erfüllt, die den Organen bei Überschuldung obliegen.
+Mit dem Gesuch einer juristischen Person um Covid-19-Stundung gelten die gesetzlichen Anzeigepflichten als erfüllt, die den Organen bei Überschuldung obliegen.
 Art. 9
 
 Sachwalterin oder Sachwalter
@@ -163,7 +166,7 @@ Art. 10
 
 Bekanntmachung der Stundung
 
-1 Die Bewilligung und die Verlängerung der COVID-19-Stundung werden durch das
+1 Die Bewilligung und die Verlängerung der Covid-19-Stundung werden durch das
 
 Nachlassgericht öffentlich bekannt gemacht und dem Betreibungs-, dem Handelsregister- und dem Grundbuchamt unverzüglich mitgeteilt.
 2 Das Nachlassgericht weist die Schuldnerin oder den Schuldner in seinem Ent-
@@ -175,14 +178,15 @@ Art. 11
 
 Der Stundung unterliegende Forderungen
 
-1 Der COVID-19-Stundung unterliegen sämtliche Forderungen gegen die Schuldne-
+1 Der Covid-19-Stundung unterliegen sämtliche Forderungen gegen die Schuldnerin
 
-rin oder den Schuldner, die vor der Bewilligung der Stundung entstanden sind.
+oder den Schuldner, die vor der Bewilligung der Stundung entstanden sind.
 2 Davon
 
 ausgenommen sind Forderungen der ersten Klasse (Art. 219 Abs. 4
-SchKG8).
-8
+SchKG10).
+
+10
 
 SR 281.1
 
@@ -205,7 +209,7 @@ Gläubiger
 rungen, die von der Stundung erfasst sind, eine Betreibung weder eingeleitet noch
 fortgesetzt werden. Ausgenommen ist die Betreibung auf Pfandverwertung für
 grundpfandgesicherte Forderungen; die Verwertung des Grundpfandes bleibt dagegen ausgeschlossen.
-2 Für gepfändete Vermögenswerte gilt Artikel 199 Absatz 2 SchKG9 sinngemäss.
+2 Für gepfändete Vermögenswerte gilt Artikel 199 Absatz 2 SchKG11 sinngemäss.
 3 Für Forderungen, die der Stundung unterliegen, sind der Arrest und andere Siche-
 
 rungsmassnahmen ausgeschlossen.
@@ -245,7 +249,7 @@ anstelle der Schuldnerin oder des Schuldners zu übernehmen.
 3 Ohne Ermächtigung des Nachlassgerichts können während der Stundung nicht
 
 mehr in rechtsgültiger Weise Teile des Anlagevermögens veräussert oder belastet
-9
+11
 
 4
 
@@ -257,7 +261,7 @@ COVID-19-Verordnung Insolvenzrecht
 
 oder Pfänder bestellt werden. Hat das Nachlassgericht eine Ermächtigung erteilt, so
 ist die Rechtshandlung der Schuldnerin oder des Schuldners nicht mehr gemäss den
-Artikeln 285292 SchKG10 anfechtbar.
+Artikeln 285292 SchKG12 anfechtbar.
 4 Vorbehalten bleiben die Rechte gutgläubiger Dritter.
 5 Handelt die Schuldnerin oder der Schuldner dieser Bestimmung oder den Weisun-
 
@@ -271,7 +275,7 @@ Rechtsmittel
 
 1 Die Schuldnerin oder der Schuldner und die Gläubigerinnen und Gläubiger können
 
-den Entscheid des Nachlassgerichts mit Beschwerde nach der Zivilprozessordnung11
+den Entscheid des Nachlassgerichts mit Beschwerde nach der Zivilprozessordnung13
 anfechten.
 2 Der Beschwerde gegen die Bewilligung oder die Verlängerung der Stundung kann
 
@@ -281,7 +285,7 @@ Art. 15
 Gesuch um provisorische Nachlassstundung
 
 Die Schuldnerin oder der Schuldner kann jederzeit ein Gesuch um provisorische
-Nachlassstundung stellen. Die maximale Dauer der provisorischen Nachlassstundung wird dabei um die Hälfte der bereits abgelaufenen Dauer der COVID-19Stundung verkürzt.
+Nachlassstundung stellen. Die maximale Dauer der provisorischen Nachlassstundung wird dabei um die Hälfte der bereits abgelaufenen Dauer der Covid-19Stundung verkürzt.
 Art. 16
 
 Wirkungen neu eingegangener Verbindlichkeiten in einem späteren
@@ -297,11 +301,11 @@ Art. 17
 Wirkung auf die Fristen bei der Rangordnung der Gläubigerinnen
 und Gläubiger
 
-In Ergänzung von Artikel 219 Absatz 5 SchKG12 wird bei den in der ersten und
-zweiten Klasse gesetzten Fristen die Dauer einer vorausgegangenen COVID-19Stundung ebenfalls nicht mitberechnet.
-10
-11
+In Ergänzung von Artikel 219 Absatz 5 SchKG14 wird bei den in der ersten und
+zweiten Klasse gesetzten Fristen die Dauer einer vorausgegangenen Covid-19Stundung ebenfalls nicht mitberechnet.
 12
+13
+14
 
 SR 281.1
 SR 272
@@ -316,29 +320,29 @@ Schuldbetreibung und Konkurs
 
 Wirkung auf die Fristen bei der Anfechtungsklage
 
-In Ergänzung von Artikel 288a Ziffer 1 SchKG13 wird bei den Fristen der Artikel
-286–288 SchKG die Dauer einer vorausgegangenen COVID-19-Stundung ebenfalls
+In Ergänzung von Artikel 288a Ziffer 1 SchKG15 wird bei den Fristen der Artikel
+286–288 SchKG die Dauer einer vorausgegangenen Covid-19-Stundung ebenfalls
 nicht mitberechnet.
 Art. 19
 
 Wirkung auf die Insolvenzentschädigung
 
 In Ergänzung von Artikel 58 des Arbeitslosenversicherungsgesetzes vom 25. Juni
-198214 gelten dessen Bestimmungen über die Insolvenzentschädigung (fünftes
-Kapitel des dritten Titels) bei einer COVID-19-Stundung sinngemäss.
+198216 gelten dessen Bestimmungen über die Insolvenzentschädigung (fünftes
+Kapitel des dritten Titels) bei einer Covid-19-Stundung sinngemäss.
 
 4. Abschnitt: Gebühren und Honorare der Organe
 Art. 20
 Die allgemeinen Bestimmungen und die Artikel 54 und 55 der Gebührenverordnung
-vom 23. September 199615 zum Bundesgesetz über Schuldbetreibung und Konkurs
-gelten sinngemäss auch für die COVID-19-Stundung.
+vom 23. September 199617 zum Bundesgesetz über Schuldbetreibung und Konkurs
+gelten sinngemäss auch für die Covid-19-Stundung.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 21
 
 Änderung eines anderen Erlasses
 
-...16
+...18
 Art. 22
 
 Übergangsbestimmung zu den Artikeln 35
@@ -355,13 +359,13 @@ Inkrafttreten und Geltungsdauer
 treten.
 3 Die Geltungsdauer von Artikel 21 richtet sich nach der Geltungsdauer der COVID-
 
-19-Solidaritätsbürgschaftsverordnung vom 25. März 202017.
+19-Solidaritätsbürgschaftsverordnung vom 25. März 202019.
 
-13
-14
 15
 16
 17
+18
+19
 
 6
 
