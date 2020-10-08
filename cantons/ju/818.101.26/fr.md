@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191329/fr"
+version: "2020-10-09"
+source: "https://www.lexfind.ch/tolv/191483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -101,62 +101,91 @@ magasins
 
 Art. 5a6) 1 Le port du masque est obligatoire dans tous les commerces et
 magasins.
+2 Sont exemptés de cette obligation :
 
-Collecte des
-coordonnées
-dans les
-établissements
-publics
-a) Consommation assise
-
-Art. 5b9) 1 Dans les espaces des établissements de restauration, y compris les
-bars, où les clients consomment exclusivement assis à table, le plan de
-protection doit prévoir la collecte des coordonnées d’une personne par table ou
-par groupe de personnes, même si la distance de 1,5 mètre entre les tables est
-respectée ou si une paroi de séparation entre les tables a été installée.
-
-2 Les enfants de moins de douze ans sont dispensés de cette obligation.
-
-2 Chaque table doit être numérotée.
-3 Les listes en libre-service avec les coordonnées de tous les clients ne sont
-
-pas autorisées.
+a) les enfants de moins de douze ans;
+b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+pour des raisons particulières, notamment médicales;
+c) le personnel protégé d’un contact proche avec la clientèle par une paroi de
+séparation.12)
 
 2
 
 818.101.26
-4 Les coordonnées doivent être regroupées par jour, conservées, traitées et
 
-détruites conformément à l’article 5, alinéa 3, de l’ordonnance fédérale sur les
-mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2).
-b) Consommation debout
+Dispositions
+relatives aux
+établissements
+publics
 
-Art. 5c9) 1 Dans les espaces des établissements de restauration, y compris les
-bars et les boîtes de nuit, où les clients peuvent consommer debout, ainsi que
-dans les discothèques et les salles de danse, le plan de protection doit prévoir
-un dispositif d’identification de chaque client devant être utilisé
-systématiquement avant d’autoriser les clients à entrer dans les locaux.
-2 Les espaces mixtes où les clients peuvent consommer assis ou debout sont
+Art. 5b9)13) 1 Les établissements de restauration, y compris les bars et les
+boîtes de nuit, dans lesquels des aliments ou des boissons peuvent être
+consommés doivent respecter scrupuleusement les distances requises figurant
+au chiffre 3.3 de l’annexe à l’ordonnance fédérale sur les mesures destinées à
+lutter contre l’épidémie de COVID-19 en situation particulière2) ou installer une
+paroi de séparation entre les tables.
+2
 
-considérés comme des espaces debout.
-3 Le dispositif d’identification doit permettre :
-
-a) d’identifier formellement tous les clients par la présentation d’une pièce
-d’identité (passeport, carte d’identité ou permis de conduire) et/ou par
-l’utilisation d’applications spécifiques;
-b) de vérifier l’exactitude des numéros de téléphone portable, ou à défaut des
+Le plan de protection des établissements doit prévoir les dispositions
+suivantes :
+a) le port du masque est obligatoire :
+ pour le personnel qui est en contact direct avec les clients;
+ pour les clients lorsqu’ils ne sont pas assis et dès leur entrée dans
+l’établissement; les enfants de moins de douze ans et les personnes
+pouvant attester qu’elles ne peuvent pas porter de masque pour des
+raisons particulières, notamment médicales, sont exemptés de cette
+obligation;
+b) les clients sont tenus de rester assis et ne peuvent être servis et consommer
+que s’ils sont assis;
+c) si des établissements mettent des jeux à disposition (billards, football de
+table, jeux d’argent électroniques, etc.), le port du masque est obligatoire
+pour les utiliser;
+d) les exploitants des établissements doivent prévoir :
+ dans les établissements de restauration où les clients consomment
+principalement des aliments, la collecte des coordonnées d’au moins une
+personne par table ou par groupe de personnes;
+ dans les autres établissements (p. ex. bars, boîtes de nuit, etc.), la collecte
+des coordonnées de tous les clients;
+e) le dispositif d’identification doit permettre, de manière électronique :
+ d’identifier formellement les clients;
+ de vérifier l’exactitude des numéros de téléphone portable, ou à défaut des
 numéros de téléphone fixe, donnés par les clients;
-c) de collecter les heures d’arrivée et de départ de tous les clients.
-4 Les listes en libre-service avec les coordonnées de tous les clients ne sont
+ de collecter les heures d’arrivée et de départ des clients, ainsi que le
+numéro de table;
+f) les coordonnées vérifiées et les autres données collectées doivent être
+regroupées par jour, conservées sous format électronique, traitées et
+détruites conformément à l’article 5, alinéa 3, de l’ordonnance fédérale sur
+les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
+particulière2).
+Discothèques et
+salles de danse
 
-pas autorisées.
-5
+Art. 5c9)14) 1 Le plan de protection des discothèques et des salles de danse
+doit prévoir les dispositions suivantes :
+a) le port du masque est obligatoire :
+
+3
+
+818.101.26
+ pour le personnel qui est en contact direct avec les clients;
+ pour les clients lorsqu’ils ne sont pas assis et dès leur entrée dans
+l’établissement;
+b) les clients ne peuvent être servis et consommer que s’ils sont assis;
+c) la collecte des coordonnées de tous les clients est obligatoire;
+d) le dispositif d’identification doit permettre, de manière électronique :
+ d’identifier formellement les clients;
+ de vérifier l’exactitude des numéros de téléphone portable donnés par les
+clients;
+ de collecter les heures d’arrivée et de départ des clients.
+2
 
 Les coordonnées vérifiées et les autres données collectées doivent être
-regroupées par jour, conservées, traitées et détruites conformément à
-l’article 5, alinéa 3, de l’ordonnance fédérale sur les mesures destinées à lutter
-contre l’épidémie de COVID-19 en situation particulière2).
+regroupées par jour, conservées sous format électronique, traitées et détruites
+conformément à l’article 5, alinéa 3, de l’ordonnance fédérale sur les mesures
+destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
+3 Un maximum de 300 personnes peut être accueilli simultanément dans une
+
+discothèque ou une salle de danse.
 c) Informations
 
 Art. 5d7) 1 Les exploitants d'établissements publics soumis à la collecte de
@@ -177,14 +206,6 @@ coordonnées
 
 3 Ils doivent être en mesure de transmettre les listes de coordonnées au Service
 
-entre 8h00 à 20h00.9)
-
-de la santé publique deux heures au plus tard après une demande de sa part,
-de manière regroupée par jour et, si possible, sous forme électronique. 9)
-3
-
-818.101.26
-
 Collecte de
 coordonnées
 dans les
@@ -196,6 +217,15 @@ l’ordonnance fédérale sur les mesures destinées à lutter contre l’épid�
 COVID-19 en situation particulière2) sont tenus de conserver les coordonnées
 des personnes présentes regroupées par jour, de les traiter et les détruire
 conformément à l’article 5, alinéa 3, de l’ordonnance précitée.
+
+entre 8h00 à 20h00.9)
+
+de la santé publique deux heures au plus tard après une demande de sa part,
+de manière regroupée par jour sous forme électronique.9)15)
+
+4
+
+818.101.26
 2 Lors
 
 de l’annonce de la manifestation, l’organisateur doit communiquer
@@ -208,7 +238,7 @@ manifestation.
 4 Il doit être en mesure de transmettre les listes de coordonnées au Service de
 
 la santé publique deux heures au plus tard après une demande de sa part, de
-manière regroupée par jour et, si possible, sous forme électronique.
+manière regroupée par jour sous forme électronique.15)
 Grandes
 manifestations
 
@@ -222,6 +252,75 @@ l’ordonnance fédérale sur les mesures destinées à lutter contre l’épid�
 COVID-19 en situation particulière2).
 2
 
+3 L’organisateur doit prévoir dans son plan de protection le port du masque
+
+obligatoire pour tous les participants ou les spectateurs, sauf durant le temps
+nécessaire à la consommation d’aliments ou de boissons.16)
+4 Des exemptions peuvent être prévues pour :
+
+a) les enfants de moins de douze ans;
+b) les spectateurs ou les participants pouvant attester qu’ils ne peuvent pas
+porter de masque pour des raisons particulières, notamment médicales;
+c) le personnel ou les bénévoles protégés d’un contact proche avec les
+spectateurs ou les participants par une paroi de séparation. 16)
+Obligation de
+porter le masque
+lors de
+manifestations
+sportives ou
+culturelles ainsi
+que d’activités de
+loisirs à l’intérieur
+
+Art. 5g17) 1 Dans le cadre de manifestations sportives ou culturelles de moins
+de 1000 personnes, ainsi que d’activités de loisirs, se tenant à l’intérieur, les
+spectateurs ou les participants ainsi que le personnel ou les bénévoles en
+contact avec les spectateurs ou les participants ont l’obligation de porter un
+masque dans l’enceinte. Le masque peut être ôté durant le temps nécessaire
+à la consommation de petites collations ou de boissons moyennant le respect
+de la distance recommandée entre les personnes.
+2 Sont exemptés de cette obligation :
+
+a) les enfants de moins de douze ans;
+b) les spectateurs ou les participants pouvant attester qu’ils ne peuvent pas
+porter de masque pour des raisons particulières, notamment médicales;
+5
+
+818.101.26
+c) le personnel ou les bénévoles protégés d’un contact proche avec les
+spectateurs ou les participants par une paroi de séparation;
+d) les artistes et les autres personnes sur scène;
+e) les sportifs durant la pratique de leur sport.
+Autres
+manifestations
+de moins de
+1000 personnes
+
+Art. 5h17) 1 Pour les autres manifestations de moins de 1000 personnes qui ne
+peuvent garantir le respect du maintien de la distance recommandée entre les
+personnes ou qui ne prévoient pas dans leur plan de protection une obligation
+généralisée du port du masque, la limite de participants par secteur, assis ou
+debout, est fixée à 100 personnes.
+2 L’organisateur doit s’assurer que le nombre de personnes par secteur ne
+
+dépasse pas 100.
+3
+
+Il doit en outre collecter les coordonnées des personnes présentes
+conformément au droit fédéral et à l'article 5e.
+Manifestations
+privées
+
+Art. 5i16) 1 Les manifestations privées de plus de 100 personnes sont interdites,
+à moins que l'organisateur garantisse le respect du maintien de la distance
+recommandée entre les personnes ou le port du masque en permanence
+durant la manifestation, sauf durant le temps nécessaire à la consommation de
+petites collations ou de boissons moyennant le respect de la distance
+recommandée entre les personnes.
+2
+
+L'organisateur doit en outre collecter les coordonnées des personnes
+présentes conformément au droit fédéral et à l'article 5e.
 Entrée en
 vigueur et durée
 de validité
@@ -237,10 +336,9 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Martial Courtet
 La chancelière : Gladys Winkler Docourt
 
-4
+6
 
 818.101.26
-
 1)
 
 RS 818.101
@@ -260,12 +358,25 @@ disposition est prorogée jusqu’au 6 décembre 2020 selon arrêté du Gouverne
 25 septembre 2020
 10) Nouvelle teneur selon le ch. I de l'ordonnance du 15 septembre 2020, en vigueur depuis le
 1er octobre 2020
-11) Introduit par le ch. I. de l'ordonnance du 15 septembre 2020, en vigueur depuis le 1 er octobre
+11) Introduit par le ch. I. de l'ordonnance du 15 septembre 2020, en vigueur depuis le 1er octobre
 2020
+12) Nouvelle teneur selon le ch. I de l'ordonnance du 9 octobre 2020, en vigueur immédiatement
+13) Nouvelle teneur selon le ch. I de l'ordonnance du 9 octobre 2020: L'alinéa 2, lettres a à c,
+entre en vigueur immédiatement. Les alinéas 1 et 2, lettres d à f, entrent en vigueur le
+14 octobre 2020. L'article 5b en entier déploie ses effets jusqu'au 6 décembre 2020.
+14) Nouvelle teneur selon le ch. I de l'ordonnance du 9 octobre 2020. L'alinéa 1, lettres a et b
+entre en vigueur immédiatement. Les alinéas 1, lettres c et d, 2 et 3 entrent en vigueur le
+14 octobre 2020. L'article 5c en entier déploie ses effets jusqu'au 6 décembre 2020.
+15) Nouvelle teneur selon le ch. I de l'ordonnance du 9 octobre 2020, en vigueur depuis le
+14 octobre 2020
+16) Introduit par le ch. I de l'ordonnance du 9 octobre 2020. Cette disposition entre en vigueur
+le 14 octobre 2020 et déploie ses effets jusqu'au 6 décembre 2020
+17) Introduit par le ch. I de l'ordonnance du 9 octobre 2020. Cette disposition entre en vigueur
+immédiatement et déploie ses effets jusqu'au 6 décembre 2020
 2)
 
-5
+7
 
 818.101.26
 
-6
+8
