@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.19"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-09-26"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.19/versions/2138/show_as_json"
+version: "2020-10-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.19/versions/2143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32720"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der COVID-19-Epidemie
 
 (COVID-19-Verordnung Bekämpfungsmassnahmen)
 
-Vom 10. Juli 2020 (Stand 26. September 2020)
+Vom 10. Juli 2020 (Stand 10. Oktober 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -47,15 +47,18 @@ beschliesst:
 
 ###### § 3a \* Maskentragepflicht
 
-<sup>1</sup> Folgende Personen müssen eine Maske tragen:
+<sup>1</sup> Eine Maske tragen müssen: \*
 
-- a) alle Anwesenden während Dienstleistungen, bei denen es zu Körperkontakt kommt;
-- b) alle Anwesenden während Dienstleistungen, bei denen der erforderliche Mindestabstand ohne zweckmässige Abschrankung fortgesetzt nicht eingehalten wird.
+- a) \* alle Personen während Dienstleistungen, bei denen es zu Körperkontakt kommt;
+- b) \* alle Personen während Dienstleistungen, bei denen der erforderliche Mindestabstand fortgesetzt nicht eingehalten wird;
+- c) \* alle Personen in öffentlich zugänglichen Innenräumen von Verkaufslokalen und Einkaufszentren;
+- d) \* Mitarbeitende im Gästebereich von Restaurationsbetrieben einschliesslich Bar- und Clubbetrieben, sowie von Diskotheken und Tanzlokalen.
 
 <sup>2</sup> Davon ausgenommen sind:
 
 - a) Kinder vor ihrem 12. Geburtstag;
-- b) Personen, die aus besonderen Gründen, insbesondere medizinischen, keine Maske tragen können.
+- b) \* Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Maske tragen können;
+- c) \* Personen, die durch eine zweckmässige Abschrankung geschützt sind.
 
 <sup>3</sup> Masken müssen aus geeignetem Vlies- oder Textilmaterial bestehen und sowohl den Mund als auch die Nase bedecken.
 
@@ -89,6 +92,13 @@ GS 2020/042
 | 22.09.2020 | 26.09.2020 | Ingress | geändert | GS 2020/053 |
 | 22.09.2020 | 26.09.2020 | § 4 Abs. 3 | eingefügt | GS 2020/053 |
 | 22.09.2020 | 26.09.2020 | § 4 Abs. 4 | eingefügt | GS 2020/053 |
+| 06.10.2020 | 10.10.2020 | § 3a Abs. 1 | geändert | GS 2020/056 |
+| 06.10.2020 | 10.10.2020 | § 3a Abs. 1, a) | geändert | GS 2020/056 |
+| 06.10.2020 | 10.10.2020 | § 3a Abs. 1, b) | geändert | GS 2020/056 |
+| 06.10.2020 | 10.10.2020 | § 3a Abs. 1, c) | eingefügt | GS 2020/056 |
+| 06.10.2020 | 10.10.2020 | § 3a Abs. 1, d) | eingefügt | GS 2020/056 |
+| 06.10.2020 | 10.10.2020 | § 3a Abs. 2, b) | geändert | GS 2020/056 |
+| 06.10.2020 | 10.10.2020 | § 3a Abs. 2, c) | eingefügt | GS 2020/056 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -104,6 +114,13 @@ GS 2020/042
 | § 3 Abs. 3 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
 | § 3 Abs. 4 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
 | § 3a | 18.08.2020 | 22.08.2020 | eingefügt | GS 2020/048 |
+| § 3a Abs. 1 | 06.10.2020 | 10.10.2020 | geändert | GS 2020/056 |
+| § 3a Abs. 1, a) | 06.10.2020 | 10.10.2020 | geändert | GS 2020/056 |
+| § 3a Abs. 1, b) | 06.10.2020 | 10.10.2020 | geändert | GS 2020/056 |
+| § 3a Abs. 1, c) | 06.10.2020 | 10.10.2020 | eingefügt | GS 2020/056 |
+| § 3a Abs. 1, d) | 06.10.2020 | 10.10.2020 | eingefügt | GS 2020/056 |
+| § 3a Abs. 2, b) | 06.10.2020 | 10.10.2020 | geändert | GS 2020/056 |
+| § 3a Abs. 2, c) | 06.10.2020 | 10.10.2020 | eingefügt | GS 2020/056 |
 | § 4 Abs. 1 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
 | § 4 Abs. 2 | 18.08.2020 | 22.08.2020 | aufgehoben | GS 2020/048 |
 | § 4 Abs. 3 | 22.09.2020 | 26.09.2020 | eingefügt | GS 2020/053 |
