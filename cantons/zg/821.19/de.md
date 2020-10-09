@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.19"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-09-26"
-source: "https://www.lexfind.ch/tolv/191223/de"
+version: "2020-10-10"
+source: "https://www.lexfind.ch/tolv/191443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32720"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über Massnahmen zur Bekämpfung der COVID-19Epidemie
 (COVID-19-Verordnung Bekämpfungsmassnahmen)
-Vom 10. Juli 2020 (Stand 26. September 2020)
+Vom 10. Juli 2020 (Stand 10. Oktober 2020)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer
@@ -79,20 +79,24 @@ bundesrechtlichen Vorgaben. *
 § 3a *
 Maskentragepflicht
 1
-Folgende Personen müssen eine Maske tragen:
-a) alle Anwesenden während Dienstleistungen, bei denen es zu Körperkontakt kommt;
-b) alle Anwesenden während Dienstleistungen, bei denen der erforderliche Mindestabstand ohne zweckmässige Abschrankung fortgesetzt
-nicht eingehalten wird.
-2
-Davon ausgenommen sind:
-a) Kinder vor ihrem 12. Geburtstag;
-b) Personen, die aus besonderen Gründen, insbesondere medizinischen,
-keine Maske tragen können.
+Eine Maske tragen müssen: *
+a) * alle Personen während Dienstleistungen, bei denen es zu Körperkontakt kommt;
+b) * alle Personen während Dienstleistungen, bei denen der erforderliche
+Mindestabstand fortgesetzt nicht eingehalten wird;
+c) * alle Personen in öffentlich zugänglichen Innenräumen von Verkaufslokalen und Einkaufszentren;
+d) * Mitarbeitende im Gästebereich von Restaurationsbetrieben einschliesslich Bar- und Clubbetrieben, sowie von Diskotheken und
+Tanzlokalen.
 2
 
 821.19
-3
+2
 
+Davon ausgenommen sind:
+a) Kinder vor ihrem 12. Geburtstag;
+b) * Personen, die nachweisen können, dass sie aus besonderen Gründen,
+insbesondere medizinischen, keine Maske tragen können;
+c) * Personen, die durch eine zweckmässige Abschrankung geschützt sind.
+3
 Masken müssen aus geeignetem Vlies- oder Textilmaterial bestehen und
 sowohl den Mund als auch die Nase bedecken.
 § 4
@@ -135,6 +139,13 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
+06.10.2020
+06.10.2020
+06.10.2020
+06.10.2020
+06.10.2020
+06.10.2020
+06.10.2020
 
 4
 
@@ -153,6 +164,13 @@ Inkrafttreten
 26.09.2020
 26.09.2020
 26.09.2020
+10.10.2020
+10.10.2020
+10.10.2020
+10.10.2020
+10.10.2020
+10.10.2020
+10.10.2020
 
 Element
 Erlass
@@ -169,6 +187,13 @@ Erlass
 Ingress
 § 4 Abs. 3
 § 4 Abs. 4
+§ 3a Abs. 1
+§ 3a Abs. 1, a)
+§ 3a Abs. 1, b)
+§ 3a Abs. 1, c)
+§ 3a Abs. 1, d)
+§ 3a Abs. 2, b)
+§ 3a Abs. 2, c)
 
 Änderung
 Erstfassung
@@ -184,6 +209,13 @@ geändert
 aufgehoben
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 GS Fundstelle
@@ -201,6 +233,13 @@ GS 2020/048
 GS 2020/053
 GS 2020/053
 GS 2020/053
+GS 2020/056
+GS 2020/056
+GS 2020/056
+GS 2020/056
+GS 2020/056
+GS 2020/056
+GS 2020/056
 
 821.19
 
@@ -216,6 +255,13 @@ Ingress
 § 3 Abs. 3
 § 3 Abs. 4
 § 3a
+§ 3a Abs. 1
+§ 3a Abs. 1, a)
+§ 3a Abs. 1, b)
+§ 3a Abs. 1, c)
+§ 3a Abs. 1, d)
+§ 3a Abs. 2, b)
+§ 3a Abs. 2, c)
 § 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 3
@@ -232,6 +278,13 @@ Beschluss
 18.08.2020
 18.08.2020
 18.08.2020
+06.10.2020
+06.10.2020
+06.10.2020
+06.10.2020
+06.10.2020
+06.10.2020
+06.10.2020
 18.08.2020
 18.08.2020
 22.09.2020
@@ -248,6 +301,13 @@ Inkrafttreten
 22.08.2020
 22.08.2020
 22.08.2020
+10.10.2020
+10.10.2020
+10.10.2020
+10.10.2020
+10.10.2020
+10.10.2020
+10.10.2020
 22.08.2020
 22.08.2020
 26.09.2020
@@ -262,6 +322,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -280,6 +347,13 @@ GS 2020/048
 GS 2020/048
 GS 2020/048
 GS 2020/048
+GS 2020/056
+GS 2020/056
+GS 2020/056
+GS 2020/056
+GS 2020/056
+GS 2020/056
+GS 2020/056
 GS 2020/048
 GS 2020/048
 GS 2020/053
