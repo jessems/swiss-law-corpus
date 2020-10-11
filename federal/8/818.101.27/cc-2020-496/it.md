@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200928/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200928-it-pdf-a.pdf"
+version: "2020-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201012/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201012-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 202 (Stato 28 settembre 2020)
+del 2 luglio 202 (Stato 12 ottobre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -201,7 +201,7 @@ Allegato10
 (art. 3 cpv. 2)
 
 Elenco degli Stati e delle regioni con rischio elevato di contagio
-1. Stati e regioni
+1. Stati e regioni11
 Albania
 Andorra
 Argentina
@@ -210,37 +210,42 @@ Bahamas
 Bahrein
 Belgio
 Belize
-Bolivia
 Bosnia e Erzegovina
 Brasile
+Canada
 Capo Verde
+Cechia
 Cile
 Colombia
 Costa Rica
 Croazia
-Danimarca
 Ecuador
 Emirati Arabi Uniti
+Georgia
 Giamaica
-Gran Bretagna
+Giordania
 Guyana
 Honduras
 India
-Iraq
-Irlanda
-Islanda
+Iran
 10
+11
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFI del 25 set. 2020, in vigore dal 28 set. 2020
-(RU 2020 3831).
+Nuovo testo giusta il n. I dell’O del DFI del 9 ott. 2020, in vigore dal 12 ott. 2020
+(RU 2020 3977).
+Legenda dell’elenco: uno Stato che figura nell’elenco comprende tutte le sue regioni,
+isole e regioni d’oltremare, anche se queste non sono elencate separatamente.
 
 Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori
 
 818.101.27
 
+Iraq
+Irlanda
+Islanda
 Israele
 Kuwait
 Libano
@@ -253,32 +258,41 @@ Marocco
 Moldova
 Monaco
 Montenegro
-Namibia
 Nepal
 Oman
-Paesi Bassi
 Panama
 Paraguay
 Perù
 Portogallo
 Qatar
-Cechia
-Repubblica Dominicana
+Regno dei Paesi Bassi
+Regno di Danimarca
+Regno Unito
 Romania
+Russia
+Slovacchia
 Slovenia
 Spagna
 Stati Uniti
-Suriname
 Territorio palestinese occupato
-Trinidad e Tobago
-Ucraina
-Ungheria
+Tunisia
 
 5
 
 818.101.27
+Ucraina
+Ungheria
 
 2. Regioni degli Stati limitrofi
+Regioni in Germania:
+–
+
+Land Amburgo
+
+–
+
+Land Berlino
+
 Regioni in Francia:
 –
 
@@ -353,14 +367,34 @@ Regione d’oltremare Saint-Barthélemy
 Regione d’oltremare Saint-Martin
 
 Regioni in Italia:
+
+6
+
+–
+
+Regione Campania
+
 –
 
 Regione Liguria
 
-Regioni in Austria:
 –
 
-6
+Regione Sardegna
+
+–
+
+Regione Veneto
+
+Lotta contro le malattie
+
+Ordinanza COVID-19 provvedimenti nel settore del traffico
+internazionale viaggiatori
+
+818.101.27
+
+Regioni in Austria:
+–
 
 Land Alta Austria
 
@@ -370,6 +404,20 @@ Land Bassa Austria
 
 –
 
+Land Burgenland
+
+–
+
+Land Salisburgo
+
+–
+
 Land Vienna
+
+7
+
+818.101.27
+
+8
 
 Lotta contro le malattie

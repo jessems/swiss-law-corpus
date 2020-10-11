@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200928/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200928-de-pdf-a.pdf"
+version: "2020-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201012/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201012-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen
 Personenverkehrs)
-vom 2. Juli 2020 (Stand am 28. September 2020)
+vom 2. Juli 2020 (Stand am 12. Oktober 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 3 des Epidemiengesetzes vom 28. September 20121
@@ -220,7 +220,7 @@ Anhang10
 (Art. 3 Abs. 2)
 
 Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
-1. Staaten und Gebiete
+1. Staaten und Gebiete11
 Albanien
 Andorra
 Argentinien
@@ -230,32 +230,36 @@ Bahrain
 Belgien
 Belize
 Besetztes Palästinensisches Gebiet
-Bolivien
 Bosnien und Herzegowina
 Brasilien
 Cabo Verde
 Chile
 Costa Rica
-Dänemark
-Dominikanische Republik
+Königreich Dänemark
 Ecuador
+Georgien
 Guyana
 Honduras
 Indien
 Irak
+Iran
 Irland
 Island
 Israel
-Jamaika
-
 10
+11
 
-Fassung gemäss Ziff. I der V des EDI vom 25. Sept. 2020, in Kraft seit 28. Sept. 2020
-(AS 2020 3831).
+Fassung gemäss Ziff. I der V des EDI vom 9. Okt. 2020, in Kraft seit 12. Okt. 2020
+(AS 2020 3977).
+Steht ein Staat auf der Liste, so schliesst dies all seine Gebiete, Inseln und Überseegebiete
+ein, auch wenn diese nicht separat aufgeführt sind.
 
 5
 
 818.101.27
+Jamaika
+Jordanien
+Kanada
 Katar
 Kolumbien
 Kroatien
@@ -269,9 +273,8 @@ Marokko
 Moldova
 Monaco
 Montenegro
-Namibia
 Nepal
-Niederlande
+Königreich der Niederlande
 Nordmazedonien
 Oman
 Panama
@@ -279,17 +282,15 @@ Paraguay
 Peru
 Portugal
 Rumänien
+Russland
+Slowakei
 Slowenien
 Spanien
-Suriname
-Trinidad und Tobago
 Tschechien
+Tunesien
 Ukraine
 Ungarn
 Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Vereinigte Staaten von Amerika
-
 6
 
 Krankheitsbekämpfung
@@ -299,7 +300,19 @@ Massnahmen im Bereich des internationalen Personenverkehrs
 
 818.101.27
 
+Vereinigtes Königreich
+Vereinigte Staaten von Amerika
+
 2. Gebiete der Nachbarstaaten
+Gebiete in Deutschland:
+–
+
+Land Berlin
+
+–
+
+Land Hamburg
+
 Gebiete in Frankreich:
 –
 
@@ -376,12 +389,30 @@ Region Provence-Alpes-Côte d’Azur
 Gebiete in Italien:
 –
 
-Region Ligurien
+Region Kampanien
 
-Gebiete in Österreich:
 –
 
-Land Oberösterreich
+Region Ligurien
+
+–
+
+Region Sardinien
+
+–
+
+Region Venetien
+
+7
+
+818.101.27
+Gebiete in Österreich:
+
+8
+
+–
+
+Land Burgenland
 
 –
 
@@ -389,12 +420,14 @@ Land Niederösterreich
 
 –
 
+Land Oberösterreich
+
+–
+
+Land Salzburg
+
+–
+
 Land Wien
-
-7
-
-818.101.27
-
-8
 
 Krankheitsbekämpfung
