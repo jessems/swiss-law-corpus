@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.124"
 title: "Verordnung über die Maskentragpflicht zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191419/fr"
+version: "2020-10-12"
+source: "https://www.lexfind.ch/tolv/191496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32930"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 
 Ordonnance
 sur le port du masque obligatoire visant à lutter contre l'épidémie de
-COVID-19 (Ordonnance sur le port du masque obligatoire)
-du 24.09.2020 (état au 01.10.2020)
+COVID-19 (ordonnance sur le port du masque obligatoire)
+du 07.10.2020 (état au 12.10.2020)
 
 Le Conseil-exécutif,
 vu les articles 40, alinéas 1 et 2, lettre c de la loi fédérale du 28 septembre
@@ -26,59 +26,173 @@ particulière (ordonnance COVID-19 situation particulière) 2),
 sur proposition de la Direction de la santé, des affaires sociales et de l'intégration,
 arrête:
 Art. 1
+Objet
+1
+La présente ordonnance règle
+a
+
+le port du masque obligatoire dans les espaces clos destinés au public et
+généralement ouverts selon des heures d'ouverture déterminées,
+b
+le port du masque obligatoire lors de grandes manifestations au sens de
+l'article 6a de l'ordonnance COVID-19 situation particulière.
+2
+Les espaces clos au sens de l'alinéa 1, lettre a sont destinés au public lorsqu'ils sont en principe ouverts à l'ensemble de la société, notamment
+a
+b
+c
+d
+e
+f
+g
+h
+i
+k
+1)
+
+les magasins,
+les centres commerciaux,
+les offices de poste,
+les musées,
+les théâtres,
+les bâtiments administratifs,
+les lieux de culte et autres locaux à vocation religieuse,
+les cinémas,
+les gares,
+les bibliothèques.
+
+RS 818.101
+RS 818.101.26
+* Tableaux des modifications à la fin du document
+20-100
+2)
+
+815.124
+
+2
+
+3
+
+Ne sont pas considérés comme espaces clos destinés au public au sens de
+l'alinéa 1, lettre a, en particulier
+a
+b
+
+c
+d
+e
+
+les structures d'accueil extrafamilial,
+les écoles visées par la législation sur l’école obligatoire, la législation sur
+les écoles de musique, la législation sur les écoles moyennes ainsi que la
+législation sur la formation professionnelle, la formation continue et l'orientation professionnelle,
+les hautes écoles,
+les zones d'entraînement des salles de sport et de fitness,
+les banques.
+
+Art. 2
+Port du masque obligatoire dans les espaces clos
+1
+Chaque personne doit porter un masque facial dans les espaces clos au sens
+de l'article 1, alinéa 1.
+Art. 3
+Dérogation au port du masque obligatoire dans les espaces clos
+1
+Sont exemptés de l'obligation visée à l'article 2
+a
+b
+
+les enfants de moins de 12 ans révolus et
+les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, notamment médicales.
+2
+Le port du masque n'est pas obligatoire si la clientèle des établissements visés dans l'ordonnance du 9 juillet 2020 sur les mesures destinées à lutter
+contre l’épidémie de COVID-19 dans les bars, les boîtes de nuit, les discothèques, les salles de danse et les établissements de restauration 1) est assise
+à une table.
+3
+
+Sont exemptés de l'obligation visée à l'article 2 de porter un masque dans les
+espaces clos au sens de l'article 1, alinéa 2
+a
+
+b
+
+les collaborateurs et collaboratrices ainsi que les personnes exerçant une
+activité non rémunérée pour autant qu'ils soient efficacement protégés
+contre toute contamination par des dispositifs spéciaux, notamment par
+des vitres en plastique ou en verre sans ouverture à la hauteur de la tête;
+les personnes sur scène, telles que les artistes ou les sportifs et sportives.
+
+Art. 4
 Port du masque obligatoire lors de grandes manifestations
 1
 Les spectateurs et spectatrices ainsi que le personnel en contact avec ceux-ci
 ont l'obligation de porter un masque facial lors de grandes manifestations au
 sens de l'article 6a de l'ordonnance COVID-19 situation particulière.
+1)
+
+RSB 815.123
+
+3
+
+815.124
+
 2
 
 L'article 6b, lettre c de l'ordonnance COVID-19 situation particulière est applicable par analogie.
-Art. 2
+Art. 5
 Disposition pénale
 1
 Quiconque enfreint les prescriptions de la présente ordonnance s'expose à
 des poursuites pénales au sens de l'article 83, alinéa 1, lettre j et alinéa 2 LEp.
-Art. 3
-Entrée en vigueur, durée de validité, publication extraordinaire
+Art. 6
+Modification d'un acte législatif
 1
-La présente ordonnance entre en vigueur le 1er octobre 2020.
+L'ordonnance du 12 septembre 2012 sur l'Université (OUni) 1) est modifiée.
+Art. 7
+Abrogation d'un texte législatif
+1
+L’ordonnance du 24 septembre 2020 sur le port du masque obligatoire visant
+à lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque obligatoire)2) est abrogée.
+Art. 8
+Entrée en vigueur et durée de validité
+1
+La présente ordonnance entre en vigueur le 12 octobre 2020; sa validité est
+limitée au 31 janvier 2021.
 2
 
-Sa validité est limitée au 28 février 2021.
+La modification de l'OUni entre en vigueur le 12 octobre 2020; sa validité est
+illimitée.
+Art. 9
+Publication extraordinaire
+1
+La présente ordonnance est publiée en application des articles 7 et 8 de la loi
+du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extraordinaire).
 
-3
+Berne, le 7 octobre 2020
 
-Elle est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
-sur les publications officielles (LPO)3) (publication extraordinaire).
 1)
-
-RS 818.101
-RS 818.101.26
-3)
-RSB 103.1
-* Tableaux des modifications à la fin du document
-20-095
 2)
+3)
 
-815.124
-Berne, le 24 septembre 2020
+RSB 436.111.1
+RSB 815.124
+RSB 103.1
 
-2
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-3
-
 815.124
+
+4
 
 Tableau des modifications par date de décision
 Décision
-24.09.2020
+07.10.2020
 
 Entrée en vigueur
-01.10.2020
+12.10.2020
 
 Elément
 
@@ -90,11 +204,11 @@ Texte législatif
 
 première version
 
-20-095
+20-100
+
+5
 
 815.124
-
-4
 
 Tableau des modifications par disposition
 Elément
@@ -103,10 +217,10 @@ Décision
 
 Texte législatif
 
-24.09.2020
+07.10.2020
 
 Entrée en vigueur
-01.10.2020
+12.10.2020
 
 Modification
 
@@ -114,4 +228,4 @@ Référence ROB
 
 première version
 
-20-095
+20-100
