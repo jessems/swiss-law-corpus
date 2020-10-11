@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188847/de"
+version: "2020-10-12"
+source: "https://www.lexfind.ch/tolv/202042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Universität (UniV)
-vom 12.09.2012 (Stand 01.07.2020)
+vom 12.09.2012 (Stand 12.10.2020)
 
 gestützt auf die Artikel 5, 18, 21, 22, 24, 27, 29, 29d, 29f, 62a, 63, 64a, 65, 65a,
 65b, 67, 68, 78a und 81 des Gesetzes vom 5. September 1996 über die Universität (UniG)1),
@@ -185,11 +185,7 @@ Zulassung aufgrund eines schweizerischen Vorbildungs- oder Studienausweises
 1
 Als Studentin oder Student wird zu einem Bachelor- oder Masterstudiengang
 zugelassen, wer die Voraussetzungen von Artikel 29 UniG erfüllt.
-2
-
-…*
-
-3
+2–3
 
 …*
 
@@ -441,12 +437,8 @@ Studienwechsel und Studienortwechsel bei medizinischen Bachelorstudiengängen *
 1
 Der Wechsel von einem Bachelorstudiengang in Human-, Zahn- oder Veterinärmedizin in einen anderen Bachelorstudiengang in Human-, Zahn- oder Veterinärmedizin mit Zulassungsbeschränkung sowie der Wechsel von einer
 anderen Universität in einen Bachelorstudiengang in Human-, Zahn- oder Veterinärmedizin mit Zulassungsbeschränkung ist in der Regel nicht möglich. *
-a* …
-b* …
-c* …
-d* …
-e* …
 2
+
 Die Universitätsleitung kann auf Antrag der betroffenen Fakultät in begründeten Fällen Ausnahmen zulassen, sofern die Gesuchstellerin oder der Gesuchsteller die Zulassungsvoraussetzungen für den angestrebten Studiengang erfüllt und genügend Studienplätze vorhanden sind. *
 3
 
@@ -462,22 +454,22 @@ a
 
 b
 
+c
+
 Studierende, die innerhalb der Universität Bern das Bachelorstudienprogramm wechseln möchten und nach dem in dieser Verordnung beschriebenen Verfahren zum Bachelorstudiengang zugelassen worden sind, können zum angestrebten Studienprogramm zugelassen werden.
 Studierende eines Bachelorstudienprogramms der Sportwissenschaft der
 Universität Bern, für das die Zulassung nicht beschränkt gewesen ist, können zum angestrebten Bachelorstudienprogramm zugelassen werden, sofern sie den Eignungstest absolvieren und aufgrund ihres Testergebnisses
 einen Studienplatz zugewiesen erhalten.
-
-436.111.1
-c
-
-d
-
-10
-
 Studierende der Sportwissenschaft von anderen Universitäten können
 zum angestrebten Bachelorstudienprogramm zugelassen werden, sofern
 sie die Zulassungsvoraussetzungen der Universität Bern erfüllen, den Eignungstest absolvieren und aufgrund ihres Testergebnisses einen Studienplatz zugewiesen erhalten. Eine Einstufung in höhere Semester ist zudem
 nur möglich, wenn dort genügend Studienplätze vorhanden sind.
+
+436.111.1
+d
+
+10
+
 Die Zulassungsbehörde kann den Studierenden den Eignungstest erlassen, wenn sie einen äquivalenten Test einer anderen Universität bestanden haben.
 
 2.4.3 Masterstudiengang
@@ -515,17 +507,17 @@ Art. 31
 Zulassung
 1
 Die Zulassung als Doktorandin oder Doktorand setzt einen universitären Masterabschluss oder einen gleichwertigen Studienabschluss voraus. *
-
-11
-
-436.111.1
-
 1a
 
 Die Universitätsleitung regelt das Nähere zur Gleichwertigkeit durch Reglement. *
 2
 
 Einzelheiten zu den Zulassungsvoraussetzungen regeln die Promotionsreglemente.
+
+11
+
+436.111.1
+
 Art. 32
 Mitsprache
 1
@@ -556,6 +548,13 @@ die Anforderungen für die Verleihung von Bachelor- und Masterdiplomen
 sowie Doktoraten.
 3
 Die Bildungs- und Kulturdirektion genehmigt die Reglemente. *
+4
+
+Die Universitätsleitung beschliesst über Abweichungen von den Bestimmungen der Studien- und Promotionsreglemente, die aufgrund von Massnahmen
+nach der Epidemiengesetzgebung nötig sind. Die Massnahmen sind zeitlich zu
+befristen und unterliegen der Genehmigung der Bildungs- und Kulturdirektion.
+Die Universitätsleitung befasst den Senat, wenn die Massnahmen verlängert
+werden müssen. *
 
 2.7 Studiendauer, Verlängerung und Beurlaubung
 Art. 34
@@ -829,8 +828,8 @@ Assistentinnen und Assistenten sind
 a * die Postdoktorandinnen und Postdoktoranden,
 b
 die Oberärztinnen II und die Oberärzte II,
-c* …
-d* …
+c–d *
+…
 e * die Assistenzärztinnen und die Assistenzärzte Human-/Zahnmedizin,
 e1 * die Assistenzärztinnen und die Assistenzärzte Veterinärmedizin,
 e2 * die wissenschaftlichen Assistentinnen und Assistenten,
@@ -2406,8 +2405,9 @@ als wissenschaftliche Assistentin oder wissenschaftlicher Assistent mit Disserta
 höchstens zehn Jahre.
 
 A1 … *
-Art. A1-1 * …
-Art. A1-2 * …
+Art. A1-1–A1-2 *
+
+…
 
 A2 zu Artikel 11 Zulassung ausländischer Studienanwärterinnen
 und Studienanwärter zum Medizinstudium *
@@ -2416,20 +2416,22 @@ Art. A2-1
 Bei der Zulassung zum Medizinstudium sind Schweizerinnen und Schweizern
 gleichgestellt: *
 a*
+b*
+
 1)
 
 Staatsangehörige aus Liechtenstein;
+in der Schweiz oder in Liechtenstein niedergelassene Ausländerinnen und
+Ausländer;
 
 BAG 19-002
 
 436.111.1
-b*
+c*
 
 48
 
-in der Schweiz oder in Liechtenstein niedergelassene Ausländerinnen und
-Ausländer;
-c * Staatsangehörige eines Mitgliedstaats der Europäischen Union sowie von
+Staatsangehörige eines Mitgliedstaats der Europäischen Union sowie von
 Island und Norwegen, die in der Schweiz eine Aufenthaltsbewilligung
 EU/EFTA mit dem Vermerk „Erwerbstätigkeit“ besitzen und eine berufliche
 Tätigkeit nachweisen können, die in engem Zusammenhang mit dem Medizinstudium steht;
@@ -2453,7 +2455,9 @@ Ergänzungsprüfungen (gemäss Verordnung des Bundesrates vom 2. Februar 2011 ü
 den universitären Hochschulen2));
 i * Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen;
 j * in der Schweiz anerkannte Flüchtlinge.
-1. * …
+1.–5. *
+…
+
 1)
 2)
 
@@ -2464,11 +2468,8 @@ SR 413.14
 
 436.111.1
 
-2. * …
-3. * …
-4. * …
-5. * …
 2
+
 Es gelten folgende Voraussetzungen für die Gleichbehandlung von Ausländerinnen und Ausländern mit Schweizerinnen und Schweizern: *
 a*
 
@@ -3227,6 +3228,7 @@ Beschluss
 22.04.2020
 22.04.2020
 22.04.2020
+07.10.2020
 
 436.111.1
 Inkrafttreten
@@ -3261,6 +3263,7 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
+12.10.2020
 
 Element
 Art. 83b
@@ -3294,6 +3297,7 @@ Art. 128 Abs. 6
 Art. 131 Abs. 5
 Art. 135 Abs. 1
 Art. 135 Abs. 5
+Art. 33 Abs. 4
 
 Änderung
 eingefügt
@@ -3327,6 +3331,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 19-002
@@ -3360,6 +3365,7 @@ BAG-Fundstelle
 20-038
 20-038
 20-038
+20-100
 
 436.111.1
 
@@ -3396,6 +3402,7 @@ Art. 29 Abs. 4
 Art. 31 Abs. 1
 Art. 31 Abs. 1a
 Art. 33 Abs. 3
+Art. 33 Abs. 4
 Art. 35 Abs. 1
 Art. 36 Abs. 1
 Art. 39 Abs. 1a
@@ -3408,7 +3415,6 @@ Art. 50 Abs. 1, e
 Art. 50 Abs. 1, e1
 Art. 50 Abs. 1, e2
 Art. 50 Abs. 2
-Art. 51 Abs. 3
 
 Beschluss
 12.09.2012
@@ -3440,6 +3446,7 @@ Beschluss
 19.12.2018
 19.12.2018
 22.04.2020
+07.10.2020
 19.12.2018
 19.12.2018
 06.12.2017
@@ -3452,7 +3459,6 @@ Beschluss
 19.12.2018
 19.12.2018
 19.12.2018
-22.06.2016
 
 Inkrafttreten
 01.01.2013
@@ -3484,6 +3490,7 @@ Inkrafttreten
 01.02.2019
 01.02.2019
 01.07.2020
+12.10.2020
 01.02.2019
 01.02.2019
 01.02.2018
@@ -3496,7 +3503,6 @@ Inkrafttreten
 01.02.2019
 01.02.2019
 01.02.2019
-01.09.2016
 
 Änderung
 Erstfassung
@@ -3528,6 +3534,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -3539,7 +3546,6 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 
 BAG-Fundstelle
@@ -3572,6 +3578,7 @@ BAG-Fundstelle
 19-001
 19-001
 20-038
+20-100
 19-001
 19-001
 18-005
@@ -3584,10 +3591,10 @@ BAG-Fundstelle
 19-001
 19-001
 19-001
-16-045
 
 55
 Element
+Art. 51 Abs. 3
 Art. 51a
 Art. 51a Abs. 2
 Art. 51a Abs. 3
@@ -3632,11 +3639,11 @@ Titel 3.3.7.1a
 Art. 83a
 Art. 83b
 Titel 3.3.7.2
-Titel 3.3.7.2
 
 436.111.1
 Beschluss
 22.06.2016
+22.06.2016
 19.12.2018
 19.12.2018
 22.06.2016
@@ -3667,7 +3674,6 @@ Beschluss
 19.12.2018
 19.12.2018
 22.06.2016
-19.12.2018
 19.12.2018
 19.12.2018
 19.12.2018
@@ -3683,6 +3689,7 @@ Beschluss
 19.12.2018
 
 Inkrafttreten
+01.09.2016
 01.09.2016
 01.02.2019
 01.02.2019
@@ -3727,9 +3734,9 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.02.2019
-01.08.2019
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -3774,10 +3781,10 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
 
 BAG-Fundstelle
 16-045
+16-045
 19-001
 19-001
 16-045
@@ -3821,10 +3828,10 @@ BAG-Fundstelle
 19-002
 19-002
 19-001
-19-002
 
 436.111.1
 Element
+Titel 3.3.7.2
 Art. 84 Abs. 1
 Art. 84 Abs. 3
 Art. 85 Abs. 1
@@ -3869,7 +3876,6 @@ Art. T1-2
 Art. T1-3
 Art. T1-4
 Titel T2
-Art. T2-1
 
 56
 Beschluss
@@ -3884,6 +3890,7 @@ Beschluss
 19.12.2018
 19.12.2018
 19.12.2018
+19.12.2018
 22.06.2016
 22.06.2016
 22.04.2020
@@ -3917,10 +3924,10 @@ Beschluss
 22.06.2016
 22.06.2016
 06.12.2017
-06.12.2017
 
 Inkrafttreten
 01.08.2019
+01.08.2019
 01.02.2019
 01.02.2019
 01.08.2019
@@ -3963,21 +3970,15 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
-01.02.2018
 01.02.2018
 
 Änderung
-aufgehoben
-geändert
-geändert
 geändert
 aufgehoben
 geändert
-eingefügt
 geändert
 geändert
-geändert
-geändert
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -3985,27 +3986,32 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4015,6 +4021,7 @@ eingefügt
 
 BAG-Fundstelle
 19-002
+19-002
 19-001
 19-001
 19-002
@@ -4057,11 +4064,11 @@ BAG-Fundstelle
 16-045
 16-045
 16-045
-18-005
 18-005
 
 57
 Element
+Art. T2-1
 Titel T3
 Art. T3-1
 Titel A1
@@ -4096,6 +4103,7 @@ Art. A2-1 Abs. 3
 
 436.111.1
 Beschluss
+06.12.2017
 19.12.2018
 19.12.2018
 22.06.2016
@@ -4116,6 +4124,7 @@ Beschluss
 22.06.2016
 
 Inkrafttreten
+01.02.2018
 01.08.2019
 01.08.2019
 01.09.2016
@@ -4138,6 +4147,7 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4156,6 +4166,7 @@ eingefügt
 aufgehoben
 
 BAG-Fundstelle
+18-005
 19-002
 19-002
 16-045
