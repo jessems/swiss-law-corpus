@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200928/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200928-en-pdf-a.pdf"
+version: "2020-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201012/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201012-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 28 September 2020)
+of 2 July 2020 (Status as of 12 October 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -133,8 +133,7 @@ COVID-19 Ordinance on International Passenger Transport Measures
 
 d.
 
-persons who for professional or medical reasons enter Switzerland every day
-or for up to 5 days and whose visit cannot be postponed;
+persons who for compelling professional or medical reasons enter Switzerland every day or for up to 5 days and whose visit cannot be postponed;
 
 e.
 
@@ -152,11 +151,10 @@ participation and stay took place in compliance with a specific precautionary
 measures plan; participating in an event includes in particular participating,
 normally in a professional capacity, in a sports competition or cultural event,
 or in a professional conference;
-h.8 persons who re-enter Switzerland after a stay of up to 5 days in a country or
-area with an increased risk of infection that was required for professional or
-medical reasons and which could not be postponed, provided they prove that
-a precautionary measures plan for the stay in the country or area concerned
-was drawn up and implemented.
+h.8 persons who re-enter Switzerland after a stay of up to 5 days for compelling
+professional or medical reasons which could not be postponed in a country
+or area with an increased risk of infection, provided they prove that a precautionary measures plan for the stay in the country or area concerned was
+drawn up and implemented.
 2 The employer shall verify and certify that entering Switzerland is essential in terms
 
 of paragraph 1 letter b.
@@ -204,7 +202,8 @@ Disease Control
 Annex10
 (Art. 3 para. 2)
 
-1. List of the states and areas with an increased risk of infection
+List of the states and areas with an increased risk of infection
+1. States and areas11
 Albania
 Andorra
 Argentina
@@ -213,9 +212,9 @@ Bahamas
 Bahrain
 Belgium
 Belize
-Bolivia
 Bosnia and Herzegovina
 Brazil
+Canada
 Cape Verde
 Chile
 Colombia
@@ -223,28 +222,33 @@ Costa Rica
 Croatia
 Czech Republic
 Denmark
-Dominican Republic
 Ecuador
+Georgia
 Guyana
 Honduras
 Hungary
 Iceland
 India
-Iraq
-Ireland
-Israel
+Iran
 10
+11
 
 4
 
-Amended by No I of the FDHA O of 25 Sept. 2020, in force since 28 Sept. 2020
-(AS 2020 3831).
+Amended by No I of the FDHA O of 9 Oct. 2020, in force since 12 Oct. 2020
+(AS 2020 3977).
+If a state is on the list, this includes all its areas, islands and overseas territories, even if
+these are not separately listed.
 
 COVID-19 Ordinance on International Passenger Transport Measures
 
 818.101.27
 
+Iraq
+Ireland
+Israel
 Jamaica
+Jordan
 Kuwait
 Lebanon
 Libya
@@ -255,7 +259,6 @@ Moldova
 Monaco
 Montenegro
 Morocco
-Namibia
 Nepal
 Netherlands
 North Macedonia
@@ -267,23 +270,29 @@ Peru
 Portugal
 Qatar
 Romania
+Russia
+Slovakia
 Slovenia
 Spain
-Suriname
-Trinidad and Tobago
+Tunisia
 Ukraine
 United Arab Emirates
 United Kingdom
-United States of America
-
 5
 
 818.101.27
+United States of America
 
-Disease Control
+2. Areas in neighbouring countries
+Areas in Germany:
+–
 
-2. List of areas in neighbouring countries with an increased risk of
-infection
+State of Berlin
+
+–
+
+State of Hamburg
+
 Areas in France:
 –
 
@@ -360,15 +369,29 @@ Overseas territory of Saint-Martin
 Areas in Italy:
 –
 
-Liguria Region
-
-Areas in Austria:
-
-6
+Campania Region
 
 –
 
-State of Oberösterreich
+Liguria Region
+
+–
+
+Sardinia Region
+
+–
+
+Veneto Region
+
+Areas in Austria:
+–
+6
+
+State of Burgenland
+
+Disease Control
+
+COVID-19 Ordinance on International Passenger Transport Measures
 
 –
 
@@ -376,4 +399,22 @@ State of Niederösterreich
 
 –
 
+State of Oberösterreich
+
+–
+
+State of Salzburg
+
+–
+
 State of Vienna
+
+818.101.27
+
+7
+
+818.101.27
+
+8
+
+Disease Control

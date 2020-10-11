@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2020-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20200928/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20200928-fr-pdf-a.pdf"
+version: "2020-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201012/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201012-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures destinées à lutter contre le coronavirus
 de voyageurs
 (Ordonnance COVID-19 mesures dans le domaine
 du transport international de voyageurs)
-du 2 juillet 2020 (Etat le 28 septembre 2020)
+du 2 juillet 2020 (Etat le 12 octobre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 3, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -159,7 +159,7 @@ la preuve soit fournie qu’un plan de protection concernant le séjour dans
 l’État ou la zone présentant un risque élevé d’infection a été élaboré et appliqué.
 2 L’employeur vérifie le caractère absolument nécessaire d’une activité au sens de
 
-l’al. 1, let. b, et le l’atteste.
+l’al. 1, let. b, et l’atteste.
 3 Dans
 
 des cas fondés, les autorités cantonales compétentes peuvent autoriser
@@ -205,7 +205,7 @@ Annexe10
 (art. 3, al. 2)
 
 Liste des États et zones présentant un risque élevé d’infection
-1. États et zones
+1. États et zones11
 Albanie
 Andorre
 Argentine
@@ -214,41 +214,46 @@ Bahamas
 Bahreïn
 Belgique
 Belize
-Bolivie
 Bosnie et Herzégovine
 Brésil
 Cabo Verde
+Canada
 Chili
 Colombie
 Costa Rica
 Croatie
-Danemark
+Royaume de Danemark
 Émirats arabes unis
 Équateur
 Espagne
 États-Unis
-Grande-Bretagne
+Géorgie
 Guyana
 Honduras
 Hongrie
 Inde
-Irak
 10
+11
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 25 sept. 2020, en vigueur depuis le
-28 sept. 2020 (RO 2020 3831).
+Nouvelle teneur selon le ch. I de l’O du DFI du 9 oct. 2020, en vigueur depuis le 12
+oct. 2020 (RO 2020 3977).
+Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont
+concernés, même s’ils ne sont pas mentionnés séparément.
 
 O COVID-19 mesures dans le domaine
 du transport international de voyageurs
 
 818.101.27
 
+Irak
+Iran
 Irlande
 Islande
 Israël
 Jamaïque
+Jordanie
 Koweït
 Liban
 Libye
@@ -260,29 +265,38 @@ Maroc
 Moldova
 Monaco
 Monténégro
-Namibie
 Népal
 Oman
 Panama
 Paraguay
-Pays-Bas
+Royaume des Pays-Bas
 Pérou
 Portugal
 Qatar
-République dominicaine
 Roumanie
+Royaume-Uni
+Russie
+Slovaquie
 Slovénie
-Suriname
-Territoire palestinien occupé
-Trinité-et-Tobago
 Tchéquie
-Ukraine
+Territoire palestinien occupé
 
 5
 
 818.101.27
+Tunisie
+Ukraine
 
 2. Zones des pays voisins
+Zones en Allemagne:
+–
+
+Land Berlin
+
+–
+
+Land Hamburg
+
 Zones en France:
 –
 
@@ -357,15 +371,40 @@ Territoire d’outre-mer Saint-Barthélemy
 Territoire d’outre-mer Saint-Martin
 
 Zone en Italie:
+
+6
+
+–
+
+Regione Campania
+
 –
 
 Regione Liguria
 
-Zones en Autriche:
+–
+
+Regione Sardegna
 
 –
 
-6
+Regione Veneto
+
+Lutte contre les maladies
+
+O COVID-19 mesures dans le domaine
+du transport international de voyageurs
+
+818.101.27
+
+Zones en Autriche:
+–
+
+Land Burgenland
+
+–
+
+Land Niederösterreich
 
 –
 
@@ -373,7 +412,16 @@ Land Oberösterreich
 
 –
 
-Land Niederösterreich
+Land Salzburg
+
+–
+
 Land Wien
+
+7
+
+818.101.27
+
+8
 
 Lutte contre les maladies
