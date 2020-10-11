@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie in Bar- und Clubbetrieben, in Diskotheken und Tanzlokalen sowie in Restaurationsbetrieben"
 lang: "fr"
-version: "2020-08-17"
-source: "https://www.lexfind.ch/tolv/189887/fr"
+version: "2020-10-12"
+source: "https://www.lexfind.ch/tolv/191473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19 dans
 les bars, les boîtes de nuit, les discothèques, les salles de danse et les
 établissements de restauration *
-du 09.07.2020 (état au 17.08.2020)
+du 09.07.2020 (état au 12.10.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 33 et 40, alinéas 1 et 2, lettre c de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -40,6 +40,13 @@ Elle vise, par l’identification des clients et clientes de ces établissements
 ont été en contact avec des personnes infectées, à interrompre les chaînes de
 transmission et à enrayer la propagation du coronavirus (Sars-CoV-2).
 
+2. Mesures *
+Art. 1a *
+Limitation du nombre de clients et clientes
+1
+Un maximum de 300 personnes peuvent être accueillies simultanément dans
+un bar, une boîte de nuit, une discothèque ou une salle de danse.
+
 1)
 
 RS 818.101
@@ -52,8 +59,10 @@ RS 818.101.26
 
 2
 
-2. Mesures applicables aux bars, aux boîtes de nuit, aux
-discothèques et aux salles de danse *
+Art. 1b *
+Obligation de s'asseoir
+1
+La clientèle des bars, boîtes de nuit et restaurants est tenue de rester assise.
 Art. 2
 Informations sur l’établissement
 1
@@ -170,7 +179,7 @@ Art. 6
 La présente ordonnance entre en vigueur le 10 juillet 2020.
 2
 
-La validité de la présente ordonnance est limitée au 1 er novembre 2020.
+La validité de la présente ordonnance est limitée au 31 janvier 2021. *
 
 3
 
@@ -218,6 +227,10 @@ Entrée en vigueur
 12.08.2020
 12.08.2020
 12.08.2020
+07.10.2020
+07.10.2020
+07.10.2020
+07.10.2020
 
 17.08.2020
 17.08.2020
@@ -237,6 +250,10 @@ Entrée en vigueur
 17.08.2020
 17.08.2020
 17.08.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
 
 Elément
 
@@ -264,6 +281,10 @@ Titre 5.
 Art. 5
 Titre 6.
 Art. 6
+Titre 2.
+Art. 1a
+Art. 1b
+Art. 6 al. 2
 
 première version
 modifié
@@ -289,6 +310,10 @@ introduit
 titre modifié
 introduit
 titre modifié
+modifié
+introduit
+introduit
+modifié
 
 20-076
 20-076
@@ -308,6 +333,10 @@ titre modifié
 20-076
 20-076
 20-076
+20-101
+20-101
+20-101
+20-101
 
 815.123
 
@@ -336,6 +365,9 @@ Titre 1.
 Art. 1
 Art. 1 al. 1
 Titre 2.
+Titre 2.
+Art. 1a
+Art. 1b
 Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, d
@@ -349,6 +381,7 @@ Titre 5.
 Art. 5
 Titre 6.
 Art. 6
+Art. 6 al. 2
 
 première version
 modifié
@@ -361,6 +394,9 @@ modifié
 12.08.2020
 12.08.2020
 12.08.2020
+07.10.2020
+07.10.2020
+07.10.2020
 12.08.2020
 12.08.2020
 12.08.2020
@@ -374,12 +410,16 @@ modifié
 12.08.2020
 12.08.2020
 12.08.2020
+07.10.2020
 
 17.08.2020
 17.08.2020
 17.08.2020
 17.08.2020
 17.08.2020
+12.10.2020
+12.10.2020
+12.10.2020
 17.08.2020
 17.08.2020
 17.08.2020
@@ -393,6 +433,7 @@ modifié
 17.08.2020
 17.08.2020
 17.08.2020
+12.10.2020
 
 modifié
 introduit
@@ -402,6 +443,9 @@ introduit
 modifié
 introduit
 introduit
+modifié
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -412,12 +456,16 @@ introduit
 titre modifié
 introduit
 titre modifié
+modifié
 
 20-076
 20-076
 20-076
 20-076
 20-076
+20-101
+20-101
+20-101
 20-076
 20-076
 20-076
@@ -431,3 +479,4 @@ titre modifié
 20-076
 20-076
 20-076
+20-101
