@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie in Bar- und Clubbetrieben, in Diskotheken und Tanzlokalen sowie in Restaurationsbetrieben"
 lang: "de"
-version: "2020-08-17"
-source: "https://www.lexfind.ch/tolv/189887/de"
+version: "2020-10-12"
+source: "https://www.lexfind.ch/tolv/191473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie in Bar- und
 Clubbetrieben, in Diskotheken und Tanzlokalen sowie in
 Restaurationsbetrieben *
-vom 09.07.2020 (Stand 17.08.2020)
+vom 09.07.2020 (Stand 12.10.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 33 und 40 Absatz 1 und Absatz 2 Buchstabe c des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) 1) sowie Artikel 8 und Artikel 9
@@ -37,6 +37,13 @@ Sie bezweckt, durch Identifizierung von Gästen, die mit infizierten Personen,
 in Kontakt waren, Übertragungsketten zu unterbrechen und eine Ausbreitung
 des Coronavirus (Sars-CoV-2) einzudämmen.
 
+2. Massnahmen *
+Art. 1a *
+Beschränkung der Anzahl Gäste
+1
+In einer Bar, einem Club, einer Diskothek oder einem Tanzlokal dürfen sich
+höchstens 300 Gäste gleichzeitig aufhalten.
+
 1)
 
 SR 818.101
@@ -49,8 +56,10 @@ SR 818.101.26
 
 2
 
-2. Massnahmen in Bar- und Clubbetrieben sowie in Diskotheken
-und Tanzlokalen *
+Art. 1b *
+Sitzpflicht
+1
+Für Gäste von Bars, Clubs und Restaurants gilt eine Sitzpflicht.
 Art. 2
 Angaben über den Betrieb
 1
@@ -88,16 +97,16 @@ Die Absätze 1 bis 3 gelten sinngemäss für die im jeweiligen Betrieb arbeiten 
 5
 
 Für die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten gilt Artikel 5 Absatz 3 Covid-19-Verordnung besondere Lage.
-Art. 4
-Erreichbarkeit und Übermittlung der Kontaktdaten an das KAZA
-1
-Die verantwortlichen Personen von Bar- und Clubbetrieben sowie von Diskotheken und Tanzlokalen sorgen dafür, dass eine der Kontaktpersonen nach Artikel 2 Absatz 1 Buchstabe c täglich zwischen 07:00 und 22:00 Uhr erreichbar
-ist.
 
 3
 
 815.123
 
+Art. 4
+Erreichbarkeit und Übermittlung der Kontaktdaten an das KAZA
+1
+Die verantwortlichen Personen von Bar- und Clubbetrieben sowie von Diskotheken und Tanzlokalen sorgen dafür, dass eine der Kontaktpersonen nach Artikel 2 Absatz 1 Buchstabe c täglich zwischen 07:00 und 22:00 Uhr erreichbar
+ist.
 2
 
 Sie stellen zudem sicher, dass dem KAZA auf Anfrage die elektronische Gästeliste innerhalb von höchstens zwei Stunden übermittelt wird.
@@ -133,16 +142,16 @@ Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten
 1
 Für die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten gilt Artikel 5 Absatz 3 der Covid-19-Verordnung besondere Lage.
 
+815.123
+
+4
+
 4. Empfehlung der Verwendung der SwissCovid-App *
 Art. 4d *
 1
 Die verantwortlichen Personen von Bar- und Clubbetrieben, Diskotheken und
 Tanzlokalen sowie die Betreiberinnen und Betreiber von Restaurationsbetrieben müssen auf die Empfehlung zur Verwendung der SwissCovid-App mittels
 Aushang, Flyern oder anderen geeigneten Medien hinweisen.
-
-815.123
-
-4
 
 5. Hinweis auf Strafbestimmung *
 Art. 5
@@ -157,7 +166,7 @@ Art. 6
 Diese Verordnung tritt am 10. Juli 2020 in Kraft.
 2
 
-Sie gilt bis zum 1. November 2020.
+Sie gilt bis zum 31. Januar 2021. *
 
 3
 
@@ -200,6 +209,10 @@ Beschluss
 12.08.2020
 12.08.2020
 12.08.2020
+07.10.2020
+07.10.2020
+07.10.2020
+07.10.2020
 
 Inkrafttreten
 10.07.2020
@@ -222,6 +235,10 @@ Inkrafttreten
 17.08.2020
 17.08.2020
 17.08.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
 
 Element
 Erlass
@@ -244,6 +261,10 @@ Titel 5.
 Art. 5
 Titel 6.
 Art. 6
+Titel 2.
+Art. 1a
+Art. 1b
+Art. 6 Abs. 2
 
 Änderung
 Erstfassung
@@ -266,6 +287,10 @@ eingefügt
 Titel geändert
 eingefügt
 Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
 20-069
@@ -288,6 +313,10 @@ BAG-Fundstelle
 20-076
 20-076
 20-076
+20-101
+20-101
+20-101
+20-101
 
 815.123
 
@@ -302,6 +331,9 @@ Titel 1.
 Art. 1
 Art. 1 Abs. 1
 Titel 2.
+Titel 2.
+Art. 1a
+Art. 1b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, d
@@ -315,6 +347,7 @@ Titel 5.
 Art. 5
 Titel 6.
 Art. 6
+Art. 6 Abs. 2
 
 Beschluss
 09.07.2020
@@ -324,6 +357,9 @@ Beschluss
 12.08.2020
 12.08.2020
 12.08.2020
+07.10.2020
+07.10.2020
+07.10.2020
 12.08.2020
 12.08.2020
 12.08.2020
@@ -337,6 +373,7 @@ Beschluss
 12.08.2020
 12.08.2020
 12.08.2020
+07.10.2020
 
 Inkrafttreten
 10.07.2020
@@ -346,6 +383,9 @@ Inkrafttreten
 17.08.2020
 17.08.2020
 17.08.2020
+12.10.2020
+12.10.2020
+12.10.2020
 17.08.2020
 17.08.2020
 17.08.2020
@@ -359,6 +399,7 @@ Inkrafttreten
 17.08.2020
 17.08.2020
 17.08.2020
+12.10.2020
 
 Änderung
 Erstfassung
@@ -371,6 +412,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -381,6 +425,7 @@ eingefügt
 Titel geändert
 eingefügt
 Titel geändert
+geändert
 
 BAG-Fundstelle
 20-069
@@ -390,6 +435,9 @@ BAG-Fundstelle
 20-076
 20-076
 20-076
+20-101
+20-101
+20-101
 20-076
 20-076
 20-076
@@ -403,3 +451,4 @@ BAG-Fundstelle
 20-076
 20-076
 20-076
+20-101
