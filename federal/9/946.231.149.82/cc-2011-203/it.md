@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2020-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20201006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20201006-it-pdf-a.pdf"
+version: "2020-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20201015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20201015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 6 ottobre 2020)
+del 30 marzo 2011 (Stato 15 ottobre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -492,9 +492,9 @@ La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
 Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
 settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 2971, 2016 477,
-2017 2805, 2018 3023, 2019 2629, 2020 3551 3969). È possibile ordinarne il contenuto
-degli presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica
-esterna > Sanzioni / Embarghi.
+2017 2805, 2018 3023, 2019 2629, 2020 3551 3969 e 4155). È possibile ordinarne il
+contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 9
 
@@ -534,6 +534,7 @@ La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
 Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
 settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 Non pubblicato nella RU (RU 2013 255 2073, 2015 985 2971, 2016 477, 2017 2805,
-2018 3023, 2019 2629, 2020 3551 3969). È possibile ordinarne il contenuto degli presso
-il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
+2018 3023, 2019 2629, 2020 3551 3969 e 4155). È possibile ordinarne il contenuto presso
+il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al
+seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna >
 Sanzioni / Embarghi.
