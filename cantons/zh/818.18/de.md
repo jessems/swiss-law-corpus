@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.18"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191470/de"
+version: "2020-10-15"
+source: "https://www.lexfind.ch/tolv/191481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32851"
 format: "pdf"
 ---
@@ -32,14 +32,14 @@ betrieben
 aus dem Gastronomiebetrieb.
 3 Für die Verwendung der Kontaktdaten gelten die Bestimmungen
 von Art. 5 der Covid-19-Verordnung besondere Lage.
-§ 2. 1 In Innenräumen von Gastronomiebetrieben einschliesslich Beschränkung
-Bars, in denen die Konsumation nicht ausschliesslich sitzend erfolgt, der Personenin Gastrosowie von Diskotheken, Clubs und Tanzlokalen dürfen pro Innenbereich zahl
+§ 2.7 In Gastronomiebetrieben einschliesslich Bars, in denen die Beschränkung
+Konsumation nicht ausschliesslich sitzend erfolgt, sowie in Diskothe- der Personenin Gastroken, Clubs und Tanzlokalen dürfen im gesamten Innen- und Aussen- zahl
 nomiebetrieben
-gleichzeitig höchstens 100 Personen anwesend sein. Sofern Gesichtsmasken getragen werden, sind gleichzeitig höchstens 300 Personen zulässig.6
-2 Im gesamten Innen- und Aussenbereich eines solchen Betriebs dürfen gleichzeitig höchstens 300 Personen anwesend sein. Die Aussenbereiche müssen klar erkennbar und abgegrenzt sein.
-§ 3. 1 Veranstaltungen in Innenräumen mit mehr als 100 Personen Veranstaltungen
+bereich gleichzeitig höchstens 300 Personen anwesend sein. Im Innen- und Maskentragpflicht
+bereich sind Gesichtsmasken zu tragen.
+§ 3. 1 Veranstaltungen in Innenräumen mit mehr als 30 Personen Veranstaltungen
 und Veranstaltungen in Innen- und Aussenräumen mit insgesamt mehr
-als 300 Personen dürfen nur durchgeführt werden, wenn der erforderliche Abstand gemäss Covid-19-Verordnung besondere Lage eingehalten werden kann oder Gesichtsmasken getragen werden.6
+als 300 Personen dürfen nur durchgeführt werden, wenn der erforderliche Abstand gemäss Covid-19-Verordnung besondere Lage4 eingehalten werden kann oder Gesichtsmasken getragen werden. Die Ausnahmen von der Maskentragpflicht richten sich nach § 4 Abs. 3.7
 2 Die Zulässigkeit von politischen oder zivilgesellschaftlichen Kundgebungen richtet sich nach Art. 6 Abs. 4 der Covid-19-Verordnung besondere Lage.
 
 1. 1. 21 - 111
@@ -50,14 +50,12 @@ als 300 Personen dürfen nur durchgeführt werden, wenn der erforderliche Abstan
 
 V Covid-19
 
-Maskentragpflicht in
-Einkaufsläden,
-Einkaufszentren und
-Märkten
+Maskentragpflicht
 
 § 4. 1 In den Innenräumen von Einkaufsläden, Einkaufszentren
 und Märkten muss eine Gesichtsmaske getragen werden.
-2 Keine Gesichtsmaske tragen müssen
+2 Für das Servicepersonal in Gastronomiebetrieben sowie bei Anlässen mit Bedienung ist das Tragen einer Gesichtsmaske obligatorisch.6
+3 Keine Gesichtsmaske tragen müssen
 a. Kinder bis zum Alter von 12 Jahren,
 b. Personen, die nachweisen können, dass sie aus besonderen, insbesondere medizinischen Gründen keine Gesichtsmasken tragen können,
 c. das Personal, sofern es durch eine physische Abtrennung (z.B. Plexiglasscheiben) geschützt ist.
@@ -84,8 +82,10 @@ Inkrafttreten: 27. August 2020. Die Verordnung gilt bis zum 31. Oktober 2020
 4 SR 818.101.26.
 5 Eingefügt durch RRB vom 23. September 2020 (OS 75, 453; ABl 2020-09-25).
 In Kraft seit 1. Oktober 2020.
-6 Fassung gemäss RRB vom 23. September 2020 (OS 75, 453; ABl 2020-09-25).
-In Kraft seit 1. Oktober 2020.
+6 Eingefügt durch RRB vom 13. Oktober 2020 (OS 75, 455; ABl 2020-10-15). In
+Kraft seit 15. Oktober 2020.
+7 Fassung gemäss RRB vom 13. Oktober 2020 (OS 75, 455; ABl 2020-10-15). In
+Kraft seit 15. Oktober 2020.
 2
 
 2
