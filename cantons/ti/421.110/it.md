@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "421.110"
 title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli istituti di ricerca"
 lang: "it"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190983/it"
+version: "2020-10-16"
+source: "https://www.lexfind.ch/tolv/191489/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22395"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ segretariato.
 Rettore USI1
 Art. 3a2 Il rettore dell’USI viene designato dal Consiglio di Stato nel Consiglio dell’USI tra i membri
 di nomina governativa.
-
+Capitolo terzo
 Nota marginale modificata dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica:
 BU 2016, 340.
 2 Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU 2016,
@@ -68,8 +68,7 @@ BU 2016, 340.
 1
 
 421.110
-Capitolo terzo3
-Affiliazione e associazione di enti terzi
+Affiliazione e associazione di enti terzi3
 Procedura di affiliazione4
 Art. 3b5 1L’affiliazione di una facoltà, di un dipartimento o di un istituto a USI o SUPSI è valutata
 in prima istanza dal Consiglio dell’USI o dal Consiglio della SUPSI. In tale procedura il consiglio
@@ -206,9 +205,7 @@ possibile definire un contributo di gestione annuo;
 c) come capitale di avvio per un progetto di polo di competenza definito dal Consiglio di Stato.
 2I contributi di cui al cpv. 1 lett. a) e b) sono riservati agli istituti che adempiono ai requisiti dell’art.
 16 cpv. 2 della legge e che non ricevono altri finanziamenti cantonali. La verifica compete alla DCSU.
-3Il Consiglio di Stato istituisce una Commissione consultiva che ha il compito di esprimere un
-preavviso sull’attribuzione dei fondi destinati alla ricerca. La Commissione è composta di 3 membri
-di alto profilo accademico e può avvalersi di esperti esterni. La DCSU ne assume il segretariato.
+3…10
 Sviluppo della ricerca e di poli scientifici di competenze
 Art. 14
 Per finanziare i contributi previsti all’art. 13 cpv. 1 lett. a) e c) il Cantone può avvalersi di
@@ -218,24 +215,24 @@ Art. 15
 La valorizzazione dei risultati della ricerca deve essere prevista espressamente dallo
 statuto dell’Istituto che richiede i contributi cantonali.
 Capitolo sesto
-Contenzioso10
+Contenzioso11
 Autorità di ricorso
 Art. 16
 Oltre a quanto previsto dagli art. 11a e 14 della legge, contro tutte le decisioni emanate
 in ultima istanza dagli organi o dalle autorità dell’USI o della SUPSI nonché dal Consiglio di Stato in
 applicazione della legge e del regolamento, è dato ricorso al Tribunale cantonale amministrativo.
 Capitolo settimo
-Contributi cantonali ai cantoni universitari11
+Contributi cantonali ai cantoni universitari12
 Pagamento dei contributi
-Art. 16a12 I pagamenti ai Cantoni universitari dei contributi del Cantone Ticino previsti dall’accordo
+Art. 16a13 I pagamenti ai Cantoni universitari dei contributi del Cantone Ticino previsti dall’accordo
 intercantonale sulle università e dall’accordo intercantonale sulle scuole universitarie professionali
 in vigore, nonché quelli agli organi intercantonali previsti dall’accordo intercantonale nel settore delle
 scuole universitarie svizzere e dalla convenzione tra la Confederazione e i cantoni sulla
 cooperazione nel settore universitario in vigore, avvengono su autorizzazione dell’Ufficio del
 controlling e degli studi universitari della Divisione della cultura e degli studi universitari del
 Dipartimento.
-Capitolo ottavo13
-Norme finali
+Capitolo ottavo
+Norme finali14
 Abrogazione
 Art. 17
 Il regolamento della legge sull’Università della Svizzera italiana, sulla Scuola
@@ -244,15 +241,16 @@ abrogato.
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra immediatamente in vigore.14
+ed entra immediatamente in vigore.15
 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-11 Titolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80; precedente modifica: BU 2016,
+Cpv. abrogato dal R 14.10.2020; in vigore dal 16.10.2020 - BU 2020, 304.
+11 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+12 Titolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80; precedente modifica: BU 2016,
 340.
-12 Art. modificato dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 281; precedente modifica: BU 2017,
+13 Art. modificato dal R 9.9.2020; in vigore dal 11.9.2020 - BU 2020, 281; precedente modifica: BU 2017,
 80.
-13 Capitolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80.
-14 Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
+14 Capitolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80.
+15 Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
 9
 
 10
