@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie in Bar- und Clubbetrieben, in Diskotheken und Tanzlokalen sowie in Restaurationsbetrieben"
 lang: "fr"
-version: "2020-10-12"
-source: "https://www.lexfind.ch/tolv/191473/fr"
+version: "2020-10-16"
+source: "https://www.lexfind.ch/tolv/191495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19 dans
 les bars, les boîtes de nuit, les discothèques, les salles de danse et les
 établissements de restauration *
-du 09.07.2020 (état au 12.10.2020)
+du 09.07.2020 (état au 16.10.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 33 et 40, alinéas 1 et 2, lettre c de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -44,8 +44,8 @@ transmission et à enrayer la propagation du coronavirus (Sars-CoV-2).
 Art. 1a *
 Limitation du nombre de clients et clientes
 1
-Un maximum de 300 personnes peuvent être accueillies simultanément dans
-un bar, une boîte de nuit, une discothèque ou une salle de danse.
+Un maximum de 100 personnes peuvent être accueillies simultanément dans
+un bar, une boîte de nuit, une discothèque ou une salle de danse. *
 
 1)
 
@@ -231,6 +231,7 @@ Entrée en vigueur
 07.10.2020
 07.10.2020
 07.10.2020
+16.10.2020
 
 17.08.2020
 17.08.2020
@@ -254,6 +255,7 @@ Entrée en vigueur
 12.10.2020
 12.10.2020
 12.10.2020
+16.10.2020
 
 Elément
 
@@ -285,6 +287,7 @@ Titre 2.
 Art. 1a
 Art. 1b
 Art. 6 al. 2
+Art. 1a al. 1
 
 première version
 modifié
@@ -314,6 +317,7 @@ modifié
 introduit
 introduit
 modifié
+modifié
 
 20-076
 20-076
@@ -337,6 +341,7 @@ modifié
 20-101
 20-101
 20-101
+20-102
 
 815.123
 
@@ -367,6 +372,7 @@ Art. 1 al. 1
 Titre 2.
 Titre 2.
 Art. 1a
+Art. 1a al. 1
 Art. 1b
 Art. 3 al. 1, b
 Art. 3 al. 1, c
@@ -396,6 +402,7 @@ modifié
 12.08.2020
 07.10.2020
 07.10.2020
+16.10.2020
 07.10.2020
 12.08.2020
 12.08.2020
@@ -419,6 +426,7 @@ modifié
 17.08.2020
 12.10.2020
 12.10.2020
+16.10.2020
 12.10.2020
 17.08.2020
 17.08.2020
@@ -442,6 +450,7 @@ modifié
 introduit
 modifié
 introduit
+modifié
 introduit
 modifié
 introduit
@@ -465,6 +474,7 @@ modifié
 20-076
 20-101
 20-101
+20-102
 20-101
 20-076
 20-076

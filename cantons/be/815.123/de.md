@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie in Bar- und Clubbetrieben, in Diskotheken und Tanzlokalen sowie in Restaurationsbetrieben"
 lang: "de"
-version: "2020-10-12"
-source: "https://www.lexfind.ch/tolv/191473/de"
+version: "2020-10-16"
+source: "https://www.lexfind.ch/tolv/191495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie in Bar- und
 Clubbetrieben, in Diskotheken und Tanzlokalen sowie in
 Restaurationsbetrieben *
-vom 09.07.2020 (Stand 12.10.2020)
+vom 09.07.2020 (Stand 16.10.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 33 und 40 Absatz 1 und Absatz 2 Buchstabe c des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) 1) sowie Artikel 8 und Artikel 9
@@ -42,7 +42,7 @@ Art. 1a *
 Beschränkung der Anzahl Gäste
 1
 In einer Bar, einem Club, einer Diskothek oder einem Tanzlokal dürfen sich
-höchstens 300 Gäste gleichzeitig aufhalten.
+höchstens 100 Gäste gleichzeitig aufhalten. *
 
 1)
 
@@ -213,6 +213,7 @@ Beschluss
 07.10.2020
 07.10.2020
 07.10.2020
+16.10.2020
 
 Inkrafttreten
 10.07.2020
@@ -239,6 +240,7 @@ Inkrafttreten
 12.10.2020
 12.10.2020
 12.10.2020
+16.10.2020
 
 Element
 Erlass
@@ -265,6 +267,7 @@ Titel 2.
 Art. 1a
 Art. 1b
 Art. 6 Abs. 2
+Art. 1a Abs. 1
 
 Änderung
 Erstfassung
@@ -290,6 +293,7 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -317,6 +321,7 @@ BAG-Fundstelle
 20-101
 20-101
 20-101
+20-102
 
 815.123
 
@@ -333,6 +338,7 @@ Art. 1 Abs. 1
 Titel 2.
 Titel 2.
 Art. 1a
+Art. 1a Abs. 1
 Art. 1b
 Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
@@ -359,6 +365,7 @@ Beschluss
 12.08.2020
 07.10.2020
 07.10.2020
+16.10.2020
 07.10.2020
 12.08.2020
 12.08.2020
@@ -385,6 +392,7 @@ Inkrafttreten
 17.08.2020
 12.10.2020
 12.10.2020
+16.10.2020
 12.10.2020
 17.08.2020
 17.08.2020
@@ -411,6 +419,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -437,6 +446,7 @@ BAG-Fundstelle
 20-076
 20-101
 20-101
+20-102
 20-101
 20-076
 20-076
