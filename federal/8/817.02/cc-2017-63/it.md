@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordinanza del 16 dicembre 2016 sulle derrate alimentari e gli oggetti d'uso"
 short: "ODerr"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-63-20200701-it-xml-1.xml"
+version: "2020-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20201017/it/xml/fedlex-data-admin-ch-eli-cc-2017-63-20201017-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle derrate alimentari e gli oggetti d’uso
 
 (ODerr)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 17 ottobre 2020) (Stato 17 ottobre 2020)
 
 Il Consiglio federale svizzero,
 
@@ -220,15 +220,9 @@ Le materie prime, i prodotti intermedi e semilavorati devono avere proprietà ta
 
 <sup>1</sup> Le designazioni, le indicazioni, le immagini, le confezioni, gli imballaggi, le scritte che figurano sulle confezioni e sugli imballaggi, le modalità di presentazione, le pubblicità e le informazioni utilizzate per le derrate alimentari devono corrispondere ai fatti e non essere tali da indurre in inganno, segnatamente su natura, provenienza, fabbricazione, modo di produzione, composizione, contenuto e conservazione della corrispondente derrata alimentare.
 
-<sup>1bis</sup>
+<sup>1bis</sup> …[^25]
 
-In deroga al capoverso 1, le indicazioni sulle derrate alimentari possono differire dai fatti, se:
-
-- a. è dimostrato che l’indicazione divergente è dovuta a difficoltà di approvvigionamento causate dalla pandemia di COVID-19;
-- b. l’indicazione divergente non è rilevante per la protezione della salute dei consumatori, in particolare per quanto riguarda gli ingredienti che potrebbero provocare allergie o altre reazioni indesiderate; e
-- c. la derrata alimentare è corredata di un adesivo rotondo rosso, facilmente riconoscibile per i consumatori, con la dicitura «Dichiarazione corretta su: ...», seguita da un indirizzo Internet al quale sono fornite informazioni facilmente accessibili che precisano quali siano le indicazioni sulla derrata alimentare che differiscono dai fatti e perché.[^25]
-
-<sup>1ter</sup> Le derrate alimentari con indicazioni divergenti dai fatti e sulle quali, per motivi tecnici, non è possibile applicare un adesivo devono essere esposte in modo tale che le informazioni corrette e il motivo delle indicazioni divergenti dai fatti siano chiaramente visibili su un cartello affisso allo scaffale di vendita.[^26]
+<sup>1ter</sup> …[^26]
 
 <sup>2</sup>
 
@@ -1216,9 +1210,11 @@ Nel caso di acqua potabile e di acqua destinata a entrare in contatto con il cor
 
 # Capitolo 4a:[^56] Obblighi delle aziende alimentari e delle aziende di oggetti d’uso nei controlli ufficiali e in altre attività ufficiali
 
-**Art. 85**a
+###### Art. 85a
 
-<sup>1</sup> Le aziende consentono alle autorità di esecuzione, su loro richiesta, l’accesso:
+<sup>1</sup>
+
+Le aziende consentono alle autorità di esecuzione, su loro richiesta, l’accesso:
 
 - a. agli edifici, all’attrezzatura, ai mezzi di trasporto, all’area dell’azienda e ad altri luoghi sotto la loro responsabilità e nel loro ambiente circostante;
 - b. alle merci sotto la loro responsabilità;
@@ -1351,7 +1347,7 @@ Il DFI prevede quali delle sue prescrizioni amministrative o tecniche possano es
 - b. il divieto di immissione sul mercato di cosmetici se la composizione finale o i singoli componenti sono stati oggetto di una sperimentazione animale (art. 59);
 - c. l’obbligo di notifica per le aziende che offrono tatuaggi o trucco permanente (art. 62);
 - d. la designazione di una persona responsabile con sede sociale in Svizzera se la persona responsabile finora aveva una sede commerciale o un domicilio all’estero (art. 73 cpv. 1);
-- e.[^70] ...
+- e.[^70] …
 
 <sup>1bis</sup> È previsto un periodo transitorio di tre anni a partire dall’entrata in vigore della presente ordinanza per le disposizioni relative alle derrate alimentari assoggettate a controlli approfonditi all’importazione (art. 90 e 91).[^71]
 
@@ -1384,7 +1380,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^74]
+…[^74]
 
 [^1]: RS 817.0
 [^2]: RS 814.01
