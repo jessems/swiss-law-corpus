@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-63-20200701-de-xml-1.xml"
+version: "2020-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20201017/de/xml/fedlex-data-admin-ch-eli-cc-2017-63-20201017-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Lebensmittel- und <br>Gebrauchsgegenständeverordnung
 
 (LGV)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 17. Oktober 2020)
 
 Der Schweizerische Bundesrat,
 
@@ -220,15 +220,9 @@ Rohstoffe, Zwischenprodukte und Halbfabrikate müssen so beschaffen sein, dass s
 
 <sup>1</sup> Für Lebensmittel verwendete Bezeichnungen, Angaben, Abbildungen, Umhüllungen, Verpackungen, Umhüllungs- und Verpackungsaufschriften, die Arten der Aufmachung, die Werbung und die Informationen über Lebensmittel müssen den Tatsachen entsprechen und dürfen nicht zur Täuschung namentlich über Natur, Herkunft, Herstellung, Produktionsart, Zusammensetzung, Inhalt und Haltbarkeit der betreffenden Lebensmittel Anlass geben.
 
-<sup>1bis</sup>
+<sup>1bis</sup> …[^25]
 
-In Abweichung von Absatz 1 dürfen Angaben auf Lebensmitteln von den Tatsachen abweichen, wenn:
-
-- a. die abweichende Angabe belegbar auf Versorgungsengpässe infolge der COVID-19-Pandemie zurückzuführen ist;
-- b. die abweichende Angabe für den Schutz der Gesundheit der Konsumentinnen und Konsumenten, insbesondere in Bezug auf Zutaten, die Allergien oder andere unerwünschte Reaktionen auslösen können, nicht relevant ist; und
-- c. das Lebensmittel mit einem für die Konsumentinnen und Konsumenten leicht erkennbaren roten, runden Kleber versehen ist, worauf der Hinweis steht «Korrekte Deklaration unter: ...», gefolgt von einer Internetadresse, unter welcher leicht auffindbar darüber informiert wird, welche Angabe auf dem Lebensmittel von den Tatsachen abweicht und warum.[^25]
-
-<sup>1ter</sup> Lebensmittel mit von den Tatsachen abweichenden Angaben, auf denen ein Kleber aus technischen Gründen nicht haften bleibt, müssen so angeboten werden, dass die korrekten Angaben und der Grund für die von den Tatsachen abweichenden Angaben auf einem Plakat am Verkaufsregal gut sichtbar sind.[^26]
+<sup>1ter</sup> …[^26]
 
 <sup>2</sup>
 
@@ -1352,7 +1346,7 @@ Eine Übergangsfrist von einem Jahr ab Inkrafttreten dieser Verordnung gilt für
 - b. das Verbot des Inverkehrbringens kosmetischer Mittel, wenn deren endgültige Zusammensetzung oder einzelne Bestandteile dieser Zusammensetzung mit Tierversuchen getestet worden sind (Art. 59);
 - c. die Meldepflicht für Betriebe, die Tätowierungen oder Permanent-Make-up anbieten (Art. 62);
 - d. das Bezeichnen einer verantwortlichen Person mit Geschäftsadresse in der Schweiz, wenn die verantwortliche Person bisher eine Geschäftsadresse oder Wohnsitz im Ausland hatte (Art. 73 Absatz 1);
-- e.[^69] ...
+- e.[^69] …
 
 <sup>1bis</sup> Eine Übergangsfrist von drei Jahren ab Inkrafttreten dieser Verordnung gilt für die Bestimmungen über bei der Einfuhr verstärkt zu kontrollierende Lebensmittel (Art. 90 und 91).[^70]
 
@@ -1385,7 +1379,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^72]
+…[^72]
 
 [^1]: SR 817.0
 [^2]: SR 814.01

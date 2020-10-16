@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-63-20200701-fr-xml-1.xml"
+version: "2020-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20201017/fr/xml/fedlex-data-admin-ch-eli-cc-2017-63-20201017-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les denrées alimentaires et les objets usuels
 
 (ODAlOUs)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (Etat le 17 octobre 2020)
 
 Le Conseil fédéral suisse,
 
@@ -220,15 +220,9 @@ Les matières premières, les produits intermédiaires et les produits semi-fini
 
 <sup>1</sup> Les dénominations, les indications, les illustrations, les conditionnements, les emballages et les inscriptions qui figurent sur les conditionnements et sur les emballages, ainsi que la présentation, la publicité et les informations alimentaires doivent correspondre à la réalité et exclure toute possibilité de tromperie quant à la nature, à la provenance, à la fabrication, au mode de production, à la composition, au contenu et à la durée de conservation de la denrée alimentaire concernée.
 
-<sup>1bis</sup>
+<sup>1bis</sup> …[^25]
 
-En dérogation à l’al. 1, les indications figurant sur la denrée alimentaire peuvent s’écarter de la réalité si les conditions suivantes sont réunies:
-
-- a. cela est manifestement dû aux difficultés d’approvisionnement résultant de la pandémie de COVID-19;
-- b. cela n’est pas pertinent pour la protection de la santé du consommateur, notamment en ce qui concerne les ingrédients susceptibles de provoquer des allergies ou d’autres réactions indésirables;
-- c. la denrée alimentaire est munie d’un autocollant rond et rouge bien reconnaissable pour le consommateur, portant la mention «Déclaration correcte sous: ...», suivie d’une adresse Internet où l’on trouve facilement des informations sur les indications qui s’écartent de la réalité ainsi que des explications.[^25]
-
-<sup>1ter</sup> Une denrée alimentaire pour laquelle les indications s’écartent de la réalité et sur laquelle un autocollant ne tient pas pour des raisons techniques, doit être présentée à la vente de telle manière que les indications correctes et une explication soient clairement visibles sur une affiche dans le rayon du magasin.[^26]
+<sup>1ter</sup> …[^26]
 
 <sup>2</sup>
 
