@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "fr"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191198/fr"
+version: "2020-10-17"
+source: "https://www.lexfind.ch/tolv/191486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures cantonales destinées à
 lutter contre l'épidémie de COVID-19 en situation
 particulière
-du 17.08.2020 (version entrée en vigueur le 01.10.2020)
+du 17.08.2020 (version entrée en vigueur le 17.10.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -43,52 +43,17 @@ contre l'épidémie de COVID-19 en situation particulière.
 
 COVID-19, mesures cantonales en situation particulière – O
 
-821.40.73
-
 Art. 2
-Organisation de la gestion sanitaire – Délégation
-1
-Le Conseil d'Etat délègue à la Direction de la santé et des affaires sociales et
-à la Direction de la sécurité et de la justice (ci-après: la Délégation) la compétence de prendre les mesures urgentes sous forme de décisions ou de directives.
-2
-La Délégation consulte la ou les autres Directions concernées et informe le
-Conseil d'Etat.
-Art. 3
-Organisation de la gestion sanitaire – «Task force»
-1
-La conduite sanitaire de la crise relative à l'épidémie de coronavirus (COVID-19) est confiée à une «task force» dirigée par la Direction de la santé et
-des affaires sociales.
-2
-La «task force» comprend des personnes représentant la Direction de la santé et des affaires sociales, les réseaux hospitaliers, la Conférence des préfets
-et l'Etablissement cantonal des assurances sociales.
-3
-La «task force» dispose d'une cellule de renseignements sanitaires qui récolte et analyse les données pour suivre la situation épidémiologique. En
-fonction de l'évolution, les différentes autorités décisionnelles ou exécutives
-sont informées notamment des faits pouvant influencer le prononcé, la modification ou la révocation d'une décision.
-Art. 4
-Organisation de la gestion sanitaire – Cellule de coordination
-1
-Une cellule de coordination est constituée et appuie la «task force».
-2
-Elle comprend des personnes représentant la Conférence des préfets, l'Administration des finances, le Service du médecin cantonal, le Service de la
-police du commerce, le Service public de l'emploi, le Service de la sécurité
-alimentaire et des affaires vétérinaires et la Police cantonale.
-3
-Elle collabore notamment avec les Directions concernées selon leurs domaines, l'Association des communes fribourgeoises et tout autre service
-concerné par la lutte contre l'épidémie.
-4
-Elle est chargée:
-a) de se prononcer sur les mesures qui lui sont proposées par la «task
-force»;
-b) le cas échéant, de proposer à la Délégation de nouvelles mesures, voire
-des adaptations du cadre légal en concertation avec la «task force»;
-c) de suivre la situation, de veiller à l'application coordonnée des mesures
-et d'en informer la Délégation;
-d) de proposer aux autorités compétentes les conditions cadre favorables à
-l'organisation sécurisée des rassemblements.
-2
 
-COVID-19, mesures cantonales en situation particulière – O
+…
+
+Art. 3
+
+…
+
+Art. 4
+
+…
 
 821.40.73
 
@@ -106,19 +71,55 @@ Les établissements publics et les organisateurs de manifestations publiques
 visés à l'alinéa 1 tiennent les listes de données en tout temps à la disposition
 des autorités compétentes pour une durée de quatorze jours, puis se chargent
 de les détruire.
+2a
+Les responsables d'établissements publics et les organisateurs de manifestations publiques assurent une traçabilité ciblée des personnes présentes lorsqu'ils accueillent une clientèle partiellement ou entièrement debout. Ils utilisent à cet effet un système de traçage simple et sécurisé enregistrant par
+voie électronique, en plus des données prévues par le droit fédéral, l'heure
+d'entrée et l'heure de sortie de chaque personne par un point de passage
+unique et contrôlé. Une solution alternative est proposée pour les personnes
+ne disposant pas des moyens techniques permettant ce type de traçage.
 3
 Les modalités de la mise en œuvre de la collecte des données peuvent être
-précisées par voie de directives conjointement émises par la «task force» et la
-cellule de coordination.
+précisées par voie d'ordonnance de la Direction de la santé et des affaires sociales ou de la Direction de la sécurité et de la justice, conformément à l'ar ticle 5 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et
+de l'administration.
 Art. 5a
 Obligation de port du masque
 1
 Le port du masque est obligatoire:
-a) pour les personnes dès 12 ans révolus dans les supermarchés et les commerces; cette obligation vaut également pour le personnel de ces surfaces de vente s'il n'est pas protégé par un dispositif vitré ou équivalent;
-b) pour le personnel de service dans les lieux de consommation, notamment la restauration, les manifestations avec service, les bars et les discothèques.
+a) pour les personnes fréquentant les lieux fermés accessibles au public,
+notamment les lieux suivants: commerces, supermarchés, gares et sousgares, y compris quais, musées, salles d'expositions, de concerts, de
+spectacles, de sport et de loisirs, théâtres, cinémas, bibliothèques, lieux
+de culte, espaces communs des hôtels, banques, offices de poste et espaces d'accueil des administrations publiques (guichets); cette obligation vaut également pour le personnel de ces lieux s'il n'est pas protégé
+par un dispositif vitré ou équivalent;
+
 2
-Les personnes assises au restaurant ou au bar situé dans un commerce ne
-sont pas astreintes au port du masque.
+
+COVID-19, mesures cantonales en situation particulière – O
+
+b)
+
+2
+
+821.40.73
+
+pour le personnel de service dans les lieux de consommation, notamment la restauration, les manifestations avec service, les bars et les discothèques.
+
+…
+
+Art. 5b
+Dérogation au port du masque obligatoire
+1
+Sont exemptés de l'obligation visée à l'article 5a:
+a) les enfants de moins de 12 ans révolus;
+b) les personnes pouvant attester qu'elles ne peuvent pas porter de masque
+facial pour des raisons particulières, notamment médicales;
+c) les personnes sur scène telles que les artistes;
+d) les personnes qui pratiquent une activité dans une salle de sport.
+2
+Le port du masque n'est pas obligatoire:
+a) dans les lieux de consommation tels que les lieux de restauration, les
+bars et les discothèques, sous réserve de l'article 5a al. 1 let. b; lorsque
+le restaurant ou le bar est situé dans un commerce, cette règle ne s'applique qu'aux personnes assises;
+b) dans les écoles primaires et les écoles du cycle d'orientation, sous réserve de l'application des plans de protection adoptés.
 Art. 6
 
 Autorisations pour les rassemblements, les événements et les manifestations non politiques et non commerciaux
@@ -229,7 +230,7 @@ Durée de validité
 La présente ordonnance porte effet jusqu'à l'abrogation de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en
 situation particulière ou jusqu'à son abrogation par le Conseil d'Etat.
 2
-Les alinéas 1 et 2 de l'article 6 portent effet jusqu'au 30 septembre 2020.
+…
 
 6
 
@@ -248,6 +249,15 @@ Elément touché
 10.09.2020
 10.09.2020
 10.09.2020
+15.10.2020
+15.10.2020
+15.10.2020
+15.10.2020
+15.10.2020
+15.10.2020
+15.10.2020
+15.10.2020
+15.10.2020
 
 Acte
 Art. 5a
@@ -256,6 +266,15 @@ Art. 6
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 6 al. 4
+Art. 2
+Art. 3
+Art. 4
+Art. 5 al. 2a
+Art. 5 al. 3
+Art. 5a al. 1, a)
+Art. 5a al. 2
+Art. 5b
+Art. 10 al. 2
 
 Type de
 modification
@@ -266,6 +285,15 @@ titre modifié
 modifié
 modifié
 introduit
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+modifié
+abrogé
+introduit
+abrogé
 
 Entrée en
 vigueur
@@ -276,18 +304,36 @@ vigueur
 01.10.2020
 01.10.2020
 01.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 24.08.2020
+17.10.2020
+17.10.2020
 01.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
 28.08.2020
+17.10.2020
+17.10.2020
+17.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
 01.10.2020
+17.10.2020
 
 Source (ROF depuis 2002)
 
@@ -298,42 +344,87 @@ Source (ROF depuis 2002)
 2020_113
 2020_113
 2020_113
+2020_129
+2020_129
+2020_129
+2020_129
+2020_129
+2020_129
+2020_129
+2020_129
+2020_129
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2
+Art. 3
 Art. 3 al. 3
+Art. 4
+Art. 5 al. 2a
+Art. 5 al. 3
 Art. 5a
+Art. 5a al. 1, a)
+Art. 5a al. 2
+Art. 5b
 Art. 6
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 6 al. 4
+Art. 10 al. 2
 
 Type de
 modification
 acte de base
+abrogé
+abrogé
 introduit
+abrogé
+introduit
+modifié
+introduit
+modifié
+abrogé
 introduit
 titre modifié
 modifié
 modifié
 introduit
+abrogé
 
 Adoption
 17.08.2020
+15.10.2020
+15.10.2020
 10.09.2020
+15.10.2020
+15.10.2020
+15.10.2020
 25.08.2020
+15.10.2020
+15.10.2020
+15.10.2020
 10.09.2020
 10.09.2020
 10.09.2020
 10.09.2020
+15.10.2020
 
 7
 
 2020_090
+2020_129
+2020_129
 2020_113
+2020_129
+2020_129
+2020_129
 2020_102
+2020_129
+2020_129
+2020_129
 2020_113
 2020_113
 2020_113
 2020_113
+2020_129
