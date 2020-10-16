@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2019-12-21"
-source: "https://www.lexfind.ch/tolv/190192/fr"
+version: "2020-10-17"
+source: "https://www.lexfind.ch/tolv/191508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -460,13 +460,12 @@ Les membres du Conseil d’Etat exercent librement leur mandat. Ils rendent publ
 Section 3 Organisation
 Art. 105 Collégialité et présidence
 1 Le Conseil d’Etat est une autorité collégiale.
-2 Il désigne parmi ses membres une présidente ou un président pour la durée de la législature.
+2 Il nomme chaque année parmi ses membres sa présidente ou son président et sa vice-présidente ou son vice-président. (9)
+3 Ces mandats ne sont pas renouvelables l’année suivante. La présidente ou le président sortant n’est pas éligible à la vice-présidence l’année suivante. (9)
 Art. 106 Départements
 1 Le Conseil d’Etat organise l’administration cantonale en départements et la dirige.
 2 Toute modification de la composition des départements est soumise pour approbation au Grand Conseil. Ce dernier se détermine par voie de résolution à la séance qui suit la proposition du
 Conseil d’Etat.
-3 La présidente ou le président du Conseil d’Etat dirige le département présidentiel. Ce département est chargé notamment des relations extérieures, des relations avec la Genève internationale et
-de la cohérence de l’action gouvernementale.
 
 Section 4 Compétences
 Art. 107 Programme de législature
@@ -479,8 +478,8 @@ Art. 108 Budget et comptes
 Chaque année le Conseil d’Etat présente au Grand Conseil le budget des recettes et des dépenses. Il lui rend compte de l’état des finances et des activités de l’administration.
 Art. 109 Procédure législative
 1 Le Conseil d’Etat dirige la phase préparatoire de la procédure législative.
-
 2 Il peut présenter des projets de loi, des amendements et des propositions au Grand Conseil.
+
 3 Dans ses rapports au Grand Conseil, il relève les conséquences économiques, financières, écologiques et sociales à long terme des projets législatifs.
 4 Il promulgue les lois. Il est chargé de leur exécution et adopte à cet effet les règlements et arrêtés nécessaires.
 5 Lorsque le Grand Conseil adopte un projet de loi qui n’a pas été déposé par le Conseil d’Etat, ce dernier peut, avant de promulguer la loi, le représenter au Grand Conseil avec ses observations,
@@ -558,8 +557,8 @@ Art. 128 Principes
 1 La Cour des comptes assure un contrôle indépendant et autonome de l’administration cantonale, des communes, des institutions de droit public et des organismes privés subventionnés ou dans
 lesquels les pouvoirs publics exercent une influence prépondérante.
 2 Les contrôles opérés par la Cour des comptes relèvent du libre choix de celle-ci et font l’objet de rapports rendus publics, pouvant comporter des recommandations. Ces rapports sont
-
 communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
+
 3 La Cour des comptes exerce son contrôle selon les critères de la légalité des activités, de la régularité des comptes et du bon emploi des fonds publics. Elle a également pour tâche l’évaluation
 des politiques publiques.
 Art. 129 Election
@@ -686,7 +685,12 @@ Art. 155 Fiscalité
 prévoyance individuelle.
 3 Les impôts des personnes morales sont conçus de manière à préserver leur compétitivité, en prenant en considération les efforts qu’elles entreprennent pour maintenir et développer le plein
 emploi.
-4 L’Etat lutte contre la fraude, la soustraction et l’escroquerie fiscales.
+4 L'Etat agit en faveur de la réduction de la concurrence fiscale intercantonale. (10)
+5 L’Etat lutte contre la fraude, la soustraction et l’escroquerie fiscales. (10)
+6 La mise en œuvre cantonale des réformes fédérales de la fiscalité obéit aux principes suivants :
+a) préservation du financement des services publics et des prestations à la population;
+b) maintien du niveau des recettes fiscales cantonales et communales;
+c) renforcement de la progressivité de l'impôt. (10)
 Art. 156 Frein à l’endettement
 1 L’Etat maîtrise l’endettement et le maintient à un niveau qui ne menace pas les intérêts des générations futures.
 2 Un budget de fonctionnement déficitaire ne peut être accepté qu’à la majorité des membres du Grand Conseil.
@@ -710,6 +714,7 @@ Art. 160 Protection de la nature et du paysage
 2 Il définit les zones protégées et favorise leur mise en réseau.
 Art. 161 Ecologie industrielle
 1 L’Etat respecte les principes de l’écologie industrielle.
+
 2 Il met en œuvre une politique de réduction à la source des déchets, particulièrement ceux qui sont les plus dommageables pour l’environnement.
 Art. 162 Chasse
 La chasse aux mammifères et aux oiseaux est interdite. Les mesures officielles de régulation de la faune sont réservées.
@@ -767,6 +772,9 @@ Art. 173 Professions de la santé
 Art. 174 Etablissements publics médicaux
 1 Les établissements médicaux de droit public fournissent, selon leurs spécificités, des prestations de soins, d’enseignement et de recherche.
 2 Le déficit d’exploitation des établissements médicaux de droit public est couvert par une subvention portée chaque année au budget de l’Etat.
+Art. 174A(8) Institution de maintien, d’aide et de soins à domicile (IMAD)
+1 L’Institution de maintien, d’aide et de soins à domicile (IMAD), de droit public, assure des prestations pour le maintien à domicile et l’autonomie des personnes.
+2 Le déficit d’exploitation de l’IMAD est couvert par une subvention portée chaque année au budget de l’Etat.
 Art. 175 Libre choix
 L’Etat garantit le libre choix du professionnel de la santé.
 Art. 176 Protection contre la fumée passive
@@ -785,6 +793,7 @@ Art. 179 Construction de logements
 1 Le plan directeur cantonal prévoit la mise à disposition en suffisance de terrains constructibles et une densification adéquate.
 2 La réglementation en matière de déclassement, de construction, de transformation et de rénovation prévoit des procédures simples permettant la réalisation rapide de projets.
 3 La recherche de solutions de constructions économes en énergie est encouragée.
+
 4 L’Etat mène une politique active d’acquisition de terrains, notamment en vue d’y construire des logements d’utilité publique par des institutions de droit public ou sans but lucratif, telles que les
 coopératives d’habitation.
 Art. 180 Accès à la propriété
@@ -792,7 +801,6 @@ L’Etat encourage l’accès à la propriété du logement.
 Art. 181 Soutien aux communes
 1 Le canton aide financièrement les communes qui accueillent de nouveaux logements, notamment d’utilité publique.
 2 Il soutient la construction de nouvelles infrastructures.
-
 Art. 182 Autres mesures
 1 L’Etat prend les mesures propres à la remise sur le marché des logements laissés vides dans un but spéculatif.
 2 Il veille à ce que soit constitué un socle pérenne de logements sociaux.
@@ -865,13 +873,13 @@ Art. 193 Principes
 a) la transmission et l’acquisition de connaissances et de compétences;
 b) la promotion des valeurs humanistes et de la culture scientifique;
 c) le développement de l’esprit civique et critique.
+
 Art. 194 Formation obligatoire
 1 La formation est obligatoire jusqu’à l’âge de la majorité au moins.
 2 Après la scolarité obligatoire, elle peut avoir lieu sous forme d’enseignement ou en milieu professionnel.
 Art. 195 Accès à la formation
 1 L’Etat facilite l’accès à la formation et promeut l’égalité des chances.
 2 Il lutte contre l’illettrisme et l’analphabétisme.
-
 Art. 196 Enseignement supérieur
 1 L’enseignement supérieur est dispensé par l’Université et les hautes écoles spécialisées.
 2 Celles-ci visent un haut niveau de qualité et une reconnaissance internationale. Elles promeuvent l’interdisciplinarité. Elles contribuent au développement de la vie scientifique, culturelle,
@@ -941,6 +949,7 @@ Art. 214 Hospice général
 2 Il est chargé de l’aide sociale, notamment l’aide financière, l’accompagnement et la réinsertion. La loi peut lui conférer d’autres tâches.
 Art. 215 Financement
 1 L’Hospice général conserve ses biens, lesquels demeurent séparés de ceux du canton et ne peuvent être détournés de leur destination.
+
 2 Les revenus de ses biens et ses autres ressources servent à l’exécution de ses tâches.
 3 Le canton garantit les prestations de l’Hospice général. Il lui donne les moyens d’accomplir ses tâches et couvre ses excédents de charges par un crédit porté chaque année au budget cantonal.
 
@@ -948,7 +957,6 @@ Section 13 Culture, patrimoine et loisirs
 Art. 216 (5) Art et culture
 1 L'Etat promeut la création artistique et l'activité culturelle. Il garantit leur diversité, leur accessibilité et leur enseignement. Il encourage les échanges culturels.
 2 A cette fin, il met à disposition des moyens, des espaces et des instruments de travail adéquats.
-
 3 Le canton coordonne une politique culturelle cohérente sur le territoire, en concertation avec les communes. Les acteurs culturels sont consultés.
 4 Le canton et les communes élaborent et mettent en œuvre une stratégie de cofinancement pour la création artistique et les institutions culturelles.
 Art. 217 Patrimoine culturel
@@ -1020,6 +1028,7 @@ Art. 231 (a) Disposition transitoire ad art. 56, al. 1, art. 57, al. 1, art. 67,
 Au plus tard 30 jours avant l’entrée en vigueur de la présente constitution, le Conseil d’Etat arrête le nombre de signatures requis pour l’aboutissement d’une initiative ou d’une demande de
 référendum conformément aux articles 56, alinéa 1, 57, alinéa 1, 67, alinéa 1, 71, alinéa 1, et 77, alinéa 1.
 Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2
+
 (date des élections cantonales)
 1 L’élection du Grand Conseil et le premier tour de l’élection du Conseil d’Etat ont lieu en octobre 2013, à l’issue de la législature en cours.
 2 Les élections suivantes ont lieu entre le mois de mars et le mois de mai 2018.
@@ -1028,7 +1037,6 @@ Art. 233 Disposition transitoire ad art. 82
 Tant qu’une législation d’application n’aura pas été adoptée, les députées et députés suppléants sont élus conformément aux principes suivants :
 a) chaque liste ayant obtenu des sièges a droit à un nombre de députées et députés suppléants correspondant à un tiers du nombre de ses sièges;
 b) sont députées ou députés suppléants les candidates et candidats ayant obtenu le plus de suffrages après le dernier élu de la liste;
-
 c) en cas d’absence lors d’une séance plénière ou de commission, un membre du Grand Conseil peut se faire remplacer par une députée ou un député suppléant.
 Art. 234 Disposition transitoire ad art. 126
 (désignation du Conseil supérieur de la magistrature)
@@ -1067,6 +1075,9 @@ Entrée en vigueur
 19.05.2019
 24.11.2019
 24.11.2019
+27.09.2020
+27.09.2020
+27.09.2020
 
 14.10.2012
 30.03.2016
@@ -1076,6 +1087,9 @@ Entrée en vigueur
 15.06.2019
 21.12.2019
 21.12.2019
+17.10.2020
+17.10.2020
+17.10.2020
 
 Modifications et commentaire :
 a. ad 229/2, 231 : (autre date d’entrée en vigueur)
@@ -1086,3 +1100,6 @@ a. ad 229/2, 231 : (autre date d’entrée en vigueur)
 5. n.t. : 216
 6. n. : (d. : 187/2-3 >> 187/3-4) 187/2
 7. n. : 191A
+8. n. : 174A
+9. n. : 105/3; n.t. : 105/2; a. : 106/3
+10. n. : (d. : 155/4 >> 155/5) 155/4, 155/6
