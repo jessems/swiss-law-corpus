@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.10"
 title: "Règlement relatif à la protection de la personnalité à l'Etat de Genève"
 lang: "fr"
-version: "2017-11-29"
-source: "https://www.lexfind.ch/tolv/190249/fr"
+version: "2020-10-17"
+source: "https://www.lexfind.ch/tolv/199525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31811"
 format: "pdf"
 ---
@@ -65,9 +65,8 @@ Art. 6 Organisation
 3 Il est mis au bénéfice d'une supervision régulière par un spécialiste de la protection de la personnalité.
 4 Les ressources humaines et financières nécessaires à son bon fonctionnement lui sont allouées. Il est garant de leur bonne utilisation.
 5 Chaque fin d'année civile, un rapport d’activité est remis au président ou à la présidente du Conseil d'Etat. (4)
-Art. 7 (4) Indépendance
-Le groupe de confiance travaille en toute indépendance. Il est rattaché fonctionnellement au président ou à la présidente du Conseil d'Etat et administrativement au département
-présidentiel.
+Art. 7 (5) Indépendance
+Le groupe de confiance travaille en toute indépendance. Il est rattaché fonctionnellement à la présidente ou au président du Conseil d'Etat et administrativement à la chancellerie d’Etat.
 
 Chapitre III Principes
 Art. 8 Confidentialité
@@ -89,6 +88,7 @@ d'engagement, le groupe de confiance en remet une copie à la personne protégé
 
 Chapitre IV Démarches informelles
 Art. 12 Appel au groupe de confiance
+
 Peut s'adresser librement au groupe de confiance :
 a) tout membre du personnel qui, dans sa relation de travail avec d'autres personnes, estime rencontrer d'importantes difficultés qui pourraient notamment constituer du
 harcèlement psychologique ou sexuel;(4)
@@ -165,10 +165,10 @@ témoins qu'il juge utiles.
 2 Si, sur la base de cette enquête préliminaire, le groupe de confiance conclut que les conditions d'une atteinte à la personnalité d'une certaine gravité ne sont manifestement pas
 réalisées, il classe l'affaire sans suite et en informe par écrit les parties et l'autorité d'engagement. L'article 21 est applicable pour le surplus.
 3 Faute de classement, le groupe de confiance notifie aux parties et à l'autorité d'engagement l'ouverture de l'investigation et poursuit l'instruction.
-
 Art. 23 Notification de la demande d'ouverture d'investigation
 1 Le groupe de confiance notifie à toute personne mise en cause et à l'autorité d'engagement une copie de la demande et des éventuelles pièces annexées.
 2 Dans un délai de 20 jours dès réception de la demande, toute personne mise en cause peut faire parvenir au groupe de confiance une réponse écrite à la demande et d'éventuelles
+
 pièces. Le groupe de confiance les transmet à la personne plaignante avant son audition.
 Art. 24 Audition
 1 Le groupe de confiance entend ensuite la personne plaignante et toute personne mise en cause.
@@ -252,9 +252,14 @@ Entrée en vigueur
 01.03.2017
 29.11.2017
 
+14.10.2020
+
+17.10.2020
+
 Modifications :
 1. n.t. : 7
 2. n.t. : 2°cons.
 3. a. : 4°cons., 5°cons.
 4. n. : 11/3, 21A;
 n.t. : 1, 3/3, 4/2, 4/3, 5/2, 6/5, 7, 10/b, 11/2, 12/a, 21/1, 29/3, 30/1
+5. n.t. : 7
