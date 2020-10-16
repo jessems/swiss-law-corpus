@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2020-10-06"
-source: "https://www.lexfind.ch/tolv/191389/fr"
+version: "2020-10-17"
+source: "https://www.lexfind.ch/tolv/191510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -23,10 +23,11 @@ vu la loi sur les commissions officielles, du 18 septembre 2009 (ci-après : la 
 arrête :
 
 Chapitre I Rattachement des commissions
-Art. 1 (44) Département présidentiel
-Dépendent du département présidentiel :
-a) la commission consultative de la solidarité internationale;
-b) la commission consultative en matière de protection des données, de transparence et d'archives publiques. (46)
+Art. 1 (53) Chancellerie d’Etat
+Dépendent de la chancellerie d’Etat :
+a) la commission électorale centrale;
+b) la commission d’examen des traducteurs-jurés;
+c) la commission consultative en matière de protection des données, de transparence et d'archives publiques. (53)
 Art. 2 (44) Département des finances et des ressources humaines
 Dépendent du département des finances et des ressources humaines :
 a) la commission permanente chargée de proposer les coefficients applicables aux chiffres d'affaires des différents groupes professionnels;
@@ -35,7 +36,8 @@ c) la commission consultative en matière d'impôt à la source;
 d) le conseil de la statistique cantonale;
 e) la commission consultative de l'égalité entre femmes et hommes;
 f) la commission consultative sur les violences domestiques;
-g) la commission consultative sur les thématiques liées à l’orientation sexuelle, l’identité de genre et l’expression de genre. (50)
+g) la commission consultative sur les thématiques liées à l’orientation sexuelle, l’identité de genre et l’expression de genre; (50)
+h) la commission consultative de la solidarité internationale. (53)
 Art. 3 (44) Département de l’instruction publique, de la formation et de la jeunesse
 Dépendent du département de l’instruction publique, de la formation et de la jeunesse :
 a) la commission consultative de l'école inclusive;
@@ -99,9 +101,9 @@ qq) la commission cantonale pour les expériences sur les animaux;
 rr) la commission cantonale d’évaluation des équipements médico-techniques lourds. (51)
 Art. 5 (44) Département du territoire
 Dépendent du département du territoire :
+
 a) le conseil du développement durable;
 b) la commission consultative cantonale pour l'aménagement du territoire;
-
 c) la commission d’attribution du fonds de compensation instituée par le règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire;
 d) la commission d'urbanisme;
 e) la commission d'architecture;
@@ -154,10 +156,6 @@ h) la commission consultative du Fonds cantonal d'art contemporain;
 i) le conseil consultatif du sport;
 j) la commission cantonale d’aide au sport;
 k) l’organe cantonal de répartition des bénéfices de la Loterie de la Suisse romande.
-Art. 8A (44) Chancellerie d’Etat
-Dépendent de la chancellerie d’Etat :
-a) la commission électorale centrale;
-b) la commission d’examen des traducteurs-jurés.
 
 Chapitre II Nomination des membres des commissions
 Art. 9 Procédure en général
@@ -186,9 +184,9 @@ alinéa 6, de la loi.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
-
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
+
 La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
@@ -262,9 +260,9 @@ est rattachée.(45)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
-
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
+
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
 4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 12 (48).
 Art. 26 Correction d’examens écrits; examens oraux
@@ -536,11 +534,14 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 
 51. n. : 4/rr
 52. n. : 18A, 22A
+53. n. : 1/c, 2/h; a. : 1 ( d. : 8A >> 1)
 
 15.01.2020
 30.09.2020
+14.10.2020
 
 18.01.2020
 06.10.2020
+17.10.2020
 
 Modifications :
