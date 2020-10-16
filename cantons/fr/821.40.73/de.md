@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6601/show_as_json"
+version: "2020-10-17"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie
 
-vom 17.08.2020 (Fassung in Kraft getreten am 01.10.2020)
+vom 17.08.2020 (Fassung in Kraft getreten am 17.10.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,34 +41,11 @@ beschliesst:
 
 <sup>1</sup> In dieser Verordnung werden die kantonalen Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie geregelt.
 
-###### Art. 2 Organisation der sanitätsdienstlichen Führung – Delegation
+###### Art. 2 …
 
-<sup>1</sup> Der Staatsrat überträgt der Direktion für Gesundheit und Soziales und der Sicherheits- und Justizdirektion (die Delegation) die Kompetenz, dringliche Massnahmen in Form von Entscheiden oder Richtlinien zu treffen.
+###### Art. 3 …
 
-<sup>2</sup> Die Delegation hört die übrigen betroffenen Direktionen an und informiert den Staatsrat.
-
-###### Art. 3 Organisation der sanitätsdienstlichen Führung – Taskforce
-
-<sup>1</sup> Eine von der Direktion für Gesundheit und Soziales geleitete Taskforce übernimmt die sanitätsdienstliche Führung im Rahmen der COVID-19-Krise.
-
-<sup>2</sup> Die Taskforce besteht aus Personen, welche die Direktion für Gesundheit und Soziales, die Spitalnetze, die Oberamtmännerkonferenz und die Kantonale Sozialversicherungsanstalt vertreten.
-
-<sup>3</sup> Die Taskforce verfügt über eine Stelle für Gesundheitsinformationen, die Daten zur Verfolgung der epidemiologischen Lage sammelt und analysiert. Je nach Entwicklung werden die verschiedenen Beschluss- oder Exekutivorgane über Sachlagen informiert, die Verkündung, Änderung oder Widerruf eines Beschlusses beeinflussen könnten.
-
-###### Art. 4 Organisation der sanitätsdienstlichen Führung – Koordinationsstelle
-
-<sup>1</sup> Es wird eine Koordinationsstelle zur Unterstützung der Taskforce gebildet.
-
-<sup>2</sup> Die Koordinationsstelle besteht aus Personen, welche die Oberamtmännerkonferenz, die Finanzverwaltung, das Kantonsarztamt, das Amt für Gewerbepolizei, das Amt für den Arbeitsmarkt, das Amt für Lebensmittelsicherheit und Veterinärwesen und die Kantonspolizei vertreten.
-
-<sup>3</sup> Sie arbeitet namentlich im jeweiligen Zuständigkeitsbereich mit den betroffenen Direktionen, dem Freiburger Gemeindeverband und mit allen anderen Ämtern, die an der Bekämpfung der COVID-19-Epidemie beteiligt sind, zusammen.
-
-<sup>4</sup> Die Koordinationsstelle hat folgende Aufgaben:
-
-- a) Sie nimmt Stellung zu Massnahmen, die ihr von der Taskforce vorgeschlagen werden.
-- b) Sie schlägt der Delegation, wenn nötig in Absprache mit der Taskforce, neue Massnahmen oder Anpassungen des gesetzlichen Rahmens vor.
-- c) Sie verfolgt die Situation mit, achtet auf die koordinierte Umsetzung der Massnahmen und informiert die Delegation darüber.
-- d) Sie schlägt den zuständigen Behörden Rahmenbedingungen vor, welche die sichere Organisation von Versammlungen begünstigen.
+###### Art. 4 …
 
 ###### Art. 5 Erhebung von Daten bei öffentlichen Veranstaltungen und in öffentlichen Gaststätten
 
@@ -76,16 +53,32 @@ beschliesst:
 
 <sup>2</sup> Die öffentlichen Gaststätten und die Organisatoren öffentlicher Veranstaltungen gemäss Absatz 1 halten die Datenlisten für die zuständigen Behörden während 14 Tagen jederzeit bereit, anschliessend kümmern sie sich um deren Vernichtung.
 
-<sup>3</sup> Die Einzelheiten für die Umsetzung der Datenerhebung können in Richtlinien ausgeführt werden, welche die Taskforce und die Koordinationsstelle gemeinsam herausgeben.
+<sup>2a</sup> Die Verantwortlichen öffentlicher Gaststätten und die Organisatorinnen und Organisatoren öffentlicher Veranstaltungen mit teilweise oder vollständig stehender Kundschaft stellen eine gezielte Rückverfolgbarkeit der Anwesenden sicher. Zu diesem Zweck verwenden sie ein einfaches und sicheres Tracing-System, das an einem einzigen, kontrollierten Durchgang zusätzlich zu den Daten gemäss Bundesrecht für jede Person die Zeit des Ein- und des Austritts elektronisch erfasst. Für Personen, die nicht über die technischen Mittel für diese Art der Rückverfolgung verfügen, wird eine Alternativlösung angeboten.
+
+<sup>3</sup> Die Einzelheiten für die Umsetzung der Datenerhebung können gemäss Artikel 5 Abs. 2 des Gesetzes über die Organisation des Staatsrates und der Verwaltung vom 16. Oktober 2001 von der Direktion für Gesundheit und Soziales oder von der Sicherheits- und Justizdirektion auf dem Verordnungsweg ausgeführt werden.
 
 ###### Art. 5a Maskenpflicht
 
 <sup>1</sup> Das Tragen einer Maske ist obligatorisch:
 
-- a) für Personen ab 12 Jahren in Supermärkten und Geschäften; dies gilt auch für das Verkaufspersonal, sofern es nicht durch eine Scheibe oder ähnliche Vorrichtung geschützt ist;
+- a) für Personen, die geschlossene, öffentlich zugängliche Orte aufsuchen. Als solche gelten namentlich: Geschäfte, Supermärkte, Bahnhöfe und Bahnhofunterführungen einschliesslich Bahnsteige, Museen, Ausstellungsräume, Konzertsäle, Eventhallen, Sport- und Freizeiträume, Theater, Kinos, Bibliotheken, Kultstätten, gemeinsam genutzte Räume von Hotels, Banken und Poststellen und Empfangsräume der öffentlichen Verwaltung (Schalter); die Maskenpflicht gilt auch für das Personal dieser Orte, wenn es nicht durch eine Trennscheibe oder eine vergleichbare Vorrichtung geschützt ist.
 - b) für das Servicepersonal in den Verpflegungseinrichtungen, namentlich im Gastgewerbe, bei Anlässen mit Bedienung, in Bars und Diskotheken.
 
-<sup>2</sup> Für Personen, die in einem Restaurant oder einer Bar innerhalb eines Geschäfts sitzen, ist das Tragen einer Maske nicht obligatorisch.
+<sup>2</sup> …
+
+###### Art. 5b Ausnahmen von der Maskenpflicht
+
+<sup>1</sup> Von der Pflicht nach Artikel 5a ausgenommen sind:
+
+- a) Kinder unter 12 Jahren;
+- b) Personen, die bescheinigen können, dass sie aus bestimmten, namentlich medizinischen Gründen keine Gesichtsmaske tragen können;
+- c) Personen auf einer Bühne wie Künstlerinnen und Künstler;
+- d) Personen, die eine Tätigkeit in einer Sporthalle ausüben.
+
+<sup>2</sup> Das Tragen einer Maske ist nicht obligatorisch:
+
+- a) in Verpflegungseinrichtungen wie Gastronomiebetrieben, Bars und Diskotheken; Artikel 5a Abs. 1 Bst. b bleibt vorbehalten; wenn sich das Restaurant oder die Bar in einem Geschäft befindet, gilt diese Regel nur für sitzende Personen;
+- b) in den Primarschulen und Orientierungsschulen; die Anwendung der eingeführten Schutzkonzepte bleibt vorbehalten.
 
 ###### Art. 6 Bewilligungen für nicht-politische und nicht-kommerzielle Versammlungen, Anlässe und Veranstaltungen
 
@@ -133,7 +126,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung bleibt bis zur Aufhebung der Verordnung des Bundes über Massnahmen in der besonderen Lage zur Bekämpfung der COVID‑19‑Epidemie oder bis zu ihrer Aufhebung durch den Staatsrat in Kraft.
 
-<sup>2</sup> Die Absätze 1 und 2 des Artikels 6 gelten bis 30. September 2020.
+<sup>2</sup> …
 
 2020_090
 
@@ -148,15 +141,33 @@ beschliesst:
 | 10.09.2020 | Art. 6 Abs. 1 | geändert | 01.10.2020 | 2020_113 |
 | 10.09.2020 | Art. 6 Abs. 2 | geändert | 01.10.2020 | 2020_113 |
 | 10.09.2020 | Art. 6 Abs. 4 | eingefügt | 01.10.2020 | 2020_113 |
+| 15.10.2020 | Art. 2 | aufgehoben | 17.10.2020 | 2020_129 |
+| 15.10.2020 | Art. 3 | aufgehoben | 17.10.2020 | 2020_129 |
+| 15.10.2020 | Art. 4 | aufgehoben | 17.10.2020 | 2020_129 |
+| 15.10.2020 | Art. 5 Abs. 2a | eingefügt | 17.10.2020 | 2020_129 |
+| 15.10.2020 | Art. 5 Abs. 3 | geändert | 17.10.2020 | 2020_129 |
+| 15.10.2020 | Art. 5a Abs. 1, a) | geändert | 17.10.2020 | 2020_129 |
+| 15.10.2020 | Art. 5a Abs. 2 | aufgehoben | 17.10.2020 | 2020_129 |
+| 15.10.2020 | Art. 5b | eingefügt | 17.10.2020 | 2020_129 |
+| 15.10.2020 | Art. 10 Abs. 2 | aufgehoben | 17.10.2020 | 2020_129 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.08.2020 | 24.08.2020 | 2020_090 |
+| Art. 2 | aufgehoben | 15.10.2020 | 17.10.2020 | 2020_129 |
+| Art. 3 | aufgehoben | 15.10.2020 | 17.10.2020 | 2020_129 |
 | Art. 3 Abs. 3 | eingefügt | 10.09.2020 | 01.10.2020 | 2020_113 |
+| Art. 4 | aufgehoben | 15.10.2020 | 17.10.2020 | 2020_129 |
+| Art. 5 Abs. 2a | eingefügt | 15.10.2020 | 17.10.2020 | 2020_129 |
+| Art. 5 Abs. 3 | geändert | 15.10.2020 | 17.10.2020 | 2020_129 |
 | Art. 5a | eingefügt | 25.08.2020 | 28.08.2020 | 2020_102 |
+| Art. 5a Abs. 1, a) | geändert | 15.10.2020 | 17.10.2020 | 2020_129 |
+| Art. 5a Abs. 2 | aufgehoben | 15.10.2020 | 17.10.2020 | 2020_129 |
+| Art. 5b | eingefügt | 15.10.2020 | 17.10.2020 | 2020_129 |
 | Art. 6 | Titel geändert | 10.09.2020 | 01.10.2020 | 2020_113 |
 | Art. 6 Abs. 1 | geändert | 10.09.2020 | 01.10.2020 | 2020_113 |
 | Art. 6 Abs. 2 | geändert | 10.09.2020 | 01.10.2020 | 2020_113 |
 | Art. 6 Abs. 4 | eingefügt | 10.09.2020 | 01.10.2020 | 2020_113 |
+| Art. 10 Abs. 2 | aufgehoben | 15.10.2020 | 17.10.2020 | 2020_129 |
