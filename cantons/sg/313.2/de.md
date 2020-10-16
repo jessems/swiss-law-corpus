@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3000/show_as_json"
+version: "2020-10-17"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3012/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie
 
-vom 23.06.2020 (Stand 01.10.2020)
+vom 23.06.2020 (Stand 17.10.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -22,6 +22,8 @@ erlässt
 in Ausführung der eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020[^1]
 
 als Verordnung:[^2]
+
+# (1.) I. Allgemeine Zuständigkeiten\*
 
 ###### Art. 1 Politische Gemeinde
 
@@ -34,7 +36,7 @@ als Verordnung:[^2]
 
 ###### Art. 2 Strafverfolgungsbehörden
 
-<sup>1</sup> Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19-Verordnung besondere Lage von Amtes wegen an.
+<sup>1</sup> Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19-Verordnung besondere Lage und des eidgenössischen Epidemiengesetzes vom 28. September 2012[^4] von Amtes wegen an.\*
 
 <sup>2</sup> Sie koordinieren ihr Vorgehen mit der politischen Gemeinde, soweit diese für Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
 
@@ -59,6 +61,49 @@ als Verordnung:[^2]
 
 <sup>2</sup> Das Gesundheitsdepartement kann zuhanden der politischen Gemeinden Weisungen für den Vollzug der Covid-19-Verordnung besondere Lage erlassen.\*
 
+# (2.) II. Zusätzliche Massnahmen des Kantons\*
+
+###### Art. 6\* Maskentragpflicht bei Veranstaltungen in geschlossenen Räumen
+
+<sup>1</sup> Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen mit mehr als 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch.
+
+<sup>2</sup> Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen mit bis zu 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch, wenn der Mindestabstand[^5] nicht eingehalten werden kann.
+
+<sup>3</sup> Keine Maskentragpflicht besteht für Personen, die:
+
+- a) einen Sitzplatz einnehmen;
+- b) im Rahmen der Veranstaltung eine besondere Rolle übernehmen, insbesondere eine Rede halten, einen kulturellen Beitrag leisten oder als Sportlerin oder Sportler aktiv sind;
+- c) professionelle Tätigkeiten ausüben, die durch das Tragen einer Gesichtsmaske verunmöglicht werden.
+
+<sup>4</sup> Von der Maskentragpflicht generell ausgenommen sind:
+
+- a) Kinder bis zum Alter von 12 Jahren;
+- b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
+
+###### Art. 7\* Gastronomiebetriebe und Veranstaltungen
+
+<sup>1</sup> In Gastronomiebetrieben sowie bei öffentlichen und privaten Veranstaltungen:
+
+- a) ist für das Servicepersonal das Tragen einer Gesichtsmaske obligatorisch;
+- b) erfolgt die Konsumation ausschliesslich sitzend.
+
+###### Art. 8\* Tanzverbot
+
+<sup>1</sup> Das Tanzen in öffentlich zugänglichen Einrichtungen und Betrieben sowie an öffentlichen Veranstaltungen ist verboten. Dies gilt insbesondere für das Tanzen in Clubs, Diskotheken, Tanzlokalen, Salsaclubs und Bars.
+
+<sup>2</sup> Ausgenommen sind:
+
+- a) das Tanzen in Fitnessstudios, Sportvereinen, Tanzschulen und ähnlichen öffentlich zugänglichen Einrichtungen und Betrieben, wenn der Mindestabstand[^6] eingehalten werden kann;
+- b) professionelle Tanzdarbietungen im Rahmen von Veranstaltungen sowie Proben hierfür.
+
+###### Art. 9\* Vollzug
+
+<sup>1</sup> Für den Vollzug der zusätzlichen Massnahmen des Kantons wird die Zuständigkeitsverteilung nach Art. 1 ff. dieses Erlasses sachgemäss angewendet.
+
+###### Art. 10\* Strafbestimmungen
+
+<sup>1</sup> Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden nach Art. 83 Abs. 1 Bst. j und Abs. 2 des eidgenössischen Epidemiengesetzes vom 28. September 2012[^7] mit Busse bestraft.
+
 nGS 2020-057
 
 # \* Änderungstabelle - Nach Bestimmung
@@ -66,10 +111,18 @@ nGS 2020-057
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-057 | 23.06.2020 | 24.06.2020 |
+| Gliederungstitel 1. | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 1, Abs. 1, a) | geändert | 2020-074 | 16.09.2020 | 01.10.2020 |
 | Art. 1, Abs. 2 | aufgehoben | 2020-074 | 16.09.2020 | 01.10.2020 |
+| Art. 2, Abs. 1 | geändert | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2020-074 | 16.09.2020 | 01.10.2020 |
 | Art. 5, Abs. 2 | geändert | 2020-074 | 16.09.2020 | 01.10.2020 |
+| Gliederungstitel 2. | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 6 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 7 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 8 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 9 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 10 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -80,7 +133,19 @@ nGS 2020-057
 | 16.09.2020 | 01.10.2020 | Art. 1, Abs. 2 | aufgehoben | 2020-074 |
 | 16.09.2020 | 01.10.2020 | Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2020-074 |
 | 16.09.2020 | 01.10.2020 | Art. 5, Abs. 2 | geändert | 2020-074 |
+| 16.10.2020 | 17.10.2020 | Gliederungstitel 1. | eingefügt | 2020-076 |
+| 16.10.2020 | 17.10.2020 | Art. 2, Abs. 1 | geändert | 2020-076 |
+| 16.10.2020 | 17.10.2020 | Gliederungstitel 2. | eingefügt | 2020-076 |
+| 16.10.2020 | 17.10.2020 | Art. 6 | eingefügt | 2020-076 |
+| 16.10.2020 | 17.10.2020 | Art. 7 | eingefügt | 2020-076 |
+| 16.10.2020 | 17.10.2020 | Art. 8 | eingefügt | 2020-076 |
+| 16.10.2020 | 17.10.2020 | Art. 9 | eingefügt | 2020-076 |
+| 16.10.2020 | 17.10.2020 | Art. 10 | eingefügt | 2020-076 |
 
 [^1]: SR 818.101.26; nachfolgend Covid-19-Verordnung besondere Lage.
 [^2]: In Vollzug ab 24. Juni 2020.
 [^3]: sGS 553.1.
+[^4]: SR 818.101.
+[^5]: Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
+[^6]: Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
+[^7]: SR 818.101.
