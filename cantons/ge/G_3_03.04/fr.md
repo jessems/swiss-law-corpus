@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.04"
 title: "Règlement sur l'organisation en cas de catastrophe et de situation exceptionnelle"
 lang: "fr"
-version: "2018-11-15"
-source: "https://www.lexfind.ch/tolv/190513/fr"
+version: "2020-10-17"
+source: "https://www.lexfind.ch/tolv/199733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32042"
 format: "pdf"
 ---
@@ -91,9 +91,9 @@ Sous-section 2 Comité de direction de l'état-major cantonal de conduite (CODIR
 Art. 8 Comité de direction de l'état-major cantonal de conduite
 1 L'état-major cantonal de conduite est doté d'un comité de direction, qui est composé :
 a) du directeur général de l'office cantonal, en tant que chef de l'état-major cantonal de conduite;
-
 b) du commandant de la police;
 c) du commandant du service d'incendie et de secours de la Ville de Genève;
+
 d) du chef de l’unité des urgences pré-hospitalières et de réanimation des Hôpitaux universitaires de Genève.
 2 Il est dirigé par le chef de l'état-major cantonal de conduite.
 3 Chaque membre du comité de direction peut assumer la suppléance du chef de l'état-major cantonal de conduite.
@@ -173,10 +173,10 @@ c) solliciter l'aide intercantonale, fédérale ou transfrontalière.
 2 Elle est placée sous la responsabilité du commandant de la police.
 Art. 19 Cellule transmission
 1 La cellule transmission est responsable des tâches suivantes :
-
 a) transmettre, sur ordre du chef de l'état-major cantonal de conduite, des alarmes aux membres de l'état-major cantonal de conduite;
 b) informer le responsable communication et information de la chancellerie d’Etat (2) et le Ministère public de la mise sur pied du dispositif;
 c) assurer la liaison entre le poste de commandement de l'état-major cantonal de conduite et le poste de commandement de l'intervention;
+
 d) assurer, sur ordre du chef de l'état-major cantonal de conduite, la transmission de l'alarme à la population.
 2 Elle est placée sous la responsabilité du commandant de la police.
 Art. 20 Cellule accueil et identification
@@ -253,12 +253,12 @@ d) soutenir la résolution de problèmes nécessitant une intervention au niveau
 immunités sis à Genève.
 2 Le chef de la Mission permanente de la Suisse auprès de l'Office des Nations Unies et des autres organisations internationales à Genève est l’interlocuteur de l’état-major cantonal
 de conduite.
-
 Art. 32 Aéroport international de Genève
 1 L'Aéroport international de Genève est responsable des tâches suivantes :
 a) assurer la continuité de l'exploitation de base de l'Aéroport international de Genève;
 b) conseiller l'état-major cantonal de conduite sur toutes les questions relatives aux transports aériens;
 c) informer l'état-major cantonal de conduite sur les capacités ou les restrictions du réseau aérien suisse ou international;
+
 d) mettre à disposition des infrastructures au profit de la cellule accueil et identification;
 e) créer les conditions favorables à l'engagement du poste de commandement de l'intervention, en cas d'accident de transports aériens ou d'événement touchant l'enceinte
 aéroportuaire.
@@ -319,8 +319,7 @@ Art. 43 Décision de mise sur pied
 1 Le dispositif peut être mis sur pied de manière planifiée en amont d'un événement ou soudaine en cas d'événement inattendu.
 2 Le Conseil d'Etat décide de la mise sur pied du dispositif, cas échéant sur proposition du chef de l'état-major cantonal de conduite ou de son suppléant.
 3 Dans le cadre de la mise sur pied, le Conseil d’Etat fixe le périmètre des missions de l'état-major cantonal de conduite.
-4 Le département présidentiel assure la transmission de la décision de mise sur pied au chef de l'état-major cantonal de conduite ou, en cas d'indisponibilité de ce dernier, à son
-suppléant.
+4 La chancellerie d’Etat assure la transmission de la décision de mise sur pied au chef de l'état-major cantonal de conduite ou, en cas d'indisponibilité de ce dernier, à son suppléant. (3)
 Art. 44 Alarme des cellules
 1 En cas de mise sur pied, le chef de l'état-major cantonal de conduite fait alarmer les responsables de cellules utiles en fonction du type d'événement.
 2 Les responsables de cellules se rendent, dans les meilleurs délais, au poste de commandement de l'état-major cantonal de conduite.
@@ -331,13 +330,13 @@ Art. 45 Levée du dispositif
 Section 3 Communication
 Art. 46 Communication
 Le responsable communication et information de la chancellerie d’Etat (2) élabore un concept de communication en cas de mise sur pied du dispositif, soumis à la validation périodique
-
 de la délégation du Conseil d'Etat à la protection de la population.
 Art. 47 Compétences
 1 Le responsable communication et information de la chancellerie d’Etat (2) est responsable de la mise en œuvre du concept de communication.
 2 Il veille, en accord avec l'autorité politique exécutive et en coordination avec le chef de l'état-major cantonal de conduite,à l'information des autorités communales concernées ainsi
 que, le cas échéant, de l'autorité fédérale, des autorités vaudoises, des autorités françaises, de la Mission permanente de la Suisse auprès de l'Office des Nations Unies et des autres
 organisations internationales à Genève, ainsi que de l'Aéroport international de Genève.
+
 Art. 48 Engagement
 La mise sur pied du dispositif entraîne l'activation de la cellule communication coordonnée par le responsable communication et information de la chancellerie d’Etat (2) et placée sous
 l'autorité du Conseil d'Etat.
@@ -383,10 +382,13 @@ Entrée en vigueur
 
 04.09.2018
 15.11.2018
+14.10.2020
 
 04.09.2018
 15.11.2018
+17.10.2020
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (25/1, 25/4)
 2. n.t. : rectification selon 7C/1, B 2 05 (19/1b, 25/1, 25/4, 46, 47/1, 48)
+3. n.t. : 43/4
