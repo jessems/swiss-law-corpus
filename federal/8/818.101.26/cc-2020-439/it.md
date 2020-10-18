@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201001-it-pdf-a.pdf"
+version: "2020-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201019-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sui provvedimenti per combattere l’epidemia di COVID-19
 nella situazione particolare
 (Ordinanza COVID-19 situazione particolare)
-del 19 giugno 2020 (Stato 1° ottobre 2020)
+del 19 giugno 2020 (Stato 19 ottobre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 2 lettere a e b della legge del 28 settembre 20121
@@ -91,6 +91,90 @@ b.
 aeromobili di imprese titolari di un’autorizzazione di esercizio secondo
 l’articolo 27 o 29 della legge federale del 21 dicembre 19486 sulla navigazione aerea, utilizzati nel traffico di linea o charter.
 
+Art. 3b7
+
+Persone in luoghi chiusi accessibili al pubblico di strutture e in
+settori di accesso dei trasporti pubblici
+
+1 Chi si trova in luoghi chiusi accessibili al pubblico di strutture, in aree di attesa
+
+delle ferrovie e delle linee di autobus e tram, in stazioni ferroviarie, aeroporti o altri
+settori di accesso dei trasporti pubblici deve portare una mascherina facciale.
+2 Sono esentati dall’obbligo di cui al capoverso 1:
+
+a.
+
+i bambini fino al compimento dei 12 anni;
+
+b.
+
+le persone che possono dimostrare che per motivi particolari, segnatamente
+di natura medica, non possono portare mascherine facciali;
+
+c.
+
+gli ospiti di strutture della ristorazione, bar, club, discoteche e sale da ballo
+se sono seduti a un tavolo;
+
+d.
+
+le persone che seguono un trattamento medico o cosmetico al viso;
+
+e.
+
+i membri del personale se sono adottate altre misure di protezione idonee,
+quali l’installazione di barriere adeguate;
+
+f.
+
+le persone che si esibiscono, quali artisti o sportivi, se a causa del tipo di attività non è possibile portare la mascherina.
+
+3 Nelle seguenti strutture vige l’obbligo di cui al capoverso 1 soltanto se è previsto
+
+nel piano di protezione di cui all’articolo 4:
+4
+
+5
+6
+7
+
+2
+
+Introdotto dal n. I dell’O del 2 lug. 2020 (RU 2020 2735). Nuovo testo giusta il n. I dell’O
+del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in
+vigore dal 15 ago. 2020 (RU 2020 3547).
+RS 745.1
+RS 748.0
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
+a.
+
+le istituzioni di custodia di bambini complementare alla famiglia;
+
+b.
+
+le scuole dell’obbligo, le scuole del livello secondario II e del livello terziario, nonché le aule di altri istituti di formazione in cui, a causa del tipo di attività, portare la mascherina ostacola lo svolgimento della lezione;
+
+c.
+
+le aree per l’allenamento delle strutture per lo sport e il fitness.
+
+4 L’obbligo di portare la mascherina facciale di cui al capoverso 1 non modifica in
+
+alcun modo gli altri provvedimenti previsti nei piani di protezione dei gestori e degli
+organizzatori di cui agli articoli 4–6a. In particolare, la distanza obbligatoria deve
+essere rispettata nel limite del possibile anche quando si porta la mascherina.
+Art. 3c8
+
+Divieto di assembramento nello spazio pubblico
+
+Sono vietati gli assembramenti di più di 15 persone nello spazio pubblico, segnatamente in piazze pubbliche, luoghi di passeggio e parchi.
+
 Sezione 3:
 Provvedimenti concernenti le strutture accessibili al pubblico e le
 manifestazioni
@@ -118,31 +202,24 @@ l’articolo 5.
 3 Le prescrizioni di cui al capoverso 2 sono precisate nell’allegato. Il Dipartimento
 
 federale dell’interno (DFI) le aggiorna d’intesa con il Dipartimento federale
-
-4
-
-5
-6
-
-2
-
-Introdotto dal n. I dell’O del 2 lug. 2020 (RU 2020 2735). Nuovo testo giusta il n. I dell’O
-del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in
-vigore dal 15 ago. 2020 (RU 2020 3547).
-RS 745.1
-RS 748.0
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
 dell’economia, della formazione e della ricerca (DEFR) in base allo stato attuale
 della scienza.
 4 Nel
 
 piano di protezione deve essere designata una persona responsabile
 dell’attuazione del piano e dei contatti con le autorità competenti.
+
+8
+
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+
+3
+
+818.101.26
 Art. 5
+
+Lotta contro le malattie
 
 Registrazione dei dati di contatto
 
@@ -154,57 +231,68 @@ istituti di formazione o in occasione di eventi privati, occorre informare in me
 all’impiego.
 2 Su richiesta, i dati di contatto devono essere trasmessi senza indugio ai servizi
 cantonali competenti per l’identificazione e l’informazione delle persone sospette
-contagiate conformemente all’articolo 33 LEp.7
+contagiate conformemente all’articolo 33 LEp.9
 3 I dati di contatto rilevati non possono essere trattati per nessun altro scopo e devono essere conservati fino a 14 giorni dopo la partecipazione a una manifestazione o
 la visita di una struttura e in seguito immediatamente cancellati.
 
-Art. 6
+Art. 5a10
 
-Disposizioni particolari per manifestazioni con al massimo
-1000 persone8
+Consumo di alimenti e bevande
 
-1 ...9
-2 Per le manifestazioni con oltre 300 e fino a un massimo di 1000 visitatori o un
-massimo di 1000 partecipanti, in caso di registrazione dei dati di contatto secondo
-l’articolo 4 capoverso 2 lettera b occorre prevedere una suddivisione in settori con
-un massimo di 300 persone.10
-3 Alle manifestazioni private con un massimo di 300 persone, segnatamente gli
+Nelle strutture della ristorazione, nei bar, nei club, nelle discoteche e nelle sale da
+ballo, gli alimenti e le bevande possono essere consumati soltanto stando seduti.
+Art. 611
 
-eventi familiari, che non si tengono in strutture accessibili al pubblico o in cui le
-persone sono note agli organizzatori, si applica unicamente l’articolo 3 e l’obbligo di
-indicare una persona responsabile del rispetto delle raccomandazioni dell’UFSP
-relative all’igiene e al comportamento. Se non è possibile rispettare il distanziamento raccomandato né adottare misure di protezione, l’organizzatore è tenuto a trasmettere i dati di contatto delle persone presenti secondo l’articolo 5 capoverso 2.11
-4 ...12
+Disposizioni particolari per le manifestazioni con al massimo
+1000 persone
 
-7
-8
+1 Se nelle manifestazioni con oltre 100 e fino a un massimo di 1000 visitatori o di
+
+1000 partecipanti sono registrati i dati di contatto secondo l’articolo 4 capoverso 2
+lettera b, occorre prevedere una suddivisione in settori con un massimo di 100 persone.
+2 Alle manifestazioni che hanno luogo nella cerchia familiare o di amici (manifesta-
+
+zioni private), alle quali partecipano su invito oltre 15 e fino a un massimo di 100
+persone, si applica unicamente quanto segue:
+a.
+
+l’organizzatore deve:
+1. registrare i dati di contatto dei partecipanti secondo l’articolo 5,
+2. garantire il rispetto dei provvedimenti di cui alle lettere b e c;
+
+b.
+
+gli alimenti e le bevande possono essere consumati soltanto stando seduti;
+
+c.
+
+i partecipanti devono portare una mascherina facciale, a meno che si trovino
+al loro posto a sedere per consumare alimenti o bevande; vigono inoltre le
+deroghe di cui all’articolo 3b capoverso 2 lettere a, b e f.
+
+3 Le manifestazioni private con oltre 100 persone sottostanno all’obbligo di elabora-
+
+re e attuare un piano di protezione secondo l’articolo 4 e possono avere luogo soltanto in strutture accessibili al pubblico.
 9
 10
 11
-12
+
+4
 
 Nuovo testo giusta il n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
 1° ott. 2020 (RU 2020 3679).
-Nuovo testo giusta il n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
-Valido fino al 30 set. 2020. Vedi l’art. 15 cpv. 4 qui appresso.
-Nuovo testo giusta il n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
-Nuovo testo giusta il n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
-Abrogato dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), con effetto dal
-1° ott. 2020 (RU 2020 3679).
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
 
-3
+Ordinanza COVID-19 situazione particolare
 
 818.101.26
 
-Lotta contro le malattie
+4 Alle manifestazioni, sia private sia non private, con al massimo 15 persone si
 
-5 Alle manifestazioni con un massimo di 30 persone si applica unicamente l’arti-
-
-colo 3.
-Art. 6a13
+applica unicamente l’articolo 3.
+Art. 6a12
 
 Disposizioni particolari per le grandi manifestazioni
 
@@ -252,18 +340,17 @@ svolta e non può garantirne il rispetto in futuro.
 
 quadro per consultazione al servizio federale competente.
 
-13
-
-4
+12
 
 Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
 1° ott. 2020 (RU 2020 3679).
 
-Ordinanza COVID-19 situazione particolare
-
-Art. 6b14
+5
 
 818.101.26
+Art. 6b13
+
+Lotta contro le malattie
 
 Prescrizioni supplementari per le competizioni sportive in leghe
 professionistiche
@@ -272,7 +359,9 @@ Per le competizioni sportive di squadre di una lega prevalentemente professionis
 con oltre 1000 spettatori, il piano di protezione di cui all’articolo 6a capoverso 3
 lettera c deve prevedere quanto segue:
 
-14
+13
+
+6
 
 a.
 
@@ -327,11 +416,9 @@ all’attuazione dei provvedimenti;
 Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
 1° ott. 2020 (RU 2020 3679).
 
-5
+Ordinanza COVID-19 situazione particolare
 
 818.101.26
-
-Lotta contro le malattie
 
 h.
 
@@ -348,7 +435,7 @@ j.
 le infrazioni degli spettatori ai provvedimenti previsti nel piano di protezione
 devono essere contrastate adeguatamente.
 
-Art. 6c15
+Art. 6c14
 
 Disposizioni particolari per le manifestazioni politiche e della società
 civile
@@ -367,7 +454,7 @@ Art. 7
 
 Agevolazioni da parte dei Cantoni
 
-L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2-4 e agli articoli 5 e 6 se:
+L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 5, 5a e 6 se:15
 a.
 
 lo impongono interessi pubblici preponderanti; e
@@ -396,22 +483,25 @@ Controllo e obblighi di collaborazione
 
 1 I gestori e gli organizzatori devono:
 
-a.
-
+14
 15
 
-6
+Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
+1° ott. 2020 (RU 2020 3679).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+
+7
+
+818.101.26
+
+Lotta contro le malattie
+
+a.
 
 su richiesta, presentare il loro piano di protezione alle autorità cantonali
 competenti;
-Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
-
-Ordinanza COVID-19 situazione particolare
 
 b.
-
-818.101.26
 
 concedere alle autorità cantonali competenti l’accesso alle strutture e alle
 manifestazioni.
@@ -432,6 +522,8 @@ l’igiene e il distanziamento.
 provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure
 organizzative, misure di protezione individuale), segnatamente la possibilità di
 lavorare da casa, la separazione fisica, squadre separate o l’uso di mascherine.
+3 I datori di lavoro rispettano le raccomandazioni dell’UFSP sulla possibilità di
+adempiere da casa gli obblighi lavorativi16.17
 
 Art. 11
 
@@ -439,9 +531,9 @@ Esecuzione, controlli e obblighi di collaborazione
 
 1 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
 
-della legge del 13 marzo 196416 sul lavoro, l’esecuzione dell’articolo 10 compete
+della legge del 13 marzo 196418 sul lavoro, l’esecuzione dell’articolo 10 compete
 alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
-198117 sull’assicurazione contro gli infortuni.
+198119 sull’assicurazione contro gli infortuni.
 2 Le autorità esecutive
 
 competenti possono effettuare in ogni momento e senza
@@ -454,6 +546,24 @@ tive competenti.
 
 no essere attuate immediatamente.
 
+16
+17
+18
+19
+
+8
+
+Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie,
+pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+RS 822.11
+RS 832.20
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
 Sezione 5:
 Obbligo dei Cantoni di notificare le capacità nell’assistenza sanitaria
 Art. 12
@@ -461,19 +571,7 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
 a.
 
-16
-17
-
 numero totale e occupazione dei posti letto ospedalieri;
-
-RS 822.11
-RS 832.20
-
-7
-
-818.101.26
-
-Lotta contro le malattie
 
 b.
 
@@ -501,13 +599,10 @@ totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
 Sezione 6: Disposizioni penali
-Art. 1318
+Art. 1320
 È punito con la multa chi:
-a.
-
-in qualità di gestore o organizzatore intenzionalmente non rispetta i suoi
-obblighi di cui agli articoli 4 capoversi 1 e 2, 6 capoversi 2 e 3 o 6b;
-
+a.21 in qualità di gestore o organizzatore intenzionalmente non rispetta i suoi obblighi di cui agli articoli 4 capoversi 1 e 2, e agli articoli 5a, 6 capoversi 1–3
+o 6b;
 b.
 
 svolge una grande manifestazione di cui all’articolo 6a senza la necessaria
@@ -518,8 +613,20 @@ Art. 14
 
 Modifica di altri atti normativi
 
-...19
+...22
+20
+21
+
+Nuovo testo giusta il n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
+1° ott. 2020 (RU 2020 3679).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+
+9
+
+818.101.26
 Art. 15
+
+Lotta contro le malattie
 
 Entrata in vigore e durata di validità
 
@@ -529,43 +636,32 @@ alle ore 00.00.
 2 L’articolo 6 capoverso 4 e l’articolo 14 numero 2 entrano in vigore il 20 giugno
 
 2020 alle ore 00.00.
-3 ...20
+3 ...23
+4 Gli articoli 6 capoverso 124 e 13 lettera b si applicano fino al 30 settembre 2020.25
 
-18
-19
-20
+5 In deroga al capoverso 4, l’articolo 13 lettera b ha effetto a tempo indeterminato.26
 
-8
+22
+23
+24
+25
+26
 
-Nuovo testo giusta il n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
+10
+
 Le mod. possono essere consultate alla RU 2020 2213.
 Abrogato dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
 grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
-4 Gli articoli 6 capoverso 1 e 13 lettera b si applicano fino al 30 settembre 2020.21
-
-5 In deroga al capoverso 4, l’articolo 13 lettera b ha effetto a tempo indeterminato.22
-
-21
-22
-
+L’art. 6 cpv. 1 ha ora una nuova versione con effetto a tempo indeterminato.
 Introdotto dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
 grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
 Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
 1° ott. 2020 (RU 2020 3679).
 
-9
+Ordinanza COVID-19 situazione particolare
 
 818.101.26
-
-Lotta contro le malattie
-
-Allegato23
+Allegato27
 (art. 4 cpv. 3 e 5 cpv. 1)
 
 Prescrizioni relative ai piani di protezione
@@ -608,6 +704,18 @@ visitatori) in merito ai provvedimenti applicabili alla struttura o alla manifes
 la registrazione dei dati di contatto o il divieto di spostarsi da un settore
 all’altro.
 
+27
+
+Aggiornato dai n. II delle O del 2 set. 2020 (Grandi manifestazioni) (RU 2020 3679) e del
+18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro), in vigore dal
+19 ott. 2020 (RU 2020 4159).
+
+11
+
+818.101.26
+
+Lotta contro le malattie
+
 2
 
 Igiene
@@ -617,17 +725,6 @@ Igiene
 A tutte le persone deve essere offerta la possibilità di lavarsi regolarmente le
 mani. A tal fine occorre mettere a disposizione disinfettanti per le mani e,
 per i lavandini accessibili al pubblico, sapone.
-
-23
-
-10
-
-Aggiornato dal n. II dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
 
 2.2
 
@@ -653,8 +750,9 @@ una distanza equivalente tra due posti a sedere.
 
 3.3
 
-Nei settori accessibili agli ospiti delle strutture della ristorazione, compresi i
-bar e i club, nei quali il consumo avviene seduti a un tavolo, i gruppi di ospiti ai singoli tavoli vanno disposti in modo da rispettare la distanza obbligatoria tra i singoli gruppi.
+Nelle strutture della ristorazione, nei bar, nei club, nelle discoteche e nelle
+sale da ballo, i gruppi di ospiti devono essere disposti ai singoli tavoli in
+modo da rispettare la distanza obbligatoria tra i singoli gruppi.
 
 3.4
 
@@ -685,30 +783,26 @@ maggior rischio di contagio;
 b. la possibilità di essere contattati dal servizio cantonale competente e la
 competenza di quest’ultimo di ordinare una quarantena in caso di contatti con persone malate di COVID-19.
 
+12
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
 4.3
 
 I dati di contatto possono essere registrati in particolare mediante sistemi di
 prenotazione o di registrazione dei membri o mediante un formulario di contatto.
 
-4.4
+4.4.
 
 Devono essere registrati i seguenti dati:
 a. cognome, nome, domicilio e numero di telefono;
-11
-
-818.101.26
-
-Lotta contro le malattie
-
-b.
-
-per le strutture, segnatamente quelle della ristorazione e i cinema, e per
+b. per le strutture, segnatamente quelle della ristorazione e i cinema, e per
 le manifestazioni con posti a sedere: il numero di posto o di tavolo;
-nei settori accessibili agli ospiti delle strutture della ristorazione, compresi i bar e i club, in cui il consumo avviene in piedi, nonché nelle discoteche e nelle sale da ballo: l’ora di arrivo e di partenza;
-per le manifestazioni senza posti a sedere con oltre 300 persone: il settore di cui all’articolo 6 capoverso 2 in cui si troverà la persona.
+c. nelle discoteche e nelle sale da ballo: l’ora di arrivo e di partenza;
+d. per le manifestazioni senza posti a sedere con oltre 100 persone: il settore di cui all’articolo 6 capoverso 1 in cui si troverà la persona.
 
-c.
-d.
 4.4bis
 
 Il gestore o l’organizzatore deve garantire con misure adeguate la correttezza
@@ -716,10 +810,9 @@ dei dati di contatto rilevati.
 
 4.5
 
-Per le famiglie o altri gruppi di persone che si conoscono nonché nei settori
-accessibili agli ospiti delle strutture della ristorazione, compresi i bar e i
-club, in cui il consumo avviene seduti a un tavolo è sufficiente registrare i
-dati di contatto di un solo membro della famiglia o del gruppo.
+Per le famiglie o altri gruppi di persone che si conoscono tra di loro e nelle
+strutture della ristorazione, nei bar e nei club è sufficiente registrare i dati di
+contatto di un solo membro della famiglia o del gruppo.
 
 4.6
 
@@ -728,12 +821,12 @@ registrati e la sicurezza dei dati, segnatamente nell’ambito della loro conser
 
 5
 
-Provvedimenti particolari in presenza di oltre 300 persone
+Provvedimenti particolari in presenza di oltre 100 persone
 
 5.1
 
-Nelle manifestazioni con oltre 300 visitatori, tra i settori di cui all’articolo 6
-capoverso 2 occorre rispettare la distanza obbligatoria. Il passaggio dei visitatori da un settore all’altro è vietato.
+Nelle manifestazioni con oltre 100 visitatori, tra i settori di cui all’articolo 6
+capoverso 1 occorre rispettare la distanza obbligatoria. Il passaggio dei visitatori da un settore all’altro è vietato.
 
 5.1bis
 
@@ -748,25 +841,21 @@ protezione.
 
 5.3
 
-Nelle manifestazioni con oltre 300 partecipanti, la protezione necessaria
+Nelle manifestazioni con oltre 100 partecipanti, la protezione necessaria
 deve essere definita nel piano di protezione, segnatamente mediante il rispetto della distanza obbligatoria, l’adozione di misure di protezione o, in caso
-di registrazione dei dati di contatto, la costituzione di squadre fisse o
-l’esclusione del rimescolamento tra gruppi di oltre 300 persone.
+di registrazione dei dati di contatto, la costituzione di squadre fisse o l’esclusione del rimescolamento tra gruppi di oltre 100 persone.
 
 5.4
 
-Nei settori accessibili agli ospiti delle strutture della ristorazione, compresi i
-bar e i club, in cui il consumo avviene in piedi, nonché nelle discoteche e
-nelle sale da ballo, nel settore degli ospiti, nel locale o in ciascuno dei settori
-di cui all’articolo 6 capoverso 2 possono essere presenti contemporaneamente al massimo 300 ospiti.
+Nei bar, nei club, nelle discoteche e nelle sale da ballo possono essere presenti contemporaneamente al massimo 100 ospiti nel settore degli ospiti, nel
+locale o in ciascuno dei settori di cui all’articolo 6 capoverso 1.
+13
 
-12
-
-Ordinanza COVID-19 situazione particolare
+818.101.26
 
 6
 
-818.101.26
+Lotta contro le malattie
 
 Piani di protezione per grandi manifestazioni
 
@@ -833,12 +922,13 @@ j.
 
 i provvedimenti relativi alla distribuzione di alimenti e bevande e alla ristorazione, comprese le regole concernenti la vendita di bevande alcoliche;
 
-13
+14
 
-818.101.26
+Ordinanza COVID-19 situazione particolare
+
 k.
 
-Lotta contro le malattie
+818.101.26
 
 le misure di igiene, in particolare la messa a disposizione di disinfettanti,
 pulizie periodiche, areazione;
@@ -862,4 +952,10 @@ o.
 la procedura da seguire in caso di infrazioni alle prescrizioni del piano di
 protezione da parte di visitatori e partecipanti.
 
-14
+15
+
+818.101.26
+
+16
+
+Lotta contro le malattie
