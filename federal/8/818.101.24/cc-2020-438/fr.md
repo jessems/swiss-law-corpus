@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201008-fr-pdf-a.pdf"
+version: "2020-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201019-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 8 octobre 2020)
+du 19 juin 2020 (Etat le 19 octobre 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 8 de la loi COVID-19 du 25 septembre 20201,2
@@ -903,8 +903,11 @@ Annexe 434
 
 Liste des médicaments, dispositifs médicaux et équipements
 de protection importants (biens médicaux importants)
-1. Substances actives et médicaments contenant les substances actives
-mentionnées
+1.
+
+Substances actives et médicaments contenant les substances
+actives mentionnées
+
 1. Tocilizumab
 2. Remdésivir
 3. Propofol
@@ -934,9 +937,9 @@ mentionnées
 
 16
 
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 août 2020 (RO 2020 3515). Mise à
-jour par le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis
-le 18 sept. 2020 (RO 2020 3695).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 6 oct. 2020 (Liste des biens médicaux
+importants et liste des substances actives pour le traitement du COVID-19), en vigueur
+depuis le 19 oct. 2020 (RO 2020 4129).
 
 O 3 COVID-19
 
@@ -963,7 +966,11 @@ O 3 COVID-19
 44. Immunothérapie contre le COVID-19
 45. Gaz médicaux
 
-2. Dispositifs médicaux
+2.
+
+Dispositifs médicaux au sens de l’ordonnance du 17 octobre 2001
+sur les dispositifs médicaux35
+
 1. Appareils de respiration
 2. Appareils de surveillance en médicine intensive
 3. Diagnostics in vitro («tests COVID-19», y compris les composantes
@@ -974,39 +981,61 @@ pré-analytiques et les instruments)
 7. Solutions de perfusion
 8. Set de prélèvements (tubes et écouvillons)
 
-3. Équipements de protection individuelle et autres équipements
-1. Masques de protection respiratoire
+35
+
+RS 812.213
+
 17
 
 818.101.24
 
+3.
+3.1
+
 Lutte contre les maladies
 
-2. Masques de protection
-3. Gants à usage unique
-4. Surblouses
-5. Vêtements de protection
-6. Lunettes de protection
-7. Désinfectant pour les mains
-8. Désinfectant de surfaces
-9. Articles d’hygiène en médecine intensive (p. ex. tapis médicaux absorbants,
+Équipements de protection individuelle et autres équipements
+Équipements de protection individuelle au sens de l’ordonnance
+du 25 octobre 2017 sur les EPI36
+
+1. Masques de protection respiratoire (FFP2 et FFP3)
+2. Surblouses
+3. Vêtements de protection
+4. Lunettes de protection
+5. Charlottes médicales à usage unique
+
+3.2
+
+Autres équipements
+
+1. Désinfectant pour les mains
+2. Désinfectant de surfaces
+3. Éthanol
+4. Articles d’hygiène en médecine intensive (p. ex. tapis médicaux absorbants,
 couches, entérocollecteurs rectaux, articles pour l’hygiène buccale et de la
 gorge)
-10. Éthanol
+
+36
 
 18
+
+RS 930.115
 
 O 3 COVID-19
 
 818.101.24
-Annexe 5
+Annexe 537
 (art. 21, al. 1 et 3, et 22, al. 1)
 
 Liste des substances actives pour le traitement du COVID-19
-1. Hydroxychloroquine
-2. Lopinavir/Ritonavir
-3. Remdésivir
-4. Tocilizumab i.v. en mg
+1. Remdésivir
+2. Tocilizumab
+
+37
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 6 oct. 2020 (Liste des biens médicaux
+importants et liste des substances actives pour le traitement du COVID-19), en vigueur
+depuis le 19 oct. 2020 (RO 2020 4129).
 
 19
 

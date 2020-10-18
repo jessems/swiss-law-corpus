@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "en"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201008/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201008-en-pdf-a.pdf"
+version: "2020-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201019/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201019-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ Ordinance 3
 on Measures to Combat the
 Coronavirus (COVID-19)
 (COVID-19 Ordinance 3)
-of 19 June 2020 (Status as of 8 October 2020)
+of 19 June 2020 (Status as of 19 October 2020)
 
 The Swiss Federal Council,
-based on Articles 3 and 8 of the Covid-19 Act of 25 September 20201,2
+based on Articles 3 and 8 of the COVID-19 Act of 25 September 20201,2
 ordains:
 
 Chapter 1
@@ -48,8 +48,8 @@ AS 2020 1295
 1
 SR 818.102
 2
-Amended by No I 6 of the O of 7 Oct. 2020 on Basing the Covid-19 Ordinances on the
-Covid-19 Act, in force since 8 Oct. 2020 (AS 2020 3971).
+Amended by No I 6 of the O of 7 Oct. 2020 on Basing the COVID-19 Ordinances on the
+COVID-19 Act, in force since 8 Oct. 2020 (AS 2020 3971).
 
 1
 
@@ -168,8 +168,8 @@ months that do not require a permit and do not involve gainful employment. Exemp
 Repealed by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders,
 Entry and Admission for Residence and Employment), with effect from 6 July 2020
 (AS 2020 2611).
-Repealed by Art. 6 No 1 of the Covid-19 Ordinance on International Passenger Transport
-Measures of 2 July 2020, with effect from 6 July 2020 (AS 2020 2737).
+Repealed by Art. 6 No 1 of the COVID-19 Ordinance on International Passenger
+Transport Measures of 2 July 2020, with effect from 6 July 2020 (AS 2020 2737).
 Amended by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders,
 Entry and Admission for Residence and Employment), in force since 6 July 2020
 (AS 2020 2611).
@@ -594,9 +594,9 @@ covers the following cost components:
 
 Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since
 18 Sept. 2020 (AS 2020 3695).
-Available at www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
-Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten >
-Meldeformulare.
+Available at www.bag.admin.ch > Diseases > Combating infectious diseases > Reporting
+systems for infectious diseases > Infectious diseases requiring notification > Declaration
+forms.
 
 9
 
@@ -892,7 +892,7 @@ Annex 233
 
 14
 
-Rendered obsolete by the repeal of Art. 8 (see Art. 6 No 1 of the Covid-19 Ordinance on
+Rendered obsolete by the repeal of Art. 8 (see Art. 6 No 1 of the COVID-19 Ordinance on
 International Passenger Transport Measures of 2 July 2020; AS 2020 2737).
 
 COVID-19 Ordinance 3
@@ -914,8 +914,11 @@ Annex 434
 
 List of important medicinal products, medical devices and
 protective equipment (Essential Medical Goods)
-1. Active substances or medicinal products with the listed active
+1.
+
+Active substances or medicinal products with the listed active
 substances
+
 1. Tocilizumab
 2. Remdesivir
 3. Propofol
@@ -941,18 +944,19 @@ substances
 23. Dexamethasone
 24. Co-Amoxicillin
 25. Piperacillin/Tazobactam
-26. Meropenem
 34
 
 16
 
-Amended by No I of the FOPH O of 5 Aug. 2020 (AS 2020 3515). Revised by No I of the
-O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
+Amended by No I of the FOPH O of 6 Oct. 2020 (List of important medical products and
+List of active substances for the treatment of COVID-19), in force since 19 Oct. 2020 (AS
+2020 4129).
 
 COVID-19 Ordinance 3
 
 818.101.24
 
+26. Meropenem
 27. Imipenem/Cilastatin
 28. Cefuroxime
 29. Ceftriaxone
@@ -970,10 +974,14 @@ COVID-19 Ordinance 3
 41. Vaccines against COVID-19
 42. Vaccines against influenza
 43. Vaccines against bacterial pneumonia (Prevnar 13)
-44. Covid-19 immunotherapeutics
+44. COVID-19 immunotherapeutics
 45. Medical gases
 
-2. Medical devices
+2.
+
+Medical devices within the meaning of the Medical Devices
+Ordinance of 17 October 200135
+
 1. Ventilators
 2. Monitoring equipment for intensive care
 3. In vitro diagnostics (COVID-19 tests), including pre-analytical components and
@@ -984,40 +992,62 @@ instruments
 7. Infusion solutions
 8. Test kits (tubes and swabs)
 
-3. Personal protective equipment and other equipment
-1. Respirators
-2. Protective masks
+35
+
+SR 812.213
+
 17
 
 818.101.24
 
+3.
+3.1
+
 Disease Control
 
-3. Disposable gloves
-4. Aprons
-5. Protective overalls
-6. Protective eyewear
-7. Hand disinfectants
-8. Surface disinfectants
-9. Hygiene products for intensive care (such as absorbent pads, diapers, faecal
+Personal protective equipment and other equipment
+Personal protective equipment within the meaning of the PPE
+Ordinance of 25 October 201736
 
-collectors, oral hygiene items)
-10. Ethanol
+1. Respirators (FFP2 and FFP3)
+2. Aprons
+3. Protective overalls
+4. Protective eyewear
+5. Disposable caps
+
+3.2
+
+Further equipment
+
+1. Hand disinfectants
+2. Surface disinfectants
+3. Ethanol
+4. Hygiene products for intensive care (such as absorbent pads, diapers, faecal col-
+
+lectors, oral hygiene items)
+
+36
 
 18
+
+SR 930.115
 
 818.101.24
 
 COVID-19 Ordinance 3
 
-Annex 5
-(Art. 21 para.s 1 and 3 and 22 para. 1)
+Annex 537
+(Art. 21 para.s 1 and 3, as well as 22 para. 1)
 
 List of active substances for the treatment of COVID-19
-1. Hydroxychloroquine
-2. Lopinavir/Ritonavir
-3. Remdesivir
-4. Tocilizumab i.v.in mg
+1. Remdesivir
+2. Tocilizumab
+
+37
+
+Amended by No I of the FOPH O of 6 Oct. 2020 (List of important medical products and
+List of active substances for the treatment of COVID-19), in force since 19 Oct. 2020 (AS
+2020 4129).
 
 19
 
