@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/76993/de"
+version: "2020-10-19"
+source: "https://www.lexfind.ch/tolv/192402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. September 2019)
+Vom 25. Mai 2004 (Stand 19. Oktober 2020)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 1986 1)
+gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 19861)
 und §§ 12 Absatz 1, 14 und 17 Absatz 3 des Gesetzes über die Organisation
-des Regierungsrates und der Verwaltung vom 7. Februar 1999 2)
+des Regierungsrates und der Verwaltung vom 7. Februar 19992)
 beschliesst:
 
 1. Regierungsrat
@@ -100,7 +100,7 @@ Umweltschutzgesetzgebung;
 7.*
 Verordnung über den Strassenverkehr;
 8.*
-§ 6 Verordnung über die Schifffahrt 1).
+§ 6 Verordnung über die Schifffahrt1).
 9.*
 …
 
@@ -114,6 +114,7 @@ BGS 736.12.
 b)*
 
 c)
+
 d)*
 e)*
 
@@ -139,8 +140,7 @@ entscheidet der Regierungsrat;
 2.*
 Verfügungen nach der Verordnung über den Bevölkerungsschutz und den Zivilschutz1) im Bereich des Kulturgüterschutzes.
 vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder
-von der stellvertretenden Leiterin oder vom Verwaltungsjuristen
-oder von der Verwaltungsjuristin der Administrativmassnahmen im
+von der stellvertretenden Leiterin oder vom Verwaltungsjuristen oder von der Verwaltungsjuristin der Administrativmassnahmen im
 Strassenverkehr:
 1.
 Verfügungen in Anwendung von § 8 Verordnung über den
@@ -149,7 +149,6 @@ Strassenverkehr2).
 2.2.2. Geschäftskreis des Departementes des Innern
 § 4
 Geschäftskreis des Departementes des Innern
-1
 Namens des Departementes werden unterzeichnet:
 a)
 vom Chef oder von der Chefin des Gesundheitsamtes:
@@ -169,6 +168,8 @@ des Amtes zugewiesenen Verrichtungen;
 6.*
 Bewilligungen für Fumoirs.
 
+1
+
 1)
 2)
 
@@ -183,7 +184,8 @@ b)
 vom Leiter oder von der Leiterin der Abteilung Pharmazeutischer
 Dienst:
 1.
-Verfügungen nach der Gesetzgebung über Heilmittel- und Betäubungsmittel.
+Verfügungen nach der Gesetzgebung über Heilmittel- und
+Betäubungsmittel.
 c)
 vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher
 Dienst:
@@ -194,9 +196,10 @@ einwandfreie Berufsausübung von Gesundheitsfachpersonen
 mit vollendetem 75. Altersjahr;
 1ter.* Verfügungen im Zusammenhang mit dem Umgang mit Patientendokumentationen bei Berufsaufgabe und im Todesfall;
 2.*
-Verfügungen nach der Epidemiengesetzgebung; Leichenpässe
-werden aufgrund des Sterbeortes vom Vorsteher oder der
-Vorsteherin des Oberamtes oder deren bezeichneter Stellvertretung ausgestellt;
+Verfügungen nach der Epidemiengesetzgebung entsprechend
+den Zuständigkeiten gemäss der Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung (kantonale
+Epidemienverordnung, V EpG) vom 30. April 20191); Leichenpässe werden aufgrund des Sterbeortes vom Vorsteher oder
+der Vorsteherin des Oberamtes oder deren bezeichneter Stellvertretung ausgestellt;
 3.
 Bewilligungen von Methadonprogrammen;
 4.
@@ -231,6 +234,15 @@ dbis)* vom Leiter oder von der Leiterin der Abteilung Lotterie- und Sportfonds:
 Verfügungen und Anordnungen nach den Reglementen des
 Schläflifonds, des Winkelriedfonds, des Max-Müller-Fonds und
 des Olga-Ziegler-Fonds.
+
+1)
+
+4
+
+BGS 111.1.
+
+122.218
+
 dter)* vom Departementssekretär oder von der Departementssekretärin
 oder vom Leiter oder von der Leiterin Rechtsdienst
 1.*
@@ -239,15 +251,11 @@ oder vom Leiter oder von der Leiterin Rechtsdienst
 in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
 2.*
 …
-4
-
-122.218
 2bis.* Massnahmen im Zusammenhang mit Bewilligungsentzugsund Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
 2ter.* Beschwerdeentscheide im Bereich des Notfalldienstes;
-2quater.*Beschwerdeentscheide in den Bereichen schulärztlicher Dienst
-und Schulzahnpflege;
-2quinquies.* Beschwerdeentscheide im Bereich der Ausbildungsverpflichtung in Spitälern, Heimen und bei der Spitex;
-2sexies.*Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement des Innern zuständig ist;
+2quater.*Beschwerdeentscheide in den Bereichen schulärztlicher Dienst und Schulzah
+2quinquies.*Beschwerdeentscheide im Bereich der Ausbildungsverpflichtung in Spitäle
+2sexies.* Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement des Innern zuständig ist;
 3.*
 Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe
 a des Justizvollzugsgesetzes1);
@@ -270,7 +278,8 @@ der Abschluss von Leistungsvereinbarungen;
 3.*
 die den einzelnen Leitern oder Leiterinnen der Abteilungen
 des Amtes zugewiesenen Verrichtungen.
-g)* vom Leiter oder von der Leiterin der Abteilung Soziale Förderung
+g)*
+vom Leiter oder von der Leiterin der Abteilung Soziale Förderung
 und Generationen Verfügungen und Anordnungen nach der Gesetzgebung über
 1.*
 …
@@ -294,12 +303,6 @@ das Alter;
 11.* …
 12.* Opferhilfe;
 13.* …
-gbis)* vom Leiter oder von der Leiterin der Abteilung Sozialintegration
-und Prävention Verfügungen und Anordnungen nach der Gesetzgebung über
-1.
-die Prävention (insbesondere Sucht und Gewalt);
-2.
-die Integration.
 1)
 2)
 
@@ -309,18 +312,13 @@ BGS 511.11.
 5
 
 122.218
+gbis)* vom Leiter oder von der Leiterin der Abteilung Sozialintegration
+und Prävention Verfügungen und Anordnungen nach der Gesetzgebung über
+1.
+die Prävention (insbesondere Sucht und Gewalt);
+2.
+die Integration.
 h)*
-
-i)*
-
-j)*
-
-jbis)*
-k)*
-l)*
-
-6
-
 vom Leiter oder von der Leiterin der Abteilung Soziale Organisationen und Sozialversicherungen Verfügungen und Anordnungen nach
 der Gesetzgebung über
 1.*
@@ -351,6 +349,7 @@ die Langzeitpflege (Alters- und Pflegeheime);
 16.* Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt;
 17.* Clearingstelle der Pflegefinanzierung;
 18.* Ergänzungsleistungen und Familienergänzungsleistungen.
+i)*
 vom Leiter oder von der Leiterin der Abteilung Sozialleistungen und
 Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
 1.*
@@ -361,6 +360,7 @@ Existenzsicherung Verfügungen und Anordnungen nach der Gesetzgebung über
 die Sozialhilfe;
 4.*
 Asyl und Flüchtlinge.
+j)*
 vom Vorsteher oder von der Vorsteherin des Oberamtes Verfügungen und Anordnungen nach der Gesetzgebung über
 1.*
 die Alimentenbevorschussung und das Alimenteninkasso;
@@ -372,20 +372,15 @@ Miete und Pacht;
 Vollstreckungen;
 5.*
 …
-…
-…
-vom Chef oder von der Chefin des Migrationsamtes:
-1.
-die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-2.
-die den einzelnen Leitern oder Leiterinnen der Abteilungen
-des Amtes zugewiesenen Verrichtungen;
-3.*
-…
-4.*
+jbis)* …
+k)*
 …
 
+6
+
 122.218
+l)*
+
 lbis)*
 
 lter)*
@@ -400,8 +395,21 @@ q)*
 r)*
 
 s)*
+
 2
 
+1)
+
+vom Chef oder von der Chefin des Migrationsamtes:
+1.
+die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
+2.
+die den einzelnen Leitern oder Leiterinnen der Abteilungen
+des Amtes zugewiesenen Verrichtungen;
+3.*
+…
+4.*
+…
 5.*
 …
 6.*
@@ -428,7 +436,7 @@ vom Chef oder von der Chefin Amt für Justizvollzug
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
 2.*
 Verfügungen und Entscheide in Anwendung von § 6 Absatz 1
-und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes 1);
+und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes1);
 3.*
 die den einzelnen Leitern oder Leiterinnen der Abteilungen
 des Amtes zugewiesenen Verrichtungen.
@@ -444,26 +452,23 @@ Kommandoabteilung oder vom Leiter oder der Leiterin Rechtsdienst
 der Polizei Kanton Solothurn
 1.
 Strafanträge wegen Sachbeschädigung.
-vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton Solothurn
+vom Leiter oder von der Leiterin Rechtsdienst der Polizei Kanton
+Solothurn
 1.
 Bewilligungen für private Sicherheitsdienstleistungen.
 
 …*
-
-2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
-§ 5
-1
-Namens des Departementes werden unterzeichnet:
-a)*
-…
-
-1)
 
 BGS 331.11.
 
 7
 
 122.218
+2.2.3. Geschäftskreis des Departementes für Bildung und Kultur
+§ 5
+Namens des Departementes werden unterzeichnet:
+a)*
+…
 abis)* vom Departementssekretär oder von der Departementssekretärin:
 1.
 Bewilligung des Besuchs von allgemein bildenden Schulen auf
@@ -502,7 +507,7 @@ VSG);
 11.* …
 12.* Einsatz von Stellvertretungen für Kursleiter oder Kursleiterinnen und Teilnehmer oder Teilnehmerinnen von Weiterbildungen;
 13.* Entlastung und Beurlaubung von Kursleitern oder Kursleiterinnen;
-14.* Ausnahmen von der Gestaltung der Blockzeiten (§ 10 bis Abs. 3
+14.* Ausnahmen von der Gestaltung der Blockzeiten (§ 10bis Abs. 3
 VSG);
 15.* Sonderschulmassnahmen (§ 37ter Abs. 2 VSG);
 16.* pädagogisch-therapeutische Massnahmen (§ 37octies Abs. 2
@@ -512,13 +517,13 @@ c)*
 …
 d)*
 …
+1
 
 8
 
 122.218
 2.2.4. Geschäftskreis des Finanzdepartementes
 § 6
-1
 Namens des Departementes werden unterzeichnet:
 a)
 vom Departementssekretär oder von der Departementssekretärin
@@ -530,12 +535,14 @@ Fahrzeugen;
 Beschwerdeentscheide betreffend Gebührenforderungen;
 3.*
 Zulassung zur Prüfung von Fachpersonen der Amtschreibereien.
-b)* …
+b)*
+…
 c)*
 vom Leiter oder von der Leiterin Rechtsdienst des Steueramtes:
 1.
 Genehmigung von Steuerreglementen der Gemeinden.
-d)* vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
+d)*
+vom Leiter oder von der Leiterin der Erlassabteilung oder vom Departementsekretär oder von der Departementssekretärin:
 1.
 Erlass von Steuern und Gebühren.
 e)*
@@ -546,15 +553,17 @@ f)*
 vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
 1.
 die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83
-Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht 1) beim
+Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht1) beim
 Verwaltungsgericht Beschwerde zu erheben.
-g)* vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin
+g)*
+vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin
 der Abteilung Personaldienste des Personalamts
 1.
 Verfügungen im Zusammenhang mit Anstellungsverhältnissen.
+1
+
 2.2.5. Geschäftskreis des Volkswirtschaftsdepartementes
 § 7
-1
 Namens des Departementes werden unterzeichnet:
 a)
 vom Departementssekretär oder von der Departementssekretärin
@@ -571,8 +580,9 @@ Verfügungen nach der Bundesgesetzgebung über die Energie;
 5.*
 Verfügungen nach der Gesetzgebung über das Militär und
 den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
-6.*
-…
+
+1
+
 1)
 
 SR 211.412.11.
@@ -594,6 +604,8 @@ g)
 
 10
 
+6.*
+…
 7.*
 …
 vom Departementssekretär oder von der Departementssekretärin
@@ -604,7 +616,8 @@ vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei
 oder vom Kantonsoberförster oder von der Kantonsoberförsterin
 oder vom Kreisförster oder von der Kreisförsterin:
 1.
-Verfügungen nach § 16 Absatz 3 der Verordnung über die Abfälle.
+Verfügungen nach § 16 Absatz 3 der Verordnung über die
+Abfälle.
 vom Departementssekretär oder von der Departementssekretärin,
 vom Amtsvorsteher oder von der Amtsvorsteherin:
 1.
@@ -639,8 +652,7 @@ oder von der Leiterin Bürgerrecht unterzeichnet werden;
 den Zivilstand und das Zivilstandswesen; diese Verrichtungen
 können auch vom Leiter oder von der Leiterin Zivilstand unterzeichnet werden.
 4.*
-Bestattungswesen; diese Verrichtungen können auch vom
-Leiter oder der Leiterin Gemeindeorganisation unterzeichnet
+Bestattungswesen; diese Verrichtungen können auch vom Leiter oder der Leiterin Gemeindeorganisation unterzeichnet
 werden.
 
 122.218
@@ -658,7 +670,8 @@ Empfehlungen zum Rückzug eines Gesuches;
 2.
 Entscheide über die aufschiebende Wirkung eines Gesuches;
 3.
-verfahrensleitende Verfügungen sowie verfahrensabschliessende Verfügungen, wenn kein Sachentscheid und kein Nichteintretensentscheid zu fällen ist.
+verfahrensleitende Verfügungen sowie verfahrensabschliessende Verfügungen, wenn kein Sachentscheid und kein
+Nichteintretensentscheid zu fällen ist.
 c)
 In Rechtsanwalts- und Notariatssachen
 1.
@@ -673,14 +686,13 @@ Schweigepflicht.
 d)
 Verfügungen nach der Verordnung über die juristische Grundausbildung;
 e)*
-Verfügungen über Schadenersatzbegehren aus medizinischer Staatshaftung nach § 19ter Absatz 2 des Spitalgesetzes.
+Verfügungen über Schadenersatzbegehren aus medizinischer
+Staatshaftung nach § 19ter Absatz 2 des Spitalgesetzes.
 
 3. Schlussbestimmungen
 § 8
 1
-Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 19951). Vorbehalten bleibt das Einspruchsrecht
-des Kantonsrates.
-
+Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 19951). Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 20. August 2004.
 
@@ -2349,8 +2361,10 @@ Inkrafttreten
 01.09.2019
 
 30.04.2019
+19.10.2020
 
 01.07.2019
+19.10.2020
 
 18
 
@@ -2379,6 +2393,7 @@ Element
 § 4 Abs. 1, dter),
 1bis.
 § 6 Abs. 1, g)
+§ 4 Abs. 1, c), 2.
 
 Änderung
 geändert
@@ -2429,8 +2444,10 @@ GS 2019, 8
 GS 2019, 8
 
 eingefügt
+geändert
 
 GS 2019, 13
+GS 2020, 59
 
 122.218
 * Änderungstabelle - Nach Artikel
@@ -2472,6 +2489,7 @@ Element
 1bis.
 § 4 Abs. 1, c),
 1ter.
+§ 4 Abs. 1, c), 2.
 § 4 Abs. 1, c), 2.
 § 4 Abs. 1, c), 5.
 § 4 Abs. 1, c), 6.
@@ -2636,17 +2654,20 @@ eingefügt
 GS 2019, 8
 
 20.09.2016
+19.10.2020
 19.12.2017
 21.09.2010
 30.04.2019
 17.01.2012
 
 01.01.2017
+19.10.2020
 01.03.2018
 01.01.2011
 01.09.2019
 01.04.2012
 
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -2654,6 +2675,7 @@ eingefügt
 eingefügt
 
 GS 2016, 30
+GS 2020, 59
 GS 2017, 60
 GS 2019, 8
 GS 2012, 1
