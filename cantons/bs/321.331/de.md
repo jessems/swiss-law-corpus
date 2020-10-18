@@ -1,21 +1,21 @@
 ---
 jurisdiction: "BS"
 number: "321.331"
-title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung des Coronavirus (Covid-19)"
+title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5013/show_as_json"
+version: "2020-10-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
 
 321.331
 
-Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung des Coronavirus (Covid-19)
+Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 15. September 2020 (Stand 1. Oktober 2020)
+Vom 15. Oktober 2020 (Stand 19. Oktober 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -33,35 +33,65 @@ beschliesst:
 
 <sup>1</sup> Bei der Erhebung von Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage hat die Betreiberin bzw. der Betreiber oder die Organisatorin bzw. der Organisator mittels Kontrolle des Identitätsausweises oder anderweitig die Richtigkeit der erhobenen Daten zu gewährleisten.
 
-###### § 2a Veranstaltungen mit über 100 bis 1000 Personen
+###### § 3 Maskenpflicht in öffentlich zugänglichen Innenräumen
 
-<sup>1</sup> An öffentlichen und privaten Veranstaltungen mit über 100 bis 1000 Besucherinnen und Besuchern, an welchen aufgrund der Art der Aktivität, wegen örtlicher Gegebenheiten oder aus betrieblichen oder wirtschaftlichen Gründen während einer bestimmten Dauer weder der erforderliche Abstand eingehalten noch Schutzmassnahmen ergriffen werden können, muss eine Unterteilung in Steh- oder Sitzplatzsektoren mit maximal 100 Personen vorgenommen werden und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+<sup>1</sup> In öffentlich zugänglichen Innenräumen folgender Einrichtungen und Betriebe haben alle Personen eine Gesichtsmaske zu tragen:
 
-<sup>2</sup> Ausserhalb dieser Sektoren muss, wenn die Möglichkeit der Durchmischung besteht, entweder der Mindestabstand eingehalten oder eine Gesichtsmaske getragen werden.
+- a) Verkaufslokale und Einkaufszentren;
+- b) Restaurationsbetriebe, einschliesslich Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale;
+- c) Unterhaltungs- und Freizeitbetriebe, namentlich Museen, Bibliotheken, Kinos, Konzerthäuser, Theater, Casinos, Quartier- und Jugendtreffpunkte;
+- d) Empfangs- sowie Pausenbereiche von Sportanlagen, Fitnesszentren, Schwimmbädern, Kunsteisbahnen und Wellnesszentren;
+- e) botanische und zoologische Gärten und Tierparks sowie Tierheime;
+- f) Betriebe mit personenbezogenen Dienstleistungen mit Körperkontakt wie Coiffeure, Massage- und Tattoo-Studios, Kosmetik- und Erotikbetriebe;
+- g) Dienstleistungsbetriebe wie Banken, Poststellen und Postagenturen sowie Reisebüros;
+- h) Bahnhöfe und andere Einrichtungen des öffentlichen Verkehrs;
+- i) öffentliche Verwaltung;
+- j) soziale Einrichtungen (z.B. Anlauf- oder Beratungsstellen);
+- k) Gesundheitseinrichtungen wie Spitäler, Kliniken und Arztpraxen sowie Praxen und Einrichtungen von Gesundheitsfachpersonen;
+- l) Alters- und Pflegeheime sowie Behindertenheime;
+- m) Hotels und Beherbergungsbetriebe;
+- n) Gotteshäuser und religiöse Gemeinschaftsräume.
 
-<sup>3</sup> Bei Veranstaltungen mit mehr als 100 mitwirkenden Personen besteht für diese keine Sektorbildungspflicht. Es ist ein Schutzkonzept zu erstellen. Wenn weder der erforderliche Abstand eingehalten noch Schutzmassnahmen ergriffen werden können, sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
-
-###### § 2b Restaurationsbetriebe
-
-<sup>1</sup> In Gästebereichen von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie in Diskotheken und Tanzlokalen, in welchen aufgrund der Art der Aktivität, wegen örtlicher Gegebenheiten oder aus betrieblichen oder wirtschaftlichen Gründen während einer bestimmten Dauer weder der erforderliche Abstand eingehalten noch Schutzmassnahmen ergriffen werden können, dürfen gleichzeitig höchstens 100 Gäste anwesend sein und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
-
-<sup>2</sup> Ein Restaurationsbetrieb kann mehrere räumlich getrennte Gästebereiche im Sinn von Abs. 1 betreiben.
-
-<sup>3</sup> Ausserhalb dieser Gästebereiche muss, wenn die Möglichkeit der Durchmischung besteht, entweder der Mindestabstand eingehalten oder eine Gesichtsmaske getragen werden.
-
-###### § 2c Maskenpflicht
-
-<sup>1</sup> In öffentlich zugänglichen Innenräumen von Verkaufslokalen und Einkaufszentren haben alle Personen eine Gesichtsmaske zu tragen.
-
-<sup>2</sup> In öffentlich zugänglichen Innenräumen von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie in Diskotheken und Tanzlokalen, haben die Mitarbeitenden eine Gesichtsmaske zu tragen.
-
-<sup>3</sup> Davon ausgenommen sind:
+<sup>2</sup> Davon ausgenommen sind:
 
 - a) Kinder vor ihrem 12. Geburtstag;
 - b) Personen, die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
-- c) Die Mitarbeitenden der betroffenen Einrichtung oder des betroffenen Betriebs, sofern ein wirkungsvoller Schutz vor einer Ansteckung durch spezielle Schutzvorrichtungen (z.B. Kunststoffglasscheiben) erreicht wird.
+- c) die Mitarbeitenden der betroffenen Einrichtung oder des betroffenen Betriebs, sofern ein wirkungsvoller Schutz vor einer Ansteckung durch spezielle Schutzvorrichtungen (z.B. Kunststoffglasscheiben) erreicht wird;
+- d) Gäste von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen, zur sitzenden Konsumation von Essen oder Getränken an einem Tisch;
+- e) auftretende Personen wie Referentinnen und Referenten, Künstlerinnen und Künstler, Sportlerinnen und Sportler oder Geistliche;
+- f) Personen im Rahmen von medizinischen oder kosmetischen Behandlungen sowie amtlichen oder religiösen Handlungen, die mit der Maskenpflicht unvereinbar sind.
 
-###### § 2d Veranstaltungen mit mehr als 1000 Personen
+###### § 4 Maskenpflicht in Bildungseinrichtungen
+
+<sup>1</sup> Auf Arealen und in Innenräumen aller staatlichen und privaten Schulen (einschliesslich der Tagesstrukturen), Hochschulen und anderer Bildungseinrichtungen gilt für alle Personen eine Maskentragpflicht.
+
+<sup>2</sup> Davon ausgenommen sind:
+
+- a) Schülerinnen und Schüler der Primarstufe;
+- b) Personen, die aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können;
+- c) Personen in Unterrichts- und Besprechungsräumen sowie in Betreuungsräumen der Tagesstrukturen, sofern die in den jeweiligen Schutzkonzepten vorgesehenen Massnahmen eingehalten werden.
+
+###### § 5 Restaurationsbetriebe
+
+<sup>1</sup> In Restaurationsbetrieben einschliesslich Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen ist die Konsumation in Stehbereichen unzulässig.
+
+<sup>2</sup> Die Konsumation hat sitzend an Tischen zu erfolgen und zwischen Gästegruppen ist der erforderliche Mindestabstand einzuhalten oder es sind zweckmässige Abschrankungen vorzusehen.
+
+<sup>3</sup> Ein Restaurationsbetrieb kann mehrere räumlich getrennte Sitzbereiche betreiben.
+
+<sup>4</sup> In einem Sitzbereich gemäss Abs. 3 dürfen höchstens 100 Gäste anwesend sein.
+
+<sup>5</sup> In Clubbetrieben, Diskotheken und Tanzlokalen sind insgesamt gleichzeitig höchstens 300 Personen zulässig.
+
+<sup>6</sup> In allen Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+
+###### § 6 Veranstaltungen mit höchstens 1000 Personen
+
+<sup>1</sup> Öffentliche und private Veranstaltungen mit höchstens 1000 Personen können durchgeführt werden, wenn der erforderliche Abstand eingehalten oder Schutzmassnahmen ergriffen werden können. Ist dies nicht möglich, so dürfen höchstens 50 Personen teilnehmen und es sind die Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+
+<sup>2</sup> Für mitwirkende Personen gilt die Personenobergrenze gemäss Abs. 1 nicht. Es ist für diese aber ein Schutzkonzept zu erstellen und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+
+###### § 7 Veranstaltungen mit mehr als 1000 Personen
 
 <sup>1</sup> Das Gesuch um eine Bewilligung zur Durchführung einer Grossveranstaltung im Kanton Basel-Stadt gemäss Art. 6a Abs. 1 Covid-19-Verordnung besondere Lage ist dem Gesundheitsdepartement bis spätestens drei Wochen vor der Veranstaltung einzureichen.
 
@@ -71,27 +101,27 @@ beschliesst:
 
 <sup>4</sup> Ist eine Veranstaltung zusätzlich bewilligungspflichtig, hat die Bewilligung des Gesundheitsdepartements vor dem ordentlichen Bewilligungsprozess vorzuliegen.
 
-###### § 3 Strafbestimmung
+###### § 8 Strafbestimmung
 
-<sup>1</sup> Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 2 - 2c verletzt, wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft.
+<sup>1</sup> Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 2 - 6 verletzt, wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft.
 
 *Schlussbestimmung*
 
-Diese Verordnung ist zu publizieren; sie tritt am 1. Oktober 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 2. Juli 2020 aufgehoben. Die §§ 2 - 2c gelten befristet bis zum 31. Dezember 2020.
+Diese Verordnung ist zu publizieren; sie tritt am 19. Oktober 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. September 2020 aufgehoben. Die §§ 3 - 6 gelten befristet bis zum 31. Dezember 2020.
 
-KB 23.09.2020
+KB 17.10.2020
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 15.09.2020 | 01.10.2020 | Erlass | Erstfassung | KB 23.09.2020 |
+| 15.10.2020 | 19.10.2020 | Erlass | Erstfassung | KB 17.10.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 15.09.2020 | 01.10.2020 | Erstfassung | KB 23.09.2020 |
+| Erlass | 15.10.2020 | 19.10.2020 | Erstfassung | KB 17.10.2020 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
