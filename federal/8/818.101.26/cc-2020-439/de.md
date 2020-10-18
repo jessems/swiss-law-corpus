@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201001-de-pdf-a.pdf"
+version: "2020-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201019-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bekämpfung der Covid-19-Epidemie
 818.101.26
 
 (Covid-19-Verordnung besondere Lage)
-vom 19. Juni 2020 (Stand am 1. Oktober 2020)
+vom 19. Juni 2020 (Stand am 19. Oktober 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 Absatz 2 Buchstaben a und b des Epidemiengesetzes
@@ -93,6 +93,90 @@ b.
 Luftfahrzeuge von Unternehmen mit einer Betriebsbewilligung nach Artikel
 27 oder 29 des Luftfahrtgesetzes vom 21. Dezember 19486, die im Linienoder Charterverkehr eingesetzt werden.
 
+Art. 3b7
+
+Personen in öffentlich zugänglichen Innenräumen von Einrichtungen
+und Betrieben sowie in Zugangsbereichen des öffentlichen Verkehrs
+
+1 Jede Person muss in öffentlich zugänglichen Innenräumen von Einrichtungen und
+Betrieben, in Wartebereichen von Bahn, Bus und Tram und in Bahnhöfen, Flughäfen und anderen Zugangsbereichen des öffentlichen Verkehrs eine Gesichtsmaske
+tragen.
+2 Folgende Personen sind von der Pflicht nach Absatz 1 ausgenommen:
+
+4
+
+5
+6
+7
+
+2
+
+a.
+
+Kinder vor ihrem 12. Geburtstag;
+
+b.
+
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
+
+c.
+
+Gäste in Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen, wenn sie an einem Tisch sitzen;
+
+d.
+
+Personen, die eine medizinische oder kosmetische Dienstleistung im Gesicht
+in Anspruch nehmen;
+
+e.
+
+Angehörige des Personals, sofern andere wirksame Schutzmassnahmen wie
+das Anbringen zweckmässiger Abschrankungen ergriffen werden;
+
+f.
+
+auftretende Personen wie Künstlerinnen und Künstler oder Sportlerinnen
+und Sportler, wenn das Tragen einer Maske aufgrund der Art der Aktivität
+nicht möglich ist.
+Eingefügt durch Ziff. I der V vom 2. Juli 2020 (AS 2020 2735). Fassung gemäss Ziff. I
+der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in
+Kraft seit 15. Aug. 2020 (AS 2020 3547).
+SR 745.1
+SR 748.0
+Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
+
+3 Für folgende Einrichtungen und Betriebe gilt die Pflicht nach Absatz 1 nur dann,
+wenn sie im Schutzkonzept nach Artikel 4 vorgesehen ist:
+
+a.
+
+Institutionen der familienergänzenden Kinderbetreuung;
+
+b.
+
+obligatorische Schulen, Schulen der Sekundarstufe II und der Tertiärstufe
+sowie Unterrichtsräume anderer Bildungseinrichtungen, in denen das Tragen
+einer Maske aufgrund der Art der Aktivität den Unterricht erschwert;
+
+c.
+
+Trainingsbereiche von Sport- und Fitnesseinrichtungen.
+
+4 Die Pflicht zum Tragen einer Gesichtsmaske nach Absatz 1 ändert nichts an den
+
+übrigen Massnahmen, die in den Schutzkonzepten der Betreiber und Organisatoren
+nach den Artikeln 4–6a vorgesehen sind. Namentlich ist der erforderliche Abstand
+auch beim Tragen einer Maske nach Möglichkeit einzuhalten.
+Art. 3c8
+
+Verbot von Menschenansammlungen im öffentlichen Raum
+
+Menschenansammlungen von mehr als 15 Personen im öffentlichen Raum, namentlich auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten.
+
 3. Abschnitt:
 Massnahmen betreffend öffentlich zugängliche Einrichtungen und
 Betriebe sowie Veranstaltungen
@@ -105,13 +189,6 @@ Schutzkonzept
 Bildungseinrichtungen, sowie Organisatoren von Veranstaltungen müssen ein
 Schutzkonzept erarbeiten und umsetzen.
 2 Für das Schutzkonzept gelten folgende Vorgaben:
-
-4
-
-5
-6
-
-2
 
 a.
 
@@ -128,17 +205,17 @@ Dauer weder der erforderliche Abstand eingehalten noch Schutzmassnahmen
 ergriffen werden, so muss die Erhebung von Kontaktdaten der anwesenden
 Personen nach Artikel 5 vorgesehen werden.
 
-Eingefügt durch Ziff. I der V vom 2. Juli 2020 (AS 2020 2735). Fassung gemäss Ziff. I
-der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in
-Kraft seit 15. Aug. 2020 (AS 2020 3547).
-SR 745.1
-SR 748.0
+3 Die Vorgaben nach Absatz 2 werden im Anhang näher ausgeführt. Das Eidgenössische Departement des Innern (EDI) führt diesen im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) entsprechend dem aktuellen Stand der Wissenschaften nach.
+8
 
-Covid-19-Verordnung besondere Lage
+Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
+
+3
 
 818.101.26
 
-3 Die Vorgaben nach Absatz 2 werden im Anhang näher ausgeführt. Das Eidgenössische Departement des Innern (EDI) führt diesen im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) entsprechend dem aktuellen Stand der Wissenschaften nach.
+Krankheitsbekämpfung
+
 4 Im Schutzkonzept muss eine für die Umsetzung des Konzepts und für den Kontakt
 
 mit den zuständigen Behörden verantwortliche Person bezeichnet werden.
@@ -154,56 +231,70 @@ privaten Anlässen, so muss über den Verwendungszweck informiert werden.
 2 Die
 
 Kontaktdaten müssen zwecks Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG der zuständigen kantonalen Stelle
-auf deren Anfrage hin unverzüglich weitergeleitet werden.7
+auf deren Anfrage hin unverzüglich weitergeleitet werden.9
 
 3 Die erhobenen Kontaktdaten dürfen zu keinen anderen Zwecken bearbeitet wer-
 
 den, müssen bis 14 Tage nach der Teilnahme an der Veranstaltung oder dem Besuch
 der Einrichtung oder des Betriebs aufbewahrt und anschliessend sofort vernichtet
 werden.
-Art. 6
+Art. 5a10
+
+Konsumation von Speisen und Getränken
+
+In Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen dürfen
+Speisen und Getränke nur sitzend konsumiert werden.
+Art. 611
 
 Besondere Bestimmungen für Veranstaltungen mit höchstens
-1000 Personen8
+1000 Personen
 
-1 ...9
-2 Werden bei Veranstaltungen mit über 300 und bis höchstens 1000 Besucherinnen
+1 Werden bei Veranstaltungen mit über 100 und bis höchstens 1000 Besucherinnen
 und Besuchern beziehungsweise höchstens 1000 Mitwirkenden Kontaktdaten nach
 Artikel 4 Absatz 2 Buchstabe b erhoben, so muss eine Unterteilung in Sektoren mit
-höchstens 300 Personen vorgenommen werden.10
-3 Für private Veranstaltungen mit höchstens 300 Personen, namentlich Familienan-
+höchstens 100 Personen vorgenommen werden.
+2 Für Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen), an
+denen über 15 und höchstens 100 Personen auf Einladung hin teilnehmen, gilt einzig
+Folgendes:
 
-lässe, die nicht in öffentlich zugänglichen Einrichtungen oder Betrieben stattfinden
-und bei denen die Personen den Organisatoren bekannt sind, gilt einzig Artikel 3
-und die Pflicht zur Bezeichnung einer für die Einhaltung der Empfehlungen des
-BAG zu Hygiene und Verhalten verantwortlichen Person. Können weder der empfohlene Abstand eingehalten noch Schutzmassnahmen getroffen werden, so gilt für
-den Organisator die Pflicht zur Weitergabe der Kontaktdaten der anwesenden Personen nach Artikel 5 Absatz 2.11
-7
-8
 9
 10
 11
 
-Fassung gemäss Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
-1. Okt. 2020 (AS 2020 3679).
-Fassung gemäss Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
-1. Okt. 2020 (AS 2020 3679).
-Galt bis zum 30. Sept. 2020. Siehe Art. 15 Abs. 4 hiernach.
-Fassung gemäss Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
-1. Okt. 2020 (AS 2020 3679).
-Fassung gemäss Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
-1. Okt. 2020 (AS 2020 3679).
+4
 
-3
+a.
+
+Der Organisator muss:
+1. die Kontaktdaten der teilnehmenden Personen nach Artikel 5 erheben;
+2. die Einhaltung der Massnahmen nach Buchstaben b und c gewährleisten.
+
+b.
+
+Speisen und Getränke dürfen nur sitzend konsumiert werden.
+
+c.
+
+Die teilnehmenden Personen müssen eine Gesichtsmaske tragen, es sei denn,
+sie befinden sich an ihrem Sitzplatz für die Konsumation von Essen oder
+Fassung gemäss Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
+1. Okt. 2020 (AS 2020 3679).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
+
+Covid-19-Verordnung besondere Lage
 
 818.101.26
 
-Krankheitsbekämpfung
+Getränken; es gelten zudem die Ausnahmen nach Artikel 3b Absatz 2 Buchstaben a, b und f.
+3 Private Veranstaltungen mit mehr als 100 Personen unterliegen der Pflicht zur
 
-4 …12
-5 Für Veranstaltungen mit bis zu 30 Personen gilt einzig Artikel 3.
+Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 4 und dürfen nur in
+öffentlich zugänglichen Einrichtungen und Betrieben durchgeführt werden.
+4 Für Veranstaltungen mit höchstens 15 Personen, seien sie privat oder nicht, gilt
+einzig Artikel 3.
 
-Art. 6a13
+Art. 6a12
 
 Besondere Bestimmungen für Grossveranstaltungen
 
@@ -238,6 +329,9 @@ will, kann dies in einem einzigen Gesuch beantragen.
 5 Die Kantone widerrufen eine erteilte Bewilligung oder erlassen zusätzliche Ein-
 
 schränkungen, wenn:
+
+12
+
 a.
 
 sich die epidemiologische Lage so verschlechtert, dass die Durchführung der
@@ -247,32 +341,28 @@ b.
 
 ein Organisator mehrerer gleichartiger Veranstaltungen die im Schutzkonzept vorgesehenen Massnahmen an einer bereits durchgeführten Veranstaltung nicht eingehalten hat und nicht gewährleisten kann, dass die Massnahmen zukünftig eingehalten werden.
 
-6 Nationale Branchenverbände können ihre Rahmenschutzkonzepte der zuständigen
-
-Bundesstelle zur Konsultation vorlegen.
-
-12
-13
-
-4
-
-Aufgehoben durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), mit Wirkung
-seit 1. Okt. 2020 (AS 2020 3679).
 Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
 1. Okt. 2020 (AS 2020 3679).
 
-Covid-19-Verordnung besondere Lage
-
-Art. 6b14
+5
 
 818.101.26
+
+Krankheitsbekämpfung
+
+6 Nationale Branchenverbände können ihre Rahmenschutzkonzepte der zuständigen
+
+Bundesstelle zur Konsultation vorlegen.
+Art. 6b13
 
 Zusätzliche Vorgaben für Wettkampfspiele in professionellen Ligen
 
 Für Wettkampfspiele von Mannschaften einer Liga mit überwiegend professionellem Spielbetrieb mit mehr als 1000 Zuschauerinnen und Zuschauern muss das
 Schutzkonzept nach Artikel 6a Absatz 3 Buchstabe c Folgendes vorsehen:
 
-14
+13
+
+6
 
 a.
 
@@ -315,20 +405,17 @@ die Einhaltung des Schutzkonzepts durch die Zuschauerinnen und Zuschauer nicht g
 f.
 
 Es dürfen keine Platzkontingente an Anhängerinnen und Anhänger der Gästemannschaft verkauft oder abgegeben werden.
+Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
+1. Okt. 2020 (AS 2020 3679).
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
 
 g.
 
 Das Personal, das mit Zuschauerinnen und Zuschauern Kontakt hat, muss
 bezüglich der Umsetzung der Massnahmen geschult werden.
-
-Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
-1. Okt. 2020 (AS 2020 3679).
-
-5
-
-818.101.26
-
-Krankheitsbekämpfung
 
 h.
 
@@ -345,7 +432,7 @@ j.
 Widerhandlungen von Zuschauerinnen und Zuschauern gegen die im
 Schutzkonzept vorgesehenen Massnahmen muss in angemessener Weise begegnet werden.
 
-Art. 6c15
+Art. 6c14
 
 Besondere Bestimmungen für politische und zivilgesellschaftliche
 Kundgebungen
@@ -365,7 +452,7 @@ Art. 7
 Erleichterungen durch die Kantone
 
 Die zuständige kantonale Behörde kann Erleichterungen gegenüber den Vorgaben
-nach Artikel 4 Absätze 2–4 sowie den Artikeln 5 und 6 bewilligen, wenn:
+nach Artikel 4 Absätze 2–4 sowie den Artikeln 5, 5a und 6 bewilligen, wenn:15
 a.
 
 überwiegende öffentliche Interessen dies gebieten; und
@@ -386,23 +473,26 @@ nachrichtigt werden müssen, derart, dass diese Massnahme nicht praktikabel ist,
 kann der Kanton für eine begrenzte Zeit vorsehen, dass die Anzahl Gäste, Besucherinnen und Besucher oder Teilnehmerinnen und Teilnehmer in Einrichtungen und
 Betrieben sowie an Veranstaltungen über die Vorgaben dieser Verordnung hinaus
 beschränkt wird.
+
+14
+15
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
+1. Okt. 2020 (AS 2020 3679).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
+
+7
+
+818.101.26
+
+Krankheitsbekämpfung
+
 2 Kommt es örtlich begrenzt zu einer hohen Anzahl von Infektionen oder droht eine
 solche unmittelbar, so kann der Kanton für eine begrenzte Zeit regional geltende
 Massnahmen nach Artikel 40 EpG treffen. Er hört vorgängig das BAG an und
 informiert dieses über die getroffene Massnahme.
 
-15
-
-6
-
-Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
-1. Okt. 2020 (AS 2020 3679).
-
-Covid-19-Verordnung besondere Lage
-
 Art. 9
-
-818.101.26
 
 Kontrolle und Mitwirkungspflichten
 
@@ -435,14 +525,35 @@ gemäss dem STOP-Prinzip (Substitution, technische Massnahmen, organisatorische
 Massnahmen, persönliche Schutzausrüstung) zu treffen, namentlich die Möglichkeit
 von Homeoffice, die physische Trennung, getrennte Teams oder das Tragen von
 Masken.
+3 Die Arbeitgeber beachten die Empfehlungen des BAG betreffend die Erfüllung der
 
+Arbeitsverpflichtungen von zu Hause aus16.17
 Art. 11
 
 Vollzug, Kontrollen und Mitwirkungspflichten
 
 1 In Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsge-
 
-setzes vom 13. März 196416 obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 198117 über die
+setzes vom 13. März 196418 obliegt der Vollzug von Artikel 10 den Vollzugsbehör-
+
+16
+
+17
+18
+
+8
+
+Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche,
+Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Neues Coronavirus >
+So schützen wir uns.
+Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
+SR 822.11
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
+
+den des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 198119 über die
 Unfallversicherung.
 2 Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten
 
@@ -453,18 +564,6 @@ Räumlichkeiten und Örtlichkeiten gewähren.
 4 Die Anordnungen der zuständigen Vollzugsbehörden bei deren Kontrollen vor Ort
 
 sind unverzüglich umzusetzen.
-
-16
-17
-
-SR 822.11
-SR 832.20
-
-7
-
-818.101.26
-
-Krankheitsbekämpfung
 
 5. Abschnitt:
 Meldepflicht der Kantone betreffend die Kapazitäten in der
@@ -498,28 +597,28 @@ f.
 maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von Covid-19-Patientinnen und -Patienten, die von ihren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
 
 6. Abschnitt: Strafbestimmungen
-Art. 1318
+Art. 1320
 Mit Busse wird bestraft, wer:
 
-18
+19
+20
 
-8
+SR 832.20
+Fassung gemäss Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
+1. Okt. 2020 (AS 2020 3679).
 
-a.
+9
 
-als Betreiber oder Organisator vorsätzlich seine Verpflichtungen nach Artikel 4 Absätze 1 und 2, Artikel 6 Absätze 2 und 3 oder Artikel 6b nicht einhält;
+818.101.26
 
+Krankheitsbekämpfung
+
+a.21 als Betreiber oder Organisator vorsätzlich seine Verpflichtungen nach Artikel 4 Absätze 1 und 2, Artikel 5a, Artikel 6 Absätze 1–3 oder Artikel 6b
+nicht einhält;
 b.
 
 eine Grossveranstaltung nach Artikel 6a ohne die erforderliche Bewilligung
 oder abweichend vom bewilligten Schutzkonzept durchführt.
-
-Fassung gemäss Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
-1. Okt. 2020 (AS 2020 3679).
-
-Covid-19-Verordnung besondere Lage
-
-818.101.26
 
 7. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -527,7 +626,7 @@ Art. 14
 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-...19
+...22
 Art. 15
 
 Inkrafttreten und Geltungsdauer
@@ -537,30 +636,33 @@ Inkrafttreten und Geltungsdauer
 00.00 Uhr in Kraft.
 2 Artikel 6 Absatz 4 und Artikel 14 Ziffer 2 treten am 20. Juni 2020 um 00.00 Uhr in
 Kraft.
-3 ...20
-4 Die Artikel 6 Absatz 1 und 13 Buchstabe b gelten bis zum 30. September 2020.21
-5 In Abweichung von Absatz 4 gilt Artikel 13 Buchstabe b unbefristet.22
+3 ...23
+4 Die Artikel 6 Absatz 124 und 13 Buchstabe b gelten bis zum 30. September 2020.25
+5 In Abweichung von Absatz 4 gilt Artikel 13 Buchstabe b unbefristet.26
 
-19
-20
 21
 22
+23
+24
+25
+26
 
+10
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
 Die Änderungen können unter AS 2020 2213 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
 Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
+Art. 6 Abs. 1 hat heute eine neue unbefristete Fassung.
 Eingefügt durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
 Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
 Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
 1. Okt. 2020 (AS 2020 3679).
 
-9
+Covid-19-Verordnung besondere Lage
 
 818.101.26
-
-Krankheitsbekämpfung
-
-Anhang23
+Anhang27
 (Art. 4 Abs. 3 und 5 Abs. 1)
 
 Vorgaben für Schutzkonzepte
@@ -604,16 +706,17 @@ beispielsweise über eine allfällige Pflicht zum Tragen einer Gesichtsmaske,
 die Erhebung von Kontaktdaten oder ein Verbot, sich von einem Sektor der
 Veranstaltung in einen anderen zu begeben.
 
-23
+27
 
-10
+Bereinigt gemäss Ziff. II der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020
+3679) und 18. Okt. 2020 (Maskentragpflicht; Homeoffice-Empfehlung), in Kraft seit 19.
+Okt. 2020 (AS 2020 4159).
 
-Bereinigt gemäss Ziff. II der V vom 2. Sept. 2020 (Grossveranstaltungen), in Kraft seit
-1. Okt. 2020 (AS 2020 3679).
-
-Covid-19-Verordnung besondere Lage
+11
 
 818.101.26
+
+Krankheitsbekämpfung
 
 2
 
@@ -648,8 +751,9 @@ Im Sitzplatzbereich sind in Abweichung von Ziffer 3.1 die Plätze so anzuordnen 
 
 3.3
 
-In Gästebereichen in Restaurationsbetrieben einschliesslich Bar- und Clubbetrieben, in denen die Konsumation sitzend an Tischen erfolgt, sind die
-Gästegruppen an den einzelnen Tischen so zu platzieren, dass der erforderliche Abstand zwischen den einzelnen Gruppen eingehalten wird.
+In Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen
+sind die Gästegruppen an den einzelnen Tischen so zu platzieren, dass der
+erforderliche Abstand zwischen den einzelnen Gruppen eingehalten wird.
 
 3.4
 
@@ -685,11 +789,12 @@ Kontakte mit an Covid-19 erkrankten Personen gab.
 4.3
 
 Kontaktdaten können insbesondere über Reservations- oder Mitgliedersysteme oder mittels Kontaktformular erhoben werden.
-11
+
+12
+
+Covid-19-Verordnung besondere Lage
 
 818.101.26
-
-Krankheitsbekämpfung
 
 4.4
 
@@ -698,11 +803,9 @@ a. Name, Vorname, Wohnort und Telefonnummer;
 b. bei Betrieben, namentlich Restaurationsbetrieben und Kinos, und bei
 Veranstaltungen mit Sitzplätzen: die entsprechende Sitzplatz- oder
 Tischnummer;
-c. in Gästebereichen von Restaurationsbetrieben einschliesslich Bar- und
-Clubbetrieben, in denen die Konsumation stehend erfolgt, sowie in
-Diskotheken und Tanzlokalen: die Ankunfts- und Weggangszeit;
-d. bei Veranstaltungen ohne Sitzplätze mit mehr als 300 Personen: der
-Sektor nach Artikel 6 Absatz 2, in dem sich die Person aufhalten wird.
+c. in Diskotheken und Tanzlokalen: die Ankunfts- und Weggangszeit;
+d. bei Veranstaltungen ohne Sitzplätze mit mehr als 100 Personen: der
+Sektor nach Artikel 6 Absatz 1, in dem sich die Person aufhalten wird.
 
 4.4bis
 
@@ -711,10 +814,8 @@ Der Betreiber oder Organisator hat durch geeignete Vorkehren sicherzustellen, da
 4.5
 
 Bei Familien oder anderen Gruppen mit untereinander bekannten Personen
-sowie in Gästebereichen in Restaurationsbetrieben einschliesslich Bar- und
-Clubbetrieben, in denen die Konsumation sitzend an Tischen erfolgt, genügt
-die Erfassung der Kontaktdaten nur einer Person der betreffenden Familie
-oder Gruppe.
+sowie in Restaurations-, Bar- und Clubbetrieben genügt die Erfassung der
+Kontaktdaten nur einer Person der betreffenden Familie oder Gruppe.
 
 4.6
 
@@ -725,12 +826,12 @@ der Daten gewährleisten.
 5
 
 Besondere Massnahmen bei Veranstaltungen mit mehr
-als 300 Personen
+als 100 Personen
 
 5.1
 
-Bei Veranstaltungen mit mehr als 300 Besucherinnen und Besuchern muss
-zwischen den Sektoren nach Artikel 6 Absatz 2 der erforderliche Abstand
+Bei Veranstaltungen mit mehr als 100 Besucherinnen und Besuchern muss
+zwischen den Sektoren nach Artikel 6 Absatz 1 der erforderliche Abstand
 eingehalten werden. Ein Wechsel der Besucherinnen und Besucher von einem Sektor in den anderen ist verboten.
 
 5.1bis
@@ -747,23 +848,19 @@ Pausenbereiche von Besucherinnen und Besuchern aus allen Sektoren genutzt werden
 
 5.3
 
-Bei Veranstaltungen mit mehr als 300 mitwirkenden Personen ist der erforderliche Schutz im Schutzkonzept auszuweisen, namentlich durch die Einhaltung des erforderlichen Abstands, das Treffen von Schutzmassnahmen
-oder, sollen Kontaktdaten erhoben werden, durch die Bildung von beständi-
+Bei Veranstaltungen mit mehr als 100 mitwirkenden Personen ist der erforderliche Schutz im Schutzkonzept auszuweisen, namentlich durch die Einhaltung des erforderlichen Abstands, das Treffen von Schutzmassnahmen
+oder, sollen Kontaktdaten erhoben werden, durch die Bildung von beständigen Teams oder die Verhinderung der Durchmischung von Gruppen mit
+mehr als 100 Personen.
 
-12
-
-Covid-19-Verordnung besondere Lage
+13
 
 818.101.26
 
-gen Teams oder die Verhinderung der Durchmischung von Gruppen mit
-mehr als 300 Personen.
+Krankheitsbekämpfung
+
 5.4
 
-In Gästebereichen von Restaurationsbetrieben einschliesslich Bar- und Clubbetrieben, in denen die Konsumation stehend erfolgt, sowie in Diskotheken
-und Tanzlokalen dürfen gleichzeitig höchstens 300 Gäste im betreffenden
-Gästebereich, im Lokal oder in einem Sektor im Sinne von Artikel 6 Absatz
-2 anwesend sein.
+In Bar- und Clubbetrieben, Diskotheken und Tanzlokalen dürfen gleichzeitig höchstens 100 Gäste im betreffenden Gästebereich, im Lokal oder in einem Sektor im Sinne von Artikel 6 Absatz 1 anwesend sein.
 
 6
 
@@ -810,16 +907,16 @@ f.
 die Einschränkungen betreffend die Besetzung der Sitzplätze, insbesondere
 die Anzahl zur Verfügung gestellter Sitzplätze und die freizulassenden Sitzplätze;
 
-13
-
-818.101.26
-
-Krankheitsbekämpfung
-
 g.
 
 das Vorgehen zur Erhebung der Kontaktdaten der Besucherinnen und Besucher und der Mitwirkenden, einschliesslich Sitzplatznummern und Sektorenbezeichnungen, sowie der Massnahmen zur Gewährleistung der Korrektheit der erhobenen Daten und der Einhaltung der datenschutzrechtlichen
 Vorgaben;
+
+14
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
 
 h.
 
@@ -859,4 +956,10 @@ o.
 das Vorgehen bei Widerhandlungen von Besucherinnen und Besuchern und
 Mitwirkenden gegen die Vorgaben des Schutzkonzepts.
 
-14
+15
+
+818.101.26
+
+16
+
+Krankheitsbekämpfung
