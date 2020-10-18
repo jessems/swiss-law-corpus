@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201008-de-pdf-a.pdf"
+version: "2020-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201019-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Coronavirus (Covid-19)
 818.101.24
 
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 8. Oktober 2020)
+vom 19. Juni 2020 (Stand am 19. Oktober 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 8 des Covid-19-Gesetzes vom 25. September 20201,2
@@ -856,11 +856,14 @@ Einschränkungen des grenzüberschreitenden Personenverkehrs
 Krankheitsbekämpfung
 
 Anhang 434
-(Art. 11 Abs. 1, 19 Abs. 1 und 21 Abs. 2)
+(Art. 11 Abs. 1, 19 Abs. 1 sowie 21 Abs. 2)
 
 Liste der wichtigen Arzneimittel, Medizinprodukte
 und Schutzausrüstungen (wichtige medizinische Güter)
-1. Wirkstoffe sowie Arzneimittel mit den aufgeführten Wirkstoffen
+1.
+
+Wirkstoffe sowie Arzneimittel mit den aufgeführten Wirkstoffen
+
 1. Tocilizumab
 2. Remdesivir
 3. Propofol
@@ -891,9 +894,8 @@ und Schutzausrüstungen (wichtige medizinische Güter)
 
 16
 
-Fassung gemäss Ziff. I der V des BAG vom 5. Aug. 2020 (AS 2020 3515). Bereinigt
-gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit
-18. Sept. 2020 (AS 2020 3695).
+Fassung gemäss Ziff. I der V des BAG vom 6. Okt. 2020 (Liste der wichtigen medizinischen Güter und Liste der Wirkstoffe zur Behandlung von Covid-19), in Kraft seit
+19. Okt. 2020 (AS 2020 4129).
 
 Covid-19-Verordnung 3
 
@@ -919,7 +921,11 @@ Covid-19-Verordnung 3
 44. Covid-19-Immun-Therapeutika
 45. Medizinalgase
 
-2. Medizinprodukte
+2.
+
+Medizinprodukte im Sinne der Medizinprodukteverordnung
+vom 17. Oktober 200135
+
 1. Beatmungsgeräte
 2. Überwachungsgeräte in der Intensivmedizin
 3. In-vitro-Diagnostika («Covid-19-Tests», einschliesslich präanalytische
@@ -930,40 +936,60 @@ Bestandteile und Instrumente)
 7. Infusionslösungen
 8. Probenahme-Kits (Röhrchen und Tupfer)
 
-3. Persönliche Schutzausrüstungen und weitere Ausrüstung
-1. Atemschutzmasken
-2. Schutzmasken
+35
+
+SR 812.213
+
 17
 
 818.101.24
 
+3.
+3.1
+
 Krankheitsbekämpfung
 
-3. Einweghandschuhe
-4. Überschürzen
-5. Schutzanzüge
-6. Schutzbrillen
-7. Hände-Desinfektionsmittel
-8. Flächen-Desinfektionsmittel
-9. Hygieneartikel in der Intensivmedizin (z. B. absorbierende Unterlagen, Windeln,
+Persönliche Schutzausrüstungen und weitere Ausrüstung
+Persönliche Schutzausrüstungen im Sinne
+der PSA-Verordnung vom 25. Oktober 201736
 
-Rectalkollektoren, Artikel zur Mund- und Rachenhygiene)
-10. Ethanol
+1. Atemschutzmasken (FFP2 und FFP3)
+2. Überschürzen
+3. Schutzanzüge
+4. Schutzbrillen
+5. Einwegkopfhauben
+
+3.2
+
+Weitere Ausrüstung
+
+1. Hände-Desinfektionsmittel
+2. Flächen-Desinfektionsmittel
+3. Ethanol
+4. Hygieneartikel in der Intensivmedizin (z. B. absorbierende Unterlagen, Windeln,
+Rectalkollektoren, Artikel zur Mund- und Rachenhygiene
+
+36
 
 18
+
+SR 930.115
 
 818.101.24
 
 Covid-19-Verordnung 3
 
-Anhang 5
+Anhang 537
 (Art. 21 Abs. 1 und 3 sowie 22 Abs. 1)
 
 Liste der Wirkstoffe für die Behandlung von Covid-19
-1. Hydroxychloroquine
-2. Lopinavir/Ritonavir
-3. Remdesivir
-4. Tocilizumab i.v.in mg
+1. Remdesivir
+2. Tocilizumab
+
+37
+
+Fassung gemäss Ziff. I der V des BAG vom 6. Okt. 2020 (Liste der wichtigen medizinischen Güter und Liste der Wirkstoffe zur Behandlung von Covid-19), in Kraft seit
+19. Okt. 2020 (AS 2020 4129).
 
 19
 
