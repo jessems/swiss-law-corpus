@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.430"
 title: "Verordnung über die Viehverpfändung"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/3038/de"
+version: "2020-10-19"
+source: "https://www.lexfind.ch/tolv/227130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/958"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ Kanton Appenzell Innerrhoden
 211.430
 
 Verordnung über die Viehverpfändung *
-vom 3. Juni 1918 (Stand 1. Dezember 2014)
+(VVP)
+vom 3. Juni 1918 (Stand 19. Oktober 2020)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 in Ausführung von Art. 885 des Schweizerischen Zivilgesetzbuches vom
 10. Dezember 1907 (ZGB), der Verordnung betreffend die Viehverpfändung
@@ -24,7 +25,8 @@ beschliesst:
 
 l. Allgemeine Bestimmung
 Art. 1
-Der Grosse Rat kann Geldinstitute und Genossenschaften, welche vertrauenswürdig sind und sich verpflichten, keine Bürgschaften, Solidar-Verbindlichkeiten und ähnliche Sicherheiten neben dem Viehpfandrechte anzunehmen, zum Abschlusse von Viehverschreibungen ermächtigen.
+Das Volkswirtschaftsdepartement führt ein Register über die ermächtigten
+Geldinstitute und Genossenschaften. *
 1
 
 2
@@ -46,20 +48,21 @@ eines für den Bezirk Oberegg.
 Mit den Funktionen des Verschreibungsamtes werden die betreffenden Betreibungsämter betraut.
 2
 
+Art. 3 *
+Die Aufsichtsbehörde für Schuldbetreibung und Konkurs führt die Aufsicht
+über die Geschäftsführung des Verschreibungsamts. *
 1
+
 * vgl. Änderungstabelle am Schluss des Erlasses
 
+1
+
 211.430
+2
 
 Kanton Appenzell Innerrhoden
 
-Art. 3 *
-Die Aufsicht über die bei den Viehverpfändungen mitwirkenden Organe
-(Grundbuchämter, Betreibungs- und Konkursämter usw.) übt die Standeskommission aus. Sie kontrolliert alljährlich die Geschäftsführung der Verschreibungsämter und erstattet dem eidgenössischen Justiz- und Polizeidepartement Bericht.
-1
-
-Die Standeskommission erteilt den Organen der Viehverpfändung Weisungen und beschafft die nötigen Bücher und Formulare.
-2
+…*
 
 Art. 4 *
 
@@ -158,6 +161,46 @@ geändert
 
 -
 
+19.10.2020
+
+19.10.2020
+
+Erlasstitel
+
+geändert
+
+2020-35
+
+19.10.2020
+
+19.10.2020
+
+Art. 1 Abs. 1
+
+geändert
+
+2020-35
+
+19.10.2020
+
+19.10.2020
+
+Art. 3 Abs. 1
+
+geändert
+
+2020-35
+
+19.10.2020
+
+19.10.2020
+
+Art. 3 Abs. 2
+
+aufgehoben
+
+2020-35
+
 3
 
 211.430
@@ -195,6 +238,16 @@ geändert
 
 -
 
+Erlasstitel
+
+19.10.2020
+
+19.10.2020
+
+geändert
+
+2020-35
+
 Ingress
 
 23.06.2003
@@ -214,6 +267,16 @@ Ingress
 geändert
 
 -
+
+Art. 1 Abs. 1
+
+19.10.2020
+
+19.10.2020
+
+geändert
+
+2020-35
 
 Art. 1 Abs. 2
 
@@ -234,6 +297,26 @@ Art. 3
 geändert
 
 -
+
+Art. 3 Abs. 1
+
+19.10.2020
+
+19.10.2020
+
+geändert
+
+2020-35
+
+Art. 3 Abs. 2
+
+19.10.2020
+
+19.10.2020
+
+aufgehoben
+
+2020-35
 
 Art. 4
 
