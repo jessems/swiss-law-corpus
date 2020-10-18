@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201008-it-pdf-a.pdf"
+version: "2020-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201019-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 8 ottobre 2020)
+del 19 giugno 2020 (Stato 19 ottobre 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 8 della legge COVID-19 del 25 settembre 20201,2
@@ -880,8 +880,11 @@ Allegato 434
 
 Elenco dei medicamenti, dei dispositivi medici e dei dispositivi
 di protezione importanti (materiale medico importante)
-1. Principi attivi nonché medicamenti contenenti i principi attivi
-elencati
+1.
+
+Principi attivi nonché medicamenti contenenti
+i principi attivi elencati
+
 1. Tocilizumab
 2. Remdesivir
 3. Propofol
@@ -911,9 +914,9 @@ elencati
 
 16
 
-Nuovo testo giusta il n. I dell’O dell’UFSP del 5 ago. 2020 (RU 2020 3515). Aggiornato
-dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020
-(RU 2020 3695).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 19 ott. 2020 (Elenco del materiale medico
+importante e elenco dei principi attivi per il trattamento del COVID-19), in vigore dal 19
+ott. 2020 (RU 2020 4129).
 
 Ordinanza 3 COVID-19
 
@@ -934,13 +937,17 @@ Ordinanza 3 COVID-19
 38. Clonidina
 39. Amiodarone
 40. Furosemide
-41. Vaccini contro la COVID-19
+41. Vaccini contro il COVID-19
 42. Vaccino antinfluenzale
 43. Vaccino contro la polmonite batterica (Prevenar 13)
-44. Immunoterapia contro la COVID-19
+44. Immunoterapia contro il COVID-19
 45. Gas medicinali
 
-2. Dispositivi medici
+2.
+
+Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 200135
+relativa ai dispositivi medici
+
 1. Respiratori
 2. Apparecchi di monitoraggio per la medicina intensiva
 3. Dispositivi medico-diagnostici in vitro («test COVID-19», inclusi i componenti
@@ -951,38 +958,60 @@ preanalitici e gli strumenti)
 7. Soluzioni per infusioni
 8. Set per i prelievi (tubi e tamponi)
 
-3. Dispositivi di protezione individuale e altri dispositivi
-1. Mascherine di protezione delle vie respiratorie
+35
+
+RS 812.213
+
 17
 
 818.101.24
 
+3.
+3.1
+
 Lotta contro le malattie
 
-2. Mascherine di protezione
-3. Guanti monouso
-4. Camici protettivi
-5. Indumenti protettivi
-6. Occhiali protettivi
-7. Disinfettanti per le mani
-8. Disinfettanti per le superfici
-9. Articoli d’igiene per la medicina intensiva (p. es. traverse assorbenti, pannolini
+Dispositivi di protezione individuale e altri dispositivi
+Dispositivi di protezione individuale ai sensi dell’ordinanza
+del 25 ottobre 201736 sui DPI
+
+1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
+2. Camici protettivi
+3. Indumenti protettivi
+4. Occhiali protettivi
+5. Cuffie chirurgiche monouso
+
+3.2
+
+Altri dispositivi
+
+1. Disinfettanti per le mani
+2. Disinfettanti per le superfici
+3. Etanolo
+4. Articoli d’igiene per la medicina intensiva (p. es. traverse assorbenti, pannolini
 per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaringeo)
-10. Etanolo
+
+36
 
 18
+
+RS 930.115
 
 Ordinanza 3 COVID-19
 
 818.101.24
-Allegato 5
+Allegato 537
 (art. 21 cpv. 1 e 3, 22 cpv. 1)
 
-Elenco dei principi attivi per il trattamento della COVID-19
-1. Idrossiclorochina
-2. Lopinavir/Ritonavir
-3. Remdesivir
-4. Tocilizumab somm. intravenosa in mg
+Elenco dei principi attivi per il trattamento del COVID-19
+1. Remdesivir
+2. Tocilizumab
+
+37
+
+Nuovo testo giusta il n. I dell’O dell’UFSP del 19 ott. 2020 (Elenco del materiale medico
+importante e elenco dei principi attivi per il trattamento del COVID-19), in vigore dal 19
+ott. 2020 (RU 2020 4129).
 
 19
 
