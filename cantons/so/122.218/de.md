@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4839/show_as_json"
+version: "2020-10-19"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.09.2019)
+Vom 25.05.2004 (Stand 19.10.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -97,7 +97,7 @@ beschliesst:
   -  Verfügungen im Bereich der Spitalaufenthalte nach der Gesetzgebung über die Krankenversicherung;
   -  Verfügungen betreffend den ärztlichen Nachweis für eine einwandfreie Berufsausübung von Gesundheitsfachpersonen mit vollendetem 75. Altersjahr;
   -  Verfügungen im Zusammenhang mit dem Umgang mit Patientendokumentationen bei Berufsaufgabe und im Todesfall;
-  -  Verfügungen nach der Epidemiengesetzgebung; Leichenpässe werden aufgrund des Sterbeortes vom Vorsteher oder der Vorsteherin des Oberamtes oder deren bezeichneter Stellvertretung ausgestellt;
+  -  Verfügungen nach der Epidemiengesetzgebung entsprechend den Zuständigkeiten gemäss der Verordnung über den Vollzug der eidgenössischen Epidemiengesetzgebung (kantonale Epidemienverordnung, V EpG) vom 30. April 2019[^6]; Leichenpässe werden aufgrund des Sterbeortes vom Vorsteher oder der Vorsteherin des Oberamtes oder deren bezeichneter Stellvertretung ausgestellt;
   -  Bewilligungen von Methadonprogrammen;
   -  Bewilligungen für ärztliche Verschreibung von Heroin;
   -  …
@@ -122,8 +122,8 @@ beschliesst:
   -  Beschwerdeentscheide in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
   -  Beschwerdeentscheide im Bereich der Ausbildungsverpflichtung in Spitälern, Heimen und bei der Spitex;
   -  Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement des Innern zuständig ist;
-  -  Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^6];
-  -  Beschwerdeentscheide im Rahmen von § 50 Absatz 1 des Gesetzes über die Kantonspolizei[^7];
+  -  Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^7];
+  -  Beschwerdeentscheide im Rahmen von § 50 Absatz 1 des Gesetzes über die Kantonspolizei[^8];
   -  Bewilligungen zur Aussage vor Gericht; diese Verrichtungen können auch vom juristischen Sekretär oder der juristischen Sekretärin übernommen werden;
   -  Aufsichtsbeschwerdeentscheide.
 - e)\* …
@@ -199,7 +199,7 @@ beschliesst:
 - o)\* …
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^8];
+  -  Verfügungen und Entscheide in Anwendung von § 6 Absatz 1 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes[^9];
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
 - q)\* von der Leitung der Justizvollzugsanstalt Solothurn, von der Leitung der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe:
   -  Strafanträge wegen Sachbeschädigung.
@@ -259,7 +259,7 @@ beschliesst:
 - e)\* vom Chef oder von der Chefin des Amtes für Finanzen
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 - f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
-  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^9] beim Verwaltungsgericht Beschwerde zu erheben.
+  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^10] beim Verwaltungsgericht Beschwerde zu erheben.
 - g)\* vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin der Abteilung Personaldienste des Personalamts
   -  Verfügungen im Zusammenhang mit Anstellungsverhältnissen.
 
@@ -322,7 +322,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^10]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^11]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -552,6 +552,7 @@ GS 99, 156
 | 30.04.2019 | 01.09.2019 | § 4 Abs. 1, c<sup>bis</sup>) | eingefügt | GS 2019, 8 |
 | 30.04.2019 | 01.09.2019 | § 4 Abs. 1, d<sup>ter</sup>), 1<sup>bis</sup>. | eingefügt | GS 2019, 8 |
 | 30.04.2019 | 01.07.2019 | § 6 Abs. 1, g) | eingefügt | GS 2019, 13 |
+| 19.10.2020 | 19.10.2020 | § 4 Abs. 1, c), 2. | geändert | GS 2020, 59 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -580,6 +581,7 @@ GS 99, 156
 | § 4 Abs. 1, c), 1<sup>bis</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c), 1<sup>ter</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c), 2. | 20.09.2016 | 01.01.2017 | geändert | GS 2016, 30 |
+| § 4 Abs. 1, c), 2. | 19.10.2020 | 19.10.2020 | geändert | GS 2020, 59 |
 | § 4 Abs. 1, c), 5. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, c<sup>bis</sup>) | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
@@ -781,8 +783,9 @@ GS 99, 156
 [^3]: BGS 736.12.
 [^4]: BGS 531.2.
 [^5]: BGS 733.11.
-[^6]: BGS 331.12.
-[^7]: BGS 511.11.
-[^8]: BGS 331.11.
-[^9]: SR 211.412.11.
-[^10]: GS 93, 734 (BGS 122.218).
+[^6]: BGS 111.1.
+[^7]: BGS 331.12.
+[^8]: BGS 511.11.
+[^9]: BGS 331.11.
+[^10]: SR 211.412.11.
+[^11]: GS 93, 734 (BGS 122.218).
