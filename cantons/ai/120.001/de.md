@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2020-06-19"
-source: "https://www.lexfind.ch/tolv/188825/de"
+version: "2020-10-19"
+source: "https://www.lexfind.ch/tolv/191553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss betreffend
 die Massnahmen zur Bekämpfung der
 Corona-Pandemie
 (StKB COVID-19)
-vom 14. April 2020 (Stand 19. Juni 2020)
+vom 14. April 2020 (Stand 19. Oktober 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872, Art. 3 lit. d und Art. 34 des Gesundheitsgesetzes vom 26. April 1998
@@ -35,66 +35,25 @@ Beschluss an, sobald die Situation dies erfordert, oder hebt ihn auf, sobald
 die Situation dies zulässt.
 2
 
-Art. 2
-1
+Art. 2 *
 
-…*
+…
 
-2
+Art. 3 *
 
-…*
-
-3
-
-…*
-
-Behörden
-
-Führt die Verschiebung der Landsgemeinde und von Gemeindeversammlungen dazu, dass Mandatsträgerinnen und -träger in ihren Ämtern nicht im
-ordentlichen Turnus wiedergewählt oder für sie nicht im ordentlichen Turnus
-Nachfolgen gewählt werden können, verlängert sich die Amtszeit der bisherigen Mandatsträgerinnen und -träger bis zur Wieder- oder Nachfolgewahl.
-4
-
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-120.001
-Art. 3
-1
-
-…*
-
-2
-
-…*
-
-Kanton Appenzell Innerrhoden
-Gemeindeversammlungen
-
-Kirch- und Schulgemeinden sowie die Dunke sind durchzuführen, sobald
-die Massnahmen des Bundes zur Bekämpfung der Corona-Pandemie dies
-zulassen. Fällt dieser Zeitpunkt in die Schulsommerferien, kann die Versammlung nach diesen durchgeführt werden.
-3
-
-Die Frist für die Genehmigung der Jahresrechnungen und für die Steuerfussfestlegung für das Jahr 2020 wird bis Ende September 2020 erstreckt.
-4
-
-Das Verschieben von Gemeindeversammlungen führt nicht zu einem Neuaufleben von reglementarischen Fristen für das Stellen schriftlicher Anträge
-und von Rücktrittsfristen nach Art. 6 Verordnung über die Landsgemeinde
-und die Gemeindeversammlungen vom 1. Dezember 2014 (VLGV).
-5
-
-Die für die Gemeindeversammlungen verantwortlichen Behörden können
-für die verschobene Gemeindeversammlung eine neue Geschäftsordnung
-erstellen.
-6
+…
 
 Art. 4 *
 
 …
 
+1
+* vgl. Änderungstabelle am Schluss des Erlasses
+
+120.001
 Art. 5
 
+Kanton Appenzell Innerrhoden
 Verwaltung
 
 Das oberste Verwaltungsorgan kann den Zugang zur Verwaltung beschränken und gesetzlich oder reglementarisch vorgesehene Dienstleistungen der Verwaltung einschränken oder aussetzen, soweit dies wegen der
@@ -117,12 +76,7 @@ Art. 7 *
 
 …
 
-2
-
-Kanton Appenzell Innerrhoden
 Art. 8
-
-120.001
 
 Wirtschaft
 
@@ -152,9 +106,97 @@ Zur Abfederung der durch die Bekämpfung der Corona-Pandemie im Kulturbereich en
 Fr. 189'000.-- aus dem Swisslos-Fonds zur Verfügung.
 1
 
+2
+
+Kanton Appenzell Innerrhoden
+
+120.001
+
 Die Leistung von Unterstützungsbeiträgen richtet sich nach der im Rahmen
 der COVID-Verordnung Kultur vom 20. März 2020 abgeschlossenen Leistungsvereinbarung mit dem Bund.
 2
+
+Art. 9a *
+
+Maskentragpflicht
+
+Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen
+mit mehr als 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch.
+1
+
+Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen
+mit bis zu 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch, wenn ein Mindestabstand von 1.5 Metern nicht eingehalten wird.
+2
+
+3
+
+Keine Maskentragpflicht besteht für Personen, die
+
+a)
+b)
+c)
+4
+
+an Tischen sitzen, insbesondere zur Konsumation;
+im Rahmen der Veranstaltung eine besondere Rolle übernehmen,
+insbesondere eine Rede halten, einen kulturellen Beitrag leisten oder
+als Sportlerin oder als Sportler aktiv sind ;
+professionelle Tätigkeiten ausüben, die durch das Tragen einer Gesichtsmaske verunmöglicht werden.
+
+Von einer Maskentragpflicht generell ausgenommen sind
+
+a)
+b)
+
+Kinder, die das 12. Altersjahr noch nicht vollendet haben;
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können.
+
+Art. 9b *
+
+Gastronomiebetriebe und Veranstaltungen mit Bedienung
+
+In Gastronomiebetrieben sowie bei öffentlichen und privaten Veranstaltungen mit Bedienung
+1
+
+a)
+b)
+
+ist für das Servicepersonal das Tragen einer Gesichtsmaske obligatorisch;
+muss die Konsumation ausschliesslich sitzend vorgenommen werden.
+
+Art. 9c *
+
+Tanzverbot
+
+Das Tanzen in öffentlich zugänglichen Einrichtungen und Betrieben sowie
+an öffentlichen Veranstaltungen ist verboten. Das Verbot umfasst auch das
+Tanzen in Tanzschulen und Sportvereinen.
+1
+
+3
+
+120.001
+
+Kanton Appenzell Innerrhoden
+
+Ausgenommen sind professionelle Tanzdarbietungen im Rahmen von Veranstaltungen und Proben hierfür.
+2
+
+Art. 9d *
+
+Kontaktdaten
+
+Wenn Schutzkonzepte die Erhebung von Kontaktdaten vorsehen, ist neben
+den bundesrechtlich vorgeschriebenen Daten auch die E-Mail-Adresse zu
+erheben.
+1
+
+Art. 9e *
+1
+
+Geltungsdauer der Massnahmen
+
+Die Massnahmen nach Art. 9a bis 9d gelten bis zum 31. Dezember 2020.
 
 Art. 10 *
 
@@ -172,7 +214,7 @@ Dieser Beschluss tritt am 14. April 2020 in Kraft; Art. 2 Abs. 4, Art. 5 und
 Art. 10 treten rückwirkend auf den 16. März 2020 in Kraft.
 1
 
-3
+4
 
 120.001
 
@@ -319,7 +361,77 @@ aufgehoben
 
 2020-15
 
-4
+16.10.2020
+
+19.10.2020
+
+Art. 2
+
+aufgehoben
+
+2020-32
+
+16.10.2020
+
+19.10.2020
+
+Art. 3
+
+aufgehoben
+
+2020-32
+
+16.10.2020
+
+19.10.2020
+
+Art. 9a
+
+eingefügt
+
+2020-32
+
+16.10.2020
+
+19.10.2020
+
+Art. 9b
+
+eingefügt
+
+2020-32
+
+16.10.2020
+
+19.10.2020
+
+Art. 9c
+
+eingefügt
+
+2020-32
+
+16.10.2020
+
+19.10.2020
+
+Art. 9d
+
+eingefügt
+
+2020-32
+
+16.10.2020
+
+19.10.2020
+
+Art. 9e
+
+eingefügt
+
+2020-32
+
+5
 
 120.001
 
@@ -345,6 +457,16 @@ Erlass
 Erstfassung
 
 2020-10
+
+Art. 2
+
+16.10.2020
+
+19.10.2020
+
+aufgehoben
+
+2020-32
 
 Art. 2 Abs. 1
 
@@ -375,6 +497,16 @@ Art. 2 Abs. 3
 aufgehoben
 
 2020-15
+
+Art. 3
+
+16.10.2020
+
+19.10.2020
+
+aufgehoben
+
+2020-32
 
 Art. 3 Abs. 1
 
@@ -446,6 +578,56 @@ aufgehoben
 
 2020-15
 
+Art. 9a
+
+16.10.2020
+
+19.10.2020
+
+eingefügt
+
+2020-32
+
+Art. 9b
+
+16.10.2020
+
+19.10.2020
+
+eingefügt
+
+2020-32
+
+Art. 9c
+
+16.10.2020
+
+19.10.2020
+
+eingefügt
+
+2020-32
+
+Art. 9d
+
+16.10.2020
+
+19.10.2020
+
+eingefügt
+
+2020-32
+
+Art. 9e
+
+16.10.2020
+
+19.10.2020
+
+eingefügt
+
+2020-32
+
 Art. 10
 
 09.06.2020
@@ -466,4 +648,4 @@ aufgehoben
 
 2020-15
 
-5
+6
