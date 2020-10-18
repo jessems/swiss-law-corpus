@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "211.430"
 title: "Verordnung über die Viehverpfändung"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/211.430/versions/1286/show_as_json"
+version: "2020-10-19"
+source: "https://ai.clex.ch/api/de/texts_of_law/211.430/versions/2118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/958"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung über die Viehverpfändung \*
 
-vom 03.06.1918 (Stand 01.12.2014)
+(VVP)
+
+vom 03.06.1918 (Stand 19.10.2020)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -25,7 +27,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Der Grosse Rat kann Geldinstitute und Genossenschaften, welche vertrauenswürdig sind und sich verpflichten, keine Bürgschaften, Solidar-Verbindlichkeiten und ähnliche Sicherheiten neben dem Viehpfandrechte anzunehmen, zum Abschlusse von Viehverschreibungen ermächtigen.
+<sup>1</sup> Das Volkswirtschaftsdepartement führt ein Register über die ermächtigten Geldinstitute und Genossenschaften. \*
 
 <sup>2</sup> … \*
 
@@ -42,9 +44,9 @@ beschliesst:
 
 ###### Art. 3 \*
 
-<sup>1</sup> Die Aufsicht über die bei den Viehverpfändungen mitwirkenden Organe (Grundbuchämter, Betreibungs- und Konkursämter usw.) übt die Standeskommission aus. Sie kontrolliert alljährlich die Geschäftsführung der Verschreibungsämter und erstattet dem eidgenössischen Justiz- und Polizeidepartement Bericht.
+<sup>1</sup> Die Aufsichtsbehörde für Schuldbetreibung und Konkurs führt die Aufsicht über die Geschäftsführung des Verschreibungsamts. \*
 
-<sup>2</sup> Die Standeskommission erteilt den Organen der Viehverpfändung Weisungen und beschafft die nötigen Bücher und Formulare.
+<sup>2</sup> … \*
 
 ###### Art. 4 \* …
 
@@ -67,6 +69,10 @@ cGS -
 | 23.06.2003 | 23.06.2003 | Art. 3 | geändert | - |
 | 23.06.2003 | 23.06.2003 | Art. 4 | aufgehoben | - |
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 19.10.2020 | 19.10.2020 | Erlasstitel | geändert | 2020-35 |
+| 19.10.2020 | 19.10.2020 | Art. 1 Abs. 1 | geändert | 2020-35 |
+| 19.10.2020 | 19.10.2020 | Art. 3 Abs. 1 | geändert | 2020-35 |
+| 19.10.2020 | 19.10.2020 | Art. 3 Abs. 2 | aufgehoben | 2020-35 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -74,8 +80,12 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 03.06.1918 | 01.05.1918 | Erstfassung | - |
 | Erlasstitel | 23.06.2003 | 23.06.2003 | geändert | - |
+| Erlasstitel | 19.10.2020 | 19.10.2020 | geändert | 2020-35 |
 | Ingress | 23.06.2003 | 23.06.2003 | geändert | - |
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 1 Abs. 1 | 19.10.2020 | 19.10.2020 | geändert | 2020-35 |
 | Art. 1 Abs. 2 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
 | Art. 3 | 23.06.2003 | 23.06.2003 | geändert | - |
+| Art. 3 Abs. 1 | 19.10.2020 | 19.10.2020 | geändert | 2020-35 |
+| Art. 3 Abs. 2 | 19.10.2020 | 19.10.2020 | aufgehoben | 2020-35 |
 | Art. 4 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
