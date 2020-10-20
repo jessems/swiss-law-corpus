@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "911.610"
 title: "Verordnung zum Waldgesetz Basel-Stadt"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/187316/de"
+version: "2020-10-21"
+source: "https://www.lexfind.ch/tolv/202082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2906"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Verordnung zum Waldgesetz Basel-Stadt
 
 1) 2)
 
-Vom 18. Dezember 2001 (Stand 1. Januar 2019)
+Vom 18. Dezember 2001 (Stand 21. Oktober 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991 3), das
 Waldgesetz Basel-Stadt (WaG BS) vom 16. Februar 2000 4), die Bundesverordnung über den Wald
@@ -33,7 +33,8 @@ Das Forstamt beider Basel (kurz: Forstamt) nimmt sämtliche Aufgaben und Befugni
 Dem Departement für Wirtschaft, Soziales und Umwelt (kurz: Departement) obliegen
 a)
 die ihm mit der vorliegenden Verordnung übertragenen Aufgaben;
-b) die mit der vorliegenden Verordnung den Einwohnergemeinden übertragenen Obliegenheiten, soweit sie das Stadtgebiet betreffen;
+b)
+die mit der vorliegenden Verordnung den Einwohnergemeinden übertragenen Obliegenheiten, soweit sie das Stadtgebiet betreffen;
 c)
 die Aufsicht über das Forstamt.
 1
@@ -127,7 +128,7 @@ Richtlinien zu erlassen.
 
 § 8
 
-Waldbrandlinie
+Waldrandlinie
 
 Die Waldrandlinie verläuft in 3 m Abstand zur Verbindungslinie von Stockmitte zu Stockmitte der
 äussersten Bäume oder Stöcke. Sind den äussersten Bäumen Sträucher vorgelagert, verläuft die Waldrandlinie in 60 cm Abstand zur Verbindungslinie von Stock zu Stock der äussersten Sträucher.
@@ -172,11 +173,11 @@ Tagen öffentlich auf:
 a)
 die Waldgrenzenkarte wird beim Hochbau- und Planungsamt sowie bei den betroffenen
 Gemeinden Bettingen und Riehen aufgelegt;
-b) die Auflage ist im Kantonsblatt sowie im amtlichen Publikationsorgan der betroffenen
+b)
+die Auflage ist im Kantonsblatt sowie im amtlichen Publikationsorgan der betroffenen
 Gemeinden Bettingen und Riehen anzuzeigen;
 c)
-Grundeigentümerinnen und Grundeigentümer, deren Grundstücke eine Änderung in Bezug
-auf die Waldfläche erfahren, werden schriftlich über die Auflage informiert.
+Grundeigentümerinnen und Grundeigentümer, deren Grundstücke eine Änderung in Bezug auf die Waldfläche erfahren, werden schriftlich über die Auflage informiert.
 1
 
 Gegen den Entwurf der Waldgrenzenkarte kann innert der Auflagefrist schriftlich und begründet
@@ -197,8 +198,9 @@ a)
 Darstellung in den Nutzungsplänen gemäss Bundesgesetz über die Raumplanung vom 22.
 Juni 1979;
 8)
-b) Darstellung im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen und im Plan für
-das Grundbuch.
+b)
+Darstellung im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen und im
+Plan für das Grundbuch.
 
 Das Hochbau- und Planungsamt und die Gemeinden Bettingen und Riehen orientieren das Forstamt
 über vorgesehene Änderungen der Nutzungspläne in ihrem Zuständigkeitsgebiet, die den Wald betreffen könnten.
@@ -215,7 +217,8 @@ Stellung.
 Für folgende Bauten oder Anlagen ist die Stellungnahme des Forstamtes im Baubewilligungsverfahren verbindlich:
 a)
 forstliche Bauten und Anlagen;
-b) forstliche Waldstrassen und Maschinenwege;
+b)
+forstliche Waldstrassen und Maschinenwege;
 c)
 nicht-forstliche Kleinbauten und Kleinanlagen.
 1
@@ -240,7 +243,8 @@ Das Forstamt ist zuständig für die Bewilligung von Einzäunungen von Wald.
 Wichtige Gründe für die Einzäunung von Wald sind:
 a)
 der Schutz von seltenen Tier- und Pflanzenarten;
-b) der Schutz von Zoll-, Militär- und Fernmeldeanlagen;
+b)
+der Schutz von Zoll-, Militär- und Fernmeldeanlagen;
 Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
 
 3
@@ -252,8 +256,7 @@ Waldverordnung
 c)
 d)
 
-der Schutz von Ver- und Entsorgungsanlagen wie Wasseranlagen, Energieanlagen, Deponien
-und dergleichen;
+der Schutz von Ver- und Entsorgungsanlagen wie Wasseranlagen, Energieanlagen, Deponien und dergleichen;
 andere wichtige, im öffentlichen Interesse liegende Gründe.
 
 Die Beschaffenheit der Einzäunung darf Menschen und Tiere nicht gefährden und das Waldbild nicht
@@ -284,10 +287,10 @@ Ausnahmen von der Bewilligungspflicht (§ 9 Abs. 4 WaG BS)
 
 Keine Bewilligungspflicht besteht für:
 a)
-fasnächtliche Marschübungen auf den Waldstrassen in den Langen Erlen während der vier
-Wochen vor dem Beginn der Basler Fasnacht;
-b) private und nichtkommerzielle, örtlich begrenzte Veranstaltungen ohne technische Hilfsmittel
-an den dafür bezeichneten Orten bzw. Plätzen.
+fasnächtliche Marschübungen auf den Waldstrassen in den Langen Erlen während der
+vier Wochen vor dem Beginn der Basler Fasnacht; 9)
+b)
+private und nichtkommerzielle, örtlich begrenzte Veranstaltungen ohne technische Hilfsmittel an den dafür bezeichneten Orten bzw. Plätzen.
 
 § 17
 
@@ -327,6 +330,11 @@ die Benutzung von Geräten und Fahrzeugen.
 Die Lagerung von Leseholz im Wald über die in der Bewilligung gesetzte Frist hinaus ist verboten.
 1
 
+9)
+
+Die temporäre Anpassung der Dauer der Marschübungen auf sieben Wochen tritt am 21. Oktober 2020 in Kraft und gilt vom 4. Januar 2021 bis
+zum 21. Februar 2021; RRB vom 13. 10. 2020 (KB 17. 10. 2020).
+
 4
 
 911.610
@@ -350,9 +358,10 @@ Schutzmassnahmen (§ 18 Abs. 1 und 2 WaG BS)
 
 Das Forstamt ist zuständig für
 a)
-die Anordnung von Massnahmen zur Sicherung der Anrissgebiete von Rutsch-, Erosions- und
-Steinschlaggebieten;
-b) die Anordnung der Sicherstellung einer minimalen Waldpflege, wo es die Schutzfunktion erfordert.
+die Anordnung von Massnahmen zur Sicherung der Anrissgebiete von Rutsch-, Erosionsund Steinschlaggebieten;
+b)
+die Anordnung der Sicherstellung einer minimalen Waldpflege, wo es die Schutzfunktion
+erfordert.
 
 Es führt die Gefahrenhinweiskarte über Rutsch-, Erosions- und Steinschlaggebiete sowie das entsprechende Ereigniskataster und sorgt zusammen mit dem Hochbau- und Planungsamt für die Erarbeitung
 der Gefahrenkarten.
@@ -379,19 +388,25 @@ Planungsgrundlagen (Art. 18 Abs. 1 lit. d WaV)
 Die Planungsgrundlagen umfassen insbesondere:
 a)
 die Eigentumsverhältnisse am Wald sowie deren Beschränkungen;
-b) die Schutzzonen und die schützenswerten Einzelobjekte sowie die Waldreservate;
+b)
+die Schutzzonen und die schützenswerten Einzelobjekte sowie die Waldreservate;
 c)
 die kommunalen, kantonalen und eidgenössischen Inventare;
-d) die Rad-, Reit- und Wanderwegnetze sowie weitere, der Freizeit dienende Karten und Verzeichnisse;
+d)
+die Rad-, Reit- und Wanderwegnetze sowie weitere, der Freizeit dienende Karten und
+Verzeichnisse;
 e)
 die Gefahrenhinweiskarte bzw. das Ereigniskataster;
 f)
 die Bestandeskarte;
-g) die Boden- und Vegetationsverhältnisse des Waldes;
-h) die Vorratserhebung und die Zuwachsermittlung;
+g)
+die Boden- und Vegetationsverhältnisse des Waldes;
+h)
+die Vorratserhebung und die Zuwachsermittlung;
 i)
 die kantonal bezeichneten Genreservate sowie die Samenerntebestände;
-k) die forstlichen Projekte, die subventionsrechtlich genehmigt sind;
+k)
+die forstlichen Projekte, die subventionsrechtlich genehmigt sind;
 l)
 die forstlichen und nicht-forstlichen Bauten, Anlagen und Einrichtungen.
 
@@ -411,7 +426,8 @@ Der Waldentwicklungsplan umfasst das gesamte Kantonsgebiet.
 Der Waldentwicklungsplan enthält:
 a)
 die Beschreibung und Gewichtung der Waldfunktionen;
-b) die Entwicklungsziele bestimmter Gebiete und die darin möglichen Nutzungen;
+b)
+die Entwicklungsziele bestimmter Gebiete und die darin möglichen Nutzungen;
 c)
 die Beschreibung von Nutzungskonflikten und deren anzustrebende Lösung;
 5
@@ -466,11 +482,13 @@ Der Betriebsplan besteht aus einem Analyse-, einem Planungs- und einem Kontrollt
 mindestens:
 a)
 die Zielerreichungskontrolle über die vergangene Planungsperiode;
-b) Angaben über den Holzvorrat und -zuwachs, über die Verteilung des Bestandesaufbaues sowie über die Naturnähe der Bestockung;
+b)
+Angaben über den Holzvorrat und -zuwachs, über die Verteilung des Bestandesaufbaues
+sowie über die Naturnähe der Bestockung;
 c)
 Angaben über die betriebliche Umsetzung des Waldentwicklungsplanes;
-d) die waldbaulichen Ziele, die waldbauliche Planung, die Nutzungsfläche, die Nutzungsmenge
-sowie ein Konzept über die Jungwaldpflege.
+d)
+die waldbaulichen Ziele, die waldbauliche Planung, die Nutzungsfläche, die Nutzungsmenge sowie ein Konzept über die Jungwaldpflege.
 1
 2
 
@@ -492,10 +510,10 @@ Das Pflegeprogramm bezeichnet die geplante Eingriffsart und die Zielsetzung pro 
 4
 Vor der Ausführung von Holzschlägen in Waldflächen ist durch das zuständige Amt sicherzustellen,
 dass Interessierte die Gelegenheit erhalten, sich über die geplanten Massnahmen zu informieren und
-sich dazu zu äussern. 9)
+sich dazu zu äussern. 10)
 1
 
-9)
+10)
 
 § 28 Abs. 4 beigefügt durch RRB vom 9. 8. 2011 (wirksam seit 1. 9. 2011).
 
@@ -550,11 +568,15 @@ CHF 1.– pro Einwohnerin oder Einwohner.
 3
 Durch die Vergütungen sind abgegolten:
 a)
-die Sicherstellung einer nachhaltigen und naturnahen Waldbewirtschaftung sowie die Umsetzung der in der forstlichen Planung festgehaltenen Ziele und Massnahmen;
-b) die Aufsicht, Koordination und Beratung in den Bereichen Rodung, Waldfeststellung, Bauwesen, Forstschutz, nachteilige Nutzungen, allgemeine Forstpolizei und Strafverfolgung;
+die Sicherstellung einer nachhaltigen und naturnahen Waldbewirtschaftung sowie die
+Umsetzung der in der forstlichen Planung festgehaltenen Ziele und Massnahmen;
+b)
+die Aufsicht, Koordination und Beratung in den Bereichen Rodung, Waldfeststellung,
+Bauwesen, Forstschutz, nachteilige Nutzungen, allgemeine Forstpolizei und Strafverfolgung;
 c)
 die Beratung der Waldeigentümerinnen und Waldeigentümer, die Erteilung der Holzschlagbewilligung im nicht-betriebsplanpflichtigen Wald sowie die vom Forstamt angeordnete Information der Öffentlichkeit;
-d) die fachliche Instruktion durch und die Berichterstattung an das Forstamt.
+d)
+die fachliche Instruktion durch und die Berichterstattung an das Forstamt.
 1
 
 Die durch Abs. 3 nicht erfassten Dienstleistungen werden dem Forstrevier Riehen-Bettingen jährlich
@@ -569,10 +591,10 @@ Nach Massgabe des kantonalen Gesetzes über die Verwaltungsgebühren werden Geb�
 für:
 a)
 Rodungsbewilligungen (§ 2); CHF 500.– bis CHF 1000.–
-b) Waldfeststellungsverfügungen (§ 7); CHF 500.– bis CHF 1000.–
+b)
+Waldfeststellungsverfügungen (§ 7); CHF 500.– bis CHF 1000.–
 c)
 Einzäunungsbewilligungen (§ 14); CHF 100.– bis CHF 500.–
-d) Bewilligungen zum Befahren von Waldstrassen (§ 17); bis CHF 500.–
 1
 
 7
@@ -581,8 +603,10 @@ d) Bewilligungen zum Befahren von Waldstrassen (§ 17); bis CHF 500.–
 
 Waldverordnung
 
+d)
 e)
 
+Bewilligungen zum Befahren von Waldstrassen (§ 17); bis CHF 500.–
 Bewilligungen zur Veräusserung oder Teilung von Wald (§ 20); CHF 100.–
 
 Die Gebühren für Rekursentscheide des Departements gemäss § 36 WaG BS richten sich nach dem
