@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-17"
-source: "https://www.lexfind.ch/tolv/191505/de"
+version: "2020-10-21"
+source: "https://www.lexfind.ch/tolv/191532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zur eidgenössischen Verordnung über Massnahmen in der
 besonderen Lage zur Bekämpfung der Covid-19-Epidemie
-vom 23. Juni 2020 (Stand 17. Oktober 2020)
+vom 23. Juni 2020 (Stand 21. Oktober 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -41,17 +41,12 @@ vom 26. November 19953 erforderlich ist.
 
 …*
 
-Art. 2
-
-Strafverfolgungsbehörden
-
-Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19Verordnung besondere Lage und des eidgenössischen Epidemiengesetzes vom
-28. September 20124 von Amtes wegen an.*
-1
-
-Sie koordinieren ihr Vorgehen mit der politischen Gemeinde, soweit diese für
-Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
-2
+Sie ist zuständig für den Vollzug von:*
+a) Art. 3c der Covid-19-Verordnung besondere Lage betreffend das Verbot von
+Menschenansammlungen im öffentlichen Raum;
+b) Art. 3b der Covid-19-Verordnung besondere Lage betreffend Maskentragpflicht:
+1. in Betrieben, für die ein Patent nach Art. 3 Bst. a des Gastwirtschaftsgesetzes vom 26. November 19954 erforderlich ist;
+3
 
 1
 2
@@ -61,17 +56,40 @@ Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
 SR 818.101.26; nachfolgend Covid-19-Verordnung besondere Lage.
 In Vollzug ab 24. Juni 2020.
 sGS 553.1.
-SR 818.101.
+sGS 553.1.
 
 nGS 2020-057
 
 313.2
+2.
+
+in Wartebereichen von Bahn, Bus, Tram und in Bahnhöfen, Flughäfen
+und anderen Zugangsbereichen des öffentlichen Verkehrs, soweit nicht
+ausschliesslich die Betreiberin oder der Betreiber zuständig ist;
+c) Art. 5a der Covid-19-Verordnung besondere Lage betreffend Sitzplatzpflicht
+zur Konsumation von Speisen und Getränken in Restaurations-, Bar- und
+Clubbetrieben, Diskotheken und Tanzlokalen;
+d) Art. 6 der Covid-19-Verordnung besondere Lage betreffend besondere Bestimmungen für Veranstaltungen mit höchstens 1'000 Personen.
+Art. 2
+
+Strafverfolgungsbehörden
+
+Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19Verordnung besondere Lage und des eidgenössischen Epidemiengesetzes vom
+28. September 20125 von Amtes wegen an.*
+1
+
+Sie koordinieren ihr Vorgehen mit der politischen Gemeinde, soweit diese für
+Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
+2
+
 Art. 3
 
 Amt für Wirtschaft und Arbeit
 
-Das Amt für Wirtschaft und Arbeit ist zuständig für den Vollzug von Art. 4 der
-Covid-19-Verordnung besondere Lage betreffend Schutzkonzept bei öffentlich zugänglichen Einrichtungen und Betrieben.
+Das Amt für Wirtschaft und Arbeit ist bei öffentlich zugänglichen Einrichtungen
+und Betrieben zuständig für den Vollzug von:*
+a)* Art. 3b der Covid-19-Verordnung besondere Lage betreffend Maskentragpflicht;
+b)* Art. 4 der Covid-19-Verordnung besondere Lage betreffend Schutzkonzept.
 1
 
 Ausgenommen sind öffentlich zugängliche Einrichtungen und Betriebe, die von
@@ -95,6 +113,13 @@ Das Gesundheitsdepartement ist zuständige Behörde für die Bewilligung von
 Ausnahmen nach Art. 7 der Covid-19-Verordnung besondere Lage.
 1
 
+5
+
+2
+
+SR 818.101.
+
+313.2
 Es ist zuständige kantonale Behörde zur Erteilung von Bewilligungen für Grossveranstaltungen nach Art. 6a Abs. 1 der Covid-19-Verordnung besondere Lage.
 Das Bewilligungsgesuch kann eingereicht werden:*
 a) beim Gesundheitsdepartement;
@@ -109,46 +134,19 @@ Das Gesundheitsdepartement kann zuhanden der politischen Gemeinden Weisungen fü
 II. Zusätzliche Massnahmen des Kantons*
 Art. 6*
 
-(2.)
-
-Maskentragpflicht bei Veranstaltungen in geschlossenen Räumen
-
-Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen mit
-mehr als 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch.
-1
-
-Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen mit bis
-zu 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch, wenn der
-Mindestabstand5 nicht eingehalten werden kann.
-2
-
-5
-
-2
-
-Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
-
-313.2
-Keine Maskentragpflicht besteht für Personen, die:
-a) einen Sitzplatz einnehmen;
-b) im Rahmen der Veranstaltung eine besondere Rolle übernehmen, insbesondere eine Rede halten, einen kulturellen Beitrag leisten oder als Sportlerin
-oder Sportler aktiv sind;
-c) professionelle Tätigkeiten ausüben, die durch das Tragen einer Gesichtsmaske
-verunmöglicht werden.
-3
-
-Von der Maskentragpflicht generell ausgenommen sind:
-a) Kinder bis zum Alter von 12 Jahren;
-b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
-4
+…
 
 Art. 7*
 
-Gastronomiebetriebe und Veranstaltungen
+Private Veranstaltungen*
 
-In Gastronomiebetrieben sowie bei öffentlichen und privaten Veranstaltungen:
-a) ist für das Servicepersonal das Tragen einer Gesichtsmaske obligatorisch;
-b) erfolgt die Konsumation ausschliesslich sitzend.
+(2.)
+
+Bei sämtlichen privaten Veranstaltungen gilt in Ergänzung zu den Vorgaben des
+Bundesrechts:*
+a)* Für das Servicepersonal ist das Tragen einer Gesichtsmaske obligatorisch. Für
+Ausnahmen von der Maskentragpflicht wird Art. 3b Abs. 2 Bst. e der Covid19-Verordnung besondere Lage sachgemäss angewendet.
+b)* Die Konsumation von Speisen und Getränken erfolgt ausschliesslich sitzend.
 1
 
 Art. 8*
@@ -172,6 +170,13 @@ Vollzug
 Für den Vollzug der zusätzlichen Massnahmen des Kantons wird die Zuständigkeitsverteilung nach Art. 1 ff. dieses Erlasses sachgemäss angewendet.
 1
 
+6
+
+Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
+
+3
+
+313.2
 Art. 10*
 
 Strafbestimmungen
@@ -180,13 +185,11 @@ Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden 
 vom 28. September 20127 mit Busse bestraft.
 1
 
-6
 7
 
-Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
-SR 818.101.
+4
 
-3
+SR 818.101.
 
 313.2
 
@@ -196,12 +199,21 @@ Erlass
 Gliederungstitel 1.
 Art. 1, Abs. 1, a)
 Art. 1, Abs. 2
+Art. 1, Abs. 3
 Art. 2, Abs. 1
+Art. 3, Abs. 1
+Art. 3, Abs. 1, a)
+Art. 3, Abs. 1, b)
 Art. 5, Abs. 1bis
 Art. 5, Abs. 2
 Gliederungstitel 2.
 Art. 6
+Art. 6
 Art. 7
+Art. 7
+Art. 7, Abs. 1
+Art. 7, Abs. 1, a)
+Art. 7, Abs. 1, b)
 Art. 8
 Art. 9
 Art. 10
@@ -211,12 +223,21 @@ Grunderlass
 eingefügt
 geändert
 aufgehoben
-geändert
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -226,75 +247,75 @@ nGS-Fundstelle
 2020-076
 2020-074
 2020-074
+2020-077
 2020-076
+2020-077
+2020-077
+2020-077
 2020-074
 2020-074
 2020-076
 2020-076
+2020-077
 2020-076
-2020-076
-2020-076
-2020-076
+2020-077
 
 Erlassdatum
 23.06.2020
 16.10.2020
 16.09.2020
 16.09.2020
+20.10.2020
 16.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
 16.09.2020
 16.09.2020
 16.10.2020
 16.10.2020
+20.10.2020
 16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
+20.10.2020
 
 Vollzugsbeginn
 24.06.2020
 17.10.2020
 01.10.2020
 01.10.2020
+21.10.2020
 17.10.2020
+21.10.2020
+21.10.2020
+21.10.2020
 01.10.2020
 01.10.2020
 17.10.2020
 17.10.2020
+21.10.2020
 17.10.2020
-17.10.2020
-17.10.2020
-17.10.2020
+21.10.2020
 
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+2020-077
+2020-077
+2020-077
+2020-076
+2020-076
+2020-076
 
-nGS-Fundstelle
-2020-057
-2020-074
-2020-074
-2020-074
-2020-074
-2020-076
-2020-076
-2020-076
-2020-076
-2020-076
-2020-076
-2020-076
-2020-076
+20.10.2020
+20.10.2020
+20.10.2020
+16.10.2020
+16.10.2020
+16.10.2020
+
+21.10.2020
+21.10.2020
+21.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -310,9 +331,6 @@ Erlassdatum
 16.10.2020
 16.10.2020
 16.10.2020
-16.10.2020
-
-4
 
 Vollzugsbeginn
 24.06.2020
@@ -320,7 +338,6 @@ Vollzugsbeginn
 01.10.2020
 01.10.2020
 01.10.2020
-17.10.2020
 17.10.2020
 17.10.2020
 17.10.2020
@@ -342,4 +359,99 @@ Art. 6
 Art. 7
 Art. 8
 Art. 9
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2020-057
+2020-074
+2020-074
+2020-074
+2020-074
+2020-076
+2020-076
+2020-076
+2020-076
+2020-076
+2020-076
+2020-076
+
+5
+
+313.2
+Erlassdatum
+16.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+
+Vollzugsbeginn
+17.10.2020
+21.10.2020
+21.10.2020
+21.10.2020
+21.10.2020
+21.10.2020
+21.10.2020
+
+Bestimmung
 Art. 10
+Art. 1, Abs. 3
+Art. 3, Abs. 1
+Art. 3, Abs. 1, a)
+Art. 3, Abs. 1, b)
+Art. 6
+Art. 7
+
+20.10.2020
+20.10.2020
+20.10.2020
+
+21.10.2020
+21.10.2020
+21.10.2020
+
+Art. 7, Abs. 1
+Art. 7, Abs. 1, a)
+Art. 7, Abs. 1, b)
+
+6
+
+Änderungstyp
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+2020-076
+2020-077
+2020-077
+2020-077
+2020-077
+2020-077
+2020-077
+2020-077
+2020-077
+2020-077
