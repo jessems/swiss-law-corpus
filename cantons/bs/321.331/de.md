@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5022/show_as_json"
+version: "2020-10-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 15. Oktober 2020 (Stand 19. Oktober 2020)
+Vom 15. Oktober 2020 (Stand 21. Oktober 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -35,31 +35,24 @@ beschliesst:
 
 ###### § 3 Maskenpflicht in öffentlich zugänglichen Innenräumen
 
-<sup>1</sup> In öffentlich zugänglichen Innenräumen folgender Einrichtungen und Betriebe haben alle Personen eine Gesichtsmaske zu tragen:
+<sup>1</sup> Für die Maskenpflicht in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben sowie in Zugangsbereichen des öffentlichen Verkehrs gilt Art. 3b Covid-19-Verordnung besondere Lage. Vorbehalten bleibt § 4. \*
 
-- a) Verkaufslokale und Einkaufszentren;
-- b) Restaurationsbetriebe, einschliesslich Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale;
-- c) Unterhaltungs- und Freizeitbetriebe, namentlich Museen, Bibliotheken, Kinos, Konzerthäuser, Theater, Casinos, Quartier- und Jugendtreffpunkte;
-- d) Empfangs- sowie Pausenbereiche von Sportanlagen, Fitnesszentren, Schwimmbädern, Kunsteisbahnen und Wellnesszentren;
-- e) botanische und zoologische Gärten und Tierparks sowie Tierheime;
-- f) Betriebe mit personenbezogenen Dienstleistungen mit Körperkontakt wie Coiffeure, Massage- und Tattoo-Studios, Kosmetik- und Erotikbetriebe;
-- g) Dienstleistungsbetriebe wie Banken, Poststellen und Postagenturen sowie Reisebüros;
-- h) Bahnhöfe und andere Einrichtungen des öffentlichen Verkehrs;
-- i) öffentliche Verwaltung;
-- j) soziale Einrichtungen (z.B. Anlauf- oder Beratungsstellen);
-- k) Gesundheitseinrichtungen wie Spitäler, Kliniken und Arztpraxen sowie Praxen und Einrichtungen von Gesundheitsfachpersonen;
-- l) Alters- und Pflegeheime sowie Behindertenheime;
-- m) Hotels und Beherbergungsbetriebe;
-- n) Gotteshäuser und religiöse Gemeinschaftsräume.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* …
+- i) \* …
+- j) \* …
+- k) \* …
+- l) \* …
+- m) \* …
+- n) \* …
 
-<sup>2</sup> Davon ausgenommen sind:
-
-- a) Kinder vor ihrem 12. Geburtstag;
-- b) Personen, die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
-- c) die Mitarbeitenden der betroffenen Einrichtung oder des betroffenen Betriebs, sofern ein wirkungsvoller Schutz vor einer Ansteckung durch spezielle Schutzvorrichtungen (z.B. Kunststoffglasscheiben) erreicht wird;
-- d) Gäste von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen, zur sitzenden Konsumation von Essen oder Getränken an einem Tisch;
-- e) auftretende Personen wie Referentinnen und Referenten, Künstlerinnen und Künstler, Sportlerinnen und Sportler oder Geistliche;
-- f) Personen im Rahmen von medizinischen oder kosmetischen Behandlungen sowie amtlichen oder religiösen Handlungen, die mit der Maskenpflicht unvereinbar sind.
+<sup>2</sup> … \*
 
 ###### § 4 Maskenpflicht in Bildungseinrichtungen
 
@@ -81,15 +74,17 @@ beschliesst:
 
 <sup>4</sup> In einem Sitzbereich gemäss Abs. 3 dürfen höchstens 100 Gäste anwesend sein.
 
-<sup>5</sup> In Clubbetrieben, Diskotheken und Tanzlokalen sind insgesamt gleichzeitig höchstens 300 Personen zulässig.
+<sup>5</sup> In Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind gleichzeitig höchstens 100 Personen in einem Raum zulässig. Insgesamt dürfen gleichzeitig höchstens 300 Personen anwesend sein. \*
 
 <sup>6</sup> In allen Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
 
 ###### § 6 Veranstaltungen mit höchstens 1000 Personen
 
-<sup>1</sup> Öffentliche und private Veranstaltungen mit höchstens 1000 Personen können durchgeführt werden, wenn der erforderliche Abstand eingehalten oder Schutzmassnahmen ergriffen werden können. Ist dies nicht möglich, so dürfen höchstens 50 Personen teilnehmen und es sind die Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+<sup>1</sup> Veranstaltungen mit höchstens 1000 Personen dürfen durchgeführt werden, wenn der erforderliche Abstand eingehalten oder Schutzmassnahmen ergriffen werden können. Ist dies nicht möglich, so dürfen höchstens 50 Personen teilnehmen und es sind die Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben. \*
 
 <sup>2</sup> Für mitwirkende Personen gilt die Personenobergrenze gemäss Abs. 1 nicht. Es ist für diese aber ein Schutzkonzept zu erstellen und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+
+<sup>3</sup> Für private Veranstaltungen mit höchstens 1000 Personen gilt Art. 6 Abs. 2 - 4 Covid-19-Verordnung besondere Lage. \*
 
 ###### § 7 Veranstaltungen mit mehr als 1000 Personen
 
@@ -116,12 +111,50 @@ KB 17.10.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 15.10.2020 | 19.10.2020 | Erlass | Erstfassung | KB 17.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1 | geändert | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. a) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. b) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. c) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. d) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. e) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. f) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. g) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. h) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. i) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. j) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. k) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. l) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. m) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 1, lit. n) | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 3 Abs. 2 | aufgehoben | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 5 Abs. 5 | geändert | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 6 Abs. 1 | geändert | Medienmitteilung 21.10.2020 |
+| 15.10.2020 | 21.10.2020 | § 6 Abs. 3 | eingefügt | Medienmitteilung 21.10.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.10.2020 | 19.10.2020 | Erstfassung | KB 17.10.2020 |
+| § 3 Abs. 1 | 15.10.2020 | 21.10.2020 | geändert | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. a) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. b) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. c) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. d) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. e) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. f) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. g) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. h) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. i) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. j) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. k) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. l) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. m) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 1, lit. n) | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 3 Abs. 2 | 15.10.2020 | 21.10.2020 | aufgehoben | Medienmitteilung 21.10.2020 |
+| § 5 Abs. 5 | 15.10.2020 | 21.10.2020 | geändert | Medienmitteilung 21.10.2020 |
+| § 6 Abs. 1 | 15.10.2020 | 21.10.2020 | geändert | Medienmitteilung 21.10.2020 |
+| § 6 Abs. 3 | 15.10.2020 | 21.10.2020 | eingefügt | Medienmitteilung 21.10.2020 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
