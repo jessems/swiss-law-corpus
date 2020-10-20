@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-19"
-source: "https://www.lexfind.ch/tolv/191504/de"
+version: "2020-10-21"
+source: "https://www.lexfind.ch/tolv/191557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Covid-19-Verordnung zusätzliche Massnahmen
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 15. Oktober 2020 (Stand 19. Oktober 2020)
+Vom 15. Oktober 2020 (Stand 21. Oktober 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 8 der Verordnung über
@@ -45,76 +45,76 @@ Bei der Erhebung von Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere L
 
 Maskenpflicht in öffentlich zugänglichen Innenräumen
 
-In öffentlich zugänglichen Innenräumen folgender Einrichtungen und Betriebe haben alle Personen
-eine Gesichtsmaske zu tragen:
-a)
-Verkaufslokale und Einkaufszentren;
-b)
-Restaurationsbetriebe, einschliesslich Bar- und Clubbetriebe sowie Diskotheken und
-Tanzlokale;
+Für die Maskenpflicht in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben sowie in Zugangsbereichen des öffentlichen Verkehrs gilt Art. 3b Covid-19-Verordnung besondere
+Lage. Vorbehalten bleibt § 4. 5)
+a) 6)
+…
+b) 7)
+…
+8)
 c)
-Unterhaltungs- und Freizeitbetriebe, namentlich Museen, Bibliotheken, Kinos, Konzerthäuser, Theater, Casinos, Quartier- und Jugendtreffpunkte;
-d)
-Empfangs- sowie Pausenbereiche von Sportanlagen, Fitnesszentren, Schwimmbädern,
-Kunsteisbahnen und Wellnesszentren;
-e)
-botanische und zoologische Gärten und Tierparks sowie Tierheime;
+…
+d) 9)
+…
+e) 10)
+…
+11)
 f)
-Betriebe mit personenbezogenen Dienstleistungen mit Körperkontakt wie Coiffeure, Massage- und Tattoo-Studios, Kosmetik- und Erotikbetriebe;
-g)
-Dienstleistungsbetriebe wie Banken, Poststellen und Postagenturen sowie Reisebüros;
-h)
-Bahnhöfe und andere Einrichtungen des öffentlichen Verkehrs;
-i)
-öffentliche Verwaltung;
-j)
-soziale Einrichtungen (z.B. Anlauf- oder Beratungsstellen);
+…
+g) 12)
+…
 1
 
 1)
 2)
 3)
 4)
+5)
+6)
+7)
+8)
+9)
+10)
+11)
+12)
 
 SR 818.101
 SR 818.101.26
 SR 818.101.1
 SG 300.100
+Fassung vom 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
 
 1
 
 Covid-19-Verordnung zusätzliche Massnahmen
 
-k)
-l)
-m)
-n)
+h) 13)
+i) 14)
+j) 15)
+k) 16)
+l) 17)
+m) 18)
+n) 19)
 2
 
 321.331
 
-Gesundheitseinrichtungen wie Spitäler, Kliniken und Arztpraxen sowie Praxen und Einrichtungen von Gesundheitsfachpersonen;
-Alters- und Pflegeheime sowie Behindertenheime;
-Hotels und Beherbergungsbetriebe;
-Gotteshäuser und religiöse Gemeinschaftsräume.
+…
+…
+…
+…
+…
+…
+…
 
-Davon ausgenommen sind:
-a)
-Kinder vor ihrem 12. Geburtstag;
-b)
-Personen, die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
-c)
-die Mitarbeitenden der betroffenen Einrichtung oder des betroffenen Betriebs, sofern ein
-wirkungsvoller Schutz vor einer Ansteckung durch spezielle Schutzvorrichtungen (z.B.
-Kunststoffglasscheiben) erreicht wird;
-d)
-Gäste von Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben sowie Diskotheken und Tanzlokalen, zur sitzenden Konsumation von Essen oder Getränken an einem
-Tisch;
-e)
-auftretende Personen wie Referentinnen und Referenten, Künstlerinnen und Künstler,
-Sportlerinnen und Sportler oder Geistliche;
-f)
-Personen im Rahmen von medizinischen oder kosmetischen Behandlungen sowie amtlichen oder religiösen Handlungen, die mit der Maskenpflicht unvereinbar sind.
+… 20)
 
 § 4
 
@@ -145,8 +145,8 @@ Ein Restaurationsbetrieb kann mehrere räumlich getrennte Sitzbereiche betreiben
 4
 In einem Sitzbereich gemäss Abs. 3 dürfen höchstens 100 Gäste anwesend sein.
 5
-In Clubbetrieben, Diskotheken und Tanzlokalen sind insgesamt gleichzeitig höchstens 300 Personen
-zulässig.
+In Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind gleichzeitig höchstens 100 Personen in
+einem Raum zulässig. Insgesamt dürfen gleichzeitig höchstens 300 Personen anwesend sein. 21)
 6
 In allen Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
 1
@@ -155,24 +155,48 @@ In allen Restaurationsbetrieben, einschliesslich Bar- und Clubbetrieben, Diskoth
 
 Veranstaltungen mit höchstens 1000 Personen
 
-Öffentliche und private Veranstaltungen mit höchstens 1000 Personen können durchgeführt werden,
-wenn der erforderliche Abstand eingehalten oder Schutzmassnahmen ergriffen werden können. Ist dies
-nicht möglich, so dürfen höchstens 50 Personen teilnehmen und es sind die Kontaktdaten gemäss
-Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+Veranstaltungen mit höchstens 1000 Personen dürfen durchgeführt werden, wenn der erforderliche
+Abstand eingehalten oder Schutzmassnahmen ergriffen werden können. Ist dies nicht möglich, so dürfen höchstens 50 Personen teilnehmen und es sind die Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben. 22)
+2
+Für mitwirkende Personen gilt die Personenobergrenze gemäss Abs. 1 nicht. Es ist für diese aber ein
+Schutzkonzept zu erstellen und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere
+Lage zu erheben.
+3
+Für private Veranstaltungen mit höchstens 1000 Personen gilt Art. 6 Abs. 2 - 4 Covid-19-Verordnung
+besondere Lage. 23)
 1
+
+13)
+14)
+15)
+16)
+17)
+18)
+19)
+20)
+21)
+22)
+23)
+
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Aufgehoben am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Fassung vom 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Fassung vom 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
+Eingefügt am 15. Oktober 2020, in Kraft seit 21. Oktober 2020 (Medienmitteilung 21.10.2020)
 
 2
 
 Covid-19-Verordnung zusätzliche Massnahmen
 
-321.331
-
-Für mitwirkende Personen gilt die Personenobergrenze gemäss Abs. 1 nicht. Es ist für diese aber ein
-Schutzkonzept zu erstellen und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere
-Lage zu erheben.
-2
-
 § 7
+
+321.331
 
 Veranstaltungen mit mehr als 1000 Personen
 
@@ -198,7 +222,6 @@ gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft.
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 19. Oktober 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
-des Coronavirus (Covid-19) (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. September
-2020 aufgehoben. Die §§ 3 - 6 gelten befristet bis zum 31. Dezember 2020.
+des Coronavirus (Covid-19) (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. September 2020 aufgehoben. Die §§ 3 - 6 gelten befristet bis zum 31. Dezember 2020.
 
 3
