@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-17"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3012/show_as_json"
+version: "2020-10-21"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3013/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie
 
-vom 23.06.2020 (Stand 17.10.2020)
+vom 23.06.2020 (Stand 21.10.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -34,15 +34,27 @@ als Verordnung:[^2]
 
 <sup>2</sup> …\*
 
+<sup>3</sup> Sie ist zuständig für den Vollzug von:\*
+
+- a) Art. 3c der Covid-19-Verordnung besondere Lage betreffend das Verbot von Menschenansammlungen im öffentlichen Raum;
+- b) Art. 3b der Covid-19-Verordnung besondere Lage betreffend Maskentragpflicht:
+  -  in Betrieben, für die ein Patent nach Art. 3 Bst. a des Gastwirtschaftsgesetzes vom 26. November 1995[^4] erforderlich ist;
+  -  in Wartebereichen von Bahn, Bus, Tram und in Bahnhöfen, Flughäfen und anderen Zugangsbereichen des öffentlichen Verkehrs, soweit nicht ausschliesslich die Betreiberin oder der Betreiber zuständig ist;
+- c) Art. 5a der Covid-19-Verordnung besondere Lage betreffend Sitzplatzpflicht zur Konsumation von Speisen und Getränken in Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen;
+- d) Art. 6 der Covid-19-Verordnung besondere Lage betreffend besondere Bestimmungen für Veranstaltungen mit höchstens 1'000 Personen.
+
 ###### Art. 2 Strafverfolgungsbehörden
 
-<sup>1</sup> Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19-Verordnung besondere Lage und des eidgenössischen Epidemiengesetzes vom 28. September 2012[^4] von Amtes wegen an.\*
+<sup>1</sup> Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19-Verordnung besondere Lage und des eidgenössischen Epidemiengesetzes vom 28. September 2012[^5] von Amtes wegen an.\*
 
 <sup>2</sup> Sie koordinieren ihr Vorgehen mit der politischen Gemeinde, soweit diese für Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
 
 ###### Art. 3 Amt für Wirtschaft und Arbeit
 
-<sup>1</sup> Das Amt für Wirtschaft und Arbeit ist zuständig für den Vollzug von Art. 4 der Covid-19-Verordnung besondere Lage betreffend Schutzkonzept bei öffentlich zugänglichen Einrichtungen und Betrieben.
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit ist bei öffentlich zugänglichen Einrichtungen und Betrieben zuständig für den Vollzug von:\*
+
+- a)\* Art. 3b der Covid-19-Verordnung besondere Lage betreffend Maskentragpflicht;
+- b)\* Art. 4 der Covid-19-Verordnung besondere Lage betreffend Schutzkonzept.
 
 <sup>2</sup> Ausgenommen sind öffentlich zugängliche Einrichtungen und Betriebe, die von öffentlich-rechtlichen Körperschaften, öffentlich-rechtlichen Unternehmen oder öffentlich-rechtlichen Anstalten betrieben oder geführt werden. Vorbehalten sind zudem die Zuständigkeiten der politischen Gemeinde nach Art. 1 und des Kantonsarztamtes nach Art. 4 dieses Erlasses.
 
@@ -63,29 +75,14 @@ als Verordnung:[^2]
 
 # (2.) II. Zusätzliche Massnahmen des Kantons\*
 
-###### Art. 6\* Maskentragpflicht bei Veranstaltungen in geschlossenen Räumen
+###### Art. 6\* …
 
-<sup>1</sup> Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen mit mehr als 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch.
+###### Art. 7\* Private Veranstaltungen\*
 
-<sup>2</sup> Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen mit bis zu 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch, wenn der Mindestabstand[^5] nicht eingehalten werden kann.
+<sup>1</sup> Bei sämtlichen privaten Veranstaltungen gilt in Ergänzung zu den Vorgaben des Bundesrechts:\*
 
-<sup>3</sup> Keine Maskentragpflicht besteht für Personen, die:
-
-- a) einen Sitzplatz einnehmen;
-- b) im Rahmen der Veranstaltung eine besondere Rolle übernehmen, insbesondere eine Rede halten, einen kulturellen Beitrag leisten oder als Sportlerin oder Sportler aktiv sind;
-- c) professionelle Tätigkeiten ausüben, die durch das Tragen einer Gesichtsmaske verunmöglicht werden.
-
-<sup>4</sup> Von der Maskentragpflicht generell ausgenommen sind:
-
-- a) Kinder bis zum Alter von 12 Jahren;
-- b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
-
-###### Art. 7\* Gastronomiebetriebe und Veranstaltungen
-
-<sup>1</sup> In Gastronomiebetrieben sowie bei öffentlichen und privaten Veranstaltungen:
-
-- a) ist für das Servicepersonal das Tragen einer Gesichtsmaske obligatorisch;
-- b) erfolgt die Konsumation ausschliesslich sitzend.
+- a)\* Für das Servicepersonal ist das Tragen einer Gesichtsmaske obligatorisch. Für Ausnahmen von der Maskentragpflicht wird Art. 3b Abs. 2 Bst. e der Covid-19-Verordnung besondere Lage sachgemäss angewendet.
+- b)\* Die Konsumation von Speisen und Getränken erfolgt ausschliesslich sitzend.
 
 ###### Art. 8\* Tanzverbot
 
@@ -114,12 +111,21 @@ nGS 2020-057
 | Gliederungstitel 1. | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 1, Abs. 1, a) | geändert | 2020-074 | 16.09.2020 | 01.10.2020 |
 | Art. 1, Abs. 2 | aufgehoben | 2020-074 | 16.09.2020 | 01.10.2020 |
+| Art. 1, Abs. 3 | eingefügt | 2020-077 | 20.10.2020 | 21.10.2020 |
 | Art. 2, Abs. 1 | geändert | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 3, Abs. 1 | geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 3, Abs. 1, a) | eingefügt | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 3, Abs. 1, b) | eingefügt | 2020-077 | 20.10.2020 | 21.10.2020 |
 | Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2020-074 | 16.09.2020 | 01.10.2020 |
 | Art. 5, Abs. 2 | geändert | 2020-074 | 16.09.2020 | 01.10.2020 |
 | Gliederungstitel 2. | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 6 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 6 | aufgehoben | 2020-077 | 20.10.2020 | 21.10.2020 |
 | Art. 7 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 7 | Artikeltitel geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 7, Abs. 1 | geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 7, Abs. 1, a) | geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 7, Abs. 1, b) | geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
 | Art. 8 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 9 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 10 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
@@ -141,11 +147,20 @@ nGS 2020-057
 | 16.10.2020 | 17.10.2020 | Art. 8 | eingefügt | 2020-076 |
 | 16.10.2020 | 17.10.2020 | Art. 9 | eingefügt | 2020-076 |
 | 16.10.2020 | 17.10.2020 | Art. 10 | eingefügt | 2020-076 |
+| 20.10.2020 | 21.10.2020 | Art. 1, Abs. 3 | eingefügt | 2020-077 |
+| 20.10.2020 | 21.10.2020 | Art. 3, Abs. 1 | geändert | 2020-077 |
+| 20.10.2020 | 21.10.2020 | Art. 3, Abs. 1, a) | eingefügt | 2020-077 |
+| 20.10.2020 | 21.10.2020 | Art. 3, Abs. 1, b) | eingefügt | 2020-077 |
+| 20.10.2020 | 21.10.2020 | Art. 6 | aufgehoben | 2020-077 |
+| 20.10.2020 | 21.10.2020 | Art. 7 | Artikeltitel geändert | 2020-077 |
+| 20.10.2020 | 21.10.2020 | Art. 7, Abs. 1 | geändert | 2020-077 |
+| 20.10.2020 | 21.10.2020 | Art. 7, Abs. 1, a) | geändert | 2020-077 |
+| 20.10.2020 | 21.10.2020 | Art. 7, Abs. 1, b) | geändert | 2020-077 |
 
 [^1]: SR 818.101.26; nachfolgend Covid-19-Verordnung besondere Lage.
 [^2]: In Vollzug ab 24. Juni 2020.
 [^3]: sGS 553.1.
-[^4]: SR 818.101.
-[^5]: Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
+[^4]: sGS 553.1.
+[^5]: SR 818.101.
 [^6]: Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
 [^7]: SR 818.101.
