@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2018-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20181023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20181023-fr-pdf-a.pdf"
+version: "2020-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20201022/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20201022-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 23 octobre 2018)
+(Etat le 22 octobre 2020)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -1605,7 +1605,7 @@ du commerce international. Conv. de Rotterdam
 
 0.916.21
 
-Champ d’application le 23 octobre 20184
+Champ d’application le 22 octobre 20204
 États parties
 
 Ratification
@@ -1614,6 +1614,7 @@ Adhésion (A)
 Afghanistan
 Afrique du Sud
 Albanie
+Algérie
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -1622,6 +1623,7 @@ Arménie
 Australie
 Autriche*
 Bahreïn
+Barbade
 Belgique
 Belize
 Bénin
@@ -1645,12 +1647,11 @@ Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
-Corée (Sud)
-Costa Rica
 
 6 mars
 4 septembre
 9 août
+21 juillet
 11 janvier
 23 août
 7 septembre
@@ -1659,6 +1660,7 @@ Costa Rica
 20 mai
 27 août
 16 avril
+8 octobre
 23 octobre
 20 avril
 5 janvier
@@ -1682,8 +1684,6 @@ Costa Rica
 13 juillet
 23 mars
 6 février
-11 août
-13 août
 
 4
 
@@ -1692,6 +1692,7 @@ Entrée en vigueur
 2013 A
 2002 A
 2010 A
+2020 A
 2001
 2010 A
 2000 A
@@ -1700,6 +1701,7 @@ Entrée en vigueur
 2004
 2002
 2012 A
+2020
 2002
 2005 A
 2004
@@ -1723,12 +1725,11 @@ Entrée en vigueur
 2006
 2005
 2004 A
-2003
-2009
 
 4 juin
 24 février
 7 novembre
+19 octobre
 24 février
 21 novembre
 24 février
@@ -1737,6 +1738,7 @@ Entrée en vigueur
 18 août
 24 février
 15 juillet
+6 janvier
 24 février
 19 juillet
 4 avril
@@ -1760,12 +1762,11 @@ Entrée en vigueur
 11 octobre
 21 juin
 6 mai
-24 février
-11 novembre
 
 2013
 2004
 2010
+2020
 2004
 2010
 2004
@@ -1774,6 +1775,7 @@ Entrée en vigueur
 2004
 2004
 2012
+2021
 2004
 2005
 2004
@@ -1797,11 +1799,9 @@ Entrée en vigueur
 2006
 2005
 2004
-2004
-2009
 
 RO 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
-2011 3559, 2013 415 3535, 2016 3869, 2018 3995.
+2011 3559, 2013 415 3535, 2016 3869, 2018 3995, 2020 4563.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1816,6 +1816,8 @@ Production agricole
 Ratification
 Adhésion (A)
 
+Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
@@ -1828,6 +1830,7 @@ El Salvador
 Érythrée
 Espagne
 Estonie*
+Eswatini
 Éthiopie
 Finlande
 France
@@ -1847,8 +1850,8 @@ Hongrie
 Îles Marshall
 Inde
 Indonésie
-Iraq
 Iran
+Iraq
 Irlande
 Israël*
 Italie
@@ -1858,10 +1861,9 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-Koweït
-Laos
-Lesotho
 
+11 août
+13 août
 20 janvier
 16 novembre
 22 février
@@ -1874,6 +1876,7 @@ Lesotho
 10 mars
 2 mars
 13 juin
+24 septembre
 9 janvier
 4 juin
 17 février
@@ -1893,8 +1896,8 @@ Lesotho
 27 janvier
 24 mai
 24 septembre
-18 avril
 26 août
+18 avril
 10 juin
 3 octobre
 27 août
@@ -1904,14 +1907,13 @@ Lesotho
 1er novembre
 3 février
 25 mai
-12 mai
-21 septembre
-30 mai
 
 32
 
 Entrée en vigueur
 
+2003
+2009
 2004
 2007 A
 2008
@@ -1924,6 +1926,7 @@ Entrée en vigueur
 2005 A
 2004
 2006 A
+2012 A
 2003 A
 2004
 2004
@@ -1943,8 +1946,8 @@ Entrée en vigueur
 2003 A
 2005 A
 2013
-2017 A
 2004
+2017 A
 2005 A
 2011
 2002
@@ -1954,10 +1957,9 @@ Entrée en vigueur
 2007 A
 2005
 2000
-2006
-2010 A
-2008 A
 
+24 février
+11 novembre
 19 avril
 14 février
 22 mai
@@ -1970,6 +1972,7 @@ Entrée en vigueur
 8 juin
 31 mai
 11 septembre
+23 décembre
 24 février
 2 septembre
 17 mai
@@ -1989,8 +1992,8 @@ Entrée en vigueur
 24 février
 22 août
 23 décembre
-17 juillet
 24 novembre
+17 juillet
 8 septembre
 1er janvier
 24 février
@@ -2000,11 +2003,10 @@ Entrée en vigueur
 30 janvier
 4 mai
 24 février
-10 août
-20 décembre
-28 août
 
 2004
+2009
+2004
 2008
 2008
 2004
@@ -2016,6 +2018,7 @@ Entrée en vigueur
 2005
 2004
 2006
+2012
 2004
 2004
 2004
@@ -2035,8 +2038,8 @@ Entrée en vigueur
 2004
 2005
 2013
-2017
 2004
+2017
 2005
 2012
 2004
@@ -2046,9 +2049,6 @@ Entrée en vigueur
 2008
 2005
 2004
-2006
-2010
-2008
 
 Procédure de consentement préalable en connaissance de cause applicable
 à certains produits chimiques et pesticides dangereux qui font l’objet
@@ -2059,6 +2059,9 @@ du commerce international. Conv. de Rotterdam
 Ratification
 Adhésion (A)
 
+Koweït
+Laos
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -2066,7 +2069,7 @@ Libye
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine
+Macédoine du Nord
 Madagascar
 Malaisie
 Malawi
@@ -2099,10 +2102,10 @@ Pérou
 Philippines
 Pologne
 Portugal
-Qatar
-République dominicaine
-République tchèque
 
+12 mai
+21 septembre
+30 mai
 23 avril
 13 novembre
 22 septembre
@@ -2143,14 +2146,14 @@ République tchèque
 31 juillet
 14 septembre
 16 février
-10 décembre
-24 mars
-12 juin
 
 0.916.21
 
 Entrée en vigueur
 
+2006
+2010 A
+2008 A
 2003 A
 2006 A
 2004 A
@@ -2191,10 +2194,10 @@ Entrée en vigueur
 2006
 2005 A
 2005
-2004 A
-2006 A
-2000
 
+10 août
+20 décembre
+28 août
 24 février
 11 février
 21 décembre
@@ -2235,10 +2238,10 @@ Entrée en vigueur
 29 octobre
 13 décembre
 17 mai
-10 mars
-22 juin
-24 février
 
+2006
+2010
+2008
 2004
 2007
 2004
@@ -2279,9 +2282,6 @@ Entrée en vigueur
 2006
 2005
 2005
-2005
-2006
-2004
 33
 
 0.916.21
@@ -2293,6 +2293,9 @@ Production agricole
 Ratification
 Adhésion (A)
 
+Qatar
+République dominicaine
+République tchèque
 Roumanie
 Royaume-Uni
 Russie
@@ -2313,7 +2316,6 @@ Sri Lanka
 Suède
 Suisse
 Suriname
-Swaziland
 Syrie*
 Tanzanie
 Tchad
@@ -2323,6 +2325,7 @@ Tonga
 Trinité-et-Tobago
 Tunisie
 Turquie
+Tuvalu
 Ukraine
 Union européenne (UE)*
 Uruguay
@@ -2331,6 +2334,9 @@ Venezuela
 Vietnam
 Yémen
 
+10 décembre
+24 mars
+12 juin
 2 septembre
 17 juin
 28 avril
@@ -2352,7 +2358,6 @@ Yémen
 10 janvier
 30 mai
 24 septembre
-24 septembre
 26 août
 10 mars
 19 février
@@ -2361,6 +2366,7 @@ Yémen
 16 décembre
 9 février
 21 septembre
+21 août
 6 décembre
 20 décembre
 4 mars
@@ -2373,6 +2379,9 @@ Yémen
 
 Entrée en vigueur
 
+2004 A
+2006 A
+2000
 2003 A
 2004
 2011 A
@@ -2393,7 +2402,6 @@ Entrée en vigueur
 2003
 2002
 2000 A
-2012 A
 2003
 2002
 2004
@@ -2403,6 +2411,7 @@ Entrée en vigueur
 2009 A
 2016
 2017
+2020 A
 2002 A
 2002
 2003
@@ -2411,6 +2420,9 @@ Entrée en vigueur
 2007 A
 2006 A
 
+10 mars
+22 juin
+24 février
 24 février
 15 septembre
 27 juillet
@@ -2431,7 +2443,6 @@ Entrée en vigueur
 24 février
 24 février
 24 février
-23 décembre
 24 février
 24 février
 8 juin
@@ -2441,6 +2452,7 @@ Entrée en vigueur
 16 mars
 9 mai
 20 décembre
+19 novembre
 24 février
 24 février
 24 février
@@ -2449,6 +2461,9 @@ Entrée en vigueur
 5 août
 5 mai
 
+2005
+2006
+2004
 2004
 2004
 2011
@@ -2469,7 +2484,6 @@ Entrée en vigueur
 2004
 2004
 2004
-2012
 2004
 2004
 2004
@@ -2479,6 +2493,7 @@ Entrée en vigueur
 2010
 2016
 2017
+2020
 2004
 2004
 2004
@@ -2516,9 +2531,11 @@ Entrée en vigueur
 2012
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
-ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+> Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès
+de la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 a Exclusion territoriale à l’égard des îles Féroé et du Groenland.
 b Exclusion territoriale; la présente ratification ne visera pas les Tokélaou tant que le Gouvernement néo-zélandais n’aura pas déposé une déclaration à cet effet.
 c Pour le Royaume en Europe.

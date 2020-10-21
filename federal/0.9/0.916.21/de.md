@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2018-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20181023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20181023-de-pdf-a.pdf"
+version: "2020-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20201022/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20201022-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 23. Oktober 2018)
+(Stand am 22. Oktober 2020)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -1616,7 +1616,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Landwirtschaftliche Produktion
 
-Geltungsbereich am 23. Oktober 20185
+Geltungsbereich am 22. Oktober 20205
 Vertragsstaaten
 
 Ratifikation
@@ -1626,6 +1626,7 @@ Inkrafttreten
 
 Afghanistan
 Albanien
+Algerien
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
@@ -1633,6 +1634,7 @@ Armenien
 Äthiopien
 Australien
 Bahrain
+Barbados
 Belgien
 Belize
 Benin
@@ -1660,14 +1662,13 @@ El Salvador
 Eritrea
 Estland*
 Eswatini
-Europäische Union*
-Finnland
-Frankreich
 
 6. März
 2013 B
 9. August
 2010 B
+21. Juli
+2020 B
 23. August
 2010 B
 7. Februar
@@ -1681,6 +1682,8 @@ Frankreich
 2004
 16. April
 2012 B
+8. Oktober
+2020
 23. Oktober
 2002
 20. April
@@ -1728,15 +1731,12 @@ Frankreich
 13. Juni
 2006 B
 24. September 2012 B
-20. Dezember 2002
-4. Juni
-2004
-17. Februar
-2004
 
 4. Juni
 2013
 7. November 2010
+19. Oktober
+2020
 21. November 2010
 24. Februar
 2004
@@ -1749,6 +1749,8 @@ Frankreich
 2004
 15. Juli
 2012
+6. Januar
+2021
 24. Februar
 2004
 19. Juli
@@ -1797,18 +1799,15 @@ Frankreich
 2005
 11. September 2006
 23. Dezember 2012
-24. Februar
-2004
-2. September 2004
-17. Mai
-2004
 
 5
 
 32
 
 AS 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
-2011 3559, 2013 415 3535, 2016 3869, 2018 3995. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2011 3559, 2013 415 3535, 2016 3869, 2018 3995, 2020 4563.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte
 gefährliche Chemikalien sowie Pestizide im internationalen Handel.
@@ -1823,6 +1822,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Europäische Union*
+Finnland
+Frankreich
 Gabun
 Gambia
 Georgien
@@ -1863,10 +1865,12 @@ Kuwait
 Laos
 Lesotho
 Lettland
-Libanon
-Liberia
-Libyen
 
+20. Dezember 2002
+4. Juni
+2004
+17. Februar
+2004
 18. Dezember 2003 B
 26. Februar
 2002 B
@@ -1937,11 +1941,12 @@ Libyen
 2008 B
 23. April
 2003 B
-13. November 2006 B
-22. September 2004 B
-9. Juli
-2002 B
 
+24. Februar
+2004
+2. September 2004
+17. Mai
+2004
 17. März
 2004
 24. Februar
@@ -2014,11 +2019,6 @@ Libyen
 2008
 24. Februar
 2004
-11. Februar
-2007
-21. Dezember 2004
-24. Februar
-2004
 33
 
 0.916.21
@@ -2032,6 +2032,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Libanon
+Liberia
+Libyen
 Liechtenstein
 Litauen
 Luxemburg
@@ -2074,10 +2077,11 @@ Rumänien
 Russland
 Sambia
 Samoa
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
 
+13. November 2006 B
+22. September 2004 B
+9. Juli
+2002 B
 18. Juni
 2004 B
 17. März
@@ -2153,12 +2157,12 @@ Schweden
 2011 B
 30. Mai
 2002 B
-23. Mai
-2013 B
-7. September 2000 B
-10. Oktober
-2003
 
+11. Februar
+2007
+21. Dezember 2004
+24. Februar
+2004
 16. September 2004
 15. Juni
 2004
@@ -2235,12 +2239,6 @@ Schweden
 2011
 24. Februar
 2004
-21. August
-2013
-24. Februar
-2004
-24. Februar
-2004
 
 34
 
@@ -2257,6 +2255,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
 Schweiz
 Senegal
 Serbien
@@ -2283,6 +2284,7 @@ Tschad
 Tschechische Republik
 Tunesien
 Türkei
+Tuvalu
 Uganda
 Ukraine
 Ungarn
@@ -2291,9 +2293,12 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
-Vietnam
-Zypern
 
+23. Mai
+2013 B
+7. September 2000 B
+10. Oktober
+2003
 10. Januar
 2002
 20. Juli
@@ -2340,6 +2345,8 @@ Zypern
 9. Februar
 2016
 21. September 2017
+21. August
+2020 B
 18. August
 2008 B
 6. Dezember 2002 B
@@ -2354,10 +2361,13 @@ Zypern
 10. September 2002 B
 17. Juni
 2004
-7. Mai
-2007 B
-17. Dezember 2004
 
+21. August
+2013
+24. Februar
+2004
+24. Februar
+2004
 24. Februar
 2004
 24. Februar
@@ -2407,6 +2417,7 @@ Zypern
 9. Mai
 2016
 20. Dezember 2017
+19. November 2020
 16. November 2008
 24. Februar
 2004
@@ -2421,23 +2432,41 @@ Zypern
 24. Februar
 2004
 15. September 2004
-5. August
-2007
-17. März
-2005
-
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Das Übereink. gilt weder für die Färöer-Inseln noch für Grönland.
-b Das Übereink. gilt nicht für Tokelau.
-c Für das Königreich in Europa.
 
 35
 
 0.916.21
 
-36
-
 Landwirtschaftliche Produktion
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vietnam
+Zypern
+
+7. Mai
+2007 B
+17. Dezember 2004
+
+5. August
+17. März
+
+2007
+2005
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des
+Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
+a Das Übereink. gilt weder für die Färöer-Inseln noch für Grönland.
+b Das Übereink. gilt nicht für Tokelau.
+c Für das Königreich in Europa.
+
+36

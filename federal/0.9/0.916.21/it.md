@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2018-10-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20181023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20181023-it-pdf-a.pdf"
+version: "2020-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20201022/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20201022-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 23 ottobre 2018)
+(Stato 22 ottobre 2020)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
@@ -1622,7 +1622,7 @@ Conv. di Rotterdam
 
 0.916.21
 
-Campo d’applicazione il 23 ottobre 20185
+Campo d’applicazione il 22 ottobre 20205
 Stati partecipanti
 
 Ratifica
@@ -1630,6 +1630,7 @@ Adesione (A)
 
 Afghanistan
 Albania
+Algeria
 Antigua e Barbuda
 Arabia Saudita
 Argentina
@@ -1637,6 +1638,7 @@ Armenia
 Australia
 Austria*
 Bahrein
+Barbados
 Belgio
 Belize
 Benin
@@ -1665,6 +1667,7 @@ Corea (Nord)
 
 6 marzo
 9 agosto
+21 luglio
 23 agosto
 7 settembre
 11 giugno
@@ -1672,6 +1675,7 @@ Corea (Nord)
 20 maggio
 27 agosto
 16 aprile
+8 ottobre
 23 ottobre
 20 aprile
 5 gennaio
@@ -1704,6 +1708,7 @@ Entrata in vigore
 
 2013 A
 2010 A
+2020 A
 2010 A
 2000 A
 2004
@@ -1711,6 +1716,7 @@ Entrata in vigore
 2004
 2002
 2012 A
+2020
 2002
 2005 A
 2004
@@ -1739,6 +1745,7 @@ Entrata in vigore
 
 4 giugno
 7 novembre
+19 ottobre
 21 novembre
 24 febbraio
 9 settembre
@@ -1746,6 +1753,7 @@ Entrata in vigore
 18 agosto
 24 febbraio
 15 luglio
+6 gennaio
 24 febbraio
 19 luglio
 4 aprile
@@ -1774,6 +1782,7 @@ Entrata in vigore
 
 2013
 2010
+2020
 2010
 2004
 2004
@@ -1781,6 +1790,7 @@ Entrata in vigore
 2004
 2004
 2012
+2021
 2004
 2005
 2004
@@ -1808,9 +1818,9 @@ Entrata in vigore
 2004
 
 RU 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243, 2011
-3559, 2013 415 3535, 2016 3869 e 2018 3995.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
+3559, 2013 415 3535, 2016 3869, 2018 3995, 2020 4563.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 31
 
@@ -1838,6 +1848,7 @@ El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia*
+Eswatini
 Etiopia
 Filippine
 Finlandia
@@ -1891,6 +1902,7 @@ Kazakstan
 2005 A
 13 giugno
 2006 A
+24 settembre 2012 A
 9 gennaio
 2003 A
 31 luglio
@@ -1958,6 +1970,7 @@ Kazakstan
 24 febbraio
 8 giugno
 11 settembre
+23 dicembre
 24 febbraio
 29 ottobre
 2 settembre
@@ -2004,6 +2017,7 @@ Kazakstan
 2004
 2005
 2006
+2012
 2004
 2006
 2004
@@ -2056,7 +2070,7 @@ Libia
 Liechtenstein
 Lituania
 Lussemburgo
-Macedonia
+Macedonia del Nord
 Madagascar
 Malawi
 Malaysia
@@ -2293,7 +2307,6 @@ Sudan
 Suriname
 Svezia
 Svizzera
-Swaziland
 Tanzania
 Thailandia
 Togo
@@ -2301,6 +2314,7 @@ Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
+Tuvalu
 Ucraina
 Uganda
 Ungheria
@@ -2356,7 +2370,6 @@ Vietnam
 2003
 10 gennaio
 2002
-24 settembre 2012 A
 26 agosto
 2002
 19 febbraio
@@ -2369,6 +2382,8 @@ Vietnam
 9 febbraio
 2016
 21 settembre 2017
+21 agosto
+2020 A
 6 dicembre 2002 A
 18 agosto
 2008 A
@@ -2411,7 +2426,6 @@ Vietnam
 24 febbraio
 24 febbraio
 24 febbraio
-23 dicembre
 24 febbraio
 24 febbraio
 21 settembre
@@ -2419,6 +2433,7 @@ Vietnam
 16 marzo
 9 maggio
 20 dicembre
+19 novembre
 24 febbraio
 16 novembre
 24 febbraio
@@ -2457,7 +2472,6 @@ Vietnam
 2004
 2004
 2004
-2012
 2004
 2004
 2004
@@ -2465,6 +2479,7 @@ Vietnam
 2010
 2016
 2017
+2020
 2004
 2008
 2004
@@ -2510,8 +2525,9 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations
+Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP),
+Sezione Trattati internazionali, 3003 Berna.
 a Esclusione territoriale nei confronti delle Isole Faroe e della Groenlandia.
 b La Conv. non vale per il Tokelau.
 c Per il Regno in Europa.
