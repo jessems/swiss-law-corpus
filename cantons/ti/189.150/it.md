@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "189.150"
 title: "Decreto esecutivo concernente il funzionamento delle Autorità comunali, consortili e patriziali in tempo di emergenza epidemiologica da COVID-19"
 lang: "it"
-version: "2020-06-19"
-source: "https://www.lexfind.ch/tolv/188772/it"
+version: "2020-10-23"
+source: "https://www.lexfind.ch/tolv/191621/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32353"
 format: "pdf"
 ---
@@ -83,9 +83,10 @@ articoli 26 e 55 LOC, la pubblicità delle sedute può essere garantita tramite 
 internet di registrazioni audio o video durante il periodo di ricorso e di referendum, oppure tramite
 streaming audio o video in diretta.
 Art. 28
-Nell’impossibilità della tenuta di una seduta alla presenza dei suoi membri, il Municipio
-può indire sedute a distanza. Sono da salvaguardare le modalità decisionali e di verbalizzazione
-previste dalla LOC. Va inoltre garantita la riservatezza, la sicurezza e l’integrità dei dati.
+Per motivi legati alla situazione epidemiologica, il Municipio può tenere sedute in
+videoconferenza o autorizzare la partecipazione di suoi membri con questo sistema. Devono essere
+salvaguardate le modalità decisionali e di verbalizzazione previste dalla LOC e garantite la
+riservatezza, la sicurezza e l’integrità dei dati.
 Art. 3
 Se la maggioranza assoluta dei suoi membri per assenza causata dal COVID-19 non
 può partecipare ad una seduta, anche tenuta secondo la modalità dell’art. 2, il Municipio può
@@ -108,18 +109,18 @@ Art. 7
 …10
 
 Art. 811
-Il presente decreto esecutivo è pubblicato sul sito del Cantone (pubblicazione
-straordinaria ex art. 9 LPU), entra in vigore immediatamente12 e ha effetto fino al 31 dicembre 2020.
+Il presente decreto esecutivo è pubblicato nel sito del Cantone (pubblicazione
+straordinaria ex art. 9 LPU), entra in vigore immediatamente e ha effetto fino al 30 giugno 2021.
 Pubblicato straordinariamente nel sito internet del Cantone il 20 marzo 2020 e ordinariamente nel
 BU 2020, 85.
 
 Art. introdotto dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
-Art. modificato dal DE 6.5.2020; in vigore dal 8.5.2020 - BU 2020, 161.
+Art. modificato dal DE 21.10.2020; in vigore dal 23.10.2020 - BU 2020, 308; precedente modifica: BU
+2020, 161.
 9 Art. modificato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211.
 10 Art. abrogato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211.
-11 Art. modificato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211; precedente modifica: BU
-2020, 141.
-12 Entrata in vigore: 20 marzo 2020 - BU 2020, 85.
+11 Art. modificato dal DE 21.10.2020; in vigore dal 23.10.2020 - BU 2020, 308; precedenti modifiche: BU
+2020, 141 e 211.
 7
 8
 
