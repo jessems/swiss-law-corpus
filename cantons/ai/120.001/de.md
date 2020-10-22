@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2020-10-19"
-source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1856/show_as_json"
+version: "2020-10-23"
+source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1858/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona
 
 (StKB COVID-19)
 
-vom 14.04.2020 (Stand 19.10.2020)
+vom 14.04.2020 (Stand 23.10.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -61,37 +61,30 @@ beschliesst:
 
 <sup>1</sup> Zur Abfederung der durch die Bekämpfung der Corona-Pandemie im Kulturbereich entstehenden wirtschaftlichen Auswirkungen steht ein Betrag von Fr. 189'000.-- aus dem Swisslos-Fonds zur Verfügung.
 
-<sup>2</sup> Die Leistung von Unterstützungsbeiträgen richtet sich nach der im Rahmen der COVID-Verordnung Kultur vom 20. März 2020 abgeschlossenen Leistungsvereinbarung mit dem Bund.
+<sup>1a</sup> Für die Zeit vom 1. November 2020 bis zum 31. Dezember 2021 steht ein weiterer Betrag aus dem Swisslos-Fonds von Fr. 174'500.-- zur Verfügung. \*
 
-###### Art. 9a \* Maskentragpflicht
+<sup>2</sup> Die Leistung von Unterstützungsbeiträgen richtet sich nach den mit dem Bund abgeschlossenen Leistungsvereinbarungen. \*
 
-<sup>1</sup> Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen mit mehr als 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch.
+###### Art. 9a \* Private Veranstaltungen \*
 
-<sup>2</sup> Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen mit bis zu 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch, wenn ein Mindestabstand von 1.5 Metern nicht eingehalten wird.
+<sup>1</sup> Bei privaten Veranstaltungen gilt für allfällig eingesetztes gewerbliches Servicepersonal während der Servicedienstleistung eine Maskentragpflicht. Keine Pflicht besteht für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können. \*
 
-<sup>3</sup> Keine Maskentragpflicht besteht für Personen, die
+<sup>2</sup> Weiter gilt für private Veranstaltungen, dass die Konsumation von Speisen und Getränken ausschliesslich sitzend vorgenommen werden darf. \*
 
-- a) an Tischen sitzen, insbesondere zur Konsumation;
-- b) im Rahmen der Veranstaltung eine besondere Rolle übernehmen, insbesondere eine Rede halten, einen kulturellen Beitrag leisten oder als Sportlerin oder als Sportler aktiv sind ;
-- c) professionelle Tätigkeiten ausüben, die durch das Tragen einer Gesichtsmaske verunmöglicht werden.
+<sup>3</sup> … \*
 
-<sup>4</sup> Von einer Maskentragpflicht generell ausgenommen sind
+<sup>4</sup> … \*
 
-- a) Kinder, die das 12. Altersjahr noch nicht vollendet haben;
-- b) Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können.
-
-###### Art. 9b \* Gastronomiebetriebe und Veranstaltungen mit Bedienung
-
-<sup>1</sup> In Gastronomiebetrieben sowie bei öffentlichen und privaten Veranstaltungen mit Bedienung
-
-- a) ist für das Servicepersonal das Tragen einer Gesichtsmaske obligatorisch;
-- b) muss die Konsumation ausschliesslich sitzend vorgenommen werden.
+###### Art. 9b \* …
 
 ###### Art. 9c \* Tanzverbot
 
-<sup>1</sup> Das Tanzen in öffentlich zugänglichen Einrichtungen und Betrieben sowie an öffentlichen Veranstaltungen ist verboten. Das Verbot umfasst auch das Tanzen in Tanzschulen und Sportvereinen.
+<sup>1</sup> Das Tanzen in öffentlich zugänglichen Einrichtungen und Betrieben sowie an öffentlichen Veranstaltungen ist verboten. Dies gilt auch für das Tanzen in Clubs und Bars. \*
 
-<sup>2</sup> Ausgenommen sind professionelle Tanzdarbietungen im Rahmen von Veranstaltungen und Proben hierfür.
+<sup>2</sup> Ausgenommen sind: \*
+
+- a) \* das Tanzen in Fitnessstudios, Sportvereinen, Tanzschulen und ähnlichen öffentlich zugänglichen Einrichtungen und Betrieben, wenn der Mindestabstand von 1.5 Metern eingehalten wird;
+- b) \* professionelle Tanzdarbietungen im Rahmen von Veranstaltungen sowie Proben hierfür.
 
 ###### Art. 9d \* Kontaktdaten
 
@@ -135,6 +128,18 @@ cGS 2020-10
 | 16.10.2020 | 19.10.2020 | Art. 9c | eingefügt | 2020-32 |
 | 16.10.2020 | 19.10.2020 | Art. 9d | eingefügt | 2020-32 |
 | 16.10.2020 | 19.10.2020 | Art. 9e | eingefügt | 2020-32 |
+| 20.10.2020 | 23.10.2020 | Art. 9 Abs. 1a | eingefügt | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9 Abs. 2 | geändert | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9a | Titel geändert | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9a Abs. 1 | geändert | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9a Abs. 2 | geändert | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9a Abs. 3 | aufgehoben | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9a Abs. 4 | aufgehoben | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9b | aufgehoben | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9c Abs. 1 | geändert | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9c Abs. 2 | geändert | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9c Abs. 2, a) | eingefügt | 2020-34 |
+| 20.10.2020 | 23.10.2020 | Art. 9c Abs. 2, b) | eingefügt | 2020-34 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -153,9 +158,21 @@ cGS 2020-10
 | Art. 6 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 7 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 8 Abs. 3 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
+| Art. 9 Abs. 1a | 20.10.2020 | 23.10.2020 | eingefügt | 2020-34 |
+| Art. 9 Abs. 2 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
 | Art. 9a | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
+| Art. 9a | 20.10.2020 | 23.10.2020 | Titel geändert | 2020-34 |
+| Art. 9a Abs. 1 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
+| Art. 9a Abs. 2 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
+| Art. 9a Abs. 3 | 20.10.2020 | 23.10.2020 | aufgehoben | 2020-34 |
+| Art. 9a Abs. 4 | 20.10.2020 | 23.10.2020 | aufgehoben | 2020-34 |
 | Art. 9b | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
+| Art. 9b | 20.10.2020 | 23.10.2020 | aufgehoben | 2020-34 |
 | Art. 9c | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
+| Art. 9c Abs. 1 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
+| Art. 9c Abs. 2 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
+| Art. 9c Abs. 2, a) | 20.10.2020 | 23.10.2020 | eingefügt | 2020-34 |
+| Art. 9c Abs. 2, b) | 20.10.2020 | 23.10.2020 | eingefügt | 2020-34 |
 | Art. 9d | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
 | Art. 9e | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
 | Art. 10 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
