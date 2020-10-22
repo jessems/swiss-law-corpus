@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA)"
 short: "OSIA"
 lang: "it"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200423/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200423-it-pdf-a.pdf"
+version: "2020-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20201023/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20201023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’infrastruttura aeronautica
 748.131.1
 
 (OSIA)
-del 23 novembre 1994 (Stato 23 aprile 2020)
+del 23 novembre 1994 (Stato 23 ottobre 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 6a, 8 capoversi 2 e 6, 12 capoversi 1 e 2,
@@ -1732,11 +1732,7 @@ i decolli o gli atterraggi di aeromobili di Stato autorizzati dall’UFAC.
 
 re deroghe alle disposizioni di cui all’articolo 39 capoversi 1 e 2. Egli comunica
 queste deroghe all’UFAC.
-2bis Gli esercenti degli aeroporti nazionali di Ginevra e Zurigo possono concedere
-deroghe alle disposizioni di cui all’articolo 39 capoversi 1 e 2 per voli di approvvigionamento e di rimpatrio necessari per far fronte alla pandemia di COVID-19 e alle
-sue conseguenze, e che non possono essere svolti regolarmente durante le ore di
-esercizio diurno. Gli esercenti di detti aeroporti notificano settimanalmente
-all’UFAC le deroghe concesse.85
+2bis ...85
 3 L’UFAC può autorizzare temporaneamente decolli e atterraggi di aeromobili fra le
 
 ore 22 e le ore 6:
@@ -1758,11 +1754,20 @@ Art. 40 a 4788
 Titolo terzo:…
 Art. 48 e 4989
 
+Titolo quarto: Atterraggi esterni
+Art. 5090
+
+Applicabilità dell’ordinanza sugli atterraggi esterni
+
+Agli atterraggi esterni si applica l’ordinanza del 14 maggio 201491 sugli atterraggi
+esterni.
 85
 86
 87
 88
 89
+
+90
 
 Introdotto dal n. I dell’O del 22 apr. 2020, in vigore dal 23 apr. al 22 ott. 2020
 (RU 2020 1331).
@@ -1774,6 +1779,8 @@ Abrogati dal n. 2 dell’annesso dell’O del 12 apr. 2000, con effetto dal 1° 
 Abrogati dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
 la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000
 (RU 2000 703).
+Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal
+1° set. 2014 (RU 2014 1339).
 
 25
 
@@ -1781,13 +1788,6 @@ la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1
 
 Aviazione
 
-Titolo quarto: Atterraggi esterni
-Art. 5090
-
-Applicabilità dell’ordinanza sugli atterraggi esterni
-
-Agli atterraggi esterni si applica l’ordinanza del 14 maggio 201491 sugli atterraggi
-esterni.
 Art. 51 a 5392
 Art. 54
 
@@ -1810,8 +1810,8 @@ Le aree d’atterraggio in prossimità degli ospedali nonché le altre aree d’
 destinate esclusivamente alle operazioni di soccorso, segnatamente di salvataggio e
 ricerca, possono essere sistemate ed utilizzate senza autorizzazione dell’Ufficio
 federale.
+Art. 57 e 5898
 
-90
 91
 92
 93
@@ -1820,11 +1820,10 @@ federale.
 95
 96
 97
+98
 
 26
 
-Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal
-1° set. 2014 (RU 2014 1339).
 RS 748.132.3
 Abrogati dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal
 1° set. 2014 (RU 2014 1339).
@@ -1839,12 +1838,12 @@ Abrogato dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, co
 1° set. 2014 (RU 2014 1339).
 Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal
 1° set. 2014 (RU 2014 1339).
+Abrogati dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal
+1° set. 2014 (RU 2014 1339).
 
 Infrastruttura aeronautica. O
 
 748.131.1
-
-Art. 57 e 5898
 
 Titolo quinto: Ostacoli alla navigazione aerea e zone di sicurezza99
 Capitolo 1:100 Disposizioni generali
@@ -1881,16 +1880,20 @@ Esonero dall’obbligo di misurazione
 I proprietari di ostacoli alla navigazione aerea con un’altezza compresa tra 25 m e
 100 m non devono eseguire nessuna misurazione. Sono fatti salvi i casi di cui
 all’articolo 65 capoverso 1 lettera b.
+Art. 60
 
-98
+Obbligo di collaborazione
+
+Le autorità cantonali e comunali nonché i proprietari di ostacoli e gli esercenti degli
+aerodromi assistono l’UFAC o i terzi da esso incaricati mettendo a disposizione tutti
+i documenti e le informazioni necessari.
+
 99
 100
 101
 102
 103
 
-Abrogati dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal
-1° set. 2014 (RU 2014 1339).
 Originario avanti l’art. 59. Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal
 1° gen. 2019 (RU 2018 3849).
 Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008
@@ -1904,16 +1907,9 @@ Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2
 27
 
 748.131.1
-Art. 60
+Art. 61
 
 Aviazione
-
-Obbligo di collaborazione
-
-Le autorità cantonali e comunali nonché i proprietari di ostacoli e gli esercenti degli
-aerodromi assistono l’UFAC o i terzi da esso incaricati mettendo a disposizione tutti
-i documenti e le informazioni necessari.
-Art. 61
 
 Pubblicazione
 

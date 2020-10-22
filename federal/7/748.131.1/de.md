@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL)"
 short: "VIL"
 lang: "de"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200423/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200423-de-pdf-a.pdf"
+version: "2020-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20201023/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20201023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.131.1
 
 (VIL)
-vom 23. November 1994 (Stand am 23. April 2020)
+vom 23. November 1994 (Stand am 23. Oktober 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 6a, 8 Absätze 2 und 6, 12 Absätze 1 und 2,
@@ -1732,10 +1732,7 @@ wurden.
 2 Der Flugplatzhalter kann bei unvorhergesehenen ausserordentlichen Ereignissen
 Ausnahmen von den Vorschriften nach Artikel 39 Absätze 1 und 2 gewähren. Er
 meldet diese Ausnahmen dem BAZL.
-2bis Die Halter der Landesflughäfen Genf und Zürich können für Versorgungs- und
-Repatriierungsflüge, die zur Bewältigung der COVID-19-Pandemie und ihrer Folgen
-notwendig sind und sich nicht während des Tagesbetriebs ordnungsgemäss abwickeln
-lassen, Ausnahmen von den Vorschriften gemäss Artikel 39 Absätze 1 und 2 gewähren. Sie melden die gewährten Ausnahmen wöchentlich dem BAZL.86
+2bis ...86
 3 Das BAZL kann vorübergehend Starts und Landungen von Luftfahrzeugen zwi-
 
 schen 22 und 6 Uhr bewilligen:
@@ -1757,6 +1754,7 @@ gemäss Absatz 3 bewilligten Nachtflüge.88
 85
 86
 87
+88
 
 Eingefügt durch Beilage Ziff. 2 der V vom 12. April 2000, in Kraft seit 1. Mai 2008
 (AS 2000 1388).
@@ -1766,6 +1764,8 @@ Eingefügt durch Ziff. I der V vom 13. Febr. 2008, in Kraft seit 15. März 2008
 Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft vom 23. April 2020 bis zum
 22. Okt. 2020 (AS 2020 1331).
 Fassung gemäss Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1139).
+Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1139).
 
 25
@@ -1801,7 +1801,6 @@ als Gebirgslandeplätze zu bezeichnen.95
 sion, der Schweizerische Alpenclub und die interessierten Kurvereine anzuhören.
 3 Es werden höchstens 40 Gebirgslandeplätze bezeichnet.96
 
-88
 89
 90
 
@@ -1814,8 +1813,6 @@ sion, der Schweizerische Alpenclub und die interessierten Kurvereine anzuhören.
 
 26
 
-Eingefügt durch Ziff. I 2 der V vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1139).
 Aufgehoben durch Beilage Ziff. 2 der V vom 12. April 2000, mit Wirkung seit 1. Mai 2000
 (AS 2000 1388).
 Aufgehoben durch Ziff. II 6 der V vom 2. Febr. 2000 zum Bundesgesetz über die
