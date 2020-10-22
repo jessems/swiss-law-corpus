@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2020-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20201010/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20201010-de-pdf-a.pdf"
+version: "2020-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20201023/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20201023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen gegen die Verschleppung der
 Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen1
-vom 18. Dezember 2017 (Stand am 10. Oktober 2020)
+vom 18. Dezember 2017 (Stand am 23. Oktober 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -287,7 +287,7 @@ Griechenland
 
 Fassung gemäss Ziff. II der V des BLV vom 23. April 2020 (AS 2020 1345). Bereinigt
 gemäss Ziff. II der V des BLV vom 8. Okt. 2020 (AS 2020 3983) und Ziff. I der V des
-BLV vom 8. Okt. 2020, in Kraft seit 10. Okt. 2020 (AS 2020 3987).
+BLV vom 21. Okt. 2020, in Kraft seit 23. Okt. 2020 (AS 2020 4347).
 
 5
 
@@ -347,16 +347,16 @@ EU-Grunderlass
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
 mit Publikationsdaten
 
-Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/1270 der Kommission vom
-(EU) 2020/1270
-11. September 2020 betreffend bestimmte vorläufige Massnahmen
-zum Schutz vor der Afrikanischen Schweinepest in Deutschland,
-Fassung gemäss ABl. L 297I vom 11.9.2020, S. 1.
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/1391 der Kommission vom
 (EU) 2020/1391
 2. Oktober 2020 betreffend bestimmte Massnahmen
 zum Schutz vor der Afrikanischen Schweinepest in Deutschland,
 Fassung gemäss ABl. L 321 vom 5.10.2020, S. 5.
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/1513 der Kommission vom
+(EU) 2020/1513
+15. Oktober 2020 betreffend bestimmte vorläufige Massnahmen
+zum Schutz vor der Afrikanischen Schweinepest in Deutschland,
+Fassung gemäss ABl. L 344 vom 19.10.2020, S. 29.
 
 In folgendem Mitgliedstaat der EU wurden solche Seuchengebiete festgelegt:
 Deutschland

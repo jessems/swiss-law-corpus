@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2020-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20201010/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20201010-it-pdf-a.pdf"
+version: "2020-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20201023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20201023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti contro la
 propagazione della peste suina africana nel traffico con
 Stati membri dell’Unione europea, Islanda e Norvegia1
-del 18 dicembre 2017 (Stato 10 ottobre 2020)
+del 18 dicembre 2017 (Stato 23 ottobre 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19662
@@ -278,7 +278,7 @@ Polonia
 
 Nuovo testo giusta il n. II dell’O dell’USAV del 23 apr. 2020 (RU 2020 1345).
 Aggiornato dal n. II dell’O dell’USAV dell’8 ott. 2020 (RU 2020 3983) e dal n. I dell’O
-dell’USAV dell’8 ott. 2020, in vigore dal 10 ott. 2020 (RU 2020 3987).
+dell’USAV del 21 ott. 2020, in vigore dal 23 ott. 2020 (RU 2020 4347).
 
 Provvedimenti contro la propagazione della peste suina africana
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O dell’USAV
@@ -326,24 +326,23 @@ Produzione agricola
 
 Zone infette
 
-Gli Stati membri dell’UE nonché le zone infette secondo la direttiva 2002/60/
-CE25 ubicate al di fuori delle zone di cui al numero 1 sono stabiliti nelle seguenti
-decisioni di esecuzione:
+Gli Stati membri dell’UE nonché le zone infette secondo la direttiva 2002/60/CE25
+ubicate al di fuori delle zone di cui al numero 1 sono stabiliti nelle decisioni di esecuzione che seguono:
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione (UE) 2020/1270 della Commissione,
-(UE) 2020/1270
-dell’11 settembre 2020, relativa ad alcune misure provvisorie
-di protezione contro la peste suina africana in Germania, versione
-della GU L 297I dell’11.9.2020, pag. 1.
 Decisione di esecuzione Decisione di esecuzione (UE) 2020/1391 della Commissione,
 (UE) 2020/1391
 del 2 ottobre 2020, relativa ad alcune misure di protezione contro
 la peste suina africana in Germania, versione della GU L 321
 del 5.10.2020, pag. 5.
+Decisione di esecuzione Decisione di esecuzione (UE) 2020/1513 della Commissione, del
+(UE) 2020/1513
+15 ottobre 2020, relativa ad alcune misure provvisorie di protezione
+contro la peste suina africana in Germania, versione della GU L 344
+del 19.10.2020, pag. 29.
 
 Nel seguente Stato membro dell’UE sono state stabilite tali zone infette:
 Germania
