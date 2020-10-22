@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordonnance du 23 novembre 1994 sur l'infrastructure aéronautique (OSIA)"
 short: "OSIA"
 lang: "fr"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20200423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20200423-fr-pdf-a.pdf"
+version: "2020-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20201023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20201023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’infrastructure aéronautique
 748.131.1
 
 (OSIA)
-du 23 novembre 1994 (Etat le 23 avril 2020)
+du 23 novembre 1994 (Etat le 23 octobre 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 3, 6a, 8, al. 2 et 6, 12, al. 1 et 2, 36, al. 1, 38, al.1, 40, al. 1,
@@ -1844,12 +1844,7 @@ les décollages et les atterrissages d’aéronefs d’État, autorisés par l�
 
 l’art. 39, al. 1 et 2, en cas d’événements exceptionnels imprévus. Il signale ces
 dérogations à l’OFAC.
-2bis Les exploitants des aéroports nationaux de Genève et de Zurich peuvent autoriser
-
-les vols d’approvisionnement et de rapatriement qui sont nécessaires pour maîtriser
-la pandémie de COVID-19 et ses conséquences, et qui ne peuvent pas avoir lieu
-normalement durant l’exploitation diurne, à déroger aux prescriptions de l’art. 39,
-al. 1 et 2. Ils communiquent chaque semaine à l’OFAC les dérogations accordées.87
+2bis ...87
 3 L’OFAC peut autoriser temporairement des décollages et des atterrissages
 d’aéronefs entre 22 h et 6 h:
 
@@ -1866,11 +1861,18 @@ l’exploitation diurne.88
 
 autorisés conformément à l’al. 3. 89
 
+Section 3
+
+...
+
+Art. 40 à 4790
+
 85
 86
 87
 88
 89
+90
 
 26
 
@@ -1883,18 +1885,14 @@ Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1
 (RO 2011 1139).
 Introduit par le ch. I 2 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1139).
+Abrogée par le ch. 2 de l’appendice à l’O du 12 avr. 2000, avec effet au 1er mai 2000
+(RO 2000 1388).
 
 Infrastructure aéronautique. O
 
-Section 3
+Titre 3
 
 748.131.1
-
-...
-
-Art. 40 à 4790
-
-Titre 3
 
 ...
 
@@ -1925,7 +1923,6 @@ DETEC, en accord avec le DDPS et les autorités cantonales compétentes.96
 protection de la nature et du paysage, le Club alpin suisse et les sociétés de développement intéressées.
 3 40 places d’atterrissage en montagne au plus sont désignées.97
 
-90
 91
 92
 93
@@ -1935,8 +1932,6 @@ protection de la nature et du paysage, le Club alpin suisse et les sociétés de
 
 97
 
-Abrogée par le ch. 2 de l’appendice à l’O du 12 avr. 2000, avec effet au 1er mai 2000
-(RO 2000 1388).
 Abrogés par le ch. II 6 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
 simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
 Nouvelle teneur selon l’annexe ch. 5 de l’O du 14 mai 2014 sur les atterrissages en
