@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordonnance de l'OSAV du 18 décembre 2017 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d'importation, de transit et d'exportation aves les États membres de l'Union européenne, l'Islande et la Norvège"
 lang: "fr"
-version: "2020-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20201010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20201010-fr-pdf-a.pdf"
+version: "2020-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20201023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-832-20201023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ instituant des mesures contre la propagation de la peste
 porcine africaine par les échanges d’importation, de transit
 et d’exportation avec les États membres de l’Union
 européenne, l’Islande et la Norvège1
-du 18 décembre 2017 (Etat le 10 octobre 2020)
+du 18 décembre 2017 (Etat le 23 octobre 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -281,7 +281,7 @@ Hongrie
 
 Nouvelle teneur selon le ch. II de l’O de l’OSAV du 23 avr. 2020 (RO 2020 1345). Mise
 à jour par le ch. II de l’O de l’OSAV du 8 oct. 2020 (RO 2020 3983) et par le ch. I de l’O
-de l’OSAV du 8 oct. 2020, en vigueur depuis le 10 oct. 2020 (RO 2020 3987)
+de l’OSAV du 21 oct. 2020, en vigueur depuis le 23 oct. 2020 (RO 2020 4347).
 
 Mesures contre la propagation de la peste porcine africaine par
 les échanges d’importation, de transit et d’exportation avec
@@ -339,20 +339,20 @@ Acte de l’UE
 Titre et date de publication de l’acte et dates de publication des actes modificateurs
 
 Décision d’exécution
-(UE) 2020/1270
-
-Décision d’exécution (UE) 2020/1270 de la Commission
-du 11 septembre 2020 concernant certaines mesures provisoires
-de protection contre la peste porcine africaine en Allemagne, version
-du JO L 297I du 11.9.2020, p. 1
-
-Décision d’exécution
 (UE) 2020/1391
 
-Décision d’exécution (UE) 2020/1391 de la Commission du
-2 octobre 2020 concernant certaines mesures provisoires de protection
-contre la peste porcine africaine en Allemagne, version du JO L 321
-du 5.10.2020, p. 5
+Décision d’exécution (UE) 2020/1391 de la Commission
+du 2 octobre 2020 concernant certaines mesures provisoires
+de protection contre la peste porcine africaine en Allemagne, version
+du JO L 321 du 5.10.2020, p. 5
+
+Décision d’exécution
+(UE) 2020/1513
+
+Décision d’exécution (UE) 2020/1513 de la Commission
+du 15 octobre 2020 concernant certaines mesures provisoires
+de protection contre la peste porcine africaine en Allemagne, version
+du JO L 344 du 19.10.2020, p. 29
 
 De telles zones infectées ont été délimitées dans l’État membre de l’UE suivant:
 Allemagne
