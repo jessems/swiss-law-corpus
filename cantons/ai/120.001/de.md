@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2020-10-19"
-source: "https://www.lexfind.ch/tolv/191553/de"
+version: "2020-10-23"
+source: "https://www.lexfind.ch/tolv/191623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss betreffend
 die Massnahmen zur Bekämpfung der
 Corona-Pandemie
 (StKB COVID-19)
-vom 14. April 2020 (Stand 19. Oktober 2020)
+vom 14. April 2020 (Stand 23. Oktober 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872, Art. 3 lit. d und Art. 34 des Gesundheitsgesetzes vom 26. April 1998
@@ -112,75 +112,58 @@ Kanton Appenzell Innerrhoden
 
 120.001
 
-Die Leistung von Unterstützungsbeiträgen richtet sich nach der im Rahmen
-der COVID-Verordnung Kultur vom 20. März 2020 abgeschlossenen Leistungsvereinbarung mit dem Bund.
+Für die Zeit vom 1. November 2020 bis zum 31. Dezember 2021 steht ein
+weiterer Betrag aus dem Swisslos-Fonds von Fr. 174'500.-- zur Verfügung. *
+1a
+
+Die Leistung von Unterstützungsbeiträgen richtet sich nach den mit dem
+Bund abgeschlossenen Leistungsvereinbarungen. *
 2
 
 Art. 9a *
 
-Maskentragpflicht
+Private Veranstaltungen *
 
-Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen
-mit mehr als 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch.
+Bei privaten Veranstaltungen gilt für allfällig eingesetztes gewerbliches Servicepersonal während der Servicedienstleistung eine Maskentragpflicht. Keine Pflicht besteht für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können.
+*
 1
 
-Bei öffentlichen und privaten Veranstaltungen in geschlossenen Räumen
-mit bis zu 30 Teilnehmenden ist das Tragen einer Gesichtsmaske obligatorisch, wenn ein Mindestabstand von 1.5 Metern nicht eingehalten wird.
+Weiter gilt für private Veranstaltungen, dass die Konsumation von Speisen
+und Getränken ausschliesslich sitzend vorgenommen werden darf. *
 2
 
 3
 
-Keine Maskentragpflicht besteht für Personen, die
+…*
 
-a)
-b)
-c)
 4
 
-an Tischen sitzen, insbesondere zur Konsumation;
-im Rahmen der Veranstaltung eine besondere Rolle übernehmen,
-insbesondere eine Rede halten, einen kulturellen Beitrag leisten oder
-als Sportlerin oder als Sportler aktiv sind ;
-professionelle Tätigkeiten ausüben, die durch das Tragen einer Gesichtsmaske verunmöglicht werden.
-
-Von einer Maskentragpflicht generell ausgenommen sind
-
-a)
-b)
-
-Kinder, die das 12. Altersjahr noch nicht vollendet haben;
-Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können.
+…*
 
 Art. 9b *
 
-Gastronomiebetriebe und Veranstaltungen mit Bedienung
-
-In Gastronomiebetrieben sowie bei öffentlichen und privaten Veranstaltungen mit Bedienung
-1
-
-a)
-b)
-
-ist für das Servicepersonal das Tragen einer Gesichtsmaske obligatorisch;
-muss die Konsumation ausschliesslich sitzend vorgenommen werden.
+…
 
 Art. 9c *
 
 Tanzverbot
 
 Das Tanzen in öffentlich zugänglichen Einrichtungen und Betrieben sowie
-an öffentlichen Veranstaltungen ist verboten. Das Verbot umfasst auch das
-Tanzen in Tanzschulen und Sportvereinen.
+an öffentlichen Veranstaltungen ist verboten. Dies gilt auch für das Tanzen
+in Clubs und Bars. *
 1
 
-3
-
-120.001
-
-Kanton Appenzell Innerrhoden
-
-Ausgenommen sind professionelle Tanzdarbietungen im Rahmen von Veranstaltungen und Proben hierfür.
 2
+
+Ausgenommen sind: *
+
+a) *
+b) *
+
+das Tanzen in Fitnessstudios, Sportvereinen, Tanzschulen und ähnlichen öffentlich zugänglichen Einrichtungen und Betrieben, wenn der
+Mindestabstand von 1.5 Metern eingehalten wird;
+professionelle Tanzdarbietungen im Rahmen von Veranstaltungen
+sowie Proben hierfür.
 
 Art. 9d *
 
@@ -191,9 +174,13 @@ den bundesrechtlich vorgeschriebenen Daten auch die E-Mail-Adresse zu
 erheben.
 1
 
+3
+
+120.001
 Art. 9e *
 1
 
+Kanton Appenzell Innerrhoden
 Geltungsdauer der Massnahmen
 
 Die Massnahmen nach Art. 9a bis 9d gelten bis zum 31. Dezember 2020.
@@ -431,7 +418,143 @@ eingefügt
 
 2020-32
 
+20.10.2020
+
+23.10.2020
+
+Art. 9 Abs. 1a
+
+eingefügt
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9 Abs. 2
+
+geändert
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9a
+
+Titel geändert
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9a Abs. 1
+
+geändert
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9a Abs. 2
+
+geändert
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9a Abs. 3
+
+aufgehoben
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9a Abs. 4
+
+aufgehoben
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9b
+
+aufgehoben
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9c Abs. 1
+
+geändert
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9c Abs. 2
+
+geändert
+
+2020-34
+
+20.10.2020
+
+23.10.2020
+
+Art. 9c Abs. 2, a)
+
+eingefügt
+
+2020-34
+
 5
+
+120.001
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+20.10.2020
+
+23.10.2020
+
+Art. 9c Abs. 2, b)
+
+eingefügt
+
+2020-34
+
+6
 
 120.001
 
@@ -578,6 +701,26 @@ aufgehoben
 
 2020-15
 
+Art. 9 Abs. 1a
+
+20.10.2020
+
+23.10.2020
+
+eingefügt
+
+2020-34
+
+Art. 9 Abs. 2
+
+20.10.2020
+
+23.10.2020
+
+geändert
+
+2020-34
+
 Art. 9a
 
 16.10.2020
@@ -587,6 +730,56 @@ Art. 9a
 eingefügt
 
 2020-32
+
+Art. 9a
+
+20.10.2020
+
+23.10.2020
+
+Titel geändert
+
+2020-34
+
+Art. 9a Abs. 1
+
+20.10.2020
+
+23.10.2020
+
+geändert
+
+2020-34
+
+Art. 9a Abs. 2
+
+20.10.2020
+
+23.10.2020
+
+geändert
+
+2020-34
+
+Art. 9a Abs. 3
+
+20.10.2020
+
+23.10.2020
+
+aufgehoben
+
+2020-34
+
+Art. 9a Abs. 4
+
+20.10.2020
+
+23.10.2020
+
+aufgehoben
+
+2020-34
 
 Art. 9b
 
@@ -598,6 +791,16 @@ eingefügt
 
 2020-32
 
+Art. 9b
+
+20.10.2020
+
+23.10.2020
+
+aufgehoben
+
+2020-34
+
 Art. 9c
 
 16.10.2020
@@ -607,6 +810,46 @@ Art. 9c
 eingefügt
 
 2020-32
+
+Art. 9c Abs. 1
+
+20.10.2020
+
+23.10.2020
+
+geändert
+
+2020-34
+
+Art. 9c Abs. 2
+
+20.10.2020
+
+23.10.2020
+
+geändert
+
+2020-34
+
+Art. 9c Abs. 2, a)
+
+20.10.2020
+
+23.10.2020
+
+eingefügt
+
+2020-34
+
+Art. 9c Abs. 2, b)
+
+20.10.2020
+
+23.10.2020
+
+eingefügt
+
+2020-34
 
 Art. 9d
 
@@ -638,6 +881,22 @@ aufgehoben
 
 2020-15
 
+7
+
+120.001
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 11
 
 09.06.2020
@@ -648,4 +907,4 @@ aufgehoben
 
 2020-15
 
-6
+8
