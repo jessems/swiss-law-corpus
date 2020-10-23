@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1887/show_as_json"
+version: "2020-10-24"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/2146/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend die Organisation und die Zuständigkeiten der Staatsver
 
 (Organisationsverordnung, OV)
 
-Vom 2. Oktober 2018 (Stand 1. Januar 2019)
+Vom 2. Oktober 2018 (Stand 24. Oktober 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -119,7 +119,7 @@ beschliesst:
 <sup>2</sup> Administrativ zugeordnet sind der Sicherheitsdirektion:
 
 - 1. Gebäudeversicherung Zug (GVZG);
-- 2. Interkantonale Strafanstalt Bostadel (IKS Bostadel).
+- 2. \* Justizvollzugsanstalt Bostadel (JVA Bostadel).
 
 ###### § 8 Gesundheitsdirektion (GD)
 
@@ -168,12 +168,14 @@ GS 2018/060
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 02.10.2018 | 01.01.2019 | Erlass | Erstfassung | GS 2018/060 |
+| 20.10.2020 | 24.10.2020 | § 7 Abs. 2, 2. | geändert | GS 2020/059 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.10.2018 | 01.01.2019 | Erstfassung | GS 2018/060 |
+| § 7 Abs. 2, 2. | 20.10.2020 | 24.10.2020 | geändert | GS 2020/059 |
 
 [^1]: BGS 153.1
 [^2]: BGS 156.1
