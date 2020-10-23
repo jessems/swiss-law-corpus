@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.124"
 title: "Verordnung über die Maskentragpflicht zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-12"
-source: "https://www.lexfind.ch/tolv/191496/de"
+version: "2020-10-24"
+source: "https://www.lexfind.ch/tolv/191656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32930"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Maskentragpflicht zur Bekämpfung der Covid-19-Epidemie
 (Maskentragpflichtverordnung)
-vom 07.10.2020 (Stand 12.10.2020)
+vom 07.10.2020 (Stand 24.10.2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 40 Absatz 1 und Absatz 2 Buchstabe c des Bundesgesetzes
@@ -29,13 +29,14 @@ beschliesst:
 Art. 1
 Gegenstand
 1
-Diese Verordnung regelt
-a
+Diese Verordnung regelt die Maskentragpflicht *
+a*
 
-die Maskentragpflicht in Innenräumen, die für die Öffentlichkeit bestimmt
-sind und in der Regel während bestimmten Öffnungszeiten offenstehen,
-b
-die Maskentragpflicht an Grossveranstaltungen nach Artikel 6a Covid-Verordnung besondere Lage.
+in Innenräumen, die für die Öffentlichkeit bestimmt sind und in der Regel
+während bestimmten Öffnungszeiten offenstehen,
+b* …
+c * in Laubengängen und überdachten Bereichen von öffentlich zugänglichen
+Gebäuden.
 2
 Innenräume gemäss Absatz 1 Buchstabe a sind für die Öffentlichkeit bestimmt, wenn sie grundsätzlich allen Personen offen stehen, namentlich
 a
@@ -47,7 +48,6 @@ f
 g
 h
 i
-k
 1)
 
 Geschäfte,
@@ -59,7 +59,6 @@ Verwaltungsgebäude,
 Gotteshäuser und religiöse Gemeinschaftsräume,
 Kinos,
 Bahnhöfe,
-Bibliotheken.
 
 SR 818.101
 SR 818.101.26
@@ -71,9 +70,12 @@ SR 818.101.26
 
 2
 
+k
+
+Bibliotheken.
+Nicht als für die Öffentlichkeit bestimmte Innenräume gemäss Absatz 1 Buchstabe a gelten insbesondere
 3
 
-Nicht als für die Öffentlichkeit bestimmte Innenräume gemäss Absatz 1 Buchstabe a gelten insbesondere
 a
 b
 c
@@ -119,12 +121,11 @@ ein wirkungsvoller Schutz vor einer Ansteckung durch spezielle Schutzvorrichtung
 auftretende Personen wie Künstlerinnen und Künstler oder Sportlerinnen
 und Sportler.
 
-Art. 4
-Maskentragpflicht bei Grossveranstaltungen
-1
-Besucherinnen und Besucher sowie das Personal, das mit ihnen Kontakt hat,
-müssen an Grossveranstaltungen nach Artikel 6a Covid-19-Verordnung besondere Lage eine Gesichtsmaske tragen.
+Art. 4 *
+
 1)
+
+…
 
 BSG 815.123
 
@@ -132,9 +133,16 @@ BSG 815.123
 
 815.124
 
+Art. 4a *
+
+Maskentragpflicht in Laubengängen und überdachten Bereichen
+von öffentlich zugänglichen Gebäuden
+1
+Jede Person muss in öffentlich zugänglichen Laubengängen und in überdachten Bereichen von öffentlich zugänglichen Gebäuden eine Gesichtsmaske tragen.
 2
 
-Artikel 6b Buchstabe c der Covid-Verordnung besondere Lage gilt sinngemäss.
+Die Ausnahmen von der Maskentragpflicht richten sich nach Artikel 3 Absatz
+1.
 Art. 5
 Strafbestimmung
 1
@@ -163,8 +171,6 @@ Ausserordentliche Veröffentlichung
 Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 3) amtlich zu veröffentlichen (ausserordentliche
 Veröffentlichung).
 
-Bern, 7. Oktober 2020
-
 1)
 2)
 3)
@@ -173,46 +179,110 @@ BSG 436.111.1
 BSG 815.124
 BSG 103.1
 
+815.124
+Bern, 7. Oktober 2020
+
+4
 Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
-
-815.124
-
-4
-
-Änderungstabelle - nach Beschluss
-Beschluss
-07.10.2020
-
-Inkrafttreten
-12.10.2020
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-20-100
 
 5
 
 815.124
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 07.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
 
 Inkrafttreten
 12.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a
+Art. 1 Abs. 1, b
+Art. 1 Abs. 1, c
+Art. 4
+Art. 4a
 
 Änderung
 Erstfassung
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 
 BAG-Fundstelle
 20-100
+20-108
+20-108
+20-108
+20-108
+20-108
+20-108
+
+815.124
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a
+Art. 1 Abs. 1, b
+Art. 1 Abs. 1, c
+Art. 4
+Art. 4a
+
+Beschluss
+07.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+
+Inkrafttreten
+12.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+
+BAG-Fundstelle
+20-100
+20-108
+20-108
+20-108
+20-108
+20-108
+20-108
