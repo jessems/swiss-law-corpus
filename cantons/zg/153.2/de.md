@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/108382/de"
+version: "2020-10-24"
+source: "https://www.lexfind.ch/tolv/191620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -17,15 +17,13 @@ Verordnung
 betreffend die Organisation und die Zuständigkeiten der
 Staatsverwaltung des Kantons Zug
 (Organisationsverordnung, OV)
-Vom 2. Oktober 2018 (Stand 1. Januar 2019)
+Vom 2. Oktober 2018 (Stand 24. Oktober 2020)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 3 Abs. 1 und 5 des Gesetzes über die Organisation der Staats­
-verwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998 1), § 15 Abs. 2
+gestützt auf § 3 Abs. 1 und 5 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998 1), § 15 Abs. 2
 des Gesetzes über die Ombudsstelle (Ombudsgesetz) vom 27. Mai 2010 2),
 § 18 Abs. 3 des Datenschutzgesetzes vom 28. September 20003) sowie § 1
-des Kantonsratsbeschlusses betreffend Änderung der namentlichen Nen­
-nung der Direktionen und der Ämter in den Gesetzessammlungen durch die
+des Kantonsratsbeschlusses betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die
 neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt»
 vom 22. Februar 20184),
 beschliesst:
@@ -34,8 +32,7 @@ beschliesst:
 § 1
 Zweck
 1
-Die Verordnung bezweckt die Regelung der Organisation der Staatsver­
-waltung.
+Die Verordnung bezweckt die Regelung der Organisation der Staatsverwaltung.
 2
 Sie regelt:
 1.
@@ -43,8 +40,7 @@ die Bezeichnung der Direktionen;
 2.
 die Zuweisung der Ämter zu den Direktionen und zur Staatskanzlei;
 3.
-die administrative Zuordnung von staatlichen Organen zu den Direk­
-tionen und zur Staatskanzlei.
+die administrative Zuordnung von staatlichen Organen zu den Direktionen und zur Staatskanzlei.
 1)
 2)
 3)
@@ -64,8 +60,7 @@ GS 2018/060
 § 2
 Bezeichnung der Direktionen
 1
-Die Staatsverwaltung des Kantons Zug gliedert sich in folgende Direktio­
-nen:
+Die Staatsverwaltung des Kantons Zug gliedert sich in folgende Direktionen:
 1.
 Direktion des Innern (DI);
 2.
@@ -97,12 +92,11 @@ Amt für Wald und Wild (AFW);
 4.
 Sozialamt (KSA);
 5.
-Amt für Kindes­ und Erwachsenenschutz (KES);
+Amt für Kindes- und Erwachsenenschutz (KES);
 6.
 Amt für Denkmalpflege und Archäologie (ADA).
 2
-Administrativ zugeordnet ist der Direktion des Innern die Kindes­ und Er­
-wachsenenschutzbehörde (KESB).
+Administrativ zugeordnet ist der Direktion des Innern die Kindes- und Erwachsenenschutzbehörde (KESB).
 § 4
 Direktion für Bildung und Kultur (DBK)
 1
@@ -120,6 +114,7 @@ Amt für Kultur (AKU).
 2
 Administrativ zugeordnet ist der Direktion für Bildung und Kultur die
 Pädagogische Hochschule Zug (PH Zug).
+
 2
 
 153.2
@@ -134,9 +129,9 @@ Amt für Berufsbildung (AFB);
 3.
 Amt für Brückenangebote (ABA);
 4.
-Gewerblich­industrielles Bildungszentrum (GIBZ);
+Gewerblich-industrielles Bildungszentrum (GIBZ);
 5.
-Landwirtschaftliches Bildungs­ und Beratungszentrum (LBBZ);
+Landwirtschaftliches Bildungs- und Beratungszentrum (LBBZ);
 6.
 Kaufmännisches Bildungszentrum (KBZ);
 7.
@@ -145,7 +140,7 @@ Amt für Wirtschaft und Arbeit (AWA);
 Arbeitslosenkasse (ALK);
 9.
 Landwirtschaftsamt (LWA);
-10. Handelsregister­ und Konkursamt (HKA).
+10. Handelsregister- und Konkursamt (HKA).
 2
 Administrativ sind der Volkswirtschaftsdirektion keine staatlichen Organe
 zugeordnet.
@@ -185,8 +180,7 @@ Amt für Justizvollzug (AJV).
 Administrativ zugeordnet sind der Sicherheitsdirektion:
 1.
 Gebäudeversicherung Zug (GVZG);
-2.
-Interkantonale Strafanstalt Bostadel (IKS Bostadel).
+2. * Justizvollzugsanstalt Bostadel (JVA Bostadel).
 
 3
 
@@ -210,7 +204,7 @@ Administrativ zugeordnet sind der Gesundheitsdirektion:
 1.
 Ausgleichskasse des Kantons Zug;
 2.
-Invalidenversicherungs­Stelle des Kantons Zug.
+Invalidenversicherungs-Stelle des Kantons Zug.
 § 9
 Finanzdirektion (FD)
 1
@@ -249,40 +243,48 @@ Kommunikationsstelle des Regierungsrats (KOMM).
 
 153.2
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
 02.10.2018
+20.10.2020
 
 Inkrafttreten
 01.01.2019
+24.10.2020
 
 Element
-Erlass
-
 Änderung
+Erlass
 Erstfassung
+§ 7 Abs. 2, 2. geändert
 
 GS Fundstelle
 GS 2018/060
+GS 2020/059
 
 5
 
 153.2
 
-Änderungstabelle ­ Nach Artikel
+Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 7 Abs. 2, 2.
 
 6
 
 Beschluss
 02.10.2018
+20.10.2020
 
 Inkrafttreten
 01.01.2019
+24.10.2020
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2018/060
+GS 2020/059
