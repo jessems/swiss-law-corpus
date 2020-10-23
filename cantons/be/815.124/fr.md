@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.124"
 title: "Verordnung über die Maskentragpflicht zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2020-10-12"
-source: "https://www.lexfind.ch/tolv/191496/fr"
+version: "2020-10-24"
+source: "https://www.lexfind.ch/tolv/191656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32930"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le port du masque obligatoire visant à lutter contre l'épidémie de
 COVID-19 (ordonnance sur le port du masque obligatoire)
-du 07.10.2020 (état au 12.10.2020)
+du 07.10.2020 (état au 24.10.2020)
 
 Le Conseil-exécutif,
 vu les articles 40, alinéas 1 et 2, lettre c de la loi fédérale du 28 septembre
@@ -28,14 +28,14 @@ arrête:
 Art. 1
 Objet
 1
-La présente ordonnance règle
-a
+La présente ordonnance règle le port du masque obligatoire *
+a*
 
-le port du masque obligatoire dans les espaces clos destinés au public et
-généralement ouverts selon des heures d'ouverture déterminées,
-b
-le port du masque obligatoire lors de grandes manifestations au sens de
-l'article 6a de l'ordonnance COVID-19 situation particulière.
+dans les espaces clos destinés au public et généralement ouverts selon
+des horaires déterminés,
+b* …
+c * sous les arcades et dans les zones couvertes des bâtiments accessibles
+au public.
 2
 Les espaces clos au sens de l'alinéa 1, lettre a sont destinés au public lorsqu'ils sont en principe ouverts à l'ensemble de la société, notamment
 a
@@ -47,7 +47,6 @@ f
 g
 h
 i
-k
 1)
 
 les magasins,
@@ -59,7 +58,6 @@ les bâtiments administratifs,
 les lieux de culte et autres locaux à vocation religieuse,
 les cinémas,
 les gares,
-les bibliothèques.
 
 RS 818.101
 RS 818.101.26
@@ -71,10 +69,13 @@ RS 818.101.26
 
 2
 
-3
+k
 
+les bibliothèques.
 Ne sont pas considérés comme espaces clos destinés au public au sens de
 l'alinéa 1, lettre a, en particulier
+3
+
 a
 b
 
@@ -123,13 +124,11 @@ contre toute contamination par des dispositifs spéciaux, notamment par
 des vitres en plastique ou en verre sans ouverture à la hauteur de la tête;
 les personnes sur scène, telles que les artistes ou les sportifs et sportives.
 
-Art. 4
-Port du masque obligatoire lors de grandes manifestations
-1
-Les spectateurs et spectatrices ainsi que le personnel en contact avec ceux-ci
-ont l'obligation de porter un masque facial lors de grandes manifestations au
-sens de l'article 6a de l'ordonnance COVID-19 situation particulière.
+Art. 4 *
+
 1)
+
+…
 
 RSB 815.123
 
@@ -137,9 +136,17 @@ RSB 815.123
 
 815.124
 
+Art. 4a *
+
+Port du masque obligatoire sous les arcades et dans les zones
+couvertes des bâtiments accessibles au public
+1
+Toute personne est tenue de porter un masque sous les arcades et dans les
+zones couvertes des bâtiments accessibles au public.
 2
 
-L'article 6b, lettre c de l'ordonnance COVID-19 situation particulière est applicable par analogie.
+Les dérogations au port du masque obligatoire sont réglementées à l'article 3,
+alinéa 1.
 Art. 5
 Disposition pénale
 1
@@ -190,9 +197,21 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 07.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
 
 Entrée en vigueur
 12.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
 
 Elément
 
@@ -201,10 +220,28 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 1 al. 1
+Art. 1 al. 1, a
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 4
+Art. 4a
 
 première version
+modifié
+modifié
+abrogé
+introduit
+abrogé
+introduit
 
 20-100
+20-108
+20-108
+20-108
+20-108
+20-108
+20-108
 
 5
 
@@ -216,16 +253,46 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1
+Art. 1 al. 1, a
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 4
+Art. 4a
 
 07.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
+23.10.2020
 
 Entrée en vigueur
 12.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
+24.10.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+abrogé
+introduit
+abrogé
+introduit
 
 20-100
+20-108
+20-108
+20-108
+20-108
+20-108
+20-108
