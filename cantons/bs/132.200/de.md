@@ -1,85 +1,58 @@
 ---
 jurisdiction: "BS"
 number: "132.200"
-title: "Grossratsbeschluss betreffend Zahl der den Wahlkreisen der Stadt und den Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze"
+title: "Grossratsbeschluss betreffend Zahl der den Wahlkreisen der Stadt und den Gemeinden Bettingen und Riehen im Grossen Rat zustehende Sitze"
 lang: "de"
-version: "2016-02-07"
-source: "https://www.lexfind.ch/tolv/185953/de"
+version: "2020-10-25"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.200/versions/5924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2939"
-format: "pdf"
+format: "lexwork"
 ---
 
 132.200
-Grossratsbeschluss betreffend Zahl der den Wahlkreisen der Stadt und den
-Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze
-Vom 3. Februar 2016 (Stand 7. Februar 2016)
+
+Grossratsbeschluss betreffend Zahl der den Wahlkreisen der Stadt und den Gemeinden Bettingen und Riehen im Grossen Rat zustehende Sitze
+
+Vom 15. Januar 2020 (Stand 25. Oktober 2020)
+
 Der Grosse Rat des Kantons Basel-Stadt,
-gestützt auf § 80 Abs. 2 der Verfassung des Kantons Basel-Stadt vom 23. März 2005 1) und § 42
-Abs. 3 und 4 des Gesetzes betreffend Wahlen und Abstimmungen (Wahlgesetz) vom 21. April 1994 2)
-und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 15.1998.01 vom 22. Dezember
-2015,
+
+gestützt auf § 80 Abs. 2 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1] und § 42 Abs. 3 und 4 des Gesetzes betreffend Wahlen und Abstimmungen (Wahlgesetz) vom 21. April 1994[^2] und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 19.1837.01 vom 21. August 2019,
+
 beschliesst:
-Ziff. 1 3)
-In den einzelnen Wahlkreisen der Stadt Basel und in den Gemeinden Bettingen und Riehen werden
-die Mitglieder des Grossen Rats nach folgender Aufteilung gewählt:
-1
 
-Wahlkreis
+###### Ziff. 1
 
-Wohnbevölkerung
+<sup>1</sup> In den einzelnen Wahlkreisen der Stadt Basel und in den Gemeinden Bettingen und Riehen werden die Mitglieder des Grossen Rats nach folgender Aufteilung gewählt:
 
-Anzahl Sitze
+| Wahlkreis | Wohnbevölkerung | Anzahl Sitze |
+|---|---|---|
+| Grossbasel-Ost | 53'044 | 27 |
+| Grossbasel-West | 66'669 | 34 |
+| Kleinbasel | 52'545 | 27 |
+| Riehen | 21'339 | 11 |
+| Bettingen | 1'169 | 1 |
+| Total Kanton | 194'766 | 100 |
 
-Grossbasel Ost
+###### Ziff. 2
 
-51'928
-
-27
-
-Grossbasel West
-
-65'716
-
-34
-
-Kleinbasel
-
-50'976
-
-27
-
-Riehen
-
-20'774
-
-11
-
-Bettingen
-
-1'186
-
-1
-
-Total Kanton
-
-190'580
-
-100
-
-Ziff. 2
-Diese Sitzverteilung findet für die Gesamterneuerungswahlen des Grossen Rats vom 23. Oktober
-2016 Anwendung. Auf diesen Zeitpunkt wird der Grossratsbeschluss betreffend die Sitzverteilung des
-Grossen Rats auf die Wahlkreise der Stadt und die Landgemeinden vom 8. Februar 2012 aufgehoben.
-1
+<sup>1</sup> Diese Sitzverteilung findet für die Gesamterneuerungswahlen des Grossen Rats vom 25. Oktober 2020 Anwendung. Auf diesen Zeitpunkt wird der Grossratsbeschluss betreffend die Sitzverteilung des Grossen Rats auf die Wahlkreise der Stadt und die Landgemeinden vom 3. Februar 2016 aufgehoben.
 
 Dieser Beschluss ist zu publizieren.
 
-1)
-2)
-3)
+KB 18.01.2020
 
-SG 111.100
-SG 132.100
-Softwarebedingte, redaktionellle Einfügung von Gliederungsziffern oder -buchstaben.
+# Änderungstabelle - Nach Beschluss
 
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.01.2020 | 25.10.2020 | Erlass | Erstfassung | KB 18.01.2020 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.01.2020 | 25.10.2020 | Erstfassung | KB 18.01.2020 |
+
+[^1]: SG 111.100
+[^2]: SG 132.100
