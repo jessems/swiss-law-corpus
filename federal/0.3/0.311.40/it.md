@@ -4,1526 +4,676 @@ sr: "0.311.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/249"
 title: "Convenzione del Consiglio d'Europa del 25 ottobre 2007 sulla protezione dei minori contro lo sfruttamento e l'abuso sessuali"
 lang: "it"
-version: "2019-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20190611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-249-20190611-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/249/20201026/it/xml/fedlex-data-admin-ch-eli-cc-2014-249-20201026-it-xml-2.xml"
+format: "akn"
 ---
+
+0.311.40
+
+RU **2014** 1165; FF **2012** 6761
 
 Traduzione
 
-0.311.40
+Convenzione del Consiglio d’Europa<br>sulla protezione dei minori contro lo sfruttamento <br>e l’abuso sessuali
 
-Convenzione del Consiglio d’Europa
-sulla protezione dei minori contro lo sfruttamento
-e l’abuso sessuali
 Conclusa a Lanzarote il 25 ottobre 2007
-Approvata dall’Assemblea federale il 27 settembre 20131
+
+Approvata dall’Assemblea federale il 27 settembre 2013[^1]
+
 Strumento di ratifica depositato dalla Svizzera il 18 marzo 2014
+
 Entrata in vigore per la Svizzera il 1° luglio 2014
 
-(Stato 11 giugno 2019)
+(Stato 26 ottobre 2020)
 
-Gli Stati membri del Consiglio d’Europa e gli altri Stati firmatari della presente
-Convenzione,
-considerato che lo scopo del Consiglio d’Europa è di rafforzare l’Unione tra i suoi
-membri;
-considerato che ogni minore ha diritto di ricevere, dalla propria famiglia, dalla
-società e dallo Stato, le misure di protezione che la sua condizione di minore richiedono;
-preso atto che lo sfruttamento sessuale dei minori, in particolare la pedopornografia
-e la prostituzione minorile, nonché ogni forma di abuso sessuale ai danni di minori,
-compresi gli atti commessi all’estero, mettono in grave pericolo la salute e lo sviluppo psicosociale del minore;
-preso atto che lo sfruttamento e l’abuso sessuali commessi su minori hanno assunto
-proporzioni inquietanti su scala sia nazionale che internazionale, in particolare per
-l’accresciuto utilizzo delle tecnologie di comunicazione e d’informazione da parte
-dei minori e degli autori di reati, e che la cooperazione internazionale è indispensabile per prevenire e contrastare tali atti;
-considerato che il benessere e l’interesse superiore dei minori costituiscono valori
-fondamentali condivisi da tutti gli Stati membri e vanno promossi senza discriminazione alcuna;
-richiamando il Piano d’azione adottato in occasione del terzo Vertice dei capi di
-Stato e di Governo del Consiglio d’Europa (Varsavia, 16–17.05.2005), che raccomanda l’elaborazione di misure per porre fine allo sfruttamento sessuale dei minori;
-richiamando in particolare le raccomandazioni del Comitato dei Ministri R (91)11
-sullo sfruttamento sessuale, la pornografia, la prostituzione e il traffico di bambini e
-di giovani adulti e Rec(2001)16 sulla protezione dell’infanzia dallo sfruttamento
-sessuale, nonché la Convenzione sulla cibercriminalità (STE n. 185), in particolare
-l’articolo 9, e la Convenzione del Consiglio d’Europa sulla lotta contro la tratta di
-esseri umani (STCE n. 197);
-tenute presenti la Convenzione per la salvaguardia dei diritti dell’uomo e delle
-libertà fondamentali (19502, STE n. 5), la Carta sociale europea riveduta (1996, STE
-RU 2014 1165; FF 2012 6761
-1
-Art. 1 cpv. 1 DF del 27 set. 2013 (RU 2014 1159).
+Gli Stati membri del Consiglio d’Europa e gli altri Stati firmatari della presente Convenzione,
 
-1
+considerato che lo scopo del Consiglio d’Europa è di rafforzare l’Unione tra i suoi membri;
 
-0.311.40
+considerato che ogni minore ha diritto di ricevere, dalla propria famiglia, dalla società e dallo Stato, le misure di protezione che la sua condizione di minore richiedono;
 
-Repressione di taluni reati
+preso atto che lo sfruttamento sessuale dei minori, in particolare la pedopornografia e la prostituzione minorile, nonché ogni forma di abuso sessuale ai danni di minori, compresi gli atti commessi all’estero, mettono in grave pericolo la salute e lo sviluppo psicosociale del minore;
 
-n. 163) e la Convenzione europea sull’esercizio dei diritti dei minori (1996, STE
-n. 160);
-tenute altresì presenti la Convenzione sui diritti del fanciullo3, in particolare l’articolo 34, il Protocollo facoltativo concernente la vendita di fanciulli, la prostituzione
-infantile e la pedopornografia4, il Protocollo addizionale della Convenzione delle
-Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini5, nonché la
-Convenzione concernente il divieto delle forme più manifeste di sfruttamento del
-fanciullo sul lavoro e l’azione immediata volta alla loro abolizione6;
-tenute presenti la decisione quadro del Consiglio dell’Unione europea relativa alla
-lotta contro lo sfruttamento sessuale dei bambini e la pornografia infantile
-(2004/68/GAI), la decisione quadro del Consiglio dell’Unione europea relativa alla
-posizione della vittima nel procedimento penale (2001/220/GAI) e la decisione quadro del Consiglio dell’Unione europea sulla lotta alla tratta degli esseri umani
-(2002/629/GAI);
-tenuti in debito conto gli altri importanti strumenti giuridici e programmi internazionali in materia, in particolare la dichiarazione e il programma d’azione di Stoccolma
-adottati in occasione del primo Congresso mondiale contro lo sfruttamento sessuale
-dei bambini a fini commerciali (27–31.08.1996), l’impegno globale di Yokohama
-adottato in occasione del secondo Congresso mondiale contro lo sfruttamento sessuale dei bambini a fini commerciali (17–20.12.2001), l’impegno e il piano d’azione
-di Budapest adottati in occasione della conferenza preparatoria al secondo Congresso (20–21.11.2001), la risoluzione S-27/2 dell’Assemblea generale delle Nazioni
-Unite «Un mondo a misura di bambino» e il programma triennale «Costruire
-un’Europa per e con i bambini» adottato a seguito del Vertice di Varsavia e lanciato
-in occasione della Conferenza di Monaco (4–5.4.2006);
-determinati a concorrere efficacemente al comune obiettivo di proteggere i minori
-dallo sfruttamento e dall’abuso sessuali, quali che ne siano gli autori, e a fornire
-assistenza alle vittime;
-tenuto conto della necessità di uno strumento internazionale globale che ponga
-l’accento sugli aspetti preventivi, protettivi e penali della lotta a ogni forma di sfruttamento e abuso sessuali ai danni di minori e che istituisca un meccanismo di monitoraggio specifico,
+preso atto che lo sfruttamento e l’abuso sessuali commessi su minori hanno assunto proporzioni inquietanti su scala sia nazionale che internazionale, in particolare per l’accresciuto utilizzo delle tecnologie di comunicazione e d’informazione da parte dei minori e degli autori di reati, e che la cooperazione internazionale è indispensabile per prevenire e contrastare tali atti;
+
+considerato che il benessere e l’interesse superiore dei minori costituiscono valori fondamentali condivisi da tutti gli Stati membri e vanno promossi senza discriminazione alcuna;
+
+richiamando il Piano d’azione adottato in occasione del terzo Vertice dei capi di Stato e di Governo del Consiglio d’Europa (Varsavia, 16–17.05.2005), che raccomanda l’elaborazione di misure per porre fine allo sfruttamento sessuale dei minori;
+
+richiamando in particolare le raccomandazioni del Comitato dei Ministri R (91)11 sullo sfruttamento sessuale, la pornografia, la prostituzione e il traffico di bambini e di giovani adulti e Rec(2001)16 sulla protezione dell’infanzia dallo sfruttamento sessuale, nonché la Convenzione sulla cibercriminalità (STE n. 185), in particolare l’articolo 9, e la Convenzione del Consiglio d’Europa sulla lotta contro la tratta di esseri umani (STCE n. 197);
+
+tenute presenti la Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (1950[^2], STE n. 5), la Carta sociale europea riveduta (1996, STE n. 163) e la Convenzione europea sull’esercizio dei diritti dei minori (1996, STE n. 160);
+
+tenute altresì presenti la Convenzione sui diritti del fanciullo[^3], in particolare l’articolo 34, il Protocollo facoltativo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia[^4], il Protocollo addizionale della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini[^5], nonché la Convenzione concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l’azione immediata volta alla loro abolizione[^6];
+
+tenute presenti la decisione quadro del Consiglio dell’Unione europea relativa alla lotta contro lo sfruttamento sessuale dei bambini e la pornografia infantile (2004/68/GAI), la decisione quadro del Consiglio dell’Unione europea relativa alla posizione della vittima nel procedimento penale (2001/220/GAI) e la decisione quadro del Consiglio dell’Unione europea sulla lotta alla tratta degli esseri umani (2002/629/GAI);
+
+tenuti in debito conto gli altri importanti strumenti giuridici e programmi internazionali in materia, in particolare la dichiarazione e il programma d’azione di Stoccolma adottati in occasione del primo Congresso mondiale contro lo sfruttamento sessuale dei bambini a fini commerciali (27–31.08.1996), l’impegno globale di Yokohama adottato in occasione del secondo Congresso mondiale contro lo sfruttamento sessuale dei bambini a fini commerciali (17–20.12.2001), l’impegno e il piano d’azione di Budapest adottati in occasione della conferenza preparatoria al secondo Congresso (20–21.11.2001), la risoluzione S-27/2 dell’Assemblea generale delle Nazioni Unite «Un mondo a misura di bambino» e il programma triennale «Costruire un’Europa per e con i bambini» adottato a seguito del Vertice di Varsavia e lanciato in occasione della Conferenza di Monaco (4–5.4.2006);
+
+determinati a concorrere efficacemente al comune obiettivo di proteggere i minori dallo sfruttamento e dall’abuso sessuali, quali che ne siano gli autori, e a fornire assistenza alle vittime;
+
+tenuto conto della necessità di uno strumento internazionale globale che ponga l’accento sugli aspetti preventivi, protettivi e penali della lotta a ogni forma di sfruttamento e abuso sessuali ai danni di minori e che istituisca un meccanismo di monitoraggio specifico,
+
 hanno convenuto quanto segue:
 
-2
-3
-4
-5
-6
+# Capitolo I: Scopo, principio di non discriminazione e definizioni
 
-2
+###### Art. 1 Scopo
 
-RS 0.101
-RS 0.107
-RS 0.107.2
-RS 0.311.542
-RS 0.822.728.2
+<sup>1.</sup>
 
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
+La presente Convenzione ha lo scopo di:
 
-0.311.40
+- a. prevenire e combattere lo sfruttamento e l’abuso sessuali commessi su minori;
+- b. tutelare i diritti dei minori vittime di sfruttamento e abuso sessuali;
+- c. promuovere la cooperazione nazionale e internazionale contro lo sfruttamento e l’abuso sessuali commessi su minori.
 
-Capitolo I: Scopo, principio di non discriminazione e definizioni
-Art. 1
+<sup>2.</sup> La presente Convenzione istituisce un meccanismo di monitoraggio specifico per assicurarne l’attuazione efficace per opera delle Parti.
 
-Scopo
+###### Art. 2 Principio di non discriminazione
 
-1. La presente Convenzione ha lo scopo di:
-a.
+L’attuazione della presente Convenzione per opera delle Parti, e in particolare il beneficio delle misure a tutela dei diritti delle vittime, va assicurata senza discriminazione alcuna, sia essa fondata sul sesso, la razza, il colore, la lingua, la religione, l’opinione politica o di altro genere, l’origine nazionale o sociale, l’appartenenza a una minoranza nazionale, la condizione economica, la nascita, l’orientamento sessuale, lo stato di salute, la disabilità o qualsiasi altra condizione.
 
-prevenire e combattere lo sfruttamento e l’abuso sessuali commessi su
-minori;
-
-b.
-
-tutelare i diritti dei minori vittime di sfruttamento e abuso sessuali;
-
-c.
-
-promuovere la cooperazione nazionale e internazionale contro lo sfruttamento e l’abuso sessuali commessi su minori.
-
-2. La presente Convenzione istituisce un meccanismo di monitoraggio specifico per
-assicurarne l’attuazione efficace per opera delle Parti.
-Art. 2
-
-Principio di non discriminazione
-
-L’attuazione della presente Convenzione per opera delle Parti, e in particolare il
-beneficio delle misure a tutela dei diritti delle vittime, va assicurata senza discriminazione alcuna, sia essa fondata sul sesso, la razza, il colore, la lingua, la religione,
-l’opinione politica o di altro genere, l’origine nazionale o sociale, l’appartenenza a
-una minoranza nazionale, la condizione economica, la nascita, l’orientamento sessuale, lo stato di salute, la disabilità o qualsiasi altra condizione.
-Art. 3
-
-Definizioni
+###### Art. 3 Definizioni
 
 Ai fini della presente Convenzione s’intendono:
-a.
-
-per «minore»: ogni persona di età inferiore ai diciotto anni;
 
-b.
+- a. per «minore»: ogni persona di età inferiore ai diciotto anni;
+- b. per «sfruttamento e abuso sessuali commessi su minori»: le condotte contemplate agli articoli 18–23;
+- c. per «vittima»: ogni minore vittima di sfruttamento o abuso sessuali.
 
-per «sfruttamento e abuso sessuali commessi su minori»: le condotte contemplate agli articoli 18–23;
+# Capitolo II: Misure preventive
 
-c.
+###### Art. 4 Principi
 
-per «vittima»: ogni minore vittima di sfruttamento o abuso sessuali.
+Le Parti adottano le necessarie misure legislative o di altro genere per proteggere i minori e prevenire ogni forma di sfruttamento e abuso sessuali ai loro danni.
 
-Capitolo II: Misure preventive
-Art. 4
-
-Principi
+###### Art. 5 Reclutamento, formazione e sensibilizzazione di chi lavora a contatto con i minori
 
-Le Parti adottano le necessarie misure legislative o di altro genere per proteggere i
-minori e prevenire ogni forma di sfruttamento e abuso sessuali ai loro danni.
-Art. 5
+<sup>1.</sup> Le Parti adottano le necessarie misure legislative o di altro genere per sensibilizzare alla protezione e ai diritti dell’infanzia le persone che intrattengono contatti regolari con i minori nei settori dell’istruzione, della salute, della tutela sociale, della giustizia, delle forze dell’ordine, nonché nel campo delle attività sportive, culturali e del tempo libero.
 
-Reclutamento, formazione e sensibilizzazione di chi lavora a
-contatto con i minori
+<sup>2.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché le persone citate nel paragrafo 1 abbiano un’adeguata conoscenza dello sfruttamento e dell’abuso sessuali commessi su minori, dei mezzi per individuare tali atti e della possibilità prevista all’articolo 12 paragrafo 1.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per sensibilizzare alla protezione e ai diritti dell’infanzia le persone che intrattengono contatti
-regolari con i minori nei settori dell’istruzione, della salute, della tutela sociale, della
+<sup>3.</sup> Le Parti adottano le necessarie misure legislative o di altro genere, conformi con il diritto nazionale, affinché le condizioni di accesso alle professioni il cui esercizio comporti contatti regolari con minori consentano di assicurarsi che i candidati a dette professioni non abbiano subíto condanne per atti di sfruttamento o di abuso sessuali ai danni di minori.
 
-3
+###### Art. 6 Educazione dei minori
 
-0.311.40
+Le Parti adottano le necessarie misure legislative o di altro genere affinché i minori, durante l’istruzione elementare e media, ricevano informazioni adeguate alla loro fase evolutiva sui rischi di sfruttamento e di abuso sessuali, come pure sui mezzi per difendersi. Tale informazione, fornita all’occorrenza in collaborazione con i genitori, deve iscriversi in un contesto più ampio di educazione sessuale e prestare particolare attenzione alle situazioni a rischio, specialmente quelle derivanti dall’utilizzo delle nuove tecnologie dell’informazione e della comunicazione.
 
-Repressione di taluni reati
+###### Art. 7 Programmi o misure d’intervento preventivo
 
-giustizia, delle forze dell’ordine, nonché nel campo delle attività sportive, culturali e
-del tempo libero.
-2. Le Parti adottano le necessarie misure legislative o di altro genere affinché le
-persone citate nel paragrafo 1 abbiano un’adeguata conoscenza dello sfruttamento e
-dell’abuso sessuali commessi su minori, dei mezzi per individuare tali atti e della
-possibilità prevista all’articolo 12 paragrafo 1.
-3. Le Parti adottano le necessarie misure legislative o di altro genere, conformi con
-il diritto nazionale, affinché le condizioni di accesso alle professioni il cui esercizio
-comporti contatti regolari con minori consentano di assicurarsi che i candidati a
-dette professioni non abbiano subíto condanne per atti di sfruttamento o di abuso
-sessuali ai danni di minori.
-Art. 6
+Le Parti provvedono affinché le persone che temano di poter commettere qualcuno dei reati configurati in conformità con la presente Convenzione possano accedere, all’occorrenza, a programmi o misure d’intervento efficaci finalizzati a valutare e prevenire il rischio di concretare l’atto.
 
-Educazione dei minori
+###### Art. 8 Misure rivolte al pubblico
 
-Le Parti adottano le necessarie misure legislative o di altro genere affinché i minori,
-durante l’istruzione elementare e media, ricevano informazioni adeguate alla loro
-fase evolutiva sui rischi di sfruttamento e di abuso sessuali, come pure sui mezzi per
-difendersi. Tale informazione, fornita all’occorrenza in collaborazione con i genitori,
-deve iscriversi in un contesto più ampio di educazione sessuale e prestare particolare
-attenzione alle situazioni a rischio, specialmente quelle derivanti dall’utilizzo delle
-nuove tecnologie dell’informazione e della comunicazione.
-Art. 7
+<sup>1.</sup> Le Parti promuovono o conducono campagne di sensibilizzazione per informare il pubblico sul fenomeno dello sfruttamento e dell’abuso sessuali ai danni di minori e sulle misure di prevenzione che possono essere adottate.
 
-Programmi o misure d’intervento preventivo
+<sup>2.</sup> Le Parti adottano le necessarie misure legislative o di altro genere per prevenire o proibire la diffusione di materiale che pubblicizzi i reati configurati in conformità con la presente Convenzione.
 
-Le Parti provvedono affinché le persone che temano di poter commettere qualcuno
-dei reati configurati in conformità con la presente Convenzione possano accedere,
-all’occorrenza, a programmi o misure d’intervento efficaci finalizzati a valutare e
-prevenire il rischio di concretare l’atto.
-Art. 8
+###### Art. 9 Coinvolgimento dei minori, del settore privato, dei media e della società civile
 
-Misure rivolte al pubblico
+<sup>1.</sup> Le Parti incoraggiano il coinvolgimento dei minori, in funzione della loro fase evolutiva, nell’elaborare e attuare politiche, programmi pubblici o altre iniziative di lotta contro lo sfruttamento e l’abuso sessuali commessi su minori.
 
-1. Le Parti promuovono o conducono campagne di sensibilizzazione per informare
-il pubblico sul fenomeno dello sfruttamento e dell’abuso sessuali ai danni di minori
-e sulle misure di prevenzione che possono essere adottate.
-2. Le Parti adottano le necessarie misure legislative o di altro genere per prevenire o
-proibire la diffusione di materiale che pubblicizzi i reati configurati in conformità
-con la presente Convenzione.
-Art. 9
+<sup>2.</sup> Le Parti incoraggiano il settore privato, in particolare quello delle tecnologie della comunicazione e dell’informazione, l’industria del turismo e viaggi, i settori bancari e finanziari, come pure la società civile, a partecipare all’elaborazione e all’attuazione di politiche per prevenire lo sfruttamento e l’abuso sessuali commessi su minori e a concretare regole interne ricorrendo all’autoregolamentazione o alla coregolamentazione.
 
-Coinvolgimento dei minori, del settore privato, dei media e della
-società civile
+<sup>3.</sup> Le Parti incoraggiano i media a fornire informazioni appropriate su tutti gli aspetti dello sfruttamento e dell’abuso sessuali commessi su minori, nel rispetto dell’indipendenza dei media e della libertà di stampa.
 
-1. Le Parti incoraggiano il coinvolgimento dei minori, in funzione della loro fase
-evolutiva, nell’elaborare e attuare politiche, programmi pubblici o altre iniziative di
-lotta contro lo sfruttamento e l’abuso sessuali commessi su minori.
-2. Le Parti incoraggiano il settore privato, in particolare quello delle tecnologie
-della comunicazione e dell’informazione, l’industria del turismo e viaggi, i settori
-bancari e finanziari, come pure la società civile, a partecipare all’elaborazione e
-4
+<sup>4.</sup> Le Parti incoraggiano, all’occorrenza procedendo alla creazione di fondi, il finanziamento di progetti e programmi realizzati dalla società civile allo scopo di prevenire lo sfruttamento e l’abuso sessuali commessi su minori e di proteggerli da tali atti.
 
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
+# Capitolo III: Autorità specializzate e di coordinamento
 
-0.311.40
+###### Art. 10 Misure nazionali di coordinamento e di collaborazione
 
-all’attuazione di politiche per prevenire lo sfruttamento e l’abuso sessuali commessi
-su minori e a concretare regole interne ricorrendo all’autoregolamentazione o alla
-coregolamentazione.
-3. Le Parti incoraggiano i media a fornire informazioni appropriate su tutti gli
-aspetti dello sfruttamento e dell’abuso sessuali commessi su minori, nel rispetto
-dell’indipendenza dei media e della libertà di stampa.
-4. Le Parti incoraggiano, all’occorrenza procedendo alla creazione di fondi, il
-finanziamento di progetti e programmi realizzati dalla società civile allo scopo di
-prevenire lo sfruttamento e l’abuso sessuali commessi su minori e di proteggerli da
-tali atti.
+<sup>1.</sup> Le Parti adottano le misure necessarie per assicurare il coordinamento nazionale o locale tra i vari servizi di protezione, prevenzione e lotta allo sfruttamento e all’abuso sessuali commessi su minori, in particolare tra il settore dell’istruzione, il settore sanitario, i servizi sociali, le forze dell’ordine e le autorità giudiziarie.
 
-Capitolo III: Autorità specializzate e di coordinamento
-Art. 10
+<sup>2.</sup>
 
-Misure nazionali di coordinamento e di collaborazione
+Le Parti adottano le necessarie misure legislative o di altro genere per istituire o designare:
 
-1. Le Parti adottano le misure necessarie per assicurare il coordinamento nazionale
-o locale tra i vari servizi di protezione, prevenzione e lotta allo sfruttamento e
-all’abuso sessuali commessi su minori, in particolare tra il settore dell’istruzione, il
-settore sanitario, i servizi sociali, le forze dell’ordine e le autorità giudiziarie.
-2. Le Parti adottano le necessarie misure legislative o di altro genere per istituire o
-designare:
-a.
+- a. istituti nazionali o locali indipendenti incaricati di promuovere e tutelare i diritti del minore, provvedendo a dotarli di risorse e di responsabilità specifiche;
+- b. meccanismi di raccolta dati o punti di contatto su scala nazionale o locale che consentano, in collaborazione con la società civile, di osservare e valutare i fenomeni di sfruttamento e di abuso sessuali ai danni di minori rispettando i requisiti di protezione dei dati personali.
 
-istituti nazionali o locali indipendenti incaricati di promuovere e tutelare i
-diritti del minore, provvedendo a dotarli di risorse e di responsabilità specifiche;
+<sup>3.</sup> Le Parti incoraggiano la cooperazione tra le autorità competenti, la società civile e il settore privato al fine di meglio prevenire e combattere lo sfruttamento e l’abuso sessuali commessi su minori.
 
-b.
+# Capitolo IV: Misure di protezione e assistenza alle vittime
 
-meccanismi di raccolta dati o punti di contatto su scala nazionale o locale
-che consentano, in collaborazione con la società civile, di osservare e valutare i fenomeni di sfruttamento e di abuso sessuali ai danni di minori rispettando i requisiti di protezione dei dati personali.
+###### Art. 11 Principi
 
-3. Le Parti incoraggiano la cooperazione tra le autorità competenti, la società civile
-e il settore privato al fine di meglio prevenire e combattere lo sfruttamento e l’abuso
-sessuali commessi su minori.
+<sup>1.</sup> Le Parti adottano programmi sociali efficaci e istituiscono strutture pluridisciplinari atte a fornire il necessario supporto alle vittime, ai loro parenti stretti e alle persone cui sono affidate.
 
-Capitolo IV: Misure di protezione e assistenza alle vittime
-Art. 11
-
-Principi
-
-1. Le Parti adottano programmi sociali efficaci e istituiscono strutture pluridisciplinari atte a fornire il necessario supporto alle vittime, ai loro parenti stretti e alle
-persone cui sono affidate.
-2. Le Parti adottano le necessarie misure legislative o di altro genere affinché alle
-vittime la cui età sia incerta siano accordate, se vi è motivo di ritenerle minorenni, le
+<sup>2.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché alle vittime la cui età sia incerta siano accordate, se vi è motivo di ritenerle minorenni, le misure di protezione e di assistenza previste per i minori nell’attesa di verificarne e determinarne l’età.
 
-5
-
-0.311.40
+###### Art. 12 Segnalazione di sospetti di sfruttamento o di abuso sessuali
 
-Repressione di taluni reati
+<sup>1.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché le norme sulla riservatezza che il diritto nazionale impone a determinati professionisti chiamati a lavorare a contatto con i minori non costituisca un ostacolo alla possibilità, per tali professionisti, di segnalare ai servizi di protezione dell’infanzia ogni situazione di un minore che ritengono, per motivi ragionevoli, vittima di sfruttamento o di abuso sessuali.
 
-misure di protezione e di assistenza previste per i minori nell’attesa di verificarne e
-determinarne l’età.
-Art. 12
+<sup>2.</sup> Le Parti adottano le necessarie misure legislative o di altro genere per incoraggiare ogni persona che conosca o sospetti, in buona fede, fatti di sfruttamento o di abuso sessuali ai danni di minori, a segnalarli ai servizi competenti.
 
-Segnalazione di sospetti di sfruttamento o di abuso sessuali
+###### Art. 13 Servizi di assistenza
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere affinché le
-norme sulla riservatezza che il diritto nazionale impone a determinati professionisti
-chiamati a lavorare a contatto con i minori non costituisca un ostacolo alla possibilità, per tali professionisti, di segnalare ai servizi di protezione dell’infanzia ogni
-situazione di un minore che ritengono, per motivi ragionevoli, vittima di sfruttamento o di abuso sessuali.
-2. Le Parti adottano le necessarie misure legislative o di altro genere per incoraggiare ogni persona che conosca o sospetti, in buona fede, fatti di sfruttamento o di
-abuso sessuali ai danni di minori, a segnalarli ai servizi competenti.
-Art. 13
+Le Parti adottano le necessarie misure legislative o di altro genere per incoraggiare e sostenere l’attivazione di servizi di assistenza, ad esempio per telefono o Internet, che consentano di fornire consigli a chi chiama, anche a titolo confidenziale e nel rispetto del loro anonimato.
 
-Servizi di assistenza
+###### Art. 14 Assistenza alle vittime
 
-Le Parti adottano le necessarie misure legislative o di altro genere per incoraggiare e
-sostenere l’attivazione di servizi di assistenza, ad esempio per telefono o Internet,
-che consentano di fornire consigli a chi chiama, anche a titolo confidenziale e nel
-rispetto del loro anonimato.
-Art. 14
+<sup>1.</sup> Le Parti adottano le necessarie misure legislative o di altro genere per assistere le vittime a breve e lungo termine nel loro processo di guarigione fisica e psico-sociale. Le misure adottate in applicazione del presente paragrafo devono tenere in debito conto il parere, i bisogni e le preoccupazioni del minore.
 
-Assistenza alle vittime
+<sup>2.</sup> Le Parti adottano le misure conformi al proprio diritto nazionale per cooperare con le organizzazioni non governative, con altre organizzazioni competenti o altri elementi della società civile impegnati nell’assistenza alle vittime.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per assistere le
-vittime a breve e lungo termine nel loro processo di guarigione fisica e psico-sociale.
-Le misure adottate in applicazione del presente paragrafo devono tenere in debito
-conto il parere, i bisogni e le preoccupazioni del minore.
-2. Le Parti adottano le misure conformi al proprio diritto nazionale per cooperare
-con le organizzazioni non governative, con altre organizzazioni competenti o altri
-elementi della società civile impegnati nell’assistenza alle vittime.
-3. Se i genitori o le persone alle quali è affidato il minore sono coinvolti nei fatti di
-sfruttamento o di abuso sessuali ai suoi danni, gli interventi attuati in applicazione
-dell’articolo 11 paragrafo 1 comportano:
-–
+<sup>3.</sup>
 
-la possibilità di allontanare il presunto autore dei fatti;
+Se i genitori o le persone alle quali è affidato il minore sono coinvolti nei fatti di sfruttamento o di abuso sessuali ai suoi danni, gli interventi attuati in applicazione dell’articolo 11 paragrafo 1 comportano:
 
-–
+- – la possibilità di allontanare il presunto autore dei fatti;
+- – la possibilità di allontanare la vittima dal suo contesto familiare. Le modalità e la durata di tale allontanamento sono determinate nel rispetto dell’interesse superiore del minore.
 
-la possibilità di allontanare la vittima dal suo contesto familiare. Le modalità
-e la durata di tale allontanamento sono determinate nel rispetto dell’interesse
-superiore del minore.
+<sup>4.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché le persone vicine alle vittime possano beneficiare, all’occorrenza, di assistenza terapeutica, segnatamente di sostegno psicologico d’urgenza.
 
-4. Le Parti adottano le necessarie misure legislative o di altro genere affinché le
-persone vicine alle vittime possano beneficiare, all’occorrenza, di assistenza terapeutica, segnatamente di sostegno psicologico d’urgenza.
+# Capitolo V: Programmi o misure d’intervento
 
-6
+###### Art. 15 Principi generali
 
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
+<sup>1.</sup> Le Parti prevedono o promuovono, in accordo con il proprio diritto nazionale, programmi o misure d’intervento efficaci nei confronti delle persone di cui all’articolo 16 paragrafi 1 e 2, al fine di prevenire e minimizzare il rischio che commettano ancora reati a carattere sessuale ai danni di minori. Tali programmi o misure devono essere accessibili in ogni momento della procedura, fuori e dentro il penitenziario, secondo le condizioni definite nel diritto nazionale.
 
-0.311.40
+<sup>2.</sup> Le Parti prevedono o promuovono, in accordo con il proprio diritto nazionale, lo sviluppo di partenariati o altre forme di cooperazione tra le autorità competenti, segnatamente i servizi sanitari e sociali, le autorità giudiziarie e gli altri organismi incaricati di seguire le persone di cui all’articolo 16 paragrafi 1 e 2.
 
-Capitolo V: Programmi o misure d’intervento
-Art. 15
+<sup>3.</sup> Le Parti provvedono, in accordo con il proprio diritto nazionale, a valutare la pericolosità e il rischio di reiterazione dei reati configurati in conformità con la presente Convenzione per opera delle persone di cui all’articolo 16 paragrafi 1 e 2, allo scopo di individuare programmi o misure adeguati.
 
-Principi generali
+<sup>4.</sup> Le Parti provvedono, in accordo con il proprio diritto nazionale, a valutare l’efficacia dei programmi e delle misure d’intervento messe in atto.
 
-1. Le Parti prevedono o promuovono, in accordo con il proprio diritto nazionale,
-programmi o misure d’intervento efficaci nei confronti delle persone di cui
-all’articolo 16 paragrafi 1 e 2, al fine di prevenire e minimizzare il rischio che commettano ancora reati a carattere sessuale ai danni di minori. Tali programmi o misure
-devono essere accessibili in ogni momento della procedura, fuori e dentro il penitenziario, secondo le condizioni definite nel diritto nazionale.
-2. Le Parti prevedono o promuovono, in accordo con il proprio diritto nazionale, lo
-sviluppo di partenariati o altre forme di cooperazione tra le autorità competenti,
-segnatamente i servizi sanitari e sociali, le autorità giudiziarie e gli altri organismi
-incaricati di seguire le persone di cui all’articolo 16 paragrafi 1 e 2.
-3. Le Parti provvedono, in accordo con il proprio diritto nazionale, a valutare la
-pericolosità e il rischio di reiterazione dei reati configurati in conformità con la
-presente Convenzione per opera delle persone di cui all’articolo 16 paragrafi 1 e 2,
-allo scopo di individuare programmi o misure adeguati.
-4. Le Parti provvedono, in accordo con il proprio diritto nazionale, a valutare
-l’efficacia dei programmi e delle misure d’intervento messe in atto.
-Art. 16
+###### Art. 16 Destinatari dei programmi e delle misure d’intervento
 
-Destinatari dei programmi e delle misure d’intervento
+<sup>1.</sup> Le Parti provvedono, in accordo con il proprio diritto nazionale, affinché le persone perseguite per uno dei reati configurati in conformità con la presente Convenzione possano accedere ai programmi o alle misure di cui all’articolo 15 paragrafo 1, in condizioni che non siano né pregiudizievoli né contrarie ai diritti di difesa e ai requisiti di un processo equo e imparziale, e segnatamente nel rispetto delle norme che governano il principio della presunzione di non colpevolezza.
 
-1. Le Parti provvedono, in accordo con il proprio diritto nazionale, affinché le
-persone perseguite per uno dei reati configurati in conformità con la presente Convenzione possano accedere ai programmi o alle misure di cui all’articolo 15 paragrafo 1, in condizioni che non siano né pregiudizievoli né contrarie ai diritti di difesa
-e ai requisiti di un processo equo e imparziale, e segnatamente nel rispetto delle
-norme che governano il principio della presunzione di non colpevolezza.
-2. Le Parti provvedono, in accordo con il proprio diritto nazionale, affinché le
-persone condannate per i reati configurati in conformità con la presente Convenzione possano accedere ai programmi o alle misure di cui all’articolo 15 paragrafo 1.
-3. Le Parti provvedono, in accordo con il proprio diritto nazionale, a far elaborare o
-adattare programmi o misure d’intervento per rispondere ai bisogni di sviluppo dei
-minori che commettono reati sessuali, compresi quelli che non hanno ancora raggiunto l’età della responsabilità penale, allo scopo di curarne i problemi di condotta
-sessuale.
-Art. 17
+<sup>2.</sup> Le Parti provvedono, in accordo con il proprio diritto nazionale, affinché le persone condannate per i reati configurati in conformità con la presente Convenzione possano accedere ai programmi o alle misure di cui all’articolo 15 paragrafo 1.
 
-Informazione e consenso
+<sup>3.</sup> Le Parti provvedono, in accordo con il proprio diritto nazionale, a far elaborare o adattare programmi o misure d’intervento per rispondere ai bisogni di sviluppo dei minori che commettono reati sessuali, compresi quelli che non hanno ancora raggiunto l’età della responsabilità penale, allo scopo di curarne i problemi di condotta sessuale.
 
-1. Le Parti provvedono, in accordo con il proprio diritto nazionale, affinché le
-persone di cui all’articolo 16 invitate a seguire programmi o misure d’intervento
-siano pienamente informate dei motivi di tale proposta e diano il loro consenso in
-piena conoscenza di causa.
+###### Art. 17 Informazione e consenso
 
-7
+<sup>1.</sup> Le Parti provvedono, in accordo con il proprio diritto nazionale, affinché le persone di cui all’articolo 16 invitate a seguire programmi o misure d’intervento siano pienamente informate dei motivi di tale proposta e diano il loro consenso in piena conoscenza di causa.
 
-0.311.40
+<sup>2.</sup> Le Parti provvedono, in accordo con il proprio diritto nazionale, affinché le persone invitate a seguire programmi o misure d’intervento possano rifiutarle e, se si tratta di condannati, siano informate delle eventuali conseguenze del loro rifiuto.
 
-Repressione di taluni reati
+# Capitolo VI: Diritto penale materiale
 
-2. Le Parti provvedono, in accordo con il proprio diritto nazionale, affinché le
-persone invitate a seguire programmi o misure d’intervento possano rifiutarle e, se si
-tratta di condannati, siano informate delle eventuali conseguenze del loro rifiuto.
+###### Art. 18 Abusi sessuali
 
-Capitolo VI: Diritto penale materiale
-Art. 18
+<sup>1.</sup>
 
-Abusi sessuali
+Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibili le seguenti condotte intenzionali:
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per rendere
-punibili le seguenti condotte intenzionali:
-a.
+- a. praticare atti sessuali con un minore che, secondo le disposizioni specifiche del diritto nazionale, non abbia raggiunto l’età legale per praticare atti sessuali;
+- b.
+  praticare atti sessuali con un minore:
+  - – ricorrendo alla coercizione, alla forza o alle minacce; o
+  - – abusando di una riconosciuta posizione di fiducia, di autorità o di influenza sul minore, compresi i casi in cui ciò avvenga in famiglia; o
+  - – abusando di una situazione di particolare vulnerabilità, segnatamente a causa di una disabilità fisica o mentale o di una situazione di dipendenza.
 
-praticare atti sessuali con un minore che, secondo le disposizioni specifiche
-del diritto nazionale, non abbia raggiunto l’età legale per praticare atti sessuali;
+<sup>2.</sup> Ai fini dell’applicazione del paragrafo 1 le Parti specificano l’età al di sotto della quale non sono consentiti atti sessuali con un minore.
 
-b.
+<sup>3.</sup> Non rientrano nelle disposizioni del paragrafo 1 lettera a gli atti sessuali consensuali tra minori.
 
-praticare atti sessuali con un minore:
-– ricorrendo alla coercizione, alla forza o alle minacce; o
-– abusando di una riconosciuta posizione di fiducia, di autorità o di influenza sul minore, compresi i casi in cui ciò avvenga in famiglia; o
-– abusando di una situazione di particolare vulnerabilità, segnatamente a
-causa di una disabilità fisica o mentale o di una situazione di dipendenza.
+###### Art. 19 Reati di prostituzione minorile
 
-2. Ai fini dell’applicazione del paragrafo 1 le Parti specificano l’età al di sotto della
-quale non sono consentiti atti sessuali con un minore.
-3. Non rientrano nelle disposizioni del paragrafo 1 lettera a gli atti sessuali consensuali tra minori.
-Art. 19
+<sup>1.</sup>
 
-Reati di prostituzione minorile
+Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibili le seguenti condotte intenzionali:
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per rendere
-punibili le seguenti condotte intenzionali:
-a.
+- a. avviare un minore alla prostituzione o favorire il suo coinvolgimento nella prostituzione;
+- b. costringere un minore alla prostituzione o trarne profitto o comunque sfruttare un minore a tali fini;
+- c. ricorrere alla prostituzione minorile.
 
-avviare un minore alla prostituzione o favorire il suo coinvolgimento nella
-prostituzione;
+<sup>2.</sup> Ai fini del presente articolo il termine «prostituzione minorile» definisce il fatto di utilizzare un minore per atti sessuali offrendo o promettendo in pagamento denaro o altre forme di remunerazione o di corrispettivo, a prescindere dal fatto che il destinatario di tale pagamento, promessa o corrispettivo sia il minore o una terza persona.
 
-b.
+###### Art. 20 Reati di pedopornografia
 
-costringere un minore alla prostituzione o trarne profitto o comunque sfruttare un minore a tali fini;
+<sup>1.</sup>
 
-c.
+Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibili le seguenti condotte intenzionali tenute senza averne diritto:
 
-ricorrere alla prostituzione minorile.
+- a. produrre materiale pedopornografico;
+- b. offrire o rendere disponibile materiale pedopornografico;
+- c. diffondere o trasmettere materiale pedopornografico;
+- d. procurarsi o procurare ad altri materiale pedopornografico;
+- e. essere in possesso di materiale pedopornografico;
+- f. accedere consapevolmente a materiale pedopornografico usando tecnologie di comunicazione e d’informazione.
 
-2. Ai fini del presente articolo il termine «prostituzione minorile» definisce il fatto
-di utilizzare un minore per atti sessuali offrendo o promettendo in pagamento denaro
-o altre forme di remunerazione o di corrispettivo, a prescindere dal fatto che il
-destinatario di tale pagamento, promessa o corrispettivo sia il minore o una terza
-persona.
+<sup>2.</sup> Ai fini del presente articolo il termine «materiale pedopornografico» definisce ogni tipo di materiale che raffiguri un minore dedito a un comportamento sessualmente esplicito, reale o simulato, o qualsiasi raffigurazione degli organi sessuali di un minore per scopi precipuamente sessuali.
 
-8
+<sup>3.</sup>
 
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
+Le Parti possono riservarsi il diritto di non applicare, in tutto o in parte, il paragrafo 1 lettere a ed e alla produzione e al possesso di materiale pedopornografico:
 
-Art. 20
+- – costituito esclusivamente di rappresentazioni simulate o di immagini realistiche di un minore non esistente;
+- – raffigurante minori che abbiano raggiunto l’età fissata in applicazione dell’articolo 18 paragrafo 2, se tali immagini sono prodotte o possedute da essi stessi, con il loro consenso ed esclusivamente per loro uso privato.
 
-0.311.40
+<sup>4.</sup> Le Parti possono riservarsi il diritto di non applicare, in tutto o in parte, il paragrafo 1 lettera f.
 
-Reati di pedopornografia
+###### Art. 21 Reati consistenti nel coinvolgimento di un minore in spettacoli pornografici
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per rendere
-punibili le seguenti condotte intenzionali tenute senza averne diritto:
-a.
+<sup>1.</sup>
 
-produrre materiale pedopornografico;
+Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibili le seguenti condotte intenzionali:
 
-b.
+- a. reclutare un minore per coinvolgerlo in spettacoli pornografici o favorire il suo coinvolgimento in tali spettacoli;
+- b. coinvolgere, costringendolo, un minore in spettacoli pornografici o trarne profitto o comunque sfruttare un minore a tali fini;
+- c. assistere consapevolmente a spettacoli pornografici che coinvolgono minori.
 
-offrire o rendere disponibile materiale pedopornografico;
+<sup>2.</sup> Le Parti possono riservarsi il diritto di limitare l’applicazione del paragrafo 1 lettera c ai casi in cui i minori siano stati coinvolti o costretti conformemente al paragrafo 1 lettera a o b.
 
-c.
+###### Art. 22 Corruzione di minori
 
-diffondere o trasmettere materiale pedopornografico;
+Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibile il fatto intenzionale di far assistere, per scopi sessuali, ad abusi o atti sessuali un minore di età inferiore a quella fissata in applicazione dell’articolo 18 paragrafo 2, anche senza coinvolgerlo in tali atti.
 
-d.
+###### Art. 23 Adescamento di minori per scopi sessuali
 
-procurarsi o procurare ad altri materiale pedopornografico;
+Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibile la proposta intenzionale fatta da un adulto, usando le tecnologie di comunicazione e d’informazione, di incontrare un minore di età inferiore a quella fissata in applicazione dell’articolo 18 paragrafo 2, allo scopo di commettere nei suoi confronti un reato configurato in conformità con gli articoli 18 paragrafo 1 lettera a o 20 paragrafo 1 lettera a, qualora la proposta sia seguita da atti materiali che portano a tale incontro.
 
-e.
+###### Art. 24 Complicità e tentativo
 
-essere in possesso di materiale pedopornografico;
+<sup>1.</sup> Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibile ogni complicità intenzionale nel commettere uno dei reati configurati in conformità con la presente Convenzione.
 
-f.
+<sup>2.</sup> Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibile ogni tentativo intenzionale di commettere uno dei reati configurati in conformità con la presente Convenzione.
 
-accedere consapevolmente a materiale pedopornografico usando tecnologie
-di comunicazione e d’informazione.
+<sup>3.</sup> Le Parti possono riservarsi il diritto di non applicare, in tutto o in parte, il paragrafo 2 ai reati configurati in conformità con gli articoli 20 paragrafo 1 lettere b, d, e ed f, 21 paragrafo 1 lettera c, 22 e 23.
 
-2. Ai fini del presente articolo il termine «materiale pedopornografico» definisce
-ogni tipo di materiale che raffiguri un minore dedito a un comportamento sessualmente esplicito, reale o simulato, o qualsiasi raffigurazione degli organi sessuali di
-un minore per scopi precipuamente sessuali.
-3. Le Parti possono riservarsi il diritto di non applicare, in tutto o in parte, il paragrafo 1 lettere a ed e alla produzione e al possesso di materiale pedopornografico:
-–
+###### Art. 25 Giurisdizione
 
-costituito esclusivamente di rappresentazioni simulate o di immagini realistiche di un minore non esistente;
+<sup>1.</sup>
 
-–
+Le Parti adottano le necessarie misure legislative o di altro genere per istituire la propria competenza giurisdizionale su ogni reato configurato in conformità con la presente Convenzione, se commesso:
 
-raffigurante minori che abbiano raggiunto l’età fissata in applicazione
-dell’articolo 18 paragrafo 2, se tali immagini sono prodotte o possedute da
-essi stessi, con il loro consenso ed esclusivamente per loro uso privato.
+- a. sul proprio territorio; o
+- b. a bordo di nave battente la propria bandiera; o
+- c. a bordo di un velivolo immatricolato secondo la propria legge interna; o
+- d. da un loro cittadino; o
+- e. da una persona che abbia residenza abituale sul loro territorio.
 
-4. Le Parti possono riservarsi il diritto di non applicare, in tutto o in parte, il paragrafo 1 lettera f.
-Art. 21
+<sup>2.</sup> Le Parti si adoperano ad adottare le necessarie misure legislative o di altro genere per istituire la propria competenza giurisdizionale su ogni reato configurato in conformità con la presente Convenzione, se commesso contro un loro cittadino residente all’estero o contro una persona che abbia residenza abituale sul loro territorio.
 
-Reati consistenti nel coinvolgimento di un minore in spettacoli
-pornografici
+<sup>3.</sup> Le Parti possono, al momento della firma o al momento di depositare lo strumento di ratifica, accettazione, approvazione o adesione, dichiarare al Segretario generale del Consiglio d’Europa che si riservano il diritto di non applicare le norme giurisdizionali del paragrafo 1 lettera e, o di applicarle soltanto in condizioni o casi specifici.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per rendere
-punibili le seguenti condotte intenzionali:
-a.
+<sup>4.</sup> Ai fini del perseguimento dei reati configurati in conformità con gli articoli 18, 19, 20 paragrafo 1 lettera a e 21 paragrafo 1 lettere a e b, le Parti adottano le necessarie misure legislative o di altro genere affinché l’istituzione della propria competenza giurisdizionale in virtù del paragrafo 1 lettera d non venga vincolata alla condizione che i fatti siano perseguibili nel luogo in cui sono stati commessi.
 
-reclutare un minore per coinvolgerlo in spettacoli pornografici o favorire il
-suo coinvolgimento in tali spettacoli;
+<sup>5.</sup> Per i reati configurati in conformità con l’articolo 18 paragrafo 1 lettera b secondo e terzo trattino, le Parti possono, al momento della firma o al momento di depositare lo strumento di ratifica, accettazione, approvazione o adesione, dichiarare al Segretario generale del Consiglio d’Europa che si riservano il diritto di limitare l’applicazione del paragrafo 4 ai casi in cui il proprio cittadino abbia residenza abituale sul loro territorio.
 
-b.
+<sup>6.</sup> Ai fini del perseguimento dei reati configurati in conformità con gli articoli 18, 19, 20 paragrafo 1 lettera a e 21, le Parti adottano le necessarie misure legislative o di altro genere affinché l’istituzione della propria competenza giurisdizionale in virtù del paragrafo 1 lettere d ed e non venga vincolata alla condizione che l’azione giudiziaria presupponga una denuncia della vittima o dello Stato in cui i fatti sono stati commessi.
 
-coinvolgere, costringendolo, un minore in spettacoli pornografici o trarne
-profitto o comunque sfruttare un minore a tali fini;
+<sup>7.</sup> Le Parti adottano le necessarie misure legislative o di altro genere per istituire la propria competenza giurisdizionale sui reati configurati in conformità con la presente Convenzione se il presunto autore soggiorna sul loro territorio e non può essere estradato verso l’altra Parte in ragione della sua nazionalità.
 
-c.
+<sup>8.</sup> Le Parti che si contendano la competenza giurisdizionale su un presunto reato configurato in conformità con la presente Convenzione deliberano, per quanto opportuno, per determinare il foro più opportuno.
 
-assistere consapevolmente a spettacoli pornografici che coinvolgono minori.
+<sup>9.</sup> Fatte salve le norme generali di diritto internazionale, la presente Convenzione non esclude alcuna giurisdizione penale esercitata da una Parte in accordo con il proprio diritto nazionale.
 
-2. Le Parti possono riservarsi il diritto di limitare l’applicazione del paragrafo 1
-lettera c ai casi in cui i minori siano stati coinvolti o costretti conformemente al
-paragrafo 1 lettera a o b.
+###### Art. 26 Responsabilità delle persone giuridiche
 
-9
+<sup>1.</sup>
 
-0.311.40
-Art. 22
+Le Parti adottano le necessarie misure legislative o di altro genere per chiamare le persone giuridiche a rispondere dei reati configurati in conformità con la presente Convenzione, commessi a loro vantaggio da una qualsiasi persona fisica, operante individualmente o quale membro di un organo della persona giuridica, che rivesta al suo interno una posizione direttiva fondata:
 
-Repressione di taluni reati
+- a. sul potere di rappresentare la persona giuridica;
+- b. sulla facoltà di decidere per conto della persona giuridica;
+- c. sulla facoltà di esercitare il controllo all’interno della persona giuridica.
 
-Corruzione di minori
+<sup>2.</sup> In aggiunta ai casi contemplati nel paragrafo 1, le Parti adottano le necessarie misure legislative o di altro genere per chiamare a rispondere le persone giuridiche quando la mancanza di supervisione o di controllo da parte di una persona fisica di cui al paragrafo 1 ha permesso a una persona fisica che agisca per conto della persona giuridica di commettere, a vantaggio di quest’ultima, un reato configurato in conformità con la presente Convenzione.
 
-Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibile il fatto intenzionale di far assistere, per scopi sessuali, ad abusi o atti sessuali un
-minore di età inferiore a quella fissata in applicazione dell’articolo 18 paragrafo 2,
-anche senza coinvolgerlo in tali atti.
-Art. 23
+<sup>3.</sup> A seconda dei principi giuridici della Parte, la responsabilità di una persona giuridica può essere penale, civile o amministrativa.
 
-Adescamento di minori per scopi sessuali
+<sup>4.</sup> Tale responsabilità è fondata senza pregiudizio della responsabilità penale delle persone fisiche che hanno commesso il reato.
 
-Le Parti adottano le necessarie misure legislative o di altro genere per rendere punibile la proposta intenzionale fatta da un adulto, usando le tecnologie di comunicazione e d’informazione, di incontrare un minore di età inferiore a quella fissata in
-applicazione dell’articolo 18 paragrafo 2, allo scopo di commettere nei suoi confronti un reato configurato in conformità con gli articoli 18 paragrafo 1 lettera a o 20
-paragrafo 1 lettera a, qualora la proposta sia seguita da atti materiali che portano a
-tale incontro.
-Art. 24
+###### Art. 27 Sanzioni e provvedimenti
 
-Complicità e tentativo
+<sup>1.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché i reati configurati in conformità con la presente Convenzione siano passibili di sanzioni efficaci, proporzionate e dissuasive e che tengano conto della loro gravità. Tali sanzioni comprendono le pene detentive implicanti l’estradizione.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per rendere
-punibile ogni complicità intenzionale nel commettere uno dei reati configurati in
-conformità con la presente Convenzione.
-2. Le Parti adottano le necessarie misure legislative o di altro genere per rendere
-punibile ogni tentativo intenzionale di commettere uno dei reati configurati in conformità con la presente Convenzione.
-3. Le Parti possono riservarsi il diritto di non applicare, in tutto o in parte, il paragrafo 2 ai reati configurati in conformità con gli articoli 20 paragrafo 1 lettere b, d, e
-ed f, 21 paragrafo 1 lettera c, 22 e 23.
-Art. 25
+<sup>2.</sup>
 
-Giurisdizione
+Le Parti adottano le necessarie misure legislative o di altro genere affinché le persone giuridiche ritenute responsabili in applicazione dell’articolo 26 siano passibili di sanzioni efficaci, proporzionate e dissuasive, comprendenti pene pecuniarie criminali e non criminali ed eventuali altri provvedimenti, quali in particolare:
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per istituire la
-propria competenza giurisdizionale su ogni reato configurato in conformità con la
-presente Convenzione, se commesso:
-a.
+- a. l’esclusione dal beneficio di contributi o di aiuti pubblici;
+- b. l’interdizione temporanea o permanente di esercitare un’attività commerciale;
+- c. il collocamento sotto sorveglianza giudiziaria;
+- d. la decisione di liquidazione giudiziaria.
 
-sul proprio territorio; o
+<sup>3.</sup>
 
-b.
+Le Parti adottano le necessarie misure legislative o di altro genere per:
 
-a bordo di nave battente la propria bandiera; o
+- a.
+  permettere di sequestrare e confiscare:
+  - – i beni, i documenti e gli altri mezzi materiali utilizzati per commettere i reati configurati in conformità con la presente Convenzione o per facilitarne la commissione,
+  - – i profitti derivanti da tali reati o i beni il cui valore corrisponda a tali prodotti;
+- b. consentire la chiusura temporanea o definitiva di ogni struttura utilizzata per commettere i reati configurati in conformità con la presente Convenzione senza pregiudicare i diritti di terzi in buona fede, oppure per vietare all’autore di tali reati, a titolo temporaneo o definitivo, l’esercizio dell’attività professionale o volontaria a contatto con minori nel corso della quale tali reati siano stati commessi.
 
-c.
+<sup>4.</sup> Le Parti possono adottare altri provvedimenti nei confronti degli autori dei reati, quali la revoca dei diritti genitoriali oppure il monitoraggio o la sorveglianza dei condannati.
 
-a bordo di un velivolo immatricolato secondo la propria legge interna; o
+<sup>5.</sup> Le Parti possono decidere che i prodotti del reato o i beni confiscati secondo il presente articolo possano essere allocati a un fondo speciale per finanziare programmi di prevenzione e di assistenza alle vittime di reati configurati in conformità con la presente Convenzione.
 
-d.
+###### Art. 28 Circostanze aggravanti
 
-da un loro cittadino; o
+Le Parti adottano le necessarie misure legislative o di altro genere affinché le seguenti circostanze, per quanto non costituiscano già elementi costitutivi del reato, possano, in accordo con il proprio diritto nazionale, essere considerate aggravanti nel determinare le pene per i reati configurati in conformità con la presente Convenzione:
 
-e.
+- a. il reato ha recato grave danno alla saluta fisica o mentale della vittima;
+- b. il reato era preceduto o accompagnato da atti di tortura o da violenze gravi;
+- c. il reato è stato commesso contro una vittima particolarmente vulnerabile;
+- d. il reato è stato commesso da un membro della famiglia, da una persona che abita con il minore o da una persona che ha abusato della propria autorità;
+- e. il reato è stato commesso congiuntamente da più persone;
+- f. il reato è stato commesso nell’ambito di un’organizzazione criminale;
+- g. l’autore del reato è recidivo per fatti della stessa natura.
 
-da una persona che abbia residenza abituale sul loro territorio.
+###### Art. 29 Precedenti condanne
 
-2. Le Parti si adoperano ad adottare le necessarie misure legislative o di altro genere
-per istituire la propria competenza giurisdizionale su ogni reato configurato in conformità con la presente Convenzione, se commesso contro un loro cittadino residente all’estero o contro una persona che abbia residenza abituale sul loro territorio.
-3. Le Parti possono, al momento della firma o al momento di depositare lo strumento di ratifica, accettazione, approvazione o adesione, dichiarare al Segretario gene10
+Le Parti adottano le necessarie misure legislative o di altro genere affinché, nel determinare la pena, si possa tenere conto delle condanne definitive pronunciate da un’altra Parte per reati configurati in conformità con la presente Convenzione.
 
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
+# Capitolo VII: Indagini, perseguimento penale e diritto procedurale
 
-0.311.40
+###### Art. 30 Principi
 
-rale del Consiglio d’Europa che si riservano il diritto di non applicare le norme
-giurisdizionali del paragrafo 1 lettera e, o di applicarle soltanto in condizioni o casi
-specifici.
-4. Ai fini del perseguimento dei reati configurati in conformità con gli articoli 18,
-19, 20 paragrafo 1 lettera a e 21 paragrafo 1 lettere a e b, le Parti adottano le necessarie misure legislative o di altro genere affinché l’istituzione della propria competenza giurisdizionale in virtù del paragrafo 1 lettera d non venga vincolata alla
-condizione che i fatti siano perseguibili nel luogo in cui sono stati commessi.
-5. Per i reati configurati in conformità con l’articolo 18 paragrafo 1 lettera b secondo e terzo trattino, le Parti possono, al momento della firma o al momento di depositare lo strumento di ratifica, accettazione, approvazione o adesione, dichiarare al
-Segretario generale del Consiglio d’Europa che si riservano il diritto di limitare
-l’applicazione del paragrafo 4 ai casi in cui il proprio cittadino abbia residenza
-abituale sul loro territorio.
-6. Ai fini del perseguimento dei reati configurati in conformità con gli articoli 18,
-19, 20 paragrafo 1 lettera a e 21, le Parti adottano le necessarie misure legislative o
-di altro genere affinché l’istituzione della propria competenza giurisdizionale in
-virtù del paragrafo 1 lettere d ed e non venga vincolata alla condizione che l’azione
-giudiziaria presupponga una denuncia della vittima o dello Stato in cui i fatti sono
-stati commessi.
-7. Le Parti adottano le necessarie misure legislative o di altro genere per istituire la
-propria competenza giurisdizionale sui reati configurati in conformità con la presente Convenzione se il presunto autore soggiorna sul loro territorio e non può essere
-estradato verso l’altra Parte in ragione della sua nazionalità.
-8. Le Parti che si contendano la competenza giurisdizionale su un presunto reato
-configurato in conformità con la presente Convenzione deliberano, per quanto
-opportuno, per determinare il foro più opportuno.
-9. Fatte salve le norme generali di diritto internazionale, la presente Convenzione
-non esclude alcuna giurisdizione penale esercitata da una Parte in accordo con il
-proprio diritto nazionale.
-Art. 26
+<sup>1.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché le indagini e i procedimenti penali si svolgano nell’interesse superiore e nel rispetto dei diritti del minore.
 
-Responsabilità delle persone giuridiche
+<sup>2.</sup> Le Parti adottano un approccio protettivo nei confronti delle vittime, assicurando che le indagini e i procedimenti penali non aggravino il trauma subíto dal minore e che alla risposta penale del sistema giuridico siano affiancate le opportune misure di sostegno.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per chiamare le
-persone giuridiche a rispondere dei reati configurati in conformità con la presente
-Convenzione, commessi a loro vantaggio da una qualsiasi persona fisica, operante
-individualmente o quale membro di un organo della persona giuridica, che rivesta al
-suo interno una posizione direttiva fondata:
-a.
+<sup>3.</sup> Le Parti provvedono affinché le indagini e i procedimenti penali siano effettuati a titolo prioritario e portati avanti senza ingiustificato ritardo.
 
-sul potere di rappresentare la persona giuridica;
+<sup>4.</sup> Le Parti provvedono affinché le misure applicabili secondo il presente capitolo non pregiudichino i diritti di difesa e i requisiti di un processo equo e imparziale, in conformità con l’articolo 6 della Convenzione europea dei diritti dell’uomo.
 
-b.
+<sup>5.</sup>
 
-sulla facoltà di decidere per conto della persona giuridica;
+Le Parti adottano le necessarie misure legislative o di altro genere, conformi ai principi fondamentali del proprio diritto nazionale, per:
 
-c.
+- – garantire indagini e procedimenti efficaci per i reati configurati in conformità con la presente Convenzione, prevedendo, per quanto opportuno, la possibilità di condurre indagini sotto copertura;
+- – consentire alle unità o ai servizi inquirenti di identificare le vittime dei reati configurati in conformità con l’articolo 20, segnatamente analizzando materiale pedopornografico come fotografie e registrazioni audiovisive trasmesse o rese disponibili attraverso tecnologie di comunicazione e d’informazione.
 
-sulla facoltà di esercitare il controllo all’interno della persona giuridica.
+###### Art. 31 Misure generali di protezione
 
-2. In aggiunta ai casi contemplati nel paragrafo 1, le Parti adottano le necessarie
-misure legislative o di altro genere per chiamare a rispondere le persone giuridiche
-11
+<sup>1.</sup>
 
-0.311.40
+Le Parti adottano le necessarie misure legislative o di altro genere per tutelare i diritti e gli interessi delle vittime, comprese le loro particolari esigenze come testimoni, in tutte le fasi delle indagini e dei procedimenti penali, in particolare:
 
-Repressione di taluni reati
+- a. informandole sui loro diritti e i servizi a loro disposizione e, sempre che vogliano ricevere tali informazioni, sul seguito dato alla loro denuncia, i capi d’accusa, l’andamento generale delle indagini o del procedimento e il ruolo che vi assumono, così come sulla decisione pronunciata;
+- b. provvedendo affinché, almeno nei casi in cui sono in pericolo, le vittime e le loro famiglie siano, all’occorrenza, informate quando la persona perseguita o condannata è rilasciata a titolo temporaneo o definitivo;
+- c. consentendo loro, alle condizioni previste dalle norme procedurali nazionali, di essere sentite, di fornire prove e di scegliere i modi in cui le loro opinioni, le loro esigenze e le loro preoccupazioni siano presentate ed esaminate, direttamente o attraverso un intermediario;
+- d. offrendo loro un’assistenza appropriata affinché i loro diritti e i loro interessi siano debitamente presentati e considerati;
+- e. tutelando la loro vita privata, la loro identità e la loro immagine, e adottando misure conformi al diritto nazionale per prevenire la diffusione pubblica di qualunque informazione possa condurre alla loro identificazione;
+- f. mettendo le vittime, come pure le loro famiglie e i testimoni a carico, al riparo da intimidazioni, ritorsioni e rivittimizzazioni;
+- g. badando che le vittime e gli autori dei reati non si trovino a contatto diretto nei tribunali e negli uffici delle forze dell’ordine, eccettuati i casi in cui le autorità competenti decidano diversamente nell’interesse superiore del minore e i casi in cui lo richieda l’indagine o il procedimento.
 
-quando la mancanza di supervisione o di controllo da parte di una persona fisica di
-cui al paragrafo 1 ha permesso a una persona fisica che agisca per conto della persona giuridica di commettere, a vantaggio di quest’ultima, un reato configurato in
-conformità con la presente Convenzione.
-3. A seconda dei principi giuridici della Parte, la responsabilità di una persona
-giuridica può essere penale, civile o amministrativa.
-4. Tale responsabilità è fondata senza pregiudizio della responsabilità penale delle
-persone fisiche che hanno commesso il reato.
-Art. 27
+<sup>2.</sup> Le Parti provvedono affinché le vittime abbiano accesso, fin dal primo contatto con le autorità competenti, alle informazioni sugli specifici procedimenti giudiziari e amministrativi.
 
-Sanzioni e provvedimenti
+<sup>3.</sup> Le Parti provvedono affinché le vittime abbiano accesso, a titolo gratuito per quanto opportuno, all’assistenza legale dal momento in cui possono essere parte in un procedimento penale.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere affinché i reati
-configurati in conformità con la presente Convenzione siano passibili di sanzioni
-efficaci, proporzionate e dissuasive e che tengano conto della loro gravità. Tali
-sanzioni comprendono le pene detentive implicanti l’estradizione.
-2. Le Parti adottano le necessarie misure legislative o di altro genere affinché le
-persone giuridiche ritenute responsabili in applicazione dell’articolo 26 siano passibili di sanzioni efficaci, proporzionate e dissuasive, comprendenti pene pecuniarie
-criminali e non criminali ed eventuali altri provvedimenti, quali in particolare:
-a.
+<sup>4.</sup> Le Parti provvedono affinché l’autorità giudiziaria possa nominare un rappresentante speciale per la vittima che, in virtù del diritto nazionale, sia parte nel procedimento penale, se i detentori dell’autorità parentale non possono rappresentarla in tale contesto per un conflitto d’interessi.
 
-l’esclusione dal beneficio di contributi o di aiuti pubblici;
+<sup>5.</sup> Le Parti provvedono, adottando misure legislative o di altro genere conformi al proprio diritto nazionale, affinché gruppi, fondazioni, associazioni o organizzazioni governative e non governative possano assistere e/o sostenere le vittime che vi acconsentano nel corso dei procedimenti penali condotti per i reati configurati in conformità con la presente Convenzione.
 
-b.
+<sup>6.</sup> Le Parti provvedono affinché le informazioni fornite alle vittime in virtù del presente articolo siano adatte alla loro età e alla loro maturità e formulate in un linguaggio per loro comprensibile.
 
-l’interdizione temporanea o permanente di esercitare un’attività commerciale;
+###### Art. 32 Avvio del procedimento
 
-c.
+Le Parti adottano le necessarie misure legislative o di altro genere per assicurare che le indagini o i procedimenti per i reati configurati in conformità con la presente Convenzione non siano subordinati alla denuncia da parte della vittima e che il procedimento sia portato avanti anche nel caso in cui la vittima ritratta le proprie dichiarazioni.
 
-il collocamento sotto sorveglianza giudiziaria;
+###### Art. 33 Termini di prescrizione
 
-d.
+Le Parti adottano le necessarie misure legislative o di altro genere per assicurare che i termini di prescrizione dell’azione penale per i reati configurati in conformità con gli articoli 18, 19 paragrafo 1 lettere a e b nonché 21 paragrafo 1 lettere a e b siano sufficienti a consentire l’avvio del procedimento dopo che la vittima abbia raggiunto la maggiore età, e che siano proporzionati alla gravità del reato in questione.
 
-la decisione di liquidazione giudiziaria.
+###### Art. 34 Indagini
 
-3. Le Parti adottano le necessarie misure legislative o di altro genere per:
-a.
+<sup>1.</sup> Le Parti adottano i necessari provvedimenti affinché le persone, le unità o i servizi incaricati delle indagini siano specializzati nella lotta allo sfruttamento e all’abuso sessuali commessi su minori, o che delle persone siano formate a tale scopo. Tali servizi o unità devono disporre di adeguate risorse finanziarie.
 
-permettere di sequestrare e confiscare:
-– i beni, i documenti e gli altri mezzi materiali utilizzati per commettere i
-reati configurati in conformità con la presente Convenzione o per facilitarne la commissione,
-– i profitti derivanti da tali reati o i beni il cui valore corrisponda a tali
-prodotti;
+<sup>2.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché l’incertezza sull’età reale della vittima non pregiudichi l’avvio di un’inchiesta penale.
 
-b.
+###### Art. 35 Interrogatorio del minore
 
-consentire la chiusura temporanea o definitiva di ogni struttura utilizzata
-per commettere i reati configurati in conformità con la presente Convenzione
-senza pregiudicare i diritti di terzi in buona fede, oppure per vietare
-all’autore di tali reati, a titolo temporaneo o definitivo, l’esercizio dell’attività professionale o volontaria a contatto con minori nel corso della quale tali reati siano stati commessi.
+<sup>1.</sup>
 
-4. Le Parti possono adottare altri provvedimenti nei confronti degli autori dei reati,
-quali la revoca dei diritti genitoriali oppure il monitoraggio o la sorveglianza dei
-condannati.
-5. Le Parti possono decidere che i prodotti del reato o i beni confiscati secondo il
-presente articolo possano essere allocati a un fondo speciale per finanziare pro12
+Le Parti adottano le necessarie misure legislative o di altro genere affinché:
 
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
+- a. gli interrogatori del minore abbiano luogo senza alcun ritardo ingiustificato dopo che i fatti sono stati segnalati alle autorità competenti;
+- b. gli interrogatori del minore abbiano luogo, all’occorrenza, in locali concepiti o adattati allo scopo;
+- c. gli interrogatori del minore siano condotti da professionisti addestrati allo scopo;
+- d. per quanto possibile e opportuno, il minore sia sempre interrogato dalle stesse persone;
+- e. il numero degli interrogatori sia limitato al minimo strettamente necessario ai fini del procedimento penale;
+- f. il minore possa essere accompagnato dal suo rappresentante legale o, per quanto opportuno, da un maggiorenne di sua scelta, a meno che nei confronti di tale accompagnatore non sia stata pronunciata una decisione motivata statuente il contrario.
 
-0.311.40
+<sup>2.</sup> Le Parti adottano le necessarie misure legislative o di altro genere per assicurare che gli interrogatori della vittima o, per quanto opportuno, di un minore testimone dei fatti possano essere videoregistrati e che tali registrazioni siano ammissibili come prova nel procedimento penale, conformemente al proprio diritto nazionale.
 
-grammi di prevenzione e di assistenza alle vittime di reati configurati in conformità
-con la presente Convenzione.
-Art. 28
+<sup>3.</sup> Alla vittima la cui età sia incerta si applicano, se vi è motivo di ritenerla minorenne, le misure previste ai paragrafi 1 e 2 nell’attesa di verificarne e determinarne l’età.
 
-Circostanze aggravanti
+###### Art. 36 Procedimenti giudiziari
 
-Le Parti adottano le necessarie misure legislative o di altro genere affinché le
-seguenti circostanze, per quanto non costituiscano già elementi costitutivi del reato,
-possano, in accordo con il proprio diritto nazionale, essere considerate aggravanti
-nel determinare le pene per i reati configurati in conformità con la presente Convenzione:
-a.
+<sup>1.</sup> Le Parti adottano le necessarie misure legislative o di altro genere, con il dovuto rispetto per le norme che disciplinano l’autonomia delle professioni legali, affinché tutte le persone coinvolte nei procedimenti giudiziari, segnatamente giudici, procuratori e avvocati, possano accedere a una formazione sui diritti dei minori e sul tema dello sfruttamento e dell’abuso sessuali.
 
-il reato ha recato grave danno alla saluta fisica o mentale della vittima;
+<sup>2.</sup>
 
-b.
+Le Parti adottano le necessarie misure legislative o di altro genere per assicurare, in accordo con il proprio diritto nazionale, che:
 
-il reato era preceduto o accompagnato da atti di tortura o da violenze gravi;
+- a. il giudice possa ordinare l’udienza a porte chiuse;
+- b. la vittima possa essere sentita in aula senza esservi presente, segnatamente attraverso appropriate tecnologie di comunicazione.
 
-c.
+# Capitolo VIII: Registrazione e conservazione di dati
 
-il reato è stato commesso contro una vittima particolarmente vulnerabile;
+###### Art. 37 Registrazione e conservazione dei dati nazionali sui condannati per reati sessuali
 
-d.
+<sup>1.</sup> Ai fini della prevenzione e della repressione dei reati configurati in conformità con la presente Convenzione, le Parti adottano le necessarie misure legislative o di altro genere per registrare e conservare, nel rispetto delle disposizioni nazionali sulla protezione dei dati personali e di altre norme e garanzie appropriate, i dati riguardanti l’identità e il profilo genetico (DNA) delle persone condannate per i reati configurati in conformità con la presente Convenzione.
 
-il reato è stato commesso da un membro della famiglia, da una persona che
-abita con il minore o da una persona che ha abusato della propria autorità;
+<sup>2.</sup> Le Parti comunicano al Segretario generale del Consiglio d’Europa, al momento della firma o al momento di depositare lo strumento di ratifica, accettazione, approvazione o adesione, nome e indirizzo della sola autorità nazionale competente ai fini del paragrafo 1.
 
-e.
+<sup>3.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché i dati di cui al paragrafo 1 possano essere trasmessi all’autorità competente di un’altra Parte in conformità con le condizioni del proprio diritto nazionale e gli specifici strumenti internazionali.
 
-il reato è stato commesso congiuntamente da più persone;
+# Capitolo IX: Cooperazione internazionale
 
-f.
+###### Art. 38 Principi generali e misure di cooperazione internazionale
 
-il reato è stato commesso nell’ambito di un’organizzazione criminale;
+<sup>1.</sup>
 
-g.
+Le Parti, in conformità con quanto disposto nella presente Convenzione e in applicazione degli specifici strumenti internazionali e regionali applicabili, degli accordi fondati su legislazioni uniformi o reciproche e del loro diritto nazionale, cooperano nella misura più estesa possibile al fine di:
 
-l’autore del reato è recidivo per fatti della stessa natura.
+- a. prevenire e combattere lo sfruttamento e l’abuso sessuali commessi su minori;
+- b. proteggere e assistere le vittime;
+- c. condurre indagini o procedimenti per reati configurati in conformità con la presente Convenzione.
 
-Art. 29
+<sup>2.</sup> Le Parti adottano le necessarie misure legislative o di altro genere affinché la vittima di un reato configurato in conformità con la presente Convenzione e perpetrato sul territorio di una Parte diversa da quella in cui essa risiede possa sporgere denuncia alle autorità competenti dello Stato di residenza.
 
-Precedenti condanne
+<sup>3.</sup> Se una Parte che subordina l’estradizione o l’assistenza giudiziaria in materia penale all’esistenza di un trattato riceve la rogatoria o la richiesta di estradizione da una Parte con la quale non ha stipulato un tale trattato, essa può considerare la presente Convenzione come base legale per la mutua assistenza giudiziaria in materia penale o per l’estradizione per i reati configurati in conformità con la presente Convenzione.
 
-Le Parti adottano le necessarie misure legislative o di altro genere affinché, nel
-determinare la pena, si possa tenere conto delle condanne definitive pronunciate da
-un’altra Parte per reati configurati in conformità con la presente Convenzione.
+<sup>4.</sup> Le Parti s’impegnano a integrare nei programmi di assistenza a beneficio di Stati terzi, per quanto opportuno, la prevenzione e la lotta allo sfruttamento e all’abuso sessuali commessi su minori.
 
-Capitolo VII: Indagini, perseguimento penale e diritto procedurale
-Art. 30
+# Capitolo X: Meccanismo di monitoraggio
 
-Principi
+###### Art. 39 Comitato delle Parti
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere affinché le
-indagini e i procedimenti penali si svolgano nell’interesse superiore e nel rispetto dei
-diritti del minore.
-2. Le Parti adottano un approccio protettivo nei confronti delle vittime, assicurando
-che le indagini e i procedimenti penali non aggravino il trauma subíto dal minore e
-che alla risposta penale del sistema giuridico siano affiancate le opportune misure di
-sostegno.
-3. Le Parti provvedono affinché le indagini e i procedimenti penali siano effettuati a
-titolo prioritario e portati avanti senza ingiustificato ritardo.
-4. Le Parti provvedono affinché le misure applicabili secondo il presente capitolo
-non pregiudichino i diritti di difesa e i requisiti di un processo equo e imparziale, in
-conformità con l’articolo 6 della Convenzione europea dei diritti dell’uomo.
+<sup>1.</sup> Il Comitato delle Parti è composto dei rappresentanti delle Parti contraenti della Convenzione.
 
-13
+<sup>2.</sup> Il Comitato delle Parti è convocato dal Segretario generale del Consiglio d’Europa. La prima riunione si tiene entro un anno dall’entrata in vigore della presente Convenzione in seguito alla ratifica da parte del decimo firmatario. In seguito il Comitato si riunisce a richiesta di almeno un terzo delle Parti o del Segretario generale.
 
-0.311.40
+<sup>3.</sup> Il Comitato delle Parti adotta il proprio regolamento interno.
 
-Repressione di taluni reati
+###### Art. 40 Altri rappresentanti
 
-5. Le Parti adottano le necessarie misure legislative o di altro genere, conformi ai
-principi fondamentali del proprio diritto nazionale, per:
-–
+<sup>1.</sup> L’Assemblea parlamentare del Consiglio d’Europa, il Commissario per i diritti dell’uomo, il Comitato europeo per i problemi criminali (CDPC), come pure altri comitati intergovernativi specifici del Consiglio d’Europa, designano ciascuno un rappresentante presso il Comitato delle Parti.
 
-garantire indagini e procedimenti efficaci per i reati configurati in conformità con la presente Convenzione, prevedendo, per quanto opportuno, la possibilità di condurre indagini sotto copertura;
+<sup>2.</sup> Il Comitato dei Ministri può invitare altri organi del Consiglio d’Europa a designare un rappresentante presso il Comitato delle Parti, dopo aver consultato quest’ultimo.
 
-–
+<sup>3.</sup> Al Comitato delle Parti possono essere ammessi, in veste di osservatori, i rappresentanti della società civile, segnatamente delle organizzazioni non governative, conformemente alla procedura prevista dalle norme specifiche del Consiglio d’Europa.
 
-consentire alle unità o ai servizi inquirenti di identificare le vittime dei reati
-configurati in conformità con l’articolo 20, segnatamente analizzando materiale pedopornografico come fotografie e registrazioni audiovisive trasmesse
-o rese disponibili attraverso tecnologie di comunicazione e d’informazione.
+<sup>4.</sup> I rappresentanti designati in virtù dei paragrafi 1–3 partecipano alle riunioni del Comitato delle Parti senza diritto di voto.
 
-Art. 31
+###### Art. 41 Funzioni del Comitato delle Parti
 
-Misure generali di protezione
+<sup>1.</sup> Il Comitato delle Parti è incaricato di vigilare sull’attuazione della presente Convenzione. La procedura di valutazione dell’attuazione si fonda sulle norme procedurali del Comitato delle Parti.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere per tutelare i
-diritti e gli interessi delle vittime, comprese le loro particolari esigenze come testimoni, in tutte le fasi delle indagini e dei procedimenti penali, in particolare:
-a.
+<sup>2.</sup> Il Comitato delle Parti si adopera per agevolare la raccolta, l’analisi e lo scambio d’informazioni, di esperienze e di buone pratiche fra gli Stati, al fine di potenziare la loro capacità di prevenire e combattere lo sfruttamento e l’abuso sessuali commessi su minori.
 
-informandole sui loro diritti e i servizi a loro disposizione e, sempre che vogliano ricevere tali informazioni, sul seguito dato alla loro denuncia, i capi
-d’accusa, l’andamento generale delle indagini o del procedimento e il ruolo
-che vi assumono, così come sulla decisione pronunciata;
+<sup>3.</sup>
 
-b.
+Il Comitato delle Parti, se del caso, è incaricato di:
 
-provvedendo affinché, almeno nei casi in cui sono in pericolo, le vittime e le
-loro famiglie siano, all’occorrenza, informate quando la persona perseguita o
-condannata è rilasciata a titolo temporaneo o definitivo;
+- a. agevolare l’effettiva applicazione e attuazione della presente Convenzione, compresi l’individuazione di eventuali problemi e gli effetti di dichiarazioni o riserve formulate in conformità con la presente Convenzione;
+- b. esprimersi in merito a ogni questione inerente all’applicazione della presente Convenzione e agevolare lo scambio d’informazioni su importanti sviluppi giuridici, politici o tecnici.
 
-c.
+<sup>4.</sup> Nell’esercizio delle funzioni derivanti dal presente articolo, il Comitato delle Parti è assistito dal Segretariato del Consiglio d’Europa.
 
-consentendo loro, alle condizioni previste dalle norme procedurali nazionali,
-di essere sentite, di fornire prove e di scegliere i modi in cui le loro opinioni,
-le loro esigenze e le loro preoccupazioni siano presentate ed esaminate,
-direttamente o attraverso un intermediario;
+<sup>5.</sup> Il CDPC è informato periodicamente delle attività previste ai paragrafi 1–3.
 
-d.
+# Capitolo XI: Rapporto con altri strumenti internazionali
 
-offrendo loro un’assistenza appropriata affinché i loro diritti e i loro interessi
-siano debitamente presentati e considerati;
+###### Art. 42 Rapporto con la Convenzione sui diritti del fanciullo e il suo Protocollo facoltativo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia
 
-e.
+La presente Convenzione lascia impregiudicati i diritti e gli obblighi derivanti dalla Convenzione sui diritti del fanciullo e il suo Protocollo facoltativo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia; essa si prefigge di rafforzare la protezione offerta da tali strumenti e di potenziarne e completarne le disposizioni.
 
-tutelando la loro vita privata, la loro identità e la loro immagine, e adottando
-misure conformi al diritto nazionale per prevenire la diffusione pubblica di
-qualunque informazione possa condurre alla loro identificazione;
+###### Art. 43 Rapporto con altri strumenti internazionali
 
-f.
+<sup>1.</sup> La presente Convenzione lascia impregiudicati i diritti e gli obblighi derivanti da altri strumenti internazionali ai quali le Parti aderiscono o aderiranno e che disciplinano le materie trattate dalla presente Convenzione e garantiscono protezione e assistenza più ampie ai minori vittime di sfruttamento o di abuso sessuali.
 
-mettendo le vittime, come pure le loro famiglie e i testimoni a carico, al riparo da intimidazioni, ritorsioni e rivittimizzazioni;
+<sup>2.</sup> Le Parti possono concludere fra di loro accordi bilaterali o multilaterali sulle materie disciplinate dalla presente Convenzione, al fine di integrarne o rafforzarne le disposizioni o per agevolare l’applicazione dei principi che vi sono sanciti.
 
-g.
+<sup>3.</sup> Le Parti che sono membri dell’Unione europea applicano, nelle loro reciproche relazioni, le norme della Comunità e dell’Unione europea disciplinanti tale particolare materia e applicabili nel caso di specie, senza pregiudizio dell’oggetto e dello scopo della presente Convenzione né della sua applicazione completa nei confronti di altre Parti.
 
-badando che le vittime e gli autori dei reati non si trovino a contatto diretto
-nei tribunali e negli uffici delle forze dell’ordine, eccettuati i casi in cui
-le autorità competenti decidano diversamente nell’interesse superiore del
-minore e i casi in cui lo richieda l’indagine o il procedimento.
+# Capitolo XII: Emendamenti alla Convenzione
 
-2. Le Parti provvedono affinché le vittime abbiano accesso, fin dal primo contatto
-con le autorità competenti, alle informazioni sugli specifici procedimenti giudiziari e
-amministrativi.
-3. Le Parti provvedono affinché le vittime abbiano accesso, a titolo gratuito per
-quanto opportuno, all’assistenza legale dal momento in cui possono essere parte in
-un procedimento penale.
-14
+###### Art. 44 Emendamenti
 
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
+<sup>1.</sup> Ogni emendamento alla presente Convenzione proposto da una Parte va comunicato al Segretario generale del Consiglio d’Europa, che lo inoltra agli Stati membri del Consiglio d’Europa, a ogni altro Stato firmatario, a ogni Parte, alla Comunità europea, a ogni Stato invitato a firmare la presente Convenzione in conformità con l’articolo 45 paragrafo 1, nonché a ogni Stato invitato ad aderire alla presente Convenzione in conformità con l’articolo 46 paragrafo 1.
 
-0.311.40
+<sup>2.</sup> Ogni emendamento proposto da una Parte va comunicato al CDPC, che sottopone al Comitato dei Ministri il proprio parere in merito.
 
-4. Le Parti provvedono affinché l’autorità giudiziaria possa nominare un rappresentante speciale per la vittima che, in virtù del diritto nazionale, sia parte nel procedimento penale, se i detentori dell’autorità parentale non possono rappresentarla in tale
-contesto per un conflitto d’interessi.
-5. Le Parti provvedono, adottando misure legislative o di altro genere conformi al
-proprio diritto nazionale, affinché gruppi, fondazioni, associazioni o organizzazioni
-governative e non governative possano assistere e/o sostenere le vittime che vi
-acconsentano nel corso dei procedimenti penali condotti per i reati configurati in
-conformità con la presente Convenzione.
-6. Le Parti provvedono affinché le informazioni fornite alle vittime in virtù del
-presente articolo siano adatte alla loro età e alla loro maturità e formulate in un
-linguaggio per loro comprensibile.
-Art. 32
+<sup>3.</sup> Il Comitato dei Ministri esamina l’emendamento proposto e il parere del CDPC e può, previa consultazione degli Stati non contraenti della presente Convenzione, approvare l’emendamento.
 
-Avvio del procedimento
+<sup>4.</sup> Il testo di ogni emendamento approvato dal Comitato dei Ministri in conformità con il paragrafo 3 è comunicato alle Parti in vista della sua accettazione.
 
-Le Parti adottano le necessarie misure legislative o di altro genere per assicurare che
-le indagini o i procedimenti per i reati configurati in conformità con la presente
-Convenzione non siano subordinati alla denuncia da parte della vittima e che il
-procedimento sia portato avanti anche nel caso in cui la vittima ritratta le proprie
-dichiarazioni.
-Art. 33
+<sup>5.</sup> Ogni emendamento approvato in conformità con il paragrafo 3 entra in vigore il primo giorno del mese successivo alla scadenza del periodo di un mese dalla data in cui tutte le Parti ne hanno comunicato l’accettazione al Segretario generale.
 
-Termini di prescrizione
+# Capitolo XIII: Clausole finali
 
-Le Parti adottano le necessarie misure legislative o di altro genere per assicurare che
-i termini di prescrizione dell’azione penale per i reati configurati in conformità con
-gli articoli 18, 19 paragrafo 1 lettere a e b nonché 21 paragrafo 1 lettere a e b siano
-sufficienti a consentire l’avvio del procedimento dopo che la vittima abbia raggiunto
-la maggiore età, e che siano proporzionati alla gravità del reato in questione.
-Art. 34
+###### Art. 45 Firma ed entrata in vigore
 
-Indagini
+<sup>1.</sup> La presente Convenzione è aperta alla firma degli Stati membri del Consiglio d’Europa, degli Stati non membri che hanno partecipato alla sua elaborazione e della Comunità europea.
 
-1. Le Parti adottano i necessari provvedimenti affinché le persone, le unità o i
-servizi incaricati delle indagini siano specializzati nella lotta allo sfruttamento e
-all’abuso sessuali commessi su minori, o che delle persone siano formate a tale
-scopo. Tali servizi o unità devono disporre di adeguate risorse finanziarie.
-2. Le Parti adottano le necessarie misure legislative o di altro genere affinché
-l’incertezza sull’età reale della vittima non pregiudichi l’avvio di un’inchiesta penale.
-Art. 35
+<sup>2.</sup> La presente Convenzione è soggetta a ratifica, accettazione o approvazione. Gli strumenti di ratifica, accettazione o approvazione sono depositati presso il Segretario generale del Consiglio d’Europa.
 
-Interrogatorio del minore
+<sup>3.</sup> La presente Convenzione entra in vigore il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dalla data in cui cinque firmatari, dei quali almeno tre Stati membri del Consiglio d’Europa, abbiano espresso il loro consenso a essere vincolati dalla Convenzione in conformità con quanto disposto nel paragrafo precedente.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere affinché:
-a.
+<sup>4.</sup> Se uno Stato contemplato nel paragrafo 1 o la Comunità europea esprimono successivamente il proprio consenso a essere vincolati dalla Convenzione, quest’ultima entrerà in vigore il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dalla data in cui è stato depositato lo strumento di ratifica, accettazione o approvazione.
 
-gli interrogatori del minore abbiano luogo senza alcun ritardo ingiustificato
-dopo che i fatti sono stati segnalati alle autorità competenti;
+###### Art. 46 Adesione alla Convenzione
 
-15
+<sup>1.</sup> Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del Consiglio d’Europa può, previa consultazione delle Parti e ottenuto il loro consenso unanime, invitare qualsiasi Stato non membro del Consiglio d’Europa, che non abbia partecipato all’elaborazione della Convenzione, ad aderire alla presente Convenzione in virtù di una decisione maggioritaria secondo l’articolo 20 lettera d dello Statuto del Consiglio d’Europa[^7] e del voto unanime dei rappresentanti degli Stati contraenti aventi diritto di sedere nel Comitato dei Ministri.
 
-0.311.40
+<sup>2.</sup> Per tutti gli Stati contraenti, la Convenzione entra in vigore il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dalla data in cui lo strumento di adesione è stato depositato presso il Segretario generale del Consiglio d’Europa.
 
-Repressione di taluni reati
+###### Art. 47 Applicazione territoriale
 
-b.
+<sup>1.</sup> Ogni Stato contraente o la Comunità europea può, al momento della firma o al momento di depositare lo strumento di ratifica, accettazione, approvazione o adesione, specificare il territorio al quale si applica la presente Convenzione.
 
-gli interrogatori del minore abbiano luogo, all’occorrenza, in locali concepiti
-o adattati allo scopo;
+<sup>2.</sup> Ogni Parte può, mediante dichiarazione presentata al Segretario generale del Consiglio d’Europa, estendere in qualsiasi momento successivo l’applicazione della presente Convenzione a ogni altro territorio, specificato in tale dichiarazione, delle cui relazioni internazionali è responsabile e a nome del quale è autorizzata ad assumere impegni. Per tale territorio la Convenzione entra in vigore il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dalla data di ricezione della dichiarazione da parte del Segretario generale.
 
-c.
+<sup>3.</sup> Ogni dichiarazione presentata in virtù dei due paragrafi precedenti può, per qualsiasi territorio specificato in tale dichiarazione, essere ritirata mediante notifica al Segretario generale del Consiglio d’Europa. Tale ritiro ha effetto il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dalla data di ricezione della notifica da parte del Segretario generale.
 
-gli interrogatori del minore siano condotti da professionisti addestrati allo
-scopo;
+###### Art. 48 Riserve
 
-d.
+Non è ammessa alcuna riserva alle disposizioni della presente Convenzione, eccetto quelle espressamente previste. Ogni riserva può essere ritirata in qualsiasi momento.
 
-per quanto possibile e opportuno, il minore sia sempre interrogato dalle stesse persone;
+###### Art. 49 Denuncia
 
-e.
+<sup>1.</sup> Ogni Parte può, in qualsiasi momento, denunciare la presente Convenzione mediante notifica al Segretario generale del Consiglio d’Europa.
 
-il numero degli interrogatori sia limitato al minimo strettamente necessario
-ai fini del procedimento penale;
+<sup>2.</sup> Tale denuncia ha effetto il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dalla data di ricezione della notifica da parte del Segretario generale.
 
-f.
+###### Art. 50 Notifica
 
-il minore possa essere accompagnato dal suo rappresentante legale o, per
-quanto opportuno, da un maggiorenne di sua scelta, a meno che nei confronti
-di tale accompagnatore non sia stata pronunciata una decisione motivata statuente il contrario.
+Il Segretario generale del Consiglio d’Europa notifica agli Stati membri del Consiglio d’Europa, a tutti gli Stati firmatari, a tutte le Parti, alla Comunità europea, a tutti gli Stati invitati a firmare la presente Convenzione in conformità con le disposizioni dell’articolo 45, nonché a tutti gli Stati invitati ad aderire alla Convenzione in conformità con le disposizioni dell’articolo 46:
 
-2. Le Parti adottano le necessarie misure legislative o di altro genere per assicurare
-che gli interrogatori della vittima o, per quanto opportuno, di un minore testimone
-dei fatti possano essere videoregistrati e che tali registrazioni siano ammissibili
-come prova nel procedimento penale, conformemente al proprio diritto nazionale.
-3. Alla vittima la cui età sia incerta si applicano, se vi è motivo di ritenerla minorenne, le misure previste ai paragrafi 1 e 2 nell’attesa di verificarne e determinarne
-l’età.
-Art. 36
+- a. ogni firma;
+- b. il deposito di ogni strumento di ratifica, accettazione, approvazione o adesione;
+- c. ogni data di entrata in vigore della presente Convenzione in conformità con gli articoli 45 e 46;
+- d. ogni emendamento adottato in conformità con l’articolo 44, nonché la data di entrata in vigore di tale emendamento;
+- e. ogni riserva in virtù dell’articolo 48;
+- f. ogni denuncia in virtù delle disposizioni dell’articolo 49;
+- g. ogni altro atto, notifica o comunicazione attinente alla presente Convenzione.
 
-Procedimenti giudiziari
+*In fede di che*, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 
-1. Le Parti adottano le necessarie misure legislative o di altro genere, con il dovuto
-rispetto per le norme che disciplinano l’autonomia delle professioni legali, affinché
-tutte le persone coinvolte nei procedimenti giudiziari, segnatamente giudici, procuratori e avvocati, possano accedere a una formazione sui diritti dei minori e sul tema
-dello sfruttamento e dell’abuso sessuali.
-2. Le Parti adottano le necessarie misure legislative o di altro genere per assicurare,
-in accordo con il proprio diritto nazionale, che:
-a.
+Fatto a Lanzarote, il 25 ottobre 2007, nelle lingue francese e inglese, entrambi i testi facenti ugualmente fede, in un solo esemplare depositato presso gli archivi del Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa ne invia copia conforme a ciascuno degli Stati membri del Consiglio d’Europa, agli Stati non membri che hanno partecipato all’elaborazione della presente Convenzione, alla Comunità europea e a ogni altro Stato invitato ad aderire alla presente Convenzione.
 
-il giudice possa ordinare l’udienza a porte chiuse;
-
-b.
-
-la vittima possa essere sentita in aula senza esservi presente, segnatamente
-attraverso appropriate tecnologie di comunicazione.
-
-Capitolo VIII: Registrazione e conservazione di dati
-Art. 37
-
-Registrazione e conservazione dei dati nazionali sui condannati per
-reati sessuali
-
-1. Ai fini della prevenzione e della repressione dei reati configurati in conformità
-con la presente Convenzione, le Parti adottano le necessarie misure legislative o di
-altro genere per registrare e conservare, nel rispetto delle disposizioni nazionali sulla
-protezione dei dati personali e di altre norme e garanzie appropriate, i dati riguardan-
-
-16
-
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
-
-0.311.40
-
-ti l’identità e il profilo genetico (DNA) delle persone condannate per i reati configurati in conformità con la presente Convenzione.
-2. Le Parti comunicano al Segretario generale del Consiglio d’Europa, al momento
-della firma o al momento di depositare lo strumento di ratifica, accettazione, approvazione o adesione, nome e indirizzo della sola autorità nazionale competente ai fini
-del paragrafo 1.
-3. Le Parti adottano le necessarie misure legislative o di altro genere affinché i dati
-di cui al paragrafo 1 possano essere trasmessi all’autorità competente di un’altra
-Parte in conformità con le condizioni del proprio diritto nazionale e gli specifici
-strumenti internazionali.
-
-Capitolo IX: Cooperazione internazionale
-Art. 38
-
-Principi generali e misure di cooperazione internazionale
-
-1. Le Parti, in conformità con quanto disposto nella presente Convenzione e in
-applicazione degli specifici strumenti internazionali e regionali applicabili, degli
-accordi fondati su legislazioni uniformi o reciproche e del loro diritto nazionale,
-cooperano nella misura più estesa possibile al fine di:
-a.
-
-prevenire e combattere lo sfruttamento e l’abuso sessuali commessi su minori;
-
-b.
-
-proteggere e assistere le vittime;
-
-c.
-
-condurre indagini o procedimenti per reati configurati in conformità con la
-presente Convenzione.
-
-2. Le Parti adottano le necessarie misure legislative o di altro genere affinché la
-vittima di un reato configurato in conformità con la presente Convenzione e perpetrato sul territorio di una Parte diversa da quella in cui essa risiede possa sporgere
-denuncia alle autorità competenti dello Stato di residenza.
-3. Se una Parte che subordina l’estradizione o l’assistenza giudiziaria in materia
-penale all’esistenza di un trattato riceve la rogatoria o la richiesta di estradizione da
-una Parte con la quale non ha stipulato un tale trattato, essa può considerare la
-presente Convenzione come base legale per la mutua assistenza giudiziaria in materia penale o per l’estradizione per i reati configurati in conformità con la presente
-Convenzione.
-4. Le Parti s’impegnano a integrare nei programmi di assistenza a beneficio di Stati
-terzi, per quanto opportuno, la prevenzione e la lotta allo sfruttamento e all’abuso
-sessuali commessi su minori.
-
-17
-
-0.311.40
-
-Repressione di taluni reati
-
-Capitolo X: Meccanismo di monitoraggio
-Art. 39
-
-Comitato delle Parti
-
-1. Il Comitato delle Parti è composto dei rappresentanti delle Parti contraenti della
-Convenzione.
-2. Il Comitato delle Parti è convocato dal Segretario generale del Consiglio
-d’Europa. La prima riunione si tiene entro un anno dall’entrata in vigore della presente Convenzione in seguito alla ratifica da parte del decimo firmatario. In seguito
-il Comitato si riunisce a richiesta di almeno un terzo delle Parti o del Segretario
-generale.
-3. Il Comitato delle Parti adotta il proprio regolamento interno.
-Art. 40
-
-Altri rappresentanti
-
-1. L’Assemblea parlamentare del Consiglio d’Europa, il Commissario per i diritti
-dell’uomo, il Comitato europeo per i problemi criminali (CDPC), come pure altri
-comitati intergovernativi specifici del Consiglio d’Europa, designano ciascuno un
-rappresentante presso il Comitato delle Parti.
-2. Il Comitato dei Ministri può invitare altri organi del Consiglio d’Europa a designare un rappresentante presso il Comitato delle Parti, dopo aver consultato
-quest’ultimo.
-3. Al Comitato delle Parti possono essere ammessi, in veste di osservatori, i rappresentanti della società civile, segnatamente delle organizzazioni non governative,
-conformemente alla procedura prevista dalle norme specifiche del Consiglio
-d’Europa.
-4. I rappresentanti designati in virtù dei paragrafi 1–3 partecipano alle riunioni del
-Comitato delle Parti senza diritto di voto.
-Art. 41
-
-Funzioni del Comitato delle Parti
-
-1. Il Comitato delle Parti è incaricato di vigilare sull’attuazione della presente
-Convenzione. La procedura di valutazione dell’attuazione si fonda sulle norme
-procedurali del Comitato delle Parti.
-2. Il Comitato delle Parti si adopera per agevolare la raccolta, l’analisi e lo scambio
-d’informazioni, di esperienze e di buone pratiche fra gli Stati, al fine di potenziare la
-loro capacità di prevenire e combattere lo sfruttamento e l’abuso sessuali commessi
-su minori.
-3. Il Comitato delle Parti, se del caso, è incaricato di:
-a.
-
-18
-
-agevolare l’effettiva applicazione e attuazione della presente Convenzione,
-compresi l’individuazione di eventuali problemi e gli effetti di dichiarazioni
-o riserve formulate in conformità con la presente Convenzione;
-
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
-
-b.
-
-0.311.40
-
-esprimersi in merito a ogni questione inerente all’applicazione della presente
-Convenzione e agevolare lo scambio d’informazioni su importanti sviluppi
-giuridici, politici o tecnici.
-
-4. Nell’esercizio delle funzioni derivanti dal presente articolo, il Comitato delle
-Parti è assistito dal Segretariato del Consiglio d’Europa.
-5. Il CDPC è informato periodicamente delle attività previste ai paragrafi 1–3.
-
-Capitolo XI: Rapporto con altri strumenti internazionali
-Art. 42
-
-Rapporto con la Convenzione sui diritti del fanciullo e il suo
-Protocollo facoltativo concernente la vendita di fanciulli, la
-prostituzione infantile e la pedopornografia
-
-La presente Convenzione lascia impregiudicati i diritti e gli obblighi derivanti dalla
-Convenzione sui diritti del fanciullo e il suo Protocollo facoltativo concernente la
-vendita di fanciulli, la prostituzione infantile e la pedopornografia; essa si prefigge
-di rafforzare la protezione offerta da tali strumenti e di potenziarne e completarne le
-disposizioni.
-Art. 43
-
-Rapporto con altri strumenti internazionali
-
-1. La presente Convenzione lascia impregiudicati i diritti e gli obblighi derivanti da
-altri strumenti internazionali ai quali le Parti aderiscono o aderiranno e che disciplinano le materie trattate dalla presente Convenzione e garantiscono protezione e
-assistenza più ampie ai minori vittime di sfruttamento o di abuso sessuali.
-2. Le Parti possono concludere fra di loro accordi bilaterali o multilaterali sulle
-materie disciplinate dalla presente Convenzione, al fine di integrarne o rafforzarne le
-disposizioni o per agevolare l’applicazione dei principi che vi sono sanciti.
-3. Le Parti che sono membri dell’Unione europea applicano, nelle loro reciproche
-relazioni, le norme della Comunità e dell’Unione europea disciplinanti tale particolare materia e applicabili nel caso di specie, senza pregiudizio dell’oggetto e dello
-scopo della presente Convenzione né della sua applicazione completa nei confronti
-di altre Parti.
-
-Capitolo XII: Emendamenti alla Convenzione
-Art. 44
-
-Emendamenti
-
-1. Ogni emendamento alla presente Convenzione proposto da una Parte va comunicato al Segretario generale del Consiglio d’Europa, che lo inoltra agli Stati membri
-del Consiglio d’Europa, a ogni altro Stato firmatario, a ogni Parte, alla Comunità
-europea, a ogni Stato invitato a firmare la presente Convenzione in conformità con
-
-19
-
-0.311.40
-
-Repressione di taluni reati
-
-l’articolo 45 paragrafo 1, nonché a ogni Stato invitato ad aderire alla presente Convenzione in conformità con l’articolo 46 paragrafo 1.
-2. Ogni emendamento proposto da una Parte va comunicato al CDPC, che sottopone
-al Comitato dei Ministri il proprio parere in merito.
-3. Il Comitato dei Ministri esamina l’emendamento proposto e il parere del CDPC e
-può, previa consultazione degli Stati non contraenti della presente Convenzione,
-approvare l’emendamento.
-4. Il testo di ogni emendamento approvato dal Comitato dei Ministri in conformità
-con il paragrafo 3 è comunicato alle Parti in vista della sua accettazione.
-5. Ogni emendamento approvato in conformità con il paragrafo 3 entra in vigore il
-primo giorno del mese successivo alla scadenza del periodo di un mese dalla data in
-cui tutte le Parti ne hanno comunicato l’accettazione al Segretario generale.
-
-Capitolo XIII: Clausole finali
-Art. 45
-
-Firma ed entrata in vigore
-
-1. La presente Convenzione è aperta alla firma degli Stati membri del Consiglio
-d’Europa, degli Stati non membri che hanno partecipato alla sua elaborazione e della
-Comunità europea.
-2. La presente Convenzione è soggetta a ratifica, accettazione o approvazione. Gli
-strumenti di ratifica, accettazione o approvazione sono depositati presso il Segretario
-generale del Consiglio d’Europa.
-3. La presente Convenzione entra in vigore il primo giorno del mese successivo alla
-scadenza di un periodo di tre mesi dalla data in cui cinque firmatari, dei quali almeno tre Stati membri del Consiglio d’Europa, abbiano espresso il loro consenso a
-essere vincolati dalla Convenzione in conformità con quanto disposto nel paragrafo
-precedente.
-4. Se uno Stato contemplato nel paragrafo 1 o la Comunità europea esprimono
-successivamente il proprio consenso a essere vincolati dalla Convenzione,
-quest’ultima entrerà in vigore il primo giorno del mese successivo alla scadenza di
-un periodo di tre mesi dalla data in cui è stato depositato lo strumento di ratifica,
-accettazione o approvazione.
-Art. 46
-
-Adesione alla Convenzione
-
-1. Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del
-Consiglio d’Europa può, previa consultazione delle Parti e ottenuto il loro consenso
-unanime, invitare qualsiasi Stato non membro del Consiglio d’Europa, che non abbia
-partecipato all’elaborazione della Convenzione, ad aderire alla presente Convenzione in virtù di una decisione maggioritaria secondo l’articolo 20 lettera d dello Statuto
-
-20
-
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
-
-0.311.40
-
-del Consiglio d’Europa7 e del voto unanime dei rappresentanti degli Stati contraenti
-aventi diritto di sedere nel Comitato dei Ministri.
-2. Per tutti gli Stati contraenti, la Convenzione entra in vigore il primo giorno del
-mese successivo alla scadenza di un periodo di tre mesi dalla data in cui lo strumento di adesione è stato depositato presso il Segretario generale del Consiglio
-d’Europa.
-Art. 47
-
-Applicazione territoriale
-
-1. Ogni Stato contraente o la Comunità europea può, al momento della firma o al
-momento di depositare lo strumento di ratifica, accettazione, approvazione o adesione, specificare il territorio al quale si applica la presente Convenzione.
-2. Ogni Parte può, mediante dichiarazione presentata al Segretario generale del
-Consiglio d’Europa, estendere in qualsiasi momento successivo l’applicazione della
-presente Convenzione a ogni altro territorio, specificato in tale dichiarazione, delle
-cui relazioni internazionali è responsabile e a nome del quale è autorizzata ad assumere impegni. Per tale territorio la Convenzione entra in vigore il primo giorno del
-mese successivo alla scadenza di un periodo di tre mesi dalla data di ricezione della
-dichiarazione da parte del Segretario generale.
-3. Ogni dichiarazione presentata in virtù dei due paragrafi precedenti può, per
-qualsiasi territorio specificato in tale dichiarazione, essere ritirata mediante notifica
-al Segretario generale del Consiglio d’Europa. Tale ritiro ha effetto il primo giorno
-del mese successivo alla scadenza di un periodo di tre mesi dalla data di ricezione
-della notifica da parte del Segretario generale.
-Art. 48
-
-Riserve
-
-Non è ammessa alcuna riserva alle disposizioni della presente Convenzione, eccetto
-quelle espressamente previste. Ogni riserva può essere ritirata in qualsiasi momento.
-Art. 49
-
-Denuncia
-
-1. Ogni Parte può, in qualsiasi momento, denunciare la presente Convenzione
-mediante notifica al Segretario generale del Consiglio d’Europa.
-2. Tale denuncia ha effetto il primo giorno del mese successivo alla scadenza di un
-periodo di tre mesi dalla data di ricezione della notifica da parte del Segretario
-generale.
-Art. 50
-
-Notifica
-
-Il Segretario generale del Consiglio d’Europa notifica agli Stati membri del Consiglio d’Europa, a tutti gli Stati firmatari, a tutte le Parti, alla Comunità europea, a tutti
-gli Stati invitati a firmare la presente Convenzione in conformità con le disposizioni
-
-7
-
-RS 0.192.030
-
-21
-
-0.311.40
-
-Repressione di taluni reati
-
-dell’articolo 45, nonché a tutti gli Stati invitati ad aderire alla Convenzione in conformità con le disposizioni dell’articolo 46:
-a.
-
-ogni firma;
-
-b.
-
-il deposito di ogni strumento di ratifica, accettazione, approvazione o adesione;
-
-c.
-
-ogni data di entrata in vigore della presente Convenzione in conformità con
-gli articoli 45 e 46;
-
-d.
-
-ogni emendamento adottato in conformità con l’articolo 44, nonché la data
-di entrata in vigore di tale emendamento;
-
-e.
-
-ogni riserva in virtù dell’articolo 48;
-
-f.
-
-ogni denuncia in virtù delle disposizioni dell’articolo 49;
-
-g.
-
-ogni altro atto, notifica o comunicazione attinente alla presente Convenzione.
-
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
-Fatto a Lanzarote, il 25 ottobre 2007, nelle lingue francese e inglese, entrambi i testi
-facenti ugualmente fede, in un solo esemplare depositato presso gli archivi del
-Consiglio d’Europa. Il Segretario generale del Consiglio d’Europa ne invia copia
-conforme a ciascuno degli Stati membri del Consiglio d’Europa, agli Stati non
-membri che hanno partecipato all’elaborazione della presente Convenzione, alla
-Comunità europea e a ogni altro Stato invitato ad aderire alla presente Convenzione.
 (Seguono le firme)
 
-22
+Campo d’applicazione il 26 ottobre 2020
 
-0.311.40
-
-Protezione dei minori contro lo sfruttamento e l’abuso sessuali.
-Conv. del Consiglio d’Europa
-
-Campo d’applicazione l’11 giugno 20198
-Stati partecipanti
-
-Ratifica
-
-Albania
-Andorra*
-Austria*
-Belgio*
-Bosnia ed Erzegovina*
-Bulgaria*
-Ceca, Repubblica*
-Cipro
-Croazia
-Danimarca*
-Estonia*
-Finlandia
-Francia*
-Georgia*
-Germania*
-Grecia
-Islanda
-Italia
-Lettonia*
-Liechtenstein*
-Lituania
-Lussemburgo
-Macedonia del Nord
-Malta
-Moldova
-Monaco*
-Montenegro*
-Norvegia*
-Paesi Bassi*
-Polonia*
-Portogallo
-Regno Unito*
-Romania
-Russia*
-San Marino
-Serbia
-Slovacchia*
-Slovenia*
-Spagna*
-
-14 aprile
-30 aprile
-25 febbraio
-8 marzo
-14 novembre
-15 dicembre
-2 maggio
-12 febbraio
-21 settembre
-18 novembre
-22 novembre
-9 giugno
-27 settembre
-23 settembre
-18 novembre
-10 marzo
-20 settembre
-3 gennaio
-18 agosto
-11 settembre
-9 aprile
-9 settembre
-11 giugno
-6 settembre
-12 marzo
-7 ottobre
-29 novembre
-13 giugno
-1° marzo
-20 febbraio
-23 agosto
-20 giugno
-17 maggio
-9 agosto
-22 marzo
-29 luglio
-1° marzo
-26 settembre
-5 agosto
-
-8
-
-Entrata in vigore
-
-2009
-2014
-2011
-2013
-2012
-2011
-2016
-2015
-2011
-2009
-2016
-2011
-2010
-2014
-2015
-2009
-2012
-2013
-2014
-2015
-2013
-2011
-2012
-2010
-2012
-2014
-2010
-2018
-2010
-2015
-2012
-2018
-2011
-2013
-2010
-2010
-2016
-2013
-2010
-
-1° luglio
-2010
-1° agosto
-2014
-1° giugno
-2011
-1° luglio
-2013
-1° marzo
-2013
-1° aprile
-2012
-1° settembre 2016
-1° giugno
-2015
-1° gennaio 2012
-1° luglio
-2010
-1° marzo
-2017
-1° ottobre
-2011
-1° gennaio 2011
-1° gennaio 2015
-1° marzo
-2016
-1° luglio
-2010
-1° gennaio 2013
-1° maggio
-2013
-1° dicembre 2014
-1° gennaio 2016
-1° agosto
-2013
-1° gennaio 2012
-1° ottobre
-2012
-1° gennaio 2011
-1° luglio
-2012
-1° febbraio 2015
-1° marzo
-2011
-1° ottobre
-2018
-1° luglio
-2010
-1° giugno
-2015
-1° dicembre 2012
-1° ottobre
-2018
-1° settembre 2011
-1° dicembre 2013
-1° luglio
-2010
-1° novembre 2010
-1° luglio
-2016
-1° gennaio 2014
-1° dicembre 2010
-
-RU 2014 1165, 2015 3123, 2016 2893 e 2019 1957.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
-23
-
-0.311.40
-
-Repressione di taluni reati
-
-Stati partecipanti
-
-Ratifica
-
-Svezia*
-Svizzera*
-Turchia
-Ucraina*
-Ungheria
-
-28 giugno
-18 marzo
-7 dicembre
-27 agosto
-3 agosto
-
-Entrata in vigore
-
-2013
-2014
-2011
-2012
-2015
-
-1° ottobre
-1° luglio
-1° aprile
-1° dicembre
-1° dicembre
-
-2013
-2014
-2012
-2012
-2015
-
-* Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
-www.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Albania | 14 aprile | 2009 | 1° luglio | 2010 |
+| Andorra* | 30 aprile | 2014 | 1° agosto | 2014 |
+| Armenia* | 17 settembre | 2020 | 1<sup>o</sup> gennaio | 2021 |
+| Austria<sup>*</sup> | 25 febbraio | 2011 | 1° giugno | 2011 |
+| Azerbaigian* | 19 dicembre | 2019 | 1<sup>o</sup> aprile | 2020 |
+| Belgio<sup>*</sup> | 8 marzo | 2013 | 1° luglio | 2013 |
+| Bosnia ed Erzegovina<sup>*</sup> | 14 novembre | 2012 | 1° marzo | 2013 |
+| Bulgaria<sup>*</sup> | 15 dicembre | 2011 | 1° aprile | 2012 |
+| Ceca, Repubblica<sup>*</sup> | 2 maggio | 2016 | 1° settembre | 2016 |
+| Cipro | 12 febbraio | 2015 | 1° giugno | 2015 |
+| Croazia | 21 settembre | 2011 | 1° gennaio | 2012 |
+| Danimarca<sup>*</sup> | 18 novembre | 2009 | 1° luglio | 2010 |
+| Estonia* | 22 novembre | 2016 | 1° marzo | 2017 |
+| Finlandia | 9 giugno | 2011 | 1° ottobre | 2011 |
+| Francia<sup>*</sup> | 27 settembre | 2010 | 1° gennaio | 2011 |
+| Georgia* | 23 settembre | 2014 | 1° gennaio | 2015 |
+| Germania<sup>*</sup> | 18 novembre | 2015 | 1° marzo | 2016 |
+| Grecia | 10 marzo | 2009 | 1° luglio | 2010 |
+| Islanda | 20 settembre | 2012 | 1° gennaio | 2013 |
+| Italia | 3 gennaio | 2013 | 1° maggio | 2013 |
+| Lettonia* | 18 agosto | 2014 | 1° dicembre | 2014 |
+| Liechtenstein<sup>*</sup> | 11 settembre | 2015 | 1° gennaio | 2016 |
+| Lituania | 9 aprile | 2013 | 1° agosto | 2013 |
+| Lussemburgo | 9 settembre | 2011 | 1° gennaio | 2012 |
+| Macedonia del Nord | 11 giugno | 2012 | 1° ottobre | 2012 |
+| Malta | 6 settembre | 2010 | 1° gennaio | 2011 |
+| Moldova | 12 marzo | 2012 | 1° luglio | 2012 |
+| Monaco* | 7 ottobre | 2014 | 1° febbraio | 2015 |
+| Montenegro<sup>*</sup> | 29 novembre | 2010 | 1° marzo | 2011 |
+| Norvegia* | 13 giugno | 2018 | 1° ottobre | 2018 |
+| Paesi Bassi<sup>*</sup> | 1° marzo | 2010 | 1° luglio | 2010 |
+| Polonia* | 20 febbraio | 2015 | 1° giugno | 2015 |
+| Portogallo | 23 agosto | 2012 | 1° dicembre | 2012 |
+| Regno Unito* | 20 giugno | 2018 | 1° ottobre | 2018 |
+| Romania | 17 maggio | 2011 | 1° settembre | 2011 |
+| Russia<sup>*</sup> | 9 agosto | 2013 | 1° dicembre | 2013 |
+| San Marino | 22 marzo | 2010 | 1° luglio | 2010 |
+| Serbia | 29 luglio | 2010 | 1° novembre | 2010 |
+| Slovacchia<sup>*</sup> | 1° marzo | 2016 | 1° luglio | 2016 |
+| Slovenia<sup>*</sup> | 26 settembre | 2013 | 1° gennaio | 2014 |
+| Spagna<sup>*</sup> | 5 agosto | 2010 | 1° dicembre | 2010 |
+| Svezia<sup>*</sup> | 28 giugno | 2013 | 1° ottobre | 2013 |
+| Svizzera<sup>*</sup> | 18 marzo | 2014 | 1° luglio | 2014 |
+| Tunisia* | 15 ottobre | 2019 A | 1<sup>o</sup> febbraio | 2020 |
+| Turchia | 7 dicembre | 2011 | 1° aprile | 2012 |
+| Ucraina<sup>*</sup> | 27 agosto | 2012 | 1° dicembre | 2012 |
+| Ungheria | 3 agosto | 2015 | 1° dicembre | 2015 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
-Svizzera
-Riserva relativa all’articolo 20 paragrafo 1 lettere a ed e
-Visto l’articolo 20 paragrafo 3 secondo trattino, la Svizzera si riserva il diritto di non
-applicare l’articolo 20 paragrafo 1 lettere a ed e alla fabbricazione e al possesso di
-materiale pornografico raffigurante minori che abbiano raggiunto la maggiore età
-prevista dall’ordinamento nazionale se tali immagini sono fabbricate e possedute da
-essi stessi, con il loro consenso ed esclusivamente per loro uso privato.
-Riserva relativa all’articolo 24 paragrafo 2
-Visto l’articolo 24 paragrafo 3, la Svizzera si riserva il diritto di non applicare
-l’articolo 24 paragrafo 2 al tentativo di commettere un reato secondo l’articolo 23.
-Riserva relativa all’articolo 25 paragrafo 1 lettera e
-Visto l’articolo 25 paragrafo 3, la Svizzera si riserva il diritto di non applicare
-l’articolo 25 paragrafo 1 lettera e.
-Comunicazione secondo l’articolo 37 paragrafo 2
-L’autorità competente per la registrazione e la conservazione di dati secondo
-l’articolo 37 paragrafo 1 è l’Ufficio federale di polizia (fedpol) del Dipartimento
-federale di giustizia e polizia, Nussbaumstrasse 29, 3003 Berna.
 
-24
+**Svizzera**
+
+Riserva relativa all’articolo 20 paragrafo 1 lettere a ed e
+
+Visto l’articolo 20 paragrafo 3 secondo trattino, la Svizzera si riserva il diritto di non applicare l’articolo 20 paragrafo 1 lettere a ed e alla fabbricazione e al possesso di materiale pornografico raffigurante minori che abbiano raggiunto la maggiore età prevista dall’ordinamento nazionale se tali immagini sono fabbricate e possedute da essi stessi, con il loro consenso ed esclusivamente per loro uso privato.
+
+Riserva relativa all’articolo 24 paragrafo 2
+
+Visto l’articolo 24 paragrafo 3, la Svizzera si riserva il diritto di non applicare l’articolo 24 paragrafo 2 al tentativo di commettere un reato secondo l’articolo 23.
+
+Riserva relativa all’articolo 25 paragrafo 1 lettera e
+
+Visto l’articolo 25 paragrafo 3, la Svizzera si riserva il diritto di non applicare l’articolo 25 paragrafo 1 lettera e.
+
+Comunicazione secondo l’articolo 37 paragrafo 2
+
+L’autorità competente per la registrazione e la conservazione di dati secondo l’articolo 37 paragrafo 1 è l’Ufficio federale di polizia (fedpol) del Dipartimento federale di giustizia e polizia, Nussbaumstrasse 29, 3003 Berna.
+
+[^1]: Art. 1 cpv. 1 DF del 27 set. 2013 (RU 2014 1159).
+[^2]: RS 0.101
+[^3]: RS 0.107
+[^4]: RS 0.107.2
+[^5]: RS 0.311.542
+[^6]: RS 0.822.728.2
+[^7]: RS 0.192.030
