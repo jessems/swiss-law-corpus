@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-21"
-source: "https://www.lexfind.ch/tolv/191532/de"
+version: "2020-10-27"
+source: "https://www.lexfind.ch/tolv/191659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zur eidgenössischen Verordnung über Massnahmen in der
 besonderen Lage zur Bekämpfung der Covid-19-Epidemie
-vom 23. Juni 2020 (Stand 21. Oktober 2020)
+vom 23. Juni 2020 (Stand 27. Oktober 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -163,13 +163,6 @@ a) das Tanzen in Fitnessstudios, Sportvereinen, Tanzschulen und ähnlichen öffe
 b) professionelle Tanzdarbietungen im Rahmen von Veranstaltungen sowie Proben hierfür.
 2
 
-Art. 9*
-
-Vollzug
-
-Für den Vollzug der zusätzlichen Massnahmen des Kantons wird die Zuständigkeitsverteilung nach Art. 1 ff. dieses Erlasses sachgemäss angewendet.
-1
-
 6
 
 Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
@@ -177,18 +170,49 @@ Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
 3
 
 313.2
+Art. 8a*
+
+Besuche in Betagten- und Pflegeheimen
+
+Besuche in Betagten- und Pflegeheimen im Kanton St.Gallen werden wie folgt
+eingeschränkt:
+a) Besuche müssen im Voraus bei der Einrichtung angemeldet werden. Die Leitung der Einrichtung kann Besuchszeiten festlegen.
+b) Besuchenden wird nur Einlass gewährt, wenn Kontaktdaten vorliegen und
+keine offensichtlichen Symptome einer möglichen Covid-19-Erkrankung feststellbar sind.
+c) Jede Bewohnerin und jeder Bewohner kann je Tag höchstens zwei Besuchende empfangen. Auf diese Beschränkung kann in Ausnahmesituationen
+nach Absprache mit der Leitung verzichtet werden.
+1
+
+Die Staatskanzlei wird ermächtigt, Art. 8a und Art. 9 Abs. 2 dieses Erlasses aufzuheben, sofern der Bund im Zusammenhang mit der Bekämpfung des Coronavirus
+Beschränkungen für Besuche in Betagten- und Pflegeheimen erlässt, die weitergehen als die Regelung nach Abs. 1 dieser Bestimmung.
+2
+
+Art. 9*
+
+Vollzug
+
+Für den Vollzug von Art. 7 und 8 dieses Erlasses wird die Zuständigkeitsverteilung nach Art. 1 ff. dieses Erlasses sachgemäss angewendet.*
+1
+
+Art. 8a dieses Erlasses wird vom Amt für Soziales vollzogen; vorbehalten bleibt
+die Zuständigkeit der politischen Gemeinde, soweit diese nach Art. 28 Abs. 2 des
+Sozialhilfegesetzes vom 27. September 20207 für ein Betagten- oder Pflegeheim zuständig ist. Die Zuständigkeit der Strafverfolgungsbehörden nach Art. 2 dieses Erlasses wird sachgemäss angewendet.*
+2
+
 Art. 10*
 
 Strafbestimmungen
 
 Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden nach Art. 83 Abs. 1 Bst. j und Abs. 2 des eidgenössischen Epidemiengesetzes
-vom 28. September 20127 mit Busse bestraft.
+vom 28. September 20128 mit Busse bestraft.
 1
 
 7
+8
 
 4
 
+sGS 381.1.
 SR 818.101.
 
 313.2
@@ -215,7 +239,10 @@ Art. 7, Abs. 1
 Art. 7, Abs. 1, a)
 Art. 7, Abs. 1, b)
 Art. 8
+Art. 8a
 Art. 9
+Art. 9, Abs. 1
+Art. 9, Abs. 2
 Art. 10
 
 Änderungstyp
@@ -239,6 +266,9 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -300,21 +330,30 @@ Vollzugsbeginn
 2020-077
 2020-077
 2020-076
+2020-082
 2020-076
+2020-082
+2020-082
 2020-076
 
 20.10.2020
 20.10.2020
 20.10.2020
 16.10.2020
+25.10.2020
 16.10.2020
+25.10.2020
+25.10.2020
 16.10.2020
 
 21.10.2020
 21.10.2020
 21.10.2020
 17.10.2020
+27.10.2020
 17.10.2020
+27.10.2020
+27.10.2020
 17.10.2020
 
 * Änderungstabelle - Nach Erlassdatum
@@ -328,9 +367,6 @@ Erlassdatum
 16.10.2020
 16.10.2020
 16.10.2020
-16.10.2020
-16.10.2020
-16.10.2020
 
 Vollzugsbeginn
 24.06.2020
@@ -338,9 +374,6 @@ Vollzugsbeginn
 01.10.2020
 01.10.2020
 01.10.2020
-17.10.2020
-17.10.2020
-17.10.2020
 17.10.2020
 17.10.2020
 17.10.2020
@@ -356,9 +389,6 @@ Gliederungstitel 1.
 Art. 2, Abs. 1
 Gliederungstitel 2.
 Art. 6
-Art. 7
-Art. 8
-Art. 9
 
 Änderungstyp
 Grunderlass
@@ -368,9 +398,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
@@ -384,14 +411,14 @@ nGS-Fundstelle
 2020-076
 2020-076
 2020-076
-2020-076
-2020-076
-2020-076
 
 5
 
 313.2
 Erlassdatum
+16.10.2020
+16.10.2020
+16.10.2020
 16.10.2020
 20.10.2020
 20.10.2020
@@ -402,6 +429,9 @@ Erlassdatum
 
 Vollzugsbeginn
 17.10.2020
+17.10.2020
+17.10.2020
+17.10.2020
 21.10.2020
 21.10.2020
 21.10.2020
@@ -410,6 +440,9 @@ Vollzugsbeginn
 21.10.2020
 
 Bestimmung
+Art. 7
+Art. 8
+Art. 9
 Art. 10
 Art. 1, Abs. 3
 Art. 3, Abs. 1
@@ -421,18 +454,30 @@ Art. 7
 20.10.2020
 20.10.2020
 20.10.2020
+25.10.2020
+25.10.2020
+25.10.2020
 
 21.10.2020
 21.10.2020
 21.10.2020
+27.10.2020
+27.10.2020
+27.10.2020
 
 Art. 7, Abs. 1
 Art. 7, Abs. 1, a)
 Art. 7, Abs. 1, b)
+Art. 8a
+Art. 9, Abs. 1
+Art. 9, Abs. 2
 
 6
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -443,8 +488,14 @@ Artikeltitel geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 
 nGS-Fundstelle
+2020-076
+2020-076
+2020-076
 2020-076
 2020-077
 2020-077
@@ -455,3 +506,6 @@ nGS-Fundstelle
 2020-077
 2020-077
 2020-077
+2020-082
+2020-082
+2020-082
