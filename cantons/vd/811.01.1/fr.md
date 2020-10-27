@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "811.01.1"
 title: "RÈGLEMENT sur l'exercice des professions de la santé"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/183805/fr"
+version: "2020-10-28"
+source: "https://www.lexfind.ch/tolv/191883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19904"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2011 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 28.10.2020 (Actuelle)
+Document généré le : 06.11.2020
 
 RÈGLEMENT
 sur l'exercice des professions de la santé
@@ -28,7 +28,6 @@ vu la loi fédérale du 15 décembre 2000 sur la protection contre les substance
 préparations dangereuses (loi sur les produits chimiques, LChim) [D]
 vu la loi du 29 mai 1985 sur la santé publique (LSP) [E]
 vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
-
 arrête
 [A] Actuellement loi fédérale du 23.06.2006 sur les professions médicales
 
@@ -36,6 +35,7 @@ universitaires (RS 811.11)
 [B] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 [C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
 [D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
+
 dangereuses (RS 813.1)
 [E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
@@ -99,11 +99,10 @@ Demande d'autorisation ou annonce
 1 La demande d'autorisation de pratiquer au sens des articles 75 et 76 LSP [E] ou l'annonce au sens de
 
 l'article 75, alinéa 7 LSP est adressée par écrit au service en charge de la santé publique (ci-après : le
-service) [F] . Un formulaire fixe l'ensemble des renseignements professionnels et personnels requis ainsi
+service)[F] . Un formulaire fixe l'ensemble des renseignements professionnels et personnels requis ainsi
 que les documents qui doivent y être joints.
 [E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-[F] Actuellement Service de la santé publique
+[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Art. 4
 
@@ -382,17 +381,17 @@ stockée ne dépasse pas 100 litres, d'une armoire incombustible avec bac de ré
 3 Les locaux doivent être aménagés et les produits étiquetés de façon à prévenir toute confusion et
 
 tout accident, en respectant notamment les exigences de la LPTh [C] , de la législation fédérale sur les
-produits chimiques [G] et celles de la législation en matière de prévention des incendies et des dangers
-résultant des éléments naturels [H] .
+produits chimiques[D] et celles de la législation en matière de prévention des incendies et des dangers
+résultant des éléments naturels[G] .
 4 Ils doivent être suffisamment séparés de ceux affectés à d'autres activités.
 
 [C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
 
-[G] Voir Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
+dangereuses (RS 813.1)
+[G] Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments
 
-dangereuses (RS 813.1) et l'ensemble de la section RS 813
-
-[H] Voir section RSV 963
+naturels (BLV 963.11)
 
 Art. 17
 
@@ -413,9 +412,10 @@ remplaçant doit être titulaire d'un diplôme équivalent à celui du droguiste
 4 Le département fixe les conditions pour la suppléance, d'une durée limitée et sous la responsabilité
 
 du droguiste responsable, par un droguiste titulaire du certificat fédéral de capacité.
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 6
+
+[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 18
 
@@ -449,7 +449,6 @@ et la remise des produits chimiques et techniques.
 délivrées conformément aux articles 51 et ss du présent règlement.
 
 [C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
 [D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
 
 dangereuses (RS 813.1)
@@ -485,15 +484,15 @@ Titre requis
 
 possession d'un titre universitaire en logopédie ou en orthophonie ou d'un autre titre jugé équivalent
 par le département qui consulte le cas échéant les associations professionnelles et le département en
-charge de la formation.
-2 L'autorisation de pratiquer peut être assortie de limitations liées à la maîtrise d'une langue.
-
+charge de la formation[F].
 7
 
+2 L'autorisation de pratiquer peut être assortie de limitations liées à la maîtrise d'une langue.
 3 La procédure d'autorisation est simplifiée pour les logopédistes-orthophonistes qui ont obtenu
 
 l'autorisation d'exercer à la charge de l'assurance invalidité et qui ont déjà satisfait aux exigences
 posées par le département en charge de la formation.
+[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Chapitre IV
 Art. 22
@@ -599,38 +598,49 @@ pharmacien délivrée par l'Office fédéral de la santé publique.
 
 Art. 28
 
-Installation et tenue des pharmacies
+Installation et tenue des pharmacies 1
 
 1 L'installation d'une pharmacie est subordonnée aux conditions suivantes :
 
 Toute pharmacie doit comprendre :
+
+1
+
 a.
 
-une officine destinée à la vente des médicaments avec accès direct sur une voie ouverte au public ;
+une zone destinée à la vente des médicaments avec accès direct sur une voie ouverte au public
+comme une rue ou une galerie marchande ;
 
 b.
 
-un laboratoire pourvu des équipements et du matériel adéquat pour la préparation des
+un laboratoire fermé pourvu des équipements et du matériel adéquat pour la préparation des
 médicaments ;
 
 c.
 
 des locaux de stockage d'une surface suffisante ;
 
+Modifié par le règlement du 28.10.2020 entré en vigueur le 28.10.2020
+
+9
+
 d.
 
 un local aménagé pour recevoir les produits inflammables respectant la législation en matière de
-prévention des incendies et des dangers résultant des éléments naturels. Lorsque la quantité
+prévention des incendies et des dangers résultant des éléments naturels[G]. Lorsque la quantité
 stockée ne dépasse pas 100 litres, ces produits peuvent être placés dans une armoire incombustible
 avec bac de rétention ;
 
 e.
 
-un coffre-fort scellé ou muré pour enfermer les médicaments stupéfiants au sens de la loi fédérale
-sur les stupéfiants et les psychotropes.
+un emplacement permettant de conserver en toute sécurité les médicaments stupéfiants au sens de
+la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes, de manière à ce
+qu'ils ne soient pas accessibles aux personnes non autorisées.
 
-9
+1bis Le local de la pharmacie et les activités qui s'y déroulent doivent être clairement séparés de tout
 
+autre commerce. Sont notamment interdits les échanges de données, l'encaissement commun et les
+accords liés au chiffre d'affaires. Le département fixe les détails par directive.
 2 Les locaux destinés à la préparation, à la conservation et à la vente des médicaments doivent être
 
 aérés, bien éclairés et rigoureusement propres. Ils doivent permettre la conservation des médicaments
@@ -638,13 +648,43 @@ dans les conditions de température prescrites par la pharmacopée. Ils ne doive
 avec des locaux où s'exerce une activité incompatible avec la pharmacie. Si une pharmacie et une
 droguerie sont exploitées dans des locaux adjacents, les surfaces affectées à chacune doivent être
 délimités de manière à éviter toute confusion pour le public et lors de l'exploitation.
-3 Dans la pharmacie, les informations de la pharmacopée doivent être accessibles en tout temps.
+2bis Dans les locaux mentionnés à l'alinéa 2, ne peut être fait d'autre commerce que celui des
+
+médicaments, des dispositifs médicaux, des produits chimiques techniques, des articles de santé et
+d'hygiène, des cosmétiques, de la parapharmacie ainsi que des denrées alimentaires au sens de
+l'ordonnance du 16 décembre 2016 du DFI sur les denrées alimentaires destinées aux personnes ayant
+des besoins nutritionnels particuliers. Le commerce d'autres produits est toutefois autorisé si la
+surface allouée pour les exposer ne dépasse pas 20% de la surface de l'officine consacrée à la vente.
+Une dérogation peut être accordée par le département, sur demande motivée et sur préavis des
+associations professionnelles concernées, en particulier pour répondre aux besoins d'une région
+périphérique isolée.
+2ter Les activités exercées par d'autres professionnels de la santé au sens de la loi sur la santé publique
+
+sont autorisées dans la pharmacie si elles satisfont aux exigences suivantes :
+a.
+
+un local fermé est dédié à cette activité ;
+
+b.
+
+ce local est accessible depuis la zone de vente, sans devoir traverser un autre local ou une autre
+zone dédiée à une activité propre à la pharmacie.
+
+3 Dans la pharmacie, les informations de la Pharmacopée Helvétique en vigueur doivent être
+
+accessibles en tout temps. Les pharmaciens titulaires d'une autorisation de fabrication doivent en
+outre disposer des monographies de la Pharmacopée Européenne en vigueur nécessaires à leur
+activité.
 4 Le nom du pharmacien doit être inscrit visiblement sur l'officine, les étiquettes et les factures.
 5 L'adjonction du mot "droguerie" n'est admise que s'il existe une droguerie dans des locaux adjacents,
 
 dirigée par un droguiste responsable. Toutefois, les pharmaciens peuvent indiquer qu'ils vendent des
 articles de droguerie. Le mot "articles" doit être inscrit en toutes lettres et avec les mêmes caractères
 que le mot "droguerie".
+[G] Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments
+
+naturels (BLV 963.11)
+10
 
 Art. 29
 
@@ -676,7 +716,6 @@ et la remise des produits chimiques et techniques.
 conformément aux articles 51 et ss du présent règlement.
 
 [C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
 [D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
 
 dangereuses (RS 813.1)
@@ -699,8 +738,6 @@ date d'exécution.
 par le pharmacien. Celles prescrivant des stupéfiants le sont pendant dix ans conformément à la
 législation fédérale.
 
-10
-
 4 Le pharmacien doit retenir une ordonnance originale présentant un caractère douteux et la faire
 
 parvenir au pharmacien cantonal. Il en délivre au client sur demande une copie timbrée, datée et
@@ -720,6 +757,8 @@ Validation des ordonnances médicales
 -
 
 l'identification du patient ;
+
+11
 
 -
 
@@ -775,8 +814,6 @@ Vente en libre service de médicaments
 
 (catégorie de remise A à C) ne sont pas admis à la vente en libre service.
 
-11
-
 2 Les médicaments dont la vente est autorisée en pharmacie et droguerie (catégorie de remise D)
 
 peuvent être vendus en libre service si le conseil par la personne compétente est assuré et s'ils ne font
@@ -799,9 +836,11 @@ médicaments des catégories de remise A, B, C et D.
 
 considérés comme de la vente par correspondance.
 
+12
+
 3 La demande d'autorisation de vente par correspondance de médicaments, conformément à la LPTh [C]
 
-et à l'ordonnance sur les médicaments (OMéd) [I] doit être déposée, accompagnée des pièces
+et à l'ordonnance sur les médicaments (OMéd) [H] doit être déposée, accompagnée des pièces
 justificatives, auprès du département qui s'assure que les conditions d'octroi sont remplies.
 
 4 L'autorisation est délivrée par le département après inspection. Elle est limitée à la durée de validité
@@ -809,8 +848,7 @@ justificatives, auprès du département qui s'assure que les conditions d'octroi
 de l'autorisation d'exploiter de la pharmacie qui présente la requête. Elle peut être renouvelée, après
 inspection, sur demande formulée six mois avant l'échéance.
 [C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
-[I] Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
+[H] Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
 
 Art. 37
 
@@ -850,8 +888,6 @@ d.
 assurer le suivi thérapeutique chez ces patients dans les limites des compétences des pharmaciens
 telles que fixées par la loi.
 
-12
-
 2 Le pharmacien responsable doit être autorisé à pratiquer et posséder l'expérience appropriée en
 
 pharmacie hospitalière.
@@ -879,6 +915,8 @@ un ou plusieurs locaux de stockage pour le matériel, les matières premières e
 c.
 
 un ou plusieurs locaux administratifs.
+
+13
 
 Art. 40
 
@@ -920,9 +958,6 @@ Physiothérapeute
 Soins aux malades
 
 1 Le physiothérapeute est seul admis à pratiquer la physiothérapie auprès des malades.
-
-13
-
 2 Dans ce cadre, il n'intervient que sur prescription médicale. Par ses propres évaluations, il détermine
 
 lui-même les moyens qu'il juge adéquats pour atteindre les objectifs du traitement en l'absence
@@ -948,6 +983,8 @@ Dénomination
 
 thérapeutiques particulières. Il peut en déterminer la liste sur proposition des associations
 professionnelles.
+
+14
 
 2 Ces compétences s'inscrivent notamment dans les domaines de l'appareil locomoteur, respiratoire et
 
@@ -990,8 +1027,6 @@ l'article 122b, alinéa 2 LSP [E] .
 
 [E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
-14
-
 Art. 47
 
 Assistants
@@ -1020,6 +1055,9 @@ Avis obligatoires
 
 où elle a eu lieu, toute naissance, à terme ou prématurée, d'un enfant vivant, lorsque cette déclaration
 n'a pas été faite par les personnes qui y sont légalement tenues.
+
+15
+
 2 Lorsqu'elle se trouve en présence d'un enfant mort-né, à terme ou prématurément après le
 
 sixième mois de la grossesse, la sage-femme doit appeler un médecin pour constater le décès.
@@ -1049,12 +1087,10 @@ Utilisation de médicaments par des professionnels de la santé
 
 1 Les personnes désignées à l'article 27a de l'ordonnance du 17 octobre 2001 sur les médicaments
 
-(OMéd) [I] , soit les chiropraticiens, les ambulanciers, les hygiénistes dentaires et les sages-femmes qui
+(OMéd) [H] , soit les chiropraticiens, les ambulanciers, les hygiénistes dentaires et les sages-femmes qui
 entendent utiliser des médicaments dans l'exercice de leurs fonctions doivent se limiter aux listes de
 médicaments ou de catégories de médicaments édictées par le département.
-[I] Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
-
-15
+[H] Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
 
 Titre IV
 
@@ -1090,6 +1126,8 @@ Instruction
 
 1 Le pharmacien cantonal peut exiger du requérant tout document utile à la délivrance de l'autorisation.
 
+16
+
 Art. 54
 
 Délivrance de l'autorisation de fabrication
@@ -1122,8 +1160,6 @@ peut obtenir une autorisation de mettre sur le marché des médicaments.
 ou la pharmacopée peuvent être mises sur le marché.
 
 3 Les formulations doivent être conformes à l'état actuel des sciences pharmaceutiques et médicales.
-
-16
 
 Art. 56
 
@@ -1171,6 +1207,8 @@ Délivrance de l'autorisation de mise sur le marché
 
 département, sur préavis du pharmacien cantonal.
 
+17
+
 2 L'autorisation est accordée pour cinq ans. Elle peut être renouvelée sur demande, présentée au moins
 
 six mois avant l'échéance.
@@ -1200,8 +1238,6 @@ autorisations sont remplies.
 documents. Les inspecteurs peuvent emporter des documents, copies de documents, photos et
 échantillons.
 
-17
-
 Art. 60
 
 Centres de remise de moyens et appareils thérapeutiques et diagnostics
@@ -1209,7 +1245,7 @@ Centres de remise de moyens et appareils thérapeutiques et diagnostics
 1 L'autorisation d'exploiter une pharmacie ou une droguerie comprend l'autorisation de faire le
 
 commerce de moyens et appareils thérapeutiques figurant sur la liste de l'OPAS, au sens de
-l'article 55 OAMAL [J] .
+l'article 55 OAMAL [I] .
 
 2 Au surplus, celui qui souhaite faire un tel commerce doit en demander l'autorisation au pharmacien
 
@@ -1235,7 +1271,9 @@ la liste des moyens et appareils concernés.
 
 4 Les articles 57 et 58, à l'exception de l'alinéa 4, s'appliquent par analogie.
 
-[J] Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
+[I] Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
+
+18
 
 Titre V
 
@@ -1251,9 +1289,9 @@ Statut
 
 1 Le Conseil de santé est une commission permanente au sens de la loi du 11 février 1970 sur
 
-l'organisation du Conseil d'Etat [K] .
+l'organisation du Conseil d'Etat [J] .
 
-[K] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[J] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 
 Art. 62
 
@@ -1279,11 +1317,9 @@ b.
 par le conseiller d'Etat suppléant du chef du département, si elles concernent le président du Conseil
 de santé ou le Conseil de santé dans son entier.
 
-2 Au surplus, les articles 9, 10 et 12 LPA [L] s'appliquent par analogie.
+2 Au surplus, les articles 9, 10 et 12 LPA [K] s'appliquent par analogie.
 
-18
-
-[L] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 64
 
@@ -1313,6 +1349,9 @@ Saisine
 
 au sens de l'article 79 LSP [E] ou une sanction administrative au sens de l'article 191 LSP, il saisit le
 Conseil de santé.
+
+19
+
 2 Toutefois, lorsque les faits incriminés ont trait aux droits des patients et sont susceptibles de
 
 conduire au prononcé d'une sanction administrative au sens de l'article 191 LSP, il transmet le dossier
@@ -1349,8 +1388,6 @@ Instruction
 3 La délégation peut confier à un seul de ses membres le soin de procéder à certains actes
 
 d'instruction.
-
-19
 
 4 La délégation peut notamment au titre de mesures d'instruction :
 
@@ -1389,6 +1426,9 @@ Art. 70
 Audience et délibération
 
 1 Le Conseil de santé délibère valablement si sept de ses membres au moins sont présents.
+
+20
+
 2 La personne mise en cause peut être invitée à comparaître personnellement à une audience.
 3 Le Conseil de santé peut, avant de se prononcer, décider de mesures d'instructions complémentaires
 
@@ -1420,14 +1460,10 @@ mesure provisionnelle au sens de l'article 191a LSP [E] .
 
 2 Sa décision doit être motivée et communiquée par écrit aux personnes concernées.
 3 Une procédure ordinaire est introduite sans délai.
-
-20
-
-4 Au surplus, la loi sur la procédure administrative [L] est applicable.
+4 Au surplus, la loi sur la procédure administrative [K] est applicable.
 
 [E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-[L] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 73
 
@@ -1441,14 +1477,30 @@ sanction, la partie concernée est informée de l'ouverture de la procédure.
 
 un délai pour consulter le dossier et se déterminer.
 
-3 Pour le surplus, la loi sur la procédure administrative [L] est applicable.
+3 Pour le surplus, la loi sur la procédure administrative [K] est applicable.
 
-[L] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+21
 
 Titre VII
+Art. 73a
+
+Dispositions finales et transitoires 1
+Dispositions transitoires du règlement modifiant du 28 octobre 2020 - Laboratoire
+fermé et articles en vente (article 28 alinéas 1 lettre b et 2bis) 1
+
+1 Le département peut accorder à une pharmacie déjà au bénéfice d'une autorisation d'exploiter et qui
+
+renonce à l'autorisation cantonale de fabriquer un délai pour se conformer à l'article 28 alinéa 1, lettre
+b, qui ne peut toutefois aller au-delà de la remise de la pharmacie à un nouvel exploitant.
+2 Les pharmaciens responsables des pharmacies d'officine qui vendent des articles autres que ceux
+
+autorisés au sens de l'article 28 alinéa 2bis ont un délai d'un an dès l'entrée en vigueur de cette
+disposition pour s'y conformer.
+
 Art. 74
 
-Dispositions finales
 Abrogations
 
 1 Le règlement du 10 septembre 2003 concernant l'exercice des professions de la santé et le règlement
@@ -1464,4 +1516,8 @@ Exécution et entrée en vigueur
 
 entre en vigueur le 1er janvier 2011.
 
-21
+1
+
+Modifié par le règlement du 28.10.2020 entré en vigueur le 28.10.2020
+
+22
