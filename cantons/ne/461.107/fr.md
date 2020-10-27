@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.107"
 title: "Arrêté sur les opérations mécaniques lourdes dans les milieux naturels"
 lang: "fr"
-version: "2015-03-23"
-source: "https://www.lexfind.ch/tolv/61653/fr"
+version: "2020-10-28"
+source: "https://www.lexfind.ch/tolv/191999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11649"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les opérations mécaniques lourdes dans les milieux
 naturels
 
 Etat au
-23 mars 2015
+28 octobre 2020
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la nature (LPN), du 1er juillet 19661);
@@ -44,57 +44,63 @@ girobroyage (ci-après: opérations mécaniques).
 
 Autorisation
 
-Art. 26) 1Les opérations mécaniques entreprises hors de la zone à bâtir dans
-les prairies permanentes et les pâturages sont soumises à autorisation du
-Département du développement territorial et de l'environnement7) (ci-après: le
-département).
+Art. 26) 1Les opérations mécaniques entreprises hors de la zone à bâtir sont
+soumises à autorisation du Département du développement territorial et de
+l'environnement (ci-après: le département):
+a) dans les prairies permanentes au sens de l’ordonnance sur la terminologie
+agricole et la reconnaissance des formes d’exploitation (OTerm), du
+7 décembre 19987);
+b) dans les pâturages.
 2
 
 L'autorisation est accordée si aucun intérêt public prépondérant lié à la
 protection de la nature et du paysage ne s'y oppose.
 Interdiction
 
-Art. 38) 1Les opérations mécaniques sont interdites dans les périmètres
-suivants:
-a) les biotopes d'importance nationale désignés par le Conseil fédéral;
-o
+Art. 38)
 
-FO 2005 N 29
-1)
-RS 451
-2)
-RS 921.0
-3)
-RSN 461.10
-4)
-RSN 910.1
-5)
-RSN 921.10
-6)
-Teneur selon A du 12 mai 2010 (FO 2010 N° 20) et A du 23 mars 2015 (FO 2015 N° 12)
-avec effet immédiat
-7)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-8)
-Teneur selon A du 12 mai 2010 (FO 2010 N° 20)
+1
+
+Les opérations mécaniques sont interdites:
+
+FO 2005 No 29
+1) RS 451
+2) RS 921.0
+3) RSN 461.10
+4) RSN 910.1
+5) RSN 921.10
+6) Teneur selon A du 12 mai 2010 (FO 2010 N° 20), A du 23 mars 2015 (FO 2015 N° 12) avec
+effet immédiat et A du 28 octobre 2020 (FO 2020 N° 44) avec effet immédiat
+7) RS 910.91
 
 1
 
 461.107
-b) les objets, les zones à protéger et les réserves naturelles délimités en
-application de la LCPN;
-c) les pâturages boisés.
+a) dans les sites naturels d’importance nationale, régionale ou locale, tels que:
+– les objets répertoriés dans l'inventaire des prairies et pâturages secs de
+Suisse (PPS);
+– les sites répertoriés dans l'inventaire des biotopes, objets géologiques et
+sites naturels d'importance régionale (ICOP);
+– les biotopes cantonaux;
+– les réserves naturelles neuchâteloises de la faune et de la flore;
+– les zones de protection cantonales et communales de la nature.
+b) les prairies extensives et peu intensives constituant des surfaces de
+promotion de la biodiversité au sens de l’ordonnance sur les paiements
+directs versés dans l’agriculture (OPD), du 23 octobre 20139), quel que soit
+leur niveau de qualité, dans la surface agricole utile et dans la zone
+d’estivage.
+c) les pâturages constituant des surfaces de promotion de la biodiversité au
+sens de l’ordonnance sur les paiements directs versés dans l’agriculture
+(OPD), du 23 octobre 2013, quel que soit leur niveau de qualité.
+d) les pâturages de la zone d’estivage.
 2
 
 Des dérogations peuvent être accordées par le département, en application
 des dispositions figurant à cet effet dans la LCPN.
 3
 
-En forêt, la procédure de défrichement prévue par les législations fédérale et
-cantonale sur les forêts s'applique.
+En forêt et en pâturages boisés, la procédure de défrichement prévue par les
+législations fédérale et cantonale sur les forêts s'applique.
 Réparation en cas
 d'opération illicite
 
@@ -111,7 +117,7 @@ construire et d'autorisation exceptionnelle de défrichement, demeure réservée
 Procédure et
 coordination
 
-Art. 69) 1Les demandes doivent être adressées au plus tard le 31 mai de
+Art. 610) 1Les demandes doivent être adressées au plus tard le 31 mai de
 l'année en cours à la section nature du service de la faune, des forêts et de la
 nature (ci-après: la section nature), qui est désignée comme organe de
 coordination.
@@ -128,6 +134,17 @@ qualité de la biodiversité II et III au sens de l'ordonnance sur les paiements
 directs versés dans l'agriculture, du 23 octobre 2013;
 b) les espèces végétales protégées au niveau fédéral ou cantonal se trouvant
 sur les surfaces concernées par les travaux.
+8)
+
+Teneur selon A du 12 mai 2010 (FO 2010 N° 20) et A du 28 octobre 2020 (FO 2020 N° 44)
+avec effet immédiat
+9) RS 910.13
+10) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 23 mars 2015 (FO 2015 N°
+12) avec effet immédiat
+
+2
+
+461.107
 4
 
 La section nature est notamment chargée de:
@@ -153,9 +170,4 @@ immédiatement en vigueur.
 L'arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-9)
-
-2
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 23 mars 2015 (FO 2015 N°
-12) avec effet immédiat
+3
