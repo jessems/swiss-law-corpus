@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Constitution du 19 octobre 1953 de l'Organisation internationale pour les migrations"
 lang: "fr"
-version: "2018-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20180605/fr/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20180605-fr-xml-1.xml"
+version: "2020-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20201028/fr/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20201028-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Amendements approuvés par l’Assemblée fédérale le 29 septembre 1988[^3]
 
 Acceptés par la Suisse le 2 décembre 1988 et entrés en vigueur le 14 novembre 1989
 
-(Etat le 5 juin 2018)
+(Etat le 28 octobre 2020)
 
 *Préambule*
 
@@ -39,17 +39,17 @@ que des services de migration similaires peuvent également être requis lors de
 
 que la migration internationale inclut également celle de réfugiés, de personnes déplacées et d’autres personnes contraintes de quitter leur pays et qui ont besoin de services internationaux de migration,
 
-qu’il importe de promouvoir la coopération des Etats et des organisations internationales en vue de faciliter l’émigration de personnes désireuses de partir pour des pays où elles pourront, par leur travail, subvenir à leurs besoin et mener avec leurs familles une existence digne dans le respect de la personne humaine,
+qu’il importe de promouvoir la coopération des États et des organisations internationales en vue de faciliter l’émigration de personnes désireuses de partir pour des pays où elles pourront, par leur travail, subvenir à leurs besoin et mener avec leurs familles une existence digne dans le respect de la personne humaine,
 
 que la migration peut stimuler la création de nouvelles activités économiques dans les pays d’accueil et qu’une relation existe entre la migration et les conditions économiques, sociales et culturelles dans les pays en développement,
 
 que les besoins des pays en développement devraient être pris en considération en matière de coopération et d’autres activités internationales relatives à la migration,
 
-qu’il importe de promouvoir la coopération des Etats et des organisations internationales, gouvernementales et non gouvernementales, en matière de recherches et de consultations sur les questions de migration, non seulement en ce qui concerne le processus migratoire mais aussi la situation et les besoins spécifiques du migrant en tant qu’être humain,
+qu’il importe de promouvoir la coopération des États et des organisations internationales, gouvernementales et non gouvernementales, en matière de recherches et de consultations sur les questions de migration, non seulement en ce qui concerne le processus migratoire mais aussi la situation et les besoins spécifiques du migrant en tant qu’être humain,
 
 que le mouvement des migrants devrait, dans la mesure du possible, être effectué par les services de transport réguliers, étant entendu qu’il est nécessaire en certaines circonstances de recourir à des facilités supplémentaires ou différentes,
 
-qu’une coopération et une coordination étroites doivent exister entre les Etats, les organisations internationales, gouvernementales et non gouvernementales, sur les questions de migration et de réfugiés,
+qu’une coopération et une coordination étroites doivent exister entre les États, les organisations internationales, gouvernementales et non gouvernementales, sur les questions de migration et de réfugiés,
 
 qu’un financement international des activités liées à la migration internationale est nécessaire,
 
@@ -66,14 +66,14 @@ acceptent la présente Constitution.
 Les objectifs et les fonctions de l’Organisation sont:
 
 - a) de prendre toutes mesures utiles en vue d’assurer le transfert organisé des migrants pour lesquels les facilités existantes sont inadéquates ou qui, autrement, ne seraient pas en mesure de partir sans assistance spéciale vers des pays offrant des possibilités de migration ordonnée;
-- b) de s’occuper du transfert organisé des réfugiés, des personnes déplacées et d’autres personnes ayant besoin de services internationaux de migration, pour lesquels des arrangements pourront être faits entre l’Organisation et les Etats intéressés, y compris ceux qui s’engagent à les accueillir;
-- c) de fournir, à la demande des Etats intéressés et avec leur accord, des services de migration tels que le recrutement, la sélection, la préparation à la migration, les cours de langues, le activités d’orientation, les examens médicaux, le placement, les activités facilitant l’accueil et l’intégration, des services de consultation en matière de migration, ainsi que toute autre assistance conforme aux buts de l’Organisation;
-- d) de fournir des services similaires, à la demande des Etats ou en coopération avec d’autres organisations internationales intéressées, pour la migration de retour volontaire, y compris le rapatriement librement consenti;
-- e) d’offrir aux Etats, ainsi qu’aux organisations internationales et autres organisations, un forum pour des échanges de vues et d’expériences et pour la promotion de la coopération et de la coordination des efforts internationaux sur les questions de migration internationale, y compris des études sur de telles questions en vue de développer des solutions pratiques.
+- b) de s’occuper du transfert organisé des réfugiés, des personnes déplacées et d’autres personnes ayant besoin de services internationaux de migration, pour lesquels des arrangements pourront être faits entre l’Organisation et les États intéressés, y compris ceux qui s’engagent à les accueillir;
+- c) de fournir, à la demande des États intéressés et avec leur accord, des services de migration tels que le recrutement, la sélection, la préparation à la migration, les cours de langues, le activités d’orientation, les examens médicaux, le placement, les activités facilitant l’accueil et l’intégration, des services de consultation en matière de migration, ainsi que toute autre assistance conforme aux buts de l’Organisation;
+- d) de fournir des services similaires, à la demande des États ou en coopération avec d’autres organisations internationales intéressées, pour la migration de retour volontaire, y compris le rapatriement librement consenti;
+- e) d’offrir aux États, ainsi qu’aux organisations internationales et autres organisations, un forum pour des échanges de vues et d’expériences et pour la promotion de la coopération et de la coordination des efforts internationaux sur les questions de migration internationale, y compris des études sur de telles questions en vue de développer des solutions pratiques.
 
 <sup>2.</sup> Dans l’accomplissement de ses fonctions, l’Organisation coopère étroitement avec les organisations internationales gouvernementales et non gouvernementales concernées par les questions de migration, de réfugiés et de ressources humaines afin, entre autres, de faciliter la coordination des activités internationales en ces domaines. Cette coopération s’exercera dans le respect mutuel des compétences des organisations concernées.
 
-<sup>3.</sup> L’Organisation reconnaît que les critères d’admission et le nombre des immigrants à admettre sont des questions qui relèvent de la compétence nationale des Etats et, dans l’accomplissement de ses fonctions, elle se conforme aux lois et règlements ainsi qu’à la politique des Etats intéressés.
+<sup>3.</sup> L’Organisation reconnaît que les critères d’admission et le nombre des immigrants à admettre sont des questions qui relèvent de la compétence nationale des États et, dans l’accomplissement de ses fonctions, elle se conforme aux lois et règlements ainsi qu’à la politique des États intéressés.
 
 # Chapitre II Membres
 
@@ -81,18 +81,18 @@ Les objectifs et les fonctions de l’Organisation sont:
 
 Sont membres de l’Organisation:
 
-- a) Les Etats qui, étant membres de l’Organisation, ont accepté la présente Constitution suivant l’art. 34 ou auxquels s’appliquent les dispositions de l’art. 35;
-- b)[^4] les autres Etats qui ont fourni la preuve de l’intérêt qu’ils portent au principe de la libre circulation des personnes et qui s’engagent au moins à apporter aux dépenses d’administration de l’Organisation une contribution financière dont le taux sera convenu entre le Conseil et l’Etat intéressé, sous réserve d’une décision du Conseil prise à la majorité des deux tiers et de leur acceptation de la présente Constitution, conformément à leurs règles constitutionnelles respectives.
+- a) Les États qui, étant membres de l’Organisation, ont accepté la présente Constitution suivant l’art. 34 ou auxquels s’appliquent les dispositions de l’art. 35;
+- b)[^4] les autres États qui ont fourni la preuve de l’intérêt qu’ils portent au principe de la libre circulation des personnes et qui s’engagent au moins à apporter aux dépenses d’administration de l’Organisation une contribution financière dont le taux sera convenu entre le Conseil et l’État intéressé, sous réserve d’une décision du Conseil prise à la majorité des deux tiers et de leur acceptation de la présente Constitution, conformément à leurs règles constitutionnelles respectives.
 
 ###### Art. 3
 
-Tout Etat membre peut notifier son retrait de l’Organisation avec effet à la fin de l’exercice annuel. Cette notification doit être donnée par écrit et parvenir au Directeur général de l’Organisation quatre mois au moins avant la fin de l’exercice. Les obligations financières vis-à-vis de l’Organisation d’un Etat membre qui aurait notifié son retrait s’appliqueront à la totalité de l’exercice au cours duquel la notification aura été donnée.
+Tout État membre peut notifier son retrait de l’Organisation avec effet à la fin de l’exercice annuel. Cette notification doit être donnée par écrit et parvenir au Directeur général de l’Organisation quatre mois au moins avant la fin de l’exercice. Les obligations financières vis-à-vis de l’Organisation d’un État membre qui aurait notifié son retrait s’appliqueront à la totalité de l’exercice au cours duquel la notification aura été donnée.
 
 ###### Art. 4
 
-<sup>1.</sup> Un Etat membre en retard dans le paiement de ses obligations financières à l’égard de l’Organisation est privé du droit de vote si le montant de ses arriérés est égal ou supérieur à la somme des contributions dues par lui pour les deux années écoulées. Toutefois, la perte du droit de vote devient effective une année après que le Conseil a été informé du non-respect, par l’Etat membre intéressé, de ses obligations financières dans une mesure justifiant la perte du droit de vote, pour autant qu’à ce moment-là l’Etat membre en question soit encore redevable d’arriérés dans la mesure visée. Néanmoins, le Conseil peut, par un vote à la majorité simple, maintenir ou rétablir le droit de vote de cet Etat membre s’il apparaît que le manquement est dû à des circonstances indépendantes de sa volonté.[^5]
+<sup>1.</sup> Un État membre en retard dans le paiement de ses obligations financières à l’égard de l’Organisation est privé du droit de vote si le montant de ses arriérés est égal ou supérieur à la somme des contributions dues par lui pour les deux années écoulées. Toutefois, la perte du droit de vote devient effective une année après que le Conseil a été informé du non-respect, par l’État membre intéressé, de ses obligations financières dans une mesure justifiant la perte du droit de vote, pour autant qu’à ce moment-là l’État membre en question soit encore redevable d’arriérés dans la mesure visée. Néanmoins, le Conseil peut, par un vote à la majorité simple, maintenir ou rétablir le droit de vote de cet État membre s’il apparaît que le manquement est dû à des circonstances indépendantes de sa volonté.[^5]
 
-<sup>2.</sup> Tout Etat membre peut être suspendu de la qualité de membre par une décision du Conseil prise à la majorité des deux tiers s’il contrevient de manière persistante aux principes de la présente Constitution. Le Conseil a l’autorité de restaurer cette qualité de membre par une décision prise à la majorité simple.
+<sup>2.</sup> Tout État membre peut être suspendu de la qualité de membre par une décision du Conseil prise à la majorité des deux tiers s’il contrevient de manière persistante aux principes de la présente Constitution. Le Conseil a l’autorité de restaurer cette qualité de membre par une décision prise à la majorité simple.
 
 # Chapitre III Organes
 
@@ -117,15 +117,15 @@ Les fonctions du Conseil, outre celles indiquées dans d’autres dispositions d
 
 ###### Art. 7
 
-<sup>1.</sup> Le Conseil est composé des représentants es Etats membres.
+<sup>1.</sup> Le Conseil est composé des représentants es États membres.
 
-<sup>2.</sup> Chaque Etat membre désigne un représentant ainsi que les suppléants et conseillers qu’il juge nécessaires.
+<sup>2.</sup> Chaque État membre désigne un représentant ainsi que les suppléants et conseillers qu’il juge nécessaires.
 
-<sup>3.</sup> Chaque Etat membre dispose d’une voix au Conseil.
+<sup>3.</sup> Chaque État membre dispose d’une voix au Conseil.
 
 ###### Art. 8
 
-Le Conseil peut, à leur demande, admettre des Etats non membres et des organisations internationales, gouvernementales ou non gouvernementales, qui s’occupent de migration, de réfugiés ou de ressources humaines en qualité d’observateurs à ses réunions, dans les conditions qui peuvent être prescrites par son règlement. De tels observateurs n’auront pas le droit de vote.
+Le Conseil peut, à leur demande, admettre des États non membres et des organisations internationales, gouvernementales ou non gouvernementales, qui s’occupent de migration, de réfugiés ou de ressources humaines en qualité d’observateurs à ses réunions, dans les conditions qui peuvent être prescrites par son règlement. De tels observateurs n’auront pas le droit de vote.
 
 ###### Art. 9
 
@@ -150,13 +150,13 @@ Le Conseil adopte son propre règlement..
 
 # Chapitre V[^11] Administration
 
-###### Art. 12
+###### Art. 12[^12]
 
-L’Administration comprend un Directeur général, un Directeur général adjoint ainsi que le personnel fixé par le Conseil.
+L’Administration comprend un Directeur général, deux directeurs généraux adjoints ainsi que le personnel fixé par le Conseil.
 
 ###### Art. 13
 
-<sup>1.</sup> Le Directeur général et le Directeur général adjoint sont élus par le Conseil à la majorité des deux tiers et pourront être réélus pour un second mandat. La durée de leur mandat sera normalement de cinq ans mais, dans des cas exceptionnels, pourra être inférieure si le Conseil en décide ainsi à la majorité des deux tiers. Ils remplissent leurs fonctions aux termes de contrats approuvés par le Conseil et signés, au nom de l’Organisation, par le Président du Conseil.
+<sup>1.</sup> Le Directeur général est élu par le Conseil à la majorité des deux tiers et pourra être réélu pour un second mandat. La durée du mandat du Directeur général sera normalement de cinq ans mais, dans des cas exceptionnels, pourra être inférieure si le Conseil en décide ainsi à la majorité des deux tiers. Le Directeur général remplit ses fonctions aux termes d’un contrat approuvé par le Conseil et signé, au nom de l’Organisation, par le Président du Conseil.[^13]
 
 <sup>2.</sup> Le Directeur général est responsable devant le Conseil. Il administre et dirige les services de l’Organisation conformément à la présente Constitution, à la politique générale et aux décisions du Conseil ainsi qu’aux règlements adoptés par eux. Il formule des propositions en vue des mesures à prendre par le Conseil.
 
@@ -166,21 +166,21 @@ Le Directeur général nomme le personnel de l’Administration conformément au
 
 ###### Art. 15
 
-<sup>1.</sup> Dans l’accomplissement de leurs devoirs, le Directeur général, le Directeur général adjoint et le personnel ne doivent ni solliciter ni accepter d’instructions d’aucun Etat ni d’aucune autorité extérieure à l’Organisation. Ils doivent s’abstenir de tout acte incompatible avec leur situation de fonctionnaires internationaux.
+<sup>1.</sup> Dans l’accomplissement de leurs devoirs, le Directeur général, les directeurs généraux adjoints et le personnel ne doivent ni solliciter ni accepter d’instructions d’aucun État ni d’aucune autorité extérieure à l’Organisation. Ils doivent s’abstenir de tout acte incompatible avec leur situation de fonctionnaires internationaux.[^14]
 
-<sup>2.</sup> Chaque Etat membre s’engage à respecter le caractère exclusivement international des fonctions du Directeur général, du Directeur général adjoint et du personnel et à ne pas chercher à les influencer dans l’exécution de leur tâche.
+<sup>2.</sup> Chaque État membre s’engage à respecter le caractère exclusivement international des fonctions du Directeur général, des directeurs généraux adjoints et du personnel et à ne pas chercher à les influencer dans l’exécution de leur tâche.[^15]
 
-<sup>3.</sup> Pour le recrutement et l’emploi du personnel, les capacités, la compétence et les qualités d’intégrité doivent être considérées comme des conditions primordiales; sauf circonstances spéciales, le personnel doit être recruté parmi les ressortissants des Etats membres de l’Organisation, en tenant compte du principe d’une répartition géographique équitable.
+<sup>3.</sup> Pour le recrutement et l’emploi du personnel, les capacités, la compétence et les qualités d’intégrité doivent être considérées comme des conditions primordiales; sauf circonstances spéciales, le personnel doit être recruté parmi les ressortissants des États membres de l’Organisation, en tenant compte du principe d’une répartition géographique équitable.
 
-###### Art. 16
+###### Art. 16[^16]
 
-Le Directeur général assiste, ou se fait représenter par le Directeur général adjoint ou un autre fonctionnaire désigné, à toutes les sessions du Conseil, des organes subsidiaires. Le Directeur général, ou son représentant désigné, peut prendre part aux débats, sans droit de vote.
+Le Directeur général assiste, ou se fait représenter par un directeur général adjoint ou un autre fonctionnaire désigné, à toutes les sessions du Conseil et de tout organe subsidiaire. Le Directeur général, ou son représentant désigné, peut prendre part aux débats, sans droit de vote.
 
 ###### Art. 17
 
 Lors de la session ordinaire du Conseil qui suit la fin de chaque exercice financier, le Directeur général présente au Conseil un rapport sur les travaux de l’Organisation, donnant un compte rendu complet de ses activités au cours de l’année écoulée.
 
-# Chapitre VI[^12] Siège
+# Chapitre VI[^17] Siège
 
 ###### Art. 18
 
@@ -188,7 +188,7 @@ Lors de la session ordinaire du Conseil qui suit la fin de chaque exercice finan
 
 <sup>2.</sup> Les réunions du Conseil ont lieu à Genève, à moins que les deux tiers des membres du Conseil n’aient décidé de se réunir ailleurs.
 
-# Chapitre VII[^13] Finances
+# Chapitre VII[^18] Finances
 
 ###### Art. 19
 
@@ -200,10 +200,10 @@ Le Directeur général soumet au Conseil un budget annuel comprenant les dépens
 
 Les ressources nécessaires aux dépenses de l’Organisation sont constituées:
 
-- a) en ce qui concerne la partie administrative du budget, par des contributions en espèces des Etats membres, qui seront dues au début de l’exercice financier auquel elles se rapportent et acquittées sans retard;
-- b) en ce qui concerne la partie du budget relative aux opérations, par des contributions en espèces, en nature ou sous forme de services de Etats membres, d’autres Etats, d’organisations internationales, gouvernementales ou non gouvernementales, d’autres entités juridiques ou de personnes privées, contributions qui seront acquittées aussitôt que possible et en entier avant l’expiration de l’exercice financier auquel elles se rapportent.
+- a) en ce qui concerne la partie administrative du budget, par des contributions en espèces des États membres, qui seront dues au début de l’exercice financier auquel elles se rapportent et acquittées sans retard;
+- b) en ce qui concerne la partie du budget relative aux opérations, par des contributions en espèces, en nature ou sous forme de services de États membres, d’autres États, d’organisations internationales, gouvernementales ou non gouvernementales, d’autres entités juridiques ou de personnes privées, contributions qui seront acquittées aussitôt que possible et en entier avant l’expiration de l’exercice financier auquel elles se rapportent.
 
-<sup>2.</sup> Tout Etat membre doit verser à la partie administrative du budget de l’Organisation une contribution dont le taux sera convenu entre le Conseil et l’Etat membre concerné.
+<sup>2.</sup> Tout État membre doit verser à la partie administrative du budget de l’Organisation une contribution dont le taux sera convenu entre le Conseil et l’État membre concerné.
 
 <sup>3.</sup> Les contributions aux dépenses d’opérations de l’Organisation sont volontaires et tout participant à la partie du budget relative aux opérations peut convenir avec l’Organisation des termes et conditions d’emploi de ses contributions en conformité avec les objectifs et les fonctions de l’Organisation.
 
@@ -216,25 +216,25 @@ Les ressources nécessaires aux dépenses de l’Organisation sont constituées:
 
 Un règlement financier est établi par le Conseil.
 
-# Chapitre VIII[^14] Statut juridique
+# Chapitre VIII[^19] Statut juridique
 
 ###### Art. 22
 
-L’Organisation possède la personnalité juridique. Elle jouit de la capacité juridique nécessaire pour exercer ses fonctions et atteindre ses objectifs, et en particulier de la capacité, selon les lois de l’Etat: a) de contracter; b) d’acquérir des biens meubles et immeubles et d’en disposer; c) de recevoir et de dépenser des fonds publics et privés; d) d’ester en justice.
+L’Organisation possède la personnalité juridique. Elle jouit de la capacité juridique nécessaire pour exercer ses fonctions et atteindre ses objectifs, et en particulier de la capacité, selon les lois de l’État: a) de contracter; b) d’acquérir des biens meubles et immeubles et d’en disposer; c) de recevoir et de dépenser des fonds publics et privés; d) d’ester en justice.
 
 ###### Art. 23
 
 <sup>1.</sup> L’Organisation jouira des privilèges et immunités qui sont nécessaires pour exercer ses fonctions et atteindre ses objectifs.
 
-<sup>2.</sup> Les représentants des Etats membres, le Directeur général, le Directeur général adjoint et le personnel de l’Administration jouiront également des privilèges et immunités nécessaires au libre exercice de leurs fonctions en rapport avec l’Organisation.
+<sup>2.</sup> Les représentants des États membres, le Directeur général, les directeurs généraux adjoints et le personnel de l’Administration jouiront également des privilèges et immunités nécessaires au libre exercice de leurs fonctions en rapport avec l’Organisation.[^20]
 
-<sup>3.</sup> Ces privilèges et immunités seront définis dans des accords entre l’Organisation et les Etats concernés ou par d’autres mesures prises par ces Etats.
+<sup>3.</sup> Ces privilèges et immunités seront définis dans des accords entre l’Organisation et les États concernés ou par d’autres mesures prises par ces États.
 
-# Chapitre IX[^15] Dispositions diverses
+# Chapitre IX[^21] Dispositions diverses
 
 ###### Art. 24
 
-<sup>1.</sup> A moins qu’il n’en soit disposé autrement dans la présente Constitution ou dans les règlements établis par le Conseil, toutes les décisions de tous les organes subsidiaires sont prises à la majorité simple.
+<sup>1.</sup> À moins qu’il n’en soit disposé autrement dans la présente Constitution ou dans les règlements établis par le Conseil, toutes les décisions de tous les organes subsidiaires sont prises à la majorité simple.
 
 <sup>2.</sup> Les majorités prévues par les dispositions de la présente Constitution ou des règlements établis par le Conseil s’entendent des membres présents et votants.
 
@@ -242,13 +242,13 @@ L’Organisation possède la personnalité juridique. Elle jouit de la capacité
 
 ###### Art. 25
 
-<sup>1.</sup> Les textes des amendements proposés à la présente Constitution seront communiqués par le Directeur général aux gouvernements des Etats membres trois mois au moins avant qu’ils soient examinés par le Conseil.
+<sup>1.</sup> Les textes des amendements proposés à la présente Constitution seront communiqués par le Directeur général aux gouvernements des États membres trois mois au moins avant qu’ils soient examinés par le Conseil.
 
-<sup>2.</sup> Les amendements entraînant des changements fondamentaux dans la Constitution de l’Organisation ou de nouvelles obligations pour les Etats membres entreront en vigueur lorsqu’ils auront été adoptés par les deux tiers des membres du Conseil et acceptés par les deux tiers des Etats membres, conformément à leurs règles constitutionnelles respectives. Le Conseil décidera, par un vote à la majorité des deux tiers, si un amendement entraîne un changement fondamental dans la Constitution. Les autres amendements entreront en vigueur lorsqu’ils auront été adoptés par une décision du Conseil prise à la majorité des deux tiers.
+<sup>2.</sup> Les amendements entraînant des changements fondamentaux dans la Constitution de l’Organisation ou de nouvelles obligations pour les États membres entreront en vigueur lorsqu’ils auront été adoptés par les deux tiers des membres du Conseil et acceptés par les deux tiers des États membres, conformément à leurs règles constitutionnelles respectives. Le Conseil décidera, par un vote à la majorité des deux tiers, si un amendement entraîne un changement fondamental dans la Constitution. Les autres amendements entreront en vigueur lorsqu’ils auront été adoptés par une décision du Conseil prise à la majorité des deux tiers.
 
 ###### Art. 26
 
-Tout différend concernant l’interprétation ou l’application de la présente Constitution qui n’aura pas été réglé par voie de négociation ou par une décision du Conseil prise à la majorité des deux tiers, sera déféré à la Cour internationale de Justice conformément au Statut de ladite Cour, à moins que les Etats membres intéressés ne conviennent d’un autre mode de règlement dans un délai raisonnable.
+Tout différend concernant l’interprétation ou l’application de la présente Constitution qui n’aura pas été réglé par voie de négociation ou par une décision du Conseil prise à la majorité des deux tiers, sera déféré à la Cour internationale de Justice conformément au Statut de ladite Cour, à moins que les États membres intéressés ne conviennent d’un autre mode de règlement dans un délai raisonnable.
 
 ###### Art. 27
 
@@ -258,7 +258,7 @@ Sous réserve de l’approbation des deux tiers des membres du Conseil, l’Orga
 
 Le Conseil peut, par une décision prise à la majorité des trois quarts de ses membres, prononcer la dissolution de l’Organisation.
 
-###### Art. 29[^16]
+###### Art. 29[^22]
 
 Le présent Acte constitutif entrera en vigueur, pour les gouvernements membres du Comité intergouvernemental pour les migrations européennes qui l’auront accepté, conformément à leurs règles constitutionnelles respectives, le jour de la première réunion dudit Comité après que:
 
@@ -267,7 +267,7 @@ Le présent Acte constitutif entrera en vigueur, pour les gouvernements membres 
 
 auront notifié au Directeur leur acceptation dudit Acte.
 
-###### Art. 30[^17]
+###### Art. 30[^23]
 
 Les gouvernements membres du Comité intergouvernemental pour les migrations européennes qui, à la date d’entrée en vigueur du présent Acte constitutif, n’auront pas notifié au Directeur leur acceptation dudit Acte, peuvent rester membres du Comité pendant une année à partir de cette date, s’ils apportent une contribution aux dépenses d’administration du Comité conformément aux termes de l’al. 2 de l’art. 25; ils conservent pendant cette période le droit d’accepter l’Acte constitutif.
 
@@ -277,7 +277,7 @@ Les textes français, anglais et espagnol de la présente Constitution sont cons
 
 Champ d’application le 5 juin 2018
 
-| Etats parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 4 juin | 2004 | 4 juin | 2004 |
 | Afrique du Sud | 25 novembre | 1997 | 25 novembre | 1997 |
@@ -324,14 +324,14 @@ Champ d’application le 5 juin 2018
 | Djibouti | 5 décembre | 2011 | 5 décembre | 2011 |
 | Dominique | 1<sup>er</sup> décembre | 2017 | 1<sup>er</sup> décembre | 2017 |
 | République dominicaine | 25 novembre | 1968 | 25 novembre | 1968 |
-| Egypte | 26 novembre | 1991 | 26 novembre | 1991 |
+| Égypte | 26 novembre | 1991 | 26 novembre | 1991 |
 | El Salvador | 25 novembre | 1968 | 25 novembre | 1968 |
-| Equateur | 12 novembre | 1959 | 12 novembre | 1959 |
-| Erythrée | 24 novembre | 2015 | 24 novembre | 2015 |
+| Équateur | 12 novembre | 1959 | 12 novembre | 1959 |
+| Érythrée | 24 novembre | 2015 | 24 novembre | 2015 |
 | Espagne | 8 juin | 2006 | 8 juin | 2006 |
 | Estonie | 30 novembre | 2004 | 30 novembre | 2004 |
-| Etats-Unis | 21 septembre | 1954 | 30 novembre | 1954 |
-| Ethiopie | 5 décembre | 2011 | 5 décembre | 2011 |
+| États-Unis | 21 septembre | 1954 | 30 novembre | 1954 |
+| Éthiopie | 5 décembre | 2011 | 5 décembre | 2011 |
 | Fidji | 26 novembre | 2013 | 26 novembre | 2013 |
 | Finlande | 26 novembre | 1991 | 26 novembre | 1991 |
 | France | 27 mai | 1992 | 27 mai | 1992 |
@@ -347,9 +347,9 @@ Champ d’application le 5 juin 2018
 | Haïti | 28 novembre | 1995 | 28 novembre | 1995 |
 | Hongrie | 26 novembre | 1991 | 26 novembre | 1991 |
 | Honduras | 13 novembre | 1967 | 13 novembre | 1967 |
-| Iles Cook | 28 novembre | 2017 | 28 novembre | 2017 |
-| Iles Marshall | 26 novembre | 2013 | 26 novembre | 2013 |
-| Iles Salomon | 30 juin | 2016 | 30 juin | 2016 |
+| Îles Cook | 28 novembre | 2017 | 28 novembre | 2017 |
+| Îles Marshall | 26 novembre | 2013 | 26 novembre | 2013 |
+| Îles Salomon | 30 juin | 2016 | 30 juin | 2016 |
 | Inde | 18 juin | 2008 | 18 juin | 2008 |
 | Iran | 27 novembre | 2001 | 27 novembre | 2001 |
 | Irlande | 5 juin | 2002 | 5 juin | 2002 |
@@ -458,9 +458,15 @@ Champ d’application le 5 juin 2018
 [^9]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
 [^10]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
 [^11]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^12]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^13]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^14]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^15]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
-[^16]: Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le 30 nov. 1954.
-[^17]: Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le 30 nov. 1954.
+[^12]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
+[^13]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
+[^14]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
+[^15]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
+[^16]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
+[^17]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^18]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^19]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^20]: Nouvelle teneur selon l’annexe à la résolution du Conseil du 28 oct. 2020, en vigueur depuis le 28 oct. 2020 (RO 2021 267).
+[^21]: Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737; FF 2012 8447).
+[^22]: Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le 30 nov. 1954.
+[^23]: Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le 30 nov. 1954.

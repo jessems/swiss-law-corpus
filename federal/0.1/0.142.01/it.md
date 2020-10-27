@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Costituzione del 19 ottobre 1953 dell'Organizzazione internazionale per le migrazioni"
 lang: "it"
-version: "2018-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20180605/it/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20180605-it-xml-1.xml"
+version: "2020-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20201028/it/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20201028-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,13 @@ Traduzione
 
 Costituzione<br>dell’Organizzazione internazionale<br>per le migrazioni**<sup>[^1]</sup>**
 
-Accettata il 19 ottobre 1953[^2] ed emendata il 20 maggio 1987<br>Emendamenti approvati dall’Assemblea federale il 29 settembre 1988[^3],<br>accettati dalla Svizzera il 2 dicembre 1988 ed entrati in vigore il 14 novembre 1989
+Accettata il 19 ottobre 1953[^2] ed emendata il 20 maggio 1987
 
-(Stato 5 giugno 2018)
+Emendamenti approvati dall’Assemblea federale il 29 settembre 1988[^3]
+
+accettati dalla Svizzera il 2 dicembre 1988 ed entrati in vigore il 14 novembre 1989
+
+(Stato 28 ottobre 2020)
 
 *Preambolo*
 
@@ -77,7 +81,7 @@ Gli scopi e le funzioni dell’Organizzazione sono:
 
 Sono membri dell’Organizzazione:
 
-- a) gli Stati che, in quanto membri dell’Organizzazione, hanno accettato la presente Costituzione, in base all’articolo 34, o cui si applica il disposto dell’ar-ticolo 35;
+- a) gli Stati che, in quanto membri dell’Organizzazione, hanno accettato la presente Costituzione, in base all’articolo 34, o cui si applica il disposto dell’articolo 35;
 - b)[^4] gli altri Stati che hanno dato prova del loro interesse nei confronti del principio della libera circolazione delle persone e che si impegnano almeno a contribuire alle spese amministrative dell’Organizzazione con una partecipazione, la cui entità sarà concordata tra il Consiglio e lo Stato interessato, subordinatamente a una decisione del Consiglio adottata a maggioranza dei due terzi e alla loro accettazione della presente Costituzione, in conformità con le loro rispettive norme costituzionali.
 
 ###### Art. 3
@@ -146,13 +150,13 @@ Il Consiglio adotta il proprio regolamento.
 
 # Capitolo V[^11] Amministrazione
 
-###### Art. 12
+###### Art. 12[^12]
 
-L’Amministrazione comprende un Direttore generale, un Vicedirettore generale, nonché il personale stabilito dal Consiglio.
+L’Amministrazione comprende un Direttore generale, due Vicedirettori generali aggiunti, nonché il personale stabilito dal Consiglio.
 
 ###### Art. 13
 
-<sup>1.</sup> Il direttore generale e il vicedirettore generale sono eletti dal Consiglio a maggioranza dei due terzi e potranno essere rieletti per un secondo mandato. La durata del loro mandato sarà di regola di cinque anni, ma potrà essere inferiore, in casi eccezionali, qualora il Consiglio decida in tal senso a maggioranza dei due terzi. Essi adempiono alle loro funzioni ai termini di contratti approvati dal Consiglio e firmati, a nome dell’Organizzazione, dal Presidente del Consiglio.
+<sup>1.</sup> Il Direttore generale è eletto dal Consiglio a maggioranza dei due terzi e potrà essere rieletto per un secondo mandato. La durata del mandato del Direttore generale sarà di regola di cinque anni, ma potrà essere inferiore, in casi eccezionali, qualora il Consiglio decida in tal senso a maggioranza dei due terzi. Il Direttore generale adempie alle sue funzioni ai termini di un contratto approvato dal Consiglio e firmato, a nome dell’Organizzazione, dal Presidente del Consiglio.[^13]
 
 <sup>2.</sup> Il Direttore generale è responsabile davanti al Consiglio. Egli amministra e gestisce i servizi dell’Organizzazione in osservanza della presente Costituzione, della politica generale e delle decisioni del Consiglio, nonché dei regolamenti da essi adottati, e formula proposte in vista dei provvedimenti che il Consiglio deve adottare.
 
@@ -162,21 +166,21 @@ Il Direttore generale nomina il personale dell’Amministrazione in conformità 
 
 ###### Art. 15
 
-<sup>1.</sup> Nell’adempimento dei loro doveri, il Direttore generale, il Vicedirettore generale ed il personale non debbono né sollecitare, né accettare istruzioni da alcuno Stato o autorità esterna all’Organizzazione. Essi debbono astenersi da ogni atto incompatibile con la loro posizione di funzionari internazionali.
+<sup>1.</sup> Nell’adempimento dei loro doveri, il Direttore generale, i Vicedirettori generali aggiunti ed il personale non debbono né sollecitare, né accettare istruzioni di alcuno Stato o autorità esterna all’Organizzazione. Essi debbono astenersi da ogni atto incompatibile con la loro posizione di funzionari internazionali.[^14]
 
-<sup>2.</sup> Ciascuno Stato membro si impegna a rispettare la natura esclusivamente internazionale delle funzioni del Direttore generale, del Vicedirettore generale e del personale, e a non tentare di influenzarli nella esecuzione del loro compito.
+<sup>2.</sup> Ciascuno Stato membro si impegna a rispettare la natura esclusivamente internazionale delle funzioni del Direttore generale, dei Vicedirettori generali aggiunti e del personale, e a non tentare di influenzarli nella esecuzione del loro compito.[^15]
 
 <sup>3.</sup> Ai fini del reclutamento e dell’impiego del personale, debbono essere considerati come requisiti di base la capacità, la competenza e le doti di integrità; tranne che in circostanze particolari, il personale deve essere reclutato tra i cittadini degli Stati membri dell’Organizzazione, tenendo conto del principio di una equa ripartizione geografica.
 
-###### Art. 16
+###### Art. 16[^16]
 
-Il Direttore generale assiste, o si fa rappresentare dal Vicedirettore generale o altro funzionario incaricato a tutte le sessioni del Consiglio e degli organi ausiliari. Il Direttore generale, o suo rappresentante incaricato, può partecipare ai dibattiti, senza diritto di voto.
+Il Direttore generale assiste, o si fa rappresentare da un Vicedirettore generale aggiunto o altro funzionario incaricato a tutte le sessioni del Consiglio e degli organi ausiliari. Il Direttore generale, o il suo rappresentante incaricato, può partecipare ai dibattiti, senza diritto di voto.
 
 ###### Art. 17
 
 Durante la sessione ordinaria del Consiglio successiva al termine di ogni esercizio finanziario, il Direttore generale presenta al Consiglio un rapporto sui lavori dell’Organizzazione, fornendo un resoconto completo delle sue attività durante l’anno trascorso.
 
-# Capitolo VI[^12] Sede
+# Capitolo VI[^17] Sede
 
 ###### Art. 18
 
@@ -184,7 +188,7 @@ Durante la sessione ordinaria del Consiglio successiva al termine di ogni eserci
 
 <sup>2.</sup> Le riunioni del Consiglio si svolgono a Ginevra, a meno che due terzi dei membri del Consiglio, o rispettivamente del Consiglio esecutivo, non abbiano deciso di riunirsi altrove.
 
-# Capitolo VII[^13] Finanze
+# Capitolo VII[^18] Finanze
 
 ###### Art. 19
 
@@ -212,7 +216,7 @@ Le risorse necessarie per le spese dell’Organizzazione sono rappresentate:
 
 Il Consiglio fissa un regolamento finanziario.
 
-# Capitolo VIII[^14] Statuto giuridico
+# Capitolo VIII[^19] Statuto giuridico
 
 ###### Art. 22
 
@@ -224,11 +228,11 @@ a) di stipulare contratti; b) di acquistare beni mobili e d immobili e di dispor
 
 <sup>1.</sup> L’Organizzazione godrà dei privilegi ed immunità che sono necessari per svolgere le proprie funzioni e conseguire i suoi scopi.
 
-<sup>2.</sup> I rappresentanti degli Stati membri, il Direttore generale, il Vicedirettore generale ed il personale dell’Amministrazione godranno altresì dei privilegi e delle immunità necessarie al libero esercizio delle loro funzioni inerenti all’Organizzazione.
+<sup>2.</sup> I rappresentanti degli Stati membri, il Direttore generale, i Vicedirettori generali aggiunti e il personale dell’Amministrazione godranno altresì dei privilegi e delle immunità necessarie al libero esercizio delle loro funzioni inerenti all’Organizzazione.[^20]
 
 <sup>3.</sup> Detti privilegi ed immunità saranno definiti in accordi tra l’Organizzazione e gli Stati interessati, o attraverso altri provvedimenti adottati da detti Stati.
 
-# Capitolo IX[^15] Disposizioni varie
+# Capitolo IX[^21] Disposizioni varie
 
 ###### Art. 24
 
@@ -256,7 +260,7 @@ Subordinatamente alla approvazione di due terzi dei membri del Consiglio, l’Or
 
 Il consiglio può, con decisione adottata a maggioranza dei due terzi quarti dei suoi membri, decretare lo scioglimento dell’Organizzazione.
 
-###### Art. 29[^16]
+###### Art. 29[^22]
 
 Il presente Atto istitutivo entrerà in vigore, per i governi membri del Comitato intergovernativo per le migrazioni europee che lo avranno accettato, conformemente alle loro rispettive norme costituzionali, il giorno della prima riunione di detto Comitato, dopo che:
 
@@ -265,7 +269,7 @@ Il presente Atto istitutivo entrerà in vigore, per i governi membri del Comitat
 
 abbiano notificato al Direttore la loro accettazione del predetto Atto.
 
-###### Art. 30[^17]
+###### Art. 30[^23]
 
 I Governi membri del comitato intergovernativo per le migrazioni europee i quali, alla data di entrata in vigore del presente Atto istitutivo, non abbiano notificato al Direttore la loro accettazione di tale Atto, possono rimanere membri del Comitato per un anno a decorrere da tale data, se contribuiscono alle spese amministrative del Comitato ai sensi del comma 2 dell’articolo 25; per tutto questo periodo essi conservano il diritto di accettare l’Atto costitutivo.
 
@@ -456,9 +460,15 @@ Campo d’applicazione il 5 giugno 2018
 [^9]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 [^10]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
 [^11]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^12]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^13]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^14]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^15]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
-[^16]: Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della Cost., il 30 nov. 1954.
-[^17]: Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della Cost., il 30 nov. 1954.
+[^12]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
+[^13]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
+[^14]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
+[^15]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
+[^16]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
+[^17]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^18]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^19]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^20]: Nuovo testo giusta l’all. alla Ris. del Consiglio del 28 ott. 2020, in vigore dal 28 ott. 2020 (RU 2021 267).
+[^21]: Aggiornato dall’all. alla Ris. del Consiglio del 24 nov. 1998, approvato dall’AF il 21 giu. 2013, in vigore dal 21 nov. 2013 (RU 2014 739 737; FF 2012 8041).
+[^22]: Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della Cost., il 30 nov. 1954.
+[^23]: Gli art. 29 e 30 sono stati applicati al momento dell’entrata in vigore della Cost., il 30 nov. 1954.
