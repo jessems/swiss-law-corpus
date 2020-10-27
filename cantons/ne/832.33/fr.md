@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.33"
 title: "Arrêté fixant la liste des établissements médico-sociaux (EMS) du Canton de Neuchâtel admis à pratiquer à charge de l’assurance obligatoire des soins"
 lang: "fr"
-version: "2020-06-17"
-source: "https://www.lexfind.ch/tolv/190950/fr"
+version: "2020-10-28"
+source: "https://www.lexfind.ch/tolv/192003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11586"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du Canton de Neuchâtel admis à pratiquer à charge de
 l’assurance obligatoire des soins
 
 État au
-17 juin 2020
+28 octobre 2020
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941) ;
@@ -115,11 +115,19 @@ Le présent arrêté est valable du 1er juillet 2018 au 31 décembre
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+Modification temporaire du 28 octobre 20206)
+En vue de décharger les hôpitaux et d’y assurer le maintien de capacités
+sanitaires, la rubrique « lits à attribuer » est dotée provisoirement de 40 lits
+supplémentaires à répartir sur l’ensemble du canton, et ce du 28 octobre 2020
+au 31 décembre 2020.
+
 5)
+6)
 
 2
 
 FO 2012 No 51
+FO 2020 N° 44
 
 832.33
 Nom de l’EMS
@@ -168,7 +176,7 @@ Esprit de famille
 La Chaux-deFonds
 Fondation La
 Locle
-Résidence6)
+Résidence7)
 Foyer de La Sagne
 Sagne
 Fritillaires
@@ -192,7 +200,7 @@ Cortaillod
 Bellevue
 Landeron
 
-6)
+7)
 
 Nombre
 de
