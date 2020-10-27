@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Satzung vom 19. Oktober 1953 der Internationalen Organisation für Migrationen"
 lang: "de"
-version: "2018-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20180605/de/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20180605-de-xml-1.xml"
+version: "2020-10-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20201028/de/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20201028-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Satzung <br>der Internationalen Organisation für Migrationen**<sup>[^1]</sup>**
 
 Angenommen am 19. Oktober 1953[^2] und geändert am 20. Mai 1987 <br>Änderungen genehmigt von der Bundesversammlung am 29. September 1988[^3], <br>angenommen von der Schweiz am 2. Dezember 1988 und <br>in Kraft getreten am 14. November 1989
 
-(Stand am 5. Juni 2018)
+(Stand am 28. Oktober 2020)
 
 *Präambel*
 
@@ -146,13 +146,13 @@ Der Rat erlässt sein eigenes Reglement.
 
 # Kapitel V[^11] Verwaltung
 
-###### Art. 12
+###### Art. 12[^12]
 
-Die Verwaltung besteht aus einem Generaldirektor, einem stellvertretenden Generaldirektor sowie aus dem vom Rat bestellten Personal.
+Die Verwaltung besteht aus einem Generaldirektor, zwei stellvertretenden Generaldirektoren sowie aus dem vom Rat bestellten Personal.
 
 ###### Art. 13
 
-<sup>1.</sup> Der Generaldirektor und der stellvertretende Generaldirektor werden vom Rat mit Zweidrittelmehrheit gewählt; sie können für eine zweite Amtszeit wiedergewählt werden. Ihre Amtszeit beträgt in der Regel fünf Jahre, kann jedoch in Ausnahmefällen kürzer sein, wenn der Rat dies mit Zweidrittelmehrheit beschliesst. Sie sind aufgrund von Verträgen tätig, die vom Rat genehmigt und im Namen der Organisation vom Ratspräsidenten unterzeichnet werden.
+<sup>1.</sup> Der Generaldirektor wird vom Rat mit Zweidrittelmehrheit gewählt; er kann für eine zweite Amtszeit wiedergewählt werden. Die Amtszeit des Generaldirektors beträgt in der Regel fünf Jahre, kann jedoch in Ausnahmefällen kürzer sein, wenn der Rat dies mit Zweidrittelmehrheit beschliesst. Der Generaldirektor ist aufgrund eines Vertrags tätig, der vom Rat genehmigt und im Namen der Organisation vom Ratspräsidenten unterzeichnet wird.[^13]
 
 <sup>2.</sup> Der Generaldirektor ist dem Rat verantwortlich. Dem Generaldirektor obliegen die Verwaltungsarbeiten und die Geschäftsführung der Organisation gemäss dieser Satzung, der allgemeinen Politik und aufgrund der Beschlüsse des Rates sowie der von ihnen erlassenen Reglementen. Der Generaldirektor stellt Anträge im Hinblick auf die vom Rat zu ergreifenden Massnahmen.
 
@@ -162,21 +162,21 @@ Der Generaldirektor ernennt das Verwaltungspersonal gemäss dem vom Rat genehmig
 
 ###### Art. 15
 
-<sup>1.</sup> Bei der Erfüllung ihrer Aufgaben dürfen der Generaldirektor, der stellvertretende Generaldirektor und das Personal weder von einem Staat noch von einer sonstigen Stelle ausserhalb der Organisation Weisungen einholen oder annehmen. Sie müssen sich jeder Handlung enthalten, die mit ihrer Stellung als internationale Funktionäre unvereinbar ist.
+<sup>1.</sup> Bei der Erfüllung ihrer Aufgaben dürfen der Generaldirektor, die stellvertretenden Generaldirektoren und das Personal weder von einem Staat noch von einer sonstigen Stelle ausserhalb der Organisation Weisungen einholen oder annehmen. Sie müssen sich jeder Handlung enthalten, die mit ihrer Stellung als internationale Funktionäre unvereinbar ist.[^14]
 
-<sup>2.</sup> Jeder Mitgliedstaat verpflichtet sich, den ausschliesslich internationalen Charakter der Verantwortlichkeiten des Generaldirektors, des stellvertretenden Generaldirektors sowie des Personals zu würdigen und jede Beeinflussung in der Ausübung ihrer Aufgabe zu unterlassen.
+<sup>2.</sup> Jeder Mitgliedstaat verpflichtet sich, den ausschliesslich internationalen Charakter der Verantwortlichkeiten des Generaldirektors, der stellvertretenden Generaldirektoren sowie des Personals zu würdigen und jede Beeinflussung in der Ausübung ihrer Aufgabe zu unterlassen.[^15]
 
 <sup>3.</sup> Fähigkeiten, Kompetenz und Rechtschaffenheit gelten als wesentliche Voraussetzungen für die Anstellung und Beschäftigung des Personals; von besonderen Umständen abgesehen, muss dieses aus den Angehörigen der Mitgliedstaaten der Organisation rekrutiert werden, wobei der Grundsatz der gerechten geographischen Verteilung zu berücksichtigen ist.
 
-###### Art. 16
+###### Art. 16[^16]
 
-Der Generaldirektor wohnt allen Tagungen des Rates und der Nebenorgane bei oder lässt sich durch den stellvertretenden Generaldirektor oder einen anderen durch ihn bezeichneten Funktionär vertreten. Der Generaldirektor oder sein Vertreter kann sich an der Aussprache beteiligen, hat jedoch kein Stimmrecht.
+Der Generaldirektor wohnt allen Tagungen des Rates und der Nebenorgane bei oder lässt sich durch einen stellvertretenden Generaldirektor oder einen anderen durch ihn bezeichneten Funktionär vertreten. Der Generaldirektor oder sein Vertreter kann sich an der Aussprache beteiligen, hat jedoch kein Stimmrecht.
 
 ###### Art. 17
 
 Auf der ersten ordentlichen Tagung des Rates nach Ablauf jedes Haushaltsjahres legt der Generaldirektor dem Rat einen Bericht über die gesamte Tätigkeit der Organisation im verflossenen Jahr vor.
 
-# Kapitel VI[^12] Sitz
+# Kapitel VI[^17] Sitz
 
 ###### Art. 18
 
@@ -184,7 +184,7 @@ Auf der ersten ordentlichen Tagung des Rates nach Ablauf jedes Haushaltsjahres l
 
 <sup>2.</sup> Die Sitzungen des Rates finden in Genf statt, sofern nicht zwei Drittel der Mitglieder des Rates beschliessen, an einem anderen Ort zusammenzutreten.
 
-# Kapitel VII[^13] Finanzen
+# Kapitel VII[^18] Finanzen
 
 ###### Art. 19
 
@@ -212,7 +212,7 @@ Die zur Deckung der Ausgaben der Organisation erforderlichen Mittel werden aufge
 
 Der Rat stellt ein Finanzreglement auf.
 
-# Kapitel VIII[^14] Rechtsstellung
+# Kapitel VIII[^19] Rechtsstellung
 
 ###### Art. 22
 
@@ -222,11 +222,11 @@ Die Organisation besitzt Rechtspersönlichkeit. Sie verfügt über die zur Wahrn
 
 <sup>1.</sup> Die Organisation geniesst die zur Wahrnehmung ihrer Aufgaben und zur Verwirklichung ihrer Ziele erforderlichen Vorrechte und Immunitäten.
 
-<sup>2.</sup> Die Vertreter der Mitgliedstaaten, der Generaldirektor, der stellvertretende Generaldirektor und das Personal der Verwaltung geniessen ebenfalls die zur ungehinderten Wahrnehmung ihrer Aufgaben im Zusammenhang mit der Organisation erforderlichen Vorrechte und Immunitäten.
+<sup>2.</sup> Die Vertreter der Mitgliedstaaten, der Generaldirektor, die stellvertretenden Generaldirektoren und das Personal der Verwaltung geniessen ebenfalls die zur ungehinderten Wahrnehmung ihrer Aufgaben im Zusammenhang mit der Organisation erforderlichen Vorrechte und Immunitäten.[^20]
 
 <sup>3.</sup> Diese Vorrechte und Immunitäten werden in Abkommen zwischen der Organisation und den beteiligten Staaten oder durch andere von diesen Staaten getroffene Massnahmen festgelegt.
 
-# Kapitel IX[^15] Verschiedene Bestimmungen
+# Kapitel IX[^21] Verschiedene Bestimmungen
 
 ###### Art. 24
 
@@ -254,7 +254,7 @@ Die Organisation kann, unter Vorbehalt der Genehmigung durch zwei Drittel der Mi
 
 Der Rat kann mit Dreiviertelmehrheit seiner Mitglieder die Auflösung der Organisationen beschliessen.
 
-###### Art. 29[^16]
+###### Art. 29[^22]
 
 Diese Satzung tritt für diejenigen Mitgliedsregierungen des Zwischenstaatlichen Komitees für Europäische Auswanderung, die sie gemäss ihren verfassungsrechtlichen Verfahren angenommen haben, am Tage der ersten Sitzung des obenerwähnten Komitees in Kraft, nachdem:
 
@@ -263,7 +263,7 @@ Diese Satzung tritt für diejenigen Mitgliedsregierungen des Zwischenstaatlichen
 
 dem Direktor die Genehmigung der Satzung notifiziert haben.
 
-###### Art. 30[^17]
+###### Art. 30[^23]
 
 Die Mitgliedsregierungen des Zwischenstaatlichen Komitees für Europäische Auswanderung, die am Tage des Inkrafttretens dieser Satzung dem Direktor nicht deren Genehmigung notifiziert haben, können ein Jahr lang nach diesem Zeitpunkt Mitglieder des Komitees bleiben, sofern sie einen Beitrag an die Verwaltungskosten des Komitees im Sinne von Artikel 25 Absatz 2 leisten; während dieser Zeit behalten sie das Recht, die Satzung zu genehmigen.
 
@@ -313,6 +313,7 @@ Geltungsbereich am 5. Juni 2018
 | El Salvador | 25. November | 1968 | 25. November | 1968 |
 | Eritrea | 24. November | 2015 | 24. November | 2015 |
 | Estland | 30. November | 2004 | 30. November | 2004 |
+| Eswatini | 29. November | 2010 | 29. November | 2010 |
 | Fidschi | 26. November | 2013 | 26. November | 2013 |
 | Finnland | 26. November | 1991 | 26. November | 1991 |
 | Frankreich | 27. Mai | 1992 | 27. Mai | 1992 |
@@ -367,7 +368,6 @@ Geltungsbereich am 5. Juni 2018
 | Marshallinseln | 26. November | 2013 | 26. November | 2013 |
 | Mauretanien | 13. Juni | 2003 | 3. Juni | 2003 |
 | Mauritius | 8. Juni | 2006 | 8. Juni | 2006 |
-| Mazedonien | 19. Juni | 2014 | 19. Juni | 2014 |
 | Mexiko | 5. Juni | 2002 | 5. Juni | 2002 |
 | Mikronesien | 5. Dezember | 2011 | 5. Dezember | 2011 |
 | Moldau | 13. Juni | 2003 | 13. Juni | 2003 |
@@ -383,6 +383,7 @@ Geltungsbereich am 5. Juni 2018
 | Niederlande | 12. April | 1954 | 30. November | 1954 |
 | Niger | 4. Juni | 2004 | 4. Juni | 2004 |
 | Nigeria | 2. Dezember | 2002 | 2. Dezember | 2002 |
+| Nordmazedonien | 19. Juni | 2014 | 19. Juni | 2014 |
 | Norwegen | 26. November | 1954 | 30. November | 1954 |
 | Österreich | 25. Juni | 1954 | 30. November | 1954 |
 | Pakistan | 24. November | 1992 | 24. November | 1992 |
@@ -412,7 +413,6 @@ Geltungsbereich am 5. Juni 2018
 | Spanien | 8. Juni | 2006 | 8. Juni | 2006 |
 | Sri Lanka | 27. November | 1990 | 27. November | 1990 |
 | Sudan | 23. November | 1998 | 23. November | 1998 |
-| Swasiland | 29. November | 2010 | 29. November | 2010 |
 | St. Kitts und Nevis | 24. November | 2015 | 24. November | 2015 |
 | St. Lucia | 24. November | 2015 | 24. November | 2015 |
 | St. Vincent und die Grenadinen | 27. November | 2012 | 27. November | 2012 |
@@ -454,9 +454,15 @@ Geltungsbereich am 5. Juni 2018
 [^9]: Bereinigt gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
 [^10]: Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
 [^11]: Bereinigt gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
-[^12]: Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
-[^13]: Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
-[^14]: Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
-[^15]: Bereinigt gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
-[^16]: Die Artikel 29 und 30 wurden bei Inkrafttreten der Satzung am 30. November 1954 durchgeführt.
-[^17]: Die Artikel 29 und 30 wurden bei Inkrafttreten der Satzung am 30. November 1954 durchgeführt.
+[^12]: Fassung gemäss Anhang der Resolution des Rats vom 28. Okt. 2020, in Kraft getreten am 28. Okt. 2020 (AS 2021 267).
+[^13]: Fassung gemäss Anhang der Resolution des Rats vom 28. Okt. 2020, in Kraft getreten am 28. Okt. 2020 (AS 2021 267).
+[^14]: Fassung gemäss Anhang der Resolution des Rats vom 28. Okt. 2020, in Kraft getreten am 28. Okt. 2020 (AS 2021 267).
+[^15]: Fassung gemäss Anhang der Resolution des Rats vom 28. Okt. 2020, in Kraft getreten am 28. Okt. 2020 (AS 2021 267).
+[^16]: Fassung gemäss Anhang der Resolution des Rats vom 28. Okt. 2020, in Kraft getreten am 28. Okt. 2020 (AS 2021 267).
+[^17]: Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
+[^18]: Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
+[^19]: Fassung gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
+[^20]: Fassung gemäss Anhang der Resolution des Rats vom 28. Okt. 2020, in Kraft getreten am 28. Okt. 2020 (AS 2021 267).
+[^21]: Bereinigt gemäss Anhang der Resolution des Rats vom 24. Nov. 1998, von der BVers genehmigt am 21. Juni 2013 und in Kraft getreten am 21. Nov. 2013 (AS 2014 739 737; BBl 2012 9161).
+[^22]: Die Artikel 29 und 30 wurden bei Inkrafttreten der Satzung am 30. November 1954 durchgeführt.
+[^23]: Die Artikel 29 und 30 wurden bei Inkrafttreten der Satzung am 30. November 1954 durchgeführt.
