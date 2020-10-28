@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201012/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201012-en-pdf-a.pdf"
+version: "2020-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201029/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201029-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 12 October 2020)
+of 2 July 2020 (Status as of 29 October 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -66,8 +66,10 @@ Country or area with an increased risk of infection
 
 one of the following requirements is satisfied:
 
-a.3 The number of new infections in the country or area concerned in the past 14
-days is more than 60 per 100 000 persons, and this number is not due to specific incidents or cases occurring in a narrowly defined geographical area.
+a.3 In the past 14 days the number of new infections per 100 000 persons in the
+country or area concerned is more than 60 higher than in Switzerland, and
+this number is not due to specific incidents or cases occurring in a narrowly
+defined geographical area.
 b.
 
 The available information from the country or area concerned does not allow
@@ -96,6 +98,7 @@ Exceptions to the quarantine requirement
 cle 2:
 
 3
+
 4
 5
 6
@@ -113,14 +116,11 @@ persons whose work is essential to maintain:
 1. the efficiency of the health service,
 2. public security and order,
 3. the efficiency of institutional beneficiaries as defined in Article 2 paragraph 1 of the Host State Act of 22 June 20075,
-4.6 Switzerland’s diplomatic and consular relations;
+6
+4. Switzerland’s diplomatic and consular relations;
 
-c.
-
-persons who in the course of their professional activities for rail, bus, shipping or airline companies transport passengers across borders and in doing
-so have spent time in a country or area with an increased risk of infection;
-Amended by No I of the O of 11 Sept. 2020, in force since 14 Sept. 2020
-(AS 2020 3699).
+Amended by No I of the O of 28 Oct. 2020 (Redefining States and Areas with an Increased Rate of Infection; Exceptions from the Quarantine Requirement), in force since
+29 Oct. 2020 (AS 2020 4513).
 Inserted by No I of the O of 11 Sept. 2020, in force since 14 Sept. 2020
 (AS 2020 3699).
 SR 192.12
@@ -129,12 +129,14 @@ Inserted by No I of the O of 12 Aug. 2020 (Diplomats), in force since 15 Aug. 20
 
 COVID-19 Ordinance on International Passenger Transport Measures
 
+c.
+
 818.101.27
 
-d.
+persons who in the course of their professional activities for rail, bus, shipping or airline companies transport passengers across borders and in doing
+so have spent time in a country or area with an increased risk of infection;
 
-persons who for compelling professional or medical reasons enter Switzerland every day or for up to 5 days and whose visit cannot be postponed;
-
+d.7 persons who enter Switzerland for compelling professional or medical reasons and whose visit cannot be postponed;
 e.
 
 persons who as transit passengers have stayed less than 24 hours in a country
@@ -145,16 +147,15 @@ f.
 persons who enter Switzerland for the purpose of transiting the country and
 who intend and are able to travel on directly to another country;
 
-g.7 persons who re-enter Switzerland after participating in an event in a country
+g.8 persons who re-enter Switzerland after participating in an event in a country
 or area with an increased risk of infection, provided they prove that their
 participation and stay took place in compliance with a specific precautionary
 measures plan; participating in an event includes in particular participating,
 normally in a professional capacity, in a sports competition or cultural event,
 or in a professional conference;
-h.8 persons who re-enter Switzerland after a stay of up to 5 days for compelling
-professional or medical reasons which could not be postponed in a country
-or area with an increased risk of infection, provided they prove that a precautionary measures plan for the stay in the country or area concerned was
-drawn up and implemented.
+h.9 persons who re-enter Switzerland after a stay in a country or area with an
+increased risk of infection for compelling professional or medical reasons
+which could not be postponed.
 2 The employer shall verify and certify that entering Switzerland is essential in terms
 
 of paragraph 1 letter b.
@@ -176,135 +177,55 @@ Art. 6
 Amendment of other legislation
 
 The following enactments are amended as follows:
-...9
-Art. 7
-
-Commencement
-
-This Ordinance comes into force on 6 July 2020 at 00.00.
+...10
 
 7
+
 8
 9
 
-Inserted by No I of the O of 11 Sept. 2020, in force since 14 Sept. 2020
-(AS 2020 3699).
-Inserted by No I of the O of 11 Sept. 2020, in force since 14 Sept. 2020
-(AS 2020 3699).
+10
+
+Amended by No I of the O of 28 Oct. 2020 (Redefining States and Areas with an Increased Rate of Infection; Exceptions from the Quarantine Requirement), in force since
+29 Oct. 2020 (AS 2020 4513).
+Inserted by No I of the O of 11 Sept. 2020, in force since 14 Sept. 2020 (AS 2020 3699).
+Inserted by No I of the O of 11 Sept. 2020, in force since 14 Sept. 2020 (AS 2020 3699).
+Amended by No I of the O of 28 Oct. 2020 (Redefining States and Areas with an Increased Rate of Infection; Exceptions from the Quarantine Requirement), in force since
+29 Oct. 2020 (AS 2020 4513).
 The amendments may be consulted under AS 2020 2737.
 
 3
 
 818.101.27
+Art. 7
 
 Disease Control
 
-Annex10
-(Art. 3 para. 2)
+Commencement
 
-List of the states and areas with an increased risk of infection
-1. States and areas11
-Albania
-Andorra
-Argentina
-Armenia
-Bahamas
-Bahrain
-Belgium
-Belize
-Bosnia and Herzegovina
-Brazil
-Canada
-Cape Verde
-Chile
-Colombia
-Costa Rica
-Croatia
-Czech Republic
-Denmark
-Ecuador
-Georgia
-Guyana
-Honduras
-Hungary
-Iceland
-India
-Iran
-10
-11
+This Ordinance comes into force on 6 July 2020 at 00.00.
 
 4
-
-Amended by No I of the FDHA O of 9 Oct. 2020, in force since 12 Oct. 2020
-(AS 2020 3977).
-If a state is on the list, this includes all its areas, islands and overseas territories, even if
-these are not separately listed.
 
 COVID-19 Ordinance on International Passenger Transport Measures
 
 818.101.27
+Annex11
+(Art. 3 para. 2)
 
-Iraq
-Ireland
-Israel
-Jamaica
-Jordan
-Kuwait
-Lebanon
-Libya
-Luxembourg
-Maldives
-Malta
-Moldova
-Monaco
-Montenegro
-Morocco
-Nepal
-Netherlands
-North Macedonia
-Occupied Palestinian Territory
-Oman
-Panama
-Paraguay
-Peru
-Portugal
-Qatar
-Romania
-Russia
-Slovakia
-Slovenia
-Spain
-Tunisia
-Ukraine
-United Arab Emirates
-United Kingdom
-5
-
-818.101.27
-United States of America
+List of the states and areas with an increased risk of infection
+1. States and areas12
+Andorra
+Armenia
+Belgium
+Czech Republic
 
 2. Areas in neighbouring countries
-Areas in Germany:
-–
-
-State of Berlin
-
-–
-
-State of Hamburg
-
 Areas in France:
-–
 
-Brittany Region
+11
 
-–
-
-Centre-Val de Loire Region
-
-–
-
-Corsica Region
+12
 
 –
 
@@ -316,105 +237,17 @@ Hauts-de-France Region
 
 –
 
-Normandy Region
-
-–
-
-Nouvelle-Aquitaine Region
-
-–
-
-Occitanie Region
-
-–
-
-Pays de la Loire Region
-
-–
-
-Provence-Alpes-Côte d’Azur Region
-
-–
-
-Overseas territory of French Guyana
-
-–
-
-Overseas territory of Guadeloupe
-
-–
-
 Overseas territory of French Polynesia
 
-–
+Amended by No II of the O of 28 Oct. 2020 (Redefining States and Areas with an Increased Rate of Infection; Exceptions from the Quarantine Requirement), in force since
+29 Oct. 2020 (AS 2020 4513).
+If a state is on the list, this includes all its areas, islands and overseas territories, even if
+these are not separately listed.
 
-Overseas territory of La Réunion
+5
 
-–
+818.101.27
 
-Overseas territory of Martinique
-
-–
-
-Overseas territory of Mayotte
-
-–
-
-Overseas territory of Saint-Barthélemy
-
-–
-
-Overseas territory of Saint-Martin
-
-Areas in Italy:
-–
-
-Campania Region
-
-–
-
-Liguria Region
-
-–
-
-Sardinia Region
-
-–
-
-Veneto Region
-
-Areas in Austria:
-–
 6
-
-State of Burgenland
-
-Disease Control
-
-COVID-19 Ordinance on International Passenger Transport Measures
-
-–
-
-State of Niederösterreich
-
-–
-
-State of Oberösterreich
-
-–
-
-State of Salzburg
-
-–
-
-State of Vienna
-
-818.101.27
-
-7
-
-818.101.27
-
-8
 
 Disease Control
