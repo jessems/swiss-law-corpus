@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2020-05-28"
-source: "https://www.lexfind.ch/tolv/188782/de"
+version: "2020-10-29"
+source: "https://www.lexfind.ch/tolv/191890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -82,7 +82,7 @@ Naherholungsgebiet
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 28. Mai 2020
+Kantonsratsbeschlüsse bis: 29. Oktober 2020
 Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 6. September 2018
 
 C
@@ -461,7 +461,7 @@ Daten der Nachbarkantone (Stand 2013): © Kantone Aargau, Luzern, Schwyz, Züric
 Die dargestellten Inhalte der Nachbarkantone dienen zur Information und entsprechen sinngemäss etwa den Bezeichnungen
 in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen und regionalen Richtplänen der Nachbarkantone zu entnehmen. Die Richtplaninhalte der Nachbarkantone sind nicht vollständig dargestellt.
 Alle Angaben ohne Gewähr.
-Kartendaten: SMR25, SMR100; Reproduziert mit Bewilligung von swisstopo (BA100134).
+Kartendaten: SMR25, SMR100; reproduziert mit Bewilligung von swisstopo (BA100134).
 Nachführungsstand der Landeskarte 1:25'000:
 
 U
@@ -507,7 +507,7 @@ V
 
 1000
 
-© Amt für Raum und Verkehr | Druckdatum 8. Juni 2020 | wa
+© Amt für Raum und Verkehr | Druckdatum 3. November2020 | wa
 
 680000
 
