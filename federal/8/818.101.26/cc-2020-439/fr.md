@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2020-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201019-fr-pdf-a.pdf"
+version: "2020-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201029/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201029-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière
 (Ordonnance COVID-19 situation particulière)
-du 19 juin 2020 (Etat le 19 octobre 2020)
+du 19 juin 2020 (Etat le 29 octobre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 6, al. 2, let. a et b, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -66,10 +66,12 @@ comment nous protéger
 1
 
 818.101.26
+Art. 3a4
 
 Lutte contre les maladies
 
-Art. 3a4 Voyageurs dans les transports publics
+Voyageurs dans les transports publics
+
 1 Les voyageurs dans les véhicules de transports publics comme les trains, les trams,
 
 les bus, les bateaux, les aéronefs et les remontées mécaniques doivent porter un
@@ -97,16 +99,15 @@ l’aviation6, utilisés pour le trafic de lignes ou charter.
 
 Art. 3b7
 
-Personnes dans les espaces clos accessibles au public des
-installations et des établissements ainsi que dans les zones d’accès
-aux transports publics
+Personnes dans les espaces accessibles au public des installations et
+des établissements et dans les zones d’accès aux transports publics
 
-1 Les personnes se trouvant dans les espaces clos accessibles au public des installa-
+1 Toute personne se trouvant dans les espaces clos et extérieurs accessibles au public
 
-tions et des établissements ainsi que dans les zones d’attente des gares, des arrêts de
-bus et de tram, dans les gares, les aéroports ou d’autres points d’accès aux transports
-publics doivent porter un masque facial.
-2 Les personnes suivantes sont exemptées de l’obligation visée à l’al. 1:
+des installations et des établissements, y compris les marchés, ainsi que dans les
+zones d’attente des gares, des arrêts de bus et de tram, dans les gares, les aéroports
+ou d’autres zones d’accès aux transports publics doit porter un masque facial.
+2 Les personnes suivantes sont exemptées de cette obligation:
 
 4
 
@@ -122,27 +123,30 @@ les enfants de moins de 12 ans;
 
 b.
 
-les personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales;
+les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, notamment médicales;
 
 c.
 
-les clients dans les établissements de restauration, les bars, les boîtes de nuit,
-les discothèques et les salles de danse, s’ils sont assis à une table;
+les personnes dans les structures d’accueil extrafamilial, dans la mesure où
+le port d’un masque facial complique considérablement la prise en charge;
 
 d.
 
-les personnes faisant l’objet d’une prestation médicale ou cosmétique au visage;
+les clients dans les établissements de restauration, les bars et les boîtes de
+nuit s’ils sont assis à table;
 
 e.
 
-les membres du personnel, dans la mesure où d’autres mesures de protection
-efficaces sont prises, comme l’installation de séparations adéquates;
+les personnes faisant l’objet d’une prestation médicale ou cosmétique au visage;
 
 Introduit par le ch. I de l’O du 2 juil. 2020 (RO 2020 2735). Nouvelle teneur selon le ch. I
 de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
 SR 745.1
 RS 748.0
-Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
+Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du
+28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements
+accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 
 O COVID-19 situation particulière
 
@@ -150,40 +154,30 @@ f.
 
 818.101.26
 
-les personnes qui se produisent devant un public, telles que les artistes ou les
-sportifs, lorsque le port d’un masque n’est pas possible en raison du type
-d’activité.
+les personnes qui se produisent devant un public, notamment les orateurs,
+ainsi que les sportifs et les artistes conformément aux art. 6e et 6f.
 
-3 Dans
+Art. 3c8
 
-les installations et établissements suivants, l’obligation visée à l’al. 1
-s’applique uniquement lorsqu’elle est prévue dans le plan de protection visé à
-l’art. 4:
+Mesures dans l’espace public9
+
+1 Les rassemblements de plus de 15 personnes dans l’espace public, en particulier
+
+sur les places publiques, sur les promenades et dans les parcs sont interdits.
+2 Toute personne est tenue de porter un masque dans les domaines suivants de
+
+l’espace public:
 a.
 
-les structures d’accueil extrafamilial;
+les zones animées des centres urbains ou des villages dans lesquelles des
+piétons circulent;
 
 b.
 
-les écoles obligatoires, les établissements de formation des degrés secondaire II et tertiaire ainsi que les salles de cours d’autres établissements de
-formation où le port d’un masque rend le cours difficile en raison du type
-d’activité;
+les autres domaines de l’espace public, dès que la concentration de personnes présentes ne permet pas de respecter la distance requise.10
 
-c.
-
-les zones d’entraînement des salles de sport et de fitness;
-
-4 L’obligation de porter un masque facial visée à l’al. 1 ne modifie en rien les autres
-
-mesures prévues dans les plans de protection des exploitants et des organisateurs
-conformément aux art. 4 à 6a. En particulier, la distance requise doit être respectée
-dans la mesure du possible même en cas de port d’un masque.
-Art. 3c8
-
-Interdiction de rassemblements dans l’espace public
-
-Les rassemblements de plus de 15 personnes dans l’espace public, en particulier sur
-les places publiques, sur les promenades et dans les parcs sont interdits.
+3 Les exceptions prévues à l’art. 3b, al. 2, let. a et b, s’appliquent à l’obligation visée
+à l’al. 2.11
 
 Section 3
 Mesures visant les installations, les établissements et les manifestations
@@ -196,29 +190,50 @@ Plan de protection
 
 les établissements de formation, et les organisateurs de manifestations élaborent et
 mettent en œuvre un plan de protection.
-2 Les prescriptions suivantes s’appliquent:
+2 Le plan de protection est soumis aux règles suivantes:
 
 8
+9
+
+10
+
+11
 
 a.
 
-le plan de protection doit prévoir, pour l’installation, l’établissement ou la
-manifestation, des mesures en matière d’hygiène et de distance; il est possible de ne pas respecter la distance si des mesures de protection appropriées
-sont prévues, comme le port d’un masque facial ou la présence de séparations adéquates;
+il doit prévoir, pour l’installation, l’établissement ou la manifestation, des
+mesures en matière d’hygiène et de distance;
 
 b.
 
-si le type d’activité, les particularités des lieux ou des raisons d’exploitation
-ou économiques ne permettent ni de maintenir la distance requise, ni de
-prendre des mesures de protection pendant un certain temps, il doit être prévu de collecter les coordonnées des personnes présentes au sens de l’art. 5.
+il doit prévoir des mesures garantissant le respect de l’obligation de porter
+un masque facial conformément à l’art. 3b;
 
+c.
+
+il doit prévoir des mesures limitant l’accès à l’installation, à l’établissement
+ou à la manifestation de manière à ce que la distance requise soit respectée;
+cela ne s’applique pas à l’accès aux véhicules des transports publics;
 Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 
 3
 
 818.101.26
+d.
 
 Lutte contre les maladies
+
+en présence de personnes exemptées de l’obligation de porter un masque facial en vertu de l’art. 3b, al. 2, 6e ou 6f, il est impératif de respecter la distance requise ou de prendre d’autres mesures de protection efficaces, comme
+l’installation de séparations adéquates; si cela n’est pas possible en raison du
+type d’activité ou des particularités des lieux, la collecte des coordonnées
+des personnes présentes au sens de l’art. 5 doit être prévue.12
 
 3 Les prescriptions visées à l’al. 2 sont détaillées en annexe. En accord avec le
 
@@ -238,239 +253,243 @@ l’annexe, ch. 4, les personnes concernées doivent être informées de cette c
 du but de l’utilisation des données. Si les coordonnées visées sont déjà connues,
 notamment dans un établissement de formation ou une manifestation privée,
 l’information porte uniquement sur le but de l’utilisation des données.
-2 Les coordonnées sont immédiatement transmises au service cantonal compétent
-qui en fait la demande aux fins d’identification et d’information des personnes
-présumées infectées au sens de l’art. 33 LEp.9
+2 Les coordonnées doivent être immédiatement transmises par voie élecronique au
+
+service cantonal compétent qui en fait la demande, aux fins d’identification et
+d’information des personnes présumées infectées au sens de l’art. 33 LEp.13
 3 Les coordonnées collectées ne peuvent pas être utilisées à d’autres fins; elles sont
 
 conservées durant les 14 jours suivant la manifestation ou la visite de l’installation
 ou de l’établissement puis sont immédiatement détruites.
-Art. 5a10
+Art. 5a14
 
-Consommation d’aliments ou de boissons
+Dispositions particulières pour les établissements de restauration,
+les bars, les boîtes de nuit, les discothèques et les salles de danse
 
-Dans les établissements de restauration, les bars, les boîtes de nuit, les discothèques
-et les salles de danse, les aliments et les boissons ne peuvent être consommés qu’aux
-places assises.
-Art. 611
-
-Dispositions particulières pour les manifestations de 1000 personnes
-au plus
-
-1 Si, pour des manifestations de plus de 100 et de 1000 visiteurs ou personnes impli-
-
-quées au plus, les coordonnées sont collectées en vertu de l’art. 4, al. 2, let. b, ces
-visiteurs et personnes impliquées doivent être répartis dans des secteurs de
-100 personnes au plus.
-2 Pour les manifestations dans le cercle de la famille ou des amis (manifestations
-privées), auxquelles plus de 15 et 100 personnes au plus participent sur invitation,
-seules les dispositions suivantes s’appliquent:
-
-a.
-
-9
-10
-11
-
-4
-
-l’organisateur doit:
-1. collecter les coordonnées des participants en vertu de l’art. 5,
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 2020 (Grandes manifestations), en vigueur
-depuis le 1er oct. 2020 (RO 2020 3679).
-Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque;
-recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020
-(RO 2020 4159).
-
-O COVID-19 situation particulière
-
-2.
-
-818.101.26
-
-garantir le respect des mesures prévues aux let. b et c;
-
-b.
-
-les aliments et les boissons ne peuvent être consommés qu’aux places assises;
-
-c.
-
-les participants doivent porter un masque facial à moins qu’ils ne soient assis
-à leur place pour consommer des aliments ou des boissons; au surplus, les
-exceptions visées à l’art. 3b, al. 2, let. a, b et f, s’appliquent.
-
-3 Les manifestations privées de plus de 100 personnes sont soumises à l’obligation
-d’élaborer et de mettre en œuvre un plan de protection conformément à l’art. 4 et ne
-peuvent avoir lieu que dans des installations et des établissements accessibles au
-public.
-4 Pour les manifestations de 15 personnes au plus, qu’elles soient privées ou non,
-seul l’art. 3 s’applique.
-
-Art. 6a12
-
-Dispositions particulières pour les grandes manifestations
-
-1 L’organisation d’une manifestation comptant plus de 1000 visiteurs ou personnes
-
-impliquées (grande manifestation) est soumise à l’autorisation de l’autorité cantonale compétente.
-2 Pour les grandes manifestations, les personnes présentes dans la zone des specta-
-
-teurs sont tenues de s’asseoir. Les places assises doivent être attribuées individuellement aux visiteurs. Pour les manifestations à ciel ouvert, les cantons peuvent
-exceptionnellement autoriser des places debout dans certaines zones de spectateurs,
-notamment celles en plein air, pour autant qu’elles soient divisées en secteurs et
-assorties de mesures de protection supplémentaires.
-3 L’autorisation est octroyée:
-
-a.
-
-si la situation épidémiologique dans le canton ou dans la région concernée
-permet l’organisation de la manifestation;
-
-b.
-
-si le canton dispose des capacités nécessaires pour identifier et informer les
-personnes présumées infectées, conformément à l’art. 33 LEp, et
-
-c.
-
-si l’organisateur présente un plan de protection au sens de l’art. 4, basé sur
-une analyse des risques induits par la manifestation et prévoyant les mesures
-nécessaires.
-
-4 Une autorisation unique peut être demandée pour l’organisation répétée de plusieurs manifestations de même nature dans une même installation.
-5 Les cantons révoquent l’autorisation accordée ou émettent des restrictions supplé-
-
-mentaires:
-a.
+1 Pour les établissements de restauration, les bars et les boîtes de nuit, les règles
+suivantes s’appliquent en sus du plan de protection visé à l’art. 4:
 
 12
 
-si la situation épidémiologique se détériore au point que la manifestation ne
-peut plus avoir lieu, notamment parce qu’il n’est plus possible de garantir les
-capacités exigées à l’al. 3, let. b, ou
+13
 
-Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations), en vigueur depuis le
-1er oct. 2020 (RO 2020 3679).
+14
+
+4
+
+a.
+
+les clients sont tenus de s’asseoir; les aliments et les boissons, en particulier,
+ne peuvent être consommés qu’aux places assises;
+
+b.
+
+les établissements doivent demeurer fermés entre 23 h 00 et 6 h 00;
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du
+28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements
+accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+
+O COVID-19 situation particulière
+
+818.101.26
+
+c.
+
+la taille des groupes ne peut excéder 4 clients par table; cette règle ne
+s’applique pas aux parents avec leurs enfants ni aux cantines et aux structures de jour des écoles obligatoires;
+
+d.
+
+les restaurants d’entreprises peuvent servir exclusivement le personnel travaillant dans l’entreprise concernée; les cantines et les structures de jour des
+écoles obligatoires, exclusivement les élèves, les membres du corps enseignant et les employés de l’école.
+
+2 L’exploitation de discothèques et de salles de danse ainsi que l’organisation de
+
+spectacles de danse sont interdites.
+Art. 615
+
+Dispositions particulières pour les manifestations
+
+1 Il est interdit d’organiser des manifestations de plus de 50 personnes. Ne sont pas
+
+incluses dans ce nombre ni les personnes qui participent à la manifestation dans le
+cadre de leur activité professionnelle ni celles qui contribuent à son organisation.
+2 Les manifestations organisées dans le cercle familial et entre amis (manifestations
+
+privées) qui n’ont pas lieu dans des installations et des établissements accessibles au
+public sont limitées à 10 personnes. L’obligation d’élaborer et de mettre en œuvre
+un plan de protection ne s’applique pas.
+3 L’organisation de foires et de marchés dans des espaces clos est interdite.
+
+Art. 6a et 6b16
+Art. 6c17
+
+Dispositions particulières pour les assemblées de corporations
+politiques, les manifestations politiques ou de la société civile et
+les récoltes de signatures
+
+1 Le nombre de personnes n’est pas limité pour les manifestations suivantes:
+
+15
+
+16
+
+17
+
+18
+
+a.
+
+les assemblées législatives aux niveaux fédéral, cantonal et communal;
+
+b.
+
+les assemblées de corporation de droit public ne pouvant être reportées;
+
+c.
+
+les assemblées nécessaires à l’accomplissement des fonctions officielles des
+bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur
+l’État hôte18.
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Introduits par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679).
+Abrogés par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi
+que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+RS 192.12
 
 5
 
 818.101.26
-b.
 
 Lutte contre les maladies
 
-si un organisateur de plusieurs manifestations de même nature n’a pas respecté lors d’une manifestation précédente les mesures prévues dans le plan
-de protection et qu’il ne peut pas garantir que les mesures seront respectées à
-l’avenir.
+2 Les art. 4 à 6 ne s’appliquent ni aux manifestations politiques ou de la société
 
-6 Les associations professionnelles nationales peuvent soumettre leur plan de protection au service fédéral concerné pour avis.
+civile ni aux récoltes de signatures. Les participants sont tenus de porter un masque
+facial; les exceptions prévues à l’art. 3b, al. 2, let. a et b, s’appliquent toutefois.
+Art. 6d19
+Art. 6e20
 
-Art. 6b13
+Dispositions particulières pour le domaine du sport
 
-Prescriptions supplémentaires pour les matchs des ligues
-professionnelles
+1 Dans le domaine du sport, les activités sportives suivantes, notamment les activités
 
-Pour les matchs des équipes appartenant à une ligue majoritairement professionnelle
-qui rassemblent plus de 1000 spectateurs, le plan de protection visé à l’art. 6a, al. 3,
-let. c, prévoit les points suivants:
-
-13
-
-6
-
+d’entraînement et les compétitions, sont autorisées dans les installations et les établissements accessibles au public ainsi qu’en plein air:
 a.
 
-les flux de personnes, notamment aux accès, dans les espaces de pause et
-dans les sanitaires, doivent être organisés dans l’espace et dans le temps de
-telle sorte que la distance requise puisse être respectée dans la mesure du
-possible; l’aménagement de la zone d’accès devant le stade doit être organisé en concertation avec les forces de sécurité et les entreprises de transport
-locales;
+les activités sportives d’enfants et d’adolescents de moins de 16 ans, à
+l’exception des compétitions;
 
 b.
 
-la zone des spectateurs est complètement séparée de la zone de jeu;
+les activités sportives qui n’impliquent pas de contact physique exercées à
+titre individuel et en groupes d’au maximum 15 personnes ayant plus de 16
+ans:
+1. dans les lieux clos: si les personnes concernées portent un masque facial et respectent la distance requise; elles peuvent renoncer au masque
+dans de grands locaux, pour autant que des règles supplémentaires en
+matière de distance et la limitation des capacités soient appliquées,
+2. en plein air: si les personnes concernées portent un masque facial ou
+respectent la distance requise;
 
 c.
 
-les spectateurs et le personnel en contact avec les spectateurs ont l’obligation
-de porter un masque facial dans le stade et dans la zone d’accès au stade,
-sauf durant le temps nécessaire à la consommation d’aliments ou de boissons; sont par ailleurs dispensés de cette obligation:
-1. les enfants de moins de 12 ans,
-2. les spectateurs pouvant attester qu’ils ne peuvent pas porter de masque
-pour des raisons spécifiques, notamment médicales;
+les activités d’entraînement et les compétitions de sportifs de haut niveau
+appartenant à l’un des cadres nationaux d’une fédération sportive nationale
+et s’entraînant à titre individuel, en groupes d’au maximum 15 personnes ou
+dans des équipes de compétition fixes;
 
 d.
 
-les règles ci-après s’appliquent pour les places des spectateurs:
-1. l’autorité compétente détermine la proportion maximale des sièges disponibles qui peuvent être occupés, en tenant compte des conditions locales, du plan de protection applicable dans le cas particulier et de la situation épidémiologique; cette proportion ne peut excéder deux tiers de
-tous les sièges disponibles,
-2. les spectateurs sont tenus de s’asseoir; les places assises doivent leur
-être attribuées individuellement;
+les activités d’entraînement et matches d’équipes appartenant à une ligue
+majoritairement professionnelle.
 
-e.
+2 Pour les activités sportives en groupes d’au maximum 5 personnes au sens de
 
-l’offre de restauration obéit aux règles suivantes:
-1. les spectateurs ne peuvent consommer des boissons ou des repas qu’aux
-places assises prévues dans les locaux de restauration et à la place assise qui leur a été attribuée,
+l’al. 1, let. a et b, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas
+obligatoire.
+Art. 6f21
 
-Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations), en vigueur depuis le
-1er oct. 2020 (RO 2020 3679).
+Dispositions particulières pour le domaine de la culture
+
+1 L’exploitation
+
+des musées et des galeries, des bibliothèques, des archives et
+d’institutions culturelles comparables ne requiert que le plan de protection prévu à
+l’art. 4.
+
+19
+20
+
+21
+
+6
+
+Entre en vigueur le 2 nov. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 
 O COVID-19 situation particulière
 
-2.
-
 818.101.26
 
-l’autorité compétente limite la vente et la consommation de boissons alcoolisées dans une mesure suffisante pour garantir que le respect par les
-spectateurs du plan de protection ne sera pas mis en péril;
+2 Dans le domaine de la culture, les activités suivantes, y compris l’utilisation des
 
-f.
-
-il est interdit de vendre ou de donner des contingents de places aux supporters de l’équipe invitée;
-
-g.
-
-le personnel en contact avec les spectateurs est formé à la mise en œuvre des
-mesures;
-
-h.
-
-les spectateurs sont régulièrement informés des mesures en vigueur, en particulier par des affiches, des projections vidéo et des messages vocaux répétés;
-
-i.
-
-la marche à suivre en cas d’infection présumée ou avérée touchant les spectateurs est définie en concertation avec les autorités cantonales compétentes;
-
-j.
-
-des mesures appropriées sont prévues pour le cas où des spectateurs contreviendraient aux dispositions du plan de protection.
-
-Art. 6c14
-
-Dispositions particulières pour les manifestations politiques ou de la
-société civile
-
-Les art. 4 à 6a ne s’appliquent pas aux manifestations politiques ou de la société
-civile. Les participants sont uniquement tenus de porter un masque facial; sont
-dispensés de cette obligation:
+installations et établissements nécessaires à cette fin, sont autorisées:
 a.
 
-les enfants de moins de 12 ans;
+dans le domaine non professionnel:
+1. les activités d’enfants et d’adolescents de moins de 16 ans,
+2. les répétitions effectuées à titre individuel après 16 ans,
+3. les spectacles individuels ainsi que les répétitions et les spectacles en
+groupes d’au maximum 15 personnes de plus de 16 ans si les personnes
+concernées portent un masque facial et respectent la distance requise;
+elles peuvent renoncer au masque dans de grands locaux, pour autant
+que des règles supplémentaires en matière de distance et la limitation
+des capacités soient appliquées;
 
 b.
 
-les participants pouvant attester qu’ils ne peuvent pas porter de masque pour
-des raisons spécifiques, notamment médicales.
+dans le domaine professionnel: les répétitions et spectacles d’artistes ou
+d’ensembles.
+
+3 Les activités exercées par des chœurs ou impliquant des chanteurs sont soumises
+
+aux règles suivantes:
+a.
+
+dans le domaine non professionnel, l’organisation de répétitions et de représentations est interdite;
+
+b.
+
+dans le domaine professionnel:
+1. l’organisation de représentations impliquant des chœurs est interdite,
+2. l’organisation de répétitions et de représentations impliquant des chanteurs n’est admise que si le plan de protection prévoit des mesures de
+protection spécifiques.
+
+4 Pour les manifestations en groupes d’au maximum 5 personnes au sens de l’al. 2,
+let. a, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas obligatoire.
 
 Art. 7
 
 Allégements accordés par les cantons
 
 L’autorité cantonale compétente peut autoriser des allègements par rapport aux
-prescriptions visées à l’art. 4, al. 2 à 4, et aux art. 5, 5a et 6 si:15
+règles visées à l’art. 4, al. 2 à 4, et aux art. 5 à 6f si:22
 a.
 
 des intérêts publics prépondérants l’exigent, et
@@ -489,14 +508,12 @@ Mesures supplémentaires des cantons
 
 LEp augmente de telle manière que cette mesure n’est pas réalisable, le canton peut
 prévoir de limiter temporairement et de manière plus stricte que prescrit dans la
-14
-15
 
-Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations), en vigueur depuis le
-1er oct. 2020 (RO 2020 3679).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque;
-recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020
-(RO 2020 4159).
+22
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 
 7
 
@@ -541,11 +558,44 @@ Mesures de prévention
 
 l’OFSP en matière d’hygiène et de distance. À cette fin, les mesures correspondantes
 doivent être prévues et mises en œuvre.
-2 Si la distance recommandée ne peut pas être respectée, des mesures doivent être
-prises pour appliquer le principe STOP (substitution, technique, organisation, personnel) et notamment recourir au télétravail, à la séparation physique, à la séparation
-des équipes ou au port de masques faciaux.
+1bis Dans les espaces clos, tous les employés sont tenus de porter un masque facial;
+
+cette obligation ne s’applique pas:
+a.
+
+dans les espaces de travail où la distance entre les postes de travail peut être
+respectée, notamment dans des espaces cloisonnés;
+
+b.
+
+aux activités pour lesquelles le port d’un masque est impossible pour des raisons de sécurité ou à cause du type d’activité concerné;
+
+c.
+
+aux personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales.23
+
+2 L’employeur prend d’autres mesures en vertu du principe STOP (substitution,
+technique, organisation, personnel), notamment la mise en place de séparations
+physiques, la séparation des équipes ou le port d’un masque facial dans les espaces
+extérieurs et les véhicules.24
+23
+
+24
+
+8
+
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+
+O COVID-19 situation particulière
+
+818.101.26
+
 3 L’employeur respecte les recommandations de l’OFSP concernant la possibilité
-pour les employés de remplir leurs obligations professionnelles à domicile16.17
+pour les employés de remplir leurs obligations professionnelles à domicile25.26
 
 Art. 11
 
@@ -553,27 +603,8 @@ Exécution, contrôles et obligations de collaborer
 
 1 En application des dispositions relatives à la protection de la santé fixées à l’art. 6
 
-de la loi du 13 mars 1964 sur le travail18, l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents19.
-16
-
-17
-18
-19
-
-8
-
-Consultables sous www.ofsp.admin.ch > Maladies > Maladies infectieuses: flambées,
-épidémies, pandémies > Flambées et épidémies actuelles > Nouveau coronavirus >
-Voici comment nous protéger.
-Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
-RS 822.11
-RS 832.20
-
-O COVID-19 situation particulière
-
-818.101.26
-
+de la loi du 13 mars 1964 sur le travail27, l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
+l’assurance-accidents28.
 2 Les autorités d’exécution peuvent en tout temps effectuer des contrôles sans préa-
 
 vis dans les établissements et dans des lieux.
@@ -589,6 +620,13 @@ Obligation des cantons d’informer à propos des capacités sanitaires
 Art. 12
 Les cantons ont l’obligation de communiquer régulièrement au Service sanitaire
 coordonné les informations suivantes:
+
+25
+
+26
+27
+28
+
 a.
 
 le nombre total et le taux d’occupation des lits d’hôpitaux;
@@ -613,7 +651,19 @@ e.
 les données concernant la disponibilité du personnel médical et du personnel
 soignant dans les hôpitaux;
 
+Consultables sous www.ofsp.admin.ch > Maladies > Maladies infectieuses: flambées,
+épidémies, pandémies > Flambées et épidémies actuelles > Nouveau coronavirus >
+Voici comment nous protéger.
+Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
+RS 822.11
+RS 832.20
+
+9
+
+818.101.26
 f.
+
+Lutte contre les maladies
 
 la capacité maximale, en particulier le nombre total de patients et le nombre
 total de patients infectés par le COVID-19 pouvant être traités dans leurs
@@ -623,28 +673,15 @@ Section 6
 
 Dispositions pénales
 
-Art. 1320
+Art. 1329
 Est puni de l’amende quiconque:
-a.21 en tant qu’exploitant ou organisateur enfreint intentionnellement les obligations qui lui incombent en vertu de l’art. 4, al. 1 et 2, et des art. 5a, 6, al. 1 à
-3, ou 6b;
-20
-21
+a.
 
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 2020 (Grandes manifestations), en vigueur
-depuis le 1er oct. 2020 (RO 2020 3679).
-Nouvelle teneur selon le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque;
-recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020
-(RO 2020 4159).
+en tant qu’exploitant ou organisateur enfreint intentionnellement les obligations qui lui incombent en vertu des art. 4, al. 1 et 2, 5a et 6d à 6f;
 
-9
-
-818.101.26
 b.
 
-Lutte contre les maladies
-
-organise une grande manifestation au sens de l’art. 6a sans disposer de
-l’autorisation requise ou sans se conformer au plan de protection autorisé.
+organise une manifestation interdite en vertu de l’art. 6, al. 1.
 
 Section 7
 
@@ -655,7 +692,7 @@ Art. 14
 Modification d’autres actes
 
 Les ordonnances suivantes sont modifiées comme suit:
-...22
+...30
 Art. 15
 
 Entrée en vigueur et durée de validité
@@ -664,31 +701,39 @@ Entrée en vigueur et durée de validité
 
 l’al. 2.
 2 Les art. 6, al. 4, et 14, ch. 2, entrent en vigueur le 20 juin 2020 à 0 h 00.
-3 ...23
-4 Les art. 6, al. 124, et 13, let. b, ont effet jusqu’au 30 septembre 2020.25
+3 ...31
+4 ...32
 
-5 Par dérogation à l’al. 4, l’art. 13, let. b, est valable pour une durée indéterminée.26
+5 ...33
 
-22
-23
-24
-25
-26
+29
+
+30
+31
+32
+
+33
 
 10
 
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 Les mod. peuvent être consultées au RO 2020 2213.
 Abrogé par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs;
 grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
-L’art. 6, al. 1, a actuellement une nouvelle teneur, qui est de durée indéterminée.
-Introduit par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), en vigueur depuis le 15 août 2020 (RO 2020 3547).
-Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations), en vigueur depuis le
-1er oct. 2020 (RO 2020 3679).
+Introduit par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations) (RO 2020 3547). Abrogé par le ch. I de l’O du 28 oct. 2020
+(Mesures visant les personnes, concernant les installations et établissements accessibles
+au public et les manifestations ainsi que la protection des employés), avec effet au
+29 oct. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679).
+Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
 
 O COVID-19 situation particulière
 
 818.101.26
-Annexe27
+Annexe34
 (art. 4, al. 3, et 5, al. 1)
 
 Prescriptions pour les plans de protection
@@ -721,7 +766,7 @@ l’exploitant ou l’organisateur peut, s’il y a lieu, prendre des mesures di
 1.3
 
 Motifs de la collecte des coordonnées
-Si le plan de protection doit prévoir la collecte des coordonnées en application de l’art. 4, al. 2, let. b, il en indique les motifs.
+Si le plan de protection doit prévoir la collecte des coordonnées conformément à l’art. 4, al. 2, let. d, il doit en indiquer les motifs.
 
 1.4
 
@@ -731,6 +776,20 @@ l’établissement ou pour la manifestation, comme l’obligation de porter un
 masque facial, la collecte des coordonnées ou l’interdiction de se déplacer
 d’un secteur à un autre de la manifestation.
 
+34
+
+Mise à jour selon le ch. II des O du 2 sept. 2020 (Grandes manifestations)
+(RO 2020 3679), du 18 oct. 2020 (Obligation de porter un masque; recommandation du
+travail à domicile) (RO 2020 4159) et du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+
+11
+
+818.101.26
+
+Lutte contre les maladies
+
 2
 
 Hygiène
@@ -739,18 +798,6 @@ Hygiène
 
 Toutes les personnes doivent avoir la possibilité de se laver régulièrement
 les mains. À cet effet, du désinfectant et, dans les lavabos accessibles au public, du savon doivent être mis à disposition.
-
-27
-
-Mise à jour selon le ch. II des O du 2 sept. 2020 (Grandes manifestations) (RO 2020
-3679) et du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à
-domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
-
-11
-
-818.101.26
-
-Lutte contre les maladies
 
 2.2.
 
@@ -770,6 +817,29 @@ Distance
 La distance à respecter entre deux personnes est de 1,5 m au minimum
 (distance requise).
 
+3.1bis
+
+L’accès aux espaces clos et extérieurs accessibles au public des installations
+et établissements ainsi qu’aux manifestations doit être limité comme suit:
+a. dans les espaces dans lesquels les personnes peuvent se déplacer librement, notamment dans les magasins et les zones d’accès, si plusieurs
+personnes sont présentes, chacune d’elles doit disposer d’une surface
+d’au moins 4 mètres carrés;
+b. dans les rangées de sièges ou pour les places organisées d’une manière
+similaire, en particulier dans les théâtres, salles de concert et cinémas,
+seul un siège sur deux ou seules les places éloignées d’une distance
+équivalente peuvent être occupés.
+
+3.1ter
+
+Les activités sportives et culturelles au sens des art. 6e, al. 1, let. b, ch. 1, et
+6f, al. 2, let. a, ch. 3, sont soumises aux règles suivantes:
+a. l’espace doit être aménagé de telle sorte que chaque personne dispose
+d’une surface d’au moins 15 mètres carrés pour son usage exclusif ou
+que des séparations efficaces soient installées entre les différentes personnes; s’il s’agit d’un sport qui n’implique pas un effort physique important et si les personnes présentes ne quittent pas la place qui leur est
+attribuée, chaque personne doit disposer d’une surface d’au moins 4
+mètres carrés pour un usage exclusif;
+b. le local doit disposer d’une aération efficace.
+
 3.2
 
 En dérogation au ch. 3.1, dans les espaces assis, les sièges doivent être
@@ -778,13 +848,20 @@ distance équivalente entre les sièges.
 
 3.3
 
-Dans les établissements de restauration, les bars, les boîtes de nuit, les discothèques et les salles de danse, les groupes doivent être placés aux tables de
-façon à ce que la distance requise entre chacun d’entre eux soit respectée.
+Dans les établissements de restauration, les bars et les boîtes de nuit, les
+groupes doivent être placés aux tables de façon à ce que la distance requise
+entre chacun d’entre eux soit respectée.
 
 3.4
 
 Les flux de personnes doivent être gérés de manière à pouvoir maintenir la
 distance requise entre toutes les personnes.
+
+12
+
+O COVID-19 situation particulière
+
+818.101.26
 
 3.5
 
@@ -821,20 +898,7 @@ Les données suivantes doivent être collectées:
 a. nom, prénom, domicile et numéro de téléphone;
 b. dans les établissements, notamment les établissements de restauration et
 les cinémas, et lors des manifestations proposant des places assises, le
-numéro du siège ou de la table;
-
-12
-
-O COVID-19 situation particulière
-
-c.
-d.
-
-818.101.26
-
-dans les discothèques et les salles de danse: l’heure d’arrivée et de départ;
-s’agissant des manifestations sans places assises accueillant plus de
-100 personnes, le secteur au sens de l’art. 6, al. 1, dans lequel la personne se tiendra.
+numéro du siège ou de la table.
 
 4.4bis
 
@@ -851,153 +915,10 @@ nuit, les coordonnées d’un seul membre de la famille ou du groupe suffisent.
 
 L’exploitant ou l’organisateur doit garantir la confidentialité des coordonnées qu’il collecte et la sécurité des données, notamment durant leur conservation.
 
-5
-
-Mesures particulières pour les manifestations de plus
-de 100 personnes
-
-5.1
-
-S’agissant des manifestations de plus de 100 visiteurs, la distance requise
-doit être maintenue entre les secteurs au sens de l’art. 6, al. 1. Les visiteurs
-ne sont pas autorisés à passer d’un secteur à l’autre.
-
-5.1bis
-
-Il est interdit de laisser entrer les personnes atteintes du COVID-19 ou qui
-présentent des symptômes d’une infection à la maladie. Il convient à cet effet de prendre les dispositions appropriées, en exigeant notamment une autodéclaration de leur part et en refusant de laisser entrer toute personne présentant des symptômes manifestes de la maladie.
-
-5.2
-
-Si certains secteurs d’un établissement ou d’une manifestation, comme les
-accès ou les espaces de repos, sont utilisés par les visiteurs de tous les secteurs, les règles de distance doivent être respectées ou des mesures de protection doivent être prises et mises en œuvre.
-
-5.3
-
-S’agissant des manifestations comptant plus de 100 personnes impliquées, le
-plan de protection doit indiquer comment la protection voulue sera assurée,
-notamment en maintenant la distance requise, en prenant des mesures de
-protection ou, si les coordonnées doivent être collectées, en formant des
-équipes fixes ou en évitant que des groupes de plus de 100 personnes ne se
-mêlent les uns aux autres.
-
-5.4
-
-Dans les bars, les boîtes de nuit, les discothèques et les salles de danse, le
-nombre de clients présents en même temps dans la zone accessible aux
-clients, le local ou un secteur au sens de l’art. 6, al. 1, est limité à 100 au
-plus.
-
 13
 
 818.101.26
 
-6
-
-Lutte contre les maladies
-
-Plans de protection pour les grandes manifestations
-
-Les plans de protection pour les grandes manifestations doivent notamment contenir
-les éléments supplémentaires suivants:
-a.
-
-démonstration que les mesures permettent de gérer efficacement les dangers
-mis en évidence dans l’analyse des risques de la grande manifestation, concernant notamment:
-1. le type de manifestation,
-2. la visite ou la participation de groupes de personnes vulnérables,
-3. les conduites typiques des visiteurs et des personnes impliquées,
-4. les conditions locales et infrastructurelles du lieu de la manifestation,
-5. les zones où la distance ne pourra vraisemblablement pas être respectée
-ou dans lesquelles des rassemblements sont attendus,
-6. les arrivées et les départs des visiteurs et des personnes impliquées
-(transports publics ou privés, établissements de restauration normalement fréquentés avant et après la manifestation);
-
-b.
-
-régulation des flux de personnes dans la zone d’accès devant le lieu ou
-l’installation où se déroule la manifestation, en concertation avec les forces
-de sécurité et les entreprises de transport locales;
-
-c.
-
-régulation des flux de personnes dans toutes les zones qui sont situées à
-l’intérieur du lieu ou de l’installation où se déroule la manifestation et qui
-sont accessibles aux visiteurs et aux personnes impliquées, en particulier à
-l’entrée, lors des pauses et à la fin de la manifestation;
-
-d.
-
-dispositions prises pour éviter de laisser entrer les personnes atteintes du
-COVID-19 ou présentant des symptômes de la maladie;
-
-e.
-
-description de la délimitation entre les zones où se tiennent les visiteurs et
-celles où se tiennent les artistes ou les sportifs;
-
-f.
-
-restrictions concernant l’occupation des places assises (en particulier nombre
-de sièges mis à disposition et sièges restant vides);
-
-g.
-
-procédure prévue pour collecter les coordonnées des visiteurs et des personnes impliquées, y compris les numéros des sièges et la désignation des
-secteurs, et mesures prises pour garantir l’exactitude des données relevées et
-le respect de la législation sur la protection des données;
-
-h.
-
-prescriptions concernant le respect et le contrôle de la distance requise ou le
-port du masque facial aux accès, dans les espaces de pause et dans les sanitaires aussi bien sur le lieu de la manifestation que dans la zone des spectateurs;
-
-i.
-
-procédure à suivre au cas où des cas d’infection présumée ou avérée se
-présentent parmi les visiteurs, les personnes impliquées ou le personnel en
-contact avec le public;
-
-j.
-
-mesures prises dans le domaine de la restauration, en particulier en ce qui
-concerne la vente de boissons alcoolisées;
-
 14
-
-O COVID-19 situation particulière
-
-818.101.26
-
-k.
-
-mesures d’hygiène, en particulier mise à disposition de produits désinfectants, nettoyage périodique et aération;
-
-l.
-
-conduite à adopter par les personnes impliquées;
-
-m.
-
-mesures d’information des visiteurs et des personnes impliquées concernant
-les règles d’hygiène et de conduite en vigueur et, plus spécialement, la
-marche à suivre en cas d’apparition d’une infection après la manifestation;
-
-n.
-
-mesures de formation du personnel concernant les mesures en vigueur,
-l’identification des symptômes du COVID-19 et la procédure à suivre en cas
-d’infection présumée dans le public;
-
-o.
-
-procédure à suivre au cas où des visiteurs ou des personnes impliquées
-contreviendraient aux consignes du plan de protection.
-
-15
-
-818.101.26
-
-16
 
 Lutte contre les maladies
