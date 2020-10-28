@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2020-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201019-it-pdf-a.pdf"
+version: "2020-10-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201029/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201029-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sui provvedimenti per combattere l’epidemia di COVID-19
 nella situazione particolare
 (Ordinanza COVID-19 situazione particolare)
-del 19 giugno 2020 (Stato 19 ottobre 2020)
+del 19 giugno 2020 (Stato 29 ottobre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 2 lettere a e b della legge del 28 settembre 20121
@@ -93,14 +93,21 @@ l’articolo 27 o 29 della legge federale del 21 dicembre 19486 sulla navigazion
 
 Art. 3b7
 
-Persone in luoghi chiusi accessibili al pubblico di strutture e in
-settori di accesso dei trasporti pubblici
+Persone in settori accessibili al pubblico di strutture e in settori di
+accesso dei trasporti pubblici
 
-1 Chi si trova in luoghi chiusi accessibili al pubblico di strutture, in aree di attesa
+1 Chi si trova in luoghi chiusi e aree esterne accessibili al pubblico di strutture,
+compresi i mercati, nonché in aree di attesa delle ferrovie e delle linee di autobus e
+tram, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasporti pubblici deve portare una mascherina facciale.
+2 Sono esentati da questo obbligo:
 
-delle ferrovie e delle linee di autobus e tram, in stazioni ferroviarie, aeroporti o altri
-settori di accesso dei trasporti pubblici deve portare una mascherina facciale.
-2 Sono esentati dall’obbligo di cui al capoverso 1:
+4
+
+5
+6
+7
+
+2
 
 a.
 
@@ -113,67 +120,55 @@ di natura medica, non possono portare mascherine facciali;
 
 c.
 
-gli ospiti di strutture della ristorazione, bar, club, discoteche e sale da ballo
-se sono seduti a un tavolo;
+le persone in istituzioni di custodia di bambini complementare alla famiglia,
+se l’uso della mascherina complica notevolmente la custodia;
 
 d.
 
-le persone che seguono un trattamento medico o cosmetico al viso;
+gli ospiti di strutture della ristorazione, bar e club, se sono seduti al tavolo;
 
 e.
 
-i membri del personale se sono adottate altre misure di protezione idonee,
-quali l’installazione di barriere adeguate;
+le persone che seguono un trattamento medico o cosmetico al viso;
 
 f.
 
-le persone che si esibiscono, quali artisti o sportivi, se a causa del tipo di attività non è possibile portare la mascherina.
-
-3 Nelle seguenti strutture vige l’obbligo di cui al capoverso 1 soltanto se è previsto
-
-nel piano di protezione di cui all’articolo 4:
-4
-
-5
-6
-7
-
-2
-
+le persone che si esibiscono, segnatamente gli oratori, nonché gli sportivi e
+gli artisti secondo gli articoli 6e e 6f.
 Introdotto dal n. I dell’O del 2 lug. 2020 (RU 2020 2735). Nuovo testo giusta il n. I dell’O
 del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in
 vigore dal 15 ago. 2020 (RU 2020 3547).
 RS 745.1
 RS 748.0
 Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
-del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+del telelavoro)(RU 2020 4159). Nuovo testo giusta il n. I dell’O del 28 ott. 2020
+(Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico
+e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020
+(RU 2020 4503).
 
 Ordinanza COVID-19 situazione particolare
 
+Art. 3c8
+
 818.101.26
 
+Provvedimenti nello spazio pubblico9
+
+1 Sono vietati gli assembramenti di più di 15 persone nello spazio pubblico, segnatamente in piazze pubbliche, luoghi di passeggio e parchi.
+2 Chiunque deve portare una mascherina facciale nei seguenti settori dello spazio
+
+pubblico:
 a.
 
-le istituzioni di custodia di bambini complementare alla famiglia;
+nelle aree pedonali animate dei centri urbani e dei nuclei di paesi;
 
 b.
 
-le scuole dell’obbligo, le scuole del livello secondario II e del livello terziario, nonché le aule di altri istituti di formazione in cui, a causa del tipo di attività, portare la mascherina ostacola lo svolgimento della lezione;
+in altri settori dello spazio pubblico, non appena la concentrazione di persone non permette più il rispetto della distanza obbligatoria.10
 
-c.
+3 All’obbligo di cui al capoverso 2 si applicano le deroghe di cui all’articolo 3b
 
-le aree per l’allenamento delle strutture per lo sport e il fitness.
-
-4 L’obbligo di portare la mascherina facciale di cui al capoverso 1 non modifica in
-
-alcun modo gli altri provvedimenti previsti nei piani di protezione dei gestori e degli
-organizzatori di cui agli articoli 4–6a. In particolare, la distanza obbligatoria deve
-essere rispettata nel limite del possibile anche quando si porta la mascherina.
-Art. 3c8
-
-Divieto di assembramento nello spazio pubblico
-
-Sono vietati gli assembramenti di più di 15 persone nello spazio pubblico, segnatamente in piazze pubbliche, luoghi di passeggio e parchi.
+capoverso 2 lettere a e b.11
 
 Sezione 3:
 Provvedimenti concernenti le strutture accessibili al pubblico e le
@@ -187,18 +182,52 @@ Piano di protezione
 organizzatori di manifestazioni devono elaborare e attuare un piano di protezione.
 2 Al piano di protezione si applicano le seguenti prescrizioni:
 
+8
+9
+
+10
+
+11
+
 a.
 
-il piano deve prevedere provvedimenti concernenti l’igiene e il distanziamento per la struttura o la manifestazione; sono ammesse distanze inferiori
-se sono previste misure di protezione idonee, quali l’uso della mascherina
-facciale o l’installazione di barriere adeguate;
+il piano deve prevedere provvedimenti concernenti l’igiene e il distanziamento per la struttura o la manifestazione;
 
 b.
 
-se a causa del tipo di attività, delle circostanze locali o per motivi di esercizio o economici non è possibile per una determinata durata né rispettare il
-necessario distanziamento né adottare misure di protezione, occorre prevedere la registrazione dei dati di contatto delle persone presenti secondo
-l’articolo 5.
+deve prevedere provvedimenti che garantiscano il rispetto dell’obbligo della
+mascherina di cui all’articolo 3b;
 
+c.
+
+deve prevedere provvedimenti che limitino l’accesso alla struttura o alla manifestazione in modo da garantire il rispetto della distanza obbligatoria. La
+prescrizione non si applica all’accesso ai veicoli dei trasporti pubblici;
+
+d.
+
+se sono presenti persone esentate dall’obbligo della mascherina facciale in
+virtù dell’articolo 3b capoverso 2 o dell’articolo 6e o 6f, deve essere mantenuta la distanza obbligatoria o devono essere adottate ulteriori misure di protezione idonee, quale l’installazione di barriere efficaci. Se a causa del tipo
+di attività o delle circostanze locali questo non è possibile, occorre prevedere
+
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+
+3
+
+818.101.26
+
+Lotta contro le malattie
+
+la registrazione dei dati di contatto delle persone presenti secondo l’articolo
+5.12
 3 Le prescrizioni di cui al capoverso 2 sono precisate nell’allegato. Il Dipartimento
 
 federale dell’interno (DFI) le aggiorna d’intesa con il Dipartimento federale
@@ -208,18 +237,7 @@ della scienza.
 
 piano di protezione deve essere designata una persona responsabile
 dell’attuazione del piano e dei contatti con le autorità competenti.
-
-8
-
-Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
-del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
-
-3
-
-818.101.26
 Art. 5
-
-Lotta contro le malattie
 
 Registrazione dei dati di contatto
 
@@ -229,232 +247,229 @@ persone interessate devono essere informate in merito alla registrazione e
 all’impiego dei dati. Se i dati di contatto sono già disponibili, segnatamente negli
 istituti di formazione o in occasione di eventi privati, occorre informare in merito
 all’impiego.
-2 Su richiesta, i dati di contatto devono essere trasmessi senza indugio ai servizi
-cantonali competenti per l’identificazione e l’informazione delle persone sospette
-contagiate conformemente all’articolo 33 LEp.9
+2 Su richiesta, i dati di contatto devono essere trasmessi senza indugio in forma
+
+elettronica ai servizi cantonali competenti per l’identificazione e l’informazione
+delle persone sospette contagiate conformemente all’articolo 33 LEp.13
 3 I dati di contatto rilevati non possono essere trattati per nessun altro scopo e devono essere conservati fino a 14 giorni dopo la partecipazione a una manifestazione o
 la visita di una struttura e in seguito immediatamente cancellati.
 
-Art. 5a10
+Art. 5a14
 
-Consumo di alimenti e bevande
+Disposizioni particolari per le strutture della ristorazione, i bar,
+i club, le discoteche e le sale da ballo
 
-Nelle strutture della ristorazione, nei bar, nei club, nelle discoteche e nelle sale da
-ballo, gli alimenti e le bevande possono essere consumati soltanto stando seduti.
-Art. 611
+1 Oltre al piano di protezione secondo l’articolo 4, alle strutture della ristorazione, ai
 
-Disposizioni particolari per le manifestazioni con al massimo
-1000 persone
-
-1 Se nelle manifestazioni con oltre 100 e fino a un massimo di 1000 visitatori o di
-
-1000 partecipanti sono registrati i dati di contatto secondo l’articolo 4 capoverso 2
-lettera b, occorre prevedere una suddivisione in settori con un massimo di 100 persone.
-2 Alle manifestazioni che hanno luogo nella cerchia familiare o di amici (manifesta-
-
-zioni private), alle quali partecipano su invito oltre 15 e fino a un massimo di 100
-persone, si applica unicamente quanto segue:
-a.
-
-l’organizzatore deve:
-1. registrare i dati di contatto dei partecipanti secondo l’articolo 5,
-2. garantire il rispetto dei provvedimenti di cui alle lettere b e c;
-
-b.
-
-gli alimenti e le bevande possono essere consumati soltanto stando seduti;
-
-c.
-
-i partecipanti devono portare una mascherina facciale, a meno che si trovino
-al loro posto a sedere per consumare alimenti o bevande; vigono inoltre le
-deroghe di cui all’articolo 3b capoverso 2 lettere a, b e f.
-
-3 Le manifestazioni private con oltre 100 persone sottostanno all’obbligo di elabora-
-
-re e attuare un piano di protezione secondo l’articolo 4 e possono avere luogo soltanto in strutture accessibili al pubblico.
-9
-10
-11
-
-4
-
-Nuovo testo giusta il n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
-Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
-del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
-4 Alle manifestazioni, sia private sia non private, con al massimo 15 persone si
-
-applica unicamente l’articolo 3.
-Art. 6a12
-
-Disposizioni particolari per le grandi manifestazioni
-
-1 Chi intende svolgere una manifestazione con oltre 1000 visitatori o con oltre 1000
-
-partecipanti (grande manifestazione), necessita di un’autorizzazione dell’autorità
-cantonale competente.
-2 Nelle grandi manifestazioni per il settore destinato agli spettatori vige l’obbligo di
-
-stare seduti. I posti a sedere devono essere assegnati ai singoli visitatori. In caso di
-manifestazioni all’aperto, per determinati settori destinati agli spettatori, segnatamente in spazi liberi, i Cantoni possono autorizzare eccezionalmente posti in piedi,
-sempreché questi siano suddivisi in settori e siano previsti ulteriori provvedimenti di
-protezione.
-3 L’autorizzazione è rilasciata se:
-
-a.
-
-la situazione epidemiologica nel Cantone o nella regione interessata permette lo svolgimento della manifestazione;
-
-b.
-
-il Cantone dispone delle capacità necessarie per l’identificazione e l’informazione di persone sospette contagiate conformemente all’articolo 33 LEp;
-
-c.
-
-l’organizzatore presenta un piano di protezione secondo l’articolo 4 basato
-su un’analisi dei rischi della grande manifestazione e prevede i provvedimenti necessari.
-
-4 Chi intende svolgere ripetutamente manifestazioni dello stesso tipo in una struttura
-
-può farne richiesta in un’unica domanda.
-5 I Cantoni revocano un’autorizzazione rilasciata o emanano ulteriori limitazioni se:
-
-a.
-
-la situazione epidemiologica è peggiorata a tal punto che lo svolgimento della manifestazione non è più possibile, segnatamente perché le capacità necessarie di cui al capoverso 3 lettera b non possono più essere garantite; o
-
-b.
-
-un organizzatore di più manifestazioni dello stesso tipo non ha rispettato i
-provvedimenti previsti nel piano di protezione in una manifestazione già
-svolta e non può garantirne il rispetto in futuro.
-
-6 Le associazioni di categoria nazionali possono presentare i loro piani di protezione
-
-quadro per consultazione al servizio federale competente.
+bar e ai club si applica quanto segue:
 
 12
 
-Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
+13
+
+14
+
+4
+
+a.
+
+per gli ospiti vige l’obbligo di stare seduti; segnatamente gli alimenti e le
+bevande possono essere consumati soltanto stando seduti;
+
+b.
+
+tra le ore 23.00 e le ore 06.00 le strutture devono rimanere chiuse;
+
+c.
+
+la dimensione dei gruppi di ospiti può comprendere al massimo quattro persone per tavolo; questa limitazione non si applica ai genitori con figli nonché
+alle mense e alle offerte delle strutture diurne delle scuole dell’obbligo;
+
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro)(RU 2020 4159). Nuovo testo giusta il n. I dell’O del 28 ott. 2020
+(Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico
+e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020
+(RU 2020 4503).
+
+Ordinanza COVID-19 situazione particolare
+
+d.
+
+818.101.26
+
+nelle mense aziendali possono essere servite esclusivamente le persone che
+lavorano nell’azienda interessata e nelle mense e per le offerte delle strutture
+diurne delle scuole dell’obbligo esclusivamente gli allievi, i docenti e i dipendenti della scuola.
+
+2 L’esercizio di discoteche e sale da ballo e lo svolgimento di manifestazioni di ballo
+
+sono vietati.
+Art. 615
+
+Disposizioni particolari per le manifestazioni
+
+1 È vietato lo svolgimento di manifestazioni con più di 50 persone. Nel computo
+
+vanno escluse le persone che partecipano alla manifestazione nel quadro della loro
+attività professionale e le persone che collaborano al suo svolgimento.
+2 Alle manifestazioni che hanno luogo nella cerchia familiare o di amici (manifesta-
+
+zioni private) in strutture non accessibili al pubblico possono partecipare al massimo
+dieci persone. Non vige l’obbligo di elaborare e attuare un piano di protezione.
+3 Lo svolgimento di fiere e mercati in luoghi chiusi è vietato.
+
+Art. 6a e 6b16
+Art. 6c17
+
+Disposizioni particolari per le assemblee di enti politici,
+le manifestazioni politiche e della società civile e la raccolta di firme
+
+1 Le seguenti manifestazioni non sono soggette ad alcuna limitazione del numero di
+
+persone:
+a.
+
+le assemblee degli organi legislativi federali, cantonali e comunali;
+
+b.
+
+le assemblee inderogabili di enti di diritto pubblico;
+
+c.
+
+le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 200718 sullo Stato ospite.
+
+2 Alle manifestazioni politiche e della società civile e alla raccolta di firme non sono
+
+applicabili gli articoli 4–6. I partecipanti devono portare una mascherina facciale; si
+applicano tuttavia le deroghe di cui all’articolo 3b capoverso 2 lettere a e b.
+
+15
+
+16
+
+17
+
+18
+
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Introdotti dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679).
+Abrogati dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
+Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Nuovo
+testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+RS 192.12
 
 5
 
 818.101.26
-Art. 6b13
 
 Lotta contro le malattie
 
-Prescrizioni supplementari per le competizioni sportive in leghe
-professionistiche
+Art. 6d 19
+Art. 6e20
 
-Per le competizioni sportive di squadre di una lega prevalentemente professionistica
-con oltre 1000 spettatori, il piano di protezione di cui all’articolo 6a capoverso 3
-lettera c deve prevedere quanto segue:
+Disposizioni particolari per il settore dello sport
 
-13
+1 Nel settore dello sport sono ammesse le attività seguenti, segnatamente gli allena-
 
-6
-
+menti e le competizioni, svolte in strutture accessibili al pubblico e all’aperto:
 a.
 
-il flusso di persone, segnatamente nei settori d’accesso, in quelli destinati
-alle pause e nei settori dei bagni, deve essere organizzato a livello spaziale e
-temporale in modo tale che sia rispettato per quanto possibile il necessario
-distanziamento; nel settore di accesso antistante allo stadio la gestione del
-flusso di persone deve avvenire in accordo con le locali forze di sicurezza e
-imprese di trasporto;
+le attività sportive di bambini e giovani fino al compimento dei 16 anni, ad
+eccezione delle competizioni;
 
 b.
 
-il settore destinato agli spettatori deve essere completamente separato da
-quello in cui si svolge la competizione;
+le attività sportive senza contatto fisico svolte individualmente o in gruppi
+fino a 15 persone a partire dai 16 anni:
+1. in locali chiusi: se le persone interessate portano una mascherina facciale e se è mantenuta la distanza obbligatoria; in locali grandi si può rinunciare all’uso della mascherina facciale se vigono prescrizioni supplementari sul distanziamento e limitazioni della capienza,
+2. all’aperto: se le persone interessate portano una mascherina facciale o
+se è mantenuta la distanza obbligatoria;
 
 c.
 
-gli spettatori e il personale che ha contatto con loro devono indossare una
-mascherina facciale all’interno dello stadio e nel settore d’accesso allo stadio, salvo durante il tempo necessario al consumo di alimenti e bevande;
-fanno inoltre eccezione:
-1. i bambini fino al compimento dei 12 anni,
-2. gli spettatori che possono dimostrare che per motivi particolari, in particolare medici, non possono indossare una mascherina facciale;
+gli allenamenti e le competizioni di atleti di punta membri dei quadri nazionali di una federazione sportiva nazionale svolti individualmente, in gruppi
+fino a 15 persone o in squadre di competizione a composizione stabile;
 
 d.
 
-per quanto riguarda i posti per gli spettatori vale quanto segue:
-1. l’autorità competente per il rilascio dell’autorizzazione stabilisce il numero massimo di posti a sedere disponibili, in funzione delle condizioni
-locali, dello specifico piano di protezione presentato e della situazione
-epidemiologica. Tale numero non può superare i 2/3 di tutti i posti a sedere,
-2. per gli spettatori vige l’obbligo di stare seduti; i posti a sedere devono
-essere assegnati ai singoli spettatori;
+gli allenamenti e le competizioni di membri delle squadre che fanno parte di
+una lega prevalentemente professionistica.
 
-e.
+2 Per le attività sportive in gruppi fino a cinque persone di cui al capoverso 1 lette-
 
-per l’offerta di ristorazione vale quanto segue:
-1. agli spettatori è consentito consumare alimenti o bevande esclusivamente nel settore dei posti a sedere delle strutture di ristorazione e seduti al proprio posto,
-2. la vendita e il consumo di bevande alcoliche devono essere limitati
-dall’autorità competente per il rilascio dell’autorizzazione in modo tale
-da non compromettere il rispetto del piano di protezione da parte degli
-spettatori;
+re a e b non vige l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
+Art. 6f 21
 
-f.
+Disposizioni particolari per il settore culturale
 
-non è consentito vendere o cedere contingenti di posti ai sostenitori della
-squadra ospite;
+1 Per l’esercizio di musei e gallerie, biblioteche, archivi e istituzioni culturali analo-
 
-g.
+ghe vige unicamente l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
+2 Nel settore della cultura sono ammesse le seguenti attività, inclusa l’utilizzazione
+delle necessarie strutture:
 
-il personale a contatto con gli spettatori deve essere istruito in relazione
-all’attuazione dei provvedimenti;
+a.
 
-Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
+19
+20
+
+21
+
+6
+
+nel settore non professionale:
+1. le attività di bambini e giovani fino al compimento dei 16 anni,
+2. le prove individuali di persone a partire dai 16 anni,
+3. le esibizioni individuali di persone e le prove ed esibizioni di gruppi fino a 15 persone a partire dai 16 anni, se le persone interessate portano
+una mascherina facciale e se è mantenuta la distanza obbligatoria; in loIn vigore il 2 nov. 2020 (RU 2020 4503).
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 
 Ordinanza COVID-19 situazione particolare
 
 818.101.26
 
-h.
+cali grandi si può rinunciare all’uso della mascherina facciale se vigono
+prescrizioni supplementari sul distanziamento e limitazioni della capienza;
+b.
 
-gli spettatori devono essere informati regolarmente sui provvedimenti in
-vigore, in particolare mediante manifesti, videoproiezioni e ripetuti annunci;
+nel settore professionale: le prove e le esibizioni di artisti o corpi di artisti.
 
-i.
+3 Alle attività di cori e con cantanti si applica quanto segue:
 
-la procedura in casi di infezione sospetta o confermata tra gli spettatori deve
-essere definita in accordo con le autorità cantonali competenti;
-
-j.
-
-le infrazioni degli spettatori ai provvedimenti previsti nel piano di protezione
-devono essere contrastate adeguatamente.
-
-Art. 6c14
-
-Disposizioni particolari per le manifestazioni politiche e della società
-civile
-
-Per le manifestazioni politiche e della società civile non si applicano gli articoli
-4–6a. I partecipanti devono indossare solo una mascherina facciale; fanno eccezione:
 a.
 
-i bambini fino al compimento dei 12 anni;
+nel settore non professionale, le prove e le esibizioni sono vietate;
 
 b.
 
-i partecipanti che possono dimostrare che per motivi particolari, in particolare medici, non possono indossare una mascherina facciale.
+nel settore professionale:
+1. sono vietate le esibizioni con cori,
+2. le prove e le esibizioni con cantanti sono ammesse soltanto se il piano
+di protezione prevede misure di protezione specifiche.
+
+4 Per le manifestazioni in gruppi fino a cinque persone di cui al capoverso 2 lettera a
+non vige l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
 
 Art. 7
 
 Agevolazioni da parte dei Cantoni
 
-L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 5, 5a e 6 se:15
+L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 5–6f se:22
 a.
 
 lo impongono interessi pubblici preponderanti; e
@@ -483,25 +498,22 @@ Controllo e obblighi di collaborazione
 
 1 I gestori e gli organizzatori devono:
 
-14
-15
-
-Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
-
-7
-
-818.101.26
-
-Lotta contro le malattie
-
 a.
+
+22
 
 su richiesta, presentare il loro piano di protezione alle autorità cantonali
 competenti;
 
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+
+7
+
+818.101.26
 b.
+
+Lotta contro le malattie
 
 concedere alle autorità cantonali competenti l’accesso alle strutture e alle
 manifestazioni.
@@ -518,12 +530,30 @@ Provvedimenti di prevenzione
 
 re che i lavoratori possano rispettare le raccomandazioni dell’UFSP concernenti
 l’igiene e il distanziamento.
-2 Se non è possibile rispettare il distanziamento raccomandato, occorre prendere
-provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure
-organizzative, misure di protezione individuale), segnatamente la possibilità di
-lavorare da casa, la separazione fisica, squadre separate o l’uso di mascherine.
+1bis Nei locali chiusi tutti i lavoratori devono portare una mascherina facciale. Questo
+
+obbligo non vige per:
+a.
+
+i settori di lavoro in cui può essere mantenuta la distanza tra i posti di lavoro,
+segnatamente in locali separati;
+
+b.
+
+le attività per le quali, per motivi di sicurezza o a causa della natura
+dell’attività, non può essere portata una mascherina;
+
+c.
+
+le persone che possono dimostrare che per motivi particolari, segnatamente
+di natura medica, non possono portare mascherine facciali. 23
+
+2 I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP
+
+(sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine
+all’esterno e sui veicoli.24
 3 I datori di lavoro rispettano le raccomandazioni dell’UFSP sulla possibilità di
-adempiere da casa gli obblighi lavorativi16.17
+adempiere da casa gli obblighi lavorativi25.26
 
 Art. 11
 
@@ -531,9 +561,35 @@ Esecuzione, controlli e obblighi di collaborazione
 
 1 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
 
-della legge del 13 marzo 196418 sul lavoro, l’esecuzione dell’articolo 10 compete
+della legge del 13 marzo 196427 sul lavoro, l’esecuzione dell’articolo 10 compete
+
+23
+
+24
+
+25
+26
+27
+
+8
+
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie,
+pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+RS 822.11
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
 alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
-198119 sull’assicurazione contro gli infortuni.
+198128 sull’assicurazione contro gli infortuni.
 2 Le autorità esecutive
 
 competenti possono effettuare in ogni momento e senza
@@ -546,29 +602,14 @@ tive competenti.
 
 no essere attuate immediatamente.
 
-16
-17
-18
-19
-
-8
-
-Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie,
-pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
-Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
-del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
-RS 822.11
-RS 832.20
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
 Sezione 5:
 Obbligo dei Cantoni di notificare le capacità nell’assistenza sanitaria
 Art. 12
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
+
+28
+
 a.
 
 numero totale e occupazione dei posti letto ospedalieri;
@@ -598,35 +639,32 @@ capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
+RS 832.20
+
+9
+
+818.101.26
+
+Lotta contro le malattie
+
 Sezione 6: Disposizioni penali
-Art. 1320
+Art. 1329
 È punito con la multa chi:
-a.21 in qualità di gestore o organizzatore intenzionalmente non rispetta i suoi obblighi di cui agli articoli 4 capoversi 1 e 2, e agli articoli 5a, 6 capoversi 1–3
-o 6b;
+a.
+
+in qualità di gestore o organizzatore intenzionalmente non rispetta i suoi obblighi di cui all’articolo 4 capoversi 1 e 2 e agli articoli 5a e 6d–6f;
+
 b.
 
-svolge una grande manifestazione di cui all’articolo 6a senza la necessaria
-autorizzazione o derogando al piano di protezione autorizzato.
+svolge una manifestazione vietata secondo l’articolo 6 capoverso 1.
 
 Sezione 7: Disposizioni finali
 Art. 14
 
 Modifica di altri atti normativi
 
-...22
-20
-21
-
-Nuovo testo giusta il n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
-
-9
-
-818.101.26
+...30
 Art. 15
-
-Lotta contro le malattie
 
 Entrata in vigore e durata di validità
 
@@ -636,32 +674,40 @@ alle ore 00.00.
 2 L’articolo 6 capoverso 4 e l’articolo 14 numero 2 entrano in vigore il 20 giugno
 
 2020 alle ore 00.00.
-3 ...23
-4 Gli articoli 6 capoverso 124 e 13 lettera b si applicano fino al 30 settembre 2020.25
+3 ...31
+4 ...32
 
-5 In deroga al capoverso 4, l’articolo 13 lettera b ha effetto a tempo indeterminato.26
+5 ...33
 
-22
-23
-24
-25
-26
+29
+
+30
+31
+32
+
+33
 
 10
 
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 Le mod. possono essere consultate alla RU 2020 2213.
 Abrogato dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
 grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-L’art. 6 cpv. 1 ha ora una nuova versione con effetto a tempo indeterminato.
 Introdotto dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
-grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
-Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni), in vigore dal
-1° ott. 2020 (RU 2020 3679).
+grandi manifestazioni)(RU 2020 3547). Abrogato dal n. I dell’O del 28 ott. 2020
+(Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico
+e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020
+(RU 2020 4503).
+Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679).
+Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
 
 Ordinanza COVID-19 situazione particolare
 
 818.101.26
-Allegato27
+Allegato34
 (art. 4 cpv. 3 e 5 cpv. 1)
 
 Prescrizioni relative ai piani di protezione
@@ -693,7 +739,7 @@ esempio con la costituzione di squadre fisse.
 
 Motivazione della registrazione dei dati di contatto
 Se nel piano di protezione occorre prevedere la registrazione dei dati di
-contatto secondo l’articolo 4 capoverso 2 lettera b, i motivi corrispondenti
+contatto secondo l’articolo 4 capoverso 2 lettera d, i motivi corrispondenti
 vanno specificati nel piano.
 
 1.4
@@ -704,11 +750,13 @@ visitatori) in merito ai provvedimenti applicabili alla struttura o alla manifes
 la registrazione dei dati di contatto o il divieto di spostarsi da un settore
 all’altro.
 
-27
+34
 
-Aggiornato dai n. II delle O del 2 set. 2020 (Grandi manifestazioni) (RU 2020 3679) e del
-18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro), in vigore dal
-19 ott. 2020 (RU 2020 4159).
+Aggiornato dai n. II delle O del 2 set. 2020 (Grandi manifestazioni) (RU 2020 3679), del
+18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro)(RU 2020 4159)
+e del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture
+accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore
+dal 29 ott. 2020 (RU 2020 4503).
 
 11
 
@@ -742,6 +790,28 @@ Distanziamento
 
 Tra le persone deve essere rispettata una distanza di almeno 1,5 metri (distanza obbligatoria).
 
+3.1bis
+
+L’accesso a settori chiusi e settori esterni accessibili al pubblico di strutture
+e a manifestazioni deve essere limitato come segue:
+a. nelle superfici in cui le persone possono muoversi liberamente, segnatamente le superfici di vendita e i settori di accesso, in presenza di più
+persone deve essere a disposizione una superficie di almeno 4 metri
+quadrati per persona;
+b. nelle file di sedie o nei posti a sedere ordinati in modo analogo, segnatamente nei teatri, nelle sale per concerti e nelle sale cinematografiche,
+può essere occupato soltanto un posto su due o posti a sedere con una
+distanza equivalente.
+
+3.1ter
+
+Alle attività sportive o culturali di cui agli articoli 6e capoverso 1 lettera b
+numero 1 e 6f capoverso 2 lettera a numero 3 si applica quanto segue:
+a. gli spazi devono essere calcolati in modo che per ogni persona siano a
+disposizione almeno 15 metri quadrati di superficie per uso esclusivo o
+devono essere installate separazioni efficaci tra le persone. Se il tipo di
+sport non richiede uno sforzo fisico eccessivo e per l’esercizio del quale
+non è necessario abbandonare il posto assegnato, devono essere a disposizione almeno 4 metri quadrati di superficie per persona;
+b. il locale deve disporre di un’aerazione efficace.
+
 3.2
 
 In deroga al numero 3.1, nei settori dei posti a sedere i posti devono essere
@@ -750,14 +820,20 @@ una distanza equivalente tra due posti a sedere.
 
 3.3
 
-Nelle strutture della ristorazione, nei bar, nei club, nelle discoteche e nelle
-sale da ballo, i gruppi di ospiti devono essere disposti ai singoli tavoli in
-modo da rispettare la distanza obbligatoria tra i singoli gruppi.
+Nelle strutture della ristorazione, nei bar e nei club, i gruppi di ospiti devono
+essere disposti ai singoli tavoli in modo da rispettare la distanza obbligatoria
+tra i singoli gruppi.
 
 3.4
 
 Il flusso di persone va incanalato in modo da consentire il rispetto della
 distanza obbligatoria tra tutte le persone.
+
+12
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
 
 3.5
 
@@ -783,12 +859,6 @@ maggior rischio di contagio;
 b. la possibilità di essere contattati dal servizio cantonale competente e la
 competenza di quest’ultimo di ordinare una quarantena in caso di contatti con persone malate di COVID-19.
 
-12
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
 4.3
 
 I dati di contatto possono essere registrati in particolare mediante sistemi di
@@ -799,9 +869,7 @@ prenotazione o di registrazione dei membri o mediante un formulario di contatto.
 Devono essere registrati i seguenti dati:
 a. cognome, nome, domicilio e numero di telefono;
 b. per le strutture, segnatamente quelle della ristorazione e i cinema, e per
-le manifestazioni con posti a sedere: il numero di posto o di tavolo;
-c. nelle discoteche e nelle sale da ballo: l’ora di arrivo e di partenza;
-d. per le manifestazioni senza posti a sedere con oltre 100 persone: il settore di cui all’articolo 6 capoverso 1 in cui si troverà la persona.
+le manifestazioni con posti a sedere: il numero di posto o di tavolo.
 
 4.4bis
 
@@ -819,143 +887,10 @@ contatto di un solo membro della famiglia o del gruppo.
 Il gestore o l’organizzatore deve garantire la riservatezza dei dati di contatto
 registrati e la sicurezza dei dati, segnatamente nell’ambito della loro conservazione.
 
-5
-
-Provvedimenti particolari in presenza di oltre 100 persone
-
-5.1
-
-Nelle manifestazioni con oltre 100 visitatori, tra i settori di cui all’articolo 6
-capoverso 1 occorre rispettare la distanza obbligatoria. Il passaggio dei visitatori da un settore all’altro è vietato.
-
-5.1bis
-
-Non è consentito l’ingresso di persone ammalate di COVID-19 o che presentano sintomi da COVID-19. Devono essere adottate misure adeguate a tale
-scopo, segnatamente l’obbligo di autocertificazione dei visitatori nonché il
-rifiuto dell’ingresso di persone con sintomi riconoscibili manifestamente.
-
-5.2
-
-Se vi sono settori delle strutture o delle manifestazioni utilizzate dai visitatori di tutti i settori, ad esempio gli ingressi o i settori destinate alle pause, occorre rispettare le regole di distanziamento o prendere e attuare misure di
-protezione.
-
-5.3
-
-Nelle manifestazioni con oltre 100 partecipanti, la protezione necessaria
-deve essere definita nel piano di protezione, segnatamente mediante il rispetto della distanza obbligatoria, l’adozione di misure di protezione o, in caso
-di registrazione dei dati di contatto, la costituzione di squadre fisse o l’esclusione del rimescolamento tra gruppi di oltre 100 persone.
-
-5.4
-
-Nei bar, nei club, nelle discoteche e nelle sale da ballo possono essere presenti contemporaneamente al massimo 100 ospiti nel settore degli ospiti, nel
-locale o in ciascuno dei settori di cui all’articolo 6 capoverso 1.
 13
 
 818.101.26
 
-6
-
-Lotta contro le malattie
-
-Piani di protezione per grandi manifestazioni
-
-I piani di protezione per grandi manifestazioni devono inoltre contenere in particolare quanto segue:
-a.
-
-la prova che i provvedimenti contrastano efficacemente i pericoli della
-grande manifestazione indicati nell’analisi dei rischi, segnatamente per
-quanto riguarda:
-1. il tipo di manifestazione,
-2. la visita o la partecipazione di gruppi di persone particolarmente a rischio,
-3. i comportamenti tipici dei visitatori e dei partecipanti,
-4. le circostanze locali e infrastrutturali del luogo della manifestazione,
-5. i settori in cui presumibilmente non può essere rispettata la distanza o in
-cui sono da attendersi assembramenti di persone,
-6. l’arrivo e la partenza di visitatori e partecipanti (trasporti pubblici, mezzi di trasporto privati, strutture di ristorazione usualmente frequentate
-prima o dopo la manifestazione);
-
-b.
-
-la regolamentazione dei flussi di persone nel settore di accesso antistante al
-luogo o alla struttura in cui si svolge la manifestazione, in accordo con le locali forze di sicurezza e imprese di trasporto;
-
-c.
-
-la regolamentazione dei flussi di persone in tutti i settori all’interno del
-luogo o della struttura in cui si svolge la manifestazione, che sono accessibili
-ai visitatori e ai partecipanti, in particolare all’ingresso, durante le pause e al
-termine della manifestazione;
-
-d.
-
-le misure per evitare l’ingresso di persone ammalate di COVID-19 o che
-presentano sintomi da COVID-19;
-
-e.
-
-la descrizione della separazione tra i settori destinati ai visitatori e quelli del
-palco o in cui si svolge la competizione sportiva;
-
-f.
-
-le limitazioni in relazione all’occupazione dei posti a sedere, in particolare il
-numero di posti a sedere messi a disposizione e quelli da lasciare liberi;
-
-g.
-
-la procedura per la registrazione dei dati di contatto dei visitatori e dei partecipanti, compresi i numeri di posto e le indicazioni dei settori, nonché i
-provvedimenti volti a garantire la correttezza dei dati registrati e il rispetto
-delle prescrizioni in materia di protezione dei dati;
-
-h.
-
-le prescrizioni concernenti il rispetto e il controllo del necessario distanziamento o l’uso di mascherine facciali nei settori d’accesso, in quelli destinati
-alle pause e nei settori dei bagni nel luogo della manifestazione nonché nel
-settore destinato agli spettatori;
-
-i.
-
-la procedura da seguire in presenza di casi infezione sospetta o confermata
-tra i visitatori, i partecipanti o il personale che ha contatto con il pubblico;
-
-j.
-
-i provvedimenti relativi alla distribuzione di alimenti e bevande e alla ristorazione, comprese le regole concernenti la vendita di bevande alcoliche;
-
 14
-
-Ordinanza COVID-19 situazione particolare
-
-k.
-
-818.101.26
-
-le misure di igiene, in particolare la messa a disposizione di disinfettanti,
-pulizie periodiche, areazione;
-
-l.
-
-le istruzioni sul comportamento destinate ai partecipanti;
-
-m.
-
-i provvedimenti per informare i visitatori e i partecipanti sulle misure di
-igiene e di comportamento in vigore, in particolare sulla procedura da seguire nel caso di un’infezione di cui si viene a conoscenza dopo la manifestazione;
-
-n.
-
-i provvedimenti per l’istruzione del personale in relazione ai provvedimenti
-in vigore, al riconoscimento di sintomi da COVID-19 e la procedura da seguire in caso di sospetto d’infezione nel pubblico;
-
-o.
-
-la procedura da seguire in caso di infrazioni alle prescrizioni del piano di
-protezione da parte di visitatori e partecipanti.
-
-15
-
-818.101.26
-
-16
 
 Lotta contro le malattie
