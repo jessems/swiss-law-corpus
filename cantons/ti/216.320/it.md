@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "216.320"
 title: "Regolamento sugli emolumenti per il rilascio di estratti ed elaborazioni della misurazione ufficiale"
 lang: "it"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/126509/it"
+version: "2020-10-30"
+source: "https://www.lexfind.ch/tolv/191846/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22623"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 216.320
 
 Regolamento
-sugli emolumenti per il rilascio di estratti ed elaborazioni
-della misurazione ufficiale
+sugli emolumenti per il rilascio di estratti ed elaborazioni della misurazione
+ufficiale
 (del 13 marzo 2007)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge sulla misurazione ufficiale (LMU) dell’8 novembre 2005;
+richiamata la legge sulla misurazione ufficiale (LMU) dell’8 novembre 2005,
 decreta:
 Capitolo primo
 Disposizioni generali
@@ -63,9 +63,9 @@ Tipo C: dati digitali del livello «altimetria», comprendenti i dati originari 
 terreno (MDT) e le elaborazioni standard e speciali.
 Tipo D: estratto del piano corografico (cartaceo o digitale) ed estratto digitale del piano di base della
 MU (PB-MU).
-Tipo E: accesso ai geoservizi, altri estratti ed elaborazioni della MU.
-1 Art. modificato dal R 27.2.2013; in vigore dal 5.3.2013 - BU 2013, 118; precedente modifica: BU 2012,
-135.
+Tipo E: altri estratti ed elaborazioni della MU.
+1 Art. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedenti modifiche: BU
+2012, 135; BU 2013, 118.
 
 1
 
@@ -74,46 +74,67 @@ Tipo E: accesso ai geoservizi, altri estratti ed elaborazioni della MU.
 Tipo di utente
 1Sono definiti utenti permanenti (UP) coloro che richiedono estratti ed elaborazioni del
 Art. 7
-tipo A secondo l’art. 6 e che sottoscrivono con il Dipartimento delle finanze e dell’economia (DFE)
-un accordo della durata di almeno quattro anni per accedere regolarmente ai dati aggiornati di tale
-comparto.
+tipo A secondo l’art. 6 e che sottoscrivono con la Divisione dell’economia un accordo della durata di
+almeno un anno per accedere regolarmente ai dati aggiornati di tale comparto.2
 2Sono definiti utenti occasionali (UO) tutti gli altri richiedenti di estratti ed elaborazioni della MU.
 Obbligo degli emolumenti ed eccezioni
 1Per tutti gli utenti permane l’obbligo del pagamento di un emolumento.
-Art. 82
+Art. 83
 2...
 3I servizi delle amministrazioni comunali sono esonerati dal pagamento della tassa di base che
 colpisce gli estratti ed elaborazioni di tipo A, a condizione che le richieste riguardino la loro
 giurisdizione e siano utilizzati esclusivamente per scopi interni o per forniture nell’ambito di mandati
 esterni affidati a terzi riguardanti la loro giurisdizione.
-4Per le forniture di estratti ed elaborazioni di tipo A dell’Ufficio del catasto e dei riordini fondiari (in
+4Per le forniture di estratti ed elaborazioni di tipo A dell’Ufficio del catasto e dei riordini fondiari (di
 seguito: Ufficio) ai servizi dell’Amministrazione federale (ad eccezione delle aziende La Posta e
-FFS) e agli istituti scolastici è dovuta unicamente la tassa di funzionamento relativa ai costi di
-disbrigo.3
-5Per le forniture di estratti ed elaborazioni di tipo A dell’Ufficio ai servizi dell’Amministrazione
-cantonale non è dovuto alcun emolumento.4
+FFS) è dovuta unicamente la tassa di funzionamento relativa ai costi di disbrigo.4
+5Per le forniture di estratti ed elaborazioni di tutti i tipi dell’Ufficio ai servizi dell’Amministrazione
+cantonale non è dovuto alcun emolumento.5
+6Per le forniture di estratti ed elaborazioni di tipo A e B agli istituti scolastici, per utilizzazione a scopo
+didattico, sono dovuti unicamente i costi di estrazione ed elaborazione calcolati a regia, in funzione
+del tempo effettivamente impiegato (tabella dei prezzi a regia per lavori nella misurazione ufficiale,
+categoria D).6
 Capitolo secondo
 Diffusione dei dati, controllo
 Diffusione dei dati
-Art. 95
+Art. 97
 Il rilascio di estratti ed elaborazioni del tipo A e B ai servizi dell’Amministrazione
 cantonale, rispettivamente del tipo C e D ad ogni utente, sono di esclusiva competenza dell’Ufficio.
 Attestato
-Art. 106 Con ogni fornitura di estratti o di elaborazioni della MU, i geometri revisori e l’Ufficio sono
-tenuti a rilasciare un attestato sul relativo standard di qualità e sullo stato d’aggiornamento.
-Sull’attestato devono figurare le indicazioni del Comune o delle zone interessate (coordinate minime
-e massime), il destinatario e la data di emissione. L’attestato è accompagnato dalle disposizioni per
-le limitazioni d’uso degli estratti o delle elaborazioni rilasciati.
+Art. 108 Con ogni fornitura di estratti o di elaborazioni della MU, gli ingegneri geometri revisori e
+l’Ufficio sono tenuti a rilasciare un attestato sul relativo standard di qualità e sullo stato
+d’aggiornamento. Sull’attestato devono figurare le indicazioni del comune o delle zone interessate
+(coordinate minime e massime), il destinatario e la data di emissione. L’attestato è accompagnato
+dalle disposizioni per le limitazioni d’uso degli estratti o delle elaborazioni rilasciati.
 Controllo, abuso
-Art. 117 In caso di utilizzazione abusiva degli estratti o delle elaborazioni della MU, l’Ufficio fattura
+Art. 119 In caso di utilizzazione abusiva degli estratti o delle elaborazioni della MU, l’Ufficio fattura
 d’ufficio gli emolumenti, includendo le spese amministrative.
 Capitolo terzo
 Tariffe
 Rilascio di dati del tipo A
+
+Cpv. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314.
+Art. modificato dal R 3.4.2012; in vigore dal 6.4.2012 - BU 2012, 135.
+4 Cpv. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedente modifica: BU
+2014, 526.
+5 Cpv. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedente modifica: BU
+2014, 526.
+6 Cpv. introdotto dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314.
+7 Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 526; precedente modifica: BU 2012,
+135.
+8 Art. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedente modifica: BU
+2014, 526.
+9 Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 526.
+2
+3
+
+2
+
+216.320
 1Gli UP pagano la tassa di base e la tassa di funzionamento per ogni unità MU richiesta.
 Art. 12
-Il contratto pluriennale stipulato con il DFE garantisce loro un accesso illimitato ai dati del comparto
-interessato, previo pagamento annuale della tassa di funzionamento.
+Il contratto stipulato con la Divisione dell’economia garantisce loro un accesso illimitato ai dati del
+comparto interessato.10
 2Gli UO che necessitano dati del tipo A secondo l’art. 6 pagano, alla prima richiesta, la tassa di base
 e la tassa di funzionamento per ogni unità MU. Il pagamento dell’emolumento garantisce loro un
 unico accesso ai dati. Per richieste successive della stessa unità MU sono dovuti soltanto il
@@ -122,37 +143,20 @@ contributo complementare e la tassa di funzionamento.
 Emolumento
 UP
 UO
-Art. modificato dal R 3.4.2012; in vigore dal 6.4.2012 - BU 2012, 135.
-Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 526.
-4 Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 526.
-5 Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 526; precedente modifica: BU 2012,
-135.
-6 Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 526.
-7 Art. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 526.
-2
-3
-
-2
-
-216.320
-Tassa base (contributo
-unico)
-Tassa base (contr.
-complementare)
+Tassa base
+fr 320.00/unità MU + fr 320.00/unità MU
+(contributo unico)
+fr 190.00/MB
++ Fr 190.00/MB
+Tassa base
+fr 50.00/unità
+fr 50.00/unità MU
+(contr. complementare) MU/anno
 Tassa funzionamento
+fr 300.00/unità
+fr 300.00/unità MU
 (gestione + disbrigo)
-
-Fr 320.--/unità MU +
-Fr 190.--/MB
-Fr 50.--/unità
 MU/anno
-Fr 300.--/unità
-MU/anno
-
-Fr 320.--/unità MU
-+ Fr 190.--/MB
-Fr 50.--/unità MU
-Fr 300.--/unità MU
 
 Rilascio di dati del tipo B
 1Gli UO che necessitano dati del tipo B secondo l’art. 6 riguardanti estratti di superficie
@@ -165,21 +169,25 @@ partecipazione ai costi di gestione commisurata alla superficie.
 3L’ammontare degli emolumenti è esposto nella seguente tabella:
 Emolumento
 UO
-Tassa funzionamento Tutti gli estratti
-Fr 160.-(costi disbrigo)
-Tassa funzionamento Supplemento per superfici
-Fr 1.--/ ha
+Tassa funzionamento
+Tutti gli estratti
+fr 160.00
+(costi disbrigo)
+Tassa funzionamento
+Supplemento per
+fr 1.00/ ha
 (costi gestione)
-maggiori di 16 ha e minori o
+superfici maggiori di
+16 ha e minori o
 uguali a 140 ha
 Rilascio di dati del tipo C
-Art. 148 1Di regola, le forniture dei dati del tipo C sono eseguite per settori rettangolari di 1’312.5
+Art. 1411 1Di regola, le forniture dei dati del tipo C sono eseguite per settori rettangolari di 1’312.5
 ha, corrispondenti ad un sedicesimo della carta nazionale 1:25’000.
 2L’ammontare degli emolumenti è esposto nella seguente tabella:
 Descrizione
-Privati ed enti pubblici Studenti
-Fr. / ha
-Fr. / ha
+Privati ed enti pubblici Istituti scolastici
+fr. / ha
+fr. / ha
 Dati originari
 Nuvola punti grezzi
 0.80
@@ -207,39 +215,42 @@ Ombreggiature pixel 1x1m
 0.50
 0.15
 3Per richieste di perimetri particolari, di dimensione diversa dal settore normale, ai costi unitari per
-ettaro è applicato un supplemento di Fr. 100.-- per privati ed enti pubblici, rispettivamente di Fr 25.–
-per studenti. La superficie minima dell’ordinazione è di un ettaro.
-4Per richieste di elaborazioni speciali (altri formati o altri prodotti), ai costi fissati ai capoversi 2 e 3
-è applicato un supplemento calcolato a regia, in funzione del tempo effettivamente impiegato
-(Tabella dei prezzi a regia nei lavori della misurazione ufficiale, categoria C).
+ettaro è applicato un supplemento di 100 franchi per privati ed enti pubblici, rispettivamente di 25
+franchi per istituti scolastici. La superficie minima dell’ordinazione è di un ettaro.
+4Per richieste di elaborazioni speciali (altri formati o altri prodotti), ai costi fissati ai cpv. 2 e 3 è
+applicato un supplemento calcolato a regia, in funzione del tempo effettivamente impiegato (tabella
+dei prezzi a regia per lavori nella misurazione ufficiale, categoria D).
 5Agli emolumenti di cui al cpv. 2 è applicato un ribasso in funzione della quantità di settori interessati
 così definito:
+Cpv. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314.
+Art. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedente modifica: BU
+2012, 135.
 
-8
+10
+11
 
-Art. modificato dal R 3.4.2012; in vigore dal 6.4.2012 - BU 2012, 135.
 3
 
 216.320
 
-6I prezzi ribassati per studenti di cui ai cpv. 2 e 3 sono applicabili unicamente per utilizzazione a
+6I
 
-scopo didattico.
-7Gli estratti forniti ai geometri per l’esecuzione di lavori di MU sono esenti da emolumenti.
-
+prezzi ribassati per istituti scolastici di cui ai cpv. 2 e 3 sono applicabili unicamente per
+utilizzazione a scopo didattico.
+7Gli estratti forniti agli ingegneri geometri per l’esecuzione di lavori di MU sono esenti da emolumenti.
 Rilascio di dati del tipo D
-Art. 159 1Gli estratti del piano corografico sono rilasciati per piano. L’ammontare degli
-emolumenti è esposto nella seguente tabella:10
+a) piano corografico
+Art. 1512 1Gli estratti del piano corografico sono rilasciati per foglio. L’ammontare degli emolumenti
+è esposto nella seguente tabella:
 Supporto
-Privati ed Enti pubblici
-Studenti
-Fr. / piano
-Fr. / piano
+Privati ed enti pubblici
+Istituti scolastici
+fr. / foglio
+fr. / foglio
 Cartaceo, prima copia
 36.00
 8.00
-Cartaceo, copie successive
-11.00
+Cartaceo, copie successive 11.00
 8.00
 Film
 50.00
@@ -247,89 +258,75 @@ Film
 Digitale
 60.00
 20.00
-2Gli estratti forniti ai geometri per l’esecuzione di lavori di MU sono esenti da emolumenti.
-3I prezzi ribassati per studenti sono applicabili unicamente per utilizzazione a scopo didattico.
-Art. 15a11 1Gli estratti del piano di base della MU (PB-MU) sono rilasciati per settori rettangolari di
+2Gli estratti forniti agli ingegneri geometri per l’esecuzione di lavori di MU sono esenti da emolumenti.
+3I prezzi ribassati per istituti scolastici sono applicabili unicamente per utilizzazione a scopo
+didattico.
+b) piano di base13
+Art. 15a14 1Gli estratti del piano di base della MU (PB-MU) sono rilasciati per settori rettangolari di
 1’312.5 ha, corrispondenti ad un sedicesimo della carta nazionale 1:25’000. L’ammontare degli
 emolumenti è esposto nella seguente tabella:
 Scala
-Privati ed Enti
-Studenti
-pubblici
-Fr. / sedicesimo
-Fr. /
-sedicesimo
+Privati ed enti pubblici
+Istituti scolastici
+fr. / sedicesimo
+fr. / sedicesimo
 Digitale 1:5’000
-60.–
-20.–
+60.00
+20.00
 b/n o colori
 Digitale 1:10’000
-50.–
-16.–
+50.00
+16.00
 b/n o colori
-2Gli estratti forniti ai geometri per l’esecuzione di lavori di MU sono esenti da emolumenti.
-3I prezzi ribassati per studenti sono applicabili unicamente per utilizzazione a scopo didattico.
+2Gli estratti forniti agli ingegneri geometri per l’esecuzione di lavori di MU sono esenti da emolumenti.
+3I prezzi ribassati per istituti scolastici sono applicabili unicamente per utilizzazione a scopo
+didattico.
 Rilascio di dati del tipo E
-Art. 1612 1L’accesso e l’utilizzazione dei dati digitali della MU di tutto il Cantone Ticino mediante
-geoservizi è subordinato ad autorizzazione.
-L’ammontare degli emolumenti forfettari è esposto nella seguente tabella:
-Abbonamento mensile Uso privato
-Uso commerciale
-Fr./mese
-Fr./mese
-Art. modificato dal R 3.4.2012; in vigore dal 6.4.2012 - BU 2012, 135.
-Cpv. modificato dal R 27.2.2013; in vigore dal 5.3.2013 - BU 2013, 118.
-11 Art. introdotto dal R 27.2.2013; in vigore dal 5.3.2013 - BU 2013, 118.
-12 Art. modificato dal R 27.2.2013; in vigore dal 5.3.2013 - BU 2013, 118.
-9
 
-10
+Art. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedenti modifiche: BU
+2012, 135; BU 2013, 118.
+13 Nota marginale introdotta dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314.
+14 Art. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedente modifica: BU
+2013, 118.
+12
 
 4
 
 216.320
-Servizio di
-100.–
-2’500.–
-rappresentazione
-(WMS-MU)
-Servizio di
-1’000.–
-25’000.–
-rappresentazione
-(WMS-MU)
-2L’abbonamento annuale si rinnova automaticamente se non viene data disdetta scritta entro 1
-mese dalla scadenza.
-3L’accesso da parte dei geometri per l’esecuzione di lavori di MU è esente da emolumenti.
-Art. 16a13 Per gli altri estratti o elaborazioni della MU il servizio che li fornisce preleva gli
-emolumenti in base alla Tariffa per la tenuta a giorno delle misurazioni catastali nel Cantone Ticino
+Art. 1615 Per gli altri estratti o elaborazioni della MU il servizio che li fornisce preleva gli
+emolumenti in base alla tariffa per la tenuta a giorno della misurazione ufficiale nel Cantone Ticino
 del 17 dicembre 2002.
+Art. 16a
+
+...16
 Capitolo quarto
 Riscossione degli emolumenti
-Incasso, bonifico al Cantone
-e spese amministrative
-1Per forniture agli UP, l’Ufficio fattura e riscuote il contributo unico della tassa di base
+
+Incasso, bonifico al Cantone e spese amministrative
+1Per forniture agli UP, l’Ufficio fattura e riscuote la tassa di base, mentre la tassa di
 Art. 17
-(una tantum), mentre il contributo complementare e la tassa di funzionamento sono fatturati e
-riscossi dal servizio che fornisce gli estratti e le elaborazioni.14
+funzionamento è fatturata e riscossa dal servizio che fornisce gli estratti e le elaborazioni.17
 2Per forniture agli UO il servizio che fornisce gli estratti e le elaborazioni fattura e riscuote gli
 emolumenti a suo favore (tassa di funzionamento) e quelli a favore del Cantone (tassa di base).
 3Annualmente, il servizio che fornisce gli estratti e le elaborazioni allestisce un elenco delle forniture
-e provvede a bonificare al Cantone il contributo complementare della tassa di base per gli utenti
-permanenti e l’intera tassa di base per gli utenti occasionali, detratto un indennizzo per le spese
-amministrative pari al 4% dell’importo complessivo da bonificare.
+e provvede a bonificare al Cantone la tassa di base per gli UO, detratto un indennizzo per le spese
+amministrative pari al 4% dell’importo complessivo da bonificare.18
 Capitolo quinto
 Disposizioni finali
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra immediatamente in vigore.15
+ed entra immediatamente in vigore.19
 Pubblicato nel BU 2007, 102.
 
-Art. introdotto dal R 27.2.2013; in vigore dal 5.3.2013 - BU 2013, 118.
-Cpv. modificato dal R 10.12.2014; in vigore dal 1.11.2014 - BU 2014, 526.
-15 Entrata in vigore: 16 marzo 2007 - BU 2007, 106.
-13
-14
+Art. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedente modifica: BU
+2013, 118.
+16 Art. abrogato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedente modifica: BU 2013,
+118.
+17 Cpv. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314; precedente modifica: BU
+2014, 526.
+18 Cpv. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 314.
+19 Entrata in vigore: 16 marzo 2007 - BU 2007, 106.
+15
 
 5
