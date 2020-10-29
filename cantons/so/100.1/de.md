@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "100.1"
 title: "Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-27"
-source: "https://www.lexfind.ch/tolv/191660/de"
+version: "2020-10-30"
+source: "https://www.lexfind.ch/tolv/191944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33010"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über Massnahmen des
 Kantons Solothurn zur Bekämpfung der
 Covid-19-Epidemie (V Covid-19)
-Vom 21. Oktober 2020 (Stand 27. Oktober 2020)
+Vom 21. Oktober 2020 (Stand 30. Oktober 2020)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn
@@ -43,78 +43,75 @@ Parkanlagen, sind verboten.
 § 2
 Erhebung und Überprüfung von Kontaktdaten
 1
-Betreiber und Betreiberinnen von Bar- und Clubbetrieben, Diskotheken
-und Tanzlokalen sind verpflichtet, von ihren Gästen vor dem Einlass in die
-Lokalität in Ergänzung zu Ziffer 4.4 des Anhangs zur Verordnung über
-Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 19. Juni 2020 2) folgende
-Daten zu erheben:
-a)
-vollständige Adresse;
+Betreiber und Betreiberinnen von Barbetrieben sind vor dem Einlass der
+Gäste in die Lokalität verpflichtet, pro Gästegruppe von mindestens einer
+Person sowie von Einzelpersonen folgende Kontaktdaten zu erheben:*
+a)*
+Name, Vorname und vollständige Adresse;
 b)
 Geburtsdatum;
 c)
 Mobiltelefonnummer;
+d)* E-Mail-Adresse;
+e)*
+Tisch- oder Sitzplatznummer.
 1)
-2)
 
 BGS 111.1.
-SR 818.101.26.
 
 GS 2020, 60
 
 1
 
 100.1
-d)
-E-Mail-Adresse.
-2
 Sie haben die Angaben der Gäste vor Einlass in die Lokalität anhand eines
 amtlichen Ausweises zu überprüfen und die Mobiltelefonnummer zu verifizieren.
 3
 Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen sortierten, elektronischen Gästeliste zu erheben und aufzubewahren. Das Gesundheitsamt kann Vorgaben in Bezug auf die Art und Weise der Erhebung, Aufbewahrung und Übermittlung der elektronischen Gästeliste machen.
 4
-Die Absätze 1-3 sind sinngemäss auf die im betreffenden Betrieb tätigen
-Personen anwendbar.
+Die Absätze 1-3 sind sinngemäss auf die im Barbetrieb tätigen Personen
+anwendbar.*
 5
-Die verantwortlichen Personen von Bar- und Clubbetrieben, Diskotheken
-und Tanzlokalen sorgen dafür, dass mindestens eine der von ihnen bezeichneten Kontaktpersonen täglich zwischen 07.00 Uhr und 22.00 Uhr erreichbar ist. Sie gewährleisten zudem, dass die elektronische Gästeliste
-dem Gesundheitsamt auf dessen Anfrage hin innerhalb von höchstens zwei
-Stunden übermittelt wird.
+Die verantwortlichen Personen von Barbetrieben sorgen dafür, dass mindestens eine der von ihnen bezeichneten Kontaktpersonen täglich zwischen 07.00 Uhr und 22.00 Uhr erreichbar ist. Sie gewährleisten zudem,
+dass die elektronische Gästeliste dem Gesundheitsamt auf dessen Anfrage
+hin innerhalb von höchstens zwei Stunden übermittelt wird.*
 6
-Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 Covid-19-Verordnung besondere Lage.
+Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 der Verordnung über Massnahmen in der
+besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 19. Juni 20201).*
+2
+
+§ 2bis* Für das Publikum geschlossene Einrichtungen und Betriebe
+1
+Folgende öffentlich zugängliche Einrichtungen und Betriebe sind für das
+Publikum geschlossen:
+a)
+Shishabars;
+b)
+Clubbetriebe;
+c)
+Erotik- und Sexbetriebe.
 § 3
 
-Restaurations-, Bar- und Clubbetriebe, Diskotheken und Tanzlokale
+Restaurations- und Barbetriebe sowie Take-away- und ImbissBetriebe*
 1
-In Bar- und Clubbetrieben, Diskotheken und Tanzlokalen dürfen insgesamt höchstens 50 Gäste gleichzeitig anwesend sein.*
+In Barbetrieben dürfen insgesamt höchstens 30 Gäste gleichzeitig anwesend sein.*
 1bis
-In Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen
-darf die Grösse der Gästegruppen höchstens vier Personen pro Tisch betragen, wobei diese Einschränkung nicht für Eltern mit Kindern gilt. Sofern
-keine Schutzmassnahmen ergriffen werden, gilt ein Mindestabstand von
-1.5 Metern zwischen den an den verschiedenen Tischen sitzenden Personen.*
+…*
 2
-Bar- und Clubbetriebe, Diskotheken und Tanzlokale müssen am Samstag
-und am Sonntag1) zwischen 01.00 Uhr und 06.00 Uhr geschlossen bleiben.
-Im Übrigen gilt § 19 des Wirtschafts- und Arbeitsgesetzes (WAG)
-vom 8. März 20152).
+Take-away- und Imbissbetriebe müssen zwischen 23.00 Uhr und 06.00 Uhr
+geschlossen bleiben.*
 3
-In sämtlichen Restaurations-, Bar- und Clubbetrieben, Diskotheken und
-Tanzlokalen sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage3) zu erheben. Werden mehrere räumlich getrennte Gästebereiche betrieben, sind die Kontaktdaten für jeden Gästebereich gesondert zu
-erheben. In Bezug auf die Erhebung und die Aufbewahrung der Kontaktdaten ist § 2 Absatz 3 sinngemäss anwendbar.
+In sämtlichen Restaurations- und Barbetrieben sind die Kontaktdaten gemäss § 2 Absatz 1 zu erheben. Werden mehrere räumlich getrennte Gästebereiche betrieben, sind die Kontaktdaten für jeden Gästebereich gesondert zu erheben. In Bezug auf die Erhebung und die Aufbewahrung der
+Kontaktdaten ist § 2 Absatz 3 sinngemäss anwendbar.*
 4
-Die Betreiber und Betreiberinnen von Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind verpflichtet, ihre Gäste auf die
-Empfehlung zur Verwendung der Swiss Covid-App mittels Aushang, Flyern
-oder anderen geeigneten Medien hinzuweisen.
+Die Betreiber und Betreiberinnen von Restaurations- und Barbetrieben
+sind verpflichtet, ihre Gäste auf die Empfehlung zur Verwendung der Swiss
+Covid-App mittels Aushang, Flyern oder anderen geeigneten Medien hinzuweisen.*
 
 1)
 
-2)
-3)
-
 2
 
-Formlos berichtigt gemäss § 15 Absatz 1 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG); BGS 111.31.
-BGS 940.11.
 SR 818.101.26.
 
 100.1
@@ -126,34 +123,50 @@ Personen, welche im Rahmen ihrer beruflichen Tätigkeit mitwirken, und
 Personen, die bei der Durchführung der Veranstaltung mithelfen, werden
 nicht mitgezählt. Von der Beschränkung der Personenanzahl ausgenommen sind:*
 a)*
-Gemeindeversammlungen;
-b)* politische Versammlungen der Legislativen auf kantonaler und kommunaler Ebene;
+…
+b)* Versammlungen der Legislativen auf kantonaler und kommunaler
+Ebene;
+bbis)* unaufschiebbare Versammlungen öffentlich-rechtlicher Körperschaften;
+bter)* Versammlungen, die für die Funktionsfähigkeit von institutionellen
+Begünstigten gemäss Artikel 2 Absatz 1 des Bundesgesetzes über die
+von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten
+und Erleichterungen sowie finanziellen Beiträge (Gaststaatgesetz,
+GSG) vom 22. Juni 20071) notwendig sind;
 c)*
 politische und zivilgesellschaftliche Kundgebungen sowie Unterschriftensammlungen.
 2
 …*
 3
-Es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere
-Lage1) zu erheben. In Bezug auf die Erhebung und die Aufbewahrung der
-Kontaktdaten ist § 2 Absatz 3 sinngemäss anwendbar.*
+Es sind die Kontaktdaten gemäss § 2 Absatz 1 zu erheben. In Bezug auf
+die Erhebung und die Aufbewahrung der Kontaktdaten ist § 2 Absatz 3
+sinngemäss anwendbar.*
+3bis
+Für nicht ausschliesslich an einem bestimmten, eingegrenzten Ort stattfindende Veranstaltungen und Aktivitäten, bei welchen sich die teilnehmenden Personen in regelmässiger Bewegung befinden, gelten in belebten Bereichen von urbanen Zentren und Dorfkernen sowie in weiteren Bereichen des öffentlichen Raums, in welchen aufgrund der dort vorhandenen Konzentration von Personen der Mindestabstand von 1.5 Metern nicht
+eingehalten werden kann, die folgenden Vorgaben:*
+a)
+Die Grösse der Gruppen darf höchstens 5 Personen betragen.
+b)
+Zwischen den verschiedenen Gruppen gilt ein Mindestabstand von
+3 Metern.
 4
-An privaten Veranstaltungen im Familien- und Freundeskreis, die nicht in
-öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, dürfen
-höchstens 15 Personen teilnehmen. Die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts gilt nicht.*
+Für private Veranstaltungen im Familien- und Freundeskreis, die nicht in
+öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, gilt Artikel 6 Absatz 2 Covid-19-Verordnung besondere Lage2).*
 § 5
 Strafbestimmung
 1
 Widerhandlungen gegen die Vorschriften dieser Verordnung werden gemäss Artikel 83 Absatz 1 Buchstabe j und Absatz 2 des Bundesgesetzes
-über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 20122) mit Busse bestraft.
+über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 20123) mit Busse bestraft.
 RRB Nr. 2020/1474 vom 21. Oktober 2020.
 Inkrafttreten am 22. Oktober 2020.
 Die Notverordnung gilt längstens bis zum 31. Januar 2021.
 Publiziert im Amtsblatt vom 23. Oktober 2020.
-Vom Kantonsrat genehmigt am ... (KRB Nr. RG ...).
-
+Vom Kantonsrat genehmigt am 11. November 2020 (KRB Nr. RG 0192/2020,
+RG 0193/2020, RG 0196/2020).
 1)
 2)
+3)
 
+SR 192.12.
 SR 818.101.26.
 SR 818.101.
 
@@ -189,6 +202,15 @@ Element
 26.10.2020
 26.10.2020
 26.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
 
 27.10.2020
 27.10.2020
@@ -197,6 +219,15 @@ Element
 27.10.2020
 27.10.2020
 27.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
 
 § 4 Abs. 1
 § 4 Abs. 1, a)
@@ -204,6 +235,54 @@ Element
 § 4 Abs. 1, c)
 § 4 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 4
+§ 2 Abs. 1
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, d)
+§ 2 Abs. 1, e)
+§ 2 Abs. 4
+§ 2 Abs. 5
+§ 2 Abs. 6
+§ 2bis
+§3
+
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+
+§ 3 Abs. 1
+§ 3 Abs. 1bis
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 4 Abs. 1, a)
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, bbis)
+§ 4 Abs. 1, bter)
+§ 4 Abs. 3
+§ 4 Abs. 3bis
 § 4 Abs. 4
 
 4
@@ -222,6 +301,28 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2020, 61
@@ -236,81 +337,211 @@ GS 2020, 61
 GS 2020, 61
 GS 2020, 61
 GS 2020, 61
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
 
 100.1
 * Änderungstabelle - Nach Artikel
 Element
 § 1bis
 § 1ter
-§ 3 Abs. 1
-§ 3 Abs. 1bis
-§4
+§ 2 Abs. 1
+§ 2 Abs. 1, a)
+§ 2 Abs. 1, d)
+§ 2 Abs. 1, e)
+§ 2 Abs. 4
+§ 2 Abs. 5
+§ 2 Abs. 6
+§ 2bis
+§3
 
 Beschluss
 26.10.2020
 26.10.2020
-26.10.2020
-26.10.2020
-26.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
 
 Inkrafttreten
 27.10.2020
 27.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+
+§ 3 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 1bis
+§ 3 Abs. 1bis
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3 Abs. 4
+§4
+
+26.10.2020
+30.10.2020
+26.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+26.10.2020
+
 27.10.2020
+30.10.2020
 27.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
 27.10.2020
 
 § 4 Abs. 1
 § 4 Abs. 1, a)
+§ 4 Abs. 1, a)
 § 4 Abs. 1, b)
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, bbis)
+§ 4 Abs. 1, bter)
 § 4 Abs. 1, c)
 § 4 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 3
+§ 4 Abs. 3bis
+§ 4 Abs. 4
 § 4 Abs. 4
 
 26.10.2020
 26.10.2020
+30.10.2020
+26.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
 26.10.2020
 26.10.2020
 26.10.2020
+30.10.2020
+30.10.2020
 26.10.2020
-26.10.2020
+30.10.2020
 
 27.10.2020
 27.10.2020
+30.10.2020
+27.10.2020
+30.10.2020
+30.10.2020
+30.10.2020
 27.10.2020
 27.10.2020
 27.10.2020
+30.10.2020
+30.10.2020
 27.10.2020
-27.10.2020
+30.10.2020
 
 Änderung
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 Sachüberschrift
 geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
 geändert
+geändert
 eingefügt
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2020, 61
 GS 2020, 61
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 61
+GS 2020, 68
+GS 2020, 61
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
 GS 2020, 61
 GS 2020, 61
 GS 2020, 61
+GS 2020, 68
+GS 2020, 61
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
 GS 2020, 61
 GS 2020, 61
 GS 2020, 61
+GS 2020, 68
+GS 2020, 68
 GS 2020, 61
-GS 2020, 61
-GS 2020, 61
-GS 2020, 61
+GS 2020, 68
 
 5
