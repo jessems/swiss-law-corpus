@@ -1,0 +1,121 @@
+---
+jurisdiction: "FR"
+number: "821.40.22"
+title: "Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene"
+lang: "de"
+version: "2020-10-30"
+source: "https://www.lexfind.ch/tolv/191692/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33016"
+format: "pdf"
+---
+
+821.40.22
+Verordnung über die Erklärung der ausserordentlichen
+Lage auf kantonaler Ebene
+vom 28.10.2020 (Fassung in Kraft getreten am 30.10.2020)
+
+Der Staatsrat des Kantons Freiburg
+gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
+2004 (KV);
+gestützt auf das Epidemiengesetz des Bundes vom 28. September 2012
+(EpG);
+gestützt auf das Gesetz vom 13. Dezember 2007 über den Bevölkerungsschutz (BevSG);
+gestützt auf das Gesundheitsgesetz vom 16. November 1999 (GesG);
+in Erwägung:
+Angesichts der Entwicklung der Epidemie auf internationaler, nationaler und
+kantonaler Ebene muss im Kantonsgebiet die ausserordentliche Lage erklärt
+und das kantonale Führungsorgan (KFO) wieder eingesetzt werden und zwar
+bis zur Rückkehr zu einer Situation, die als normal bezeichnet werden kann.
+Auf Antrag der Sicherheits- und Justizdirektion und der Direktion für Gesundheit und Soziales,
+
+beschliesst:
+Art. 1
+1
+Für das gesamte Kantonsgebiet wird die ausserordentliche Lage erklärt.
+2
+Der Staatsrat trifft die erforderlichen Massnahmen zur Abwendung ernster
+und unmittelbar drohender Gefahren.
+Art. 2
+1
+Der Staatsrat überträgt der Sicherheits- und Justizdirektion und der Direktion für Gesundheit und Soziales (die Delegation) die Kompetenz, die nötigen
+dringlichen Massnahmen vorzubereiten.
+
+1
+
+COVID-19, ausserordentliche Lage auf kantonaler Ebene – V
+2
+
+821.40.22
+
+Die Delegation hört die übrigen betroffenen Direktionen an.
+
+Art. 3
+1
+Das kantonale Führungsorgan (KFO) wird mit sofortiger Wirkung im Rahmen der COVID-19-Epidemie eingesetzt. Es hat in den Grenzen seiner Zuständigkeit folgende Verantwortung:
+a) Es vermittelt ein umfassendes Bild der Situation.
+b) Es bestimmt spezifische Präventions- und Vorsorgemassnahmen und
+ordnet sie an.
+c) Es leitet die Zusammenstellung von Einsatzkräften.
+d) Es führt Operationen durch und synchronisiert sie.
+e) Es koordiniert die Information.
+f)
+Es ergreift die ordentlichen Massnahmen, die erforderlich sind, um die
+Situation unter Kontrolle zu bringen.
+g) Es schlägt dem Staatsrat das Ergreifen von ausserordentlichen Massnahmen und Ausnahmemassnahmen vor.
+h) Es überwacht die Instandstellung.
+2
+Je nach Situation kann das KFO diese Aufgaben einem der Partner des Bevölkerungsschutzes übertragen.
+3
+Das KFO kann Spezialistinnen und Spezialisten hinzuziehen, deren Mitarbeit sich für die Bewältigung der Gefahren oder für die Führung der Einsätze
+als notwendig erweist.
+4
+Das KFO arbeitet mit der Konferenz der Generalsekretäre zusammen.
+5
+Wenn es die Situation erfordert, arbeitet das KFO mit ähnlichen Stellen der
+anderen Kantone und des Bundes zusammen, um die Kohärenz der zu treffenden Massnahmen sicherzustellen.
+Art. 4
+1
+Der Staatsrat legt die Zusammensetzung des KFO und der übrigen Organe,
+die bei der Bewältigung der Epidemie mitwirken, in einem Beschluss fest
+und hält darin soweit nötig ihre Arbeitsweise und ihre Kompetenzen fest.
+Art. 5
+1
+Unter Vorbehalt von Artikel 117 KV bleibt diese Verordnung bis 30. November 2020 in Kraft.
+2
+Wenn es die gesundheitliche Lage erfordert, kann ihre Geltungsdauer verlängert werden.
+
+2
+
+COVID-19, ausserordentliche Lage auf kantonaler Ebene – V
+
+821.40.22
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+28.10.2020
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+30.10.2020
+2020_135
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+28.10.2020
+
+3
+
+Inkrafttreten Quelle (ASF seit 2002)
+30.10.2020
+2020_135
