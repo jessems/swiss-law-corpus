@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20200825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20200825-fr-pdf-a.pdf"
+version: "2020-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20201030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20201030-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 25 août 2020)
+du 8 juin 2012 (Etat le 30 octobre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -2099,9 +2099,9 @@ par les sanctions financières
 Cette annexe n’est publiée ni au RO, ni au RS (RO 2013 255 583 1369 3675, 2014 1891
 2477 2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
 2017 2169 3399 3743 3885 5139, 2018 995 1207 2325 2747, 2019 2201 2561 3087,
-2020 571 2573). L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et
-Coopération économique > Relations économiques > Contrôles à l’exportation et sanction
-> Sanctions/Embargos > Sanctions de la Suisse.
+2020 571 2573 4523). L’annexe peut être commandée au SECO, secteur Sanctions,
+Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et
+sanction > Sanctions/Embargos > Sanctions de la Suisse.
 
 Mesures à l’encontre de la Syrie. O
 
