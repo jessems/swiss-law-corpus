@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "100.1"
 title: "Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-27"
-source: "https://bgs.so.ch/api/de/texts_of_law/100.1/versions/4997/show_as_json"
+version: "2020-10-30"
+source: "https://bgs.so.ch/api/de/texts_of_law/100.1/versions/4999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33010"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-E
 
 (V Covid-19)
 
-Vom 21.10.2020 (Stand 27.10.2020)
+Vom 21.10.2020 (Stand 30.10.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -42,52 +42,68 @@ beschliesst:
 
 ###### § 2 Erhebung und Überprüfung von Kontaktdaten
 
-<sup>1</sup> Betreiber und Betreiberinnen von Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind verpflichtet, von ihren Gästen vor dem Einlass in die Lokalität in Ergänzung zu Ziffer 4.4 des Anhangs zur Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 19. Juni 2020[^2] folgende Daten zu erheben:
+<sup>1</sup> Betreiber und Betreiberinnen von Barbetrieben sind vor dem Einlass der Gäste in die Lokalität verpflichtet, pro Gästegruppe von mindestens einer Person sowie von Einzelpersonen folgende Kontaktdaten zu erheben:\*
 
-- a) vollständige Adresse;
+- a)\* Name, Vorname und vollständige Adresse;
 - b) Geburtsdatum;
 - c) Mobiltelefonnummer;
-- d) E-Mail-Adresse.
+- d)\* E-Mail-Adresse;
+- e)\* Tisch- oder Sitzplatznummer.
 
 <sup>2</sup> Sie haben die Angaben der Gäste vor Einlass in die Lokalität anhand eines amtlichen Ausweises zu überprüfen und die Mobiltelefonnummer zu verifizieren.
 
 <sup>3</sup> Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen sortierten, elektronischen Gästeliste zu erheben und aufzubewahren. Das Gesundheitsamt kann Vorgaben in Bezug auf die Art und Weise der Erhebung, Aufbewahrung und Übermittlung der elektronischen Gästeliste machen.
 
-<sup>4</sup> Die Absätze 1-3 sind sinngemäss auf die im betreffenden Betrieb tätigen Personen anwendbar.
+<sup>4</sup> Die Absätze 1-3 sind sinngemäss auf die im Barbetrieb tätigen Personen anwendbar.\*
 
-<sup>5</sup> Die verantwortlichen Personen von Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sorgen dafür, dass mindestens eine der von ihnen bezeichneten Kontaktpersonen täglich zwischen 07.00 Uhr und 22.00 Uhr erreichbar ist. Sie gewährleisten zudem, dass die elektronische Gästeliste dem Gesundheitsamt auf dessen Anfrage hin innerhalb von höchstens zwei Stunden übermittelt wird.
+<sup>5</sup> Die verantwortlichen Personen von Barbetrieben sorgen dafür, dass mindestens eine der von ihnen bezeichneten Kontaktpersonen täglich zwischen 07.00 Uhr und 22.00 Uhr erreichbar ist. Sie gewährleisten zudem, dass die elektronische Gästeliste dem Gesundheitsamt auf dessen Anfrage hin innerhalb von höchstens zwei Stunden übermittelt wird.\*
 
-<sup>6</sup> Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 Covid-19-Verordnung besondere Lage.
+<sup>6</sup> Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 19. Juni 2020[^2].\*
 
-###### § 3 Restaurations-, Bar- und Clubbetriebe, Diskotheken und Tanzlokale
+###### § 2<sup>bis</sup>\* Für das Publikum geschlossene Einrichtungen und Betriebe
 
-<sup>1</sup> In Bar- und Clubbetrieben, Diskotheken und Tanzlokalen dürfen insgesamt höchstens 50 Gäste gleichzeitig anwesend sein.\*
+<sup>1</sup> Folgende öffentlich zugängliche Einrichtungen und Betriebe sind für das Publikum geschlossen:
 
-<sup>1<sup>bis</sup></sup> In Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen darf die Grösse der Gästegruppen höchstens vier Personen pro Tisch betragen, wobei diese Einschränkung nicht für Eltern mit Kindern gilt. Sofern keine Schutzmassnahmen ergriffen werden, gilt ein Mindestabstand von 1.5 Metern zwischen den an den verschiedenen Tischen sitzenden Personen.\*
+- a) Shishabars;
+- b) Clubbetriebe;
+- c) Erotik- und Sexbetriebe.
 
-<sup>2</sup> Bar- und Clubbetriebe, Diskotheken und Tanzlokale müssen am Samstag und am Sonntag[^3] zwischen 01.00 Uhr und 06.00 Uhr geschlossen bleiben. Im Übrigen gilt § 19 des Wirtschafts- und Arbeitsgesetzes (WAG) vom 8. März 2015[^4].
+###### § 3 Restaurations- und Barbetriebe sowie Take-away- und Imbiss-Betriebe\*
 
-<sup>3</sup> In sämtlichen Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage[^5] zu erheben. Werden mehrere räumlich getrennte Gästebereiche betrieben, sind die Kontaktdaten für jeden Gästebereich gesondert zu erheben. In Bezug auf die Erhebung und die Aufbewahrung der Kontaktdaten ist § 2 Absatz 3 sinngemäss anwendbar.
+<sup>1</sup> In Barbetrieben dürfen insgesamt höchstens 30 Gäste gleichzeitig anwesend sein.\*
 
-<sup>4</sup> Die Betreiber und Betreiberinnen von Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen sind verpflichtet, ihre Gäste auf die Empfehlung zur Verwendung der Swiss Covid-App mittels Aushang, Flyern oder anderen geeigneten Medien hinzuweisen.
+<sup>1<sup>bis</sup></sup> …\*
+
+<sup>2</sup> Take-away- und Imbissbetriebe müssen zwischen 23.00 Uhr und 06.00 Uhr geschlossen bleiben.\*
+
+<sup>3</sup> In sämtlichen Restaurations- und Barbetrieben sind die Kontaktdaten gemäss § 2 Absatz 1 zu erheben. Werden mehrere räumlich getrennte Gästebereiche betrieben, sind die Kontaktdaten für jeden Gästebereich gesondert zu erheben. In Bezug auf die Erhebung und die Aufbewahrung der Kontaktdaten ist § 2 Absatz 3 sinngemäss anwendbar.\*
+
+<sup>4</sup> Die Betreiber und Betreiberinnen von Restaurations- und Barbetrieben sind verpflichtet, ihre Gäste auf die Empfehlung zur Verwendung der Swiss Covid-App mittels Aushang, Flyern oder anderen geeigneten Medien hinzuweisen.\*
 
 ###### § 4 Veranstaltungen\*
 
 <sup>1</sup> Es ist verboten, Veranstaltungen mit über 30 Personen durchzuführen. Personen, welche im Rahmen ihrer beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mithelfen, werden nicht mitgezählt. Von der Beschränkung der Personenanzahl ausgenommen sind:\*
 
-- a)\* Gemeindeversammlungen;
-- b)\* politische Versammlungen der Legislativen auf kantonaler und kommunaler Ebene;
+- a)\* …
+- b)\* Versammlungen der Legislativen auf kantonaler und kommunaler Ebene;
+- b<sup>bis</sup>)\* unaufschiebbare Versammlungen öffentlich-rechtlicher Körperschaften;
+- b<sup>ter</sup>)\* Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten gemäss Artikel 2 Absatz 1 des Bundesgesetzes über die von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge (Gaststaatgesetz, GSG) vom 22. Juni 2007[^3] notwendig sind;
 - c)\* politische und zivilgesellschaftliche Kundgebungen sowie Unterschriftensammlungen.
 
 <sup>2</sup> …\*
 
-<sup>3</sup> Es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage[^6] zu erheben. In Bezug auf die Erhebung und die Aufbewahrung der Kontaktdaten ist § 2 Absatz 3 sinngemäss anwendbar.\*
+<sup>3</sup> Es sind die Kontaktdaten gemäss § 2 Absatz 1 zu erheben. In Bezug auf die Erhebung und die Aufbewahrung der Kontaktdaten ist § 2 Absatz 3 sinngemäss anwendbar.\*
 
-<sup>4</sup> An privaten Veranstaltungen im Familien- und Freundeskreis, die nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, dürfen höchstens 15 Personen teilnehmen. Die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts gilt nicht.\*
+<sup>3<sup>bis</sup></sup> Für nicht ausschliesslich an einem bestimmten, eingegrenzten Ort stattfindende Veranstaltungen und Aktivitäten, bei welchen sich die teilnehmenden Personen in regelmässiger Bewegung befinden, gelten in belebten Bereichen von urbanen Zentren und Dorfkernen sowie in weiteren Bereichen des öffentlichen Raums, in welchen aufgrund der dort vorhandenen Konzentration von Personen der Mindestabstand von 1.5 Metern nicht eingehalten werden kann, die folgenden Vorgaben:\*
+
+- a) Die Grösse der Gruppen darf höchstens 5 Personen betragen.
+- b) Zwischen den verschiedenen Gruppen gilt ein Mindestabstand von 3 Metern.
+
+<sup>4</sup> Für private Veranstaltungen im Familien- und Freundeskreis, die nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, gilt Artikel 6 Absatz 2 Covid-19-Verordnung besondere Lage[^4].\*
 
 ###### § 5 Strafbestimmung
 
-<sup>1</sup> Widerhandlungen gegen die Vorschriften dieser Verordnung werden gemäss Artikel 83 Absatz 1 Buchstabe j und Absatz 2 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^7] mit Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen die Vorschriften dieser Verordnung werden gemäss Artikel 83 Absatz 1 Buchstabe j und Absatz 2 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012[^5] mit Busse bestraft.
 
 RRB Nr. 2020/1474 vom 21. Oktober 2020.
 
@@ -97,7 +113,7 @@ Die Notverordnung gilt längstens bis zum 31. Januar 2021.
 
 Publiziert im Amtsblatt vom 23. Oktober 2020.
 
-Vom Kantonsrat genehmigt am 11. November 2020 (KRB Nr. RG 0192/2020, RG 0193/2020).
+Vom Kantonsrat genehmigt am 11. November 2020 (KRB Nr. RG 0192/2020, RG 0193/2020, RG 0196/2020).
 
 GS 2020, 60
 
@@ -118,6 +134,27 @@ GS 2020, 60
 | 26.10.2020 | 27.10.2020 | § 4 Abs. 2 | aufgehoben | GS 2020, 61 |
 | 26.10.2020 | 27.10.2020 | § 4 Abs. 3 | geändert | GS 2020, 61 |
 | 26.10.2020 | 27.10.2020 | § 4 Abs. 4 | eingefügt | GS 2020, 61 |
+| 30.10.2020 | 30.10.2020 | § 2 Abs. 1 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 2 Abs. 1, a) | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 2 Abs. 1, d) | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 2 Abs. 1, e) | eingefügt | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 2 Abs. 4 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 2 Abs. 5 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 2 Abs. 6 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 2<sup>bis</sup> | eingefügt | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 3 | Sachüberschrift geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 3 Abs. 1 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 3 Abs. 1<sup>bis</sup> | aufgehoben | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 3 Abs. 2 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 3 Abs. 3 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 3 Abs. 4 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 4 Abs. 1, a) | aufgehoben | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 4 Abs. 1, b) | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 4 Abs. 1, b<sup>bis</sup>) | eingefügt | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 4 Abs. 1, b<sup>ter</sup>) | eingefügt | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 4 Abs. 3 | geändert | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 4 Abs. 3<sup>bis</sup> | eingefügt | GS 2020, 68 |
+| 30.10.2020 | 30.10.2020 | § 4 Abs. 4 | geändert | GS 2020, 68 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -126,21 +163,40 @@ GS 2020, 60
 | Erlass | 21.10.2020 | 22.10.2020 | Erstfassung | GS 2020, 60 |
 | § 1<sup>bis</sup> | 26.10.2020 | 27.10.2020 | eingefügt | GS 2020, 61 |
 | § 1<sup>ter</sup> | 26.10.2020 | 27.10.2020 | eingefügt | GS 2020, 61 |
+| § 2 Abs. 1 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 2 Abs. 1, a) | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 2 Abs. 1, d) | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 2 Abs. 1, e) | 30.10.2020 | 30.10.2020 | eingefügt | GS 2020, 68 |
+| § 2 Abs. 4 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 2 Abs. 5 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 2 Abs. 6 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 2<sup>bis</sup> | 30.10.2020 | 30.10.2020 | eingefügt | GS 2020, 68 |
+| § 3 | 30.10.2020 | 30.10.2020 | Sachüberschrift geändert | GS 2020, 68 |
 | § 3 Abs. 1 | 26.10.2020 | 27.10.2020 | geändert | GS 2020, 61 |
+| § 3 Abs. 1 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
 | § 3 Abs. 1<sup>bis</sup> | 26.10.2020 | 27.10.2020 | eingefügt | GS 2020, 61 |
+| § 3 Abs. 1<sup>bis</sup> | 30.10.2020 | 30.10.2020 | aufgehoben | GS 2020, 68 |
+| § 3 Abs. 2 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 3 Abs. 3 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 3 Abs. 4 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
 | § 4 | 26.10.2020 | 27.10.2020 | Sachüberschrift geändert | GS 2020, 61 |
 | § 4 Abs. 1 | 26.10.2020 | 27.10.2020 | geändert | GS 2020, 61 |
 | § 4 Abs. 1, a) | 26.10.2020 | 27.10.2020 | eingefügt | GS 2020, 61 |
+| § 4 Abs. 1, a) | 30.10.2020 | 30.10.2020 | aufgehoben | GS 2020, 68 |
 | § 4 Abs. 1, b) | 26.10.2020 | 27.10.2020 | eingefügt | GS 2020, 61 |
+| § 4 Abs. 1, b) | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 4 Abs. 1, b<sup>bis</sup>) | 30.10.2020 | 30.10.2020 | eingefügt | GS 2020, 68 |
+| § 4 Abs. 1, b<sup>ter</sup>) | 30.10.2020 | 30.10.2020 | eingefügt | GS 2020, 68 |
 | § 4 Abs. 1, c) | 26.10.2020 | 27.10.2020 | eingefügt | GS 2020, 61 |
 | § 4 Abs. 2 | 26.10.2020 | 27.10.2020 | aufgehoben | GS 2020, 61 |
 | § 4 Abs. 3 | 26.10.2020 | 27.10.2020 | geändert | GS 2020, 61 |
+| § 4 Abs. 3 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
+| § 4 Abs. 3<sup>bis</sup> | 30.10.2020 | 30.10.2020 | eingefügt | GS 2020, 68 |
 | § 4 Abs. 4 | 26.10.2020 | 27.10.2020 | eingefügt | GS 2020, 61 |
+| § 4 Abs. 4 | 30.10.2020 | 30.10.2020 | geändert | GS 2020, 68 |
 
 [^1]: BGS 111.1.
 [^2]: SR 818.101.26.
-[^3]: Formlos berichtigt gemäss § 15 Absatz 1 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG); BGS 111.31.
-[^4]: BGS 940.11.
-[^5]: SR 818.101.26.
-[^6]: SR 818.101.26.
-[^7]: SR 818.101.
+[^3]: SR 192.12.
+[^4]: SR 818.101.26.
+[^5]: SR 818.101.
