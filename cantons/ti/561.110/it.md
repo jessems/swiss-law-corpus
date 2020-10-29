@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.110"
 title: "Regolamento sulla polizia"
 lang: "it"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188969/it"
+version: "2020-10-30"
+source: "https://www.lexfind.ch/tolv/191847/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21747"
 format: "pdf"
 ---
@@ -425,7 +425,9 @@ commissione del personale unica per tutto il corpo di polizia.
 2Gli ufficiali e i funzionari dirigenti non possono farne parte.
 II. Formazione
 1) Scuola aspiranti agenti di polizia33
-Art. 3434 1La scuola ha la durata di un anno, compreso un periodo di pratica assistita.
+Art. 3434 1La formazione di base per l’ottenimento dell’attestato professionale federale di agente
+di polizia ha la durata di due anni. Il primo presso la Scuola di polizia del V circondario (di seguito
+SCP) e il secondo, di formazione pratica, sotto la responsabilità del corpo di appartenenza.
 2Durante la scuola gli aspiranti possono essere tenuti alla presenza continua, nel rispetto del
 numero dei giorni di congedo totali; non è dato diritto a recupero in relazione all’orario delle lezioni,
 degli esercizi e degli esami.
@@ -446,8 +448,8 @@ uso delle armi, sicurezza personale e sport.
 4L’insegnamento è impartito in particolare da magistrati, funzionari del corpo di polizia e di altri
 servizi dell’amministrazione, da docenti e specialisti esterni all’Amministrazione cantonale; questi
 ultimi sono incaricati dal Dipartimento e retribuiti secondo risoluzione speciale.
-5Gli aspiranti della polizia cantonale sono assimilati a dipendenti dello Stato con incarico revocabile
-in ogni tempo in caso di inidoneità o per motivi gravi.
+5Gli aspiranti e gli agenti in formazione della polizia cantonale sono assimilati a dipendenti dello
+Stato con incarico revocabile in ogni tempo in caso di inidoneità o per motivi gravi.
 2) dichiarazione di fedeltà35
 Art. 3536 Gli agenti di polizia vengono nominati dopo aver dichiarato la propria fedeltà alla
 Costituzione e alle leggi ed aver confermato di adempiere coscienziosamente tutti i doveri imposti
@@ -471,21 +473,22 @@ per ogni agente; il comando regola la partecipazione ai corsi di formazione e le
 caso di mancata partecipazione e/o di non raggiungimento degli obiettivi.
 3Il comandante può sottoscrivere convenzioni concernenti lo scambio temporaneo di agenti con altri
 Cantoni, a fini di istruzione e apprendimento delle lingue, su basi di reciprocità.
-III. Nomina in polizia giudiziaria
-1) concorso38
+
 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-34 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+34 Art. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 318; precedente modifica: BU
+2017, 436.
 35 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 36 Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 37 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-38 Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 32
 33
 
 7
 
 561.110
+III. Nomina in polizia giudiziaria
+1) concorso38
 Art. 3739 1Per la nomina in polizia giudiziaria è indetto un concorso interno alla polizia cantonale
 e/o un concorso pubblico.
 2Il numero di ispettori assunti tramite concorso esterno non deve essere preponderante rispetto al
@@ -515,12 +518,11 @@ produzione orale in francese, tedesco e inglese.
 4) formazione aspiranti ispettori assunti tramite concorso pubblico
 Art. 37c42 1I candidati selezionati con concorso esterno sono assunti come aspiranti ispettori e
 frequentano la Scuola di polizia del V circondario (in seguito SCP).
-2Il superamento con successo della SCP permette l’accesso agli esami federali di professione per
-agente di polizia con attestato professionale federale (in seguito APF) come da relativo regolamento
-d’esami.
-3Con l’ottenimento dell’APF di agente di polizia, l’aspirante assume la funzione di ispettore in
-formazione e accede al periodo di introduzione alla professione (in seguito IP) della durata di due
-anni.
+2…
+3Con il superamento dell’esame preliminare posto al termine della SCP, l’aspirante assume la
+funzione di ispettore in formazione e accede al periodo di introduzione alla professione (di seguito
+IP) della durata di due anni. Al termine del primo dei due anni di IP consegue, dopo il superamento
+dell’esame principale, l’APF di agente di polizia.
 4Il mancato ottenimento dell’APF può implicare, con il consenso dell’autorità di nomina, il prolungo
 dello statuto di aspirante ispettore, in attesa della successiva sessione d’esami.
 5L’introduzione alla professione è finalizzata all’acquisizione delle necessarie conoscenze e
@@ -532,25 +534,26 @@ nomina, il prolungo dello statuto di ispettore in formazione, in attesa della su
 d’esami.43
 7Per le ulteriori disposizioni si applicano le normative in vigore per la SCP.
 5) nomina aspiranti ispettori selezionati tramite concorso interno44
-Art. 3845 1Il Consiglio di Stato nomina gli ispettori di polizia giudiziaria. Per i candidati provenienti
-dall’interno della polizia cantonale, procede alla nomina sentito il preavviso della commissione
-d’esame.
+
+Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+40 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 41 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-42 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+42 Art. modificato dal R 28.10.2020; in vigore dal 30.10.2020 - BU 2020, 318; precedente modifica: BU
+2017, 436.
 43 Cpv. modificato dal R 12.2.2020; in vigore dal 14.2.2020 - BU 2020, 41.
 44 Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-45 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+38
 39
-40
 
 8
 
 561.110
+Art. 3845 1Il Consiglio di Stato nomina gli ispettori di polizia giudiziaria. Per i candidati provenienti
+dall’interno della polizia cantonale, procede alla nomina sentito il preavviso della commissione
+d’esame.
 2I nuovi ispettori sono assegnati secondo le necessità di servizio e possono essere tenuti a periodi
 di pratica presso il Ministero pubblico, presso più servizi di polizia giudiziaria e fuori Cantone.
-
 6) nomina aspiranti ispettori selezionati tramite concorso pubblico
 Art. 38a46 1Il completamento del ciclo di formazione indicato nei capoversi 2, 3 e 5 dell’art. 37c
 permette di proporre la nomina quale ispettore al Consiglio di Stato. In caso contrario verrà
@@ -599,19 +602,20 @@ preliminari se viene a conoscenza di possibili infrazioni ai doveri di servizio 
 2Il comandante promuove e conduce, o fa condurre da un ufficiale da lui incaricato, la formale
 inchiesta disciplinare, riservati i casi nei quali, d’intesa con la Cancelleria dello Stato e il
 Dipartimento, il procedimento sia subito trasmesso al Consiglio di Stato, o sia da esso avocato.
-3Sono per il resto applicabili le disposizioni della LORD.49
-2) competenze per le sanzioni disciplinari
 
+Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 Art. introdotto dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+47 Nota marginale modificata dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 48 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
-49 Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+45
 46
-47
 
 9
 
 561.110
+3Sono per il resto applicabili le disposizioni della LORD.49
+
+2) competenze per le sanzioni disciplinari
 Art. 4450 1Possono infliggere le sanzioni disciplinari previste dalla LORD:
 –
 il comandante, sentita la commissione disciplinare: l’ammonimento e la multa sino a 500
@@ -664,27 +668,28 @@ Art. 5054 1Sono agenti di polizia comunale coloro che dispongono dell’attestat
 federale di agente di polizia o di un titolo equivalente.
 2Eccezioni al requisito dell’attestato professionale federale sono in particolare ammesse per i
 comandanti e gli ufficiali che, per lo svolgimento della loro funzione, devono poter disporre dello
-statuto di agente di polizia sebbene privi del citato attestato professionale federale. In tal caso è
-comunque richiesto il conseguimento di certificazioni professionali in ambito di polizia che attestano
-l’acquisizione delle necessarie competenze professionali di polizia.
-3Gli agenti di polizia comunale, di regola, prestano servizio esterno con l’uniforme prescritta.
+Cpv. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436; precedenti modifiche: BU
 1993, 73; BU 1999, 87; BU 2009, 582.
 51 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 52 Art. abrogato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
 53 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 54 Art. modificato dal R 7.12.2017; in vigore dal 15.12.2017 - BU 2017, 436.
+49
 50
 
 10
 
 561.110
+statuto di agente di polizia sebbene privi del citato attestato professionale federale. In tal caso è
+comunque richiesto il conseguimento di certificazioni professionali in ambito di polizia che attestano
+l’acquisizione delle necessarie competenze professionali di polizia.
+3Gli agenti di polizia comunale, di regola, prestano servizio esterno con l’uniforme prescritta.
 4Nell’esercizio delle sue funzioni la polizia comunale si avvale dei poteri di cui all’art. 25 cpv. 1 della
 legge sulla polizia del 12 dicembre 1989 e all’art. 54a lett. b) del regolamento sulla polizia del 6
 marzo 1990.
 5Le denominazioni gendarmeria, polizia giudiziaria, pubblica sicurezza e termini analoghi nonché i
 gradi di polizia giudiziaria sono riservati alla sola polizia cantonale.
-
 2) compiti assistenti di polizia55
 Art. 5156 Agli assistenti di polizia possono essere attribuiti, oltre a quelli previsti dall’art. 27c lett.
 a) della legge, i compiti di prossimità, centrale operativa, sportello e amministrazione come pure
@@ -720,10 +725,6 @@ Art. 54d65 La polizia cantonale e l’ufficio dell’assistenza riabilitativa so
 fornire informazioni dall’autorità penale ai sensi degli art. 55a cpv. 2 CP e 46b cpv. 2 CPM.
 Capitolo V
 Disposizioni finali
-I. Disposizioni abrogative
-Art. 55
-È abrogato il regolamento di applicazione della legge 22 gennaio 1963 sulla polizia
-cantonale del 7 maggio 1965.
 Nota marginale modificata dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 57 Art. abrogati dal R 7.10.2015; in vigore dal 9.10.2015 - BU 2015, 471.
@@ -742,6 +743,10 @@ Art. modificato dal R 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 337.
 11
 
 561.110
+I. Disposizioni abrogative
+Art. 55
+È abrogato il regolamento di applicazione della legge 22 gennaio 1963 sulla polizia
+cantonale del 7 maggio 1965.
 II. Entrata in vigore
 Art. 56
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
