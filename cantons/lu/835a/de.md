@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-24"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3637/show_as_json"
+version: "2020-10-31"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 13.10.2020 (Stand 24.10.2020)
+vom 13.10.2020 (Stand 31.10.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -41,13 +41,11 @@ beschliesst:
 
 <sup>1</sup> Erotik- und Sexbetriebe sind für das Publikum geschlossen.
 
-###### § 2b \* Restaurationsbetriebe
+###### § 2b \* …
 
-<sup>1</sup> Restaurationsbetriebe, einschliesslich Bar- und Clubbetriebe, Diskotheken und Tanzlokale, sind zwischen 23 Uhr und 6 Uhr für das Publikum zu schliessen.
+###### § 3 Erhebung und Meldung von Kontaktdaten in Restaurations-, Bar- und Clubbetrieben \*
 
-###### § 3 Erhebung und Meldung von Kontaktdaten in Restaurationsbetrieben
-
-<sup>1</sup> Restaurationsbetriebe, einschliesslich Bar- und Clubbetriebe, Diskotheken und Tanzlokale, welche die Kontaktdaten gemäss Artikel 5 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^4] erheben, geben der Dienststelle Gesundheit und Sport folgende Angaben bekannt: \*
+<sup>1</sup> Restaurations-, Bar- und Clubbetriebe, welche die Kontaktdaten gemäss Artikel 5 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^4] erheben, geben der Dienststelle Gesundheit und Sport folgende Angaben bekannt: \*
 
 - a. Name oder Bezeichnung sowie Adresse des Betriebes,
 - b. Name, Vorname, Adresse, Mobiltelefonnummer und E-Mail-Adresse der für den Betrieb verantwortlichen Person,
@@ -66,9 +64,11 @@ beschliesst:
 
 <sup>5</sup> Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe.
 
-###### § 3a \* Spitäler und Alters- und Pflegeheime
+###### § 3a \* Spitäler, Alters- und Pflegeheime und Kurhäuser \*
 
-<sup>1</sup> In Spitälern und Alters- und Pflegeheimen, einschliesslich Kurhäusern, gilt ein Besuchsverbot. Die Leitung der Einrichtung entscheidet über Ausnahmen in Härtefällen, insbesondere um den Besuch bei Personen am Ende ihres Lebens zu ermöglichen.
+<sup>1</sup> In Spitälern, Alters- und Pflegeheimen und Kurhäusern ist pro Tag und Patient und Patientin, Bewohner und Bewohnerin oder Gast der Besuch von maximal zwei engsten Verwandten oder engsten Bezugspersonen zulässig. Die Leitung der Einrichtung kann weiter gehende Einschränkungen des Besuchsrechts vorsehen, wenn es die Lage erfordert, oder in Ausnahmefällen zusätzliche Besucherinnen und Besucher bewilligen, insbesondere bei einer Verschlechterung des gesundheitlichen Zustandes, bei psychischen Krisen und bei palliativen Situationen. \*
+
+<sup>2</sup> Die Leitung der Einrichtung regelt die Einzelheiten unter Berücksichtigung des massgebenden Schutzkonzeptes. \*
 
 ###### § 4 \* …
 
@@ -84,18 +84,7 @@ beschliesst:
 
 <sup>4</sup> Betreiberinnen und Betreiber von Einrichtungen und Betrieben, in deren öffentlich zugänglichen Innenräumen die Maskenpflicht gemäss Artikel 3b Absatz 1 der Covid-19-Verordnung besondere Lage[^5] gilt, haben die Kundinnen und Kunden beziehungsweise die Besucherinnen und Besucher durch gut sichtbare Hinweisschilder bei den Eingängen auf die Maskenpflicht hinzuweisen. Sie sind verpflichtet, die Maskenpflicht in ihrer Einrichtung oder Betrieb durchzusetzen. Personen, die keine Gesichtsmaske tragen, sind auf die Maskenpflicht aufmerksam zu machen. Bei unberechtigter Weigerung, der Maskenpflicht nachzukommen, ist ihnen der Zutritt zu verweigern beziehungsweise sind sie aus der Einrichtung oder dem Betrieb zu verweisen. \*
 
-###### § 5a \* Arbeitsplätze in geschlossenen Innenräumen
-
-<sup>1</sup> An Arbeitsplätzen in Innenräumen von Einrichtungen und Betrieben gilt eine Maskenpflicht.
-
-<sup>2</sup> Von der Maskenpflicht sind Personen ausgenommen,
-
-- a. solange sie alleine in einem Raum arbeiten,
-- b. die an einem Arbeitsplatz arbeiten, an welchem der erforderliche Abstand eingehalten werden kann oder zusätzliche Schutzmassnahmen, wie Abschrankungen, bestehen,
-- c. soweit das Tragen einer Maske aufgrund der Art der Arbeitstätigkeit nicht möglich ist,
-- d. die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; das Vorliegen medizinischer Gründe ist mit einem ärztlichen Attest zu belegen.
-
-<sup>3</sup> Die Pflicht zum Tragen einer Gesichtsmaske nach Absatz 1 ändert nichts an den übrigen Massnahmen, die in den Schutzkonzepten der Betreiberinnen und Betreiber der Einrichtungen und Betriebe vorgesehen sind. Namentlich ist der erforderliche Abstand auch beim Tragen einer Maske nach Möglichkeit einzuhalten.
+###### § 5a \* …
 
 ###### § 5b \* Personentransporte im Individualverkehr
 
@@ -105,15 +94,7 @@ beschliesst:
 
 ###### § 7 \* …
 
-###### § 8 Wochen-, Monats- und Jahrmärkte
-
-<sup>1</sup> An Wochen-, Monats- und Jahrmärkten gilt eine Maskenpflicht.
-
-<sup>2</sup> Von der Maskenpflicht sind ausgenommen:
-
-- a. Kinder vor ihrem zwölften Geburtstag,
-- b. Personen, die aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; das Vorliegen medizinischer Gründe ist mit einem ärztlichen Attest zu belegen,
-- c. das Verkaufspersonal sowie Schaustellerinnen und Schausteller, die durch andere geeignete Schutzmassnahmen, wie zweckmässige Abschrankungen, geschützt sind.
+###### § 8 \* …
 
 # 4 Schlussbestimmungen
 
@@ -125,7 +106,7 @@ beschliesst:
 
 <sup>1</sup> Die Verordnung tritt am 17. Oktober 2020 in Kraft. Sie gilt bis zum 31. Januar 2021.
 
-<sup>2</sup> Die §§ 2a, 2b, 3a, 5a und 5b treten am 24. Oktober 2020 in Kraft. Sie gelten bis zum 30. November 2020. \*
+<sup>2</sup> … \*
 
 K 2020 3305 | G 2020-074
 
@@ -139,8 +120,14 @@ K 2020 3305 | G 2020-074
 | § 2 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 2a | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 2b | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+| § 2b | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
+| § 3 | 29.10.2020 | 31.10.2020 | Titel geändert | G 2020-080 |
 | § 3 Abs. 1 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
+| § 3 Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 | § 3a | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+| § 3a | 29.10.2020 | 31.10.2020 | Titel geändert | G 2020-080 |
+| § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
+| § 3a Abs. 2 | 29.10.2020 | 31.10.2020 | eingefügt | G 2020-080 |
 | § 4 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 5 | 20.10.2020 | 21.10.2020 | Titel geändert | G 2020-075 |
 | § 5 Abs. 1 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
@@ -148,10 +135,13 @@ K 2020 3305 | G 2020-074
 | § 5 Abs. 3 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 5 Abs. 4 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 | § 5a | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+| § 5a | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 5b | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 6 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 7 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
+| § 8 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 10 Abs. 2 | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+| § 10 Abs. 2 | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -176,6 +166,15 @@ K 2020 3305 | G 2020-074
 | 23.10.2020 | 24.10.2020 | § 5a | eingefügt | G 2020-076 |
 | 23.10.2020 | 24.10.2020 | § 5b | eingefügt | G 2020-076 |
 | 23.10.2020 | 24.10.2020 | § 10 Abs. 2 | eingefügt | G 2020-076 |
+| 29.10.2020 | 31.10.2020 | § 2b | aufgehoben | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3 | Titel geändert | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3 Abs. 1 | geändert | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3a | Titel geändert | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3a Abs. 1 | geändert | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 3a Abs. 2 | eingefügt | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 5a | aufgehoben | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 8 | aufgehoben | G 2020-080 |
+| 29.10.2020 | 31.10.2020 | § 10 Abs. 2 | aufgehoben | G 2020-080 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
