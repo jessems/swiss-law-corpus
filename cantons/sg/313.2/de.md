@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-27"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3016/show_as_json"
+version: "2020-10-31"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie
 
-vom 23.06.2020 (Stand 27.10.2020)
+vom 23.06.2020 (Stand 31.10.2020)
 
 Die Regierung des Kantons St.Gallen
 
@@ -27,36 +27,35 @@ als Verordnung:[^2]
 
 ###### Art. 1 Politische Gemeinde
 
-<sup>1</sup> Die politische Gemeinde ist zuständig für den Vollzug von Art. 4 der Covid-19-Verordnung besondere Lage betreffend Schutzkonzept:
+<sup>1</sup> Die politische Gemeinde ist zuständig für den Vollzug der Covid-19-Verordnung besondere Lage, soweit dieser Erlass nichts anderes bestimmt.\*
 
-- a)\* bei Veranstaltungen. Bei Grossveranstaltungen ist der Vollzug auf die Prüfung der Umsetzung des vom Kanton bewilligten Schutzkonzepts beschränkt;
-- b) in Betrieben, für die ein Patent nach Art. 3 Bst. a des Gastwirtschaftsgesetzes vom 26. November 1995[^3] erforderlich ist.
+- a)\* …
+- b)\* …
 
 <sup>2</sup> …\*
 
-<sup>3</sup> Sie ist zuständig für den Vollzug von:\*
-
-- a) Art. 3c der Covid-19-Verordnung besondere Lage betreffend das Verbot von Menschenansammlungen im öffentlichen Raum;
-- b) Art. 3b der Covid-19-Verordnung besondere Lage betreffend Maskentragpflicht:
-  -  in Betrieben, für die ein Patent nach Art. 3 Bst. a des Gastwirtschaftsgesetzes vom 26. November 1995[^4] erforderlich ist;
-  -  in Wartebereichen von Bahn, Bus, Tram und in Bahnhöfen, Flughäfen und anderen Zugangsbereichen des öffentlichen Verkehrs, soweit nicht ausschliesslich die Betreiberin oder der Betreiber zuständig ist;
-- c) Art. 5a der Covid-19-Verordnung besondere Lage betreffend Sitzplatzpflicht zur Konsumation von Speisen und Getränken in Restaurations-, Bar- und Clubbetrieben, Diskotheken und Tanzlokalen;
-- d) Art. 6 der Covid-19-Verordnung besondere Lage betreffend besondere Bestimmungen für Veranstaltungen mit höchstens 1'000 Personen.
+<sup>3</sup> …\*
 
 ###### Art. 2 Strafverfolgungsbehörden
 
-<sup>1</sup> Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19-Verordnung besondere Lage und des eidgenössischen Epidemiengesetzes vom 28. September 2012[^5] von Amtes wegen an.\*
+<sup>1</sup> Die Strafverfolgungsbehörden wenden die Strafbestimmungen der Covid-19-Verordnung besondere Lage und des eidgenössischen Epidemiengesetzes vom 28. September 2012[^3] von Amtes wegen an.\*
 
 <sup>2</sup> Sie koordinieren ihr Vorgehen mit der politischen Gemeinde, soweit diese für Vollzugsaufgaben nach Art. 1 dieses Erlasses zuständig ist.
 
 ###### Art. 3 Amt für Wirtschaft und Arbeit
 
-<sup>1</sup> Das Amt für Wirtschaft und Arbeit ist bei öffentlich zugänglichen Einrichtungen und Betrieben zuständig für den Vollzug von:\*
+<sup>1</sup> Das Amt für Wirtschaft und Arbeit ist bei öffentlich zugänglichen Einrichtungen und Betrieben zuständig für den Vollzug von Art. 4 der Covid-19-Verordnung besondere Lage betreffend Schutzkonzept.\*
 
-- a)\* Art. 3b der Covid-19-Verordnung besondere Lage betreffend Maskentragpflicht;
-- b)\* Art. 4 der Covid-19-Verordnung besondere Lage betreffend Schutzkonzept.
+- a)\* …
+- b)\* …
 
-<sup>2</sup> Ausgenommen sind öffentlich zugängliche Einrichtungen und Betriebe, die von öffentlich-rechtlichen Körperschaften, öffentlich-rechtlichen Unternehmen oder öffentlich-rechtlichen Anstalten betrieben oder geführt werden. Vorbehalten sind zudem die Zuständigkeiten der politischen Gemeinde nach Art. 1 und des Kantonsarztamtes nach Art. 4 dieses Erlasses.
+<sup>1<sup>bis</sup></sup> Ausgenommen sind Betriebe, für die ein Patent nach Art. 3 Bst. a des Gastwirtschaftsgesetzes vom 26. November 1995[^4] erforderlich ist, sowie Einrichtungen und Betriebe nach Art. 3a dieses Erlasses.\*
+
+<sup>2</sup> …\*
+
+###### Art. 3a\* Öffentlich-rechtliche Träger von Einrichtungen und Betrieben
+
+<sup>1</sup> Öffentlich-rechtliche Körperschaften, Unternehmen und Anstalten sind zuständig für den Vollzug der Covid-19-Verordnung besondere Lage in den von ihnen geführten öffentlichen Einrichtungen und Betrieben, einschliesslich Märkten.
 
 ###### Art. 4 Kantonsarztamt
 
@@ -66,10 +65,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Gesundheitsdepartement ist zuständige Behörde für die Bewilligung von Ausnahmen nach Art. 7 der Covid-19-Verordnung besondere Lage.
 
-<sup>1<sup>bis</sup></sup> Es ist zuständige kantonale Behörde zur Erteilung von Bewilligungen für Grossveranstaltungen nach Art. 6a Abs. 1 der Covid-19-Verordnung besondere Lage. Das Bewilligungsgesuch kann eingereicht werden:\*
-
-- a) beim Gesundheitsdepartement;
-- b) bei der zuständigen politischen Gemeinde, wenn für die Grossveranstaltungen auch kommunale Bewilligungen erforderlich sind. Die politische Gemeinde leitet das Bewilligungsgesuch dem Gesundheitsdepartement weiter.
+<sup>1<sup>bis</sup></sup> …\*
 
 <sup>2</sup> Das Gesundheitsdepartement kann zuhanden der politischen Gemeinden Weisungen für den Vollzug der Covid-19-Verordnung besondere Lage erlassen.\*
 
@@ -77,21 +73,9 @@ als Verordnung:[^2]
 
 ###### Art. 6\* …
 
-###### Art. 7\* Private Veranstaltungen\*
+###### Art. 7\* …\*
 
-<sup>1</sup> Bei sämtlichen privaten Veranstaltungen gilt in Ergänzung zu den Vorgaben des Bundesrechts:\*
-
-- a)\* Für das Servicepersonal ist das Tragen einer Gesichtsmaske obligatorisch. Für Ausnahmen von der Maskentragpflicht wird Art. 3b Abs. 2 Bst. e der Covid-19-Verordnung besondere Lage sachgemäss angewendet.
-- b)\* Die Konsumation von Speisen und Getränken erfolgt ausschliesslich sitzend.
-
-###### Art. 8\* Tanzverbot
-
-<sup>1</sup> Das Tanzen in öffentlich zugänglichen Einrichtungen und Betrieben sowie an öffentlichen Veranstaltungen ist verboten. Dies gilt insbesondere für das Tanzen in Clubs, Diskotheken, Tanzlokalen, Salsaclubs und Bars.
-
-<sup>2</sup> Ausgenommen sind:
-
-- a) das Tanzen in Fitnessstudios, Sportvereinen, Tanzschulen und ähnlichen öffentlich zugänglichen Einrichtungen und Betrieben, wenn der Mindestabstand[^6] eingehalten werden kann;
-- b) professionelle Tanzdarbietungen im Rahmen von Veranstaltungen sowie Proben hierfür.
+###### Art. 8\* …
 
 ###### Art. 8a\* Besuche in Betagten- und Pflegeheimen
 
@@ -103,15 +87,29 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Staatskanzlei wird ermächtigt, Art. 8a und Art. 9 Abs. 2 dieses Erlasses aufzuheben, sofern der Bund im Zusammenhang mit der Bekämpfung des Coronavirus Beschränkungen für Besuche in Betagten- und Pflegeheimen erlässt, die weitergehen als die Regelung nach Abs. 1 dieser Bestimmung.
 
+###### Art. 8b\* Besuche in Spitälern
+
+<sup>1</sup> In Spitälern (Akutspitäler, psychiatrische Kliniken, Reha-Kliniken) gilt grundsätzlich ein generelles Besuchsverbot. Allen Personen ist untersagt, Patientinnen und Patienten zu besuchen.
+
+<sup>2</sup> Das Besuchsverbot umfasst auch Besuche in Gemeinschaftsräumen wie Cafeterien und Spital- oder Heimkapellen.
+
+<sup>3</sup> Die Direktion oder die Betriebsleitung kann für einzelne Patientengruppen oder Bewohnergruppen in sachlich begründeten Fällen generell oder im Einzelfall Ausnahmen bewilligen, insbesondere für Eltern oder engste Bezugspersonen von Kindern, Partnerinnen oder Partner von Gebärenden, Besuchende von dementen oder besonders unterstützungsbedürftigen Personen oder Besuchende von palliativen Patientinnen und Patienten.
+
+<sup>4</sup> In den Fällen nach Abs. 3 dieser Bestimmung dürfen höchstens zwei Bezugspersonen eine Patientin oder einen Patienten gleichzeitig besuchen, wobei in Mehrbettzimmern nicht mehr als vier Bezugspersonen gleichzeitig anwesend sein dürfen und die Abstandsregeln sowie die anderen Schutzmassnahmen eingehalten werden müssen.
+
+<sup>5</sup> Die Direktion regelt das Nähere, insbesondere die maximale Besuchsdauer und die maximale Anzahl Besuche je Tag.
+
 ###### Art. 9\* Vollzug
 
-<sup>1</sup> Für den Vollzug von Art. 7 und 8 dieses Erlasses wird die Zuständigkeitsverteilung nach Art. 1 ff. dieses Erlasses sachgemäss angewendet.\*
+<sup>1</sup> …\*
 
-<sup>2</sup> Art. 8a dieses Erlasses wird vom Amt für Soziales vollzogen; vorbehalten bleibt die Zuständigkeit der politischen Gemeinde, soweit diese nach Art. 28 Abs. 2 des Sozialhilfegesetzes vom 27. September 2020[^7] für ein Betagten- oder Pflegeheim zuständig ist. Die Zuständigkeit der Strafverfolgungsbehörden nach Art. 2 dieses Erlasses wird sachgemäss angewendet.\*
+<sup>2</sup> Art. 8a dieses Erlasses wird vom Amt für Soziales vollzogen; vorbehalten bleibt die Zuständigkeit der politischen Gemeinde, soweit diese nach Art. 28 Abs. 2 des Sozialhilfegesetzes vom 27. September 1998[^5] für ein Betagten- oder Pflegeheim zuständig ist. Die Zuständigkeit der Strafverfolgungsbehörden nach Art. 2 dieses Erlasses wird sachgemäss angewendet.\*
+
+<sup>3</sup> Art. 8b dieses Erlasses wird von der Direktion oder Betriebsleitung des betroffenen Spitals vollzogen. Die Zuständigkeit der Strafverfolgungsbehörden nach Art. 2 dieses Erlasses wird sachgemäss angewendet.\*
 
 ###### Art. 10\* Strafbestimmungen
 
-<sup>1</sup> Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden nach Art. 83 Abs. 1 Bst. j und Abs. 2 des eidgenössischen Epidemiengesetzes vom 28. September 2012[^8] mit Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden nach Art. 83 Abs. 1 Bst. j und Abs. 2 des eidgenössischen Epidemiengesetzes vom 28. September 2012[^6] mit Busse bestraft.
 
 nGS 2020-057
 
@@ -121,28 +119,45 @@ nGS 2020-057
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-057 | 23.06.2020 | 24.06.2020 |
 | Gliederungstitel 1. | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 1, Abs. 1 | geändert | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 1, Abs. 1, a) | geändert | 2020-074 | 16.09.2020 | 01.10.2020 |
+| Art. 1, Abs. 1, a) | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
+| Art. 1, Abs. 1, b) | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 1, Abs. 2 | aufgehoben | 2020-074 | 16.09.2020 | 01.10.2020 |
 | Art. 1, Abs. 3 | eingefügt | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 1, Abs. 3 | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 2, Abs. 1 | geändert | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 3, Abs. 1 | geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 3, Abs. 1 | geändert | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 3, Abs. 1, a) | eingefügt | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 3, Abs. 1, a) | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 3, Abs. 1, b) | eingefügt | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 3, Abs. 1, b) | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
+| Art. 3, Abs. 1<sup>bis</sup> | eingefügt | 2020-087 | 30.10.2020 | 31.10.2020 |
+| Art. 3, Abs. 2 | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
+| Art. 3a | eingefügt | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 5, Abs. 1<sup>bis</sup> | eingefügt | 2020-074 | 16.09.2020 | 01.10.2020 |
+| Art. 5, Abs. 1<sup>bis</sup> | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 5, Abs. 2 | geändert | 2020-074 | 16.09.2020 | 01.10.2020 |
 | Gliederungstitel 2. | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 6 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 6 | aufgehoben | 2020-077 | 20.10.2020 | 21.10.2020 |
 | Art. 7 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 7 | Artikeltitel geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
+| Art. 7 | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 7, Abs. 1 | geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
 | Art. 7, Abs. 1, a) | geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
 | Art. 7, Abs. 1, b) | geändert | 2020-077 | 20.10.2020 | 21.10.2020 |
 | Art. 8 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
+| Art. 8 | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 8a | eingefügt | 2020-082 | 25.10.2020 | 27.10.2020 |
+| Art. 8b | eingefügt | 2020-088 | 30.10.2020 | 31.10.2020 |
 | Art. 9 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 | Art. 9, Abs. 1 | geändert | 2020-082 | 25.10.2020 | 27.10.2020 |
+| Art. 9, Abs. 1 | aufgehoben | 2020-087 | 30.10.2020 | 31.10.2020 |
 | Art. 9, Abs. 2 | eingefügt | 2020-082 | 25.10.2020 | 27.10.2020 |
+| Art. 9, Abs. 2 | geändert | 2020-087 | 30.10.2020 | 31.10.2020 |
+| Art. 9, Abs. 3 | eingefügt | 2020-088 | 30.10.2020 | 31.10.2020 |
 | Art. 10 | eingefügt | 2020-076 | 16.10.2020 | 17.10.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -174,12 +189,27 @@ nGS 2020-057
 | 25.10.2020 | 27.10.2020 | Art. 8a | eingefügt | 2020-082 |
 | 25.10.2020 | 27.10.2020 | Art. 9, Abs. 1 | geändert | 2020-082 |
 | 25.10.2020 | 27.10.2020 | Art. 9, Abs. 2 | eingefügt | 2020-082 |
+| 30.10.2020 | 31.10.2020 | Art. 1, Abs. 1 | geändert | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 1, Abs. 1, a) | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 1, Abs. 1, b) | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 1, Abs. 3 | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 3, Abs. 1 | geändert | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 3, Abs. 1, a) | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 3, Abs. 1, b) | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 3, Abs. 1<sup>bis</sup> | eingefügt | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 3, Abs. 2 | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 3a | eingefügt | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 5, Abs. 1<sup>bis</sup> | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 7 | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 8 | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 8b | eingefügt | 2020-088 |
+| 30.10.2020 | 31.10.2020 | Art. 9, Abs. 1 | aufgehoben | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 9, Abs. 2 | geändert | 2020-087 |
+| 30.10.2020 | 31.10.2020 | Art. 9, Abs. 3 | eingefügt | 2020-088 |
 
 [^1]: SR 818.101.26; nachfolgend Covid-19-Verordnung besondere Lage.
 [^2]: In Vollzug ab 24. Juni 2020.
-[^3]: sGS 553.1.
+[^3]: SR 818.101.
 [^4]: sGS 553.1.
-[^5]: SR 818.101.
-[^6]: Vgl. Anhang zur Covid-19-Verordnung besondere Lage, Abschnitt 3.
-[^7]: sGS 381.1.
-[^8]: SR 818.101.
+[^5]: sGS 381.1.
+[^6]: SR 818.101.
