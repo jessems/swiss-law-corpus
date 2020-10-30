@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2020-07-18"
-source: "https://www.lexfind.ch/tolv/190615/fr"
+version: "2020-10-31"
+source: "https://www.lexfind.ch/tolv/199807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -148,8 +148,8 @@ de prestations hospitalières, des scénarios démographiques et sur toute autre
 hospitaliers des habitants du canton et la mise en œuvre de ladite planification.
 Art. 16B(26) Liste hospitalière
 1 Le Conseil d'Etat établit la liste hospitalière conformément à la législation fédérale et cantonale.
-2 Tout établissement hospitalier, qu’il soit public ou privé, y compris les maisons de naissance, remplissant les exigences posées par l’article 39, alinéa 1, lettres a à c, LAMal, est
-susceptible d’être pris en considération lors de l’établissement de la liste hospitalière.
+2 Tout établissement hospitalier, qu’il soit public ou privé, y compris les maisons de naissance, remplissant les exigences posées par l’article 39, alinéa 1, lettres a à c et f, LAMal, est
+susceptible d’être pris en considération lors de l’établissement de la liste hospitalière.(37)
 3 La liste hospitalière garantit une offre suffisante de prestations par rapport aux besoins des habitants du canton en matière d'hospitalisation. Elle tient compte :
 a) des besoins couverts par l'offre des hôpitaux ne figurant pas sur la liste;
 b) des besoins couverts par l'offre des hôpitaux hors canton;
@@ -164,19 +164,21 @@ c) garantir une qualité dans la fourniture de ses prestations et répondre aux 
 médicale;
 d) assurer le caractère économique et l'efficience des prestations qu'il fournit;
 e) assurer la sécurité des patients;
-f) conclure avec l'Etat un mandat de prestations.
+f) conclure avec l'Etat un mandat de prestations;
+g) admettre, dans le cadre des prestations pour lesquelles le cofinancement de l’Etat est demandé en vertu de la planification hospitalière cantonale, au minimum 50% de
+patients au bénéfice de la seule assurance obligatoire des soins. Les modalités sont précisées dans les mandats de prestations;(37)
+h) s’affilier à la communauté de référence prévue par la législation fédérale sur le dossier électronique du patient désignée par le canton. (37)
 Art. 16C(26) Mandats de prestations
 1 Le Conseil d'Etat conclut des mandats de prestations avec les établissements sélectionnés pour figurer sur la liste hospitalière.
-2 Ces mandats fixent les engagements de l'Etat et ceux des établissements répertoriés. Ils mentionnent notamment le nombre de cas par établissement et les modalités de révision des
-mandats.
 
+2 Ces mandats fixent les engagements de l'Etat et ceux des établissements répertoriés. Ils mentionnent notamment les missions médicales attribuées par établissement et les
+modalités de révision des mandats.(36)
 3 Pour pouvoir conclure un mandat de prestations, un établissement doit s'engager à remplir les exigences suivantes :
 a) assurer l'accès des patients au traitement dans un délai utile;
 b) garantir une couverture des besoins prioritaires de la population, notamment en cas d'épidémies et de catastrophes;
-c) accepter tout malade en fonction des volumes planifiés et attribués;
+c) accepter tout malade dans les missions médicales attribuées, en fonction des disponibilités de l’établissement; (36)
 d) transmettre au département chargé de la santé les statistiques et autres instruments de mesure de son activité médicale dans le domaine de la LAMal;
-e) fournir, annuellement, pour la part définie par le mandat de prestations, et conformément aux exigences des organismes financeurs, un décompte détaillé des recettes et
-dépenses d’exploitation et les états financiers y relatifs;
+e) fournir, annuellement, l’intégralité de sa comptabilité analytique, certifiée selon les exigences de la faîtière des établissements hospitaliers; (36)
 f) disposer d'un service d'urgence et/ou d'une permanence médicale, selon la planification des besoins le cas échéant, et appliquer la charte du réseau des urgences genevois
 (RUG);
 g) respecter les conditions de travail telles que prévues dans les lois, les règlements et/ou les conventions collectives de travail applicables en la matière, s'agissant notamment
@@ -191,16 +193,16 @@ restitution totale ou partielle lorsque :
 a) la participation financière n'est pas utilisée en conformité au mandat de prestations;
 b) l'établissement ne remplit pas ou remplit incorrectement son mandat;
 c) la participation financière a été indûment versée notamment sur la base d'un état de fait inexact ou incomplet.
-Art. 16E (26) Coûts d'utilisation des immobilisations et investissements
-1 La part des forfaits dévolue au financement des coûts d'utilisation des immobilisations doit faire l'objet d'un décompte détaillé.
-2 Les éventuels montants mis en réserve en vue de l'acquisition d'investissements futurs doivent apparaître séparément au bilan. Ils ne peuvent être utilisés par l'établissement que pour
-financer des équipements conformes au but et aux objectifs visés par le mandat de prestations.
-3 Tout investissement structurel et/ou lié à l’acquisition de grands appareils, projeté et qui est en rapport avec l'activité définie par les mandats de prestations, doit préalablement faire
-l'objet d’un rapport soumis au département chargé de la santé pour approbation de la prise en compte de cet investissement dans le calcul du coût de la prestation.
+Art. 16E (26) Investissements (36)
+1 Les éventuels montants mis en réserve en vue de l'acquisition d'investissements futurs doivent apparaître séparément au bilan. Ils ne peuvent être utilisés par l'établissement que pour
+financer des équipements conformes au but et aux objectifs visés par le mandat de prestations.(36)
+2 Tout investissement structurel et/ou lié à l’acquisition de grands appareils, projeté et qui est en rapport avec l'activité définie par les mandats de prestations, doit préalablement faire
+l'objet d’un rapport soumis au département chargé de la santé pour approbation de la prise en compte de cet investissement dans le calcul du coût de la prestation.(36)
 Art. 16F(26) Prise en charge des coûts
 1 Les prestations hospitalières faisant l'objet d'un mandat de prestations sont rémunérées selon les structures tarifaires uniformes instaurées à l'échelon national.
-2 Le canton cofinance les prestations réalisées. A cette fin, le Conseil d'Etat fixe, au plus tard 9 mois avant le début de l'année civile, la part cantonale de financement au sens de
-l'article 49a LAMal.
+2 Le canton cofinance les prestations réalisées. A cette fin, le Conseil d’Etat fixe, au plus tard 9 mois avant le début de l’année civile, la part cantonale de financement au sens de
+l’article 49a LAMal. Il ne cofinance toutefois les prestations en faveur des assurés disposant d’une couverture d’assurance complémentaire privée que lorsque l’obligation d’admettre de
+l’article 16B, alinéa 5, lettre g, de la présente loi est respectée.(37)
 Art. 16G(26) Prestations d'intérêt général
 1 Pour des raisons de santé publique, le Conseil d'Etat peut confier à certains établissements l'exécution de prestations relevant de l'intérêt général et non couvertes par une assurance
 en application de la législation fédérale, comme notamment la formation universitaire, la recherche, le service d'urgence, ou encore le maintien de capacités hospitalières pour des
@@ -248,9 +250,9 @@ b) Groupe 2 :
 2° couple, sans charge légale : 55 000 francs;
 c) Groupe 3 :
 1° assuré seul, sans charge légale : 37 500 francs,
+
 2° couple, sans charge légale : 65 000 francs;
 d) Groupe 4 :
-
 1° assuré seul, sans charge légale : 40 000 francs,
 2° couple, sans charge légale : 75 000 francs;
 e) Groupe 5 :
@@ -333,9 +335,9 @@ domicilié en Suisse.
 3 Le droit aux subsides naît le premier jour du mois du dépôt de la requête, sous réserve de situations particulières justifiant un effet rétroactif au 1 er janvier de l'année en cours.
 Art. 24A(8) Assuré domicilié à l'étranger
 1 L'assuré domicilié à l'étranger de condition économique modeste doit présenter une requête dûment motivée au service de l'assurance-maladie, accompagnée des documents
+
 justifiant de sa situation de revenus et de sa fortune.
 2 Le Conseil d’Etat détermine les limites de revenu, les montants des subsides ainsi que les revenus et la fortune qui doivent être pris en compte pour le calcul du revenu déterminant le
-
 droit aux subsides de l’assuré domicilié à l’étranger. Le revenu pris en compte est corrigé en fonction de la différence du pouvoir d’achat entre la Suisse et le pays de résidence de
 l’assuré sur la base du pouvoir d’achat dans le pays de résidence.(34)
 3 Le droit aux subsides naît le premier jour du mois du dépôt de la requête, sous réserve de situations particulières justifiant un effet rétroactif au 1 er janvier de l'année en cours.
@@ -409,8 +411,8 @@ Section 2(9) Suspension des délais, assistance juridique gratuite
 Art. 37(9) Suspension des délais
 Dans le cadre de l'application des articles 4 à 11 de la présente loi, les délais en jours ou en mois fixés par la loi ou par les organes d'exécution de la LAMal ou de la présente loi ne
 courent pas :
-a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 
+a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
 c) du 18 décembre au 2 janvier inclusivement. (17)
 Art. 38(9) Assistance juridique gratuite
@@ -679,7 +681,7 @@ a. : 23A/5
 18.12.2014
 
 06.09.2014
-01.07.2015
+01.07.2016
 
 31. n.t. : 39/1
 32. n.t. : 21, 22
@@ -695,11 +697,20 @@ a. : 23A/5
 
 34. n.t. : 21, 22, 24A/2
 35. n.t. : 27/b
+36. n.t. : 16C/2 phr. 2, 16C/3c, 16C/3e, 16E (note);
+a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
+37. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2
 
 19.05.2019
 13.03.2020
+28.08.2020
 
 01.01.2020
 18.07.2020
+31.10.2020
+
+28.08.2020
+
+31.10.2020
 
 Modifications :
