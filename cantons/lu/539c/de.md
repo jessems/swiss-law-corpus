@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2020-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3620/show_as_json"
+version: "2020-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Universität Luzern
 
-vom 12.12.2001 (Stand 01.08.2020)
+vom 12.12.2001 (Stand 01.11.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -142,8 +142,9 @@ beschliesst:
 Es bestehen folgende Zuständigkeiten: \*
 
 - a. Prorektorat Forschung: Forschungskommissionen, Forschungsförderung, Graduiertenakademie, Forschungsschwerpunkte,
-- b. Prorektorat Lehre und Internationale Beziehungen: Lehrkommission, Zentrum Lehre, Studiendienste, International Relations Office,
-- c. Prorektorat Universitätsentwicklung: Gleichstellungskommission und Chancengleichheit, Fundraising, Universitätsverein, Alumni-Organisationen.
+- b. \* Prorektorat Lehre und Internationale Beziehungen: Lehrkommission, Zentrum Lehre, Studiendienste, International Relations Office, Weiterbildungsakademie,
+- c. \* Prorektorat Universitätsentwicklung: Universitätsverein, Alumni-Organisation, Forschungsinformationssystem, Qualitätsmanagement, Universitätsarchiv,
+- d. \* Prorektorat Personal und Professuren: Personaldienst, Chancengleichheit, Gleichstellungskommission.
 
 <sup>6</sup> Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung. \*
 
@@ -337,6 +338,26 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 - d. die Erstellung des Budgets des Instituts zuhanden der Dekanin oder des Dekans.
 
 <sup>3</sup> ... \*
+
+###### § 21a \* Extern getragene Institute an der Universität Luzern (An-Institute)
+
+<sup>1</sup> Der Universitätsrat kann auf Antrag des Senats ein im Wissenschaftsbereich tätiges Institut einer universitätsexternen Trägerschaft als «Institut an der Universität Luzern» anerkennen.
+
+<sup>2</sup> In einer Kooperationsvereinbarung regeln die Universität und die Trägerschaft insbesondere
+
+- a. die Fakultät, der das Institut zugeordnet ist,
+- b. die mit der Anerkennung verbundenen Rechte und Pflichten,
+- c. die Leistungen in Forschung und Lehre, die dem Institut übertragen werden,
+- d. das Reglement des Instituts,
+- e. die Zusammenarbeit,
+- f. den Auftritt des Instituts,
+- g. die Abgeltung von Infrastrukturleistungen,
+- h. die Qualitätssicherung,
+- i. die Auflösung der Zusammenarbeit.
+
+<sup>3</sup> Die Leitung des Instituts obliegt einer ordentlichen Professorin oder einem ordentlichen Professor der Universität (Vorsitz) und in der Regel zwei weiteren Mitgliedern des Instituts. Sie werden auf Vorschlag der Rektorin oder des Rektors von der Trägerschaft gewählt. Die Trägerschaft regelt im Übrigen die Anstellung ihrer Mitarbeiterinnen und Mitarbeiter selbst.
+
+<sup>4</sup> Die Fakultät kann am Institut tätigen Mitarbeiterinnen und Mitarbeitern einen Forschungsauftrag gemäss § 29 Absatz 2 erteilen.
 
 ## 2.3 Kommissionen auf Universitätsebene
 
@@ -723,6 +744,9 @@ G 2002 65
 | § 12 Abs. 3 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 12 Abs. 4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 12 Abs. 5 | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
+| § 12 Abs. 5, b. | 22.10.2020 | 22.10.2020 | geändert | G 2020-081 |
+| § 12 Abs. 5, c. | 22.10.2020 | 22.10.2020 | geändert | G 2020-081 |
+| § 12 Abs. 5, d. | 22.10.2020 | 22.10.2020 | eingefügt | G 2020-081 |
 | § 12 Abs. 6 | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
 | § 12a | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
 | § 12b | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
@@ -753,6 +777,7 @@ G 2002 65
 | § 20 Abs. 3 | 18.01.2017 | 01.03.2017 | aufgehoben | G 2017-015 |
 | § 21 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 21 Abs. 3 | 22.02.2013 | 01.08.2013 | aufgehoben | G 2013 196 |
+| § 21a | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-081 |
 | § 23 | 21.09.2005 | 01.10.2005 | geändert | G 2005 319 |
 | § 23 Abs. 2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 23 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
@@ -894,6 +919,10 @@ G 2002 65
 | 25.03.2020 | 01.04.2020 | § 25a Abs. 4 | eingefügt | G 2020-023 |
 | 06.07.2020 | 01.08.2020 | § 10 Abs. 2 | geändert | G 2020-062 |
 | 06.07.2020 | 01.08.2020 | § 14 Abs. 3 | geändert | G 2020-062 |
+| 22.10.2020 | 22.10.2020 | § 12 Abs. 5, b. | geändert | G 2020-081 |
+| 22.10.2020 | 22.10.2020 | § 12 Abs. 5, c. | geändert | G 2020-081 |
+| 22.10.2020 | 22.10.2020 | § 12 Abs. 5, d. | eingefügt | G 2020-081 |
+| 22.10.2020 | 01.11.2020 | § 21a | eingefügt | G 2020-081 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539
