@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif)"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181265/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32134"
 format: "pdf"
 ---
@@ -16,9 +16,8 @@ Anhang 265.51
 Gebührentarif1
 ALLGEMEIN
 Spruchgebühr
-0.1.14 im Einwendungsverfahren
-(bei offensichtlich missbräuchlicher
-Einwendung)
+0.1.15 für die Behandlung offensichtlich
+missbräuchlicher Einwendungen
 0.1.2 im Rechtsmittelverfahren
 0.2 Abschreibungsentscheid
 0.3 Verfügung gestützt auf ein
@@ -63,7 +62,7 @@ Betrag in Fr.
 0
 0.1
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 100.–
 100.–
@@ -322,7 +321,7 @@ Anhang 265.51
 
 0.24.7
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 40.–
 
@@ -539,7 +538,7 @@ Wohnsitzbestätigung
 Lebensbestätigung
 10.–
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 9
 
@@ -740,7 +739,7 @@ Tauschgegenstand besonders zu berechnen. In
 Fällen gemäss Art. 103 FusG (SR 221.301) richtet
 sich die die Gebühr nach dem Zeitaufwand.
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 2'000.–
 
@@ -916,7 +915,7 @@ Physisch
 2.6.8 Pauschalgebühr je Jahr für elektronische Auszüge
 mit unbeschränktem Zugriff
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 100.–
 
@@ -1114,7 +1113,7 @@ ausserkantonale Schule
 3.2.2.8
 4 Führer
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 100.–
 75.–
@@ -1282,7 +1281,7 @@ Gebühr bei Ticketverlust
 Parkplätze Wiler Allmend P2/P3/P4,
 ganzer Platz je Anlass
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 Anhang 265.51
 
@@ -1465,6 +1464,8 @@ Gebührenverordnung
 
 6.6
 
+6.7
+
 5.2.2 von Fr. 500‘000.– bis Fr. 1‘000‘000.–
 5.2.3 über Fr. 1‘000‘000.–
 Schatzungen gemäss ZGB (SR 210) sowie
@@ -1505,7 +1506,7 @@ bis
 
 bis
 
-20'000.–
+25'000.–
 
 bis
 
@@ -1535,11 +1536,11 @@ bis
 
 BAU, STRASSEN, WASSER, ENERGIE, VERKEHR
 Planungs- und Baugesetzgebung
-6.1.1 Verfügungen und Stellungnahmen
+6.1.15 Verfügungen und Stellungnahmen
 kommunaler Instanzen
+(einschliesslich der Spruchgebühr für
+die Behandlung der Einwendungen)
 100.–
-(die Spruchgebühr im Einwendungsverfahren richtet sich nach
-Ziffer 0.1.1)
 6.1.2 Verfügungen und Stellungnahmen
 kantonaler Instanzen
 100.–
@@ -1571,12 +1572,14 @@ allgemeine Kontrollkosten
 einen Mehraufwand, wird dieser dem
 Betriebsinhaber zum Selbstkostenpreis zusätzlich in Rechnung gestellt.
 
-Stand: 15. Januar 2020
+Schifffahrt (NG 654.1)
+
+Stand: 1. November 2020
 
 19
 
 265.51 Anhang
-6.7
+6.7.1
 
 6.8
 
@@ -1585,8 +1588,7 @@ Stand: 15. Januar 2020
 
 20
 
-Schifffahrt (NG 654.1)
-6.7.1 Bewilligung für Versuchsfahrten und
+Bewilligung für Versuchsfahrten und
 nautische Veranstaltungen
 6.7.2 Kennzeichnung oder Abnahme nicht
 öffentlicher Häfen oder Landestellen,
@@ -1751,7 +1753,7 @@ Tariffestsetzung gemäss KVG
 2'000.–
 7.1.164
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 gebührenfrei
 
@@ -1978,7 +1980,7 @@ im Minimum
 
 Anhang 265.51
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 200.–
 
@@ -2226,7 +2228,7 @@ Anhang 265.51
 
 9.1.5.8
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 35.–
 90.–
@@ -2454,7 +2456,7 @@ ___________________
 Fassung gemäss Regierungsratsbeschluss vom 12. Dezember 2017, A 2018, 16; in
 Kraft seit 1. März 2018
 
-Stand: 15. Januar 2020
+Stand: 1. November 2020
 
 27
 
@@ -2470,6 +2472,9 @@ Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2018, 2185; in Kraft se
 4
 Fassung gemäss Regierungsratsbeschluss vom 19. November 2019, 2026; in Kraft seit
 1. Januar 2020
+5
+Fassung gemäss Regierungsratsbeschluss vom 13. Oktober 2020, A 2020, 2031; in
+Kraft seit 1. November 2020
 3
 
 28
