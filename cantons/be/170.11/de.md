@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/122964/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/213304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 170.11
 
 Gemeindegesetz (GG)
-vom 16.03.1998 (Stand 01.10.2018)
+vom 16.03.1998 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -103,7 +103,7 @@ a
 b
 c
 
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion
+Die zuständige Stelle der Direktion für Inneres und Justiz *
 unterstützt und berät zusammenlegungswillige Gemeinden,
 kann Gemeindezusammenschlüsse vorschlagen,
 nimmt soweit nötig Abklärungen im Hinblick auf einen Gemeindezusammenschluss vor.
@@ -257,8 +257,7 @@ Die Gemeinden können sich zur gemeinsamen Erfüllung von Gemeinde- oder
 Regionalaufgaben zusammenschliessen.
 2
 
-Gemeinden, die in verschiedenen Bereichen als Regionen oder Agglomerationen zusammenarbeiten oder eine Zusammenarbeit beabsichtigen, schliessen
-einen Zusammenarbeitsvertrag.
+Gemeinden, die in verschiedenen Bereichen als Regionen oder Agglomerationen zusammenarbeiten oder eine Zusammenarbeit beabsichtigen, schliessen einen Zusammenarbeitsvertrag.
 1)
 
 BSG 170.12
@@ -308,7 +307,8 @@ juristische Person des Privatrechts.
 Art. 8
 Pflicht zur Zusammenarbeit
 1
-Erfordert es die wirksame und wirtschaftliche Aufgabenerfüllung, kann der Regierungsrat den Gemeinden einer Region oder Agglomeration eine Frist zur
+Erfordert es die wirksame und wirtschaftliche Aufgabenerfüllung, kann der
+Regierungsrat den Gemeinden einer Region oder Agglomeration eine Frist zur
 Ausarbeitung eines Zusammenarbeitsvertrages ansetzen.
 2
 
@@ -378,8 +378,7 @@ Sie äussern ihren Willen an der Gemeindeversammlung, soweit nicht das Organisat
 
 Kann eine Gemeindeversammlung ausnahmsweise nicht unter zumutbaren
 Verhältnissen durchgeführt werden, ordnet die Regierungsstatthalterin oder der
-Regierungsstatthalter auf Ersuchen des Gemeinderates oder von Amtes wegen
-einen Urnengang an.
+Regierungsstatthalter auf Ersuchen des Gemeinderates oder von Amtes wegen einen Urnengang an.
 
 170.11
 
@@ -723,7 +722,8 @@ in Kirchgemeinden und Gesamtkirchgemeinden.
 Art. 40
 Politische Minderheiten
 1
-Als politische Minderheiten gelten Wählergruppen, die als Vereine gemäss Artikel 60 des Schweizerischen Zivilgesetzbuches 1) mit dem Zweck der politischen Betätigung organisiert sind und einen Vertretungsanspruch geltend machen.
+Als politische Minderheiten gelten Wählergruppen, die als Vereine gemäss
+Artikel 60 des Schweizerischen Zivilgesetzbuches 1) mit dem Zweck der politischen Betätigung organisiert sind und einen Vertretungsanspruch geltend machen.
 Art. 41
 Vorschlagsrecht
 1
@@ -845,9 +845,7 @@ Behandlung ausstandspflichtig.
 2
 
 Ausstandspflichtig ist ebenfalls, wer mit einer Person, deren persönliche Interessen von einem Geschäft unmittelbar berührt werden, *
-a*
-
-in gerader Linie oder in der Seitenlinie bis dem dritten Grade verwandt
+a * in gerader Linie oder in der Seitenlinie bis dem dritten Grade verwandt
 oder verschwägert oder durch Ehe, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist oder
 b * diese Person gesetzlich, statutarisch oder vertraglich vertritt.
 3
@@ -929,7 +927,7 @@ Sie können zusätzlich in elektronischer Form herausgegeben werden.
 Massgebend ist die gedruckte Form.
 Art. 49e * Amtlicher Teil
 1
-Im amtlichen Teil dürfen ausschliesslich amtliche Bekanntmachungen von Behörden im Sinn von Artikel 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1), von Behörden der Landeskirchen sowie des Bundes veröffentlicht werden.
+Im amtlichen Teil dürfen ausschliesslich amtliche Bekanntmachungen von Behörden im Sinn von Artikel 2 des Gesetzes vom 23. Mai 1989 über die Verwal tungsrechtspflege (VRPG)1), von Behörden der Landeskirchen sowie des Bundes veröffentlicht werden.
 2
 
 Der Inhalt der in den amtlichen Anzeigern veröffentlichten amtlichen Bekanntmachungen gilt als bekannt.
@@ -1171,7 +1169,7 @@ die Finanzierungsgrundsätze.
 Das Reglement bestimmt, inwieweit die Unternehmen den Vorschriften über
 den Finanzhaushalt der Gemeinden unterstehen.
 Art. 67
-Beteiligung an privatrechlichen Institutionen
+Beteiligung an privatrechtlichen Institutionen
 1
 Die Gemeinden können sich an privatrechtlichen Institutionen beteiligen.
 Art. 68
@@ -1280,8 +1278,8 @@ nicht übersteigen.
 
 Budgetiert die Gemeinde ein Defizit der Erfolgsrechnung, das nicht durch
 einen Bilanzüberschuss gedeckt werden kann, weist der Gemeinderat im Finanzplan aus, wie der Bilanzfehlbetrag auszugleichen ist. Der Finanzplan ist
-dem für die Beschlussfassung über das Budget zuständigen Organ und der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion vorgängig zur
-Kenntnis zu bringen. *
+dem für die Beschlussfassung über das Budget zuständigen Organ und der zuständigen Stelle der Direktion für Inneres und Justiz vorgängig zur Kenntnis zu
+bringen. *
 Art. 75 *
 Sanierungsmassnahmen
 1
@@ -1289,31 +1287,27 @@ Weist die Gemeinde seit drei Jahren einen Bilanzfehlbetrag aus, erarbeitet sie
 vor dem Beschluss über das nächste Budget einen Finanzplan mit Sanierungsmassnahmen.
 2
 
-Der Finanzplan mit Sanierungsmassnahmen legt die Abtragung des Bilanzfehlbetrages innerhalb der Frist gemäss Artikel 74 Absatz 1 fest. Er ist der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu
-bringen.
+Der Finanzplan mit Sanierungsmassnahmen legt die Abtragung des Bilanzfehlbetrages innerhalb der Frist gemäss Artikel 74 Absatz 1 fest. Er ist der zuständigen Stelle der Direktion für Inneres und Justiz zur Kenntnis zu bringen. *
 Art. 76
 Massnahmen des Regierungsrates
 1
 Der Regierungsrat legt kantonal letztinstanzlich das Budget und die Steueranlage der Gemeinde fest, wenn *
-a*
-b
-
-der Bilanzfehlbetrag gemäss Budget das Mass von Artikel 74 Absatz 2
+a * der Bilanzfehlbetrag gemäss Budget das Mass von Artikel 74 Absatz 2
 übersteigt,
+b
 die Gemeinde keinen oder einen ungenügenden Finanzplan mit Sanierungsmassnahmen gemäss Artikel 75 vorlegt oder
+c * die Gemeinde einen Beschluss über das Budget oder die Steueranlage
+fasst, das dem nachgeführten Finanzplan mit Sanierungsmassnahmen widerspricht.
 
 25
 
 170.11
 
-c*
-
-die Gemeinde einen Beschluss über das Budget oder die Steueranlage
-fasst, das dem nachgeführten Finanzplan mit Sanierungsmassnahmen widerspricht.
 2
+
 Der Regierungsrat legt im Rahmen von Absatz 1 das Budget so fest, dass es
-ausgeglichen ist und der Bilanzfehlbetrag gemäss Artikel 74 Absatz 1 abgetragen wird. Er kann dazu die Einnahmen der Gemeinde erhöhen oder deren Ausgaben kürzen, soweit sich die Gemeinde nicht gegenüber Dritten verbindlich
-verpflichtet hat. *
+ausgeglichen ist und der Bilanzfehlbetrag gemäss Artikel 74 Absatz 1 abgetragen wird. Er kann dazu die Einnahmen der Gemeinde erhöhen oder deren
+Ausgaben kürzen, soweit sich die Gemeinde nicht gegenüber Dritten verbindlich verpflichtet hat. *
 Art. 77
 Gemeinden ohne Budget *
 1
@@ -1322,10 +1316,8 @@ von Artikel 74 die Steueranlage fest, wenn das zuständige Gemeindeorgan das
 Budget bis zum 30. Juni des Rechnungsjahres nicht beschlossen hat. Sein Beschluss ist kantonal letztinstanzlich. *
 2
 
-Der Gemeinderat informiert die zuständige Stelle der Justiz-, Gemeinde- und
-Kirchendirektion mit Kopie an das Regierungsstatthalteramt über das weitere
-Vorgehen, wenn das zuständige Organ das Budget bis Ende des Vorjahres
-nicht beschlossen hat. *
+Der Gemeinderat informiert die zuständige Stelle der Direktion für Inneres
+und Justiz mit Kopie an das Regierungsstatthalteramt über das weitere Vorgehen, wenn das zuständige Organ das Budget bis Ende des Vorjahres nicht beschlossen hat. *
 Art. 78
 Besondere Befugnisse der kantonalen Fachstelle
 1
@@ -1338,19 +1330,17 @@ Sie erlässt eine Arbeitshilfe, welche die Grundlagen des kommunalen Finanzhaush
 
 Sie bewilligt
 
-a*
-b*
+a* …
+b * Zweckänderungen von Zuwendungen Dritter und
 c
-
-…
-Zweckänderungen von Zuwendungen Dritter und
 weitere Abweichungen von den Vorschriften über den Finanzhaushalt, soweit die Abweichungen durch neue Formen der Verwaltungsführung begründet sind.
-
 Art. 79 *
 Entwicklung der Finanzlage
 1
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion betreibt gestützt auf die Finanzplanung ein System für die Früherkennung von Fehlentwicklungen bei den Finanzhaushalten der Einwohnergemeinden, gemischten
-Gemeinden, Gesamtkirchgemeinden und Kirchgemeinden.
+Die zuständige Stelle der Direktion für Inneres und Justiz betreibt gestützt auf
+die Finanzplanung ein System für die Früherkennung von Fehlentwicklungen
+bei den Finanzhaushalten der Einwohnergemeinden, gemischten Gemeinden,
+Gesamtkirchgemeinden und Kirchgemeinden. *
 2
 
 Die Ergebnisse des Früherkennungssystems sind nicht öffentlich.
@@ -1413,20 +1403,16 @@ das übergeordnete Gemeindeorgan nicht wirksam einschreitet.
 
 2
 
-Der Regierungsstatthalterin oder dem Regierungsstatthalter stehen die Befugnis gemäss Artikel 81 Absatz 3 und das Antragsrecht nach Artikel 81 Absatz
-4 bei Behördenmitgliedern zu. Sie oder er ist befugt, das Abberufungsverfahren
-bei Personen im Arbeitsverhältnis mit bestimmter Amtsdauer von Amtes wegen
-einzuleiten. *
+Der Regierungsstatthalterin oder dem Regierungsstatthalter stehen die Befugnis gemäss Artikel 81 Absatz 3 und das Antragsrecht gemäss Artikel 81 Absatz 4 bei Behördenmitgliedern zu. Sie oder er ist befugt, das Abberufungsverfahren bei Personen im Arbeitsverhältnis mit bestimmter Amtsdauer von Amtes
+wegen einzuleiten. *
 3
 
-a
-b
-
 Zuständig für die Abberufung gemäss Artikel 81 Absatz 4 ist *
-die Justiz-, Gemeinde- und Kirchendirektion bei Behördenmitgliedern,
+
+a * die Direktion für Inneres und Justiz bei Behördenmitgliedern,
+b
 die Regierungsstatthalterin oder der Regierungsstatthalter bei Personen
 im Arbeitsverhältnis mit bestimmter Amtsdauer.
-
 Art. 83 *
 3. Verfahren und Rechtspflege
 1
@@ -1559,72 +1545,23 @@ kann beim Regierungsrat Beschwerde geführt werden. Das Verfahren richtet
 sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1).
 
 1.9 … *
-Art. 92 *
-
-…
-
-Art. 93 *
-
-…
-
-Art. 94 *
+Art. 92–94 *
 
 …
 
 Art. 95 *
 Art. 96 *
+Art. 97–107 *
 
 1)
 
 BSG 155.21
 
+…
+
 170.11
 
 30
-
-Art. 97 *
-
-…
-
-Art. 98 *
-
-…
-
-Art. 99 *
-
-…
-
-Art. 100 *
-
-…
-
-Art. 101 *
-
-…
-
-Art. 102 *
-
-…
-
-Art. 103 *
-
-…
-
-Art. 104 *
-
-…
-
-Art. 105 *
-
-…
-
-Art. 106 *
-
-…
-
-Art. 107 *
-
-…
 
 2 Besondere Bestimmungen
 2.1 Einwohnergemeinden
@@ -1649,10 +1586,6 @@ Bürgerrecht
 1
 Das Gemeindebürgerrecht wird durch die kantonale Bürgerrechtsgesetzgebung geregelt.
 
-31
-
-170.11
-
 2.2 Burgergemeinden und burgerliche Korporationen
 Art. 112
 
@@ -1663,9 +1596,9 @@ Die Burgergemeinden sind die als Gemeinden organisierten Burgerschaften.
 Sie setzen sich nach Massgabe ihrer Mittel zum Wohl der Allgemeinheit ein.
 2
 
-Den Burgergemeinden stehen zu
-
 a
+
+Den Burgergemeinden stehen zu
 
 die Zusicherung oder Erteilung des Gemeindebürgerrechts in der Form
 des Burgerrechts,
@@ -1678,6 +1611,11 @@ die Besorgung von Aufgaben, die ihr durch besondere Vorschriften übertragen wer
 3
 Sie können weitere Aufgaben übernehmen, solange diese nicht von den
 Einwohnergemeinden oder von Unterabteilungen erfüllt werden.
+
+31
+
+170.11
+
 Art. 113
 2. Stimmrecht
 1
@@ -1704,11 +1642,6 @@ Die Burgergemeinden können in ihrem Reglement die Besorgung ihrer Aufgaben der 
 2
 
 Die Übertragung und die Zustimmung der Einwohnergemeinde können jederzeit widerrufen werden.
-
-170.11
-
-32
-
 Art. 116
 5. Vertretung nicht organisierter Burgerschaften
 1
@@ -1721,13 +1654,17 @@ Er besorgt die Verwaltung allfälligen Burgervermögens, das keiner burgerlichen
 
 Seine Beschlüsse über die Verwendung des Burgervermögens bedürfen zu
 ihrer Gültigkeit der Genehmigung der zuständigen kantonalen Stelle. Deren
-Verfügung unterliegt der Beschwerde an die Justiz-, Gemeinde- und Kirchendirektion. *
+Verfügung unterliegt der Beschwerde an die Direktion für Inneres und Justiz. *
 Art. 117
 Burgerliche Korporationen
 1
 Als burgerliche Korporationen werden die burgerlichen Gesellschaften oder
 Zünfte der Burgergemeinde Bern und die burgerlichen Nutzungskörperschaften
 anerkannt.
+
+170.11
+
+32
 
 2.3 Gemischte Gemeinden
 Art. 118
@@ -1760,11 +1697,6 @@ das gesamte Vermögen auf die gemischte Gemeinde übergegangen.
 
 Soweit das burgerliche Vermögen durch Stiftung, Ausscheidungsvertrag oder
 Reglement zu rein burgerlichen Zwecken bestimmt ist, darf es nicht ohne Zustimmung der Burgerversammlung zu andern Zwecken verwendet werden.
-
-33
-
-170.11
-
 3
 
 Ist das burgerliche Vermögen in bereits vor dem 1. Januar 1918 bestehenden
@@ -1781,6 +1713,11 @@ und Burgern.
 2
 
 Die Burgerversammlung wählt ihr Präsidium und Vizepräsidium aus ihrer Mitte.
+
+33
+
+170.11
+
 Art. 122
 2. Zuständigkeit
 1
@@ -1812,11 +1749,6 @@ Das Organisationsreglement überträgt den Unterabteilungen bestimmte dauernde G
 Art. 124 * Bildung
 1
 Die Bildung von Unterabteilungen bedarf der Zustimmung des Regierungsrates. Sein Beschluss ist kantonal letztinstanzlich.
-
-170.11
-
-34
-
 Art. 125
 Aufhebung
 1
@@ -1826,6 +1758,10 @@ Gesamtgemeinde und der Unterabteilungen aufgehoben werden.
 
 Auf Antrag des Gemeinderates oder der Verwaltungsbehörde der Unterabteilung hebt der Regierungsrat sie auf, wenn für ihre Beibehaltung keine genügenden Gründe mehr bestehen oder sie ihre Aufgabe nicht richtig erfüllen. Sein
 Beschluss ist kantonal letztinstanzlich. Die beteiligten Körperschaften sind vorher anzuhören. *
+
+170.11
+
+34
 
 2.5 Kirchgemeinden und Gesamtkirchgemeinden
 Art. 126
@@ -1867,11 +1803,6 @@ nicht übermässig erschwert wird.
 4
 
 Tritt eine Kirchgemeinde aus, hat sie keinen Anspruch auf das Finanzvermögen der Gesamtkirchgemeinde, sofern das Organisationsreglement der Gesamtkirchgemeinde nichts anderes bestimmt.
-
-35
-
-170.11
-
 5
 
 Über die Auflösung von Gesamtkirchgemeinden und die Grundsätze der Liquidation beschliessen deren Parlamente abschliessend oder, wo solche fehlen, die Stimmberechtigten. *
@@ -1882,6 +1813,10 @@ Für die Beschaffung der Mittel der Kirchgemeinden und Gesamtkirchgemeinden gelt
 2
 
 Für Schulden der Gesamtkirchgemeinde haftet sie allein.
+
+35
+
+170.11
 
 3
 
@@ -1918,11 +1853,6 @@ Organisation
 1
 Notwendige Organe des Gemeindeverbandes sind eine Exekutive und die
 Stimmberechtigten der Verbandsgemeinden oder ein Verbandsparlament. Artikel 24 Absatz 3 ist nicht anwendbar. *
-
-170.11
-
-36
-
 2
 
 Die Verbandsgemeinden bestimmen, wie sie ihre Stimmkraft im Verbandsparlament ausüben; sie regeln die Stellvertretung.
@@ -1937,6 +1867,11 @@ Die Gemeindeverbände erlassen ein Organisationsreglement.
 2
 
 a
+
+Das Organisationsreglement ordnet mindestens
+die Aufgaben des Verbandes,
+
+170.11
 b
 c
 d
@@ -1944,8 +1879,8 @@ e
 f
 g
 
-Das Organisationsreglement ordnet mindestens
-die Aufgaben des Verbandes,
+36
+
 Beitritt, Austritt und Auflösung,
 die Zuständigkeiten der Stimmberechtigten oder des sie vertretenden Organs,
 die Mitwirkungsrechte der Stimmberechtigten und der angeschlossenen
@@ -1978,11 +1913,6 @@ beteiligten Gemeinden.
 
 Sie nehmen die ihnen vom Kanton und von den Gemeinden übertragenen
 Aufgaben wahr.
-
-37
-
-170.11
-
 3
 
 Die Beschlüsse der Regionalkonferenzen sind verbindlich.
@@ -1999,13 +1929,18 @@ Stimmberechtigten.
 
 Der Regierungsrat ordnet eine regionale Volksabstimmung über die Bildung
 einer Regionalkonferenz an, wenn mehrere Gemeinden es verlangen. Er entscheidet kantonal letztinstanzlich über die Durchführung der Abstimmung. *
+
+37
+
+170.11
+
 3
 
 Über ihre Auflösung befindet die Regionalkonferenz in einer von ihr angeordneten regionalen Volksabstimmung.
 4
 
-Bildung und Auflösung einer Regionalkonferenz bedürfen der Zustimmung der
-Mehrheit der Stimmenden und der Mehrheit der Gemeinden.
+Bildung und Auflösung einer Regionalkonferenz bedürfen der Zustimmung
+der Mehrheit der Stimmenden und der Mehrheit der Gemeinden.
 5
 
 Auf das Abstimmungsverfahren finden die Bestimmungen der Gesetzgebung
@@ -2026,11 +1961,6 @@ Art. 140 * Grenzüberschreitende Zusammenarbeit und Beizug Dritter
 Der Regierungsrat regelt die Mitgliedschaft von ausserkantonalen Gemeinden
 in den bernischen Regionalkonferenzen und die Mitgliedschaft von bernischen
 Gemeinden in entsprechenden ausserkantonalen Organisationen durch Vertrag mit den betreffenden Kantonen.
-
-170.11
-
-38
-
 2
 
 Für die Behandlung von überregionalen Angelegenheiten können die Regionalkonferenzen die benachbarten Regionalkonferenzen oder einzelne Nachbargemeinden beiziehen oder konsultieren. Die Beigezogenen oder Konsultierten haben kein Stimmrecht.
@@ -2045,7 +1975,13 @@ a
 die regionale Richt-, Gesamtverkehrs- und Siedlungsplanung sowie deren
 gegenseitige Abstimmung,
 b * die regionale Kulturförderung,
+
+170.11
+
+38
+
 c
+
 die Erfüllung der regionalen Aufgaben nach den Vorgaben der Gesetzgebung über die Regionalpolitik.
 d * die Energieberatung.
 2
@@ -2071,11 +2007,6 @@ Innerhalb einer Regionalkonferenz können Teilkonferenzen gebildet werden.
 
 Die besondere Gesetzgebung kann bestimmen, dass einer Teilkonferenz
 Gemeinden aus dem benachbarten Gebiet angehören (erweiterte Teilkonferenz).
-
-39
-
-170.11
-
 3
 
 Sofern es die besondere Gesetzgebung vorsieht, können einer Teilkonferenz
@@ -2092,6 +2023,11 @@ betreffenden Aufgaben zugestimmt haben oder die zur Erfüllung der betreffenden 
 
 Die Bestimmungen für die Regionalkonferenzen gelten für Teilkonferenzen
 sinngemäss.
+
+39
+
+170.11
+
 Art. 144 * Organisation
 1
 Die Organe einer Regionalkonferenz sind
@@ -2125,11 +2061,6 @@ unterliegen der Genehmigung durch die zuständige kantonale Stelle.
 
 Die amtlichen Bekanntmachungen der Regionalkonferenzen werden in den
 amtlichen Anzeigern veröffentlicht. *
-
-170.11
-
-40
-
 Art. 145 *
 
 Regionalversammlung
@@ -2150,7 +2081,13 @@ b
 
 die in der besonderen Gesetzgebung bezeichneten Gegenstände,
 die Genehmigung des Voranschlags, der Jahresrechnung und der Verpflichtungskredite,
+
+170.11
+
+40
+
 c
+
 die Wahl der Geschäftsleitung, der Kommissionen und des Kontrollorgans,
 d
 die Einsetzung der Geschäftsstelle, sofern das Geschäftsreglement keine
@@ -2177,11 +2114,6 @@ Sie kann die Geschäftsleitung und die Kommissionen zum Erlass von Verordnungen 
 
 Die Regionalversammlung beschliesst, soweit nach den Vorschriften des
 Bundes, des Kantons oder der Regionalkonferenz nicht ein anderes Organ zuständig ist.
-
-41
-
-170.11
-
 Art. 147 * Kommissionen
 1
 Die Regionalversammlung kann Kommissionen einsetzen.
@@ -2203,6 +2135,11 @@ Die Übertragung von Entscheidbefugnissen an die Kommissionen bedarf einer Grund
 
 Kommissionen können bei Bedarf Ausschüsse (Subkommissionen) einsetzen
 und Dritte (Vertretungen des Kantons und der Nachbarregionen, Sachverständige usw.) beiziehen. Die Beigezogenen haben kein Stimmrecht.
+
+41
+
+170.11
+
 Art. 148 * Beschlussfassung und Stimmkraft
 1
 Die Regionalversammlung ist beschlussfähig, wenn die Mehrheit der Stimmen vertreten ist.
@@ -2232,15 +2169,6 @@ Einwohner oder einen Bruchteil davon zusätzlich
 
 Die für die Berechnung der Stimmkraft massgebliche Einwohnerzahl wird
 nach den Artikeln 7 und 9 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)1) ermittelt. *
-
-1)
-
-BSG 631.1
-
-170.11
-
-42
-
 5
 
 Für die Beschlussfassung in der Regionalversammlung der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois gilt Folgendes:
@@ -2251,7 +2179,7 @@ c
 
 Vereinigen Beschlüsse der Regionalversammlung über Angelegenheiten,
 die den Berner Jura hauptsächlich betreffen, nicht die Mehrheit der abgegebenen Stimmen der Gemeinden des Berner Juras auf sich, kann verlangt werden, dass eine andere Lösung zur Abstimmung gebracht wird.
-Um von diesem Mitwirkungsrecht Gebrauch zu machen, müssen mindestens zehn Gemeinden des Berner Juras vor der Abstimmung eine geson derte Auszählung der Stimmen verlangen.
+Um von diesem Mitwirkungsrecht Gebrauch zu machen, müssen mindestens zehn Gemeinden des Berner Juras vor der Abstimmung eine gesonderte Auszählung der Stimmen verlangen.
 Bei der erneuten Abstimmung entscheidet die Mehrheit der vertretenen
 Stimmen.
 
@@ -2261,11 +2189,19 @@ Gegenstand einer regionalen Volksabstimmung sind
 a
 b
 c
+1)
 
 die Bildung und die Auflösung einer Regionalkonferenz,
 Referendumsbegehren und
 Initiativen.
+BSG 631.1
+
+170.11
+
+42
+
 2
+
 Bei Abstimmungen nach Absatz 1 entscheidet die Mehrheit der Stimmenden
 und die Mehrheit der beteiligten Gemeinden.
 Art. 150 * Volksreferendum und Behördenreferendum
@@ -2291,13 +2227,7 @@ a
 
 den Beschluss über einen in der besonderen Gesetzgebung bezeichneten
 Gegenstand,
-
-43
-
-170.11
-
 b
-
 den Erlass, die Änderung und die Aufhebung eines Reglements zur Erfüllung von weiteren Aufgaben,
 c
 den Erlass und die Änderung des Geschäftsreglements und
@@ -2322,6 +2252,11 @@ nach Anhörung des Initiativkomitees ungültig.
 
 Gültige Initiativen werden den Stimmberechtigten unterbreitet, wenn sie die
 Auflösung einer Regionalkonferenz zum Gegenstand haben oder wenn die Regionalversammlung das Begehren ablehnt.
+
+43
+
+170.11
+
 Art. 152 * Gemeinsame Bestimmung
 1
 Die Regionalversammlung behandelt zustande gekommene Referendumsbegehren und Initiativen. Sie kann eine Abstimmungsempfehlung zuhanden der
@@ -2344,11 +2279,6 @@ Art. 153 * Geschäftsbericht, Informations- und Konsultationsrechte
 Die Regionalkonferenzen legen in Geschäftsberichten jährlich Rechenschaft
 ab über ihre Tätigkeiten. Wo Gemeindeparlamente bestehen, werden ihnen die
 Geschäftsberichte direkt unterbreitet.
-
-170.11
-
-44
-
 2
 
 Die Regionalkonferenzen orientieren die Öffentlichkeit regelmässig über ihre
@@ -2356,22 +2286,25 @@ Tätigkeiten und informieren frühzeitig und umfassend über geplante Vorhaben
 von regionaler Bedeutung.
 3
 
-Zu wichtigen Vorhaben konsultieren sie vorgängig die zuständigen kantonalen
-Stellen, die Gemeinden und soweit nötig die übrigen kommunalen Körperschaften, die regional organisierten politischen Parteien und bei Bedarf die weiteren
-interessierten Kreise. Wo Gemeindeparlamente bestehen, werden diese ebenfalls konsultiert.
+Zu wichtigen Vorhaben konsultieren sie vorgängig die zuständigen kantonalen Stellen, die Gemeinden und soweit nötig die übrigen kommunalen Körperschaften, die regional organisierten politischen Parteien und bei Bedarf die weiteren interessierten Kreise. Wo Gemeindeparlamente bestehen, werden diese
+ebenfalls konsultiert.
 Art. 154 * Finanzhaushalt
 1
 Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die
 Gemeinden geltenden Bestimmungen. Die Bildung eines Bilanzüberschusses
 ist zulässig. *
 2
+3
 
 Die Geschäftsleitung ist verantwortlich für die Führung des Finanzhaushalts.
 
-3
-
 Die Rechnungsprüfung erfolgt durch ein unabhängiges Kontrollorgan. Artikel
 37 Absatz 2 gilt sinngemäss. *
+
+170.11
+
+44
+
 Art. 155 * Finanzierung, Kostenverteilung
 1
 Die mit der Geschäftsführung einer Regionalkonferenz zusammenhängenden
@@ -2392,11 +2325,6 @@ von Staatsbeiträgen an Vorhaben im Bereich der obligatorischen Aufgaben.
 
 Das Reglement legt die Finanzierung und Kostenverteilung im Bereich der
 von den Gemeinden übertragenen weiteren Aufgaben fest.
-
-45
-
-170.11
-
 Art. 156 * Rechtspflege
 1
 Gegen Verfügungen, Erlasse, Wahlen, Abstimmungen und weitere Beschlüsse der Organe einer Regionalkonferenz kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege1) Beschwerde geführt werden.
@@ -2413,22 +2341,30 @@ Die Liquidation obliegt der Geschäftsleitung.
 
 4
 
-Ein Vermögens- oder Schuldenüberschuss wird den Gemeinden im Verhältnis
-ihrer Beiträge (Art. 155 Abs. 1) während der zwei vorangehenden Jahre zugewiesen.
+Ein Vermögens- oder Schuldenüberschuss wird den Gemeinden im Verhältnis ihrer Beiträge (Art. 155 Abs. 1) während der zwei vorangehenden Jahre zugewiesen.
 Art. 158 * Aufsicht
 1
 Die Regionalkonferenzen unterstehen der kantonalen Aufsicht.
+
+1)
+
+BSG 155.21
+
+45
+
+170.11
+
 2
 
-Die kantonale Aufsicht über die Regionalkonferenzen nimmt die Regierungsstatthalterin oder der Regierungstatthalter desjenigen Verwaltungskreises wahr,
-in dem das Einwohnerschwergewicht liegt. Vorbehalten bleiben besondere Vorschriften, die andere kantonale Stellen damit beauftragen. *
+Die kantonale Aufsicht über die Regionalkonferenzen nimmt die Regierungsstatthalterin oder der Regierungstatthalter desjenigen Verwaltungskreises
+wahr, in dem das Einwohnerschwergewicht liegt. Vorbehalten bleiben besondere Vorschriften, die andere kantonale Stellen damit beauftragen. *
 3
 
 Die Artikel 85 ff. gelten sinngemäss.
 
 Art. 158a *
 1
-Die Artikel 31 und 32, 34, 36, 47 bis 49a sowie 80 bis 84 finden für die Regionalkonferenzen sinngemäss Anwendung.
+Die Artikel 31 und 32, 34, 36, 47 bis 49a sowie 80 bis 84 finden für die Regio nalkonferenzen sinngemäss Anwendung.
 
 2.9 Übergangs- und Schlussbestimmungen *
 Art. 159
@@ -2440,14 +2376,6 @@ dem Inkrafttreten dieses Gesetzes. *
 
 Für Gemeinden, die bei Inkrafttreten dieses Gesetzes bereits einen Bilanzfehlbetrag aufweisen, legt der Regierungsrat zusammen mit der betroffenen
 Gemeinde innerhalb eines Jahres einen verbindlichen Sanierungsplan fest.
-1)
-
-BSG 155.21
-
-170.11
-
-46
-
 Art. 160
 Anpassung von Gemeindevorschriften
 1
@@ -2466,25 +2394,31 @@ Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften
 Er erlässt namentlich Vorschriften über
 
 a
-b
+b*
 c
 d
 e
 f
-g
 
 die Bildung, Aufhebung und Gebietsveränderung von Gemeinden,
-das Verfahren beim Minderheitenschutz
+das Verfahren beim Minderheitenschutz,
 den Finanzhaushalt der Gemeinden,
 die Gemeindeaufsicht und die Zusammenarbeit unter den Gemeinden,
 die Veröffentlichung der Gemeindeerlasse,
 das Verfahren der Busseneröffnung in den Gemeinden,
+
+170.11
+
+46
+
+g
+
 Zuständigkeiten und Besonderheiten von Gemeindeverbindungen, die
 aus Gemeinden mehrerer Kantone bestehen,
 h* …
 3
 Er kann die Rechtsetzungsbefugnis gemäss Absatz 2 Buchstabe c ganz oder
-teilweise an die Justiz-, Gemeinde- und Kirchendirektion übertragen. *
+teilweise an die Direktion für Inneres und Justiz übertragen. *
 Art. 162
 Änderung von Erlassen
 1
@@ -2493,39 +2427,22 @@ Folgende Erlasse werden geändert:
 2.
 3.
 4.
-
-1)
-2)
-3)
-4)
-
-Gesetz vom 5. Mai 1980 über die politischen Rechte 1)
-Volksschulgesetz vom 19. März 19922)
-Gesetz vom 16. November 1989 zur Reinhaltung der Luft3)
-Gesetz vom 9. September 1975 über die Erhaltung von WohnraumGesetz
-vom 9. September 1975 über die Erhaltung von Wohnraum4)
-
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-BSG 432.210
-BSG 823.1
-nicht mehr gültig; BAG 10–73
-
-47
-
-170.11
-
 5.
-
-Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung5)
-Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK) 6)
-Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen 7)
-Gesetz vom 17. April 1966 über die Vorführung von Filmen 8)
-Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)9)
-
 6.
 7.
 8.
 9.
+
+Gesetz vom 5. Mai 1980 über die politischen Rechte 1)
+Volksschulgesetz vom 19. März 19922)
+Gesetz vom 16. November 1989 zur Reinhaltung der Luft 3)
+Gesetz vom 9. September 1975 über die Erhaltung von WohnraumGesetz
+vom 9. September 1975 über die Erhaltung von Wohnraum4)
+Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung5)
+Gesetz vom 16. November 1989 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK)6)
+Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen 7)
+Gesetz vom 17. April 1966 über die Vorführung von Filmen 8)
+Gesetz vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz; IG)9)
 
 Art. 163
 Aufhebung von Erlassen
@@ -2534,18 +2451,45 @@ Folgende Erlasse werden aufgehoben:
 a
 b
 c
-d
-e
-f
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+7)
+8)
+9)
 
 Gemeindegesetz vom 20. Mai 1973,
 Gesetz vom 13. Dezember 1990 über den Finanzhaushalt der Gemeinden,
 Gesetz vom 10. Oktober 1853 über die gerichtliche Ausmittlung und Festsetzung des Zweckes der Gemeindegüter,
+Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+BSG 432.210
+BSG 823.1
+nicht mehr gültig; BAG 10–73
+BSG 841.11
+Aufgehoben durch EinführungsG vom 27. 11. 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG 841.31
+BSG 555.1
+Aufgehoben durch BAG 03–121
+BSG 107.1
+
+47
+
+170.11
+
+d
+
 Dekret vom 16. Februar 1977 über den Zusammenschluss kleiner
 Gemeinden,
 Dekret vom 12. September 1985 über den Minderheitenschutz,
 Dekret vom 9. Januar 1919 über das Busseneröffnungsverfahren in den
 Gemeinden.
+
+e
+f
 
 Art. 164
 Inkrafttreten
@@ -2558,23 +2502,8 @@ Art. T1-1 *
 Die Änderung der Artikel 126 Absatz 1 und 2 sowie 129 Absatz 1 sind erst ab
 dem 1. Januar 2020 anwendbar.
 
-5)
-6)
-
-7)
-8)
-9)
-
-BSG 841.11
-Aufgehoben durch EinführungsG vom 27. 11. 2008 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung; BSG 841.31
-BSG 555.1
-Aufgehoben durch BAG 03–121
-BSG 107.1
-
-170.11
 Bern, 16. März 1998
 
-48
 Im Namen des Grossen Rates
 Der Präsident: Seiler
 Der Staatsschreiber: Nuspliger
@@ -2582,9 +2511,9 @@ Der Staatsschreiber: Nuspliger
 RRB Nr. 1972 vom 2. September 1998
 Inkraftsetzung auf den 1. Januar 1999
 
-49
-
 170.11
+
+48
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2807,7 +2736,7 @@ BAG-Fundstelle
 07-103
 07-103
 
-170.11
+49
 Beschluss
 17.06.2007
 17.06.2007
@@ -2855,7 +2784,7 @@ Beschluss
 10.04.2008
 10.04.2008
 
-50
+170.11
 Inkrafttreten
 01.01.2008
 01.01.2008
@@ -3044,7 +2973,7 @@ BAG-Fundstelle
 08-109
 08-109
 
-51
+170.11
 Beschluss
 10.04.2008
 28.01.2009
@@ -3092,7 +3021,7 @@ Beschluss
 28.03.2012
 28.03.2012
 
-170.11
+50
 Inkrafttreten
 01.01.2009
 01.09.2009
@@ -3281,7 +3210,7 @@ BAG-Fundstelle
 12-67
 12-67
 
-170.11
+51
 Beschluss
 28.03.2012
 28.03.2012
@@ -3317,8 +3246,18 @@ Beschluss
 21.03.2018
 21.03.2018
 21.03.2018
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
-52
+170.11
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -3354,6 +3293,16 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.10.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 77 Abs. 2
@@ -3390,6 +3339,16 @@ Art. 128 Abs. 5
 Art. 129 Abs. 1
 Titel T1
 Art. T1-1
+Art. 4b Abs. 2
+Art. 74 Abs. 3
+Art. 75 Abs. 2
+Art. 77 Abs. 2
+Art. 79 Abs. 1
+Art. 82 Abs. 2
+Art. 82 Abs. 3, a
+Art. 116 Abs. 3
+Art. 161 Abs. 2, b
+Art. 161 Abs. 3
 
 Änderung
 geändert
@@ -3426,6 +3385,16 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-67
@@ -3462,10 +3431,20 @@ BAG-Fundstelle
 18-062
 18-062
 18-062
-
-53
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
 
 170.11
+
+52
 
 Änderungstabelle - nach Artikel
 Element
@@ -3482,6 +3461,7 @@ Art. 4 Abs. 4
 Art. 4a
 Titel 1.1a
 Art. 4b
+Art. 4b Abs. 2
 Art. 4c
 Art. 4c Abs. 2
 Art. 4d
@@ -3510,7 +3490,6 @@ Art. 37 Abs. 2
 Titel 1.3.9
 Art. 47 Abs. 2
 Art. 47 Abs. 2, a
-Art. 47 Abs. 2, b
 
 Beschluss
 16.03.1998
@@ -3526,6 +3505,7 @@ Beschluss
 23.09.2012
 23.09.2012
 23.09.2012
+02.09.2020
 23.09.2012
 21.03.2018
 23.09.2012
@@ -3554,7 +3534,6 @@ Beschluss
 10.04.2008
 08.09.2005
 28.03.2012
-28.03.2012
 
 Inkrafttreten
 01.01.1999
@@ -3570,6 +3549,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2013
 01.10.2018
 01.01.2013
@@ -3598,7 +3578,6 @@ Inkrafttreten
 01.01.2009
 01.01.2007
 01.01.2013
-01.01.2013
 
 Änderung
 Erstfassung
@@ -3614,6 +3593,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -3638,7 +3618,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -3658,6 +3637,7 @@ BAG-Fundstelle
 12-83
 12-83
 12-83
+20-091
 12-83
 18-062
 12-83
@@ -3686,10 +3666,10 @@ BAG-Fundstelle
 08-109
 06-39
 12-67
-12-67
 
-170.11
+53
 Element
+Art. 47 Abs. 2, b
 Art. 49a
 Titel 1.3a
 Art. 49b
@@ -3710,7 +3690,9 @@ Art. 70 Abs. 1
 Art. 73
 Art. 74 Abs. 1
 Art. 74 Abs. 3
+Art. 74 Abs. 3
 Art. 75
+Art. 75 Abs. 2
 Art. 76 Abs. 1
 Art. 76 Abs. 1, a
 Art. 76 Abs. 1, c
@@ -3720,24 +3702,22 @@ Art. 77 Abs. 1
 Art. 77 Abs. 1
 Art. 77 Abs. 2
 Art. 77 Abs. 2
+Art. 77 Abs. 2
 Art. 78 Abs. 2
 Art. 78 Abs. 2
 Art. 78 Abs. 3, a
 Art. 78 Abs. 3, b
 Art. 79
+Art. 79 Abs. 1
 Art. 81 Abs. 4
 Art. 81 Abs. 4
 Art. 82 Abs. 2
+Art. 82 Abs. 2
 Art. 82 Abs. 3
-Art. 83
-Art. 83 Abs. 3
-Art. 84 Abs. 1
-Art. 84 Abs. 1
-Art. 84 Abs. 2
-Art. 91a
 
-54
+170.11
 Beschluss
+28.03.2012
 10.04.2008
 24.03.2010
 24.03.2010
@@ -3758,7 +3738,9 @@ Beschluss
 28.03.2012
 28.03.2012
 28.03.2012
+02.09.2020
 28.03.2012
+02.09.2020
 10.04.2008
 28.03.2012
 28.03.2012
@@ -3768,23 +3750,21 @@ Beschluss
 28.03.2012
 28.03.2006
 28.03.2012
+02.09.2020
 23.06.2004
 28.03.2012
 28.03.2012
 28.03.2012
 24.03.2010
+02.09.2020
 16.09.2004
 24.03.2010
 24.03.2010
+02.09.2020
 24.03.2010
-24.03.2010
-10.04.2008
-10.04.2008
-24.03.2010
-10.04.2008
-10.04.2008
 
 Inkrafttreten
+01.01.2013
 01.01.2009
 01.11.2010
 01.11.2010
@@ -3805,7 +3785,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2013
+01.11.2020
 01.01.2009
 01.01.2013
 01.01.2013
@@ -3815,23 +3797,21 @@ Inkrafttreten
 01.01.2013
 01.01.2010
 01.01.2013
+01.11.2020
 01.05.2005
 01.01.2013
 01.01.2013
 01.01.2013
 01.11.2010
+01.11.2020
 01.01.2005
 01.11.2010
 01.11.2010
+01.11.2020
 01.11.2010
-01.11.2010
-01.01.2009
-01.01.2009
-01.11.2010
-01.01.2009
-01.01.2009
 
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3849,6 +3829,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3864,21 +3846,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 geändert
-geändert
-geändert
-eingefügt
 eingefügt
 
 BAG-Fundstelle
+12-67
 08-109
 10-75
 10-75
@@ -3899,7 +3879,9 @@ BAG-Fundstelle
 12-67
 12-67
 12-67
+20-091
 12-67
+20-091
 08-109
 12-67
 12-67
@@ -3909,24 +3891,28 @@ BAG-Fundstelle
 12-67
 08-134
 12-67
+20-091
 05-14
 12-67
 12-67
 12-67
 10-75
+20-091
 05-45
 10-75
 10-75
+20-091
 10-75
-10-75
-08-109
-08-109
-10-75
-08-109
-08-109
 
-55
+170.11
 Element
+Art. 82 Abs. 3, a
+Art. 83
+Art. 83 Abs. 3
+Art. 84 Abs. 1
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 91a
 Titel 1.9
 Art. 92
 Art. 93
@@ -3944,6 +3930,7 @@ Art. 104
 Art. 105
 Art. 106
 Art. 107
+Art. 116 Abs. 3
 Art. 116 Abs. 3
 Art. 118 Abs. 3
 Art. 123 Abs. 1
@@ -3964,17 +3951,14 @@ Art. 138 Abs. 2
 Art. 139
 Art. 139 Abs. 3
 Art. 140
-Art. 141
-Art. 141 Abs. 1, b
-Art. 141 Abs. 1, d
-Art. 142
-Art. 143
-Art. 143 Abs. 4
-Art. 144
-Art. 144 Abs. 5
 
-170.11
+54
 Beschluss
+02.09.2020
+24.03.2010
+10.04.2008
+10.04.2008
+24.03.2010
 10.04.2008
 10.04.2008
 10.04.2008
@@ -3993,6 +3977,9 @@ Beschluss
 10.04.2008
 10.04.2008
 10.04.2008
+10.04.2008
+10.04.2008
+02.09.2020
 23.09.2012
 17.06.2007
 10.04.2008
@@ -4012,16 +3999,13 @@ Beschluss
 17.06.2007
 23.06.2004
 17.06.2007
-17.06.2007
-15.05.2011
-15.05.2011
-17.06.2007
-17.06.2007
-24.03.2010
-17.06.2007
-24.03.2010
 
 Inkrafttreten
+01.11.2020
+01.11.2010
+01.01.2009
+01.01.2009
+01.11.2010
 01.01.2009
 01.01.2009
 01.01.2009
@@ -4040,6 +4024,9 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2009
+01.01.2009
+01.11.2020
 01.01.2013
 01.01.2008
 01.01.2009
@@ -4059,16 +4046,15 @@ Inkrafttreten
 01.01.2008
 01.05.2005
 01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2008
-01.11.2010
-01.01.2008
-01.11.2010
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4087,20 +4073,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -4108,14 +4089,17 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+20-091
+10-75
+08-109
+08-109
+10-75
 08-109
 08-109
 08-109
@@ -4134,6 +4118,9 @@ BAG-Fundstelle
 08-109
 08-109
 08-109
+08-109
+08-109
+20-091
 12-83
 07-103
 08-109
@@ -4153,17 +4140,17 @@ BAG-Fundstelle
 07-103
 05-14
 07-103
-07-103
-11-91
-11-91
-07-103
-07-103
-10-75
-07-103
-10-75
 
-170.11
+55
 Element
+Art. 141
+Art. 141 Abs. 1, b
+Art. 141 Abs. 1, d
+Art. 142
+Art. 143
+Art. 143 Abs. 4
+Art. 144
+Art. 144 Abs. 5
 Art. 145
 Art. 146
 Art. 146 Abs. 2
@@ -4194,14 +4181,24 @@ Art. 158a
 Titel 2.9
 Art. 159 Abs. 1
 Art. 160 Abs. 2
+Art. 161 Abs. 2, b
 Art. 161 Abs. 2, h
+Art. 161 Abs. 3
 Art. 161 Abs. 3
 Titel T1
 Art. T1-1
 
-56
+170.11
 Beschluss
 17.06.2007
+15.05.2011
+15.05.2011
+17.06.2007
+17.06.2007
+24.03.2010
+17.06.2007
+24.03.2010
+17.06.2007
 17.06.2007
 24.03.2010
 24.03.2010
@@ -4231,12 +4228,22 @@ Beschluss
 17.06.2007
 28.03.2012
 23.06.2004
+02.09.2020
 31.03.2009
 23.06.2004
+02.09.2020
 21.03.2018
 21.03.2018
 
 Inkrafttreten
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2008
+01.01.2008
+01.11.2010
+01.01.2008
+01.11.2010
 01.01.2008
 01.01.2008
 01.11.2010
@@ -4267,13 +4274,23 @@ Inkrafttreten
 01.01.2008
 01.01.2013
 01.05.2005
+01.11.2020
 01.01.2010
 01.05.2005
+01.11.2020
 01.10.2018
 01.10.2018
 
 Änderung
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4303,13 +4320,23 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 aufgehoben
 eingefügt
+geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
 07-103
+11-91
+11-91
+07-103
+07-103
+10-75
+07-103
+10-75
+07-103
 07-103
 10-75
 10-75
@@ -4339,7 +4366,9 @@ BAG-Fundstelle
 07-103
 12-67
 05-14
+20-091
 09-146
 05-14
+20-091
 18-062
 18-062
