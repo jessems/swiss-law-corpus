@@ -3,184 +3,90 @@ jurisdiction: "BE"
 number: "166.21"
 title: "Verordnung über die Entschädigung der Mitglieder der Anwalts- und Notariatsprüfungskommission"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123263/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22186"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l'indemnisation des membres des commissions des examens d'avocat et de notaire (OICex)
 
-166.21
-
-Ordonnance
-sur l'indemnisation des membres des commissions des examens
-d'avocat et de notaire (OICex)
-du 25.10.2006 (état au 01.01.2007)
+du 25.10.2006 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 4 et 5 de la loi du 28 mars 2006 sur les avocats et les avocates
-(LA)1) et 5 de la loi du 22 novembre 2005 sur le notariat (LN) 2),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques,
+
+vu les articles 4 et 5 de la loi du 28 mars 2006 sur les avocats et les avocates (LA)[^1] et 5 de la loi du 22 novembre 2005 sur le notariat (LN)[^2],
+
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+
 arrête:
-Art. 1
-Principe
-1
-Les membres des commissions des examens d’avocat et de notaire, ainsi
-que les assistants et les assistantes, ont droit à une indemnité pour leur
-collaboration aux examens.
-Art. 2
-Calcul des indemnités
-1
-Les indemnités sont calculées en fonction du temps employé.
-2
 
-Pour les examens oraux, la préparation de l’examen, l’examen lui-même et la
-tenue du procès-verbal sont indemnisés. Le temps d’examen est imputé deux
-fois. La préparation est ainsi indemnisée.
-3
+###### Art. 1 Principe
 
-Pour les examens écrits, la préparation et la correction sont indemnisées.
+<sup>1</sup> Les membres des commissions des examens d’avocat et de notaire, ainsi que les assistants et les assistantes, ont droit à une indemnité pour leur collaboration aux examens.
 
-Art. 3
+###### Art. 2 Calcul des indemnités
 
-Montants
-1. Membres
-1
-Les membres des commissions des examens d’avocat et de notaire
-perçoivent une indemnité horaire de 150 francs.
-2
+<sup>1</sup> Les indemnités sont calculées en fonction du temps employé.
 
-Les membres qui ont des rapports de travail avec l’Université perçoivent une
-indemnité horaire de 100 francs.
+<sup>2</sup> Pour les examens oraux, la préparation de l’examen, l’examen lui-même et la tenue du procès-verbal sont indemnisés. Le temps d’examen est imputé deux fois. La préparation est ainsi indemnisée.
 
-1)
+<sup>3</sup> Pour les examens écrits, la préparation et la correction sont indemnisées.
 
-RSB 168.11
-RSB 169.11
-* Tableaux des modifications à la fin du document
-06-121
-2)
+###### Art. 3 Montants 1. Membres
 
-166.21
+<sup>1</sup> Les membres des commissions des examens d’avocat et de notaire perçoivent une indemnité horaire de 150 francs.
 
-2
+<sup>2</sup> Les membres qui ont des rapports de travail avec l’Université perçoivent une indemnité horaire de 100 francs.
 
-3
+<sup>3</sup> Les membres qui ont des rapports de travail avec le canton mais pas avec l’Université perçoivent une indemnité horaire de 100 francs. Seule la durée effective des examens oraux qui ont lieu pendant le temps de travail est imputable, en dérogation à l’article 2, alinéa 2.
 
-Les membres qui ont des rapports de travail avec le canton mais pas avec
-l’Université perçoivent une indemnité horaire de 100 francs. Seule la durée
-effective des examens oraux qui ont lieu pendant le temps de travail est
-imputable, en dérogation à l’article 2, alinéa 2.
-Art. 4
-2. Assistants et assistantes
-1
-Les assistants et les assistantes perçoivent une indemnité horaire de 80
-francs. L’indemnité se monte à 60 francs pour les personnes qui ont des
-rapports de travail avec l’Université.
-2
+###### Art. 4 2. Assistants et assistantes
 
-Les assistants et les assistantes qui ont des rapports de travail avec le canton
-mais pas avec l’Université perçoivent une indemnité horaire de 60 francs.
-L’indemnité n’est versée que lorsque l’examen a lieu en dehors du temps de
-travail.
-3
+<sup>1</sup> Les assistants et les assistantes perçoivent une indemnité horaire de 80 francs. L’indemnité se monte à 60 francs pour les personnes qui ont des rapports de travail avec l’Université.
 
-En dérogation à l’article 2, alinéa 2, seule la durée effective des examens
-oraux est imputable.
-Art. 5
-3. Présidence
-1
-Les présidents et les présidentes des commissions des examens perçoivent,
-en plus des indemnités reçues pour chaque examen, une indemnité forfaitaire
-annuelle de 1800 francs.
-2
+<sup>2</sup> Les assistants et les assistantes qui ont des rapports de travail avec le canton mais pas avec l’Université perçoivent une indemnité horaire de 60 francs. L’indemnité n’est versée que lorsque l’examen a lieu en dehors du temps de travail.
 
-Si le président ou la présidente a des rapports de travail avec l’Université ou
-avec le canton, l’indemnité forfaitaire annuelle est de 1200 francs.
-Art. 6
-Versement des indemnités
-1
-Les indemnités pour les examens d’avocat sont versées par la Cour suprême.
-Pour les examens de notaire, elles le sont par la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques.
-Art. 7
-Indemnités en tant que contributions de tiers
-1
-Les indemnités dues aux collaborateurs et collaboratrices de l’Université de
-Berne sont considérées comme des contributions de tiers au sens de l’article
-69 de la loi du 5 septembre 1996 sur l’Université (LUni) 1).
-Art. 8
-Abrogation d’un acte législatif
-1
-L’ordonnance du 21 décembre 1994 sur l’indemnisation des membres des
-commissions des examens d’avocat et de notaire (RSB 166.21) est abrogée.
-1)
+<sup>3</sup> En dérogation à l’article 2, alinéa 2, seule la durée effective des examens oraux est imputable.
 
-RSB 436.11
+###### Art. 5 3. Présidence
 
-3
+<sup>1</sup> Les présidents et les présidentes des commissions des examens perçoivent, en plus des indemnités reçues pour chaque examen, une indemnité forfaitaire annuelle de 1800 francs.
 
-166.21
+<sup>2</sup> Si le président ou la présidente a des rapports de travail avec l’Université ou avec le canton, l’indemnité forfaitaire annuelle est de 1200 francs.
 
-Art. 9
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur en même temps que la loi sur les
-avocats et les avocates.
+###### Art. 6 Versement des indemnités
 
-Berne, le 25 octobre 2006
+<sup>1</sup> Les indemnités pour les examens d’avocat sont versées par la Cour suprême. Pour les examens de notaire, elles le sont par la Direction de l’intérieur et de la justice. \*
 
-Au nom du Conseil-exécutif,
-le président: Luginbühl
-le chancelier: Nuspliger
+###### Art. 7 Indemnités en tant que contributions de tiers
 
-166.21
+<sup>1</sup> Les indemnités dues aux collaborateurs et collaboratrices de l’Université de Berne sont considérées comme des contributions de tiers au sens de l’article 69 de la loi du 5 septembre 1996 sur l’Université (LUni)[^3].
 
-4
+###### Art. 8 Abrogation d’un acte législatif
+
+<sup>1</sup> L’ordonnance du 21 décembre 1994 sur l’indemnisation des membres des commissions des examens d’avocat et de notaire (RSB 166.21) est abrogée.
+
+###### Art. 9 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur en même temps que la loi sur les avocats et les avocates.
+
+Berne, le 25 octobre 2006 Au nom du Conseil-exécutif, le président: Luginbühl le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-25.10.2006
 
-Entrée en
-vigueur
-01.01.2007
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-06-121
-
-5
-
-166.21
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 25.10.2006 | 01.01.2007 | Texte législatif | première version | 06-121 |
+| 02.09.2020 | 01.11.2020 | Art. 6 al. 1 | modifié | 20-091 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 25.10.2006 | 01.01.2007 | première version | 06-121 |
+| Art. 6 al. 1 | 02.09.2020 | 01.11.2020 | modifié | 20-091 |
 
-Texte législatif
-
-25.10.2006
-
-Entrée en
-vigueur
-01.01.2007
-
-Modification
-
-Référence ROB
-
-première version
-
-06-121
+[^1]: RSB 168.11
+[^2]: RSB 169.11
+[^3]: RSB 436.11
