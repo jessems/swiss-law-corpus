@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.31"
 title: "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/103456/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/242351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19938"
 format: "pdf"
 ---
@@ -16,23 +16,20 @@ format: "pdf"
 Loi
 portant introduction de la loi fédérale sur les prestations
 complémentaires à l'AVS et à l'AI (LiLPC)
-du 27.11.2008 (état au 01.01.2012)
+du 27.11.2008 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 10, alinéa 2, 11, alinéa 2, 14, 16, 21 et 25 de la loi fédérale du 6
 octobre 2006 sur les prestations complémentaires à l’AVS et à l’AI (loi sur les
-prestations complémentaires, LPC)1) et les articles 17, alinéa 6 et 25a de
-l’ordonnance fédérale du 15 janvier 1971 sur les prestations complémentaires
-à l’assurance-vieillesse, survivants et invalidité (OPC-AVS/AI) 2),
+prestations complémentaires, LPC)1) et les articles 17, alinéa 6 et 25a de l’ordonnance fédérale du 15 janvier 1971 sur les prestations complémentaires à
+l’assurance-vieillesse, survivants et invalidité (OPC-AVS/AI)2),
 sur proposition du Conseil-exécutif,
 arrête:
 
 1 Objet
 Art. 1
 1
-La présente loi règle l’exécution de la législation fédérale relative aux
-prestations complémentaires à l’assurance-vieillesse et survivants ainsi qu’à
-l’assurance-invalidité.
+La présente loi règle l’exécution de la législation fédérale relative aux prestations complémentaires à l’assurance-vieillesse et survivants ainsi qu’à l’assurance-invalidité.
 
 2 Prestation complémentaire annuelle
 Art. 2
@@ -63,13 +60,11 @@ RS 831.301
 Art. 4
 Evaluation des immeubles
 1
-Quand il s’agit d’un immeuble, la valeur déterminante pour la répartition
-intercantonale de l’impôt est applicable en lieu et place de la valeur vénale.
+Quand il s’agit d’un immeuble, la valeur déterminante pour la répartition intercantonale de l’impôt est applicable en lieu et place de la valeur vénale.
 Art. 5
 Dispositions d’exécution
 1
-Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution des
-prestations complémentaires annuelles.
+Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution des prestations complémentaires annuelles.
 2
 
 Il règle en particulier les conditions de la reconnaissance d’un home en tant
@@ -107,8 +102,7 @@ Art. 7
 Remboursement des frais au fournisseur
 1
 Le Conseil-exécutif peut prévoir que les frais facturés qui n’ont pas encore été
-acquittés peuvent être remboursés directement au fournisseur. Il règle les
-modalités de détail par voie d’ordonnance.
+acquittés peuvent être remboursés directement au fournisseur. Il règle les modalités de détail par voie d’ordonnance.
 
 3
 
@@ -123,34 +117,28 @@ canton de Berne (CCB).
 Art. 9
 Droit complémentaire
 1
-Les dispositions de la législation portant introduction de la loi fédérale sur
-l’assurance-vieillesse et survivants relatives à l’organisation, à la gestion, aux
+Les dispositions de la législation portant introduction de la loi fédérale sur l’assurance-vieillesse et survivants relatives à l’organisation, à la gestion, aux
 agences, à la surveillance, à la responsabilité, à la révision et à l’exécution
 s’appliquent par analogie, sauf prescriptions contraires de la présente loi.
 Art. 10
 Comptabilité et décompte
 1
-La CCB établit une comptabilité selon les dispositions de la législation
-fédérale relative aux prestations complémentaires à l’assurance-vieillesse et
-survivants ainsi qu’à l’assurance-invalidité.
+La CCB établit une comptabilité selon les dispositions de la législation fédérale relative aux prestations complémentaires à l’assurance-vieillesse et survivants ainsi qu’à l’assurance-invalidité.
 2
 
 Elle présente chaque année à la Confédération un compte des prestations
 complémentaires annuelles dont celle-ci a besoin pour fixer le niveau de ses
-subventions. Le service compétent de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques reçoit les subventions fédérales.
+subventions. Le service compétent de la Direction de l’intérieur et de la justice
+reçoit les subventions fédérales. *
 3
 
-La CCB fournit à la Confédération les communications et les statistiques
-prévues par la législation fédérale relative aux prestations complémentaires à
-l’assurance-vieillesse et survivants ainsi qu’à l’assurance-invalidité.
+La CCB fournit à la Confédération les communications et les statistiques prévues par la législation fédérale relative aux prestations complémentaires à l’assurance-vieillesse et survivants ainsi qu’à l’assurance-invalidité.
 Art. 11
 Mise à disposition des données
 1
 Le service compétent de la Direction des finances permet à la CCB d’accéder
 aux données de la plate-forme GERES et de la gestion centrale des personnes
-(GCP) nécessaires à l’exécution de la présente loi conformément à la
-législation sur l’harmonisation des registres officiels.
+(GCP) nécessaires à l’exécution de la présente loi conformément à la législation sur l’harmonisation des registres officiels.
 Art. 12
 Information
 1
@@ -159,8 +147,7 @@ droit potentiels de manière adéquate de leurs droits.
 Art. 13
 Dispositions d’exécution
 1
-Le Conseil-exécutif fixe par voie d’ordonnance les modalités relatives à
-l’organisation et à la procédure.
+Le Conseil-exécutif fixe par voie d’ordonnance les modalités relatives à l’organisation et à la procédure.
 
 841.31
 
@@ -170,9 +157,8 @@ l’organisation et à la procédure.
 Art. 14
 Dépenses de la CCB et des agences
 1
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques avance à la CCB les fonds nécessaires à
-l’exécution de la présente loi.
+Le service compétent de la Direction de l’intérieur et de la justice avance à la
+CCB les fonds nécessaires à l’exécution de la présente loi. *
 2
 
 Les frais administratifs de la CCB sont à la charge de la Confédération et du
@@ -181,26 +167,21 @@ Art. 15 *
 Compensation des charges
 1
 Le canton assume les prestations complémentaires pour les soins et la prise
-en charge des personnes vivant en permanence ou pendant de longues
-périodes dans un foyer ou à l’hôpital, ainsi que les frais de maladie et
-d’invalidité.
+en charge des personnes vivant en permanence ou pendant de longues périodes dans un foyer ou à l’hôpital, ainsi que les frais de maladie et d’invalidité.
 2
 
 Les autres dépenses du canton en faveur des prestations complémentaires
 non couvertes par des subventions fédérales sont réparties entre le canton et
-les communes dans le cadre du système de compensation des charges
-conformément à l’article 28 de la loi du 27 novembre 2000 sur la péréquation
-financière et la compensation des charges (LPFC)1).
+les communes dans le cadre du système de compensation des charges conformément à l’article 28 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC)3). *
 3
 
 Le service compétent de la Direction des finances calcule, après réception du
 décompte de la Confédération, la part des charges de chaque commune
-conformément aux dispositions de la LPFC.2)
+conformément aux dispositions de la LPFC.4)
 4
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques notifie aux communes la part des charges qui leur incombe par
-voie de décision.3)
+La Direction de l’intérieur et de la justice notifie aux communes la part des
+charges qui leur incombe par voie de décision.5) *
 
 6 Dispositions finales
 Art. 16
@@ -208,31 +189,28 @@ Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
-
-1)
-2)
+2.
+3.
 3)
 4)
+5)
+6)
+7)
+8)
 
-Loi du 6 février 1980 sur l’aide au recouvrement et les avances de
-contributions d’entretien:4)
-
+Loi du 6 février 1980 sur l’aide au recouvrement et les avances de contributions d’entretien:6)
+Loi du 27 novembre 2000 sur la péréquation financière et la compensation des charges (LPFC):7)
+Loi du 16 septembre 1992 sur les subventions cantonales (LCSu):8)
 RSB 631.1
 Anciens alinéas 2 et 3
 Anciens alinéas 2 et 3
 RSB 213.22
+RSB 631.1
+RSB 641.1
 
 5
 
 841.31
-
-2.
-
-Loi du 27 novembre 2000 sur la péréquation financière et la
-compensation des charges (LPFC):5)
-Loi du 16 septembre 1992 sur les subventions cantonales (LCSu): 2)
-
-3.
 
 Art. 17
 Abrogation d’actes législatifs
@@ -241,8 +219,7 @@ Les actes législatifs suivants sont abrogés:
 1.
 2.
 
-loi du 16 novembre 1989 sur les prestations complémentaires à
-l’assurance-vieillesse, survivants et invalidité (LPCC) (RSB 841.31),
+loi du 16 novembre 1989 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité (LPCC) (RSB 841.31),
 ordonnance du 20 juin 2007 portant introduction de la loi fédérale sur les
 prestations complémentaires à l’AVS et à l’AI (Oi LPC) (RSB 841.311).
 
@@ -252,12 +229,6 @@ Entrée en vigueur
 La présente loi entre en vigueur le 1er janvier 2010.
 
 Berne, le 27 novembre 2008
-
-5)
-2)
-
-RSB 631.1
-RSB 641.1
 
 Au nom du Grand Conseil,
 la présidente: Loosli-Amstutz
@@ -271,11 +242,18 @@ Tableau des modifications par date de décision
 Décision
 27.11.2008
 01.02.2011
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
 01.01.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -285,12 +263,24 @@ Référence ROB
 
 Texte législatif
 Art. 15
+Art. 10 al. 2
+Art. 14 al. 1
+Art. 15 al. 2
+Art. 15 al. 4
 
 première version
+modifié
+modifié
+modifié
+modifié
 modifié
 
 09-62
 11-105
+20-089
+20-089
+20-089
+20-089
 
 7
 
@@ -302,15 +292,26 @@ Elément
 Décision
 
 Texte législatif
+Art. 10 al. 2
+Art. 14 al. 1
 Art. 15
+Art. 15 al. 2
+Art. 15 al. 4
 
 27.11.2008
+02.09.2020
+02.09.2020
 01.02.2011
+02.09.2020
+02.09.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
+01.11.2020
+01.11.2020
 01.01.2012
+01.11.2020
+01.11.2020
 
 Modification
 
@@ -318,6 +319,14 @@ Référence ROB
 
 première version
 modifié
+modifié
+modifié
+modifié
+modifié
 
 09-62
+20-089
+20-089
 11-105
+20-089
+20-089
