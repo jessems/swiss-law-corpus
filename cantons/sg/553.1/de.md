@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "553.1"
 title: "Gastwirtschaftsgesetz"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/553.1/versions/230/show_as_json"
+version: "2020-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/553.1/versions/3002/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14049"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gastwirtschaftsgesetz
 
 (GWG)
 
-vom 26.11.1995 (Stand 22.01.2008)
+vom 26.11.1995 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -221,7 +221,7 @@ als Gesetz:[^3]
 
 - a) dafür zu sorgen, dass die Nachbarschaft nicht durch übermässige Einwirkungen belästigt wird;
 - b) den Beginn der Schliessungszeit eine Viertelstunde vorher anzukünden und die Gäste zum rechtzeitigen Verlassen des Betriebes aufzufordern;
-- c) das Spielen um hohe Geldbeträge oder Sachwerte zu verbieten;[^9]
+- c)\* …
 - d) Art und Preise der gastgewerblichen Leistungen gut sichtbar bekanntzugeben;
 - e) Gäste, die der Aufforderung zur Einhaltung der Ordnung keine Folge leisten, wegzuweisen. Kann er die Wegweisung nicht durchsetzen, nimmt er die Hilfe der Polizei in Anspruch.
 
@@ -236,17 +236,17 @@ als Gesetz:[^3]
 
 - 1. Betrunkenen;
 - 2.\* …
-- 3. Jugendlichen unter 16 Jahren.[^10]
+- 3. Jugendlichen unter 16 Jahren.[^9]
 
-<sup>3</sup> Er darf Jugendlichen unter 18 Jahren keine gebrannten Wasser[^11] abgeben.
+<sup>3</sup> Er darf Jugendlichen unter 18 Jahren keine gebrannten Wasser[^10] abgeben.
 
-# (3.) III. Kleinhandel mit gebrannten Wassern[^12]
+# (3.) III. Kleinhandel mit gebrannten Wassern[^11]
 
 ###### Art. 23 Patent für einen Betrieb a) Voraussetzungen
 
 <sup>1</sup> Das Patent für einen Betrieb wird erteilt, wenn der Gesuchsteller:
 
-- a) handlungsfähig ist;[^13]
+- a) handlungsfähig ist;[^12]
 - b) charakterlich geeignet ist und Gewähr für eine einwandfreie Betriebsführung bietet;
 - c) zur Nutzung des Betriebes berechtigt ist.
 
@@ -264,8 +264,8 @@ als Gesetz:[^3]
 
 - a) Betrunkenen;
 - b)\* …
-- c) Jugendlichen unter 18 Jahren;[^14]
-- d) zum Genuss an Ort und Stelle. Vorbehalten bleibt eine Ausnahmebewilligung für die unentgeltliche Abgabe zu Werbezwecken.[^15]
+- c) Jugendlichen unter 18 Jahren;[^13]
+- d) zum Genuss an Ort und Stelle. Vorbehalten bleibt eine Ausnahmebewilligung für die unentgeltliche Abgabe zu Werbezwecken.[^14]
 
 # (3<sup>bis</sup>.) IIIbis. Kleinhandel mit alkoholischen Getränken\*
 
@@ -281,7 +281,7 @@ als Gesetz:[^3]
 
 ###### Art. 27 Strafbestimmungen bei Übertretungen a) allgemein
 
-<sup>1</sup> Mit Busse wird bestraft, wer ohne Patent eine gastgewerbliche Tätigkeit oder den Kleinhandel mit gebrannten Wassern[^16] ausübt.
+<sup>1</sup> Mit Busse wird bestraft, wer ohne Patent eine gastgewerbliche Tätigkeit oder den Kleinhandel mit gebrannten Wassern[^15] ausübt.
 
 ###### Art. 28 b) Patentinhaber
 
@@ -302,11 +302,11 @@ als Gesetz:[^3]
 - b) Betrunkenen;
 - c) durch allgemein zugängliche Warenverkaufsautomaten.
 
-###### Art. 30 [^17]
+###### Art. 30 [^16]
 
 ###### Art. 31 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gastwirtschaftsgesetz vom 1. Dezember 1983[^18] wird aufgehoben.
+<sup>1</sup> Das Gastwirtschaftsgesetz vom 1. Dezember 1983[^17] wird aufgehoben.
 
 ###### Art. 32 Übergangsbestimmungen a) Patent
 
@@ -340,7 +340,7 @@ als Gesetz:[^3]
 
 ###### Art. 37 Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^19]
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^18]
 
 nGS 37–63
 
@@ -352,6 +352,7 @@ nGS 37–63
 | Art. 2 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
 | Art. 16 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
 | Art. 20 | geändert | 43-70 | 22.01.2008 | *keine Angabe* |
+| Art. 21, Abs. 2, c) | aufgehoben | 2020-066 | 21.04.2020 | 01.11.2020 |
 | Art. 22, Abs. 2, 2. | aufgehoben | 34-24 | 14.01.1999 | *keine Angabe* |
 | Art. 26, Abs. 1, b) | aufgehoben | 34-24 | 14.01.1999 | *keine Angabe* |
 | Gliederungstitel 3<sup>bis</sup>. | eingefügt | 34-24 | 14.01.1999 | *keine Angabe* |
@@ -371,6 +372,7 @@ nGS 37–63
 | 22.01.2008 | *keine Angabe* | Art. 20 | geändert | 43-70 |
 | 22.01.2008 | *keine Angabe* | Art. 26<sup>bis</sup> | geändert | 43-70 |
 | 22.01.2008 | *keine Angabe* | Art. 29<sup>bis</sup> | geändert | 43-70 |
+| 21.04.2020 | 01.11.2020 | Art. 21, Abs. 2, c) | aufgehoben | 2020-066 |
 
 [^1]: ABl 1994, 2447.
 [^2]: Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874, SR 101.
@@ -380,14 +382,13 @@ nGS 37–63
 [^6]: Siehe Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 [^7]: VV zur Bundesgesetzgebung über die Betäubungsmittel, sGS 314.5.
 [^8]: Siehe Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^9]: Siehe auch BG über die Spielbanken vom 5. Oktober 1929, SR 935.52.
-[^10]: Siehe Art. 136 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
-[^11]: Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
-[^12]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
-[^13]: Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-[^14]: Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
-[^15]: Siehe Art. 41 Abs. 2 lit. c des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
-[^16]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
-[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^18]: nGS 19–106 (sGS 553.1).
-[^19]: 1. April 1996.
+[^9]: Siehe Art. 136 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
+[^10]: Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^11]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^12]: Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^13]: Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^14]: Siehe Art. 41 Abs. 2 lit. c des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^15]: Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni 1932, SR 680.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: nGS 19–106 (sGS 553.1).
+[^18]: 1. April 1996.
