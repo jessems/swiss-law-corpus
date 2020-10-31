@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2018-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/2442/show_as_json"
+version: "2020-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/2718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les droits politiques
 
 (LcDP)
 
-du 13.05.2004 (état 01.07.2018)
+du 13.05.2004 (état 01.11.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -965,7 +965,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>3</sup> Au second tour, seule la majorité simple est exigée. En cas d'égalité, on procède à un tirage au sort (art. 84).
 
-<sup>4</sup> Le scrutin de ballottage a lieu le deuxième dimanche qui suit le premier tour.
+<sup>4</sup> Le scrutin de ballottage a lieu le troisième dimanche qui suit le premier tour. \*
 
 ###### Art. 128 Dépôt des listes
 
@@ -1994,6 +1994,7 @@ RCV BO/Abl. 29/2004, 52/2004
 | 14.12.2017 | 01.07.2018 | Art. 206 | titre modifié | BO/Abl. 3/2018, 24/2018 |
 | 14.12.2017 | 01.07.2018 | Art. 210 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
 | 14.12.2017 | 01.07.2018 | Art. 221 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
+| 17.06.2020 | 01.11.2020 | Art. 127 al. 4 | modifié | RO/AGS 2020-080, 2020-081 |
 
 # Tableau des modifications par disposition
 
@@ -2062,6 +2063,7 @@ RCV BO/Abl. 29/2004, 52/2004
 | Art. 127 al. 2, a) | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 127 al. 2, b) | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 127 al. 2, b) | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 127 al. 4 | 17.06.2020 | 01.11.2020 | modifié | RO/AGS 2020-080, 2020-081 |
 | Art. 128 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 130 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 133 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
