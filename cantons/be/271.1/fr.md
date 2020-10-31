@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/120369/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Loi
 portant introduction du code de procédure civile, du code de procédure
 pénale et de la loi sur la procédure pénale applicable aux mineurs
 (LiCPM)
-du 11.06.2009 (état au 01.12.2018)
+du 11.06.2009 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 3 ss du code de procédure civile du 19 décembre
@@ -407,7 +407,7 @@ Art. 18
 Récusation (art. 50 CPC)
 1
 Un ou une juge du tribunal régional statue sur la demande de récusation d’un
-ou d’une autre juge de ce même tribunal. En présence d’un motif de récusation, il ou elle désigne un ou une autre juge. Cette procédure s’applique par
+ou d’une autre juge de ce même tribunal. En présence d’un motif de récusa tion, il ou elle désigne un ou une autre juge. Cette procédure s’applique par
 analogie aux autorités régionales de conciliation.
 2
 
@@ -886,7 +886,7 @@ Le service compétent de la Direction de la magistrature est le service central
 cantonal chargé d'avertir l’autorité fédérale responsable lorsque les conditions
 légales sont remplies pour l'effacement de données signalétiques biométriques
 selon les articles 17 à 21 de l’ordonnance fédérale du 6 décembre 2013 sur le
-traitement des données signalétiques biométriques 2).
+traitement des données signalétiques biométriques2).
 2
 
 L'autorité qui a traité l'affaire en dernier lieu avertit sans délai le service central cantonal lorsque les conditions légales sont remplies pour l'effacement de
@@ -1175,7 +1175,8 @@ Art. 61a *
 
 Procédures en cas de décisions judiciaires ultérieures indépendantes (art. 363 ss CPP)
 1
-Dans les procédures en cas de décisions judiciaires ultérieures indépendantes, le service compétent de la Direction de la police et des affaires militaires a qualité de partie avec l'ensemble des droits correspondants.
+Dans les procédures en cas de décisions judiciaires ultérieures indépendantes, le service compétent de la Direction de la sécurité a qualité de partie
+avec l'ensemble des droits correspondants. *
 
 3.8 Voies de droit
 Art. 62
@@ -1280,18 +1281,15 @@ Art. 69
 Peines privatives de liberté et mesures de droit pénal (art. 439
 CPP)1) *
 1
-Le service compétent de la Direction de la police et des affaires militaires est
-responsable de l'exécution des peines privatives de liberté et des mesures de
-droit pénal. *
+Le service compétent de la Direction de la sécurité est responsable de l'exécution des peines privatives de liberté et des mesures de droit pénal. *
 2
 
 L'exécution est régie par la LEJ. *
 
 3
 
-Le service compétent de la Direction de la police et des affaires militaires rend
-les décisions ultérieures nécessaires dans ce domaine, à moins que le droit fédéral ou le droit cantonal ne prévoie expressément la compétence d'un tribunal. Il est en particulier compétent dans les cas suivants prévus par le Code
-pénal suisse:
+Le service compétent de la Direction de la sécurité rend les décisions ultérieures nécessaires dans ce domaine, à moins que le droit fédéral ou le droit
+cantonal ne prévoie expressément la compétence d'un tribunal. Il est en particulier compétent dans les cas suivants prévus par le Code pénal suisse: *
 a*
 b
 c
@@ -1308,6 +1306,8 @@ n
 o
 p
 q*
+r*
+s*
 1)
 
 …
@@ -1331,6 +1331,8 @@ Article 63, alinéa 4: requête de prolongation du traitement ambulatoire
 Article 63a, alinéas 1 et 2: décision ordonnant la poursuite ou l'arrêt du
 traitement ambulatoire
 …
+Article 64a, alinéa 2: requête de prolongation du délai d'épreuve
+Article 64a, alinéa 3: requête de réintégration
 
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
@@ -1339,13 +1341,9 @@ sur les publications officielles.
 
 26
 
-r*
-s*
 t*
 u*
 
-Article 64a, alinéa 2: requête de prolongation du délai d'épreuve
-Article 64a, alinéa 3: requête de réintégration
 Article 64a, alinéa 4: décision au sens de l'article 95, alinéa 4
 Article 64b, alinéa 1, lettre a: décision concernant la libération conditionnelle
 v
@@ -1356,8 +1354,7 @@ v2 * Article 67b, alinéa 3: utilisation d’appareils techniques
 v3 * Article 67b, alinéa 5: requête de prolongation de l’interdiction de contact et
 de l’interdiction géographique
 v4 * Article 67c, alinéa 7: levée de l’assistance de probation ou décision ordonnant une nouvelle assistance de probation, pour autant que l’assistance
-ait été ordonnée par le service compétent de la Direction de la police et
-des affaires militaires
+ait été ordonnée par le service compétent de la Direction de la sécurité
 v5 * Article 67d, alinéa 1: requête d’extension de l’interdiction ou de prononcé
 d’une interdiction supplémentaire
 v6 * Article 67d, alinéa 2: requête de prononcé ultérieur d’une interdiction
@@ -1379,16 +1376,16 @@ Recouvrement de prestations financières (Art. 442 CPP)
 1
 Le recouvrement de prestations financières, en particulier de frais de procé dure, de peines pécuniaires et d'amendes, incombe à l'autorité judiciaire ou au
 ministère public compétents. *
-
-27
-
-271.1
-
 2
 
 Le service compétent de la Direction des finances statue par voie de décision
 sur l'obligation de rembourser au canton les frais imputables à la défense d'office et à l'assistance judiciaire qui incombe à une partie dont la situation économique s'est améliorée. La procédure et les voies de droit sont régies par la loi
 sur la procédure et la juridiction administratives. *
+
+27
+
+271.1
+
 Art. 71
 
 Interdiction d’exercer une activité, interdiction de contact et interdiction géographique *
@@ -1424,43 +1421,40 @@ Autorité compétente
 1
 Le droit de grâce appartient
 a
-1)
 
 au Conseil-exécutif pour les amendes d’un montant ne dépassant pas
 1'000 francs et pour les peines pécuniaires de dix jours-amende au plus;
+b
+dans tous les cas au Grand Conseil.
+2
+Les autorités compétentes peuvent exercer le droit de grâce d’office ou sur
+recours.
+Art. 75
+Recours en grâce
+1
+Le droit de recourir en grâce est régi par l’article 382 CPS.
+1)
+
 RS 311.1
 
 271.1
 
 28
 
-b
-
-dans tous les cas au Grand Conseil.
-Les autorités compétentes peuvent exercer le droit de grâce d’office ou sur
-recours.
-2
-
-Art. 75
-Recours en grâce
-1
-Le droit de recourir en grâce est régi par l’article 382 CPS.
 2
 
 Le recours en grâce doit être formé par écrit devant le service compétent de
-la Direction de la police et des affaires militaires. Celui-ci rend les ordonnances
-nécessaires et se procure le dossier auprès du tribunal ayant prononcé la
-condamnation ou du Ministère public. Le recourant ou la recourante peut être
-appelée à collaborer à la constatation des faits. *
+la Direction de la sécurité. Celui-ci rend les ordonnances nécessaires et se procure le dossier auprès du tribunal ayant prononcé la condamnation ou du Ministère public. Le recourant ou la recourante peut être appelée à collaborer à la
+constatation des faits. *
 Art. 76
 Effet suspensif
 1
 Le recours en grâce n’a pas d’effet suspensif.
 2
 
-En règle générale, le service compétent de la Direction de la police et des affaires militaires ajourne, à la demande de la personne condamnée, l’exécution
-de la peine lorsqu’il s’agit d’une peine privative de liberté de six mois au maxi mum et qu’il est question d’un premier recours en grâce. L’ajournement ne peut
-avoir lieu si l’exécution de la peine privative de liberté a déjà commencé. *
+En règle générale, le service compétent de la Direction de la sécurité ajourne,
+à la demande de la personne condamnée, l’exécution de la peine lorsqu’il
+s’agit d’une peine privative de liberté de six mois au maximum et qu’il est question d’un premier recours en grâce. L’ajournement ne peut avoir lieu si l’exécution de la peine privative de liberté a déjà commencé. *
 Art. 77
 Etendue et effets de la grâce
 1
@@ -1487,16 +1481,15 @@ Art. 79
 Exécution
 1
 La décision est communiquée aux autorités d’exécution en vue de sa notification au recourant ou à la recourante et en vue des suites à lui donner.
-
-29
-
-271.1
-
 Art. 80
 Refus de la grâce
 1
 La personne condamnée ne peut décliner la grâce prononcée à son égard
 sauf en cas de commutation de peine.
+
+29
+
+271.1
 
 4. Procédure pénale applicable aux mineurs
 4.1 Autorités pénales des mineurs
@@ -1636,7 +1629,7 @@ le mineur ou la mineure qui se soustrait à l'exécution de la sanction en prena
 la fuite ou qui persiste à s'y opposer. *
 2
 
-Le mineur ou la mineure, ou son représentant légal ou sa représentante lé gale, peuvent recourir par écrit devant le ou la juge en chef du Tribunal des mineurs contre une mise aux arrêts, immédiatement après la notification de la décision, mais au plus tard dans les dix jours à compter de la notification de la
+Le mineur ou la mineure, ou son représentant légal ou sa représentante légale, peuvent recourir par écrit devant le ou la juge en chef du Tribunal des mineurs contre une mise aux arrêts, immédiatement après la notification de la décision, mais au plus tard dans les dix jours à compter de la notification de la
 motivation écrite de celle-ci. *
 3
 
@@ -1660,7 +1653,7 @@ Le transfert est ordonné par voie de décision. Le concours de la police peut
 
 3
 
-Le mineur ou la mineure, ou son représentant légal ou sa représentante lé gale, peuvent recourir devant la Cour suprême contre la décision dans les dix
+Le mineur ou la mineure, ou son représentant légal ou sa représentante légale, peuvent recourir devant la Cour suprême contre la décision dans les dix
 jours à compter de sa notification. Le recours n'a pas d'effet suspensif, à moins
 que l'autorité qui a rendu la décision ou celle chargée de l'instruction ne l'accorde pour de justes motifs, d'office ou à la demande du recourant ou de la recourante. Au surplus, la procédure est régie par la loi sur la procédure et la juridiction administratives.
 
@@ -1817,7 +1810,7 @@ RSB 432.210
 
 271.1
 
-Loi du 27 mars 2007 sur les écoles moyennes (LEM) 1)
+Loi du 27 mars 2007 sur les écoles moyennes (LEM)1)
 Loi du 14 juin 2005 sur la formation professionnelle, la formation continue
 et l’orientation professionnelle (LFOP)2)
 8. Loi du 2 décembre 1984 sur la santé publique (LSP)3)
@@ -2201,6 +2194,12 @@ Décision
 23.01.2018
 23.01.2018
 23.01.2018
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 271.1
 Entrée en vigueur
@@ -2239,6 +2238,12 @@ Entrée en vigueur
 01.12.2018
 01.12.2018
 01.12.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -2281,6 +2286,12 @@ Art. 69 al. 2
 Art. 69 al. 3, a
 Art. 69 al. 4
 Art. 90
+Art. 61a al. 1
+Art. 69 al. 1
+Art. 69 al. 3
+Art. 69 al. 3, v4
+Art. 75 al. 2
+Art. 76 al. 2
 
 modifié
 modifié
@@ -2317,6 +2328,12 @@ modifié
 abrogé
 modifié
 titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 17-038
 17-038
@@ -2353,6 +2370,12 @@ titre modifié
 18-074
 18-074
 18-074
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
 
 271.1
 
@@ -2391,19 +2414,19 @@ Art. 46b
 Art. 48 al. 1
 Art. 55 al. 3
 Art. 61a
+Art. 61a al. 1
 Art. 63 al. 1
 Art. 64
 Art. 67 al. 1
 Art. 69
 Art. 69 al. 1
+Art. 69 al. 1
 Art. 69 al. 2
+Art. 69 al. 3
 Art. 69 al. 3, a
 Art. 69 al. 3, f
 Art. 69 al. 3, g
 Art. 69 al. 3, h
-Art. 69 al. 3, l
-Art. 69 al. 3, q
-Art. 69 al. 3, r
 
 11.06.2009
 20.11.2012
@@ -2433,17 +2456,17 @@ Art. 69 al. 3, r
 20.11.2012
 29.11.2016
 23.01.2018
+02.09.2020
 29.11.2016
 29.11.2016
 29.11.2016
 23.01.2018
 23.01.2018
+02.09.2020
 23.01.2018
+02.09.2020
 23.01.2018
 29.11.2016
-29.11.2016
-29.11.2016
-01.02.2012
 29.11.2016
 29.11.2016
 
@@ -2476,17 +2499,17 @@ Entrée en vigueur
 01.06.2013
 01.10.2017
 01.12.2018
+01.11.2020
 01.10.2017
 01.10.2017
 01.10.2017
 01.12.2018
 01.12.2018
+01.11.2020
 01.12.2018
+01.11.2020
 01.12.2018
 01.10.2017
-01.10.2017
-01.10.2017
-01.01.2013
 01.10.2017
 01.10.2017
 
@@ -2523,17 +2546,17 @@ modifié
 abrogé
 introduit
 modifié
+modifié
 titre modifié
 modifié
 titre modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
 modifié
 modifié
-modifié
-modifié
-abrogé
 modifié
 
 09-147
@@ -2564,17 +2587,17 @@ modifié
 13-23
 17-038
 18-074
+20-088
 17-038
 17-038
 17-038
 18-074
 18-074
+20-088
 18-074
+20-088
 18-074
 17-038
-17-038
-17-038
-12-47
 17-038
 17-038
 
@@ -2586,12 +2609,16 @@ Elément
 
 Décision
 
+Art. 69 al. 3, l
+Art. 69 al. 3, q
+Art. 69 al. 3, r
 Art. 69 al. 3, s
 Art. 69 al. 3, t
 Art. 69 al. 3, u
 Art. 69 al. 3, v1
 Art. 69 al. 3, v2
 Art. 69 al. 3, v3
+Art. 69 al. 3, v4
 Art. 69 al. 3, v4
 Art. 69 al. 3, v5
 Art. 69 al. 3, v6
@@ -2610,6 +2637,8 @@ Art. 71 al. 1, d
 Art. 71 al. 2
 Art. 71 al. 3
 Art. 75 al. 2
+Art. 75 al. 2
+Art. 76 al. 2
 Art. 76 al. 2
 Art. 82 al. 2
 Art. 87 al. 2, a
@@ -2622,6 +2651,7 @@ Art. 90
 Art. 90
 Art. 94 al. 4
 
+01.02.2012
 29.11.2016
 29.11.2016
 29.11.2016
@@ -2629,6 +2659,9 @@ Art. 94 al. 4
 29.11.2016
 29.11.2016
 29.11.2016
+29.11.2016
+29.11.2016
+02.09.2020
 29.11.2016
 29.11.2016
 29.11.2016
@@ -2646,7 +2679,9 @@ Art. 94 al. 4
 29.11.2016
 29.11.2016
 29.11.2016
+02.09.2020
 29.11.2016
+02.09.2020
 20.11.2012
 29.11.2016
 20.11.2012
@@ -2659,6 +2694,7 @@ Art. 94 al. 4
 20.11.2012
 
 Entrée en vigueur
+01.01.2013
 01.10.2017
 01.10.2017
 01.10.2017
@@ -2666,6 +2702,9 @@ Entrée en vigueur
 01.10.2017
 01.10.2017
 01.10.2017
+01.10.2017
+01.10.2017
+01.11.2020
 01.10.2017
 01.10.2017
 01.10.2017
@@ -2683,7 +2722,9 @@ Entrée en vigueur
 01.10.2017
 01.10.2017
 01.10.2017
+01.11.2020
 01.10.2017
+01.11.2020
 01.06.2013
 01.10.2017
 01.06.2013
@@ -2700,12 +2741,16 @@ Modification
 Référence ROB
 
 modifié
+abrogé
+modifié
+modifié
 modifié
 modifié
 introduit
 introduit
 introduit
 introduit
+modifié
 introduit
 introduit
 modifié
@@ -2727,14 +2772,17 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
+modifié
+introduit
+introduit
 modifié
 titre modifié
+modifié
 titre modifié
 modifié
 
+12-47
 17-038
 17-038
 17-038
@@ -2742,6 +2790,9 @@ modifié
 17-038
 17-038
 17-038
+17-038
+17-038
+20-088
 17-038
 17-038
 17-038
@@ -2759,7 +2810,9 @@ modifié
 17-038
 17-038
 17-038
+20-088
 17-038
+20-088
 13-23
 17-038
 13-23
