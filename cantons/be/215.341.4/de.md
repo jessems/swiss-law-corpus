@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.4"
 title: "Einführungsverordnung zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/133546/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23808"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Einführungsverordnung zur eidgenössischen Verordnung über den
 Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (EV
 ÖREBKV)
-vom 18.09.2013 (Stand 01.01.2019)
+vom 18.09.2013 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 3, 8, 14, 17 und 28 der Verordnung des Bundesrates vom 2.
@@ -40,9 +40,9 @@ Anhang 2 KGeoIV als Gegenstand des Katasters bezeichnet.
 Art. 2
 Verantwortliche Stelle nach Artikel 17 Absatz 2 ÖREBKV
 1
-Das Amt für Geoinformation der Bau-, Verkehrs- und Energiedirektion ist die
-für die Führung des Katasters verantwortliche Stelle nach Artikel 17 Absatz 2
-ÖREBKV.
+Das Amt für Geoinformation der Direktion für Inneres und Justiz ist die für die
+Führung des Katasters verantwortliche Stelle nach Artikel 17 Absatz 2
+ÖREBKV. *
 2
 
 Es stellt die Kataster-Infrastruktur bereit, nimmt die Daten der zuständigen
@@ -73,18 +73,14 @@ Abgabe beglaubigter Auszüge aus dem Kataster.
 2
 
 Für Auswertungen von Geobasisdaten des Katasters werden keine nachträglichen Beglaubigungen ausgestellt.
-Art. 4 *
-
-…
-
-Art. 5 *
+Art. 4–5 *
 
 …
 
 Art. 6
 Nachführung des Katasters
 1
-Die zuständige Stelle nach Anhang 1 und 2 KGeoIV stellt dem Amt für Geoinformation die nachgeführten Daten spätestens innert 30 Tagen nach Eintritt der
+Die zuständige Stelle nach Anhang 1 und 2 KGeoIV stellt dem Amt für Geoin formation die nachgeführten Daten spätestens innert 30 Tagen nach Eintritt der
 Rechtskraft zur Verfügung. Liegen besondere Umstände vor, kann das Amt für
 Geoinformation auf Gesuch hin eine angemessene Fristverlängerung gewähren. *
 2
@@ -108,7 +104,10 @@ Art. 8
 Einführung des Katasters
 1
 Das Amt für Geoinformation bezeichnet einzelne Gemeinden, welche den Kataster im Rahmen eines Pilotprojekts bereits auf den Zeitpunkt des Inkrafttretens dieser Verordnung hin einführen. Das Pilotprojekt ist bis zum 31. Dezember 2015 befristet.
+2
 
+Die übrigen Gemeinden führen den Kataster ab dem 1. Januar 2016 ein. Das
+Amt für Geoinformation vereinbart mit jeder Gemeinde den Zeitpunkt der Einführung. Die Festlegung des Zeitpunkts bedarf der Zustimmung der zuständigen Fachstellen nach Anhang 1 und 2 KGeoIV. *
 2)
 
 BSG 154.21
@@ -117,10 +116,6 @@ BSG 154.21
 
 215.341.4
 
-2
-
-Die übrigen Gemeinden führen den Kataster ab dem 1. Januar 2016 ein. Das
-Amt für Geoinformation vereinbart mit jeder Gemeinde den Zeitpunkt der Einführung. Die Festlegung des Zeitpunkts bedarf der Zustimmung der zuständigen Fachstellen nach Anhang 1 und 2 KGeoIV. *
 3
 
 Die Daten für den Kataster basieren auf dem Lagebezugssystem CH1903+
@@ -128,7 +123,7 @@ mit dem Lagebezugsrahmen LV95. *
 4
 
 Der Kataster der belasteten Standorte sowie die Grundwasserschutzzonen
-und -areale (Anhang 1, Identifikatoren 116 bis 119 sowie 131 und 132 der Ver ordnung des Bundesrates vom 21. Mai 2008 über Geoinformation [GeoIV] 1))
+und -areale (Anhang 1, Identifikatoren 116 bis 119 sowie 131 und 132 der Verordnung des Bundesrates vom 21. Mai 2008 über Geoinformation [GeoIV] 1))
 werden kantonsweit auf den 1. Januar 2016 in den ÖREB-Kataster aufgenommen. *
 Art. 9
 Änderung von Erlassen
@@ -181,6 +176,7 @@ Beschluss
 21.11.2018
 21.11.2018
 21.11.2018
+02.09.2020
 
 Inkrafttreten
 01.01.2014
@@ -194,6 +190,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2020
 
 Element
 Erlass
@@ -207,6 +204,7 @@ Art. 4
 Art. 5
 Art. 6 Abs. 1
 Art. 8 Abs. 2
+Art. 2 Abs. 1
 
 Änderung
 Erstfassung
@@ -218,6 +216,7 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -233,6 +232,7 @@ BAG-Fundstelle
 18-098
 18-098
 18-098
+20-088
 
 5
 
@@ -245,6 +245,7 @@ Ingress
 Art. 1 Abs. 1
 Art. 1 Abs. 1, a
 Art. 1 Abs. 1, b
+Art. 2 Abs. 1
 Art. 4
 Art. 5
 Art. 6 Abs. 1
@@ -258,6 +259,7 @@ Beschluss
 21.11.2018
 21.11.2018
 21.11.2018
+02.09.2020
 21.11.2018
 21.11.2018
 21.11.2018
@@ -271,6 +273,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -284,6 +287,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -297,6 +301,7 @@ BAG-Fundstelle
 18-098
 18-098
 18-098
+20-088
 18-098
 18-098
 18-098
