@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "341"
 title: "Gesetz über die Motorfahrzeugsteuer"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/341/versions/2627/show_as_json"
+version: "2020-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/341/versions/2737/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2730"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Motorfahrzeugsteuer
 
-Vom 17.10.2013 (Stand 01.01.2014)
+Vom 17.10.2013 (Stand 01.11.2020)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -189,62 +189,61 @@ beschliesst:[^2]
 - c. die Festsetzung der Gebühren für Motorfahrräder und Motorhandwagen;
 - d. die Festsetzung der Gebühren für den Vollzug der bundesrechtlichen Bestimmungen über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.
 
-###### § 19 Zeitlich befristete Anhebung der Motorfahrzeugsteuer zur Finanzierung der H2 zwischen Pratteln und Liestal
-
-<sup>1</sup> Die Sätze der Motorfahrzeugsteuer gemäss den §§ 7, 8 und 13 dieses Gesetzes können zur Äufnung des Fonds zur Finanzierung des Baus der H2 Pratteln-Liestal gemäss § 1 des Gesetzes vom 18. Mai 2006[^4] über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal bis Ende 2016 um 25 % angehoben werden.
-
-<sup>2</sup> Von der Anhebung der Motorfahrzeugsteuersätze gemäss Abs. 1 ausgenommen sind alle Motorfahrzeuge, die der leistungsabhängigen Schwerverkehrsabgabe des Bundes unterliegen.
+###### § 19 \* …
 
 ###### § 20 Übergangsbestimmungen
 
 <sup>1</sup> Für Lastwagen und Sattelschlepper, welche vor Inkrafttreten des vorliegenden Gesetzes im Kanton Basel-Landschaft eingelöst worden sind und die Anforderungen an die Schadstoffemissionen nach dem neuesten obligatorisch anzuwendenden EURO-Emissionsgrenzwert oder nach einem strengeren EURO-Emissionsgrenzwert erfüllen, wird die Steuerermässigung für 3 Jahre ab Inkrafttreten dieses Gesetzes gewährt.
 
-<sup>2</sup> Fahrzeugen, die gemäss dem Dekret vom 27. November 2008[^5] zum Gesetz über die Verkehrsabgaben teilsteuerbefreit waren, wird diese Verkehrssteuerbefreiung weiter, jedoch höchstens während 4 Jahren gewährt.
+<sup>2</sup> Fahrzeugen, die gemäss dem Dekret vom 27. November 2008[^4] zum Gesetz über die Verkehrsabgaben teilsteuerbefreit waren, wird diese Verkehrssteuerbefreiung weiter, jedoch höchstens während 4 Jahren gewährt.
 
 <sup>3</sup> Die Frist gemäss Abs. 2 beginnt mit der 1. Inverkehrsetzung des teilsteuerbefreiten Fahrzeuges zu laufen.
 
 ###### § 21 Änderung bestehenden Rechts
 
-<sup>1</sup> Das Gesetz vom 18. Mai 2006[^6] über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal wird wie folgt geändert: ...[^7]
+<sup>1</sup> Das Gesetz vom 18. Mai 2006[^5] über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal wird wie folgt geändert: ...[^6]
 
 ###### § 22 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. das Gesetz vom 25. Juni 1981[^8] über die Verkehrsabgaben;
-- b. das Dekret vom 27. November 2008[^9] zum Gesetz über die Verkehrsabgaben;
-- c. die Verordnung vom 7. Dezember 1993[^10] zum Gesetz über die Verkehrsabgaben.
+- a. das Gesetz vom 25. Juni 1981[^7] über die Verkehrsabgaben;
+- b. das Dekret vom 27. November 2008[^8] zum Gesetz über die Verkehrsabgaben;
+- c. die Verordnung vom 7. Dezember 1993[^9] zum Gesetz über die Verkehrsabgaben.
 
 ###### § 23 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.[^11]
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.[^10]
 
 GS 2014.003
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/7008)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/7015)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 17.10.2013 | 01.01.2014 | Erlass | Erstfassung | GS 2014.003 |
+| 11.06.2020 | 01.11.2020 | § 19 | aufgehoben | GS 2020.077 |
+| 11.06.2020 | 01.11.2020 | Anhang 1 | Name und Inhalt geändert | GS 2020.077 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 17.10.2013 | 01.01.2014 | Erstfassung | GS 2014.003 |
+| § 19 | 11.06.2020 | 01.11.2020 | aufgehoben | GS 2020.077 |
+| Anhang 1 | 11.06.2020 | 01.11.2020 | Name und Inhalt geändert | GS 2020.077 |
 
 [^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 19. Dezember 2013.
 [^3]: SR 741.01
-[^4]: SGS 439
-[^5]: GS 36.839
-[^6]: SGS 439
-[^7]: GS 2014.003
-[^8]: GS 27.762
-[^9]: GS 36.839
-[^10]: GS 31.495
-[^11]: Vom Regierungsrat am 14. Januar 2014 rückwirkend auf den 1. Januar 2014 in Kraft gesetzt.
+[^4]: GS 36.839
+[^5]: SGS 439
+[^6]: GS 2014.003
+[^7]: GS 27.762
+[^8]: GS 36.839
+[^9]: GS 31.495
+[^10]: Vom Regierungsrat am 14. Januar 2014 rückwirkend auf den 1. Januar 2014 in Kraft gesetzt.
