@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.162"
 title: "Versuchsverordnung zum elektronischen Umzug"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/134557/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24134"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 122.162
 
 Versuchsverordnung zum elektronischen Umzug (eUmzug VV)
-vom 21.11.2018 (Stand 01.01.2020)
+vom 21.11.2018 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 44 des Gesetzes vom 20. Juni 1995 über die Organisation
@@ -218,7 +218,8 @@ dem Regierungsrat die Änderung oder Aufhebung der vorliegenden Versuchsverordnu
 Art. 10
 Evaluations- und Controllingbericht sowie Massnahmen
 1
-Die Regelung gemäss Artikel 1 Absatz 2 ist Gegenstand eines Evaluationsund Controllingberichts, den die Justiz-, Gemeinde- und Kirchendirektion spätestens drei Jahre vor dem letztmöglichen Aufhebungszeitpunkt der Versuchsverordnung dem Regierungsrat vorlegt.
+Die Regelung gemäss Artikel 1 Absatz 2 ist Gegenstand eines Evaluationsund Controllingberichts, den die Direktion für Inneres und Justiz spätestens
+drei Jahre vor dem letztmöglichen Aufhebungszeitpunkt der Versuchsverordnung dem Regierungsrat vorlegt. *
 2
 
 Sobald dieser Bericht vorliegt, entscheidet der Regierungsrat, ob und in welchem Umfang die Arbeiten zur Änderung des GNA und der VNA eingeleitet
@@ -405,21 +406,25 @@ Beschluss
 20.11.2019
 20.11.2019
 20.11.2019
+02.09.2020
 
 Inkrafttreten
 01.02.2019
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
 
 Element
 Erlass
 Art. 1 Abs. 2, a
 Art. 8 Abs. 3, b
 Art. 9 Abs. 1
+Art. 10 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -429,6 +434,7 @@ BAG-Fundstelle
 19-080
 19-080
 19-080
+20-091
 
 7
 
@@ -440,21 +446,25 @@ Erlass
 Art. 1 Abs. 2, a
 Art. 8 Abs. 3, b
 Art. 9 Abs. 1
+Art. 10 Abs. 1
 
 Beschluss
 21.11.2018
 20.11.2019
 20.11.2019
 20.11.2019
+02.09.2020
 
 Inkrafttreten
 01.02.2019
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -464,3 +474,4 @@ BAG-Fundstelle
 19-080
 19-080
 19-080
+20-091

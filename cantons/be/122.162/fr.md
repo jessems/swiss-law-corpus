@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.162"
 title: "Versuchsverordnung zum elektronischen Umzug"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/134557/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191737/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24134"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 exploratoire sur l'annonce électronique des déménagements
 (OE eDéménagement)
-du 21.11.2018 (état au 01.01.2020)
+du 21.11.2018 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 44 de la loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et
@@ -232,8 +232,7 @@ Art. 10
 Rapport d'évaluation et de controlling et mesures
 1
 La réglementation prévue à l'article 1, alinéa 2 est analysée dans un rapport
-d'évaluation et de controlling que la Direction de la justice, des affaires communales et des affaires ecclésiastiques présente au Conseil-exécutif trois ans au
-plus tard avant la dernière date d'abrogation possible de l'ordonnance exploratoire.
+d'évaluation et de controlling que la Direction de l’intérieur et de la justice présente au Conseil-exécutif trois ans au plus tard avant la dernière date d'abrogation possible de l'ordonnance exploratoire. *
 2
 
 Dès que le rapport est disponible, le Conseil-exécutif décide de l'opportunité
@@ -415,12 +414,14 @@ Décision
 20.11.2019
 20.11.2019
 20.11.2019
+02.09.2020
 
 Entrée en vigueur
 01.02.2019
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
 
 Elément
 
@@ -432,8 +433,10 @@ Texte législatif
 Art. 1 al. 2, a
 Art. 8 al. 3, b
 Art. 9 al. 1
+Art. 10 al. 1
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -442,6 +445,7 @@ modifié
 19-080
 19-080
 19-080
+20-091
 
 7
 
@@ -456,17 +460,20 @@ Texte législatif
 Art. 1 al. 2, a
 Art. 8 al. 3, b
 Art. 9 al. 1
+Art. 10 al. 1
 
 21.11.2018
 20.11.2019
 20.11.2019
 20.11.2019
+02.09.2020
 
 Entrée en vigueur
 01.02.2019
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
 
 Modification
 
@@ -476,8 +483,10 @@ première version
 modifié
 modifié
 modifié
+modifié
 
 18-099
 19-080
 19-080
 19-080
+20-091
