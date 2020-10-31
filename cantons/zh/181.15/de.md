@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.15"
 title: "Verordnung über das Mitgliederregister"
 lang: "de"
-version: "2020-01-01"
-source: "https://zh.odat.ch/cc/181.15-107.html"
+version: "2020-11-01"
+source: "https://zh.odat.ch/cc/181.15-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24100"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -75,34 +75,15 @@ Die Kirchgemeinden führen die kirchlichen Register gemäss Art. 97 Abs. 1 der K
 
 # 2. Abschnitt: Inhalt des Mitgliederregisters
 
-###### § 8 Identifikatoren und Merkmale
+###### § 8[^4] Identifikatoren und Merkmale
 
-<sup>1</sup> Im Mitgliederregister werden betreffend die Mitglieder der Landeskirche Personendaten und besondere Personendaten zu folgenden Identifikatoren und Merkmalen erfasst:
+<sup>1</sup> Im Mitgliederregister werden betreffend die Mitglieder der Landeskirche Personendaten und besondere Personendaten zu den Identifikatoren und Merkmalen gemäss dem Anhang zu dieser Verordnung erfasst.
 
-- a. amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten Namen einer Person,
-- b. alle Vornamen in der richtigen Reihenfolge,
-- c. Wohnadresse und Zustelladresse einschliesslich Postleitzahl und Ort,
-- d. Geburtsdatum und Geburtsort,
-- e. Geschlecht,
-- f. Zivilstand sowie Ehe oder eingetragene Partnerschaft,
-- g. Staatsangehörigkeit sowie Heimatorte bei Schweizer Bürgerinnen und Bürgern,
-- h. bei Ausländerinnen und Ausländern die Art des Ausweises,
-- i. Niederlassung oder Aufenthalt in der Kirchgemeinde sowie Kirchgemeinde des Aufenthalts oder der Niederlassung,
-- j. Zugehörigkeit zu einer Kirchgemeinschaft,
-- k. Stimm- und Wahlrecht gemäss Art. 20 Abs. 1 und 2 der Kirchenordnung,
-- l. bei Zuzug: Datum und Herkunftskirchgemeinde beziehungsweise Herkunftsstaat,
-- m. bei Wegzug: Datum und Zielkirchgemeinde beziehungsweise Zielstaat,
-- n. bei Tod: Datum und Sterbeort,
-- o. Datum des Eintritts oder des Austritts oder einer Nichtzugehörigkeitserklärung,
-- p. Name und Adresse der sorgeberechtigten Person,
-- q. Besuch von verbindlichen religionspädagogischen Angeboten,
-- r. Taufe, Konfirmation, kirchliche Trauung und kirchliche Abdankung sowie Ort und Datum.
-
-<sup>2</sup> Der Kirchenrat kann weitere Identifikatoren und Merkmale festlegen, die zur Erfüllung der kirchlichen Aufgaben notwendig sind, und die Erfassung der betreffenden Daten im Mitgliederregister vorschreiben.
+<sup>2</sup> Der Kirchenrat kann weitere von den Kirchgemeinden oder der Landeskirche zu erhebende Identifikatoren und Merkmale festlegen, die zur Erfüllung der kirchlichen Aufgaben notwendig sind, und die Erfassung der betreffenden Daten im Mitgliederregister vorschreiben.
 
 ###### § 9 Datenbeschaffung
 
-<sup>1</sup> Der Kirchenrat ruft die Personendaten und besonderen Personendaten für das Mitgliederregister gemäss § 23 Abs. 2 des Gesetzes über das Meldewesen und die Einwohnerregister[^4] aus der KEP ab.
+<sup>1</sup> Der Kirchenrat ruft die Personendaten und besonderen Personendaten für das Mitgliederregister gemäss § 23 Abs. 2 des Gesetzes über das Meldewesen und die Einwohnerregister[^5] aus der KEP ab.
 
 <sup>2</sup> Die Kirchgemeinden erfassen die Personendaten und besonderen Personendaten zu jenen Identifikatoren und Merkmalen im Mitgliederregister, die der Kirchenrat nicht gemäss Abs. 1 aus der KEP abrufen kann.
 
@@ -142,7 +123,7 @@ Der Kirchenrat veranlasst, dass in geeigneter Weise festgehalten wird,
 
 ###### § 15 Datenbekanntgabe – a. Grundsatz
 
-Die Bekanntgabe von Informationen aus dem Mitgliederregister richtet sich unter Vorbehalt von §§ 16 und 17 nach Art. 23 der Kirchenordnung und nach dem Gesetz über die Information und den Datenschutz[^5].
+Die Bekanntgabe von Informationen aus dem Mitgliederregister richtet sich unter Vorbehalt von §§ 16 und 17 nach Art. 23 der Kirchenordnung und nach dem Gesetz über die Information und den Datenschutz[^6].
 
 ###### § 16 b. an Behörden, Organe und Organisationen im Abrufverfahren
 
@@ -188,11 +169,45 @@ Die Landeskirche trägt die Kosten der Kirchgemeinden für:
 
 ###### § 21 Verhältnis zum Kirchlichen Datenschutz-Reglement
 
-Soweit Bestimmungen dieser Verordnung dem Kirchlichen Datenschutz-Reglement[^6] widersprechen, gehen die Bestimmungen dieser Verordnung vor.
+Soweit Bestimmungen dieser Verordnung dem Kirchlichen Datenschutz-Reglement[^7] widersprechen, gehen die Bestimmungen dieser Verordnung vor.
+
+# Anhang[^8]
+
+# Identifikatoren und Merkmale gemäss § 8 Abs. 1 MRVO
+
+- 1. amtlicher Name und die anderen in den Zivilstandsregistern beurkundeten Namen einer Person
+- 2. alle Vornamen in der richtigen Reihenfolge
+- 3. Wohnadresse und Zustelladresse einschliesslich Postleitzahl und Ort
+- 4. Geburtsdatum und Geburtsort
+- 5. Geschlecht
+- 6. Zivilstand sowie Ehe oder eingetragene Partnerschaft
+- 7. Ergänzung Zivilstand: Trennung
+- 8. Personen-Beziehungen
+- 9. Information zu religionsunmündigen Kindern ohne Konfessionsmeldung, sofern ein Elternteil evangelisch-reformiert ist
+- 10. AHV-Versichertennummer
+- 11. persönliche Identifikationsnummer (Local ID)
+- 12. eidgenössischer Gebäudeidentifikator (EGID)
+- 13. eidgenössischer Wohnungsidentifikator (EWID)
+- 14. Haushaltsart
+- 15. Staatsangehörigkeit sowie Heimatorte bei Schweizer Bürgerinnen und Bürgern
+- 16. Ausländerkategorie
+- 17. Niederlassung oder Aufenthalt in der Kirchgemeinde sowie Kirchgemeinde des Aufenthalts oder der Niederlassung
+- 18. Zugehörigkeit zu einer Kirchgemeinschaft
+- 19. Stimm- und Wahlrecht gemäss Art. 20 Abs. 1 und 2 der Kirchenordnung[^3]
+- 20. bei Zuzug: Datum und Herkunftskirchgemeinde beziehungsweise Herkunftsstaat
+- 21. bei Wegzug: Datum und Zielkirchgemeinde beziehungsweise Zielstaat
+- 22. Umzugsdatum
+- 23. bei Tod: Datum und Sterbeort
+- 24. Datum des Eintritts oder des Austritts oder einer Nichtzugehörigkeitserklärung
+- 25. Name und Adresse der sorgeberechtigten Person
+- 26. Besuch von verbindlichen religionspädagogischen Angeboten
+- 27. Taufe, Konfirmation, kirchliche Trauung und kirchliche Abdankung sowie Ort und Datum
 
 [^1]: OS 74, 507; ABl 2019-07-05.
 [^2]: Inkrafttreten: 1. Januar 2020.
 [^3]: LS 181.10.
-[^4]: LS 142.1.
-[^5]: LS 170.4.
-[^6]: LS 180.7.
+[^4]: Fassung gemäss B vom 7. Juli 2020 (OS 75, 457; ABl 2020-07-10). In Kraft seit 1. November 2020.
+[^5]: LS 142.1.
+[^6]: LS 170.4.
+[^7]: LS 180.7.
+[^8]: Eingefügt durch B vom 7. Juli 2020 (OS 75, 457; ABl 2020-07-10). In Kraft seit 1. November 2020.
