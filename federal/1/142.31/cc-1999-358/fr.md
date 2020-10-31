@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Loi du 26 juin 1998 sur l'asile (LAsi)"
 short: "LAsi"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200401-fr-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20201101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20201101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur l’asile
 142.31
 
 (LAsi)
-du 26 juin 1998 (Etat le 1er avril 2020)
+du 26 juin 1998 (Etat le 1er novembre 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,2
@@ -4991,13 +4991,36 @@ Collaboration internationale358
 
 Art. 113
 
-...359
+Principes359
 
 La Confédération participe à l’harmonisation de la politique européenne à l’égard
 des réfugiés au niveau international et aux efforts entrepris à l’étranger pour résoudre les problèmes relatifs aux réfugiés. Elle soutient l’activité d’œuvres d’entraide
 internationales. Elle collabore notamment avec le Haut Commissariat des Nations
 Unies pour les réfugiés.
 Art. 114360
+
+Traités internationaux
+
+Pour mettre en œuvre un crédit-cadre pour la migration accordé sur la base de
+l’art. 91, al. 7, en relation avec l’art. 113, ou de l’art. 93, al. 1, let. c, et 2, le Conseil
+fédéral peut conclure des accords internationaux sur le versement de contributions à
+certains États membres de l’UE ou à des organisations internationales. Il consulte au
+préalable les commissions compétentes.
+
+358
+
+Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
+(RO 2013 4375 5357; FF 2010 4035, 2011 6735).
+359 Nouvelle teneur selon le ch. I de la LF du 20 déc. 2019, en vigueur depuis le
+1er nov. 2020 (RO 2020 3989; FF 2018 6595).
+360 Nouvelle teneur selon le ch. I de la LF du 20 déc. 2019, en vigueur depuis le
+1er nov. 2020 (RO 2020 3989; FF 2018 6595).
+
+72
+
+142.31
+
+Asile. L
 
 Chapitre 10 Dispositions pénales
 Section 1
@@ -5011,36 +5034,8 @@ s’agisse pas d’un crime ou d’un délit pour lequel le CP363 prévoit une p
 sévère, quiconque:
 a.
 
-358
-359
-360
-361
-
-362
-363
-
-72
-
 obtient abusivement un avantage pécuniaire pour lui-même ou pour autrui,
 sur la base de la présente loi, en faisant des déclarations inexactes ou incomplètes ou de toute autre manière;
-Nouvelle teneur selon le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
-(RO 2013 4375 5357; FF 2010 4035, 2011 6735).
-Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
-5357; FF 2010 4035, 2011 6735).
-Abrogé par le ch. I de la LF du 14 déc. 2012, avec effet au 1er fév. 2014 (RO 2013 4375
-5357; FF 2010 4035, 2011 6735).
-Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
-des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
-depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
-en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-RS 311.0. Nouvelle expression selon l’annexe ch. 2 de la LF du 20 mars 2015 (Mise en
-œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur
-depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-
-142.31
-
-Asile. L
 
 b.
 
@@ -5067,38 +5062,41 @@ se sera opposé à un contrôle ordonné par l’autorité compétente ou l’au
 c.366 aura, en tant que requérant d’asile, déployé des activités politiques publiques
 en Suisse uniquement dans l’intention de créer des motifs subjectifs après la
 fuite au sens de l’art. 54;
-d.367 aura prêté assistance à autrui pour la commission d’une infraction au sens de
-la let. c, notamment en la planifiant ou en l’organisant.
-Art. 116a368
-Art. 117369
+
+361
+
+362
+363
 
 364
 365
 366
-367
-368
 
-369
-
+Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
+des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
+depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+RS 311.0. Nouvelle expression selon l’annexe ch. 2 de la LF du 20 mars 2015 (Mise en
+œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur
+depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
 Abrogée par l’annexe ch. 1 de la LF du 16 déc. 2016 (Intégration), avec effet au
 1er janv. 2018 (RO 2017 6521; FF 2016 2665, 2013 2131).
 Introduite par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
 Introduite par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
 (RO 2013 4375 5357; FF 2010 4035, 2011 6735).
-Introduite par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
-(RO 2013 4375 5357; FF 2010 4035, 2011 6735).
-Introduit par le ch. I de la LF du 16 déc. 2005 (RO 2006 4745; FF 2002 6359). Abrogé
-par l’annexe ch. 1 de la LF du 16 déc. 2016 (Intégration), avec effet au 1er janv. 2018
-(RO 2017 6521; FF 2016 2665, 2013 2131).
-Abrogé par l’annexe ch. 1 de la LF du 16 déc. 2016 (Intégration), avec effet au
-1er janv. 2018 (RO 2017 6521; FF 2016 2665, 2013 2131).
 
 73
 
 142.31
 
 Migration
+
+d.367 aura prêté assistance à autrui pour la commission d’une infraction au sens de
+la let. c, notamment en la planifiant ou en l’organisant.
+Art. 116a368
+Art. 117369
 
 Section 2370 Dispositions pénales concernant le chap. 7, section 2
 Art. 117a
@@ -5126,6 +5124,40 @@ Art. 119
 Exécution
 
 Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édicte les dispositions d’exécution.
+
+367
+368
+
+369
+370
+
+371
+
+372
+
+74
+
+Introduite par le ch. I de la LF du 14 déc. 2012, en vigueur depuis le 1er fév. 2014
+(RO 2013 4375 5357; FF 2010 4035, 2011 6735).
+Introduit par le ch. I de la LF du 16 déc. 2005 (RO 2006 4745; FF 2002 6359). Abrogé
+par l’annexe ch. 1 de la LF du 16 déc. 2016 (Intégration), avec effet au 1er janv. 2018
+(RO 2017 6521; FF 2016 2665, 2013 2131).
+Abrogé par l’annexe ch. 1 de la LF du 16 déc. 2016 (Intégration), avec effet au
+1er janv. 2018 (RO 2017 6521; FF 2016 2665, 2013 2131).
+Introduite par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
+des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
+depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
+Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
+des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
+depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
+Abrogé par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
+des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, avec effet
+au 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
+
+142.31
+
+Asile. L
+
 Art. 120
 
 Abrogation du droit en vigueur
@@ -5147,35 +5179,6 @@ Dispositions transitoires
 1 Les procédures pendantes à l’entrée en vigueur de la présente loi sont régies par le
 
 nouveau droit.
-
-370
-
-371
-
-372
-
-373
-374
-
-74
-
-Introduite par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
-des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
-depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-Introduit par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
-des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur
-depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-Abrogé par l’art. 3 ch. 2 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre
-des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, avec effet
-au 12 déc. 2008 (RO 2008 447 5405 art. 1 let. a; FF 2004 5593).
-[RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1
-2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582]
-[RO 1994 2876]
-
-142.31
-
-Asile. L
-
 2 Les procédures pendantes visant à l’octroi d’une autorisation de séjour de police
 
 des étrangers au sens de l’actuel art. 17, al. 2, deviennent sans objet.
@@ -5201,18 +5204,36 @@ Si une demande de référendum est déposée contre l’arrêté fédéral du 26
 sur les mesures d’urgence dans le domaine de l’asile et des étrangers et que celui-ci
 est rejeté en votation populaire, les dispositions suivantes seront considérées comme
 caduques:
+a.
 
+373
+374
 375
 
 376
 377
-378
-379
-
-a.
 
 art. 8, al. 4 (obligation de collaborer à l’obtention de documents de voyage
 valables);
+[RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1
+2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582]
+[RO 1994 2876]
+[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
+1034 ch. III, 1995 146, 1999 1111 2262 annexe ch. 1 2253 , 2000 1891 ch. IV 2,
+2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633
+ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197
+annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437
+annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers et l’intégration
+(RS 142.20).
+Sans objet (voir RO 1998 1582 ch. III).
+RO 1998 1582. En raison de l’adoption de cet AF en votation populaire du 13 juin 1999,
+l’art. 122 est sans objet.
+
+75
+
+142.31
+
+Migration
 
 b.
 
@@ -5233,27 +5254,9 @@ e.
 
 art. 45, al. 2 (exécution immédiate en cas de décision de non-entrée en matière); dans ce cas, la teneur de l’art. 17a, al. 2, dans la version du ch. II de la
 loi fédérale du 18 mars 1994379 sur les mesures de contrainte en matière de
-[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
-1034 ch. III, 1995 146, 1999 1111 2262 annexe ch. 1 2253 , 2000 1891 ch. IV 2,
-2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633
-ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197
-annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437
-annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers et l’intégration
-(RS 142.20).
-Sans objet (voir RO 1998 1582 ch. III).
-RO 1998 1582. En raison de l’adoption de cet AF en votation populaire du 13 juin 1999,
-l’art. 122 est sans objet.
-RO 1990 938
-RO 1995 146 151
-
-75
-
-142.31
-
-Migration
-
 droit des étrangers sera incorporée à la place de la disposition biffée de
 l’art. 45, al. 2, après adaptation des renvois aux articles.
+
 Art. 123
 
 Référendum et entrée en vigueur
@@ -5280,6 +5283,25 @@ modification contre des décisions de non-entrée en matière prises en vertu de
 
 tière prises en vertu des art. 32 à 34 et devenues exécutoires avant l’entrée en vigueur de la présente modification. Les cantons reçoivent un soutien en vertu de
 l’art. 88, al. 1, pendant neuf mois au maximum à compter de l’entrée en vigueur de
+
+378
+379
+380
+381
+382
+
+76
+
+RO 1990 938
+RO 1995 146 151
+ACF du 11 août 1999
+RO 2004 1633; FF 2003 5091
+RS 172.021
+
+Asile. L
+
+142.31
+
 la présente modification si le SEM a fourni aux cantons un soutien en matière
 d’exécution du renvoi jusqu’à l’entrée en vigueur de la présente modification.
 
@@ -5292,24 +5314,6 @@ sont régies par le nouveau droit.
 dans sa version du 26 juin 1998384 apparaît avant l’entrée en vigueur de la présente
 modification de loi, le décompte et la liquidation du compte seront effectués selon
 l’ancien droit.
-380
-381
-382
-383
-
-ACF du 11 août 1999
-RO 2004 1633; FF 2003 5091
-RS 172.021
-RO 2006 4745 2007 5573; FF 2002 6359. Al. 1 en vigueur depuis le 1er janv. 2007,
-al. 2 à 4 en vigueur depuis le 1er janv. 2008.
-384 RO 1999 2262
-
-76
-
-Asile. L
-
-142.31
-
 3 S’agissant de personnes qui exerçaient une activité lucrative avant l’entrée en
 
 vigueur de la présente modification de loi et pour lesquelles il n’a été procédé à
@@ -5335,6 +5339,21 @@ aux al. 2 à 4.
 
 pendantes à l’entrée en vigueur de la modification du 14 décembre 2012 de la présente loi sont soumises au droit applicable dans sa teneur du 1er janvier 2008. Les
 cas prévus aux art. 43, al. 2, et 82, al. 2, sont régis par l’al. 1.
+
+383
+
+RO 2006 4745 2007 5573; FF 2002 6359. Al. 1 en vigueur depuis le 1er janv. 2007,
+al. 2 à 4 en vigueur depuis le 1er janv. 2008.
+384 RO 1999 2262
+385 RO 2012 5359; FF 2010 4035, 2011 6735
+386 RO 2013 4375 5357; FF 2010 4035, 2011 6735
+
+77
+
+142.31
+
+Migration
+
 3 Les gestionnaires des aéroports sont responsables de la mise à disposition de logements à l’aéroport au sens de l’art. 22, al. 3, dans un délai de deux ans à compter de
 l’entrée en vigueur de la modification du 14 décembre 2012 de la présente loi.
 4 Les demandes d’asile qui ont été déposées avant l’entrée en vigueur de la modification du 14 décembre 2012 de la présente loi, sont régies par les art. 17 et 26 de
@@ -5344,20 +5363,6 @@ au moment de l’entrée en vigueur de la modification du 14 décembre 2012. L�
 l’entrée en vigueur de la modification du 14 décembre 2012.
 5 La révocation de l’asile ou le retrait de la qualité de réfugié ne s’étendent pas aux
 personnes qui ont été reconnues comme réfugiés selon l’art. 51 de l’ancien droit.
-
-385
-386
-387
-
-RO 2012 5359; FF 2010 4035, 2011 6735
-RO 2013 4375 5357; FF 2010 4035, 2011 6735
-Actuellement art. 26a.
-
-77
-
-142.31
-
-Migration
 
 Dispositions transitoires relatives à la modification du
 26 septembre 2014388
@@ -5393,6 +5398,23 @@ l’art. 112b, al. 2 et 3, dans sa teneur selon le ch. I de la modification du 2
 2012390 de la loi du 26 juin 1998 sur l’asile (Modifications urgentes de la loi sur
 l’asile), sont régies par le droit qui leur était applicable avant l’entrée en vigueur de
 la présente modification.
+
+387
+388
+389
+390
+
+78
+
+Actuellement art. 26a.
+RO 2015 2047; FF 2014 2013
+RO 2016 3101, 2018 2855; FF 2014 7771
+RO 2012 5359, 2015 2047
+
+Asile. L
+
+142.31
+
 3 Les demandes d’asile qui ne peuvent pas être traitées dans un centre de la Confédé-
 
 ration sont régies par l’ancien droit pendant deux ans au plus. Celles qui sont encore
@@ -5408,20 +5430,6 @@ de la modification du 25 septembre 2015 qui portent sur l’édification de nouv
 constructions et installations servant à la Confédération pour l’hébergement de
 requérants ou l’exécution de procédures d’asile, sont soumises aux dispositions du
 chapitre 6a.
-
-388
-389
-390
-
-78
-
-RO 2015 2047; FF 2014 2013
-RO 2016 3101, 2018 2855; FF 2014 7771
-RO 2012 5359, 2015 2047
-
-Asile. L
-
-142.31
 
 Disposition transitoire relative à la modification du
 16 décembre 2016391

@@ -5,16 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 short: "AsylG"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200401-de-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20201101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20201101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 142.31
-
 Asylgesetz
 (AsylG)
-vom 26. Juni 1998 (Stand am 1. April 2020)
+vom 26. Juni 1998 (Stand am 1. November 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 121 Absatz 1 der Bundesverfassung1,2
@@ -4785,12 +4784,19 @@ wird.
 9. Kapitel: Internationale Zusammenarbeit357
 Art. 113
 
-...358
+Grundsätze358
 
 Der Bund beteiligt sich an der Harmonisierung der europäischen Flüchtlingspolitik
 auf internationaler Ebene sowie an der Lösung von Flüchtlingsproblemen im Ausland. Er unterstützt die Tätigkeit internationaler Hilfswerke. Er arbeitet namentlich
 mit dem Hochkommissariat der Vereinten Nationen für die Flüchtlinge zusammen.
 Art. 114359
+
+Internationale Verträge
+
+Der Bundesrat kann zur Umsetzung eines Rahmenkredits Migration, der auf der
+Grundlage von Artikel 91 Absatz 7 in Verbindung mit Artikel 113 oder Artikel 93
+Absatz 1 Buchstabe c und Absatz 2 bewilligt wurde, völkerrechtliche Verträge
+abschliessen über die Ausrichtung von Beiträgen an ausgewählte EU-Mitgliedstaaten oder an internationale Organisationen. Er konsultiert vorgängig die zuständigen Kommissionen.
 
 356
 357
@@ -4798,10 +4804,10 @@ Art. 114359
 SR 142.20
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-358 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-359 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+358 Fassung gemäss Ziff. I des BG vom 20. Dez. 2019, in Kraft seit 1. Nov. 2020
+(AS 2020 3989; BBl 2018 6565).
+359 Fassung gemäss Ziff. I des BG vom 20. Dez. 2019, in Kraft seit 1. Nov. 2020
+(AS 2020 3989; BBl 2018 6565).
 
 72
 
