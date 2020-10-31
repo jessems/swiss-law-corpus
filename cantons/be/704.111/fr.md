@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/108749/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191792/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les rives des lacs et des rivières * (ORL)
-du 29.06.1983 (état au 01.01.2018)
+du 29.06.1983 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 9, alinéa 1 de la loi du 6 juin 1982 sur les rives des lacs et des rivières (LRLR)1),
@@ -30,7 +30,7 @@ La législation sur les rives des lacs et des rivières s'applique aux rives sit
 en territoire bernois des lacs de Brienz, Thoune, Bienne, Neuchâtel et Wohlen,
 de l'Aar en aval du lac de Brienz, y compris la grande et la petite Aar ainsi que
 le canal des fabriques à Unterseen, les canaux de navigation d'Interlaken et de
-Thoune, l'Aar intérieure et l'Aar extérieure à Thoune, le lac de Niederried, l'an cienne Aar et les bras morts entre Aarberg et Meienried, le canal de Hagneck
+Thoune, l'Aar intérieure et l'Aar extérieure à Thoune, le lac de Niederried, l'ancienne Aar et les bras morts entre Aarberg et Meienried, le canal de Hagneck
 et de Nidau–Büren, le Häftli, les canaux de Wiedlisbach–Wangen et le canal de
 l'Usine électrique à Wynau.
 2
@@ -107,11 +107,10 @@ Art. 4
 Procédure
 1 Projet et participation
 1
-Le projet de plan directeur est élaboré soit par la Direction des travaux publics, soit par la région ou par des tiers en collaboration avec les communes,
-sur demande de la Direction de la justice, des affaires communales et des affaires ecclésiastiques et en fonction de ses indications et instructions. Il faut à
-cet égard tenir compte des études de bases fournies par les services spécialisés du canton, ainsi que des plans directeurs des communes et des régions, et
-entendre les organisations de protection de la nature et des rives. Les autres
-services et organisations intéressés peuvent être consultés. *
+Le projet de plan directeur est élaboré soit par la Direction de l'intérieur et de
+la justice, soit par la région ou par des tiers en collaboration avec les com munes, sur demande de la Direction de l’intérieur et de la justice et en fonction
+de ses indications et instructions. Il faut à cet égard tenir compte des études de
+bases fournies par les services spécialisés du canton, ainsi que des plans directeurs des communes et des régions, et entendre les organisations de protection de la nature et des rives. Les autres services et organisations intéressés peuvent être consultés. *
 2
 
 Le projet est mis pendant 30 jours à l’enquête publique auprès des communes concernées et de l’Office des affaires communales et de l’organisation
@@ -123,14 +122,13 @@ de l’Office des affaires communales et de l’organisation du territoire. *
 
 La commune prend position au sujet des objections et propositions qui
 portent sur son territoire et au sujet du projet de plan directeur. La Direction de
-la justice, des affaires communales et des affaires ecclésiastiques établit le
-rapport récapitulatif de la procédure de participation. *
+l’intérieur et de la justice établit le rapport récapitulatif de la procédure de participation. *
 Art. 5
 2 Proposition et arrêté
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques requiert l'avis des autres Directions et des corporations des digues. Elle
-soumet ensuite une proposition au Conseil-exécutif. Le projet de plan directeur
-et le rapport récapitulatif de la procédure de participation sont joints à la propo sition. *
+La Direction de l’intérieur et de la justice requiert l'avis des autres Directions
+et des corporations des digues. Elle soumet ensuite une proposition au
+Conseil-exécutif. Le projet de plan directeur et le rapport récapitulatif de la procédure de participation sont joints à la proposition. *
 2
 
 Le Conseil-exécutif rend sa décision concernant le plan directeur et promulgue son entrée en vigueur. Il peut rendre sa décision séparément pour
@@ -155,9 +153,8 @@ Contenu et forme
 Le plan de protection des rives régit, sur la base du plan directeur, les objets
 mentionnés à l'article 3 de la loi sur les rives des lacs et des rivières 1). Si le
 plan directeur fait défaut, la coordination avec les communes voisines doit être
-assurée d'une autre manière. Si des modifications de la situation ou une opposition motivée obligent à s'écarter du plan directeur, la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques doit l'adapter au plan
-de protection des rives entré en vigueur. *
+assurée d'une autre manière. Si des modifications de la situation ou une opposition motivée obligent à s'écarter du plan directeur, la Direction de l’intérieur et
+de la justice doit l'adapter au plan de protection des rives entré en vigueur. *
 2
 
 Le plan de protection des rives se compose du plan de lotissement et des
@@ -202,7 +199,7 @@ La commune organise des pourparlers de conciliation et remet la proposition
 de reconnaissance, accompagnée des oppositions non vidées au préfet; celuici transmet le dossier accompagné de son rapport à l'Office des affaires communales et de l'organisation du territoire qui, en même temps qu'il rend la décision de reconnaissance, statue sur les oppositions non vidées. *
 4
 
-La commune et les opposants peuvent contester la décision de reconnaissance par voie de recours devant la Direction de la justice, des affaires communales et des affaires ecclésiastiques. *
+La commune et les opposants peuvent contester la décision de reconnaissance par voie de recours devant la Direction de l’intérieur et de la justice. *
 5
 
 La commune rend la décision de reconnaissance publique.
@@ -274,8 +271,7 @@ sur les immeubles d'habitation. *
 Art. 12
 3 Directives
 1
-La Direction des travaux publics, des transports et de l'énergie édicte des directives auxquelles doit être conforme la mesure pour laquelle une subvention
-est demandée. *
+La Direction des travaux publics et des transports édicte des directives auxquelles doit être conforme la mesure pour laquelle une subvention est demandée. *
 2
 
 Une mesure donne droit à subvention, si tant est qu'elle ne dépasse pas les
@@ -313,25 +309,26 @@ Alinéa 1 selon teneur du 18. 6. 2014
 
 3
 
-Si la commune n'entretient pas les installations ou qu'elle ne le fait pas correctement, la Direction des travaux publics, des transports et de l'énergie supprime ou réduit les subventions. L'exécution par substitution est réservée. *
+Si la commune n'entretient pas les installations ou qu'elle ne le fait pas correctement, la Direction des travaux publics et des transports supprime ou réduit
+les subventions. L'exécution par substitution est réservée. *
 4
 
 Si des événements exceptionnels engendrent des frais d'entretien particuliers
-pour une commune, la Direction des travaux publics, des transports et de
-l'énergie peut augmenter les subventions de manière appropriée. *
+pour une commune, la Direction des travaux publics et des transports peut
+augmenter les subventions de manière appropriée. *
 Art. 14
 Procédure
 1
 Les projets de mesures faisant l'objet d'une demande de subvention doivent
-être remis à la Direction des travaux publics, des transports et de l'énergie
-avant leur exécution en vue de la promesse de subvention. Les communes
-adressent chaque année la facture des subventions aux frais d'entretien à la
-Direction des travaux publics, des transports et de l'énergie. Celle-ci peut demander à la commune de lui fournir un rapport sur l'état des installations ainsi
-que sur les travaux d'entretien déjà effectués et futurs. *
+être remis à la Direction des travaux publics et des transports avant leur exécution en vue de la promesse de subvention. Les communes adressent chaque
+année la facture des subventions aux frais d'entretien à la Direction des travaux publics et des transports. Celle-ci peut demander à la commune de lui
+fournir un rapport sur l'état des installations ainsi que sur les travaux d'entretien
+déjà effectués et futurs. *
 2
 
-La Direction des travaux publics, des transports et de l'énergie établit une coordination entre les subventions prélevées sur le fonds de protection des rives
-et d'éventuelles autres subventions, telles que celles allouées par l'encouragement du tourisme ou la SEVA. *
+La Direction des travaux publics et des transports établit une coordination
+entre les subventions prélevées sur le fonds de protection des rives et d'éventuelles autres subventions, telles que celles allouées par l'encouragement du
+tourisme ou la SEVA. *
 3
 
 La subvention est exigible dans la mesure
@@ -345,9 +342,8 @@ b * où le fonds n’est pas épuisé, sous réserve de l’article 11, alinéa 
 …*
 5
 
-La Direction des travaux publics, des transports et de l'énergie peut verser
-des acomptes appropriés, si les moyens du fonds de protection des rives le
-permettent. *
+La Direction des travaux publics et des transports peut verser des acomptes
+appropriés, si les moyens du fonds de protection des rives le permettent. *
 Art. 15 *
 Surveillance *
 1
@@ -357,8 +353,8 @@ projet, de construction et d'entretien à l'Office des ponts et chaussées.
 Art. 16
 Programme d'investissement
 1
-La Direction des travaux publics, des transports et de l'énergie établit le programme d'investissement pour une durée de deux ans en général, et elle le
-soumet au Conseil-exécutif en vue de l'arrêté. *
+La Direction des travaux publics et des transports établit le programme d'investissement pour une durée de deux ans en général, et elle le soumet au
+Conseil-exécutif en vue de l'arrêté. *
 
 704.111
 
@@ -371,8 +367,8 @@ fixées par le programme d'investissement.
 Art. 16a * Procédure d'opposition
 1
 Opposition peut être formée contre les décisions de la Direction des travaux
-publics, des transports et de l'énergie concernant des subventions à l'octroi
-desquelles il existe un droit. *
+publics et des transports concernant des subventions à l'octroi desquelles il
+existe un droit. *
 
 5 Procédure d'octroi du permis de construire
 Art. 17
@@ -392,21 +388,19 @@ des rivières et au plan de protection des rives. Il peut, pour des motifs impor
 les rives des lacs et des rivières et des plans de protection des rives, pour autant que le but de la loi n'en soit pas compromis. *
 3
 
-La décision de l'Office de l'aménagement du territoire lie l'autorité chargée de
-délivrer le permis de construire. De même que la décision portant sur l'octroi du
-permis de construire, elle peut être contestée conformément aux dispositions
-de la législation sur les constructions. *
+La décision de l'Office des affaires communales et de l'organisation du territoire lie l'autorité chargée de délivrer le permis de construire. De même que la
+décision portant sur l'octroi du permis de construire, elle peut être contestée
+conformément aux dispositions de la législation sur les constructions. *
 4
 
 Pour les dérogations aux prescriptions cantonales et communales sur les
-constructions, ainsi qu'à la loi sur l'aménagement du territoire 2), les dispositions
-y relatives sont déterminantes.
+constructions, ainsi qu'à la loi fédérale du 22 juin 1979 sur l'aménagement du
+territoire (loi sur l'aménagement du territoire, LAT) 2), les dispositions y relatives
+sont déterminantes. *
 5
 
-Pour les bâtiments et installations, soumis à une procédure d'autorisation régie par le droit fédéral, la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques examine à l'intention des autorités fédérales lors
-de la procédure de consultation, si le projet peut être autorisé.
-
+Pour les bâtiments et installations, soumis à une procédure d'autorisation régie par le droit fédéral, la Direction de l’intérieur et de la justice examine à l'intention des autorités fédérales lors de la procédure de consultation, si le projet
+peut être autorisé. *
 1)
 2)
 
@@ -420,8 +414,8 @@ RS 700
 Art. 18
 Projets de construction de moindre importance
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut déléguer au préfet la compétence d'accorder les approbations et
-les dérogations pour les projets de construction de moindre importance.
+La Direction de l’intérieur et de la justice peut déléguer au préfet la compétence d'accorder les approbations et les dérogations pour les projets de
+construction de moindre importance. *
 
 6 Procédure d'expropriation
 Art. 19
@@ -435,8 +429,8 @@ lorsqu'il se fonde sur un plan cantonal de lotissement, ou
 qu'il agit à la place de la commune conformément à l'article 6, 2e alinéa
 ou à l'article 8, 3e alinéa de la loi sur les rives des lacs et des rivières 1).
 2
-Il est représenté lors de la procédure par la Direction des travaux publics, des
-transports et de l'énergie. *
+Il est représenté lors de la procédure par la Direction des travaux publics et
+des transports. *
 3
 
 Le droit d'expropriation de la commune et la qualité qui lui est reconnue lors
@@ -488,7 +482,7 @@ Frais engendrés par des plans existants et des mesures en cours;
 acquisition de terrain
 1
 Les frais engendrés par des mesures prévues par des plans reconnus et régis par l'ancien droit ne sont subventionnés que si les travaux de réalisation ont
-été exécutés après l'entrée en vigueur de la loi sur les rives des lacs et des rivières3).
+été exécutés après l'entrée en vigueur de la loi sur les rives des lacs et des ri vières3).
 2
 
 Le canton participe aux frais d'entretien des mesures déjà exécutées selon
@@ -847,6 +841,24 @@ Décision
 06.12.2017
 06.12.2017
 06.12.2017
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 14
 Entrée en vigueur
@@ -876,6 +888,24 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -909,6 +939,24 @@ Art. 11 al. 1a
 Art. 13 al. 1, a
 Art. 13 al. 1, b
 Art. 13 al. 1a
+Art. 4 al. 1
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 7 al. 1
+Art. 8 al. 4
+Art. 12 al. 1
+Art. 13 al. 3
+Art. 13 al. 4
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 5
+Art. 16 al. 1
+Art. 16a al. 1
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 17 al. 5
+Art. 18 al. 1
+Art. 19 al. 2
 
 modifié
 modifié
@@ -936,6 +984,24 @@ introduit
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 10-68
 14-64
@@ -963,6 +1029,24 @@ introduit
 17-065
 17-065
 17-065
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
 
 15
 
@@ -990,13 +1074,18 @@ Préambule
 Préambule
 Art. 2a
 Art. 4 al. 1
+Art. 4 al. 1
 Art. 4 al. 2
 Art. 4 al. 3
 Art. 4 al. 3
+Art. 4 al. 3
 Art. 5 al. 1
+Art. 5 al. 1
+Art. 7 al. 1
 Art. 7 al. 1
 Art. 8 al. 1
 Art. 8 al. 3
+Art. 8 al. 4
 Art. 8 al. 4
 Art. 9 al. 1
 Art. 10 al. 1
@@ -1012,18 +1101,13 @@ Art. 11 al. 5
 Art. 11 al. 6
 Art. 11 al. 6
 Art. 12 al. 1
+Art. 12 al. 1
 Art. 13 al. 1
 Art. 13 al. 1, a
 Art. 13 al. 1, b
 Art. 13 al. 1a
 Art. 13 al. 2
 Art. 13 al. 2
-Art. 13 al. 3
-Art. 13 al. 4
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 3, b
-Art. 14 al. 4
 
 première version
 modifié
@@ -1035,14 +1119,19 @@ modifié
 21.02.2001
 21.02.2001
 10.11.1993
+02.09.2020
 25.08.2010
 10.11.1993
 26.10.1994
+02.09.2020
 10.11.1993
+02.09.2020
 10.11.1993
+02.09.2020
 25.08.2010
 10.11.1993
 29.10.2008
+02.09.2020
 18.06.2014
 18.06.2014
 18.06.2014
@@ -1057,31 +1146,31 @@ modifié
 02.12.1992
 18.06.2014
 13.09.1995
+02.09.2020
 18.06.2014
 06.12.2017
 06.12.2017
 06.12.2017
 24.03.1993
 18.06.2014
-13.09.1995
-13.09.1995
-13.09.1995
-13.09.1995
-18.06.2014
-18.06.2014
 
 01.01.1998
 01.05.2001
 01.05.2001
 01.01.1994
+01.11.2020
 01.11.2010
 01.01.1994
 01.01.1995
+01.11.2020
 01.01.1994
+01.11.2020
 01.01.1994
+01.11.2020
 01.11.2010
 01.01.1994
 01.01.2009
+01.11.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1096,18 +1185,13 @@ modifié
 31.12.1992
 01.01.2015
 01.01.1996
+01.11.2020
 01.01.2015
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.1933
 01.01.2015
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.2015
-01.01.2015
 
 modifié
 modifié
@@ -1126,6 +1210,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 abrogé
 modifié
@@ -1138,28 +1227,28 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
 
 97-96
 01-23
 01-23
 1993 d 682 | f 725
+20-089
 10-68
 1993 d 682 | f 725
 94-126
+20-089
 1993 d 682 | f 725
+20-089
 1993 d 682 | f 725
+20-089
 10-68
 1993 d 682 | f 725
 08-122
+20-089
 14-64
 14-64
 14-64
@@ -1174,17 +1263,12 @@ abrogé
 1992 d 440 | f 461
 14-64
 95-61
+20-089
 14-64
 17-065
 17-065
 17-065
 1993 d 254 | f 268
-14-64
-95-61
-95-61
-95-61
-95-61
-14-64
 14-64
 
 704.111
@@ -1195,16 +1279,34 @@ Elément
 
 Décision
 
+Art. 13 al. 3
+Art. 13 al. 3
+Art. 13 al. 4
+Art. 13 al. 4
+Art. 14 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 2
+Art. 14 al. 3, b
+Art. 14 al. 4
+Art. 14 al. 5
 Art. 14 al. 5
 Art. 15
 Art. 15
 Art. 16 al. 1
+Art. 16 al. 1
 Art. 16a
+Art. 16a al. 1
 Art. 16a al. 1
 Art. 17 al. 2
 Art. 17 al. 3
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 17 al. 5
+Art. 18 al. 1
 Art. 19
 Art. 19 al. 1
+Art. 19 al. 2
 Art. 19 al. 2
 Art. 20 al. 1
 Art. 20 al. 1
@@ -1223,16 +1325,34 @@ Art. 24 al. 3
 Art. 24 al. 4
 
 13.09.1995
+02.09.2020
+13.09.1995
+02.09.2020
+13.09.1995
+02.09.2020
+13.09.1995
+02.09.2020
+18.06.2014
+18.06.2014
+13.09.1995
+02.09.2020
 24.03.1993
 13.09.1995
 13.09.1995
+02.09.2020
 02.12.1992
 13.09.1995
+02.09.2020
 13.11.1985
 13.11.1985
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 18.06.2014
 18.06.2014
 13.09.1995
+02.09.2020
 24.06.2009
 18.06.2014
 18.06.2014
@@ -1251,16 +1371,34 @@ Art. 24 al. 4
 
 Entrée en vigueur
 01.01.1996
+01.11.2020
+01.01.1996
+01.11.2020
+01.01.1996
+01.11.2020
+01.01.1996
+01.11.2020
+01.01.2015
+01.01.2015
+01.01.1996
+01.11.2020
 01.01.1993
 01.01.1996
 01.01.1996
+01.11.2020
 31.12.1992
 01.01.1996
+01.11.2020
 01.01.1986
 01.01.1986
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2015
 01.01.2015
 01.01.1986
+01.11.2020
 01.09.2009
 01.01.2015
 01.01.2015
@@ -1282,14 +1420,32 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
 titre modifié
+modifié
 modifié
 modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1309,16 +1465,34 @@ modifié
 modifié
 
 95-61
+20-089
+95-61
+20-089
+95-61
+20-089
+95-61
+20-089
+14-64
+14-64
+95-61
+20-089
 1993 d 254 | f 268
 95-61
 95-61
+20-089
 1992 d 440 | f 461
 95-61
+20-089
 1985 d 382 | f 398
 1985 d 382 | f 398
+20-089
+20-089
+20-089
+20-089
 14-64
 14-64
 95–61
+20-089
 09-71
 14-64
 14-64
@@ -1334,3 +1508,7 @@ modifié
 1993 d 682 | f 725
 1993 d 682 | f 725
 1993 d 382 | f 398
+
+17
+
+704.111

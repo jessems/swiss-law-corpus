@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/108749/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 704.111
 
 See- und Flussuferverordnung * (SFV)
-vom 29.06.1983 (Stand 01.01.2018)
+vom 29.06.1983 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 1 des Gesetzes vom 6. Juni 1982 über See- und
@@ -89,9 +89,11 @@ Art. 4
 Verfahren
 1 Entwurf und Mitwirkung
 1
-Der Entwurf des Richtplanes wird von der Justiz-, Gemeinde- und Kirchendirektion oder in ihrem Auftrag und nach ihren Vorgaben und Weisungen von der
-Region oder von Dritten mit den Gemeinden erarbeitet. Dabei sind die Grundlagen zuständiger Fachstellen des Kantons zu berücksichtigen, die Richtpläne
-der Gemeinden und Regionen zu beachten und die Natur- und Uferschutzorga nisationen anzuhören. Weitere interessierte Stellen und Organisationen können beigezogen werden. *
+Der Entwurf des Richtplanes wird von der Direktion für Inneres und Justiz
+oder in ihrem Auftrag und nach ihren Vorgaben und Weisungen von der Region
+oder von Dritten mit den Gemeinden erarbeitet. Dabei sind die Grundlagen zuständiger Fachstellen des Kantons zu berücksichtigen, die Richtpläne der
+Gemeinden und Regionen zu beachten und die Natur- und Uferschutzorganisationen anzuhören. Weitere interessierte Stellen und Organisationen können
+beigezogen werden. *
 2
 
 Der Entwurf wird in den von ihm berührten Gemeinden und beim Amt für
@@ -107,14 +109,12 @@ BSG 704.1
 
 3
 
-Die Gemeinde nimmt zu den ihr Gebiet betreffenden Einwänden und Anregungen und zum Richtplanentwurf Stellung. Die Justiz-, Gemeinde- und Kirchendirektion erstellt den Mitwirkungsbericht. *
+Die Gemeinde nimmt zu den ihr Gebiet betreffenden Einwänden und Anregungen und zum Richtplanentwurf Stellung. Die Direktion für Inneres und Justiz erstellt den Mitwirkungsbericht. *
 Art. 5
 2 Antrag und Beschluss
 1
-Die Justiz-, Gemeinde- und Kirchendirektion holt die Mitberichte der übrigen
-Direktionen und der Schwellenkorporationen ein. Sie stellt dem Regierungsrat
-Antrag. Dem Antrag liegen der Richtplanentwurf und der Mitwirkungsbericht
-bei. *
+Die Direktion für Inneres und Justiz holt die Mitberichte der übrigen Direktionen und der Schwellenkorporationen ein. Sie stellt dem Regierungsrat Antrag.
+Dem Antrag liegen der Richtplanentwurf und der Mitwirkungsbericht bei. *
 2
 
 Der Regierungsrat beschliesst den Richtplan allenfalls getrennt nach Teilgebieten und setzt ihn in Kraft. Der Beschluss wird im Amtsblatt publiziert.
@@ -131,10 +131,9 @@ Art. 7
 Inhalt und Form
 1
 Der Uferschutzplan regelt auf der Grundlage des Richtplanes die in Artikel 3
-des Gesetzes über See- und Flussufer1) erwähnten Gegenstände. Fehlt der
+des Gesetzes über See- und Flussufer 1) erwähnten Gegenstände. Fehlt der
 Richtplan, muss die Koordination mit den Nachbargemeinden auf andere Weise gewährleistet sein. Muss wegen veränderter Verhältnisse oder begründeter
-Einsprache vom Richtplan abgewichen werden, ist er durch die Justiz-,
-Gemeinde- und Kirchendirektion dem rechtskräftigen Uferschutzplan anzupassen. *
+Einsprache vom Richtplan abgewichen werden, ist er durch die Direktion für Inneres und Justiz dem rechtskräftigen Uferschutzplan anzupassen. *
 2
 
 Der Uferschutzplan besteht aus dem Überbauungsplan und den Sonderbauvorschriften im Sinne der Baugesetzgebung und aus dem Realisierungsprogramm. Er scheidet das mit Hochbauten tatsächlich überbaute Gebiet vom unüberbauten Gebiet nach den in der Ortsplanung für die Bildung von Zonen üblichen Grundsätzen. Er erfasst das Uferland, das für den Schutz der Uferlandschaft und für den Zugang zum Ufer erheblich ist.
@@ -142,6 +141,7 @@ Der Uferschutzplan besteht aus dem Überbauungsplan und den Sonderbauvorschrifte
 
 Die Gemeinde erstellt im Rahmen ihrer Finanzplanung das Realisierungsprogramm, das zeigt, in welcher zeitlichen Folge und mit welchen Mitteln sie die
 Massnahmen des Uferschutzplanes zu verwirklichen gedenkt. Es hat die Wirkung eines kommunalen Richtplanes.
+
 1)
 
 BSG 704.1
@@ -171,7 +171,7 @@ der die Akten mit seinem Bericht an das Amt für Gemeinden und Raumordnung
 weiterleitet, das sich in seiner Anerkennungsverfügung auch mit den unerledigten Einsprachen auseinandersetzt. *
 4
 
-Gemeinde und Einsprecher können die Anerkennungsverfügung mit Beschwerde bei der Justiz-, Gemeinde- und Kirchendirektion anfechten. *
+Gemeinde und Einsprecher können die Anerkennungsverfügung mit Beschwerde bei der Direktion für Inneres und Justiz anfechten. *
 5
 
 Die Gemeinde macht die Anerkennung öffentlich bekannt.
@@ -233,11 +233,12 @@ oder wenn ein Schutzobjekt von nationaler Bedeutung am Ufer besteht. *
 
 Verwirklicht das Tiefbauamt auf Antrag oder mit Zustimmung der Gemeinde
 einzelne Massnahmen an ihrer Stelle, so kann es den Kostenanteil der
-Gemeinde auf längstens 10 Jahre zum jeweiligen Zinssatz der Berner Kanto nalbank für erste Hypotheken auf Wohnliegenschaften vorschiessen. *
+Gemeinde auf längstens 10 Jahre zum jeweiligen Zinssatz der Berner Kantonalbank für erste Hypotheken auf Wohnliegenschaften vorschiessen. *
 Art. 12
 3 Richtlinien
 1
-Die Bau-, Verkehrs- und Energiedirektion erlässt Richtlinien, denen die Massnahme entsprechen muss, für welche ein Beitrag verlangt wird. *
+Die Bau- und Verkehrsdirektion erlässt Richtlinien, denen die Massnahme
+entsprechen muss, für welche ein Beitrag verlangt wird. *
 2
 
 Soweit eine Massnahme über die Anforderungen der Richtlinien hinausgeht,
@@ -272,24 +273,21 @@ dem Uferschutzfonds einen Beitrag von 33 Prozent. *
 3
 
 Unterhält die Gemeinde die Anlagen nicht oder schlecht, streicht oder kürzt
-die Bau-, Verkehrs- und Energiedirektion die Beiträge. Die Ersatzvornahme
-bleibt vorbehalten. *
+die Bau- und Verkehrsdirektion die Beiträge. Die Ersatzvornahme bleibt vorbehalten. *
 4
 
 Entstehen einer Gemeinde durch ausserordentliche Ereignisse besondere
-Unterhaltskosten, kann die Bau-, Verkehrs- und Energiedirektion die Beiträge
-angemessen erhöhen. *
+Unterhaltskosten, kann die Bau- und Verkehrsdirektion die Beiträge angemessen erhöhen. *
 Art. 14
 Verfahren
 1
-Projekte für Massnahmen, an die ein Beitrag verlangt wird, sind vor ihrer Ausführung der Bau-, Verkehrs- und Energiedirektion zur Beitragszusicherung einzureichen. Für die Beiträge an den Unterhalt stellen die Gemeinden der Bau-,
-Verkehrs- und Energiedirektion jährlich Rechnung. Die Bau-, Verkehrs- und
-Energiedirektion kann von der Gemeinde einen Bericht über den Zustand der
-Anlagen sowie über ausgeführte und künftige Unterhaltsarbeiten verlangen. *
+Projekte für Massnahmen, an die ein Beitrag verlangt wird, sind vor ihrer Ausführung der Bau- und Verkehrsdirektion zur Beitragszusicherung einzureichen.
+Für die Beiträge an den Unterhalt stellen die Gemeinden der Bau- und Verkehrsdirektion jährlich Rechnung. Die Bau- und Verkehrsdirektion kann von der
+Gemeinde einen Bericht über den Zustand der Anlagen sowie über ausgeführte
+und künftige Unterhaltsarbeiten verlangen. *
 2
 
-Die Bau-, Verkehrs- und Energiedirektion koordiniert die Beiträge aus dem
-Uferschutzfonds mit allfälligen andern Beiträgen, beispielsweise der Fremdenverkehrsförderung oder der SEVA. *
+Die Bau- und Verkehrsdirektion koordiniert die Beiträge aus dem Uferschutzfonds mit allfälligen andern Beiträgen, beispielsweise der Fremdenverkehrsförderung oder der SEVA. *
 3
 
 Die Fälligkeit des Beitragsanspruches setzt voraus
@@ -304,7 +302,7 @@ bleibt.
 …*
 5
 
-Die Bau-, Verkehrs- und Energiedirektion kann angemessene Abschlagszahlungen ausrichten, wenn der Stand des Uferschutzfonds dies erlaubt. *
+Die Bau- und Verkehrsdirektion kann angemessene Abschlagszahlungen ausrichten, wenn der Stand des Uferschutzfonds dies erlaubt. *
 Art. 15 *
 Aufsicht *
 1
@@ -318,16 +316,16 @@ diejenige über Projektierung, Bau und Unterhalt das Tiefbauamt.
 Art. 16
 Investitionsprogramm
 1
-Die Bau-, Verkehrs- und Energiedirektion erstellt das Investitionsprogramm in
-der Regel für die Dauer von 2 Jahren und legt es dem Regierungsrat zum Be schluss vor. *
+Die Bau- und Verkehrsdirektion erstellt das Investitionsprogramm in der Regel
+für die Dauer von zwei Jahren und legt es dem Regierungsrat zum Beschluss
+vor. *
 2
 
 Sie verfügt im Rahmen des Investitionsprogramms über die Mittel des Uferschutzfonds.
 Art. 16a * Einspracheverfahren
 1
-Gegen Verfügungen der Bau-, Verkehrs- und Energiedirektion über Beiträge,
-auf deren Gewährung ein Rechtsanspruch besteht, kann Einsprache erhoben
-werden. *
+Gegen Verfügungen der Bau- und Verkehrsdirektion über Beiträge, auf deren
+Gewährung ein Rechtsanspruch besteht, kann Einsprache erhoben werden. *
 
 5 Baubewilligungsverfahren
 Art. 17
@@ -348,11 +346,12 @@ Seine Verfügung bindet die Baubewilligungsbehörde. Sie kann mit dem Bauentsche
 4
 
 Für Ausnahmen von kommunalen und kantonalen Bauvorschriften und vom
-Raumplanungsgesetz2) bleiben die einschlägigen Bestimmungen vorbehalten.
+Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)2) bleiben die einschlägigen Bestimmungen vorbehalten. *
 5
 
 Bei Bauten und Anlagen, die in einem bundesrechtlich geordneten Verfahren
-bewilligt werden, beurteilt die Justiz-, Gemeinde- und Kirchendirektion die Zulässigkeit des Vorhabens im Vernehmlassungsverfahren zuhanden der Bundesbehörde.
+bewilligt werden, beurteilt die Direktion für Inneres und Justiz die Zulässigkeit
+des Vorhabens im Vernehmlassungsverfahren zuhanden der Bundesbehörde. *
 
 1)
 2)
@@ -367,8 +366,9 @@ SR 700
 Art. 18
 Geringfügige Bauvorhaben
 1
-Die Justiz-, Gemeinde- und Kirchendirektion kann die Zuständigkeit für die Erteilung von Zustimmungen und Ausnahmen bei geringfügigen Bauvorhaben an
-den Regierungsstatthalter delegieren.
+Die Direktion für Inneres und Justiz kann die Zuständigkeit für die Erteilung
+von Zustimmungen und Ausnahmen bei geringfügigen Bauvorhaben an den
+Regierungsstatthalter delegieren. *
 
 6 Enteignungsverfahren
 Art. 19
@@ -380,9 +380,9 @@ b
 
 sich auf einen kantonalen Überbauungsplan stützt, oder
 gestützt auf Artikel 6 Absatz 2 oder Artikel 8 Absatz 3 des Gesetzes über
-See- und Flussufer2) an der Stelle der Gemeinde handelt.
+See- und Flussufer1) an der Stelle der Gemeinde handelt.
 2
-Er wird im Verfahren durch die Bau-, Verkehrs- und Energiedirektion vertreten. *
+Er wird im Verfahren durch die Bau- und Verkehrsdirektion vertreten. *
 3
 
 Das Enteignungsrecht der Gemeinde und ihre Stellung im Verfahren richten
@@ -410,7 +410,7 @@ Die für die Ersatzvornahme zuständige Stelle erhebt bei der betroffenen
 Gemeinde die Kosten der Ersatzvornahme einschliesslich der Verwaltungskosten der kantonalen Organe. Sie zieht die Beiträge nach Abschnitt IV ab. *
 2
 
-2)
+1)
 
 …*
 
@@ -510,7 +510,7 @@ Seine Verfügung bindet die Baubewilligungsbehörde. Sie kann mit dem Bauentsche
 Art. 25
 Inkrafttreten
 1
-Diese Verordnung tritt mit ihrer Publikation im Amtsblatt in Kraft2).
+Diese Verordnung tritt mit ihrer Publikation im Amtsblatt in Kraft 2).
 
 Bern, 29. Juni 1983
 
@@ -775,6 +775,24 @@ Beschluss
 06.12.2017
 06.12.2017
 06.12.2017
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 12
 Inkrafttreten
@@ -802,6 +820,24 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 10 Abs. 1
@@ -828,6 +864,24 @@ Art. 11 Abs. 1a
 Art. 13 Abs. 1, a
 Art. 13 Abs. 1, b
 Art. 13 Abs. 1a
+Art. 4 Abs. 1
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 7 Abs. 1
+Art. 8 Abs. 4
+Art. 12 Abs. 1
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 5
+Art. 16 Abs. 1
+Art. 16a Abs. 1
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 18 Abs. 1
+Art. 19 Abs. 2
 
 Änderung
 geändert
@@ -854,6 +908,24 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 14-64
@@ -880,6 +952,24 @@ BAG-Fundstelle
 17-065
 17-065
 17-065
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
 
 13
 
@@ -893,13 +983,18 @@ Ingress
 Ingress
 Art. 2a
 Art. 4 Abs. 1
+Art. 4 Abs. 1
 Art. 4 Abs. 2
 Art. 4 Abs. 3
 Art. 4 Abs. 3
+Art. 4 Abs. 3
 Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 3
+Art. 8 Abs. 4
 Art. 8 Abs. 4
 Art. 9 Abs. 1
 Art. 10 Abs. 1
@@ -915,6 +1010,7 @@ Art. 11 Abs. 5
 Art. 11 Abs. 6
 Art. 11 Abs. 6
 Art. 12 Abs. 1
+Art. 12 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 1, a
 Art. 13 Abs. 1, b
@@ -922,13 +1018,7 @@ Art. 13 Abs. 1a
 Art. 13 Abs. 2
 Art. 13 Abs. 2
 Art. 13 Abs. 3
-Art. 13 Abs. 4
-Art. 14 Abs. 1
-Art. 14 Abs. 2
-Art. 14 Abs. 3, b
-Art. 14 Abs. 4
-Art. 14 Abs. 5
-Art. 15
+Art. 13 Abs. 3
 
 Beschluss
 29.06.1983
@@ -937,14 +1027,19 @@ Beschluss
 21.02.2001
 21.02.2001
 10.11.1993
+02.09.2020
 25.08.2010
 10.11.1993
 26.10.1994
+02.09.2020
 10.11.1993
+02.09.2020
 10.11.1993
+02.09.2020
 25.08.2010
 10.11.1993
 29.10.2008
+02.09.2020
 18.06.2014
 18.06.2014
 18.06.2014
@@ -959,6 +1054,7 @@ Beschluss
 02.12.1992
 18.06.2014
 13.09.1995
+02.09.2020
 18.06.2014
 06.12.2017
 06.12.2017
@@ -966,13 +1062,7 @@ Beschluss
 24.03.1993
 18.06.2014
 13.09.1995
-13.09.1995
-13.09.1995
-13.09.1995
-18.06.2014
-18.06.2014
-13.09.1995
-24.03.1993
+02.09.2020
 
 Inkrafttreten
 03.09.1983
@@ -981,14 +1071,19 @@ Inkrafttreten
 01.05.2001
 01.05.2001
 01.01.1994
+01.11.2020
 01.11.2010
 01.01.1994
 01.01.1995
+01.11.2020
 01.01.1994
+01.11.2020
 01.01.1994
+01.11.2020
 01.11.2010
 01.01.1994
 01.01.2009
+01.11.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1003,6 +1098,7 @@ Inkrafttreten
 31.12.1992
 01.01.2015
 01.01.1996
+01.11.2020
 01.01.2015
 01.01.2018
 01.01.2018
@@ -1010,13 +1106,7 @@ Inkrafttreten
 01.01.1933
 01.01.2015
 01.01.1996
-01.01.1996
-01.01.1996
-01.01.1996
-01.01.2015
-01.01.2015
-01.01.1996
-01.01.1993
+01.11.2020
 
 Änderung
 Erstfassung
@@ -1038,6 +1128,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1050,17 +1145,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-Titel geändert
 
 BAG-Fundstelle
 1983 d 198 | f 204
@@ -1069,14 +1159,19 @@ BAG-Fundstelle
 01-23
 01-23
 1993 d 682 | f 725
+20-089
 10-68
 1993 d 682 | f 725
 94-126
+20-089
 1993 d 682 | f 725
+20-089
 1993 d 682 | f 725
+20-089
 10-68
 1993 d 682 | f 725
 08-122
+20-089
 14-64
 14-64
 14-64
@@ -1091,6 +1186,7 @@ BAG-Fundstelle
 1992 d 440 | f 461
 14-64
 95-61
+20-089
 14-64
 17-065
 17-065
@@ -1098,24 +1194,36 @@ BAG-Fundstelle
 1993 d 254 | f 268
 14-64
 95-61
-95-61
-95-61
-95-61
-14-64
-14-64
-95-61
-1993 d 254 | f 268
+20-089
 
 704.111
 Element
+Art. 13 Abs. 4
+Art. 13 Abs. 4
+Art. 14 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 3, b
+Art. 14 Abs. 4
+Art. 14 Abs. 5
+Art. 14 Abs. 5
 Art. 15
+Art. 15
+Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16a
 Art. 16a Abs. 1
+Art. 16a Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 3
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 18 Abs. 1
 Art. 19
 Art. 19 Abs. 1
+Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 20 Abs. 1
 Art. 20 Abs. 1
@@ -1136,14 +1244,32 @@ Art. 24 Abs. 4
 14
 Beschluss
 13.09.1995
+02.09.2020
 13.09.1995
+02.09.2020
+13.09.1995
+02.09.2020
+18.06.2014
+18.06.2014
+13.09.1995
+02.09.2020
+24.03.1993
+13.09.1995
+13.09.1995
+02.09.2020
 02.12.1992
 13.09.1995
+02.09.2020
 13.11.1985
 13.11.1985
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 18.06.2014
 18.06.2014
 13.09.1995
+02.09.2020
 24.06.2009
 18.06.2014
 18.06.2014
@@ -1162,14 +1288,32 @@ Beschluss
 
 Inkrafttreten
 01.01.1996
+01.11.2020
 01.01.1996
+01.11.2020
+01.01.1996
+01.11.2020
+01.01.2015
+01.01.2015
+01.01.1996
+01.11.2020
+01.01.1993
+01.01.1996
+01.01.1996
+01.11.2020
 31.12.1992
 01.01.1996
+01.11.2020
 01.01.1986
 01.01.1986
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2015
 01.01.2015
 01.01.1986
+01.11.2020
 01.09.2009
 01.01.2015
 01.01.2015
@@ -1189,11 +1333,29 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1214,14 +1376,32 @@ geändert
 
 BAG-Fundstelle
 95-61
+20-089
 95-61
+20-089
+95-61
+20-089
+14-64
+14-64
+95-61
+20-089
+1993 d 254 | f 268
+95-61
+95-61
+20-089
 1992 d 440 | f 461
 95-61
+20-089
 1985 d 382 | f 398
 1985 d 382 | f 398
+20-089
+20-089
+20-089
+20-089
 14-64
 14-64
 95–61
+20-089
 09-71
 14-64
 14-64
