@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131558/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les écoles moyennes (LEM)
-du 27.03.2007 (état au 01.08.2017)
+du 27.03.2007 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 43 de la Constitution cantonale 1),
@@ -99,9 +99,8 @@ II. *
 Art. 5
 Collaboration
 1
-La Direction de l’instruction publique crée les conditions propices à la collaboration entre les écoles moyennes d’une part, et les universités cantonales, les
-écoles polytechniques fédérales, les hautes écoles spécialisées et les hautes
-écoles pédagogiques d’autre part.
+La Direction de l’instruction publique et de la culture crée les conditions propices à la collaboration entre les écoles moyennes d’une part, et les universités
+cantonales, les écoles polytechniques fédérales, les hautes écoles spécialisées et les hautes écoles pédagogiques d’autre part. *
 
 2 Formations cantonales
 2.1 Dispositions générales
@@ -178,11 +177,10 @@ Les formations gymnasiales conduisant à la maturité durent quatre ans.
 
 Elles commencent après l’avant-dernière année de la scolarité obligatoire. *
 
-a* …
-b* …
 3
-Le Conseil-exécutif peut fixer une durée différente pour des formations gym nasiales à vocation particulière (art. 8) par voie d’ordonnance. ll peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+
+Le Conseil-exécutif peut fixer une durée différente pour des formations gymnasiales à vocation particulière (art. 8) par voie d’ordonnance. ll peut déléguer
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 9a *
 Organisation dans la partie germanophone du canton
 1
@@ -218,26 +216,28 @@ Plans d'études
 1
 Le Conseil-exécutif édicte les plans d’études pour les formations gymnasiales
 sous réserve de l’alinéa 3. *
+2
+
+Le plan d’études cantonal francophone pour la première année de la formation gymnasiale est édicté conformément aux prescriptions de la législation sur
+l’école obligatoire. *
 
 5
 
 433.12
 
-2
-
-Le plan d’études cantonal francophone pour la première année de la formation gymnasiale est édicté conformément aux prescriptions de la législation sur
-l’école obligatoire. *
 3
 
 Le Conseil-exécutif peut déléguer la compétence d’édicter les plans d’études
-en tout ou partie à la Direction de l’instruction publique. *
+en tout ou partie à la Direction de l’instruction publique et de la culture. *
 Art. 13
 
 Moyens d’enseignement obligatoires pour la première année de la
 formation gymnasiale *
 1
-La Direction de l’instruction publique peut déclarer obligatoire l’utilisation de
-certains moyens d’enseignement pour la première année de la formation gym nasiale si les objectifs du plan d’études et la coordination l’exigent. *
+La Direction de l’instruction publique et de la culture peut déclarer obligatoire
+l’utilisation de certains moyens d’enseignement pour la première année de la
+formation gymnasiale si les objectifs du plan d’études et la coordination
+l’exigent. *
 2
 
 En outre, les dispositions de la législation sur l’école obligatoire s’appliquent à
@@ -250,7 +250,7 @@ qualités requises pour pouvoir suivre un enseignement aux exigences élevées
 dans la perspective d’études ultérieures dans une haute école universitaire.
 2
 
-Le Conseil-exécutif fixe les conditions et règle la procédure par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+Le Conseil-exécutif fixe les conditions et règle la procédure par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 15
 
 Restrictions d’admission
@@ -272,19 +272,19 @@ Art. 16
 1
 En cas de restrictions d’admission, les candidats et les candidates à la formation gymnasiale à vocation particulière sont sélectionnés en fonction de leurs
 aptitudes.
+2
+
+La sélection est opérée sur la base d’une procédure d’admission portant sur
+la formation concernée.
 
 433.12
 
 6
 
-2
-
-La sélection est opérée sur la base d’une procédure d’admission portant sur
-la formation concernée.
 3
 
 Le Conseil-exécutif règle la sélection par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 17
 
 Lieu de la formation
@@ -301,14 +301,14 @@ A partir de la deuxième année de la formation gymnasiale, le choix du lieu de
 formation est libre, sous réserve de l’alinéa 3. *
 3
 
-Le service compétent de la Direction de l’instruction publique peut répartir luimême les élèves entre les gymnases cantonaux afin d’équilibrer les effectifs
-des classes ou pour d’autres justes motifs.
+Le service compétent de la Direction de l’instruction publique et de la culture
+peut répartir lui-même les élèves entre les gymnases cantonaux afin d’équilibrer les effectifs des classes ou pour d’autres justes motifs. *
 Art. 19
 Promotions et examens de maturité
 1
 Le Conseil-exécutif règle les promotions et les examens de maturité par voie
 d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à
-la Direction de l’instruction publique.
+la Direction de l’instruction publique et de la culture. *
 Art. 20
 Commission cantonale de maturité
 1
@@ -319,15 +319,15 @@ Elle coordonne les examens de maturité et en assure la qualité.
 
 3
 
-Elle est l’organe consultatif de la Direction de l’instruction publique pour les
-questions de formation gymnasiale.
+Elle est l’organe consultatif de la Direction de l’instruction publique et de la
+culture pour les questions de formation gymnasiale. *
 4
 
 Le Conseil-exécutif règle la composition, la période de fonction, les tâches et
 l’organisation par voie d’ordonnance.
 5
 
-La Direction de l’instruction publique nomme les membres.
+La Direction de l’instruction publique et de la culture nomme les membres. *
 
 7
 
@@ -376,7 +376,7 @@ Durée
 Les formations en école de culture générale durent au moins trois ans.
 2
 
-Le Conseil-exécutif fixe la durée par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+Le Conseil-exécutif fixe la durée par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 24
 Organisation
 1
@@ -396,7 +396,7 @@ culture générale.
 2
 
 Il peut déléguer partiellement ou totalement cette compétence à la Direction
-de l’instruction publique.
+de l’instruction publique et de la culture. *
 Art. 26
 Admission
 1
@@ -404,7 +404,7 @@ Sont admis dans les formations en école de culture générale les élèves pré
 satisfaire aux exigences de l’enseignement dans la perspective d’études ultérieures en haute école spécialisée.
 2
 
-Le Conseil-exécutif fixe les conditions et règle la procédure par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+Le Conseil-exécutif fixe les conditions et règle la procédure par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 27
 
 Restrictions d’admission
@@ -432,7 +432,7 @@ la formation concernée.
 3
 
 Le Conseil-exécutif règle la sélection par voie d’ordonnance. Il peut déléguer
-partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 29
 Lieu de formation
 1
@@ -444,16 +444,15 @@ Le choix du lieu de formation est libre, sous réserve de l’alinéa 2.
 
 2
 
-Le service compétent de la Direction de l’instruction publique peut affecter les
-élèves à une école de culture générale cantonale ou une section d’école de
-culture générale cantonale afin d’équilibrer les effectifs des classes ou pour
-d’autres justes motifs.
+Le service compétent de la Direction de l’instruction publique et de la culture
+peut affecter les élèves à une école de culture générale cantonale ou une section d’école de culture générale cantonale afin d’équilibrer les effectifs des
+classes ou pour d’autres justes motifs. *
 Art. 30
 Promotion et examens finaux
 1
 Le Conseil-exécutif règle les promotions et les examens de certificat d’école
 de culture générale ou de maturité spécialisée par voie d’ordonnance. Il peut
-déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 31
 
 Commission cantonale d’examen pour les écoles de culture générale
@@ -466,15 +465,15 @@ Elle coordonne les examens de certificat d’école de culture générale et les
 examens de maturité spécialisée et en assure la qualité.
 3
 
-Elle est l’organe consultatif de la Direction de l’instruction publique pour les
-questions de formation en école de culture générale.
+Elle est l’organe consultatif de la Direction de l’instruction publique et de la
+culture pour les questions de formation en école de culture générale. *
 4
 
 Le Conseil-exécutif règle la composition, la période de fonction, les tâches et
 l’organisation par voie d’ordonnance.
 5
 
-La Direction de l’instruction publique nomme les membres.
+La Direction de l’instruction publique et de la culture nomme les membres. *
 
 2.4 Autres formations générales débouchant sur des diplômes
 d’enseignement général du degré secondaire II reconnus et formations
@@ -502,7 +501,7 @@ analogie par les dispositions relatives aux formations gymnasiales.
 4
 
 Le Conseil-exécutif règle ces formations et les examens finaux par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la
-Direction de l’instruction publique.
+Direction de l’instruction publique et de la culture. *
 
 2.5 Ecoles moyennes cantonales
 Art. 33
@@ -534,13 +533,13 @@ Plusieurs formations peuvent être subordonnées à la même direction d’écol
 Les directions d’école sont responsables de la direction pédagogique, de l’exploitation et du développement de la qualité de l’école.
 4
 
-Le service compétent de la Direction de l’instruction publique nomme les
-membres des directions d’école qui assument la responsabilité générale des
-établissements. Ceux-ci désignent eux-mêmes les autres membres.
+Le service compétent de la Direction de l’instruction publique et de la culture
+nomme les membres des directions d’école qui assument la responsabilité générale des établissements. Ceux-ci désignent eux-mêmes les autres
+membres. *
 5
 
 Le Conseil-exécutif règle les tâches et les attributions des directions d’école
-par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 35
 Conférence des directions d’école
 1
@@ -560,28 +559,26 @@ d’école de culture générale cantonale. Elle peut être complétée par d’
 3
 
 Les conférences sont en particulier responsables de la coordination opérationnelle des procédures d’admission. Elles conseillent le service compétent de
-la Direction de l’instruction publique pour les questions générales concernant
-les écoles moyennes et les formations.
+la Direction de l’instruction publique et de la culture pour les questions générales concernant les écoles moyennes et les formations. *
 4
 
 Le Conseil-exécutif règle les tâches et l’organisation des conférences par voie
 d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à
-la Direction de l’instruction publique.
+la Direction de l’instruction publique et de la culture. *
 Art. 36
 Commission scolaire
 1
-La Direction de l’instruction publique institue une commission scolaire pour
-chaque école moyenne et en nomme les membres. Elle peut instituer la même
-commission scolaire pour plusieurs écoles moyennes.
+La Direction de l’instruction publique et de la culture institue une commission
+scolaire pour chaque école moyenne et en nomme les membres. Elle peut instituer la même commission scolaire pour plusieurs écoles moyennes. *
 2
 
 La commission scolaire
 
 a
-b
+b*
 
 soutient l’ancrage régional des écoles;
-édicte les règlements d’école, sous réserve de l’approbation par la Direction de l’instruction publique;
+édicte les règlements d’école, sous réserve de l’approbation par la Direction de l’instruction publique et de la culture;
 c
 ordonne les renvois d’élèves au sens de l’article 44, alinéa 4 et
 d
@@ -625,7 +622,7 @@ Participation des élèves
 1
 Le Conseil-exécutif règle la participation des élèves par voie d’ordonnance. Il
 peut déléguer partiellement ou totalement cette compétence à la Direction de
-l’instruction publique.
+l’instruction publique et de la culture. *
 Art. 42
 
 Absences et discipline durant la première année de la formation
@@ -648,7 +645,7 @@ La fréquentation des cours par les élèves est obligatoire, pour autant que la
 direction d’école n’en dispose pas autrement.
 3
 
-Le Conseil-exécutif règle les absences et les dispenses par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+Le Conseil-exécutif règle les absences et les dispenses par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 44
 
 Discipline et mesures à partir de la deuxième année de la formation gymnasiale *
@@ -720,9 +717,8 @@ assumés par les personnes désignées dans le Code civil suisse 2) et conformé
 privées
 Art. 48
 1
-Le service compétent de la Direction de l’instruction publique reconnaît des
-diplômes de fin d’études gymnasiales délivrés par des institutions privées, si
-les formations
+Le service compétent de la Direction de l’instruction publique et de la culture
+reconnaît des diplômes de fin d’études gymnasiales délivrés par des institutions privées, si les formations *
 a
 b
 c
@@ -740,8 +736,9 @@ En ce qui concerne la première année de la formation gymnasiale, la reconnaiss
 gestion d’une école privée au sens de la législation sur l’école obligatoire. *
 3
 
-Le service compétent de la Direction de l’instruction publique reconnaît des
-diplômes de fin d’études en école de culture générale délivrés par des institutions privées, si les formations
+Le service compétent de la Direction de l’instruction publique et de la culture
+reconnaît des diplômes de fin d’études en école de culture générale délivrés
+par des institutions privées, si les formations *
 a
 b
 c
@@ -766,9 +763,9 @@ RS 210
 
 4
 
-Le service compétent de la Direction de l’instruction publique peut reconnaître
-des diplômes sanctionnant des formations générales du degré secondaire II
-dispensées par des institutions privées si les formations *
+Le service compétent de la Direction de l’instruction publique et de la culture
+peut reconnaître des diplômes sanctionnant des formations générales du degré
+secondaire II dispensées par des institutions privées si les formations *
 a
 b
 c
@@ -835,8 +832,8 @@ Les subventions et les charges liées à leur affectation sont du ressort de l�
 Art. 52
 Contrats de prestations
 1
-Le service compétent de la Direction de l’instruction publique conclut des
-contrats de prestations avec les institutions privées.
+Le service compétent de la Direction de l’instruction publique et de la culture
+conclut des contrats de prestations avec les institutions privées. *
 2
 
 Les contrats de prestations règlent les prestations à fournir, les consignes à
@@ -846,44 +843,46 @@ respecter en termes de qualité ainsi que le reporting et le controlling.
 Art. 53
 Détermination des besoins et planification
 1
-La Direction de l’instruction publique détermine et analyse régulièrement les
-besoins en prestations et fixe les normes qualitatives pour les formations.
+La Direction de l’instruction publique et de la culture détermine et analyse régulièrement les besoins en prestations et fixe les normes qualitatives pour les
+formations. *
 2
 
 Les prestations d’institutions privées sont prises en compte dans la détermination des besoins et la planification.
 3
 
-La Direction de l’instruction publique veille à une utilisation ciblée des ressources disponibles et à une offre de formations qui réponde aux besoins, dans
-le cadre des directives stratégiques du Conseilexécutif.
+La Direction de l’instruction publique et de la culture veille à une utilisation ciblée des ressources disponibles et à une offre de formations qui réponde aux
+besoins, dans le cadre des directives stratégiques du Conseil-exécutif. *
 4
 
-Le service compétent de la Direction de l’instruction publique contrôle régulièrement la qualité des formations.
+Le service compétent de la Direction de l’instruction publique et de la culture
+contrôle régulièrement la qualité des formations. *
 Art. 54
 Formations
 1
 Le Conseil-exécutif statue sur l’éventail de formations à proposer. Il statue en
 particulier sur
 a
+b
 
 les options spécifiques proposées dans les formations gymnasiales du
 canton,
-b
 les champs professionnels proposés dans les formations en école de
 culture générale du canton.
-2
-Il statue sur la création et la suppression d’écoles moyennes cantonales.
 
 17
+2
 
 433.12
+
+Il statue sur la création et la suppression d’écoles moyennes cantonales.
 
 Art. 55
 
 Conventions de prestations
 1 Conclusion
 1
-Le service compétent de la Direction de l’instruction publique conclut des
-conventions de prestations avec les écoles moyennes cantonales.
+Le service compétent de la Direction de l’instruction publique et de la culture
+conclut des conventions de prestations avec les écoles moyennes cantonales. *
 Art. 56
 2 Contenu
 1
@@ -894,10 +893,11 @@ les responsabilités.
 
 Les formations peuvent également comprendre des formations continues au
 sens de la loi du 14 juin 2005 sur la formation professionnelle, la formation
-continue et l’orientation professionnelle (LFOP)1).
+continue et l’orientation professionnelle (LFOP)1). *
 3
 
-Le service compétent de la Direction de l’instruction publique veille à un reporting et un controlling réguliers.
+Le service compétent de la Direction de l’instruction publique et de la culture
+veille à un reporting et un controlling réguliers. *
 
 6 Financement des formations cantonales
 Art. 57
@@ -920,9 +920,6 @@ Cantines et internats
 Le canton peut prendre à sa charge une partie des frais annuels de cantines
 et d’internats, dans la mesure où ces institutions sont nécessaires pour des raisons pédagogiques ou liées à l’organisation de l’enseignement et où elles ne
 peuvent pas être proposées avec une couverture complète des coûts.
-2
-
-Le Conseil-exécutif règle le financement par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 
 1)
 
@@ -932,6 +929,9 @@ RSB 435.11
 
 18
 
+2
+
+Le Conseil-exécutif règle le financement par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 61
 
 Taxes
@@ -971,28 +971,29 @@ Art. 63
 Indemnités
 1
 Le Conseil-exécutif fixe l’indemnité des membres de la Commission cantonale de maturité, de la Commission cantonale d’examen pour les écoles de
-culture générale ainsi que des experts et expertes d’examen par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+culture générale ainsi que des experts et expertes d’examen par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique et de la culture. *
 Art. 64
 Compétences en matière d’autorisation de dépenses
 1
 Le Conseil-exécutif autorise les dépenses nécessaires au financement des
-formations cantonales. Les compétences en matière d’autorisation de dépenses de la Direction de l’instruction publique sont réservées.
-2
-
-Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
+formations cantonales. Les compétences en matière d’autorisation de dépenses de la Direction de l’instruction publique et de la culture sont réservées. *
 
 19
 
 433.12
 
+2
+
+Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
+
 7 Collaboration intercantonale
 Art. 65
 Fréquentation scolaire intercantonale
 1
-Le service compétent de la Direction de l’instruction publique peut autoriser
-des élèves dont le domicile légal en matière de subsides de formation est situé
-en dehors du canton à suivre une formation dans une école moyenne cantonale, dans le cadre des places disponibles, si la prise en charge des frais par le
-canton de domicile, l’élève ou un tiers est garantie.
+Le service compétent de la Direction de l’instruction publique et de la culture
+peut autoriser des élèves dont le domicile légal en matière de subsides de formation est situé en dehors du canton à suivre une formation dans une école
+moyenne cantonale, dans le cadre des places disponibles, si la prise en charge
+des frais par le canton de domicile, l’élève ou un tiers est garantie. *
 2
 
 Les écolages applicables aux élèves dont le domicile légal en matière de subsides de formation est situé en dehors du canton sont conformes aux tarifs
@@ -1024,10 +1025,9 @@ Protection des données
 1
 Le traitement et la communication des données personnelles d’élèves sont
 régis par la législation sur la protection des données. *
-
 1)
 
-RSB 439.14
+RSB 439.14-1
 
 433.12
 
@@ -1057,11 +1057,12 @@ Art. 68
 Voies de droit
 1
 Les décisions qui sont rendues en vertu de la présente loi sont susceptibles
-de recours devant la Direction de l’instruction publique. L’alinéa 4 est réservé. *
+de recours devant la Direction de l’instruction publique et de la culture. L’alinéa 4 est réservé. *
 2
 
-Les décisions et les décisions sur recours de la Direction de l’instruction publique peuvent être attaquées conformément aux dispositions de la loi du 23
-mai 1989 sur la procédure et la juridiction administratives (LPJA) 1).
+Les décisions et les décisions sur recours de la Direction de l’instruction publique et de la culture peuvent être attaquées conformément aux dispositions
+de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
+(LPJA)1). *
 3
 
 Les recours en contestation de notes de bulletin et de résultats d’examen ne
@@ -1075,10 +1076,6 @@ Art. 69
 Conseil-exécutif
 1
 Le Conseil-exécutif arrête les dispositions nécessaires à l’exécution de la présente loi par voie d’ordonnance.
-Art. 70
-Direction de l’instruction publique
-1
-La Direction de l’instruction publique approuve les règlements d’école.
 1)
 
 RSB 155.21
@@ -1087,12 +1084,17 @@ RSB 155.21
 
 433.12
 
+Art. 70
+Direction de l’instruction publique et de la culture *
+1
+La Direction de l’instruction publique et de la culture approuve les règlements
+d’école. *
 2
 
 Elle peut autoriser ou organiser des évaluations, des enquêtes et des expériences pédagogiques.
 3
 
-Le service compétent de la Direction de l’instruction publique
+Le service compétent de la Direction de l’instruction publique et de la culture *
 
 a
 b
@@ -1131,24 +1133,24 @@ Modification d’actes législatifs
 Les actes législatifs suivants sont modifiés:
 1.
 2.
-3.
-4.
 
 Loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
 minorité francophone du district bilingue de Bienne (Loi sur le statut particulier, LStP; RSB 102.1)
 Loi du 23 janvier 1993 sur le statut du personnel enseignant (LSE; RSB
 430.250), y compris modification du 25 septembre 2005
-Loi du 19 mars 1992 sur l’école obligatoire (LEO; RSB 432.210)
-Loi du 14 juin 2005 sur la formation professionnelle, la formation continue
-et l’orientation professionnelle (LFOP; RSB 435.11)
 
 433.12
+3.
+4.
 5.
 6.
 7.
 
 22
 
+Loi du 19 mars 1992 sur l’école obligatoire (LEO; RSB 432.210)
+Loi du 14 juin 2005 sur la formation professionnelle, la formation continue
+et l’orientation professionnelle (LFOP; RSB 435.11)
 Loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB; RSB
 435.411)
 Loi du 5 septembre 1996 sur l’Université (LUni; RSB 436.11)
@@ -1169,7 +1171,7 @@ loi du 17 février 1986 sur l’Ecole du degré diplôme (RSB 433.51).
 Art. 76
 Entrée en vigueur
 1
-Le Conseil-exécutif fixe la date d’entrée en vigueur1) de la présente loi.
+Le Conseil-exécutif fixe la date d’entrée en vigueur 1) de la présente loi.
 
 T1 Disposition transitoire de la modification du 10.06.2014 *
 Art. T1-1 *
@@ -1178,7 +1180,7 @@ Le Conseil-exécutif édicte les dispositions transitoires en particulier concer
 a
 b
 
-la résiliation des contrats relatifs à la délégation de l’enseignement gym nasial de 9e année conclus entre les communes et le canton et
+la résiliation des contrats relatifs à la délégation de l’enseignement gymnasial de 9e année conclus entre les communes et le canton et
 les travaux préparatoires à la réorganisation de l’enseignement gymnasial
 de 9e année.
 
@@ -1190,7 +1192,6 @@ le secrétaire général: Trees
 
 ACE n° 1888 du 7 novembre 2007:
 entrée en vigueur le 1er août 2008
-
 1)
 
 1.8.2008
@@ -1442,6 +1443,28 @@ Décision
 19.11.2015
 19.11.2015
 19.11.2015
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 
 24
 Entrée en vigueur
@@ -1467,6 +1490,28 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -1496,6 +1541,28 @@ Art. 67 al. 2
 Art. 67 al. 3
 Art. 67 al. 4
 Art. 67 al. 5
+Art. 5 al. 1
+Art. 9 al. 3
+Art. 12 al. 3
+Art. 13 al. 1
+Art. 14 al. 2
+Art. 16 al. 3
+Art. 18 al. 3
+Art. 19 al. 1
+Art. 20 al. 3
+Art. 20 al. 5
+Art. 23 al. 2
+Art. 25 al. 2
+Art. 26 al. 2
+Art. 28 al. 3
+Art. 29 al. 2
+Art. 30 al. 1
+Art. 31 al. 3
+Art. 31 al. 5
+Art. 32 al. 4
+Art. 34 al. 4
+Art. 34 al. 5
+Art. 35 al. 3
 
 titre modifié
 titre modifié
@@ -1519,6 +1586,28 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 15-012
 15-012
@@ -1542,10 +1631,172 @@ introduit
 16-068
 16-068
 16-068
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
 
 25
+Décision
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 
 433.12
+Entrée en vigueur
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 35 al. 4
+Art. 36 al. 1
+Art. 36 al. 2, b
+Art. 41 al. 1
+Art. 43 al. 3
+Art. 48 al. 1
+Art. 48 al. 3
+Art. 48 al. 4
+Art. 52 al. 1
+Art. 53 al. 1
+Art. 53 al. 3
+Art. 53 al. 4
+Art. 55 al. 1
+Art. 56 al. 2
+Art. 56 al. 3
+Art. 60 al. 2
+Art. 63 al. 1
+Art. 64 al. 1
+Art. 65 al. 1
+Art. 65 al. 2
+Art. 68 al. 1
+Art. 68 al. 2
+Art. 70
+Art. 70 al. 1
+Art. 70 al. 3
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+
+433.12
+
+26
 
 Tableau des modifications par disposition
 Elément
@@ -1556,12 +1807,14 @@ Texte législatif
 Art. 4 al. 1
 Art. 4 al. 2
 Art. 4 al. 3
+Art. 5 al. 1
 Art. 6 al. 1, a
 Art. 6 al. 1, b
 Art. 6 al. 1, d
 Art. 9 al. 2
 Art. 9 al. 2, a
 Art. 9 al. 2, b
+Art. 9 al. 3
 Art. 9a
 Art. 10
 Art. 10 al. 1
@@ -1573,37 +1826,37 @@ Art. 11 al. 2
 Art. 12 al. 1
 Art. 12 al. 2
 Art. 12 al. 3
+Art. 12 al. 3
 Art. 13
 Art. 13 al. 1
+Art. 13 al. 1
 Art. 13 al. 2
+Art. 14 al. 2
+Art. 16 al. 3
 Art. 17 al. 1
 Art. 18 al. 1
 Art. 18 al. 2
+Art. 18 al. 3
+Art. 19 al. 1
+Art. 20 al. 3
+Art. 20 al. 5
 Art. 21 al. 1
-Titre 2.4
-Art. 32 al. 1
-Art. 42
-Art. 42 al. 1
-Art. 42 al. 2
-Art. 43
-Art. 44
-Art. 45 al. 1
-Art. 46
-Art. 46 al. 1
-Art. 47
-Art. 47 al. 1
-Art. 47 al. 3
+Art. 23 al. 2
+Art. 25 al. 2
+Art. 26 al. 2
 
 27.03.2007
 21.03.2012
 21.03.2012
 21.03.2012
+16.09.2020
 10.06.2014
 10.06.2014
 21.03.2012
 10.06.2014
 10.06.2014
 10.06.2014
+16.09.2020
 10.06.2014
 10.06.2014
 10.06.2014
@@ -1615,38 +1868,38 @@ Art. 47 al. 3
 10.06.2014
 10.06.2014
 10.06.2014
+16.09.2020
+10.06.2014
+10.06.2014
+16.09.2020
+10.06.2014
+16.09.2020
+16.09.2020
 10.06.2014
 10.06.2014
 10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 21.01.2015
-21.03.2012
-21.03.2012
-10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
-11.06.2009
-10.06.2014
-10.06.2014
-10.06.2014
-01.02.2012
-01.02.2012
+16.09.2020
+16.09.2020
+16.09.2020
 
 Entrée en vigueur
 01.08.2008
 01.08.2013
 01.08.2013
 01.08.2013
+01.11.2020
 01.08.2017
 01.08.2017
 01.08.2013
 01.08.2017
 01.08.2017
 01.08.2017
+01.11.2020
 01.08.2017
 01.08.2017
 01.08.2017
@@ -1658,26 +1911,24 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.11.2020
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2017
+01.11.2020
+01.11.2020
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.08.2015
-01.08.2012
-01.08.2012
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2011
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2013
-01.01.2013
+01.11.2020
+01.11.2020
+01.11.2020
 
 Modification
 
@@ -1688,24 +1939,28 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
 modifié
 abrogé
+modifié
+modifié
 abrogé
-introduit
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
+abrogé
 modifié
 introduit
 titre modifié
 modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1713,15 +1968,11 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
-introduit
-titre modifié
-titre modifié
 modifié
-titre modifié
 modifié
-titre modifié
+modifié
+modifié
 modifié
 modifié
 
@@ -1729,12 +1980,14 @@ modifié
 12-61
 12-61
 12-61
+20-098
 15-012
 15-012
 12-61
 15-012
 15-012
 15-012
+20-098
 15-012
 15-012
 15-012
@@ -1746,104 +1999,168 @@ modifié
 15-012
 15-012
 15-012
+20-098
+15-012
+15-012
+20-098
+15-012
+20-098
+20-098
 15-012
 15-012
 15-012
-15-012
-15-012
-15-012
+20-098
+20-098
+20-098
+20-098
 15-46
-12-61
-12-61
-15-012
-15-012
-15-012
-15-012
-15-012
-09-148 | 10-44
-15-012
-15-012
-15-012
-12-47
-12-47
+20-098
+20-098
+20-098
+
+27
 
 433.12
-
-26
 
 Elément
 
 Décision
 
+Art. 28 al. 3
+Art. 29 al. 2
+Art. 30 al. 1
+Art. 31 al. 3
+Art. 31 al. 5
+Titre 2.4
+Art. 32 al. 1
+Art. 32 al. 4
+Art. 34 al. 4
+Art. 34 al. 5
+Art. 35 al. 3
+Art. 35 al. 4
+Art. 36 al. 1
+Art. 36 al. 2, b
+Art. 41 al. 1
+Art. 42
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 43
+Art. 43 al. 3
+Art. 44
+Art. 45 al. 1
+Art. 46
+Art. 46 al. 1
+Art. 47
+Art. 47 al. 1
+Art. 47 al. 3
+Art. 48 al. 1
 Art. 48 al. 2
+Art. 48 al. 3
+Art. 48 al. 4
 Art. 48 al. 4
 Art. 50 al. 2
+Art. 52 al. 1
+Art. 53 al. 1
+Art. 53 al. 3
+Art. 53 al. 4
+Art. 55 al. 1
+Art. 56 al. 2
+Art. 56 al. 3
 Art. 57
 Art. 57
 Art. 57 al. 1
 Art. 58
-Art. 61
-Art. 61 al. 1
-Art. 62
-Art. 62 al. 1
-Art. 65 al. 2
-Art. 65 al. 3
-Art. 67 al. 1
-Art. 67 al. 2
-Art. 67 al. 3
-Art. 67 al. 4
-Art. 67 al. 5
-Art. 68 al. 1
-Art. 68 al. 4
-Titre T1
-Art. T1-1
 
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+21.03.2012
+21.03.2012
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+16.09.2020
+10.06.2014
+11.06.2009
+10.06.2014
+10.06.2014
+10.06.2014
+01.02.2012
+01.02.2012
+16.09.2020
+10.06.2014
+16.09.2020
 21.03.2012
+16.09.2020
 21.03.2012
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 01.02.2011
 10.06.2014
 10.06.2014
 01.02.2011
-10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-29.10.2008
-21.03.2012
-10.06.2014
-10.06.2014
 
 Entrée en vigueur
-01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.08.2012
 01.08.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2017
+01.01.2011
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2013
+01.01.2013
+01.11.2020
+01.08.2017
+01.11.2020
+01.08.2012
+01.11.2020
+01.08.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.08.2012
 01.08.2017
 01.08.2017
 01.08.2012
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2009
-01.08.2013
-01.08.2017
-01.08.2017
 
 Modification
 
@@ -1852,14 +2169,193 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 titre modifié
 modifié
 abrogé
-titre modifié
+
+20-098
+20-098
+20-098
+20-098
+20-098
+12-61
+12-61
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+15-012
+15-012
+15-012
+15-012
+20-098
+15-012
+09-148 | 10-44
+15-012
+15-012
+15-012
+12-47
+12-47
+20-098
+15-012
+20-098
+12-61
+20-098
+12-61
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+11-105 | 12-11
+15-012
+15-012
+11-105 | 12-11
+
+433.12
+
+28
+
+Elément
+
+Décision
+
+Art. 60 al. 2
+Art. 61
+Art. 61 al. 1
+Art. 62
+Art. 62 al. 1
+Art. 63 al. 1
+Art. 64 al. 1
+Art. 65 al. 1
+Art. 65 al. 2
+Art. 65 al. 2
+Art. 65 al. 3
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 3
+Art. 67 al. 4
+Art. 67 al. 5
+Art. 68 al. 1
+Art. 68 al. 1
+Art. 68 al. 2
+Art. 68 al. 4
+Art. 70
+Art. 70 al. 1
+Art. 70 al. 3
+Titre T1
+Art. T1-1
+
+16.09.2020
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+16.09.2020
+16.09.2020
+16.09.2020
+10.06.2014
+16.09.2020
+10.06.2014
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+29.10.2008
+16.09.2020
+16.09.2020
+21.03.2012
+16.09.2020
+16.09.2020
+16.09.2020
+10.06.2014
+10.06.2014
+
+Entrée en vigueur
+01.11.2020
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.08.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2009
+01.11.2020
+01.11.2020
+01.08.2013
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.08.2017
+
+Modification
+
+Référence ROB
+
 modifié
 titre modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1867,23 +2363,26 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 introduit
 introduit
 
-15-012
-12-61
-12-61
-11-105 | 12-11
-15-012
-15-012
-11-105 | 12-11
+20-098
 15-012
 15-012
 15-012
 15-012
+20-098
+20-098
+20-098
 15-012
+20-098
 15-012
 16-068
 16-068
@@ -1891,6 +2390,11 @@ introduit
 16-068
 16-068
 08-123
+20-098
+20-098
 12-61
+20-098
+20-098
+20-098
 15-012
 15-012
